@@ -1,0 +1,524 @@
+{
+ "unit": "the-gunpowder-empires",
+ "questions": {
+  "4b396a6ec5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A chain floating on logs closed the Golden Horn; no Turkish ship could pass it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fall_of_Constantinople ; https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+     "note": ""
+    },
+    {
+     "claim": "Key: the ships were dragged over the hill of Galata on a road of greased logs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_Constantinople ; https://grokipedia.com/page/Mehmed_II",
+     "note": ""
+    },
+    {
+     "claim": "About seventy ships",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fall_of_Constantinople ; https://www.gutenberg.org/files/58119/58119-h/58119-h.htm",
+     "note": "67 to 70 in Grokipedia, 70 to 80 in Pears, 80 in Wikipedia (Mehmed II) and Gibbon: \"about seventy\" is in range."
+    },
+    {
+     "claim": "In one night, and seen in the harbor on April 22",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fall_of_Constantinople ; https://www.ellopos.net/Elpenor/vasilief/constantine-xi-capture-of-constantinople.asp?pg=6 ; https://ccel.org/ccel/gibbon/decline.viii.xxxi.html",
+     "note": "Grokipedia: the night of April 21-22. Vasiliev: \"during the preceding night\". Gibbon: \"in the course of a single night\"."
+    },
+    {
+     "claim": "Men and oxen hauled the ships",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fall_of_Constantinople",
+     "note": "Pears says men, pulleys and buffaloes; Grokipedia says laborers, oxen and sailors."
+    },
+    {
+     "claim": "The emperor had to send men to guard the harbor walls",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/58119/58119-h/58119-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Orban offered his skill to the emperor first, who could not pay him; he then cast the great gun for Mehmed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orb%C3%A1n_(ironmaster) ; https://grokipedia.com/page/Fall_of_Constantinople",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (bribed guards, a canal, the chain broken by a gunner) are false",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+     "note": "The sources give only the overland haul, \"bypassing the chain barrier\"."
+    }
+   ]
+  },
+  "9b44c2c562": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Mehmed (born March 30, 1432) was twenty-one on May 29, 1453",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mehmed_II ; https://grokipedia.com/page/Mehmed_II",
+     "note": ""
+    },
+    {
+     "claim": "Constantine XI died that day",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fall_of_Constantinople ; https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+     "note": "How he died is disputed; the draft does not say how, which is right."
+    },
+    {
+     "claim": "The soldiers plundered the city for three days",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_Constantinople ; https://grokipedia.com/page/Fall_of_Constantinople",
+     "note": "Disputed. Grokipedia calls it a three-day sack, and one passage of the Wikipedia article says \"three days of pillaging\". Another passage of the same article says that Mehmed promised three days, but that by other accounts he rode in on the first day and called an immediate halt (citing Goodwin, Lords of the Horizons, p. 42). FIX: \"Mehmed had promised his soldiers three days of plunder, and they carried off tens of thousands of people to sell as slaves.\""
+    },
+    {
+     "claim": "Tens of thousands carried off as slaves; historians say about 30,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_Constantinople ; https://grokipedia.com/page/Mehmed_II",
+     "note": "Leonard of Chios wrote 60,000."
+    },
+    {
+     "claim": "Mehmed \"said that whoever held it was the ruler of an old empire\"",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Mehmed_II ; https://en.wikipedia.org/wiki/Ottoman_claim_to_Roman_succession",
+     "note": "The claim is his, but the words are not shown to be. Wikipedia gives the idea as the ground of his claim; the documented saying (\"He who holds the seat of empire in his hand is emperor of right\") is by the Greek scholar George of Trebizond, who supported him. FIX: \"Mehmed made the city his capital, and he claimed that as its master he was the ruler of an old empire.\""
+    },
+    {
+     "claim": "Key: the Roman Empire; he took the title Caesar of Rome",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mehmed_II ; https://grokipedia.com/page/Fall_of_Constantinople",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (Persian, Mongol, Arab) are not what the claim to Constantinople rested on",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ottoman_claim_to_Roman_succession",
+     "note": ""
+    },
+    {
+     "claim": "Mehmed made the city his capital; most of western Europe would not accept the claim",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mehmed_II",
+     "note": ""
+    }
+   ]
+  },
+  "80e9328a46": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the boys came from Christian families, chiefly in the Balkans",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Devshirme ; https://en.wikipedia.org/wiki/Janissary",
+     "note": ""
+    },
+    {
+     "claim": "Most were about eight to eighteen; levies came every few years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Janissary ; https://grokipedia.com/page/Devshirme",
+     "note": "Widest range given is 7 to 20; intervals of 3 to 7 years."
+    },
+    {
+     "claim": "Muskets, regular pay, barracks, no marriage until retirement",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Janissary ; https://grokipedia.com/page/Janissary",
+     "note": "True of the corps at its height; Selim II permitted marriage in 1566."
+    },
+    {
+     "claim": "Wrong choice: Muslim families in Anatolia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Devshirme ; https://en.wikipedia.org/wiki/Devshirme",
+     "note": "Muslims were generally exempt; Bosnian Muslims were the exception, and they are not in Anatolia. Some CHRISTIAN boys of Anatolia were taken, so the choice must keep the word Muslim."
+    },
+    {
+     "claim": "Wrong choice: Jewish families in Constantinople",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Devshirme ; https://en.wikipedia.org/wiki/Janissary",
+     "note": "Jews were exempt, and the major cities were not levied."
+    },
+    {
+     "claim": "Wrong choice: Arab families in Egypt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Devshirme",
+     "note": "The levy was drawn mainly from Rumelia, with some Anatolian Christians."
+    },
+    {
+     "claim": "Parents hid sons or married them off young",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Devshirme ; https://en.wikipedia.org/wiki/Devshirme",
+     "note": ""
+    },
+    {
+     "claim": "Sokollu Mehmed became grand vizier",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Devshirme",
+     "note": ""
+    },
+    {
+     "claim": "Sinan, a Christian boy of the levy, became Suleiman's chief architect",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mimar_Sinan",
+     "note": "Conscripted 1512; appointed 1539, in Suleiman's reign."
+    }
+   ]
+  },
+  "6a616d8f75": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ruled 1520 to 1566, forty-six years, the longest of any sultan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Suleiman_the_Magnificent ; https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+     "note": ""
+    },
+    {
+     "claim": "Belgrade (1521), Baghdad (1534), Hungary's army at Mohacs (1526), Vienna (1529)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Suleiman_the_Magnificent",
+     "note": ""
+    },
+    {
+     "claim": "Europeans called him \"the Magnificent\" for the splendor of his court",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Suleiman_the_Magnificent",
+     "note": ""
+    },
+    {
+     "claim": "Key: the Turks call him the Lawgiver (Kanuni)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Suleiman_the_Magnificent ; https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+     "note": "The name may date only from the 1700s; the draft's present tense, \"The Turks call him\", is right and must stay."
+    },
+    {
+     "claim": "Wrong choices belong to other sultans: Conqueror (Mehmed II), Grim (Selim I, his father), Thunderbolt (Bayezid I)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_Constantinople ; https://grokipedia.com/page/Selim_I ; https://en.wikipedia.org/wiki/Bayezid_I",
+     "note": ""
+    },
+    {
+     "claim": "One code from the rulings of the nine sultans before him, lasting more than 300 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+     "note": ""
+    },
+    {
+     "claim": "Hurrem was carried off by slave raiders from what is now Ukraine, and the marriage broke custom",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hurrem_Sultan ; https://grokipedia.com/page/Suleiman_the_Magnificent",
+     "note": ""
+    }
+   ]
+  },
+  "3ae8fe307b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Kara Mustafa, grand vizier, besieged Vienna from July 14 to September 12, 1683",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Vienna ; https://grokipedia.com/page/Battle_of_Vienna",
+     "note": ""
+    },
+    {
+     "claim": "Mines blew holes in the walls; about half the defenders were lost",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Vienna ; https://www.ebsco.com/research-starters/history/defeat-ottomans-vienna",
+     "note": ""
+    },
+    {
+     "claim": "Key: Sobieski led the great charge; some 18,000 horsemen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Vienna",
+     "note": "18,000 in all; about 3,000 were the Polish lancers he led in person. \"Some 18,000 horsemen\" is right for the whole charge."
+    },
+    {
+     "claim": "The army came down from the hills on September 12",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Vienna",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Louis XIV, Charles XI and Charles II were not there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Vienna",
+     "note": "Sobieski is the only king named among the commanders; Louis XIV declined to help."
+    },
+    {
+     "claim": "Leopold and Sobieski had each promised to come if the other's capital was attacked",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_III_Sobieski ; https://en.wikipedia.org/wiki/Battle_of_Vienna",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: \"We came, we saw, God conquered\"",
+     "result": "ok",
+     "source": "https://wilanow-palac.pl/en/knowledge/banner-of-the-grand-vizier-and-the-roman-celebrations-of-john-iii-sobieski-and-the-vienna-victory ; https://en.wikipedia.org/wiki/Battle_of_Vienna",
+     "note": "From his letter to Pope Innocent XI: \"Venimus, vidimus, Deus vicit\"."
+    },
+    {
+     "claim": "The Ottomans never besieged Vienna again; most of Hungary given up by 1699",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Vienna ; https://en.wikipedia.org/wiki/Treaty_of_Karlowitz",
+     "note": ""
+    }
+   ]
+  },
+  "a0c15a86a2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Ismail, about fourteen, took Tabriz in 1501 and became the first Safavid shah",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Safavid_dynasty",
+     "note": ""
+    },
+    {
+     "claim": "Key: he made Shia Islam the religion of the state",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Safavid_dynasty ; https://en.wikipedia.org/wiki/Safavid_conversion_of_Iran_to_Shia_Islam",
+     "note": ""
+    },
+    {
+     "claim": "His soldiers killed people who would not accept it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Safavid_conversion_of_Iran_to_Shia_Islam ; https://grokipedia.com/page/Safavid_dynasty",
+     "note": "Up to 20,000 at Tabriz by some accounts."
+    },
+    {
+     "claim": "Persia had been mostly Sunni; the Ottomans were Sunni and became enemies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Safavid_dynasty ; https://grokipedia.com/page/Selim_I",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (Sunni Islam, Christianity, Zoroastrianism) are false",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Safavid_dynasty ; https://en.wikipedia.org/wiki/Religion_in_Iran",
+     "note": ""
+    },
+    {
+     "claim": "Context: \"The change set Persia apart from its neighbors, and it still does\"",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Shia_Islam",
+     "note": "False today as stated. Two of Iran's neighbors, Iraq and Azerbaijan, also have Shia majorities. FIX: \"The change set Persia apart from the Ottomans, and it lasted: most Iranians are Shia today.\""
+    },
+    {
+     "claim": "Context: \"about nine in ten Iranians are Shia\"",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Religion_in_Iran",
+     "note": "The CIA World Factbook gives 90-95 percent of Iran's Muslims; ARDA 2025 gives 80.3 percent of the people; an online survey of 2023 (GAMAAN, its method disputed) found 37.9 percent. The key stands on the standard figures. FIX: drop the number and say \"most Iranians\", or give the figure as an estimate."
+    },
+    {
+     "claim": "Abbas moved the capital to Isfahan in 1598; Persians say it is \"half the world\"",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abbas_the_Great ; https://en.wikipedia.org/wiki/Isfahan",
+     "note": "Isfahan was already an old city that he enlarged. \"built a city so fine\" is better as \"rebuilt it so finely\"."
+    }
+   ]
+  },
+  "666b5e391b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Panipat, April 1526; Babur had lost Fergana and Samarkand and led about 12,000 men",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_Battle_of_Panipat ; https://grokipedia.com/page/Babur",
+     "note": ""
+    },
+    {
+     "claim": "Babur wrote of 100,000 men and about 1,000 elephants",
+     "result": "ok",
+     "source": "https://archive.org/stream/baburnamainengli02babuuoft/baburnamainengli02babuuoft_djvu.txt",
+     "note": "His report of what people estimated. Modern estimates are lower (30,000 to 70,000); the stem says \"perhaps\" and \"Babur wrote\"."
+    },
+    {
+     "claim": "Seven hundred carts tied with rawhide ropes; over by noon",
+     "result": "ok",
+     "source": "https://archive.org/stream/baburnamainengli02babuuoft/baburnamainengli02babuuoft_djvu.txt",
+     "note": "\"till mid-day fighting had been in full force; noon passed, the foe was crushed in defeat\""
+    },
+    {
+     "claim": "Key: Babur had cannon and muskets, the sultan had none",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_Battle_of_Panipat ; https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (longbows and pikes, catapults and siege towers, chariots and camels)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_Battle_of_Panipat ; https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+     "note": "No source read gives any of these as Babur's advantage; firearms are the one difference they name."
+    },
+    {
+     "claim": "One of the first battles in India fought with guns; the noise drove the elephants back on their own side",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_Battle_of_Panipat ; https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+     "note": ""
+    },
+    {
+     "claim": "Descent from Tamerlane and Genghis Khan; \"Mughal\" from \"Mongol\"",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Babur ; https://en.wikipedia.org/wiki/Mughal_Empire",
+     "note": ""
+    },
+    {
+     "claim": "Historians call the three states the gunpowder empires",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gunpowder_empires",
+     "note": ""
+    }
+   ]
+  },
+  "8dbbbe9f6e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Akbar, Babur's grandson, never learned to read and had someone read to him in the evening",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Akbar ; https://grokipedia.com/page/Akbar",
+     "note": ""
+    },
+    {
+     "claim": "The hall (Ibadat Khana) was built at Fatehpur Sikri in 1575; Thursday evenings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ibadat_Khana ; https://en.wikipedia.org/wiki/Ibadat_Khana",
+     "note": ""
+    },
+    {
+     "claim": "He sometimes stayed all night; the scholars quarreled over their places",
+     "result": "ok",
+     "source": "https://www.ibiblio.org/britishraj/Jackson5/chapter12.html",
+     "note": "Badauni: he \"would sometimes pass the whole night there\"; \"ill feeling arose in the company about the order of precedence\"."
+    },
+    {
+     "claim": "Key: men of many faiths argued about religion",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ibadat_Khana ; https://grokipedia.com/page/Akbar",
+     "note": "Muslims only until 1578, as the context says."
+    },
+    {
+     "claim": "Hindus, Jains, Zoroastrians and Christian priests came later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ibadat_Khana",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (poets, judges and the poor, builders) are not what the hall was for",
+     "result": "ok",
+     "source": "https://www.ibiblio.org/britishraj/Jackson5/chapter12.html",
+     "note": "\"The discussions always turned upon the principles and divergencies of religion.\""
+    },
+    {
+     "claim": "He ended the tax on non-Muslims in 1564",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Akbar",
+     "note": "Some histories date it, or a second ending, to 1579; 1564 is the usual date."
+    },
+    {
+     "claim": "Chittor, 1568: he ordered the killing of about 30,000 who were not soldiers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Akbar ; https://grokipedia.com/page/Akbar",
+     "note": "Neither softened nor sharpened."
+    }
+   ]
+  },
+  "7a28a644f5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a tomb for his wife, Mumtaz Mahal",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taj_Mahal ; https://en.wikipedia.org/wiki/Taj_Mahal",
+     "note": ""
+    },
+    {
+     "claim": "Agra, 1632, some 20,000 workers, craftsmen from as far as Persia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taj_Mahal ; https://en.wikipedia.org/wiki/Taj_Mahal",
+     "note": ""
+    },
+    {
+     "claim": "White marble set with precious stones; Shah Jahan was Akbar's grandson",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taj_Mahal ; https://grokipedia.com/page/Aurangzeb",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (palace, mosque, victory gate) are false of the domed building",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taj_Mahal",
+     "note": "A separate mosque stands to its west; the stem asks about the great domed building, and the context says so."
+    },
+    {
+     "claim": "Mumtaz Mahal died in 1631 at the birth of their fourteenth child",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taj_Mahal",
+     "note": ""
+    },
+    {
+     "claim": "Aurangzeb took the throne in 1658 and shut his father in Agra Fort, within sight of the Taj; he died in 1666 and lies beside her",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taj_Mahal ; https://grokipedia.com/page/Taj_Mahal",
+     "note": ""
+    }
+   ]
+  },
+  "809ed49e94": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the tax on non-Muslims (jizya), brought back in April 1679",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aurangzeb",
+     "note": ""
+    },
+    {
+     "claim": "Khafi Khan: shopkeepers and craftsmen filled the road to the great mosque; elephants and horses trampled many to death",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/Khafi_Khan",
+     "note": "His words, in translation: the road \"from the palace to the mosque\"; elephants were ordered against the crowd, and many were \"trodden to death under the feet of elephants and horses\". The palace was inside the fort, so \"fort\" stands."
+    },
+    {
+     "claim": "After some days they gave in and paid",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/Khafi_Khan",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: a ban on new temples",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aurangzeb",
+     "note": "A real order, but of 1669, ten years earlier; the crowd of 1679 came about the tax."
+    },
+    {
+     "claim": "Wrong choices: a call for sons, a ban on English trade",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aurangzeb",
+     "note": "Not what the protest was about; the war with the English company came in 1686."
+    },
+    {
+     "claim": "Akbar, his great-grandfather, had ended the tax more than a hundred years before",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aurangzeb ; https://grokipedia.com/page/Akbar",
+     "note": ""
+    },
+    {
+     "claim": "Guru Tegh Bahadur, leader of the Sikhs, put to death in Delhi on Aurangzeb's orders in 1675",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur ; https://grokipedia.com/page/Aurangzeb",
+     "note": ""
+    },
+    {
+     "claim": "Sikhs remember that he died for the right of others to keep their faith",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur",
+     "note": "Rightly given as what Sikhs remember; historians dispute the reason."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys are true, and no wrong choice is defensible. The one error and both uncertain wordings are outside the keys. Britannica and worldhistory.org could not be read (blocked), so those points rest on Grokipedia, Wikipedia and older histories. facts.md F25 says nine in ten Iranians are Shia with no caution; mend it with the question."
+}
