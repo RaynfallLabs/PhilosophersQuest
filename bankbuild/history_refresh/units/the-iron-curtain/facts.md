@@ -114,3 +114,46 @@ settled by the lead: sound money and free prices made West Germany rise.
 - R4 (events). Which signs did the people of Prague leave standing in August 1968? Key: those that pointed to Moscow. (F62; the ending that a film would give)
 - R5 (people). What work was Dubček given after he was put out of the party? Key: a job with the forestry service. Wrong: a post at a museum; a seat in a tractor works; a teacher's place in a village. (F63)
 - R6 (events). Whose army did MacArthur's letter to Congressman Martin agree should be used against China? Key: Chiang Kai-shek's, on Taiwan. (F45)
+
+## Self-check
+| Q | Key | (a) The guess | (b) Ruled out | (c) The key alone has |
+|---|---|---|---|---|
+| 1 Yalta | The Allies' ambassadors would watch the vote and report on it | Soviet troops would leave before the vote, or the vote would be held that year | none | nothing; the rigged vote points to watchers, "Stalin's men in Warsaw" to the troops, the 23 months to the date |
+| 2 Truman Doctrine | Britain was about to stop its aid to Greece | Soviet troops had crossed into northern Greece | none | "aid"; two choices are Stalin's moves and two are an ally's |
+| 3 Prague, 1948 | President Beneš refusing to let them go | The army's generals, or the Americans | none | a name; each choice has its own actor (president, Americans, generals, Stalin) |
+| 4 Erhard | Ended price controls on most goods | Ordered shopkeepers to sell their hidden stock | none | the only one in which the ruler lets go; "prices" is in one wrong choice too |
+| 5 Halvorsen | Not one of them had begged from him | They were sharing one loaf, or would not come near him | none | nothing; "sharing one loaf" is the other choice that does the children credit |
+| 6 Korea | That spring Stalin had told Kim that America was unlikely to fight | The envoy came too late, or the note to Kim | none | nothing; all four would weaken the letter, and Kim is in a wrong choice too |
+| 7 MacArthur | He had not supported the government's policy | He had misjudged what China would do | none | nothing; the stem's story leads to the wrong choice about China |
+| 8 Nagy | They listed a woman under a made-up name | They marked his row as ground not yet used | none | a woman; "a soldier who had died in 1945" is the other false person |
+| 9 Ulbricht | A state border at the Brandenburg Gate | A rumor of a wall around West Berlin | none | a named place that is not in the stem |
+| 10 Prague, 1968 | Czechs would fight harder against Germans | Their men would desert to West Germany | none | "Czechs"; two wrong choices are about Germans, East and West |
+
+Each wrong choice put in the stem as if it were true:
+- Q1: any of the four would have been worth Molotov's trouble. The final text lets "all democratic and anti-Nazi parties" stand and takes in Poles from abroad, so no choice says either.
+- Q2: a crossing, a base or a French withdrawal would each have sent Truman to Congress. The stem does not say where the message came from, since that would give the key.
+- Q3: American troops did stand in Bavaria, and the army did have generals who were not Communists. Some of the twelve hoped for early elections, so elections are not a choice.
+- Q4: each would fill a window by Monday. That sellers had hidden stock is true, and it is told in the context; that he ordered them to sell it is not.
+- Q5: each could have struck him. "Thanked him" was kept out, since he tells of their thanks too. "They knew English" was kept out for the same reason.
+- Q6: each would give a historian a reason. The letter was sent under a false name through an ambassador, so no choice says that it was unsigned or passed on by others.
+- Q7: he had misjudged China and he had asked about the bomb, so the stem asks for the reason that Truman gave. His leave to cross the parallel had been given.
+- Q8: each would hide a grave. He lay first in the prison yard; the question is about the cemetery's records, which date from 1961.
+- Q9: Ulbricht's own answer fits all four. The refugees and the housing were both in the news that week.
+- Q10: each is a thing that Moscow might fear. No page gives any of the other three as the reason.
+
+Second right answers looked for: the Yalta text and the American draft (F1, F3), Truman's speech, Truman's statement of April 11, the transcript of June 15, 1961 (whole) and the American and Soviet records at Yalta were read on pages that print them, in the fetch tool's extracts except the transcript. Stalin's letter of August 27, 1950 was read in the Wilson Center's translation, by its extracts: it also claims that the empty chair showed America's foolishness, stood by China and made the Council's votes unlawful, so none of these is a choice.
+
+Do the stem's words lead to the key? Q1: a rigged vote suggests watchers, and the other three are tied to the stem as well. Q6: "wanted America in the war" and "unlikely to fight" are close, but all four choices answer the claim. Q10: a student who knows of March 1939 can reason to the key, which is the point of the question.
+
+Moral tells: the cruelty stands in the stems with its doer (Stalin, Khrushchev, Kádár, Ulbricht, Brezhnev). Q5's key does the children credit and so does one wrong choice.
+
+Dates: no plain date is keyed; no anchor date belongs to this unit.
+
+Changed while checking: Q4 first asked where the goods had come from, and "the sellers had hidden them" was plain reasoning, so the deed is keyed; Q10 first asked what was on the signs that were left up, which is the ending that a film would give (R4); Q6 first asked what Stalin claimed to have gained, which the stem gave away.
+
+Not proved, or thin: Masaryk's remark is reported by friends in three wordings; how he died is open; the day on which Erhard's step was announced is June 20 in the German government's education site and June 24 (the law) in Grokipedia, and the two differ on Clay's leave; Kennan's complaint about Lippmann, Roosevelt's "best I can do" and Halvorsen's words of 1998 were seen only in search extracts, and none of the three is quoted in a question. Stalin's "kicked in the teeth" to Kim was found on no page and is not used.
+
+Weakest: Q5 (a kind reader may pick the key) and Q1 (watchers are near to common sense).
+
+Every name in the brief stands in a stem or a key: Yalta (1), Kennan, containment and the Truman Doctrine (2), the Iron Curtain speech, the Marshall Plan and Jan Masaryk (3), Erhard (4), the Berlin Airlift, Gail Halvorsen and NATO (5), the 38th parallel and Kim Il-sung (6), Inchon, MacArthur and the Chosin Reservoir (7), the Hungarian Revolution and Imre Nagy (8), the Berlin Wall and Walter Ulbricht (9), the Prague Spring and Alexander Dubček (10).
+Strands: people 2, events 3, ideas 2, life 1, evidence 2. No twin.
