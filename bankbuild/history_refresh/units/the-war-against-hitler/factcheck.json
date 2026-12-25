@@ -1,0 +1,698 @@
+{
+ "unit": "the-war-against-hitler",
+ "questions": {
+  "5ad2855232": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Hitler said that Chamberlain had spoiled his entry into Prague",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/05-02-46.asp",
+     "note": "Opened. Schacht, May 2, 1946, to his own lawyer Dr. Dix: he met Hitler 'with his entourage, mostly SS men', and caught 'That fellow has spoiled my entry into Prague.' He goes on: 'That is to say made it impossible.' The court's daily transcript has 'my march into Prague' and gives Hitler's own word, 'versiebt' (https://nuremberg.law.harvard.edu/transcripts/7?seq=8826), so there are two translations; the printed record has 'entry'."
+    },
+    {
+     "claim": "That fellow is Chamberlain",
+     "result": "ok",
+     "source": "https://nuremberg.law.harvard.edu/documents/1726-extracts-from-an-interrogation?mode=text",
+     "note": "Opened. The page of May 2, 1946 does not name Chamberlain. His name comes from the interrogator's question of October 17, 1945: Hitler was 'annoyed at Chamberlain for having deprived him of a military march into Prague'. Schacht agreed that Hitler was 'not satisfied with the Munich agreement at all'. The stem's 'complain about Chamberlain' is therefore fair."
+    },
+    {
+     "claim": "When: a few days after Munich; to whom: his SS men",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/05-02-46.asp",
+     "note": "'a few days after Munich'; 'mostly SS men'. In 1945 Schacht said that he did not remember who they were, 'perhaps ... Bormann, Himmler, and others'."
+    },
+    {
+     "claim": "Schacht headed the national bank then",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hjalmar_Schacht",
+     "note": "President of the Reichsbank to January 20, 1939. Acquitted at Nuremberg on October 1, 1946."
+    },
+    {
+     "claim": "Wrong: 'Made him promise to take no more'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Munich_Agreement",
+     "note": "Not in the testimony. A true thing of another kind: Hitler said in public that he had no more demands to make in Europe, and signed Chamberlain's paper on September 30. The question asks only what Schacht heard, so it is safe. Keep 'What did Hitler say'."
+    },
+    {
+     "claim": "Wrong: 'Held back the best of the land'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Munich_Agreement",
+     "note": "False. The land held the forts and much of the heavy industry, and Schacht reports no such complaint."
+    },
+    {
+     "claim": "Wrong: 'Let Poland take a share of it'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Munich_Agreement",
+     "note": "Not in the testimony. Poland took its piece in October 1938 by its own demand."
+    },
+    {
+     "claim": "Two Czech envoys were held in a hotel under guard until it was settled",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Vojt%C4%9Bch_Mastn%C3%BD",
+     "note": "True in substance, but the doer is missing. Mastny was 'a virtual prisoner' at the Hotel Regina, told by SS men that he was not to leave without their permission. Shirer (https://erenow.org/ww/risefallthirdreich/66.php) says instead that the two were 'coolly ushered into an adjoining room' from 2 to 7 p.m. and saw the British at 10. FIX: 'Hitler's police kept two Czech envoys under guard in a hotel until it was settled.'"
+    },
+    {
+     "claim": "Masarik: 'The atmosphere was oppressive; sentence was about to be passed'",
+     "result": "ok",
+     "source": "https://erenow.org/ww/risefallthirdreich/66.php",
+     "note": "Letter for letter in Shirer. Leger said 'that no answer was required from us, that they regarded the plan as accepted.'"
+    },
+    {
+     "claim": "Three million Germans; four men signed; cheering crowds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Munich_Agreement",
+     "note": "'three million people, mainly ethnic Germans'. The streets were 'so packed with cheering people' (Wikipedia, Neville Chamberlain)."
+    },
+    {
+     "claim": "Hitler had wanted a war that summer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Munich_Agreement",
+     "note": "'Hitler felt cheated of the limited war against the Czechs'."
+    },
+    {
+     "claim": "Poland and Hungary took pieces; Prague in March 1939; the promise to Poland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Neville_Chamberlain",
+     "note": "Teschen in October 1938, the Vienna Award of November 2, Prague on March 15, the pledge on March 31, 1939."
+    }
+   ]
+  },
+  "28ef82b3de": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: 1939",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Invasion_of_Poland",
+     "note": "September 1, 1939; Britain and France on September 3."
+    },
+    {
+     "claim": "Wrong: 1914, 1923, 1961",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Invasion_of_Poland",
+     "note": "All false. None is defensible in Europe. (Asia's war is dated 1937 by some, so 'in Europe' must stay.)"
+    },
+    {
+     "claim": "'Eight days later' and 'two days later'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/20th_century/addsepro.asp",
+     "note": "The pact is dated August 23; Gleiwitz was on the night of August 31; the attack on September 1; the declarations on September 3. Both counts are right."
+    },
+    {
+     "claim": "The secret page divided Poland and shared out the Baltic countries",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/20th_century/addsepro.asp",
+     "note": "Article 2: the line of the rivers 'Narew, Vistula, and San'. 'This protocol shall be treated by both parties as strictly secret.' Signed by Ribbentrop and Molotov in Moscow."
+    },
+    {
+     "claim": "Stem: 'the body of Franciszek Honiok, a farmer the Gestapo had arrested and drugged for the purpose'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Gleiwitz_incident",
+     "note": "THE KILLING IS LEFT OUT. As it stands a body appears and nobody has killed him. Arrested by the Gestapo the day before, drugged by injection, and 'then killed by gunshot wounds' (Wikipedia). The German Wikipedia says that it is still unknown whether the shot or the injection killed him, and calls him a seller of farm machinery (https://de.wikipedia.org/wiki/%C3%9Cberfall_auf_den_Sender_Gleiwitz); an English page says farmer and seller both. Naujocks saw blood and no shot wounds (https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text). FIX: 'They left behind the body of Franciszek Honiok, a local farmer whom the Gestapo had arrested and drugged and the SS then killed, as proof of a Polish attack.' Do not say how he died."
+    },
+    {
+     "claim": "SS men posing as Poles seized the station",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gleiwitz_incident",
+     "note": "Uniforms or plain clothes is disputed, so 'posing as Poles' is the right wording."
+    },
+    {
+     "claim": "Hitler told Germany that Polish soldiers had fired first",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/wwii/gp2.asp",
+     "note": "'This night for the first time Polish regular soldiers fired on our territory.' September 1, 1939. He did not name Gleiwitz."
+    },
+    {
+     "claim": "'Its credibility doesn't matter'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gleiwitz_incident",
+     "note": "August 22, 1939, letter for letter in that translation."
+    },
+    {
+     "claim": "Naujocks told it for the court at Nuremberg",
+     "result": "ok",
+     "source": "https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text",
+     "note": "A sworn paper of November 20, 1945. 'told the story himself' is right; he did not speak in the courtroom."
+    },
+    {
+     "claim": "Context: 'The Americans printed the page in 1948'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Molotov%E2%80%93Ribbentrop_Pact",
+     "note": "NOT THE FIRST PRINTING. The St. Louis Post-Dispatch ran it on its front page on May 22, 1946; the State Department printed it on January 21, 1948. FIX: 'An American newspaper printed the page in 1946 and the American government in 1948, and Moscow did not own to it until December 1989.'"
+    },
+    {
+     "claim": "Moscow did not own to it until December 1989",
+     "result": "ok",
+     "source": "https://histdoc.net/history/1989-12-24%20Resolution%20of%20the%20Congress%20of%20People%27s%20Deputies.html",
+     "note": "December 24, 1989: 'the protocol was factually signed and existed.'"
+    },
+    {
+     "claim": "Stalin's army came in from the east that same month",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1939v01/d438",
+     "note": "September 17, 1939."
+    },
+    {
+     "claim": "France gave in after six weeks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_France",
+     "note": "May 10 to June 22, 1940: 43 days."
+    }
+   ]
+  },
+  "431783dead": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the judgment left Katyn out without a word",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/judwarcr.asp",
+     "note": "LOOKED FOR IN THE JUDGMENT ITSELF. The chapter on war crimes names the airmen of Sagan, the Allied commandos and the Soviet prisoners, and has no Katyn, no Smolensk, no Polish officers and no 11,000. Nor has the part on Goering (https://avalon.law.yale.edu/imt/judgoeri.asp). William Schabas, who read the whole: 'There was no reference to the murder of Polish officers at Katyn in the final judgment ... or in the dissenting opinion of Judge I.T. Nikitchenko' (search extract of his paper of 2015). His own page, opened: 'The judgment is silent on the subject. Even the Soviet judge said nothing in his dissenting opinion.' (https://humanrightsdoctorate.blogspot.com/2011/02/katyn.html). A British minister in 1976: 'The final judgment of the Nuremberg Tribunal made no reference to responsibility for the Katyn massacre.'"
+    },
+    {
+     "claim": "Wrong: guilty; blamed Stalin's police; sent to Poland",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/judwarcr.asp",
+     "note": "All false. NEVER OFFER 'threw the charge out' or 'not proved': Wikipedia says that the American and British judges 'dismissed' it. Schabas says that this is not right, but the choice would be fought over."
+    },
+    {
+     "claim": "The Soviet judge's dissent does not mention Katyn",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/juddiss.asp",
+     "note": "Opened. He dissents on Schacht, Papen, Fritzsche, Hess, the cabinet and the general staff. No Katyn."
+    },
+    {
+     "claim": "The order of March 5, 1940, and who signed",
+     "result": "ok",
+     "source": "https://soviethistory.msu.edu/1943/katyn-forest-massacre/katyn-forest-massacre-texts/order-for-the-katyn-massacre/",
+     "note": "Beria's proposal carries the signatures of Stalin, Voroshilov, Molotov and Mikoyan, with Kalinin and Kaganovich noted. 'approved' and 'Stalin signed it' are both right."
+    },
+    {
+     "claim": "Context: the order called the prisoners \"hardened, irreconcilable enemies of Soviet power\"",
+     "result": "error",
+     "source": "https://soviethistory.msu.edu/1943/katyn-forest-massacre/katyn-forest-massacre-texts/order-for-the-katyn-massacre/",
+     "note": "The words stand only on Grokipedia, which prints two versions of them ('irreconcilable' and 'irremediable'). The translation of the document itself has 'hardened and uncompromising enemies of Soviet authority', and so has the CIA's journal. They are Beria's, in the proposal that Stalin signed. FIX: 'Lavrenti Beria's proposal, which Stalin signed, called the prisoners \"hardened and uncompromising enemies of Soviet authority\".'"
+    },
+    {
+     "claim": "About 22,000 shot; 21,857 by the secret police's count",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Katyn_massacre",
+     "note": "Shelepin's note of March 3, 1959. The proposal asked for 25,700."
+    },
+    {
+     "claim": "More than 4,000 in the graves at Katyn, found in 1943",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Katyn_massacre",
+     "note": "'over 4,000'; announced on April 13, 1943; Moscow's answer came two days later."
+    },
+    {
+     "claim": "July 1946, witnesses for both sides",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/07-01-46.asp",
+     "note": "July 1 and 2, 1946, three witnesses for each side. The charge said that 11,000 men were killed 'in September 1941'."
+    },
+    {
+     "claim": "The papers on the bodies stopped in spring 1940; the Germans came more than a year later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Katyn_massacre",
+     "note": "Papers to April 22, 1940; the Germans took the place in July 1941."
+    },
+    {
+     "claim": "Churchill and Roosevelt's government had been shown evidence and kept it quiet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Katyn_massacre",
+     "note": "O'Malley's report went to Churchill, who wrote that 'we should none of us ever speak a word about it', and to Roosevelt on August 13, 1943. Roosevelt forbade George Earle to publish his. An American general destroyed Van Vliet's."
+    },
+    {
+     "claim": "Moscow blamed the Germans until April 13, 1990",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Katyn_massacre",
+     "note": "TASS on that day named the NKVD. The order itself was released in 1992."
+    }
+   ]
+  },
+  "889a22bf80": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: that his ministers took it for granted",
+     "result": "ok",
+     "source": "https://www.fadedpage.com/books/20191054/20191054.txt",
+     "note": "READ IN THE BOOK, opening of chapter 9, 'The French Agony': the question 'never found a place upon the War Cabinet agenda. It was taken for granted and as a matter of course by these men of all parties in the State, and we were much too busy to waste time upon such unreal, academic issues.' The draft stops at 'State'. RUN IT TO THE END, as the judge asks: the last clause is the strongest. No printed page number is on the site; give the chapter."
+    },
+    {
+     "claim": "Wrong: Halifax had come close to winning",
+     "result": "ok",
+     "source": "https://www.fadedpage.com/books/20191054/20191054.txt",
+     "note": "False. The book tells of the approach to Mussolini and prints Halifax's formula, but says nothing of a quarrel or a near thing."
+    },
+    {
+     "claim": "Wrong: he had first been for asking terms",
+     "result": "ok",
+     "source": "https://www.fadedpage.com/books/20191054/20191054.txt",
+     "note": "False in the book. (In the cabinet he said that he would consider an offer; the book does not say so.)"
+    },
+    {
+     "claim": "Wrong: the king had settled it",
+     "result": "ok",
+     "source": "https://www.fadedpage.com/books/20191054/20191054.txt",
+     "note": "False. The king does not come into it."
+    },
+    {
+     "claim": "Published 1949",
+     "result": "ok",
+     "source": "https://www.fadedpage.com/books/20191054/20191054.txt",
+     "note": "Volume 2, 1949. Wikipedia's page on the crisis says 1948, which is volume 1."
+    },
+    {
+     "claim": "Three days of argument, May 26 to 28; Halifax and Mussolini",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1940_British_war_cabinet_crisis",
+     "note": "Nine meetings. 'The Cabinet's own minutes show' it: https://www.museumofpm.org/articles/the-cabinet-crisis-may-1940/"
+    },
+    {
+     "claim": "Nations which went down fighting rose again",
+     "result": "ok",
+     "source": "https://www.museumofpm.org/articles/the-cabinet-crisis-may-1940/",
+     "note": "In the minutes, in reported speech, so no quotation marks is right."
+    },
+    {
+     "claim": "Perutz thought that Churchill had hidden the quarrel",
+     "result": "ok",
+     "source": "https://nybooks.com/?p=31816",
+     "note": "'In his War Memoirs Churchill generously concealed that battle so as not to embarrass his former colleagues.' March 8, 2001, on Lukacs's Five Days in London."
+    },
+    {
+     "claim": "Some 338,000 men, more than 100,000 French",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dunkirk_evacuation",
+     "note": "338,226. 'more than 100,000 French troops'."
+    },
+    {
+     "claim": "About seven in ten from the harbor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dunkirk_evacuation",
+     "note": "239,555 of 338,226 on Wikipedia (71 in 100); 239,465 on Grokipedia."
+    },
+    {
+     "claim": "Prime minister for two weeks; France signed on June 22",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_France",
+     "note": "May 10 to May 26 is 16 days."
+    }
+   ]
+  },
+  "1ce2923c90": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Kellett asked for the squadron to be sent to fight",
+     "result": "ok",
+     "source": "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Polish-Pilots-the-Battle-of-Britain",
+     "note": "He called Fighter Command that evening: 'Under the circumstances, sir, I do think we might call them operational.' Wikipedia: 'After S/L Kellett's personal recommendation, the squadron was declared operational next day'."
+    },
+    {
+     "claim": "Wrong: moved to a British squadron; held back; taken off flying",
+     "result": "ok",
+     "source": "https://www.rafmuseum.org.uk/blog/poles-and-czechoslovaks-in-the-battle-of-britain/",
+     "note": "All false. He was 'reprimanded for his indiscipline and then congratulated on his success'. NEVER OFFER a scolding."
+    },
+    {
+     "claim": "Paszkiewicz called and got no answer, left his place, and shot one down",
+     "result": "ok",
+     "source": "https://www.rafmuseum.org.uk/blog/poles-and-czechoslovaks-in-the-battle-of-britain/",
+     "note": "'on receiving no reply, he broke formation and promptly shot down a Messerschmitt Me 110.' Wikipedia and Historic UK share the kill with a British pilot, Wicks of 56 Squadron. A line in the context would be fair: 'a British pilot shared the kill'."
+    },
+    {
+     "claim": "Dowding doubted them; few spoke English",
+     "result": "ok",
+     "source": "https://www.rafmuseum.org.uk/blog/poles-and-czechoslovaks-in-the-battle-of-britain/",
+     "note": "He 'had misgivings about employing them as he doubted their commitment'. 'Most Poles lacked proficiency in English' (Grokipedia)."
+    },
+    {
+     "claim": "Eight days before the Blitz",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Blitz",
+     "note": "August 30 to September 7."
+    },
+    {
+     "claim": "126 claimed in 42 days; later counts from 44 to about 79",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/No._303_Squadron_RAF",
+     "note": "44 (Deighton), 55 to 60 (Cynk), 58.8 (Kutzner), 75 (the page's lead), 79 (RAF Museum)."
+    },
+    {
+     "claim": "Best of the squadrons that flew Hurricanes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/No._303_Squadron_RAF",
+     "note": "'the best Hurricane-equipped one', which the page keeps even at 44."
+    },
+    {
+     "claim": "145 Poles; 'their unsurpassed gallantry'",
+     "result": "ok",
+     "source": "https://www.rafmuseum.org.uk/blog/poles-and-czechoslovaks-in-the-battle-of-britain/",
+     "note": "Both on the page. He wrote that without them 'I hesitate to say that the outcome of the Battle would have been the same.'"
+    },
+    {
+     "claim": "56 of the next 57 days and nights; more than 40,000 dead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Blitz",
+     "note": "Letter for letter; 40,000 to 43,000."
+    }
+   ]
+  },
+  "6f9fa5563e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'An order sent to his northern army on September 29'",
+     "result": "error",
+     "source": "https://nuremberg.law.harvard.edu/transcripts/7?seq=9564",
+     "note": "WRONG RECEIVER. The paper is a letter of the NAVAL staff (SKL Ia 1601/41, 'The Future of the City of Petersburg') to the navy's own Group North, under Admiral Carls. At Nuremberg: 'a report by the SKL dated the 29th of September 1941, addressed to the Group North', 'meant solely and exclusively for Group North'; the witness calls Carls 'Commander in Chief of Group North'. TASS also calls it the navy's. Wikipedia's 'sent to Army Group North' is a mix-up. FIX: 'On September 29 the staff of Hitler's navy passed his decision on to its admiral in the Baltic Sea. If the city offered to surrender, the letter said, the offer must be turned down. What reason did the letter give?'"
+    },
+    {
+     "claim": "KEY: Germany would have to feed the city's people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Leningrad",
+     "note": "'Following the city's encirclement, requests for surrender negotiations shall be denied, since the problem of relocating and feeding the population cannot and should not be solved by us.' The Soviet prosecutor's summary has the refusal too (https://nuremberg.law.harvard.edu/transcripts/7?seq=4842)."
+    },
+    {
+     "claim": "Every other reason in the paper",
+     "result": "ok",
+     "source": "https://phdn.org/archives/holocaust-history.org/works/imt/imtnew/02/htm/t066.htm",
+     "note": "READ AS WHOLE AS IT IS PRINTED (the American prosecutor's reading). For wiping the city out: it 'will have no further interest after Soviet Russia is destroyed', and Finland did not want it on her new border. The navy's wish to spare the docks is refused. 'we are not interested in preserving even a part of the population'. For turning down a surrender: the housing and feeding of the people, and nothing else. NEVER OFFER Finland's wish, or that the city was of no use."
+    },
+    {
+     "claim": "Wrong: its leaders not to be trusted; it tied down Stalin's best troops; too few men to guard it",
+     "result": "ok",
+     "source": "https://phdn.org/archives/holocaust-history.org/works/imt/imtnew/02/htm/t066.htm",
+     "note": "None is in the paper. NEVER OFFER soldiers' lives, mines or sickness: Jodl's order of October 7 to the army gives the first."
+    },
+    {
+     "claim": "Hitler had decided to wipe it from the earth",
+     "result": "ok",
+     "source": "https://phdn.org/archives/holocaust-history.org/works/imt/imtnew/02/htm/t066.htm",
+     "note": "'The Fuehrer has decided to erase Petersburg from the face of the earth.'"
+    },
+    {
+     "claim": "More than three million men; German and Finnish troops",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Operation_Barbarossa",
+     "note": "3.8 million on Wikipedia, more than 3.5 on Grokipedia. Finland closed the north; it refused to shell the city."
+    },
+    {
+     "claim": "872 days",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Leningrad",
+     "note": "September 8, 1941, to January 27, 1944."
+    },
+    {
+     "claim": "Context: 'in the first winter people had 125 grams of bread a day'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Effect_of_the_siege_of_Leningrad_on_the_city",
+     "note": "TOO FLAT. '250 grams daily for manual workers and 125 grams for other civilians', after the cut of November 1941. FIX: 'in the worst weeks of the first winter everyone but the manual workers had 125 grams of bread a day'."
+    },
+    {
+     "claim": "Half of it sawdust and other filler",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Leningrad",
+     "note": "50 to 60 percent."
+    },
+    {
+     "claim": "632,253 by the Soviet count; later 800,000 to 1.5 million",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siege_of_Leningrad",
+     "note": "Both, with those owners."
+    },
+    {
+     "claim": "About three million Soviet prisoners starved or shot",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/German_atrocities_committed_against_Soviet_prisoners_of_war",
+     "note": "2.8 to 3.3 million: Pohl, Hartmann, Streit."
+    },
+    {
+     "claim": "Some 27 million Soviet dead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/World_War_II_casualties_of_the_Soviet_Union",
+     "note": "26.6 million: Andreev, Darski and Kharkova, published by the Academy in 1993. It is an estimate and not a count, so write 'by the estimate of'."
+    },
+    {
+     "claim": "Stalin's note: 'This is no source but a disinformer.'",
+     "result": "ok",
+     "source": "https://erenow.org/biographies/stalinthecourtoftheredtsar/34.php",
+     "note": "Letter for letter in Montefiore; the Russian at https://theins.ru/parafraz/237393. The report is dated June 17, five days before the attack; Montefiore says June 16. The oath left out is a cut that changes nothing."
+    }
+   ]
+  },
+  "0ceb81a781": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: it had died so that Germany might live",
+     "result": "ok",
+     "source": "https://erenow.org/ww/stalingrad/24.php",
+     "note": "Beevor: 'They died so that Germany might live.' The radio announcement of February 3, 1943."
+    },
+    {
+     "claim": "Wrong: given up against orders; fought its way out; still holding part of the city",
+     "result": "ok",
+     "source": "https://erenow.org/ww/stalingrad/24.php",
+     "note": "None is in it. It says that the battle has ended and that the army 'has been annihilated by the overwhelming superiority of enemy numbers'. Beevor prints it with cuts; the whole German text was not found on a page that would open."
+    },
+    {
+     "claim": "The report praised Paulus and left out the prisoners",
+     "result": "ok",
+     "source": "https://erenow.org/ww/stalingrad/24.php",
+     "note": "'under the exemplary leadership of Field Marshal Paulus'. No announcement spoke of the 91,000 whom Moscow had already named, and more people than usual tuned in to foreign stations."
+    },
+    {
+     "claim": "Field marshal on January 30; no German one had ever surrendered; gave up the next day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Friedrich_Paulus",
+     "note": "'no known record of a Prussian or German field marshal ever having surrendered'."
+    },
+    {
+     "claim": "The last on February 2; about 91,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
+     "note": "Both."
+    },
+    {
+     "claim": "500 tons promised, about 117 came",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Stalingrad",
+     "note": "117 on Grokipedia, 105 on Wikipedia. Write 'little more than 100' and both hold."
+    },
+    {
+     "claim": "5,000 to 6,000 came home; Paulus turned against Hitler in 1944",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Stalingrad",
+     "note": "Both."
+    },
+    {
+     "claim": "Overmans: more than half of 5.3 million in the east before 1945",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/German_casualties_in_World_War_II",
+     "note": "2,742,909 of 5,318,531: 52 in 100."
+    }
+   ]
+  },
+  "3be9458129": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: June 6, 1944",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Normandy_landings",
+     "note": "Yes."
+    },
+    {
+     "claim": "Wrong: June 28, 1914; November 11, 1918; November 9, 1989",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Normandy_landings",
+     "note": "The murder at Sarajevo, the armistice, and the opening of the Berlin Wall. All three dates are right and all are plainly not D-Day."
+    },
+    {
+     "claim": "Eisenhower's words",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/2004/summer/ike-two-d-day-messages",
+     "note": "'If any blame or fault attaches to the attempt it is mine alone.' It is the last sentence. 'of June 5, 1944, but misdated July 5.'"
+    },
+    {
+     "claim": "He put it in his wallet and found it weeks later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/June_6,_1944_order_of_the_day",
+     "note": "Found on July 11 and shown to Harry Butcher (search extract)."
+    },
+    {
+     "claim": "The false army under Patton, across from Calais",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Operation_Fortitude",
+     "note": "'the fictitious First United States Army Group (FUSAG) under General George S. Patton'. 'Over 200 inflatable tanks'. Wikipedia: mostly 'false wireless traffic' and double agents, as the context says."
+    },
+    {
+     "claim": "Hitler kept troops at Calais for weeks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Operation_Fortitude",
+     "note": "About seven weeks."
+    },
+    {
+     "claim": "Context: 'The Germans thought more of Patton than of any other Allied commander'",
+     "result": "uncertain",
+     "source": "https://warontherocks.com/2014/08/warchives-the-myth-of-germanys-obsession-with-patton/",
+     "note": "DISPUTED. Wikipedia says so. Harry Yeide, who read the German records, calls it a myth: they took little note of Patton before August 1944. FIX: cut the sentence, or 'The Allies believed that the Germans feared Patton most.'"
+    },
+    {
+     "claim": "The slapping, 1943",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/George_S._Patton_slapping_incidents",
+     "note": "August 3 and 10. Eisenhower pressed him to apologize."
+    },
+    {
+     "claim": "The Elbe, April 25, 1945",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elbe_Day",
+     "note": "At Torgau."
+    }
+   ]
+  },
+  "a85667819a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the fighters had already left the city",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1944Quebec/d121",
+     "note": "READ WHOLE, September 5, 1944: 'the fighting Poles have departed from Warsaw and that the Germans are now in full control'; relief 'has therefore unfortunately been solved by delay and by German action and there now appears to be nothing we can do to assist them.' He gives no other reason."
+    },
+    {
+     "claim": "Wrong: Stalin had promised to send help himself",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1944Quebec/d121",
+     "note": "Not in the telegram. Stalin did write on August 22 that the Red Army was 'not sparing its efforts' to free Warsaw, so the stem must go on asking for the reason in THIS answer."
+    },
+    {
+     "claim": "Wrong: the planes were needed over France; a truce",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1944Quebec/d121",
+     "note": "Not in it."
+    },
+    {
+     "claim": "Roosevelt's earlier answer (August 26)",
+     "result": "ok",
+     "source": "https://warsawuprising.org/doc/Roosevelt_Churchill_Stalin.htm",
+     "note": "A page with that text gives other reasons: no supply without Soviet airfields, and 'I do not consider it advantageous to the long range general war prospect'. The site heads it August 24 and its own list says August 26. NEVER OFFER anything about Stalin's goodwill or the wider war."
+    },
+    {
+     "claim": "Churchill on September 4",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1944Quebec/d119",
+     "note": "'landing if necessary on Russian airfields without their formal consent'."
+    },
+    {
+     "claim": "Stalin: 'group of criminals'",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1944v03/d1271",
+     "note": "'the group of criminals, who have embarked on the Warsaw adventure in order to seize power.'"
+    },
+    {
+     "claim": "Himmler's men shot tens of thousands; 150,000 to 200,000 civilians died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Warsaw_Uprising",
+     "note": "20,000 to 50,000 in Wola and Ochota on Wikipedia; the total is right."
+    },
+    {
+     "claim": "Himmler: the city 'must completely disappear from the surface of the earth'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Warsaw_Uprising",
+     "note": "Letter for letter, to SS officers on October 17, 1944, after the rising. It goes on 'and serve only as a transport station for the Wehrmacht', which changes nothing."
+    },
+    {
+     "claim": "One American flight; about 20 of 100 tons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Warsaw_Uprising",
+     "note": "September 18, 1944, 107 bombers."
+    },
+    {
+     "claim": "Glantz, and the others",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Warsaw_Uprising",
+     "note": "'simply unable to extend effective support to the uprising, which began too early'. The page also says that 'Polish and Western historians agree' that Stalin halted. Both sides stand in the context."
+    }
+   ]
+  },
+  "6bcf6ce2b9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the Allies would need the houses themselves",
+     "result": "ok",
+     "source": "https://winstonchurchill.org/publications/finest-hour/finest-hour-127/education-bombing-germany-again/",
+     "note": "READ WHOLE. April 1: 'If we come into control of an entirely ruined land, there will be a great shortage of accommodation for ourselves and our Allies; and we shall be unable to get housing materials out of Germany for our own needs because some temporary provision would have to be made for the Germans themselves. We must see to it that our attacks do not do more harm to ourselves in the long run than they do to the enemy's immediate war effort.'"
+    },
+    {
+     "claim": "Wrong: the war on Japan; ready to give up; airmen lost",
+     "result": "ok",
+     "source": "https://winstonchurchill.org/publications/finest-hour/finest-hour-127/education-bombing-germany-again/",
+     "note": "None is in it. NEVER OFFER housing materials, the cost to ourselves, or oil targets."
+    },
+    {
+     "claim": "The note of March 28",
+     "result": "ok",
+     "source": "https://winstonchurchill.org/publications/finest-hour/finest-hour-127/education-bombing-germany-again/",
+     "note": "Letter for letter: 'simply for the sake of increasing the terror, though under other pretexts, should be reviewed.' IT WENT ON to the ruined land and the housing materials too, so the reason was not new on April 1; the shortage of 'accommodation' was. The context's 'he now wrote' may stand with: 'His first note had spoken of the ruined land as well.'"
+    },
+    {
+     "claim": "The air force objected, and he took the note back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bombing_of_Dresden",
+     "note": "Portal and Harris. Portal drafted the second note, and Churchill signed it."
+    },
+    {
+     "claim": "Harris: 'a mass of munitions works'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bombing_of_Dresden",
+     "note": "His, March 29, 1945: 'Actually Dresden was a mass of munitions works, an intact government centre, and a key transportation point to the East.'"
+    },
+    {
+     "claim": "Harris: 'the bones of one British Grenadier'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Bombing_of_Dresden",
+     "note": "Letter for letter his, but HIS ARGUMENT IS LEFT OUT, and this is an OPEN question. In the same letter such attacks 'are strategically justified in so far as they tend to shorten the war and preserve the lives of Allied soldiers.' FIX: put that sentence in, before the Grenadier or in its place."
+    },
+    {
+     "claim": "Who asked for Dresden",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Bombing_of_Dresden",
+     "note": "The question shows Churchill only as the doubter. On January 26, 1945, he had asked whether Berlin 'and no doubt other large cities in east Germany, should not now be considered especially attractive targets'. A line in the context is fair to all."
+    },
+    {
+     "claim": "Bishop Bell",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Speech_Opposing_Area_Bombing",
+     "note": "House of Lords, February 9, 1944, letter for letter."
+    },
+    {
+     "claim": "37,000 in Hamburg; up to 25,000 in Dresden",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bombing_of_Hamburg_in_World_War_II",
+     "note": "34,000 to 40,000, with 37,000 most accepted; 22,700 to 25,000 by the commission of 2010."
+    },
+    {
+     "claim": "20,204 and the added zero",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bombing_of_Dresden",
+     "note": "The police order of March 22, 1945. Taylor: 'doctored with an extra zero', 202,040."
+    },
+    {
+     "claim": "Five weeks before Berlin fell",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Berlin",
+     "note": "March 28 to May 2."
+    }
+   ]
+  }
+ },
+ "unit_notes": "THREE ERRORS, THREE UNCERTAIN, FOUR OK. EVERY KEY IS TRUE. ERRORS: (1) 6f9fa5563e: the order of September 29, 1941 went from Hitler's NAVAL staff to the navy's Group North under Admiral Carls, and not to his northern army; Wikipedia has it wrong and the Nuremberg transcript has it right. The bread is too flat as well: 125 grams was for everyone but the manual workers, who had 250. (2) 28ef82b3de: the stem lays down Honiok's body and never says that anyone killed him; and an American newspaper printed the secret page in May 1946, before the government did in 1948. (3) 431783dead: 'hardened, irreconcilable enemies of Soviet power' is Grokipedia's; the document in translation has 'hardened and uncompromising enemies of Soviet authority', and it is Beria's proposal that says it. UNCERTAIN: 5ad2855232 (say who held the Czech envoys: Hitler's police); 3be9458129 (the Germans' high opinion of Patton is disputed: cut it); 6bcf6ce2b9 (OPEN, and it leaned: Harris's argument was missing, and so was Churchill's own request of January 26, 1945 for blows at the cities of eastern Germany). KATYN AT NUREMBERG: settled. The judgment's chapters on war crimes and on Goering were opened, and the Soviet judge's dissent: no Katyn in any of them. Schabas and a British minister say the same of the whole. JUDGE'S NEW WORDS, each checked. Q1: appeasement and 'Prague, the Czech capital': right. Q2: 'the Molotov-Ribbentrop Pact': right. Q3 (the graves). The key is right: papers ran to April 22, 1940, none later than that spring. July 1941 is right. ERROR IN A WRONG CHOICE: 'Soviet bullets with the stamp of 1939' must go, for Grokipedia says that 'Soviet-made ammunition' was found in the graves beside the German; use 'A list of the dead that Stalin's police had made'. The lists existed, but in Moscow. 'A copy of the order' and 'The body of one of Stalin's policemen' are on no page: false. NEVER OFFER young trees on the graves, Soviet newspapers, rope or bayonet wounds. 'The bullets were German-made' should be 'most of the bullets'. 'Moscow made much of that': right. Q4: Churchill's sentence run to its end is letter for letter. 'That Dunkirk had made up his mind for him' is clear to use: in chapter 5 he told his ministers, 'Of course, whatever happens at Dunkirk, we shall fight on', which says the opposite. Q5 (Kent). The key is right. HIS SENTENCE IS CUT BEFORE ITS POINT: 'All I knew about the Polish Air Force was that it had only lasted about three days against the Luftwaffe and I had no reason to suppose that they would shine any more brightly operating from England.' Print it all (RAF Museum, Historic UK; his book One of the Few was not opened). Canadian, a flight commander: right. The three wrong choices are in neither page. 'It was German propaganda, for Poland's airmen had fought on for weeks': right, but Poland did lose about 70 in 100 of its planes in the campaign. The three days are Kent's belief, so the key must keep 'that he had known'. Q6 (the ice road). The key is right: 271,000 of 356,000 tons over the ice were food. Sleighs on November 19, trucks on November 22, 554,186 people out from January 22 to April 15, German guns and planes on the road: all on Wikipedia. Ships did carry food until the lake froze and again in spring, and planes carried some, so 'most' and 'that winter' must both stay. No page gave the tons by air. THE STEM REPEATS THE ERROR: write 'A letter of September 29 from the staff of his navy said that any offer to surrender must be refused, since ...'. 'for everyone but the manual workers' is right. Q7: the three new choices are false: Paulus is praised, the battle 'has ended', the army is 'annihilated'. Goebbels's stop on the prisoners' postcards is in Beevor, from a diary entry of December 17, 1942: right, but it came before the surrender. Do not add that the regime let people think that the generals had betrayed Hitler: Beevor does say so, and it would trouble 'betrayed by its field marshal'. Q10: Harris's sentence is letter for letter and his. No railroads, harbors or Japan in the note: right. 'Churchill took the note back' after Portal and Harris had objected: right. R1 AS THE JUDGE HAS IT: USABLE. Right: March 28, Erfurt-Leipzig-Dresden, 'allot secondary forces in the direction of Berlin', Churchill's 'Berlin remains of high strategic importance' (March 31), 37 miles, 2.3 or 2.5 million men, April 16, April 30, May 2, May 8. '81,000 dead' should be 'about 81,000 dead or missing'. 'Leave it for Eisenhower to take' and the other two are false. NEVER OFFER a date in May. 'It was a lie' is the bank's own verdict: write 'He did not mean it' or let the race tell it. The text of Stalin's reply was read only as historians quote it. RESERVES AS WRITTEN. R1: key right; the judge's version is better. R2 (Moscow's note): USABLE WITH TWO CHANGES. Read whole: it says that Poland had become a place that 'may constitute a threat' to the Soviet Union, so 'To guard the road to Moscow from Hitler' is half right and must go; and it promises 'to extricate the Polish people from the ill-fated war', so never offer peace for the Poles. New wrong choices: 'To hold the land until Poland could vote', 'To punish Poland for breaking a treaty'. The note does not speak of stolen land, so that choice is false here. R3: true (71 in 100 from the harbor), but the draft's context gives it. R4: true (Taylor), but it guesses itself, and the draft's context gives it. R5: true (August 3 and 10, 1943; 11 months without an army in battle); the context of the D-Day question gives it. 'Insulted the British commander to reporters' is false for 1943. FACT SHEET TO MEND: F2 (Shirer's room and Wikipedia's hotel do not agree on the afternoon), F8 (May 22, 1946), F10 (how Honiok died is not settled), F14 (the quotation), F33 (the navy's letter), F34 (workers had 250), F46 (Patton), F57 (the first note gave the housing materials too), F59 (Harris's argument). NOT OPENED, OR ONLY IN EXTRACT: Schabas's paper of 2015, the full German text of the radio report of February 3, 1943, Naujocks's sworn paper beyond a search extract, the Imperial War Museum's pages (closed to the tool), TASS on the letter of September 29, Hitler's letter in the German, Eisenhower's wallet (search extract), Yeide's book (his own article was opened)."
+}
