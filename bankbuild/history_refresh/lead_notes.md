@@ -588,3 +588,24 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   'A war to drive the French back out'. The squeal line 'by that man's account'. The men of the Aventine 'said', not
   'sworn'. ADD R1 (the second law of 1935: citizenship) as the eleventh if the judge finds it fair, for it is the
   core of the Nuremberg Laws; then the context of the last question must not give its key.
+- `lenin-and-the-russian-revolution`, after the judge: take both rewrites (the poorest peasants for the dead choice at
+  Penza; the officers' families, with the three out of four in the stem), the two small changes that put Father
+  Gapon and Kerensky in stems, and ADD R1 as the judge rewrote it (the village, 'in most of Russia'). First
+  substitute: the petition of 1905. Card, sourced in facts.md: why the tsar's wife trusted Rasputin, and the peace
+  of Brest-Litovsk (what Lenin gave up, and when), which stands nowhere in the bank.
+- `mussolini-and-hitler-take-power`, after the judge: take the four rewrites (Mussolini's dare; the League's loans as a
+  rival; 'Banned the sale of arms to him'; Guernica turned round, with Franco's lie as the key) and ADD R1 (the
+  law on citizenship), with the context of November 1938 mended so that it does not give the key. First
+  substitute: the vote of November 1932. 'Weimar Republic' into the first stem. Card: every other party in Germany
+  gone within six months.
+- `the-war-against-hitler`, after the judge: take the five rewrites (Katyn by what the graves held; what Kent knew of
+  Poland's air force; how Leningrad's food came, with the order's reason told in the stem; four proclamations;
+  three things that the Allies would need) and ADD the drive for Berlin with Hitler's death and V-E Day in its
+  context. Dresden: Harris gets his argument, the Grenadier goes, Bell stands beside him. First substitute:
+  Moscow's note of September 17, 1939. The Molotov-Ribbentrop Pact by name in the stem on 1939. Card: France's fall
+  in six weeks, Blitzkrieg, Vichy and de Gaulle, Lend-Lease, the peoples Stalin deported, most of the German army
+  destroyed in the east, and ONE plain clause, with its doer and no detail, that Red Army soldiers raped great
+  numbers of women on the way to Berlin (the old bank's cards use the plain word too).
+- FOR THE FINAL REPORT (another bank, not mine to change): the economics question `cf6e46d0fd` says that the Reichsbank
+  printed to pay the reparations; history's Ruhr question says, by the record, that the payments had been stopped
+  and the presses paid the Ruhr's wages and the government's other bills.
