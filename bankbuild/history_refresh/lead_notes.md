@@ -371,3 +371,15 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   Unruh's count (R1) may take the place of the weakest question if the judge says so. The law of 1851 was
   Congress's, not California's. Card: Lincoln's spot, Grant's words, the nine years, Trist, Brannan, the
   trails' dead with both counts, Burnett's words, how the last of the Donner Party lived in one clause.
+- `slavery-and-the-abolitionists`, after the judge: the wash pot takes Lovejoy's place (he goes into
+  Garrison's context and on the card with John Brown's vow); the gag rule as the judge rewrote it; "at once"
+  in Garrison's stem. If one falls, Northup turned round (why Birch went free) comes in. Card: a day's work in
+  the cotton in a witness's words, and an answer to Calhoun.
+- `texas-mexico-and-the-trails-west`, after the judge: take the three flips (Seguín's account, Polk's other
+  grievance, who paid the tax of 1852) and Unruh's count keyed on cholera in the Donner question's place. If
+  one falls, how Texas was brought in (R3, as the judge mended it) comes in.
+- `the-civil-war-to-gettysburg`, after the judge: take the two mends, and ADD THE CONFEDERATE DRAFT LAW of
+  October 1862 (one white man for every twenty slaves) as the eleventh, every word sourced; "borrow it" is the
+  fallback. The Vicksburg context says that Lee had lost at Gettysburg the day before. The people whom Lee's
+  army seized in Pennsylvania stay in a context and on the card. Card: the turning point, how the South hoped
+  to win, rifles, rails and the telegraph, Fredericksburg.
