@@ -428,3 +428,9 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   companies that the trusts undersold pressed for the law of 1890: say both. 'A packed jury' is the
   petitioners' charge, which Altgeld upheld. No state set a lowest wage for PRIVATE employers until 1912.
   DiLorenzo's trade-by-trade figures (F12) stay off the card.
+- `the-progressives-and-the-farmers-revolt`, after the fact-check: take its mends (Cleveland BACK in the White
+  House; The Jungle PUBLISHED as a book in 1906; the 46 deadlocks count Delaware's too). Trotter: 'a benefit' is
+  given as the newspapers' report, 'by his own account he pointed the group to the door', and the wrong choice
+  'A mistake that he would correct' goes. The Garfield question (tycoons-and-workers, judge.json, c32860df6b) is
+  to come in here: nothing in it is open. This unit names the Sherman Act in its Northern Securities stem, so
+  that wrong choice wants another real law of those years. No unit over eleven: the weakest of the eleven leaves.

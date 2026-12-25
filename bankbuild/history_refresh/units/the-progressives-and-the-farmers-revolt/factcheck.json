@@ -1,0 +1,589 @@
+{
+ "unit": "the-progressives-and-the-farmers-revolt",
+ "questions": {
+  "102292bdd9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the platform blamed too little money",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/populist-party-platform-1892",
+     "note": "'the existing currency supply is wholly inadequate to make this exchange; the results are falling prices, the formation of combines and rings, the impoverishment of the producing class.' The quotation in the context is exact as far as it goes. Its other money line: 'the supply of currency is purposely abridged to fatten usurers'."
+    },
+    {
+     "claim": "Wrong: high charges on the railroads",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/populist-party-platform-1892",
+     "note": "Read for this point on two copies of the platform (also en.wikisource.org/wiki/Omaha_Platform). It attacks the railroad corporations ('will either own the people or the people must own the railroads') and asks for government ownership, but it never speaks of rates or charges and never ties railroads to falling prices. So there is no second right answer. Farmers did complain of the rates elsewhere, so the stem must keep 'Its platform'."
+    },
+    {
+     "claim": "Wrong: cheap grain from Russia; too few buyers in the cities",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Omaha_Platform",
+     "note": "Neither is in the platform. (Grokipedia's own account of the price fall does name Russia and Argentina, so again the stem must ask what the PLATFORM blamed.)"
+    },
+    {
+     "claim": "Wheat about a dollar a bushel in the 1870s, about half that by 1894",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Farmers'_Alliance",
+     "note": "About $1.07 on average for 1870 to 1881; 82 cents in 1890, 49 cents in 1894. Second page: grokipedia.com/page/People's_Party_(United_States) ('to $0.49 by 1894'). The Britannica of 1911 has $1.05 for the decade 1870 to 1880, seen in a search extract."
+    },
+    {
+     "claim": "More land, machines and railroads brought more crops to market, so prices fell; a debt stayed the same",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Farmers'_Alliance",
+     "note": "'This stemmed primarily from rapid increases in supply.' Settled economics, facts only checked."
+    },
+    {
+     "claim": "Omaha, July 1892: income tax, senators elected by the people, government railroads",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Omaha_Platform",
+     "note": "July 4, 1892. The election of senators is in the resolutions passed with the platform, and the stem says 'the party called for', which covers it."
+    },
+    {
+     "claim": "Context: paper and silver money grew by about three-quarters, 1879 to 1894",
+     "result": "ok",
+     "source": "https://fee.org/articles/the-silver-panic/",
+     "note": "The figure is A. D. Noyes's, a financial editor of the time, in the Political Science Quarterly: silver dollars and Treasury notes 'have actually increased the country's silver and paper circulation, between 1879 and 1894, by seventy-five percent' (quoted by Lawrence Reed). It is the right thing counted: silver and paper, gold left out. The Treasury's own table by kind of money was not reached. In the same direction, Noyes's Thirty Years of American Finance has the Secretary of the Treasury reporting in 1889 a rise of 74 percent in the currency since 1878."
+    },
+    {
+     "claim": "Context: what a farmer bought got cheaper too; the party wanted silver coined freely",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/the-economics-of-american-farm-unrest-1865-1900/",
+     "note": "'Farm prices were falling, along with the prices of most other goods during this period.'"
+    }
+   ]
+  },
+  "e706b9483b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "STEM: Cleveland 'had been president for about two months' in May 1893",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Grover_Cleveland",
+     "note": "He had already served a full term, March 4, 1885, to March 4, 1889. His second began on March 4, 1893. FIX: 'Grover Cleveland had been back in the White House for about two months when the stock market crashed in May 1893.'"
+    },
+    {
+     "claim": "KEY: the law had the government buy silver every month",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/special-session-message-0",
+     "note": "Cleveland, August 8, 1893: 'I believe these things are principally chargeable to Congressional legislation touching the purchase and coinage of silver by the General Government.' He names the law: 'a statute passed on the 14th day of July, 1890'. 4,500,000 ounces a month. 'Chiefly' in the stem matches 'principally'. It was a written message, so 'told the members' is fair."
+    },
+    {
+     "claim": "Wrong: raise the tax on foreign goods; pay pensions to more old soldiers; sue companies that ran a whole trade",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/51st_United_States_Congress",
+     "note": "All of 1890 and all under Harrison: McKinley Tariff October 1, Dependent Pension Act June 27, Sherman Antitrust Act July 2. The message blames none of them, so 'the other three laws were real ones of 1890 too' is right."
+    },
+    {
+     "claim": "Stock market crash in May 1893",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Panic_of_1893",
+     "note": "May 5."
+    },
+    {
+     "claim": "More than 500 banks failed or shut their doors that year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panic_of_1893",
+     "note": "'over 500 banks closed'; Grokipedia has about 575 suspended (Bradstreet's). Noyes's lists add up to over 580."
+    },
+    {
+     "claim": "Great railroads went bankrupt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panic_of_1893",
+     "note": "The Philadelphia and Reading, the Northern Pacific, the Union Pacific, and the Atchison, Topeka and Santa Fe."
+    },
+    {
+     "claim": "By 1894 more than one worker in ten had no job",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panic_of_1893",
+     "note": "12.3 percent (Romer) or 18.4 (Lebergott). True by either count."
+    },
+    {
+     "claim": "Congress called back in August; Harrison president in 1890",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grover_Cleveland",
+     "note": "Special session from August 7, 1893."
+    },
+    {
+     "claim": "Context: $54 million of notes put out and $49 million paid in gold, in 14 months",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/special-session-message-0",
+     "note": "Between May 1, 1892, and July 15, 1893 (fourteen and a half months): 'a little more than $54,000,000' and 'about $49,000,000 were paid by the Treasury in gold for the redemption of such notes'. By Cleveland's own figures."
+    },
+    {
+     "claim": "Context: savers and foreign lenders pulled their money out; the buying ended that fall",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/special-session-message-0",
+     "note": "He describes 'frightened depositors', hoarding, and foreign investors who would not buy American securities. Repeal signed November 1, 1893."
+    }
+   ]
+  },
+  "c56c77875f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Bryan would ride in a cheaper car than his",
+     "result": "ok",
+     "source": "https://www.rbhayes.org/hayes/the-view-from-the-front-porch-william-mckinley-and-the-campaign-of-1896/",
+     "note": "'If I took a whole train, Bryan would take a sleeper; if I took a sleeper, Bryan would take a chair car; if I took a chair car, he would ride a freight train.' Then: 'I can't outdo him, and I am not going to try.' The page is a Hayes Lecture of 2001 by H. Wayne Morgan, McKinley's biographer; McKinley said it to anxious visitors in Canton. The first print source of the words was not found."
+    },
+    {
+     "claim": "Wrong: a longer train; twice as many speeches; follow him from town to town",
+     "result": "ok",
+     "source": "https://www.rbhayes.org/hayes/the-view-from-the-front-porch-william-mckinley-and-the-campaign-of-1896/",
+     "note": "None is in his words. He did fear Bryan's speaking ('I might just as well put up a trapeze on my front lawn'), but he never spoke of the number of speeches."
+    },
+    {
+     "claim": "Bryan ran for both the Democrats and the Populists; 18,000 miles; about 600 speeches",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Jennings_Bryan_1896_presidential_campaign",
+     "note": "Some 600 speeches in 27 states."
+    },
+    {
+     "claim": "McKinley on his porch in Canton, Ohio; about 750,000 people; cheap railroad tickets",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/front-porch-campaign",
+     "note": "Low excursion rates; a hostile paper joked that the trip was 'cheaper than staying at home'. 750,000: the Hayes Lecture and Wikipedia."
+    },
+    {
+     "claim": "His friends begged him to go out on the road",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_McKinley_1896_presidential_campaign",
+     "note": "Hanna 'urged his candidate to hit the road'."
+    },
+    {
+     "claim": "Context: he read each group's speech first and wrote his answer; he won",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/front-porch-campaign",
+     "note": "Each speaker sent his remarks ahead, and McKinley 'approved and occasionally edited' them."
+    },
+    {
+     "claim": "Context: the People's Party tied itself to Bryan and soon fell apart",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/People's_Party_(United_States)",
+     "note": "0.36 percent of the vote in 1900; the national party ended in 1909."
+    }
+   ]
+  },
+  "b2b2cb1781": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a rival in business",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northern_Securities_Company",
+     "note": "Roosevelt: 'Mr. Morgan could not help regarding me as a big rival operator who either intended to ruin all his interests or could be induced to come to an agreement to ruin none.' Wikipedia cites Nomi Prins (2014); American Heritage (americanheritage.com/node/51642) has 'a big rival operator' too. The words are Roosevelt's own later telling; no page from the time was reached, and Morgan left no account that we found."
+    },
+    {
+     "claim": "Wrong: a clerk who took orders; a boy in a man's job; an enemy of all wealth",
+     "result": "ok",
+     "source": "https://americanheritage.com/node/51642",
+     "note": "None is in Roosevelt's words. American Heritage's own author calls him 'the brash young man', but that is not Roosevelt's report of Morgan."
+    },
+    {
+     "claim": "Context: 'Send your man to my man and they can fix it up'; Knox: 'we want to stop it'",
+     "result": "ok",
+     "source": "https://www.trlibrary.com/tr/presidency/trust-busting",
+     "note": "The Roosevelt library gives it as 'per Roosevelt's account'. Full: 'We don't want to fix it up, we want to stop it.' Quote Knox without the capital: '\"we want to stop it.\"'"
+    },
+    {
+     "claim": "Czolgosz, September 1901; Roosevelt president at 42, the youngest until then; suit five months later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Northern_Securities_Company",
+     "note": "Suit announced February 19, 1902. 42 years and 322 days on September 14, 1901, still the record: guinnessworldrecords.com/world-records/460137-youngest-us-president-to-assume-office. Czolgosz and the date, September 6: grokipedia.com/page/Assassination_of_William_McKinley."
+    },
+    {
+     "claim": "Morgan helped to put the company together; he came angry that no one had warned him",
+     "result": "ok",
+     "source": "https://americanheritage.com/node/51642",
+     "note": "'took him to task for not warning him of his plans'."
+    },
+    {
+     "claim": "Context: broken up in 1904, five votes to four",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Northern_Securities_Co._v._United_States",
+     "note": "March 14, 1904."
+    },
+    {
+     "claim": "Context: its railroads had cut their freight rates after it was formed",
+     "result": "ok",
+     "source": "https://campus.kennesaw.edu/colleges-departments/coles/centers/markets-economic-opportunity/docs/june-2022-commentary.pdf",
+     "note": "NOW ON TWO PAGES. The historian Burton Folsom (Kennesaw State University, 2022): 'Hill and Morgan further cut rates for customers in the years after their Northern Securities Corporation was formed.' Grokipedia: about 15 percent across Minnesota and the Dakotas from January 25, 1902, citing Balthasar Meyer's history of the case (1906), which would not load. Keep the sentence as it is, with no percentage."
+    }
+   ]
+  },
+  "d5883c88e0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he signed the bill, rule and all",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/theodore-roosevelt/an-autobiography/text/chapter-11",
+     "note": "Roosevelt's Autobiography: 'I signed the last proclamation a couple of days before, by my signature, the bill became law.' THE DAY: March 4, 1907 (act of March 4, 1907, chapter 2907, 34 Stat. 1256; collections.lib.utah.edu/details?id=1135674)."
+    },
+    {
+     "claim": "Wrong: vetoed it; crossed out the rule; held it until Congress went home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Midnight_forests",
+     "note": "It became law with the rule in it. No president could strike out one part of a bill in 1907."
+    },
+    {
+     "claim": "16 million acres in those six states within days of the bill's passing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Midnight_forests",
+     "note": "Passed February 25; 21 new forests and 11 enlarged on March 1 and 2. Oregon, Washington, Idaho, Montana, Colorado, Wyoming."
+    },
+    {
+     "claim": "Yosemite, three nights, May 1903, with Muir, who told him of the timber thieves",
+     "result": "ok",
+     "source": "https://www.nps.gov/yose/learn/historyculture/roosevelt-muir-and-the-grace-of-place.htm",
+     "note": "'stuffed him pretty well regarding the timber thieves'."
+    },
+    {
+     "claim": "About 230 million acres, most of it national forests",
+     "result": "ok",
+     "source": "https://home.nps.gov/thro/learn/historyculture/theodore-roosevelt-and-conservation.htm",
+     "note": "150 million of them were national forests."
+    },
+    {
+     "claim": "Context: Pinchot's clerks worked day and night",
+     "result": "ok",
+     "source": "https://www.trlibrary.com/tr/presidency/conservation/midnight-forests",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'turned handsprings in their wrath'",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/theodore-roosevelt/an-autobiography/text/chapter-11",
+     "note": "'The opponents of the Forest Service turned handsprings in their wrath.' The quotation is exact."
+    }
+   ]
+  },
+  "99844a53df": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: less than two-thirds by 1911",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Standard_Oil",
+     "note": "64 percent; also '60 to 65'. Grokipedia agrees ('already eroded to 64% in refining by 1911')."
+    },
+    {
+     "claim": "Wrong: nearly all; still about nine-tenths; less than one-fifth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Standard_Oil",
+     "note": "Wikipedia has 91 percent for 1904, and Grokipedia about 90 at the time of the suit of 1906, so 'by then' must keep pointing at 1911, as it does."
+    },
+    {
+     "claim": "About nine-tenths of refining by 1880",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Standard_Oil",
+     "note": "'90 percent of American refining capacity in 1880'."
+    },
+    {
+     "claim": "Tarbell: the oil country, her father hurt by the secret deals; 19 parts, 1902 to 1904",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ida_Tarbell",
+     "note": "The South Improvement scheme of 1872; November 1902 to 1904."
+    },
+    {
+     "claim": "Broken into more than 30 companies in 1911",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Standard_Oil",
+     "note": "33, 34, 37 or 39 by source."
+    },
+    {
+     "claim": "Context: Rockefeller owned about a quarter of the shares, and the price soared",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Standard_Oil",
+     "note": "'owned a quarter of the shares of the resultant companies'; most of them doubled; 'the richest man in the world'."
+    },
+    {
+     "claim": "Context: Gulf and Texaco and other rivals had been gaining for years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Standard_Oil",
+     "note": "Down to 70 percent by 1906; at least 147 refining companies competed with it."
+    }
+   ]
+  },
+  "01c5171a4c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "STEM: Sinclair 'wrote The Jungle in 1906'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/The_Jungle",
+     "note": "He wrote it in 1904 and 1905, and a newspaper ran it in parts from February to December 1905. The BOOK came out on February 26, 1906. FIX: 'Upton Sinclair, a socialist, published The Jungle as a book in 1906 to win pity for the workers in Chicago's meat plants.'"
+    },
+    {
+     "claim": "KEY: the biggest packing companies were 'warm friends of regulation'",
+     "result": "ok",
+     "source": "https://archive.org/stream/KolkoGabrielTheTriumphOfConservatism/America+-+Gabriel+Kolko+-+The+Triumph+of+Conservatism%3B+A+Reinterpretation+of+American+History%2C+1900-1916_djvu.txt",
+     "note": "Gabriel Kolko, The Triumph of Conservatism, PAGE 107: 'the big packers were warm friends of regulation, especially when it primarily affected their innumerable small competitors.' The phrase is exact."
+    },
+    {
+     "claim": "Wrong: the smallest packers; the ranchers; the unions in the stockyards",
+     "result": "ok",
+     "source": "https://archive.org/stream/KolkoGabrielTheTriumphOfConservatism/America+-+Gabriel+Kolko+-+The+Triumph+of+Conservatism%3B+A+Reinterpretation+of+American+History%2C+1900-1916_djvu.txt",
+     "note": "In Kolko the small packers are the ones the law was to bind; he gives the phrase to no one but the big packers."
+    },
+    {
+     "claim": "'I aimed at the public's heart, and by accident I hit it in the stomach'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Jungle",
+     "note": "Cosmopolitan, October 1906."
+    },
+    {
+     "claim": "Meat Inspection Act that June; federal inspectors for meat sold between states; the taxpayers paid",
+     "result": "ok",
+     "source": "https://archive.org/stream/KolkoGabrielTheTriumphOfConservatism/America+-+Gabriel+Kolko+-+The+Triumph+of+Conservatism%3B+A+Reinterpretation+of+American+History%2C+1900-1916_djvu.txt",
+     "note": "June 30, 1906. Who paid: Kolko, page 106, and fee.org/articles/of-meat-and-myth/."
+    },
+    {
+     "claim": "Context: Roosevelt wanted a fee for each animal",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/special-message-401",
+     "note": "June 4, 1906: 'the expense of the inspection should be paid by a fee levied on each animal slaughtered.'"
+    },
+    {
+     "claim": "Context: the packers got it taken out, and the public paid $3 million a year",
+     "result": "ok",
+     "source": "https://archive.org/stream/KolkoGabrielTheTriumphOfConservatism/America+-+Gabriel+Kolko+-+The+Triumph+of+Conservatism%3B+A+Reinterpretation+of+American+History%2C+1900-1916_djvu.txt",
+     "note": "Pages 105 and 106: $3 million, against $800,000 at the most before."
+    },
+    {
+     "claim": "Context: the government's stamp helped sales abroad and bound the small rivals; nothing for the workers",
+     "result": "ok",
+     "source": "https://archive.org/stream/KolkoGabrielTheTriumphOfConservatism/America+-+Gabriel+Kolko+-+The+Triumph+of+Conservatism%3B+A+Reinterpretation+of+American+History%2C+1900-1916_djvu.txt",
+     "note": "Pages 101 to 107."
+    }
+   ]
+  },
+  "98513ef75c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Wilson called it a benefit to the clerks",
+     "result": "ok",
+     "source": "https://www.wilsoncenter.org/article/wilson-and-trotters-clash-offers-lessons-us-all",
+     "note": "'not humiliating but a benefit', November 12, 1914. The shorthand record bears the sense out: 'the discrimination may not be intended against anybody, but for the benefit of both'."
+    },
+    {
+     "claim": "Context: 'Segregation is not humiliating, but a benefit,' Wilson said",
+     "result": "uncertain",
+     "source": "https://commons.princeton.edu/hiddenhollywood/wp-content/uploads/sites/229/2021/04/Wilson-Trotter-Transcript.pdf",
+     "note": "The words come from press reports of the day (paw.princeton.edu/article/wilson-revisited and history.com print them). They are NOT in the shorthand record that Wilson's own secretary, Charles Swem, took (Journal of Negro History, pages 255 to 264, read in full), where the nearest lines are the one above and 'If you take it as a humiliation, which it is not intended as'. FIX: '\"Segregation is not humiliating, but a benefit,\" the newspapers reported him as saying, and he claimed that it prevented quarrels.'"
+    },
+    {
+     "claim": "Wrong: a trial that would last a year",
+     "result": "ok",
+     "source": "https://commons.princeton.edu/hiddenhollywood/wp-content/uploads/sites/229/2021/04/Wilson-Trotter-Transcript.pdf",
+     "note": "Clear. Wilson speaks of no trial, experiment or term. The only 'year' is Trotter's: 'After the lapse of a year, we have come back', since Wilson had promised in 1913 to look into it. Wilson himself said 'It is going to take generations'."
+    },
+    {
+     "claim": "Wrong: a mistake that he would correct",
+     "result": "uncertain",
+     "source": "https://commons.princeton.edu/hiddenhollywood/wp-content/uploads/sites/229/2021/04/Wilson-Trotter-Transcript.pdf",
+     "note": "Too near the record. Wilson defended the dividing ('everything that has been done is just'), but he also said of his cabinet 'they may have been mistaken in judgement' and, twice, 'I will look into it again'. FIX: swap in 'A way to save the offices money', which is nowhere in the record."
+    },
+    {
+     "claim": "Wrong: a rule that Congress had made",
+     "result": "ok",
+     "source": "https://commons.princeton.edu/hiddenhollywood/wp-content/uploads/sites/229/2021/04/Wilson-Trotter-Transcript.pdf",
+     "note": "Not said. He spoke of the heads of his departments, and Trotter asked him for an executive order."
+    },
+    {
+     "claim": "'absolute fair dealing', 1912",
+     "result": "ok",
+     "source": "https://billofrightsinstitute.org/activities/handout-i-woodrow-wilson-and-the-negro-question/",
+     "note": "To Bishop Alexander Walters, October 16, 1912: 'they may count upon me for absolute fair dealing'."
+    },
+    {
+     "claim": "Burleson and McAdoo divided their offices in 1913, with screens, separate lunchrooms and washrooms; Wilson let them",
+     "result": "ok",
+     "source": "https://calendar.eji.org/racial-injustice/apr/11",
+     "note": "April 11, 1913, and by the end of that year 'separate or screened-off work areas and segregated lavatories and lunchrooms'. Wikipedia, Woodrow_Wilson_and_race: he left it to each cabinet secretary."
+    },
+    {
+     "claim": "Trotter: a Black editor who had worked to elect Wilson",
+     "result": "ok",
+     "source": "https://commons.princeton.edu/hiddenhollywood/wp-content/uploads/sites/229/2021/04/Wilson-Trotter-Transcript.pdf",
+     "note": "'we advised the colored people to support the ticket'."
+    },
+    {
+     "claim": "Context: his tone offended Wilson, who ordered the group out",
+     "result": "uncertain",
+     "source": "https://commons.princeton.edu/hiddenhollywood/wp-content/uploads/sites/229/2021/04/Wilson-Trotter-Transcript.pdf",
+     "note": "'your tone, sir, offends me' is in the record. That he ordered them out rests on the newspapers and on Wilson's own words to Daniels ('to point them to the door'); in the shorthand record the talk goes on after the quarrel and ends 'I am very much obliged to you. I will look into it again.' FIX: 'and, by his own account, he pointed the group to the door'."
+    },
+    {
+     "claim": "Context: 'I lost my temper and played the fool', to his navy secretary",
+     "result": "ok",
+     "source": "https://commons.princeton.edu/hiddenhollywood/wp-content/uploads/sites/229/2021/04/Wilson-Trotter-Transcript.pdf",
+     "note": "Page 263, note 5: Josephus Daniels to Franklin Roosevelt, June 10, 1933. Exact, but remembered 19 years later, so 'as Daniels remembered it' would be fair."
+    },
+    {
+     "claim": "Context: the dividing went on; a photograph from 1914",
+     "result": "ok",
+     "source": "https://about.usps.com/who/profile/history/african-american-workers-20thc.htm",
+     "note": "The rule of May 27, 1914, ended in 1940. The Journal's editor: 'Segregation did not disappear in the federal government.'"
+    }
+   ]
+  },
+  "9e30350636": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: too few states would approve it",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/16th-amendment",
+     "note": "Conservatives, 'hoping to kill the idea for good', believed that 'an amendment would never receive ratification by three-fourths of the states'. Wikipedia on the amendment says the same of Aldrich by name, and so does independent.org (2026)."
+    },
+    {
+     "claim": "Wrong: the Court would strike it down; the next Congress would cancel it; its backers would lose the next election",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sixteenth_Amendment_to_the_United_States_Constitution",
+     "note": "No source gives any of them as his hope. A corporation tax must never be a choice: that was his other means."
+    },
+    {
+     "claim": "He said openly that he meant to stop the tax",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nelson_W._Aldrich",
+     "note": "'I shall vote for the corporation tax as a means to defeat the income tax', in the Senate, 1909. He said it of the corporation tax, not of the amendment, and the stem claims no more than the aim. No words of his own from the time on the count of states were found: that part is the historians' account, and the stem does not put it in his mouth."
+    },
+    {
+     "claim": "He had called an income tax 'communistic', and he brought the amendment to the Senate",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nelson_W._Aldrich",
+     "note": ""
+    },
+    {
+     "claim": "Populists asked for it in 1892; struck down in 1895",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/16th-amendment",
+     "note": ""
+    },
+    {
+     "claim": "Context: three-quarters of the states by February 1913",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/16th-amendment",
+     "note": "February 3, 1913."
+    },
+    {
+     "claim": "Context: 1 percent over $3,000, 7 percent at the top, fewer than one American in a hundred",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/16th-amendment",
+     "note": "'less than 1 percent of the population'. By families it was somewhat under 4 in 100 (crf-usa.org), so 'one American in a hundred' is the right wording."
+    },
+    {
+     "claim": "Context: its backers said that it would fall on those best able to pay",
+     "result": "ok",
+     "source": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/representative-cordell-hull-remarks-on-taxation-march-29-1909-44-cong-rec-534-536",
+     "note": "Cordell Hull argued from 'ability to pay' (House, April 26, 1913) and said in 1909 that 'the wealth of the country should bear its just share'. Seen in search extracts."
+    },
+    {
+     "claim": "Context: by 1918 it reached incomes of $1,000, with a top rate of 77 percent",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Revenue_Act_of_1918",
+     "note": "$1,000 for a single person, $2,000 for a couple; 77 percent over $1,000,000."
+    }
+   ]
+  },
+  "aa8f63d075": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "CONTEXT: 'Lawmakers in other states deadlocked too, 46 times between 1891 and 1905'",
+     "result": "error",
+     "source": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/overview.htm",
+     "note": "The Senate's 46 counts ALL the states, Delaware's own deadlocks among them ('state legislatures deadlocked 46 times', and in 14 cases no senator was chosen at all). FIX: 'State legislatures deadlocked 46 times between 1891 and 1905, Delaware's among them.'"
+    },
+    {
+     "claim": "KEY: both of its seats empty by the spring of 1901",
+     "result": "ok",
+     "source": "https://www.senate.gov/states/DE/timeline.htm",
+     "note": "'unrepresented in the U.S. Senate from March 4, 1901 until March 1, 1903'. One seat had been empty since 1899. The context's dates are right."
+    },
+    {
+     "claim": "Wrong: two rival legislatures; two men claiming one seat",
+     "result": "ok",
+     "source": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/000Addicks_Kenney.htm",
+     "note": "False for 1901. In 1897 Kenney and Addicks did both claim one seat, each with a paper from the legislature; Kenney was seated, and his term ended on March 3, 1901. So 'by the spring of 1901' must stay in the stem."
+    },
+    {
+     "claim": "Wrong: Addicks as one of its senators",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/J._Edward_Addicks",
+     "note": "He never won a seat."
+    },
+    {
+     "claim": "Addicks: rich from gas, one campaign after another",
+     "result": "ok",
+     "source": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/000Addicks_Kenney.htm",
+     "note": "Seventeen years of trying."
+    },
+    {
+     "claim": "Clark's agents handed lawmakers envelopes of cash, Montana, 1899",
+     "result": "ok",
+     "source": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/contested-senate-elections/089William_Clark.htm",
+     "note": "'blatantly presented envelopes of cash to legislators'. He took his seat on December 4, 1899, and resigned on May 15, 1900."
+    },
+    {
+     "claim": "17th Amendment, 1913; why the Founders gave the choice to the states",
+     "result": "ok",
+     "source": "https://www.senate.gov/about/origins-foundations/electing-appointing-senators/overview.htm",
+     "note": "April 8, 1913."
+    },
+    {
+     "claim": "Context: men of his own party fought him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/J._Edward_Addicks",
+     "note": "Henry A. du Pont's Republicans."
+    }
+   ]
+  },
+  "aa93ae5fad": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: create new money together (Rothbard)",
+     "result": "ok",
+     "source": "https://www.lewrockwell.com/2003/01/murray-n-rothbard/monetary-crime-bosses/",
+     "note": "Both phrases, 'cartel device' and 'inflate the money supply in a coordinated fashion', stand in one sentence near the end of The Origins of the Federal Reserve (Quarterly Journal of Austrian Economics, Fall 1999; part of A History of Money and Banking in the United States). NOT in The Case Against the Fed: never credit that book."
+    },
+    {
+     "claim": "Wrong: turn away customers who wanted cash; take over banks that could not pay; print bills with their own names",
+     "result": "ok",
+     "source": "https://www.lewrockwell.com/2003/01/murray-n-rothbard/monetary-crime-bosses/",
+     "note": "None is what Rothbard says that the act gave them. National banks had printed bills with their own names since 1863 (en.wikipedia.org/wiki/National_Bank_Note), so the act was not what let them do it."
+    },
+    {
+     "claim": "Context: with much less fear of people who wanted cash",
+     "result": "ok",
+     "source": "https://www.lewrockwell.com/2003/01/murray-n-rothbard/monetary-crime-bosses/",
+     "note": "His sentence goes on that the banks are spared quick demands for cash from depositors and note holders."
+    },
+    {
+     "claim": "The split of 1912; the act signed in December 1913",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Federal_Reserve_Act",
+     "note": "Wilson signed on December 23, 1913. The split: millercenter.org/node/67706 (he 'and Taft divided the Republican Party vote, and Wilson easily won')."
+    },
+    {
+     "claim": "Context: Mises, 1912, new credit makes a boom that ends in a bust",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Theory_of_Money_and_Credit",
+     "note": "Published in Vienna in 1912: 'the earliest statement of Mises's business cycle theory'."
+    },
+    {
+     "claim": "Context: a dollar in 2016 bought what four cents had bought in 1913",
+     "result": "ok",
+     "source": "https://www.bls.gov/cpi/tables/historical-cpi-u-201708.pdf",
+     "note": "Table read: 9.9 for 1913 and 240.007 for 2016, so 4.1 cents."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The economics was taken as settled; only facts, figures and quotations were checked. THREE SMALL ERRORS, each with its fix above: Cleveland was BACK in the White House for two months, not new to it (Q2); The Jungle was PUBLISHED in 1906, not written then (Q7); the Senate's 46 deadlocks count every state, Delaware too (Q10). TROTTER (Q8): the key and the 'trial that would last a year' are safe. The shorthand record of the meeting was read in full, and it changes three things: 'a benefit' is the newspapers' report, 'A mistake that he would correct' stands too near what Wilson did say, and the group was ordered out by Wilson's own later account. NORTHERN SECURITIES: the freight rates now have a second page (Burton Folsom). MIDNIGHT FORESTS: signed March 4, 1907. KOLKO: page 107. RESERVE R1 (why wheat fell): OK in full. Key ok (Grokipedia, Farmers'_Alliance: 'rapid increases in supply'). Wrong choices ok: no source has city people eating less bread; railroad charges FELL over the period (Grokipedia, about 70 percent in real terms, 1870 to 1900), so 'raised their charges each year' is false; the government set no price for wheat. The three-quarters is Noyes's figure, as in Q1. It shares its facts with Q1, so use one or the other. RESERVE R2 (Coxey): OK in full. Jacob Coxey and Carl Browne were each fined $5 'for walking on the grass', and they and Christopher Columbus Jones got 20 days in jail for carrying banners on the Capitol grounds (graphicarts.princeton.edu/2018/07/20/carl-brownes-open-letter, and other pages in search extracts; sentenced May 21, 1894). Grokipedia ties the 20 days to the grass and names no fine, and one Johns Hopkins page says a month, so the stem is right to give no number of days. Left Massillon, Ohio, March 25; arrested May 1; road jobs paid for in paper money (en.wikipedia.org/wiki/Coxey%27s_Army). Wrong choices ok: no source has blocked doors, shouting at a senator or camping as a charge. RESERVE R8 (Tarbell's source): OK in full. Henry H. Rogers was a vice president of Standard Oil, and her visits to him ran for about two years; Mark Twain carried the offer (americanheritage.com/gentlewoman-and-robber-baron). Wrong choices ok, with one near miss: a young shipping clerk at a STANDARD plant did send her the company's papers in secret. 'A railroad clerk who had been fired' is still false, since he was not a railroad's clerk and no one says that he was fired; 'A senator who had looked into the company' would be safer. Rogers had been a refiner in the oil country near her family, but no source makes him her father's partner. GARFIELD, GUITEAU, ARTHUR AND THE PENDLETON ACT (tycoons-and-workers, judge.json, c32860df6b, as the judge mended it): NOTHING IS STILL OPEN. That unit's factcheck.json clears every line; the act's date (January 16, 1883), one job in ten at first, about four in ten by the late 1890s, the end of forced gifts to a party and Pendleton of Ohio were read again here (grokipedia.com/page/Pendleton_Civil_Service_Reform_Act). If it comes in, note that its wrong choice 'The Sherman Act' is named in this unit's Northern Securities stem as the law used against companies, which gives that choice away to a reader who meets both. NOT REACHED: the Treasury's table of money by kind, Meyer's history of Northern Securities, Bishop's life of Roosevelt (the likely first print of 'rival operator'), the Congressional Record's page for Aldrich, and the first source of McKinley's 'sleeper'."
+}
