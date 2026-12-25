@@ -383,3 +383,11 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   fallback. The Vicksburg context says that Lee had lost at Gettysburg the day before. The people whom Lee's
   army seized in Pennsylvania stay in a context and on the card. Card: the turning point, how the South hoped
   to win, rifles, rails and the telegraph, Fredericksburg.
+- `the-civil-war-to-gettysburg`, after the fact-check: the draft law of October 1862 IS SOURCED, so it goes in
+  as the eleventh with the fact-check's four mends ('plantation'; Watkins's words 'rich man's war, poor man's
+  fight'; a poor man had to go because he could not hire a substitute; the twenty-slave count was the rule in
+  states with no law of their own). Name the 4th Pennsylvania in the Bull Run stem. In the disease question
+  never use 'sickly as boys'. 'Borrow it' stays out as a question; Lincoln's joke may stand in a context.
+- `emancipation-to-appomattox`, after the fact-check: Congress's law of June 1864 asked for no oath; the War
+  Department did. Memminger's 'most dangerous of all methods' rests on McPherson's history: keep the key, and
+  give the words only as a historian reports them, or drop the quotation.
