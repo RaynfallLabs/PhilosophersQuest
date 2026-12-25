@@ -582,3 +582,9 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   handed) as the eleventh, the unit's only question of life, unless the judge finds that it gives itself away;
   take its sentence out of the context of the Winter Palace. The freeing of the serfs is then in Tier 5, as
   the tier audit asks.
+- `mussolini-and-hitler-take-power`, after the fact-check: take every mend. Guernica: the eagle was in Noel Monks's and
+  the Press Association's reports, not in Steer's, so the four reporters stand in the stem and one of them found
+  the fire bombs. The Hitler Youth: 'A free uniform every year' for the universities, and Rust beside Schirach.
+  'A war to drive the French back out'. The squeal line 'by that man's account'. The men of the Aventine 'said', not
+  'sworn'. ADD R1 (the second law of 1935: citizenship) as the eleventh if the judge finds it fair, for it is the
+  core of the Nuremberg Laws; then the context of the last question must not give its key.
