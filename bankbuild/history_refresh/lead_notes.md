@@ -408,3 +408,18 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   the NAACP spoke to the Supreme Court for the first time in that case; never offer 'A newspaper in the North'
   (Plessy) or 'The meetings of his loudest critics' (Washington): the fact-check gives a safe choice for each.
   In the NAACP question a small group in New York wrote the call and Black and white Americans signed it.
+- `the-last-frontier`, after the judge: take the five rewrites. The railroad question keeps its answer with the
+  clue in haste (Dodge's track on the ice), and its context carries the economics whole: the road built for the
+  payment went bankrupt, Hill's had to earn its way and was built to last. Nicodemus is keyed on what Willina
+  Hickman saw. Hill's bulls (R2) are the first substitute. Card: barbed wire and the end of the open range.
+- `tycoons-and-workers`, after the judge: take the rewrites of Rockefeller (solder; needs a second page),
+  the Sherman Act (keyed on the wrong that Congressman Mason meant, with DiLorenzo's figures in the context),
+  Tweed (the bribe) and Homestead (who opened the mill again). KEEP PULLMAN as drafted, since an 8th grader
+  should meet it and Debs by name; so end the Homestead context at November. GARFIELD AND THE PENDLETON ACT, as
+  the judge mended it, go to `the-progressives-and-the-farmers-revolt` as an added question. The strike of
+  1877 (R2, mended) is the first substitute. Card: 1877, Morgan, the Knights of Labor.
+- `ellis-island-and-the-new-city`, after the judge: take the four rewrites, and ADD PLUNKITT as the eleventh,
+  keyed on "honest graft". The windows cut between rooms are the first substitute. The Otis key is given as
+  what historians say. Card: Pearl Street, the two in a hundred, work at home, both Annie Moores.
+- FOR THE TIER 4 AUDIT: the Buffalo Soldiers, Geronimo, the Oklahoma land rush and Turner's frontier are in no
+  T4 question.
