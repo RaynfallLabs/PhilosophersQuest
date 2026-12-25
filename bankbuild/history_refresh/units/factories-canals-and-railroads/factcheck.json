@@ -1,0 +1,578 @@
+{
+ "unit": "factories-canals-and-railroads",
+ "questions": {
+  "8c6279d3e4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the first hands at Slater's machines were children, seven boys and two girls, aged 7 to 12",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Samuel_Slater",
+     "note": "'seven boys and two girls aged 7 to 12'. Second source, University of Texas: 'Seven boys and two girls, all between the ages of seven and twelve' (https://embed.la.utexas.edu/his-315k-external/?p=1098). The Park Service gives the ages without the count (https://www.nps.gov/blrv/learn/historyculture/samuel-slater.htm). Two loose ends that do not upset the key: American Heritage says four hands at the start and nine within a month, 'most of them children'; another Park Service page says 8 to 14 of the mill's child workers in general."
+    },
+    {
+     "claim": "British law forbade men like him to leave the country; it also forbade sending out machines, plans and models",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Samuel_Slater",
+     "note": "An act on skilled textile workers, and the act of 1781 on 'machinery plans, models, tools, or specifications'."
+    },
+    {
+     "claim": "Sailed September 1789 dressed as a farm laborer, with no drawings, only his memory",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/father-our-factory-system",
+     "note": "He left home on September 1 and took 'nothing in writing save his indenture papers'. Grokipedia: 'disguising himself as an uneducated farm laborer'."
+    },
+    {
+     "claim": "By the end of the next year his machines were spinning cotton by water power at Pawtucket",
+     "result": "ok",
+     "source": "https://www.loc.gov/item/today-in-history/december-20",
+     "note": "December 20, 1790 (seen as an extract); American Heritage agrees. One page says December 21. 'By the end of the next year' is safe."
+    },
+    {
+     "claim": "Context: Britain did not let its trained workmen leave freely until 1824",
+     "result": "ok",
+     "source": "https://academic.oup.com/book/45624/chapter/394884888",
+     "note": "Extract: the bans on artisans leaving and on machines going out were lifted in 1824 and 1843."
+    },
+    {
+     "claim": "Wrong choices: farm women, widows, soldiers were not the first hands; the farmers' daughters came to Lowell a generation later",
+     "result": "ok",
+     "source": "https://www.nps.gov/lowe/learn/photosmultimedia/early_american.htm",
+     "note": "No source names any of them. Lowell's mills opened in the 1820s."
+    },
+    {
+     "claim": "JUDGE'S REWRITE: key 'In his memory, and nowhere else'; wrong choices drawings in the coat, a model in the trunk, two workmen who knew the rest",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/father-our-factory-system",
+     "note": "Cleared. He carried no drawing and no model; the article has him go alone and hide his plans 'even to his family', and names no companion. 'It forbade anyone to send the plans abroad' is right (act of 1781)."
+    }
+   ]
+  },
+  "ea7df27a72": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: they drew their savings out of the banks",
+     "result": "ok",
+     "source": "https://smithsonianeducation.org/idealabs/ap/artifacts/bnmainedoc3.htm",
+     "note": "SECOND SOURCE FOUND, and a strong one: the Boston Transcript of February 1834. The girls were urged to 'make a run' on 'the Lowell Bank and the Savings Bank, which they did'. The Clio's entry (https://theclio.com/entry/118112) has hundreds drawing out their deposits. In the Transcript the run comes just before the walkout, not after: 'What else did they do?' covers it."
+    },
+    {
+     "claim": "The owners cut that pay by an eighth in February 1834",
+     "result": "error",
+     "source": "https://smithsonianeducation.org/idealabs/ap/artifacts/bnmainedoc3.htm",
+     "note": "The cut was ANNOUNCED in February, to begin on March 1; the girls walked out to stop it. The size differs too: the Park Service says 12.5 percent (https://www.nps.gov/lowe/learn/historyculture/earlystrikes.htm), the Transcript 15 percent in some departments, and Dublin says the directors first asked for 25 (https://site.nhd.org/35093383/Resistance). FIX: 'The owners gave notice in February 1834 that they would cut that pay, by about an eighth, and some 800 of the mill girls walked out.'"
+    },
+    {
+     "claim": "Some 800 walked out, marched from mill to mill, and sent a petition around the city",
+     "result": "ok",
+     "source": "https://www.nps.gov/lowe/learn/historyculture/earlystrikes.htm",
+     "note": "'Eight hundred women', who 'visited other mills', 'sending petitions around the city'. The Transcript: 'nearly 800'."
+    },
+    {
+     "claim": "About twice the pay of a housemaid or a seamstress",
+     "result": "ok",
+     "source": "https://encyclopedia.com/history/news-wires-white-papers-and-books/lowell-system",
+     "note": "'more that double that of domestic servants and seamstresses' (its spelling). Robinson: a servant had 50 cents to one dollar a week."
+    },
+    {
+     "claim": "Twelve hours of work a day and more",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lowell_mill_girls",
+     "note": "5 a.m. to 7 p.m., 73 hours a week on average."
+    },
+    {
+     "claim": "Wrong choices: cut the belts, burned the owners' notices, barred the gates",
+     "result": "ok",
+     "source": "https://site.nhd.org/35093383/Resistance",
+     "note": "None is in the Transcript, the Park Service pages, the agent William Austin's letters (https://libguides.uml.edu/mill_management_letters) or the extracts from Dublin. This rests on silence, but on the fullest accounts found."
+    },
+    {
+     "claim": "Context: two Lowell banks had a run; the walkout failed within days",
+     "result": "ok",
+     "source": "https://site.nhd.org/35093383/Resistance",
+     "note": "The two banks are named in the Transcript. Dublin: 'Within a week of the turn-out, mills were running near capacity.'"
+    },
+    {
+     "claim": "Context: October 1836, the price of board raised, 1,500 or more out, several companies gave way",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/early-strikes-in-lowell.htm",
+     "note": "1,500 to 2,000. The Boott and the Merrimack took the rise back; the Hamilton did so for workers paid by the day. Wikipedia's page on the Lowell mills calls the strike unsuccessful, as Robinson did, so 'several companies gave way' is as far as it should go."
+    },
+    {
+     "claim": "Context: wages went to pay off the family farm or send a brother to college",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/72757/pg72757-images.html",
+     "note": "Robinson's own account. Keep 'many a girl', not 'most': the letters of Mary Paul show girls who worked for themselves."
+    },
+    {
+     "claim": "JUDGE'S OPTION: wrong choice 'Stopped paying for their board'",
+     "result": "uncertain",
+     "source": "https://www.nps.gov/articles/000/early-strikes-in-lowell.htm",
+     "note": "Not in any account of 1834, but board was the quarrel of 1836, when the Factory Girls' Association helped strikers to pay it. Too near the truth: keep the burned notices."
+    }
+   ]
+  },
+  "fb51362cfc": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the marks were to tell which gun each part was made for",
+     "result": "uncertain",
+     "source": "https://www.americanheritage.com/eli-whitneys-other-talent",
+     "note": "The article says that many parts are 'engraved with special marks' that 'would only be necessary if the manufacturer had failed to achieve interchangeability'. That implies the key but does not say it, and no page found (Linda Hall Library, Yale, Wikipedia, the arms collectors) has a historian who says what each mark told. FIX: ask what the marks show. 'What do the marks show about the guns?' Key 'Their parts did not fit just any gun'; wrong choices 'The army had tested every part', 'Each workman had made a whole gun', 'Some parts had come from France'. Clear the last two before use."
+    },
+    {
+     "claim": "Wrong choice: to tell which parts an inspector had passed",
+     "result": "uncertain",
+     "source": "https://www.horsesoldier.com/products/firearms/longarms/52729",
+     "note": "PARTLY TRUE of the same guns. Whitney's muskets of this contract do carry inspectors' stamps: James Carrington's 'CP' on the barrel, Robert Orr's mark, and the government's proof stamp (dealers' and auction descriptions, seen as extracts). They are not the marks that the article means, but a pupil who knows guns could defend the choice. FIX: drop it."
+    },
+    {
+     "claim": "Wrong choices: which workman had made each part; which parts the army had paid for",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/eli-whitneys-other-talent",
+     "note": "No source found says either of Whitney's muskets."
+    },
+    {
+     "claim": "Contract for 10,000 muskets; Washington, January 1801, before President Adams and Thomas Jefferson",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/eli-whitneys-other-talent",
+     "note": "'an audience that included President Adams' and the president-elect. Grokipedia calls Jefferson the president and puts Gallatin at the Treasury; both are too early for January 1801, so do not follow it. Wikipedia's 'July 1801 before Congress' is a wrong date."
+    },
+    {
+     "claim": "'to show ... gun locks with interchangeable parts'",
+     "result": "uncertain",
+     "source": "https://www.americanheritage.com/eli-whitneys-other-talent",
+     "note": "As written the stem states as fact what the context denies: Merritt Roe Smith holds that the specimens were specially prepared. FIX: 'to show ... that his gun locks were made of interchangeable parts, as he said'."
+    },
+    {
+     "claim": "Jefferson: a hundred locks could be taken to pieces, mixed up and built again from whatever came to hand",
+     "result": "ok",
+     "source": "https://claytonecramer.blogspot.com/2016/10/thomas-jefferson-interchangeable-parts.html?m=1",
+     "note": "PAGE FOUND. To James Monroe, November 14, 1801: 'take 100 locks to pieces and mingle their parts', and 'the hundred locks may be put together as well by taking the first pieces which come to hand'. The post links the Library of Congress copy. The National Archives page (https://founders.archives.gov/documents/Jefferson/01-35-02-0506) came up in search with the same letter but loads empty here; American Heritage quotes it too."
+    },
+    {
+     "claim": "Context: tests found some of Whitney's parts not even nearly alike",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/eli-whitneys-other-talent",
+     "note": "'not even approximately interchangeable', 'in some respects'."
+    },
+    {
+     "claim": "Context: Hall's rifles at Harpers Ferry passed a mixing trial in 1827",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Interchangeable_parts",
+     "note": "'complete interchangeability via random assembly trials', 1827; Yale's unit gives 1827 as well. One page dates the commission from 1826, so 'by 1827' is safest."
+    },
+    {
+     "claim": "Context: the method later went into sewing machines",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Interchangeable_parts",
+     "note": "Wheeler and Wilson, and Willcox and Gibbs, before 1860. Singer came to it late."
+    },
+    {
+     "claim": "JUDGE'S REWRITE: 'his locks, the part of a musket that fires it'",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/eli-whitneys-other-talent",
+     "note": "The article: 'musket firing mechanisms (\"locks\")'."
+    },
+    {
+     "claim": "JUDGE'S REWRITE: wrong choice 'To tell in what order the parts went in'",
+     "result": "uncertain",
+     "source": "https://civilwartalk.com/goto/post?id=2138833",
+     "note": "No one says it of Whitney's guns, but collectors describe marks that numbered parts for assembly on other guns of the century. Safer with the new ending above."
+    }
+   ]
+  },
+  "8974ae1804": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the bank lent the savings of working people in New York City",
+     "result": "ok",
+     "source": "https://bankingjournal.aba.com/2025/11/how-working-class-new-york-savers-and-a-community-bank-helped-underwrite-the-erie-canal/",
+     "note": "'working-class New Yorkers who did not have other access' to a bank. Second source, on the first day's 80 depositors: cooper, carpenter, cook, washerwoman, ladies' maid, hatter, shoemaker (https://daytoninmanhattan.blogspot.com/2017/07/the-lost-bleecker-street-savings-bank.html). Not every one was a laborer (one was a physician), so 'mostly' would be true and 'only' would not."
+    },
+    {
+     "claim": "One bank held almost 30 percent of the canal's loans in 1821",
+     "result": "ok",
+     "source": "https://bankingjournal.aba.com/2025/11/how-working-class-new-york-savers-and-a-community-bank-helped-underwrite-the-erie-canal/",
+     "note": "'By 1821 ... the savings bank held nearly 30% of outstanding canal loans.' One source only."
+    },
+    {
+     "claim": "Clinton's Ditch; dug by hand 1817 to 1825, Hudson River to Lake Erie",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Erie_Canal",
+     "note": "July 4, 1817 to October 26, 1825; 'hand tools, picks, shovels, and black powder'. Animals hauled as well."
+    },
+    {
+     "claim": "A ton of freight, Buffalo to New York City: about $100 before, about $10 after",
+     "result": "ok",
+     "source": "https://nysm.nysed.gov/node/35569",
+     "note": "New York State Museum, seen as an extract (the page would not load): 'roughly $100 to $10 per ton'. Grokipedia: 'around $100' to 'under $9'. Others give $4 to $6. 'About $10' is the high end and is fair."
+    },
+    {
+     "claim": "Wrong choices: merchants, farmers along the route, noble families in London",
+     "result": "ok",
+     "source": "https://bankingjournal.aba.com/2025/11/how-working-class-new-york-savers-and-a-community-bank-helped-underwrite-the-erie-canal/",
+     "note": "Richer New Yorkers and British lenders bought canal debt themselves and later; it was not this bank's money."
+    },
+    {
+     "claim": "Context: opened in 1819; the tolls paid back the first loan by 1837",
+     "result": "ok",
+     "source": "https://eriecanal.org/briefhistory.html",
+     "note": "Opened July 3, 1819. Repayment is dated 1834, 1836 or 'nine years' by different sources; 'by 1837' holds for all of them."
+    },
+    {
+     "claim": "JUDGE'S REWRITE: 'The government in Washington would not pay for it, so the state of New York borrowed'",
+     "result": "ok",
+     "source": "https://www.monticello.org/encyclopedia/little-short-madnessquotation",
+     "note": "Jefferson turned the canal's men away in January 1809 ('little short of madness'; extract, the page refused the reader), and Madison vetoed the bill for roads and canals on March 3, 1817 (https://en.wikipedia.org/wiki/Bonus_Bill_of_1817). New York sold stock and bonds. Do not say that Madison vetoed money for the Erie Canal by name."
+    }
+   ]
+  },
+  "3565538ded": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Lincoln proposed to borrow more to pay the interest",
+     "result": "ok",
+     "source": "https://papersofabrahamlincoln.org/documents/D303071",
+     "note": "December 4, 1840: the governor to issue bonds, the 'Illinois Interest Bonds', to pay the interest. Tabled on December 5; he brought it back as a bill on December 7."
+    },
+    {
+     "claim": "Lincoln had voted for the Illinois plan, which came to over $10 million",
+     "result": "ok",
+     "source": "https://www.abrahamlincolnsclassroom.org/abraham-lincoln-in-depth/abraham-lincoln-and-internal-improvements/index.html",
+     "note": "Paul Simon: Lincoln and Douglas both voted to override the veto of the act of 1837. The act came to $10,250,000 (https://papersofabrahamlincoln.org/events/E4017734)."
+    },
+    {
+     "claim": "The work stopped when the easy loans did",
+     "result": "ok",
+     "source": "https://papersofabrahamlincoln.org/events/E4017734",
+     "note": "By the summer of 1839 the commissioners could no longer sell bonds; work ceased on most lines from August to December."
+    },
+    {
+     "claim": "Wrong choice: sell the unfinished lines to a company",
+     "result": "ok",
+     "source": "https://papersofabrahamlincoln.org/documents/D200232b",
+     "note": "Not Lincoln's. In the same debate a Mr. Kitchell moved to sell state property on the works, and lost."
+    },
+    {
+     "claim": "Wrong choices: stop paying until the lines were finished; ask Congress to take over the debt",
+     "result": "ok",
+     "source": "https://www.abrahamlincolnsclassroom.org/abraham-lincoln-in-depth/abraham-lincoln-and-internal-improvements/index.html",
+     "note": "Neither is given as his. His plan of January 1839 was for Illinois to buy federal land and sell it at a profit; that is no request to take over the debt. Never offer a land tax or a purchase of federal land as wrong."
+    },
+    {
+     "claim": "Context: Illinois stopped paying in July 1841",
+     "result": "uncertain",
+     "source": "https://papersofabrahamlincoln.org/documents/D303071",
+     "note": "The Papers of Abraham Lincoln say July 1, 1841. PBS says October 1841 (https://www.pbs.org/newshour/economy/after-defaulting-on-their), and economists who follow William English say January 1842 (extract). FIX: 'and Illinois stopped paying within little more than a year.'"
+    },
+    {
+     "claim": "Context: seven more states and the Territory of Florida did the same between 1841 and 1843",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/U.S._state_defaults_in_the_1840s",
+     "note": "Indiana, Michigan, Arkansas, Maryland, Mississippi, Pennsylvania, Louisiana, and Florida. PBS dates the last, Louisiana, to January 1843."
+    },
+    {
+     "claim": "Context: New York in 1846 wrote limits on state borrowing into its constitution",
+     "result": "ok",
+     "source": "https://history.nycourts.gov/case/newell-people-phelps/",
+     "note": "PAGE FOUND, the state courts' own history: the constitution in force from January 1847 'contained a clause that limited State debt', and the court struck down a canal loan of $9 million under it. It was voted in November 1846. The clause (extract, Rodman v. Munson, 1852): one million dollars for deficits."
+    },
+    {
+     "claim": "Context: Michigan in 1850",
+     "result": "ok",
+     "source": "https://50constitutions.org/mi/constitution/section-id-124112",
+     "note": "Article XIV, section 3: debts for deficits, up to $50,000. The state was also barred from works of internal improvement (https://www.mackinac.org/26102)."
+    },
+    {
+     "claim": "Context: Indiana in 1851",
+     "result": "ok",
+     "source": "https://law.justia.com/constitution/indiana/art10.html",
+     "note": "Article 10, section 5. The page refused to load here; its words came up in search, and Indiana's history pages tie the limit to the failed works of 1836."
+    },
+    {
+     "claim": "JUDGE'S ADDITION: 'then a young lawmaker in Illinois'",
+     "result": "ok",
+     "source": "https://papersofabrahamlincoln.org/documents/D303071",
+     "note": "He was in the state House, and 31 years old."
+    }
+   ]
+  },
+  "4d520a0c4e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the mayor led men to cut the bridges apart",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Erie_Gauge_War",
+     "note": "December 7, 1853: Mayor Alfred King 'led the police to the railroad bridge crossing State and French streets', and sections were cut out."
+    },
+    {
+     "claim": "He swore in 150 men",
+     "result": "ok",
+     "source": "https://www.erieyesterday.org/159th-anniversary-of-eries-gauge-war/",
+     "note": "'Erie Mayor Alfred King deputized 150 \"special police\"'. The other accounts say only that 150 were sworn in."
+    },
+    {
+     "claim": "Two lines met at Erie at different widths; passengers had to change",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Erie_Gauge_War",
+     "note": "6 feet and 4 feet 10 inches."
+    },
+    {
+     "claim": "The owners began to lay one width in December 1853",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Erie_Gauge_War",
+     "note": "Announced November 16 to 17; the work and the fight began December 7."
+    },
+    {
+     "claim": "About 9,000 miles in 1850, more than 30,000 in 1860, most of it in the North",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/science-and-technology/technology/technology-terms-and-concepts/railroads",
+     "note": "'more than nine thousand', 'over thirty thousand', the majority in the North."
+    },
+    {
+     "claim": "Wrong choices: gave land; put the owners in jail; taxed travelers",
+     "result": "ok",
+     "source": "https://eriehistory.blogspot.com/2017/04/the-erie-gauge-war.html",
+     "note": "None in four accounts. Those arrested: the mayor himself (January 11, 1854, contempt of court), rioters, and a United States marshal seized by the Erie side (January 13). No owner was jailed. The jail choice is safe, but keep the word 'owners'."
+    },
+    {
+     "claim": "Context: crowds nearby tore up track; the town sold food and beds; through trains by February 1854",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Erie_Gauge_War",
+     "note": "Harborcreek. The end is given as February 1, 1854. Travelers bought meals, and a missed connection could keep them the night (https://eriehistory.blogspot.com/2017/04/the-erie-gauge-war.html); 'food' is in every account, 'beds' is fair from that one."
+    }
+   ]
+  },
+  "7fbb22077b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: his reports went to papers of every party",
+     "result": "ok",
+     "source": "https://www.mrlincolnswhitehouse.org/residents-visitors/notable-visitors/notable-visitors-lawrence-gobright-1816-1881",
+     "note": "'My dispatches are sent to papers of all manner of politics', and the editors can make their own comments. Its note cites Harper's Magazine, volume 48, page 229."
+    },
+    {
+     "claim": "He told a committee of Congress that he had orders not to add comment",
+     "result": "ok",
+     "source": "https://www.mrlincolnswhitehouse.org/residents-visitors/notable-visitors/notable-visitors-lawrence-gobright-1816-1881",
+     "note": "'my instructions do not allow me to make any comment upon the facts which I communicate'. NO YEAR FOUND on any page: print none."
+    },
+    {
+     "claim": "Rival New York papers agreed in 1846 to split the high cost of getting news by telegraph, and became the Associated Press",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Associated_Press",
+     "note": "Two events run together. The agreement of May 1846 was to bring news of the war with Mexico, by a relay of riders through Alabama to the telegraph. The pool for news 'that arrived by telegraph wire' is dated 1848, with six papers (https://www.encyclopedia.com/books/politics-and-business-magazines/associated-press-0). FIX: 'Rival New York newspapers agreed in the 1840s to split the high cost of getting news by telegraph'. That is true on either account."
+    },
+    {
+     "claim": "Gobright sent its reports from Washington for about thirty years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lawrence_Gobright",
+     "note": "1848 to 1878."
+    },
+    {
+     "claim": "Wrong choices: paid by the word; copied by rivals; Congress shutting its doors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lawrence_Gobright",
+     "note": "He gave none of them in the testimony quoted."
+    },
+    {
+     "claim": "Context: papers openly took sides, Whig or Democratic",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/telegraph-1",
+     "note": "Page read: the client papers 'represented the entire spectrum of political allegiance and interest', and reporters sent 'bare matters of fact'. It bears out the key as well."
+    },
+    {
+     "claim": "JUDGE'S REWRITE: 'Five New York newspapers agreed in 1846'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Associated_Press",
+     "note": "Wikipedia and Grokipedia say five, others four, and six for 1848; the two lists of five differ as well. Print no number. The encyclopedia's telegraph page has seven, in 1848."
+    },
+    {
+     "claim": "JUDGE'S REWRITE: wrong choice 'A wrong guess could land him in court'",
+     "result": "ok",
+     "source": "https://www.mrlincolnswhitehouse.org/residents-visitors/notable-visitors/notable-visitors-lawrence-gobright-1816-1881",
+     "note": "Cleared: he says nothing of the kind."
+    }
+   ]
+  },
+  "14466e20b8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: put them both on a ship to Liverpool",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/culture/books/the-stories-of-irish-deportees-from-the-us-in-1800s-1.3059578",
+     "note": "'forcibly sent her to Liverpool with Bridget, who was a native-born US citizen'."
+    },
+    {
+     "claim": "Mary Williams, born in Ireland, in a Massachusetts home for the poor, May 1855; the ship",
+     "result": "ok",
+     "source": "https://globalboston.bc.edu/index.php/home/nativism-and-racism/an-infamous-case-of-extradition/",
+     "note": "Boston Daily Advertiser, May 16, 1855: the Daniel Webster sailed the morning before, with about 35 other paupers. The almshouse is in the Irish Times."
+    },
+    {
+     "claim": "Wrong choices: baby given to a Protestant family; hired to a mill; sent to a farm in the West",
+     "result": "ok",
+     "source": "https://globalboston.bc.edu/index.php/home/nativism-and-racism/an-infamous-case-of-extradition/",
+     "note": "None was done to them in either account."
+    },
+    {
+     "claim": "More than a million Irish came after 1845",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Irish_Americans",
+     "note": "'from 1846 to 1851, more than 1 million'; 780,719 in 1841 to 1850 and 914,119 in 1851 to 1860. RTE (extract) has 2.1 million leaving Ireland from 1845 to 1855, four in five for the United States. PBS's 500,000 is the low outlier."
+    },
+    {
+     "claim": "Congress lent the navy's Jamestown to carry food from Boston in the spring of 1847",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/USS_Jamestown_(1844)",
+     "note": "Joint resolution of March 3; sailed March 28, reached Cork April 12."
+    },
+    {
+     "claim": "Context: a state law let officials ship poor foreigners overseas; Bridget was a citizen",
+     "result": "ok",
+     "source": "https://globalboston.bc.edu/index.php/home/nativism-and-racism/an-infamous-case-of-extradition/",
+     "note": "'beyond the sea where he belongs'. The law covered noncitizens and asked for a warrant."
+    },
+    {
+     "claim": "Context: the Know-Nothings held the state government that year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Know_Nothing",
+     "note": "Governor Henry Gardner, and all but three of about 400 House seats."
+    },
+    {
+     "claim": "Context: Hirota's estimate of about 50,000, to other states or abroad, 1840s to 1870s",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/life-and-style/abroad/generation-emigration/why-were-so-many-irish-deported-from-the-us-in-the-19th-century-1.2581705",
+     "note": "His own words; Europe, Canada and other states. How many were Irish is not recorded."
+    },
+    {
+     "claim": "JUDGE'S REWRITE: 'by 1855 about three in four of New York City's servants had been born in Ireland'",
+     "result": "ok",
+     "source": "https://ardmore.library.villanova.edu/index.php/lower-merion/tyn-y-coed/irish-domestic-servants",
+     "note": "Page read: 'By 1855, 74 percent of all domestic servants in New York were Irish women', from Andrew Urban in Gender History, 2009. Say 'were Irish'; 'born in Ireland' is only in the extract of F44."
+    },
+    {
+     "claim": "JUDGE'S REWRITE: 'Sent them both to Liverpool, in England'",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/culture/books/the-stories-of-irish-deportees-from-the-us-in-1800s-1.3059578",
+     "note": ""
+    }
+   ]
+  },
+  "e69d8edcdd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Germans brought both customs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Margarethe_Schurz",
+     "note": "'The class was conducted in the German language.' The first records of Christmas trees in America are of Pennsylvania's Germans in the 1820s (https://www.history.com/articles/history-of-christmas-trees)."
+    },
+    {
+     "claim": "Her home in Watertown, the middle of the 1850s, her daughter and four other children, songs and games",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Margarethe_Schurz",
+     "note": "Wikipedia: fall 1854 to fall 1856, 'her daughter, Agathe Schurz, and four neighborhood children'. The Wisconsin Historical Society says 1856, and four cousins (https://www.wisconsinhistory.org/Records/NationalRegister/NR167). The stem's words fit both. Do not print a year, or cousins."
+    },
+    {
+     "claim": "A fir tree indoors at Christmas, lit with candles, shown to American neighbors before then",
+     "result": "ok",
+     "source": "https://news.harvard.edu/gazette/story/2015/12/harvard-professor-brought-first-christmas-tree-to-new-england/",
+     "note": "Charles Follen, 1830s, New England; Pennsylvania earlier. Say 'the Germans', never 'the first tree'."
+    },
+    {
+     "claim": "Wrong choices: Norwegians, Irish, Dutch",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Kindergarten",
+     "note": "None is credited with either."
+    },
+    {
+     "claim": "Context: Carl Schurz fought in a failed revolt, later a Union general and a senator",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carl_Schurz",
+     "note": "1849; escaped from Rastatt; came in 1852; brigadier general April 1862; senator from Missouri."
+    },
+    {
+     "claim": "Context: about 1.4 million Germans, 1840 to 1860",
+     "result": "ok",
+     "source": "https://library.indianapolis.iu.edu/static/collections/kade/adams/chap2.html",
+     "note": "PAGE FOUND: 385,434 in 1840 to 1849 and 976,072 in 1850 to 1859 (Historical Statistics of the United States), 1,361,506 in all. Another page's decades make 1,415,948 (https://wendishresearch.org/2011/11/19/german-immigration-to-the-usa/, extract)."
+    },
+    {
+     "claim": "JUDGE'S REWRITE: Schurz a Forty-Eighter; key 'They had risen against their rulers and lost'; 'a freer and united Germany'; 'the kings' soldiers beat them'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Forty-Eighters",
+     "note": "The page names Schurz, says that they favored a united Germany and 'a more democratic government', and that some were ordered to leave. The Prussian army took Rastatt. Most opposed slavery and nativism."
+    },
+    {
+     "claim": "JUDGE'S REWRITE: 'most of them for land and work'",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/ethnic-identities",
+     "note": "Extract: 'Most Germans, however, immigrated to America for more-practical reasons.' The Milwaukee encyclopedia agrees."
+    },
+    {
+     "claim": "JUDGE'S REWRITE: wrong choices California gold, a rotted potato crop, a call-up for war",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Forty-Eighters",
+     "note": "None is given for the Forty-Eighters. The blight did reach Germany, so the question must stay on these men, not on Germans at large."
+    }
+   ]
+  },
+  "33690bcf66": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: 21 years to become citizens",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/american-party-platform-1856",
+     "note": "Plank 9: 'a continued residence of twenty-one years'."
+    },
+    {
+     "claim": "Wrong choices: a tax of $100 to land; farms outside the cities; go home if Catholic",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/american-party-platform-1856",
+     "note": "None is in the platform. It does not name Catholics, and plank 10 says 'no interference with religious faith or worship'."
+    },
+    {
+     "claim": "Ursuline convent near Boston burned by a mob in 1834",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ursuline_Convent_riots",
+     "note": "August 11 to 12."
+    },
+    {
+     "claim": "Two Catholic churches burned in Philadelphia in 1844",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philadelphia_nativist_riots",
+     "note": "St. Michael's and St. Augustine's, May 8."
+    },
+    {
+     "claim": "'I know nothing'; won Massachusetts in 1854; then the American Party",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Know_Nothing",
+     "note": "The open name dates from 1855."
+    },
+    {
+     "claim": "Context: the law asked five years; 30 plus 21 is 51; paupers and criminals kept out; split over slavery in 1856",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/american-party-platform-1856",
+     "note": "'excluding all paupers, and persons convicted of crime'. The split and the quick decline: Wikipedia and Grokipedia."
+    },
+    {
+     "claim": "JUDGE'S REWRITE: 'Protestant workmen' burned the convent; 'Protestant rioters' in Philadelphia",
+     "result": "ok",
+     "source": "https://philadelphiaencyclopedia.org/?p=5879",
+     "note": "Charlestown: 'largely Protestant workmen' (Wikipedia). For Philadelphia the encyclopedia says nativist, 'anti-immigrant mobs': 'nativist rioters' is the closer word."
+    }
+   ]
+  }
+ },
+ "unit_notes": "COUNT: 6 ok, 1 error, 3 uncertain. Every key stands except Whitney's, whose wording goes further than its source. The judge's new claims are checked inside each question, marked JUDGE'S. The economics was checked for facts and numbers only. R2 (Harriet Robinson, what the wages were for): PASSES WITH A CHANGE. Source: Loom and Spindle, https://www.gutenberg.org/cache/epub/72757/pg72757-images.html. Age: 'about ten years of age' when she went into the mill as a doffer, so 'about ten' is right. 'To make a gentleman of a brother or a son, to give him a college education, was the dominant thought in the minds' of a great many; the sentence before calls schooling for a male of the family 'the most prevailing incentive to our labor'. WRONG CHOICES: the wedding is TRUE in the same book ('to earn money to complete their wedding outfit'), so it is a real use, if not the dominant one: drop it. The mortgage, a widowed mother and the younger children's schooling are true too: never offer them. A farm in the West and a shop of their own are named as a purpose nowhere in the book (searched through to the end by the web reader): both are safe. 'Schooling for themselves' is true of at least one girl in it (Harriot Curtis worked 'to earn the money necessary for a year's study'); Robinson says plainly that a brother's schooling was the dominant one, so the choice is wrong as asked, but the stem must keep 'the dominant thought' and 'a great many'. Suggested set: 'A farm out West for the family', 'A shop of their own', 'Schooling for themselves'. The judge's 'Mill pay was the best that most of the farmers' daughters there could get' has no source: say 'about twice a housemaid's'. Her name in the mill was Harriet Hanson. R4 (the pupils of the convent): KEY PASSES, the number does not. Mostly Protestant and well off: Mass Moments, 'Protestant girls from privileged families' (https://www.massmoments.org/moment-details/charlestown-convent-lies-in-ruins.html); Wikipedia, the 'primarily liberal Unitarian' upper class, and only six Catholics. The count is 47 in Wikipedia, 57 in Grokipedia, 50 to 60 in Mass Moments: write 'about fifty girls'. The same doubt covers the 47 that the judge would put in the Know-Nothing context: 'Most of the girls at the convent's school were the daughters of Protestants' needs no number. They fled by the back of the garden, so 'get out' is better than 'lead out'. Fire companies stood by, and 12 of 13 tried were acquitted: ok (Wikipedia). Buzzell's trade: Grokipedia calls him a brickmaker in one place and a truckman in another; leave it out or find a second source. Wrong choices (Irish laborers' daughters, orphans, girls training to be nuns): ok. STILL SEEN ONLY AS EXTRACTS OR NOT OPENED: the State Museum's $100 to $10, Indiana's article 10, the 1824 repeal, William English's date for Illinois, inspectors' stamps on Whitney's muskets. Indiana's and the museum's pages exist but refused the reader. FOR THE CARD: the walkout of 1834 was against a cut that had been announced, not one already in the pay; the run on the banks came first. The Associated Press began with riders as well as the wire."
+}
