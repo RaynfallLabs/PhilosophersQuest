@@ -1,0 +1,29 @@
+{
+ "unit": "rome-and-the-first-christians",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "and they spread the news.",
+   "fix": "and they spread the news. Later the emperor Nero had Christians in Rome killed.",
+   "why": "The framing note asks that Rome's killings be named by who ordered them, and units.json gives 'Nero and the Christians' to this unit, but it goes from Pilate to Pliny without him (facts F3). The card_trim makes room: 750 words with every change here."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "He set his soldiers on its people, and thousands died.",
+   "fix": "He set his soldiers on its people, and they killed thousands.",
+   "why": "The dead have no doer. b642efd11e's stem says it plainly."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "Many of those certificates have been found in Egypt.",
+   "fix": "Many have been found in Egypt."
+  }
+ ],
+ "note": "T2 audit, questions and card read. Nero is missing among those who ordered Christians killed, and the dead of Thessalonica have no doer in the card. The rest is clean: the faith is told as its followers know it, the ban on the old gods as plainly as the persecution, and Caiaphas is neutral."
+}

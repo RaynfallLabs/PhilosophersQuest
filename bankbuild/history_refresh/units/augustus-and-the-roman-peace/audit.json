@@ -1,0 +1,53 @@
+{
+ "unit": "augustus-and-the-roman-peace",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "0f309e3f1f",
+   "rule": 1,
+   "severity": "medium",
+   "what": "the first fiddles in Europe were made more than 800 years after him.",
+   "fix": "the first fiddles in Europe were made more than 800 years after him. After the fire, Tacitus says, Nero had Christians in Rome put to death.",
+   "why": "Context. Nero is shown only being kind. The same Tacitus says that he had Christians in Rome killed, and neither this unit nor rome-and-the-first-christians tells it, though units.json gives it to that unit. SOURCE: not in this unit's facts.md. It is in rome-and-the-first-christians/facts.md F3 (Annals 15.44, after the gardens of 15.38-39 in this unit's F37). That he blamed them for the fire is in neither fact sheet, so the fix leaves it out."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "But a rumor spread that he had sung about the fall of Troy during the fire.",
+   "fix": "But a rumor spread that he had sung during the fire. Later, Tacitus says, Nero had Christians in Rome put to death.",
+   "why": "The same gap as in 0f309e3f1f, with the same source. The card_trim makes room: 749 words with every change here."
+  },
+  {
+   "where": "d8b9d2c222",
+   "rule": 1,
+   "severity": "medium",
+   "what": "wrote that about 70,000 people died in the three towns.",
+   "fix": "wrote that her army killed about 70,000 people in the three towns.",
+   "why": "Context. The dead have no doer. The bank says 'his men killed about 8,000' of Alexander at Tyre; Boudica's dead need the same plainness (facts F19)."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "The historian Tacitus says that about 70,000 people died there before an army beat her.",
+   "fix": "The historian Tacitus says that they killed about 70,000 people there before an army beat her.",
+   "why": "The same dead with no doer, in the card. 'They' are Boudica and the Iceni of the sentence before."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "Twelve years later he was strangled,",
+   "fix": "Twelve years later his wrestling partner strangled him,",
+   "why": "Hides a doer that a97dc03e74's context names (facts F32)."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "dressed up as Hercules, with a lion skin and a club, and fought",
+   "fix": "dressed up as Hercules and fought"
+  }
+ ],
+ "note": "T2 audit, questions and card read. Nero's killing of the Christians is left out where he is praised for his gardens, and Boudica's 70,000 dead have no doer. The rest is clean: slavery, conquest and the end of the elections are each stated, and the fiddle is told as a legend."
+}

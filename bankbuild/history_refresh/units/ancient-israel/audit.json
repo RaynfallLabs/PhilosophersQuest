@@ -1,0 +1,29 @@
+{
+ "unit": "ancient-israel",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "c71cdff70c",
+   "rule": 1,
+   "severity": "medium",
+   "what": "when the Romans sold many captives as slaves in other lands.",
+   "fix": "when the Romans sold many captives as slaves in other lands. Cassius Dio, a Roman, counted 580,000 Jews killed in that war, a number that historians still argue over.",
+   "why": "Context. The stem says only that Hadrian 'put down a great revolt', and no question or card says that anyone was killed in it. The count is in facts F35."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "The Romans sold many captives as slaves in other lands.",
+   "fix": "The Romans killed or enslaved great numbers of Jews in both wars.",
+   "why": "The card gives no dead for AD 70 or for AD 135, though e41a974146's context counts them (facts F27, F35). The card_trim makes room: 750 words with both changes."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "he rebuilt the Temple more splendidly.",
+   "fix": "he rebuilt the Temple."
+  }
+ ],
+ "note": "T2 audit, questions and card read. The dead of Hadrian's war are missing (medium), and of both wars in the card (low). The rest is clean: 'the Bible tells' and 'the Talmud tells' throughout, neither doubted nor proved, and each wrong has its doer."
+}
