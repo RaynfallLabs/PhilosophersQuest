@@ -554,3 +554,18 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   growth of government in Higgs's words. 'Most of the shells' stands. An eleventh from the reserve if the
   judge finds one fair: the Christmas truce (R1, mended) or the munition women (R2), since the unit has only
   one question of life.
+- `india-from-the-company-to-freedom`, after the judge: take the five rewrites (a second trick for Clive; the
+  examination, with the Congress asking; Dyer's pride with a rival, and Tagore in the stem; Mountbatten's own
+  reason; who shot Gandhi), and ADD the famine of 1876-78 turned round to what Temple had done in Bihar.
+  Card, sourced in facts.md: the railways, the courts and the universities beside the famines, in plain facts
+  with nothing weighed; English schools, and the Bengal famine of 1943 if there is room.
+- `the-first-world-war`, after the judge: take the four rewrites (Mexico with a rival, and the submarines of 1917 in
+  the context; three things that would offend more; the hospital beside the baths; how the Spanish flu got
+  its name), and ADD the munition women as the eleventh. First substitute: the Christmas truce as the judge
+  rewrote it. The truce goes on the card and into the context of the Marne if there is room. The card opens
+  with why the lines did not move, and gives America's entry in order: the Lusitania, the submarines let loose
+  again, the telegram. Card too: tanks, gas, airplanes, the soldiers from the empires, 'safe for democracy'.
+- `the-peace-that-failed`, after the judge: take the three rewrites (what Turkey asked for in 1943, with the Ottoman
+  court told outright in the stem; a second German prize for Japan; what Wilson asked of his own senators),
+  and ADD the Hall of Mirrors as the eleventh. First substitute: Celal Bey and the river. Card: the Young Turks
+  by name, Celal Bey, the Assyrians and the Ottoman Greeks killed in the same years, 'mandate' in one line.
