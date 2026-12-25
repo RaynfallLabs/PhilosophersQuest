@@ -622,3 +622,9 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   clause, no number, that the soldiers raped great numbers of women. Reserve 1 (the order on Okinawan speech) is
   worth having only with new wrong choices: never the leaflet. For the judge: weigh Hoover (reserve 2) and
   Okinawa for the eleventh, or none.
+- `the-holocaust`, after the fact-check: take every mend. The consul's line named Surinam and Curaçao ('certain far-off
+  places'; 'Which of these places did it name?'), and the Dutch envoy in Riga left the governor out first.
+  Theresienstadt: about 34,000 dead, by the museum's count. The books of the dead that SURVIVE hold 69,000 names;
+  many certificates are lost. Babyn Yar: 'the Soviet authorities'. For the judge: weigh Höfle's radio message
+  (reserve 2, as mended: 'sent a count by radio') for the eleventh, since how the number is known is the unit's
+  best answer to denial; and say whether any question is too full (the first carries two stories).

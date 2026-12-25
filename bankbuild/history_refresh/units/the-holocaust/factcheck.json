@@ -1,0 +1,601 @@
+{
+ "unit": "the-holocaust",
+ "questions": {
+  "30ebc187b6": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The St. Louis left Hamburg on May 13, 1939, with 937 passengers, almost all Jewish refugees",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/voyage-of-the-st-louis"
+    },
+    {
+     "claim": "Cuba, the United States and Canada would not take them",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/voyage-of-the-st-louis",
+     "note": "Cuba let 28 land. The ship never asked Canada; Canadians asked for them and the government declined (pier21.ca). 'The governments ... would not take them' is true as worded; 'would not take the rest' would be exact for Cuba."
+    },
+    {
+     "claim": "Britain 288, France 224, Belgium 214, the Netherlands 181; the Nazis murdered 254",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/voyage-of-the-st-louis",
+     "note": "Older pages give about 227. USHMM's 254 is the count from its own passenger study."
+    },
+    {
+     "claim": "Sugihara wrote about 2,100 visas (his list runs to 2,140) in July and August 1940",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/chiune-sempo-sugihara"
+    },
+    {
+     "claim": "The ministry told him to give visas only to people who had a visa for a country beyond Japan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chiune_Sugihara",
+     "note": "Asked three times, it answered the same each time; USHMM prints a cable with the same rule."
+    },
+    {
+     "claim": "The line named ONE far-off place",
+     "result": "error",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/jan-zwartendijk",
+     "note": "It named more than one. USHMM prints the words: 'an entrance visa is not required for the admission of aliens to Surinam, Curaçao, and other Dutch possessions in America.' The stem's 'one far-off place' is untrue. Fix: 'It said that certain far-off places asked for no visa, and it left out that one still had to ask leave to land there. Which of these places did it name?' Context: 'The line named Surinam too.'"
+    },
+    {
+     "claim": "Key: Curaçao; Palestine, Madagascar and the Philippines are wrong",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/polish-jewish-refugees-in-lithuania-unexpected-rescue-1940-41",
+     "note": "Surinam is not among the choices, so there is no second right answer. The British envoy in Kaunas gave out about 700 certificates for Palestine, but those were real permits, not a line saying that no visa was needed."
+    },
+    {
+     "claim": "'He left out on purpose that the island's governor had to let them land' (Zwartendijk)",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Jan_Zwartendijk",
+     "note": "The first line, for Pessla Lewin, was written by L. P. J. de Decker, the Dutch envoy in Riga, who left the governor out at her asking (jewishgen.org; remember.org). In Gutwirth's memory Zwartendijk agreed to leave it out as well. Fix: 'The Dutch envoy in Riga had first written it, leaving out on purpose that the governor had to let them land, and Zwartendijk copied it more than 2,000 times.'"
+    },
+    {
+     "claim": "Zwartendijk wrote it more than 2,000 times (2,345 is the highest number)",
+     "result": "ok",
+     "source": "https://www.jewishgen.org/databases/Lithuania/Sugihara.htm"
+    },
+    {
+     "claim": "About 90 percent of Lithuania's Jews were murdered by the Germans and Lithuanian helpers",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/lithuania"
+    },
+    {
+     "claim": "Sugihara lost his post in 1947: a staff cut by the ministry's account, 'that incident' by his wife's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chiune_Sugihara",
+     "note": "USHMM gives only the staff cut. The context keeps both with their owners, which is right."
+    }
+   ]
+  },
+  "e3e2b2ff2a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "September 29-30, 1941; 33,771 Jews, reported to Berlin on October 2 (Report No. 101)",
+     "result": "ok",
+     "source": "https://phdn.org/archives/einsatzgruppenarchives.com/osr101.html"
+    },
+    {
+     "claim": "Blobel's Sonderkommando 4a and German police shot them; Ukrainian police helped",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Babi_Yar"
+    },
+    {
+     "claim": "Eberhard, Jeckeln and Rasch planned it on September 26",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Babi_Yar"
+    },
+    {
+     "claim": "The key: the draft named the Jews, the printed text did not",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Babi_Yar_memorials",
+     "note": "Draft of December 25, 1943: 'committed mass murder of the Jewish population'. Printed: 'brought thousands of civilians to the corner of Melnykova and Dorohozhytska streets'."
+    },
+    {
+     "claim": "Aleksandrov made the change (second source found)",
+     "result": "ok",
+     "source": "https://ukrainianjewishencounter.org/en/babyn-yar-history-and-memory-chapter-6/",
+     "note": "The book 'Babyn Yar: History and Memory', ch. 6: Molotov and Khrushchev read the draft, then Aleksandrov 'edited the document, from which even passing references to Jews were deleted'. A Russian columnist (Simkin) credits Molotov's own hand. The book prints the text as 'herded thousands of innocent Soviet citizens'; the usual Russian phrase is 'peaceful Soviet citizens'. 'Civilians' is a fair translation. Optional: 'after Molotov and Khrushchev had read it'."
+    },
+    {
+     "claim": "The other three changes did not happen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Babi_Yar_memorials",
+     "note": "Both texts say 'Hitlerist bandits', so no 'Germans' became 'Fascists'; neither text as printed there names Ukrainian police."
+    },
+    {
+     "claim": "'the monument that Moscow put there in 1976 did not name them either'",
+     "result": "uncertain",
+     "source": "https://ukrainianjewishencounter.org/en/babyn-yar-history-and-memory-chapter-6/",
+     "note": "The silence is right: 'Here in 1941-1945 more than a hundred thousand citizens of Kyiv and prisoners of war were shot ...' (USHMM says the same of the text). But no page read says that Moscow built it. Fix: 'the monument that the Soviet authorities put there in 1976'."
+    },
+    {
+     "claim": "Soviet mines caused the explosions; the Germans used them as the excuse",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/kiev-and-babi-yar"
+    },
+    {
+     "claim": "'still believed in their resettlement' (Report No. 128, November 2, 1941)",
+     "result": "ok",
+     "source": "https://phdn.org/archives/einsatzgruppenarchives.com/osr128.html",
+     "note": "Letter for letter: 'until the moment of their execution, still believed in their resettlement'."
+    },
+    {
+     "claim": "About 2 million Jews were murdered by shooting",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution",
+     "note": "USHMM: 'About 2 million' in mass shootings and related massacres."
+    }
+   ]
+  },
+  "902d788f2e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "January 20, 1942; Heydrich and fourteen others, Eichmann among them",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/wannsee.asp",
+     "note": "The minutes list 14 names besides Heydrich, who opens the meeting."
+    },
+    {
+     "claim": "Hitler had decided by December 1941",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Reich_Chancellery_meeting_of_12_December_1941",
+     "note": "Historians differ on the month. USHMM: Nazi leaders decided in 1941."
+    },
+    {
+     "claim": "Over 11 million Jews, with England 330,000 and Ireland 4,000; 'evacuation' to the East",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/wannsee.asp"
+    },
+    {
+     "claim": "Over 65, badly wounded veterans, and high decorations (Iron Cross, First Class) go to the old-age ghetto",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/wannsee.asp"
+    },
+    {
+     "claim": "The key: 'With this expedient solution, in one fell swoop many interventions will be prevented.'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/wannsee.asp",
+     "note": "Read with the lines before and after it: this is the only reason given."
+    },
+    {
+     "claim": "The wrong choices: service repaid, trains saved, hostages",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/wannsee.asp",
+     "note": "None is in the minutes. On trains, Bühler says only that transport is no great matter in the General Government."
+    },
+    {
+     "claim": "Himmler, October 4, 1943: 'the evacuation of the Jews, the extermination of the Jewish people'; recorded; each German 'has his decent Jew'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Posen_speeches"
+    },
+    {
+     "claim": "'about 33,000 people died there'",
+     "result": "error",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/theresienstadt",
+     "note": "USHMM now says 'About 34,000'; Wikipedia's exact figure is 33,521 to April 20, 1945, and more after. Neither page gives 33,000. Fix: 'about 34,000 people died there, by the count of the United States Holocaust Memorial Museum, and the SS sent about 88,000 more away, of whom about 3,500 lived.'"
+    },
+    {
+     "claim": "Thirty copies; one survived; Kempner had it in March 1947",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wannsee_Conference"
+    },
+    {
+     "claim": "Eichmann in 1961: 'certain over-plain talk and jargon expressions had to be rendered into office language by me'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wannsee_Conference",
+     "note": "The trial transcript itself was not reached; the words rest on Wikipedia's quotation from it."
+    }
+   ]
+  },
+  "d9d7b06912": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Pilecki let himself be taken on September 19, 1940; escaped April 26-27, 1943; shot May 25, 1948",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Witold_Pilecki",
+     "note": "His commander put it to him as an invitation; he agreed. The stem's wording is safe."
+    },
+    {
+     "claim": "The Soviet commission of 1945: four million",
+     "result": "ok",
+     "source": "https://www.auschwitz.org/en/stop-denial/number-of-auschwitz-victims/"
+    },
+    {
+     "claim": "How it was reached: former prisoners, and what the crematoria could have done",
+     "result": "ok",
+     "source": "https://phdn.org/histgen/auschwitz/piper-meyer-2003.html",
+     "note": "Piper: the commission multiplied time by capacity and took off a fifth. 'A guess' is a little loose; 'a reckoning' is fairer."
+    },
+    {
+     "claim": "The key, in Piper's own words",
+     "result": "ok",
+     "source": "https://phdn.org/histgen/auschwitz/piper-meyer-2003.html",
+     "note": "'the only basis for establishing the number of victims of the camp must be sources on deportation to Auschwitz from specific localities, regions, and countries' and the rise and fall in the number of prisoners. ADD to the context: the SS destroyed the camp's own transport lists before the Red Army came, so he used the records left in the lands that the trains came from."
+    },
+    {
+     "claim": "The wrong choices: death books, families' names, prisoners' memories",
+     "result": "ok",
+     "source": "https://phdn.org/histgen/auschwitz/piper-meyer-2003.html",
+     "note": "None was his main basis. He cites the death books and testimony only on side points, and never names sent in by families. 'Mainly' in the stem is needed; keep it."
+    },
+    {
+     "claim": "'so the camp's books of the dead hold only about 69,000 names'",
+     "result": "error",
+     "source": "https://www.auschwitz.org/en/stop-denial/death-certificates/",
+     "note": "The number is right (68,864) but the 'so' is not the whole cause. The museum: about 90,000 certificates were made and the set 'is incomplete', and about 200,000 registered prisoners died. Fix: 'The SS murdered most of the Jews within hours of their coming and wrote down no names for them. The books of the dead that survive hold about 69,000 names, all of prisoners who had been given numbers.'"
+    },
+    {
+     "claim": "France's lists, Greek railway tickets, ghetto numbers for Poland; censors; nothing printed before 1990",
+     "result": "ok",
+     "source": "https://www.auschwitz.org/en/education/e-learning/podcast/the-research-on-the-number-of-victims-of-the-camp/",
+     "note": "The speaker is Piotr Setkiewicz of the museum, on Piper's work."
+    },
+    {
+     "claim": "1.1 million; nearly a million Jews; 70,000-75,000 Poles; 21,000 Roma; 15,000 Soviet prisoners of war",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Auschwitz_concentration_camp"
+    }
+   ]
+  },
+  "306535a99d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "'Friday, 26 June 1942 has been a great day for Oneg Shabbat. This morning, the English radio broadcast about the fate of Polish Jewry.'",
+     "result": "ok",
+     "source": "https://www.jewishgen.org/yizkor/terrible_choice/ter004.html"
+    },
+    {
+     "claim": "'Our toils and tribulations, our devotion and constant terror have not been in vain'",
+     "result": "ok",
+     "source": "https://www.jewishgen.org/yizkor/terrible_choice/ter004.html",
+     "note": "He goes on that it does not matter whether the news stops the killing: 'we have fulfilled our duty'. Worth adding, since the next sentence says that the trains ran all the same."
+    },
+    {
+     "claim": "The broadcast gave 700,000; the news came mostly from the Bund",
+     "result": "ok",
+     "source": "https://www.jhi.pl/en/articles/june-26-1942-bbc-informs-about-the-extermination-of-polish-jews,5812",
+     "note": "JHI says 'probably'; add the word. JHI also says that 700,000 was Oneg Shabbat's own estimate, and that its reports reached the West through the Home Army."
+    },
+    {
+     "claim": "The wrong choices: box buried, guns, food",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/the-oneg-shabbat-archive",
+     "note": "The first part was buried on August 3, 1942, after the note. The note names only the broadcast."
+    },
+    {
+     "claim": "About 265,000 sent to Treblinka from July 22 to September 1942",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treblinka_extermination_camp"
+    },
+    {
+     "claim": "780,000 to 925,000 murdered at Treblinka",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treblinka_extermination_camp",
+     "note": "The low end is the Polish inquiry of 1946 (Lukaszkiewicz), the high end USHMM's; Arad has about 870,000. 'By historians' counts' will do; naming USHMM for the 925,000 is better."
+    },
+    {
+     "claim": "Risings at Treblinka (August 2) and Sobibor (October 14), 1943; some got away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sobibor_extermination_camp"
+    },
+    {
+     "claim": "Found March 7, 1944; shot with his family and with Wolski and Wysocki",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emanuel_Ringelblum"
+    },
+    {
+     "claim": "Three lived; two parts found (1946, 1950); the third never found",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/the-oneg-shabbat-archive",
+     "note": "USHMM counts two staff members who lived; Bluma Wasser is the third in other sources."
+    },
+    {
+     "claim": "Sendler's jars with the children's true names",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Irena_Sendler"
+    }
+   ]
+  },
+  "6d86f586a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "April 19 to May 16, 1943; some 700-750 fighters; pistols, few rifles, homemade bombs; German tanks and guns; burning ordered April 23",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Warsaw_Ghetto_Uprising",
+     "note": "Grokipedia's lead says 700 to 1,000; its body has 500 and 250."
+    },
+    {
+     "claim": "The key: the picture is in the Stroop Report, 'a souvenir album for Heinrich Himmler', bound in black leather",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stroop_Report",
+     "note": "Three leather copies (Himmler, Krüger, Stroop) and one unbound. The key is true; the context could say 'and two more like it'."
+    },
+    {
+     "claim": "The picture is known from the report and from nowhere else",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Warsaw_Ghetto_boy",
+     "note": "Photograph 14 of the Warsaw copy and 17 of the American copy; no other source for it is named on either page. The photographer is not known. No source gives it to Ringelblum, the fireman or a soldier's knapsack."
+    },
+    {
+     "claim": "56,065 Jews caught or killed, by Stroop's count",
+     "result": "ok",
+     "source": "https://www.jewishvirtuallibrary.org/the-stroop-report-may-1943"
+    },
+    {
+     "claim": "Jackson told the court of the leather binding",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/11-21-45.asp",
+     "note": "'beautifully bound in leather with the loving care bestowed on a proud work'. He gives the title as 'The Jewish ghetto in Warsaw no longer exists'."
+    },
+    {
+     "claim": "Blösche, put to death in East Germany in 1969; the boy not known for certain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Warsaw_Ghetto_boy"
+    },
+    {
+     "claim": "Grzywaczewski, a fireman, took pictures in secret",
+     "result": "ok",
+     "source": "https://www.wgbh.org/news/2023-01-21/a-firefighters-1943-photos-of-the-warsaw-ghetto-uprising-have-been-found"
+    },
+    {
+     "claim": "Anielewicz, April 23, 1943: 'The dream of my life has risen to become fact. Self-defense in the ghetto will have been a reality.'",
+     "result": "ok",
+     "source": "https://www.jewishvirtuallibrary.org/the-last-letter-from-morde",
+     "note": "Letter for letter. The next line is 'Jewish armed resistance and revenge are facts.'"
+    },
+    {
+     "claim": "Anielewicz died on May 8",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Warsaw_Ghetto_Uprising"
+    }
+   ]
+  },
+  "bcb62e7f2d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Duckwitz warned Hedtoft on September 28, 1943",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rescue_of_the_Danish_Jews"
+    },
+    {
+     "claim": "About 7,200 Jews to Sweden; 470 caught; 51 died",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/rescue-in-denmark",
+     "note": "About 680 relatives who were not Jewish crossed too. Wikipedia has 464 arrested."
+    },
+    {
+     "claim": "The key: in January 1945 Dekanozov told Sweden that Wallenberg was under Soviet protection",
+     "result": "ok",
+     "source": "https://lagen.nu/sou/2003:18",
+     "note": "The Swedish state inquiry: found and 'tagits i beskydd av sovjetiska militärmyndigheter i Budapest'. It dates this January 17, Wikipedia January 16; 'in the very days' covers both."
+    },
+    {
+     "claim": "'That the Germans had murdered him' is wrong for January 1945",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Raoul_Wallenberg",
+     "note": "Soviet-run Hungarian radio said so on March 8, 1945, and the note of 1947 guessed at Hungarian Nazis. The month in the stem must stay."
+    },
+    {
+     "claim": "'That it had caught him spying' and 'That he had asked to see Moscow' are wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Raoul_Wallenberg",
+     "note": "Suspicion of spying was the inner reason for the arrest; Sweden was not told it. 'Asked to see Moscow' reads oddly; 'That he had asked to go to Moscow' is plainer."
+    },
+    {
+     "claim": "1947: 'is not in the Soviet Union, and he is not known to us' (Vyshinsky)",
+     "result": "ok",
+     "source": "https://www.raoul-wallenberg.eu/?p=6511",
+     "note": "The Swedish text of August 18, 1947, agrees (lagen.nu)."
+    },
+    {
+     "claim": "1957: a paper said that he died suddenly in his cell on July 17, 1947",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Raoul_Wallenberg"
+    },
+    {
+     "claim": "Yakovlev in November 2000: shot in the Lubyanka",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/news/wallenberg-was-shot-in-lubyanka-prison-1.1118157",
+     "note": "'Now we have no doubts he was shot in the Lubyanka'; the report names no evidence. 'No paper has proved it' would be fair to add."
+    },
+    {
+     "claim": "Braham: 7,000 to 9,000 saved",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Raoul_Wallenberg"
+    },
+    {
+     "claim": "Danish officials kept asking and food was sent",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rescue_of_the_Danish_Jews"
+    },
+    {
+     "claim": "Sweden sent Wallenberg in the summer of 1944",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Raoul_Wallenberg",
+     "note": "At the urging of America's War Refugee Board; worth a clause if there is room."
+    }
+   ]
+  },
+  "58ec07a87f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The second leaflet: 'since the conquest of Poland three hundred thousand Jews have been murdered in this country in the most bestial way'",
+     "result": "ok",
+     "source": "https://libcom.org/library/white-rose-leaflet-2"
+    },
+    {
+     "claim": "'he is guilty, guilty, guilty!'",
+     "result": "ok",
+     "source": "https://libcom.org/library/white-rose-leaflet-2",
+     "note": "'But he cannot be exonerated; he is guilty, guilty, guilty!'"
+    },
+    {
+     "claim": "Caught February 18, 1943, by Jakob Schmid; tried by Freisler and put to death February 22, about 5 p.m.; Sophie was 21",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sophie_Scholl"
+    },
+    {
+     "claim": "The key: from July 1943 the Royal Air Force dropped it as 'The Manifesto of the Students of Munich'",
+     "result": "ok",
+     "source": "https://www.dhm.de/journal/en/post/leaflets-against-dictatorship-the-white-rose-and-18-february-1943",
+     "note": "Over 5 million copies, by the German Historical Museum."
+    },
+    {
+     "claim": "Moltke got it out through Scandinavia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/White_Rose"
+    },
+    {
+     "claim": "The wrong choices: bishop, Goebbels, burning",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/White_Rose",
+     "note": "None is in a source. Bishop Galen's sermon had moved the group earlier; no bishop read the leaflet out. Thomas Mann praised the group on the BBC, and no choice says so."
+    },
+    {
+     "claim": "April 19, 1943: Graf, Huber and Schmorell sentenced; Probst died with the Scholls",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/White_Rose"
+    },
+    {
+     "claim": "Sophie joined the girls' branch of the Hitler Youth at 12",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sophie_Scholl"
+    }
+   ]
+  },
+  "22f6993326": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Lemkin lost 49 relatives; the word is from his book of 1944; it stands in the indictment",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/coining-a-word-and-championing-a-cause-the-story-of-raphael-lemkin"
+    },
+    {
+     "claim": "Six million, nearly two of every three",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust"
+    },
+    {
+     "claim": "Orders were no excuse; twelve to hang",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/judlawch.asp",
+     "note": "Bormann was sentenced in his absence; Göring killed himself first. 'Sentenced to hang' is right."
+    },
+    {
+     "claim": "The judgment left Lemkin angry",
+     "result": "ok",
+     "source": "https://law-journals-books.vlex.com/vid/nuremberg-drafting-genocide-convention-913629058",
+     "note": "Schabas: 'angry that the judgment at Nuremberg did not condemn Nazi atrocities perpetrated prior to the war'."
+    },
+    {
+     "claim": "The key, Article 1: 'genocide, whether committed in time of peace or in time of war, is a crime under international law which they undertake to prevent and to punish'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/20th_century/genocide.asp"
+    },
+    {
+     "claim": "Is anything else in Article 1 a second right answer?",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/20th_century/genocide.asp",
+     "note": "Its only other matter is the duty to prevent and to punish, and no choice says that. Death is nowhere (Article 5: 'effective penalties'), silence nowhere, and Article 2 leaves out political groups."
+    },
+    {
+     "claim": "The tribunal on the time before the war",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/Imt/judlawre.asp",
+     "note": "'The Tribunal therefore cannot make a general declaration that the acts before 1939 were crimes against humanity within the meaning of the Charter'. The context's summary is fair; 'could not declare in general' is nearer."
+    },
+    {
+     "claim": "The Soviet Union and others had political groups taken out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Genocide_Convention"
+    },
+    {
+     "claim": "Jackson: 'There is no count in the Indictment that cannot be proved by books and records.'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/imt/11-21-45.asp"
+    },
+    {
+     "claim": "USHMM: around 3.3 million, around 1.8 million, at least 250,000 Roma, 250,000-300,000 disabled people",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution",
+     "note": "As the page stands (last edited September 26, 2023). For the Roma it adds 'possibly as high as 500,000'."
+    }
+   ]
+  },
+  "f91abed0a6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Eisenhower at Ohrdruf, April 12, 1945: 'to give first-hand evidence of these things if ever, in the future, there develops a tendency to charge these allegations merely to \"propaganda.\"'",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/ohrdruf"
+    },
+    {
+     "claim": "April 19: 'about a dozen leaders of Congress and a dozen prominent editors'",
+     "result": "ok",
+     "source": "https://encyclopedia.ushmm.org/content/en/article/ohrdruf"
+    },
+    {
+     "claim": "Himmler's note, 1:30 p.m., November 30, 1941: 'Judentransport aus Berlin' / 'Keine Liquidierung'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/David_Irving_v_Penguin_Books_and_Deborah_Lipstadt/V"
+    },
+    {
+     "claim": "Irving called it 'incontrovertible evidence' of a general order (Hitler's War, 1977)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/David_Irving_v_Penguin_Books_and_Deborah_Lipstadt/XIII",
+     "note": "Para 13.22, and 5.97. The book itself was not read. From the mid-1980s he granted that it was about one train (5.99)."
+    },
+    {
+     "claim": "The key: one train from Berlin; the other three groups are nowhere in the note",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/David_Irving_v_Penguin_Books_and_Deborah_Lipstadt/V"
+    },
+    {
+     "claim": "Jeckeln's men had shot the train's people between 8:15 and 9 that morning",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rumbula_massacre"
+    },
+    {
+     "claim": "No evidence that the order was Hitler's",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/David_Irving_v_Penguin_Books_and_Deborah_Lipstadt/XIII",
+     "note": "13.21: 'There is no evidence that Hitler \"summoned\" Himmler to his headquarters and \"obliged\" him to telephone to Heydrich'."
+    },
+    {
+     "claim": "'all tend to exonerate Hitler'; 'If indeed they were genuine errors or mistakes, one would not expect to find this consistency.'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/David_Irving_v_Penguin_Books_and_Deborah_Lipstadt/XIII",
+     "note": "13.142, letter for letter."
+    },
+    {
+     "claim": "'persistently and deliberately misrepresented and manipulated historical evidence'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/David_Irving_v_Penguin_Books_and_Deborah_Lipstadt/XIII",
+     "note": "13.167, letter for letter."
+    },
+    {
+     "claim": "No survivors were called",
+     "result": "ok",
+     "source": "https://themorningnews.org/birnbaum-v--deborah-lipstadt/",
+     "note": "Lipstadt: 'a strategic, forensic decision'; with Irving his own lawyer she 'didn't think it was ethical' to put them in the box."
+    },
+    {
+     "claim": "Gray ruled on April 11, 2000",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Irving_v_Penguin_Books_Ltd"
+    }
+   ]
+  }
+ },
+ "unit_notes": "READ ALOUD: no choice insults the dead, makes light of the murders or offers a denier's claim, and no line describes killing beyond the fact. Irving's claim stands only after the finding against him. Weakest in tone: 'The Germans had let food into the ghetto' (306535a99d), a kindness that never was; harmless as a wrong choice. PAGES: read through WebFetch, which gives short extracts, not whole pages; quotations were matched to those extracts. Yad Vashem and POLIN refused the tool. Not reached in the original: the transcript of Eichmann's trial, Irving's book of 1977, Piper's study of 1991 (his review of 2003 was read instead) and the Russian text of the Soviet report. RESERVES. R1 (State Department's telegram): sound; USHMM has 'await their turns on the waiting list' and the lights of Miami; the three wrong choices are false. Usable only if the St. Louis leaves question 1. R2 (Höfle): usable with a mend. The message with the figures went to Franz Heim in Krakow; only part of the one to Eichmann in Berlin was caught. Say 'sent a count by radio'. Stephen Tyas found it in 2000 and published it with Peter Witte in 2001. The count is of arrivals to the end of 1942. Key and wrong choices hold. The best of the five. R3 (Danish Jews at Theresienstadt): the key is what USHMM suggests, but it says the protests 'may' have prevented it, and others credit Swedish talks as well. Change 'What helped them most?' to 'What does the Holocaust Museum in Washington think may have kept them from being sent on?' The wrong choices are false (the ghetto was freed in May 1945). It repeats the context of bcb62e7f2d, which would have to lose the line. R4 (whom Eisenhower asked for): true, but the stem leans to the key and the context of f91abed0a6 gives it. Not usable as it stands. R5 (Irving's errors): true (13.142), but the context of f91abed0a6 prints the key. Usable only in place of that question."
+}
