@@ -138,3 +138,7 @@ R3, the general's blackboard. "That Lumumba had fallen" would need mending, sinc
 
 Twins: the old history bank asks what the passbook was (09eebf0d9c), where the people of Sharpeville were shot (853070e5e8) and what the students of Soweto marched against (1e6bc4d822); that is the bank that these units replace, so none is marked. No other bank keys Lumumba's killers, the race law, Janson's words or New York's reply.
 Strands now: ideas 3, people 3, events 3, evidence 2.
+
+## LEAD ENTRIES, after the re-check
+- F-LEAD1. Lumumba was shot with Belgian officers at the scene; by two accounts one of them, Captain Julien Gat, commanded the firing squad. Do not write that they only looked on.
+- F-LEAD2. The act of 1950: a white person was one who "in appearance obviously is, or who is generally accepted as a white person," but not one who looked white and was "generally accepted as a coloured person," the law's term for people of mixed descent.

@@ -156,3 +156,8 @@ Strands: people 3, events 3, ideas 2, evidence 2. No twin.
 
 Twins: the old history bank keys Arkhipov (dae2eea3fe), the Tonkin attack (8411e5281d), Hue's lists (6062eb5341) and Thompson's order (03b0d9b8f5). That is the bank that these units replace, so none is marked. No other live bank and no other new unit has a key of this unit.
 Strands now: people 3, events 4, ideas 2, evidence 2.
+
+## LEAD ENTRIES, after the re-check
+- F-LEAD1. Castro took over the BIG stores and the wholesalers in 1960; more than 55,000 small shops, bars and workshops were still open until March 1968.
+- F-LEAD2. The last American infantry battalion left Vietnam in August 1972; the last American fighting units had gone home by the end of March 1973.
+- F-LEAD3. From January 1981 Vietnam's families were allowed to work plots on contract, and harvests rose.

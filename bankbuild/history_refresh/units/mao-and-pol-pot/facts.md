@@ -132,3 +132,7 @@ strangest of the four, though the guess is still the editors.
 
 Twins: the old history bank asks what Duch used Vann Nath for (317da3a243) and is the bank that these units replace, so it is not marked. No other bank keys Changchun, the workers at Tsinghua or Zhao's tapes. Economics 52faf28618 asks how Phnom Penh was emptied, which our stem states and does not ask.
 Strands now: people 4, events 2, ideas 2, evidence 2, life 1.
+
+## LEAD ENTRIES, after the re-check
+- F-LEAD1. Peng's letter is dated July 14, 1959. Mao had it copied out on the 16th or 17th and answered on the 23rd, nine days after it was WRITTEN.
+- F-LEAD2. The second cable from Britain's ambassador (2,700 to 3,400 dead) is the ambassador's, as Feng Congde reports it; it is not Feng's own.
