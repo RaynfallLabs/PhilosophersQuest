@@ -1,0 +1,931 @@
+{
+ "unit": "september-11-and-after",
+ "questions": {
+  "6990d38014": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the first of the three charges is America's soldiers in Arabia",
+     "result": "ok",
+     "source": "https://irp.fas.org/world/para/docs/980223-fatwa.htm",
+     "note": "The statement of February 23, 1998 was read by its parts. 'First, for over seven years the United States has been' occupying 'the lands of Islam in the holiest of places', the Arabian Peninsula."
+    },
+    {
+     "claim": "WRONG CHOICES: Israel; the people of Iraq. Could either be called the first?",
+     "result": "ok",
+     "source": "https://irp.fas.org/world/para/docs/980223-fatwa.htm",
+     "note": "No. 'Second, despite the great devastation inflicted on the Iraqi people'; 'Third, if the Americans' aims behind these wars are religious' ..., they also serve Israel. Iraq is touched on inside the first charge too, but only as proof that the bases in Arabia were used against Muslims; the charge there is the occupation."
+    },
+    {
+     "claim": "WRONG CHOICE: 'It let its people choose their rulers'",
+     "result": "ok",
+     "source": "https://irp.fas.org/world/para/docs/980223-fatwa.htm",
+     "note": "The text says nothing of elections, democracy or freedom. That reading is President Bush's."
+    },
+    {
+     "claim": "STEM: bin Laden and four other men; every Muslim to kill Americans, soldiers and civilians alike",
+     "result": "ok",
+     "source": "https://irp.fas.org/world/para/docs/980223-fatwa.htm",
+     "note": "Five names: bin Laden, al-Zawahiri, Taha, Mir Hamzah, Fazlur Rahman. 'the Americans and their allies -- civilians and military', 'an individual duty for every Muslim'."
+    },
+    {
+     "claim": "STEM: a rich builder's son; 1988; 'the base'",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch2.htm",
+     "note": "'a Saudi construction magnate'; 'what they called a base or foundation (al Qaeda)'; clearly its leader by August 1988."
+    },
+    {
+     "claim": "STEM: 224 dead at the embassies in August 1998; 17 sailors on the Cole in October 2000",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch2.htm",
+     "note": "12 Americans and 201 others in Nairobi, 11 in Dar es Salaam: 224. 17 of the crew of the Cole: chapter 6, https://www.9-11commission.gov/report/911Report_Ch6.htm."
+    },
+    {
+     "claim": "CONTEXT: the offer to the royal family",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch2.htm",
+     "note": "He proposed to the Saudi monarchy to call up fighters 'to retake Kuwait' and 'was rebuffed'."
+    },
+    {
+     "claim": "CONTEXT: 'none of the five men who signed it was a scholar of that law'",
+     "result": "uncertain",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch2.htm",
+     "note": "It is the 9/11 Commission's finding ('neither Bin Ladin, Zawahiri, nor the three others who signed this statement were scholars of Islamic law'), and one of the five was the secretary of a society of Pakistani clerics, so it needs its owner. PRINT: 'It called itself a ruling of Islamic law, but the 9/11 Commission found that none of the five men who signed it was a scholar of that law.'"
+    },
+    {
+     "claim": "CONTEXT: Bush said that such men hated a government its people had elected",
+     "result": "ok",
+     "source": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/09/20010920-8.html",
+     "note": "'They hate what we see right here in this chamber -- a democratically elected government.' September 20, 2001."
+    },
+    {
+     "claim": "CONTEXT: nineteen men murdered 2,977 people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/September_11_attacks",
+     "note": "2,977 leaves out the nineteen themselves. Page taken from the fact sheet; the count agrees with 2,753, 184 and 40."
+    },
+    {
+     "claim": "CONTEXT: the chief mufti of Saudi Arabia",
+     "result": "ok",
+     "source": "https://kurzman.unc.edu/islamic-statements-against-terrorism",
+     "note": "September 15, 2001, letter for letter: 'constitute a form of injustice that cannot be tolerated by Islam, which views them as gross crimes and sinful acts.' The draft gives it fairly in its own words."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: 'in a plot that Khalid Sheikh Mohammed had brought to bin Laden'",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch5.htm",
+     "note": "The Commission calls him 'the principal architect of the 9/11 attacks'. He put the plan to bin Laden in Tora Bora in the middle of 1996, and bin Laden approved it 'sometime in late 1998 or early 1999'."
+    }
+   ]
+  },
+  "c1a1c549eb": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: he worked on crimes, and this was spy work",
+     "result": "ok",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch8.pdf",
+     "note": "Report, page 271, read whole: 'because the agent was designated a \"criminal\" FBI agent, not an intelligence FBI agent, the wall kept him from participating in any search for Mihdhar'; then, by her email, 'the case could be opened only as an intelligence matter'."
+    },
+    {
+     "claim": "WRONG CHOICES: are they four different reasons, and was only one given?",
+     "result": "ok",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch8.pdf",
+     "note": "Yes. No line speaks of a CIA watch (the Commission found 'no effort by the CIA to renew the long-abandoned search'), of a lawful visa, or of the agent's being needed elsewhere. The one other ground that headquarters gave was that the lead held secret intelligence that he might not see: NEVER OFFER THAT."
+    },
+    {
+     "claim": "STEM: 'The agent asked to help look for him, and headquarters said no.'",
+     "result": "error",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch8.pdf",
+     "note": "By the report he asked headquarters for more information, and then for a legal opinion on whether he could open a criminal case. The Justice Department's inspector general has him arguing that criminal agents should join the search: https://oig.justice.gov/special/s0606/chapter5.htm. PRINT: 'The agent wanted to join the search for him, and headquarters said no.'"
+    },
+    {
+     "claim": "STEM: 'a man linked to that attack'",
+     "result": "uncertain",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch8.pdf",
+     "note": "He was sought 'for his possible connection to or knowledge of the Cole bombing'. PRINT: 'a man who might be linked to that attack was in the United States'."
+    },
+    {
+     "claim": "STEM: 'printed the messages'",
+     "result": "error",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch8.pdf",
+     "note": "The report prints the agent's answer, and only gives the sense of the headquarters message. PRINT: 'The 9/11 Commission, set up to learn how the plot was missed, printed what he wrote. What reason had he been given?'"
+    },
+    {
+     "claim": "STEM: he wrote back that someday someone would die",
+     "result": "ok",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch8.pdf",
+     "note": "Page 271: 'Whatever has happened to this--someday someone will die--and wall or not--the public will not understand why we were not more effective'. The lead was sent on August 28; the report does not date the answer, and its notes date the headquarters email August 29."
+    },
+    {
+     "claim": "STEM: Mihdhar helped to hijack the plane that hit the Pentagon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Khalid_al-Mihdhar",
+     "note": "American Airlines Flight 77."
+    },
+    {
+     "claim": "CONTEXT: headquarters 'seemed to have misunderstood the rules', and he could have made the search",
+     "result": "ok",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch8.pdf",
+     "note": "Page 271: 'She appears to have misunderstood the complex rules that could apply to this situation'; 'he could have conducted a search using all available information'. The Commission adds that 'everyone involved was confused about the rules'."
+    },
+    {
+     "claim": "CONTEXT: 'his very first counterterrorism lead'",
+     "result": "ok",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch8.pdf",
+     "note": "Page 271, 'it was his very first counterterrorism lead'."
+    },
+    {
+     "claim": "CONTEXT: 'The CIA had learned in January 2000 that Mihdhar held an American visa, and it did not put him on the watch list.'",
+     "result": "error",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch8.pdf",
+     "note": "He WAS put on it, on August 24, 2001, at the asking of an FBI analyst working at the CIA's bin Laden unit (page 270). The failure was in January 2000 and again in March (chapter 6). PRINT: 'The CIA had learned in January 2000 that Mihdhar held an American visa, and he was not put on the watch list until August 24, 2001.'"
+    },
+    {
+     "claim": "CONTEXT: the most important failure 'was one of imagination'",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Exec.htm",
+     "note": "'The most important failure was one of imagination.'"
+    },
+    {
+     "claim": "CONTEXT: the Patriot Act took down much of the wall, six weeks after",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Patriot_Act",
+     "note": "Signed October 26, 2001."
+    }
+   ]
+  },
+  "de41e6ab1c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: no one had told NORAD until after the crash",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+     "note": "'By the time the military learned about the flight, it had crashed.' The first call to the air defenders came at 10:07. At about 10:03 the national command center heard of it from the White House, and 'NORAD had no information either.' At 10:07 NORAD's man still had 'no indication of a hijack heading to DC'."
+    },
+    {
+     "claim": "WRONG CHOICES: on the ground; asked and refused; turned back for fuel",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+     "note": "The Langley fighters were over Washington. No line has NORAD asking to fire; the order of 10:10, 'negative clearance to shoot', came after the crash. No line has any fighters turning back for fuel (the report does say that the pair sent toward New York had used a great deal of it)."
+    },
+    {
+     "claim": "STEM: 'the hijackers crashed the plane'",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+     "note": "The Commission's own finding: 'The hijackers remained at the controls but must have judged that the passengers were only seconds from overcoming them.'"
+    },
+    {
+     "claim": "STEM: 10:03; about twenty minutes from Washington; the vote; the telephone",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+     "note": "10:03:11; 'about 20 minutes' flying time from Washington, D.C.'; 'According to one call, they voted on whether to rush the terrorists'."
+    },
+    {
+     "claim": "STEM: NORAD's officers said that they would have shot it down",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+     "note": "'NORAD officials have maintained that they would have intercepted and shot down United 93.'"
+    },
+    {
+     "claim": "CONTEXT: 9:16, 10:07 and 10:31",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+     "note": "'This statement was incorrect. There was no hijack to report at 9:16'; the plane was seized at 9:28. 'Shootdown authority was first communicated to NEADS at 10:31.'"
+    },
+    {
+     "claim": "CONTEXT: 'Fighters were in the air when it crashed, but they had been sent up after a false report of another plane.'",
+     "result": "uncertain",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+     "note": "True of the fighters over Washington (from Langley, 'They had been responding to a report about an aircraft that did not exist'). The pair over New York had been sent up for American 11 itself. PRINT: 'The fighters over Washington were in the air when it crashed, but they had been sent up after a false report of another plane, and their pilots did not know where Flight 93 was.'"
+    },
+    {
+     "claim": "CONTEXT: 'not so sure'; 'the nation owes a debt to the passengers of United 93'",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+     "note": "'We are not so sure. We are sure that the nation owes a debt to the passengers of United 93.' Neither is cut before words that change it."
+    },
+    {
+     "claim": "CONTEXT: more than 25 minutes late, which gave time to hear the news",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/United_Airlines_Flight_93",
+     "note": "'more than 25 minutes late' is the Commission's. The late start allowed passengers 'later access to real-time information about the coordinated attacks'."
+    },
+    {
+     "claim": "CONTEXT: the Capitol or the White House",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+     "note": "'the Capitol or the White House'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: 'So it was the passengers, and nobody else, who kept it from Washington.'",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+     "note": "It is the sense of the finding: the hijackers crashed because the passengers were about to overcome them, and no fighter knew of the plane."
+    }
+   ]
+  },
+  "bd01a3931b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: a truck bomb in the garage",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rick_Rescorla",
+     "note": "Hill, in the garage with Rescorla: 'I'd drive a truck full of explosives in here, walk out, and light it off.' A page that is not an encyclopedia prints the same from James B. Stewart's article in the New Yorker (2002), with the date 1990: https://www.tigerdroppings.com/rant/o-t-lounge/the-real-heroes-are-dead---2002-new-yorker-profile-on-9-11-hero-rick-rescorla---redux-2/124750070/ (a reader's copy of part of it; the magazine's own page refuses)."
+    },
+    {
+     "claim": "WRONG CHOICES: a gunman, a fire on the stairs, a bomb in the mail",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rick_Rescorla",
+     "note": "None is in any account of 1990. NEVER OFFER an airplane, germs or a nuclear bomb: he spoke of those later."
+    },
+    {
+     "claim": "STEM: he and a friend warned the towers' owners, and the owners did nothing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rick_Rescorla",
+     "note": "They reported to the Port Authority, which owned the site; the advice was 'ignored' as costly. Hill: 'They told Rick to kiss off.' The Port Authority later answered that its security 'took into account all known threats at that time'."
+    },
+    {
+     "claim": "STEM: 'Three years later it happened, and six people were killed.'",
+     "result": "uncertain",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch9.htm",
+     "note": "True (February 26, 1993, six dead), but the killing has no doer. PRINT: 'Three years later terrorists attacked in just that way and killed six people.'"
+    },
+    {
+     "claim": "STEM: the loudspeakers told people to go back to their offices",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch9.htm",
+     "note": "The announcement said that the building was safe and that people 'should remain on or return to their offices or floors'; 'Others reversed their evacuation and went back up.' The Commission does not know the reason for it. A second one, at about 9:02, allowed people to leave."
+    },
+    {
+     "claim": "STEM: about 2,700 workers, and nearly all of them lived",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rick_Rescorla",
+     "note": "2,687 by one count; 13 of the firm's people died, he and his guards among them. The Commission says that the firm 'evacuated its employees by the decision of company security officials'."
+    },
+    {
+     "claim": "STEM: he made the workers practice after 1993",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rick_Rescorla",
+     "note": "The pages differ on how often (monthly, every three months, twice a year), and the draft gives no number."
+    },
+    {
+     "claim": "CONTEXT: 'about 30 feet from the spot that the two men had marked'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Rick_Rescorla",
+     "note": "Only Wikipedia prints the figure, from Stewart's book; no other page that opened has it. PRINT: 'On February 26, 1993 terrorists did just that, in the garage that the two men had walked through.'"
+    },
+    {
+     "claim": "CONTEXT: 100 million dollars; glowing marks",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch9.htm",
+     "note": "'an initial $100 million'; 'Fluorescent signs and markings were added in and near stairwells.'"
+    },
+    {
+     "claim": "CONTEXT: the airplane, the lease to 2006",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rick_Rescorla",
+     "note": "Both there; the lease is also on https://adamfitzgerald.substack.com/p/running-toward-the-danger-the-story."
+    },
+    {
+     "claim": "CONTEXT: 8:46 and 9:03",
+     "result": "ok",
+     "source": "https://www.9-11commission.gov/report/911Report_Ch9.htm",
+     "note": "As the report has them."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, WRONG CHOICES: poison gas in the air ducts; a fire in an elevator shaft; a bomb in a bag in the lobby",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rick_Rescorla",
+     "note": "CLEARED. For 1990 every account names the truck and the garage alone, and the stem adds 'Three years later it happened', which only a truck bomb fits. His later fears, by those who knew him, were an airplane, germs and a nuclear bomb: NEVER OFFER those three."
+    }
+   ]
+  },
+  "801e10241d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the plan was for a parade of tall ships",
+     "result": "ok",
+     "source": "https://maritime-executive.com/editorials/remembering-9-11-lt-michael-day-and-the-lower-manhattan-boatlift",
+     "note": "Day's own account: he took the plan for OPSAIL 2000. 'I knew it had a lot of ambulance staging areas.' 'We had a lot of evacuation points identified.' 'Although it wasn't necessarily a full-scale evacuation plan, it had information.' A second page: 'an emergency plan for the previous year's Operation Sail', https://gcaptain.com/book-review-american-dunkirk-waterborne-evacuation-manhattan-911/."
+    },
+    {
+     "claim": "WRONG CHOICES: a hurricane, a marathon, an oil spill",
+     "result": "ok",
+     "source": "https://powerandmotoryacht.com/blogs/excerpt-from-american-dunkirk/",
+     "note": "None is named in Day's account or in the book. The book does name a plan for a wreck of the Staten Island ferry: NEVER OFFER THAT."
+    },
+    {
+     "claim": "STEM: 'in under nine hours'",
+     "result": "uncertain",
+     "source": "https://powerandmotoryacht.com/blogs/excerpt-from-american-dunkirk/",
+     "note": "The sources differ. History.com: 'less than nine hours'. The two scholars of the boatlift, Kendra and Wachtendorf: 'about 10 hours'. PRINT: 'in about nine or ten hours'."
+    },
+    {
+     "claim": "STEM: 'with the bridges and tunnels shut'",
+     "result": "uncertain",
+     "source": "https://www.history.com/articles/september-11-boatlift-evacuation",
+     "note": "They were closed 'to traffic'. PRINT: 'with the bridges and tunnels shut to traffic'."
+    },
+    {
+     "claim": "STEM AND CONTEXT: the three counts and their owners",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maritime_response_following_the_September_11_attacks",
+     "note": "About 270,000: L. Douglas Keeney's book of 2021. 300,000: the South Street Seaport Museum. As many as 500,000: the Coast Guard (both in the excerpt from American Dunkirk)."
+    },
+    {
+     "claim": "STEM: 'all available boats'; no plan for emptying the island",
+     "result": "ok",
+     "source": "https://powerandmotoryacht.com/blogs/excerpt-from-american-dunkirk/",
+     "note": "'Plans did not exist for clearing Manhattan'. The call: History.com and Day's account."
+    },
+    {
+     "claim": "CONTEXT: about 150 vessels and 800 mariners",
+     "result": "ok",
+     "source": "https://www.history.com/articles/september-11-boatlift-evacuation",
+     "note": "'at least 150 vessels', 'roughly 800 mariners'."
+    },
+    {
+     "claim": "CONTEXT: the pilot boat and the flag; the painted sheets",
+     "result": "ok",
+     "source": "https://www.workboat.com/remembering-9-11-calling-all-boats-23-years-later",
+     "note": "'The tug crews built homemade signs and hung up sheets they had spray painted'. The pilot boat New York with the Coast Guard ensign: Day's account."
+    },
+    {
+     "claim": "CONTEXT: Operation Sail on July 4, 2000; Dunkirk",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dunkirk_evacuation",
+     "note": "338,226 men at Dunkirk, so only the highest count is larger, as the draft says. OpSail 2000: https://grokipedia.com/page/Operation_Sail."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, WRONG CHOICES: fireworks on the last night of 1999; a swim around the island; a race of speedboats",
+     "result": "ok",
+     "source": "https://maritime-executive.com/editorials/remembering-9-11-lt-michael-day-and-the-lower-manhattan-boatlift",
+     "note": "CLEARED. Day names Operation Sail alone. The judge's two warnings are right: warships came for the same Fourth of July (a naval review), and fireworks ended that day, so NEVER OFFER either. The fireworks choice is safe only while it keeps 'of 1999'."
+    }
+   ]
+  },
+  "1b1dcb578e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the vote of 1964 on Vietnam",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/link/crec/147/H/5642",
+     "note": "Read whole in the Congressional Record, page H5672: 'In 1964, Congress gave President Lyndon Johnson the power to \"take all necessary measures\" to repel attacks and prevent further aggression. In so doing, this House abandoned its own constitutional responsibilities'."
+    },
+    {
+     "claim": "WRONG CHOICES: 1917, 1941, 1991",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/link/crec/147/H/5642",
+     "note": "Her statement names no other vote, war or year."
+    },
+    {
+     "claim": "STEM: 'In her statement she held up an earlier vote'",
+     "result": "uncertain",
+     "source": "https://www.govinfo.gov/link/crec/147/H/5642",
+     "note": "THERE ARE TWO. What she SAID on the floor (H5642 to H5643) does not speak of 1964 at all. The words are in the longer WRITTEN statement that she had printed in the Record that day (H5672). PRINT: 'In the written statement that she put in the record, she held up an earlier vote of Congress as a warning, because it had given a president too much power.'"
+    },
+    {
+     "claim": "STEM: 98 to 0; 420 to 1; three days after",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Authorization_for_Use_of_Military_Force_of_2001",
+     "note": "Both on September 14, 2001."
+    },
+    {
+     "claim": "CONTEXT: Lee quoted Senator Wayne Morse, one of the two",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/link/crec/147/H/5642",
+     "note": "'one of two lonely votes against the Tonkin Gulf Resolution'; 'Senator Morse was correct, and I fear we make the same mistake today.'"
+    },
+    {
+     "claim": "CONTEXT: the resolution's own purpose",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Authorization_for_Use_of_Military_Force_of_2001",
+     "note": "To prevent future acts of terrorism by those who did it or sheltered them."
+    },
+    {
+     "claim": "CONTEXT: the Taliban would not give him up without proof",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/taliban-wont-turn-over-bin-laden",
+     "note": "Their ambassador, asked: 'No, not without evidence.'"
+    },
+    {
+     "claim": "CONTEXT: October 7; the government fell before the year's end",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_invasion_of_Afghanistan",
+     "note": "October 7; Kabul on November 13; gone by December 17."
+    },
+    {
+     "claim": "CONTEXT: Tora Bora; fewer than 100 commandos",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/CPRT-111SPRT53709/html/CPRT-111SPRT53709.htm",
+     "note": "'Fewer than 100 American commandos were on the scene with their Afghan allies'. Bin Laden was gone by about December 16."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, KEY: 'Hand him to some other country'",
+     "result": "ok",
+     "source": "https://abcnews.com/International/story?id=80482",
+     "note": "Haji Abdul Kabir, deputy prime minister, to reporters in Jalalabad on October 14, 2001: to a third country that would never 'come under pressure from the United States'. Fox has the same, 'ready to hand him over to a third country'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, WRONG CHOICES: to the United Nations; let American soldiers search; disarm him and close his camps",
+     "result": "ok",
+     "source": "https://www.foxnews.com/story/taliban-cry-uncle-with-qualifications",
+     "note": "CLEARED for Kabir's words that day; neither page has any of them. Other Taliban spoke in other weeks of a trial before Islamic judges or by the Organization of the Islamic Conference: NEVER OFFER those. The stem must go on asking what KABIR said."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, stem: the demand; the refusal; a week after October 7; proof and an end to the bombing",
+     "result": "ok",
+     "source": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/09/20010920-8.html",
+     "note": "Bush, September 20: 'Deliver to United States authorities all the leaders of al Qaeda who hide in your land.' Both terms are on the ABC page and on the Fox page."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: Bush, 'There's no need to discuss innocence or guilt. We know he's guilty.'",
+     "result": "uncertain",
+     "source": "https://abcnews.com/International/story?id=80482",
+     "note": "The two pages print the first sentence differently (ABC: 'There's no need to discuss it'; Fox: 'There's no need to discuss innocence or guilt, we know he's guilty'). The words after it are safe. PRINT: 'Bush refused the same day: \"We know he's guilty. Just turn him over.\"'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: Barbara Lee 'had recalled 1964'",
+     "result": "uncertain",
+     "source": "https://www.govinfo.gov/link/crec/147/H/5642",
+     "note": "True of her written statement and not of her speech, as above. PRINT: 'Barbara Lee of California, the one member of Congress who had voted no, had warned in a written statement of 1964, when Congress gave Lyndon Johnson the power to \"take all necessary measures\" in Vietnam.'"
+    }
+   ]
+  },
+  "3cb8a8f549": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: a police state would catch more terrorists",
+     "result": "ok",
+     "source": "https://archive.epic.org/privacy/terrorism/usapatriot/feingold.html",
+     "note": "'Of course, there is no doubt that if we lived in a police state, it would be easier to catch terrorists'; 'the government would no doubt discover and arrest more terrorists.' October 25, 2001."
+    },
+    {
+     "claim": "WRONG CHOICES: slow courts; most voters; this president",
+     "result": "ok",
+     "source": "https://archive.epic.org/privacy/terrorism/usapatriot/feingold.html",
+     "note": "None is in the speech. The haste that he complains of is the administration's ('the pressure to move on this bill quickly ... has been relentless'), not the voters'; and he does not trust the promise that 'the FBI would never do that'."
+    },
+    {
+     "claim": "STEM: many parts reasonable; he shared the wish to stop the terrorists",
+     "result": "ok",
+     "source": "https://archive.epic.org/privacy/terrorism/usapatriot/feingold.html",
+     "note": "'Indeed many of its provisions are entirely reasonable'; 'my first and most powerful emotion was a solemn resolve to stop these terrorists.'"
+    },
+    {
+     "claim": "STEM: 'any tangible things'; the FBI and a secret court",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/PLAW-107publ56/html/PLAW-107publ56.htm",
+     "note": "The law as passed: 'any tangible things (including books, records, papers, documents, and other items)', on the FBI's application for an order. It does not name libraries; 'such as' is right."
+    },
+    {
+     "claim": "STEM AND CONTEXT: 98 to 1; 357 to 66; signed October 26",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Patriot_Act",
+     "note": "October 25, October 24 and October 26, 2001."
+    },
+    {
+     "claim": "CONTEXT: the quotation from Feingold",
+     "result": "ok",
+     "source": "https://archive.epic.org/privacy/terrorism/usapatriot/feingold.html",
+     "note": "Both halves are letter for letter. Between them stands his list of what such a state could do, and 'he went on' covers it."
+    },
+    {
+     "claim": "CONTEXT: the prison camps for Japanese Americans",
+     "result": "ok",
+     "source": "https://archive.epic.org/privacy/terrorism/usapatriot/feingold.html",
+     "note": "'the internment of Japanese-Americans, German-Americans, and Italian-Americans during World War II', beside the Alien and Sedition Acts and habeas corpus in the Civil War."
+    },
+    {
+     "claim": "CONTEXT: Bush at the signing",
+     "result": "ok",
+     "source": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/10/20011026-5.html",
+     "note": "'The existing law was written in the era of rotary telephones.' 'to share vital information so necessary to disrupt a terrorist attack before it occurs'. 'it upholds and respects the civil liberties guaranteed by our Constitution.'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, KEY: 'Not once'",
+     "result": "ok",
+     "source": "https://www.foxnews.com/story/ashcroft-to-disclose-government-records-on-libraries",
+     "note": "Ashcroft's memo to Robert Mueller, the FBI's director, made public on September 17 and 18, 2003: 'The number of times section 215 has been used to date is zero.' The National Review's page refuses."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, WRONG CHOICES: only once; about 60 times; about 600 times",
+     "result": "uncertain",
+     "source": "https://www.cbsnews.com/news/rebel-librarians-go-on-a-tear",
+     "note": "'About 60 times' IS TOO NEAR A TRUE NUMBER: the Justice Department had said in the same year that agents had searched libraries 'less than 50 times', under other powers. A player who knows that would choose it with reason. PRINT: 'Only once', 'About 300 times', 'About 3,000 times'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, stem: in Santa Cruz, California, librarians 'began to shred their papers every day'",
+     "result": "ok",
+     "source": "https://donswaim.com/nytimes.shredding.html",
+     "note": "True, but the CBS page that the judge names does not say it; it tells of Palo Alto. This page reprints the New York Times of April 7, 2003 (Dean E. Murphy): before, 'as time allowed, typically once a week'; now they 'should be shredded daily'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, stem: Feingold, 'probably would not be a country in which we would want to live'",
+     "result": "ok",
+     "source": "https://archive.epic.org/privacy/terrorism/usapatriot/feingold.html",
+     "note": "Letter for letter, and not cut."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: Ashcroft told it because of 'public misinformation'",
+     "result": "error",
+     "source": "https://www.washingtontimes.com/national/20030917-115033-6458r.htm",
+     "note": "NOT HIS WORDS. The memo has 'the troubling amount of public distortion and misinformation' (the page refuses; a search extract prints it, and says that Fox has it too). PRINT: 'Ashcroft said that he told it to counter \"public distortion and misinformation\" about the law.'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: from May 2006 the secret court let the National Security Agency use the same part of the law for telephone records",
+     "result": "ok",
+     "source": "https://clearinghouse.net/case/13069/",
+     "note": "The FBI's director asked, on May 24, 2006, and the records went to the agency: 'the FBI, for the National Security Agency' is closest. The country learned of it on June 5, 2013: https://archive.epic.org/privacy/nsa/verizon."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: is the later story fair to both sides?",
+     "result": "uncertain",
+     "source": "https://oig.justice.gov/news/testimony/statement-glenn-fine-inspector-general-us-department-justice-senate-committee",
+     "note": "It leaves out what became of the libraries, which is what the stem is about. Add, from the Justice Department's inspector general, and PRINT: 'The secret court approved the first such order in 2004, and through 2005 none was for the records of a library.'"
+    }
+   ]
+  },
+  "9aa26b7616": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: it would draw America off the war on terrorism",
+     "result": "ok",
+     "source": "https://encyclopedia.com/defense/encyclopedias-almanacs-transcripts-and-maps/scowcroft-brent",
+     "note": "Letter for letter: 'But the central point is that any campaign against Iraq, whatever the strategy, cost, and risks, is certain to divert us for some indefinite period from our war on terrorism.' August 15, 2002."
+    },
+    {
+     "claim": "WRONG CHOICES: Congress; weapons destroyed; Iraq split",
+     "result": "ok",
+     "source": "https://encyclopedia.com/defense/encyclopedias-almanacs-transcripts-and-maps/scowcroft-brent",
+     "note": "None is in the text that opened, and he calls only one thing 'the central point', so none can be a second right answer. BUT THE PAGE PRINTS AN EXCERPT that breaks off in mid-sentence, not the whole article (the Wall Street Journal refuses). Facts.md F39 says that the article was searched: mend it to 'the excerpt'. He does speak of cost, blood, Israel, a long occupation and the lack of allies: NEVER OFFER those."
+    },
+    {
+     "claim": "STEM: Bush's case",
+     "result": "ok",
+     "source": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/10/20021007-8.html",
+     "note": "October 7, 2002: chemical attacks on 'more than forty villages in his own country'; 'Iraq could decide on any given day to provide a biological or chemical weapon to a terrorist group or individual terrorists'; 'we cannot wait for the final proof -- the smoking gun -- that could come in the form of a mushroom cloud.'"
+    },
+    {
+     "claim": "STEM: Scowcroft had advised Bush's father in 1991",
+     "result": "ok",
+     "source": "https://encyclopedia.com/defense/encyclopedias-almanacs-transcripts-and-maps/scowcroft-brent",
+     "note": "As national security adviser."
+    },
+    {
+     "claim": "CONTEXT: he did not doubt that Saddam wanted terrible weapons; inspectors without notice",
+     "result": "ok",
+     "source": "https://encyclopedia.com/defense/encyclopedias-almanacs-transcripts-and-maps/scowcroft-brent",
+     "note": "'He devotes enormous effort to rebuilding his military forces and equipping them with weapons of mass destruction'; 'an effective no-notice inspection regime for Iraq'."
+    },
+    {
+     "claim": "CONTEXT: Bush, 'crucial to winning the war on terror'",
+     "result": "ok",
+     "source": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/10/20021007-8.html",
+     "note": "'confronting the threat posed by Iraq is crucial to winning the war on terror.'"
+    },
+    {
+     "claim": "CONTEXT: Byrd",
+     "result": "ok",
+     "source": "https://www.oocities.org/gmayerson/rbyrd.html",
+     "note": "October 3, 2002: 'the Framers bestowed on Congress, not the President, the power to declare war.'"
+    },
+    {
+     "claim": "CONTEXT: Ritter 'said that Iraq had been disarmed by 1998'",
+     "result": "uncertain",
+     "source": "https://news.harvard.edu/gazette/story/2002/09/ritter-iraqi-arms-gone-as-of-98/",
+     "note": "He said 'fundamentally', and that Iraq could have rebuilt in about six months, though he saw no evidence that it had. PRINT: 'the former inspector Scott Ritter said that Iraq had been \"fundamentally disarmed\" by 1998'."
+    },
+    {
+     "claim": "CONTEXT: Turkey's prime minister feared that Iraq would break apart",
+     "result": "ok",
+     "source": "https://www.wilsoncenter.org/publication/regime-change-iraq-repercussions-for-turkey",
+     "note": "Ecevit, on CNN, October 16, 2001, and again in January 2002."
+    },
+    {
+     "claim": "CONTEXT: 296 to 133 and 77 to 23",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Authorization_for_Use_of_Military_Force_Against_Iraq_Resolution_of_2002",
+     "note": "October 10 and 11, 2002."
+    },
+    {
+     "claim": "BALANCE (the Iraq War is open)",
+     "result": "ok",
+     "source": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/10/20021007-8.html",
+     "note": "No line weighs it. Bush has three claims and his strongest image in the stem and his answer in the context; four critics have one clause each; the two votes stand last without comment. Add no critic."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: the Security Council, 15 to 0, November 2002, 'a final opportunity'",
+     "result": "ok",
+     "source": "https://www.armscontrol.org/act/2002-12/un-security-council-resolution-1441",
+     "note": "November 8, 2002, 'by a vote of 15-0', 'final opportunity to comply with its disarmament obligations'. The United Nations' own page fails to load; a copy of its press release opens: https://www.staff.city.ac.uk/p.willetts/IRAQ/PRSC7564.HTM."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: 'France and others held that this alone was no leave for war'",
+     "result": "uncertain",
+     "source": "https://www.staff.city.ac.uk/p.willetts/IRAQ/PRSC7564.HTM",
+     "note": "True, but the American and British ambassadors said the same that day: no 'hidden triggers' and no 'automaticity'. As worded it makes a quarrel where there was none yet. PRINT: 'In November 2002 the United Nations' Security Council held, 15 to 0, that Iraq was still in \"material breach\" of its duty to disarm, and gave it \"a final opportunity\" to obey. America, Britain and France all said that the vote did not lead to war by itself.'"
+    }
+   ]
+  },
+  "c5c2c95332": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: to keep Iran from seeing how weak he was",
+     "result": "ok",
+     "source": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB279/24.pdf",
+     "note": "The FBI's own paper of June 11, 2004, five pages, read whole: 'Even though Hussein claimed Iraq did not have WMD, the threat from Iran was the major factor as to why he did not allow the return of the UN inspectors. Hussein stated he was more concerned about Iran discovering Iraq's weaknesses and vulnerabilities than the repercussions of the United States'."
+    },
+    {
+     "claim": "WRONG CHOICES: America, the Kurds, his generals. Do they stand there as reasons of the same rank?",
+     "result": "ok",
+     "source": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB279/24.pdf",
+     "note": "No. America is there only as the lesser fear. The Kurds and his generals are not in the paper. FOR THE JUDGE: 'where to strike' is his own point about IRAN (the inspectors 'would have directly identified to the Iranians where to inflict maximum damage'), so that choice is his reason with the wrong country in it. It is false as worded and may stay."
+    },
+    {
+     "claim": "STEM: 'George Piro of the FBI asked him why he had done it'",
+     "result": "error",
+     "source": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB279/24.pdf",
+     "note": "Piro asked what a speech of June 2000 had meant, and Saddam came to the inspectors himself. PRINT: 'American soldiers caught him in December 2003, and the next June he told George Piro of the FBI why he had done it. What did Saddam give as his main reason?'"
+    },
+    {
+     "claim": "STEM: 'as if he had something to hide'",
+     "result": "uncertain",
+     "source": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB279/24.pdf",
+     "note": "No source; it is the writer's own reading, and it leans on an open question. CUT IT: 'Yet for almost four years he had kept the United Nations' inspectors out of Iraq.'"
+    },
+    {
+     "claim": "STEM: almost four years; caught in December 2003",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Interrogation_of_Saddam_Hussein",
+     "note": "From the bombing of December 16 to 18, 1998 to November 2002; captured on December 13, 2003."
+    },
+    {
+     "claim": "STEM: some 1,400 people; no stockpiles; a few old shells; he meant to make such weapons again",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Iraq_Survey_Group",
+     "note": "'a 1,400-member international team' organized by the Pentagon and the CIA; 'Only a small number of old, abandoned chemical munitions'; 'wanted to recreate Iraq's WMD capability' once the sanctions were gone."
+    },
+    {
+     "claim": "CONTEXT: 'the Survey Group's report also named Iran as his chief reason'",
+     "result": "error",
+     "source": "https://littlegreenfootballs.com/article/13100_Duelfer_Report-_Key_Findings",
+     "note": "WRONG THING. The report's key findings say that 'Iran was the pre-eminent motivator of this policy', and the policy is his wish to have such WEAPONS again, not his keeping the inspectors out. PRINT: 'but the Survey Group's report also named Iran as his chief reason for wanting such weapons.'"
+    },
+    {
+     "claim": "CONTEXT: Saddam feared Iran more than he feared America",
+     "result": "uncertain",
+     "source": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB279/24.pdf",
+     "note": "By his own word only. PRINT: 'and Saddam told Piro that he feared Iran more than another American strike.'"
+    },
+    {
+     "claim": "CONTEXT: Kay's words",
+     "result": "uncertain",
+     "source": "https://www.govinfo.gov/content/pkg/CHRG-108shrg96675/html/CHRG-108shrg96675.htm",
+     "note": "The Senate's own record has no 'that': 'It turns out we were all wrong probably in my judgment and that is most disturbing.' His opening line is the same in the record and in CNN's transcript but for a comma, and is better. It was a committee. PRINT: 'David Kay, its first leader, told a Senate committee in January 2004, \"we were almost all wrong, and I certainly include myself here.\"'"
+    },
+    {
+     "claim": "CONTEXT: 'One of Washington's sources, an Iraqi whom the spies called Curveball'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Curveball_(informant)",
+     "note": "He was Germany's source, and the Germans would not let the Americans question him. He told the Guardian in February 2011 that he had lied. PRINT: 'An Iraqi known as Curveball, whom German spies had questioned and whose story Washington had used, later said that he had made it up.'"
+    },
+    {
+     "claim": "CONTEXT: Bush, October 7, 2004",
+     "result": "uncertain",
+     "source": "https://www.presidency.ucsb.edu/documents/remarks-the-report-iraqs-weapons-mass-destruction",
+     "note": "The words are right, but his case is cut short beside three lines against him. Whole: 'Based on all the information we have today, I believe we were right to take action, and America is safer today with Saddam Hussein in prison. He retained the knowledge, the materials, the means, and the intent to produce weapons of mass destruction, and he could have passed that knowledge on to our terrorist enemies.' PRINT: 'In October 2004 Bush said, \"I believe we were right to take action, and America is safer today with Saddam Hussein in prison,\" because Saddam had kept the knowledge and the intent and could have passed that knowledge to terrorists.'"
+    },
+    {
+     "claim": "CONTEXT: Kerry's answer",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/kerry-slams-bush-on-wmd-report",
+     "note": "'My fellow Americans, you don't make up or find reasons to go to war after the fact.' Not cut."
+    },
+    {
+     "claim": "CONTEXT: about 4,500 American soldiers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Casualties_of_the_Iraq_War",
+     "note": "4,431 by the Defense Department, and 74 more after September 1, 2010. Sailors, airmen and Marines are in it: 'American servicemen and women' is exact."
+    },
+    {
+     "claim": "CONTEXT: more than 100,000 Iraqi civilians, by Iraq Body Count",
+     "result": "uncertain",
+     "source": "https://www.iraqbodycount.org/analysis/numbers/2011/",
+     "note": "The count is right (114,212 on its page of December 31, 2011; recorded violent deaths only, so a least number), but the killing has no doer. Its own figures: 15,164, or 13 percent, 'directly caused by the US-led coalition'; 'The majority of deaths in the IBC database are by such \"unknown\" perpetrators.' A study of its records for 2003 to 2008 has 74 percent unknown and 12 percent coalition: https://pmc.ncbi.nlm.nih.gov/articles/PMC3039690. PRINT: 'Iraq Body Count recorded the violent deaths of more than 100,000 Iraqi civilians by the end of 2011. It laid about 13 in 100 of them to American and allied forces, and most of them to killers who were never identified.'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, stem: he did not want his enemies to learn how weak he was, and feared one of them above the rest",
+     "result": "ok",
+     "source": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB279/24.pdf",
+     "note": "The paper: 'Hussein believed that Iraq could not appear weak to its enemies, especially Iran.' 'Hussein stated Iran was Iraq's major threat'. This stem is better sourced than the draft's."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, KEY AND WRONG CHOICES: Iran; Turkey, the United States, the Kurds of the north",
+     "result": "ok",
+     "source": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB279/24.pdf",
+     "note": "CLEARED against all five pages. Turkey and the Kurds are not there; the United States is there as the lesser threat. Israel is there too, as a threat 'to the entire Arab world, not specifically Iraq': NEVER OFFER Israel, as the judge says."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, stem: 'George Piro of the FBI asked him why he had done it'",
+     "result": "error",
+     "source": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB279/24.pdf",
+     "note": "Kept from the draft, and still wrong: Piro asked about a speech. PRINT: 'American soldiers caught him in December 2003, and the next June he talked with George Piro of the FBI. Saddam said that Iraq could not appear weak to its enemies, and that he had kept the inspectors out for fear of one of them above the rest. Which one?'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: at the same hearing Kay 'said that he still thought the war had been right'",
+     "result": "uncertain",
+     "source": "https://www.govinfo.gov/content/pkg/CHRG-108shrg96675/html/CHRG-108shrg96675.htm",
+     "note": "The sense is sound, but the words are a senator's. John McCain asked whether 'what we did was justified and enhanced the security of the United States', and Kay answered, 'Absolutely.' His own words: 'I think the world is far safer with the disappearance and the removal of Saddam Hussein.' PRINT: 'At the same hearing he agreed that what America had done was justified, and said, \"I think the world is far safer with the disappearance and the removal of Saddam Hussein.\"'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: most of the Iraqi dead 'by killers whom nobody could name, and some by the soldiers of the coalition'",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3039690",
+     "note": "74 percent unknown, 12 percent coalition, 11 percent its enemies, of 92,614 deaths from 2003 to 2008. Iraq Body Count's own page to the end of 2011 agrees (13 percent; 'the majority' unknown). Either this wording or mine above may be printed."
+    }
+   ]
+  },
+  "ad8b5b29b1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: people have saved plenty to lend",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Austrian_business_cycle_theory",
+     "note": "Low rates made by new money 'signal false abundance of savings' and 'mimic an increase in societal savings'."
+    },
+    {
+     "claim": "KEY, in Mises's own words",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA.html?chapter_num=23",
+     "note": "Human Action, chapter 20, section 6: 'But now the drop in interest rates falsifies the businessman's calculation.' It 'employs figures which would be utilizable only if such an increase had taken place', the increase being in capital goods, which come from saving. Hayek's book of 1931 did not open; Grokipedia has it."
+    },
+    {
+     "claim": "WRONG CHOICES: prices, the government, wages",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA.html?chapter_num=23",
+     "note": "None is what a held-down rate tells a builder in their account."
+    },
+    {
+     "claim": "STEM: 6.5 percent in 2000, 1 percent in June 2003, held for a year",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/monetarypolicy/openmarket_archive.htm",
+     "note": "May 16, 2000: 6.50. June 25, 2003: 1.00. June 30, 2004: 1.25 (https://www.federalreserve.gov/monetarypolicy/openmarket.htm)."
+    },
+    {
+     "claim": "STEM: more than two million homes begun in 2005",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Austrian_business_cycle_theory",
+     "note": "About 2.07 million. The housing department's own first count was 2,064,700."
+    },
+    {
+     "claim": "STEM AND CONTEXT: Alberto Ramirez, 720,000 dollars, 14,000 a year",
+     "result": "ok",
+     "source": "https://sanbenito.com/minorities-hit-hard-by-foreclosure-crunch",
+     "note": "'Despite making only $14,000 a year'; 'a $720,000 home in Hollister', 'without any money down', with his wife and another couple. A second page: a '$720,000 loan', signed for in November 2005: https://goodtimes.sc/archives/metro-santa-cruz/09.03.08/cover-0836.html."
+    },
+    {
+     "claim": "CONTEXT: within two years he could not pay",
+     "result": "ok",
+     "source": "https://sanbenito.com/minorities-hit-hard-by-foreclosure-crunch",
+     "note": "'A year and a half later, Ramirez has defaulted on his loan.'"
+    },
+    {
+     "claim": "CONTEXT: Mark Thornton, 'Housing: Too Good to Be True', 2004",
+     "result": "ok",
+     "source": "https://mises.org/book/export/html/132535",
+     "note": "The page refuses the reader. A search result prints its note: 'The original version of this chapter was published as \"Housing: Too Good to Be True,\" Mises Daily, June 4, 2004', and its warning that higher rates 'should trigger a reversal in the housing market'."
+    },
+    {
+     "claim": "CONTEXT: the explanation",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Austrian_business_cycle_theory",
+     "note": "Settled by the lead's ruling. It stands word for word. Each fact laid down in support of it is true, dated and counted as its page has it."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, WRONG CHOICE: 'Loans have grown safer to make'",
+     "result": "error",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA.html?chapter_num=23",
+     "note": "A SECOND RIGHT ANSWER BY MISES'S OWN ACCOUNT. In section 2 of the same chapter every loan is 'a speculative entrepreneurial venture', and the risk is part of the rate; so a low rate does say that loans are safe, and in 2003 that was false. DO NOT PRINT IT."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, WRONG CHOICE: 'Money will buy more next year'",
+     "result": "error",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA.html?chapter_num=23",
+     "note": "THE SAME FAULT. Section 3: 'The expectation of dropping prices makes it drop.' A low rate can say that money will buy more. DO NOT PRINT IT. The other way about, both are safe, for Mises has them RAISE the rate ('The expectation of rising prices thus has the tendency to make the gross rate of interest rise'). PRINT THESE THREE: 'House prices will never fall', 'Loans have grown riskier to make', 'Money will buy less next year'. The key is then one of two choices about loans."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, never offer that few people wish to borrow",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA.html?chapter_num=23",
+     "note": "Rightly barred: it is another thing that a low rate can mean."
+    }
+   ]
+  },
+  "402c86f2fe": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: tax breaks for other businesses",
+     "result": "ok",
+     "source": "https://www.webharvest.gov/congress110th/20081128074625/http:/majoritywhip.house.gov/daily_whipline/2008/10/03/whipline.pdf",
+     "note": "The House majority whip's own paper of October 3, 2008, read whole. The Senate's additions: 'an increase in FDIC insurance coverage to a maximum of $250,000 and a tax extenders package that includes business and energy tax extenders, mental health parity, alternative minimum tax patch, and additional disaster assistance.'"
+    },
+    {
+     "claim": "WRONG CHOICE: longer pay for people out of work",
+     "result": "ok",
+     "source": "https://www.webharvest.gov/congress110th/20081128074625/http:/majoritywhip.house.gov/daily_whipline/2008/10/03/whipline.pdf",
+     "note": "NOT in this bill. The same paper lists it as a separate bill, H.R. 6867, for the same day. The House passed that one on October 3, 368 to 28, and the Senate on November 20: https://clerk.house.gov/evs/2008/roll683."
+    },
+    {
+     "claim": "WRONG CHOICES: a check for every taxpayer; jail terms",
+     "result": "ok",
+     "source": "https://www.webharvest.gov/congress110th/20081128074625/http:/majoritywhip.house.gov/daily_whipline/2008/10/03/whipline.pdf",
+     "note": "Neither is there. The tax relief for families was a higher exemption and a wider child credit, not a check for all. NEVER OFFER tax relief for families, insurance on bank deposits, or limits on bankers' pay: all three were in the bill."
+    },
+    {
+     "claim": "STEM: Lehman, September 15, 2008; 700 billion; 228 to 205; most of Bush's own party",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emergency_Economic_Stabilization_Act_of_2008",
+     "note": "Republicans 133 to 65 against. The House said yes on October 3, four days later."
+    },
+    {
+     "claim": "STEM: 'We just wanted to choose a really large number.'",
+     "result": "ok",
+     "source": "https://www.govexec.com/federal-news/2008/09/treasurys-fuzzy-math/38314/",
+     "note": "A Treasury spokeswoman to Forbes.com, September 23, 2008: 'It's not based on any particular data point. We just wanted to choose a really large number.'"
+    },
+    {
+     "claim": "CONTEXT: 451 pages; 74 to 25; 57 changed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emergency_Economic_Stabilization_Act_of_2008",
+     "note": "33 Democrats and 24 Republicans."
+    },
+    {
+     "claim": "CONTEXT: racetracks and arrows",
+     "result": "ok",
+     "source": "https://taxfoundation.org/blog/senate-approves-bailout-bill-crammed-tax-expenditures/",
+     "note": "'motorsports racing track facility'; 'certain wooden arrows designed for use by children'. More than one maker gained: print 'the makers of wooden arrows for children'."
+    },
+    {
+     "claim": "CONTEXT: 'rum makers in Puerto Rico'",
+     "result": "error",
+     "source": "https://taxfoundation.org/blog/what-rum-tax-thing-bailout/",
+     "note": "The money went to the GOVERNMENTS of Puerto Rico and the Virgin Islands, a bigger share of the tax on rum; it 'wouldn't be accurate to describe this as a tax rebate for rum producers'. PRINT: 'Among those who gained were the owners of auto racetracks, the makers of wooden arrows for children, and the governments of Puerto Rico and the Virgin Islands, which got a bigger share of the tax on rum.'"
+    },
+    {
+     "claim": "CONTEXT: 'about 205 billion dollars into the banks themselves, with 45 billion each for Citigroup and Bank of America'",
+     "result": "error",
+     "source": "https://home.treasury.gov/data/troubled-assets-relief-program/bank-investment-programs",
+     "note": "TWO TABLES MIXED. The 204.9 billion is one program, and each of the two banks got 25 billion from it; the other 20 billion each came from a second program. The Treasury's total for the banks is 'approximately $245 billion'. PRINT: 'The Treasury put about 245 billion dollars into the banks themselves, and Citigroup and Bank of America got 45 billion each.' The two programs: https://en.wikipedia.org/wiki/Troubled_Asset_Relief_Program."
+    },
+    {
+     "claim": "CONTEXT: Bush to CNN",
+     "result": "ok",
+     "source": "https://transcripts.cnn.com/show/ldt/date/2008-12-16/segment/01",
+     "note": "CNN's OWN TRANSCRIPT OPENS: December 16, 2008, to Candy Crowley, 'I've abandoned free market principles to save the free market system.' (Hyphens are the newspapers'; either form is fair.) Mend F63."
+    },
+    {
+     "claim": "CONTEXT: the Senate and the carmakers; 17.4 billion, three days later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Effects_of_the_2008%E2%80%932010_automotive_industry_crisis_on_the_United_States",
+     "note": "The bill fell in the Senate on December 11, 52 to 35 with 60 needed. December 19: 13.4 billion at once and 4 billion to follow, from the same fund."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, KEY: 'Makers of wooden arrows for children'",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/PLAW-110publ343/pdf/PLAW-110publ343.pdf",
+     "note": "Read in the act itself, section 503: 'Exemption from excise tax for certain wooden arrows designed for use by children.'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, WRONG CHOICES: builders of swimming pools; owners of bowling alleys; breeders of show dogs",
+     "result": "uncertain",
+     "source": "https://www.govinfo.gov/content/pkg/PLAW-110publ343/pdf/PLAW-110publ343.pdf",
+     "note": "I searched the whole text of the act: no swimming pool, no bowling, no dog, no breeder. BUT section 305 gave a faster write-off to any business that improves a rented building, so an alley's owner could have had something from it. Asking for whom one was WRITTEN mends that. PRINT the last sentence so: 'One of those tax breaks was written for a single small trade. Which one?'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: 'rum makers in Puerto Rico gained as well'",
+     "result": "error",
+     "source": "https://www.govinfo.gov/content/pkg/PLAW-110publ343/pdf/PLAW-110publ343.pdf",
+     "note": "Kept from the draft, and still wrong. Section 308 raises what is handed over 'to Puerto Rico and the Virgin Islands', the governments. PRINT: 'The bill grew to 451 pages. The owners of auto racetracks gained as well, and so did the governments of Puerto Rico and the Virgin Islands, which got a bigger share of the tax on rum.'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, the list of what never to offer",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/PLAW-110publ343/pdf/PLAW-110publ343.pdf",
+     "note": "Films, wool, coal, railroads, restaurants, teachers and bicycle riders all stand in the act's table of contents. Add auto racetracks and rum."
+    }
+   ]
+  }
+ },
+ "unit_notes": "A judge.json came into the folder as I finished, and the new claims of its rewrites are checked here under JUDGE'S NEW WORDS. All eleven of the draft's keys hold, and so do the judge's new keys. TWO VERDICTS ARE ERRORS FOR THE JUDGE'S WORDS ALONE: 3cb8a8f549 and ad8b5b29b1 are ok as drafted. THE GRAVEST is ad8b5b29b1: two of the judge's new wrong choices are right by Mises's own chapter. DOCUMENTS READ WHOLE: the FBI's paper of June 11, 2004; pages 266 to 273 of the 9/11 Commission's report; both of Barbara Lee's statements in the Congressional Record (H5642 to H5643 and H5672); the House majority whip's paper on the bailout bill. The rest were read in pieces, because WebFetch gives short quotations and not the page. THE IRAQ WAR: no line weighs it. In c5c2c95332 the context as drafted gives Bush one short line against Kay, Curveball and Kerry, and the mends there set it even. THE FEDERAL RESERVE: the explanation stands untouched, and every fact under it checks. THE CONTEXT OF c5c2c95332 WITH ALL ITS MENDS AND THE JUDGE'S, ready to print: \"Iraq and Iran had fought from 1980 to 1988, and Saddam told Piro that he feared Iran more than another American strike. A prisoner's word is weak proof by itself, but the Survey Group's report also named Iran as his chief reason for wanting such weapons. David Kay, its first leader, told a Senate committee in January 2004, 'we were almost all wrong, and I certainly include myself here.' At the same hearing he agreed that what America had done was justified. An Iraqi known as Curveball, whom German spies had questioned and whose story Washington had used, later said that he had made it up. John Kerry, who ran against Bush in 2004, told him that 'you don't make up or find reasons to go to war after the fact'. Bush said, 'I believe we were right to take action, and America is safer today with Saddam Hussein in prison,' because Saddam had kept the knowledge and the intent and could have passed that knowledge to terrorists. About 4,500 American servicemen and women died in the war. Iraq Body Count recorded the violent deaths of more than 100,000 Iraqi civilians by the end of 2011. It laid about 13 in 100 of them to American and allied forces, and most of them to killers who were never identified.\" (Kerry's words were an answer to Bush's; with Bush last, as the judge asks, do not write that Bush 'answered'.) RESERVES, checked in full. R1 (the Taliban's offer, October 14, 2001): USABLE; Kabir would hand bin Laden to a third country that would never 'come under pressure from the United States', if the bombing stopped and proof was given; Bush: 'There's nothing to negotiate about' (https://abcnews.com/International/story?id=80482). R2 (the lease to 2006): true on two pages that both seem to draw on Stewart; usable, but a dull key. R3 (two carmakers): true, and a twin. R4 (a really large number): the words are sound. R5 (Tora Bora): USABLE if it is tied to the Senate report, which gives Rumsfeld's fear in its own words ('anti-American backlash', 'widespread insurgency'); never offer that they were unsure where bin Laden was, for General Franks gave that reason. R6 (Gander): 38 airliners, 6,122 passengers and 473 crew, about 6,600 in all (https://en.wikipedia.org/wiki/Operation_Yellow_Ribbon); the CBC page refused, so one page only. The judge's three wrong places for it (Iceland, Ireland, Bermuda) are safe only if the stem holds to the 38 that came down together, since other planes went elsewhere that day. THE CARD'S LINE ON SALMAN HAMDANI: true (https://en.wikipedia.org/wiki/Mohammad_Salman_Hamdani), and the Patriot Act itself names him, in section 102, as a man 'believed to have gone to the World Trade Center to offer rescue assistance'. PRINT: 'Salman Hamdani, a Muslim of 23 born in Pakistan, was a New York police cadet and a trained ambulance man. He went to the towers to help, and al-Qaeda's attack killed him there. The Patriot Act names him with honor among the Muslim Americans who tried to save others.' Leave out the newspaper stories that cast suspicion on him, or say that they proved false. WRONGS WITHOUT A DOER: the six dead of 1993 (mended: terrorists) and Iraq's civilian dead (mended). The rest have one. FACTS.MD to mend with these: F4 (the page does not name the London newspaper; the Commission does), F10 (what the agent asked for), F13 (on the watch list on August 24, 2001), F21 (the 30 feet rest on Wikipedia alone), F26 (nine or ten hours), F29 (the spoken words and the written statement), F39 (an excerpt was searched), F40 ('fundamentally'), F43 (Iran as the motive for the weapons), F45 ('the major factor'; who asked what), F46 (the Senate's record), F47 (Germany's source), F59 (who got the rum tax), F61 (the 45 billion each come from two programs), F63 (CNN's transcript). NOT OPENED: Stewart's book and the New Yorker's own page, Lieutenant Day's interview of 2002 with the Coast Guard's historian (refused), the Wall Street Journal's page, the Survey Group's report itself (its key findings were read on a page that copies them), the Guardian on Curveball, the Mises Institute's pages, Hayek's book, the CBC, Forbes.com."
+}

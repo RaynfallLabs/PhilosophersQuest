@@ -177,3 +177,9 @@ No context gives another question's key away. The context on Harding names the v
 
 Twins: three, as the lead allows: Harding with economics 47c2f0d544, Rothbard with economics 274d6963d4, and the tariff with economics f38214b926. The new keys (the jurors, the promised price, the flight from the House) stand in no other bank that is to stay.
 Strands now: events 3, ideas 3, people 2, evidence 2, life 1.
+
+## LEAD ENTRIES, after the re-check (these stand over older lines)
+- F-LEAD1. HARDING'S TWO DATES: on July 12, 1921 he asked the Senate to put off the soldiers' bonus; on September 26, 1921 he spoke of 'little enthusiasm' for relief 'from the public treasury'. Tell them in that order or with their months. (recheck.json)
+- F-LEAD2. THE LAW OF 1924: the wrong choice and the context have Greece, 100, in the place of Turkey, 100. (F62)
+- F-LEAD3. TULSA'S RULE was struck down by three judges at the start of September 1921 (the Tulsa Daily World of September 2, in the Justice Department's report). Name no court: pages differ. (recheck.json)
+- F-LEAD4. THE ECONOMISTS' PETITION in the Congressional Record reads: 'Their cotton, corn, lard, and wheat are export crops and are sold in the world market. They have no important competition in the home market.' (recheck.json)
