@@ -1,0 +1,458 @@
+{
+ "unit": "jefferson-adams-and-john-marshall",
+ "questions": {
+  "50ab348ba0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Adams wanted only the peace with France on his gravestone",
+     "result": "ok",
+     "source": "https://archive.org/stream/worksofjohnadams10adam/worksofjohnadams10adam_djvu.txt",
+     "note": "Read in the Works, vol. 10, p. 113: to James Lloyd, Quincy, January 1815. He asks for no other inscription, and gives this one: 'Here lies John Adams, who took upon himself the responsibility of the peace with France in the year 1800.' The context's words match."
+    },
+    {
+     "claim": "Wrong choices: the refusal to pay, the navy, the Declaration",
+     "result": "ok",
+     "source": "https://archive.org/stream/worksofjohnadams10adam/worksofjohnadams10adam_djvu.txt",
+     "note": "The inscription names none of them, and he wants no other. Wikipedia's page on his presidency says that he had the words engraved on his tombstone; I found nothing to support that, so keep 'was to say'."
+    },
+    {
+     "claim": "Agents asked three envoys in Paris in 1797 for a bribe before Talleyrand would talk; the envoys refused",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/XYZ_Affair",
+     "note": "Pinckney, Marshall and Gerry; October 1797; about $250,000."
+    },
+    {
+     "claim": "Adams gave Congress the reports with letters for the agents' names",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/XYZ_Affair",
+     "note": "Spring of 1798. A fourth agent was W; the question does not say that there were only three."
+    },
+    {
+     "claim": "A cry for war; Adams had never been so popular",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Adams",
+     "note": "'reached the height of his popularity as many in the country called for full-scale war against the French'"
+    },
+    {
+     "claim": "Hamilton and men in the cabinet fought the new talks; the quarrel helped to cost Adams the election",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Presidency_of_John_Adams",
+     "note": "The page quotes the historian Stephen Kurtz: it 'played an important role in his reelection defeat'."
+    }
+   ]
+  },
+  "89234bb01c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the act ended on the day before the next president took office",
+     "result": "ok",
+     "source": "https://law.resource.org/pub/us/case/reporter/F.Cas/0015.f.cas/0015.f.cas.1183.pdf",
+     "note": "Section 4 is printed there in full: in force 'until the 3d day of March, one thousand eight hundred and one, and no longer'. Jefferson took office on March 4. The Avalon Project's text agrees: https://avalon.law.yale.edu/18th_century/sedact.asp"
+    },
+    {
+     "claim": "Wrong: the day after the next president was chosen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/1800_United_States_presidential_election",
+     "note": "The House chose Jefferson on February 17, 1801."
+    },
+    {
+     "claim": "Wrong: the day that a peace with France was signed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/XYZ_Affair",
+     "note": "The Convention of 1800 was signed at the end of September 1800, and section 4 speaks of no peace."
+    },
+    {
+     "claim": "Wrong: the day that the act was two years old",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alien_and_Sedition_Acts",
+     "note": "That is the Alien Friends Act. The Sedition Act was signed on July 14, 1798."
+    },
+    {
+     "claim": "Four laws signed in the summer of 1798; the quoted words and whom they covered",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alien_and_Sedition_Acts",
+     "note": "June 18, June 25, July 6 and July 14. 'False, scandalous and malicious' is in section 2: the government, either house of Congress, the president."
+    },
+    {
+     "claim": "About ten found guilty, most of them newspapermen of the rival party",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alien_and_Sedition_Acts",
+     "note": "Ten is the traditional count; the First Amendment Encyclopedia gives it too (17 indictments, 10 convictions) and says that the men aimed at tended to be editors on Jefferson's side: https://firstamendment.mtsu.edu/article/sedition-act-of-1798/ . Newer work finds more prosecutions, so keep 'about'."
+    },
+    {
+     "claim": "The act left out the vice president, Jefferson",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alien_and_Sedition_Acts",
+     "note": "The page says so, and section 2 does not name the office."
+    },
+    {
+     "claim": "The rival party could never use it against the men who passed it",
+     "result": "ok",
+     "source": "https://firstamendment.mtsu.edu/article/sedition-act-of-1798/",
+     "note": "The encyclopedia draws the same point from the date."
+    },
+    {
+     "claim": "The defenders' case: war was near, and truth was a defense, which English law did not allow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alien_and_Sedition_Acts",
+     "note": "Section 3 gives the defense."
+    }
+   ]
+  },
+  "f30ab36d6a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Lyon's one witness was the judge who was trying him",
+     "result": "ok",
+     "source": "https://law.resource.org/pub/us/case/reporter/F.Cas/0015.f.cas/0015.f.cas.1183.pdf",
+     "note": "I read the whole report. Lyon proposed Judge Paterson and Judge Smith; Paterson was asked, on the bench, and then 'No other witness was called.' Smith, chief justice of Vermont, was his counsel, and was not trying him."
+    },
+    {
+     "claim": "Wrong choices: the cook, the accusing senator, the clerk",
+     "result": "ok",
+     "source": "https://law.resource.org/pub/us/case/reporter/F.Cas/0015.f.cas/0015.f.cas.1183.pdf",
+     "note": "None appears in the report as a witness for Lyon."
+    },
+    {
+     "claim": "What the witness said",
+     "result": "ok",
+     "source": "https://law.resource.org/pub/us/case/reporter/F.Cas/0015.f.cas/0015.f.cas.1183.pdf",
+     "note": "He had 'sometimes, though rarely, dined with the president' and had seen 'a great deal of plainness and simplicity'. The report gives this in the third person; the Aurora printed 'a good deal of hospitality, without much ceremony'. The words stand as quoted."
+    },
+    {
+     "claim": "First person tried under the act, October 1798; the words about pomp",
+     "result": "ok",
+     "source": "https://law.resource.org/pub/us/case/reporter/F.Cas/0015.f.cas/0015.f.cas.1183.pdf",
+     "note": "Tried October 9, 1798; 'of which this trial was the first fruit'. The letter reads 'in an unbounded thirst for ridiculous pomp'."
+    },
+    {
+     "claim": "Four months and $1,000; 4,576 votes to 2,444; repaid in 1840",
+     "result": "ok",
+     "source": "https://law.resource.org/pub/us/case/reporter/F.Cas/0015.f.cas/0015.f.cas.1183.pdf",
+     "note": "All in the report: the second vote was held while he was in jail at Vergennes, Williams was the nearest rival, and the act to repay the fine with interest to his legal representatives was signed on July 4, 1840."
+    }
+   ]
+  },
+  "90c8c3f0d0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Aaron Burr tied with Jefferson at 73",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/1800_United_States_presidential_election",
+     "note": "Jefferson 73, Burr 73, Adams 65, Pinckney 64, John Jay 1."
+    },
+    {
+     "claim": "Wrong choices: Adams, Madison, Pinckney",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1800_United_States_presidential_election",
+     "note": "Adams had 65 and Pinckney 64; Madison had none."
+    },
+    {
+     "claim": "35 House votes without a result; Jefferson won on the 36th",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1800_United_States_presidential_election",
+     "note": "February 11 to 17, 1801; ten states to four on the 36th, with two giving no vote to either."
+    },
+    {
+     "claim": "Hamilton's words, and his advice to the Federalists",
+     "result": "ok",
+     "source": "https://itshamiltime.com/tag/cataline",
+     "note": "To Harrison Gray Otis, December 23, 1800: 'Burr loves nothing but himself; thinks of nothing but his own aggrandizement.' Wikipedia says that he urged Federalists to support Jefferson. The Founders Online page would not open."
+    },
+    {
+     "claim": "Two votes for each elector, unmarked; the Twelfth Amendment, 1804",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/1800_United_States_presidential_election",
+     "note": "Ratified June 15, 1804."
+    },
+    {
+     "claim": "First peaceful passing of power from one party to its rival",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/1800_United_States_presidential_election",
+     "note": ""
+    }
+   ]
+  },
+  "eb99901954": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the law he had used to sue broke the Constitution",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/5/137",
+     "note": "The act's grant of the power 'appears not to be warranted by the constitution', and 'an act of the legislature repugnant to the constitution is void'."
+    },
+    {
+     "claim": "Wrong: he had waited too long; the post had gone to another man",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/5/137",
+     "note": "The opinion gives neither as a reason."
+    },
+    {
+     "claim": "Wrong: the president's men stood above the courts",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/5/137",
+     "note": "He held the opposite for a duty that the law assigns. Only political questions left to the president are outside the courts, and he did not put Marbury's papers among them."
+    },
+    {
+     "claim": "Marbury, Madison, 1803, and the right to the papers",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/marbury-v-madison",
+     "note": "The Court held that he had a right to the commission and that the law gave him a remedy."
+    },
+    {
+     "claim": "The first act of Congress that the Court struck down",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/marbury-v-madison",
+     "note": "Wikipedia agrees. In Hylton (1796) the Court weighed an act and upheld it."
+    },
+    {
+     "claim": "Marshall had left the papers undelivered, and judged the case",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marbury_v._Madison",
+     "note": ""
+    }
+   ]
+  },
+  "40a0ad116a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the letter warned that France might back out",
+     "result": "ok",
+     "source": "https://lewis-clark.org/day-by-day/2-jun-1803/",
+     "note": "The letter in the stem is Livingston's to Jefferson of June 2, 1803, which came on August 17. This page prints from it: 'the slightest pretence will be seized to undo the work', and the Consul 'is less pleased with it since the ratification than before'. Jefferson told Breckinridge on August 18 that nothing must give 'a pretext for retracting' (search extract, https://founders.archives.gov/documents/Jefferson/01-41-02-0162)."
+    },
+    {
+     "claim": "Wrong choices: a higher price, a Spanish army, a British purchase",
+     "result": "ok",
+     "source": "https://archive.org/stream/statepaperscorre00unit/statepaperscorre00unit_djvu.txt",
+     "note": "None is in the parts of the June 2 letter that I could read, or in Livingston's letters of June 1803 in the State Papers (1903). I could not open the whole June 2 letter. The later letter says that Spain is 'much dissatisfied', but speaks of no army."
+    },
+    {
+     "claim": "'The less we say about constitutional difficulties' the better, to Madison",
+     "result": "ok",
+     "source": "https://lewis-clark.org/day-by-day/18-aug-1803/",
+     "note": "Full page found: August 18, 1803, 'the less we say about constitutional difficulties respecting Louisiana the better'. It speaks of the June 2 letter."
+    },
+    {
+     "claim": "Context: France 'sick of the bargain'",
+     "result": "uncertain",
+     "source": "https://archive.org/stream/statepaperscorre00unit/statepaperscorre00unit_djvu.txt",
+     "note": "The words are real and a full text is found: State Papers, p. 220, Livingston to Madison (dated June 26 there, June 25 in Founders Online). But this is a DIFFERENT letter from the one in the stem, and the context reads as if it were the same. Fix: \"Livingston's letter said that 'the slightest pretence will be seized to undo the work,' and in another he called France 'sick of the bargain.' Jefferson let his amendment drop.\""
+    },
+    {
+     "claim": "'No powers but such as the Constitution gives it'; 'a thing beyond the Constitution'",
+     "result": "ok",
+     "source": "https://constitutioncenter.org/blog/the-louisiana-purchase-jeffersons-constitutional-gamble",
+     "note": "Both are in his letter to John Dickinson of August 1803."
+    },
+    {
+     "claim": "The Senate, 24 to 7, in October; the amendment dropped",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/2003/spring/louisiana-purchase",
+     "note": "October 20. The page also says that Napoleon 'threatened to void the treaty'."
+    },
+    {
+     "claim": "More than 600 people held in slavery; slavery stayed lawful in Louisiana",
+     "result": "ok",
+     "source": "https://www.monticello.org/slavery/slavery-faqs/property",
+     "note": "Monticello gives 607 on one page and more than 610 on another. For Louisiana: https://en.wikipedia.org/wiki/Louisiana_Purchase"
+    }
+   ]
+  },
+  "1afb0a5e0b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a place with plenty of roots",
+     "result": "ok",
+     "source": "https://lewisandclarkjournals.unl.edu/item/lc.jrn.1805-11-24",
+     "note": "Clark, November 24, 1805: 'Janey in favour of a place where there is plenty of Potas.' The editors say that Janey is Sacagawea."
+    },
+    {
+     "claim": "'Potas' meant roots",
+     "result": "ok",
+     "source": "https://lewisandclarkresearch.org/journal/the-vote-on-winter-camp-democracy-on-the-frontier",
+     "note": "Wapato roots. The Park Service page, which opened for me, says the same: https://www.nps.gov/articles/000/votes-during-the-lewis-and-clark-expedition.htm"
+    },
+    {
+     "claim": "Wrong choices: elk, trading ships, her own people",
+     "result": "ok",
+     "source": "https://lewisandclarkjournals.unl.edu/item/lc.jrn.1805-11-24",
+     "note": "The journal gives her only the one wish. Elk and ships are the captains' reasons."
+    },
+    {
+     "claim": "The men's choices by name, York among them; her wish written down",
+     "result": "ok",
+     "source": "https://lewisandclarkjournals.unl.edu/item/lc.jrn.1805-11-24",
+     "note": "York: 'lookout'. The Park Service says that her wish was noted and not in the final tally; the stem claims no more."
+    },
+    {
+     "claim": "Neither could have voted in any state at home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Jersey",
+     "note": "New Jersey let some women vote until 1807, but only unmarried women with property. Sacagawea was married, and York was held as a slave. True as it stands."
+    },
+    {
+     "claim": "Another journal says 'consulted'; the south side, elk, Fort Clatsop",
+     "result": "ok",
+     "source": "https://lewisandclarkjournals.unl.edu/item/lc.jrn.1805-11-24",
+     "note": "Patrick Gass: 'the party were consulted by the Commanding Officers'."
+    }
+   ]
+  },
+  "2625ad06d5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: it cost Americans dearly and moved neither country",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Embargo_Act_of_1807",
+     "note": "Impressment and Britain's orders stayed in force, and Britain found other suppliers. The economist Eli Heckscher says that Britain did not change its orders in 1808, and that Napoleon answered with the Bayonne Decree: https://www.econlib.org/library/YPDBooks/Heckscher/hksrCS.html?chapter_num=13"
+    },
+    {
+     "claim": "Wrong choices: little cost, or a country that gave way",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Embargo_Act_of_1807",
+     "note": "Exports fell by about four fifths, and neither country gave way before March 1809."
+    },
+    {
+     "claim": "Exports: about $108 million in 1807 and $22 million in 1808",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Heckscher/hksrCS.html?chapter_num=13",
+     "note": "$108,340,000 and $22,430,000 in his table; Grokipedia gives the same."
+    },
+    {
+     "claim": "Asked for and passed in December 1807; ended in March 1809",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Embargo_Act_of_1807",
+     "note": "Asked December 18, signed December 22, 1807; ended by the law of March 1, 1809."
+    },
+    {
+     "claim": "No American ship could sail to a foreign port",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Embargo_Act_of_1807",
+     "note": "That was the rule. The president could make exceptions; fair at this grade."
+    },
+    {
+     "claim": "Jefferson's aim",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Embargo_Act_of_1807",
+     "note": "'Peaceable coercion', to make both countries respect American ships without a war."
+    },
+    {
+     "claim": "Gallatin's warning, before it passed",
+     "result": "ok",
+     "source": "https://cafehayek.com/2017/12/quotation-of-the-day-2277.html",
+     "note": "To Jefferson, December 18, 1807, quoted from Douglas Irwin, Clashing Over Commerce, p. 102. Wikipedia gives the same words. The act passed four days later."
+    },
+    {
+     "claim": "Napoleon used the Embargo as an excuse to seize American ships",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Heckscher/hksrCS.html?chapter_num=13",
+     "note": "The Bayonne Decree, April 17, 1808."
+    }
+   ]
+  },
+  "14099adc7d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Congress could make the Bank, and Maryland could not tax it",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/mcculloch-v-maryland",
+     "note": "Yes to the first question, no to the second. Decided March 6, 1819, by every justice: https://en.wikipedia.org/wiki/McCulloch_v._Maryland"
+    },
+    {
+     "claim": "The three wrong choices",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/McCulloch_v._Maryland",
+     "note": "Each gets at least one of the two answers wrong."
+    },
+    {
+     "claim": "Maryland's tax of 1818, on the only bank there that it had not chartered; McCulloch the cashier",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/McCulloch_v._Maryland",
+     "note": "The suit was begun by an informer, John James, for himself and the state; the National Archives says that Maryland sued. Fair at this grade."
+    },
+    {
+     "claim": "Maryland's lawyers: the Constitution never mentions a bank",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/McCulloch_v._Maryland",
+     "note": "'the Constitution is silent on the subject of banks'"
+    },
+    {
+     "claim": "'The power to tax involves the power to destroy'; 'necessary and proper' read broadly",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/mcculloch-v-maryland",
+     "note": ""
+    }
+   ]
+  },
+  "e78e6cf943": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a law passed by the state legislature",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/22/1",
+     "note": "The report opens with New York's acts, which gave Livingston and Fulton 'the exclusive navigation of all the waters within the jurisdiction of that State, with boats moved by fire or steam'."
+    },
+    {
+     "claim": "Wrong: a patent that only Robert Fulton held",
+     "result": "ok",
+     "source": "https://www.museum.state.il.us/RiverWeb/landings/Ambot/Archives/dickinson/chapter10.html",
+     "note": "Still false. Fulton held United States patents of 1809 and 1811, but his biographer Dickinson says that the second 'could hardly have been worth anything', and that the partners 'decided to rely still on their original Act of Legislature'."
+    },
+    {
+     "claim": "Wrong: a secret deal; a lease on every dock",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/22/1",
+     "note": "The report rests the monopoly on the acts alone."
+    },
+    {
+     "claim": "Stem: 'no one else could carry passengers there without its permission'",
+     "result": "error",
+     "source": "https://tracingyourrootsgcny.com/sloops_of_the_hudson_chapter_one.htm",
+     "note": "FALSE as written. The grant covered only 'boats moved by fire or steam'. Sailing sloops went on carrying passengers: the Victory, built in 1814, 'carried passengers for several years', and the packet sloop Neptune sank in 1824 with heavy loss of life. Fix: 'and no one else could run a steamboat there without its permission'."
+    },
+    {
+     "claim": "Context: 'Aaron Ogden paid them for a share of it'",
+     "result": "error",
+     "source": "https://www.annenbergclassroom.org/?p=51",
+     "note": "FALSE as written. 'Them' is Livingston and Fulton, and 'By 1815, both Livingston and Fulton were dead'; Ogden bought his right in 1815 from those who held it after them (John R. Livingston, by the Court's report). Wikipedia's page on Ogden has him agree to pay them after 1813, against its own page on the case. Fix: 'and Aaron Ogden later bought a share of it from the men who held it after them'."
+    },
+    {
+     "claim": "Gibbons's boat from New Jersey, with Vanderbilt as captain; the case won in 1824",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gibbons_v._Ogden",
+     "note": "The Bellona, hired late in 1817; decided March 2, 1824."
+    },
+    {
+     "claim": "Steamboats from six to 43 within about a year",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/content/steamboat-monopoly",
+     "note": "John Steele Gordon: 'A year after the decision, the number of steamboats operating in New York waters had increased from six to 43.' No second source gives the count. David Buckman counts sixteen on the Hudson alone in 1826, a smaller area. The address in facts.md F40 is wrong: use this one."
+    },
+    {
+     "claim": "The fare to Albany fell by more than half; $7 to $3 by Folsom's account",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gibbons_v._Ogden",
+     "note": "Second sources for both ends. $7: a notice in the New York Evening Post, 1813, https://www.hrmm.org/history-blog/1813-cost-to-ride-a-hudson-river-steam-boat . $3: after 1824 the boat owners' association 'did its best to keep the fare to Albany at $3', https://www.inventionandtech.com/node/86999 . I found no fare dated 1823 or 1825 to fix 'soon', and could not open Folsom's own page."
+    },
+    {
+     "claim": "Trade between states is for Congress to govern",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/22/1",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "FULL PAGES FOUND for what the author had only in extracts: 'sick of the bargain' (State Papers, 1903, p. 220), 'the less we say' and the June 2 letter (lewis-clark.org, 18 Aug and 2 Jun 1803), Sacagawea's wish (the journals' own site and the Park Service page). STILL NOT OPENED: every founders.archives.gov page, so Hamilton to Otis, Jefferson to Breckinridge and Gallatin to Jefferson rest on pages that quote them; the whole of Livingston's June 2 letter; Folsom's own page on the fares. As told, no note is added on who disputes the economics. RESERVE QUESTION R1 (Decatur and the Philadelphia): the key is TRUE and the three wrong choices are FALSE; the stem needs two small mends. Key: on the night of February 16, 1804 Decatur's men boarded the Philadelphia and set her on fire (https://grokipedia.com/page/First_Barbary_War ; https://en.wikipedia.org/wiki/USS_Philadelphia_(1799) ). Wrong, sailed her away: she was burned where she lay, and Commodore Preble's orders were to 'board and burn the frigate' (https://en.wikipedia.org/wiki/USS_Intrepid_(1798) ). Wrong, freed the crew: about 307 captives were released only under the treaty of June 1805. Wrong, took the ruler prisoner: Yusuf Karamanli still ruled and made that treaty. Stem: she ran aground on October 31, 1803 and over 300 men were taken: right. Mend 1: 'The rulers of Tripoli' should be 'The ruler of Tripoli'; Yusuf Karamanli asked for more tribute in 1800. Mend 2: the number of volunteers differs by source: 60 (Grokipedia), 75 (the Navy's history office, search extract), 83 (Wikipedia). Write 'about 75 volunteers' or 'a crew of volunteers', not 'about 70'. A context should not call the $60,000 of 1805 tribute: it was paid for the captives."
+}
