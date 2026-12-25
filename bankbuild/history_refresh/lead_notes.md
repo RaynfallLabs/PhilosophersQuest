@@ -531,3 +531,11 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   Commune, the Dreyfus affair and the pogroms, and no T5 unit has them: see whether the freeing of the serfs
   stands in `lenin-and-the-russian-revolution` and the Dreyfus affair or the pogroms in the units on Israel or
   the Holocaust; if not, say so in the report.
+- `china-japan-and-the-west`, after the fact-check: take its mends, to the judge's rewrites too: 'The post of war
+  minister' for 'The command of every army'; 'Ore that came by ship from Britain' for China's; Russia's
+  answer 'left so much out'; the land law was on paper; Yuan's 83 days run from New Year's Day; the foreign
+  troops killed the fifty harmless people; 'Jailed the foreigners in their ports'. Keep the draft's stem on the
+  treaty of 1842. Palmerston's case in his own terms (the innocent locked up with the guilty). Elgin: only words
+  that are his, 'Queen Victoria had asked for mercy' as the wrong choice, General Grant's soldiers, and
+  'Chinese accounts say that some 300 servants died in the fire'. Say 'the first time in modern times that an
+  Asian power had beaten a European great power in a war'.

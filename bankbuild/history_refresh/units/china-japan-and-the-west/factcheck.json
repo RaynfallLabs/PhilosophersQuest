@@ -1,0 +1,716 @@
+{
+ "unit": "china-japan-and-the-west",
+ "questions": {
+  "18fb1477a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Lin asks the queen to have India's poppies plowed up and grain sown there",
+     "result": "ok",
+     "source": "https://cyber.harvard.edu/ChinaDragon/lin_xexu.html",
+     "note": "Letter read whole in two translations. 'Indeed you, O King, can eradicate the opium plant in these places, hoe over the fields entirely, and sow in its stead the five grains'; the places are Bengal, Madras, Bombay, Patna, Benares and Malwa."
+    },
+    {
+     "claim": "Quote 'Let us ask, where is your conscience?'",
+     "result": "ok",
+     "source": "https://cyber.harvard.edu/ChinaDragon/lin_xexu.html",
+     "note": "Letter for letter. The very next sentence is 'I have heard that the smoking of opium is very strictly forbidden by your country', so nothing that matters is cut."
+    },
+    {
+     "claim": "Quote 'sow in its stead the five grains'",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/mod/1839lin2.asp",
+     "note": "Letter for letter in both translations."
+    },
+    {
+     "claim": "Wrong: 'Buy China's tea with nothing but silver'",
+     "result": "ok",
+     "source": "https://cyber.harvard.edu/ChinaDragon/lin_xexu.html",
+     "note": "False. The letter speaks of the tea, rhubarb and silk that China lets out, and never mentions silver."
+    },
+    {
+     "claim": "Wrong: 'Let Chinese officers search ships in London'",
+     "result": "ok",
+     "source": "https://cyber.harvard.edu/ChinaDragon/lin_xexu.html",
+     "note": "False. It asks her to sift her own people before they come to China; no Chinese officer in London."
+    },
+    {
+     "claim": "Wrong: 'Call every British trader home from Canton'",
+     "result": "ok",
+     "source": "https://cyber.harvard.edu/ChinaDragon/lin_xexu.html",
+     "note": "False. It wants lawful trade to go on ('to let the two countries enjoy together the blessings of peace') and tells her that the profit is threefold without opium. It warns that CHINA could stop the trade; it never asks HER to call anyone home."
+    },
+    {
+     "claim": "Traders shut up in their warehouses at Canton in 1839 until they gave up more than 20,000 chests",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Destruction_of_opium_at_Humen",
+     "note": "20,283 chests unloaded by May 21, 1839."
+    },
+    {
+     "claim": "Most of it was British",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Opium_War",
+     "note": "British and American dealers, some twenty British houses. No page opened breaks the chests down by nation. Some was held in trust for owners in India, as Palmerston's letter of February 20, 1840 says, so 'British traders' opium' is the safest form."
+    },
+    {
+     "claim": "Mixed with salt and lime and washed out to sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Destruction_of_opium_at_Humen",
+     "note": "From June 3, 1839, for 23 days."
+    },
+    {
+     "claim": "British law let people buy opium freely; Lin had heard that smoking it was forbidden",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pharmacy_Act_1868",
+     "note": "Sale was all but unrestricted before 1868; the letter's words are as above."
+    },
+    {
+     "claim": "The letter seems never to have reached her: Elliot would not pass it on, and neither would the Foreign Office",
+     "result": "ok",
+     "source": "https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay03.html",
+     "note": "Now a scholarly source: MIT has the captain of the Thomas Coutts carry it, the Foreign Office refuse it, and 'It never reached her hands'. Frances Wood (Slightly Foxed) also has 'it seems never to have reached Her Majesty'. Wikipedia: Elliot 'refused to deliver it'."
+    },
+    {
+     "claim": "Elliot had promised that the British government would pay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Opium_War"
+    }
+   ]
+  },
+  "4826db1a0d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the treaty made China pay for what Lin destroyed",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Treaty_of_Nanking",
+     "note": "Treaty read whole. 'Opium' stands ONCE, in Article IV: six million dollars 'as the value of the opium which was delivered up at Canton in the month of March, 1839'."
+    },
+    {
+     "claim": "Wrong: 'China had to let it in for a small tax'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Treaty_of_Nanking",
+     "note": "False. Article X promises a fair tariff in general and does not name opium; the trade stayed illegal until 1858."
+    },
+    {
+     "claim": "Wrong: 'Britain had to keep it out of the five ports'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Treaty_of_Nanking",
+     "note": "False. No article binds Britain about the drug or about smuggling."
+    },
+    {
+     "claim": "Wrong: 'Nothing, since the word is not in it'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Treaty_of_Nanking",
+     "note": "False, and a common mistake; Article IV has the word."
+    },
+    {
+     "claim": "Gladstone: 'a war more unjust in its origin'",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1840/apr/08/war-with-china-adjourned-debate",
+     "note": "Letter for letter, April 8, 1840: 'a war more unjust in its origin, a war more calculated in its progress to cover this country with permanent disgrace, I do not know, and I have not read of'. The cut leaves out 'permanent disgrace' but the frame ('he did not know of') carries the sense; the context could carry the rest."
+    },
+    {
+     "claim": "The government survived the vote by nine",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1840/apr/09/war-with-china-adjourned-debate",
+     "note": "Ayes 262, Noes 271, April 9, 1840. Grokipedia's 249 to 240 is wrong."
+    },
+    {
+     "claim": "Signed on a British warship in 1842; Hong Kong; five ports",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Treaty_of_Nanking",
+     "note": "HMS Cornwallis, August 29, 1842; Articles II and III."
+    },
+    {
+     "claim": "Six million for the opium, fifteen million more for the war and old debts",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Treaty_of_Nanking",
+     "note": "Articles IV to VII: 6, 3 and 12, twenty-one in all."
+    },
+    {
+     "claim": "Palmerston wanted China to make opium legal, and the emperor would not",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Nanking",
+     "note": "'The Treaty itself contained no provision for the legalization of the opium trade'; his men asked and the Chinese negotiators refused. The Daoguang emperor had turned legalizing down in 1838. Palmerston had left office in 1841, before the signing; the stem does not say otherwise."
+    },
+    {
+     "claim": "China gave way only when Britain and France beat it in a second war, which ended in 1860",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Second_Opium_War",
+     "note": "Legal under the tariff settled in 1858, confirmed in 1860."
+    },
+    {
+     "claim": "Palmerston had argued that Lin seized British property",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lord_Palmerston_to_the_Minister_of_the_Emperor_of_China",
+     "note": "True, but not his strongest ground. In his letter of February 20, 1840 he GRANTED that China had a right to seize contraband, and complained that Lin locked up innocent men with the guilty, and the queen's officer, and threatened them with starvation, to get it. BETTER: 'Palmerston had argued that Lin locked up innocent men along with the smugglers to seize British property'. This is his case at its best, and it is his own."
+    },
+    {
+     "claim": "Palmerston argued that what truly worried China was the silver leaving the country",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1840/apr/09/war-with-china-adjourned-debate",
+     "note": "April 9, 1840: 'this was an exportation of bullion question, an agricultural interest-protection question'. Half of it is left out: he also said that China's own poppy growers wanted protection. The clause may stand."
+    }
+   ]
+  },
+  "2d0afa2bd0": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the younger brother of Jesus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hong_Xiuquan",
+     "note": "'the literal son of God and younger brother to Jesus'; Grokipedia the same."
+    },
+    {
+     "claim": "Wrong: 'A prophet to follow Moses'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hong_Xiuquan",
+     "note": "False; no page has it. Never offer a king out of the Bible: he is said to have claimed Melchizedek."
+    },
+    {
+     "claim": "Wrong: 'Jesus come back to earth'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hong_Xiuquan",
+     "note": "False: Jesus was his elder brother."
+    },
+    {
+     "claim": "Wrong: 'An angel sent to judge China'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hong_Xiuquan",
+     "note": "False; no page has it. He was God's son, sent to kill demons."
+    },
+    {
+     "claim": "Failed the examination four times; the third failure, illness and the dream; the golden beard and the sword",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hong_Xiuquan",
+     "note": "Third failure and illness in 1837, fourth in 1843; 'a long golden beard'; 'a sword and golden seal'. The first try is given as 1827 or 1836; the draft gives no year."
+    },
+    {
+     "claim": "Six years later he read a Christian tract and believed that it explained his dream",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hong_Xiuquan",
+     "note": "1837 to 1843. He had been given it in 1836 and had 'only briefly looked over' it, so 'read with care a Christian tract that he had been given years before' is more exact."
+    },
+    {
+     "claim": "By 1853 his army had taken Nanjing and made it the capital of a Heavenly Kingdom",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+    },
+    {
+     "claim": "He decided that the elder brother was Jesus and the bearded man God the Father",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hong_Xiuquan"
+    },
+    {
+     "claim": "He forbade opium and foot binding",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+    },
+    {
+     "claim": "He forbade the private ownership of land",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Taiping_Heavenly_Kingdom",
+     "note": "The Land System of 1853 did away with it ON PAPER: 'ongoing warfare prevented systematic implementation'. Fordham's introduction to the text says that they 'tried to abolish' it. Wikipedia's page on the kingdom says only 'Private property ownership was abolished', so the draft is not without support, but it claims more than was done. FIX: 'He forbade opium and foot binding and, on paper, the private ownership of land, while the kingdom's leaders kept palaces and many wives.'"
+    },
+    {
+     "claim": "The kingdom's leaders kept palaces and many wives",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hong_Xiuquan"
+    },
+    {
+     "claim": "Most historians put the dead at 20 to 30 million, the greater part from hunger and disease",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taiping_Rebellion",
+     "note": "'approximately 20 to 30 million'; most 'attributed to plague and famine'. Some go as high as 70 million; every count is an estimate."
+    },
+    {
+     "claim": "Hong's soldiers killed tens of thousands of Manchus on taking Nanjing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taiping_Rebellion",
+     "note": "About 40,000 (Wikipedia); 25,000 to 40,000 (Grokipedia)."
+    },
+    {
+     "claim": "The emperor's army killed even more people on winning it back in 1864",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Third_Battle_of_Nanking",
+     "note": "Zeng Guofan himself reported 100,000; 200,000 to 300,000 with civilians by Guo Tingyi, from the witness Zhao Liewen. The doer can be named: Zeng Guofan's Hunan Army, under his brother Zeng Guoquan."
+    }
+   ]
+  },
+  "6e4c7e4bd9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Chinese Christians were the largest group killed by the Boxers and their allies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+     "note": "About 32,000 (30,000 Catholics, 2,000 Protestants). Grokipedia has 20,000 to 32,000 in one place and 30,000 to 50,000 in another; no count puts any other group near."
+    },
+    {
+     "claim": "Wrong: 'Foreign soldiers'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+     "note": "False: some hundreds in all; 62 of Seymour's men, 55 at the embassies."
+    },
+    {
+     "claim": "Wrong: 'Foreign missionaries'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+     "note": "False: about 200 with their children."
+    },
+    {
+     "claim": "Wrong: 'Chinese railroad workers'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+     "note": "False: no count is given anywhere, and the lines were wrecked rather than their men hunted."
+    },
+    {
+     "claim": "Rituals proof against bullets; 'support the Qing and destroy the foreigners'; railroads and churches; Cixi took their side; fifty-five days; eight countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+     "note": "All on the page; the siege ran June 20 to August 14, 1900."
+    },
+    {
+     "claim": "About 200 missionaries and members of missionary families",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+     "note": "136 Protestant missionaries, 53 children, 47 Catholic priests and nuns."
+    },
+    {
+     "claim": "Chaffee wrote that for every real Boxer killed since then some fifty harmless people had been killed too",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Adna_Chaffee",
+     "note": "The remark is right: 'where one real Boxer has been killed, fifty harmless coolies or laborers, including not a few women and children, have been slain'. FIRST SOURCE: his report on the campaign, as given in newspapers of June 22 to 24, 1901 (New York dispatch); the report itself was not opened. THE CLAUSE HAS NO DOER. FIX: 'wrote that for every real Boxer they had killed since then, the foreign troops had killed some fifty harmless people'."
+    },
+    {
+     "claim": "After the armies took Beijing they looted it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion"
+    },
+    {
+     "claim": "450 million taels of silver; the powers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+     "note": "September 7, 1901; eleven foreign countries signed, so 'the powers' is right and 'the eight' would be wrong."
+    },
+    {
+     "claim": "The United States gave part of its share back for the schooling of Chinese students",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+     "note": "Over 11 million dollars, from 1908."
+    }
+   ]
+  },
+  "e5e49e2f86": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Hay announced that all of them had agreed",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1899/d105",
+     "note": "March 20, 1900: the condition 'having been complied with, this Government will therefore consider the assent given to it by [the power] as final and definitive'."
+    },
+    {
+     "claim": "Quote 'final and definitive'",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1899/d105",
+     "note": "Letter for letter."
+    },
+    {
+     "claim": "Wrong: 'Asked Congress to send more warships'",
+     "result": "ok",
+     "source": "https://history.state.gov/milestones/1899-1913/hay-and-china",
+     "note": "False; no page has it."
+    },
+    {
+     "claim": "Wrong: 'Went to Russia to speak with the czar'",
+     "result": "ok",
+     "source": "https://history.state.gov/milestones/1899-1913/hay-and-china",
+     "note": "False; it was done by letters through the ambassadors."
+    },
+    {
+     "claim": "Wrong: 'Dropped Russia and signed with the rest'",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1899/d105",
+     "note": "False: Russia got the same note as the rest, and nothing was signed."
+    },
+    {
+     "claim": "Britain, Russia, Germany, France and Japan; a promise asked in 1899; equal tariffs and port fees",
+     "result": "ok",
+     "source": "https://sageamericanhistory.net/worldpower/docs/HayOpenDoor.html",
+     "note": "September 6, 1899 and after; Italy was asked too. Railroad charges stood beside harbor dues."
+    },
+    {
+     "claim": "Most said yes only if all the others did",
+     "result": "ok",
+     "source": "https://history.state.gov/milestones/1899-1913/hay-and-china"
+    },
+    {
+     "claim": "Russia added so many conditions that its yes meant almost nothing",
+     "result": "uncertain",
+     "source": "https://history.state.gov/historicaldocuments/frus1899/d104",
+     "note": "Historians say 'so many caveats that it practically negated the Note's central principles' (State Department). THE ANSWER ITSELF, READ WHOLE (Count Muraviev, December 1899), sets ONE condition, that the others declare the same, and is evasive for the rest: it speaks of Dalny as a free port and of China's right to its customs, and says nothing about harbor dues and railroad charges. FIX: 'and Russia's answer left so much out that its yes meant almost nothing'."
+    },
+    {
+     "claim": "The second note, that summer: China kept whole",
+     "result": "ok",
+     "source": "https://history.state.gov/milestones/1899-1913/hay-and-china",
+     "note": "July 3, 1900: 'preserve Chinese territorial and administrative entity'. It asked for no reply."
+    },
+    {
+     "claim": "Neither note was a treaty; no force promised; later secretaries kept to the policy",
+     "result": "ok",
+     "source": "https://history.state.gov/milestones/1899-1913/hay-and-china"
+    }
+   ]
+  },
+  "329d483edd": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Sun had promised Yuan the post of president",
+     "result": "ok",
+     "source": "https://www.aisixiang.com/data/32323.html",
+     "note": "IN SUN'S OWN TELEGRAMS (Collected Works, vol. 1, as cited by Fan Fuchao). To Yuan on taking office, January 1, 1912: he holds the post for the time being, and his heart keeps the seat empty for Yuan. January 15, 1912, through Wu Tingfang: if the emperor abdicates and a republic is proclaimed, the provisional government will not go back on its word, he will resign at once, and 'by merit and by ability, Yuan comes first'. Wikipedia (Sun, Yuan) agrees."
+    },
+    {
+     "claim": "Wrong: 'The throne of a new dynasty'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yuan_Shikai",
+     "note": "False; that was Yuan's own idea in 1915."
+    },
+    {
+     "claim": "Wrong: 'The north to rule as his own'",
+     "result": "ok",
+     "source": "https://www.aisixiang.com/data/32323.html",
+     "note": "False: the whole point was one republic."
+    },
+    {
+     "claim": "Wrong: 'A pardon for his whole army'",
+     "result": "ok",
+     "source": "https://www.aisixiang.com/data/32323.html",
+     "note": "False; no page has it."
+    },
+    {
+     "claim": "October 1911; a republic at Nanjing by New Year's Day; edict of February 12, 1912; Puyi six; more than two thousand years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1911_Revolution",
+     "note": "Wuchang, October 10; Sun in office January 1, 1912; Puyi born February 7, 1906."
+    },
+    {
+     "claim": "The strongest army in China was the dynasty's, and Yuan led it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yuan_Shikai"
+    },
+    {
+     "claim": "Sun stepped down for Yuan within weeks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yuan_Shikai",
+     "note": "He offered to resign on February 13; Yuan was elected February 15 and sworn in March 10, 1912."
+    },
+    {
+     "claim": "In December 1915 Yuan made himself emperor, and he had to give it up after 83 days",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Yuan_Shikai",
+     "note": "The two do not fit together. He took the throne on December 12, 1915; the reign was counted from January 1, 1916; he gave it up on March 22, 1916. The 83 days run from NEW YEAR'S DAY; from December 12 it is about 101. FIX: 'In December 1915 Yuan accepted a throne, and his reign, which began on New Year's Day, lasted 83 days.' Or: 'and had to give it up within four months.'"
+    },
+    {
+     "claim": "Puyi kept his title; no one told him that his reign was over; Feng Yuxiang; 1924; three hours",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puyi",
+     "note": "'Puyi was not informed in February 1912 that his reign had ended'; November 5, 1924; 'He was given three hours to leave'. Grokipedia has 48 hours in the order; three is the usual account."
+    }
+   ]
+  },
+  "52e2830f23": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Abe asked all the great lords what to do, as no shogun's government had done",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perry_Expedition",
+     "note": "'This was the first time that the Tokugawa shogunate had allowed its decision-making to be a matter of public debate'; also https://en.wikipedia.org/wiki/Abe_Masahiro."
+    },
+    {
+     "claim": "Wrong: 'Sent envoys to the American president'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perry_Expedition",
+     "note": "False in 1853; the first went in 1860."
+    },
+    {
+     "claim": "Wrong: 'Offered the Americans gold to stay away'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perry_Expedition",
+     "note": "False; no page has it."
+    },
+    {
+     "claim": "Wrong: 'Moved the shogun to a castle inland'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perry_Expedition",
+     "note": "False; no page has it. NEVER offer telling the emperor's court or lifting the ban on large ships: both were done."
+    },
+    {
+     "claim": "Four warships, July 1853; Fillmore's letter on trade, coal and castaways; back the next year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perry_Expedition"
+    },
+    {
+     "claim": "Abe knew that Britain had beaten China and judged that Japan could not win",
+     "result": "ok",
+     "source": "https://www.u-tokyo.ac.jp/focus/en/articles/a_00174.html",
+     "note": "Dutch reports on the Opium War from 1840."
+    },
+    {
+     "claim": "61 known answers, 19 for and 19 against; it made the government look weak",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perry_Expedition",
+     "note": "The other 23: 14 vague, 7 for giving way for a time, 2 for whatever was decided. The page cites Beasley, who was not opened."
+    },
+    {
+     "claim": "February 1854; Kanagawa opened two ports; the railroad and telegraph; silk, lacquer, two hundred bales of rice",
+     "result": "ok",
+     "source": "https://visualizingcultures.mit.edu/black_ships_and_samurai/bss_essay07.html",
+     "note": "Shimoda and Hakodate; a quarter-size locomotive with about 370 yards of track."
+    }
+   ]
+  },
+  "9ff5bc453a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: ore that the state's managers had turned down",
+     "result": "ok",
+     "source": "https://d-arch.ide.go.jp/je_archive/society/book_jes2_d07.html",
+     "note": "'the workmen were using ores that had been rejected by the previous management because of their inferior quality'; 'a key factor in Tanaka's success'. A SECOND SOURCE NOW, IN JAPANESE: https://ja.wikipedia.org/wiki/高橋亦助 (from Okada Masukichi, 1957, pages 235 to 237) and https://ja.wikipedia.org/wiki/釜石鉱山田中製鉄所: the foreman Takahashi Masuke and his men tried the ore thrown out as bad, and on October 16, 1886 the iron ran. The dream that tells him to do it is a local story; the ore is in both."
+    },
+    {
+     "claim": "Wrong: 'Engineers who had trained in Germany'",
+     "result": "error",
+     "source": "https://ja.wikipedia.org/wiki/野呂景義",
+     "note": "UNSAFE. Noro Kageyoshi, who had studied at Freiberg in Germany, was taken on as adviser at Tanaka's works by 1894 and got the state's old big furnace going on coke that year, and the context speaks of that very year's iron. It is false for the first iron of 1886, but it is a second right answer for what Tanaka's works used that the government had not. FIX: 'Engineers brought over from America'. No foreign engineer was left at the works, and no page has an American."
+    },
+    {
+     "claim": "Wrong: 'Coal that came by ship from Britain'",
+     "result": "ok",
+     "source": "https://ja.wikipedia.org/wiki/釜石鉱山田中製鉄所",
+     "note": "False. Charcoal in 1886; coke from Hokkaido's coal in 1894."
+    },
+    {
+     "claim": "Wrong: 'Iron sand, as the old smiths had used'",
+     "result": "ok",
+     "source": "https://d-arch.ide.go.jp/je_archive/society/book_jes2_d07.html",
+     "note": "False. Kamaishi smelted rock ore from its own mine."
+    },
+    {
+     "claim": "Kamaishi: big furnaces bought abroad, British engineers, given up at the end of 1882",
+     "result": "ok",
+     "source": "https://d-arch.ide.go.jp/je_archive/society/book_jes2_d07.html",
+     "note": "Two furnaces of 25 tons from Britain on a German engineer's plan; shut in December 1882 after 196 days of work in all. Bad charcoal supply, then bad coke; the-shashi.com adds that there were few buyers."
+    },
+    {
+     "claim": "Tanaka Chobei, a merchant, bought what was left",
+     "result": "ok",
+     "source": "https://d-arch.ide.go.jp/je_archive/society/book_jes2_d07.html",
+     "note": "'The government sold the remaining materials (charcoal and iron-ore) to Tanaka Chobei, a purveyor for the government.'"
+    },
+    {
+     "claim": "He failed more than forty times before he made iron",
+     "result": "ok",
+     "source": "https://d-arch.ide.go.jp/je_archive/society/book_jes2_d07.html",
+     "note": "On the 48th try (IDE), the 49th (three Japanese pages and Nippon Steel). 'More than forty' covers both. The tries were run at Kamaishi by his son-in-law Yokoyama Kyutaro and by Takahashi while he was in Tokyo, so 'His men failed' is more exact."
+    },
+    {
+     "claim": "Most of the government's factories ran at a loss",
+     "result": "ok",
+     "source": "https://www.jica.go.jp/jica-ri/publication/booksandreports/uc7fig00000026xa-att/policy_Chapter05.pdf",
+     "note": "'most of the state-run factories were operated in deficit' (page 213). A note there says that they also trained workers."
+    },
+    {
+     "claim": "No foreign engineers, small at first, as Oshima had advised",
+     "result": "ok",
+     "source": "https://d-arch.ide.go.jp/je_archive/society/book_jes2_d07.html",
+     "note": "Two small furnaces were built at Suzuko beside the old one; Oshima had advised five small ones."
+    },
+    {
+     "claim": "By 1894 his works made most of Japan's pig iron",
+     "result": "ok",
+     "source": "https://the-shashi.com/tse/5401/chapter-1/",
+     "note": "13,000 tons, more than half the country's."
+    },
+    {
+     "claim": "Matsukata, finance minister from 1881, held that business led by the state made private business weaker",
+     "result": "ok",
+     "source": "https://www.jica.go.jp/jica-ri/publication/booksandreports/uc7fig00000026xa-att/policy_Chapter05.pdf",
+     "note": "Pages 214 and 215, from his memorial of 1879: state meddling 'would make the private sector's vitality weaken'. A paraphrase by Amatsu; Matsukata's own words were not found in translation, and the draft rightly quotes none."
+    },
+    {
+     "claim": "In the 1880s the government sold most of its works",
+     "result": "ok",
+     "source": "https://www.jica.go.jp/jica-ri/publication/booksandreports/uc7fig00000026xa-att/policy_Chapter05.pdf",
+     "note": "Rules of 1880, sales mostly from 1884; Tomioka went only in 1893."
+    },
+    {
+     "claim": "A private cotton mill in Osaka was copied; by 1897 Japan sold more yarn abroad than it bought",
+     "result": "ok",
+     "source": "https://www.jica.go.jp/jica-ri/publication/booksandreports/uc7fig00000026xa-att/policy_Chapter05.pdf",
+     "note": "Osaka Cotton Spinning Company, 1882. The crossing is given as 1896 or 1897, so 'by 1897' holds."
+    },
+    {
+     "claim": "Young samurai overthrew the shogun in 1868; the Meiji Restoration",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Meiji_Restoration"
+    }
+   ]
+  },
+  "fb9583edb5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: by going as envoy and being killed",
+     "result": "ok",
+     "source": "https://ja.wikipedia.org/wiki/明治六年政変",
+     "note": "THREE LETTERS TO ITAGAKI, all with the envoy. July 29, 1873: send an envoy before any troops, Korea will do violence to him, and there will be good cause to strike; so send me. August 14: the same. August 17: Korea is sure to kill the envoy, the whole world will know its crime, and it can be brought to war. English of the July letter: 'If it is decided to send an envoy officially, I feel that he will be murdered. I therefore beseech you to send me' (https://pages.uoregon.edu/jsmacollections/home/artists/suzuki-toshimoto-active-c-1870s-1880s/the-debate-over-invading-korea-seikanron.html, which misdates it to July 1871 and does not name Itagaki; the words are those of July 29, 1873)."
+    },
+    {
+     "claim": "Wrong: 'By sailing near its forts and being shot at'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ganghwa_Island_incident",
+     "note": "False of the letters. It is what the ship Un'yo did in September 1875, and Saigo spoke against that."
+    },
+    {
+     "claim": "Wrong: 'By trading there unasked and being jailed'",
+     "result": "ok",
+     "source": "https://ja.wikipedia.org/wiki/明治六年政変",
+     "note": "False; none of the letters has it."
+    },
+    {
+     "claim": "Wrong: 'By forging a letter that insulted Japan'",
+     "result": "ok",
+     "source": "https://ja.wikipedia.org/wiki/明治六年政変",
+     "note": "False; none of the letters has it."
+    },
+    {
+     "claim": "Itagaki wanted to send troops at once",
+     "result": "ok",
+     "source": "https://www.japanesewiki.com/history/Seikanron.html",
+     "note": "A battalion, to guard the Japanese in Korea."
+    },
+    {
+     "claim": "Some ministers wanted war with Korea, which had refused to deal with the new emperor, and to give idle samurai something to do",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seikanron",
+     "note": "'the thousands of out-of-work samurai, who had lost most of their income and social standing'."
+    },
+    {
+     "claim": "Lords' lands taken over in 1871; commoners drafted from 1873; Saigo led the army of 1868",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Saig%C5%8D_Takamori"
+    },
+    {
+     "claim": "Some historians think that he wrote it only to win Itagaki over and hoped to make peace",
+     "result": "ok",
+     "source": "https://ja.wikipedia.org/wiki/明治六年政変",
+     "note": "Mori Toshihiko, from the 1970s. Wikipedia (Seikanron) says the same of the letter; others read it as it stands. 'Some' is right."
+    },
+    {
+     "claim": "Leaders just home from the Iwakura mission, nearly two years abroad, stopped the plan because Japan was too poor and weak",
+     "result": "ok",
+     "source": "https://laits.utexas.edu/~mr56267/HIST_341_materials/Pages/Okubo_Seikanron.html",
+     "note": "December 1871 to September 1873. Okubo, October 1873: 'Today government expenditures are tremendous, and income is below expense'. He also feared Russia and Britain."
+    },
+    {
+     "claim": "The government ended the samurai's pay and forbade them to wear swords in 1876",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hait%C5%8Drei_Edict",
+     "note": "Swords March 28, 1876; the pay was turned into bonds by force that August (by choice from 1873). Wikipedia's Haitorei page puts the end of the pay in 1873 and its page on the revolt in 1877; both are loose. 'Ended the pay, for bonds worth far less' would be fuller."
+    },
+    {
+     "claim": "The revolt of 1877; an army made up largely of drafted commoners; his death",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Satsuma_Rebellion",
+     "note": "About 12,000 at first, 20,000 later; the army was 'built on heimin conscripts', with some 18,000 police beside it, many of them former samurai. September 24, 1877."
+    },
+    {
+     "claim": "The government printed money for that war, and by 1880 the price of rice had doubled",
+     "result": "ok",
+     "source": "https://columbia.edu/~dew35/PDF%20files/CourseSlides6.pdf",
+     "note": "'printed up 27 mil and borrowed additional 15 mil'; 'Price of rice had doubled between 77 and 80'. The 27 million is also in Japanese papers. The doubling rests on this one lecture; a table in the Journal of Asian Studies fits it (Tokyo, 3.86 yen a koku in 1873, 10.51 in 1881)."
+    }
+   ]
+  },
+  "7c3ee91aca": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Russia did not have to pay for the war",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hibiya_incendiary_incident",
+     "note": "The crowds were angered that 'the Russian government would not pay any war reparations to Japan' and that northern Sakhalin went back. MIT: 'it gained no reparations which might have offset the war's cost'."
+    },
+    {
+     "claim": "Wrong: 'Russia was allowed to keep Port Arthur'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Portsmouth",
+     "note": "False: 'Russia also ceded its leases in southern Manchuria (containing Port Arthur and Talien) to Japan'."
+    },
+    {
+     "claim": "Wrong: 'Japan had to give up its claims in Korea'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Portsmouth",
+     "note": "False: the treaty 'recognized Japan's hegemony in Korea'."
+    },
+    {
+     "claim": "Wrong: 'Japan had to limit the size of its navy'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Portsmouth",
+     "note": "False. NEVER offer the same of RUSSIA's navy: Japan asked for limits on it in the Far East, and for the Russian warships held in neutral ports, and pages disagree on what came of it."
+    },
+    {
+     "claim": "Port Arthur won in 1895, given back to Russia, France and Germany, then Russia's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Triple_Intervention",
+     "note": "Leased by Russia in 1898."
+    },
+    {
+     "claim": "More than seven months; fishing boats fired on; Tsushima, May 1905, Admiral Togo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Tsushima",
+     "note": "'over seven months and 18,000 nautical miles'; the boats were from Hull; May 27 and 28."
+    },
+    {
+     "claim": "Roosevelt helped the two sides to make peace; crowds burned police boxes in Tokyo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hibiya_incendiary_incident",
+     "note": "September 5 to 7, 1905; 70 percent of the city's boxes."
+    },
+    {
+     "claim": "China paid for the war of 1895; reports of victory after victory",
+     "result": "ok",
+     "source": "https://visualizingcultures.mit.edu/social_protest_japan/trg_essay01.html",
+     "note": "200 million taels; 'the Japanese public had been bombarded with reports of victory after victory'."
+    },
+    {
+     "claim": "The czar would not pay; the war left the government deep in debt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Portsmouth",
+     "note": "'severely strained by the war, with rapidly mounting foreign debts'."
+    },
+    {
+     "claim": "The crowds were angry too that half of Sakhalin, which the army had taken, was given back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hibiya_incendiary_incident",
+     "note": "So Sakhalin must never be a wrong choice."
+    },
+    {
+     "claim": "Japan got Port Arthur, a railroad and a free hand in Korea, part of its empire in 1910",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1910",
+     "note": "The doer is named. 'Annexed' is the plain word for 1910."
+    }
+   ]
+  }
+ },
+ "unit_notes": "FIVE OK, ONE ERROR, FOUR UNCERTAIN. All ten keys hold. No JSTOR, no book in full; what was not opened is listed below. ERROR: 9ff5bc453a (Kamaishi), the wrong choice 'Engineers who had trained in Germany': Noro Kageyoshi, trained at Freiberg, advised Tanaka's works and ran the coke furnace of 1894 that the context speaks of. Use 'Engineers brought over from America', or the judge's new set as mended below. UNCERTAIN CLAUSES, each with a fix in its check: 2d0afa2bd0, private land forbidden (on paper only); 6e4c7e4bd9, Chaffee's fifty harmless people (no doer: the foreign troops); e5e49e2f86, Russia 'added so many conditions' (its answer, read whole, has one condition and leaves the dues and charges out); 329d483edd, '83 days' after December 1915 (they run from January 1, 1916). QUOTATIONS: Lin's two, Gladstone's and Hay's are letter for letter, with their speakers. Gladstone's sentence goes on to 'permanent disgrace', which the context could carry. THE OPIUM WAR is named as a wrong through Gladstone, and Palmerston's government fought it. PALMERSTON'S CASE IS TOLD BELOW ITS STRENGTH: he granted that China could seize contraband, and stood on Lin's locking up innocent men with the guilty and threatening them with starvation to get it (his letter of February 20, 1840). Better wording is in the check. DOERS: one clause without one (Chaffee). In 2d0afa2bd0 'the emperor's army' could be named: Zeng Guofan's. BALANCE: no line weighs empire's good against its harm. NEVER OFFER: Q1 punishing her guilty subjects, sifting who sails for China, a prompt reply, Lin paying in tea. Q2 paying the Hong merchants' debts, paying for the war. Q3 the son of God, a king out of the Bible. Q4 Christians without 'Chinese'. Q5 sending a second note. Q6 command of the armies, resigning in his favor, good treatment for the emperor's house. Q7 telling the emperor's court, allowing large ships. Q8 small furnaces, charcoal, Japanese engineers, coke, ore from China, anyone trained in Germany. Q9 troops to guard the Japanese in Korea. Q10 Sakhalin, limits on Russia's navy, Russian warships in neutral ports. R1 the emperor's flight, China's refusal, 'impossible to punish'. RESERVES. R1 (ELGIN): USABLE AFTER THREE MENDS. The reason is his: despatch to Russell, Peking, October 25, 1860. (1) THE QUOTE: 'some miserable subordinates would be given up' is NOT ELGIN'S SENTENCE; it is Walrond's summary, outside quotation marks, in the book of his letters (Gutenberg 10610). The despatch, as quoted by History Today (read in a search extract; the page gave 403) and the Freeman's Journal of December 29, 1860, has: 'some miserable subordinates would probably have been given up, whom it would have been difficult to pardon and impossible to punish'. (2) 'British law could not try them' stands too near to 'impossible to punish': use 'Queen Victoria had asked for mercy' (no page has it). (3) 'They had fled north with the emperor' goes, as the judge says. The words 'not on the people, who may be comparatively innocent, but exclusively on the Emperor' and 'the least objectionable of the several courses open to me' ARE his, in the quoted block. R2 (THE SOUTHERN GOVERNORS): USABLE, but not with the fact sheet's choices. 'Declared a republic' is unsafe: they planned one with Li Hongzhang as president if Beijing fell. 'Sent their armies to Beijing' is not cleared: the court called for their troops on June 23, 1900 and small bodies may have gone (from memory; no page found either way). 'Asked Britain to rule them' is false. See the judge's set. R3 (THE LORDS' DEBTS): USABLE. The key holds ('absorbing the domain's debts'), and each kept ten percent of the revenue, so never offer an income or a title. 'Each kept his own army' and 'Each was made a general' are false; 'They were given land in Korea' is false but out of its time: use 'Each was given a seat in the cabinet'. R5 (THE FISHING BOATS): USABLE only if question 10 drops the boats. Key right ('Imperial Japanese Navy torpedo boats'). 'Smugglers with guns for Japan' and 'British warships' are false; 'Mine layers from Germany' is false, though there was talk that Japan had mined the sea, so never offer Japanese mine layers. R4: true (druggists sold it as well as grocers), half given away by question 1. R6: true, a logical reply. R7: true, given away by question 6. JUDGE'S NEW WORDS (judge.json is there; every new claim was checked). JUDGE'S NEW WORDS, Q2 stem, 'after Lin Zexu broke up the opium trade that British smugglers had built': UNCERTAIN. The smuggling went on along the coast, and the key's 'what Lin destroyed' would then point to nothing in the stem. Keep the draft's stem. JUDGE'S NEW WORDS, Q4 (the southern governors): OK. June 21, 1900, the siege from June 20. Li Hongzhang's 'This is a false decree. The Provinces of Guangdong and Guangxi will not obey' is on Wikipedia's page; the Chinese is 'an order given in confusion; Guangdong does not obey it', and the governors also called it forged. Nine articles were made with the consuls at Shanghai on June 26, 1900. 'Most of China's soldiers stayed out of the war': OK ('left the majority of Chinese military forces out of the conflict'). Wrong choices: 'Raised Boxer bands of their own' false. 'Shut up the foreigners in the ports' false: they promised to protect them; 'Jailed the foreigners in their ports' is plainer. 'Asked Japan to fight on China's side' false, but the emperor's court did ask Japan's emperor in July to help make peace, so never soften it to asking Japan for help. Chaffee's clause needs its doer here too. JUDGE'S NEW WORDS, Q5: OK. 'Announced that the plan had failed' and 'Wrote a weaker promise for Russia to sign' are both false by the note of March 20, 1900. The clause on Russia still needs its fix. JUDGE'S NEW WORDS, Q6: ONE CHOICE IS UNSAFE. 'The command of every army' came WITH the presidency: Article 32 of the constitution of March 1912 makes the president commander in chief of the army and navy of the whole of China (https://history.state.gov/historicaldocuments/frus1914/d52). Use 'The post of war minister'. 'The post of prime minister' is false (he already was the court's) and 'The governorship of the north' is false. 'It was Sun's own post': OK. Dropping the pardon is right: an understanding of December 1911 is said to have cleared the soldiers of both sides (from memory, not found). JUDGE'S NEW WORDS, Q8: ONE CHOICE IS UNSAFE. 'Ore that came by ship from China': Wikipedia's page on Kamaishi says that the new foundry of 1885 'used coal from Hokkaido and iron ore from China' (https://en.wikipedia.org/wiki/Kamaishi,_Iwate). It is probably wrong for 1886, but anyone who looks will find it. Use 'Ore that came by ship from Britain'. 'Scrap from the state's broken furnaces': no page has it; Tanaka had bought ore and charcoal; he had once dealt in old iron, and lumps of pig iron lay in the old furnace, so it is a fair rival and false. 'The boy emperor Meiji': OK, born November 3, 1852, fifteen in January 1868. 'Many of the new leaders went on the Iwakura Mission, nearly two years': OK; it also tried to change the treaties. JUDGE'S NEW WORDS, Q9, 'By landing as a castaway and being killed': OK, false; the three letters have only the envoy. The Taiwan background is sourced: 54 shipwrecked sailors from the Ryukyus killed there in December 1871, and an army sent in 1874 under Saigo's younger brother (https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1874)). JUDGE'S NEW WORDS, Q10, the first time in the modern age that an Asian power beat a European one: OK as a common judgment on the WAR; write 'the first time in modern times that an Asian power had beaten a European great power in a war'. Taiwan taken in 1895: OK. JUDGE'S NEW WORDS, R1: the seizure in September 1860, about twenty dead (19 on Wikipedia, 20 of 39 by napoleon.org), the looting by French and British, 3,500 soldiers (4,000 in the same page's opening), three days, the French refusal, Hugo's two bandits: OK. Write 'had British soldiers burn' for 'had his soldiers burn': they were General Hope Grant's. THE 300 SERVANTS: a second page has it ('more than 300 eunuchs, palace maids, and craftsmen', https://chiculture.org.hk/en/node/1209, search extract); neither gives its source, so write 'Chinese accounts say that some 300 servants died in the fire'. 'They had died in the fighting near Beijing' and 'The French wanted them freed': false, no page has either. FACT SHEET TO MEND: F5, the Thomas Coutts LEFT Canton in January 1840, and the Foreign Office's refusal now stands on MIT and Frances Wood. F9, add Palmerston's own ground and China's poppy growers. F15, the land law was hardly carried out. F20, first source is Chaffee's report, in the papers of June 22 to 24, 1901. F23, Russia's one condition. F26, the 83 days, and Sun's telegrams of January 1 and 15, 1912 (https://www.aisixiang.com/data/32323.html). F35, a second source; 48th or 49th try; Noro. F41, the dates July 29, August 14 and 17, 1873. F52, Walrond's words are not Elgin's. NOT OPENED: Waley, Hsin-pao Chang, Beasley, Berridge, Mori, Ericson, Sun's Collected Works, Chaffee's report, Elgin's despatch in the Parliamentary Papers, Saigo's letters in full."
+}
