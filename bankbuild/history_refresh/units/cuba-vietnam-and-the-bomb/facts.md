@@ -161,3 +161,4 @@ Strands now: people 3, events 4, ideas 2, evidence 2.
 - F-LEAD1. Castro took over the BIG stores and the wholesalers in 1960; more than 55,000 small shops, bars and workshops were still open until March 1968.
 - F-LEAD2. The last American infantry battalion left Vietnam in August 1972; the last American fighting units had gone home by the end of March 1973.
 - F-LEAD3. From January 1981 Vietnam's families were allowed to work plots on contract, and harvests rose.
+- F-LEAD. KENT STATE, May 4, 1970: four killed, nine wounded. https://www.kent.edu/may-4-1970/may-4-1970-history

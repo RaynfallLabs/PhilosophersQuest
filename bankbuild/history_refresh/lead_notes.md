@@ -921,7 +921,7 @@ All eleven keys hold, and every mend of the fact-check is printed as it gives it
 - SWEEP, AFTER THE PICKS: quotations stand in single quotation marks in 97 texts, most of them in tiers 2 and 3, Stalin's Soviet Union and reading-the-founding-papers; double everywhere else. India's unit has curly marks in four contexts. Turn the kept ones to plain double marks with restem.py (a stem's hash moves, so not while a pick is running). The scan of 125 units for a singular they found none: every hit was plural.
 
 ### Tier 5 audit (28 units), applied 2026-12-25
-- 18 units clean, 10 flagged (the pilot's stalins-soviet-union among them, already mended); 16 medium flags, no high. All applied. Doers named: the Armenians driven into the desert, Theresienstadt, Nagy seized by Soviet officers, the drone strike that Obama authorized (his own words, May 23, 2013). The charge against Dick Rowland was dropped. Senator Morse speaks for those against the war in Vietnam. Britain's hanged and tortured in Kenya stand beside the Mau Mau's dead. Saddam's gassing of his own people is told as fact.
+- 17 units clean, 11 flagged (the pilot's stalins-soviet-union among them, already mended); 16 new medium flags, no high. All applied. Doers named: the Armenians driven into the desert, Theresienstadt, Nagy seized by Soviet officers, the drone strike that Obama authorized (his own words, May 23, 2013). The charge against Dick Rowland was dropped. Senator Morse speaks for those against the war in Vietnam. Britain's hanged and tortured in Kenya stand beside the Mau Mau's dead. Saddam's gassing of his own people is told as fact.
 - MAP FACTS ADDED TO CONTEXTS (sources in each unit's facts.md, LEAD ENTRIES): Greek independence, 1830, the Paris Commune, Dreyfus and the pogroms, the founding of the United Nations and the Universal Declaration, the Soviet bomb of 1949, Charter 77 and Helsinki, the Cultural Revolution's dead (Walder), land reform and the laogai. No count of the laogai's dead is printed: the counts differ too widely.
 - After 2016: Duch's death (2020), Mladić's sentence (2017) and Britain's statement of 2017 are out. The clause on Roe (2022) stays.
 - One spelling in the whole bank: tsar, Kyiv (as the geography bank), Black for the people.
@@ -931,3 +931,8 @@ All eleven keys hold, and every mend of the fact-check is printed as it gives it
 
 ### Quotation marks
 - Double marks in every kept text of all five tiers. `restem.py card` now escapes them for JSON by itself.
+
+### Tier 5 pick, accepted as it came (2026-12-25)
+- 107 out, 200 left; the American units keep 51. Every plain date, the nine protected contexts and the record of the New Deal, of the Obama presidency and of the tyrannies are in. The Palestinian refugees and the Jews of Iraq went out together, so that neither is told alone; the card tells both.
+- The picker found names of the grade's map told nowhere. Karl Marx was one of them, so Lenin's card names him now with the Manifesto's own words. Told in contexts: Marx and Engels, Pankhurst and the women's vote, Sakharov, Bletchley Park, Kent State, Iran-Contra (the prosecutor found no direct evidence that Reagan had known where the money went). Left out on purpose: the Harlem Renaissance (the arts rule), the Scopes trial, Hurricane Katrina.
+- The Voting Rights Act of 1965 is on two cards and keyed by no question.

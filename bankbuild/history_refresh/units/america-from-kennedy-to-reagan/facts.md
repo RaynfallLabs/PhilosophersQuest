@@ -180,3 +180,4 @@ Strands now: ideas 4, events 2, evidence 2, people 2, life 1.
 - F-LEAD1. RANKIN wrote of the Black veterans of his own state, Mississippi, not of all Black veterans. (recheck.json, on the GI Bill)
 - F-LEAD2. VOLCKER'S talk with Carter is told by Volcker's own account: say so. (recheck.json, on Volcker)
 - F-LEAD. THE SOVIET BOMB: RDS-1, August 29, 1949, an implosion bomb modeled on the one dropped on Nagasaki; Fuchs, Hall and others had passed on the design. Do not call it a copy in every part. https://en.wikipedia.org/wiki/RDS-1 ; https://ahf.nuclearmuseum.org/ahf/history/soviet-atomic-program-1946/
+- F-LEAD. IRAN-CONTRA came out on November 3, 1986. The independent counsel, Lawrence Walsh, found no direct evidence that Reagan authorized or was told of the use of the money for the Contras. https://irp.fas.org/offdocs/walsh/chap_27.htm ; https://www.pbs.org/wgbh/americanexperience/features/reagan-iran

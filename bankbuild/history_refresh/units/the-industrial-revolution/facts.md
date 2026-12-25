@@ -173,3 +173,6 @@ F69. THE FACTORY ACTS. The act of 1819 kept children under nine out of cotton mi
 First substitute: R3, as the fact-check mended it. "A share of the mine itself" must go (the firm did take shares in some mines); use "A fee for each miner who worked there". Ask: "The mines paid for the parts and the building. What did he ask them to pay each year besides?"
 F-LEAD-1. The mines act of August 10, 1842 took full force on March 1, 1843: from that day no woman or girl, and no boy under ten, could be employed underground. https://vlex.co.uk/vid/mines-and-collieries-act-861249573
 F-LEAD-2. The 'hard limit' of Crafts and Mills is reckoned for 1570 to 1760: say 'for nearly two centuries', never 'for centuries'.
+
+## LEAD ENTRIES, after the tone audit
+- F-LEAD. VOTES FOR WOMEN: the act of February 1918 gave the vote to women over 30 who met a property test (about 8.5 million, some two-thirds of women); the act of 1928 gave it to all at 21. Emmeline Pankhurst was jailed several times from 1908 to 1914 and went on hunger strike. https://en.wikipedia.org/wiki/Representation_of_the_People_Act_1918 ; https://londonmuseum.org.uk/collections/london-stories/emmeline-pankhurst-suffragette-icon

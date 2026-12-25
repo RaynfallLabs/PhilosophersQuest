@@ -168,3 +168,4 @@ Strands now: ideas 3, evidence 3, people 2, events 2, life 1.
 
 ## LEAD ENTRIES, after the tone audit
 - F-LEAD. CHARTER 77, January 1977: Havel helped to write it; it asked the government to keep what it had signed in the Helsinki Final Act of 1975. https://nsarchive.gwu.edu/NSAEBB/NSAEBB213/ ; https://www.wikipedia.org/wiki/Charta_77
+- F-LEAD. SAKHAROV, exiled to Gorky in January 1980; Gorbachev telephoned him on December 16, 1986 (some papers say the 18th) and he came back to Moscow on the 23rd. Nobel Peace Prize 1975. https://history.aip.org/exhibits/sakharov/ ; https://www.upi.com/Archives/1986/12/23/Soviet-dissident-Sakharov-returns-to-Moscow-after-seven-years-internal-exile/7613535698000/
