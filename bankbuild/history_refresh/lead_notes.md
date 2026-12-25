@@ -936,3 +936,8 @@ All eleven keys hold, and every mend of the fact-check is printed as it gives it
 - 107 out, 200 left; the American units keep 51. Every plain date, the nine protected contexts and the record of the New Deal, of the Obama presidency and of the tyrannies are in. The Palestinian refugees and the Jews of Iraq went out together, so that neither is told alone; the card tells both.
 - The picker found names of the grade's map told nowhere. Karl Marx was one of them, so Lenin's card names him now with the Manifesto's own words. Told in contexts: Marx and Engels, Pankhurst and the women's vote, Sakharov, Bletchley Park, Kent State, Iran-Contra (the prosecutor found no direct evidence that Reagan had known where the money went). Left out on purpose: the Harlem Renaissance (the arts rule), the Scopes trial, Hurricane Katrina.
 - The Voting Rights Act of 1965 is on two cards and keyed by no question.
+
+### The swap and the suite (2026-12-25)
+- `build_bank.py --write` archived the old bank (checked equal to it) and wrote the new one: commit 99318eb4. The old bank's 10 + 9 + 1 baseline entries, two singular-they exceptions and two titles left with it.
+- Full suite, one process, `--run-slow`, as CI runs it: 12,151 passed, 12 skipped.
+- Report: `HISTORY_REFRESH_REPORT_2026_12_25.md` in the worktree root. Not merged, tagged or pushed: Brandon's call.
