@@ -1,0 +1,76 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "5b06fef77c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(74>70)"
+   ],
+   "flag": []
+  },
+  "b7c89de72b": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "6b4cfae946": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "8a54f691b0": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "aed7a6ff0c": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "9bce0f95f3": {
+   "fail": [
+    "length_parity: Length-leak risk: correct answer (20 chars) is dramatically shorter than shortest distractor (34)",
+    "length_parity: length_parity: answer (20) * 1.6 < shortest distractor (34)"
+   ],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "df37674c7f": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "53eb5648d9": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(71>70)"
+   ],
+   "flag": []
+  },
+  "83473438f4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(71>70)"
+   ],
+   "flag": []
+  },
+  "c4724e53b3": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 2
+}
