@@ -1,0 +1,643 @@
+{
+ "unit": "the-last-frontier",
+ "questions": {
+  "d95c68465e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Crocker cut off the food",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/tcrr-chinese-workers-strike/",
+     "note": "PBS and NBC News name Charles Crocker; the Park Service says the company did it. Stanford gives both sides: E. B. Crocker, writing at the time, said that the Chinese labor agents stopped the goods and provisions, and 'later, Charles Crocker took credit for cutting off food and other supplies'. Wikipedia says the same (internal reports point to the contractors). The key stands by Crocker's own account. PBS: 'He stopped agents from delivering food and provisions to the mountain.' No page opened gives his own words for the order. Optional clause for the context or card: 'Crocker said later that he gave the order; his brother wrote that the labor agents had stopped the supplies.'"
+    },
+    {
+     "claim": "Wrong: jailed the leaders",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1867_Chinese_Labor_Strike",
+     "note": "The company never identified a leader. Stanford: Crocker faced the men with the sheriff and an armed posse, but no source has an arrest."
+    },
+    {
+     "claim": "Wrong: brought in freed people from the South",
+     "result": "ok",
+     "source": "https://chineserailroadworkers.stanford.edu/faqs/",
+     "note": "Urged by E. B. Crocker and Hopkins, through the Freedmen's Bureau; Wikipedia: 'The freed slaves were not forthcoming.'"
+    },
+    {
+     "claim": "Wrong: a bonus to all who came back",
+     "result": "ok",
+     "source": "https://chineserailroadworkers.stanford.edu/faqs/",
+     "note": "The opposite: PBS says that men who went back at once would be fined, and the others would lose June's pay. A bonus was paid LATER, for summer heat in the Nevada desert, not to end the strike, so the choice stays wrong."
+    },
+    {
+     "claim": "About 3,000 men, late June 1867",
+     "result": "ok",
+     "source": "https://chineserailroadworkers.stanford.edu/faqs/",
+     "note": "June 24 (PBS: June 25), some 30 miles from Cisco to Truckee; 3,000 by Stanford and Wikipedia."
+    },
+    {
+     "claim": "'They were blasting tunnels through the granite ... eleven hours a day'",
+     "result": "uncertain",
+     "source": "https://chineserailroadworkers.stanford.edu/faqs/",
+     "note": "Two crews run together. Eleven hours was the general working day; in the tunnels 'shifts were supposed to be eight hours', though men were often kept longer, and shorter tunnel shifts were a separate demand. The strikers were graders as well as tunnel men. FIX: 'They were cutting a roadbed and tunnels through the granite of the Sierra Nevada for the Central Pacific Railroad, and most worked eleven hours a day for less than white workers got.'"
+    },
+    {
+     "claim": "A ten-hour day and $40 a month in place of $35",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/tcrr-chinese-workers-strike/",
+     "note": "Pay had just gone from $31 to $35. PBS adds that the demand later rose to $45."
+    },
+    {
+     "claim": "Less than white workers got",
+     "result": "ok",
+     "source": "https://chineserailroadworkers.stanford.edu/faqs/",
+     "note": "Less than half in pay by Stanford; one-half to two-thirds in cost to the company, since white workers were fed."
+    },
+    {
+     "claim": "Crocker's words 'just like Sunday all along the work'; back after about a week",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/tcrr-chinese-workers-strike/",
+     "note": "PBS, exact: 'But this strike of the Chinese was just like Sunday all along the work.' The rest of his account says that no violence was done along the line."
+    },
+    {
+     "claim": "Hopkins's words",
+     "result": "ok",
+     "source": "https://chineserailroadworkers.stanford.edu/faqs/",
+     "note": "'A Negro labor force would tend to keep the Chinese steady, as the Chinese have kept the Irishmen quiet.' Exact as quoted. He was a partner; E. B. Crocker urged it too."
+    },
+    {
+     "claim": "The later, unannounced raise",
+     "result": "ok",
+     "source": "https://chineserailroadworkers.stanford.edu/faqs/",
+     "note": "'Quietly raised pay ... at least for skilled and experienced Chinese workers', to above $35."
+    }
+   ]
+  },
+  "86737f8ab6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Ames offered the stock below its worth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cr%C3%A9dit_Mobilier_scandal",
+     "note": "Shares offered at par, under market value. Grokipedia: at $100 par, with the market put at $300 to $400."
+    },
+    {
+     "claim": "Wrong: board seats, station land, sons' jobs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cr%C3%A9dit_Mobilier_scandal",
+     "note": "None is in any source. James Brooks was a government director of the Union Pacific, but that was not Ames's offer. Wikipedia speaks of cash as well, and cash is rightly not a choice."
+    },
+    {
+     "claim": "'We want more friends in this Congress', 1868",
+     "result": "ok",
+     "source": "https://www.historynet.com/james-garfields-greatest-fear-credit-mobilier-corruption-scandal/",
+     "note": "To Henry McComb, early 1868 by HistoryNet; PBS has the same words. No page with the whole letter could be opened. In the same letters: stock put 'where it will produce most good for us'."
+    },
+    {
+     "claim": "Durant and others set up Crédit Mobilier and hired it",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/tcrr-credit-mobilier-scandal",
+     "note": "PBS: 'Durant hired himself to construct the railroad', paying with money from government bonds and investors. Formed 1864 with George Francis Train."
+    },
+    {
+     "claim": "Tens of millions more than the work cost",
+     "result": "ok",
+     "source": "https://www.historynet.com/james-garfields-greatest-fear-credit-mobilier-corruption-scandal/",
+     "note": "$57.1 million billed for $27.1 million of work, by Congress's committee; $94 million for $50 million (Wikipedia); $72 million for $53 million (Grokipedia, about $19 million). All are tens of millions but the last, which is just short."
+    },
+    {
+     "claim": "Rich dividends",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cr%C3%A9dit_Mobilier_scandal",
+     "note": "Several hundred per cent of par."
+    },
+    {
+     "claim": "The New York Sun, 1872; Colfax and Garfield",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cr%C3%A9dit_Mobilier_scandal",
+     "note": "September 4, 1872. Garfield denied it; the committee found that he had $329 in dividends."
+    },
+    {
+     "claim": "Ames and one other censured in 1873; no one charged with a crime",
+     "result": "ok",
+     "source": "https://history.house.gov/People/Listing/A/AMES,-Oakes-(A000175)/",
+     "note": "February 27, 1873; the other was James Brooks. Grokipedia says that the attorney general filed civil suits in 1873, so 'charged with a crime' is the right wording and PBS's 'no civil charges' should not be used."
+    }
+   ]
+  },
+  "300958e08e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the government paid by the mile",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/parallel-grading.htm",
+     "note": "NPS: 'With huge land grants and government subsidies to be gained', each strained to build more than the other. American Heritage: 'the government subsidies and land grants that came with every mile'. PBS: 'Mileage meant money'. Settled by config framing (11)."
+    },
+    {
+     "claim": "Wrong: a war route; maps that disagreed; the mail contract",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/trcc-race-utah",
+     "note": "None is in a source. PBS's other motives (Utah's trade, coal) are rightly not offered."
+    },
+    {
+     "claim": "The crews met early in 1869 and graded on, side by side",
+     "result": "ok",
+     "source": "https://utahrails.net/up/up-chronology-howard.php",
+     "note": "February 1869: crews working parallel grades north of Salt Lake (read in a search extract). PBS: the companies refused each other's terms on January 30."
+    },
+    {
+     "claim": "Some 200 miles",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/2-parallel-construction.htm",
+     "note": "250 miles (NPS, opened); 'over 200' (NPS brochure) and 100 (National Archives), both read in search extracts. 'Some 200' is inside the range."
+    },
+    {
+     "claim": "A meeting place fixed at Promontory Summit",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/parallel-grading.htm",
+     "note": "Agreed April 8 to 9, set by Congress April 10, 1869."
+    },
+    {
+     "claim": "$16,000 to $48,000 in bonds, lent for each mile, and land beside it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pacific_Railroad_Acts",
+     "note": "$16,000 on the plains, $32,000 between the ranges, $48,000 in the mountains. They were loans, repaid in full with interest."
+    },
+    {
+     "claim": "Hill's Great Northern to the Pacific by the shortest, flattest way",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/James_J._Hill",
+     "note": "'What we want is the best possible line, shortest distance, lowest grades, and least curvature we can build.' Finished January 6, 1893."
+    },
+    {
+     "claim": "1893 broke the Union Pacific, and Hill's road came through",
+     "result": "ok",
+     "source": "https://fee.org/articles/one-of-the-greatest-entrepreneurs-in-american-history/",
+     "note": "The Union Pacific, the Northern Pacific and the Santa Fe all went into receivership (also https://en.wikipedia.org/wiki/Panic_of_1893). The Great Northern 'never went bankrupt'."
+    },
+    {
+     "claim": "Hill's first railroad, in Minnesota, had come with a land grant",
+     "result": "ok",
+     "source": "https://www.mnhs.org/mnopedia/search/index/thing/st-paul-and-pacific-railroad",
+     "note": "The St. Paul and Pacific: nearly 2,460,000 acres, granted by the territorial legislature. Hill's group got the Dutch bonds on March 13, 1878. F10's 'about 2 million acres' is what he received by finishing the line."
+    },
+    {
+     "claim": "'he took no loans or land from Washington for his road to the Pacific'",
+     "result": "uncertain",
+     "source": "https://www.law.cornell.edu/supremecourt/text/315/262",
+     "note": "No loan and no land grant: agreed by all (Wikipedia, FEE). But Washington did give the line its right of way: the Supreme Court (1942) says that Hill's older company held 'rights of way granted it under the Act of March 3, 1875' over public land, and an act of February 15, 1887 gave it a way through the Fort Berthold and Blackfeet reservations (https://commons.und.edu/indigenous-gov-docs/187, search extract). The Court held that this was only an easement. FIX: 'but he took no loans and no land grant from Washington for his road to the Pacific'. The lesson is untouched."
+    }
+   ]
+  },
+  "cd9dd211ff": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Native hunters on their way home shared their food",
+     "result": "ok",
+     "source": "https://npca.org/articles/2686-promised-land",
+     "note": "OSAGE: NPCA (opened) says that the settlers lived through the first winter by 'the charity of some white neighbors and a hunting party of Osage Indians'; HistoryNet says that the Osage 'provided food, firewood and staples'; an article on Medium has them 'returning from a hunt' (search extract)."
+    },
+    {
+     "claim": "The Prairie Band Potawatomi's telling: half of their meat",
+     "result": "ok",
+     "source": "https://pbpindiantribe.com/about/the-last-buffalo",
+     "note": "Refused to open; read in a search extract: William Mzhickteno's account, from his father, of the nation's last buffalo hunt. On the way home through Graham County they came on Nicodemus and 'agreed to give the Nicodemus settlers half their buffalo meat'. The Daily Montanan (opened) also credits them, in the hard first winter: https://dailymontanan.com/2024/04/08/the-last-all-black-town-in-the-west/. The tribe's own page gives no year in the extract."
+    },
+    {
+     "claim": "Wrong: soldiers, cowboys, surveyors",
+     "result": "ok",
+     "source": "https://www.legendsofamerica.com/ks-nicodemus/",
+     "note": "None is in any source. White neighbors, bones and railroad work did help, and are rightly not choices."
+    },
+    {
+     "claim": "About 300 people, mostly freed from slavery in Kentucky, 1877",
+     "result": "ok",
+     "source": "https://www.kansashistory.gov/kansapedia/nicodemus-graham-county/12157",
+     "note": "Kansapedia: 350 on September 17, 1877, and about 300 persuaded by that summer; NPS: 350 from the Lexington area; 308 railroad tickets (Legends of America). 'About 300' holds; '300 to 350' would be closer."
+    },
+    {
+     "claim": "Homestead claims; little timber; dug homes; too late to plant",
+     "result": "ok",
+     "source": "https://npca.org/articles/2686-promised-land",
+     "note": "'It was too late to plant.' Kansapedia: there was not enough timber. HistoryNet: dug into the earth or the river bluffs."
+    },
+    {
+     "claim": "Willina Hickman, spring 1878: the smoke, 'That is Nicodemus', she began to cry",
+     "result": "ok",
+     "source": "https://www.historynet.com/nicodemus-how-a-small-town-in-kansas-became-americas-largest-black-colony.htm",
+     "note": "'The families lived in dugouts... The scenery was not at all inviting, and I began to cry.' The words 'That is Nicodemus' are her husband's in her telling."
+    },
+    {
+     "claim": "Four to six in every ten claimants got the land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Homestead_Acts",
+     "note": "40% (Wikipedia; Richard White's count is also four in ten). The Park Service says 'more than 50%' (https://www.nps.gov/home/learn/historyculture/bynumbers.htm). Edwards, Friefeld and Wingo (2017) find 55 to 63% before 1900 (https://www.clereviewofbooks.com/writing/2019/10/24/2019-9-13-homesteading-the-plains-origin-story, extract). The range is right. 'only' leans to the older count: 'historians put it at about four to six in every ten' is fairer and says whose count it is."
+    }
+   ]
+  },
+  "04cc1a5e34": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he had already left the army",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sand_Creek_massacre",
+     "note": "'Chivington was beyond the reach of army justice because he had already resigned his commission.' A Sand Creek timeline (https://kclonewolf.com/sand-creek-timeline-07-1865.html): on mustering out he was 'officially out of the reach of military prosecution', and a civilian 'technically since September of '64'. The army's commission of February 1865 was told that 'the hearing is not a trial'."
+    },
+    {
+     "claim": "Not in the draft: what the army's lawyers said",
+     "result": "ok",
+     "source": "https://ebsco.com/research-starters/history/sand-creek-massacre",
+     "note": "No page with the Judge Advocate General's own words on whether he could be tried was found. EBSCO: General Curtis tried to have him court-martialed, and he 'was simply mustered out of the service'. The draft claims nothing about the lawyers, so nothing needs changing. Do not add it to the card."
+    },
+    {
+     "claim": "Wrong: a Denver jury cleared him; dead; fled to Mexico",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Chivington",
+     "note": "No trial of any kind. He lived in Nebraska, California, Ohio and Denver, and died in Denver on October 4, 1894. Wikipedia's postwar amnesty concerns criminal charges and is rightly not a choice."
+    },
+    {
+     "claim": "He left in January 1865, days before Congress ordered its inquiry",
+     "result": "ok",
+     "source": "https://www.nps.gov/sand/learn/timeline.htm",
+     "note": "NPS: mustered out January 6, inquiry ordered January 10. The other timeline has January 8. Wikipedia's Chivington page says February in one place and June or July in another; NPS is preferred."
+    },
+    {
+     "claim": "November 1864; 150 to 230 killed, most of them women and children",
+     "result": "ok",
+     "source": "https://www.nps.gov/sand/learn/timeline.htm",
+     "note": "November 29. NPS: over 230, of whom about 150 women, children and elderly. Grokipedia: 150 to 200. Wikipedia: most sources about 150, two-thirds women and children. Estimates of the time ran from 70 to 600."
+    },
+    {
+     "claim": "The American flag over Black Kettle's lodge",
+     "result": "ok",
+     "source": "https://essentialcivilwarcurriculum.com/the-sand-creek-massacre.html",
+     "note": "Flown on the advice of Fort Lyon's commander, with a white flag."
+    },
+    {
+     "claim": "Soule told his men not to fire",
+     "result": "ok",
+     "source": "https://www.nps.gov/sand/learn/historyculture/the-life-of-silas-soule.htm",
+     "note": "'I refused to fire and swore that none but a coward would.' Wikipedia: he and Lieutenant Cramer 'told their men to hold fire'."
+    },
+    {
+     "claim": "He testified in February and was shot dead in a Denver street in April",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Silas_Soule",
+     "note": "On the stand February 16 and 17, 1865, by the commission's record (search extract); shot April 23, 1865. NPS's life of Soule says 'January 1865' for the inquiry, but the commission first met in February, so the draft is right."
+    },
+    {
+     "claim": "'hardly find fitting terms to describe his conduct'; he defended it until he died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Chivington",
+     "note": "The Joint Committee on the Conduct of the War. 'I stand by Sand Creek.'"
+    },
+    {
+     "claim": "An officer at Fort Lyon told them to camp there",
+     "result": "ok",
+     "source": "https://www.nps.gov/sand/learn/timeline.htm",
+     "note": "Major Scott Anthony met the chiefs on November 15. Grokipedia also names him."
+    }
+   ]
+  },
+  "60dd09fab3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he went on the fall buffalo hunt",
+     "result": "ok",
+     "source": "https://wyohistory.org/essays/peace-war-land-and-funeral-fort-laramie-treaty-1868",
+     "note": "'Red Cloud sent word he might come in after a while, but first, the Oglalas would go hunt buffalo, as they did every fall.' An older telling keeps the words of the time: he would 'make his winter's meat' before he came down (https://en.wikisource.org/wiki/Page:A_Brief_History_of_South_Dakota.djvu/146, search extract). American Heritage agrees."
+    },
+    {
+     "claim": "Wrong: rode in at once; asked to see the president; sent his son",
+     "result": "ok",
+     "source": "https://americanheritage.com/1868-one-hundred-and-twenty-five-years-ago-0",
+     "note": "He came in November. He went east in 1870, after signing. No source has a son sent (Man Afraid was his messenger in 1867)."
+    },
+    {
+     "claim": "He would not talk until the soldiers left the forts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Laramie_(1868)",
+     "note": "'When we see the soldiers moving away and the forts abandoned, then I will come down and talk.'"
+    },
+    {
+     "claim": "The soldiers left in the summer of 1868, and his men burned the forts",
+     "result": "ok",
+     "source": "https://wyohistory.org/essays/peace-war-land-and-funeral-fort-laramie-treaty-1868",
+     "note": "Fort C. F. Smith on July 29; Phil Kearny and Reno about August 1."
+    },
+    {
+     "claim": "November, months after the commissioners had gone",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/nt001.asp",
+     "note": "He came November 4; his mark is dated November 6, 1868. WyoHistory: 'The peace commissioners had all left months before.'"
+    },
+    {
+     "claim": "The treaty closed the road and set the Black Hills apart; three of every four grown men",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/nt001.asp",
+     "note": "Article II: land 'set apart for the absolute and undisturbed use and occupation' of the Lakota, with the hills inside its bounds (not named in the text). Article XII: 'at least three-fourths of all the adult male Indians'. Article XVI: forts abandoned, road closed."
+    },
+    {
+     "claim": "The Park Service's description of him",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/1868-fort-laramie-treaty-grounds.htm",
+     "note": "'the only Indian leader recognized as winning a war against the United States'."
+    },
+    {
+     "claim": "Two years of war with Cheyenne and Arapaho allies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Red_Cloud%27s_War",
+     "note": "1866 to 1868, with the Northern Cheyenne and Northern Arapaho; the trail ran to Montana's gold through 'the homelands of the Cheyenne, Arapaho, and Lakota'. The Crow fought beside the army and claimed the same country, so a card may say 'land that they held' if it goes further."
+    }
+   ]
+  },
+  "c8add24d8a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the order kept, but no longer enforced",
+     "result": "ok",
+     "source": "https://werehistory.org/contingency/",
+     "note": "'While the government would officially continue to ban miners from the Black Hills, the Army would no longer enforce the ban.' A second source now: HistoryNet, 'Although intrusion into the disputed lands by miners remained unlawful, on November 3, 1875, President Grant decided' that the military 'would no longer try to keep the whites out' (https://www.historynet.com/?p=13731996). The words 'should not be rescinded' (F27) were not found on any page: do not quote them."
+    },
+    {
+     "claim": "Wrong: cancelled and opened; a fee to the Lakota; jail for a second offense",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/448/371",
+     "note": "The hills were opened by Congress's act of 1877, not by this meeting. No source has a fee or a jail rule."
+    },
+    {
+     "claim": "November 1875, with cabinet members and generals",
+     "result": "ok",
+     "source": "https://home.nps.gov/thro/learn/historyculture/the-us-army-and-the-sioux-part-3.htm",
+     "note": "November 3 (PBS, HistoryNet). There: Grant, the Secretaries of War and the Interior, the Commissioner of Indian Affairs, and Generals Sheridan and Crook."
+    },
+    {
+     "claim": "Sheridan passed it on; 'confidential'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/448/371",
+     "note": "The Court's opinion: Sheridan's letter to Terry, November 9, 1875, says that the military 'should make no further resistance to the occupation of the Black Hills by miners'; it was to be done 'quietly'; and the decision was to remain 'confidential', a word from Sheridan's letter to Sherman."
+    },
+    {
+     "claim": "Custer in 1874; gold; miners turned back; the Lakota would not sell",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/custer-timeline/",
+     "note": "An offer of $6 million in 1875 was refused."
+    },
+    {
+     "claim": "Food cut off until they gave up the hills; about one man in ten signed",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/448/371",
+     "note": "Act of August 1876: no more money for food unless they gave up the hills. Signed by 'only 10% of the adult male Sioux population'."
+    },
+    {
+     "claim": "1980: the nation must pay; the money refused, now more than $1 billion",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_v._Sioux_Nation_of_Indians",
+     "note": "June 30, 1980: $17.1 million with interest from 1877, about $105 million. Refused, because taking it would end the claim to the land. $1 billion to $1.3 billion in 2011; 'over $2 billion as of 2022' by Wikipedia's introduction. True as written but dated: 'now well over $1 billion' is safer."
+    }
+   ]
+  },
+  "4c97538f29": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: to the reservation in Idaho",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nez_Perce_War",
+     "note": "'Howard and Miles had promised Joseph that the Nez Perce would be allowed to return to their reservation in Idaho.' Joseph's own account of Miles: 'If you will come out and give up your arms, I will spare your lives and send you to your reservation' (Greene for the NPS, https://npshistory.com/publications/nepe/greene/chap13c.htm, search extract). Greene: winter at Tongue River, then back to Idaho in spring (https://npshistory.com/publications/nepe/greene/chap14a.htm, opened)."
+    },
+    {
+     "claim": "Wrong: the old valley in Oregon",
+     "result": "ok",
+     "source": "https://www.okhistory.org/publications/enc/entry?entry=NE015",
+     "note": "'their settlement on Idaho's Lapwai Reservation had been guaranteed'. Joseph sometimes said 'our own country', but his fuller quotation says 'your reservation', and every historian read has Idaho."
+    },
+    {
+     "claim": "Wrong: the Crow lands in Montana; a new reservation in Dakota",
+     "result": "ok",
+     "source": "https://npshistory.com/publications/nepe/greene/chap14a.htm",
+     "note": "Neither was promised. They were to winter at Tongue River in Montana, which was an army post and not Crow land, and they were taken through Dakota on the way to Kansas."
+    },
+    {
+     "claim": "Sherman overruled it",
+     "result": "ok",
+     "source": "https://npshistory.com/publications/nepe/greene/chap14a.htm",
+     "note": "Sherman 'effectually nullified the surrender accord' and wrote: 'They should never again be allowed to return to Oregon or Lapwai.' Grokipedia's war page blames Howard; Greene, Wikipedia and the documents have Sherman."
+    },
+    {
+     "claim": "About 40 miles from Canada, fall 1877",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Bear_Paw",
+     "note": "40 to 42 miles; October 5, 1877."
+    },
+    {
+     "claim": "More than 400 shipped to Kansas, then Indian Territory; more than 100 died there",
+     "result": "ok",
+     "source": "https://www.okhistory.org/publications/enc/entry?entry=NE015",
+     "note": "418 reached Fort Leavenworth by the army's records (Greene); 431 or 432 by other counts. 410 left Kansas in 1878. 'More than one hundred died in Indian Territory'; about 20 more had died at Leavenworth."
+    },
+    {
+     "claim": "'Good words will not make good the promise of your war chief, General Miles', 1879",
+     "result": "ok",
+     "source": "https://www.americanyawp.com/reader/17-conquering-the-west/chief-joseph-on-indian-affairs-1877-1879/",
+     "note": "Exact. Washington, January 1879. Miles was a colonel (brevet major general); 'General' is Joseph's word."
+    },
+    {
+     "claim": "268 went back in 1885, some to Idaho and Joseph's band to Washington",
+     "result": "ok",
+     "source": "https://www.okhistory.org/publications/enc/entry?entry=NE015",
+     "note": "268 left in May 1885. About half to Lapwai, Idaho (EBSCO); Joseph's band, 149 by Grokipedia, to the Colville Reservation. Never to the Wallowa."
+    }
+   ]
+  },
+  "0c013dad36": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: selfishness",
+     "result": "ok",
+     "source": "https://origins.osu.edu/read/dawes-act",
+     "note": "Dawes at Lake Mohonk, 1885: 'They have [got as] far as they can go because they own their land in common... There is no enterprise to make your home any better than that of your neighbors. There is no selfishness, which is [at] the bottom of civilization.' Grokipedia has 'at the bottom', as the draft does."
+    },
+    {
+     "claim": "The rest of the passage",
+     "result": "ok",
+     "source": "https://sunshineskyways.blogspot.com/2006/04/general-allotment-act-of-1887.html",
+     "note": "The blog copies it from Angie Debo: 'The head chief told us that there was not a family in that whole nation that had not a home of its own'; the fault of the system was plain; it was 'Henry George's system'; they must give up the common land and divide it to go further. It dates the talk 1883 and Ohio State 1885. Ohio State ties it to his visit to Indian Territory, and 1885 is kept."
+    },
+    {
+     "claim": "Wrong: obedience, pride, thrift",
+     "result": "ok",
+     "source": "https://origins.osu.edu/read/dawes-act",
+     "note": "He names none of them. He does name ENTERPRISE as missing in the sentence before, so 'enterprise', 'ambition' or 'hard work' must never become a choice."
+    },
+    {
+     "claim": "Senator Dawes of Massachusetts; the act of 1887; the president could cut the land into plots",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/dawes-act",
+     "note": "February 8, 1887: allotted 'whenever in his opinion' the land was fit. The Cherokee and four other nations were left out until 1898, so 'the shared land of other nations' is right."
+    },
+    {
+     "claim": "Much of what was left over sold to settlers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dawes_Act",
+     "note": "Declared surplus and sold to settlers, and to railroads and companies as well. The government bought it from the nations first."
+    },
+    {
+     "claim": "Teller had warned that such a law was made 'to despoil the Indians of their lands'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Henry_M._Teller",
+     "note": "1881, of an earlier bill. The words run on, 'and to make them vagabonds on the face of the earth'. The page of the Congressional Record was not found. 'had warned' and 'such a law' are right."
+    },
+    {
+     "claim": "138 million acres in 1887 and 48 million in 1934; about two acres in three gone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dawes_Act",
+     "note": "Exact; 65% gone. Grokipedia's introduction says 'roughly 150 million', its body 138."
+    }
+   ]
+  },
+  "f37f026afb": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: a name to answer to",
+     "result": "ok",
+     "source": "https://wintercounts.com/stories/first-days-at-carlisle-luther-standing-bear-chooses-a-name",
+     "note": "My People the Sioux (1928), chapter 10: 'Do you see all these marks on the blackboard? Well, each word is a white man's name. They are going to give each one of you one of these names by which you will hereafter be known.'"
+    },
+    {
+     "claim": "'CAPTAIN Richard Henry Pratt opened a boarding school ... in 1879'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Carlisle_Indian_Industrial_School",
+     "note": "He was a lieutenant then. 'Founded in 1879 by Lieutenant Richard Henry Pratt'; first lieutenant July 31, 1867, captain February 17, 1883 (https://hd.housedivided.dickinson.edu/node/17544, search extract; https://en.wikipedia.org/wiki/Richard_Henry_Pratt agrees). FIX: 'Lieutenant Richard Henry Pratt', or 'Richard Henry Pratt, an army officer,'. He was a captain by the speech of 1892."
+    },
+    {
+     "claim": "Wrong: a trade, a church, a bed",
+     "result": "ok",
+     "source": "https://wintercounts.com/stories/first-days-at-carlisle-luther-standing-bear-chooses-a-name",
+     "note": "The words on the board were names only."
+    },
+    {
+     "claim": "The blackboard, the pointer handed to each in turn",
+     "result": "ok",
+     "source": "https://wintercounts.com/stories/first-days-at-carlisle-luther-standing-bear-chooses-a-name",
+     "note": "'The teacher handed a long pointed stick to the first boy and told him to pick out any name he wanted.' In the book the interpreter first tells the boys that the marks are names; the stem holds that back, which is fair in a question. Wikipedia's 'list on the wall' and Grokipedia's 'book' give way to the memoir."
+    },
+    {
+     "claim": "One of his first days there",
+     "result": "ok",
+     "source": "https://www.digitalhistory.uh.edu/disp_textbook.cfm?smtid=3&psid=717",
+     "note": "'One day when we came to school there was a lot of writing on one of the blackboards. We did not know what it meant.' From the chapter on his first days."
+    },
+    {
+     "claim": "None of the boys could read",
+     "result": "ok",
+     "source": "https://www.digitalhistory.uh.edu/disp_textbook.cfm?smtid=3&psid=717",
+     "note": "'We did not know what it meant'; they learned the alphabet afterward."
+    },
+    {
+     "claim": "Ota Kte, a Lakota boy of eleven",
+     "result": "ok",
+     "source": "https://aktalakota.stjo.org/artists-authors/luther-standing-bear/",
+     "note": "'at the age of 11'; Grokipedia: enrolled October 6, 1879, 'at age 11'. If he was born in December 1868, as both say, he was still ten that fall; eleven is what the sources print. No page with his own statement of his age could be opened."
+    },
+    {
+     "claim": "The pointer fell on Luther; the name sewn to the back of his shirt",
+     "result": "ok",
+     "source": "https://wintercounts.com/stories/first-days-at-carlisle-luther-standing-bear-chooses-a-name",
+     "note": "'I had selected the name Luther.' The names were written on white tape and sewn on the back of each shirt."
+    },
+    {
+     "claim": "Braids cut; languages forbidden",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carlisle_Indian_Industrial_School",
+     "note": "Hair 'cut short'; pupils 'required to speak only English'. HistoryNet (search extract): forbidden to speak their languages."
+    },
+    {
+     "claim": "Pratt's words, 1892",
+     "result": "ok",
+     "source": "https://carlisleindian.dickinson.edu/teach/kill-indian-him-and-save-man-r-h-pratt-education-native-americans",
+     "note": "'Kill the Indian in him, and save the man.' Denver, 1892. Exact."
+    },
+    {
+     "claim": "Four books in defense of his people's ways",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Luther_Standing_Bear",
+     "note": "1928, 1931, 1933, 1934."
+    }
+   ]
+  },
+  "b4fd6736e7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: searching the camp for guns",
+     "result": "ok",
+     "source": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056.html",
+     "note": "Forsyth 'demanded that they surrender all their firearms'; Black Coyote would not give his up, and it went off in the struggle. A search extract from Spartacus Educational: 'while searching the Sioux for weapons fighting broke out'. ND Studies: the army 'attempted to take weapons from the Minneconjous'."
+    },
+    {
+     "claim": "Wrong: breaking up a dance",
+     "result": "ok",
+     "source": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056.html",
+     "note": "There was singing and the throwing of dirt during the search, which nervous soldiers took for a signal, but they had not come to stop a dance. The choice stays wrong."
+    },
+    {
+     "claim": "Wrong: a treaty; arresting Sitting Bull",
+     "result": "ok",
+     "source": "https://www.ndstudies.gov/gr8/node/144",
+     "note": "No treaty was in hand. Sitting Bull was dead: December 15, 1890, on the Standing Rock reservation, by Indian police sent to arrest him."
+    },
+    {
+     "claim": "Wovoka, a Paiute of Nevada, 1889: the dead and the bison return if people live in peace and dance",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wovoka",
+     "note": "Vision of January 1, 1889, during an eclipse."
+    },
+    {
+     "claim": "December 1890, Forsyth's 7th Cavalry, Big Foot's band",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre",
+     "note": "December 29."
+    },
+    {
+     "claim": "150 to 300 killed, many of them women and children",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre",
+     "note": "The burial party counted 146 (84 men, 44 women, 18 children); 'at least 150' (Wikipedia, ND Studies); more than 250 (Nebraska); 250 to 300 (Wikipedia's lead)."
+    },
+    {
+     "claim": "A rifle went off as soldiers seized it from one man",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre",
+     "note": "'two soldiers seized Black Coyote from behind'. Who fired first is disputed, and the draft does not say who did."
+    },
+    {
+     "claim": "Miles's words",
+     "result": "ok",
+     "source": "https://historynet.com/letter-wild-west-december-2017/",
+     "note": "To his wife, soon after: a 'most abominable, criminal military blunder and a horrible massacre of women and children'. The draft's words are exact."
+    },
+    {
+     "claim": "Forsyth lost his command, was cleared, and was later made a general",
+     "result": "ok",
+     "source": "https://spartacus-educational.com/WWforsyth.htm",
+     "note": "Relieved in the first days of January 1891; the inquiry faulted how he placed his men but cleared him, and the Secretary of War gave him back his command in February. Brigadier general 1894, major general 1897 (search extract; Wikipedia agrees)."
+    },
+    {
+     "claim": "About twenty Medals of Honor",
+     "result": "ok",
+     "source": "https://www.militarytimes.com/news/pentagon-congress/2025/09/26/hegseth-says-wounded-knee-soldiers-will-keep-their-medals-of-honor/",
+     "note": "20 by most counts, 19 by Wikipedia and an AP correction, so 'about twenty' is right. In September 2025 the Defense Secretary said that the soldiers will keep them."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error (Q10, Pratt's rank in 1879) and two small mends of wording (Q1, the eleven hours; Q3, 'no loans or land'). No key is wrong and no wrong choice is defensible. RESERVE R2 (Hill's bulls): the key holds, on one source. Prairie Public's Dakota Datebook: Hill gave out bulls from 1885, free of charge for four years if the farmer fed and cared for them, and stopped in 1890 for 'the ingratitude shown by the farmers generally'; most had been sold and slaughtered for meat, mainly in bad crop years. In 1885 the road was still the St. Paul, Minneapolis and Manitoba, so say 'his railroad'. None of the three wrong choices is in a source. RESERVE R3 (locusts): DO NOT USE AS WRITTEN. Grant's order of November 1874 did give out surplus and condemned army clothing in Kansas and Nebraska (Wikipedia; Kansas 1912 history: blankets, overcoats, boots), and he asked Congress on February 3, 1875 to approve the supplies. But Congress ALSO sent seed: $30,000 worth in 1875 (Wikipedia, on a weak source), and 'Congress appropriated $130,000 for relief and seed which was distributed by United States army officers' (Nebraska school history, https://usgennet.org/usa/ne/topic/resources/OLLibrary/SCHofNE/pages/schn0110.htm). So 'Seed for a new crop' is partly right and must be replaced; the army gave food as well, so food may not be offered either. Safe for the card: tool handles, wool and clothing eaten by the locusts (Kansapedia). Facts to correct in facts.md: F36 and F39 Pratt was a lieutenant in 1879; F27 'should not be rescinded' has no page behind it; F9 add the right of way; F43 19 or 20 medals. Not opened (refused or missing): the Potawatomi page, Smithsonian on the November 1875 meeting, Ames's whole letter, any opinion of the Judge Advocate General on Chivington. Claims resting on a search extract are marked so. No note is made on who disputes the economics, as instructed."
+}
