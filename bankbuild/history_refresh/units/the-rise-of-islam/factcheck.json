@@ -1,0 +1,483 @@
+{
+ "unit": "the-rise-of-islam",
+ "questions": {
+  "c1565a9333": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Khadija hired Muhammad for a Syria caravan, proposed through a friend, and was the first to believe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Khadija_bint_Khuwaylid",
+     "note": "About 595; the friend was Nafisa. Wikipedia agrees."
+    },
+    {
+     "claim": "He was about 25; the revelation came some fifteen years later (about 610)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Khadija_bint_Khuwaylid",
+     "note": "595 to 610. Wikipedia says 'early twenties' for the hiring; 'about 25' is the usual figure."
+    },
+    {
+     "claim": "She was a rich widow of Mecca",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Khadija_bint_Khuwaylid",
+     "note": "The mainstream account. Most Shia scholars hold that this was her first marriage. No change needed at this grade."
+    },
+    {
+     "claim": "He came home shaken and told her of Gabriel; she comforted him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Khadija_bint_Khuwaylid",
+     "note": "'Returned home to Khadija in a state of terror, pleading for her to cover him with a blanket.'"
+    },
+    {
+     "claim": "Wrong choices: Aisha a later wife, Fatima his daughter, Amina his mother (died when he was about six)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Muhammad",
+     "note": ""
+    },
+    {
+     "claim": "Khadija died in 619",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Khadija_bint_Khuwaylid",
+     "note": ""
+    },
+    {
+     "claim": "Muslims believe he was the last of God's prophets",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Muhammad",
+     "note": "'Seal of the prophets', Quran 33:40."
+    }
+   ]
+  },
+  "a2a27257ab": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: year 1 is Muhammad's move from Mecca to Medina, 622",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hijrah",
+     "note": "'Not from the Prophet's birth or initial revelations, but from this migration.'"
+    },
+    {
+     "claim": "Abu Musa in Basra complained to Umar about 638 that the letters bore no year and he could not tell which orders were newest; Umar asked his counselors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Islamic_calendar",
+     "note": "The article dates it about 638 (17 AH). Other dates run from 637 to 639; the stem's 'about' covers them."
+    },
+    {
+     "claim": "Wrong choices: the birth, the first revelation, the taking of Mecca (630) are real events, and none is the epoch",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hijrah",
+     "note": ""
+    },
+    {
+     "claim": "Hijra is from an Arabic word for moving away",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hijrah",
+     "note": "Root h-j-r: 'separation, abandonment, or departure'."
+    },
+    {
+     "claim": "Persecution at Mecca, and a plan to kill him as Muslim writers say",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hijrah",
+     "note": "Also Wikipedia, Muhammad."
+    },
+    {
+     "claim": "Medina's feuding tribes asked him in as a peacemaker",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Medina",
+     "note": "The Aws and the Khazraj, met at Aqaba."
+    }
+   ]
+  },
+  "da929b15d1": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he had the Kaaba's idols destroyed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kaaba",
+     "note": "Muslim writers say that he struck them down with his own hand (bow or stick) and ordered all idols destroyed: https://en.wikipedia.org/wiki/Conquest_of_Mecca. 'Had them destroyed' covers both."
+    },
+    {
+     "claim": "January 630, about 10,000 men, hardly a fight, most old enemies pardoned",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Conquest_of_Mecca",
+     "note": "January 11, 630; about a dozen Meccans and two or three Muslims died; a few people were marked for death. Wikipedia gives 'December 629 or January 630'."
+    },
+    {
+     "claim": "The Kaaba is 'the square stone shrine'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Kaaba",
+     "note": "Imprecise. The base is about 11 by 13 meters (11.03 by 12.86), so it is not square, and the building is about 13 meters high. Both encyclopedias call it cube-shaped, which is what its name means. Fix in the stem: 'the cube-shaped stone shrine at the heart of the city'."
+    },
+    {
+     "claim": "Wrong choice: walls pulled down",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kaaba",
+     "note": "He did not. The rebuildings came later (after the fire of 683, and in 693)."
+    },
+    {
+     "claim": "Wrong choices: crowned king; tomb built there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Medina",
+     "note": "No source has either. He returned to Medina and is buried in the Prophet's Mosque."
+    },
+    {
+     "claim": "Context: 360 idols, as Muslim writers say",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Conquest_of_Mecca",
+     "note": ""
+    },
+    {
+     "claim": "Context: Bilal, once a slave in Mecca, called to prayer from the Kaaba's roof",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bilal_ibn_Rabah",
+     "note": "Grokipedia, Conquest of Mecca: 'ascended the roof of the Kaaba to perform the adhan'."
+    },
+    {
+     "claim": "Context: he went back to Medina, died and was buried there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Medina",
+     "note": "'Muhammad returned to Medina.' Death and burial there: https://grokipedia.com/page/Muhammad"
+    }
+   ]
+  },
+  "96b32b3038": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Abu Bakr, chosen the same day by a gathering in Medina",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abu_Bakr",
+     "note": "The Saqifa meeting is dated June 8, 632, the day of the death."
+    },
+    {
+     "claim": "The quotation",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abu_Bakr",
+     "note": "Wikipedia's English, word for word: 'If anyone worships Muhammad, Muhammad is dead. If anyone worships God, God is alive, immortal.' The stem credits it to Muslim writers."
+    },
+    {
+     "claim": "Some followers would not believe that he had died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abu_Bakr",
+     "note": "Umar above all, who threatened those who said so."
+    },
+    {
+     "claim": "Wrong choices: Umar, Uthman and Ali were the second, third and fourth caliphs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uthman",
+     "note": "Umar is the one who would not believe it, so he is a fair wrong choice."
+    },
+    {
+     "claim": "Caliph means successor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abu_Bakr",
+     "note": "'Khalifat Rasul Allah', Successor to the Messenger of God."
+    },
+    {
+     "claim": "Context: hid in a cave with Muhammad on the way to Medina",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abu_Bakr",
+     "note": "Cave of Thawr, three nights."
+    },
+    {
+     "claim": "Context: two years as caliph; beat the tribes that broke away",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abu_Bakr",
+     "note": "632 to August 23, 634. His generals led the armies."
+    },
+    {
+     "claim": "Context: he 'sent the first armies into Iraq and Syria'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Mu%27tah",
+     "note": "Not the first into Syria. In September 629 Muhammad himself sent about 3,000 men to Mu'tah, east of the Jordan, where they fought a Byzantine force, and in 632 he ordered Usama's expedition into Syria, which Abu Bakr then sent on. Abu Bakr's armies began the conquest (633-634). Fix: 'and sent armies into Iraq and Syria', dropping 'the first'."
+    }
+   ]
+  },
+  "438761f872": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Byzantium and Persia had worn each other out in a long war",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+     "note": "'Both sides had exhausted their human and material resources' and were 'thus vulnerable'. Grokipedia, Early Muslim conquests: 'mutual exhaustion of the two superpowers'."
+    },
+    {
+     "claim": "Armies sent out from 633; Syria, Egypt and the Persian Empire taken in under twenty years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_the_Sasanian_Empire",
+     "note": "First invasion 633; Syria by 638; Egypt 639-642; Yazdegerd III died 651."
+    },
+    {
+     "claim": "Wrong choice: far larger Arab armies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Early_Muslim_conquests",
+     "note": "False: 'Muslim forces were often outnumbered'."
+    },
+    {
+     "claim": "Wrong choice: capitals lost to the Huns",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_the_Sasanian_Empire",
+     "note": "False. Ctesiphon fell to the Arabs in 637. Constantinople did not fall; its besiegers in 626 were Avars and Persians."
+    },
+    {
+     "claim": "Wrong choice: rulers who had become Muslims",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_the_Sasanian_Empire",
+     "note": "False. No source has an emperor or a Persian king of kings converting."
+    },
+    {
+     "claim": "Context: war 602-628, then ten Persian rulers in four years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_the_Sasanian_Empire",
+     "note": "'From 628 to 632 there were ten kings and queens of Persia.'"
+    },
+    {
+     "claim": "Context: at the Yarmouk in 636 Umar's men beat an army probably at least as large; Byzantium lost Syria",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk",
+     "note": "August 636. Muslims 15,000 to 40,000, Byzantines 15,000 to 20,000 at the lowest, about 40,000, or 80,000 and more. Early writers all make the Byzantine army the larger. 'Probably' is right."
+    },
+    {
+     "claim": "Context: by 750 the empire ran from Spain to the edge of India",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Early_Muslim_conquests",
+     "note": "Hispania to Sind."
+    }
+   ]
+  },
+  "64cae3fffb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a special tax, the jizya, on most grown Christian and Jewish men",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jizya",
+     "note": "Able-bodied adult non-Muslim males; women, children, the old, the poor and monks were generally let off, so 'most' is right."
+    },
+    {
+     "claim": "Ranked below Muslims; their word generally did not count against a Muslim's in court",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dhimmi",
+     "note": "'Inadmissible against Muslims in most criminal proceedings.' Wikipedia, Dhimmi, agrees."
+    },
+    {
+     "claim": "Most people of Syria and Egypt were Christians, with Jews among them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Umayyad_Caliphate",
+     "note": "Christians 'still constituted a majority of the caliphate's population'. No figure for the Jews was found; they were a minority, and 'many others' is loose but fair."
+    },
+    {
+     "claim": "Wrong choice: become Muslims",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Early_Muslim_conquests",
+     "note": "No evidence of mass forced conversion in the 7th and 8th centuries; the law forbade it (Wikipedia, Dhimmi)."
+    },
+    {
+     "claim": "Wrong choice: serve in the army",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jizya",
+     "note": "The tax stood 'in lieu of military service'."
+    },
+    {
+     "claim": "Wrong choice: give up their land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dhimmi",
+     "note": "They kept it and paid a land tax, the kharaj."
+    },
+    {
+     "claim": "Context: Muslims did not pay it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jizya",
+     "note": ""
+    },
+    {
+     "claim": "Context: kept faith, property, churches and synagogues",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Early_Muslim_conquests",
+     "note": "Umar's assurances for the churches of Jerusalem."
+    },
+    {
+     "claim": "Context: 'were not called to fight'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jizya",
+     "note": "Al-Shirbini: 'Military service is not obligatory for non-Muslims.' Some Christians did serve by agreement (the Jarajima) and paid no jizya. Optional: 'and generally were not called to fight'."
+    },
+    {
+     "claim": "Context: no weapons, no power over Muslims; new churches and synagogues forbidden or by leave",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dhimmi",
+     "note": "Wikipedia adds 'without Muslim consent'. 'The law books said' is the right hedge."
+    }
+   ]
+  },
+  "a6e73a4ec5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Shia say that he named Ali",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+     "note": "'Formal designation of Ali as his successor and the first Imam.'"
+    },
+    {
+     "claim": "The Sunni view: he named no one, and the community rightly chose",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sunni_Islam",
+     "note": "'Muhammad did not appoint any successor.'"
+    },
+    {
+     "claim": "At a desert pool, a few months before he died",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ghadir_Khumm",
+     "note": "A pond between Mecca and Medina, a rest stop in the desert; about March 16, 632, under three months before June 8."
+    },
+    {
+     "claim": "Ali was his cousin and son-in-law",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shia_Islam",
+     "note": "Husband of Fatima."
+    },
+    {
+     "claim": "Wrong choices: Umar (friend, father-in-law), Husayn (his daughter's young son)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hasan_ibn_Ali",
+     "note": "Neither was named at the pool."
+    },
+    {
+     "claim": "Wrong choice: Uthman, 'his cousin and son-in-law'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uthman",
+     "note": "He was not named, so the choice is wrong as it should be. He was a second cousin, not a first cousin as Ali was. Optional, and it also stops two choices sharing one label: 'Uthman, his friend and son-in-law'."
+    },
+    {
+     "claim": "Context: Shia means the party (followers) of Ali; only Ali's family had the right to lead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shia_Islam",
+     "note": ""
+    },
+    {
+     "claim": "Context: Sunnis read the words as esteem for Ali and honor him as the fourth caliph",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ghadir_Khumm",
+     "note": "Also https://en.wikipedia.org/wiki/Sunni_Islam"
+    },
+    {
+     "claim": "Context: more than eight in ten Muslims are Sunni",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sunni_Islam",
+     "note": "85 to 90 percent (Pew)."
+    }
+   ]
+  },
+  "3e353d9d01": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Husayn, killed at Karbala in 680",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Karbala",
+     "note": "October 10, 680."
+    },
+    {
+     "claim": "Letters from Kufa asked him to come and lead them against Yazid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Karbala",
+     "note": "'Asking him to lead them in revolt against Yazid.'"
+    },
+    {
+     "claim": "'He set out with his family and about seventy fighting men'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Karbala",
+     "note": "The count belongs to Karbala, not the setting out. The article has him leaving Mecca 'with a group of fifty men and his family'; at Karbala he had 32 horsemen and 40 foot, 72 in all. Grokipedia gives 50 to 72. Fix: 'He set out with his family and a small band. Yazid's governor sent thousands of soldiers against his seventy or so fighting men, cut his camp off from the river and killed him at Karbala.'"
+    },
+    {
+     "claim": "The governor sent thousands, who cut the camp off from the river",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Karbala",
+     "note": "About 4,000 to 5,000 under Umar ibn Sa'd, on Ibn Ziyad's orders; the Euphrates."
+    },
+    {
+     "claim": "Wrong choices: Hasan (died about 670), Ali (killed 661), Uthman (killed 656)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hasan_ibn_Ali",
+     "note": "All dead before 680. Uthman: https://en.wikipedia.org/wiki/Uthman"
+    },
+    {
+     "claim": "Context: Ali's son, Muhammad's grandson, refused loyalty to Yazid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Husayn_ibn_Ali",
+     "note": ""
+    },
+    {
+     "claim": "Context: Ibn Ziyad gave the order",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Karbala",
+     "note": "He ordered submission or battle; Yazid is reported to have blamed him."
+    },
+    {
+     "claim": "Context: Ashura, tenth of Muharram; Sunnis too hold it a tragedy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ashura",
+     "note": "Grokipedia, Husayn ibn Ali: 'universally acknowledged in Sunni sources as a grave injustice'."
+    }
+   ]
+  },
+  "ff446e7562": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: only lines of Arabic words",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abd_al-Malik_ibn_Marwan",
+     "note": "'Aniconic gold dinars bearing only Arabic Kufic inscriptions', 696-697."
+    },
+    {
+     "claim": "First coins copied Byzantine and Persian ones with their rulers' portraits",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arab%E2%80%93Sasanian_coinage",
+     "note": "'Continued to show the portrait of a bust of a Sasanian emperor.' The Persian Empire had been conquered by then, so 'their neighbors' is loose. Optional: 'were copies of Byzantine and Persian coins, and they showed an emperor or a king'."
+    },
+    {
+     "claim": "The caliph's own standing figure with a sword, gold, from 693",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abd_al-Malik_ibn_Marwan",
+     "note": "The sword: https://ashmolean.web.ox.ac.uk/node/179036, 'an enormous sheathed sword'."
+    },
+    {
+     "claim": "Changed three or four years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abd_al-Malik_ibn_Marwan",
+     "note": "'Replaced in 696 or 697 with image-less coinage.'"
+    },
+    {
+     "claim": "Wrong choices: crescent and star, the Kaaba, the Dome of the Rock",
+     "result": "ok",
+     "source": "https://www.islamic-awareness.org/history/islam/coins/dinar2",
+     "note": "The page lists inscriptions only on the coin of AH 77. A star and crescent stood on the older silver copies of Persian coins, not on this one."
+    },
+    {
+     "claim": "Context: the words on the coin",
+     "result": "ok",
+     "source": "https://www.islamic-awareness.org/history/islam/coins/dinar2",
+     "note": "No god but God, alone; Muhammad is the messenger of God; lines of the Quran."
+    },
+    {
+     "claim": "Context: Arabic made the language of government; the Dome of the Rock built in Jerusalem",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abd_al-Malik_ibn_Marwan",
+     "note": "About 700; finished 691-692."
+    },
+    {
+     "claim": "Context: the crescent and star a sign of Islam only in modern times, from the Ottoman flag",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Star_and_crescent",
+     "note": "Late 19th to 20th century, by association with the Ottoman emblem."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key and no wrong choice is at fault; the one error is a word in a context, and the two uncertain checks are wording in stems. Notes marked 'Optional' are not needed for truth. Sunni and Shia are each told as they tell it, and the lower rank of Jews and Christians is stated neither softer nor sharper than the sources. Several pages were read only in part because of their length. fact sheet: F17 is right as it stands ('sent armies into Iraq (633) and Syria'); the word 'first' was added in the draft. F12 also says 'square stone shrine' and should say cube-shaped, and F35 gives the count at Karbala as the count at the setting out."
+}
