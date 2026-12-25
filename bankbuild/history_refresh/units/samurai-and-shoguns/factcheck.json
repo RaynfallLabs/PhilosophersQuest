@@ -1,0 +1,548 @@
+{
+ "unit": "samurai-and-shoguns",
+ "questions": {
+  "71537697e0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the letter greeted him as one equal to another",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Prince_Sh%C5%8Dtoku",
+     "note": "The wording put the two rulers on an equal footing. Wikipedia (Ono_no_Imoko) agrees."
+    },
+    {
+     "claim": "Shotoku governed for his aunt, Empress Suiko; men sent to China for its learning, laws and holy books",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Prince_Sh%C5%8Dtoku",
+     "note": "Regent 593 to 622, by the traditional account."
+    },
+    {
+     "claim": "607: his envoy carried the letter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ono_no_Imoko",
+     "note": ""
+    },
+    {
+     "claim": "The emperor was displeased and called it rude",
+     "result": "ok",
+     "source": "https://www.japanesewiki.com/history/Kenzuishi%20(Japanese%20Envoy%20to%20Sui%20Dynasty%20China).html",
+     "note": "Wikipedia's Emperor Yang page: he found it insolent and wanted no more such letters shown to him."
+    },
+    {
+     "claim": "Wrong choices: teacher to pupil; conqueror to subject; elder brother to younger",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ono_no_Imoko",
+     "note": "The letter calls both men Son of Heaven and claims no higher rank."
+    },
+    {
+     "claim": "Context: the 'Son of Heaven' wording",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ono_no_Imoko",
+     "note": "'The Son of Heaven where the sun rises, to the Son of Heaven where the sun sets.'"
+    },
+    {
+     "claim": "Context: the emperor sent an envoy to Japan all the same",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ono_no_Imoko",
+     "note": "Pei Shiqing, 608."
+    }
+   ]
+  },
+  "105fe302b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Murasaki Shikibu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+     "note": ""
+    },
+    {
+     "claim": "Girls were not meant to learn Chinese, the language of government",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+     "note": "Grokipedia: Chinese studies were reserved for men."
+    },
+    {
+     "claim": "Her brother's lessons; her father's 'pity'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Diary_of_Lady_Murasaki",
+     "note": "'What a pity she was not born a man!' From her own diary."
+    },
+    {
+     "claim": "She served an empress; Genji is often called the world's first novel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Murasaki_Shikibu",
+     "note": "Shoshi. 'frequently cited as the world's first novel.'"
+    },
+    {
+     "claim": "Wrong choice: Sei Shonagon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sei_Sh%C5%8Dnagon",
+     "note": "Served Empress Teishi; wrote The Pillow Book."
+    },
+    {
+     "claim": "Wrong choice: Izumi Shikibu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Izumi_Shikibu",
+     "note": "A poet of the same court; left a diary and poems, not Genji."
+    },
+    {
+     "claim": "Wrong choice: Tomoe Gozen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tomoe_Gozen",
+     "note": "A woman warrior of the 1180s; some doubt that she lived."
+    },
+    {
+     "claim": "Context: an emperor's son, in Japanese, soon after 1000; real name not certain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+     "note": "About 1000 to 1012."
+    },
+    {
+     "claim": "Context: she called Sei Shonagon 'dreadfully conceited'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Diary_of_Lady_Murasaki",
+     "note": ""
+    }
+   ]
+  },
+  "617d877adb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he left the emperor on the throne and held the power himself",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shogun",
+     "note": "The emperor appointed the shogun in name, and the shogun was usually the real ruler."
+    },
+    {
+     "claim": "Yoritomo's warriors destroyed the Taira in a sea battle in 1185",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Minamoto_no_Yoritomo",
+     "note": "Dan-no-ura. His brother Yoshitsune commanded, so 'Yoritomo's warriors' is right and must stay."
+    },
+    {
+     "claim": "The emperor in Kyoto was a small child",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emperor_Go-Toba",
+     "note": "Born in 1180, enthroned at three. (The other child emperor, Antoku, was with the Taira and drowned in the battle.)"
+    },
+    {
+     "claim": "Wrong choices: took the throne himself; put his own son on it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shogun",
+     "note": "No shogun did either. Go-Toba reigned on and abdicated for his own son."
+    },
+    {
+     "claim": "Wrong choice: sent him to a far island and ruled without one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/J%C5%8Dky%C5%AB_War",
+     "note": "That was 1221, after Yoritomo's death, and a new emperor was enthroned. The context says so."
+    },
+    {
+     "claim": "Context: shogun in 1192; governed from Kamakura",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Minamoto_no_Yoritomo",
+     "note": ""
+    },
+    {
+     "claim": "Context: for most of the time until 1868 a shogun, or a man ruling for him, held the power",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shogun",
+     "note": "'Most' covers the gaps (the 1330s; 1573 to 1603)."
+    }
+   ]
+  },
+  "f494b27ff5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: nails and bolts for a great Buddha",
+     "result": "ok",
+     "source": "https://samurairevolution.omeka.net/exhibits/show/jy/section2",
+     "note": "The edict of 1588, from Lu, Sources of Japanese History. Others translate 'nails and clamps' and Wikipedia says for the Hall of the Great Buddha; the same thing."
+    },
+    {
+     "claim": "A foot soldier's son who rose until most of Japan obeyed him",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Toyotomi_Hideyoshi",
+     "note": "Father an ashigaru; unification was complete in 1590, so 'most' is right for 1588."
+    },
+    {
+     "claim": "1588: farmers must give up swords, spears and guns",
+     "result": "ok",
+     "source": "https://www.japanesewiki.com/history/Katanagari%20(sword%20hunt).html",
+     "note": "Bows too."
+    },
+    {
+     "claim": "Wrong choices: plows and hoes; cannon against China; coins",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sword_hunt",
+     "note": "The edict names only the Buddha. It praises farm tools but does not promise to make any."
+    },
+    {
+     "claim": "Context: the Buddha at a Kyoto temple; a reward in the next life",
+     "result": "ok",
+     "source": "https://www.japanesewiki.com/history/Katanagari%20(sword%20hunt).html",
+     "note": "Hokoji."
+    },
+    {
+     "claim": "Context: farmers with weapons were slow to pay and quick to rebel",
+     "result": "ok",
+     "source": "https://www.japanesewiki.com/history/Katanagari%20(sword%20hunt).html",
+     "note": ""
+    },
+    {
+     "claim": "Context: afterward a sword was the mark of a samurai",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sword_hunt",
+     "note": "'made the sword a mark of the warrior class' (Berry)."
+    }
+   ]
+  },
+  "331c84940c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: he met them at a narrow strait with a racing tide",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
+     "note": "About 10 knots. Grokipedia agrees."
+    },
+    {
+     "claim": "About 158,000 men in 1592, meaning to conquer China; another great army in 1597",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Japanese_invasions_of_Korea_(1592%E2%80%931598)",
+     "note": "About 141,000 in 1597."
+    },
+    {
+     "claim": "The king had put Yi out of command; the fleet was then nearly destroyed; Yi was called back",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yi_Sun-sin",
+     "note": ""
+    },
+    {
+     "claim": "Thirteen ships against more than a hundred",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
+     "note": "120 to 133 in the fight."
+    },
+    {
+     "claim": "Wrong choices: fire ships at anchor; hid from a storm; false surrender",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
+     "note": "None is in the accounts of the battle."
+    },
+    {
+     "claim": "Context: they could not surround him, and the turning tide drove them into one another",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
+     "note": ""
+    },
+    {
+     "claim": "Context: turtle ships with spikes on their roofs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yi_Sun-sin",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Hideyoshi's armies killed hundreds of thousands of Koreans, perhaps a million'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Japanese_invasions_of_Korea_(1592%E2%80%931598)",
+     "note": "The figure of a million counts all the war's dead, not only those the armies killed: 'War-related deaths, famine, and disease may have claimed up to 1 million lives.' Wikipedia's aftermath section puts Jones's million as total casualties, and reports famine and disease across Korea. As written, the sentence sharpens the count. Fix: 'The war that Hideyoshi ordered killed hundreds of thousands of Koreans, perhaps a million with those who died of hunger and disease, and his armies carried off 50,000 or more.'"
+    },
+    {
+     "claim": "Context: carried off 50,000 or more",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Japanese_invasions_of_Korea_(1592%E2%80%931598)",
+     "note": "50,000 to 60,000; Grokipedia says 50,000 to 100,000."
+    },
+    {
+     "claim": "Context: the war ended after he died in 1598; Yi was killed in its last battle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yi_Sun-sin",
+     "note": "Noryang, December 1598, 'the last major battle'."
+    }
+   ]
+  },
+  "3fb3d705d4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Tokugawa Ieyasu",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tokugawa_Ieyasu",
+     "note": ""
+    },
+    {
+     "claim": "The cuckoo verse: kill it, make it sing, wait",
+     "result": "ok",
+     "source": "https://jpsearch.go.jp/en/gallery/ndl-dAgqloqvgAk",
+     "note": "National Diet Library gallery. The stem rightly does not say that the three men spoke it."
+    },
+    {
+     "claim": "Won Sekigahara in 1600, became shogun, family ruled for more than 250 years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tokugawa_Ieyasu",
+     "note": "Shogun in 1603; to 1867-68."
+    },
+    {
+     "claim": "Wrong choice: Minamoto no Yoritomo",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Minamoto_no_Yoritomo",
+     "note": "Shogun in 1192."
+    },
+    {
+     "claim": "Wrong choice: Ishida Mitsunari",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ishida_Mitsunari",
+     "note": "Led the losing side and was beheaded."
+    },
+    {
+     "claim": "Wrong choice: Tokugawa Iemitsu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tokugawa_Iemitsu",
+     "note": "A later shogun of the family."
+    },
+    {
+     "claim": "Context: Ieyasu kept most of his men at home during the war in Korea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tokugawa_Ieyasu",
+     "note": "'dispatching minimal forces abroad.'"
+    },
+    {
+     "claim": "Context: the capital was Edo, now Tokyo",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tokugawa_Ieyasu",
+     "note": ""
+    },
+    {
+     "claim": "Context: about a hundred years of war among the lords",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sengoku_period",
+     "note": "Usually dated from 1467 (or 1454 or 1493); Hideyoshi finished joining the country in 1590. The three are its 'three great unifiers'. 'About a hundred' is fair."
+    }
+   ]
+  },
+  "c07adfb3c6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: his wife and his heir",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sankin-k%C5%8Dtai",
+     "note": "'wife and heir were required to remain in Edo as hostages while he was away.' Grokipedia agrees."
+    },
+    {
+     "claim": "Iemitsu's law of 1635: the great lords spend every other year in Edo",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sankin-k%C5%8Dtai",
+     "note": "The outside lords in 1635, the rest in 1642; 'the great lords' fits."
+    },
+    {
+     "claim": "Wrong choice: half of his samurai",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sankin-k%C5%8Dtai",
+     "note": "Lords did keep garrisons in their Edo houses, often hundreds of men, but not half and not as hostages. Wrong as worded; never shorten it to 'some of his samurai'."
+    },
+    {
+     "claim": "Wrong choices: brothers and uncles; chief advisers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sankin-k%C5%8Dtai",
+     "note": "Neither is in the rule."
+    },
+    {
+     "claim": "Context: hostages; two households; marches of hundreds or thousands; the cost",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sankin-k%C5%8Dtai",
+     "note": "The share of cost differs by source, and the context rightly gives none."
+    },
+    {
+     "claim": "Context: no civil war for more than two hundred years after 1638",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edo_period",
+     "note": "'over two centuries of internal peace'. The Shimabara rising ended in April 1638."
+    }
+   ]
+  },
+  "8633b56471": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: step on a picture of Jesus or Mary",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fumi-e",
+     "note": "Wikipedia agrees."
+    },
+    {
+     "claim": "As many as 300,000 Christians by 1600",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kakure_Kirishitan",
+     "note": "'between 100,000 and 300,000'."
+    },
+    {
+     "claim": "Ieyasu banned the faith in 1614; later shoguns had many tortured or killed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kakure_Kirishitan",
+     "note": ""
+    },
+    {
+     "claim": "From about 1629 in Nagasaki, house by house",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fumi-e",
+     "note": "'brought from house to house.'"
+    },
+    {
+     "claim": "Wrong choices: burn a Bible page; recite a Buddhist prayer; burn incense to the shogun's picture",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fumi-e",
+     "note": "None is in the accounts of the test. (Families did have to register with a Buddhist temple, which is not a choice.)"
+    },
+    {
+     "claim": "Context: many were cast in bronze; every year; refusers were arrested",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fumi-e",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'the shogun's army killed about 30,000 to 37,000 rebels' in 1638",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Shimabara_Rebellion",
+     "note": "The range is right, but the dead were not all rebels in arms: Grokipedia counts 14,000 to 17,000 women and children among about 37,000 in the castle, and Wikipedia over 13,000 noncombatants. In a stance unit this softens the record. Fix: 'In 1638 the shogun's army killed about 30,000 to 37,000 people at Shimabara: rebels, many of them Christians, and their wives and children.'"
+    },
+    {
+     "claim": "Context: secret Christians told a priest in Nagasaki in 1865",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kakure_Kirishitan",
+     "note": "March 17, 1865; Petitjean; about 15 people."
+    }
+   ]
+  },
+  "ccc7508289": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the Dutch",
+     "result": "ok",
+     "source": "https://ndl.go.jp/nichiran/e/s1/s1_2.html",
+     "note": "'The Protestant Dutch promised not to proselytize and were given permission to continue trading.'"
+    },
+    {
+     "claim": "1635: no Japanese may leave, on pain of death",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tokugawa_Iemitsu",
+     "note": "'The punishment for violation was death.'"
+    },
+    {
+     "claim": "The Portuguese driven out four years later",
+     "result": "ok",
+     "source": "https://ndl.go.jp/nichiran/e/s1/s1_2.html",
+     "note": "1639."
+    },
+    {
+     "claim": "Wrong choice: the English",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Richard_Cocks",
+     "note": "Left in December 1623 after an audit showed a large deficit. The National Diet Library page says 1624; the ship sailed on Christmas Eve 1623, so 1623 stands."
+    },
+    {
+     "claim": "Wrong choice: the Spanish",
+     "result": "ok",
+     "source": "https://ndl.go.jp/nichiran/e/s1/s1_2.html",
+     "note": "Japan broke off relations in 1624."
+    },
+    {
+     "claim": "Wrong choice: the French",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dejima",
+     "note": "From 1641 only Chinese and Dutch ships were allowed."
+    },
+    {
+     "claim": "Context: Dejima a little longer than a football field, fan-shaped; more than two hundred years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dejima",
+     "note": "120 m by 75 m (390 ft by 246 ft), against 360 ft with the end zones; 1641 to 1858."
+    },
+    {
+     "claim": "Context: the chief's journeys to the shogun",
+     "result": "ok",
+     "source": "https://ndl.go.jp/nichiran/e/s1/s1_2.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: 1692, the visitors made to dance and sing",
+     "result": "ok",
+     "source": "https://faroutliers.com/2004/01/13/a-shogun-examines-dutchmen",
+     "note": "April 20, 1692; Kaempfer, tr. Bodart-Bailey."
+    },
+    {
+     "claim": "Context: Chinese ships came to Nagasaki too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sakoku",
+     "note": ""
+    }
+   ]
+  },
+  "7a251ce97f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: it would make Koreans like barbarians",
+     "result": "ok",
+     "source": "https://languagelog.ldc.upenn.edu/nll/?p=54637",
+     "note": "'to abandon China and identify ourselves with barbarians.' Wikipedia's Choe Manri page has the same petition."
+    },
+    {
+     "claim": "28 letters made in 1443 so that ordinary people could write",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Origin_of_Hangul",
+     "note": "The annals' entry for the twelfth month of 1443. The purpose is in the king's preface (Wikisource, Hunminjeongeum)."
+    },
+    {
+     "claim": "Koreans wrote with Chinese characters and few could read them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hangul",
+     "note": ""
+    },
+    {
+     "claim": "Scholars at his own court petitioned against it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ch%27oe_Malli",
+     "note": "Choe Malli and others of the Hall of Worthies. Grokipedia puts the protest after 1446; the annals' date of 1444 is right."
+    },
+    {
+     "claim": "Wrong choice: copied from the writing of Japan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Choe_Manri",
+     "note": "The petition likens the letters to the old seal script. It names Japan only as a people with its own script."
+    },
+    {
+     "claim": "Wrong choices: too hard for farmers; would stir up revolt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Choe_Manri",
+     "note": "The petition says neither."
+    },
+    {
+     "claim": "Context: 1444; always followed China; Mongols and Japanese as barbarians",
+     "result": "ok",
+     "source": "https://languagelog.ldc.upenn.edu/nll/?p=54637",
+     "note": ""
+    },
+    {
+     "claim": "Context: locked several of them up for a day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Origin_of_Hangul",
+     "note": ""
+    },
+    {
+     "claim": "Context: a smart man in a morning, a fool in ten days",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Translation:Hunminjeongeum",
+     "note": "Jeong In-ji's postface, 1446."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong and no wrong choice is defensible. Two contexts to mend, both on counts of the dead: Korea (331c84940c), where the million includes hunger and disease, and Shimabara (8633b56471), where the dead included thousands of women and children. The card must carry the same two mendings. 'Yoritomo's warriors' must stay in 617d877adb: his brother Yoshitsune commanded at Dan-no-ura."
+}

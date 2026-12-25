@@ -206,3 +206,13 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   the chroniclers' number given as theirs. Take the judge's rewrites of paper, Hunayn, the
   algorithm and Granada in 1066. Harun's elephant goes back to T3 `europe-after-rome`, which may
   key it (units.json is changed); here it is the card's at most.
+- `the-empires-of-west-africa`: take the judge's five rewrites and add the judge's tenth, how Islam
+  reached Ghana (key: merchants who crossed the Sahara), sourced. The card tells of griots, Askia
+  Muhammad's Songhai, old Ghana's place against the modern country's, and Timbuktu's scholars
+  carried off in chains.
+- `china-from-tang-to-ming`: take the judge's five rewrites (Wu Zetian is keyed by name) and add the
+  compass at sea as an eleventh once a second source is found. Xuanzang and Ricci's clocks are for
+  the card.
+- `samurai-and-shoguns`: take the judge's rewrites. The eleventh question is the warrior houses' law
+  of 1615 (the bow and the horse, and reading and learning) if a translation bears the wording; if
+  not, the mended question on how guns reached Japan. The one not used goes in the card.

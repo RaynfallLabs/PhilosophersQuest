@@ -1,0 +1,489 @@
+{
+ "unit": "the-mongols",
+ "questions": {
+  "cefa24d7d8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he spread the warriors of beaten tribes through his army",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Genghis_Khan",
+     "note": "'the warriors of defeated tribes were dispersed to different minqad to make it difficult for them to rebel as a single body.' Grokipedia agrees that beaten tribes' warriors were reassigned to the decimal units."
+    },
+    {
+     "claim": "Temujin was not yet ten when Tatars poisoned his father",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Genghis_Khan",
+     "note": "1171, 'then aged about nine'; Wikipedia says eight. 'Not yet ten' holds for both."
+    },
+    {
+     "claim": "His own clan rode away and left his mother and her children to hunt and gather",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Genghis_Khan",
+     "note": ""
+    },
+    {
+     "claim": "1206: the tribes of the steppe named him Genghis Khan; units of ten, a hundred, a thousand",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Genghis_Khan",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: let them fight under their own chiefs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Genghis_Khan",
+     "note": "Wrong for beaten tribes, as the stem says. Some loyal or allied tribes did keep their own units, so 'tribes that he had beaten' must stay in the stem."
+    },
+    {
+     "claim": "Wrong choices: kept out of the army as herders; driven beyond the Gobi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Genghis_Khan",
+     "note": "No source has either."
+    },
+    {
+     "claim": "Context: Juvayni says that a man who left his unit for another was put to death",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyoftheworl011691mbp/historyoftheworl011691mbp_djvu.txt",
+     "note": "Boyle p. 31: 'no man may depart to another unit'; 'the man who transferred is executed in the presence of the troops.'"
+    }
+   ]
+  },
+  "08d3a25426": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Jebe had shot Genghis Khan's horse in battle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jebe",
+     "note": "Grokipedia, and Wikipedia's Genghis Khan and Jebe pages, all say the horse. One modern reading holds that the arrow hit the khan himself; no choice says that, so the key is safe."
+    },
+    {
+     "claim": "The name means 'arrow' and Genghis chose it himself; the Secret History tells it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jebe",
+     "note": "Wikipedia: 'both arrow and weapon'."
+    },
+    {
+     "claim": "Jebe led Mongol horsemen as far as eastern Europe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jebe",
+     "note": "The Caucasus, then the victory at the Kalka River, 1223."
+    },
+    {
+     "claim": "Wrong choices: shot the Tatar chief; shot an assassin; shot farther than his tribe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jebe",
+     "note": "None is in any account of the name."
+    },
+    {
+     "claim": "Context: he had fought on the enemy's side, owned up when asked, was taken in",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jebe",
+     "note": "'I shot the arrow from the mountain top.' He was with the Tayichiud."
+    },
+    {
+     "claim": "Context: commanders chosen for skill and loyalty; some of the best were sons of blacksmiths",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Genghis_Khan",
+     "note": "'Jelme and Subutai, the sons of blacksmiths.' Wikipedia's Subutai page says they were brothers, sons of a man 'supposedly a blacksmith'."
+    }
+   ]
+  },
+  "9817a88f70": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the shah had put a Mongol envoy to death",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Genghis_Khan",
+     "note": "'executed one envoy, shaved the beards of the others.' Wikipedia: killed the ambassador and humiliated his two companions."
+    },
+    {
+     "claim": "1218: caravan sent with a message asking for good relations and trade",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyoftheworl011691mbp/historyoftheworl011691mbp_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "'A year later Genghis left his war in northern China to one of his generals and marched west'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Muqali",
+     "note": "Marched west in 1219: right. But the war in China had been left to Muqali before the caravan went: Genghis 'returned to Mongolia in early 1216, Muqali was left in command in China' (Wikipedia, Genghis_Khan), and Grokipedia dates Muqali's viceroyalty to 1217. The same Wikipedia page also says that after the envoy's death he 'resolved to leave Muqali with a small force in North China'. The stem's 'a year later' puts the handing over in 1219. Fix: 'A year later Genghis, who had left his war in northern China to one of his generals, marched west, and by 1221 the shah's empire was gone.'"
+    },
+    {
+     "claim": "The shah's empire covered Persia and much of Central Asia; gone by 1221",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Khwarazmian_Empire",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: stopped paying the Mongols tribute",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Muhammad_II_of_Khwarazm",
+     "note": "He never paid them any; the tribute in his story went to the Qara Khitai."
+    },
+    {
+     "claim": "Wrong choices: took a Mongol prince hostage; sent soldiers to help the Chinese",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Khwarazmian_Empire",
+     "note": "Neither is in any source."
+    },
+    {
+     "claim": "Context: a governor killed about 450 merchants and kept their goods",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Genghis_Khan",
+     "note": "Inalchuq of Otrar. Juvayni: 'four hundred and fifty Moslems were assembled.'"
+    },
+    {
+     "claim": "Context: three envoys, one killed, two shamed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Genghis_Khan",
+     "note": ""
+    },
+    {
+     "claim": "Context: to the Mongols an envoy was sacred",
+     "result": "ok",
+     "source": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/m/Mongol_invasion_of_Khwarezmia_and_Eastern_Iran.htm",
+     "note": "An older copy of the Wikipedia article: the khan 'considered ambassadors as sacred and inviolable.'"
+    },
+    {
+     "claim": "Context: the shah died in flight on an island in the Caspian Sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Khwarazmian_Empire",
+     "note": "December 1220 (Grokipedia: early 1221). The context rightly gives no date."
+    }
+   ]
+  },
+  "80d3900398": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: no city there could have held so many people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Khwarazmian_Empire",
+     "note": "Merv, Nishapur and Herat 'could have only supported fractions of their reported populations.' Grokipedia's Merv page reasons the same way."
+    },
+    {
+     "claim": "Tolui, a son of Genghis Khan, took Merv in 1221 and had almost all its people killed",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyoftheworl011691mbp/historyoftheworl011691mbp_djvu.txt",
+     "note": "'the whole population, including the women and children, should be killed', but for artisans and some children taken captive."
+    },
+    {
+     "claim": "A holy man and his helpers counted for thirteen days and reached 1,300,000 (Juvayni)",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyoftheworl011691mbp/historyoftheworl011691mbp_djvu.txt",
+     "note": "The sayyid Izz al-Din Nassaba and others 'passed thirteen days and nights'; 'more than one million three hundred thousand.'"
+    },
+    {
+     "claim": "Historians hold the number far too high",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mongol_invasion_of_Khorasan",
+     "note": "Grokipedia: 'severely inflated'. The massacre itself is not doubted."
+    },
+    {
+     "claim": "Wrong choice: most of the people had fled",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyoftheworl011691mbp/historyoftheworl011691mbp_djvu.txt",
+     "note": "No source says so. Juvayni has people from elsewhere coming to Merv before the attack, and Grokipedia counts refugees among his dead."
+    },
+    {
+     "claim": "Wrong choice: Juvayni wrote three hundred years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tarikh-i_Jahangushay",
+     "note": "He stopped work in 1260."
+    },
+    {
+     "claim": "Wrong choice: Mongol law forbade killing a whole city",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Destruction_under_the_Mongol_Empire",
+     "note": ""
+    },
+    {
+     "claim": "Context: Merv had perhaps 200,000 to 500,000 people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Merv",
+     "note": "Wikipedia gives about 200,000 for 1150 and possibly 500,000 by 1210."
+    },
+    {
+     "claim": "Context: Juvayni wrote about thirty years later and worked for the Mongols",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tarikh-i_Jahangushay",
+     "note": "He finished in 1260, thirty-nine years after; the draft's fact sheet has him start in 1252. 'More than thirty years later' would be closer. Optional."
+    },
+    {
+     "claim": "Context: four hundred craftsmen spared; Tolui broke a promise",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyoftheworl011691mbp/historyoftheworl011691mbp_djvu.txt",
+     "note": "The promise broken: Wikipedia, Mongol_invasion_of_Khorasan ('reneged on this guarantee')."
+    },
+    {
+     "claim": "Context: cities that gave up at once were usually spared; millions killed in all",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Destruction_under_the_Mongol_Empire",
+     "note": "Grokipedia: 20 to 40 million is the usual range for all the conquests, 'several million' in careful counts. 'Millions' is safe."
+    }
+   ]
+  },
+  "5d2c218cc0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a tablet with an order written on it (paiza)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Paiza",
+     "note": "Wikipedia: holders 'could requisition horses, lodging and supplies from the empire's network of relay stations.'"
+    },
+    {
+     "claim": "A fresh horse at each station; food and shelter there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yam_(route)",
+     "note": ""
+    },
+    {
+     "claim": "Marco Polo: 200 miles or more in a day",
+     "result": "ok",
+     "source": "https://archive.org/stream/marcopolo00polouoft/marcopolo00polouoft_djvu.txt",
+     "note": "Book II ch. XX: 'two hundred, or sometimes two hundred and fifty miles in the course of a day.'"
+    },
+    {
+     "claim": "Wrong choice: a belt hung with small silver bells",
+     "result": "ok",
+     "source": "https://archive.org/stream/marcopolo00polouoft/marcopolo00polouoft_djvu.txt",
+     "note": "A fair mix-up: Polo gives bells on their girdles to the runners on foot, so that they could be heard coming. It was no pass, and it was not a traveler's."
+    },
+    {
+     "claim": "Wrong choices: a banner of white horsehair; a ring with a horse",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Paiza",
+     "note": "Neither appears as a pass in any source."
+    },
+    {
+     "claim": "Context: gold, silver, plainer metal or wood, by rank; like a passport",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Paiza",
+     "note": ""
+    },
+    {
+     "claim": "Context: the iron one with silver letters and its warning",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Paiza",
+     "note": "'He who has not respect shall be guilty.' Metropolitan Museum 1993.256, iron with silver inlay, late 13th century (museum record seen in search results; its page refused the fetch)."
+    }
+   ]
+  },
+  "fa9ccabca2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the khans excused men of religion from paying taxes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Religion_in_the_Mongol_Empire",
+     "note": "'initially exempted from all kinds of taxes and forced labor.' Grokipedia's Genghis Khan page agrees. Kublai put back land and trade taxes for some in 1264."
+    },
+    {
+     "claim": "Juvayni: he followed no one religion and honored the wise of every faith",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyoftheworl011691mbp/historyoftheworl011691mbp_djvu.txt",
+     "note": "Boyle p. 26: 'the adherent of no religion'; 'honoured and respected the learned and pious of every sect.'"
+    },
+    {
+     "claim": "The khans wanted all four kinds to pray for them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Religion_in_the_Mongol_Empire",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: bowing to the khan",
+     "result": "ok",
+     "source": "https://depts.washington.edu/silkroad/texts/changchun.html",
+     "note": "Still wrong, but close: the Daoist masters at Genghis Khan's court did not have to kneel or touch the ground, and 'only made a bow'. They did bow, and it was not a rule for all four kinds. 'Bowing' must never become 'kneeling'."
+    },
+    {
+     "claim": "Wrong choices: obeying the law; speaking Mongol",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Religion_in_the_Mongol_Empire",
+     "note": "Muslims had to keep the ban on their way of slaughter. No subject had to speak Mongol."
+    },
+    {
+     "claim": "Context: freed from army service too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Genghis_Khan",
+     "note": "'exempting leaders from taxes and conscription.'"
+    },
+    {
+     "claim": "Context: some descendants became Muslims and others Christians",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyoftheworl011691mbp/historyoftheworl011691mbp_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: he forbade Muslims to kill animals for meat in their own way",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Religion_in_the_Mongol_Empire",
+     "note": "From Rashid al-Din; Kublai revived the ban in 1280."
+    }
+   ]
+  },
+  "8bbe24d1a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a prince had to go to the khan and get his consent",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sarai_(city)",
+     "note": "Required to visit Sarai, pledge allegiance and receive the yarlyk 'as a condition of keeping their thrones.'"
+    },
+    {
+     "claim": "Batu, a grandson, stormed Kiev in December 1240 and killed most of its people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)",
+     "note": "December 6. 'Out of 50,000 inhabitants before the invasion, about 2,000 survived.'"
+    },
+    {
+     "claim": "Tribute for more than two hundred years; a khan's city near the Volga",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Golden_Horde",
+     "note": "About 1240 to 1480."
+    },
+    {
+     "claim": "Wrong choices: give up Christianity; pull down the churches",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Golden_Horde",
+     "note": "The khan's patent of about 1267 freed Church lands and clergy from taxes."
+    },
+    {
+     "claim": "Wrong choice: marry a daughter of the khan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sarai_(city)",
+     "note": "Not a condition of the throne in any source."
+    },
+    {
+     "claim": "Context: Michael of Chernigov, 1246, would not bow to an image of Genghis Khan; Batu had him killed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Michael_of_Chernigov",
+     "note": "Carpini: 'Bati ordered Prince Michael killed if he would not bow.'"
+    },
+    {
+     "claim": "Context: the khans left the princes in place and the Church alone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sarai_(city)",
+     "note": ""
+    }
+   ]
+  },
+  "b3054ecb66": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: kamikaze means 'divine wind'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kamikaze_(typhoon)",
+     "note": "Grokipedia the same."
+    },
+    {
+     "claim": "Kublai, a grandson, conquered the rest of China; fleets in 1274 and 1281",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kublai_Khan",
+     "note": "Southern Song finished in 1279."
+    },
+    {
+     "claim": "The second fleet was far bigger",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mongol_invasions_of_Japan",
+     "note": "About 23,000 men and 900 ships, then over 140,000 on some 4,400 ships in the records."
+    },
+    {
+     "claim": "A stone wall along the shore, then a typhoon wrecked the ships",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mongol_invasions_of_Japan",
+     "note": "August 14 to 15, 1281."
+    },
+    {
+     "claim": "Wrong choices: sudden death; angry sea; dragon's breath",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kamikaze_(typhoon)",
+     "note": "The two characters are 'god' and 'wind'."
+    },
+    {
+     "claim": "Context: the Japanese believed that heaven sent the storm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mongol_invasions_of_Japan",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 140,000 men, a number that historians doubt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mongol_invasions_of_Japan",
+     "note": "Conlan and others call the figures inflated."
+    },
+    {
+     "claim": "Context: first foreigner to rule all China; named the dynasty Yuan; never took Japan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kublai_Khan",
+     "note": "'the first foreign emperor to govern the entire territory'; Yuan proclaimed 1271."
+    }
+   ]
+  },
+  "4db07d6572": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: China, the land of his birth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rabban_Bar_Sauma",
+     "note": "'c. 1220 in or near modern-day Beijing.' Grokipedia: Zhongdu."
+    },
+    {
+     "claim": "Philip IV stood up to greet him",
+     "result": "ok",
+     "source": "https://depts.washington.edu/silkroad/texts/sauma.html",
+     "note": "'the king stood up before him and paid him honour.'"
+    },
+    {
+     "claim": "He came to Paris in 1287",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1287",
+     "note": "'September: Rabban Bar Sauma arrives in Paris, and is received in an audience by King Philip IV.' Grokipedia says 'late 1287 or early 1288', but it also has him with Edward I in Gascony, after Paris, in October 1287, and Wikipedia has him winter in Genoa in 1287-88. 1287 stands."
+    },
+    {
+     "claim": "Message from Arghun, the Mongol ruler of Persia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rabban_Bar_Sauma",
+     "note": ""
+    },
+    {
+     "claim": "About twelve years earlier he had left to pray at Jerusalem",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rabban_Bar_Sauma",
+     "note": "About 1275, at about 55; National Geographic also says 1275."
+    },
+    {
+     "claim": "Wrong choices: Egypt, Greece, India",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rabban_Bar_Sauma",
+     "note": "Not born in any of them."
+    },
+    {
+     "claim": "Context: Christian family; war kept him from Jerusalem",
+     "result": "ok",
+     "source": "https://depts.washington.edu/silkroad/texts/sauma.html",
+     "note": "His father is called 'a believer'."
+    },
+    {
+     "claim": "Context: sent to ask for help to take Jerusalem; no army came",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rabban_Bar_Sauma",
+     "note": ""
+    },
+    {
+     "claim": "Context: Marco Polo went from Venice to China in the same years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Marco_Polo",
+     "note": "Left Venice in 1271, home in 1295."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong and no wrong choice is defensible. One stem to mend (9817a88f70): the war in China was left to Muqali in 1216-17, before the caravan of 1218, not 'a year later'. Optional: 'more than thirty years later' for Juvayni (80d3900398). For the card: say 'bow', never 'kneel', of the khan's holy men (fa9ccabca2); the count at Merv is Juvayni's, and Ibn al-Athir gives about 700,000."
+}
