@@ -546,3 +546,11 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   answer on the wounded begins 'Certainly not.', and Chester's quotation runs to its end. ADD the famine of
   1876-78 (R1) as the eleventh if the judge finds its key fair, with Lytton named and the dead as a range with
   owners; the Raj's own famine should not be missing from a unit that keeps the Company's.
+- `the-first-world-war`, after the fact-check: take its mends. Verdun's plans to pull back are of February 1916; Haan
+  refused one of his own officers; the 61 dead are the whole division's and nobody is said to have died for
+  the baths; Zimmermann's offer held only if America came into the war; Colonel Hayward asked for a place in the
+  parade and was told no; the Court threw out that part of the law; 70 to 99 died on the Leviathan. The price
+  question stands as the explanation: new money made by the central bank, with Rothbard's reckoning and the
+  growth of government in Higgs's words. 'Most of the shells' stands. An eleventh from the reserve if the
+  judge finds one fair: the Christmas truce (R1, mended) or the munition women (R2), since the unit has only
+  one question of life.
