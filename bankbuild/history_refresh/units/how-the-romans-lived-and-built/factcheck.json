@@ -1,0 +1,493 @@
+{
+ "unit": "how-the-romans-lived-and-built",
+ "questions": {
+  "73ef9684eb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the special powder was volcanic ash (pozzolana)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roman_concrete",
+     "note": "Quicklime, volcanic ash from the Bay of Pozzuoli, water and broken stone or brick; it hardened in water."
+    },
+    {
+     "claim": "Wrong choices: marble dust, oak ash, sea salt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roman_concrete",
+     "note": "None is named as the powder; the shipments to Caesarea were pozzolana."
+    },
+    {
+     "claim": "Herod had shiploads brought from Italy to Caesarea, in today's Israel, about 20 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caesarea_Maritima",
+     "note": "Jetties built 22 to 15 BC; over 24,000 cubic meters from Puteoli (Pozzuoli), at least 44 shiploads of 400 tons."
+    },
+    {
+     "claim": "The ash came from the shores of the Bay of Naples, near Vesuvius",
+     "result": "ok",
+     "source": "https://lexundria.com/vitr/2.6/mg",
+     "note": "Vitruvius 2.6.1: found near Baiae and in the towns round about Mt. Vesuvius. The ROMACONS harbor cores match the same districts."
+    },
+    {
+     "claim": "Quotation: Vitruvius wrote that the powder gave \"astonishing results\"",
+     "result": "ok",
+     "source": "https://lexundria.com/vitr/2.6/mg",
+     "note": "Morgan's translation: 'a kind of powder which from natural causes produces astonishing results.'"
+    }
+   ]
+  },
+  "9cd1a4beec": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Pantheon, a round hall finished under Hadrian about 1,900 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+     "note": "Probably dedicated about AD 126. Grokipedia: about 118 to 128, perhaps begun under Trajan; 'Hadrian's builders finished' is right."
+    },
+    {
+     "claim": "No other dome of concrete without steel is as wide",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pantheon,_Rome",
+     "note": "Still the world's largest unreinforced concrete dome."
+    },
+    {
+     "claim": "The hole at the top lets in sun and rain; drains in the floor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+     "note": "The oculus was never covered; the floor has drains."
+    },
+    {
+     "claim": "About 142 feet across; made a church by a pope in AD 609, and still one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+     "note": "43.3 m (142 ft); Boniface IV, May 13, 609."
+    },
+    {
+     "claim": "Wrong choice: the Parthenon, a much older temple in Athens with no dome",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Parthenon",
+     "note": "Begun 447 BC; its roof was a sloping one."
+    },
+    {
+     "claim": "Wrong choice: Hagia Sophia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+     "note": "Finished in 537 under Justinian; dome about 33 m."
+    },
+    {
+     "claim": "Wrong choice: the Colosseum",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colosseum",
+     "note": "Begun by Vespasian, finished by Titus in AD 80; only a cloth awning."
+    }
+   ]
+  },
+  "4900d4a28e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: most of the channels ran under the ground",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roman_aqueduct",
+     "note": "Most conduits were buried. Grokipedia: over 80 to 90 percent of the length."
+    },
+    {
+     "claim": "Wrong choice: on top of tall arches",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roman_aqueduct",
+     "note": "Only about 47 km of 780 to 800 km stood above ground."
+    },
+    {
+     "claim": "Wrong choices: beside the paved roads, along the Tiber",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aqua_Marcia",
+     "note": "Some arches ran beside the Via Latina for about 9 km, but not most of the channels."
+    },
+    {
+     "claim": "Eleven aqueducts; the longest over 50 miles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aqua_Marcia",
+     "note": "The Aqua Marcia, 91 km (57 miles), the longest of the eleven."
+    },
+    {
+     "claim": "The water ran downhill the whole way",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roman_aqueduct",
+     "note": "Gravity alone, down a slight overall slope."
+    },
+    {
+     "claim": "Nearly 500 miles in all, about 30 above the ground",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roman_aqueduct",
+     "note": "780 to 800 km (485 to 497 miles); about 47 km (29 miles) above ground. Grokipedia repeats an older total of 315 miles; the modern estimate is the one used here."
+    },
+    {
+     "claim": "Buried channels were cleaner and harder for an enemy to cut",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roman_aqueduct",
+     "note": "Buried 'to protect against contamination and sabotage.'"
+    },
+    {
+     "claim": "The tall arches carried the water across valleys",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roman_aqueduct",
+     "note": "True. Optional polish: near Rome most arches crossed low, flat ground (Frontinus on the Marcia), so 'across valleys and low ground' is fuller."
+    }
+   ]
+  },
+  "3ac78cd9fa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: first needed to send soldiers to a war",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Appian_Way",
+     "note": "Built mainly to move troops and supplies to Capua in the Second Samnite War."
+    },
+    {
+     "claim": "Wrong choices: marble, a temple, letters to Greece",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Appian_Way",
+     "note": "No source gives any of these as the first purpose; the road reached the port for Greece only later."
+    },
+    {
+     "claim": "Appius Claudius, a high official, began it in 312 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Appian_Way",
+     "note": "He was censor in 312 BC."
+    },
+    {
+     "claim": "South about 120 miles, over hills and marshes, as straight as could be",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Appian_Way",
+     "note": "Rome to Capua, 132 Roman miles (about 195 km, 121 miles); straight through the Alban Hills and over the Pontine Marshes."
+    },
+    {
+     "claim": "War with the Samnites, a mountain people to the south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samnite_Wars",
+     "note": "Second Samnite War, 326 to 304 BC; they lived in the Apennines south of Rome."
+    },
+    {
+     "claim": "More than 50,000 miles of road paved with stone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roman_roads",
+     "note": "Over 80,500 km (50,000 miles) of more than 400,000 km."
+    }
+   ]
+  },
+  "a81a690235": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the wedge stones of the arches press on each other",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aqueduct_of_Segovia",
+     "note": "Stacked by gravity, with self-supporting arches; the arch works by compression (Wikipedia, Arch)."
+    },
+    {
+     "claim": "Wrong choices: iron pins, melted lead, wooden beams",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aqueduct_of_Segovia",
+     "note": "'Devoid of cement or metal clamps.' No source found mentions lead or beams."
+    },
+    {
+     "claim": "93 feet high, about 1,900 years old",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aqueduct_of_Segovia",
+     "note": "28.5 m (93 ft 6 in); the evidence of 2016 points to the early 100s AD. The American Society of Civil Engineers: over 28 m above the plaza."
+    },
+    {
+     "claim": "More than 20,000 blocks of granite, no mortar",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aqueduct_of_Segovia",
+     "note": "About 20,400; the American Society of Civil Engineers says over 24,000. 'More than 20,000' holds for both."
+    },
+    {
+     "claim": "Carried water until 1973",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aqueduct_of_Segovia",
+     "note": "English and Spanish Wikipedia and Grokipedia agree; one search extract of an older English version said the mid-1800s. In its last years the water ran in a pipe."
+    },
+    {
+     "claim": "It still stands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aqueduct_of_Segovia",
+     "note": "True; note that 36 arches broken in 1072 were rebuilt in the 1400s."
+    },
+    {
+     "claim": "Other peoples knew the arch before; Romans first used it widely",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arch",
+     "note": "Known in the ancient Near East but seldom used; common only after the Romans took it up."
+    },
+    {
+     "claim": "The Colosseum's outer wall held about 300 tons of iron clamps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colosseum",
+     "note": "Set without mortar and held by 300 tons of iron clamps."
+    }
+   ]
+  },
+  "52fa749e8c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the rooms at the top cost the least",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Insula_(building)",
+     "note": "'The uppermost floors of insulae were the least desirable, and thus the cheapest to rent.' Grokipedia agrees."
+    },
+    {
+     "claim": "Wrong choices: behind the shops, middle floors, around the courtyard",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insula_(building)",
+     "note": "Lower floors cost more. Shopkeepers' families often lived behind or over the shop, but no source calls those rooms the cheapest."
+    },
+    {
+     "claim": "Most people in Rome rented in apartment houses",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Insula_(building)",
+     "note": "Insulae housed most of the city's people."
+    },
+    {
+     "claim": "Many were four, five or six floors high, with shops on the street",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insula_(building)",
+     "note": "Four or five in one passage, up to seven or eight in others; shops on the ground floor."
+    },
+    {
+     "claim": "Top rooms were smallest; most tenants carried water up from a fountain",
+     "result": "ok",
+     "source": "https://www.historyskills.com/classroom/year-7/insulae/",
+     "note": "Read through search extracts: upper floors had no plumbing and relied on public fountains. Some blocks at Ostia may have had piped water, so 'most' is right."
+    },
+    {
+     "claim": "Juvenal: the last to burn was the man under the roof tiles",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/ancient/juvenal3.asp",
+     "note": "'He will be the last to be burnt whom a single tile protects from the rain.' A fair paraphrase, not in quotation marks."
+    }
+   ]
+  },
+  "7cb870fd82": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the tag says that the wearer has run away and must be held",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zoninus_collar",
+     "note": "'I have run away; hold me.'"
+    },
+    {
+     "claim": "Wrong choices: for sale, freed, a thief",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zoninus_collar",
+     "note": "None is on the tag. A slave for sale wore a written tablet, not this collar."
+    },
+    {
+     "claim": "Roman owners LOCKED iron collars around the necks",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Zoninus_collar",
+     "note": "The verb is loose. This collar had no lock: it was 'riveted closed around the neck with a single hammered rivet', and Grokipedia says that the collars were riveted. Fix: 'Roman owners riveted iron collars around the necks of some of their slaves' (or 'fastened')."
+    },
+    {
+     "claim": "About 45 collars survive; this one is about 1,600 years old, in a museum in Rome, with a bronze tag",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zoninus_collar",
+     "note": "Approximately 45; 4th or 5th century AD; Museo Nazionale Romano; iron ring, bronze tag."
+    },
+    {
+     "claim": "Quotation: the tag's words",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zoninus_collar",
+     "note": "Word for word the published translation."
+    },
+    {
+     "claim": "About one in ten in the empire, two or three in ten in Italy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Slavery_in_ancient_Rome",
+     "note": "10 to 15 percent and 20 to 30 percent; Wikipedia gives the same ranges and calls them unproven, so 'historians guess' is fair."
+    },
+    {
+     "claim": "Most were captured in war or born to a slave mother",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Slavery_in_ancient_Rome",
+     "note": "The two main sources; which came first changed over time."
+    }
+   ]
+  },
+  "d4d7777fc9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Romans made a freed slave a citizen",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/books/rome-an-empire-of-many-nations/imperial-senate/CAD022135E6C8973A596219F2DA9389D",
+     "note": "Philip: 'the Romans, who receive into their citizen body even their slaves when they free them' (IG IX 2, 517, Burstein)."
+    },
+    {
+     "claim": "Philip V of Macedon wrote to a Greek city about 215 BC, holding up the Romans",
+     "result": "ok",
+     "source": "https://columbia.edu/itc/classics/bagnall/3995/readings/b-d2-1d.htm",
+     "note": "Larissa; 215 BC in this edition, 217 to 214 in others. Read through search extracts (the page refuses the fetch tool)."
+    },
+    {
+     "claim": "Wrong choices: soldier, small farm, sent home",
+     "result": "ok",
+     "source": "https://columbia.edu/itc/classics/bagnall/3995/readings/b-d2-1d.htm",
+     "note": "Philip names citizenship, a share in offices and Rome's colonies, none of these."
+    },
+    {
+     "claim": "Freed in the proper legal way by a citizen, he became a citizen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Slavery_in_ancient_Rome",
+     "note": "Formal methods 'conferred full Roman citizenship'; informal ones did not, as the context allows."
+    },
+    {
+     "claim": "He could vote but not hold high office; his later children had full rights",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ancient_Roman_freedmen",
+     "note": "Freedmen could vote and could not run for office; their freeborn children had full citizenship."
+    },
+    {
+     "claim": "In Athens a freed slave stayed an outsider",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Metic",
+     "note": "He became a metic; citizenship was very rarely granted to metics."
+    }
+   ]
+  },
+  "dc349e3eaf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: better to let a guilty man go free than to punish an innocent one",
+     "result": "ok",
+     "source": "https://droitromain.univ-grenoble-alpes.fr/Anglica/D48_Scott.htm",
+     "note": "Digest 48.19.5: 'It is better to permit the crime of a guilty person to go unpunished than to condemn one who is innocent.'"
+    },
+    {
+     "claim": "Trajan wrote that no one should be convicted on suspicion",
+     "result": "ok",
+     "source": "https://droitromain.univ-grenoble-alpes.fr/Anglica/D48_Scott.htm",
+     "note": "The same passage, in Ulpian, to Assiduus Severus."
+    },
+    {
+     "claim": "Wrong choices: an oath, exile, holding him until he confessed",
+     "result": "ok",
+     "source": "https://droitromain.univ-grenoble-alpes.fr/Anglica/D48_Scott.htm",
+     "note": "None is in the passage."
+    },
+    {
+     "claim": "The accuser had to prove the charge; the modern rule has roots in it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Presumption_of_innocence",
+     "note": "Digest 22.3.2, from Paulus: 'Proof lies on him who asserts, not on him who denies.'"
+    },
+    {
+     "claim": "Judges could have slaves tortured to make them talk",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slavery_in_ancient_Rome",
+     "note": "'The judicial torture of slaves was standard practice.'"
+    }
+   ]
+  },
+  "56a978b08d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Dio said that Caracalla wanted more money from taxes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Constitutio_Antoniniana",
+     "note": "'Nominally he was honoring them, but his real purpose was to increase his revenues.'"
+    },
+    {
+     "claim": "Wrong choices: soldiers, builders for his baths, friends in the Senate",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Constitutio_Antoniniana",
+     "note": "Modern historians also propose recruits for the legions, but the stem asks only what Dio said."
+    },
+    {
+     "claim": "AD 212; nearly every free person",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constitutio_Antoniniana",
+     "note": "Nearly all free inhabitants; the dediticii were left out."
+    },
+    {
+     "claim": "Caracalla said that he did it to thank the gods",
+     "result": "ok",
+     "source": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Antoniniana_johnson.html",
+     "note": "The papyrus: to 'render thanks to the immortal gods' for saving him from danger."
+    },
+    {
+     "claim": "Dio was a senator of the time and thought him a bad emperor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constitutio_Antoniniana",
+     "note": "A senator under Caracalla; scholars call him hostile to the emperor."
+    },
+    {
+     "claim": "Citizens paid some taxes that foreigners did not",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Constitutio_Antoniniana",
+     "note": "'Aliens did not have to pay most of these taxes.'"
+    },
+    {
+     "claim": "Before that, twenty-five years in the helper troops earned citizenship",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Auxilia",
+     "note": "The term was fixed under Claudius."
+    }
+   ]
+  },
+  "a43ebdb2d1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he stayed to do the work his uncle had set him",
+     "result": "ok",
+     "source": "https://www.yorku.ca/pswarney/2100/pliny-6-16-20.htm",
+     "note": "Letters 6.16: 'I preferred to study'; his uncle had set him a writing exercise. 'Homework' is a fair child's word."
+    },
+    {
+     "claim": "Wrong choices: fear of the sea, a fever, ships to guard",
+     "result": "ok",
+     "source": "https://www.yorku.ca/pswarney/2100/pliny-6-16-20.htm",
+     "note": "He gives none of these; the fleet was his uncle's duty."
+    },
+    {
+     "claim": "He was seventeen in AD 79",
+     "result": "ok",
+     "source": "https://www.yorku.ca/pswarney/2100/pliny-6-16-20.htm",
+     "note": "'I was seventeen at the time' (6.20)."
+    },
+    {
+     "claim": "His uncle commanded the fleet and was going for a closer look",
+     "result": "ok",
+     "source": "https://www.yorku.ca/pswarney/2100/pliny-6-16-20.htm",
+     "note": "'At Misenum in his capacity as commander of the fleet'; the trip began as 'a quest for knowledge.'"
+    },
+    {
+     "claim": "The only eyewitness account that we have",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD",
+     "note": "The two letters are the only surviving eyewitness account."
+    },
+    {
+     "claim": "A call for help came; he took warships and died on the shore",
+     "result": "ok",
+     "source": "https://www.yorku.ca/pswarney/2100/pliny-6-16-20.htm",
+     "note": "Rectina's plea; he launched the quadriremes; died on the shore at Stabiae."
+    },
+    {
+     "claim": "Two letters to Tacitus about twenty-five years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD",
+     "note": "About AD 106 to 107."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No false key and no wrong choice that is also right. One word to mend: 'locked' in the slave collar stem (riveted). Optional polish: the aqueduct context could say 'across valleys and low ground'. The Columbia page with Philip's letter and the History Skills page were read only through search extracts; Thayer's Cassius Dio did not load, so Dio's words were checked in the translation that Wikipedia quotes."
+}

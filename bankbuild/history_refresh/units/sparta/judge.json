@@ -1,0 +1,99 @@
+{
+ "unit": "sparta",
+ "questions": {
+  "2a1a966f50": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "Why every Spartan was a soldier for life is the heart of the topic, and neither the stem nor the context says it. The two facts only stand side by side.",
+     "fix": "Add to the context: 'Fear that they would rise is one reason why Sparta kept every citizen a soldier.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Always lying in wait for the Spartans to have bad luck' is hard to read aloud.",
+     "fix": "'... wrote that one people was always waiting for the Spartans to have bad luck.'"
+    }
+   ]
+  },
+  "720593c41a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The last sentence carries three things at once (the deed, the time and the source).",
+     "fix": "'The Greek writer Plutarch tells what the ephors did to the helots as soon as they took office. What was it?'"
+    }
+   ]
+  },
+  "7b708acd4f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice that begins 'There were' and not 'They', and 'A Spartan king led the army to war' makes 'at least sixty' hard to believe.",
+     "fix": "Key 'They always ruled two at a time'. Swap the sixty for 'They were picked by the council of old men' (check)."
+    }
+   ]
+  },
+  "1253de5290": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "96fce79f40": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'In a play from Athens an old king scolds them for it' is not what happens. In Euripides's Andromache old Peleus complains of the girls to Menelaus, King of Sparta; no girl is there to be scolded (see factcheck.json).",
+     "fix": "'Girls in Sparta ran races and wrestled, and in a play by Euripides of Athens an old king complains about it.' Mend F19 to match."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'the Greek writers say, not to fight' is wrong. One saying in Plutarch has the women trained so that they could fight for their children and country if they had to (see factcheck.json).",
+     "fix": "'Women could not vote, hold office or serve in the army in either city. Spartan girls trained above all to become strong mothers, the Greek writers say.' Mend F18 to match."
+    }
+   ]
+  },
+  "42955e3ae3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'Never' is the nearest of the wrong choices: Plutarch has the Spartans answer another of Philip's letters with a large 'No' (see factcheck.json).",
+     "fix": "Swap it for 'Enough', or leave it: the stem names the threat, and the answer to that threat is 'If'."
+    }
+   ]
+  },
+  "eb8046db94": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The key says too much. Epaminondas freed the helots of Messenia; those of Laconia, Sparta's own land, went on farming for Sparta (F29 and factcheck.json).",
+     "fix": "Key 'He freed many of the people who grew its food'. Add to the context: 'The helots of Laconia, Sparta's own land, were not freed.' The card must keep the same limit."
+    }
+   ]
+  },
+  "62fc20d7fb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the plain reply to the stem. People see ruins and do not believe the city was strong, so the ruins must be plain and small. The other three do not fit: tents that 'leave no trace' leave no ruins to see, burned temples do not come from a city 'left empty', and wooden walls would mislead no one about temples or houses.",
+     "fix": "Give the villages in the stem and ask for the other half of what he wrote, which is the lesson about ruins: 'Thucydides, an Athenian, lived when Sparta had the strongest army in Greece. Yet Sparta was only a group of plain villages, he wrote, and people who saw its ruins long afterward would not believe how strong it had been. What did he say that the ruins of his own city, Athens, would do?' Key 'Make it look twice as strong as it was'. Wrong choices: 'Show truly how strong it had been', 'Make it look weaker than it was', 'Look much the same as those of Sparta' (check each against 1.10). F26 covers it. The context keeps the Parthenon, the missing wall and the wall of men."
+    }
+   ]
+  }
+ },
+ "unit_notes": "A clear, plain unit, told by Sparta's own rules, with the helots' bondage stated by whom and no admiration printed. The core is asked: the helots, the yearly war on them, the two kings, the boys' training, the women's land, and the fall after Leuctra. Three questions need work: a key that says too much (eb8046db94), two wrong details about the girls (96fce79f40) and one tell (62fc20d7fb). The helots stand in three of the eight questions, and rightly, since each keys a different fact (who they were, the war, who freed them). No key is used twice, no plain date is keyed, and T1's facts (the boys leaving home at seven, the 300) are not asked again. Philosophy T1 8750595bc8 says in its stem that the ephors were five officials chosen each year; here that is setting too. The council of elders and the common tables are at most in a context, so the card should tell both, with Athens and Sparta side by side, which is the standard itself (California 6.4.6)."
+}

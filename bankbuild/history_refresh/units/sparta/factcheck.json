@@ -1,0 +1,376 @@
+{
+ "unit": "sparta",
+ "questions": {
+  "2a1a966f50": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Aristotle wrote that the helots were always lying in wait for the Spartans' misfortunes",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/politics.2.two.html",
+     "note": "Politics 2.9: 'the Helots ... for whose misfortunes they are always lying in wait.'"
+    },
+    {
+     "claim": "Wrong choice: Argos",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/politics.2.two.html",
+     "note": "Aristotle names the Argives in the same passage only as enemies on the border. The words about lying in wait are of the helots alone, so the choice is wrong."
+    },
+    {
+     "claim": "Wrong choices: the Athenians, the Persians",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/politics.2.two.html",
+     "note": "Neither is named in the passage."
+    },
+    {
+     "claim": "Citizens were full-time soldiers, barred from farming, trade and crafts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sparta",
+     "note": "Also Xenophon, Constitution of the Lacedaemonians 7, and Plutarch, Lycurgus 24."
+    },
+    {
+     "claim": "The helots were conquered Greeks who far outnumbered the Spartans and grew the food",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Helots",
+     "note": "Seven helots to each Spartan at Plataea, by Herodotus."
+    },
+    {
+     "claim": "Earthquake about 464 BC; the rebels held a mountain for years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Helots",
+     "note": "464 BC, Mount Ithome, held out for nearly a decade, ended about 455 BC."
+    }
+   ]
+  },
+  "720593c41a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the ephors declared war on the helots as soon as they took office, as Plutarch tells it",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/lycurgus.html",
+     "note": "Lycurgus 28: 'the ephori, so soon as they were entered into their office, used to declare war against them.'"
+    },
+    {
+     "claim": "Sparta conquered Messenia, next door, and made its people helots who gave up a share of the harvest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Helots",
+     "note": "The usual figure is half; the draft rightly gives no number."
+    },
+    {
+     "claim": "Five ephors, new every year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sparta",
+     "note": "Five magistrates elected yearly, with no second term."
+    },
+    {
+     "claim": "Wrong choice: sold the weakest abroad",
+     "result": "ok",
+     "source": "https://www-current.chs.harvard.edu/chapter/chapter-4-nigel-m-kennell-agreste-genus-helots-in-hellenistic-laconia",
+     "note": "Strabo 8.5.4: helots could not be sold outside the borders."
+    },
+    {
+     "claim": "Wrong choices: set the oldest free; moved them to new farms",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/lycurgus.html",
+     "note": "No source gives either as a yearly act of the ephors."
+    },
+    {
+     "claim": "Context: Plutarch took it from Aristotle; the killing broke no law of the gods",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/lycurgus.html",
+     "note": "'without a breach of religion'."
+    },
+    {
+     "claim": "Context: officials sent young men with daggers to kill helots by night, Plutarch says",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Krypteia",
+     "note": "'the magistrates despatched privately some of the ablest of the young men'."
+    },
+    {
+     "claim": "Context: about 2,000 helots promised freedom, then secretly killed, by Thucydides",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_4",
+     "note": "4.80. The draft attributes it to him, as it should."
+    }
+   ]
+  },
+  "7b708acd4f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Sparta had two kings at a time",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sparta",
+     "note": "One Agiad, one Eurypontid. Cleomenes III (235-222 BC) put his own brother on the throne of the other family, but that is long after the 400s BC of the stem."
+    },
+    {
+     "claim": "Most Greek cities had given up kings by the 400s BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Basileus",
+     "note": "Exceptions named: Sparta, Macedon, the Molossians, Cyrene, Arcadian Orchomenus."
+    },
+    {
+     "claim": "A king led the army and made the offerings",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1178/1178-h/1178-h.htm",
+     "note": "Xenophon 15: 'the king shall offer in behalf of the state all public sacrifices', and 'shall take the lead' of her armies."
+    },
+    {
+     "claim": "Wrong choices: elected for one year (ephors); at least sixty (elders); drawn by lot",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sparta",
+     "note": "The kings were hereditary. The first two belong to other Spartan offices."
+    },
+    {
+     "claim": "Context: the twins and the oracle at Delphi",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Herodotus/history.6.vi.html",
+     "note": "Herodotus 6.52: the mother said that she did not know them apart; the oracle said, 'Let both be taken to be kings.' Told as a story, as it should be."
+    },
+    {
+     "claim": "Context: each king could check the other; ephors for one year; council over sixty",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sparta",
+     "note": "Plutarch: elders were chosen from men past sixty."
+    }
+   ]
+  },
+  "1253de5290": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the boys were expected to steal food",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1178/1178-h/1178-h.htm",
+     "note": "Xenophon 2: Lycurgus 'did give them permission to steal ... in the effort to alleviate their hunger.'"
+    },
+    {
+     "claim": "They were given too little on purpose",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/lycurgus.html",
+     "note": "Plutarch: the short allowance was 'so contrived on purpose'."
+    },
+    {
+     "claim": "Wrong choices: hunting, growing, begging",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1178/1178-h/1178-h.htm",
+     "note": "Xenophon gives hunting to grown men, not to the boys. Neither writer names growing or begging."
+    },
+    {
+     "claim": "Context: gardens and dining halls; whipped for stealing badly",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/lycurgus.html",
+     "note": "'creeping into the gardens'; 'whipped without mercy, for thieving so ill and awkwardly'."
+    },
+    {
+     "claim": "Context: meant to make the boys clever and ready for war, by Xenophon",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1178/1178-h/1178-h.htm",
+     "note": "'craftier and more inventive in getting in supplies', and warlike."
+    }
+   ]
+  },
+  "96fce79f40": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a Spartan woman could hold land of her own and an Athenian woman could not",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Women_in_ancient_Sparta",
+     "note": "Wikipedia, Women in Classical Athens: 'there is no evidence that Athenian women owned land'."
+    },
+    {
+     "claim": "Wrong choices: vote, army, judge",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Women_in_ancient_Sparta",
+     "note": "The assembly and council were for men only, and women did not serve in the army."
+    },
+    {
+     "claim": "Girls ran races and wrestled",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/lycurgus.html",
+     "note": "Also Xenophon 1.4 for the races and contests of strength."
+    },
+    {
+     "claim": "'an old king scolds them for it' in a play from Athens",
+     "result": "uncertain",
+     "source": "https://classics.mit.edu/Euripides/andromache.html",
+     "note": "Euripides, Andromache: old King Peleus says it to Menelaus, King of Sparta; the girls are not there to be scolded. Fix: 'in a play by Euripides of Athens an old king complains of it.'"
+    },
+    {
+     "claim": "Context: women held nearly two-fifths of Sparta's land, Aristotle complained",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/politics.2.two.html",
+     "note": "'nearly two-fifths of the whole country are held by women'."
+    },
+    {
+     "claim": "Context: in Athens a father or husband acted for a woman in property and law",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Women_in_Classical_Athens",
+     "note": "Her kyrios."
+    },
+    {
+     "claim": "Context: 'Spartan girls trained to be strong mothers, the Greek writers say, not to fight.'",
+     "result": "error",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg082/perseus-eng3/53.2-53.16",
+     "note": "The writers do not all say 'not to fight'. In Plutarch's Sayings of Spartans (Moralia 227d) Lycurgus gives strong children and easier childbirth, and adds that, 'if the need arise', the women might 'be able to fight for themselves, their children, and their country.' True: the main aim the writers give is strong mothers, and women did not serve in the army. Fix: 'Women could not vote, hold office or serve in the army in either city. Spartan girls trained above all to become strong mothers, the Greek writers say.' The same wording in F18 needs the same care."
+    }
+   ]
+  },
+  "42955e3ae3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Spartans answered 'If'",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg101/perseus-eng3/16-19",
+     "note": "Plutarch, On Talkativeness 17: 'If I invade Laconia, I shall turn you out.' They wrote back, 'If.'"
+    },
+    {
+     "claim": "Wrong choices: 'Come', 'Never', 'Why'",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg101/perseus-eng3/16-19",
+     "note": "None is the answer to this threat. Later in the same essay the Spartans answer another letter of Philip's, asking to be let into the city, with a large 'No'. The stem names the threat, so 'Never' is still wrong, but it is the nearest of the three."
+    },
+    {
+     "claim": "Philip was Alexander's father and was making himself master of Greece",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Laconic_phrase",
+     "note": ""
+    },
+    {
+     "claim": "Context: the letter began 'If I invade Laconia'",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg101/perseus-eng3/16-19",
+     "note": "The words match the Loeb translation."
+    },
+    {
+     "claim": "Context: laconic comes from Laconia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Laconic_phrase",
+     "note": ""
+    },
+    {
+     "claim": "Context: Philip marched into Laconia in 338 BC and never took Sparta",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sparta",
+     "note": "He 'invaded and devastated much of Laconia ... though he did not seize Sparta itself.'"
+    }
+   ]
+  },
+  "eb8046db94": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: 'He freed the people who grew its food'",
+     "result": "error",
+     "source": "https://www-current.chs.harvard.edu/chapter/chapter-4-nigel-m-kennell-agreste-genus-helots-in-hellenistic-laconia",
+     "note": "Too wide. He freed the helots of Messenia only. The helots of Laconia, about half of them, went on farming for Sparta: Kennell says that they 'remained under Spartan domination for centuries more', and Livius says that they were freed later, by Cleomenes III and Nabis. Fix the key: 'He freed many of the people who grew its food'. Add to the context: 'The helots of Laconia, Sparta's own land, were not freed.' (The writer's own F29 says so.)"
+    },
+    {
+     "claim": "He freed the helots of Messenia after Leuctra, in the winter of 370-369 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epaminondas",
+     "note": "Also Livius and Wikipedia."
+    },
+    {
+     "claim": "Epaminondas of Thebes beat Sparta at Leuctra in 371 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Leuctra",
+     "note": "July 371 BC."
+    },
+    {
+     "claim": "Sparta was never a great power again",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Leuctra",
+     "note": "Reduced to 'a mere Peloponnesian squabbler'."
+    },
+    {
+     "claim": "Wrong choices: burned Sparta; gave poor citizens the vote; took its king to Thebes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Epaminondas",
+     "note": "The Thebans did not try to take the city. King Cleombrotus died at Leuctra; no king was carried off. No source read here has a vote for the poor."
+    },
+    {
+     "claim": "Context: forced to farm for more than 200 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Epaminondas",
+     "note": "'some 230 years' from the Second Messenian War; longer from the first."
+    },
+    {
+     "claim": "Context: he built them a city with strong walls",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Messene",
+     "note": "Messene, 369 BC; a circuit wall of about 9 km."
+    },
+    {
+     "claim": "Context: Sparta lost about a third of its land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epaminondas",
+     "note": "'approximately one-third of its territory'. Wikipedia on Leuctra says half within ten years, counting later losses."
+    },
+    {
+     "claim": "Context: fewer than 1,000 citizens, Aristotle wrote",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/politics.2.two.html",
+     "note": "'the whole number of Spartan citizens fell below 1000'."
+    },
+    {
+     "claim": "Context: he never took the city itself",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Epaminondas",
+     "note": "He attacked it in 362 BC, found it ready for him and withdrew."
+    }
+   ]
+  },
+  "62fc20d7fb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a group of plain villages with no grand temples",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.1.first.html",
+     "note": "1.10: not 'adorned with magnificent temples and public edifices', but 'composed of villages after the old fashion of Hellas'."
+    },
+    {
+     "claim": "Stem: later people would not believe Sparta's strength from its ruins",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.1.first.html",
+     "note": "'if Lacedaemon were to become desolate'."
+    },
+    {
+     "claim": "Wrong choices: a camp of tents; temples burned by enemies; high wooden walls",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.1.first.html",
+     "note": "Thucydides says none of these, and Sparta had no wall in his day."
+    },
+    {
+     "claim": "Context: Athens would look twice as strong as it was",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.1.first.html",
+     "note": "'twice as great as it is'."
+    },
+    {
+     "claim": "Context: little showed above the ground until the digs of the 20th century",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sparta",
+     "note": "Digs from 1906."
+    },
+    {
+     "claim": "Context: no wall for centuries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sparta",
+     "note": "A wall was built in stages from the 4th to the 2nd century BC."
+    },
+    {
+     "claim": "Context: a wall of men and not of brick",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/lycurgus.html",
+     "note": "Plutarch gives it as Lycurgus's answer to the Spartans. The draft does not put it in quotation marks."
+    }
+   ]
+  }
+ },
+ "unit_notes": "6 ok, 2 errors, both small to mend. The card must keep the same two limits: Epaminondas freed the helots of Messenia, not of Laconia; and the Greek writers give strong mothers as the main aim of the girls' training, not the only one. Plutarch's stories were written about AD 100; the drafts attribute them, as they should. Britannica and LacusCurtius could not be opened."
+}
