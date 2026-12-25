@@ -1,0 +1,92 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "f8386cebae": {
+   "fail": [],
+   "warn": [
+    "answer_collision: Answer collides with 4 other question(s); top match idx=125 jaccard=1.00"
+   ],
+   "info": [
+    "voice: too_long(107>85)"
+   ],
+   "flag": []
+  },
+  "d2e5f3900c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(103>85)"
+   ],
+   "flag": []
+  },
+  "6a80302758": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(78>70)"
+   ],
+   "flag": []
+  },
+  "a6d0ae598d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(145>85)"
+   ],
+   "flag": []
+  },
+  "3b0d489319": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(105>85)"
+   ],
+   "flag": []
+  },
+  "6fe98d57a4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(95>85)"
+   ],
+   "flag": []
+  },
+  "6a53aa9186": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(107>85)"
+   ],
+   "flag": []
+  },
+  "ed6ff2e8a9": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(90>85)"
+   ],
+   "flag": []
+  },
+  "90996c66f9": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(97>85)"
+   ],
+   "flag": [
+    "date_key: \"1914\" is an anchor date (keyed once in the whole bank; choices far apart)",
+    "a bare number answers a \"how much / what percentage\" stem (Wonder Pattern 4: key a named thing, or let the stem build the number)"
+   ]
+  },
+  "de667987f4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(94>85)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

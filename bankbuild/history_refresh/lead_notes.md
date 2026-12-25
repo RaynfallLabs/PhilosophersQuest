@@ -470,3 +470,18 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   light'; Farr's 26; 'in all' in the mines question; 'Whom did the law make pay' for Ireland; 'Local
   shopkeepers and tradesmen' at Peterloo). The three frames are told 'by one account', or built on Felkin's
   3,000 frames, as the judge finds better. R1 (Bristol's second minute hand) is usable, and good.
+- `haiti-and-latin-america-go-free`, after the judge: take the five rewrites (the king put to death as a rival; whom
+  Toussaint wanted in court; Blacks without the give-away clause; how long the debt lasted; 'He plows the
+  sea') and ADD San Martin's prince for Peru as the eleventh. Card, sourced in facts.md: the fever that
+  destroyed Leclerc's army, the caudillos, Morelos, and Toussaint's order to the field workers (R2, first
+  substitute, still to be fact-checked).
+- `the-industrial-revolution`, after the judge: take the seven rewrites (Felkin's 3,000 frames; who could still go
+  underground; who must bear Ireland's cost, with the taxpayers of the whole kingdom as its rival; the rule
+  that England broke, with 'the AVERAGE family lived no worse'), and ADD Bristol's second minute hand as the
+  eleventh. The economics stands whole in the context of the ninth: owners who risked their savings, people
+  who chose the work, and no planner. Card, sourced in facts.md: coal close to water, farms that fed more
+  people with fewer hands, steam that let a mill stand anywhere, the Reform Act of 1832 and the Factory Acts.
+- `ending-the-slave-trade`, after the judge: take the four rewrites (the lawful load of the Brookes; Equiano's proof;
+  Crowther, with the hard side of Freetown in the context; 'Apprentices'), and ADD Fox's sugar sum as the
+  eleventh. R6 is the first substitute. The card opens with this: slavery was as old as history, and hardly
+  anyone had thought that it could end. Card too: Rui Barbosa's answer, the women among the owners.
