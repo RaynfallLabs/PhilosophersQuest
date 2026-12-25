@@ -677,3 +677,5 @@ Take every mend as factcheck.json prints it.
 - GENEVA: 'broke the French', not 'won it'. SAIGON: 'Nobody knows how many died on the way', with the range and its owners. THE MOTHERS: fourteen women; the key 'Cloth diapers that babies had worn'; the navy's men as the doers.
 - RESERVES: R1 ('Food and medicine') and R2 are usable. R3 only with 'Artillery shells and crossfire' and a stem that says the report was false. R4 is out.
 - FOR THE JUDGE: say whether the unit tells plainly why America fought in Vietnam, when its troops went and when they left, and what the communists' orders did to the farms and shops of Vietnam and Cuba after they won. If not, name the context or the card line where each belongs.
+
+- FOR THE FINAL REPORT (another bank, not mine to change): the economics question `9e747a6858` says that Pol Pot announced "Year Zero". The phrase looks to be the French priest Francois Ponchaud's; the fact-check of mao-and-pol-pot is to settle it.
