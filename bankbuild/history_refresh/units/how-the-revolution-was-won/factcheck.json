@@ -1,0 +1,500 @@
+{
+ "unit": "how-the-revolution-was-won",
+ "questions": {
+  "fdf1ef38f3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the British had lost more than twice as many men, killed and wounded",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Bunker_Hill",
+     "note": "British returns: 1,054 (226 killed, 828 wounded). Americans about 450 (Grokipedia also prints 441), captured men included. That is about 2.3 to 1. Wikipedia and the American Battlefield Trust give the same two figures."
+    },
+    {
+     "claim": "Wrong choices: the Americans lost more than twice as many; about the same number; neither side more than a hundred",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Bunker_Hill",
+     "note": "All three are ruled out by the same count."
+    },
+    {
+     "claim": "The fort was dug in one night in June 1775; Howe attacked the next day; the Americans ran out of powder; the British held the hill",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Bunker_Hill",
+     "note": "Begun about 10 p.m. on June 16, attacked on June 17, taken at the third advance when the powder was gone. The redoubt was on Breed's Hill; 'a hill near Boston' is true."
+    },
+    {
+     "claim": "QUOTE: Nathanael Greene, 'sell them another hill at the same price'",
+     "result": "ok",
+     "source": "https://www.battlefields.org/learn/articles/battle-bunker-hill-success-too-dearly-bought",
+     "note": "Read on two full pages. Emerging Revolutionary War (https://emergingrevolutionarywar.org/a-dear-bought-victory/) has it longer, 'at the same price we did Bunker Hill', to the governor of Rhode Island. The words quoted are in both."
+    },
+    {
+     "claim": "Henry Knox, a Boston bookseller, brought some sixty tons of cannon from Fort Ticonderoga over the snow that winter; Dorchester Heights; the British left in March 1776",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Noble_train_of_artillery",
+     "note": "59 pieces, about 60 tons, December 1775 to late January 1776; the heights taken on the night of March 4; the British sailed on March 17."
+    }
+   ]
+  },
+  "fbd8b4bddd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "QUOTE: 'ten days more will put an end to the existence of our Army', to Congress, December 20, 1776",
+     "result": "ok",
+     "source": "https://archive.org/stream/writingsofgwash05washuoft/writingsofgwash05washuoft_djvu.txt",
+     "note": "Read on a full page (Ford's edition of the Writings, vol. 5). The letter is to the President of Congress, from the camp above Trenton Falls: Howe means to have Philadelphia, 'and in truth I do not see what is to prevent him, as ten days more will put an end to the existence of our army.' Ford prints 'army' with a small a; the capital is the manuscript's."
+    },
+    {
+     "claim": "KEY: most of his soldiers would be free to go home when the ten days were up",
+     "result": "ok",
+     "source": "https://archive.org/stream/writingsofgwash05washuoft/writingsofgwash05washuoft_djvu.txt",
+     "note": "Same volume. December 24, to Congress: he has no prospect of keeping them 'a moment longer than the last of this month', and will be left with 'fourteen to fifteen hundred effective men'. December 31, to Robert Morris: 'Tomorrow the Continental Troops are all at Liberty.' Grokipedia (Battle of Trenton) says 'Most enlistments' in one place and 'roughly half' in another; Washington's own count bears out 'most'."
+    },
+    {
+     "claim": "Wrong: the last of his flour and meat would run out",
+     "result": "ok",
+     "source": "https://archive.org/stream/writingsofgwash05washuoft/writingsofgwash05washuoft_djvu.txt",
+     "note": "The army was short of food and clothes, but the letter does not say that food would end in ten days. It speaks of provisions only as wasted by militia and as magazines to be laid in. Its complaint is 'short enlistments, and a mistaken dependence upon militia'."
+    },
+    {
+     "claim": "Wrong: Congress would vote on the king's offer of peace",
+     "result": "ok",
+     "source": "https://archive.org/stream/writingsofgwash05washuoft/writingsofgwash05washuoft_djvu.txt",
+     "note": "No peace offer appears in his letters of late December. The Howes' proclamation of November 30 offered pardon to single persons for sixty days (to late January) and was not before Congress. Grokipedia's Trenton page names no offer either."
+    },
+    {
+     "claim": "Wrong: the states would call their own men back home",
+     "result": "ok",
+     "source": "https://archive.org/stream/writingsofgwash05washuoft/writingsofgwash05washuoft_djvu.txt",
+     "note": "The men's own terms ended; no state recalled them."
+    },
+    {
+     "claim": "Two weeks after the letter he had won at Trenton and at Princeton; January 3; new men joined",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Princeton",
+     "note": "December 20 to January 3 is fourteen days. The page credits the victories with 'drawing new volunteers and encouraging re-enlistments'."
+    },
+    {
+     "claim": "He asked the men to stay six weeks for ten dollars, and about half of the New England men did",
+     "result": "ok",
+     "source": "https://archive.org/stream/writingsofgwash05washuoft/writingsofgwash05washuoft_djvu.txt",
+     "note": "January 1, 1777, to Congress: 'half or a greater proportion of those from the eastward have consented to stay six weeks on a bounty of ten dollars.'"
+    }
+   ]
+  },
+  "d49c0de268": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the news that reached Paris in December 1777 was that a British army had surrendered at Saratoga",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battles_of_Saratoga",
+     "note": "'News of the American victory arrived in Paris on December 4, 1777'; both treaties were signed in Paris on February 6, 1778."
+    },
+    {
+     "claim": "Wrong choices: Yorktown, the British driven out of Boston, the Hessians beaten at Trenton",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treaty_of_Alliance_(1778)",
+     "note": "Yorktown was in October 1781, Boston in March 1776, Trenton in December 1776. (Germantown is the one other battle that historians credit with moving France; keep it out of the choices.)"
+    },
+    {
+     "claim": "Beaumarchais the playwright ran a front company from 1776; the king put up money; guns and powder went in secret",
+     "result": "ok",
+     "source": "https://allthingsliberty.com/2017/09/americas-first-black-ops/",
+     "note": "Louis XVI approved on May 2, 1776; a million livres were paid on June 10; 'a front company, the Roderigue Hortalez et Compagnie'; 18,119 muskets and 1,180 barrels of powder came. Wikipedia's category line of 1775 is wrong by these documents."
+    },
+    {
+     "claim": "Burgoyne marched south from Canada and gave up nearly 6,000 men on October 17, 1777",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battles_of_Saratoga",
+     "note": "'nearly 6,000' in the page's opening, 5,800 and 6,300 lower down."
+    },
+    {
+     "claim": "French soldiers and ships were there when a second British army surrendered at Yorktown in 1781",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/France_in_the_American_Revolutionary_War",
+     "note": "Cornwallis surrendered on October 19, 1781."
+    }
+   ]
+  },
+  "a2a06f6d84": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: he had to tell them the reason for it",
+     "result": "ok",
+     "source": "https://artdiamondblog.com/archives/2009/03/post_508.html",
+     "note": "Read on a full page, which reprints the Wall Street Journal's review of Lockhart's life of him: 'You say to your soldier, \"Do this,\" and he doeth it', but 'I am obliged to say, \"This is the reason why you ought to do that,\" and then he does it.' The Smithsonian's article prints it too, 'to a Prussian friend' (seen in a search extract; the page refuses WebFetch). American Heritage says the same in its own words. I read pages 104 to 145 of Kapp's life of 1859 (Valley Forge) and the letter is not there. One site calls it a diary entry; the better sources say a letter."
+    },
+    {
+     "claim": "Wrong: a vote; their captain repeating it; a promise of something",
+     "result": "ok",
+     "source": "https://artdiamondblog.com/archives/2009/03/post_508.html",
+     "note": "None is in the letter."
+    },
+    {
+     "claim": "He drilled 'a hundred picked men' himself",
+     "result": "uncertain",
+     "source": "https://archive.org/stream/lifefrederickwi00kappgoog/lifefrederickwi00kappgoog_djvu.txt",
+     "note": "By von Steuben's own account it was 120: he began 'by drafting one hundred and twenty men from the line, whom I formed into a guard for the general-in-chief', 'made this guard my military school', and 'drilled them myself twice a day'. The Park Service and Wikipedia say 120, Grokipedia 100 to 120; American Heritage and ushistory.org say 100. Fix: 'He drilled some 120 picked men himself'."
+    },
+    {
+     "claim": "He swore at them in several languages, and they helped to teach the rest",
+     "result": "ok",
+     "source": "https://nps.gov/vafo/learn/historyculture/vonsteuben.htm",
+     "note": "'his use of profanity (in several different languages)'. The men he had taught passed the drill on (ushistory.org, Mount Vernon)."
+    },
+    {
+     "claim": "Once an officer in the army of Prussia; came to Valley Forge in February 1778",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Friedrich_Wilhelm_von_Steuben",
+     "note": "February 23, 1778; he had been a captain."
+    },
+    {
+     "claim": "Bayonet, Monmouth that June, the drill book used for decades",
+     "result": "ok",
+     "source": "https://nps.gov/vafo/learn/historyculture/vonsteuben.htm",
+     "note": "Monmouth was 'essentially a draw, but the Continental Army fought the British to a standstill'; the Blue Book was used until 1812 or 1814."
+    }
+   ]
+  },
+  "c1894b0089": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the stone honors Benedict Arnold",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/boot-monument.htm",
+     "note": "The Park Service says that it is his monument and that it 'does not mention Arnold by name'."
+    },
+    {
+     "claim": "What the stone says: 'the most brilliant soldier of the Continental Army'",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/boot-monument.htm",
+     "note": "Read on the full page: 'In memory of the most brilliant soldier of the Continental Army who was desperately wounded on this spot, the sally port of Burgoyne's great [western] redoubt 7th October 1777, winning for his countrymen the decisive battle of the American Revolution and for himself the rank of Major General.' It has a boot carved on it. It does not say 'leg'; the stem gives that in its own voice, which is right."
+    },
+    {
+     "claim": "Put up in 1887",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boot_Monument",
+     "note": "By John Watts de Peyster; the inscription begins 'Erected 1887'."
+    },
+    {
+     "claim": "Shot in the leg in October 1777 as he led an attack that helped to win",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Benedict_Arnold",
+     "note": "October 7, in the assault on Breymann's redoubt."
+    },
+    {
+     "claim": "Wrong: Charles Lee, Horatio Gates, Daniel Morgan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charles_Lee_(general)",
+     "note": "Lee was a prisoner of the British from December 1776 to the spring of 1778. (He gave Howe a plan while he was a prisoner, but he never held West Point.) Gates and Morgan were at Saratoga; neither was shot in the leg or turned traitor."
+    },
+    {
+     "claim": "West Point, 20,000 pounds, debts, rank; three militiamen, September 1780, the plans in André's stocking; André hanged",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Andr%C3%A9",
+     "note": "'hidden in his stocking' (Grokipedia says 'boot'; he wore both). Hanged on October 2, 1780. Grokipedia bears out the price and the debt."
+    },
+    {
+     "claim": "Arnold became a British general and led raids on Virginia and Connecticut",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Benedict_Arnold",
+     "note": "Brigadier general; Richmond in January 1781, New London in September 1781."
+    }
+   ]
+  },
+  "e0376fddbc": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: refuse it until he had destroyed their towns",
+     "result": "ok",
+     "source": "https://axidava.com/george-washingtons-orders-against-the-red-indians/",
+     "note": "Read on two pages that print the whole letter (the other is http://njbrepository.blogspot.com/2013/08/total-destruction-and-devastation.html): 'you will not by any means listen to any overture of peace before the total ruin of their settlements is effected'. Wikipedia quotes the same line."
+    },
+    {
+     "claim": "Wrong: 'Grant it to any nation that changed sides'",
+     "result": "uncertain",
+     "source": "http://njbrepository.blogspot.com/2013/08/total-destruction-and-devastation.html",
+     "note": "The same letter goes on to say what to do AFTER the ruin: if they then 'show a disposition for peace, I would have you to encourage it', on condition that they hand over 'some of the principal instigators of their past hostility' (Butler, Brant and the worst of the Tories); they might also be brought to surprise the British garrison of Niagara, and 'This may be demanded as a condition of our friendship.' That is close to peace for changing sides, so a careful reader could half defend this choice. Fix: make both of these choices plainly break the order, 'Grant it at once to any nation that changed sides' and 'Grant it at once to any nation that gave up its guns'. Do not put hostages, giving up Brant or Butler, taking Niagara, or leaving it to Congress in a wrong choice: all four are in the letter. The context could add: 'After that, he might make peace if they gave up their leaders.'"
+    },
+    {
+     "claim": "Wrong: 'Grant it to any nation that gave up its guns'",
+     "result": "ok",
+     "source": "https://axidava.com/george-washingtons-orders-against-the-red-indians/",
+     "note": "The letter never speaks of their giving up arms. Put 'at once' here as well, to match."
+    },
+    {
+     "claim": "Wrong: 'Refuse it until they had moved to Canada'",
+     "result": "ok",
+     "source": "https://axidava.com/george-washingtons-orders-against-the-red-indians/",
+     "note": "The letter does not name Canada or ask them to move."
+    },
+    {
+     "claim": "QUOTE: 'the total destruction and devastation of their settlements'",
+     "result": "ok",
+     "source": "https://sullivanclinton.com/period/texts/washington-letter/",
+     "note": "'The immediate objects are the total destruction and devastation of their settlements', May 31, 1779."
+    },
+    {
+     "claim": "The league split; most Oneida helped the Americans; Brant led many Mohawk and raided the frontier",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/the-six-nations-confederacy-during-the-american-revolution.htm",
+     "note": "The Oneida and Tuscarora gave the Americans 'major support'. Grokipedia (Joseph Brant) has his raids of 1778."
+    },
+    {
+     "claim": "Sullivan with about 4,000 men, summer of 1779",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/the-clinton-sullivan-campaign-of-1779.htm",
+     "note": "Four brigades 'totaling around 4,469 men' were set aside for it."
+    },
+    {
+     "claim": "'Loyalists and Seneca warriors had killed 32 settlers at Cherry Valley'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Cherry_Valley_massacre",
+     "note": "The count is 30 or 32. Wikipedia's Cherry Valley page and Lieutenant McKendry's journal, kept on the spot, say 30 inhabitants; Grokipedia says 'about 30' and, lower down, 32; the two Sullivan pages say 32. Fix: 'about 30 settlers'."
+    },
+    {
+     "claim": "About forty towns and 160,000 bushels of corn",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/the-clinton-sullivan-campaign-of-1779.htm",
+     "note": "'over forty villages' and 'at least 160,000 bushels'; Wikipedia, Grokipedia and HistoryNet say 40 and 160,000."
+    },
+    {
+     "claim": "More than 5,000 fled to Fort Niagara; hundreds died that winter of hunger, cold and sickness",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sullivan_Expedition",
+     "note": "5,036 on September 21, 1779 (the Park Service gives the same count); 'several hundred' dead by Calloway's estimate. The Sullivan-Clinton site says 'Literally hundreds died from exposure' and has the hunger and the want of medicine."
+    },
+    {
+     "claim": "Cornplanter told Washington in 1790 that his people called him the Town Destroyer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sullivan_Expedition",
+     "note": "'When your army entered the Country of the Six Nations, we called you the Town-destroyer.'"
+    }
+   ]
+  },
+  "4751e003a6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: he split it into two parts, against military custom, as his first move",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/battle-of-cowpens.htm",
+     "note": "'Against military custom, Greene, just two weeks into his command, split his army.' Grokipedia and Wikipedia agree."
+    },
+    {
+     "claim": "'He won none of the big battles that he fought in the Carolinas'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Eutaw_Springs",
+     "note": "True of Guilford Courthouse, Hobkirk's Hill and the siege of Ninety Six. Eutaw Springs (September 8, 1781) is disputed: the American Battlefield Trust calls it a 'British Victory', and Grokipedia and Wikipedia give the British the tactical win, but both sides claimed it, Greene wrote 'Victory was ours', and Congress congratulated him 'for his victory at Eutaw Springs'. Fix: 'He never won a clear victory in the big battles that he fought in the Carolinas.'"
+    },
+    {
+     "claim": "Wrong: he burned its wagons and tents",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Guilford_Court_House",
+     "note": "Cornwallis did that, at Ramsour's Mill on January 25, 1781: a real mix-up."
+    },
+    {
+     "claim": "Wrong: he led it straight at Cornwallis; he sent it home until spring",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nathanael_Greene",
+     "note": "Neither happened. He sent Morgan west and took the rest southeast."
+    },
+    {
+     "claim": "QUOTE: 'We fight, get beat, rise, and fight again'",
+     "result": "ok",
+     "source": "https://allthingsliberty.com/2014/03/favorite-quote/",
+     "note": "To the Chevalier de la Luzerne, April 28, 1781. The letter to Washington of May 1 has 'We fight get beat and fight again' (American Battlefield Trust)."
+    },
+    {
+     "claim": "Took over a beaten army in December 1780, too weak to meet Cornwallis in the open",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nathanael_Greene",
+     "note": "Command taken at Charlotte on December 3; about 2,300 on paper, 'only about 1,500 were present for duty'."
+    },
+    {
+     "claim": "By the end of 1781 the British held little there but Charleston",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nathanael_Greene",
+     "note": "They held New York, Savannah and Charleston; Wilmington was given up in November 1781. In the Carolinas that leaves Charleston."
+    },
+    {
+     "claim": "Cornwallis split his own army; Morgan wrecked one part at Cowpens in January 1781",
+     "result": "ok",
+     "source": "https://www.battlefields.org/learn/articles/divide-and-conquer",
+     "note": "He sent about 1,000 men under Tarleton after Morgan. January 17, 1781: 110 dead, over 200 wounded, some 600 captured (Park Service)."
+    },
+    {
+     "claim": "Guilford Courthouse cost the British about a quarter of their men; Cornwallis then went to Virginia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Guilford_Court_House",
+     "note": "93 killed and 413 wounded, 'over 25% of Cornwallis's force'; to Wilmington, then Virginia in late April."
+    }
+   ]
+  },
+  "2524923132": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Carleton told Washington that the list was for paying their former owners, if it came to that",
+     "result": "ok",
+     "source": "https://archive.org/stream/writingsofgwash10washuoft/writingsofgwash10washuoft_djvu.txt",
+     "note": "Read on a full page (the substance of the conference of May 6, 1783, in Ford's edition, vol. 10): if sending them off 'should hereafter be declared an Infraction of the Treaty, Compensation must be made by the Crown of G. Britain to the Owners', and 'he had taken measures to provide for this, by directing a Register to be kept of all the Negroes who were sent off'. His letter of May 12 (Encyclopedia Virginia, full page) says it again: 'that it may be adjusted by compensation, if that was really the intention and meaning of the treaty'."
+    },
+    {
+     "claim": "Wrong: land in Nova Scotia; calling them up again; proving that none had been taken by force",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/primary-documents/letter-from-guy-carleton-to-george-washington-may-12-1783/",
+     "note": "None is in the conference record or in the letter. Grokipedia says that the book also served as a shipping list and as evidence of freedom, so the stem must keep 'What did Carleton tell Washington', as it does."
+    },
+    {
+     "claim": "QUOTE: 'any Negroes or other property', in the peace terms of 1783",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/paris.asp",
+     "note": "Article 7: 'without causing any destruction, or carrying away any Negroes or other property of the American inhabitants'."
+    },
+    {
+     "claim": "Washington asked for the people back; Carleton would not break the promise",
+     "result": "ok",
+     "source": "https://archive.org/stream/writingsofgwash10washuoft/writingsofgwash10washuoft_djvu.txt",
+     "note": "Washington opened with Congress's resolution on obtaining 'the Delivery of all Negroes & other property'. Carleton called giving them up 'a dishonorable violation of the public Faith, pledged to the Negroes in the proclamations'."
+    },
+    {
+     "claim": "British generals had promised freedom to slaves who left rebel masters, to weaken the rebels and bring in men",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philipsburg_Proclamation",
+     "note": "Sir Henry Clinton, June 30, 1779: 'full security to follow within these Lines' any occupation. The motive is as stated."
+    },
+    {
+     "claim": "About 3,000 names, taken as they sailed from New York; master, age and ship in each entry",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Book_of_Negroes",
+     "note": "2,978 by one count, 3,000 by the Gotham Center (1,336 men, 914 women, 750 children); April to November 1783."
+    },
+    {
+     "claim": "Harry Washington, 43, had run from Mount Vernon seven years before",
+     "result": "ok",
+     "source": "https://enslaved.org/fullStory/16-23-126804/",
+     "note": "The page says that the entry records 'that he had run away from General Washington seven years earlier' and names L'Abondance. The age of 43 I could read only in search extracts of the transcribed roll and of Colonial Williamsburg's article (July 31, 1783); three extracts agree."
+    },
+    {
+     "claim": "About 20,000 reached the British; 5,000 to 8,000 Black men served the Americans",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/black-patriots-an-untold-story-of-the-american-revolution.htm",
+     "note": "5,000 to 8,000 is the Daughters of the American Revolution's estimate. Wikipedia gives 20,000 with the British and puts the Americans' number at 9,000, so 'Historians think' is right."
+    },
+    {
+     "claim": "James Armistead, a slave in Virginia, spied on Cornwallis; the state freed him in 1787",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/lafayette-james-ca-1748-1830/",
+     "note": "The House passed the act on December 25, 1786, and the Senate on January 1, 1787."
+    }
+   ]
+  },
+  "2724cdb53a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the three agreed on terms with Britain, then told France",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/41640/41640-h/41640-h.htm",
+     "note": "Read on a full page (Sparks's Diplomatic Correspondence, vol. 4). Vergennes to Franklin, December 15, 1782: 'You have concluded your preliminary articles without any communication between us'. He had learned from Franklin only that 'everything was agreed upon and about to be signed'. 'Agreed on terms' is right; never 'made peace', since the articles waited for France."
+    },
+    {
+     "claim": "Congress had ordered them to do nothing without the knowledge and consent of the French king's ministers",
+     "result": "ok",
+     "source": "https://www.masshist.org/publications/adams-papers/index.php/view/ADMS-06-11-01-0007",
+     "note": "June 15, 1781: 'to undertake nothing in the Negotiations for Peace or truce without their knowledge and concurrence.' 'Consent' is a fair plain word for 'concurrence', and the stem does not put it in quotation marks."
+    },
+    {
+     "claim": "Wrong: asked the king of Spain to settle the border",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/27372/27372-h/27372-h.htm",
+     "note": "Jay talked of the border with Spain's ambassador, Aranda, in the summer of 1782 and would not yield; nobody asked the king to settle it."
+    },
+    {
+     "claim": "Wrong: let France's minister bargain for them; showed France each draft",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/41640/41640-h/41640-h.htm",
+     "note": "Both are the reverse of what Vergennes complained of."
+    },
+    {
+     "claim": "Franklin, Jay and Adams; independence; the land to the Mississippi; 1783",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/paris.asp",
+     "note": "Those three signed; Article 2 runs the border 'along the middle of the said river Mississippi'. Henry Laurens joined at the end."
+    },
+    {
+     "claim": "'Vergennes had in fact proposed' to keep the Americans east of the Appalachian Mountains",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/27372/27372-h/27372-h.htm",
+     "note": "Wikipedia says so outright and Grokipedia nearly so, but the documents are less plain. The paper Jay was given (September 6, 1782) came from Vergennes's secretary, Rayneval, who called it 'my personal ideas'. It did not stop at the mountains: it drew a line west of them, with the Native nations east of that line under American protection, those west of it under Spain, and the land north of the Ohio left to Britain. Jay took it for Vergennes's own view; historians still differ. Fix: 'Jay suspected that France wanted to keep the Americans away from the Mississippi, and the secretary of France's foreign minister, the Count of Vergennes, had in fact told him that they claimed more than they had a right to.' (Jay's words: Rayneval 'thought we claimed more than we had a right to'.)"
+    },
+    {
+     "claim": "Vergennes scolded Franklin, who owned up to bad manners, asked for a new loan and got six million livres",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/fr-1783.asp",
+     "note": "Franklin, December 17: 'we have been guilty of neglecting a point of bienséance'. The contract of February 25, 1783, is for 'six millions livres'. One small point of order: he had asked for the money before the scolding ('the aids we have asked', December 15) and pressed for it again in his answer, so 'asked again for a loan' would be exact."
+    },
+    {
+     "claim": "Much of the land belonged to Native nations that had fought for Britain; the treaty never mentioned them",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/paris.asp",
+     "note": "The text names no Native nation. Grokipedia: they 'were entirely excluded from the proceedings and the treaty's framework'."
+    }
+   ]
+  },
+  "cd69399171": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: he put on a pair of glasses",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/an-officers-account-of-washingtons-remarks/",
+     "note": "Read on the full page. Major Samuel Shaw, April 1783: he 'took out his spectacles', 'observing at the same time, that he had grown gray in their service, and now found himself growing blind.'"
+    },
+    {
+     "claim": "'Some of them met at Newburgh, New York, to talk of using the army to force Congress to pay. Washington walked in'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Newburgh_Conspiracy",
+     "note": "The meeting he walked into was one that he had called himself. Unsigned letters had urged the officers to use the army and had called a meeting for March 11; Washington's general orders disallowed it and 'announced that there would be a meeting of officers on the 15th instead'. He then came in 'to everyone's surprise', since General Gates was in the chair. Fix: 'Unsigned letters at their camp in Newburgh, New York, urged them to use the army to force Congress to pay. Washington surprised them at their meeting and spoke against it.' The key and the choices are not touched."
+    },
+    {
+     "claim": "One officer wrote that it was better than any speech and brought tears to the men's eyes",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/an-officers-account-of-washingtons-remarks/",
+     "note": "Shaw: 'superior to the most studied oratory', and 'you might see sensibility moisten every eye.'"
+    },
+    {
+     "claim": "Wrong: laid down his sword; sat down among the officers; read out the names of the dead",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Newburgh_Conspiracy",
+     "note": "No account has any of them. What he read was his own speech and a letter from Joseph Jones, a member of Congress."
+    },
+    {
+     "claim": "He had begun to read them a letter and could not make it out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Newburgh_Conspiracy",
+     "note": "'struggling to read a letter of support from Virginia congressman Joseph Jones'. Shaw has him stop after the first paragraph. The context rightly gives his words without quotation marks, since the witnesses differ on them."
+    },
+    {
+     "claim": "The officers voted to trust Congress, which promised them five years' pay; March 1783, a year and a half after Yorktown",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Newburgh_Conspiracy",
+     "note": "Five years' full pay in place of half pay for life. October 1781 to March 1783 is seventeen months."
+    },
+    {
+     "claim": "In December he gave his command back to Congress and went home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/George_Washington%27s_resignation_as_commander-in-chief",
+     "note": "Annapolis, December 23, 1783; he left for Mount Vernon."
+    }
+   ]
+  }
+ },
+ "unit_notes": "FULL PAGES FOUND for the quotations the author had only in extracts: Washington's letters of December 1776 and January 1777 (Ford, vol. 5, archive.org); the orders to Sullivan (axidava.com and njbrepository.blogspot.com, both the whole letter); the conference with Carleton (Ford, vol. 10, archive.org) and Carleton's letter of May 12, 1783 (Encyclopedia Virginia); Vergennes and Franklin, December 1782 (Sparks, Gutenberg 41640); Rayneval's paper and Jay's reading of it (Sparks, Gutenberg 27372); von Steuben's letter (artdiamondblog.com, which reprints a Wall Street Journal review; the original letter not found, and it is not in the Valley Forge pages of Kapp). Still only in extracts: Harry Washington's age of 43, and the Smithsonian's printing of von Steuben's letter.\n\nRESERVE R1 (Henry Knox): SOUND, may be used. Key: Knox, born July 25, 1750, was 25; he opened his Boston bookshop in 1771; 59 pieces, about 60 tons, some 300 miles, 42 sleds; guns on Dorchester Heights in March 1776; the British sailed on March 17 (Grokipedia and Wikipedia, Noble train of artillery and Henry Knox). 'Learned about guns largely from books': Grokipedia says that his reading and his talks with soldiers in the shop gave him 'practical knowledge of artillery and tactics despite lacking formal training', but he had also joined Boston's artillery militia at about 18; 'largely from books' is fair, 'only from books' would be false. Two small fixes: 'the winter of 1775' reads as either winter, so say 'in the winter of 1775 to 1776'; the American Battlefield Trust counts 58 guns, so 'some sixty guns' is safer than '59'. 'Almost no cannon' is safer as 'almost no heavy cannon'. Part of the way was by boat on Lake George and part on wheels, so say 'mostly on sleds'. Wrong choices are all false: Israel Putnam and John Stark were farmers and soldiers from Connecticut and New Hampshire, and Ethan Allen, who had helped to take the fort in May 1775, was a British prisoner from that September. If it is used, take Knox out of the Bunker Hill context.\n\nRESERVE R2 (Salem Poor): SOUND as worded, with 'say' kept. Washington to Hancock, December 31, 1775 (Encyclopedia Virginia, full page): 'the free negroes who have Served in this Army, are very much disatisfied at being discarded', and it is to be feared that 'they may Seek employ in the ministerial Army' (the king's); so he had 'given Licence for their being enlisted', and would stop it if Congress disapproved. The Park Service gives the same reason. The letter does not say that he could not fill his ranks without them (it reports 9,650 enlisted), that any governor would object, or that officers would resign, so all three wrong choices are false of what he said. The orders of November 12, 1775, that kept Black men out are borne out (Park Service). Salem Poor bought his freedom in 1769; fourteen officers praised him in a petition of December 5, 1775. One limit: the 'they' he feared for were the free Black men who had already served, so the stem might say 'those who had already served'.\n\nRESERVE R3 (James Armistead), not asked for: search extracts of two further accounts say that Virginia's law of 1783 freed only men who had served as soldiers in their owners' place, and not a spy; I did not read the act itself.\n\nTwo stems and two contexts need small mends; no key and no wrong choice is false, but 'Grant it to any nation that changed sides' (Sullivan) should gain 'at once'."
+}
