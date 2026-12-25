@@ -1,0 +1,392 @@
+{
+ "unit": "the-constitutional-convention",
+ "questions": {
+  "13a0af8afa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the 400 men around the State House in June 1783 were soldiers of the Continental Army",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pennsylvania_Mutiny_of_1783",
+     "note": "'approximately 400 unpaid Continental Army soldiers', men of the Pennsylvania Line from the Philadelphia barracks and Lancaster. Wikipedia agrees ('as many as 400'). The two give June 21 and June 20, so the month alone is right."
+    },
+    {
+     "claim": "Congress was meeting there; Pennsylvania's leaders would not call out the militia; Congress left for New Jersey",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pennsylvania_Mutiny_of_1783",
+     "note": "John Dickinson's council refused; Congress went to Princeton."
+    },
+    {
+     "claim": "Wrong choices: farmers who lost land, Loyalists, sailors",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pennsylvania_Mutiny_of_1783",
+     "note": "None had a part in it."
+    },
+    {
+     "claim": "Congress could ask the states for money but not tax; one no killed a change",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Articles_of_Confederation",
+     "note": "Amendments 'demanded unanimous ratification by state legislatures'."
+    },
+    {
+     "claim": "In 1782 Rhode Island alone voted no to the import tax",
+     "result": "ok",
+     "source": "https://csac.history.wisc.edu/2025/04/08/americas-first-proposed-federal-tariff-the-imposts-of-1781-and-1783/",
+     "note": "November 1, 1782: 'Rhode Island became the only state to reject the impost.' Virginia took back its yes on December 7, and New York its yes in March 1783, so never write that twelve states had agreed; the stem does not."
+    },
+    {
+     "claim": "About 10 million dollars asked, about 1.5 million received",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Articles_of_Confederation",
+     "note": "Given there for 1781 to 1787. It also fits 1783: a search extract of Robert Morris's letter to Jefferson (Founders Online, February 1784) puts the arrears on the requisitions of 1782 and 1783 above eight million."
+    }
+   ]
+  },
+  "baf4f58e3f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Grayson said that they wanted to prevent 'tobacco and indigo' being grown there",
+     "result": "error",
+     "source": "https://scholarworks.iu.edu/journals/index.php/imh/article/download/10860/15429",
+     "note": "Tobacco is right; 'indigo' is probably a copyist's mistake. David Brion Davis (Indiana Magazine of History, 1988, p. 82 and note 11), read on the full page, prints the letter of August 8, 1787, and says that it is accurate 'aside from a mistake in copying \"indigo\" instead of \"hemp\"': Robert F. Berkhofer, Jr., told him that Grayson wrote 'tobacco and hemp' (Monroe Papers, Library of Congress). The printed editions and most textbooks have 'indigo'. FIX: key only the word that both readings have: 'Tobacco being grown there'. In the context: 'Southern planters sold tobacco and wanted no rivals across the river'. Take indigo out of the question, the context and the card."
+    },
+    {
+     "claim": "The letter's wording and its reader, on a second full page",
+     "result": "ok",
+     "source": "https://nickjguevara.substack.com/p/william-grayson-and-the-settlement?triedRedirect=true",
+     "note": "Has the usual printed text ('tobacco and indigo ... as well as for several other political reasons'), to James Monroe, whom it calls his cousin. 'A friend' is safe."
+    },
+    {
+     "claim": "Wrong choices: planters moving away; a slave uprising; the price of slaves rising",
+     "result": "ok",
+     "source": "https://scholarworks.iu.edu/journals/index.php/imh/article/download/10860/15429",
+     "note": "Grayson names none of them; his 'other political reasons' are left unnamed. Davis speaks of slave prices only in his own analysis. The stem's 'What did he say' keeps all three wrong."
+    },
+    {
+     "claim": "Every southern state that was present voted for the ordinance",
+     "result": "ok",
+     "source": "https://scholarworks.iu.edu/journals/index.php/imh/article/download/10860/15429",
+     "note": "'A northerner cast the single dissenting vote' (one delegate, so no state said no). The House of Representatives' history page gives 17 to 1 (search extract); eight states present, all yes, by other extracts."
+    },
+    {
+     "claim": "Passed July 1787; equal new states; slavery banned; owners could take back people who escaped there",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/nworder.asp",
+     "note": "'on an equal footing with the original States in all respects whatever'; Article 6 has both the ban and the reclaiming clause."
+    },
+    {
+     "claim": "The five states, all free",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Northwest_Ordinance",
+     "note": "Ohio 1803, Indiana 1816, Illinois 1818, Michigan 1837, Wisconsin 1848. The CSAC page says that all of their constitutions prohibited slavery."
+    }
+   ]
+  },
+  "39a0ce8686": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the farmers first stopped the judges from holding court",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shays'_Rebellion",
+     "note": "August 29, 1786, at Northampton: the court of common pleas adjourned without hearing a case. Wikipedia and the National Archives agree."
+    },
+    {
+     "claim": "Wrong: took the guns in the Springfield arsenal; marched on Boston; held back food",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shays%27s_Rebellion",
+     "note": "The attempt on the arsenal was on January 25, 1787, and failed. No march on Boston and no holding back of food is recorded there."
+    },
+    {
+     "claim": "A few dozen rich men held a great part of the state's war debt",
+     "result": "ok",
+     "source": "https://allthingsliberty.com/2022/07/insurrection-and-speculation-a-farmer-financier-and-a-surprising-sharper-seeded-the-constitution/",
+     "note": "'half the state debt was held by thirty-five men'. Leonard Richards's count, by search extracts, is nearly 40 percent for the same 35. 'A few dozen' and 'a great part' cover both."
+    },
+    {
+     "claim": "A heavy tax in 1786, largely for the war's debts, a third of it due in gold or silver",
+     "result": "ok",
+     "source": "https://www.statutesandstories.com/blog_html/shays-rebellion-the-laws-that-provoked-and-suppressed-the-revolt-part-2/",
+     "note": "The act of March 23, 1786, for 300,439 pounds: one-third in coin; half for Congress's request, most of the rest for interest on the state's debt. Grokipedia agrees. Richard Buel's essay (colonialsociety.org/node/2737) applies the one-third to the share for Congress and puts all claims in coin, with the government's costs, at just over 125,000 of 300,000 pounds, so a third is not too high. 'About a third' would be safest."
+    },
+    {
+     "claim": "The state seized cattle and land; many of the farmers were veterans",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shays'_Rebellion",
+     "note": "Writs seized 'livestock, tools, and land'; 'a substantial portion' were veterans."
+    },
+    {
+     "claim": "Merchants paid for the army; broken early in 1787; the governor put out; the tax cut",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shays%27s_Rebellion",
+     "note": "More than 6,000 pounds from more than 125 merchants; Petersham in February 1787; Bowdoin beaten by Hancock; 'The legislature cut taxes and placed a moratorium on debts.'"
+    }
+   ]
+  },
+  "5fb57eac8a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the lenders feared to meet men who owed them money",
+     "result": "ok",
+     "source": "https://archive.org/stream/rhodeislandforma00bate/rhodeislandforma00bate_djvu.txt",
+     "note": "Read on the full page of Frank Greene Bates's book: 'Creditors scarce dared show themselves on the street for fear of meeting a debtor with the paper money in his hand.'"
+    },
+    {
+     "claim": "Wrong: men who had lent to them; men come to tax their gold; men who wanted their land",
+     "result": "ok",
+     "source": "https://archive.org/stream/rhodeislandforma00bate/rhodeislandforma00bate_djvu.txt",
+     "note": "The first is the relation turned round; Bates says nothing of the others."
+    },
+    {
+     "claim": "Half the shops in Providence and Newport shut",
+     "result": "ok",
+     "source": "https://founders.archives.gov/documents/Madison/01-09-02-0023",
+     "note": "The page came back without its text here; two search extracts of its note give a traveler's report of 1786 on both towns: 'half the shops being shut, and little or no business done'. Full pages back the closing without the fraction: Bates ('merchants closed their stores') and Grokipedia's Trevett v. Weeden ('shop closures in Providence and Newport'). Best wording: 'A traveler found half the shops in Providence and Newport shut.'"
+    },
+    {
+     "claim": "Paper money in 1786, to be taken at full face value, soon worth far less",
+     "result": "ok",
+     "source": "https://csac.history.wisc.edu/2023/02/07/paper-money-the-debtors-panacea-or-an-instrument-of-fraud/",
+     "note": "100,000 pounds in May 1786, legal tender; a fine of 100 pounds for refusing it at par; it lost value at once."
+    },
+    {
+     "claim": "A lender who refused could lose the whole debt",
+     "result": "ok",
+     "source": "https://csac.history.wisc.edu/2023/02/07/paper-money-the-debtors-panacea-or-an-instrument-of-fraud/",
+     "note": "The debtor lodged the paper with a judge; unclaimed for three months, 'the debt was forever cancelled'."
+    },
+    {
+     "claim": "15 to 1 by 1789; the lawmakers gave up the rule",
+     "result": "ok",
+     "source": "https://archive.org/stream/rhodeislandforma00bate/rhodeislandforma00bate_djvu.txt",
+     "note": "Bates: suspended in September 1789 and repealed at the next session, with fifteen of paper set against one of silver. The state's own words, 'highest Injustice', were seen in a search extract of the Wisconsin edition."
+    }
+   ]
+  },
+  "8b07485e7c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the notes were printed when every delegate was dead (1840)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Notes_of_Debates_in_the_Federal_Convention_of_1787",
+     "note": "Published in 1840, after Madison's death. Grokipedia: 'released only posthumously in 1840'."
+    },
+    {
+     "claim": "Madison was the last of the 55",
+     "result": "ok",
+     "source": "https://constitution.org/1-History/Founders/jm/18310601_sparks.txt",
+     "note": "To Jared Sparks, June 1, 1831: he is 'the only living signer', and none of those who had not signed had outlived Lansing, who had vanished. Many pages say only 'last signer'; this letter bears out the wider claim. He died on June 28, 1836."
+    },
+    {
+     "claim": "He would not publish them while he lived",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/blog/james-madisons-debates/",
+     "note": "He told John Quincy Adams in 1818 that he did not want his account published until after his death."
+    },
+    {
+     "claim": "Wrong: when the states voted; when Madison became president; when Washington died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Notes_of_Debates_in_the_Federal_Convention_of_1787",
+     "note": "1787 to 1790, 1809 and 1799: all long before 1840."
+    },
+    {
+     "claim": "Guards at the doors, windows shut in the heat, secrecy, his seat near the front",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constitutional_Convention_(United_States)",
+     "note": "'sentries at doors' and 'shuttered windows'; the National Archives has guards at the entrances and a room 'often oppressively hot'; the rule of May 29 is on Avalon; Madison 'chose a seat in front of the presiding member'. One historian cites a study that the summer as a whole was fairly cool, so say 'in the heat', never 'the hottest summer'."
+    }
+   ]
+  },
+  "3e59582745": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY and QUOTE: Bedford warned that the small states would find a foreign ally",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_630.asp",
+     "note": "June 30: if the large states dissolve the Confederation, 'the small ones will find some foreign ally of more honor and good faith, who will take them by the hand and do them justice'."
+    },
+    {
+     "claim": "Wrong: a country of their own; stop paying the debt; shut their ports",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_630.asp",
+     "note": "None is in his speech. He says the reverse of the debt choice: 'The little States are willing to observe their engagements.'"
+    },
+    {
+     "claim": "Another delegate scolded him",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_630.asp",
+     "note": "Rufus King of Massachusetts: he was 'grieved that such a thought had entered into his heart'."
+    },
+    {
+     "claim": "Sherman's plan of two houses, one for each side",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_611.asp",
+     "note": "June 11; the equal vote in the second house lost that day, 5 to 6."
+    },
+    {
+     "claim": "Passed July 16, 1787, by five states to four",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_716.asp",
+     "note": "Yes: Connecticut, New Jersey, Delaware, Maryland, North Carolina. No: Pennsylvania, Virginia, South Carolina, Georgia. Massachusetts divided. New York had gone home, New Hampshire had not come, and Rhode Island never came."
+    }
+   ]
+  },
+  "116b7b212b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "CONTEXT: 'gave the slave states 47 seats in 1793', against 33 by free people",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Three-fifths_Compromise",
+     "note": "Small, and in the context only. The source says 'Southern slave states had 47 of the 105 seats but would have had 33'. That is Maryland 8, Virginia 19, Kentucky 2, North Carolina 10, South Carolina 6 and Georgia 2 (Wikipedia's table of apportionment). Delaware, a slave state too, had 1 more, so all the slave states had 48. The free people of those six states in the census of 1790, at one seat for 33,000, give exactly 33 (13+6+8+4+1+1). FIX: 'The bargain gave the southern states 47 seats in 1793'."
+    },
+    {
+     "claim": "KEY: Butler wanted every slave counted the same as a free person",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_711.asp",
+     "note": "July 11: he and General Pinckney 'insisted that blacks be included in the rule of Representation, equally with the Whites'. Lost 3 to 7 (Delaware, South Carolina and Georgia yes). On July 12 he asked again for 'all the blacks'."
+    },
+    {
+     "claim": "Wrong choices: none counted; for taxes only; each state as it chose",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_712.asp",
+     "note": "None was Butler's wish. The first was nearest to Gouverneur Morris's and Paterson's side."
+    },
+    {
+     "claim": "Butler owned a great many slaves",
+     "result": "ok",
+     "source": "https://constitutioncenter.org/signers/pierce-butler",
+     "note": "Full page: by his death he 'owned more than a thousand enslaved people'. Wikipedia: 'one of the largest slaveholders in the United States'. Grokipedia gives more than 500 in 1793 and, for his death, both 540 and over 1,000. The counts differ, so keep 'a great many'."
+    },
+    {
+     "claim": "Butler wanted more seats for South Carolina, not votes for slaves",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_711.asp",
+     "note": "Nobody proposed votes for slaves. The reason that he gave was wealth: a slave's work was 'as productive & valuable' as a free man's, and government was made chiefly to protect property. More seats was the effect."
+    },
+    {
+     "claim": "QUOTE: Gouverneur Morris of Pennsylvania",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_808.asp",
+     "note": "August 8, word for word."
+    }
+   ]
+  },
+  "e1cba112fb": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "STEM: 'The far southern states had struck a bargain: they gave up a rule' on shipping laws",
+     "result": "uncertain",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_829.asp",
+     "note": "Right after naming North Carolina, South Carolina and Georgia, this reads as all three. George Mason names 'the 2 Southernmost states', South Carolina and Georgia. In the vote of August 29 South Carolina alone of the three went with New England: Maryland, Virginia, North Carolina and Georgia voted for the two-thirds rule, and it lost 4 to 7; then the rule was struck out with no state against. FIX: 'South Carolina and Georgia had struck a bargain', which is Mason's account."
+    },
+    {
+     "claim": "KEY: the bargain was with the delegates of Massachusetts and Connecticut",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/george-masons-account-of-certain-proceedings-in-convention",
+     "note": "Mason: 'those 2 states therefore struck up a bargain with the 3. N. Engld. states'. Madison's note has 'An understanding on the two subjects of navigation and slavery'. The third, New Hampshire, is in the context."
+    },
+    {
+     "claim": "Wrong choices: Pennsylvania and New Jersey; Virginia and Delaware; New York and Rhode Island",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_825.asp",
+     "note": "The first four voted against the twenty years. New York had no vote after July 10, and Rhode Island never came. Gouverneur Morris of Pennsylvania did say on August 22 that the subjects 'may form a bargain', but his state was not in it."
+    },
+    {
+     "claim": "Rutledge's warning for the three states",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_822.asp",
+     "note": "August 22: 'unless their right to import slaves be untouched, the expectation is vain'."
+    },
+    {
+     "claim": "The vote on the twenty years, state by state, and Madison's 'all the mischief'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_825.asp",
+     "note": "August 25. Yes: New Hampshire, Massachusetts, Connecticut, Maryland, North Carolina, South Carolina, Georgia. No: New Jersey, Pennsylvania, Delaware, Virginia. 'Twenty years will produce all the mischief that can be apprehended from the liberty to import slaves.'"
+    },
+    {
+     "claim": "The Constitution never uses the word 'slave'; Douglass pointed to that",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+     "note": "Not in the text of 1787. Douglass's speech of July 1852 says that 'slave' can nowhere be found in it (search extract; National Constitution Center), and his Glasgow speech of 1860 makes the like point."
+    }
+   ]
+  },
+  "f4bf765db3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY and QUOTES: 'one difficulty', 'of a serious nature': slaves could not vote, which would weaken the South",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_719.asp",
+     "note": "July 19: the people at large were 'the fittest in itself'; then the right to vote was wider in the North, and the South would have no influence 'on the score of the Negroes'; electors got round it."
+    },
+    {
+     "claim": "Wrong: voters would know too little; clever men would lead them astray; western states would outvote the old",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_719.asp",
+     "note": "Madison says none of these that day. The second was Gerry's, in the same debate ('misled by a few designing men'); the stem asks for Madison's, so it stays wrong. Nobody spoke of western states."
+    },
+    {
+     "claim": "Sherman and Mason thought that voters would know too little",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_717.asp",
+     "note": "July 17. Sherman: the people 'will never be sufficiently informed of characters'. Mason: the size of the country made it impossible for them to have the capacity to judge."
+    },
+    {
+     "claim": "Settled in September; as many electors as members of Congress, so three-fifths of the slaves counted",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_904.asp",
+     "note": "Reported September 4, approved September 6 (Grokipedia). Electors equal senators and representatives together (National Archives transcript)."
+    }
+   ]
+  },
+  "01bab34d95": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "WRONG CHOICE: 'The states split evenly, so it failed'",
+     "result": "uncertain",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_912.asp",
+     "note": "False, but an old copy of Madison's notes says just this. Avalon's note 22: the transcript has New Hampshire, Connecticut, New Jersey, Pennsylvania and Delaware yes, 5, and the other five no, 5; 'This was the copyist's error', for Madison's own notes and the Journal have it 'passed unanimously in the negative'. Editions printed from the transcript may carry the tie, so a reader could defend this choice. FIX: change it, for example to 'Only Virginia voted yes' (Virginia voted no)."
+    },
+    {
+     "claim": "KEY: every state that voted said no; ten states",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_912.asp",
+     "note": "September 12: ten noes, Massachusetts absent. The Park Service: 'unanimously rejected'."
+    },
+    {
+     "claim": "Wrong: lost by one state's vote; passed too late",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_912.asp",
+     "note": "Both false on either version of the vote."
+    },
+    {
+     "claim": "Mason's right hand",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_831.asp",
+     "note": "August 31: he 'would sooner chop off his right hand than put it to the Constitution as it now stands'."
+    },
+    {
+     "claim": "'In a few hours'; Gerry asked for the committee; Sherman's answer",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_912.asp",
+     "note": "Mason: it 'might be prepared in a few hours'. Gerry moved and Mason seconded. Sherman: the states' declarations 'being in force are sufficient'."
+    },
+    {
+     "claim": "Mason, Gerry and Randolph stayed and would not sign; the rest in the room did, after four months",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_917.asp",
+     "note": "Signed by 'all the members except Mr. Randolph, Mr. Mason, and Mr. Gerry'. May 25 to September 17 is a week short of four months: 'nearly four months' is exact."
+    }
+   ]
+  }
+ },
+ "unit_notes": "RESERVE R1 (Franklin): sound, may be added. Stem ok: the words are McHenry's, 'A republic replied the Doctor if you can keep it', in his journal under September 18, 1787, with his note that the lady was Mrs. Powel of Philadelphia (https://avalon.law.yale.edu/18th_century/mchenry.asp). In 1814 Powel wrote 'I have no recollection of any such conversations', yet could not 'venture to deny' them (https://blogs.loc.gov/manuscripts/2022/01/a-republic-if-you-can-keep-it-elizabeth-willing-powel-benjamin-franklin-and-the-james-mchenry-journal/). Key 'The journal of another delegate' ok. Wrong choices all false: Madison's notes for the last day, September 17, have Franklin's rising sun but neither this answer nor Mrs. Powel (https://avalon.law.yale.edu/18th_century/debates_917.asp); Franklin's story of his life stops at his arrival in London in 1757 (some say 1758; search extracts); the first newspaper to print it was The Republican, or Anti-Democrat of Baltimore on July 15, 1803, from McHenry himself in a longer form (https://en.wikipedia.org/wiki/Elizabeth_Willing_Powel). That page also reports the doubt of J. L. Bell, a historian, about McHenry's later wording, so keep 'is said to have asked'. The journal itself was first printed in 1906.\n\nRESERVE R3 (Gouverneur Morris): sound. The draft of August 6 lists all thirteen states from New Hampshire to Georgia, Rhode Island among them, though it had sent nobody (https://avalon.law.yale.edu/18th_century/debates_806.asp). The Committee of Style put 'We, the People of the United States' in its place; Cornell's page names Morris, and the Park Service calls him the likely draftsman, so 'Gouverneur Morris, who wrote the final wording' is the usual account. The record gives no reason; the historian Charles Warren's is that nobody could know which states would ratify (https://www.law.cornell.edu/constitution-conan/preamble/historical-background-of-the-preamble). The stem's 'What reason do historians give?' is therefore right and must stay. No source gives any of the three wrong choices.\n\nR2 and R4 were not checked.\n\nFACT SHEET: F8 needs the hemp reading (see the Northwest Ordinance question). F31 should say 'the southern states'. F35: Georgia voted to keep the two-thirds rule on August 29.\n\nREAD ONLY IN SEARCH EXTRACTS: the traveler's 'half the shops', the arrears of 1784, the vote of eight states on the ordinance, Douglass's words of 1852, and Richards's 40 percent. Grayson's letter was read as quoted in Davis's article and one other page; the page of Burnett's edition itself would not open that far."
+}
