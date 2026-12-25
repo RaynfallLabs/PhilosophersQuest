@@ -203,3 +203,8 @@ F66. ADDS TO F7. As the historian James McPherson tells it, Memminger warned in 
 For the card, by the lead's rulings: the plot against Johnson and Seward (F53); Andersonville and why the trades of prisoners stopped (F56, F57); the doubt about whether Forrest gave an order (F28); how Hacker counted (F54), with the study of 2024 (F55); the food for Lee's men (F50).
 
 First substitute, as the judge and the fact-check mended it (evidence, F54): "For more than a century, books said that about 620,000 soldiers had died in the Civil War. Two Union veterans, William Fox and Thomas Livermore, had built that count from army rolls, graveyards and pension papers. The historian J. David Hacker went about it another way, and in 2011 he put the dead at about 750,000. Whom had he counted?" Key: "Men missing from the census of 1870". Wrong: "Men named on the memorials of towns", "Widows in the tax books of 1870", "Soldiers in the letters of officers". If it is used, take both counts out of the Appomattox context.
+
+## Lead's additions after the re-check
+
+- F-LEAD-1. MEMMINGER warned and asked in ONE report, of March 14, 1862: it "recognized such issues as the most dangerous of all methods of raising money", and asked Congress for $50,000,000 more of notes all the same (Ernest A. Smith, The History of the Confederate Treasury, 1901, https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t6ww7946j.txt). LIMIT: by January 1863 he was asking for taxes and fewer notes, so never say that he still wanted more at the time of the riot.
+- F-LEAD-2. LIMIT: do not say that no New York militia was in Louisiana; Albany's 10th was there as the 177th New York Volunteers. Say only where the CITY's regiments had been sent in June 1863: Pennsylvania, to help stop Lee.

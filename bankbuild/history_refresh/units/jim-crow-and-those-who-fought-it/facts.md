@@ -171,3 +171,7 @@ F64. FOR THE CARD. After the killings in Memphis, Black people "left the city by
 Also for the card: Isaiah Montgomery (F10), Moss's last words (F32), Washington's case in his own words (F45), McKinley's silence (F42), William Donnegan, Garrison's grandson and Lincoln's birthday (F21).
 
 First substitute, as the fact-check mended it (events, F31, F32, F64): "Thomas Moss's killers were never tried, and Ida B. Wells told Black readers in Memphis to save their money and leave. Thousands did. Officers of the streetcar company came to her office. What did they ask of her?" Key: "To urge Black riders to come back". Wrong: "To stop selling her paper on the cars", "To print that the mob came from out of town", "To leave the city before a mob came".
+
+## Lead's addition after the re-check
+
+- F-LEAD-1. LIMIT: never say that Booker T. Washington opposed the streetcar boycotts; he wrote that "a Negro's nickel is necessary to keep the street railway corporation alive".
