@@ -507,3 +507,27 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   and with whose account it is in the context, beside the scholarly line that Black Africans had to work for
   the food that Boers got free; if the judge has a sounder question on the camps, take that. R1 (the Gold
   Coast's cocoa, grown by African farmers on land of their own) is ADDED as the eleventh: keep 'nearly all'.
+- `the-road-to-1914`, after the judge: take the five rewrites (what brought the three to the secret treaty; who saved
+  Franz Joseph; a mild rival for Grey's promise, once his letter has been read whole; the Black Hand in the
+  stem of Sarajevo; the Schlieffen Plan and Moltke in the stem of Belgium), and ADD Fischer's list as the
+  eleventh. Fischer and Clark then stand in that context only: take them out of the context of the lamps, and
+  end that one another way. First substitute: the Kaiser, Moltke and his uncle. Card: what Russia and France did
+  in the five weeks beside what Germany and Austria-Hungary did, Poincare, and the railroad timetables.
+- `the-scramble-for-africa`, after the judge: take the four rewrites (the kingdom split, dated; Kitchener's men with an
+  African rival; the army's food grown by the people in the Black camps, which replaces the protest; what the
+  treaty bound Witbooi to). Von Trotha's 'I spare neither women nor children' MAY stand in the stem; his
+  note to the soldiers goes in the context. ADD the cocoa with the judge's choices; its context says as fact
+  that where the farmers owned the land and sold what they liked, nobody had to force them. First substitute:
+  who founded Liberia. The card OPENS with why Europe could do it now (steamboats, medicine against
+  malaria, the Maxim gun) and why it wanted to; then Casement, Harris and her photographs, Liberia, and the
+  protest of early 1901 only with its owner named.
+- `china-japan-and-the-west`, after the judge: take the five rewrites (the southern governors, with both counts of the
+  dead in the stem; Hay's bluff; four posts for Yuan; what Tanaka made his iron from, with the Iwakura
+  Mission; a second way for Saigo to die), and ADD Elgin and the Summer Palace as the eleventh. The state's
+  failed ironworks and the owner's success are stated as fact. Card: why Japan copied the West ('rich
+  country, strong army'), the end of swords, topknots and pay, Taiwan, what Japan did in Korea, and the first
+  defeat of a European power in modern times.
+- FOR THE TIER 5 AUDIT: the map lists the Greek war of independence, 1830, the freeing of Russia's serfs, the Paris
+  Commune, the Dreyfus affair and the pogroms, and no T5 unit has them: see whether the freeing of the serfs
+  stands in `lenin-and-the-russian-revolution` and the Dreyfus affair or the pogroms in the units on Israel or
+  the Holocaust; if not, say so in the report.
