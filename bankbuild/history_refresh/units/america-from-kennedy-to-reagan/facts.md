@@ -175,3 +175,7 @@ R2, Snow White, with "behind their backs" and with six in every choice, such as 
 
 Twins: gold with economics:41dbe038ed and Volcker with economics:531add77ad, as before. The new keys on Hutchins, Welch, Ethel, the doctors, the CIA, PATCO and China were looked for in every bank; only the old history bank, which this one replaces, has questions near them.
 Strands now: ideas 4, events 2, evidence 2, people 2, life 1.
+
+## LEAD ENTRIES, after the re-check (these stand over older lines)
+- F-LEAD1. RANKIN wrote of the Black veterans of his own state, Mississippi, not of all Black veterans. (recheck.json, on the GI Bill)
+- F-LEAD2. VOLCKER'S talk with Carter is told by Volcker's own account: say so. (recheck.json, on Volcker)

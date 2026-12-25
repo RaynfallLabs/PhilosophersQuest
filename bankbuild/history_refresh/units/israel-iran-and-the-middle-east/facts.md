@@ -171,3 +171,8 @@ R1, Carter's advisers and the shah (the fact-check's wording: his question in pa
 
 Twins: none. The old history bank asks about Nasser's code word at Suez (5917b9c0d0) and Macmillan's "wind of change" (2c75ca2feb); that is the bank these units replace. Economics keys who was cut off from oil in 1973 (0bb9f091fb), which stays on the card here.
 Strands now: ideas 4, events 4, people 2, evidence 1.
+
+## LEAD ENTRIES, after the re-check (these stand over older lines)
+- F-LEAD1. EAST JERUSALEM: Israel took it with the West Bank in June 1967 and put it under its own law that same month, so 'the West Bank came under the rule of its army' is true only of the rest of it. (recheck.json, on Meir)
+- F-LEAD2. MOROCCO AND TUNISIA: their governments did not drive the Jews out in the way that Iraq's did, and many left by choice, but mobs in Morocco killed more than forty Jews at Oujda and Djerada in June 1948. Never tell Morocco as nothing but choice. (recheck.json, on Iraq's Jews)
+- F-LEAD3. KHOMEINI'S REMARK has a second telling: Bani-Sadr told Fred Halliday in August 1981 that Khomeini had said, 'We can use the hostages to get the constitution passed, then to get a president and a legislative assembly elected.' (recheck.json)
