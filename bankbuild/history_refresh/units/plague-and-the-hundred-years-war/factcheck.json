@@ -1,0 +1,493 @@
+{
+ "unit": "plague-and-the-hundred-years-war",
+ "questions": {
+  "d4290b3dbb": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: historians now think the plague crossed the Black Sea with grain",
+     "result": "ok",
+     "source": "https://www.medievalists.net/2021/01/black-death-europe/",
+     "note": "Hannah Barker (Speculum, 2021): the embargoes were lifted and the 1347 grain harvest shipped; rats and fleas came aboard with the grain at Tana. Bauch and Buentgen (2025) agree: https://www.cam.ac.uk/stories/volcanoes-black-death . Wikipedia's Siege of Caffa also says it spread in grain shipments."
+    },
+    {
+     "claim": "Wrong choice 'Furs for winter' is wrong",
+     "result": "error",
+     "source": "https://www.medievalists.net/2018/12/fur-trade-may-have-spread-the-black-death-through-europe-study-finds/",
+     "note": "Defensible. Namouchi, Stenseth and others (PNAS, 2018) put forward the hypothesis that 'relates the onset of the Black Death with the arrival of a considerable variety of fur in the ports of the Black Sea by 1340', and call the fur trade a very plausible road for the plague into Europe. Grokipedia's Black Death page also lists 'grains, furs, and textiles' as the flea-ridden goods that carried it. Fix: replace this choice with a Black Sea export that no one has blamed, such as 'Wax for candles'."
+    },
+    {
+     "claim": "Wrong choice 'Silk for robes' is wrong",
+     "result": "ok",
+     "source": "https://www.medievalists.net/2021/01/black-death-europe/",
+     "note": "Silk passed through these ports, but no source found names it as the cargo that carried the plague over the sea."
+    },
+    {
+     "claim": "Wrong choice 'Slaves for sale' is wrong",
+     "result": "ok",
+     "source": "https://www.medieval.eu/embargoes-and-grain-exports-the-missing-link-in-the-story-of-the-black-death/",
+     "note": "Searched for a historian who blames the slave ships; none found."
+    },
+    {
+     "claim": "Twelve ships of Genoa brought the plague to Sicily in October 1347",
+     "result": "ok",
+     "source": "https://www.staff.u-szeged.hu/~gnovak/s99mplaguemp.htm",
+     "note": "Michael of Piazza: 'At the beginning of October ... 1347, twelve Genoese galleys'. Wikipedia's Black Death page agrees."
+    },
+    {
+     "claim": "An Italian of that age told the story of the dead thrown into Caffa; he was not there; historians doubt it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Caffa",
+     "note": "Gabriele de' Mussi, a notary of Piacenza, who did not leave the city between 1344 and 1356. His is the only account of the time that says so."
+    },
+    {
+     "claim": "Context: harvests had failed in Italy, and in 1347 its cities bought grain around the Black Sea",
+     "result": "ok",
+     "source": "https://www.gavi.org/vaccineswork/did-climate-chaos-unleash-black-death",
+     "note": "Also https://www.history.com/articles/black-death-plague-volcano (Venice lifted its embargo in April 1347 and sent ships to Tana)."
+    },
+    {
+     "claim": "Context: between a third and a half of Europe by most counts, in about four years; some historians higher",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Black_Death",
+     "note": "Daileader 45 to 50 percent over four years; Gottfried about 31 percent from the papal count; Grokipedia 30 to 60 percent; Benedictow about 60."
+    }
+   ]
+  },
+  "f0cf478130": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the first cause was a meeting of three planets in March 1345",
+     "result": "ok",
+     "source": "https://sites.uwm.edu/carlin/?p=1011",
+     "note": "'The distant and first cause of this pestilence was and is the configuration of the heavens': a major conjunction of three planets in Aquarius on March 20, 1345."
+    },
+    {
+     "claim": "King Philip VI asked the doctors of the University of Paris in 1348",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Paris_Concilium",
+     "note": "Written at Philip VI's request; the report dates to October 1348."
+    },
+    {
+     "claim": "The doctors blamed spoiled air that people breathed",
+     "result": "ok",
+     "source": "https://web.stanford.edu/class/history13/Readings/Horrox.htm",
+     "note": "The near cause is air 'corrupt in its substance'."
+    },
+    {
+     "claim": "Wrong choices: a battle of kings, a landing of foreign ships, a burning of holy books",
+     "result": "ok",
+     "source": "https://sites.uwm.edu/carlin/?p=1011",
+     "note": "None is in the report. It speaks of Mars 'breeding anger and wars', but names no battle as a cause."
+    },
+    {
+     "claim": "Context: Saturn, Jupiter and Mars; belief taken from Aristotle and others",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Paris_Concilium",
+     "note": "The report cites Aristotle (a work then thought to be his), Albert the Great, Hippocrates and Ptolemy."
+    },
+    {
+     "claim": "Context: the doctors wrote that every plague comes by the will of God",
+     "result": "ok",
+     "source": "https://web.stanford.edu/class/history13/Readings/Horrox.htm",
+     "note": "'Any pestilence proceeds from the divine will.'"
+    }
+   ]
+  },
+  "7ec7dfc6fd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Jews and Christians walked out to pray with the Muslims",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/source/1354ibnbattuta-plague.asp",
+     "note": "'The Jews came with their Book of the Law and the Christians with their Gospel.'"
+    },
+    {
+     "claim": "Governor ordered three days of fasting; late July 1348",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/source/1354ibnbattuta-plague.asp",
+     "note": "The viceroy Arghun Shah, in the latter part of July 1348."
+    },
+    {
+     "claim": "At dawn, weeping, Qurans in hand, great lords barefoot",
+     "result": "ok",
+     "source": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/return-home-1346-1349",
+     "note": "After the dawn prayer they went out together, 'all of them in tears'; Gibb has 'the amirs barefooted'."
+    },
+    {
+     "claim": "A mosque beyond the walls",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/1354ibnbattuta-plague.asp",
+     "note": "The Mosque of the Footprints: the people went out to it on foot and then went back into the city."
+    },
+    {
+     "claim": "Wrong choices are wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Black_Death_in_the_Middle_East",
+     "note": "None is named by Ibn Battuta. Another account adds Samaritans, who are not among the choices."
+    },
+    {
+     "claim": "Context: they prayed until nearly noon",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/source/1354ibnbattuta-plague.asp",
+     "note": "'Until near midday.'"
+    },
+    {
+     "claim": "Context: Muslim cities struck as hard as Europe's; Cairo lost about a third",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Black_Death_in_the_Middle_East",
+     "note": "200,000 dead, a third of Cairo. Borsch puts the wider Middle East near 42 percent (https://islamiclaw.blog/2020/05/29/stuart-borsch/), inside Europe's range. Dols's older count for Cairo is lower (about 90,000)."
+    }
+   ]
+  },
+  "81485b3fc0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the name meant forty days",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quarantine",
+     "note": "From the Venetian quarantena, 'forty days'. Grokipedia agrees."
+    },
+    {
+     "claim": "Ragusa's law of 1377; waiting in a place apart, such as an empty island",
+     "result": "ok",
+     "source": "https://www.history.com/articles/quarantine-black-death-medieval",
+     "note": "July 27, 1377: a month on the islet of Mrkan (uninhabited) or in the town of Cavtat."
+    },
+    {
+     "claim": "Venice and other ports did the same",
+     "result": "ok",
+     "source": "https://sciencefriday.com/?p=47253",
+     "note": "Venice had plague hospitals outside the city; 'Marseilles, Pisa, and various other cities adopted similar measures' in the next 80 years."
+    },
+    {
+     "claim": "Wrong choices are wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quarantine",
+     "note": "Ragusa's own wait was about a month, but the word never meant four weeks."
+    },
+    {
+     "claim": "Context: thirty days at Ragusa, later forty at Venice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quarantine",
+     "note": "The Venetian Senate set forty in 1448. (Grokipedia contradicts itself on Ragusa, 30 and 40; the law's text says a month.)"
+    },
+    {
+     "claim": "Context: the number may come from the Bible; people saw that it passed between persons",
+     "result": "ok",
+     "source": "https://www.history.com/articles/quarantine-black-death-medieval",
+     "note": "Said as 'may have been', which is right: the reason is not known for certain."
+    }
+   ]
+  },
+  "268c5c892e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the pope pointed out that the plague struck lands where no Jews lived",
+     "result": "ok",
+     "source": "https://jewinthepew.org/2015/09/26/26-september-1348-pope-clement-vi-exonerates-jews-from-causing-the-black-death-otdimjh",
+     "note": "The bull of September 26, 1348: it afflicted 'both Jews and many other nations ... to whom a common existence with Jews is unknown'."
+    },
+    {
+     "claim": "The pope wrote before Strasbourg, and wrote that the Devil had fooled the accusers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pope_Clement_VI",
+     "note": "Two bulls, July 6 and September 26, 1348: 'seduced by that liar, the Devil'."
+    },
+    {
+     "claim": "Wrong choices were not the pope's arguments",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Persecution_of_Jews_during_the_Black_Death",
+     "note": "The bull says nothing of wells shared, towns without wells, or how fast a poison works."
+    },
+    {
+     "claim": "The guilds threw out the council that protected the Jews; February 1349",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Strasbourg_massacre",
+     "note": "February 9 and 10; the burning was on February 14."
+    },
+    {
+     "claim": "The new council had 'hundreds' of Jews burned to death",
+     "result": "uncertain",
+     "source": "https://sourcebooks.fordham.edu/jewish/1348-jewsblackdeath.asp",
+     "note": "This is the lowest figure in use, and it stands with no count beside it. The city's chronicle says 'about two thousand'; Grokipedia says 'up to 2,000'; Wikipedia's page on the persecutions says about 2,000. Only Wikipedia's History of the Jews in Alsace has 'several hundred'. In a stance unit it reads as softened. Fix: keep 'hundreds' in the stem and add to the context 'The city's chronicle says that about 2,000 were burned', or put in the stem 'burned them to death, about 2,000 by the city's own chronicle'."
+    },
+    {
+     "claim": "The plague had not yet come to Strasbourg",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/jewish/1348-jewsblackdeath.asp",
+     "note": "It came in the summer of 1349."
+    },
+    {
+     "claim": "Context: debts canceled, money shared out, and the chronicle's words",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/jewish/1348-jewsblackdeath.asp",
+     "note": "'The money was indeed the thing that killed the Jews' is word for word in the translation."
+    }
+   ]
+  },
+  "c3a50ba2fa": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the king also fined the landowners who hired them",
+     "result": "ok",
+     "source": "https://elfinspell.com/ChaucerEngland2a.html",
+     "note": "Knighton: 'the King levied heavy fines upon abbots, priors, knights of great and less degree', and others."
+    },
+    {
+     "claim": "Wrong choice 'The priests who fed them' is wrong",
+     "result": "uncertain",
+     "source": "https://avalon.law.yale.edu/medieval/statlab.asp",
+     "note": "Too near the truth. The order of 1349 forbade anyone to give alms to people able to work (on pain of prison), and the abbots and priors whom Knighton says were fined were churchmen; the context itself names abbots. Fix: replace it with a group the order never touched, such as 'The soldiers who guarded them'."
+    },
+    {
+     "claim": "Wrong choices 'The sheriffs who freed them' and 'The townsmen who hid them'",
+     "result": "ok",
+     "source": "https://www.umsl.edu/~gradyf/medieval/statute.htm",
+     "note": "Knighton names neither. Close neighbor: the law of 1351 let the justices fine stewards, bailiffs and constables who hid offenders for a gift, and made sheriffs hand back money taken from workers. It sets no fine on sheriffs for freeing workers, so the choice stands as worded."
+    },
+    {
+     "claim": "The plague killed perhaps half the people of England",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Black_Death_in_England",
+     "note": "40 to 60 percent is widely accepted."
+    },
+    {
+     "claim": "The order of 1349 and the law of 1351; old wages",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/medieval/statlab.asp",
+     "note": "The wages of the king's twentieth year (about 1346)."
+    },
+    {
+     "claim": "Knighton: the workers took no notice; many were fined; crops lost if a man did not pay",
+     "result": "ok",
+     "source": "https://elfinspell.com/ChaucerEngland2a.html",
+     "note": "'They paid no heed to the King's mandate.'"
+    },
+    {
+     "claim": "Context: wages rose because workers were scarce, and a law could not change that",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Black_Death",
+     "note": "The Austrian account, not disputed here by ruling. The figures stand: 2 pence a day before 1348, 3 to 4 pence by the mid-1350s."
+    }
+   ]
+  },
+  "9eb7296de1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: rebels burned the lord's written records at many manors and abbeys",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peasants%27_Revolt",
+     "note": "Essex, Norfolk, the Ipswich area, St Albans Abbey. Grokipedia: court rolls burned 'to nullify legal obligations'."
+    },
+    {
+     "claim": "The new tax 'took the same sum from rich and poor'",
+     "result": "error",
+     "source": "https://constitution.org/1-History/sech/sech_063.htm",
+     "note": "Many school accounts say so, but the grant of 1380 itself does not. It set three groats (a shilling) for each lay person over fifteen as the rate, then said that each was to be charged 'according to his ability' and that 'the well-to-do shall according to their ability aid the lesser folk': no more than sixty groats for the richest man and his wife, no less than one groat for any couple. Fix: 'They hated a new tax, set at a shilling for every person over fifteen.'"
+    },
+    {
+     "claim": "Wat Tyler and thousands marched on London in June 1381; Richard II was fourteen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peasants%27_Revolt",
+     "note": ""
+    },
+    {
+     "claim": "He promised to end serfdom and took it back less than three weeks later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peasants%27_Revolt",
+     "note": "June 14 to July 2, 1381. Grokipedia dates the revoking to June 23; the sentence holds either way."
+    },
+    {
+     "claim": "Wrong choices are wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peasants%27_Revolt",
+     "note": "Houses were looted and some burned, but no source tells of plows, grain or banners burned at many manors."
+    },
+    {
+     "claim": "Context: the mayor of London and a king's man killed Tyler; serfdom faded as lords took rent",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Peasants'_Revolt",
+     "note": "William Walworth and the squire Ralph Standish, June 15. Villeinage had all but vanished by the middle 1400s."
+    }
+   ]
+  },
+  "723f40f102": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Edward was turned down because his claim came through his mother",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hundred_Years%27_War",
+     "note": "Isabella 'could not transmit a right she did not possess'. Grokipedia agrees. The nobles also did not want an English king, which is not among the choices."
+    },
+    {
+     "claim": "Charles IV died in 1328 with no son or brother; Edward was his nephew; Philip a cousin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hundred_Years%27_War",
+     "note": ""
+    },
+    {
+     "claim": "Philip took Edward's southwestern lands in 1337, and Edward claimed the kingdom",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hundred_Years'_War",
+     "note": "Confiscated May 24, 1337; Edward's claim October 1337, and again in 1340."
+    },
+    {
+     "claim": "116 years, with long truces",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hundred_Years'_War",
+     "note": "1337 to 1453."
+    },
+    {
+     "claim": "Wrong choices: the pope, the dead king's will, the language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hundred_Years%27_War",
+     "note": "The pope's backing of the rule came in 1340, after the choice. Charles IV left the choice to the nobles if his child was a girl; he did not bar Edward."
+    },
+    {
+     "claim": "Context: England kept only Calais in 1453",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hundred_Years%27_War",
+     "note": "Lost in 1558."
+    }
+   ]
+  },
+  "90ac59872e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Edward had his knights stand and fight on foot",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy",
+     "note": "'The English men-at-arms were all dismounted.' Froissart: 'every man was afoot' (https://luminarium.org/encyclopedia/crecyfroissart.htm)."
+    },
+    {
+     "claim": "The French army was about twice the size; August 1346",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy",
+     "note": "August 26. Rogers: 'at least twice as large', perhaps three times."
+    },
+    {
+     "claim": "The French charged again and again until long after dark",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy",
+     "note": "The charges 'continued late into the night'. The English translation of Froissart ends it 'about evensong time', and Grokipedia at nightfall; the later hour is the modern account."
+    },
+    {
+     "claim": "Wrong choices are wrong",
+     "result": "ok",
+     "source": "https://luminarium.org/encyclopedia/crecyfroissart.htm",
+     "note": "The wood was behind the army and held the horses, not hidden knights."
+    },
+    {
+     "claim": "Context: horses left in the rear; knights beside archers; arrows brought down the horses",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy",
+     "note": ""
+    },
+    {
+     "claim": "Context: more than 1,500 French lords and knights counted dead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy",
+     "note": "1,542, by the English heralds' count, and said as theirs."
+    },
+    {
+     "claim": "Context: Henry V won in much the same way at Agincourt in 1415",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Agincourt",
+     "note": "October 25, 1415: archers and men-at-arms on foot. Most of the French fought on foot there too, after a failed charge on horseback; 'much the same way' speaks of the English and holds."
+    }
+   ]
+  },
+  "698cc818b1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: French kings were crowned at Reims",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+     "note": "Joan 'remained insistent that Charles must be crowned'."
+    },
+    {
+     "claim": "She reached Orleans in April 1429, and the siege ended nine days later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+     "note": "April 29 to May 8."
+    },
+    {
+     "claim": "The captains wanted Normandy; Joan wanted Reims and got her way",
+     "result": "ok",
+     "source": "https://joan-of-arc.org/joanofarc_footnote_382.html",
+     "note": "The testimony of the Count of Dunois."
+    },
+    {
+     "claim": "The march ran through enemy country",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Joan_of_Arc",
+     "note": "Held by the Burgundians and the English."
+    },
+    {
+     "claim": "Wrong choices are wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+     "note": "Henry VI was in England; her saints (Michael, Catherine and Margaret) are not buried at Reims; no Scottish army waited there."
+    },
+    {
+     "claim": "Context: crowned July 17, 1429; the commander's words; a boy king of seven",
+     "result": "ok",
+     "source": "https://joan-of-arc.org/joanofarc_footnote_382.html",
+     "note": "'When the King was crowned and consecrated the power of the enemy would always diminish.' Henry VI was born December 6, 1421."
+    }
+   ]
+  },
+  "48a9fa06ae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: most of her words come from the records of the court that condemned her",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/basis/joanofarc-trial.asp",
+     "note": "Her letters, which she dictated, are few; 'most' holds."
+    },
+    {
+     "claim": "Tried at Rouen in 1431 by churchmen on the English side, and burned",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trial_of_Joan_of_Arc",
+     "note": "May 30, 1431, under Bishop Cauchon."
+    },
+    {
+     "claim": "Twenty-five years later the Church heard 115 witnesses and threw out the verdict",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trial_of_Joan_of_Arc",
+     "note": "1456. Grokipedia gives 115 in one place and other counts elsewhere; 115 is the usual one."
+    },
+    {
+     "claim": "Joan had never been taught to write",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+     "note": "'She was not taught to read and write in her childhood.' She may later have learned to sign her name."
+    },
+    {
+     "claim": "Wrong choices are wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trial_of_Joan_of_Arc",
+     "note": "No such diary, brothers' letters or chaplain's book is the source of her words."
+    },
+    {
+     "claim": "Context: three clerks wrote down questions and answers each day and compared notes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trial_of_Joan_of_Arc",
+     "note": "Three notaries, headed by Guillaume Manchon, who 'collated them each day'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "facts.md F19 needs the same mend as question 9eb7296de1: the tax of 1380 was set at a shilling a head, but the grant told the well-to-do to help the poor (from one groat to sixty a couple), so the card must not say that rich and poor paid the same. F3 should add the fur hypothesis (PNAS, 2018) as a reason that furs cannot be a wrong choice. The PMC pages, NPR and nature.com could not be opened; other sources covered every claim that rested on them."
+}
