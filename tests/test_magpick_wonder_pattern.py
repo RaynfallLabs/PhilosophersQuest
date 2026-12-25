@@ -23,6 +23,12 @@ A question is a magpick violation if BOTH:
 - Fail if a NEW (bank, index) sneaks in.
 - Also fail if the total count grows.
 
+**The one exemption (Brandon, 2026-12-24):** history asks a plain date when it
+is one of the "truly historical dates every kid should know". The list is
+`anchor_dates` in `bankbuild/history_refresh/config.json`; a year outside it
+still fails here, and `tests/test_history_grade_bank.py` pins that each date is
+asked once.
+
 **How to reduce the baseline:** after fixing more questions (reframe to a
 wonder answer, restructure to Lincoln-272 shape, or replace), regenerate
 via `tools/quiz_gate/rebaseline_magpick.py`. Baseline should only ever
@@ -65,10 +71,19 @@ def is_magnitude_stem(stem: str) -> bool:
     return bool(MAGNITUDE_STEM_RE.search(stem))
 
 
+def history_anchor_years() -> set[str]:
+    """The bare years history may ask (Brandon's dates every kid should know)."""
+    config = json.loads((ROOT / 'bankbuild' / 'history_refresh' / 'config.json').read_text(encoding='utf-8'))
+    return {m.group(0) for tier, dates in config['anchor_dates'].items() if tier != 'note'
+            for d in dates if (m := re.match(r'\d{4}\b', d))}
+
+
 def scan_bank(bank: str) -> list[int]:
     qs = json.loads((ROOT / 'data' / 'questions' / f'{bank}.json').read_text(encoding='utf-8'))
+    allowed = history_anchor_years() if bank == 'history' else set()
     return [i for i, q in enumerate(qs)
-            if is_ratio_answer(q.get('answer', '')) and is_magnitude_stem(q.get('question', ''))]
+            if is_ratio_answer(q.get('answer', '')) and is_magnitude_stem(q.get('question', ''))
+            and q['answer'].strip() not in allowed]
 
 
 def _load_baseline() -> dict[str, list[int]]:

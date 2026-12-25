@@ -4,9 +4,12 @@ date: 2026-05-13
 subject: history
 in_game_action: equipping accessories (threshold mode)
 style_verdict: STORY-DRIVEN — history as the story of humanity, moments + people as the portals
+status: SUPERSEDED 2026-12-25 — replaced by the grade-aligned bank (bankbuild/history_refresh/, PIPELINE.md §17.4); this design is history
 ---
 
 # Subject: History
+
+> **SUPERSEDED (2026-12-25).** The 4,546-question story-ladder bank this page describes is retired. Brandon ruled on 2026-12-24: tier = school grade (T1 5th ... T5 9th), 1,000 questions, 200 a tier, in 128 one-tier units from a grade-by-grade curriculum map. T1 is mostly the United States, T2 the ancient world, T3 the Middle Ages to about 1750, T4 the United States to 1914, T5 the world since 1789, through 2016. A plain date is asked only when it is one every kid should know. Austrian economics is the foundation wherever history touches economics; the New Deal and the Obama presidency are told critically, by the record. The story voice of this page carries over. The live design is `bankbuild/history_refresh/` (README.md, config.json, specs/) and PIPELINE.md §17.4. The old bank and cards are archived in `bankbuild/history/_pre_refresh_backup/`.
 
 History is the **story of humanity**. The bank teaches kids that real people faced real choices under real pressure, and that what they did shapes the world we live in. Kids should leave hearing names — **Thermopylae, Magna Carta, Trenton, Gettysburg, Solzhenitsyn, Sobieski, Wilberforce, Reagan, Sun Tzu, Akbar, Saladin** — and feel those names *mean* something.
 

@@ -233,8 +233,8 @@ def test_anti_rote_lets_grade_aligned_low_tiers_ask_basics(tier, status):
     """Science is grade-aligned (2026-11-25): T1-T2 are 5th-6th grade basics."""
     q = make_question(question="What is the chemical symbol for gold?", tier=tier)
     assert validate_anti_rote(q, subject="science").status == status
-    # Another bank's T1 is not exempt.
-    assert validate_anti_rote(q, subject="history").status == GateStatus.FAIL
+    # A bank that is not grade-aligned has no such pass at T1.
+    assert validate_anti_rote(q, subject="economics").status == GateStatus.FAIL
 
 
 @pytest.mark.parametrize("tier,status", [(1, GateStatus.NA), (2, GateStatus.NA),
@@ -247,7 +247,7 @@ def test_anti_rote_philosophy_is_grade_aligned_and_names_its_thinkers(tier, stat
     who = make_question(question="Who wrote the line 'I think, therefore I am'?", tier=tier)
     assert validate_anti_rote(who, subject="philosophy").status in (GateStatus.NA, GateStatus.PASS)
     # Only philosophy: another bank's "Who wrote" still fails.
-    assert validate_anti_rote(who, subject="history").status == GateStatus.FAIL
+    assert validate_anti_rote(who, subject="economics").status == GateStatus.FAIL
 
 
 @pytest.mark.parametrize("tier,status", [(1, GateStatus.NA), (2, GateStatus.NA),
@@ -272,6 +272,18 @@ def test_anti_rote_geography_is_grade_aligned(tier, status):
     assert validate_anti_rote(q, subject="geography").status == status
     who = make_question(question="Who discovered the source of the Blue Nile?", tier=3)
     assert validate_anti_rote(who, subject="geography").status == GateStatus.FAIL
+
+
+@pytest.mark.parametrize("tier,status", [(1, GateStatus.NA), (2, GateStatus.NA),
+                                         (3, GateStatus.FAIL), (5, GateStatus.FAIL)])
+def test_anti_rote_history_is_grade_aligned(tier, status):
+    """History is grade-aligned (2026-12-24): T1-T2 are 5th-6th grade basics
+    (Columbus, the Mayflower, the pharaohs), and from T3 a bare lookup still
+    fails. History is no attribution bank."""
+    q = make_question(question="In what year did Columbus reach the Americas?", tier=tier)
+    assert validate_anti_rote(q, subject="history").status == status
+    who = make_question(question="Who invented the cotton gin?", tier=4)
+    assert validate_anti_rote(who, subject="history").status == GateStatus.FAIL
 
 
 def test_anti_rote_pattern_list_in_sync_with_moral_vision_doc():
