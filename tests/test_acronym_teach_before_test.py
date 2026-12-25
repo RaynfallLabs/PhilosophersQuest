@@ -228,7 +228,10 @@ ACRONYM_ALLOW = {'US','USA','UK','EU','UN','TV','DNA','RNA','CO2','H2O',
                  'AKA','ETA','ASAP','DIY','HBO','NBC','ABC','CBS','MTV',
                  'COVID','SARS','CDC','WHO','IQ','EQ',
                  'DC','MCU','NES','SNES','LEGO','MMO','RPG','FPS',
-                 'DJ','KJV','USS','USSR','HMS','RAF','SA','UV','MIT'}
+                 'DJ','KJV','USS','USSR','HMS','RAF','SA','UV','MIT',
+                 # The XYZ Affair (1797-98): a name, not an acronym. The letters stood
+                 # for the three French agents, and the stem that uses it says so.
+                 'XYZ'}
 
 
 def _find_unexplained_acronyms(stem: str) -> list[str]:
