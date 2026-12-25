@@ -343,3 +343,7 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   passes it, and take the Choctaw out of the Removal Act question's context. Ross's 15,665 names belong to
   the protest of 1838; the scope line in units.json mixes it with the earlier one. The dead: Butler's
   estimate of about 4,000, with the range, wherever the number stands.
+- `the-trail-of-tears`, after the fact-check: the Choctaw question (R1) goes in with the fact-check's stem
+  ("To be free"), "the first of the southeastern nations", and the dogs only as the book's story. Worcester
+  and Butler: never say that they feared Georgia's joining South Carolina. Ross's names before the vote:
+  "about 15,000". The Seminole stem is kept to the far south of Florida.
