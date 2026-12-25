@@ -238,3 +238,13 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   Ascalon letter moves to its context) and add what came of the Crusades, the Italian cities'
   streets in the ports, as an eleventh, sourced. The card tells the Children's Crusade with the
   historians' doubt, and al-Kamil's offer and the treaty of 1229.
+- `england-learns-to-bind-its-kings`: take the judge's rewrites and add the "judgment of his
+  equals" question as an eleventh. The villein question is keyed on "A free man". The card has the
+  widow who paid not to marry, the earl who would neither go nor hang, and 1297.
+- `plague-and-the-hundred-years-war`: take the judge's eight rewrites, keeping eleven questions.
+  Strasbourg: the well-poisoning is called a lie at once, and the dead are "about 2,000 by the
+  city's own chronicle". Wages: the key is the landowners' reason (their crops), and the context says
+  that wages rose because workers were scarce and that a law could not change that. The card has
+  Castillon, the flagellants and John Ball (his rhyme as the chronicler's).
+- `the-aztec-and-the-inca`: take the judge's one rewrite and add the Inca stones as a tenth. The girl
+  of Llullaillaco and the runners go on the card.
