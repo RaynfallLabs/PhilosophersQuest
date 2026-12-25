@@ -786,3 +786,13 @@ All ten keys hold. Take every mend in factcheck.json as it is written. Beyond th
 - VILNIUS: the men behind the attack blamed the commander; that sentence has its doer.
 - RESERVES: R3 (Thatcher on Germany) is the first substitute, R2 (the stamp) the second. R5 is out while the Yeltsin stem stands.
 - The judge is asked to test hardest the pope (the odd one out?), Chernobyl (known to many), the committee (the only strange thing), the grocery store (known to many) and Srebrenica (the most cold-blooded reason).
+
+## whom-to-believe, after the fact-check
+All eleven keys hold. Take every mend in factcheck.json as it is written. Beyond them:
+- PROCOPIUS: one man wrote both books, so they are one witness and not two. That is the lesson of the question.
+- VALLA AND GREAT ZIMBABWE must teach one rule and not two: judge the proof, and ask to see the evidence for a doubt. Who gains is a reason to look harder, never a proof.
+- GREAT ZIMBABWE: the rule of 1970 is told in our own words, not quoted. On the card, Caton-Thompson proved that Africans built it and is not made a champion of the builders.
+- JERUSALEM: the scholar had left in 1096, and the context says that he did not see the city fall. The Frankish priest's words stand whole.
+- LANDA: 'the signs in the list'; the list was lost until the 1860s.
+- DOMESDAY: 'almost twenty years'; merchants for lords.
+- The unit has eleven, so nothing is added. First substitute: the Maya Codex of Mexico (a doubted thing that proved true); second, Valla's coins.

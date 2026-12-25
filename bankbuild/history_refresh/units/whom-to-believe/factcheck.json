@@ -1,0 +1,529 @@
+{
+ "unit": "whom-to-believe",
+ "questions": {
+  "547d04616b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: men named Wadard and Vital held land in 1086 from Bishop Odo",
+     "result": "ok",
+     "source": "https://pase.ac.uk/domesday/name/3397",
+     "note": "Wadard: nearly all his land is under 'Odo, bishop of Bayeux' (Farningham and Maplescombe in Kent; Cogges, Cassington and others in Oxfordshire; more in Lincolnshire, Surrey, Dorset). Vitalis 'of Whitstable': Swalecliffe, Whitstable and Siffleton in Kent, all under Odo (https://pase.ac.uk/domesday/person/51638). White (Cambridge) finds 'no reason to doubt' that they are the men of the Tapestry; Hugh Thomas calls that premise 'unproven' (search extract only; his chapter is a scan that would not open as text). The stem's 'men with those names' is rightly careful."
+    },
+    {
+     "claim": "STEM: 'holding land from one great landowner'",
+     "result": "uncertain",
+     "source": "https://pase.ac.uk/domesday/person/51638",
+     "note": "Each man had a second lord too: Wadard held Northbourne from the abbot of St Augustine's in Canterbury, Vital held Whitstable, Westgate and Wingham from the archbishop of Canterbury. Odo is the only great lord the two had in common. MEND (last two sentences of the stem): 'In 1086 the Domesday Book, a list of who held England's land, shows men with those names in Kent, both holding land from the same great lord. Who was it?'"
+    },
+    {
+     "claim": "STEM: 'Nobody wrote down who had ordered it.'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Bayeux_Tapestry",
+     "note": "What is known is only that no record of the time that survives says so. MEND: 'No record says who ordered it.'"
+    },
+    {
+     "claim": "Linen, colored wool, about 230 feet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+     "note": "68.38 meters is 224 feet; '230 feet' comes from the rounded 'nearly 70 metres'. 'About 225 feet' would be nearer. Either can stand."
+    },
+    {
+     "claim": "WRONG CHOICES: Eustace, Edith, Matilda",
+     "result": "ok",
+     "source": "https://pase.ac.uk/domesday/name/3394/",
+     "note": "The lists of every Wadard and every Vitalis in Domesday Book show none under Count Eustace or either queen. Each has been put forward as the maker or patron, so they are fair. For the judge: both queens were dead by 1086 (Edith on December 18, 1075; Matilda in November 1083), so a sharp reader can strike them out."
+    },
+    {
+     "claim": "'two men of no fame'",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/books/bayeux-tapestry-and-its-contexts/prosopography-of-the-bayeux-embroidery-and-the-community-of-st-augustines-canterbury-white/2AAD338CCD15B462CB7444E4E1ADFDC8",
+     "note": "White's heading for Turold, Wadard and Vital is 'Three Obscure Figures'."
+    },
+    {
+     "claim": "CONTEXT: Odo is in it four times, once waving a club to hearten the young soldiers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bayeux_Tapestry_tituli",
+     "note": "Four times (https://en.wikipedia.org/wiki/Bayeux_Tapestry). The words over him say that he is 'holding a club' and 'gives strength to the boys'."
+    },
+    {
+     "claim": "CONTEXT: most historians think that Odo ordered it; an old French legend gave it to Queen Matilda; William's half brother",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+     "note": "'generally thought to have been commissioned by Bishop Odo'; 'French legend maintained' that Matilda made it. Same mother: https://en.wikipedia.org/wiki/Odo_of_Bayeux."
+    }
+   ]
+  },
+  "cbeb3432f3": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the sworn groups were half English and half French",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44021/44021-h/44021-h.htm",
+     "note": "J. H. Round, Feudal England, from the Inquest of Cambridgeshire: 'There were, practically, for each Hundred exactly eight juratores, half of them French and half English.' Fifteen lists are from Cambridgeshire and three from Hertfordshire."
+    },
+    {
+     "claim": "WRONG CHOICE: 'Half were lords and half were villagers'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/files/44021/44021-h/44021-h.htm",
+     "note": "A second right answer by the very scholar who found the pattern. Round says that the French half were tenants of the Norman lords, while the English half 'cannot be identified as under-tenants', and he presumes that most of them 'belonged to the township deputations', which were made up of the priest, the reeve and six villagers. A bright student could defend it. SWAP: 'Half were merchants and half were farmers'. No juror in the lists he prints is a merchant."
+    },
+    {
+     "claim": "WRONG CHOICES: priests and farmers; old men and young",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44021/44021-h/44021-h.htm",
+     "note": "In the lists read, one juror is called a priest (Edwin) and one a reeve of his hundred (Richard). No list sorts the men by age."
+    },
+    {
+     "claim": "STEM: William 'had been king of England for twenty years' in 1086",
+     "result": "error",
+     "source": "https://sourcebooks.fordham.edu/source/domesday1.asp",
+     "note": "He was crowned on December 25, 1066, and the men went out in 1086, so it was a little over nineteen years. MEND: 'had been king of England for almost twenty years when he sent men through the land in 1086'."
+    },
+    {
+     "claim": "STEM: they asked who held the land and what it was worth, then and before he came",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/domesday1.asp",
+     "note": "'in the time of king Edward, and when king William gave it, and as it is now'."
+    },
+    {
+     "claim": "STEM: the English named it after the Day of Judgment because nobody could escape what it said",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/medieval/excheq.asp",
+     "note": "Dialogue of the Exchequer, about 1179: 'This book is called by the natives Domesday; that is, by metaphor, the day of judgment', since a sentence of that 'strict and terrible last trial cannot possibly be eluded'."
+    },
+    {
+     "claim": "CONTEXT: 'each group had eight sworn men, four English and four French'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/44021/44021-h/44021-h.htm",
+     "note": "Sixteen of the eighteen had eight; two double hundreds 'had sixteen each', still half and half. MEND: 'The lists come from Cambridgeshire and Hertfordshire. Almost every group had eight sworn men, four English and four French.'"
+    },
+    {
+     "claim": "CONTEXT: losers and winners had to swear to the same words; the lesson",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44021/44021-h/44021-h.htm",
+     "note": "Round: 'Conquerors and conquered were alike bound by their common sworn verdicts.' The lesson is no wider than the story."
+    }
+   ]
+  },
+  "0173866427": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY, in the Buildings: he hardly ate or slept, and it marked him as God's man",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/65404/pg65404-images.html",
+     "note": "Buildings I.7: 'He used to pass two days entirely without food', 'rose from his bed at early dawn to watch over the State', went to rest late and would 'almost immediately arise, as though disliking his bed'. The sickness in his knee was 'forced out of a body dedicated to God'."
+    },
+    {
+     "claim": "KEY, in the Secret History: the same habit proves him a demon",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/procop-anec.asp",
+     "note": "Chapter 12: how could he be anything but an evil spirit who 'never knew honest satiety of drink or food or sleep'? He and Theodora were 'man-demons'. Chapter 13: 'hardly sleeping at all', 'perhaps a single hour', 'would often go without food for two days and nights'."
+    },
+    {
+     "claim": "STEM: he hid the book because the emperor's spies would have had him killed",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/procop-anec.asp",
+     "note": "Preface: 'their hordes of spies would have found out about it, and they would have put me to a most horrible death.'"
+    },
+    {
+     "claim": "WRONG CHOICES: cold, silence, age",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/procop-anec.asp",
+     "note": "Neither passage speaks of cold or of age, and the Secret History says the opposite of silence: 'no one who sought audience with him was ever denied'. It does have him walk at night without a head, and no choice touches that."
+    },
+    {
+     "claim": "CONTEXT: 'The two books agree on what the emperor did, so that part is probably true.'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Procopius",
+     "note": "The lesson claims more than the story shows. One man wrote both books, so they are one witness and not two, and in a unit on evidence that matters. Both books also tie the two days without food to the fast before Easter. MEND (whole context): 'In the Buildings Justinian goes two days without food before Easter, and he rises at dawn to watch over the state. In the Secret History no true man could live on so little food and sleep. The two books agree on what the emperor did. But one man wrote both, so they are one witness and not two. What the habit meant is only his opinion. Historians still argue over how much of the Secret History Procopius believed himself.'"
+    },
+    {
+     "claim": "CONTEXT: historians still argue over what he believed; he knew the court",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Procopius",
+     "note": "Börm (perhaps written as insurance in case Justinian fell), Kaldellis (a serious attack on a tyrant), Pfeilschifter (a literary invective). He was legal adviser to the general Belisarius from 527 (https://grokipedia.com/page/Procopius)."
+    }
+   ]
+  },
+  "8f8a2bf639": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the words gave it away",
+     "result": "ok",
+     "source": "https://history.hanover.edu/texts/vallapart2.html",
+     "note": "Valla, p. 85: 'Whoever heard of satraps being mentioned in the councils of the Romans?' P. 95: Byzantium was 'not yet a patriarchate, nor a see, nor a Christian city, nor named Constantinople'. He calls the text 'barbarously written'."
+    },
+    {
+     "claim": "WRONG CHOICES: ink, seal, paper from a later time",
+     "result": "ok",
+     "source": "https://history.hanover.edu/texts/vallapart2.html",
+     "note": "He does speak of all three, so this was read with care. He mocks a gift of the world signed 'on paper alone and with ink' (p. 83), asks for 'gold seals, marble inscriptions' (p. 75) and asks 'Was it paper or parchment?' (p. 135). He never says that ink, seal or paper was of a later age. All three stay wrong as worded."
+    },
+    {
+     "claim": "STEM: Constantine 'gave the pope the rule of Rome and all the West'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Donation_of_Constantine",
+     "note": "'the city of Rome, and all the provinces, places and cities of Italy and the western regions'."
+    },
+    {
+     "claim": "STEM: 1440; he worked for a king at war with the pope",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lorenzo_Valla",
+     "note": "He served Alfonso of Aragon from 1435, who was fighting for Naples and in conflict with Pope Eugene IV. Alfonso made peace with the pope in 1443 (https://plato.stanford.edu/entries/lorenzo-valla/)."
+    },
+    {
+     "claim": "CONTEXT: 'It had been made in the 700s.'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Donation_of_Constantine",
+     "note": "'Composed probably in the 8th century'; Grokipedia's dates run from 751 to 767. MEND: 'It had probably been made in the 700s.'"
+    },
+    {
+     "claim": "CONTEXT: 'A few years later another pope, Nicholas V, gave Valla work in Rome.'",
+     "result": "uncertain",
+     "source": "https://plato.stanford.edu/entries/lorenzo-valla/",
+     "note": "True, but the date is known. MEND: 'In 1447 another pope, Nicholas V, brought Valla to Rome and gave him work.' He became a papal scribe then and a papal secretary in 1455."
+    },
+    {
+     "claim": "CONTEXT: satraps, and Constantinople 'before there was such a city'",
+     "result": "ok",
+     "source": "https://history.hanover.edu/texts/vallapart2.html",
+     "note": "Clearer: 'before there was a city of that name', since the town of Byzantium stood there."
+    }
+   ]
+  },
+  "b3bc35d7cd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: monks who had once been soldiers",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad14.asp",
+     "note": "Alexiad XIV.7: 'from a few old men who were soldiers when my father seized the Roman sceptre but have fallen upon evil times and retired from the turmoil of the world to the calm life of monasteries'."
+    },
+    {
+     "claim": "WRONG CHOICES: crusaders, doctors, captives",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad14.asp",
+     "note": "The chapter names her father, her uncles, George Palaeologus, men who went on campaign with him, the written notes and the old soldiers. She questions no crusader, doctor or freed captive in it."
+    },
+    {
+     "claim": "STEM: 'she wrote that she loved truth more'",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad14.asp",
+     "note": "'though I hold him dear, I hold truth dearer still.'"
+    },
+    {
+     "claim": "STEM: about thirteen when the first crusaders arrived",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anna_Komnene",
+     "note": "Born December 1, 1083. The first bands came in the summer of 1096, when she was twelve, and the princes that winter and spring, when she was thirteen."
+    },
+    {
+     "claim": "STEM: in her old age, shut away from the court",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anna_Komnene",
+     "note": "At the convent of Kecharitomene in Constantinople, in the 1140s or 1150s. In her own words 'the powers that be have condemned us to this ridiculous position'."
+    },
+    {
+     "claim": "CONTEXT: the plain notes, her father and uncles",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad14.asp",
+     "note": "The notes were 'simple in diction and incurious and strictly truthful'; she judged her history 'by comparing and examining what I had written with what they told me'."
+    },
+    {
+     "claim": "CONTEXT: she praises her father and calls the crusaders barbarians; the lesson",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alexiad",
+     "note": "The lesson says no more than the story shows."
+    }
+   ]
+  },
+  "d62ddbb877": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Abu Bakr Ibn al-Arabi, a Muslim scholar who had lived in Jerusalem, put the dead in the mosque at about 3,000",
+     "result": "ok",
+     "source": "https://www.catholic.com/magazine/online-edition/liberating-jerusalem-the-success-of-the-first-crusade",
+     "note": "Benjamin Kedar, 'The Jerusalem Massacre of July 1099', Crusades 3 (2004), p. 75 by this page's footnote. By the search extract of his article, Ibn al-Arabi writes that on that Friday morning 3,000 men and women, 'including God-fearing and learned worshippers', were killed in the Mosque al-Aqsa. Extracts in Arabic from his Siraj al-muridin agree: about 3,000 worshippers and scholars cut down in one morning. The same book says that a man on the roof of al-Aqsa saw nearly 1,000 women killed (opened at https://shamela.ws/book/1211/2228). NOT OPENED: Kedar's article itself."
+    },
+    {
+     "claim": "WRONG CHOICES: judge of Damascus, knight, monk",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/cde-jlem.asp",
+     "note": "No Latin writer read gives a number near 3,000. Fulcher says 'almost ten thousand' in the temple; Raymond gives none; the Gesta says that nobody knows but God. No count was found from the judge of Damascus."
+    },
+    {
+     "claim": "STEM: a priest 'called it a just judgment of God'",
+     "result": "error",
+     "source": "https://sourcebooks.fordham.edu/source/cde-jlem.asp",
+     "note": "The words are cut and the cut softens them. Raymond of Aguilers wrote: 'it was a just and splendid judgment of God that this place should be filled with the blood of the unbelievers'. MEND: 'and one of their own priests called it \"a just and splendid judgment of God.\"'"
+    },
+    {
+     "claim": "STEM: Ibn al-Athir, born sixty years later, wrote of more than 70,000 in one mosque",
+     "result": "ok",
+     "source": "https://sites.uwm.edu/carlin/?p=1017",
+     "note": "'In the Masjid al-Aqsa the Franks slaughtered more than 70,000 people.' Born May 12, 1160 (https://en.wikipedia.org/wiki/Ibn_al-Athir)."
+    },
+    {
+     "claim": "STEM: probably more people than the city held; Jews were killed too",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)",
+     "note": "'about 30,000'; the article says 'the mass slaughter of thousands of Muslims and Jews'."
+    },
+    {
+     "claim": "CONTEXT: 'who had studied in Jerusalem a few years before'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Abu_Bakr_ibn_al-Arabi",
+     "note": "He was there from 1093 to 1096, so he did not see the city fall. In a unit that asks whether a writer was there, the context must say so."
+    },
+    {
+     "claim": "CONTEXT: 'many historians take his number seriously, though some doubt it too'",
+     "result": "uncertain",
+     "source": "https://www.strangehistory.net/2017/01/18/blood-ankles-and-calculations-the-temple-mount-at-jerusalem/",
+     "note": "Two were found who do, Kedar and Thomas Madden. Konrad Hirschler holds that the 3,000 is worth as little as the 70,000 (search extract; his PDF did not open). So 'some historians'."
+    },
+    {
+     "claim": "CONTEXT: modern estimates run from 3,000 to 10,000",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)",
+     "note": "Both ends are one man's, Thomas Madden's (2012), so the range needs its owner. MEND (whole context): 'He was Abu Bakr Ibn al-Arabi of Seville in Spain. He had studied in Jerusalem until about 1096, so he did not see it fall. But he had lived among its scholars, and he had no reason to make the crusaders' crime look smaller, so some historians trust his number. Others doubt it too. Thomas Madden, an American historian, puts the dead of the whole city between 3,000 and 10,000. Muslims, Jews and Christians all wrote of the killing, so nobody doubts that it happened.'"
+    },
+    {
+     "claim": "The mend's 'Jews' among those who wrote of it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Massacre_of_Jerusalem_(1099)",
+     "note": "A letter kept in Cairo tells of Jews held captive, and of others 'killed before the eyes of the rest'."
+    }
+   ]
+  },
+  "11116cd90f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Ibn Khaldun, writing in North Africa, tells of Mari Jata who beat the Susu",
+     "result": "ok",
+     "source": "https://pvamu.libguides.com/c.php?g=1169977&p=8551326",
+     "note": "Printed there: 'Their greatest king, he who overcame the Susu, conquered their country, and seized the power from their hands, was named Mari Jata.' Born in Tunis in 1332; he wrote in what are now Algeria and Tunisia, and later in Egypt."
+    },
+    {
+     "claim": "WRONG CHOICES: tomb, coin, letter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sundiata_Keita",
+     "note": "'Mandinka tradition forbids disclosing the burial ground of their great kings.' Mali used gold dust, and it is 'unclear if coined currency was used' (https://en.wikipedia.org/wiki/Mali_Empire). No page has a coin with his face or a letter of his; those two are cleared by silence."
+    },
+    {
+     "claim": "QUOTATION: 'royal griots do not know what lying is'",
+     "result": "ok",
+     "source": "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali/sundiata-an-epic",
+     "note": "Letter for letter: 'I will give you my father's words just as I received them; royal griots do not know what lying is.'"
+    },
+    {
+     "claim": "STEM: told to a historian, printed in 1960",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epic_of_Sundiata",
+     "note": "Djibril Tamsir Niane, 1960, in French."
+    },
+    {
+     "claim": "STEM and CONTEXT: Balla Fasséké as founder of the teller's family",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kouyate_family",
+     "note": "'Balla Fasséké then became the founder of the Kouyate family thereafter.'"
+    },
+    {
+     "claim": "CONTEXT: songs and book agree on the king and his war, so historians accept those; no sorcerers in the book",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epic_of_Sundiata",
+     "note": "Grokipedia notes that Ibn Khaldun leaves out the legends. 'Most historians' would be safer than 'historians', since Austen and Jansen warn against taking his list of Mali's kings literally."
+    }
+   ]
+  },
+  "3d80a33dda": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the order of 1290 names three men that Marco says he sailed with",
+     "result": "ok",
+     "source": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/fe1bf9ee-966a-4edb-bce8-ee815c4f311a/content",
+     "note": "Igor de Rachewiltz: in April-May 1290 Khubilai 'issued a directive' that 'the three envoys Ulutai, Abishkha and Khoje were to go to Prince Arghun', with arrangements for 'the rations and provisions for the voyage'. Marco gives 'Oulatai, Apusca and Coja', the same names in the same order."
+    },
+    {
+     "claim": "STEM: a Chinese scholar found it in 1941",
+     "result": "ok",
+     "source": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/fe1bf9ee-966a-4edb-bce8-ee815c4f311a/content",
+     "note": "'discovered by the Chinese scholar Yang Chih-chiu, who published it in 1941'. National Geographic says 1940."
+    },
+    {
+     "claim": "WRONG CHOICES: his own name, wages, gifts",
+     "result": "ok",
+     "source": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/fe1bf9ee-966a-4edb-bce8-ee815c4f311a/content",
+     "note": "The order gives no hint of the mission's purpose, does not name the bride, and says nothing of the Polos."
+    },
+    {
+     "claim": "STEM: no tea, no bound feet; prison in Genoa in 1298; Rustichello's tales of King Arthur",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo",
+     "note": "All as stated."
+    },
+    {
+     "claim": "CONTEXT: 'no Chinese record is known to name him'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Marco_Polo",
+     "note": "Peng Hai has claimed one: a courtier called Boluo in the History of Yuan. Herbert Franke had answered that all the men of that name in Yuan texts were Mongols or Turks. MEND: 'no Chinese record is known for certain to name him'."
+    },
+    {
+     "claim": "CONTEXT: they took a bride home to the ruler of Persia; the lesson",
+     "result": "ok",
+     "source": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/fe1bf9ee-966a-4edb-bce8-ee815c4f311a/content",
+     "note": "Kökechin, for Arghun. The lesson is de Rachewiltz's and Yang's own argument."
+    }
+   ]
+  },
+  "57e7c4c9b1": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: coins shot into the crowd from catapults",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_16.htm",
+     "note": "Ibn Khaldun: on the sultan's return, mangonels set up on pack animals shot bags of dirhams and dinars over the people. He also tells of the sultan paying the city's needs for six months, which no choice touches."
+    },
+    {
+     "claim": "WRONG CHOICES: a silver road, horses for beggars, tame lions",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.ernet.dli.2015.62617/2015.62617.Ibn-Battuta-Travels-In-Asia-And-Africa-1325-1354_djvu.txt",
+     "note": "None is in Ibn Khaldun's passage. In the chapters on Delhi in Gibb's selections the street walls are hung with silk, not paved with silver; thoroughbred horses go to courtiers and to Ibn Battuta, not to beggars; fifty elephants stand in the hall and no lions."
+    },
+    {
+     "claim": "CONTEXT: his own book puts the catapults on elephants",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.ernet.dli.2015.62617/2015.62617.Ibn-Battuta-Travels-In-Asia-And-Africa-1325-1354_djvu.txt",
+     "note": "'I saw three or four small catapults placed on elephants throwing gold and silver coins amongst the people'."
+    },
+    {
+     "claim": "STEM: the courtiers' whispers and the minister's warning; about twenty-five years",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_16.htm",
+     "note": "The minister was Faris ibn Wadrar. Left in June 1325, home in 1349, 'nearly a quarter of a century' (https://en.wikipedia.org/wiki/Ibn_Battuta)."
+    },
+    {
+     "claim": "CONTEXT: the boy in the prison, the rats and the sheep",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_16.htm",
+     "note": "'Father, you mean, it looks like a rat?'"
+    },
+    {
+     "claim": "CONTEXT: 'Ibn Battuta did not always write from what he saw. His helper filled out the pages'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+     "note": "He did not write the book: he told it, and Ibn Juzayy wrote it down and copied passages on Damascus, Mecca and Medina from Ibn Jubayr without saying so. MEND: 'Not every page of Ibn Battuta's book tells what he saw. He told his story to a court writer, who filled out the pages on Damascus and Mecca from an older traveler's book and did not say so.'"
+    }
+   ]
+  },
+  "b39fc04728": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: official books had to leave it in doubt who the builders were",
+     "result": "ok",
+     "source": "https://www.ebsco.com/research-starters/history/history-censorship-zimbabwe/",
+     "note": "In 1970 the government 'enacted censorship, preventing all official publications from stating as fact' that Africans had built it. An extract of an Antiquity editorial of 1974 has a statement in parliament in 1970 promising a guidebook in which 'all theories relating to Zimbabwe will be presented absolutely impartially'."
+    },
+    {
+     "claim": "STEM: 'the government gave its workers an order'",
+     "result": "uncertain",
+     "source": "https://www.ebsco.com/research-starters/history/history-censorship-zimbabwe/",
+     "note": "The order's own words ('state unequivocally that Great Zimbabwe was an African creation') and whom it was given to could not be read: the PDF the writer used refused every request, and a search for the exact words found no page. The rule itself is sure. MEND (last two sentences): 'In 1970 the government made a rule about what official books could say. What was the rule?' The key and the choices fit it as they stand. Do not print the unread words in quotation marks."
+    },
+    {
+     "claim": "WRONG CHOICES: name the Phoenicians, name the Arabs, leave the ruins out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+     "note": "The official line was that people who were not black had built it, and schoolchildren were taught so, but no page has an order to name one people. The ruins stayed in the guidebooks, so they were not left out."
+    },
+    {
+     "claim": "STEM: Africans built it; Caton-Thompson dug there in 1929 and proved it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Zimbabwe",
+     "note": "Settled fact. David Randall-MacIver had reached the same answer in 1905."
+    },
+    {
+     "claim": "CONTEXT: she 'had found African pottery and tools, and nothing to show foreign builders'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Great_Zimbabwe",
+     "note": "The page has African pottery and 'no evidence of Semitic or Mediterranean influences'; no page read lists tools. MEND: 'had found African pottery and nothing to show foreign builders.'"
+    },
+    {
+     "claim": "CONTEXT: Garlake would not go along and left the country",
+     "result": "ok",
+     "source": "http://zimbabwefood.blogspot.com/2011/12/obituary-peter-garlake-1934-2011.html",
+     "note": "He resigned as Inspector of Monuments in 1970, when it was demanded in Rhodesia's Parliament that he give an 'equal' platform to the 'theory' that 'light skinned people' had built it, and he left that year. Wikipedia says that he 'was forced to leave'."
+    },
+    {
+     "claim": "CONTEXT, the lesson: 'it is fair to ask who gains from the doubt'",
+     "result": "error",
+     "source": "https://www.ebsco.com/research-starters/history/history-censorship-zimbabwe/",
+     "note": "It says more than the story shows and works against the unit's own Valla context, where 'a proof must be judged by itself'. A doubt is not false because someone gains by it; this one was false because the ground had already given the answer. MEND: 'When someone says that a matter is in doubt, ask to see the evidence for the doubt.'"
+    }
+   ]
+  },
+  "d0970100e0": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the signs in Landa's list stood for syllables",
+     "result": "ok",
+     "source": "https://exhibits.lib.unc.edu/exhibits/show/maya/decipherment/sistema-pisma-drevnikh-maiia",
+     "note": "'In an important article in 1952, Knorozov asserted that Maya glyphs had a phonetic component—Landa's alphabet listed syllables rather than letters.'"
+    },
+    {
+     "claim": "STEM: 27 books 'by his own count'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/ebooks/59539.html.images",
+     "note": "Wikipedia and Grokipedia say so, but Landa's own book does not. Its Spanish, printed here, gives no number: 'Hallamosles grande numero de libros destas sus letras' (we found a great number of books in these letters of theirs), and they burned them all. No page read says where the 27 first appears, though most accounts use it. MEND: 'burned Maya books at Maní in 1562, 27 of them by the usual count.'"
+    },
+    {
+     "claim": "STEM: 'For centuries the list seemed useless.'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Diego_de_Landa",
+     "note": "For most of those centuries nobody had it. Brasseur de Bourbourg found the manuscript in Madrid in 1862 and printed it in 1864; after that most scholars could make little of the list until 1952. MEND: 'The list was lost until the 1860s, and then scholars could make little use of it.'"
+    },
+    {
+     "claim": "WRONG CHOICE: 'Whole words'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/De_Landa_alphabet",
+     "note": "Maya writing uses both signs for whole words and signs for syllables, so the choice is right of the script and wrong only of the list. The stem must say 'the signs in the list'. MEND (whole stem): 'Diego de Landa, a Spanish friar, burned Maya books at Maní in 1562, 27 of them by the usual count. Only four Maya books, called the Maya codices, are known today. Yet Landa also wrote down what he had learned about the Maya, and he put in a list with a Maya sign beside each letter of the alphabet. The list was lost until the 1860s, and then scholars could make little use of it. In 1952 Yuri Knorozov, a scholar in Russia, saw what the signs in the list really stood for. What was it?'"
+    },
+    {
+     "claim": "WRONG CHOICES: numbers, names of gods",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yuri_Knorozov",
+     "note": "Neither was his reading of the list."
+    },
+    {
+     "claim": "CONTEXT: the letter B, said 'be'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yuri_Knorozov",
+     "note": "The scribe 'actually produced the glyph that corresponded to the syllable /be/'."
+    },
+    {
+     "claim": "CONTEXT: ma in kati means 'I do not want to'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/ebooks/59539.html.images",
+     "note": "Landa's own words: 'Ma in kati quiere dezir no quiero'."
+    },
+    {
+     "claim": "CONTEXT: burned as full of lies of the devil; four codices known",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diego_de_Landa",
+     "note": "'superstition and lies of the devil'. Four codices: https://en.wikipedia.org/wiki/Maya_codices."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No judge.json was in the folder. All eleven keys hold. RESERVES, checked in full. R1 (Xiangyang): USABLE. The city fell on March 14, 1273; Yule's note says that the Polos could not have reached the Khan before the end of 1274 (https://dsr.nii.ac.jp/toyobunko/III-2-F-c-30/V-2/page-hr/0211.html.en). Persian and Chinese sources name different engineers, all from the Muslim lands to the west, so say 'engineers from Persia' and no names. R2 (the Maya Codex of Mexico): USABLE. Tests announced in 2018 dated it between 1021 and 1154; the 'scissor cuts' were edges chewed by insects (https://en.wikipedia.org/wiki/Maya_Codex_of_Mexico). Say 'the oldest book that survives from the Americas'. R3 (the monk): USABLE, under the year 1085: 'not even an ox, nor a cow, nor a swine was there left, that was not set down in his writ', with '(it is shameful to tell, though he thought it no shame to do it)' (https://avalon.law.yale.edu/medieval/ang11.asp). R4 (Valla's coins): USABLE, p. 71: 'What an infinite number of coins of the supreme pontiffs would be found if you ever had ruled Rome!' R5 (Sinclair): USABLE WITH CARE. He told Julie Frederikse (None But Ourselves) that he 'wasn't allowed to mention radio carbon dates'; the interview was read only in pieces on Wikipedia. Never beside the Great Zimbabwe question. R6 (Anna's thirty years): USABLE. 'I have neither seen nor spoken to a friend of my father's', 'partly to many of them having died and partly to many being prevented by fear' (Alexiad XIV.7). DOERS: every wrong has one. LESSONS mended: Procopius, Great Zimbabwe. FACTS.MD to mend with these: F3 (each man had a second lord too), F5 (two double hundreds had sixteen), F8 (before Easter), F11 (probably the 700s), F12 (1447), F19 (his book is the Siraj al-muridin; he left in 1096), F20 (the range is Thomas Madden's), F26 (de Rachewiltz prints the order), F33 (the wording is unread), F35 (no number in Landa's own book), F37 (lost until the 1860s). NOT OPENED: Kedar's and Hirschler's articles (search extracts), Hugh Thomas's chapter and the Antiquity editorial (scans), C. P. Lewis on the Domesday jurors, Garlake's books, the core.ac.uk PDF (refused), Niane's book itself. WebFetch gives short quotations and not the page, so passages were read in pieces. FOR THE CARD: Caton-Thompson proved that Africans had built the city, yet she also called it the 'product of an infantile mind' (https://en.wikipedia.org/wiki/Great_Zimbabwe), so do not make her a champion of the builders."
+}
