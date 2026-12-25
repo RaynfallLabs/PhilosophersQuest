@@ -698,3 +698,24 @@ Take every mend as factcheck.json prints it.
 - VERWOERD: with his next clause, 'though "within his own community" all doors were open', since the stem has already said that his schools were separate and poorer. JANSON: his words need a page beyond Wikipedia. If none is found, the question falls and R1 (the race law of 1950) takes its place; Soweto and Verwoerd must then stand in another stem.
 - MANDELA: 'but if needs be' goes in. PARDONS: 'By November 2000'. BAGOSORA: guilty of genocide, not of a conspiracy to plan it. RWANDA: soldiers, militia and neighbors, urged on by the government, did the killing, and both stems say who.
 - RESERVES: R1, R2 (not beside the question on Botswana), R3 usable; R4 without the line on Moscow's arms; R5 with its mend.
+
+## cuba-vietnam-and-the-bomb, after the judge
+Take the seven rewrites on the fact-check's mends, and add THE PARIS AGREEMENT as the judge wrote it for the eleventh. Castro's ransom is the first substitute.
+- WHY AMERICA FOUGHT is said plainly in the eleventh's stem ('to keep the communist North from taking it') as the aim that Johnson's government had. No line says whether it was right to fight.
+- WHAT THE WINNERS' ORDERS DID: the sentences on Vietnam's shops, collectives and rice, and on Cuba's rationing and 58,000 small shops, go into the two contexts that the judge names, as settled economics: the orders came first and the want followed. Check each figure on a second page.
+- B-59: keyed on what Arkhipov saw. PETROV: keyed on the sunlight. TONKIN: keyed on the propellers, and Hanyok in the context. HUE: keyed on the three deserters; the broadcast in the context with both dates. MY LAI: keyed on 'An intense crossfire'; the phrase must be read on at least two pages; the unsourced citation is not quoted.
+
+## mao-and-pol-pot, after the judge
+Take the four rewrites on the fact-check's mends, and add ZHAO'S TAPES (R1, as mended) for the eleventh. The name is Zhang ZHENGLONG.
+- CHANGCHUN: clear the wrong choices against the city's fall, with the 60th Army's change of sides above all.
+- XUSHUI: the feast and the pigs to be cleared against the report of the visit. The explanation of the famine stands as settled.
+- THE MANGO: keyed on what Mao had sent the workers to do.
+- TUOL SLENG: 'keep for use' only if a page prints it; otherwise 'Duch had one prisoner, Vann Nath, kept alive because he had a use for him.' The surprise about who the prisoners were stands in the stem.
+- FOR THE CARD: the range of 30 to 45 million, near the top, with owners; the sparrows and Tso-hsin Cheng; Year Zero as Father Ponchaud's name for it.
+
+## africa-after-empire, after the judge
+Take the five rewrites on the fact-check's mends, and add THE RACE LAW OF 1950 (R1, as mended) for the eleventh. The general's blackboard is the first substitute.
+- JANSON has a page beyond Wikipedia (the Daily Maverick), so the question stays, keyed on the country's constitution. No date for his words.
+- SHARPEVILLE: keyed on the passbooks; clear the rents above all.
+- LUMUMBA: Katanga stands in the stem with a part of its own.
+- FOR THE CARD: Botswana's rise and Ghana's fall told as cause and effect; the job law of 1956; de Klerk's own reason for his change; what the world did while Rwanda's rulers killed.
