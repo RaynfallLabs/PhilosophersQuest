@@ -1,0 +1,560 @@
+{
+ "unit": "europe-after-rome",
+ "questions": {
+  "cec7385682": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: monks in Frankish monasteries copied these books",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Commentarii_de_Bello_Gallico",
+     "note": "Benedictine abbey of Fleury for Amsterdam 73; Paris lat. 5763 is French and was later at Fleury; Vat. lat. 3864 was written at Corbie, also an abbey (roger-pearse.com, from Reynolds' Texts and Transmission)."
+    },
+    {
+     "claim": "No copy of Caesar's Gallic War survives from Roman times",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Commentarii_de_Bello_Gallico",
+     "note": "'the earliest surviving manuscripts are only from the ninth to twelfth centuries'. Searches for a papyrus of the work found none; the Trismegistos page for it refused the fetch, so that list was not seen."
+    },
+    {
+     "claim": "The oldest two that we have were written in the 800s",
+     "result": "ok",
+     "source": "https://www.roger-pearse.com/weblog/2011/01/08/the-manuscripts-of-caesars-works",
+     "note": "Paris lat. 5763 (800-825) and Amsterdam 73 (825-850), then Vat. lat. 3864 (850-875). True as written. The fact sheet's F4 pair (Fleury and Corbie) is the oldest of each family, not the oldest two; mend F4, not the stem. Wikipedia puts Amsterdam 73 later in the 800s, still inside the claim."
+    },
+    {
+     "claim": "Horace and Lucretius came down in the same way",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/De_rerum_natura",
+     "note": "Lucretius: three copies of the 800s, the oldest from a Carolingian scriptorium, likely a monastery tied to the court. Horace among the authors whose earliest copies are Carolingian: https://en.wikipedia.org/wiki/Carolingian_Renaissance"
+    },
+    {
+     "claim": "Wrong choice: scholars in Baghdad's libraries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Transmission_of_the_Greek_Classics",
+     "note": "They gathered and translated Greek books, not these Latin ones."
+    },
+    {
+     "claim": "Wrong choice: clerks in Constantinople's palaces",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Transmission_of_the_Greek_Classics",
+     "note": "Constantinople kept the Greek texts."
+    },
+    {
+     "claim": "Wrong choice: teachers in Italy's universities",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/University_of_Bologna",
+     "note": "The oldest dates from about 1088, too late for copies of the 800s."
+    },
+    {
+     "claim": "Context: cities in the west had shrunk and few could read",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Early_Middle_Ages",
+     "note": "Rome fell from about 450,000 to about 20,000 people; schools collapsed and illiteracy rose."
+    },
+    {
+     "claim": "Context: clear new small letters with spaces between words; our lowercase comes from them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carolingian_minuscule",
+     "note": ""
+    }
+   ]
+  },
+  "7a7a65ccf6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Clovis joined the Church of the Romans he ruled, unlike most other Germanic kings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Clovis_I",
+     "note": "Most were Arian; Rechiar of the Sueves is an earlier exception, and the stem says 'most of them'."
+    },
+    {
+     "claim": "Losing a battle, he promised to be baptized if his wife's God gave him victory",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/gregory-clovisconv.asp",
+     "note": "'I will believe in thee and be baptized in thy name.'"
+    },
+    {
+     "claim": "Gregory of Tours wrote some eighty years later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clovis_I",
+     "note": "Written about 573 to 594; the baptism is put at 496 or, by most now, 508."
+    },
+    {
+     "claim": "Goths and Vandals were Christians already, and Arian",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christianization_of_the_Franks",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: the pope crowned him as emperor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clovis_I",
+     "note": "The eastern emperor made him an honorary consul; no pope crowned him."
+    },
+    {
+     "claim": "Wrong choice: baptism the law for every Frank",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christianization_of_the_Franks",
+     "note": "No such law is recorded; the conversion ran on into the 700s."
+    },
+    {
+     "claim": "Wrong choice: swore never to fight other Christians",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clovis_I",
+     "note": "He made war on the Arian Visigoths in 507."
+    },
+    {
+     "claim": "Context: more than 3,000 of his warriors baptized, by Gregory",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/gregory-clovisconv.asp",
+     "note": "'of his army more than 3000 were baptized'"
+    },
+    {
+     "claim": "Context: the bishops became his allies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clovis_I",
+     "note": ""
+    }
+   ]
+  },
+  "6bdb539391": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the army came from Muslim Spain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Tours",
+     "note": "From al-Andalus, under its governor."
+    },
+    {
+     "claim": "Martel ruled the Franks in all but name",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charles_Martel",
+     "note": "Mayor of the palace; kings in name only, and none from 737."
+    },
+    {
+     "claim": "732, on the way to plunder Saint Martin's at Tours",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/732tours.asp",
+     "note": "The chronicle says that the commander 'imagined he could pillage the basilica of St. Martin of Tours'."
+    },
+    {
+     "claim": "The Franks stood as still as a wall, by a writer of that age",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Tours",
+     "note": "Chronicle of 754: 'as immobile as a wall'."
+    },
+    {
+     "claim": "The commander was killed; by morning his men were gone and the tents still stood",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Tours",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Lombard Italy, Pagan Saxony, Viking Denmark",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Tours",
+     "note": "None sent this army."
+    },
+    {
+     "claim": "Context: Abd al-Rahman governed Spain for the caliph",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Tours",
+     "note": ""
+    },
+    {
+     "claim": "Context: Martel means 'the Hammer', a name later writers gave",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Tours",
+     "note": "'chroniclers of the ninth century gave Charles the nickname'"
+    },
+    {
+     "claim": "Context: historians argue over invasion or large raid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Tours",
+     "note": ""
+    }
+   ]
+  },
+  "59318eb35e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Charlemagne, crowned by the pope in Rome on Christmas Day 800",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charlemagne",
+     "note": ""
+    },
+    {
+     "claim": "He took the crown of the Lombards",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charlemagne",
+     "note": "774, 'Rex Langobardorum'."
+    },
+    {
+     "claim": "The people hailed him as emperor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charlemagne",
+     "note": "'amid acclamations from clergy and laity'"
+    },
+    {
+     "claim": "No one in the west had held the title for more than three hundred years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Charlemagne",
+     "note": "First in the west since 476: 324 years."
+    },
+    {
+     "claim": "Wrong choice: Otto the Great; context: crowned emperor in Rome in 962",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Otto_the_Great",
+     "note": "He was also proclaimed king of the Lombards in 951, but the stem's date and 'king of the Franks' rule him out."
+    },
+    {
+     "claim": "Wrong choice: Charles Martel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charles_Martel",
+     "note": "Died 741, never a king or emperor."
+    },
+    {
+     "claim": "Wrong choice: Clovis",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clovis_I",
+     "note": "Never emperor; he was baptized about 500."
+    },
+    {
+     "claim": "Context: Leo III, Saint Peter's, and the quarrel with Constantinople",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charlemagne",
+     "note": ""
+    }
+   ]
+  },
+  "fd2c7545be": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: death for a Saxon who refused baptism",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/carol-saxony.asp",
+     "note": "Article 8: one who 'shall have scorned to come to baptism' is to die."
+    },
+    {
+     "claim": "The Saxon wars lasted more than thirty years",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/einhard.asp",
+     "note": "Einhard: thirty-three years. Modern dates 772 to 804."
+    },
+    {
+     "claim": "782: 4,500 prisoners put to death at Verden, by the Franks' own account",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Massacre_of_Verden",
+     "note": "Royal Frankish Annals. The number is said to be the Franks', as it should be, since some historians doubt it."
+    },
+    {
+     "claim": "Wrong choice: to pay a tenth to the Church; context: ordered, but not on pain of death",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/carol-saxony.asp",
+     "note": "Articles 16 and 17 order the tithe and name no death penalty."
+    },
+    {
+     "claim": "Wrong choices: the Franks' language; a son as a hostage",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/carol-saxony.asp",
+     "note": "The law mentions neither."
+    },
+    {
+     "claim": "Context: death for eating meat in Lent out of contempt and for burning the dead",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/carol-saxony.asp",
+     "note": "Articles 4 and 7."
+    },
+    {
+     "claim": "Context: Alcuin on the font and the faith",
+     "result": "ok",
+     "source": "https://ccel.org/ccel/neander_a/light/light.iv.ii.vii.html",
+     "note": "'Men may indeed be forced to the font but not to the faith.' Given in the context without quotation marks."
+    },
+    {
+     "claim": "Context: a milder law in 797",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Capitulatio_de_partibus_Saxoniae",
+     "note": ""
+    }
+   ]
+  },
+  "397a323e73": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: France and Germany",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Verdun",
+     "note": "West Francia became the Kingdom of France, East Francia the Kingdom of Germany."
+    },
+    {
+     "claim": "Stem: 'Charlemagne's three grandsons'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Louis_the_Pious",
+     "note": "Small but false: he had more than three. Pepin of Aquitaine (died 838) was a fourth son of Louis the Pious, Bernard of Italy was another grandson, and so was Nithard, who wrote the oaths down (Wikipedia, Oaths of Strasbourg). Fix: 'Three of Charlemagne's grandsons fought a war over his empire.' The rest of the stem can stand."
+    },
+    {
+     "claim": "842: Charles and Louis swore, each in the language of the other's soldiers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oaths_of_Strasbourg",
+     "note": "February 14, 842."
+    },
+    {
+     "claim": "A year later the three brothers split the empire, Charles west and Louis east",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Verdun",
+     "note": "August 843."
+    },
+    {
+     "claim": "Wrong choices with Italy or Spain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Verdun",
+     "note": "Northern Italy went to Lothar; Spain was no part of either share."
+    },
+    {
+     "claim": "Context: Louis's words are the oldest text in French",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oaths_of_Strasbourg",
+     "note": "'the oldest extant French text'"
+    },
+    {
+     "claim": "Context: Lothar, the eldest, from the North Sea to Italy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treaty_of_Verdun",
+     "note": ""
+    },
+    {
+     "claim": "Context: fought over by French and German rulers down to the 1900s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Verdun",
+     "note": "Alsace-Lorraine changed hands in 1919, 1940 and 1945."
+    }
+   ]
+  },
+  "a9810d78a2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the boys taken captive",
+     "result": "ok",
+     "source": "https://danmarkshistorien.lex.dk/Alcuins_brev_til_Higbald,_biskop_af_Lindisfarne,_793",
+     "note": "'the youths who have been led into captivity by the pagans' (Whitelock)."
+    },
+    {
+     "claim": "June 793: monks killed, church plundered",
+     "result": "ok",
+     "source": "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/",
+     "note": "June 8, 'with plunder and slaughter'. Wikipedia (Lindisfarne): monks killed, or captured and enslaved."
+    },
+    {
+     "claim": "Alcuin at Charlemagne's court wrote to the bishop; help when the king came home from his wars",
+     "result": "ok",
+     "source": "https://danmarkshistorien.lex.dk/Alcuins_brev_til_Higbald,_biskop_af_Lindisfarne,_793",
+     "note": "'When our lord King Charles returns home, having by the mercy of God subdued his enemies'"
+    },
+    {
+     "claim": "Wrong choices: Cuthbert's bones; the painted Gospels",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lindisfarne_Gospels",
+     "note": "Both still with the monks about 875."
+    },
+    {
+     "claim": "Wrong choice: the bells of the church",
+     "result": "ok",
+     "source": "https://danmarkshistorien.lex.dk/Alcuins_brev_til_Higbald,_biskop_af_Lindisfarne,_793",
+     "note": "The letter names no bells."
+    },
+    {
+     "claim": "Context: Vikings kept or sold captives as slaves",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trade_during_the_Viking_Age",
+     "note": ""
+    },
+    {
+     "claim": "Context: Alcuin's letter is the best account from the time",
+     "result": "ok",
+     "source": "https://www.historytoday.com/node/56054",
+     "note": "History Today says it of his letters, 'the best contemporary account' (seen in a search extract; the page refused the fetch)."
+    },
+    {
+     "claim": "Context: the monks fled about 875 with the bones and the Gospels",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lindisfarne_Gospels",
+     "note": ""
+    }
+   ]
+  },
+  "8ed15a55d6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he had books put into English",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alfred_the_Great",
+     "note": ""
+    },
+    {
+     "claim": "Vikings had conquered every kingdom but Wessex; Alfred beat them in 878",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Heathen_Army",
+     "note": "'only the kingdom of Wessex had not been conquered'; Edington, May 878."
+    },
+    {
+     "claim": "He built forts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alfred_the_Great",
+     "note": "The burhs."
+    },
+    {
+     "claim": "South of the Humber very few could make out a letter in Latin, he wrote",
+     "result": "ok",
+     "source": "https://bible-researcher.com/alfred.html",
+     "note": "'very few on this side of the Humber'"
+    },
+    {
+     "claim": "Wrong choice: ordered every free boy to learn Latin",
+     "result": "ok",
+     "source": "https://bible-researcher.com/alfred.html",
+     "note": "He wanted free-born youths with the means to read English first; Latin only for those going on."
+    },
+    {
+     "claim": "Wrong choices: priests to school in Rome; the pope asked for monks and books",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alfred_the_Great",
+     "note": "His embassies carried alms to Rome; his scholars came from Mercia, Wales and the Continent. No page read has either deed."
+    },
+    {
+     "claim": "Context: churches full of books before they were burned; 'most needful for all men to know'",
+     "result": "ok",
+     "source": "https://bible-researcher.com/alfred.html",
+     "note": "The quoted words are in the translation."
+    },
+    {
+     "claim": "Context: English first, Latin for a higher rank",
+     "result": "ok",
+     "source": "https://bible-researcher.com/alfred.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: judges who could not read told to study or give up their posts",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/63384/pg63384-images.html",
+     "note": "Asser, chapter 106."
+    }
+   ]
+  },
+  "bd11c45e06": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: an elephant",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abul-Abbas",
+     "note": ""
+    },
+    {
+     "claim": "Three men sent; only Isaac lived to come home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abul-Abbas",
+     "note": "Lantfrid and Sigimund died on the journey."
+    },
+    {
+     "claim": "Landed in Italy in 801, waited for spring, crossed the Alps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abul-Abbas",
+     "note": "Porto Venere, October 801; wintered at Vercelli."
+    },
+    {
+     "claim": "The Franks wrote down the day in July 802, and the name",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abul-Abbas",
+     "note": "July 20, 802."
+    },
+    {
+     "claim": "Wrong choices: cheetah, giraffe, camel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abul-Abbas",
+     "note": "Abul-Abbas is the elephant's name; none of these is named among the gifts."
+    },
+    {
+     "claim": "Context: Einhard says that Charlemagne had asked for an elephant",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/einhard.asp",
+     "note": "'Charles had asked him for an elephant'"
+    },
+    {
+     "claim": "Context: died suddenly in 810 as an army gathered against the Danes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abul-Abbas",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Isaac the Jew' in the yearbook; no record from Baghdad",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abul-Abbas",
+     "note": ""
+    }
+   ]
+  },
+  "367aabb5e5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: furs and slaves",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trade_during_the_Viking_Age",
+     "note": "'slaves and furs were sold to Muslim merchants' for dirhams and silk. The size of Gotland's own slave trade is not known (archaeology.org), but the stem asks about the Vikings of the Russian rivers."
+    },
+    {
+     "claim": "Tens of thousands of Arabic silver coins on Gotland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trade_during_the_Viking_Age",
+     "note": "More than 80,000."
+    },
+    {
+     "claim": "Most came by trade, not raids",
+     "result": "ok",
+     "source": "https://archaeology.org/issues/january-february-2017/features/sweden-gotland-viking-wealth/",
+     "note": "The article gives trade as the main source."
+    },
+    {
+     "claim": "Wrong choices: silk and spices; wine and olive oil; grain and cattle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trade_during_the_Viking_Age",
+     "note": "Silk and spices were bought. Wheat is on the page's general list of exports, but nothing has it sold to these merchants, and the stem says 'mostly'."
+    },
+    {
+     "claim": "Context: 'Silk, spices and wine went the other way, to the north'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Trade_during_the_Viking_Age",
+     "note": "Wine did not come from these merchants: the page has it imported from the Rhineland. Silk is right. Fix: 'Silk went the other way, to the north.'"
+    },
+    {
+     "claim": "Context: the hoard lay 'under the floor of a Viking outhouse'",
+     "result": "error",
+     "source": "https://historiska.se/en/explore-history/history-hub/the-worlds-largest-viking-treasure/",
+     "note": "Wikipedia's word, but to an American child an outhouse is a toilet. The Swedish History Museum says 'inside a house dating from the early Viking Age'; other accounts read it as a storehouse. Fix: 'under the floor of a Viking building'."
+    },
+    {
+     "claim": "Context: found in 1999; 14,200 coins of Muslim rulers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spillings_Hoard",
+     "note": "14,295 coins, of which 14,200 are dirhams."
+    },
+    {
+     "claim": "Context: Ibn Rustah on the Rus: sable, squirrel, captives",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Volga_trade_route",
+     "note": "Date: he was in Medina in 903 and says so in the book, so it was written after that (iranicaonline.org, ebn-rosta, search extract)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys hold and no wrong choice is defensible. The errors are wording in one stem (397a323e73) and one context (367aabb5e5). facts.md F4 should say that its two manuscripts are the oldest of each family, not the oldest two."
+}

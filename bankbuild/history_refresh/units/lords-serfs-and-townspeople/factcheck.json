@@ -1,0 +1,453 @@
+{
+ "unit": "lords-serfs-and-townspeople",
+ "questions": {
+  "63800425b3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he said that he had served his forty days",
+     "result": "ok",
+     "source": "https://medievalist.globalfolio.net/eng/r/roger-wendover-flowers-of-history-v2/index0482.php",
+     "note": "Roger of Wendover, Giles's translation: he had 'served his forty days of duty'. The page returned a 404 to WebFetch; two searches gave the passage as an excerpt."
+    },
+    {
+     "claim": "Theobald of Champagne at Louis VIII's siege of Avignon, 1226; he left after forty days",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Avignon_(1226)",
+     "note": "Also https://en.wikipedia.org/wiki/Theobald_I_of_Navarre : 'only the minimum service of 40 days and then went home'."
+    },
+    {
+     "claim": "He asked leave, the king refused, and he went anyway",
+     "result": "ok",
+     "source": "https://medievalist.globalfolio.net/eng/r/roger-wendover-flowers-of-history-v2/index0482.php",
+     "note": "Same excerpt; he asked 'according to the French custom'."
+    },
+    {
+     "claim": "Roger of Wendover was a monk (of St Albans)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roger_of_Wendover",
+     "note": ""
+    },
+    {
+     "claim": "A vassal knelt, swore loyalty and military service, and held a fief in return",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fief",
+     "note": ""
+    },
+    {
+     "claim": "Theobald was a vassal of the king of France",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/War_of_the_Succession_of_Champagne",
+     "note": "Homage to Philip II made ahead of time in 1214."
+    },
+    {
+     "claim": "Wrong choices: lost a hundred knights; waited a month for pay; sent a thousand men instead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Avignon_(1226)",
+     "note": "None is in any account found. Modern accounts add that he had relatives in the city and had quarreled with the king; no choice says so."
+    },
+    {
+     "claim": "Context: about forty days of war in a year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fief",
+     "note": "'forty days per year for field campaigns'."
+    },
+    {
+     "claim": "Context: kings took money from vassals and hired soldiers with it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fief",
+     "note": "Scutage."
+    },
+    {
+     "claim": "Context: the city gave in a few weeks after he left",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Theobald_I_of_Navarre",
+     "note": "He left in August by this page; the surrender was on September 9, 1226. No source found gives the day he left."
+    }
+   ]
+  },
+  "cfb8b6cde0": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: heriot, usually the best animal",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Serfdom",
+     "note": "'a payment or best animal upon a serf's death'. Also https://en.wikipedia.org/wiki/Heriot : 'the best beast or chattel of the tenant'."
+    },
+    {
+     "claim": "Hugh Miller at Alwalton, 1279, lord the abbot of Peterborough: three days a week in most weeks, five eggs at Easter, merchet and heriot",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/source/alwalton.asp",
+     "note": "All in the entry; three weeks of the year are free, and in autumn he brings two men."
+    },
+    {
+     "claim": "Wrong choices: the family's land, his eldest son, his whole harvest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Serfdom",
+     "note": "Holdings were hereditary by custom; the heir paid a fee to enter. Nothing found has a lord taking a son or the harvest as heriot."
+    },
+    {
+     "claim": "Context: he could not move away without leave",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Serfdom",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'in most places the lord could not sell him away from his land, as a slave could be sold'",
+     "result": "uncertain",
+     "source": "https://legalhistorymiscellany.com/2019/08/15/how-to-tell-a-serf-from-a-slave-in-medieval-england/",
+     "note": "The general rule is in Grokipedia and Wikipedia (Serfdom), but Hugh was English, and English law let a lord sell a villein apart from his land. A sale of 1170 at Bury St Edmunds survives; it was 'not common'. Vinogradoff (gutenberg.org/ebooks/38876) says that such deeds, 'although rare, actually exist'. As written the line softens Hugh's own case. Fix: 'English law let a lord sell him away from his land, as a slave was sold, but few lords did, and by custom his family kept its strips.'"
+    },
+    {
+     "claim": "Context: by custom his family kept its strips",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Serfdom",
+     "note": ""
+    }
+   ]
+  },
+  "cbb18ca822": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: oats let many farmers plow with horses, not oxen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three-field_system",
+     "note": "'the replacement of oxen by horses for many farming tasks'."
+    },
+    {
+     "claim": "Two fields, half resting; then three: rest, autumn wheat or rye, spring oats or beans",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Three-field_system",
+     "note": ""
+    },
+    {
+     "claim": "From the 800s on, more and more villages",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three-field_system",
+     "note": "9th to 11th century. Grokipedia puts the first cases in the 700s, a regular rotation by the early 800s."
+    },
+    {
+     "claim": "The same land fed more people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Three-field_system",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: white bread; sheep, not pigs; linen, not wool",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three-field_system",
+     "note": "None follows from oats."
+    },
+    {
+     "claim": "Context: a horse plowed faster",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Horse_collar",
+     "note": "'roughly 50 percent faster than oxen'. Fact sheet F13's 'twice as fast' is high."
+    },
+    {
+     "claim": "Context: grass alone was not enough; it needed a padded collar so that the load did not choke it",
+     "result": "ok",
+     "source": "https://engines.egr.uh.edu/episode/26",
+     "note": "In an ox yoke a heavy load cut off its wind. Spruytte's tests dispute this for ancient chariot harness, not for the ox yoke."
+    },
+    {
+     "claim": "Context: the change was slow and many kept oxen; the food helped towns",
+     "result": "ok",
+     "source": "https://engines.egr.uh.edu/episode/26",
+     "note": "About 200 years to adopt three fields; southern farmers kept oxen (Lynn White, users.manchester.edu)."
+    }
+   ]
+  },
+  "e660d2f523": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: others try to set fire to it",
+     "result": "ok",
+     "source": "https://readingmuseum.org.uk/node/14171",
+     "note": "'soldiers on horseback throw lances', others try 'to set fire to the defences'."
+    },
+    {
+     "claim": "The tapestry shows Duke William's men attacking a motte-and-bailey castle at Dinan in Brittany",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Motte-and-bailey_castle",
+     "note": ""
+    },
+    {
+     "claim": "Built in a matter of months; peasants dug a ditch and a mound, with a tower and fence of wood",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Motte-and-bailey_castle",
+     "note": "2 to 3 months for a basic one, 4 to 9 for a large one."
+    },
+    {
+     "claim": "Wrong choices: tunnel, ladders, ram",
+     "result": "ok",
+     "source": "https://readingmuseum.org.uk/node/14171",
+     "note": "None is in the museum's account of the scene."
+    },
+    {
+     "claim": "Context: 'Duke Conan, inside, gave up and passed out the keys on the point of a lance'",
+     "result": "uncertain",
+     "source": "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/Britannia/anglo-saxon/hastings/bayeux.html",
+     "note": "The tapestry shows it, but the context tells it as what happened. This page (read as a search excerpt; the fetch failed) says that the campaign ends far better for William in the tapestry 'than William of Poitiers allowed'. Fix: 'In the next scene Duke Conan gives up and passes out the keys on the point of a lance.'"
+    },
+    {
+     "claim": "Context: wood burned and rotted; those who could pay turned to stone; a stone tower could take ten years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Motte-and-bailey_castle",
+     "note": "'typically took up to ten years to build'."
+    },
+    {
+     "claim": "Context: hundreds of mounds can be seen in England, Wales, Ireland and France",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Motte-and-bailey_castle",
+     "note": "350 to 450 are thought to remain in Ireland alone."
+    }
+   ]
+  },
+  "e4679aecf3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: live there for a year and a day",
+     "result": "ok",
+     "source": "https://the-orb.arlima.net/encyclop/culture/towns/florilegium/government/gvcons12.html",
+     "note": "Newcastle's customs; the exception is a stay announced beforehand as for a set term."
+    },
+    {
+     "claim": "The customs are of the 1100s, and many other towns had the rule",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stadtluft_macht_frei",
+     "note": "Written under Henry II, perhaps from Henry I's time."
+    },
+    {
+     "claim": "German saying: 'Town air makes you free'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stadtluft_macht_frei",
+     "note": "Neither the English nor the German page dates the saying; the stem gives no date, which is right."
+    },
+    {
+     "claim": "Wrong choices: learn a trade; fight in its army; pay a year's wages",
+     "result": "ok",
+     "source": "https://the-orb.arlima.net/encyclop/culture/towns/florilegium/government/gvcons12.html",
+     "note": "The customs ask none of these."
+    },
+    {
+     "claim": "Context: a lord who came in time, with witnesses, could often take him back",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/source/1224germanserfs.asp",
+     "note": "Seven maternal kin, or two witnesses. This ruling itself states no time limit; 'in time' rests on the year and a day."
+    },
+    {
+     "claim": "Context: no merchet in Newcastle; a burgess could have his own oven",
+     "result": "ok",
+     "source": "https://the-orb.arlima.net/encyclop/culture/towns/florilegium/government/gvcons12.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: kings who needed money sold towns charters",
+     "result": "ok",
+     "source": "https://www.british-history.ac.uk/node/29423",
+     "note": "York, 200 marks to Richard I, 1189."
+    }
+   ]
+  },
+  "6a8890f389": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'The goldsmiths' guild of Nuremberg'; 'If the guild accepted his masterpiece' (context)",
+     "result": "error",
+     "source": "https://museums.nuernberg.de/city-museum-fembo-house/permanent-exhibition/time-travel/nuremberg-crafts",
+     "note": "Nuremberg had no guilds: 'The Council ruled the trades, and trade guilds were forbidden', after the craftsmen's rising of 1348-49 (also museums.nuernberg.de 'ancient crafts' and historisches-lexikon-bayerns.de). Of the goldsmiths: their craft was 'administered and strictly supervised by the Council itself', unlike the guilds of other imperial towns (https://austria-forum.org/web-books/en/jacopostrada01en2019isds/000114). The V&A and Wikipedia say 'guild' loosely. Fix the stem: 'The goldsmiths of Nuremberg, a German city, had a test in the 1500s for young men who had learned the trade.' Fix the context: 'In most towns a guild judged the masterpiece; Nuremberg had banned guilds, and its city council watched over the craft. If the work was accepted, he became a master too.' Mend F21."
+    },
+    {
+     "claim": "KEY: the right to a shop of his own",
+     "result": "ok",
+     "source": "https://austria-forum.org/web-books/en/jacopostrada01en2019isds/000114",
+     "note": "'Only master-goldsmiths inscribed in the local craft were allowed to run their own workshop.'"
+    },
+    {
+     "claim": "The three pieces: columbine cup, gold ring with a precious stone, steel seal die, 1531 to 1572",
+     "result": "ok",
+     "source": "https://collections.vam.ac.uk/item/O91876/cup-jamnitzer-wenzel/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: fair prize, emperor's court, council seat",
+     "result": "ok",
+     "source": "https://museums.nuernberg.de/city-museum-fembo-house/permanent-exhibition/time-travel/nuremberg-city-council",
+     "note": "Patricians ran the council; a masterpiece won no seat."
+    },
+    {
+     "claim": "Context: apprentice worked for his keep; journeyman paid by the day; refused men worked on in others' shops",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Masterpiece",
+     "note": "Also https://eh.net/encyclopedia/medieval-guilds/"
+    },
+    {
+     "claim": "Context: today the word means an artist's finest work",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Masterpiece",
+     "note": ""
+    }
+   ]
+  },
+  "62d2e77980": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: cutting down the number of looms",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48588/pg48588-images.html",
+     "note": "Salzman: 'reduced the number of looms in the city from 380 to 80' in thirty years."
+    },
+    {
+     "claim": "Cloth dealers (burellers) and the king's lawyer accused the guild before the king's judges in 1321",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/51637/pg51637-images.html",
+     "note": "A. S. Green: the king's judges at the Tower, and the king's serjeant's argument. The burellers' deposition to the justices of 1321, with the 380 looms, is in John Munro's papers (economics.utoronto.ca, read as search excerpts)."
+    },
+    {
+     "claim": "'for its own profit, to the grave harm of all the people'",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/51637/pg51637-images.html",
+     "note": "A paraphrase, not in quotation marks. The Latin in F24 was not seen: Munro's PDF could not be read. Green gives the serjeant's sense: a device to empty the burgher's purse into the workman's pocket."
+    },
+    {
+     "claim": "The guild had a royal charter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Worshipful_Company_of_Weavers",
+     "note": "1155."
+    },
+    {
+     "claim": "Wrong choices: sold to the king's enemies; hair in the wool; hid cloth from the tax men",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48588/pg48588-images.html",
+     "note": "None is among the charges found. The other charge of 1321 was a plot to raise the price of weaving a cloth by sixpence."
+    },
+    {
+     "claim": "Context: 80 looms where there had been 380; no cloth in fewer than four days, though two or three were enough",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48588/pg48588-images.html",
+     "note": "The counts are the accusers', as the context says."
+    },
+    {
+     "claim": "Context: less cloth meant dearer cloth",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48588/pg48588-images.html",
+     "note": "'the price of cloth had risen accordingly'."
+    },
+    {
+     "claim": "Context: a cartel that the law protected",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Guild",
+     "note": "'functioned as cartels that enforced monopolies'; config framing (11)."
+    },
+    {
+     "claim": "Context: Southampton's guild sent sick members bread and wine",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/source/guild-sthhmptn.asp",
+     "note": "Two loaves, a gallon of wine and a dish from the kitchen."
+    }
+   ]
+  },
+  "6e6b5fad6d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a league of trading towns led the war",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danish%E2%80%93Hanseatic_War_(1361%E2%80%931370)",
+     "note": "The Confederation of Cologne, with Sweden, Mecklenburg and Holstein as allies; 'led' is right."
+    },
+    {
+     "claim": "Valdemar held both shores of the strait and took Visby in 1361",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Valdemar_IV_of_Denmark",
+     "note": "Scania retaken in 1360. The Sound is one of three natural straits there and opens through the Kattegat; fair at this grade."
+    },
+    {
+     "claim": "Seven years later he fled abroad and a fleet sacked Copenhagen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Copenhagen_(1368)",
+     "note": "He left at Easter 1368; siege April 4 to June 16, 1368."
+    },
+    {
+     "claim": "The peace of 1370 took four castles on the strait out of his hands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danish%E2%80%93Hanseatic_War_(1361%E2%80%931370)",
+     "note": "Malmö, Helsingborg, Skanör and Falsterbo, for fifteen years."
+    },
+    {
+     "claim": "Wrong choices: pirates, hired soldiers, bishops",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danish%E2%80%93Hanseatic_War_(1361%E2%80%931370)",
+     "note": "None led the war; the Victual Brothers belong to the 1390s."
+    },
+    {
+     "claim": "Context: German towns led by Lübeck, no king, no standing army",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hanseatic_League",
+     "note": ""
+    },
+    {
+     "claim": "Context: free trade in the Baltic and a say in the choice of the next Danish king",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Stralsund_(1370)",
+     "note": "This page calls it a veto; the war's page calls it a say."
+    },
+    {
+     "claim": "Context: furs, wax, grain and herring between Russia, Norway, Flanders and England",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hanseatic_League",
+     "note": ""
+    }
+   ]
+  },
+  "aeba1b8fbf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: 'cover the fire'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Curfew",
+     "note": "Old French couvre-feu. One Oxford writer, Anatoly Liberman, doubts it and calls the question open (blog.oup.com, 2024); the dictionaries keep it."
+    },
+    {
+     "claim": "The bell, often at eight or nine o'clock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Curfew",
+     "note": "'often rung at 8 or 9 p.m.'"
+    },
+    {
+     "claim": "The word first named the bell or signal and came from French",
+     "result": "ok",
+     "source": "https://blog.oup.com/2024/02/a-four-forked-etymology-curfew/",
+     "note": "In English from the early 1300s; the modern sense is of the 1800s. Merriam-Webster and Etymonline refused the fetch."
+    },
+    {
+     "claim": "Wrong choices: gate, street, lamp",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Curfew",
+     "note": "None is what couvre and feu mean."
+    },
+    {
+     "claim": "Context: fire risk in towns of timber and straw",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Curfew",
+     "note": ""
+    },
+    {
+     "claim": "Context: Fletcher made arrows, Chandler candles, Cooper barrels",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/language/names/30-family-secrets-hiding-english-surnames",
+     "note": "Cooper from a search of surname pages (it has no entry here)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error (Nuremberg had no guilds) and two context lines to mend (the sale of an English serf; Conan's surrender at Dinan). No key and no wrong choice is at fault. Not opened: the page of Wendover's chronicle (404) and John Munro's PDF (unreadable); both were read only as search excerpts."
+}

@@ -1,11 +1,13 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "cefa24d7d8": {
+  "74b3c4f0b6": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(80>70)"
+   ],
    "flag": []
   },
   "08d3a25426": {
@@ -14,13 +16,19 @@
    "info": [],
    "flag": []
   },
-  "9817a88f70": {
+  "0ba17fd55b": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "80d3900398": {
+  "181b74fa34": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "46af882a6d": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -32,13 +40,26 @@
    "info": [],
    "flag": []
   },
-  "fa9ccabca2": {
-   "fail": [],
+  "c32308c79f": {
+   "fail": [
+    "singular they in context"
+   ],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "8bbe24d1a1": {
+  "f6253df875": {
+   "fail": [
+    "stem_answer_overlap: stem_answer_overlap: answer reuses 2/3 (67%) distinctive stem tokens — telegraphing. Shared: ['genghis', 'khan']",
+    "the stem leaks the answer: ('genghis', 'khan')"
+   ],
+   "warn": [],
+   "info": [
+    "voice: long(82>70)"
+   ],
+   "flag": []
+  },
+  "d35054553f": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -53,11 +74,11 @@
   "4db07d6572": {
    "fail": [],
    "warn": [
-    "answer_collision: Answer collides with 1 other question(s); top match idx=159 jaccard=1.00"
+    "answer_collision: Answer collides with 2 other question(s); top match idx=159 jaccard=1.00"
    ],
    "info": [],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 3
 }
