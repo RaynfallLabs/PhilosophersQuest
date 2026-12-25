@@ -102,8 +102,6 @@ ALLOW: dict[tuple[str, str], str] = {
     ('data/monsters.json', 'everyone but themselves'): 'themselves = the tengu',
     (_Q + 'ai.json', 'every image including ones outside their'): 'their = image-recognition systems',
     (_Q + 'economics.json', 'Someone whose occupational output is ideas themselves'): 'themselves = ideas',
-    (_Q + 'history.json', 'each food, one part of their'): 'their = the finches',
-    (_Q + 'history.json', 'every author the American founders quoted in their'): 'their = the founders',
 }
 
 def _json_strings():

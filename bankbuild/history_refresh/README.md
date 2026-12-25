@@ -4,9 +4,10 @@ The fifth grade-aligned rebuild, after science (v3.7.0), philosophy (v3.8.0),
 animal (v3.9.0) and geography (v3.10.0): a new history bank where each tier is a
 school grade (T1 = 5th grade ... T5 = 9th grade), to replace the 4,546-question
 story-ladder bank of 759 topics. The template is `bankbuild/PIPELINE.md` 17 to
-17.3; the scripts are forked from `bankbuild/geography_refresh/`.
+17.3, and 17.4 is this build; the scripts are forked from `bankbuild/geography_refresh/`.
 
-**STATUS: FULL BUILD, started 2026-12-24** on Brandon's answers to the pilot stop
+**STATUS: BUILT 2026-12-25** (1,000 questions, 200 a tier; the bank is live, the old one is in
+`bankbuild/history/_pre_refresh_backup/`). The full build started 2026-12-24 on Brandon's answers to the pilot stop
 (`HISTORY_REFRESH_REVIEW_STOP_FOR_BRANDON_2026_12_24.md`, worktree root). His rulings
 are in `config.json` `rulings` and `lead_notes.md`; the approved unit list (128 units)
 is `unit_list.md`.
