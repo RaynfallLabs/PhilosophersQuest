@@ -288,3 +288,18 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   printing as an eleventh, as the judge mended it. The bullets are keyed on the girl of thirteen only if
   her number and age each have a second source; else use the judge's fallback. Brady and the same dead
   men on two pages go on the card.
+- `the-colonies-learn-to-govern-themselves`: take the judge's rewrites (Fundamental Orders, Zenger) and the
+  fact-check's fixes, and add the Great Awakening as an eleventh: Franklin walking backward from
+  Whitefield, as the judge mended it. "Choosing for themselves" in its context needs a source or goes.
+  Card: the four reasons why Spain, France, the Dutch and England came (G8.2), King Philip's War with the
+  dead on both sides, Popé's knotted cord, the hall's rule by Franklin and by its deed.
+- `slavery-in-the-colonies`: take the judge's rewrites (John Punch keyed on there being no law; the banjo
+  context with Sweeney's blackface) and the fact-check's fixes, and add the rice planters' task as an
+  eleventh, as the judge mended it. If either cannot be sourced, Quock Walker takes the place.
+  Card: why planters turned from servants to slaves, the law of 1667 with its reason, real estate in 1705,
+  Prince Hall's words, Walker and Jennison's fine.
+- `from-protest-to-rebellion`: take the judge's rewrites (Tea Act, Intolerable Acts by name) and the
+  fact-check's fixes, move the names into the stems as the judge asks, and add New York's golden statue
+  turned round to key the repeal. Card: Common Sense and what it changed, the Committees of Correspondence
+  and Samuel Adams, Amherst's stop to the gifts, John Adams's misread "third".
+- FOR THE TIER 4 AUDIT: map line G8.2 (why Spain, France, the Dutch and England came) is in no T4 question.
