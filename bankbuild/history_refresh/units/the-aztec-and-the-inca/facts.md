@@ -64,3 +64,28 @@ Chinampas floated; the Aztec put their own governors everywhere; the Inca lived 
 | 7 the counts | Knots tied in cords | Notches cut in sticks | None |
 | 8 the tax | Work for part of the year | Part of the harvest, since the storehouses were full of food | None |
 | 9 the dead ruler's riches | The dead man kept them | The new ruler took them, or they were buried with him | None |
+
+## Added in the revision (2026-12-24)
+- F32. MENDS F17: before the Chanca war Cusco was already the seat of a small kingdom that reached beyond its own valley (Inca villages had joined in one state between about 1200 and 1300, and its kings then won over the lords of the valleys around). Since the 1980s most scholars have treated much of the Chanca war as legend, and some doubt that it happened. Say "many historians doubt that the battle happened as the Inca told it". https://www.nationalgeographic.com/magazine/article/inca-empire ; https://en.wikipedia.org/wiki/Kingdom_of_Cusco ; https://en.wikipedia.org/wiki/Inca-Chanka_war (the last two from the fact-check)
+- F33. More on F29, the stones. Masons mainly used hammerstones of hard rock (quartzite, granite and the like, from half a pound to about 18 pounds) to split blocks along their natural cracks and to pound them into shape; bronze chisels and pry-bars did some of the finer work; sand may have finished a face. No iron tools have been found. Fitting was by trial and error: "it was necessary to try the fit many times" (José de Acosta, 1589 or 1590). The architect Jean-Pierre Protzen cut stones himself in an Inca quarry in the 1980s and found quarrying and dressing them "not problems at all" with the stone hammers lying about there. No page read has the Inca shaping blocks mostly by sawing, or by fire and water. The first Dominican convent on the Temple of the Sun (Coricancha) was destroyed in the earthquake of 1650, and the tower fell in that of 1950; the Inca walls stood both times. https://grokipedia.com/page/Sacsayhuam%C3%A1n ; https://grokipedia.com/page/Inca_architecture ; https://www.science-frontiers.com/sf044/sf044p01.htm ; https://www.scientificamerican.com/article/inca-stonemasonry/ ; https://grokipedia.com/page/Coricancha ; https://en.wikipedia.org/wiki/Coricancha
+- F34. More on F22. Some people did serve the Inca state for life (yanakuna), but they were born to it, chosen by nobles or left their villages for it; they were not taken from each household. The mit'a drew labor "without extracting goods directly". https://en.wikipedia.org/wiki/Yanakuna ; https://grokipedia.com/page/Mit%27a
+- F35. More on F16. The great flood of Tenochtitlan came in 1449, after Itzcoatl was dead (1440). No source found says that the books he burned told of a flood, or that he hid one. Many historians think that the founding legend was worked up after the fire, so the eagle is not a safe wrong choice. https://en.wikipedia.org/wiki/Moctezuma_I ; https://grokipedia.com/page/Itzcoatl ; https://www.bunkhistory.org/resources/6583 (the last from the fact-check)
+- F36. More on F26. Sancho's law gives the dead lord's house and riches to the dead lord; it does not give them to the Temple of the Sun, to the new ruler or to the other sons. https://gutenberg.org/files/26602/26602-h/26602-h.htm (from the fact-check)
+- F37. CAUTION on F9: the lower count in the Codex Telleriano-Remensis is read as 4,000 by some and as 20,000 by others, so it is not given in a question. The 80,400 stays as the friar's, and doubted. https://en.wikipedia.org/wiki/Human_sacrifice_in_Aztec_culture ("citation needed") ; https://www.hitchhikersguidetoreligion.com/lore/templo-mayor-dedication/ (search extract)
+
+## For the card (the lead's list, with the fact that holds each)
+- F38. THE GIRL OF LLULLAILLACO, more on F23 and F30. Johan Reinhard and Constanza Ceruti's team found her in 1999, frozen, near the top of a mountain about 22,000 feet high on the border of Argentina and Chile. She was about 13 by the later studies, 15 by the first ones, so say 'about thirteen' or 'a girl in her teens'. Her hair shows that about a year before her death her food changed from a farmer's, mostly potatoes, to that of the rich, with maize and meat; scientists take that as the time when she had been chosen. Inca priests left her there about 1500, as an offering in the rite called capacocha. https://grokipedia.com/page/Children_of_Llullaillaco ; https://www.eurekalert.org/news-releases/603137
+- F39. THE RUNNERS (chasqui), more on F31. Young men waited at posts some 6 to 9 miles apart and passed on a spoken message or a quipu, one to the next, up to 150 miles in a day. Fresh fish from the coast could reach Cusco in about two days, wrote the Spanish official Polo de Ondegardo. https://grokipedia.com/page/Chasqui
+
+## Self-check of the changed and added questions
+(a) What a bright 12-year-old who knows no history would guess from the stem alone. (b) Wrong choices that the stem rules out.
+
+| Question | Key | (a) The guess | (b) Ruled out |
+|---|---|---|---|
+| chinampas | They piled up mud from the lake bed | Rafts | None |
+| the house by the temple | To sing, dance and play music | To keep the temple fires, or to fight | None |
+| Itzcoatl's fire | That his people had once served other kings | That they had lost a war | None |
+| the new name | Pachacuti | No guess: four strange names | None |
+| the tax | Work for part of the year | A share of the harvest, since the storehouses are full | None |
+| the dead ruler's riches | The dead man kept them | The new ruler took them | None |
+| the stones | Pounded them with harder stones | Cut them with iron chisels | None |
