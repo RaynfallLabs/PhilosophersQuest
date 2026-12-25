@@ -1,0 +1,836 @@
+{
+ "unit": "the-first-world-war",
+ "questions": {
+  "61a4c0b485": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: a wide gap had opened in the German line",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne",
+     "note": "All sides give it: about 50 km (31 miles) by Wikipedia, 30 miles by Grokipedia, a 'fifty-kilometer-wide gap' by Holger Herwig (The Marne, 1914). It lay between Kluck's First Army and Bulow's Second, so 'their own line' is right."
+    },
+    {
+     "claim": "'What danger had he SEEN?'",
+     "result": "uncertain",
+     "source": "https://erenow.org/ww/the-marne-1914/10.php",
+     "note": "Loose. Hentsch did not look at the gap: Bulow told him of it on the evening of September 8, and called his own army 'cinders'. By the First Army's own minute of September 9, printed by Kluck, what he gave as the ground was the Second Army: 'The retreat of the Second Army behind the Marne is unalterable', and its right wing was being forced back. The gap is what made that retreat necessary, so the key stands. FIX: end the stem 'What danger lay behind that order?'"
+    },
+    {
+     "claim": "Another danger named by him or by the historians?",
+     "result": "ok",
+     "source": "https://erenow.org/ww/the-marne-1914/10.php",
+     "note": "Yes, three, and none is offered: the Second Army worn out and its right wing bare; the British moving into the gap, so that the First Army might be cut off; and (September 5, not 9) French troops brought round by rail to Paris. The First Army had also outrun its railhead by 87 miles (Wikipedia), so never offer hunger or shells running short."
+    },
+    {
+     "claim": "Wrong: Paris taxis were bringing up a whole new army",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne",
+     "note": "The taxis carried part of one division to an army already in the fight. No source has Hentsch name them."
+    },
+    {
+     "claim": "Wrong: Russians had landed on the coast behind them",
+     "result": "uncertain",
+     "source": "https://erenow.org/ww/the-marne-1914/9.php",
+     "note": "Too near a real fear. By September 4-5 Moltke's headquarters had 'agent reports of ... British landings at Ostend and Antwerp, and of eighty thousand Russians having been brought from Archangel to Britain', all false, and 'the mere hint of rumors concerning British and Russian troop disembarkations in France stampeded Moltke into creating a new Seventh Army' (Herwig). So this 'danger' was on the minds of the men who sent Hentsch, though no source has him name it on September 8 or 9 and no Russian landed. A child who knows the rumor could defend it. FIX, swap it: for one, 'The French had crossed the Rhine into Germany' (a suggestion only: I did not look it up, so source it before use)."
+    },
+    {
+     "claim": "Wrong: floods had covered the roads that fed them",
+     "result": "ok",
+     "source": "https://erenow.org/ww/the-marne-1914/10.php",
+     "note": "No floods. The roads were choked with wagons and fleeing men; that is not the choice."
+    },
+    {
+     "claim": "Within 30 miles of Paris; marched through Belgium",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_Battle_of_the_Marne",
+     "note": "Grokipedia: 'within 30 miles of Paris'. Wikipedia: 40 km (25 miles). True as worded."
+    },
+    {
+     "claim": "Moltke far behind in Luxembourg; sent an officer by car with spoken orders only",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne",
+     "note": "'Moltke's instructions to Hentsch were verbal, not written'; 'Hentsch departed Luxembourg on 8 September by automobile'. Herwig agrees that no paper was given him."
+    },
+    {
+     "claim": "On September 9 the officer told the men nearest Paris to turn back",
+     "result": "ok",
+     "source": "https://erenow.org/ww/the-marne-1914/10.php",
+     "note": "Lt. Col. Richard Hentsch gave the order to Kuhl, chief of staff of Kluck's First Army, in the name of the Supreme Command. He did NOT order the Second Army back: Bulow did that himself at 9:02 that morning, before Hentsch reached the First Army. The stem says only the men nearest Paris, which is right. The question never names Hentsch: name him on the card."
+    },
+    {
+     "claim": "Context: one army had swung west to meet an attack from Paris, and the British marched into the space",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne",
+     "note": "Kluck's turn of September 5 to 7 opened the gap on his left; the British advanced into it, 25 miles in three days."
+    },
+    {
+     "claim": "Context: fell back about 40 miles and dug in",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_Battle_of_the_Marne",
+     "note": "Grokipedia: about 65 km (40 miles), to the Aisne. Wikipedia: 'up to 90 kilometres (56 mi)' at the farthest."
+    },
+    {
+     "claim": "Context: some 400 miles of trenches from the North Sea to Switzerland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_Battle_of_the_Marne",
+     "note": "'Approximately 400 miles' by November 1914."
+    },
+    {
+     "claim": "Context: the taxis carried about 6,000 men, a small part of the fight",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne",
+     "note": "About 600 taxis. Wikipedia's 6,000 came 'by rail, truck, and taxi'; Grokipedia has 5,000 in one place and 6,000 in another. Safer: 'perhaps 5,000 or 6,000 of them'. Herwig calls their military effect insignificant."
+    }
+   ]
+  },
+  "bd3c1c62bb": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the claim that the French would give all to hold Verdun is the one Jankowski says he could not have believed",
+     "result": "ok",
+     "source": "https://www.history.org.uk/files/download/17827/1469716279/Paul_Jankowski.pdf",
+     "note": "Read whole on the page (The Historian, summer 2016, p. 24): 'a memorandum which has never been found and which he almost certainly never wrote. He could not have believed that Christmas Eve, for example, that Verdun enjoyed such prestige that the French would sacrifice all to defend it - he himself had done much to confer such grandeur upon the place.'"
+    },
+    {
+     "claim": "Stem: 'it makes ONE claim he could not have believed'",
+     "result": "uncertain",
+     "source": "https://www.history.org.uk/files/download/17827/1469716279/Paul_Jankowski.pdf",
+     "note": "Jankowski says 'for example': he gives one and does not say that there is only one. FIX: 'and he points to a claim in it that Falkenhayn could not have believed that Christmas. Which claim?'"
+    },
+    {
+     "claim": "The key is in the memorandum",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/erich-von-falkenhayns-christmas-memorandum-december-1915",
+     "note": "German History in Documents: behind the French front are targets 'for which the French leadership would need to use their very last man. Should they do this, then France would bleed to death'."
+    },
+    {
+     "claim": "Wrong: Verdun was a better target than Belfort",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/erich-von-falkenhayns-christmas-memorandum-december-1915",
+     "note": "In the text: 'The targets in question are Belfort and Verdun'; 'All the same, Verdun is to be preferred.' Jankowski does not question it."
+    },
+    {
+     "claim": "Wrong: Russia was too weak to go on attacking",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/erich-von-falkenhayns-christmas-memorandum-december-1915",
+     "note": "In the text: 'its offensive ability has been diminished to such an extent' that it will not regain its old strength. Proved wrong in June 1916, but Jankowski does not say that he could not have believed it. Of the four this is the one a bright child will argue for; the stem names Jankowski, which settles it."
+    },
+    {
+     "claim": "Wrong: France was close to the end of its strength",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/erich-von-falkenhayns-christmas-memorandum-december-1915",
+     "note": "In the text: weakened 'almost to the limit of what it can endure'. Jankowski puts it among the parts that 'ring true'."
+    },
+    {
+     "claim": "Attacked in February 1916; printed after the war; said to be written for the Kaiser at Christmas 1915; no copy found",
+     "result": "ok",
+     "source": "https://www.history.org.uk/files/download/17827/1469716279/Paul_Jankowski.pdf",
+     "note": "February 21, 1916. The memoir: Berlin, 1920 (GHDI). Wikipedia: Krumeich calls it 'fabricated to justify a failed strategy'; Afflerbach thinks it 'written after the war' but true to his thinking then."
+    },
+    {
+     "claim": "Context: that Christmas, Verdun was not yet sacred to France",
+     "result": "ok",
+     "source": "https://www.history.org.uk/files/download/17827/1469716279/Paul_Jankowski.pdf",
+     "note": "'The French attached no great moral significance to it, not yet - the Germans themselves would see to that.'"
+    },
+    {
+     "claim": "Context: Joffre had taken most of the guns out of its forts",
+     "result": "ok",
+     "source": "https://www.history.org.uk/files/download/17827/1469716279/Paul_Jankowski.pdf",
+     "note": "'had even disarmed its forts, moving their long-range artillery to field armies'. Wikipedia: 237 guns and 647 tons of ammunition taken in 1915; heavy guns in turrets stayed. 'Most' holds."
+    },
+    {
+     "claim": "Context: THAT CHRISTMAS 'his staff had drawn up plans to give it up'",
+     "result": "error",
+     "source": "https://www.history.org.uk/files/download/17827/1469716279/Paul_Jankowski.pdf",
+     "note": "Wrong time. Jankowski: 'WHEN THE GERMANS ATTACKED, his staff at his headquarters in Chantilly even drew up plans that would evacuate men and artillery and form new lines some miles back.' That was February 1916, not Christmas 1915, and it was the politicians (Prime Minister Briand first) who would not hear of it. FIX: 'That Christmas, Verdun was not yet sacred to France, and General Joffre had taken most of the guns out of its forts. When the attack came, his staff even drew up plans to pull back, until Prime Minister Aristide Briand insisted on holding the town.' F11 is worded in the same loose way: mend it."
+    },
+    {
+     "claim": "Context quotation: 'bleed to death'",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/erich-von-falkenhayns-christmas-memorandum-december-1915",
+     "note": "GHDI's translation, letter for letter: 'France would bleed to death, for there is no retreat'. The text says it of both places, Belfort and Verdun."
+    },
+    {
+     "claim": "Context: in ten months about 160,000 Frenchmen and 140,000 Germans died, by Jankowski's count",
+     "result": "ok",
+     "source": "https://www.history.org.uk/files/download/17827/1469716279/Paul_Jankowski.pdf",
+     "note": "P. 26: 'Some 160,000 French and 140,00 Germans had died' (a misprint for 140,000: p. 22 has '300,000 French and German lives by December'). Others: Philpott 162,000 French killed; Clayton 143,000 Germans killed or missing; Churchill 72,000 Germans. The owner is named, which is right."
+    }
+   ]
+  },
+  "93ccd8e75d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: most of the shells sprayed lead balls down from the air (shrapnel)",
+     "result": "ok",
+     "source": "https://www.nam.ac.uk/node/695",
+     "note": "SETTLED as far as it can be. TWO THIRDS: the National Army Museum ('they fired 1.5 million shells, two thirds of them were shrapnel', read on the page), the Imperial War Museum ('Around two thirds of the shells were shrapnel', in a search extract only, since its page refuses the fetch) and Grokipedia. A THIRD: the Irish Times alone, which gives a tidy third each to duds, shrapnel and high explosive of 1.76 million shells and names no source. The museum's other Somme page now says only 'Many were shrapnel'. Two national museums outweigh one newspaper feature: 'most of the shells' can stand."
+    },
+    {
+     "claim": "The balls were lead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shrapnel_shell",
+     "note": "A lead-antimony ball of about half an inch. The National Army Museum says 'steel balls', which is loose. Shrapnel 'made no impression on trenches and other earthworks'."
+    },
+    {
+     "claim": "Wrong: they fell short of the German trenches",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_day_on_the_Somme",
+     "note": "Some did; no source says that most did."
+    },
+    {
+     "claim": "Wrong: they had been made for the navy's guns",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_day_on_the_Somme",
+     "note": "A few naval guns took part. Not most of the shells."
+    },
+    {
+     "claim": "Wrong: they were filled with gas that blew back",
+     "result": "ok",
+     "source": "https://www.nam.ac.uk/explore/battle-somme",
+     "note": "The British had almost no gas shells yet; what gas they let go in that week came from cylinders."
+    },
+    {
+     "claim": "Second right answer: the shells that did not go off",
+     "result": "ok",
+     "source": "https://www.nam.ac.uk/explore/battle-somme",
+     "note": "'As many as 30 per cent of the shells fired' (National Army Museum). Under half, and rightly not offered."
+    },
+    {
+     "claim": "Quotation: 'nothing could exist', General Henry Rawlinson to his officers",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/culture/heritage/apocalypse-then-day-one-of-the-somme-140-to-go-1.2705687",
+     "note": "Irish Times: he told his generals 'Nothing could exist at the conclusion of the bombardment in the area covered by it'. The stem's 'where his guns had fired' is a fair rendering and nothing that matters is cut. One page only was found with the words."
+    },
+    {
+     "claim": "Seven days, about 1.5 million shells",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_day_on_the_Somme",
+     "note": "'More than 1.5 million shells during the preliminary bombardment', June 24 to July 1. Grokipedia also has 1.7 million, the Irish Times 1.76 million."
+    },
+    {
+     "claim": "July 1, 1916: 19,240 of them died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_day_on_the_Somme",
+     "note": "57,470 casualties, 19,240 of them dead. (Grokipedia's casualty section calls the 19,240 'killed, wounded, or missing', against its own introduction: a slip.)"
+    },
+    {
+     "claim": "Context: about two thirds were shrapnel",
+     "result": "ok",
+     "source": "https://www.nam.ac.uk/node/695",
+     "note": "As above. If the lead wants it owned: 'About two thirds, by the National Army Museum's count, were shrapnel'."
+    },
+    {
+     "claim": "Context: dugouts 20 to 30 feet down",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_day_on_the_Somme",
+     "note": "'Deepened from 6-9 ft to 20-30 ft'. Grokipedia: up to 40 feet; Irish Times: 10 meters (33 feet)."
+    },
+    {
+     "claim": "Context: many other shells never went off; much of the wire stood uncut",
+     "result": "ok",
+     "source": "https://www.nam.ac.uk/explore/battle-somme",
+     "note": "'in many places the wire remained uncut'."
+    },
+    {
+     "claim": "Context: the Germans carried their machine guns up the steps and fired",
+     "result": "ok",
+     "source": "https://mentalfloss.com/article/82569/wwi-centennial-armageddon-somme",
+     "note": "The German soldier Matthaus Gerster: men 'clambered up the steep shafts leading from the dug-outs to daylight', and 'The machine guns were pulled out of the dug-outs and hurriedly placed in position.'"
+    },
+    {
+     "claim": "Context: by November more than a million men on both sides killed, wounded or captured",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_the_Somme",
+     "note": "Ended November 18. 'More than one million were either wounded or killed.'"
+    }
+   ]
+  },
+  "aff2bba6f9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: water dripping into a tin fired the rifles",
+     "result": "ok",
+     "source": "https://awm.gov.au/encyclopedia/gallipoli/drip_rifle",
+     "note": "Australian War Memorial: a string from the trigger was tied to a tin that slowly filled with water from a tin above it, until the weight pulled the trigger."
+    },
+    {
+     "claim": "Second right answer: the candle",
+     "result": "ok",
+     "source": "https://awm.gov.au/encyclopedia/gallipoli/drip_rifle",
+     "note": "A second kind had 'a string, holding back the trigger, through a candle, which slowly burnt down'. It is not offered; never offer a candle. The Australian Dictionary of Biography (search extract) says that Scurry began with sand, as in an hourglass: never offer sand."
+    },
+    {
+     "claim": "Wrong: clocks taken from the ships",
+     "result": "ok",
+     "source": "https://www.awm.gov.au/learn/schools/resources/understanding-gallipoli/case-studies/william-scurry",
+     "note": "In no source."
+    },
+    {
+     "claim": "Wrong: strings tied to grazing mules",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gallipoli_campaign",
+     "note": "In no source. (508 mules were killed so that the Turks should not have them: another reason to leave mules as a wrong and no more.)"
+    },
+    {
+     "claim": "Wrong: long wires run to the boats",
+     "result": "ok",
+     "source": "https://awm.gov.au/encyclopedia/gallipoli/drip_rifle",
+     "note": "In no source. Mines were set off as the men left, not rifles by wire."
+    },
+    {
+     "claim": "Whose plan: Churchill, who ran Britain's navy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gallipoli_campaign",
+     "note": "'Strongly advocated a naval-only assault on the Dardanelles starting in January 1915.' Fair as 'had a plan'. Russia's Grand Duke Nicholas had asked for help on January 2, Admiral Carden drew the plan up in detail, and the cabinet's War Council approved it: a line for the card."
+    },
+    {
+     "claim": "Aims: knock Turkey out, open the sea road to Russia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gallipoli_campaign",
+     "note": "Capture Constantinople and 'reopen sea access to Russia'."
+    },
+    {
+     "claim": "Mines stopped the ships",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Naval_operations_in_the_Dardanelles_campaign",
+     "note": "March 18, 1915: three battleships sunk and three badly damaged. The movable Turkish guns kept the sweepers from clearing the mines, so 'mines' is a fair short form."
+    },
+    {
+     "claim": "Held near the beaches for eight months; the last men left Anzac one night in December",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gallipoli_campaign",
+     "note": "April 25 to before dawn on December 20, 1915."
+    },
+    {
+     "claim": "Context: William Scurry, an Australian of about twenty",
+     "result": "ok",
+     "source": "https://www.awm.gov.au/learn/schools/resources/understanding-gallipoli/case-studies/william-scurry",
+     "note": "Lance Corporal, 7th Battalion, born in Melbourne in 1895. Private A. H. Lawrence helped him."
+    },
+    {
+     "claim": "Context: how much the trick helped is still argued",
+     "result": "ok",
+     "source": "https://www.awm.gov.au/learn/schools/resources/understanding-gallipoli/case-studies/william-scurry",
+     "note": "'Some people claim it played no role in the safe evacuation of the Anzacs.'"
+    },
+    {
+     "claim": "Context: the generals had feared to lose thousands and lost almost none",
+     "result": "ok",
+     "source": "https://www.aspistrategist.org.au/twelve-days-at-anzac-the-evacuation/",
+     "note": "Estimates 'ran as high as 40,000 men'; Anzac was left 'without a single loss of life'. Wikipedia: up to 30,000 feared at Helles, and no Australian casualty on the last night."
+    },
+    {
+     "claim": "Context: 44,000 to 57,000 Allied dead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gallipoli_campaign",
+     "note": "Grokipedia 44,000; Wikipedia 56,707 (34,072 British, 9,798 French, 8,709 Australians, 2,721 New Zealanders, 1,358 Indians, 49 Newfoundlanders). About as many Turks died (56,643): the card should say so."
+    },
+    {
+     "claim": "Context: Churchill had lost his post; Anzac Day is April 25",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gallipoli_campaign",
+     "note": "Put out of the Admiralty in May 1915 as the Conservatives' price for joining the government."
+    }
+   ]
+  },
+  "6f2ab9936a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Britain got a second copy in Mexico City",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/2016/winter/zimmermann-telegram.html",
+     "note": "On February 10, 1917, 'Mr. H' bribed an employee of the telegraph office for the copy that Germany's ambassador in Washington had sent on. 'It would appear as if it had been intercepted somewhere between Washington and Mexico', and this let the British 'keep secret their monitoring of American cable transmissions'. Wikipedia agrees."
+    },
+    {
+     "claim": "Wrong: a clerk in Berlin had sold it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zimmermann_telegram",
+     "note": "The stories given out all placed the leak in Mexico (Balfour: 'bought in Mexico')."
+    },
+    {
+     "claim": "Wrong: it had a newspaper in Madrid print it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zimmermann_telegram",
+     "note": "In no source. The American papers had it from Wilson's own government."
+    },
+    {
+     "claim": "Wrong: it sent it on from a captured ship",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zimmermann_telegram",
+     "note": "In no source as Britain's story."
+    },
+    {
+     "claim": "Lusitania, 1915, 128 Americans among the dead; Wilson kept out of the war",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sinking_of_the_RMS_Lusitania",
+     "note": "'About 128 Americans'. (Grokipedia has 128 in one place and 124 in another.)"
+    },
+    {
+     "claim": "Zimmermann offered to help Mexico win back Texas, New Mexico and Arizona IF IT WOULD FIGHT the United States",
+     "result": "uncertain",
+     "source": "https://www.archives.gov/milestone-documents/zimmermann-telegram",
+     "note": "Half the condition is missing. Germany meant first to keep the United States neutral; the offer was to hold only if America entered the war (National Archives text and transcript). As written, a child will think that Germany asked Mexico to attack a neutral neighbor. FIX: 'offered to help Mexico win back Texas, New Mexico and Arizona if America entered the war and Mexico would fight it'."
+    },
+    {
+     "claim": "The three lost states named",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/zimmermann-telegram",
+     "note": "'reconquer the lost territory in Texas, New Mexico, and Arizona'."
+    },
+    {
+     "claim": "Britain read it by listening in on America's own cable",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zimmermann_telegram",
+     "note": "Handed in at the American embassy in Berlin on January 16, 1917, relayed through the American embassy in Denmark, and read in Room 40 of the British Admiralty."
+    },
+    {
+     "claim": "Context: sent on from Washington to Mexico; a British agent paid a telegraph worker",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/2016/winter/zimmermann-telegram.html",
+     "note": "As above. Thomas Hohler, a British diplomat there, later said that he was 'Mr. H' or had a hand in it: leave the man unnamed."
+    },
+    {
+     "claim": "Context: American newspapers printed it on March 1",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/zimmermann-telegram",
+     "note": "Wilson had it from February 24."
+    },
+    {
+     "claim": "Context: many took it for a fake",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zimmermann_telegram",
+     "note": "'At first widely believed to be an elaborate forgery created by British intelligence'."
+    },
+    {
+     "claim": "Quotation: 'I cannot deny it. It is true.'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zimmermann_telegram",
+     "note": "Zimmermann to an American journalist at a press conference in Berlin, March 3, 1917. He owned to it again in the Reichstag on March 29. Another page prints it broken up ('I cannot deny it,' ... 'it is true'), the same words."
+    },
+    {
+     "claim": "Context: April 6, 1917; Rankin of Montana, first woman in Congress, one of 50 in the House who voted no",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/American_entry_into_World_War_I",
+     "note": "House 373 to 50 early on April 6, Senate 82 to 6 on April 4. (One House history blog prints 375: a slip.)"
+    }
+   ]
+  },
+  "c86e11d4b1": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: not to praise them too highly",
+     "result": "ok",
+     "source": "https://macmillan.yale.edu/glc/french-directive",
+     "note": "Read against the whole letter: 'We must not commend too highly the black American troops, particularly in the presence of (white) Americans.' Second of its three conclusions."
+    },
+    {
+     "claim": "Wrong: teach them to read maps",
+     "result": "ok",
+     "source": "https://macmillan.yale.edu/glc/french-directive",
+     "note": "The letter says nothing of maps or training."
+    },
+    {
+     "claim": "Wrong: let them guard prisoners",
+     "result": "ok",
+     "source": "https://macmillan.yale.edu/glc/french-directive",
+     "note": "The letter says nothing of prisoners or guards."
+    },
+    {
+     "claim": "Wrong: pay them like Frenchmen",
+     "result": "ok",
+     "source": "https://macmillan.yale.edu/glc/french-directive",
+     "note": "The letter says nothing of pay."
+    },
+    {
+     "claim": "The letter's other two orders, which must never be offered",
+     "result": "ok",
+     "source": "https://macmillan.yale.edu/glc/french-directive",
+     "note": "(1) No 'pronounced degree of intimacy between French officers and black officers'; no eating with them, no shaking hands or meeting 'outside of the requirements of military service'. (3) Keep the townspeople 'from \"spoiling\" the Negroes'."
+    },
+    {
+     "claim": "That August; a French colonel at Pershing's headquarters; a secret letter",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/67093/pg67093-images.html",
+     "note": "'Secret Information Concerning Black American Troops', August 7, 1918, signed Linard, from the French Military Mission stationed with the American army. Wikipedia: he 'was persuaded to write' it; a French archivist, Benjamin Doizelet, believes that the Americans dictated it (Slate.fr, search extract only). Sidelights on Negro Soldiers says that it 'did not represent French but American opinion', and that when the French ministry heard of it 'copies were collected and burned'. Worth a clause in the context, so that the wrong has its doers on both sides: 'By some accounts American officers had pressed him to write it.'"
+    },
+    {
+     "claim": "New York's Black regiment 'WAS GIVEN no place in the farewell parade in its own city'",
+     "result": "uncertain",
+     "source": "https://www.army.mil/article/191270/rainbow_division_that_represented_the_united_states_formed_in_new_york_in_august_1917",
+     "note": "True, but it has no doer, and no source names one: Colonel William Hayward asked to march in the farewell parade of the Rainbow (42nd) Division, 'he was told no', and he was 'reportedly told that black was not a color of the rainbow'. FIX: 'In 1917 the colonel of New York's Black regiment, later called the Harlem Hellfighters, asked for a place in the farewell parade in their own city, and the army told him no.' If the lead wants to stay nearer the page: 'and he was told no'. Keep the rainbow words 'reportedly'."
+    },
+    {
+     "claim": "Pershing handed it to the French army in 1918",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/369th_Infantry_Regiment_(United_States)",
+     "note": "April 8, 1918, to the French 16th Division."
+    },
+    {
+     "claim": "French rifles and helmets",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/369th_Infantry_Regiment_(United_States)",
+     "note": "'The French equipped the regiment with rifles, machine guns, and blue Adrian helmets.' They kept their American uniforms."
+    },
+    {
+     "claim": "Context: The Crisis printed it in 1919",
+     "result": "ok",
+     "source": "https://macmillan.yale.edu/glc/french-directive",
+     "note": "May 1919."
+    },
+    {
+     "claim": "Context: the Croix de Guerre to the whole regiment and to about 170 men",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/369th_Infantry_Regiment_(United_States)",
+     "note": "170 (Wikipedia), 171 (Grokipedia)."
+    },
+    {
+     "claim": "Context: 191 days at the front, more than any other American regiment",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/369th_Infantry_Regiment_(United_States)",
+     "note": "'191 days in front line trenches, more than any other American unit'. Grokipedia and the army's own page agree on 191."
+    },
+    {
+     "claim": "Context: February 17, 1919, up Fifth Avenue",
+     "result": "ok",
+     "source": "https://www.army.mil/article/216963/hell_fighters_receive_heroes_welcome_100_years_ago_in_new_york",
+     "note": "'On Monday, Feb. 17'."
+    }
+   ]
+  },
+  "bd844b673d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: it showed British soldiers as cruel",
+     "result": "ok",
+     "source": "https://static.case.law/f/252/cases/0946-01.json",
+     "note": "Read in Judge Bledsoe's opinion of November 30, 1917: a British soldier bayoneting a baby, others shooting harmless women and dragging off girls, in the Wyoming Valley massacre. The Ninth Circuit: the film was 'designed and intended to arouse antagonism, hatred, and enmity' toward the British."
+    },
+    {
+     "claim": "Wrong: it showed American soldiers deserting",
+     "result": "ok",
+     "source": "https://static.case.law/f/252/cases/0946-01.json",
+     "note": "Not in either opinion."
+    },
+    {
+     "claim": "Wrong: it cheered men who refused to pay a tax",
+     "result": "ok",
+     "source": "https://static.case.law/f/252/cases/0946-01.json",
+     "note": "Not in either opinion. The judge called the scene of Paul Revere's ride 'harmless in itself'."
+    },
+    {
+     "claim": "Wrong: it made generals look like fools",
+     "result": "ok",
+     "source": "https://static.case.law/f/258/cases/0908-01.json",
+     "note": "Not in either opinion."
+    },
+    {
+     "claim": "Second right answer: the harm to the army",
+     "result": "ok",
+     "source": "https://static.case.law/f/258/cases/0908-01.json",
+     "note": "One count was of attempting to cause 'insubordination, disloyalty, mutiny, and refusal of duty'. Not offered; never offer it."
+    },
+    {
+     "claim": "Quotation: 'The master class has always declared the wars; the subject class has always fought the battles.' Debs, Canton, Ohio, 1918",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/debs/works/1918/canton.htm",
+     "note": "Letter for letter, June 16, 1918. The words that follow only sharpen it ('The master class has had all to gain and nothing to lose...'), so nothing that matters is cut. The Supreme Court prints a slightly different form ('declared the war'): keep the speech's."
+    },
+    {
+     "claim": "Charged under the Espionage Act; ten years",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/249/211",
+     "note": "Act of June 15, 1917, as amended in 1918. Ten years on each of two counts, served together."
+    },
+    {
+     "claim": "Goldstein also got ten years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Spirit_of_%2776_(1917_film)",
+     "note": "Ten years and a $5,000 fine. Wilson later cut the term to three years: worth a clause on the card, so that the ten is not taken for time served."
+    },
+    {
+     "claim": "Quotation: 'history is history, and fact is fact'",
+     "result": "ok",
+     "source": "https://static.case.law/f/252/cases/0946-01.json",
+     "note": "Letter for letter."
+    },
+    {
+     "claim": "Quotation: 'no time' to stir up ill will against a friend",
+     "result": "ok",
+     "source": "https://static.case.law/f/252/cases/0946-01.json",
+     "note": "'This is no time or place for the exploitation of that which' may create 'animosity or want of confidence between us and our allies'. The paraphrase is fair. He said it in the case over the seized film, before Goldstein's trial; the context does not say otherwise."
+    },
+    {
+     "claim": "Context: about 2,000 people charged under the two acts, most of them for what they had said or written",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/history/united-states-and-canada/us-history/espionage-act",
+     "note": "Over 2,000 cases, at least 1,055 convictions; 'During the war not a single person was convicted of spying or sabotage under the Espionage Act'."
+    },
+    {
+     "claim": "Context: about 914,000 votes from his cell in 1920",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eugene_V._Debs",
+     "note": "914,191 (Wikipedia), 913,693 (Grokipedia)."
+    },
+    {
+     "claim": "Context: Wilson would not pardon him; Harding let him out at Christmas in 1921",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eugene_V._Debs",
+     "note": "Harding commuted the sentence on December 23, to take effect on Christmas Day. It was not a pardon, and the context rightly does not call it one."
+    }
+   ]
+  },
+  "10e625dd66": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: new money made by the central bank",
+     "result": "ok",
+     "source": "https://cdn.mises.org/-2-17_2.pdf",
+     "note": "Stands by the lead's ruling, and its figures have owners. Milton Friedman and Anna Schwartz, as cited by Leonidas Zelmanovitz (Libertarian Papers 2:17, p. 21): money about $15 billion in 1914 and $30 billion in 1918; the wholesale index 65 to 130. Their words (p. 216): 'The Federal Reserve became to all intents and purposes the bond-selling window of the Treasury, using its monetary powers almost exclusively to that end.' Federal Reserve History: the Fed's lending 'increased the money supply, fueling inflation'."
+    },
+    {
+     "claim": "Wrong: the army's orders for food and steel",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-congress-the-high-cost-living",
+     "note": "The strongest wrong. The stem's 'all over the country' and the lead's ruling settle it. Prices went on up after the fighting stopped (the index was 15.0 in 1918, 17.3 in 1919 and 20.0 in 1920): a line for the card."
+    },
+    {
+     "claim": "Wrong: new taxes on food and clothing",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/u-s-economy-in-world-war-i/",
+     "note": "No source read blames taxes for the general rise."
+    },
+    {
+     "claim": "Wrong: the loss of farmhands to the army",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/u-s-economy-in-world-war-i/",
+     "note": "In no source as the cause of the general rise."
+    },
+    {
+     "claim": "$1.00 in 1914 was about $2.00 by 1920",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": "The index stood at 10.0 in 1914 and 20.0 in 1920 (1983 = 100)."
+    },
+    {
+     "claim": "Wilson blamed hoarders and profiteers",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-congress-the-high-cost-living",
+     "note": "Address to Congress, August 8, 1919: he names hoarding, profiteering and 'vicious practises', and never money, credit or the bonds as the cause."
+    },
+    {
+     "claim": "A St. Louis grocery taken to court; it 'had ASKED $19.50 for a hundred pounds of sugar'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/255/81",
+     "note": "United States v. L. Cohen Grocery Co.: 'a 100-pound bag of sugar for $19.50', and 50 pounds for $10.07. These were sales: 'had charged' is more exact than 'had asked'."
+    },
+    {
+     "claim": "Context: 'Taxes paid for less than a quarter of the war'",
+     "result": "uncertain",
+     "source": "https://eh.net/encyclopedia/u-s-economy-in-world-war-i/",
+     "note": "Two counts, and no owner given. Hugh Rockoff: about 22 percent. Friedman and Schwartz (via Zelmanovitz, p. 21): 25 percent by taxes, 70 by borrowing, 5 by the direct making of money, out of $34 billion. FIX: 'By the economist Hugh Rockoff's count, taxes paid for about 22 percent of the war', or 'Taxes paid for about a quarter of the war'."
+    },
+    {
+     "claim": "Context: the Fed lent cheaply to banks so that people could borrow to buy war bonds, and made new money to do it",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/feds-role-during-wwi",
+     "note": "'Borrow and buy', at preferential rates. Rockoff: 'The Federal Reserve also bought many of the bonds creating new money.'"
+    },
+    {
+     "claim": "Context: by Rothbard's reckoning the country's money about doubled, and prices followed",
+     "result": "ok",
+     "source": "https://mises.org/online-book/case-against-fed/fed-last-morgan-controlled-inflation",
+     "note": "The Case Against the Fed: 'roughly, the Fed doubled the money supply of the U.S. during the war and prices doubled in consequence'. Seen in a search extract of the publisher's own page only, which refuses the fetch. The figure itself is safe: Friedman and Schwartz have it too, and could be named beside him."
+    },
+    {
+     "claim": "Context: 'The Supreme Court threw out THE LAW used against the grocer in 1921'",
+     "result": "uncertain",
+     "source": "https://www.law.cornell.edu/supremecourt/text/255/81",
+     "note": "February 28, 1921. The Court struck down one section (section 4 of the Lever Act) ('void for repugnancy to the Constitution'), not the whole law. FIX: 'threw out that part of the law in 1921'."
+    },
+    {
+     "claim": "Context: the government had taken over the railroads and set prices",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/u-s-economy-in-world-war-i/",
+     "note": "Railroads from December 1917."
+    },
+    {
+     "claim": "Context: Higgs, what a government takes on in a crisis is never all given back",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/GovernmentGrowth.html",
+     "note": "In his own words: much was reversed after each crisis, but 'not all of it was, and thus each episode had a \"ratchet effect\"'. A fair paraphrase; no quotation marks are used, rightly."
+    },
+    {
+     "claim": "Context: through the 1920s Washington spent more than three times what it had in 1916",
+     "result": "ok",
+     "source": "https://www.cato-unbound.org/2020/10/13/john-e-moser/political-legacy-world-war-i",
+     "note": "John Moser: 'at no point in the 1920s did the government spend less than $2.9 billion (more than three times the level of 1916)'. The budget tables have $713 million for 1916. (Rockoff's table counts 1916 differently, at $1,333 million: do not mix the two.)"
+    }
+   ]
+  },
+  "49f8680df7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the town had baths for his men",
+     "result": "ok",
+     "source": "https://www.historynet.com/world-war-i-wasted-lives-on-armistice-day/",
+     "note": "Joseph Persico quotes the reason: 'the division had been in the line a considerable period without proper bathing facilities', and 'since it was realized that if the enemy were permitted to stay in Stenay, our troops would be deprived of the probable bathing facilities there.' Wikipedia (Stenay) gives the words as Wright's explanation, from Persico. Persico does not name the paper he took them from."
+    },
+    {
+     "claim": "Second right answer: his other reasons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_M._Wright",
+     "note": "On record, and none offered: he told Congress that commanders had not been told how long the armistice would last; General Fox Conner wanted the town's buildings to house troops; critics spoke of rivalry with the 90th Division, and of the fame of a German prince's old headquarters. Never offer housing for the troops."
+    },
+    {
+     "claim": "Wrong: the Germans were burning the town",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stenay",
+     "note": "In no source."
+    },
+    {
+     "claim": "Wrong: the town held American prisoners",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stenay",
+     "note": "In no source."
+    },
+    {
+     "claim": "Wrong: a bridge there led into Germany",
+     "result": "ok",
+     "source": "https://roadstothegreatwar-ww1.blogspot.com/2021/04/?m=1",
+     "note": "The bridges at the town had been blown, and the river there is the Meuse, inside France."
+    },
+    {
+     "claim": "'sent his division to take ... Stenay, and 61 of his men died in the last hours of the war'",
+     "result": "uncertain",
+     "source": "https://roadstothegreatwar-ww1.blogspot.com/2021/04/?m=1",
+     "note": "The number is right, but the sentence makes them die for the baths, and they did not. HistoryNet: Wright's WHOLE DIVISION 'suffered 365 casualties, including sixty-one dead in the final hours', and he sent 'a brigade', not the division. Roads to the Great War: 'fortuitously there were no casualties in the capture of Stenay'; Wright was blamed for the losses 'during the Meuse crossings of 10-11 November'. (One blog, no second source found; Wikipedia's page on Wright does tie the 365 and the 61 to the attack.) FIX: 'That same morning the American general William Wright, whose division lost 61 dead in the last hours of the war, sent men to take the French town of Stenay. What reason did he give?' And in the context: 'By one account the men who entered the town lost nobody; the dead fell elsewhere along the division's front.'"
+    },
+    {
+     "claim": "Signed at about five in the morning; the guns to stop at eleven",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Armistice_of_11_November_1918",
+     "note": "Signed soon after 5 a.m., in force at 11."
+    },
+    {
+     "claim": "Context: 'His men had gone a long time without washing'",
+     "result": "uncertain",
+     "source": "https://www.historynet.com/world-war-i-wasted-lives-on-armistice-day/",
+     "note": "The words are 'without proper bathing facilities'. FIX: 'His men had gone a long time without a proper bath'."
+    },
+    {
+     "claim": "Context: General William Haan 'WAS URGED to attack' and refused to throw lives away to tidy up a map",
+     "result": "error",
+     "source": "https://www.historynet.com/world-war-i-wasted-lives-on-armistice-day/",
+     "note": "Nobody urged him. One of his own officers, the commander of the 63rd Brigade, telephoned 'asking permission to attack in order to straighten out a dent on his front', and Haan 'retorted that he did not intend to throw away men's lives on the war's last morning to tidy up a map'. FIX: 'Another American general, William Haan, was asked by one of his own officers for leave to attack, and he refused to throw lives away to tidy up a map.' The words are Persico's report of him: rightly without quotation marks."
+    },
+    {
+     "claim": "Context: by Persico's count 2,738 men of all the armies died that day",
+     "result": "ok",
+     "source": "https://journalism.berkeley.edu/wp-content/uploads/2022/05/If-You-Think-the-First-World-War-Began-Senselessly-Consider-How-it-Ended.pdf",
+     "note": "2,738 dead in 10,944 casualties, for the whole of November 11."
+    },
+    {
+     "claim": "Context: Private Henry Gunther, the last American, killed at 10:59",
+     "result": "ok",
+     "source": "https://journalism.berkeley.edu/wp-content/uploads/2022/05/If-You-Think-the-First-World-War-Began-Senselessly-Consider-How-it-Ended.pdf",
+     "note": "Also HistoryNet."
+    },
+    {
+     "claim": "Context: nine to ten million soldiers",
+     "result": "ok",
+     "source": "https://journalism.berkeley.edu/wp-content/uploads/2022/05/If-You-Think-the-First-World-War-Began-Senselessly-Consider-How-it-Ended.pdf",
+     "note": "Hochschild: 'more than nine million'. Wikipedia: nine to eleven million."
+    }
+   ]
+  },
+  "b3e86775f9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the Germans would take heart",
+     "result": "ok",
+     "source": "https://www.theamericanconservative.com/how-generals-fueled-1918-flu-pandemic-to-win-their-world-war/",
+     "note": "After Carol Byerly: 'March argued that Germany would be encouraged to fight on if it knew \"the American divisions and replacements were no longer arriving.\"' War on the Rocks says the same of him. Joseph Persico (American Heritage) gives the thought in his own telling instead of March's mouth. March's memoir could not be opened. Two sources: the key stands."
+    },
+    {
+     "claim": "Second right answers: March's other words",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/great-flu-epidemic-1918",
+     "note": "'Every such soldier who has died [from influenza] has just as surely played his part as his comrade who has died in France', and that every care was being taken. Not offered; never offer them."
+    },
+    {
+     "claim": "Wrong: the British would make peace alone",
+     "result": "ok",
+     "source": "https://www.theamericanconservative.com/how-generals-fueled-1918-flu-pandemic-to-win-their-world-war/",
+     "note": "In no source."
+    },
+    {
+     "claim": "Wrong: the men would desert the camps",
+     "result": "ok",
+     "source": "https://www.theamericanconservative.com/how-generals-fueled-1918-flu-pandemic-to-win-their-world-war/",
+     "note": "In no source."
+    },
+    {
+     "claim": "Wrong: the ports would choke with supplies",
+     "result": "ok",
+     "source": "https://www.theamericanconservative.com/how-generals-fueled-1918-flu-pandemic-to-win-their-world-war/",
+     "note": "In no source."
+    },
+    {
+     "claim": "The army's acting chief doctor advised that the sailings stop",
+     "result": "ok",
+     "source": "https://www.theamericanconservative.com/how-generals-fueled-1918-flu-pandemic-to-win-their-world-war/",
+     "note": "Charles Richard, acting surgeon general; he allowed for urgent military need."
+    },
+    {
+     "claim": "Wilson asked March why he would not stop them; Wilson let the ships sail",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/great-flu-epidemic-1918",
+     "note": "October 8, 1918. Wilson: 'They tell me you decline to stop the shipments.' March: 'The shipment of troops should not be stopped for any cause.'"
+    },
+    {
+     "claim": "Context: the Leviathan, late September, about 2,000 sick",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/USS_Leviathan",
+     "note": "Left on September 29, 1918."
+    },
+    {
+     "claim": "Context: 'AT LEAST 80 died'",
+     "result": "error",
+     "source": "https://www.thehistoryreader.com/world-history/ship-of-death-rates-on-the-rise/",
+     "note": "Not safe. The ship's own papers do not agree: deck log 70; war diary 76; ship's history 76 soldiers and 3 sailors; another count 96 soldiers and 3 sailors (Catharine Arnold). Wikipedia has 80, the Library of America 91. FIX: 'about 2,000 men fell sick and between 70 and 99 died; the ship's own records do not agree'."
+    },
+    {
+     "claim": "Context: about 50 million dead by the count most often given",
+     "result": "ok",
+     "source": "https://ourworldindata.org/spanish-flu-largest-influenza-pandemic-in-history",
+     "note": "At least 50 million (Johnson and Mueller). Others: 24.7 to 39.3 million; 17.4 million. A clause with the range would be honest: 'other counts run from 17 to 100 million'."
+    },
+    {
+     "claim": "Context: 'several times as many as THE WAR'",
+     "result": "uncertain",
+     "source": "https://ourworldindata.org/spanish-flu-largest-influenza-pandemic-in-history",
+     "note": "True only of the soldiers killed (nine to ten million); with civilians the war's dead are far more, and by the lowest count of the influenza it is not true at all. FIX: 'about five times the number of soldiers killed in the war'."
+    },
+    {
+     "claim": "Context: why it was called Spanish",
+     "result": "ok",
+     "source": "https://ourworldindata.org/spanish-flu-largest-influenza-pandemic-in-history",
+     "note": "Spain was neutral and its papers were free to report it."
+    }
+   ]
+  }
+ },
+ "unit_notes": "MENDS WANTED, most serious first. Q2 (Verdun), context: the plans to pull back were drawn up when the Germans attacked in February 1916, not at Christmas 1915; and Jankowski gives his claim 'for example', so the stem should not say that there is only one. Q9 (Stenay): the 61 dead were the whole division's in the war's last hours, and by one account nobody died taking the town; Haan was not urged to attack, he refused one of his own officers; 'without washing' should be 'without a proper bath'. Q10 (influenza), context: 'at least 80 died' is not safe (the ship's own records run from 70 to 99); 'several times as many as the war' should be measured against the soldiers killed. Q5 (telegram): the offer to Mexico held only if America came into the war. Q6 (369th): the refusal of the parade needs its doer, as far as he is known. Q8 (prices): give 'less than a quarter' its owner; the Court threw out one part of the law. Q1 (the Marne): 'What danger had he seen' is loose; swap the wrong choice about the Russians, for a false report of Russians on the way was at Moltke's headquarters that very week. Every key stands. SHRAPNEL (Q3): two thirds by two national museums, one third by one newspaper feature that names no source; 'most of the shells' can stand. \n\nRESERVES 1 TO 5. \nR1 (Christmas truce): USABLE WITH ONE SWAP. The key is right: 'In December 1915, there were orders by the Allied commanders to forestall any repeat of the previous Christmas truce', with raids and barrages through the day (https://en.wikipedia.org/wiki/Christmas_truce). Say 'the Allied commanders': the source gives the orders of one side only. Williamson's words are right, from his letter of Boxing Day 1914, at nineteen (same page). Smith-Dorrien's words are right: 'on no account is intercourse to be allowed between the opposing troops'; so are the flag and the shots of Captain Charles Stockwell (https://www.thegazette.co.uk/all-notices/content/287). The German order is of December 29, 1914. About 100,000 men: right. Wrong choices: the day of rest, false; the football match watched by officers, false (matches played with officers looking on are told of 1914, not ordered for 1915); 'Fresh regiments that had never met the enemy' is NOT SAFE, for moving units about would serve the same end and a child could defend it. FIX: 'Church services held by both sides together' (in no source for 1915). A few small truces did happen in 1915, and Sir Iain Colquhoun was court-martialed for one: the context should not say that there were none. \nR2 (the canaries): USABLE AS IT STANDS. TNT turned the skin and hair yellow; about 400 cases of toxic jaundice, about 100 of them fatal; some babies were born slightly yellow, and it faded (https://en.wikipedia.org/wiki/Canary_Girls). The singing, the leaking gas and the yellow overalls are in no source. The gas choice leans on the miner's canary, which is what makes it a good wrong. \nR3 (the Lusitania notice): USABLE AS IT STANDS. The notice is dated April 22, 1915; it was first printed on April 30, and again as she sailed on May 1, in about 50 papers. It said that ships under the British flag 'are liable to destruction' and that travelers 'do so at their own risk' (https://grokipedia.com/page/RMS_Lusitania ; https://en.wikipedia.org/wiki/Sinking_of_the_RMS_Lusitania). Sunk May 7; 1,197 or 1,198 dead, about 128 of them Americans; 4.2 million rifle cartridges. The other three choices are false. The list of arms is the strongest wrong, since Germany did speak of her cargo afterward: the stem's 'printed as she sailed' settles it. 'Fair game' is a paraphrase and must stay out of quotation marks. \nR4 (Debs and Harding): NOT USABLE AS IT STANDS; usable once its context is mended. The key is right and the other three presidents are false. ERROR in the context: 'had Debs home for Christmas ... He asked Debs to call at the White House on the way.' Debs left the prison in Atlanta on Christmas Day (American Heritage says December 24), met Harding at the White House on December 26, and only then went home to Terre Haute, where he 'ate a delayed Christmas dinner' (https://americanheritage.com/1921-seventy-five-years-ago-2 ; https://en.wikipedia.org/wiki/Eugene_V._Debs). FIX: 'Harding, a Republican, cut the sentence short and had Debs out of prison for Christmas in 1921. He did not pardon him. The next day he met Debs at the White House and said, \"Well, I've heard so damned much about you, Mr. Debs, that I am now glad to meet you personally.\"' The context of Q7 gives this answer away: use one or the other. \nR5 (the sea road to Russia): USABLE AS IT STANDS, but not beside Q4, whose stem gives the answer. The straits were 'the remaining supply route to Russia', and the hope was 'to encourage Bulgaria and Romania to join the Allies' (https://en.wikipedia.org/wiki/Naval_operations_in_the_Dardanelles_campaign ; the Gallipoli page names Bulgaria and Greece). That is a second real gain: it is in the context and rightly not among the choices. Oil wells, a back door into Italy and a shorter way to India are in no source as aims. \n\nNOT OPENED, and so not relied on: the Imperial War Museum's Somme page (refuses the fetch; its words come from a search extract); March's memoir, The Nation at War; Rothbard's own pages (search extract of the publisher's page only); the 353rd Infantry's history on kancoll.org; Slate.fr on Linard's letter (search extract). Rawlinson's 'nothing could exist' was found on one page only, the Irish Times. The line that nobody died taking Stenay is one blog's. The facts file needs the same mends at F11 (the date of the plans to withdraw), F43 (the 61 dead are the division's), F44 (Haan) and F49 (the Leviathan's dead)."
+}
