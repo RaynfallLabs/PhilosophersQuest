@@ -859,3 +859,27 @@ The draft keeps to the ruling and to its limits, and the documents were read. Wh
 - THE TAX OFFICE: the frame stands as the owner asked: groups formed against his spending and his health law, held up by an office of his own administration, past the election of 2012. Nothing says or hints that he ordered it.
 - CARTER PAGE: say 'a trial court' nowhere; it was the secret court. The inspector general does not name the agency: 'another U.S. government agency', which others name as the CIA. The key may say CIA only if two good pages do.
 - FOR THE CARD: the vote with no Republican, the Affordable Care Act's order to buy and why it raised what insurance cost, the pen and the phone, nine to nothing, the debt nearly doubled, and the three uses of his administration's power on his adversaries, each with what the inquiry found.
+
+## roosevelts-new-deal, after the judge
+All six rewrites are taken, on the fact-check's mends. Every wrong choice of the judge's own has to be cleared. The unit stays at eleven.
+- THE TENANTS: 'Keep as many tenants, though not the same ones', with the judge's three loopholes.
+- MAGED: the crossed choices, too little and too much, for a suit and for a helper. A student must know which way the codes pushed.
+- SCHECHTER: 'Congress had let the president make law by himself', beside three things that the Constitution forbids. 'Kosher' needs its page.
+- THE CORPS: 'The Corps sent it to his family'; 'about five' dollars, and the words 'the New Deal' in the stem.
+- SOCIAL SECURITY: who was left out, and Morgenthau's own reason. The question goes on asking what HE gave. That Southern Democrats wanted it is what some historians say of others, and the context says so. Stone's tea and Perkins's 'vision' go into the context.
+- FILBURN: the Court's reason goes into the stem, where every reader learns it, and the key is 'The penalty had been raised after he planted'. The choices are cleared against the lower court's opinion or the Supreme Court's account of it; if that cannot be done, R1 (Pittsburgh, 'Cut it by a quarter', in the judge's words) takes its place and Filburn goes to a context and the card.
+- THAT THE COSTS LASTED is said on the card in so many words, with the figures as the fact-check has them.
+- FOR THE CARD: the Hundred Days; why the Depression dragged on, told as fact; the Court and the plan to add justices; what stayed.
+
+## september-11-and-after, after the fact-check and the judge
+All eleven keys of the draft hold, and all seven rewrites are taken, but THE FACT-CHECK'S WORDS STAND OVER THE JUDGE'S, for it checked them. The unit stays at eleven. Quotation marks are double, as in the other units.
+- THE HELD-DOWN RATE: the wrong choices are 'House prices will never fall', 'Loans have grown riskier to make' and 'Money will buy less next year'. The judge's own two are right by Mises's chapter and are not printed. The context stands word for word.
+- SADDAM: the fact-check's stem and the whole context printed in its unit_notes. 'As if he had something to hide' is gone. Kay's two halves both stand, Bush's reason is told in full, and nobody 'answered' anybody.
+- THE CASE FOR AND AGAINST THE IRAQ WAR (9aa26b7616): the judge's and the fact-check's mends together, so that neither side has more or stronger words. The question of right stays OPEN.
+- THE TALIBAN: 'Hand him to some other country', by Kabir's own words of October 14, 2001. Barbara Lee's warning of 1964 stood in her written statement.
+- THE PATRIOT ACT: 'Not once', with 'Only once', 'About 300 times' and 'About 3,000 times'. The context tells of the telephone records from 2006 and of the libraries, both.
+- THE BAILOUT: 'One of those tax breaks was written for a single small trade. Which one?' The rum tax went to two governments; the banks had about 245 billion.
+- THE AGENT: he wanted to join the search; the man was put on the watch list on August 24, 2001.
+- RESCORLA AND THE BOATLIFT: the judge's new choices, all cleared by the fact-check.
+- KHALID SHEIKH MOHAMMED is named as the man who brought bin Laden the plan.
+- FOR THE CARD: the nineteen and the 2,977; Salman Hamdani in the fact-check's words; the Department of Homeland Security and Saddam's trial in a clause each; how cheap money made the housing boom and the bust, told as fact; the Iraq War with both cases and no verdict.
