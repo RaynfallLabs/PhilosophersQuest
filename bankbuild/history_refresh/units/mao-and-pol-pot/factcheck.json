@@ -1,0 +1,548 @@
+{
+ "unit": "mao-and-pol-pot",
+ "questions": {
+  "81a14736a0": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: 'Hiroshima took nine seconds, and Changchun took five months' is what he wrote next",
+     "result": "ok",
+     "source": "https://s.bailushuyuan.org/novel/traditional/chapters/8753",
+     "note": "The book's own chapter ('兵不血刃') was opened. Three sentences stand together: 长春和广岛，死亡人数大致相等。广岛用九秒钟。长春是五个月。 (Changchun and Hiroshima: the dead about equal. Hiroshima took nine seconds. Changchun was five months.) A new section begins at once after them. English in the New York Times (https://thetech.com/2009/10/02/long1-v129-n41): 'Changchun was like Hiroshima. The casualties were about the same. Hiroshima took nine seconds; Changchun took five months.'"
+    },
+    {
+     "claim": "The author's name: 'Zhang Zhenglu'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/White_Snow,_Red_Blood",
+     "note": "His name is 张正隆, Zhang Zhenglong (隆 is long). 'Zhenglu' is a slip of the American newspapers of 1990 and 2009. MEND: 'Zhang Zhenglong, an officer in China's own army, told the story in a book in 1989, and the book was soon banned.' Mend F1 and F2 too."
+    },
+    {
+     "claim": "'by most counts at least 150,000 of them starved'",
+     "result": "error",
+     "source": "https://zh.wikipedia.org/wiki/长春围困战",
+     "note": "Too high a floor. The city's own mayor, Shang Chuandao, whom Zhang's book quotes, gave 120,000 dead of hunger and sickness; Zhang himself has 120,000 to 150,000; Dikötter and the New York Times about 160,000; Diana Lary up to 200,000; Li Fasuo, writing in China, 58,063; Du Bin 370,000 to 460,000. MEND: 'His soldiers turned back the townspeople who tried to leave, and most counts of those who starved run from 120,000 to 200,000.'"
+    },
+    {
+     "claim": "Lin Biao gave the order to keep the townspeople in",
+     "result": "ok",
+     "source": "https://zh.wikipedia.org/wiki/长春围困战",
+     "note": "His headquarters' telegram of June 1, 1948: 严禁城内百姓出城 (strictly forbid the people of the city to leave), and make Changchun 'a dead city'. Mao approved the plan for the siege. Xiao Hua repeated the order on June 28; Lin's report to Mao of September 9 says that sentries stood every fifty yards and that some refugees were shot. On September 11 he let the refugees go. The Nationalists were driving the townspeople out while Lin's men pushed them back; the context may say so."
+    },
+    {
+     "claim": "Wrong choices: foreigners and Chinese; one bomb and a thousand guns; the world wept",
+     "result": "ok",
+     "source": "https://s.bailushuyuan.org/novel/traditional/chapters/8753",
+     "note": "None is in the passage. Elsewhere in the chapter townspeople ask why Chinese do not treat their own common people as people, but that is not what he 'wrote next'. The four stand."
+    },
+    {
+     "claim": "The year of the book and of the ban",
+     "result": "ok",
+     "source": "https://archive.seattletimes.com/archive/19901122/1105487/red-army-starved-150000-chinese-civilians-books-says",
+     "note": "Published August 1989 by the army's own press; suppressed in the spring of 1990 after about 100,000 copies. He was a lieutenant colonel."
+    },
+    {
+     "claim": "Context: May to October 1948; five months",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Changchun",
+     "note": "May 23 to October 19, 1948."
+    },
+    {
+     "claim": "Context: China's history books call it a great victory won with hardly a shot, and leave out the starved",
+     "result": "ok",
+     "source": "https://thetech.com/2009/10/02/long1-v129-n41",
+     "note": "'hail' it as 'one of the war's decisive victories'; 'with nary a shot fired'."
+    },
+    {
+     "claim": "October 1, 1949; Chiang's government in Taiwan by December",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Proclamation_of_the_People%27s_Republic_of_China",
+     "note": ""
+    }
+   ]
+  },
+  "1e8846f6c7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: he told them that the farmers should eat five meals a day",
+     "result": "ok",
+     "source": "https://www.secretchina.com/node/373807",
+     "note": "Page opened; it prints the People's Daily report of August 11, 1958 (Kang Zhuo): 多了，国家不要，谁也不要，农业社员们自己多吃嘛！一天吃五顿也行嘛！ (If there is too much, the state will not want it, nobody will want it; let the farmers eat more themselves! Even five meals a day is fine!) The same line at https://www.aisixiang.com/data/73678.html and in Dikötter, ch. 7."
+    },
+    {
+     "claim": "Wrong choices: burn it; save it for three bad years; give it free to the cities",
+     "result": "ok",
+     "source": "https://www.secretchina.com/node/373807",
+     "note": "None is in the Xushui talk as printed. An official in another county (Anguo) spoke of keeping a reserve, and Mao spoke at Beidaihe later that month of sending grain where it was short; neither is this answer. I did not find a page that prints a line of his at Xushui about planting less; it is not a choice."
+    },
+    {
+     "claim": "The machines, and Mao's answer that every county had plenty",
+     "result": "ok",
+     "source": "https://www.secretchina.com/node/373807",
+     "note": "Zhang Guozhong: 'trade it for machines'; Mao: every county has a lot, and they will not want your grain. Another man then offered to make alcohol."
+    },
+    {
+     "claim": "Context: 'Xushui claimed about ten times what its fields gave'",
+     "result": "error",
+     "source": "https://erenow.org/modern/maos-great-famine-the-history-of-chinas-most-devastating-catastrophe-1958-62/11.php",
+     "note": "'Ten times' is one local man's account (2,000 jin a mu claimed, under 200 true). In December 1958 the county's chief, Zhang Guozhong, owned to Zhou Enlai that it had produced 3,750 kilos a hectare, 'a far cry from the fifteen tonnes he had boasted over the summer': four times. MEND: 'The grain was not there: by its own chief's confession that December, Xushui had claimed four times what its fields gave.'"
+    },
+    {
+     "claim": "Context: 'by December the county was going hungry'",
+     "result": "ok",
+     "source": "https://erenow.org/modern/maos-great-famine-the-history-of-chinas-most-devastating-catastrophe-1958-62/11.php",
+     "note": "Dikötter: 'Xushui, in effect, was starving.'"
+    },
+    {
+     "claim": "Context: the state took its share of the invented figure",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Leap_Forward",
+     "note": "Guangshan County claimed 239,280 tons, had about 88,392, and was assessed 75,500."
+    },
+    {
+     "claim": "Context: Mises and Hayek had warned of planners 'who do away with prices and private farming'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Economic_calculation_problem",
+     "note": "Mises (1920) argued from private property in the means of production and market prices, not from farming; Hayek (1945) from knowledge scattered among many people. MEND: 'Ludwig von Mises and Friedrich Hayek had warned that planners who do away with prices and private property cannot know what is needed or what it is worth, and men who punish bad news know even less.' The explanation stands."
+    },
+    {
+     "claim": "Context: 'The famine eased once families were allowed plots of their own again'",
+     "result": "uncertain",
+     "source": "https://erenow.org/modern/maos-great-famine-the-history-of-chinas-most-devastating-catastrophe-1958-62/18.php",
+     "note": "True, but it names nobody and no date. The Communist Party's leaders sent out the emergency order of November 3, 1960, twelve points long, 'allowing villagers to keep private plots' and bringing back local markets; Dikötter calls it 'the beginning of the end of mass starvation' (also https://www.cuhk.edu.hk/ics/21c/media/online/0005008.pdf, search extract, which adds that the canteens stayed for a time). No page that I could open names the man who drafted it. MEND: 'The famine began to ease after the party's leaders, by an emergency order of November 3, 1960, let families keep small plots of their own again.'"
+    },
+    {
+     "claim": "The Leap began in 1958; the farmers were put into communes; officials reported false harvests",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Leap_Forward",
+     "note": ""
+    }
+   ]
+  },
+  "9c7de484f6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: he would lead the peasants to overthrow the government",
+     "result": "ok",
+     "source": "https://www.marxists.org/reference/archive/mao/selected-works/volume-8/mswv8_34.htm",
+     "note": "Speech of July 23, 1959, opened: 'But if we do ten things and nine are bad, and they are all published in the press, then we will certainly perish, and will deserve to perish. In that case, I will go to the countryside to lead the peasants to overthrow the government.' Dikötter's translation says the same."
+    },
+    {
+     "claim": "Wrong choices: the Soviet army; the editors on trial; give up his posts and farm",
+     "result": "ok",
+     "source": "https://www.marxists.org/reference/archive/mao/selected-works/volume-8/mswv8_34.htm",
+     "note": "None is in the speech. It names the Soviet Union only for its views on pigs and communes, scolds a paper that prints bad news without threatening anyone, and never speaks of resigning. He does say that he would go to the countryside, but to lead a revolt, so 'go home to farm' is clearly wrong."
+    },
+    {
+     "claim": "Peng's private letter: date and contents",
+     "result": "ok",
+     "source": "https://www.szhgh.com/Article/wsds/history/2026-09-11/413574.html",
+     "note": "Dated July 14, 1959. The Chinese text: the achievements of 1958 are 肯定无疑 (beyond doubt); 浮夸风气较普遍地滋长起来 (a habit of exaggeration grew up rather widely); 把穷日子当富日子过 (poor days were lived as if they were rich ones). The opening also in his Memoirs: 'The achievements of the Great Leap Forward in 1958 are indisputable.'"
+    },
+    {
+     "claim": "Mao had the letter copied for the whole meeting; he answered nine days later",
+     "result": "ok",
+     "source": "https://erenow.org/modern/maos-great-famine-the-history-of-chinas-most-devastating-catastrophe-1958-62/14.php",
+     "note": "It was given out to all 150 at the meeting on July 16; the speech was July 23."
+    },
+    {
+     "claim": "Context: another army",
+     "result": "ok",
+     "source": "https://www.marxists.org/reference/archive/mao/selected-works/volume-8/mswv8_34.htm",
+     "note": "'If those of you in the Liberation Army won't follow me, then I will go and find a Red Army, and organize another Liberation Army.' He added: 'But I think the Liberation Army would follow me.'"
+    },
+    {
+     "claim": "Context: 'Peng lost his post that September, and more than three million party members were purged or punished'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Lushan_Conference",
+     "note": "True (Lin Biao replaced him in September 1959; over 3 million purged or penalized, from party data of 1962), but the sentence has no doer. MEND: 'Mao took Peng's post from him that September and gave it to Lin Biao, and the party purged or punished more than three million of its members.' Purged with Peng: Huang Kecheng, Zhang Wentian and Zhou Xiaozhou."
+    },
+    {
+     "claim": "Context: death rates of 1958 and 1960 by China's own figures",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Chinese_Famine",
+     "note": "1.198 percent in 1958 and 2.543 percent in 1960: 2.12 times."
+    }
+   ]
+  },
+  "c7adff78d2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the 40 million counts children who were never born",
+     "result": "ok",
+     "source": "https://www.aisixiang.com/data/24241.html",
+     "note": "A review of the book in Chinese: 应出生而没有出生的人数4000万 (those who should have been born and were not, 40 million), from the gap between the births of the famine and of normal years. Also https://www.nybooks.com/online/2010/12/20/finding-facts-about-maos-victims/ : '40 million children were not born as a result of the famine.'"
+    },
+    {
+     "claim": "Wrong choices: orphans; people who fled; people left ill",
+     "result": "ok",
+     "source": "https://www.aisixiang.com/data/24241.html",
+     "note": "He gives no such total for any of them."
+    },
+    {
+     "claim": "'He took the deaths in each province, set aside as many as an ordinary year would have brought, and came to 36 million'",
+     "result": "uncertain",
+     "source": "https://www.wenxuecity.com/news/2008/11/09/735199.html",
+     "note": "Half the story. He did reckon each province's deaths against a normal rate from official figures, but 36 million is a figure revised upward after he had compared several methods and many scholars' studies (this page; and the review above: 加总后的修订数据, 'the revised figure after adding up'). I could not open the book's own chapter. MEND: 'He set the deaths in each province against those of an ordinary year, weighed what other scholars had found, and came to 36 million.'"
+    },
+    {
+     "claim": "He told the archives that he was studying farm policy",
+     "result": "ok",
+     "source": "https://www.nybooks.com/online/2010/12/20/finding-facts-about-maos-victims/",
+     "note": "'I said I wanted to understand the history of China's rural economic policies and grain policy.' Twelve provincial archives and the central ones."
+    },
+    {
+     "claim": "Reporter for the party's own news agency; famine of 1958 to 1962",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yang_Jisheng_(journalist)",
+     "note": "Xinhua, until 2001."
+    },
+    {
+     "claim": "Context: about 15 million by official figures; most scholars about 30 to 45 million; Dikötter at least 45",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Chinese_Famine",
+     "note": "Official-based counts 15 to 16.5 million (some Chinese official estimates to 20); Grokipedia too says that scholars' estimates 'generally fall between 30 and 45 million'. Lower ones exist: Coale 27 or 16.5, Peng Xizhe 23, Yao 18, Jiang Zhenghua 17, and Sun Jingxian under 4. 'Most' is fair; 'many' would be safer."
+    },
+    {
+     "claim": "Context: 'Dikötter took 10 people in every thousand each year, and Cormac Ó Gráda thinks 25 is nearer the truth'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Mao%27s_Great_Famine",
+     "note": "The 10 is right (Dikötter: '1 per cent should be taken as a normal death rate'). But the 25 is Ó Gráda's figure for the years just after the revolution, not for 1958: 'The crude death rate in China in the wake of the revolution was probably about 25 per thousand', and the Communists could not have cut it so soon to 'the implausibly low 10 per thousand adopted here'. MEND: 'Dikötter took 10 people in every thousand each year. Cormac Ó Gráda calls that \"implausibly low\", because the rate had been about 25 just after the revolution, and a higher rate would make the famine's own toll smaller.'"
+    }
+   ]
+  },
+  "9f5c268c60": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the next day he bought a camera",
+     "result": "ok",
+     "source": "https://www.rfa.org/cantonese/news/wang-09012021111534.html",
+     "note": "'次日，王晶垚用數月的工資買下一部昂貴的120照相機' (the next day Wang Jingyao spent several months' wages on an expensive 120 camera). Also https://u.osu.edu/mclc/2025/08/05/remembering-bian-zhongyun ('a sizable part of his savings') and https://en.wikipedia.org/wiki/Though_I_Am_Gone ."
+    },
+    {
+     "claim": "Wrong choices: gravestone; typewriter; passage to Hong Kong",
+     "result": "ok",
+     "source": "https://www.rfa.org/cantonese/news/wang-09012021111534.html",
+     "note": "No page read has him buying any of the three; one search for a gravestone found nothing."
+    },
+    {
+     "claim": "'months of his pay'",
+     "result": "ok",
+     "source": "https://www.rfa.org/cantonese/news/wang-09012021111534.html",
+     "note": "Others say the family's savings, or a large part of them. Both can be true."
+    },
+    {
+     "claim": "August 5, 1966; beaten to death by Red Guards of her own school; deputy principal",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bian_Zhongyun",
+     "note": "Girls' middle school attached to Beijing Normal University."
+    },
+    {
+     "claim": "'the first educator in the city whom they killed'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Red_August",
+     "note": "'the first education worker in Beijing killed by the Red Guards'; the other page agrees."
+    },
+    {
+     "claim": "Context: he photographed the body, the farewell and the posters, and kept the pictures and her clothes",
+     "result": "ok",
+     "source": "https://u.osu.edu/mclc/2025/08/05/remembering-bian-zhongyun",
+     "note": "He died on August 29, 2021, aged 100."
+    },
+    {
+     "claim": "Context: 1,772 (1980) and 10,275 (1985)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Red_August",
+     "note": "Both are official statistics: the first published in 1980 for August and September, the second in November 1985."
+    },
+    {
+     "claim": "Context: 'One of the school's Red Guard leaders apologized in 2014, and Wang refused to accept it while the truth was still hidden'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Song_Binbin",
+     "note": "It was Song Binbin (died 2024), in January 2014. Her office was deputy head of the school's Cultural Revolution preparatory committee, and she always denied a part in the violence; what she owned to was failing to protect the school's leaders. Wang called it hypocritical and refused it until the truth was made public. MEND: 'In 2014 Song Binbin, who had been a student leader at the school, apologized for failing to protect her, and Wang refused to accept it while the truth was still hidden.'"
+    }
+   ]
+  },
+  "a474ac9709": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "How sound the story is, and whose",
+     "result": "ok",
+     "source": "https://ywang.uchicago.edu/history/hanguangdi.htm",
+     "note": "Sound, and better than one art historian's essay. The page is by Wang Youqin of the University of Chicago, who collects the cases of the Cultural Revolution's victims. He was Han Guangdi (韩光第), a private dentist. Her witness was a schoolboy of twelve or thirteen who saw the mango shown and later saw Han paraded, and wrote it down. The English pages (Collectors Weekly, JSTOR Daily, Dawn) all repeat Alfreda Murck's essay of 2007 in Archives of Asian Art, which I could not open."
+    },
+    {
+     "claim": "KEY: 'What had he been looking at?' One of Mao's mangoes",
+     "result": "error",
+     "source": "https://www.epochtimes.com/b5/9/4/25/n2505883.htm",
+     "note": "An account in Chinese says that the thing shown there 'can only have been a wax copy' (只可能是個蠟制的複製件). So 'What had he been looking at?' may have another true answer. Keep the key and ask what the town was told it was. MEND of the whole stem: 'Han Guangdi was a dentist in Fulin, a small town in Sichuan, during Mao Zedong's Cultural Revolution. In 1968 a truck brought the town something that was being honored all over China. It lay on a plate lined with red velvet, with armed soldiers beside it. Dr. Han said that it was like a sweet potato and was not much to look at. The police took him away at midnight, and the officials had him condemned as an enemy of the revolution and shot. What had the town been told that it was seeing?'"
+    },
+    {
+     "claim": "'lived in a village'",
+     "result": "error",
+     "source": "https://ywang.uchicago.edu/history/hanguangdi.htm",
+     "note": "Fulin (富林镇) is a town, the seat of Hanyuan County. MEND: in the stem above."
+    },
+    {
+     "claim": "His words: nothing special, just like a sweet potato",
+     "result": "ok",
+     "source": "https://ywang.uchicago.edu/history/hanguangdi.htm",
+     "note": "芒果象一条红薯，没什么看头，有什么稀罕的！ (The mango is like a sweet potato, not much to look at, what is so rare about it!), as the witness's uncle told it. The stem rightly uses no quotation marks."
+    },
+    {
+     "claim": "'In 1968 ... He was arrested, tried ... and put to death'",
+     "result": "uncertain",
+     "source": "https://ywang.uchicago.edu/history/hanguangdi.htm",
+     "note": "Shown and arrested in the summer of 1968; condemned and shot in 1969 or 1970. The draft reads as if all of it fell in 1968, and it has no doer. MEND: in the stem above; for the context: 'He was shot in 1969 or 1970. A boy from the town's school who had seen the mango wrote the story down years later, and one account says that it can only have been a wax copy.'"
+    },
+    {
+     "claim": "Wrong choices: plaster head; village steel; giant turnip",
+     "result": "ok",
+     "source": "https://ywang.uchicago.edu/history/hanguangdi.htm",
+     "note": "None fits. A turnip or a lump of steel belongs to 1958."
+    },
+    {
+     "claim": "Context: Pakistan's foreign minister, August 1968, a box of mangoes; the workers sent into a Beijing university",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mango_cult",
+     "note": "Mian Arshad Hussain, August 4 or 5; the workers' team at Tsinghua (Qinghua)."
+    },
+    {
+     "claim": "Context: factories sealed the fruit in wax and set it on altars; wax copies toured the country",
+     "result": "ok",
+     "source": "https://www.collectorsweekly.com/articles/the-mao-mango-cult-of-1968/",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Mao then had the Red Guards disbanded, and about 17 million young people were sent to live and work in the villages'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Red_Guards",
+     "note": "The movement was broken up by the end of 1968. The 16 to 18 million is a count for all the years to 1979, and the sentence has no doer. MEND: 'Mao had the Red Guards broken up by the end of that year, and over the next ten years he and the party sent about 17 million young people to live and work in the villages.'"
+    }
+   ]
+  },
+  "d8d3ae26c6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: eating at home as a family, taken from most farm families in China in 1958",
+     "result": "ok",
+     "source": "https://atlasobscura.com/articles/peoples-commune-canteens-china",
+     "note": "Search extract: by October 1958 some 99 percent of farmers were in communes, with 2.65 million canteens. Grokipedia: canteens made general by early 1959. James Scott (https://lrb.co.uk/v34/n23/james-c-scott/tyranny-of-the-ladle) on the rest."
+    },
+    {
+     "claim": "Wrong: schools",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Leap_Forward",
+     "note": "The communes cut class hours for labor but kept the schools and opened more."
+    },
+    {
+     "claim": "Wrong: money",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/People%27s_commune",
+     "note": "The communes paid partly in food and goods and closed the village markets, but they paid wages too (Mao, October 1958: wages 'to each individual, not to the family head'), and China's money was never abolished."
+    },
+    {
+     "claim": "Wrong: choosing whom to marry",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Marriage_Law",
+     "note": "The law of May 1, 1950 banned arranged marriage, and the communes did not undo it."
+    },
+    {
+     "claim": "All four in Cambodia, with years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Democratic_Kampuchea",
+     "note": "Money abolished in 1975, schools closed from April 1975, marriages arranged by officials, private cooking forbidden from 1976 to early 1977."
+    },
+    {
+     "claim": "Who first wrote 'Year Zero', and whether the Khmer Rouge used it",
+     "result": "ok",
+     "source": "https://shadowsofutopia.substack.com/p/year-zero-the-origins-and-problems",
+     "note": "SETTLED. The first place it is found is the title of Ponchaud's book, 'Cambodge année zéro' (1977). It is in none of the Khmer Rouge's minutes, publications or speeches. Wikipedia's page on the phrase says the same, after Ian Harris and Steve Heder: 'there is no evidence that the Khmer Rouge themselves ever employed the term'. John Pilger's film of 1979 spread the claim that they did. So the draft is right, and the economics question 9e747a6858 ('Pol Pot announced Year Zero') is wrong. OPTIONAL MEND: 'and a French priest, François Ponchaud, later gave their rule the name Year Zero'."
+    },
+    {
+     "claim": "Context: 'they gave up their pots and even the kitchen hearth'",
+     "result": "uncertain",
+     "source": "https://lrb.co.uk/v34/n23/james-c-scott/tyranny-of-the-ladle",
+     "note": "Scott: 'In much of the countryside, the kitchen hearth itself was requisitioned.' It was taken, not given. MEND: 'Families in the communes ate in canteens, and in much of the countryside officials took their pots and even the kitchen hearth.'"
+    },
+    {
+     "claim": "Context: whoever held the ladle could decide who ate",
+     "result": "ok",
+     "source": "https://lrb.co.uk/v34/n23/james-c-scott/tyranny-of-the-ladle",
+     "note": "'How well one ate, or whether one ate at all, was in the hands of the cadres who controlled the food.'"
+    }
+   ]
+  },
+  "d51df08ac9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Pol Pot said that it was to break up the enemy's spy organizations",
+     "result": "ok",
+     "source": "https://www.marxists.org/history/erol/ncm-3/pol-pot-history.htm",
+     "note": "Page opened (Hsinhua's text dated October 3, 1977): 'This was decided before victory was won, that is, in February 1975, because we knew that before the smashing of all sorts of enemy spy organizations, our strength was not strong enough to defend the revolutionary regime.' It is the only reason he gives there."
+    },
+    {
+     "claim": "Wrong choices: farming; punishment; a new capital",
+     "result": "ok",
+     "source": "https://www.marxists.org/history/erol/ncm-3/pol-pot-history.htm",
+     "note": "None is given. He speaks of grain and the people's livelihood as a separate success, not as a reason for emptying the city, and he does not mention bombing."
+    },
+    {
+     "claim": "'Ieng Sary ... told an interviewer later that year that the city had been short of food. Pol Pot gave a different reason'",
+     "result": "error",
+     "source": "https://cambodiatribunal.org/2013/01/30/documents-reveal-khmer-rouge-era-roles-of-ieng-sary-and-khieu-samphan/",
+     "note": "Ieng Sary gave TWO reasons (Newsweek, September 8, 1975, to James Pringle in Lima): 'There were two reasons, the first of which was food', since 'We did not have sufficient transportation to move food into the capital', and then 'a secret political military plan by the U.S. Central Intelligence Agency' to 'spread confusion after our victory'. The second is close to Pol Pot's own, so 'a different reason' misleads. MEND of the stem from its third sentence: 'That September Ieng Sary, one of the Khmer Rouge leaders, told Newsweek magazine that the first reason had been food, because there was no way to bring enough into the city. When Pol Pot met the press in Peking in 1977, he gave neither of these reasons. What did he say it had been for?'"
+    },
+    {
+     "claim": "Context: 'Three reasons for one deed show why ...'",
+     "result": "error",
+     "source": "https://cambodiatribunal.org/2013/01/30/documents-reveal-khmer-rouge-era-roles-of-ieng-sary-and-khieu-samphan/",
+     "note": "Follows from the last. MEND: 'Ieng Sary had named a second reason too, a secret plan that he laid to America's CIA. The soldiers, Ieng Sary and Pol Pot did not tell one story, and that shows why a leader's own account has to be checked against what he did.'"
+    },
+    {
+     "claim": "Context: 'such people were \"in our own grip\"'",
+     "result": "uncertain",
+     "source": "https://www.marxists.org/history/erol/ncm-3/pol-pot-history.htm",
+     "note": "The words are exact, but the grip was on the cooperatives: 'Their forces were scattered in various cooperatives which were in our own grip.' MEND: 'The enemy's forces, he said, were now \"scattered in various cooperatives which were in our own grip.\"'"
+    },
+    {
+     "claim": "Context: decided in February",
+     "result": "ok",
+     "source": "https://www.marxists.org/history/erol/ncm-3/pol-pot-history.htm",
+     "note": "By Pol Pot's own account, and the draft says so."
+    },
+    {
+     "claim": "The soldiers spoke of American bombs; no raid was planned",
+     "result": "ok",
+     "source": "https://cambodiatribunal.org/2013/04/09/walking-in-slow-motion-french-priest-testifies-on-civil-war-and-evacuation-of-phnom-penh/",
+     "note": "Ponchaud's testimony: 'Comrades, leave Phnom Penh city as soon as you can, because the American soldiers will bombard the city.' Grokipedia (Khmer Rouge): no such plan existed."
+    },
+    {
+     "claim": "About two million people, hospital patients among them",
+     "result": "ok",
+     "source": "https://www.ushmm.org/genocide-prevention/countries/cambodia/day-one",
+     "note": ""
+    }
+   ]
+  },
+  "9a55f33009": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: most of the prisoners had been Khmer Rouge soldiers and officials",
+     "result": "ok",
+     "source": "https://www.yatesweb.com/s-21-data/",
+     "note": "The court's own judgment of July 26, 2010, paragraph 141, as this page quotes it: '5,609 entries are members of the RAK and 4,371 are Democratic Kampuchea (DK) cadres', while '1,751 are neither'. The court's site gives the same two figures (https://eccc.gov.kh/en/node/30165, search extract: soldiers 'the most prominent group', cadres the second). That is 9,980 of 12,273, about four in five."
+    },
+    {
+     "claim": "Wrong choices: teachers, doctors and students; officers of the old government; Vietnamese",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tuol_Sleng_Genocide_Museum",
+     "note": "Each was a real group and none the most. In the first months most were from the old government. The list names at least 345 Vietnamese."
+    },
+    {
+     "claim": "Context: 'by one count about 60 percent of the prisoners came from it'",
+     "result": "error",
+     "source": "https://www.yatesweb.com/s-21-data/",
+     "note": "The 60 percent is Grokipedia's, of a larger list, and I could not see its source; the court's own count is far higher. MEND: 'Pol Pot saw traitors everywhere in his own movement. The court counted 12,273 names on the prison's lists, 5,609 of them his soldiers and 4,371 his officials, about four in five.'"
+    },
+    {
+     "claim": "'More than 12,000 people passed through, and almost all of them were killed'",
+     "result": "ok",
+     "source": "https://www.eccc.gov.kh/en/cases/charged-profile/kaing-guek-eav",
+     "note": "The court: no fewer than 12,273. Later lists run to 15,101 (its investigating judges) and 18,000 or more. About a dozen were alive there at the end; the Documentation Center counts some 179 released earlier and about 23 alive in January 1979. The sentence has no doer. OPTIONAL MEND: 'and his men killed almost all of them'."
+    },
+    {
+     "claim": "A teacher of mathematics; the high school; the photographs and lists used against him",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kang_Kek_Iew",
+     "note": "'execution lists' and 'photographic records of more than 5,000 victims'."
+    },
+    {
+     "claim": "Convicted in 2010; life sentence in 2012; died in 2020",
+     "result": "ok",
+     "source": "https://www.eccc.gov.kh/en/cases/charged-profile/kaing-guek-eav",
+     "note": "July 26, 2010 (35 years); February 3, 2012 (life); September 2, 2020."
+    },
+    {
+     "claim": "Context: 1.7 to 2 million, near one in four, by Kiernan's count and others like it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Khmer_Rouge",
+     "note": "Kiernan 1.67 to 1.87 million, 21 to 24 percent. Heuveline 1.2 to 2.8 million, most likely 1.5 to 2.25."
+    },
+    {
+     "claim": "Context: January 7, 1979",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Khmer_Rouge",
+     "note": ""
+    }
+   ]
+  },
+  "dfe50a391f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: most of the dead fell on the streets west of the square",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre",
+     "note": "'The vast majority of killings were clustered in Beijing's western suburbs along Chang'an Avenue', most between Muxidi and Xidan. Grokipedia: 'The majority of fatalities occurred outside Tiananmen Square itself'. Richard Roth of CBS: 'mostly in western Beijing'."
+    },
+    {
+     "claim": "Wrong choices: in the square; at the universities; in the prisons",
+     "result": "ok",
+     "source": "https://historynewsnetwork.org/article/127641",
+     "note": "Jay Mathews of the Washington Post found no proof that anyone died in the square; others allow a few. No source puts the most at the universities or in the prisons."
+    },
+    {
+     "claim": "The dead were workers and passersby",
+     "result": "ok",
+     "source": "https://historynewsnetwork.org/article/127641",
+     "note": "Mathews: 'Hundreds of people, most of them workers and passersby, did die that night'. The draft's 'many' is safe."
+    },
+    {
+     "claim": "The statue: white, raised in May, pushed over by a tank",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Goddess_of_Democracy",
+     "note": "May 30, 1989; 'pushed by a tank, it fell forward and to the right' on June 4. White: a search extract of several pages."
+    },
+    {
+     "claim": "Zhao Ziyang: put aside, and a prisoner at home until he died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zhao_Ziyang",
+     "note": "Deng decided it with the party's elders; dismissed June 23-24, 1989; died January 17, 2005."
+    },
+    {
+     "claim": "Deng and Li Peng sent in the army on the night of June 3",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre",
+     "note": "On June 2 Deng and the elders agreed with Li Peng, Qiao Shi and Yao Yilin to clear the square. Yang Shangkun, as vice chairman of the military commission, moved the troops. OPTIONAL MEND: 'Deng and Premier Li Peng sent in the army on the night of June 3, and President Yang Shangkun gave it its marching orders.'"
+    },
+    {
+     "claim": "Context: 'The government counted 241 dead, soldiers among them'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre",
+     "note": "Li Ximing, June 19, 1989: 218 civilians (36 of them students), 10 soldiers and 13 armed police."
+    },
+    {
+     "claim": "Context: 'Britain's ambassador cabled that it was at least 10,000 and later lowered that to about 3,000'",
+     "result": "uncertain",
+     "source": "https://www.dawn.com/news/1378407",
+     "note": "The first cable (June 5, released 2017) is certain: 'Minimum estimate of civilian dead 10,000'. The second, three weeks later, with 2,700 to 3,400, is known here only from Feng Congde, one of the student leaders, as the news agency AFP reported him. MEND: 'Britain's ambassador cabled that it was at least 10,000. Feng Congde, who had been one of the student leaders, says that he sent another cable three weeks later and put it at 2,700 to 3,400.'"
+    },
+    {
+     "claim": "Context: 202 by name",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre",
+     "note": "The Tiananmen Mothers, as of August 2011. 'Had listed 202 by 2011' would be exact."
+    }
+   ]
+  }
+ },
+ "unit_notes": "RESERVES, checked in full. R1 (Zhao's tapes): USABLE. About thirty tapes, made over recordings of children's music and Peking opera (https://en.wikipedia.org/wiki/Prisoner_of_the_State ; https://www.lrb.co.uk/v31/n24/andrew-nathan/zhaos-version). Both must stand in the key. R2 (Duch found): USABLE. In 1999, as Hang Pin, in a shirt of the American Refugee Committee; he had 'been working for American aid organisations since 1997', and an official said 'He was our best worker' (https://prospectmagazine.co.uk/magazine/pol-pot-chief-executioner-comrade-duch). R3 (Ponchaud's source): USABLE. By his testimony friends recorded the Khmer Rouge's radio broadcasts and sent them to him (https://cambodiatribunal.org/2013/04/09/walking-in-slow-motion-french-priest-testifies-on-civil-war-and-evacuation-of-phnom-penh/). Wikipedia names only the refugees. R4 (the seat at the United Nations): USABLE WITH CARE. September 21, 1979, 71 to 35 with 34 not voting (Grokipedia, Khmer Rouge). That the United States voted for it is on Wikipedia's page of allegations, without this date; I could not open the UN's record of the vote. Say 'the United Nations voted, 71 to 35', and leave out who voted how unless a page is found. R5 (the sparrow's place): USABLE. Bedbugs, 1960, by Mao's order, after Tso-hsin Cheng had pointed out that sparrows eat insects (https://en.wikipedia.org/wiki/Four_Pests_campaign). R6 (the proclamation): NOT USABLE as written. The names of the members take a third to two fifths of the text, not most of it (https://www.marxists.org/reference/archive/mao/works/1949/10/01.htm). YEAR ZERO is settled (see d8d3ae26c6): Ponchaud's title of 1977, never found in the Khmer Rouge's own mouths; economics 9e747a6858 is wrong. NAME TO SWEEP: Zhang Zhenglong, not Zhenglu, in facts.md and the card. NOT OPENED: Murck's essay of 2007; chapter 11 of Yang's Tombstone; the full judgment on Duch (a scan without text; paragraph 141 is read from a page that quotes it); the People's Daily of August 11, 1958 itself; Ó Gráda's review itself (quoted from Wikipedia); the second British cable; the September 1975 newspaper report on Ieng Sary (the tribunal monitor's page prints the interview). No wrong choice was found to be a second right answer once the mends are in."
+}

@@ -678,4 +678,15 @@ Take every mend as factcheck.json prints it.
 - RESERVES: R1 ('Food and medicine') and R2 are usable. R3 only with 'Artillery shells and crossfire' and a stem that says the report was false. R4 is out.
 - FOR THE JUDGE: say whether the unit tells plainly why America fought in Vietnam, when its troops went and when they left, and what the communists' orders did to the farms and shops of Vietnam and Cuba after they won. If not, name the context or the card line where each belongs.
 
-- FOR THE FINAL REPORT (another bank, not mine to change): the economics question `9e747a6858` says that Pol Pot announced "Year Zero". The phrase looks to be the French priest Francois Ponchaud's; the fact-check of mao-and-pol-pot is to settle it.
+- FOR THE FINAL REPORT (another bank, not mine to change): the economics question `9e747a6858` says that Pol Pot announced "Year Zero". SETTLED by the fact-check of mao-and-pol-pot: the phrase is the French priest François Ponchaud's title of 1977, and it is not found in the Khmer Rouge's own mouths.
+
+## mao-and-pol-pot, after the fact-check
+Take every mend as factcheck.json prints it.
+- The author is Zhang ZHENGLONG: sweep facts.md. The starved of Changchun: 'most counts run from 120,000 to 200,000'.
+- XUSHUI: four times, by its own chief's confession, not ten. The explanation of the famine stands, settled: planners who do away with prices and private property cannot know what is needed or what it is worth, and men who punish bad news know even less. It began to ease after the party's emergency order of November 3, 1960 let families keep small plots of their own. No line on who disputes it.
+- YANG: 36 million was weighed against other scholars' studies too. Ó Gráda's 25 belongs to the years just after the revolution.
+- THE MANGO: Han Guangdi of Fulin, a town. The stem asks what the town had been TOLD that it was seeing. If the judge finds the key still the strangest of the four, take the judge's way with the fact-check's facts.
+- PHNOM PENH: Ieng Sary gave two reasons; the stem and the context as the fact-check prints them.
+- TUOL SLENG: the court's own count, 12,273 names, 5,609 soldiers and 4,371 officials, about four in five.
+- BIAN ZHONGYUN: Song Binbin apologized for failing to protect her; no line says that Song struck her.
+- RESERVES: R1, R2, R3, R5 usable; R4 without saying who voted how; R6 out.
