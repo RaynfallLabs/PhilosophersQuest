@@ -609,3 +609,16 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - FOR THE FINAL REPORT (another bank, not mine to change): the economics question `cf6e46d0fd` says that the Reichsbank
   printed to pay the reparations; history's Ruhr question says, by the record, that the payments had been stopped
   and the presses paid the Ruhr's wages and the government's other bills.
+- `the-war-against-hitler`, after the fact-check: take every mend, over the judge's words where they differ. Leningrad: the
+  letter of September 29 came from the staff of Hitler's NAVY to its admiral in the Baltic, not to the army; 125 grams
+  for everyone but the manual workers. Honiok was KILLED by the SS: the stem says so. The secret page: an American
+  newspaper in 1946, the American government in 1948, Moscow in December 1989. Katyn: 'A list of the dead that Stalin's
+  police had made' for the bullets; Beria's words as the document has them. Kent's sentence printed to its end.
+  Patton's fame with the Germans: cut. Dresden: Harris's argument, and Churchill's own request of January 26,
+  1945. Berlin: 'about 81,000 dead or missing', and the race tells that Stalin did not mean it.
+- `the-war-against-japan`, after the fact-check: take its mends. The finder: cut. The emperor's message: the stem asks
+  what EVENT it named, and the context prints 'under the present internal and external conditions'. Stimson and
+  Leahy each get his reason with his line, or neither; Eisenhower stays out of the question. Nanjing: one plain
+  clause, no number, that the soldiers raped great numbers of women. Reserve 1 (the order on Okinawan speech) is
+  worth having only with new wrong choices: never the leaflet. For the judge: weigh Hoover (reserve 2) and
+  Okinawa for the eleventh, or none.
