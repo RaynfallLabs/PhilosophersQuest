@@ -366,3 +366,8 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   whichever question the judge finds weakest; life is the thin strand. The pot words are Edwards's: correct
   F43. Card: secret worship, the vow, Northup and New York's law, Walker's pamphlet, the four million, cotton's
   share of exports. Marriages broken by the trade: "about one in five" (Tadman), never "one in three".
+- `texas-mexico-and-the-trails-west`: take the fact-check's mends (Santa Anna's order, the valley shared by the
+  Ute, Shoshone and Goshute, what Congress really paid, the three swapped choices). The unit holds eleven;
+  Unruh's count (R1) may take the place of the weakest question if the judge says so. The law of 1851 was
+  Congress's, not California's. Card: Lincoln's spot, Grant's words, the nine years, Trist, Brannan, the
+  trails' dead with both counts, Burnett's words, how the last of the Donner Party lived in one clause.
