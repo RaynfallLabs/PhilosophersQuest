@@ -690,3 +690,11 @@ Take every mend as factcheck.json prints it.
 - TUOL SLENG: the court's own count, 12,273 names, 5,609 soldiers and 4,371 officials, about four in five.
 - BIAN ZHONGYUN: Song Binbin apologized for failing to protect her; no line says that Song struck her.
 - RESERVES: R1, R2, R3, R5 usable; R4 without saying who voted how; R6 out.
+
+## africa-after-empire, after the fact-check
+Take every mend as factcheck.json prints it.
+- NKRUMAH: 'in January 1960' goes into the last sentence. The fall of the crop is dated, and up to half of it was smuggling. The explanation stands: a board that pays too little gets less cocoa and more smuggling. The mango factory is two economists' own words.
+- HOLA: 'the dead men'. London REFUSED in 1967. LUMUMBA: the inquiry's sentence whole.
+- VERWOERD: with his next clause, 'though "within his own community" all doors were open', since the stem has already said that his schools were separate and poorer. JANSON: his words need a page beyond Wikipedia. If none is found, the question falls and R1 (the race law of 1950) takes its place; Soweto and Verwoerd must then stand in another stem.
+- MANDELA: 'but if needs be' goes in. PARDONS: 'By November 2000'. BAGOSORA: guilty of genocide, not of a conspiracy to plan it. RWANDA: soldiers, militia and neighbors, urged on by the government, did the killing, and both stems say who.
+- RESERVES: R1, R2 (not beside the question on Botswana), R3 usable; R4 without the line on Moscow's arms; R5 with its mend.
