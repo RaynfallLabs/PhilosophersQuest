@@ -498,3 +498,12 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   are by the record of his trial. The sandwich is traced to a Brazilian comic novel of 1998. The friend
   remembered Grey's words. R4 (Strasbourg) is usable as it stands; R1, R2 and R5 with their mends. Card:
   Poincare, and who planned and ordered the march into Belgium.
+- `the-scramble-for-africa`, after the fact-check: take its mends. Date the Zulu question ('that September'). Every
+  wrong gets its doer: Leopold's officers and soldiers killed; Roberts and Kitchener put Black Africans in
+  camps of their own. Von Trotha's order is not cut before its worst words: the context goes on with 'I spare
+  neither women nor children', and with his note to the troops to fire over their heads so that they would
+  run. Most of the Nama, not all. Omdurman: between 10,000 and 12,000. The Kaiser answered Menelik as Queen
+  Victoria did. The protest in the camp rests on one unfootnoted chronology: keep it only with 'Early in 1901'
+  and with whose account it is in the context, beside the scholarly line that Black Africans had to work for
+  the food that Boers got free; if the judge has a sounder question on the camps, take that. R1 (the Gold
+  Coast's cocoa, grown by African farmers on land of their own) is ADDED as the eleventh: keep 'nearly all'.

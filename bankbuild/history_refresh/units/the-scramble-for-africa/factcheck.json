@@ -1,0 +1,668 @@
+{
+ "unit": "the-scramble-for-africa",
+ "questions": {
+  "f8210bb116": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Zululand was divided among thirteen chiefs (September 1, 1879)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zulu_Kingdom",
+     "note": "'a new scheme which divided Zululand into thirteen chiefdoms headed by compliant chiefs'. Wikipedia (Anglo-Zulu War), Grokipedia and South African History Online agree. The meeting at Ulundi was on September 1, 1879. The key is TRUE of 1879."
+    },
+    {
+     "claim": "Wrong: made it a colony under a governor",
+     "result": "error",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1887/may/19/south-africa-annexations-in-zululand",
+     "note": "A SECOND RIGHT ANSWER AS THE STEM IS WORDED, since 'What did the British do with his kingdom?' has no date. In May 1887 the Commons was told that Zululand 'will be administered as a separate Crown Colony for the benefit of the Natives'; Grokipedia calls it a crown colony under Natal's administration; and this question's own context says that Britain took the land in 1887. FIX: date the question: 'What did the British do with his kingdom that September?' Then the choice is false and may stay."
+    },
+    {
+     "claim": "Wrong: put a new Zulu king on the throne",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cetshwayo",
+     "note": "False of 1879. But undated it is weak: in January 1883 the British sent CETSHWAYO HIMSELF back as king 'over a buffer reserve territory, much reduced from his original kingdom' (Wikipedia, Zulu Kingdom). He was not a new king, so the word 'new' saves the choice, but only just. The date in the fix above settles it."
+    },
+    {
+     "claim": "Wrong: gave it to the Boers next door",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zulu_Kingdom",
+     "note": "False of 1879. Dinuzulu, not Britain, promised the Boers land in 1884; they were 'granted about half of Zululand individually as farms', and Britain accepted that republic later (South African History Online). The date in the fix settles this too."
+    },
+    {
+     "claim": "Frere forced the war though London had told him to avoid one",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1879/feb/27/question",
+     "note": "Hicks Beach's despatch as read in the Commons: 'by the exercise of prudence, and by meeting the Zulus in a spirit of forbearance and reasonable compromise, it will be possible to avert the very serious evil of a war with Cetywayo'. Another speaker (March 27, 1879) dates it October 17, 1878. The other letter, on 'the importance of using every effort to avoid war', is of January 23, 1879, after the invasion: right to have left it out. Wikipedia: he sent the ultimatum 'on his own initiative' and delayed telling the Colonial Office until it was too late to stop."
+    },
+    {
+     "claim": "Isandlwana, January 1879: about 20,000 Zulu, spears and cowhide shields, over 1,300 killed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Isandlwana",
+     "note": "'some 20,000 warriors'; 'equipped mainly with the traditional assegai iron spears and cow-hide shields'; 'killing over 1,300 troops'. Grokipedia: 1,329, with 471 African auxiliaries counted in or beside them. The dead were not all British, and 'men' is the right word."
+    },
+    {
+     "claim": "By the end of August a larger army had beaten the Zulu and caught their king",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cetshwayo",
+     "note": "Ulundi, July 4; captured August 28, 1879."
+    },
+    {
+     "claim": "Context: split so that the Zulu would not unite under one king; the chiefs were soon at war",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anglo-Zulu_War",
+     "note": "Grokipedia gives the aim as 'to preclude the reformation of a unified Zulu kingdom'."
+    },
+    {
+     "claim": "Context: Britain took the land in 1887",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zulu_Kingdom",
+     "note": "True, but it leaves out 1883. OPTIONAL FIX: 'In 1883 they sent Cetshwayo back as king of a part of it, and he died the next year. In 1887 Britain made Zululand a colony.' That also tells the reader why the date is in the stem."
+    },
+    {
+     "claim": "Context: 1856, his brother and rival died; he would not attack Natal, for he hoped for a treaty",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cetshwayo",
+     "note": "Ndondakusuka, December 2, 1856: Mbuyazi died, with five other brothers. 'Cetshwayo refused to mount such an attack; he intended to repulse the British offensive and secure a peace treaty.'"
+    }
+   ]
+  },
+  "e58761f6ca": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a power taking a new stretch of coast was to send word of it to the others",
+     "result": "ok",
+     "source": "https://worldjpn.net/documents/texts/docs/18850226.T1EX.html",
+     "note": "Article 34: a power that takes 'a tract of land on the coasts of the African Continent', or assumes a protectorate there, 'shall accompany the respective act with a notification thereof, addressed to the other Signatory Powers', so that they can 'make good any claims of their own'. Read in a fuller text than F9's, which leaves many articles out."
+    },
+    {
+     "claim": "Second right answer looked for: Article 35, authority on the coast",
+     "result": "ok",
+     "source": "https://worldjpn.net/documents/texts/docs/18850226.T1EX.html",
+     "note": "The signers must see that there is authority enough in the coastal regions they occupy to protect existing rights and free trade. It is a real second duty. It is not offered, and must never be."
+    },
+    {
+     "claim": "Wrong: win a vote of all fourteen",
+     "result": "ok",
+     "source": "https://worldjpn.net/documents/texts/docs/18850226.T1EX.html",
+     "note": "No article asks for a vote. The others could only be told, and object."
+    },
+    {
+     "claim": "Wrong: buy the land from its people",
+     "result": "ok",
+     "source": "https://worldjpn.net/documents/texts/docs/18850226.T1EX.html",
+     "note": "No article asks for purchase, consent or a treaty with a chief. Articles 1 and 15 speak of the consent of sovereign states, for trade and waterways only. Wikipedia lists treaties with local leaders among the marks of 'effective occupation'; the text has no such words, so never offer 'make a treaty with the chiefs'."
+    },
+    {
+     "claim": "Wrong: mark it on a shared map",
+     "result": "ok",
+     "source": "https://worldjpn.net/documents/texts/docs/18850226.T1EX.html",
+     "note": "No article names a map. Article 1 gives the limits of the free-trade basin in words: watersheds, rivers and lines of latitude."
+    },
+    {
+     "claim": "Fourteen powers, winter of 1884-85",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Berlin_Conference",
+     "note": "November 15, 1884 to February 26, 1885. The preamble names fourteen rulers and presidents, and fourteen signed. The United States signed but is said never to have ratified, so 'envoys of fourteen powers met' is right, and 'fourteen powers agreed to be bound' would not be. Wikipedia's table counts Leopold's Congo association in place of Belgium; the preamble names the King of the Belgians."
+    },
+    {
+     "claim": "No African was invited; the sultan of Zanzibar asked and was refused",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Berlin_Conference",
+     "note": "Sultan Barghash asked to send a man of his own, 'the only African head of state to do so', and it was rejected (footnote to C. Maples, 1885). Second source, an opinion piece in Al Jazeera (2019): his efforts 'were summarily laughed off by the British'. Neither is a scholar's book, but they agree."
+    },
+    {
+     "claim": "The only borders that they settled were around the Congo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Berlin_Conference",
+     "note": "'the only borders set at the conference were those of the Congo region' (Paine and others, 2024), and those were changed later. Grokipedia: 'delimited few boundaries, primarily those around the Congo Basin'."
+    },
+    {
+     "claim": "Context: about a tenth in 1880, about nine-tenths in 1914",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Berlin_Conference",
+     "note": "'approximately 10 percent' and 'nearly 90%'."
+    },
+    {
+     "claim": "Context, STANCE: what came with empire",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Berlin_Conference",
+     "note": "Two lists side by side and no verdict, which is what OPEN asks. But 'So did the loss of land, forced labor and a great many deaths' has no doer. OPTIONAL FIX: 'They also took land, forced people to work, and caused a great many deaths.'"
+    }
+   ]
+  },
+  "ef827b75b4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: receiving stolen goods",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t7gq6tb8v.txt",
+     "note": "Letter for letter in Fox Bourne (1903): traders who buy such fruits of the domain from the natives 'render themselves, in my opinion, guilty of receiving stolen goods, and I shall denounce them to the judicial authorities, so that proceedings may be taken against them.' Doyle (1909) prints the same words."
+    },
+    {
+     "claim": "Captain Le Marinel, February 1892",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t7gq6tb8v.txt",
+     "note": "Fox Bourne: Captain le Marinel, commander of the Ubangi-Welle expedition, wrote from Yakoma on February 14, 1892. Doyle gives no date and puts it in the Bangala district. The stem names no place, which is right."
+    },
+    {
+     "claim": "He would report them to the courts if they bought rubber or ivory",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/37712/37712-h/37712-h.htm",
+     "note": "'I ... cannot allow the natives to convert to their own profit, or to sell to others, any part of the rubber or ivory forming the fruits of the domain.'"
+    },
+    {
+     "claim": "Wrong: trading without a license",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t7gq6tb8v.txt",
+     "note": "Not named in the circular as Fox Bourne and Doyle print it."
+    },
+    {
+     "claim": "Wrong: cheating the villagers",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t7gq6tb8v.txt",
+     "note": "Not named."
+    },
+    {
+     "claim": "Wrong: dodging the king's tax",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t7gq6tb8v.txt",
+     "note": "Not named. (Rubber was later taken as a tax on the villagers, never on the merchants in this letter.)"
+    },
+    {
+     "claim": "Second right answer looked for: other charges by the state",
+     "result": "ok",
+     "source": "https://archive.org/stream/redrubberstoryof00more/redrubberstoryof00more_djvu.txt",
+     "note": "Morel's summary of the king's own answer to the merchants uses the same charge, with others: they 'were criminals, receivers of stolen goods, and violators of the law of the land'. The stem asks for Le Marinel's word, so the key is safe."
+    },
+    {
+     "claim": "The prime minister's words: 'no monopolies, no privileges'",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1908/feb/26/congo-free-state-1",
+     "note": "He was Auguste BEERNAERT. Read in the Commons in 1908: 'The State of which our King will be the sovereign will be an international colony. There will be no monopolies, no privileges; quite the contrary'. Doyle has the same in 1885, with small differences after the words quoted. The French record of the Belgian parliament was not found. OPTIONAL FIX: name him, 'His prime minister in Belgium, Auguste Beernaert, said in 1885'."
+    },
+    {
+     "claim": "Leopold won the Congo for himself by promising trade to all nations",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Congo_Free_State",
+     "note": "Private estate, outside the Belgian parliament. Article 5 of the Berlin act forbade 'a monopoly or favour of any kind in matters of trade'."
+    },
+    {
+     "claim": "Context: the 'vacant' land and the state monopoly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Congo_Free_State",
+     "note": "Decrees of 1891-92. The economics stands: a promise of free trade, then a monopoly."
+    },
+    {
+     "claim": "Context: hostages, quotas, flogging, shooting, a hand for each cartridge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State",
+     "note": "The doers are named: the king's officers and the companies he favored."
+    }
+   ]
+  },
+  "1b2f1b829d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the destruction of trade between Europeans and Africans",
+     "result": "ok",
+     "source": "https://archive.org/stream/kingleopoldsrule00moreuoft/kingleopoldsrule00moreuoft_djvu.txt",
+     "note": "Read in the preface: 'the destruction of commercial relationship between the European and the African in tropical Africa means the enslavement of the African, and is the fundamental cause of all the abominations of Congo State control.' The stem's quotation is letter for letter."
+    },
+    {
+     "claim": "The lines round it, and a second right answer",
+     "result": "ok",
+     "source": "https://archive.org/stream/kingleopoldsrule00moreuoft/kingleopoldsrule00moreuoft_djvu.txt",
+     "note": "Just before: 'The wrong done to the Congo peoples originates from the substitution of commerce', which rests on Africans owning the land and its produce, by a system in which a state may take both. Chapter IV calls 'the policy of appropriation of the native's land and the products thereof' 'the key to the whole Congo problem'. So the SEIZURE OF THE LAND is a second right answer: it is not offered, and must never be."
+    },
+    {
+     "claim": "Wrong: the bonus paid to officers for rubber",
+     "result": "ok",
+     "source": "https://archive.org/stream/kingleopoldsrule00moreuoft/kingleopoldsrule00moreuoft_djvu.txt",
+     "note": "Not named as a cause in the preface or in the first 300,000 characters of the book. The bonus was real, and the stem's quotation keeps the choice false. The rest of the book was not read."
+    },
+    {
+     "claim": "Wrong: the demand for rubber tires",
+     "result": "ok",
+     "source": "https://archive.org/stream/kingleopoldsrule00moreuoft/kingleopoldsrule00moreuoft_djvu.txt",
+     "note": "Not named as a cause there."
+    },
+    {
+     "claim": "Wrong: arming one people against another",
+     "result": "ok",
+     "source": "https://archive.org/stream/kingleopoldsrule00moreuoft/kingleopoldsrule00moreuoft_djvu.txt",
+     "note": "Not named as a cause there."
+    },
+    {
+     "claim": "A clerk for a Liverpool firm; rubber and ivory in, guns out; gave up his job",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/E._D._Morel",
+     "note": "Elder Dempster, from 1891. Ships out 'regularly carried guns, chains, ordnance and explosives'. He left in 1901."
+    },
+    {
+     "claim": "Context: 'The consul Roger Casement reported from the Congo in 1904'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Casement_Report",
+     "note": "WRONG YEAR FOR THE PLACE. He was up the Congo from June to September 1903 and handed in his report in December 1903; it was PUBLISHED in February 1904. FIX: 'The report of the British consul Roger Casement, published in 1904, bore him out'. Wikipedia: it 'confirmed Morel's accusations'."
+    },
+    {
+     "claim": "Context: Alice Seeley Harris's photographs at some 200 meetings in America",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alice_Seeley_Harris",
+     "note": "'at 200 meetings in 49 cities', early 1906. The count is her husband's."
+    },
+    {
+     "claim": "Context: in 1908 Belgium took the Congo from its king",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Congo_Free_State",
+     "note": "November 15, 1908."
+    }
+   ]
+  },
+  "9b93d2f99e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Hochschild's sum started from the people living there in 1924",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/King_Leopold%27s_Ghost",
+     "note": "The figure is 'extrapolated from a 1924 estimation of the population' and from the 1919 commission's opinion that it 'had been halved since 1880'. The Atrocities page agrees. Readers' notes on the book give his words: the population fell by about ten million 'during the Leopold period and its immediate aftermath'."
+    },
+    {
+     "claim": "Wrong: the people living there in 1880",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State",
+     "note": "No count existed. 1880 is only the year from which the halving was reckoned, so the choice is false, and a good one."
+    },
+    {
+     "claim": "Wrong: burials noted by missionaries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State",
+     "note": "Not the start of the sum. He did use local records, among them religious ones, as support for the HALF, never as a count of burials. Safe as worded."
+    },
+    {
+     "claim": "Wrong: cartridges used by the soldiers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State",
+     "note": "In no source read."
+    },
+    {
+     "claim": "Sanderson: between one and five million",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State",
+     "note": "A model of 2020; he holds the lower end the most reasonable. His own paper was not found. OPTIONAL: 'and thinks the lower end likelier'."
+    },
+    {
+     "claim": "Context: census of 1924, about ten million; the commission of 1919, by half",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State",
+     "note": "The commission took its figures from the rubber provinces. That is why the half is the weak place, and is worth saying."
+    },
+    {
+     "claim": "Context: Vansina and the Kuba, 'lost a quarter after that'",
+     "result": "uncertain",
+     "source": "https://muse.jhu.edu/article/519194",
+     "note": "A little too sure. His own words, quoted in a review of 'Being Colonized' (page 147): 'in 1919 the population was perhaps as much as 25 percent less than what it was in 1900', and about 15 to 19 percent lower than in the late 1870s. That he first held to the half, that the Kuba grew until about 1900 and that sickness was the main cause are sound. FIX: 'and then lost perhaps a quarter by 1919, mostly to sickness'."
+    },
+    {
+     "claim": "STANCE: 'lost to killing'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State",
+     "note": "The killing has no doer in this stem or context. FIX: 'How many people it lost to killing by his officers and soldiers, to hunger, sickness and a fall in births ...'"
+    }
+   ]
+  },
+  "183debc14a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: from Queen Victoria's answer to a letter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Italo-Ethiopian_War",
+     "note": "He 'sent letters to Queen Victoria in late 1889 and was informed in the replies in early 1890 that Britain could not have diplomatic relations with Ethiopia on the account of Article XVII ... a revelation that came as a great shock to the Emperor' (citing Rubenson, 1964). F28 gives the wrong page for these words: they are not on the Treaty of Wuchale page. A search extract dates her letter February 20, 1890; Giglio's article speaks of one of March 5, 1890: give no day."
+    },
+    {
+     "claim": "Did anyone else tell him?",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Treaty_of_Wuchale",
+     "note": "The German emperor's answer said the same: 'British and German officials' in their replies alerted Menelik 'to the discrepancy for the first time'. Other pages name Kaiser Wilhelm and call his letter the ruder. No page read says which came first, or that any adviser, trader or envoy told him earlier. The key stays true, and no wrong choice names another ruler. FIX in the context: 'Kaiser Wilhelm II of Germany answered him in the same way.' Never offer 'From a letter from the Kaiser'."
+    },
+    {
+     "claim": "Wrong: a French trader who sold him rifles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Italo-Ethiopian_War",
+     "note": "Frenchmen did sell him rifles (Chefneux), but no source has one tell him of the treaty."
+    },
+    {
+     "claim": "Wrong: a new translator at his own court",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treaty_of_Wuchale",
+     "note": "In no source read. His own scholars read the texts closely in 1890, AFTER the letters."
+    },
+    {
+     "claim": "Wrong: a deserter out of the Italian army",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treaty_of_Wuchale",
+     "note": "In no source read."
+    },
+    {
+     "claim": "Treaty of 1889: 'could' in Amharic, 'had to' in Italian",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Wuchale",
+     "note": "May 2, 1889, Article 17. The Italian says that he 'consents' to use Italy's government for all business with other powers, which Italy read as a duty. A fair simplification."
+    },
+    {
+     "claim": "Adwa, 1896: about 100,000 against some 17,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Adwa",
+     "note": "73,000 to over 100,000, and 14,519 (Marcus) to 17,770 (Lewis), of whom 7,104 were Eritreans."
+    },
+    {
+     "claim": "Context: Italy told the powers under the rules made at Berlin",
+     "result": "ok",
+     "source": "https://resolve.cambridge.org/core/journals/journal-of-african-history/article/article-17-of-the-treaty-of-uccialli1/F34A68F76FC6DE222D07C7054F6F89C0",
+     "note": "October 1889. Giglio: Crispi notified the article to the signers of the Berlin act, though Ethiopia was not on the coast."
+    },
+    {
+     "claim": "Context: the new treaty; only Ethiopia and Liberia free in 1914",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scramble_for_Africa",
+     "note": "Treaty of Addis Ababa, October 1896; 'By 1914, only Ethiopia and Liberia remained outside European control.'"
+    },
+    {
+     "claim": "Context: Menelik's conquests; slaves taken in his wars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Menelik_II%27s_conquests",
+     "note": "Oromo, Wolayta and Kaffa are all named. On slaves the source is general: warfare there 'essentially involved acquiring cattle and slaves'. The sentence is passive; OPTIONAL: 'and his armies took slaves'."
+    }
+   ]
+  },
+  "573c505e7c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: most of Kitchener's soldiers came from Egypt and the Sudan",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/4943/pg4943-images.html",
+     "note": "Churchill: 8,200 British and 17,600 Egyptian soldiers, so about two in three. Wikipedia: '17,000 Sudanese and Egyptian troops'."
+    },
+    {
+     "claim": "Wrong: England and Scotland",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/4943/pg4943-images.html",
+     "note": "8,200 of 25,800."
+    },
+    {
+     "claim": "Wrong: India and Ceylon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Omdurman",
+     "note": "None in either list."
+    },
+    {
+     "claim": "Wrong: Canada and Australia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Omdurman",
+     "note": "None in either list."
+    },
+    {
+     "claim": "44 Maxim guns, on land and on riverboats",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/4943/pg4943-images.html",
+     "note": "Churchill: 44 GUNS and 20 Maxims on land, 36 guns and 24 Maxims on the river. The Maxims come to 44 by adding 20 and 24. It is chance that the land guns are 44 too. Grokipedia gives other totals (30 on land, about 54 in all)."
+    },
+    {
+     "claim": "The Khalifa had about 50,000; Kitchener half as many",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/4943/pg4943-images.html",
+     "note": "Churchill 52,000 in the battle; Wikipedia 35,000 to 50,000. Kitchener had 25,800."
+    },
+    {
+     "claim": "About 10,000 of the Khalifa's men died",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Omdurman",
+     "note": "This is the LOW count, given as if settled. Churchill has 9,700; Wikipedia 'around 12,000'; Grokipedia over 10,800. FIX: 'Between 10,000 and 12,000 of the Khalifa's men died'."
+    },
+    {
+     "claim": "48 of Kitchener's died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Omdurman",
+     "note": "47 or 48."
+    },
+    {
+     "claim": "Context: many of the Egyptian army were Sudanese; Africans in the Congo force; Eritreans at Adwa",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/25504/pg25504-images.html",
+     "note": "Six Sudanese battalions, 9th to 14th. Burleigh: many were deserters or prisoners from the Mahdist army; most came from the south. The Congo force had recruits from the West African coast as well as from the Congo, and 7,104 Eritreans were at Adwa."
+    }
+   ]
+  },
+  "6c54018949": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: no king had ever sat on it",
+     "result": "ok",
+     "source": "https://cambridge.org/core/journals/africa/article/ashanti-war-of-1900-a-study-in-cultural-conflict1/987DAAA68417779D214DDD7428172B80",
+     "note": "'It was never sat on.' Grokipedia: 'Unlike ordinary stools, the Golden Stool was never sat upon.' No source read has any king sit on it."
+    },
+    {
+     "claim": "Wrong: only a queen mother could give it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Golden_Stool",
+     "note": "In no source read; only the king may handle it."
+    },
+    {
+     "claim": "Wrong: it had been sent away with the king",
+     "result": "ok",
+     "source": "https://cambridge.org/core/journals/africa/article/ashanti-war-of-1900-a-study-in-cultural-conflict1/987DAAA68417779D214DDD7428172B80",
+     "note": "False. Rattray's view, given here, is that the Asante let Prempeh be taken in 1896 because they valued the stool more than the king. In March 1901 Chamberlain told the Commons that the chiefs 'refused to deliver up the Stool', so London too held that it was still there."
+    },
+    {
+     "claim": "Wrong: it had been melted down for a fine",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/War_of_the_Golden_Stool",
+     "note": "False. Hodgson did demand money for the war of 1874 at the same meeting, so the choice is a fair one."
+    },
+    {
+     "claim": "What Hodgson asked, and when",
+     "result": "ok",
+     "source": "https://cambridge.org/core/journals/africa/article/ashanti-war-of-1900-a-study-in-cultural-conflict1/987DAAA68417779D214DDD7428172B80",
+     "note": "March 28, 1900. 'Where is the Golden Stool? Why am I not sitting on the Golden Stool at this moment?' The context's quotation is letter for letter, and he went on to ask why they had not brought it. Wikipedia prints another version, by way of an Asante translator."
+    },
+    {
+     "claim": "The chiefs heard him in silence and went home to make ready for war",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/War_of_the_Golden_Stool",
+     "note": ""
+    },
+    {
+     "claim": "Yaa Asantewaa, a queen mother, led it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yaa_Asantewaa",
+     "note": "Queen mother of Ejisu."
+    },
+    {
+     "claim": "Context: the soul of the nation; a new king lowered over it, never onto it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Golden_Stool",
+     "note": "'a new king is raised and lowered over the stool without touching it.'"
+    },
+    {
+     "claim": "Context: conquerors too",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Asante_Empire",
+     "note": "Denkyira 1701, Bono 1722, Gyaman, Dagomba (500 slaves a year)."
+    },
+    {
+     "claim": "Context: the British won; Seychelles; died 1921; never got the stool, which was hidden",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/War_of_the_Golden_Stool",
+     "note": "October 17, 1921 (Grokipedia)."
+    }
+   ]
+  },
+  "c6a23846aa": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the Boers were fed for free, but they had to pay",
+     "result": "uncertain",
+     "source": "https://sahistory.org.za/article/black-concentration-camps-during-second-anglo-boer-war-1900-1902",
+     "note": "The words are there: 'they receive no rations while the Boers who are the cause of the war are fed in the refugee camps free of charge', and 'they who are the 'Children of the Government' are made to pay'. BUT ONLY ONE ROOT SOURCE WAS FOUND, the chronology of South African History Online, which gives no footnote. Libcom, Geni, samilhistory.com and an uncited paragraph in Wikipedia repeat it. Not in Nkuna (1999), Benneyworth (2019), the Scientia Militaria article of 2022, or the University of Cape Town pages on Brandfort and Kroonstad. Warwick, Kessler, van Heyningen, and Mongalo and du Pisani (1999) could not be opened. The FACT behind the complaint has a second, scholarly source: 'black Africans had to work for their food rations, while the white camps received these for free' (https://scielo.org.za/scielo.php?script=sci_arttext&pid=S2224-00202022000300002). USABLE if the context names its source: 'as South African History Online tells it'."
+    },
+    {
+     "claim": "The date and the number: January 1901, some 1,700",
+     "result": "uncertain",
+     "source": "https://samilhistory.com/2017/09/03/to-fully-reconcile-the-boer-war-is-to-fully-understand-the-black-concentration-camps/",
+     "note": "January 22, 1901, about 1,700, mostly Basuto, by the chronology. This retelling says 1902, and Wikipedia puts the camp in the Cape Colony. 1901 fits the chronology's own order. SAFER: 'Early in 1901 the people in one of these camps met to protest.'"
+    },
+    {
+     "claim": "Wrong: the Boers were free to leave, but they had to stay",
+     "result": "ok",
+     "source": "https://sahistory.org.za/article/black-concentration-camps-during-second-anglo-boer-war-1900-1902",
+     "note": "Not among their complaints. A blogger says that the white camps were easier to walk out of, so the fact may be half true: 'What was their complaint' keeps it false."
+    },
+    {
+     "claim": "Wrong: the Boers were paid to work, but they had to do it for nothing",
+     "result": "ok",
+     "source": "https://sahistory.org.za/article/black-concentration-camps-during-second-anglo-boer-war-1900-1902",
+     "note": "Not among their complaints. Hard work is in a letter of the NEXT DAY from another camp, Heuningspruit, and that too is about buying food 'with our own money'."
+    },
+    {
+     "claim": "Wrong: the Boers were kept as families, but they had to live apart",
+     "result": "ok",
+     "source": "https://sahistory.org.za/article/black-concentration-camps-during-second-anglo-boer-war-1900-1902",
+     "note": "In no source read."
+    },
+    {
+     "claim": "What else they complained of",
+     "result": "ok",
+     "source": "https://sahistory.org.za/article/black-concentration-camps-during-second-anglo-boer-war-1900-1902",
+     "note": "Two broken promises: pay for the stock that the British took and for the grain destroyed, and that they would be 'fed and looked after'. Neither is offered, and neither may be."
+    },
+    {
+     "claim": "Roberts and Kitchener burned the farms and put the families in camps",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Second_Boer_War_concentration_camps",
+     "note": "Roberts from September 1900; Kitchener from November 29, 1900."
+    },
+    {
+     "claim": "STANCE: 'Black Africans were put in camps of their own'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Second_Boer_War_concentration_camps",
+     "note": "No doer. FIX: 'They put Black Africans in camps of their own, and at least 14,000 died there.'"
+    },
+    {
+     "claim": "About 26,000 Boer women and children; at least 14,000 Black Africans",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Second_Boer_War_concentration_camps",
+     "note": "27,927 Boers in all; a second page gives 26,370 women and children. F39's 26,251 was not seen on a page, and its 22,074 children is 24,074 on Wikipedia. 14,154 is the lowest official count of the Black dead."
+    },
+    {
+     "claim": "Context: Hobhouse, the soap and 'murder to the children'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emily_Hobhouse",
+     "note": "'To keep these Camps going is murder to the children' is quoted there from her report. Soap: Spartacus has 'soap is an article of luxury'."
+    },
+    {
+     "claim": "Context: the Fawcett commission bore her out; fewer died once civilians ran the camps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Second_Boer_War_concentration_camps",
+     "note": "August to December 1901; civil control from November 1901; deaths at 6.9 percent a year by February 1902. By Grokipedia it also blamed the state of the country and the families' own cooking and washing."
+    },
+    {
+     "claim": "Context: four in five of the Black dead were children",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Second_Boer_War_concentration_camps",
+     "note": "81 percent."
+    },
+    {
+     "claim": "Context: Benneyworth, 'who studied the graveyards, puts them at 20,000 or more'",
+     "result": "uncertain",
+     "source": "https://www.scielo.org.za/scielo.php?script=sci_arttext&pid=S0018-229X2019000200001",
+     "note": "South African History Online says so. But in his own article of 2019 he gives about 20,000 as the count of OTHER scholars, 'relying only on surviving archival documentation', and adds that the toll 'was certainly higher'. FIX: 'some historians count about 20,000, and Garth Benneyworth, who has studied the camps, says that it was certainly more'."
+    }
+   ]
+  },
+  "507c0e4a80": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: some of Witbooi's men had fought for the Germans at Waterberg",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide",
+     "note": "'The Nama initially fought alongside the Germans, including against the Herero at Waterberg.' The page on Hendrik Witbooi agrees. Second source, a paper by R. Koessler (read in a search extract): 'A considerable Witbooi detachment was present at the battle at the Waterberg on 11 August 1904'. Dierks has the Witbooi troop in the field from June."
+    },
+    {
+     "claim": "Wrong: fought for the Herero",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hendrik_Witbooi_(Namaqua_chief)",
+     "note": "False."
+    },
+    {
+     "claim": "Wrong: sold horses to both armies",
+     "result": "ok",
+     "source": "https://klausdierks.com/Chronology/61.htm",
+     "note": "In no source read."
+    },
+    {
+     "claim": "Wrong: asked both sides for a truce",
+     "result": "ok",
+     "source": "https://klausdierks.com/Chronology/61.htm",
+     "note": "In no source read. What they did do, and it must never be a choice: at the end of August some slipped away with their guns to Gibeon, fearing the treatment that the Herero had had."
+    },
+    {
+     "claim": "The order of October 2, 1904, letter for letter",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/ghdi:document-5478",
+     "note": "'Any Herero found within the German frontier, with or without a gun, with or without cattle, will be shot.' Exact, with its date. Osombo-Windhuk."
+    },
+    {
+     "claim": "Where the quotation stops",
+     "result": "uncertain",
+     "source": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/ghdi:document-5478",
+     "note": "The next sentence is 'I spare neither women nor children', and that he would drive them back to their people or fire on them. The stem and context leave it out, which SOFTENS the order (the lead's rule: never cut just before the words that matter). FIX, in the context: 'The order went on, 'I spare neither women nor children'.' If so, add that he told his troops to shoot over the heads of women and children to make them run."
+    },
+    {
+     "claim": "The next day the Nama people, under Hendrik Witbooi, rose",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Hendrik_Witbooi_(Namaqua_chief)",
+     "note": "October 3 is right by Dierks, South African History Online and Grokipedia (Wikipedia has September in one place). But it was MOST of the Nama, not the people: 'most Nama followed him', and Jakob Marengo's men had fought the Germans before that. FIX: 'The next day Hendrik Witbooi rose against the Germans too, and most of the Nama people followed him.'"
+    },
+    {
+     "claim": "The cause of the rising",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide",
+     "note": "News of how the Herero were treated after Waterberg, and talk that the Nama would be disarmed; Dierks adds settlers' threats and Marengo's success. No link between the two dates is claimed, which is right: no page read says that he knew of an order given the day before."
+    },
+    {
+     "claim": "Waterberg in August 1904, and the desert",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Waterberg",
+     "note": "August 11; the Omaheke."
+    },
+    {
+     "claim": "Context: bound since 1894 to help in war; at least a hundred fought",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide",
+     "note": "'at least a hundred', in the Bondelswarts campaign and at Waterberg, under treaty obligations. A German army history: he 'verpflichtete sich zur Heeresfolge'. Dierks's list of the 1894 terms has no such clause, so 'by treaty in 1894' may be a year early for that clause. OPTIONAL: 'Witbooi had been bound by treaty since the 1890s'."
+    },
+    {
+     "claim": "Context: the Kaiser withdrew the order in December; the camps, where about half died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide",
+     "note": "December 6 there, December 9 by Grokipedia and South African History Online, on Buelow's plea. Dierks: on December 9 the Kaiser himself told von Trotha to set up the camps. OPTIONAL, to name the doer: 'The Kaiser withdrew the order in December and had the people who were left put in camps'."
+    },
+    {
+     "claim": "Context: the counts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Herero_Wars",
+     "note": "34,000 to 110,000; '65,000 of 80,000'; 'at least 10,000 of 20,000 Nama'. Faber-Jonker (2023): 40,000 to 80,000 Herero. Inside the range, neither softened nor sharpened."
+    }
+   ]
+  }
+ },
+ "unit_notes": "COUNT: ok 3, error 2, uncertain 5. EVERY KEY IS TRUE; one has a second right answer beside it. ERRORS. (1) Isandlwana: the stem asks what the British did with the kingdom and gives no date, and in 1887 they DID make it a crown colony. Date it ('that September') and all four choices stand. Cetshwayo's return in January 1883 as king of a part does not break 'a new Zulu king', but only by the word 'new'; the date settles that too. (2) Morel's context: Casement was in the Congo in 1903; his report was published in 1904. UNCERTAIN, each a clause: Vansina's 'perhaps as much as 25 percent'; the Kaiser's answer to Menelik beside Queen Victoria's; Omdurman's dead (9,700 to 12,000); the camps (below); von Trotha's next words and 'most of the Nama'. THE PROTEST OF JANUARY 1901: no second independent source was found. All copies go back to one unfootnoted chronology on South African History Online, and one copy says 1902. That Boers were fed free while Black people had to work or pay has a scholarly source. The question may stand if the context says whose account it is; if the lead wants two sources for the meeting, R1 should take its place. DOERS: lines with a wrong and no doer are 'the loss of land, forced labor and a great many deaths' (Berlin), 'lost to killing' (the count), 'slaves were taken in his wars' (Menelik), 'Black Africans were put in camps' (the camps). Fixes are above. BALANCE: no line weighs empire's good against its harm in the bank's own voice; the Berlin context sets two lists side by side and stops. NEVER OFFER: authority on the coast or treaties with chiefs (Berlin); the seizure of the land (Morel); the halving of 1919 (the count); a letter from the Kaiser (Menelik); pay for stock and grain, or food promised (the camps); slipping away with their guns (the Nama). RESERVES. R1 (cocoa): USABLE, and good. Wikipedia: the Gold Coast was 'the top cocoa exporter in the world in 1911'; a second page calls it the world's foremost producer by 1911; exports 39,700 tons. Key clear in Governor Clifford's own words, 'entirely a native enterprise, Europeans acting only as carriers, purchasers and shippers'. 'British planters on large estates': false for 'nearly all', though a few European plantations were tried, so keep 'nearly all'. 'Workers hired by chocolate makers': in no source; British firms bought and shipped. 'Villagers ordered to by the governor': false; the government garden at Aburi raised seedlings for farmers, which the context may say. Do not say that the farmers worked alone: this was not checked. The figures for 1891 and 1901 in F49 were not found on a page. R2 (the Uganda Railway): USABLE by its key. Over 30,000 workers were contracted, mostly from Punjab and Gujarat; Africans worked on it too, so 'most' must stay. It is too close to the Omdurman question to stand beside it. It has no wrong choices yet. R4 (soap): USABLE ONLY IF THE CAMPS QUESTION GOES OR ITS CONTEXT LOSES THE SOAP, which gives the answer away. Key clear ('soap is an article of luxury'). Milk, blankets and firewood were short in the camps too, and no source read says that an officer called them a luxury. R3 (the promise about the stool): NOT READY. The promise was not found on the pages read; what is there is that the British had the men who robbed it banished. R5: NOT USABLE, the stem gives it away, as the writer says. FACT SHEET TO MEND: F21 (Casement traveled in 1903), F25 (perhaps as much as 25 percent, by 1919), F28 (the words are on Wikipedia's First Italo-Ethiopian War page; add the Kaiser), F34 (9,700 to 12,000), F39 (Benneyworth; the count of children), F41 (one source), F46 (most of the Nama). NOT OPENED: Hochschild, Vansina and Sanderson in their own books; Rubenson's and Giglio's articles beyond extracts; Koessler's paper; the Belgian parliament's record of Beernaert; Warwick, Kessler, van Heyningen, and Mongalo and du Pisani on the Black camps; Morel's book past its first 300,000 characters; the text of the American ratification."
+}
