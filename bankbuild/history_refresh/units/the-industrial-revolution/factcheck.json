@@ -1,0 +1,614 @@
+{
+ "unit": "the-industrial-revolution",
+ "questions": {
+  "169265d5cc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: it let people keep what they earned; Smith's words, Book IV, chapter V",
+     "result": "ok",
+     "source": "https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book04/ch05-2.htm",
+     "note": "Read on two sites (also econlib). Digression concerning the Corn Trade and Corn Laws: 'That security which the laws in Great Britain give to every man that he shall enjoy the fruits of his own labour, is alone sufficient to make any country flourish, notwithstanding these and twenty other absurd regulations of commerce'."
+    },
+    {
+     "claim": "The common view he answers: the law that paid merchants to send grain abroad had made Britain rich",
+     "result": "ok",
+     "source": "https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book04/ch05-2.htm",
+     "note": "'The improvement and prosperity of Great Britain, which has been so often ascribed to those laws' - the laws bound up with the bounty on exported corn."
+    },
+    {
+     "claim": "Wrong: kept foreign goods out",
+     "result": "ok",
+     "source": "https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book04/ch05-2.htm",
+     "note": "Not credited here: he calls such rules 'absurd regulations of commerce'."
+    },
+    {
+     "claim": "Wrong: saved the colonies' trade for Britain",
+     "result": "ok",
+     "source": "https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book04/ch05-2.htm",
+     "note": "Not credited in this passage. His chapter on colonies was not read for this check."
+    },
+    {
+     "claim": "Wrong: set fair prices for bread and work",
+     "result": "ok",
+     "source": "https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book04/ch05-2.htm",
+     "note": "Not credited here."
+    },
+    {
+     "claim": "Watt made instruments at the University of Glasgow from 1757; Smith became his friend",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/James_Watt",
+     "note": "Smith and Joseph Black are named as the two professors who became his friends. Rae's life of Smith has Watt call Smith a principal figure of their club."
+    },
+    {
+     "claim": "In 1776 one of the engines pumped water from a coal mine",
+     "result": "ok",
+     "source": "https://www.gracesguide.co.uk/Bloomfield_Colliery",
+     "note": "A newspaper of March 1776: set to work 'on Friday last' at Bloomfield Colliery near Dudley. The other first engine, at Broseley, blew an ironworks's bellows, so the draft's 'one of the new steam engines' is right."
+    },
+    {
+     "claim": "Context: sole right until 1800; Boulton's money; a third of the coal saved",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/James_Watt",
+     "note": "The act of 1775. 'An annual payment, equal to one-third of the value of the coal saved.' Smiles, chapter 13, has the same terms in Cornwall."
+    }
+   ]
+  },
+  "192a617be9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: an end to a ban on printed cotton cloth",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/70140/pg70140-images.html",
+     "note": "Daniels, page 93: they asked for 'the removal of the additional duty, and of the prohibition', and got both. The National Archives' Treasury record of April 21, 1774 also links his petition with lifting the ban (search extract). The key is one of two requests, so NO wrong choice may ever name a lower tax."
+    },
+    {
+     "claim": "Wrong: a tax on foreign cotton cloth",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/70140/pg70140-images.html",
+     "note": "In no account of the petition."
+    },
+    {
+     "claim": "Wrong: a loan for a second mill",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/70140/pg70140-images.html",
+     "note": "In no account of the petition."
+    },
+    {
+     "claim": "Wrong: the right to put orphans to work",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/70140/pg70140-images.html",
+     "note": "In no account of the petition."
+    },
+    {
+     "claim": "Barber and wigmaker; patent of 1769; strong thread",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Arkwright,_Richard_(1732-1792)",
+     "note": "Patent of July 3, 1769."
+    },
+    {
+     "claim": "Cromford: a stream, about 200 workers at first, day and night, mostly women and children",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cromford_Mill",
+     "note": "Two twelve-hour shifts from 1772; the youngest was seven. Wikipedia's Arkwright page and Grokipedia say thirteen-hour shifts that overlapped, so give no hours."
+    },
+    {
+     "claim": "More than 12,000 pounds spent by 1774 with almost nothing back",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Arkwright,_Richard_(1732-1792)",
+     "note": "'With little or no return.' Daniels, page 100, gives the same sum."
+    },
+    {
+     "claim": "Context: the act of 1721 banned wearing printed cotton, for wool and silk; the act of 1774 passed over rivals' protests",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/70140/pg70140-images.html",
+     "note": "It banned the use or wear of printed or dyed calico; muslins, neckcloths and fustians were let off. An act of 1736 freed printed cloth of linen and cotton mixed. Plain all-cotton cloth paid double duty but was not banned, so 'printed' must stay."
+    },
+    {
+     "claim": "Context: a court struck down Arkwright's patents in 1785, and he had made his description of the machine hard to follow",
+     "result": "error",
+     "source": "https://gutenberg.org/cache/epub/70140/pg70140-images.html",
+     "note": "Only ONE patent fell in 1785: the second, of 1775, for the machines that got cotton ready for spinning. The patent of 1769, the only one the stem names, had run out in July 1783. The obscure description was the second patent's too. FIX: 'In 1785 a court struck down a second patent, which he had taken out in 1775 for the machines that got cotton ready for spinning. Other men said that the ideas were theirs, and he had admitted that he made the description hard to follow, to keep it from foreigners, he said.' Mend F12 and R4 as well."
+    }
+   ]
+  },
+  "537ba15517": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: passengers brought in the most money in the first years",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/55428/pg55428-images.html",
+     "note": "Two witnesses. Dionysius Lardner (1836): the money from passengers was, 'contrary to all that was foreseen', 'nearly double that which has been derived from merchandise'. Smiles: it 'far exceeded' that from goods of all kinds. No table of receipts by kind would open."
+    },
+    {
+     "claim": "Wrong: cotton for the mills",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/55428/pg55428-images.html",
+     "note": "Goods of every kind together earned about half of what passengers did."
+    },
+    {
+     "claim": "Wrong: coal for the towns",
+     "result": "ok",
+     "source": "https://www.newton-le-willows.com/?p=952",
+     "note": "2,630 tons in the first three months, beside 71,951 passengers."
+    },
+    {
+     "claim": "Wrong: mail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Liverpool_and_Manchester_Railway",
+     "note": "Mail was carried from the first weeks, but no page gives it as a large earner."
+    },
+    {
+     "claim": "Rainhill, October 1829, 500 pounds; only the Rocket finished; built by George and Robert Stephenson",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Liverpool_and_Manchester_Railway",
+     "note": "October 6 to 14; crowds of more than 15,000."
+    },
+    {
+     "claim": "Huskisson got down to make up with Wellington; the Rocket ran over his leg; he died that night",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Huskisson",
+     "note": "September 15, 1830; he died at nine in the evening at Eccles. The two had shaken hands before the engine came."
+    },
+    {
+     "claim": "Context: about 250 riders a day expected",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Liverpool_and_Manchester_Railway",
+     "note": "Grokipedia gives 250. Smiles: half of the 400 to 500 whom the coaches could carry."
+    },
+    {
+     "claim": "Context: 1831, about 1,200 a day, more than 445,000 in the year",
+     "result": "ok",
+     "source": "https://spartacus-educational.com/RAliverpool.htm",
+     "note": "445,047, which is 1,219 a day. The Annual Register's average over eighteen months is 1,070."
+    },
+    {
+     "claim": "Context: nearly 10 pounds a year on every 100",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Liverpool_and_Manchester_Railway",
+     "note": "An average of 9.5 percent over 15 years; 4 pounds 10 shillings for the first half of 1831."
+    },
+    {
+     "claim": "Context: some 6,000 miles by 1850; private companies, each with its own act",
+     "result": "ok",
+     "source": "https://www.victorianweb.org/technology/railways/railway4.html",
+     "note": "Grace's Guide: 6,084 miles (search extract). The state lent this line 100,000 pounds, so never write 'no public money'."
+    }
+   ]
+  },
+  "258c4f0a94": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the owner of the two spared frames paid his workers enough",
+     "result": "ok",
+     "source": "https://ludditebicentenary.blogspot.com/2011/12/",
+     "note": "'The owner of the other two frames had not offended the Luddites with the prices he had offered to the workmen.' The habit is well attested: Wikipedia, the town clerk's letter of December 1811 ('those Manufacturers who have been most odious to their Eyes'), and William Felkin."
+    },
+    {
+     "claim": "The one night: December 27, 1811, three frames, one broken",
+     "result": "uncertain",
+     "source": "https://ludditebicentenary.blogspot.com/2011/12/",
+     "note": "Told by one modern day-by-day site (posted December 2011), which names no newspaper or archive; no second page has it. FIX: either say 'by one account', or build the question on Felkin, who was there: in late November 1811, not yet seventeen, he rode through rain and sleet with his masters' promise of a shilling more a dozen, and 'not one of their frames was injured', though they had about 3,000 (same site, November 2011, citing Felkin through Darvall). That stem could ask what the message promised; key: 'More pay for the knitters'."
+    },
+    {
+     "claim": "Wrong: old frames, not new machines",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Luddite",
+     "note": "The design dated from 1589, and they broke such frames all the time."
+    },
+    {
+     "claim": "Wrong: the owner had sworn to join them",
+     "result": "ok",
+     "source": "https://ludditebicentenary.blogspot.com/2011/12/",
+     "note": "In no source."
+    },
+    {
+     "claim": "Wrong: worked by hand, not by steam",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stocking_frame",
+     "note": "True of every stocking frame then, the broken one too, so it cannot be the reason."
+    },
+    {
+     "claim": "Never 'always'",
+     "result": "ok",
+     "source": "https://www.nationalarchives.gov.uk/education/resources/why-did-the-luddites-protest/",
+     "note": "A reward poster lists broken frames that were 'working at the FULL PRICE' (search extract). The draft claims one night only, which is right."
+    },
+    {
+     "claim": "A hanging crime in 1812",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Luddite",
+     "note": ""
+    },
+    {
+     "claim": "Byron: 'at something less than the price of a stocking-frame'; one man did the work of many",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/lords/1812/feb/27/frame-work-bill",
+     "note": "Word for word, February 27, 1812: 'a life which your lordships are perhaps about to value at something less than the price of a stocking-frame'."
+    },
+    {
+     "claim": "Context: a good cotton print at fourpence a yard by 1835",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyofcottonm00bainrich/historyofcottonm00bainrich_djvu.txt",
+     "note": "Baines, page 358: the wife of a labouring man 'may buy at a retail shop a neat and good print as low as fourpence per yard'."
+    },
+    {
+     "claim": "Context: the quarrel was over cut pay, cheap stockings and untrained men; the frame more than 200 years old",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Luddite",
+     "note": "'Cut-ups' and 'colts'. 1589 to 1811 is 222 years."
+    }
+   ]
+  },
+  "554071860b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: local shopkeepers and innkeepers",
+     "result": "uncertain",
+     "source": "https://chorltonhistory.blogspot.com/2019/08/exploring-butchers-of-peterloo-101-men.html",
+     "note": "True as the usual summary, but not of most of the men. Wikipedia: 'shopkeepers and tradesmen', publicans the most numerous trade; the London Review of Books: 'local publicans and shopkeepers'. THE LIST: the Northern Star of August 20, 1842 named 101 men, 87 with a trade. The historian of Chorlton who counted them finds over a third 'people of plenty', about 29 percent publicans and shopkeepers, the rest skilled and manual workers. James Hobson counts 13 publicans and 16 high in the cotton trade. FIX: key 'Local shopkeepers and tradesmen', and add to the context: 'Thirteen of them kept public houses, and others were cotton merchants.'"
+    },
+    {
+     "claim": "Wrong: farmers from the villages nearby",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yeomanry_Cavalry",
+     "note": "Safe. Most yeomanry elsewhere were farmers, but the Manchester and Salford Yeomanry of 1819 'contained none'. The Cheshire Yeomanry came in later, from the south side. No page read gives the Cheshire men's trades. Keep 'first' in the stem."
+    },
+    {
+     "claim": "Wrong: soldiers who had fought at Waterloo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peterloo_Massacre",
+     "note": "The 15th Hussars went in second. They had charged at Waterloo (Wikipedia, 15th The King's Hussars)."
+    },
+    {
+     "claim": "Wrong: guards from London",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peterloo_Massacre",
+     "note": "None there."
+    },
+    {
+     "claim": "About 60,000 people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peterloo_Massacre",
+     "note": "The usual count. Newer ones are lower: Bush about 50,000, Poole about 40,000, Steele about 30,000. Better: 'About 60,000 people, by the usual count'."
+    },
+    {
+     "claim": "11 to 18 killed by different counts; at least 400 hurt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peterloo_Massacre",
+     "note": "Eleven on the field, 18 with those who died later. Hurt: 420 by the relief committee, 654 in the fullest list."
+    },
+    {
+     "claim": "Context: part-time soldiers on their own horses; a factory owner led them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Manchester_and_Salford_Yeomanry",
+     "note": "Hugh Hornby Birley, 'a local factory owner'; 'Each man was to provide his own horse'."
+    },
+    {
+     "claim": "Context: the officer's words",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peterloo_Massacre",
+     "note": "An unnamed officer of the 15th Hussars: 'For shame! For shame! Gentlemen: forbear, forbear! The people cannot get away!'"
+    },
+    {
+     "claim": "Context: the Prince Regent's thanks; the Six Acts and the rule on meetings of more than 50",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Six_Acts",
+     "note": "Passed by December 30, 1819. The rule covered meetings on matters of 'church or state', so 'most meetings' would be better as 'most political meetings'."
+    }
+   ]
+  },
+  "30970108de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: take property from those who had it",
+     "result": "ok",
+     "source": "https://historyhome.co.uk/peel/chartism/macaulay.htm",
+     "note": "The speech was searched twice: 'What could follow but one vast spoliation?'; universal suffrage 'is incompatible with property, and ... consequently incompatible with civilisation'."
+    },
+    {
+     "claim": "Wrong: sell their votes to rich men",
+     "result": "ok",
+     "source": "https://historyhome.co.uk/peel/chartism/macaulay.htm",
+     "note": "Not in the speech. Bribery comes up in Duncombe's speech that day, never in Macaulay's."
+    },
+    {
+     "claim": "Wrong: vote as their employers told them",
+     "result": "ok",
+     "source": "https://historyhome.co.uk/peel/chartism/macaulay.htm",
+     "note": "Not in the speech."
+    },
+    {
+     "claim": "Wrong: shut out foreign goods",
+     "result": "ok",
+     "source": "https://historyhome.co.uk/peel/chartism/macaulay.htm",
+     "note": "Not in the speech. He says 'trade gone; manufactures gone; credit gone' as what would follow the plunder, not as what voters would do. Never offer despotism, famine, ignorance or refusing the national debt: he says each."
+    },
+    {
+     "claim": "For the ballot, could bend on much of the rest",
+     "result": "ok",
+     "source": "https://historyhome.co.uk/peel/chartism/macaulay.htm",
+     "note": "'I have voted for the ballot'; no property test needed; 'some compromise' on yearly Parliaments; he differed on pay and districts."
+    },
+    {
+     "claim": "About 3.3 million names; too big for the doors",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1842/may/02/the-peoples-charter-petition",
+     "note": "Hansard: 3,315,752. It had to be unrolled to be carried in. Other pages say that the doors were taken off, so the stem's wording is the safe one."
+    },
+    {
+     "claim": "Context: monopolies in land and machinery",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1842/may/02/the-peoples-charter-petition",
+     "note": "The petition names 'the existing monopolies of the suffrage, of paper money, of machinery, of land'. Macaulay: 'what can the monopoly of machinery mean but property in machinery?'"
+    },
+    {
+     "claim": "Context: 287 to 49",
+     "result": "ok",
+     "source": "https://historyhome.co.uk/peel/chartism/macaulay.htm",
+     "note": "The page cites Hansard, volume 63. The motion was that the petitioners be heard at the bar. Hansard's own page of the division did not open."
+    },
+    {
+     "claim": "Context: five of six are law; ballot 1872, all men 1918",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chartism",
+     "note": "'Annual elections remain the only Chartist demand not to be implemented.'"
+    }
+   ]
+  },
+  "e1ec42eb74": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: women and girls, and boys under ten",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mines_and_Collieries_Act_1842",
+     "note": "The act of August 10, 1842."
+    },
+    {
+     "claim": "Wrong: all boys and girls under ten",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Mines_and_Collieries_Act_1842",
+     "note": "They WERE all kept out, so this is a true part of the answer. FIX: ask for the whole rule: 'Whom, in all, did the law keep from working underground?'"
+    },
+    {
+     "claim": "Wrong: married women, and children under ten",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Mines_and_Collieries_Act_1842",
+     "note": "The same trouble and the same fix."
+    },
+    {
+     "claim": "Wrong: all boys and girls under fourteen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mines_and_Collieries_Act_1842",
+     "note": "False."
+    },
+    {
+     "claim": "Quotation: 'Sometimes I sing when I have a light, but not in the dark, I dare not sing then'",
+     "result": "error",
+     "source": "https://victorianweb.org/history/ashley.html",
+     "note": "The report as reprinted reads 'Sometimes I sing when I've light, but not in the dark; I dare not sing then.' FIX: use those words. 'I have to trap without a light and I'm scared' is right."
+    },
+    {
+     "claim": "Aged eight; Gawber pit; four in the morning until after five; would rather be at school",
+     "result": "ok",
+     "source": "https://victorianweb.org/history/ashley.html",
+     "note": "'I would like to be at school far better than in the pit.' She also says that her work 'does not tire me'."
+    },
+    {
+     "claim": "The report in May 1842, the law that August; Ashley",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mines_and_Collieries_Act_1842",
+     "note": ""
+    },
+    {
+     "claim": "Context: Ashley asked for thirteen and had to settle for ten",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1842/jun/22/mines-and-collieries",
+     "note": "SETTLED: Ashley himself made the change, in the COMMONS on June 22, 1842, after an agreement with a deputation from the mining districts: none under ten, and boys up to thirteen only three days a week. The Lords kept ten (they voted down twelve on July 25), and the pages read on the act itself mention no three-day rule. He told the Commons on August 6 that their changes had 'invalidated the principle of the bill'."
+    },
+    {
+     "claim": "Context: Lord Londonderry 'said that a door-keeper's work was \"neither cheerless nor dull\"'",
+     "result": "error",
+     "source": "https://api.parliament.uk/historic-hansard/lords/1842/jun/24/mines-and-collieries",
+     "note": "Neither the words nor the speaker is right. Hansard, June 24, 1842, prints them in a footnote: the written answer of the COAL OWNERS of Northumberland and Durham, whom he spoke for and whose answers he pressed on the Lords. The words are 'neither cheerless, dull, nor stupifying'. FIX: 'Lord Londonderry, who owned coal mines, fought the bill in the House of Lords. He laid before it the mine owners' own answer, that a door-keeper's work was \"neither cheerless, dull, nor stupifying.\"' Mend F38 and R2 too."
+    },
+    {
+     "claim": "Context: women resented it, and some worked on dressed as men",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pit_brow_women",
+     "note": "'Greatly resented in south-west Lancashire'; for several years, with some employers' quiet consent."
+    }
+   ]
+  },
+  "1a25d1d39f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the ages of the people living there",
+     "result": "ok",
+     "source": "https://ar5iv.labs.arxiv.org/html/1503.02853",
+     "note": "Neison, read January 15, 1844: 'no two districts or places are under the same distribution of population as to ages', so the average age of those who die 'cannot be taken as a test of the value of life'. Read as quoted by Keiding and Clayton; his own paper (Journal of the Statistical Society, volume 7, pages 40 to 68) would not open."
+    },
+    {
+     "claim": "Wrong: causes of the deaths; pay; number in each house",
+     "result": "ok",
+     "source": "https://ar5iv.labs.arxiv.org/html/1503.02853",
+     "note": "None is in the account of his argument."
+    },
+    {
+     "claim": "17 in Manchester and 38 in Rutland",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/65090/pg65090-images.html",
+     "note": "Read in the report: gentry 38 and 52, tradesmen 20 and 41, laborers and families 17 and 38."
+    },
+    {
+     "claim": "The average took in every baby who died",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/65090/pg65090-images.html",
+     "note": "The report does not say so outright, but it draws the averages from all registered deaths and counts 2,649 of 4,629 as under five."
+    },
+    {
+     "claim": "Neison worked out risks for insurance companies",
+     "result": "ok",
+     "source": "https://ar5iv.labs.arxiv.org/html/1503.02853",
+     "note": "An actuary."
+    },
+    {
+     "claim": "Context: more than half of the laborers' children in Manchester died before five",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/65090/pg65090-images.html",
+     "note": "'More than 57 per cent.'"
+    },
+    {
+     "claim": "Context: Farr's tables gave a newborn in Liverpool only about 25 years",
+     "result": "error",
+     "source": "https://wellcomelibrary.org/moh/report/b18252709/47",
+     "note": "Farr's table for 1841, in the Registrar General's fifth report, gave 26 (London 37, Surrey 45), as a London medical officer's report repeats. FIX: 'only 26 years'. Mend F42."
+    },
+    {
+     "claim": "Context: pay in Lancashire at least double Rutland's",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/65090/pg65090-images.html",
+     "note": "'At least double', in the report's own words."
+    }
+   ]
+  },
+  "215fb3beac": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a little more",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:cup:jechis:v:58:y:1998:i:03:p:625-658_02",
+     "note": "Feinstein's own abstract: the standard of living of the average working-class family 'improved by less than 15 percent between the 1780s and 1850s'."
+    },
+    {
+     "claim": "Wrong: half as much; a little less; twice as much",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:cup:jechis:v:58:y:1998:i:03:p:625-658_02",
+     "note": "All shut out by that sentence. His table itself would not open."
+    },
+    {
+     "claim": "He allowed for lost work, children and the cost of town life; one of the gloomiest counts",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:cup:jechis:v:58:y:1998:i:03:p:625-658_02",
+     "note": "Unemployment, dependants, 'the costs of urbanization'. The paper is called 'Pessimism Perpetuated'."
+    },
+    {
+     "claim": "Before 1760 pay fell when numbers grew by more than about four in every thousand a year",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:cpr:ceprdp:15174",
+     "note": "NOT Lee's or Wrigley and Schofield's: Nicholas Crafts and Terence Mills (2020), 0.4 percent a year before 1760 and 1.5 percent after, for England from 1570. It is a modern estimate: 'by two historians' reckoning' would be better in the stem."
+    },
+    {
+     "claim": "England's people doubled between 1801 and 1851",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demographic_history_of_England",
+     "note": "8,287,907 to 16,738,495."
+    },
+    {
+     "claim": "Context: never before had England fed so many more without a fall",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:cpr:ceprdp:15174",
+     "note": "The model agrees: the same growth before 1760 would have been 'catastrophic' for pay."
+    },
+    {
+     "claim": "Context: Allen, pay bought more than twice as much in 1900 as in 1840",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Engels%27_pause",
+     "note": "Up 123 percent."
+    },
+    {
+     "claim": "Context: a girl born in 1841, 42 years; around 1900, 48",
+     "result": "ok",
+     "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/articles/mortalityinenglandandwales/2012-12-17",
+     "note": "The Office for National Statistics: 40 and 42 in 1841, 44 and 48 by 1900."
+    },
+    {
+     "claim": "Context: von Mises",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA21.html",
+     "note": "'The factory owners did not have the power to compel anybody to take a factory job'; the pay was 'much more than these paupers could earn in any other field open to them'. The draft gives his sense without quotation marks, fairly."
+    }
+   ]
+  },
+  "7cf4d31d26": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the local taxpayers of Ireland",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/56727/pg56727-images.html",
+     "note": "Trevelyan: the ratepayers 'have to bear the whole burden of their own poor'. RTE and Wikipedia agree. In 1849 a levy on Ireland's better-off districts helped the poorest: still Irish taxpayers."
+    },
+    {
+     "claim": "Wrong: the charities and churches of England",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/British_Relief_Association",
+     "note": "The British Relief Association went on feeding schoolchildren in the west until its money ran out in July 1848 (search extracts), so 'Who had to feed' leaves this a little open. FIX: 'Whom did the law make pay to feed Ireland's poor from then on?'"
+    },
+    {
+     "claim": "Wrong: churches and priests of Ireland; merchants who sold grain",
+     "result": "ok",
+     "source": "https://www.rte.ie/history/famine-ireland/2020/0810/1158380-this-land-of-sorrows-the-poor-law-extension-act-1847",
+     "note": "Neither had the duty."
+    },
+    {
+     "claim": "Blight from 1845; about a million dead",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/irelands-great-famine/",
+     "note": "About a million, one in eight; the range is 775,000 to 1.5 million."
+    },
+    {
+     "claim": "Three million a day in July 1847; fewer died",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/56727/pg56727-images.html",
+     "note": "3,020,712 rations. O Grada: 'Mortality seemed to fall while they operated.'"
+    },
+    {
+     "claim": "'The famine was stayed'; the last kitchens closed that September; nearly a third unspent",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/56727/pg56727-images.html",
+     "note": "55 unions stopped on August 15, the rest 'entirely ceased on the 12th September'. 1,557,212 of 2,200,000 pounds spent, so 29 percent was left."
+    },
+    {
+     "claim": "Context: 'the grandest attempt ever made to grapple with famine over a whole country'",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/56727/pg56727-images.html",
+     "note": "Word for word, and about the soup kitchens."
+    },
+    {
+     "claim": "Context: landlords owed much of the tax and drove tenants out",
+     "result": "ok",
+     "source": "https://www.rte.ie/history/famine-ireland/2020/0810/1158380-this-land-of-sorrows-the-poor-law-extension-act-1847",
+     "note": "They paid the whole rate on holdings worth 4 pounds or less; evictions rose sharply after 1847."
+    },
+    {
+     "claim": "Context: Peel's cornmeal and the Corn Laws",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+     "note": "100,000 pounds' worth, November 1845; repeal in June 1846."
+    },
+    {
+     "claim": "Context: grain left all through; in 1847 over four times as much came in",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+     "note": "O Grada (1999), page 123, in thousands of quarters: 970 out and 4,519 in for 1847, which is 4.7 times. In 1845 and 1846 more went out than came in."
+    },
+    {
+     "claim": "Context: at least another million left",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "COUNT: ok 4, error 3, uncertain 3. NO KEY FAILS. The errors are a clause each. The economics was taken as settled; only its facts were checked. THREE ERRORS: (1) Arkwright: one patent fell in 1785, the second, of 1775; the first had run out in 1783. (2) The mines: 'neither cheerless nor dull' is not Londonderry's: Hansard prints 'neither cheerless, dull, nor stupifying' as the coal owners' written answer, which he put before the Lords; and Sarah said 'when I've light'. (3) Farr's Liverpool is 26 years, not 25. THREE UNCERTAIN: the night of the three frames rests on one modern site that names no newspaper (Felkin's 3,000 frames is the stronger story); the yeomen were by the list of 1842 only about 29 percent publicans and shopkeepers, so 'shopkeepers and tradesmen' is safer; and 'Who had to feed' should be 'Whom did the law make pay'. In the mines question add 'in all', since two wrong choices are true in part. SETTLED: thirteen became ten in the Commons, by Ashley's own motion on June 22, 1842, after a bargain with the mining districts. The four in a thousand is Crafts and Mills (2020). Passengers earned nearly double what goods did (Lardner, 1836), beside Smiles. The Manchester yeomanry had no farmers (Wikipedia, Yeomanry Cavalry). Macaulay's speech holds none of the three wrong choices. RESERVE R1 (Bristol's clock): FACTS CLEAR AND USABLE. The Exchange clock of 1822 was given a second minute hand for London time; the year is not known, so give none. Great Western trains ran on London time from November 1840 and reached Bristol by 1841; the city changed in September 1852; the law is of August 2, 1880. Bristol is put at 10 or 11 minutes behind: keep 'about ten'. That passengers missed trains is said by later pages only (Londonist). Wrong choices: no page has the clock set ten minutes fast, its bell rung twice at noon, or the clock stopped. Sources: https://en.wikipedia.org/wiki/Railway_time ; https://en.wikipedia.org/wiki/The_Exchange,_Bristol . RESERVE R3 (Boulton's third): KEY CLEAR (Smiles, chapter 13: a third of the fuel saved, two-thirds left to the owners), BUT TWO MENDS. 'A share of the mine itself' must go: the National Archives says that the firm took shares in several Cornish mines, 'sometimes as payment for engines' (a fortieth of Wheal Chance in 1780). Use 'A fee for each miner who worked there'. And the owners did pay for the engines, which 'were their property', so say: 'The mines paid for the parts and the building. What did he ask them to pay each year besides?' 'A tenth of the copper they dug' is in no source. 'A fee for each day it ran' is false but near: a locked counter recorded the strokes, and some mines agreed on a fixed yearly sum (700 pounds at Chacewater). R2 needs the owners' true words (above). R4 must say the patent of 1775; the words 'as obscure as the nature of the case would admit' are in the Dictionary of National Biography. NOT OPENED: Neison's own paper; Feinstein's table; Hansard's page of the division of May 3, 1842; a table of the railway's receipts by kind; the newspaper behind the night of the three frames; the Northern Star's list itself (read only through two men who counted it, whose counts differ in kind). FACT SHEET TO MEND: F12 (one patent, 1775), F25 (the list), F35 ('when I've light'), F38 (whose words, and who changed thirteen to ten), F42 (26, not 25)."
+}

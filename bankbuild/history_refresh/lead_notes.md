@@ -465,3 +465,8 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   certain, the ships and 'one thing' are not. Bolivar asked for the letter to be TORN UP. The rebels of 1791:
   add the three free days a week to the context. San Martin's prince for Peru (R1), without 'to win
   recognition', is a fair eleventh if the judge agrees.
+- `the-industrial-revolution`, after the fact-check: take its mends (one patent fell in 1785, the second; the mine
+  owners' own words, 'neither cheerless, dull, nor stupifying', laid before the Lords by Londonderry; 'when I've
+  light'; Farr's 26; 'in all' in the mines question; 'Whom did the law make pay' for Ireland; 'Local
+  shopkeepers and tradesmen' at Peterloo). The three frames are told 'by one account', or built on Felkin's
+  3,000 frames, as the judge finds better. R1 (Bristol's second minute hand) is usable, and good.
