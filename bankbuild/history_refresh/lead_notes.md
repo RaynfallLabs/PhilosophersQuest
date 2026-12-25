@@ -339,3 +339,7 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   asked for a country for the Native nations and dropped it. Card: Tippecanoe, Perry, Jackson's broken
   promise to the free Black soldiers, Jackson's own slaves, how a tariff raises the price of home-made cloth.
 - FOR THE TIER 4 AUDIT: the Eighth Amendment and due process are asked nowhere in the bank.
+- `the-trail-of-tears`: add the Choctaw (R1, Tocqueville at Memphis) as an eleventh if the fact-check
+  passes it, and take the Choctaw out of the Removal Act question's context. Ross's 15,665 names belong to
+  the protest of 1838; the scope line in units.json mixes it with the earlier one. The dead: Butler's
+  estimate of about 4,000, with the range, wherever the number stands.
