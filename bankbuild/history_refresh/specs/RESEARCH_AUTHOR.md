@@ -157,8 +157,10 @@ question sentence at the end, ending in "?". BC and AD.
   the fact that surprises.
 - An answer picked from grammar, length or wording alone.
 
-**What the judge sends back most (measured over the first 65 units; about a third
-of all drafts).** Fix these before you hand in:
+**What the judge sends back most.** Over the first 62 units judged, 205 of 584
+questions (35%) went back, and two thirds of the medium and high findings were
+tells: the answer could be picked without the history. Fix these before you hand
+in:
 1. GUESSABLE: a bright kid with no history picks the key because it is what
    common sense says next (the mob killed him; the prince needed the khan's
    leave; the small army had guns; the hostages were the wife and the heir).
