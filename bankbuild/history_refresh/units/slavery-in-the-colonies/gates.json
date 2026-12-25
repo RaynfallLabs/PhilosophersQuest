@@ -8,10 +8,8 @@
    "info": [],
    "flag": []
   },
-  "ce86923bb9": {
-   "fail": [
-    "stem_answer_overlap: stem_answer_overlap: answer reuses 2/3 (67%) distinctive stem tokens — telegraphing. Shared: ['slave', 'whether']"
-   ],
+  "4d87431b1f": {
+   "fail": [],
    "warn": [],
    "info": [],
    "flag": []
@@ -32,13 +30,11 @@
   },
   "829594f035": {
    "fail": [],
-   "warn": [
-    "answer_collision: Answer collides with 1 other question(s); top match idx=376 jaccard=1.00"
-   ],
+   "warn": [],
    "info": [],
    "flag": []
   },
-  "83b733537c": {
+  "eef02dded4": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -62,12 +58,12 @@
    "info": [],
    "flag": []
   },
-  "dfaf723264": {
+  "7a2ef13332": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   }
  },
- "n_fail": 1
+ "n_fail": 0
 }

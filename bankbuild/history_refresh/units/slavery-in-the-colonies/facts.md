@@ -26,7 +26,7 @@ F11. In 1703 more than 42 percent of New York City's households held slaves. The
 F12. New York's law of 1799 freed only children born later, after years of service; a law of 1817 freed the rest on July 4, 1827. (S) https://history.nycourts.gov/when-did-slavery-end-in-new-york/ ; https://en.wikipedia.org/wiki/New_York_Manumission_Society
 F13. The Stono Rebellion, Sunday, September 9, 1739. About twenty enslaved men led by one called Jemmy broke into Hutchenson's warehouse near the Stono River, South Carolina, killed two men and took guns and powder. They marched "calling out Liberty", with colors flying and "two Drums beating"; their number grew to more than sixty, and some said a hundred. Armed planters caught them the same day. This account of 1739 (often credited to James Oglethorpe; the author is not certain) puts the dead at about forty enslaved people and twenty white people; other counts run higher. https://latinamericanstudies.org/slavery/stono.htm ; https://grokipedia.com/page/Stono_Rebellion ; https://en.wikipedia.org/wiki/Stono_Rebellion
 F14. They were making for St. Augustine in Spanish Florida. The king of Spain's proclamation there "promised Protection and Freedom to all Negroes Slaves that would resort thither." https://latinamericanstudies.org/slavery/stono.htm ; https://grokipedia.com/page/Stono_Rebellion
-F15. Fort Mose, two miles north of St. Augustine: Governor Manuel de Montiano set it up in 1738 for runaways, about 100 people at its peak. They became Catholics, and the men served in the militia. Their captain, Francisco Menendez, was born in the Gambia region, sold into Carolina, and had escaped. The militia fought Oglethorpe's force in 1740. When Spain gave up Florida in 1763 the people went to Cuba. https://en.wikipedia.org/wiki/Fort_Mose
+F15. Fort Mose, two miles north of St. Augustine: Governor Manuel de Montiano set it up in 1738 for runaways, about 100 people at its peak. They became Catholics, and the men served in the militia. Their captain, Francisco Menéndez, was born in the Gambia region, sold into Carolina, and had escaped. The militia fought Oglethorpe's force in 1740. When Spain gave up Florida in 1763 the people went to Cuba. https://en.wikipedia.org/wiki/Fort_Mose
 F16. FLAGGED, WHAT THE ACT OF 1740 FORBADE. South Carolina's act of May 10, 1740, section 45, set a fine of 100 pounds for anyone who taught a slave "to write" or used a slave as a scribe, because it "may be attended with great inconveniences". It says nothing against reading. (The code's text at encyclopedia.com has writing only; G and W's page on the act agree. Some summaries, G's Stono page among them, say "read or write": wrong.) South Carolina made teaching slaves to read a crime in 1834. https://www.encyclopedia.com/law/encyclopedias-almanacs-transcripts-and-maps/south-carolina-slave-code ; https://grokipedia.com/page/Negro_Act_of_1740 ; https://en.wikipedia.org/wiki/Negro_Act_of_1740 ; https://en.wikipedia.org/wiki/Education_during_the_slave_period_in_the_United_States ; https://dlas.uncg.edu/petitions/petition/11383503/
 F17. The same act banned the "using and keeping of drums, horns, or other loud instruments" that could give signals, and a slave needed a ticket to leave the plantation. White men had to serve in the patrols: South Carolina's went back to 1704, Virginia's to 1727. Patrols stopped people on the roads to see their passes and searched cabins. A slave who could write could forge a pass (the Zinn Education Project gives this as the fear; the act itself says only "great inconveniences"). https://www.encyclopedia.com/law/encyclopedias-almanacs-transcripts-and-maps/south-carolina-slave-code ; https://grokipedia.com/page/Slave_patrol ; https://www.zinnedproject.org/news/tdih/south-carolina-negro-act-passed/
 F18. Alexander Garden, a minister in Charleston, had a school for Black children by 1743 (the South Carolina Encyclopedia says 1742). He bought two enslaved boys with church money and trained them to teach others to read the Scriptures. (S) https://www.scencyclopedia.org/sce/entries/garden-alexander-2/ ; https://en.wikipedia.org/wiki/Alexander_Garden_(priest)
@@ -70,7 +70,7 @@ F38. The number of slaves rose from about 1.19 million in 1810 to about 3.95 mil
 | New York; the African Burial Ground | Q3 |
 | Stono; Spanish Florida; Fort Mose | Q4 (Mose in its context; reserve R6) |
 | The Negro Act of 1740: writing, drums; patrols | Q5 |
-| Work and skill; music, families and faith | Q6 and its context; Q3's context (city work); Q5's (the reading school); reserve R2 (rice) |
+| Work and skill; music, families and faith | Q6 and its context; Q3's context (city work); Q5's (the reading school); reserve R2 (rice); F21 (rice country families, the Gullah) for the card |
 | Phillis Wheatley and the eighteen men | Q7 |
 | Germantown, 1688; Woolman and Benezet | Q8 |
 | Pennsylvania, 1780 | Q9 |
@@ -78,9 +78,43 @@ F38. The number of slaves rose from about 1.19 million in 1810 to about 3.95 mil
 | The ban of 1808 | Q10 |
 
 ## Reserve questions (not in draft.json)
-- R1 (ideas, F31, F32): "Nathaniel Jennison beat Quock Walker with a whip handle's force in 1781 ..." is not sourced; use this: "Nathaniel Jennison of Massachusetts said that Quock Walker was his slave, and in 1781 he beat Walker for leaving him. The state put Jennison on trial for it. Its lawmakers had never passed a law against slavery. What did Chief Justice William Cushing tell the jury in 1783?" The state's constitution had ruled slavery out / Slavery would stand until the lawmakers ended it / An owner could hold a slave but not beat him / Walker had to pay for his freedom first. Key: the first. (T1's Freeman context quotes the constitution's words, so it is held back.)
+- R1 (ideas, F31, F32): "Nathaniel Jennison of Massachusetts said that Quock Walker was his slave, and in 1781 he beat Walker for leaving him. The state put Jennison on trial for it. Its lawmakers had never passed a law against slavery. What did Chief Justice William Cushing tell the jury in 1783?" The state's constitution had ruled slavery out / Slavery would stand until the lawmakers ended it / An owner could hold a slave but not beat him / Walker had to pay for his freedom first. Key: the first. (T1's Freeman context quotes the constitution's words, so it is held back.)
 - R2 (life, F21): "Rice planters in the South Carolina low country gave each enslaved person a set piece of work for the day, called a task. Some finished in the afternoon. What could they do with the rest of the day?" Grow crops of their own to eat or sell / Work for wages at another plantation / Go into Charleston without a ticket / Study with a minister to be baptized. Key: the first.
 - R3 (ideas, F5): "Virginia's House of Burgesses passed a law in 1667 which said that baptism did not make a slave free. The burgesses gave their reason in the law. What did they say it would lead slaveholders to do?" Let more of their slaves become Christians / Buy more slaves and fewer servants / Free their slaves of their own accord / Keep ministers off their plantations. Key: the first.
 - R4 (ideas, F6): "Virginia's burgesses passed an act in 1705 that told heirs, widows and courts what kind of property a slave was. Slaves were to be treated in law like something else that a planter owned. What was it?" His land / His cattle / His furniture / His ships. Key: His land.
 - R5 (people, F30): "Prince Hall and seven other Black men asked the Massachusetts legislature for freedom in January 1777. One thing, they wrote, 'pleads stronger than a thousand arguments' for them. What was it?" America's reasons for fighting Britain / The words of the Ten Commandments / Their own service in the army / The laws of England. Key: the first. (A bright child may guess it from the year.)
-- R6 (people, F15): "Francisco Menendez had escaped from slavery in Carolina and became captain of Fort Mose, a town of free Black people in Spanish Florida, in 1738. What did Spain ask of the runaways in return for freedom?" To become Catholics and serve in the militia / To work seven years in the king's mines / To go back and bring out others / To give up their guns and farm. Key: the first.
+- R6 (people, F15): "Francisco Menéndez had escaped from slavery in Carolina and became captain of Fort Mose, a town of free Black people in Spanish Florida, in 1738. What did Spain ask of the runaways in return for freedom?" To become Catholics and serve in the militia / To work seven years in the king's mines / To go back and bring out others / To give up their guns and farm. Key: the first.
+
+## Self-check
+(a) What a bright 12-year-old who knows no history would guess from the stem alone, the key covered. (b) Wrong
+choices that the stem's own words rule out. (c) What the key has that no wrong choice has.
+
+| Q | Key | (a) The guess | (b) Ruled out | (c) The key alone has |
+|---|---|---|---|---|
+| 1 John Punch | To serve his master for the rest of his life | Something harsher than four years: sold away, or ten more years. The key is a likely second guess | None: all four are harsher than what the other two got | Nothing: two choices begin "To serve his master" and two send him elsewhere |
+| 2 the law of 1662 | Whether its mother was free | The skin, or the father, since the stem speaks of Englishmen | None: each would settle the doubt | Nothing: mother and father are a matched pair, and the stem names both parents |
+| 3 the city | New York | Charleston, because slavery sounds Southern | None by its words: all four were large colonial cities | Nothing: four cities. The key is a place, but the place is the surprise |
+| 4 where the march was going | Spanish Florida | Quaker Pennsylvania, or the Cherokee country | None: the stem gives no direction | Nothing: four lands, each with its people's name |
+| 5 the skill | Writing | Shooting, after a rising, or reading | None | Nothing: four skills, and reading is its near twin |
+| 6 the banjo | Slaves had brought it from Africa | Scottish settlers, or slaves in Virginia, since the stem names Virginia twice | None | "Africa", but another choice also has slaves, and three of the four say that it was brought over |
+| 7 the name Phillis | From the ship that had carried her | A daughter who had died | None | Nothing: two choices about her sale and voyage, two about other people |
+| 8 the yearly meeting | It declined to judge the matter | It told Quakers to free their slaves, or it put the four men out | None | It is the one choice in which the meeting takes no step; that is the surprise, and it is the shortest by one word |
+| 9 the people on the lists | It left them slaves for life | It freed them at 28, or after seven years | None: a list would serve all four | Nothing: two choices begin "It left them slaves" and two "It freed them" |
+| 10 the Africans aboard | Each state was to decide for itself | Free, or carried home to Africa | None | It names the states, but the United States stands beside it. It is the one choice that puts off the answer |
+
+Each wrong choice was then read back into the stem as if it were true, and the rest of the stem still made sense
+with it. In Q9 a law that freed people at 28 would have freed the older ones at once; a child could still believe it.
+
+Turned round by this check.
+- Q2 first asked it with "slave" in the last sentence and in the key; the gate caught it. The English custom (the
+  father) had stood in the stem, which made the mother its plain opposite. It is in the context now.
+- Q5's choices were "How to write" and so on; a Tier 2 unit has that answer, so the words are changed. The need
+  for a written ticket had stood in the stem, and it gave the key away.
+- Q6 first described a gourd with strings and asked for the instrument's name, which a child can see. The banjo is in
+  the stem, and the key is where Jefferson said that it came from. The three European homes that first stood beside
+  the key left it the only one of its kind.
+- Q7 first asked what the eighteen men had signed to, and any child guesses that. It is in the stem.
+- Q8's stem told how the paper went from one meeting up to the next, which hinted that no one would decide.
+- Q10 first asked why the number of slaves kept growing after 1808 (births), which common sense gives; that is in the
+  context. The quarrel in Congress stood in the stem and hinted at a bargain; it is in the context too. A choice in
+  which someone sells the Africans stands beside the key, so the key is not the only hard one.
