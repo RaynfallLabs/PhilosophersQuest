@@ -41,21 +41,16 @@
    "flag": []
   },
   "c32308c79f": {
-   "fail": [
-    "singular they in context"
-   ],
+   "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "f6253df875": {
-   "fail": [
-    "stem_answer_overlap: stem_answer_overlap: answer reuses 2/3 (67%) distinctive stem tokens — telegraphing. Shared: ['genghis', 'khan']",
-    "the stem leaks the answer: ('genghis', 'khan')"
-   ],
+  "4fb2f83041": {
+   "fail": [],
    "warn": [],
    "info": [
-    "voice: long(82>70)"
+    "voice: long(78>70)"
    ],
    "flag": []
   },
@@ -80,5 +75,5 @@
    "flag": []
   }
  },
- "n_fail": 3
+ "n_fail": 0
 }

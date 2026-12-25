@@ -1,0 +1,125 @@
+{
+ "unit": "the-church-and-the-kings",
+ "questions": {
+  "8149731a97": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: Gregory VII and Henry IV had quarreled over who could choose bishops", "result": "ok", "source": "https://grokipedia.com/page/Road_to_Canossa", "note": "'centered on the authority to appoint bishops and other church officials'. Wikipedia (Investiture_Controversy) agrees: Gregory acted after Henry named his own bishop of Milan and 'continued to appoint his own bishops'."},
+    {"claim": "Henry crossed the Alps in the winter of 1077", "result": "ok", "source": "https://en.wikipedia.org/wiki/Road_to_Canossa", "note": "Mid-winter crossing by Mont Cenis; Grokipedia has him setting out in late December 1076; he reached Canossa on January 25, 1077. 'Winter of 1077' is fair."},
+    {"claim": "The pope had cast him out of the Church and told his subjects that they no longer had to obey him", "result": "ok", "source": "https://grokipedia.com/page/Pope_Gregory_VII", "note": "He absolved 'all his subjects' from 'oaths of fealty and allegiance' (1076)."},
+    {"claim": "Three days outside the castle, barefoot and dressed in wool, until Gregory forgave him", "result": "ok", "source": "https://avalon.law.yale.edu/medieval/inv08.asp", "note": "Gregory's own letter: 'with bare feet and clad in wool', 'for three days'."},
+    {"claim": "WRONG CHOICE: who could judge priests", "result": "ok", "source": "https://en.wikipedia.org/wiki/Investiture_Controversy", "note": "Becket's quarrel, not this one; no source names it as the cause in 1076."},
+    {"claim": "WRONG CHOICES: who could call a crusade; who could rule in Rome", "result": "ok", "source": "https://en.wikipedia.org/wiki/Investiture_Controversy", "note": "Neither is named as the cause. Henry's seizure of Rome came later (1084)."},
+    {"claim": "CONTEXT: bishops held great lands and had soldiers of their own", "result": "ok", "source": "https://en.wikipedia.org/wiki/Investiture_Controversy", "note": "The soldiers that the dioceses supplied 'were the main source of the Empire's military might'."},
+    {"claim": "CONTEXT: Henry took Rome with an army in 1084, and Gregory died in exile", "result": "ok", "source": "https://grokipedia.com/page/Pope_Gregory_VII", "note": "City entered in March 1084; Gregory died at Salerno on May 25, 1085. (Henry's men already held the Saint Peter's side of the river in 1083.)"},
+    {"claim": "CONTEXT: in 1122 the Church would choose its bishops and the emperor would give them their lands", "result": "ok", "source": "https://avalon.law.yale.edu/medieval/inv16.asp", "note": "A fair simplification: in Germany the election was held in the emperor's presence and he then gave the lands (regalia) with the lance."}
+   ]
+  },
+  "f4d9e585d3": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "KEY: in the 1300s an accused man proved that he was a churchman by reading aloud from the Bible", "result": "ok", "source": "https://grokipedia.com/page/Benefit_of_clergy", "note": "'presented with a Bible or Gospel book and required to read aloud a Latin verse'; test formalized about 1330, statute 1351. A second source has the reading test replacing dress 'from the fourteenth century' (learningthroughtheages.substack.com). The book was often a psalter, still Bible text."},
+    {"claim": "Henry II wanted churchmen who committed crimes punished in his own courts; Becket said that only the Church could judge them", "result": "ok", "source": "https://grokipedia.com/page/Thomas_Becket", "note": "Also https://en.wikipedia.org/wiki/Benefit_of_clergy."},
+    {"claim": "A Church court could put no one to death", "result": "ok", "source": "https://en.wikipedia.org/wiki/Constitutions_of_Clarendon", "note": "'the spilling of blood was prohibited'; canon 18 of 1215 says the same of clerics' sentences."},
+    {"claim": "Four of Henry's knights killed Becket in 1170, and the king had to give way", "result": "ok", "source": "https://grokipedia.com/page/Thomas_Becket", "note": "December 29, 1170. Henry then gave up the claim over churchmen, with exceptions (treason, forest law): https://en.wikipedia.org/wiki/Benefit_of_clergy."},
+    {"claim": "WRONG CHOICES: swore on a saint's bones; said the Lord's Prayer by heart; preached a sermon", "result": "ok", "source": "https://en.wikipedia.org/wiki/Benefit_of_clergy", "note": "No source gives any of these as the proof of being a churchman. (An oath could clear a man later in the Church court, of guilt, not of his status.)"},
+    {"claim": "CONTEXT: at first he had only to show his shaved crown and his robes", "result": "ok", "source": "https://en.wikipedia.org/wiki/Benefit_of_clergy", "note": "'tonsured and otherwise wear an ecclesiastical dress'."},
+    {"claim": "CONTEXT: 'in time any man who could read escaped the rope the same way'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Benefit_of_clergy", "note": "Too sweeping. The benefit was opened to all who could read in 1351, but it never covered treason, and from 1512 Parliament shut out one crime after another (murder, rape, burglary and more by the late 1500s). Fix: 'and in time any man who could read might escape the rope the same way for many crimes.'"},
+    {"claim": "CONTEXT: one verse of a psalm, the 'neck verse'; some who could not read learned it by heart", "result": "ok", "source": "https://grokipedia.com/page/Benefit_of_clergy", "note": "Psalm 51; 'allowed even illiterate offenders to memorize it by rote'."}
+   ]
+  },
+  "0b5b8e341d": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: he climbed up and threw down the roof tiles", "result": "ok", "source": "https://archive.org/stream/themirrorofperfe00unknuoft/themirrorofperfe00unknuoft_djvu.txt", "note": "Mirror of Perfection, chapter VII, read in translation: he climbed onto the roof with the brothers and began tearing off the tiles."},
+    {"claim": "While he was away, the people of Assisi built the friars a large stone house", "result": "ok", "source": "https://archive.org/stream/themirrorofperfe00unknuoft/themirrorofperfe00unknuoft_djvu.txt", "note": "'a great house builded of stones and mortar', built 'in his absence'. Also https://www.keytoumbria.com/Assisi/Portiuncula.html."},
+    {"claim": "Monks lived on their abbeys' lands; friars worked or begged and preached in the streets of towns", "result": "ok", "source": "https://grokipedia.com/page/Friar", "note": "Also https://grokipedia.com/page/Francis_of_Assisi: 'manual labor or begging for sustenance'; he preached 'in market squares'."},
+    {"claim": "WRONG CHOICES: sold it; gave it to the lepers; turned it into a church", "result": "ok", "source": "https://archive.org/stream/themirrorofperfe00unknuoft/themirrorofperfe00unknuoft_djvu.txt", "note": "None is in the story; the town kept the house and paid for its repairs."},
+    {"claim": "CONTEXT: he stopped only when soldiers told him that the house belonged to the town", "result": "ok", "source": "https://archive.org/stream/themirrorofperfe00unknuoft/themirrorofperfe00unknuoft_djvu.txt", "note": ""},
+    {"claim": "CONTEXT: own nothing at all, not even together", "result": "ok", "source": "https://grokipedia.com/page/Francis_of_Assisi", "note": "'forbade friars from owning property individually or collectively'."},
+    {"claim": "CONTEXT: the rule of 1223 forbids owning a house and taking money, even as pay for work", "result": "ok", "source": "https://sourcebooks.fordham.edu/source/stfran-rule.asp", "note": "'neither house, nor place, nor anything'; for work, what is necessary, 'but not money'."}
+   ]
+  },
+  "1a73d74bad": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: the lowest pictures in some windows show bakers and shoemakers at work", "result": "ok", "source": "https://grokipedia.com/page/Stained_glass_windows_of_Chartres_Cathedral", "note": "Shoemakers in 'bottom panels' (Bay 44), a baker in 'a lower panel' (Bay 140). Also https://en.wikipedia.org/wiki/Chartres_Cathedral ('the lowest two or three panels') and the University of Chicago Press page on Williams, 'Bread, Wine, and Money'."},
+    {"claim": "Fire burned most of the cathedral in 1194", "result": "ok", "source": "https://en.wikipedia.org/wiki/Chartres_Cathedral", "note": "Night of June 10, 1194; crypt, towers and west front survived."},
+    {"claim": "Stone braces outside the walls let the walls be opened for huge windows", "result": "ok", "source": "https://en.wikipedia.org/wiki/Flying_buttress", "note": "Also https://grokipedia.com/page/Chartres_Cathedral."},
+    {"claim": "The glass told Bible stories to people who mostly could not read", "result": "ok", "source": "https://grokipedia.com/page/Chartres_Cathedral", "note": "'a visual catechism for the largely illiterate medieval congregation'."},
+    {"claim": "WRONG CHOICES: monks copying books; soldiers guarding a city wall; travelers crossing the sea", "result": "ok", "source": "https://fr.wikipedia.org/wiki/Vitraux_de_la_cath%C3%A9drale_de_Chartres", "note": "The bay-by-bay list of trades and donors, read as far as the fetch allowed, has none of the three. Sea rescues are in the Saint Nicholas windows as part of his life, not as the lowest pictures. The specialist site on the windows (medievalart.org.uk) is gone, so no panel-by-panel list was seen."},
+    {"claim": "CONTEXT: butchers and moneychangers are there too", "result": "ok", "source": "https://grokipedia.com/page/Stained_glass_windows_of_Chartres_Cathedral", "note": "Butchers Bay 38 or 103; moneychangers Bay 41 and others."},
+    {"claim": "CONTEXT: most historians now doubt that the trades paid, because a window cost far too much", "result": "ok", "source": "https://en.wikipedia.org/wiki/Chartres_Cathedral", "note": "'largely been discounted'; a window cost about as much as a large mansion. Also friendsofchartres.org. Grokipedia still repeats the old view, so the context is right to give both."},
+    {"claim": "CONTEXT: Chartres mostly built in about 25 years; Cologne begun in 1248 and finished in 1880", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cologne_Cathedral", "note": "'largely finished within just twenty-five years' (Wikipedia, Chartres_Cathedral)."}
+   ]
+  },
+  "2ec452b432": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "KEY: his own students fined him", "result": "ok", "source": "https://historyofeducation.org.uk/puncta-for-professors-the-university-of-bologna-and-its-fining-system/", "note": "The fines were set and taken by the students' guilds through their elected rectors, who were students. Rashdall (archive.org) and Haskins (Gutenberg 63574) agree."},
+    {"claim": "STEM: 'In the 1200s' a professor had to begin when the bell stopped for morning mass, was fined if late, and could not run over", "result": "error", "source": "https://gutenberg.org/files/63574/63574-h/63574-h.htm", "note": "The date is a century too early for the evidence. Haskins takes the bell rule from the statutes of 1317, and Rashdall cites it (Stat. p. 105) from the collected statutes of 1317 to 1432. The statutes of 1252 survive and were read here in full translation (https://www.law.berkeley.edu/wp-content/uploads/archive/2022/08/Statutes-of-the-University-of-Bologna-Law-School-1.pdf): they fine a professor for falling behind in his course and say nothing of a bell, of lateness or of running over. The article in the fact sheet (F19) gives no year for the bell rule. FIX: 'In the 1300s a professor of law there had to begin...'. Or keep the 1200s with the rule of 1252: he left 25 pounds with a money changer each September and lost part of it each time he fell behind in his course. Mend F19 too."},
+    {"claim": "The bell: he had to begin as soon as it stopped ringing for morning mass", "result": "ok", "source": "https://archive.org/stream/universitiesofeu01unse/universitiesofeu01unse_djvu.txt", "note": "Rashdall's footnote: 'post pulsationem dicte campane', after the ringing of the bell; fine 20 solidi. He could start earlier if he chose. He had to stop at the bell for tierce."},
+    {"claim": "Bologna had one of the first universities in Europe", "result": "ok", "source": "https://grokipedia.com/page/University_of_Bologna", "note": ""},
+    {"claim": "WRONG CHOICES: the bishop; the other professors; the city's council", "result": "ok", "source": "https://en.wikipedia.org/wiki/University_of_Bologna", "note": "None of them made or took these fines. The city later paid the salaries, but the fines under this rule stayed the students'."},
+    {"claim": "CONTEXT: students joined in guilds; at first they hired the professors and paid them", "result": "ok", "source": "https://en.wikipedia.org/wiki/University_of_Bologna", "note": ""},
+    {"claim": "CONTEXT: money on deposit each September to pay for his fines", "result": "ok", "source": "https://www.law.berkeley.edu/wp-content/uploads/archive/2022/08/Statutes-of-the-University-of-Bologna-Law-School-1.pdf", "note": "Statute V of 1252: 25 pounds, 15 days before Michaelmas (September 29). It covered fines for falling behind in the course."},
+    {"claim": "CONTEXT: chosen students reported him if he broke a rule", "result": "ok", "source": "https://historyofeducation.org.uk/puncta-for-professors-the-university-of-bologna-and-its-fining-system/", "note": "From 1317, which also fits the 1300s."}
+   ]
+  },
+  "be305fd810": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: the story comes from a German monk's book of miracle tales", "result": "ok", "source": "https://en.wikipedia.org/wiki/Caesarius_of_Heisterbach", "note": "Dialogue on Miracles, 746 miracle stories, about 1219 to 1223. Also https://grokipedia.com/page/Massacre_at_B%C3%A9ziers: no source of 1209 has the words."},
+    {"claim": "Innocent III sent crusaders; they broke into Béziers in July 1209 and killed thousands, Cathars and Catholics alike", "result": "ok", "source": "https://grokipedia.com/page/Massacre_at_B%C3%A9ziers", "note": "July 22, 1209; modern estimates 5,000 to 10,000 dead."},
+    {"claim": "QUOTATION: 'Kill them all, for the Lord knows his own'", "result": "ok", "source": "https://en.wikipedia.org/wiki/Massacre_at_B%C3%A9ziers", "note": "Fair English for 'Caedite eos. Novit enim Dominus qui sunt eius', and the stem gives it as a story."},
+    {"claim": "WRONG CHOICES: a Cathar's letter; the envoy's own report; a French play of the 1800s", "result": "ok", "source": "https://en.wikipedia.org/wiki/Massacre_at_B%C3%A9ziers", "note": "The envoy's letter of August 1209 survives and does not have the words."},
+    {"claim": "CONTEXT: he wrote ten years or more later, was not there, and says 'is said'", "result": "ok", "source": "https://grokipedia.com/page/Massacre_at_B%C3%A9ziers", "note": "Second-hand reports; the abbot 'is said to have replied' (Wikipedia)."},
+    {"claim": "CONTEXT: Arnaud Amalric wrote that they had spared no one, young or old, and killed almost 20,000", "result": "ok", "source": "https://en.wikipedia.org/wiki/Massacre_at_B%C3%A9ziers", "note": "'spared no one, irrespective of rank, sex or age', 'almost 20,000 people'."},
+    {"claim": "CONTEXT: historians think that number too high, but the killing is not in doubt", "result": "ok", "source": "https://en.wikipedia.org/wiki/Massacre_at_B%C3%A9ziers", "note": "Tyerman: the true figure 'was almost certainly far less'. Neither softened nor sharpened."}
+   ]
+  },
+  "62a544f534": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: he could give the judges a list of his enemies", "result": "ok", "source": "https://en.wikipedia.org/wiki/Medieval_Inquisition", "note": "He could name those with 'mortal hatred' of him. Lea, volume I, chapter XI (bibliotecapleyades.net) says there was 'no method of defence save disabling the witnesses'."},
+    {"claim": "Gregory IX began in 1231 to send out judges of his own, most of them friars", "result": "ok", "source": "https://grokipedia.com/page/Medieval_Inquisition", "note": ""},
+    {"claim": "He had hardly any way to defend himself", "result": "ok", "source": "https://www.bibliotecapleyades.net/vatican/inquisition/Chapter11.htm", "note": "Lea. Grokipedia says that counsel was allowed 'though limited'; Lea doubts that it ever appeared. 'Hardly any' covers both, and counsel is not among the choices."},
+    {"claim": "WRONG CHOICE: ask for a jury of his neighbors", "result": "ok", "source": "https://www.bibliotecapleyades.net/vatican/inquisition/Chapter11.htm", "note": "No such right in the sources."},
+    {"claim": "WRONG CHOICE: hold a hot iron to prove his faith", "result": "ok", "source": "https://en.wikisource.org/wiki/A_History_of_the_Inquisition_of_the_Middle_Ages/Volume_I/Chapter_IX", "note": "The council of 1215 had barred ordeals. A bishop's court at Strasbourg did use the ordeal on suspected heretics in 1212 (https://en.wikipedia.org/wiki/German_Inquisition), before this court existed. Schaff's '1215' tale of Conrad of Marburg and the hot iron is misdated and unsupported elsewhere."},
+    {"claim": "WRONG CHOICE: call for a trial by combat", "result": "ok", "source": "https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran", "note": "Not part of the Inquisition's procedure in any source read; canon 18 kept clerics away from duels and ordeals."},
+    {"claim": "CONTEXT: he was not told who had accused him; an accuser on the list no longer counted", "result": "ok", "source": "https://en.wikipedia.org/wiki/Medieval_Inquisition", "note": "Also Grokipedia: 'omitting witness identities'."},
+    {"claim": "CONTEXT: most of the guilty wore yellow crosses, went on pilgrimage or went to prison", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bernard_Gui", "note": "Gui's 636: 307 imprisoned, 143 crosses, 9 pilgrimages; no more than 45 executed."},
+    {"claim": "CONTEXT: those who would not give way were handed to the ruler's officers, who burned them", "result": "ok", "source": "https://grokipedia.com/page/Medieval_Inquisition", "note": ""}
+   ]
+  },
+  "7a7fa14cd1": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: Pope Innocent IV wrote in 1247 that the charge was false", "result": "ok", "source": "https://grokipedia.com/page/Blood_libel", "note": "July 5, 1247, to the prelates of Germany and France. Also https://www.jewishencyclopedia.com/articles/3408-blood-accusation and https://en.wikipedia.org/wiki/Blood_libel ('falsely charge them')."},
+    {"claim": "William was found dead near Norwich in 1144, and a monk wrote a book that blamed the city's Jews without proof", "result": "ok", "source": "https://grokipedia.com/page/William_of_Norwich", "note": "Thorpe Wood; Thomas of Monmouth, from about 1150; nothing 'substantiate[s] the ritual murder allegation'."},
+    {"claim": "At Fulda townspeople and crusaders killed 34 Jews in 1235", "result": "ok", "source": "https://en.wikipedia.org/wiki/Blood_libel", "note": "Townspeople 'with help from Crusaders', 34. The Jewish Encyclopedia names the crusaders, Grokipedia the residents and '32 to 34'. The stem's wording fits all three."},
+    {"claim": "WRONG CHOICES: Louis IX; Henry III; Bishop Walter of Norwich", "result": "ok", "source": "https://en.wikipedia.org/wiki/Walter_Suffield", "note": "No source has any of them writing against the charge. Walter Suffield was bishop from 1244/45 to 1257. Frederick II, who did clear the Jews (1236), is rightly not a choice."},
+    {"claim": "CONTEXT: the Jews of Germany and France had written to him, and he told the bishops that no one was to harm Jews over this charge", "result": "ok", "source": "https://www.jewishencyclopedia.com/articles/3408-blood-accusation", "note": ""},
+    {"claim": "CONTEXT: later popes said the same, but the killing went on", "result": "ok", "source": "https://grokipedia.com/page/Blood_libel", "note": "Gregory X, 1272."},
+    {"claim": "CONTEXT: Henry III had 19 Jews put to death in 1255 over a boy found dead at Lincoln", "result": "ok", "source": "https://en.wikipedia.org/wiki/Little_Saint_Hugh_of_Lincoln", "note": "Copin and 18 more. Grokipedia's '18' leaves out Copin."},
+    {"claim": "CONTEXT: the Church's council of 1215 ordered Jews to dress so that they could be told apart", "result": "ok", "source": "https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran", "note": "Canon 68; it covered Muslims too."}
+   ]
+  },
+  "ce5574c8f1": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "KEY: the knights agreed to a tax on the whole country", "result": "ok", "source": "https://en.wikipedia.org/wiki/Edict_of_Expulsion", "note": "Knights of the shires called for July 15, 1290; the link with the expulsion 'seems certain', though who proposed it is argued. Grokipedia agrees."},
+    {"claim": "Some three hundred Jews put to death in 1278 and 1279 on the charge of clipping coins", "result": "ok", "source": "https://en.wikipedia.org/wiki/Edward_I_of_England", "note": "'around 300', about a tenth of England's Jews."},
+    {"claim": "In July 1290 he ordered every Jew to leave by the first of November", "result": "ok", "source": "https://grokipedia.com/page/Edict_of_Expulsion", "note": "July 18; All Saints' Day."},
+    {"claim": "WRONG CHOICES: a war against the French; a war to conquer Scotland; a new crusade", "result": "ok", "source": "https://en.wikipedia.org/wiki/Edward_I_of_England", "note": "Edward himself had vowed a crusade in 1287; no source read has the knights of 1290 agreeing to one, or to a war. The fact sheet's war dates (1294, 1296) were not looked up again."},
+    {"claim": "CONTEXT: it raised 110,000 pounds or more and was probably the largest tax of the Middle Ages in England", "result": "ok", "source": "https://en.wikipedia.org/wiki/Edict_of_Expulsion", "note": "116,000 here, 110,000 in the article on Edward."},
+    {"claim": "CONTEXT: 'Edward had already taken so much from the Jews that they had little left to pay'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Edict_of_Expulsion", "note": "Not Edward alone. The crown had already worn the Jews' wealth down by 1275, three years into his reign, and Grokipedia puts heavy levies between 1219 and 1272, under his father, Henry III. Fix: 'Edward and his father had already taken so much from the Jews that they had little left to pay.'"},
+    {"claim": "CONTEXT: two or three thousand people had to go", "result": "ok", "source": "https://grokipedia.com/page/Edict_of_Expulsion", "note": ""},
+    {"claim": "CONTEXT: 'the king kept their houses'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Edward_I_of_England", "note": "He took them, but he did not keep them: he sold them or gave them away (85 grants to courtiers and family). Fix: 'and the king took their houses.'"},
+    {"claim": "CONTEXT: some drowned or were robbed at sea", "result": "ok", "source": "https://en.wikipedia.org/wiki/Edward_I_of_England", "note": "Robbed by pirates or lost in the October storms; the article on the edict also has passengers robbed and murdered."},
+    {"claim": "CONTEXT: Jews were not let back in until the 1650s", "result": "ok", "source": "https://grokipedia.com/page/Edict_of_Expulsion", "note": "1656, under Cromwell."}
+   ]
+  }
+ },
+ "unit_notes": "All nine keys hold. The one error is a date in a stem (the bell rule at Bologna is from the statutes of 1317 and after, not the 1200s); mend F19 with it. The three uncertain points are single phrases in contexts, each with a fix. Britannica and the National Archives' page on 1290 refused the fetch. Most pages were read through WebFetch's summaries with short quotations; the 1252 statutes were read whole."
+}
