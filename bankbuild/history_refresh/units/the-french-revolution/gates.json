@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "7612c1d0a2": {
@@ -19,15 +19,7 @@
     "a bare number answers a \"how much / what percentage\" stem (Wonder Pattern 4: key a named thing, or let the stem build the number)"
    ]
   },
-  "10161b4365": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: long(78>70)"
-   ],
-   "flag": []
-  },
-  "086bc85aef": {
+  "cf9e269fd1": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -41,18 +33,26 @@
    ],
    "flag": []
   },
-  "797d0639b6": {
+  "310235c26e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(80>70)"
+    "voice: too_long(90>85)"
    ],
    "flag": []
   },
-  "3eb21437a8": {
+  "8afd53da91": {
    "fail": [],
    "warn": [],
    "info": [],
+   "flag": []
+  },
+  "684368210e": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(84>70)"
+   ],
    "flag": []
   },
   "7cf8e61b68": {
@@ -69,19 +69,19 @@
    "info": [],
    "flag": []
   },
-  "4b4bcd5300": {
+  "00633bf4c4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(87>85)"
+    "voice: long(83>70)"
    ],
    "flag": []
   },
-  "7f50cfcca8": {
+  "1ec2743a1f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(80>70)"
+    "voice: long(78>70)"
    ],
    "flag": []
   }
