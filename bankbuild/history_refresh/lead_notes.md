@@ -744,3 +744,36 @@ Take every mend in factcheck.json as it is written. Beyond them:
 - LAW AND TRADE: Birmingham's Section 369 and Montgomery's Section 10 ordered owners to separate the races; the card says so with the words of the order.
 - COLVIN died in January 2026: past tense throughout.
 - RESERVES: R1 (Kennedy and the arrests) is the first substitute, R4 (the brief of 1952) the second.
+
+## israel-iran-and-the-middle-east, after the judge
+Take the nine rewrites on the fact-check's mends, and add WHAT IRAQ DID TO ITS JEWS for the eleventh.
+- PARTITION is keyed on what the Arab Higher Committee asked for: the unit had no key that gave the Palestinian Arabs' own demand. Rosen goes to the context.
+- THE NAKBA is keyed on the UN's words about who should be let back. Each people's loss now has a question of its own and a doer. Zurayk goes on the card, if anywhere, with both halves.
+- One sentence says what became of the West Bank, Gaza, Sinai and the Golan after June 1967 (the judge's note to b90f62231a).
+- 'Zionist' and the Oslo Accords stand in stems.
+- HALABJA: the stem says that Washington condemned Iraq.
+- FOR THE CARD: both peoples' losses side by side, with doers; the oil embargo of 1973 in one line; no line that says who is in the right.
+- First substitute: Carter's advisers and the shah.
+
+## the-civil-rights-movement, after the judge
+Take the eight rewrites on the fact-check's mends, and add HOW THE CIVIL RIGHTS ACT GOT THROUGH THE SENATE (Clair Engle's vote) for the eleventh. Open the Senate's own page for the counts.
+- HAMER is keyed on the telephones, from her testimony; the bus of the wrong color goes to the context.
+- MEMPHIS: 'I Am a Man' stands in the stem, and the days of rain are keyed. Clear holidays and injuries against the strikers' demands first.
+- CONNOR: four claims, all his own; 'That his own term had not run out' is the key.
+- DELANO is tied to Dolores Huerta's testimony.
+- LITTLE ROCK: the clause about humiliating a governor goes to the context.
+- FOR THE CARD: the words of the city orders that made owners separate the races; Malcolm X, Medgar Evers and the March on Washington in a clause each, with a source; Colvin in the past tense.
+- First substitute: Kennedy and the arrests.
+
+## america-from-kennedy-to-reagan, after the fact-check and the judge
+Take the ten rewrites on the fact-check's mends, and add NIXON IN CHINA for the eleventh.
+- THE GI BILL: the drafted key is false. Take the judge's question on Hutchins and the college money, once his article or two pages that quote it are opened; Gibson's flight and the tie go on the card, with what the tie was truly over.
+- MEDICARE: take the story of Johnson and the doctors only if a second page or Califano's own words bear it out. If not, keep the drafted stem with the judge's three voices. Both figures for 1990 stay, with Robert Myers's own comparison beside them.
+- ETHEL ROSENBERG is keyed on the message of November 27, 1944. The case of Julius is settled, and hers is left argued over.
+- WATERGATE is keyed on the plan to have the CIA warn the FBI off.
+- ROE: each side speaks once, and Blackmun's sentence is not cut. The clause of 2022 is allowed, once, and no more.
+- OSWALD: the committee of 1979 and the scientists of 1982 stand in the context as the fact-check wrote them. Oswald fired the shots.
+- AUGUST 1971 and VOLCKER: the new money raised the prices, the ceilings made the lines, and stopping the money ended it. Stated as fact.
+- PATCO is keyed on his reason, that government's services have to go on.
+- McCARTHY: what he said of George Marshall may go on the card if a page opens.
+- First substitute: Snow White, mended.

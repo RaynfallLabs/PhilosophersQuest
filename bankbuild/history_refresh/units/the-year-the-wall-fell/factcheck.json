@@ -1,0 +1,183 @@
+{
+ "unit": "the-year-the-wall-fell",
+ "questions": {
+  "54f579f140": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the memorandum said that it was all modeled on American presidential campaigns.",
+     "result": "ok",
+     "source": "https://www.jeffjacoby.com/24170/the-great-pope-who-changed-the-world/",
+     "note": "'It is modeled on American presidential campaigns.' Three separate pages print the passage from George Weigel's Witness to Hope: this one, https://peggynoonan.com/302/ (Wall Street Journal, April 7, 2005) and https://catholicexchange.com/the-papal-election-that-trumped-communism (which names Weigel). The Polish original was looked for in Polish and not found, and Weigel's own page was not opened."
+    },
+    {
+     "claim": "WRONG CHOICES: rock stars, television preachers, Britain's royal family.",
+     "result": "ok",
+     "source": "https://www.jeffjacoby.com/24170/the-great-pope-who-changed-the-world/",
+     "note": "No page that prints the memorandum gives a second model. American television preachers did draw comparison with later popes, but not in this paper."
+    },
+    {
+     "claim": "Who sent it, to whom and when: the party, to schoolteachers, before he came.",
+     "result": "ok",
+     "source": "https://peggynoonan.com/302/",
+     "note": "'the Polish communist apparatus' sent 'a secret directive to schoolteachers', 'Two months before the pope's arrival'. Jacoby: the Communist Party sent it to the teachers. No office or signature is named, and the draft names none."
+    },
+    {
+     "claim": "'The Pope is our enemy'; 'charms everyone, especially journalists'; his sense of humor; 'cheap gestures'; the highlander's hat.",
+     "result": "ok",
+     "source": "https://www.jeffjacoby.com/24170/the-great-pope-who-changed-the-world/",
+     "note": "Letter for letter: 'Due to his uncommon skills and great sense of humor he is dangerous, because he charms everyone, especially journalists. Besides, he goes for cheap gestures in his relations with the crowd; for instance, [he] puts on a highlander's hat, shakes all hands, kisses children, etc.'"
+    },
+    {
+     "claim": "'all means are allowed'; the teachers were to work harder at raising children without God.",
+     "result": "ok",
+     "source": "https://catholicexchange.com/the-papal-election-that-trumped-communism",
+     "note": "'our activities designed to atheize the youth not only cannot diminish but must intensely develop. In this respect, all means are allowed and we cannot afford any sentiments.' The cut changes nothing."
+    },
+    {
+     "claim": "'At his first Mass as pope, in Rome in October 1978, he had told the crowd, \"Do not be afraid.\"'",
+     "result": "error",
+     "source": "https://www.vatican.va/content/john-paul-ii/en/homilies/1978/documents/hf_jp-ii_hom_19781022_inizio-pontificato.html",
+     "note": "The words are right: 'Do not be afraid. Open wide the doors for Christ.' The Mass was not his first as pope: on the morning of October 17, 1978, the day after he was chosen, he said Mass with the cardinals in the Sistine Chapel (https://www.vatican.va/content/john-paul-ii/en/speeches/1978/documents/hf_jp-ii_spe_19781017_primo-radiomessaggio.html, read in a search extract). The Mass of October 22, in St. Peter's Square, opened his reign. MEND: 'At the Mass that opened his reign, in Rome in October 1978, he had told the crowd, \"Do not be afraid.\"'"
+    },
+    {
+     "claim": "Warsaw, June 2, 1979: 'renew the face of the earth, the face of this land'.",
+     "result": "ok",
+     "source": "https://www.vatican.va/content/john-paul-ii/en/homilies/1979/documents/hf_jp-ii_hom_19790602_polonia-varsavia.html",
+     "note": "'Let your Spirit descend. Let your Spirit descend. and renew the face of the earth, the face of this land. Amen.'"
+    },
+    {
+     "claim": "State television was under orders not to show the huge crowds.",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,916846-1,00.html",
+     "note": "TIME, July 2, 1979: 'one cameraman admitted that it was under orders not to show the huge crowds that turned out for the Pope.' It rests on one cameraman, and TIME's word is 'admitted'. If there is room: 'A cameraman admitted that state television was under orders not to show the huge crowds'."
+    },
+    {
+     "claim": "Nine days, June 1979; Solidarity founded the next summer.",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Solidarity_(Polish_trade_union)",
+     "note": "June 2 to 10, 1979; the strike at Gdansk began on August 14, 1980."
+    }
+   ]
+  },
+  "29f3c5135d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Andropov named economic sanctions by the West.",
+     "result": "ok",
+     "source": "https://novayagazeta.ru/articles/2021/12/10/operatsiia-w",
+     "note": "The Russian record, as Novaya Gazeta prints it: if the capitalist countries fell upon the Soviet Union, and they had 'an understanding already, with various kinds of economic and political sanctions', it would be 'very hard' for it. The translation in Wikipedia, after Mark Kramer: 'if the capitalist countries pounce on the Soviet Union, and you know they have already reached agreement on a variety of economic and political sanctions, that will be very burdensome for us.' He says 'economic AND political', so the key gives half of it; it is right as it stands, and 'Economic and political sanctions by the West' would be fuller."
+    },
+    {
+     "claim": "The speaker is Andropov.",
+     "result": "ok",
+     "source": "https://culture.wikireading.ru/h3CMUwa8no",
+     "note": "SETTLED. Three Russian accounts of the minutes give the words to Andropov: this archivist's chapter, Novaya Gazeta and Echo (https://echo.msk.ru/istoriya/o-vvode-voysk-ne-mozhet-byt-i-rechi-pochemu-sssr-ne-poshyol-na-polshu-v-1981-godu/); so does Kramer. One website (https://bukovsky-archive.com/2016/07/09/10-december-1981-pb-%C2%A7-1/) heads the page '?RUSAKOV', with the question mark, at a break between two sheets. The Wilson Center's page and the scan of the Russian typescript at the National Security Archive would not open as text."
+    },
+    {
+     "claim": "'We can't risk such a step.'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Soviet_reaction_to_the_Polish_crisis_of_1980%E2%80%931981",
+     "note": "Letter for letter in Kramer's translation; in Russian, 'My ne mozhem riskovat' ('We cannot take risks')."
+    },
+    {
+     "claim": "WRONG CHOICES: war with Poland's army; strikes in Soviet factories; revolt in the Baltic republics.",
+     "result": "ok",
+     "source": "https://bukovsky-archive.com/2016/07/09/10-december-1981-pb-%C2%A7-1/",
+     "note": "Nobody in the minutes names any of them. Close things: Baibakov speaks of strikes in POLAND's coal mines; Suslov says that troops 'will mean a catastrophe' and that the Poles are against them; Ustinov that the Poles themselves asked that no troops be sent; Gromyko that there can be no sending of troops. None of them says 'war with Poland's army'. Andropov's other worry is the lines through Poland to East Germany, which is not a choice."
+    },
+    {
+     "claim": "CONTEXT: they would hold to this even if Poland fell to Solidarity.",
+     "result": "ok",
+     "source": "https://novayagazeta.ru/articles/2021/12/10/operatsiia-w",
+     "note": "'I don't know how things will turn out in Poland, but even if Poland falls under the control of Solidarity, that's the way it will be.'"
+    },
+    {
+     "claim": "An official said that Jaruzelski was counting on a promise of armed help; the leaders said that none had been made.",
+     "result": "ok",
+     "source": "https://culture.wikireading.ru/h3CMUwa8no",
+     "note": "Konstantin Rusakov reported it: help from the allies 'up to the bringing of armed forces onto the territory of Poland'. Andropov: Jaruzelski raises military help, 'although not directly'. Ustinov: 'Kulikov did not say that.'"
+    },
+    {
+     "claim": "Jaruzelski denied to the end that he had asked for it.",
+     "result": "ok",
+     "source": "https://www.rferl.org/a/Interview_Polands_Jaruzelski_Again_Denies_Seeking_Soviet_Intervention_Against_Solidarity/1902431.html",
+     "note": "'I did not say the words requesting the introduction of Soviet troops' (2009; he died in 2014). 'we declared martial law and by doing so we saved the Polish people from misfortune.'"
+    },
+    {
+     "claim": "Tanks on the night of December 12; the leaders locked up.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Martial_law_in_Poland",
+     "note": "The arrests began at midnight; about 1,750 tanks."
+    },
+    {
+     "claim": "His police shot nine miners dead at the Wujek mine that week.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Martial_law_in_Poland",
+     "note": "December 16: the ZOMO, the riot police, shot them; eight died there and one in hospital. The army's tanks stood round the mine, but the shots were the police's."
+    },
+    {
+     "claim": "Help from the pope, American unions and the CIA; hidden presses; nearly ten million members.",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Solidarity_(Polish_trade_union)",
+     "note": "'approaching 10 million by early 1981'; the American unions' fund from 1980; about $2 million from the CIA in 1983; money and diplomatic backing from the Vatican."
+    }
+   ]
+  },
+  "7050c89707": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Chernobyl, 'even more than my launch of perestroika'.",
+     "result": "ok",
+     "source": "https://www.namibian.com.na/turning-point-at-chernobyl/",
+     "note": "'The nuclear meltdown at Chernobyl ... even more than my launch of perestroika, was perhaps the real cause of the collapse of the Soviet Union five years later.' The stem keeps his 'perhaps'. Project Syndicate's own page now prints 'the main cause' (https://www.project-syndicate.org/commentary/turning-point-at-chernobyl, April 14, 2006); the draft quotes only the words that both have."
+    },
+    {
+     "claim": "WRONG CHOICES: the Wall, Afghanistan, the price of oil.",
+     "result": "ok",
+     "source": "https://www.dianuke.org/from-the-archives-chernobyl-not-peristroika-caused-soviet-union-collapse-gorbachev/",
+     "note": "None of the three is in the essay. No page was found where he gives any of them as THE cause elsewhere (he called Afghanistan a 'bleeding wound' in 1986, which is another matter), and the stem ties the answer to the essay of 2006."
+    },
+    {
+     "claim": "CONTEXT leaves out what he said in other years.",
+     "result": "uncertain",
+     "source": "https://www.themoscowtimes.com/2014/11/21/gorbachev-on-russia-and-ukraine-we-are-one-people-exclusive-a41584",
+     "note": "In 2014 he laid the collapse mainly on the ambitions of local leaders, Yeltsin above all, and in 2016 on the coup of 1991 and on Yeltsin (https://themoscowtimes.com/2016/12/13/gorbachev-criticizes-yeltsin-reflects-on-restoring-ussr-in-interview-a56511); both read in search extracts. A reader should not think that Chernobyl was his settled answer. MEND, if there is room, after 'much freer speech': 'In other years he laid the blame on the August coup and on Boris Yeltsin.'"
+    },
+    {
+     "claim": "'I like Mr. Gorbachev. We can do business together.' 1984; Britain's prime minister of a RISING leader.",
+     "result": "ok",
+     "source": "https://1989.rrchnm.org/items/show/5.html",
+     "note": "To John Cole of the BBC, December 17, 1984 (the date is from the listing of margaretthatcher.org document 105592, whose page refused to open). He took power in March 1985."
+    },
+    {
+     "claim": "April 26, 1986; Moscow silent until the evening of April 28; the alarms in Sweden.",
+     "result": "ok",
+     "source": "https://www.calstatela.edu/sites/default/files/crises_endy_chernobyl.pdf",
+     "note": "The alarms at Forsmark began that Monday morning; the notice was read on the evening news at 9:02 p.m., about 68 hours after the explosion (search extract; UPI of April 28 has the text)."
+    },
+    {
+     "claim": "Children still marched in Kiev's May Day parade.",
+     "result": "ok",
+     "source": "https://euromaidanpress.com/2016/04/27/chornobyl-the-secret-tragedy-which-led-to-the-collapse-of-the-soviet-union/",
+     "note": "The historian Volodymyr Viatrovych: loyal citizens 'did not take their children away' and 'took part in the parade on May 1'. TIME prints a picture of the marchers in Kiev."
+    },
+    {
+     "claim": "The disaster opened the way to much freer speech.",
+     "result": "ok",
+     "source": "https://www.namibian.com.na/turning-point-at-chernobyl/",
+     "note": "'The Chernobyl disaster, more than anything else, opened the possibility of much greater freedom of expression'."
+    },
+    {
+     "claim": "The shops had been half empty long before it.",
+     "result": "ok",
+     "source": "https://csmonitor.com/1982/0111/011137.html",
+     "note": "January 1982: nationwide shortages of meat and butter, and a grocery in a Ukrainian mining town with 'almost nothing' but bread; ration coupons in some cities in 1972 (search extracts). The cause is settled by the lead and was not checked."
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}
