@@ -142,3 +142,7 @@ F49. The Confederate act of October 11, 1862, let off from the draft one person,
 F50. The Confederate draft of April 16, 1862, "the first such draft in American history", took white men of 18 to 35. https://encyclopediavirginia.org/entries/twenty-slave-law/ ; https://en.wikipedia.org/wiki/Twenty_Negro_Law . Until the end of 1863 a man who could afford it could hire a substitute. The law of October came 19 days after Lincoln's announcement of September 22. https://battlefields.org/learn/articles/twenty-negro-law
 F51. Sam Watkins of the 1st Tennessee, in Co. Aytch (printed 1882): "It gave us the blues; we wanted twenty negroes", and "there was raised the howl of 'rich man's war, poor man's fight.'" https://www.gutenberg.org/ebooks/13202
 F52. ADDS TO F17. McClellan caught typhoid by December 23, 1861, missed Lincoln's meeting of January 10, 1862, and was "still ailing" on January 13. https://en.wikipedia.org/wiki/George_B._McClellan ; https://www.mrlincolnswhitehouse.org/residents-visitors/the-generals-and-admirals/generals-admirals-irvin-mcdowell-1818-1885/index.html
+
+## Lead's addition for the card (2026-12-25)
+
+- F-LEAD-1. The National Park Service: the fall of Vicksburg, coupled with Lee's defeat at Gettysburg on July 1-3, 1863, marked the turning point of the Civil War. https://www.nps.gov/vick/learn/historyculture/vicksurrender.htm (search extract)

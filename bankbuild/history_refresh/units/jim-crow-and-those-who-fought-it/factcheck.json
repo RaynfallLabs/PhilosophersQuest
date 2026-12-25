@@ -1,0 +1,728 @@
+{
+ "unit": "jim-crow-and-those-who-fought-it",
+ "questions": {
+  "1f9f7886e4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: owners lent more to a family that had made no money",
+     "result": "ok",
+     "source": "https://websites.uta.edu/hunnicut/reading-list/henry-blake-talks-about-sharecropping-after-the-civil-war",
+     "note": "Opened. 'If you didn't make no money, that's all right; they would advance you more. But you better not leave him, you better not try to leave and get caught. They'd keep you in debt.'"
+    },
+    {
+     "claim": "Wrong: sent it away; took its tools; let it off its debt",
+     "result": "ok",
+     "source": "https://websites.uta.edu/hunnicut/reading-list/henry-blake-talks-about-sharecropping-after-the-civil-war",
+     "note": "The page was read for each of the three by name. Blake says none of them; on debt he says the opposite. He does say that a poor worker was given only enough 'to keep you alive', which touches no choice."
+    },
+    {
+     "claim": "'A man that didn't know how to count would always lose. He might lose anyhow.'",
+     "result": "ok",
+     "source": "https://websites.uta.edu/hunnicut/reading-list/henry-blake-talks-about-sharecropping-after-the-civil-war",
+     "note": "Word for word, the two sentences together. History Matters (George Mason University) and Facing History print the same interview."
+    },
+    {
+     "claim": "Born a slave in Arkansas; farmed there on shares after slavery",
+     "result": "ok",
+     "source": "https://websites.uta.edu/hunnicut/reading-list/henry-blake-talks-about-sharecropping-after-the-civil-war",
+     "note": "Born March 16, 1863, in Little Rock. Of his father, 'a slavery man', he adds 'I was too'. 'After freedom, we worked on shares a while.' He was an infant at freedom, so 'he farmed' is his family and he: fine as it stands."
+    },
+    {
+     "claim": "Half the crop to the owner; the owner kept the accounts; food and clothes on credit until the harvest",
+     "result": "ok",
+     "source": "https://websites.uta.edu/hunnicut/reading-list/henry-blake-talks-about-sharecropping-after-the-civil-war",
+     "note": "'Half went to the other man.' 'No matter how good account you kept, you had to go by their account.' Grokipedia (Sharecropping) has the half share and the advances at interest."
+    },
+    {
+     "claim": "Some states had laws that kept a sharecropper who owed money from moving",
+     "result": "ok",
+     "source": "https://www.pbs.org/tpt/slavery-by-another-name/themes/sharecropping/",
+     "note": "PBS: laws 'prevented sharecroppers from moving if they were indebted to their landlord'. Grokipedia has laws that made leaving after an advance a crime."
+    },
+    {
+     "claim": "Planters had land but no cash for wages; freed families would not go back to gangs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sharecropping",
+     "note": "'A great deal of land but no liquid assets to pay for labor'; Grokipedia: freed people 'rejected plantation-wide gang labor reminiscent of slavery'."
+    },
+    {
+     "claim": "By the 1930s about two in three sharecroppers were white",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sharecropping",
+     "note": "'By the Great Depression, about two-thirds of sharecroppers were white.' PBS says the same."
+    }
+   ]
+  },
+  "33f4104d90": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Johnson said that blood shed for freedom had made the soil sacred",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/exodusters.htm",
+     "note": "'...because of the sacredness of her soil washed by the blood of humanitarians for the cause of black freedom.' The Nicodemus page ends it 'for the cause of freedom'."
+    },
+    {
+     "claim": "The writer is S. L. Johnson, a Black man in Louisiana, to the governor of Kansas, 1879",
+     "result": "ok",
+     "source": "https://www.nps.gov/features/nicodemus/whykansas.htm",
+     "note": "Opened: 'A quote from S.L. Johnson, a Black Louisianan, in a letter to Kansas Governor John St. John, from the year 1879.' The site perspectivesontheroad.org says the same. A local brochure gives the name as Newman (search extract only; its PDF would not open). Two Park Service pages outweigh it."
+    },
+    {
+     "claim": "Quotation 'because of the sacredness of her soil'",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/exodusters.htm",
+     "note": "Exact on both Park Service pages. He gives it beside 'the great race now made for it', so the stem must not say that it was his only reason; it does not."
+    },
+    {
+     "claim": "DRAFT wrong: farms given to people once enslaved; prayers for families in the South; churches of the first settlers",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/exodusters.htm",
+     "note": "The letter as both pages print it says none of these. Only this part of it is in print online; the whole letter was not found."
+    },
+    {
+     "claim": "JUDGE wrong: 'John Brown's body, buried there in 1859'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Brown_(abolitionist)",
+     "note": "False twice over: the letter does not say it, and Brown was buried on December 8, 1859, at North Elba, New York. The Park Service does say that 'the exploits of anti-slavery activists like John Brown gave Kansas an almost holy sacredness', so this is a strong rival, but a grave is not a deed and there was none."
+    },
+    {
+     "claim": "JUDGE wrong: 'Runaway slaves buried there on their way north'; 'Prayers said there for families in the South'",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/exodusters.htm",
+     "note": "The letter says neither."
+    },
+    {
+     "claim": "JUDGE context: John Brown 'is buried in New York'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Brown_(abolitionist)",
+     "note": "North Elba, New York. Clear to use."
+    },
+    {
+     "claim": "Crowds on the banks of the Mississippi, spring 1879",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/exodusters.htm",
+     "note": "The banks were 'literally covered with colored people and their little store of worldly goods'. Wikipedia: March to May 1879."
+    },
+    {
+     "claim": "White men in Louisiana kept them from voting with threats, beatings and murder",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/exodusters.htm",
+     "note": "In 1878 voters were 'coerced, threatened, assaulted and even murdered to keep them away from the ballot box'."
+    },
+    {
+     "claim": "Ministers compared it to the Israelites' flight from Egypt; the name Exodusters",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/exodusters.htm",
+     "note": "'Comparing it to Moses and the Israelites' escape from Egypt.'"
+    },
+    {
+     "claim": "About 6,000 people that spring, mostly from Louisiana, Mississippi and Texas",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/exodusters.htm",
+     "note": "'Approximately 6,000'. Grokipedia agrees. Wikipedia has 6,206 counted at St. Louis in March and April alone, and about 20,000 through St. Louis in 1879 and 1880: for the card. It also says that Texans came later in 1879, so 'that spring, mostly from Louisiana and Mississippi' would be tighter, but the draft follows the Park Service."
+    },
+    {
+     "claim": "Singleton of Tennessee had led families there for years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Exodusters",
+     "note": "He promoted Kansas from 1869 and had a colony in Cherokee County by 1871."
+    },
+    {
+     "claim": "Steamboat captains refused them; many stayed poor but lived more freely",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/exodusters.htm",
+     "note": "'The eventual refusal of steamship captains to pick them up'; Kansas let them 'live freely and with much less racial interference than in the South'. Wikipedia: many 'still destitute a year after their arrival'."
+    },
+    {
+     "claim": "CARD: Frederick Douglass tried to dissuade people from leaving",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/exodusters.htm",
+     "note": "'Among the most notable of those that tried to dissuade blacks from fleeing the South was Frederick Douglass.' Grokipedia dates his address May 4, 1879, in Baltimore, and says that he softened later."
+    }
+   ]
+  },
+  "7757bc2869": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "DRAFT KEY: a man who did not pay could not be charged with a crime",
+     "result": "ok",
+     "source": "https://archive.learningforjustice.org/classroom-resources/texts/constitution-of-the-state-of-mississippi-article-12-franchise",
+     "note": "Section 243: 'No criminal proceedings shall be allowed to enforce the collection of the poll tax.' True, though the judge re-keys the question."
+    },
+    {
+     "claim": "DRAFT wrong: work it off on the roads; could not sell land; jail until paid",
+     "result": "ok",
+     "source": "https://archive.learningforjustice.org/classroom-resources/texts/constitution-of-the-state-of-mississippi-article-12-franchise",
+     "note": "Section 243 has none of them. It makes the tax a lien on taxable property only."
+    },
+    {
+     "claim": "JUDGE KEY: the Court's reason was that the rules did not single out any race",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/170/213",
+     "note": "Opened. The constitution and laws 'do not on their face discriminate between the races, and it has not been shown that their actual administration was evil; only that evil was possible under them'. It adds that their operation 'is not limited by their language or effects to one race'. The key is what the Court said."
+    },
+    {
+     "claim": "JUDGE wrong: 'A state may choose its own voters'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/170/213",
+     "note": "Not in the opinion as a reason. The nearest words, 'within the field of permissible action under the limitations imposed by the federal constitution', are quoted from Mississippi's court, and the justices answer that 'nothing tangible can be deduced from this'."
+    },
+    {
+     "claim": "JUDGE wrong: 'A Black man had helped to write them'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/170/213",
+     "note": "The one Black delegate appears only in the defendant's own motion ('only one of whom was a negro'), never as a reason."
+    },
+    {
+     "claim": "JUDGE wrong: 'Only Congress could undo them'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/170/213",
+     "note": "Not in the opinion. Congress comes in only when the motion complains that the state's seats had not been reduced."
+    },
+    {
+     "claim": "Never offer 'They kept out white men too'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/170/213",
+     "note": "The judge is right: 'They reach weak and vicious white men as well as weak and vicious black men.'"
+    },
+    {
+     "claim": "Henry Williams, a Black man, took the rules to the Supreme Court",
+     "result": "ok",
+     "source": "https://encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/williams-v-mississippi-170-us-213-1898",
+     "note": "'A black man was tried in Mississippi...' Dickinson College's page: 'the black defendant in the case'. The opinion and Wikipedia do not state his race outright. He had been sentenced to hang for murder by an all-white jury and argued that jurors were drawn from the voters' list: 'took these rules to' the Court is fair. (Sources differ on whether the victim was Black or white: leave it out.)"
+    },
+    {
+     "claim": "1898, and not one justice voted to strike the rules down",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Williams_v._Mississippi",
+     "note": "April 25, 1898, 9 to 0, Justice Joseph McKenna for the Court; Encyclopedia.com: 'a unanimous Supreme Court'. No dissent is printed at Cornell."
+    },
+    {
+     "claim": "'We came here to exclude the Negro,' said Solomon Calhoon, who presided",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/22-412",
+     "note": "A BETTER PAGE THAN THE EXTRACT: Justice Jackson's dissent in Harness v. Watson (2023) gives the words to 'the President of the 1890 Mississippi Constitutional Convention': 'We came here to exclude the negro. Nothing short of this will answer.' She cites Neil McMillen, Dark Journey, page 41. Wikipedia names him as Solomon S. Calhoon."
+    },
+    {
+     "claim": "134 men, all but one of them white; Black voters outnumbered white ones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Constitution_of_Mississippi",
+     "note": "134 delegates, Isaiah Montgomery the one Black man; Black voters ahead by about 70,000 in 1890. The Mississippi history site: 'All but one of the delegates were White.'"
+    },
+    {
+     "claim": "Poll tax of two dollars a year; a reading test judged by a white clerk; explaining a passage read aloud",
+     "result": "ok",
+     "source": "https://archive.learningforjustice.org/classroom-resources/texts/constitution-of-the-state-of-mississippi-article-12-franchise",
+     "note": "Sections 243 and 244; a voter must have paid for the two years before. The test began on January 1, 1892. Wikipedia: the framers meant a white registrar to turn Black applicants away."
+    },
+    {
+     "claim": "JUDGE context: Mississippi's own Supreme Court two years before, 'a clog upon the franchise'",
+     "result": "ok",
+     "source": "https://hallapproved.com/ms/cases/supreme/1896/8031887",
+     "note": "Ratliff v. Beale, October 15, 1896: 'primarily intended by the framers of the constitution as a clog upon the franchise, and secondarily and incidentally only as a means of revenue'."
+    },
+    {
+     "claim": "The RULES FOR VOTING never mentioned race",
+     "result": "ok",
+     "source": "https://archive.learningforjustice.org/classroom-resources/texts/constitution-of-the-state-of-mississippi-article-12-franchise",
+     "note": "True of Article 12. Keep it to the voting rules, as F15's limit says."
+    }
+   ]
+  },
+  "d40c5a586e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: in 1916 lawmakers gave new voters twelve days to sign up",
+     "result": "ok",
+     "source": "https://www.okhistory.org/publications/enc/entry?entry=LA018",
+     "note": "'Had only twelve days (April 30 to May 11) to register.' The Supreme Court (307 U.S. 268): 'not more than 12 days'."
+    },
+    {
+     "claim": "JUDGE stem: 'Oklahoma's lawmakers made men pass a reading test'",
+     "result": "error",
+     "source": "https://www.initiativeandreferenduminstitute.org/oklahoma",
+     "note": "The test and its clause were not passed by the lawmakers. The voters adopted them on August 2, 1910, as an initiative ('Oklahomans passed an initiative requiring a literacy test'; 'Democratic-sponsored'). FIX: keep the draft's 'Oklahoma made men pass a reading test before they could vote. Its \"grandfather clause\" of 1910...', or 'White Democrats in Oklahoma won a vote in 1910 to make men pass a reading test'. The last sentence, on what the lawmakers did in 1916, is right."
+    },
+    {
+     "claim": "JUDGE stem: 'in its first case before the Supreme Court'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Guinn_v._United_States",
+     "note": "What is sourced is narrower: 'the first case in which the [NAACP] filed a brief'. The Library of Congress calls the Pink Franklin case of 1910 the NAACP's 'first major legal case'; that one had been before the Supreme Court too, but the NAACP took it up after the ruling. FIX: 'in the first case where it spoke to the Supreme Court', the judge's own second wording. Moorfield Storey is listed at Cornell as counsel for the NAACP, so 'spoke to' is right. The grade_note says 'its first case before the Supreme Court': mend it too."
+    },
+    {
+     "claim": "The NAACP helped; the Court struck the clause down in 1915",
+     "result": "ok",
+     "source": "https://www.loc.gov/exhibits/naacp/founding-and-early-years.html",
+     "note": "June 21, 1915, all eight justices who took part (McReynolds sat out). Storey 'was granted permission to argue the case on behalf of the NAACP'."
+    },
+    {
+     "claim": "The clause: forefathers who could have voted in January 1866, when almost no Black man could",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/238/347",
+     "note": "'On January 1st, 1866, or any time prior thereto, entitled to vote under any form of government.' Grokipedia: about 57 of some 55,000 Black residents qualified."
+    },
+    {
+     "claim": "Wrong: moved the date from 1866 to 1870",
+     "result": "ok",
+     "source": "https://www.okhistory.org/publications/enc/entry?entry=LA018",
+     "note": "No page has it. The law of 1916 used the vote of 1914, not a new date."
+    },
+    {
+     "claim": "Wrong: let owners of land vote without the test; let sheriffs decide who took it",
+     "result": "ok",
+     "source": "https://www.initiativeandreferenduminstitute.org/oklahoma",
+     "note": "No page has either. BEWARE: the lawmakers did a second thing in 1916. They put a new reading test on the August ballot (State Question 82), and voters rejected it with about 59 percent against. Its exemption was for men who had served in certain wars (Ballotpedia, a search extract; the page would not open), not for owners of land. No wrong choice says it, so the key stands alone. Never add a choice about a new reading test."
+    },
+    {
+     "claim": "Everyone who had voted in 1914 stayed on the list",
+     "result": "ok",
+     "source": "https://www.okhistory.org/publications/enc/entry?entry=LA018",
+     "note": "'Automatically qualified all persons who had voted in 1914.'"
+    },
+    {
+     "claim": "A man who missed the days lost the vote for good; struck down in 1939",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/307/268",
+     "note": "'Perpetually disenfranchised.' Only the sick, the absent and those held back by misfortune had longer. Lane v. Wilson, 1939."
+    },
+    {
+     "claim": "Louisiana: about 130,000 in 1896, about 1,300 in 1904",
+     "result": "ok",
+     "source": "https://64parishes.org/louisiana-v-the-franchise",
+     "note": "'Fell from 130,344 in 1896 to 1,342 by 1904'; the Historic New Orleans Collection has the same two numbers and years. Grokipedia contradicts itself (1,342 by 1920; 5,300 by 1904); Wikipedia has 5,320 in 1900. The draft is right. 'Under rules like these' is right: poll tax, reading test and grandfather clause of 1898."
+    },
+    {
+     "claim": "DRAFT stem: Springfield 1908, the NAACP the next year, Black and white founders",
+     "result": "ok",
+     "source": "https://www.loc.gov/exhibits/naacp/founding-and-early-years.html",
+     "note": "True; it moves to the eleventh."
+    }
+   ]
+  },
+  "51ac8817f5": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the committee had told the railroad, and it was willing to help",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Homer_Plessy",
+     "note": "Louis Martinet 'contacted several railroad companies to inform them of the group's intentions'. PBS: 'Even the East Louisiana Railroad, conductor Dowling and Detective Cain are in on the scheme.' The Park Service: the plan had 'support from the East Louisiana Railroad company'. C. Vann Woodward (American Heritage) is more careful: 'it may be assumed' that the railroad had been told and had agreed."
+    },
+    {
+     "claim": "Wrong: the trial judge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Homer_Plessy",
+     "note": "No page says that John Howard Ferguson was told; he ruled against Plessy."
+    },
+    {
+     "claim": "Wrong (DRAFT): the city police",
+     "result": "ok",
+     "source": "https://www.pbs.org/wnet/african-americans-many-rivers-to-cross/history/plessy-v-ferguson-who-was-plessy/",
+     "note": "No page says that they were told. The committee's own detective made the arrest, and Plessy was then booked at the Fifth Precinct."
+    },
+    {
+     "claim": "Wrong: the train crews' union",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Homer_Plessy",
+     "note": "No page has a union. The conductor was in on it, but as the railroad's man."
+    },
+    {
+     "claim": "JUDGE wrong: 'A newspaper in the North' in place of the police",
+     "result": "uncertain",
+     "source": "https://www.pbs.org/wnet/african-americans-many-rivers-to-cross/history/plessy-v-ferguson-who-was-plessy/",
+     "note": "NOT CLEARED; do not use it. The committee's lawyer, Albion Tourgee, was himself 'of late a columnist for the Chicago Inter-Ocean', and his column there, 'A Bystander's Notes', 'had called for resistance to the Louisiana law' (Wikipedia, his page, opened). A careful reader could defend it. FIX: keep 'The city police', or use 'The state's governor', which no page supports and which the hired detective does not rule out."
+    },
+    {
+     "claim": "What the railroad wanted, and why",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Homer_Plessy",
+     "note": "'The railroads overwhelmingly opposed the Separate Car Act because it raised their operating costs', with extra cars 'that might only be at half capacity'. American Heritage: officers of two roads 'said the law was a bad and mean one; they would like to get rid of it'. Reason, on Woodward: the East Louisiana had opposed the law before it passed."
+    },
+    {
+     "claim": "Streetcar companies resisted such laws for the expense, and separated riders because the law made them",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/political-economy-of-segregation-the-case-of-segregated-streetcars/ABBF5447C5EB8C744C6468F91350C819",
+     "note": "Jennifer Roback, 1986: the companies 'were not the initiators of segregation and sometimes actively resisted it', and the laws 'were binding constraints'. Jeff Jacoby's column has Mobile, Houston, Jacksonville and Savannah."
+    },
+    {
+     "claim": "JUDGE context: 'Black riders in many cities refused to ride for months'",
+     "result": "ok",
+     "source": "https://eji.org/report/montgomery-1955-1965/why-montgomery/sidebar/the-1900-1902-montgomery-streetcar-boycott/",
+     "note": "Sourced now. More than 25 Southern cities; Montgomery's boycott ran from 1900 to 1902, and Nashville's lasted two years (WPLN). Not every one lasted, so the safest wording is 'Black riders in more than 25 cities refused to ride, in some of them for months'."
+    },
+    {
+     "claim": "Plessy: a shoemaker, seven-eighths white, first-class ticket, June 1892",
+     "result": "ok",
+     "source": "https://www.pbs.org/wnet/african-americans-many-rivers-to-cross/history/plessy-v-ferguson-who-was-plessy/",
+     "note": "June 7, 1892. 'Seven-eighths' is in the opinion's own account of his petition (163 U.S. 537)."
+    },
+    {
+     "claim": "A committee of Black New Orleanians asked him; it hired a private detective",
+     "result": "ok",
+     "source": "https://nps.gov/people/homer-plessy.htm",
+     "note": "The Comite des Citoyens, 1891, 'to test the law in court'; 'a private detective, hired ahead of time, would arrest him' (Chris Cain)."
+    },
+    {
+     "claim": "The conductor asked him to move, he refused, and the case went up",
+     "result": "ok",
+     "source": "https://www.pbs.org/wnet/african-americans-many-rivers-to-cross/history/plessy-v-ferguson-who-was-plessy/",
+     "note": "J. J. Dowling; Wikipedia agrees."
+    }
+   ]
+  },
+  "bbf2add5a4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Brown answered that they had chosen to see it that way",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/163/537",
+     "note": "'If this be so, it is not by reason of anything found in the act, but solely because the colored race chooses to put that construction upon it.' The context quotes it exactly."
+    },
+    {
+     "claim": "JUDGE wrong: 'That their cars were as good as any'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/163/537",
+     "note": "Brown never says it of these cars. His only such words describe an older case, in which cars 'as good as those' for white riders did not satisfy the law."
+    },
+    {
+     "claim": "JUDGE wrong: 'That the railroads had asked for the law'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/163/537",
+     "note": "Not in the opinion, and false in fact (see the Homer Plessy question)."
+    },
+    {
+     "claim": "JUDGE wrong: 'That most of them did not mind it'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/163/537",
+     "note": "Not in the opinion."
+    },
+    {
+     "claim": "DRAFT wrong: only Congress; they would grow used to it; another company's train",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/163/537",
+     "note": "None is in the opinion. He names Congress only for its own like laws in the District of Columbia. The judge's set is still the safer: he does say that law cannot overcome prejudice and that social equality must come from 'natural affinities', which brushes against 'grow used to it in time'."
+    },
+    {
+     "claim": "Do not use custom, comfort or public order",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/163/537",
+     "note": "The judge is right: he appeals to 'the established usages, customs, and traditions of the people' and 'the promotion of their comfort'."
+    },
+    {
+     "claim": "1896, seven to one, Harlan alone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Plessy_v._Ferguson",
+     "note": "May 18, 1896, 7 to 1; Brewer took no part."
+    },
+    {
+     "claim": "'Our constitution is color-blind'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/163/537",
+     "note": "Exact: 'Our constitution is color-blind, and neither knows nor tolerates classes among citizens.'"
+    },
+    {
+     "claim": "The rule 'became known as \"separate but equal\"'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/163/537",
+     "note": "The majority quotes the law's 'equal but separate'; 'separate but equal' is in Harlan's dissent. 'Became known as' is right."
+    },
+    {
+     "claim": "JUDGE stem: such laws came to be called Jim Crow laws",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jim_Crow_laws",
+     "note": "The use for segregation laws grew up by the late 1800s; Wikipedia has 'Jim Crow law' in print in 1884 and in the New York Times in 1892. CARD: the name is that of a blackface character, a song and dance made famous by Thomas D. Rice around 1830 (the pages give 1828 to 1832)."
+    },
+    {
+     "claim": "Harlan's slaveholding family in Kentucky; he kept slaves until the Thirteenth Amendment freed them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Marshall_Harlan",
+     "note": "'A prominent slaveholding family'; he 'did not emancipate them until forced to by the Thirteenth Amendment in December 1865'. Grokipedia agrees."
+    },
+    {
+     "claim": "He wrote that it would do as much harm as Dred Scott",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/163/537",
+     "note": "'Quite as pernicious as the decision made by this tribunal in the Dred Scott Case.'"
+    },
+    {
+     "claim": "The Court let it stand for schools until 1954",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brown_v._Board_of_Education",
+     "note": "Brown v. Board of Education, May 17, 1954."
+    }
+   ]
+  },
+  "f320b94143": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: her numbers came from a white newspaper in Chicago",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14975/14975-h/14975-h.htm",
+     "note": "'These statistics compiled by the Chicago Tribune were given the first of this year (1892).' The Red Record: 'the result of compilations made by white men'."
+    },
+    {
+     "claim": "Wrong: a Black newspaper in New York; county courts; the families",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14975/14975-h/14975-h.htm",
+     "note": "None is given as the source. The first is a fair near miss: most of the pamphlet first ran in the New York Age on June 25, 1892. That paper printed her; it did not count for her."
+    },
+    {
+     "claim": "728 Black people in eight years",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14975/14975-h/14975-h.htm",
+     "note": "'728 Afro-Americans lynched during the past eight years.' (Grokipedia says 1882 to 1891, which is not eight years: follow her own words.)"
+    },
+    {
+     "claim": "Two out of three had not even been accused of attacking a white woman",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14975/14975-h/14975-h.htm",
+     "note": "'Only one-third of the 728 victims to mobs have been charged with rape.'"
+    },
+    {
+     "claim": "JUDGE wording: 'Wells wrote that year that mobs had lynched 728 Black people in eight years'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14975/14975-h/14975-h.htm",
+     "note": "Southern Horrors is of 1892, the year of the stem's killings. Clear."
+    },
+    {
+     "claim": "Thomas Moss and two others, a grocery that drew customers from a white man's store, March 1892, taken from the jail and killed",
+     "result": "ok",
+     "source": "https://calendar.eji.org/racial-injustice/mar/9",
+     "note": "March 9, 1892: Moss, Calvin McDowell and Will Stewart. The white grocer 'previously had a monopoly'. Grokipedia: about 75 masked white men; Moss a close friend of hers. The store was a cooperative of eleven owners (Wikipedia), so 'ran' is right and 'owned' would not be."
+    },
+    {
+     "claim": "'gathered and preserved by white men'; so that no one could say that she had made them up",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14977/14977-h/14977-h.htm",
+     "note": "Exact words, The Red Record, 1895. She kept to the Tribune's cases so that nobody could charge her with exaggerating."
+    },
+    {
+     "claim": "The Tribune had kept a count for years",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14977/14977-h/14977-h.htm",
+     "note": "The preface calls it a leading journal whose figures had 'not been disputed'."
+    },
+    {
+     "claim": "A mob wrecked her press in May 1892 while she was away; she went on from the North",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ida_B._Wells",
+     "note": "May 27, 1892; she was in Philadelphia."
+    },
+    {
+     "claim": "Equal Justice Initiative: 4,084 in twelve Southern states, 1877 to 1950",
+     "result": "ok",
+     "source": "https://lynchinginamerica.eji.org/report/",
+     "note": "'4084 racial terror lynchings in twelve Southern states between the end of Reconstruction in 1877 and 1950.'"
+    }
+   ]
+  },
+  "828599238e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the city offices were not up for a vote that year",
+     "result": "ok",
+     "source": "https://www.motherjones.com/politics/2021/01/weve-had-a-white-supremacist-coup-before-history-buried-it/",
+     "note": "A SECOND SOURCE, opened: 'They were not up for election in 1898.' Wikipedia: 'the mayor and board of aldermen had not been up for election in 1898'. LitHub (Goldstone's book): 'many local officials had not been up for reelection in 1898'. The Bitter Southerner says the same."
+    },
+    {
+     "claim": "The city's own election was due in March 1899",
+     "result": "ok",
+     "source": "https://www.motherjones.com/politics/2021/01/weve-had-a-white-supremacist-coup-before-history-buried-it/",
+     "note": "No longer Wikipedia alone: 'the next election that following march in 1899'. NCpedia, in a search extract (the page refuses me), has Waddell and his aldermen elected in March 1899. Grokipedia's page on Waddell says April 1899, and the Bitter Southerner 'another year': March has the better support."
+    },
+    {
+     "claim": "The state commission's report of 2006",
+     "result": "ok",
+     "source": "https://www.dncr.nc.gov/learn/history-and-archives-education/1898-wilmington-race-riot-commission",
+     "note": "NOT READ. The state's page links to it, but the reader could not open the scanned report. The key does not rest on it."
+    },
+    {
+     "claim": "Wrong: Black voters had carried the city; the governor threw out its votes; still being counted",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wilmington_massacre",
+     "note": "The Democrats took the November count there too, with thousands more votes than two years before, by fraud. No page has the governor throwing out votes or a count still going on."
+    },
+    {
+     "claim": "JUDGE wording: 'His party had just won the state. Why did it not already have the city?'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Daniel_Lindsay_Russell",
+     "note": "Say 'had just won the state's election'. The Democrats won the legislature; the governor, Daniel Russell, was a Republican, was not on the ballot and stayed until January 1901, so they did not yet hold the whole state."
+    },
+    {
+     "claim": "November 8, threats and stuffed ballot boxes",
+     "result": "ok",
+     "source": "https://lithub.com/the-only-successful-coup-in-the-us-began-as-a-campaign-to-curb-black-voting-rights/",
+     "note": "'Ballot boxes were stuffed so openly with phony votes for Democrats.' Wikipedia: Red Shirts blocked roads and drove Black voters from the polls."
+    },
+    {
+     "claim": "November 10: Waddell, a former congressman, led armed white men, who burned Manly's newspaper",
+     "result": "ok",
+     "source": "https://www.dncr.nc.gov/1898-wilmington-coup",
+     "note": "About 500 at the armory, perhaps 2,000 later. The fire destroyed the top floor of the Daily Record's building: 'burned the newspaper' is fair."
+    },
+    {
+     "claim": "The mayor and aldermen resigned at gunpoint; Waddell was mayor by late afternoon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wilmington_massacre",
+     "note": "'At gunpoint'; mayor by 4 p.m. A University of North Carolina Wilmington page: 'Literally at gunpoint, Mayor Wright and all of the members of the city council...'"
+    },
+    {
+     "claim": "14 dead by the coroner, all Black; as many as 60 in the state's report of 2006; other estimates past 300",
+     "result": "ok",
+     "source": "https://www.dncr.nc.gov/1898-wilmington-coup",
+     "note": "'As many as sixty'; the coroner's fourteen; 'all reported victims were black'. LitHub: a local historian held that 'more than 300 had died'. PBS prints a list of 13 named and 9 unnamed dead and calls it an undercount. The range and its owners are right, neither softened nor sharpened."
+    },
+    {
+     "claim": "No one was ever prosecuted; more than 2,000 Black people left",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/when-white-supremacists-overthrew-government",
+     "note": "'No one was ever prosecuted for the violence.' More than 2,000: Wikipedia and LitHub. PBS gives over 1,000 by the newspapers of the time."
+    },
+    {
+     "claim": "Historians call it a coup",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/when-white-supremacists-overthrew-government",
+     "note": "MIX-UP TO KEEP OUT OF THE CARD: the Zinn Education Project says that the city government had been 'elected two days prior'. It had not."
+    }
+   ]
+  },
+  "1811fe7b25": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: he had been paying in secret for lawsuits over the right to vote",
+     "result": "ok",
+     "source": "https://www.nps.gov/bowa/learn/historyculture/protest.htm",
+     "note": "He 'secretly gave his own money, and quietly raised donations from white supporters' for legal cases against 'unfair labor contracts, voting restrictions, and segregated public facilities'. Giles v. Harris (Wikipedia): he 'secretly arranged for funding and representation'."
+    },
+    {
+     "claim": "JUDGE wrong: 'Boycotts of Southern streetcars'",
+     "result": "ok",
+     "source": "https://americanheritage.com/node/52301",
+     "note": "Cleared as far as it can be. Eight pages on his secret work were read, in whole or in part (the Park Service, American Heritage, Wikipedia on him, on Smith and on Giles, Grokipedia, the Smithsonian in extract, a University of Southern California page): they name lawsuits, and some name newspapers and informers; none has a boycott. One extract has the Atlanta paper under his sway ignoring the boycotts. BUT historians call some of the boycotts' leaders men of his way of thinking (extract), and Louis Harlan's biography was not open to me. If the lead wants no risk at all, use 'Protest marches in the North'."
+    },
+    {
+     "claim": "JUDGE wrong: 'Strikes by poor sharecroppers'",
+     "result": "ok",
+     "source": "https://www.nps.gov/bowa/learn/historyculture/protest.htm",
+     "note": "No page has it."
+    },
+    {
+     "claim": "JUDGE wrong: 'The meetings of his loudest critics'",
+     "result": "uncertain",
+     "source": "https://www.nps.gov/bowa/learn/historyculture/clash-of-the-titans.htm",
+     "note": "TOO NEAR A THING HE DID. The Park Service: his critics held that he silenced them 'by purchasing influence and by using spies and agents'; Grokipedia has him 'monitoring critics through informants'; EBSCO has his supporters infiltrating the Niagara Movement. A student who knows that he paid men to sit in those meetings could defend this choice. FIX: 'Protest marches in the North' (no page has it; the great silent march in New York came in 1917, after his death)."
+    },
+    {
+     "claim": "DRAFT wrong: train fares north; a new party; passage to Africa",
+     "result": "ok",
+     "source": "https://americanheritage.com/node/52301",
+     "note": "No page has any of the three. They are safe if the judge's set is not used."
+    },
+    {
+     "claim": "More than $3,000 to Wilford Smith, who took Alabama's voting law to the Supreme Court in 1903 and lost",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wilford_Horace_Smith",
+     "note": "'Washington secretly provided more than $3000 in financial support to Smith for the Alabama cases', so the sum covers the case of 1904 as well. Giles v. Harris, April 27, 1903, 6 to 3. The draft's sentence is still true."
+    },
+    {
+     "claim": "He hid it to keep his wealthy white supporters; made-up names in private letters",
+     "result": "ok",
+     "source": "https://americanheritage.com/node/52301",
+     "note": "'Often even in his private correspondence he used assumed names'; Smith's page: 'to avoid alienating his wealthy white supporters'. Alabama Heritage (extract): his secretary used false names to pass money and orders to lawyers."
+    },
+    {
+     "claim": "After he died in 1915, historians read his private letters",
+     "result": "ok",
+     "source": "https://nmaahc.si.edu/blog-post/booker-t-washington-and-atlanta-compromise",
+     "note": "'Since his death in 1915, historians have discovered voluminous private correspondence.' STILL ONLY AN EXTRACT: both Smithsonian addresses refuse me. American Heritage describes the same letters."
+    },
+    {
+     "claim": "'Cast down your bucket where you are'; 'as separate as the fingers'; Atlanta, 1895",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/atlanta-exposition-address/",
+     "note": "September 18, 1895. Both exact. He gave the bucket line first to Black Southerners, then to white ones: the stem's reading is of the first."
+    },
+    {
+     "claim": "Tuskegee trained teachers and taught trades",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tuskegee_University",
+     "note": "'In addition to training teachers, he also taught the practical skills needed for farming and other trades.' The state school opened on July 4, 1881, and he built it up."
+    }
+   ]
+  },
+  "8c4a8f484c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the third thing was college for their young people",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/408/408-h/408-h.htm",
+     "note": "'First, political power, Second, insistence on civil rights, Third, higher education of Negro youth', to be given up 'at least for the present'."
+    },
+    {
+     "claim": "JUDGE wrong: 'Protection from lynch mobs'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/408/408-h/408-h.htm",
+     "note": "Not one of the three. The same chapter says that Washington had spoken against lynching, so this is clearly false."
+    },
+    {
+     "claim": "JUDGE wrong: 'Land that they could own'; 'The right to move north'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/408/408-h/408-h.htm",
+     "note": "Neither is among the three."
+    },
+    {
+     "claim": "DRAFT wrong: farms and shops; newspapers; the armed forces",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/408/408-h/408-h.htm",
+     "note": "None is among the three."
+    },
+    {
+     "claim": "'We must hold up his hands'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/408/408-h/408-h.htm",
+     "note": "Said of 'Thrift, Patience, and Industrial Training for the masses'."
+    },
+    {
+     "claim": "He wrote to congratulate Washington in 1895 and broke with him in a book eight years later",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/139hpr-5884cf91afbf936/",
+     "note": "September 24, 1895, 'a word fitly spoken'. The Souls of Black Folk is of 1903. (He had also printed a critical review in 1901, says Wikipedia: 'broke with him in a book' still holds.)"
+    },
+    {
+     "claim": "Washington: 'It is at the bottom of life we must begin, and not at the top.'",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/atlanta-exposition-address/",
+     "note": "The Atlanta speech."
+    },
+    {
+     "claim": "Du Bois wanted the vote, civic equality and schooling to fit ability",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/408/408-h/408-h.htm",
+     "note": "'The right to vote. Civic equality. The education of youth according to ability.' He gives them as what he and others of his mind 'feel in conscience bound to ask'."
+    },
+    {
+     "claim": "He met with other Black leaders near Niagara Falls in 1905; the Niagara Movement",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Niagara_Movement",
+     "note": "July 11 to 13, 1905, at Fort Erie, Ontario; 29 came. The judge's wording, 'began the Niagara Movement in 1905', is right. That Buffalo's hotels turned them away is a legend."
+    },
+    {
+     "claim": "He helped to found the NAACP and edited The Crisis",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+     "note": "Editor from the first issue, November 1910."
+    }
+   ]
+  }
+ },
+ "unit_notes": "COUNT: ok 7, error 1, uncertain 2. No key fails, and nothing in the draft as written is false. Every flag is on words that the judge added. THE ERROR (Oklahoma): the voters adopted the reading test and its clause in August 1910; the lawmakers did not pass it. UNCERTAIN: 'A newspaper in the North' (Plessy's lawyer wrote a column in one), 'The meetings of his loudest critics' (he was said to pay spies in them), and 'its first case before the Supreme Court' (the first in which it filed a brief). A safe replacement is given for each. THE ELEVENTH, HOW THE NAACP BEGAN: PASSES, with one mend. KEY 'Abraham Lincoln had lived there': Mary White Ovington wrote 'Here, in the home of Abraham Lincoln, a mob containing many of the town's \"best citizens,\" raged for two days' (Gutenberg 58719, opened), and says that Walling's article on it made her write to him (William English Walling). The Call itself begins from Lincoln: 'If Mr. Lincoln could revisit this country in the flesh, he would be disheartened and discouraged.' THE MOB: August 14 to 16, 1908, about 5,000 white people. The fires and killings fell on two nights: Scott Burton was lynched at about 2:30 a.m. on August 15, and William Donnegan was attacked at about 9 p.m. on August 15 and died the next morning (Wikipedia; Grokipedia agrees on the two lynched). So 'for two nights' and 'lynched two Black men' are both right. Others died too. Homes and shops burned: about 40 and 24 (Grokipedia), nearly 50 and 35 (Wikipedia): give no number. The Park Service page says 'nearly three days'. OTHER CITIES BEFORE: true. White mobs attacked Black families in Atlanta in September 1906 (at least 25 Black dead by the official count) and in Wilmington in 1898. THE MEND: 'a small group of Black and white Americans in New York sent out a call'. The three who first met in January 1909 (Walling, Ovington, Henry Moskowitz) were white, and the NAACP's own history says that 'a group of white liberals' issued the call. The Nation says that two Black clergymen, Bishop Alexander Walters and the Reverend W. H. Brooks, were brought in almost at once. What nobody disputes is who signed. WRITE: 'This time a small group in New York wrote a call to meet, Black and white Americans signed it, and the National Association for the Advancement of Colored People (NAACP) grew out of it.' THE CALL: Oswald Garrison Villard, grandson of William Lloyd Garrison, wrote it; it is dated February 12, 1909, Lincoln's hundredth birthday. SIGNERS: the Library of Congress says 'sixty signers', with Du Bois and Wells among them; the NAACP says 'some 60 people, seven of whom were African American'; Ovington prints 53 names, Du Bois and Wells among them. 'Among the sixty who signed it' stands on the Library of Congress; 'about sixty' is safer. WRONG CHOICES, all false: Frederick Douglass was buried in Mount Hope Cemetery, Rochester, New York (Wikipedia). The Republican Party began at Ripon, Wisconsin, and Jackson, Michigan, in 1854 (Wikipedia). Springfield's mayor was Roy Reece; the mob held him at a burning restaurant, and afterward he dismissed the city's Black firemen and policemen (Wikipedia). No page says 'white' of him in so many words, and none hints at a Black mayor. RESERVE R6, THE STREETCAR MEN: PASSES with two small mends. Southern Horrors (Gutenberg 14975, opened): 'the superintendent, manager and treasurer called personally on the editor' and 'asked them to urge our people to give them their patronage again'. Her memoir has the superintendent and the treasurer (search extracts only; Acton's blog and the Daily Suffragist page quote parts). So write 'Officers of the streetcar company', not 'Two managers'. KEY 'To send Black riders back to the cars' is true, but she could only urge them: 'To urge Black riders to come back' is nearer to her words. 'Never tried': Southern Horrors, 'they did not punish the lynchers'; the Equal Justice Initiative, 'No one was ever held accountable'. 'Told Black readers to save their money and leave': her editorial says it (Wikipedia). 'Thousands did': 'by thousands' in her words, more than 6,000 by the Equal Justice Initiative. WRONG CHOICES: neither the pamphlet nor any page has the officers asking her to stop selling her paper on the cars, to blame men from out of town, or to leave the city. In the memoir they first said that Black riders must be afraid of electricity: a fine line for the card. RESERVE R1 as first written (whom the Call imagines coming back to life): true, by the Call's own words; the judge's turned version is the one to use. R2: Jacksonville's companies and the law of 1905 are only in Jacoby's column; not needed. R3: true (Harlan's own words). R4: true (64 Parishes and the Historic New Orleans Collection). R5: true (Encyclopedia Virginia). STILL ONLY SEARCH EXTRACTS: the Smithsonian page on Washington's letters, NCpedia on Wilmington, Ballotpedia on Oklahoma's votes, Alabama Heritage. NOT READ: the Wilmington commission's report of 2006, Harlan's life of Washington, Wells's memoir, the whole of Johnson's letter. FOR facts.md: F11 now has a page (Justice Jackson's dissent of 2023, citing McMillen); F17 should say that voters adopted the clause by initiative in August 1910; F40 has a second source for March 1899 (Mother Jones); F21, the signers are sixty, some 60 or 53 by the page."
+}
