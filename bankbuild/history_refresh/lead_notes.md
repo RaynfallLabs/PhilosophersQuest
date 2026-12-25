@@ -919,3 +919,15 @@ All eleven keys hold, and every mend of the fact-check is printed as it gives it
 - FOR THE SWEEP: reading-the-founding-papers puts five quotations in single quotation marks; the other units use double.
 - TIER 3 PICK taken as it came: 60 out, 200 kept, every unit at 7 to 9. The lead weighed Louis XIV's cloth buttons (733f64f721) and left them out: the guild that cut its looms and the wage law after the plague carry the same lesson, and the card tells Colbert's rules.
 - SWEEP, AFTER THE PICKS: quotations stand in single quotation marks in 97 texts, most of them in tiers 2 and 3, Stalin's Soviet Union and reading-the-founding-papers; double everywhere else. India's unit has curly marks in four contexts. Turn the kept ones to plain double marks with restem.py (a stem's hash moves, so not while a pick is running). The scan of 125 units for a singular they found none: every hit was plural.
+
+### Tier 5 audit (28 units), applied 2026-12-25
+- 18 units clean, 10 flagged (the pilot's stalins-soviet-union among them, already mended); 16 medium flags, no high. All applied. Doers named: the Armenians driven into the desert, Theresienstadt, Nagy seized by Soviet officers, the drone strike that Obama authorized (his own words, May 23, 2013). The charge against Dick Rowland was dropped. Senator Morse speaks for those against the war in Vietnam. Britain's hanged and tortured in Kenya stand beside the Mau Mau's dead. Saddam's gassing of his own people is told as fact.
+- MAP FACTS ADDED TO CONTEXTS (sources in each unit's facts.md, LEAD ENTRIES): Greek independence, 1830, the Paris Commune, Dreyfus and the pogroms, the founding of the United Nations and the Universal Declaration, the Soviet bomb of 1949, Charter 77 and Helsinki, the Cultural Revolution's dead (Walder), land reform and the laogai. No count of the laogai's dead is printed: the counts differ too widely.
+- After 2016: Duch's death (2020), Mladić's sentence (2017) and Britain's statement of 2017 are out. The clause on Roe (2022) stays.
+- One spelling in the whole bank: tsar, Kyiv (as the geography bank), Black for the people.
+
+### Tier 4 pick, accepted as it came
+- 75 out, 200 left. The six contexts with lone map facts are kept. Von Steuben, San Jacinto, the Fundamental Orders, Haymarket and Pullman are now told on cards only.
+
+### Quotation marks
+- Double marks in every kept text of all five tiers. `restem.py card` now escapes them for JSON by itself.
