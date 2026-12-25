@@ -13,7 +13,7 @@
     "The Qin",
     "The Han"
    ],
-   "context": "The Qin joined China in 221 BC under the First Emperor, who also forced huge numbers of people to work, on a wall and a tomb, and it was gone about fifteen years later. Emperor Yang had the Great Wall rebuilt too. His officials worked many thousands of people to death on the canal: estimates drawn from later records run from tens of thousands to two million, and no one knows the true number. The Tang, who came next, used the canal to bring grain north from the rich south.",
+   "context": "The Qin joined China in 221 BC under the First Emperor, who also forced huge numbers of people to work, on a wall and a tomb, and it was gone about fifteen years later. Emperor Yang had the Great Wall rebuilt too. His officials worked many thousands of people to death on the canal: estimates drawn from later records run from tens of thousands to two million or more, and no one knows the true number. The Tang, who came next, used the canal to bring grain north from the rich south.",
    "facts": [
     "F1",
     "F2",
@@ -240,10 +240,6 @@
   }
  ],
  "revised": {
-  "67f32f4e84": {
-   "old_hash": "21579d415d",
-   "why": "Judge (medium, framing): the context left out the range of the canal's dead (F4, F44). Low (tell): the Great Wall, which led straight to the First Emperor, moves from the stem to the context. Key and choices unchanged."
-  },
   "a0660f53a1": {
    "old_hash": "0b6538897e",
    "why": "Fact-check (error) and judge (high): other women had taken the title of emperor, so the old stem and key were false together. Judge (medium, tell): the last step could be guessed. The deed is told now, in the fact-check's wording, and the name is the key (F45)."
@@ -279,6 +275,10 @@
   "400d4985d8": {
    "old_hash": "400d4985d8",
    "why": "Fact-check (uncertain) and judge (low): the days and the dead of Jiangyin are not settled (F50 mends F38). Key and choices unchanged. Stem unchanged, so the hash is the same."
+  },
+  "67f32f4e84": {
+   "old_hash": "21579d415d",
+   "why": "Judge (medium, framing): the context left out the range of the canal's dead (F4, F44). Low (tell): the Great Wall, which led straight to the First Emperor, moves from the stem to the context. Key and choices unchanged. the re-check: some estimates run higher"
   }
  },
  "added": {
