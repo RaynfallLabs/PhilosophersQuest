@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "91b21316f5": {
@@ -8,19 +8,19 @@
    "info": [],
    "flag": []
   },
-  "2b27b3d08f": {
+  "0c8aaf75e7": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(93>85)"
+    "voice: too_long(90>85)"
    ],
    "flag": []
   },
-  "1c3002ff7c": {
+  "4cd66243fa": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(77>70)"
+    "voice: too_long(92>85)"
    ],
    "flag": []
   },
@@ -30,11 +30,11 @@
    "info": [],
    "flag": []
   },
-  "5befc2d583": {
+  "eb6cb9b95d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(81>70)"
+    "voice: too_long(94>85)"
    ],
    "flag": []
   },
@@ -50,21 +50,27 @@
    "info": [],
    "flag": []
   },
-  "ce95ca6b3f": {
+  "5b9b3fcc21": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(77>70)"
+    "voice: long(78>70)"
    ],
    "flag": []
   },
-  "e4f9891bef": {
+  "a5a46429d7": {
    "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
+   "warn": [
+    "answer_collision: Answer collides with 3 other question(s); top match idx=159 jaccard=1.00"
+   ],
+   "info": [
+    "voice: too_long(108>85)"
+   ],
+   "flag": [
+    "tell:stem_echoes: answer text appears verbatim in the stem"
+   ]
   },
-  "50b85d6ca2": {
+  "7171bdeab2": {
    "fail": [],
    "warn": [],
    "info": [],
