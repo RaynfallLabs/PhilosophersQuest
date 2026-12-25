@@ -829,3 +829,25 @@ All eight are taken. The economics stands as ruled. Every wrong choice of the ju
 - THE GREAT DEPRESSION is named in a stem.
 - ROTHBARD: say in the context that the Federal Reserve is the country's central bank and what that means in plain words, and move the count of money behind the story.
 - FOR THE CARD: buying on borrowed money, one worker in four with whose count, what set off the mob in Tulsa, and the Red Scare in a clause if there is room.
+
+## boom-and-crash, after the fact-check (stands over 'after the judge')
+All eleven keys hold. Take every mend in factcheck.json as it is written. Beyond them:
+- HARDING: the stem no longer says that he offered no rescue. It says, in his own words, that he had 'little enthusiasm' for relief 'from the public treasury'. The context tells that the slump ended in July 1921 and that the farm loans which he had asked for were voted in late August, when it was already over: the dates make the case and nothing is hidden. Grant is told in our own words: the last American slump that the government left to cure itself.
+- CAPONE: the fact-check's stem and context for the judge's question; the third wrong choice is 'Had the men on the list arrested'. Du Pont's letter, repeal and the lost income tax receipts stay in the context, with the third of revenue dated before 1913.
+- HOOVER: 'Rothbard showed that these measures made the slump deeper and longer.' That is no softer and is exact. One worker in four, by Stanley Lebergott's count.
+- MACARTHUR: 'does not fit what another office of the government had found out about the marchers'.
+- TULSA: someone tore the story out of the paper's own file before libraries filmed it. The number of the dead in the stem is 'dozens of people there, perhaps as many as 300'.
+- THE DUST BOWL: 'led farmers to plow up more of the dry grassland'; 'dry land that had never been farmed'.
+- SIOUX CITY (R2) is the first substitute, as the missing word of Roosevelt's own sentence. R3 is out.
+
+## roosevelts-new-deal, after the fact-check
+All eleven keys hold. Take every mend in factcheck.json as it is written. Beyond them:
+- THE CASE STANDS AS RULED. Two facts beside it are for exactness and not for balance: do not write that the New Deal tripled federal spending from 1929 (1933 already stood at 8 percent), and do not write in our own voice that as many were jobless in 1939 as in 1933. Morgenthau said it, the words are his, and the two counts stand beside them.
+- THE COTTON CONTRACT: 'Keep half as many tenants as before' for the one that stood too near; 'Critics reckoned that the contract gave a cropper only about 11 percent of the government's payment.'
+- SCHECHTER: 'The code had been kept secret from the sellers' for the hearing.
+- THE CORPS: 'To pay for his own food in camp' for the uniform; the Senate committee and the Hatch Act as mended.
+- PERKINS: it was her own committee that she kept in the dark, and her 'vision' goes into the context.
+- MISES spoke in Czechoslovakia, to German-speaking factory owners.
+- FILBURN: 'He would wear out his land sooner' for the eggs and milk, which the law itself named.
+- RESERVES: R1 (Pittsburgh, 'Cut it by a quarter') is the first substitute and is worth an eleventh's place if another falls; its context says that he left the way open for 'starvation and dire need'. R4 second, asked of Robert Jackson. R2 and R5 are out.
+- The judge is asked to test hardest Maged (the smallest and strangest offense), the promise of the Corps (known), Filburn, du Pont, and the seven years (the number that a case would want).

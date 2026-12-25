@@ -1,0 +1,589 @@
+{
+ "unit": "roosevelts-new-deal",
+ "questions": {
+  "33444d37f9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the old law was passed to stop trade with an enemy in wartime",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/proclamation-2039-bank-holiday-march-6-9-1933-inclusive",
+     "note": "The proclamation names 'Section 5 (b) of the Act of October 6, 1917 (40 Stat. L. 411), as amended'. That is the Trading with the Enemy Act: https://www.everycrsreport.com/reports/95-753.html."
+    },
+    {
+     "claim": "WRONG CHOICES: food prices in the war, the Federal Reserve Banks, one paper money",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/proclamation-2039-bank-holiday-march-6-9-1933-inclusive",
+     "note": "Each is what another law was for (1917, 1913, 1863-64). The proclamation names none of them."
+    },
+    {
+     "claim": "STEM: 1 a.m. on March 6, 1933; less than two days in office; every bank",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933",
+     "note": "'at 1:00 a.m. on Monday, March 6'. The paper itself is dated '6th day of March-1 A.M.' He had taken office at noon on March 4."
+    },
+    {
+     "claim": "STEM: the first fireside chat, that Sunday; safer than under the mattress; the money came back",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/fireside-chat-banking",
+     "note": "March 12, 1933: 'I can assure you that it is safer to keep your money in a reopened bank than under the mattress.' 'Deposits far exceeded withdrawals' when the banks opened (Federal Reserve history)."
+    },
+    {
+     "claim": "CONTEXT: 'investigate, regulate, or prohibit'; the study for Congress; the clause as widened on March 9",
+     "result": "ok",
+     "source": "https://www.everycrsreport.com/reports/95-753.html",
+     "note": "'By its terms, however, the Act seemed intended for use only in time of war.' 'during any other period of national emergency declared by the President'. Congress approved the holiday after the fact on March 9: https://newbagehot.yale.edu/node/435."
+    },
+    {
+     "claim": "CONTEXT: 90 percent by March 15; about 4,000 banks never reopened",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933",
+     "note": "'banks controlling 90 percent of the country's banking resources had resumed operations'; 'some 4,000 banks would remain closed forever'."
+    },
+    {
+     "claim": "CONTEXT: no Canadian bank failed in the Depression; branches from coast to coast",
+     "result": "ok",
+     "source": "https://www.nber.org/papers/w4546.pdf",
+     "note": "Bordo, Redish and Rockoff (search extract; the page refuses): nationwide branch banking, one large failure since the war (the Home Bank, 1923), and 'no failures during the Great Depression'. Canada's banks did merge and close many branches in those years; the draft does not say otherwise."
+    }
+   ]
+  },
+  "8db3c687be": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: an owner had to keep as many tenants as before, not the same ones",
+     "result": "ok",
+     "source": "https://www.marxists.org/history/etol/writers/preis/1948/03/wallace.htm",
+     "note": "The page prints Wallace's reading: not the same tenants, only 'the same number of tenants'. The telegram of February 12, 1935, to the county agents, that Section 7 did not bind owners to keep the same tenants, is seen in two search extracts of Peter Irons's The New Deal Lawyers; the book's page would not open, so DO NOT QUOTE THE TELEGRAM."
+    },
+    {
+     "claim": "WRONG CHOICE: 'Keep as many tenants as he had work for'",
+     "result": "uncertain",
+     "source": "https://allrelativelaw.blogspot.com/2008/12/new-deal-for-share-croppers.html",
+     "note": "TOO NEAR. The clause said that the owner 'shall, in so far as possible, maintain on this farm the normal number of tenants', and owners read 'in so far as possible' as just this. A student who has read the clause could defend it. SWAP: 'Keep half as many tenants as before', which keeps the two pairs."
+    },
+    {
+     "claim": "WRONG CHOICES: tenants with children; tenants of ten years",
+     "result": "ok",
+     "source": "https://allrelativelaw.blogspot.com/2008/12/new-deal-for-share-croppers.html",
+     "note": "Neither is in the clause as printed. Its one exception is a tenant who made himself 'a nuisance or a menace to the welfare of the producer', so never offer 'tenants who made no trouble'."
+    },
+    {
+     "claim": "STEM: 10 million acres; about six million pigs; Wallace; to raise prices",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Agricultural_Adjustment_Act",
+     "note": "'over 10 million acres of growing cotton were plowed under'; about 6.2 million pigs and 222,000 sows. Time, July 24, 1933, has Wallace's own figure of 'at least 10,000,000 acres': https://time.com/archive/6751336/farmers-plow-under/."
+    },
+    {
+     "claim": "STEM: Frank's lawyers held for the same families; Wallace let Frank be fired in February 1935 and settled the clause",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/economics/encyclopedias-almanacs-transcripts-and-maps/sharecroppers",
+     "note": "'keeping the same individuals for the contract's duration'; Chester Davis asked for the firing, and Wallace gave way."
+    },
+    {
+     "claim": "CONTEXT: 'One study found that croppers got only about 11 percent of the good of the program.'",
+     "result": "error",
+     "source": "https://www.encyclopedia.com/economics/encyclopedias-almanacs-transcripts-and-maps/sharecroppers",
+     "note": "The page has no study and does not speak of the whole program. Critics said that the contract by its own terms 'required landlords to give sharecroppers only about 11 percent of the benefit'. MEND: 'Critics reckoned that the contract gave a cropper only about 11 percent of the government's payment.'"
+    },
+    {
+     "claim": "CONTEXT: complaints above all from eastern Arkansas; the union of 1934, Black and white",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Southern_Tenant_Farmers%27_Union",
+     "note": "July 1934, at Tyronza, Arkansas; 'open to all races'. Complaints of 'cheating and eviction ... especially in eastern Arkansas': the encyclopedia above. The owners did the evicting: PRINT 'Complaints that owners had put families out came in above all from eastern Arkansas'."
+    },
+    {
+     "claim": "CONTEXT: Wallace to Frank, 'You've been the best fighter I've had for my ideas, but I've had to fire you.'",
+     "result": "ok",
+     "source": "https://spartacus-educational.com/NDjerome_frank.htm",
+     "note": "'Jerome, you've been the best fighter I've had for my ideas, but I've had to fire you', from Sidney Baldwin's Poverty and Politics (1968). Only the name is left off."
+    },
+    {
+     "claim": "CONTEXT: most pigs too small for meat; grease and inedible meal; 100 million pounds of pork to families on relief",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/article/1999/the-porcine-slaughter-of-the-innocents",
+     "note": "'Some 5 million light hogs, averaging 53 pounds' were 'processed into inedible meat and bone meal'. Grease and tankage: a search extract. 'Around 100 million pounds of edible pork': Grokipedia's page."
+    },
+    {
+     "claim": "CONTEXT: struck down in January 1936; a new act in 1938",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/297/1",
+     "note": "United States v. Butler, January 6, 1936, 6 to 3."
+    }
+   ]
+  },
+  "0059a88ab9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he charged 35 cents and not 40 to press a suit",
+     "result": "ok",
+     "source": "https://finaeon.com/man-jailed-for-charging-35-cents-but-market-skyrockets-15/",
+     "note": "A page other than George Will's column has the whole case. A wire report from New York of April 21, 1934, printed in the New Zealand Herald, has the same price, fine and term (search extract): https://paperspast.natlib.govt.nz/newspapers/NZH19340423.2.92."
+    },
+    {
+     "claim": "WRONG CHOICES: his helper's pay, his hours, the Blue Eagle",
+     "result": "ok",
+     "source": "https://finaeon.com/man-jailed-for-charging-35-cents-but-market-skyrockets-15/",
+     "note": "No page tells of a helper, of late hours or of a false eagle. The eagle went up afterward."
+    },
+    {
+     "claim": "STEM: New Jersey's own law; the judge; April 20, 1934; 100 dollars and 30 days",
+     "result": "ok",
+     "source": "https://finaeon.com/man-jailed-for-charging-35-cents-but-market-skyrockets-15/",
+     "note": "He 'pled guilty to the charge that he had violated the New Jersey State Recovery Act'. Judge Robert V. Kinkead sent him to the county jail."
+    },
+    {
+     "claim": "STEM: from Poland; four children; a small shop",
+     "result": "ok",
+     "source": "https://finaeon.com/man-jailed-for-charging-35-cents-but-market-skyrockets-15/",
+     "note": "'a tailor of Polish descent'; four children. George Will calls him an immigrant."
+    },
+    {
+     "claim": "CONTEXT: three days; the fine taken back; the lecture's words; a vague idea of the code",
+     "result": "ok",
+     "source": "https://www.deseret.com/2010/9/16/20141059/george-f-will-new-deal-recovery-pressed-for-market-uniformity/",
+     "note": "He sat from Friday to Monday. The lecture's words are the New York Times reporter's, not the judge's: the draft puts them after 'gave him', which is right. That he was 'only vaguely aware of the existence of a code' is what he told the judge. THE JUDGE'S OWN WORDS are on the other page: 'The idea was to teach you a lesson.'"
+    },
+    {
+     "claim": "CONTEXT: more than 500 codes and some 22 million workers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/National_Recovery_Administration",
+     "note": "Wikipedia says about 23 million."
+    },
+    {
+     "claim": "CONTEXT: Fred Perkins, 18 days and 1,500 dollars",
+     "result": "ok",
+     "source": "https://time.com/archive/6755963/labor-little-martyrs",
+     "note": "Time, September 28, 1936: he 'could not pay workers in his battery plant NRA code wages', 'went to jail for 18 days' and 'was fined $1,500'."
+    }
+   ]
+  },
+  "14d9479844": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Congress had left the president free to make laws",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/295/495",
+     "note": "'But Congress cannot delegate legislative power to the President to exercise an unfettered discretion to make whatever laws he thinks may be needed or advisable for the rehabilitation and expansion of trade or industry.' The draft's cut stops before 'for the rehabilitation and expansion of trade or industry' and loses nothing that matters."
+    },
+    {
+     "claim": "STEM: the other ground, sales within one state; nine to none; Hughes; May 1935",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/295/495",
+     "note": "May 27, 1935. Where the effect on trade between states is 'only indirect', such dealings 'remain within the domain of state power'."
+    },
+    {
+     "claim": "WRONG CHOICE: big firms and small ones",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/295/495",
+     "note": "The opinion only repeats the act's own words against codes that 'eliminate or oppress small enterprises'. It rests nothing on them."
+    },
+    {
+     "claim": "WRONG CHOICE: 'The sellers had been given no fair hearing'",
+     "result": "uncertain",
+     "source": "https://www.law.cornell.edu/supremecourt/text/295/495",
+     "note": "The Court left due process aside ('unnecessary to discuss other questions'), but inside its first ground it does complain of hearings: the Trade Commission had to give 'notice and hearing', and the Recovery Act 'dispenses with this administrative procedure'. A careful reader could point to that. SWAP: 'The code had been kept secret from the sellers', which the opinion nowhere says."
+    },
+    {
+     "claim": "WRONG CHOICE: the emergency was over",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/295/495",
+     "note": "The Court never says so. 'Extraordinary conditions do not create or enlarge constitutional power.' Exact."
+    },
+    {
+     "claim": "STEM: the coop question, and who asked it",
+     "result": "ok",
+     "source": "https://lonedissent.org/transcripts/pre-1955/a-l-a-schechter-poultry-corp-v-united-states",
+     "note": "Justice Sutherland to Joseph Heller, the brothers' lawyer: 'Well suppose, however, that all the chickens have gone over to one end of the coop?' The argument was on May 2 and 3, 1935."
+    },
+    {
+     "claim": "STEM: a buyer had to take what came; the brothers let buyers choose; found guilty of that and more",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/295/495",
+     "note": "A buyer had to take 'the run of any half coop, coop, or coops'. Eighteen counts, and conspiracy; one was the sale of 'an unfit chicken'."
+    },
+    {
+     "claim": "CONTEXT: Cardozo; Darrow's board; the brothers' due process claim",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/National_Recovery_Administration",
+     "note": "'This is delegation running riot.' Darrow's board sat from March to June 1934 and reported that the codes helped cartels. 'It' in 'it denied them due process' has nothing to stand for: PRINT 'the brothers' lawyers had said that the code denied them due process of law'."
+    }
+   ]
+  },
+  "143388df71": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: judges too old to keep up with the work",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/message-congress-the-reorganization-the-judicial-branch-the-government",
+     "note": "'the personnel of the Federal Judiciary is insufficient to meet the business before them'; 'the question of aged or infirm judges'; 'younger blood will vitalize the courts'."
+    },
+    {
+     "claim": "WRONG CHOICES against the whole message",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/message-congress-the-reorganization-the-judicial-branch-the-government",
+     "note": "The message counts no votes of the Supreme Court and does not say who named the justices. It does complain that 'Statutes which the Congress enacts are set aside or suspended for long periods of time', by lower judges' injunctions. The wrong choice names the Court and the voters, so it stands; never widen it to 'courts had held up laws'."
+    },
+    {
+     "claim": "CONTEXT: 'often unable to perceive their own infirmities'",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/message-congress-the-reorganization-the-judicial-branch-the-government",
+     "note": "'Those not so fortunate are often unable to perceive their own infirmities.' He speaks of judges whose health had failed, not of all old ones. PRINT: 'and that judges whose health was failing were \"often unable to perceive their own infirmities.\"'"
+    },
+    {
+     "claim": "STEM: as many as six; CONTEXT: for each one over 70 who stayed on",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Judicial_Procedures_Reform_Bill_of_1937",
+     "note": "One for each who had served ten years and did not retire within six months of turning 70; six at most."
+    },
+    {
+     "claim": "CONTEXT: the radio talk of March 9 and its three other points",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/fireside-chat-17",
+     "note": "A 'five-to-four vote'; 'practically every President of the United States had appointed at least one member of the Supreme Court'; 'thwart the will of the people'. The quoted sentence begins 'We have, therefore, reached the point as a Nation where we must take action to save the Constitution from the Court and the Court from itself.' The draft's capital W makes it a sentence of its own. PRINT: 'and he said that \"we must take action to save the Constitution from the Court and the Court from itself.\"'"
+    },
+    {
+     "claim": "CONTEXT: Hughes, 'fully abreast of its work'",
+     "result": "ok",
+     "source": "https://supremecourthistory.org/films/fdr-courtpacking-controversy-full-script/",
+     "note": "In his letter, read to the committee on March 22."
+    },
+    {
+     "claim": "CONTEXT: seven of the ten signers were Democrats; the report's words",
+     "result": "ok",
+     "source": "https://supremecourthistory.org/films/fdr-courtpacking-controversy-full-script/",
+     "note": "The words: 'We recommend the rejection of this bill as a needless, futile, and utterly dangerous abandonment of constitutional principle.' https://teachingamericanhistory.org/document/reorganization-of-the-federal-judiciary. That page dates it June 7 and Wikipedia June 14; print no day."
+    },
+    {
+     "claim": "CONTEXT: July 22, 70 to 20; the Court had begun to uphold his laws",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Judicial_Procedures_Reform_Bill_of_1937",
+     "note": "The Wagner Act on April 12 and Social Security on May 24, 1937."
+    }
+   ]
+  },
+  "c14910eacc": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: he had to promise to send most of his pay home",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/2006/fall/ccc.html",
+     "note": "Recruits 'had to promise to send allotments of $22-$25 a month back home to family dependents'."
+    },
+    {
+     "claim": "WRONG CHOICE: 'To pay back the cost of his uniform'",
+     "result": "error",
+     "source": "http://www.justinmuseum.com/famjustin/cccoath.html",
+     "note": "TOO NEAR. The oath of enrollment (printed here from the Corps's handbook of about 1940) made him answer for his gear: articles issued to him stayed the government's, and 'willful destruction, loss, sale or disposal of such property' left him 'financially responsible for the cost thereof'. SWAP: 'To pay for his own food in camp'. Food, bed, clothes and a doctor were given besides the pay."
+    },
+    {
+     "claim": "WRONG CHOICES: a year in the Army; back to a farm",
+     "result": "ok",
+     "source": "http://www.justinmuseum.com/famjustin/cccoath.html",
+     "note": "Neither is in the oath, which has him stay his term, obey those in charge and keep the rules. So never offer 'to obey orders' or 'to stay six months'."
+    },
+    {
+     "claim": "STEM: 'young men aged 18 to 25'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Civilian_Conservation_Corps",
+     "note": "True of 1933. It was 17 to 28 from 1935 and 17 to 23 from 1937, and older veterans had camps of their own. PRINT: 'took young men, at first aged 18 to 25,'."
+    },
+    {
+     "claim": "STEM: the Works Progress Administration; the Tennessee Valley's dams and nearly 2,900 families",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Norris_Dam",
+     "note": "'2,841 families and 5,226 graves were relocated'. The same page also has 3,000, and a later history of the Authority 3,500, so 'nearly 2,900' is the low count. 'about 2,900 families or more' is the safest."
+    },
+    {
+     "claim": "CONTEXT: 30 dollars; about 25 home; six months; two and a half to three million men; three billion trees",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/2006/fall/ccc.html",
+     "note": "'compulsory allotment of $25': Wikipedia."
+    },
+    {
+     "claim": "CONTEXT: 'there was no military training'",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/2006/fall/ccc.html",
+     "note": "'There would be no drills or weapons training, no saluting, no MPs or guardhouses.'"
+    },
+    {
+     "claim": "CONTEXT: the law on race; Fechner's order of July 1935",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/company-818-and-segregation-in-the-civilian-conservation-corps.htm",
+     "note": "'no discrimination shall be made on account of race, color, and creed'; in 1935 he 'ordered \"complete segregation of colored and White enrollees.\"' July: a search extract of John Salmond's history. It allowed mixed camps where Black recruits were too few to fill a company, and most camps had been separate before."
+    },
+    {
+     "claim": "CONTEXT: 'In 1938 a Senate committee found ...'",
+     "result": "uncertain",
+     "source": "https://encyclopedia.com/economics/encyclopedias-almanacs-transcripts-and-maps/hatch-act-1939",
+     "note": "It looked into the elections of 1938 and gave its findings in January 1939. MEND: 'A Senate committee that looked into the elections of 1938 found that bosses in the Works Progress Administration had pressed their workers to help the Democrats.' Grokipedia: supervisors were 'coercing WPA workers into partisan activities'."
+    },
+    {
+     "claim": "CONTEXT: 'The Hatch Act of 1939 barred people on relief jobs from campaigning.'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Hatch_Act",
+     "note": "That is not what the act is for on the pages that tell its terms. It forbade using money 'designated for relief or public works for electoral purposes', forbade officials to buy or force votes with jobs and relief, and kept federal employees from 'any active part' in campaigns. MEND: 'The Hatch Act of 1939 forbade officials to use relief money or relief jobs to win votes.'"
+    }
+   ]
+  },
+  "58bb34cd27": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the power to raise taxes",
+     "result": "ok",
+     "source": "https://socialwelfare.library.vcu.edu/social-security/the-roots-of-social-security-by-frances-perkins/",
+     "note": "Her speech of October 23, 1962, read on this page: 'The taxing power, my dear, the taxing power. You can do anything under the taxing power.'"
+    },
+    {
+     "claim": "WRONG CHOICES: borrowing, trade between states, emergency",
+     "result": "ok",
+     "source": "https://cafehayek.com/2012/08/quotation-of-the-day-380.html/print",
+     "note": "NO OTHER TELLING GIVES ANOTHER POWER. The second version is 'The taxing power of the federal government, my dear; the taxing power is sufficient for everything you want and need.'"
+    },
+    {
+     "claim": "STEM: a tea; he looked around, put up his hand and spoke in confidence",
+     "result": "ok",
+     "source": "https://socialwelfare.library.vcu.edu/social-security/the-roots-of-social-security-by-frances-perkins/",
+     "note": "'He looked around to see if anyone was listening. Then he put his hand up like this, confidentially'. She was calling on Mrs. Stone."
+    },
+    {
+     "claim": "CONTEXT: 'She told Roosevelt what she had learned, but not from whom.'",
+     "result": "error",
+     "source": "https://www.cambridge.org/core/journals/law-and-history-review/article/abs/sympathetic-state/E55B595019AABB41E9138B576C89F4DE",
+     "note": "THE WRONG MAN. In her book of 1946 she told Roosevelt, and swore him to silence 'as to the source of my sudden superior legal knowledge'. It was her own committee that she kept in the dark: 'I never told them how I got my great information. As far as they knew, I went out into the wilderness and had a vision' (https://fee.org/?p=47478). MEND: 'She told Roosevelt and made him promise to keep the secret. Her committee never learned how she knew. \"As far as they knew,\" she said, \"I went out into the wilderness and had a vision.\"'"
+    },
+    {
+     "claim": "CONTEXT: upheld 7 to 2 in May 1937, with Stone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Helvering_v._Davis",
+     "note": "May 24, 1937. The Court rested the pensions on the power to spend for the 'general welfare', and the tax was upheld beside it. So never write that the Court agreed with Stone's reason."
+    },
+    {
+     "claim": "CONTEXT: about 65 percent of Black workers and about 27 percent of white workers",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/BB47A78FB42748203E43CBDF1AABE8F2/core-reader",
+     "note": "65 percent is on this page; 65 and 27 together are at https://en.wikipedia.org/wiki/Social_Security_Act (search extract). Larry DeWitt's paper, where they come from, refuses to open; its counts from the census of 1930, in search extracts, are 3,564,044 Black workers and 11,460,906 white ones left out, and they fit the two shares. In numbers, three in four of those left out were white."
+    },
+    {
+     "claim": "CONTEXT: Morgenthau asked for it because the tax would be hard to collect",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/BB47A78FB42748203E43CBDF1AABE8F2/core-reader",
+     "note": "To the House committee, February 1935: 'I am simply pointing out what I feel is a difficulty.' DeWitt lays the choice to this and finds no proof of the other reason; the draft gives both, each to its holder."
+    },
+    {
+     "claim": "STEM: the first woman in a cabinet; she led the committee; the act of 1935",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frances_Perkins",
+     "note": ""
+    }
+   ]
+  },
+  "a66b232682": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: no one could guess what the rules would be",
+     "result": "ok",
+     "source": "https://www.independent.org/article/2008/12/06/regime-uncertainty-in-1937-and-2008/",
+     "note": "'Uncertainty rules the tax situation, the labor situation, the monetary situation, and practically every legal condition under which industry must operate.' 'It is impossible to even guess at the answers.' Higgs, Depression, War, and Cold War, page 16."
+    },
+    {
+     "claim": "WRONG CHOICES: buyers short of money; timid banks",
+     "result": "ok",
+     "source": "https://www.independent.org/article/2008/12/06/regime-uncertainty-in-1937-and-2008/",
+     "note": "He names neither."
+    },
+    {
+     "claim": "WRONG CHOICE: 'The government had cut back its spending'",
+     "result": "ok",
+     "source": "https://www.independent.org/article/2008/12/06/regime-uncertainty-in-1937-and-2008/",
+     "note": "He asks, 'Are we to have inflation or deflation, more government spending or less?' He does not know which is coming, so he does not complain of a cut. It holds."
+    },
+    {
+     "claim": "STEM: about a third less in the spring of 1938 than a year before",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/recession-of-1937-38",
+     "note": "'industrial production fell 32 percent', by Michael Bordo and Joseph Haubrich's figures; the slump ran from May 1937 to June 1938. Wikipedia has 'almost 30 percent'."
+    },
+    {
+     "claim": "STEM: Jackson's words, 'a strike against the government'",
+     "result": "ok",
+     "source": "https://marginalrevolution.com/marginalrevolution/2008/12/the-capital-str.html",
+     "note": "'a general strike - the first general strike in America - a strike against the government', and 'a strike to coerce political action'. December 29, 1937, to the political scientists' meeting in Philadelphia. He was an assistant attorney general; 'one of Roosevelt's lawyers' is loose. PRINT: 'Robert Jackson of the Justice Department'."
+    },
+    {
+     "claim": "STEM: the FBI 'found nothing of substance'",
+     "result": "ok",
+     "source": "https://marginalrevolution.com/marginalrevolution/2008/12/the-capital-str.html",
+     "note": "'revealed nothing of substance': David Kennedy, Freedom from Fear, page 352."
+    },
+    {
+     "claim": "CONTEXT: Morgenthau to the cabinet, 1937",
+     "result": "ok",
+     "source": "https://www.independent.org/article/2008/12/06/regime-uncertainty-in-1937-and-2008/",
+     "note": "Exact."
+    },
+    {
+     "claim": "CONTEXT: the tax of 1936 on kept profits; the Federal Reserve's doubled reserves",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Undistributed_profits_tax",
+     "note": "7 to 27 percent, cut in 1938 and gone in 1939. The reserves were doubled in three steps, August 16, 1936, March 1 and May 1, 1937: https://www.nber.org/papers/W16688 (search extract). THE LEAD SHOULD KNOW that this paper finds that the step did not bind the banks; the draft states only the step itself, which is true."
+    },
+    {
+     "claim": "CONTEXT: 14.3 and 19 percent by Lebergott",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext",
+     "note": "Table 1. By Darby's count, 9.1 and 12.5."
+    }
+   ]
+  },
+  "b370312667": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: people in jobs made by the government",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext",
+     "note": "'For Lebergott, persons on work relief are unemployed, while Darby counts them as employed.' Robert Margo lays the whole gap to this and names no other difference."
+    },
+    {
+     "claim": "WRONG CHOICES: pensioners, short hours, those who had stopped looking",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext",
+     "note": "He gives none of them as a difference between the two."
+    },
+    {
+     "claim": "STEM: Morgenthau's words of May 9, 1939, READ IN THE RECORD",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/archival-collection/diaries-henry-morgenthau-jr-6880/volume-189-634762/content/fulltext/morgenthau-diaries-0249",
+     "note": "'Now, gentlemen, we have tried spending money. We are spending more than we have ever spent before and it does not work.' Much later: 'I say after eight years of this Administration we have just as much unemployment as when we started.' MR. DOUGHTON: 'And an enormous debt to boot!' HM,JR: 'And an enormous debt to boot!' Letter for letter in the draft, and the two parts are rightly kept apart. (The Administration was six years old; he says eight.)"
+    },
+    {
+     "claim": "STEM: 'met two congressmen in private'",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/archival-collection/diaries-henry-morgenthau-jr-6880/volume-189-634762/content/fulltext/morgenthau-diaries-0249",
+     "note": "In the room: Doughton, Cooper, John Hanes of the Treasury, and Mrs. Klotz, his secretary. Private is right."
+    },
+    {
+     "claim": "CONTEXT: what frightened people most",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/archival-collection/diaries-henry-morgenthau-jr-6880/volume-189-634762/content/fulltext/morgenthau-diaries-0249",
+     "note": "'The biggest deterrent of all, I think, is that the country does not know when the end is in sight and this unbalancing of the budget, that's the biggest deterrent of all and that's what frightens people.' THE LEAD SHOULD KNOW that his cure was higher taxes on people like himself ('We have never begun to tax the people in this country the way they should be'), and that he also said, 'We have never made good on our promises.' The draft claims nothing against that."
+    },
+    {
+     "claim": "CONTEXT: 3.2 in 1929; six times and four times; 24.9 and 20.6 in 1933; Darby in 1976",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext",
+     "note": "19.0 / 3.2 = 5.9; 12.5 / 3.2 = 3.9. By both counts fewer were jobless in 1939 (17.2 and 11.3) than in 1933, so 'just as much' must stay in Morgenthau's mouth, as it does, with 1933 beside it."
+    }
+   ]
+  },
+  "79bdd0d4c2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: about seven years",
+     "result": "ok",
+     "source": "https://www.historynewsnetwork.org/article/fdrs-policies-prolonged-depression-by-7-years-ucla",
+     "note": "The university's own release of August 2004: the policies 'thwarted economic recovery for seven long years'; the slump 'would have ended in 1936 instead of the year when they believe the slump actually ended: 1943.'"
+    },
+    {
+     "claim": "WRONG CHOICES: one, three and twelve years",
+     "result": "ok",
+     "source": "https://www.historynewsnetwork.org/article/fdrs-policies-prolonged-depression-by-7-years-ucla",
+     "note": "No other length is given."
+    },
+    {
+     "claim": "CONTEXT: 11 industries, 25 percent; 19 industries, 23 percent",
+     "result": "ok",
+     "source": "https://www.historynewsnetwork.org/article/fdrs-policies-prolonged-depression-by-7-years-ucla",
+     "note": "'wages in 11 key industries averaged 25 percent higher than they otherwise would have done'; 'prices across 19 industries averaged 23 percent above where they should have been.'"
+    },
+    {
+     "claim": "STEM: the codes, then the act of 1935, kept pay high",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/research/working-papers/new-deal-policies-and-the-persistence-of-the-great-depression-a-general-equilibrium-analysis",
+     "note": "'New Deal cartelization policies are an important factor in accounting for the post-1933 Depression'; the link between 'paying high wages and collusion' did the harm. The release names the act of 1935 as well."
+    },
+    {
+     "claim": "CONTEXT: 'Ludwig von Mises had told German industrialists in February 1931'",
+     "result": "error",
+     "source": "https://riim.eseade.edu.ar/wp-content/uploads/2016/07/Ludwig-von-Mises.pdf",
+     "note": "The day is right, February 28, 1931, but the meeting was at Teplitz-Schönau in Czechoslovakia, of that country's German-speaking factory owners (search extracts of the lecture's own first note and of Mises's biography). As printed, a reader puts it in Germany. What he said on wages is seen only in the draft's search extract, since the pages refuse; I saw his line that relief for the jobless 'actually makes unemployment a long-term mass phenomenon'. MEND: 'Ludwig von Mises had told a meeting of German-speaking factory owners in Czechoslovakia in February 1931 that wages driven above the market's rate bring mass unemployment that lasts.'"
+    },
+    {
+     "claim": "CONTEXT: Flint, 44 days, until the company agreed to deal with the union",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flint_sit-down_strike",
+     "note": "December 30, 1936, to February 11, 1937."
+    },
+    {
+     "claim": "CONTEXT: 3 percent in 1929, almost 10 in 1939, 20 in 2016",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYONGDA188S",
+     "note": "2.99, 9.78 and 20.50: federal net outlays as a share of gross domestic product. 1933 was 8.04, so more than half of the rise came before the New Deal's first full year, partly because the country was producing so much less. The line names only 1929 and 1939 and is true; do not add 'the New Deal tripled it'. MEND, if wanted, exact: 'about 3 percent ... almost 10 percent ... and more than 20 percent in 2016'."
+    }
+   ]
+  },
+  "9792f486eb": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: he would buy less from others",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/317/111",
+     "note": "If it is 'never marketed, it supplies a need of the man who grew it which would otherwise be reflected by purchases in the open market. Home-grown wheat in this sense competes with wheat in commerce.'"
+    },
+    {
+     "claim": "WRONG CHOICE: 'He would sell more eggs and milk'",
+     "result": "error",
+     "source": "https://www.law.cornell.edu/supremecourt/text/317/111",
+     "note": "A SECOND WAY THAT THE LAW ITSELF NAMED. The act counted wheat as marketed when it was fed 'to poultry or livestock' that were sold, or whose products were, and the opinion prints that rule and says that Filburn sold milk and eggs. The stem even tells the reader that he fed his wheat to cattle and hens. A good student could defend it. SWAP: 'He would wear out his land sooner', which the opinion nowhere says."
+    },
+    {
+     "claim": "WRONG CHOICE: 'He had bought his seed elsewhere'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/317/111",
+     "note": "He kept his own seed 'for the following seeding'."
+    },
+    {
+     "claim": "WRONG CHOICE: 'He had taken federal money for it'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/317/111",
+     "note": "The committee refused him a marketing card for this crop. The line on what the government 'subsidizes' answers his complaint about due process."
+    },
+    {
+     "claim": "STEM: 11.1 and 23 acres; 117.11 dollars; unpaid; the use of his wheat",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/317/111",
+     "note": "'a wheat acreage allotment of 11.1 acres'; 'He sowed, however, 23 acres'; 239 bushels; '49 cents a bushel, or $117.11 in all'. The use of this crop 'has not been expressly stated', and the stem rightly does not say."
+    },
+    {
+     "claim": "CONTEXT: 'trivial by itself'; no justice disagreed; what it 'subsidizes'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/317/111",
+     "note": "Exact: 'It is hardly lack of due process for the Government to regulate that which it subsidizes.' Unanimous, November 9, 1942: https://en.wikipedia.org/wiki/Wickard_v._Filburn."
+    },
+    {
+     "claim": "CONTEXT: 1995, 'perhaps the most far reaching example'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supct/html/93-1260.ZO.html",
+     "note": "'Even Wickard, which is perhaps the most far reaching example of Commerce Clause authority over intrastate activity'. United States v. Lopez, April 26, 1995."
+    },
+    {
+     "claim": "CONTEXT: 2005, home-grown marijuana",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gonzales_v._Raich",
+     "note": "June 6, 2005, 6 to 3. The two women used it as medicine under California's law. PRINT, if there is room: 'marijuana that sick people grew at home for themselves'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No judge.json was in the folder when I finished, so there are no JUDGE'S NEW WORDS here. All eleven keys hold, and so does THE CASE. Facts that the lead has to know beside it: federal spending already stood at 8 percent of output in 1933, and by both counts fewer were jobless in 1939 than in 1933; no line as worded denies either. RESERVES, checked in full. R1 (Pittsburgh, October 19, 1932): USABLE. 'to reduce the cost of current Federal Government operations by 25 percent', https://www.presidency.ucsb.edu/documents/campaign-address-the-federal-budget-pittsburgh-pennsylvania. He also spoke for a tax on beer and hoped that no other tax would rise, so 'Pay for it by a tax on the rich' is a clean wrong choice and 'by a tax on beer' would not be. He kept the way open to spend on 'starvation and dire need', which the context must say. R2 (Gavin Wright, 80 percent): NOT USABLE AS WRITTEN. The page read says only that 'about 80 percent of the state-by-state variation in New Deal expenditures per capita could be statistically accounted for by political variables'; it has nothing on the West and the South, and John Wallis answered that economic need mattered more, which makes 'How many had no work' a rival answer. His paper would have to be opened first. R3 (Fred Perkins): USABLE; Time, September 28, 1936. R4 (the strike of capital): USABLE; the words are Jackson's, so ask whom Robert Jackson blamed, not 'Roosevelt's men'. R5 (the pigs): true, but keep it out: a twin, and about 100 million pounds of pork did go to the hungry. WRONGS WITHOUT A DOER: the evicted families (mended: the owners). The rest have one: Fechner, Kinkead's court, Wallace, the bosses of the Works Progress Administration. FACTS.MD to mend with these: F8 (no study; critics, and the contract), F10 (the clause's 'in so far as possible'), F19 (the opinion on notice and hearing), F25 (the oath and the gear), F28 (January 1939, and what the Hatch Act forbade), F30 (she told Roosevelt her source and kept it from her committee; two tellings, one power), F44 (Czechoslovakia), F49 (feeding to livestock counted as marketing), R2. NOT OPENED: Irons's book with Wallace's telegram, DeWitt's paper, the National Bureau's papers on Canada's banks, Mises's lecture, Cole and Ohanian's own paper (a file; the release and the abstract were read), Perkins's book of 1946 (its words come through a law journal's note), the Senate committee's report on the Works Progress Administration, the New York Times of April 1934, the Hatch Act's text, Salmond's history. WebFetch gives short quotations and not the page, so documents were read in pieces."
+}
