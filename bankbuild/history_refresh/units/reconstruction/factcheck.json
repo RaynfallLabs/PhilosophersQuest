@@ -1,0 +1,572 @@
+{
+ "unit": "reconstruction",
+ "questions": {
+  "01a5f0858e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: besides his kin, Brown named the men who had owned them",
+     "result": "ok",
+     "source": "https://www.informationwanted.org/items/show/109",
+     "note": "Opened. 'He belonged to George Fisher, of Hardy County, Va'; his uncles 'were Richard and Jacob Cassam, owned by McCoy'. No other person outside the family is named."
+    },
+    {
+     "claim": "Wrong: dealers, ministers, soldiers",
+     "result": "ok",
+     "source": "https://www.informationwanted.org/items/show/109",
+     "note": "The notice names no dealer, minister, church or soldier."
+    },
+    {
+     "claim": "Sold away to Louisiana; the notice is of November 1865; he sought a sister and two uncles",
+     "result": "ok",
+     "source": "https://www.informationwanted.org/items/show/109",
+     "note": "The Christian Recorder, November 25, 1865, sent from Baton Rouge. 'Jacob Brown wishes to find his sister and friends, from whom he was sold about eight years ago.' The sister sought is Arena (Arenir), wife of Paul Peterson; Louisa, sold with him, was in New Orleans. The notice also names Louisa's three children. The body has uncle 'Jacob' Cassam, the site's summary 'Joseph'."
+    },
+    {
+     "claim": "A Black newspaper in Philadelphia",
+     "result": "ok",
+     "source": "https://www.informationwanted.org/items/show/4917",
+     "note": "The Christian Recorder, the paper of the African Methodist Episcopal Church."
+    },
+    {
+     "claim": "Black ministers read such notices out in church",
+     "result": "ok",
+     "source": "https://www.informationwanted.org/items/show/4917",
+     "note": "Now sourced to THIS paper, not only the New Orleans one: Last Seen's page on the Christian Recorder says that 'the pastors would read them out in Black churches'. Slate says the same of the New Orleans column. The 'unsure' line in facts.md can go."
+    },
+    {
+     "claim": "Congress set up the Freedmen's Bureau in 1865; it helped some people travel to lost kin",
+     "result": "ok",
+     "source": "https://www.archives.gov/research/african-americans/freedmens-bureau",
+     "note": "March 3, 1865. It 'provided transportation to refugees and freedpeople who were attempting to reunite with their family'."
+    },
+    {
+     "claim": "Thousands placed such notices; people were still doing so in the 1900s",
+     "result": "ok",
+     "source": "https://www.archives.gov/nhprc/projects/catalog/last-seen",
+     "note": "Last Seen's own page gives over 3,500 notices from 275 papers (F3 says 4,500: not what the page says now), and the latest is of 1922. The New Orleans column alone has more than 2,500."
+    },
+    {
+     "claim": "The notices often gave owners' names, to help a reader know the family",
+     "result": "ok",
+     "source": "https://www.informationwanted.org/tagging-protocol-and-glossary",
+     "note": "Opened, in place of the search extract in F2: family notices 'often include the names of former enslavers', among the details that help to trace kin."
+    },
+    {
+     "claim": "One historian puts the share who found their kin at perhaps 2 in 100",
+     "result": "ok",
+     "source": "https://newrepublic.com/article/189020/missing-families-former-slaves",
+     "note": "Judith Giesberg: 'perhaps as low as 2 percent'."
+    },
+    {
+     "claim": "'Hardy County, Virginia'",
+     "result": "ok",
+     "source": "https://www.informationwanted.org/items/show/109",
+     "note": "As Brown wrote it. The county had been in West Virginia since 1863; no change needed."
+    }
+   ]
+  },
+  "babb158c60": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Andrew Johnson had most of the land given back in September 1865",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Special_Field_Orders_No._15",
+     "note": "Circular 15, September 12, 1865, issued under Johnson's direction with Howard's name on it. The Edisto papers call it Johnson's order (https://freedmen.umd.edu/Edisto%20petitions.htm)."
+    },
+    {
+     "claim": "Wrong: Grant, Stanton, Chase",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Special_Field_Orders_No._15",
+     "note": "None gave the order. Howard, whose name was on it, is rightly not a choice."
+    },
+    {
+     "claim": "Frazier's words",
+     "result": "ok",
+     "source": "https://freedmen.umd.edu/savmtg.htm",
+     "note": "Exact: 'The way we can best take care of ourselves is to have land, and turn it and till it by our own labor'. The sentence goes on ('that is, by the labor of the women and children and old men'), and nothing is lost by the cut."
+    },
+    {
+     "claim": "A minister who had bought his own freedom; twenty leaders of Black churches; Savannah, January 1865",
+     "result": "ok",
+     "source": "https://freedmen.umd.edu/savmtg.htm",
+     "note": "January 12, 1865. Aged 67; he bought himself and his wife for $1,000 eight years before. Twenty ministers and church officers chose him to speak; he was one of the twenty."
+    },
+    {
+     "claim": "Four days later Sherman set aside coastal land, up to forty acres for a family",
+     "result": "ok",
+     "source": "https://freedmen.umd.edu/sfo15.htm",
+     "note": "January 16, 1865: 'not more than (40) forty acres of tillable ground', with a 'possessory title' that the president had to approve. No mule in it."
+    },
+    {
+     "claim": "Some 40,000 people had settled there by June",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Special_Field_Orders_No._15",
+     "note": "About 40,000 by June 1865."
+    },
+    {
+     "claim": "Johnson was pardoning the planters, and land came back with the pardon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Freedmen%27s_Bureau",
+     "note": "The amnesty of May 29, 1865 restored property to those pardoned."
+    },
+    {
+     "claim": "Howard went to Edisto; the committee wrote 'landless and Homeless'",
+     "result": "ok",
+     "source": "https://freedmen.umd.edu/Edisto%20petitions.htm",
+     "note": "October 19, 1865; the letter, of October 20 or 21, says 'we are landless and Homeless'. Signed by Henry Bram, Ishmael Moultrie and Yates Sampson."
+    },
+    {
+     "claim": "Stanton was in the room when Frazier spoke",
+     "result": "ok",
+     "source": "https://freedmen.umd.edu/savmtg.htm",
+     "note": "He was there. Sherman was out of the room for one question."
+    }
+   ]
+  },
+  "1767cd3552": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the code forbade freed people to rent a farm in the country",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/black-codes-of-mississippi/",
+     "note": "They might not 'rent or lease any lands or tenements, except in incorporated towns or cities'."
+    },
+    {
+     "claim": "Wrong: 'Rent a house in a town'",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/black-codes-of-mississippi/",
+     "note": "False: towns are the exception, 'in which places the corporate authorities shall control the same'. A town could make its own rules, but the code did not forbid it."
+    },
+    {
+     "claim": "Wrong: 'Teach their children to read'",
+     "result": "ok",
+     "source": "https://teachinglegalhistory.unl.edu/s/oer/item/2089",
+     "note": "False. No clause forbids it, and the apprentice law even told a master to have a child under fifteen taught 'to read and write'."
+    },
+    {
+     "claim": "Wrong: 'Take a new family name'",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/black-codes-of-mississippi/",
+     "note": "No clause on names in the text of the four acts printed there."
+    },
+    {
+     "claim": "Freed people could marry, own goods and go to court",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/black-codes-of-mississippi/",
+     "note": "They could marry one another (never a white person), 'acquire personal property', and 'sue and be sued'."
+    },
+    {
+     "claim": "Each must have a home or a job by January, with a paper to prove it",
+     "result": "ok",
+     "source": "https://teachinglegalhistory.unl.edu/s/oer/item/2089",
+     "note": "'The second Monday of January', 1866, and every year after: 'a lawful home or employment', with written evidence (a license, or a written contract)."
+    },
+    {
+     "claim": "A man found without work, who did not pay his fine, was hired out by the sheriff 'to a white man who would' pay",
+     "result": "error",
+     "source": "https://teachinglegalhistory.unl.edu/s/oer/item/2089",
+     "note": "The writer joined two acts. For a man without work (the vagrant law, section 5) the sheriff hired him out 'to any person who will, for the shortest period of service, pay said fine', with first claim to his employer if he had one. 'To any white person' is in a different act, on other small offenses (section 5 of the act to punish certain offenses). Most who paid were surely white, but the law did not say so here. FIX: 'and if he did not pay, the sheriff hired him out to anyone who would.' Mend F9 to match. The key is not touched."
+    },
+    {
+     "claim": "November 1865; other Southern states soon wrote their own",
+     "result": "ok",
+     "source": "https://www.history.com/articles/black-codes",
+     "note": "Mississippi and South Carolina were first, late in 1865; nearly all the others followed in 1865 and 1866. Mississippi's apprentice act is of November 22."
+    },
+    {
+     "claim": "Courts could bind the children of poor parents to work without pay, a former owner first in line",
+     "result": "ok",
+     "source": "https://calendar.eji.org/racial-injustice/nov/22",
+     "note": "The act of November 22 named no wages for them; it said that 'the former owner of said minors shall have the preference'. Masters did owe food, clothing and care."
+    },
+    {
+     "claim": "Civil Rights Act of 1866, over Johnson's veto: the same right as white citizens to lease and own land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1866",
+     "note": "'inherit, purchase, lease, sell, hold, and convey real and personal property'. Vetoed March 27, law on April 9, 1866 (33 to 15; 122 to 41)."
+    }
+   ]
+  },
+  "b9326ae44b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: three days before the vote Johnson fired the secretary of war",
+     "result": "ok",
+     "source": "https://www.senate.gov/about/powers-procedures/impeachment/impeachment-johnson.htm",
+     "note": "February 21, 1868: he 'ordered Secretary of War Edwin M. Stanton removed from office'."
+    },
+    {
+     "claim": "Wrong: pardoned Davis; vetoed a civil rights bill; called the army out of the South",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1866",
+     "note": "The civil rights veto was in March 1866. The pardon that covered men like Davis came on December 25, 1868. The army stayed in the South all through 1868."
+    },
+    {
+     "claim": "Congress passed 15 laws over his vetoes, still the record",
+     "result": "ok",
+     "source": "https://www.senate.gov/legislative/vetoes/vetoCounts.htm",
+     "note": "29 vetoes, 15 overridden; Truman and Ford are next with 12 each."
+    },
+    {
+     "claim": "The House voted on February 24, 1868; Stevens led the fight there",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thaddeus_Stevens",
+     "note": "126 to 47 (Senate history page)."
+    },
+    {
+     "claim": "Two men carried the sick Stevens to the Senate in a chair",
+     "result": "ok",
+     "source": "https://constitutioncenter.org/blog/on-this-day-the-senate-starts-president-johnsons-impeachment-trial",
+     "note": "He 'had to be carried by two younger men in a chair to the Senate from the House'. Wikipedia (Thaddeus Stevens) also has him carried by bearers."
+    },
+    {
+     "claim": "'a law of 1867 said that Johnson could not dismiss such a man without the Senate's consent'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Tenure_of_Office_Act_(1867)",
+     "note": "This is the very point in dispute at the trial. The act protected cabinet men for the term of the president who had appointed them and a month more, and Lincoln had appointed Stanton, so it was unclear that it covered him. Congress wrote it 'with Stanton in mind' (Wikipedia, Edwin Stanton). FIX: 'and Congress had passed a law in 1867 to stop Johnson from dismissing such a man without the Senate's consent.' That is true whichever way the act is read."
+    },
+    {
+     "claim": "Stanton shut himself up in his office and would not leave",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Impeachment_of_Andrew_Johnson",
+     "note": "He barricaded himself in the War Department; Wikipedia adds that he slipped home now and then."
+    },
+    {
+     "claim": "35 to 19 in May, one short of two thirds; Ross and six other Republicans voted to acquit",
+     "result": "ok",
+     "source": "https://www.senate.gov/about/powers-procedures/impeachment/impeachment-johnson.htm",
+     "note": "May 16, and again May 26. Fessenden, Fowler, Grimes, Henderson, Ross, Trumbull and Van Winkle."
+    }
+   ]
+  },
+  "41a4fe455e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: equal protection is promised to any person within the state",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/14th-amendment",
+     "note": "'nor deny to any person within its jurisdiction the equal protection of the laws'."
+    },
+    {
+     "claim": "Wrong: any citizen; any man who had been a slave; any family loyal to the Union",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/speech-introducing-the-fourteenth-amendment/",
+     "note": "'Citizens' is the word of the clause before it (privileges or immunities). Howard draws the line himself: 'not merely a citizen of the United States, but any person, whoever he may be'. The text names no former slaves and no loyal families there."
+    },
+    {
+     "claim": "Stevens brought the amendment before the House in 1866; the states had approved it by July 1868",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thaddeus_Stevens",
+     "note": "May 8, 1866. Ratified July 9, 1868; certified on July 28 (National Archives)."
+    },
+    {
+     "claim": "It overturned Dred Scott: everyone born in the country and under its laws is a citizen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fourteenth_Amendment_to_the_United_States_Constitution",
+     "note": "'All persons born or naturalized in the United States, and subject to the jurisdiction thereof'. The Senate added this sentence after Stevens brought the bill in, and the question does not say otherwise. For the card: Native people living under their own nations were held to be outside it."
+    },
+    {
+     "claim": "Howard's words",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/speech-introducing-the-fourteenth-amendment/",
+     "note": "May 23, 1866: 'any person, whoever he may be'. Exact."
+    },
+    {
+     "claim": "The Court used the words in 1886 to protect Chinese laundrymen who were not citizens",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yick_Wo_v._Hopkins",
+     "note": "Yick Wo v. Hopkins, May 10, 1886: the clause covers 'all persons within the territorial jurisdiction'."
+    },
+    {
+     "claim": "Stevens wanted a stronger one and voted for this 'because I live among men and not among angels'",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/doc/1G2-3401804785.html",
+     "note": "'Do you inquire why I accept so imperfect a proposition? I answer, because I live among men and not among angels.' June 13, 1866. Exact."
+    }
+   ]
+  },
+  "992224573c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: many Northern states still kept Black men from voting when Congress passed the 15th Amendment",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/grant-fifteenth",
+     "note": "'11 of the 21 Northern states did not allow Black people to vote'. The count is that of PBS's American Experience. William Gillette's bears it out: 'In the North, most blacks did not have the right to vote', and in January 1869 Black men could vote in twenty states in all (ten under the Reconstruction Act, Tennessee, five in New England, Wisconsin, Nebraska, Minnesota and Iowa). (https://encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/fifteenth-amendment-framing-and-ratification). By my own reckoning, the 21 less those nine and New York leave PBS's eleven; New York let in only Black men with $250 of property (search extract). Wikipedia's 'only eight Northern states' allowed it is a looser count."
+    },
+    {
+     "claim": "Wrong: 'In most Southern states'",
+     "result": "ok",
+     "source": "https://encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/fifteenth-amendment-framing-and-ratification",
+     "note": "False in law: ten states under the act of March 2, 1867, and Tennessee by its own law. The border states (Delaware, Maryland, Kentucky, West Virginia, Missouri) still barred them, so 'most' must stay."
+    },
+    {
+     "claim": "Wrong: 'In the western territories'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/District_of_Columbia_Suffrage_Act",
+     "note": "False from January 10, 1867 (BlackPast prints the act with that date; Cornell's notes cite January 25)."
+    },
+    {
+     "claim": "Wrong: 'In the nation's capital'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/District_of_Columbia_Suffrage_Act",
+     "note": "False from January 8, 1867, over Johnson's veto."
+    },
+    {
+     "claim": "Smalls: a slave and ship's pilot; the captain's straw hat; past the guns of Charleston to the Union fleet, May 1862",
+     "result": "ok",
+     "source": "https://home.nps.gov/articles/000/the-planter.htm",
+     "note": "The Park Service has him in the captain's 'coat and straw hat', early on May 13, 1862. Wikipedia says a straw hat 'similar to the captain's'. 'A straw hat like the captain's' would suit both."
+    },
+    {
+     "claim": "Voters sent him to South Carolina's legislature in 1868",
+     "result": "ok",
+     "source": "https://www.nps.gov/people/robert-smalls.htm",
+     "note": "The state House, 1868."
+    },
+    {
+     "claim": "Congress passed it early in 1869; the words quoted",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fifteenth_Amendment_to_the_United_States_Constitution",
+     "note": "February 26, 1869: 'on account of race, color, or previous condition of servitude'."
+    },
+    {
+     "claim": "Peterson voted in New Jersey on March 31, 1870, the day after the amendment was declared in force",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Mundy_Peterson",
+     "note": "Certified on March 30, 1870; he voted at Perth Amboy the next day."
+    },
+    {
+     "claim": "Congress dropped a wider version that would have banned tests of schooling and property",
+     "result": "ok",
+     "source": "https://encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/fifteenth-amendment-framing-and-ratification",
+     "note": "The sponsors 'had to omit a clause that would have outlawed property qualifications and literacy tests'."
+    }
+   ]
+  },
+  "5bfa442d70": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: three senators said that he had not been a citizen for nine years",
+     "result": "ok",
+     "source": "https://www.senate.gov/artandhistory/senate-stories/First-African-American-Senator.htm",
+     "note": "'Immediately, three senators issued a challenge', on the 'constitutionally required nine years'. The Senate does not name them there; the New York Times of the day has George Vickers of Maryland opening (https://www.acsu.buffalo.edu/~zarembka/revels.htm)."
+    },
+    {
+     "claim": "Wrong: age, home in the state, rebellion",
+     "result": "ok",
+     "source": "https://www.senate.gov/artandhistory/senate-stories/First-African-American-Senator.htm",
+     "note": "No source that I read has the three raising any of these. All four are tests in the Constitution (the rebellion one in the 14th Amendment, section 3)."
+    },
+    {
+     "claim": "Mississippi's legislature chose him in January 1870; a minister; no Black man had sat in Congress",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hiram_Rhodes_Revels",
+     "note": "81 to 15; the pages give the 19th or 20th, and his papers are dated January 25. Ordained in the African Methodist Episcopal Church."
+    },
+    {
+     "claim": "They leaned on Dred Scott: a citizen for four years at the most",
+     "result": "ok",
+     "source": "https://www.senate.gov/artandhistory/senate-stories/First-African-American-Senator.htm",
+     "note": "They held that he became a citizen only in 1866, or perhaps 1868."
+    },
+    {
+     "claim": "His side: the 14th Amendment had overturned that, and he had voted in Ohio years before",
+     "result": "ok",
+     "source": "https://www.senate.gov/artandhistory/senate-stories/First-African-American-Senator.htm",
+     "note": "Both answers are there."
+    },
+    {
+     "claim": "Seated 48 to 8 on February 25, 1870",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hiram_Rhodes_Revels",
+     "note": "The vote and the oath were on the same day."
+    },
+    {
+     "claim": "Eric Foner estimates about 2,000 Black officeholders",
+     "result": "ok",
+     "source": "https://time.com/6145193/black-politicians-reconstruction",
+     "note": "Opened, in place of the search extract in F27: Foner 'estimates that about 2,000 Black Americans held public office at the local, state, and federal levels during Reconstruction'."
+    }
+   ]
+  },
+  "eea4525021": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Akerman had been a Confederate officer",
+     "result": "ok",
+     "source": "https://www.justice.gov/ag/bio/akerman-amos-tappan",
+     "note": "The Justice Department: Georgia State Guard from 1863, then 'ordnance officer and quartermaster' to the end of the war. Grokipedia has him enlist as a private and later calls him a 'former Confederate officer'; Wikipedia gives the rank of colonel."
+    },
+    {
+     "claim": "Wrong: led Black soldiers; sat in the Confederate Congress; spied for the Union",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amos_T._Akerman",
+     "note": "None is in Wikipedia, Grokipedia or the Justice Department's life of him."
+    },
+    {
+     "claim": "Grant suspended habeas corpus in nine South Carolina counties in October 1871",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amos_T._Akerman",
+     "note": "October 17, 1871. The Park Service and Encyclopedia.com also say nine."
+    },
+    {
+     "claim": "Soldiers arrested hundreds",
+     "result": "ok",
+     "source": "https://www.fjc.gov/history/spotlight-judicial-history/ku-klux-klan-trials-1871-1872",
+     "note": "'more than 600 men by the end of 1871'."
+    },
+    {
+     "claim": "Black men made up most of the juries",
+     "result": "ok",
+     "source": "https://www.fjc.gov/history/spotlight-judicial-history/ku-klux-klan-trials-1871-1872",
+     "note": "Both the grand jury and 'the petit juries that heard each of the cases were majority African-American'. Encyclopedia.com: nine or eleven of the twelve on each."
+    },
+    {
+     "claim": "Dozens of Klansmen pleaded guilty",
+     "result": "ok",
+     "source": "https://www.fjc.gov/history/spotlight-judicial-history/ku-klux-klan-trials-1871-1872",
+     "note": "49 in the first term, with five convictions; 18 more in the spring."
+    },
+    {
+     "claim": "Akerman came to the state himself and ran the fight",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amos_T._Akerman",
+     "note": "He went in October 1871 and led marshals and troops in the countryside."
+    },
+    {
+     "claim": "A Georgia lawyer who had owned eleven slaves and had spoken against leaving the Union",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amos_T._Akerman",
+     "note": "As stated; Grokipedia agrees on the eleven."
+    },
+    {
+     "claim": "Grant asked him to resign that December; prosecutors later dropped many of the cases left",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_Carolina_Ku_Klux_Klan_Trials_of_1871-1872",
+     "note": "He gave it in on December 13, 1871. The judicial center says that 'some' of 1,188 cases were dropped at first; Wikipedia says that the rest were 'dropped over 1873 and 1874'. 'Many' is fair."
+    }
+   ]
+  },
+  "b81cdb12ca": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the sign said that the day marked the end of carpetbag misrule",
+     "result": "ok",
+     "source": "https://calendar.eji.org/racial-injustice/apr/13",
+     "note": "Opened, in place of the search extract in F35: the Equal Justice Initiative quotes 'end of carpetbag misrule in the South'. 64 Parishes (https://64parishes.org/entry/colfax-massacre) and the Journal of the Civil War Era quote 'carpetbag misrule' too. The hmdb page refused me; its full sentence still rests on a search extract, but the key's words do not."
+    },
+    {
+     "claim": "Wrong: honest elections; the birth of the Klan; a crime that no one paid for",
+     "result": "ok",
+     "source": "http://journalofthecivilwarera.org/2021/07/removing-the-white-supremacy-marker-at-colfax-louisiana-a-2021-success-story/",
+     "note": "The sign had two sentences: the first counts the dead, the second has the misrule. None of these is in it."
+    },
+    {
+     "claim": "Louisiana put the sign up almost eighty years later; the state took it down in 2021",
+     "result": "ok",
+     "source": "http://journalofthecivilwarera.org/2021/07/removing-the-white-supremacy-marker-at-colfax-louisiana-a-2021-success-story/",
+     "note": "June 14, 1951 by this article, 1950 by Wikipedia and 64 Parishes: 77 or 78 years. A state agency (Louisiana Economic Development) owned it and had it removed on May 15, 2021."
+    },
+    {
+     "claim": "Both parties claimed the election; Black men guarded the courthouse; Nash led a white band with a cannon, Easter Sunday 1873",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colfax_massacre",
+     "note": "April 13, 1873; more than 300 men and a small cannon. Grokipedia: Nash claimed to be sheriff."
+    },
+    {
+     "claim": "The band set the courthouse on fire and killed scores, many of whom had given up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colfax_massacre",
+     "note": "Nash's men forced a Black captive to set the roof alight, so 'had the courthouse set on fire' would be closer. White flags were shown; prisoners were shot afterward (64 Parishes: a white participant said 48)."
+    },
+    {
+     "claim": "The sign counted 150 Black dead; other counts run from about 60 to more than 150",
+     "result": "ok",
+     "source": "https://journalofthecivilwarera.org/2026/07/how-many-died-in-the-colfax-massacre/",
+     "note": "62 by the marshals who buried them; 71 by a lieutenant in 1873; at least 105 by the army in 1875, related deaths included; 280 by John G. Lewis. This study of 2026 holds 62 to 80 the most plausible. Neither softened nor sharpened."
+    },
+    {
+     "claim": "The Court ruled in 1876 that the 14th Amendment bound states and not private men, and the killers went free",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/92/542",
+     "note": "United States v. Cruikshank, March 27, 1876: it 'adds nothing to the rights of one citizen as against another'. Sent back 'with instructions to discharge the defendants'."
+    },
+    {
+     "claim": "'Carpetbagger' was white Southerners' insult; writers taught that story well into the 1900s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dunning_School",
+     "note": "'into the 1960s' in textbooks. For the word: https://en.wikipedia.org/wiki/Carpetbagger."
+    },
+    {
+     "claim": "A stone in the town now carries 57 names",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/news/nbcblk/colfax-massacre-monument-150th-anniversary-ceremony-rcna79151",
+     "note": "Unveiled April 13, 2023."
+    }
+   ]
+  },
+  "813513c9f9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: in April 1877 Hayes sent the soldiers at the statehouses back to barracks",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/letter-secretary-war-george-w-mccrary",
+     "note": "New Orleans, April 20: 'to such regular barracks in the vicinity as may be selected'. South Carolina, April 3: from the State House to their barracks (https://en.wikipedia.org/wiki/Rutherford_B._Hayes); they left on April 10."
+    },
+    {
+     "claim": "Wrong: count the votes; stay until the next election; arrest the rival governors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rutherford_B._Hayes",
+     "note": "None was ordered."
+    },
+    {
+     "claim": "Tilden won more votes; four states in dispute; fifteen men gave every disputed vote to Hayes, 8 to 7",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Compromise_of_1877",
+     "note": "About 250,000 more votes. 20 electoral votes from Florida, Louisiana, South Carolina and Oregon (one elector there)."
+    },
+    {
+     "claim": "Republicans still claimed to govern South Carolina and Louisiana, with soldiers at the statehouses",
+     "result": "ok",
+     "source": "https://millercenter.org/president/hayes/domestic-affairs",
+     "note": "Their hold was a small ring round each capitol, kept by small detachments."
+    },
+    {
+     "claim": "The soldiers stayed in the South, but both Republican governors fell",
+     "result": "ok",
+     "source": "https://www.nybooks.com/articles/2020/03/12/when-did-reconstruction-end/",
+     "note": "The number of soldiers in the South 'remained unchanged and quite small'. Daniel Chamberlain and Stephen Packard both gave way."
+    },
+    {
+     "claim": "Hampton and Louisiana's Democrats promised to respect Black citizens' rights, and white Southerners soon broke the promises",
+     "result": "ok",
+     "source": "https://millercenter.org/president/hayes/domestic-affairs",
+     "note": "Hampton by name is on Wikipedia (Presidency of Rutherford B. Hayes). Miller Center: 'white southerners soon broke their promises'."
+    },
+    {
+     "claim": "Northern voters had their minds on lost jobs since the crash of 1873",
+     "result": "ok",
+     "source": "https://millercenter.org/president/hayes/domestic-affairs",
+     "note": "'Most northern whites were preoccupied with the economic problems of unemployment and falling farm prices.'"
+    },
+    {
+     "claim": "Henry Adams's words",
+     "result": "ok",
+     "source": "https://macmillan.yale.edu/glc/testimony-henry-adams-regarding-negro-exodus",
+     "note": "Exact: 'the whole South, every State in the South, had got into the hands of the very men that held us slaves' (the original has dashes where I put the first and second commas). The page cites Senate Report 693; he was speaking of 1877. He had been a slave in Louisiana."
+    }
+   ]
+  }
+ },
+ "unit_notes": "COUNT: ok 8, error 1, uncertain 1. No key fails and no wrong choice is defensible. The error is one clause in the Black Codes stem (who could hire the man out); the uncertain one is a clause in the impeachment context. BROUGHT TO GROUND from the facts.md list of search extracts: owners' names in the notices (Last Seen's glossary, opened), pastors reading THIS paper's notices in church (Last Seen, opened), Foner's 2,000 (Time, opened), the sign's 'carpetbag misrule' (Equal Justice Initiative and 64 Parishes, opened). The right to lease land in the act of 1866 is on Wikipedia, opened, so the MIT copy is not needed. STILL ONLY EXTRACTS: the Mississippi Encyclopedia page (it refused me twice; the code's own text is enough), hmdb, and the Mises pages. MEND IN facts.md: F9 ('any white person' belongs to the act on other offenses, not the vagrant law) and F3 (the page says over 3,500 notices, not 4,500). RESERVE R1 (the crash of 1873): PASSES, with one gap. Jay Cooke & Company of Philadelphia failed on September 18, 1873, unable to sell several million dollars of Northern Pacific bonds (Wikipedia, Panic of 1873; Grokipedia, Jay Cooke). 55 railroads had failed by November 1873 and 60 more by the first anniversary (Wikipedia), so 'dozens within months' is right; 89 of 364 went bankrupt in all by PBS and Grokipedia. Miles: 33,000 laid from 1868 to 1873 (Wikipedia). Federal favors: land to many lines, 129 million acres in all by one Wikipedia page and more than 175 million by another, so give no total; government loans, in bonds, of $16,000 to $48,000 a mile went to the Union Pacific and the Central Pacific, NOT to the Northern Pacific, so say 'federal land' of Cooke's line and 'federal land and loans' only of the railroads as a whole. The Northern Pacific's grant: over 47 million acres on Grokipedia, but Wikipedia has it receiving just under 40 million; say 'about 40 million acres'. The line ran through sparsely peopled country (Library of Congress map blog). Bank credit: Rothbard's figures, bank notes and deposits from $835 million (1865) to $1.964 billion (1873), are on the Mises wiki, citing his History of Money and Banking, but every Mises page refused me: a search extract only. Leave the two figures out unless the book is opened; the key does not need them. Wrong choices: Europeans did buy many of the bonds, so 'most of them' must stay. RESERVE R3 (the Freedman's Savings Bank): PASSES with a mend. Chartered March 3, 1865; the trustees voted to close it on June 29, 1874 (OCC and the National Archives; Wikipedia has the doors shut on July 2). 61,144 depositors were owed nearly $3 million (OCC); those who claimed got back about 62 cents on the dollar by 1883, and many got nothing. Henry Cooke, Jay's younger brother, led its finance committee. Two separate things: he kept up to $500,000 of its cash in the First National Bank of Washington, a Cooke house, at 5 percent (Wikipedia), and he arranged an unsecured loan of $50,000 to Jay Cooke and Company for the Northern Pacific (Encyclopedia.com, opened, so F43's extract is now sourced). The stem's 'lent' is right for the loan alone. He also approved $50,000 to a quarry company on whose board he sat; do not mix the two. Most depositors were people freed from slavery: Grokipedia says so, with nine in ten Black. Soldiers' pay was a large part of the first deposits. Mended stem: 'Henry Cooke helped to run a savings bank. He lent some of its money to his brother Jay's firm, which was selling railroad bonds, and left far more of it in a family bank. The savings bank closed in 1874 and owed nearly $3 million to about 61,000 people. Who were most of them?' All three wrong choices are false. CARD: 11 of 21 Northern states is PBS's count; Native people living under their own nations were left out of the 14th Amendment's citizenship."
+}
