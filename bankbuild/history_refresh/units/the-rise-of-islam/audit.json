@@ -1,0 +1,23 @@
+{
+ "unit": "the-rise-of-islam",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "54f43101c5",
+   "rule": 4,
+   "severity": "low",
+   "what": "Muslim writers say that 360 idols stood there.",
+   "fix": "In the years between, Medina and Mecca had been at war, and in 627, Muslim writers say, Muhammad had the men of a Jewish tribe of Medina, the Qurayza, put to death for siding with Mecca. Muslim writers say, too, that 360 idols stood in the Kaaba.",
+   "why": "Context. The unit goes from the move to Medina (622) to the pardon at Mecca (630) with no word of the war between, so his one act toward enemies is mercy. The Qurayza are in the Muslim writers' own accounts. SOURCE: none in any facts.md of this bank, so it is low: the lead should source it or decline it. If only the war is wanted, stop the first sentence at 'at war'. The card has the same gap and no room for it without trims."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "After Ali was killed in 661, another family took power",
+   "fix": "After a rebel killed Ali in 661, another family took power",
+   "why": "The passive hides a known doer (facts F18: a rebel, at Kufa) and lets a reader think that the family which took power had killed him. 749 words with this fix."
+  }
+ ],
+ "note": "T3 audit, questions and card read. Clean, with two low points. The faith is told as 'Muslims believe' and 'Muslim writers tell' throughout, Sunni and Shia each in their own terms; the conquests have their caliphs, and the lower rank, the tax and the limits on churches and synagogues stand beside the freedom to worship."
+}

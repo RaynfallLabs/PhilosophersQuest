@@ -1,0 +1,15 @@
+{
+ "unit": "the-atlantic-slave-trade",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "0b65d70fd1",
+   "rule": 1,
+   "severity": "low",
+   "what": "More than two million Africans were brought to Britain's colonies in the Caribbean,",
+   "fix": "Captains brought more than two million Africans to Britain's colonies in the Caribbean,",
+   "why": "Context. The passive leaves out who brought them, in a unit that names the doers everywhere else (facts F12)."
+  }
+ ],
+ "note": "T3 audit, questions and card read. Clean, with one low passive in a context. The trade is told whole: African kings and merchants, Arab and Berber merchants, European captains and companies, planters, insurers. Those enslaved act: the archers, Palmares, the risings, Equiano. The count is the project's and the older trades' count is called less certain. No scene goes beyond the fact."
+}

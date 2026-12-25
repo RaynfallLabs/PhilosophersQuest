@@ -1,0 +1,29 @@
+{
+ "unit": "baghdad-and-cordoba",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "0af21420e0",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Mobs had attacked Spain's Jews in 1391, and many thousands had been baptized to save their lives.",
+   "fix": "Christian mobs had killed thousands of Spain's Jews in 1391, and many thousands more had been baptized to save their lives.",
+   "why": "Context. The mob of Granada is called Muslim, but the mobs of 1391 have no faith and only 'attacked', though they killed thousands (facts F32). In a unit on Muslim Spain a reader may take them for Muslims too. The killing is in F32; that the mobs were Christian is in no facts.md line in so many words, but it is on the page that the fact-check cites (Wikipedia, Massacre of 1391) and is not disputed."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "In 1391 mobs attacked Spain's Jews, and thousands were baptized, or made Christians, to save their lives.",
+   "fix": "In 1391 Christian mobs killed thousands of Spain's Jews, and many more were baptized, or made Christians, to save their lives.",
+   "why": "The same gap in the card, two paragraphs after 'a Muslim mob' (facts F32). The card_trim makes room: 750 words with both changes."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "as a round city with a wall.",
+   "fix": "as a round city."
+  }
+ ],
+ "note": "T3 audit, questions and card read. One gap in two places: the mobs of 1391 have no name and no dead beside the named mob of 1066. The rest is right: the Almohads, Ferdinand and Isabella, Torquemada and Hulagu are named, slavery under the Abbasids is called slavery, and the learning is credited to Muslims, Christians and Jews."
+}

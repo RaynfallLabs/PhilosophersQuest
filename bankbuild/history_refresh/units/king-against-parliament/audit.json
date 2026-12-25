@@ -1,0 +1,29 @@
+{
+ "unit": "king-against-parliament",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "e4e2be012f",
+   "rule": 4,
+   "severity": "medium",
+   "what": "James had kept a large army in peacetime, and many people saw it as a threat to their liberty.",
+   "fix": "The laws that James set aside were the ones against Catholics and against Protestants outside the Church of England. He had also kept a large army in peacetime, and many people saw it as a threat to their liberty.",
+   "why": "Context. The stem says that a Catholic king 'set laws aside on his own word', and no question or card says which laws. They were the laws that punished people for their faith (facts F48). Without that the Catholic side is told as only a wrong."
+  },
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "medium",
+   "what": "James II, a Catholic, suspended laws without asking Parliament.",
+   "fix": "James II, a Catholic, suspended the laws against Catholics and some Protestants without asking Parliament.",
+   "why": "The same gap in the card (facts F48). The card_trim makes room: 750 words with both changes."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "unless the House told him to. A clerk wrote it down.",
+   "fix": "unless the House told him to."
+  }
+ ],
+ "note": "T3 audit, questions and card read. One gap in two places: which laws James II set aside. The rest is right: Cromwell is told whole, with Drogheda, Wexford and the taken land beside the settlers killed in 1641; the plotters of 1605 have their reason; no verdict on whether Charles deserved to die; the limits on the king are told as a gain."
+}

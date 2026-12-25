@@ -1,0 +1,23 @@
+{
+ "unit": "the-voyages",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "It took skill and courage, and it cost many people in other lands their lives.",
+   "fix": "It took skill and courage, and some captains killed hundreds of people in other lands.",
+   "why": "The card's opening gives the dead no doer: 'it' cost them their lives. Cabral, da Gama and Balboa ordered these killings, as the card itself says lower down (facts F40, F43). The lead's own ruling is that an opening names the doer. 749 words, as before."
+  },
+  {
+   "where": "3f52a17277",
+   "rule": 1,
+   "severity": "low",
+   "what": "More than fifty Portuguese had died at Calicut in December 1500. Pedro Álvares Cabral had already answered it:",
+   "fix": "The mob at Calicut had killed more than fifty Portuguese in December 1500, after Pedro Álvares Cabral seized a loaded Arab ship there. Cabral had already answered it:",
+   "why": "Context. It leaves out that Cabral had first seized a ship, which the card tells (facts F40), so da Gama's reason looks better than it was."
+  }
+ ],
+ "note": "T3 audit, questions and card read. The card's opening hides who did the killing (medium), and one context leaves out how the quarrel at Calicut began (low). The burning of the pilgrim ship is told with da Gama's name, a witness's judgment and the range of counts; the skill of the sailors is told as real; the price of spices is told as config framing (11) asks."
+}

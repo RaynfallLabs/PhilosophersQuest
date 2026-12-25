@@ -65,3 +65,6 @@ Street lamps in Córdoba; al-Mansur's words on the Tigris and China in al-Tabari
 - F47. Great monastery libraries of western Europe in the 800s and 900s: Reichenau 415 books (822), St. Gall 428, Lorsch 590, Bobbio 666. https://en.wikipedia.org/wiki/Carolingian_libraries
 - F48. After al-Hakam died, Almanzor, to win over the religious scholars, had them list the works of philosophy that they held to be dangerous and "had the proscribed works publicly burnt" (Lane-Poole). Wikipedia: he set up a commission "to expunge Al-Hakam's library", and had the books of "ancient science" destroyed. https://www.gutenberg.org/cache/epub/37223/pg37223-images.html ; https://en.wikipedia.org/wiki/Almanzor ; https://en.wikipedia.org/wiki/Al-Hakam_II
 - F49. NOT "the capital since 762": the caliphs' court sat at Samarra for part of the 800s (from the fact-check). https://en.wikipedia.org/wiki/Baghdad
+
+## LEAD ENTRIES, after the tone audit
+- F-LEAD. THE MOBS OF 1391 were Christian; they killed thousands of Jews (a chronicle of about 1460 has 4,000 for Seville), from June 6, 1391. https://en.wikipedia.org/wiki/Massacre_of_1391

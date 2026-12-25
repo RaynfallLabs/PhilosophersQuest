@@ -1,0 +1,15 @@
+{
+ "unit": "the-crusades",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "and the crusaders killed thousands of both.",
+   "fix": "and the crusaders killed thousands, Muslims and Jews alike.",
+   "why": "'Thousands of both' can be read as thousands of Jews and thousands of Muslims, which no source gives: modern estimates for the whole city run from 3,000 to 10,000 (facts F9, dcda9993e9's context). 750 words with this fix."
+  }
+ ],
+ "note": "T3 audit, questions and card read. Clean, with one low count in the card. Emicho, the crusaders of 1099 and 1204, Richard, Saladin and Khalil each have their dead or enslaved, and Saladin's mercy and the Templars' friendship are told as plainly. No sermon either way. Not flagged, for the lead to weigh: the card opens with 'in 1095 Muslims ruled it' and never says that the caliphs' armies had taken Jerusalem's land from the Byzantine Empire in the 630s (the-rise-of-islam facts F20)."
+}

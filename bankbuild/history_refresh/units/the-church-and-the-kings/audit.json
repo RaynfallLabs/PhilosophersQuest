@@ -1,0 +1,21 @@
+{
+ "unit": "the-church-and-the-kings",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "It was a lie, but it spread, and people killed Jews over it.",
+   "fix": "It was a lie, but it spread, and in 1235 a German mob killed 34 Jews over it.",
+   "why": "'People' is a thin doer in a card that names the others, and the questions name the mob at Fulda (fec5cfe88f; facts F30). It says 'a mob', as the lead's note asks. The card_trim makes room: 750 words with both changes."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "Innocent had the churches shut all over France, with no public mass, until Philip promised to obey.",
+   "fix": "Innocent had the churches shut all over France until Philip promised to obey."
+  }
+ ],
+ "note": "T3 audit, questions and card read. Clean, with one low wording point in the card. Those who killed heretics and Jews are named (Innocent III's crusaders and Arnaud Amalric, Henry III, Edward I), so are the popes who wrote against the blood lie, and the Church's own part is stated. The universities and cathedrals are told by what people did there."
+}

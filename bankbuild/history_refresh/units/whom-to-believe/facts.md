@@ -135,3 +135,6 @@ No context gives another question's key away.
 
 Twins: none. The new keys were looked for in every bank. The old history bank asks what Landa's list was and what Knorozov saw (b9e35af62f, a7d49b5a01); that is the bank these units replace.
 Strands now: evidence 7, ideas 1, people 1, events 1, life 1.
+
+## LEAD ENTRIES, after the tone audit
+- F-LEAD. LANDA IN 1562: beside the burning of the books, Maya people were tortured in his inquiry at Maní. No count is printed. https://exhibits.lib.unc.edu/exhibits/show/maya/decipherment/relation-des-choses-de-yucatan ; https://en.wikipedia.org/wiki/Diego_de_Landa
