@@ -656,3 +656,14 @@ Take the four rewrites once the fact-check has cleared their new words. NO ELEVE
 - FOR THE CARD: what Radio Free Europe let Hungarians hope; the workers' rising in East Berlin in 1953; the sixteen Poles seized under a promise of safety.
 
 FOR THE TIER 5 AUDIT, more: the founding of the United Nations and Eleanor Roosevelt's Universal Declaration, the Soviet bomb, and the Helsinki Accords: see whether any later T5 unit has them.
+
+## the-iron-curtain, after the fact-check (over the judge's words where they differ)
+Take every mend as printed in factcheck.json. TEN QUESTIONS; no eleventh.
+- CZECHOSLOVAKIA: the stem as the fact-check prints it ('Its leaders were in Moscow that week, and Stalin made them take it back'; 'their party took power'); 'nearly every country in Europe, the Communist ones too'.
+- ERHARD: the key becomes 'Ended price controls on many goods', the day is Sunday, June 20, and he did it without asking General Clay first and against American guidelines; Clay's leave came afterward. By July he had freed almost every price but those of some basic foods, fuel and rents: that belongs in the context. The explanation stands word for word: sound money and free prices made West Germany rise. Nothing is softened, and nobody who disputes it is named.
+- THE AIRLIFT: 'About two-thirds of it was coal'; Halvorsen spoke of the children he had met 'as a serviceman', not of other airfields.
+- KOREA: the stem in the fact-check's words ('to give America "a free hand" to blunder, and that America was now tied down in Asia'); 'The fighting stopped in July 1953'. Two sentences on the two Koreas since, with the Kims' camps, in this context if the room allows, else in facts.md for the card.
+- HUNGARY: 'the Hungarian Revolution of October 1956, and on November 1'; the key 'They listed him under a woman's name'; the body moved in secret under Kádár, not 'by night' and not by a named force.
+- THE WALL: 'Between the end of the war and the summer of 1961 about one in five had left for the West'; 'Doherr had not said the word "wall"'; 'The new homes on Stalin Avenue'.
+- PRAGUE: Dubček's own enemies in the party, and Poland's ruler too, warned Brezhnev; 'Some of the signs'; never 'not one East German crossed'.
+- FOR THE CARD: Radio Free Europe: one broadcast hinted that help was near; never 'promised'.
