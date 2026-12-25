@@ -569,3 +569,16 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   court told outright in the stem; a second German prize for Japan; what Wilson asked of his own senators),
   and ADD the Hall of Mirrors as the eleventh. First substitute: Celal Bey and the river. Card: the Young Turks
   by name, Celal Bey, the Assyrians and the Ottoman Greeks killed in the same years, 'mandate' in one line.
+- `the-peace-that-failed`, after the fact-check: take every mend, over the judge's words where they differ. The Senate:
+  fifteen wanted no League (twelve Republicans, three Democrats) and twenty did as Wilson asked, in the judge's
+  new question. The census: the government's TOTAL put the two peoples together. The Rhine: 15 years by the
+  treaty, home in 1930. The seas: food let through from March 1919. The court: 'a court of the empire that
+  Turkey followed'. The mandates: the Allies shared them out in 1920, under the League. The Hall of Mirrors goes
+  in as the eleventh with 'January 1871' kept in the stem. Celal Bey stays on the card with BOTH halves of his
+  words ('and the others ...'), not cut at 'I saved'.
+- `lenin-and-the-russian-revolution`, after the fact-check: take every mend. Hoover: 'Let the Russians hold a free
+  election' for the reporters. The officers: 'about three out of four' (three sources now, two seen in search
+  extracts only). The Romanovs: 1926 owned the deaths and denied Lenin's part. ADD R1 (to whom the serfs' land was
+  handed) as the eleventh, the unit's only question of life, unless the judge finds that it gives itself away;
+  take its sentence out of the context of the Winter Palace. The freeing of the serfs is then in Tier 5, as
+  the tier audit asks.
