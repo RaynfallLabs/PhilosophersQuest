@@ -1,0 +1,132 @@
+{
+ "unit": "england-learns-to-bind-its-kings",
+ "questions": {
+  "198edc0735": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: William beat Harold near Hastings and was crowned on Christmas Day in 1066", "result": "ok", "source": "https://grokipedia.com/page/Battle_of_Hastings", "note": "Battle October 14, 1066; crowned at Westminster Abbey on December 25, 1066. Wikipedia (Norman_Conquest) agrees."},
+    {"claim": "William said that King Edward had promised him the crown", "result": "ok", "source": "https://en.wikipedia.org/wiki/Norman_Conquest", "note": "'William claimed that he had been promised the throne by his cousin King Edward.' The stem rightly gives it as his claim."},
+    {"claim": "Harold was killed at Hastings", "result": "ok", "source": "https://grokipedia.com/page/Battle_of_Hastings", "note": "He fell late in the day; how is disputed, and the stem does not say how."},
+    {"claim": "The people inside shouted for him; the guards outside took the noise for an attack and set fire to houses", "result": "ok", "source": "https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/how-william-the-conqueror-spent-christmas-in-1066/", "note": "The guards 'assumed the English were attacking' and 'set fire to nearby buildings'. Wikipedia (Coronation_of_William_the_Conqueror) says 'a riot' and 'nearby houses'; Grokipedia (Norman_Conquest) says an uprising."},
+    {"claim": "WRONG CHOICES: 878, 1348, 1492", "result": "ok", "source": "https://en.wikipedia.org/wiki/Black_Death_in_England", "note": "All are other events; none can be the year of Hastings."},
+    {"claim": "CONTEXT: twenty years later the English held only about a twentieth of the land south of the Tees", "result": "ok", "source": "https://en.wikipedia.org/wiki/Norman_Conquest", "note": "By 1086 'only about 5 per cent of land in England south of the Tees was left in English hands'."},
+    {"claim": "CONTEXT: Alfred beat a Viking army in 878; the Black Death reached England in 1348", "result": "ok", "source": "https://www.worldhistory.org/article/2691/battle-of-edington/", "note": "Edington, May 878; the plague came in at Weymouth in June 1348 (https://en.wikipedia.org/wiki/Black_Death_in_England)."}
+   ]
+  },
+  "63216b3605": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "KEY: the invader killed at Stamford Bridge was the king of Norway", "result": "ok", "source": "https://grokipedia.com/page/Battle_of_Stamford_Bridge", "note": "Harald Hardrada, September 25, 1066."},
+    {"claim": "Less than three weeks before Hastings, in the north; killed with most of his army", "result": "ok", "source": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge", "note": "Nineteen days (September 25 to October 14). 'Both Hardrada and Tostig, along with most of the Norwegians, were killed.'"},
+    {"claim": "Harold drew up his army on a hill near Hastings", "result": "ok", "source": "https://grokipedia.com/page/Battle_of_Hastings", "note": "Senlac ridge, seven or eight miles from the town."},
+    {"claim": "WRONG CHOICES: the kings of Scotland, Denmark, France", "result": "ok", "source": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge", "note": "None of them fought or died there."},
+    {"claim": "CONTEXT: Hardrada 'came with some 300 ships, the sagas say'", "result": "error", "source": "https://avalon.law.yale.edu/medieval/ang11.asp", "note": "The number is credited to the wrong source. The 300 ships are in the Anglo-Saxon Chronicle, an English record of the time: 'Harold, King of Norway, with three hundred ships'; English Heritage says that 'two versions of the Anglo-Saxon Chronicle' give 300. Snorri's saga gives another number: 'over two hundred ships, apart from supply ships and smaller craft' (https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge). FIX: 'came with some 300 ships, the English chronicle says'. Mend F6 and the first paragraph of facts.md, which say the same."},
+    {"claim": "CONTEXT: Harold's own brother Tostig fought on the Norwegian side", "result": "ok", "source": "https://grokipedia.com/page/Battle_of_Stamford_Bridge", "note": ""},
+    {"claim": "CONTEXT: Harold marched about 185 miles in four days and surprised them", "result": "ok", "source": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge", "note": "'a distance of about 185 miles ... in only four days'; Grokipedia agrees. (English Heritage is more cautious: over 175 miles in less than a fortnight, counting the gathering of his men.)"},
+    {"claim": "CONTEXT: 24 ships were enough to carry the survivors home", "result": "ok", "source": "https://avalon.law.yale.edu/medieval/ang11.asp", "note": "Anglo-Saxon Chronicle: 'twenty-four ships'. So both numbers in the sentence come from the Chronicle."},
+    {"claim": "CONTEXT: William landed in the south three days after that battle; he won at Hastings and took the crown", "result": "ok", "source": "https://grokipedia.com/page/Battle_of_Hastings", "note": "Pevensey, September 28, 1066."}
+   ]
+  },
+  "8e90cfc742": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: the lawyers spoke French in the courts until 1362", "result": "ok", "source": "https://en.wikipedia.org/wiki/Law_French", "note": "The Act of 1362 (https://en.wikipedia.org/wiki/Pleading_in_English_Act_1362) was made because the French of the courts was largely unknown to the common people."},
+    {"claim": "The complaint of 1362: people could not understand what was said for them or against them", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pleading_in_English_Act_1362", "note": "The Act's preamble, as a Maryland printing of the statutes also gives it: the French tongue is little known, so those who plead have no knowledge or understanding of what is said for or against them."},
+    {"claim": "William gave the great estates to the men who had fought for him; their families were lords for generations", "result": "ok", "source": "https://en.wikipedia.org/wiki/Norman_Conquest", "note": "'the almost total elimination of the old English aristocracy'."},
+    {"claim": "WRONG CHOICES: Latin, Norse, Old English", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pleading_in_English_Act_1362", "note": "Latin was the language of the written record, not of the argument, and the stem asks what was spoken. No source has Norse or Old English in the king's courts in 1362."},
+    {"claim": "CONTEXT: the law of 1362 told the courts to argue in English and keep their records in Latin", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pleading_in_English_Act_1362", "note": "'pleaded, shewed, defended, answered, debated, and judged in the English language ... entered and inrolled in Latin'."},
+    {"claim": "CONTEXT: justice, crime, jury, evidence, beef, pork and mutton came from French", "result": "ok", "source": "https://en.wikipedia.org/wiki/Influence_of_French_on_English", "note": "All seven are listed."},
+    {"claim": "CONTEXT: 'Cow, pig and sheep are much older English words'", "result": "ok", "source": "https://www.wordorigins.org/big-list-entries/pig", "note": "True, but 'pig' is the weak one: in Old English it is known only inside one compound (picbred, an 11th-century gloss) and stands alone only from the 1200s; the usual word was 'swine'. Optional, safer wording: 'Cow, sheep and swine are much older English words.' The context rightly leaves out the farmer-and-lord tale."}
+   ]
+  },
+  "a152e381d0": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: 'common' meant that it was the law in every part of England", "result": "ok", "source": "https://users.ssc.wisc.edu/~rkeyser/?p=625", "note": "'at first meant simply the law that was the same, or common, throughout the country, as opposed to the diversity of regional or local law'. Wikipedia: 'common to all the king's courts across England'; Grokipedia agrees."},
+    {"claim": "Henry II sent judges from his own court to ride through the country and hear cases", "result": "ok", "source": "https://en.wikipedia.org/wiki/Common_law", "note": "He 'developed the practice of sending judges from his Curia Regis'."},
+    {"claim": "Later judges looked back at earlier decisions and built up the law case by case", "result": "ok", "source": "https://en.wikipedia.org/wiki/Common_law", "note": "'The doctrine of precedent developed during the 12th and 13th centuries.'"},
+    {"claim": "Courts in the United States still use it", "result": "ok", "source": "https://grokipedia.com/page/Common_law", "note": "'foundational judge-made law in 49 states'."},
+    {"claim": "WRONG CHOICES: law for commoners; law passed by the House of Commons; law in everyday English", "result": "ok", "source": "https://en.wikipedia.org/wiki/Common_law", "note": "None is the meaning. It was judge-made, there was no House of Commons in the 1100s, and the rolls were in Latin."},
+    {"claim": "CONTEXT: local courts and differing customs before Henry; no parliament passed it; written in Latin and French", "result": "ok", "source": "https://grokipedia.com/page/Common_law", "note": "Local customs varied by region. Rolls in Latin (Wikipedia, Common_law); reports and textbooks in French (Wikipedia, Law_French)."}
+   ]
+  },
+  "9d9a9d5059": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "KEY: the Church barred its priests from it", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/basis/lateran4.asp", "note": "Canon 18 of 1215: no churchman may bless 'ordeals by hot or cold water or hot iron'. Wikipedia (History_of_trial_by_jury_in_England): 'Without the legitimacy of religion, trial by ordeal collapsed.'"},
+    {"claim": "Henry II had twelve men in each district swear to name anyone suspected of murder or robbery, who then went to the water", "result": "ok", "source": "https://avalon.law.yale.edu/medieval/assizecl.asp", "note": "Assize of Clarendon, 1166: 'twelve of the more lawful men of the hundred' (and four of each township); robber, murderer or thief; 'the ordeal of water'."},
+    {"claim": "If he sank, he was innocent; if he floated, he was guilty", "result": "ok", "source": "https://grokipedia.com/page/Trial_by_ordeal", "note": "'Sinking indicated innocence'; floating 'denoted guilt'. He was roped and pulled out."},
+    {"claim": "In the time of Henry's grandson the judges gave it up and turned to juries", "result": "ok", "source": "https://ilcr.wp.st-andrews.ac.uk/?p=2050", "note": "Order of January 26, 1219, under Henry III, to the traveling justices."},
+    {"claim": "WRONG CHOICE: Magna Carta made it a crime", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/source/magnacarta.asp", "note": "No clause does."},
+    {"claim": "WRONG CHOICE: too many innocent men had drowned", "result": "ok", "source": "https://grokipedia.com/page/Trial_by_ordeal", "note": "The men were pulled out, and no source gives drownings as the cause."},
+    {"claim": "WRONG CHOICE: priests had been caught taking bribes", "result": "uncertain", "source": "https://grokipedia.com/page/Trial_by_ordeal", "note": "Partly true in the bank's first source: it says that the reforms addressed 'practical abuses, such as priests allegedly manipulating outcomes for bribes or favors'. It is hedged, it is not given as what ended the ordeal, and no source found has priests caught in England, so the key still stands. But a reader could defend this choice as a cause behind the ban. FIX: replace it with something plainly false, such as 'Parliament had voted to end it' (there was no parliament's law; a royal order carried out the Church's ban)."},
+    {"claim": "CONTEXT: a priest had to bless the water; the pope and his council forbade it in 1215; by 1219 England's judges had stopped", "result": "ok", "source": "https://en.wikipedia.org/wiki/Trial_by_ordeal", "note": "The plea rolls show no ordeal after 1219."},
+    {"claim": "CONTEXT: the sworn men who had named suspects came to give verdicts too; the grand jury and the trial jury grew from them", "result": "ok", "source": "https://en.wikipedia.org/wiki/History_of_trial_by_jury_in_England", "note": "'The juries under the assizes began deciding guilt as well as providing accusations.' Grokipedia (Assize_of_Clarendon) has presentment 'evolving into the grand jury'."}
+   ]
+  },
+  "d7a0a3cded": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: John put his seal to Magna Carta at Runnymede in 1215", "result": "ok", "source": "https://grokipedia.com/page/Magna_Carta", "note": "'sealed, rather than signed, by King John of England on 15 June 1215 at Runnymede meadow'. An official pressed the seal for him (Wikipedia, Magna_Carta), so 'put his seal to' is the usual and fair wording."},
+    {"claim": "John lost Normandy to the king of France, pressed the barons for money for years, and lost the war to win it back", "result": "ok", "source": "https://en.wikipedia.org/wiki/John,_King_of_England", "note": "Normandy fell in 1204; 'large sums of money needed for his proposed campaigns to reclaim Normandy'; beaten through his allies at Bouvines in 1214."},
+    {"claim": "The barons rose, seized London and met him at Runnymede, a meadow beside the Thames", "result": "ok", "source": "https://en.wikipedia.org/wiki/John,_King_of_England", "note": "London taken in May 1215. (Grokipedia's page on John once misprints the year as 1216.)"},
+    {"claim": "WRONG CHOICES: 1066, 1415, 1588", "result": "ok", "source": "https://en.wikipedia.org/wiki/Battle_of_Agincourt", "note": "All other events."},
+    {"claim": "CONTEXT: he did not sign it", "result": "ok", "source": "https://en.wikipedia.org/wiki/Magna_Carta", "note": "'There were no signatures on the charter of 1215.'"},
+    {"claim": "CONTEXT: the barons wanted protection for themselves, but had made a king promise in writing to obey the law", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/source/magnacarta.asp", "note": "Granted 'to all free men of our kingdom'. The context does not claim that it was the first such promise, which is right (Henry I made one in 1100)."},
+    {"claim": "CONTEXT: Agincourt 1415, won by Henry V; the Armada 1588", "result": "ok", "source": "https://grokipedia.com/page/Spanish_Armada", "note": "Agincourt: October 25, 1415 (https://en.wikipedia.org/wiki/Battle_of_Agincourt)."}
+   ]
+  },
+  "0ce0488a09": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "KEY and quotation: 'To no one will we sell, to no one deny or delay right or justice'", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/source/magnacarta.asp", "note": "Clause 40, word for word."},
+    {"claim": "In John's England a great many things could be bought from the king", "result": "ok", "source": "https://grokipedia.com/page/John,_King_of_England", "note": "He sold 'custodies and marriages to the highest bidders'; writs carried fees."},
+    {"claim": "WRONG CHOICES: a market, an heiress's marriage, the office of sheriff: John sold all three, and the charter's 'to no one will we sell' does not mean them", "result": "ok", "source": "https://en.wikipedia.org/wiki/John,_King_of_England", "note": "Market charters and sheriffs' posts there; marriages in Grokipedia. No clause of 1215 bars the sale of any of them."},
+    {"claim": "CONTEXT: 'That line is still law in England'", "result": "ok", "source": "https://en.wikipedia.org/wiki/Magna_Carta", "note": "As part of clause 29 of the 1297 text, one of the three still in force."},
+    {"claim": "CONTEXT: 'it cost one man 7,000 marks, a fortune, to marry an heiress'", "result": "error", "source": "https://en.wikipedia.org/wiki/Peter_de_Maulay", "note": "He promised the sum, but it did not cost him that. Peter de Maulay agreed to 7,000 marks for Isabella of Thornham in 1214; it was still unpaid in September 1220, when he was given more time (an article of 1896, zenodo.org/records/1629893), and in July 1221 'the royal government discharged the 7000 marks that Maulay still owed for his marriage fine'. That is the whole sum. FIX: 'one man promised him 7,000 marks, a fortune, to marry an heiress.' Mend F19 ('paid 7,000 marks') too."},
+    {"claim": "CONTEXT: Countess Hawise had to promise 5,000 marks, in part so that he would not make her marry again", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hawise,_Countess_of_Aumale", "note": "For her inheritance, her dower lands and 'that she be not distrained to marry'. 'Promise' is right: 1,000 pounds was paid by September 1213."},
+    {"claim": "CONTEXT: Magna Carta said that no widow could be forced to marry", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/source/magnacarta.asp", "note": "Clause 8."}
+   ]
+  },
+  "ce6503a79c": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: a villein had to go to the court of that same lord", "result": "ok", "source": "https://www.campop.geog.cam.ac.uk/blog/2025/04/10/law-in-medieval-england/", "note": "'Villeins were not allowed to use the common law courts to protect their rights in land'; such disputes went to the manor court. Grokipedia (Villein) agrees."},
+    {"claim": "Magna Carta: no free man jailed or stripped of property except by the lawful judgment of his equals or by the law of the land", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/source/magnacarta.asp", "note": "Clause 39."},
+    {"claim": "Perhaps half of England's people were villeins, who were not free", "result": "ok", "source": "https://historyrevealed.com/period/medieval/what-did-magna-carta-mean-to-the-english-in-1215", "note": "David Carpenter: 'perhaps half' of about 3 million. Other counts run lower (two fifths of the peasants, after Holt) and higher (Grokipedia), so 'perhaps' is needed and is there."},
+    {"claim": "WRONG CHOICES: the king's traveling judges; the bishop; the lord of the next manor", "result": "ok", "source": "https://grokipedia.com/page/Villein", "note": "The king's courts were shut to a villein's claim to land, though open to him in crimes and some debts; no source gives him the other two. (Villeins on the crown's own old manors had a special writ: a rare exception, fair to leave out.)"},
+    {"claim": "CONTEXT: in the lord's court other villagers judged by old custom, which often protected him", "result": "ok", "source": "https://www.campop.geog.cam.ac.uk/blog/2025/04/10/law-in-medieval-england/", "note": "'local villagers acting as jurors' made the decisions."},
+    {"claim": "CONTEXT and quotation: a law of 1354 widened it to every man, 'of whatever estate or condition'", "result": "ok", "source": "https://en.wikipedia.org/wiki/Magna_Carta", "note": "'no man, of whatever estate or condition he may be'. The official translation has 'no Man of what Estate or Condition that he be' (https://www.legislation.gov.uk/aep/Edw3/28/3)."}
+   ]
+  },
+  "4c9d8e0fe8": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: the guardians of John's young son issued Magna Carta again", "result": "ok", "source": "https://en.wikipedia.org/wiki/First_Barons%27_War", "note": "November 12, 1216, in Henry III's name, under William Marshal; Grokipedia (William_Marshal) agrees."},
+    {"claim": "Quotation and time: Innocent III declared it 'null, and void' ten weeks after", "result": "ok", "source": "https://en.wikipedia.org/wiki/Magna_Carta", "note": "'null, and void of all validity for ever', August 24, 1215: exactly 70 days after June 15. The British Library gives the same bull."},
+    {"claim": "John went to war with his barons; a French prince landed to help them; John died in the middle of the war", "result": "ok", "source": "https://en.wikipedia.org/wiki/First_Barons%27_War", "note": "Louis landed in Kent in May 1216; John died on the night of October 18 to 19, 1216."},
+    {"claim": "Within a month it was issued again without some of its boldest parts", "result": "ok", "source": "https://grokipedia.com/page/Magna_Carta", "note": "About 24 days later; clause 61, the council that could act against the king, was dropped."},
+    {"claim": "WRONG CHOICES: the rebel barons; the French prince; the archbishop", "result": "ok", "source": "https://brewminate.com/revival-and-survival-reissuing-magna-carta/", "note": "Louis's proclamation said nothing of the charter. Langton was abroad and absent from the reissue (https://grokipedia.com/page/Stephen_Langton)."},
+    {"claim": "CONTEXT: Henry III was nine; William Marshal was about 70 and governed for him", "result": "ok", "source": "https://grokipedia.com/page/William_Marshal,_1st_Earl_of_Pembroke", "note": "Born about 1146 or 1147; 'aged approximately 70'."},
+    {"claim": "CONTEXT: the charter was meant to win the rebels back, and most came over; the prince gave up in 1217", "result": "ok", "source": "https://en.wikipedia.org/wiki/First_Barons%27_War", "note": "Marshal 'managed to get most barons to switch sides'; treaty of September 1217."},
+    {"claim": "CONTEXT: Innocent said that the barons forced John; he was dead by now; the next pope's envoy put his own seal to the charter", "result": "ok", "source": "https://grokipedia.com/page/William_Marshal,_1st_Earl_of_Pembroke", "note": "'sealed by Marshal and Guala' in 1216. The bull says that it was extorted by violence and fear. Innocent died on July 16, 1216, and Honorius III followed him (https://grokipedia.com/page/Pope_Innocent_III)."},
+    {"claim": "CONTEXT: later kings confirmed it many times", "result": "ok", "source": "https://en.wikipedia.org/wiki/Magna_Carta", "note": "32 times by Coke's count, perhaps as many as 45."}
+   ]
+  },
+  "5dd7d18468": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: Simon de Montfort, who had captured the king, called townsmen to a parliament thirty years before 1295", "result": "ok", "source": "https://en.wikipedia.org/wiki/Simon_de_Montfort%27s_Parliament", "note": "January 1265. The king captured at Lewes in 1264 was Henry III. The stem names only King Edward, so a reader may think that he is 'the king' who was captured; optional and clearer: 'who had captured King Henry III'."},
+    {"claim": "In 1295 Edward needed money for his wars and called lords, bishops, two knights from each county and two men from each of many towns", "result": "ok", "source": "https://grokipedia.com/page/Model_Parliament", "note": "November 1295; war with France, threats from Wales and Scotland."},
+    {"claim": "Historians later named it the Model Parliament", "result": "ok", "source": "https://grokipedia.com/page/Model_Parliament", "note": "William Stubbs, in the 1870s."},
+    {"claim": "The stem does not call 1265 the first time", "result": "ok", "source": "https://history.blog.gov.uk/2015/01/20/simon-de-montforts-1265-parliament", "note": "Right to avoid it: townsmen had probably come to some earlier meetings, on limited evidence."},
+    {"claim": "WRONG CHOICE: Queen Eleanor, who ruled while the king was away", "result": "ok", "source": "https://en.wikipedia.org/wiki/Eleanor_of_Provence", "note": "Regent from 1253; the parliament of 1254 is 41 years before 1295, and only knights are recorded (Maddicott, history.org.uk)."},
+    {"claim": "WRONG CHOICES: Stephen Langton; Richard of Cornwall", "result": "ok", "source": "https://grokipedia.com/page/Simon_de_Montfort,_6th_Earl_of_Leicester", "note": "Langton died in 1228. Richard was himself captured at Lewes."},
+    {"claim": "CONTEXT: few great lords stood by Simon, so he called knights and townsmen as well; Prince Edward's army killed him that summer", "result": "ok", "source": "https://en.wikipedia.org/wiki/Simon_de_Montfort%27s_Parliament", "note": "Only 23 nobles were summoned. Killed at Evesham, August 4, 1265."},
+    {"claim": "CONTEXT and quotation: in 1297 Edward promised new taxes only 'by the common assent of all the realm'", "result": "ok", "source": "https://avalon.law.yale.edu/medieval/confcha.asp", "note": "'but by the common assent of all the realm'; Ghent, November 5, twenty-fifth year of his reign."},
+    {"claim": "CONTEXT: the knights and townsmen became the House of Commons", "result": "ok", "source": "https://en.wikipedia.org/wiki/Simon_de_Montfort%27s_Parliament", "note": ""}
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 2 errors, 1 uncertain. Every key is true; both errors are in contexts, and each also stands in facts.md (F6 with the opening paragraph; F19). Optional wording: 'swine' for 'pig' in the French question; 'who had captured King Henry III' in the Model Parliament key. The Magna Carta Project's site did not answer, so the seals of 1216 rest on Grokipedia and a search extract, not on the charter's own text."
+}
