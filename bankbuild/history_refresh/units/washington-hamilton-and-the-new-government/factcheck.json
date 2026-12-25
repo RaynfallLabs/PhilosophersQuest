@@ -1,0 +1,428 @@
+{
+ "unit": "washington-hamilton-and-the-new-government",
+ "questions": {
+  "c0d8f3b342": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: some senators wanted to hand the questions to a committee",
+     "result": "ok",
+     "source": "https://www.senate.gov/about/powers-procedures/treaties/washington-seeks-advice-treaty-negotiations.htm",
+     "note": "Robert Morris moved that the papers be 'referred to a committee for further study'. Only a motion, and the stem says only 'wanted'."
+    },
+    {
+     "claim": "Wrong: secret ballot, newspapers, the states",
+     "result": "ok",
+     "source": "https://www.senate.gov/about/powers-procedures/treaties/washington-seeks-advice-treaty-negotiations.htm",
+     "note": "None is in the account."
+    },
+    {
+     "claim": "August 1789; 'This defeats every purpose of my coming here!'; 'with a discontented air'",
+     "result": "ok",
+     "source": "https://www.senate.gov/about/powers-procedures/treaties/washington-seeks-advice-treaty-negotiations.htm",
+     "note": "August 22, 1789, from Senator William Maclay's diary."
+    },
+    {
+     "claim": "Back two days later; afterward in writing",
+     "result": "ok",
+     "source": "https://www.senate.gov/about/powers-procedures/treaties/washington-seeks-advice-treaty-negotiations.htm",
+     "note": "'the following Monday' (August 24); he resolved to 'conduct all future treaty business with the Senate in writing'."
+    },
+    {
+     "claim": "The cabinet, not in the Constitution; the four men; November 1791",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cabinet_of_the_United_States",
+     "note": "First meeting November 26, 1791; Jefferson, Hamilton, Knox, Randolph. Time (Chervinsky) agrees, and ties it to the Senate visit."
+    }
+   ]
+  },
+  "a0ec3a2bc8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Madison asked for a share of the money for the men who had sold",
+     "result": "ok",
+     "source": "https://www2.gwu.edu/~ffcp/exhibit/p13/p13_5.html",
+     "note": "February 11, 1790: buyers to get 'the highest market value', the remainder owed to go to the original holder. That is exactly what he asked for."
+    },
+    {
+     "claim": "Lost 36 to 13",
+     "result": "ok",
+     "source": "https://www2.gwu.edu/~ffcp/exhibit/p13/p13_5.html",
+     "note": "February 22, 1790. Wikipedia agrees."
+    },
+    {
+     "claim": "Wrong: buy the paper back; a farm; a pension",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Report_on_the_Public_Credit",
+     "note": "None was in his motion."
+    },
+    {
+     "claim": "Hamilton, January 1790: pay in full to whoever held the paper; 'a breach of contract'",
+     "result": "ok",
+     "source": "https://www.constitution.org/2-Authors/ah/rpt1_public_credit.htm",
+     "note": "Read in the report: 'it is a breach of contract; in violation of the rights of a fair purchaser'. 'In full' means at face value."
+    },
+    {
+     "claim": "Sold for a small part; ships sent south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Report_on_the_Public_Credit",
+     "note": "As low as 10 cents on the dollar; buyers sent 'by ship to southern states' before the plan was known there."
+    }
+   ]
+  },
+  "4a40570e2b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the South would get the capital",
+     "result": "ok",
+     "source": "https://billofrightsinstitute.org/activities/thomas-jefferson-on-the-compromise-of-1790/",
+     "note": "Jefferson's own account, read there: 'giving it to Philadelphia for ten years, and to Georgetown permanently afterwards'."
+    },
+    {
+     "claim": "Two Virginians would change their votes",
+     "result": "ok",
+     "source": "https://billofrightsinstitute.org/activities/thomas-jefferson-on-the-compromise-of-1790/",
+     "note": "'two of the Potomac members (White & Lee)', both of Virginia."
+    },
+    {
+     "claim": "Wrong: tobacco tax, slavery, western land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Compromise_of_1790",
+     "note": "None is in Jefferson's account. Virginia also won a better settlement of its own debt, so never add a choice about money for Virginia."
+    },
+    {
+     "claim": "Jefferson's is the only account that any of the three left",
+     "result": "ok",
+     "source": "https://www2.gwu.edu/~ffcp/exhibit/p14/p14_3.html",
+     "note": "It is the only one the page has for the dinner; Rufus King noted Hamilton's talk of the votes on June 30, without the dinner. The Madison Papers' note (search extract) has no direct evidence from the other two."
+    },
+    {
+     "claim": "Virginia had paid off much; Madison led the fight; some historians doubt the dinner settled it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Compromise_of_1790",
+     "note": "Its shares for Virginia's debt disagree, so 'much' is right. Doubts: Cooke, answered by Bowling (Wikipedia)."
+    },
+    {
+     "claim": "Jefferson in 1792: 'duped', 'the deepest regret'",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/letter-to-george-washington-4/",
+     "note": "September 9, 1792, the letter read there."
+    }
+   ]
+  },
+  "f8a0884477": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the Convention turned the power down",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_914.asp",
+     "note": "September 14, 1787, Madison's notes: he moved for a power 'to grant charters of incorporation'; the question was put on canals alone and lost, 3 states to 8, and the rest 'fell of course, as including the power rejected'."
+    },
+    {
+     "claim": "Jefferson reminded Washington of it; 'rejected'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/bank-tj.asp",
+     "note": "'the very power now proposed as a means was rejected as an end by the Convention'; 'the whole was rejected'."
+    },
+    {
+     "claim": "Hamilton disputed what had been rejected",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/bank-ah.asp",
+     "note": "He wrote that the record 'specifies only canals'. The notes bear Jefferson out, so the key stands."
+    },
+    {
+     "claim": "Wrong: given to the states, to the president, put off",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_914.asp",
+     "note": "None was moved or voted."
+    },
+    {
+     "claim": "Hamilton: implied powers",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/bank-ah.asp",
+     "note": "'implied powers are to be considered as delegated equally with express ones'."
+    },
+    {
+     "claim": "Passed and signed in February 1791",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_Bank_of_the_United_States",
+     "note": "Signed on February 25."
+    },
+    {
+     "claim": "Rothbard: wholesale prices rose 72 percent, 1791 to 1796",
+     "result": "ok",
+     "source": "https://www.masshist.org/publications/adams-papers/index.php/volume/AFC11/pageid/AFC11p212",
+     "note": "NOT READ IN HIS BOOK: mises.org refused the web page (403), and the two PDFs came back as unreadable data. The figure is read on the page of the Adams Papers (Massachusetts Historical Society), whose note gives 'a 72 percent rise in wholesale prices between 1791 and 1796', from the Bank's paper money and loans and from eighteen new banks, and cites Rothbard, A History of Money and Banking in the United States (2002), p. 68-70. Two articles that quote the book have the same figure. A search extract of the book gives the index as 85 in 1791 and 146 in 1796, which is 72 percent. The sentence may stay."
+    }
+   ]
+  },
+  "f87223ea38": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the Bank lent freely, then called in its loans",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/the-first-bank-of-the-united-states/",
+     "note": "'flooding the market with its discounts (loans) and banknotes', then 'sharply reversing course and calling in many of the loans'; the drain forced speculators to sell."
+    },
+    {
+     "claim": "Wrong: London's bankers, the Treasury's paper money, Congress putting off the debt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Panic_of_1792",
+     "note": "None is in any account read."
+    },
+    {
+     "claim": "What fed Duer's buying",
+     "result": "ok",
+     "source": "https://www.wilsonquarterly.com/quarterly/_/first-crash/",
+     "note": "'Suddenly, Duer and other speculators were called upon to repay their loans.' He also borrowed at least $203,000 from private lenders (Grokipedia), so never write that the Bank alone lent to him; the question does not."
+    },
+    {
+     "claim": "About $2.7 million out by the end of January",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Panic_of_1792",
+     "note": "$2,675,441 on January 31, 1792. Wikipedia: $2.68 million."
+    },
+    {
+     "claim": "It began to call them in in February",
+     "result": "ok",
+     "source": "https://www.wilsonquarterly.com/quarterly/_/first-crash/",
+     "note": "February 1792: 'sharply curtailing credit and calling in outstanding loans'. The New York Fed's page also has the change in February."
+    },
+    {
+     "claim": "Opened in December 1791; crash in March 1792, the first",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/the-first-bank-of-the-united-states/",
+     "note": "December 12; 'the very first U.S. securities market crash'."
+    },
+    {
+     "claim": "Duer: Hamilton's assistant; a prisoner for debt until he died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Duer_(Continental_congressman)",
+     "note": "First assistant secretary; stopped payment March 9, 1792, jailed March 23, died 1799."
+    }
+   ]
+  },
+  "016f1ecdd9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the tax had to be paid in coin",
+     "result": "uncertain",
+     "source": "https://www.ttb.gov/public-information/whiskey-rebellion",
+     "note": "Sources differ on 'coin'. Wikipedia: 'the law explicitly stipulated the tax could only be paid in specie'. The Treasury's tax bureau: 'All payments had to be made in cash'; Grokipedia: a 'cash payment requirement'. The act of March 3, 1791, read on Wikisource (1st Congress, 3rd Session, ch. 15), says only 'paid or secured' and names neither coin nor cash; and the Bank's charter, section 10 (ch. 10), made its notes 'receivable in all payments to the United States'. FIX: key 'It had to be paid in cash', and ask 'What else about the tax was hard on the farmers?' instead of 'What else in the law'. The context stays true with 'Coin was scarce over the mountains'."
+    },
+    {
+     "claim": "Wrong: taxed the grain too; went back to the end of the war; one still a farm",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_1/1st_Congress/3rd_Session/Chapter_15",
+     "note": "Read in the act: no tax on grain, no limit on stills, and only spirits made 'after the last day of June next'."
+    },
+    {
+     "claim": "Whiskey easier to carry, and used as money; big distillers paid less a gallon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Whiskey_Rebellion",
+     "note": "Both there; the tax bureau says that small ones often paid 'more than twice per gallon'."
+    },
+    {
+     "claim": "Taxed in 1791 to help pay the states' debts",
+     "result": "ok",
+     "source": "https://www2.gwu.edu/~ffcp/exhibit/p14/p14_6.html",
+     "note": "'to cover the cost of the assumption of state debts'."
+    },
+    {
+     "claim": "Neville's house burned, 1794; nearly 13,000 militia; Washington rode part of the way; no army came out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Whiskey_Rebellion",
+     "note": "July 17; 12,950; he reviewed them at Carlisle."
+    },
+    {
+     "claim": "The court in Philadelphia, about 300 miles off",
+     "result": "ok",
+     "source": "https://www.ttb.gov/public-information/whiskey-rebellion",
+     "note": "'the only Federal courthouse'."
+    },
+    {
+     "claim": "Two sentenced to hang, both pardoned",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Whiskey_Rebellion",
+     "note": "John Mitchell and Philip Vigol, November 2, 1795."
+    }
+   ]
+  },
+  "31dc888780": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Jefferson had put Freneau on the government's payroll",
+     "result": "ok",
+     "source": "https://tjlibraries.monticello.org/transcripts/sowerby/I_270.html",
+     "note": "Appointed August 16, 1791; 'translating clerk to my office, with a salary of 250. dollars a year'. Hamilton in print, July 25, 1792: the editor 'receives a salary from government' (search extract of the Hamilton Papers; Grokipedia also has his 'T. L.' charge)."
+    },
+    {
+     "claim": "WRONG CHOICE: 'Written his articles under a false name'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/National_Gazette",
+     "note": "Defensible. The page says that Madison and Jefferson contributed to the paper, often under pseudonyms; Grokipedia has a later claim that Freneau said Jefferson wrote some of the fiercest pieces. Jefferson denied it, and it is not settled. FIX: replace with 'Paid for his printing press'. Francis Childs agreed to finance the paper and stand any loss (search extract of the Hamilton Papers), and the presses were his."
+    },
+    {
+     "claim": "WRONG CHOICE: 'Shown him the cabinet's secret papers'",
+     "result": "error",
+     "source": "https://tjlibraries.monticello.org/transcripts/sowerby/I_270.html",
+     "note": "Too near the truth. Jefferson wrote on July 21, 1791, that he would have given Freneau 'the perusal of all my letters, of foreign intelligence & all foreign newspapers', and Mount Vernon's page (search extract) says that he gave the paper information that other editors did not have. FIX: replace with 'Let him print it in a government building'. The paper's own line reads 'Printed by Childs and Swaine, at their office, No. 239 High-Street' (search extract of the Hamilton Papers)."
+    },
+    {
+     "claim": "Wrong: the mail carried his paper for nothing",
+     "result": "ok",
+     "source": "https://tjlibraries.monticello.org/transcripts/sowerby/I_270.html",
+     "note": "Nothing read says so."
+    },
+    {
+     "claim": "October 1791; attacks on Hamilton and Washington",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/National_Gazette",
+     "note": "October 31, 1791."
+    },
+    {
+     "claim": "Jefferson denied steering it; Hamilton helped the other paper with money",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/letter-to-george-washington-4/",
+     "note": "'I never did ... say a syllable, nor attempt any kind of influence'. The Gazette of the United States had money from Hamilton and other Federalists (Wikipedia)."
+    }
+   ]
+  },
+  "3abb496405": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Britain agreed to leave the forts",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/jay.asp",
+     "note": "Article 2: 'His Majesty will withdraw all His Troops and Garrisons from all Posts and Places', by June 1, 1796."
+    },
+    {
+     "claim": "WRONG: stop taking sailors",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/jay.asp",
+     "note": "Not in the treaty. Grokipedia: it 'did not address' it; Jay failed to win even a pause."
+    },
+    {
+     "claim": "WRONG: pay for the slaves who had left",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/jay.asp",
+     "note": "Not in the treaty. Jay dropped the demand (Wikipedia)."
+    },
+    {
+     "claim": "WRONG: forgive the old debts",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/jay.asp",
+     "note": "The reverse: Article 6, 'the United States will make full and complete Compensation' to British creditors. Payment for captured ships (Article 7) was agreed, and is rightly not a choice."
+    },
+    {
+     "claim": "Hundreds of ships seized; Jay sent in 1794; terms read in summer 1795; figures burned",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jay_Treaty",
+     "note": "Over 250 there, nearly 300 in Wikipedia; Philadelphia, July 4, 1795."
+    },
+    {
+     "claim": "20 to 10, the fewest that would do",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jay_Treaty",
+     "note": "June 24, 1795."
+    },
+    {
+     "claim": "Forts promised in 1783",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jay_Treaty",
+     "note": "In the Treaty of Paris."
+    }
+   ]
+  },
+  "d6c0676452": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he asked a customs officer there to seize her",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/primary-documents/letter-from-george-washington-to-oliver-wolcott-jr-september-1-1796/",
+     "note": "September 1, 1796, through Oliver Wolcott of the Treasury: the Collector of the port was 'To sieze, and put her on board a Vessel'. The context names the go-between."
+    },
+    {
+     "claim": "Wrong: the governor, a senator, the army",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ona_Judge",
+     "note": "None was asked. Senator John Langdon warned her in 1799; he was not asked to persuade her."
+    },
+    {
+     "claim": "The law: before a judge or magistrate, with proof; signed three years before",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/primary-documents/an-act-respecting-fugitives-from-justice-and-persons-escaping-from-the-service-of-their-masters-1793/",
+     "note": "Section 3; approved February 12, 1793."
+    },
+    {
+     "claim": "May 1796, at dinner; a granddaughter; New Hampshire by ship",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/independence-oneyjudge.htm",
+     "note": "May 21; Eliza Custis Law; Portsmouth."
+    },
+    {
+     "claim": "Whipple's report; 'totally inadmissible'",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/primary-documents/letter-from-george-washington-to-joseph-whipple-november-28-1796/",
+     "note": "November 28, 1796."
+    },
+    {
+     "claim": "1799, a nephew; she hid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ona_Judge",
+     "note": "Burwell Bassett Jr."
+    },
+    {
+     "claim": "Her words in old age",
+     "result": "ok",
+     "source": "https://www.ushistory.org/presidentshouse/slaves/oneyinterview.php",
+     "note": "The Granite Freeman, May 22, 1845. The wording and the opening 'No' are as printed."
+    }
+   ]
+  },
+  "2df6c50b47": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: they would look for safety in the absolute power of one man",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/washing.asp",
+     "note": "'The disorders and miseries which result gradually incline the minds of men to seek security and repose in the absolute power of an individual'. Read on the page."
+    },
+    {
+     "claim": "Wrong: a foreign king, the generals, a nation for each state",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/washing.asp",
+     "note": "He warns elsewhere of foreign influence, of 'overgrown military establishments' and of parties by region, but none is what the weary people would turn to for safety, which is what the stem asks."
+    },
+    {
+     "claim": "Revenge in turn; 'on the ruins of public liberty'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/washing.asp",
+     "note": "'The alternate domination of one faction over another, sharpened by the spirit of revenge'; 'the chief of some prevailing faction'."
+    },
+    {
+     "claim": "Permanent alliances; 'the spirit of party'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/washing.asp",
+     "note": "'steer clear of permanent alliances with any portion of the foreign world'; 'the baneful effects of the spirit of party'."
+    },
+    {
+     "claim": "Printed in Philadelphia, September 1796, never spoken; read in the Senate every year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/George_Washington's_Farewell_Address",
+     "note": "September 19, Claypoole's American Daily Advertiser; yearly since 1893."
+    }
+   ]
+  }
+ },
+ "unit_notes": "ROTHBARD: his book was not read on the page. mises.org refused the web page and served both PDFs as data that WebFetch cannot read. The 72 percent is confirmed on a page of the Adams Papers, which cites his History of Money and Banking, p. 68-70, so the sentence may stay. FOUNDERS ONLINE still comes back empty. Read in full elsewhere: Jefferson's letter of September 9, 1792, his account of the dinner, both opinions on the Bank, the Convention's debate, the excise act, Jay's Treaty, both Washington letters on Ona Judge, the Farewell Address. Still from an extract only: Hamilton's 'T. L.' letter, and Childs's part in Freneau's paper. The economics was checked for facts and figures only, as asked. The reserve questions of this unit were not checked."
+}

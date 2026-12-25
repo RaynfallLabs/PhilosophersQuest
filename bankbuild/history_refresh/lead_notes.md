@@ -321,3 +321,6 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   eleventh if its sources hold; the judge is to mend it.
 - FOR THE TIER 4 AUDIT: James Armistead, John Paul Jones, Lafayette's part, Pinckney's Treaty and the war for
   the Ohio country are in no T4 question.
+- `washington-hamilton-and-the-new-government`, Rothbard's figure: KEEP IT. The Adams Papers (Massachusetts
+  Historical Society) print "a 72 percent rise in wholesale prices between 1791 and 1796" in an editors'
+  note and cite pages 68 to 70 of his History of Money and Banking. That settles it.
