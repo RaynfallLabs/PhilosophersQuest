@@ -439,3 +439,18 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   ALREADY left the matter to Congress when Dole answered. Roosevelt in 1911: he had started the canal and left
   Congress to debate him; 'I took the Isthmus' stays off the question and the card, since the text is in doubt.
   R4 (the teachers on the Thomas) and R7 (the envoy kept out) are the usable reserves.
+- `the-progressives-and-the-farmers-revolt`, after the judge: take the three rewrites. The wheat question keys
+  the TRUE cause (far more of it was coming to market), with 'too little money' among the wrong choices.
+  Bryan and McKinley's sleeper leaves for GARFIELD AND THE PENDLETON ACT (wrong: Dawes, Edmunds, Morrill).
+  Northern Securities keys what the company controlled. Coxey (R2) is the first substitute. Card, sourced in
+  facts.md: the Grange and its laws on railroad and elevator charges, Coxey, Bryan's train against McKinley's
+  porch, the Square Deal, the Pure Food and Drug Act, and one line that joins the money questions: prices fall
+  when goods grow faster than money, and rise when money grows faster than goods.
+- `america-overseas`, after the judge: take the four rewrites: Smith's sentence ('A formal scolding'), the
+  teachers on the Thomas for the beet farmers, 'A Frenchman', and the 'Gold and Silver' signs turned round.
+  Card, sourced in facts.md: Captain Mahan and his navy, Congress's promise not to keep Cuba, the queen
+  locked in her palace, cruelty on both sides in the Philippine war, Agoncillo kept out of the talks.
+- `the-french-revolution`, after the judge: the Maximum keys the PRINTING ('The government had printed too much
+  money'); the twin economics:d032237aa5 is accepted. The ten-day week (R2, mended) comes in for the Bastille,
+  whose powder and seven prisoners go into the context of the 1789 question, IF Gregoire's words are found on
+  a page; if not, R1 as the judge turned it round. Card: Marie Antoinette's death, the Directory, Spain.
