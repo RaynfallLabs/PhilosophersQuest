@@ -851,3 +851,11 @@ All eleven keys hold. Take every mend in factcheck.json as it is written. Beyond
 - FILBURN: 'He would wear out his land sooner' for the eggs and milk, which the law itself named.
 - RESERVES: R1 (Pittsburgh, 'Cut it by a quarter') is the first substitute and is worth an eleventh's place if another falls; its context says that he left the way open for 'starvation and dire need'. R4 second, asked of Robert Jackson. R2 and R5 are out.
 - The judge is asked to test hardest Maged (the smallest and strangest offense), the promise of the Corps (known), Filburn, du Pont, and the seven years (the number that a case would want).
+
+## the-obama-years, the lead's reading of the draft (before the judge)
+The draft keeps to the ruling and to its limits, and the documents were read. What is wanted beyond it:
+- DIVERSITY (Executive Order 13583): the drafted key is the order's own praise of itself, so the question teaches the slogan and not the deed. Keep the order in the stem with what it demanded (one plan for the whole government, a plan from each large agency, regular reports), and key what the policy DID: best the letter of January 2014 to the schools, that a discipline rule applied evenly to all could still be unlawful if it fell more heavily on one race without good cause. The letter must then be read whole, and quoted from its own page.
+- THE HEALTH LAW: the vote, the promise and what became of it are the core, and stand. The count of plans that his own departments expected to lose their protection (40 to 67 percent) is the strongest fact in the unit: weigh keying it, or see that the card tells it.
+- THE TAX OFFICE: the frame stands as the owner asked: groups formed against his spending and his health law, held up by an office of his own administration, past the election of 2012. Nothing says or hints that he ordered it.
+- CARTER PAGE: say 'a trial court' nowhere; it was the secret court. The inspector general does not name the agency: 'another U.S. government agency', which others name as the CIA. The key may say CIA only if two good pages do.
+- FOR THE CARD: the vote with no Republican, the Affordable Care Act's order to buy and why it raised what insurance cost, the pen and the phone, nine to nothing, the debt nearly doubled, and the three uses of his administration's power on his adversaries, each with what the inquiry found.
