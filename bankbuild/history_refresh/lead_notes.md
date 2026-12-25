@@ -276,3 +276,15 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - FOR THE TIER 3 AUDIT: map line G7.34 also lists joint-stock companies, the Dutch East India Company and
   American silver in China; no T3 unit has them (cooking keys the Company's spice islands). Say then
   whether a context or card should carry them.
+- `king-against-parliament`: take the judge's rewrites and the fact-check's fixes, and add the civil war as
+  a tenth (Cavaliers, Roundheads and Cromwell's plain captains), sourced from his letters. If it cannot be
+  sourced, James I and the torn page (R2) takes the place, with the two sides named in the Lenthall
+  context. The Bill of Rights context says that a Catholic son was born in June 1688. The card has
+  Cromwell's taking of Catholic land in Ireland, and Eyam and the great seal only as stories told.
+- `the-absolute-kings`: take the judge's rewrites and the fact-check's fixes, and add Louis XIV's dying advice
+  as an eleventh, as the judge mended it, credited to Saint-Simon and read on the page itself.
+  Potemkin, "I am the state" and Ivan's son go on the card as tales, each with who told it.
+- `reading-the-founding-papers`: take the judge's rewrites and the fact-check's fixes, and add Goddard's
+  printing as an eleventh, as the judge mended it. The bullets are keyed on the girl of thirteen only if
+  her number and age each have a second source; else use the judge's fallback. Brady and the same dead
+  men on two pages go on the card.

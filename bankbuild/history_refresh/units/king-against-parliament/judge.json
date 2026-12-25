@@ -1,0 +1,141 @@
+{
+ "unit": "king-against-parliament",
+ "questions": {
+  "23d4914848": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The context says that Elizabeth was a Protestant and never says why Catholic plotters wanted her, so the answer looks like a mistake.",
+     "fix": "Second sentence: 'They meant to bring her up as a Catholic.' (F5.)"
+    }
+   ]
+  },
+  "379ef8f142": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'His navy had gone over to the other side': the stem has no war yet, so there is no other side to go to.",
+     "fix": "'His navy had refused to obey him'. F13 covers it (the navy took Parliament's admiral in 1642, two years too late)."
+    }
+   ]
+  },
+  "0b4328ba1e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice in a strange, quotable turn of phrase, beside three plain excuses. The writer's own table admits it. A reader who has never heard of Lenthall picks the one that sounds like a famous saying, and 'eyes and a tongue only as the House directed' is also hard to understand at a first reading.",
+     "fix": "Say the key as plainly as the others: 'He could see and speak only as the House directed'. Give the famous words in the context, as Rushworth has them: he had 'neither Eyes to see, nor Tongue to speak in this Place' but as the House directed him. F15 covers both."
+    }
+   ]
+  },
+  "16fa968247": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "'Soldiers' and 'Colonel Thomas Pride's men' never say whose soldiers they were, so a reader may think that they were the king's.",
+     "fix": "Context: 'Colonel Thomas Pride's men, from Parliament's own army, stood at the door on December 6 with a list of the members who wanted peace with the king.' Leave the key as it is: naming the army in it would help the guess."
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "The framing note wants Cromwell told whole: the army, the king's trial, Drogheda. Nothing in the nine questions says that he had any part in the trial.",
+     "fix": "Context: 'Oliver Cromwell was one of the 59 men who signed the order for his death.' NEW CLAIM: F23 has the 59 and not Cromwell's name, so source it. The second shirt can go to the card to make room."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The fact-check's point on the 140 and the 45.",
+     "fix": "'They arrested 45 members and turned many more away; historians count from about 140 kept out to more than 200.'"
+    }
+   ]
+  },
+  "e38561acd5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The question asks what the town had done only because the answer spoils Cromwell's reason. A reader who feels the irony coming picks the one choice that sets the town against the rebels. The writer calls it the weakest of the nine, and it is.",
+     "fix": "Turn it round. 'Oliver Cromwell led Parliament's army to Ireland in 1649, the year that the king was beheaded, and called on the town of Drogheda to surrender. Its commander refused, and Cromwell's soldiers broke in. Cromwell wrote to Parliament himself about the order he had given them inside the town. What was it?' Key 'To spare no one who carried a weapon'; wrong choices 'To burn the town to the ground', 'To drive out every Catholic', 'To hold the rich men for ransom'. All four are things that armies of the time did. Context: 'His soldiers killed priests and some townspeople too, and an army chaplain counted about 3,500 dead. Cromwell called it God's judgment for so much innocent blood, and is usually taken to mean the Protestant settlers killed by Irish Catholic rebels in 1641. But Drogheda had held out against those rebels, and many of the men killed in 1649 were English. His soldiers killed 1,500 to 2,000 people at Wexford the next month.' F25 to F30 cover it. NEW CLAIMS: the call to surrender and the refusal need their own line, and the letter must be read for the three wrong choices. Never use 'every tenth man' or 'ship them to Barbados' as a wrong choice: from memory, the letter has both."
+    },
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "What one Irish town did in the winter of 1641 is not a 7th-grade fact. The grade's fact is Cromwell's order and the killing, and that is spent in the stem, which needs six sentences and an 'is usually taken to mean' before it can ask anything.",
+     "fix": "The rewrite above keys the order. The town's record in 1641 stays, in the context."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "A core fact of the unit is asked nowhere: the civil war itself, its two sides and who won it. The five members come before it and the king's trial after it. The words Cavalier and Roundhead, which the map line names, are in no question and no context.",
+     "fix": "Do not swap Drogheda out; the unit needs it. Add the tenth question drafted in unit_notes."
+    }
+   ]
+  },
+  "5670b3600c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Without a battle' counts against the old cavalry leader and the king of France, and leaves the two men of Cromwell's side.",
+     "fix": "'In May 1660 he came home as king, and London cheered him.' Put 'without a battle' in the context."
+    }
+   ]
+  },
+  "951ea2bf38": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'What did he write that he put in it?' can be read as the diary for a moment.",
+     "fix": "'What did he write that he put in the pit?'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The fact-check's error in the context: the words on the Monument did not stay until 1830.",
+     "fix": "'In 1681 the city carved words on its Monument that blamed Catholics, and they were cut away for good only in 1830.'"
+    }
+   ]
+  },
+  "54dc55cdec": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem rules out two of the wrong choices. 'Three days, or twenty if the road was long' can only be about taking somebody somewhere, so the doctor's visit and the food are dead. That leaves the corpse and the judge, and an order that 'protected people in jail' is not about a corpse. The judge is also what an American child would guess first.",
+     "fix": "Put the guessable fact in the stem and key the name. 'An old order in English law told a jailer to bring his prisoner before a judge and to say why he was holding him. Jailers found ways to put off obeying it. Parliament passed an act in 1679 that gave them three days, or up to twenty if the road was long, and a fine of 100 pounds if they failed. What is the order called?' Key 'Habeas corpus'; wrong choices 'Magna Carta', 'Subpoena', 'Ex post facto'. Four Latin names from the law, each a real mix-up: ex post facto stands beside habeas corpus in the Constitution, and a subpoena does call a person to court, but a witness and not a prisoner. Context: 'The two words are Latin from the order itself and mean you shall have the body, that is, the living prisoner, standing before the judge.' NEW CLAIMS: only what the two other terms mean. The fact-check's errors on the days and on 'first Latin words' go with it."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Historians are not sure that the sum works' is softer than the sources, which call the fat lord's story highly improbable and say that it cannot be literally correct.",
+     "fix": "'Historians doubt it, because the numbers do not add up.' Or leave the story for the card."
+    }
+   ]
+  },
+  "acccc69e4c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'What else needed Parliament's consent?' is not tied to the list, and an act of 1701 did later limit the king's wars. 'The Bill of Rights' alone also sounds American to a student here.",
+     "fix": "'... it became the English Bill of Rights. ... What else did it say needed Parliament's consent?'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "A strong unit, with no wrong key. Six of nine pass. CORE: divine right and the purse, the Plot, the five members, the trial, Drogheda, the Restoration, plague and fire, habeas corpus and the Bill of Rights are all here. THE GAP is the civil war itself: who fought, and why Parliament won. ADD A TENTH, though Tier 3 is over its target, because this is core and asked nowhere. DRAFT: 'King Charles I's men in the civil war were called Cavaliers, and Parliament's men were called Roundheads, for their short hair. Oliver Cromwell raised horsemen for Parliament, and in 1643 some people on his own side complained of the captains he had chosen. What did they dislike about these men?' Key 'They were not gentlemen by birth'; wrong choices 'They had once fought for the king', 'They were soldiers from other countries', 'They were too young to lead'. Strand people. Context: Cromwell answered that he would rather have 'a plain russet-coated captain that knows what he fights for, and loves what he knows' than a gentleman who was nothing else; his horsemen helped to win at Marston Moor in 1644 and at Naseby in 1645, where Parliament's New Model Army broke the king's. ALL OF IT IS A NEW CLAIM. The Dictionary of National Biography, volume 13, has the russet coat and the letter saying that plain men are better than none, and cites Carlyle's Letters xii and xvi; the reviser must read both letters, and check that no complaint named the three wrong choices. Never use religion as a wrong choice: from memory, some did complain of his officers' beliefs. If the lead wants no tenth, 'between the king's Cavaliers and Parliament's Roundheads' goes at the end of the Lenthall context and the rest on the card. RESERVES. R1, the Speaker held in his chair (1629): not worth adding or swapping. It is a second Speaker beside Lenthall, and the king's taxes and bishops are in the Scots question already. A good line for the card. R2, James I and the torn page (1621): the best of the five, and the only one that shows James against Parliament, but not core. For the card; if a question is ever dropped here, this one takes its place, as drafted. R3, the warming pan: not to be asked, since tudor-england keys the beer barrel and it is a rumor about a birth. But its cause is core and is missing: the Bill of Rights context should say that a Catholic son was born in June 1688 and that he, not Protestant Mary, would now be the next king (F49). R4, whom the Monument blamed: no. It is guessable, and it is in the Pepys context. R5, the fat lord: no. It keys a story that historians do not believe. RESERVE FACTS: Eyam goes on the card with its doubt, as the sheet says; the great seal in the Thames only as 'the story is told'; Cromwell's taking of Catholic land in Ireland belongs on the card in one plain line, since the framing note wants him told whole. OVERLAPS: none with a finished unit; philosophy 1c6dfd6e08 has divine right in its stem, and nothing here keys it. STRANDS with the tenth: people 2, events 4, ideas 3, life 1."
+}
