@@ -303,3 +303,21 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   turned round to key the repeal. Card: Common Sense and what it changed, the Committees of Correspondence
   and Samuel Adams, Amherst's stop to the gifts, John Adams's misread "third".
 - FOR THE TIER 4 AUDIT: map line G8.2 (why Spain, France, the Dutch and England came) is in no T4 question.
+- `how-the-revolution-was-won`: take the judge's rewrites (von Steuben's real rank, Franklin's new loan,
+  Greene) and the fact-check's fixes, and add Henry Knox as an eleventh, as the judge mended it. If one
+  falls, James Armistead's last name takes the place. Card: the smallpox order, Salem Poor and Washington's
+  change of mind, how many Black men served, Haym Salomon and Bernardo de Gálvez with a source each.
+- `the-constitutional-convention`: take the judge's rewrites (the Convention keyed on being called only to
+  mend the Articles; the two Plans by name) and the fact-check's fixes, and add Franklin's "if you can keep
+  it" as an eleventh, turned round as the judge mended it. Card: the achievement told as one, Morris's
+  "We the People of the United States" for a list of states, how Douglass and Lincoln used the paper.
+- `washington-hamilton-and-the-new-government`: take the judge's rewrites ("necessary and proper", the
+  Farewell Address keyed on Madison and Hamilton, Madison's plan, the committee) and the fact-check's fixes,
+  and add Genêt as an eleventh. The economics stands as drafted. Rothbard's 72 percent stays only if its
+  page was read. Card: "Mr. President", the vote of 1787 on companies, Pinckney's Treaty, the war for the
+  Ohio country, the Judiciary Act of 1789, each with a source.
+- `jefferson-adams-and-john-marshall`: must not key "necessary and proper" for McCulloch.
+- `the-bill-of-rights-and-how-it-works`: the Second Amendment is asked nowhere. Add Gage's offer (R4) as an
+  eleventh if its sources hold; the judge is to mend it.
+- FOR THE TIER 4 AUDIT: James Armistead, John Paul Jones, Lafayette's part, Pinckney's Treaty and the war for
+  the Ohio country are in no T4 question.
