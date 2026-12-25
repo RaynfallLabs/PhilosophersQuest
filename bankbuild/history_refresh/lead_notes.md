@@ -883,3 +883,14 @@ All eleven keys of the draft hold, and all seven rewrites are taken, but THE FAC
 - RESCORLA AND THE BOATLIFT: the judge's new choices, all cleared by the fact-check.
 - KHALID SHEIKH MOHAMMED is named as the man who brought bin Laden the plan.
 - FOR THE CARD: the nineteen and the 2,977; Salman Hamdani in the fact-check's words; the Department of Homeland Security and Saddam's trial in a clause each; how cheap money made the housing boom and the bust, told as fact; the Iraq War with both cases and no verdict.
+- SEPTEMBER 11, one line more: the judge changed its file after the fact-check came in. Where the two still differ (Saddam's stem, Kay's other half), the fact-check's words are printed. Kerry's sentence is left out or stands before Bush's, never last.
+
+## the-obama-years, after the judge (the fact-check, when it comes, stands over this)
+All five rewrites are taken in their shape. Every wrong choice of the judge's own has to be cleared.
+- THE HEALTH CASE: four choices in one frame, 'Congress may govern trade, but not ...'. Roberts's own sentence comes first in the context.
+- DIVERSITY: the letter of January 2014 is keyed, 'That it needed the rule in order to teach'. It says what the policy did. The letter's own words stand in the context.
+- THE SENATE'S SHORT MEETINGS: who held them first, 'Democrats, against George W. Bush'. The stem says 'hold', never 'threaten'. That all nine justices ruled against the president stays in the stem.
+- THE REPORTERS: the law goes into the stem, and the place is keyed, 'The Capitol'. 'Most' is cut unless a page counts the lines.
+- THE CREDIT GRADE: the wrong choice 'Its debt passed the output of a whole year' is NOT printed, for it did happen that week and a careful student could argue it. In its place 'It took a loan from the International Monetary Fund', if it is false of that week; else the shut stock market. That the debt passed a year's output goes into the context if the fact-check has it.
+- SMALL MENDS TAKEN: 'When a law makes every plan pay for more things, every plan costs more'; Janet Napolitano named; 'pulled for a closer look'; the clause that the inspector general wrote only "another U.S. government agency". Syria only with its page.
+- FOR THE CARD: the count of June 2010 with its date; the vote with no Republican; the pen and the phone; nine to nothing; the debt from 10.6 to 19.9 trillion; the House lost in 2010; the three uses of his administration's power on his adversaries, each with what the inquiry found; the stimulus in one clause.
