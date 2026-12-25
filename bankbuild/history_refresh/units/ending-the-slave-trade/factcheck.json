@@ -1,0 +1,704 @@
+{
+ "unit": "ending-the-slave-trade",
+ "questions": {
+  "91710920d6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a master could not force a slave out of England",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slavery_at_common_law",
+     "note": "IN HIS OWN WORDS, TWICE. In 1785 (Rex v Inhabitants of Thames Ditton) he broke in on counsel: 'The determinations go no further than that the master cannot by force compel him to go out of the kingdom.' On August 19, 1779, by Thomas Hutchinson's diary, he said that it 'went no further than to determine the Master had no right to compel the slave to go into a foreign country' (https://boston1775.blogspot.com/2014/05/thomas-hutchinson-meets-dido-belle.html?m=1). The 1785 report was read as quoted, not in the law report itself."
+    },
+    {
+     "claim": "Wrong: a master could not sell a slave inside England",
+     "result": "ok",
+     "source": "https://famous-trials.com/animalrights/2602-the-james-sommersett-case",
+     "note": "He said the opposite while the case was open: 'Contract for sale of a slave is good here; the sale is a matter to which the law properly and readily attaches.'"
+    },
+    {
+     "claim": "Wrong: a slave who had been baptized was a free person",
+     "result": "ok",
+     "source": "https://famous-trials.com/animalrights/2602-the-james-sommersett-case",
+     "note": "Not his ruling. In the judgment baptism comes up only in older men's opinions: Yorke and Talbot on 'slaves coming over to this kingdom or being baptized', and Hardwicke, that if a negro 'became a Christian, he was emancipated' had 'no ground in law'."
+    },
+    {
+     "claim": "Wrong: a slave who ran away could not be put in jail",
+     "result": "ok",
+     "source": "https://famous-trials.com/animalrights/2602-the-james-sommersett-case",
+     "note": "'Gaol' and 'prison' are nowhere in the report. The judgment is on holding him in order to carry him abroad; the choice is a different point, and Mansfield's 'no further' shuts it out."
+    },
+    {
+     "claim": "Somerset was brought from America, ran away in London in 1771 and was caught; a ship for Jamaica, to be sold",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/James_Somerset",
+     "note": "Came November 1769; left October 1, 1771; taken November 26; the Ann and Mary, Captain Knowles."
+    },
+    {
+     "claim": "Granville Sharp had already helped another slave to get free, and guided the lawyers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Granville_Sharp",
+     "note": "Jonathan Strong. Sharp 'briefed Somerset's lawyers'; English Heritage: he 'conferred closely with Hargrave'."
+    },
+    {
+     "claim": "June 1772; Black Londoners held a ball; many believed that slavery in England was over",
+     "result": "ok",
+     "source": "https://www.english-heritage.org.uk/visit/places/kenwood/history-stories-kenwood/somerset-case",
+     "note": "June 22. Public Advertiser, June 27: 'near 200 Blacks ... had an Entertainment at a Public-house in Westminster', which 'was concluded with a Ball'. 'Many, including James Somerset himself, understood the decision to have effectively abolished slavery in England.'"
+    },
+    {
+     "claim": "Context: he had been baptized in London in 1771; many thought that baptism freed a slave; the ruling did not say so",
+     "result": "ok",
+     "source": "https://www.english-heritage.org.uk/visit/places/kenwood/history-stories-kenwood/somerset-case",
+     "note": "St Andrew, Holborn. The month is in doubt (English Heritage says August, Wikipedia February 10), so give the year only, as the context does."
+    },
+    {
+     "claim": "Context: Mansfield found no law that allowed it, and freed no one but Somerset",
+     "result": "ok",
+     "source": "https://press-pubs.uchicago.edu/founders/documents/a4_2_3s2.html",
+     "note": "'I cannot say this case is allowed or approved by the law of England; and therefore the black must be discharged.'"
+    }
+   ]
+  },
+  "314f628cf8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: they were British sailors",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "Clarkson's note on leaving Liverpool in late 1787: 'In London, Bristol, and Liverpool, I had already obtained the names of more than 20,000 seamen, in different voyages, knowing what had become of each.'"
+    },
+    {
+     "claim": "Is the count of 20,000 the living and the dead together? Is 'Whose deaths had Clarkson been counting?' fair?",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "THE 20,000 ARE ALL THE SEAMEN, LIVING AND DEAD, and some were on ships in other trades, which he copied for comparison ('besides those of vessels employed in other trades'). The question is fair, since the deaths are what he was after, but as it stands a reader may take it that 20,000 died. FIX: 'Before long he had the names of more than 20,000 people, the living and the dead, and knew what had become of each one.' Or ask 'Who were these people?', which the four choices fit if 'who died' is cut from the two African ones."
+    },
+    {
+     "claim": "Wrong: Africans who died at sea; Africans who died soon after landing; British soldiers in Africa's forts",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "The names are seamen's, from ships' muster rolls. No list by name of captives or of soldiers is in his account."
+    },
+    {
+     "claim": "Cambridge prize of 1785, in Latin, against slavery",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Clarkson",
+     "note": "'Anne liceat invitos in servitutem dare.'"
+    },
+    {
+     "claim": "Rode to Bristol and Liverpool and copied records there and in London",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "The Merchants' Hall and the custom houses."
+    },
+    {
+     "claim": "Context: \"216 of the 910 sailors in Bristol's slave ships had died in a year\"",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "BRISTOL IS NOT IN THE SPEECH. Clarkson's report of May 12, 1789: 'Out of 910 sailors in it [the Slave Trade], 216 died in the year', with no port and no year named. A Bristol pamphlet (Mark Steeds, quoted at https://www.brh.org.uk/site/articles/should-society-memorialise-a-slave-trader/some-insights-into-the-lives-of-the-crew-onboard-the-slave-ship-hannibal/) has 216 dead of 940 men on Bristol's slave ships in 1786, so the port is likely right, but the 910 and Bristol never stand together in a source I read. FIX: 'Wilberforce told the Commons in 1789 that of 910 sailors in the trade 216 had died in a year'. The speech as printed at the time gives Liverpool's count instead: 642 of 3,170 dead, ships of 1787."
+    },
+    {
+     "claim": "Context: against about 87 of the same number in other trades; 'nursery'; 'their grave'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "'No more than eighty-seven', a fair average of the East and West Indies, Petersburgh, Newfoundland and Greenland trades. 'Instead of the Slave Trade being a nursery for British seamen, it was their grave.' Lord Sandwich: 'undoubtedly a nursery for our seamen.'"
+    },
+    {
+     "claim": "Wilberforce used Clarkson's figures",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "He credits 'the indefatigable exertions of Mr. Clarkson'."
+    },
+    {
+     "claim": "Context: a box of African cloth, leather, ivory and pepper",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "All four are in his list of the box's divisions."
+    },
+    {
+     "claim": "Judge's idea for the context: 'Every captain had to hand in a list of his crew by name'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "Not found in Clarkson's pages as read. Leave it out."
+    }
+   ]
+  },
+  "d28a34d709": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY as drafted: she had carried over a hundred more people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brooks_(1781_ship)",
+     "note": "Taken on board: 650 (1781-83), 619 (1783-84), 740 (1785-86), 609 (1786-88). The print shows 450 to 487 by the count used."
+    },
+    {
+     "claim": "Context: James Phillips 'ran off about 7,000 copies of London's'",
+     "result": "error",
+     "source": "https://rarebooks.blogs.princeton.edu/2008/05/219-years-ago-description-of-a/",
+     "note": "7,000 IS THE WOODCUT PRINTING ALONE. The London committee's minute of July 28, 1789 orders '1,700 Description of a Slave Ship with copper plate; 7,000 ditto with wood cuts', 8,700 in all, and more than 10,000 with the other versions. FIX: 'ran off more than 8,000 copies of London's'. It stands in the judge's context too."
+    },
+    {
+     "claim": "Twelve men, nine of them Quakers, London, 1787",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Clarkson",
+     "note": ""
+    },
+    {
+     "claim": "A navy captain had measured her for the government; each man had sixteen inches",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "'Captain Parrey, of the royal navy', whom 'Government had sent' to Liverpool. 'To every man slave 6 ft. by 1 ft. 4 in.'"
+    },
+    {
+     "claim": "Clarkson: the picture struck horror into all who saw it",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "'This print seemed to make an instantaneous impression of horror upon all who saw it.'"
+    },
+    {
+     "claim": "Context: the law of 1788 let her carry 454; 609 on an earlier voyage, as the print said",
+     "result": "ok",
+     "source": "https://www.emersonkent.com/source_documents/slave_ship_brookes.htm",
+     "note": "The print: she 'was allowed to carry 454 Slaves' after the act, and 'had at one time carried as many as 609'. Dolben's Act had the royal assent on July 11, 1788 and took effect on August 1. Wikipedia works the cap out as 456."
+    },
+    {
+     "claim": "Context: William Elford and Plymouth made the first version",
+     "result": "ok",
+     "source": "https://www.rmg.co.uk/collections/objects/rmgc-object-254967",
+     "note": "Late 1788 by the museum at Greenwich; Princeton puts the earliest known form in March 1789. No date is given in the context, which is right."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, KEY: 'About as many as the law allowed'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "CLEAR. The committee gave each person a space, 'then stowed them', and found that 'only 450 could be stowed in her'; then they asked what the act allowed 'and they found the number to be 454'. The 450 leaves out some women drawn in the half-deck; counts of all the figures run to 482 or 487. 'About' covers every count: keep it."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, wrong: 'About as many as she had carried before'; 'About twice as many as the law allowed'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brooks_(1781_ship)",
+     "note": "False by every count: 609 to 740 before; 487 is 1.07 times 454."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, wrong: 'About half as many as she had carried before'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Brooks_(1781_ship)",
+     "note": "TOO NEAR. 450 is 61 percent of the 740 she took on in 1785-86, though 74 percent of the 609 that the print names. FIX: 'About a quarter as many as she had carried before', which nothing supports."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'Parliament set a limit the next year'; 'The committee found room for about that many when it gave each of them a place to lie'; 'a lawful load'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "All in Clarkson, who adds that the act 'allowed her to carry four more than could be put in' without crowding the rest, that nothing was taken off for the tubs, and that many who saw it 'considered the regulation itself as perfect barbarism' (his words, usable on the card)."
+    }
+   ]
+  },
+  "ce1919a51f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY as drafted: the papers said that he had been born in the West Indies, not Africa",
+     "result": "ok",
+     "source": "https://equianosworld.org/context.php?id=26",
+     "note": "The Oracle, April 25, 1792: he 'never was upon that Continent, but was born and bred up in the Danish Island of Santa Cruz [St. Croix], in the West Indies'. The Star of April 27 copied it: its editor, Alexander Tilloch, says that the item came from the Oracle."
+    },
+    {
+     "claim": "Wrong as drafted: run away; an Englishman wrote it; a slave dealer",
+     "result": "ok",
+     "source": "https://equianosworld.org/context.php?id=26",
+     "note": "None is in the Oracle's paragraph as printed there (it has a gap of a few words). The Star's own column was not found."
+    },
+    {
+     "claim": "Freedom in 1766 from small trades of his own; 1789; sold it himself across Britain and Ireland; nine editions in his lifetime",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olaudah_Equiano",
+     "note": "July 1766, 40 pounds, to Robert King."
+    },
+    {
+     "claim": "April 1792 was the month when the Commons debated the trade again",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10633/10633-0.txt",
+     "note": "The motion was made on April 2, 1792."
+    },
+    {
+     "claim": "Context: he called it a falsehood meant to stop the sale of the book",
+     "result": "ok",
+     "source": "https://pressbooks.library.torontomu.ca/lifeofolaudahequia/chapter/to-the-reader/",
+     "note": "'An invidious falsehood', printed 'with a view to hurt my character, and to discredit and prevent the sale of my Narrative'."
+    },
+    {
+     "claim": "Context: the baptism of 1759 says Carolina, and historians still argue",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olaudah_Equiano",
+     "note": "St Margaret's, Westminster, February 1759: 'a Black, born in Carolina, 12 years old'. Carretta doubts the African birth; Lovejoy and others accept it."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, KEY: 'People who had met him when he knew no English'",
+     "result": "uncertain",
+     "source": "https://pressbooks.library.torontomu.ca/lifeofolaudahequia/chapter/to-the-reader/",
+     "note": "THE PROOF IS RIGHT, THE WORDS ARE NOT QUITE. The preface appeals to 'numerous and respectable persons of character who knew me when I first arrived in England, and could speak no language but that of Africa'. But the book itself (chapter 3, https://www.gutenberg.org/files/15399/15399-h/15399-h.htm) says that on the voyage to England he 'could smatter a little imperfect English'. FIX THE KEY: 'People who knew him before he could speak English', true by both. Or, in his own words, 'People who knew him when he spoke only an African language'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, wrong: the record of his baptism; the ship's papers; a letter from the village of his birth",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Interesting_Narrative_of_the_Life_of_Olaudah_Equiano,_or_Gustavus_Vassa,_the_African/To_the_Reader",
+     "note": "THE PREFACE GONE THROUGH WHOLE: none of the three is in it. It holds his appeal; a note naming Mrs. Baynes (once Miss Guerin), John Hill, Admiral George Balfour, Captain Gallia and Mrs. Shaw; an older notice from the County Chronicle; Tilloch's letter of May 5; and Dr. J. Baker's of May 14, which argues that no one who reads the book could doubt that he was a native of Africa. NEVER offer the book itself, letters from friends, a printer's apology or a lawsuit. He does tell of the baptism in the body of the book, with the church and the month, but not as proof."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'He answered at the front of his next edition'",
+     "result": "ok",
+     "source": "https://equianosworld.org/publications.php",
+     "note": "The fifth, Edinburgh, 1792; the preface is dated Edinburgh, June 1792 (editions list read as a search extract)."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: the papers said that he 'had never been in Africa'",
+     "result": "ok",
+     "source": "https://equianosworld.org/context.php?id=26",
+     "note": "'Never was upon that Continent.'"
+    }
+   ]
+  },
+  "6d0912bf63": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he made no speech for it",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1806/may/01/slave-importation-bill",
+     "note": "Hansard has no speech of his on March 31, April 18, April 21 or May 1, 1806. Wikipedia: he and the other abolitionists kept 'a self-imposed silence' so that the bill would draw little notice. The Sentience Institute's study: 'Wilberforce did not speak at all.'"
+    },
+    {
+     "claim": "Context: he called the member for Liverpool to order and said no more",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1806/apr/18/slave-importation-bill",
+     "note": "April 18: General Gascoyne called the bill 'a scheme indirectly to abolish the slave trade, which could not be done in an open and direct manner'; Wilberforce called him to order; the SPEAKER RULED THAT GASCOYNE WAS IN ORDER, and he went on. Worth adding. 'By the back door' is our phrase and has no quotation marks, which is right."
+    },
+    {
+     "claim": "Wrong: he asked for it to ban the whole trade",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1806/may/01/slave-importation-bill",
+     "note": "That was Mr. Bagwell, who hoped that the bill 'was not meant to be substituted for the total abolition'. Fox promised his support for that."
+    },
+    {
+     "claim": "Wrong: he read out Clarkson's figures again; he spoke against it as too weak",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1806/mar/31/slave-importation-bill",
+     "note": "Neither is in the four days' reports."
+    },
+    {
+     "claim": "He did speak on May 2",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1806/may/02/slave-importation-bill",
+     "note": "On a motion for papers about the Spanish colonies, the day after the bill passed, so the key is safe with 'while the Commons debated it'."
+    },
+    {
+     "claim": "He believed that God had called him; the bills failed year after year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_Wilberforce",
+     "note": "'God Almighty has set before me two great objects', October 1787. None became law before 1807; the bill of 1804 passed the Commons and stopped in the Lords."
+    },
+    {
+     "claim": "James Stephen drew up the bill; what it forbade; its backers' reason",
+     "result": "ok",
+     "source": "https://www.sentienceinstitute.org/british-antislavery",
+     "note": "The study: Stephen urged him to propose a ban on Britons' trade 'with France and its allies', and it was given to the Attorney General to bring in. On March 31 he said that 'our enemies were also supplied with negroes for their colonies by British subjects and by British capital'."
+    },
+    {
+     "claim": "Defenders: Liverpool would be ruined; others would take up the trade",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1806/apr/21/slave-importation-bill",
+     "note": "Rose, April 21, 1806: it 'would be taken up by the Americans'. In Clarkson's report of the debates of 1789 the Liverpool merchants say that the town would be ruined, and its members Penrhyn and Gascoyne foretell 'ruin and misery' (https://www.gutenberg.org/files/10633/10633-0.txt)."
+    },
+    {
+     "claim": "Context: a quarter to three quarters by historians' estimates",
+     "result": "ok",
+     "source": "https://www.sentienceinstitute.org/british-antislavery",
+     "note": "One quarter: Seymour Drescher. Three quarters: another cited in the study, and Spartacus Educational ('over three-quarters'). The Duke of Clarence told the Lords 'nearly two-thirds'."
+    },
+    {
+     "claim": "Context: 35 votes to 13; 283 to 16 in February 1807",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slave_Trade_Act_1807",
+     "note": "'Ayes 35. Noes 13', May 1, 1806. February 23, 1807, the second reading."
+    },
+    {
+     "claim": "Context: about 3 million more Africans by the 1860s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/West_Africa_Squadron",
+     "note": "About 3.2 million, 1807 to 1863."
+    }
+   ]
+  },
+  "0b310351ff": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY as drafted: enlist them or bind them as apprentices",
+     "result": "ok",
+     "source": "http://www.pdavis.nl/Legis_06.htm",
+     "note": "Section 7: enlist them 'into His Majesty's Land or Sea Service, as Soldiers, Seamen, or Marines', or bind them 'whether of full Age or not, as Apprentices, for any Term not exceeding Fourteen Years'. The act has them 'forfeited to the sole Use of His Majesty', and says that they may in no case be sold or treated as slaves."
+    },
+    {
+     "claim": "Wrong as drafted: home or farmland; Britain or Jamaica; missionaries or chiefs",
+     "result": "ok",
+     "source": "http://www.pdavis.nl/Legis_06.htm",
+     "note": "None is in the act."
+    },
+    {
+     "claim": "About 150,000 people freed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/West_Africa_Squadron",
+     "note": "The Royal Naval Museum's figure, 1807 or 1808 to 1860, from about 1,600 ships."
+    },
+    {
+     "claim": "Almost 1,600 sailors died between 1830 and 1865, most of disease",
+     "result": "ok",
+     "source": "https://fullfact.org/online/royal-navy-deaths-slavery/",
+     "note": "1,587 from all causes, the same museum's figure. Grokipedia's opening line says 'over 15,000': wrong by its own later section. Never use it."
+    },
+    {
+     "claim": "Some fifty years; most were landed at Freetown",
+     "result": "ok",
+     "source": "https://academic.oup.com/ehr/article/137/586/763/6608829",
+     "note": "About 99,000 landed there, 1808 to 1863."
+    },
+    {
+     "claim": "Context: in 1808 settlers paid twenty dollars for each person; Thompson said that people had been sold",
+     "result": "ok",
+     "source": "https://academic.oup.com/ehr/article/137/586/763/6608829",
+     "note": "The gaoler told them that 'no person is to take away any of the slaves without paying the sum of twenty Dollars'. Thompson, who came in July 1808, found people 'sold within the Colony' and declared the apprenticeships 'null and void' that August."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, KEY: 'A bishop of the Church of England'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samuel_Ajayi_Crowther",
+     "note": "Consecrated at Canterbury on June 29, 1864, the first African Anglican bishop; the Queen's licence calls him a bishop 'of the United Church of England and Ireland'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, wrong: a navy captain; a member of Parliament; a king of his own people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samuel_Ajayi_Crowther",
+     "note": "All false. Wikipedia makes him a grandson of King Abiodun by his mother, so never offer 'a prince' or 'a grandson of a king'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: Ajayi, a Yoruba boy of about twelve; raiders took him in 1821; the navy took him off a slave ship the next year and landed him at Freetown",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Samuel_Ajayi_Crowther",
+     "note": "Fulani raiders, March 1821, 'about age 12'; April 1822; landed about the middle of June. The Portuguese ship was the Esperanza Felix, the navy's the Myrmidon and the Iphigenia (Christianity Today, search extract). The twelve is his age when taken: keep it there."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'He grew up as Samuel Crowther'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Samuel_Ajayi_Crowther",
+     "note": "He had the name only from his baptism on December 11, 1825, at about sixteen, after a London vicar. FIX: 'He was baptized there in 1825 as Samuel Crowther.'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'he put the Bible into Yoruba'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Samuel_Ajayi_Crowther",
+     "note": "He began it and led it, with others; the whole Bible came out in 1884. FIX: 'and he led the work of putting the Bible into Yoruba'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'Freedom at Freetown was often hard'",
+     "result": "ok",
+     "source": "https://academic.oup.com/ehr/article/137/586/763/6608829",
+     "note": "True, but it is our own summing-up; the three sentences after it say it without help."
+    }
+   ]
+  },
+  "045ae2fd3d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: to stop work unless they were paid",
+     "result": "ok",
+     "source": "https://archive.org/stream/b24870109/b24870109_djvu.txt",
+     "note": "THE OATH, FROM THOSE WHO HEARD IT. Edward Hylton, to Henry Bleby: 'The whole party bound themselves by oath not to work after Christmas as slaves, but to assert their claim to freedom, and to be faithful to each other. If buckra would pay them, they would work as before; but if any attempt was made to force them to work as slaves, then they would fight for their freedom.' Edward Barrett, at the trial: he swore us 'that we won't work again till we get half pay' (https://blog.soton.ac.uk/slaveryandrevolution/the-trial-of-samuel-sharpe/)."
+    },
+    {
+     "claim": "Wrong: burn the planters' houses",
+     "result": "ok",
+     "source": "https://blog.soton.ac.uk/slaveryandrevolution/the-trial-of-samuel-sharpe/",
+     "note": "Robert Rose, at the trial: 'We did not swear to burn any where or to fight.'"
+    },
+    {
+     "claim": "Wrong: take a petition to the governor; escape to the hills together",
+     "result": "ok",
+     "source": "https://blog.soton.ac.uk/slaveryandrevolution/the-trial-of-samuel-sharpe/",
+     "note": "Neither is in any testimony, nor in Bleby. The hills named are places where the parties met later."
+    },
+    {
+     "claim": "What must never be offered",
+     "result": "ok",
+     "source": "https://blog.soton.ac.uk/slaveryandrevolution/the-trial-of-samuel-sharpe/",
+     "note": "'Fight for their freedom' (Hylton: if forced; James Clarke: 'they must now seek and fight for it'), and 'sit down and do no work' (Barrett, Rose), which is the key again."
+    },
+    {
+     "claim": "A deacon in the Baptist church; asked some to stay after a prayer meeting; no man had a right to own another; he kissed the Bible first",
+     "result": "ok",
+     "source": "https://archive.org/stream/b24870109/b24870109_djvu.txt",
+     "note": "At Retrieve. He asserted 'the natural equality of man with regard to freedom' and 'denied that the white man had any more right to hold the blacks in bondage' than the reverse. 'Sharpe first kissed the Book, and then all present followed his example.'"
+    },
+    {
+     "claim": "The rising: Christmas week; over a hundred estates and houses burned; about 14 white people killed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baptist_War",
+     "note": "'More than 100 properties'; fourteen. December 25 or 27, by the page."
+    },
+    {
+     "claim": "Context: about 200 slaves killed, more than 300 put to death; Sharpe in May 1832",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samuel_Sharpe",
+     "note": "207 killed; 310 to 340 executed. May 23, 1832."
+    },
+    {
+     "claim": "Context: burning and killing were no part of his plan",
+     "result": "ok",
+     "source": "https://archive.org/stream/b24870109/b24870109_djvu.txt",
+     "note": "Bleby's account. THE OTHER SIDE OF THE RECORD: at the trial several witnesses swore that Sharpe led an armed party that fired on the militia and killed a white man at Struie. The context gives only his own account. ADD, flat: 'Witnesses at his trial said that he had led armed men.'"
+    },
+    {
+     "claim": "Quotation: 'I would rather die upon yonder gallows than live in slavery'",
+     "result": "ok",
+     "source": "https://archive.org/stream/b24870109/b24870109_djvu.txt",
+     "note": "Reported by Bleby, said to him in the jail. NOT HIS LAST WORDS: on the scaffold he said that he had broken the laws of his country, cleared the missionaries and spoke of his Redeemer. The context says only 'he said', which is right; 'he told the minister' would be better."
+    },
+    {
+     "claim": "Context: Parliament voted fifteen months later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833",
+     "note": "May 1832 to August 1833."
+    }
+   ]
+  },
+  "cf950659d9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY as drafted: years of unpaid work from the freed people",
+     "result": "ok",
+     "source": "http://www.pdavis.nl/Legis_07.htm",
+     "note": "Sections 5 and 6: field workers to August 1, 1840, others to August 1, 1838; 'forty-five Hours in the whole in any One Week'."
+    },
+    {
+     "claim": "Wrong as drafted: rent; an end to the sugar tax; workers from India",
+     "result": "ok",
+     "source": "http://www.pdavis.nl/Legis_07.htm",
+     "note": "None is in the act."
+    },
+    {
+     "claim": "Context as drafted, and the judge's stem: 'officials could have them flogged if they refused'",
+     "result": "error",
+     "source": "http://www.pdavis.nl/Legis_07.htm",
+     "note": "TRUE OF THE MEN ONLY. Section 17 lets no court or justice punish 'any such apprenticed Labourer, being a Female ... by whipping or beating her Person', and takes the whip from the owners altogether. Grokipedia: 'only adult males could be flogged.' FIX: 'and officials could have the men flogged if they refused.'"
+    },
+    {
+     "claim": "About 800,000 people; August 1833; August 1, 1834",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833",
+     "note": "Royal assent August 28, 1833."
+    },
+    {
+     "claim": "20 million pounds; about 40 percent of a year's spending; most of it borrowed",
+     "result": "ok",
+     "source": "https://fullfact.org/economy/slavery-abolition-act-loan/",
+     "note": "Spending in 1833 was 48.8 million. 15 million raised by a loan from Rothschild and Montefiore's syndicate; the other 5 million paid in government stock."
+    },
+    {
+     "claim": "'It gave the slaves nothing'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833",
+     "note": "True of money. The act did have masters give apprentices food, clothes, housing and medical care. 'It paid the slaves nothing' is exact."
+    },
+    {
+     "claim": "Context: Sturge went out; ended August 1, 1838",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emancipation_of_the_British_West_Indies",
+     "note": "His journey of 1836-37. The colonies' assemblies ended it, under pressure from Britain and fear of a rising. A law of 1838 barred all flogging of apprentices."
+    },
+    {
+     "claim": "Context: paid off in 2015, by the Treasury's own account",
+     "result": "ok",
+     "source": "https://fullfact.org/economy/slavery-abolition-act-loan/",
+     "note": "The Treasury's message of February 9, 2018, later deleted: 'wasn't paid off until 2015'. The loan was folded into another in 1927, and how much was left is not known. Keep 'by the Treasury's own account'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, KEY: 'Apprentices'",
+     "result": "ok",
+     "source": "http://www.pdavis.nl/Legis_07.htm",
+     "note": "The act's phrase is 'apprenticed Labourers' (praedial and non-praedial), and section 20 has 'such Apprentice'. NEVER offer 'Laborers' or 'Workers'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, wrong: 'Servants', 'Tenants', 'Wards'",
+     "result": "ok",
+     "source": "http://www.pdavis.nl/Legis_07.htm",
+     "note": "None of the three is anywhere in the act. The nearest is 'Domestic Services', in section 21, on work allowed on a Sunday."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: bound to their old masters 'for six years more, for as much as 45 hours a week without pay'",
+     "result": "ok",
+     "source": "http://www.pdavis.nl/Legis_07.htm",
+     "note": "August 1834 to August 1840 as the act set it."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, context: 'these men and women had done the same work all their lives'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833",
+     "note": "Many had been born free in Africa and shipped before 1808. FIX: 'had done the same work for years.'"
+    }
+   ]
+  },
+  "8d4dbee56a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a blockade of his island",
+     "result": "ok",
+     "source": "https://www.pdavis.nl/Zanzibar_2.htm",
+     "note": "June 3, 1873. His letter: if the sultan refused, naval officers would set up a blockade 'according to the Law of Nations'. To the council: 'Non-acceptance involved war, that was, a blockade'; 'no ships whatever would be allowed to communicate with the Island'. The judge's 'A blockade by warships' is as true."
+    },
+    {
+     "claim": "Wrong: an army sent from India",
+     "result": "ok",
+     "source": "https://www.pdavis.nl/Zanzibar_2.htm",
+     "note": "No army, no landing and no India in his report. He does say WAR, and names the siege of Paris, but explains it as a blockade. Never offer 'war' or 'a siege'."
+    },
+    {
+     "claim": "Wrong: a rival put on his throne",
+     "result": "ok",
+     "source": "https://www.pdavis.nl/Frere.htm",
+     "note": "Not in Kirk's reports. The fear was real (his half-brother Turki had seized Muscat and 'had eyes on Zanzibar'), which makes it a fair lure, but no one is shown threatening it."
+    },
+    {
+     "claim": "Wrong: a ban on his cloves in Britain",
+     "result": "ok",
+     "source": "https://www.pdavis.nl/Zanzibar_2.htm",
+     "note": "Not mentioned."
+    },
+    {
+     "claim": "Never offer the bombardment of his town",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Barghash_bin_Said_of_Zanzibar",
+     "note": "Grokipedia says that he faced threats of a 'naval blockade' and 'bombardment'."
+    },
+    {
+     "claim": "Quotation: 'In one word, No.'",
+     "result": "ok",
+     "source": "https://www.pdavis.nl/Frere.htm",
+     "note": "'You request that we signify to you either our acceptance or our refusal. In one word, No.' Barghash to Sir Bartle Frere, between February 8 and 15, 1873: the page gives no day and no page number of its source. 'Early in 1873' is right."
+    },
+    {
+     "claim": "Within two days the treaty was signed and the market shut",
+     "result": "ok",
+     "source": "https://www.pdavis.nl/Zanzibar_2.htm",
+     "note": "June 5, both."
+    },
+    {
+     "claim": "Arab and Swahili merchants; thousands a year; clove planters, Arabia and Persia",
+     "result": "ok",
+     "source": "https://www.ebsco.com/research-starters/law/zanzibar-outlaws-slavery",
+     "note": "'More than 10,000 slaves' a year by way of Bagamoyo; Wikipedia's Zanzibar_slave_trade has the Arab and Swahili dhow men and the buyers."
+    },
+    {
+     "claim": "Context: no ship of any nation let through; the storm; the sultan on ruin",
+     "result": "ok",
+     "source": "https://www.pdavis.nl/Zanzibar_2.htm",
+     "note": "French, German, American 'or other flags'. The hurricane of 1872; 'ruin' is from his answer to Frere (https://www.pdavis.nl/Frere.htm), where the context rightly puts it earlier."
+    },
+    {
+     "claim": "Context: smuggling went on; slavery lawful until 1897; the cathedral",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christ_Church,_Zanzibar",
+     "note": "Foundation stone Christmas Day 1873, on the market's ground. In 1897 concubines were left out, until 1909."
+    },
+    {
+     "claim": "'Kirk hid a second order': not in the unit",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Kirk_(explorer)",
+     "note": "Wikipedia says that he showed the sultan only the order to threaten. His reports as read say nothing of it. The unit rightly leaves it out: keep it off the card."
+    }
+   ]
+  },
+  "73ef24ce7a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: that soldiers not be used to hunt runaways",
+     "result": "ok",
+     "source": "https://mdbpr.org.br/peticao-do-exercito-de-1887-continua-atual-e-devia-inspirar-o-brasil-afirma-senador-requiao/",
+     "note": "The petition, dated October 25, 1887: that the government not allow 'os soldados sejam encarregados da captura dos pobres negros que fogem a escravidao' (soldiers be charged with the capture of the poor blacks who flee from slavery)."
+    },
+    {
+     "claim": "Wrong: that more soldiers guard the plantations",
+     "result": "uncertain",
+     "source": "https://mdbpr.org.br/peticao-do-exercito-de-1887-continua-atual-e-devia-inspirar-o-brasil-afirma-senador-requiao/",
+     "note": "NOT ASKED, BUT TOO NEAR. The petition accepts that troops go inland 'to keep order, calm the people and guard the families', and says that the army would put down a rising. FIX: take the judge's swap."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS, wrong: 'That the army buy the runaways their freedom'",
+     "result": "ok",
+     "source": "https://mdbpr.org.br/peticao-do-exercito-de-1887-continua-atual-e-devia-inspirar-o-brasil-afirma-senador-requiao/",
+     "note": "Not in the text as printed there, which ends in dots; no source gives it."
+    },
+    {
+     "claim": "Wrong: slaves who joined the army be freed; planters be paid",
+     "result": "ok",
+     "source": "https://mdbpr.org.br/peticao-do-exercito-de-1887-continua-atual-e-devia-inspirar-o-brasil-afirma-senador-requiao/",
+     "note": "Neither is there."
+    },
+    {
+     "claim": "Stem: 'and a newspaper printed it'",
+     "result": "uncertain",
+     "source": "https://mdbpr.org.br/peticao-do-exercito-de-1887-continua-atual-e-devia-inspirar-o-brasil-afirma-senador-requiao/",
+     "note": "NOT FOUND. The page that the fact sheet cites names no newspaper, and four searches turned up no source for O Paiz. FIX: cut the clause; 'addressed a petition to her' stands alone. One English account (https://cristoraul.org/english/readinghall/THIRDMILLENNIUMLIBRARY/MODERN-HISTORY/chapters/CAUSES-OF-THE-COLLAPSE-OF-THE-BRAZILIAN-EMPIRE.html) says that she ignored it."
+    },
+    {
+     "claim": "Marshal Deodoro da Fonseca led the club",
+     "result": "ok",
+     "source": "https://pt.wikipedia.org/wiki/Clube_Militar",
+     "note": "Its president."
+    },
+    {
+     "claim": "Isabel ruled in 1887 while Pedro II was in Europe; the last country in the Americas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lei_%C3%81urea",
+     "note": "He left on June 30, 1887. May 13, 1888."
+    },
+    {
+     "claim": "Slaves were walking off the plantations of Sao Paulo in 1887; planters freed their own to keep them",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/80FB6C72AE5A99F2E342A5A756EA3C8D/core-reader",
+     "note": "'In massive numbers'; Senator Prado on owners who 'prevented massive flights ... by granting conditional manumission'."
+    },
+    {
+     "claim": "Context: 'nobody to bring them back'",
+     "result": "uncertain",
+     "source": "https://cristoraul.org/english/readinghall/THIRDMILLENNIUMLIBRARY/MODERN-HISTORY/chapters/CAUSES-OF-THE-COLLAPSE-OF-THE-BRAZILIAN-EMPIRE.html",
+     "note": "Some soldiers were still sent after the petition, and 'rarely if ever captured' anyone. FIX: 'few to bring them back'."
+    },
+    {
+     "claim": "Context: about 1.5 million in 1872, about 720,000 in 1887",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lei_%C3%81urea",
+     "note": "'About 1.5 million'; 'roughly 723,000 by 1887'."
+    },
+    {
+     "claim": "Context: the law paid no one; Isabel: 'neither wise nor just'",
+     "result": "ok",
+     "source": "https://library.brown.edu/create/fivecenturiesofchange/?p=500",
+     "note": "December 1888: 'I could not grant it as being either advisable or just.' A fair plain form, without quotation marks."
+    },
+    {
+     "claim": "Context: Deodoro led the soldiers who overthrew her father in 1889",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Deodoro_da_Fonseca",
+     "note": "November 15, 1889: 'at the head of the military coup that deposed the emperor'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "COUNT: ok 4, error 2, uncertain 4. No key is false. THE TWO ERRORS are both in contexts (and in the judge's rewrites of them): 7,000 copies is the woodcut printing alone, London's print ran to 8,700; and the act of 1833 let officials flog the men, never the women. THE DOUBTS: 'Bristol' beside the 910 sailors; the 20,000 names, which are the living and the dead together; the newspaper that printed the Brazilian petition; and in the judge's words, 'knew no English', 'grew up as', 'put the Bible into Yoruba', 'all their lives', 'about half as many'. JUDGE'S NEW WORDS, THE ELEVENTH (FOX'S SUGAR SUM): KEY AND WRONG CHOICES CLEAR, ONE CLAUSE TO MEND. The pamphlet itself (https://archive.org/stream/addresstopeopleo1791foxw/addresstopeopleo1791foxw_djvu.txt): 'A family that uses 5lb. of sugar per week, with the proportion of rum, will, by abstaining from the consumption 21 months, prevent the slavery or murder of one fellow-creature; eight such families in 19 1/2 years, prevent the slavery or murder of 100; 38,000 would totally prevent the Slave Trade, to supply our islands.' SO THE SUM COUNTS THE RUM: FIX, 'a family that used five pounds of sugar a week, and rum to match, and asked what would come of it if that family went without both for 21 months'. KEY 'One person kept from slavery or murder': ok, his own words. WRONG, each looked for in the pamphlet: a slave ship kept at home (no), a planter driven out of business (no: he expects planters to grow other crops, and to end slavery in order to sell), a slave given the price of his freedom (no). NEVER offer lower sugar prices, slaves better fed and less worked, sailors' lives spared, or the whole trade stopped: he claims all four. 163 to 88 in April 1791: ok (https://en.wikipedia.org/wiki/William_Wilberforce). 300,000: ok as Clarkson's, 'no fewer than three hundred thousand persons had abandoned the use of sugar', 'the best computation I was able to make from notes taken down in my journey' (https://www.gutenberg.org/files/10633/10633-0.txt), for 1791-92; Wikipedia's Free-produce_movement says 'more than 400,000', so keep his name on it. 26 editions in under a year, over 200,000 copies in Britain and the United States: ok (https://en.wikipedia.org/wiki/William_Fox_(pamphleteer)). 'No law made anyone do it: each family chose what to buy': ok. RESERVE R6 (WHAT THE TREATY LEFT LAWFUL): ERROR, NOT USABLE AS WRITTEN. Key true: owning slaves (Article 2 closes only 'public markets ... for the buying and selling of imported slaves', https://history.state.gov/historicaldocuments/frus1873p1v1/d196). But 'BUYING SLAVES ON THE MAINLAND' IS A SECOND RIGHT ANSWER: Article 1 stops only their export by sea from the coast, and it took the sultan's two proclamations of April 18, 1876 to forbid slave caravans and moving slaves by land (https://api.parliament.uk/historic-hansard/commons/1876/jun/22/the-slave-trade-the-sultan-of-zanzibar). 'SELLING SLAVES IN THE STREET' IS DOUBTFUL: private sale stayed lawful until the decree of 1890 (https://en.wikipedia.org/wiki/Zanzibar_slave_trade). FIX: Wrong: 'Shipping slaves to Arabia', 'Bringing slaves over from the mainland', 'Holding slave markets on the coast', all barred by Articles 1 and 2. Then it stands. The treaty also barred Indians under British protection from owning slaves (Article 4), so say 'for the sultan's own people' if there is room. RESERVE R5 (RUI BARBOSA): KEY OK, ONE WRONG CHOICE TOO NEAR, SOURCE TO CHANGE. November 11, 1890 (the Casa de Rui Barbosa's inventory says the 12th), refusing a subsidy for a bank to repay former owners: 'mais justo seria e melhor se consultaria o sentimento nacional se se pudesse descobrir meio de indenizar os ex-escravos nao onerando o tesouro' (it would be fairer ... if a way could be found to repay the former slaves without burdening the treasury), https://www.conjur.com.br/2015-set-13/embargos-culturais-rui-barbosa-polemica-queima-arquivos-escravidao. The Wikipedia page that F54 cites did not show it. 'The country had no money left to pay' leans on his own 'without burdening the treasury': put 'The courts would have to decide it' in its place (not in his answer as quoted). The emperor paying them and land instead: not found, clear. On the card say 'if a way could be found'. THE STANCE: EVERY WRONG HAS ITS DOER. Stewart had Somerset caught and shipped; captains, planters, owners, Parliament, the government, soldiers, militia and courts, raiders, Arab and Swahili merchants are each named as acting. Two places could be plainer: 'people had been sold' at Freetown (the gaoler took the money, settlers paid it), and 'It gave the slaves nothing' (Parliament). No line of praise or blame is in the ten or in the rewrites; none is added here. The one gap is Sharpe's trial, above: his own account of the violence stands alone. FACT SHEET: F8, no 'Bristol' in the speech; F11, 8,700 copies; F16, he appealed to people who 'knew' him, and the book has him with a little English on the voyage; F21, the Speaker ruled Gascoyne in order; F30, add the trial record (https://blog.soton.ac.uk/slaveryandrevolution/the-trial-of-samuel-sharpe/); F36, men only; F47, no newspaper found; F52, the rum, and brycchancarey.com does not have the sum; F54, the source. NOT READ: any page in full by eye, since the web tool answers questions about a page rather than showing it; the law report of 1785; the Oracle's and the Star's own columns; Hansard for any stage of the bill of 1806 between April 21 and May 1; Drescher's, Barman's and Coupland's books (other people's quotations only); the whole of the Brazilian petition; the page of Brazil's statistics office, which would not open. F51's letter of 1792, F53, F55 and F56 were not asked for and not checked; nor were R2 and R4."
+}

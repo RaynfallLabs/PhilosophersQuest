@@ -485,3 +485,10 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   Crowther, with the hard side of Freetown in the context; 'Apprentices'), and ADD Fox's sugar sum as the
   eleventh. R6 is the first substitute. The card opens with this: slavery was as old as history, and hardly
   anyone had thought that it could end. Card too: Rui Barbosa's answer, the women among the owners.
+- `ending-the-slave-trade`, after the fact-check: take its mends, to the judge's rewrites too: the 20,000 names are the
+  living and the dead; 'of 910 sailors in the trade 216 had died in a year', with no port; more than 8,000
+  copies; a quarter, not half, as the wrong choice on the Brookes; 'People who knew him before he could speak
+  English'; Crowther baptized under that name in 1825; officials could have THE MEN flogged; no newspaper for
+  the Brazilian petition, and the judge's swap for its first wrong choice; the rum in Fox's sum. Sharpe's
+  trial record goes beside his own account of what he had planned. R6 is usable only with the fact-check's
+  new wrong choices.
