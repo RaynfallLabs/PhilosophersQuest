@@ -361,3 +361,8 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - `reformers-and-seneca-falls`: take the judge's three flips and the fact-check's fixes; Wyoming goes in
   turned round, on what the lawmakers hoped for. Card: Webster's speller, Lucy Stone, the split of 1869,
   Rhoda Palmer, the ruling that Anthony's side believed was written beforehand.
+- `slavery-and-the-abolitionists`: the unit holds eleven and has no question on worship. The lead leans to
+  SWAPPING IN the wash pot (R1) as the fact-check mended it (Anderson Edwards of Texas, not Mingo White), for
+  whichever question the judge finds weakest; life is the thin strand. The pot words are Edwards's: correct
+  F43. Card: secret worship, the vow, Northup and New York's law, Walker's pamphlet, the four million, cotton's
+  share of exports. Marriages broken by the trade: "about one in five" (Tadman), never "one in three".
