@@ -1,0 +1,131 @@
+{
+ "unit": "the-conquest-of-the-americas",
+ "questions": {
+  "5408c05f13": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "The context says that Malintzin was 'one of twenty enslaved women given to Cortés' and leaves out who gave her.",
+     "fix": "'... was one of twenty enslaved women whom the Maya lords of Tabasco gave to Cortés that spring.' F2 has the lords of Potonchán, which is in Tabasco."
+    }
+   ]
+  },
+  "aae4f3a169": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0a58667ccb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem sets up two sides: the Aztec writers blame the Spaniards, so what did Cortés say? The answer that mirrors it is that the Aztec did it, and the key is the only choice that puts the blame on them. 'Shot as he tried to escape' would have been an admission.",
+     "fix": "Give the key a rival that also blames his own side: key 'A stone thrown by his own people killed him'; wrong choices 'His own brother had him poisoned', 'He refused all food until he starved', 'He caught smallpox and died within days'. The brother, Cuitláhuac, is a fair guess, since he ruled next (F13). No new claim: Cortés's letter is quoted in F9 and tells none of the three."
+    },
+    {
+     "axis": "doer",
+     "severity": "medium",
+     "what": "'The Aztec rose against them in 1520' gives no cause, so the rising looks unprovoked. Cortés's own captain had caused it (F46), and no question or context in the unit says so.",
+     "fix": "'Moctezuma had been a prisoner in the Spaniards' quarters for months when Pedro de Alvarado, one of Cortés's captains, had unarmed Aztec nobles killed at a festival in 1520. The city rose. By the end of June Moctezuma was dead. Several accounts by Aztec writers blame the Spaniards for his death. What did Hernán Cortés tell the king of Spain?' F46 covers it; the fact-check has not read F46."
+    }
+   ]
+  },
+  "83559d2fae": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "4423463268": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'They took the officials to court' makes the town the plaintiff. By the context, and by the Library of Congress, the suit was Cortés's and the town joined it.",
+     "fix": "Key: 'They went to court against them and won'. That is true of people who joined a suit, and nothing else need change."
+    }
+   ]
+  },
+  "fada3d18a3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d88a7486fa": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The order of events is wrong (the fact-check's error). The stem has the viceroy killed and then asks what became of the rule. The king took it back in 1545; the viceroy was killed in January 1546.",
+     "fix": "'... said that each one must end when its holder died. Settlers in Peru took up arms against the viceroy whom the king had sent to enforce it. What became of the rule?' Context: 'King Charles took the rule back in 1545, with Peru already in revolt. The settlers beat the viceroy in battle and killed him in January 1546.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'So a settler could leave his towns to his heirs' is too wide (the fact-check): what came back was one more lifetime.",
+     "fix": "'... so a settler could leave his towns to an heir for one more lifetime.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "After an armed revolt by the settlers, 'The king freed every town at once' is nearly a dead choice.",
+     "fix": "'The king paid settlers to give up their towns'. NEW CLAIM: that he did not. If it cannot be cleared, keep the old choice."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'An encomienda gave him people's work': no 'him' has been named except King Charles.",
+     "fix": "'An encomienda gave a settler people's work and not their land, and in return he was supposed to protect them ...'"
+    }
+   ]
+  },
+  "4b3787b2a3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem rules out two choices. A man who gave up his own workers and spoke for the native people for fifty years did not advise war on them, or workers held for life. The fact-check says that the captives from the smaller islands must go too. But its swap, 'Shipping native captives to Spain to be sold', makes the tell worse: all three wrong choices would then be wrongs to the people he defended, and the key would be the only one that a friend of theirs could have advised.",
+     "fix": "Make the wrong choices things that such a man might well have advised and been sorry for: key 'Bringing in enslaved Africans to do the work'; wrong choices 'Bringing in convicts from Spain to do the work', 'Sending soldiers out with the preachers', 'Sending the chiefs' sons to school in Spain'. Two are about labor and two about the faith. NEW CLAIMS: that he advised none of the three in 1516. If one cannot be cleared, use 'Letting settlers hold their workers for life' for that one only."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The history that he wrote in old age': he began it in his forties (the fact-check).",
+     "fix": "'In the history that he finished in old age he judged himself guilty too ...'"
+    }
+   ]
+  },
+  "a267afe795": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the four are dead. 'Called men from every village' rules out 'Taken only men who wished to go', and neither that nor 'Called no man twice in his life' is a thing done FOR the workers, which is what the question asks. That leaves food against silver, and the stem of ba48298db9 (the-aztec-and-the-inca) says that the Inca used no money and kept full storehouses.",
+     "fix": "Make all four things done for the workers: key 'Fed them from the royal storehouses'; wrong choices 'Paid them for their work in silver', 'Freed them for life after one turn', 'Let them choose what work to do'. F35 covers the first two (no money; the duty came round again). NEW CLAIM: that the workers did not choose their work."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Took over the custom and its name', and the name is given nowhere, though the mita is in the unit's names and in the textbooks.",
+     "fix": "'The Inca rulers had called men from every village to work for them in turn, a duty called the mit'a. Francisco de Toledo, the king of Spain's viceroy in Peru, took over the custom and its name in the 1570s.'"
+    }
+   ]
+  },
+  "cd99c9f910": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Two strange names come at the reader with no word of who they were.",
+     "fix": "'Two historians, Sherburne Cook and Woodrow Borah, reckoned in 1963 that ...'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "A strong unit: doers named, both sides' accounts weighed, counts given with their owners. Six of ten pass. One has an error of order that the fact-check found; three can be picked, or half picked, without the history. All four can be mended. CORE: the allies, Malintzin, Moctezuma's death, Cuauhtémoc and the siege, the brothers' war and the ransom, the encomienda and the New Laws, Las Casas, Potosí and the toll are all here. No core fact needs a new question. The Columbian Exchange (map line G7.34) is asked only through its deaths, and that is right: cooking T2 4d00f4475f keys maize and prints the name, and T1 the-first-americans keys the horses. The card must name the Exchange and say what crossed each way (F44). G7.34 also lists joint-stock companies, the Dutch East India Company and American silver in China. No T3 unit's scope has them: the lead should know that they are asked nowhere in the tier. RESERVE R1, WHAT THE HOLDER OWED: do not add. It is the textbook half of the encomienda and it already stands in the New Laws context. It is the spare if that question cannot be mended, and its choices are fair as they stand. RESERVE R2, TLAXCALA FOUGHT HIM FIRST: do not add. A good surprise and a fair set of choices, but the unit already keys the Tlaxcalans, and T1 has the allies. The card should tell it in two sentences: about eighteen days of war, then the alliance, and why they hated the Aztec. It has sources but no F number, and the fact-check did not read it. RESERVE R3, CORTÉS TAKEN FOR A GOD: not as drafted. 'Nothing at all' is the odd one out and the plain answer to a question asked that way. The myth is worth killing, and the Moctezuma context does it; the card must too. If the lead ever wants it as a swap, for the Huejotzingo question, turn it round: 'Many books say that Moctezuma took Hernán Cortés for a god. Cortés's long letters to the king never say so. Francisco López de Gómara printed the tale in 1552, in a famous history of the conquest. What should a reader know about him?' Key 'He had never been to Mexico'; wrong choices 'He was a son of Moctezuma', 'He had marched with Cortés', 'He had been Cortés's enemy'. NEW CLAIMS: all of it but the year and the letters. RESERVE FACTS: Alvarado's killing at the festival (F46) belongs in the Moctezuma stem, as written above. Hatuey (F43), with his words as Las Casas's report, and Túpac Amaru (F45) are for the card. The Noche Triste is in the unit's names and has no fact line: source one for the card or take the name out. Xerez's report that Atahualpa blamed his captains for Huáscar's death suits the card. HUEJOTZINGO: keep 'be given back' with no receiver named, as the fact-check says. LANES: Las Casas's arguments (philosophy T3) and Potosí as the source of Spain's silver (economics T2) are not keyed. T1's keys are not asked again. NEW CLAIMS IN THE REWRITES: the king paid no settler for his towns; three things Las Casas did not advise; Inca workers did not choose their work. F46 is sourced but not fact-checked. The mends of Moctezuma's choices, the Huejotzingo key and the New Laws stem bring in none. STRANDS: people 3, events 2, evidence 3, ideas 1, life 1."
+}

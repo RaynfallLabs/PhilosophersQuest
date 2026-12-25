@@ -241,8 +241,11 @@ If (a) is the key, (b) lists two or more, or (c) lists anything, rewrite the
 question before you hand in: put the guessable fact in the stem and key the
 surprising one from the context, or give the key a rival of its own kind.
 In Tier 3 the judge passed 74 of 145 questions (51%) written without this table
-and 24 of 36 (67%) in the first four units written with (a) and (b). About half
-of the twelve sent back failed on (c), so it was added.
+and 40 of 64 (63%) in the first seven units written with it. Most of those sent
+back still gave the key away: the stem told the outcome and only one choice
+could cause it, or the key was the one choice of its kind. (c) was added for the
+second; for the first, try each wrong choice as if it were true and ask whether
+the rest of the stem would still make sense.
 
 Fix what fails. Then re-run the gate.
 

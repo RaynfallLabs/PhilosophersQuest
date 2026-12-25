@@ -260,3 +260,19 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   the gifts at Calicut, the astrolabe, and gold, souls and an ally go on the card, each sourced first.
   Da Gama's own reason is keyed only with Cabral's guns in the context and Lopes's judgment in the stem,
   so that it never stands as an excuse.
+- `the-conquest-of-the-americas`: take the judge's four rewrites and the fact-check's fixes; no question
+  added. Las Casas takes the judge's wrong choices, not the fact-check's swap, each cleared first. The
+  card has the Columbian Exchange by name with what crossed each way, Tlaxcala's war and then its
+  alliance, the tale of Cortés as a god put right, and one sourced line on the Noche Triste.
+- `the-atlantic-slave-trade`: take the judge's rewrites and the fact-check's fixes, and add the goods
+  (R3, "Cloth") as an eleventh, mended to carry the triangular trade. Osei Bonsu stays, with the
+  captives he killed: the sellers' own voice belongs in the unit. The rent on the forts, the risings
+  ("historians reckon"), the Royal African Company and the slaves kept in Palmares go on the card.
+- `new-science-new-ideas`: take the judge's two rewrites and the fact-check's fixes. Keep Lloyd's (how a
+  market grew out of a coffeehouse is worth a question); the coffeehouse rules go on the card. The
+  words Scientific Revolution and Enlightenment must stand in a stem or context. The card has the Church
+  as patron of astronomers beside the trial, the danger of Lady Mary's method, and one sourced paragraph
+  on why the new science began in Europe then.
+- FOR THE TIER 3 AUDIT: map line G7.34 also lists joint-stock companies, the Dutch East India Company and
+  American silver in China; no T3 unit has them (cooking keys the Company's spice islands). Say then
+  whether a context or card should carry them.
