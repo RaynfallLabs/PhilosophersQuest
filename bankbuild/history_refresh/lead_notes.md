@@ -732,3 +732,15 @@ All ten keys hold. Take every mend in factcheck.json as it is written. Beyond th
 - HALABJA: Washington condemned Iraq first, and then added Iran.
 - RESERVES: R1 (Carter and the shah) is the first substitute, R2 (Bush and Shamir) the second. R4 and R6 are out.
 - FOR THE CARD: what each side said yes and no to in 1947; who made the refugees of both peoples; how Khomeini's courts ruled; the shah's police.
+
+## the-civil-rights-movement, after the fact-check
+Take every mend in factcheck.json as it is written. Beyond them:
+- CONNOR: he did not sue; Boutwell and the new council sued him. The key is 'He claimed that his term ran to 1965', and every line in facts.md that has him suing is mended.
+- RANDOLPH: 'Black crowds would fill Washington' goes. The swap must fit what he might have said in 1948.
+- HAMER: her beating has its doer, the state patrolman who ordered it. The writer calls this the weakest question; the judge says whether 'the wrong color' is a free guess in a unit about race, and if so keys something else in her testimony.
+- TILL: they sold the confession in October 1955 and Look printed it in January 1956. The two men are called his murderers.
+- SELMA: the Alabamian's words run on to 'They were George Wallace's blue shirts.'
+- DELANO: one of Mexico and the airlines may be swapped for a Canadian grocery chain if a page opens; otherwise the question must be tied to what the union or the Pentagon said.
+- LAW AND TRADE: Birmingham's Section 369 and Montgomery's Section 10 ordered owners to separate the races; the card says so with the words of the order.
+- COLVIN died in January 2026: past tense throughout.
+- RESERVES: R1 (Kennedy and the arrests) is the first substitute, R4 (the brief of 1952) the second.
