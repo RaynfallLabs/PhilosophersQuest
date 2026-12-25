@@ -34,7 +34,7 @@ F20. The paper sank to about 6 to 1 against coin by the spring of 1787 and 15 to
 ## The Convention and its secrecy
 F21. The Convention met in the State House in Philadelphia from May 25 to September 17, 1787. 55 delegates came from twelve states; Rhode Island sent none. They had been sent to mend the Articles, and they wrote a new plan. 39 names were signed. https://grokipedia.com/page/Constitutional_Convention_(United_States) ; https://www.archives.gov/founding-docs/more-perfect-union
 F22. The delegates agreed on May 29 that nothing said in the room be printed or told outside without leave. Guards stood at the doors, and the windows were kept shut in the summer heat. https://avalon.law.yale.edu/18th_century/debates_529.asp ; https://www.archives.gov/founding-docs/more-perfect-union ; https://grokipedia.com/page/Constitutional_Convention_(United_States) ; https://teachingamericanhistory.org/resource/the-constitutional-convention/themes/the-rule-of-secrecy-major-themes-of-the-convention/
-F23. James Madison wrote down the debates day by day and would not publish them in his lifetime. Congress bought his papers in 1837, and the notes were printed in 1840. https://prologue.blogs.archives.gov/2012/09/20/constitution-225-it-was-secret-but-we-know-about-it/ ; https://en.wikipedia.org/wiki/Notes_of_Debates_in_the_Federal_Convention_of_1787
+F23. James Madison took a seat in front of the chair, wrote down the debates day by day and would not publish them in his lifetime. Congress bought his papers in 1837, and the notes were printed in 1840. https://prologue.blogs.archives.gov/2012/09/20/constitution-225-it-was-secret-but-we-know-about-it/ ; https://en.wikipedia.org/wiki/Notes_of_Debates_in_the_Federal_Convention_of_1787 ; https://teachingamericanhistory.org/resource/zvesper/preface/ (his seat: from F10 of the-constitution-and-the-bill-of-rights)
 F24. Madison died on June 28, 1836, the last of the 55. He wrote to Jared Sparks on June 1, 1831, that he was the only living signer, and that of the delegates who had not signed, "not one has remained since the death of Mr. Lansing". https://constitution.org/1-History/Founders/jm/18310601_sparks.txt ; https://teachingamericanhistory.org/blog/james-madisons-debates/
 
 ## Large states and small states
@@ -103,7 +103,7 @@ choices that the stem's own words rule out. (c) What the key has that no wrong c
 
 | Q | Key | (a) The guess | (b) Ruled out | (c) The key alone has |
 |---|---|---|---|---|
-| 1 the Articles | Soldiers of the country's own army | Farmers or merchants angry about taxes. A sharp child may go from "no money" to unpaid soldiers, which is the lesson | None | Nothing: four groups of people with a grievance |
+| 1 the Articles | Soldiers of the Continental Army | Farmers or merchants angry about taxes. A sharp child may go from "no money" to unpaid soldiers, which is the lesson | None | Nothing: four groups of people with a grievance |
 | 2 the Northwest Ordinance | Tobacco and indigo being grown there | Planters moving away, or a slave uprising | None | Nothing by kind: four things to prevent, two about trade and prices. It alone names a crop |
 | 3 Shays's Rebellion | They stopped the judges from holding court | March on Boston, or take the guns | None | Nothing: two about guns or marching, two that stop something |
 | 4 Rhode Island's paper | Men who owed them money | Men who had lent them money, which is why people hide | None | Nothing: four kinds of men. It and the obvious guess are a pair, on purpose |
@@ -111,7 +111,7 @@ choices that the stem's own words rule out. (c) What the key has that no wrong c
 | 6 the Great Compromise | They would find a foreign ally | A country of their own | None | Nothing: four threats |
 | 7 three-fifths | Every slave counted the same as a free person | No slave counted, from a slave owner | None ("something different" shuts out only three-fifths) | Nothing: four ways to count. It reads as the kind choice, and that is the trap |
 | 8 the slave trade | Those of Massachusetts and Connecticut | New York and Rhode Island, for their harbors | None by the stem's words | Nothing: four pairs of states |
-| 9 the Electoral College | Slaves could not vote, so the South would have less say | Voters would know too little | None | It alone names slaves; the stem does not |
+| 9 the Electoral College | Slaves could not vote, which would weaken the South | Voters would know too little | None | It alone names slaves; the stem does not |
 | 10 George Mason | Every state that voted said no | Lost by one vote | None | Nothing: three of the four are defeats |
 
 Each wrong choice was then put into the stem as if it were true, and the rest still makes sense. In Q1 any of the
@@ -120,14 +120,14 @@ states, or by a President Madison, would fit the stem as well. In Q6 a union tha
 threats. In Q8 any northern or middle state might have wanted laws on shipping.
 
 Changed because of this check:
-- Q1 first asked what Congress did when the soldiers came (fled: with no money and no guards, nothing else is left). That is in the stem, and the crowd is the key. Their lack of pay is in the context only.
+- Q1 first asked what Congress did when the soldiers came (fled: with no money and no guards, nothing else is left). That is in the stem, and the crowd is the key. Their lack of pay is in the context only. The key first read "the country's own army", which shared a word with the stem.
 - Q2 first asked why "for a reason of business", which pointed at a crop.
 - Q3's stem first said that the courts took the farms, which gave the key away. It now says that the state did.
 - Q4 first called the frightened men "lenders", which left one choice that fitted.
 - Q5 first asked when the notes were printed "at last", which said late, and had no rival death. Washington's is that rival.
 - Q7's first stem said "something else" after naming the wish to count no slave, which killed a wrong choice.
 - Q8's stem had Madison of Virginia protesting, which ruled out Virginia. That is in the context.
-- Q9 leaves out "voters would favor a man of their own state" and "small states would never win", which Madison did name six days later (F38).
+- Q9 leaves out "voters would favor a man of their own state" and "small states would never win", which Madison did name six days later (F38). One wrong choice first said "men from other states", which came too near to that; it now gives Mason's and Sherman's reason, and the stem gives the day.
 - Q7 and Q9 had the longest key; a wrong choice in each is now longer.
 
 ## Reserve questions (sourced as marked; not in draft.json)
