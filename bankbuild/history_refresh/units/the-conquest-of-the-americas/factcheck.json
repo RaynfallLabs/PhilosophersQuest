@@ -1,0 +1,422 @@
+{
+ "unit": "the-conquest-of-the-americas",
+ "questions": {
+  "5408c05f13": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Díaz says that the peoples of Mexico named Cortés after Malintzin, his interpreter",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/32474/pg32474.txt",
+     "note": "Chapter 74: Doña Marina was always at his side, above all when ambassadors came, so they called him 'the captain of Marina', shortened to Malinche. Wikipedia (La Malinche) gives the same, with Townsend's doubt about the grammar; the stem rightly gives the reason as Díaz's."
+    },
+    {
+     "claim": "WRONG: Quetzalcoatl",
+     "result": "ok",
+     "source": "https://daily.jstor.org/the-mexica-didnt-believe-the-conquistadors-were-gods",
+     "note": "Not a name they used for him by Díaz; the god story dates from 1552."
+    },
+    {
+     "claim": "WRONG: Tonatiuh, the god of the sun",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pedro_de_Alvarado",
+     "note": "By Díaz, this was the name for Pedro de Alvarado."
+    },
+    {
+     "claim": "WRONG: Xicotencatl, a general he beat",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/32474/pg32474.txt",
+     "note": "Xicotencatl the Younger was Tlaxcala's captain-general (chapters 67 to 73)."
+    },
+    {
+     "claim": "CONTEXT: one of twenty enslaved women given to Cortés in the spring of 1519; she spoke Maya and Nahuatl",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/La_Malinche",
+     "note": "Grokipedia dates the gift to March 25, 1519; Wikipedia agrees on the twenty."
+    }
+   ]
+  },
+  "aae4f3a169": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the elders' account says that the Tlaxcalans turned the Spaniards against Cholula",
+     "result": "ok",
+     "source": "https://enl.wired-humanities.org/fcbk12ch11",
+     "note": "'because the Tlaxcalans persuaded [the Spaniards] to do it'. The American Historical Association's page carries the same line."
+    },
+    {
+     "claim": "WRONG: Malintzin; Moctezuma's trap; captains after gold",
+     "result": "ok",
+     "source": "https://enl.wired-humanities.org/fcbk12ch11",
+     "note": "The elders' chapter names none of these. The plot told through Malintzin is Díaz's story, Moctezuma's trap is Cortés's."
+    },
+    {
+     "claim": "STEM: courtyard, gates blocked, ordered by Cortés, October 1519",
+     "result": "ok",
+     "source": "https://enl.wired-humanities.org/fcbk12ch11",
+     "note": "The courtyard and the blocked entrances are in the elders' account. Cortés's own letter says that he shut some lords in a chamber, bound, and gave the signal with a musket; it tells of no courtyard. The stem does not credit the scene to him, so it stands. Date October 18, 1519 (Wikipedia, Grokipedia)."
+    },
+    {
+     "claim": "STEM: more than 3,000 in two hours, by his own count",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Letters_of_Cortes_to_Emperor_Charles_V_-_Vol_1/Second_Letter,_October_30,_1520",
+     "note": "'in two hours, more than three thousand persons had perished'. Other counts: about 6,000 (Gómara), up to 30,000 (Vázquez de Tapia, thought unlikely)."
+    },
+    {
+     "claim": "CONTEXT: Cortés told the king that Moctezuma's men were planning an ambush",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Letters_of_Cortes_to_Emperor_Charles_V_-_Vol_1/Second_Letter,_October_30,_1520",
+     "note": "The captured lords told him that Moctezuma's vassals had put them up to it and that 50,000 men stood near by."
+    },
+    {
+     "claim": "CONTEXT: the crowd had no weapons; Tlaxcala hated Cholula",
+     "result": "ok",
+     "source": "https://www.historians.org/resource/mexica-account-of-cholula-massacre/",
+     "note": ""
+    },
+    {
+     "claim": "CONTEXT: men taken in war for sacrifice; cut off from salt and cotton, its people said, for some sixty years",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/CBE14EE68216FC6CA5BC5C8F2A1BD3C3/core-reader",
+     "note": "Sixty years is the figure the article draws from Cortés, Díaz and Muñoz Camargo; its authors think the ban was leaky ('more fiction than fact'). 'Its people said' is needed: keep it."
+    }
+   ]
+  },
+  "0a58667ccb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Cortés told the king that a stone thrown by one of Moctezuma's own people killed him",
+     "result": "ok",
+     "source": "https://www.historians.org/resource/moctezuma-killed/",
+     "note": "'a stone thrown by some one of his own subjects struck him on the head with so much force that he died in three days after.'"
+    },
+    {
+     "claim": "STEM: a prisoner for months; dead by the end of June 1520",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Moctezuma_II",
+     "note": "Seized November 14, 1519; died June 29 or 30, 1520."
+    },
+    {
+     "claim": "STEM: several accounts by Aztec writers blame the Spaniards",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moctezuma_II",
+     "note": "Durán's native history has him stabbed; other native annals have him strangled; the Florentine Codex has the Spaniards casting out his body."
+    },
+    {
+     "claim": "WRONG: shot while escaping; smallpox",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moctezuma_II",
+     "note": "In no account read."
+    },
+    {
+     "claim": "WRONG: refused all food until he starved",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Moctezuma_II",
+     "note": "Díaz has him refuse food after the stones hit him. That is not what Cortés told the king, and the stem asks for Cortés, so it is wrong here."
+    },
+    {
+     "claim": "CONTEXT: Cortés never wrote that the Aztec took him for a god; the story is later",
+     "result": "ok",
+     "source": "https://daily.jstor.org/the-mexica-didnt-believe-the-conquistadors-were-gods",
+     "note": "First claimed in 1552 by López de Gómara."
+    }
+   ]
+  },
+  "83559d2fae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Cuauhtémoc, about 25, ruler after smallpox killed Cuitláhuac",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuauht%C3%A9moc",
+     "note": ""
+    },
+    {
+     "claim": "STEM: two and a half months in 1521; water cut; thirteen ships; tens of thousands of native warriors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+     "note": "May 26 to August 13, 1521; thirteen brigantines; 50,000 to 200,000 allies."
+    },
+    {
+     "claim": "STEM: caught in a canoe; reached for Cortés's dagger and asked to be killed",
+     "result": "ok",
+     "source": "https://www.historians.org/resource/cuauhtemoc-is-taken-prisoner/",
+     "note": "Cortés's own letter: he 'laid his hand on a poniard that I wore, telling me to strike him to the heart'."
+    },
+    {
+     "claim": "WRONG: Moctezuma, Itzcoatl, Cuitláhuac",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuauht%C3%A9moc",
+     "note": "Moctezuma died in June 1520, Cuitláhuac late in 1520; Itzcoatl ruled a century earlier (his dates not looked up)."
+    },
+    {
+     "claim": "CONTEXT: told not to be afraid; feet burned with Cortés's leave; hanged in 1525; Cuitláhuac's eighty days",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuauht%C3%A9moc",
+     "note": "'Cortés authorized the torture'; hanged February 28, 1525. One section of the page says garrote; Wikipedia and the page's main section have the hanging."
+    }
+   ]
+  },
+  "4423463268": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: they took the officials to court and won",
+     "result": "ok",
+     "source": "https://loc.gov/exhibits/exploring-the-early-americas/conflict-and-accommodation.html",
+     "note": "The Library of Congress: a suit 'brought by indigenous people of Huejotzingo, Mexico, on behalf of Hernán Cortés' and 'an unprecedented victory in court'. Won in Mexico and again in Spain (Wired Humanities; the Library's bulletin). The suit was in Cortés's name; the context says so."
+    },
+    {
+     "claim": "STEM: Nuño de Guzmán and two others (Ortiz de Matienzo, Delgadillo) in 1529",
+     "result": "ok",
+     "source": "https://cool.culturalheritage.org/jaic/articles/jaic29-02-001_1.html",
+     "note": ""
+    },
+    {
+     "claim": "STEM: gold, thousands of pieces of cloth, a costly war banner",
+     "result": "ok",
+     "source": "https://archive.org/stream/harknesscollecti00libr/harknesscollecti00libr_djvu.txt",
+     "note": "Witnesses of 1531: ingots of gold; 1,400 pieces of cloth and more every 120 days; 'they sold twenty slaves to Indian merchants' to pay for the image."
+    },
+    {
+     "claim": "WRONG: rose in arms; fled; asked Tlaxcala for an army",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Huexotzinco_Codex",
+     "note": "None is recorded in the pages read."
+    },
+    {
+     "claim": "CONTEXT (open point): in 1538 the king ordered two thirds of what was taken to be given back",
+     "result": "ok",
+     "source": "https://publicdomainreview.org/collection/huexotzinco-codex-1531/",
+     "note": "The order and the two thirds are agreed. To WHOM is not settled: World History Commons, Wired Humanities and Wikipedia say to the town; Smarthistory says to Cortés, who was the plaintiff and held the town's tribute. The wording that goes back to the Library names no receiver. The Library's guide of 1974 says that 'the final determination of the case is unknown'; the paper of 1538 was found later, and its text was not reached. Keep 'be given back' and never add 'to the town', here or on the card."
+    },
+    {
+     "claim": "CONTEXT (open point): in 1560 the town was still asking the king to lighten its tribute",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Huexotzinco_Codex",
+     "note": "The letter of 1560 in Nahuatl is confirmed (Lockhart, We People Here). The plea for relief from tribute, and that it failed, were seen only in search extracts of Macmillan's page, which would not load. The context claims only the asking, so it stands."
+    }
+   ]
+  },
+  "fada3d18a3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY (open point): the killing was of his brother Huáscar, by Atahualpa's order, while Atahualpa was a prisoner",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/20218/pg20218.txt",
+     "note": "SETTLED: after the capture (November 16, 1532), by Atahualpa's order. Sarmiento (1572, from Inca witnesses): Pizarro asked to see Huáscar, and Atahualpa sent 'an order to kill him and all the prisoners'; the messenger found him at Antamarca. Grokipedia's Huáscar page (late November or early December 1532, 'from captivity') and Wikipedia (Huáscar, Atahualpa, Inca Civil War) agree. Grokipedia's Atahualpa page contradicts itself: 'after his capture' in one section, before it in two others. Xerez, Pizarro's secretary, reports that Atahualpa said his captains did it without his knowledge; a clause on that would suit the card."
+    },
+    {
+     "claim": "STEM: the killing was one of the charges",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atahualpa",
+     "note": "Guilty of revolt, idolatry and the murder of Huáscar; Grokipedia lists it too. Sarmiento also gives it as a cause of his death. Sancho, who was there, tells only of the charge that he had called up an army, so 'one of the charges' is the right wording."
+    },
+    {
+     "claim": "STEM: a room once with gold and twice with silver; melted; killed in 1533",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atahualpa",
+     "note": "July 26, 1533 by Wikipedia and Grokipedia; August 29 in older books. The year holds. Melting: Grokipedia and Sancho."
+    },
+    {
+     "claim": "STEM: Atahualpa thought that he had bought his freedom",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atahualpa",
+     "note": "The common belief; Hemming notes that no early chronicler records a Spanish promise to free him. 'Thought' is right."
+    },
+    {
+     "claim": "WRONG: a son; a guide; a priest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atahualpa",
+     "note": "No such charge."
+    },
+    {
+     "claim": "CONTEXT: half-brother; war of about three years; fear of Huáscar; father's sickness; fewer than 200 men",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Inca_Civil_War",
+     "note": "1529 to 1532; Huayna Capac died about 1527, perhaps of smallpox; Pizarro had 168 men."
+    }
+   ]
+  },
+  "d88a7486fa": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the king gave way and took the rule back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Laws",
+     "note": "'In 1545, the Crown revoked the inheritance restriction of the New Laws.'"
+    },
+    {
+     "claim": "STEM: order of events (viceroy killed, then 'What became of the rule?')",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Blasco_N%C3%BA%C3%B1ez_Vela",
+     "note": "The stem reads as if the king gave way because the viceroy had been killed. The rule was taken back in 1545; the viceroy was killed on January 18, 1546, at Añaquito. The revolt came first (1544), the battle after. FIX the stem: 'Settlers in Peru took up arms against the king's viceroy, who had come to enforce it. What became of the rule?', and put the killing in the context: 'King Charles took the rule back in 1545, with Peru already in revolt. The settlers beat the viceroy in battle and killed him in January 1546.'"
+    },
+    {
+     "claim": "STEM: the New Laws of 1542 ended each encomienda at its holder's death",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/mod/1542newlawsindies.asp",
+     "note": "'the person dying who held the said Indians, they revert to our Royal Crown.'"
+    },
+    {
+     "claim": "CONTEXT: 'so a settler could leave his towns to his heirs'",
+     "result": "uncertain",
+     "source": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/new-laws-1542",
+     "note": "Too wide. What came back was one more 'life', a single generation (Encyclopedia.com, by a search extract; Grokipedia, New Laws; Wikipedia, Encomienda: two generations). FIX: 'so a settler could leave his towns to an heir for one more lifetime.'"
+    },
+    {
+     "claim": "WRONG: an army to enforce it; every town freed; kept for Mexico alone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pedro_de_la_Gasca",
+     "note": "La Gasca was sent 'without troops or money' and also set the laws aside. In Mexico the viceroy never enforced the rule."
+    },
+    {
+     "claim": "CONTEXT: people's work and not their land; protection and the faith",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Encomienda",
+     "note": ""
+    },
+    {
+     "claim": "CONTEXT: the priest won over most of the rebels; Gonzalo Pizarro beheaded in 1548",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gonzalo_Pizarro",
+     "note": "April 10, 1548. Gonzalo was a half-brother of Francisco; 'brother' is fair at this grade."
+    }
+   ]
+  },
+  "4b3787b2a3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: in 1516 he advised bringing in enslaved Africans, and later judged himself guilty",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/23466/pg23466-images.html",
+     "note": "MacNutt, from the History: he 'very shortly after repented, judging himself guilty of inadvertence'. The eleventh remedy of 1516 asks for 'veinte negros, o otros esclavos en las minas' (https://books.openedition.org/pupvd/2918?lang=en)."
+    },
+    {
+     "claim": "WRONG (open point): bringing in captives from the smaller islands",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/57388/pg57388-images.html",
+     "note": "False as worded, but too near a true thing. He condemned the raids: his memorial to Cisneros (document 290) asks that 'no se permita traer ninguno de los Lucayos', and Book 2 of the History condemns the licence to carry them off (https://www.gutenberg.org/cache/epub/53171/pg53171-images.html). Yet the same memorial says 'Alli pueden llevarse los Lucayos', to a mission on Cuba under friars, and by a search extract Stelio Cro finds a section of the 1516 plan on moving them. So he did propose moving island people, though never as captives to work. FIX: swap in a real deed with no tie to him: 'Shipping native captives to Spain to be sold' (Columbus did it)."
+    },
+    {
+     "claim": "WRONG: war on towns that refused the faith; workers held for life",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+     "note": "His first remedy of 1516 was a complete stop to Indian labor; he opposed both."
+    },
+    {
+     "claim": "STEM: 'In the history that he wrote in old age'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+     "note": "He began it in 1527, in his forties, and finished it in 1561. FIX: 'In the history that he finished in old age'."
+    },
+    {
+     "claim": "STEM: came as a settler, gave up his workers, told the kings for fifty years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bartolom%C3%A9_de_las_Casas",
+     "note": "1502; 1514 (Wikipedia's lead says 1515); from 1515 to his death in 1566, a 'half-century campaign'."
+    },
+    {
+     "claim": "CONTEXT: the quotation and the doubt about his ignorance",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/23466/pg23466-images.html",
+     "note": "'the captivity of the negroes was quite as unjust as that of the Indians'; unsure that his ignorance would 'exculpate him before the divine justice'. The words are MacNutt's English of the History."
+    },
+    {
+     "claim": "CONTEXT: enslaved Africans were on the islands before he spoke",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/23466/pg23466-images.html",
+     "note": "MacNutt: the trade had begun sixteen years before his advice."
+    }
+   ]
+  },
+  "a267afe795": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the Inca state fed its workers from its storehouses; Toledo did not",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mit'a",
+     "note": "The state 'supplied essentials during service' (food, chicha). Wikipedia agrees on the storehouses. Toledo's miners carried most of their food (Penn) and paid for food, clothes and candles (Cambridge)."
+    },
+    {
+     "claim": "WRONG: paid in silver; only the willing; no man twice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mit'a",
+     "note": "The duty was unpaid, compulsory and came round in turn. It was Toledo's men who got a wage in money."
+    },
+    {
+     "claim": "STEM: 1570s, one man in seven a year, highland villages, Potosí",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Francisco_de_Toledo",
+     "note": "One seventh of the men of sixteen highland provinces, from 1573."
+    },
+    {
+     "claim": "STEM: falling rock, dust and mercury killed many",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Potos%C3%AD",
+     "note": "Cave-ins, silicosis, mercury. The page calls the 8 million figure unsubstantiated; the draft rightly gives none."
+    },
+    {
+     "claim": "CONTEXT: food from home; pay below free workers'",
+     "result": "ok",
+     "source": "https://dia.upenn.edu/en/content/TL005Mita/",
+     "note": "About a third of a free worker's cost, by Penn; 'below those paid to free labourers' (https://www.cambridge.org/core/product/4593AB08DA6ECBA3A1F9DDA27233B6F1/core-reader)."
+    },
+    {
+     "claim": "CONTEXT: nearly half counted as outsiders by the 1680s",
+     "result": "ok",
+     "source": "https://dia.upenn.edu/en/content/TL007Tributo/",
+     "note": "48.5 percent of the men of taxpaying age in the sixteen provinces; outsiders did not owe the draft."
+    }
+   ]
+  },
+  "cd99c9f910": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY (open point): Cook and Borah's figure rests mainly on tribute lists",
+     "result": "ok",
+     "source": "https://users.pop.umn.edu/~rmccaa/noncuant/democat2.htm",
+     "note": "SETTLED: 'documentation on tribute paid by subject towns', turned into taxpayers and then people by 'a long chain of assumptions'. McCaa's later chapter says the same, and Grokipedia ties 25.2 million to 'tribute lists'. The book itself was not reached."
+    },
+    {
+     "claim": "STEM: about 25 million in central Mexico in 1519; 4.5 million for all Mexico",
+     "result": "ok",
+     "source": "https://users.pop.umn.edu/~rmccaa/mxpoprev/cambridg3.htm",
+     "note": "25.2 million, their own range 18 to 30; Rosenblat 4.5 million."
+    },
+    {
+     "claim": "STEM: nine in ten in the century or so after 1492, by many estimates",
+     "result": "ok",
+     "source": "https://eprints.whiterose.ac.uk/id/eprint/154711/",
+     "note": "90 percent (87 to 92) over the next century."
+    },
+    {
+     "claim": "WRONG: captains' letters; bones; ruined cities",
+     "result": "ok",
+     "source": "https://users.pop.umn.edu/~rmccaa/noncuant/democat2.htm",
+     "note": "Not the sources named for this figure; 'mainly' in the stem covers any lesser use."
+    },
+    {
+     "claim": "CONTEXT: loads of cloaks and maize; guesses about families change the total",
+     "result": "ok",
+     "source": "https://users.pop.umn.edu/~rmccaa/mxpoprev/cambridg3.htm",
+     "note": "Tribute in 'corn, cotton, turkeys, blankets and the like'; the range comes from families of 3.6 to 5 people and 4 or 4.5 payments a year."
+    },
+    {
+     "claim": "CONTEXT: sickness killed most; war, hunger and forced work many others",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Population_history_of_the_Indigenous_peoples_of_the_Americas",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "The four open points. (1) Huáscar: killed after Atahualpa's capture, by Atahualpa's order; the question stands. (2) Huejotzingo: the king ordered two thirds given back in 1538; whether to the town or to Cortés is not settled, so name no receiver. The letter of 1560 is confirmed; its plea about tribute was seen only in search extracts. (3) Las Casas: he condemned the raids on the smaller islands but proposed moving the Lucayans to a mission, so the wrong choice should be swapped. (4) Cook and Borah: tribute lists. Several PDFs, Smarthistory's own page and the Library's item page would not open; Smarthistory was read in the LibreTexts copy."
+}
