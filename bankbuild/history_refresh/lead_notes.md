@@ -667,3 +667,13 @@ Take every mend as printed in factcheck.json. TEN QUESTIONS; no eleventh.
 - THE WALL: 'Between the end of the war and the summer of 1961 about one in five had left for the West'; 'Doherr had not said the word "wall"'; 'The new homes on Stalin Avenue'.
 - PRAGUE: Dubček's own enemies in the party, and Poland's ruler too, warned Brezhnev; 'Some of the signs'; never 'not one East German crossed'.
 - FOR THE CARD: Radio Free Europe: one broadcast hinted that help was near; never 'promised'.
+
+## cuba-vietnam-and-the-bomb, after the fact-check
+Take every mend as factcheck.json prints it.
+- CASTRO: less than two weeks after the Bay of Pigs; in 1976 the voters chose only town councils; 55 by Anderson, from 73 to 176 by the exile researchers' lists.
+- TONKIN: the key becomes 'Getting two damaged boats into port'. Congress was not told of the captain's doubts. No line says that Johnson knew that night.
+- HUE: the troops of North Vietnam and the Viet Cong MURDERED the people on their lists: the stem says so, with the doer. No date for the broadcast in the stem; the context gives both dates.
+- MY LAI: 'American soldiers, Lieutenant William Calley and his platoon among them'. Thompson's citation was not opened: the revise agent looks once more for a page that prints it, and the words stay in quotation marks only if one is found.
+- GENEVA: 'broke the French', not 'won it'. SAIGON: 'Nobody knows how many died on the way', with the range and its owners. THE MOTHERS: fourteen women; the key 'Cloth diapers that babies had worn'; the navy's men as the doers.
+- RESERVES: R1 ('Food and medicine') and R2 are usable. R3 only with 'Artillery shells and crossfire' and a stem that says the report was false. R4 is out.
+- FOR THE JUDGE: say whether the unit tells plainly why America fought in Vietnam, when its troops went and when they left, and what the communists' orders did to the farms and shops of Vietnam and Cuba after they won. If not, name the context or the card line where each belongs.

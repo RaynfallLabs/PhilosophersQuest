@@ -1,0 +1,626 @@
+{
+ "unit": "cuba-vietnam-and-the-bomb",
+ "questions": {
+  "007978525f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Castro said a vote now 'would not be fair' because his side would be 'the overwhelming majority at this stage'",
+     "result": "ok",
+     "source": "https://time.com/archive/6888475/cuba-bullets-ballots/",
+     "note": "Page opened. Time, March 9, 1959: voting now 'would not be fair,' since 'we would be the overwhelming majority at this stage.' Both quotations stand letter for letter, and Time gives no other reason. Ada Ferrer's history gives the same one (he would win in a landslide): https://en.wikipedia.org/wiki/Revolution_first,_elections_later"
+    },
+    {
+     "claim": "No election for at least two years, said by early March 1959",
+     "result": "ok",
+     "source": "https://time.com/archive/6888475/cuba-bullets-ballots/",
+     "note": "Time: Castro confirmed that no elections would be held until at least two years from now."
+    },
+    {
+     "claim": "362 men shot in eight weeks, by Time's count",
+     "result": "ok",
+     "source": "https://time.com/archive/6888475/cuba-bullets-ballots/",
+     "note": "Time: 'bringing to 362 the eight-week unofficial total'. Time calls it unofficial; 'by the count that Time magazine printed' is fair."
+    },
+    {
+     "claim": "He told a British television reporter that free elections would come in about eighteen months (January 1959)",
+     "result": "ok",
+     "source": "https://theweek.com/speedreads/664198/1959-fidel-castro-promised-free-elections-within-year-never-delivered",
+     "note": "BBC News interview, January 1959: 'I would think that in 18 months, about, we will have free elections'. The reporter is named nowhere. Time of January 26, 1959 has the same promise ('18 months or two years')."
+    },
+    {
+     "claim": "The last appeals of the condemned at La Cabaña went to Guevara",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/La_Caba%C3%B1a",
+     "note": "He reviewed the appeals of those whom the tribunals convicted (the page cites Taibo, p. 267). A Spanish newspaper calls him 'la última y suprema instancia de apelación': https://www.eldebate.com/historia/20211115/ernesto-che-guevara-comisario-cheka-cabana.html"
+    },
+    {
+     "claim": "Wrong choices: the sugar companies buying votes; Batista's voter lists; rebel soldiers too young",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1958-60v06/d288",
+     "note": "None found in Castro's mouth. Other reasons that he did give, at other times: the parties needed time (Time, January 26, 1959), an oligarchy might return and the land reform came first (April and June 1959), past elections had made bad governments (Nixon's memorandum, April 1959). None of these is a choice, and the stem ties the question to the words Time printed."
+    },
+    {
+     "claim": "Context: by April he spoke of about four years",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1958-60v06/d288",
+     "note": "Memorandum of April 21, 1959: 'elections probably would not be held for about four years.'"
+    },
+    {
+     "claim": "Context: 'On May 1, 1961, two weeks after he beat the exiles at the Bay of Pigs'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Bay_of_Pigs_Invasion",
+     "note": "The landing was April 17 and the fighting was over by April 20: eleven or twelve days before May 1. MEND: 'On May 1, 1961, less than two weeks after he beat the exiles at the Bay of Pigs, he asked a crowd, \"Do the people have time now for elections? No!\"'"
+    },
+    {
+     "claim": "Context: the May Day words, letter for letter",
+     "result": "ok",
+     "source": "https://www.marxists.org/history/cuba/archive/castro/1961/05/01.htm",
+     "note": "Page opened: 'Do the people have time now for elections? No!'"
+    },
+    {
+     "claim": "Context: 'Cuba voted for a national assembly only in 1976, with one party allowed'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/1976_Cuban_parliamentary_election",
+     "note": "The voters of 1976 chose town assemblies; those bodies, not the voters, chose the National Assembly on November 2. One legal party is right. MEND: 'Cuba held no nationwide election until 1976, with one party allowed, and the voters then chose only town councils, which picked the national assembly. Castro never held a free election.'"
+    },
+    {
+     "claim": "Context: counts at La Cabaña 'run from 55, by Jon Lee Anderson, to 105, by an exile research group'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/La_Caba%C3%B1a",
+     "note": "55 is Anderson's (p. 387). But 105 is not the top: lists from the same exile researchers (Armando Lago, the Free Society Project, now Cuba Archive) have been printed with 73, 79, 105 and 176 for La Cabaña (https://www.intdemocratic.org/en/che-gueveras-forgotten-victims.html ; the El Debate page above; the Wikipedia page prints 105 and 176; Grokipedia has 73 to 151). MEND: 'His biographer Jon Lee Anderson counted 55 men shot at La Cabaña under Guevara. Lists made by exile researchers run higher, from 73 to 176.'"
+    }
+   ]
+  },
+  "155995095b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: by Dobrynin's cable of October 30, 1962 Robert Kennedy said that the paper would harm his own political career",
+     "result": "ok",
+     "source": "https://nsarchive.gwu.edu/media/29365/ocr",
+     "note": "The Archive's OCR text of the cable was opened. Robert Kennedy speaks, in the first person: 'I myself for example do not want to risk getting involved in the transmission of this sort of letter since who knows where and when such letters can surface or be somehow published ... The appearance of such a document could cause irreparable harm to my political career in the future This is why we request that you take this letter back'. (The scan drops the full stops.)"
+    },
+    {
+     "claim": "Wrong choices: his brother's second term; Khrushchev's hold on power; Turkey's trust",
+     "result": "ok",
+     "source": "https://nsarchive.gwu.edu/media/29365/ocr",
+     "note": "None is named as a harm. Turkey comes up only as the subject of the promise, NATO only as a reason for discretion ('in confidential observance of NATO guidelines'), Khrushchev only as the sender, and the president only as the man who confirmed the promise and did not wish to put it in letters."
+    },
+    {
+     "claim": "Robert Kennedy handed the letter back on October 30",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96",
+     "note": "His own memorandum of that date, with the crossed-out sentence on 'four or five months'."
+    },
+    {
+     "claim": "Context quotation, letter for letter",
+     "result": "ok",
+     "source": "https://nsarchive.gwu.edu/document/29365-document-4-soviet-embassy-telegram-report-ambassador-dobrynin-meeting-robert-kennedy",
+     "note": "'The appearance of such a document could cause irreparable harm to my political career in the future.'"
+    },
+    {
+     "claim": "Context: three days earlier he gave NATO as the reason",
+     "result": "ok",
+     "source": "https://nsarchive2.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+     "note": "Cable of October 27: 'if such a decision were announced now it would seriously tear apart NATO.'"
+    },
+    {
+     "claim": "Context: Sorensen, editor of Robert Kennedy's book, cut the bargain out and owned up in Moscow in 1989",
+     "result": "ok",
+     "source": "https://nsarchive2.gwu.edu/nsa/cuba_mis_cri/moment.htm",
+     "note": "Moscow conference, January 1989: 'I was the editor of Robert Kennedy's book ... I took it upon myself to edit that out of his diaries'."
+    },
+    {
+     "claim": "Context: the last Jupiter in Turkey came down April 24, 1963",
+     "result": "ok",
+     "source": "https://nsarchive.gwu.edu/briefing-book/cuban-missile-crisis-nuclear-vault/2023-04-20/jupiter-missiles-and-cuban-missile",
+     "note": "McNamara's note of April 25, 1963: the last one 'came down yesterday'."
+    },
+    {
+     "claim": "The exiles whom the CIA had landed were beaten the year before (April 1961)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bay_of_Pigs_Invasion",
+     "note": ""
+    }
+   ]
+  },
+  "5c03f15cc6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the stairway was blocked by the signals officer and his gear",
+     "result": "ok",
+     "source": "https://nsarchive.gwu.edu/briefing-book/russia-programs/2022-10-03/soviet-submarines-nuclear-torpedoes-cuban-missile-crisis",
+     "note": "Page opened: he could not quickly descend 'the narrow stairway of the conning tower, which was temporarily blocked by the signaling officer and his equipment.' A second source: Serhii Plokhy's Nuclear Folly has the signals officer's lamp jam in a hatchway (review: https://theamericanscholar.org/?p=44353 )."
+    },
+    {
+     "claim": "Whose memory the stairway rests on",
+     "result": "ok",
+     "source": "https://nsarchive.gwu.edu/briefing-book/russia-programs/2022-10-03/soviet-submarines-nuclear-torpedoes-cuban-missile-crisis",
+     "note": "Captain Ryurik Ketov's, in an interview of 2012. He commanded another submarine of the brigade and was not aboard. The Archive says that the men aboard who confirm the order for the torpedo did not see what passed on the tower. The context is true as it stands; BETTER, in place of 'Much of this rests on what Soviet sailors remembered many years later': 'The stairway comes from Ryurik Ketov, the captain of another submarine in the brigade, who told the story in 2012.'"
+    },
+    {
+     "claim": "Practice depth charges, for hours",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vasily_Arkhipov",
+     "note": "The Archive's page has 'practice depth charges (PDCs)'."
+    },
+    {
+     "claim": "Planes low overhead with searchlights, firing past the boat",
+     "result": "ok",
+     "source": "https://cimsec.org/vice-admiral-vasili-arkhipov-on-soviet-submarine-operations-during-the-cuban-missile-crisis/",
+     "note": "Arkhipov, 1997: 'firing past and along the boat'; 'turned on powerful searchlights and blinded the people on the bridge'."
+    },
+    {
+     "claim": "Savitsky called for an urgent dive and the nuclear torpedo; the order was never passed on; Arkhipov called him back and calmed him",
+     "result": "ok",
+     "source": "https://nsarchive.gwu.edu/briefing-book/russia-programs/2022-10-03/soviet-submarines-nuclear-torpedoes-cuban-missile-crisis",
+     "note": "'was never transmitted to the officer in charge of the torpedo'; 'called the commander back and calmed him down'."
+    },
+    {
+     "claim": "Wrong choices: a hatch slammed by a wave; a fainted lookout; a caught sleeve",
+     "result": "ok",
+     "source": "https://nsarchive.gwu.edu/briefing-book/russia-programs/2022-10-03/soviet-submarines-nuclear-torpedoes-cuban-missile-crisis",
+     "note": "In no account found. Plokhy's hatchway was blocked by the signalman's lamp, so it backs the key and not the first choice."
+    },
+    {
+     "claim": "Context: Arkhipov's talk of 1997 left out his own part",
+     "result": "ok",
+     "source": "https://nsarchive.gwu.edu/briefing-book/russia-programs/2022-10-03/soviet-submarines-nuclear-torpedoes-cuban-missile-crisis",
+     "note": "He 'does not mention his own role in the critical situation'."
+    },
+    {
+     "claim": "Context: 'some historians doubt how near the torpedo came to being fired'",
+     "result": "ok",
+     "source": "https://digital-commons.usnwc.edu/nwc-review/vol76/iss2/8",
+     "note": "Two at least: Theodore Voorhees (Naval War College Review, 2023) finds many contradictions in nine published accounts and would name nobody 'the man who saved the world'; Sergey Radchenko (2024) says that the story rests on oral testimony (https://en.wikipedia.org/wiki/Vasily_Arkhipov )."
+    }
+   ]
+  },
+  "265e8f09c8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he was reprimanded for not writing up the log",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stanislav_Petrov",
+     "note": "Reprimanded because he had not described the incident in the war diary. Grokipedia: 'formally reprimanded for inadequate documentation'. A BBC report copied at https://incidentdatabase.ai/reports/352 : 'Not for what he did, but for mistakes in the logbook.'"
+    },
+    {
+     "claim": "Petrov's own words on the fault",
+     "result": "ok",
+     "source": "https://www.pressreader.com/canada/toronto-star/20170923/282866551036676",
+     "note": "Asked why he had not filled in the log, he said: 'Because I had a phone in one hand and the intercom in the other, and I don't have a third hand' (Toronto Star, September 23, 2017, seen in a search extract; the page refuses a direct read). OPTIONAL for the context: 'Petrov said that he had a phone in one hand and the intercom in the other, and no third hand to write with.'"
+    },
+    {
+     "claim": "Date, September 26, 1983; five missiles; five too few for a real attack; ground radar silent; sunlight on high clouds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stanislav_Petrov",
+     "note": "All as stated. Wikipedia: one missile, then four more."
+    },
+    {
+     "claim": "General Votintsev praised him and promised a reward",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stanislav_Petrov",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: left his chair; overruled the computer without leave; an open telephone line",
+     "result": "ok",
+     "source": "https://incidentdatabase.ai/reports/352",
+     "note": "No account names any of them as the fault."
+    },
+    {
+     "claim": "Context: a reward would have meant punishing the system's makers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stanislav_Petrov",
+     "note": ""
+    },
+    {
+     "claim": "Context: the world heard of it in the 1990s from Votintsev; Petrov died in 2017",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stanislav_Petrov",
+     "note": "Both encyclopedias date Votintsev's memoirs to 1998. Petrov died on May 19, 2017."
+    }
+   ]
+  },
+  "2783d8f085": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Zhou Enlai met Ho Chi Minh in early July 1954 and warned him against asking too much",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1954_Geneva_Conference",
+     "note": "July 3 to 5, 1954, at Liuzhou in southern China. The Chinese foreign ministry and the Wilson Center's archive (Zhou's telegram of July 3, 'A Brief Report on the Meetings at Liuzhou') both bear out the meeting: https://www.mfa.gov.cn/eng/zy/wjls/3604_665547/202405/t20240531_11367566.html"
+    },
+    {
+     "claim": "Wrong choices: Molotov, Nehru, Eden",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1954_Geneva_Conference",
+     "note": "Molotov did press Ho's envoys at Geneva (on the date of the election), but he did not meet Ho; nor did Nehru or Eden that July. 'Had met Ho in early July and warned him' is true of Zhou alone. Eden told Zhou on May 14 that Ho might be asking too much: he did not tell Ho."
+    },
+    {
+     "claim": "The 13th parallel and six months asked for; the 17th and two years given",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1954_Geneva_Conference",
+     "note": "The 13th parallel on June 28; the election 'within six months of the ceasefire'; the final terms were the 17th parallel and July 1956."
+    },
+    {
+     "claim": "Ho's opening words of 1945",
+     "result": "ok",
+     "source": "https://www.marxists.org/reference/archive/ho-chi-minh/works/1945/declaration-independence.htm",
+     "note": "'All men are created equal. They are endowed by their Creator with certain inalienable rights'. He then names the American Declaration. The words quoted are Jefferson's."
+    },
+    {
+     "claim": "More than 10,000 men of the garrison taken at Dien Bien Phu, May 7, 1954",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Dien_Bien_Phu",
+     "note": "About 10,998 there; 'over 10,000'."
+    },
+    {
+     "claim": "'His army won it in battle on May 7, 1954' (it = independence)",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/1954_Geneva_Conference",
+     "note": "One battle did not win independence: the talks at Geneva ended French rule, in July, and for half the country under Ho. MEND: 'His army broke the French on May 7, 1954, when more than 10,000 men of their garrison were taken at Dien Bien Phu.'"
+    },
+    {
+     "claim": "Context: Zhou's sentence, letter for letter, with its source",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/1954_Geneva_Conference",
+     "note": "The words stand as Wikipedia prints them from Fredrik Logevall, Embers of War, p. 597 (book not opened). They are a translation, and the Wilson Center's version of the same talk reads 'request too much' (search extract). They are also cut short: the sentence goes on 'providing Cambodia, Laos, and Bao Dai with weapons and ammunition, helping them train military personnel, and establishing military bases there', which says what 'intervene' meant. MEND: 'Zhou, China's premier, told him that \"if we ask too much at Geneva and peace is not achieved, it is certain that the U.S. will intervene,\" with weapons, training and bases for his enemies.'"
+    },
+    {
+     "claim": "Context: Pham Van Dong 'was reported to say that Zhou had double-crossed him'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/1954_Geneva_Conference",
+     "note": "He 'is alleged to have said' that Zhou double-crossed the DRV, his government, not himself. MEND: 'was reported to say that Zhou had double-crossed them.'"
+    },
+    {
+     "claim": "Context: China armed Ho's men, feared an American intervention, wanted a settlement",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1954_Geneva_Conference",
+     "note": ""
+    },
+    {
+     "claim": "Context: the election was never held; Diem's two reasons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1954_Geneva_Conference",
+     "note": "The South had not signed; no free election was possible in the communist North. Given as Diem's, with no verdict."
+    }
+   ]
+  },
+  "c60200c38b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: 'Helping a tugboat with a salvage tow'",
+     "result": "error",
+     "source": "https://www.ibiblio.org/hyperwar/NHC/skunks.htm",
+     "note": "Hanyok's study opened. True of two boats out of three. T-142 reported on the tug Bach Dang, and T-146 was ordered to escort it and then to tow T-336; but T-333 was itself one of the two boats crippled on August 2 and was being towed (or lending fuel to T-336). The stem asks what work 'those boats' had been given. MEND, key: 'Getting two damaged boats into port'. The three wrong choices stand beside it."
+    },
+    {
+     "claim": "Hanyok: 'in anything but salvage efforts'",
+     "result": "ok",
+     "source": "https://www.ibiblio.org/hyperwar/NHC/skunks.htm",
+     "note": "'So, in reality, none of the boats named in the original attack Critic in fact participated in anything but salvage efforts.' Letter for letter. CONTEXT to add after it: 'Two were to help a tug bring in torpedo boats that American fire had crippled on August 2, and the third was one of the damaged boats.'"
+    },
+    {
+     "claim": "The warning named three boats told to make ready for 'military operations' that night",
+     "result": "ok",
+     "source": "https://www.ibiblio.org/hyperwar/NHC/skunks.htm",
+     "note": "T-142, T-146 and T-333; 'make ready for military operations the night of 4 August'."
+    },
+    {
+     "claim": "Hanyok found that no attack had taken place",
+     "result": "ok",
+     "source": "https://www.ibiblio.org/hyperwar/NHC/skunks.htm",
+     "note": "'no attack happened that night'."
+    },
+    {
+     "claim": "Wrong choices: watching the coast; carrying guns south; laying mines",
+     "result": "ok",
+     "source": "https://www.ibiblio.org/hyperwar/NHC/skunks.htm",
+     "note": "By Hanyok, nothing but salvage. T-142 had been told to track the American destroyers on the evening of August 3, but that is not a watch for raiders from the South."
+    },
+    {
+     "claim": "The captain's cable: 'freak weather effects' and 'overeager sonarmen'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident",
+     "note": "'Freak weather effects on radar and overeager sonarmen may have accounted for many reports.' Sent about 1:27 p.m. Washington time; Johnson spoke at 11:36 p.m., so 'had already cabled' is right. Later that day Captain Herrick also cabled that he was 'certain that the original ambush was bona fide'. In fairness ADD to the context: 'The captain cabled later that day that he was still sure of the first ambush.'"
+    },
+    {
+     "claim": "'but Congress gave Johnson the power to fight'",
+     "result": "uncertain",
+     "source": "https://www.senate.gov/artandhistory/senate-stories/chairman-fulbright-and-the-tonkin-gulf-resolution.htm",
+     "note": "True, but it reads as if Congress knew of the cable. The Senate's own page says that the administration did not share these doubts with Congress. MEND: 'The captain on the spot had already cabled his commanders that \"freak weather effects\" and \"overeager sonarmen\" might explain the reports. Congress was not told of his doubts, and it gave Johnson the power to fight.' No line says that Johnson knew, and none should."
+    },
+    {
+     "claim": "Johnson on the night of August 4: a second attack in three days",
+     "result": "ok",
+     "source": "https://presidency.ucsb.edu/node/238730",
+     "note": "The attack of August 2 'was repeated today by a number of hostile vessels attacking two U.S. destroyers with torpedoes.'"
+    },
+    {
+     "claim": "Context: the study was opened to the public only in 2005",
+     "result": "ok",
+     "source": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB132/press20051201.htm",
+     "note": "Released December 1, 2005 with more than 140 documents; it had been printed in a secret journal of the agency early in 2001."
+    },
+    {
+     "claim": "Context: Morse, 'a predated declaration of war'",
+     "result": "ok",
+     "source": "https://www.senate.gov/artandhistory/senate-stories/chairman-fulbright-and-the-tonkin-gulf-resolution.htm",
+     "note": "Letter for letter; 88 to 2, with Gruening."
+    },
+    {
+     "claim": "Context: Johnson's two sentences",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-johns-hopkins-university-peace-without-conquest",
+     "note": "April 7, 1965: 'We are there because we have a promise to keep.' and 'The central lesson of our time is that the appetite of aggression is never satisfied.' Morse and Johnson each have his say: no lean."
+    }
+   ]
+  },
+  "402fd1c1fb": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the broadcast called the dead lackeys with blood debts",
+     "result": "ok",
+     "source": "https://www.macvsog.cc/massacre_at_hue_1968.htm",
+     "note": "Douglas Pike: 'hooligan lackeys who had incurred blood debts of the Hue compatriots and who were annihilated by the Southern armed forces and people in early Spring.' Second source, Alje Vennema, The Viet Cong Massacre at Hue (1976), p. 191, as printed at https://en.wikipedia.org/wiki/Massacre_at_Hu%E1%BA%BF and by the Vietnam Veterans for Factual History: the same words, ending 'annihilated by the Front's Armed Forces in the early spring of 1968'. The words that the context quotes agree in both."
+    },
+    {
+     "claim": "The date, April 26, 1968",
+     "result": "uncertain",
+     "source": "https://vvfh.org/index.php/vvfh-sites/blog/the-hue-massacre-a-study-of-communist-policies-and-tactics-in-vietnam?tmpl=component&print=1&format=print",
+     "note": "Pike and Vennema both print April 26, 1968. But Vennema (pp. 191-192) also prints a Radio Hanoi broadcast of April 27, 1969 in almost the same words: 'the puppet administration in Hue recently played the farce of setting up a so-called committee for the search for burial sites of the hooligan lackeys who had owed blood debts ...'. That committee belongs to the searches of 1969 (Porter), so the two may be one broadcast under two dates. No transcript of the broadcast could be opened. MEND, stem: 'The search was still going on when Hanoi's radio spoke of the dead. What did it call them?' MEND, context, first sentence: 'The broadcast called them \"hooligan lackeys who had incurred blood debts,\" killed by the communists' own forces; historians print it under two dates, April 1968 and April 1969.'"
+    },
+    {
+     "claim": "The stem names the doers of the killing",
+     "result": "uncertain",
+     "source": "https://historynet.com/tet-what-really-happened-at-hue/",
+     "note": "As drafted they 'hunted people down from lists of names', and then bodies are found: nobody is said to have killed them. MEND: 'In Hue, the old capital, North Vietnamese and Viet Cong troops held on for more than three weeks, hunted people down from lists of names, and murdered them by the hundreds. After the troops were driven out, searchers dug some 2,800 bodies out of mass graves in and around the city.'"
+    },
+    {
+     "claim": "Some 2,800 bodies from mass graves; officials, priests, doctors; hands wired behind backs; lists of names; more than three weeks",
+     "result": "ok",
+     "source": "https://historynet.com/tet-what-really-happened-at-hue/",
+     "note": "'nearly 2,800 bodies were recovered from these mass graves'; 'hands wired behind backs' is Pike's; the flag flew for 25 days."
+    },
+    {
+     "claim": "Wrong choices: caught in the crossfire; victims of American bombing; Saigon's soldiers",
+     "result": "ok",
+     "source": "https://www.macvsog.cc/massacre_at_hue_1968.htm",
+     "note": "None is in this broadcast, which owns the killing. Crossfire is a colonel's story of 1988; bombing is the case of Porter and other critics, and was told on the communist side too, but not in this broadcast."
+    },
+    {
+     "claim": "Context: a Vietnamese colonel in 1988, 'in cross fire'",
+     "result": "ok",
+     "source": "https://vvfh.org/index.php/vvfh-sites/blog/the-hue-massacre-a-study-of-communist-policies-and-tactics-in-vietnam?tmpl=component&print=1&format=print",
+     "note": "Colonel Nguyen Quoc Khanh, Washington Post, February 3, 1988: 'Those civilians who were killed were killed accidentally, in cross fire.'"
+    },
+    {
+     "claim": "Context: 4,062 murdered or carried off, by South Vietnam's government",
+     "result": "ok",
+     "source": "https://vvfh.org/index.php/vvfh-sites/blog/the-hue-massacre-a-study-of-communist-policies-and-tactics-in-vietnam?tmpl=component&print=1&format=print",
+     "note": "Listed by name and residence."
+    },
+    {
+     "claim": "Context: Gareth Porter's view",
+     "result": "ok",
+     "source": "https://msuweb.montclair.edu/~furrg/porterhue1.html",
+     "note": "He held that the executions may have been inflated 'by a factor of ten or more' and that most of the bodies were of people killed in the fighting. So that the murder itself does not read as a matter with two sides, MEND 'The count is argued over.' to: 'That the communists murdered people there in great numbers is not in doubt; the count is.'"
+    },
+    {
+     "claim": "Tet failed on the ground and turned many Americans against the war",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tet_Offensive",
+     "note": "No general rising, no city held; those who called the war a mistake went from 35 to 53 in a hundred by August 1968."
+    }
+   ]
+  },
+  "308bce77a8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the paper said that his 'sound judgment' had improved relations between Vietnamese and Americans",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hugh_Thompson_Jr.",
+     "note": "'sound judgment had greatly enhanced Vietnamese-American relations in the operational area', from Bilton and Sim, Four Hours in My Lai, pp. 204-205. Extracts of reviews of that book print the same phrase. Neither the book nor the document itself could be opened, so the words rest on that book."
+    },
+    {
+     "claim": "'crossfire', and that it did not say whose guns",
+     "result": "ok",
+     "source": "https://www.americanswhotellthetruth.org/portraits/hugh-thompson-jr",
+     "note": "'caught in intense crossfire' (Wikipedia, Grokipedia); the citation did not say that the fire came from the American side."
+    },
+    {
+     "claim": "'Lieutenant William Calley and the men with him killed hundreds that morning: 347 ... 504'",
+     "result": "error",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/my-lai-selected-men-involved-my-lai",
+     "note": "The army's investigators found Calley's platoon responsible for 90 to 130 of the killings, about a third. The rest were the work of other men of Charlie Company and, in the village's 504, of a second company at a nearby hamlet; and the soldiers whom Thompson faced were of the 2nd Platoon, not Calley's (Wikipedia, Hugh Thompson Jr.). MEND: 'American soldiers, Lieutenant William Calley and his platoon among them, killed hundreds that morning: 347 by the army's count, 504 by the village's memorial.'"
+    },
+    {
+     "claim": "He landed between soldiers and villagers and told his gunners to fire on the Americans if they shot at them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hugh_Thompson_Jr.",
+     "note": "Colburn and Andreotta were told to fire on the 2nd Platoon's men if they tried to kill the civilians."
+    },
+    {
+     "claim": "The medal: the Distinguished Flying Cross; the date",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/my-lai-selected-men-involved-my-lai",
+     "note": "April 1968 by PBS. Grokipedia says 1969. The draft gives no date, which is wise."
+    },
+    {
+     "claim": "Wrong choices: kept troops from an ambush; brought the helicopter home; stopped the Viet Cong retaking the village",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hugh_Thompson_Jr.",
+     "note": "None in any text of the citation found. A page says that it spoke of the rescue 'in the face of hostile enemy fire'; that concerns the rescue, not what his judgment had done."
+    },
+    {
+     "claim": "347 and 504, with owners",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/My_Lai_massacre",
+     "note": ""
+    },
+    {
+     "claim": "Context: Thompson threw it away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hugh_Thompson_Jr.",
+     "note": "The citation by Wikipedia, the medal by others."
+    },
+    {
+     "claim": "Context: Ridenhour, March 1969; Hersh, November 1969",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/My_Lai_massacre",
+     "note": "Hersh's first story ran on November 13, 1969."
+    },
+    {
+     "claim": "Context: Calley alone convicted; life in 1971; Nixon's house arrest; paroled 1974",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/My_Lai_massacre",
+     "note": "Convicted March 29, 1971; Nixon's order two days later; cut to 20 years in August 1971; paroled in September 1974."
+    },
+    {
+     "claim": "Context: Soldier's Medal for all three in 1998",
+     "result": "ok",
+     "source": "https://valor.militarytimes.com/?p=133191",
+     "note": "'landed his helicopter in the line of fire between fleeing Vietnamese civilians' and the soldiers. Andreotta's was given after his death."
+    }
+   ]
+  },
+  "4c0502927a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Tang was told that the order had spoken only of food for a month",
+     "result": "ok",
+     "source": "https://www.nybooks.com/articles/1982/10/21/the-myth-of-a-liberation/",
+     "note": "His own article, opened: 'I asked the communist leaders why they didn't free the people in the camps as promised. I was told that the authorities had said only that the former officials and army officers of the Saigon regime should bring with them food enough for a month. The government had never promised that the term of 're-education' would last for a month!'"
+    },
+    {
+     "claim": "The month went by and few of the men came home",
+     "result": "ok",
+     "source": "https://www.nybooks.com/articles/1982/10/21/the-myth-of-a-liberation/",
+     "note": "'One month after the 're-education' program was imposed, few of those arrested were released.'"
+    },
+    {
+     "claim": "Families understood that it would last a month",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Re-education_camp_(Vietnam)",
+     "note": "The government announced a month for high officers and officials, who were told to bring provisions for 30 days."
+    },
+    {
+     "claim": "Wrong choices: the month counted from a confession; damaged roads; a signed paper",
+     "result": "ok",
+     "source": "https://www.nybooks.com/articles/1982/10/21/the-myth-of-a-liberation/",
+     "note": "None is in what Tang was told."
+    },
+    {
+     "claim": "Tang was the Viet Cong's minister of justice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_Nh%C6%B0_T%E1%BA%A3ng",
+     "note": "Of its Provisional Revolutionary Government, from June 1969."
+    },
+    {
+     "claim": "More than 58,000 Americans dead; Saigon fell April 30, 1975",
+     "result": "ok",
+     "source": "https://www.archives.gov/research/military/vietnam-war/casualty-statistics",
+     "note": ""
+    },
+    {
+     "claim": "Context: 200,000 to 300,000 held, some estimates far higher, up to 18 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Re-education_camp_(Vietnam)",
+     "note": "Up to 1 million by others."
+    },
+    {
+     "claim": "Context: two of Tang's brothers were among those sent; he fled by sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_Nh%C6%B0_T%E1%BA%A3ng",
+     "note": "Bich and Quynh. Wikipedia dates his flight to August 1978, his own article to November 1979; the draft gives no date, which is right."
+    },
+    {
+     "claim": "Context: almost 800,000 reached another shore",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vietnamese_boat_people",
+     "note": "1975 to 1995."
+    },
+    {
+     "claim": "Context: 'The United Nations refugee agency put the number who died on the way at 200,000 to 250,000'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Vietnamese_boat_people",
+     "note": "No page of the agency's own with the figure could be found or opened (its history of 2000 refuses a read), and those who credit it disagree: 200,000 to 250,000 on this page, 200,000 to 400,000 on Wikipedia's 'Indochina refugee crisis'. A CIA paper of the 1980s had 100,000 to 140,000 (search extract), and the reporter Barry Wain 30,000 in 1981. MEND: 'Nobody knows how many died on the way: estimates run from 30,000, by the reporter Barry Wain in 1981, to the 200,000 to 400,000 often credited to the United Nations refugee agency.'"
+    }
+   ]
+  },
+  "6864924e4e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: 'Diapers that their children had worn as babies'",
+     "result": "uncertain",
+     "source": "https://eleconomista.com.ar/actualidad/taty-almeida-cuenta-historia-panuelo-blanco-n60856",
+     "note": "Diapers is certain. One of the Mothers, Taty Almeida: 'Una madre ... propuso que nos pusiéramos los pañales de nuestros hijos en la cabeza'; the government's page says the same. But the founder Nora Cortiñas said that she wore a diaper of her grandson's ('me puse un pañal de mi nieto Damián', her biography, quoted by La Izquierda Diario; search extract), and the plan was for a diaper of 'children or grandchildren'. MEND, key: 'Cloth diapers that babies had worn'. MEND, context, first sentence: 'Mothers had kept the cloth diapers of the sons and daughters who had been taken, one of them wore her grandson's, and the white headscarf became their sign.'"
+    },
+    {
+     "claim": "'Fourteen mothers of the missing met'",
+     "result": "error",
+     "source": "https://www.lacapital.com.ar/informacion-general/madres-plaza-mayo-se-cumplen-45-anos-la-primera-ronda-busca-sus-hijos-desaparecidos-n10014230.html",
+     "note": "Fourteen women, but not fourteen mothers: María Adela Gard de Antokoletz came with her sisters Julia, María Mercedes and Cándida (also https://www.a24.com/politica/madres-plaza-mayo-45-anos-la-primera-ronda-y-el-dia-que-astiz-se-infiltro-marcarlas-n1013605/amp ). The government's page says '14 mujeres'. MEND: 'Fourteen women, most of them mothers of the missing, met in the Plaza de Mayo'."
+    },
+    {
+     "claim": "April 30, 1977; the policeman; linked arms and walked",
+     "result": "ok",
+     "source": "https://www.argentina.gob.ar/node/355115",
+     "note": "The state of siege forbade groups; he told them to move on, and they walked two by two, arm in arm."
+    },
+    {
+     "claim": "The pilgrimage, later that year",
+     "result": "ok",
+     "source": "https://www.argentina.gob.ar/node/355115",
+     "note": "To Luján, October 1977 by the government's page and most accounts (Wikipedia has September). 'Later that year' is safe."
+    },
+    {
+     "claim": "Wrong choices: wedding veils; school smocks; napkins from home",
+     "result": "ok",
+     "source": "https://www.argentina.gob.ar/node/355115",
+     "note": "No Mother's account has any of them. Beside the mended key none is a second right answer."
+    },
+    {
+     "claim": "Chile: some 3,200 killed or carried off, by the country's own commissions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Human_rights_abuses_in_Chile_under_Augusto_Pinochet",
+     "note": "Told with its doer, Pinochet's men."
+    },
+    {
+     "claim": "Context: Astiz joined under a false name as a missing man's brother and marked out the leaders",
+     "result": "ok",
+     "source": "https://www.a24.com/politica/madres-plaza-mayo-45-anos-la-primera-ronda-y-el-dia-que-astiz-se-infiltro-marcarlas-n1013605/amp",
+     "note": "As 'Gustavo Niño'."
+    },
+    {
+     "claim": "Context: three founders 'were seized, held at the navy's school and thrown from an airplane into the sea'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Azucena_Villaflor",
+     "note": "True (Ballestrino and Ponce on December 8, Villaflor on December 10, 1977), but the sentence has no doer. MEND: 'His fellow navy men seized three of the founders, held them at the navy's school and threw them from an airplane into the sea.'"
+    },
+    {
+     "claim": "Context: bodies identified in 2005",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Azucena_Villaflor",
+     "note": "Report of July 8, 2005."
+    },
+    {
+     "claim": "Context: nearly 9,000 by the state's commission, near 30,000 by the mothers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/National_Commission_on_the_Disappearance_of_Persons",
+     "note": "8,960 for 1976 to 1983."
+    }
+   ]
+  }
+ },
+ "unit_notes": "RESERVES. R1 (Castro's ransom): usable. The agreement of December 21, 1962 was for 1,113 men against $53 million 'in food and medicine' (https://www.cia.gov/stories/story/the-negotiator); he also took $2.9 million in cash (Time). Grokipedia adds 'baby formula'. Safer key: 'Food and medicine'. The 500 tractors were his first price, in 1961 (search extracts of Time and of papers in the CIA's reading room). The other wrong choices are clear. R2 (the parade): usable. 'already been unified', by Tang's own account, May 15, 1975 (https://en.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_Nh%C6%B0_T%E1%BA%A3ng); the stem should say 'by his own account'. One source only. R3 (Henderson's report): the key is half the answer. The report of April 24, 1968 said that 20 noncombatants were 'inadvertently killed' by artillery AND in crossfire between American and Viet Cong forces (https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/peers_report.cfm). Key: 'Artillery shells and crossfire'. The wrong choices are clear. The stem must say that the report was false. R4 (the communists at Paris on Hue): not usable. Douglas Pike alone ('dissident local political parties'); no second source found. THE OPEN QUESTION: no stem, choice or context leans on whether America should have fought in Vietnam. Morse and Johnson each speak, and Diem's answer is given as his. No line says that Johnson knew on August 4. NOT OPENED: the citation for Thompson's medal, Logevall's p. 597, a transcript of the Hanoi broadcast, Hosmer's RAND study (a scan without text), the UN refugee agency's history of 2000 (refused). "
+}
