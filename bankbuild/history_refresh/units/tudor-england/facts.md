@@ -87,4 +87,4 @@ Henry VIII made England Protestant at a stroke (he burned Protestants too: F42);
 | 8 the play in Venice | Women acting on the stage | Painted scenes or a sung play; a child who has heard that only men acted then knows the fact itself | None |
 | 9 Richard's bones | A curved spine, but two sound arms | A straight spine and two sound arms, since his enemies' side told the story | None |
 
-First drafts that failed the check and were rewritten: Q6 said that Mary "was shown" the secret way, which hinted at a trap; Q5 had a wrong choice (the mass) that Stubbs did in fact argue against; Q7 asked for a people, whose name another T3 unit already keys.
+First drafts that failed the check and were rewritten: Q4 said that the priests "came home", which pointed at the key; Q6 said that Mary "was shown" the secret way, which hinted at a trap; Q5 had a wrong choice (the mass) that Stubbs did in fact argue against; Q7 asked for a people, whose name another T3 unit already keys.
