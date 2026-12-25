@@ -539,3 +539,10 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   that are his, 'Queen Victoria had asked for mercy' as the wrong choice, General Grant's soldiers, and
   'Chinese accounts say that some 300 servants died in the fire'. Say 'the first time in modern times that an
   Asian power had beaten a European great power in a war'.
+- `india-from-the-company-to-freedom`, after the fact-check: take its mends. Clive had another man write Watson's name;
+  the council of 1772 said a third, and the ten million is a later writer's; the queen promised 'as far as
+  might be'; many in the garden at Amritsar had not heard of the ban; the inquiry blamed Dyer for firing on so
+  long; the line was 'ready by August 12'. New wrong choices as it gives them for Dyer, salt and the fast. Dyer's
+  answer on the wounded begins 'Certainly not.', and Chester's quotation runs to its end. ADD the famine of
+  1876-78 (R1) as the eleventh if the judge finds its key fair, with Lytton named and the dead as a range with
+  owners; the Raj's own famine should not be missing from a unit that keeps the Company's.
