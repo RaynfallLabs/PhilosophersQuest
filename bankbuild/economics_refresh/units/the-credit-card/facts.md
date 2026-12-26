@@ -128,3 +128,9 @@ TWO KEYS OF ONE SHAPE: questions 6 and 8 both end in interest from the first day
 Weakest on common sense: question 2, which the judge calls fair reasoning.
 
 For the card, not keyed here: the credit limit, late fees, interest on interest, the cash advance, today's rule on a stolen card. The card should not call BankAmericard the first bank card (the fact-checker).
+
+## Added for the card (the card writer's sources, 2026-12-25)
+- C1. Interest on interest: each day's interest is added to the debt, and the next day's is counted on the larger sum. Source: CFPB, ask-cfpb 46.
+- C2. Cash advance: a fee, usually a higher rate, and interest from that day. Source: CFPB, ask-cfpb 34.
+- C3. Late fee: averaged $32 at the major issuers in 2022. Source: CFPB newsroom release on late fees (archived).
+- C4. Credit limit: the most that may be borrowed on the card. Source: a CFPB guide, read in a search extract only.

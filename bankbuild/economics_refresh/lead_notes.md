@@ -65,3 +65,11 @@ older not_here line in units.json.
 ## For the other 22 tool units, when their scopes are written
 Each scope carries a line that begins THE CORE and names the hidden working part, as the
 rest of the units do; "at least three of this list" let the writer leave out the best one.
+
+## The pilot is finished (2026-12-25)
+Five units final, carded, read cold (50 of 50) and audited; the build STOPS for Brandon
+(`ECONOMICS_REFRESH_REVIEW_STOP_FOR_BRANDON_2026_12_25.md`). Waiting on him: is this the
+bar; keep the clause that says what a policy was for; the unit list; four thinly sourced
+questions (Fresno, the ticket bids, the gas line sitter, Brooklyn's beef). When he says
+go: set PILOT_ONLY = False in `_briefs/lead.py`, write the other 122 scopes (each with a
+line THE CORE), and give his answers a dated section here first.
