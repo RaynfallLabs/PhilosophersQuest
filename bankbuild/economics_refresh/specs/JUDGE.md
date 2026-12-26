@@ -21,10 +21,13 @@ its end) and `gates.json` (the mechanical gates; FLAG lines are possible tells f
 you to confirm or clear). The unit's entry in
 `bankbuild/economics_refresh/units.json` gives its grade, shape and scope.
 
-**Do this first, before you read the fact sheet or look at the keys:** answer each
-question yourself as a bright 12-year-old who has never been taught economics, from
-the stem and choices alone, and write down your pick and why. Every one you got
-right for a reason other than knowing is a finding.
+**Do this first, before you open `draft.json`, `facts.md` or `gates.json`:** your brief
+names a BLIND SHEET with each stem and its choices in a mixed order and no keys. Answer
+each question as a bright 12-year-old who has never been taught economics, from the stem
+and choices alone, and write down your pick and the words that led you to it. You do
+know economics, so a right pick proves nothing; the REASON is the finding. Whenever the
+reason is common sense, elimination, decency or the stem's own words, and not an idea of
+the unit, the question has a tell.
 
 ## Judge every question on these axes
 1. **Common sense and other tells.** If a student who has NOT met the idea can still
@@ -32,8 +35,8 @@ right for a reason other than knowing is a finding.
    - Is the key simply the sensible, thrifty, honest or modest choice?
    - Is it the only choice that blames the government, or the only one that sounds
      like this bank? A player learns the lean in ten questions.
-   - Can it be worked out from the stem's own words (a shared word, a restated
-     description)? Does any stem clause rule out a wrong choice?
+   - Can it be worked out from the stem's own words (a shared word, a synonym, an
+     opposite, a restated description)? Does any stem clause rule out a wrong choice?
    - Does it stand out by length, detail, a number, or being the only one of its kind?
      Is any wrong choice silly, so that only three are live?
    - An APPLY-IT question is fair when the idea is needed to get it and each wrong
@@ -47,19 +50,27 @@ right for a reason other than knowing is a finding.
    economics standards for grades 4, 8 and 12, the national personal finance
    standards, Texas's standards by grade)? A college idea in simple words is still a
    college idea; too babyish is a failure too. The test is the idea, not the framing.
-4. **The core.** The scope names THE CORE. Is each item asked? A missing one goes in
+4. **The core, and the spread.** One story, one question; no more than two keys of the
+   same shape in a unit. The scope names THE CORE. Is each item asked? A missing one goes in
    `unit_notes` and is medium on the unit's weakest question ("swap this for ...").
 5. **Clarity.** Understood the first time by this grade? A term used before it is
-   shown? Which "he"? In a made-up case, is everything needed given?
+   shown? Which "he"? In a made-up case, is everything needed given? Each question is
+   asked ALONE: does the stem lean on something only another stem tells? Say so, too,
+   when your blind pick came from another stem on the sheet.
 6. **The answer's worth.** Is it the most memorable true thing the question could
    carry, or a label or bare number where a deed or a loss was there to ask? One
    scene, or two stapled together? (medium)
 7. **The tool's three sides** (a TOOL unit). Does each `side` tag fit its question?
    Would a kid who read the unit know what the tool is, how to use it, and how it
    hurts? Any preaching, any recommendation of a product, any figure given as fixed
-   that changes, any sum to work out? (medium)
+   that changes, any sum to work out? (medium) Is the tool's hidden working part keyed?
+   Is the key the harshest choice in every "abused" question? Does the stem present a
+   "plan" that is plainly foolish, or two customers whose one difference is the key?
+   Is an old rule keyed without saying that it was the rule of its time?
 8. **Who did it.** A policy or a harm told in the agent-hiding passive when the doer is
    known: medium. Singular "they": high. A plain date keyed: high.
+   Read each context against the wrong choices of the unit's other questions: a context
+   that makes one of them true is a second right answer (high).
 9. **Accuracy rails.** An invented scene about a real person, a quotation that smells
    made up, a legend told as fact, a figure with no year: high. (A fact-checker with
    the web checks every fact separately, so FLAG what looks wrong; do not research.)

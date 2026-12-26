@@ -1,0 +1,410 @@
+{
+ "unit": "when-the-price-is-held-down",
+ "questions": {
+  "0faaed93bb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the 'ceilings' of the title are legal rent ceilings",
+     "result": "ok",
+     "source": "https://fee.org/resources/roofs-or-ceilings-the-current-housing-problem/",
+     "note": "'The legal ceilings on rents are the reason there are so few places for rent.'"
+    },
+    {
+     "claim": "Friedman and Stigler, 'Roofs or Ceilings?', published 1946 (September, FEE)",
+     "result": "ok",
+     "source": "https://fee.org/resources/roofs-or-ceilings-the-current-housing-problem/",
+     "note": ""
+    },
+    {
+     "claim": "Many American families could not find a home to rent in 1946",
+     "result": "ok",
+     "source": "https://fee.org/resources/roofs-or-ceilings-the-current-housing-problem/",
+     "note": "'This time the shortage was nation-wide.'"
+    },
+    {
+     "claim": "Wrong choices (crowding limit, building height, loan size) are not the pamphlet's ceilings",
+     "result": "ok",
+     "source": "https://fee.org/resources/roofs-or-ceilings-the-current-housing-problem/",
+     "note": ""
+    },
+    {
+     "claim": "Context: price ceiling defined; the quotation is word for word",
+     "result": "ok",
+     "source": "https://fee.org/resources/roofs-or-ceilings-the-current-housing-problem/",
+     "note": ""
+    }
+   ]
+  },
+  "a5a512b7b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: under a cap below the market price more is wanted and less is brought to sell",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PriceControls.html",
+     "note": "'Price ceilings ... cause shortages'; 'excess demand and empty shelves'. The stem says that the market cleared before the cap, so the key follows."
+    },
+    {
+     "claim": "Wrong choices: more baked, or the same people coming",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PriceControls.html",
+     "note": "Each denies one half of the effect; false in the stem's case."
+    },
+    {
+     "claim": "Context: shortage defined as the gap at the price",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PriceControls.html",
+     "note": ""
+    }
+   ]
+  },
+  "63441c46f2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Chronicle of May 24, 1906: 64 offers to rent against 5 ads from people wanting a home",
+     "result": "ok",
+     "source": "https://fee.org/resources/roofs-or-ceilings-the-current-housing-problem/",
+     "note": "Also 19 houses for sale; some of the 64 offers were for more than one dwelling."
+    },
+    {
+     "claim": "April 1906; more than half of the city's housing lost; about 225,000 homeless",
+     "result": "ok",
+     "source": "https://fee.org/resources/roofs-or-ceilings-the-current-housing-problem/",
+     "note": "General Greely's count, as the pamphlet gives it. https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake gives 227,000 to 300,000; 'about 225,000' is fair."
+    },
+    {
+     "claim": "Rents were free and rose",
+     "result": "ok",
+     "source": "https://fee.org/resources/roofs-or-ceilings-the-current-housing-problem/",
+     "note": "'with a consequent rise of rents'; 'In 1906 the rationing was done by higher rents.'"
+    },
+    {
+     "claim": "Wrong choices: more asking than offered; none to rent; none at all",
+     "result": "ok",
+     "source": "https://fee.org/resources/roofs-or-ceilings-the-current-housing-problem/",
+     "note": "All three are contradicted by 64 to rent, 19 for sale, 5 wanted."
+    },
+    {
+     "claim": "Context: about 40 percent more people in each remaining house; 375 wanted for every 10 offered in 1946 under ceilings",
+     "result": "ok",
+     "source": "https://fee.org/resources/roofs-or-ceilings-the-current-housing-problem/",
+     "note": ""
+    }
+   ]
+  },
+  "f75136a4de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Jockey Club charged to do the waiting for the driver",
+     "result": "ok",
+     "source": "https://www.yahoo.com/news/lines-signs-fights-1970s-l-120058715.html",
+     "note": "'Outfits like the Jockey Club charged to do the waiting for you'. One source (the Los Angeles Times, 2022); a May 1979 wire report also speaks of hired stand-ins in California: https://digital.bentley.umich.edu/midaily/mdp.39015071754555/174/download_text (search report only)."
+    },
+    {
+     "claim": "$150 for the first month, $50 a month after, gasoline not included",
+     "result": "ok",
+     "source": "https://www.yahoo.com/news/lines-signs-fights-1970s-l-120058715.html",
+     "note": ""
+    },
+    {
+     "claim": "Federal price ceiling on gasoline in 1979",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PriceControls.html",
+     "note": "Also https://grokipedia.com/page/1979_oil_crisis ; ended by Executive Order 12287, January 28, 1981."
+    },
+    {
+     "claim": "Lines around the block in Los Angeles in 1979",
+     "result": "ok",
+     "source": "https://waterandpower.org/Museum2/Oil_Crisis_1979.html",
+     "note": "'lines stretched around the block'"
+    },
+    {
+     "claim": "Wrong choices: shared car, second plate, members' pump",
+     "result": "ok",
+     "source": "https://www.yahoo.com/news/lines-signs-fights-1970s-l-120058715.html",
+     "note": "None is what the firm sold; 'gas not included' rules out the pump."
+    },
+    {
+     "claim": "Context: Rockoff on cash plus time often costing more than gasoline with no cap",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PriceControls.html",
+     "note": "'was often higher than it would have been if the price had not been controlled'"
+    }
+   ]
+  },
+  "4cb4697909": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Lindbeck quotation, word for word; Swedish economist",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/RentControl.html",
+     "note": "The Political Economy of the New Left (Harper and Row, 1972), as quoted by Rydenfelt; also https://en.wikipedia.org/wiki/Assar_Lindbeck"
+    },
+    {
+     "claim": "Key: with others waiting, the landlord has no reason to mend",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/RentControl.html",
+     "note": "Block: the incentive to supply tenant services is severely reduced; 'fewer repairs, and less maintenance'."
+    },
+    {
+     "claim": "Wrong choices: tenants leave too soon; the city pays; the tenants must repair",
+     "result": "ok",
+     "source": "https://metropolitics.org/The-Damage-Inflicted-by-French-Rent-Controls-between-1914-and-1948.html",
+     "note": "The first is the reverse of the truth (turnover in Lyon fell from about 12 to 5 percent a year). The other two are not what rent control does in the United States: the landlord keeps the duty."
+    },
+    {
+     "claim": "Context: 'One study found that 29 percent of rent-controlled homes in the United States were run down, and 8 percent of the others'",
+     "result": "uncertain",
+     "source": "https://www.econlib.org/library/Enc/RentControl.html",
+     "note": "The figures are as Block's Econlib article gives them, and Block does write 'in the United States'. But the only work by Niebanck in that article's reading list is 'Rent Control and the Rental Housing Market in New York City' (1968), so the count is almost surely New York City's and not the nation's. The study itself could not be opened. FIX: 'One study, made in the 1960s, found that 29 percent of rent-controlled homes were run down, and 8 percent of the others.' (no place named)."
+    },
+    {
+     "claim": "Context: tenants under rent control move less often",
+     "result": "ok",
+     "source": "https://metropolitics.org/The-Damage-Inflicted-by-French-Rent-Controls-between-1914-and-1948.html",
+     "note": ""
+    }
+   ]
+  },
+  "fae631bc70": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the wife's time went to watching for deaths",
+     "result": "ok",
+     "source": "https://www.independent.org/article/2022/09/12/price-controls-greatest-hits/",
+     "note": "'Young couples must live with in-laws, and the wife's major activity consists in watching out for deaths.'"
+    },
+    {
+     "claim": "Young couples lived with parents",
+     "result": "ok",
+     "source": "https://www.independent.org/article/2022/09/12/price-controls-greatest-hits/",
+     "note": ""
+    },
+    {
+     "claim": "Tenants paid very little by 1948 and almost none moved",
+     "result": "ok",
+     "source": "https://metropolitics.org/The-Damage-Inflicted-by-French-Rent-Controls-between-1914-and-1948.html",
+     "note": "About 2 percent of income in 1948, against 15 to 20 percent in 1914; de Jouvenel: 'Deaths are the only opportunity.' The turnover figures are for Lyon."
+    },
+    {
+     "claim": "'French lawmakers began in 1914 to hold rents down'",
+     "result": "uncertain",
+     "source": "https://www.herodote.net/9_mars_1918-evenement-19180309.php",
+     "note": "The year holds, but the doer is doubtful. The first step was a wartime moratorium that the government granted in August 1914 (the rent one on August 14, by what the search reports say); the law that blocked rents came on March 9, 1918. The decree's text could not be opened. FIX: 'France began in 1914 to hold rents down' or 'The French government began in 1914 to hold rents down'."
+    },
+    {
+     "claim": "Wrong choices: letters to an office, begging to share, lines at new buildings",
+     "result": "ok",
+     "source": "https://www.independent.org/article/2022/09/12/price-controls-greatest-hits/",
+     "note": "De Jouvenel names none as the wife's main work; little was built to rent (Metropolitics)."
+    },
+    {
+     "claim": "Context: old people in the park followed home; the bargain with the janitor",
+     "result": "ok",
+     "source": "https://www.independent.org/article/2022/09/12/price-controls-greatest-hits/",
+     "note": "'shadowed back to their flat by an eager young wife who will strike a bargain with the janitor, the concierge, so as to be first warned'"
+    }
+   ]
+  },
+  "f2fb48a824": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key and figure: Luis Vicente León said in July 2015 that nearly 70 percent of those in line were resellers",
+     "result": "ok",
+     "source": "https://elestimulo.com/venezuela/2015-07-08/mas-de-84-de-los-venezolanos-cree-que-el-pais-esta-mal-segun-datanalisis/",
+     "note": "'casi el 70 % de las personas que hacen colas ... son revendedores o bachaqueros'. Another writer thought the figure might be too high (http://caracaschronicles.com/2016/04/28/53278/); the stem rightly gives it as his."
+    },
+    {
+     "claim": "León headed a polling firm (president of Datanálisis)",
+     "result": "ok",
+     "source": "https://elestimulo.com/venezuela/2015-07-08/mas-de-84-de-los-venezolanos-cree-que-el-pais-esta-mal-segun-datanalisis/",
+     "note": ""
+    },
+    {
+     "claim": "Price caps on flour, milk and sugar under Maduro, meant to keep staples affordable for the poor; lines of hours",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shortages_in_Venezuela",
+     "note": "The controls began under Chavez in 2003 and Maduro kept them; flour, milk and sugar among the resold goods: https://insightcrime.org/news/brief/organized-crime-exacerbates-food-shortages-in-venezuela/"
+    },
+    {
+     "claim": "Wrong choices: big families, storing up, old neighbors",
+     "result": "ok",
+     "source": "https://elestimulo.com/venezuela/2015-07-08/mas-de-84-de-los-venezolanos-cree-que-el-pais-esta-mal-segun-datanalisis/",
+     "note": "Some in line surely did these, but the 70 percent is his count of resellers."
+    },
+    {
+     "claim": "Context: bachaquero named for an ant that carries many times its weight",
+     "result": "ok",
+     "source": "http://caracaschronicles.com/2016/05/13/bachaquero-buy-flip-hustler/",
+     "note": ""
+    },
+    {
+     "claim": "Context: buyers paid resellers five to ten times the legal price (survey reported May 2015)",
+     "result": "ok",
+     "source": "https://lapatilla.com/2015/05/05/compradores-pagan-hasta-10-veces-mas-a-bachaqueros-por-productos-regulados-afirma-datanalisis/",
+     "note": ""
+    }
+   ]
+  },
+  "7e92e020b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: advertised rental apartments fell by more than half (DIW Berlin)",
+     "result": "ok",
+     "source": "https://www.diw.de/de/diw_01.c.811428.de/berliner_mietendeckel__sinkende_preise__aber_auch_weniger_angebote.html",
+     "note": "'um mehr als die Hälfte'; from more than 600 ads a week to about 300 (https://www.diw.de/de/diw_01.c.811698.de/publikationen/wochenberichte/2021_08_3/die_unmittelbaren_auswirkungen_des_berliner_mietendeckels__wohnungen_guenstiger__aber_schwieriger_zu_finden.html)."
+    },
+    {
+     "claim": "Five-year freeze from February 2020 (February 23), most rents",
+     "result": "ok",
+     "source": "https://www.rte.ie/news/world/2021/0415/1210008-berlin-rent-cap",
+     "note": "Social housing and homes built since 2014 were outside it."
+    },
+    {
+     "claim": "Housing costs had doubled in ten years",
+     "result": "ok",
+     "source": "https://www.rte.ie/news/world/2021/0415/1210008-berlin-rent-cap",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: as many ads at lower rents; more ads; as many but in worse repair",
+     "result": "ok",
+     "source": "https://www.diw.de/de/diw_01.c.811428.de/berliner_mietendeckel__sinkende_preise__aber_auch_weniger_angebote.html",
+     "note": "Advertised rents did fall by about 11 percent, but the number did not hold, so each choice is false as a whole."
+    },
+    {
+     "claim": "Context: newcomers and growing families found less; Potsdam rents rose by about 12 percent",
+     "result": "ok",
+     "source": "https://www.diw.de/de/diw_01.c.811698.de/publikationen/wochenberichte/2021_08_3/die_unmittelbaren_auswirkungen_des_berliner_mietendeckels__wohnungen_guenstiger__aber_schwieriger_zu_finden.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: Germany's highest court struck it down in April 2021",
+     "result": "ok",
+     "source": "https://www.rte.ie/news/world/2021/0415/1210008-berlin-rent-cap",
+     "note": "The ruling was published on April 15, 2021."
+    }
+   ]
+  },
+  "6d2e6e9f2b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: by the end of October 1946 an overabundance of beef that customers were unwilling to buy",
+     "result": "ok",
+     "source": "https://www.bklynlibrary.org/blog/2011/12/02/its-whats-dinner",
+     "note": "One source for Brooklyn (the Brooklyn Public Library, from the Brooklyn Eagle)."
+    },
+    {
+     "claim": "5,000 shoppers at one Brooklyn meat market, October 2, 1946",
+     "result": "ok",
+     "source": "https://www.bklynlibrary.org/blog/2011/12/02/its-whats-dinner",
+     "note": "The Fort Greene Retail Meat Market."
+    },
+    {
+     "claim": "Cattlemen held animals back under the cap",
+     "result": "ok",
+     "source": "https://time.com/4471656/the-beefsteak-election/",
+     "note": "'withholding their animals from market'"
+    },
+    {
+     "claim": "Truman announced the end of the meat cap on October 14, 1946",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/radio-report-the-nation-announcing-the-lifting-major-price-controls",
+     "note": "In force the next day."
+    },
+    {
+     "claim": "Wrong choices: shops still empty; ration stamps; twice the price and climbing",
+     "result": "ok",
+     "source": "https://www.bklynlibrary.org/blog/2011/12/02/its-whats-dinner",
+     "note": "Meat 'poured into Brooklyn's markets'; prices jumped and then came down before the month was out. Meat rationing had ended on November 23, 1945 (https://www.nps.gov/articles/000/meat-rationing-on-the-world-war-ii-home-front.htm)."
+    },
+    {
+     "claim": "Context: Truman said that there were millions of cattle on the ranges and farms",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/radio-report-the-nation-announcing-the-lifting-major-price-controls",
+     "note": ""
+    },
+    {
+     "claim": "Context: prices rose, then fell, though not as low as the cap",
+     "result": "ok",
+     "source": "https://www.bklynlibrary.org/blog/2011/12/02/its-whats-dinner",
+     "note": ""
+    }
+   ]
+  },
+  "8e4cdbc4ec": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Antwerp's magistrates set a maximum price on grain and it turned the grain traders away",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4839/pg4839.html",
+     "note": "'They established a maximum upon corn.' 'The traffic ceased without a struggle.' The older Dutch historian Wagenaar says the same of the cause (https://dbnl.org/tekst/wage004vade08_01/wage004vade08_01_0005.php), as does Van Meteren (https://nl.wikipedia.org/wiki/Beleg_van_Antwerpen_(1584-1585)); Schiller tells of merchants who sailed away over a price edict (https://readbookonline.org/read/27987/64348)."
+    },
+    {
+     "claim": "Stem: 'Hungry Antwerp' in the autumn of 1584, before the cap",
+     "result": "error",
+     "source": "https://dbnl.org/tekst/wage004vade08_01/wage004vade08_01_0005.php",
+     "note": "The hunger came AFTER the cap. Wagenaar: once the price was set, the merchants slackened their deliveries, 'waardoor de Stad, eerlang, in merkelyk gebrek verviel' (so that the city soon fell into real want). On October 7, 1584, about 200 vessels came in 'laden with victuals' (https://www.british-history.ac.uk/node/68746). Motley speaks of famine only as a threat, and after the cap. FIX: 'Antwerp paid ...', and move the want to the end: 'and the city soon ran short of bread'."
+    },
+    {
+     "claim": "Stem: 'Then the ships stopped coming, before Parma had finished the bridge'",
+     "result": "error",
+     "source": "https://www.british-history.ac.uk/node/68756",
+     "note": "Too strong. This is Motley's telling, but ships still got through between the cap (late October 1584) and the bridge (February 25, 1585). George Gilpin wrote from Middelburg on December 27, 1584, that the passage to Antwerp was 'yet navigable with convoy' and that 'Near 250 vessels passed together with the last westerly wind' (he does not state their cargo; the wind points to Antwerp). Wagenaar: the city got in 'eene vloot van honderd zeilen' (a fleet of 100 sail) near the year's end; Dutch Wikipedia says that the States sent 100 ships with grain on December 24. What is true: the merchants brought much less. FIX: 'Then most of the captains stopped bringing grain, months before Parma had finished the bridge that closed the river. What had turned them away?'"
+    },
+    {
+     "claim": "Wrong choice: 'An offer from Parma of more money for the grain'",
+     "result": "error",
+     "source": "https://dbnl.org/tekst/wage004vade08_01/wage004vade08_01_0005.php",
+     "note": "This partly happened. Wagenaar, straight after the price cap: some skippers let themselves be captured on purpose and delivered their cargo to the enemy for money ('eenige schippers zig willens neemen lieten, en hunne laading, om geld, den vyand leverden'). It was not the main cause, but the choice is not clearly false. FIX: replace it, for example with 'A fire that burned down the docks of the city'."
+    },
+    {
+     "claim": "Wrong choices: Spanish warships at the river mouth; a storm that sank most of the grain ships",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4839/pg4839.html",
+     "note": "Neither is given as a cause; the Zeelanders held the mouth of the river."
+    },
+    {
+     "claim": "Stem: Antwerp paid three or four times the price in Holland",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/4839/pg4839.html",
+     "note": "Motley says so. Wagenaar says that before the cap grain rose little in price ('Des rees 'er 't Kooren weinig'). FIX: 'Antwerp paid them far more than the grain cost in Holland', which the risk that the captains were paid for supports."
+    },
+    {
+     "claim": "Stem: Parma's forts and guns on the Scheldt; the Spanish army besieging the city; autumn 1584",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4839/pg4839.html",
+     "note": ""
+    },
+    {
+     "claim": "Bridge finished February 25, 1585, after the cap",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_Antwerp",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Motley quotation, 'Parma himself could not have better arranged the blockade'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4839/pg4839.html",
+     "note": "Word for word."
+    },
+    {
+     "claim": "Context: the magistrates set the highest price that anyone might take, and it no longer paid to risk a life",
+     "result": "ok",
+     "source": "https://dbnl.org/tekst/wage004vade08_01/wage004vade08_01_0005.php",
+     "note": "Wagenaar: the merchants judged that the danger they ran was not properly paid. The magistrates also forbade storing grain."
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 1 error, 2 uncertain. The one error is Antwerp (8e4cdbc4ec): the key and its cause stand on several historians, but the stem's 'Hungry Antwerp' and 'the ships stopped coming' do not, and one wrong choice partly happened. Its facts.md lines F25 and F26 rest on Motley alone. The two uncertain ones are small wording fixes (a study's place; who acted in France in 1914). Single source, not contradicted: the Jockey Club's fees, the Brooklyn glut. Not opened (refused or down): the full text of de Jouvenel's essay (read through the Independent Institute's quotation), Niebanck's study, the English text of DIW's paper."
+}

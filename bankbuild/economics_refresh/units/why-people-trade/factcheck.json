@@ -1,0 +1,380 @@
+{
+ "unit": "why-people-trade",
+ "questions": {
+  "37913e0e93": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: both are better off, since each wanted what she got more than what she gave",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": "Standard 5: voluntary exchange occurs only when all parties expect to gain."
+    },
+    {
+     "claim": "Same point in Mises: people buy and sell only because they value what they give up less than what they receive",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the baker alone, Mrs. Lane alone and neither are all false, since each gained and each agreed",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": ""
+    },
+    {
+     "claim": "Context: buyer and seller both say thank you because each preferred what he got",
+     "result": "ok",
+     "source": "https://capitalismmagazine.com/2007/05/the-double-thank-you-moment",
+     "note": "Stossel's 2007 'double thank-you' column gives this reason."
+    }
+   ]
+  },
+  "511eef523a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a person who values two things the same has no reason to exchange them",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": "Mises says that when a man attaches the same value to two things, no exchange can result."
+    },
+    {
+     "claim": "Wrong choices: equality does not cause a swap; the gain of each would be nothing; neither would lose, since each likes both the same",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: a difference in how the two people value the things is what brings a trade",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": ""
+    }
+   ]
+  },
+  "b76a7d2a12": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the class total rises after swapping, with the same candy",
+     "result": "ok",
+     "source": "https://serc.carleton.edu/econ/experiments/examples/36305.html",
+     "note": "Bags scored 0 to 10, voluntary swaps, scored again; the instructor shows that the sum has risen."
+    },
+    {
+     "claim": "Pupils may not eat before the last scoring",
+     "result": "ok",
+     "source": "https://serc.carleton.edu/econ/experiments/examples/36305.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the total does not stay the same or fall in the game as run",
+     "result": "ok",
+     "source": "https://serc.carleton.edu/econ/experiments/examples/36305.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: teachers have run it in many classrooms",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/education/is-trade-a-zero-sum-game",
+     "note": "Carleton, the St. Louis Fed and the Dallas Fed all publish versions (the Fed versions seen in search extracts)."
+    }
+   ]
+  },
+  "c99dfca835": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Otto knew the watch's worth and agreed; nobody was deceived",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": "Made-up scene; the idea is sound."
+    },
+    {
+     "claim": "Rosa's was not fair: selling honey cut with corn syrup as pure honey is a cheat",
+     "result": "ok",
+     "source": "https://www.fda.gov/food/economically-motivated-adulteration-food-fraud/fy2122-sample-collection-and-analysis-imported-honey-economically-motivated-adulteration",
+     "note": "The FDA names corn syrup among the undeclared cheap sweeteners added to honey."
+    },
+    {
+     "claim": "A knowing false statement that another relies on to his harm is fraud, so 'nobody was forced' does not make Rosa's trade fair",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/wex/fraud",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the usual price does not mend the lie; Otto was not a loser by his own lights",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": ""
+    }
+   ]
+  },
+  "c080906069": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: he made every part himself, from the bread to the salt",
+     "result": "ok",
+     "source": "https://laughingsquid.com/a-determined-man-makes-every-element-of-a-chicken-sandwich-from-scratch-over-the-course-of-six-months/",
+     "note": "Vegetables, flour, cheese, salt, honey and the chicken; also Fox News and UPI."
+    },
+    {
+     "claim": "Stem: he 'spent six months and $1,500'",
+     "result": "error",
+     "source": "https://fortune.com/2015/09/23/1500-sandwich-from-scratch/",
+     "note": "The $1,500 was not money spent. Fortune itemizes about $560 paid out (garden $113, plane ticket and boat $351, oil press $32, chicken $20, other $44) plus his own labor, 140 hours valued at the $7.25 minimum wage (140 x 7.25 = $1,015). Mental Floss gives $542 out of pocket and $1,011 for labor, $1,554 in all. George's own summary and most headlines blur this, and the fact sheet's F10 ('$1,500 of his own money') is wrong. FIX for the stem: 'Andy George spent six months on one chicken sandwich in 2015. Counting his own hours of work, he put its cost at about $1,500.' The key and the wrong choices can stay."
+    },
+    {
+     "claim": "Second source for the cost: $542 out of pocket, $1,011 for 140 hours of labor",
+     "result": "error",
+     "source": "https://www.mentalfloss.com/food/it-cost-1500-make-sandwich-completely-scratch",
+     "note": "Confirms the error above."
+    },
+    {
+     "claim": "2015, six months, and his verdict 'not bad' at the first bite",
+     "result": "ok",
+     "source": "https://www.foxnews.com/food-drink/heres-how-to-spend-1-5g-6-months-making-a-sandwich",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: no rare ingredients bought, no famous cook, no record attempt; none is in any account",
+     "result": "ok",
+     "source": "https://fortune.com/2015/09/23/1500-sandwich-from-scratch/",
+     "note": ""
+    },
+    {
+     "claim": "Context: grew vegetables, ground wheat, milked a cow for cheese, made salt from ocean water",
+     "result": "ok",
+     "source": "https://laughingsquid.com/a-determined-man-makes-every-element-of-a-chicken-sandwich-from-scratch-over-the-course-of-six-months/",
+     "note": ""
+    }
+   ]
+  },
+  "b9f7a32476": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: goods sold abroad are exports, goods bought from abroad are imports, so the sack is an export for Brazil and an import for the United States",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the reversed pair and the two 'both records' choices are false by the same definitions",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": ""
+    },
+    {
+     "claim": "Brazil sells coffee to the United States (35% of unroasted imports in 2023)",
+     "result": "ok",
+     "source": "https://ers.usda.gov/data-products/charts-of-note/110079",
+     "note": ""
+    },
+    {
+     "claim": "Coffee from Brazil comes in through New Orleans",
+     "result": "ok",
+     "source": "https://bizneworleans.com/brew-orleans/",
+     "note": "Brazil ranked first among the port's coffee sources in 2015."
+    }
+   ]
+  },
+  "c7b33a8b6a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: chocolate depends on imported cacao",
+     "result": "ok",
+     "source": "https://spectrumlocalnews.com/ca/california/business/2025/05/26/tariffs-on-chocolate",
+     "note": "Hawaii and Puerto Rico together are put at under 0.01% of production (a speaker's estimate, seen in a search extract)."
+    },
+    {
+     "claim": "Rice is wrong: 40 to 45% of the US crop is exported; imports are about 14% of supply",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/topics/crops/rice/rice-sector-at-a-glance",
+     "note": ""
+    },
+    {
+     "claim": "Peanut butter is wrong: the United States grew a record 6.5 billion pounds of peanuts in 2024/25",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/data-products/charts-of-note/114009",
+     "note": ""
+    },
+    {
+     "claim": "Raisins are wrong: California grows almost all US raisins, and some of the crop is exported",
+     "result": "ok",
+     "source": "https://ers.usda.gov/data-products/charts-of-note/106484",
+     "note": "The fact sheet's 86% share could not be opened (403); not needed, since it is not in the question."
+    },
+    {
+     "claim": "Context: cacao needs a hot, wet land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Theobroma_cacao",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Hawaii is the only state with farms that grow it to sell'",
+     "result": "uncertain",
+     "source": "https://ediblesouthflorida.ediblecommunities.com/guide/guide-cacao/",
+     "note": "Hawaii Public Radio (2023) says Hawaii is the only state with commercial cacao farms, but Edible South Florida reports Cao Chocolates in Miami making and selling bars from cacao grown at Patch of Heaven in Miami-Dade, whose growers call themselves commercial producers. Miami New Times (search extract) says those batches had not been sold to the public, so sources conflict. FIX: drop 'the only': 'Hawaii has a few farms that grow it to sell, and they grow very little.'"
+    },
+    {
+     "claim": "Context: nearly all coffee is imported (more than 99%)",
+     "result": "ok",
+     "source": "https://www.ncausa.org/Advocacy/Coffee-and-Trade",
+     "note": ""
+    },
+    {
+     "claim": "Context: nearly all bananas are imported",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Banana_production_in_the_United_States",
+     "note": "'The vast majority' imported; Hawaii's crop was 4.7 million pounds in 2023."
+    }
+   ]
+  },
+  "3f61e2bf0f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Bernsen collected snow globes and had thousands (about 6,500 by CBS in 2006; later counts 8,000 and more)",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/blogger-trades-paper-clip-for-a-house",
+     "note": ""
+    },
+    {
+     "claim": "2006: an afternoon with Alice Cooper traded for a Kiss snow globe (about May 26)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/One_red_paperclip",
+     "note": ""
+    },
+    {
+     "claim": "His readers were baffled",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/blogger-trades-paper-clip-for-a-house",
+     "note": "CBS says the swap 'really confused his blog readers'."
+    },
+    {
+     "claim": "Bernsen already had a movie part to offer before the swap",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/blogger-trades-paper-clip-for-a-house",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: no source has him drumming in Kiss, needing a globe for a scene, or losing one as a boy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Corbin_Bernsen",
+     "note": "Born September 7, 1954. He began collecting in the 1990s, from gifts while promoting L.A. Law (wideopencountry.com)."
+    },
+    {
+     "claim": "Context: the part went for the globe (June 2006), and the house for the part (July 12, 2006)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/One_red_paperclip",
+     "note": ""
+    },
+    {
+     "claim": "Context: people value the same thing differently",
+     "result": "ok",
+     "source": "https://guideposts.org/?p=1786",
+     "note": "MacDonald draws this lesson himself."
+    }
+   ]
+  },
+  "6422643adc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the people laid down gold and withdrew to a distance, leaving gold and goods",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/4.196/mcly",
+     "note": ""
+    },
+    {
+     "claim": "Stem: told by the Carthaginians to Herodotus; a coast of Africa beyond the Pillars of Heracles; goods on the beach, back to the ships, smoke",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/4.196/mcly",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: they did not take the goods, stand guard, or row out; they drew back and waited",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Silent_trade",
+     "note": ""
+    },
+    {
+     "claim": "Context: enough gold, they took it and left; too little, they went back aboard and waited for more",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Silent_trade",
+     "note": ""
+    },
+    {
+     "claim": "Context: nobody touched the goods until the gold was taken",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Silent_trade",
+     "note": ""
+    }
+   ]
+  },
+  "91a41ef15e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the town's leaders hoped for new businesses, tourism and, above all, attention",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/blogger-trades-paper-clip-for-a-house",
+     "note": ""
+    },
+    {
+     "claim": "Started July 2005 with one red paperclip; movie part June 2006; house July 12, 2006",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/One_red_paperclip",
+     "note": "'A year later' is about eleven months for the part; fair."
+    },
+    {
+     "claim": "Kipling bought an unoccupied rental house on Main Street and gave it for the part",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/blogger-trades-paper-clip-for-a-house",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: pay for the part was not the aim the town gave",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/blogger-trades-paper-clip-for-a-house",
+     "note": "It was a paid speaking part, but the aim reported is businesses, tourism and attention."
+    },
+    {
+     "claim": "Wrong choice: no promise to live there; he did not expect to live in Kipling forever",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/blogger-trades-paper-clip-for-a-house",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: the first paperclip did not go to the town; its first trader, Corinna, still had it",
+     "result": "ok",
+     "source": "https://oneredpaperclip.blogspot.com/2006/09/",
+     "note": ""
+    },
+    {
+     "claim": "Context: the leaders feared a dwindling population; the story was in news abroad",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/blogger-trades-paper-clip-for-a-house",
+     "note": ""
+    },
+    {
+     "claim": "Context: a contest was held and a local man, Nolan Hubbard, won the part",
+     "result": "ok",
+     "source": "https://townofkipling.ca/p/red-paperclip-story",
+     "note": ""
+    },
+    {
+     "claim": "Context: the town put up a giant red paperclip (2007), and tourists still stop at it",
+     "result": "ok",
+     "source": "https://townofkipling.ca/p/red-paperclip-story",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error (the sandwich's $1,500 counts his own labor) and one uncertain context line (Hawaii as the only state selling cacao). Fact sheet F10 needs the same correction, and F15 the same softening. The raisin hearing exhibits would not open; the raisin check rests on the USDA's Economic Research Service."
+}

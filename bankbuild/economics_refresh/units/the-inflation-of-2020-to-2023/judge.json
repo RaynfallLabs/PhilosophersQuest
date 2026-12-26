@@ -1,0 +1,174 @@
+{
+ "unit": "the-inflation-of-2020-to-2023",
+ "questions": {
+  "b208fdb9bf": {
+   "verdict": "ok",
+   "blind_pick": "New money, created digitally. Nothing in the stem gives it; two choices say 'new money', and an untaught student could as well take tax money or the printed paper. Fair.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "low",
+     "what": "In the same answer Powell said 'We also print actual currency' (F3), and the Treasury's own bureau prints it, so the paper choice is wrong for these bonds but not for the Federal Reserve's money in general.",
+     "fix": "Pin the stem to the bonds: 'asked its chairman, Jerome Powell, that May where the money to buy them came from.' Say in the context that paper notes are printed too, but the bonds were not paid for with paper."
+    }
+   ]
+  },
+  "e956193c22": {
+   "verdict": "revise",
+   "blind_pick": "The Federal Reserve. Nothing in the stem gives it; an untaught student takes China. The surprise is good.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "'American families' is not shown to be false. The Federal Reserve took 49 percent of the new debt (F9), which leaves 51 percent for everyone else, and the fact sheet admits that no page was found for families. The unit's own context on 5cd58ea72d then says that 'American households held most of the government's debt, directly or indirectly'. A player who has read that has been told that this wrong choice is right.",
+     "fix": "Replace 'American families' with a buyer whose figure can be put beside the Federal Reserve's $3.3 trillion: 'The largest American banks' (source the growth of their Treasury holdings, 2020 to 2022) or 'The government of Japan' (the TIC table in F10 has it). Drop the households sentence from the other context."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'That new debt' reads as the debt of these three laws, which nobody can trace to a buyer; the source counts all new federal debt. 'The closings' is never explained in this stem. Three sums, three months and a five-word title come before the question, and none of them bears on it.",
+     "fix": "Open 'Congress passed three large relief laws while the pandemic kept shops closed.' End 'Who bought the most of the government's new debt over those two years?' If it still reads long, move the full title of the CARES Act to the context."
+    }
+   ]
+  },
+  "1b1f19aa0b": {
+   "verdict": "ok",
+   "blind_pick": "Far more dollars, slightly more goods. The untaught student takes 'far more dollars, far fewer goods', from the empty shelves. The best question in the unit: each half can be wrong alone, and no half stands out.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Just before the closings' points at something this stem never mentions; 'As many dollars' makes the reader ask 'as many as what?'. The first half can be reasoned out from the climb in prices, but the second is recall, so the card has to teach it.",
+     "fix": "'What had changed in America between early 2020, just before the pandemic, and early 2022?' Write 'The same number of dollars, and ...' in the two choices. The card must say that output was back within a year and stood a little higher by early 2022."
+    }
+   ]
+  },
+  "37827c8ed6": {
+   "verdict": "revise",
+   "blind_pick": "Pulled them down. Reached by reasoning from 'no more dollars than before' to 'less left to spend', which is the idea at work. The kind of question is right; the case is not.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "The case leaks. The stem's own buyers wanted a NEW car and settled for an old one, so a sharp student can say that they spent less on cars, not more, and had more left over. The key holds only if families spent more on cars in all, and the stem does not say so.",
+     "fix": "Use a good that people must go on buying. 'Gasoline in the United States cost 59.9 percent more in June 2022 than a year before, and most drivers still had to buy it to get to work. Had the Federal Reserve made no new money, families would have had no more dollars than before. What would the costly gasoline have done to the prices of everything else, taken together?' (F13 has the figure.) Or keep the cars and say that families spent more on cars in all, once sourced."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices are weak. 'Goods reach the shops by road' has nothing to do with the price of a used car, and 'cars and groceries do not mix' sounds like a joke. That leaves one real rival.",
+     "fix": "With gasoline the road choice becomes the strongest mistake there is: 'Pushed them up, since trucks burn gasoline too'. The others: 'Pushed them up, since other sellers would have followed'; 'Left them alone, since only gasoline was scarce'; key 'Pulled them down, since less would have been left to spend'."
+    }
+   ]
+  },
+  "bc1e8ddaac": {
+   "verdict": "revise",
+   "blind_pick": "Buying $120 billion a month. Two choices carry the $120 billion, so the answer is one of that pair; a bank that says the climb will pass is not fighting it, so it is not selling. Reached by elimination.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "The third question that turns on the Federal Reserve buying bonds with new money: b208fdb9bf keys 'new money' and its stem says that the buying had begun, and e956193c22 keys the Federal Reserve as the buyer. A player who has met either has this one. The fact sheet names the overlap itself.",
+     "fix": "Put the buying in the stem and key what the word got wrong. 'Jerome Powell said in August 2021 that the climb in prices came largely from \"a relatively narrow group of goods and services\" and was likely to prove temporary. His Federal Reserve kept its rate near zero and went on buying $120 billion of bonds a month with new money. What did prices do over the next ten months?' Key 'Most of them climbed, food and rent among them'; wrong 'Most of them fell back, food and rent among them', 'Used cars climbed on, and the rest held still', 'Used cars fell back, and the rest held still'. F13 and F18 carry it; check used cars for the same months. 'Transitory' and 'retire that word' go in the context, or in the stem if they fit."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The figure stands in two of the four choices and marks them as the live pair.",
+     "fix": "Cured by the rewrite; otherwise move the $120 billion into the stem."
+    }
+   ]
+  },
+  "ea55880e3f": {
+   "verdict": "revise",
+   "blind_pick": "Making loans costly. The Federal Reserve is a bank, and only this choice is about loans. That is knowledge of what the Federal Reserve is, so it is fair.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'Taxing back the checks' has nothing to refer to: this stem never mentions any checks, and each question is asked alone. The choice reads as a riddle and drops out.",
+     "fix": "'Raising taxes, so that families had less to spend': a real belief about how prices are cooled, and as plain as the other three."
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "The key says that the cure worked because people spent less. The rest of the unit says that new money was the cause, so the cure should touch the money; the context does so only in its last sentence.",
+     "fix": "Key 'Making loans costly, so that less new money was lent out' if the card teaches that a bank's loan makes new money; if not, move the shrinking money supply to the front of the context."
+    }
+   ]
+  },
+  "2cd2790366": {
+   "verdict": "revise",
+   "blind_pick": "How much an hour's pay would buy. Needs the idea of real pay; 'after taxes' is a strong rival, and the stem never mentions prices. Good idea, well keyed.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Measured the change a second way' means the same change, in what the average worker earned for an hour. The number of hours is not a way to measure that, and the lowest-paid are other people, so a careful reader strikes both and has two choices left.",
+     "fix": "'The same report gave a second figure, and that one had fallen by 3.6 percent. What had fallen?' All four choices then fit the stem as they stand."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'(BLS)' is given and never used.",
+     "fix": "Cut the initials."
+    }
+   ]
+  },
+  "5cd58ea72d": {
+   "verdict": "revise",
+   "blind_pick": "The savers who had lent it the money. The stem says 'owed', 'paid back' and 'would now buy less'; whoever is paid back is the lender. No economics needed.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem explains the whole mechanism and leaves only the other name for 'the one who is owed'. Lent is the opposite of owed, and no other choice is a lender. The fact sheet's own self-check says so and calls this the weakest question, yet it was handed in.",
+     "fix": "Give the surprise and ask for the mechanism. 'Two researchers at the Federal Reserve Bank of St. Louis asked who had gained and who had lost when prices jumped in 2021. The United States government, they wrote, was \"a big winner.\" Why?' Key 'The dollars it owed would now buy less'; wrong 'The dollars it had saved would now buy more', 'The bonds it had sold would now pay less interest', 'The checks it had sent would now cost it less'. Do not use 'it took in more taxes', which is also true. The context then says who lost: those who had lent."
+    },
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "The context says that American households held most of the government's debt, which contradicts the key of e956193c22 as that question now stands.",
+     "fix": "Cut the sentence, or say whose savings: 'Much of that debt was held for families by their pension funds and banks', if the source bears it."
+    }
+   ]
+  },
+  "483ee483a1": {
+   "verdict": "revise",
+   "blind_pick": "A little higher. The stem says that prices 'climbed 3.4 percent', so they went up. An untaught reader who takes the sentence at its word has it.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The mix-up is the right one to ask, but the stem undoes it: 'they climbed 3.4 percent' says in plain words that prices rose. The trap closes only when the reader meets the news's word, 'inflation', and has to know what it measures.",
+     "fix": "'Inflation in the United States stood at 9.1 percent in June 2022. By June 2023 it had fallen to 3.0 percent. How did the cost of the same basket of goods in June 2023 compare with its cost in June 2022?' Same four choices, same key. Source the June 2023 figure from the BLS."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The two years given do not meet: nothing is said of June to December 2022, so a strict reader cannot be sure. The June to June version closes the gap. 'Exactly the same' is the thinnest choice, but it is live.",
+     "fix": "As above."
+    }
+   ]
+  },
+  "5573a69f27": {
+   "verdict": "revise",
+   "blind_pick": "Newer bonds paid more. The government 'stood behind' these bonds, so doubt is out; a bond that pays 'less than promised' contradicts itself; the bank's word has no bearing on a government bond. One choice is left, and its 'discount' says 'lost value' again.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only the key makes sense of the loss. 'Paid less than promised' cannot be true of a bond that the government stands behind, and 'doubted its word' is about the bank, which does not owe on these bonds. The key is also the longest choice (71 characters; the others 67, 60 and 54) and the only one that names a discount.",
+     "fix": "Let the direction be the test, in four short choices: key 'Newer bonds now paid more interest'; wrong 'Newer bonds now paid less interest', 'The government had cut the interest on them', 'Buyers doubted that the government would pay'. Keep the discount for the context."
+    },
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "The Federal Reserve raised the rate that sank these bonds, and only the context says so. It is what ties this bank to the unit's story.",
+     "fix": "Leave it out of the stem, where it would give the key away, but open the context with it: 'The Federal Reserve had raised its rate from near zero to slow the climb in prices, so new bonds paid far more than the old.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "PILOT, 9th grade. The stance is right: both presidents are named in the same plain words, with no verdict and no motive, and the new money is told as the cause. The grade is right too, and hard in the right way. The faults are of craft.\n\nCORE. Every item is asked or stands in a stem. Who signed what is told in e956193c22 but not keyed, which is right, since the event is history's. Those who already owned houses and shares appear only in a context; that is enough. Summers and the Inflation Reduction Act are optional and left out.\n\nONE IDEA THREE TIMES. b208fdb9bf, e956193c22 and bc1e8ddaac all turn on the Federal Reserve buying bonds with new money. Keep the first two and rebuild the third on what the word 'transitory' got wrong.\n\nCOULD A 9TH GRADER WHO HAS READ THE CARD REASON IT OUT? Yes: 37827c8ed6 (once the case is mended), ea55880e3f, 2cd2790366, 483ee483a1, 5573a69f27, and 5cd58ea72d as rewritten. Half: 1b1f19aa0b (the dollars by reasoning, the goods from the card). Recall only: b208fdb9bf and e956193c22, both worth remembering. The card must teach three things plainly: output was a little higher by early 2022; a fixed number of dollars cannot lift every price at once; an old bond's payments are fixed, so it sells for less when new ones pay more.\n\nFOR THE LEAD. (1) ea55880e3f keys the same cure that the 1970s unit will key for Volcker. Let that unit key something else about Volcker (the farmers' protest, or what he had to put up with), or let this one key what the dear loans did in 2022 and 2023. (2) Keep Powell's 'We print it digitally' out of `how-new-money-is-made`.\n\nWHAT THE SPECS SHOULD CHANGE.\nRESEARCH_AUTHOR: (a) EACH QUESTION IS ASKED ALONE. In a story unit the writer has the whole story in mind and writes 'the closings' or 'the checks' in a stem that never mentioned them. Read each stem and its choices as if no other existed. (b) NEVER EXPLAIN THE MECHANISM AND THEN ASK FOR ITS OTHER HALF. Tell the event and ask for the mechanism (5cd58ea72d). (c) A MIX-UP QUESTION USES THE WORD PEOPLE MIX UP ('inflation fell'), not the plain words that clear it up ('prices climbed 3.4 percent'). (d) A MECHANISM QUESTION AT T5 NEEDS A CHOICE THAT RUNS THE OTHER WAY (newer bonds paid more, newer bonds paid less), not three unrelated causes. (e) A 'WHAT IF' CASE MUST BE CLOSED: follow the money through it and see that no sharp student can reach another answer. (f) EVERY WRONG CHOICE NEEDS A FACT THAT MAKES IT FALSE; 'I found no page' means change the choice. (g) Read each context against the wrong choices of every other question in the unit. (h) Count repeated ideas by the deed, not by the words of the key. (i) A question that the writer's own self-check calls weakest, or that fails column (c), is rewritten before it is handed in.\nJUDGE: add a stands-alone test to the clarity axis, and a check of every context against the unit's other keys. The blind sheet shows a unit's stems together, so one stem primes the next; the judge should say when a pick came from another stem."
+}

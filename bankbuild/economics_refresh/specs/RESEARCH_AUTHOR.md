@@ -104,6 +104,26 @@ is shown by what it does to a named or made-up person, never preached. The good
 use is as real as the bad. Never advice on what to buy, never a forecast, no
 company praised or blamed outside a documented story. No sums: ask what happens,
 who pays, what she should look for, never "how much".
+From the credit card pilot, for every tool:
+- KEY THE HIDDEN WORKING PART. Every tool has one thing that explains it and that few
+  people know (a card's free weeks when the bill is paid in full). "Is" asks how the
+  tool works on a purchase or a bill, not only what it is called or who gives it.
+- THE HARSHEST CHOICE IS ALWAYS THE KEY: a player learns to take it. In each "abused"
+  question at least one wrong choice is as bad for the customer as the key, or worse,
+  and one question in the unit shows a feared thing that does NOT happen, or a rule that
+  protects her.
+- A PLAN IN THE STEM IS A FOOLISH PLAN. Never ask whether a made-up person's idea is
+  wise. Ask what it does to the next purchase, the next bill or the other party.
+- ONE CUSTOMER, NOT TWO TO COMPARE: whatever is the same for both kills a wrong choice,
+  and the one difference left is the key. Offer four beliefs about how the tool works.
+- HOW DID THEY COMPARE: spread the four amounts evenly on both sides of "the same". Three
+  close together and one far off gives the far one away.
+- WORDS THAT WARN OF A TRICK ("small print", "its own terms", "private name", "plans to").
+  Say it flatly.
+- A RULE THAT HAS SINCE CHANGED may be the key only when the stem says that it was the
+  rule of that time, and the context opens with today's rule.
+- A payoff story states every assumption that it needs (the rate, the smallest payment
+  the card asks for). Work it out in Python and put the sum in facts.md.
 
 **A PERSON DID IT.** Name who acted, in the active voice: "The city council capped
 rents", never "rents were capped"; "the Federal Reserve made the money", never
@@ -152,6 +172,41 @@ where it makes the story, and key the surprising one that stood in your context.
 END of a vivid story: key what the story is about. 5. CORE NOT ASKED: go through the
 scope clause by clause. 6. ASKED BEFORE by a finished unit or another bank.
 
+**What the pilot's judge sent back** (2026-12-25; 14 of the first 30):
+- THE STEM SAYS IT IN OTHER WORDS. "Private plots" gave away "their crops belonged to
+  the people who grew them"; "had shared everything" gave away "let each member keep
+  what he earns". Look for synonyms and opposites of the key, not only shared words.
+- THE LIE TOLD OUTRIGHT. When the stem says that someone lied, the honest choice is no
+  question. Ask what the lie did to the bargain, or let the victim never find out.
+- THE ORDINARY CASE EXPLAINED FIRST ("a landlord with an empty home will paint it to win
+  a tenant"), with a key that only turns it round. Cut the explanation.
+- A NUMBER THAT KILLS CHOICES ("six months", "over three pairs for every person").
+- A HALF-TRUE CHOICE saved by one word ("twice the price, and climbing"). That is two
+  right answers.
+- A TERM THAT FIRST APPEARS IN THE KEY ("planners"). Show the thing in the stem first.
+- TWO SCENES IN ONE STEM, or two made-up cases to compare. One case with a yes, yes, no,
+  no set of reasons does the same work.
+- A QUOTATION THAT DOES NO WORK: if the question reads the same without it, ask what it
+  means or cut it.
+- EACH QUESTION IS ASKED ALONE. Read every stem and its choices as if no other existed:
+  "the closings" or "the checks" means nothing when this stem never told of them.
+- THE MECHANISM EXPLAINED, and only its other half asked ("it owed ... each dollar it paid
+  back would buy less. Whose loss?"). Tell the event and ask for the mechanism.
+- A MIX-UP UNDONE BY PLAIN WORDS. Ask it in the word people mix up ("inflation fell to 3
+  percent"), not in the words that clear it up ("prices climbed 3 percent").
+- A "WHAT IF" THAT LEAKS. Follow the money through the made-up case and see that no sharp
+  student can reach another answer.
+- A WRONG CHOICE WITH NO FACT TO MAKE IT FALSE. "I found no page" means change the choice.
+  Then read each context against the wrong choices of every OTHER question in the unit.
+At T5 a mechanism question has a choice that runs the other way (newer bonds paid more;
+newer bonds paid less). Count repeated ideas by the deed, not by the words of the key.
+Whatever your own self-check calls weakest is REWRITTEN before you hand the unit in.
+In a unit: ONE STORY, ONE QUESTION; no more than TWO keys of the same shape (four stories
+that all end with "each family keeps its own" are one question asked four times); when
+the scope says "what came of each", ask it of each. At T1, at most two proper names in a
+stem. The best question found was a two-by-two: "more people come, and less is baked",
+with the other three pairings as the wrong choices, so that each half can be wrong.
+
 **Context** (shown after the player answers): 1-3 sentences in this grade's words
 saying why the answer is right and what came of it, and where useful why the tempting
 wrong choice is wrong. No URLs, no "Source:", no quiz talk, no word on who disputes it.
@@ -185,8 +240,11 @@ possible tells for the judge: read each and fix any that is real.
 `## Self-check`: one table row for each question, with
 (a) what a bright 12-year-old who has never been taught any economics would guess
 from the stem and the four choices, the key covered;
-(b) which wrong choices the stem's own words rule out;
-(c) what the key has that no wrong choice has: a word it shares with the stem, a kind
+(b) write each wrong choice into the stem as a sentence, one at a time, against every
+number and clause in it, and say whether anything contradicts it ("none" for the whole
+table is the sign of a check not done);
+(c) what the key has that no wrong choice has: a word it shares with the stem, or a
+synonym or an opposite of one, a kind
 of its own, the only one that blames the government, the only thrifty one;
 (d) for each wrong choice, the real mistake or belief behind it, and why it is false
 HERE (not merely less important).

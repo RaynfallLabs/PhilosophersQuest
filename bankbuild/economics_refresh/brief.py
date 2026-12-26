@@ -62,12 +62,12 @@ company; name one only in a documented story. A figure that changes (a rate, a f
 and is never the key. No sums.
 """
 
-def neighbours(u: dict, units: list[dict]) -> list[str]:
+def neighbours(u: dict, units: list[dict], hide: tuple[str, ...] = ()) -> list[str]:
     from bankbuild.economics_refresh.overlap import pattern
     out = []
     names = u.get('names') or []
     for o in units:
-        if o['id'] == u['id']:
+        if o['id'] == u['id'] or o['id'] in hide:      # a judge never sees the keys of the units it judges
             continue
         shared = sorted({n for n in names for m in (o.get('names') or [])
                          if pattern(n).search(m) or n.lower() == m.lower()})
@@ -77,6 +77,22 @@ def neighbours(u: dict, units: list[dict]) -> list[str]:
         keys = '; '.join(q['answer'][:50] for q in qs) if qs else 'no questions yet (read its scope and not_here)'
         out.append(f"- `{o['id']}` (T{o['tier']}; {', '.join(shared[:6])}): {keys}")
     return out
+
+
+def blind_sheet(uid: str) -> str:
+    """The judge's first look: stems and choices in a mixed order, no keys."""
+    import random
+    from bankbuild.cards.common import stem_hash
+    _kind, qs = unit_questions(uid, ('draft',))
+    out = [f'# Blind sheet: {uid}', '']
+    for q in qs:
+        h = stem_hash(q['question'])
+        ch = list(q['choices'])
+        random.Random(h).shuffle(ch)
+        out += [f'## {h}', q['question'], *(f'- {c}' for c in ch), '']
+    p = BRIEFS / f'blind_{uid}.txt'
+    p.write_text('\n'.join(out), encoding='utf-8')
+    return p.relative_to(ROOT).as_posix()
 
 
 def overlap_file(ids: list[str]) -> str:
@@ -94,7 +110,7 @@ def overlap_file(ids: list[str]) -> str:
     return p.relative_to(ROOT).as_posix()
 
 
-def unit_block(u: dict, units: list[dict]) -> list[str]:
+def unit_block(u: dict, units: list[dict], hide: tuple[str, ...] = ()) -> list[str]:
     out = [f"### `{u['id']}`: {u['title']} (T{u['tier']}, {u['grade']}th grade, {u.get('shape', '')} unit, strand {u.get('strand', '')}, "
            f"target {u['target_q']} questions)",
            (f"Map lines: {', '.join(u['map_lines'])} (in `bankbuild/economics_refresh/curriculum_map.json`)."
@@ -102,7 +118,7 @@ def unit_block(u: dict, units: list[dict]) -> list[str]:
             "Map lines: none yet."),
            "Its full entry (names, strand, shape, scope, not_here, lane note, framing note, quarry) is in "
            "`bankbuild/economics_refresh/units.json`."]
-    nb = neighbours(u, units)
+    nb = neighbours(u, units, hide)
     if nb:
         out.append('Units on the same names (no question may key a fact one of these owns; a higher tier goes a '
                    'grade deeper):')
@@ -152,7 +168,9 @@ def main() -> None:
                 lines.append('')
         lines.append('## Your units')
         for i in ids:
-            lines += unit_block(by_id[i], units)
+            lines += unit_block(by_id[i], units, tuple(ids) if step == 'judge' else ())
+            if step == 'judge':
+                lines.append(f'BLIND SHEET (read it before draft.json, as the spec says): `{blind_sheet(i)}`')
             lines.append('')
         if step in ('research', 'judge', 'revise'):
             lines.append(f'What the other banks already ask about these names: `{overlap_file(ids)}` (each line carries '

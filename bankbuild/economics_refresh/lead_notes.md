@@ -35,3 +35,33 @@ older not_here line in units.json.
 - Dates the American way: "April 18, 1775". American spelling.
 - A quotation is never cut just before the words that matter.
 - Money in stems: "$2.2 trillion", with the year.
+
+## Rulings from the pilot's judge (2026-12-25)
+- `why-people-trade`: Kyle MacDonald gets ONE question (keep the snow globe, with fewer
+  names). The freed place goes to a fact of the scope not yet asked. The sandwich cost
+  about $1,500 counting his own hours, never "spent $1,500".
+- `socialism-and-communism`: at most two keys of the "each family keeps its own" shape
+  (Xiaogang and New Harmony). The private plots question is rebuilt or gives way; Degania
+  keys something other than keeping one's pay, or gives way to a question on what came of
+  SOCIALISM where it was tried (British Steel, or Britain's sold mines and phones), once
+  the fact is sourced from an opened page. One question names all three systems.
+- `when-the-price-is-held-down`: five questions on rents are one too many. Diocletian's
+  price list (death for overcharging, goods that vanished) is wanted in place of the
+  weakest rent question.
+- `the-credit-card`: the $10 question is rebuilt to KEY THE GRACE PERIOD (the judge's
+  rewrite: what the $10 does to the shoes she buys the next week); lenders' good opinion
+  belongs to T2 `your-good-name-with-lenders`. The payoff question has ONE borrower and
+  states the smallest payment ("never under $25"); the reviser works the sum out in Python.
+  The Fresno question keeps its key as the rule of those years, and its context opens with
+  today's rule.
+- `the-inflation-of-2020-to-2023`: only TWO questions turn on the Federal Reserve buying
+  bonds with new money (where the money came from, who took the new debt); the July 2021
+  one is rebuilt on what the word "transitory" got wrong. The wrong choice "American
+  families" goes, and no context may say that households held most of the debt. Basket
+  question June 2022 to June 2023, asked with the word "inflation".
+- `how-new-money-is-made` may not use Powell's "We print it digitally". The 1970s unit keys
+  something about Paul Volcker other than "made loans costly".
+
+## For the other 22 tool units, when their scopes are written
+Each scope carries a line that begins THE CORE and names the hidden working part, as the
+rest of the units do; "at least three of this list" let the writer leave out the best one.

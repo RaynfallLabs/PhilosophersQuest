@@ -1,0 +1,167 @@
+{
+ "unit": "the-credit-card",
+ "questions": {
+  "350f24d95c": {
+   "verdict": "ok",
+   "blind_pick": "The bank that gave her the card, as a loan (right). Her own checking account is a real pull. Three of the four choices say 'loan', so the question is WHO lends, which is the 8th-grade part; 'a credit card borrows' alone is T1's (`cash-cards-and-checks`).",
+   "issues": []
+  },
+  "f52f46de4d": {
+   "verdict": "revise",
+   "blind_pick": "Nothing to take back (right), from the contrast of a car with a card. That is the idea of the unit, so the reasoning is fair. The year-and-month choice fell at once.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'A card's rate is for a year, and a car loan's for a month' is dead. The question says that the bank asks more for the card debt; this choice says that it does not (8 percent a month is far more than 21 percent a year). With 'the fees of the shops', which few students will weigh, the question comes close to a choice between the two 'If he stops paying' lines.",
+     "fix": "Put in its place: 'The Federal Reserve sets both rates, and sets the card's higher'. It is a common belief, the stem's own mention of the Federal Reserve keeps it live, and it is false. The sentence on yearly rates may stay in the context."
+    },
+    {
+     "axis": "two_right",
+     "severity": "low",
+     "what": "The New York Fed gives running costs as another large cause, so 'why ... so much more' claims a little too much for one cause.",
+     "fix": "End: 'What is one reason that the bank asks so much more for the card debt?' No wrong choice may then name the bank's costs or the small size of card loans."
+    }
+   ]
+  },
+  "e697f926c8": {
+   "verdict": "revise",
+   "blind_pick": "Shoppers who paid with cash (right), read off the stem: it asks who paid for 'the card users' gains', so the other kind of shopper, and 'most shops charge everyone the same price' had already done the thinking.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem explains the answer first. 'Most shops charge everyone the same price' is the step the student should find, and 'paid with cash' is the plain opposite of 'card users'. This is the pilot's 'ordinary case explained first' fault again.",
+     "fix": "Cut that clause and ask what happened to the cash shopper, so that the first guess (nothing: he has no card) is wrong: 'Many credit cards give their owners a little back on each purchase, as money or free flights. The shops pay the card banks a slice of every card sale. Three economists at the Federal Reserve Bank of Boston worked out in 2010 what this did to a shopper who paid with cash. What did they find?' Key: 'He paid for part of the card users' gains, in higher prices'. Wrong: 'He was not touched by it, since he used no card'; 'He paid a little less, since the shop kept the whole sale'; 'He gained as well, since card sales let shops cut prices'."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two weak choices. The stem has just said that the bankers RECEIVE the slice, so they are not the ones who pay, and the airlines are there only because of the word 'flights'. Two are live: shop owners and cash shoppers.",
+     "fix": "The four effects above cure it. Do NOT offer card users who pay interest: that they pay for the rewards of others is also argued, and would be a second right answer."
+    }
+   ]
+  },
+  "d199ea7294": {
+   "verdict": "ok",
+   "blind_pick": "The one who paid his whole bill (right), because a question about a 'private name' must have a surprise in it. An untaught student who knows the everyday word takes 'stopped paying'. A dinner-table answer, and the best in the unit.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Private name' warns the reader that the everyday meaning is not the one wanted, which weakens the best wrong choice. A student who has never met the word 'deadbeat' loses the joke.",
+     "fix": "'People in the credit card business have long called one kind of customer a 'deadbeat.' The television program Frontline reported it in 2004. Which customer did they mean?' (Check 'long'; without a source, 'have called'.) Let the context give the everyday meaning."
+    },
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "The reason he is a deadbeat, the free weeks, stands only in the context. See the fix for the $10 question, which would key it.",
+     "fix": "No change here once that question is rebuilt."
+    }
+   ]
+  },
+  "3f5fe31b03": {
+   "verdict": "ok",
+   "blind_pick": "He need not pay while the bank looks (right), after real doubt over 'pay now and be paid back'. All four live, a real right that a careful person uses, and the one question where the kinder rule is the true one.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The question asks about the $90, and one choice answers about 'the whole bill'.",
+     "fix": "End: 'What does the law let him do?' with 'Leave the $90 unpaid while the bank looks into it'; 'Hold back the whole bill until it is settled'; 'Ask for the $90 back, once he has paid it'; 'Nothing with the bank, which had no part in the sale'. Or leave it."
+    }
+   ]
+  },
+  "96217ca01c": {
+   "verdict": "revise",
+   "blind_pick": "Costs interest, adds nothing (right). A quiz that says 'she plans to ...' wants to hear that the plan is foolish, and leaving a bill unpaid sounds foolish to anyone. No idea of the unit was needed.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the thrifty, sensible choice, and the only one with 'nothing' in it. The myth pulls an adult who has heard it; a 13-year-old has not.",
+     "fix": "Keep Priya and her $10, and ask what it does to the NEXT thing she buys, which hardly anyone guesses: 'Priya pays her whole card bill each month, so her card costs her no interest. Then she hears that a small debt looks good to lenders, and she leaves $10 of a bill unpaid. The next week she buys shoes with the card. What does the $10 do to the cost of the shoes?' Key: 'They cost interest from the day she buys them'. Wrong: 'Nothing, for interest falls on the $10 alone'; 'Nothing, if she pays for the shoes in full'; 'They cost a late fee, since her last bill was late'. The context: 'A bill paid in full has free weeks ... The debt does not look good to lenders either; bills paid on time do.' (Facts F13, F14, F20; `side` becomes 'is'.) If the good name must stay the key, use a two-by-two: costs her interest or costs her nothing, builds her good name or does not."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "The grace period is on the scope's list of what a card is, and lead_notes gives it to this unit, but no question keys it: it appears only in two contexts. Lenders' good opinion, which this one keys, belongs to T2 `your-good-name-with-lenders`.",
+     "fix": "The same rewrite keys the grace period and leaves the myth in the stem."
+    }
+   ]
+  },
+  "e8020f9fd7": {
+   "verdict": "revise",
+   "blind_pick": "Tess's payments got smaller (right), by elimination. Each other choice invents a difference between the two cards, and the stem has said that they are alike.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem rules out the wrong choices: 'at 20 percent a year' for both kills the lower rate, 'the same kind of card' kills daily against monthly interest and makes the fee unlikely. The one difference it gives (a fixed $133 against 'the minimum') is the key. The self-check writes 'none' here.",
+     "fix": "One borrower, and four beliefs about the minimum itself: 'Tess owes $5,000 on a card that charges 20 percent a year, and she buys nothing more with it. Her first bill asks for a minimum of $133. She pays the minimum every month, always on time, and needs almost nineteen years to clear the debt. With $133 every month she would have needed about five. Why does the minimum take so long?' Key: 'It gets smaller as the debt does'. Wrong: 'It brings a fee for the part left unpaid'; 'It leaves the interest out until the end'; 'It makes the bank raise her rate'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Two made-up people to hold side by side, with five numbers. The spec's list of the pilot's faults names this one.",
+     "fix": "Cured by the rewrite. The 'almost nineteen' holds only with a floor of $25 on the minimum (I get 226 months; with $35, 193), so the context must give the floor."
+    }
+   ]
+  },
+  "6f905cd735": {
+   "verdict": "ok",
+   "blind_pick": "All he had owed, back to the first day (right), against a strong pull from the $50 alone. The idea is needed. The model for an 'abused' question: the seller's own words, a careful buyer, and a loss that no one sees coming.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Interest on all he had owed' takes a second reading.",
+     "fix": "'Interest on the whole debt, back to the first day', if the fact-checker agrees that it does not overstate (it is figured on what was owed each month). Otherwise leave it."
+    }
+   ]
+  },
+  "05edfa9fa1": {
+   "verdict": "revise",
+   "blind_pick": "Twice as high (right), because it was the only big number, and nobody publishes a study to say 'about the same'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Three choices sit within a tenth of each other and the key stands far off, so the odd one out is the answer. 'To allow for interest' is also the only reason given among four plain comparisons.",
+     "fix": "Make the set even, all four with the same words: 'They were about half as high, on average'; 'They were about the same, on average'; 'They were about a tenth higher, on average'; 'They were about twice as high, on average'. The half then matches the double, and a student who thinks that bidders fear the bill has somewhere to go."
+    }
+   ]
+  },
+  "ffddcaa721": {
+   "verdict": "revise",
+   "blind_pick": "The person named on the card (right), from 'By the bank's own printed terms': small print is written for the one who prints it.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The bank's own printed terms' points away from the bank, and the stem has piled up the unfairness (not asked for, stolen from the mailbox), so the unfair answer is expected. The words are needed for the truth of the key, but not in that place or with 'own'.",
+     "fix": "'Bank of America mailed about 60,000 credit cards to people in Fresno, California, in September 1958, though they had not asked for them. It sent more across the state, and thieves learned which days to empty the mailboxes. The printed terms of those years said who owed the money after a thief went shopping. Who was it?'"
+    },
+    {
+     "axis": "tool",
+     "severity": "low",
+     "what": "The key was the rule of that day and is false now. A student who keeps only the answer will think that he must pay for a thief's shopping.",
+     "fix": "'Of those years' in the stem, and a context that begins with today's rule: 'That is no longer so. In 1970 Congress ...'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "No real belief stands behind the insurance company.",
+     "fix": "'The bank and the person named on the card, half each', which is what many would think fair, and which gives the key a near rival."
+    },
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "'More cards went out across the state' leaves out who sent them.",
+     "fix": "'It sent more across the state' (in the rewrite)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Blind: 10 of 10 right, but only four by an idea of the unit (boots, car loan, skateboard, bicycle). The deadbeat came from expecting a surprise, and the other five from the stem's words, elimination, good sense or an odd one out. THE UNIT: a sound base with no wrong key. All three sides are there and the tags fit. No preaching, no product praised, no sum asked, and each figure that changes carries its year. The bicycle, the skateboard and the deadbeat are the standard for the tool units to come. NOT ASKED: the grace period, which is this unit's to key (swap it for the good name in the $10 question). The cash advance is the best fact left over. A spare, if a rewrite fails: 'Rosa pays her whole card bill every month and has never paid interest. In May she uses the card to take $200 from a cash machine, and again she pays the whole bill on time. Why is there interest on it?' (cash taken on a card has no free weeks). The card must teach the credit limit, late fees, interest on interest and today's rule on a stolen card. A PATTERN: on the 'abused' side the customer always loses, and loses the most: the bicycle, the tickets, the thief, and the $10 plan as well. A player will learn to take the harshest choice. Only the skateboard goes the other way. FOR THE WRITER: the fact-checker has corrections to the contexts of the skateboard, the minimum and the bicycle; make them in the same pass. WHAT THE SPECS SHOULD CHANGE FOR THE OTHER 22 TOOL UNITS: (1) Give each tool scope a line that begins THE CORE. This one says 'at least three' of a list, so the writer could leave out the grace period and still meet it. (2) THE HARSHEST CHOICE IS THE KEY: name it as a tell. At least one wrong choice in each 'abused' question should be as bad for the customer as the key, or worse, and one question in the unit should show a feared thing that does not happen. (3) A PLAN IN THE STEM IS A FOOLISH PLAN: do not ask whether a made-up person's idea is wise. Ask what it does to the next purchase, the next bill or the other party, or use a two-by-two. (4) TWO CUSTOMERS COMPARED: whatever the stem says is the same for both kills a wrong choice, and the one difference left is the key. Use one customer and four beliefs about how the tool works. (5) HOW DID THEY COMPARE: spread the four amounts evenly, with a twin for the key on the other side. (6) SMALL PRINT, 'own terms', 'private name', 'plans to': words that warn of a trick. State them flatly. (7) A RULE THAT HAS SINCE CHANGED may be the key only if the stem says that it was the rule of that time and the context opens with today's. (8) 'Is' must ask how the tool works on a purchase or a bill, not only who or what it is called; every tool has one hidden working part (here the free weeks), and it must be keyed. (9) The self-check's column (b) still says 'none' in all ten rows (three add a remark), though the spec calls that the sign of a check not done. Make the writer copy the clause that each wrong choice was tested against, and let the gate fail a table where every row says 'none'."
+}

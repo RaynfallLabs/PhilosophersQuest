@@ -1,0 +1,398 @@
+{
+ "unit": "socialism-and-communism",
+ "questions": {
+  "320125798a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: nobody is in charge of London's bread; each bakery bakes what it hopes to sell",
+     "result": "ok",
+     "source": "https://www.perlego.com/book/734838/the-company-of-strangers-pdf",
+     "note": "The book's own answer is 'nobody is in charge'."
+    },
+    {
+     "claim": "The official directed bread production in St. Petersburg, asked who is in charge of the supply of bread to the population of London, and wanted to learn how a market works",
+     "result": "ok",
+     "source": "https://www.perlego.com/book/734838/the-company-of-strangers-pdf",
+     "note": ""
+    },
+    {
+     "claim": "When: 'about two years after the Soviet Union broke up'",
+     "result": "uncertain",
+     "source": "https://rightontheleftcoast.blogspot.com/2015/02/which-do-you-trust-to-better-run.html?m=1",
+     "note": "The book says about two years after the break-up. In a 2015 comment Seabright himself put it 'around 1991 or 1992', which is not two years after December 1991. Fix that holds either way: 'soon after the Soviet Union broke up'."
+    },
+    {
+     "claim": "Wrong: the bakeries met and agreed on shares",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/written_answers/1996/jul/08/flour-supplies",
+     "note": "No source found for an agreed sharing-out of London's bread in the early 1990s; searched for a bakers' cartel and found only the 1959 price case."
+    },
+    {
+     "claim": "Wrong: the Lord Mayor or the farm minister gave out bread or flour",
+     "result": "ok",
+     "source": "https://www.perlego.com/book/734838/the-company-of-strangers-pdf",
+     "note": "Contradicted by 'nobody is in charge'."
+    }
+   ]
+  },
+  "b88dd458fa": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the state owned the mines from January 1, 1947",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/National_Coal_Board",
+     "note": "They vested in the National Coal Board, a state-owned corporation. 'The government in London' is a fair grade 6 simplification."
+    },
+    {
+     "claim": "Clement Attlee 'had steered a new law through Parliament'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Coal_Industry_Nationalisation_Act_1946",
+     "note": "Attlee was prime minister, but other men steered the bill. Emanuel Shinwell, Minister of Fuel and Power, introduced it (presented December 19, 1945: https://api.parliament.uk/historic-hansard/commons/1945/dec/19/bill-presented), and Hugh Gaitskell helped steer it through the Commons (https://en.wikipedia.org/wiki/Hugh_Gaitskell). Fix: 'The government of Clement Attlee, the prime minister, had passed a new law, and notices went up at the pits.'"
+    },
+    {
+     "claim": "Flags flew at the pits; notices said the colliery was now managed by the National Coal Board 'on behalf of the people'",
+     "result": "ok",
+     "source": "https://ncm.org.uk/?p=13281",
+     "note": "Same wording at https://en.wikipedia.org/wiki/National_Coal_Board."
+    },
+    {
+     "claim": "Wrong: the miners, the town, or the old company owned it",
+     "result": "ok",
+     "source": "https://ncm.org.uk/?p=13281",
+     "note": "The owners were bought out by compulsory purchase; ownership passed to the nation, not to the miners or the towns."
+    },
+    {
+     "claim": "Context: same pit, same jobs, same managers",
+     "result": "ok",
+     "source": "https://ncm.org.uk/?p=13281",
+     "note": "'did the same job, at the same pit, under the same management'."
+    },
+    {
+     "claim": "Context: Attlee's aim was the whole country's good and not the owners'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clement_Attlee",
+     "note": "'public ownership to prioritize communal welfare over private profit'."
+    }
+   ]
+  },
+  "18bc0213dd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: government owns the big industries, small shops stay private = socialism",
+     "result": "ok",
+     "source": "https://history.com/articles/socialism-communism-differences",
+     "note": "Under socialism individuals can still own property, and the chief means of production are owned in common. Britain after 1945 (about 20 percent of the economy taken) fits: https://grokipedia.com/page/Clement_Attlee"
+    },
+    {
+     "claim": "Wrong: communism",
+     "result": "ok",
+     "source": "https://history.com/articles/socialism-communism-differences",
+     "note": "By definition it leaves no private ownership of the means of production, so not the baker's shop."
+    },
+    {
+     "claim": "Wrong: free enterprise; democracy",
+     "result": "ok",
+     "source": "https://history.com/articles/socialism-communism-differences",
+     "note": "The state owns the big industries; the stem says nothing of how leaders are chosen."
+    }
+   ]
+  },
+  "0cb13f0e84": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: most were food shops, snack bars and repair shops",
+     "result": "ok",
+     "source": "https://thecubaneconomy.com/articles/2018/05/1968-a-decisive-turning-point-in-the-cuban-revolution/",
+     "note": "Mesa-Lago: food stores 31%, services such as shoe and auto repair 26%, restaurants and snack shops 21%, together 78%. Wikipedia's 'Revolutionary Offensive' breaks a different total down another way."
+    },
+    {
+     "claim": "March 13, 1968 speech; 55,636 taken within sixteen days",
+     "result": "ok",
+     "source": "https://thecubaneconomy.com/articles/2018/05/1968-a-decisive-turning-point-in-the-cuban-revolution/",
+     "note": "Date: https://en.wikipedia.org/wiki/Revolutionary_Offensive. The count is the official press's; others say about 58,000."
+    },
+    {
+     "claim": "Banks and sugar mills taken in 1960",
+     "result": "ok",
+     "source": "https://content.time.com/time/magazine/article/0,9171,871763,00.html",
+     "note": "October 1960: 382 businesses, 105 sugar mills and the banks among them (two Canadian banks were left out)."
+    },
+    {
+     "claim": "'Fidel Castro's communist government' in 1960",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Fidel_Castro",
+     "note": "Early by a year: Castro first called the revolution socialist on April 16, 1961, and himself a Marxist-Leninist on December 2, 1961. Fix: 'Fidel Castro's government took over Cuba's banks and sugar mills in 1960, and the next year he declared himself a communist.'"
+    },
+    {
+     "claim": "Wrong: small farms",
+     "result": "ok",
+     "source": "https://thecubaneconomy.com/articles/2018/05/1968-a-decisive-turning-point-in-the-cuban-revolution/",
+     "note": "Small farming was the only private activity left; about 150,000 farmers held 30% of the land."
+    },
+    {
+     "claim": "Wrong: rented houses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fidel_Castro",
+     "note": "The Urban Reform Law of October 14, 1960 had already ended private renting."
+    },
+    {
+     "claim": "Wrong: American companies",
+     "result": "ok",
+     "source": "https://www.cubanet.org/?p=61554",
+     "note": "The last American firms were taken on October 24, 1960."
+    },
+    {
+     "claim": "Context: barber shops, hot dog carts; about a third soon closed",
+     "result": "ok",
+     "source": "https://thecubaneconomy.com/articles/2018/05/1968-a-decisive-turning-point-in-the-cuban-revolution/",
+     "note": "Hot dog carts: https://scielo.org.mx/j/est/a/y3ZwpCpM8rC55ykfdDsktdJ/?lang=en"
+    }
+   ]
+  },
+  "e1ac73603e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key, first half: free buses by about 1980",
+     "result": "ok",
+     "source": "https://archive.org/stream/programmecpsu1961/programmecpsu1961_djvu.txt",
+     "note": "The plan's text: public transport (tramways, buses, trolleybuses, subways) 'will become free in the course of the second decade' (1971-80)."
+    },
+    {
+     "claim": "Key, second half: 'a free lunch for every worker' by about 1980",
+     "result": "uncertain",
+     "source": "https://archive.org/stream/programmecpsu1961/programmecpsu1961_djvu.txt",
+     "note": "The plan promised a start, not a lunch for every worker: the 'transition to free public catering (midday meals)' at enterprises and institutions, and for collective farmers at work, 'will begin in the second decade', and its closing list says 'gradual introduction'. Fix: 'Free buses, and free lunches at work'."
+    },
+    {
+     "claim": "Khrushchev, 1961: communism in twenty years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Communism_in_20_years",
+     "note": "'calculations show that in 20 years we will build mainly a communist society'."
+    },
+    {
+     "claim": "Wrong: a car for every working family",
+     "result": "ok",
+     "source": "https://archive.org/stream/programmecpsu1961/programmecpsu1961_djvu.txt",
+     "note": "The plan says only that production of motor-cars 'will be considerably extended to service the population'."
+    },
+    {
+     "claim": "Wrong: a farm for every country family; a share of the profits for factory workers",
+     "result": "ok",
+     "source": "https://archive.org/stream/programmecpsu1961/programmecpsu1961_djvu.txt",
+     "note": "No such promise found in the parts of the plan read; profit appears only as a tool of accounting."
+    },
+    {
+     "claim": "Context: rent-free homes promised; none of it came",
+     "result": "ok",
+     "source": "https://www.worldsocialism.org/spgb/socialist-standard/1988/1980s/no-1010-october-1988/gorbachev-and-end-communism/",
+     "note": "'not one of these has been realised'; people still paid for transport in 1988."
+    }
+   ]
+  },
+  "f2350e4ba5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: divide the land, a plot for each family",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Xiaogang,_Anhui",
+     "note": ""
+    },
+    {
+     "claim": "Eighteen farmers, late 1978, in secret, at night, thumbprints",
+     "result": "ok",
+     "source": "https://www.chinadaily.com.cn/china/2014-08/20/content_18454941.htm",
+     "note": "Lamplight meeting: https://www.kunc.org/npr-news/2012-01-20/the-secret-document-that-transformed-china . One account counts 20 signers from 18 households, some with seals (https://theworldofchinese.com/post/the-xiaogang-experiment); eighteen is the usual count."
+    },
+    {
+     "claim": "If one was jailed or killed, the others would raise his children",
+     "result": "ok",
+     "source": "https://www.kunc.org/npr-news/2012-01-20/the-secret-document-that-transformed-china",
+     "note": "To the age of 18."
+    },
+    {
+     "claim": "Wrong: stop sending grain to the government",
+     "result": "ok",
+     "source": "https://theworldofchinese.com/post/the-xiaogang-experiment",
+     "note": "They still had to meet the state's quota."
+    },
+    {
+     "claim": "Wrong: choose a chief by vote; leave for a city",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Xiaogang,_Anhui",
+     "note": "No account has either; they stayed and farmed."
+    },
+    {
+     "claim": "Context: same share for all before; the next harvest beat the last five together; China's rulers let it spread",
+     "result": "ok",
+     "source": "https://www.kunc.org/npr-news/2012-01-20/the-secret-document-that-transformed-china",
+     "note": "Rightly given as the farmer Yen Hongchang's own claim."
+    }
+   ]
+  },
+  "7853501327": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the crops belonged to the growers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Agriculture_in_the_Soviet_Union",
+     "note": "'personal effort and direct retention of produce'."
+    },
+    {
+     "claim": "About 3 percent of the sown land in 1966; about two thirds of potatoes and eggs",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/slavic-review/article/private-sector-in-soviet-agriculture/F3DB87C39F65AD129B8116622E368756",
+     "note": "64 percent of potatoes, 66 percent of eggs, 'only slightly more than 3 percent' of sown land."
+    },
+    {
+     "claim": "Wrong: the richest soil on the farm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Agriculture_in_the_Soviet_Union",
+     "note": "Four searches and six pages looked for better soil or manure as the reason; none gives it. They give effort, care and keeping the produce."
+    },
+    {
+     "claim": "Wrong: growers excused from other work",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Agriculture_in_the_Soviet_Union",
+     "note": "Plot work came 'after obligatory collective work'."
+    },
+    {
+     "claim": "Wrong: the government chose what was planted",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Household_plot",
+     "note": "The household grew for its own table and sold what was over. The state capped size and livestock."
+    },
+    {
+     "claim": "Context: farm women in Russia gave more than a third of their working time",
+     "result": "ok",
+     "source": "https://soviethistory.msu.edu/1968/russian-village/russian-village-texts/personal-subsidiary-husbandry/",
+     "note": "35 percent for women in the RSFSR."
+    }
+   ]
+  },
+  "1d6a3066d6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: by January 1827 Owen was selling the town in lots to individuals",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/35687/35687-h/35687-h.htm",
+     "note": "'selling property to individuals'; the greater part of the town was in individual lots."
+    },
+    {
+     "claim": "Owen bought the town in 1825 and named it New Harmony",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Harmony,_Indiana",
+     "note": "Signed in January 1825; Grokipedia agrees."
+    },
+    {
+     "claim": "Hundreds came; they grumbled over workers and non-workers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Harmony,_Indiana",
+     "note": "Seven to eight hundred by April 1825; 'inequity in credits between workers and non-workers'."
+    },
+    {
+     "claim": "Wrong: a college, a move West, or a sale back to the church",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Harmony,_Indiana",
+     "note": "None appears in the sources; the property went to private use and to his sons."
+    },
+    {
+     "claim": "Context: painted signs; over in about two years",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/35687/35687-h/35687-h.htm",
+     "note": "Judged a failure by March 1827."
+    },
+    {
+     "claim": "Context: Robert Dale Owen on paying everyone alike",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Harmony,_Indiana",
+     "note": "A fair paraphrase; no quotation marks are used."
+    }
+   ]
+  },
+  "54b9fec67c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the shoes made were not the shoes people wanted",
+     "result": "ok",
+     "source": "https://www.econlib.org/archives/2009/09/soviet_shoes.html",
+     "note": "Shane: comfort, fit, design and size mix were out of step with what people wanted."
+    },
+    {
+     "claim": "'over three pairs for each person' from 800 million pairs",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/1989_Soviet_census",
+     "note": "The sum fails: 800 million / 286.7 million people (1989 census) = 2.8 pairs. The slip is in Shane's own book. Fix: 'nearly three pairs for each person'."
+    },
+    {
+     "claim": "'more than any other country' in the late 1980s",
+     "result": "error",
+     "source": "https://satra.com/bulletin/article.php?id=1856",
+     "note": "Shane says so, but SATRA, the shoe trade's research body, puts the Soviet Union first in 1980 and China first by 1985 and ever since (read in the search extracts; the page itself opened without its text). Fix: drop the claim, or use Shane's other comparison, 'about three times as many as the United States'. Whole sentence: 'The Soviet Union made about 800 million pairs a year, nearly three for each person.'"
+    },
+    {
+     "claim": "Shane was a reporter in Moscow in the late 1980s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scott_Shane",
+     "note": "Baltimore Sun, 1988 to 1991."
+    },
+    {
+     "claim": "Wrong: sold abroad; taken by the army; one pair a year by law",
+     "result": "ok",
+     "source": "https://www.econlib.org/archives/2009/09/soviet_shoes.html",
+     "note": "Shane found no 'absolute shortage' of shoes; no source found for any of the three."
+    },
+    {
+     "claim": "Context: lines of hours for the odd pair that fit, often from abroad",
+     "result": "ok",
+     "source": "https://www.econlib.org/archives/2009/09/soviet_shoes.html",
+     "note": ""
+    }
+   ]
+  },
+  "729044ab5f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: members keep what they earn",
+     "result": "ok",
+     "source": "https://mg.co.za/article/2007-02-20-israels-oldest-kibbutz-votes-for-privatisation/",
+     "note": "Varied salaries, which they are allowed to keep, less a tax to the village (the context says so)."
+    },
+    {
+     "claim": "1910; 320 members; 85 percent; 2007",
+     "result": "ok",
+     "source": "https://mg.co.za/article/2007-02-20-israels-oldest-kibbutz-votes-for-privatisation/",
+     "note": "Some sources give first beginnings in 1909; 1910 is the usual year."
+    },
+    {
+     "claim": "Before: one account, and an allowance by need",
+     "result": "ok",
+     "source": "https://mg.co.za/article/2007-02-20-israels-oldest-kibbutz-votes-for-privatisation/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: sell the land; the same sum for each; the government to run the farm",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Degania_Alef",
+     "note": "None was chosen; pay became unequal and the village went on."
+    },
+    {
+     "claim": "Context: a tax to help the poorest members",
+     "result": "ok",
+     "source": "https://mg.co.za/article/2007-02-20-israels-oldest-kibbutz-votes-for-privatisation/",
+     "note": "'a progressive income tax into the kibbutz'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Five questions need a small fix; the fixes leave every key's idea standing. facts.md F26 repeats Shane's figures (largest producer, more than three pairs each) and F13's paraphrase of the meals promise drops 'will begin'; the card should not use either as written."
+}

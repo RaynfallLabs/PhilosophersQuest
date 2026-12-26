@@ -1,0 +1,475 @@
+{
+ "unit": "the-inflation-of-2020-to-2023",
+ "questions": {
+  "b208fdb9bf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: asked 'Where does it come from? Do you just print it?' Powell answered 'We print it digitally ... we have the ability to create money digitally'",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/full-transcript-fed-chair-jerome-powell-60-minutes-interview-economic-recovery-from-coronavirus-pandemic/"
+    },
+    {
+     "claim": "Scott Pelley of 60 Minutes asked Powell that May (interview May 13, 2020; aired May 17)",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/full-transcript-fed-chair-jerome-powell-60-minutes-interview-economic-recovery-from-coronavirus-pandemic/"
+    },
+    {
+     "claim": "Context quotation: buying bonds this way 'actually increases the money supply'",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/full-transcript-fed-chair-jerome-powell-60-minutes-interview-economic-recovery-from-coronavirus-pandemic/",
+     "note": "Exact: 'And we do that by buying Treasury Bills or bonds for other government guaranteed securities. And that actually increases the money supply.'"
+    },
+    {
+     "claim": "Wrong choice 'new paper money, printed by the Treasury'",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/full-transcript-fed-chair-jerome-powell-60-minutes-interview-economic-recovery-from-coronavirus-pandemic/",
+     "note": "Wrong for the money that bought the bonds. Powell went on, 'We also print actual currency and we distribute that through the Federal Reserve banks,' but as a separate thing; the choice stays wrong because the stem asks where the bond money came from."
+    },
+    {
+     "claim": "Wrong choices 'a loan from the largest banks' and 'tax money': the Fed paid 'mostly through the creation of reserves'",
+     "result": "ok",
+     "source": "https://www.richmondfed.org/publications/research/econ_focus/2022/q3_federal_reserve"
+    },
+    {
+     "claim": "March 15, 2020: rate cut to 0 to 1/4 percent; at least $500 billion of Treasuries and at least $200 billion of mortgage bonds (500 + 200 = 700)",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm"
+    },
+    {
+     "claim": "States closed shops and sent workers home in March 2020 (first state stay-at-home order: California, March 19)",
+     "result": "ok",
+     "source": "https://www.cdc.gov/mmwr/volumes/69/wr/mm6935a2.htm",
+     "note": "Read through the search tool's report only."
+    },
+    {
+     "claim": "Holdings grew from about $4.2 trillion to about $8.9 trillion by February 2022",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/monetarypolicy/2022-02-mpr-part2.htm",
+     "note": "FRED WALCL: $4,159 billion on February 26, 2020; $8,928 billion on February 23, 2022."
+    }
+   ]
+  },
+  "e956193c22": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Federal Reserve took the most of the new debt",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/TREAST.txt",
+     "note": "Worked out again on matching dates: its Treasuries rose from $2,474.1 billion (February 26, 2020) to $5,741.8 billion (February 23, 2022), up $3,268 billion, against $6,254 billion of new debt held by the public: 52 percent. The St. Louis Fed says of the year to September 2020, 'the biggest buyer of federal debt was the Fed, which acquired $2.3 trillion' (https://www.stlouisfed.org/on-the-economy/2020/december/financing-response-covid19)."
+    },
+    {
+     "claim": "Context: 'In the two years after February 2020 the government's debt to the public grew by about $6.7 trillion'",
+     "result": "error",
+     "source": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:in:(2019-12-31,2020-02-28,2020-03-31,2022-02-28,2022-03-31)",
+     "note": "WRONG FIGURE. The $6.7 trillion runs from the end of December 2019 to the end of March 2022, 27 months, not from February 2020. Treasury's Debt to the Penny, debt held by the public: $17,413.0 billion on February 28, 2020; $23,776.6 billion on February 28, 2022: up $6,364 billion. (To March 31, 2022: $23,879.8 billion, up $6,467 billion. From December 31, 2019, $17,170.4 billion, to March 31, 2022: up $6,709 billion.) FIX: 'grew by about $6.4 trillion, and the Federal Reserve's own holdings of it grew by about $3.3 trillion, or half.' Facts F9's '49 percent' should become about 51 to 52 percent."
+    },
+    {
+     "claim": "Context: the Fed's holdings of the debt grew by about $3.3 trillion",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/TREAST.txt",
+     "note": "$3,268 billion to February 23, 2022; $3,286 billion to March 30, 2022. Either way $3.3 trillion."
+    },
+    {
+     "claim": "Stem: 'a second law, of about $900 billion, that December'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Consolidated_Appropriations_Act,_2021",
+     "note": "The law signed on December 27, 2020 was a $2.3 trillion law: about $900 billion of relief joined to $1.4 trillion of ordinary yearly spending. $900 billion is the relief in it, not the size of the law. FIX: 'and another, with about $900 billion of relief, that December.'"
+    },
+    {
+     "claim": "Stem: 'Congress passed three large relief laws'",
+     "result": "uncertain",
+     "source": "https://www.gao.gov/products/gao-21-551",
+     "note": "The GAO counts six relief laws by May 31, 2021. One that the stem leaves out was large as well: Public Law 116-139, approved April 24, 2020, about $483 billion added from its text (https://www.govinfo.gov/content/pkg/PLAW-116publ139/html/PLAW-116publ139.htm). So the December law was also not the 'second'. The three named ARE the three largest, and the three that sent checks. FIX for the stem: 'Congress passed six relief laws to help people through the closings, and the three largest sent checks to most households. President Trump signed the Coronavirus Aid, Relief, and Economic Security (CARES) Act, of about $2.2 trillion, in March 2020 and another, with about $900 billion of relief, that December. President Biden signed the American Rescue Plan, of about $1.9 trillion, in March 2021. The government borrowed to pay for them. Who bought the most of that new debt?'"
+    },
+    {
+     "claim": "President Trump signed the CARES Act on March 27, 2020",
+     "result": "ok",
+     "source": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-signing-h-r-748-cares-act/"
+    },
+    {
+     "claim": "CARES Act about $2.2 trillion",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/CARES_Act",
+     "note": "Grokipedia gives the same. In the signing transcript the president says '$2.2 billion' by a slip and '$6.2 trillion' with the Fed's lending counted in; $2.2 trillion is the usual size of the law."
+    },
+    {
+     "claim": "President Trump signed the December law (statement of December 27, 2020: 'I am signing this bill')",
+     "result": "ok",
+     "source": "https://trumpwhitehouse.archives.gov/briefings-statements/statement-from-the-president-122720/"
+    },
+    {
+     "claim": "President Biden signed the American Rescue Plan on March 11, 2021",
+     "result": "ok",
+     "source": "https://bidenwhitehouse.archives.gov/briefing-room/legislation/2021/03/11/bill-signing-h-r-1319/",
+     "note": "The page says 'the President'; Wikipedia names him and gives the size, about $1.9 trillion (https://en.wikipedia.org/wiki/American_Rescue_Plan_Act_of_2021)."
+    },
+    {
+     "claim": "Each of the three laws sent checks to most households",
+     "result": "ok",
+     "source": "https://www.gao.gov/products/gao-22-106044",
+     "note": "The GAO names the three laws, public laws 116-136, 116-260 and 117-2, and about 165 million Americans paid. Third round: 163.5 million payments by June 3, 2021 (https://home.treasury.gov/news/press-releases/jy0248)."
+    },
+    {
+     "claim": "Wrong choice China: its holdings fell, $1,092.3 billion (February 2020) to $1,028.7 billion (February 2022); 'a little less at the end than at the start'",
+     "result": "ok",
+     "source": "https://ticdata.treasury.gov/Publish/mfhhis01.txt",
+     "note": "Down 5.8 percent; $1,013.2 billion in March 2022."
+    },
+    {
+     "claim": "Wrong choice the Social Security fund: about $2.9 trillion before and after",
+     "result": "ok",
+     "source": "https://www.ssa.gov/news/en/press/releases/2022-06-02.html",
+     "note": "$2.897 trillion at the end of 2019, $2.908 trillion in 2020, $2.852 trillion in 2021. Read through the search tool's report; ssa.gov refuses the fetch."
+    },
+    {
+     "claim": "Wrong choice American families: households' own Treasuries fell from $1,394 billion (end of 2019) to $473 billion (first quarter of 2022)",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/HNOTSAQ027S.txt",
+     "note": "Wrong even if funds and banks are counted as families' money: foreigners took $378 billion (TIC), so every American buyer but the Fed took about $2.7 trillion together, less than the Fed's $3.3 trillion."
+    },
+    {
+     "claim": "Context: 'under both presidents a good part of the spending was paid for with new dollars'",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/TREAST.txt",
+     "note": "Worked out: February 26, 2020 to January 20, 2021 the Fed took 53 percent of the new debt; January 20, 2021 to March 30, 2022, 48 percent."
+    }
+   ]
+  },
+  "1b1f19aa0b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Prices rose 9.1 percent in the 12 months to June 2022, the largest 12-month rise since the period ending November 1981",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/cpi_07132022.htm",
+     "note": "The 9.1 percent holds only for June 2021 to June 2022 (index 271.696 to 296.311, up 9.06 percent)."
+    },
+    {
+     "claim": "Key, dollars: M2 rose from $15,492.8 billion (February 2020) to $21,770.7 billion (March 2022)",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL.txt",
+     "note": "Up 40.5 percent: 'about two-fifths' is right for these two months; to February 2022, 40.1 percent."
+    },
+    {
+     "claim": "Key, goods: output in early 2022 was slightly higher than in early 2020",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/GDPC1.txt",
+     "note": "First quarter of 2022 against the last quarter of 2019: up 4.6 percent; against the first quarter of 2020: up 6.0 percent. 'About a twentieth' fits the first and is fair for the second."
+    },
+    {
+     "claim": "Wrong choices: 'far fewer goods' and 'as many dollars' are both false on these dates",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/GDPC1.txt"
+    },
+    {
+     "claim": "Output fell hard in the spring of 2020 but was back within a year",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/GDPC1.txt",
+     "note": "$20,985 billion (last quarter of 2019), $19,078 billion (April to June 2020), $21,107 billion (January to March 2021). True counted from the spring of 2020."
+    }
+   ]
+  },
+  "37827c8ed6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Used cars cost 45 percent more in June 2021 than a year before (BLS: 45.2 percent, the largest 12-month change ever reported for that index)",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/cpi_07132021.htm",
+     "note": "Holds only for the 12 months to June 2021; by June 2022 the 12-month rise was 7.1 percent."
+    },
+    {
+     "claim": "Carmakers ran short of chips in 2021, and buyers without a new car bid for used ones",
+     "result": "ok",
+     "source": "https://www.clevelandfed.org/publications/economic-commentary/2021/ec-202117-semiconductor-shortages-vehicle-production-prices",
+     "note": "The paper shows the lost production and cites reports that 'the shortage of new cars is boosting used-car and rental-car prices.'"
+    },
+    {
+     "claim": "Key: with no more dollars, more spent on cars leaves less for the rest, so other prices fall",
+     "result": "ok",
+     "source": "https://aier.org/article/how-much-can-the-supply-chain-explain-the-rise-of-inflation/",
+     "note": "Cachanosky, December 15, 2021: 'the price of cars would go up, and the price of other goods would go down.'"
+    },
+    {
+     "claim": "Wrong choices: the other three do not follow when the number of dollars is fixed",
+     "result": "ok",
+     "source": "https://aier.org/article/how-much-can-the-supply-chain-explain-the-rise-of-inflation/",
+     "note": "'What we have is a change in relative prices, not a change in the general price level.'"
+    },
+    {
+     "claim": "Context: food, rent and gasoline were all climbing together by 2022",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/cpi_07132022.htm",
+     "note": "12 months to June 2022: food 10.4 percent, rent 5.8, gasoline 59.9."
+    }
+   ]
+  },
+  "bc1e8ddaac": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Federal Reserve's statement of July 28, 2021: 'Inflation has risen, largely reflecting transitory factors'",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm"
+    },
+    {
+     "claim": "Powell to senators in November 2021: 'It's probably a good time to retire that word'",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/CHRG-117shrg52248/html/CHRG-117shrg52248.htm",
+     "note": "Senate Banking Committee, November 30, 2021, in answer to Senator Toomey. The official record prints 'I think it is probably a good time to retire that word and try to explain more clearly what we mean'; Roll Call prints 'It's probably'. The same words but for the contraction."
+    },
+    {
+     "claim": "Key: at least $80 billion of Treasuries and $40 billion of mortgage bonds a month (80 + 40 = 120), that summer",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm",
+     "note": "Net purchases of $120 billion a month 'from July through October' 2021: https://www.federalreserve.gov/monetarypolicy/2022-02-mpr-part2.htm"
+    },
+    {
+     "claim": "Wrong choices: not raising (first rise March 2022), not selling, not below zero (range held at 0 to 1/4 percent)",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    },
+    {
+     "claim": "Context: bought at that pace until November 2021",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm"
+    },
+    {
+     "claim": "Context: the buying ended in March 2022, when the first rise came",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2023/may/the-rise-and-fall-of-m2"
+    },
+    {
+     "claim": "Context: by then prices had been climbing fast for about a year",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "12-month rise: 2.6 percent in March 2021, 4.2 in April 2021, 8.5 in March 2022."
+    }
+   ]
+  },
+  "ea55880e3f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Powell, August 26, 2022: '... they will also bring some pain to households and businesses'",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/speech/powell20220826a.htm"
+    },
+    {
+     "claim": "Key: the Fed was raising rates, which makes loans costlier and slows spending",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/speech/powell20220826a.htm",
+     "note": "Same speech: 'higher interest rates, slower growth, and softer labor market conditions will bring down inflation.'"
+    },
+    {
+     "claim": "Wrong choices: no cap on pay or prices and no tax to take back the checks; the Fed's tools were its rate and its bonds",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+     "note": "The page lists what the Fed did that year, its rate rises; no page I opened reports a cap on pay or prices or a tax to take the checks back. A negative, so no page states it outright."
+    },
+    {
+     "claim": "Eleven rises, from 0 to 0.25 percent in March 2022 to 5.25 to 5.50 percent in July 2023",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+     "note": "Seven in 2022, four in 2023. The range first reached 5 percent in May 2023; July 2023 is the last rise, so the sentence is true."
+    },
+    {
+     "claim": "House loan: under 3 percent in January 2021 (2.65 to 2.79), nearly 8 percent in October 2023 (7.79 on October 26)",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/MORTGAGE30US.txt",
+     "note": "Average 30-year fixed rate. The 7.79 percent is that one week, the highest of the autumn weeks read (September to December 2023)."
+    },
+    {
+     "claim": "The Fed let its holdings of bonds shrink (from June 1, 2022)",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504b.htm"
+    },
+    {
+     "claim": "By the end of 2022 the money supply was smaller than a year before, the first time in records from 1959",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2023/may/the-rise-and-fall-of-m2",
+     "note": "FRED M2: December 2022 is 1.0 percent below December 2021. True from December only; November 2022 was still 0.3 percent above."
+    }
+   ]
+  },
+  "2cd2790366": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Hourly pay up 5.1 percent, June 2021 to June 2022 ($30.52 to $32.08), all employees in private nonfarm business",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/realer_07132022.htm",
+     "note": "Worked out: 5.11 percent."
+    },
+    {
+     "claim": "Key: 'Real average hourly earnings decreased 3.6 percent, seasonally adjusted, from June 2021 to June 2022'",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/realer_07132022.htm",
+     "note": "Holds as first published for June 2022; the BLS's later table, after revision, gives 3.2 percent. The stem ties it to that report, so it stands."
+    },
+    {
+     "claim": "Wrong choice hours: the average workweek fell 0.9 percent, not 3.6",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/realer_07132022.htm"
+    },
+    {
+     "claim": "Wrong choices after-tax pay and the lowest-paid: the report measures neither",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/realer_07132022.htm"
+    },
+    {
+     "claim": "Context: real hourly pay was below the year before in every month from April 2021 to April 2023",
+     "result": "ok",
+     "source": "https://www.bls.gov/opub/ted/2023/real-average-hourly-earnings-up-1-2-percent-from-june-2022-to-june-2023.htm",
+     "note": "True for all private employees, the group in the stem: -3.4 percent (April 2021) to -0.5 (April 2023), then +0.2 in May 2023. It is NOT true of the BLS's narrower group, production and nonsupervisory workers (+0.1 in September 2021, +0.6 in March 2023). Do not widen the wording."
+    },
+    {
+     "claim": "Context: prices had climbed 9.1 percent, so the bigger pay bought less",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/cpi_07132022.htm",
+     "note": "1.051 / 1.091 is 3.7 percent less; the BLS, with seasonally adjusted prices, prints 3.6."
+    }
+   ]
+  },
+  "5cd58ea72d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Two researchers at the St. Louis Fed (Yu-Ting Chiang and Jesse LaBelle, March 2, 2022) wrote that the government was 'a big winner'",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2022/mar/how-much-are-we-taxed-surprise-inflation",
+     "note": "'... with the large surprise increase in inflation in 2021, the U.S. government is a big winner.' Their own question was how much the government gains and loses from inflation shocks; they name the debtholders as the losers, so the stem's 'who had gained and who had lost' is a fair paraphrase."
+    },
+    {
+     "claim": "Key: the gain came from those who had lent",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2022/mar/how-much-are-we-taxed-surprise-inflation",
+     "note": "It came 'at the expense of the debtholders, who were effectively hit by a 6.5% tax on the wealth held in nominal Treasury'."
+    },
+    {
+     "claim": "Wrong choice taxpayers: surprise inflation moves wealth from the debt's holders to taxpayers",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2022/aug/inflation-real-value-debt-double-edged-sword"
+    },
+    {
+     "claim": "Wrong choices shops and families who owe for a house: inflation 'benefits nominal borrowers at the expense of lenders'",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2022/mar/how-much-are-we-taxed-surprise-inflation"
+    },
+    {
+     "claim": "Context: 'The researchers found that American households held most of the government's debt, directly or indirectly'",
+     "result": "error",
+     "source": "https://www.stlouisfed.org/on-the-economy/2022/mar/how-much-are-we-taxed-surprise-inflation",
+     "note": "The article's 'nearly 62%' leaves out what the Federal Reserve held: 'While 38% of the Treasury debt, not counting that which is held by the Federal Reserve, is owned by foreigners ...'. At the end of 2021 the Fed held $5,652 billion of $23,144 billion, 24 percent, so households held about 47 percent of all the debt held by the public: not most. As written it also clashes with question e956193c22, where the Fed is the great buyer. FIX: 'Leaving out what the Federal Reserve held, the researchers found, American households held most of the government's debt, directly or indirectly.'"
+    },
+    {
+     "claim": "Context: a family that owed at a fixed rate gained, and its house had risen in price",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/SPCS20RSA.txt",
+     "note": "House prices in 20 cities rose 18.7 percent in 2021 and 41 percent from February 2020 to June 2022."
+    }
+   ]
+  },
+  "483ee483a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "9.1 percent in the year to June 2022",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/cpi_07132022.htm"
+    },
+    {
+     "claim": "3.4 percent in the year to December 2023; inflation had fallen by more than half (9.1 to 3.4 is a fall of 63 percent)",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/cpi_01112024.htm"
+    },
+    {
+     "claim": "Key: the basket cost a little more in December 2023 than in June 2022",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "296.311 to 306.746, up 3.5 percent (4.7 percent seasonally adjusted)."
+    },
+    {
+     "claim": "Wrong choices: not lower, not the same, not back to early 2020 (258.678 in February 2020)",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt"
+    },
+    {
+     "claim": "Context: $100 just before the closings was about $119 at the end of 2023",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "306.746 / 258.678 = 1.186. February 2020 to December 2023."
+    },
+    {
+     "claim": "Context: most of the new dollars were still there",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL.txt",
+     "note": "$5,261 billion of the $6,278 billion added by March 2022, or 84 percent, remained in December 2023."
+    }
+   ]
+  },
+  "5573a69f27": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Deposits poured in during 2021 ($102.0 billion to $189.2 billion)",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/719739/000071973922000023/sivb-20211231.htm",
+     "note": "Up 86 percent. Read through the search tool's report."
+    },
+    {
+     "claim": "It put much of the money into long-lasting bonds backed by the government or its agencies",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/publications/2023-April-SVB-Evolution-of-Silicon-Valley-Bank.htm"
+    },
+    {
+     "claim": "March 8, 2023: sold $21 billion of bonds at a loss of $1.8 billion",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/719739/000119312523064680/d430920dex992.htm",
+     "note": "$1.8 billion is the loss AFTER tax, in the bank's words and the Fed's. The 8-K gives a book value of $23.97 billion sold for $21.45 billion, about $2.5 billion before tax (search report). 'At a loss of $1.8 billion after tax' would be exact."
+    },
+    {
+     "claim": "Two days later, March 10, California's regulators closed it",
+     "result": "ok",
+     "source": "https://www.fdic.gov/news/press-releases/2023/pr23016.html",
+     "note": "'closed today by the California Department of Financial Protection and Innovation'"
+    },
+    {
+     "claim": "Key: higher rates on new bonds made old ones worth less",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/publications/2023-April-SVB-Evolution-of-Silicon-Valley-Bank.htm",
+     "note": "The Fed's review: as interest rates rose in 2022 the bank's unrealized losses grew quickly."
+    },
+    {
+     "claim": "Wrong choice 'interest rates had fallen': they had risen eight times by then",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    },
+    {
+     "claim": "Wrong choices doubt of the government or of the bank's word: what it sold was 'US Treasuries and Agency securities', and the loss came from rates",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/719739/000119312523064680/d430920dex992.htm"
+    },
+    {
+     "claim": "Context: the bonds sold paid about 1.8 percent a year (yield 1.79 percent)",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/719739/000119312523064680/d430920dex992.htm"
+    },
+    {
+     "claim": "Context: 'By that March a buyer could get about 4.7 percent on a new three-year government bond'",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/DGS3.txt",
+     "note": "4.71 percent on March 8, the day of the sale. It holds only for the first days of the month (4.60 to 4.71 from March 1 to 8); it was 4.31 on March 10 and 3.88 on March 13. 'On the day of the sale a buyer could get about 4.7 percent' would be exact."
+    },
+    {
+     "claim": "Context: depositors took out more than $40 billion in one day (March 9)",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/publications/2023-April-SVB-Evolution-of-Silicon-Valley-Bank.htm"
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys hold and every wrong choice is wrong. Two questions need their wording mended: e956193c22 (context figure; the December law's size; the count of laws) and 5cd58ea72d (context: households' share leaves out the Fed). FIGURES TIED TO ONE START OR END MONTH: 9.1 percent, June 2021 to June 2022 only; used cars 45 percent, June 2020 to June 2021 only; M2 'two-fifths', February 2020 to March 2022 (40.5 percent; 34 percent by December 2023); output 'a twentieth', last quarter of 2019 to first quarter of 2022 (6.0 percent from the first quarter of 2020); debt $6.7 trillion, December 2019 to March 2022 only ($6.4 trillion from February 2020 to February 2022); M2 below a year before, from December 2022, not November; pay down 3.6 percent, June 2022 as first published (3.2 after revision); $119, February 2020 to December 2023; the three-year bond at 4.7 percent, March 8, 2023. M2, output and pay are as the sites show them on 2026-12-25, after revision. NOT OPENED (403): congress.gov, ssa.gov. The laws rest on the White House archives, the GAO, govinfo (Public Law 116-139) and Wikipedia; the size of $2.2 trillion for the CARES Act and $1.9 trillion for the American Rescue Plan rest on Wikipedia and Grokipedia. facts.md F9 needs the same correction as the context of e956193c22; F27 should say that the 62 percent leaves out the Fed's holdings."
+}

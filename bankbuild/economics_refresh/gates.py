@@ -37,6 +37,7 @@ This file adds two gates of its own:
     `side` (is, used, abused) and holds at least two of each (config `tool_rule`,
     Brandon's ruling of 2026-12-25). An `ownmoney` unit of another shape may tag
     its questions, and must if it teaches a tool.
+A `root_echo` FLAG marks a stem word that only the key shares, matched by its root.
 `bankbuild/tellgate.py` adds its telegraph patterns as FLAGS for the
 adversarial judge to confirm or clear (PIPELINE section 6), never as failures.
 
@@ -81,6 +82,31 @@ def date_key(q: dict) -> str | None:
     return f'date_key: a plain date ("{a}") is the key' if DATE_KEY.match(a) else None
 
 
+_STOP = frozenset('that this with from they them their then than what when where which while have having been were will would could should does each every some more most much many into onto over under after before about because other others again still also just only very same such here there these those your yours made make makes'.split())
+
+
+def _roots(text: str) -> set[str]:
+    out = set()
+    for w in re.findall(r"[a-z]{4,}", text.lower()):
+        if w in _STOP:
+            continue
+        for end in ('ings', 'ing', 'ers', 'er', 'ies', 'ed', 'es', 's', 'e', 'y'):
+            if w.endswith(end) and len(w) - len(end) >= 3:
+                w = w[:-len(end)]
+                break
+        out.add(w)
+    return out
+
+
+def root_echo(q: dict) -> str | None:
+    """A word of the stem, matched by its root, that the key has and no wrong choice has
+    (the pilot's judge: 'a home to rent' and 'the highest rents')."""
+    key = _roots(str(q.get('answer', '')))
+    wrong = set().union(*(_roots(str(c)) for c in q.get('choices', []) if c != q.get('answer')))
+    hit = sorted((key - wrong) & _roots(str(q.get('question', ''))))
+    return f"root_echo: only the key shares with the stem the word root(s): {', '.join(hit)}" if hit else None
+
+
 def side_problems(u: dict, qs: list[dict]) -> list[str]:
     """A tool unit teaches what the tool is, how it is used and how it is abused."""
     if u.get('shape') != 'tool' or not qs:
@@ -92,6 +118,28 @@ def side_problems(u: dict, qs: list[dict]) -> list[str]:
         if n < 2:
             errs.append(f'only {n} question(s) on the side "{s}" (a tool unit needs at least two of each)')
     return errs
+
+
+def selfcheck_problems(uid: str) -> list[str]:
+    """The writer's self-check table: when column (b), the wrong choices that the stem
+    rules out, says "none" in every row, the check was not done (pilot, 2026-12-25)."""
+    d = UNITS_DIR / uid
+    if (d / 'final.json').exists() or not (d / 'facts.md').exists():
+        return []
+    col, cells = None, []
+    for line in (d / 'facts.md').read_text(encoding='utf-8').splitlines():
+        row = [c.strip() for c in line.strip().strip('|').split('|')] if line.lstrip().startswith('|') else None
+        if row is None:
+            col = None if cells == [] else col
+            continue
+        if col is None:
+            col = next((i for i, c in enumerate(row) if '(b)' in c), None)
+            continue
+        if len(row) > col and not set(row[col]) <= set('-: '):
+            cells.append(row[col].lower())
+    if len(cells) >= 5 and all(c.startswith('none') for c in cells):
+        return ['the self-check says "none" in column (b) of every row: write each wrong choice into the stem and test it']
+    return []
 
 
 SMALL_WORDS = frozenset('a an the and or nor but of in on at to for by with from as vs via into'.split())
@@ -133,6 +181,7 @@ def unit_problems(u: dict, lines: dict[str, dict], qs: list[dict]) -> list[str]:
         if q.get('strand') not in STRANDS:
             errs.append(f'{h}: strand {q.get("strand")!r} is not one of {", ".join(STRANDS)}')
     errs += side_problems(u, qs)
+    errs += selfcheck_problems(u['id'])
     answers = [str(q.get('answer', '')).strip().lower() for q in qs]
     for a in sorted({a for a in answers if answers.count(a) > 1}):
         errs.append(f'two questions key the same answer: "{a}"')
@@ -201,6 +250,9 @@ def run(kind_pref: tuple[str, ...] = ('final', 'draft'), write: set[str] | None 
             h = stem_hash(q['question'])
             r = found.get(h, {'fail': [], 'warn': [], 'info': [], 'flag': []})
             r = {k: list(v) for k, v in r.items()}
+            echo = root_echo(q)
+            if echo:
+                r['flag'].append(echo)
             hit = date_key(q)
             if hit:
                 r['fail'].append(hit)

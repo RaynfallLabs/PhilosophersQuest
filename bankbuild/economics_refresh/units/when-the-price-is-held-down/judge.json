@@ -1,0 +1,136 @@
+{
+ "unit": "when-the-price-is-held-down",
+ "questions": {
+  "0faaed93bb": {
+   "verdict": "revise",
+   "blind_pick": "The highest rents (right): the stem says 'a home to rent' and only one choice has rent in it.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Could not find a home to rent' hands over the key, 'The highest rents': no other choice has the word. The gate did not flag it because of the plural.",
+     "fix": "Write 'when many American families could not find a place to live'. All four limits then stay live, and the pun on roofs still works."
+    },
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "The core asks for a price ceiling BY NAME, and the words 'price ceiling' stand only in the context.",
+     "fix": "Fine to leave in the context if the card teaches the term; otherwise end the stem 'The roofs were the homes. What kind of ceiling did they mean?'"
+    }
+   ]
+  },
+  "a5a512b7b0": {
+   "verdict": "ok",
+   "blind_pick": "More come, less is baked (right), with 'more of it is baked' a real pull. The two-by-two set is the model for a cause-and-effect question: each half can be wrong by itself.",
+   "issues": []
+  },
+  "63441c46f2": {
+   "verdict": "revise",
+   "blind_pick": "Far more homes on offer (right), as one of only two choices left.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem kills two choices. It says that the paper printed ads 'from owners with a home to rent', so 'No homes on offer at all' and 'not a single one to rent' cannot be true. What is left is a pair of opposites, a coin toss. The self-check says 'none' are ruled out.",
+     "fix": "Write: 'The San Francisco Chronicle of May 24 printed a page of housing ads. What did they show?' (check 'a page'; 'printed its housing ads' is safe). All four are then live, and the first guess, far more people asking, is a strong one."
+    }
+   ]
+  },
+  "f75136a4de": {
+   "verdict": "ok",
+   "blind_pick": "Someone to wait for him (right), after weighing the members' pump. Fresh, funny and exactly the idea: he pays in time or he pays for time.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The Jockey Club rests on one newspaper column of 2022, as the author says.",
+     "fix": "Leave it to the fact-checker; if no second source turns up, 'A firm there' may stand without the name."
+    }
+   ]
+  },
+  "4cb4697909": {
+   "verdict": "revise",
+   "blind_pick": "Others are waiting (right), read off the sentence before it.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem explains the answer first: a landlord 'will paint and mend it to win a tenant'. Turn that round and the key falls out. The author's own note says that a careful reader may reason it out.",
+     "fix": "Cut that sentence. Ask: 'The landlord in such a city still has a duty to keep his building in repair. Why does he let it decay?' Key: 'He will lose no one, for others are waiting to move in'. Wrong: 'His tenants move out too soon for him to keep up'; 'The city has taken over the repairs'; 'His tenants have been told to do the work'."
+    },
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "Two pieces stapled together. Lindbeck's line about bombing, the best sentence in the unit, does no work: take it out and the question is the same.",
+     "fix": "Tie it to the question: '... to destroy a city—except for bombing.\" No bomb falls and no wall is knocked down. How does a limit on rents ruin the buildings?' Key: 'Owners stop mending them, for tenants will come anyway'. Do not offer 'owners leave them empty' or 'nobody builds new ones' as wrong choices, since both are true effects."
+    }
+   ]
+  },
+  "fae631bc70": {
+   "verdict": "ok",
+   "blind_pick": "Watching for an old tenant to die (right): it is the only grim choice, and 'almost none of them moved' leads there. The idea is needed to see it, and nobody will forget it.",
+   "issues": []
+  },
+  "f2fb48a824": {
+   "verdict": "ok",
+   "blind_pick": "To sell the goods again (right), with 'store up food' close behind. The claim is properly given as León's, and the poor are not blamed.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "The black market is a core item, and its name stands only in the context.",
+     "fix": "Fine if the card teaches the term."
+    }
+   ]
+  },
+  "7e92e020b0": {
+   "verdict": "ok",
+   "blind_pick": "As many apartments at lower rents would be the first guess; I took the key because I know the case. A true against-the-first-guess question.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Those from after it' can be read as after the freeze ended.",
+     "fix": "'compared the ads for apartments to rent before the freeze began with those of the months that followed'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only fall and the only choice with a measure in it ('less than half').",
+     "fix": "'Far fewer apartments on offer', with 'less than half as many' in the context."
+    }
+   ]
+  },
+  "6d2e6e9f2b": {
+   "verdict": "revise",
+   "blind_pick": "I wavered between 'more beef than they would buy' (right) and 'twice the price'.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'Beef at twice the price, and climbing each day' is half true. The fact sheet says that prices leaped when the cap went (F24) and that shoppers were unwilling to buy (F22), and the high price is why the beef lay unsold. A student who knows the story can defend this choice, and only 'climbing each day' makes it false.",
+     "fix": "Replace it with the opposite first guess, which is plainly false: 'Plenty of beef, at the same low price as before'. The context already says that meat cost more for a while."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Four turns in one stem: the crowd, the cap, the ranchers, Truman.",
+     "fix": "Drop 'to keep it cheap for families' or move the ranchers to the context, where the cattle already stand."
+    }
+   ]
+  },
+  "8e4cdbc4ec": {
+   "verdict": "revise",
+   "blind_pick": "The city's price limit (right): the only choice in which the city itself acts.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two choices blame the enemy, one the weather and one the government. A player who has met this bank picks the government unread. The high price in the stem points the same way.",
+     "fix": "Give the key a rival in which Antwerp also acts, in place of the storm: 'A tax that Antwerp laid on every load of grain', or 'An order that the grain go first to the city's soldiers'. Check in Motley that neither is true."
+    }
+   ]
+  }
+ },
+ "unit_notes": "BLIND TEST SPOILED FOR THIS UNIT: the brief prints this unit's ten keys, in its list of units on the same names, so my picks here are what I would have chosen from the stems, not a clean test. CORE: a ceiling by name (1, in half), the shortage (2, 8), queues and time (4), no reason to mend (5), the black market (7), who gets it when price may not decide (6), the shortage ends (9; 3 and 10 show the free price at work). All asked. The words price ceiling, shortage and black market stand only in contexts, so the card must teach all three. BALANCE: five of ten are about rents (1, 3, 5, 6, 8), and Friedman and Stigler's pamphlet supplies two. Diocletian's price list, with death for overcharging and goods that vanished (F28, sourced), is the strongest story left out; if one rent question must go, let it take the place of 5 or 1. Every cap's purpose is told fairly, and no one is mocked. Question 9 is about meat after the war, with no ration key, so it is clear of history c11183b134. This is the best of the three units: 2, 4, 6 and 8 set the bar. WHAT THE SPECS SHOULD CHANGE: (1) gates.py: flag shared words by root, not by exact form ('rent' in the stem, 'rents' only in the key went unflagged). (2) RESEARCH_AUTHOR: a quotation in a stem must do work; if the question reads the same without it, key what it means or cut it. (3) No sentence in the stem may explain the ordinary case when the key is its opposite (question 5). (4) Self-check (b) was marked 'none' for all ten, yet question 3's stem rules out two choices; require the author to write each wrong choice into the stem as a sentence and say whether it contradicts. (5) A wrong choice that is half true and saved by one word ('climbing') counts as two right answers. (6) brief.py must not print a unit's keys in its own judge's brief."
+}

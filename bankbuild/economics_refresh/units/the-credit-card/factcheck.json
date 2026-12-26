@@ -1,0 +1,374 @@
+{
+ "unit": "the-credit-card",
+ "questions": {
+  "350f24d95c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the issuing bank pays, as a loan to her",
+     "result": "ok",
+     "source": "https://stripe.com/en-ca/resources/more/acquirer-vs-issuer",
+     "note": "The issuer's credit lines 'are loans granted to the cardholder'; the shop's bank gets the money from the issuer. Grokipedia agrees that the issuer extends the credit."
+    },
+    {
+     "claim": "Wrong: the network lends the money",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Credit_card",
+     "note": "The network routes messages and does not extend credit. The stem shows a bank and a network as two separate names, so a company that is both does not disturb the key."
+    },
+    {
+     "claim": "Wrong: her own checking account (that is a debit card)",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/what-do-if-youre-billed-things-you-never-got-or-you-get-unordered-products",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the shop's bank lends until she pays",
+     "result": "ok",
+     "source": "https://stripe.com/en-ca/resources/more/acquirer-vs-issuer",
+     "note": "The shop's bank collects from the issuer, not from her."
+    },
+    {
+     "claim": "The shop is paid within a few days",
+     "result": "ok",
+     "source": "https://stripe.com/en-cn/resources/more/payment-settlement-explained-how-it-works-and-how-long-it-takes",
+     "note": "Taken from the writer's sheet; I did not open this page."
+    }
+   ]
+  },
+  "f52f46de4d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "2023 averages: about 8 percent on a new-car loan from a bank, about 21 percent on a card",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/releases/g19/current/",
+     "note": "7.83% (60 months), 7.89% (72 months), 20.90% (all card accounts); the same in the current release."
+    },
+    {
+     "claim": "Key: the bank has nothing to take back",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2025/03/why-are-credit-card-rates-so-high/",
+     "note": "True: card lending is unsecured, and that exposes banks to losses. The same page says that losses explain only part of the gap and running costs about half of what is left. Optional: ask for 'one reason' the bank asks so much more."
+    },
+    {
+     "claim": "'from the same bank' leaves the key true",
+     "result": "ok",
+     "source": "https://www.nolo.com/legal-encyclopedia/credit-union-cross-collateralization-bankruptcy.html",
+     "note": "Read in a search extract only. Some lenders, mostly credit unions, write a clause that lets the car stand behind the card debt too. Optional: cut 'from the same bank', and the exception cannot arise."
+    },
+    {
+     "claim": "Wrong: shops' fees are built into the card's rate",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2025/03/why-are-credit-card-rates-so-high/",
+     "note": "Shops' fees are a separate income and more than cover rewards; they are not in the rate."
+    },
+    {
+     "claim": "Wrong: no court will order him to pay",
+     "result": "ok",
+     "source": "https://www.nolo.com/legal-encyclopedia/credit-card-debt-lawsuits.html",
+     "note": "The page refused my fetch; the writer read it in an extract. That card issuers sue and win judgments is not in doubt."
+    },
+    {
+     "claim": "Wrong: a year against a month; context: a law of 1968 makes lenders state the yearly rate",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Truth_in_Lending_Act",
+     "note": "Signed May 29, 1968; both rates in the Fed's table are annual."
+    }
+   ]
+  },
+  "e697f926c8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Three economists at the Boston Fed, 2010 (Schuh, Shy, Stavins)",
+     "result": "ok",
+     "source": "https://www.bostonfed.org/publications/public-policy-discussion-paper/2010/who-gains-and-who-loses-from-credit-card-payments-theory-and-calibrations.aspx",
+     "note": ""
+    },
+    {
+     "claim": "Key: shoppers who paid with cash",
+     "result": "ok",
+     "source": "https://www.bostonfed.org/publications/public-policy-discussion-paper/2010/who-gains-and-who-loses-from-credit-card-payments-theory-and-calibrations.aspx",
+     "note": "The paper's word is 'non-card (or \"cash\") users', so it counts checks and debit cards with cash. True at this grade. Optional for the context: 'cash, a check or a debit card'."
+    },
+    {
+     "claim": "About $149 a year from each cash household",
+     "result": "ok",
+     "source": "https://www.bostonfed.org/publications/public-policy-discussion-paper/2010/who-gains-and-who-loses-from-credit-card-payments-theory-and-calibrations.aspx",
+     "note": "'On average, each cash-using household pays $149 to card-using households.'"
+    },
+    {
+     "claim": "Wrong: shop owners, airlines, bankers",
+     "result": "ok",
+     "source": "https://www.bostonfed.org/publications/public-policy-discussion-paper/2010/who-gains-and-who-loses-from-credit-card-payments-theory-and-calibrations.aspx",
+     "note": "The paper has the shops' fees passed on in one price for everyone; it names no transfer from the other two."
+    },
+    {
+     "claim": "A card bank earns from the slice, interest and late fees",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2025/03/why-are-credit-card-rates-so-high/",
+     "note": ""
+    }
+   ]
+  },
+  "d199ea7294": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'deadbeat' = the one who pays in full each month; Frontline, 2004",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/pages/frontline/teach/credit/hand1.html",
+     "note": "'someone who avoids interest and fees by paying her/his account balance in full each month'; program page dated November 23, 2004: https://www.pbs.org/wgbh/pages/frontline/shows/credit/etc/synopsis.html"
+    },
+    {
+     "claim": "Wrong: stopped paying; minimum only; never used",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/pages/frontline/teach/credit/hand1.html",
+     "note": "The first is the everyday meaning. The one who carries a debt is a 'revolver'. No source uses the word for an unused card."
+    },
+    {
+     "claim": "Grace period: no interest on purchases if the whole bill is paid by the due date, on most cards",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+     "note": ""
+    },
+    {
+     "claim": "Cash taken out on a card seldom has a grace period",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+     "note": "Interest generally runs from the date of the transaction."
+    }
+   ]
+  },
+  "3f5fe31b03": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he need not pay the $90 while the bank looks into it",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1026.13",
+     "note": "12 CFR 1026.13(d)(1): 'The consumer need not pay (and the creditor may not try to collect)' the disputed part. The FTC says the same: https://consumer.ftc.gov/articles/what-do-if-youre-billed-things-you-never-got-or-you-get-unordered-products"
+    },
+    {
+     "claim": "A thing never delivered is a billing error under a law of 1974",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1026.13",
+     "note": "1026.13(a)(3); Fair Credit Billing Act, October 28, 1974: https://en.wikipedia.org/wiki/Fair_Credit_Billing_Act"
+    },
+    {
+     "claim": "He writes within 60 days of the first bill that shows the charge",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1026.13",
+     "note": "The notice must be received within 60 days after the first bill was SENT."
+    },
+    {
+     "claim": "Wrong: pay now; bank had no part; hold back the whole bill",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/using-credit-cards-and-disputing-charges",
+     "note": "The part not in question must be paid."
+    },
+    {
+     "claim": "Context: a debit card may give him less help, 'because the money has already left his account'",
+     "result": "uncertain",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.11",
+     "note": "Less help is true (FTC). The reason given is not the legal one: the debit card rule, 12 CFR 1005.11(a)(1), lists what counts as an error, and goods that never came are not on the list. Fix: 'A debit card may give him less help: the money has already left his account, and the law for debit cards does not list goods that never came.'"
+    }
+   ]
+  },
+  "96217ca01c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: costs interest, adds nothing to her good name",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/about-us/blog/credit-score-myths-might-be-holding-you-back-improving-your-credit/",
+     "note": "CFPB (2019, archived): paying in full every month 'is the best way to improve a credit score or maintain a good one.' myFICO and Experian also call it a myth (search extracts): https://www.myfico.com/credit-education/blog/carry-credit-card-balance-myth"
+    },
+    {
+     "claim": "Wrong: builds it faster; builds it for a few cents",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/about-us/blog/credit-score-myths-might-be-holding-you-back-improving-your-credit/",
+     "note": "It builds nothing. The interest on the $10 itself is only about 17 cents a month at 21 percent, so this choice is wrong on 'build' and on the new purchases that lose their free weeks."
+    },
+    {
+     "claim": "Wrong: each bill would count as late",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+     "note": "Nearly all of the bill is paid on time, more than the minimum."
+    },
+    {
+     "claim": "Context: interest on the unpaid part, and on new purchases from the day each is made",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+     "note": ""
+    }
+   ]
+  },
+  "e8020f9fd7": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "First minimum $133 on $5,000 at 20 percent",
+     "result": "ok",
+     "source": "own Python calculation",
+     "note": "1% of the debt, $50.00, plus a month's interest, $83.33 = $133.33."
+    },
+    {
+     "claim": "Nora: a fixed $133, about five years, about $7,900",
+     "result": "ok",
+     "source": "own Python calculation",
+     "note": "60 months, $7,926. With interest compounded daily: 60 months, $7,972."
+    },
+    {
+     "claim": "Tess: almost nineteen years, about $12,300",
+     "result": "uncertain",
+     "source": "own Python calculation",
+     "note": "True only if the minimum has a floor of $25: 226 months (18.8 years), $12,317. The stem and context name no floor, and without one the debt shrinks for ever and is never cleared. A $30 floor gives 17.3 years and $12,114; $35 gives 16.1 years and $11,910; $40 gives 15.0 years and $11,707. Other assumptions: rate fixed at 20 percent, charged monthly; no fees; no new purchases; never late. Fix in the context: 'Here the minimum is the month's interest and one percent of the debt, and never under $25, so it shrinks along with the debt.'"
+    },
+    {
+     "claim": "Key: her payments got smaller as her debt did",
+     "result": "ok",
+     "source": "own Python calculation",
+     "note": "Same debt, rate and first payment; only the shrinking payment differs."
+    },
+    {
+     "claim": "Wrong: lower rate; monthly fee; daily against monthly interest",
+     "result": "ok",
+     "source": "own Python calculation",
+     "note": "The stem gives one rate and one kind of card. Daily interest adds one month to Tess's time, not fourteen years."
+    },
+    {
+     "claim": "A minimum is often the month's interest and one percent of the debt",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/how-is-your-credit-card-minimum-payment-calculated",
+     "note": "With a floor 'such as $25 or $35'. Other cards take 2% to 4% of the whole debt."
+    },
+    {
+     "claim": "A law of 2009 makes each bill say how long the debt lasts at the minimum",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/15/1637",
+     "note": "15 USC 1637(b)(11), as amended by Pub. L. 111-24, May 22, 2009. Bills of people who pay in full are exempt (https://www.law.cornell.edu/cfr/text/12/1026.7), a fair simplification."
+    }
+   ]
+  },
+  "6f905cd735": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: interest on all he had owed, back to the first day",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-deferred-interest-plan-en-40/",
+     "note": "'you would owe all of the interest back to the original date of the charge'; it is usually figured on the balance owed in each month."
+    },
+    {
+     "claim": "The size of it",
+     "result": "ok",
+     "source": "own Python calculation",
+     "note": "$600 paid down evenly to $50 over 12 months. At 20 percent: $69.58, against $10.00 on the $50 alone. At 25 percent: $86.98 against $12.50; at 30 percent: $104.38 against $15.00. The CFPB's own example ($400, $100 left, 25 percent) comes to $65.63 by the same method, and the CFPB prints $65. The stem needs no rate."
+    },
+    {
+     "claim": "Wrong: the $50 alone; never missed a payment; starts in the thirteenth month",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/about-us/blog/how-understand-special-promotional-financing-offers-credit-cards/",
+     "note": "On-time payments do not meet the 'if'. The last is true of a real zero percent offer, not of this sign."
+    },
+    {
+     "claim": "Context: the interest 'had been adding up out of sight'",
+     "result": "error",
+     "source": "https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-7/",
+     "note": "The official commentary to Regulation Z, comment 7(b)-1.iii, says that the interest building up on a deferred plan 'must be separately disclosed on periodic statements' under a name such as 'deferred interest charge', and 1026.7(b)(14) makes each bill show the date by which the debt must be paid. So it is on his bills. Fix: 'The interest had been adding up since the day he bought the bicycle, on a separate line of his bills, and the word \"if\" on the sign let the bank charge it all at once.'"
+    },
+    {
+     "claim": "A true zero percent card would charge only on the $50, from then on",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/about-us/blog/how-understand-special-promotional-financing-offers-credit-cards/",
+     "note": ""
+    }
+   ]
+  },
+  "05edfa9fa1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Prelec and Simester, business students, Celtics tickets, half cash and half card, published 2001",
+     "result": "ok",
+     "source": "https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending",
+     "note": "Prelec: 'sold-out Celtics basketball games', half the bidders told cash and half told card. Marketing Letters, February 2001; the bidders were MBA students at MIT."
+    },
+    {
+     "claim": "Key: about twice as high on average",
+     "result": "ok",
+     "source": "https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending",
+     "note": "'more than twice as much as the cash buyers bid'."
+    },
+    {
+     "claim": "Averages of about $61 by card and $29 in cash",
+     "result": "ok",
+     "source": "https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/5cc52570803b6e1bbea64585acdce779_redblack20copy.pdf",
+     "note": "Seen in a search extract of this MIT course slide; the page itself did not open as text, and I could not open the paper. A second page gives the Celtics gap as about 113 percent, which fits $61 against $29: https://yieldandventure.substack.com/p/paying-by-card-doesnt-make-things"
+    },
+    {
+     "claim": "Wrong: a tenth lower; the same; a tenth higher",
+     "result": "ok",
+     "source": "https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending",
+     "note": ""
+    },
+    {
+     "claim": "Prelec's explanation: pleasure pulled apart from pain",
+     "result": "ok",
+     "source": "https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending",
+     "note": "Cards 'disconnect the consumption transaction, which is pleasant, from the payment transaction, which is painful.' For the card's author: the pair's own second study did not always find the effect, and a 2021 study of 692 people is reported not to have found it, so the result should stay tied to these tickets, as it does here."
+    }
+   ]
+  },
+  "ffddcaa721": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About 60,000 cards to Fresno, September 1958, unasked",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Credit_card",
+     "note": "60,000 on September 18, 1958; 99% Invisible agrees. Wikipedia says 65,000; 'about 60,000' stands."
+    },
+    {
+     "claim": "Thieves learned the days on which cards came",
+     "result": "ok",
+     "source": "https://99percentinvisible.org/episode/the-fresno-drop/transcript",
+     "note": "Joe Nocera: 'steal cards on days when they knew the cards were being dropped.'"
+    },
+    {
+     "claim": "Key: by the printed terms, the person named on the card",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/BankAmericard",
+     "note": "'the cardholder agreement held customers liable for all charges, even those resulting from fraud' (the writer's sheet says that this cites Nocera's book, page 31). I could not open the 1958 agreement itself. The one other page that says it may draw on the same book: https://cousinsj.substack.com/p/the-plastic-abstraction"
+    },
+    {
+     "claim": "Wrong: the bank; the shop; an insurer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/BankAmericard",
+     "note": "The terms put every charge on the customer. No source I read has an insurer."
+    },
+    {
+     "claim": "22 of every 100 accounts behind, 4 expected",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/BankAmericard",
+     "note": "Nocera on 99% Invisible says 'one in four'."
+    },
+    {
+     "claim": "1970: Congress banned mailing cards unasked",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/15/1642",
+     "note": "In force from October 26, 1970. (99% Invisible credits the law of 1968; the statute's own notes show 1970.)"
+    },
+    {
+     "claim": "1970: $50 the most a customer can owe for a thief's use",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/15/1643",
+     "note": "Same act; still the law, and the FTC says so: https://consumer.ftc.gov/articles/using-credit-cards-and-disputing-charges"
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong and no wrong choice is true. The faults are in contexts: question 8 (error), questions 5 and 7 (uncertain, with a fix). The grade_note of the Fresno question calls BankAmericard 'the first bank card'. Wikipedia counts at least a dozen earlier attempts by small banks, so the teaching card should not say it. Law checked on the text or on CFPB and FTC pages: billing errors, unauthorized use, the ban on unasked cards, the minimum payment warning, deferred interest; all current as described."
+}
