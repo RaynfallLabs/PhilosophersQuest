@@ -1,0 +1,237 @@
+{
+ "018a686aae": {
+  "stems": [
+   "908a86c63d",
+   "018a686aae"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "medium"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'the list allowed him less than his goods had cost him'; the selling-at-a-loss choice was close because of the death penalty"
+   }
+  ]
+ },
+ "1e1b806909": {
+  "stems": [
+   "de4fd885ec",
+   "1e1b806909"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "73869821ba": {
+  "stems": [
+   "64717364d2",
+   "6c40b8e77b",
+   "280743dd62",
+   "a1e5598066",
+   "73869821ba"
+  ],
+  "judge": [
+   {
+    "verdict": "rewrite",
+    "severity": "medium"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "fix"
+   },
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'No law held rents down, and they rose'; '64 ads'",
+    "problem": "Passes. Nothing in the stem speaks against the fear of a new earthquake, but nothing speaks for it either, and the rise in rents is told outright; the newspaper ads and the cheap homes close the other two."
+   },
+   {
+    "pass": true,
+    "why": "'had to pay more than before for the same number of rooms'; the cheap homes end the choice on rents that nobody could pay.",
+    "problem": "Passes. Each wrong choice falls to a line of the stem, and F5, F36 and F37 bear out the rest (the FEE page opened again). In the context, 'Forty years later there had been no earthquake' reads oddly, since the reader has just been told of one."
+   }
+  ]
+ },
+ "02d6ee34a1": {
+  "stems": [
+   "2c71da987a",
+   "2fc9a02772",
+   "02d6ee34a1"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "medium"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   },
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'$150 for the first month ... and he still had to pay for his gasoline'"
+   }
+  ]
+ },
+ "52f3d1955c": {
+  "stems": [
+   "3b06b9d938",
+   "c0829c49cf",
+   "52f3d1955c"
+  ],
+  "judge": [
+   {
+    "verdict": "rewrite",
+    "severity": "high"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'holds rents down', 'tenants are free to leave'"
+   }
+  ]
+ },
+ "d6147ad9f2": {
+  "stems": [
+   "d6147ad9f2"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "be15febd7c": {
+  "stems": [
+   "5706503d24",
+   "bfe236b34c",
+   "c0cc49d1c0",
+   "be15febd7c"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "medium"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'People stood in line for hours', 70 percent bought to resell"
+   },
+   {
+    "pass": false,
+    "why": "'five to ten times the shop's price': the gap is what they lived on, so close the gap. I stopped at 'a low price by law for the street as well', which seems to close it too.",
+    "problem": "The context makes a wrong choice right. It says that when flour sells for the same price in the shop and on the street, nobody gains by selling it again, and a low price by law for the street is exactly that. What rules the choice out is that the sellers were breaking the law already; the stem only hints at it, and the context never says it. The stem also calls the buying and selling again a black market, when it is the unlawful selling that has that name. (Resale was unlawful: fact-check A, the Fair Prices Law of 2014.)"
+   }
+  ]
+ },
+ "e74b293efa": {
+  "stems": [
+   "b76701d3bd",
+   "7cb2391f59",
+   "e74b293efa"
+  ],
+  "judge": [
+   {
+    "verdict": "rewrite",
+    "severity": "medium"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'fewer than half as many as before', 'the city next door', 'did not apply there'"
+   }
+  ]
+ },
+ "263dc87f20": {
+  "stems": [
+   "263dc87f20"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "91f5bab955": {
+  "stems": [
+   "cef6bbed9d",
+   "91f5bab955"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "medium"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'because in Antwerp it brought three or four times what it cost at home'"
+   }
+  ]
+ }
+}

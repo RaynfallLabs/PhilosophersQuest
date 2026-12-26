@@ -134,3 +134,9 @@ For the card, not keyed here: the credit limit, late fees, interest on interest,
 - C2. Cash advance: a fee, usually a higher rate, and interest from that day. Source: CFPB, ask-cfpb 34.
 - C3. Late fee: averaged $32 at the major issuers in 2022. Source: CFPB newsroom release on late fees (archived).
 - C4. Credit limit: the most that may be borrowed on the card. Source: a CFPB guide, read in a search extract only.
+
+## Added when the stems were rewritten (Brandon's ruling on context, 2026-12-25)
+- F51. Prelec and Simester's abstract: the higher bids are "unlikely" to be the work of a want of cash at hand (liquidity constraints). TO CHECK.
+- F52. Many card banks today ask the owner for nothing after a theft ("zero liability"). TO CHECK.
+- Corrected on the same day (fact-check): a law of 1968 binds banks and card companies, not every lender; no FEDERAL law spoke of stolen cards before 1970 (state courts had ruled); Prelec and Simester say that the effect does not come ONLY from a want of cash; the law of 1974 LETS a buyer hold back the disputed sum. The bank that issued the card takes the loss above $50 in the law; by the card networks' rules the shop sometimes does. TO CHECK.
+- F53. Card issuers bore about 65 percent of card fraud losses in the world in 2020 (credit and debit together), so "most often the bank" holds (fact-check C). After the merchant's fee a shop gets a little less than the price, so the stem says that the shop "is paid".

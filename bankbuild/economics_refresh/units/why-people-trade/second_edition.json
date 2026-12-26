@@ -1,0 +1,229 @@
+{
+ "add61ce263": {
+  "stems": [
+   "add61ce263"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "9513b3e4dc": {
+  "stems": [
+   "9513b3e4dc"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "72cdcca99d": {
+  "stems": [
+   "957ede01f0",
+   "250de8c0f6",
+   "72cdcca99d"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'only if both say yes', so each swap left both pupils with a bag they like more; 'No candy is added' tempts toward the same"
+   }
+  ]
+ },
+ "ccd98258b6": {
+  "stems": [
+   "5820db3c59",
+   "ccd98258b6"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "medium"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'he does not tell her' names what is missing; the lower price was my second thought"
+   }
+  ]
+ },
+ "0622cf8ada": {
+  "stems": [
+   "9308397d03",
+   "3a853427eb",
+   "0622cf8ada"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'completely from scratch' for one sandwich; the machines choice was my second thought"
+   }
+  ]
+ },
+ "11aa8be445": {
+  "stems": [
+   "8c046e3cc7",
+   "11aa8be445"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "f93f09b592": {
+  "stems": [
+   "f93f09b592"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "0e5eb5087f": {
+  "stems": [
+   "c3ab61fc60",
+   "7f02eb5ef3",
+   "d097a92327",
+   "0e5eb5087f"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "high"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'He did not want to keep the globe, he did not mean to sell it for money, and he still hoped for the house': someone must want globes badly"
+   },
+   {
+    "pass": true,
+    "why": "'had about 6,500 snow globes of his own': only a man who loves them has so many, and that also rules out his not knowing what they sell for.",
+    "problem": "Passes: one right answer, and his reason is in the sources (F21, F22). But the context leaves two questions open that the stem itself raises: why this globe, when he had 6,500, and who gives a house for a part in a movie? Both answers are on the fact sheet (F20, F33; F26, F27)."
+   }
+  ]
+ },
+ "3fd94d1219": {
+  "stems": [
+   "75ecdbd23e",
+   "3fd94d1219"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "medium"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   },
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'if they were content they took the gold'; so touching nothing and waiting means not content yet"
+   }
+  ]
+ },
+ "86aad9ed92": {
+  "stems": [
+   "a5beab303d",
+   "552f8b0c13",
+   "b22bc7812c",
+   "62e01e5050",
+   "86aad9ed92"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "high"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   },
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'traded with other peoples up the river'",
+    "problem": "Passes. The context names Meriwether Lewis without saying who he was."
+   },
+   {
+    "pass": true,
+    "why": "'traded with others up and down the river' and 'they knew beads well', which also ends the choices on a new color and on precious stones.",
+    "problem": "Passes. 'Ships had brought beads to that coast for years' has no fact on the sheet, but it is true: Lewis, January 9, 1806, the page of F39, says that most of the traders came to the river's mouth every year, and lists beads among their goods; add that to the fact sheet. In the context, 'a dollar was money in Boston, and a blue bead was money there' can be read as money in Boston."
+   }
+  ]
+ }
+}

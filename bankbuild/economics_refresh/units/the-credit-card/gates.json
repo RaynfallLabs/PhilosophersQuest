@@ -2,66 +2,86 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "350f24d95c": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "1d96354021": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "b48dc4d2a7": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "fba443f215": {
+  "a238d3cfed": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(27<40)"
+    "voice: long(79>70)"
    ],
    "flag": []
   },
-  "3f5fe31b03": {
+  "30de46537a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(115>85)"
+   ],
+   "flag": []
+  },
+  "638ade13ab": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(88>85)"
+   ],
+   "flag": []
+  },
+  "b465dbe859": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "12a8afd47e": {
+  "c5a9a9e6e7": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(115>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): skateboard"
+   ]
+  },
+  "7705a0a53f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(115>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): buy"
+   ]
+  },
+  "57213491a9": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(107>85)"
+   ],
    "flag": []
   },
-  "d19e6d7f3f": {
+  "3f12ba4474": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(104>85)"
+   ],
    "flag": []
   },
-  "6f905cd735": {
+  "f72c39f885": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(122>85)"
+   ],
    "flag": []
   },
-  "05edfa9fa1": {
+  "39ec35e539": {
    "fail": [],
    "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "b13e74b028": {
-   "fail": [],
-   "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(124>85)"
+   ],
    "flag": []
   }
  },

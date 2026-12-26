@@ -66,10 +66,31 @@ older not_here line in units.json.
 Each scope carries a line that begins THE CORE and names the hidden working part, as the
 rest of the units do; "at least three of this list" let the writer leave out the best one.
 
+## Brandon read the pilot and sent it back (2026-12-25)
+"These questions are severely lacking": the stems left out what a reader needs to know what is
+going on. All 50 were rewritten the same day. A blind reader of the old fifty found 15 clear, 12
+thin and 23 with a gap, his two examples among them, so the reader is now a step of the machine
+(`specs/SCENE.md`, `scene.py`, a gate). His pattern: a stem that hides a fact and asks the player
+to guess it should tell the fact and ask why. Quote whole questions to Brandon, never shortened.
+The other 122 units wait for his word on the rewritten five.
+
 ## The pilot is finished (2026-12-25)
 Five units final, carded, read cold (50 of 50) and audited; the build STOPS for Brandon
-(`ECONOMICS_REFRESH_REVIEW_STOP_FOR_BRANDON_2026_12_25.md`). Waiting on him: is this the
+(first page, now replaced by `ECONOMICS_REFRESH_REVIEW_V2_STOP_FOR_BRANDON_2026_12_25.md`). Waiting on him: is this the
 bar; keep the clause that says what a policy was for; the unit list; four thinly sourced
 questions (Fresno, the ticket bids, the gas line sitter, Brooklyn's beef). When he says
 go: set PILOT_ONLY = False in `_briefs/lead.py`, write the other 122 scopes (each with a
 line THE CORE), and give his answers a dated section here first.
+
+### What the second edition taught (2026-12-25)
+
+- One reading is not enough: the first rewrite still left 11 gaps of 50, the next 2 of 25, then 4 of 22, 1 of 8, 0 of 4. Plan
+  on two rounds of reading a unit, and read a question again whenever its stem OR a choice changes (`gates.py` now insists).
+- The best repair for a "why did it happen" stem that hides the fact is often to TELL the odd fact and ask for its cause.
+- A context can make a wrong choice right (Venezuela: "nobody gains when the prices match" fitted a street ceiling too).
+  Read the context against each wrong choice.
+- A claim put in only to rule out a choice needs its own source ("few families borrow to buy food" was false).
+- American teenagers do not say "dear" for "costly".
+- `audit.json`, `judge.json` and `factcheck.json` in the five units are the FIRST edition's (old stem hashes); the second
+  edition's checks are in `second_edition.json`, `scene.json` and `recheck.json`. Run the audit again with the full build.
+- One stem is still thin, not a gap: inflation 3 leaves the reader asking who made the new dollars (its context says).

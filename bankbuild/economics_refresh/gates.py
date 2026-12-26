@@ -24,8 +24,8 @@ Some of stage's checks are information only, a warning or a flag here:
   - the content gate's forcing_constraint (a minimum stem length) and the voice
     lint's word bands are information only: subject matter and clarity are the
     tier test (Brandon, 2026-11-25), and a word count is only ever a warning
-    (2026-12-23). The CHARACTER budget (stem plus four choices: T1 500, T2 620,
-    T3 770, T4 900, T5 1,100) still FAILS: it is what fits the screen;
+    (2026-12-23). The CHARACTER budget (stem plus four choices: T1 660, T2 770,
+    T3 930, T4 1,100, T5 1,200) still FAILS: it is what fits the screen;
   - no_verdict_on_contested is a FLAG for the judge: a STANCE unit leans by
     ruling (moral_vision 3.10), an OPEN one never does;
   - anti_rote at T1-T2: plain basics are allowed there (ruling 11-16); until
@@ -59,7 +59,7 @@ import re
 import sys
 
 from bankbuild.cards.common import QDIR, stem_hash
-from bankbuild.economics_refresh.common import (SIDES, STRANDS, SUBJECT, TIER_GRADE, UNITS_DIR, load_units,
+from bankbuild.economics_refresh.common import (SIDES, STRANDS, SUBJECT, TIER_GRADE, UNITS_DIR, load_units, read_json,
                                                  map_lines, unit_questions, write_json)
 
 LINE_RE = re.compile(r'^\s+(FAIL|warn) ([0-9a-f]{10}) \(([^,]*), T(\d)\): (.*)$')
@@ -145,6 +145,25 @@ def selfcheck_problems(uid: str) -> list[str]:
 SMALL_WORDS = frozenset('a an the and or nor but of in on at to for by with from as vs via into'.split())
 
 
+def scene_problems(uid: str, qs: list[dict]) -> list[str]:
+    """Brandon, 2026-12-25: a stem must give the whole scene. A final unit fails while a stem
+    has not been read by the scene reader (specs/SCENE.md) as it now stands, choices and all,
+    or was read and found a gap."""
+    from bankbuild.economics_refresh.scene import unread
+    if not (UNITS_DIR / uid / 'final.json').exists():
+        return []
+    seen = read_json(UNITS_DIR / uid / 'scene.json', {}) or {}
+    out = []
+    for q in qs:
+        h = stem_hash(q['question'])
+        why = unread(q, seen)
+        if why:
+            out.append(f'{h}: {why}')
+        elif seen[h]['verdict'] == 'gap':
+            out.append(f"{h}: the scene reader found a gap: {seen[h].get('needs')}")
+    return out
+
+
 def title_problems(title: str) -> list[str]:
     ws = re.findall(r"[A-Za-z][\w'-]*", title or '')
     if not ws:
@@ -182,6 +201,7 @@ def unit_problems(u: dict, lines: dict[str, dict], qs: list[dict]) -> list[str]:
             errs.append(f'{h}: strand {q.get("strand")!r} is not one of {", ".join(STRANDS)}')
     errs += side_problems(u, qs)
     errs += selfcheck_problems(u['id'])
+    errs += scene_problems(u['id'], qs)
     answers = [str(q.get('answer', '')).strip().lower() for q in qs]
     for a in sorted({a for a in answers if answers.count(a) > 1}):
         errs.append(f'two questions key the same answer: "{a}"')

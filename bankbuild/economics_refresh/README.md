@@ -7,18 +7,22 @@ history: a new economics bank where each tier is a school grade (T1 = 5th grade 
 
 **STATUS: PILOT.** The plan is `ECONOMICS_REFRESH_PLAN_2026_12_25.md` (root). Brandon
 answered its five questions on 2026-12-25 (`config.json` `rulings`). Five pilot units, one a
-grade, are built first; then a stop for him. The full build waits for his answers.
+grade, are built. He sent the first edition back for want of context, and all 50 questions were
+written again (`ECONOMICS_REFRESH_REVIEW_V2_STOP_FOR_BRANDON_2026_12_25.md`). The full build waits for his answers.
 
 ## What is different from history
 - **Units are ideas, stories, tools or thinkers**, each in one of six strands.
 - **Tool units** (23 of them) tag every question `side`: is, used, abused, at least two of
   each. The gate fails a unit without them (Brandon's ruling on financial tools).
-- **The great fault is common sense**: the judge answers every question blind first, as a
+- **The whole scene** (Brandon, 2026-12-25): every stem tells who, why, whether it is allowed,
+  how the thing works and what stayed the same. A scene reader who knows no key reads the
+  stems alone (`specs/SCENE.md`, `scene.py`), and `gates.py` fails a final unit until he has.
+- **The next fault is common sense**: the judge answers every question blind first, as a
   bright 12-year-old who was never taught economics. The second is two right answers.
 - **No plain date is ever the key**, and no figure that changes is given as fixed.
 - **Stance**: cause and effect as fact by the Austrian account (config `framing`).
 - **The character budget** in `tools/quizgen` was raised to the rebuilt banks' profile (T1
-  500, T2 620, T3 770, T4 900, T5 1,100), since the bank is untimed.
+  660, T2 770, T3 930, T4 1,100, T5 1,200), since the bank is untimed.
 
 ## Files
 `config.json`, `curriculum_map.json` / `.md` (the grade map), `standards.md` (the digest it
@@ -27,7 +31,7 @@ rests on), `units.json` and `unit_list.md` (127 units), `units/<id>/`, `specs/`,
 map and the units, `config_build.py` the config, `lead.py` runs the loop).
 
 ## One unit, start to finish
-Research and author, gates, judge, web fact-check, one revision, a fresh re-check,
+Research and author, gates, scene reader, judge, web fact-check, one revision, a fresh re-check,
 finalize, card, cold reader, audit: `specs/LEAD.md` is the runbook.
 
 ## Rules for every agent

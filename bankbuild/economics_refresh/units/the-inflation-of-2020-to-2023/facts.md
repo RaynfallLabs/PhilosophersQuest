@@ -144,3 +144,15 @@ No context says that households held most of the debt. Keys that turn on the Fed
 Weakest: 6, where a player who knows that the Federal Reserve is a bank is drawn to loans. The judge called that fair knowledge, and the lead's ruling leaves this cure to this unit.
 Single source: Powell's words on 60 Minutes (F3) and the "big winner" (F26).
 Not opened (they refuse the fetch): congress.gov, ssa.gov.
+
+## Added when the stems were rewritten (Brandon's ruling on context, 2026-12-25)
+- F53. Most new bank loans add dollars to deposits (Bank of England, "Money creation in the modern economy", 2014; the Federal Reserve's own pages). TO CHECK. The Federal Reserve cannot tax (F48) or set a shop's prices.
+- F54. Most of the government's debt is a promise of a set number of dollars; the bonds tied to prices are a small part. TO CHECK.
+- F55. From February 2020 to early 2022: the number of people grew by less than one percent; the number of people with jobs was about the same; real imports grew by far less than two-fifths. TO CHECK.
+- F56. The country burned 20.13 million barrels of oil products a day in February 2020 and 20.19 in February 2022 (EIA, MTTUPUS2), so the wrong choice about oil is false. It takes the place of imports, whose dollar value rose by about two-fifths.
+- Corrected on the same day: "never missed a payment" is false of the government (1814; late payments in 1979), so the stem speaks of these bonds only.
+- F57. Average hourly pay in private business: $28.54 in February 2020, $31.80 in March 2022, up 11.4 percent (CES0500000003), so the wrong choice on pay is false. Oil pumped: 12,880 thousand barrels a day in February 2020, 11,901 in March 2022. https://fred.stlouisfed.org/data/CES0500000003.txt ; https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRFPUS2&f=M
+- F58. Food, year to December 2023: up 2.7 percent; all prices 3.4. https://www.bls.gov/news.release/archives/cpi_01112024.htm
+- F56 is not used: oil burned rose by two-fifths from its low of April 2020.
+- F59. Many families do buy groceries on a credit card and about 27 percent did not pay it off in full (Urban Institute, survey of December 2023), so the stem says only that people do not take out loans to buy groceries as they do to buy a house. https://www.urban.org/research/publication/how-many-families-take-debt-pay-groceries
+- F60. Dollars were spent less often: M2 velocity 1.435 at the end of 2019 and 1.164 in early 2022, which is why prices did not climb by two-fifths. https://fred.stlouisfed.org/data/M2V.txt

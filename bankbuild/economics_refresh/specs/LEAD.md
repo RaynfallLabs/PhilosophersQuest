@@ -25,6 +25,11 @@ background, none spawning others. When an agent finishes:
 5. Commit the finished units' files now and then (never `_cards/` or `_inflight.json`).
 
 ## The lead's scripts between steps
+- After **research** and BEFORE the judge: the **scene reader** (`specs/SCENE.md`), up to 3 units at a
+  time: `py -m bankbuild.economics_refresh.scene sheets <name> <ids>`, an agent with the brief that it
+  prints, then `scene score <name>` and `scene save <name>` (writes each unit's `scene.json`). Every `gap`
+  and `thin` goes to the reviser with the judge's findings. After the revision a FRESH reader reads the
+  changed stems; a unit is final only when none of its questions is a `gap`. (Brandon, 2026-12-25.)
 - After **research**: `py -m bankbuild.economics_refresh.gates <id>`. A FAIL left
   over is fine: the reviser must fix gate FAILs.
 - A unit whose judge and fact-check are `ok` on every question, with no

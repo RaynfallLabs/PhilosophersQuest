@@ -2,72 +2,88 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "8b2de47ef5": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "22488c6141": {
+  "2913cc2ee9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(97>85)"
+    "voice: long(75>70)"
    ],
    "flag": []
   },
-  "9abca16e4d": {
+  "9ab95a2f8f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(34<40)"
+    "voice: too_long(136>85)"
    ],
    "flag": []
   },
-  "f002c0a54e": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "10ec8a452a": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "ea55880e3f": {
+  "0f675e0479": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(33<40)"
+    "voice: too_long(89>85)"
    ],
    "flag": []
   },
-  "240623bcf7": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "6efab83416": {
+  "ca6371ba67": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(39<40)"
+    "voice: too_long(106>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): dollar"
+   ]
+  },
+  "c35c697aae": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(116>85)"
    ],
    "flag": []
   },
-  "38e1f8fcaf": {
+  "150ad04dbf": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(133>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): spend"
+   ]
+  },
+  "f7e3f991bf": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(81>70)"
+   ],
    "flag": []
   },
-  "ebfcf076b7": {
+  "b0f105bb09": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(71>70)"
+   ],
+   "flag": []
+  },
+  "437c3849e1": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(78>70)"
+   ],
+   "flag": []
+  },
+  "87c367aa24": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(160>85)"
+   ],
    "flag": []
   }
  },

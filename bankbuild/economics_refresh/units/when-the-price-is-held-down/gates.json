@@ -2,65 +2,91 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "8880a89d76": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "a5a512b7b0": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "0bebccd37b": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "f75136a4de": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "2da8390c81": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "6ed515d663": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "f2fb48a824": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "310875895f": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "6d2e6e9f2b": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "078ddf0c37": {
+  "018a686aae": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(74>70)"
+    "voice: too_long(102>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): good"
+   ]
+  },
+  "1e1b806909": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(88>85)"
+   ],
+   "flag": []
+  },
+  "73869821ba": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(108>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): famil"
+   ]
+  },
+  "02d6ee34a1": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(87>85)"
+   ],
+   "flag": []
+  },
+  "52f3d1955c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(101>85)"
+   ],
+   "flag": []
+  },
+  "d6147ad9f2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(87>85)"
+   ],
+   "flag": []
+  },
+  "be15febd7c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(129>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): peopl"
+   ]
+  },
+  "e74b293efa": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(104>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): peopl"
+   ]
+  },
+  "263dc87f20": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(91>85)"
+   ],
+   "flag": []
+  },
+  "91f5bab955": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(115>85)"
    ],
    "flag": []
   }

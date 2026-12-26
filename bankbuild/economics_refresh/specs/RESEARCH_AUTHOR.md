@@ -67,10 +67,31 @@ vivid ones from THE STORIES or THE CASES. A unit on trade that asks about a red
 paperclip but never why both sides say yes has failed. The rest of the scope is a
 menu: take what is best sourced and most worth knowing.
 
+**THE WHOLE SCENE (Brandon, 2026-12-25; this rule outranks every rule below it).** He read
+two pilot questions that had passed every check and called them "POOR, because they don't
+give all the necessary context. You need to make sure the reader understands the context
+around the scenario." A woman left $10 of a card bill unpaid: "it isn't clear if she's
+stealing, or just refuses to pay, or puts it on credit." People stood in line for shoes
+that the country made by the million: "why didn't the buyers want them? ... maybe the
+distribution sucked? it needs to be clear that everyone had access to the product."
+Write each stem for a sharp kid who has never met any of it and will not fill a gap for you:
+- WHO he is, WHAT he is doing and WHY, and whether it is allowed.
+- HOW THE THING WORKS, in one plain sentence: a bill, a minimum payment, a bond, a ration,
+  a commune, a price ceiling. The rule in force, and who made it.
+- WHAT IT WAS LIKE BEFORE, and what stayed the same (the same land, the same tools).
+- THE OTHER EXPLANATIONS CLOSED. Ask what else a sensible reader would blame (theft, bad
+  roads, a war, no money, no goods to be had) and give the fact that rules it out.
+- THE REAL QUESTION. Read your answer and ask "but why?" If that question matters more
+  than yours, put your answer in the stem and key the reason. ("The factories made shoes
+  that few people wanted" is stem. Why they went on making them is the question.)
+- NOT A GUESS AT A FACT. Where the key is a fact that nobody could reason to (twice as high
+  or three times; which small business was spared), tell the fact and ask what it shows.
+Hiding what the reader needs is not difficulty. The difficulty is in the idea.
+
 **The tier is the grade's subject matter** (config `tiers`). Clear to that student
-the first time: plain words, one thing asked, one right answer. The limit on
-length is the CHARACTER budget, stem plus the four choices: T1 500, T2 620,
-T3 770, T4 900, T5 1,100 (the gate fails over it). Inside it, write what the
+the first time: plain American words ("costly", not "dear"), one thing asked, one right answer. The limit on
+length is the CHARACTER budget, stem plus the four choices: T1 660, T2 770,
+T3 930, T4 1,100, T5 1,200 (the gate fails over it). Inside it, write what the
 question needs to be clear and fair. Never trim a fair stem for a word count.
 
 **The trap of this subject: common sense.** Economics can be reasoned out, so a
@@ -179,7 +200,8 @@ scope clause by clause. 6. ASKED BEFORE by a finished unit or another bank.
 - THE LIE TOLD OUTRIGHT. When the stem says that someone lied, the honest choice is no
   question. Ask what the lie did to the bargain, or let the victim never find out.
 - THE ORDINARY CASE EXPLAINED FIRST ("a landlord with an empty home will paint it to win
-  a tenant"), with a key that only turns it round. Cut the explanation.
+  a tenant"), with a key that only turns it round. Tell how THIS landlord stands instead
+  (what he must pay for, what he may not charge): never cut what the reader needs.
 - A NUMBER THAT KILLS CHOICES ("six months", "over three pairs for every person").
 - A HALF-TRUE CHOICE saved by one word ("twice the price, and climbing"). That is two
   right answers.
@@ -191,7 +213,8 @@ scope clause by clause. 6. ASKED BEFORE by a finished unit or another bank.
 - EACH QUESTION IS ASKED ALONE. Read every stem and its choices as if no other existed:
   "the closings" or "the checks" means nothing when this stem never told of them.
 - THE MECHANISM EXPLAINED, and only its other half asked ("it owed ... each dollar it paid
-  back would buy less. Whose loss?"). Tell the event and ask for the mechanism.
+  back would buy less. Whose loss?"). Tell the event and the rule, and ask for the
+  mechanism.
 - A MIX-UP UNDONE BY PLAIN WORDS. Ask it in the word people mix up ("inflation fell to 3
   percent"), not in the words that clear it up ("prices climbed 3 percent").
 - A "WHAT IF" THAT LEAKS. Follow the money through the made-up case and see that no sharp
@@ -238,6 +261,10 @@ possible tells for the judge: read each and fix any that is real.
 
 **Write the check down (required).** End `facts.md` with a section
 `## Self-check`: one table row for each question, with
+(0) every "but why?", "is that allowed?" and "how does that work?" that the stem leaves
+open to a reader who knows nothing of it, and every other explanation that would fit (write
+these from the stem ALONE, before you look at the choices; "none" needs the clause that
+closes each);
 (a) what a bright 12-year-old who has never been taught any economics would guess
 from the stem and the four choices, the key covered;
 (b) write each wrong choice into the stem as a sentence, one at a time, against every
@@ -248,7 +275,7 @@ synonym or an opposite of one, a kind
 of its own, the only one that blames the government, the only thrifty one;
 (d) for each wrong choice, the real mistake or belief behind it, and why it is false
 HERE (not merely less important).
-If (a) is the key, (b) lists two or more, (c) lists anything, or (d) cannot say why a
+If (0) leaves anything open, (a) is the key, (b) lists two or more, (c) lists anything, or (d) cannot say why a
 choice is false, rewrite the question before you hand in.
 Fix what fails. Then re-run the gate.
 

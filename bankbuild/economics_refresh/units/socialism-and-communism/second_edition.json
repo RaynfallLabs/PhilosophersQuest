@@ -1,0 +1,218 @@
+{
+ "8019b34b6c": {
+  "stems": [
+   "8019b34b6c"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "8cc86a9500": {
+  "stems": [
+   "8cc86a9500"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "1df9d0a298": {
+  "stems": [
+   "1df9d0a298"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "4b350d7cc2": {
+  "stems": [
+   "2f95b7447d",
+   "4b350d7cc2"
+  ],
+  "judge": [
+   {
+    "verdict": "rewrite",
+    "severity": "high"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'his government had taken more than 55,000 of these small businesses'"
+   }
+  ]
+ },
+ "35f1850352": {
+  "stems": [
+   "35f1850352"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "c2d626f1ca": {
+  "stems": [
+   "803e652b7b",
+   "c2d626f1ca"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "medium"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": false,
+    "why": "'the same share of the harvest however hard he worked' against 'it would keep whatever was left'",
+    "problem": "The wrong choice about jail is close to the farmers' own contract, which is shown in museums: \"If this fails, we cadres accept going to prison or being executed, and the commune members will raise our children until they are 18\" (quoted in Chinese at https://m.thepaper.cn/newsDetail_forward_3800855). Our context then tells of jail too, so a player who picked it can say that he was half right, and a teacher who knows the contract could defend it. The rest of the question is sound."
+   },
+   {
+    "pass": true,
+    "why": "'the same share of the harvest however hard he worked' against 'it would keep whatever was left'.",
+    "problem": "Passes. The new choice on better seed is a fair hasty mistake: the harvest told of is the very next one, so nothing had been left over to sell before it. More land and a smaller share for the government both fall to the stem's own words. The facts (F15, F16, F17, F46) hold."
+   }
+  ]
+ },
+ "644680b121": {
+  "stems": [
+   "644680b121"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "3ac6369775": {
+  "stems": [
+   "c00150b454",
+   "337eaa5fad",
+   "95f4e7ea34",
+   "3ac6369775"
+  ],
+  "judge": [
+   {
+    "verdict": "rewrite",
+    "severity": "high"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "fix"
+   },
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": false,
+    "why": "'anyone who wished to live or work there had to show one. It gave none to the people on the shared farms'",
+    "problem": "The question and key are sound. The context is not: \"The shared farms kept their workers, though many would have gone\" is in no fact, and as a flat statement it is not true, since millions of peasants did move to the cities in the 1930s, with leave or without it. It also skips what the reader asks next: who could let him go? (Wikipedia, Passport system in the Soviet Union: \"Permissions were controlled by chairpersons of collective farms or by rural councils.\") In the stem, the decree is of December 27, 1932, so \"In 1932 the government began to give passports\" is a little early. The grade_note still describes New Harmony."
+   },
+   {
+    "pass": false,
+    "why": "'anyone who wished to live or work there had to show one. It gave none to the people on the shared farms'.",
+    "problem": "Two right answers, as the scene is told. 'He could stay, but he could not grow food of his own' fits the stem: he could stay, he had given up his land and animals, and he had to work the land together with the rest. It is false only because each family had a small plot of its own (F19), and neither stem nor context says so. The rest is sound: the permission from the head of the farm or the village council is in Wikipedia's page on the passports, opened again."
+   }
+  ]
+ },
+ "334e563d19": {
+  "stems": [
+   "b16b8f11a7",
+   "fc0f336bcf",
+   "627f9b0ce4",
+   "334e563d19"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "medium"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   },
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": false,
+    "why": "'told each factory how much to make'",
+    "problem": "Right question, and only one answer fits. But the key misstates the reward: F50 has a bonus for reaching the plan's total (\"the total number of units of footwear to produce in a given year\"), not something for each pair, and our own context says the same (\"by making as much as the government had ordered\"). Key and context should tell one story."
+   },
+   {
+    "pass": true,
+    "why": "'told each factory how much to make', while the newspaper's report ends the choice that they had not heard.",
+    "problem": "Passes: key and context now tell one story, and it is F50's. But 'The party's own newspaper' names no party, and this question is met alone, so a 6th grader may ask which party."
+   }
+  ]
+ },
+ "e559752a7b": {
+  "stems": [
+   "e559752a7b"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ }
+}

@@ -5,15 +5,15 @@
    "tier": 3,
    "topic": "when-the-price-is-held-down",
    "strand": "government",
-   "question": "Diocletian, the emperor of Rome, set a price ceiling on more than a thousand goods in AD 301, to stop prices from climbing. The list ran from eggs to lions. A price ceiling is the most that anyone may charge, and a man who asked for more could be put to death. Lactantius, a writer of the time, told what followed. What did the sellers do?",
+   "question": "Prices in the Roman Empire had been climbing for years. In AD 301 the emperor Diocletian drew up a list of more than a thousand goods, from eggs to lions, and set the most that anyone could charge for each. A limit of that kind is called a price ceiling. A seller might find that the list allowed him less than his goods had cost him, but if he asked for more he could be put to death. Lactantius, a writer of the time, said that goods soon became harder to find than they had ever been. What had the sellers done?",
    "answer": "They stopped putting their goods out for sale",
    "choices": [
     "They had the emperor's treasury pay them the difference",
-    "They stopped putting their goods out for sale",
-    "They sold goods at the listed prices and made it up in numbers",
-    "They cut their prices below the list to draw buyers"
+    "They sold at the listed prices and made it up in numbers",
+    "They went on selling at a loss, for fear of the law",
+    "They stopped putting their goods out for sale"
    ],
-   "context": "Lactantius, who was no friend of the emperor, wrote that men were \"afraid to expose anything to sale\" and that goods grew scarcer than ever. A man who must sell for less than a thing cost him would sooner not sell it at all. In the end, he says, the law had to be dropped.",
+   "context": "Lactantius, who was no friend of the emperor, wrote that men were \"afraid to expose anything to sale.\" The law punished a man for hiding his goods as well, and traders hid them all the same. A man who must sell for less than a thing cost him would sooner not sell it at all. In the end, Lactantius says, the law had to be dropped.",
    "facts": [
     "F28",
     "F33",
@@ -25,7 +25,7 @@
    "tier": 3,
    "topic": "when-the-price-is-held-down",
    "strand": "government",
-   "question": "The mayor of a small city caps the price of bread at half of what it was, so that poor families can eat. Until that day the bakers sold every loaf they baked, and anyone who would pay the price found one. What does the city see a month later?",
+   "question": "The bakers of a small city charge four dollars for a loaf of bread. They sell every loaf that they bake, and anyone who will pay four dollars can get one. The mayor wants poor families to have more bread, so he makes a law that no baker may charge more than two dollars. With the flour, the ovens and the helpers, a loaf costs the bakers about three dollars to make, and the law does nothing to change that. What does the city see a month later?",
    "answer": "More people come for bread, and less of it is baked",
    "choices": [
     "More people come for bread, and less of it is baked",
@@ -33,7 +33,7 @@
     "The same people come for bread, and less of it is baked",
     "The same people come for bread, and as much is baked"
    ],
-   "context": "At half the price people want more bread, and a baker who earns so much less on each loaf bakes fewer. The gap between what people want at a price and what is brought to sell is called a shortage. A family with the money in its hand can now find the shelf empty.",
+   "context": "At half the price people want more bread, and a baker who loses a dollar on each loaf bakes fewer or stops. The gap between what people want at a price and what is brought to sell is called a shortage. A family with the money in its hand can now find the shelf empty.",
    "facts": [
     "F1",
     "F3"
@@ -44,19 +44,21 @@
    "tier": 3,
    "topic": "when-the-price-is-held-down",
    "strand": "government",
-   "question": "An earthquake and a fire in April 1906 destroyed more than half of the homes in San Francisco and left about 225,000 people with nowhere to live. No law held rents down, and they rose. The San Francisco Chronicle of May 24 printed its housing ads. What did the ads show?",
-   "answer": "Far more homes on offer than people asking for one",
+   "question": "An earthquake and a fire destroyed more than half of the homes in San Francisco in April 1906. Perhaps one person in five left the city for a time, and some lived in camps, but most stayed and needed a home. No law held rents down, so a family now had to pay more than before for the same number of rooms. Five weeks after the earthquake the San Francisco Chronicle printed 64 ads from people with a home to rent and only 5 from people looking for one. There were cheap homes among them as well as costly ones. How could there still be homes to rent?",
+   "answer": "At the higher rents, families made do with fewer rooms",
    "choices": [
-    "Far more people asking for a home than homes on offer",
-    "Many homes for sale, but not a single one to rent",
-    "No homes on offer at all, for rent or for sale",
-    "Far more homes on offer than people asking for one"
+    "Builders had already replaced all the homes that were lost",
+    "The camps had room for everyone who had lost a home",
+    "At the higher rents, families made do with fewer rooms",
+    "Owners were asking for rents that nobody could pay"
    ],
-   "context": "The paper carried 64 offers of homes to rent and 5 ads from people who wanted one. As rents rose, people made do with less room, and each house that still stood took in, on average, about 40 percent more of them. In 1946 the law held the city's rents down, and for every 10 ads that offered a home there were 375 from people looking.",
+   "context": "The rooms that one family gave up went to another, and about 40 percent more people lived in each home than before. In 1946, forty years later, there had been no new earthquake, but a law held the city's rents down, and nobody had a reason to take less room. For every 10 ads that offered a home there were then 375 from people looking.",
    "facts": [
     "F4",
     "F5",
-    "F6"
+    "F6",
+    "F36",
+    "F37"
    ],
    "grade_note": "A real city shows that a shortage is not the same as having few of a thing (G7.2, G7.6)."
   },
@@ -64,13 +66,13 @@
    "tier": 3,
    "topic": "when-the-price-is-held-down",
    "strand": "government",
-   "question": "Federal law held down the price of gasoline in 1979, so that drivers would not have to pay more. In Los Angeles the cars stood in line around the block. A firm there called the Jockey Club charged a driver $150 for the first month and $50 for each month after that, and the gasoline was extra. What did the driver get for the money?",
-   "answer": "Someone to do the waiting for him",
+   "question": "Federal law in 1979 held down the price of gasoline. At that price drivers wanted more gasoline than there was, and in Los Angeles they waited for hours in lines that ran around the block. A company called the Jockey Club would do the waiting for a driver who could not spare the time. It charged him $150 for the first month and $50 for each month after that, and he still had to pay for his gasoline. What does the club's business show about the law?",
+   "answer": "The low price at the pump was not all that a driver paid",
    "choices": [
-    "A seat in a shared car to work",
-    "Someone to do the waiting for him",
-    "A second license plate for his car",
-    "A key to a pump kept for members"
+    "A still lower price at the pump would have ended the lines",
+    "The low price had led the stations to sell more gasoline",
+    "The law let a driver pay the station to be served first",
+    "The low price at the pump was not all that a driver paid"
    ],
    "context": "The law kept down what a driver paid in dollars, so he paid in hours instead, and his hours in line brought no more gasoline to the pump. The economist Hugh Rockoff writes that the money and the time together often came to more than gasoline would have cost with no cap.",
    "facts": [
@@ -84,36 +86,36 @@
    "tier": 3,
    "topic": "when-the-price-is-held-down",
    "strand": "government",
-   "question": "Assar Lindbeck, a Swedish economist, wrote, \"In many cases rent control appears to be the most efficient technique presently known to destroy a city—except for bombing.\" Rent control is a law that holds rents down, to help tenants with little money. No bomb falls, yet the buildings go to ruin. How does such a law do that?",
-   "answer": "Landlords stop mending homes that people will take as they are",
+   "question": "Rent control is a law that holds rents down, to help tenants with little money. Assar Lindbeck, a Swedish economist, wrote, \"In many cases rent control appears to be the most efficient technique presently known to destroy a city—except for bombing.\" The landlord may not raise the rent enough to pay for the paint, the pipes and the roof, so he lets them go. The paint peels and the pipes leak. A baker who sold spoiled bread would soon have no customers, and these tenants are free to leave. Why does the landlord not fear that his homes will stand empty?",
+   "answer": "So many people want a home at that rent that each is taken",
    "choices": [
-    "Tenants come and go so often that the homes wear out",
-    "The city takes over the repairs and runs out of money",
-    "Landlords stop mending homes that people will take as they are",
-    "Landlords must take in more families than the homes can hold"
+    "The city pays him the rent of any home that stays empty",
+    "So many people want a home at that rent that each is taken",
+    "His tenants do the mending and take the cost off the rent",
+    "His tenants trust him to mend the homes in the end"
    ],
-   "context": "At a rent held down by law, more people want each home than can have it, so a landlord loses no one by letting the paint peel and the pipes leak. Tenants in fact move less often, since a cheap home is hard to find again. Vietnam's foreign minister said in 1989 that the Americans had not been able to destroy Hanoi, \"but we have destroyed our city by very low rents.\"",
+   "context": "A landlord who loses no one by it will let the paint peel and the pipes leak. Tenants in fact move less often, since a cheap home is hard to find again. Vietnam's foreign minister said in 1989 that the Americans had not been able to destroy Hanoi, \"but we have destroyed our city by very low rents.\"",
    "facts": [
     "F10",
     "F11",
     "F12",
     "F30"
    ],
-   "grade_note": "Cause and effect in two steps: a line at the door removes the reason to please (G7.6)."
+   "grade_note": "Why a price ceiling takes away a seller's reason to please, a grade 7 to 8 effect of price controls."
   },
   {
    "tier": 3,
    "topic": "when-the-price-is-held-down",
    "strand": "government",
-   "question": "The French government began in 1914 to hold rents down, and by 1948 tenants in Paris paid so little that almost none of them moved. Young couples lived with their parents while they looked for an apartment. The writer Bertrand de Jouvenel described how a young wife went about the search. What did he say took up most of her time?",
-   "answer": "Watching for an old tenant to die",
+   "question": "The French government began to hold rents down in 1914, when the First World War broke out. By 1948 a tenant in France paid only about 2 percent of his income in rent. Nobody would give up an apartment that cheap, so almost none came empty, and young couples in Paris had to live with their parents. The writer Bertrand de Jouvenel told how a young wife would follow people home from the park and pay a janitor to send her word. What was she waiting for?",
+   "answer": "An old tenant to die in his bed",
    "choices": [
-    "Writing letters to the housing office",
-    "Begging old tenants to share a room",
-    "Standing in line at new buildings",
-    "Watching for an old tenant to die"
+    "A tenant to fall behind with his rent",
+    "A new building to open its doors",
+    "An old tenant to die in his bed",
+    "A rich family to move to the country"
    ],
-   "context": "De Jouvenel wrote that old people sunning themselves in the park were followed home, and that the wife struck a bargain with the janitor so that she would be the first to hear. When the law will not let the rent decide who gets a home, something else decides it: luck, a friend, a bribe, or being in the home already.",
+   "context": "\"Deaths are the only opportunity,\" de Jouvenel wrote, so the wife looked for old people sunning themselves in the park. When the law will not let the rent decide who gets a home, something else decides it: luck, a friend, a bribe, or being in the home already.",
    "facts": [
     "F13",
     "F14",
@@ -126,55 +128,55 @@
    "tier": 3,
    "topic": "when-the-price-is-held-down",
    "strand": "government",
-   "question": "Nicolás Maduro's government in Venezuela held down the prices of flour, milk and sugar by law, so that poor families could afford them. Shoppers stood in line for hours to buy at those prices. Luis Vicente León, the head of a polling firm, said in 2015 that nearly 70 percent of the people in the lines were there for one purpose. What was it?",
-   "answer": "To sell the goods again for far more",
+   "question": "The governments of Hugo Chávez and Nicolás Maduro in Venezuela set low prices by law for flour, milk and sugar, so that poor families could afford them. The shops ran out of these goods day after day, and people stood in line for hours to get some. Luis Vicente León, the head of a polling firm, said in 2015 that nearly 70 percent of the people in the lines were there to buy the goods and sell them again. The law forbade it, but they did it all the same, since on the street the goods brought five to ten times the shop's price. Selling of that kind, against the law, is called a black market. Which of these would have left the street sellers with nothing to gain?",
+   "answer": "Letting the shops charge what people would pay",
    "choices": [
-    "To sell the goods again for far more",
-    "To feed homes of six people or more",
-    "To store up food in case it ran out",
-    "To shop for neighbors too old to stand"
+    "Setting the shops' price by law lower still",
+    "Setting a low price by law for the street as well",
+    "Letting the shops charge what people would pay",
+    "Letting the shops stay open longer every day"
    ],
-   "context": "Venezuelans call such a buyer a bachaquero, after an ant that carries many times its own weight. A survey that year found that people paid these sellers five to ten times the legal price. Buying and selling against the law like this is called a black market, and it grows where a price is held far below what people will pay.",
+   "context": "When flour sells for the same price in the shop and on the street, nobody gains by standing in line to sell it again. A low price set by law for the street would not have done that, since the sellers there were breaking the law already. A black market grows where a price is held far below what people will pay. Venezuelans call such a seller a bachaquero, after an ant that carries many times its own weight. The law was meant to make flour cheap for the poor, and many of them paid more than ever or stood in line all day.",
    "facts": [
     "F16",
     "F17",
     "F18"
    ],
-   "grade_note": "The black market is part of any grade 7-8 lesson on price controls; the case is recent."
+   "grade_note": "What makes a black market pay, reasoned from the price: a grade 7 to 8 idea."
   },
   {
    "tier": 3,
    "topic": "when-the-price-is-held-down",
    "strand": "government",
-   "question": "Berlin's lawmakers froze most rents in the city for five years, beginning in February 2020, to help tenants after the cost of housing had doubled in ten years. Economists at a Berlin institute compared the ads for apartments to rent before the freeze began with the ads of the months that followed. What did they find?",
-   "answer": "Far fewer apartments on offer than before",
+   "question": "The cost of housing in Berlin had doubled in ten years. In February 2020 a new city law froze most rents for five years, so that people would not be priced out of their homes. A landlord with an empty apartment could rent it out under the freeze, but he did not have to: he could sell it, or live in it himself. Economists at a Berlin institute counted the ads for apartments to rent, and there were fewer than half as many as before. Potsdam is the city next door, and the freeze did not apply there. What happened to rents in Potsdam?",
+   "answer": "They rose, as people who found nothing in Berlin looked there",
    "choices": [
-    "As many apartments on offer, at lower rents",
-    "Far fewer apartments on offer than before",
-    "More apartments on offer, as tenants moved around",
-    "As many apartments on offer, but in worse repair"
+    "They stayed as they were, as the law did not reach that far",
+    "They rose, as people who found nothing in Berlin looked there",
+    "They fell, as landlords had to keep up with Berlin's low rents",
+    "They fell, as tenants moved away to cheap homes in Berlin"
    ],
-   "context": "The number of apartments advertised fell by more than half. The freeze helped tenants who already had a home, and it left newcomers and growing families with far fewer to choose from. In Potsdam, the city next door, where the freeze did not apply, rents rose by about 12 percent, and Germany's highest court struck the freeze down in April 2021.",
+   "context": "Rents in Potsdam rose by about 12 percent. The freeze helped tenants who already had a home, and it left newcomers and growing families with far fewer to choose from, so they looked next door. Germany's highest court struck the freeze down in April 2021.",
    "facts": [
     "F19",
     "F20",
     "F21"
    ],
-   "grade_note": "A named modern case of less being brought to sell at a capped price (G7.6)."
+   "grade_note": "A price ceiling in one place moves buyers to the next, a grade 7 to 8 effect that a student can reason out."
   },
   {
    "tier": 3,
    "topic": "when-the-price-is-held-down",
    "strand": "government",
-   "question": "About 5,000 shoppers crowded one meat market in Brooklyn, New York, on October 2, 1946. The government had capped the price of meat to keep it cheap for families, and ranchers were keeping their cattle at home. President Harry Truman announced the end of the cap on October 14. What did Brooklyn's shoppers find by the end of that month?",
-   "answer": "More beef in the shops than they would buy",
+   "question": "Meat was hard to find in American shops in the fall of 1946, though there were millions of cattle on the ranches. The government had set a top price for meat, to keep it cheap for families, and ranchers would not sell their animals for so little. On October 2 about 5,000 people crowded one meat market in Brooklyn, New York, to buy what there was. President Harry Truman did away with the top price in the middle of the month. What did Brooklyn's shoppers find by the end of it?",
+   "answer": "Plenty of beef, at more than the old top price",
    "choices": [
-    "Empty shops still, for the cattle were too young",
-    "Beef in the shops, but only for ration stamps",
-    "Plenty of beef, at the same low price as before",
-    "More beef in the shops than they would buy"
+    "Plenty of beef, at less than the old top price",
+    "Hardly any beef, at more than the old top price",
+    "Plenty of beef, at more than the old top price",
+    "Hardly any beef, at just the old top price"
    ],
-   "context": "The cattle had been there all along: Truman himself said that there were millions of them on the ranges and farms. Once owners could sell at a price worth having, they sent them to market. Meat cost more for a short while, and then its price came down, though not as low as the old cap.",
+   "context": "The cattle had been there all along. Once ranchers could sell at a price worth having, they sent them to market, and by the end of the month the shops had more beef than people would buy. Meat cost more for a short while, and then its price came down, though not as low as the old cap.",
    "facts": [
     "F22",
     "F23",
@@ -186,15 +188,15 @@
    "tier": 3,
    "topic": "when-the-price-is-held-down",
    "strand": "government",
-   "question": "Ship captains brought grain up the Scheldt river to Antwerp in the autumn of 1584, past the forts and guns of the Prince of Parma, whose Spanish army was besieging the city. Antwerp paid them far more than the grain cost in Holland. Then they brought much less of it, months before Parma had finished the bridge that closed the river, and the city soon ran short of food. What had turned them away?",
-   "answer": "A limit that the city set on the price of grain",
+   "question": "A Spanish army under the Prince of Parma lay around the city of Antwerp in 1584 and meant to starve it, but it had not yet closed the river. Boat captains from Holland ran past the army's guns with grain, because in Antwerp it brought three or four times what it cost at home. Then the leaders of the city set a low top price for grain, so that their people could afford bread. \"Parma himself could not have better arranged the blockade,\" wrote the historian John Lothrop Motley. A blockade is the closing off of a place from all supplies. How had a rule meant to feed the people done Parma's work for him?",
+   "answer": "It took away the captains' reason to risk the trip",
    "choices": [
-    "A tax that the city laid on every load of grain",
-    "A line of Spanish warships at the river mouth",
-    "A limit that the city set on the price of grain",
-    "A fire that burned down the docks of the city"
+    "It took away the captains' reason to risk the trip",
+    "It cost the city the money that it needed for soldiers",
+    "It made the captains sell their grain to his army",
+    "It showed him how little grain was left in the city"
    ],
-   "context": "The city's magistrates set the highest price that anyone might take for grain, and it no longer paid a captain to risk his life for it. \"Parma himself could not have better arranged the blockade,\" wrote the historian John Lothrop Motley. The high price had been the reason that the grain came.",
+   "context": "At the old price a captain would risk his life to bring grain, and at the new one he would not. They brought much less of it, months before Parma finished the bridge that closed the river, and the city ran short of food. The high price had been the reason that the grain came.",
    "facts": [
     "F25",
     "F26",
@@ -205,34 +207,48 @@
   }
  ],
  "revised": {
-  "0bebccd37b": {
-   "old_hash": "63441c46f2",
-   "why": "Judge (medium): the stem said that owners with homes to rent had placed ads, which ruled out two choices. The stem now says only that the paper printed its housing ads, and all four are live."
+  "d6147ad9f2": {
+   "why": "Brandon, 2026-12-25: the stem must give the whole scene",
+   "old_hash": "6ed515d663"
   },
-  "2da8390c81": {
-   "old_hash": "4cb4697909",
-   "why": "Judge (two mediums): a sentence in the stem explained the ordinary case and gave the key away, and Lindbeck's line did no work. The sentence is cut and the question now asks what his line means. Fact-check (uncertain): the study of 29 and 8 percent was very likely New York's alone, so it is out of the context."
+  "263dc87f20": {
+   "why": "Brandon, 2026-12-25: the stem must give the whole scene",
+   "old_hash": "6d2e6e9f2b"
   },
-  "6ed515d663": {
-   "old_hash": "fae631bc70",
-   "why": "Fact-check (uncertain): the first step in August 1914 was the government's order, not a law of the lawmakers. The doer is put right; nothing else changes."
+  "1e1b806909": {
+   "why": "Brandon, 2026-12-25: the stem must give the whole scene",
+   "old_hash": "a5a512b7b0"
   },
-  "310875895f": {
-   "old_hash": "7e92e020b0",
-   "why": "Judge (two lows): 'after it' could mean after the freeze had ended, and the key was the only choice with a measure in it. The stem is clearer, and 'more than half' moves to the context."
+  "52f3d1955c": {
+   "why": "Brandon, 2026-12-25: the stem must give the whole scene",
+   "old_hash": "2da8390c81"
   },
-  "6d2e6e9f2b": {
-   "old_hash": "6d2e6e9f2b",
-   "why": "Judge (medium): 'Beef at twice the price, and climbing' was half true, since prices did leap for a while. It gives way to a plainly false first guess. The stem and the key are unchanged."
+  "e74b293efa": {
+   "why": "Brandon, 2026-12-25: the stem must give the whole scene",
+   "old_hash": "310875895f"
   },
-  "078ddf0c37": {
-   "old_hash": "8e4cdbc4ec",
-   "why": "Fact-check errors: the hunger came after the cap and not before it, ships did not stop altogether, and some captains did sell to Parma. All three are put right, and 'three or four times' is softened. Judge (medium): only the key had the city itself act; a tax laid by the city is now its rival. Farnese was still Prince of Parma in 1584 (he became duke in 1586)."
+  "91f5bab955": {
+   "why": "Brandon, 2026-12-25: the stem must give the whole scene",
+   "old_hash": "078ddf0c37"
+  },
+  "02d6ee34a1": {
+   "why": "Brandon, 2026-12-25: the stem must give the whole scene",
+   "old_hash": "f75136a4de"
+  },
+  "be15febd7c": {
+   "why": "Brandon, 2026-12-25: the stem must give the whole scene",
+   "old_hash": "f2fb48a824"
+  },
+  "73869821ba": {
+   "why": "Brandon, 2026-12-25: the stem must give the whole scene",
+   "old_hash": "0bebccd37b"
+  },
+  "018a686aae": {
+   "why": "Brandon, 2026-12-25: the stem must give the whole scene",
+   "old_hash": "8880a89d76"
   }
  },
- "added": {
-  "8880a89d76": "The lead's ruling: Diocletian's price list in place of the weakest rent question. Its stem also gives the price ceiling its name, a core item. Facts F28, F33 and F34."
- },
+ "added": {},
  "dropped": [
   {
    "old_hash": "0faaed93bb",

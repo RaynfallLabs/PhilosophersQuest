@@ -53,7 +53,13 @@ the unit, the question has a tell.
 4. **The core, and the spread.** One story, one question; no more than two keys of the
    same shape in a unit. The scope names THE CORE. Is each item asked? A missing one goes in
    `unit_notes` and is medium on the unit's weakest question ("swap this for ...").
-5. **Clarity.** Understood the first time by this grade? A term used before it is
+5. **The whole scene, and clarity** (Brandon, 2026-12-25; this axis outranks axis 1). A
+   scene reader who knew no key has already read these stems; his findings are in the
+   unit's `scene.json`. Check that each gap he found is closed. Could the reader picture a
+   different scene? Does he know whether it is allowed, how the thing works, what stayed
+   the same? Does another explanation fit? Does the answer only raise the real question?
+   Any of these is high. NEVER ask for context to be cut because it helps the reader: change
+   the choices, or ask the deeper question. Understood the first time by this grade? A term used before it is
    shown? Which "he"? In a made-up case, is everything needed given? Each question is
    asked ALONE: does the stem lean on something only another stem tells? Say so, too,
    when your blind pick came from another stem on the sheet.

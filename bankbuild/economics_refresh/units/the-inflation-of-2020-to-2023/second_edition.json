@@ -1,0 +1,231 @@
+{
+ "2913cc2ee9": {
+  "stems": [
+   "2913cc2ee9"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "9ab95a2f8f": {
+  "stems": [
+   "2a4465a797",
+   "d22cb080d6",
+   "9ab95a2f8f"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   },
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'it paid with dollars that it made for the purpose'"
+   }
+  ]
+ },
+ "0f675e0479": {
+  "stems": [
+   "4ba8b74413",
+   "0f675e0479"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   },
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'enough to push up nearly every price'; 'not that the country was making less'",
+    "problem": "Passes. A sharp 9th grader will ask why two-fifths more dollars did not make prices climb by nearly as much. The answer is that each dollar was spent less often (M2 velocity: 1.435 at the end of 2019, 1.164 in early 2022, https://fred.stlouisfed.org/data/M2V.txt)."
+   }
+  ]
+ },
+ "ca6371ba67": {
+  "stems": [
+   "951282c5f8",
+   "d3aaa13551",
+   "6bbe91c8e0",
+   "5dae87f877",
+   "ca6371ba67"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   },
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'families had had no more dollars to spend in all' and 'Drivers bought nearly as much of it'"
+   },
+   {
+    "pass": true,
+    "why": "'the same number of dollars and spent them all', with nearly as much gasoline bought at a far higher price. The trucks pulled me first, which is the mistake that it tests.",
+    "problem": "Passes. The supposition closes both 'pushed them up' choices, and the context answers the trucks. The key's second 'them' is a little loose, as the first one means the prices."
+   }
+  ]
+ },
+ "c35c697aae": {
+  "stems": [
+   "c35c697aae"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "150ad04dbf": {
+  "stems": [
+   "e323e045e2",
+   "cb1d768cb0",
+   "feba8364c0",
+   "9b06649e64",
+   "150ad04dbf"
+  ],
+  "judge": [
+   {
+    "verdict": "rewrite",
+    "severity": "high"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "fix"
+   },
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'the cure', and loans grew dear"
+   },
+   {
+    "pass": false,
+    "why": "'it adds new dollars to the borrower's account, and he spends them': fewer loans, fewer new dollars.",
+    "problem": "'Few families borrow money to buy it' is on no fact sheet and is not true. The Urban Institute's survey of December 2023 found that 60.5 percent of adults of working age bought groceries with a credit card and about 27 percent did not pay the bill in full (https://www.urban.org/research/publication/how-many-families-take-debt-pay-groceries). It also goes against our own unit the-credit-card: every purchase on a card is a loan from the bank. The wrong choice 'Nothing' leans on the same claim. Two smaller things: 'less money about to spend' trips the reader (about to spend), and the context answers the houses but not the farmers, whose dearer loans a careful reader will argue for."
+   }
+  ]
+ },
+ "f7e3f991bf": {
+  "stems": [
+   "f7e3f991bf"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "b0f105bb09": {
+  "stems": [
+   "b0f105bb09"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "437c3849e1": {
+  "stems": [
+   "437c3849e1"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "87c367aa24": {
+  "stems": [
+   "90435ee3e1",
+   "6c3777035b",
+   "87c367aa24"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "medium"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "fix"
+   },
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'pays the same fixed interest', 'near zero' then 'more than 4 percent'"
+   }
+  ]
+ }
+}

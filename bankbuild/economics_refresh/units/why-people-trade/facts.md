@@ -89,3 +89,8 @@ Each page below was opened on 2026-12-25 unless the line says otherwise. Where a
 | Empty shelf | Rice | none | nothing: four foods | Rice, peanut butter, raisins: American farms grow most of what is eaten of each (F17, F18) |
 | The snow globe | Old and rare, worth thousands | none | nothing: two choices on the snow globe itself, two on people | Worth thousands, the star's own: a toy with a motor, from another man (F33). Calling it off: no source has it |
 | Blue beads | The rifle | none | the only cheap thing, which is the surprise; no word of the stem | Rifle, ax, coat: he asked for beads and nothing else (F34) |
+
+## Added when the stems were rewritten (Brandon's ruling on context, 2026-12-25)
+- F38. Andy George grew the wheat himself (the six months were the time that the wheat took), harvested it by hand and ground it into flour; he got salt from seawater, milked a cow for the cheese, grew a garden and killed the chicken. https://www.smithsonianmag.com/smart-news/making-sandwich-scratch-took-man-six-months-180956674/ (search extract, 2026-12-25)
+- F39. Meriwether Lewis, January 9, 1806, of the common cheap blue and white beads: "these beads constitute the principal circulating medium with all the indian tribes on the river", the blue usually preferred. https://lewisandclarkjournals.unl.edu/item/lc.jrn.1806-01-09 (page opened)
+- F40. Lewis, January 9, 1806 (the page in F39): most of the ships' traders come to the river's mouth every year, and beads are among their goods; the blue is usually preferred to the white.

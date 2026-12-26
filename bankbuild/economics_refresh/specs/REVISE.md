@@ -11,7 +11,8 @@ questions must meet) and `docs/quiz/HOUSE_VOICE.md`.
 
 ## Input, per unit (`bankbuild/economics_refresh/units/<id>/`)
 `draft.json` (the questions), `facts.md`, `gates.json`, `judge.json`,
-`factcheck.json`.
+`factcheck.json`, `scene.json` (a reader who knew no key says what he had to guess:
+close every `gap` and `thin` first, and never cut context to cure a tell).
 
 ## What to do
 For every question, decide KEEP, REVISE or DROP:

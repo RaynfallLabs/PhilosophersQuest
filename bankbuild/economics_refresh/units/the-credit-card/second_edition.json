@@ -1,0 +1,246 @@
+{
+ "a238d3cfed": {
+  "stems": [
+   "146fba9616",
+   "425b3dcea2",
+   "a238d3cfed"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   },
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'the same bank will send her a bill'"
+   }
+  ]
+ },
+ "30de46537a": {
+  "stems": [
+   "83a2b30463",
+   "30de46537a"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "high"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "fix"
+   },
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'the bank may take it and sell it. The meals are eaten and the vacation is over'"
+   }
+  ]
+ },
+ "638ade13ab": {
+  "stems": [
+   "638ade13ab"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "b465dbe859": {
+  "stems": [
+   "fd85687b3f",
+   "22f904b3e9",
+   "b465dbe859"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'in a sense of their own', and the two ways the bank earns"
+   }
+  ]
+ },
+ "c5a9a9e6e7": {
+  "stems": [
+   "5babd73bf1",
+   "b604d27d9b",
+   "a3c6e6eb5d",
+   "dabc5662ef",
+   "c5a9a9e6e7"
+  ],
+  "judge": [
+   {
+    "verdict": "rewrite",
+    "severity": "high"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "fix"
+   },
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'$40 for groceries that he did buy and take home', 'a law ... to help a customer'",
+    "problem": "Passes. The context leaves the story open: the reader asks what happens once the bank has decided. (12 CFR 1026.13(e): if the error occurred, the creditor must credit the disputed amount.) The grade_note still speaks of cancelling the card, which is no longer a choice."
+   },
+   {
+    "pass": true,
+    "why": "'may hold back the money that is in dispute', and the $40 is for groceries that he 'did buy and take home'.",
+    "problem": "Passes. The rule is told and must be applied, and 'Nothing' and '$130' are real mistakes. The Federal Trade Commission's page says it in the same way: 'you have to pay any part of the bill that's not in question'. The fourth choice is hollow: having written in time is no reason to pay the $90, and nobody will pick it. Splitting the loss is a mistake that a pupil does make."
+   }
+  ]
+ },
+ "7705a0a53f": {
+  "stems": [
+   "69074fcc83",
+   "7705a0a53f"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   },
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "57213491a9": {
+  "stems": [
+   "57213491a9"
+  ],
+  "judge": [
+   {
+    "verdict": "ok",
+    "severity": "low"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   }
+  ]
+ },
+ "3f12ba4474": {
+  "stems": [
+   "ca6a044dd8",
+   "4b6420e3dc",
+   "3f12ba4474"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "high"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "ok"
+   },
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'The whole count is forgiven if the $600 is paid by the end'",
+    "problem": "Passes, and the two readings that the judge found are gone. The context brings in \"the bank\", though the stem speaks only of a store's card."
+   }
+  ]
+ },
+ "f72c39f885": {
+  "stems": [
+   "e7df68f7bd",
+   "32789add4d",
+   "f72c39f885"
+  ],
+  "judge": [
+   {
+    "verdict": "fix",
+    "severity": "medium"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "fix"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'did not think that it was only a matter of having too little cash', 'the card made them no cheaper' close two of the others",
+    "problem": "Passes. \"The pain of paying\" is not in F31, but it is Prelec's own idea: the abstract of Prelec and Loewenstein, \"The Red and the Black\" (Marketing Science, 1998), speaks of \"the pleasure of consumption and the pain of paying\". Worth a line on the fact sheet."
+   }
+  ]
+ },
+ "39ec35e539": {
+  "stems": [
+   "deba987b24",
+   "1e9b283af6",
+   "39ec35e539"
+  ],
+  "judge": [
+   {
+    "verdict": "rewrite",
+    "severity": "high"
+   }
+  ],
+  "facts": [
+   {
+    "verdict": "fix"
+   },
+   {
+    "verdict": "ok"
+   }
+  ],
+  "recheck": [
+   {
+    "pass": true,
+    "why": "'the person whose name was on a card owed whatever a thief had spent' and 'no more than $50'"
+   }
+  ]
+ }
+}
