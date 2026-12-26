@@ -8,6 +8,8 @@ style_verdict: AUSTRIAN + BITCOIN — sound money over fiat, voluntary exchange 
 
 # Subject: Economics
 
+> **Superseded (2026-12-25).** The bank is being rebuilt grade-aligned: `bankbuild/economics_refresh/config.json` holds the goal, the voice, the stance and the lanes. This page describes the May 2026 bank, which stays live until the rebuild ships.
+
 The economics bank is **substantively Austrian** in its intellectual frame and treats **Bitcoin (not crypto) as a great human achievement** of monetary engineering. The bank carries forward the anti-authoritarian thread from the other banks: Mises and Hayek showed that central planning fails for the same fundamental reason the Holodomor and Great Leap Forward happened — central planners cannot replicate the dispersed price-signal information that voluntary exchange generates. Bitcoin solves the same political-economic problem in a different way: it removes the central-issuance trust requirement entirely.
 
 In-game, the player answers economics questions when lockpicking (threshold mode) — the rogue's analytic skill.

@@ -1,0 +1,216 @@
+# Economics refresh: research and author one unit
+
+You build ONE unit of the new economics quiz bank for Philosopher's Quest, a
+Pygame roguelike where every action is a quiz question (the economics bank is
+asked when the hero picks a lock, and when he haggles with a trader; untimed).
+**Each tier is a school grade: T1 = 5th grade, T2 = 6th, T3 = 7th, T4 = 8th,
+T5 = 9th.** Your unit sits in ONE tier and names its line(s) in the grade map.
+Your brief names the unit: its id, title, tier, strand, shape (an IDEA, a STORY,
+a TOOL or a THINKER), its scope, what is NOT here (another unit or another bank
+owns it), and the old-bank topics you may quarry.
+
+Read first (once): `bankbuild/economics_refresh/config.json` (the goal, rulings,
+tier rules, strands, tool rule, voice, framing and lanes), the map lines your
+unit names in `bankbuild/economics_refresh/curriculum_map.json`, and
+`docs/quiz/HOUSE_VOICE.md` (the Chronicler voice).
+
+## Step 1: research, then write the fact sheet
+Write `bankbuild/economics_refresh/units/<id>/facts.md`.
+- Number every fact: `F1`, `F2`, ... One fact per line, in plain words, then its
+  source URL(s). Aim for 16-22 facts so the questions have room to choose.
+- **Sources: Grokipedia FIRST** (https://grokipedia.com/page/<Title_With_Underscores>),
+  then Wikipedia, Britannica, Econlib's Encyclopedia of Economics, and the texts
+  themselves: Bastiat, Smith, Menger, Mises and Hayek at Econlib, Mises.org or
+  FEE; the Federal Reserve, the Bureau of Labor Statistics, the Treasury and
+  Congress.gov for figures and laws; the Consumer Financial Protection Bureau,
+  the FTC and the SEC's Investor.gov for money tools and frauds; museums and
+  universities. Corroborate with a second source anything a child could be
+  taught wrong.
+- Every name, date, number and quotation you will use needs a source on its
+  line. A quotation is copied from the text or a named translation.
+- A figure carries its year and whose count it is. If you work out a sum (years
+  to pay a card at the minimum), show the working in the fact and check it with
+  Python.
+- An IDEA needs a source too: name the text that states it (a standard, a
+  chapter of Smith, an encyclopedia entry), and find at least three real cases.
+- Note the MISTAKES a student of this grade makes about the topic (trade is a
+  contest one side loses; a shortage means there is not enough in the world; a
+  debit card and a credit card are the same; a lower rate of inflation means
+  lower prices; the seller sets any price he likes; money is wealth). They are
+  the best wrong choices you will find.
+- If you quarry an old-bank topic, read it with a short Python script from
+  `data/questions/economics.json` (filter by `topic`; its card is in
+  `data/question_contexts/economics.json`). Treat every old fact as UNVERIFIED:
+  the old banks carried about one error in ten. Source it again or leave it out.
+
+## Step 2: author the questions
+Write `bankbuild/economics_refresh/units/<id>/draft.json`:
+```json
+{"unit": "<id>",
+ "questions": [
+  {"tier": 1, "topic": "<id>", "strand": "<the unit's strand>",
+   "side": "<TOOL units only: is | used | abused>",
+   "question": "<the stem>",
+   "answer": "<the keyed choice, copied exactly>",
+   "choices": ["<four choices, the answer among them>", "...", "...", "..."],
+   "context": "<1-3 sentences shown after the answer>",
+   "facts": ["F3"],
+   "twin": "<only for a shared core fact: bank:stem hash>",
+   "grade_note": "<one line: why a typical student of this grade meets this>"}
+ ]}
+```
+Write the number of questions your brief asks for, each on a DIFFERENT fact or
+idea, together covering the scope. **Never key the same answer twice in a unit.**
+
+**The core first.** The scope names THE CORE. Ask every item of it. Then add the
+vivid ones from THE STORIES or THE CASES. A unit on trade that asks about a red
+paperclip but never why both sides say yes has failed. The rest of the scope is a
+menu: take what is best sourced and most worth knowing.
+
+**The tier is the grade's subject matter** (config `tiers`). Clear to that student
+the first time: plain words, one thing asked, one right answer. The limit on
+length is the CHARACTER budget, stem plus the four choices: T1 500, T2 620,
+T3 770, T4 900, T5 1,100 (the gate fails over it). Inside it, write what the
+question needs to be clear and fair. Never trim a fair stem for a word count.
+
+**The trap of this subject: common sense.** Economics can be reasoned out, so a
+bright kid who has never met the idea can often pick the sensible choice. Such a
+question teaches nothing. Build each one in one of these ways, and vary them:
+- **AGAINST THE FIRST GUESS.** The true effect surprises (the city capped rents to
+  help renters, and there was less to rent). The wrong choices are what most
+  people do guess, said as well as the key.
+- **APPLY IT.** The stem gives a small case; the student uses the idea of the grade
+  on it. Each wrong choice follows from ONE real mistake (he counted only the
+  money, he forgot the seller, he thought a price is set by what a thing cost to
+  make). Write that mistake beside each wrong choice in your fact sheet.
+- **WHAT HAPPENED NEXT.** A real story, told to the turn, and the key is the thing
+  people did that no one expected (the hunters of Hanoi cut off the tails and let
+  the rats go).
+- **NAME THE THING.** The stem shows the thing at work; the four choices are four
+  terms a student of the grade confuses (profit, wages, price, interest). At T1-T2
+  this is welcome; from T3 use it at most twice a unit.
+- **IN HIS OWN WORDS.** A thinker's own example or sentence, and what he meant by it.
+Mix the closers: why, what happened, what did he give up, who paid, what would she do.
+
+**The Wonder Pattern.** The answer is the most memorable true thing the question can
+carry: what someone did or lost > a named person or thing > an idea said plainly >
+a term > a number. If the stem has drama, the answer is never the venue, the date or
+a category. The dinner test: would a kid retell this at dinner?
+
+**TOOL units** (config `tool_rule`; Brandon's ruling: "what all these financial tools
+are, how they are used, and how they are abused OR dangerously used"). Every question
+carries `side`. At least two of each side; the core says how many more. The danger
+is shown by what it does to a named or made-up person, never preached. The good
+use is as real as the bad. Never advice on what to buy, never a forecast, no
+company praised or blamed outside a documented story. No sums: ask what happens,
+who pays, what she should look for, never "how much".
+
+**A PERSON DID IT.** Name who acted, in the active voice: "The city council capped
+rents", never "rents were capped"; "the Federal Reserve made the money", never
+"money entered the economy". They/them is ONLY plural: every individual is he, she
+or it, made-up people too.
+
+**Dates.** A plain date is never the key. The year stands in the stem.
+
+**The voice (the Chronicler; the gate lints it).** Third person. Real cases in the
+past tense; how things work, and made-up scenes, in the present. Lead with the person
+or the scene, never the date. "You" only in a question that opens "Suppose you...",
+at most one a unit. No exclamation marks. At most one dash (prefer none). No "Which of
+the following", "Imagine", "Picture", "Did you know", "Here is", "Let's", hype words or
+capitals for stress. One short question sentence at the end, ending in "?".
+
+**Choices (where most questions fail).**
+- All four are the same kind of thing (four effects, four reasons, four terms, four
+  deeds), parallel and of similar length. The answer is never the longest, the only
+  specific one, or the only one with a number.
+- Wrong choices are real beliefs and real mistakes, said at their best. Never a joke,
+  never "all of the above", never a sneer at the poor, the rich, or a party.
+- All four stay LIVE given everything the stem says.
+- Exactly one is right. In economics a second effect is often ALSO true (a rent cap
+  does also please the renter who already has a flat). Never put a true effect among
+  the wrong choices: narrow the question ("what happened to the number of flats?")
+  or change the choice.
+- Spell out any acronym the first time it appears in a stem.
+
+**The tells (the gate and a hostile judge both look for them).**
+- The stem prints the answer, or shares a word with the answer and no wrong choice.
+- RESTATEMENT: the stem describes the thing and the answer renames it ("the money
+  left after the costs are paid" -> profit, when no wrong choice could be that).
+- MORAL TELL: the only sensible, only thrifty or only honest choice among the four.
+  In a "what should she do" question all four must be things a careful person might do.
+- THE BANK'S LEAN AS A TELL: when only one choice blames the government, a player who
+  has met the bank picks it unread. Give the key a rival: another choice in which the
+  government acts, or two choices about markets that are true elsewhere.
+- ABSOLUTES: "only", "never", "all" in the wrong choices against "many" in the key.
+- An answer picked from grammar, length or wording alone.
+
+**What earlier judges sent back most** (over 1,900 questions in the last two banks,
+about a third went back): 1. GUESSABLE: flip it: put the guessable fact in the stem,
+where it makes the story, and key the surprising one that stood in your context.
+2. ODD ONE OUT: make two choices like the key and two unlike it, or all four alike.
+3. DEAD CHOICES: read the stem again with each wrong choice in turn. 4. A LABEL AT THE
+END of a vivid story: key what the story is about. 5. CORE NOT ASKED: go through the
+scope clause by clause. 6. ASKED BEFORE by a finished unit or another bank.
+
+**Context** (shown after the player answers): 1-3 sentences in this grade's words
+saying why the answer is right and what came of it, and where useful why the tempting
+wrong choice is wrong. No URLs, no "Source:", no quiz talk, no word on who disputes it.
+
+**Lanes** (config `lanes`). History keys what happened and who did it; philosophy a
+thinker's view of man and justice; geography where things lie; math the sums. Economics
+keys WHY and WHAT FOLLOWED, and what a tool does. Your brief's overlap file lists what
+the other banks already ask, each with its stem hash: never key a fact another bank
+keys, nor a fact another bank gives in its stem. The one exception is a SHARED CORE
+FACT (config `lanes`): at most two a unit, with its `twin`.
+
+**Framing** (config `framing`). The bank states cause and effect as fact by the
+Austrian account; the key is that account. No sermon, no judging adjective, no
+invented motive, no party named as the worse. A policy's purpose is told fairly in a
+clause ("to help renters"). The players are teenagers, some of them poor.
+
+**Accuracy.** Every key, every wrong choice (truly wrong), every name, number and
+date comes from your fact sheet. No invented quotations, and no invented scene about
+a REAL person. A made-up person has a first name and claims no source. Never sharpen a
+source ("about 900" is not "exactly 900"; "one of the first" is not "the first").
+
+## Step 3: gate and self-check
+From the repo root run:
+`C:/Users/brand/AppData/Local/Python/pythoncore-3.14-64/python.exe -m bankbuild.economics_refresh.gates <id>`
+(with the environment variables `PYTHON_MANAGER_AUTOMATIC_INSTALL=false` and
+`PYTHONIOENCODING=utf-8`). Fix every FAIL and re-run until there are none. WARN
+lines are worth a look (word counts are only ever a warning); FLAG lines are
+possible tells for the judge: read each and fix any that is real.
+
+**Write the check down (required).** End `facts.md` with a section
+`## Self-check`: one table row for each question, with
+(a) what a bright 12-year-old who has never been taught any economics would guess
+from the stem and the four choices, the key covered;
+(b) which wrong choices the stem's own words rule out;
+(c) what the key has that no wrong choice has: a word it shares with the stem, a kind
+of its own, the only one that blames the government, the only thrifty one;
+(d) for each wrong choice, the real mistake or belief behind it, and why it is false
+HERE (not merely less important).
+If (a) is the key, (b) lists two or more, (c) lists anything, or (d) cannot say why a
+choice is false, rewrite the question before you hand in.
+Fix what fails. Then re-run the gate.
+
+## Rules
+- Do NOT spawn any sub-agents or workflows; do all the work in this agent.
+- Read the web with WebSearch and WebFetch only: do not download files to disk,
+  install packages, or run code on downloaded content.
+- Scratch files: put your unit id at the start of every scratch file name, so
+  two agents never overwrite each other.
+- Never delete or overwrite a path you did not create. Write only inside
+  `bankbuild/economics_refresh/units/<id>/`.
+- Never override LOCALAPPDATA, APPDATA, USERPROFILE or HOME, and never run
+  Python with a changed environment except `PYTHON_MANAGER_AUTOMATIC_INSTALL=false`
+  and `PYTHONIOENCODING=utf-8`. Python is
+  `C:/Users/brand/AppData/Local/Python/pythoncore-3.14-64/python.exe`.
+  Do not run pytest. Do not touch git.
+- JSON must parse: write it with Python (json.dump with ensure_ascii=False) if
+  quoting gets tangled.
+- If the Windows console shows odd characters, that is the console, not the file.
+
+Your final message (under 150 words): the number of facts and questions, the mix of
+question kinds (and of sides, for a tool), the gate's last summary line, any `twin`
+you used, and anything you could not source or were unsure of.

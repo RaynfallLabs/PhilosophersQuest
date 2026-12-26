@@ -39,7 +39,7 @@ SUBJECT_TIER_BUDGETS: dict[str, dict[int, int]] = {
     "philosophy":{1: 660, 2: 770, 3: 930, 4: 1100, 5: 1200},  # added 2026-05-24 per philosophy audit §1 — was falling through to DEFAULT (600/700/750/950/1000) but PHILOSOPHY_TEMPLATES.md §6 per-field caps imply 660/770/930/1100/1320 totals. 65s timer (50+1.5*WIS) easily supports; T5 cap held at 1200 (covers >95% of bank with reading-comfort margin)
     "history":   {1: 500, 2: 620, 3: 770, 4: 900, 5: 1100},  # rebuild 2026-05-24 — matches cooking/animal/geography profile; 50s timer (34+1.6*WIS) supports; story-led voice with named-person stems + impact statements + cool-fact-is-answer needs the room
     "theology":  {1: 280, 2: 480, 3: 680, 4: 900, 5: 1100},
-    "economics": {1: 280, 2: 480, 3: 680, 4: 900, 5: 1100},
+    "economics": {1: 500, 2: 620, 3: 770, 4: 900, 5: 1100},  # 2026-12-25 grade-aligned rebuild: the history, geography, animal and cooking profile; untimed
     "trivia":    {1: 280, 2: 480, 3: 680, 4: 900, 5: 1100},
     "grammar":   {1: 600, 2: 700, 3: 750, 4: 950, 5: 1000},  # added 2026-05-25 per GRAMMAR_FRAMEWORK.md §6 — T4 needs room for multi-sentence etymology/grammarian-history stems (avg 265c + choices); T5 covers rhetorical-figure recognition + advanced syntax; lifted from docs/quiz/grammar_strategies.md 2026-05-12
     "math":      {1: 280, 2: 400, 3: 550, 4: 750, 5: 900},  # added 2026-05-28 per MATH_TEMPLATES.md §2 — 16s combat timer drives tightest caps in game; T1 numeric-only (avg ~30c stem + 4 short numeric choices), T2 adds short setups, T5 polynomial expansions fit in 900
