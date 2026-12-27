@@ -1,51 +1,4 @@
 {
- "f6935e9453": {
-  "first": {
-   "question": "Miguel Hidalgo, a village priest in Mexico, rang his church bell before dawn on September 16, 1810 and called his people to rise against bad government, in the Cry of Dolores. Thousands of poor farmers and miners followed him. When they took the city of Guanajuato they killed creoles, the whites born in America, along with Spaniards. The king's soldiers shot Hidalgo the next year. Who led Mexico out of Spain's empire at last, in 1821?",
-   "answer": "A creole officer who had fought Hidalgo's rebels",
-   "choices": [
-    "A priest who had once been Hidalgo's student",
-    "A creole officer who had fought Hidalgo's rebels",
-    "A general whom Simón Bolívar had sent north",
-    "A Zapotec lawyer who had learned Spanish at twelve"
-   ],
-   "context": "Agustín de Iturbide had turned down a rank in Hidalgo's army and fought the rebels for Spain. José María Morelos, a priest who had been Hidalgo's student, led the rebels after him until the king's soldiers shot him in 1815. Rich creoles feared Hidalgo's crowd more than they disliked the king, until reformers took power in Spain in 1820 and threatened the Church and the old privileges. No record of Hidalgo's words was made on the day, so every version of the Cry comes from later."
-  },
-  "first_hash": "6e4b80a6ff",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "6e4b80a6ff",
-    "was": {
-     "question": "Miguel Hidalgo, a village priest in Mexico, rang his church bell before dawn on September 16, 1810 and called his people to rise against bad government, in the Cry of Dolores. Thousands of poor farmers and miners followed him. When they took the city of Guanajuato they killed creoles, the whites born in America, along with Spaniards. The king's soldiers shot Hidalgo the next year. Who led Mexico out of Spain's empire at last, in 1821?",
-     "answer": "A creole officer who had fought Hidalgo's rebels",
-     "choices": [
-      "A priest who had once been Hidalgo's student",
-      "A creole officer who had fought Hidalgo's rebels",
-      "A general whom Simón Bolívar had sent north",
-      "A Zapotec lawyer who had learned Spanish at twelve"
-     ],
-     "context": "Agustín de Iturbide had turned down a rank in Hidalgo's army and fought the rebels for Spain. José María Morelos, a priest who had been Hidalgo's student, led the rebels after him until the king's soldiers shot him in 1815. Rich creoles feared Hidalgo's crowd more than they disliked the king, until reformers took power in Spain in 1820 and threatened the Church and the old privileges. No record of Hidalgo's words was made on the day, so every version of the Cry comes from later."
-    },
-    "why": "The reader could not know what happened between 1811 and 1821 and was left asking why a man who had fought the rebels should win their war. Iturbide and his turning are told now, and the question asks for its cause."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that by 1820 the rebels were few, and that a new government in Spain had frightened the rich creoles and the Church, who had stood by the king till then. The priest who was once Hidalgo's student also needs ruling out, by a word that he was shot too."
-  },
-  "check": {
-   "of": "9f66087cf017",
-   "round": "k6",
-   "verdict": "pass",
-   "why": "",
-   "note": "Iturbide refused a lieutenant general's rank from Hidalgo; Spain's liberal constitution came back in 1820; the plan of 1821 promised the Catholic faith alone and drew the clergy and the landed families. Ferdinand VII was alive, so that choice is false.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Agust%C3%ADn_de_Iturbide",
-    "https://en.wikipedia.org/wiki/Mexican_War_of_Independence"
-   ]
-  }
- },
  "25749c344d": {
   "first": {
    "question": "Simón Bolívar, born to one of the richest creole families in Venezuela, owned slaves as well as land. He led his country's war for independence from Spain, but by 1815 he had lost it and fled to the island of Jamaica. The next year he landed in Venezuela again, with about 300 men and with rifles, powder and money for many more. Who had given him the arms and the money?",
@@ -301,6 +254,69 @@
     "https://www.college.columbia.edu/sites/default/files/1805%20Haitian%20Constitution.pdf",
     "https://en.wikipedia.org/wiki/1804_Haitian_massacre",
     "https://en.wikipedia.org/wiki/Saint-Domingue"
+   ]
+  }
+ },
+ "a17fc02af7": {
+  "first": {
+   "question": "Miguel Hidalgo, a village priest in Mexico, rang his church bell before dawn on September 16, 1810 and called his people to rise against bad government, in the Cry of Dolores. Thousands of poor farmers and miners followed him. When they took the city of Guanajuato they killed creoles, the whites born in America, along with Spaniards. The king's soldiers shot Hidalgo the next year. Who led Mexico out of Spain's empire at last, in 1821?",
+   "answer": "A creole officer who had fought Hidalgo's rebels",
+   "choices": [
+    "A priest who had once been Hidalgo's student",
+    "A creole officer who had fought Hidalgo's rebels",
+    "A general whom Simón Bolívar had sent north",
+    "A Zapotec lawyer who had learned Spanish at twelve"
+   ],
+   "context": "Agustín de Iturbide had turned down a rank in Hidalgo's army and fought the rebels for Spain. José María Morelos, a priest who had been Hidalgo's student, led the rebels after him until the king's soldiers shot him in 1815. Rich creoles feared Hidalgo's crowd more than they disliked the king, until reformers took power in Spain in 1820 and threatened the Church and the old privileges. No record of Hidalgo's words was made on the day, so every version of the Cry comes from later."
+  },
+  "first_hash": "6e4b80a6ff",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "6e4b80a6ff",
+    "was": {
+     "question": "Miguel Hidalgo, a village priest in Mexico, rang his church bell before dawn on September 16, 1810 and called his people to rise against bad government, in the Cry of Dolores. Thousands of poor farmers and miners followed him. When they took the city of Guanajuato they killed creoles, the whites born in America, along with Spaniards. The king's soldiers shot Hidalgo the next year. Who led Mexico out of Spain's empire at last, in 1821?",
+     "answer": "A creole officer who had fought Hidalgo's rebels",
+     "choices": [
+      "A priest who had once been Hidalgo's student",
+      "A creole officer who had fought Hidalgo's rebels",
+      "A general whom Simón Bolívar had sent north",
+      "A Zapotec lawyer who had learned Spanish at twelve"
+     ],
+     "context": "Agustín de Iturbide had turned down a rank in Hidalgo's army and fought the rebels for Spain. José María Morelos, a priest who had been Hidalgo's student, led the rebels after him until the king's soldiers shot him in 1815. Rich creoles feared Hidalgo's crowd more than they disliked the king, until reformers took power in Spain in 1820 and threatened the Church and the old privileges. No record of Hidalgo's words was made on the day, so every version of the Cry comes from later."
+    },
+    "why": "The reader could not know what happened between 1811 and 1821 and was left asking why a man who had fought the rebels should win their war. Iturbide and his turning are told now, and the question asks for its cause."
+   },
+   {
+    "round": "p17",
+    "from": "f6935e9453",
+    "was": {
+     "question": "Miguel Hidalgo, a village priest in Mexico, called his people to rise against Spain's government there in September 1810, and thousands of poor farmers and miners followed him. When they took the city of Guanajuato they killed creoles, the whites born in America, along with Spaniards. Most rich creoles took the king's side, and the king's soldiers shot Hidalgo the next year. One creole officer, Agustín de Iturbide, had turned down a high rank in Hidalgo's army and fought the rebels for years. By 1820 they held out only in the south. Yet in 1821 Iturbide changed sides and led Mexico out of Spain's empire. He promised a country with no religion but the Catholic one, and great landowners and men of the Church backed him. What had happened to turn such people against Spain?",
+     "answer": "Reformers had taken power in Spain",
+     "choices": [
+      "The king had died without an heir",
+      "The rebels had taken Mexico City",
+      "Reformers had taken power in Spain",
+      "Simón Bolívar had come to help them"
+     ],
+     "context": "The reformers in Spain brought back a constitution in 1820 that cut the king's power, and they threatened the Church and the old privileges of the rich. Until then rich creoles had feared Hidalgo's crowd more than they disliked the king. Now a Mexico of their own looked safer to them than Spain. José María Morelos, a priest who had been Hidalgo's student, had led the rebels after him until the king's soldiers shot him in 1815. Iturbide made himself emperor in 1822, and he was gone within a year. No record of Hidalgo's words was made on the day, so every version of his call, the Cry of Dolores, comes from later."
+    },
+    "why": "what had changed (F68); asks the real question; the same; fits the new key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that by 1820 the rebels were few, and that a new government in Spain had frightened the rich creoles and the Church, who had stood by the king till then. The priest who was once Hidalgo's student also needs ruling out, by a word that he was shot too."
+  },
+  "check": {
+   "of": "9f66087cf017",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "Iturbide refused a lieutenant general's rank from Hidalgo; Spain's liberal constitution came back in 1820; the plan of 1821 promised the Catholic faith alone and drew the clergy and the landed families. Ferdinand VII was alive, so that choice is false.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agust%C3%ADn_de_Iturbide",
+    "https://en.wikipedia.org/wiki/Mexican_War_of_Independence"
    ]
   }
  }

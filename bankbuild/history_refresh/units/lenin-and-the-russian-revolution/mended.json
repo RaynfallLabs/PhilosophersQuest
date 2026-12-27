@@ -107,42 +107,6 @@
    "needs": "Four postscripts that could each be real, and only having read the letter settles it. Ask something that the stem lets me work out, such as why Lenin wanted the hangings done in public, or say first that Lenin thought the Penza Communists too soft for the work."
   }
  },
- "d4c581784f": {
-  "first": {
-   "question": "Lenin's Bolsheviks were holding Nicholas II, his wife Alexandra and their five children in a house in Yekaterinburg in July 1918, and the armies of the Whites were drawing near. On the night of July 16 Yakov Yurovsky and his squad took the family down to the cellar and shot them all, with their doctor and three servants. What did Lenin's government tell the world within the week?",
-   "answer": "The tsar had been shot, and his wife and son were safe",
-   "choices": [
-    "The Whites had shot the tsar and his whole family",
-    "The tsar had fled, and his family had gone with him",
-    "The tsar had been shot, and his wife and son were safe",
-    "The tsar had died of fever, and his wife was in prison"
-   ],
-   "context": "\"The wife and son of Romanov have been sent to a place of security,\" said the announcement, as The Times of London printed it. It said nothing of the four daughters. The Soviet government did not admit that the whole family was dead until 1926, and even then it denied that Lenin's government had had a part in it. Leon Trotsky wrote in his diary that Lenin and the leaders in Moscow had made the decision, though no written order has been found. Two Russians found the grave in 1979 and kept it secret for ten years. It was opened in 1991, DNA tests named the dead, and the last two children were found in 2007."
-  },
-  "first_hash": "2bc1d80bf0",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "2bc1d80bf0",
-    "was": {
-     "question": "Lenin's Bolsheviks were holding Nicholas II, his wife Alexandra and their five children in a house in Yekaterinburg in July 1918, and the armies of the Whites were drawing near. On the night of July 16 Yakov Yurovsky and his squad took the family down to the cellar and shot them all, with their doctor and three servants. What did Lenin's government tell the world within the week?",
-     "answer": "The tsar had been shot, and his wife and son were safe",
-     "choices": [
-      "The Whites had shot the tsar and his whole family",
-      "The tsar had fled, and his family had gone with him",
-      "The tsar had been shot, and his wife and son were safe",
-      "The tsar had died of fever, and his wife was in prison"
-     ],
-     "context": "\"The wife and son of Romanov have been sent to a place of security,\" said the announcement, as The Times of London printed it. It said nothing of the four daughters. The Soviet government did not admit that the whole family was dead until 1926, and even then it denied that Lenin's government had had a part in it. Leon Trotsky wrote in his diary that Lenin and the leaders in Moscow had made the decision, though no written order has been found. Two Russians found the grave in 1979 and kept it secret for ten years. It was opened in 1991, DNA tests named the dead, and the last two children were found in 2007."
-    },
-    "why": "Any of four lies fitted, and the stem did not say that Nicholas had been the tsar. The stem now tells what was announced and asks why the government lied (new key)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Any of the four lies would fit, and nothing points to the one that they told; the stem does not even say that Nicholas had been the tsar. Say that he was the fallen tsar, that the government owned up to a part of the deed and hid the rest, and that it feared anger over the women and children, above all in Germany, where Alexandra was born."
-  }
- },
  "54386fbd7b": {
   "first": {
    "question": "Lenin's squads had been taking the peasants' grain by force since 1918, and the peasants had sown less. When drought came in 1921, millions starved along the Volga River. The writer Maxim Gorky begged \"all honest European and American people\" for bread and medicine. Herbert Hoover, whose American Relief Administration had fed hungry Europe after the war, answered that he could feed a million children, but that Lenin's government must do something first. What was it?",
@@ -177,6 +141,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Russia held some Americans at that time, or that the forced taking of grain had already been given up that spring. The first sentence blames the hunger on the grain-taking, so 'stop taking the peasants' grain' is where the stem sends the reader."
+  }
+ },
+ "a655a41f2f": {
+  "first": {
+   "question": "Lenin's Bolsheviks were holding Nicholas II, his wife Alexandra and their five children in a house in Yekaterinburg in July 1918, and the armies of the Whites were drawing near. On the night of July 16 Yakov Yurovsky and his squad took the family down to the cellar and shot them all, with their doctor and three servants. What did Lenin's government tell the world within the week?",
+   "answer": "The tsar had been shot, and his wife and son were safe",
+   "choices": [
+    "The Whites had shot the tsar and his whole family",
+    "The tsar had fled, and his family had gone with him",
+    "The tsar had been shot, and his wife and son were safe",
+    "The tsar had died of fever, and his wife was in prison"
+   ],
+   "context": "\"The wife and son of Romanov have been sent to a place of security,\" said the announcement, as The Times of London printed it. It said nothing of the four daughters. The Soviet government did not admit that the whole family was dead until 1926, and even then it denied that Lenin's government had had a part in it. Leon Trotsky wrote in his diary that Lenin and the leaders in Moscow had made the decision, though no written order has been found. Two Russians found the grave in 1979 and kept it secret for ten years. It was opened in 1991, DNA tests named the dead, and the last two children were found in 2007."
+  },
+  "first_hash": "2bc1d80bf0",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "2bc1d80bf0",
+    "was": {
+     "question": "Lenin's Bolsheviks were holding Nicholas II, his wife Alexandra and their five children in a house in Yekaterinburg in July 1918, and the armies of the Whites were drawing near. On the night of July 16 Yakov Yurovsky and his squad took the family down to the cellar and shot them all, with their doctor and three servants. What did Lenin's government tell the world within the week?",
+     "answer": "The tsar had been shot, and his wife and son were safe",
+     "choices": [
+      "The Whites had shot the tsar and his whole family",
+      "The tsar had fled, and his family had gone with him",
+      "The tsar had been shot, and his wife and son were safe",
+      "The tsar had died of fever, and his wife was in prison"
+     ],
+     "context": "\"The wife and son of Romanov have been sent to a place of security,\" said the announcement, as The Times of London printed it. It said nothing of the four daughters. The Soviet government did not admit that the whole family was dead until 1926, and even then it denied that Lenin's government had had a part in it. Leon Trotsky wrote in his diary that Lenin and the leaders in Moscow had made the decision, though no written order has been found. Two Russians found the grave in 1979 and kept it secret for ten years. It was opened in 1991, DNA tests named the dead, and the last two children were found in 2007."
+    },
+    "why": "Any of four lies fitted, and the stem did not say that Nicholas had been the tsar. The stem now tells what was announced and asks why the government lied (new key)."
+   },
+   {
+    "round": "p17",
+    "from": "d4c581784f",
+    "was": {
+     "question": "Nicholas II, the last tsar, or emperor, of Russia, had lost his throne in the revolution of March 1917. In July 1918 Lenin's Bolsheviks were holding him, his wife Alexandra and their five children in a house in Yekaterinburg. Alexandra was a German princess by birth, and Germany's ambassador had asked again and again whether the family was safe. The Whites, the armies that were fighting to overthrow Lenin, were drawing near. On the night of July 16 Yakov Yurovsky and his squad took the family down to the cellar and shot them all. A telegram in code told Lenin's secretary that every one of them was dead. Within the week Lenin's government admitted to the world that Nicholas had been shot. His wife and son, it said, had been sent to a place of security. Why did it lie about them?",
+     "answer": "It feared an outcry over the wife and children",
+     "choices": [
+      "It wanted the Whites to go on searching for them",
+      "It had promised Nicholas that they would live",
+      "It feared an outcry over the wife and children",
+      "It meant to put Yurovsky on trial for it first"
+     ],
+     "context": "The fallen tsar could be called an enemy of the people, but his son was a boy of 13. Only that March Lenin had signed a costly peace with Germany, to win what he called a breathing space. The announcement said nothing of the four daughters. The Soviet government did not admit until 1926 that the whole family was dead, and even then it denied that Lenin's government had had a part in it. Leon Trotsky wrote in his diary that Lenin and the leaders in Moscow had made the decision, though no written order has been found. Two Russians found the grave in 1979, DNA tests later named the dead, and the last two children were found in 2007."
+    },
+    "why": "why Germany mattered (F47); the old choice was a sensible reason too; the stem tells the month now"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Any of the four lies would fit, and nothing points to the one that they told; the stem does not even say that Nicholas had been the tsar. Say that he was the fallen tsar, that the government owned up to a part of the deed and hid the rest, and that it feared anger over the women and children, above all in Germany, where Alexandra was born."
   }
  }
 }
