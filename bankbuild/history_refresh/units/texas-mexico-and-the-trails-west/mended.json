@@ -33,42 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A war with Mexico is what did come, and nothing in the stem says that the article looked for anything else. Say that the article told of Americans already on the way there with plows, and that California was far from Mexico City and weakly held."
-  }
- },
- "198d194f39": {
-  "first": {
-   "question": "Texas joined the United States at the end of 1845, and both the United States and Mexico claimed the land along the Rio Grande. President James K. Polk sent soldiers there. He asked his cabinet on May 9, 1846, whether to ask Congress for war, and all but one of them said yes. The news that Mexican cavalry had attacked an American patrol came that evening, after the meeting. Polk told Congress two days later that Mexico had \"shed American blood upon the American soil.\" What else did he say that Mexico had done?",
-   "answer": "Refused to see the man he had sent",
-   "choices": [
-    "Sold its California ports to Britain",
-    "Sent an army across into Louisiana",
-    "Called on the slaves of Texas to rise",
-    "Refused to see the man he had sent"
-   ],
-   "context": "John Slidell had gone to buy California and New Mexico and to settle the border, and Mexico would not receive him. Polk also named the money that Mexico owed to Americans. Only the secretary of the navy had wanted to wait until Mexico attacked. Congressman Abraham Lincoln later asked Polk to name the exact spot where the blood was shed. Ulysses S. Grant, who fought in the war, called it \"one of the most unjust ever waged by a stronger against a weaker nation.\""
   },
-  "first_hash": "eb6cb9b95d",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "eb6cb9b95d",
-    "was": {
-     "question": "Texas joined the United States at the end of 1845, and both the United States and Mexico claimed the land along the Rio Grande. President James K. Polk sent soldiers there. He asked his cabinet on May 9, 1846, whether to ask Congress for war, and all but one of them said yes. The news that Mexican cavalry had attacked an American patrol came that evening, after the meeting. Polk told Congress two days later that Mexico had \"shed American blood upon the American soil.\" What else did he say that Mexico had done?",
-     "answer": "Refused to see the man he had sent",
-     "choices": [
-      "Sold its California ports to Britain",
-      "Sent an army across into Louisiana",
-      "Called on the slaves of Texas to rise",
-      "Refused to see the man he had sent"
-     ],
-     "context": "John Slidell had gone to buy California and New Mexico and to settle the border, and Mexico would not receive him. Polk also named the money that Mexico owed to Americans. Only the secretary of the navy had wanted to wait until Mexico attacked. Congressman Abraham Lincoln later asked Polk to name the exact spot where the blood was shed. Ulysses S. Grant, who fought in the war, called it \"one of the most unjust ever waged by a stronger against a weaker nation.\""
-    },
-    "why": "The key spoke of a man whom the stem never named. Slidell and his errand now stand in the stem, the cabinet meeting has moved to the context, and all four choices are things that could have befallen him."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that before any fighting Polk already had a complaint against Mexico: he had tried to settle the border and buy California by talking. The cabinet said yes before the news of the attack, and I am never told what for."
+  "check": {
+   "of": "daafee9071b3",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The article has Mexico's weakness, the distance, the plow and the rifle, the schools, courts and mills, and no word of war, purchase, Texan soldiers or ports. Polish for the card, which teaches only the first half of the key: 'Settlers would fill California and run it themselves, the article said, with no army sent.'",
+   "sources": [
+    "https://teachingamericanhistory.org/document/annexation"
+   ]
   }
  },
  "29422c060e": {
@@ -105,6 +79,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say why the others did not pay: who had already left, and whom the collectors went after. Mexico fits until I know that."
+  },
+  "check": {
+   "of": "566e76daf3ba",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The change of 1855, the $4.9 million of $5 million and the bar to citizenship are all in the textbook; $4.9 million is its estimate, and the stem's 'about' covers that.",
+   "sources": [
+    "https://human.libretexts.org/Bookshelves/History/State_and_Local_History/Competing_Visions%3A_A_History_of_California_(Cherny_Lemke-Santiangelo_and_Castillo)/04%3A_War_Conquest_and_Gold-_The_American_Era_Begins_18451855/4.02%3A_The_Gold_Rush",
+    "https://en.wikipedia.org/wiki/Naturalization_Act_of_1790",
+    "https://historynewsnetwork.org/article/181031"
+   ]
   }
  },
  "a63aa68124": {
@@ -141,6 +127,82 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that gold had brought the newcomers and that California became a state in 1850, and that the volunteers sent in bills for their pay and supplies. As it stands 'volunteers' makes me think that the settlers paid for themselves."
+  },
+  "check": {
+   "of": "089f63115bd7",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The volunteers' claims for pay and supplies are in the state's own accounts ($843,573.48 for 1850 to 1852), and Madley says that Congress paid back all but $200,000.",
+   "sources": [
+    "https://www.militarymuseum.org/MilitiaandIndians.html",
+    "https://www.newsweek.com/2016/08/26/california-native-americans-genocide-490824.html",
+    "https://newsroom.ucla.edu/stories/ucla-faculty-voice-its-time-to-acknowledge-the-genocide-of-californias-indians"
+   ]
+  }
+ },
+ "2edf474c01": {
+  "first": {
+   "question": "Texas joined the United States at the end of 1845, and both the United States and Mexico claimed the land along the Rio Grande. President James K. Polk sent soldiers there. He asked his cabinet on May 9, 1846, whether to ask Congress for war, and all but one of them said yes. The news that Mexican cavalry had attacked an American patrol came that evening, after the meeting. Polk told Congress two days later that Mexico had \"shed American blood upon the American soil.\" What else did he say that Mexico had done?",
+   "answer": "Refused to see the man he had sent",
+   "choices": [
+    "Sold its California ports to Britain",
+    "Sent an army across into Louisiana",
+    "Called on the slaves of Texas to rise",
+    "Refused to see the man he had sent"
+   ],
+   "context": "John Slidell had gone to buy California and New Mexico and to settle the border, and Mexico would not receive him. Polk also named the money that Mexico owed to Americans. Only the secretary of the navy had wanted to wait until Mexico attacked. Congressman Abraham Lincoln later asked Polk to name the exact spot where the blood was shed. Ulysses S. Grant, who fought in the war, called it \"one of the most unjust ever waged by a stronger against a weaker nation.\""
+  },
+  "first_hash": "eb6cb9b95d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "eb6cb9b95d",
+    "was": {
+     "question": "Texas joined the United States at the end of 1845, and both the United States and Mexico claimed the land along the Rio Grande. President James K. Polk sent soldiers there. He asked his cabinet on May 9, 1846, whether to ask Congress for war, and all but one of them said yes. The news that Mexican cavalry had attacked an American patrol came that evening, after the meeting. Polk told Congress two days later that Mexico had \"shed American blood upon the American soil.\" What else did he say that Mexico had done?",
+     "answer": "Refused to see the man he had sent",
+     "choices": [
+      "Sold its California ports to Britain",
+      "Sent an army across into Louisiana",
+      "Called on the slaves of Texas to rise",
+      "Refused to see the man he had sent"
+     ],
+     "context": "John Slidell had gone to buy California and New Mexico and to settle the border, and Mexico would not receive him. Polk also named the money that Mexico owed to Americans. Only the secretary of the navy had wanted to wait until Mexico attacked. Congressman Abraham Lincoln later asked Polk to name the exact spot where the blood was shed. Ulysses S. Grant, who fought in the war, called it \"one of the most unjust ever waged by a stronger against a weaker nation.\""
+    },
+    "why": "The key spoke of a man whom the stem never named. Slidell and his errand now stand in the stem, the cabinet meeting has moved to the context, and all four choices are things that could have befallen him."
+   },
+   {
+    "round": "p8",
+    "from": "198d194f39",
+    "was": {
+     "question": "President James K. Polk wanted two things from Mexico in 1845. One was California. The other was the Rio Grande as the border of Texas, which was joining the United States. He sent John Slidell to Mexico as his envoy late that year, to buy the one and settle the other. Slidell waited there for more than three months and went home with nothing. By then Polk had moved an army up to the Rio Grande, through country that Mexico claimed as well. Mexican cavalry attacked some of the soldiers, and in May 1846 he asked Congress for war. Mexico had \"shed American blood upon the American soil,\" he said. He had an older complaint too, about Slidell. What had Mexico done to Slidell?",
+     "answer": "Refused to receive him at all",
+     "choices": [
+      "Held him in prison as a spy",
+      "Signed a treaty with him and broken it",
+      "Asked him for more money than he had",
+      "Refused to receive him at all"
+     ],
+     "context": "Mexico had never accepted the loss of Texas, and its president faced strong opposition at home to any deal over it, so he would not see Slidell. Polk also named the money that Mexico owed to Americans. All but one of his cabinet had agreed to ask for war on May 9, hours before the news of the attack reached Washington. Congressman Abraham Lincoln later asked Polk to name the exact spot where the blood was shed. Ulysses S. Grant, who fought in the war, called it \"one of the most unjust ever waged by a stronger against a weaker nation.\""
+    },
+    "why": "New Mexico was left out (checker: fail)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that before any fighting Polk already had a complaint against Mexico: he had tried to settle the border and buy California by talking. The cabinet said yes before the news of the attack, and I am never told what for."
+  },
+  "check": {
+   "of": "7e8310d7e568",
+   "round": "k4",
+   "verdict": "fail",
+   "why": "The stem counts Polk's aims and gets the count wrong: he 'wanted two things from Mexico in 1845. One was California. The other was the Rio Grande as the border'. He wanted New Mexico as well. Slidell was sent to buy both, with $5 million to offer for New Mexico and $20 million or more for California, and the old context said so ('to buy California and New Mexico and to settle the border'). The mend dropped it. Write: 'President James K. Polk wanted to buy California and New Mexico from Mexico in 1845. He also wanted the Rio Grande as the border of Texas, which was joining the United States. He sent John Slidell to Mexico as his envoy late that year, to make the purchase and settle the border.' The card needs New Mexico too: 'Polk first sent John Slidell to buy California and New Mexico and settle the border'. The key, the wrong choices and the rest are true.",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Presidency_of_James_K._Polk",
+    "https://grokipedia.com/page/Mexican%E2%80%93American_War",
+    "https://avalon.law.yale.edu/19th_century/polk01.asp"
+   ]
   }
  }
 }

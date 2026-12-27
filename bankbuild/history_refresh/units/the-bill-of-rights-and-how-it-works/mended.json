@@ -1,40 +1,4 @@
 {
- "7e92775db8": {
-  "first": {
-   "question": "James Madison had never thought it a great fault that the Constitution had no bill of rights. Majorities, he wrote in 1788, had broken such \"parchment barriers\" again and again. Voters wanted one all the same, and he promised it to them when he ran against James Monroe for a seat in Congress. He won, and in June 1789 he brought Congress a list of changes. He thought one of them \"the most valuable amendment on the whole list.\" It would have kept one part of American government from violating freedom of conscience, freedom of the press or trial by jury. The House passed it, and the Senate threw it out. Which part would it have bound?",
-   "answer": "The states",
-   "choices": [
-    "The president",
-    "The states",
-    "Congress",
-    "The Supreme Court"
-   ],
-   "context": "It began \"No State shall violate,\" for Madison had seen majorities trample rights in the states. The ten amendments that passed bound only the national government, as the Supreme Court ruled in 1833, and judges held the states to most of them only after the Fourteenth Amendment. Limits on what a government may do are the point of the Bill of Rights."
-  },
-  "first_hash": "1b572fa237",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "1b572fa237",
-    "was": {
-     "question": "James Madison had never thought it a great fault that the Constitution had no bill of rights. Majorities, he wrote in 1788, had broken such \"parchment barriers\" again and again. Voters wanted one all the same, and he promised it to them when he ran against James Monroe for a seat in Congress. He won, and in June 1789 he brought Congress a list of changes. He thought one of them \"the most valuable amendment on the whole list.\" It would have kept one part of American government from violating freedom of conscience, freedom of the press or trial by jury. The House passed it, and the Senate threw it out. Which part would it have bound?",
-     "answer": "The states",
-     "choices": [
-      "The president",
-      "The states",
-      "Congress",
-      "The Supreme Court"
-     ],
-     "context": "It began \"No State shall violate,\" for Madison had seen majorities trample rights in the states. The ten amendments that passed bound only the national government, as the Supreme Court ruled in 1833, and judges held the states to most of them only after the Fourteenth Amendment. Limits on what a government may do are the point of the Bill of Rights."
-    },
-    "why": "'One part of American government' sent the reader to the three branches. The stem now quotes the lost amendment and says that it alone bound the states, and the question asks what its loss left open. Key and card sentence changed; same fact."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "'One part of American government' sends me to the three branches. Say that his other changes bound only the new national government, or that the majorities he had seen break their own bills of rights were in Virginia and its neighbors, and ask whom this one would have bound."
-  }
- },
  "a728afab19": {
   "first": {
    "question": "The Third Amendment says that no soldier may be lodged in a house in peacetime unless the owner agrees, or in wartime unless a law provides for it. Americans had known it done by force. Lord Loudoun, the king's general, put soldiers into the homes of Albany, New York, in 1756, during the French and Indian War. Parliament passed the Quartering Act in 1765, and it told the colonies to find room for the king's soldiers. Where did it say that they should be put when the barracks were full?",
@@ -69,6 +33,19 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Everything in the stem leads to private homes. Say that Parliament had first thought of private houses and dropped the idea after protests, or that the act did not do what Loudoun had done. Then ask where it put the soldiers instead."
+  },
+  "check": {
+   "of": "cf8523565a2b",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Gage wrote to Lord Halifax on January 23, 1765 and backed Robertson's plan for private houses; Franklin: 'this we warmly oppos'd, and got it omitted'. The colony paid. None of the three wrong choices is in the act.",
+   "sources": [
+    "https://www.ushistory.org/franklin/essays/disputes-with-america.htm",
+    "https://founders.archives.gov/documents/Franklin/01-12-02-0051",
+    "https://en.wikipedia.org/wiki/Quartering_Acts",
+    "https://avalon.law.yale.edu/18th_century/quartering_act_165.asp"
+   ]
   }
  },
  "3ec9b81f25": {
@@ -105,6 +82,19 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing rules out that he would pay for them. Say: 'Each owner was to put his name on his gun,' and tell what came of the promise. A better question: what did Gage do once he had the guns?"
+  },
+  "check": {
+   "of": "fac721314a43",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The passes were called in on May 6, 1775, and the Loyalists' fear that the town would be burned once its Patriots were out is in Frothingham and in the World History Encyclopedia. The guns were not given back, so the first wrong choice is false.",
+   "sources": [
+    "https://allthingsliberty.com/2017/02/anxiety-distress-civilians-inside-siege-boston/",
+    "https://www.worldhistory.org/article/2346/",
+    "https://archive.org/stream/historyofsiegeof02frot/historyofsiegeof02frot_djvu.txt",
+    "https://avalon.law.yale.edu/18th_century/arms.asp"
+   ]
   }
  },
  "524eb583ec": {
@@ -141,9 +131,84 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says what the judges wanted or what they were allowed to do, so finding him guilty anyway or calling a new jury fits too. Say: 'The judges meant to have him found guilty, and by law only these twelve could do it.'"
+  },
+  "check": {
+   "of": "db9e92205e82",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Vaughan's ruling of November 1670 is as keyed. The jury first came back with 'guilty of speaking in Gracechurch Street'; leaving that out of the stem misleads no one.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bushel%27s_Case",
+    "https://grokipedia.com/page/Bushel's_Case"
+   ]
   }
  },
- "7135760fb9": {
+ "7e92775db8": {
+  "first": {
+   "question": "James Madison had never thought it a great fault that the Constitution had no bill of rights. Majorities, he wrote in 1788, had broken such \"parchment barriers\" again and again. Voters wanted one all the same, and he promised it to them when he ran against James Monroe for a seat in Congress. He won, and in June 1789 he brought Congress a list of changes. He thought one of them \"the most valuable amendment on the whole list.\" It would have kept one part of American government from violating freedom of conscience, freedom of the press or trial by jury. The House passed it, and the Senate threw it out. Which part would it have bound?",
+   "answer": "The states",
+   "choices": [
+    "The president",
+    "The states",
+    "Congress",
+    "The Supreme Court"
+   ],
+   "context": "It began \"No State shall violate,\" for Madison had seen majorities trample rights in the states. The ten amendments that passed bound only the national government, as the Supreme Court ruled in 1833, and judges held the states to most of them only after the Fourteenth Amendment. Limits on what a government may do are the point of the Bill of Rights."
+  },
+  "first_hash": "1b572fa237",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "1b572fa237",
+    "was": {
+     "question": "James Madison had never thought it a great fault that the Constitution had no bill of rights. Majorities, he wrote in 1788, had broken such \"parchment barriers\" again and again. Voters wanted one all the same, and he promised it to them when he ran against James Monroe for a seat in Congress. He won, and in June 1789 he brought Congress a list of changes. He thought one of them \"the most valuable amendment on the whole list.\" It would have kept one part of American government from violating freedom of conscience, freedom of the press or trial by jury. The House passed it, and the Senate threw it out. Which part would it have bound?",
+     "answer": "The states",
+     "choices": [
+      "The president",
+      "The states",
+      "Congress",
+      "The Supreme Court"
+     ],
+     "context": "It began \"No State shall violate,\" for Madison had seen majorities trample rights in the states. The ten amendments that passed bound only the national government, as the Supreme Court ruled in 1833, and judges held the states to most of them only after the Fourteenth Amendment. Limits on what a government may do are the point of the Bill of Rights."
+    },
+    "why": "'One part of American government' sent the reader to the three branches. The stem now quotes the lost amendment and says that it alone bound the states, and the question asks what its loss left open. Key and card sentence changed; same fact."
+   },
+   {
+    "round": "p8",
+    "from": "7e92775db8",
+    "was": {
+     "question": "James Madison brought the first Congress a list of changes to the Constitution in June 1789. Many voters wanted a bill of rights, a list of things that the new national government could never do to them, and he had promised them one. He called one item \"the most valuable amendment on the whole list.\" It was the only one that told the states what they must not do: \"No State shall violate the equal rights of conscience, or the freedom of the press, or the trial by jury in criminal cases.\" The House passed it, but the Senate threw it out. The ten amendments that were approved in the end are the Bill of Rights. What did they do nothing to stop?",
+     "answer": "A state putting a printer on trial for his opinions",
+     "choices": [
+      "Congress setting up a church for the whole nation",
+      "A state putting a printer on trial for his opinions",
+      "A president jailing a man without a trial",
+      "The army lodging soldiers in homes in peacetime"
+     ],
+     "context": "The ten held back only the national government, as the Supreme Court ruled in 1833. A state had only its own constitution and laws to hold it back, and in 1803 a New York jury found the printer Harry Croswell guilty of a crime for what his paper had said about President Jefferson. Madison had wanted the lost amendment because he had seen majorities trample rights in the states. Judges held the states to most of the ten only after the Fourteenth Amendment. Limits on what a government may do are the point of the Bill of Rights."
+    },
+    "why": "an owner may agree (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'One part of American government' sends me to the three branches. Say that his other changes bound only the new national government, or that the majorities he had seen break their own bills of rights were in Virginia and its neighbors, and ask whom this one would have bound."
+  },
+  "check": {
+   "of": "f5eafc9c7812",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Madison's fifth item is the only one of his list of June 8, 1789 that binds the states, and Croswell was convicted by a jury at Claverack, New York, in July 1803. Polish for the wrong choice: 'The army lodging soldiers in homes against the owner's will', since the Third Amendment lets an owner agree.",
+   "sources": [
+    "https://press-pubs.uchicago.edu/founders/documents/bill_of_rightss11.html",
+    "https://en.wikipedia.org/wiki/People_v._Croswell",
+    "https://grokipedia.com/page/Barron_v._Baltimore"
+   ]
+  }
+ },
+ "79fd8e889b": {
   "first": {
    "question": "George Washington visited Newport, Rhode Island, in August 1790 and wrote to the Jewish congregation there about religious freedom. The government of the United States, he told them, \"gives to bigotry no sanction, to persecution no assistance.\" It would not stand behind anyone who hated or hunted others for their faith. Americans have quoted the line ever since. Where had Washington found the words?",
    "answer": "In a letter that he had just been handed",
@@ -172,11 +237,38 @@
      "context": "Moses Seixas, the leader of the congregation, had written that the new government \"to bigotry gives no sanction, to persecution no assistance,\" and Washington gave the words back to him as a president's promise. He added that religious freedom was a natural right, and not a favor that one group of people did for another. The First Amendment, which bars Congress from setting up a church or forbidding a faith, came into force at the end of the next year."
     },
     "why": "The stem did not say that Washington was answering a letter, and the key only made the reader ask whose. Seixas and his line are in the stem now, and the question asks what Washington added to it. Key and card sentence changed."
+   },
+   {
+    "round": "p8",
+    "from": "7135760fb9",
+    "was": {
+     "question": "Moses Seixas, the leader of the small Jewish congregation of Newport, Rhode Island, gave President George Washington a letter of welcome in August 1790. For centuries kings in Europe had let Jews live and pray in a country in one year and driven them out in another. Jews had been denied \"the invaluable rights of free Citizens,\" Seixas wrote, but the new government gave \"to bigotry no sanction, to persecution no assistance.\" Washington wrote back and made those words a promise of his own. He added that religious freedom in America was no longer a matter of \"toleration.\" What did he mean?",
+     "answer": "It was a right, and not a favor from others",
+     "choices": [
+      "Congress would decide which faiths to allow",
+      "People of all faiths would soon pray alike",
+      "It was a right, and not a favor from others",
+      "Each state would have to choose one church"
+     ],
+     "context": "To tolerate a thing is to put up with it, and whoever puts up with it today can stop tomorrow. Washington wrote that people of every faith had \"inherent natural rights,\" and that no group enjoyed them \"by the indulgence\" of another. Americans have quoted Seixas's line as Washington's ever since. The First Amendment, which bars Congress from setting up a church or forbidding a faith, came into force at the end of the next year."
+    },
+    "why": "Seixas's exact words (checker: fail)"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Washington was answering a letter of welcome that the congregation had given him, and ask who had written the line first. As told, a sermon he had just heard or Jefferson's law for Virginia fits as well, and the answer only makes me ask who wrote the letter."
+  },
+  "check": {
+   "of": "8b08879f26e5",
+   "round": "k4",
+   "verdict": "fail",
+   "why": "The quotation given to Seixas is not what he wrote. His words are 'a Government, which to bigotry gives no sanction, to persecution no assistance'. The stem puts 'to bigotry no sanction, to persecution no assistance' inside quotation marks as his, and that order of words is Washington's ('which gives to bigotry no sanction, to persecution no assistance'). In a question about who wrote the line, the quotation must be exact, and the old context had it right. Put it so: 'Jews had been denied \"the invaluable rights of free Citizens,\" Seixas wrote, but now there was a government \"which to bigotry gives no sanction, to persecution no assistance.\" Washington wrote back and made those words, almost unchanged, a promise of his own.' The rest stands: the key, the wrong choices and the context are true.",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Letter_to_Touro_Synagogue",
+    "https://teachingamericanhistory.org/document/letter-to-the-hebrew-congregation-at-newport-3/"
+   ]
   }
  }
 }

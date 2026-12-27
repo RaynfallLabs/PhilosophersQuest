@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says that Turner was a preacher whose followers took him for a prophet, and that is the whole reason for the law. Say it and ask why the lawmakers forbade preaching, or at least say that they blamed how he had won his followers."
+  },
+  "check": {
+   "of": "2d2b18ef8ae2",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Governor Floyd's message of December 6, 1831 has both quotations. Turner hid alone in holes that he dug, and no source speaks of churches buying guns.",
+   "sources": [
+    "https://encyclopediavirginia.org/primary-documents/excerpts-from-governor-john-floyds-message-to-the-general-assembly-december-6-1831/",
+    "https://docsouth.unc.edu/neh/turner/turner.html",
+    "https://encyclopediavirginia.org/entries/virginia-slavery-debate-of-1831-1832-the/"
+   ]
   }
  },
  "86a437a323": {
@@ -69,6 +81,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A rescuer would sooner hide him in his own house, and that fits as well. Say: 'The crowd was still after him, and the mayor wanted walls that it could not break through.' Or put the jail in the stem and ask why he was put there."
+  },
+  "check": {
+   "of": "7ea2d0e00695",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Lyman's words at the door, the charge and the release next day are in an eyewitness's letter, and the New England Historical Society says that the jail was 'for his safety'.",
+   "sources": [
+    "https://www.masshist.org/beehiveblog/2022/07/eyewitnesses-to-history-the-attack-on-william-lloyd-garrison/",
+    "https://newenglandhistoricalsociety.com/boston-gentlemen-riot-for-slavery/"
+   ]
   }
  },
  "4da4808598": {
@@ -105,6 +128,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that they wanted proof in the slaveholders' own words, so that nobody could call it a lie. Otherwise letters from runaways fit best. Better still, name the newspapers and ask what in them gave the proof (the notices for runaways, with their scars and brands)."
+  },
+  "check": {
+   "of": "c4aa207888b8",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Read in the book: 'Ranaway, the negro George--he had on his neck an iron collar', placed by Ferdinand Lemos in the New Orleans Bee, January 29, 1838. It is an owner's notice of a runaway and not a jailer's, so the key holds.",
+   "sources": [
+    "https://docsouth.unc.edu/neh/weld/weld.html"
+   ]
   }
  },
  "51e694a7bc": {
@@ -141,6 +174,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Cuba belonged to Spain, that Spain's treaty with America called for the return of lawful property, and that the Africans had been brought over from Africa only weeks before. America's own ban on the slave trade is just as true and fits the stem as well."
+  },
+  "check": {
+   "of": "720fbbab8802",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Story's opinion rests on Spain's own law, finds the papers a fraud and says that the act of 1819 does not apply. New York's law was argued by the Africans' lawyer, but the Court gave it as no ground, so that wrong choice is false.",
+   "sources": [
+    "https://www.law.cornell.edu/supremecourt/text/40/518",
+    "https://grokipedia.com/page/United_States_v._The_Amistad"
+   ]
   }
  },
  "c0aca970e1": {
@@ -177,6 +221,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that she could write and that friends carried things in and out for her, and that Norcom kept on believing her alive and far away. Now a notice in a Boston paper fits as well as letters from New York."
+  },
+  "check": {
+   "of": "06510fdbeaab",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Chapters 21 and 25 bear out Norcom's trips to New York, the half sheet of the New York Herald, the sailor and the false letter that Norcom read out. The answers were to go to Boston, and no choice touches that.",
+   "sources": [
+    "https://americanliterature.com/author/harriet-jacobs/book/incidents-in-the-life-of-a-slave-girl/chapter-xxv-competition-in-cunning",
+    "https://americanliterature.com/author/harriet-jacobs/book/incidents-in-the-life-of-a-slave-girl/chapter-xxi-the-loophole-of-retreat"
+   ]
   }
  },
  "8f5db58461": {
@@ -208,11 +263,38 @@
      "context": "\"With us the two great divisions of society are not the rich and poor, but white and black,\" Calhoun said, and he put the poor white man with the rich one in \"the upper class.\" Historians add that many such men hoped to own slaves one day. The slave states held nearly four million people as slaves in 1860. James Henry Hammond, another senator from South Carolina, had boasted two years before that \"cotton is king,\" and cotton made up more than half of all that the country sold abroad."
     },
     "why": "The hope of owning slaves, which class teaches, fitted as well, and the old answer only raised the question how. The stem now gives Calhoun's claim and rules that hope out; the key is his reason."
+   },
+   {
+    "round": "p8",
+    "from": "8f5db58461",
+    "was": {
+     "question": "About three in four white families in the slave states owned no slaves in 1860, by historians' count, and most of them stood by slavery all the same. John C. Calhoun, a senator from South Carolina who had called slavery \"a positive good,\" gave the Senate one reason in 1848. In the South, he said, even a poor white man who owned no one belonged to \"the upper class,\" and rich planters treated him as an equal. Calhoun did not mean that the poor man had money, or that he would own slaves one day. How did slavery make him the equal of a rich man, as Calhoun saw it?",
+     "answer": "Both stood above every Black person",
+     "choices": [
+      "Both paid the same tax on their land",
+      "Both stood above every Black person",
+      "Both got the same price for their cotton",
+      "Both could vote in the same elections"
+     ],
+     "context": "\"With us the two great divisions of society are not the rich and poor, but white and black,\" Calhoun said. Historians give other reasons too: many such men hoped to own slaves one day, and many feared a slave revolt. The slave states held nearly four million people as slaves in 1860. James Henry Hammond, another senator from South Carolina, had boasted two years before that \"cotton is king,\" and cotton made up more than half of all that the country sold abroad."
+    },
+    "why": "the old choice was largely true (checker)"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The hope of owning slaves fits just as well and is a reason that class gives. Give Calhoun's thought: in the South, he said, the great divide ran between white and black and not between rich and poor. Then ask what that did for a white man who owned no one."
+  },
+  "check": {
+   "of": "681e183cac33",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Calhoun's words of June 27, 1848 are as told. 'Both could vote in the same elections' was largely true in the South, but slavery did not give the vote and Calhoun does not speak of it, so the question as asked shuts it out. 'Both had to serve in the same army' would be further off.",
+   "sources": [
+    "https://constitutingamerica.org/speech-on-the-oregon-bill-by-john-c-calhoun-reprinted-from-the-u-s-constitution-a-reader-published-by-hillsdale-college/",
+    "https://kdhist.sitehost.iu.edu/H105-documents-web/week13/CalhounreOregon1848.html"
+   ]
   }
  }
 }
