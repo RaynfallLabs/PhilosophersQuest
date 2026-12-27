@@ -94,69 +94,6 @@
    ]
   }
  },
- "bbc2e9b47b": {
-  "first": {
-   "question": "William Duer had been Alexander Hamilton's assistant at the Treasury. He and other speculators borrowed all they could in the winter of 1791-92 to buy up government bonds and bank shares, and prices climbed. Prices fell hard in March 1792, in the first great crash of the country's markets. Duer could not pay what he owed, and he died a prisoner for debt seven years later. What had fed the boom and then ended it?",
-   "answer": "The new national Bank lent freely, then called in its loans",
-   "choices": [
-    "London's bankers lent freely, then asked for their gold",
-    "The Treasury printed paper money, then stopped taking it",
-    "The new national Bank lent freely, then called in its loans",
-    "Congress promised to pay the war debt, then put it off"
-   ],
-   "context": "The Bank of the United States opened in December 1791, and by the end of January it had about $2.7 million out in loans. In February it began to call them in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
-  },
-  "first_hash": "29799cffe9",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "29799cffe9",
-    "was": {
-     "question": "William Duer had been Alexander Hamilton's assistant at the Treasury. He and other speculators borrowed all they could in the winter of 1791-92 to buy up government bonds and bank shares, and prices climbed. Prices fell hard in March 1792, in the first great crash of the country's markets. Duer could not pay what he owed, and he died a prisoner for debt seven years later. What had fed the boom and then ended it?",
-     "answer": "The new national Bank lent freely, then called in its loans",
-     "choices": [
-      "London's bankers lent freely, then asked for their gold",
-      "The Treasury printed paper money, then stopped taking it",
-      "The new national Bank lent freely, then called in its loans",
-      "Congress promised to pay the war debt, then put it off"
-     ],
-     "context": "The Bank of the United States opened in December 1791, and by the end of January it had about $2.7 million out in loans. In February it began to call them in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
-    },
-    "why": "The stem never said which bank or that it had just opened, and London's bankers fitted the same shape. The Bank's opening, what a speculator does and what the bonds were now stand in the stem; London is replaced; Congress 'broke its word', which it did not; the context says why the Bank called its loans in."
-   },
-   {
-    "round": "p5",
-    "from": "bdfa03bcc2",
-    "was": {
-     "question": "William Duer, once Alexander Hamilton's assistant at the Treasury, was a speculator: he bought things only to sell them again when the price rose. Hamilton had planned a Bank of the United States, and it opened its doors in December 1791. That winter Duer and others like him borrowed all they could to buy shares of the Bank and government bonds, which were promises by Congress to pay its war debt. Prices climbed into January. They fell hard in March 1792, in the first great crash of the country's markets. Duer could not pay what he owed, and he died a prisoner for debt seven years later. What had fed the boom and then ended it?",
-     "answer": "The new national Bank lent freely, then called in its loans",
-     "choices": [
-      "A war in Europe sent gold here, then peace took it away",
-      "The Treasury printed paper money, then stopped taking it",
-      "The new national Bank lent freely, then called in its loans",
-      "Congress promised to pay the war debt, then broke its word"
-     ],
-     "context": "By the end of January the Bank had about $2.7 million out in loans, and the coin in its vaults was running down. In February it began to call loans in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
-    },
-    "why": "what the Bank was for (F18); the old choice fitted 'promises by Congress'"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The stem says 'bank shares' but never which bank. Say that Hamilton's Bank of the United States had opened its doors in December 1791; as it stands, London's bankers fit the same shape."
-  },
-  "check": {
-   "of": "18fa95a65b36",
-   "round": "k4",
-   "verdict": "pass",
-   "why": "",
-   "note": "The new wrong choice is false: Congress gave new bonds for the old ones and paid interest on them; it did not pay the war debt off.",
-   "sources": [
-    "https://grokipedia.com/page/Panic_of_1792",
-    "https://en.wikipedia.org/wiki/Panic_of_1792"
-   ]
-  }
- },
  "e999a367b9": {
   "first": {
    "question": "George and Martha Washington held Ona Judge as a slave in the president's house in Philadelphia. She learned that she was to be given to a granddaughter, and in May 1796 she walked out while they were at dinner and sailed to New Hampshire. Washington had signed the Fugitive Slave Act three years before. It said that an owner must take a runaway before a judge or magistrate and prove his claim. What did Washington do instead?",
@@ -217,6 +154,85 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Ona_Judge",
     "https://encyclopediavirginia.org/primary-documents/letter-from-george-washington-to-joseph-whipple-november-28-1796/"
+   ]
+  }
+ },
+ "59437b941f": {
+  "first": {
+   "question": "William Duer had been Alexander Hamilton's assistant at the Treasury. He and other speculators borrowed all they could in the winter of 1791-92 to buy up government bonds and bank shares, and prices climbed. Prices fell hard in March 1792, in the first great crash of the country's markets. Duer could not pay what he owed, and he died a prisoner for debt seven years later. What had fed the boom and then ended it?",
+   "answer": "The new national Bank lent freely, then called in its loans",
+   "choices": [
+    "London's bankers lent freely, then asked for their gold",
+    "The Treasury printed paper money, then stopped taking it",
+    "The new national Bank lent freely, then called in its loans",
+    "Congress promised to pay the war debt, then put it off"
+   ],
+   "context": "The Bank of the United States opened in December 1791, and by the end of January it had about $2.7 million out in loans. In February it began to call them in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
+  },
+  "first_hash": "29799cffe9",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "29799cffe9",
+    "was": {
+     "question": "William Duer had been Alexander Hamilton's assistant at the Treasury. He and other speculators borrowed all they could in the winter of 1791-92 to buy up government bonds and bank shares, and prices climbed. Prices fell hard in March 1792, in the first great crash of the country's markets. Duer could not pay what he owed, and he died a prisoner for debt seven years later. What had fed the boom and then ended it?",
+     "answer": "The new national Bank lent freely, then called in its loans",
+     "choices": [
+      "London's bankers lent freely, then asked for their gold",
+      "The Treasury printed paper money, then stopped taking it",
+      "The new national Bank lent freely, then called in its loans",
+      "Congress promised to pay the war debt, then put it off"
+     ],
+     "context": "The Bank of the United States opened in December 1791, and by the end of January it had about $2.7 million out in loans. In February it began to call them in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
+    },
+    "why": "The stem never said which bank or that it had just opened, and London's bankers fitted the same shape. The Bank's opening, what a speculator does and what the bonds were now stand in the stem; London is replaced; Congress 'broke its word', which it did not; the context says why the Bank called its loans in."
+   },
+   {
+    "round": "p5",
+    "from": "bdfa03bcc2",
+    "was": {
+     "question": "William Duer, once Alexander Hamilton's assistant at the Treasury, was a speculator: he bought things only to sell them again when the price rose. Hamilton had planned a Bank of the United States, and it opened its doors in December 1791. That winter Duer and others like him borrowed all they could to buy shares of the Bank and government bonds, which were promises by Congress to pay its war debt. Prices climbed into January. They fell hard in March 1792, in the first great crash of the country's markets. Duer could not pay what he owed, and he died a prisoner for debt seven years later. What had fed the boom and then ended it?",
+     "answer": "The new national Bank lent freely, then called in its loans",
+     "choices": [
+      "A war in Europe sent gold here, then peace took it away",
+      "The Treasury printed paper money, then stopped taking it",
+      "The new national Bank lent freely, then called in its loans",
+      "Congress promised to pay the war debt, then broke its word"
+     ],
+     "context": "By the end of January the Bank had about $2.7 million out in loans, and the coin in its vaults was running down. In February it began to call loans in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
+    },
+    "why": "what the Bank was for (F18); the old choice fitted 'promises by Congress'"
+   },
+   {
+    "round": "p9",
+    "from": "bbc2e9b47b",
+    "was": {
+     "question": "William Duer, once Alexander Hamilton's assistant at the Treasury, was a speculator: he bought things only to sell them again when the price rose. Hamilton had planned a Bank of the United States, which would make loans in paper money of its own, and it opened in December 1791. That winter Duer and others like him borrowed all they could to buy shares of the Bank and government bonds, which were promises by Congress to pay its war debt. Prices climbed into January. They fell hard in March 1792, in the first great crash of the country's markets. Duer could not pay what he owed, and he died a prisoner for debt seven years later. What had fed the boom and then ended it?",
+     "answer": "The new national Bank lent freely, then called in its loans",
+     "choices": [
+      "A war in Europe sent gold here, then peace took it away",
+      "The Treasury printed paper money, then stopped taking it",
+      "The new national Bank lent freely, then called in its loans",
+      "Congress paid off its war debt, then borrowed all over again"
+     ],
+     "context": "By the end of January the Bank had about $2.7 million out in loans, and the coin in its vaults was running down. In February it began to call loans in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
+    },
+    "why": "why the Bank pulled back (F18); room"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem says 'bank shares' but never which bank. Say that Hamilton's Bank of the United States had opened its doors in December 1791; as it stands, London's bankers fit the same shape."
+  },
+  "check": {
+   "of": "18fa95a65b36",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new wrong choice is false: Congress gave new bonds for the old ones and paid interest on them; it did not pay the war debt off.",
+   "sources": [
+    "https://grokipedia.com/page/Panic_of_1792",
+    "https://en.wikipedia.org/wiki/Panic_of_1792"
    ]
   }
  }

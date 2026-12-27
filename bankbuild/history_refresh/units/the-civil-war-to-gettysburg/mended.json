@@ -35,42 +35,6 @@
    "needs": "Say that the plan would be slow and that the newspapers wanted a march on Richmond at once; and that the obstacle Scott feared was on his own side. The river forts, Britain's cotton and Lee (whom the stem dwells on) all fit now."
   }
  },
- "2103506195": {
-  "first": {
-   "question": "Britain's mills ran on Southern cotton, and the Confederacy counted on Britain to step in on its side. Robert E. Lee led his army north into Maryland in September 1862. A Union soldier found Lee's orders there, wrapped round some cigars, and George McClellan met him at Antietam on September 17. About 23,000 men were killed, wounded or missing, the bloodiest single day in American history, and Lee went back to Virginia. What had Britain's prime minister and foreign secretary been planning in their letters that same week?",
-   "answer": "To offer a peace that split the country in two",
-   "choices": [
-    "To send warships to open the South's ports",
-    "To march an army down out of Canada",
-    "To offer a peace that split the country in two",
-    "To offer the South help if it freed its slaves"
-   ],
-   "context": "Lord Palmerston, the prime minister, had asked whether Britain and France might propose a settlement \"upon the basis of separation.\" After Antietam he wrote that Britain must \"continue merely to be lookers-on,\" and Lincoln used the battle to announce that he would free the slaves of the states in rebellion."
-  },
-  "first_hash": "9981e7e9d2",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "9981e7e9d2",
-    "was": {
-     "question": "Britain's mills ran on Southern cotton, and the Confederacy counted on Britain to step in on its side. Robert E. Lee led his army north into Maryland in September 1862. A Union soldier found Lee's orders there, wrapped round some cigars, and George McClellan met him at Antietam on September 17. About 23,000 men were killed, wounded or missing, the bloodiest single day in American history, and Lee went back to Virginia. What had Britain's prime minister and foreign secretary been planning in their letters that same week?",
-     "answer": "To offer a peace that split the country in two",
-     "choices": [
-      "To send warships to open the South's ports",
-      "To march an army down out of Canada",
-      "To offer a peace that split the country in two",
-      "To offer the South help if it freed its slaves"
-     ],
-     "context": "Lord Palmerston, the prime minister, had asked whether Britain and France might propose a settlement \"upon the basis of separation.\" After Antietam he wrote that Britain must \"continue merely to be lookers-on,\" and Lincoln used the battle to announce that he would free the slaves of the states in rebellion."
-    },
-    "why": "Warships fitted hungry mills better than the key. The stem now says that the two men did not wish to fight, that one more Southern victory would bring the offer of a peace, and what became of the offer; it asks what that peace was. The cigars moved to the context."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Warships to open the ports fit 'step in on its side' and hungry mills better than the key does. Say that the two men did not want to fight, and that they were waiting for one more Southern victory before they acted. Or ask what Lee's retreat led them to do."
-  }
- },
  "e0861bfb2c": {
   "first": {
    "question": "The Confederate Congress passed the first national draft in American history in April 1862. It took white men of 18 to 35, and a farmer too poor to hire a substitute had to leave his fields and go. The lawmakers changed the rules that October. From then on, one white man could stay at home on a plantation if it was big enough. Soldiers grumbled that it was a \"rich man's war, poor man's fight.\" How did the law decide which plantations were big enough?",
@@ -141,6 +105,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the reason in the stem: many of these sicknesses strike a man only once, and a man who had met them as a child was safe in camp. Without it, factory hands, city men and newcomers are all as good a guess, and the answer only raises the why. Or ask why farm men died more often."
+  }
+ },
+ "78b0e8d71f": {
+  "first": {
+   "question": "Britain's mills ran on Southern cotton, and the Confederacy counted on Britain to step in on its side. Robert E. Lee led his army north into Maryland in September 1862. A Union soldier found Lee's orders there, wrapped round some cigars, and George McClellan met him at Antietam on September 17. About 23,000 men were killed, wounded or missing, the bloodiest single day in American history, and Lee went back to Virginia. What had Britain's prime minister and foreign secretary been planning in their letters that same week?",
+   "answer": "To offer a peace that split the country in two",
+   "choices": [
+    "To send warships to open the South's ports",
+    "To march an army down out of Canada",
+    "To offer a peace that split the country in two",
+    "To offer the South help if it freed its slaves"
+   ],
+   "context": "Lord Palmerston, the prime minister, had asked whether Britain and France might propose a settlement \"upon the basis of separation.\" After Antietam he wrote that Britain must \"continue merely to be lookers-on,\" and Lincoln used the battle to announce that he would free the slaves of the states in rebellion."
+  },
+  "first_hash": "9981e7e9d2",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "9981e7e9d2",
+    "was": {
+     "question": "Britain's mills ran on Southern cotton, and the Confederacy counted on Britain to step in on its side. Robert E. Lee led his army north into Maryland in September 1862. A Union soldier found Lee's orders there, wrapped round some cigars, and George McClellan met him at Antietam on September 17. About 23,000 men were killed, wounded or missing, the bloodiest single day in American history, and Lee went back to Virginia. What had Britain's prime minister and foreign secretary been planning in their letters that same week?",
+     "answer": "To offer a peace that split the country in two",
+     "choices": [
+      "To send warships to open the South's ports",
+      "To march an army down out of Canada",
+      "To offer a peace that split the country in two",
+      "To offer the South help if it freed its slaves"
+     ],
+     "context": "Lord Palmerston, the prime minister, had asked whether Britain and France might propose a settlement \"upon the basis of separation.\" After Antietam he wrote that Britain must \"continue merely to be lookers-on,\" and Lincoln used the battle to announce that he would free the slaves of the states in rebellion."
+    },
+    "why": "Warships fitted hungry mills better than the key. The stem now says that the two men did not wish to fight, that one more Southern victory would bring the offer of a peace, and what became of the offer; it asks what that peace was. The cigars moved to the context."
+   },
+   {
+    "round": "p9",
+    "from": "2103506195",
+    "was": {
+     "question": "Robert E. Lee beat a Union army in Virginia in August 1862 and marched north into Maryland. Britain, whose mills ran on Southern cotton, was watching. The Union had got \"a very complete smashing,\" wrote Lord Palmerston, the prime minister, and it might lose even Washington. Neither he nor his foreign secretary wished to fight. If Lee won again, Palmerston thought, it would be time to ask the two sides to make peace. But George McClellan stopped Lee at Antietam on September 17. About 23,000 men were killed, wounded or missing, the bloodiest single day in American history, and the offer was never made. What sort of peace did Palmerston have in mind?",
+     "answer": "Two countries, North and South",
+     "choices": [
+      "One country, with slavery kept safe",
+      "Two countries, North and South",
+      "One country, with slavery ended",
+      "One country, ruled from Richmond"
+     ],
+     "context": "Palmerston wrote of a settlement \"upon the basis of separation,\" and Lord Russell, the foreign secretary, wanted to recognize the Confederacy as an independent country. After Antietam, Palmerston decided that Britain must \"continue merely to be lookers-on,\" and the cabinet turned the plan down that autumn. A Union soldier had found Lee's orders wrapped round some cigars four days before the battle. Five days after it, Abraham Lincoln announced that he would free the slaves of the states in rebellion."
+    },
+    "why": "what the war was for"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Warships to open the ports fit 'step in on its side' and hungry mills better than the key does. Say that the two men did not want to fight, and that they were waiting for one more Southern victory before they acted. Or ask what Lee's retreat led them to do."
   }
  }
 }
