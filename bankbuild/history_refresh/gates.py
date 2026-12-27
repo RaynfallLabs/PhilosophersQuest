@@ -48,7 +48,9 @@ The refresh's own structure gates:
   - every question sits in its unit's tier, carries the unit id as topic and
     a strand (people, events, ideas, life or evidence);
   - no unit keys the same answer twice;
-  - unit titles are Title Case.
+  - unit titles are Title Case;
+  - every shipping question of tiers 3 to 5 has been read by a blind scene reader as it now
+    stands, stem and choices, and has no gap (specs/SCENE.md; Brandon, 2026-12-25 and 12-27).
 Findings go to units/<id>/gates.json: {hash: {fail, warn, info, flag}}.
 """
 from __future__ import annotations
@@ -60,7 +62,7 @@ import re
 import sys
 
 from bankbuild.cards.common import QDIR, stem_hash
-from bankbuild.history_refresh.common import (STRANDS, SUBJECT, TIER_GRADE, UNITS_DIR, load_units,
+from bankbuild.history_refresh.common import (STRANDS, SUBJECT, TIER_GRADE, UNITS_DIR, load_units, read_json,
                                                  map_lines, unit_questions, write_json)
 
 LINE_RE = re.compile(r'^\s+(FAIL|warn) ([0-9a-f]{10}) \(([^,]*), T(\d)\): (.*)$')
@@ -117,6 +119,29 @@ def title_problems(title: str) -> list[str]:
     return [f'title not Title Case: {", ".join(bad)}'] if bad else []
 
 
+def scene_problems(u: dict, qs: list[dict]) -> list[str]:
+    """Brandon, 2026-12-25: a stem must give the whole scene. A final question of tiers 3 to 5 fails
+    while no scene reader has read it as it now stands, choices and all, or while he found a gap."""
+    from bankbuild.history_refresh.build_bank import drops
+    from bankbuild.history_refresh.mend import print_of
+    from bankbuild.history_refresh.scene import READ_TIERS, unread
+    if u.get('tier') not in READ_TIERS or not (UNITS_DIR / u['id'] / 'final.json').exists():
+        return []
+    seen, drop, out = read_json(UNITS_DIR / u['id'] / 'scene.json', {}) or {}, drops(), []
+    log = read_json(UNITS_DIR / u['id'] / 'mended.json', {}) or {}
+    for q in qs:
+        h = stem_hash(q['question'])
+        why = None if h in drop else unread(q, seen)
+        if why:
+            out.append(f'SCENE {h}: {why}')
+        elif h not in drop and seen[h]['verdict'] == 'gap':
+            out.append(f"SCENE {h}: the scene reader found a gap: {seen[h].get('needs')}")
+        check = log.get(h, {}).get('check') or {}
+        if h not in drop and log.get(h, {}).get('steps') and (check.get('of'), check.get('verdict')) != (print_of(q), 'pass'):
+            out.append(f'SCENE {h}: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)')
+    return out
+
+
 def unit_problems(u: dict, lines: dict[str, dict], qs: list[dict]) -> list[str]:
     errs = []
     tier = u.get('tier')
@@ -143,6 +168,7 @@ def unit_problems(u: dict, lines: dict[str, dict], qs: list[dict]) -> list[str]:
     answers = [str(q.get('answer', '')).strip().lower() for q in qs]
     for a in sorted({a for a in answers if answers.count(a) > 1}):
         errs.append(f'two questions key the same answer: "{a}"')
+    errs += scene_problems(u, qs)
     return errs
 
 
