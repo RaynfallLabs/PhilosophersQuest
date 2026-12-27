@@ -1,40 +1,4 @@
 {
- "bd26968ca4": {
-  "first": {
-   "question": "The plague was killing people every day in Damascus, a great Muslim city, in July 1348. The governor had everyone fast for three days. Then at dawn, wrote the traveler Ibn Battuta, the Muslims walked out weeping to a mosque beyond the walls, with the Quran in their hands and their great lords barefoot. What did the Jews and the Christians of the city do that morning?",
-   "answer": "Went out to pray with them",
-   "choices": [
-    "Prayed in their own quarters",
-    "Went out to pray with them",
-    "Stayed behind locked doors",
-    "Left the city for the hills"
-   ],
-   "context": "The Jews carried their book of the Law, Ibn Battuta wrote, and the Christians carried the Gospel. They all prayed together until nearly noon. The plague struck the cities of the Muslim world as hard as those of Europe, and Cairo lost about a third of its people."
-  },
-  "first_hash": "83aa198f1a",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "83aa198f1a",
-    "was": {
-     "question": "The plague was killing people every day in Damascus, a great Muslim city, in July 1348. The governor had everyone fast for three days. Then at dawn, wrote the traveler Ibn Battuta, the Muslims walked out weeping to a mosque beyond the walls, with the Quran in their hands and their great lords barefoot. What did the Jews and the Christians of the city do that morning?",
-     "answer": "Went out to pray with them",
-     "choices": [
-      "Prayed in their own quarters",
-      "Went out to pray with them",
-      "Stayed behind locked doors",
-      "Left the city for the hills"
-     ],
-     "context": "The Jews carried their book of the Law, Ibn Battuta wrote, and the Christians carried the Gospel. They all prayed together until nearly noon. The plague struck the cities of the Muslim world as hard as those of Europe, and Cairo lost about a third of its people."
-    },
-    "why": "That the Jews and Christians joined in could only be guessed, and praying in their own quarters fit as well. The stem now tells it, says what the walk was for, and asks what they held, which the Quran in the Muslims' hands points to."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Praying in their own quarters fits just as well, and no class teaches this. Say that the governor's call was to the whole city, or that Ibn Battuta wrote that everyone in the city, great and small, joined in; or set it against Europe, where Christians were blaming the Jews for the plague that same year."
-  }
- },
  "553bd7d310": {
   "first": {
    "question": "Many people in Europe believed a lie, that Jews had caused the plague by poisoning wells. Pope Clement VI wrote in 1348 that the Devil had fooled them, for Jews were dying of the plague too. But in February 1349 the craftsmen's guilds of Strasbourg threw out the council that protected the Jews, and the new council had them burned to death, about 2,000 by the city's own chronicle. The plague had not even come there yet. What else had the pope pointed out?",
@@ -69,42 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "'Jews drank from the same wells' goes just as well with Jews dying too. Say that he looked beyond Europe, such as: 'He had reports of the sickness from distant countries,' or drop that choice."
-  }
- },
- "51c8b2d26d": {
-  "first": {
-   "question": "Wat Tyler and thousands of country people marched on London in June 1381. They hated a new tax, set at a shilling for every person over fifteen. King Richard II, fourteen years old, met them and promised to end serfdom, and less than three weeks later he took his promise back. Out in the country, rebels had attacked manor houses and abbeys. What did they burn at many of them?",
-   "answer": "The lord's court records",
-   "choices": [
-    "The lord's gallows and stocks",
-    "The lord's court records",
-    "The lord's mill and ovens",
-    "The lord's banners and shields"
-   ],
-   "context": "The rolls of the lord's court were the proof of who was a serf and what he owed. The mayor of London and one of the king's men killed Tyler, and the revolt was crushed. But lords were short of workers, more and more of them took rent instead of forced labor, and serfdom in England slowly died out."
   },
-  "first_hash": "bcbf1a23a5",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "bcbf1a23a5",
-    "was": {
-     "question": "Wat Tyler and thousands of country people marched on London in June 1381. They hated a new tax, set at a shilling for every person over fifteen. King Richard II, fourteen years old, met them and promised to end serfdom, and less than three weeks later he took his promise back. Out in the country, rebels had attacked manor houses and abbeys. What did they burn at many of them?",
-     "answer": "The lord's court records",
-     "choices": [
-      "The lord's gallows and stocks",
-      "The lord's court records",
-      "The lord's mill and ovens",
-      "The lord's banners and shields"
-     ],
-     "context": "The rolls of the lord's court were the proof of who was a serf and what he owed. The mayor of London and one of the king's men killed Tyler, and the revolt was crushed. But lords were short of workers, more and more of them took rent instead of forced labor, and serfdom in England slowly died out."
-    },
-    "why": "Serfdom was not explained, and burning the mill or the gallows fit as well. The stem now says what a serf was, tells that the rebels burned the court rolls, and asks why."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what serfdom was (bound to the lord's land, owing him work and fees) and that a lord had to prove who was a serf; or ask why they burned the court records. As told, burning the mill or the gallows fits just as well, and 'court records' sounds like crimes."
+  "check": {
+   "of": "7d276c366acd",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pope_Clement_VI"
+   ]
   }
  },
  "02b18ea6a7": {
@@ -141,6 +79,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say how Edward was kin to Charles and how Philip was, for the stem says only 'nearest male kin' and 'a cousin'; and that the French had passed over women for the crown twice in the years before. A pope's ruling or a will could be true by the stem."
+  },
+  "check": {
+   "of": "9b6d97113ddb",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+   ]
   }
  },
  "bb4a640c6e": {
@@ -177,6 +125,140 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that there was a trial: 'A Church court that served the English questioned her for weeks at Rouen in 1431, and she was burned to death.' Now she is just burned, and the 115 witnesses are the only hearing that the stem mentions."
+  },
+  "check": {
+   "of": "fcd094dc32f9",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trial_of_Joan_of_Arc"
+   ]
+  }
+ },
+ "95a4d7ced2": {
+  "first": {
+   "question": "The plague was killing people every day in Damascus, a great Muslim city, in July 1348. The governor had everyone fast for three days. Then at dawn, wrote the traveler Ibn Battuta, the Muslims walked out weeping to a mosque beyond the walls, with the Quran in their hands and their great lords barefoot. What did the Jews and the Christians of the city do that morning?",
+   "answer": "Went out to pray with them",
+   "choices": [
+    "Prayed in their own quarters",
+    "Went out to pray with them",
+    "Stayed behind locked doors",
+    "Left the city for the hills"
+   ],
+   "context": "The Jews carried their book of the Law, Ibn Battuta wrote, and the Christians carried the Gospel. They all prayed together until nearly noon. The plague struck the cities of the Muslim world as hard as those of Europe, and Cairo lost about a third of its people."
+  },
+  "first_hash": "83aa198f1a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "83aa198f1a",
+    "was": {
+     "question": "The plague was killing people every day in Damascus, a great Muslim city, in July 1348. The governor had everyone fast for three days. Then at dawn, wrote the traveler Ibn Battuta, the Muslims walked out weeping to a mosque beyond the walls, with the Quran in their hands and their great lords barefoot. What did the Jews and the Christians of the city do that morning?",
+     "answer": "Went out to pray with them",
+     "choices": [
+      "Prayed in their own quarters",
+      "Went out to pray with them",
+      "Stayed behind locked doors",
+      "Left the city for the hills"
+     ],
+     "context": "The Jews carried their book of the Law, Ibn Battuta wrote, and the Christians carried the Gospel. They all prayed together until nearly noon. The plague struck the cities of the Muslim world as hard as those of Europe, and Cairo lost about a third of its people."
+    },
+    "why": "That the Jews and Christians joined in could only be guessed, and praying in their own quarters fit as well. The stem now tells it, says what the walk was for, and asks what they held, which the Quran in the Muslims' hands points to."
+   },
+   {
+    "round": "p3",
+    "from": "bd26968ca4",
+    "was": {
+     "question": "Plague was killing people every day in Damascus in July 1348, and no one knew the cause. It was a great Muslim city, but Jews and Christians lived there too. The governor had everyone fast for three days. Then at dawn the whole city, great and small, walked out in tears to pray at a mosque beyond the walls. The traveler Ibn Battuta was there. The Muslims, he wrote, went with the Quran in their hands. What did the Jews and the Christians hold in theirs?",
+     "answer": "Their own holy books",
+     "choices": [
+      "Candles for the dead",
+      "Copies of the Quran",
+      "Their own holy books",
+      "Bread for the poor"
+     ],
+     "context": "The Jews came with their book of the Law, Ibn Battuta wrote, and the Christians with the Gospel. They all prayed together until nearly noon. In those same years mobs in Europe were killing Jews on the lie that they had caused the plague. It struck the cities of the Muslim world as hard as those of Europe, and Cairo lost about a third of its people."
+    },
+    "why": "'it' read as the cause (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Praying in their own quarters fits just as well, and no class teaches this. Say that the governor's call was to the whole city, or that Ibn Battuta wrote that everyone in the city, great and small, joined in; or set it against Europe, where Christians were blaming the Jews for the plague that same year."
+  },
+  "check": {
+   "of": "83d4d7f1680b",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://sourcebooks.web.fordham.edu/source/1354ibnbattuta-plague.asp"
+   ]
+  }
+ },
+ "904cadc195": {
+  "first": {
+   "question": "Wat Tyler and thousands of country people marched on London in June 1381. They hated a new tax, set at a shilling for every person over fifteen. King Richard II, fourteen years old, met them and promised to end serfdom, and less than three weeks later he took his promise back. Out in the country, rebels had attacked manor houses and abbeys. What did they burn at many of them?",
+   "answer": "The lord's court records",
+   "choices": [
+    "The lord's gallows and stocks",
+    "The lord's court records",
+    "The lord's mill and ovens",
+    "The lord's banners and shields"
+   ],
+   "context": "The rolls of the lord's court were the proof of who was a serf and what he owed. The mayor of London and one of the king's men killed Tyler, and the revolt was crushed. But lords were short of workers, more and more of them took rent instead of forced labor, and serfdom in England slowly died out."
+  },
+  "first_hash": "bcbf1a23a5",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "bcbf1a23a5",
+    "was": {
+     "question": "Wat Tyler and thousands of country people marched on London in June 1381. They hated a new tax, set at a shilling for every person over fifteen. King Richard II, fourteen years old, met them and promised to end serfdom, and less than three weeks later he took his promise back. Out in the country, rebels had attacked manor houses and abbeys. What did they burn at many of them?",
+     "answer": "The lord's court records",
+     "choices": [
+      "The lord's gallows and stocks",
+      "The lord's court records",
+      "The lord's mill and ovens",
+      "The lord's banners and shields"
+     ],
+     "context": "The rolls of the lord's court were the proof of who was a serf and what he owed. The mayor of London and one of the king's men killed Tyler, and the revolt was crushed. But lords were short of workers, more and more of them took rent instead of forced labor, and serfdom in England slowly died out."
+    },
+    "why": "Serfdom was not explained, and burning the mill or the gallows fit as well. The stem now says what a serf was, tells that the rebels burned the court rolls, and asks why."
+   },
+   {
+    "round": "p3",
+    "from": "51c8b2d26d",
+    "was": {
+     "question": "Wat Tyler and thousands of country people marched on London in June 1381. A new tax had set them off, but what they asked King Richard II for was an end to serfdom. A serf could not move off his lord's land without permission, and he had to work for the lord without pay for part of every year. Back in the country, rebels broke into the manor houses and abbeys of their lords. At many of them they burned the rolls, the written records of the court where a lord ruled over his serfs. What did they hope that this would do?",
+     "answer": "Destroy the proof of who was a serf",
+     "choices": [
+      "Draw the king's army out of London",
+      "Destroy the proof of who was a serf",
+      "Make the lords come out and talk",
+      "Call serfs from other manors to join"
+     ],
+     "context": "The rolls showed who was a serf and what he owed. Richard, fourteen years old, promised to end serfdom, and less than three weeks later he took his promise back. The mayor of London and one of the king's men killed Tyler, and the revolt was crushed. But lords were short of workers after the plague, more and more of them took rent instead of forced labor, and serfdom in England slowly died out."
+    },
+    "why": "plainer (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what serfdom was (bound to the lord's land, owing him work and fees) and that a lord had to prove who was a serf; or ask why they burned the court records. As told, burning the mill or the gallows fits just as well, and 'court records' sounds like crimes."
+  },
+  "check": {
+   "of": "d3a73d453f28",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Peasants%27_Revolt"
+   ]
   }
  }
 }

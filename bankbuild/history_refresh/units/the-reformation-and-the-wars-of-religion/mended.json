@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the sale was made in the lands of Archbishop Albrecht of Mainz, who had paid Rome a great sum for his office. Then the reader can work out who had to be paid back. As it stands, the princes and the friars fit as well."
+  },
+  "check": {
+   "of": "ef8e0713d089",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albert_of_Brandenburg",
+    "https://ccel.org/ccel/schaff/hcc7/hcc7.ii.iii.ii.html"
+   ]
   }
  },
  "a5c0bc8513": {
@@ -69,42 +80,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "I pictured enemies seizing him, and the pope and the emperor both fit that. Say that the emperor was about to make him an outlaw whom anyone could kill, and that the horsemen took him unhurt to a castle, where he lived for months under a false name."
-  }
- },
- "4e8ded288a": {
-  "first": {
-   "question": "William Tyndale could get no leave in England to put the Bible into English, so he printed his New Testament in Germany and had it smuggled home. Edward Hall, who lived at that time, told a story about it. By 1529, Hall wrote, Tyndale was deep in debt, with a heap of copies unsold. A merchant found him a buyer for all of them, and the money was to pay his debts and print a better edition. Who was the buyer in Hall's story?",
-   "answer": "The bishop of London",
-   "choices": [
-    "The lord mayor of London",
-    "The bishop of London",
-    "The queen of England",
-    "The pope's envoy"
-   ],
-   "context": "The bishop, Cuthbert Tunstall, wanted to burn them. In Hall's words \"the bishop had the books, Packington had the thanks, and Tyndale had the money\"; Packington was the merchant. Some doubt the bargain, but Tunstall did have copies bought up and burned. A court in the Low Countries, which the emperor Charles V ruled, had Tyndale strangled and burned as a heretic in 1536. Two years later King Henry's chief minister ordered an English Bible for every church in England, and much of the one they got was Tyndale's work."
   },
-  "first_hash": "ac6340a0dd",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "ac6340a0dd",
-    "was": {
-     "question": "William Tyndale could get no leave in England to put the Bible into English, so he printed his New Testament in Germany and had it smuggled home. Edward Hall, who lived at that time, told a story about it. By 1529, Hall wrote, Tyndale was deep in debt, with a heap of copies unsold. A merchant found him a buyer for all of them, and the money was to pay his debts and print a better edition. Who was the buyer in Hall's story?",
-     "answer": "The bishop of London",
-     "choices": [
-      "The lord mayor of London",
-      "The bishop of London",
-      "The queen of England",
-      "The pope's envoy"
-     ],
-     "context": "The bishop, Cuthbert Tunstall, wanted to burn them. In Hall's words \"the bishop had the books, Packington had the thanks, and Tyndale had the money\"; Packington was the merchant. Some doubt the bargain, but Tunstall did have copies bought up and burned. A court in the Low Countries, which the emperor Charles V ruled, had Tyndale strangled and burned as a heretic in 1536. Two years later King Henry's chief minister ordered an English Bible for every church in England, and much of the one they got was Tyndale's work."
-    },
-    "why": "The joke was missing: nobody said that the buyer wanted to burn the books. The stem now names the bishop, says why he bought the heap and what followed, and keys the joke itself: his money paid for a better edition."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The joke is missing: the buyer wanted the copies so that he could burn them, and his money paid for more. Say that the buyer meant to burn every one, and that he was the churchman in charge of the city where they were being sold; or name the bishop and ask what he wanted them for."
+  "check": {
+   "of": "8a49a2e80280",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frederick_III,_Elector_of_Saxony"
+   ]
   }
  },
  "9a9b579c47": {
@@ -141,6 +126,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say where Calvin stood: he had helped to bring the charge and agreed that Servetus must die, but thought burning too cruel. Now a reader may take him for the man who asks for mercy, and banishing or sending back fits as well."
+  },
+  "check": {
+   "of": "5e7d88e015bc",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Michael_Servetus"
+   ]
   }
  },
  "f34682201a": {
@@ -193,6 +188,80 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "A peace conference fits as well. Say that Catholics and Protestants had fought three wars in ten years and that the king's family was now trying to join the two sides; or ask whose wedding it was, the king's sister to the Protestant Henry of Navarre."
+  },
+  "check": {
+   "of": "fac5a0637da9",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre"
+   ]
+  }
+ },
+ "8a45f54a2e": {
+  "first": {
+   "question": "William Tyndale could get no leave in England to put the Bible into English, so he printed his New Testament in Germany and had it smuggled home. Edward Hall, who lived at that time, told a story about it. By 1529, Hall wrote, Tyndale was deep in debt, with a heap of copies unsold. A merchant found him a buyer for all of them, and the money was to pay his debts and print a better edition. Who was the buyer in Hall's story?",
+   "answer": "The bishop of London",
+   "choices": [
+    "The lord mayor of London",
+    "The bishop of London",
+    "The queen of England",
+    "The pope's envoy"
+   ],
+   "context": "The bishop, Cuthbert Tunstall, wanted to burn them. In Hall's words \"the bishop had the books, Packington had the thanks, and Tyndale had the money\"; Packington was the merchant. Some doubt the bargain, but Tunstall did have copies bought up and burned. A court in the Low Countries, which the emperor Charles V ruled, had Tyndale strangled and burned as a heretic in 1536. Two years later King Henry's chief minister ordered an English Bible for every church in England, and much of the one they got was Tyndale's work."
+  },
+  "first_hash": "ac6340a0dd",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "ac6340a0dd",
+    "was": {
+     "question": "William Tyndale could get no leave in England to put the Bible into English, so he printed his New Testament in Germany and had it smuggled home. Edward Hall, who lived at that time, told a story about it. By 1529, Hall wrote, Tyndale was deep in debt, with a heap of copies unsold. A merchant found him a buyer for all of them, and the money was to pay his debts and print a better edition. Who was the buyer in Hall's story?",
+     "answer": "The bishop of London",
+     "choices": [
+      "The lord mayor of London",
+      "The bishop of London",
+      "The queen of England",
+      "The pope's envoy"
+     ],
+     "context": "The bishop, Cuthbert Tunstall, wanted to burn them. In Hall's words \"the bishop had the books, Packington had the thanks, and Tyndale had the money\"; Packington was the merchant. Some doubt the bargain, but Tunstall did have copies bought up and burned. A court in the Low Countries, which the emperor Charles V ruled, had Tyndale strangled and burned as a heretic in 1536. Two years later King Henry's chief minister ordered an English Bible for every church in England, and much of the one they got was Tyndale's work."
+    },
+    "why": "The joke was missing: nobody said that the buyer wanted to burn the books. The stem now names the bishop, says why he bought the heap and what followed, and keys the joke itself: his money paid for a better edition."
+   },
+   {
+    "round": "p4",
+    "from": "4e8ded288a",
+    "was": {
+     "question": "The bishop of London would not let William Tyndale put the Bible into English, so Tyndale printed his New Testament in Germany and had it smuggled home. Edward Hall, who lived at that time, told what came of it. By 1529, he wrote, Tyndale was deep in debt, with a heap of copies unsold. The bishop wanted every copy burned, so he had a merchant buy him the whole heap. But soon new and better copies were coming into England, in greater numbers than before. What, in Hall's story, had gone wrong with the bishop's plan?",
+     "answer": "His own money had paid for a new printing",
+     "choices": [
+      "The merchant had hidden half of the heap",
+      "A crowd had saved the books from the fire",
+      "The books had been copied out by hand",
+      "His own money had paid for a new printing"
+     ],
+     "context": "The bishop, Cuthbert Tunstall, had paid off Tyndale's debts, and what was left paid to print the book again. \"The bishop had the books, Packington had the thanks, and Tyndale had the money,\" wrote Hall; Packington was the merchant. Some doubt the bargain, but Tunstall did have copies bought up and burned. A court in the Low Countries, which the emperor Charles V ruled, had Tyndale strangled and burned as a heretic in 1536. Two years later King Henry's chief minister ordered an English Bible for every church in England, and much of the one they got was Tyndale's work."
+    },
+    "why": "what the bishop did (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The joke is missing: the buyer wanted the copies so that he could burn them, and his money paid for more. Say that the buyer meant to burn every one, and that he was the churchman in charge of the city where they were being sold; or name the bishop and ask what he wanted them for."
+  },
+  "check": {
+   "of": "aeb1ab3f8239",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "Polish: Tyndale asked the bishop for leave and for a place in his household, and the bishop answered that his house was full. \"The bishop of London turned William Tyndale away when he asked for help to put the Bible into English\" is more exact than \"would not let\".",
+   "sources": [
+    "https://gutenberg.org/cache/epub/51229/pg51229-images.html",
+    "https://en.wikipedia.org/wiki/William_Tyndale",
+    "https://grokipedia.com/page/William_Tyndale"
+   ]
   }
  }
 }

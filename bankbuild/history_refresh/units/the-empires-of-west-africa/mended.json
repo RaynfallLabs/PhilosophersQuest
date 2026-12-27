@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Dried mud is what desert towns are built of, and the stem does not rule it out or say what kind of mine this was. Add a pointer, for example: they built with what they dug, and camels carried the same blocks south to be traded for gold."
+  },
+  "check": {
+   "of": "5547270f22fd",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://sourcebooks.fordham.edu/source/1354-ibnbattuta.asp"
+   ]
   }
  },
  "8f02311cf9": {
@@ -69,6 +79,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say why he was against them (for example that he took them for friends of the people who had held the city before him) and that 'wronged' meant more than taxes or insults. Salt mines, chains and army service all fit 'wronged'."
+  },
+  "check": {
+   "of": "0e166254c30a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Sonni_Ali"
+   ]
   }
  },
  "35fba202f8": {
@@ -105,9 +125,20 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "A gun fits too, as guns for slaves is the trade that I learned about. Say that the king needed them for his wars and that they sickened and died young in his country."
+  },
+  "check": {
+   "of": "128154aee087",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "Leo's words were read in search extracts only: \"sometimes give fifteen or twenty slaves for a horse\", and the merchants waited until the king came home with captives. The stem gives it as Leo's, which is right, since he probably never saw Bornu.",
+   "sources": [
+    "https://digfir-published.macmillanusa.com/strayer3e/strayer3e_ch7_27.html",
+    "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/he-swalloweth-the-ground-with-fierceness-and-rage-the-horse-in-the-central-sudan-ii-its-use/5F1E35B5BD71D775CA002DB90BD5BAA7"
+   ]
   }
  },
- "48ed627bb0": {
+ "7fbfa4b34b": {
   "first": {
    "question": "Leo Africanus, a traveler from Morocco, wrote about the city of Timbuktu in 1526. It belonged to the empire of Songhai then, and merchants came to its markets from far across the Sahara. One kind of goods, he said, sold there for more money than any other. What was it?",
    "answer": "Books",
@@ -152,11 +183,37 @@
      "context": "Each of these books had been copied out by hand and carried across the desert, and a city full of scholars had need of them. Gold went the other way, from West Africa to the north. Timbuktu's families kept old books by the thousand. The armed Islamist group Ansar Dine and its allies took the city in 2012 and burned some of the books before they fled, but by then the librarian Abdel Kader Haidara and his helpers had smuggled most of them to safety."
     },
     "why": "salt was not ruled out (F6, F28)"
+   },
+   {
+    "round": "p4",
+    "from": "48ed627bb0",
+    "was": {
+     "question": "Leo Africanus, a traveler from Morocco, wrote about the city of Timbuktu in 1526. It stood at the southern edge of the Sahara, in the empire of Songhai, and merchants crossed the desert to its markets. It was also full of judges, doctors and other learned men, and its ruler paid for their keep. Salt came to it from mines in the desert. But one kind of goods, made in the cities of North Africa, sold there for more money than any other, Leo said. What was it?",
+     "answer": "Books",
+     "choices": [
+      "Gold",
+      "Books",
+      "Salt",
+      "Silk"
+     ],
+     "context": "Each of these books had been copied out by hand and carried across the desert, and a city full of scholars had need of them. Gold went the other way, from West Africa to the north. Timbuktu's families kept old books by the thousand. The armed Islamist group Ansar Dine and its allies took the city in 2012 and burned some of the books before they fled, but by then the librarian Abdel Kader Haidara and his helpers had smuggled most of them to safety."
+    },
+    "why": "nearer to Leo's words (checker)"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the city was full of judges, teachers and scholars whom the king paid well. The stem shows only merchants and the desert, which points a reader to gold or salt."
+  },
+  "check": {
+   "of": "5f3a36c5f113",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "Leo says only that the books came \"out of Barbarie\"; \"brought from the cities of North Africa\" is nearer to him than \"made in the cities of North Africa\". Not false, since that is where they were copied out.",
+   "sources": [
+    "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_songhay"
+   ]
   }
  }
 }

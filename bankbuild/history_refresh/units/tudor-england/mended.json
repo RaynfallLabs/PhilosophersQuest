@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Henry 'had closed the monasteries and sold most of their land to nobles and gentlemen', the kind of men who sat in Parliament. The stem tells only of the break with the pope, so keeping their English Bibles also fits."
+  },
+  "check": {
+   "of": "cbb4ca901bc4",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dissolution_of_the_monasteries",
+    "https://en.wikipedia.org/wiki/Second_Statute_of_Repeal"
+   ]
   }
  },
  "4a2029233d": {
@@ -69,9 +80,21 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Mary was a Catholic who meant to bring England back to the pope's church after her father and brother had broken from it, and that heresy meant a belief that the church condemned. The stem uses the word as if I knew it, and never says what she was."
+  },
+  "check": {
+   "of": "73e7d8a25bb0",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"About half\" holds: in the Wikipedia list drawn from Foxe, 100 of the first 205 people burned have a trade beside the name.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Protestant_martyrs_of_the_English_Reformation",
+    "https://en.wikipedia.org/wiki/Marian_exiles",
+    "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/martyrs"
+   ]
   }
  },
- "6ab1a7e6b5": {
+ "55cf71bfcd": {
   "first": {
    "question": "Elizabeth I had made England Protestant again, and in 1570 Pope Pius V declared that she was no true queen and that her subjects need not obey her. Her government came to see Catholic priests as her enemies, above all the Englishmen who had trained abroad. Her judges sent more than a hundred priests to their deaths as traitors. What did a law of 1585 make it treason for such a priest to do?",
    "answer": "To set foot in England",
@@ -100,11 +123,38 @@
      "context": "A priest was spared only if he gave himself up within days and swore the queen's oath, and anyone who hid a priest could be put to death too. Elizabeth's minister William Cecil wrote that such men died for treason and not for their religion. William Allen, who trained them, answered that they suffered for their faith."
     },
     "why": "Mass and the pope's letters fitted the law of 1585 as well as the key did. The stem now tells the odd law and asks for its cause, the pope's order of 1570. Key changed; the card already teaches it."
+   },
+   {
+    "round": "p4",
+    "from": "6ab1a7e6b5",
+    "was": {
+     "question": "Queen Mary I had Protestants burned as heretics, people whose beliefs the Church condemned. Her half-sister Elizabeth I made England Protestant again, and her judges sent Catholic priests to their deaths too, more than a hundred of them, but as traitors. Under a law of 1585 an Englishman who had trained abroad as a priest was guilty of treason if he so much as set foot in the country. William Cecil, the queen's minister, wrote that such men died for treason and not for their religion. What had Pope Pius V done in 1570 that let Cecil call them traitors?",
+     "answer": "Told her subjects not to obey her",
+     "choices": [
+      "Forbidden any prince to marry her",
+      "Shut all the churches in England",
+      "Told her subjects not to obey her",
+      "Demanded the monasteries' land back"
+     ],
+     "context": "The pope declared that Elizabeth was no true queen, and that he would put out of the Church anyone who obeyed her. After that her government treated a priest as the agent of an enemy, whether or not he had joined a plot. He was spared only if he gave himself up within days and swore the queen's oath, and anyone who hid a priest could be put to death too. William Allen, who trained many of these men abroad, answered Cecil that they suffered for their faith."
+    },
+    "why": "he wrote it in 1583 (checker)"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what was already punished: saying mass brought fines and prison, and bringing in the pope's letters was already treason. Then say that the law of 1585 went further. Now mass and letters both fit."
+  },
+  "check": {
+   "of": "195ef6518aba",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "Polish: Cecil's tract came out in December 1583, before the law of 1585 that the stem puts first; \"had written in 1583\" would keep a reader from thinking that he was defending that law.",
+   "sources": [
+    "https://www.papalencyclicals.net/pius05/p5regnans.htm",
+    "https://en.wikipedia.org/wiki/Jesuits,_etc._Act_1584"
+   ]
   }
  }
 }

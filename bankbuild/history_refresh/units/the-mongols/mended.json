@@ -1,40 +1,4 @@
 {
- "6f41f5ffc7": {
-  "first": {
-   "question": "Genghis Khan's armies were at war in northern China when he asked the shah of Khwarazm for friendship and trade, and in 1218 he sent him a caravan of merchants. The shah's empire covered Persia and much of Central Asia. The next year Genghis marched west against him, and by 1221 that empire was gone. What had the shah done to turn Genghis against him?",
-   "answer": "He had put a Mongol envoy to death",
-   "choices": [
-    "He had ordered the Mongols to pay him tribute",
-    "He had put a Mongol envoy to death",
-    "He had taken a Mongol prince hostage",
-    "He had sent soldiers to help the Chinese"
-   ],
-   "context": "One of the shah's governors had killed about 450 of the merchants and kept their goods. Genghis sent three envoys to ask that he be punished. The shah killed one and shamed the other two. To the Mongols an envoy was sacred. The shah died in flight, on an island in the Caspian Sea."
-  },
-  "first_hash": "0ba17fd55b",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "0ba17fd55b",
-    "was": {
-     "question": "Genghis Khan's armies were at war in northern China when he asked the shah of Khwarazm for friendship and trade, and in 1218 he sent him a caravan of merchants. The shah's empire covered Persia and much of Central Asia. The next year Genghis marched west against him, and by 1221 that empire was gone. What had the shah done to turn Genghis against him?",
-     "answer": "He had put a Mongol envoy to death",
-     "choices": [
-      "He had ordered the Mongols to pay him tribute",
-      "He had put a Mongol envoy to death",
-      "He had taken a Mongol prince hostage",
-      "He had sent soldiers to help the Chinese"
-     ],
-     "context": "One of the shah's governors had killed about 450 of the merchants and kept their goods. Genghis sent three envoys to ask that he be punished. The shah killed one and shamed the other two. To the Mongols an envoy was sacred. The shah died in flight, on an island in the Caspian Sea."
-    },
-    "why": "The stem left the caravan hanging and never mentioned an envoy. The killing of the merchants, the three envoys and the Mongol rule about envoys are now in the stem; two choices are new, so that only one fits."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The stem leaves the caravan hanging, and the answer brings in an envoy I never met. Say: 'The governor of a border city seized the caravan and killed the merchants, and Genghis sent an envoy to ask for justice.' Then ask what the shah did."
-  }
- },
  "9f7d6d16c2": {
   "first": {
    "question": "The khans' messengers galloped from one post station to the next and took a fresh horse at each. Marco Polo wrote that urgent news could go 200 miles or more in a day. The stations also gave food and a bed to people who traveled on the ruler's business. What did such a traveler have to show?",
@@ -69,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say whose khans they are: the Mongol rulers of China and much of Asia, in the 1200s. And say something of the pass, such as that it was hung from the neck or belt and bore an order in the khan's name; a ring with his seal fits as well now."
+  },
+  "check": {
+   "of": "c8b25e5aad0a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "How it was worn (\"fastened on an item of clothing or suspended from the neck\") was read in a search extract that repeats the Metropolitan Museum's text; the museum's own page did not load.",
+   "sources": [
+    "https://rubinmuseum.org/projecthimalayanart/essays/mongol-messengers-badge-paiza-or-gerege-in-pakpa-script/",
+    "https://grokipedia.com/page/Paiza",
+    "https://www.metmuseum.org/toah/works-of-art/1993.256"
+   ]
   }
  },
  "46672a0362": {
@@ -105,6 +81,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The gold, the hostage and the war service all fit a conquered prince. Say that visitors to the camp were told to honor the dead founder of the khans' line, and that Michael said that he would bow to Batu himself but that his Christian faith forbade him the other thing."
+  },
+  "check": {
+   "of": "c7c0c55da448",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Michael_of_Chernigov"
+   ]
   }
  },
  "9b03d37258": {
@@ -141,6 +127,79 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem never says that Kublai was a Mongol, a stranger to China, nor what was usual: that China's emperors had long picked Chinese scholars by examination to run the government."
+  },
+  "check": {
+   "of": "14e4af9ab0e1",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "The examinations: Wikipedia gives 1313, the year of the order to bring them back; the first were held in 1315 (Grokipedia), so the context is right as written.",
+   "sources": [
+    "https://grokipedia.com/page/Kublai_Khan",
+    "https://en.wikipedia.org/wiki/Yuan_dynasty"
+   ]
+  }
+ },
+ "2cc1ceb948": {
+  "first": {
+   "question": "Genghis Khan's armies were at war in northern China when he asked the shah of Khwarazm for friendship and trade, and in 1218 he sent him a caravan of merchants. The shah's empire covered Persia and much of Central Asia. The next year Genghis marched west against him, and by 1221 that empire was gone. What had the shah done to turn Genghis against him?",
+   "answer": "He had put a Mongol envoy to death",
+   "choices": [
+    "He had ordered the Mongols to pay him tribute",
+    "He had put a Mongol envoy to death",
+    "He had taken a Mongol prince hostage",
+    "He had sent soldiers to help the Chinese"
+   ],
+   "context": "One of the shah's governors had killed about 450 of the merchants and kept their goods. Genghis sent three envoys to ask that he be punished. The shah killed one and shamed the other two. To the Mongols an envoy was sacred. The shah died in flight, on an island in the Caspian Sea."
+  },
+  "first_hash": "0ba17fd55b",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "0ba17fd55b",
+    "was": {
+     "question": "Genghis Khan's armies were at war in northern China when he asked the shah of Khwarazm for friendship and trade, and in 1218 he sent him a caravan of merchants. The shah's empire covered Persia and much of Central Asia. The next year Genghis marched west against him, and by 1221 that empire was gone. What had the shah done to turn Genghis against him?",
+     "answer": "He had put a Mongol envoy to death",
+     "choices": [
+      "He had ordered the Mongols to pay him tribute",
+      "He had put a Mongol envoy to death",
+      "He had taken a Mongol prince hostage",
+      "He had sent soldiers to help the Chinese"
+     ],
+     "context": "One of the shah's governors had killed about 450 of the merchants and kept their goods. Genghis sent three envoys to ask that he be punished. The shah killed one and shamed the other two. To the Mongols an envoy was sacred. The shah died in flight, on an island in the Caspian Sea."
+    },
+    "why": "The stem left the caravan hanging and never mentioned an envoy. The killing of the merchants, the three envoys and the Mongol rule about envoys are now in the stem; two choices are new, so that only one fits."
+   },
+   {
+    "round": "p3",
+    "from": "6f41f5ffc7",
+    "was": {
+     "question": "Genghis Khan was at war in northern China when he asked for peace and trade with the shah of Khwarazm, whose empire covered Persia and much of Central Asia. In 1218 he sent him a caravan of merchants. The governor of a city on the shah's border killed the merchants and kept their goods. Genghis did not march at once. He sent three envoys, or messengers, to ask the shah to punish the governor, and the Mongols held that an envoy was sacred. What the shah did next brought Genghis down on him, and by 1221 his empire was gone. What did he do?",
+     "answer": "He put one of the envoys to death",
+     "choices": [
+      "He asked the Mongols to pay him tribute",
+      "He put one of the envoys to death",
+      "He put the governor to death",
+      "He gave the envoys the goods back"
+     ],
+     "context": "The shah killed one envoy and sent the other two home shamed, with their beards shaved off. The governor, who had killed about 450 merchants, went unpunished. Genghis marched west in 1219, while one of his generals went on with the war in China. The shah fled before him and died on an island in the Caspian Sea."
+    },
+    "why": "he had left that war to a general (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem leaves the caravan hanging, and the answer brings in an envoy I never met. Say: 'The governor of a border city seized the caravan and killed the merchants, and Genghis sent an envoy to ask for justice.' Then ask what the shah did."
+  },
+  "check": {
+   "of": "9078ff16ac0d",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Khwarazmian_Empire"
+   ]
   }
  }
 }

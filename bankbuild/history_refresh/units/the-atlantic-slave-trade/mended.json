@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Afonso was a Christian, had made his kingdom Christian, and had sent young nobles to study in Portugal. By the stem alone, a king whose people are being seized would ask for soldiers."
+  },
+  "check": {
+   "of": "a42adf5b7f36",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://religionandslavery.org/ps%3A-afonso-i-to-portugal",
+    "https://en.wikipedia.org/wiki/Afonso_I_of_Kongo"
+   ]
   }
  },
  "25cb3dd98d": {
@@ -69,42 +80,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that British captains had been among his people's best buyers for more than a hundred years, and that the British now called the trade wicked. The stem says only 'European captains', so I must join it up myself, and 'who had paid them' is still in play."
-  }
- },
- "e3f22e2f62": {
-  "first": {
-   "question": "Olaudah Equiano published his life story in London in 1789. When he was eleven, he wrote, two men and a woman climbed the wall of his family's home in West Africa and carried him off with his sister. He passed from one African master to another for months, until he came to the coast and was put on a slave ship. Some of the Africans who had brought him aboard tried to cheer him. What did he ask them about the ship's white sailors?",
-   "answer": "Whether the sailors would eat them",
-   "choices": [
-    "Whether the sailors had his sister",
-    "Whether the sailors would eat them",
-    "Whether the sailors would sell them again",
-    "Whether the sailors would take them home"
-   ],
-   "context": "They told him no. The hold, he wrote, was so hot and so crowded that the captives almost suffocated, and many of them fell sick and died. Some historians doubt that he was born in Africa: the record of his baptism in 1759 says \"born in Carolina\", and Vincent Carretta thinks that he may have made up his African childhood. Others answer that much of it fits what is known of West Africa, and that a clerk can be wrong."
   },
-  "first_hash": "b8a995a2c4",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "b8a995a2c4",
-    "was": {
-     "question": "Olaudah Equiano published his life story in London in 1789. When he was eleven, he wrote, two men and a woman climbed the wall of his family's home in West Africa and carried him off with his sister. He passed from one African master to another for months, until he came to the coast and was put on a slave ship. Some of the Africans who had brought him aboard tried to cheer him. What did he ask them about the ship's white sailors?",
-     "answer": "Whether the sailors would eat them",
-     "choices": [
-      "Whether the sailors had his sister",
-      "Whether the sailors would eat them",
-      "Whether the sailors would sell them again",
-      "Whether the sailors would take them home"
-     ],
-     "context": "They told him no. The hold, he wrote, was so hot and so crowded that the captives almost suffocated, and many of them fell sick and died. Some historians doubt that he was born in Africa: the record of his baptism in 1759 says \"born in Carolina\", and Vincent Carretta thinks that he may have made up his African childhood. Others answer that much of it fits what is known of West Africa, and that a clerk can be wrong."
-    },
-    "why": "The stem named his sister and never said that she was gone, and gave no cause for his fear. It now says that they were parted, that he had never heard of white men, and what he saw on deck."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that his sister had already been parted from him, that he had never seen a white man, and what he saw on deck that frightened him. The stem brings in the sister and never says where she went, so 'whether the sailors had his sister' fits it best."
+  "check": {
+   "of": "90f57920ddf2",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/79736/pg79736-images.html"
+   ]
   }
  },
  "d8e2c23d88": {
@@ -157,6 +142,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'The case' does not say who went to court or against whom, so I pictured a murder trial. Say that no sailor was charged with killing anyone, and that it was the ship's owners who went to court; then ask what they wanted."
+  },
+  "check": {
+   "of": "33c710261d31",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zong_massacre"
+   ]
   }
  },
  "085f490562": {
@@ -209,6 +204,79 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Guns fit the stem just as well, and most of us are taught guns first. Say how it is measured and what the buyers looked at, for example: by value it was more than half of all that the English sent, and a merchant would refuse a cargo whose colors and patterns were out of fashion on his coast."
+  },
+  "check": {
+   "of": "683a58e311dc",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Much of it made in India\" holds: Indian cotton alone was about 30 percent of all exports in the middle of the 1700s. (Both sources were read as search extracts: textiles about 67 percent of British exports to Africa, 1699 to 1808.)",
+   "sources": [
+    "https://statista.com/statistics/1070554/british-exports-africa-1699-1808",
+    "https://blogs.lse.ac.uk/africaatlse/2013/06/27/indian-cotton-textiles-in-the-eighteenth-century-atlantic-economy"
+   ]
+  }
+ },
+ "e3f22e2f62": {
+  "first": {
+   "question": "Olaudah Equiano published his life story in London in 1789. When he was eleven, he wrote, two men and a woman climbed the wall of his family's home in West Africa and carried him off with his sister. He passed from one African master to another for months, until he came to the coast and was put on a slave ship. Some of the Africans who had brought him aboard tried to cheer him. What did he ask them about the ship's white sailors?",
+   "answer": "Whether the sailors would eat them",
+   "choices": [
+    "Whether the sailors had his sister",
+    "Whether the sailors would eat them",
+    "Whether the sailors would sell them again",
+    "Whether the sailors would take them home"
+   ],
+   "context": "They told him no. The hold, he wrote, was so hot and so crowded that the captives almost suffocated, and many of them fell sick and died. Some historians doubt that he was born in Africa: the record of his baptism in 1759 says \"born in Carolina\", and Vincent Carretta thinks that he may have made up his African childhood. Others answer that much of it fits what is known of West Africa, and that a clerk can be wrong."
+  },
+  "first_hash": "b8a995a2c4",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b8a995a2c4",
+    "was": {
+     "question": "Olaudah Equiano published his life story in London in 1789. When he was eleven, he wrote, two men and a woman climbed the wall of his family's home in West Africa and carried him off with his sister. He passed from one African master to another for months, until he came to the coast and was put on a slave ship. Some of the Africans who had brought him aboard tried to cheer him. What did he ask them about the ship's white sailors?",
+     "answer": "Whether the sailors would eat them",
+     "choices": [
+      "Whether the sailors had his sister",
+      "Whether the sailors would eat them",
+      "Whether the sailors would sell them again",
+      "Whether the sailors would take them home"
+     ],
+     "context": "They told him no. The hold, he wrote, was so hot and so crowded that the captives almost suffocated, and many of them fell sick and died. Some historians doubt that he was born in Africa: the record of his baptism in 1759 says \"born in Carolina\", and Vincent Carretta thinks that he may have made up his African childhood. Others answer that much of it fits what is known of West Africa, and that a clerk can be wrong."
+    },
+    "why": "The stem named his sister and never said that she was gone, and gave no cause for his fear. It now says that they were parted, that he had never heard of white men, and what he saw on deck."
+   },
+   {
+    "round": "p4",
+    "from": "e3f22e2f62",
+    "was": {
+     "question": "Olaudah Equiano published his life story in London in 1789. When he was eleven, he wrote, kidnappers carried him and his sister off from their home in West Africa. The two were parted, and he was sold from one African master to another until he came to the coast and was put on a slave ship. He had never heard of the sea or of white men. On the deck he saw a great copper pot boiling, and near it a crowd of Africans chained together, with sorrow in every face. He fainted. When he came to, some of the Africans who had brought him aboard tried to cheer him. What did he ask them about the white sailors?",
+     "answer": "Whether the sailors would eat him",
+     "choices": [
+      "Whether the sailors would sell him again",
+      "Whether the sailors would eat him",
+      "Whether the sailors would take him home",
+      "Whether the sailors would feed him"
+     ],
+     "context": "They told him no. Later, below deck, people of his own nation told him that they were all being taken to the white people's country to work. The hold, he wrote, was so hot and so crowded that the captives almost suffocated, and many of them fell sick and died. Some historians doubt that he was born in Africa: the record of his baptism in 1759 says \"born in Carolina\", and Vincent Carretta thinks that he may have made up his African childhood. Others answer that much of it fits what is known of West Africa, and that a clerk can be wrong."
+    },
+    "why": "Equiano does not say where (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that his sister had already been parted from him, that he had never seen a white man, and what he saw on deck that frightened him. The stem brings in the sister and never says where she went, so 'whether the sailors had his sister' fits it best."
+  },
+  "check": {
+   "of": "b0e392067b1b",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "Polish, context: Equiano does not say where he was when he met people of his own nation (only \"In a little time after, amongst the poor chained men\"), so cut \"below deck\": \"Later, people of his own nation told him...\"",
+   "sources": [
+    "https://www.gutenberg.org/files/15399/15399-h/15399-h.htm"
+   ]
   }
  }
 }

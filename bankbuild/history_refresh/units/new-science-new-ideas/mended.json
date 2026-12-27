@@ -33,42 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The Church trial and the Bible both fit as told. Say that nearly everyone, scholars too, held that the Earth stood still because no one could feel it move, and that churchmen of high rank had urged him to print the book. Then only the laughter is left."
-  }
- },
- "696a8ec0b4": {
-  "first": {
-   "question": "A dozen men met in London in November 1660, after a talk by Christopher Wren on the stars, and founded a club for the new science, in the years now called the Scientific Revolution. King Charles II gave it a charter, and it became the Royal Society. For its motto the members cut a few words of Latin from a line by the Roman poet Horace. What does the motto mean?",
-   "answer": "Take nobody's word for it",
-   "choices": [
-    "Seize the day",
-    "Life gives nothing without hard work",
-    "Take nobody's word for it",
-    "Dare to be wise"
-   ],
-   "context": "The Latin is \"nullius in verba\". A great name was not enough: the members wanted to see a claim proved by experiment. They met to watch such trials, and the king laughed at them, Samuel Pepys wrote, for spending their time \"only in weighing of ayre\". Horace also wrote \"Seize the day\" and \"Dare to be wise\"."
   },
-  "first_hash": "290e4446d6",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "290e4446d6",
-    "was": {
-     "question": "A dozen men met in London in November 1660, after a talk by Christopher Wren on the stars, and founded a club for the new science, in the years now called the Scientific Revolution. King Charles II gave it a charter, and it became the Royal Society. For its motto the members cut a few words of Latin from a line by the Roman poet Horace. What does the motto mean?",
-     "answer": "Take nobody's word for it",
-     "choices": [
-      "Seize the day",
-      "Life gives nothing without hard work",
-      "Take nobody's word for it",
-      "Dare to be wise"
-     ],
-     "context": "The Latin is \"nullius in verba\". A great name was not enough: the members wanted to see a claim proved by experiment. They met to watch such trials, and the king laughed at them, Samuel Pepys wrote, for spending their time \"only in weighing of ayre\". Horace also wrote \"Seize the day\" and \"Dare to be wise\"."
-    },
-    "why": "All four are lines of Horace, and the stem never said what the members believed. It now tells how scholars had looked for truth and what the club did instead; the lecture and the charter, which did no work, are out."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "'Dare to be wise' and 'Seize the day' are from Horace too and fit a new club as well. Say what the members believed: 'They would not hold a thing true because an old book or a great man said so; they wanted to see it tested in front of them.'"
+  "check": {
+   "of": "54445fb4ece9",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.webexhibits.org/calendars/year-text-Copernicus.html"
+   ]
   }
  },
  "5bda0fccfe": {
@@ -105,6 +79,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The one fact that explains it all is left out: the Calas family were Protestants in a Catholic city, in a kingdom whose law forbade their faith. Without it the robbery and the gambling fit just as well."
+  },
+  "check": {
+   "of": "00312c1a93e4",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jean_Calas",
+    "https://grokipedia.com/page/Jean_Calas",
+    "https://mathewlyons.co.uk/2023/09/26/the-slow-death-of-innocence-the-trial-and-execution-of-jean-calas/"
+   ]
   }
  },
  "24ce2deb18": {
@@ -141,6 +127,80 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem never takes her out of England. Say that her husband had been Britain's ambassador abroad a few years before and that she had watched it done there. Boston's African fits as well as it stands, since that was the same year."
+  },
+  "check": {
+   "of": "b26734f66df3",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lady_Mary_Wortley_Montagu"
+   ]
+  }
+ },
+ "696a8ec0b4": {
+  "first": {
+   "question": "A dozen men met in London in November 1660, after a talk by Christopher Wren on the stars, and founded a club for the new science, in the years now called the Scientific Revolution. King Charles II gave it a charter, and it became the Royal Society. For its motto the members cut a few words of Latin from a line by the Roman poet Horace. What does the motto mean?",
+   "answer": "Take nobody's word for it",
+   "choices": [
+    "Seize the day",
+    "Life gives nothing without hard work",
+    "Take nobody's word for it",
+    "Dare to be wise"
+   ],
+   "context": "The Latin is \"nullius in verba\". A great name was not enough: the members wanted to see a claim proved by experiment. They met to watch such trials, and the king laughed at them, Samuel Pepys wrote, for spending their time \"only in weighing of ayre\". Horace also wrote \"Seize the day\" and \"Dare to be wise\"."
+  },
+  "first_hash": "290e4446d6",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "290e4446d6",
+    "was": {
+     "question": "A dozen men met in London in November 1660, after a talk by Christopher Wren on the stars, and founded a club for the new science, in the years now called the Scientific Revolution. King Charles II gave it a charter, and it became the Royal Society. For its motto the members cut a few words of Latin from a line by the Roman poet Horace. What does the motto mean?",
+     "answer": "Take nobody's word for it",
+     "choices": [
+      "Seize the day",
+      "Life gives nothing without hard work",
+      "Take nobody's word for it",
+      "Dare to be wise"
+     ],
+     "context": "The Latin is \"nullius in verba\". A great name was not enough: the members wanted to see a claim proved by experiment. They met to watch such trials, and the king laughed at them, Samuel Pepys wrote, for spending their time \"only in weighing of ayre\". Horace also wrote \"Seize the day\" and \"Dare to be wise\"."
+    },
+    "why": "All four are lines of Horace, and the stem never said what the members believed. It now tells how scholars had looked for truth and what the club did instead; the lecture and the charter, which did no work, are out."
+   },
+   {
+    "round": "p4",
+    "from": "696a8ec0b4",
+    "was": {
+     "question": "A dozen men met in London in November 1660 and founded a club for the new science, in the years now called the Scientific Revolution. It became the Royal Society. Scholars had long looked for the truth about nature in old books, above all those of the ancient Greek Aristotle. The club's members met to see new claims tested before their eyes. Their motto said as much, in a scrap of Latin cut from a line by the Roman poet Horace. What does the motto mean?",
+     "answer": "Take nobody's word for it",
+     "choices": [
+      "Seize the day",
+      "Life gives nothing without hard work",
+      "Take nobody's word for it",
+      "Dare to be wise"
+     ],
+     "context": "The Latin is \"nullius in verba\". In Horace's line a man says that he is not bound to swear to the words of any master. The other three choices are lines of Horace's too. King Charles II gave the society its charter, but he laughed at the members, Samuel Pepys wrote, for spending their time \"only in weighing of ayre\"."
+    },
+    "why": "the man is Horace (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'Dare to be wise' and 'Seize the day' are from Horace too and fit a new club as well. Say what the members believed: 'They would not hold a thing true because an old book or a great man said so; they wanted to see it tested in front of them.'"
+  },
+  "check": {
+   "of": "6f91231e002d",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "Polish, context: the man in Horace's line is Horace himself (Epistles 1.1.14), so \"In the line Horace says that he is not bound to swear to the words of any master\" is more exact than \"a man says\". (The last two sources were read as search extracts.)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Royal_Society",
+    "https://en.wikipedia.org/wiki/Nullius_in_verba",
+    "https://royalsociety.org/about-us/who-we-are/history/"
+   ]
   }
  }
 }

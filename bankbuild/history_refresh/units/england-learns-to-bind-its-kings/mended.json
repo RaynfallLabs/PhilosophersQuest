@@ -1,40 +1,4 @@
 {
- "14518f7477": {
-  "first": {
-   "question": "King Henry II had twelve men in each district swear to name anyone they suspected of murder or robbery. A man they named was let down into deep water. If he sank, people believed, God had shown that he was innocent; if he floated, he was guilty. In the time of Henry's grandson the judges gave this up and began to ask juries for the verdict. What had put an end to the test by water?",
-   "answer": "The Church forbade priests to take part",
-   "choices": [
-    "Magna Carta had made it a crime",
-    "The Church forbade priests to take part",
-    "Too many innocent men had drowned",
-    "Parliament had voted to end it"
-   ],
-   "context": "A priest had to bless the water, or no one could say that God was the judge. Pope Innocent III and his council forbade churchmen to do it in 1215, and by 1219 England's judges had stopped. The sworn men who had named suspects now came to give verdicts too. The grand jury and the trial jury of American courts both grew from them."
-  },
-  "first_hash": "9d9a9d5059",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "9d9a9d5059",
-    "was": {
-     "question": "King Henry II had twelve men in each district swear to name anyone they suspected of murder or robbery. A man they named was let down into deep water. If he sank, people believed, God had shown that he was innocent; if he floated, he was guilty. In the time of Henry's grandson the judges gave this up and began to ask juries for the verdict. What had put an end to the test by water?",
-     "answer": "The Church forbade priests to take part",
-     "choices": [
-      "Magna Carta had made it a crime",
-      "The Church forbade priests to take part",
-      "Too many innocent men had drowned",
-      "Parliament had voted to end it"
-     ],
-     "context": "A priest had to bless the water, or no one could say that God was the judge. Pope Innocent III and his council forbade churchmen to do it in 1215, and by 1219 England's judges had stopped. The sworn men who had named suspects now came to give verdicts too. The grand jury and the trial jury of American courts both grew from them."
-    },
-    "why": "No priest was in the stem, and Magna Carta fitted as well. The stem now tells how the test worked and what ended it, and the question asks what took its place. Key changed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that a priest had to bless the water before the test, since it was God who was being asked. No priest is in the stem, and Magna Carta comes from the same few years, so it fits as well."
-  }
- },
  "d8ab5e5a52": {
   "first": {
    "question": "King Edward I needed money for his wars in 1295, and it was no longer easy to tax the country without asking. He called lords and bishops to a parliament, with two knights from each county and two men from each of many towns. Historians later named it the Model Parliament. But townsmen had been called to a parliament thirty years before. Who had called them?",
@@ -69,6 +33,78 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what was going on thirty years before: in 1265 Edward's father, King Henry III, was a prisoner, and another ruled in his name."
+  },
+  "check": {
+   "of": "540514edd183",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Simon_de_Montfort,_6th_Earl_of_Leicester"
+   ]
+  }
+ },
+ "14518f7477": {
+  "first": {
+   "question": "King Henry II had twelve men in each district swear to name anyone they suspected of murder or robbery. A man they named was let down into deep water. If he sank, people believed, God had shown that he was innocent; if he floated, he was guilty. In the time of Henry's grandson the judges gave this up and began to ask juries for the verdict. What had put an end to the test by water?",
+   "answer": "The Church forbade priests to take part",
+   "choices": [
+    "Magna Carta had made it a crime",
+    "The Church forbade priests to take part",
+    "Too many innocent men had drowned",
+    "Parliament had voted to end it"
+   ],
+   "context": "A priest had to bless the water, or no one could say that God was the judge. Pope Innocent III and his council forbade churchmen to do it in 1215, and by 1219 England's judges had stopped. The sworn men who had named suspects now came to give verdicts too. The grand jury and the trial jury of American courts both grew from them."
+  },
+  "first_hash": "9d9a9d5059",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "9d9a9d5059",
+    "was": {
+     "question": "King Henry II had twelve men in each district swear to name anyone they suspected of murder or robbery. A man they named was let down into deep water. If he sank, people believed, God had shown that he was innocent; if he floated, he was guilty. In the time of Henry's grandson the judges gave this up and began to ask juries for the verdict. What had put an end to the test by water?",
+     "answer": "The Church forbade priests to take part",
+     "choices": [
+      "Magna Carta had made it a crime",
+      "The Church forbade priests to take part",
+      "Too many innocent men had drowned",
+      "Parliament had voted to end it"
+     ],
+     "context": "A priest had to bless the water, or no one could say that God was the judge. Pope Innocent III and his council forbade churchmen to do it in 1215, and by 1219 England's judges had stopped. The sworn men who had named suspects now came to give verdicts too. The grand jury and the trial jury of American courts both grew from them."
+    },
+    "why": "No priest was in the stem, and Magna Carta fitted as well. The stem now tells how the test worked and what ended it, and the question asks what took its place. Key changed."
+   },
+   {
+    "round": "p3",
+    "from": "14518f7477",
+    "was": {
+     "question": "King Henry II had twelve men in each district of England swear to name anyone they suspected of murder or robbery. A man they named was let down into deep water, which a priest had blessed. If he sank, people believed, God had shown that he was innocent; if he floated, he was guilty. In 1215 the pope and his council forbade priests to bless the water. Without a blessing no one could say that God was the judge, and by 1219 England had given the test up. But there were still accused men to try. Whom did the judges begin to ask for the verdict?",
+     "answer": "Juries of men who lived nearby",
+     "choices": [
+      "Priests who had heard them confess",
+      "The lords whose land they lived on",
+      "The sheriffs who had caught them",
+      "Juries of men who lived nearby"
+     ],
+     "context": "The twelve men who named suspects had already sworn an oath, and they knew the place and its people. So the judges began to ask such men to say whether the accused was guilty as well. The grand jury, which accuses, and the trial jury, which decides, both grew from them, and American courts still use both. Magna Carta comes from the same year as the pope's order, but it did not end the test by water."
+    },
+    "why": "the old line told a sibling's date (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that a priest had to bless the water before the test, since it was God who was being asked. No priest is in the stem, and Magna Carta comes from the same few years, so it fits as well."
+  },
+  "check": {
+   "of": "c9a35c1fd49a",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The stem still gives 1215 as the year of the pope's order (old text); with Magna Carta's year gone from the context the sibling is no longer given away.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trial_by_ordeal"
+   ]
   }
  }
 }
