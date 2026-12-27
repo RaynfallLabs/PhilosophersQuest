@@ -1,0 +1,434 @@
+{
+ "unit": "coins-and-bills",
+ "questions": {
+  "c3253fc045": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Seven bills, $1 to $100; Washington, Jefferson, Lincoln, Hamilton, Jackson, Grant, Franklin; Hamilton and Franklin alone were never president (the key, and every wrong choice false because Jackson and Grant were presidents)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_people_on_United_States_banknotes",
+     "note": ""
+    },
+    {
+     "claim": "Hamilton drew up the plan for the country's coins (Report on the Establishment of a Mint, January 28, 1791; basis of the Coinage Act of April 2, 1792)",
+     "result": "ok",
+     "source": "https://fhmagazine.org/financial-history-143-fall-2022/0907949001668081456/p30",
+     "note": "Congress left parts of it out (his gold dollar, the end of foreign coins), but 'drew up the plan' holds."
+    },
+    {
+     "claim": "'When the country was new and had no coins of its own'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Fugio_cent",
+     "note": "Small, but false as stated. The Fugio cent, ordered by Congress on April 21, 1787, is called the 'first official circulation coin of the United States', four years before Hamilton's plan. What is true: the coins in people's hands were mostly foreign, above all the Spanish dollar. Fix: 'When the country was new and its people still paid with Spanish and other foreign coins, one of those two drew up the plan for American ones.'"
+    },
+    {
+     "claim": "Franklin was a printer who printed paper money for the colonies with a picture cast from a real leaf, hard to forge",
+     "result": "ok",
+     "source": "https://daily.jstor.org/the-first-green-money-nature-printed-currency",
+     "note": "In use on currency by August 1739; he printed Pennsylvania's and taught the way of it to printers in Delaware, Maryland and New Jersey. Also https://phys.org/news/2023-07-benjamin-franklin-laid-groundwork-dollar.html"
+    }
+   ]
+  },
+  "556a6cc2c3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Mint makes coins only; the Bureau of Engraving and Printing prints the bills",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_Mint",
+     "note": "'The Mint is not responsible for the production of American paper money.'"
+    },
+    {
+     "claim": "Wrong choices: the Mint does not make all the money, banks do not strike coins, and the Mint does more than guard",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_Mint",
+     "note": "The Mint does also guard bullion (Fort Knox), so 'only guards' is the word that makes that choice false. It is there."
+    },
+    {
+     "claim": "The Mint is part of the government and dates from 1792",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_Mint",
+     "note": ""
+    },
+    {
+     "claim": "Anyone may visit the Philadelphia Mint for free",
+     "result": "ok",
+     "source": "https://www.usmint.gov/about/tours-and-locations/philadelphia/tour-philadelphia-mint",
+     "note": "Page itself refused the fetch; its text was read in a search result: 'All tours are free and self-guided', weekdays 9 to 4:30."
+    },
+    {
+     "claim": "P on a quarter for Philadelphia, D for Denver",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mint_mark",
+     "note": "Philadelphia's P has been on quarters since 1980."
+    },
+    {
+     "claim": "Bills are printed in Washington, D.C., and Fort Worth, Texas",
+     "result": "ok",
+     "source": "https://www.bep.gov/currency/how-money-is-made",
+     "note": ""
+    }
+   ]
+  },
+  "da364a6043": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "In 1928 a twenty could be changed for gold at the Treasury",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Series_of_1928_(United_States_Currency)",
+     "note": "The note's own words: redeemable in gold on demand at the United States Treasury."
+    },
+    {
+     "claim": "That ended long ago; nobody has to give gold for a bill now",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/faqs/currency_12770.htm",
+     "note": "Not redeemable in gold since January 30, 1934."
+    },
+    {
+     "claim": "A twenty costs only a few cents to print",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/faqs/currency_12771.htm",
+     "note": "7.3 cents in 2025 (variable printing cost)."
+    },
+    {
+     "claim": "Wrong choice 'gold in a vault to match each bill' is false",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/faqs/currency_12770.htm",
+     "note": "The Fed does hold collateral against its notes, but chiefly government securities, not gold to match each bill."
+    },
+    {
+     "claim": "Wrong choices: no law sets how much food a bill must buy; no promise that it will always buy as much",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/faqs/currency_12770.htm",
+     "note": ""
+    },
+    {
+     "claim": "Treasury quotation: 'no value for themselves, but for what they will buy', and no backing by anything",
+     "result": "ok",
+     "source": "https://webarchive.library.unt.edu/eot2008/20090109121312/http:/treasury.gov/education/faq/currency/legal-tender.shtml",
+     "note": "Wording confirmed in search text of two archived copies; the archive page opens empty. The next sentence of the page says that the notes are in another sense 'backed' by all the goods and services in the economy, which agrees with the key."
+    }
+   ]
+  },
+  "554c63f8aa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the paper is 75% cotton and 25% linen, no wood",
+     "result": "ok",
+     "source": "https://www.bep.gov/currency/how-money-is-made",
+     "note": ""
+    },
+    {
+     "claim": "That is why a bill lasts through the wash and common wood-pulp paper does not",
+     "result": "ok",
+     "source": "https://www.bostonfed.org/news-and-events/news/2019/07/when-bills-go-bad.aspx",
+     "note": "The Boston Fed draws the same contrast; HowStuffWorks (search text): rag fibers are hardly affected by water, wood fibers soak it up and come apart."
+    },
+    {
+     "claim": "Wrong choices: not wood, no plastic skin, not a waterproof ink",
+     "result": "ok",
+     "source": "https://www.uscurrency.gov/denominations/100",
+     "note": ""
+    },
+    {
+     "claim": "Australia's bills are plastic",
+     "result": "ok",
+     "source": "https://www.rba.gov.au/publications/bulletin/2022/jun/what-can-you-do-with-your-damaged-banknotes.html",
+     "note": ""
+    }
+   ]
+  },
+  "0539bb9208": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Wyckoff, New Jersey, July 2012: two fake hundreds passed at pharmacies, made by bleaching real fives and printing Franklin's face on them",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/nj-counterfeit-scam-turns-5s-into-100s/",
+     "note": ""
+    },
+    {
+     "claim": "Key: the hidden face was Lincoln's; the three other faces are wrong",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/nj-counterfeit-scam-turns-5s-into-100s/",
+     "note": "'Abraham Lincoln watermark.'"
+    },
+    {
+     "claim": "Fives of that make (2000 to 2008) had a Lincoln watermark and a thread reading USA FIVE",
+     "result": "ok",
+     "source": "https://www.uscurrency.gov/denominations/5",
+     "note": "Fives made since 2008 have a big 5 as the watermark; the stem says 'the paper of those fives', so it holds."
+    },
+    {
+     "claim": "A real hundred has Franklin on the front and in the paper; the corner number turns from copper to green",
+     "result": "ok",
+     "source": "https://www.uscurrency.gov/denominations/100",
+     "note": ""
+    }
+   ]
+  },
+  "3d9c0fbc7c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Formed July 5, 1865, in the Treasury; key: to stop counterfeiting",
+     "result": "ok",
+     "source": "https://www.secretservice.gov/about/history/timeline",
+     "note": "'to suppress widespread counterfeiting': https://www.secretservice.gov/about/history/150-years"
+    },
+    {
+     "claim": "Wrong choices: guarding trains, hunting Southern gold and collecting taxes were not the first agents' job",
+     "result": "ok",
+     "source": "https://www.secretservice.gov/about/history/timeline",
+     "note": "In 1867 the work grew to other frauds against the government; still not tax collecting, and not the first job."
+    },
+    {
+     "claim": "For years its agents guarded no president",
+     "result": "ok",
+     "source": "https://www.secretservice.gov/about/history/timeline",
+     "note": "Part-time cover of Cleveland began in 1894."
+    },
+    {
+     "claim": "The Treasury began printing paper dollars for the whole country during the war",
+     "result": "ok",
+     "source": "https://prologue.blogs.archives.gov/2010/11/03/whats-in-your-wallet/",
+     "note": "Legal Tender Act of 1862 (read in search text)."
+    },
+    {
+     "claim": "About a third of all money in use was fake by the end of the war",
+     "result": "ok",
+     "source": "https://www.secretservice.gov/about/history/150-years",
+     "note": ""
+    },
+    {
+     "claim": "Full-time guarding from 1902, after McKinley was shot (1901)",
+     "result": "ok",
+     "source": "https://www.secretservice.gov/about/history/timeline",
+     "note": ""
+    },
+    {
+     "claim": "It still hunts false money",
+     "result": "ok",
+     "source": "https://www.secretservice.gov/investigations/counterfeit",
+     "note": ""
+    }
+   ]
+  },
+  "0e8e922eca": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Began in November 1938, aged 62, on a small hand press in his kitchen; fed himself and his dog",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emerich_Juettner",
+     "note": "The dog and the food: https://www.ilovetheupperwestside.com/the-old-counterfeiter-of-96th-street/"
+    },
+    {
+     "claim": "Cheap paper; some bills spelled 'Wahsington'",
+     "result": "ok",
+     "source": "https://www.carsonnow.org/?p=5257",
+     "note": "'Some' is right: the misspelling came in with a new set of plates."
+    },
+    {
+     "claim": "Agents warned thousands of stores; about ten years to find him",
+     "result": "ok",
+     "source": "https://thehustle.co/worst-counterfeiter-in-history-mr-880",
+     "note": "About 200,000 placards at 10,000 stores; 1938 to 1948."
+    },
+    {
+     "claim": "Key: he spent one at a time, and few look closely at a dollar",
+     "result": "ok",
+     "source": "https://thehustle.co/worst-counterfeiter-in-history-mr-880",
+     "note": "'never gave more than one of them to any one person'; shopkeepers took them without hesitation."
+    },
+    {
+     "claim": "Wrong choice 'He spent them only in big crowds, where nobody saw his face' is false",
+     "result": "error",
+     "source": "https://www.carsonnow.org/?p=5257",
+     "note": "Too close to the truth. Two accounts say that he passed the bills at busy times: 'the busiest time of day' (carsonnow.org), and only at busy times such as rush hour (https://www.splicetoday.com/writing/little-old-moneymaker), and the first of them reads as one of the habits that kept him from notice. A reader who knows the story could defend this choice. Fix: replace it with a way of hiding that he did not use, such as 'He stopped for years at a time, until each search was given up' (false: he passed a few every week through 1938 to 1947, and the hunt never stopped)."
+    },
+    {
+     "claim": "Wrong choice 'He sold them to a gang' is false",
+     "result": "ok",
+     "source": "https://thehustle.co/worst-counterfeiter-in-history-mr-880",
+     "note": "He spent them himself, all over Manhattan."
+    },
+    {
+     "claim": "Wrong choice 'He changed how they looked each year, so no two were the same' is false",
+     "result": "ok",
+     "source": "https://www.carsonnow.org/?p=5257",
+     "note": "He did engrave new plates at least once, and the bills grew worse with time, but not each year and not to hide; the agents put them all in one file. It stands."
+    },
+    {
+     "claim": "Context: 'The agents knew his bills by the same mistakes each time'",
+     "result": "error",
+     "source": "https://www.carsonnow.org/?p=5257",
+     "note": "Not quite: the best-known mistake was only on bills from a later set of plates, as the stem's 'some of them' says. No source read says the mistakes were the same each time. Fix: 'The agents could tell that one man had made them all, they were so poor.'"
+    },
+    {
+     "claim": "Context: he used small shops and never went back to one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emerich_Juettner",
+     "note": "'never returned to the same location'"
+    },
+    {
+     "claim": "Context: 'boys found his printing plates in an empty lot after a fire in 1948'",
+     "result": "error",
+     "source": "https://www.splicetoday.com/writing/little-old-moneymaker",
+     "note": "The fire was a few weeks before Christmas 1947 (also Grokipedia: early December 1947; carsonnow: just before Christmas of 1947); the boys' find was on January 13, 1948. As written, it dates the fire to 1948. Fix: 'until January 1948, when boys found his printing plates in an empty lot, where they had been thrown after a fire.'"
+    },
+    {
+     "claim": "A year and a day in prison and a fine of one dollar",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emerich_Juettner",
+     "note": ""
+    }
+   ]
+  },
+  "26ac6f6c59": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Arthur Nebe, head of the criminal police, proposed on September 18, 1939, to forge British notes and drop them from planes over Britain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Operation_Bernhard",
+     "note": "The sum was to be 30 billion pounds, so 'a huge number' holds."
+    },
+    {
+     "claim": "The bills were to be too good for anyone to tell from real ones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Operation_Bernhard",
+     "note": "From Heydrich's order that set the work up: 'even the most experienced bank-note experts cannot tell the difference'. Nebe's own words are not given, but it is the same plan."
+    },
+    {
+     "claim": "The planes never flew",
+     "result": "ok",
+     "source": "https://www.college.columbia.edu/cct_archive/may_jun07/features2.html",
+     "note": "Read in search text: none of the false currency was ever flown into Britain; the Luftwaffe had too few planes. Grokipedia says only that drops never happened 'on a significant scale'; no source gives a case of one."
+    },
+    {
+     "claim": "Key: a flood of money with no more goods raises prices; the plan's aim was inflation",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Operation_Bernhard",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: prices would not fall; a shopkeeper could pass an undetected bill on; more money makes no more goods",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Operation_Bernhard",
+     "note": "'nobody ever found out' closes the shopkeeper choice."
+    },
+    {
+     "claim": "Context: about nine million false bills made by camp prisoners; used to pay spies and buy supplies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Operation_Bernhard",
+     "note": "8,965,080 notes; about 142 prisoners at Sachsenhausen."
+    }
+   ]
+  },
+  "bd58173059": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Wayne Klinkel of Montana; dog ate five $100 bills left in the car, December 2012",
+     "result": "ok",
+     "source": "https://www.foxnews.com/us/treasury-reimburses-montana-man-for-mutt-ilated-currency-dog-ate-5-100-bills",
+     "note": "TODAY.com says 'last April', but that is when he mailed them; AP, UPI and Fox say December."
+    },
+    {
+     "claim": "He washed and taped the pieces, mailed them in, and got $500",
+     "result": "ok",
+     "source": "https://www.upi.com/Odd_News/2013/10/02/Montana-man-gets-replacement-for-500-eaten-by-dog/13901380746727/",
+     "note": "Sent April 2013, paid at the end of September 2013."
+    },
+    {
+     "claim": "The office pays in full for clearly more than half; for less, the owner must show that the missing part was totally destroyed",
+     "result": "ok",
+     "source": "https://www.bep.gov/services/mutilated-currency-redemption",
+     "note": "It must also show enough of a security feature; leaving that out is a fair simplification."
+    },
+    {
+     "claim": "Key: the missing part could be turned in too, and one bill paid for twice",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/31/100.5",
+     "note": "No American official page says so in so many words, but the rule asks only whether the rest was destroyed, which matters for nothing else. The Reserve Bank of Australia gives the like aim for its own rule: all the pieces of a note together are paid no more than its face value (https://www.rba.gov.au/publications/bulletin/2022/jun/what-can-you-do-with-your-damaged-banknotes.html)."
+    },
+    {
+     "claim": "Wrong choices: not to keep cheats from learning, no law against keeping a scrap, and the office does not ask for the rest back",
+     "result": "ok",
+     "source": "https://www.bep.gov/services/mutilated-currency-redemption",
+     "note": ""
+    },
+    {
+     "claim": "Free service; burned, buried, soaked, chewed",
+     "result": "ok",
+     "source": "https://www.bep.gov/services/mutilated-currency-redemption",
+     "note": ""
+    },
+    {
+     "claim": "He showed the check to the dog and told him not to eat it",
+     "result": "ok",
+     "source": "https://www.upi.com/Odd_News/2013/10/02/Montana-man-gets-replacement-for-500-eaten-by-dog/13901380746727/",
+     "note": ""
+    }
+   ]
+  },
+  "1c18bbb083": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "About four billion new pennies in 2023",
+     "result": "ok",
+     "source": "https://www.coinnews.net/2024/02/09/penny-costs-3-07-cents-to-make-in-2023-nickel-costs-11-54-cents-us-mint-realizes-249m-in-seigniorage/",
+     "note": "4.136 billion shipped in the Mint's year 2023; 4.52 billion struck in the calendar year (https://www.coinnews.net/2024/01/19/u-s-mint-produces-11-38-billion-coins-for-circulation-in-2023-lowest-since-2012/). 'More than four billion' would be true of both."
+    },
+    {
+     "claim": "Each cost about three cents; the hundred cost about three dollars",
+     "result": "ok",
+     "source": "https://www.coinnews.net/2024/02/09/penny-costs-3-07-cents-to-make-in-2023-nickel-costs-11-54-cents-us-mint-realizes-249m-in-seigniorage/",
+     "note": "3.07 cents."
+    },
+    {
+     "claim": "Banks pay face value for coins",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/publications/page-one-economics/2026/may/penny-costs-more-than-penny-economics-behind-ending-the-cent",
+     "note": "The Mint sells to the Federal Reserve Banks, which pass the coins to other banks."
+    },
+    {
+     "claim": "Key: 'Who paid the other two?' The taxpayers, since the government owns the Mint",
+     "result": "uncertain",
+     "source": "https://fortune.com/2024/03/13/cash-cashless-pennies-nickels-100-bills-unbanked/",
+     "note": "True in the end, not directly. The Mint has lived on its own earnings since 1996, and Fortune says 'Taxpayers don't directly bear the cost'. What covered the pennies in 2023 was the profit on quarters and dimes ($249 million on all coins, after the penny's loss), money that would otherwise go to the Treasury. The Treasurer (https://www.pbs.org/newshour/nation/u-s-mint-in-philadelphia-to-press-final-penny-as-the-1-cent-coin-gets-canceled) and Cato (https://www.cato.org/news-releases/us-mint-pressing-its-last-penny.md, search text) do call it a cost to taxpayers. No other choice is true. Fix: ask 'Who bore that loss in the end?', and say in the context: 'The Mint covered it from what it earned on quarters and dimes, money that would otherwise have gone to the government and spared the taxpayers.'"
+    },
+    {
+     "claim": "Wrong choices: shoppers, banks and nobody are false",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/publications/page-one-economics/2026/may/penny-costs-more-than-penny-economics-behind-ending-the-cent",
+     "note": ""
+    },
+    {
+     "claim": "Quarters cost about 12 cents; pennies lost about $86 million",
+     "result": "ok",
+     "source": "https://www.coinnews.net/2024/02/09/penny-costs-3-07-cents-to-make-in-2023-nickel-costs-11-54-cents-us-mint-realizes-249m-in-seigniorage/",
+     "note": "11.63 cents; $86.0 million. Worked: 4.136 billion x 2.07 cents = $85.6 million."
+    },
+    {
+     "claim": "What the Mint does not need goes to the government",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_Mint",
+     "note": "Fortune says that no such payment was made in 2023; the context states the rule only, so it holds."
+    },
+    {
+     "claim": "Pennies for everyday use ended in November 2025 and can still be spent",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/nation/u-s-mint-in-philadelphia-to-press-final-penny-as-the-1-cent-coin-gets-canceled",
+     "note": "November 12, 2025."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Three errors sit in one question (Juettner), all from the man's story, not the economics; the Hamilton and Franklin question has one false clause. Pages that would not open and were read only in search text: the Treasury's archived legal-tender page, the Mint's tour page, Columbia College Today on Operation Bernhard, HowStuffWorks. Snopes, the New York Sun and The New Yorker (McKelway's own articles on Juettner) could not be read."
+}

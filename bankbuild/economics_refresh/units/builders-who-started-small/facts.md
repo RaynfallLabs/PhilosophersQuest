@@ -98,3 +98,23 @@ The guesses in (a) are the author's own estimate, not a test on a reader.
 The first draft of this table sent back three questions: Walker's sellers (all three wrong choices were things that a seller kept), Hershey's few kinds
 (two wrong choices were ruled out by "machines" and "the same ones day after day") and Walker's want (all three were ruled out by the stem).
 The second called Wrigley the weakest ("Why did he change?" was guessed at once), so it now asks what the gifts did that he had not planned.
+
+## Added at the revision (2026-12-27)
+
+- F45. Walker used black women, herself among them, in her before-and-after advertisements, when others had "typically reserved the latter for white women only" (the "after" picture). https://www.pbs.org/wnet/african-americans-many-rivers-to-cross/history/100-amazing-facts/madam-walker-the-first-black-american-woman-to-be-a-self-made-millionaire . The same page says that she had first sold Annie Malone's goods.
+- F46. The California Perfume Company (later Avon) had nearly 5,000 women selling its goods from door to door within twelve years of 1886. https://www.encyclopedia.com/books/politics-and-business-magazines/avon-products-inc . So door-to-door selling was no secret of Walker's.
+- F47. In 1910, of every 20 black women who worked for pay, 10 or 11 were on farms and 8 or 9 in domestic and personal service. https://fraser.stlouisfed.org/title/negro-women-industry-15-states-5379/fulltext (from the fact-check). So the stem says "a great many", not "most".
+- F48. Bill Rhodenbaugh, a founder of the Play-Doh company: "We would sell wallpaper cleaner for 34 cents a can, but Play-Doh - same stuff, same can - we'd sell for $1.50" (from Tim Walsh's book Timeless Toys). https://www.grunge.com/788363/what-happened-to-play-doh . "The cans contained the same amount of the compound", and the cleaner was still sold for 34 cents: https://www.todayifoundout.com/?p=5961 . The same prices: https://www.aol.com/articles/happy-accident-turned-failed-wallpaper-175353713.html . The last two say that the detergent was taken out and color and scent put in, so the stem says "nearly the same dough".
+- F49. LEGO: "bricks bought years ago will fit perfectly with bricks bought in the future", and an element "will keep its value always". Sales rose after the Town Plan sets of 1955. https://www.lego.com/en-us/history/articles/lego-system-in-play . Its list of 1963 says "the more LEGO, the greater the value": https://sk.sagepub.com/ency/edvol/embed/play/chpt/legos (search extract).
+- Note on F34. The National Archives' article puts the double-stick Popsicle after an agreement of 1933; the Saturday Evening Post ties it to the sales of 1931. The context says only "in those hard years".
+
+### Self-check of the changed questions
+| Q | Which words shut out each wrong choice | What the key alone has | Common first guess |
+|---|---|---|---|
+| Hershey's troubles | second business: it came after Denver; relatives and no money: they came at home, later | nothing: two "failure of his ... business" | the second failure, just before his luck turned |
+| nickel bar | cost more: "it made him rich"; mostly rich people: eight times as much sold | nothing: a two-by-two | a loss made good by selling many |
+| Walker's want | hair: the journals; door: one company's thousands of sellers; cheaply: factories | nothing: two "What", two "How" | that she had a secret cure |
+| sellers' risk | each is the cook's own trouble | the only one about no pay (kept, as before) | kept late |
+| Play-Doh's price | cost: nearly the same dough; more dough: just as much; losses: the buyer does not pay for those | nothing: "toy" and "cleaner" stand in two | that it cost more to make |
+| Popsicle | free time: ice cream sold badly; no ice cream: shops still had it; supper: plain sense | nothing | that poor people buy less of everything |
+| LEGO | unlike any: every brick fits; throw away: the old ones fit; wear out: they last for years | nothing: "old bricks" in three | that lasting goods end the sales |

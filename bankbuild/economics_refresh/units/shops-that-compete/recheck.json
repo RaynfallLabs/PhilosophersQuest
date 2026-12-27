@@ -1,0 +1,94 @@
+{
+ "unit": "shops-that-compete",
+ "questions": {
+  "7e8a302229": {
+   "verdict": "pass",
+   "why": "Passes. The old rule is told before the ruling, and every figure is on TIME's page.",
+   "sources": [
+    "https://time.com/archive/6617230/state-of-business-the-welcome-war/",
+    "https://www.law.cornell.edu/supremecourt/text/341/384",
+    "https://en.wikipedia.org/wiki/Gimbels"
+   ]
+  },
+  "283d180399": {
+   "verdict": "pass",
+   "why": "Passes. It is the task that the grade 4 standard sets, and each half can be missed.",
+   "sources": [
+    "https://fte.org/?p=839",
+    "https://www.econlib.org/library/Enc/Competition.html"
+   ]
+  },
+  "305ae3ac94": {
+   "verdict": "pass",
+   "why": "Passes. The key is now this unit's own idea. 'A higher price is a sign of better bread' is shut out because everyone has tasted both.",
+   "sources": [
+    "https://www.econlib.org/library/Enc/Competition.html",
+    "https://fte.org/?p=839"
+   ]
+  },
+  "9a2aef9406": {
+   "verdict": "pass",
+   "why": "Passes. No choice stands out now.",
+   "sources": [
+    "https://www.econlib.org/library/Enc/Competition.html"
+   ]
+  },
+  "821b29a000": {
+   "verdict": "pass",
+   "why": "Passes. What each airline did is told, and the question is what it shows; two reasons for yes and two for no.",
+   "sources": [
+    "https://www.huffpost.com/entry/the-great-lounge-war_n_5863774",
+    "https://www.econlib.org/library/Enc/AirlineDeregulation.html"
+   ]
+  },
+  "82f2af4994": {
+   "verdict": "pass",
+   "why": "Passes. The second right answer is gone, and quick service is keyed. Small mend: 'that few saw at first' has no source, and the crashes were talked of for years before 1993.",
+   "sources": [
+    "https://thehustle.co/originals/the-failure-of-the-dominos-30-minute-delivery-guarantee",
+    "https://www.deseret.com/1993/12/22/19083018/domino-s-puts-the-brakes-on-30-minute-deliveries/",
+    "https://scholar-dev.cloud.lib.vt.edu/VA-news/ROA-Times/issues/1993/rt9312/931222/12220134.htm"
+   ],
+   "mend": [
+    {
+     "where": "context",
+     "old": "It also had a cost that few saw at first: when",
+     "new": "It also had a cost: when"
+    }
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "It also had a cost that few saw at first: when",
+     "new": "It also had a cost: when"
+    }
+   ],
+   "was": "82f2af4994"
+  },
+  "95fb52f850": {
+   "verdict": "pass",
+   "why": "The key is right (9.5 billion dollars against 3.4 billion). The stem was thin: it never said how deep the other airlines' cuts were, so a small saving for many might have come to less than a large one for few. The mend says it. Goolsbee and Syverson, on 1993 to 2002, found the others' fares almost 19 percent lower by the time Southwest began, 26 percent lower on its entry and 32 percent lower by the third quarter after. The scene reader's own wording ('on those routes they carried far more people') is not used, since I found no source for it.",
+   "sources": [
+    "https://ideas.repec.org/a/tpe/jtecpo/v35y2001i2p239-256.html",
+    "https://www.chicagobooth.edu/review/threat-southwest-airlines",
+    "https://aviationweek.com/southwest-had-worlds-fifth-largest-passenger-count-1998",
+    "https://en.wikipedia.org/wiki/Southwest_effect"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "When Southwest began to fly to a city, the other airlines there cut theirs, so that their passengers would not leave them. Put together, the",
+     "new": "When Southwest began flying to a city, or was about to, the other airlines there cut theirs, often by a quarter or more, to keep their passengers. Together, the"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "When Southwest began to fly to a city, the other airlines there cut theirs, so that their passengers would not leave them. Put together, the",
+     "new": "When Southwest began flying to a city, or was about to, the other airlines there cut theirs, often by a quarter or more, to keep their passengers. Together, the"
+    }
+   ],
+   "was": "874f561a6b"
+  }
+ }
+}

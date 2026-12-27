@@ -1,0 +1,434 @@
+{
+ "unit": "saving-up",
+ "questions": {
+  "9fa4d3104f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: nothing, since she spent all that she had",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "Standard 4-1: to save is 'choosing not to spend money today to be able to buy something in the future'. It fits the meaning that the father gives."
+    },
+    {
+     "claim": "Wrong: twenty dollars (the old price)",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "A lower price is not money kept; by the father's meaning it is no saving."
+    },
+    {
+     "claim": "Wrong: forty dollars (the jacket lasts)",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "A jacket is a thing bought, not money kept."
+    },
+    {
+     "claim": "Wrong: nothing, since the old jacket fits",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "Right sum, false reason: with a jacket too small she would still have kept nothing."
+    },
+    {
+     "claim": "Context: had she bought nothing she would have forty dollars",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "Plain subtraction."
+    }
+   ]
+  },
+  "77c3105a0c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Washed clothes for about 75 years, in Mississippi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oseola_McCarty",
+     "note": "'over 75 years until her retirement at age 86 in 1994'; the University of Southern Mississippi says 75."
+    },
+    {
+     "claim": "Walked everywhere, bought little, a few dollars at a time to the bank, never took any out",
+     "result": "ok",
+     "source": "https://guideposts.org/articles/post/oseola-mccarty-created-a-scholarship-fund-one-load-of-laundry-at-a-time/",
+     "note": "'Sometimes twenty dollars a month, sometimes fifteen dollars'; 'not to get them out'. Ebony too: 'never withdrew any money' (https://courses.ecampus.oregonstate.edu/soc380/temp/two/washerwoman.htm)."
+    },
+    {
+     "claim": "In 1995, at 87, signed over $150,000, most of her savings, to a university for students",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oseola_McCarty",
+     "note": "Born March 7, 1908; irrevocable trust, July 1995; about 60 percent."
+    },
+    {
+     "claim": "Kept enough to live on",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/mccarty-oseola-1908",
+     "note": "The trust paid her an income for life; the university's part came after her death. The stem's words do not deny it."
+    },
+    {
+     "claim": "Quotation: 'I am spending it on myself'",
+     "result": "ok",
+     "source": "https://guideposts.org/articles/post/oseola-mccarty-created-a-scholarship-fund-one-load-of-laundry-at-a-time/",
+     "note": "Her words: 'Thanks to the good Lord, I am spending it on myself.' The cut loses nothing that changes the meaning."
+    },
+    {
+     "claim": "Key: she had gone without small things to get a big one",
+     "result": "ok",
+     "source": "https://guideposts.org/articles/post/oseola-mccarty-created-a-scholarship-fund-one-load-of-laundry-at-a-time/",
+     "note": "She left her savings alone rather than 'buy things I didn't have to have', and six of the ten dimes went to 'a dream I had always had'."
+    },
+    {
+     "claim": "Wrong: she had never wanted anything for herself",
+     "result": "ok",
+     "source": "https://guideposts.org/articles/post/oseola-mccarty-created-a-scholarship-fund-one-load-of-laundry-at-a-time/",
+     "note": "False by the answer quoted in the stem: the gift was what she wanted. For the judge: she also said 'I never needed much' and 'I have everything I could want', so this choice is wrong only through that quoted answer, which must stay in the stem."
+    },
+    {
+     "claim": "Wrong: bought more than people knew; was sorry",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/mccarty-oseola-1908",
+     "note": "'She never bought anything she did not need'; 'I don't regret one penny I gave. I just wish I had more to give.'"
+    },
+    {
+     "claim": "Context: left school in the sixth grade; wanted to send a child to college",
+     "result": "ok",
+     "source": "https://guideposts.org/articles/post/oseola-mccarty-created-a-scholarship-fund-one-load-of-laundry-at-a-time/",
+     "note": "Both there; Ebony: 'I want to give some child the opportunity I did not have.'"
+    },
+    {
+     "claim": "Context: a man at the bank laid ten dimes on a table; six for the university",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/mccarty-oseola-1908",
+     "note": "Paul Laughlin; 'Mr. Paul laid out dimes on the table to explain how to divide it up.' (Ebony gives the dimes to her lawyer; three other sources say the bank.)"
+    }
+   ]
+  },
+  "da6ed0093d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "A grandmother may buy a fifty-dollar bond in a child's name",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/gift-a-bond",
+     "note": "Through a parent's linked account; $25 is the least."
+    },
+    {
+     "claim": "He may not sell it to anyone else",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_Savings_Bonds",
+     "note": "'cannot be publicly traded or otherwise transferred'."
+    },
+    {
+     "claim": "After a year the government will pay on any day that he asks, and always more than fifty dollars",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/cashing-a-bond/",
+     "note": "Cashable any time after one year. Worked out for a 2021 bond at 0.10 percent, less the last three months: about $50.04 at one year, so more than fifty, by pennies."
+    },
+    {
+     "claim": "Stem: 'the later he asks, the more he will get'",
+     "result": "error",
+     "source": "https://www.treasurydirect.gov/savings-bonds/ee-bonds/",
+     "note": "Not true without an end: the bond earns for 30 years and then stops, so after 2051 waiting brings nothing more. FIX: 'and for thirty years, the later he asks, the more he will get.' The key does not change."
+    },
+    {
+     "claim": "Key: she lent it, and the added money pays for the waiting",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/",
+     "note": "'When you buy a U.S. savings bond, you lend money to the U.S. government.' It pays back the sum with interest."
+    },
+    {
+     "claim": "Wrong: a gift with thanks; a share with a profit; a tax with what was left over",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/",
+     "note": "None of the three: a bond is a debt of the government's, with interest fixed by its terms."
+    },
+    {
+     "claim": "Context: interest is his pay for waiting; he goes without the money until he asks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/United_States_Savings_Bonds",
+     "note": ""
+    }
+   ]
+  },
+  "e6031e55ff": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A jar at home pays nothing; a bank pays a little and gives money back on any day",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+     "note": "The Bureau: cash at home can be 'stolen, lost, or destroyed'; banks and credit unions are among the safest places."
+    },
+    {
+     "claim": "A savings bond gives more the longer it is kept, and nothing in the first year",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/cashing-a-bond/",
+     "note": "Not cashable before one year; 'the longer you hold the bond, the more it earns for you'. True for Marta's eight years (it stops at thirty)."
+    },
+    {
+     "claim": "Prices rise a little nearly every year",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": "Only 1955 and 2009 fell since 1950."
+    },
+    {
+     "claim": "Key: kite in a jar, trouble in a bank, college in a bond",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "Standard 4-4: safety and ease of access decide. Eight years is past the five-year mark, so no interest is given up."
+    },
+    {
+     "claim": "Wrong: trouble in a bond, college in a bank",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/cashing-a-bond/",
+     "note": "Trouble may come next week; a bond pays nothing in its first year."
+    },
+    {
+     "claim": "Wrong: kite and trouble in a bank, college in a jar",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": "Eight years in a jar earn nothing while prices rise."
+    },
+    {
+     "claim": "Wrong: kite in a bond, college in a jar",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/cashing-a-bond/",
+     "note": "The kite is for Saturday."
+    },
+    {
+     "claim": "Context: a dollar in a jar will buy less",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": ""
+    }
+   ]
+  },
+  "746fd23f04": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sums: $120 over 12 weeks is $10; $40 due after four weeks against $25; $95 over eight weeks is about $12",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "Worked out in Python: 10.00, 40, 11.88."
+    },
+    {
+     "claim": "Key: behind, with time to catch up",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "She earns $20 and owes nothing, so $12 a week can be done."
+    },
+    {
+     "claim": "Wrong: ahead; on time; too late",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "$25 is less than $40; eight weeks at up to $20 is $160, more than the $95 still needed."
+    },
+    {
+     "claim": "Context: a little more in each of the eight weeks",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "About two dollars more than the ten."
+    }
+   ]
+  },
+  "b63c12421a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: no, since money in his pocket gets spent",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/what-does-it-mean-to-pay-yourself-first/",
+     "note": "Paying yourself first: the money is set aside before it can be spent. The Consumer Financial Protection Bureau says the same of splitting a paycheck."
+    },
+    {
+     "claim": "Wrong: yes, he earns no more; yes, the jar adds nothing",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/what-does-it-mean-to-pay-yourself-first/",
+     "note": "Both facts are true and neither makes the sister right: his way of waiting left nothing week after week."
+    },
+    {
+     "claim": "Wrong: no, since early money has longer to grow",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+     "note": "Money in a jar earns nothing."
+    },
+    {
+     "claim": "Context: 'paying yourself first'",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/what-does-it-mean-to-pay-yourself-first/",
+     "note": "The usual name for it."
+    }
+   ]
+  },
+  "4e81058708": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a lender, for the use of the four hundred",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+     "note": "Without savings people 'rely on credit cards or loans'. $60 on $400 for a year is 15 percent, an ordinary rate."
+    },
+    {
+     "claim": "Wrong: the garage; his bank, for savings taken out; an insurance company",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+     "note": "The stem shuts out each: paid in full the same day, nothing ever saved, he paid the whole bill himself."
+    },
+    {
+     "claim": "Context: with $400 put away the repair would have cost $400",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+     "note": ""
+    }
+   ]
+  },
+  "3db4c863e2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two researchers, building workers in India, part of the pay sealed each payday and kept at home",
+     "result": "ok",
+     "source": "https://www.russellsage.org/sites/default/files/u137/jmr-C-s014-s021-online.pdf",
+     "note": "Dilip Soman and Amar Cheema, 2011: 146 families, paid each Saturday, a social worker sealing the envelopes that day."
+    },
+    {
+     "claim": "Nobody was paid to save; they could open it, but were asked to take only what they needed",
+     "result": "ok",
+     "source": "https://www.russellsage.org/sites/default/files/u137/jmr-C-s014-s021-online.pdf",
+     "note": "'they should try to draw only as much as they needed and put away the rest'. They got advice on money, no pay."
+    },
+    {
+     "claim": "Half had one envelope, half the same sum split between two; 14 weeks",
+     "result": "ok",
+     "source": "https://www.russellsage.org/sites/default/files/u137/jmr-C-s014-s021-online.pdf",
+     "note": "Targets of 40 or 80 rupees a week on both sides."
+    },
+    {
+     "claim": "Key: they dipped into one and left the other alone",
+     "result": "ok",
+     "source": "https://www.russellsage.org/sites/default/files/u137/jmr-C-s014-s021-online.pdf",
+     "note": "The two groups were as likely as each other to open at least one envelope; the gain came from the second that stayed shut: 'money in remaining partitions is protected'. (The authors add guilt at breaking a second seal, which works the same way.)"
+    },
+    {
+     "claim": "Wrong: twice as much money; interest; a prize",
+     "result": "ok",
+     "source": "https://www.russellsage.org/sites/default/files/u137/jmr-C-s014-s021-online.pdf",
+     "note": "Same sums, no bank, no prize."
+    },
+    {
+     "claim": "Context: in most weeks at least one stayed shut",
+     "result": "ok",
+     "source": "https://www.russellsage.org/sites/default/files/u137/jmr-C-s014-s021-online.pdf",
+     "note": "737 of 1,022 family weeks, 72 percent (Table 1B, added up)."
+    },
+    {
+     "claim": "Context: over 400 rupees against about 240",
+     "result": "ok",
+     "source": "https://www.russellsage.org/sites/default/files/u137/jmr-C-s014-s021-online.pdf",
+     "note": "414 and 241."
+    }
+   ]
+  },
+  "70d8d462f7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "In Cameroon a man who does well is often asked for money, and it is hard to say no",
+     "result": "ok",
+     "source": "https://perso.unamur.be/~cguirkin/wp-content/uploads/2016/10/EDCC2011_pretendingtobepoor.pdf",
+     "note": "'demands for help are frequent'; 'I am forced to help'. The whole paper was read."
+    },
+    {
+     "claim": "Savings at a credit union that its savers own, open to him on any day",
+     "result": "ok",
+     "source": "https://perso.unamur.be/~cguirkin/wp-content/uploads/2016/10/EDCC2011_pretendingtobepoor.pdf",
+     "note": "'a member can freely deposit and withdraw money at any time' (above a small least sum)."
+    },
+    {
+     "claim": "The loan cost him more than his savings earned",
+     "result": "ok",
+     "source": "https://perso.unamur.be/~cguirkin/wp-content/uploads/2016/10/EDCC2011_pretendingtobepoor.pdf",
+     "note": "24 or 36 percent against 3.6 to 6 percent."
+    },
+    {
+     "claim": "Stem: 'he had no need of the money'",
+     "result": "error",
+     "source": "https://perso.unamur.be/~cguirkin/wp-content/uploads/2016/10/EDCC2011_pretendingtobepoor.pdf",
+     "note": "Not in the source, and against it: these savers borrowed for real ends (school fees, a project) that they 'could save on ... by self-financing'. What they did not need was a LOAN. FIX: in place of 'he had no need of the money', say 'his own savings would have covered all that he borrowed'. That still shuts out 'to have enough for everyone who asked'."
+    },
+    {
+     "claim": "The union trusted him already",
+     "result": "ok",
+     "source": "https://perso.unamur.be/~cguirkin/wp-content/uploads/2016/10/EDCC2011_pretendingtobepoor.pdf",
+     "note": "Such borrowers had been members longer (5.9 years on average) and the authors set a good name aside as the reason; 1 of 18 gave future loans as one."
+    },
+    {
+     "claim": "Key: to look like a man with nothing to give",
+     "result": "ok",
+     "source": "https://perso.unamur.be/~cguirkin/wp-content/uploads/2016/10/EDCC2011_pretendingtobepoor.pdf",
+     "note": "17 of the 18 asked said that it protects their savings from relatives and friends: 'If I take a loan, they believe I have no money.'"
+    },
+    {
+     "claim": "Wrong: enough for everyone; earn more by saving the loan; show that he pays",
+     "result": "ok",
+     "source": "https://perso.unamur.be/~cguirkin/wp-content/uploads/2016/10/EDCC2011_pretendingtobepoor.pdf",
+     "note": "The first is the opposite of his aim, the second loses money, the third is set aside by the authors. Do not add a choice such as 'to make himself save': all 18 also said that it is hard to save on one's own."
+    },
+    {
+     "claim": "Context, last sentence: 'A saver who keeps his money where few people see it does not have to pay for that'",
+     "result": "error",
+     "source": "https://perso.unamur.be/~cguirkin/wp-content/uploads/2016/10/EDCC2011_pretendingtobepoor.pdf",
+     "note": "The case does not bear it out. Not one of the 18 had told his household how much he had saved, and they paid for loans all the same, since the family knew that the account was there. FIX: drop the sentence, or end with 'It works because a loan can be shown: his family sees the debt, and never hears how much he has saved.'"
+    },
+    {
+     "claim": "Context: known savings are asked for until they are gone",
+     "result": "ok",
+     "source": "https://perso.unamur.be/~cguirkin/wp-content/uploads/2016/10/EDCC2011_pretendingtobepoor.pdf",
+     "note": "'he will do anything to have you get the money, until nothing is left'."
+    }
+   ]
+  },
+  "ea214c07ba": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A fifty-dollar bond of 2020 earned about a nickel a year",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/ee-bonds/may-2005-and-later/",
+     "note": "0.10 percent for every issue from November 2015 through October 2022."
+    },
+    {
+     "claim": "At twenty the government raises it to a hundred",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/ee-bonds/may-2005-and-later/",
+     "note": "Guaranteed to be worth at least twice its price at 20 years, by a one-time adjustment."
+    },
+    {
+     "claim": "Before that day it is worth the fifty and its nickels",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/ee-bonds/may-2005-and-later/",
+     "note": "Worked out: $50.96 at 19 years."
+    },
+    {
+     "claim": "Key: nearly all of what the bond would have earned",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/ee-bonds/may-2005-and-later/",
+     "note": "She gives up about $49.04 of $50: 98 percent."
+    },
+    {
+     "claim": "Wrong: a nickel; a twentieth; the fifty dollars",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/ee-bonds/may-2005-and-later/",
+     "note": "The first two forget the promise; the fifty comes back to her."
+    },
+    {
+     "claim": "Context: about $51 at nineteen, $100 at twenty; bonds of other years paid other rates",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/savings-bonds/ee-bonds/may-2005-and-later/",
+     "note": "For one, 2.70 percent for those of November 2023. No interest is lost for cashing after five years."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two questions with an error, three small mends in all, and no key changes: Nate's bond (3: it stops earning at 30 years) and Cameroon (9: 'no need of the money', and the last sentence of the context). The Cameroon paper, which the writer could not open, is at perso.unamur.be and was read whole; it backs the key strongly. The name is Oseola, as the draft has it."
+}

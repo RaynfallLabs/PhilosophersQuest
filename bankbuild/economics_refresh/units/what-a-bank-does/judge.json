@@ -1,0 +1,130 @@
+{
+ "unit": "what-a-bank-does",
+ "questions": {
+  "89fc4cfe31": {
+   "verdict": "ok",
+   "blind_pick": "It lends his money out (right). A child's rivals are the safe and the newer savers. 'Both must earn a living' points toward it, but the stem never says where the money goes. This is the unit's hidden working part, well asked.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It needs less room for bills than a rink needs for shoes' is weak: a small cost is not a dollar to pay with, and the scene reader threw it out at once.",
+     "fix": "'The government gives banks the interest to hand out', a belief worth testing."
+    }
+   ]
+  },
+  "9ecde499d9": {
+   "verdict": "ok",
+   "blind_pick": "Deposits, then withdrawals (right), because I know the two words. Nothing in the stem helps, and each half of the key stands in a wrong choice. The scope asks for the two words by name, and the servant with his five dollars gives them a face.",
+   "issues": []
+  },
+  "ed90c979c2": {
+   "verdict": "revise",
+   "blind_pick": "It could not pay its workers or its rent (right): seven in, seven out, and 'no other way'. But 'would earn the same, since borrowers still pay seven' fits too, in the stem's own sense of 'earn'.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The stem uses 'earns money' for what the bank TAKES IN ('It earns money in no other way', of the seven dollars). In that sense 'The bank would earn the same, since borrowers still pay seven' is true, and so is 'could earn more, since more people would save there'. The fact-check found the same. That is a second right answer, and nearly a third.",
+     "fix": "Stem: \"A small-town bank has rent and four workers to pay. It pays its savers two dollars a year for every $100 that they keep there. It lends that money out, and borrowers pay it seven dollars a year for every $100. It has no other income, and it owes all of the savings back. \"It is our money that you lend,\" says Mr. Webb, a saver, \"so pay us the whole seven.\" Suppose that the bank did so, and charged borrowers the same as before. What would happen?\" Key: \"Nothing would be left to pay its workers or its rent\". Wrong: \"As much would be left as before, since borrowers still pay seven\"; \"More would be left, since more people would save\"; \"Its workers could still be paid, from the savings\". It fits the limit (660 of 660). 'Left' means one thing only, so both wrong choices are now plainly false. 'Owes all of the savings back' shuts out living on the savings by the stem and not by a rule that a child cannot know."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice with a 'not'.",
+     "fix": "Cured by the rewrite above."
+    }
+   ]
+  },
+  "ff477e2270": {
+   "verdict": "ok",
+   "blind_pick": "Less than before (right). A child's first guess is more, since the safe is so full, and two choices say so. The idea (the savers' interest comes out of the borrowers') is needed. The best question of the unit.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Its loans earn less' can be heard as each loan paying a lower rate. What has changed is that there are fewer loans.",
+     "fix": "'Less than before, since it has fewer loans to earn from'."
+    }
+   ]
+  },
+  "5adb7253a3": {
+   "verdict": "revise",
+   "blind_pick": "The bank's promise (right), led by 'for savers who came for theirs' and 'he chose the borrowers himself'. The last sentence does not say what kind of thing is wanted.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'What did the saver have in place of it?' is an awkward question for a fifth grader. The scene reader stopped there too ('a thing in his hand, a right, or the interest?') and listed the interest and a bank book as answers that would do. The idea is a very good one, that money in a bank is a promise and not a box of bills, so it deserves a plain question with one saver, one sum and one borrower.",
+     "fix": "Stem: \"A. P. Giannini opened a bank in San Francisco in 1904. He talked his neighbors into bringing him the savings that they kept under the mattress. He paid them interest, lent most of the money out and kept the rest at hand for savers who came for theirs. After the earthquake and fire of 1906, he lent to people who wanted to rebuild. He chose the borrowers himself. Suppose that he lent one saver's $100 to a builder. Those dollars were gone from the safe. What did the saver have now?\" Key: \"The bank's promise to pay him $100 when he asked\". Wrong: \"The builder's promise to pay him $100 later\"; \"A share in the house that was built\"; \"Nothing, until the builder paid the bank back\". It fits the limit (654 of 660). 'Bank' now stands in a wrong choice too, which clears the gate's root_echo flag. Do not write 'those very bills': the robbery question uses that."
+    }
+   ]
+  },
+  "3499744e54": {
+   "verdict": "ok",
+   "blind_pick": "Safe, since the bank keeps its own record (right). 'Sets each saver's bills aside' is a true trap, for that is how children picture a bank, and two choices say safe and two say lost. The story will be told at dinner.",
+   "issues": []
+  },
+  "20d96d406c": {
+   "verdict": "ok",
+   "blind_pick": "$200, the loss is the bank's (right), and I needed the idea for it. 'All the savers share the loss' is a strong rival. The feared thing that does not happen, as the scope wants, in a story that no one forgets.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The robbers had to pay her back' is dead: 'the next day' and 'none of the money was ever found' both shut it out.",
+     "fix": "Leave the stem, which is right to close it. A stronger choice would be '$200, since the government pays back what robbers take', a belief worth testing; F23 has the bank bear the loss."
+    }
+   ]
+  },
+  "f80dd9b734": {
+   "verdict": "revise",
+   "blind_pick": "No, since the bank would have paid him (right). Ben's stem on the same sheet gives it away nearly word for word ('It even pays him a little each month for leaving it there'), and three others say that a bank pays its savers. Asked alone it is fair: a child who has not met interest says yes.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The fact-check's one error in the unit is in this context: 'His old bills are still good in any shop' is false, since a shop need not take cash at all. The key stands.",
+     "fix": "'His old bills are still good money.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Shops do not take bills that are so old' is a weak rival: few ten-year-olds think that a ten-year-old bill is no good.",
+     "fix": "'No, since a bank would have kept the money safer than he did' is shut by the stem, so if nothing better is found leave it. Do not use 'his thousand buys less now': that is true, and would be a second right answer."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "A 'Mr. Hale' with exactly $1,000 of savings also stands in borrowing-and-paying-back (2433730b44). A player who meets both will think that it is one man.",
+     "fix": "Rename one of them."
+    }
+   ]
+  },
+  "90777dc7d4": {
+   "verdict": "revise",
+   "blind_pick": "Month after month (right). I read it off the rule: 'a saver with less than $100 ... pays a fee of $5 that month'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key says the rule over again ('less than $100' becomes 'stays below $100', 'that month' becomes 'month after month'), so careful reading is enough, and no idea of the unit is needed. What surprises, and what a careless saver finds out too late, stands only in the context: savings that nobody touched can shrink to a third. Ask that.",
+     "fix": "Stem: \"Lily has exactly $100 in a savings account. The bank told her its rule on the first day: in any month when an account holds less than $100, it takes a fee of $5 out of it. In June Lily takes out $10 for a gift, which leaves $90. The account earns her only a few cents of interest a month. She puts nothing in, she takes nothing more out, and she does not look at it again until the next June. What will she find in it then?\" Key: \"Much less than $90, since the fee came every month\". Wrong: \"A little less than $90, since the fee came once\"; \"A little more than $90, since savings left alone grow\"; \"Nothing, since a bank keeps what is left in so small an account\". It fits the limit (636 of 660). Four beliefs, spread on both sides of $90, and one of them is worse for her than the key. The mistake that the grade note names (savings left alone can only grow) is now a choice. No sum is needed."
+    }
+   ]
+  },
+  "47ffbc05a7": {
+   "verdict": "revise",
+   "blind_pick": "Nothing, he could stop the card without it (right), only because everyone has been told never to give a PIN. Judging by the stem I could not shut out 'to be sure that he is talking to the card's owner'.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's thin spot is open. 'To be sure that he is talking to the card's owner' is the man's own reason, it sounds sensible, a real bank does have to know whom it is talking to, and nothing in the stem shows that it is false. The fact-check adds that a customer may key a PIN into the bank's own line when he has called it himself, so the choice is not far from the truth.",
+     "fix": "Give the one fact that spoils his reason, and ask the player to see why. Stem: \"A man phones Mrs. Reed and says that he works at her bank. Her bank's name shows on the phone, and banks do call people about their cards. A thief is shopping with her card number, he says, and he can stop the card. But first she must tell him her PIN, the secret number that she types in when she uses the card, so that he can be sure who she is. The people who work at a bank cannot look up anyone's PIN. What is wrong with his reason?\" Key: \"He could not tell if the number that she gave was right\". Wrong: \"The thief must know the PIN already, to be shopping\"; \"A bank would have waited for her to call about a thief\"; \"A PIN shows which bank a card is from, and not whose it is\". It fits the limit (655 of 660). The key then takes one step of the student's own (nobody at the bank could check the number, so he wants it for something else). SOURCE FIRST that a bank's workers cannot see a customer's PIN: I did not look it up, and it is not in the fact sheet. If no good page says it, keep the old question and choices and close the gap with one sentence. Stem: \"A man phones Mrs. Reed and says that he works at her bank. Banks do call people about their cards. A thief is shopping with her card number, he says, and he can stop the card. But first she must tell him her PIN, the secret number that she types in when she uses it. That is how he will know that she is Mrs. Reed. When a bank must be sure of that, it asks about things in its own files, such as her address. If he really were from her bank, what would he need the PIN for?\" Key: \"Nothing, since he could stop the card without it\". Wrong: \"Nothing, since no thief can shop without it\"; \"To be sure that he is talking to the card's owner\"; \"To be sure that he is stopping the right card\". It fits the limit (658 of 660). In both, the context tells what he wanted it for."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every item of THE CORE is asked: money in and out by name, the lending, where the interest comes from, the gap that the bank lives on, a record, a robbery, growth, a fee and a false caller. Sides: 5 is, 3 used, 2 abused, all tagged rightly; no bank is recommended, nothing is preached. Things to weigh. (1) That a bank pays its savers, which is the key of the steel box, is told in the stems of Ben, Mr. Webb, Mill Creek and Giannini. It can hardly be helped in a unit on banks, but no other question should key it. (2) Three questions turn on the saver's own bills (Giannini, the mattress, the robbery). Each keys something else (a promise, a record, whose loss), and that is the limit. (3) In the fact sheet F28 (a third of accounts charge a fee) was not borne out by its own page: keep it off the card. (4) The oven, the mice and the fire (F34, F35) are told nowhere; the card is the place. No other bank keys anything here. The key stands first in each fix: mix the order."
+}

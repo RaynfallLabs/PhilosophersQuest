@@ -1,0 +1,464 @@
+{
+ "unit": "before-there-was-money",
+ "questions": {
+  "a91f4fe803": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the theater is the Barter Theatre, named for letting people pay with goods",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/barter-theatre/",
+     "note": ""
+    },
+    {
+     "claim": "Robert Porterfield, an actor, opened it in Abingdon, Virginia, on June 10, 1933",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Barter_Theatre",
+     "note": ""
+    },
+    {
+     "claim": "Farm families had food they could not sell and little cash; vegetables, milk and livestock were taken",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/barter-theatre/",
+     "note": ""
+    },
+    {
+     "claim": "A pig was worth ten tickets",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/barter-theatre/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Bargain, Charity and Credit were never its name",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barter_Theatre",
+     "note": ""
+    },
+    {
+     "claim": "Context: about four people in five paid in goods",
+     "result": "ok",
+     "source": "https://bartertheatre.com/?p=2237",
+     "note": "The theater's own page says four out of five, and Grokipedia says about 80 percent. Time (1939) says 9 to 1 at first, later 3 to 2. 'About four in five' stands."
+    },
+    {
+     "claim": "Context: the first season ended with a few dollars and two barrels of jelly",
+     "result": "ok",
+     "source": "https://time.com/archive/6779921/the-theatre-actors-and-hams",
+     "note": ""
+    },
+    {
+     "claim": "Context: writers were paid in hams; Shaw, a vegetarian, asked for spinach",
+     "result": "ok",
+     "source": "https://time.com/archive/6779921/the-theatre-actors-and-hams",
+     "note": ""
+    }
+   ]
+  },
+  "973c692dc6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Wallace lived at Dobbo, a trading settlement in the Aru Islands near New Guinea, in 1857 (landed January 8)",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/2539/pg2539-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Fish was brought to the house; four articles were always needed: tobacco, knives, sago cakes, copper doits",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/2539/pg2539-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: a seller might want just the one that was missing",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/2539/pg2539-images.html",
+     "note": ""
+    },
+    {
+     "claim": "'A seller asked for only a little'",
+     "result": "uncertain",
+     "source": "https://gutenberg.org/cache/epub/2539/pg2539-images.html",
+     "note": "Wallace names the four goods but gives no price or amount for the fish in this chapter. The line was added to rule out 'all four at once'. His own words, 'the particular thing asked for', do that better. Fix: 'A seller would ask for one thing: tobacco, a knife, sago cakes or a few copper coins.'"
+    },
+    {
+     "claim": "Wrong choices: too poor, all four at once, a raised price: Wallace gives none of these as the reason",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/2539/pg2539-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: 'the fish pass on to the next house, and we may go that day without a dinner'",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/2539/pg2539-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: barter needs each side to want what the other has at the same moment (Jevons's double coincidence)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=2",
+     "note": ""
+    }
+   ]
+  },
+  "b95509d643": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cameron, an English explorer, was at Lake Tanganyika in 1874 (arrived in February, sailed on March 13)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Verney_Lovett_Cameron",
+     "note": ""
+    },
+    {
+     "claim": "The boat's agent wanted ivory, a second man had ivory and wanted cloth, and Cameron had neither",
+     "result": "ok",
+     "source": "https://archive.org/stream/acrossafrica00came/acrossafrica00came_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Key: a third man had cloth and wanted wire, which Cameron had",
+     "result": "ok",
+     "source": "https://archive.org/stream/acrossafrica00came/acrossafrica00came_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: each pair leaves Cameron without what he must hand over",
+     "result": "ok",
+     "source": "https://archive.org/stream/acrossafrica00came/acrossafrica00came_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: wire for cloth, cloth for ivory, ivory for the boat: three trades",
+     "result": "ok",
+     "source": "https://archive.org/stream/acrossafrica00came/acrossafrica00came_djvu.txt",
+     "note": ""
+    }
+   ]
+  },
+  "f1736a6109": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: with coins she can pay for one loaf at a time; an ox cannot be split",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=7",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Get more than 1,000 loaves for the ox' is false: the coins are worth just what the ox was",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=7",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Buy a loaf for less than it cost before'",
+     "result": "uncertain",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=7",
+     "note": "It can be defended. The context says that before, she had to give the whole ox for bread or give nothing, and most of 1,000 loaves would go stale, so one loaf she could eat did cost her far more before. Smith makes the same point: the man had to buy salt to the value of a whole ox at a time. Fix: 'Get the baker to lower the price of his bread'."
+    },
+    {
+     "claim": "Wrong choice 'Take a loaf now and pay for it later' is false: nobody there trades on a promise",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=7",
+     "note": ""
+    },
+    {
+     "claim": "Context: coins can be paid out a few at a time and did not make her richer",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=2",
+     "note": ""
+    }
+   ]
+  },
+  "d4bfa79034": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Peter Martyr, an Italian at the court of Spain, wrote the Fifth Decade in the early 1520s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peter_Martyr_d%27Anghiera",
+     "note": ""
+    },
+    {
+     "claim": "The beans were money in Mexico and got clothing, animals and ornaments",
+     "result": "ok",
+     "source": "https://archive.org/stream/deorbenovoeightd02angh/deorbenovoeightd02angh_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Quotation 'blessed money', and that it keeps its owners from greed",
+     "result": "ok",
+     "source": "https://archive.org/stream/deorbenovoeightd02angh/deorbenovoeightd02angh_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Key: he thought so because it 'cannot be piled up, or hoarded for a long time'",
+     "result": "ok",
+     "source": "https://archive.org/stream/deorbenovoeightd02angh/deorbenovoeightd02angh_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: bought only needs (they bought ornaments), free to pick (the trees grow in few places), given back to the king: none is his reason",
+     "result": "ok",
+     "source": "https://archive.org/stream/deorbenovoeightd02angh/deorbenovoeightd02angh_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'A man had to spend his beans or drink them before they went bad'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/History_of_chocolate_in_Spain",
+     "note": "This gives Martyr's belief as fact. Dried cacao beans do spoil, but they can be stored for a year or more, and the royal stores were said to hold massive amounts of them. The stem is safe, since it asks what he thought. Fix: 'Martyr believed that a man had to spend his beans or drink them before they went bad.'"
+    },
+    {
+     "claim": "Context: money that spoils cannot be put away for a bad year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Barter",
+     "note": ""
+    }
+   ]
+  },
+  "8c25f5c6c6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: people take money because others will take it from them",
+     "result": "ok",
+     "source": "https://fee.org/resources/on-the-origin-of-money/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: plenty of coins at home would not stop him, since he passes them on",
+     "result": "ok",
+     "source": "https://fee.org/resources/on-the-origin-of-money/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: no use for silver in his work; men took goods they had no use for in order to trade them away",
+     "result": "ok",
+     "source": "https://fee.org/resources/on-the-origin-of-money/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: knowing he would soon spend them is a reason to take them",
+     "result": "ok",
+     "source": "https://fee.org/resources/on-the-origin-of-money/",
+     "note": ""
+    },
+    {
+     "claim": "Context: the baker or the firewood seller will take the coins in turn",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=7",
+     "note": ""
+    }
+   ]
+  },
+  "68782618ef": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cattle were money among early herding peoples",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=7",
+     "note": ""
+    },
+    {
+     "claim": "Slabs of salt were money in parts of Africa (Abyssinia)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=7",
+     "note": ""
+    },
+    {
+     "claim": "Furs were money in cold northern lands (Finland, North America)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_money_in_Finland",
+     "note": ""
+    },
+    {
+     "claim": "Strings of shell beads were money on the coast of North America",
+     "result": "ok",
+     "source": "https://daily.jstor.org/wampum-was-massachusetts-first-legal-currency",
+     "note": ""
+    },
+    {
+     "claim": "Key: each was wanted for use or wear before it was money",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Commodity_money",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: a ruler's order; 'Money has not been generated by law'",
+     "result": "ok",
+     "source": "https://fee.org/resources/on-the-origin-of-money/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: very rare, or brought from across the sea: false of cattle, furs and beads",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Commodity_money",
+     "note": ""
+    },
+    {
+     "claim": "Context: milk and meat, salt keeps food, furs are warm, beads worn and given as gifts",
+     "result": "ok",
+     "source": "https://daily.jstor.org/wampum-was-massachusetts-first-legal-currency",
+     "note": ""
+    }
+   ]
+  },
+  "19857ed509": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Mademoiselle Zelie of the Theatre Lyrique in Paris gave a concert in the Society Islands on a world tour",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=2",
+     "note": ""
+    },
+    {
+     "claim": "Her share: 3 pigs, 23 turkeys, 44 chickens, 5,000 coconuts, and many bananas, lemons and oranges",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=2",
+     "note": ""
+    },
+    {
+     "claim": "In Paris this would have been good pay for five songs (about 4,000 francs)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=2",
+     "note": ""
+    },
+    {
+     "claim": "Coins were very scarce in the islands",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=2",
+     "note": ""
+    },
+    {
+     "claim": "Key: the fruit was fed to the pigs and poultry",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=2",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: she could not eat much of it, and Jevons tells of no sale and no shipment",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=2",
+     "note": ""
+    },
+    {
+     "claim": "Context: Jevons, an economist, told the story in 1875",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=2",
+     "note": "Only Jevons was found as a source, and the context names him."
+    }
+   ]
+  },
+  "634f8b30ce": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Native people of the coast cut and drilled the beads from seashells by hand",
+     "result": "ok",
+     "source": "https://daily.jstor.org/wampum-was-massachusetts-first-legal-currency",
+     "note": ""
+    },
+    {
+     "claim": "Plymouth bought about 50 pounds' worth from the Dutch in the 1620s for the fur trade",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/69871/pg69871-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Few Native people nearby had any; chiefs wore a little for ornament",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/69871/pg69871-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Two years to sell it, then they could scarcely get enough",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/69871/pg69871-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Massachusetts law of 1637: six beads to a penny for sums under twelve pence",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/23635/pg23635-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: it caught on as more people came to know it and take it",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/69871/pg69871-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the law came later; Bradford tells of no meeting; the beads were just as slow to make when nobody wanted them",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/69871/pg69871-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: people were paying with wampum before the law; it was the preferred medium of exchange by the 1630s",
+     "result": "ok",
+     "source": "https://daily.jstor.org/wampum-was-massachusetts-first-legal-currency",
+     "note": ""
+    }
+   ]
+  },
+  "27cec7d02b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Croatia's one-euro coin (2023) shows a marten",
+     "result": "ok",
+     "source": "https://ecb.europa.eu/euro/coins/html/hr.en.html",
+     "note": ""
+    },
+    {
+     "claim": "The old money was the kuna, the Croatian word for marten",
+     "result": "ok",
+     "source": "https://hnb.hr/en/-/coins",
+     "note": ""
+    },
+    {
+     "claim": "'People had picked that name in 1994'",
+     "result": "error",
+     "source": "https://www.index.hr/vijesti/clanak/Obiljezava-se-20-obljetnica-uvodenja-kune/750384.aspx",
+     "note": "The Croatian parliament chose the name on July 29, 1993, and it went into law in August 1993. The money itself came out on May 30, 1994. (Grokipedia's 'named in 1994' is loose.) Fix: 'People had picked that name in 1993, for a new money that came out the next year, to recall something from their country's distant past.'"
+    },
+    {
+     "claim": "Key: marten pelts were once used as money there, and the name was chosen for that",
+     "result": "ok",
+     "source": "https://hnb.hr/en/-/coins",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a king's gold, pets, silver in a den: no source gives any of them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Croatian_kuna",
+     "note": ""
+    },
+    {
+     "claim": "Context: a tax once paid in marten pelts was later paid in money",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marturina",
+     "note": ""
+    },
+    {
+     "claim": "Context: a silver coin of medieval Slavonia had a marten on it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Croatian_kuna",
+     "note": ""
+    },
+    {
+     "claim": "Context: Finnish 'raha', money, first meant a fur, mostly squirrel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_money_in_Finland",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys are true. One date is wrong (question 10). Three small points are uncertain: question 2 (an amount Wallace does not give), question 4 (a wrong choice that can be defended), question 5 (Martyr's belief told as fact in the context)."
+}

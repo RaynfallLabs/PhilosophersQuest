@@ -1,0 +1,135 @@
+{
+ "unit": "borrowing-and-paying-back",
+ "questions": {
+  "e9cbcc1de5": {
+   "verdict": "ok",
+   "blind_pick": "Raise it (right), by thinking the pennies through. 'A much smaller payment' pulls the other way, and it is what most grown-ups believe. The unit's hidden working part, fairly shown.",
+   "issues": []
+  },
+  "2433730b44": {
+   "verdict": "ok",
+   "blind_pick": "No, he works a year without the saw (right). The first guess is yes, every dollar comes back, and the two yeses are both true statements that miss the point. It is the reason for interest, seen from the lender's chair.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says 'The other is that some borrowers never pay', as if there were only two reasons. The fact-check notes a third.",
+     "fix": "'Another is that some borrowers never pay, and then he loses the money too.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The neighbor will have spent those dollars' is weak beside 'will pay back every dollar'.",
+     "fix": "'No, since a neighbor may forget what he owes' is shut by the stem too. 'No, since a dollar paid back is worth less than one kept' would be half true. Leave it unless something better comes."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'Mr. Hale' with $1,000 of savings also stands in what-a-bank-does (f80dd9b734).",
+     "fix": "Rename one of them."
+    }
+   ]
+  },
+  "12c6c01fce": {
+   "verdict": "revise",
+   "blind_pick": "The banks and the others (right). 'Nobody, since the law would have wiped it out' is what a child would say first. Good: it asks what the debt did, and leaves Twain's life to others.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'They agreed to take half' is too much. The fact-check found that one creditor, the printers Thomas Russell & Son, did not and sued him in 1895, and that in August of that year Twain still meant to ask the rest. The context says it again, and so does a wrong choice.",
+     "fix": "Stem: 'Most of them were willing to take half, and the law would have let Twain stop there.' Wrong choice: 'Nobody, since they had been willing to take it'. Context: 'Most had been willing to take half because the company did not have the rest.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The gate's flag is real but small: 'banks' stands in the stem and only in the key.",
+     "fix": "'Those whom the company owed, since they would go without it'."
+    }
+   ]
+  },
+  "d10ef16364": {
+   "verdict": "ok",
+   "blind_pick": "The walks of the week after (right). It takes following the money, and 'his brother's money' is the first guess.",
+   "issues": [
+    {
+     "axis": "tool",
+     "severity": "low",
+     "what": "This is the scope's own case of borrowing for what is gone by supper, and it is tagged 'is'. The key (he worked for it after it was eaten) shows the hurt side as much as the nature of a loan. The unit has four 'abused' already, so either tag will pass the gate.",
+     "fix": "Leave the tag. The context may end more plainly: 'The popcorn was gone in an hour, and he walked the dog all week to pay for it.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "At the counter it was his brother's five dollars that paid; only 'in the end' shuts that out.",
+     "fix": "'After all this, whose money or work had really paid for the popcorn?'"
+    }
+   ]
+  },
+  "ab4da6f195": {
+   "verdict": "revise",
+   "blind_pick": "The added lawns (right) at first sight. The stem says that she turns people away and could cut twice as many, and only one choice uses it.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem gives the whole reason, and the key is the only choice that takes it up (the gate flags 'lawn' and 'year'). Selling the mower later would serve her as well if she had saved up first, so it cannot answer; the $80 is called 'the bank's pay'. One choice is live. The thing worth knowing, that the added lawns must earn more than the interest, stands only in the context.",
+     "fix": "Stem: \"Tess cuts lawns with an old push mower, and each week she has to turn people away. With a riding mower she could cut twice as many in a day. It costs $2,000. She can save up and buy it a year from now. Or a bank will lend her the $2,000 today, and over the year she will pay back $2,160. The extra $160 is interest, the bank's pay for lending. Either way the mower will be paid for when the year ends. What must happen if borrowing is to leave her with more money than waiting?\" Key: \"The added lawns must bring in more than $160\". Wrong: \"The added lawns must bring in more than $2,160\"; \"The bank must give back the $160 at the end\"; \"The mower must be sold for more than $2,000\". It fits the limit (653 of 660). The trap is $2,160: the mower must be paid for either way, and only the interest is extra. Two choices name the small sum and two a large one, so no number stands out, and nothing has to be worked out. The context: if the added lawns bring less than that, she would have done better to wait."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The fact-check: new riding mowers start near $1,900, so $1,000 is about half the true price.",
+     "fix": "$2,000, as in the rewrite. Do not call the mower used."
+    }
+   ]
+  },
+  "85d666757e": {
+   "verdict": "revise",
+   "blind_pick": "He could go on earning (right), and no other choice was live. The fact sheet asks the judge to look here, and with reason.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only the key is live. 'Sell the horse and pay them all' is shut by $120 against $1,100, 'shared among all' by 'sold to pay him', and 'taken over the debt' by 'gave them back'. And the stem has just said that he measured land for pay. The idea, that a man pays his debts out of what he earns, so that taking his tools hurts everyone he owes, is worth a real question.",
+     "fix": "Turn it round: tell what the one man did, and ask what would have come of it if all had done so. Stem: \"Abraham Lincoln and a partner bought a store in Illinois, mostly by promising to pay later. It failed, the partner died, and Lincoln was left owing about $1,100 to several men. He promised to pay it all out of what he earned by measuring land. One man would not wait, so a court had Lincoln's horse and measuring tools sold to pay him. They brought $120, and he had little else to sell. Suppose that the others had not waited either. How much would they have got?\" Key: \"Very little, since he could no longer earn it\". Wrong: \"All of it, since a court can make any man pay\"; \"All of it, and sooner than by waiting\"; \"Half of it, since the rest was his partner's debt\". It fits the limit (639 of 660). The first guess is that a court gets the money back. James Short, who bought the horse and tools for $120 and gave them back, then makes the context, with 'the national debt'. SOURCE FIRST 'he had little else to sell' (Tarbell or the Lincoln Papers), which is not in the fact sheet."
+    }
+   ]
+  },
+  "d1c789e5e1": {
+   "verdict": "ok",
+   "blind_pick": "Cheap stools (right). 'Nothing, he took back just what he had lent' is the first guess of anyone who counts only the money. A price that hides in the terms: the best question of the unit.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Bid' is a hard word for the grade, and the scene reader still wondered what a stool would have brought elsewhere.",
+     "fix": "'Cheap stools, since no one else could offer her more'. It says both."
+    }
+   ]
+  },
+  "6f2d05e4d0": {
+   "verdict": "revise",
+   "blind_pick": "More (right), by counting: 'one dollar more than she lent', three times.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The added dollar is printed in the stem, so counting shuts out 'the same', and 'nothing to show for it' says 'has not bought anything' again. It is also the third question of the unit built on more, less and the same with 'more' as the key (Mr. Ortiz, Mrs. Ruiz). Two is the limit, and a player learns that a loan always costs more.",
+     "fix": "Keep the scene, which is a good one, and ask for both halves of what the borrowing did. Stem: \"Carla owes Grace ten dollars, and she has no money. So she borrows ten dollars from Hannah and pays Grace. A week later she borrows from Ivy to pay Hannah, and the week after that she borrows from June to pay Ivy. Each of these three girls wants back one dollar more than she lent. Carla has not bought anything, and nobody has been paid late. Whom does Carla owe now, and how much?\" Key: \"June alone, and more than ten dollars\". Wrong: \"June alone, and ten dollars, as at first\"; \"All three girls, and more than ten dollars\"; \"All three girls, and ten dollars in all\". It fits the limit (540 of 660). Each half can now be wrong by itself: the debt moved, and it grew. The context can stay."
+    }
+   ]
+  },
+  "ee003cffe7": {
+   "verdict": "ok",
+   "blind_pick": "More than before (right). 'The same, since it got every dollar' is a fair and tempting answer, and the stem shuts out every other cause (her bakery, the other customers) without saying that the bank minds. With Carla changed, only two keys say 'more'.",
+   "issues": []
+  },
+  "4bf48c04a5": {
+   "verdict": "ok",
+   "blind_pick": "No, it is not a crime (right). The two yeses sound just as firm, and 'let off his loans' is a live wrong reason. The rule that protects him, as the scope wants. The lead has given this fact to this unit.",
+   "issues": []
+  }
+ },
+ "unit_notes": "Every item of THE CORE is asked: given back (Eli), the price of time (Ortiz), what the lender goes without (Hale), who loses when it is not paid (Twain), a lender looks for a kept promise (Ruiz), a loan that earns (Tess), a friend paid with a friend's money (Carla), and no jail (Kelly). Sides: 4 is, 2 used, 4 abused. The good use is the thin side: 'used' rests on Tess and Lincoln alone, both of which come back for repair, so neither may be dropped. That paying on time makes the next loan easy is keyed only from the bad side (Ruiz), which is enough at this grade, since T2 has the rest. The 'abused' questions do not all take the harshest choice: Kelly's is mild. No product is recommended and no sum is asked. The fact-check has no error, only three wordings, taken in above. No other bank keys anything here. The key stands first in each fix: mix the order."
+}

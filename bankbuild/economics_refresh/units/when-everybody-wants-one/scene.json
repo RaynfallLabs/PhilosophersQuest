@@ -171,7 +171,8 @@
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": "none"
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  },
  "4b4696ea7d": {
   "retell": "Raccoon tails were cheap, 25 cents a pound. A TV show about Davy Crockett made boys want raccoon caps with tails, and stores sold 5,000 a day. A trapper who never heard of the show has the same number of the same tails. What did the show do for him?",
@@ -190,5 +191,24 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": "none"
+ },
+ "5425c42a6d": {
+  "retell": "Raccoon tails were cheap, 25 cents a pound. A TV show about Davy Crockett made boys want raccoon caps with tails, and stores sold 5,000 a day. A trapper who never heard of the show has the same number of the same tails. What did the show do for him?",
+  "guessed": [
+   "That the caps in the stores were made with real raccoon tails (likely)"
+  ],
+  "could_be": [
+   "It raised the price he could get for each tail"
+  ],
+  "fits": {
+   "It made his tails worth less, since caps were everywhere": "no, because many caps in the shops means many tails wanted (the idea being tested)",
+   "It made his tails worth many times as much": "yes: the same tails, and a great many more people after them",
+   "It did nothing, since he sold tails and not caps": "no, because the caps are made with tails like his; the stem shows the cap with the tail on it",
+   "It did nothing, since his tails were no different": "no, because the tails did not have to change for people to want them more (the idea being tested)"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  }
 }

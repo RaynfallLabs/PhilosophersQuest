@@ -70,3 +70,22 @@ Left out: cacao beans as the Aztecs' money and the faked beans are keyed in cook
 Rewritten after this check: question 2 (what one fish cost is now told, so that "all four at once" is answered), question 5 (two choices that the stem ruled out were changed), question 8 (what she did, not what was wrong with her pay, which the stem gave away), question 9 (asks how it became money, with the date of the law told), question 10 (a choice about hunters killing off the martens was half true, and is gone; each wrong choice now has to do with riches), question 6 (it asked why he took the coins, which was plain sense; it now asks what would make him refuse them, and the reason he gave for the eggs is the tempting wrong choice), questions 4 and 8 (a word of the stem taken out of the key).
 
 Questions 6 and 9 both rest on people taking a thing because others will. The scope asks for the first in plain form. The second keys that nobody ordered it.
+
+## Added at the revision (2026-12-27)
+
+- F33. An older English wording of Martyr's line, by way of Paul Einzig: cacao money keeps its owners from avarice since it cannot be long kept or hidden underground. https://encyclopedia-of-money.blogspot.com/2010/01/cocoa-bean-currency.html . So the stem sets the beans beside buried gold.
+- F34. "By the 1630s, wampum was the preferred medium of exchange in the Northeast." Coins were rarer there than in England, and "Wampum filled the gap." https://daily.jstor.org/wampum-was-massachusetts-first-legal-currency . The law of 1637 (any sum under 12 pence, six beads to a penny): https://gutenberg.org/cache/epub/23635/pg23635-images.html (Ashbel Woodward, Wampum, 1878). No source was found that says in so many words that settlers paid one another in beads before the law, so the stem says "people all along that coast".
+- F35. Before or in the reign of King Coloman (1095 to 1116) "the marturina was converted into a money tax"; it had been collected in marten's fur. The later silver coins of Slavonia bore a marten. https://en.wikipedia.org/wiki/Marturina . So "what was on the first coins" is not a safe wrong choice.
+- F36. England after the Romans: "the production of coinage effectively came to an end and a non-monetary economy developed"; the first Anglo-Saxon coins were made about AD 625. https://en.wikipedia.org/wiki/Coinage_in_Anglo-Saxon_England
+- F37. Jevons: "fee, which is nothing but the Anglo-Saxon feoh, meaning alike money and cattle"; the word raha means money in Estonian, and its Lapp cousin has not wholly lost the meaning of skin or fur. https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=5 . Finland's first known mint worked at Turku from about 1410; furs were traded there from prehistoric times. https://en.wikipedia.org/wiki/History_of_money_in_Finland
+- The parliament of Croatia chose the name kuna on July 29, 1993; the money came out on May 30, 1994 (from the fact-check). No date for it is told now.
+
+### Self-check of the changed questions
+| Q | Which words shut out each wrong choice | What the key alone has | Common first guess |
+|---|---|---|---|
+| Wallace's coins | asked for: some did, and others walked away; real coins: they were, and it did not help; copper: the seller wanted another thing, not a better coin | nothing: its twin is "some of the sellers asked for them" | yes, since they are coins |
+| Hilda's ox | buys only what the ox would: she and the baker could not trade; silver worth more: "worth just what the ox was worth"; gave up her ox: same | nothing | yes, she is no richer |
+| Martyr | a family's needs: jewelry; too little: a man with enough buys animals; only the drink: they were money | nothing: four on "the beans" | that they were worth little |
+| Zelie | Paris: half a world away, and fruit rots; coins: hardly any; eating: 5,000 coconuts | nothing | shipping it home |
+| wampum | cutters: two years of the same beads unwanted; traders: the same; lawmakers: people were paying already | nothing: four doers in one form | the lawmakers |
+| three old words | the three on coins: "few coins or none" | the only one with no coin in it (it has to be) | what they bought with coins |

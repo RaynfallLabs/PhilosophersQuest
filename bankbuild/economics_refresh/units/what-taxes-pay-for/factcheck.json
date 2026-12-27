@@ -1,0 +1,404 @@
+{
+ "unit": "what-taxes-pay-for",
+ "questions": {
+  "de7e08f578": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the 7 cents is a tax that goes to the state (Indiana's \"state gross retail tax\", 7 percent, no local tax on top)",
+     "result": "ok",
+     "source": "https://taxfoundation.org/2023-sales-taxes/",
+     "note": ""
+    },
+    {
+     "claim": "Oregon has no sales tax, so a $1.00 bar costs a dollar there",
+     "result": "ok",
+     "source": "https://taxfoundation.org/2023-sales-taxes/",
+     "note": ""
+    },
+    {
+     "claim": "The buyer owes the tax and the shop gathers it for the state",
+     "result": "ok",
+     "source": "https://codes.findlaw.com/in/title-6-taxation/in-code-sect-6-2-5-2-1/",
+     "note": ""
+    },
+    {
+     "claim": "Candy is taxed in Indiana though most food is not; toys and soap are taxed as ordinary goods",
+     "result": "ok",
+     "source": "https://secure.in.gov/dor/files/reference/sib29.pdf",
+     "note": "Read in the search result; the bulletin itself would not open as text. Bars made with flour (Kit Kat, Twix) escape the tax, so keep \"chocolate bar\" with no brand."
+    },
+    {
+     "claim": "\"The shop may not keep it\"",
+     "result": "ok",
+     "source": "https://www.in.gov/dor/reference/files/sib83.pdf",
+     "note": "True of the 7 cents. For paying on time Indiana lets a shop keep up to 0.73 percent of the tax it gathers, about a twentieth of a cent here: too small to change the answer."
+    },
+    {
+     "claim": "7 percent of $1.00 is 7 cents; worked out",
+     "result": "ok",
+     "source": "https://taxfoundation.org/2023-sales-taxes/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: it goes to no clerk, maker or bank; the law sends it to the state",
+     "result": "ok",
+     "source": "https://codes.findlaw.com/in/title-6-taxation/in-code-sect-6-2-5-2-1/",
+     "note": ""
+    },
+    {
+     "claim": "Context: American shops mostly leave the tax off the tag",
+     "result": "ok",
+     "source": "https://www.avalara.com/us/en/blog/2016/02/can-i-include-sales-tax-in-the-price-i-charge-online.html",
+     "note": ""
+    }
+   ]
+  },
+  "9928fb063e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Postal Service \"generally receives no tax dollars for operating expenses\" and runs on postage and services",
+     "result": "ok",
+     "source": "https://about.usps.com/newsroom/national-releases/2023/1114-usps-reports-fiscal-year-2023-results.htm",
+     "note": ""
+    },
+    {
+     "claim": "Property taxes help pay for streets, police and libraries",
+     "result": "ok",
+     "source": "https://revenue.state.mn.us/mndor-pp/16161?type=html",
+     "note": ""
+    },
+    {
+     "claim": "Libraries: local government gives about 86 percent of their money (2018)",
+     "result": "ok",
+     "source": "https://www.amacad.org/humanities-indicators/public-life/public-library-revenue-expenditures-and-funding-sources",
+     "note": ""
+    },
+    {
+     "claim": "Snow plowing is paid for out of a town's own budget (350 Massachusetts communities, 2021)",
+     "result": "ok",
+     "source": "https://www.mass.gov/info-details/snow-and-ice-fy2021-expenditures",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: taxes pay for most of the plow driver's, police officer's and librarian's work",
+     "result": "ok",
+     "source": "https://revenue.state.mn.us/mndor-pp/16161?type=html",
+     "note": ""
+    }
+   ]
+  },
+  "bc0405c09c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a tax on property is owed each year by every owner, whatever he uses; it is compulsory and buys him no one thing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tax",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, the pool ticket: a fee, paid by the one who uses the service",
+     "result": "ok",
+     "source": "https://taxfoundation.org/blog/how-money-used-federal-and-state-cases-distinguishing-taxes-and-fees/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, the parking: a penalty, laid to stop a kind of conduct",
+     "result": "ok",
+     "source": "https://taxfoundation.org/blog/how-money-used-federal-and-state-cases-distinguishing-taxes-and-fees/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, the truck: a price for a thing he chose to buy",
+     "result": "ok",
+     "source": "https://taxfoundation.org/blog/how-money-used-federal-and-state-cases-distinguishing-taxes-and-fees/",
+     "note": ""
+    },
+    {
+     "claim": "A town raises the property tax each year",
+     "result": "ok",
+     "source": "https://revenue.state.mn.us/mndor-pp/16161?type=html",
+     "note": ""
+    }
+   ]
+  },
+  "d0774c7f55": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with no tolls, the city's taxpayers bore the cost; Mayor Gaynor proposed to make up the lost tolls with a yearly tax levy",
+     "result": "ok",
+     "source": "https://manhattan.institute/html/testimony-hope-cohen-new-york-city-council-6063.html",
+     "note": ""
+    },
+    {
+     "claim": "New York City owned the bridge (it came under the city in 1898) and the tolls ended in 1911",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+     "note": ""
+    },
+    {
+     "claim": "Ten cents to drive a car across; Mayor William J. Gaynor ended the tolls in July 1911",
+     "result": "ok",
+     "source": "https://nyc.streetsblog.org/2011/07/19/mayor-william-gaynor-owes-new-york-city-31-billion-and-counting",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice \"changed nothing, he never crossed\" / \"now free\": since 1911 the bridges are \"paid for in tax dollars\", so a taxpayer pays whether he crosses or not",
+     "result": "ok",
+     "source": "https://manhattan.institute/html/testimony-hope-cohen-new-york-city-council-6063.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice \"it saved him money, since no toll takers had to be paid\"",
+     "result": "ok",
+     "source": "https://manhattan.institute/html/testimony-hope-cohen-new-york-city-council-6063.html",
+     "note": "No page gives the toll takers' pay. The Bridge Department's abstract shows about $7,541 of tolls on this bridge in one week of June 1911 (read in a search result, https://a860-gpp.nyc.gov/downloads/9593v0718?locale=en), and the mayor wanted a new tax to replace what was lost, so the end of the tolls was a loss to the city, not a saving."
+    },
+    {
+     "claim": "Context: the mayor asked for a yearly tax to make up for the tolls",
+     "result": "ok",
+     "source": "https://manhattan.institute/html/testimony-hope-cohen-new-york-city-council-6063.html",
+     "note": ""
+    }
+   ]
+  },
+  "844a89b282": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: if families could pay after a fire had started, fewer would pay each year; the mayor said that the only ones to pay would be those whose homes were on fire",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/id/wbna39516346",
+     "note": ""
+    },
+    {
+     "claim": "Families outside the city paid $75 a year; Gene Cranick forgot; his house burned on September 29, 2010; he offered to pay whatever was needed and was refused",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/id/wbna39516346",
+     "note": ""
+    },
+    {
+     "claim": "People in the city paid for the fire department in their taxes",
+     "result": "ok",
+     "source": "https://sites.udel.edu/biden-school-journal/files/2018/01/pay-for-spray-fire-protection-policy-a-case-study-of-obion-county-tennessee-qkvps0.pdf",
+     "note": "Read in a search result: the county's eight town departments \"are funded by each of their cities' taxpayers\". The fact sheet's source for this (F17, KCUR) has only a resident saying \"Because I live in the city, I pay\"; it does not say taxes. Change the source on the fact sheet."
+    },
+    {
+     "claim": "Wrong choices: the chance to pay late gives a reason to wait, so the number would not rise or stay; the $75 itself is unchanged",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/id/wbna39516346",
+     "note": ""
+    },
+    {
+     "claim": "Context: in March 2012 the city changed its rule: every call within five miles is answered, and a family that has not paid the $75 owes $3,500",
+     "result": "ok",
+     "source": "https://www.kcur.org/2012-03-18/tenn-town-fights-fire-with-money",
+     "note": ""
+    }
+   ]
+  },
+  "d3b0d0924d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a street lamp cannot be kept from those who do not pay",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/public-goods/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice \"leaves less of it for the rest\": light is not used up by the one who sees by it",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/public-goods/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices \"cannot see what it is buying\" and \"a family that joins costs him more\": false of one lamp that is lit for all",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/public-goods/",
+     "note": ""
+    },
+    {
+     "claim": "Context: each may wait for the others to pay, and then the thing is not made",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PublicGoods.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: \"one reason why towns pay for street lamps with a tax\" (such things have been paid for in other ways too)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PublicGoods.html",
+     "note": ""
+    }
+   ]
+  },
+  "2e70b4fa4c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: with no loan, no printing, no help from outside and no charge, the money is the taxes of the people in all the towns",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-16-20/",
+     "note": ""
+    },
+    {
+     "claim": "No state may coin money or issue bills of credit",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/constitution-conan/article-1/section-10/clause-1",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: nobody and a few towns are shut out by the stem; the state gets its money from its people",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-16-20/",
+     "note": ""
+    },
+    {
+     "claim": "Context: \"A state has no money of its own. ... A government can spend only what it takes in taxes or fees, or what it borrows.\"",
+     "result": "uncertain",
+     "source": "https://usafacts.org/articles/which-states-bring-in-the-most-non-tax-revenue",
+     "note": "True enough as the national standard puts it (\"by taxing or borrowing from people\"), but \"only\" goes further than the facts. States also earn money from land, oil royalties, lotteries and investments (in Alaska in 2023 charges and such earnings were 27.4 percent of the state's revenue and taxes 27.6), and they get money from Washington. A national government can also have new money made, which this bank teaches elsewhere. Fix by a word or two: \"A government gets nearly all that it spends from taxes and fees, or it borrows.\" The key and the stem stand."
+    },
+    {
+     "claim": "Context: each town pays a small part of all the schools, about one school in the end (100 like towns, 100 schools); worked out",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-16-20/",
+     "note": ""
+    }
+   ]
+  },
+  "41ff8b8f2a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the loan is paid back out of the property tax over the years that follow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/General_obligation_bond",
+     "note": ""
+    },
+    {
+     "claim": "Canton voters agreed on May 28, 2019 to borrow $5.9 million for a new pool, to be paid back over 20 years",
+     "result": "ok",
+     "source": "https://www.thecantoncitizen.com/?p=56823",
+     "note": ""
+    },
+    {
+     "claim": "The old pool was worn out (over forty years old, \"plagued by water leaks\")",
+     "result": "ok",
+     "source": "https://thecantoncitizen.com/?p=53801",
+     "note": ""
+    },
+    {
+     "claim": "The town did not have the money at hand: about $500,000 of the $6.4 million was set aside, and the rest was borrowed",
+     "result": "ok",
+     "source": "https://www.thecantoncitizen.com/?p=56823",
+     "note": ""
+    },
+    {
+     "claim": "The money to pay it back is the tax on homes, about $30 a year for the average owner",
+     "result": "ok",
+     "source": "https://www.thecantoncitizen.com/?p=55933",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: it did not take the tax's place (the bills rose); the lenders are paid back; interest makes the whole cost larger",
+     "result": "ok",
+     "source": "https://www.thecantoncitizen.com/?p=55933",
+     "note": ""
+    },
+    {
+     "claim": "Context: a child of five in 2019 is 25 in 2039; worked out",
+     "result": "ok",
+     "source": "https://www.thecantoncitizen.com/?p=56823",
+     "note": ""
+    }
+   ]
+  },
+  "a2e7fbf26f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: elected local bodies set the levy, and it falls on every owner",
+     "result": "ok",
+     "source": "https://revenue.state.mn.us/mndor-pp/16161?type=html",
+     "note": ""
+    },
+    {
+     "claim": "A tax is owed whether or not the payer agrees to it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tax",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: being against the tax, or having a vote and losing it, frees no owner",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tax",
+     "note": ""
+    },
+    {
+     "claim": "A town that votes a fire truck and a rise in the property tax is true to life (Sunderland, Massachusetts, 2018)",
+     "result": "ok",
+     "source": "https://gazettenet.com/2018/05/06/sunderland-votes-for-new-fire-truck-tax-hikes-17339339/",
+     "note": "The writer's source; the town and people in the question are made up, so nothing turns on it."
+    }
+   ]
+  },
+  "7ebb7bafcf": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the families kept the money that the higher tax would have taken (6 mills in the first year, about $25 million)",
+     "result": "ok",
+     "source": "https://westsidepioneer.com/Articles/110509/BudgetCuts.html",
+     "note": ""
+    },
+    {
+     "claim": "In November 2009 the voters turned down Measure 2C, a higher property tax, 62,923 to 36,501; the city had its list of cuts ready",
+     "result": "ok",
+     "source": "https://westsidepioneer.com/Articles/110509/BudgetCuts.html",
+     "note": ""
+    },
+    {
+     "claim": "\"Most of them voted no, and the tax stayed as it was\" / wrong choice \"They paid a smaller tax than they had the year before\"",
+     "result": "error",
+     "source": "https://ballotpedia.org/Colorado_Springs_Issue_1A,_2009",
+     "note": "The tax did not stay as it was: it went DOWN, so this wrong choice is true. The city's property tax in 2009 was 4.944 mills (https://gazette.com/?p=855426), and 0.665 of that was a separate tax for Powers Boulevard and the Police Operations Center that ended on December 31, 2009. In April 2009 the voters had refused to keep it (Issue 1A, over 60 percent against); the city said that its end would save the owner of a $200,000 home about $10.60 a year (Ballotpedia, read in a search result). The West Side Pioneer of September 2009 confirms the \"sunsetting of a separate .665-mill property tax\" and a rate of 4.279 without it (https://westsidepioneer.com/Articles/090309/Budget.html). So in 2010 the families paid the city a smaller property tax than in 2009, though not because of this vote. Fix both places: in the stem, \"Most of them voted no, so the higher tax never came.\"; and in place of the choice, one that is false, such as \"They no longer had to pay any tax on their houses\"."
+    },
+    {
+     "claim": "Wrong choice \"They paid less for the power in their own homes\"",
+     "result": "uncertain",
+     "source": "https://gazette.com/2009/12/21/council-bruce-disagree-about-proposed-issue-300-ordinance/",
+     "note": "Not shown to be false. On the same day the voters passed Issue 300, which was to phase out the payments that the city's own power company made to the city; its author said that customers would save $4.16 a month. The council disputed what it covered, and no page found gives home power bills for 2010. Since the question must be mended anyway, change this choice too, for example to \"They got back the tax that they had paid the year before\"."
+    },
+    {
+     "claim": "Wrong choice \"They were given the money that the city saved on lamps\": false, since the city was $33 million short",
+     "result": "ok",
+     "source": "https://westsidepioneer.com/Articles/110509/BudgetCuts.html",
+     "note": ""
+    },
+    {
+     "claim": "In 2010 the city turned off thousands of street lamps (8,000 to 10,000 planned, 5,300 by March 17)",
+     "result": "ok",
+     "source": "https://gazette.com/?p=1245802",
+     "note": ""
+    },
+    {
+     "claim": "In 2010 most parks got \"far less water than the grass needs to stay green\"",
+     "result": "ok",
+     "source": "https://gazette.com/?p=1199733",
+     "note": ""
+    },
+    {
+     "claim": "Context: the last of the lamps were turned back on in December 2012",
+     "result": "ok",
+     "source": "https://cpr.org/2012/12/11/last-of-the-darkened-streetlights-in-colorado-springs-illuminated",
+     "note": "Read in the search result; the page itself refused the fetch."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error: in Colorado Springs the property tax fell in 2010, so a wrong choice is true. One soft spot in a context (2e70b4fa4c). Fact sheet F17 needs another source, and F29 should add that a separate tax of 0.665 mills ended on December 31, 2009."
+}

@@ -12,7 +12,7 @@ beef), so all three stand as they are. The first edition's judge findings and th
 reader's are built into the specs: the whole scene comes first.
 
 ## What each writer must not key, because a neighbor has it (2026-12-27)
-- Osceola McCarty: `saving-up` (T1). Ronald Read: `a-budget` (T3). Grace Groner: `investing-for-a-lifetime` (T5).
+- Oseola McCarty: `saving-up` (T1). Ronald Read: `a-budget` (T3). Grace Groner: `investing-for-a-lifetime` (T5).
 - Mark Twain's debts paid: `borrowing-and-paying-back` (T1); his partnership, if at all, `who-owns-a-company` (T4).
 - The pin factory: its numbers and why it works, T1 `many-hands-one-pin`; Smith's three causes, the boy and
   the string, the porter, T3 `adam-smiths-big-book`.
@@ -37,6 +37,10 @@ reader's are built into the specs: the whole scene comes first.
   its own core item from the side of a person choosing for himself (his time, his land, his work), not a shop's owner.
 - Cacao beans as money: T1 `before-there-was-money` keeps its question. It keys Peter Martyr's reason (they cannot be hoarded), which the
   cooking bank does not ask; the avocado's price and the faked beans stay cooking's.
+- The penny question (`coins-and-bills`) may say in its CONTEXT that the Mint stopped making pennies in 2025: "through 2023" limits what
+  the bank asks about policy; it does not make a line of context pretend that nothing has changed since.
+- No jail for an unpaid loan: T1 `borrowing-and-paying-back` keys it. T4 `fast-cash-and-deep-debt` may use it as a known fact (the
+  collector who threatens jail is breaking the law) but keys what the borrower may DO about such a caller.
 - One share price story each: Enron's workers, T4 `stocks-and-bonds`; Enron's short seller, T5 `playing-with-fire`.
 
 ## Brandon's rulings (2026-12-25; the full text is in config.json `rulings`)

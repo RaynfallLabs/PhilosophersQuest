@@ -93,6 +93,17 @@ most: "Was he allowed to?" "Who made that rule, and why?" "Could they not just b
 else?" "Did they have the money?" "Was it like that before?" "What is a bond?" "The same as
 what?" "Why did nobody stop him?" A scene reader who has no key reads your stems next. Each one
 where he can picture another scene comes back.
+**The four holes that readers of the full build found most (27 of the first 120 stems had one).**
+Look for each in your own stems before you hand them over:
+1. *The key is something the stem never brought up*: ice cream that appears only in the answer, a job where he
+   "learned" something no line mentions. Put the thing in the stem; ask what it did.
+2. *A wrong choice is wrong only by a fact the reader cannot know*: that no court made her sell,
+   that the beans did not go back to the king. For EACH wrong choice, put your finger on the words of the
+   stem, or on plain sense, that shut it out. If there are none, add them or change the choice.
+3. *How it was done is missing*: how he spent the false bills, how small bags get filled, what
+   a trip costs a fisherman, how the wagons behind were loaded.
+4. *The answer only says again what the stem said* ("It caught on"). Tell what happened, and ask
+   why anybody would do it.
 
 **The tier is the grade's subject matter** (config `tiers`). Clear to that student
 the first time: plain American words ("costly", not "dear"), one thing asked, one right answer. The limit on

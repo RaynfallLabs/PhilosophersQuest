@@ -1,0 +1,83 @@
+{
+ "unit": "when-everybody-wants-one",
+ "questions": {
+  "ae5b116338": {
+   "verdict": "pass",
+   "why": "Passes. 'A command' cannot be heard as an order to buy, and each wrong person lacks one half of the meaning or stands on the seller's side.",
+   "sources": [
+    "https://grokipedia.com/page/Supply_and_demand"
+   ]
+  },
+  "32625b759c": {
+   "verdict": "pass",
+   "why": "Passes. The two-by-two keeps both words alive, and the prices are as the page gives them.",
+   "sources": [
+    "https://www.ksl.com/article/43397358/some-idaho-hotel-rooms-selling-for-1200-a-night-for-solar-eclipse",
+    "https://grokipedia.com/page/Supply_and_demand"
+   ]
+  },
+  "7f8432e43f": {
+   "verdict": "pass",
+   "why": "Passes. The loom is now explained, and all three prices, the copies and the fading craze are on the page.",
+   "sources": [
+    "https://timeforkids.com/partner/pwc/g4/december-2017-feature",
+    "https://en.wikipedia.org/wiki/Rainbow_Loom"
+   ]
+  },
+  "7f4fed7a8e": {
+   "verdict": "pass",
+   "why": "Passes. The stem now says that any American company could buy from Brazil, so both 'stayed the same' choices are false. The rise of a fifth is right ($1.379 in December 1983, $1.660 in June 1984). That Brazil's own price rose rests on the Agroanalysis article, which the fact-check read; it would not open as text for me.",
+   "sources": [
+    "https://content.time.com/time/subscriber/article/0,33009,952292-2,00.html",
+    "https://fred.stlouisfed.org/data/APU0000713111",
+    "https://periodicos.fgv.br/agroanalysis/article/download/56310/54920/117448"
+   ]
+  },
+  "e15e36c126": {
+   "verdict": "pass",
+   "why": "Passes. The changing price and the cost of a trip are told, and the hint is gone. Small mend: in the context 'no more people want it' can be heard as 'people have stopped wanting it'.",
+   "sources": [
+    "https://www.nhpr.org/national/2012-07-12/lobster-glut-low-prices-leave-boats-high-and-dry",
+    "https://www.bangordailynews.com/2009/03/29/news/lobstermen-concerned-as-prices-fall-more-than-1/"
+   ],
+   "mend": [
+    {
+     "where": "context",
+     "old": "no more people want it",
+     "new": "people want it no more than before"
+    }
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "no more people want it",
+     "new": "people want it no more than before"
+    }
+   ],
+   "was": "e15e36c126"
+  },
+  "5425c42a6d": {
+   "verdict": "pass",
+   "why": "Passes. Tails, not fur, all through, as TIME has it. Small mend: 'about 5,000 a day' is a later page's figure for the peak, while TIME in May 1955 gives 5,000 a day as what one Seattle factory made; 'thousands a day' is true by both.",
+   "sources": [
+    "https://time.com/archive/6826283/business-the-wild-frontier/",
+    "https://en.wikipedia.org/wiki/Coonskin_cap"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "were selling about 5,000 a day",
+     "new": "were selling thousands a day"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "were selling about 5,000 a day",
+     "new": "were selling thousands a day"
+    }
+   ],
+   "was": "4b4696ea7d"
+  }
+ }
+}

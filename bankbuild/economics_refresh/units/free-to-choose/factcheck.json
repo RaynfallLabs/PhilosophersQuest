@@ -1,0 +1,356 @@
+{
+ "unit": "free-to-choose",
+ "questions": {
+  "49ddccb165": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a price picked by the mayor takes away a part of free enterprise",
+     "result": "ok",
+     "source": "https://billofrightsinstitute.org/essays/free-enterprise/",
+     "note": "Prices are set 'by voluntary agreement between buyer and seller'; where an official sets them, 'you don't have free enterprise'. Grokipedia's Free market page also lists price controls among what a free market is free of."
+    },
+    {
+     "claim": "Wrong choices: a tax on earnings, no lying about the bread, and paying the helpers as promised all leave free enterprise standing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Free_market",
+     "note": "Enforcing contracts and preventing coercion are named as the government's part. The United States has income taxes and laws against fraud and is a free enterprise country, as the stem says."
+    },
+    {
+     "claim": "Context: with a tax he still decides what to bake and what to ask",
+     "result": "ok",
+     "source": "https://corporatefinanceinstitute.com/resources/economics/free-enterprise",
+     "note": ""
+    }
+   ]
+  },
+  "e6535b93e9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Day-Lewis had won an Oscar before 1999 (My Left Foot, awarded 1990)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Daniel_Day-Lewis",
+     "note": ""
+    },
+    {
+     "claim": "1999, between movies (The Boxer 1997, Gangs of New York 2002), in Italy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stefano_Bemer",
+     "note": "Wikipedia: 1999 to 2000. Other pages say 'late 1990s' or 2001; 1999 is the best supported."
+    },
+    {
+     "claim": "For months, at eight every morning",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stefano_Bemer",
+     "note": "Eight months in Wikipedia, nine or ten elsewhere; 'for months' covers them all."
+    },
+    {
+     "claim": "Shoemaking fascinated him",
+     "result": "ok",
+     "source": "https://www.businesstoday.in/magazine/bt-more/story/the-star-who-turned-shoemaker-129681-2008-02-20",
+     "note": "'The art of shoemaking fascinated Day-Lewis, so he asked Bemer to teach him.'"
+    },
+    {
+     "claim": "Context: he asked Stefano Bemer to teach him, and Bemer agreed",
+     "result": "ok",
+     "source": "https://enzocustom.com/journal/day-lewis-at-stefano-bemer",
+     "note": "'Bemer agreed.' The asking is in businesstoday.in and firenzemadeintuscany.com. No page found tells of a refusal."
+    },
+    {
+     "claim": "Key and wrong choices: the owner's yes was needed, and not the city's or the other shoemakers'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stefano_Bemer",
+     "note": "The shop was Bemer's own. No source speaks of leave asked from the city or a trade body."
+    }
+   ]
+  },
+  "2ddb703f9a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: rivals have no vote on a new shop, and no buyer must come in",
+     "result": "ok",
+     "source": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/dealings-competitors/price-fixing",
+     "note": "Each firm sets its terms on its own; agreements among rivals are what the law forbids."
+    },
+    {
+     "claim": "Buyers decide which shops live",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": "'Their buying and their abstention from buying decides who should own and run the plants and the farms.'"
+    },
+    {
+     "claim": "Wrong choices: the owners must agree; each shop gets a fifth",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": "Neither is true in a free country. The stem closes the matter of licenses with 'every paper that the law asks for'."
+    }
+   ]
+  },
+  "f0ccd59f25": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a baker's son was let in without the asking",
+     "result": "ok",
+     "source": "https://geschichtsbuch.hamburg.de/wp-content/uploads/sites/255/2017/05/QUELLE-Die-B%C3%A4ckerzunft-1375.pdf",
+     "note": "Rule 7: 'Eines Baeckers Sohn darf backen, wenn er will, und braucht nicht das Amt zu heischen.' It adds that he can lose the right by bad conduct. Read in the source itself."
+    },
+    {
+     "claim": "Stem: he could 'bake whenever he liked'",
+     "result": "error",
+     "source": "https://geschichtsbuch.hamburg.de/wp-content/uploads/sites/255/2017/05/QUELLE-Die-B%C3%A4ckerzunft-1375.pdf",
+     "note": "A mistranslation. 'Wenn er will' means IF he wishes, not at any time he likes. Rule 23 fines anyone who bakes on holy days or at forbidden times, and it makes no exception for sons. The context has it right ('might bake if he wished'). Fix the stem: 'But one kind of young man could skip all of this and be a baker if he wished.'"
+    },
+    {
+     "claim": "Three years' work for the masters, asking at three meetings, proof of money, a test in the masters' oven",
+     "result": "ok",
+     "source": "https://geschichtsbuch.hamburg.de/wp-content/uploads/sites/255/2017/05/QUELLE-Die-B%C3%A4ckerzunft-1375.pdf",
+     "note": "Rules 1, 2 and 4 (proof of twenty marks free of debt). The city council could excuse a man from the three years if good people asked for him; no wrong choice names that."
+    },
+    {
+     "claim": "Written down about 1375; a guild of the master bakers",
+     "result": "ok",
+     "source": "https://geschichtsbuch.hamburg.de/wp-content/uploads/sites/255/2017/05/QUELLE-Die-B%C3%A4ckerzunft-1375.pdf",
+     "note": "Written down after the failed rising of 1375."
+    },
+    {
+     "claim": "Nobody else might open a bakery there",
+     "result": "ok",
+     "source": "https://geschichtsbuch.hamburg.de/wp-content/uploads/sites/255/2017/05/QUELLE-Die-B%C3%A4ckerzunft-1375.pdf",
+     "note": "Outsiders might only bring bread in to sell, at set prices and for a short time (rule 17); a widow might carry on her husband's bakery (rule 8), which is not opening one. In general: https://grokipedia.com/page/Guild"
+    },
+    {
+     "claim": "Wrong choices: the better baker, the baker from another city, the one who pays double",
+     "result": "ok",
+     "source": "https://geschichtsbuch.hamburg.de/wp-content/uploads/sites/255/2017/05/QUELLE-Die-B%C3%A4ckerzunft-1375.pdf",
+     "note": "None is excused in the rules printed. The source leaves out some rules (marked with dots), so this is as far as it can be checked."
+    },
+    {
+     "claim": "Context: the guild looked after the bread and fined a man for bad loaves",
+     "result": "ok",
+     "source": "https://geschichtsbuch.hamburg.de/wp-content/uploads/sites/255/2017/05/QUELLE-Die-B%C3%A4ckerzunft-1375.pdf",
+     "note": "Rules 11 to 13: ten shillings and six pence, and the loss of the trade for a year at the third offense in a year."
+    }
+   ]
+  },
+  "486c70fc72": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the sale stands, since the buyers could have said no",
+     "result": "ok",
+     "source": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/dealings-competitors/price-fixing",
+     "note": "A company 'is free to set its own prices'. Nothing was hidden: the dealer said that 'they buy an idea, they buy a certificate' (New York Times)."
+    },
+    {
+     "claim": "Stem: 'The banana had cost him about thirty cents'",
+     "result": "uncertain",
+     "source": "https://www.nytimes.com/2019/12/06/arts/design/banana-art-basel-miami.html",
+     "note": "Sources disagree on who bought it, and the sum is a guess. The gallery's owner told the New York Times of the banana in his booth: 'My assistant bought it at a Miami grocery store.' The Guardian says that Cattelan bought it, 'probably for around $0.30' (https://uk.news.yahoo.com/much-does-banana-cost-120-184328040.html); Wikipedia's 30 cents rests on that article alone. Fix: 'A banana like it cost about thirty cents at a store', and the wrong choice 'Yes, since a banana costs only thirty cents'."
+    },
+    {
+     "claim": "Cattelan, Italian artist; an art fair in Miami, 2019; gray tape",
+     "result": "ok",
+     "source": "https://www.nytimes.com/2019/12/06/arts/design/banana-art-basel-miami.html",
+     "note": "'gray duct tape'. The fair, Art Basel Miami Beach, is in Miami Beach, a city next to Miami; the New York Times itself says 'the Miami art fair'. 'Miami Beach' would be exact."
+    },
+    {
+     "claim": "The gallery asked $120,000, and two buyers paid it",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/newyork/news/banana-duct-taped-wall-art-gallery",
+     "note": "Two of the three sold at $120,000 each. The third was priced at about $150,000."
+    },
+    {
+     "claim": "Context: a couple who paid it were 'acutely aware' of the absurdity and wanted it even so",
+     "result": "ok",
+     "source": "https://foxbusiness.com/lifestyle/banana-tape-art-wall-sold",
+     "note": "Billy and Beatrice Cox; Fox Business gives $120,000, and CBS Miami has the same words (its text says 'more than $100,000')."
+    },
+    {
+     "claim": "Wrong choices: low cost, a banana that rots, and his fame are not what the law goes by",
+     "result": "ok",
+     "source": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/dealings-competitors/price-fixing",
+     "note": "No law ties a price to the cost. The buyers were told to replace the banana as it rots."
+    }
+   ]
+  },
+  "ac5a045e06": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the town will most likely have bread again, since there is money in it for somebody",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": "The buyers' demand decides what is made. The stem says that the people buy it daily and like it as much as ever."
+    },
+    {
+     "claim": "Bakers start long before sunrise",
+     "result": "ok",
+     "source": "https://www.bls.gov/ooh/production/bakers.htm",
+     "note": "'Schedules may vary and often include early morning, night, weekend, or holiday shifts.'"
+    },
+    {
+     "claim": "Wrong choices: a planner is needed; too few would rise at three; a right to bread",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": "None fits: nobody planned the first two bakeries, pay draws people to hard hours, and a need puts no duty on any baker."
+    }
+   ]
+  },
+  "0539698d99": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Five books before Moby-Dick, and two of them sold well",
+     "result": "ok",
+     "source": "https://biblioklept.org/2011/07/19/herman-melvilles-lifetime-literary-earnings/",
+     "note": "Typee 16,320 and Omoo 13,335 copies in his life; Mardi 3,900, Redburn 5,468, White-Jacket 5,922."
+    },
+    {
+     "claim": "About a year and a half of work; out in 1851; sold badly",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moby-Dick",
+     "note": "Begun February 1850, done about 18 months later; 3,215 American copies in his life."
+    },
+    {
+     "claim": "It was his own idea to write it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moby-Dick",
+     "note": "No source has a publisher asking for it; Harper refused him an advance."
+    },
+    {
+     "claim": "Fame came long after his death (1891)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Moby-Dick",
+     "note": "The revival began about 1919 to 1923."
+    },
+    {
+     "claim": "Key: nobody owed him more",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moby-Dick",
+     "note": "His London publisher promised 150 pounds and half the profits in July 1851, and Harper paid him a share of its sales; he was owed nothing beyond that."
+    },
+    {
+     "claim": "Context: 'Nobody had promised him anything for his hours'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moby-Dick",
+     "note": "True of his hours, but the London publisher did promise 150 pounds for the BOOK before it was finished. Safer: 'Nobody had hired him to write it, and no reader had to buy the book.'"
+    },
+    {
+     "claim": "Wrong choice: the first five had earned him enough",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moby-Dick",
+     "note": "False in fact too: he owed Harper almost $700 and had to borrow."
+    },
+    {
+     "claim": "Context: later an inspector on the docks of New York",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/whaling-biography-herman-melville",
+     "note": "Customs inspector from 1866, for 19 years."
+    }
+   ]
+  },
+  "5eb8960a59": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: only unwilling payers could keep such a shop open for good",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": "The buyers decide which shops live. The town and the man are made up."
+    },
+    {
+     "claim": "Wrong choices: longer hours, a better hat, more word of it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": "The stem rules each out: the hats are well made, everyone has seen them, the price was cut twice, and people there hardly ever wear a hat."
+    },
+    {
+     "claim": "Context: a town could keep it open only by making people pay, at the counter or in taxes",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": ""
+    }
+   ]
+  },
+  "816b512afb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a cart painted to pass for his is not allowed",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/15/1125",
+     "note": "A name, sign or look 'likely to cause confusion, or to cause mistake, or to deceive' gives the injured seller a right to sue."
+    },
+    {
+     "claim": "Wrong choice: shouting that hers taste better is allowed",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/wex/puffing",
+     "note": "Sales talk and opinion, which as a rule is no fraud."
+    },
+    {
+     "claim": "Wrong choice: offering his helper better pay is allowed",
+     "result": "ok",
+     "source": "https://www.ftc.gov/system/files/ftc_gov/pdf/p251201antitrustguidelinesbusinessactivitiesaffectingworkers2025.pdf",
+     "note": "Search extract only: it is agreements NOT to hire each other's workers that the law goes after. The stem tells of no contract."
+    },
+    {
+     "claim": "Wrong choice: setting up beside him and winning half of his customers is allowed",
+     "result": "ok",
+     "source": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/dealings-competitors/price-fixing",
+     "note": "The stem says that any honest seller may set up there."
+    }
+   ]
+  },
+  "d91ba4059f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: those with an idea on neither list gained",
+     "result": "ok",
+     "source": "https://time.com/5937706/cuba-private-business/",
+     "note": "The new rules opened 'the rest of the more than 2,000 legal economic activities'."
+    },
+    {
+     "claim": "Stem: the government 'ran nearly all of the work on the island'",
+     "result": "uncertain",
+     "source": "https://stabroeknews.com/2010/09/25/news/regional/cuba-pushes-private-enterprise-to-save-socialism",
+     "note": "A little strong. Reuters: 'more than 85 percent' of the workers at the end of 2009; a UN (CEPAL) survey has 83 percent, with private work and cooperatives near 17; Al Jazeera says 90. Fix: 'ran most of the work on the island'."
+    },
+    {
+     "claim": "2010 list of 178 kinds; party clown, palm tree trimmer, button coverer",
+     "result": "ok",
+     "source": "https://www.foxnews.com/world/list-of-178-cuban-private-sector-jobs",
+     "note": "Numbers 7 ('Party Entertainer (clowns, magicians)'), 34 and 49."
+    },
+    {
+     "claim": "Any other work for oneself was against the law there",
+     "result": "ok",
+     "source": "https://gestion.pe/mundo/cuba-desata-de-manos-al-sector-privado-eliminando-lista-de-empleos-permitidos-noticia/",
+     "note": "A Cuban business adviser, Oniel Diaz: the list left 'en la ilegalidad a todo lo que no estuviera autorizado'. The law's own text was not found. Private movie rooms were shut in 2013 as never authorized (Al Jazeera)."
+    },
+    {
+     "claim": "2021: the list thrown out, and a new one of 124 kinds that people might not do",
+     "result": "ok",
+     "source": "https://oncubanews.com/en/cuba/economy/cuban-economy/cuba-publishes-list-of-prohibited-activities-for-private-sector/?amp",
+     "note": "By 2021 the old list had been regrouped into 127 kinds. Some of the 124 are barred only in part (animal medicine is allowed for pets), but doctors and journalism are barred, so the examples hold."
+    },
+    {
+     "claim": "Wrong choices: clowns, doctors, nobody",
+     "result": "ok",
+     "source": "https://www.yahoo.com/news/cuba-self-employment-expansion-leaves-022038218.html",
+     "note": "Clowns were allowed already; doctors stay barred; more than 2,000 kinds of work were opened."
+    },
+    {
+     "claim": "Quotation: 'Everything that is not prohibited can be done,' a minister of Cuba's government",
+     "result": "ok",
+     "source": "https://oncubanews.com/en/opinion/columns/counterbalance/approved-by-omission/",
+     "note": "Alejandro Gil, minister of the economy, in OnCuba's translation. The same page has the plan taken to a 'single window' first."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The error in question 4 and the two doubts (questions 5 and 10) are each mended by a few words; every key stands. The New York Times page was read in a printed copy on a university site (law.csuohio.edu). The Guardian's own page could not be opened; its text was read at Yahoo."
+}

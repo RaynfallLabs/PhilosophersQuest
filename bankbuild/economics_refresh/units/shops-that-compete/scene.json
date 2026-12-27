@@ -142,7 +142,8 @@
   },
   "left_asking": "Did the promise make the drivers hurry? The stem never says it outright, but thirty minutes and a crash make it plain. The answer satisfies.",
   "verdict": "clear",
-  "needs": "none"
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  },
  "874f561a6b": {
   "retell": "Southwest had cheap tickets. When it came to a city, the other airlines cut their fares to keep passengers. The others together carried far more people than Southwest. An economist added up what all this saved flyers in 1998. Which group of flyers saved more in all?",
@@ -180,5 +181,27 @@
   "left_asking": "How could an airline afford to take out 40 seats? A side question; the answer to the man still satisfies.",
   "verdict": "clear",
   "needs": "none"
+ },
+ "95fb52f850": {
+  "retell": "Southwest had cheap tickets. When it came to a city, the other airlines cut their fares to keep passengers. The others together carried far more people than Southwest. An economist added up what all this saved flyers in 1998. Which group of flyers saved more in all?",
+  "guessed": [
+   "How big the other airlines' cuts were compared with Southwest's savings per person; not said",
+   "Whether the others cut fares for most of their passengers or only in the cities Southwest flew to",
+   "What the groups are: Southwest's own passengers, and the passengers of the others"
+  ],
+  "could_be": [
+   "The passengers of the other airlines, because there were so many more of them",
+   "Southwest's own passengers, if each of them saved far more"
+  ],
+  "fits": {
+   "Those who flew on Southwest": "could be, unless the stem says that the other airlines' cuts were deep too, and that they covered a great many of their passengers. If each Southwest flyer saved a lot and each of the others saved a little, or only in a few cities, this one wins",
+   "Neither, since the other airlines lost that money": "no, because money that an airline loses on a fare is still money that a flyer saved",
+   "Those who flew on the other airlines": "yes, most likely: there were far more of them, and their fares were cut; but only if the cuts were big enough",
+   "Neither, since all of the fares came down alike": "no, because even if every fare fell by the same amount the bigger group would save more in all"
+  },
+  "left_asking": "How do we know that the bigger group saved more in all? How much did the other airlines cut, and for how many of their passengers? More people is only half of the sum.",
+  "verdict": "thin",
+  "needs": "Say how deep the other airlines' cuts were and where the crowd was, if the facts bear it out: \"The other airlines there cut theirs too, often by nearly as much, and on those routes they carried far more people than Southwest did.\" As it stands, the stem counts all the passengers of the other airlines, though only those in Southwest's cities had their fares cut, and it never says whether each of them saved a lot or a little.",
+  "mended": "read before a small mend by the re-checker"
  }
 }

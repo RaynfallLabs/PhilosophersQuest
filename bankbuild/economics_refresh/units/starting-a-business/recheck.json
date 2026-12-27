@@ -1,0 +1,85 @@
+{
+ "unit": "starting-a-business",
+ "questions": {
+  "3c191e10ae": {
+   "verdict": "pass",
+   "why": "Passes. The stem no longer has hundreds of artists paid for three years.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "https://grokipedia.com/page/Snow_White_and_the_Seven_Dwarfs_(1937_film)"
+   ]
+  },
+  "aedb3ec16d": {
+   "verdict": "pass",
+   "why": "Passes. It is clear now who paid him.",
+   "sources": [
+    "https://www.econlib.org/library/Enc/Profits.html"
+   ]
+  },
+  "a57de7ee1a": {
+   "verdict": "pass",
+   "why": "Passes. The stem supposes where the money went, and the key goes against the first guess. The words on portion control were seen only in a search extract of the company's page, which refuses to open.",
+   "sources": [
+    "https://encyclopedia.com/economics/economics-magazines/ben-jerrys-homemade-inc",
+    "https://www.entrepreneur.com/article/197626",
+    "https://www.benjerry.com/whats-new/2016/6-almost-scandals"
+   ]
+  },
+  "c480c2e8e1": {
+   "verdict": "pass",
+   "why": "Passes. The key gives its reason, as the other three do, and the quotation is exact.",
+   "sources": [
+    "https://www.econlib.org/library/Enc/Profits.html",
+    "https://globalnews.ca/news/4528680/foul-fall-weather-leads-to-bad-business-for-winnipeg-area-corn-maze/"
+   ]
+  },
+  "3d5bbc446e": {
+   "verdict": "pass",
+   "why": "Passes. The key names 'the owner', as a wrong choice does, and the context claims no more than the law says.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Residual_claimant",
+    "https://www.dol.gov/agencies/whd/fact-sheets/70-flsa-furloughs"
+   ]
+  },
+  "ba806eab5d": {
+   "verdict": "pass",
+   "why": "Passes. No choice is struck out by a sentence that the stem calls true, except the harder work, which is the trap; the reason has to be right as well as the man.",
+   "sources": [
+    "https://www.econlib.org/library/Enc/Profits.html",
+    "https://en.wikipedia.org/wiki/Residual_claimant"
+   ]
+  },
+  "b651ed1089": {
+   "verdict": "pass",
+   "why": "Passes. The quotation is exact, and only the key is something that the ties could not show.",
+   "sources": [
+    "https://www.wknofm.org/news-and-features/2014-07-02/mo-knows-bows",
+    "https://www.huffpost.com/entry/meet-moziah-bridges-11yea_b_3910921",
+    "https://www.godaddy.com/resources/spotlight/godaddy-qa-moziah-bridges"
+   ]
+  },
+  "97536593a6": {
+   "verdict": "pass",
+   "why": "Passes. The meaning is no longer printed, and the boss and the inventor are real rivals. Small mend: Cantillon names water carriers and their customers, and says nothing of the street in the passage opened.",
+   "sources": [
+    "https://www.econlib.org/library/Enc/Entrepreneurship.html",
+    "https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=15"
+   ],
+   "mend": [
+    {
+     "where": "context",
+     "old": "even men who sold water in the street as entrepreneurs",
+     "new": "even men who carried water to their customers as entrepreneurs"
+    }
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "even men who sold water in the street as entrepreneurs",
+     "new": "even men who carried water to their customers as entrepreneurs"
+    }
+   ],
+   "was": "97536593a6"
+  }
+ }
+}

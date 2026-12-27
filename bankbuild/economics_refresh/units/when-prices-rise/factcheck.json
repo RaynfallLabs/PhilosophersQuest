@@ -1,0 +1,494 @@
+{
+ "unit": "when-prices-rise",
+ "questions": {
+  "0d4062a861": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a rise in prices in general, so that each dollar buys less, is called inflation",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": ""
+    },
+    {
+     "claim": "Two builders (William Becker and Paul Greene, building contractors) opened the first Motel 6 in California (Santa Barbara) in 1962",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Motel_6",
+     "note": ""
+    },
+    {
+     "claim": "Rooms were plain and cost six dollars a night, and the chain took its name from the price",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Motel_6",
+     "note": ""
+    },
+    {
+     "claim": "A night there costs many times as much now ($426 at the first one in late summer 2022)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Motel_6",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: scarcity, interest and profit are other terms; the stem says that the shops have plenty to sell",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: $1 in 1962 was about $10 in 2023 (index 30.3 to 304.7, 10.06 times), so $6 was about $60",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": ""
+    },
+    {
+     "claim": "Context: prices rise everywhere when there is more and more money about",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": ""
+    }
+   ]
+  },
+  "38c18e5724": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: one price rising is not inflation; prices as a whole had not gone up",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": ""
+    },
+    {
+     "claim": "\"Bird flu killed about one in eight of the hens that lay America's eggs in the spring of 2015\"",
+     "result": "error",
+     "source": "https://www.everycrsreport.com/files/20150720_R44114_a4fd09a8761af2e35ed81d942bb7381418e918d4.html",
+     "note": "The share is right (the laying flock fell by about 12 percent: https://www.ers.usda.gov/amber-waves/2018/april/egg-price-impacts-of-the-2014-15-highly-pathogenic-avian-influenza-outbreak), but the flu did not kill most of those hens. The Congressional Research Service says that more than 48 million birds, about 38 million laying hens among them (11 percent of the flock), were euthanized to stop its spread. Small fix, nothing else changes: \"Bird flu cost America about one in eight of its egg-laying hens in the spring of 2015.\" Or: \"To stop a bird flu, farmers had to put down about one in eight of the hens...\""
+    },
+    {
+     "claim": "A dozen eggs cost over a third more in September 2015 than a year before (up 36.2 percent)",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/cpi_10152015.htm",
+     "note": ""
+    },
+    {
+     "claim": "Some other things had gone up a little (food up 1.6 percent) while gasoline had come down (29.6 percent)",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/cpi_10152015.htm",
+     "note": ""
+    },
+    {
+     "claim": "All prices together were the same as a year before (all items index 0.0 percent, \"essentially unchanged\")",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/cpi_10152015.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the size of one rise, who buys eggs, and the farmers' reasons do not decide whether prices in general rose",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: eggs cost more in 2015 because there were fewer hens to lay them",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/amber-waves/2018/april/egg-price-impacts-of-the-2014-15-highly-pathogenic-avian-influenza-outbreak",
+     "note": ""
+    }
+   ]
+  },
+  "9853f9ba4e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with more money and the same goods, the bids go up and no more goods are won",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": ""
+    },
+    {
+     "claim": "A classroom lesson of this kind exists: two auctions of identical goods, with more play money for each student in the second",
+     "result": "ok",
+     "source": "https://www.federalreserveeducation.org/teaching-resources/economics/inflation/classroom-inflation-auction",
+     "note": ""
+    },
+    {
+     "claim": "Context: the prices jump in the second sale",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/education/classroom-inflation-auction",
+     "note": "The lesson's answer key says that total spending was higher in Round 2 on the same items; the lesson's PDF would not open as text here, so its own sentence on the prices was not read again."
+    },
+    {
+     "claim": "Wrong choice \"easier for any one of them to win\": false, since every other pupil has twice as much too",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice \"more of them go home with a candy bar\": false by counting, three bars and no pupil wins twice, on both days",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice \"changes nothing\": false, since play money is good for nothing else and the bids rise",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": ""
+    }
+   ]
+  },
+  "27bbd93280": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: when nearly all prices go up together, it is what a dollar buys that has changed",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": ""
+    },
+    {
+     "claim": "A bottle of soda (Coca-Cola, 6.5 ounces) cost a nickel in 1913",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_price_of_Coca-Cola_from_1886_to_1959",
+     "note": ""
+    },
+    {
+     "claim": "Bread was 5.6 cents a pound in January 1913 and $1.42 in January 2013",
+     "result": "ok",
+     "source": "https://www.bls.gov/opub/ted/2013/ted_20130228.htm",
+     "note": ""
+    },
+    {
+     "claim": "Bacon (17 times), coffee (20), sugar (12) and potatoes (39) all cost over ten times as much; worked out from the table",
+     "result": "ok",
+     "source": "https://www.bls.gov/opub/ted/2013/ted_20130228.htm",
+     "note": ""
+    },
+    {
+     "claim": "People eat fewer potatoes: 213.2 pounds a person in 1909 (sweet potatoes counted) and 115.6 pounds of white potatoes in 2013",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/amber-waves/2010/march/guess-who-s-turning-100-tracking-a-century-of-american-eating",
+     "note": ""
+    },
+    {
+     "claim": "The 2013 figure for potatoes, 115.6 pounds a person",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/amber-waves/2015/september/potatoes-and-tomatoes-account-for-over-half-of-u-s-vegetable-availability",
+     "note": ""
+    },
+    {
+     "claim": "Machines have made potatoes less work to grow (diggers and harvesters ended picking by hand)",
+     "result": "ok",
+     "source": "https://idahopotato.com/aristocrat-in-burlap/online/105",
+     "note": ""
+    },
+    {
+     "claim": "Farm labor in general fell 76 percent from 1948 to 2021 while output nearly tripled",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/data-products/agricultural-productivity-in-the-united-states/summary-of-recent-findings",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: liking, quality and hardness of making are each shut out by the potato, and none fits every food",
+     "result": "ok",
+     "source": "https://www.bls.gov/opub/ted/2013/ted_20130228.htm",
+     "note": ""
+    }
+   ]
+  },
+  "5318591334": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: dollars multiplied faster than goods. Money (M2) grew 72 times, $286.6 billion to $20,753.6 billion; real output for each person 3.5 times",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL",
+     "note": ""
+    },
+    {
+     "claim": "$10 in 2023 bought what $1 had bought in 1959 (index 29.2 to 304.7, 10.4 times)",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": ""
+    },
+    {
+     "claim": "\"Farms and factories in 2023 turned out over three times as much for each person in the country as in 1959\"",
+     "result": "error",
+     "source": "https://fred.stlouisfed.org/data/INDPRO",
+     "note": "The 3.5 times on the fact sheet (F17) is real gross domestic product for each person, which counts services too (haircuts, doctors, schools): $19,265 to $67,412 in 2017 dollars. Farms and factories alone did not do that. Industrial output rose 4.4 times (index 22.5 in 1959, 99.9 in 2023) while the people grew from 177 to 337 million, so about 2.3 times for each person. Farm output rose about 2.5 times from 1959 to 2021 (https://ers.usda.gov/media/29173/63405-chart-data-file.html), about 1.3 times for each person. Fix, either one: \"Farms and factories in 2023 turned out much more for each person in the country than in 1959.\" Or keep the number: \"Counting goods and services of every kind, the country turned out over three times as much for each person in 2023 as in 1959.\" The key and the choices stand."
+    },
+    {
+     "claim": "The 3.5 times is real output for each person, all goods and services",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/A939RX0Q048SBEA",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: \"made better\" is against \"the very same things\"; a bigger wish for profit is against the clause on sellers; machines raised what each person got, so they did not make things scarcer or dearer",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: about $290 billion at the start of 1959 and more than $20,000 billion at the end of 2023, in cash and in the bank",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL",
+     "note": ""
+    },
+    {
+     "claim": "Context: new dollars nearly every year (the December figure fell only in 2022 and 2023)",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL",
+     "note": ""
+    }
+   ]
+  },
+  "8083239cd7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the machines were built for a single coin, a nickel, and a dime would have doubled the price; the company wanted something in between",
+     "result": "ok",
+     "source": "https://www.kcur.org/2012-11-19/why-coke-cost-a-nickel-for-70-years",
+     "note": ""
+    },
+    {
+     "claim": "A Coca-Cola had cost a nickel since 1886 and still did in many places in 1953 (six, seven and ten cents were reported in others)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_price_of_Coca-Cola_from_1886_to_1959",
+     "note": ""
+    },
+    {
+     "claim": "Prices had gone up since the Second World War (index 19.5 in 1946, 26.8 in 1953)",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": ""
+    },
+    {
+     "claim": "The price of the ingredients had gone up",
+     "result": "ok",
+     "source": "https://www.kcur.org/2012-11-19/why-coke-cost-a-nickel-for-70-years",
+     "note": ""
+    },
+    {
+     "claim": "About 400,000 machines (over 85 percent of 460,000 in 1950; \"approximately 400,000\")",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fixed_price_of_Coca-Cola_from_1886_to_1959",
+     "note": "The count is for 1950, not 1953; \"about\" covers it."
+    },
+    {
+     "claim": "In 1953 the company asked the Treasury for a coin of 7.5 cents, and the Treasury would not make it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_price_of_Coca-Cola_from_1886_to_1959",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: no source gives hiding the rise, a coin good only for Coca-Cola, or new machines paid for by the Treasury as the reason; the reason given is the single coin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fixed_price_of_Coca-Cola_from_1886_to_1959",
+     "note": ""
+    },
+    {
+     "claim": "Context: the nickel price held for about seventy years, helped by painted signs that said 5 cents; inflation ended it",
+     "result": "ok",
+     "source": "https://www.kcur.org/2012-11-19/why-coke-cost-a-nickel-for-70-years",
+     "note": ""
+    },
+    {
+     "claim": "Context: by 1959 the last of the nickel bottles had been sold",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_price_of_Coca-Cola_from_1886_to_1959",
+     "note": ""
+    }
+   ]
+  },
+  "da2bd79e0c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a nickel now bought less chocolate, so an ounce cost more (5 cents an ounce, then 6.7 cents)",
+     "result": "ok",
+     "source": "https://time.com/archive/6635749/inflation-the-latest-victim",
+     "note": ""
+    },
+    {
+     "claim": "The bar cost a nickel for more than sixty years, until November 1969 (from 1900 by the Hershey archives, 1903 by Time; ended November 24, 1969)",
+     "result": "ok",
+     "source": "https://hersheyarchives.org/?p=8246",
+     "note": ""
+    },
+    {
+     "claim": "Cocoa beans had gone up (yearly averages: 16.6 cents a pound in 1965, 41.0 in 1969)",
+     "result": "ok",
+     "source": "https://db.nomics.world/UNCTAD/FMCPA12D/A.prices.cocoa-beans-average-daily-prices-new-york-london-c-lb?tab=table",
+     "note": ""
+    },
+    {
+     "claim": "Hershey's was committed to the five-cent price and changed the weight of the bar instead",
+     "result": "ok",
+     "source": "https://hersheyarchives.org/?p=8246",
+     "note": ""
+    },
+    {
+     "claim": "The bar shrank \"in recent years\" from 1 ounce to three quarters of an ounce",
+     "result": "ok",
+     "source": "https://time.com/archive/6635749/inflation-the-latest-victim",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the price of an ounce did not stay the same or go down, since a nickel bought a quarter less",
+     "result": "ok",
+     "source": "https://time.com/archive/6635749/inflation-the-latest-victim",
+     "note": ""
+    },
+    {
+     "claim": "Context: four nickels bought four ounces and then three (4 x 0.75)",
+     "result": "ok",
+     "source": "https://time.com/archive/6635749/inflation-the-latest-victim",
+     "note": ""
+    },
+    {
+     "claim": "Context: from November 1969 the cheapest Hershey bar cost a dime",
+     "result": "ok",
+     "source": "https://time.com/archive/6635749/inflation-the-latest-victim",
+     "note": ""
+    }
+   ]
+  },
+  "c2054a4d97": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: $41 bought 100 stamps at 41 cents and buys 62 at 66 cents; worked out",
+     "result": "ok",
+     "source": "https://about.usps.com/who/profile/history/domestic-letter-rates-since-1863.htm",
+     "note": ""
+    },
+    {
+     "claim": "A letter took 41 cents from May 14, 2007 and 66 cents from July 9, 2023 to January 2024",
+     "result": "ok",
+     "source": "https://about.usps.com/who/profile/history/domestic-letter-rates-since-1863.htm",
+     "note": ""
+    },
+    {
+     "claim": "Forever stamps were on sale in 2007 at 41 cents (first on April 12)",
+     "result": "ok",
+     "source": "https://about.usps.com/postal-bulletin/2007/html/pb22203a/info.3.8.html",
+     "note": ""
+    },
+    {
+     "claim": "Each is good for one letter in any later year, whatever the price then (a letter of one ounce)",
+     "result": "ok",
+     "source": "https://facts.usps.com/first-forever-stamp-issued-in-2007/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: one stamp still mails one letter; her stamps are good at any later price; the same $41 at the start does not make them equal in 2023",
+     "result": "ok",
+     "source": "https://about.usps.com/who/profile/history/domestic-letter-rates-since-1863.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: 62 stamps against a hundred",
+     "result": "ok",
+     "source": "https://about.usps.com/who/profile/history/domestic-letter-rates-since-1863.htm",
+     "note": ""
+    }
+   ]
+  },
+  "28bfd3da31": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 5 cents at 50 cents an hour and $1.50 at $15 an hour are each six minutes of work; worked out",
+     "result": "ok",
+     "source": "https://hersheyarchives.org/?p=8246",
+     "note": ""
+    },
+    {
+     "claim": "A nickel bought a candy bar in 1954",
+     "result": "ok",
+     "source": "https://hersheyarchives.org/?p=8246",
+     "note": ""
+    },
+    {
+     "claim": "50 cents an hour is true to a clerk's pay in a food shop in 1954",
+     "result": "ok",
+     "source": "https://rd.com/?p=1213473",
+     "note": ""
+    },
+    {
+     "claim": "The minimum wage of 1954 (75 cents) did not yet reach shop workers; they were first covered in 1961",
+     "result": "ok",
+     "source": "https://www.dol.gov/agencies/whd/minimum-wage/history/chart",
+     "note": ""
+    },
+    {
+     "claim": "$15 an hour is true to life for a shop job in 2023 (cashiers: middle wage $14.29 in May 2023)",
+     "result": "ok",
+     "source": "https://www.bls.gov/oes/2023/may/oes412011.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: pay goes up over the years as prices do (average hourly pay $2.50 in January 1964, $29.47 in December 2023)",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/AHETPI",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: neither had to work longer; \"an hour's work is the same in any year\" is not why, since what an hour paid had to rise with the price",
+     "result": "ok",
+     "source": "https://hersheyarchives.org/?p=8246",
+     "note": ""
+    }
+   ]
+  },
+  "f1cc11fadb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: $20 of the late 1940s is $187 to $202 in 2011 money, and $30 is $281 or more, so $100 bought less; worked out",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": ""
+    },
+    {
+     "claim": "An elderly man left an envelope at a Sears store in Seattle in November 2011 with a $100 bill and a note that said he had stolen $20 to $30 from the register in the late 1940s",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/elderly-man-repays-sears-for-cash-he-stole-in-1940s/",
+     "note": ""
+    },
+    {
+     "claim": "News stories said that he had paid \"with interest\"",
+     "result": "ok",
+     "source": "https://www.foxnews.com/us/elderly-man-returns-cash-stolen-from-sears-in-40s",
+     "note": ""
+    },
+    {
+     "claim": "Nearly everything cost over nine times as much in 2011 (10.1 times 1947, 9.4 times 1948 and 1949)",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: three to five times as many dollars is less than nine times the prices; how much is on the shelves does not change what a sum buys; he had not added enough",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": ""
+    },
+    {
+     "claim": "Context: twenty dollars' worth cost about $190 in 2011",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": ""
+    },
+    {
+     "claim": "Context: the store said that the money would go to help families in need",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/elderly-man-repays-sears-for-cash-he-stole-in-1940s/",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Both errors are in one clause of the stem; keys and choices stand. The fact sheet's F17 is right in itself (output of every kind for each person), but the stem gives it to farms and factories alone."
+}

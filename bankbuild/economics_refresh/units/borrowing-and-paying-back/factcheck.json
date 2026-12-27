@@ -1,0 +1,470 @@
+{
+ "unit": "borrowing-and-paying-back",
+ "questions": {
+  "e9cbcc1de5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: three years instead of one raises the interest paid in all, because he keeps the money longer",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/can-i-prepay-my-loan-at-any-time-without-penalty-en-843/",
+     "note": "The CFPB says that paying early reduces the interest a lender collects, so keeping the money longer adds to it. Worked in Python at a penny a month on each dollar owed: level payments, $59.57 over 12 months and $176.14 over 36."
+    },
+    {
+     "claim": "Interest is 'the price of a loan'",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "Standard 4-1: interest is the price a borrower pays for using someone else's money."
+    },
+    {
+     "claim": "Wrong choice 'Lower it, since each payment will be smaller' is false",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/can-i-prepay-my-loan-at-any-time-without-penalty-en-843/",
+     "note": "Payments fall from $79.96 to $29.89 a month, and the interest still rises."
+    },
+    {
+     "claim": "Both 'Leave it the same' choices are false",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/can-i-prepay-my-loan-at-any-time-without-penalty-en-843/",
+     "note": "The same $900 and the same penny, but the penny is charged each month on what is still owed, for 36 months and not 12."
+    },
+    {
+     "claim": "Context: the pennies add up to about three times as much",
+     "result": "ok",
+     "source": "worked out in Python",
+     "note": "2.96 times with level payments, 2.85 times with equal parts of the $900."
+    }
+   ]
+  },
+  "2433730b44": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the loan costs Mr. Hale a year without the saw",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/InterestRates.html",
+     "note": "Interest is the lender's reward for deferring the use of his resources, and the price a borrower pays to have resources now."
+    },
+    {
+     "claim": "Wrong choice 'the neighbor will have spent those dollars' is false as a cost",
+     "result": "ok",
+     "source": "the stem",
+     "note": "The stem has every dollar paid back; any dollars will do."
+    },
+    {
+     "claim": "Both 'Yes' choices are false",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/InterestRates.html",
+     "note": "The dollars come back and the saw is still to be had at the same price, but the year of its use is lost."
+    },
+    {
+     "claim": "Context: a lender does without his money, 'and that is one reason why he asks for interest'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/InterestRates.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'The other is that some borrowers never pay, and then he loses the money too'",
+     "result": "uncertain",
+     "source": "https://www.econlib.org/library/Enc/InterestRates.html",
+     "note": "The risk is a true reason, but 'The other' says that there are only two. Econlib's entry lists inflation as well (lenders ask to be paid for what their dollars will lose in buying power). Fix: 'Another is that some borrowers never pay'."
+    }
+   ]
+  },
+  "12c6c01fce": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the banks and the others would have borne the loss of the unpaid half",
+     "result": "ok",
+     "source": "https://authorama.com/boys-life-of-mark-twain-51.html",
+     "note": "They were owed the money and would have gone without it."
+    },
+    {
+     "claim": "Twain wrote about Tom Sawyer and owned a company that made and sold books, which failed in 1894",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Charles_L._Webster_and_Company",
+     "note": "Bankruptcy declared April 18, 1894; owner given as Samuel Clemens. Twain said in 1895 that he held two thirds (https://twainsgeography.com/node/20683); 'owned' passes at this grade."
+    },
+    {
+     "claim": "It owed banks, printers and paper makers and could not pay all",
+     "result": "ok",
+     "source": "https://authorama.com/boys-life-of-mark-twain-51.html",
+     "note": "Paine: banks, printers, binders and the manufacturers of paper; more than seventy thousand dollars still owing after the sale."
+    },
+    {
+     "claim": "Stem: 'They agreed to take half'; context: 'They had agreed to take half because the company did not have the rest'",
+     "result": "uncertain",
+     "source": "https://twainsgeography.com/node/20645",
+     "note": "Paine says that a settlement at fifty cents on the dollar was arranged (Boys' Life ch. 51; also his note in the Letters, https://www.gutenberg.org/cache/epub/3196/pg3196-images.html), and Mackinac says that the creditors were willing to take it. But not all did: the printers and binders Thomas Russell & Son, owed $5,046, sued, and in July 1895 Twain was examined under a court order; the firm's assignee called them the one creditor not satisfied (also https://twainsgeography.com/node/20632). And in August 1895 Twain said that he still meant to ASK the others to take about 50 per cent (https://twainsgeography.com/node/20683). Fix: stem 'Most of them were willing to take half'; context 'Most had been willing to take half because...'; wrong choice 1 'Nobody, since they had been willing to take it'."
+    },
+    {
+     "claim": "The law would have let Twain stop there",
+     "result": "ok",
+     "source": "https://www.mackinac.org/3098",
+     "note": "'Under the law, Twain was not obliged to pay the company's creditors in full.' Wikipedia's Mark Twain page agrees: no longer under any legal obligation."
+    },
+    {
+     "claim": "He gave talks for pay in cities around the world",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mark_Twain",
+     "note": "July 1895 to 1896: North America, Australia, New Zealand, India, South Africa."
+    },
+    {
+     "claim": "By early 1898 he had paid them in full",
+     "result": "ok",
+     "source": "https://authorama.com/boys-life-of-mark-twain-53.html",
+     "note": "Final payments by the end of January 1898; Paine's note in the Letters says the same, and the Mark Twain Project's chronology has 1898."
+    },
+    {
+     "claim": "Both 'Nobody' choices and 'The government' are false",
+     "result": "ok",
+     "source": "https://www.mackinac.org/3098",
+     "note": "A debt that the law lets go is still a loss to the lender, and no government paid any of it."
+    },
+    {
+     "claim": "Context: he wrote to a friend that he was getting more pleasure from paying money out than from pulling it in",
+     "result": "ok",
+     "source": "https://authorama.com/boys-life-of-mark-twain-53.html",
+     "note": "To Henry Rogers, at the end of December 1897; the paraphrase is close to his words."
+    }
+   ]
+  },
+  "d10ef16364": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the walks of the week after he ate the popcorn paid for it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=19",
+     "note": "Smith: a man who borrows for what is used up can repay only out of some other income. The stem's order of days works: loan on Saturday, pay on the next Friday for that week's walks."
+    },
+    {
+     "claim": "Wrong choice 'His brother's money' is false in the end",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "The brother had his five dollars back; a loan is repaid later."
+    },
+    {
+     "claim": "Wrong choice 'the week before' is false",
+     "result": "ok",
+     "source": "the stem",
+     "note": "The stem says that he had spent that pay."
+    },
+    {
+     "claim": "Wrong choice 'Both boys' money' is false",
+     "result": "ok",
+     "source": "the stem",
+     "note": "Only five dollars went for popcorn, and the brother ended with what he had before."
+    },
+    {
+     "claim": "Context: a week's work behind him and no money for a movie on the next Saturday",
+     "result": "ok",
+     "source": "the stem",
+     "note": "He earns five dollars a week and has just handed five over."
+    }
+   ]
+  },
+  "ab4da6f195": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: with the loan she has the added lawns to cut during the year",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=19",
+     "note": "Smith: a borrower who puts the money to work can restore the capital and pay the interest out of what it brings in. Standard 4-2 also has the immediate use of what is bought."
+    },
+    {
+     "claim": "$1,000 lent and $1,080 paid back over a year; the $80 is interest",
+     "result": "ok",
+     "source": "worked out in Python",
+     "note": "$90 a month is a yearly rate of about 14.5 per cent, or 8 per cent if paid at the year's end: both believable."
+    },
+    {
+     "claim": "'A riding mower costs $1,000'",
+     "result": "uncertain",
+     "source": "https://www.slashgear.com/2202478/most-affordable-riding-lawn-mowers-2026-so-far/",
+     "note": "The cheapest new ones listed for 2026 cost about $1,900 to $2,400, so as a plain statement the price is about half the true one. It does no harm to the reasoning. Fix: $2,000 to borrow, $2,160 to pay back, $160 of interest (and $2,000 in the brother's line), with the wrong choice '$160' and the context's '$160' and '$2,160' to match. Do not mend it by calling the mower used: a used one might be sold again for nearly what she paid, which would help the last wrong choice."
+    },
+    {
+     "claim": "Wrong choice 'She would get the $80 back if she paid on time' is false",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "Interest is the lender's income, not a deposit."
+    },
+    {
+     "claim": "Wrong choice 'She would risk the bank's money and none of her own' is false",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/can-i-be-arrested-for-an-unpaid-debt-en-1537/",
+     "note": "She owes the whole sum whatever happens, and a lender may sue for it."
+    },
+    {
+     "claim": "Wrong choice 'She could sell the mower later for all that she had paid' is false",
+     "result": "ok",
+     "source": "https://ironsolutions.com/zero-turn-mower-valuations-1st-year-depreciation-analysis/",
+     "note": "Search extract: riding mowers of the zero-turn kind lost about 31 per cent of their value in the first year."
+    },
+    {
+     "claim": "Context: the loan leaves her ahead if the added customers pay more than the interest in the year, and she owes it all the same if they never come",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=19",
+     "note": ""
+    }
+   ]
+  },
+  "85d666757e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with his horse and tools back, Lincoln could go on earning to pay the rest",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/57555/57555-h/57555-h.htm",
+     "note": "Tarbell: Short's gift let him go on with his surveying."
+    },
+    {
+     "claim": "Lincoln and a partner bought a store in Illinois mostly on promises to pay",
+     "result": "ok",
+     "source": "https://presidentlincoln.illinois.gov/Blog/Posts/75/Artifacts-Documents/2020/12/An-IOU-from-Honest-Abe/blog-post/",
+     "note": "'Purely on credit', by promissory note, for the largest stock; Herndon's half was on credit too."
+    },
+    {
+     "claim": "It failed, the partner died, and Lincoln owed about $1,100",
+     "result": "ok",
+     "source": "https://papersofabrahamlincoln.org/organizations/LI25459",
+     "note": "William Berry died on January 10, 1835 (https://papersofabrahamlincoln.org/persons/BE25460)."
+    },
+    {
+     "claim": "He promised to pay it all, and nearly all of the men he owed agreed to wait",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/57555/57555-h/57555-h.htm",
+     "note": "'With a single exception, Lincoln's creditors seem to have been lenient.' Two suits are in fact on record, Van Bergen's and Watkins's (https://papersofabrahamlincoln.org/documents/D233927); 'nearly all' and 'one man' still hold, since the stem does not say that he was the only one."
+    },
+    {
+     "claim": "A court had his horse and tools sold, after the partner's death",
+     "result": "ok",
+     "source": "https://abrahamlincolnonline.org/lincoln/news/property.htm",
+     "note": "The sheriff's sale of the horse and surveying tools was in March 1835, so the stem's order is right."
+    },
+    {
+     "claim": "James Short, a farmer, bought them for $120 and gave them back",
+     "result": "ok",
+     "source": "https://www.mrlincolnandfriends.org/the-boys/james-short/index.html",
+     "note": "Short's own words: 'I bid in the above property at $120.00, and immediately gave it up again to Mr L.' Tarbell has $120 too. The sheriff's writ of March 1835, as reported by Abraham Lincoln Online, has $81 for the property sold; it does not name the buyer. $120 is the accepted figure and nothing turns on it."
+    },
+    {
+     "claim": "Wrong choice 'Short had taken over Lincoln's debt to them' is false",
+     "result": "ok",
+     "source": "https://www.mrlincolnandfriends.org/the-boys/james-short/index.html",
+     "note": "He only bought the goods and gave them back."
+    },
+    {
+     "claim": "Wrong choice 'Short's $120 was shared among all of them' is false",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/57555/57555-h/57555-h.htm",
+     "note": "The sale was to satisfy one creditor's judgment."
+    },
+    {
+     "claim": "Wrong choice 'Lincoln could sell the horse and pay them all' is false",
+     "result": "ok",
+     "source": "https://papersofabrahamlincoln.org/organizations/LI25459",
+     "note": "$120 for horse and tools together against about $1,100."
+    },
+    {
+     "claim": "Context: he called it 'the national debt' as a joke, and was still sending money home for it in 1848, in Congress",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/57555/57555-h/57555-h.htm",
+     "note": "Tarbell, from Herndon; the National Park Service has the same joke and 1848 (https://www.nps.gov/liho/learn/historyculture/newsalem.htm)."
+    },
+    {
+     "claim": "Context: in the end he paid it all, and paid Short back too",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/57555/57555-h/57555-h.htm",
+     "note": "Tarbell: all the notes, with interest, were at last paid. Short repaid: https://www.mrlincolnandfriends.org/the-boys/james-short/index.html. The Papers of Abraham Lincoln says that a debt from the store troubled him as late as 1860, so it is right that no year is given."
+    }
+   ]
+  },
+  "d1c789e5e1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the trader gained cheap stools, since no one else could bid",
+     "result": "ok",
+     "source": "https://bianet.org/haber/nobel-peace-prize-lecture-of-muhammad-yunus-88985",
+     "note": "The lender had 'the exclusive right to buy all she produces at the price he decides'."
+    },
+    {
+     "claim": "Sufia Begum, a mother of three, made bamboo stools in a village in Bangladesh",
+     "result": "ok",
+     "source": "https://www.outlookindia.com/making-a-difference/banker-to-the-world-news-232800",
+     "note": "Jobra. Some accounts spell her name otherwise."
+    },
+    {
+     "claim": "The year 1976",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Banker_to_the_Poor",
+     "note": "The survey of Jobra is put in 1976; Grokipedia's Grameen Bank page has 1976 as well."
+    },
+    {
+     "claim": "No bank would lend to a person so poor",
+     "result": "ok",
+     "source": "https://bianet.org/haber/nobel-peace-prize-lecture-of-muhammad-yunus-88985",
+     "note": "The bank argued that the poor were not creditworthy."
+    },
+    {
+     "claim": "About 22 cents for the bamboo of a stool, and about two cents left to her",
+     "result": "ok",
+     "source": "https://www.outlookindia.com/making-a-difference/banker-to-the-world-news-232800",
+     "note": "5 taka (22 cents) lent, 5 taka 50 paisa paid for the stool, 50 paisa (just over 2 cents) kept."
+    },
+    {
+     "claim": "Wrong choice 'The bamboo' is false",
+     "result": "ok",
+     "source": "https://www.outlookindia.com/making-a-difference/banker-to-the-world-news-232800",
+     "note": "It had become the stool, and she had paid for it out of the price."
+    },
+    {
+     "claim": "Wrong choice 'Nothing' is false",
+     "result": "ok",
+     "source": "https://bianet.org/haber/nobel-peace-prize-lecture-of-muhammad-yunus-88985",
+     "note": "He got back only what he lent, but he set the price of the stools."
+    },
+    {
+     "claim": "Wrong choice 'The two cents' is false",
+     "result": "ok",
+     "source": "https://www.outlookindia.com/making-a-difference/banker-to-the-world-news-232800",
+     "note": "Those were her own pay."
+    },
+    {
+     "claim": "Context: Yunus taught at a college nearby",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Muhammad_Yunus",
+     "note": "Professor of economics at Chittagong University, beside Jobra."
+    },
+    {
+     "claim": "Context: 42 villagers, $27 in all, lent from his own pocket",
+     "result": "ok",
+     "source": "https://bianet.org/haber/nobel-peace-prize-lecture-of-muhammad-yunus-88985",
+     "note": "'42 victims who borrowed a total amount of US $ 27'; 'from my own pocket'."
+    },
+    {
+     "claim": "Context: later he started a bank that makes small loans to the poor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grameen_Bank",
+     "note": "Grameen Bank, a bank of its own from October 1983."
+    }
+   ]
+  },
+  "6f2d05e4d0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Carla owes more than ten dollars and has nothing to show for it",
+     "result": "ok",
+     "source": "worked out in Python",
+     "note": "$11 to Hannah, then $12 to Ivy, then $13 to June."
+    },
+    {
+     "claim": "Wrong choice 'Less, since three of the four have been paid' is false",
+     "result": "ok",
+     "source": "worked out in Python",
+     "note": "Three are paid, but the fourth is owed $13."
+    },
+    {
+     "claim": "Wrong choice 'The same, since she has only moved the debt' is false",
+     "result": "ok",
+     "source": "worked out in Python",
+     "note": "Each move added a dollar."
+    },
+    {
+     "claim": "Wrong choice 'Nothing, since Grace was paid long ago' is false",
+     "result": "ok",
+     "source": "worked out in Python",
+     "note": "June is still owed."
+    },
+    {
+     "claim": "Context: borrowing to pay a debt can buy time but does not end the debt",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-if-im-thinking-about-consolidating-my-credit-card-debt-en-1861/",
+     "note": "CFPB: new debt to pay old debt 'may just be kicking the can down the road'."
+    }
+   ]
+  },
+  "ee003cffe7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the bank will most likely ask more interest, since it trusts her promise less",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-risk-based-pricing-en-767/",
+     "note": "Lenders often charge more to those whom they take for a higher risk; missed payments are one sign. Econlib: the greater the risk of not being repaid in full, the higher the rate."
+    },
+    {
+     "claim": "Late payments count against a business borrower though all was paid in the end",
+     "result": "ok",
+     "source": "https://bankrate.com/loans/small-business/5-cs-of-credit",
+     "note": "Search extract: a record of late payments is among the reasons given for turning a business down; on-time payment stands for character."
+    },
+    {
+     "claim": "Wrong choices 'The same as before' (every dollar came back; the same sum) are false",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-risk-based-pricing-en-767/",
+     "note": "Terms follow the record and the risk, and the stem holds the bakery's earnings and the bank's other rates steady."
+    },
+    {
+     "claim": "Wrong choice 'Less than before, since she is an old customer' is false",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-risk-based-pricing-en-767/",
+     "note": "An old customer may be favored for a good record; hers has five late payments. 'Most likely' covers the rest."
+    },
+    {
+     "claim": "Context: he asks for more or says no; paying on time makes the next loan easier to get",
+     "result": "ok",
+     "source": "https://banzai.org/standards/cee/national-standards/4",
+     "note": "Standard 4-3: lenders favor borrowers with a record of repaying as promised."
+    }
+   ]
+  },
+  "4bf48c04a5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: no, it is not a crime to be unable to pay a loan",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/can-i-be-arrested-for-an-unpaid-debt-en-1537/",
+     "note": "A collector cannot have a person arrested for an unpaid debt. Imprisonment for debt ended in federal law in 1833 and in the states over the 1800s (https://grokipedia.com/page/Debtors'_prison)."
+    },
+    {
+     "claim": "Wrong choice 'a man who loses his job is let off his loans' is false",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/can-i-be-arrested-for-an-unpaid-debt-en-1537/",
+     "note": "The debt stands, and the lender may sue for it."
+    },
+    {
+     "claim": "Wrong choice 'keeping a bank's money is a kind of stealing' is false",
+     "result": "ok",
+     "source": "https://www.ftc.gov/node/54745",
+     "note": "No arrest for not paying a private debt. The stem says that he told the bank the truth, which shuts out fraud."
+    },
+    {
+     "claim": "Wrong choice 'he broke a promise that he had signed' is false",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/can-i-be-arrested-for-an-unpaid-debt-en-1537/",
+     "note": "A broken loan promise is a matter for a civil suit, not for jail."
+    },
+    {
+     "claim": "Context: a judge can have a man arrested who does not come when the court sends for him",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/can-i-be-arrested-for-an-unpaid-debt-en-1537/",
+     "note": "'If you're sued and you don't comply with a court order, though, you could be arrested.' The stem says that no court has ordered him to do anything."
+    },
+    {
+     "claim": "Context: a collector who says that he will have someone arrested for a debt is breaking the law",
+     "result": "ok",
+     "source": "https://www.ftc.gov/node/54745",
+     "note": "A breach of the Fair Debt Collection Practices Act, by the CFPB's page too. The caller collects for the bank, so the act covers him."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong and no wrong choice is right. Three small wordings to mend: Hale's context ('The other is' to 'Another is'); Twain's 'They agreed to take half' (a printer, Thomas Russell & Son, did not, and sued in 1895: 'Most of them were willing to take half'); Tess's $1,000 riding mower (new ones start near $1,900 in 2026). Grokipedia's Abraham Lincoln pages do not have the sale of the horse and tools (as far as they could be read), so the Lincoln question rests on Tarbell, the Lincoln Papers, the National Park Service and Short's own account. The Nobel site refused the page; the lecture was read in Bianet's copy."
+}

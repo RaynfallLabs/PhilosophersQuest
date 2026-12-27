@@ -1,0 +1,422 @@
+{
+ "unit": "what-a-bank-does",
+ "questions": {
+  "89fc4cfe31": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the bank pays Ben out of what it earns by lending his money (deposits go out as loans; the bank charges more on loans than it pays depositors)",
+     "result": "ok",
+     "source": "https://www.bankrate.com/banking/what-banks-do-with-deposits",
+     "note": "Grokipedia 'Bank' and the IMF page say the same. Banks buy bonds with some of it too; the key holds at this grade."
+    },
+    {
+     "claim": "Wrong: money left in a safe grows",
+     "result": "ok",
+     "source": "https://www.bankrate.com/banking/what-banks-do-with-deposits",
+     "note": "False: interest comes from lending and investing, not from the safe."
+    },
+    {
+     "claim": "Wrong: he is paid with newer savers' money",
+     "result": "ok",
+     "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/banks",
+     "note": "False: interest is paid out of the bank's earnings, mainly the interest spread. Paying from newcomers' money is a Ponzi scheme."
+    },
+    {
+     "claim": "Wrong: it needs less room for bills",
+     "result": "ok",
+     "source": "https://www.bankrate.com/banking/what-banks-do-with-deposits",
+     "note": "A lower cost is not an income; false as the reason."
+    },
+    {
+     "claim": "Context: London goldsmiths in the 1600s paid interest on deposits so that they could lend out more gold",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Goldsmith_banker",
+     "note": "Mid-1600s, about 4 to 6 percent a year. Wikipedia: 'started paying interest on deposits so they could loan out increasing quantities of gold'."
+    }
+   ]
+  },
+  "9ecde499d9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Curtis Roberts, servant of Condy Raguet in Philadelphia, was the first depositor, with five dollars",
+     "result": "ok",
+     "source": "https://bankingjournal.aba.com/2016/08/where-habits-of-economy-were-shaped/",
+     "note": "Also https://en.wikipedia.org/wiki/Philadelphia_Savings_Fund_Society"
+    },
+    {
+     "claim": "December 1816: open for business on December 2, 1816 (a Monday, worked out in Python, so it fits the deposit day)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philadelphia_Savings_Fund_Society",
+     "note": ""
+    },
+    {
+     "claim": "Key: deposits taken on Mondays, withdrawals paid on Thursdays; the three other pairings are false",
+     "result": "ok",
+     "source": "https://bankingjournal.aba.com/2016/08/where-habits-of-economy-were-shaped/",
+     "note": "'deposits being accepted on Mondays and withdrawals being paid out on Thursdays'. Wikipedia agrees ('at first')."
+    },
+    {
+     "claim": "Most banks of the time did not want such small sums",
+     "result": "ok",
+     "source": "https://bankingjournal.aba.com/2016/08/where-habits-of-economy-were-shaped/",
+     "note": "'commercial banks were uninterested in these small but meaningful sums'."
+    },
+    {
+     "claim": "Context: few safe places for a servant or worker to keep a few dollars before savings banks",
+     "result": "ok",
+     "source": "https://bankingjournal.aba.com/2016/08/where-habits-of-economy-were-shaped/",
+     "note": "'few people had a safe place to store money'."
+    },
+    {
+     "claim": "Context: deposit = money put in; withdrawal = money taken out",
+     "result": "ok",
+     "source": "https://www.fdic.gov/consumer-resource-center/chapter-1-what-bank",
+     "note": ""
+    }
+   ]
+  },
+  "ed90c979c2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: with no gap between what borrowers pay and what savers get, the bank has nothing for wages and rent",
+     "result": "ok",
+     "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/banks",
+     "note": "The spread is a bank's main income; the stem shuts out any other."
+    },
+    {
+     "claim": "Wrong: 'The bank would earn the same, since borrowers still pay seven' is wrong in the stem's situation",
+     "result": "uncertain",
+     "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/banks",
+     "note": "True on one plain reading. The stem itself uses 'earns money' for what the bank TAKES IN ('It earns money in no other way', of the seven dollars). In that sense the bank does earn the same: borrowers still pay seven. It is wrong only if 'earn' means what is left over. Fix: 'The bank would have as much left as before, since borrowers still pay seven'."
+    },
+    {
+     "claim": "Wrong: 'The bank could earn more, since more people would save there' is wrong in the stem's situation",
+     "result": "uncertain",
+     "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/banks",
+     "note": "The same double meaning: with more savers and more loans at seven, the bank would take in more, though it would keep nothing. Fix: 'The bank could keep more for itself, since more people would save there'. (Or change the stem to 'It has no other income'; then 'earn' in the choices means profit more plainly, but the choice fix is surer.)"
+    },
+    {
+     "claim": "Wrong: the bank could pay its workers and rent out of the savings",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/69/252",
+     "note": "Wrong at this grade: the money is owed back in full, so a bank that spent it would soon owe more than it has. (In law the deposited money does become the bank's own and leaves it a debt, so 'may not live on the savings' is a simplification, not a rule in those words.)"
+    },
+    {
+     "claim": "Context: out of the gap come wages, building and unpaid loans; what is left is profit",
+     "result": "ok",
+     "source": "https://www.bankrate.com/banking/what-banks-do-with-deposits",
+     "note": "Banks have fees as well (IMF); 'earns its living from the gap' is true of the main income."
+    }
+   ]
+  },
+  "ff477e2270": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with few borrowers and a flood of savings, a bank pays savers less",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2021/august/banks-navigate-surging-deposits-tepid-loan-activity",
+     "note": "2020 to 2021: deposits rose over 20 percent in 2020, loan demand did not keep up, and banks answered with 'paying near zero on deposits'. The Federal Reserve's own low rate worked the same way; the stem names no year, so nothing false is said."
+    },
+    {
+     "claim": "Wrong: more, since the safe is fuller",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2021/august/banks-navigate-surging-deposits-tepid-loan-activity",
+     "note": "False: spare deposits are a burden to the bank, which pays less for them."
+    },
+    {
+     "claim": "Wrong: more, so that no saver will leave",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2021/august/banks-navigate-surging-deposits-tepid-loan-activity",
+     "note": "A bank does fear to pay far less than its rivals, but this one has more than it can lend; 'likely' in the stem carries it."
+    },
+    {
+     "claim": "Wrong: the same as before",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2021/august/banks-navigate-surging-deposits-tepid-loan-activity",
+     "note": "False: deposit rates move with what the bank can earn."
+    },
+    {
+     "claim": "Context: money in the safe earns nothing for the bank; interest to savers comes out of borrowers' interest",
+     "result": "ok",
+     "source": "https://www.bankrate.com/banking/what-banks-do-with-deposits",
+     "note": "True of cash in a safe. (A real bank can place spare money in bonds or at the Federal Reserve for some interest; the context speaks only of the safe.)"
+    }
+   ]
+  },
+  "5adb7253a3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A. P. Giannini opened a bank in San Francisco in 1904 (Bank of Italy, October 17, 1904)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amadeo_Giannini",
+     "note": ""
+    },
+    {
+     "claim": "He talked his neighbors into bringing him the savings kept under the mattress",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/decent-man-who-built-bank-america",
+     "note": "'persuaded them to move their small savings from the mattress to his bank'; the ABA Banking Journal says the same."
+    },
+    {
+     "claim": "He paid them interest",
+     "result": "ok",
+     "source": "https://occ.gov/about/who-we-are/history/history-of-the-occ/1866-1913/1866-1913-bank-of-america.html",
+     "note": "'persuading his neighbors ... to deposit their money in his bank-and earn interest'."
+    },
+    {
+     "claim": "He lent most of the money out and kept the rest at hand",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/decent-man-who-built-bank-america",
+     "note": "End of 1905: loans $883,522, deposits $703,024. With the owners' capital, a small part was left as cash (Grokipedia: about $80,000 carried out in 1906)."
+    },
+    {
+     "claim": "After the earthquake and fire of 1906 he lent to people who wanted to rebuild, and chose the borrowers himself",
+     "result": "ok",
+     "source": "https://occ.gov/about/who-we-are/history/history-of-the-occ/1866-1913/1866-1913-bank-of-america.html",
+     "note": "Also https://en.wikipedia.org/wiki/Amadeo_Giannini and encyclopedia.com; PBS: he judged people 'by their characters'."
+    },
+    {
+     "claim": "Key: in place of his money the saver has the bank's promise to pay when he asks",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/69/252",
+     "note": "U.S. Supreme Court, Marine Bank v. Fulton Bank (1864): the banker, for the use of the money, 'agrees to refund the same amount, or any part thereof, on demand'. Savings accounts often let the bank ask for some days' notice, a right rarely used; the key holds."
+    },
+    {
+     "claim": "Wrong: the borrower's promise / a share in the house / nothing until the borrower pays",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/69/252",
+     "note": "All false: the bank is the saver's debtor, and the borrower owes the bank."
+    },
+    {
+     "claim": "Context: Giannini said later that every one of those loans was repaid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amadeo_Giannini",
+     "note": "It is his own recollection, and the context says so ('said later'). One late article gives 96 percent for his unsecured loans up to 1930, a different count."
+    }
+   ]
+  },
+  "3499744e54": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A woman in Tel Aviv said in June 2009 that she bought her mother a new mattress as a surprise and threw out the old one, with the savings in it",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/news/amp/wbna31203790",
+     "note": "NBC gives the savings as the mother's, RTE and the Irish Times as her own; the stem rightly does not say. Police had no report; 'said' is right."
+    },
+    {
+     "claim": "'Nearly a million dollars'",
+     "result": "ok",
+     "source": "https://www.rte.ie/news/2009/0611/118327-israel",
+     "note": "Reports say '$1 million', 'about $1 million' and 'nearly $1 million', in dollars and shekels."
+    },
+    {
+     "claim": "Searches of three garbage dumps found nothing",
+     "result": "ok",
+     "source": "https://www.rte.ie/news/2009/0611/118327-israel",
+     "note": "NBC also says three landfill sites. No later report of a find was seen."
+    },
+    {
+     "claim": "Key: the savings would be safe, since the bank keeps its own record",
+     "result": "ok",
+     "source": "https://www.fdic.gov/consumer-resource-center/chapter-1-what-bank",
+     "note": "Money in a bank is protected from being misplaced or taken; the account is a debt on the bank's books, whatever paper the customer holds."
+    },
+    {
+     "claim": "Wrong: safe because each saver's bills are set aside",
+     "result": "ok",
+     "source": "https://www.bankrate.com/banking/what-banks-do-with-deposits",
+     "note": "False: 'only a small portion of your deposits at a bank are actually held as cash'."
+    },
+    {
+     "claim": "Wrong: lost, since the letter was the only proof / lost, since the finder could take them",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/69/252",
+     "note": "False: the bank owes the depositor and not whoever holds a letter; it asks for proof of who he is."
+    }
+   ]
+  },
+  "20d96d406c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "McArthur Wheeler and a partner (Clifton Earl Johnson) robbed a bank near Pittsburgh in January 1995 (Mellon Bank, Swissvale, January 6)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1995_Greater_Pittsburgh_bank_robberies",
+     "note": "They robbed a second bank the same day; the stem need not say so."
+    },
+    {
+     "claim": "Lemon juice on their faces to hide them from cameras; no masks; the cameras saw them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1995_Greater_Pittsburgh_bank_robberies",
+     "note": "Also https://officer.com/investigations/article/55252442/how-to-catch-a-criminal-when-life-gives-you-lemons"
+    },
+    {
+     "claim": "Both went to prison",
+     "result": "ok",
+     "source": "https://officer.com/investigations/article/55252442/how-to-catch-a-criminal-when-life-gives-you-lemons",
+     "note": "Johnson 5 years, Wheeler about 24."
+    },
+    {
+     "claim": "They had taken about $5,000",
+     "result": "ok",
+     "source": "https://officer.com/investigations/article/55252442/how-to-catch-a-criminal-when-life-gives-you-lemons",
+     "note": "'around $5,000'; Wikipedia gives $5,200."
+    },
+    {
+     "claim": "Key: she still has $200, since the loss is the bank's",
+     "result": "ok",
+     "source": "https://www.bankrate.com/banking/what-happens-to-my-money-if-my-bank-is-robbed/",
+     "note": "Bankrate's article, as given in a search extract (the page itself did not open to it): a robbery 'would result in a loss for the bank', and a loss for its customers is unlikely. The law underneath is plain: the money joins the bank's general fund and the bank owes the saver a sum, not the same bills (https://www.law.cornell.edu/supremecourt/text/69/252)."
+    },
+    {
+     "claim": "Wrong: robbers had to pay her back / nothing, her bills are gone / all savers share the loss",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/69/252",
+     "note": "All false: the bank is her debtor for the full sum. Any repayment ordered by a court goes to the bank."
+    },
+    {
+     "claim": "Context: banks buy insurance against robbers and fires",
+     "result": "ok",
+     "source": "https://corporate.findlaw.com/litigation-disputes/insured-or-not-insured.html",
+     "note": "The banker's blanket bond: 'fire, flood, earthquake, robbery' and more."
+    }
+   ]
+  },
+  "f80dd9b734": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a savings bank would have paid him for leaving it there",
+     "result": "ok",
+     "source": "https://www.nasdaq.com/articles/history-of-savings-account-interest-rates",
+     "note": "Even in the leanest years the average savings account paid something (0.06 percent a year, 2013 to 2017, by a search extract of this page): about $6 on $1,000 in ten years; at half a percent about $51 (Python)."
+    },
+    {
+     "claim": "Wrong: 'Yes, since he has every dollar that he put in' / 'Yes, since the bank would have given him back the same thousand'",
+     "result": "ok",
+     "source": "https://www.bankrate.com/banking/what-banks-do-with-deposits",
+     "note": "Both false: the interest is missing."
+    },
+    {
+     "claim": "Wrong: 'No, since shops do not take bills that are so old'",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/faqs/currency_12768.htm",
+     "note": "False: 'All U.S. currency remains legal tender, regardless of when it was issued'."
+    },
+    {
+     "claim": "Context: 'His old bills are still good in any shop'",
+     "result": "error",
+     "source": "https://www.federalreserve.gov/faqs/currency_12772.htm",
+     "note": "Small, in the context only; the key stands. The bills' age does not matter, but 'any shop' is not true: 'There is no federal statute mandating that a private business, a person, or an organization must accept currency or coins', and some shops take only cards. Fix: 'His old bills are still good money.'"
+    },
+    {
+     "claim": "Context: ten years of interest, paid because the bank would have lent the money out",
+     "result": "ok",
+     "source": "https://www.bankrate.com/banking/what-banks-do-with-deposits",
+     "note": ""
+    }
+   ]
+  },
+  "90777dc7d4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Banks may charge a monthly fee when the balance is under a minimum, and must tell the customer of it at the start",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/why-am-i-being-charged-a-monthly-maintenance-fee-for-my-bank-or-credit-union-account-en-2151/",
+     "note": "'must tell you up front what the fees are and how you can avoid paying them'."
+    },
+    {
+     "claim": "The rule and the $5 fee are true to life",
+     "result": "ok",
+     "source": "https://mybanktracker.com/savings/faq/savings-account-fees-275854",
+     "note": "Listed there: Chase $5 under $300, Citizens $4.99 under $200. The stem's sums are made up and name no bank."
+    },
+    {
+     "claim": "Key: taken month after month while she stays below $100",
+     "result": "ok",
+     "source": "https://mybanktracker.com/savings/faq/savings-account-fees-275854",
+     "note": "'This fee is charged every single month'."
+    },
+    {
+     "claim": "Wrong: once for one withdrawal / until it has made up the $10 / once, then the account is closed and the rest kept",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/why-am-i-being-charged-a-monthly-maintenance-fee-for-my-bank-or-credit-union-account-en-2151/",
+     "note": "None follows from the rule in the stem; a bank may not keep the balance."
+    },
+    {
+     "claim": "The interest on it is only a few cents a month",
+     "result": "ok",
+     "source": "https://www.fdic.gov/resources/bankers/national-rates/2023-02-21.html",
+     "note": "FDIC national rate for savings, February 2023: 0.35 percent a year. $90 then earns about 2.6 cents a month (Python)."
+    },
+    {
+     "claim": "Context: after a year most of her savings would be gone",
+     "result": "ok",
+     "source": "https://mybanktracker.com/savings/faq/savings-account-fees-275854",
+     "note": "$90 less twelve fees of $5, with interest, is $30.29 (Python): two thirds gone."
+    },
+    {
+     "claim": "Context: many banks have accounts that charge none",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/why-am-i-being-charged-a-monthly-maintenance-fee-for-my-bank-or-credit-union-account-en-2151/",
+     "note": "CFPB advises changing to a bank with 'a low maintenance fee or no fee'; Ally, Capital One, Discover and others list none. (The fact sheet's 'a third of savings accounts charge a fee' was not borne out by its own source, where 13 of 15 listed accounts do; no question uses it, and the card should not.)"
+    }
+   ]
+  },
+  "47ffbc05a7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a bank can stop a card without the PIN",
+     "result": "ok",
+     "source": "https://www.firstmid.com/articles/your-bank-will-never-ask-you-this",
+     "note": "A real fraud team 'uses information they already have' and 'may lock or restrict your card for protection'."
+    },
+    {
+     "claim": "A bank never asks anyone to tell it a PIN",
+     "result": "ok",
+     "source": "https://www.firstmid.com/articles/your-bank-will-never-ask-you-this",
+     "note": "'Never asks for passwords, PINs, or one-time verification codes'; the American Bankers Association's campaign says the same of calls. ('Tell' is the right word: a customer does key a PIN into a machine, and may into a bank's own line that the customer has called.)"
+    },
+    {
+     "claim": "Wrong: 'Nothing, since no thief can shop without it'",
+     "result": "ok",
+     "source": "https://www.consumer-action.org/english/articles/understanding_debit_cards",
+     "note": "False: card details can be used online 'without a signature or PIN'."
+    },
+    {
+     "claim": "Wrong: to be sure of the owner / to be sure of the right card",
+     "result": "ok",
+     "source": "https://www.firstmid.com/articles/your-bank-will-never-ask-you-this",
+     "note": "False: the bank checks the customer by what it already holds, and it has the card number."
+    },
+    {
+     "claim": "The bank's name can show on the phone when a cheat calls",
+     "result": "ok",
+     "source": "https://krebsonsecurity.com/2018/10/voice-phishing-scams-are-getting-more-clever/",
+     "note": "Callers 'spoof' the caller ID; AARP says that even the bank's name can be shown."
+    },
+    {
+     "claim": "Context: with the PIN a thief could take her money out",
+     "result": "ok",
+     "source": "https://krebsonsecurity.com/2018/10/voice-phishing-scams-are-getting-more-clever/",
+     "note": "Reported cases: a false bank caller got the PIN, and cash was then drawn at a machine with a copied card. The thief needs card details too, and in the stem he has the number."
+    },
+    {
+     "claim": "Banks do call people about their cards",
+     "result": "ok",
+     "source": "https://www.firstmid.com/articles/your-bank-will-never-ask-you-this",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two small repairs. (1) Question 3: 'earn' means income in the stem and profit in two wrong choices, so both can be read as true; reword the two choices. (2) Question 8's context: 'good in any shop' is too much; 'still good money'. The four true stories (Curtis Roberts, Giannini, the Tel Aviv mattress, the lemon juice robbers) all hold as written. For the card: do not use the fact sheet's F28 (a third of savings accounts charge a fee), which its source did not show."
+}

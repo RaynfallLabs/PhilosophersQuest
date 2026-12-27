@@ -1,0 +1,122 @@
+{
+ "unit": "builders-who-started-small",
+ "questions": {
+  "879909f5e7": {
+   "verdict": "pass",
+   "why": "Old problem fixed: Denver's lesson is told, and only the first failure came before it. Dates, Denver, New York and the relatives agree with the Hershey archives.",
+   "mend": [],
+   "sources": [
+    "https://hersheyarchives.org/encyclopedia/hershey-milton-s/"
+   ]
+  },
+  "e6eea6ce08": {
+   "verdict": "pass",
+   "why": "Old error fixed: 'a great many', not 'most'. Agents were paid by commission; each wrong choice is the cook's trouble.",
+   "mend": [],
+   "sources": [
+    "https://www.womenshistory.org/education-resources/biographies/madam-cj-walker",
+    "https://www.pbs.org/wnet/african-americans-many-rivers-to-cross/history/100-amazing-facts/madam-walker-the-first-black-american-woman-to-be-a-self-made-millionaire"
+   ]
+  },
+  "833da09bb9": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the dime ice cream and its bad sales are in the stem, which shuts out free time. The doubled sales and the nickel are the company's own words in the National Archives' article.",
+   "mend": [],
+   "sources": [
+    "https://www.archives.gov/publications/prologue/2005/spring/popsicle"
+   ]
+  },
+  "76b43f523f": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the rule is told and the reason for buying again is asked. Easy, but fair for this grade; the 1955 system, the growing sales and the end of wooden toys in 1960 are right.",
+   "mend": [],
+   "sources": [
+    "https://www.lego.com/en-us/history/articles/lego-system-in-play",
+    "https://en.wikipedia.org/wiki/History_of_Lego"
+   ]
+  },
+  "f41d7be525": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the two-by-two leaves one answer, and the sales figure is right. Small point: caramels had already made him rich ($1 million in 1900, and the unit's own first question says so), so the bar made him a fortune, not rich for the first time.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "make him rich?",
+     "new": "make him a fortune?"
+    }
+   ],
+   "sources": [
+    "https://hersheyarchives.org/encyclopedia/hershey-milton-s/",
+    "https://hersheyarchives.org/encyclopedia/origins-of-hersheys-milk-chocolate/",
+    "http://www.fundinguniverse.com/company-histories/hershey-foods-corporation-history/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "make him rich?",
+     "new": "make him a fortune?"
+    }
+   ],
+   "was": "9a202d3ab4"
+  },
+  "b58e03b6d9": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the stem no longer says the key, and the journals, the door sellers and the factories shut out the other three. Small point: 'they' stands two sentences after the companies and could be read as the journals too.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "they had all missed?",
+     "new": "those companies had missed?"
+    }
+   ],
+   "sources": [
+    "https://www.pbs.org/wnet/african-americans-many-rivers-to-cross/history/100-amazing-facts/madam-walker-the-first-black-american-woman-to-be-a-self-made-millionaire",
+    "https://www.biography.com/news/madam-cj-walker-invent-hair-care-products",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/avon-products-inc"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "they had all missed?",
+     "new": "those companies had missed?"
+    }
+   ],
+   "was": "1b625cab21"
+  },
+  "8cef1cac22": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the unplanned use is now what is asked, and both prices and the equal cans are sourced. The scene reader's thin spot (why not buy the 34-cent can?) is closed by the soap that was taken out, which three sources tell.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "A can of the cleaner still cost",
+     "new": "A can of cleaner still cost"
+    },
+    {
+     "where": "question",
+     "old": "held just as much, of nearly the same dough, and sold",
+     "new": "held as much of that dough, with no soap in it, and sold"
+    }
+   ],
+   "sources": [
+    "https://www.todayifoundout.com/?p=5961",
+    "https://www.grunge.com/788363/what-happened-to-play-doh",
+    "https://www.aol.com/articles/happy-accident-turned-failed-wallpaper-175353713.html",
+    "https://grokipedia.com/page/Play-Doh"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "A can of the cleaner still cost",
+     "new": "A can of cleaner still cost"
+    },
+    {
+     "where": "question",
+     "old": "held just as much, of nearly the same dough, and sold",
+     "new": "held as much of that dough, with no soap in it, and sold"
+    }
+   ],
+   "was": "b9e4327297"
+  }
+ }
+}
