@@ -7,12 +7,15 @@
     py -m bankbuild.economics_refresh.status --next-batch    # the next free card batch number
 
 A unit's steps, read from its files (a step in flight is not "ready"):
-  research   no draft.json yet                       one agent a unit
-  judge      draft.json, no judge.json               one agent for up to 3 units
-  factcheck  draft.json, no factcheck.json           one agent a unit
-  revise     judge.json and factcheck.json, no final.json      up to 3 units
-  recheck    final.json changed questions, no recheck.json      up to 3 units
-  finalize   final.json (+ recheck.json when anything changed), not yet finalized (lead's script)
+  research   no draft.json yet                                    one agent a unit
+  scene      draft.json, stems not read by a scene reader         up to 4 units
+  judge      every stem read, no judge.json                       up to 3 units
+  factcheck  draft.json, no factcheck.json                        up to 2 units
+  revise     judge.json and factcheck.json, no final.json         up to 3 units
+  reread     final.json holds stems or choices no reader has read up to 5 units
+  repair     the reading found a gap, and no repair yet           up to 6 units
+  recheck    final.json changed questions, no recheck.json        up to 3 units
+  finalize   final.json (+ recheck.json when anything changed)    (lead's script)
   card       finalized, no card batch yet            up to 3 units (lead makes the packet)
   reader     card batch written and gated, not scored           up to 6 units (2 batches)
   save       scored, no card.json                    (lead's script)
@@ -25,12 +28,12 @@ from __future__ import annotations
 import re
 import sys
 
-from bankbuild.cards.common import batch_path
+from bankbuild.cards.common import batch_path, stem_hash
 from bankbuild.economics_refresh.common import HERE, ROOT, SUBJECT, UNITS_DIR, load_units, read_json, state, write_json
 
 INFLIGHT = HERE / '_inflight.json'
 STANCE_LAST: tuple[str, ...] = ()
-STEPS = ('research', 'judge', 'factcheck', 'revise', 'recheck', 'finalize', 'card', 'reader', 'save', 'done')
+STEPS = ('research', 'scene', 'judge', 'factcheck', 'revise', 'reread', 'repair', 'recheck', 'finalize', 'card', 'reader', 'save', 'done')
 
 
 def is_stance(u: dict) -> bool:
@@ -57,25 +60,30 @@ def busy() -> dict[tuple[str, str], str]:
 
 
 def needs(uid: str) -> set[str]:
-    """Every step this unit is ready for now (judge and factcheck run side by side)."""
+    """Every step this unit is ready for now (the web fact-check runs beside the reader and the judge)."""
     d = UNITS_DIR / uid
     st = state(uid)
     if (d / 'card.json').exists():
         return {'done'}
     if not (d / 'draft.json').exists():
         return {'research'}
-    out = set()
-    has_j, has_f = (d / 'judge.json').exists(), (d / 'factcheck.json').exists()
-    if not has_j:
-        out.add('judge')
-    if not has_f:
-        out.add('factcheck')
-    if out:
-        return out
+    from bankbuild.economics_refresh.scene import unread
+    seen = read_json(d / 'scene.json', {}) or {}
     final = read_json(d / 'final.json')
     if not final:
-        return {'revise'}
+        out = set()
+        if any(unread(q, seen) for q in (read_json(d / 'draft.json') or {}).get('questions') or []):
+            out.add('scene')
+        elif not (d / 'judge.json').exists():
+            out.add('judge')
+        if not (d / 'factcheck.json').exists():
+            out.add('factcheck')
+        return out or {'revise'}
     if 'rechecked' not in st:
+        if any(unread(q, seen) for q in final['questions']):
+            return {'reread'}
+        if 'repaired' not in st and any(seen[stem_hash(q['question'])]['verdict'] == 'gap' for q in final['questions']):
+            return {'repair'}
         changed = set(final.get('revised') or {}) | set(final.get('added') or {})
         if changed and not (d / 'recheck.json').exists():
             return {'recheck'}

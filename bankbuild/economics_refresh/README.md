@@ -5,10 +5,10 @@ history: a new economics bank where each tier is a school grade (T1 = 5th grade 
 9th), to replace the 2,294-question ladder bank of 345 topics. The template is
 `bankbuild/PIPELINE.md` 17 to 17.4; the scripts are forked from `bankbuild/history_refresh/`.
 
-**STATUS: PILOT.** The plan is `ECONOMICS_REFRESH_PLAN_2026_12_25.md` (root). Brandon
-answered its five questions on 2026-12-25 (`config.json` `rulings`). Five pilot units, one a
-grade, are built. He sent the first edition back for want of context, and all 50 questions were
-written again (`ECONOMICS_REFRESH_REVIEW_V2_STOP_FOR_BRANDON_2026_12_25.md`). The full build waits for his answers.
+**STATUS: FULL BUILD** (since 2026-12-27). The plan is `ECONOMICS_REFRESH_PLAN_2026_12_25.md` (root); Brandon
+answered it the same day (`config.json` `rulings`). Of the pilot (five units, one a grade) he sent the
+first edition back for want of context, and all 50 questions were written again
+(`ECONOMICS_REFRESH_REVIEW_V2_STOP_FOR_BRANDON_2026_12_25.md`); on 2026-12-27 he said "Build them".
 
 ## What is different from history
 - **Units are ideas, stories, tools or thinkers**, each in one of six strands.
@@ -31,8 +31,9 @@ rests on), `units.json` and `unit_list.md` (127 units), `units/<id>/`, `specs/`,
 map and the units, `config_build.py` the config, `lead.py` runs the loop).
 
 ## One unit, start to finish
-Research and author, gates, scene reader, judge, web fact-check, one revision, a fresh re-check,
-finalize, card, cold reader, audit: `specs/LEAD.md` is the runbook.
+Research and author, gates, scene reader, judge, web fact-check, one revision, a second scene
+reading, a repair of what he could not follow (`specs/REPAIR.md`, `repair.py`), a fresh re-check,
+finalize, card, cold reader, audit: `specs/LEAD.md` is the runbook, `status.py` the board.
 
 ## Rules for every agent
 At most 3 at once (across every session on the machine), all Opus, none

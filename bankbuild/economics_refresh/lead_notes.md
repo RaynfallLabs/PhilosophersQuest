@@ -4,6 +4,31 @@ Cross-unit rulings to pass into later briefs, so two units never key the same
 fact, and no unit keys a fact another bank already keys. These override any
 older not_here line in units.json.
 
+## Brandon says go (2026-12-27): "Build them"
+He read the second edition of the pilot and gave the go-ahead for the other 122 units "to this
+standard". He raised no objection to the few words on what a policy was for, to the unit list or to the
+four thinly sourced pilot questions (Fresno, the ticket bids, the gas line sitter, Brooklyn's
+beef), so all three stand as they are. The first edition's judge findings and the scene
+reader's are built into the specs: the whole scene comes first.
+
+## What each writer must not key, because a neighbor has it (2026-12-27)
+- Osceola McCarty: `saving-up` (T1). Ronald Read: `a-budget` (T3). Grace Groner: `investing-for-a-lifetime` (T5).
+- Mark Twain's debts paid: `borrowing-and-paying-back` (T1); his partnership, if at all, `who-owns-a-company` (T4).
+- The pin factory: its numbers and why it works, T1 `many-hands-one-pin`; Smith's three causes, the boy and
+  the string, the porter, T3 `adam-smiths-big-book`.
+- Smith's Scottish wine: T2 `why-nations-trade`. The butcher and the invisible hand: T2 `meet-adam-smith`.
+- Yap, cowries, cigarettes in the camp: T2 `strange-moneys`. The camp's trading priest: T3 `the-middleman`.
+- Isaac Newton at the Mint: T2 `the-first-coins`; Newton and the South Sea: T4 `bubbles`.
+- J. C. Penney: T3 `sales-coupons-and-tricks`. New Coke: T2 `free-enterprise`. Kodak: T3 `new-things-push-out-old`.
+- The Trabant: T5 `why-planned-economies-failed`, never T2 `two-koreas-two-germanys`. "Rewarded for the number
+  made" is the pilot's shoe question: no other unit keys that reason.
+- Erhard's free prices: T5 `how-countries-got-rich`. Venezuela's shelves: T3 pilot; its money: T3
+  `the-great-money-disasters`; its fall: T5 `how-countries-got-rich`.
+- John Law: his story, T4 `bubbles`; Cantillon, who saw through him: T5 `how-new-money-is-made`.
+- Milton Friedman's spoons: T4 `no-free-lunch`; his pencil: T3 `i-pencil`; withholding: T4 `your-first-paycheck`.
+- Margin, options, short selling, day trading, GameStop: T5 `playing-with-fire`, never `investing-for-a-lifetime`.
+- One share price story each: Enron's workers, T4 `stocks-and-bonds`; Enron's short seller, T5 `playing-with-fire`.
+
 ## Brandon's rulings (2026-12-25; the full text is in config.json `rulings`)
 - The goal: basic financial literacy and the core concepts of economics.
 - Every financial tool is taught three ways: what it is, how it is used, how it is

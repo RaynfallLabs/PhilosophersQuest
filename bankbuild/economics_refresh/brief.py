@@ -5,6 +5,7 @@
     py -m bankbuild.economics_refresh.brief factcheck <id>
     py -m bankbuild.economics_refresh.brief revise <id,id,...>
     py -m bankbuild.economics_refresh.brief recheck <id,id,...>
+    py -m bankbuild.economics_refresh.brief repair <id,id,...>
     py -m bankbuild.economics_refresh.brief card <batch>
     py -m bankbuild.economics_refresh.brief reader <batch,batch,...>
 
@@ -188,6 +189,25 @@ def main() -> None:
         if step == 'revise':
             lines.append('Gate the finals with `py -m bankbuild.economics_refresh.gates --kind final '
                          + ' '.join(ids) + '` as the spec says.')
+    elif step == 'repair':
+        from bankbuild.cards.common import stem_hash
+        from bankbuild.economics_refresh.common import UNITS_DIR, read_json
+        lines += ['You repair the questions of the rebuilt economics quiz bank whose stems a reader could not follow.', '',
+                  'Follow `bankbuild/economics_refresh/specs/REPAIR.md` exactly: read it first, then the files it names.', '',
+                  '## Your questions']
+        for uid in arg.split(','):
+            u = by_id[uid]
+            seen = read_json(UNITS_DIR / uid / 'scene.json', {}) or {}
+            lines += ['', f"### `{uid}`: {u['title']} (T{u['tier']}, {u['grade']}th grade)"]
+            for q in unit_questions(uid, ('final',))[1]:
+                h = stem_hash(q['question'])
+                v = seen.get(h) or {}
+                if v.get('verdict') not in ('gap', 'thin'):
+                    continue
+                lines += ['', f"**{h}: {v['verdict'].upper()}**", q['question'], *(f'- {c}' for c in q['choices']),
+                          f"KEY: {q['answer']}", f"CONTEXT: {q['context']}",
+                          f"The reader had to guess: {v.get('guessed')}", f"It could also be: {v.get('could_be')}",
+                          f"He was left asking: {v.get('left_asking')}", f"He needs: {v.get('needs')}"]
     elif step == 'card':
         b = int(arg)
         lines += ['You write the teaching cards for one batch of the rebuilt economics quiz bank.', '',

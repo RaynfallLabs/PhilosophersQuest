@@ -87,6 +87,12 @@ Write each stem for a sharp kid who has never met any of it and will not fill a 
 - NOT A GUESS AT A FACT. Where the key is a fact that nobody could reason to (twice as high
   or three times; which small business was spared), tell the fact and ask what it shows.
 Hiding what the reader needs is not difficulty. The difficulty is in the idea.
+Before you write a stem, read all ten stems of the finished pilot unit of your tier: they are the
+bar, and it was reached only after readers had sent back a third of them. What those readers asked
+most: "Was he allowed to?" "Who made that rule, and why?" "Could they not just buy it somewhere
+else?" "Did they have the money?" "Was it like that before?" "What is a bond?" "The same as
+what?" "Why did nobody stop him?" A scene reader who has no key reads your stems next. Each one
+where he can picture another scene comes back.
 
 **The tier is the grade's subject matter** (config `tiers`). Clear to that student
 the first time: plain American words ("costly", not "dear"), one thing asked, one right answer. The limit on

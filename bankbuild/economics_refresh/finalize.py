@@ -3,8 +3,9 @@
     py -m bankbuild.economics_refresh.finalize <unit> [<unit> ...]
 
 Every question the reviser changed or added must have a re-check verdict.
-A `fail` (or a missing verdict) moves the question to `dropped`, so a unit
-leaves the revision round with only questions that passed every stage.
+A `fail` (or a missing verdict) moves the question to `dropped`, and so does a scene
+reader's `gap` that the repair did not close, so a unit leaves the revision round with
+only questions that passed every stage.
 """
 from __future__ import annotations
 
@@ -21,9 +22,13 @@ def finalize(uid: str) -> str:
         return f'{uid}: no final.json'
     changed = set(final.get('revised') or {}) | set(final.get('added') or {})
     recheck = (read_json(d / 'recheck.json', {}) or {}).get('questions', {})
+    scene = read_json(d / 'scene.json', {}) or {}
     keep, dropped = [], list(final.get('dropped') or [])
     for q in final['questions']:
         h = stem_hash(q['question'])
+        if (scene.get(h) or {}).get('verdict') == 'gap':
+            dropped.append({'old_hash': h, 'question': q['question'], 'why': f"a gap in the scene: {scene[h].get('needs')}"})
+            continue
         if h in changed:
             v = recheck.get(h)
             if not v or v.get('verdict') != 'pass':
