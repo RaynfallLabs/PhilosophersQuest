@@ -1,40 +1,4 @@
 {
- "3e00b1776c": {
-  "first": {
-   "question": "Harriet Robinson went to work in the Lowell mills when she was about ten. Most of the mill girls came from farms, and the mills paid them about twice what a housemaid earned. She wrote a book about those years long afterward. One use for the wages, she said, was \"the dominant thought\" in the minds of a great many of the girls. What was it?",
-   "answer": "College for a brother or a son",
-   "choices": [
-    "Schooling for themselves",
-    "A farm out West for the family",
-    "College for a brother or a son",
-    "A shop of their own"
-   ],
-   "context": "\"To make a gentleman of a brother or a son, to give him a college education,\" she wrote, was what a great many had in mind. She had known more than one who gave a brother every cent of her wages, month after month. Others paid off the debt on the family's farm or kept a widowed mother."
-  },
-  "first_hash": "873142ec9a",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "873142ec9a",
-    "was": {
-     "question": "Harriet Robinson went to work in the Lowell mills when she was about ten. Most of the mill girls came from farms, and the mills paid them about twice what a housemaid earned. She wrote a book about those years long afterward. One use for the wages, she said, was \"the dominant thought\" in the minds of a great many of the girls. What was it?",
-     "answer": "College for a brother or a son",
-     "choices": [
-      "Schooling for themselves",
-      "A farm out West for the family",
-      "College for a brother or a son",
-      "A shop of their own"
-     ],
-     "context": "\"To make a gentleman of a brother or a son, to give him a college education,\" she wrote, was what a great many had in mind. She had known more than one who gave a brother every cent of her wages, month after month. Others paid off the debt on the family's farm or kept a widowed mother."
-    },
-    "why": "Nothing in the stem pointed to the key, and Lowell had no place or time. It now gives both, tells what the girls wanted (a brother made a gentleman) in Robinson's own words, and asks how; a shop, a farm and a post in the mill are live answers to that."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four choices fit and nothing points to the answer; the stem does not say where or when Lowell was either. Say that this was Massachusetts in the 1830s, that no college there took women, and that the girls' families hoped to make one of their own a gentleman; and explain 'a son' (some of the workers were widows) or drop it."
-  }
- },
  "305d5a1cdb": {
   "first": {
    "question": "DeWitt Clinton's plan for the Erie Canal was laughed at as Clinton's Ditch. The government in Washington would not pay for it, so the state of New York borrowed. Gangs of men dug it by hand from 1817 to 1825, across New York from the Hudson River to Lake Erie, and a ton of freight that had cost about $100 to send from Buffalo to New York City went for about $10. In 1821 the state owed almost 30 percent of its canal loans to one bank in New York City. Whose money had that bank lent?",
@@ -105,6 +69,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Massachusetts law let its officials send foreigners who lived on public charity back across the ocean. As it stands, a mill, a farm in the West or giving the baby away all fit 1855 as well."
+  }
+ },
+ "3ac2541c9c": {
+  "first": {
+   "question": "Harriet Robinson went to work in the Lowell mills when she was about ten. Most of the mill girls came from farms, and the mills paid them about twice what a housemaid earned. She wrote a book about those years long afterward. One use for the wages, she said, was \"the dominant thought\" in the minds of a great many of the girls. What was it?",
+   "answer": "College for a brother or a son",
+   "choices": [
+    "Schooling for themselves",
+    "A farm out West for the family",
+    "College for a brother or a son",
+    "A shop of their own"
+   ],
+   "context": "\"To make a gentleman of a brother or a son, to give him a college education,\" she wrote, was what a great many had in mind. She had known more than one who gave a brother every cent of her wages, month after month. Others paid off the debt on the family's farm or kept a widowed mother."
+  },
+  "first_hash": "873142ec9a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "873142ec9a",
+    "was": {
+     "question": "Harriet Robinson went to work in the Lowell mills when she was about ten. Most of the mill girls came from farms, and the mills paid them about twice what a housemaid earned. She wrote a book about those years long afterward. One use for the wages, she said, was \"the dominant thought\" in the minds of a great many of the girls. What was it?",
+     "answer": "College for a brother or a son",
+     "choices": [
+      "Schooling for themselves",
+      "A farm out West for the family",
+      "College for a brother or a son",
+      "A shop of their own"
+     ],
+     "context": "\"To make a gentleman of a brother or a son, to give him a college education,\" she wrote, was what a great many had in mind. She had known more than one who gave a brother every cent of her wages, month after month. Others paid off the debt on the family's farm or kept a widowed mother."
+    },
+    "why": "Nothing in the stem pointed to the key, and Lowell had no place or time. It now gives both, tells what the girls wanted (a brother made a gentleman) in Robinson's own words, and asks how; a shop, a farm and a post in the mill are live answers to that."
+   },
+   {
+    "round": "p6",
+    "from": "3e00b1776c",
+    "was": {
+     "question": "Harriet Robinson was about ten when she went to work in the cotton mills of Lowell, Massachusetts, in the 1830s. Most of the workers there were young women from farms, and the mills paid them about twice what a housemaid earned. She wrote a book about those years long afterward. What a great many of the girls wanted above all from those wages, she said, was \"to make a gentleman of a brother,\" which meant a man of good standing in the world. How did they mean to do it?",
+     "answer": "By paying his way through college",
+     "choices": [
+      "By buying him a farm of his own",
+      "By setting him up in a shop",
+      "By paying his way through college",
+      "By getting him a post in the mill"
+     ],
+     "context": "Her words were \"to make a gentleman of a brother or a son, to give him a college education.\" With that he could enter a profession, and she had known more than one girl who gave her brother every cent of her wages, month after month. She had known a mother who worked for years to do the same for her son. A girl could hardly buy that chance for herself. The first American college to open its full course to women as well as men, Oberlin in Ohio, did so in 1837. Other girls paid off the debt on the family's farm or supported a widowed mother."
+    },
+    "why": "'good standing' fitted a shopkeeper too (F72)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four choices fit and nothing points to the answer; the stem does not say where or when Lowell was either. Say that this was Massachusetts in the 1830s, that no college there took women, and that the girls' families hoped to make one of their own a gentleman; and explain 'a son' (some of the workers were widows) or drop it."
   }
  }
 }

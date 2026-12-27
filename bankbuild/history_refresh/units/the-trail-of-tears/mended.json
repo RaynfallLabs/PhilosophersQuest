@@ -71,42 +71,6 @@
    "needs": "Say that Georgia had declared the Cherokee's land its own, cut it into lots and handed them out to its white citizens, though the Cherokee had signed nothing away. Without it a state auction, or pay for soldiers, fits as well."
   }
  },
- "607c08922c": {
-  "first": {
-   "question": "Samuel Worcester, a missionary, lived among the Cherokee and refused to ask Georgia's permission to do it. A Georgia court gave him four years at hard labor. He appealed, and in Worcester v. Georgia, in March 1832, Chief Justice John Marshall ruled that Georgia's laws had no force in the Cherokee Nation. Georgia's judges would not obey. How did Worcester get out of prison in the end?",
-   "answer": "He called off his lawyers, and the governor let him go",
-   "choices": [
-    "President Jackson sent soldiers, who opened the gates",
-    "The Supreme Court sent marshals, who took him away",
-    "He called off his lawyers, and the governor let him go",
-    "He served his four years, and the jailers let him go"
-   ],
-   "context": "Worcester and Elizur Butler, a missionary doctor, told their lawyers in January 1833 to go no further, and Governor Wilson Lumpkin freed them within a week. President Jackson would not enforce the ruling, the two men explained, and it was better \"to suffer unjustly, than to seek redress at the hazard of civil war.\" The ruling stood, but Georgia went on taking Cherokee land."
-  },
-  "first_hash": "4d75459f09",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "4d75459f09",
-    "was": {
-     "question": "Samuel Worcester, a missionary, lived among the Cherokee and refused to ask Georgia's permission to do it. A Georgia court gave him four years at hard labor. He appealed, and in Worcester v. Georgia, in March 1832, Chief Justice John Marshall ruled that Georgia's laws had no force in the Cherokee Nation. Georgia's judges would not obey. How did Worcester get out of prison in the end?",
-     "answer": "He called off his lawyers, and the governor let him go",
-     "choices": [
-      "President Jackson sent soldiers, who opened the gates",
-      "The Supreme Court sent marshals, who took him away",
-      "He called off his lawyers, and the governor let him go",
-      "He served his four years, and the jailers let him go"
-     ],
-     "context": "Worcester and Elizur Butler, a missionary doctor, told their lawyers in January 1833 to go no further, and Governor Wilson Lumpkin freed them within a week. President Jackson would not enforce the ruling, the two men explained, and it was better \"to suffer unjustly, than to seek redress at the hazard of civil war.\" The ruling stood, but Georgia went on taking Cherokee land."
-    },
-    "why": "He had won, so the real question was why he gave up. The stem now says what Georgia wanted, that it held him in spite of the ruling and that the Court had nobody to send, and it asks for the reason. The old key is in the stem; the new one is the president's refusal."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that nobody would make Georgia obey, that Worcester would have had to go back to the Court for a further order, and that the governor wanted him to drop it first. Say too when he came out (January 1833), or serving the four years fits. Better: ask why he gave up a case that he had won."
-  }
- },
  "41f1af7864": {
   "first": {
    "question": "President Jackson's agent called the Cherokee to a council at New Echota in December 1835. About 400 came, out of some 16,000. Twenty men, none of them elected leaders of the nation, signed the Treaty of New Echota, which gave up all its land in the East. Chief John Ross took protests to Washington with about 15,000 names. What did the Senate do about the treaty in May 1836?",
@@ -177,6 +141,58 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Elias Boudinot also signed the treaty and was killed for it the same day in June 1839, and only his age rules him out. Say that the man was past sixty by then, or that he had fought as a young warrior long before 1807."
+  }
+ },
+ "cc663eb242": {
+  "first": {
+   "question": "Samuel Worcester, a missionary, lived among the Cherokee and refused to ask Georgia's permission to do it. A Georgia court gave him four years at hard labor. He appealed, and in Worcester v. Georgia, in March 1832, Chief Justice John Marshall ruled that Georgia's laws had no force in the Cherokee Nation. Georgia's judges would not obey. How did Worcester get out of prison in the end?",
+   "answer": "He called off his lawyers, and the governor let him go",
+   "choices": [
+    "President Jackson sent soldiers, who opened the gates",
+    "The Supreme Court sent marshals, who took him away",
+    "He called off his lawyers, and the governor let him go",
+    "He served his four years, and the jailers let him go"
+   ],
+   "context": "Worcester and Elizur Butler, a missionary doctor, told their lawyers in January 1833 to go no further, and Governor Wilson Lumpkin freed them within a week. President Jackson would not enforce the ruling, the two men explained, and it was better \"to suffer unjustly, than to seek redress at the hazard of civil war.\" The ruling stood, but Georgia went on taking Cherokee land."
+  },
+  "first_hash": "4d75459f09",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "4d75459f09",
+    "was": {
+     "question": "Samuel Worcester, a missionary, lived among the Cherokee and refused to ask Georgia's permission to do it. A Georgia court gave him four years at hard labor. He appealed, and in Worcester v. Georgia, in March 1832, Chief Justice John Marshall ruled that Georgia's laws had no force in the Cherokee Nation. Georgia's judges would not obey. How did Worcester get out of prison in the end?",
+     "answer": "He called off his lawyers, and the governor let him go",
+     "choices": [
+      "President Jackson sent soldiers, who opened the gates",
+      "The Supreme Court sent marshals, who took him away",
+      "He called off his lawyers, and the governor let him go",
+      "He served his four years, and the jailers let him go"
+     ],
+     "context": "Worcester and Elizur Butler, a missionary doctor, told their lawyers in January 1833 to go no further, and Governor Wilson Lumpkin freed them within a week. President Jackson would not enforce the ruling, the two men explained, and it was better \"to suffer unjustly, than to seek redress at the hazard of civil war.\" The ruling stood, but Georgia went on taking Cherokee land."
+    },
+    "why": "He had won, so the real question was why he gave up. The stem now says what Georgia wanted, that it held him in spite of the ruling and that the Court had nobody to send, and it asks for the reason. The old key is in the stem; the new one is the president's refusal."
+   },
+   {
+    "round": "p6",
+    "from": "607c08922c",
+    "was": {
+     "question": "Samuel Worcester, a missionary, lived among the Cherokee and told their leaders what their rights were. Georgia wanted the Cherokee's land and wanted him gone, and its lawmakers forbade white men to live there without the state's leave. Worcester would not ask for it, and a Georgia court gave him four years at hard labor. In Worcester v. Georgia, in March 1832, Chief Justice John Marshall ruled that Georgia's laws had no force in the Cherokee Nation. Georgia kept him in prison all the same, and the Supreme Court had no soldiers to send. Worcester was still sure that he was right, but in January 1833 he had his lawyers drop the case, and the governor soon let him out. Why did he give up a case that he had won?",
+     "answer": "President Jackson would not make Georgia obey",
+     "choices": [
+      "President Jackson would not make Georgia obey",
+      "The Cherokee had agreed to move to the West",
+      "Georgia had promised to leave the Cherokee alone",
+      "He had no money left to pay his lawyers"
+     ],
+     "context": "\"It had become certain,\" Worcester and Elizur Butler, a doctor jailed with him, explained, that the president \"would not protect them,\" and it was better \"to suffer unjustly, than to seek redress at the hazard of civil war.\" A court can only say what the law is; it needs the president to make people obey. Governor Wilson Lumpkin freed the two men within a week. The ruling stood, but Georgia went on taking Cherokee land."
+    },
+    "why": "room; who could enforce the ruling, and why then (F46, F61)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that nobody would make Georgia obey, that Worcester would have had to go back to the Court for a further order, and that the governor wanted him to drop it first. Say too when he came out (January 1833), or serving the four years fits. Better: ask why he gave up a case that he had won."
   }
  }
 }
