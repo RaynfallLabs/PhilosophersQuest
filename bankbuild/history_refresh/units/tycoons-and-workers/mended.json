@@ -93,53 +93,6 @@
    ]
   }
  },
- "0bd8013030": {
-  "first": {
-   "question": "Samuel Gompers, a cigar maker born in London, led the American Federation of Labor for nearly forty years. \"We do want more,\" he said in 1890, and he meant better pay and shorter hours, not a revolution. He told the socialists that they were wrong. He wrote in 1912 to Maud Younger, who had led a waitresses' union in San Francisco, about a law to set a lowest wage. What did he tell her?",
-   "answer": "Working men should win it without a law",
-   "choices": [
-    "Congress should pass it within the year",
-    "Working men should win it without a law",
-    "Employers should offer it without a law",
-    "Working men should strike until it passed"
-   ],
-   "context": "\"We want a minimum wage established,\" Gompers wrote, \"but we want it established by the solidarity of the working men themselves.\" He warned that lawmakers who could set wages could pass other laws that hurt workers. He did support laws against child labor and shorter hours for people who worked for the government."
-  },
-  "first_hash": "18d856b8fc",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "18d856b8fc",
-    "was": {
-     "question": "Samuel Gompers, a cigar maker born in London, led the American Federation of Labor for nearly forty years. \"We do want more,\" he said in 1890, and he meant better pay and shorter hours, not a revolution. He told the socialists that they were wrong. He wrote in 1912 to Maud Younger, who had led a waitresses' union in San Francisco, about a law to set a lowest wage. What did he tell her?",
-     "answer": "Working men should win it without a law",
-     "choices": [
-      "Congress should pass it within the year",
-      "Working men should win it without a law",
-      "Employers should offer it without a law",
-      "Working men should strike until it passed"
-     ],
-     "context": "\"We want a minimum wage established,\" Gompers wrote, \"but we want it established by the solidarity of the working men themselves.\" He warned that lawmakers who could set wages could pass other laws that hurt workers. He did support laws against child labor and shorter hours for people who worked for the government."
-    },
-    "why": "Nothing showed that he distrusted laws on wages, so wanting the law passed fitted as well. The odd fact, a union leader against such a law, is in the stem now with how unions worked, and the question asks for his reason."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what he feared from such laws: that what the government gives it can take away, or that the lowest wage would soon be the most that anyone was paid. Nothing in the stem shows him distrusting laws, so wanting it passed fits as well."
-  },
-  "check": {
-   "of": "425da57a3af4",
-   "round": "k5",
-   "verdict": "pass",
-   "why": "",
-   "note": "The letter reads: 'it may finally transpire that another law will be enacted, compelling working men to work for such a minimum as a maximum.'",
-   "sources": [
-    "https://gompers.umd.edu/quotes.htm",
-    "https://www.dailykos.com/stories/2008/8/25/574779/-"
-   ]
-  }
- },
  "4e854144bc": {
   "first": {
    "question": "About 1.75 million American children between 10 and 15 were at work in 1900. Lewis Hine, who had been a schoolteacher, photographed such children for the National Child Labor Committee from 1908. Foremen did not want him in their mills, so he came as a fire inspector or a Bible salesman, and he wrote his notes with a hand hidden in his pocket. \"Sadie Pfeifer, 48 inches high,\" one caption begins. How did he measure a child without being noticed?",
@@ -279,6 +232,22 @@
      "context": "A gallon cost about 26 cents in 1870, about 8 cents in 1885 and less than 6 cents by 1897. Refining that gallon cost Standard almost 3 cents in 1870 and less than half a cent in 1885, so it could sell for less than its rivals did and still make money. The poor man must have his oil \"cheap and good,\" Rockefeller wrote. The one drop of solder, he said, saved $2,500 in the first year. Early in 1872 he and a few other big refiners also made a secret pact by which three railroads would pay the group for all the oil that its rivals shipped, but the oil producers found out, and it was dropped before any oil moved under it."
     },
     "why": "twice as long as the rest (checker)"
+   },
+   {
+    "round": "p13",
+    "from": "c66ecd3ad5",
+    "was": {
+     "question": "John D. Rockefeller's company, Standard Oil, bought raw oil and refined it into kerosene, which Americans burned in their lamps. It refined no more than a tenth of the country's oil in 1870 and about nine-tenths by 1880. He bought out most of his rivals in Cleveland, and railroads secretly handed back part of his freight bill. He also hunted down waste. By his own account he once saw a machine seal cans of kerosene with forty drops of melted metal each, and had the plant try thirty-eight. A few cans leaked. With thirty-nine none did, so thirty-nine became the rule. He told a partner to remember that \"we are refining oil for the poor man.\" What happened to the price of kerosene between 1870 and 1885?",
+     "answer": "It fell by about two-thirds",
+     "choices": [
+      "It rose by about two-thirds",
+      "It stayed about the same",
+      "It fell by about two-thirds",
+      "It fell, then doubled"
+     ],
+     "context": "A gallon cost about 26 cents in 1870, about 8 cents in 1885 and less than 6 cents by 1897. Refining that gallon cost Standard almost 3 cents in 1870 and less than half a cent in 1885, so it could sell for less than its rivals did and still make money. The poor man must have his oil \"cheap and good,\" Rockefeller wrote. The one drop of solder, he said, saved $2,500 in the first year. Early in 1872 he and a few other big refiners also made a secret pact by which three railroads would pay the group for all the oil that its rivals shipped, but the oil producers found out, and it was dropped before any oil moved under it."
+    },
+    "why": "nothing in the stem spoke against the old choice"
    }
   ],
   "first_reading": {
@@ -296,6 +265,69 @@
     "https://fee.org/articles/witch-hunting-for-robber-barons-the-standard-oil-story/",
     "https://en.wikipedia.org/wiki/Standard_Oil",
     "https://www.americanheritage.com/grand-acquisitor"
+   ]
+  }
+ },
+ "160487494b": {
+  "first": {
+   "question": "Samuel Gompers, a cigar maker born in London, led the American Federation of Labor for nearly forty years. \"We do want more,\" he said in 1890, and he meant better pay and shorter hours, not a revolution. He told the socialists that they were wrong. He wrote in 1912 to Maud Younger, who had led a waitresses' union in San Francisco, about a law to set a lowest wage. What did he tell her?",
+   "answer": "Working men should win it without a law",
+   "choices": [
+    "Congress should pass it within the year",
+    "Working men should win it without a law",
+    "Employers should offer it without a law",
+    "Working men should strike until it passed"
+   ],
+   "context": "\"We want a minimum wage established,\" Gompers wrote, \"but we want it established by the solidarity of the working men themselves.\" He warned that lawmakers who could set wages could pass other laws that hurt workers. He did support laws against child labor and shorter hours for people who worked for the government."
+  },
+  "first_hash": "18d856b8fc",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "18d856b8fc",
+    "was": {
+     "question": "Samuel Gompers, a cigar maker born in London, led the American Federation of Labor for nearly forty years. \"We do want more,\" he said in 1890, and he meant better pay and shorter hours, not a revolution. He told the socialists that they were wrong. He wrote in 1912 to Maud Younger, who had led a waitresses' union in San Francisco, about a law to set a lowest wage. What did he tell her?",
+     "answer": "Working men should win it without a law",
+     "choices": [
+      "Congress should pass it within the year",
+      "Working men should win it without a law",
+      "Employers should offer it without a law",
+      "Working men should strike until it passed"
+     ],
+     "context": "\"We want a minimum wage established,\" Gompers wrote, \"but we want it established by the solidarity of the working men themselves.\" He warned that lawmakers who could set wages could pass other laws that hurt workers. He did support laws against child labor and shorter hours for people who worked for the government."
+    },
+    "why": "Nothing showed that he distrusted laws on wages, so wanting the law passed fitted as well. The odd fact, a union leader against such a law, is in the stem now with how unions worked, and the question asks for his reason."
+   },
+   {
+    "round": "p13",
+    "from": "0bd8013030",
+    "was": {
+     "question": "Samuel Gompers, a cigar maker born in London, led the American Federation of Labor for nearly forty years. \"We do want more,\" he said in 1890, \"and when it becomes more, we shall still want more.\" His way to get it was for working men to join unions, bargain together, and strike when they had to. Other reformers asked for a law to set the least that any employer could pay. Gompers wrote in 1912 to Maud Younger, who had led a waitresses' union in San Francisco, that he did not want such a law for working men. What did he fear that it would lead to?",
+     "answer": "The lowest wage would become the highest",
+     "choices": [
+      "Prices would climb as fast as pay did",
+      "The lowest wage would become the highest",
+      "The lowest wage would be cut each year",
+      "Factories would move to other states"
+     ],
+     "context": "Once lawmakers set a lowest wage, he warned her, another law might make working men take that wage and no more. \"We want a minimum wage established,\" he wrote, \"but we want it established by the solidarity of the working men themselves.\" Frances Perkins, later the secretary of labor, remembered leaders of his federation repeating the old saying that \"the minimum tends to become the maximum.\" Gompers did support laws against child labor, and shorter hours for people who worked for the government."
+    },
+    "why": "his own fear, whole (F70); the same; fitted as well as the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what he feared from such laws: that what the government gives it can take away, or that the lowest wage would soon be the most that anyone was paid. Nothing in the stem shows him distrusting laws, so wanting it passed fits as well."
+  },
+  "check": {
+   "of": "425da57a3af4",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The letter reads: 'it may finally transpire that another law will be enacted, compelling working men to work for such a minimum as a maximum.'",
+   "sources": [
+    "https://gompers.umd.edu/quotes.htm",
+    "https://www.dailykos.com/stories/2008/8/25/574779/-"
    ]
   }
  }

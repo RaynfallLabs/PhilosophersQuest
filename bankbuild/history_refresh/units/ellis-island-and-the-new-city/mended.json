@@ -143,68 +143,6 @@
    ]
   }
  },
- "51463dd98d": {
-  "first": {
-   "question": "Wong Kim Ark was a cook, born in San Francisco. A ship brought him home from a visit to China in August 1895, but customs officers would not let him land, and he was held on ships in the harbor for months. The 14th Amendment says, \"All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States.\" The government's lawyers agreed that he had been born in the city, and said that he was not a citizen all the same. The Supreme Court ruled against them in 1898, six to two. What reason had they given?",
-   "answer": "His parents owed loyalty to China's emperor",
-   "choices": [
-    "He had lost it when he left the country",
-    "He had never sworn loyalty to America",
-    "His parents owed loyalty to China's emperor",
-    "He had taken a wife while he was in China"
-   ],
-   "context": "They were \"subjects of the emperor of China,\" the lawyers said, and so was he. The Court held that a child born here, to parents who had made their home here, was a citizen from birth, and that Congress could not take that away with the Exclusion Act. His parents themselves could never have become citizens, since the law did not allow it to people born in China. Justice John Marshall Harlan, who had stood alone against segregation two years before, was one of the two who disagreed."
-  },
-  "first_hash": "0f99e43d8a",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "0f99e43d8a",
-    "was": {
-     "question": "Wong Kim Ark was a cook, born in San Francisco. A ship brought him home from a visit to China in August 1895, but customs officers would not let him land, and he was held on ships in the harbor for months. The 14th Amendment says, \"All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States.\" The government's lawyers agreed that he had been born in the city, and said that he was not a citizen all the same. The Supreme Court ruled against them in 1898, six to two. What reason had they given?",
-     "answer": "His parents owed loyalty to China's emperor",
-     "choices": [
-      "He had lost it when he left the country",
-      "He had never sworn loyalty to America",
-      "His parents owed loyalty to China's emperor",
-      "He had taken a wife while he was in China"
-     ],
-     "context": "They were \"subjects of the emperor of China,\" the lawyers said, and so was he. The Court held that a child born here, to parents who had made their home here, was a citizen from birth, and that Congress could not take that away with the Exclusion Act. His parents themselves could never have become citizens, since the law did not allow it to people born in China. Justice John Marshall Harlan, who had stood alone against segregation two years before, was one of the two who disagreed."
-    },
-    "why": "His parents were not mentioned until the answer. The stem now says that they had come from China, lived and worked in the city, and could not become citizens, and it says what 'jurisdiction' means; a dead choice (his marriage) is replaced."
-   },
-   {
-    "round": "p11",
-    "from": "73d72d02d1",
-    "was": {
-     "question": "Wong Kim Ark, a cook, was born in San Francisco around 1870. His parents had come from China and did business in the city for years, but American law let no Chinese immigrant become a citizen. By 1895 the law also kept new Chinese workers out. When Wong came home that August from a visit to China, customs officers would not let him land. The 14th Amendment makes a citizen of anyone born in the United States \"and subject to the jurisdiction thereof,\" which means under its authority. The government's lawyers agreed that he had been born in the city, and said that he was not a citizen all the same. The Supreme Court ruled against them in 1898. What reason had they given?",
-     "answer": "His parents owed loyalty to China's emperor",
-     "choices": [
-      "He had never sworn loyalty to America",
-      "His parents owed loyalty to China's emperor",
-      "His parents had come without permission",
-      "He had lost his citizenship by leaving"
-     ],
-     "context": "They were \"subjects of the emperor of China,\" the lawyers said, and so was he. The Court held, six to two, that a child born here, to parents who had made their home here, was a citizen from birth, and that Congress could not take that away with the Chinese Exclusion Act. The officers had held Wong on ships in the harbor for months. Justice John Marshall Harlan, who had stood alone against segregation two years before, was one of the two who disagreed."
-    },
-    "why": "the Court's own date (checker)"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "His parents are never mentioned until the answer. Say that they had come from China and lived and worked in San Francisco, and that American law did not let Chinese people become citizens."
-  },
-  "check": {
-   "of": "d4ff366a364c",
-   "round": "k5",
-   "verdict": "pass",
-   "why": "",
-   "note": "The Court's agreed facts give his birth as 1873; 'around 1870' is loose but covers the other papers (1868 to 1871). '1873' alone would be the firmer date.",
-   "sources": [
-    "https://www.law.cornell.edu/supremecourt/text/169/649"
-   ]
-  }
- },
  "59c7fa31e0": {
   "first": {
    "question": "Fire burned San Francisco's birth records in 1906, so Chinese men could say that they had been born there. Some of them then claimed sons in China who did not exist, and sold each place to a boy from another family, a \"paper son.\" To catch such boys, officials at Angel Island in San Francisco Bay locked up people from China for weeks or months, and asked how many steps led up to the family's door, or where the rice bin stood. A park ranger walked through the empty barracks in 1970 and saw Chinese writing cut into the wooden walls. More than 200 of these carvings have been recorded. What were they?",
@@ -265,6 +203,84 @@
    "sources": [
     "https://festival.si.edu/blog/echoes-of-history-chinese-poetry-and-the-angel-island-immigration-station",
     "https://www.aiisf.org/vault/poetryinsider"
+   ]
+  }
+ },
+ "d74d9cf5b3": {
+  "first": {
+   "question": "Wong Kim Ark was a cook, born in San Francisco. A ship brought him home from a visit to China in August 1895, but customs officers would not let him land, and he was held on ships in the harbor for months. The 14th Amendment says, \"All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States.\" The government's lawyers agreed that he had been born in the city, and said that he was not a citizen all the same. The Supreme Court ruled against them in 1898, six to two. What reason had they given?",
+   "answer": "His parents owed loyalty to China's emperor",
+   "choices": [
+    "He had lost it when he left the country",
+    "He had never sworn loyalty to America",
+    "His parents owed loyalty to China's emperor",
+    "He had taken a wife while he was in China"
+   ],
+   "context": "They were \"subjects of the emperor of China,\" the lawyers said, and so was he. The Court held that a child born here, to parents who had made their home here, was a citizen from birth, and that Congress could not take that away with the Exclusion Act. His parents themselves could never have become citizens, since the law did not allow it to people born in China. Justice John Marshall Harlan, who had stood alone against segregation two years before, was one of the two who disagreed."
+  },
+  "first_hash": "0f99e43d8a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "0f99e43d8a",
+    "was": {
+     "question": "Wong Kim Ark was a cook, born in San Francisco. A ship brought him home from a visit to China in August 1895, but customs officers would not let him land, and he was held on ships in the harbor for months. The 14th Amendment says, \"All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States.\" The government's lawyers agreed that he had been born in the city, and said that he was not a citizen all the same. The Supreme Court ruled against them in 1898, six to two. What reason had they given?",
+     "answer": "His parents owed loyalty to China's emperor",
+     "choices": [
+      "He had lost it when he left the country",
+      "He had never sworn loyalty to America",
+      "His parents owed loyalty to China's emperor",
+      "He had taken a wife while he was in China"
+     ],
+     "context": "They were \"subjects of the emperor of China,\" the lawyers said, and so was he. The Court held that a child born here, to parents who had made their home here, was a citizen from birth, and that Congress could not take that away with the Exclusion Act. His parents themselves could never have become citizens, since the law did not allow it to people born in China. Justice John Marshall Harlan, who had stood alone against segregation two years before, was one of the two who disagreed."
+    },
+    "why": "His parents were not mentioned until the answer. The stem now says that they had come from China, lived and worked in the city, and could not become citizens, and it says what 'jurisdiction' means; a dead choice (his marriage) is replaced."
+   },
+   {
+    "round": "p11",
+    "from": "73d72d02d1",
+    "was": {
+     "question": "Wong Kim Ark, a cook, was born in San Francisco around 1870. His parents had come from China and did business in the city for years, but American law let no Chinese immigrant become a citizen. By 1895 the law also kept new Chinese workers out. When Wong came home that August from a visit to China, customs officers would not let him land. The 14th Amendment makes a citizen of anyone born in the United States \"and subject to the jurisdiction thereof,\" which means under its authority. The government's lawyers agreed that he had been born in the city, and said that he was not a citizen all the same. The Supreme Court ruled against them in 1898. What reason had they given?",
+     "answer": "His parents owed loyalty to China's emperor",
+     "choices": [
+      "He had never sworn loyalty to America",
+      "His parents owed loyalty to China's emperor",
+      "His parents had come without permission",
+      "He had lost his citizenship by leaving"
+     ],
+     "context": "They were \"subjects of the emperor of China,\" the lawyers said, and so was he. The Court held, six to two, that a child born here, to parents who had made their home here, was a citizen from birth, and that Congress could not take that away with the Chinese Exclusion Act. The officers had held Wong on ships in the harbor for months. Justice John Marshall Harlan, who had stood alone against segregation two years before, was one of the two who disagreed."
+    },
+    "why": "the Court's own date (checker)"
+   },
+   {
+    "round": "p13",
+    "from": "51463dd98d",
+    "was": {
+     "question": "Wong Kim Ark, a cook, was born in San Francisco in 1873. His parents had come from China and did business in the city for years, but American law let no Chinese immigrant become a citizen. By 1895 the law also kept new Chinese workers out. When Wong came home that August from a visit to China, customs officers would not let him land. The 14th Amendment makes a citizen of anyone born in the United States \"and subject to the jurisdiction thereof,\" which means under its authority. The government's lawyers agreed that he had been born in the city, and said that he was not a citizen all the same. The Supreme Court ruled against them in 1898. What reason had they given?",
+     "answer": "His parents owed loyalty to China's emperor",
+     "choices": [
+      "He had never sworn loyalty to America",
+      "His parents owed loyalty to China's emperor",
+      "His parents had come without permission",
+      "He had lost his citizenship by leaving"
+     ],
+     "context": "They were \"subjects of the emperor of China,\" the lawyers said, and so was he. The Court held, six to two, that a child born here, to parents who had made their home here, was a citizen from birth, and that Congress could not take that away with the Chinese Exclusion Act. The officers had held Wong on ships in the harbor for months. Justice John Marshall Harlan, who had stood alone against segregation two years before, was one of the two who disagreed."
+    },
+    "why": "rules out the choice about leaving"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "His parents are never mentioned until the answer. Say that they had come from China and lived and worked in San Francisco, and that American law did not let Chinese people become citizens."
+  },
+  "check": {
+   "of": "d4ff366a364c",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The Court's agreed facts give his birth as 1873; 'around 1870' is loose but covers the other papers (1868 to 1871). '1873' alone would be the firmer date.",
+   "sources": [
+    "https://www.law.cornell.edu/supremecourt/text/169/649"
    ]
   }
  }

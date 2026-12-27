@@ -90,25 +90,48 @@
   "batch": "r6_b01"
  },
  "59c7fa31e0": {
-  "retell": "Chinese arrivals are locked up and questioned on Angel Island; later a ranger finds writing cut into the walls, with even lines and equal numbers of characters, about homesickness and anger.",
+  "retell": "Chinese people coming to San Francisco are locked up and questioned on Angel Island because of 'paper sons'. In 1970 a ranger finds Chinese writing cut in the walls, in even numbers of lines with equal characters, about homesickness and anger. I am asked what the writings were.",
   "guessed": [
-   "That equal lines of characters mean verse"
+   "nothing much; equal lines point to verse"
   ],
   "could_be": [
-   "Poems",
-   "Songs",
-   "Prayers",
-   "Letters home"
+   "poems",
+   "songs",
+   "prayers"
   ],
   "fits": {
-   "Diary pages": "no, because a diary is not written in even lines",
-   "Prayers": "could be, but homesickness and anger are not prayer",
-   "Poems": "yes: even lines with the same number of characters",
-   "Complaints": "could be from the anger, but not with that shape"
+   "Diary pages": "no, because nobody writes a diary in even lines of equal length",
+   "Prayers": "hardly, because anger and homesickness in measured lines sound like verse",
+   "Poems": "could be, and fits the even lines and equal characters",
+   "Letters home": "no, because a letter is not cut in a wall"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "r6_b01"
+  "batch": "r7_b01"
+ },
+ "f4d1975626": {
+  "retell": "Millions of Italians, mostly young men, come in the early 1900s, take city building jobs and send money home. For every hundred who came, about fifty-six went back. I am asked why.",
+  "guessed": [
+   "that they had only meant to work a few years and then go home; the money sent to families points at it",
+   "'fifty-six others' made me stop: other people than the hundred"
+  ],
+  "could_be": [
+   "they had come to earn money and go home with it",
+   "they could not find steady work",
+   "they were badly treated",
+   "they went to fight in the World War",
+   "a new law sent them back"
+  ],
+  "fits": {
+   "They had meant to save up and return": "could be, and fits: young men without their families who sent the money home",
+   "They had been barred from citizenship": "hardly, because the stem says they were free to settle",
+   "They had lost their jobs to machines": "hardly, because they had building jobs and nothing speaks of machines",
+   "They had found no land left to farm": "hardly, because they took work in the cities and were not after land"
+  },
+  "left_asking": "none; young men without their families, sending the money home",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r7_b01"
  }
 }
