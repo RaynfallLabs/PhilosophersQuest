@@ -60,16 +60,16 @@ def _page_texts(g, corpse):
 # D1. A studied body's page tells what its kind is made of
 # ---------------------------------------------------------------------------
 
-def test_d1_a_slain_stirge_swarms_body_says_it_shrugs_off_a_sword(game):
+def test_d1_a_slain_scarab_swarms_body_says_it_shrugs_off_a_sword(game):
     """The body of a creature the hero killed carries only its weaknesses
     and resistances (Game._make_corpse), so its studied page never said what
     it shrugs off, refuses or falls to easily, nor its scales, ward or healing:
-    a stirge swarm's body did not say a sword hardly touches it, the very
+    a swarm's body did not say a sword hardly touches it, the very
     thing the 3.5.1 Bestiary pass was for. The page reads its kind's own
     definition."""
-    corpse = game._make_corpse(_m('stirge_swarm', 3, 3))
+    corpse = game._make_corpse(_m('scarab_swarm', 3, 3))
     _ident, mech, _lore = _page_texts(game, corpse)
-    for _k, text in affinity.bestiary_rows(MONS['stirge_swarm']):
+    for _k, text in affinity.bestiary_rows(MONS['scarab_swarm']):
         assert text in mech, (text, mech)
     assert 'Shrugs Off: Slash, Pierce' in mech
 
@@ -106,7 +106,8 @@ def test_d1_an_old_saves_body_and_an_encounter_person_still_read(game):
                               'weaknesses': ['fire', 'cold']})
     _ident, mech, _lore = _page_texts(game, old)
     assert 'HP: 19   THAC0: 20   Speed: 12' in mech
-    assert 'Shrugs Off: Slash, Pierce' in mech
+    for _k, text in affinity.bestiary_rows(MONS['stirge_swarm']):
+        assert text in mech, (text, mech)
     person = Corpse('pilgrim', 'pilgrim_npc_d', 1, 1,
                     monster_def={'hp': 9, 'thac0': 19, 'weaknesses': ['holy']})
     _ident, mech, _lore = _page_texts(game, person)

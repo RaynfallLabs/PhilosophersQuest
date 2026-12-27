@@ -1415,16 +1415,16 @@ def _(g):
 
 
 @scene('lore_corpse_studied', 'Lore',
-       'The body of a stirge swarm the hero killed, studied: Shrugs Off (Quarter Damage): '
+       'The body of a scarab swarm the hero killed, studied: Shrugs Off: '
        'Slash, Pierce among its rows (read from its kind: the body carries only a few).',
        expect='lore')
 def _(g):
     from monster import Monster
-    m = Monster({**_monster_defs()['stirge_swarm'], 'id': 'stirge_swarm'},
+    m = Monster({**_monster_defs()['scarab_swarm'], 'id': 'scarab_swarm'},
                 g.player.x, g.player.y)
     corpse = g._make_corpse(m)
-    g.player.studied_monster_ids.add('stirge_swarm')
-    g.player.known_monster_ids.add('stirge_swarm')
+    g.player.studied_monster_ids.add('scarab_swarm')
+    g.player.known_monster_ids.add('scarab_swarm')
     corpse.id_level = 5
     g.player.inventory.append(corpse)
     g._lore_subject = corpse
@@ -1432,16 +1432,16 @@ def _(g):
 
 
 @scene('quiz_chain_strip_shrugs', 'Quiz',
-       'Attack a studied stirge swarm with a sword, one right answer: the fight strip says '
-       '"Shrugs Off (Quarter): Pierce / Slash".', expect='quiz')
+       'Attack a studied scarab swarm with a sword, one right answer: the fight strip says '
+       '"Shrugs Off: Pierce / Slash".', expect='quiz')
 def _(g):
     from monster import Monster
     old = g._capture_monster
-    m = Monster({**_monster_defs()['stirge_swarm'], 'id': 'stirge_swarm'}, old.x, old.y)
+    m = Monster({**_monster_defs()['scarab_swarm'], 'id': 'scarab_swarm'}, old.x, old.y)
     g.monsters = [x for x in g.monsters if x is not old] + [m]
     g._capture_monster = m
-    g.player.studied_monster_ids.add('stirge_swarm')
-    g.player.known_monster_ids.add('stirge_swarm')
+    g.player.studied_monster_ids.add('scarab_swarm')
+    g.player.known_monster_ids.add('scarab_swarm')
     g._start_combat(m)
     play_quiz(g, 'c')
 
