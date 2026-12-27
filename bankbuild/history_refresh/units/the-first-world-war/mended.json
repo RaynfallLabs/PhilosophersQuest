@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that several German armies were marching side by side, and that the one nearest Paris had swung round to meet a French attack. The stem says nothing of how the fight stood, and 'the men nearest Paris' points to the famous taxis."
+  },
+  "check": {
+   "of": "48ae2947ab3a",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "Kluck \"face[d] west\" to meet the French 6th Army and opened a gap of about 31 miles; on September 9 Quast's men fought through the 6th Army's defenses, and Hentsch ordered the retreat that day. The Russians, Brussels and Italy are all false for that date.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne"
+   ]
   }
  },
  "e89e5fad1d": {
@@ -69,6 +79,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say where the Germans were: in shelters dug as much as thirty feet down, behind thick belts of barbed wire. Then shells that burst in the air are plainly the wrong kind. As it stands, falling short fits just as well."
+  },
+  "check": {
+   "of": "28fbf3fc7fbe",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "About two thirds of the 1.5 million shells were shrapnel (Imperial War Museum), \"virtually useless against entrenched positions\"; dugouts 20 to 30 feet down. The stem's \"little harm to men so far down\" rules out gas, deep-digging shells and fire.",
+   "sources": [
+    "https://www.iwm.org.uk/history/what-happened-during-the-battle-of-the-Somme",
+    "https://en.wikipedia.org/wiki/First_day_on_the_Somme"
+   ]
   }
  },
  "a1d4357859": {
@@ -105,6 +126,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Yellow overalls and warnings of gas fit the stem as well. Say that the ones with the nickname were those who handled TNT, a poisonous explosive, all day, and that the name stuck to them at home and in the street too."
+  },
+  "check": {
+   "of": "ad9a1e256b50",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "The skin \"reminiscent of the plumage of a canary\", TNT mixed by hand and the Canary Babies all hold; so do 400 cases and 100 deaths.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Canary_Girls"
+   ]
   }
  },
  "be4beb3a27": {
@@ -141,6 +172,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the cable ran to the German embassy in Washington, which had to send the message on to Mexico by ordinary telegraph. As it stands, a cover story about a clerk in Berlin fits 'without admitting that' at least as well."
+  },
+  "check": {
+   "of": "fa39e049f5ce",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "The road of the telegram, Wilson's leave to use the cable for peace terms, the bribe in Mexico City and its purpose are all in the National Archives' account. The other reason for the second copy, its older code, is not offered.",
+   "sources": [
+    "https://www.archives.gov/publications/prologue/2016/winter/zimmermann-telegram.html"
+   ]
   }
  },
  "6dae26a174": {
@@ -177,58 +218,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that America had gone to war in 1917 on Britain's side, and that the Act was used against whatever might hurt the war. Without that, mocking generals or cheering tax rebels fits too."
-  }
- },
- "eb20a99a22": {
-  "first": {
-   "question": "The influenza of 1918 killed about 50 million people around the world, by the count most often given. It spread in army camps, in the trenches and on crowded troopships. When the American army's acting chief doctor advised that the sailings stop, General Peyton March told President Wilson that the Germans would take heart if they did, and the ships sailed on. Much of the world called the sickness the Spanish flu. How had it come by that name?",
-   "answer": "Spain's newspapers were free to report it",
-   "choices": [
-    "Spain's newspapers were free to report it",
-    "A Spanish doctor had first described it",
-    "It had first broken out in Madrid",
-    "Spain had lost more people than any other country"
-   ],
-   "context": "Governments at war kept the news out of their papers so that their people would not lose heart. Spain was neutral, and its papers printed all of it, even that the king was sick, so the sickness looked Spanish. In Spain some called it the French flu. Where it began is still not known. On one ship, the Leviathan, about 2,000 men fell sick and between 70 and 99 died; the ship's own records do not agree. In all, influenza killed about five times the number of soldiers killed in the war."
   },
-  "first_hash": "c723f25dfd",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "c723f25dfd",
-    "was": {
-     "question": "The influenza of 1918 killed about 50 million people around the world, by the count most often given. It spread in army camps, in the trenches and on crowded troopships. When the American army's acting chief doctor advised that the sailings stop, General Peyton March told President Wilson that the Germans would take heart if they did, and the ships sailed on. Much of the world called the sickness the Spanish flu. How had it come by that name?",
-     "answer": "Spain's newspapers were free to report it",
-     "choices": [
-      "Spain's newspapers were free to report it",
-      "A Spanish doctor had first described it",
-      "It had first broken out in Madrid",
-      "Spain had lost more people than any other country"
-     ],
-     "context": "Governments at war kept the news out of their papers so that their people would not lose heart. Spain was neutral, and its papers printed all of it, even that the king was sick, so the sickness looked Spanish. In Spain some called it the French flu. Where it began is still not known. On one ship, the Leviathan, about 2,000 men fell sick and between 70 and 99 died; the ship's own records do not agree. In all, influenza killed about five times the number of soldiers killed in the war."
-    },
-    "why": "The stem never said that Spain was out of the war, and spent its words on March and Wilson. Spain is placed now, March went to the context, and the choice that nobody believed became the king."
-   },
-   {
-    "round": "p15",
-    "from": "54f1d16717",
-    "was": {
-     "question": "The influenza of 1918 killed about 50 million people around the world, by the count most often given. Soldiers carried it through army camps and trenches, and over the sea on crowded troopships, in the last year of the First World War. Much of the world called it the Spanish flu. Yet Spain had stayed out of the war, and people there called it the French flu. How had it come by the Spanish name?",
-     "answer": "Spain's newspapers were free to report it",
-     "choices": [
-      "Spain's newspapers were free to report it",
-      "A Spanish doctor had first described it",
-      "It had first broken out in Madrid",
-      "The king of Spain had died of it"
-     ],
-     "context": "Governments at war kept the news out of their papers so that their people would not lose heart. Spain was neutral, and its papers printed all of it, even that the king was sick, though he got well, so the sickness looked Spanish. Where it began is still not known. When the American army's acting chief doctor advised that the troopships stop, General Peyton March told President Wilson that the Germans would take heart if they did, and the ships sailed on. In all, influenza killed about five times the number of soldiers killed in the war."
-    },
-    "why": "rules out an outbreak in Madrid (F58); one 'yet'"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that Spain had stayed out of the war, or that the countries at war kept bad news out of their papers. The stem never places Spain at all."
+  "check": {
+   "of": "eaf11cce6336",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "Goldstein cut the scenes for the censors and put them back; Bledsoe spoke of \"animosity or want of confidence between us and our allies\". The three wrong harms are not in the ruling.",
+   "sources": [
+    "https://firstamendment.mtsu.edu/article/u-s-v-motion-picture-film-the-spirit-of-76-s-d-california",
+    "https://en.wikipedia.org/wiki/The_Spirit_of_%2776_(1917_film)"
+   ]
   }
  },
  "8f8a47f8c2": {
@@ -297,6 +297,74 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says that there was a war on, that Wilson was wrong, or that a new central bank existed. Add that the prices of nearly everything rose together, and went on rising for more than a year after the army had stopped buying in 1918; that rules out the army's orders and the farmhands. Then a line that the government had borrowed billions for the war with the help of the new Federal Reserve."
+  }
+ },
+ "0ed8df100a": {
+  "first": {
+   "question": "The influenza of 1918 killed about 50 million people around the world, by the count most often given. It spread in army camps, in the trenches and on crowded troopships. When the American army's acting chief doctor advised that the sailings stop, General Peyton March told President Wilson that the Germans would take heart if they did, and the ships sailed on. Much of the world called the sickness the Spanish flu. How had it come by that name?",
+   "answer": "Spain's newspapers were free to report it",
+   "choices": [
+    "Spain's newspapers were free to report it",
+    "A Spanish doctor had first described it",
+    "It had first broken out in Madrid",
+    "Spain had lost more people than any other country"
+   ],
+   "context": "Governments at war kept the news out of their papers so that their people would not lose heart. Spain was neutral, and its papers printed all of it, even that the king was sick, so the sickness looked Spanish. In Spain some called it the French flu. Where it began is still not known. On one ship, the Leviathan, about 2,000 men fell sick and between 70 and 99 died; the ship's own records do not agree. In all, influenza killed about five times the number of soldiers killed in the war."
+  },
+  "first_hash": "c723f25dfd",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c723f25dfd",
+    "was": {
+     "question": "The influenza of 1918 killed about 50 million people around the world, by the count most often given. It spread in army camps, in the trenches and on crowded troopships. When the American army's acting chief doctor advised that the sailings stop, General Peyton March told President Wilson that the Germans would take heart if they did, and the ships sailed on. Much of the world called the sickness the Spanish flu. How had it come by that name?",
+     "answer": "Spain's newspapers were free to report it",
+     "choices": [
+      "Spain's newspapers were free to report it",
+      "A Spanish doctor had first described it",
+      "It had first broken out in Madrid",
+      "Spain had lost more people than any other country"
+     ],
+     "context": "Governments at war kept the news out of their papers so that their people would not lose heart. Spain was neutral, and its papers printed all of it, even that the king was sick, so the sickness looked Spanish. In Spain some called it the French flu. Where it began is still not known. On one ship, the Leviathan, about 2,000 men fell sick and between 70 and 99 died; the ship's own records do not agree. In all, influenza killed about five times the number of soldiers killed in the war."
+    },
+    "why": "The stem never said that Spain was out of the war, and spent its words on March and Wilson. Spain is placed now, March went to the context, and the choice that nobody believed became the king."
+   },
+   {
+    "round": "p15",
+    "from": "54f1d16717",
+    "was": {
+     "question": "The influenza of 1918 killed about 50 million people around the world, by the count most often given. Soldiers carried it through army camps and trenches, and over the sea on crowded troopships, in the last year of the First World War. Much of the world called it the Spanish flu. Yet Spain had stayed out of the war, and people there called it the French flu. How had it come by the Spanish name?",
+     "answer": "Spain's newspapers were free to report it",
+     "choices": [
+      "Spain's newspapers were free to report it",
+      "A Spanish doctor had first described it",
+      "It had first broken out in Madrid",
+      "The king of Spain had died of it"
+     ],
+     "context": "Governments at war kept the news out of their papers so that their people would not lose heart. Spain was neutral, and its papers printed all of it, even that the king was sick, though he got well, so the sickness looked Spanish. Where it began is still not known. When the American army's acting chief doctor advised that the troopships stop, General Peyton March told President Wilson that the Germans would take heart if they did, and the ships sailed on. In all, influenza killed about five times the number of soldiers killed in the war."
+    },
+    "why": "rules out an outbreak in Madrid (F58); one 'yet'"
+   },
+   {
+    "round": "p18",
+    "from": "eb20a99a22",
+    "was": {
+     "question": "The influenza of 1918 killed about 50 million people around the world, by the count most often given. Soldiers carried it through army camps and trenches, and over the sea on crowded troopships, in the last year of the First World War. An army cook in Kansas had fallen sick with it in March, two months before the first reports from Madrid. Yet much of the world called it the Spanish flu. Spain had stayed out of the war, and people there called it the French flu. How had it come by the Spanish name?",
+     "answer": "Spain's newspapers were free to report it",
+     "choices": [
+      "Spain's newspapers were free to report it",
+      "A Spanish doctor had first described it",
+      "It had first broken out in Madrid",
+      "The king of Spain had died of it"
+     ],
+     "context": "Governments at war kept the news out of their papers so that their people would not lose heart. Spain was neutral, and its papers printed all of it, even that the king was sick, though he got well, so the sickness looked Spanish. Where it began is still not known. When the American army's acting chief doctor advised that the troopships stop, General Peyton March told President Wilson that the Germans would take heart if they did, and the ships sailed on. In all, influenza killed about five times the number of soldiers killed in the war."
+    },
+    "why": "they used other names too (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Spain had stayed out of the war, or that the countries at war kept bad news out of their papers. The stem never places Spain at all."
   }
  }
 }
