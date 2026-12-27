@@ -157,7 +157,7 @@
    ]
   }
  },
- "59437b941f": {
+ "a78bd81829": {
   "first": {
    "question": "William Duer had been Alexander Hamilton's assistant at the Treasury. He and other speculators borrowed all they could in the winter of 1791-92 to buy up government bonds and bank shares, and prices climbed. Prices fell hard in March 1792, in the first great crash of the country's markets. Duer could not pay what he owed, and he died a prisoner for debt seven years later. What had fed the boom and then ended it?",
    "answer": "The new national Bank lent freely, then called in its loans",
@@ -218,6 +218,22 @@
      "context": "By the end of January the Bank had about $2.7 million out in loans, and the coin in its vaults was running down. In February it began to call loans in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
     },
     "why": "why the Bank pulled back (F18); room"
+   },
+   {
+    "round": "p10",
+    "from": "59437b941f",
+    "was": {
+     "question": "William Duer, once Alexander Hamilton's assistant at the Treasury, was a speculator: he bought things only to sell them again when the price rose. Hamilton had planned a Bank of the United States, which would make loans in paper money of its own, and it opened in December 1791. That winter Duer and others like him borrowed all they could to buy shares of the Bank and government bonds, which paid for the war debt. Prices climbed into January. But people kept bringing the Bank's paper back to trade it for coin, and by March a third of its coin was gone. That month prices fell hard, in the first great crash of the country's markets, and Duer went to prison for debt. What had fed the boom and then ended it?",
+     "answer": "The new national Bank lent freely, then called in its loans",
+     "choices": [
+      "A war in Europe sent gold here, then peace took it away",
+      "The Treasury printed paper money, then stopped taking it",
+      "The new national Bank lent freely, then called in its loans",
+      "Congress paid off its war debt, then borrowed all over again"
+     ],
+     "context": "By the end of January the Bank had about $2.7 million out in loans, and the coin in its vaults was running down. In February it began to call loans in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
+    },
+    "why": "the bonds replaced the debt (checker: fail)"
    }
   ],
   "first_reading": {
@@ -225,14 +241,17 @@
    "needs": "The stem says 'bank shares' but never which bank. Say that Hamilton's Bank of the United States had opened its doors in December 1791; as it stands, London's bankers fit the same shape."
   },
   "check": {
-   "of": "18fa95a65b36",
-   "round": "k4",
-   "verdict": "pass",
-   "why": "",
-   "note": "The new wrong choice is false: Congress gave new bonds for the old ones and paid interest on them; it did not pay the war debt off.",
+   "of": "7a51ebd13aba",
+   "round": "k5",
+   "verdict": "fail",
+   "why": "\"Government bonds, which paid for the war debt\" is new and false. The bonds did not pay the debt: under the Funding Act of 1790 the holders of old war-debt paper traded it for new bonds, and the debt was still owed, in a new form. The phrase also props up a wrong choice, \"Congress paid off its war debt, then borrowed all over again\", since the stem now seems to say that the debt had been paid. Put: \"to buy shares of the Bank and government bonds, which were promises to pay the war debt.\" If room is short: \"and government bonds, the war debt in a new form.\"",
+   "note": "The rest of the new text holds: people were trading the Bank's paper for gold and silver by February, its coin fell 34 percent from December 29 to March 9, and prices fell hard in March.",
    "sources": [
+    "https://en.wikipedia.org/wiki/Funding_Act_of_1790",
+    "https://libertystreeteconomics.newyorkfed.org/2014/05/crisis-chronicles-central-bank-crisis-management-during-wall-streets-first-crash-1792",
     "https://grokipedia.com/page/Panic_of_1792",
-    "https://en.wikipedia.org/wiki/Panic_of_1792"
+    "https://en.wikipedia.org/wiki/Panic_of_1792",
+    "https://eh.net/encyclopedia/the-first-bank-of-the-united-states/"
    ]
   }
  }

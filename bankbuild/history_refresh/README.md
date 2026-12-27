@@ -36,7 +36,7 @@ is `unit_list.md`.
 ## Files
 `config.json`, `curriculum_map.json` / `.md`, `units.json`, `units/<id>/`
 (facts.md, draft.json, gates.json, judge.json, factcheck.json, final.json,
-recheck.json, card.json, state.json), `specs/`, `lead_notes.md` (the lead's
+recheck.json, card.json, state.json, scene.json, mended.json), `specs/`, `lead_notes.md` (the lead's
 cross-unit rulings), `_briefs/` (untracked: the lead's scripts and briefs).
 
 ## One unit, start to finish
@@ -53,6 +53,27 @@ cross-unit rulings), `_briefs/` (untracked: the lead's scripts and briefs).
    `py -m bankbuild.cards.judge score history <batch>`, then
    `py -m bankbuild.history_refresh.cards save <batch>`.
 7. Tone and moral-vision audit (`specs/AUDIT.md`).
+8. The scene check (added 2026-12-27, tiers 3 to 5): a fresh reader who sees
+   nothing but the questions says what each stem leaves out, first without the
+   choices, then with them, then with the answer (`specs/SCENE.md`).
+   `py -m bankbuild.history_refresh.scene batches <round>`, the reader,
+   `scene save <batch>`, `scene score`. A question is `clear`, `thin` or `gap`.
+
+## Mending a question after the bank has shipped
+1. `py -m bankbuild.history_refresh.mend plan <round>` packs every question
+   that the scene check found thin or with a gap, a unit at a time.
+2. A mender rewrites the stem (and the key, the choices, the context and the
+   card's sentence where it must), with sources in the unit's `facts.md`
+   (`specs/MEND.md`). `mend try <round> <units>` runs every gate on the result;
+   `mend apply` writes it and moves the hash wherever a file is keyed by it.
+3. A fresh blind reader reads the new stem (step 8 above), and a fresh checker
+   looks up everything new in it (`specs/CHECK_MEND.md`): `mend checks <round>`,
+   the checker, `mend take <round> <next>`.
+4. The lead's own small rewordings go through the same gates:
+   `mend polish <round> <file>`, then `mend apply`. A reworded question has
+   neither a reading nor a check until it is read and checked again, and
+   `gates.scene_problems` says so.
+5. `build_bank --write`, then the tests.
 
 The lead's runbook is `specs/LEAD.md`.
 

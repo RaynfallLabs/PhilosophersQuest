@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "He 'had been sold away', so the dealers fit as well as the owners, and nothing points to either. Say that he had been apart from his kin for years, that slaves were often known by whose place they lived on, and that readers needed a way to tell which family was meant."
+  },
+  "check": {
+   "of": "2559f10f5275",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The notice bears it out: eight years, George Fisher, two uncles \"owned by McCoy\". He also asked after his sister Louisa's three children, so \"a sister and two uncles\" is a part of it; true as it stands.",
+   "sources": [
+    "https://www.informationwanted.org/items/show/109",
+    "https://en.wikipedia.org/wiki/Family_reunification_ads_after_emancipation"
+   ]
   }
  },
  "f88636d164": {
@@ -69,6 +80,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the lawmakers were after: 'The planters had lost their slaves and wanted hands for their cotton fields.' Without it, the ban on teaching children to read is the one I would jump at, since the slave laws had it."
+  },
+  "check": {
+   "of": "92642b291350",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The ban on renting outside the towns is in section 1, and its purpose is as keyed.",
+   "sources": [
+    "https://teachingamericanhistory.org/document/black-codes-of-mississippi/",
+    "https://grokipedia.com/page/Black_Codes_(United_States)"
+   ]
   }
  },
  "53630d99d2": {
@@ -105,6 +127,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Congress had passed a law in 1867, over his veto, to stop him from doing the very thing that he now did, and that the House charged him with breaking it. Without the law, the answer sounds like something any president may do, and pardoning Davis sounds worse."
+  },
+  "check": {
+   "of": "bfdbefa2059d",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "February 21 to 24 is three days; the stem says what he was charged with and does not claim that he broke the law.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Impeachment_of_Andrew_Johnson",
+    "https://www.senate.gov/about/powers-procedures/impeachment/impeachment-johnson.htm"
+   ]
   }
  },
  "19bd9302d4": {
@@ -141,42 +174,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem tells of South Carolina alone, and 'most Black men' can be read as most of all Black men, who lived in the South. Say that in 1867 Congress had made the beaten Southern states let Black men vote, but had no such hold on the states that had stayed in the Union; and ask 'Where could a state still turn Black men away by law?'"
-  }
- },
- "389a8176ef": {
-  "first": {
-   "question": "Riders of the Ku Klux Klan whipped and murdered Black voters in South Carolina. President Ulysses S. Grant suspended the right to go before a judge, called habeas corpus, in nine counties there in October 1871, and soldiers arrested hundreds of men. Black men made up most of the juries that tried them, and dozens of Klansmen pleaded guilty. Attorney General Amos Akerman came to the state himself and ran the fight. What had he done in the Civil War?",
-   "answer": "Served as a Confederate officer",
-   "choices": [
-    "Led a regiment of Black soldiers",
-    "Sat in the Confederate Congress",
-    "Served as a Confederate officer",
-    "Spied for the Union army"
-   ],
-   "context": "Congress had given Grant the power that April in the Ku Klux Klan Act. Akerman was a Georgia lawyer who had owned eleven slaves and had spoken against leaving the Union; Grant asked him to resign that December, and prosecutors later dropped many of the cases that were left. The Klan was broken in South Carolina, but other armed bands took up its work."
   },
-  "first_hash": "eea4525021",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "eea4525021",
-    "was": {
-     "question": "Riders of the Ku Klux Klan whipped and murdered Black voters in South Carolina. President Ulysses S. Grant suspended the right to go before a judge, called habeas corpus, in nine counties there in October 1871, and soldiers arrested hundreds of men. Black men made up most of the juries that tried them, and dozens of Klansmen pleaded guilty. Attorney General Amos Akerman came to the state himself and ran the fight. What had he done in the Civil War?",
-     "answer": "Served as a Confederate officer",
-     "choices": [
-      "Led a regiment of Black soldiers",
-      "Sat in the Confederate Congress",
-      "Served as a Confederate officer",
-      "Spied for the Union army"
-     ],
-     "context": "Congress had given Grant the power that April in the Ku Klux Klan Act. Akerman was a Georgia lawyer who had owned eleven slaves and had spoken against leaving the Union; Grant asked him to resign that December, and prosecutors later dropped many of the cases that were left. The Klan was broken in South Carolina, but other armed bands took up its work."
-    },
-    "why": "A leader of Black troops or a spy suited Akerman better by the stem, and a Confederate past only raised the why. The past is told now, and the question asks what he said about it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say where he came from and that his past was a surprise: he had been a lawyer in Georgia before the war, and few expected such a man to hunt the Klan. And drop the Confederate Congress, which fits just as well as the officer. As told, a spy or a leader of Black troops suits him better."
+  "check": {
+   "of": "15b5bfd8bbbd",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "11 of 21 Northern states, by PBS. Ten Southern states by the act of 1867, and Tennessee on its own, so \"most Southern states\" is false.",
+   "sources": [
+    "https://www.pbs.org/wgbh/americanexperience/features/grant-fifteenth",
+    "https://encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/fifteenth-amendment-framing-and-ratification",
+    "https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/02/19/black-male-suffrage/"
+   ]
   }
  },
  "d19d9279bf": {
@@ -213,6 +222,81 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The key is the wording of a sign, and 'the end of army rule' or 'the return of honest elections' would be the same sort of lie. Say that the Black men stood with the Republicans, that white Southerners hated the Northerners who had come south after the war and held office with Black votes, and that the sign took the killers' side."
+  },
+  "check": {
+   "of": "68dfd7cad23f",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The sign's words are exact. Not new, for the lead: the context tells of 2021 and of a stone set up in 2023, while the config says that nothing after 2016 is told.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colfax_massacre"
+   ]
+  }
+ },
+ "389a8176ef": {
+  "first": {
+   "question": "Riders of the Ku Klux Klan whipped and murdered Black voters in South Carolina. President Ulysses S. Grant suspended the right to go before a judge, called habeas corpus, in nine counties there in October 1871, and soldiers arrested hundreds of men. Black men made up most of the juries that tried them, and dozens of Klansmen pleaded guilty. Attorney General Amos Akerman came to the state himself and ran the fight. What had he done in the Civil War?",
+   "answer": "Served as a Confederate officer",
+   "choices": [
+    "Led a regiment of Black soldiers",
+    "Sat in the Confederate Congress",
+    "Served as a Confederate officer",
+    "Spied for the Union army"
+   ],
+   "context": "Congress had given Grant the power that April in the Ku Klux Klan Act. Akerman was a Georgia lawyer who had owned eleven slaves and had spoken against leaving the Union; Grant asked him to resign that December, and prosecutors later dropped many of the cases that were left. The Klan was broken in South Carolina, but other armed bands took up its work."
+  },
+  "first_hash": "eea4525021",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "eea4525021",
+    "was": {
+     "question": "Riders of the Ku Klux Klan whipped and murdered Black voters in South Carolina. President Ulysses S. Grant suspended the right to go before a judge, called habeas corpus, in nine counties there in October 1871, and soldiers arrested hundreds of men. Black men made up most of the juries that tried them, and dozens of Klansmen pleaded guilty. Attorney General Amos Akerman came to the state himself and ran the fight. What had he done in the Civil War?",
+     "answer": "Served as a Confederate officer",
+     "choices": [
+      "Led a regiment of Black soldiers",
+      "Sat in the Confederate Congress",
+      "Served as a Confederate officer",
+      "Spied for the Union army"
+     ],
+     "context": "Congress had given Grant the power that April in the Ku Klux Klan Act. Akerman was a Georgia lawyer who had owned eleven slaves and had spoken against leaving the Union; Grant asked him to resign that December, and prosecutors later dropped many of the cases that were left. The Klan was broken in South Carolina, but other armed bands took up its work."
+    },
+    "why": "A leader of Black troops or a spy suited Akerman better by the stem, and a Confederate past only raised the why. The past is told now, and the question asks what he said about it."
+   },
+   {
+    "round": "p10",
+    "from": "389a8176ef",
+    "was": {
+     "question": "Riders of the Ku Klux Klan whipped and murdered Black people in South Carolina to keep them from voting. President Ulysses S. Grant's soldiers arrested hundreds of men in the fall of 1871, and Attorney General Amos Akerman came to the state himself to run the fight. Akerman was a lawyer from Georgia who had owned eleven slaves and had served as a Confederate officer. When the war was lost, he said, men like him felt it to be their duty \"to let Confederate ideas rule us no longer.\" Which idea, one that the Klan still fought for, did he say should go to the grave with slavery?",
+     "answer": "The rule of one race over another",
+     "choices": [
+      "The right of a state to leave the Union",
+      "The duty to put one's own state first",
+      "The rule of one race over another",
+      "The hope of a new war with the North"
+     ],
+     "context": "Akerman's words were \"the subjugation of one race by the other.\" He had spoken against leaving the Union before the war. Grant used a law of April 1871, the Ku Klux Klan Act, to suspend the right to go before a judge, called habeas corpus, in nine counties. Black men made up most of the juries at the trials, and dozens of Klansmen pleaded guilty. Grant asked Akerman to resign that December, and prosecutors later dropped many of the cases that were left. The Klan was broken in South Carolina, but other armed bands took up its work."
+    },
+    "why": "he gave that up too (checker: fail); the same"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say where he came from and that his past was a surprise: he had been a lawyer in Georgia before the war, and few expected such a man to hunt the Klan. And drop the Confederate Congress, which fits just as well as the officer. As told, a spy or a leader of Black troops suits him better."
+  },
+  "check": {
+   "of": "11124dffb8e8",
+   "round": "k5",
+   "verdict": "fail",
+   "why": "A wrong choice is true by Akerman's own words. Right after \"to let Confederate ideas rule us no longer\", in the same passage, he says that one side in the war had contended \"for state rights and slavery\", that \"our surrender implied the giving up of all that had been in controversy\", and that men like him had resolved to discard \"the doctrines of state rights and slavery\". So he did say that state rights should go along with slavery, and both \"The right of a state to leave the Union\" and \"The duty to put one's own state first\" are state rights. Only \"one that the Klan still fought for\" stands against them, and the stem does not say what the Klan thought of secession. Replace both: \"The hope of help from Britain and France\" and \"The belief that cotton ruled the world\". Or keep them and let the stem rule them out: \"They gave up state rights too, he said. Which other idea, one that the Klan still fought for, did he say should go to the grave with slavery?\"",
+   "note": "The quotations in the stem and context are right as printed.",
+   "sources": [
+    "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/akerman-amos-t-1821-1880",
+    "https://ejournals.bc.edu/index.php/orac/article/view/18091",
+    "https://www.northcountrypublicradio.org/news/npr/nx-s1-5701386/the-man-who-took-on-the-klan",
+    "https://en.wikipedia.org/wiki/Amos_T._Akerman"
+   ]
   }
  }
 }
