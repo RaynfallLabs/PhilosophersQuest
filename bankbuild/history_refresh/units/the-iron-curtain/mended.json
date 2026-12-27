@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem hides who sent the message and where the money was to go, and 'outside pressures' makes me see Soviet troops crossing a border. Say that the $400 million was for Greece, whose government was fighting Communist rebels, and for Turkey, and that the message came from the British embassy."
+  },
+  "check": {
+   "of": "5e2a7dd40cf3",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The three wrong choices all came in 1948 and 1949, so knowing the order settles it.",
+   "sources": [
+    "https://grokipedia.com/page/Truman_Doctrine"
+   ]
   }
  },
  "353f608fad": {
@@ -69,6 +79,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that prices had been fixed by law since Hitler's time and that the occupiers had kept them so, and that farmers and shopkeepers hid what they had. Now 'ordered shopkeepers to sell their hidden stock' fits the full windows exactly, and I am never told that there were price controls to end."
+  },
+  "check": {
+   "of": "489aee804017",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The Austrian lesson is kept: the key and the context say that bad money and fixed prices had kept the goods off the shelves.",
+   "sources": [
+    "https://www.econlib.org/library/Enc/GermanEconomicMiracle.html"
+   ]
   }
  },
  "93fcfe355d": {
@@ -105,42 +125,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Truman wanted to keep the war inside Korea, and that MacArthur had called in public for carrying it into China. The stem tells only of his wrong guess about China, so it leads straight to the wrong choice."
-  }
- },
- "60eec18a4e": {
-  "first": {
-   "question": "Hungarians cut the Communist emblem out of their flags in the Hungarian Revolution of October 1956, and on November 1 Imre Nagy, the prime minister, declared that Hungary was leaving Moscow's alliance. Khrushchev's tanks came on November 4. Nagy sheltered in the Yugoslav embassy, came out on a written promise of safety from János Kádár, Moscow's new man in Budapest, and Soviet officers seized him. Kádár's court tried him in secret and had him hanged in June 1958. How did the cemetery's records hide the place where he lay?",
-   "answer": "They listed him under a woman's name",
-   "choices": [
-    "They listed him as a soldier dead since 1945",
-    "They listed him under a woman's name",
-    "They marked his row as ground not yet used",
-    "They said that his ashes had been scattered"
-   ],
-   "context": "In 1961, under Kádár, his body was moved in secret from the prison yard to a far corner of the cemetery, and the book there named a woman, Piroska Borbíró. About 2,500 Hungarians had died in the fighting and some 200,000 had fled. In June 1989, as Communist rule was failing, a crowd of about 250,000 came to see Nagy buried again under his own name."
   },
-  "first_hash": "c43784cb23",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "c43784cb23",
-    "was": {
-     "question": "Hungarians cut the Communist emblem out of their flags in the Hungarian Revolution of October 1956, and on November 1 Imre Nagy, the prime minister, declared that Hungary was leaving Moscow's alliance. Khrushchev's tanks came on November 4. Nagy sheltered in the Yugoslav embassy, came out on a written promise of safety from János Kádár, Moscow's new man in Budapest, and Soviet officers seized him. Kádár's court tried him in secret and had him hanged in June 1958. How did the cemetery's records hide the place where he lay?",
-     "answer": "They listed him under a woman's name",
-     "choices": [
-      "They listed him as a soldier dead since 1945",
-      "They listed him under a woman's name",
-      "They marked his row as ground not yet used",
-      "They said that his ashes had been scattered"
-     ],
-     "context": "In 1961, under Kádár, his body was moved in secret from the prison yard to a far corner of the cemetery, and the book there named a woman, Piroska Borbíró. About 2,500 Hungarians had died in the fighting and some 200,000 had fled. In June 1989, as Communist rule was failing, a crowd of about 250,000 came to see Nagy buried again under his own name."
-    },
-    "why": "Every choice would have hidden a grave, and nothing pointed to the woman's name. The odd fact is told now, and the question asks what came of it: the crowd of June 1989, which also shows why his grave had been hidden. New key; two wrong choices are real events of the two years after, and the third is the trial that never came."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four would hide a grave, and nothing points to the woman's name, so I can only guess. Give the woman's name in the stem and ask what the government feared would happen if people knew where he lay. Or say that the book named somebody who had never lived."
+  "check": {
+   "of": "6aa7e34b1599",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Truman's statement has both the lack of 'wholehearted support' and 'military commanders must be governed by the policies and directives issued to them'.",
+   "sources": [
+    "https://www.presidency.ucsb.edu/documents/statement-and-order-the-president-relieving-general-macarthur-his-commands",
+    "https://en.wikipedia.org/wiki/Relief_of_Douglas_MacArthur"
+   ]
   }
  },
  "58c61bdf9d": {
@@ -177,6 +172,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Berlin was split in two, and people could still walk from the East half to the West. Say that her question had no 'wall' in it and that he was the first to use the word; then the rumor of a wall no longer fits. Or ask the better question: what gave him away?"
+  },
+  "check": {
+   "of": "7a779b0c9410",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The printed record was read: Doherr asks about 'die Staatsgrenze am Brandenburger Tor' and Ulbricht brings up 'eine Mauer' himself.",
+   "sources": [
+    "https://www.chronik-der-mauer.de/system/files/dokument_pdf/56682_cdm-610615-pressekonferenz-ulbricht.pdf",
+    "https://en.wikipedia.org/wiki/Berlin_Wall"
+   ]
   }
  },
  "8d853abfd3": {
@@ -213,6 +219,80 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four warnings fit, and the one fact that settles it is missing: 'Hitler's army had marched into Prague in 1939, and people there had not forgotten German uniforms in their streets.'"
+  },
+  "check": {
+   "of": "c02d02c05950",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Warsaw_Pact_invasion_of_Czechoslovakia"
+   ]
+  }
+ },
+ "c61041fccc": {
+  "first": {
+   "question": "Hungarians cut the Communist emblem out of their flags in the Hungarian Revolution of October 1956, and on November 1 Imre Nagy, the prime minister, declared that Hungary was leaving Moscow's alliance. Khrushchev's tanks came on November 4. Nagy sheltered in the Yugoslav embassy, came out on a written promise of safety from János Kádár, Moscow's new man in Budapest, and Soviet officers seized him. Kádár's court tried him in secret and had him hanged in June 1958. How did the cemetery's records hide the place where he lay?",
+   "answer": "They listed him under a woman's name",
+   "choices": [
+    "They listed him as a soldier dead since 1945",
+    "They listed him under a woman's name",
+    "They marked his row as ground not yet used",
+    "They said that his ashes had been scattered"
+   ],
+   "context": "In 1961, under Kádár, his body was moved in secret from the prison yard to a far corner of the cemetery, and the book there named a woman, Piroska Borbíró. About 2,500 Hungarians had died in the fighting and some 200,000 had fled. In June 1989, as Communist rule was failing, a crowd of about 250,000 came to see Nagy buried again under his own name."
+  },
+  "first_hash": "c43784cb23",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c43784cb23",
+    "was": {
+     "question": "Hungarians cut the Communist emblem out of their flags in the Hungarian Revolution of October 1956, and on November 1 Imre Nagy, the prime minister, declared that Hungary was leaving Moscow's alliance. Khrushchev's tanks came on November 4. Nagy sheltered in the Yugoslav embassy, came out on a written promise of safety from János Kádár, Moscow's new man in Budapest, and Soviet officers seized him. Kádár's court tried him in secret and had him hanged in June 1958. How did the cemetery's records hide the place where he lay?",
+     "answer": "They listed him under a woman's name",
+     "choices": [
+      "They listed him as a soldier dead since 1945",
+      "They listed him under a woman's name",
+      "They marked his row as ground not yet used",
+      "They said that his ashes had been scattered"
+     ],
+     "context": "In 1961, under Kádár, his body was moved in secret from the prison yard to a far corner of the cemetery, and the book there named a woman, Piroska Borbíró. About 2,500 Hungarians had died in the fighting and some 200,000 had fled. In June 1989, as Communist rule was failing, a crowd of about 250,000 came to see Nagy buried again under his own name."
+    },
+    "why": "Every choice would have hidden a grave, and nothing pointed to the woman's name. The odd fact is told now, and the question asks what came of it: the crowd of June 1989, which also shows why his grave had been hidden. New key; two wrong choices are real events of the two years after, and the third is the trial that never came."
+   },
+   {
+    "round": "p1",
+    "from": "60eec18a4e",
+    "was": {
+     "question": "Hungarians rose in October 1956 against the Communists whom Moscow had set over them. It is called the Hungarian Revolution. Imre Nagy, the prime minister, took their side and declared that Hungary was leaving Moscow's alliance. Nikita Khrushchev sent in tanks and crushed them. János Kádár, Moscow's new man in Budapest, promised Nagy in writing that he would be safe, but Soviet officers seized him, and Kádár's court tried him in secret and had him hanged. In 1961, under Kádár, his body was moved in secret to a far corner of the city's cemetery, and the book of graves there was made to name a woman, Piroska Borbíró. Communist rule was failing in June 1989, when some 250,000 people came together in Budapest. What had they come to do?",
+     "answer": "See Nagy given a public funeral",
+     "choices": [
+      "Vote in the first free election",
+      "See Nagy given a public funeral",
+      "See Kádár put on trial at last",
+      "Cheer the last Soviet troops out"
+     ],
+     "context": "Nagy's coffin and four others stood on Heroes' Square in Budapest on June 16, 1989, thirty-one years to the day after he was hanged. An old file of the secret police had led to the grave. Three weeks later Hungary's supreme court cleared his name, and on that same day Kádár, who had lost his post the year before, died of cancer. No court had tried him. The first free election came the next spring, and the last Soviet troops left in June 1991. About 2,500 Hungarians had died in the fighting of 1956, and some 200,000 had fled."
+    },
+    "why": "'them' read as the tanks (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four would hide a grave, and nothing points to the woman's name, so I can only guess. Give the woman's name in the stem and ask what the government feared would happen if people knew where he lay. Or say that the book named somebody who had never lived."
+  },
+  "check": {
+   "of": "deb1c597c28f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Polish: in 'Khrushchev sent in tanks and crushed them' the word 'them' reads as the tanks. Better: 'sent in tanks and crushed the revolt.' The crowd of 250,000, the false entry, the secret file that led to the grave, the court's ruling and Kadar's death from cancer on the same day are borne out.",
+   "sources": [
+    "https://bbj.hu/budapest/culture/history/30-years-of-freedom-the-re-burial-of-imre-nagy-the-point-of-no-return-for-communism-in-hungary",
+    "https://kultura.hu/secret-file-revealed/",
+    "https://en.wikipedia.org/wiki/J%C3%A1nos_K%C3%A1d%C3%A1r"
+   ]
   }
  }
 }

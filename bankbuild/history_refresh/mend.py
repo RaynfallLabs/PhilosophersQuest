@@ -3,6 +3,7 @@
   mend plan  <round> [per]       write packets and briefs for every unit with a question to mend
   mend try   <round> <unit> ...  run every gate on a mender's file; changes nothing
   mend apply <round> <unit> ...  the same, then write final.json, card.json and mended.json
+  mend polish <round> <file>     the lead's own small rewordings, [[hash, old words, new words, why], ...], as a round
   mend checks <round> [size]     packets and briefs for the checkers (specs/CHECK_MEND.md)
   mend take   <round> <next>     put their verdicts in mended.json; what failed goes to <next>_findings.json
 
@@ -178,6 +179,43 @@ def apply(rnd: str, uids: list[str]) -> None:
         print(f'  {uid}: written')
 
 
+def polish(rnd: str, src: str) -> None:
+    """Turn the lead's rewordings into packets and files like a mender's, then `try` them. For a card, the
+    hash is `card:<unit>`, and the unit must have a question in the file too."""
+    todo: dict[str, list] = {}
+    for h, *rest in read_json(ROOT / src):
+        todo.setdefault(h, []).append(rest)
+    units: dict[str, dict] = {}
+    for uid, q in shipping():
+        h = stem_hash(q['question'])
+        if h not in todo:
+            continue
+        new, whys = {k: q[k] for k in PARTS}, []
+        for old, words, why in todo.pop(h):
+            text = json.dumps(new, ensure_ascii=False)
+            a, b = (json.dumps(x, ensure_ascii=False)[1:-1] for x in (old, words))
+            if not text.count(a) or (text.count(a) > 1 and old != new['answer']):
+                sys.exit(f'{h}: found {text.count(a)} times, not once: {old}')
+            new = json.loads(text.replace(a, b))
+            whys.append(why)
+        units.setdefault(uid, {})[h] = {**new, 'why': '; '.join(dict.fromkeys(whys))}
+    for uid, mended in units.items():
+        write_json(path(rnd, uid, 'in'), {'unit': uid, 'mend': [{'hash': h} for h in mended]})
+        out = {'unit': uid, 'mended': mended, 'kept': {}}
+        card = read_json(UNITS_DIR / uid / 'card.json')
+        for old, words, _ in todo.pop(f'card:{uid}', []):
+            if card['context_blurb'].count(old) != 1:
+                sys.exit(f'the card of {uid} does not hold this once: {old}')
+            card['context_blurb'] = card['context_blurb'].replace(old, words)
+            card['teaches'] = {h: t.replace(old, words) for h, t in card['teaches'].items()}
+            out['card'] = {k: card[k] for k in ('context_blurb', 'teaches')}
+        write_json(path(rnd, uid, 'out'), out)
+    if todo:
+        sys.exit(f'no such question: {sorted(todo)}')
+    print('units:', ' '.join(units))
+    check(rnd, list(units))
+
+
 def checks(rnd: str, size: int = 28) -> None:
     """Every mended question whose check does not cover it as it now stands, by unit."""
     drop, units = drops(), {}
@@ -241,7 +279,7 @@ if __name__ == '__main__':
     cmd, r, rest = sys.argv[1], sys.argv[2], sys.argv[3:]
     if cmd in ('plan', 'checks'):
         {'plan': plan, 'checks': checks}[cmd](r, *(int(x) for x in rest))
-    elif cmd == 'take':
-        take(r, rest[0])
+    elif cmd in ('take', 'polish'):
+        {'take': take, 'polish': polish}[cmd](r, rest[0])
     else:
         {'try': check, 'apply': apply}[cmd](r, rest)

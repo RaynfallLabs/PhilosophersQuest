@@ -1,0 +1,74 @@
+{
+ "db7d7fc8b1": {
+  "first": {
+   "question": "Johannes Gutenberg printed his Bible at Mainz in Germany about 1455, and by 1500 presses had worked in more than 250 towns of Europe. Pope Leo X declared in 1515 that printing had been perfected \"with God's assistance\". In the same decree he gave an order about it. What did he order?",
+   "answer": "Bishops to approve each book before it was printed",
+   "choices": [
+    "Priests to teach the poor of each parish to read",
+    "Bishops to approve each book before it was printed",
+    "Printers to print no book in any language but Latin",
+    "Monks to go back to copying holy books by hand"
+   ],
+   "context": "Presses had turned out millions of books, and Leo wrote that some of them attacked the faith or the good name of important people. A printer who disobeyed could see his books burned in public and pay a fine of 100 ducats. The archbishop of Mainz, Gutenberg's own city, had ordered a check in 1485 on books put into German."
+  },
+  "first_hash": "d3e2faca11",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d3e2faca11",
+    "was": {
+     "question": "Johannes Gutenberg printed his Bible at Mainz in Germany about 1455, and by 1500 presses had worked in more than 250 towns of Europe. Pope Leo X declared in 1515 that printing had been perfected \"with God's assistance\". In the same decree he gave an order about it. What did he order?",
+     "answer": "Bishops to approve each book before it was printed",
+     "choices": [
+      "Priests to teach the poor of each parish to read",
+      "Bishops to approve each book before it was printed",
+      "Printers to print no book in any language but Latin",
+      "Monks to go back to copying holy books by hand"
+     ],
+     "context": "Presses had turned out millions of books, and Leo wrote that some of them attacked the faith or the good name of important people. A printer who disobeyed could see his books burned in public and pay a fine of 100 ducats. The archbishop of Mainz, Gutenberg's own city, had ordered a check in 1485 on books put into German."
+    },
+    "why": "The stem had only the pope's praise, so teaching the poor to read or printing in Latin alone fit too. It now gives his reason to praise and his complaint, in his own picture of poison in the medicine, and the wrong choices are new."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One turn is missing: 'But he feared that false teaching would spread in print as fast as true.' Without a 'but', teaching the poor to read follows as well, and nothing shuts out Latin only."
+  }
+ },
+ "a128d5c343": {
+  "first": {
+   "question": "Petrarch hunted for books by ancient Romans that the world had lost, and at Verona in 1345 he found a collection of Cicero's letters. They showed him a Cicero who quarreled with his friends and changed sides, and it upset him. What did he do about it?",
+   "answer": "Wrote a scolding letter to Cicero",
+   "choices": [
+    "Burned the letters he had found",
+    "Gave up reading Cicero's books",
+    "Wrote a scolding letter to Cicero",
+    "Left the worst letters out of his copy"
+   ],
+   "context": "Cicero had been dead for nearly 1,400 years. Petrarch ended his letter \"Farewell forever, my Cicero\", and he wrote to Livy, Virgil and Homer too. The scholars who followed him, called humanists, read the ancients as living teachers. Monks had copied most of the Roman books they found."
+  },
+  "first_hash": "d66917802a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d66917802a",
+    "was": {
+     "question": "Petrarch hunted for books by ancient Romans that the world had lost, and at Verona in 1345 he found a collection of Cicero's letters. They showed him a Cicero who quarreled with his friends and changed sides, and it upset him. What did he do about it?",
+     "answer": "Wrote a scolding letter to Cicero",
+     "choices": [
+      "Burned the letters he had found",
+      "Gave up reading Cicero's books",
+      "Wrote a scolding letter to Cicero",
+      "Left the worst letters out of his copy"
+     ],
+     "context": "Cicero had been dead for nearly 1,400 years. Petrarch ended his letter \"Farewell forever, my Cicero\", and he wrote to Livy, Virgil and Homer too. The scholars who followed him, called humanists, read the ancients as living teachers. Monks had copied most of the Roman books they found."
+    },
+    "why": "We were not told who Cicero was to Petrarch, and several things that an upset man might do fit. The stem now tells of the letter to a dead man, the best part of the story, and asks what had caused it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Cicero had been his hero since boyhood, that Cicero was nearly 1,400 years dead, and that Petrarch treated the old writers as living friends. Leaving out the worst letters and giving up Cicero's books both fit a man who was only 'upset'."
+  }
+ }
+}

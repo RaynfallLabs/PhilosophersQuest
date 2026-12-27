@@ -33,6 +33,19 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give one more pointer to the man, such as that the pictures show him again and again in places where other tellers of the story leave him out, or that the tapestry was kept in his own cathedral. By the stem alone William's wife or his ally could hold the land."
+  },
+  "check": {
+   "of": "6289a3d4d89a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Checked: Odo in the pictures four times, the cathedral his work, held there to the 1700s, Wadard and Vital tenants of his in Domesday. The bishop-and-cathedral clue is reasoning, not a tell.",
+   "sources": [
+    "https://grokipedia.com/page/Bayeux_Tapestry",
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "https://en.wikipedia.org/wiki/Vital_of_Bayeux",
+    "https://en.wikipedia.org/wiki/Odo_of_Bayeux"
+   ]
   }
  },
  "532c3ce336": {
@@ -69,6 +82,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Valla was a master of old Latin and had only the text to go by, or give one of the words that no Roman of the 300s would have used. A late seal or a late handwriting fits the stem as it is."
+  },
+  "check": {
+   "of": "84ac83d86e27",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Both quotations match Coleman's translation word for word ('together with all our satraps'; 'Whoever heard of satraps being mentioned in the councils of the Romans?'). Valla himself says that Constantine was baptized and a Christian, so that choice is false.",
+   "sources": [
+    "https://history.hanover.edu/texts/vallapart2.html"
+   ]
   }
  },
  "7fc78d382f": {
@@ -105,6 +128,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says who Sundiata was or when he lived. Say: 'Sundiata founded the empire of Mali about 1235. No grave or writing of his has been found, and the famous travelers came a century later.' Without that, the traveler, the tomb and the letter all fit."
+  },
+  "check": {
+   "of": "13743a76fb7b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Ibn Khaldun is the earliest outside written source; no record of Sundiata's own time is known. The three wrong sources are all false for Sundiata.",
+   "sources": [
+    "https://grokipedia.com/page/Sundiata_Keita"
+   ]
   }
  },
  "3c46a18da6": {
@@ -141,42 +174,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Marco's book tells of sailing home with the Khan's envoys and names them, and that no Chinese paper is known to name Marco himself. As it stands, his own name or his wages would be better proof than the answer."
-  }
- },
- "0720c184a7": {
-  "first": {
-   "question": "Ibn Battuta came home to Morocco after about twenty-five years of travel and told the court about the sultan of Delhi, in India. The courtiers whispered that he must be a liar. But a minister warned the historian Ibn Khaldun not to throw out a story just because he had never seen such a thing himself. Ibn Khaldun wrote down what Ibn Battuta had told them. What had the sultan done?",
-   "answer": "Shot coins into the crowd from catapults",
-   "choices": [
-    "Shot coins into the crowd from catapults",
-    "Paved the road to his palace with silver",
-    "Given a horse to every beggar in the city",
-    "Kept tame lions on both sides of his throne"
-   ],
-   "context": "Ibn Battuta's own book says that the catapults rode on elephants. The minister told of a boy brought up in a prison, who had seen no animal but rats and so took a sheep for a kind of rat. Not every page of Ibn Battuta's book tells what he saw. He told his story to a court writer, who filled out the pages on Damascus and Mecca from an older traveler's book and did not say so. A source can be right in one place and borrowed in another."
   },
-  "first_hash": "57e7c4c9b1",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "57e7c4c9b1",
-    "was": {
-     "question": "Ibn Battuta came home to Morocco after about twenty-five years of travel and told the court about the sultan of Delhi, in India. The courtiers whispered that he must be a liar. But a minister warned the historian Ibn Khaldun not to throw out a story just because he had never seen such a thing himself. Ibn Khaldun wrote down what Ibn Battuta had told them. What had the sultan done?",
-     "answer": "Shot coins into the crowd from catapults",
-     "choices": [
-      "Shot coins into the crowd from catapults",
-      "Paved the road to his palace with silver",
-      "Given a horse to every beggar in the city",
-      "Kept tame lions on both sides of his throne"
-     ],
-     "context": "Ibn Battuta's own book says that the catapults rode on elephants. The minister told of a boy brought up in a prison, who had seen no animal but rats and so took a sheep for a kind of rat. Not every page of Ibn Battuta's book tells what he saw. He told his story to a court writer, who filled out the pages on Damascus and Mecca from an older traveler's book and did not say so. A source can be right in one place and borrowed in another."
-    },
-    "why": "All four royal wonders were equally wild, and nobody could reason to the coins. The coins are now told in the stem, with their occasion, and the question keys what the minister's story of the boy meant. Key changed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four choices are equally wild, and nothing points to one. Tell the scene (the sultan coming home to his city from a journey, crowds out to meet him, wanting to show how open-handed he was), or tell the coins and ask instead what the minister's advice to Ibn Khaldun teaches a historian."
+  "check": {
+   "of": "aaffa6e12909",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "De Rachewiltz bears out the order of 1290, the same three names in the same order, Marco's lack of Chinese and the missing tea.",
+   "sources": [
+    "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/fe1bf9ee-966a-4edb-bce8-ee815c4f311a/content"
+   ]
   }
  },
  "9b359b8959": {
@@ -213,6 +220,79 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four rules would serve officials who did not want Africans named. Say that by then nearly every scholar agreed with Caton-Thompson, so that the government could not claim that other builders had been proved; or give the rule and ask what it was meant to hide."
+  },
+  "check": {
+   "of": "25d0c2e27b86",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The order of 1970, the wall height (11 m), Caton-Thompson's finding and the three false builders are all borne out. The stem's motive (settlers said that Africans could build nothing great) points to the key by reasoning only.",
+   "sources": [
+    "https://www.ebsco.com/research-starters/history/history-censorship-zimbabwe",
+    "https://grokipedia.com/page/Great_Zimbabwe"
+   ]
+  }
+ },
+ "94cbffe5ca": {
+  "first": {
+   "question": "Ibn Battuta came home to Morocco after about twenty-five years of travel and told the court about the sultan of Delhi, in India. The courtiers whispered that he must be a liar. But a minister warned the historian Ibn Khaldun not to throw out a story just because he had never seen such a thing himself. Ibn Khaldun wrote down what Ibn Battuta had told them. What had the sultan done?",
+   "answer": "Shot coins into the crowd from catapults",
+   "choices": [
+    "Shot coins into the crowd from catapults",
+    "Paved the road to his palace with silver",
+    "Given a horse to every beggar in the city",
+    "Kept tame lions on both sides of his throne"
+   ],
+   "context": "Ibn Battuta's own book says that the catapults rode on elephants. The minister told of a boy brought up in a prison, who had seen no animal but rats and so took a sheep for a kind of rat. Not every page of Ibn Battuta's book tells what he saw. He told his story to a court writer, who filled out the pages on Damascus and Mecca from an older traveler's book and did not say so. A source can be right in one place and borrowed in another."
+  },
+  "first_hash": "57e7c4c9b1",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "57e7c4c9b1",
+    "was": {
+     "question": "Ibn Battuta came home to Morocco after about twenty-five years of travel and told the court about the sultan of Delhi, in India. The courtiers whispered that he must be a liar. But a minister warned the historian Ibn Khaldun not to throw out a story just because he had never seen such a thing himself. Ibn Khaldun wrote down what Ibn Battuta had told them. What had the sultan done?",
+     "answer": "Shot coins into the crowd from catapults",
+     "choices": [
+      "Shot coins into the crowd from catapults",
+      "Paved the road to his palace with silver",
+      "Given a horse to every beggar in the city",
+      "Kept tame lions on both sides of his throne"
+     ],
+     "context": "Ibn Battuta's own book says that the catapults rode on elephants. The minister told of a boy brought up in a prison, who had seen no animal but rats and so took a sheep for a kind of rat. Not every page of Ibn Battuta's book tells what he saw. He told his story to a court writer, who filled out the pages on Damascus and Mecca from an older traveler's book and did not say so. A source can be right in one place and borrowed in another."
+    },
+    "why": "All four royal wonders were equally wild, and nobody could reason to the coins. The coins are now told in the stem, with their occasion, and the question keys what the minister's story of the boy meant. Key changed."
+   },
+   {
+    "round": "p1",
+    "from": "0720c184a7",
+    "was": {
+     "question": "Ibn Battuta came home to Morocco after about twenty-five years of travel. He told the court that the sultan of Delhi, in India, had bags of coins shot into the crowd from catapults whenever he came home from a journey. Men at court said in whispers that Ibn Battuta must be lying, and Ibn Khaldun, a young historian, doubted him too. A minister answered with a story. A boy grew up in a prison with his father and saw no animals there but rats. When his father told him what a sheep was, the boy was sure that it was a kind of rat. What was the minister warning Ibn Khaldun not to do?",
+     "answer": "Call a thing false because he had never seen it",
+     "choices": [
+      "Repeat a story before he had checked it",
+      "Trust a man who had been away so long",
+      "Call a thing false because he had never seen it",
+      "Laugh at a man who was older than he was"
+     ],
+     "context": "Ibn Khaldun wrote both stories down in his great book on history. Ibn Battuta's own book says that the catapults rode on elephants. Not every page of that book tells what he saw himself, for the court writer who took down his story filled out the pages on Damascus and Mecca from an older traveler's book and did not say so. A source can be right in one place and borrowed in another."
+    },
+    "why": "he had written no history yet (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four choices are equally wild, and nothing points to one. Tell the scene (the sultan coming home to his city from a journey, crowds out to meet him, wanting to show how open-handed he was), or tell the coins and ask instead what the minister's advice to Ibn Khaldun teaches a historian."
+  },
+  "check": {
+   "of": "0219bc9d9409",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Small polish: Ibn Khaldun was in his twenties and had written no history yet, so 'a young man who would become a great historian' is more exact than 'a young historian'. The bags of coins, the whispers, the rats and the sheep, and the minister's warning all stand in the Muqaddimah.",
+   "sources": [
+    "https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_16.htm"
+   ]
   }
  },
  "7d2e391354": {
@@ -244,11 +324,38 @@
      "context": "When Landa asked for the letter B, he said \"be,\" so the helper drew the sign for the sound be. The sentence is ma in kati, and some scholars think that the helper was tired of the questions. Landa had burned the books because he thought them full of lies of the devil, and that same summer he had Maya people tortured to make them confess to praying to their old gods. His list was lost until the 1860s, and then scholars could make little use of it until Knorozov saw what the signs in the list were."
     },
     "why": "The helper's sentence was an odd quotation that nobody could reach, and 'The books are gone' fitted better. The question now asks what matters, why Landa's list was no alphabet, with the clue of 'be' in the stem; the sentence moves to the context. Key changed."
+   },
+   {
+    "round": "p1",
+    "from": "7d2e391354",
+    "was": {
+     "question": "Diego de Landa, a Spanish friar in Mexico, burned many books of the Maya people in 1562, because he thought them full of lies of the devil. In time no one was left who could read Maya writing. But Landa had also asked a Maya helper to draw the Maya sign for each letter of the Spanish alphabet, and he put the list in a book. For the letter B he said \"be,\" as Spaniards do. Scholars who tried to use the list as an alphabet got nowhere. In 1952 Yuri Knorozov, a scholar in Russia, saw what the list really was, and people began to read Maya writing again. What had the helper drawn?",
+     "answer": "Signs for the sounds that he heard",
+     "choices": [
+      "Signs that he made up to fool Landa",
+      "Signs from another people's writing",
+      "Signs for the names of the Maya gods",
+      "Signs for the sounds that he heard"
+     ],
+     "context": "Landa wanted letters, but these Maya signs stand for whole syllables. When he said \"be,\" the helper drew the sign for the sound be. The helper also wrote one whole sentence for him, ma in kati, \"I do not want to,\" and some scholars think that the man was tired of the questions. In that same summer of 1562 Landa had Maya people tortured to make them confess to praying to their old gods. Only four Maya books are known today."
+    },
+    "why": "letters stand for sounds too; the syllable is the point (reader)"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "An odd quotation that no class teaches, and 'The books are gone' fits the stem better. Say that the friar kept pressing the helper, who grew tired of being told to write; or ask the thing that matters: why Landa's list did not work as an alphabet."
+  },
+  "check": {
+   "of": "f9a0cdd665ba",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/De_Landa_alphabet",
+    "https://en.wikipedia.org/wiki/Maya_script"
+   ]
   }
  }
 }
