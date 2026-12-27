@@ -1,40 +1,4 @@
 {
- "99b9b1cc48": {
-  "first": {
-   "question": "Fire burned most of Chartres Cathedral, in France, in 1194, and its people built it again. Stone braces outside the walls helped to hold up the roof, so the walls could be opened for huge windows. Their colored glass told stories from the Bible to people who mostly could not read. But the lowest pictures in some of the windows show something else. What do they show?",
-   "answer": "Bakers and shoemakers at work",
-   "choices": [
-    "Monks copying out books",
-    "Bakers and shoemakers at work",
-    "Soldiers guarding a city wall",
-    "Travelers crossing the sea"
-   ],
-   "context": "Butchers and moneychangers are there too. People used to say that these trades had paid for the windows, but most historians now doubt it, because a window cost far too much. The braces are called flying buttresses, and the style of building is called Gothic. Cologne Cathedral, in Germany, was begun in 1248 and finished in 1880, and for some 400 of those years a huge crane stood on its unfinished tower."
-  },
-  "first_hash": "1a73d74bad",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "1a73d74bad",
-    "was": {
-     "question": "Fire burned most of Chartres Cathedral, in France, in 1194, and its people built it again. Stone braces outside the walls helped to hold up the roof, so the walls could be opened for huge windows. Their colored glass told stories from the Bible to people who mostly could not read. But the lowest pictures in some of the windows show something else. What do they show?",
-     "answer": "Bakers and shoemakers at work",
-     "choices": [
-      "Monks copying out books",
-      "Bakers and shoemakers at work",
-      "Soldiers guarding a city wall",
-      "Travelers crossing the sea"
-     ],
-     "context": "Butchers and moneychangers are there too. People used to say that these trades had paid for the windows, but most historians now doubt it, because a window cost far too much. The braces are called flying buttresses, and the style of building is called Gothic. Cologne Cathedral, in Germany, was begun in 1248 and finished in 1880, and for some 400 of those years a huge crane stood on its unfinished tower."
-    },
-    "why": "Nothing in the stem settled which odd picture was at the bottom. The picture is now told, and the question asks what people took it to mean; the lords who gave windows are in the stem as the clue. Key changed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four choices are equally likely by the stem. Say what the trades had to do with the windows (that they are often said to have helped pay for them), or show the bakers and ask why they are there."
-  }
- },
  "83a07f4451": {
   "first": {
    "question": "Bologna, in Italy, had one of the first universities in Europe. In the 1300s a professor of law there had to begin his lecture as soon as a church bell stopped ringing for morning mass. If he was late, he had to pay a fine, and he was not allowed to run over his time. Who fined him?",
@@ -141,6 +105,58 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the knights had against the people sent away: that many of them owed money to lenders, and had complained of it for years. Without that the bargain is a blank, and Italians (bankers) or Scots (enemies) could be guessed."
+  }
+ },
+ "c5aa0c4326": {
+  "first": {
+   "question": "Fire burned most of Chartres Cathedral, in France, in 1194, and its people built it again. Stone braces outside the walls helped to hold up the roof, so the walls could be opened for huge windows. Their colored glass told stories from the Bible to people who mostly could not read. But the lowest pictures in some of the windows show something else. What do they show?",
+   "answer": "Bakers and shoemakers at work",
+   "choices": [
+    "Monks copying out books",
+    "Bakers and shoemakers at work",
+    "Soldiers guarding a city wall",
+    "Travelers crossing the sea"
+   ],
+   "context": "Butchers and moneychangers are there too. People used to say that these trades had paid for the windows, but most historians now doubt it, because a window cost far too much. The braces are called flying buttresses, and the style of building is called Gothic. Cologne Cathedral, in Germany, was begun in 1248 and finished in 1880, and for some 400 of those years a huge crane stood on its unfinished tower."
+  },
+  "first_hash": "1a73d74bad",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "1a73d74bad",
+    "was": {
+     "question": "Fire burned most of Chartres Cathedral, in France, in 1194, and its people built it again. Stone braces outside the walls helped to hold up the roof, so the walls could be opened for huge windows. Their colored glass told stories from the Bible to people who mostly could not read. But the lowest pictures in some of the windows show something else. What do they show?",
+     "answer": "Bakers and shoemakers at work",
+     "choices": [
+      "Monks copying out books",
+      "Bakers and shoemakers at work",
+      "Soldiers guarding a city wall",
+      "Travelers crossing the sea"
+     ],
+     "context": "Butchers and moneychangers are there too. People used to say that these trades had paid for the windows, but most historians now doubt it, because a window cost far too much. The braces are called flying buttresses, and the style of building is called Gothic. Cologne Cathedral, in Germany, was begun in 1248 and finished in 1880, and for some 400 of those years a huge crane stood on its unfinished tower."
+    },
+    "why": "Nothing in the stem settled which odd picture was at the bottom. The picture is now told, and the question asks what people took it to mean; the lords who gave windows are in the stem as the clue. Key changed."
+   },
+   {
+    "round": "p2",
+    "from": "99b9b1cc48",
+    "was": {
+     "question": "Fire burned most of Chartres Cathedral, in France, in 1194, and its people built it again with walls full of colored glass. The windows told stories from the Bible to crowds who mostly could not read. Some of the lords and churchmen who gave a window are shown in it, on their knees. But the lowest pictures in other windows show bakers, shoemakers and butchers at work. People used to believe that the trades had earned those pictures by something that they did, though most historians now doubt it. What was it?",
+     "answer": "They had paid for those windows",
+     "choices": [
+      "They had made the colored glass",
+      "They had paid for those windows",
+      "They had put out the great fire",
+      "They had fed the builders for free"
+     ],
+     "context": "It seemed a fair guess, since other givers were shown in the windows that they gave. But one window cost about as much as a mansion, and the trades of Chartres had not yet formed guilds that could gather the money. The cathedral's clergy may have wanted to show that the Church was for working people too. Stone arches outside the walls, called flying buttresses, carried the push of the roof and made room for so much glass."
+    },
+    "why": "why historians doubt it (F49)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four choices are equally likely by the stem. Say what the trades had to do with the windows (that they are often said to have helped pay for them), or show the bakers and ask why they are there."
   }
  }
 }

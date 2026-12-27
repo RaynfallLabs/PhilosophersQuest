@@ -35,42 +35,6 @@
    "needs": "Say how spices reached Europe in 1492: no European ship had yet sailed to the Indies, and the spices came by sea and by camel through many lands and markets. As it stands, sunk ships or rotted loads would explain a high price as well."
   }
  },
- "382b00de9f": {
-  "first": {
-   "question": "Vasco da Gama came back to India in 1502 with warships. Off the coast he stopped a ship that was bringing Muslim pilgrims home from Mecca, with 300 people or more aboard, men, women and children. They offered him their riches for their lives. He had the ship robbed and then burned with the people in it. Thomé Lopes, a clerk in the fleet, wrote that da Gama acted \"with great cruelty and without any mercy\". What reason did da Gama give?",
-   "answer": "A mob ashore had killed Portuguese traders",
-   "choices": [
-    "Muslims had closed Jerusalem to Christians",
-    "The ship had been the first to open fire",
-    "A mob ashore had killed Portuguese traders",
-    "A friendly Indian king had asked him to"
-   ],
-   "context": "The mob at Calicut had killed more than fifty Portuguese in December 1500, after Pedro Álvares Cabral seized a loaded Arab ship there. Cabral had already answered it: his men killed the crews of about ten ships, some 600 people, and his guns fired on the city for a whole day. Lopes counted 240 men aboard the pilgrims' ship, besides the women and children. Other accounts run from 200 men to 380, and one chronicler wrote of 700 dead."
-  },
-  "first_hash": "7f08ef4967",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "7f08ef4967",
-    "was": {
-     "question": "Vasco da Gama came back to India in 1502 with warships. Off the coast he stopped a ship that was bringing Muslim pilgrims home from Mecca, with 300 people or more aboard, men, women and children. They offered him their riches for their lives. He had the ship robbed and then burned with the people in it. Thomé Lopes, a clerk in the fleet, wrote that da Gama acted \"with great cruelty and without any mercy\". What reason did da Gama give?",
-     "answer": "A mob ashore had killed Portuguese traders",
-     "choices": [
-      "Muslims had closed Jerusalem to Christians",
-      "The ship had been the first to open fire",
-      "A mob ashore had killed Portuguese traders",
-      "A friendly Indian king had asked him to"
-     ],
-     "context": "The mob at Calicut had killed more than fifty Portuguese in December 1500, after Pedro Álvares Cabral seized a loaded Arab ship there. Cabral had already answered it: his men killed the crews of about ten ships, some 600 people, and his guns fired on the city for a whole day. Lopes counted 240 men aboard the pilgrims' ship, besides the women and children. Other accounts run from 200 men to 380, and one chronicler wrote of 700 dead."
-    },
-    "why": "No earlier quarrel stood in the stem, so Jerusalem or an Indian ally fitted. It now says that da Gama called it revenge and for which fleet, and only a killing answers that. Lopes's judgment stays in the stem and Cabral's guns in the context, as the lead ruled. Same key, reworded."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem says nothing of any earlier quarrel, so hatred over Jerusalem or a favor to an Indian ally fits as well. Say: 'Another Portuguese fleet had been in India two years before, and it had come home with a grievance.'"
-  }
- },
  "4c730bc00a": {
   "first": {
    "question": "The Victoria, one of Magellan's five ships, was nearly home in July 1522 when hunger drove her into the Cape Verde Islands, off Africa. The men who rowed ashore for rice came back with news. Antonio Pigafetta, who had been away for almost three years, was more surprised than anyone. What was the news?",
@@ -105,6 +69,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Pigafetta 'had written in his diary every single day of the voyage' and that the ship had sailed west all the way around the world. Without that, a dead king or a war is just as good a piece of news."
+  }
+ },
+ "9e5349f01c": {
+  "first": {
+   "question": "Vasco da Gama came back to India in 1502 with warships. Off the coast he stopped a ship that was bringing Muslim pilgrims home from Mecca, with 300 people or more aboard, men, women and children. They offered him their riches for their lives. He had the ship robbed and then burned with the people in it. Thomé Lopes, a clerk in the fleet, wrote that da Gama acted \"with great cruelty and without any mercy\". What reason did da Gama give?",
+   "answer": "A mob ashore had killed Portuguese traders",
+   "choices": [
+    "Muslims had closed Jerusalem to Christians",
+    "The ship had been the first to open fire",
+    "A mob ashore had killed Portuguese traders",
+    "A friendly Indian king had asked him to"
+   ],
+   "context": "The mob at Calicut had killed more than fifty Portuguese in December 1500, after Pedro Álvares Cabral seized a loaded Arab ship there. Cabral had already answered it: his men killed the crews of about ten ships, some 600 people, and his guns fired on the city for a whole day. Lopes counted 240 men aboard the pilgrims' ship, besides the women and children. Other accounts run from 200 men to 380, and one chronicler wrote of 700 dead."
+  },
+  "first_hash": "7f08ef4967",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "7f08ef4967",
+    "was": {
+     "question": "Vasco da Gama came back to India in 1502 with warships. Off the coast he stopped a ship that was bringing Muslim pilgrims home from Mecca, with 300 people or more aboard, men, women and children. They offered him their riches for their lives. He had the ship robbed and then burned with the people in it. Thomé Lopes, a clerk in the fleet, wrote that da Gama acted \"with great cruelty and without any mercy\". What reason did da Gama give?",
+     "answer": "A mob ashore had killed Portuguese traders",
+     "choices": [
+      "Muslims had closed Jerusalem to Christians",
+      "The ship had been the first to open fire",
+      "A mob ashore had killed Portuguese traders",
+      "A friendly Indian king had asked him to"
+     ],
+     "context": "The mob at Calicut had killed more than fifty Portuguese in December 1500, after Pedro Álvares Cabral seized a loaded Arab ship there. Cabral had already answered it: his men killed the crews of about ten ships, some 600 people, and his guns fired on the city for a whole day. Lopes counted 240 men aboard the pilgrims' ship, besides the women and children. Other accounts run from 200 men to 380, and one chronicler wrote of 700 dead."
+    },
+    "why": "No earlier quarrel stood in the stem, so Jerusalem or an Indian ally fitted. It now says that da Gama called it revenge and for which fleet, and only a killing answers that. Lopes's judgment stays in the stem and Cabral's guns in the context, as the lead ruled. Same key, reworded."
+   },
+   {
+    "round": "p2",
+    "from": "382b00de9f",
+    "was": {
+     "question": "Vasco da Gama came back to India in 1502 with warships. Off the coast he stopped a ship that was bringing Muslim pilgrims home from Mecca, with 300 people or more aboard, men, women and children. They offered him their riches for their lives. He had the ship robbed and then burned with the people in it. Thomé Lopes, a clerk in the fleet, wrote that he acted \"with great cruelty and without any mercy\". Da Gama called it revenge. Two years before, another Portuguese fleet had come to trade at Calicut, a city on that coast. What had happened to it there?",
+     "answer": "A mob ashore had killed its traders",
+     "choices": [
+      "The king had laughed at its gifts",
+      "A mob ashore had killed its traders",
+      "Merchants had sold it bad pepper",
+      "The city had closed its harbor to it"
+     ],
+     "context": "The mob had killed more than fifty Portuguese in December 1500, after their captain, Pedro Álvares Cabral, seized a loaded Arab ship. Cabral had already answered it: his men killed the crews of about ten ships, some 600 people, and his guns fired on the city for a whole day. Da Gama said that the owner of the pilgrims' ship had helped to stir up the mob. Lopes counted 240 men aboard that ship, besides the women and children, and one chronicler wrote of 700 dead."
+    },
+    "why": "ties the ship to the city (F39)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says nothing of any earlier quarrel, so hatred over Jerusalem or a favor to an Indian ally fits as well. Say: 'Another Portuguese fleet had been in India two years before, and it had come home with a grievance.'"
   }
  }
 }

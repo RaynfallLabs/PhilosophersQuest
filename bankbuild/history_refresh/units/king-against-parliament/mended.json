@@ -35,42 +35,6 @@
    "needs": "Say that he was king of Scotland as well, that his judges had upheld the ship tax (or else 'the judges had ruled it unlawful' fits best of all), and that he now needed far more money than the tax brought in. The Irish rising of 1641 is one year off, and the stem does not shut it out."
   }
  },
- "2067d81e98": {
-  "first": {
-   "question": "King Charles I walked into the House of Commons on January 4, 1642, with armed men at the door, to arrest five members for treason. The five had slipped away. He asked William Lenthall, the Speaker, whose job was to keep order there, where they were. Lenthall fell on his knees. What did he tell the king?",
-   "answer": "He could see and say only what the House directed",
-   "choices": [
-    "He could see and say only what the House directed",
-    "He had given the five his word that he would not say",
-    "The law gave no king the right to sit in that room",
-    "The five had not come to the House at all that day"
-   ],
-   "context": "John Rushworth, a clerk, was there and wrote it down. By his account Lenthall said that he had \"neither Eyes to see, nor Tongue to speak in this Place\" but as the House directed him. Speakers before him had mostly been the king's men. \"All the birds are flown,\" said the king. He left London six days later, and the civil war began that August. No king or queen has entered the Commons at work since."
-  },
-  "first_hash": "0b4328ba1e",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "0b4328ba1e",
-    "was": {
-     "question": "King Charles I walked into the House of Commons on January 4, 1642, with armed men at the door, to arrest five members for treason. The five had slipped away. He asked William Lenthall, the Speaker, whose job was to keep order there, where they were. Lenthall fell on his knees. What did he tell the king?",
-     "answer": "He could see and say only what the House directed",
-     "choices": [
-      "He could see and say only what the House directed",
-      "He had given the five his word that he would not say",
-      "The law gave no king the right to sit in that room",
-      "The five had not come to the House at all that day"
-     ],
-     "context": "John Rushworth, a clerk, was there and wrote it down. By his account Lenthall said that he had \"neither Eyes to see, nor Tongue to speak in this Place\" but as the House directed him. Speakers before him had mostly been the king's men. \"All the birds are flown,\" said the king. He left London six days later, and the civil war began that August. No king or queen has entered the Commons at work since."
-    },
-    "why": "'Keep order' did not say whose man the Speaker was. The stem now says that he spoke for the whole House, that Speakers before him had served the king, and that he refused; the dead choice (the five had not come) is gone. Same key."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "'Keep order' does not tell me whose man the Speaker was. Say that he spoke for the members of the House, and that many Speakers before him had done as the king wished. As it stands, a promise to the five or a rule against kings in the chamber fits as well."
-  }
- },
  "8476dc5a47": {
   "first": {
    "question": "King Charles I's men in the civil war were called Cavaliers, and Parliament's men were called Roundheads, for the short hair that some of them wore. Oliver Cromwell raised horsemen for Parliament, and in 1643 some leaders on his own side complained of the captains he had chosen. What did they dislike about these men?",
@@ -249,6 +213,58 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that James had kept a large army camped near London when there was no war. The stem gives his misuse of the laws but not of the army, so that going to war or choosing ministers looks just as likely."
+  }
+ },
+ "b99862a482": {
+  "first": {
+   "question": "King Charles I walked into the House of Commons on January 4, 1642, with armed men at the door, to arrest five members for treason. The five had slipped away. He asked William Lenthall, the Speaker, whose job was to keep order there, where they were. Lenthall fell on his knees. What did he tell the king?",
+   "answer": "He could see and say only what the House directed",
+   "choices": [
+    "He could see and say only what the House directed",
+    "He had given the five his word that he would not say",
+    "The law gave no king the right to sit in that room",
+    "The five had not come to the House at all that day"
+   ],
+   "context": "John Rushworth, a clerk, was there and wrote it down. By his account Lenthall said that he had \"neither Eyes to see, nor Tongue to speak in this Place\" but as the House directed him. Speakers before him had mostly been the king's men. \"All the birds are flown,\" said the king. He left London six days later, and the civil war began that August. No king or queen has entered the Commons at work since."
+  },
+  "first_hash": "0b4328ba1e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "0b4328ba1e",
+    "was": {
+     "question": "King Charles I walked into the House of Commons on January 4, 1642, with armed men at the door, to arrest five members for treason. The five had slipped away. He asked William Lenthall, the Speaker, whose job was to keep order there, where they were. Lenthall fell on his knees. What did he tell the king?",
+     "answer": "He could see and say only what the House directed",
+     "choices": [
+      "He could see and say only what the House directed",
+      "He had given the five his word that he would not say",
+      "The law gave no king the right to sit in that room",
+      "The five had not come to the House at all that day"
+     ],
+     "context": "John Rushworth, a clerk, was there and wrote it down. By his account Lenthall said that he had \"neither Eyes to see, nor Tongue to speak in this Place\" but as the House directed him. Speakers before him had mostly been the king's men. \"All the birds are flown,\" said the king. He left London six days later, and the civil war began that August. No king or queen has entered the Commons at work since."
+    },
+    "why": "'Keep order' did not say whose man the Speaker was. The stem now says that he spoke for the whole House, that Speakers before him had served the king, and that he refused; the dead choice (the five had not come) is gone. Same key."
+   },
+   {
+    "round": "p2",
+    "from": "2067d81e98",
+    "was": {
+     "question": "King Charles I walked into the House of Commons on January 4, 1642, with armed men at the door. He had come to arrest five members, his chief opponents there, for treason, but they had been warned and had slipped away. The king turned to William Lenthall, the Speaker, who led the debates and spoke for the whole House. Most Speakers before him had done as the king wished. Lenthall fell on his knees and begged pardon, but he would not tell the king where the five were. What reason did he give?",
+     "answer": "He could see and say only what the House directed",
+     "choices": [
+      "He could see and say only what the House directed",
+      "He had promised the five to say nothing",
+      "He would answer only to a judge in court",
+      "The law let no king set foot in the House"
+     ],
+     "context": "John Rushworth, a clerk, was there and wrote it down. By his account Lenthall said that he had \"neither Eyes to see, nor Tongue to speak in this Place\" but as the House directed him, \"whose servant I am here.\" Historians count it as the first time that a Speaker put the House before the king. Charles left London six days later, and the civil war began that August. No king or queen has entered the Commons at work since."
+    },
+    "why": "whose man the Speaker was"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Keep order' does not tell me whose man the Speaker was. Say that he spoke for the members of the House, and that many Speakers before him had done as the king wished. As it stands, a promise to the five or a rule against kings in the chamber fits as well."
   }
  }
 }

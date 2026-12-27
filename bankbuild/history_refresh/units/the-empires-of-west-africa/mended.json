@@ -35,42 +35,6 @@
    "needs": "Dried mud is what desert towns are built of, and the stem does not rule it out or say what kind of mine this was. Add a pointer, for example: they built with what they dug, and camels carried the same blocks south to be traded for gold."
   }
  },
- "54f4a7c6ac": {
-  "first": {
-   "question": "Leo Africanus, a traveler from Morocco, wrote about the city of Timbuktu in 1526. It belonged to the empire of Songhai then, and merchants came to its markets from far across the Sahara. One kind of goods, he said, sold there for more money than any other. What was it?",
-   "answer": "Books",
-   "choices": [
-    "Gold",
-    "Books",
-    "Salt",
-    "Horses"
-   ],
-   "context": "The books were written by hand and came from North Africa. The city had many judges, doctors and scholars, Leo wrote, and its ruler paid them himself. Timbuktu's families kept old books by the thousand. The armed Islamist group Ansar Dine and its allies took the city in 2012 and burned some of the books before they fled, but by then the librarian Abdel Kader Haidara and his helpers had smuggled most of them to safety."
-  },
-  "first_hash": "e15d9d2e1a",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "e15d9d2e1a",
-    "was": {
-     "question": "Leo Africanus, a traveler from Morocco, wrote about the city of Timbuktu in 1526. It belonged to the empire of Songhai then, and merchants came to its markets from far across the Sahara. One kind of goods, he said, sold there for more money than any other. What was it?",
-     "answer": "Books",
-     "choices": [
-      "Gold",
-      "Books",
-      "Salt",
-      "Horses"
-     ],
-     "context": "The books were written by hand and came from North Africa. The city had many judges, doctors and scholars, Leo wrote, and its ruler paid them himself. Timbuktu's families kept old books by the thousand. The armed Islamist group Ansar Dine and its allies took the city in 2012 and burned some of the books before they fled, but by then the librarian Abdel Kader Haidara and his helpers had smuggled most of them to safety."
-    },
-    "why": "The stem showed only merchants and the desert, which points to gold or salt. It now says that the city was full of learned men and that the goods came from North Africa; silk replaces horses, which another question of the unit prices very high."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that the city was full of judges, teachers and scholars whom the king paid well. The stem shows only merchants and the desert, which points a reader to gold or salt."
-  }
- },
  "8f02311cf9": {
   "first": {
    "question": "King Sunni Ali of Songhai took Timbuktu in 1468. The city's scholars wrote Songhai's history in the 1600s. They called him a godless tyrant, and they praised Askia Muhammad, the general who seized the throne from his son. Historians read those pages with care, because Sunni Ali had wronged the scholars of Timbuktu. What had he done to them?",
@@ -141,6 +105,58 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "A gun fits too, as guns for slaves is the trade that I learned about. Say that the king needed them for his wars and that they sickened and died young in his country."
+  }
+ },
+ "48ed627bb0": {
+  "first": {
+   "question": "Leo Africanus, a traveler from Morocco, wrote about the city of Timbuktu in 1526. It belonged to the empire of Songhai then, and merchants came to its markets from far across the Sahara. One kind of goods, he said, sold there for more money than any other. What was it?",
+   "answer": "Books",
+   "choices": [
+    "Gold",
+    "Books",
+    "Salt",
+    "Horses"
+   ],
+   "context": "The books were written by hand and came from North Africa. The city had many judges, doctors and scholars, Leo wrote, and its ruler paid them himself. Timbuktu's families kept old books by the thousand. The armed Islamist group Ansar Dine and its allies took the city in 2012 and burned some of the books before they fled, but by then the librarian Abdel Kader Haidara and his helpers had smuggled most of them to safety."
+  },
+  "first_hash": "e15d9d2e1a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e15d9d2e1a",
+    "was": {
+     "question": "Leo Africanus, a traveler from Morocco, wrote about the city of Timbuktu in 1526. It belonged to the empire of Songhai then, and merchants came to its markets from far across the Sahara. One kind of goods, he said, sold there for more money than any other. What was it?",
+     "answer": "Books",
+     "choices": [
+      "Gold",
+      "Books",
+      "Salt",
+      "Horses"
+     ],
+     "context": "The books were written by hand and came from North Africa. The city had many judges, doctors and scholars, Leo wrote, and its ruler paid them himself. Timbuktu's families kept old books by the thousand. The armed Islamist group Ansar Dine and its allies took the city in 2012 and burned some of the books before they fled, but by then the librarian Abdel Kader Haidara and his helpers had smuggled most of them to safety."
+    },
+    "why": "The stem showed only merchants and the desert, which points to gold or salt. It now says that the city was full of learned men and that the goods came from North Africa; silk replaces horses, which another question of the unit prices very high."
+   },
+   {
+    "round": "p2",
+    "from": "54f4a7c6ac",
+    "was": {
+     "question": "Leo Africanus, a traveler from Morocco, wrote about the city of Timbuktu in 1526. It stood at the southern edge of the Sahara, in the empire of Songhai, and merchants crossed the desert to its markets. It was also full of judges, doctors and other learned men, and its ruler paid for their keep. One kind of goods, brought from North Africa, sold there for more money than any other, Leo said. What was it?",
+     "answer": "Books",
+     "choices": [
+      "Gold",
+      "Books",
+      "Salt",
+      "Silk"
+     ],
+     "context": "Each of these books had been copied out by hand and carried across the desert, and a city full of scholars had need of them. Gold went the other way, from West Africa to the north. Timbuktu's families kept old books by the thousand. The armed Islamist group Ansar Dine and its allies took the city in 2012 and burned some of the books before they fled, but by then the librarian Abdel Kader Haidara and his helpers had smuggled most of them to safety."
+    },
+    "why": "salt was not ruled out (F6, F28)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the city was full of judges, teachers and scholars whom the king paid well. The stem shows only merchants and the desert, which points a reader to gold or salt."
   }
  }
 }

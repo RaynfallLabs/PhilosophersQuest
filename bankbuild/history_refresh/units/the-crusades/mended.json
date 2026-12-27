@@ -71,42 +71,6 @@
    "needs": "All four are things that a friend does. Say that Christians had held Jerusalem since the First Crusade and had made its mosques into churches, and that Usama wished to say his daily prayers there. Or ask what the Templars did when a newcomer from Europe kept seizing him as he prayed."
   }
  },
- "5589ca35d7": {
-  "first": {
-   "question": "Saladin's army won back Jerusalem for the Muslims in October 1187. When the crusaders took it in 1099 they had killed thousands of its people, but Saladin agreed to let the Christians inside leave for a price: ten gold coins for a man, five for a woman and less for a child. Thousands of the poor could not pay it. What did Saladin do with most of them?",
-   "answer": "He made slaves of them",
-   "choices": [
-    "He had them put to death",
-    "He let them go for nothing",
-    "He made slaves of them",
-    "He made them become Muslims"
-   ],
-   "context": "Imad al-Din, who served Saladin, counted 7,000 men and 8,000 women and children; one modern historian says 11,000 in all. Another 7,000 of the poor left for a single payment from the city's money. Saladin did free the old who could not pay, and his brother asked for a thousand people and let them go. Those who paid left in safety, and Saladin would not destroy the church at the tomb of Jesus."
-  },
-  "first_hash": "6d287bbfd9",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "6d287bbfd9",
-    "was": {
-     "question": "Saladin's army won back Jerusalem for the Muslims in October 1187. When the crusaders took it in 1099 they had killed thousands of its people, but Saladin agreed to let the Christians inside leave for a price: ten gold coins for a man, five for a woman and less for a child. Thousands of the poor could not pay it. What did Saladin do with most of them?",
-     "answer": "He made slaves of them",
-     "choices": [
-      "He had them put to death",
-      "He let them go for nothing",
-      "He made slaves of them",
-      "He made them become Muslims"
-     ],
-     "context": "Imad al-Din, who served Saladin, counted 7,000 men and 8,000 women and children; one modern historian says 11,000 in all. Another 7,000 of the poor left for a single payment from the city's money. Saladin did free the old who could not pay, and his brother asked for a thousand people and let them go. Those who paid left in safety, and Saladin would not destroy the church at the tomb of Jesus."
-    },
-    "why": "The stem leaned toward a merciful Saladin and never gave the terms. It now gives the bargain, the forty days and those he did free, and \"let them go for nothing\" is replaced. Key kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "'But Saladin agreed' sets him up as the merciful one, so 'let them go for nothing' fits as well, and he did free some. Give the terms: 'They had forty days to pay, and by the custom of war a captive with no ransom belonged to the winner.'"
-  }
- },
  "147daefa83": {
   "first": {
    "question": "Richard the Lionheart, the king of England, won back the port of Acre in July 1191. Saladin had agreed to pay a ransom for the prisoners. Richard thought that Saladin was too slow about it, and he had some 2,700 of them killed. He beat Saladin in battle that September, and the war went on for another year. Then the two men agreed on a truce. What did it say about Jerusalem?",
@@ -143,42 +107,6 @@
    "needs": "The stem never says that this was a crusade to win back Jerusalem, that Saladin had taken the city in 1187, or that Richard marched toward it and turned back. Told only of his wins, I would pick 'It became Christian'. Those facts must be there."
   }
  },
- "e8101ad587": {
-  "first": {
-   "question": "The army of the Fourth Crusade broke into Constantinople, the largest Christian city in Europe, in April 1204. The crusaders looted it for three days and killed about 2,000 of its people. Their leaders had planned to attack Egypt, which Muslims ruled. The trouble began when the army gathered at Venice in 1202. What had gone wrong there?",
-   "answer": "They could not pay for their ships",
-   "choices": [
-    "The Greeks had burned their ships",
-    "The pope had called off the crusade",
-    "They could not pay for their ships",
-    "The Venetians had sided with Egypt"
-   ],
-   "context": "Only about 12,000 men came of the 33,500 expected, and they still owed Venice 34,000 silver marks. The old doge of Venice, Enrico Dandolo, had them capture Zara, a Christian town, for Venice. Then a Greek prince promised them a fortune to put his father back on the throne in Constantinople, and he could not pay it all. Four bronze horses from the city are still at Saint Mark's in Venice."
-  },
-  "first_hash": "ef2df6932e",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "ef2df6932e",
-    "was": {
-     "question": "The army of the Fourth Crusade broke into Constantinople, the largest Christian city in Europe, in April 1204. The crusaders looted it for three days and killed about 2,000 of its people. Their leaders had planned to attack Egypt, which Muslims ruled. The trouble began when the army gathered at Venice in 1202. What had gone wrong there?",
-     "answer": "They could not pay for their ships",
-     "choices": [
-      "The Greeks had burned their ships",
-      "The pope had called off the crusade",
-      "They could not pay for their ships",
-      "The Venetians had sided with Egypt"
-     ],
-     "context": "Only about 12,000 men came of the 33,500 expected, and they still owed Venice 34,000 silver marks. The old doge of Venice, Enrico Dandolo, had them capture Zara, a Christian town, for Venice. Then a Greek prince promised them a fortune to put his father back on the throne in Constantinople, and he could not pay it all. Four bronze horses from the city are still at Saint Mark's in Venice."
-    },
-    "why": "No ships were in the stem, nor how trouble at Venice could lead to Constantinople. Both are told now, step by step. Two choices that the stem could not rule out are replaced. Same fact keyed, with its cause."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say: 'Venice had spent a year building a fleet to carry 33,000 men to Egypt, and far fewer came.' As it stands, no ships are mentioned before the choices, and Greeks who burned them would explain the attack on Constantinople even better."
-  }
- },
  "99a9687533": {
   "first": {
    "question": "Qalawun, the sultan of Egypt, took the great castle of Margat from the crusaders in 1285 and the city of Tripoli in 1289. In 1291 his son Khalil stormed Acre, their last great city. Qalawun was known as \"the Thousander\", because of a thousand gold coins that a lord had paid long before. What had the coins bought?",
@@ -213,6 +141,110 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "A ransom to the crusaders fits too, since they are the only enemy named. Say that the lord paid the coins to a dealer when Qalawun was young, and add a word on how such men could rise in Egypt."
+  }
+ },
+ "1ad8131e47": {
+  "first": {
+   "question": "Saladin's army won back Jerusalem for the Muslims in October 1187. When the crusaders took it in 1099 they had killed thousands of its people, but Saladin agreed to let the Christians inside leave for a price: ten gold coins for a man, five for a woman and less for a child. Thousands of the poor could not pay it. What did Saladin do with most of them?",
+   "answer": "He made slaves of them",
+   "choices": [
+    "He had them put to death",
+    "He let them go for nothing",
+    "He made slaves of them",
+    "He made them become Muslims"
+   ],
+   "context": "Imad al-Din, who served Saladin, counted 7,000 men and 8,000 women and children; one modern historian says 11,000 in all. Another 7,000 of the poor left for a single payment from the city's money. Saladin did free the old who could not pay, and his brother asked for a thousand people and let them go. Those who paid left in safety, and Saladin would not destroy the church at the tomb of Jesus."
+  },
+  "first_hash": "6d287bbfd9",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "6d287bbfd9",
+    "was": {
+     "question": "Saladin's army won back Jerusalem for the Muslims in October 1187. When the crusaders took it in 1099 they had killed thousands of its people, but Saladin agreed to let the Christians inside leave for a price: ten gold coins for a man, five for a woman and less for a child. Thousands of the poor could not pay it. What did Saladin do with most of them?",
+     "answer": "He made slaves of them",
+     "choices": [
+      "He had them put to death",
+      "He let them go for nothing",
+      "He made slaves of them",
+      "He made them become Muslims"
+     ],
+     "context": "Imad al-Din, who served Saladin, counted 7,000 men and 8,000 women and children; one modern historian says 11,000 in all. Another 7,000 of the poor left for a single payment from the city's money. Saladin did free the old who could not pay, and his brother asked for a thousand people and let them go. Those who paid left in safety, and Saladin would not destroy the church at the tomb of Jesus."
+    },
+    "why": "The stem leaned toward a merciful Saladin and never gave the terms. It now gives the bargain, the forty days and those he did free, and \"let them go for nothing\" is replaced. Key kept."
+   },
+   {
+    "round": "p2",
+    "from": "5589ca35d7",
+    "was": {
+     "question": "Saladin's army surrounded Jerusalem in September 1187, and the crusaders inside could not hold it for long. Crusaders had taken the city by force in 1099 and killed thousands, and Saladin had sworn to take it by force too. But the city's commander threatened to kill the Muslim prisoners inside and wreck the holy places, so the two made a bargain. Each Christian had forty days to buy his way out: ten gold coins for a man, five for a woman, less for a child. The city's money paid for 7,000 of the poor, and Saladin let the old go free. Thousands of others had no money. What did he do with most of them?",
+     "answer": "He made slaves of them",
+     "choices": [
+      "He had them put to death",
+      "He made them serve in his army",
+      "He made slaves of them",
+      "He made them become Muslims"
+     ],
+     "context": "It is often told that Saladin let everyone go, but Imad al-Din, who served him, counted 7,000 men and 8,000 women and children whom he made slaves. One modern historian says 11,000 in all. Saladin's brother asked for a thousand of the poor and let them go. Those who paid left in safety, and Saladin would not destroy the church at the tomb of Jesus."
+    },
+    "why": "what the forty days were buying (F18, F44)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'But Saladin agreed' sets him up as the merciful one, so 'let them go for nothing' fits as well, and he did free some. Give the terms: 'They had forty days to pay, and by the custom of war a captive with no ransom belonged to the winner.'"
+  }
+ },
+ "cc18084306": {
+  "first": {
+   "question": "The army of the Fourth Crusade broke into Constantinople, the largest Christian city in Europe, in April 1204. The crusaders looted it for three days and killed about 2,000 of its people. Their leaders had planned to attack Egypt, which Muslims ruled. The trouble began when the army gathered at Venice in 1202. What had gone wrong there?",
+   "answer": "They could not pay for their ships",
+   "choices": [
+    "The Greeks had burned their ships",
+    "The pope had called off the crusade",
+    "They could not pay for their ships",
+    "The Venetians had sided with Egypt"
+   ],
+   "context": "Only about 12,000 men came of the 33,500 expected, and they still owed Venice 34,000 silver marks. The old doge of Venice, Enrico Dandolo, had them capture Zara, a Christian town, for Venice. Then a Greek prince promised them a fortune to put his father back on the throne in Constantinople, and he could not pay it all. Four bronze horses from the city are still at Saint Mark's in Venice."
+  },
+  "first_hash": "ef2df6932e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "ef2df6932e",
+    "was": {
+     "question": "The army of the Fourth Crusade broke into Constantinople, the largest Christian city in Europe, in April 1204. The crusaders looted it for three days and killed about 2,000 of its people. Their leaders had planned to attack Egypt, which Muslims ruled. The trouble began when the army gathered at Venice in 1202. What had gone wrong there?",
+     "answer": "They could not pay for their ships",
+     "choices": [
+      "The Greeks had burned their ships",
+      "The pope had called off the crusade",
+      "They could not pay for their ships",
+      "The Venetians had sided with Egypt"
+     ],
+     "context": "Only about 12,000 men came of the 33,500 expected, and they still owed Venice 34,000 silver marks. The old doge of Venice, Enrico Dandolo, had them capture Zara, a Christian town, for Venice. Then a Greek prince promised them a fortune to put his father back on the throne in Constantinople, and he could not pay it all. Four bronze horses from the city are still at Saint Mark's in Venice."
+    },
+    "why": "No ships were in the stem, nor how trouble at Venice could lead to Constantinople. Both are told now, step by step. Two choices that the stem could not rule out are replaced. Same fact keyed, with its cause."
+   },
+   {
+    "round": "p2",
+    "from": "e8101ad587",
+    "was": {
+     "question": "The army of the Fourth Crusade gathered at Venice in 1202. It meant to attack Egypt, which Muslims ruled, and the Venetians had spent a year building a fleet to carry it, at a price agreed on beforehand. It never got to Egypt. First it captured Zara, a Christian town, for Venice. Then it went to Constantinople, the largest Christian city in Europe, to put a Greek prince's father on the throne, because the prince had promised it a fortune. When he could not pay it all, the crusaders turned on the city. In April 1204 they looted it for three days and killed some 2,000 people. What had first gone wrong, back at Venice?",
+     "answer": "Too few men came to pay for the ships",
+     "choices": [
+      "The pope called off the crusade",
+      "Venice asked twice the price for the ships",
+      "Too few men came to pay for the ships",
+      "A storm wrecked half of the ships"
+     ],
+     "context": "Only about 12,000 men came of the 33,500 expected, and they still owed Venice 34,000 silver marks. The old doge of Venice, Enrico Dandolo, had them capture Zara so that they could pay later, though the pope had forbidden it. Then the Greek prince offered to pay off the whole debt, and much more besides. Four bronze horses from Constantinople are still at Saint Mark's in Venice."
+    },
+    "why": "a wrecked fleet fitted too; the money is the clue (F46)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say: 'Venice had spent a year building a fleet to carry 33,000 men to Egypt, and far fewer came.' As it stands, no ships are mentioned before the choices, and Greeks who burned them would explain the attack on Constantinople even better."
   }
  }
 }
