@@ -1,0 +1,38 @@
+{
+ "a807fe6710": {
+  "first": {
+   "question": "Gareth Jones, a Welsh reporter, walked through starving villages in Ukraine in March 1933 and told the world what he had seen. Walter Duranty of The New York Times, winner of a Pulitzer Prize, answered in print that there was \"no actual starvation\". Yet in private Duranty told a British diplomat how many people in the Soviet Union might have died for lack of food, and he never printed the number. What was it?",
+   "answer": "As many as 10 million",
+   "choices": [
+    "As many as 100,000",
+    "As many as 1 million",
+    "As many as 10 million",
+    "As many as 30 million"
+   ],
+   "context": "Duranty said it to William Strang of the British embassy in Moscow, but he never told his readers that he had given it. The figure was for the whole Soviet Union and is higher than most historians' counts. Other foreign reporters in Moscow had joined him in disowning Jones."
+  },
+  "first_hash": "b1a3387205",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b1a3387205",
+    "was": {
+     "question": "Gareth Jones, a Welsh reporter, walked through starving villages in Ukraine in March 1933 and told the world what he had seen. Walter Duranty of The New York Times, winner of a Pulitzer Prize, answered in print that there was \"no actual starvation\". Yet in private Duranty told a British diplomat how many people in the Soviet Union might have died for lack of food, and he never printed the number. What was it?",
+     "answer": "As many as 10 million",
+     "choices": [
+      "As many as 100,000",
+      "As many as 1 million",
+      "As many as 10 million",
+      "As many as 30 million"
+     ],
+     "context": "Duranty said it to William Strang of the British embassy in Moscow, but he never told his readers that he had given it. The figure was for the whole Soviet Union and is higher than most historians' counts. Other foreign reporters in Moscow had joined him in disowning Jones."
+    },
+    "why": "A number with nothing to weigh it by was a guess. The stem now gives the number and asks what the private talk shows, set beside what he printed (new key)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A number with nothing to weigh it by is a guess. Give the scale (historians now count so many millions dead) or ask something else: what Duranty said in private, set against what he printed."
+  }
+ }
+}
