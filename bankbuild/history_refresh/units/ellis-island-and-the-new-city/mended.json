@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say 'other Italians', and that many were men who came alone to earn money for their families. Now 'fifty others' could be anyone, and becoming citizens fits the count as well. The lines on the Irish and the Jews do nothing for the question."
+  },
+  "check": {
+   "of": "47c88e0c6089",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.digitalhistory.uh.edu/voices/italian_immigration.cfm",
+    "https://www.jta.org/archive/ten-per-cent-of-european-jews-emigrated-to-u-s-in-17-years-is-assertion",
+    "https://www.statueofliberty.org/ellis-island/overview-history/"
+   ]
   }
  },
  "dd6c0c8256": {
@@ -69,6 +81,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that most of them came without a passport, for none was required, and that the names had been written down before anybody saw America. Today's reader takes the passport for granted, and nothing in the stem rules it out."
+  },
+  "check": {
+   "of": "4d5fbb9ba714",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://avotaynuonline.com/2009/04/just-how-were-passenger-manifests-created-by-sallyann-amdur-sack-pikus-editor/",
+    "https://en.wikipedia.org/wiki/Ellis_Island",
+    "https://www.nypl.org/blog/2013/07/02/name-changes-ellis-island"
+   ]
   }
  },
  "cb97976cea": {
@@ -105,9 +129,21 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the treaty allowed: America might hold back Chinese workers for a while but not shut them out for good. Say too that Arthur thought the first bill's ban lasted far too long. Without that, fifteen workers a ship or letting wives come answers a bill that 'went further' just as well."
+  },
+  "check": {
+   "of": "5e0c145e94b2",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Treaty_Regulating_Immigration_from_China",
+    "https://www.presidency.ucsb.edu/documents/veto-message-335",
+    "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+   ]
   }
  },
- "73d72d02d1": {
+ "51463dd98d": {
   "first": {
    "question": "Wong Kim Ark was a cook, born in San Francisco. A ship brought him home from a visit to China in August 1895, but customs officers would not let him land, and he was held on ships in the harbor for months. The 14th Amendment says, \"All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States.\" The government's lawyers agreed that he had been born in the city, and said that he was not a citizen all the same. The Supreme Court ruled against them in 1898, six to two. What reason had they given?",
    "answer": "His parents owed loyalty to China's emperor",
@@ -136,11 +172,37 @@
      "context": "They were \"subjects of the emperor of China,\" the lawyers said, and so was he. The Court held that a child born here, to parents who had made their home here, was a citizen from birth, and that Congress could not take that away with the Exclusion Act. His parents themselves could never have become citizens, since the law did not allow it to people born in China. Justice John Marshall Harlan, who had stood alone against segregation two years before, was one of the two who disagreed."
     },
     "why": "His parents were not mentioned until the answer. The stem now says that they had come from China, lived and worked in the city, and could not become citizens, and it says what 'jurisdiction' means; a dead choice (his marriage) is replaced."
+   },
+   {
+    "round": "p11",
+    "from": "73d72d02d1",
+    "was": {
+     "question": "Wong Kim Ark, a cook, was born in San Francisco around 1870. His parents had come from China and did business in the city for years, but American law let no Chinese immigrant become a citizen. By 1895 the law also kept new Chinese workers out. When Wong came home that August from a visit to China, customs officers would not let him land. The 14th Amendment makes a citizen of anyone born in the United States \"and subject to the jurisdiction thereof,\" which means under its authority. The government's lawyers agreed that he had been born in the city, and said that he was not a citizen all the same. The Supreme Court ruled against them in 1898. What reason had they given?",
+     "answer": "His parents owed loyalty to China's emperor",
+     "choices": [
+      "He had never sworn loyalty to America",
+      "His parents owed loyalty to China's emperor",
+      "His parents had come without permission",
+      "He had lost his citizenship by leaving"
+     ],
+     "context": "They were \"subjects of the emperor of China,\" the lawyers said, and so was he. The Court held, six to two, that a child born here, to parents who had made their home here, was a citizen from birth, and that Congress could not take that away with the Chinese Exclusion Act. The officers had held Wong on ships in the harbor for months. Justice John Marshall Harlan, who had stood alone against segregation two years before, was one of the two who disagreed."
+    },
+    "why": "the Court's own date (checker)"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "His parents are never mentioned until the answer. Say that they had come from China and lived and worked in San Francisco, and that American law did not let Chinese people become citizens."
+  },
+  "check": {
+   "of": "d4ff366a364c",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The Court's agreed facts give his birth as 1873; 'around 1870' is loose but covers the other papers (1868 to 1871). '1873' alone would be the firmer date.",
+   "sources": [
+    "https://www.law.cornell.edu/supremecourt/text/169/649"
+   ]
   }
  },
  "59c7fa31e0": {
@@ -172,11 +234,38 @@
      "context": "California was planning to tear the building down, and the poems helped to save it. In one of them a man tells how he heard that he was forbidden to land: \"I could do nothing but frown and feel angry at Heaven.\" The longest that anyone is known to have been held was 756 days, more than two years, while most people were through Ellis Island in a few hours."
     },
     "why": "The stem never said why anyone needed a false father, and its talk of steps and rice bins led to 'practice answers'. The law is told now, the questions are cut, the lines are described, and that choice is replaced."
+   },
+   {
+    "round": "p11",
+    "from": "59c7fa31e0",
+    "was": {
+     "question": "A law of 1882 kept Chinese workers out of America, but a citizen's children could come in. After fire burned San Francisco's birth records in 1906, Chinese men there could say that they had been born in the city, and so were citizens. Some then claimed a son in China who did not exist, and sold his place to a boy from another family, a \"paper son.\" To catch such boys, officials at Angel Island in San Francisco Bay locked up people from China for weeks or months and questioned them. A park ranger found Chinese writing cut into the walls of the empty barracks in 1970. More than 200 pieces have been recorded. Most had an even number of lines, with the same number of characters in each, and they told of homesickness and anger. What were they?",
+     "answer": "Poems",
+     "choices": [
+      "Prayers",
+      "Poems",
+      "Diary pages",
+      "Complaints"
+     ],
+     "context": "Most of them follow the old forms of Chinese verse, with rhymes, and few of the poets signed them. In one a man tells how he heard that he was forbidden to land: \"I could do nothing but frown and feel angry at Heaven.\" California was planning to tear the building down, and the poems helped to save it. The longest that anyone is known to have been held was 756 days, more than two years, while most people were through Ellis Island in a few hours."
+    },
+    "why": "cleaner (checker)"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that a law of 1882 kept Chinese workers out but not the children of citizens, which is why anybody bought a false father, and add something that rules out coaching notes, which the talk of steps and rice bins leads straight to (the lines told of anger and homesickness, say)."
+  },
+  "check": {
+   "of": "afa62abd165c",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Complaints' is what many of the poems were in spirit; the even lines and equal counts of characters settle it for poems. 'Letters home' would be a cleaner wrong choice.",
+   "sources": [
+    "https://festival.si.edu/blog/echoes-of-history-chinese-poetry-and-the-angel-island-immigration-station",
+    "https://www.aiisf.org/vault/poetryinsider"
+   ]
   }
  }
 }

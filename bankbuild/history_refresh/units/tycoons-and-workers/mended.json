@@ -1,40 +1,4 @@
 {
- "c66ecd3ad5": {
-  "first": {
-   "question": "John D. Rockefeller's company, Standard Oil, grew because it sold for less. It refined nine-tenths of the country's oil by 1880, and kerosene for lamps fell from about 26 cents a gallon in 1870 to about 8 cents in 1885. Railroads also gave him secret rebates, handing back part of his freight bill. He once visited one of his plants in New York, where tin cans were filled with kerosene to be sent abroad. He asked a question there, and by his own account the answer saved $2,500 in the first year. What did the plant learn to use less of?",
-   "answer": "Solder to seal each can",
-   "choices": [
-    "Kerosene to fill each can",
-    "Metal to make each can",
-    "Solder to seal each can",
-    "Paint to cover each can"
-   ],
-   "context": "A machine closed each can with 40 drops of solder. He asked whether 38 had ever been tried. The plant tried it, and a few cans leaked; with 39 none did. Early in 1872 he and a few other big refiners had also made a secret pact by which three railroads would pay the group for all the oil that its rivals shipped, but the oil producers found out, and it was dropped before any oil moved under it. He bought out 22 of his 26 rivals in Cleveland in those same weeks. Other refiners got rebates too, and what kept Standard on top was that it made kerosene for less and sold it for less."
-  },
-  "first_hash": "c9b30c229c",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "c9b30c229c",
-    "was": {
-     "question": "John D. Rockefeller's company, Standard Oil, grew because it sold for less. It refined nine-tenths of the country's oil by 1880, and kerosene for lamps fell from about 26 cents a gallon in 1870 to about 8 cents in 1885. Railroads also gave him secret rebates, handing back part of his freight bill. He once visited one of his plants in New York, where tin cans were filled with kerosene to be sent abroad. He asked a question there, and by his own account the answer saved $2,500 in the first year. What did the plant learn to use less of?",
-     "answer": "Solder to seal each can",
-     "choices": [
-      "Kerosene to fill each can",
-      "Metal to make each can",
-      "Solder to seal each can",
-      "Paint to cover each can"
-     ],
-     "context": "A machine closed each can with 40 drops of solder. He asked whether 38 had ever been tried. The plant tried it, and a few cans leaked; with 39 none did. Early in 1872 he and a few other big refiners had also made a secret pact by which three railroads would pay the group for all the oil that its rivals shipped, but the oil producers found out, and it was dropped before any oil moved under it. He bought out 22 of his 26 rivals in Cleveland in those same weeks. Other refiners got rebates too, and what kept Standard on top was that it made kerosene for less and sold it for less."
-    },
-    "why": "Nothing pointed to solder over tin or paint. The whole story of the drops is told now, with what the company did and how it grew, and the question asks what came of it for the buyers: the price fell."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing points to solder over tin or paint, so I can only guess. Say what he was watching: men sealed the lid of each can with drops of melted metal, and he asked how many drops they used. The prices and the rebates can go to make room."
-  }
- },
  "05829464d8": {
   "first": {
    "question": "An American factory hand in 1900 still worked about ten hours a day, six days a week, much as his father had in 1870. His pay had changed more than his hours. What he earned in a year bought about half as much again as his father's pay had bought. What made most of the difference?",
@@ -69,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Union strikes fit the stem just as well, and my schoolbook is full of them. Say how few workers were in a union, that newcomers were pouring into the cities, and that each man now turned out far more goods in an hour; then ask why owners paid more."
+  },
+  "check": {
+   "of": "ec6dfd7545ea",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://fee.org/articles/the-economic-role-of-saving-and-capital-goods/",
+    "https://www.econlib.org/library/Enc/WagesandWorkingConditions.html"
+   ]
   }
  },
  "006e545729": {
@@ -105,6 +80,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'Supposed to be for' can mean the bribe's true purpose or the story told to cover it, and any of the four would do for a story. Say that the ring wanted Nast far from New York until the trouble had passed, and that the man never spoke of a bribe but of a gift from rich admirers of his art; then ask what the gift was to pay for."
+  },
+  "check": {
+   "of": "e0bf596f7101",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The two halves of Tweed's saying in the stem and the context come from one version of it, so nothing is spliced.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/William_M._Tweed",
+    "https://en.wikipedia.org/wiki/Thomas_Nast"
+   ]
   }
  },
  "0bd8013030": {
@@ -141,6 +127,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what he feared from such laws: that what the government gives it can take away, or that the lowest wage would soon be the most that anyone was paid. Nothing in the stem shows him distrusting laws, so wanting it passed fits as well."
+  },
+  "check": {
+   "of": "425da57a3af4",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The letter reads: 'it may finally transpire that another law will be enacted, compelling working men to work for such a minimum as a maximum.'",
+   "sources": [
+    "https://gompers.umd.edu/quotes.htm",
+    "https://www.dailykos.com/stories/2008/8/25/574779/-"
+   ]
   }
  },
  "4e854144bc": {
@@ -177,6 +174,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Bricks, camera legs and a notched stick would all do. Say: 'He used something that he wore, and he had only to stand beside the child,' and say why the height mattered: it showed how young a child was when the boss lied about age."
+  },
+  "check": {
+   "of": "c285309f5b53",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://historyplace.com/unitedstates/childlabor/hine-whitnel.htm",
+    "https://blogs.lib.unc.edu/ncm/?p=8422"
+   ]
   }
  },
  "5801ac940d": {
@@ -213,6 +221,82 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say why the door was kept locked and that the owners were not said to have turned the key themselves, for instance that workers' bags were searched at one way out to stop theft. Now 'that both men had locked it themselves' fits as well."
+  },
+  "check": {
+   "of": "6e2ae223d91d",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://trianglefire.ilr.cornell.edu/primary/newspapersMagazines/ld_010612.html",
+    "https://www.pbs.org/wgbh/americanexperience/features/shirtwaist-kings"
+   ]
+  }
+ },
+ "c66ecd3ad5": {
+  "first": {
+   "question": "John D. Rockefeller's company, Standard Oil, grew because it sold for less. It refined nine-tenths of the country's oil by 1880, and kerosene for lamps fell from about 26 cents a gallon in 1870 to about 8 cents in 1885. Railroads also gave him secret rebates, handing back part of his freight bill. He once visited one of his plants in New York, where tin cans were filled with kerosene to be sent abroad. He asked a question there, and by his own account the answer saved $2,500 in the first year. What did the plant learn to use less of?",
+   "answer": "Solder to seal each can",
+   "choices": [
+    "Kerosene to fill each can",
+    "Metal to make each can",
+    "Solder to seal each can",
+    "Paint to cover each can"
+   ],
+   "context": "A machine closed each can with 40 drops of solder. He asked whether 38 had ever been tried. The plant tried it, and a few cans leaked; with 39 none did. Early in 1872 he and a few other big refiners had also made a secret pact by which three railroads would pay the group for all the oil that its rivals shipped, but the oil producers found out, and it was dropped before any oil moved under it. He bought out 22 of his 26 rivals in Cleveland in those same weeks. Other refiners got rebates too, and what kept Standard on top was that it made kerosene for less and sold it for less."
+  },
+  "first_hash": "c9b30c229c",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c9b30c229c",
+    "was": {
+     "question": "John D. Rockefeller's company, Standard Oil, grew because it sold for less. It refined nine-tenths of the country's oil by 1880, and kerosene for lamps fell from about 26 cents a gallon in 1870 to about 8 cents in 1885. Railroads also gave him secret rebates, handing back part of his freight bill. He once visited one of his plants in New York, where tin cans were filled with kerosene to be sent abroad. He asked a question there, and by his own account the answer saved $2,500 in the first year. What did the plant learn to use less of?",
+     "answer": "Solder to seal each can",
+     "choices": [
+      "Kerosene to fill each can",
+      "Metal to make each can",
+      "Solder to seal each can",
+      "Paint to cover each can"
+     ],
+     "context": "A machine closed each can with 40 drops of solder. He asked whether 38 had ever been tried. The plant tried it, and a few cans leaked; with 39 none did. Early in 1872 he and a few other big refiners had also made a secret pact by which three railroads would pay the group for all the oil that its rivals shipped, but the oil producers found out, and it was dropped before any oil moved under it. He bought out 22 of his 26 rivals in Cleveland in those same weeks. Other refiners got rebates too, and what kept Standard on top was that it made kerosene for less and sold it for less."
+    },
+    "why": "Nothing pointed to solder over tin or paint. The whole story of the drops is told now, with what the company did and how it grew, and the question asks what came of it for the buyers: the price fell."
+   },
+   {
+    "round": "p11",
+    "from": "c66ecd3ad5",
+    "was": {
+     "question": "John D. Rockefeller's company, Standard Oil, bought raw oil and refined it into kerosene, which Americans burned in their lamps. It refined no more than a tenth of the country's oil in 1870 and about nine-tenths by 1880. He bought out most of his rivals in Cleveland, and railroads secretly handed back part of his freight bill. He also hunted down waste. By his own account he once saw a machine seal cans of kerosene with forty drops of melted metal each, and had the plant try thirty-eight. A few cans leaked. With thirty-nine none did, so thirty-nine became the rule. He told a partner to remember that \"we are refining oil for the poor man.\" What happened to the price of kerosene between 1870 and 1885?",
+     "answer": "It fell by about two-thirds",
+     "choices": [
+      "It rose by about two-thirds",
+      "It stayed about the same",
+      "It fell by about two-thirds",
+      "It fell, then doubled once rivals were gone"
+     ],
+     "context": "A gallon cost about 26 cents in 1870, about 8 cents in 1885 and less than 6 cents by 1897. Refining that gallon cost Standard almost 3 cents in 1870 and less than half a cent in 1885, so it could sell for less than its rivals did and still make money. The poor man must have his oil \"cheap and good,\" Rockefeller wrote. The one drop of solder, he said, saved $2,500 in the first year. Early in 1872 he and a few other big refiners also made a secret pact by which three railroads would pay the group for all the oil that its rivals shipped, but the oil producers found out, and it was dropped before any oil moved under it."
+    },
+    "why": "twice as long as the rest (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing points to solder over tin or paint, so I can only guess. Say what he was watching: men sealed the lid of each can with drops of melted metal, and he asked how many drops they used. The prices and the rebates can go to make room."
+  },
+  "check": {
+   "of": "7be7a7c973ef",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The letter with 'the poor man' is of 1885, which fits the span asked. The fourth choice is twice as long as the rest; 'It fell, then doubled' would do.",
+   "sources": [
+    "https://fee.org/articles/john-d-rockefeller-and-the-oil-industry/",
+    "https://fee.org/articles/witch-hunting-for-robber-barons-the-standard-oil-story/",
+    "https://en.wikipedia.org/wiki/Standard_Oil",
+    "https://www.americanheritage.com/grand-acquisitor"
+   ]
   }
  }
 }

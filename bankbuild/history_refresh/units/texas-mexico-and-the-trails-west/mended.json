@@ -93,54 +93,6 @@
    ]
   }
  },
- "a63aa68124": {
-  "first": {
-   "question": "About 150,000 Native people lived in California in 1846, and about 30,000 were left by 1870. Disease and hunger killed many. Settlers, volunteers and soldiers killed at least 9,492 of them between 1846 and 1873, by the historian Benjamin Madley's count. Companies of volunteers set out on 24 campaigns against Native people between 1850 and 1861. Who paid for those campaigns?",
-   "answer": "The state, and Congress paid most of it back",
-   "choices": [
-    "The army, with the settlers supplying food",
-    "The state, and Congress paid most of it back",
-    "The mining companies, with the settlers' help",
-    "The settlers, with the merchants lending money"
-   ],
-   "context": "California's lawmakers voted about $1.5 million, and the United States Congress voted to pay back all but about $200,000. Governor Peter Burnett had told the lawmakers in January 1851 to expect that \"a war of extermination will continue to be waged between the races until the Indian race becomes extinct.\" Madley's highest count of the killed is 16,094, and he thinks that there were probably more. Another historian, Gary Clayton Anderson, says that it was no more than 2,000."
-  },
-  "first_hash": "7171bdeab2",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "7171bdeab2",
-    "was": {
-     "question": "About 150,000 Native people lived in California in 1846, and about 30,000 were left by 1870. Disease and hunger killed many. Settlers, volunteers and soldiers killed at least 9,492 of them between 1846 and 1873, by the historian Benjamin Madley's count. Companies of volunteers set out on 24 campaigns against Native people between 1850 and 1861. Who paid for those campaigns?",
-     "answer": "The state, and Congress paid most of it back",
-     "choices": [
-      "The army, with the settlers supplying food",
-      "The state, and Congress paid most of it back",
-      "The mining companies, with the settlers' help",
-      "The settlers, with the merchants lending money"
-     ],
-     "context": "California's lawmakers voted about $1.5 million, and the United States Congress voted to pay back all but about $200,000. Governor Peter Burnett had told the lawmakers in January 1851 to expect that \"a war of extermination will continue to be waged between the races until the Indian race becomes extinct.\" Madley's highest count of the killed is 16,094, and he thinks that there were probably more. Another historian, Gary Clayton Anderson, says that it was no more than 2,000."
-    },
-    "why": "The stem left out the gold, the statehood and that the volunteers were paid, so it seemed that they had paid for themselves. All three are in now, and the army, which the stem ruled out, is replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that gold had brought the newcomers and that California became a state in 1850, and that the volunteers sent in bills for their pay and supplies. As it stands 'volunteers' makes me think that the settlers paid for themselves."
-  },
-  "check": {
-   "of": "089f63115bd7",
-   "round": "k4",
-   "verdict": "pass",
-   "why": "",
-   "note": "The volunteers' claims for pay and supplies are in the state's own accounts ($843,573.48 for 1850 to 1852), and Madley says that Congress paid back all but $200,000.",
-   "sources": [
-    "https://www.militarymuseum.org/MilitiaandIndians.html",
-    "https://www.newsweek.com/2016/08/26/california-native-americans-genocide-490824.html",
-    "https://newsroom.ucla.edu/stories/ucla-faculty-voice-its-time-to-acknowledge-the-genocide-of-californias-indians"
-   ]
-  }
- },
  "2edf474c01": {
   "first": {
    "question": "Texas joined the United States at the end of 1845, and both the United States and Mexico claimed the land along the Rio Grande. President James K. Polk sent soldiers there. He asked his cabinet on May 9, 1846, whether to ask Congress for war, and all but one of them said yes. The news that Mexican cavalry had attacked an American patrol came that evening, after the meeting. Polk told Congress two days later that Mexico had \"shed American blood upon the American soil.\" What else did he say that Mexico had done?",
@@ -202,6 +154,70 @@
     "https://history.state.gov/departmenthistory/people/slidell-john",
     "https://avalon.law.yale.edu/19th_century/polk01.asp",
     "https://en.wikipedia.org/wiki/John_Slidell"
+   ]
+  }
+ },
+ "0f4192a286": {
+  "first": {
+   "question": "About 150,000 Native people lived in California in 1846, and about 30,000 were left by 1870. Disease and hunger killed many. Settlers, volunteers and soldiers killed at least 9,492 of them between 1846 and 1873, by the historian Benjamin Madley's count. Companies of volunteers set out on 24 campaigns against Native people between 1850 and 1861. Who paid for those campaigns?",
+   "answer": "The state, and Congress paid most of it back",
+   "choices": [
+    "The army, with the settlers supplying food",
+    "The state, and Congress paid most of it back",
+    "The mining companies, with the settlers' help",
+    "The settlers, with the merchants lending money"
+   ],
+   "context": "California's lawmakers voted about $1.5 million, and the United States Congress voted to pay back all but about $200,000. Governor Peter Burnett had told the lawmakers in January 1851 to expect that \"a war of extermination will continue to be waged between the races until the Indian race becomes extinct.\" Madley's highest count of the killed is 16,094, and he thinks that there were probably more. Another historian, Gary Clayton Anderson, says that it was no more than 2,000."
+  },
+  "first_hash": "7171bdeab2",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "7171bdeab2",
+    "was": {
+     "question": "About 150,000 Native people lived in California in 1846, and about 30,000 were left by 1870. Disease and hunger killed many. Settlers, volunteers and soldiers killed at least 9,492 of them between 1846 and 1873, by the historian Benjamin Madley's count. Companies of volunteers set out on 24 campaigns against Native people between 1850 and 1861. Who paid for those campaigns?",
+     "answer": "The state, and Congress paid most of it back",
+     "choices": [
+      "The army, with the settlers supplying food",
+      "The state, and Congress paid most of it back",
+      "The mining companies, with the settlers' help",
+      "The settlers, with the merchants lending money"
+     ],
+     "context": "California's lawmakers voted about $1.5 million, and the United States Congress voted to pay back all but about $200,000. Governor Peter Burnett had told the lawmakers in January 1851 to expect that \"a war of extermination will continue to be waged between the races until the Indian race becomes extinct.\" Madley's highest count of the killed is 16,094, and he thinks that there were probably more. Another historian, Gary Clayton Anderson, says that it was no more than 2,000."
+    },
+    "why": "The stem left out the gold, the statehood and that the volunteers were paid, so it seemed that they had paid for themselves. All three are in now, and the army, which the stem ruled out, is replaced."
+   },
+   {
+    "round": "p12",
+    "from": "a63aa68124",
+    "was": {
+     "question": "Gold was found in California in 1848. Newcomers poured in and pushed Native people off their land, and California became a state in 1850. About 150,000 Native people had lived there in 1846, and about 30,000 were left by 1870. Disease and hunger killed many. Settlers, volunteers and soldiers killed at least 9,492 of them between 1846 and 1873, by the historian Benjamin Madley's count. Companies of volunteers set out on 24 campaigns against Native people between 1850 and 1861. These men were not soldiers of the army, but they expected wages, and they sent in bills for their pay and supplies. Who paid the bills?",
+     "answer": "The state, and Congress paid most of it back",
+     "choices": [
+      "The railroads, which wanted the land for tracks",
+      "The state, and Congress paid most of it back",
+      "The mining companies, with the settlers' help",
+      "The settlers, with the merchants lending money"
+     ],
+     "context": "California's lawmakers voted about $1.5 million for the campaigns, and the United States Congress voted to pay back all but about $200,000. Governor Peter Burnett had told the lawmakers in January 1851 to expect that \"a war of extermination will continue to be waged between the races until the Indian race becomes extinct.\" Madley's highest count of the killed is 16,094, and he thinks that there were probably more. Another historian, Gary Clayton Anderson, says that it was no more than 2,000."
+    },
+    "why": "who raised them"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that gold had brought the newcomers and that California became a state in 1850, and that the volunteers sent in bills for their pay and supplies. As it stands 'volunteers' makes me think that the settlers paid for themselves."
+  },
+  "check": {
+   "of": "089f63115bd7",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The volunteers' claims for pay and supplies are in the state's own accounts ($843,573.48 for 1850 to 1852), and Madley says that Congress paid back all but $200,000.",
+   "sources": [
+    "https://www.militarymuseum.org/MilitiaandIndians.html",
+    "https://www.newsweek.com/2016/08/26/california-native-americans-genocide-490824.html",
+    "https://newsroom.ucla.edu/stories/ucla-faculty-voice-its-time-to-acknowledge-the-genocide-of-californias-indians"
    ]
   }
  }

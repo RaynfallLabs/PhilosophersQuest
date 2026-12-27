@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the two companies were building toward each other and racing. Ask 'How did Congress measure out the loans and land?', because 'what for' is already answered in the first sentence, and a prize for months saved would explain the rush too."
+  },
+  "check": {
+   "of": "d0403d4cc6bb",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.nps.gov/places/parallel-grading.htm",
+    "https://grokipedia.com/page/First_transcontinental_railroad",
+    "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t73t9hs1b.txt"
+   ]
   }
  },
  "73177f05be": {
@@ -69,6 +81,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the first families, having no wood, had dug their homes into the earth. Then the smoke and her tears both make sense. As it is I had to know of dugouts already."
+  },
+  "check": {
+   "of": "18ea87c72cb8",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The husband was the Reverend Daniel Hickman; the Park Service confirms the smoke, the words and the church of 1878.",
+   "sources": [
+    "https://www.nps.gov/features/nicodemus/nonflash.htm",
+    "https://www.nps.gov/people/daniel-hickman.htm",
+    "https://www.legendsofamerica.com/ks-nicodemus/"
+   ]
   }
  },
  "fb2910a651": {
@@ -105,78 +129,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'Gone to Mexico' is what 'out of reach' sounds like. Say that the case belonged to an army court, and that an army court could try only men who were still soldiers. Or say that he left the army in January and ask why that saved him."
-  }
- },
- "c76f98330d": {
-  "first": {
-   "question": "George Custer led soldiers into the Black Hills in 1874, two years before he died at the Little Bighorn, and his men found gold there. The treaty of 1868 had set the hills apart for the Lakota, so the army had orders to turn miners back. The Lakota would not sell. President Ulysses S. Grant met with members of his cabinet and his generals in November 1875 to settle what the army would do about the miners. What did he decide?",
-   "answer": "To keep the order but stop enforcing it",
-   "choices": [
-    "To cancel the order and open the hills",
-    "To let in miners who paid the Lakota",
-    "To jail any miner caught a second time",
-    "To keep the order but stop enforcing it"
-   ],
-   "context": "General Philip Sheridan passed the word on, and the decision was to stay \"confidential.\" After the Little Bighorn, Congress cut off the Lakota's food until they gave up the hills, and only about one man in ten signed, where the treaty asked for three in four. The Supreme Court ruled in 1980 that the nation must pay for the hills, and the Lakota have refused the money, now well over $1 billion, because they want the land."
   },
-  "first_hash": "c8add24d8a",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "c8add24d8a",
-    "was": {
-     "question": "George Custer led soldiers into the Black Hills in 1874, two years before he died at the Little Bighorn, and his men found gold there. The treaty of 1868 had set the hills apart for the Lakota, so the army had orders to turn miners back. The Lakota would not sell. President Ulysses S. Grant met with members of his cabinet and his generals in November 1875 to settle what the army would do about the miners. What did he decide?",
-     "answer": "To keep the order but stop enforcing it",
-     "choices": [
-      "To cancel the order and open the hills",
-      "To let in miners who paid the Lakota",
-      "To jail any miner caught a second time",
-      "To keep the order but stop enforcing it"
-     ],
-     "context": "General Philip Sheridan passed the word on, and the decision was to stay \"confidential.\" After the Little Bighorn, Congress cut off the Lakota's food until they gave up the hills, and only about one man in ten signed, where the treaty asked for three in four. The Supreme Court ruled in 1980 that the nation must pay for the hills, and the Lakota have refused the money, now well over $1 billion, because they want the land."
-    },
-    "why": "Canceling the order fitted just as well. The stem now says that the treaty was law, that the government wanted the hills, and that the decision was kept secret, which an open cancellation could not be; the jail, which nobody who wanted the hills would choose, is replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Canceling the order fits the stem just as well. Say what he wanted and what he feared: 'Grant wanted the hills for the country but did not want to be seen breaking the treaty, and the decision was kept secret.'"
-  }
- },
- "b5d650508d": {
-  "first": {
-   "question": "Soldiers stopped the families of the Nez Perce about 40 miles from Canada in the fall of 1877. Colonel Nelson Miles told Chief Joseph where the army would send his people if they gave up their guns, and Joseph agreed. General William Tecumseh Sherman overruled the promise. The army shipped more than 400 of them to Kansas and then to Indian Territory, where more than 100 died. Where had Miles said that they would go?",
-   "answer": "To the reservation in Idaho",
-   "choices": [
-    "To their old valley in Oregon",
-    "To the reservation in Idaho",
-    "To the lands of the Crow in Montana",
-    "To a new reservation in Dakota"
-   ],
-   "context": "Joseph went to Washington, D.C., in 1879 and told his listeners, \"Good words will not make good the promise of your war chief, General Miles.\" He pressed the government for eight years, and in 1885 it let the 268 who were left go back to the Northwest. Some went to Idaho, but Joseph's own band was sent to a reservation in what is now Washington State, and never to its valley in Oregon. The Apache leader Geronimo held out in the Southwest until 1886."
-  },
-  "first_hash": "4c97538f29",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "4c97538f29",
-    "was": {
-     "question": "Soldiers stopped the families of the Nez Perce about 40 miles from Canada in the fall of 1877. Colonel Nelson Miles told Chief Joseph where the army would send his people if they gave up their guns, and Joseph agreed. General William Tecumseh Sherman overruled the promise. The army shipped more than 400 of them to Kansas and then to Indian Territory, where more than 100 died. Where had Miles said that they would go?",
-     "answer": "To the reservation in Idaho",
-     "choices": [
-      "To their old valley in Oregon",
-      "To the reservation in Idaho",
-      "To the lands of the Crow in Montana",
-      "To a new reservation in Dakota"
-     ],
-     "context": "Joseph went to Washington, D.C., in 1879 and told his listeners, \"Good words will not make good the promise of your war chief, General Miles.\" He pressed the government for eight years, and in 1885 it let the 268 who were left go back to the Northwest. Some went to Idaho, but Joseph's own band was sent to a reservation in what is now Washington State, and never to its valley in Oregon. The Apache leader Geronimo held out in the Southwest until 1886."
-    },
-    "why": "The stem never said where home was or why they fled, so four places fitted. It now tells the valley, the order to go to Idaho and how the flight began. The valley in Oregon is no longer a choice: some Nez Perce remembered the promise that way."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem never says where they came from or why they fled, so the Oregon valley fits as well. Say: 'The army had ordered Joseph's people out of their valley in Oregon and onto a reservation in Idaho, and when fighting broke out they fled for Canada.' Then ask what Miles promised or who broke it."
+  "check": {
+   "of": "33c324c86348",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "One timeline has him mustered out on January 8, not 6; 'by the middle of January' holds either way.",
+   "sources": [
+    "https://www.nps.gov/sand/learn/timeline.htm",
+    "https://kclonewolf.com/sand-creek-timeline-07-1865.html",
+    "https://en.wikipedia.org/wiki/John_Chivington"
+   ]
   }
  },
  "ab6c8a97d5": {
@@ -213,6 +177,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the teacher had covered the blackboard with writing and called the boys up one by one, before any of them knew English. A baptism, a friend of Pratt's and a slip from a hat all fit the present stem."
+  },
+  "check": {
+   "of": "d5953c67c4e6",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://wintercounts.com/stories/first-days-at-carlisle-luther-standing-bear-chooses-a-name"
+   ]
   }
  },
  "f999a40bd0": {
@@ -265,6 +239,144 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem speaks only of fear of the dance, so 'Breaking up a Ghost Dance' looks right. Say that Big Foot's band had given itself up the day before and was camped under guard, and that a shot went off in the morning."
+  },
+  "check": {
+   "of": "855443915d39",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://ebsco.com/research-starters/history/wounded-knee-massacre",
+    "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre"
+   ]
+  }
+ },
+ "b5d650508d": {
+  "first": {
+   "question": "Soldiers stopped the families of the Nez Perce about 40 miles from Canada in the fall of 1877. Colonel Nelson Miles told Chief Joseph where the army would send his people if they gave up their guns, and Joseph agreed. General William Tecumseh Sherman overruled the promise. The army shipped more than 400 of them to Kansas and then to Indian Territory, where more than 100 died. Where had Miles said that they would go?",
+   "answer": "To the reservation in Idaho",
+   "choices": [
+    "To their old valley in Oregon",
+    "To the reservation in Idaho",
+    "To the lands of the Crow in Montana",
+    "To a new reservation in Dakota"
+   ],
+   "context": "Joseph went to Washington, D.C., in 1879 and told his listeners, \"Good words will not make good the promise of your war chief, General Miles.\" He pressed the government for eight years, and in 1885 it let the 268 who were left go back to the Northwest. Some went to Idaho, but Joseph's own band was sent to a reservation in what is now Washington State, and never to its valley in Oregon. The Apache leader Geronimo held out in the Southwest until 1886."
+  },
+  "first_hash": "4c97538f29",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "4c97538f29",
+    "was": {
+     "question": "Soldiers stopped the families of the Nez Perce about 40 miles from Canada in the fall of 1877. Colonel Nelson Miles told Chief Joseph where the army would send his people if they gave up their guns, and Joseph agreed. General William Tecumseh Sherman overruled the promise. The army shipped more than 400 of them to Kansas and then to Indian Territory, where more than 100 died. Where had Miles said that they would go?",
+     "answer": "To the reservation in Idaho",
+     "choices": [
+      "To their old valley in Oregon",
+      "To the reservation in Idaho",
+      "To the lands of the Crow in Montana",
+      "To a new reservation in Dakota"
+     ],
+     "context": "Joseph went to Washington, D.C., in 1879 and told his listeners, \"Good words will not make good the promise of your war chief, General Miles.\" He pressed the government for eight years, and in 1885 it let the 268 who were left go back to the Northwest. Some went to Idaho, but Joseph's own band was sent to a reservation in what is now Washington State, and never to its valley in Oregon. The Apache leader Geronimo held out in the Southwest until 1886."
+    },
+    "why": "The stem never said where home was or why they fled, so four places fitted. It now tells the valley, the order to go to Idaho and how the flight began. The valley in Oregon is no longer a choice: some Nez Perce remembered the promise that way."
+   },
+   {
+    "round": "p11",
+    "from": "b5d650508d",
+    "was": {
+     "question": "Chief Joseph's band of Nez Perce lived in a valley in Oregon that white settlers wanted. In 1877 the army gave the band thirty days to move to a reservation in Idaho, with others of the nation. Joseph did not want a war, and he agreed. The band had reached Idaho when a few young men, most of them from another band, killed some settlers. The army attacked, and about 750 men, women and children fled toward Canada. Soldiers stopped them some 40 miles short of it. Colonel Nelson Miles told Joseph where he would send them if they gave up their guns, and they did. General William Tecumseh Sherman, who commanded the whole army, overruled him. The army shipped more than 400 of them to Kansas and then to Indian Territory, now Oklahoma, where more than 100 died. Where had Miles said that he would send them?",
+     "answer": "Back to Idaho",
+     "choices": [
+      "North into Canada",
+      "East to Dakota",
+      "Back to Idaho",
+      "South to Wyoming"
+     ],
+     "context": "Miles had said, as Joseph told it, \"I will spare your lives and send you to your reservation.\" Joseph went to Washington, D.C., in 1879 and told his listeners, \"Good words will not make good the promise of your war chief, General Miles.\" He pressed the government for eight years, and in 1885 it let the 268 who were left go back to the Northwest. Some went to Idaho, but Joseph's own band was sent to a reservation in what is now Washington State, and never to its valley in Oregon. The Apache leader Geronimo held out in the Southwest until 1886."
+    },
+    "why": "level with the others (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says where they came from or why they fled, so the Oregon valley fits as well. Say: 'The army had ordered Joseph's people out of their valley in Oregon and onto a reservation in Idaho, and when fighting broke out they fled for Canada.' Then ask what Miles promised or who broke it."
+  },
+  "check": {
+   "of": "e165725421b4",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "Polish: three choices open with a compass point and the key alone with 'Back'. 'West to Idaho' would level them (the band was stopped in Montana). They made for the Crow in Montana first and turned for Canada later, so 'fled toward Canada' is a fair shortening.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Bear_Paw",
+    "https://en.wikipedia.org/wiki/Chief_Joseph",
+    "https://www.okhistory.org/publications/enc/entry?entry=NE015"
+   ]
+  }
+ },
+ "2199d046d9": {
+  "first": {
+   "question": "George Custer led soldiers into the Black Hills in 1874, two years before he died at the Little Bighorn, and his men found gold there. The treaty of 1868 had set the hills apart for the Lakota, so the army had orders to turn miners back. The Lakota would not sell. President Ulysses S. Grant met with members of his cabinet and his generals in November 1875 to settle what the army would do about the miners. What did he decide?",
+   "answer": "To keep the order but stop enforcing it",
+   "choices": [
+    "To cancel the order and open the hills",
+    "To let in miners who paid the Lakota",
+    "To jail any miner caught a second time",
+    "To keep the order but stop enforcing it"
+   ],
+   "context": "General Philip Sheridan passed the word on, and the decision was to stay \"confidential.\" After the Little Bighorn, Congress cut off the Lakota's food until they gave up the hills, and only about one man in ten signed, where the treaty asked for three in four. The Supreme Court ruled in 1980 that the nation must pay for the hills, and the Lakota have refused the money, now well over $1 billion, because they want the land."
+  },
+  "first_hash": "c8add24d8a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c8add24d8a",
+    "was": {
+     "question": "George Custer led soldiers into the Black Hills in 1874, two years before he died at the Little Bighorn, and his men found gold there. The treaty of 1868 had set the hills apart for the Lakota, so the army had orders to turn miners back. The Lakota would not sell. President Ulysses S. Grant met with members of his cabinet and his generals in November 1875 to settle what the army would do about the miners. What did he decide?",
+     "answer": "To keep the order but stop enforcing it",
+     "choices": [
+      "To cancel the order and open the hills",
+      "To let in miners who paid the Lakota",
+      "To jail any miner caught a second time",
+      "To keep the order but stop enforcing it"
+     ],
+     "context": "General Philip Sheridan passed the word on, and the decision was to stay \"confidential.\" After the Little Bighorn, Congress cut off the Lakota's food until they gave up the hills, and only about one man in ten signed, where the treaty asked for three in four. The Supreme Court ruled in 1980 that the nation must pay for the hills, and the Lakota have refused the money, now well over $1 billion, because they want the land."
+    },
+    "why": "Canceling the order fitted just as well. The stem now says that the treaty was law, that the government wanted the hills, and that the decision was kept secret, which an open cancellation could not be; the jail, which nobody who wanted the hills would choose, is replaced."
+   },
+   {
+    "round": "p12",
+    "from": "c76f98330d",
+    "was": {
+     "question": "George Custer led soldiers into the Black Hills in 1874, and they found gold. The hills belonged to the Lakota by a treaty of 1868, and a treaty is the law of the land, so the army was under orders to turn miners back. More than a thousand slipped in all the same. President Ulysses S. Grant's government wanted the hills and offered $6 million for them, but the Lakota would not sell. In November 1875 Grant met with members of his cabinet and his generals at the White House to settle what the army would do about the miners. People knew that they had met, but what he decided was kept secret. What was it?",
+     "answer": "To keep the order but stop enforcing it",
+     "choices": [
+      "To cancel the order and open the hills",
+      "To let in miners who paid the Lakota",
+      "To have soldiers dig the gold instead",
+      "To keep the order but stop enforcing it"
+     ],
+     "context": "The order \"should not be rescinded,\" General Philip Sheridan wrote to General Alfred Terry, but soldiers were to put up \"no fixed resistance\" to the miners going in. In public the treaty still stood, and miners poured into the hills. George Custer died at the Little Bighorn in the war that followed. Congress then cut off the Lakota's food until they gave up the hills, and only about one man in ten signed, where the treaty asked for three in four. The Supreme Court ruled in 1980 that the nation must pay for the hills, and the Lakota have refused the money, now well over $1 billion, because they want the land."
+    },
+    "why": "only one choice fits now (F55)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Canceling the order fits the stem just as well. Say what he wanted and what he feared: 'Grant wanted the hills for the country but did not want to be seen breaking the treaty, and the decision was kept secret.'"
+  },
+  "check": {
+   "of": "a19bf167e6a9",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "'To have soldiers dig the gold instead' is a little weak as a wrong choice, but it does no harm.",
+   "sources": [
+    "https://johnbrownnotesandessays.blogspot.com/2016/11/ulysses-s-grant-launched-illegal-war.html",
+    "https://www.law.cornell.edu/supremecourt/text/448/371"
+   ]
   }
  }
 }

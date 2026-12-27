@@ -68,5 +68,47 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r1_b13"
+ },
+ "5801ac940d": {
+  "retell": "A factory fire kills 146 workers, a door is found locked, the owners are tried for manslaughter, the judge says that a locked door alone is not enough, and a juror who believes the door was locked still votes not guilty.",
+  "guessed": [
+   "What more the judge said had to be proved; the stem only says that the lock was not enough"
+  ],
+  "could_be": [
+   "He was not sure that the owners knew the door was locked at that time",
+   "He was not sure that the locked door caused the deaths",
+   "He thought a foreman, not the owners, had locked it"
+  ],
+  "fits": {
+   "He thought that prison was too harsh for them": "no, because the stem turns on what the judge said had to be proved",
+   "He blamed the city for its short ladders": "could be from the ladder line, but the locked door and the judge's words lead elsewhere",
+   "He was not sure that the two men knew it": "yes: a locked door alone was not enough, so the owners' knowing is what was missing",
+   "He feared that the factory would have to close": "no, because nothing points to it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
+ },
+ "c66ecd3ad5": {
+  "retell": "Rockefeller's company grows from a tenth to nine tenths of oil refining, buys rivals, gets secret refunds from railroads and cuts waste, and says that it refines for the poor man.",
+  "guessed": [
+   "Whether a company with so few rivals would raise its price or lower it"
+  ],
+  "could_be": [
+   "It fell by a great deal",
+   "It rose once the rivals were gone",
+   "It stayed about the same"
+  ],
+  "fits": {
+   "It rose by about two-thirds": "could be if a monopoly always raises its price, but the cut waste and 'the poor man' say no",
+   "It stayed about the same": "no, because costs had been cut so far",
+   "It fell by about two-thirds": "yes: refunds, less waste and oil 'for the poor man'",
+   "It fell, then doubled once rivals were gone": "could be: this is what I would fear of a company with nine tenths; knowing better is what is tested"
+  },
+  "left_asking": "Why did he not raise it once his rivals were gone? A good thing to wonder at, and the 'poor man' line begins to answer it.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
  }
 }
