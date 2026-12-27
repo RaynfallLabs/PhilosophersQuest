@@ -87,3 +87,10 @@ Rewritten after this check:
 The easiest left to reason out are questions 5 and 9.
 
 Neighbors: `free-to-choose` (T1) has "the owner keeps the profit and also bears the loss" in its core. Here question 5 keys the loss that is nobody's fault and question 7 the hope of profit, so that unit should ask it from another side. The bake sale with the gift of flour was left out for want of a place.
+
+
+## Added in the revision (2026-12-27)
+
+- F35. A correction to the use of F1, from the fact-check: a small crew worked on the story of Snow White from 1934, the drawing itself did not begin until 1936, and the 750 artists are the count for the whole production. So the stem says that the studio worked for three years and that hundreds of artists drew it, and not that hundreds were paid for three years. https://www.ebsco.com/research-starters/film/disney-releases-snow-white-and-seven-dwarfs ; https://en.wikipedia.org/wiki/Walt_Disney
+- F36. Ben Cohen and Jerry Greenfield wrote in their book of 1997 of their first shop, "Our portion control was out of control", as the company's own site quotes it (search extract, found twice; the page refuses to open). https://www.benjerry.com/whats-new/2016/6-almost-scandals . No page opened says how much each cone cost them, so the stem says "Suppose".
+- F37. John Stuart Mill used the word entrepreneur for "a person who assumes both the risk and the management of a business", and so not for an owner who only puts in money. https://www.econlib.org/library/Enc/Entrepreneurship.html . Tess has the idea, finds the place and hires the people, so she is more than that. Cantillon divided all people into those "on unfixed wages" and those "on wages fixed": https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=15

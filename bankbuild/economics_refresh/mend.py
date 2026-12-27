@@ -7,7 +7,7 @@ units/<id>/recheck.json, per question: "verdict": "mend" (sound once this is cha
     "mend": [{"where": "question" | "answer" | "choices" | "context", "old": "...", "new": "..."}]
 `old` must stand exactly once in that field (for "choices", in one choice). A mend is a clause, not a new
 question: the scene reading and the maps move to the new hash, each marked `mended`, and the verdict
-becomes `pass`. A mend that cannot be applied leaves the question as the re-checker found it, so finalize
+becomes `pass`. (A question that was still a `gap` goes back to a scene reader instead.) A mend that cannot be applied leaves the question as the re-checker found it, so finalize
 drops it unless he had passed it.
 """
 from __future__ import annotations
@@ -62,7 +62,7 @@ def apply(uid: str) -> str:
                 final[key][nh] = final[key].pop(h)
         v = checks.pop(h)
         checks[nh] = {**v, 'verdict': 'pass', 'mended': v.pop('mend'), 'was': h}
-        if h in scene:
+        if h in scene and scene[h].get('verdict') != 'gap':     # a mended gap is read again
             s = dict(scene[h])
             turned = dict(zip(q['choices'], new['choices']))
             s['fits'] = {turned.get(c, c): w for c, w in (s.get('fits') or {}).items()}

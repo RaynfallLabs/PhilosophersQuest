@@ -1,0 +1,102 @@
+{
+ "unit": "many-hands-one-pin",
+ "questions": {
+  "36227f2483": {
+   "verdict": "pass",
+   "why": "The two pages are the fact-check's, not opened again: the choices did not change, and the shoe shop is a plain made-up example.",
+   "sources": [
+    "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-6-10/",
+    "https://en.wikipedia.org/wiki/Division_of_labour"
+   ]
+  },
+  "29ac9c2fbf": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4"
+   ]
+  },
+  "bcfdf7cb3e": {
+   "verdict": "pass",
+   "why": "Passes. The sum holds: more than half of his time was lost, so he can do more than twice as many, for less than twice the pay. The ASME page (the nurse) is the fact-check's, not opened again.",
+   "sources": [
+    "https://www.leanblog.org/2009/11/medical-journal-article-on-gilbreths-in/",
+    "https://www.asme.org/topics-resources/content/frank-bunker-gilbreth"
+   ]
+  },
+  "d07966a301": {
+   "verdict": "pass",
+   "why": "Passes: with half the day at each kind of work before, both totals must rise.",
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4"
+   ]
+  },
+  "2bba60d2f3": {
+   "verdict": "pass",
+   "why": "Only the wrong choices changed, and each is false by the stem. The page is the fact-check's, not opened again.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Job_rotation"
+   ]
+  },
+  "7b9a44af48": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://history.com/articles/how-mcdonalds-became-fast-food-giant",
+    "https://www.referenceforbusiness.com/businesses/M-Z/McDonald-s-Corporation.html"
+   ]
+  },
+  "bdd4102e07": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.theautochannel.com/news/date/19960322/news00376.html",
+    "https://www.spokesman.com/stories/1996/mar/23/its-over-both-sides-claim-victory-as-gm-workers/"
+   ]
+  },
+  "5573165c6b": {
+   "verdict": "pass",
+   "why": "Two choices can be defended. 'Nobody had to know the whole car anymore' is true of the pit crew, and it is the very reason that a man who knew nothing of cars could be picked: the key says the same thing from his side. It fails only if 'nobody' takes in the mechanics and each of them knew the whole car. The stem says only that they 'still fixed the car', and the context's 'mechanics who knew all of it' has no source: the sport's roster rules list a car chief, mechanics, engine tuners and specialists for tires and shocks. The second scene reader found the same gap. Mend: change that choice to 'The mechanics no longer worked on the car', which the stem rules out, and end the context 'and the car still needed mechanics to fix it'. The facts on Stallings, his words, the 75 pounds and the 11 seconds are right.",
+   "sources": [
+    "https://www.kcur.org/sports/2016-10-18/nascar-recruits-college-athletes-for-high-pressure-pit-crews",
+    "https://en.wikipedia.org/wiki/Pit_stop",
+    "https://africa.espn.com/jayski/cup/2017/story/_/id/21514230/nascar-standardizing-track-pit-crew-rosters"
+   ],
+   "mend": [
+    {
+     "where": "choices",
+     "old": "Nobody had to know the whole car anymore",
+     "new": "The mechanics no longer worked on the car"
+    },
+    {
+     "where": "question",
+     "old": "and Stallings ran with the tires",
+     "new": "and Stallings, who was strong and fast, ran with the tires"
+    },
+    {
+     "where": "context",
+     "old": "and the car still needed mechanics who knew all of it",
+     "new": "and the car still needed mechanics to fix it"
+    }
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "Nobody had to know the whole car anymore",
+     "new": "The mechanics no longer worked on the car"
+    },
+    {
+     "where": "question",
+     "old": "and Stallings ran with the tires",
+     "new": "and Stallings, who was strong and fast, ran with the tires"
+    },
+    {
+     "where": "context",
+     "old": "and the car still needed mechanics who knew all of it",
+     "new": "and the car still needed mechanics to fix it"
+    }
+   ],
+   "was": "1c786b5123"
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "unit": "what-a-price-does",
+ "questions": {
+  "08279a5b41": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://honoluluadvertiser.com/article/2009/Apr/22/br/hawaii90422054.html",
+    "https://www.deseret.com/2009/4/28/20315042/yankees-cut-some-premium-ticket-prices/"
+   ]
+  },
+  "1af0e860ef": {
+   "verdict": "pass",
+   "why": "A made-up scene; the two pages are the fact-check's, not opened again. The nephew's new claim is a real one, and all four choices answer it.",
+   "sources": [
+    "https://www.econlib.org/library/Enc/Demand.html",
+    "https://grokipedia.com/page/Price"
+   ]
+  },
+  "27382ad790": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.bakersjournal.com/the-final-proof-november-2015-6388/"
+   ]
+  },
+  "7905296ab4": {
+   "verdict": "pass",
+   "why": "Passes. Note, not a failure: 'by far less' is true as a share (corn up by half or more, soybeans by about a fifth), but not in dollars, where the two rose by nearly as much. 'But by a far smaller share' would be exact.",
+   "sources": [
+    "https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/cc08hf96b/2j62s5266/wasde-02-09-2007.txt",
+    "https://farmdoc.illinois.edu/assets/marketing/weekly/2007/021207.pdf",
+    "https://seedquest.com/News/releases/2007/june/19687.htm",
+    "https://www.ers.usda.gov/amber-waves/2008/february/corn-prices-near-record-high-but-what-about-food-costs"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "but by far less",
+     "new": "but by a far smaller share"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "but by far less",
+     "new": "but by a far smaller share"
+    }
+   ],
+   "was": "11510238c9"
+  },
+  "0157c2422f": {
+   "verdict": "pass",
+   "why": "Passes: true, and the key is the only choice that says what the half price did. Note, not a failure: the scene reader's 'thin' is still open, since the stem never shows that the shops had not run out. They had not ('Retail sales remained constant'). A clause after 'for twenty-five' would close it within the limit: 'The shops sold as many copies as before.'",
+   "sources": [
+    "https://www.gamedeveloper.com/pc/dice-09-valve-s-newell-on-using-your-customer-base-to-reach-new-customers-",
+    "https://shacknews.com/article/57308/valve-left-4-dead-half"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "the same game there for twenty-five.",
+     "new": "the same game there for twenty-five. The shops sold as many copies as before."
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "the same game there for twenty-five.",
+     "new": "the same game there for twenty-five. The shops sold as many copies as before."
+    }
+   ],
+   "was": "c488820651"
+  }
+ }
+}

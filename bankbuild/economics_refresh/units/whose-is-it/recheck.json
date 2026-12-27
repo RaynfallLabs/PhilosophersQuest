@@ -1,0 +1,106 @@
+{
+ "unit": "whose-is-it",
+ "questions": {
+  "5936a90f7f": {
+   "verdict": "pass",
+   "why": "Passes. The museum page (the pineapples) was opened; the two on renting are the fact-check's and the writer's, not opened again.",
+   "sources": [
+    "https://grokipedia.com/page/Renting",
+    "https://www.law.cornell.edu/wex/lease",
+    "https://foundlingmuseum.org.uk/?p=11279"
+   ]
+  },
+  "9fe0afd547": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://quoteinvestigator.com/2010/06/21/wash-rental/",
+    "https://www.airandspaceforces.com/article/0305creech/"
+   ]
+  },
+  "f940a658a4": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://samuelamaverick.blogspot.com/2013/01/mavericks-and-maverickers.html",
+    "https://en.wikipedia.org/wiki/Maverick_(animal)",
+    "https://grokipedia.com/page/Samuel_Maverick"
+   ]
+  },
+  "af8b2507ab": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.econlib.org/library/Columns/Mcchesneysnow.html",
+    "https://en.wikipedia.org/wiki/Parking_chair",
+    "https://www.boston.gov/departments/311/what-do-your-car-when-it-snows"
+   ]
+  },
+  "a6dc9bd722": {
+   "verdict": "pass",
+   "why": "Only the context changed, and its new sentence is what the fact-check asked for. The survey figure (F30) was not opened again.",
+   "sources": [
+    "https://prnewswire.com/news-releases/americas-taste-for-turkey-goes-beyond-thanksgiving-300751504.html"
+   ]
+  },
+  "d80c9b6fec": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.historylink.org/file/11092",
+    "https://archive.seattletimes.com/archive/20060208/danny08/big-offer-for-tiny-home-leaves-woman-unmoved",
+    "https://grokipedia.com/page/Edith_Macefield"
+   ]
+  },
+  "0f29f2b805": {
+   "verdict": "pass",
+   "why": "Passes: the stem, the key and the wrong choices are true. Note, not a failure: the context's new last line, 'the land became theirs to keep only some years later', follows Bangs (no freehold before 1627), but Bradford himself says under 1624, one year later, that the settlers asked for land 'for continuance, and not by yearly lotte', and that 'to every person was given only one acrre of land, to them & theirs', with no more until the seven years were out. Exact wording: 'The corn was each family's own, but the land was only lent. A year later each person got one acre to keep, and more came in 1627.'",
+   "sources": [
+    "https://press-pubs.uchicago.edu/founders/documents/v1ch16s1.html",
+    "https://www.gutenberg.org/cache/epub/24950/pg24950.txt",
+    "https://sail1620.org/A_Level_Look_at_Land_Allotments__1623"
+   ],
+   "mend": [
+    {
+     "where": "context",
+     "old": "but the land became theirs to keep only some years later.",
+     "new": "but the land was only lent. A year later each person got one acre to keep, and more came in 1627."
+    }
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "but the land became theirs to keep only some years later.",
+     "new": "but the land was only lent. A year later each person got one acre to keep, and more came in 1627."
+    }
+   ],
+   "was": "0f29f2b805"
+  },
+  "8520ed9ac8": {
+   "verdict": "pass",
+   "why": "The key is not true as it is worded. It says of Dolly Parton, in the present tense, 'she still owns it', and she died on August 25, 2026, in Nashville. All else holds: she wrote and owned the song, others may record it if they pay for each record, Houston's record is of 1992, and the lines on Presley and Graceland are hers. The old problem (a claim thrown out in court) is gone. One change of tense mends it, with the stem untouched: key 'No, since many can sing it at once, and it was still hers'. The wrong choices and the context can stand.",
+   "sources": [
+    "https://abcnews.com/culture/story/dolly-parton-country-music-legend-cultural-icon-dead-95381474",
+    "https://en.wikipedia.org/wiki/Dolly_Parton",
+    "https://blogs.loc.gov/copyright/2023/03/celebrating-women-through-their-copyright-story-dolly-parton-and-whitney-houston/",
+    "https://www.law.cornell.edu/uscode/text/17/115",
+    "https://en.wikipedia.org/wiki/I_Will_Always_Love_You"
+   ],
+   "mend": [
+    {
+     "where": "answer",
+     "old": "and she still owns it",
+     "new": "and it was still hers"
+    }
+   ],
+   "mended": [
+    {
+     "where": "answer",
+     "old": "and she still owns it",
+     "new": "and it was still hers"
+    }
+   ],
+   "was": "8520ed9ac8"
+  }
+ }
+}

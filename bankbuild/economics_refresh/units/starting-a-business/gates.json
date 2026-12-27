@@ -1,28 +1,37 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "3c191e10ae: no scene reader has read this stem",
+  "aedb3ec16d: no scene reader has read this stem",
+  "a57de7ee1a: no scene reader has read this stem",
+  "c480c2e8e1: no scene reader has tried these choices: [\"Mr. Bell's alone, since he had paid for all of it\"]",
+  "3d5bbc446e: no scene reader has tried these choices: ['The owner, since she is paid after everyone else']",
+  "ba806eab5d: no scene reader has read this stem",
+  "b651ed1089: no scene reader has read this stem",
+  "97536593a6: no scene reader has read this stem"
+ ],
  "questions": {
-  "dfb7b3b4cf": {
+  "3c191e10ae": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(85>60)"
+    "voice: too_long(91>60)"
    ],
    "flag": []
   },
-  "fbf5e10ef0": {
+  "aedb3ec16d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(82>60)"
+    "voice: too_long(84>60)"
    ],
    "flag": []
   },
-  "44028e8dfd": {
+  "a57de7ee1a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(96>60)"
+    "voice: too_long(87>60)"
    ],
    "flag": []
   },
@@ -48,33 +57,33 @@
    "info": [
     "voice: too_long(78>60)"
    ],
+   "flag": []
+  },
+  "ba806eab5d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(93>60)"
+   ],
+   "flag": []
+  },
+  "b651ed1089": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(94>60)"
+   ],
+   "flag": []
+  },
+  "97536593a6": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(94>60)"
+   ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): dora"
+    "root_echo: only the key shares with the stem the word root(s): tes"
    ]
-  },
-  "d4364968d0": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(85>60)"
-   ],
-   "flag": []
-  },
-  "87a5339051": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(84>60)"
-   ],
-   "flag": []
-  },
-  "7ad5cd8f3f": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: long(52>45)"
-   ],
-   "flag": []
   },
   "8adb3632f7": {
    "fail": [],
@@ -85,5 +94,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }

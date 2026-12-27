@@ -75,3 +75,12 @@ Fixed after the check: the bicycle key no longer repeats "two hundred dollars"; 
 Then the two weakest were rewritten. Question 4: its key was the only choice about the buyers, so "no two dolls had the same face" gave way to a wrong belief about the buyers. Question 9: "What should he do?" had a sensible answer, so it now asks whether one of two prices for the same tree must have been wrong.
 
 Least sure now, for the judge to look at: 10 (a careful reader may see the key at once) and 2 (the girl is the plain choice for one who knows the word).
+
+
+## Added in the revision (2026-12-27)
+
+- F38. The Rainbow Loom is a small plastic pegboard, about 2 inches by 8, with pegs over which rubber bands are looped; Cheong Choon Ng thought of it after watching his daughters make bracelets of rubber bands. https://en.wikipedia.org/wiki/Rainbow_Loom
+- F39. American companies could and did buy juice from Brazil after the freeze of 1983: Brazil was expected to make up about half of what Florida's crop lacked that year, and shoppers were to pay more for juice. https://www.csmonitor.com/1984/0123/012347.html (search extract; the page refuses to open). That Brazil's juice was sold in the United States in those years is also the subject of a trade case, "Frozen Concentrated Orange Juice from Brazil", United States International Trade Commission, publication 1623 (search extract): https://usitc.gov/publications/332/pub1623.pdf
+- F40. The price that a Maine lobsterman gets at the dock can change from day to day: one of them was used to swings of 10 to 50 cents, and in March 2009 the price in Portland was $6.50 a pound one Thursday and fell $1.50 before the day was over. https://www.bangordailynews.com/2009/03/29/news/lobstermen-concerned-as-prices-fall-more-than-1/ . That a trip costs fuel and bait is F25.
+- F41. TIME, May 1955, "The Wild Frontier": "coon tails once selling for 25¢ a lb. are now nearly $5 a lb." It speaks of tails, not of raccoon fur, and calls the craze "the biggest run on raccoons since the giddy '20s". This replaces F33. https://time.com/archive/6826283/business-the-wild-frontier/
+- F42. A correction to F23, from the fact-check: the rise of 64 percent in Brazil's export price ran from January 1984 to the first quarter of 1985, not from January to March 1984. No player text uses the figure. https://periodicos.fgv.br/agroanalysis/article/download/56310/54920/117448
