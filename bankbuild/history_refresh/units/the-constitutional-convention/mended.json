@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "One clause to join the tax to the crowd: the war with Britain was ending, and Congress had no money to pay what it owed. As written I must guess that the 400 men were owed something, and the war is never mentioned."
+  },
+  "check": {
+   "of": "c530826813e1",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Article IX allowed borrowing and bills of credit, and Article VIII left taxes to the states' legislatures, so the three wrong choices are things that Congress could do.",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/artconf.asp",
+    "https://grokipedia.com/page/Pennsylvania_Mutiny_of_1783",
+    "https://grokipedia.com/page/Articles_of_Confederation"
+   ]
   }
  },
  "cb476c13cd": {
@@ -69,42 +81,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that planters grew their main crop with slave labor and thought that it would not pay without it, and that Grayson's reason was about trade and not about right and wrong. A slave rising, or planters moving away, fits the stem as well as tobacco does."
-  }
- },
- "fb8a7ae6a0": {
-  "first": {
-   "question": "A few dozen rich men had bought up a great part of the war debt of Massachusetts. The state's lawmakers laid a heavy tax in 1786, largely to pay the war's debts, and about a third of it was due in gold or silver, which few farmers had. The state seized the cattle and land of men who could not pay. That August farmers who had fought in the war began the rising called Shays's Rebellion, after Daniel Shays, once a captain in the Continental Army. What did they do first?",
-   "answer": "They stopped the judges from holding court",
-   "choices": [
-    "They stopped the judges from holding court",
-    "They took the guns in the Springfield arsenal",
-    "They marched on the statehouse in Boston",
-    "They held back the food that Boston needed"
-   ],
-   "context": "A closed court could not take a man's farm. Congress had no money for soldiers, so rich merchants paid for an army, and it broke the rising early in 1787. The voters then put out the governor, and the new lawmakers cut the tax. The rising alarmed George Washington and many others, and it helped the call for a stronger government."
   },
-  "first_hash": "87f86e9df4",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "87f86e9df4",
-    "was": {
-     "question": "A few dozen rich men had bought up a great part of the war debt of Massachusetts. The state's lawmakers laid a heavy tax in 1786, largely to pay the war's debts, and about a third of it was due in gold or silver, which few farmers had. The state seized the cattle and land of men who could not pay. That August farmers who had fought in the war began the rising called Shays's Rebellion, after Daniel Shays, once a captain in the Continental Army. What did they do first?",
-     "answer": "They stopped the judges from holding court",
-     "choices": [
-      "They stopped the judges from holding court",
-      "They took the guns in the Springfield arsenal",
-      "They marched on the statehouse in Boston",
-      "They held back the food that Boston needed"
-     ],
-     "context": "A closed court could not take a man's farm. Congress had no money for soldiers, so rich merchants paid for an army, and it broke the rising early in 1787. The voters then put out the governor, and the new lawmakers cut the tax. The rising alarmed George Washington and many others, and it helped the call for a stronger government."
-    },
-    "why": "The lawmakers had laid the tax, so a march on Boston fitted better than the courts. The stem now tells that the farmers stopped the judges and asks the reader's own question: why the judges? Key changed; same fact and card sentence."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The stem says that 'the state' seized the land, so a march on the lawmakers in Boston fits better than the answer. Say that no farm could be taken until a county court had heard the case and given the order."
+  "check": {
+   "of": "3d7862666e0a",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Most of the states present were southern' is the record's own phrase ('a majority of the states attending Congress were from the South'); it counts Delaware. Grayson named indigo beside tobacco; leaving it out does no harm.",
+   "sources": [
+    "https://csac.history.wisc.edu/2020/12/11/the-northwest-ordinance-13-july-1787/",
+    "https://en.wikipedia.org/wiki/Northwest_Ordinance",
+    "https://founders.archives.gov/documents/Madison/01-10-02-0110"
+   ]
   }
  },
  "01849333e2": {
@@ -141,6 +129,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'They would form a country of their own' is the first thing anyone would expect if the Union broke up, and only the speech itself rules it out. Say that this was the convention in Philadelphia in 1787, only four years after the war with Britain, and that Bedford said the small states would not be left to stand alone: someone would take them by the hand."
+  },
+  "check": {
+   "of": "71742fda60e5",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Bedford's words and King's answer are as told, and no plan with a veto, a large-state president or new borders was the compromise.",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/debates_630.asp",
+    "https://avalon.law.yale.edu/18th_century/debates_716.asp",
+    "https://avalon.law.yale.edu/18th_century/debates_611.asp"
+   ]
   }
  },
  "b552b34a90": {
@@ -177,6 +177,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "'The delegates' are never named or placed. Open with the convention that wrote the Constitution in Philadelphia in 1787, and say that the more people a state could count, the more seats it got."
+  },
+  "check": {
+   "of": "a00a11730449",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "On July 11 Butler asked that blacks be counted 'equally with the Whites'. One in two was never his plan.",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/debates_711.asp",
+    "https://avalon.law.yale.edu/18th_century/debates_808.asp",
+    "https://en.wikipedia.org/wiki/Three-fifths_Compromise"
+   ]
   }
  },
  "8968149b18": {
@@ -213,9 +225,85 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say how electors work: each state would have a fixed number of them, however few of its people voted. Without it 'voters would know too little' and 'clever men would lead them astray', both common reasons given for electors, fit the stem just as well."
+  },
+  "check": {
+   "of": "7de4774897b8",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Madison: 'one difficulty however of a serious nature', that the southern states 'could have no influence in the election on the score of the Negroes'. The two new wrong choices are not in his speech.",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/debates_719.asp",
+    "https://avalon.law.yale.edu/18th_century/debates_904.asp"
+   ]
   }
  },
- "86af4d856e": {
+ "6c5e1d89df": {
+  "first": {
+   "question": "A few dozen rich men had bought up a great part of the war debt of Massachusetts. The state's lawmakers laid a heavy tax in 1786, largely to pay the war's debts, and about a third of it was due in gold or silver, which few farmers had. The state seized the cattle and land of men who could not pay. That August farmers who had fought in the war began the rising called Shays's Rebellion, after Daniel Shays, once a captain in the Continental Army. What did they do first?",
+   "answer": "They stopped the judges from holding court",
+   "choices": [
+    "They stopped the judges from holding court",
+    "They took the guns in the Springfield arsenal",
+    "They marched on the statehouse in Boston",
+    "They held back the food that Boston needed"
+   ],
+   "context": "A closed court could not take a man's farm. Congress had no money for soldiers, so rich merchants paid for an army, and it broke the rising early in 1787. The voters then put out the governor, and the new lawmakers cut the tax. The rising alarmed George Washington and many others, and it helped the call for a stronger government."
+  },
+  "first_hash": "87f86e9df4",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "87f86e9df4",
+    "was": {
+     "question": "A few dozen rich men had bought up a great part of the war debt of Massachusetts. The state's lawmakers laid a heavy tax in 1786, largely to pay the war's debts, and about a third of it was due in gold or silver, which few farmers had. The state seized the cattle and land of men who could not pay. That August farmers who had fought in the war began the rising called Shays's Rebellion, after Daniel Shays, once a captain in the Continental Army. What did they do first?",
+     "answer": "They stopped the judges from holding court",
+     "choices": [
+      "They stopped the judges from holding court",
+      "They took the guns in the Springfield arsenal",
+      "They marched on the statehouse in Boston",
+      "They held back the food that Boston needed"
+     ],
+     "context": "A closed court could not take a man's farm. Congress had no money for soldiers, so rich merchants paid for an army, and it broke the rising early in 1787. The voters then put out the governor, and the new lawmakers cut the tax. The rising alarmed George Washington and many others, and it helped the call for a stronger government."
+    },
+    "why": "The lawmakers had laid the tax, so a march on Boston fitted better than the courts. The stem now tells that the farmers stopped the judges and asks the reader's own question: why the judges? Key changed; same fact and card sentence."
+   },
+   {
+    "round": "p7",
+    "from": "fb8a7ae6a0",
+    "was": {
+     "question": "A few dozen rich men had bought up a great part of the war debt of Massachusetts. Largely to pay such debts, the state's lawmakers laid a heavy tax in 1786, about a third of it due in gold or silver, which few farmers had. A man who could not pay could lose his cattle and his land. Towns sent petitions asking for help, and the lawmakers went home without acting on them. That August a crowd of farmers, many of whom had fought in the war, would not let the judges hold court at Northampton, in the west of the state. So began Shays's Rebellion, named for Daniel Shays, once a captain in the Continental Army. How would it help the farmers to stop the judges?",
+     "answer": "No court could order their property sold",
+     "choices": [
+      "No court could raise the tax any higher",
+      "No court could send them back to war",
+      "No court could order their property sold",
+      "No court could try them as rebels"
+     ],
+     "context": "The lawmakers had laid the tax, but a man's cattle or land could be taken for tax or debt only after a judge had ruled against him. While the court was shut he was safe, and crowds soon shut the courts in other towns. Congress had no money for soldiers, so rich merchants paid for an army, and it broke the rising early in 1787. The voters then put out the governor, and the new lawmakers cut the tax. The rising alarmed George Washington and many others, and it helped the call for a stronger government."
+    },
+    "why": "the old wrong choice was true too (checker: fail); most cases were private debts (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem says that 'the state' seized the land, so a march on the lawmakers in Boston fits better than the answer. Say that no farm could be taken until a county court had heard the case and given the order."
+  },
+  "check": {
+   "of": "928435e984bb",
+   "round": "k4",
+   "verdict": "fail",
+   "why": "The wrong choice 'No court could try them as rebels' is true too. A court that cannot sit can try no one, the stem has just said 'So began Shays's Rebellion', and it became a real aim: within a month Shays's men stopped the high court at Springfield, days after it had indicted eleven leaders, and Shays is reported as refusing 'to let the court issue any further indictments' (History Daily). REPLACE that choice with 'No court could send them out of the state', which the courts were not doing and no one feared. The key and the other two wrong choices can stay.",
+   "note": "The key is right: a court that did not sit 'could not process foreclosures, pass judgments on debts, or confiscate property for defaulted taxes' (American Heritage). The stem speaks only of the tax, while most of the cases at Northampton were private debts; 'A man who could not pay it, or who owed a shopkeeper, could lose his cattle and his land' would be fuller.",
+   "sources": [
+    "https://www.historydaily.com/daniel-shays-shuts-down-the-courts-1/",
+    "https://en.wikipedia.org/wiki/Shays%27s_Rebellion",
+    "https://en.wikipedia.org/wiki/Daniel_Shays",
+    "https://www.americanheritage.com/horrid-and-unnatural-rebellion-daniel-shays?page=4"
+   ]
+  }
+ },
+ "1bfb47bbd0": {
   "first": {
    "question": "George Mason of Virginia told the Convention that he would sooner chop off his right hand than sign the Constitution as it stood. In the last week he asked for a bill of rights, which he said could be written in a few hours. Elbridge Gerry of Massachusetts asked for a committee to write it. How did the states vote?",
    "answer": "Not one state voted for it",
@@ -244,11 +332,38 @@
      "context": "Ten states voted, and all ten said no; Roger Sherman said that the states' own lists of rights were enough. Mason, Gerry and Edmund Randolph stayed to the last day and would not sign. The rest of the men in the room did, after nearly four months of argument, and the country still lives under the plan they wrote."
     },
     "why": "The count of the vote was a detail that nobody could reason to, and it only raised the question why. The stem now tells the vote and Sherman's reason for it, and asks what Mason's answer to him meant. Key and card sentence changed."
+   },
+   {
+    "round": "p7",
+    "from": "86af4d856e",
+    "was": {
+     "question": "The delegates in Philadelphia had nearly finished their plan for a new government over all the states in September 1787. George Mason of Virginia asked them to add a bill of rights, a list of things that this government must never do to the people. Several states already had such lists, and Mason had written Virginia's himself. Roger Sherman of Connecticut said that the states' lists would still be in force, and that they were enough. Mason answered that the laws of the United States were to be \"paramount to State Bills of Rights.\" Each state had one vote, and every state there voted against him, even his own. What was Mason's point about the states' lists?",
+     "answer": "They could not stop a national law",
+     "choices": [
+      "Congress would have to obey them all",
+      "They could not stop a national law",
+      "They were already part of the plan",
+      "They would have to be written again"
+     ],
+     "context": "Paramount means above all others. A state's bill of rights held back only that state's government, and the Constitution put national law above state law. Mason had said that he would sooner chop off his right hand than sign the plan as it stood. He, Elbridge Gerry and Edmund Randolph stayed to the last day and would not sign. The rest of the men in the room did, after nearly four months of argument, and the country still lives under the plan they wrote."
+    },
+    "why": "Massachusetts did not vote (checker)"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "'Only Virginia' and 'by one vote' fit just as well, and the answer only raises the real question. Say that each state had one vote and that not one voted for it, and ask for the reason that was given against it, such as that the states' own bills of rights still stood."
+  },
+  "check": {
+   "of": "6df6efbc49ae",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Polish: Massachusetts was marked absent, yet Gerry of Massachusetts was in the room and made the motion. 'Every state that voted said no, even his own' is exact, where 'every state there voted against him' is not quite.",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/debates_912.asp",
+    "https://grokipedia.com/page/Virginia_Declaration_of_Rights"
+   ]
   }
  }
 }

@@ -33,6 +33,19 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'Left too', right after the ministers were told to go, reads as if they had been ordered out. Say that they slipped away: 'About 200,000 other Protestants got out too, many by night or hidden in ships.'"
+  },
+  "check": {
+   "of": "af2f2be22596",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Grokipedia states the motive outright ('to prevent the loss of skilled labor and taxable subjects'), and the older ban of 1669, which forbade workmen to serve in foreign yards, points the same way. The other motive, to make them Catholics, is rightly in the context and is not a wrong choice; keep it so.",
+   "sources": [
+    "https://grokipedia.com/page/Edict_of_Fontainebleau",
+    "https://museeprotestant.org/en/notice/the-edict-of-fontainebleau-or-the-revocation-1685/",
+    "https://museeprotestant.org/en/notice/lemigration/",
+    "https://blogs.lse.ac.uk/businessreview/?p=34431"
+   ]
   }
  },
  "c03d5abf9b": {
@@ -69,6 +82,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what had happened just before: he had struck his own son and heir, who died of it, and he was old and afraid for his soul. Without that, giving the land back to the children fits as well, and so does cursing them."
+  },
+  "check": {
+   "of": "7a80fc27b172",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The forgiving, the large gifts and the prayers at litanies, liturgies and services for the dead are all on the page. The stem rightly does not say that the son's death caused the lists.",
+   "sources": [
+    "https://ru.wikipedia.org/wiki/Синодик_опальных",
+    "https://en.wikipedia.org/wiki/Ivan_the_Terrible",
+    "https://en.wikipedia.org/wiki/Tsarevich_Ivan_Ivanovich_of_Russia"
+   ]
   }
  },
  "615649c584": {
@@ -105,6 +130,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what the beard meant: 'Many Russians believed that God had given men their beards, and feared to come before Him without one.' As it stands, the tax in the sentence before makes the tax collector the better guess."
+  },
+  "check": {
+   "of": "3ecda6ea0783",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Perry's carpenter, his coffin, Saint Nicholas and the fellow workmen are as told; Patriarch Adrian called shaving 'a mortal sin'.",
+   "sources": [
+    "https://erenow.org/modern/peterthegreat/18.php",
+    "https://en.wikipedia.org/wiki/Beard_tax"
+   ]
   }
  },
  "68c040de31": {
@@ -141,42 +177,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem calls Silesia rich, so the silver fits, and the crown does too. Say that in the letter he owned up to something vainer than land or money, that he was young and wanted glory, and ask what he had looked forward to."
-  }
- },
- "a69018dbf0": {
-  "first": {
-   "question": "Catherine the Great called men from all over Russia to Moscow in 1767 to help write better laws. She gave them a book of advice, which said that all citizens should live under the same laws. Millions of Russian peasants were serfs, whom a lord could sell. What did her government forbid the serfs to do that same year?",
-   "answer": "Complain to the empress about their masters",
-   "choices": [
-    "Learn to read and write their names",
-    "Complain to the empress about their masters",
-    "Buy their freedom with their own money",
-    "Work for wages in the towns in winter"
-   ],
-   "context": "A serf who sent the empress a complaint could be whipped and sent to hard labor in Siberia for life, and so could the man who wrote it for him. The order was read out in the churches. Catherine's meeting ended without a new code of laws, and serfs were still sold in the newspapers, beside furniture."
   },
-  "first_hash": "968c4771ad",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "968c4771ad",
-    "was": {
-     "question": "Catherine the Great called men from all over Russia to Moscow in 1767 to help write better laws. She gave them a book of advice, which said that all citizens should live under the same laws. Millions of Russian peasants were serfs, whom a lord could sell. What did her government forbid the serfs to do that same year?",
-     "answer": "Complain to the empress about their masters",
-     "choices": [
-      "Learn to read and write their names",
-      "Complain to the empress about their masters",
-      "Buy their freedom with their own money",
-      "Work for wages in the towns in winter"
-     ],
-     "context": "A serf who sent the empress a complaint could be whipped and sent to hard labor in Siberia for life, and so could the man who wrote it for him. The order was read out in the churches. Catherine's meeting ended without a new code of laws, and serfs were still sold in the newspapers, beside furniture."
-    },
-    "why": "Nothing told what serfs had been doing or why the ban came, so any ban fitted. The stem now has the petitions handed to her that year and her need of the lords. Same fact; the three other bans give way to things she might have done for the serfs."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing rules out buying freedom, working in town or learning to read. Say what the serfs had been doing that brought on the ban, for example that they had handed her petitions on her journey that year (check it), or say that lords still let serfs earn wages and buy their way out."
+  "check": {
+   "of": "16a5d71f659e",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The letter of March 3, 1741 names his youth, his thirst for fame and the newspapers, as told. 'Not his whole reason' claims no more than the letter allows.",
+   "sources": [
+    "https://projekt-gutenberg.org/authors/friedrich-ii-von-preussen/books/briefe/chapter/23",
+    "https://en.wikipedia.org/wiki/First_Silesian_War",
+    "https://grokipedia.com/page/Maria_Theresa"
+   ]
   }
  },
  "c98eb54652": {
@@ -245,6 +257,81 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what they were afraid of: that anything which called the old kingdom to mind might bring it back, so that none of the three rulers would ever use this in his titles. Without it the Polish language or the nobles' titles could go just as well."
+  },
+  "check": {
+   "of": "9abc4093419e",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "No other state used the name in 1797, so the new wrong choice is false.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Third_Partition_of_Poland",
+    "https://grokipedia.com/page/Partitions_of_Poland"
+   ]
+  }
+ },
+ "701e42da47": {
+  "first": {
+   "question": "Catherine the Great called men from all over Russia to Moscow in 1767 to help write better laws. She gave them a book of advice, which said that all citizens should live under the same laws. Millions of Russian peasants were serfs, whom a lord could sell. What did her government forbid the serfs to do that same year?",
+   "answer": "Complain to the empress about their masters",
+   "choices": [
+    "Learn to read and write their names",
+    "Complain to the empress about their masters",
+    "Buy their freedom with their own money",
+    "Work for wages in the towns in winter"
+   ],
+   "context": "A serf who sent the empress a complaint could be whipped and sent to hard labor in Siberia for life, and so could the man who wrote it for him. The order was read out in the churches. Catherine's meeting ended without a new code of laws, and serfs were still sold in the newspapers, beside furniture."
+  },
+  "first_hash": "968c4771ad",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "968c4771ad",
+    "was": {
+     "question": "Catherine the Great called men from all over Russia to Moscow in 1767 to help write better laws. She gave them a book of advice, which said that all citizens should live under the same laws. Millions of Russian peasants were serfs, whom a lord could sell. What did her government forbid the serfs to do that same year?",
+     "answer": "Complain to the empress about their masters",
+     "choices": [
+      "Learn to read and write their names",
+      "Complain to the empress about their masters",
+      "Buy their freedom with their own money",
+      "Work for wages in the towns in winter"
+     ],
+     "context": "A serf who sent the empress a complaint could be whipped and sent to hard labor in Siberia for life, and so could the man who wrote it for him. The order was read out in the churches. Catherine's meeting ended without a new code of laws, and serfs were still sold in the newspapers, beside furniture."
+    },
+    "why": "Nothing told what serfs had been doing or why the ban came, so any ban fitted. The stem now has the petitions handed to her that year and her need of the lords. Same fact; the three other bans give way to things she might have done for the serfs."
+   },
+   {
+    "round": "p7",
+    "from": "a69018dbf0",
+    "was": {
+     "question": "Catherine the Great of Russia called men from all over her empire to Moscow in 1767 to help write better laws, and she told them that all citizens should live under the same ones. But millions of Russians were serfs, and their lords could sell them. Catherine needed the lords, who had helped to put her on the throne. On a journey down the Volga River that year she was handed more than 600 petitions, most of them from serfs who said that their masters took too much from them. What did her government do about them?",
+     "answer": "Forbade serfs to complain of their masters",
+     "choices": [
+      "Limited the work that a lord could demand",
+      "Sent judges to hear the serfs' cases",
+      "Forbade serfs to complain of their masters",
+      "Let serfs send men of their own to Moscow"
+     ],
+     "context": "The petitions were handed back, and the serfs were told to send no more. After that a serf who complained to the empress could be whipped and sent to hard labor in Siberia for life, and so could the man who wrote it for him. The order was read out in the churches. Catherine's meeting ended without a new code of laws, and serfs were still sold in the newspapers, beside furniture."
+    },
+    "why": "'them' was unclear (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing rules out buying freedom, working in town or learning to read. Say what the serfs had been doing that brought on the ban, for example that they had handed her petitions on her journey that year (check it), or say that lords still let serfs earn wages and buy their way out."
+  },
+  "check": {
+   "of": "6d49cac6793b",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Solovyov has 'more than 600' petitions, most from landlords' serfs over heavy dues, given back with a warning. Polish: 'What did her government do about them?' could mean the serfs, the petitions or the masters; 'about these petitions?' is clear.",
+   "sources": [
+    "https://azbyka.ru/otechnik/Sergej_Solovev/istorija-rossii-s-drevnejshih-vremen/27",
+    "https://sourcebooks.web.fordham.edu/mod/18catherine.asp",
+    "https://www.cambridge.org/core/product/F901328663EAA07EB5C2A5103899BA9F/core-reader"
+   ]
   }
  }
 }

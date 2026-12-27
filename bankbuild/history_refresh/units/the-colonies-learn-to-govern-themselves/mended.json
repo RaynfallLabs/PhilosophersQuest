@@ -33,42 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Point to the quarrel: Martin held his land by a special grant from the Company, and the assembly asked why men should help to make rules for others that did not bind themselves. Or give the grant in the stem and ask why the assembly turned his men away."
-  }
- },
- "662cf49dd8": {
-  "first": {
-   "question": "John Winthrop wrote in 1630 that the Puritans of Massachusetts would be \"as a city upon a hill,\" with \"the eyes of all people\" on them. Seven years later, as governor, he put Anne Hutchinson on trial for what she had said about the ministers and for the weekly meetings in her Boston house, where sixty or more people came to hear her. She answered cleverly, and the first day went fairly well for her. What did she say on the second day that turned the court against her?",
-   "answer": "God had spoken to her directly",
-   "choices": [
-    "The king alone could judge her",
-    "God had spoken to her directly",
-    "Women could be ministers too",
-    "No church in Boston was a true one"
-   ],
-   "context": "Hutchinson called it \"an immediate revelation,\" and the judges heard a woman who would answer to no minister and no court. Winthrop banished her \"as being a woman not fit for our society.\" When she asked why, he said, \"the court knows wherefore and is satisfied,\" and she went to live in what is now Rhode Island."
   },
-  "first_hash": "a21e0ec8a1",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "a21e0ec8a1",
-    "was": {
-     "question": "John Winthrop wrote in 1630 that the Puritans of Massachusetts would be \"as a city upon a hill,\" with \"the eyes of all people\" on them. Seven years later, as governor, he put Anne Hutchinson on trial for what she had said about the ministers and for the weekly meetings in her Boston house, where sixty or more people came to hear her. She answered cleverly, and the first day went fairly well for her. What did she say on the second day that turned the court against her?",
-     "answer": "God had spoken to her directly",
-     "choices": [
-      "The king alone could judge her",
-      "God had spoken to her directly",
-      "Women could be ministers too",
-      "No church in Boston was a true one"
-     ],
-     "context": "Hutchinson called it \"an immediate revelation,\" and the judges heard a woman who would answer to no minister and no court. Winthrop banished her \"as being a woman not fit for our society.\" When she asked why, he said, \"the court knows wherefore and is satisfied,\" and she went to live in what is now Rhode Island."
-    },
-    "why": "The stem never said what she held against the ministers or what the Puritans believed about hearing from God, so the answer did not show why it sank her. Both are told now, and the choices are four ways that she might have known."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The stem does not say what the court believed, so the answer does not show why it sank her. Add: 'The Puritans held that God spoke through the Bible, as the ministers explained it, and no longer straight to any one person.'"
+  "check": {
+   "of": "da614b212b27",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The patent: 'free from any comaunde of the Colony', but for help in its defense. Martin 'would not infringe any parte of his Patente', and his burgesses had 'no admittance'. No gold, fort or right to name a governor is in the quarrel.",
+   "sources": [
+    "https://www.gutenberg.org/files/22594/22594-8.txt"
+   ]
   }
  },
  "340783cb7a": {
@@ -105,6 +79,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Weapons are the first thing a victor forbids, and marriage and worship fit as well. Say that the English meant that there should be no Pequot people any more, even though some Pequots were still alive."
+  },
+  "check": {
+   "of": "ddefe34b363d",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The treaty: they 'shall no more be called Pequots but Narragansetts and Mohegans'. It says nothing of the survivors' weapons, the Dutch or English towns.",
+   "sources": [
+    "https://pequotwar.org/?p=701",
+    "https://en.wikipedia.org/wiki/Treaty_of_Hartford_(1638)",
+    "https://en.wikipedia.org/wiki/Pequot_War"
+   ]
   }
  },
  "32a330679a": {
@@ -141,6 +127,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Any of the four could be what an old man did, and nothing points to the bared chest. Tell that part in the stem, since it is the best of the story, and ask what the guns at the windows then got Bacon: the command that he had been refused."
+  },
+  "check": {
+   "of": "eb62d1d39220",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The reason in the stem is the record's own: the rebels could neither hold the capital nor let the governor retake it.",
+   "sources": [
+    "https://encyclopediavirginia.org/entries/bacons-rebellion-1676-1677/",
+    "https://en.wikipedia.org/wiki/Bacon%27s_Rebellion"
+   ]
   }
  },
  "007083ee40": {
@@ -177,6 +174,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "By the stem, denying it is the way to win, so two other choices fit better than the key. Ask the real question instead: Hamilton admitted at once that Zenger had printed the papers; what did he then ask the jury to do? Or say that he surprised the court and staked the whole case on the papers being true."
+  },
+  "check": {
+   "of": "ac3c497dc38e",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The admission, the refused proof, 'the right beyond all dispute to determine both the law and the fact', De Lancey's charge and the three huzzas are all there.",
+   "sources": [
+    "https://famous-trials.com/zenger/89-record"
+   ]
   }
  },
  "5ffd9fd832": {
@@ -213,6 +220,80 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what the doubt was: 'Franklin doubted that one man's voice could reach so many.' Without it, counting the heads in one part of the crowd is the better answer."
+  },
+  "check": {
+   "of": "b433c0093d4c",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Franklin 'had the curiosity to learn how far he could be heard', so the new stem is nearer to him than the old one was.",
+   "sources": [
+    "https://www.ushistory.org/franklin/autobiography/page50.htm"
+   ]
+  }
+ },
+ "8133cfb7bb": {
+  "first": {
+   "question": "John Winthrop wrote in 1630 that the Puritans of Massachusetts would be \"as a city upon a hill,\" with \"the eyes of all people\" on them. Seven years later, as governor, he put Anne Hutchinson on trial for what she had said about the ministers and for the weekly meetings in her Boston house, where sixty or more people came to hear her. She answered cleverly, and the first day went fairly well for her. What did she say on the second day that turned the court against her?",
+   "answer": "God had spoken to her directly",
+   "choices": [
+    "The king alone could judge her",
+    "God had spoken to her directly",
+    "Women could be ministers too",
+    "No church in Boston was a true one"
+   ],
+   "context": "Hutchinson called it \"an immediate revelation,\" and the judges heard a woman who would answer to no minister and no court. Winthrop banished her \"as being a woman not fit for our society.\" When she asked why, he said, \"the court knows wherefore and is satisfied,\" and she went to live in what is now Rhode Island."
+  },
+  "first_hash": "a21e0ec8a1",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "a21e0ec8a1",
+    "was": {
+     "question": "John Winthrop wrote in 1630 that the Puritans of Massachusetts would be \"as a city upon a hill,\" with \"the eyes of all people\" on them. Seven years later, as governor, he put Anne Hutchinson on trial for what she had said about the ministers and for the weekly meetings in her Boston house, where sixty or more people came to hear her. She answered cleverly, and the first day went fairly well for her. What did she say on the second day that turned the court against her?",
+     "answer": "God had spoken to her directly",
+     "choices": [
+      "The king alone could judge her",
+      "God had spoken to her directly",
+      "Women could be ministers too",
+      "No church in Boston was a true one"
+     ],
+     "context": "Hutchinson called it \"an immediate revelation,\" and the judges heard a woman who would answer to no minister and no court. Winthrop banished her \"as being a woman not fit for our society.\" When she asked why, he said, \"the court knows wherefore and is satisfied,\" and she went to live in what is now Rhode Island."
+    },
+    "why": "The stem never said what she held against the ministers or what the Puritans believed about hearing from God, so the answer did not show why it sank her. Both are told now, and the choices are four ways that she might have known."
+   },
+   {
+    "round": "p7",
+    "from": "662cf49dd8",
+    "was": {
+     "question": "John Winthrop wrote in 1630 that the Puritan colony of Massachusetts would be \"as a city upon a hill,\" with \"the eyes of all people\" on it. The Puritans held that the age of prophets was over, and that people now learned God's will from the Bible, as trained ministers explained it. Anne Hutchinson said that most of the colony's ministers taught the way to heaven wrongly, and sixty or more people a week came to her Boston house to hear her. In 1637 Winthrop, now the governor, put her on trial. The first day went fairly well for her. On the second day she told the court how she knew which ministers were right, and that turned it against her. What did she say?",
+     "answer": "God had spoken to her directly",
+     "choices": [
+      "The king's bishops had told her so",
+      "God had spoken to her directly",
+      "The people at her meetings had voted",
+      "The Quakers had taught it to her"
+     ],
+     "context": "Hutchinson called it \"an immediate revelation,\" and compared it to the voice that Abraham heard. If God spoke to her himself, she need answer to no minister and no court. Winthrop banished her \"as being a woman not fit for our society.\" When she asked why, he said, \"the court knows wherefore and is satisfied,\" and she went to live in what is now Rhode Island."
+    },
+    "why": "he was governor in 1630 too (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem does not say what the court believed, so the answer does not show why it sank her. Add: 'The Puritans held that God spoke through the Bible, as the ministers explained it, and no longer straight to any one person.'"
+  },
+  "check": {
+   "of": "92ea9b584f51",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Polish: Winthrop was the governor in 1630 too, so 'now the governor' reads as if he had not been. Say 'governor once more'.",
+   "sources": [
+    "https://famous-trials.com/hutchinson/2397-the-examination-of-anne-hutchinson-november-1637",
+    "https://en.wikipedia.org/wiki/Anne_Hutchinson",
+    "https://grokipedia.com/page/Anne_Hutchinson"
+   ]
   }
  }
 }

@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say which way they marched (south) and that the king of a rival empire had promised freedom to runaways from the English colonies who reached his land; then the march makes sense, and so does the answer."
+  },
+  "check": {
+   "of": "43651184c638",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The order of 1693, 'giving liberty to all', stands, and so does slavery in Spanish Florida.",
+   "sources": [
+    "https://www.nps.gov/casa/learn/historyculture/african-americans-in-st-augustine-1565-1821.htm",
+    "https://latinamericanstudies.org/slavery/stono.htm",
+    "https://en.wikipedia.org/wiki/Fort_Mose"
+   ]
   }
  },
  "cbc1bf7793": {
@@ -69,6 +81,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what the planters feared, and part the two skills: 'The law did not forbid teaching a slave to read. But a slave with this other skill could make out his own pass to travel, or send word to others.' Or take Reading out of the choices."
+  },
+  "check": {
+   "of": "7016f32ac310",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Sections III, V and XLV give the ticket, the white person's right to question and the fine of 100 pounds. The statute's words name writing only, though that page's own summary adds reading by mistake.",
+   "sources": [
+    "https://www.encyclopedia.com/law/encyclopedias-almanacs-transcripts-and-maps/south-carolina-slave-code"
+   ]
   }
  },
  "7dca39fed9": {
@@ -105,9 +127,20 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A daughter who died, or a poem, fits at least as well, and the stem never mentions a ship. Say that a slave ship had landed her in Boston that July; or ask why eighteen men had to sign that the poems were hers, which matters more."
+  },
+  "check": {
+   "of": "37cf6afe9895",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Eighteen signers: the governor, Hancock and sixteen more, John Wheatley last. The publisher's reason is as told.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/409/pg409-images.html",
+    "https://en.wikipedia.org/wiki/Phillis_Wheatley"
+   ]
   }
  },
- "13ac87153f": {
+ "b31ab7f700": {
   "first": {
    "question": "Four settlers of Germantown, Pennsylvania, signed the first formal protest against slavery in the English colonies in 1688. They were Quakers, and they wrote it for other Quakers, some of whom held slaves. Those who steal men and those who buy them, they asked, \"are they not all alike?\" The paper went up to the yearly meeting, which spoke for all the Quakers of the region. What did the meeting do?",
    "answer": "It declined to judge the matter",
@@ -136,11 +169,40 @@
      "context": "The meeting wrote that it was \"not to be so proper for this Meeting to give a Positive Judgment in the Case,\" and the paper lay forgotten until 1844. John Woolman and Anthony Benezet, who taught Black children in his own home in the evenings, spent years changing other Quakers' minds. In 1776 the same yearly meeting told its people to put out any member who would not free his slaves."
     },
     "why": "A reader who knows Quakers as foes of slavery would say that the meeting freed the slaves in 1688, and the answer left him asking when they turned. The stem now tells the refusal and Woolman's visits, and keys the rule of 1776."
+   },
+   {
+    "round": "p7",
+    "from": "13ac87153f",
+    "was": {
+     "question": "Four settlers of Germantown, Pennsylvania, signed the first formal protest against slavery in the English colonies in 1688. They were Quakers, and they wrote it for other Quakers, many of whom held slaves then. Those who steal men and those who buy them, they asked, \"are they not all alike?\" The yearly meeting, which spoke for all the Quakers of the region, declined to judge the matter. Others kept asking. John Woolman visited Quaker slaveholders in the 1750s and urged them to free the people they held, and when he was their guest he insisted on paying the slaves who served him. In 1776 the yearly meeting at last did more than ask. What rule did it make?",
+     "answer": "Members must free their slaves or be put out",
+     "choices": [
+      "Members must pay their slaves a fair wage",
+      "Members must teach their slaves to read",
+      "Members must send their slaves to Africa",
+      "Members must free their slaves or be put out"
+     ],
+     "context": "A Quaker who was put out could still come to worship, but he was no longer a member. In 1688 the meeting had written that it was \"not to be so proper for this Meeting to give a Positive Judgment in the Case,\" and the Germantown paper lay forgotten until 1844. Woolman and Anthony Benezet, who taught Black children in his own home in the evenings, spent years changing other Quakers' minds. By the end of the Revolution nearly all the Quakers in America had freed their slaves."
+    },
+    "why": "it had acted before 1776 (checker: fail)"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Knowing Quakers as foes of slavery, I would say that it told them to free their slaves. Say that many leading Quakers held slaves then, and that nearly ninety years went by before the meeting forbade it; or tell that it declined and ask why."
+  },
+  "check": {
+   "of": "518f78b22ebc",
+   "round": "k4",
+   "verdict": "fail",
+   "why": "'In 1776 the yearly meeting at last did more than ask' is not true. In 1758 the same meeting had already made buying and selling slaves an act of misconduct, and in 1774 it 'forbade Quakers from buying or selling slaves and required masters to free slaves at the earliest opportunity' (Davis and Mintz, on the Battlefields Trust page). What was new in 1776 was that members who KEPT slaves were put out. PUT IN PLACE OF THE LAST TWO SENTENCES: 'By 1774 the yearly meeting had forbidden its members to buy or sell slaves. In 1776 it made a rule for those who still held them. What was the rule?' The key, the choices, the context and the card can stay.",
+   "note": "The rest of what is new (Woolman's visits, his paying the slaves who served him, members put out who could still come to worship) is right.",
+   "sources": [
+    "https://www.battlefields.org/learn/primary-sources/quakers-address-problem-slavery",
+    "https://manumissions.haverford.edu/about",
+    "https://en.wikipedia.org/wiki/Quakers_in_the_abolition_movement",
+    "https://en.wikipedia.org/wiki/John_Woolman"
+   ]
   }
  }
 }
