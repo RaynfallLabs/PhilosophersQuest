@@ -71,42 +71,6 @@
    "needs": "Say: 'It did not name the vice president, Thomas Jefferson, who led the rival party and would run against Adams in 1800.' And change 'the day after the next president was chosen', which fits a law made to win an election just as well."
   }
  },
- "ceee76e88b": {
-  "first": {
-   "question": "John Adams named William Marbury a justice of the peace in his last days as president, but the signed papers were never handed over. Thomas Jefferson's secretary of state, James Madison, kept them, and Marbury sued. Chief Justice John Marshall wrote in Marbury v. Madison, in 1803, that Marbury had a right to his papers. Yet the Supreme Court would not order Madison to give them up, and the case became the foundation of judicial review. What reason did Marshall give?",
-   "answer": "The law he had used to sue broke the Constitution",
-   "choices": [
-    "He had waited too long before he sued",
-    "The law he had used to sue broke the Constitution",
-    "The post had already gone to another man",
-    "The Constitution put the president's men above the courts"
-   ],
-   "context": "An act of 1789 let such a case start in the Supreme Court, and Marshall held that the Constitution did not, so that part of the act was void. The Court had never before struck down an act of Congress, and its power to do so is called judicial review. Marshall had himself been the secretary of state who left the papers undelivered, and he judged the case all the same."
-  },
-  "first_hash": "eb99901954",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "eb99901954",
-    "was": {
-     "question": "John Adams named William Marbury a justice of the peace in his last days as president, but the signed papers were never handed over. Thomas Jefferson's secretary of state, James Madison, kept them, and Marbury sued. Chief Justice John Marshall wrote in Marbury v. Madison, in 1803, that Marbury had a right to his papers. Yet the Supreme Court would not order Madison to give them up, and the case became the foundation of judicial review. What reason did Marshall give?",
-     "answer": "The law he had used to sue broke the Constitution",
-     "choices": [
-      "He had waited too long before he sued",
-      "The law he had used to sue broke the Constitution",
-      "The post had already gone to another man",
-      "The Constitution put the president's men above the courts"
-     ],
-     "context": "An act of 1789 let such a case start in the Supreme Court, and Marshall held that the Constitution did not, so that part of the act was void. The Court had never before struck down an act of Congress, and its power to do so is called judicial review. Marshall had himself been the secretary of state who left the papers undelivered, and he judged the case all the same."
-    },
-    "why": "The key leaned on a law that the stem never mentioned, and the stem used 'judicial review' unexplained. It now tells of the act of 1789 and of all that Marshall granted Marbury, which rules out the other three; the term is explained in the context."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The answer leans on a law that the stem never mentions. Say that Marbury had gone straight to the Supreme Court, because an act of Congress of 1789 said that it could give such orders."
-  }
- },
  "df5b0bdeb3": {
   "first": {
    "question": "A monopoly ran the steamboats in New York's waters, and no one else could run a steamboat there without its permission. Thomas Gibbons sent one across from New Jersey anyway, with young Cornelius Vanderbilt as captain. He won his case, Gibbons v. Ogden, in John Marshall's Supreme Court in 1824. Within about a year the steamboats there went from six to 43, and the fare to Albany soon fell by more than half. What had given the monopoly its power?",
@@ -141,6 +105,58 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Fulton's patent is a fair guess, since everyone knows him as the steamboat man. Say why Gibbons won: Marshall ruled that trade between the states is for Congress to govern. Then I can see what kind of power had been struck down."
+  }
+ },
+ "a5bd9de2a4": {
+  "first": {
+   "question": "John Adams named William Marbury a justice of the peace in his last days as president, but the signed papers were never handed over. Thomas Jefferson's secretary of state, James Madison, kept them, and Marbury sued. Chief Justice John Marshall wrote in Marbury v. Madison, in 1803, that Marbury had a right to his papers. Yet the Supreme Court would not order Madison to give them up, and the case became the foundation of judicial review. What reason did Marshall give?",
+   "answer": "The law he had used to sue broke the Constitution",
+   "choices": [
+    "He had waited too long before he sued",
+    "The law he had used to sue broke the Constitution",
+    "The post had already gone to another man",
+    "The Constitution put the president's men above the courts"
+   ],
+   "context": "An act of 1789 let such a case start in the Supreme Court, and Marshall held that the Constitution did not, so that part of the act was void. The Court had never before struck down an act of Congress, and its power to do so is called judicial review. Marshall had himself been the secretary of state who left the papers undelivered, and he judged the case all the same."
+  },
+  "first_hash": "eb99901954",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "eb99901954",
+    "was": {
+     "question": "John Adams named William Marbury a justice of the peace in his last days as president, but the signed papers were never handed over. Thomas Jefferson's secretary of state, James Madison, kept them, and Marbury sued. Chief Justice John Marshall wrote in Marbury v. Madison, in 1803, that Marbury had a right to his papers. Yet the Supreme Court would not order Madison to give them up, and the case became the foundation of judicial review. What reason did Marshall give?",
+     "answer": "The law he had used to sue broke the Constitution",
+     "choices": [
+      "He had waited too long before he sued",
+      "The law he had used to sue broke the Constitution",
+      "The post had already gone to another man",
+      "The Constitution put the president's men above the courts"
+     ],
+     "context": "An act of 1789 let such a case start in the Supreme Court, and Marshall held that the Constitution did not, so that part of the act was void. The Court had never before struck down an act of Congress, and its power to do so is called judicial review. Marshall had himself been the secretary of state who left the papers undelivered, and he judged the case all the same."
+    },
+    "why": "The key leaned on a law that the stem never mentioned, and the stem used 'judicial review' unexplained. It now tells of the act of 1789 and of all that Marshall granted Marbury, which rules out the other three; the term is explained in the context."
+   },
+   {
+    "round": "p5",
+    "from": "ceee76e88b",
+    "was": {
+     "question": "John Adams named William Marbury a justice of the peace in his last days as president, but the signed papers were never handed over. The next president, Thomas Jefferson, had them held back, and his secretary of state was James Madison. An act of Congress of 1789 said that the Supreme Court could give orders to such officers, so Marbury took his case straight there. Chief Justice John Marshall wrote in Marbury v. Madison, in 1803, that Marbury had a right to his papers, and that a court could order Madison to hand them over. But the Supreme Court could not be the one to do it. What was Marshall's reason?",
+     "answer": "The act that let him sue there broke the Constitution",
+     "choices": [
+      "Only the president could give Madison an order",
+      "The act that let him sue there broke the Constitution",
+      "Marbury had waited too long before he sued",
+      "The post had already gone to another man"
+     ],
+     "context": "Marshall held that the Constitution did not let such a case start in the Supreme Court, so that part of the act of 1789 was void. The Court had never before struck down an act of Congress, and its power to do so is called judicial review. Marshall had himself been the secretary of state who left the papers undelivered, and he judged the case all the same."
+    },
+    "why": "the rule that the act crossed (Article III; F19)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The answer leans on a law that the stem never mentions. Say that Marbury had gone straight to the Supreme Court, because an act of Congress of 1789 said that it could give such orders."
   }
  }
 }
