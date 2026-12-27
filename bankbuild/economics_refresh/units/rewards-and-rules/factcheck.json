@@ -1,0 +1,410 @@
+{
+ "unit": "rewards-and-rules",
+ "questions": {
+  "e588f992dc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: rewards and penalties are both called incentives",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": "Standard 4, grade 4 benchmarks: rewards are positive incentives, penalties are negative incentives."
+    },
+    {
+     "claim": "Context: an incentive need not be money",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Incentive",
+     "note": "Names monetary and non-monetary incentives, rewards and penalties."
+    },
+    {
+     "claim": "Wrong choices: investments, incomes, exchanges are other things",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Incentive",
+     "note": "None of the three is a word for a reward or a penalty that moves a person to act."
+    }
+   ]
+  },
+  "42ac630746": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: other people picked up many of the tossed cans and turned them in",
+     "result": "ok",
+     "source": "https://www.ebsco.com/research-starters/law/oregon-bans-nonrefillable-bottles",
+     "note": "EBSCO: after the bottle laws many retirees and others who wanted extra income began picking up cans and bottles along roadsides, often before the highway crews. It is the only source found for this."
+    },
+    {
+     "claim": "'5 cents extra ... for each can or bottle of soda or beer'",
+     "result": "error",
+     "source": "https://www.oregon.gov/deq/recycling/Pages/bottle-bill.aspx ; http://www.elr.info/sites/default/files/article/2011/10/3.10112.htm",
+     "note": "Not each bottle. A standard refillable bottle that many makers could use carried only 2 cents. It was no rare case: DEQ says more than 90 percent of beer and soft drinks were soon sold in refillable glass, and the 1973 Environmental Law Reporter ties the 2 cents to Oregon's standard beer bottle. Fix: 'for each can of soda or beer', or 'up to 5 cents extra ... for each can or bottle'; the refund line then says 'had to give the deposit to anyone who brought it back empty'."
+    },
+    {
+     "claim": "'the state made a new rule in 1972'",
+     "result": "error",
+     "source": "https://www.oregon.gov/deq/recycling/Pages/bottle-bill.aspx ; https://grokipedia.com/page/Oregon_Bottle_Bill",
+     "note": "The law was signed July 2, 1971 and took effect October 1, 1972. Fix: 'so a new state rule began in October 1972' (or 'made a new rule in 1971, which began the next year'). 'Two years later' then still fits 1974."
+    },
+    {
+     "claim": "A store had to pay the refund to whoever brought the empty back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oregon_Bottle_Bill",
+     "note": ""
+    },
+    {
+     "claim": "Context: in 1974 the state reported litter from cans and bottles down 83 percent",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oregon_Bottle_Bill",
+     "note": "Grokipedia also gives 83 percent. A Highway Department survey quoted in 1973 (ELR) has 81 percent fewer beverage containers a mile."
+    },
+    {
+     "claim": "Context: set side by side, the pickers and the 83 percent read as cause and effect",
+     "result": "uncertain",
+     "source": "http://www.elr.info/sites/default/files/article/2011/10/3.10112.htm",
+     "note": "Much of the fall had another cause. Cans nearly left the stores: soda in cans fell below 1 percent of soda sold, and by December 1972 99.5 percent of beer was in returnable bottles. The key is safe, since it asks only about the cans that were tossed. Suggested addition to the context: 'Drink makers also went back to bottles that could be filled again.'"
+    },
+    {
+     "claim": "Wrong: stores sent workers; police made drivers go back; a new metal that rusted",
+     "result": "ok",
+     "source": "https://www.ebsco.com/research-starters/law/oregon-bans-nonrefillable-bottles",
+     "note": "No source has any of the three; the law worked by the deposit and by a ban on pull-top cans."
+    }
+   ]
+  },
+  "3e7f4edb6e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the charge worked better, since a loss is felt more than an equal gain",
+     "result": "ok",
+     "source": "https://blogs.worldbank.org/en/impactevaluations/the-case-for-sticks-over-carrots-its-in-the-bag-guest-post-by-tatiana-homonoff",
+     "note": "Homonoff's own explanation; the gift had almost no effect, the charge cut use by more than half."
+    },
+    {
+     "claim": "82 in 100 took a store bag where there was a gift; 84 where there was none",
+     "result": "ok",
+     "source": "https://www.brookings.edu/articles/why-a-bag-tax-works-better-than-a-reusable-bag-bonus/",
+     "note": ""
+    },
+    {
+     "claim": "About 40 in 100 after the charge (from 82)",
+     "result": "ok",
+     "source": "https://www.brookings.edu/articles/why-a-bag-tax-works-better-than-a-reusable-bag-bonus/ ; https://www.aeaweb.org/research/small-incentives-nudge-disposable-bag-tax",
+     "note": "The AEA page gives a fall of 42 points, which agrees."
+    },
+    {
+     "claim": "'one county there made a new rule in 2012'",
+     "result": "error",
+     "source": "https://www.cbsnews.com/baltimore/news/montgomery-county-passes-disposable-bag-fee/",
+     "note": "The Montgomery County Council passed the bag charge on May 3, 2011; it took effect January 1, 2012. Fix: 'a new rule began in one county there in 2012'."
+    },
+    {
+     "claim": "The charge: 5 cents for each paper or plastic bag; bags had been free; no limit on how many",
+     "result": "ok",
+     "source": "https://www.aeaweb.org/research/small-incentives-nudge-disposable-bag-tax",
+     "note": ""
+    },
+    {
+     "claim": "Purpose: to cut down on litter",
+     "result": "ok",
+     "source": "https://montgomerycountymd.gov/bag",
+     "note": "The county names litter cleanup, waste and waterways. The county executive spoke of getting people to use their own bags."
+    },
+    {
+     "claim": "Wrong: 'the same'; 'worse, felt free to take more'; 'a nickel was more than most could spare'",
+     "result": "ok",
+     "source": "https://blogs.worldbank.org/en/impactevaluations/the-case-for-sticks-over-carrots-its-in-the-bag-guest-post-by-tatiana-homonoff",
+     "note": "The effects differed greatly, use fell, and the gift of the same nickel moved nobody. No source says that shoppers could not afford it."
+    }
+   ]
+  },
+  "481a80ae18": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the writers with a star did more than the rest",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034358",
+     "note": "Median output up 60 percent relative to the control group over 90 days."
+    },
+    {
+     "claim": "'Nobody is paid to write Wikipedia'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Paid_editing_on_Wikipedia ; https://en.wikipedia.org/wiki/Wikipedia:Paid-contribution_disclosure",
+     "note": "False as stated. Companies and publicity firms have paid people to write there since about 2006, and Wikipedia has a policy that makes such writers say who pays them. True: Wikipedia itself pays none of its writers, and nearly all are volunteers. Fix: 'Wikipedia, the free encyclopedia on the Internet, does not pay the people who write it.'"
+    },
+    {
+     "claim": "200 of the busiest writers; 100 chosen by chance got a barnstar; watched 90 days; published 2012",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034358",
+     "note": "A random 200 from the top 1 percent by output, none with a barnstar before; published March 29, 2012."
+    },
+    {
+     "claim": "A barnstar is a picture one writer puts on another's page, worth no money",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034358",
+     "note": ""
+    },
+    {
+     "claim": "Context: fewer of them quit",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034358",
+     "note": "Of 19 who made no more edits, 5 had a star and 14 had none."
+    },
+    {
+     "claim": "Wrong: less work; as much work; more in hope of pay",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034358",
+     "note": "The first two are against the count. The paper describes work with no salary or contract and names no hope of pay."
+    }
+   ]
+  },
+  "7926e13f30": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: people who split the bill ordered more, since most of the cost fell on others",
+     "result": "ok",
+     "source": "https://www.goodreads.com/author_blog_posts/4828751-free-riding-a-la-carte ; https://en.wikipedia.org/wiki/Unscrupulous_diner%27s_dilemma",
+     "note": "37 shekels each when paying alone, 51 when splitting. People charged one sixth of their own meal ordered like the splitters, which supports the reason."
+    },
+    {
+     "claim": "Six strangers at a time, a lunch, a real restaurant, published in 2004",
+     "result": "ok",
+     "source": "https://www.goodreads.com/author_blog_posts/4828751-free-riding-a-la-carte",
+     "note": ""
+    },
+    {
+     "claim": "They were told how they would pay, and each wrote down his own order",
+     "result": "ok",
+     "source": "https://gizmodo.com/the-real-experiment-that-determines-how-you-should-spli-1546196892 ; https://www.goodreads.com/author_blog_posts/4828751-free-riding-a-la-carte",
+     "note": ""
+    },
+    {
+     "claim": "Most said they would rather pay for their own",
+     "result": "ok",
+     "source": "https://gizmodo.com/the-real-experiment-that-determines-how-you-should-spli-1546196892 ; https://ideas.repec.org/a/ecj/econjl/v114y2004i495p265-280.html",
+     "note": "About 80 percent; the abstract agrees."
+    },
+    {
+     "claim": "Context: a 6-dollar dish costs the one who orders it 1 dollar",
+     "result": "ok",
+     "source": "https://www.goodreads.com/author_blog_posts/4828751-free-riding-a-la-carte",
+     "note": "6 / 6 = 1, worked in Python."
+    },
+    {
+     "claim": "Wrong: ordered less; as much; all the same meal",
+     "result": "ok",
+     "source": "https://www.goodreads.com/author_blog_posts/4828751-free-riding-a-la-carte",
+     "note": "The first two are against the count; orders were written with no discussion."
+    }
+   ]
+  },
+  "d1e6570db3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: more parents came late after the fine",
+     "result": "ok",
+     "source": "https://ideas.repec.org/p/feb/natura/00258.html ; https://abcnews.go.com/print?id=1180187",
+     "note": "The reason in the key is the authors' own: the fine became the price of a service."
+    },
+    {
+     "claim": "Haifa, 4 p.m., 1998, six of ten centers, more than ten minutes late",
+     "result": "ok",
+     "source": "https://freakonomics.com/2013/10/what-makes-people-do-what-they-do/ ; https://econpapers.repec.org/RePEc:feb:natura:00258",
+     "note": "January to June 1998 (search extract of the paper)."
+    },
+    {
+     "claim": "About 3 dollars, added to the monthly bill",
+     "result": "ok",
+     "source": "https://abcnews.go.com/print?id=1180187",
+     "note": "10 shekels, for each child."
+    },
+    {
+     "claim": "Context: the number of late parents about doubled",
+     "result": "ok",
+     "source": "https://freakonomics.com/2013/10/what-makes-people-do-what-they-do/",
+     "note": "It leveled out at about twice the old number."
+    },
+    {
+     "claim": "Context: they went right on coming late when the fine was dropped",
+     "result": "ok",
+     "source": "https://ideas.repec.org/p/feb/natura/00258.html ; https://finesandfeesjusticecenter.org/articles/a-fine-is-a-price",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: fewer; just as many; more at first but fewer once the bills arrived",
+     "result": "ok",
+     "source": "https://freakonomics.com/2013/10/what-makes-people-do-what-they-do/",
+     "note": "Lateness rose and stayed at about twice; it did not fall back. The paper itself is a scan and could not be read in WebFetch."
+    }
+   ]
+  },
+  "b5efd6ff3b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a death left the owners better off, since the dead man ate no more",
+     "result": "ok",
+     "source": "https://www.powertopersuade.org.au/blog/contracts-and-convicts ; https://en.wikipedia.org/wiki/Second_Fleet_(Australia)",
+     "note": "Captain Hill, who sailed with them, said as much; food left over could be sold."
+    },
+    {
+     "claim": "17 pounds for each convict put aboard, nothing asked back for the dead",
+     "result": "ok",
+     "source": "https://www.bookrags.com/ebooks/12565/135.html",
+     "note": "Collins: 17 pounds 7 shillings 6 pence a head for every convict embarked, so that the owners had no interest in their preservation. Grokipedia says the last part was paid on a certificate in Sydney, but that was for the stores landed, not for the living (https://www.anz.com.au/bluenotes/2019/07/jason-murphy-incentivology-hardie-grant/), so the stem holds."
+    },
+    {
+     "claim": "The owners supplied the food and could sell what was left",
+     "result": "ok",
+     "source": "https://www.powertopersuade.org.au/blog/contracts-and-convicts ; https://grokipedia.com/page/Second_Fleet_(Australia)",
+     "note": ""
+    },
+    {
+     "claim": "About one in four died at sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Second_Fleet_(Australia)",
+     "note": "273 of 1,038 = 26.3 percent; 267 of 1,006 = 26.5 percent. This is the count for the three contract ships. The Lady Juliana, hired on other terms, also arrived in 1790 and lost few. Optional tightening: 'In 1790 three hired ships carried them.'"
+    },
+    {
+     "claim": "Context: 5 pounds held back for each convict until landed, on two later ships",
+     "result": "ok",
+     "source": "https://www.bookrags.com/ebooks/12565/273.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Boddingtons, 1793, one man lost out of about 145",
+     "result": "ok",
+     "source": "https://www.bookrags.com/ebooks/12565/274.html ; https://en.wikipedia.org/wiki/Boddington_(1781_ship)",
+     "note": "144 landed and 1 lost."
+    },
+    {
+     "claim": "Wrong: paid to bring him; food wasted; it changed nothing",
+     "result": "ok",
+     "source": "https://www.bookrags.com/ebooks/12565/135.html",
+     "note": "The pay was for boarding, food already eaten was spent either way, and the uneaten food was a gain."
+    }
+   ]
+  },
+  "657cf70674": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the fine was met by coming in, so it kept readers away",
+     "result": "ok",
+     "source": "https://www.nbcchicago.com/news/local/book-returns-surge-240-percent-after-chicago-eliminates-late-fees/2057992/",
+     "note": "Readers told the library that they stayed away because they owed fines."
+    },
+    {
+     "claim": "A fine for each day; no borrowing once she owed 10 dollars",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/chicago/news/chicago-public-library-eliminates-late-fines ; https://www.chipublib.org/news/mayor-lightfoot-and-chicago-public-library-announce-elimination-of-late-fees-outstanding-debt-to-increase-access-to-libraries-citywide/",
+     "note": "25 cents a day for a book (search extract)."
+    },
+    {
+     "claim": "Ended in October 2019, old fines wiped out, a lost book still paid for",
+     "result": "ok",
+     "source": "https://www.chipublib.org/news/mayor-lightfoot-and-chicago-public-library-announce-elimination-of-late-fees-outstanding-debt-to-increase-access-to-libraries-citywide/",
+     "note": ""
+    },
+    {
+     "claim": "Nearly twice as many long-overdue books came back each month",
+     "result": "ok",
+     "source": "https://chicago.suntimes.com/2020/11/11/21561316/chicago-public-library-overdue-fines-eliminated-books-readers-returned",
+     "note": "About 1,650 against 900 = 1.83, in each of the five months after; books six months or more overdue."
+    },
+    {
+     "claim": "Context: the head of the library said readers had told her so",
+     "result": "ok",
+     "source": "https://www.nbcchicago.com/news/local/book-returns-surge-240-percent-after-chicago-eliminates-late-fees/2057992/",
+     "note": "Andrea Telli."
+    },
+    {
+     "claim": "Wrong: paying bought the book; so small; grew so slowly",
+     "result": "ok",
+     "source": "https://www.chipublib.org/news/mayor-lightfoot-and-chicago-public-library-announce-elimination-of-late-fees-outstanding-debt-to-increase-access-to-libraries-citywide/ ; https://www.nbcchicago.com/news/local/book-returns-surge-240-percent-after-chicago-eliminates-late-fees/2057992/",
+     "note": "A lost book was charged for separately, and the reason readers gave was the debt, not a small or forgotten fine."
+    }
+   ]
+  },
+  "e6790b0673": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: in Dallas Fryer paid for each book that a child read",
+     "result": "ok",
+     "source": "https://time.com/archive/6691362/should-kids-be-bribed-to-do-well-in-school/ ; https://www.edweek.org/leadership/merit-pay-for-students-fails-to-raise-scores-study-finds/2010/04",
+     "note": "2nd graders, 2 dollars a book, after a short quiz."
+    },
+    {
+     "claim": "'there the scores did go up' (stem) and 'they became better readers' (context)",
+     "result": "error",
+     "source": "https://ideas.repec.org/a/oup/qjecon/v126y2011i4p1755-1798.html ; https://blogs.worldbank.org/en/impactevaluations/should-we-pay-kids-read ; https://time.com/archive/6691362/should-kids-be-bribed-to-do-well-in-school/",
+     "note": "True only of the children who took their tests in English. Fryer's published paper (Quarterly Journal of Economics, 2011) says the effect was 'statistically 0, in each city', Dallas among them, and that the only significant effect was on English-speaking students in Dallas. The World Bank page gives 0.01 standard deviations for all pupils, 0.22 for those tested in English, and worse scores for those tested in Spanish. The 2010 news stories the fact sheet uses came before it, and TIME too says that the pupils tested in Spanish did not gain. Fix, stem: 'In Dallas he paid for something else, and there the children who took their tests in English did score higher in reading.' Fix, context: 'Children who took their tests in English became better readers. Those who took them in Spanish did not.'"
+    },
+    {
+     "claim": "New York: up to 50 dollars a test; excited, did not know how; scores did not rise",
+     "result": "ok",
+     "source": "https://time.com/archive/6691362/should-kids-be-bribed-to-do-well-in-school/",
+     "note": "50 dollars for 7th graders, 25 for 4th graders."
+    },
+    {
+     "claim": "Context: a reward works best when a person knows how to earn it",
+     "result": "ok",
+     "source": "https://www.edweek.org/leadership/merit-pay-for-students-fails-to-raise-scores-study-finds/2010/04",
+     "note": "Fryer's own explanation."
+    },
+    {
+     "claim": "Wrong: each point a score rose; each class that beat the others; each A",
+     "result": "ok",
+     "source": "https://time.com/archive/6691362/should-kids-be-bribed-to-do-well-in-school/",
+     "note": "None was the Dallas plan. He paid for grades in Chicago."
+    }
+   ]
+  },
+  "ceccaf11c6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a team that stopped stalling alone would lose more often",
+     "result": "ok",
+     "source": "https://time.com/3542567/shot-clock-nba ; https://www.si.com/nba/2017/08/28/nba-shot-clock-history-invention-leo-ferris-george-mikan",
+     "note": "An inference, but a sound one: stalling guarded a lead and let a weaker team beat a stronger one (19 to 18, November 22, 1950)."
+    },
+    {
+     "claim": "No limit on holding the ball before 1954; a team ahead passed until time ran out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shot_clock ; https://time.com/3542567/shot-clock-nba",
+     "note": ""
+    },
+    {
+     "claim": "Fans booed, fewer came, and teams were hurt",
+     "result": "ok",
+     "source": "https://www.si.com/nba/2017/08/28/nba-shot-clock-history-invention-leo-ferris-george-mikan ; https://www.todayifoundout.com/index.php/2013/12/lowest-scoring-game-nba-history-invention-saved-professional-basketball/",
+     "note": "The league was down to nine teams by 1954."
+    },
+    {
+     "claim": "1954: shoot within 24 seconds or hand over the ball",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shot_clock",
+     "note": "Approved April 22, 1954; first used that October."
+    },
+    {
+     "claim": "Context: about 14 points more a game for each team in the first season",
+     "result": "ok",
+     "source": "https://www.nba.com/news/history-season-review-1954-55",
+     "note": "79.5 to 93.1 = 13.6."
+    },
+    {
+     "claim": "Wrong: breaking the rules; liked passing better; too tired",
+     "result": "ok",
+     "source": "https://time.com/3542567/shot-clock-nba",
+     "note": "No rule required holding the ball, and coaches ordered the stall in order to win."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Checked 2026-12-27. Four small errors, each mended by a few words in the stem (question 9 in the context too); no key is wrong. Papers that WebFetch could not read as text (PDF or scan): Gneezy and Rustichini, the splitting-the-bill paper, Fryer's full paper; their abstracts and named press accounts were used. F32 in facts.md should be corrected with question 9 before the card is written, F3 already has the 2-cent bottles and the 1971 signing right, and the first line of F11 should say that Wikipedia does not pay its writers."
+}

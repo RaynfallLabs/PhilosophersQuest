@@ -1,0 +1,96 @@
+{
+ "unit": "when-everybody-wants-one",
+ "questions": {
+  "b3a25fea42": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: supply is what is offered for sale, so pumpkins that he will not sell at any offer are no part of it", "result": "ok", "source": "https://www.econlib.org/library/Enc/Supply.html", "note": "'the amount owners or producers offer for sale'; owners who take their apartments off the market lower the number available. Grokipedia's Supply and demand: 'willing and able to offer for sale'."},
+    {"claim": "Wrong choices: three hundred (they exist; people want them); none, since nobody has paid yet", "result": "ok", "source": "https://grokipedia.com/page/Supply_and_demand", "note": "Supply is neither what exists, nor what is wanted, nor what has been sold already."},
+    {"claim": "Context: how many people want pumpkins is called demand", "result": "ok", "source": "https://grokipedia.com/page/Supply_and_demand", "note": "A simplification that holds at this grade; the next question adds 'and able to buy'."}
+   ]
+  },
+  "90409d95df": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: demand means willing and able to buy at the price", "result": "ok", "source": "https://grokipedia.com/page/Supply_and_demand", "note": "'the quantities of a good or service that consumers are willing and able to purchase at alternative prices'."},
+    {"claim": "Wrong choices: the boy with nine dollars (not able), the banker (not willing), the owner (a seller)", "result": "ok", "source": "https://grokipedia.com/page/Supply_and_demand", "note": "Each lacks one half of the definition, or stands on the supply side."}
+   ]
+  },
+  "32625b759c": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "A hotel in Idaho Falls: normally $90 to $200 a night, $400 to $1,200 for the nights around August 21, 2017", "result": "ok", "source": "https://www.ksl.com/article/43397358/some-idaho-hotel-rooms-selling-for-1200-a-night-for-solar-eclipse", "note": "'The normal price is between $90 and $200 per night, depending on the season.'"},
+    {"claim": "Idaho Falls was one of the places where the sun was wholly covered, and crowds were coming", "result": "ok", "source": "https://www.ksl.com/article/43397358/some-idaho-hotel-rooms-selling-for-1200-a-night-for-solar-eclipse", "note": "Second source, on the crowds and the path: https://www.fox13now.com/2017/07/31/eastern-idaho-braces-for-massive-influx-of-eclipse-tourists (search extract)."},
+    {"claim": "Key: supply the same, demand up; the other three pairs are false", "result": "ok", "source": "https://grokipedia.com/page/Supply_and_demand", "note": "A rise in demand with the same supply lifts the price. The stem fixes the number of rooms."}
+   ]
+  },
+  "855eed6fd7": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Coleco first sold the dolls in 1983; in December it was flying in 200,000 more a week; shop price about $25", "result": "ok", "source": "https://time.com/archive/6855285/the-strange-cabbage-patch-craze", "note": "TIME, December 12, 1983: introduced in February 1983; 'chartering planes to bring in 200,000 more dolls a week from factories in Hong Kong'; $25 models. Other accounts give $21 or $18 to $28."},
+    {"claim": "Shops sold out in minutes, and parents paid strangers twice the shop price or more", "result": "ok", "source": "https://abc7.com/cabbage-patch-dolls-crazy-riot-the-vault/5713681/", "note": "Sold out 'in a matter of minutes' at a Toys R Us near New York; dolls resold at $50 and more."},
+    {"claim": "Key: the number who wanted one had grown even faster", "result": "ok", "source": "https://www.history.com/articles/cabbage-patch-doll-craze-1983", "note": "Coleco could not keep up with demand."},
+    {"claim": "Wrong choice: each doll cost more to bring in by airplane than by ship", "result": "ok", "source": "https://time.com/archive/6855285/the-strange-cabbage-patch-craze", "note": "Likely true as a fact, but not why the strangers' price climbed: the shops, which bore that cost, still asked about $25."},
+    {"claim": "Wrong choices: parents paid for a better doll; the strangers had agreed", "result": "ok", "source": "https://abc7.com/cabbage-patch-dolls-crazy-riot-the-vault/5713681/", "note": "It was the shop's own doll; no account speaks of any agreement."},
+    {"claim": "Context: about three million sold that year, more than planned", "result": "ok", "source": "https://grokipedia.com/page/Cabbage_Patch_Kids", "note": "Nearly 3 million against about 2.5 million planned; other counts run to 3.3 million (Wikipedia)."}
+   ]
+  },
+  "44e703afc0": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "About 30 dollars in the shops in 1996; it laughed and shook when squeezed", "result": "ok", "source": "https://en.wikipedia.org/wiki/Tickle_Me_Elmo", "note": "$28.99. It giggles when squeezed, and shakes at the third squeeze."},
+    {"claim": "That December the shops ran out, and people sold it for hundreds", "result": "ok", "source": "https://grokipedia.com/page/Tickle_Me_Elmo", "note": "Sold out within days of November 29, 1996; resold at $100 to $500 and more."},
+    {"claim": "Children bought about four million in 1997", "result": "ok", "source": "https://www.fox10phoenix.com/news/history-tickle-me-elmo", "note": "More than 1 million by the end of December 1996 and 5 million by the end of Christmas 1997; Grokipedia's lead gives 4 million for 1997."},
+    {"claim": "Key: nobody would pay him more than a store would charge", "result": "ok", "source": "https://www.aol.com/finance/6-collectible-fads-kept-people-153705048.html", "note": "'Once stores restocked, the craze ended.' No page gives a resale price for Christmas 1997; the stem uses a 'suppose' man, and the key follows from the shops having the same toy."},
+    {"claim": "Wrong choices: even more; still 300; nobody at any price", "result": "ok", "source": "https://www.fox10phoenix.com/news/history-tickle-me-elmo", "note": "False: the shops had it at the usual price, and millions were still bought."}
+   ]
+  },
+  "e8ca906826": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Choon Ng saw his daughters make rubber band bracelets, invented the loom and sold it; the craze was in 2013", "result": "ok", "source": "https://grokipedia.com/page/Rainbow_Loom", "note": "Invented in 2010; the craze peaked in 2013."},
+    {"claim": "About 15 dollars in most shops, as high as 60 on the Internet, and $9.95 by 2017", "result": "ok", "source": "https://timeforkids.com/partner/pwc/g4/december-2017-feature", "note": "TIME for Kids, December 2017. Some shops went to $20; Grokipedia gives $15 to $17 in mid-2013."},
+    {"claim": "Key: more looms like it were for sale, and fewer children wanted one; both pull the price down", "result": "ok", "source": "https://timeforkids.com/partner/pwc/g4/december-2017-feature", "note": "'Copycat looms sprang up, and supply increased'; 'By the end of 2014, the craze started to fade.' The other three pairs each contain a false half."}
+   ]
+  },
+  "d08c1712f0": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "The freeze of Christmas 1983 ruined a quarter or more of Florida's oranges", "result": "ok", "source": "https://content.time.com/time/subscriber/article/0,33009,952292-2,00.html", "note": "TIME: 'a quarter of the nearly ripe crop'. The crop came to 116.7 million boxes against 168 million forecast in October 1983, about 30 percent less (Agroanalysis, https://periodicos.fgv.br/agroanalysis/article/download/56310/54920/117448 ; the forecast from a search extract of its 1983 issue)."},
+    {"claim": "Florida grew most of America's oranges", "result": "ok", "source": "https://content.time.com/time/subscriber/article/0,33009,952292-2,00.html", "note": "'75% of U.S. citrus fruit is grown' there."},
+    {"claim": "Key: juice from Brazil went up too, since there was less juice in all", "result": "ok", "source": "https://periodicos.fgv.br/agroanalysis/article/download/56310/54920/117448", "note": "Agroanalysis (Getulio Vargas Foundation), October 1984, opened and read: Brazil's export prices rose significantly from January 1984. NOTE FOR facts.md F23: the 64 percent is for January 1984 to March 1985 (the export price already set for that quarter), not January to March 1984. No player text uses the figure."},
+    {"claim": "Context: by the next summer shoppers paid about a fifth more for frozen orange juice", "result": "ok", "source": "https://fred.stlouisfed.org/data/APU0000713111", "note": "$1.379 in December 1983, $1.660 in June 1984: up 20.4 percent (Python). The Agroanalysis article, from USDA's index, gives about 28 percent for the first half of 1984, so 'at least a fifth more' would be safer; not an error."},
+    {"claim": "Context: juice from Brazil sold for far more than before", "result": "ok", "source": "https://periodicos.fgv.br/agroanalysis/article/download/56310/54920/117448", "note": "The minimum export price was $1,600 a ton for July to September 1984 and $1,800 for January to March 1985; a 64 percent rise puts it near $1,100 in January 1984."},
+    {"claim": "Wrong choices: it stayed the same (two reasons); Brazil now had the better juice", "result": "ok", "source": "https://periodicos.fgv.br/agroanalysis/article/download/56310/54920/117448", "note": "The price did rise; the article gives the shortfall in American juice as the cause and says nothing of quality."}
+   ]
+  },
+  "838c8504d8": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Early summer 2012: a warm sea and far more lobsters than usual", "result": "ok", "source": "https://www.nhpr.org/national/2012-07-12/lobster-glut-low-prices-leave-boats-high-and-dry", "note": "Soft-shelled lobsters came earlier than usual, which many laid to warmer water; the catch was heading for a record."},
+    {"claim": "Key: each pound brought so little that many men stayed home for a time", "result": "ok", "source": "https://www.nhpr.org/national/2012-07-12/lobster-glut-low-prices-leave-boats-high-and-dry", "note": "The low price 'has prompted lobstermen along much of the Maine coast to tie up their boats until prices improve'."},
+    {"claim": "Context: the price fell below what many men needed for bait and fuel", "result": "ok", "source": "https://bangordailynews.com/2012/07/11/uncategorized/lobster-price-plummet-prompts-talk-of-industry-shutdown/", "note": "Under $2 a pound, $1.50 at one co-op, the lowest since the 1970s; one man's costs were nearly $500 a day (NHPR)."},
+    {"claim": "Wrong choices: the usual price and record earnings; a higher price from crowds; the usual price with most turned away", "result": "ok", "source": "https://www.cbsnews.com/boston/news/maine-lobster-prices-sink-as-catch-levels-hit-new-record", "note": "The price was far below the usual one ($2.68 for the year, the lowest in 18 years), so all three are false. This page also lays part of the fall to weak buying in poor times, and the Bangor paper to Canadian plants already full; the glut is the main cause in every account."}
+   ]
+  },
+  "6352969d4e": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the later price was no mistake, since far fewer people wanted a tree by then", "result": "ok", "source": "https://grokipedia.com/page/Supply_and_demand", "note": "Less demand with trees still on hand brings the price down."},
+    {"claim": "Sellers do cut prices just before Christmas, and unsold trees are given away or mulched", "result": "ok", "source": "https://www.mprnews.org/story/2008/12/22/seasonalsales", "note": "Half price at one Minnesota greenhouse a few days before Christmas 2008."},
+    {"claim": "Wrong choices: the trees were alike; both cost him 30; a seller can get any price that he asks", "result": "ok", "source": "https://grokipedia.com/page/Price", "note": "The first two are true of the trees and do not fix a price; the third is false by the stem (nobody paid 70 that day)."}
+   ]
+  },
+  "25447d1230": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem: 'Trappers in America used to get about 25 cents a pound for raccoon fur'; context: 'Raccoon fur rose from about 25 cents a pound to five dollars or more in 1955'", "result": "error", "source": "https://time.com/archive/6826283/business-the-wild-frontier/", "note": "The price was that of raccoon TAILS, not of raccoon fur. TIME, May 1955 ('Business: The Wild Frontier'): 'coon tails once selling for 25¢ a lb. are now nearly $5 a lb.' The Deseret News (1993) also says tails, to $8 a pound: https://www.deseret.com/1993/1/24/19028463/davy-crockett-sparks-memories-of-post-war-fad/ . Later pages (Grokipedia, Priceonomics) turned the tails into 'fur'. No source found says that TRAPPERS got 25 cents a pound. The Fish and Wildlife Service reported that trapping in 1955-56 'generally returned poor profits', since fashion would not take most long-haired furs (https://www.fws.gov/sites/default/files/documents/historic-news-releases/1957/19570916.PDF), so a twentyfold rise in raccoon fur as a whole is not believable. Fix: make it tails all through. Stem: 'Raccoon tails used to sell in America for about 25 cents a pound. ... He had no more raccoon tails to sell than before, and they were just like the old ones.' Choices: 'It made his tails worth many times as much'; 'since his tails were no different'; 'since he sold tails and not caps'. Context: 'Raccoon tails rose from about 25 cents a pound to nearly five dollars by May 1955', and the cap makers 'were all looking for tails at once'."},
+    {"claim": "Key: the show made what he had to sell worth many times as much", "result": "uncertain", "source": "https://time.com/archive/6826283/business-the-wild-frontier/", "note": "True of tails (about twenty times). Not shown for raccoon fur as a whole. It stands once the question speaks of tails."},
+    {"claim": "The show ran in the winter of 1954 to 1955, with Crockett in a raccoon cap", "result": "ok", "source": "https://grokipedia.com/page/Davy_Crockett_(miniseries)", "note": "December 15, 1954, January 26 and February 23, 1955."},
+    {"claim": "Stores were soon selling about 5,000 caps a day", "result": "ok", "source": "https://en.wikipedia.org/wiki/Coonskin_cap", "note": "'At the peak of the fad, coonskin caps sold at a rate of 5,000 caps a day.'"},
+    {"claim": "Wrong choices: nothing (no different; not caps); worth less, since caps were everywhere", "result": "ok", "source": "https://time.com/archive/6826283/business-the-wild-frontier/", "note": "False for tails, whose price soared; TIME calls it 'the biggest run on raccoons since the giddy '20s'."}
+   ]
+  }
+ },
+ "unit_notes": "One error: the raccoon question gives the price of raccoon tails as that of raccoon fur, and gives it to trappers. facts.md F23 misreads its source (the 64 percent runs from January 1984 to March 1985); the juice question's text is not touched by it. The Christian Science Monitor pages (F19, F22) refused to open; the crop loss and Brazil's part are confirmed from TIME and Agroanalysis."
+}

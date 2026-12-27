@@ -27,6 +27,14 @@ reader's are built into the specs: the whole scene comes first.
 - John Law: his story, T4 `bubbles`; Cantillon, who saw through him: T5 `how-new-money-is-made`.
 - Milton Friedman's spoons: T4 `no-free-lunch`; his pencil: T3 `i-pencil`; withholding: T4 `your-first-paycheck`.
 - Margin, options, short selling, day trading, GameStop: T5 `playing-with-fire`, never `investing-for-a-lifetime`.
+- The Yankees' empty $2,500 seats (2009): T1 `what-a-price-does`; T3 `where-buyers-and-sellers-meet` needs another case.
+- The ivory billiard ball prize: free for T3 `the-law-of-demand` (facts F27 of `what-a-price-does`).
+- Edith Macefield's house: T1 `whose-is-it`. General Creech's crew chiefs: T1 `whose-is-it`.
+- Smith's nail boys: free for T3 `adam-smiths-big-book`. The McDonald brothers' kitchen: T1 `many-hands-one-pin`.
+- The airline lounges of 1971 (fares fixed by the government's board) and Domino's half-hour promise: T1 `shops-that-compete`; `rivals-and-monopolies` and
+  `running-a-pizza-shop` may name them, but key something else.
+- The owner keeps the profit and bears the loss (both halves): T1 `starting-a-business` keys them on a business. `free-to-choose` asks
+  its own core item from the side of a person choosing for himself (his time, his land, his work), not a shop's owner.
 - One share price story each: Enron's workers, T4 `stocks-and-bonds`; Enron's short seller, T5 `playing-with-fire`.
 
 ## Brandon's rulings (2026-12-25; the full text is in config.json `rulings`)

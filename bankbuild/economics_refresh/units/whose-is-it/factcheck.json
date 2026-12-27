@@ -1,0 +1,416 @@
+{
+ "unit": "whose-is-it",
+ "questions": {
+  "0fa6f5da46": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: only an owner may give a thing away for good; a borrower holds it and must give it back",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PropertyRights.html",
+     "note": "Alchian: the owner may rent, sell or give away the rights. Bailment (Wikipedia): a loan passes possession and never ownership."
+    },
+    {
+     "claim": "Wrong choice: 'must pay for it if she breaks it' does not show that it is hers (a borrower pays for damage too)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bailment",
+     "note": "Several school loan forms found by search hold the pupil and parent liable for damage."
+    },
+    {
+     "claim": "Wrong choice: her name on the case does not prove that she owns it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bailment",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: taking it on a trip is use, which a borrower may have",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bailment",
+     "note": "No school form was found that speaks of trips either way; the choice says only what she may do, and it proves nothing about owning."
+    },
+    {
+     "claim": "Context: an owner may sell, lend or refuse",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PropertyRights.html",
+     "note": ""
+    }
+   ]
+  },
+  "e7fcfd616d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a buyer from a borrower gets no title, even if he is honest and paid a fair price",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/ucc/2/2-403",
+     "note": "UCC 2-403(1): the buyer gets the title his seller had or had power to transfer. The exceptions (a voidable title; goods left with a merchant who deals in such goods) do not fit a friend with a borrowed bike."
+    },
+    {
+     "claim": "Wrong choice: the boy's, since he paid a fair price and told no lie",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nemo_dat_quod_non_habet",
+     "note": "The rule usually holds even if the buyer does not know. True of American law; the dollars place the story there."
+    },
+    {
+     "claim": "Wrong choice: June must first pay the boy forty dollars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nemo_dat_quod_non_habet",
+     "note": "The buyer's claim is against the seller (breach of the warranty of title)."
+    },
+    {
+     "claim": "Wrong choice: the boy's, since June let the bike out of her hands",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/ucc/2/2-403",
+     "note": "Lending passes possession only; entrusting matters only with a merchant in that trade."
+    },
+    {
+     "claim": "Context: Kim owes the boy his forty dollars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nemo_dat_quod_non_habet",
+     "note": ""
+    }
+   ]
+  },
+  "5936a90f7f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: rent pays for living there, and the owner keeps the house",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Renting",
+     "note": "'confers no ownership rights to the tenant'; the exception, rent-to-own, needs an agreement, and the stem says that nothing more was ever agreed."
+    },
+    {
+     "claim": "Wrong choice: rent adding up to more than the price makes it theirs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Renting",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: twenty years of living there and caring for it makes it theirs",
+     "result": "ok",
+     "source": "https://www.nysenate.gov/legislation/laws/RPA/531",
+     "note": "Read in search extracts of New York and Nebraska sources: a tenant who pays rent is there by permission, so the time does not count toward adverse possession."
+    },
+    {
+     "claim": "Wrong choice: he must sell if they ask",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PropertyRights.html",
+     "note": "An owner exchanges on terms that both agree to; no general American law makes a landlord sell to a tenant."
+    },
+    {
+     "claim": "Context: in England in the 1700s a host could rent a pineapple for an evening, to be admired and not eaten",
+     "result": "ok",
+     "source": "https://foundlingmuseum.org.uk/?p=11279",
+     "note": "The museum: 'Enterprising business people rented them out by the evening, to be admired but not eaten.' The Week and Historic UK say the same. All are later accounts: no paper of the 1700s was found that shows a rental, and none was found that disputes it."
+    },
+    {
+     "claim": "Context: few families could buy a pineapple",
+     "result": "ok",
+     "source": "https://theweek.com/articles/785763/how-pineapples-became-status-symbol",
+     "note": "One fruit cost thousands of today's dollars to grow."
+    }
+   ]
+  },
+  "3d5262e603": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Creech 'took charge of the Air Force's fighter planes in 1978'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/United_States_Air_Forces_in_Europe_%E2%80%93_Air_Forces_Africa",
+     "note": "Too wide. He took over Tactical Air Command on May 1, 1978 (https://www.airandspaceforces.com/article/0305creech/), which held the fighters based in the United States. The fighters in Europe (F-15s at Bitburg and Soesterberg, F-4s) belonged to a separate command, USAFE, and those in the Pacific to PACAF. Fix: 'took charge of the Air Force's fighter planes at home in 1978', or 'took charge of thousands of Air Force planes in 1978' (the command had some 3,800)."
+    },
+    {
+     "claim": "Stem: before, a mechanic went from plane to plane and fixed one small part on each",
+     "result": "ok",
+     "source": "https://quoteinvestigator.com/2010/06/21/wash-rental/",
+     "note": "Peters and Austin (1985): a man answered for 'two square feet of the right wing of a hundred planes'."
+    },
+    {
+     "claim": "Stem: too many planes stood waiting for repairs",
+     "result": "ok",
+     "source": "https://www.airandspaceforces.com/article/0305creech/",
+     "note": "Those out of commission for maintenance later fell by 75 percent."
+    },
+    {
+     "claim": "Quotation: 'General, when's the last time you washed a rental car?'",
+     "result": "ok",
+     "source": "https://quoteinvestigator.com/2010/06/21/wash-rental/",
+     "note": "The words as printed in A Passion for Excellence (1985); a 1987 article has 'when was'. He answered Creech's question about the difference between the old and new organization."
+    },
+    {
+     "claim": "Key: each plane given to one man, with his name on it",
+     "result": "ok",
+     "source": "https://www.airandspaceforces.com/article/0305creech/",
+     "note": "Quote Investigator's extract: men assigned to particular planes for the long term, and the crew chief 'owns' his plane. Air Force Magazine: crew chiefs had their names painted on the fuselage."
+    },
+    {
+     "claim": "Wrong choices: washed every plane on return; paid the men more; sent an officer to check each man",
+     "result": "ok",
+     "source": "https://www.airandspaceforces.com/article/0305creech/",
+     "note": "None is reported. Creech gave days off (not pay) to teams that met their goals, sent senior sergeants back to the flight line, and had buildings and shops cleaned and painted. The two Air Force pages with more detail (ACC article, Creech Blue) refused the fetch."
+    },
+    {
+     "claim": "Context: planes out of use for repairs fell by three quarters after his changes",
+     "result": "ok",
+     "source": "https://www.airandspaceforces.com/article/0305creech/",
+     "note": ""
+    }
+   ]
+  },
+  "e86536707d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the London merchants' terms fed everybody from one common store",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/24950/pg24950.txt",
+     "note": "The ten conditions of July 1, 1620: joint stock for seven years; all to have meat, drink and apparel out of the common stock. Weston, for the merchants, pressed the terms."
+    },
+    {
+     "claim": "Stem: after two harvests there was still too little corn",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plymouth_Colony",
+     "note": "Inadequate harvests and near-starvation by 1622-1623."
+    },
+    {
+     "claim": "Stem: spring 1623, Bradford let each family plant for itself on land given by its number",
+     "result": "ok",
+     "source": "https://press-pubs.uchicago.edu/founders/documents/v1ch16s1.html",
+     "note": "'set corn every man for his own particular'. Winslow adds that each man brought in 'a competent portion' for officers and fishermen; the stem's wording is a fair simplification."
+    },
+    {
+     "claim": "Stem: no ship had come with help",
+     "result": "ok",
+     "source": "https://press-pubs.uchicago.edu/founders/documents/v1ch16s1.html",
+     "note": "'no supply was heard of'. The Anne came only in July 1623."
+    },
+    {
+     "claim": "Key: more was planted, since each family worked for its own table",
+     "result": "ok",
+     "source": "https://press-pubs.uchicago.edu/founders/documents/v1ch16s1.html",
+     "note": "'very good success', and much more corn was planted than would have been otherwise."
+    },
+    {
+     "claim": "Wrong choices: less planted; as much planted; Bradford punished the idle",
+     "result": "ok",
+     "source": "https://press-pubs.uchicago.edu/founders/documents/v1ch16s1.html",
+     "note": "Bradford says more was planted, and that force would have been thought tyranny."
+    },
+    {
+     "claim": "Context: quotation 'made all hands very industrious'",
+     "result": "ok",
+     "source": "https://press-pubs.uchicago.edu/founders/documents/v1ch16s1.html",
+     "note": "Exact, in modern spelling."
+    },
+    {
+     "claim": "Context: women who had pleaded weakness went willingly with their little ones; to force them would have been thought great tyranny",
+     "result": "ok",
+     "source": "https://press-pubs.uchicago.edu/founders/documents/v1ch16s1.html",
+     "note": "'great tyranny and oppression'."
+    },
+    {
+     "claim": "Context: the land was only lent for the time being",
+     "result": "ok",
+     "source": "https://sail1620.org/A_Level_Look_at_Land_Allotments__1623",
+     "note": "'only for present use'; private land began in 1627-28."
+    }
+   ]
+  },
+  "51d88de10e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: Nelson, making a film about the song, paid a music company $1,500",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You",
+     "note": "Court papers (cases.justia.com, 2:13-cv-04460, search extract): $1,500 on about March 26, 2013, for a synchronization license. Grokipedia's '$5,000 annually from the plaintiffs' does not match the court papers."
+    },
+    {
+     "claim": "Key: permission to use a song that the company said it owned",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jennifer_Nelson_(filmmaker)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the song itself; nobody else may use it; nobody may copy her film",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You",
+     "note": "It was a license. The company earned about $2 million a year from many users, so nobody bought the sole use."
+    },
+    {
+     "claim": "Context: in 2015 a judge found that the company did not own the words",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You",
+     "note": "Judge George H. King, September 22, 2015."
+    },
+    {
+     "claim": "Context: 'It agreed to pay 14 million dollars to people who had paid it'",
+     "result": "uncertain",
+     "source": "https://www.courthousenews.com/happy-birthday-fight-nets-lawyers-4-6m/",
+     "note": "The $14 million was a fund for those who had paid, but the judge gave $4.62 million of it (33 percent) to the lawyers in August 2016 (search extracts, Courthouse News and Washington Times). Fix: 'It agreed to pay 14 million dollars, most of it for people who had paid to use the song'."
+    },
+    {
+     "claim": "Context: since 2016 anyone may use the song for nothing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You",
+     "note": "True in the United States from June 30, 2016; in the European Union from January 1, 2017. 'Since 2016 any American may use the song for nothing' would be exact."
+    }
+   ]
+  },
+  "f995743bcb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: open land without fences, herds mixed, brands told the owners",
+     "result": "ok",
+     "source": "https://www.wyohistory.org/encyclopedia/roundups-wyomings-open-range",
+     "note": "'usually unfenced'; 'cattle would intermingle, only to be separated at roundup time'."
+    },
+    {
+     "claim": "Stem: a new calf belonged to the owner of the cow that bore it",
+     "result": "ok",
+     "source": "https://samuelamaverick.blogspot.com/2013/01/mavericks-and-maverickers.html",
+     "note": "'All calves caught in the cow hunts were branded in the brands of their mothers'."
+    },
+    {
+     "claim": "Stem and key: an unbranded grown animal went to the man who caught it",
+     "result": "ok",
+     "source": "https://samuelamaverick.blogspot.com/2013/01/mavericks-and-maverickers.html",
+     "note": "'Unbranded cattle of a year old and up went to whoever caught them.' Grokipedia, Maverick (animal), agrees. Some states later changed this by law; the stem gives the older custom as its rule."
+    },
+    {
+     "claim": "Wrong choices: branded stray cow; unbranded calf beside a branded cow; branded calf whose mother died",
+     "result": "ok",
+     "source": "https://samuelamaverick.blogspot.com/2013/01/mavericks-and-maverickers.html",
+     "note": "The brand, or the mother's brand, shows the owner of each."
+    },
+    {
+     "claim": "Context: 'maverick' from Samuel Maverick, a Texan known for not branding his cattle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maverick_(animal)",
+     "note": "Also Wikipedia, Samuel Maverick. Why he did not brand is disputed, and the context rightly gives no reason."
+    }
+   ]
+  },
+  "4aef5bdd35": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: McChesney, a professor in Chicago, on neighbors with no car on the street who cleared spaces",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/Mcchesneysnow.html",
+     "note": "Northwestern University; 'neighbors whose cars were not on the street begin to hack away the snow masses created by city plows to make a space for themselves'."
+    },
+    {
+     "claim": "Key: whoever cleared a space could keep it for his own car",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/Mcchesneysnow.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: safety on foot; the owners would return the favor; the street belongs to the houses",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/Mcchesneysnow.html",
+     "note": "The column names none of these: it says 'to make a space for themselves'. The street is public (Grokipedia, Parking chair)."
+    },
+    {
+     "claim": "Context: by custom a chair or bucket holds the space until the snow melts",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/Mcchesneysnow.html",
+     "note": "'until the snow melts along the curb'. Against Chicago's code but seldom enforced, so 'custom' is right."
+    },
+    {
+     "claim": "Context: Boston's rules allow it for two days after a snow emergency ends",
+     "result": "ok",
+     "source": "https://www.boston.gov/departments/311/what-do-your-car-when-it-snows",
+     "note": "48 hours, still the rule in January and February 2026. Space savers are banned in the South End and Bay Village; 'in most of the city' would be exact."
+    },
+    {
+     "claim": "Context: without the right to keep it, fewer people would dig",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/Mcchesneysnow.html",
+     "note": "'the ability to exclude provides the incentives to create more resources'."
+    }
+   ]
+  },
+  "a6dc9bd722": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the turkey pan is the thing all four families want on one day",
+     "result": "ok",
+     "source": "https://agribusiness.purdue.edu/?p=11303",
+     "note": "About 87 percent of American households studied plan on turkey for Thanksgiving dinner."
+    },
+    {
+     "claim": "Wrong choices: ice cream machine, carpet cleaner, ladder are used on no one fixed day",
+     "result": "ok",
+     "source": "https://agribusiness.purdue.edu/?p=11303",
+     "note": "Common knowledge; the source is for the contrast with turkey."
+    },
+    {
+     "claim": "Context: 'Nearly every family wants to roast its turkey on the same Thursday in November'",
+     "result": "error",
+     "source": "https://www.provisioneronline.com/articles/119674-nearly-30-million-turkeys-likely-to-be-consumed-during-thanksgiving-2025",
+     "note": "Most families EAT turkey that day, but nearly every family does not roast one: about 30 million turkeys were expected for Thanksgiving 2025, in a country of well over 130 million households, since many families eat at a relative's table. Fix: 'Most American families eat turkey on the same Thursday in November, and one pan cannot be in four ovens at once.'"
+    },
+    {
+     "claim": "Context: Thanksgiving falls on a Thursday in November",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thanksgiving_(United_States)",
+     "note": "Common knowledge: the fourth Thursday. This page was not opened."
+    }
+   ]
+  },
+  "030b2b1536": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Edith Macefield, 84, in her own little old house in Seattle, 2006",
+     "result": "ok",
+     "source": "https://archive.seattletimes.com/archive/20060208/danny08/big-offer-for-tiny-home-leaves-woman-unmoved",
+     "note": "Aged 84 in the Seattle Times of February 8, 2006; born August 21, 1921. HistoryLink calls her 85 at the time of the offers: the first ($750,000) came when she was 84, and the later $1,000,000 one is dated only to 2006, so she may have turned 85. 'In her eighties' would be safe from this."
+    },
+    {
+     "claim": "Stem: the company had bought most of the land around her",
+     "result": "ok",
+     "source": "https://www.historylink.org/file/11092",
+     "note": "'In 2006 the Bridge Group LLC purchased most of the city block'."
+    },
+    {
+     "claim": "Stem: about a million dollars, far more than such a house would sell for",
+     "result": "ok",
+     "source": "https://www.historylink.org/file/11092",
+     "note": "House valued at $8,000 and land at $101,000 (Seattle Times)."
+    },
+    {
+     "claim": "Stem: she refused because she did not want to move",
+     "result": "ok",
+     "source": "https://www.historylink.org/file/11092",
+     "note": ""
+    },
+    {
+     "claim": "Key: a five-floor building went up on three sides of her house",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edith_Macefield",
+     "note": "'five-story'; 'built adjacent on three sides'."
+    },
+    {
+     "claim": "Wrong choices: gave up; had a judge order the sale; built on her land and sent the money",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edith_Macefield",
+     "note": "No eminent domain was sought; the plan was redrawn around her house."
+    },
+    {
+     "claim": "Context: she died in 2008 and left the house to the man in charge of the building work, her friend",
+     "result": "ok",
+     "source": "https://www.historylink.org/file/11092",
+     "note": "June 15, 2008; Barry Martin, the project superintendent."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys hold and every wrong choice is wrong. The two errors and the one uncertain line are single clauses in a stem (Creech) or a context (turkey, Happy Birthday); each has a fix. Optional exactness: Boston 'in most of the city'; Happy Birthday free 'in the United States' since 2016; Macefield 'in her eighties'. Pages that refused the fetch: Air Combat Command's Creech article, Creech Blue, Inc., the Handbook of Texas, CNN's pineapple story (syndicated at KRDO). The pineapple rentals rest on later accounts only."
+}

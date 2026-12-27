@@ -21,7 +21,7 @@ import contextlib
 import io
 import sys
 
-from bankbuild.economics_refresh.common import HERE, ROOT, load_units, unit_questions
+from bankbuild.economics_refresh.common import HERE, ROOT, load_units, map_lines, unit_questions
 
 BRIEFS = HERE / '_briefs'
 PILOT: dict[int, str] = {1: 'why-people-trade', 2: 'socialism-and-communism', 3: 'when-the-price-is-held-down',
@@ -75,7 +75,7 @@ def neighbours(u: dict, units: list[dict], hide: tuple[str, ...] = ()) -> list[s
         if not shared:
             continue
         _kind, qs = unit_questions(o['id'])
-        keys = '; '.join(q['answer'][:50] for q in qs) if qs else 'no questions yet (read its scope and not_here)'
+        keys = '; '.join(q['answer'][:50] for q in qs) if qs else f'no questions yet; it will hold: {o['scope'][:220]}...'
         out.append(f"- `{o['id']}` (T{o['tier']}; {', '.join(shared[:6])}): {keys}")
     return out
 
@@ -112,13 +112,17 @@ def overlap_file(ids: list[str]) -> str:
 
 
 def unit_block(u: dict, units: list[dict], hide: tuple[str, ...] = ()) -> list[str]:
+    lines = map_lines()
     out = [f"### `{u['id']}`: {u['title']} (T{u['tier']}, {u['grade']}th grade, {u.get('shape', '')} unit, strand {u.get('strand', '')}, "
            f"target {u['target_q']} questions)",
-           (f"Map lines: {', '.join(u['map_lines'])} (in `bankbuild/economics_refresh/curriculum_map.json`)."
-            if u.get('map_lines') else
-            "Map lines: none yet."),
-           "Its full entry (names, strand, shape, scope, not_here, lane note, framing note, quarry) is in "
-           "`bankbuild/economics_refresh/units.json`."]
+           'Its entry in units.json is copied here whole (that file is long: do not open it).',
+           '- **Map lines:** ' + ' '.join(f"{i}: {lines[i]['text']}" for i in u.get('map_lines') or [] if i in lines),
+           f"- **Scope:** {u['scope']}",
+           f"- **Not here:** {u.get('not_here') or 'nothing named'}",
+           f"- **Framing note:** {u.get('framing_note') or 'none'}",
+           f"- **Lane note:** {u.get('lane_note') or 'none'}",
+           f"- **Names:** {', '.join(u.get('names') or [])}",
+           f"- **Old-bank topics to quarry (every fact unverified):** {', '.join(u.get('quarry') or []) or 'none'}"]
     nb = neighbours(u, units, hide)
     if nb:
         out.append('Units on the same names (no question may key a fact one of these owns; a higher tier goes a '

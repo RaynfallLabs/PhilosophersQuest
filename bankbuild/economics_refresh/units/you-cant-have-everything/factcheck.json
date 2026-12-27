@@ -1,0 +1,380 @@
+{
+ "unit": "you-cant-have-everything",
+ "questions": {
+  "92c0466aec": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: scarcity is wants beyond what there is, so the paper is scarce",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scarcity",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the glitter, or both. A thing is scarce when, at a price of zero, there is not enough for all who want it; a count of how many exist does not show it. Nobody wants the glitter",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Topics/HighSchool/Scarcity.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: nowhere. Some paper for each pupil is not all that each wants",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Topics/HighSchool/Scarcity.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: definition of scarcity",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scarcity",
+     "note": ""
+    }
+   ]
+  },
+  "68c8a91987": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: \"Nobody lives more than a few minutes without air\"",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Static_apnea",
+     "note": "Small wording error: false as a flat \"nobody\". Stephane Mifsud held his breath 11 min 35 s on ordinary air (2009), and Vitomir Maricic 29 min 3 s after breathing pure oxygen (2025). Fix: \"Most people would die after a few minutes without air\" or \"A person needs air every few minutes to stay alive\"."
+    },
+    {
+     "claim": "Stem: divers pay a shop to fill their tanks (average fill $6.75 in a 2014 survey; seen as a search extract)",
+     "result": "ok",
+     "source": "https://undercurrent.org/UCnow/dive_magazine/2014/PriceAirFill201407.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: air above ground is there in greater quantity than people want, so it is a free good and has no price",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Free_good",
+     "note": ""
+    },
+    {
+     "claim": "Key, in the Austrian source: Menger, no one ordinarily values a cubic foot of air (search extract; the Mises.org page refused to open)",
+     "result": "ok",
+     "source": "https://libertarianism.org/essays/mengers-principles-economics-what-makes-something-valuable",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: needed for life / made by nobody / unseen. Food is needed and has a price; land is not made and has a price; divers buy unseen air",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scarcity",
+     "note": ""
+    },
+    {
+     "claim": "Context: air is a free good in natural settings, and not in every setting",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scarcity",
+     "note": ""
+    }
+   ]
+  },
+  "a19baa83bd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: less than a third of homes had electric lights in 1915; few working-class homes had running water",
+     "result": "ok",
+     "source": "https://www.bls.gov/opub/mlr/2016/article/the-life-of-american-workers-in-1915.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Autor, 2015, the average worker could reach the average living standard of 1915 in 17 weeks a year",
+     "result": "ok",
+     "source": "https://www.ted.com/ideas/will-automation-take-away-all-our-jobs/",
+     "note": ""
+    },
+    {
+     "claim": "Stem: most people do not choose to work so little (\"But most people don't choose to do that\")",
+     "result": "ok",
+     "source": "https://www.ted.com/ideas/will-automation-take-away-all-our-jobs/",
+     "note": ""
+    },
+    {
+     "claim": "Key: wants grow with what people can make (\"Material abundance has never eliminated perceived scarcity\")",
+     "result": "ok",
+     "source": "https://www.ted.com/ideas/will-automation-take-away-all-our-jobs/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: same / shrink / end with food and a home. Each is contradicted by people working on past the 1915 standard",
+     "result": "ok",
+     "source": "https://www.ted.com/ideas/will-automation-take-away-all-our-jobs/",
+     "note": ""
+    },
+    {
+     "claim": "Context: iceboxes were the norm; homes without electric light had gas or kerosene lamps",
+     "result": "ok",
+     "source": "https://www.bls.gov/opub/mlr/2016/article/the-life-of-american-workers-in-1915.htm",
+     "note": ""
+    }
+   ]
+  },
+  "6c44978a7d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key and context: a need is a thing one must have to live a healthy life; a want is a thing one would like but could live without (FDIC Money Smart; search extract)",
+     "result": "ok",
+     "source": "https://catalog.fdic.gov/catalog/sfc/servlet.shepherd/document/download/069t000000E9Cb3AAF",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: nobody can live without water / he is thirsty now. True, but his own bottle meets the need",
+     "result": "ok",
+     "source": "https://catalog.fdic.gov/catalog/sfc/servlet.shepherd/document/download/069t000000E9Cb3AAF",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: three dollars is a lot. Price is no part of the definition",
+     "result": "ok",
+     "source": "https://catalog.fdic.gov/catalog/sfc/servlet.shepherd/document/download/069t000000E9Cb3AAF",
+     "note": ""
+    }
+   ]
+  },
+  "bfa76cc9ea": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: Gates \"was the richest man in the world in 2017, by the count of Forbes magazine\"",
+     "result": "uncertain",
+     "source": "https://www.business-standard.com/amp/article/news-ians/amazon-founder-becomes-richest-person-in-the-world-117102701395_1.html",
+     "note": "True of the yearly Forbes list of March 20, 2017, not of the whole year: Forbes's own running count put Jeff Bezos ahead for some hours on July 27, 2017 and again on October 27, 2017 ($90.6 billion to $90.1 billion). Fix: \"In March 2017 Bill Gates stood first on Forbes magazine's list of the richest people in the world, with about 86 billion dollars.\""
+    },
+    {
+     "claim": "Stem: about $86 billion; Buffett next, $75.6 billion",
+     "result": "ok",
+     "source": "https://fortune.com/2017/03/20/bill-gates-richest-billionaire-forbes-trump",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: Buffett, \"I can buy anything I want, basically, but I can't buy time\"",
+     "result": "ok",
+     "source": "https://www.cnbc.com/2018/09/07/warren-buffett-taught-bill-gates-about-time-management-by-sharing-his-blank-calendar.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: Gates was there with him, interviewed by Charlie Rose (Columbia University, January 27, 2017)",
+     "result": "ok",
+     "source": "https://time.com/4652551/bill-gates-warren-buffett/",
+     "note": ""
+    },
+    {
+     "claim": "Key: time is scarce for everyone; an hour spent one way cannot be spent another",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: gone in a few years. Worked in Python: $86 billion at $1 million a day lasts 86,000 days, about 235 years",
+     "result": "ok",
+     "source": "https://fortune.com/2017/03/20/bill-gates-richest-billionaire-forbes-trump",
+     "note": ""
+    }
+   ]
+  },
+  "f5020654c6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the ice crushed Endurance in the Weddell Sea in 1915 (abandoned October 27, sank November 21)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Endurance_(1912_ship)",
+     "note": ""
+    },
+    {
+     "claim": "Stem: personal gear must not exceed two pounds a man; boats and sledges weighed more than a ton each",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/5199/5199-h/5199-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Shackleton threw his own gold sovereigns on the snow (Orde-Lees: about 50)",
+     "result": "ok",
+     "source": "https://eshackleton.com/2015/10/30/toilet-paper",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the banjo weighed twelve pounds and Shackleton insisted on it",
+     "result": "ok",
+     "source": "https://www.artofmanliness.com/articles/what-they-left-and-what-they-kept-what-an-antarctic-expedition-can-teach-you-about-whats-truly-valuable/",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Hussey had been ready to leave it, so \"made\" is fair",
+     "result": "ok",
+     "source": "https://coolantarctica.com/Antarctica%20fact%20file/History/biography/hussey_leonard.php",
+     "note": ""
+    },
+    {
+     "claim": "Stem: it did cheer the men (Shackleton: it \"did much to keep the men cheerful\")",
+     "result": "ok",
+     "source": "https://www.rmg.co.uk/collections/objects/rmgc-object-6273",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: \"vital mental medicine\", Shackleton as Hussey reported him",
+     "result": "ok",
+     "source": "https://coolantarctica.com/Antarctica%20fact%20file/History/biography/hussey_leonard.php",
+     "note": ""
+    },
+    {
+     "claim": "Key: with weight limited, carrying the banjo meant less of something else. No source names the item left; this is sound reasoning from the limit, and the question claims no more",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/5199/5199-h/5199-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: owned already / did good / price once paid. None is what the choice on the ice gave up",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": ""
+    }
+   ]
+  },
+  "8dacd6f074": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the cost of a choice is the value of the best alternative given up",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: both. Cost is the next-highest-valued use, one alternative",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the fishing trip alone (her last choice) / nothing (whenever a choice is made, something is given up)",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": ""
+    }
+   ]
+  },
+  "6477962250": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: time spent is part of what a thing costs",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: true, no money / true of the people in line. Both miss the hour given up",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: cones cost money on other days. True, but the sign speaks of today",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: first Free Cone Day, 1979",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Free_Cone_Day",
+     "note": ""
+    },
+    {
+     "claim": "Context: 2004, Harvard Square, the line went out of the shop and onto Mount Auburn Street (the wait was 4 to 8 minutes; the context rightly claims no hour there)",
+     "result": "ok",
+     "source": "https://thecrimson.com/article/2004/4/28/students-scream-for-free-ice-cream",
+     "note": ""
+    }
+   ]
+  },
+  "801db6c2db": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Meeker went in 1852; \"five long months\" from the Missouri; oxen",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/29543/29543-h/29543-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: cast-iron cookstoves left; \"no chance to sell\"; sign \"Help yourself\"",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/29543/29543-h/29543-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: \"the people in them had money for ferries and forts\"",
+     "result": "error",
+     "source": "https://gutenberg.org/files/29543/29543-h/29543-h.htm",
+     "note": "Meeker, the stem's own witness, says the reverse: where there was a ferry, the charges \"were out of reach of most of the emigrants\"; his own funds \"had been absorbed in procuring my outfit\"; \"We had not dreamed that there would be use for money on the Plains\". The fact sheet infers the money from an 1850 ferry fare. Fix: cut the clause and ask about a FREE stove: \"...some just put up a sign: 'Help yourself.' Why would a family going by leave a good stove where it was, even for nothing?\""
+    },
+    {
+     "claim": "Wrong choice: \"They had already spent too much on the trip\"",
+     "result": "error",
+     "source": "https://gutenberg.org/files/29543/29543-h/29543-h.htm",
+     "note": "Partly true by Meeker's own account (most could not pay a ferry, and his own money was gone), so it is a fair answer to \"why not buy\". It becomes plainly wrong if the question asks why nobody took a stove for nothing."
+    },
+    {
+     "claim": "Wrong choice: less money in Oregon. No price for a stove in Oregon in 1852 was found; it is wrong here only because the stoves were free. If the stem is changed to a free stove, this choice needs replacing",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/29543/29543-h/29543-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: no use for a stove in Oregon. Nothing found supports it; families set out with stoves",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/29543/29543-h/29543-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: heavy loads. A \"general outcry against the heavy loads\" came first; Israel Hale, 1849, \"they could not carry them\"",
+     "result": "ok",
+     "source": "https://www.legendsofamerica.com/wy-orgcaltrail/",
+     "note": ""
+    },
+    {
+     "claim": "Context: \"Every wagon was loaded with about as much as its oxen could pull\"",
+     "result": "error",
+     "source": "https://gutenberg.org/files/29543/29543-h/29543-h.htm",
+     "note": "Not every wagon: Meeker calls his own a \"light wagon\" with a \"light outfit\". The National Park Service says \"many\" overloaded. Fix: \"Many wagons were loaded with as much as their oxen could pull, or more.\""
+    },
+    {
+     "claim": "Context: stacks of flour and bacon; \"hundreds of tons of goods\"",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/52652/pg52652-images.html",
+     "note": ""
+    }
+   ]
+  },
+  "c46b74236e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: land with two uses and room for one forces a choice, and the use not chosen is given up",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a field is worth more. Nothing in the stem says so, and cost does not need it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: nobody loses what he never had / players can use the library. Cost is the alternative given up, whether or not it was ever owned",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Made-up scenes (art class, Dan, Lila, the cone shop, Millbrook) claim nothing about real people. Search extracts only, page not opened: the FDIC definition, the dive-shop price, Menger on air. The stove question is the one that needs a rewrite; the air and Gates repairs are a few words each."
+}

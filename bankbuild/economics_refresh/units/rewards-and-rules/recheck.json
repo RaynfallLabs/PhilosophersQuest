@@ -1,0 +1,109 @@
+{
+ "unit": "rewards-and-rules",
+ "questions": {
+  "323fe7a252": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.oregon.gov/deq/recycling/Pages/bottle-bill.aspx",
+    "https://en.wikipedia.org/wiki/Oregon_Bottle_Bill",
+    "https://www.ebsco.com/research-starters/law/oregon-bans-nonrefillable-bottles"
+   ]
+  },
+  "09e81b3b11": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.brookings.edu/articles/why-a-bag-tax-works-better-than-a-reusable-bag-bonus/",
+    "https://www.aeaweb.org/research/small-incentives-nudge-disposable-bag-tax"
+   ]
+  },
+  "430381840f": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://freakonomics.com/2013/10/what-makes-people-do-what-they-do/",
+    "https://ideas.repec.org/p/feb/natura/00258.html"
+   ]
+  },
+  "e55cb56dfd": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://time.com/archive/6691362/should-kids-be-bribed-to-do-well-in-school/",
+    "https://www.edweek.org/leadership/merit-pay-for-students-fails-to-raise-scores-study-finds/2010/04"
+   ]
+  },
+  "063ac25246": {
+   "verdict": "pass",
+   "why": "Passes: true, and only one choice holds. Note, not a failure: the scene reader's 'thin' is still open. The stem never says that a barnstar is given for good work, and the key rests on that. A clause would mend it: 'That is a picture of a star that writers put on each other's pages for good work, and it buys nothing.' (The paper: a barnstar 'indicates that one's efforts are recognized as valuable'.)",
+   "sources": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034358"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "where all can see it",
+     "new": "as thanks for good work"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "where all can see it",
+     "new": "as thanks for good work"
+    }
+   ],
+   "was": "597e641e12"
+  },
+  "ecc72f79d2": {
+   "verdict": "pass",
+   "why": "Passes. Note, not a failure: the count covers the five months after the change, so 'For the next five months nearly twice as many books came back' is more exact than 'Each month after that' (it fits the budget).",
+   "sources": [
+    "https://chicago.suntimes.com/2020/11/11/21561316/chicago-public-library-overdue-fines-eliminated-books-readers-returned",
+    "https://www.chipublib.org/news/mayor-lightfoot-and-chicago-public-library-announce-elimination-of-late-fees-outstanding-debt-to-increase-access-to-libraries-citywide/",
+    "https://www.cbsnews.com/chicago/news/chicago-public-library-eliminates-late-fines"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "Each month after that, nearly",
+     "new": "In the next five months, nearly"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Each month after that, nearly",
+     "new": "In the next five months, nearly"
+    }
+   ],
+   "was": "3dea47c4e1"
+  },
+  "ed7b34c87a": {
+   "verdict": "pass",
+   "why": "Fact, in the stem: 'Men's college teams had no such rule for nearly thirty more years' is false as a flat statement. The Sun Belt Conference, a men's college league, played with a 45-second shot clock from the 1978-79 season, 24 years after the NBA's (ESPN; Sports Illustrated of May 10, 1982, read as a search extract, says that its six schools had used one for four seasons). It took the clock up to stop stalling, after a 22 to 20 final in 1978. The rest is true and the key, the choices and the context can stand. One word mends it, within the budget (659 of 660): 'Most men's college teams had no such rule for nearly thirty more years.' F46 in facts.md ('some conferences tried one from 1983') needs the same correction.",
+   "sources": [
+    "https://assets.espn.com/ncb/preview2000/s/sunbelt.html",
+    "https://vault.si.com/vault/1982/05/10/a-college-basketball-shot-clock-is-a-timer-whose-time-has-truly-come",
+    "https://en.wikipedia.org/wiki/Shot_clock",
+    "https://en.wikipedia.org/wiki/Four_corners_offense"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "Men's college teams had no such rule",
+     "new": "Most men's college teams had no such rule"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Men's college teams had no such rule",
+     "new": "Most men's college teams had no such rule"
+    }
+   ],
+   "was": "81b1b821db"
+  }
+ }
+}

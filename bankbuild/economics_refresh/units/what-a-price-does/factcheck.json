@@ -1,0 +1,94 @@
+{
+ "unit": "what-a-price-does",
+ "questions": {
+  "0cd9466dcd": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: a price is what the buyer pays and the seller gets, so a cut of $2 with the same thirty sales only moves money (30 x $2 = $60 kept by the families, $60 less to Mr. Reyes; the sum is unchanged)", "result": "ok", "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-6-10/", "note": "National standard 7, grade 4, benchmark 1. Sum worked in Python."},
+    {"claim": "Wrong choices: the sum was raised (two reasons), or lowered", "result": "ok", "source": "https://grokipedia.com/page/Price", "note": "All false here: same buyers, same number sold, same quality and same cost, so nothing else changes the sum."},
+    {"claim": "Context: nothing is sold until both say yes", "result": "ok", "source": "https://grokipedia.com/page/Price", "note": ""}
+   ]
+  },
+  "907e39c01f": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: a higher price leads buyers to buy less and turn to a stand-in, so the sandwiches (same price, only forty made, nearly all sold before) run out early", "result": "ok", "source": "https://www.econlib.org/library/Enc/Demand.html", "note": "Henderson: when the Camry's price rises, the demand for the Maxima, a substitute, rises. National standard 8, grade 4, says the same of buying less."},
+    {"claim": "Wrong choices: sell as before; many left (pupils spend less; costly pizza seems better)", "result": "ok", "source": "https://www.econlib.org/library/Enc/Demand.html", "note": "All run against the substitute effect; the stem says that the food is just the same."}
+   ]
+  },
+  "45c3534166": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: more corn and fewer soybeans were planted in 2007 than in 2006", "result": "ok", "source": "https://seedquest.com/News/releases/2007/june/19687.htm", "note": "USDA, June 29, 2007: corn 92.9 million acres, up 19 percent; soybeans 64.1 million, down 15 percent. Also https://farmdoc.illinois.edu/assets/marketing/weekly/2007/070207.pdf"},
+    {"claim": "Wrong choices: just as many soybeans; less corn and more soybeans; as much of both as before", "result": "ok", "source": "https://farmdoc.illinois.edu/assets/marketing/weekly/2007/070207.pdf", "note": "All false: corn up 14.561 million acres, soybeans down 11.441 million from the record of 2006."},
+    {"claim": "About two dollars a bushel for corn in 2005; more than three dollars by early 2007", "result": "ok", "source": "https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/cc08hf96b/2j62s5266/wasde-02-09-2007.txt", "note": "$2.00 for the 2005/06 crop year; $3.00 to $3.40 projected for 2006/07. The monthly farm price was $3.05 in January 2007 and $3.44 in February."},
+    {"claim": "Stem: 'Soybeans had gone up only a little'", "result": "error", "source": "https://farmdoc.illinois.edu/assets/marketing/weekly/2007/021207.pdf", "note": "Not true by early 2007, the time the stem names for corn. The University of Illinois Weekly Outlook of February 12, 2007 opens: 'Soybean prices have moved sharply higher over the past two weeks', with cash soybeans in central Illinois at $7.15. The U.S. farm price was $6.37, $6.87 and $6.95 in January to March 2007 (USDA figures in the Farm Service Agency's table, search extract: https://fsa.usda.gov/sites/default/files/documents/2006_mya_ccp_013108.pdf) against $5.66 for 2005/06: about a fifth more, while corn was up by about two thirds. The writer's 'about a tenth' compares a whole-season projection. The key stands. Fix: 'Soybeans had gone up too, but by far less.'"},
+    {"claim": "Factories bought far more corn, to make fuel for cars", "result": "ok", "source": "https://www.ers.usda.gov/amber-waves/2008/february/corn-prices-near-record-high-but-what-about-food-costs", "note": "Over 2 billion bushels went to ethanol in 2006/07; the higher price moved farmers to plant corn at the expense of soybeans and cotton."},
+    {"claim": "There was hardly any new land to plant", "result": "ok", "source": "https://farmdoc.illinois.edu/assets/marketing/weekly/2007/121707.pdf", "note": "Fair at this grade: total planted land rose by about 4 million acres (a little over 1 percent), while corn alone rose by 15.3 million."},
+    {"claim": "Context: about 93 million acres of corn, the most since 1944; 15 percent fewer acres of soybeans", "result": "ok", "source": "https://seedquest.com/News/releases/2007/june/19687.htm", "note": "'the highest since 1944, when farmers planted 95.5 million corn acres'."}
+   ]
+  },
+  "cb93eaa574": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: an unsold seat was bringing in nothing, so cutting its price loses nothing on it", "result": "ok", "source": "https://www.deseret.com/2009/4/28/20315042/yankees-cut-some-premium-ticket-prices/", "note": "Hal Steinbrenner said that a few hundred suite seats had not been sold for the season. The fan speaks only of the seats that nobody had bought; holders who had paid were given free seats, which the question does not deny."},
+    {"claim": "146 best front-row seats at $2,500 a game", "result": "ok", "source": "https://honoluluadvertiser.com/article/2009/Apr/22/br/hawaii90422054.html", "note": "The AP's count: 146 front-row seats from dugout to dugout, $2,500 as season tickets ($2,625 for a single game)."},
+    {"claim": "One night only about 37 of the 146 had people in them", "result": "ok", "source": "https://honoluluadvertiser.com/article/2009/Apr/22/br/hawaii90422054.html", "note": "AP: 64 on Tuesday, 37 on Wednesday, counted during an inning; some fans may have been in the restaurants. 'About' covers it."},
+    {"claim": "Most of the cheaper seats were sold", "result": "ok", "source": "https://tvtechnology.com/news/empty-seats-on-tv-prompt-yankees-to-cut-ticket-prices", "note": "'Most of the cheaper tickets in the second and third decks were sold for the opening six games.'"},
+    {"claim": "The ballpark opened in April 2009, and that month the team cut dozens of the seats in half", "result": "ok", "source": "https://abc7ny.com/archive/6785004/", "note": "48 seats, from $2,500 to $1,250, on April 28, 2009."},
+    {"claim": "Wrong choices: the cheaper seats will make up for it; each seat costs $1,250 less; an unsold seat is still worth $2,500", "result": "ok", "source": "https://tvtechnology.com/news/empty-seats-on-tv-prompt-yankees-to-cut-ticket-prices", "note": "All false: there was no loss on an unsold seat to make up."}
+   ]
+  },
+  "49036ebaf3": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: raise the price of what sells out at once and lower the price of what is left to spoil", "result": "ok", "source": "https://grokipedia.com/page/Price", "note": "Above the clearing price a surplus, below it a shortage; National standard 7 asks for the same prediction."},
+    {"claim": "Wrong choices: the swap; raise both; lower both", "result": "ok", "source": "https://www.econlib.org/library/Enc/Demand.html", "note": "Each moves at least one of the two prices the wrong way for her aim."}
+   ]
+  },
+  "6dfc974cdb": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: at ten dollars the line is forty and not a hundred, and 30 pies bring $300 and not $90", "result": "ok", "source": "https://www.econlib.org/library/Enc/Demand.html", "note": "Worked in Python: 30 x 3 = 90; 30 x 10 = 300."},
+    {"claim": "Wrong choices: less money; a line just as long; no line and most pies left", "result": "ok", "source": "https://www.econlib.org/library/Enc/Demand.html", "note": "All false by the stem's own numbers: forty would pay ten dollars, and there are thirty pies."},
+    {"claim": "Context: seventy went home with nothing, and some of them would gladly have paid more", "result": "ok", "source": "https://grokipedia.com/page/Price", "note": "100 - 30 = 70; of the forty who would pay ten dollars at least ten got no pie."}
+   ]
+  },
+  "16939e7500": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the only seller cannot make people pay, since they can go without", "result": "ok", "source": "https://www.econlib.org/library/Enc/Demand.html", "note": "The amount bought falls as the price rises, for a lone seller too."},
+    {"claim": "Wrong choice: a price cannot go so far above what a cone costs him", "result": "ok", "source": "https://grokipedia.com/page/Price", "note": "False: price is set by what buyers will give, not held near the cost; the town sets no limit."},
+    {"claim": "Wrong choices: nobody else sells ice cream there; the truck is his", "result": "ok", "source": "https://grokipedia.com/page/Price", "note": "Both are true of the scene, and neither obliges anyone to pay."}
+   ]
+  },
+  "ccaca30341": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: buyers who expect a markdown wait for it, so ending the markdown brings most of them back to the day", "result": "ok", "source": "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/here-today-discounted-tomorrow-strategic-shoppers-know-when-to-buy-and-at-what-price/", "note": "Cachon and Swinney: such shoppers 'at other times ... will wait for a bargain'. They add that a flat 'never mark down' rule is not always the most profitable, but the question asks only what would sell more by day."},
+    {"claim": "Wrong choices: one dollar after six; telling more people; baking more", "result": "ok", "source": "https://bm.hkust.edu.hk/bizinsight/2020/10/bang-bang-optimal-sales-strategy-perishable-goods", "note": "The first two make waiting more attractive or better known; more loaves do not bring day buyers. The Hong Kong study: the more is marked down, the smaller the chance of a sale at the regular price."},
+    {"claim": "Context: a bakery owner in Canada gave up her discount table after she found more and more left over each day", "result": "ok", "source": "https://www.bakersjournal.com/the-final-proof-november-2015-6388/", "note": "Laura Mulrooney, co-owner of Julien's Patisserie, Chester, Nova Scotia. The reason she gives for stopping is 'Discounting cheapens the brand'; the context says only 'after she found', which is true."}
+   ]
+  },
+  "ee0ab746aa": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: at a nickel she brings fewer zucchini, since the work hardly pays", "result": "ok", "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-6-10/", "note": "National standard 8, grade 4. 60 x $0.05 = $3.00 for two hours, against $60 in July."},
+    {"claim": "Wrong choices: more (twice as many on the plants); more (must sell more); as many", "result": "ok", "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-6-10/", "note": "False in the scene: she has beans that still pay well for the same hours."},
+    {"claim": "Context: when the price of tomatoes dropped in 2010, some farmers in Florida said that they would leave theirs in the field", "result": "ok", "source": "https://6abc.com/archive/7478520/", "note": "June 4, 2010: from $30 for 25 pounds in March to about $4.75. Second account of the glut: https://www.marketplace.org/2010/06/17/tomato-tomahto-either-way-too-many (search extract)."}
+   ]
+  },
+  "e869bd4da0": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Left 4 Dead came out in November 2008 for fifty dollars on the computer", "result": "ok", "source": "https://grokipedia.com/page/Left_4_Dead", "note": "November 18, 2008; $49.99 on the PC ($59.99 on the Xbox 360, but the stem says 'a computer game')."},
+    {"claim": "For one weekend in February the company sold it for half", "result": "ok", "source": "https://gizmodo.com/dealzmodo-left-4-dead-is-half-off-this-weekend-only-5153718", "note": "February 14, 2009: 'this weekend only for $25 instead of the usual $50'."},
+    {"claim": "Sales jumped to about thirty times what they had been", "result": "ok", "source": "https://shacknews.com/article/57308/valve-left-4-dead-half", "note": "Gabe Newell: a 3000 percent increase (strictly 31 times; 'about thirty' holds). One paper also credits free extra content announced with the sale."},
+    {"claim": "Context: the company said it took in more money that weekend than when the game was new", "result": "ok", "source": "https://www.gamedeveloper.com/pc/dice-09-valve-s-newell-on-using-your-customer-base-to-reach-new-customers-", "note": "'revenue far eclipsed the game's sales during its launch window', by Newell's account; the context names it as the company's word."},
+    {"claim": "Key: he had wanted the game more than the fifty dollars; worth is not one number for everybody", "result": "ok", "source": "https://grokipedia.com/page/Price", "note": "'value is not inherent to the good itself'."},
+    {"claim": "Wrong choices: the first buyers must pay for making it; a game is worth less to everyone after a few months; it was really worth fifty", "result": "ok", "source": "https://shacknews.com/article/57308/valve-left-4-dead-half", "note": "No such rule exists; the jump in sales shows that many wanted it; no thing has one true worth."}
+   ]
+  }
+ },
+ "unit_notes": "One error, in the corn question's stem only (soybeans had risen by about a fifth by early 2007, not 'only a little'); its key and context stand. The total-land figures in facts F8 were not found in an opened page, but the University of Illinois outlook of December 17, 2007 gives a rise of about 4 million acres, which supports the stem."
+}

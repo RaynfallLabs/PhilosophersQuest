@@ -1,0 +1,476 @@
+{
+ "unit": "making-things",
+ "questions": {
+  "47d99945f0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an ice cream cone is a good although it has been eaten",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": ""
+    },
+    {
+     "claim": "Bus ride, haircut and an hour at an ice rink are services",
+     "result": "ok",
+     "source": "https://www.bls.gov/opub/ted/2021/consumer-prices-for-services-less-energy-up-1-3-percent-over-the-year-ended-february-2021.htm",
+     "note": "The Bureau of Labor Statistics counts haircuts, local transportation and sports fees among services."
+    },
+    {
+     "claim": "Wrong: 'Yes, since nothing that she bought is left' (a good need not last)",
+     "result": "ok",
+     "source": "https://www.federalreserveeducation.org/teaching-resources/economics/market-structure/goods-and-services",
+     "note": "A sandwich is the Federal Reserve educators' own example of a good."
+    },
+    {
+     "claim": "Wrong: 'Yes, since other people worked for all four' (someone's work goes into goods too)",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'the haircut is a good that she still has'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Goods_and_services",
+     "note": "Barbering is that page's example of a service."
+    },
+    {
+     "claim": "Context: a good is a thing one can hold; the driver and the barber sold work",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": "The standard's word is 'objects'; true at this grade."
+    }
+   ]
+  },
+  "ce9fb9aff1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: washing a quilt that the customer already owns is a service",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Service_(economics)",
+     "note": "A service is a change in the condition of a person 'or of a good belonging to some economic unit'; the Bureau of Labor Statistics lists laundry and dry cleaning under services (https://www.bls.gov/opub/ted/2021/consumer-prices-for-services-less-energy-up-1-3-percent-over-the-year-ended-february-2021.htm)."
+    },
+    {
+     "claim": "Wrong: a good, since he came out holding a quilt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Service_(economics)",
+     "note": "It was his before; no thing changed owners."
+    },
+    {
+     "claim": "Wrong: a good, since a clean quilt is worth more",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Service_(economics)",
+     "note": "The rise in worth came from work done on his own thing."
+    },
+    {
+     "claim": "Wrong: any shop with workers in it sells services",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": "False as a rule: a bakery's workers sell goods. The word 'service' is right there, but the reason is not, and the key is the better answer."
+    }
+   ]
+  },
+  "70ae109a70": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sousa led a famous American band; born 1854",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Philip_Sousa",
+     "note": "Marine Band 1880 to 1892, his own band from 1892."
+    },
+    {
+     "claim": "In his boyhood no recorded band music could be played back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phonograph",
+     "note": "Edison's phonograph is of 1877; the phonautograph of 1857 was not designed to play sound back."
+    },
+    {
+     "claim": "By 1906 a march could be bought on a disc or a tube of wax for home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phonograph_cylinder",
+     "note": "Wax cylinders were sold from 1889 and bought for homes within a few years; discs were mass-marketed from the end of the 1890s."
+    },
+    {
+     "claim": "Quotation: 'canned music', and that he disliked it",
+     "result": "ok",
+     "source": "https://phonozoic.net/primtexts/n0155.htm",
+     "note": "'the ingenious purveyor of canned music', Appleton's Magazine, vol. 8 (1906), pages 278 to 284; also https://blogs.loc.gov/now-see-hear/2020/05/sousa-and-the-talking-machine/"
+    },
+    {
+     "claim": "Key: a performance (service) became a record (good)",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: left it a service / left it a good / turned a good into a service",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": "The record is an object sold and kept; the live playing was an action; none of the three holds."
+    },
+    {
+     "claim": "Context: Sousa feared that children would stop learning to play",
+     "result": "ok",
+     "source": "https://phonozoic.net/primtexts/n0155.htm",
+     "note": "'The child becomes indifferent to practice'."
+    },
+    {
+     "claim": "Context: his own band made hundreds of records",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Philip_Sousa",
+     "note": "Over 400 for Victor and over 130 for Columbia; the Library of Congress says 'many hundreds of recordings and piano rolls' under his name."
+    }
+   ]
+  },
+  "cb3e8b59d8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a producer with the beans, a consumer with the bar",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": "Benchmarks 8 and 15 of grade 4."
+    },
+    {
+     "claim": "Wrong: producer both times / consumer both times / the two turned about",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": ""
+    },
+    {
+     "claim": "N'Da Alphonse was a cacao farmer in Ivory Coast who lived by his beans",
+     "result": "ok",
+     "source": "https://www.kpbs.org/news/2014/08/01/these-ivory-coast-cacao-farmers-had-never-tasted",
+     "note": ""
+    },
+    {
+     "claim": "Stem, told as fact: 'He had never tasted any, and he did not know what people made from his beans'",
+     "result": "uncertain",
+     "source": "https://qz.com/244185/why-the-video-of-ivorian-cocoa-farmers-trying-chocolate-is-so-distasteful",
+     "note": "This rests on what he said on camera: 'I do not know what one makes from cocoa beans' (https://www.kpbs.org/news/2014/08/01/these-ivory-coast-cacao-farmers-had-never-tasted). He also said he had heard that they were used as food or flavoring (https://www.irishexaminer.com/lifestyle/arid-30637723.html). A Quartz writer who works with cacao farmers says that the farmers known to the writer knew what chocolate was, and suspects that the men in the film did too and 'were in on the joke with the producers'. (Quartz refused the page; read as a search extract. It is one writer's suspicion, not proof.) Fix: give it to him: 'He told a reporter that he had never tasted any, and that he did not know what people made from his beans.' The key does not change."
+    },
+    {
+     "claim": "In 2014 a reporter gave him a chocolate bar",
+     "result": "ok",
+     "source": "https://www.huffpost.com/entry/farmers-taste-chocolate-first-time_n_5631155",
+     "note": "Selay Marius Kouassi of Metropolis TV; the film was posted on February 21, 2014 (https://developmenteducation.ie/?p=9484). No source gives the day of filming; BuzzFeed says 'earlier this year'."
+    },
+    {
+     "claim": "Quotation: 'very sweet'",
+     "result": "ok",
+     "source": "https://www.kpbs.org/news/2014/08/01/these-ivory-coast-cacao-farmers-had-never-tasted",
+     "note": "'Ooh! It's nice ... and very sweet!'"
+    },
+    {
+     "claim": "Context: other farmers in the film had thought that the beans were made into wine",
+     "result": "uncertain",
+     "source": "https://www.thedailymeal.com/news/watch-amazed-cocoa-farmers-eat-chocolate-first-time/073014",
+     "note": "Only The Daily Meal says this. NPR, HuffPost, Irish Examiner, Fox News and five others opened do not mention wine, and the film itself could not be checked. Fix: cut the sentence, or put in its place that he had heard the beans were used as flavoring in cooking but had never seen it (Irish Examiner)."
+    },
+    {
+     "claim": "Context: nearly everybody is both producer and consumer",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-1-5/",
+     "note": ""
+    }
+   ]
+  },
+  "87e894110e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About forty gallons of sap make one gallon of syrup",
+     "result": "ok",
+     "source": "https://extension.psu.edu/from-the-woods-maple-syrup-a-taste-of-nature",
+     "note": "Penn State: 'about 40 gallons'. Maine: 10 to 15 gallons a quart. Wikipedia: 20 to 50 to 1, by the sugar in the sap."
+    },
+    {
+     "claim": "Key: with the same sap, all of it already boiled, a second pan and man give about as much syrup, sooner",
+     "result": "ok",
+     "source": "https://extension.umaine.edu/publications/7036e/",
+     "note": "Yield turns on the tree, the tapping and the season; more pan surface only boils faster."
+    },
+    {
+     "claim": "Wrong: twice as much",
+     "result": "ok",
+     "source": "https://extension.umaine.edu/publications/7036e/",
+     "note": "Sap is the limit, and all of it was used already."
+    },
+    {
+     "claim": "Wrong: a little less, since the sap is split",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maple_syrup",
+     "note": "The ratio depends on the sugar in the sap, not on the number of pans."
+    },
+    {
+     "claim": "Wrong: a little more, since two men gather more",
+     "result": "ok",
+     "source": "https://extension.umaine.edu/publications/7036e/",
+     "note": "The stem says that he already gathers every drop."
+    },
+    {
+     "claim": "'Each day in spring'",
+     "result": "ok",
+     "source": "https://extension.psu.edu/from-the-woods-maple-syrup-a-taste-of-nature",
+     "note": "The season runs from about mid-February to early April and the sap does not run every day; near enough for the case."
+    },
+    {
+     "claim": "Context: with sap wasted for want of a pan, a second pan would make more",
+     "result": "ok",
+     "source": "https://extension.umaine.edu/publications/7036e/",
+     "note": "Sap sours like milk if it is not boiled soon."
+    }
+   ]
+  },
+  "a67c422cfe": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "John Coxeter owned a cloth mill in England",
+     "result": "ok",
+     "source": "https://berkshirehistory.com/articles/newburycoat.html",
+     "note": "Greenham Mills, Newbury."
+    },
+    {
+     "claim": "1811; a bet of a thousand guineas on a coat made in one day",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/48223/48223-h/48223-h.htm",
+     "note": "June 25, 1811. Accounts differ on who bet with whom; the stem's 'men bet' covers them."
+    },
+    {
+     "claim": "Two sheep shorn at five in the morning; wool spun, woven and dyed",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/48223/48223-h/48223-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Ten tailors",
+     "result": "ok",
+     "source": "https://berkshirehistory.com/articles/newburycoat.html",
+     "note": "James White 'together with nine of his men'."
+    },
+    {
+     "claim": "Done by half past six",
+     "result": "ok",
+     "source": "https://moneyweek.com/397571/25-june-1811-the-throckmorton-coat-challenge",
+     "note": "Finished at 6:20 in the evening."
+    },
+    {
+     "claim": "Key: tools are what the boy left out",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-11-15/",
+     "note": "'Producers use natural resources, human resources, and capital goods (not money)'."
+    },
+    {
+     "claim": "Stem: 'Everything that people make, from a birdhouse to a ship, needs three things' (nature, work and tools)",
+     "result": "error",
+     "source": "https://mises.org/online-book/man-economy-and-state-power-and-market/1-fundamentals-human-action/9-formation-capital",
+     "note": "Not true as stated. Some things are made with bare hands: a snowman, a daisy chain, a clay marble. The Austrian account needs this too: Rothbard's Crusoe begins 'without the aid of capital goods of any kind', with only his labor and what nature gives, and must make his first tool that way (page refused; read as a search extract). The standard says what producers use, and does not say 'everything'. Small fix, key unchanged: 'Nearly everything that people make, from a birdhouse to a ship, takes three things.'"
+    },
+    {
+     "claim": "Wrong: money, a buyer, a boss are not needed to make a thing",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-11-15/",
+     "note": "The standard says 'not money'; a man working alone for himself needs none of the three."
+    },
+    {
+     "claim": "Context: Sir John Throckmorton wore it that evening; more than 5,000 people cheered",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/48223/48223-h/48223-h.htm",
+     "note": "'upwards of 5000 spectators, who rent the air with their acclamations'."
+    },
+    {
+     "claim": "Context: a loom and needles were used",
+     "result": "ok",
+     "source": "https://berkshirehistory.com/articles/newburycoat.html",
+     "note": ""
+    }
+   ]
+  },
+  "01e967e7e3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Makers of a sewing machine timed a man's shirt; printed in 1861",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/32677/32677-h/32677-h.htm",
+     "note": "Wheeler and Wilson; four hand sewers and four machine operators."
+    },
+    {
+     "claim": "More than fourteen hours by hand; about an hour and a quarter by machine",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Once_a_Week_(magazine)/Series_1/Volume_8/Sewing-machines",
+     "note": "14 hours 26 minutes and 1 hour 16 minutes in both sources."
+    },
+    {
+     "claim": "Key: the week's cloth lasts less than a day",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/32677/32677-h/32677-h.htm",
+     "note": "Worked in Python: 60 hours by hand is 4.16 shirts, which take 5.27 hours by machine; for a 50-hour week it is 4.39 hours. Both are under ten."
+    },
+    {
+     "claim": "Wrong: until Saturday (same hours; same cloth in a shirt)",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/32677/32677-h/32677-h.htm",
+     "note": "She works about 11 times as fast, so the cloth is gone in hours."
+    },
+    {
+     "claim": "Wrong: less than a day, since a machine wastes more cloth",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/32677/32677-h/32677-h.htm",
+     "note": "The stem says that a shirt takes as much cloth as before."
+    },
+    {
+     "claim": "Context: a tool lets the same person make more in the same time",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-11-15/",
+     "note": ""
+    }
+   ]
+  },
+  "50b8192540": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The department works out the farmer's share of what shoppers spend",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/amber-waves/2018/august/monitoring-trends-in-retail-prices-and-farm-shares-of-food-products",
+     "note": "'the ratio of what farmers received to what consumers paid in grocery stores'."
+    },
+    {
+     "claim": "2017: about 14 cents of the white flour dollar and about 4 cents of the white bread dollar",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/amber-waves/2018/august/monitoring-trends-in-retail-prices-and-farm-shares-of-food-products",
+     "note": "White flour 14 percent; white pan bread 4 percent. The bread figure also counts the farm value of a little corn syrup and soybean oil; by the method's 2023 example, wheat is about nine tenths of it (https://www.ers.usda.gov/data-products/price-spreads-from-farm-to-consumer/documentation), so 'about 4 cents' still holds."
+    },
+    {
+     "claim": "Key: more people had worked on the bread, and the price paid them",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/amber-waves/2018/august/monitoring-trends-in-retail-prices-and-farm-shares-of-food-products",
+     "note": "More steps (mixing, baking, packaging, advertising) raise the shop price and not the farm value."
+    },
+    {
+     "claim": "Wrong: bakers paid him less for his wheat than mills did",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/data-products/price-spreads-from-farm-to-consumer/documentation",
+     "note": "The department values the flour in bread at the same farm value as flour in a bag; bakers buy flour, not his wheat."
+    },
+    {
+     "claim": "Wrong: bread is less work to make than flour",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/amber-waves/2018/august/monitoring-trends-in-retail-prices-and-farm-shares-of-food-products",
+     "note": "Bread is flour with more steps after it."
+    },
+    {
+     "claim": "Wrong: he had to bear the loss of old bread",
+     "result": "ok",
+     "source": "https://pub.epsilon.slu.se/id/document/20443799",
+     "note": "Unsold bread is a loss to the bakery or the shop (search extract, Swedish study of take-back agreements); the stem says that he was paid before the grinding."
+    },
+    {
+     "claim": "Context: bread is mixed, baked, sliced and wrapped at a bakery",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/amber-waves/2018/august/monitoring-trends-in-retail-prices-and-farm-shares-of-food-products",
+     "note": ""
+    }
+   ]
+  },
+  "ba25ad9a4f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the extra dollar buys the trip, made by somebody else",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Service_(economics)",
+     "note": "Transportation is a service that 'alters the location of a good'. The case is made up, and holds together."
+    },
+    {
+     "claim": "Wrong: nothing, the very same loaf",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Service_(economics)",
+     "note": "The same loaf in another place has had work done for the buyer."
+    },
+    {
+     "claim": "Wrong: the baker's work, which four dollars did not cover",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Service_(economics)",
+     "note": "The stem says that four dollars pays the bakery well."
+    },
+    {
+     "claim": "Wrong: nothing, since the shop has no rival",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Service_(economics)",
+     "note": "They may drive to the bakery and pay four dollars, and they do get the carrying."
+    },
+    {
+     "claim": "Context: the driver and the shopkeeper did the work, and the dollar pays them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Service_(economics)",
+     "note": ""
+    }
+   ]
+  },
+  "8c5347fd8e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Spring 2020, Britain told to stay at home, a surge in home baking, small bags scarce for weeks",
+     "result": "ok",
+     "source": "https://theconversation.com/why-flour-is-still-missing-from-supermarket-shelves-137263",
+     "note": "Still short on May 26, 2020."
+    },
+    {
+     "claim": "Mills ground wheat and packed small bags day and night",
+     "result": "ok",
+     "source": "https://www.bakeryandsnacks.com/Article/2020/04/01/UK-millers-working-around-the-clock-to-address-flour-shortage",
+     "note": "Milling around the clock, with packing lines at maximum capacity."
+    },
+    {
+     "claim": "No lack of flour, by the millers' word; shops could sell it by the big sack",
+     "result": "ok",
+     "source": "https://fabflour.co.uk/news/availability-of-flour-in-shops",
+     "note": "The millers suggested that shops stock larger bags; Which? agrees that there was never a true shortage (https://www.which.co.uk/news/2020/06/supermarket-supply-chains-laid-bare-why-empty-shelves-were-only-the-start/)."
+    },
+    {
+     "claim": "Nearly all had gone to bakeries and food factories in big sacks or by tank truck",
+     "result": "ok",
+     "source": "https://fabflour.co.uk/news/availability-of-flour-in-shops",
+     "note": "About 4 percent was sold in shops; the rest went in tankers or in 16kg or 25kg bags."
+    },
+    {
+     "claim": "Key: too few machines for filling small bags",
+     "result": "ok",
+     "source": "https://uk.style.yahoo.com/why-struggling-flour-supermarket-104900508.html",
+     "note": "'To pack for consumer retail requires a different line'; 'production is limited by the capacity to pack small bags' (https://fabflour.co.uk/news/availability-of-flour-in-shops)."
+    },
+    {
+     "claim": "Wrong: bakeries were buying up the small bags",
+     "result": "ok",
+     "source": "https://fabflour.co.uk/news/availability-of-flour-in-shops",
+     "note": "Regular bulk buyers did buy more than usual, but bakeries took theirs in tankers and large bags; no source has them buying small ones."
+    },
+    {
+     "claim": "Wrong: millers were holding bags back for a higher price",
+     "result": "ok",
+     "source": "https://www.bakeryandsnacks.com/Article/2020/04/01/UK-millers-working-around-the-clock-to-address-flour-shortage",
+     "note": "They doubled the number of small bags; no source tells of holding back."
+    },
+    {
+     "claim": "Wrong: too few drivers",
+     "result": "ok",
+     "source": "https://uk.style.yahoo.com/why-struggling-flour-supermarket-104900508.html",
+     "note": "None of the five reports opened names drivers as a cause of the flour shortage; Which? says only that social distancing touched transport in general."
+    },
+    {
+     "claim": "Context: about 4 percent sold in shops; about twice as many small bags filled, and still short",
+     "result": "ok",
+     "source": "https://fabflour.co.uk/news/availability-of-flour-in-shops",
+     "note": "From 2 million to 4 million bags a week, enough for about 15 percent of households (https://www.bakeryandsnacks.com/Article/2020/04/01/UK-millers-working-around-the-clock-to-address-flour-shortage)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong and no wrong choice is right. The two findings are wording: 'Everything that people make ... needs' tools (question 6), and what the cacao farmer knew told as fact, with the wine line in one source only (question 4). Quartz and Mises.org refused their pages, so those two were read as search extracts."
+}

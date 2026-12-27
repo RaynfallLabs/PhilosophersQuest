@@ -1,0 +1,380 @@
+{
+ "unit": "many-hands-one-pin",
+ "questions": {
+  "697699143f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: doing one kind of work and trading for the rest is specialization",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-6-10/",
+     "note": ""
+    },
+    {
+     "claim": "Xenophon: in small towns the same man makes chairs, doors, plows and tables and often builds houses; in large cities one makes shoes for men and another for women",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0032/tlg007/perseus-eng2/8.2.5-8.2.12",
+     "note": "Also quoted in Wikipedia, Division of labour (Cyropaedia, 4th century BC)."
+    },
+    {
+     "claim": "Context: he who keeps to a very specialized line of work is bound to do it best",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0032/tlg007/perseus-eng2/8.2.5-8.2.12",
+     "note": ""
+    },
+    {
+     "claim": "The city shoemaker lived by selling his shoes and bought the rest",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0032/tlg007/perseus-eng2/8.2.5-8.2.12",
+     "note": "Xenophon says that one trade is enough to live on; the buying follows from it, and the stem does not quote him for it."
+    },
+    {
+     "claim": "Wrong choices: bartering is a swap without money (he sells and buys); competition is rivalry; self-sufficiency is the opposite case",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Division_of_labour",
+     "note": ""
+    }
+   ]
+  },
+  "b4b144bac2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: division of labor is one job broken into separate tasks, with different workers for each",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-6-10/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: half the dishes each, turns by the day, and both doing both steps together all leave each sister with every step",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Division_of_labour",
+     "note": ""
+    }
+   ]
+  },
+  "26ed8ad423": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "1776; one man straightens the wire, one cuts it, one points it; about eighteen steps; ten men; more than 48,000 pins a day; poor tools",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "Smith: 'indifferently accommodated with the necessary machinery' (Gutenberg text)."
+    },
+    {
+     "claim": "Key and context: 'Each man did ONE thing all day'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/files/3300/3300-h/3300-h.htm",
+     "note": "Not true of this shop. In the very sentence on the ten men Smith adds that 'some of them consequently performed two or three distinct operations'. The stem's own figures show it too: about 18 steps among 10 men is nearly two apiece, and the scope says 'each with one or two small steps'. Fix the key: 'Each man kept to a step or two all day and grew quick at them'. Fix the context: 'a man who does the same small step or two all day gets very fast at it, and he loses little time in putting down one tool and picking up the next'."
+    },
+    {
+     "claim": "'If the same ten men had each made whole pins alone ... not even 200 a day'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/3300/3300-h/3300-h.htm",
+     "note": "The sum is right (10 men x fewer than 20), but Smith says it of men 'without any of them having been educated to this peculiar business'. The stem drops that condition. Fix: 'If the ten men had never learned the trade and had each made whole pins alone, ...'."
+    },
+    {
+     "claim": "Quickness (dexterity) and no time lost between jobs are Smith's first and second causes",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: all ten work on one pin at the same moment",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "False: the steps follow one another."
+    },
+    {
+     "claim": "Wrong choice: each pin took fewer steps",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "False: about eighteen steps either way."
+    },
+    {
+     "claim": "Wrong choice: each man had only a tenth of the pins to work on",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "False as the cause. Smith does COUNT each man as making a tenth of the 48,000 (4,800), but every pin passed through many hands, so no man worked on only a tenth of them."
+    }
+   ]
+  },
+  "68ee83ae68": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Gilbreth was an engineer who studied surgeons in hospitals more than 100 years ago",
+     "result": "ok",
+     "source": "https://www.asme.org/topics-resources/content/frank-bunker-gilbreth",
+     "note": "ASME calls him a mechanical engineer. Hospitals of the United States, Canada and Germany: https://psnet.ahrq.gov/issue/motion-study-surgery . Results given to the American Medical Association in 1915."
+    },
+    {
+     "claim": "Surgeons spent more time looking for their instruments than operating",
+     "result": "ok",
+     "source": "https://www.leanblog.org/2009/11/medical-journal-article-on-gilbreths-in/",
+     "note": ""
+    },
+    {
+     "claim": "He proposed that a nurse hand the surgeon his instruments",
+     "result": "ok",
+     "source": "https://www.asme.org/topics-resources/content/frank-bunker-gilbreth",
+     "note": ""
+    },
+    {
+     "claim": "'... and that this should be HER ONLY JOB'",
+     "result": "uncertain",
+     "source": "https://www.asme.org/topics-resources/content/frank-bunker-gilbreth",
+     "note": "No source opened says that Gilbreth said this; they say only that a nurse should serve as a 'caddy' and hand over the instruments. Fix: end his proposal at 'put each tool in the surgeon's hand', and give the rest as the case: 'Suppose that is her only job.'"
+    },
+    {
+     "claim": "Key: more operations in a day from the same surgeon; context: 'can finish far sooner and go on to the next patient'",
+     "result": "uncertain",
+     "source": "https://www.leanblog.org/2009/11/medical-journal-article-on-gilbreths-in/",
+     "note": "It follows from the finding in the stem, but no page that I could open reports shorter operations or more of them. The 2009 journal article refused to open and the writer read it only in search extracts. Safe as reasoning ('can get'), not as a recorded result. Fix: soften the context to 'can finish sooner'; do not say anywhere that the count of operations rose."
+    },
+    {
+     "claim": "Wrong choices: half the work each; a second person to operate; surgeons working for less",
+     "result": "ok",
+     "source": "https://www.asme.org/topics-resources/content/frank-bunker-gilbreth",
+     "note": "She hands over tools and does none of the operating; no source links the plan to surgeons' pay."
+    }
+   ]
+  },
+  "8128d1568d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The rule: specialization and trade usually raise what is made",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-6-10/",
+     "note": ""
+    },
+    {
+     "claim": "Key and context: the same hours MUST give more nails AND more bread than the two made before",
+     "result": "uncertain",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "Worked in Python: this holds always if each spent half the day at each job, but not for every split of the day. Example: he makes 1,000 nails or 50 loaves a day, she 500 nails or 100 loaves; both spent most of the day baking (90 and 80 percent). Before: 200 nails and 125 loaves. After: 1,000 nails and only 100 loaves. The stem never gives the split. Fix, one clause: 'For years each of them spent half the day at the forge and half at the oven'."
+    },
+    {
+     "claim": "Key: 'each hour of work now makes more'",
+     "result": "uncertain",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "The hours that he already spent at the forge make no more than before; only the hours moved from the slow job do. Fix: 'Both of them, since no hour goes to slow work now'."
+    },
+    {
+     "claim": "Wrong choices: neither; the baker alone; the blacksmith alone",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-6-10/",
+     "note": "False once the half-day clause is in: both totals rise and both can gain by the swap."
+    }
+   ]
+  },
+  "73f941f85e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a specialist depends on others for nearly all he uses; more specialization means more interdependence",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-6-10/",
+     "note": ""
+    },
+    {
+     "claim": "Smith: once labor is divided, a man's own work supplies only a small part of his wants",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=7",
+     "note": "Taken from the writer's sheet and in line with Grokipedia and Wikipedia on division of labour; not quoted in the question."
+    },
+    {
+     "claim": "Farm family two hundred years ago grew its food, spun its wool, built its house and bought little",
+     "result": "ok",
+     "source": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/manufacturing-home",
+     "note": "Search extract: such farms were highly self-supplying, and home cloth was common until its decline about 1830. 'Little more than salt and iron' is fair of one made-up family, not of all farms."
+    },
+    {
+     "claim": "Wrong choices: money makes him independent; rare skill makes him independent; the farmers' harder work decides it",
+     "result": "ok",
+     "source": "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-6-10/",
+     "note": "All false or beside the claim, which is about needing other people."
+    }
+   ]
+  },
+  "2bba60d2f3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: changing places cuts boredom but, with each worker slower at the other steps and time lost at each change, output falls",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Job_rotation",
+     "note": "Wikipedia: rotation 'reduces boredom', and frequent rotation can 'lower productivity' by weakening specialization. Smith's lost time in changing work: Econlib, Book I, chapter 1."
+    },
+    {
+     "claim": "One narrow task all day is dull",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Division_of_labour",
+     "note": "Grokipedia: 'fostering monotony'."
+    },
+    {
+     "claim": "Wrong choices: just as many kites; a duller day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Job_rotation",
+     "note": "The stem says that each is far quicker at his own step than the others would be, so output cannot stay the same."
+    }
+   ]
+  },
+  "3392c146ba": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Crew of 12, each with one task; food put together ahead of time",
+     "result": "ok",
+     "source": "https://history.com/articles/how-mcdonalds-became-fast-food-giant",
+     "note": "Grokipedia also has about 12."
+    },
+    {
+     "claim": "'In 1948 ... another only made MILKSHAKES'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Richard_and_Maurice_McDonald",
+     "note": "The menu of the stand as it reopened in December 1948 had no milkshakes: hamburger, cheeseburger, three soft drinks, milk, coffee, potato chips, pie (Grokipedia; Wikipedia, Richard and Maurice McDonald). McDonald's own timeline puts the milkshake's debut with the French fries in 1949 (seen in search extracts; the page refuses to open), and referenceforbusiness.com says 'Eventually the menu also included French fries and milkshakes'. PBS SoCal and Encyclopedia.com do name shakes, without a date for the shake worker. Fix: cut the milkshake worker ('One worker only grilled the meat, and another only added the ketchup, mustard, onions and pickles')."
+    },
+    {
+     "claim": "Hamburger at half the old price (30 cents to 15)",
+     "result": "ok",
+     "source": "https://www.referenceforbusiness.com/businesses/M-Z/McDonald-s-Corporation.html",
+     "note": "Same in Encyclopedia.com; PBS SoCal: 'cut their prices in half'. Grokipedia says 40 percent for prices overall, so 'a hamburger cost half the old price' is safer than 'Food came ... at half the old price'."
+    },
+    {
+     "claim": "Every hamburger had ketchup, mustard, onions and pickles; anyone who wanted it his way had to wait",
+     "result": "ok",
+     "source": "https://history.com/articles/how-mcdonalds-became-fast-food-giant",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'If we gave people a choice, there would be chaos'",
+     "result": "ok",
+     "source": "https://www.referenceforbusiness.com/businesses/M-Z/McDonald-s-Corporation.html",
+     "note": "From Love's McDonald's: Behind the Arches; also in PBS SoCal."
+    },
+    {
+     "claim": "Quotation: 'You make a point of offering a choice and you're dead ... The speed's gone'",
+     "result": "ok",
+     "source": "https://history.com/articles/how-mcdonalds-became-fast-food-giant",
+     "note": "Chicago Tribune, 1985. The context's 'said later' is doubtful, since the 'chaos' line was printed in Love's book of 1986: write 'Richard said in 1985'."
+    },
+    {
+     "claim": "Key: the trouble he saw was that the crew would have to keep changing what it did",
+     "result": "uncertain",
+     "source": "https://history.com/articles/how-mcdonalds-became-fast-food-giant",
+     "note": "His recorded reason is lost SPEED; that the crew's changing about is what loses it is the writer's reading, a fair one. Fix, if wanted: 'Changing the work for each order would slow the crew'."
+    },
+    {
+     "claim": "Wrong choices: paying less for a plain one, onions going to waste, customers blaming the crew",
+     "result": "ok",
+     "source": "https://history.com/articles/how-mcdonalds-became-fast-food-giant",
+     "note": "None appears as his reason in any source opened."
+    }
+   ]
+  },
+  "56207fbb30": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stallings, a college football linebacker, was asked by the pit crew coach to try out, and got the job",
+     "result": "ok",
+     "source": "https://www.kcur.org/sports/2016-10-18/nascar-recruits-college-athletes-for-high-pressure-pit-crews",
+     "note": "Greensboro College; coach Chris Burkey; Chase Elliott's crew, 2016."
+    },
+    {
+     "claim": "Quotation: 'I don't really know anything about cars, so why would I be on a pit crew?'",
+     "result": "ok",
+     "source": "https://www.kcur.org/sports/2016-10-18/nascar-recruits-college-athletes-for-high-pressure-pit-crews",
+     "note": "It was his reply to the coach."
+    },
+    {
+     "claim": "Four tires and fuel in about 11 seconds",
+     "result": "ok",
+     "source": "https://www.kcur.org/sports/2016-10-18/nascar-recruits-college-athletes-for-high-pressure-pit-crews",
+     "note": "True of 2016. The median in spring 2024 was about 10.5 seconds (Racing America, search extract), and CBS says 8 to 9 for quick crews. Adding 'in 2016' would keep it safe."
+    },
+    {
+     "claim": "One man lifts the car, others carry tires, others turn the nuts",
+     "result": "ok",
+     "source": "https://www.toledoblade.com/Pro/2014/08/17/Athletes-at-center-of-pit-crew-revolution.print",
+     "note": "Six jobs in 2014 to 2017. Since 2018 five go over the wall and one man may both carry and jack (Jalopnik), and since 2022 each wheel has one nut: another reason to date it."
+    },
+    {
+     "claim": "Context: for most of the sport's history shop mechanics doubled as pit crews",
+     "result": "ok",
+     "source": "https://www.hawaiitribune-herald.com/?p=329422",
+     "note": ""
+    },
+    {
+     "claim": "Context: athletes are trained for months",
+     "result": "ok",
+     "source": "https://www.toledoblade.com/Pro/2014/08/17/Athletes-at-center-of-pit-crew-revolution.print",
+     "note": "Jalopnik: a standard six-month course."
+    },
+    {
+     "claim": "Key: he most needs to practice one job",
+     "result": "ok",
+     "source": "https://www.toledoblade.com/Pro/2014/08/17/Athletes-at-center-of-pit-crew-revolution.print",
+     "note": "One job each. Some trainees do try every position first (Jalopnik), but nobody needs to master them all."
+    },
+    {
+     "claim": "Wrong choices: do every job well; learn how the car works; watch good crews",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/how-former-athletes-are-fueling-nascars-high-speed-pit-crews",
+     "note": "Crews learn only 'a little bit of the mechanical side'; they do study film, but beside practice, so watching is not what is most needed."
+    }
+   ]
+  },
+  "ef5b39be5e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "29 assembly plants in the United States, Canada and Mexico; nearly all shut (26 of 29)",
+     "result": "ok",
+     "source": "https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9603/960323/03260011.htm",
+     "note": "Roanoke Times, search extract; the page is gone. Green Left has 24 of 29 at an earlier point; The Auto Channel says on day 17 that only two truck plants in Mexico were still open. 'Nearly all' holds on every count."
+    },
+    {
+     "claim": "Two brake plants in Dayton, Ohio; about 3,000 strikers; parts for almost every GM car; March 1996",
+     "result": "ok",
+     "source": "https://greenleft.org.au/node/18225",
+     "note": ""
+    },
+    {
+     "claim": "17 days",
+     "result": "ok",
+     "source": "https://www.wsws.org/en/articles/1998/07/gm-j02.html",
+     "note": "Began March 5; The Auto Channel calls the day of the deal 'day seventeen'. The Roanoke Times counts 18."
+    },
+    {
+     "claim": "More than 170,000 workers sent home",
+     "result": "ok",
+     "source": "https://www.spokesman.com/stories/1996/mar/23/its-over-both-sides-claim-victory-as-gm-workers/",
+     "note": "Over 177,000; The Auto Channel has 175,800."
+    },
+    {
+     "claim": "Plants kept few spare parts; stopped from Canada to Mexico",
+     "result": "ok",
+     "source": "https://csmonitor.com/1996/0314/14092.html",
+     "note": "Search extract of the Christian Science Monitor; the page refused to open."
+    },
+    {
+     "claim": "The law allows a strike; the quarrel was with the company, over work sent to outside suppliers",
+     "result": "ok",
+     "source": "https://www.nlrb.gov/strikes",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: only the nearest shut; none shut because their own workers were not on strike; they made the brakes themselves",
+     "result": "ok",
+     "source": "https://www.theautochannel.com/news/date/19960322/news00376.html",
+     "note": "All false: nearly every plant stopped, across the continent, for want of parts."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The scope's date for the chalk on the tennis court (1948) is wrong, as the writer found: Wikipedia puts it at the design of the new building of 1952 to 1953. Nothing in the unit uses it. Pages that refused to open: McDonald's own timeline, the 2009 journal article on the Gilbreths, the Roanoke Times and the Christian Science Monitor; what is taken from them is from search extracts and is marked so."
+}

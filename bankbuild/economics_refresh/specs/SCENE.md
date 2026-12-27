@@ -15,6 +15,10 @@ that only one answer fits.
 
 Your brief names three sheets. **Open them in order, and write your notes on each before
 you open the next.** Never open the unit's own files, its card or its fact sheet.
+Save the notes on a sheet to disk, look at the saved file, and only then, in a SEPARATE tool
+call, open the next sheet. Never put a save and the next sheet in one command, or in two calls
+sent together: twice a save failed and the answers were printed anyway, and a reader who has
+seen the key can no longer say what he would have guessed.
 
 ## Sheet A: the stems alone
 For each stem, before you know any choice:

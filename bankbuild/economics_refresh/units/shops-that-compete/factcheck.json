@@ -1,0 +1,536 @@
+{
+ "unit": "shops-that-compete",
+ "questions": {
+  "ac63c1e6a4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: two sellers after the same shoppers are in competition",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Competition.html",
+     "note": "Also https://grokipedia.com/page/Competition_(economics): 'rivalry among multiple firms seeking to sell goods or services to buyers'."
+    },
+    {
+     "claim": "Macy's and Gimbels were department stores one block apart in New York",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gimbels",
+     "note": "Wikipedia agrees: Macy's stood a block north of Gimbels (https://en.wikipedia.org/wiki/Gimbels)."
+    },
+    {
+     "claim": "In May 1951 a court ruled that such stores could sell many goods below the makers' prices",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/341/384",
+     "note": "Schwegmann Bros. v. Calvert Distillers, Supreme Court, decided May 21, 1951: a store that had signed no agreement was not bound by the maker's price on goods in interstate trade."
+    },
+    {
+     "claim": "Macy's cut prices on nearly 6,000 things; Gimbels matched",
+     "result": "ok",
+     "source": "https://time.com/archive/6617230/state-of-business-the-welcome-war/",
+     "note": "5,978 items, by 6% to begin with."
+    },
+    {
+     "claim": "Each store sent people to look at the other's prices",
+     "result": "ok",
+     "source": "https://time.com/archive/6617230/state-of-business-the-welcome-war/",
+     "note": "Gimbels had a headquarters for its comparison shoppers; Macy's ran one to watch Gimbels."
+    },
+    {
+     "claim": "A toaster fell from $23 to less than $15",
+     "result": "ok",
+     "source": "https://time.com/archive/6617230/state-of-business-the-welcome-war/",
+     "note": "Toastmaster, $23 to $14.72."
+    },
+    {
+     "claim": "Wrong: Cooperation (working together for a shared gain)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cooperation",
+     "note": "Each cut to take the other's shoppers; nothing shows an agreement."
+    },
+    {
+     "claim": "Wrong: Bargaining (buyer and seller settle a price between them)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bargaining",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Specialization (keeping to one kind of work)",
+     "result": "ok",
+     "source": "https://fte.org/?p=839",
+     "note": "Both stores sold the same wide range of goods."
+    },
+    {
+     "claim": "Context: so many people rushed to Macy's that a revolving door gave way",
+     "result": "ok",
+     "source": "https://time.com/archive/6617230/state-of-business-the-welcome-war/",
+     "note": "It 'fell flat' when shoppers pushed on the In and the Out side at the same time. True as told."
+    }
+   ]
+  },
+  "412ff7e4b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a rival next door makes the owner heed a buyer who can now leave",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=20",
+     "note": "Smith on two grocers in one town: 'their competition will tend to make both of them sell cheaper'. The grade 4 standard sets this very case, a second shop in a small community (https://fte.org/?p=839)."
+    },
+    {
+     "claim": "The chance to leave gives weight to a complaint",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Exit,_Voice,_and_Loyalty_Model",
+     "note": "In the model built on Hirschman's book, a complaint is answered only when the one who complains has a credible way out and his loyalty is needed. The Wikipedia page on the book itself does not say this, so cite the model's page."
+    },
+    {
+     "claim": "Wrong: the owner has at last found out what is wrong",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=13",
+     "note": "The stem: Pike had told him so for years."
+    },
+    {
+     "claim": "Wrong: the owner has grown tired of hearing about it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=13",
+     "note": "Smith: it is the fear of losing his customers that corrects a workman's negligence. Years of the same words had moved nothing."
+    },
+    {
+     "claim": "Wrong: Pike now spends more there than he used to",
+     "result": "ok",
+     "source": "https://fte.org/?p=839",
+     "note": "The stem has him buy all that he needs there, before and after."
+    },
+    {
+     "claim": "Context: the rival's coming helps even a man who never leaves",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:tpe:jtecpo:v:35:y:2001:i:2:p:239-256",
+     "note": "The same effect was measured in air fares: buyers from other sellers saved because Southwest was near."
+    }
+   ]
+  },
+  "607ee525ae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: only coming back when there is somewhere else to shop shows liking",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": "A man's choice shows what he prefers among the things open to him; with one store there is no choice between stores to read."
+    },
+    {
+     "claim": "A shop with no rival can charge more and be slow, dirty and stale, and still be full",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Monopoly.html",
+     "note": "A sole seller 'is free to set any price it chooses'; the grade 4 standard credits better quality and service to competition (https://fte.org/?p=839)."
+    },
+    {
+     "claim": "Wrong: how many come back the next week",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": "They must eat and the next store is a boat trip away, so this would be high whether they liked it or not."
+    },
+    {
+     "claim": "Wrong: how long they will stand in line for his bread",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": "Shows how much they need bread, not that they like the store."
+    },
+    {
+     "claim": "Wrong: how much each spends there in a year",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": "Same reason; his high prices raise the sum too."
+    }
+   ]
+  },
+  "67e34aafd1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: at a nickel, twelve ounces against about six was more for the same money",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pepsi",
+     "note": "12 ounces for 5 cents, 'the same price as Coca-Cola's 6.5-ounce bottles'."
+    },
+    {
+     "claim": "Coca-Cola: about six ounces for a nickel in the 1930s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_price_of_Coca-Cola_from_1886_to_1959",
+     "note": "6.5 ounces, 5 cents, from 1886 to 1959. 'About six and a half ounces' would be exact; 'about six' is what most accounts say."
+    },
+    {
+     "claim": "The twelve-ounce Pepsi was first a dime and sold poorly",
+     "result": "ok",
+     "source": "https://encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/pepsi-cola",
+     "note": "Hoover has it as well: 1932, 12 ounces for 10 cents (https://www.linkedin.com/pulse/little-soft-drink-could-pepsi-story-gary-hoover), and http://www.biokemia.fi/Pepsi_Evolution_Logo.htm. A Pepsi bottler's timeline skips the dime and starts with the nickel in Baltimore in 1934 (https://pepsibrattleboro.com/the-history-of-pepsi). It does not deny the dime, so the stem stands."
+    },
+    {
+     "claim": "The same bottle then sold for a nickel, in the 1930s",
+     "result": "ok",
+     "source": "https://www.linkedin.com/pulse/little-soft-drink-could-pepsi-story-gary-hoover",
+     "note": "Late 1933 by Hoover, 1934 by others; the stem's 'in the 1930s' is safe."
+    },
+    {
+     "claim": "The same cola in it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pepsi",
+     "note": "Guth's chemists changed the syrup when he took Pepsi over in 1931, before the big bottle; no source has a change between the dime and the nickel."
+    },
+    {
+     "claim": "'The owner of Pepsi'",
+     "result": "ok",
+     "source": "https://pepsibrattleboro.com/the-history-of-pepsi",
+     "note": "Charles Guth held 91% of Pepsi by the end of 1933. A Delaware court gave the shares to the Loft company in 1939, so he was the owner at the time of the story."
+    },
+    {
+     "claim": "Soon people bought it by the millions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Charles_Guth",
+     "note": "About 500 million bottles in 1936."
+    },
+    {
+     "claim": "Wrong: it now cost less than a bottle of Coca-Cola",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pepsi",
+     "note": "Both were a nickel."
+    },
+    {
+     "claim": "Wrong: it now came in a bigger bottle",
+     "result": "ok",
+     "source": "https://encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/pepsi-cola",
+     "note": "It was just as big at a dime."
+    },
+    {
+     "claim": "Wrong: it now tasted more like Coca-Cola",
+     "result": "ok",
+     "source": "https://encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/pepsi-cola",
+     "note": "Only the price changed."
+    },
+    {
+     "claim": "Context: bankrupt twice",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pepsi",
+     "note": "1923 and 1931."
+    },
+    {
+     "claim": "Context: two million dollars a year by 1936",
+     "result": "ok",
+     "source": "https://pepsibrattleboro.com/the-history-of-pepsi",
+     "note": "'Year-end profits reach $2,100,000'; Hoover and Wikipedia's page on Guth agree."
+    },
+    {
+     "claim": "Context: two Coca-Colas for a dime held at least as much as one big Pepsi",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_price_of_Coca-Cola_from_1886_to_1959",
+     "note": "2 x 6.5 = 13 ounces against 12."
+    }
+   ]
+  },
+  "305ae3ac94": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: buyers who know both loaves and pay two dollars more want hers more than the two dollars",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": "'People buy and sell only because they appraise the things given up less than those received.'"
+    },
+    {
+     "claim": "A shop may win buyers with a better thing, not only a lower price",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Competition.html",
+     "note": "Sellers 'try to improve their products to gain a competitive advantage over their rivals'; the grade 4 standard names quality (https://fte.org/?p=839)."
+    },
+    {
+     "claim": "Wrong: a mistake, since they could save two dollars on every loaf",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": "The sum is right, but it does not make the choice a mistake: they would rather have the bread."
+    },
+    {
+     "claim": "Wrong: two loaves of one size are worth the same",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": "Worth is in the buyer's judgment, not in the size; Mises calls equal value in exchange a fallacy."
+    },
+    {
+     "claim": "Wrong: a higher price is a sign of better bread",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": "The 'no' is right and the reason is not: they have tasted both, and a price does not make bread good."
+    },
+    {
+     "claim": "Context: Carl can bake better bread or cut his price still more",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Competition.html",
+     "note": ""
+    }
+   ]
+  },
+  "1b7e2a4a9a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a slow shop could not afford the promise",
+     "result": "ok",
+     "source": "https://chicagounbound.uchicago.edu/jle/vol24/iss3/8/",
+     "note": "Grossman, 1981: good sellers offer the larger warranty, since a poor one would have to pay out again and again. The fact sheet's Goolsbee link (F35) no longer opens; use this one."
+    },
+    {
+     "claim": "In 1984 a pizza later than thirty minutes was free",
+     "result": "ok",
+     "source": "https://thehustle.co/originals/the-failure-of-the-dominos-30-minute-delivery-guarantee",
+     "note": "The Hustle: 'Any pizza that took longer than 30 minutes was free.' The Roanoke Times (December 22, 1993) says many franchises promised it free from 1984, and later cut this to $3 (https://scholar-dev.cloud.lib.vt.edu/VA-news/ROA-Times/issues/1993/rt9312/931222/12220134.htm). The change to $3 is put at 1986 (Tasting Table, MEL) or 1987 (Wikipedia), so 1984 holds. One newspaper, the Deseret News of December 31, 1993, calls $3 off the first form; it is outnumbered."
+    },
+    {
+     "claim": "By the company's own count about one pizza in ten came late",
+     "result": "ok",
+     "source": "https://thehustle.co/originals/the-failure-of-the-dominos-30-minute-delivery-guarantee",
+     "note": "It claimed 89% on time in 1984."
+    },
+    {
+     "claim": "Many shops brought pizza to people's homes in 1984",
+     "result": "uncertain",
+     "source": "https://www.tastingtable.com/2344817/pizza-haven-chain-before-dominos-papa-johns/",
+     "note": "Not sourced for the year. Other shops did deliver (Pizza Haven in Seattle from 1958), but the biggest chain, Pizza Hut, did not until 1986 (The Hustle), and no page opened counts the shops that delivered in 1984. Fix: 'Domino's was not the only shop that brought pizza to people's homes in 1984, and any shop could put up a sign that said, \"We are quick.\"'"
+    },
+    {
+     "claim": "Wrong: a big company would not say a thing that is not true",
+     "result": "ok",
+     "source": "https://www.ca5.uscourts.gov/opinions/pub/00/00-10071.cv0.wpd.pdf",
+     "note": "False as a rule: size is no proof. Big pizza companies have gone to court over each other's advertisements."
+    },
+    {
+     "claim": "Wrong: a promise makes certain that the pizza comes on time",
+     "result": "ok",
+     "source": "https://thehustle.co/originals/the-failure-of-the-dominos-30-minute-delivery-guarantee",
+     "note": "About one in ten was late."
+    },
+    {
+     "claim": "Wrong: a shop that breaks a promise like that breaks the law",
+     "result": "error",
+     "source": "https://www.law.cornell.edu/cfr/text/16/239.5",
+     "note": "This choice is largely TRUE in the United States, so it is a second fair answer. The promise is 'in thirty minutes or free'; a shop breaks it only by being late AND charging. A seller should advertise a guarantee only if it keeps it promptly and in full (Federal Trade Commission guides, 16 CFR 239.5), and misstating a guarantee can be prosecuted as a deceptive practice (16 CFR 239.1, https://www.law.cornell.edu/cfr/text/16/239.1). The law also treats a vague boast such as 'We are quick' as harmless puffery (https://en.wikipedia.org/wiki/Puffery), which is a real reason to trust the promise more than the sign. Fix: 'A shop that brings a pizza late has broken the law', which is false, since the promise itself says what happens then: the pizza is free."
+    },
+    {
+     "claim": "Context: some drivers crashed; a jury in 1993 ordered the company to pay a woman hurt in one crash",
+     "result": "ok",
+     "source": "https://scholar-dev.cloud.lib.vt.edu/VA-news/ROA-Times/issues/1993/rt9312/931222/12220134.htm",
+     "note": "Nearly $79 million, to Jean Kinder of St. Louis, hurt in 1989; she later settled for less."
+    },
+    {
+     "claim": "Context: that December Domino's ended the promise in the United States",
+     "result": "ok",
+     "source": "https://scholar-dev.cloud.lib.vt.edu/VA-news/ROA-Times/issues/1993/rt9312/931222/12220134.htm",
+     "note": "December 21, 1993; https://grokipedia.com/page/Domino's agrees."
+    },
+    {
+     "claim": "Context: quick service won Domino's many customers",
+     "result": "ok",
+     "source": "https://thehustle.co/originals/the-failure-of-the-dominos-30-minute-delivery-guarantee",
+     "note": "Its share of the pizza trade grew to about 15% in the 1980s."
+    }
+   ]
+  },
+  "453814b475": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the same rug for seventy a few steps away is the strongest reason",
+     "result": "ok",
+     "source": "https://www.pon.harvard.edu/daily/batna/negotiation-skills-three-sources-of-power-at-the-bargaining-table/?amp=1",
+     "note": "A buyer gains power over a seller by finding another house 'she likes just as much'."
+    },
+    {
+     "claim": "A seller fears to lose the buyer to a rival",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=20",
+     "note": "Smith's two grocers; and https://www.econlib.org/library/Enc/Competition.html ."
+    },
+    {
+     "claim": "Wrong: he paid only fifty for it",
+     "result": "ok",
+     "source": "https://www.pon.harvard.edu/daily/batna/negotiation-skills-three-sources-of-power-at-the-bargaining-table/?amp=1",
+     "note": "True in the scene and he would still gain at seventy, but he wants all he can get, and his past cost gives her nowhere else to go."
+    },
+    {
+     "claim": "Wrong: she has wanted such a rug for years",
+     "result": "ok",
+     "source": "https://www.pon.harvard.edu/daily/batna/negotiation-skills-three-sources-of-power-at-the-bargaining-table/?amp=1",
+     "note": "This tells him that she will pay more; it weakens her hand."
+    },
+    {
+     "claim": "Wrong: her friend paid seventy last year",
+     "result": "ok",
+     "source": "https://www.pon.harvard.edu/daily/batna/negotiation-skills-three-sources-of-power-at-the-bargaining-table/?amp=1",
+     "note": "She cannot buy at last year's price, so refusing costs him nothing."
+    },
+    {
+     "claim": "Context: a buyer who can walk away has power, and a rival nearby gives it",
+     "result": "ok",
+     "source": "https://www.pon.harvard.edu/daily/batna/negotiation-skills-three-sources-of-power-at-the-bargaining-table/?amp=1",
+     "note": ""
+    }
+   ]
+  },
+  "9a2aef9406": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: two buyers for one canoe in June; three sellers for one buyer in July",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": "'The sellers must outdo one another by offering better or cheaper goods and services'; 'the buyers must outdo one another by offering higher prices'."
+    },
+    {
+     "claim": "Buyers compete with buyers, sellers with sellers",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Competition.html",
+     "note": "The national standard 9 says the same: competition among sellers lowers prices, competition among buyers raises them (https://fte.org/?p=839)."
+    },
+    {
+     "claim": "Wrong: nobody competes in June",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": "Two families want one canoe, and only one can have it."
+    },
+    {
+     "claim": "Wrong: the sellers both times",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": "There is one seller in June."
+    },
+    {
+     "claim": "Wrong: the buyer against the seller, both times",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Competition.html",
+     "note": "By the stem's own meaning of 'compete' they are not after the same thing: one wants the canoe, the other the money."
+    },
+    {
+     "claim": "Context: rival buyers may pay more; rival sellers must offer a better deal",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": ""
+    }
+   ]
+  },
+  "15a2acf17a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: other airlines cut fares because Southwest was a rival or might become one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Southwest_effect",
+     "note": "Airlines already there cut their own fares to stay competitive. Morrison's figure also counts routes where Southwest flew nearby or only might come."
+    },
+    {
+     "claim": "Steven Morrison's figures for 1998: a little over $3 billion and more than $9 billion",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:tpe:jtecpo:v:35:y:2001:i:2:p:239-256",
+     "note": "$3.4 billion from Southwest's own low fares, $9.5 billion from its effect on other carriers' fares, $12.9 billion in all (3.4 + 9.5 = 12.9). 'About 3.4 billion' would be closer than 'a little over 3', which is still true."
+    },
+    {
+     "claim": "Southwest sold cheaper tickets than other big airlines",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Southwest_Airlines",
+     "note": ""
+    },
+    {
+     "claim": "Each airline was free to set its own fares in 1998",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Airline_Deregulation_Act",
+     "note": "The board's power over fares ended by January 1, 1983."
+    },
+    {
+     "claim": "Wrong: the law made the others match the lowest fare",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Airline_Deregulation_Act",
+     "note": "No such law; the government had left fares alone."
+    },
+    {
+     "claim": "Wrong: they saw that a low fare was a fair one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Southwest_effect",
+     "note": "They cut where Southwest came, to stay competitive."
+    },
+    {
+     "claim": "Wrong: low fares made it cheaper for them to fly",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:tpe:jtecpo:v:35:y:2001:i:2:p:239-256",
+     "note": "A fare is what the passenger pays; Morrison measured rivalry, not the cost of flying."
+    },
+    {
+     "claim": "Context: the United States government named the Southwest effect in 1993",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Southwest_effect",
+     "note": "The Department of Transportation. The name covers the lower fares and the rise in travel that follows."
+    }
+   ]
+  },
+  "1542194bb3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the other two gave up seats for lounges of their own",
+     "result": "ok",
+     "source": "https://www.huffpost.com/entry/the-great-lounge-war_n_5863774",
+     "note": "United put in two coach lounges on each 747; TWA made a coach 'living room' on its 747s and smaller lounges on its 707s; 'seats had been ripped out to make room for coach lounges on the 747s of most carriers'."
+    },
+    {
+     "claim": "Three airlines flew the same big jet on the routes across the country",
+     "result": "ok",
+     "source": "https://airwaysmag.com/legacy-posts/american-airlines-jumbo-years",
+     "note": "American, United and TWA, all with the 747 on 'highly competitive transcontinental routes'."
+    },
+    {
+     "claim": "About half of the seats were empty",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/AirlineDeregulation.html",
+     "note": "About half were filled in the early 1970s; HuffPost has under 50%."
+    },
+    {
+     "claim": "A government board had to approve every fare",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/AirlineDeregulation.html",
+     "note": "The Civil Aeronautics Board: 'had to approve every fare'. The St. Louis Fed agrees (https://www.stlouisfed.org/open-vault/2019/february/airline-industry-seats-meals-legroom)."
+    },
+    {
+     "claim": "American took 40 seats out of each big jet in 1971 for a lounge at the back",
+     "result": "ok",
+     "source": "https://www.huffpost.com/entry/the-great-lounge-war_n_5863774",
+     "note": "40 of 270 coach seats, in March or April 1971; https://aviationnexus.com/american-airlines-once-had-piano-bars/amp/ also has 40, from the rear. One site says 50."
+    },
+    {
+     "claim": "Wrong: they left their seats in",
+     "result": "ok",
+     "source": "https://www.huffpost.com/entry/the-great-lounge-war_n_5863774",
+     "note": "Both put in lounges."
+    },
+    {
+     "claim": "Wrong: they cut their fares below American's",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/AirlineDeregulation.html",
+     "note": "The board fixed fares; airlines could compete only on such things as food, crew and number of flights."
+    },
+    {
+     "claim": "Wrong: they put in more seats than American",
+     "result": "ok",
+     "source": "https://www.huffpost.com/entry/the-great-lounge-war_n_5863774",
+     "note": "They took seats out; the seats came back in 1972."
+    },
+    {
+     "claim": "Context: American then added an electric piano, and passengers sang",
+     "result": "ok",
+     "source": "https://www.huffpost.com/entry/the-great-lounge-war_n_5863774",
+     "note": "64-key Wurlitzers; by December 1971 passengers were singing piano-led songs on all 16 of its 747s. That they STOOD around it is not in the pages opened, though a search extract has them 'gathered around'. Safer: 'and passengers sang along to it'."
+    },
+    {
+     "claim": "Context: after 1978 airlines could set their own fares, and fares came down",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Airline_Deregulation_Act",
+     "note": "The law was signed October 24, 1978; the board's say over fares was phased out by 1983. The fall is after allowing for inflation: about 45% (Econlib), or 30% from 1976 to 1990 (St. Louis Fed). 'In the years after' would be exact."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The one error is a wrong choice in the Domino's question that is largely true under United States law. The Pepsi story's first price of a dime rests on three later accounts, none of them a paper of the time; no source contradicts it. The New York Times and Delaware court pages could not be opened. The made-up scenes (Pike, Roy, the bakeries, the rug, the canoes) name no real person or place."
+}

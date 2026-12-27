@@ -36,10 +36,19 @@ the sources.
 Write `bankbuild/economics_refresh/units/<id>/recheck.json`:
 ```json
 {"unit": "<id>",
- "questions": {"<new hash>": {"verdict": "pass" | "fail",
-                              "why": "<for fail: the remaining problem>",
+ "questions": {"<new hash>": {"verdict": "pass" | "mend" | "fail",
+                              "why": "<the remaining problem>",
+                              "mend": [{"where": "question" | "answer" | "choices" | "context",
+                                        "old": "<words now>", "new": "<words instead>"}],
                               "sources": ["<url>"]}}}
 ```
+**`mend`**: the question is sound but for a few words, and you know the right ones and have
+checked them on the web. The words you give are put in exactly as you write them, with no
+other reader after you, so: `old` must stand exactly once in that field; the question as
+mended must be true, clear and within its character budget; and the mend must be a clause, not
+a new question. A `pass` may carry a `mend` too, for a small improvement worth having (such
+as a clause that closes a scene reader's `thin`). When it would take a new idea, a new fact you did not
+check, or a new set of choices, the verdict is `fail`.
 
 ## Rules
 - Do NOT spawn any sub-agents or workflows; do all the work in this agent.
@@ -54,5 +63,5 @@ Write `bankbuild/economics_refresh/units/<id>/recheck.json`:
   `PYTHON_MANAGER_AUTOMATIC_INSTALL=false` and `PYTHONIOENCODING=utf-8`. No pytest, no git.
 - JSON must parse: escape embedded double quotes as \" or use single quotes.
 
-Your final message (under 100 words): per unit, pass / fail counts and one
+Your final message (under 100 words): per unit, pass / mend / fail counts and one
 line per fail.

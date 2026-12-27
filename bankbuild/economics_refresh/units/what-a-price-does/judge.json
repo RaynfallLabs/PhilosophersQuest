@@ -1,0 +1,97 @@
+{
+ "unit": "what-a-price-does",
+ "questions": {
+  "0cd9466dcd": {
+   "verdict": "ok",
+   "blind_pick": "Nothing, he got two dollars less for each (right). 'It raised it, since each family kept two dollars more' pulls, because the stem tells only of the families' gain; one has to see the number from the seller's side. That is the core item.",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'It raised it, since a low price is good for everyone' is weak once the stem has said that it is asking about a sum of money.",
+     "fix": "'It raised it, since the families now had money for other things'."
+    }
+   ]
+  },
+  "907e39c01f": {
+   "verdict": "ok",
+   "blind_pick": "The sandwiches run out early (right). 'As before, since their price is the same' is a strong first guess. The scene is told in full and the idea does the work.",
+   "issues": []
+  },
+  "45c3534166": {
+   "verdict": "ok",
+   "blind_pick": "More corn, fewer soybeans (right). 'More corn, and just as many soybeans' holds until one remembers that a field can grow one or the other. A good two-by-two on a true case.",
+   "issues": []
+  },
+  "cb93eaa574": {
+   "verdict": "ok",
+   "blind_pick": "No, an unsold seat brought in nothing (right). 'Each seat now costs $1,250 less' is what a quick reader says.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The fan's own words carry the answer: he speaks of a loss 'on every one that nobody had bought', which no fan would say, and the key only repeats it.",
+     "fix": "Give the fact to the stem and a plain claim to the fan: 'That month the team cut the price of dozens of them in half. Some of these nobody had bought. A fan points to one of those and says, \"Now the team loses $1,250 a game on that seat.\" Is he right?' It fits the limit."
+    }
+   ]
+  },
+  "49036ebaf3": {
+   "verdict": "ok",
+   "blind_pick": "Melons up, pineapples down (right). It takes reading both shelves as signs of the price, and the swap the other way round is a real mistake. The best question of the unit.",
+   "issues": []
+  },
+  "6dfc974cdb": {
+   "verdict": "ok",
+   "blind_pick": "A shorter line and more money (right), once I saw that forty buyers are still more than thirty pies. 'A shorter line, and less money' is the natural first guess.",
+   "issues": []
+  },
+  "16939e7500": {
+   "verdict": "ok",
+   "blind_pick": "No, they can go without (right). The easiest of the ten, since a pupil has walked past an ice cream truck himself; but the choice about what a cone costs is a true rival, and the item is core.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The nephew's 'they will have to pay it' is so plainly wrong that 'no' is quickly found, and half the choices with it.",
+     "fix": "Let him say something that sounds like good business: 'They can't get ice cream from anyone else, so the price is up to you. Ask forty dollars a cone.'"
+    }
+   ]
+  },
+  "ccaca30341": {
+   "verdict": "revise",
+   "blind_pick": "Full price after six as well (right): the others all send more people to the hour after six. Reading fast, I first took 'more of it to sell by day' as wanting more bread in the shop, and then 'baking more than sixty loaves' is right.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'She would like more of it to sell by day again' can be read two ways: more bread should be bought by day, or she wants more bread to sell by day. On the second reading 'Baking more than sixty loaves in the morning' is the right answer.",
+     "fix": "'She wants people to buy their bread by day, as they did in the spring. What would help the most?'"
+    }
+   ]
+  },
+  "ee0ab746aa": {
+   "verdict": "ok",
+   "blind_pick": "Fewer, a nickel hardly pays for the work (right). 'More, since her plants bear twice as many' is what nearly everyone would say first. It goes against the first guess, with every clause it needs.",
+   "issues": []
+  },
+  "e869bd4da0": {
+   "verdict": "revise",
+   "blind_pick": "He wanted the game more than the money (right), but only because this bank says that of every trade. 'The first people to buy must pay for making it' and 'a game is worth less after a few months' both looked true.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. Many people believe, with reason, that a new game is priced to pay for its making, and everybody knows that games get cheaper as they age. The stem rules out neither, and 'What has he missed?' is so wide that each can be an answer.",
+     "fix": "Tell the odd fact and ask for its cause. Stem: \"Left 4 Dead, a computer game about fighting zombies, came out in November 2008 for fifty dollars. Valve, the company that made it, sold it over the Internet, so there was always a copy for anyone who would pay. For one weekend in February it sold the same game for twenty-five, and then the price went back up. Valve said that it took in more money on that weekend than when the game was new. How could half the price bring in more money?\" Key: \"Far more people would pay twenty-five than would pay fifty\". Wrong: \"People who had paid fifty for it bought it again\"; \"Each copy now cost the company half as much to make\"; \"The low price made people think that it was a better game\". The unit has no question yet that asks straight out what a LOWER price makes buyers do, and this one does. The context may add Valve's count (sales about thirty times what they had been) and Theo's lesson. Check two things on the web: that the price went back up, and that Valve compared the weekend with the game's first days."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The key is the first key of the finished T1 unit why-people-trade in other words ('each wanted what she got more than what she gave'), and that a thing has no one true worth is what T3 diamonds-and-water is for.",
+     "fix": "Cured by the rewrite above."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The strongest of the three units. THE CORE is asked, each item: one number from two sides (the pumpkins), up and buyers turn away (the pizza), up and makers make more (the corn), too high (the seats, the pineapples), too low (the melons, the pies), and no seller can make people buy (the ice cream truck). The zucchini add the makers' side of a lower price; the rebuilt zombie game would add the buyers' side of it. Three questions close with 'Is he right?' or a boast to be put right (the seats, the truck, the game); the rebuild brings that to two. No fact-check was in the folder when this was judged. The Yankees' seats belong to this unit by the lead's ruling, so T3 where-buyers-and-sellers-meet must not use them. The T1 unit when-everybody-wants-one also opens on a man with pumpkins: harmless, but one of the two could grow something else."
+}

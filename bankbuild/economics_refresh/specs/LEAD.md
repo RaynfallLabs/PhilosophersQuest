@@ -9,7 +9,7 @@ restart or context summary, then this page.
 **Since 2026-12-27 `_briefs/lead.py` runs it**: `lead.py next` prints a LAUNCH line for each free slot, `lead.py done
 <label>` runs the finished step's script and prints the next launches. The order of steps is in `status.py`: research,
 scene (up to 4 units), judge (3) beside factcheck (2), revise (3), reread (5), repair (6, only units where the second
-reading found a gap; `specs/REPAIR.md`), reread, recheck (3), finalize (drops what failed the re-check or is still a gap),
+reading found a gap; `specs/REPAIR.md`), reread, recheck (3; its small mends go in by `mend.py`), finalize (drops what failed the re-check or is still a gap),
 card (3), reader (2 batches). What follows is the same loop by hand.
 
 At most **3 agents at once**, all Opus (`model: "opus"`), all in the

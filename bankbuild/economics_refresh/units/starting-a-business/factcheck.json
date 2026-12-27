@@ -1,0 +1,344 @@
+{
+ "unit": "starting-a-business",
+ "questions": {
+  "dfb7b3b4cf": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: no ticket could be sold until the film was done",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+     "note": "Bank of America lent $250,000 midway so that the film could be finished; premiere December 21, 1937."
+    },
+    {
+     "claim": "Stem: Disney 'paid hundreds of artists every week for three years to draw a cartoon about Snow White'",
+     "result": "error",
+     "source": "https://www.ebsco.com/research-starters/film/disney-releases-snow-white-and-seven-dwarfs",
+     "note": "Overstated. 'Actual animation did not begin until 1936'; from 1934 a small crew worked on the story. The whole studio, everyone counted, was 'nearly 200' at the end of 1933 (https://en.wikipedia.org/wiki/Walt_Disney). The 750 artists are the count for the whole production, many of them hired as the drawing grew. True: about three years of work, more than 750 artists in all, weekly pay. Fix: 'Walt Disney's studio worked for three years on a cartoon about Snow White. Hundreds of artists drew it, and they had to be paid every week.' (keeps the clue against the choice about paying them later)."
+    },
+    {
+     "claim": "Production about three years, 1934 to 1937; more than 750 artists",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+     "note": "PBS says 'nearly four years', counting from the first idea; three is the usual count."
+    },
+    {
+     "claim": "Artists were paid by the week",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Disney_animators%27_strike",
+     "note": "Pay is given by the week, $12 to $300."
+    },
+    {
+     "claim": "Cost about a million and a half dollars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+     "note": "$1,488,422.74."
+    },
+    {
+     "claim": "Opened late in 1937; about 8 million in its first year",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/walt-disneys-empire",
+     "note": "PBS: at least $8 million in its first year. RKO's count at the end of the first run was $7,846,000. Grokipedia also prints $6.5 million for the first year, a figure Wikipedia gives as the gross by May 1939."
+    },
+    {
+     "claim": "Earlier cartoons lasted a few minutes; this one more than an hour",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+     "note": "83 minutes; the shorts ran 'six-seven minutes' (Kimball)."
+    },
+    {
+     "claim": "Wrong choices: earning more than it cost; artists paid after the opening; the next cartoon",
+     "result": "ok",
+     "source": "https://www.cinemablend.com/movies/disneys-folly-snow-white-and-the-seven-dwarfs-nearly-destroyed-studio",
+     "note": "The first is a true sum but does not answer 'to begin with'; pay was weekly and the bank loans met it; the next film is not a cost of this one."
+    },
+    {
+     "claim": "Context: borrowed from a bank again and again; borrowed on his house; 'Disney's Folly'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+     "note": "Multiple Bank of America loans, the house mortgage and the nickname are in Wikipedia, Grokipedia and CinemaBlend."
+    }
+   ]
+  },
+  "fbf5e10ef0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the price of the mower is a cost; profit is what is left after all costs",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Profits.html",
+     "note": "Owners get what is left after suppliers and workers are paid; worn-out equipment counts against income. 900 - 100 - 200 = 600."
+    },
+    {
+     "claim": "Wrong choices: his own savings; bought before he began; next year's mower",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Profits.html",
+     "note": "Whose money paid, and when, does not stop a thing being a cost. The mower used up this summer is this summer's cost; a new one serves next year."
+    },
+    {
+     "claim": "Context",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Entrepreneurship.html",
+     "note": "Made-up scene; true as stated because the mower is broken for good."
+    }
+   ]
+  },
+  "44028e8dfd": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he mixed up what comes in with what is left (sales with profit)",
+     "result": "ok",
+     "source": "https://encyclopedia.com/economics/economics-magazines/ben-jerrys-homemade-inc",
+     "note": "'First-year sales reached nearly $180,000, twice the projected sales, yet the venture did not make a profit.'"
+    },
+    {
+     "claim": "Ice cream shop in an old gas station in Vermont, 1978",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ben_&_Jerry's",
+     "note": "Opened May 5, 1978, Burlington."
+    },
+    {
+     "claim": "Neither had run a business before",
+     "result": "ok",
+     "source": "https://www.entrepreneur.com/article/197626",
+     "note": "'Neither of them knew anything about the business'; Grokipedia: a crafts teacher and a laboratory assistant, no business training."
+    },
+    {
+     "claim": "They closed for a day over their books",
+     "result": "ok",
+     "source": "https://encyclopedia.com/reference/trade-magazines/ben-jerrys-homemade-inc",
+     "note": "Three accounts agree on the deed."
+    },
+    {
+     "claim": "The sign's words, quoted: \"We're closed because we're trying to figure out what's going on.\"",
+     "result": "uncertain",
+     "source": "https://www.benjerry.com/whats-new/2018/08/fudge-ups",
+     "note": "Only Entrepreneur.com gives these words. The company's own page (search extract; the page refuses to open) gives \"We're closed today so we can figure out if we're making any money\", and an event listing gives nearly the same. No photograph or text of the sign was found. Fix: drop the quotation marks and join it to the next sentence: 'One day they shut it, and a sign on the door said that they wanted to find out if they were making any money.'"
+    },
+    {
+     "claim": "No profit in the first year",
+     "result": "ok",
+     "source": "https://jewishjournal.com/news/102108/",
+     "note": "Another account says that they 'broke even', which is also no profit; 'nothing was left' in the context fits both."
+    },
+    {
+     "claim": "Wrong choices: planned and comes in; earned and borrowed; bank and shop",
+     "result": "ok",
+     "source": "https://encyclopedia.com/economics/economics-magazines/ben-jerrys-homemade-inc",
+     "note": "The man sees the sales only, so the plan, the loan and the bank do not enter his mistake."
+    },
+    {
+     "claim": "Context: later an experienced man watched the books and profits grew",
+     "result": "ok",
+     "source": "https://www.entrepreneur.com/article/197626",
+     "note": "Fred 'Chico' Lager: 'With Lager watching the books, both sales and profits rose steadily.'"
+    }
+   ]
+  },
+  "97f7b99862": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a loss only on those sold for four, each having cost six",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Entrepreneurship.html",
+     "note": "15 - 6 = 9; 8 - 6 = 2; 4 - 6 = -2. No other costs, no returns, by the stem."
+    },
+    {
+     "claim": "Wrong choices: eight and four; all; none",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Entrepreneurship.html",
+     "note": "Eight is above the cost; paying first is not a loss; a sale below cost is one."
+    },
+    {
+     "claim": "Context: getting less than hoped is not a loss",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Profits.html",
+     "note": "Accounting profit and loss, right for the grade."
+    }
+   ]
+  },
+  "c480c2e8e1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the loss is the owner's alone, though he did his work well",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Profits.html",
+     "note": "'When an airline goes broke ... the investors in the airline lose some of their wealth.'"
+    },
+    {
+     "claim": "Wrong choices: nobody's fault; nine good years; shared with the two men",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Residual_claimant",
+     "note": "The men were paid in May; whoever has the last claim bears the shortfall; past profit does not undo this year's loss."
+    },
+    {
+     "claim": "Quotation: \"Half of what we sell is weather,\" owner of a real corn maze in Canada after a cold, wet fall",
+     "result": "ok",
+     "source": "https://globalnews.ca/news/4528680/foul-fall-weather-leads-to-bad-business-for-winnipeg-area-corn-maze/",
+     "note": "Clint Masse, A-Maze-In-Corn, near Winnipeg, October 9, 2018; the words are exact. He spoke of a cool, gloomy fall with rain and snow."
+    }
+   ]
+  },
+  "3d5bbc446e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Dora goes unpaid; the owner is paid after everyone else",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Residual_claimant",
+     "note": "Employees, lenders and the government have the earlier claims; the owner takes what remains."
+    },
+    {
+     "claim": "Context: the law says that the helpers must be paid for the hours they worked",
+     "result": "ok",
+     "source": "https://www.dol.gov/agencies/whd/fact-sheets/70-flsa-furloughs",
+     "note": "Federal law secures at least the minimum wage for every hour, on the regular pay day; state wage laws cover the rest of the agreed pay. True for the grade."
+    },
+    {
+     "claim": "Wrong choices: both helpers; the newer helper; three smaller shares",
+     "result": "ok",
+     "source": "https://www.dol.gov/agencies/whd/fact-sheets/70-flsa-furloughs",
+     "note": "Each helper was promised the same pay; an employer may lower pay only for work still to come."
+    }
+   ]
+  },
+  "d4364968d0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: what is left over in a good year is the owner's",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Profits.html",
+     "note": "'Some profits are a return to those who take risks.'"
+    },
+    {
+     "claim": "Wrong choices: hard work prevents failure; pay turns steady; money put in always comes back",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Profits.html",
+     "note": "Losses are as real as profits; some ventures never return what was put in."
+    },
+    {
+     "claim": "Context: the hope of profit is why people take the risk",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Entrepreneurship.html",
+     "note": "Cantillon's mark of the entrepreneur is bearing the financial risk of the venture."
+    }
+   ]
+  },
+  "87a5339051": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: no business can do without buyers who want what it makes",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": "'The captain is the consumer'; the owner who does not obey him 'suffers losses, he goes bankrupt'."
+    },
+    {
+     "claim": "Moziah Bridges of Memphis began at nine; shop ties cost too much",
+     "result": "ok",
+     "source": "https://www.godaddy.com/resources/spotlight/godaddy-qa-moziah-bridges",
+     "note": "'When I was 9 years old in Memphis'; 'too much for my mom to afford'. (HuffPost adds that he found them 'plain and ugly'.)"
+    },
+    {
+     "claim": "His grandmother, who had sewn for fifty years, taught him",
+     "result": "ok",
+     "source": "https://www.huffpost.com/entry/meet-moziah-bridges-11yea_b_3910921",
+     "note": "'A seamstress for 50 years'; WKNO says that she taught him to sew."
+    },
+    {
+     "claim": "Thirty ties in a few months; people asked where he got them; shops in three states",
+     "result": "ok",
+     "source": "https://www.huffpost.com/entry/meet-moziah-bridges-11yea_b_3910921",
+     "note": "'Within a few months'; 30 bow ties; boutiques in Tennessee, South Carolina and Texas by age 11. The questions people asked: GoDaddy interview."
+    },
+    {
+     "claim": "Quotation: \"It's not for sale\"; his mother said that maybe they should start a business",
+     "result": "ok",
+     "source": "https://www.wknofm.org/news-and-features/2014-07-02/mo-knows-bows",
+     "note": "His own words on the radio, July 2014."
+    },
+    {
+     "claim": "Wrong choices: love of it; a practiced teacher; goods ready to sell",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Entrepreneurship.html",
+     "note": "Each was true of him, and businesses do without each (a barber has no stock)."
+    }
+   ]
+  },
+  "7ad5cd8f3f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the man with his own corn cart is the entrepreneur",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Entrepreneurship.html",
+     "note": "'Someone who organizes, manages, and assumes the risks of a business or enterprise.'"
+    },
+    {
+     "claim": "The word came into English from French",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Entrepreneurship.html",
+     "note": "From the French verb entreprendre, to undertake."
+    },
+    {
+     "claim": "Wrong choices: hired manager; company scientist; star player",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=15",
+     "note": "All three are hired at agreed pay. (Schumpeter's innovator is not a hired inventor either, and the stem states its own meaning.)"
+    },
+    {
+     "claim": "Context: Cantillon, nearly 300 years ago, counted water sellers as entrepreneurs and a general with pay as hired",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=15",
+     "note": "Water Carriers 'live at uncertainty' among the undertakers; 'The General who has his pay' among the hired. Written about 1730, so 296 years ago."
+    }
+   ]
+  },
+  "8adb3632f7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: take away what the lemons and the cups cost",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Profits.html",
+     "note": "Costs come off the takings before there is a profit."
+    },
+    {
+     "claim": "Mikaila Ulmer of Austin was four, wanted a doll, and was told to do more chores or earn the money",
+     "result": "ok",
+     "source": "https://math.scholastic.com/issues/2021-22/050122/lemonade.html",
+     "note": "Exact match; she then sold lemonade at a local children's business fair."
+    },
+    {
+     "claim": "Great-grandmother's recipe, with honey in place of sugar",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mikaila_Ulmer",
+     "note": "A 1940s family recipe with flaxseed; honey instead of sugar. (Scholastic calls the old recipe itself 'honey flaxseed lemonade'; the stem is true either way.)"
+    },
+    {
+     "claim": "A tenth of her profits to groups that help bees",
+     "result": "ok",
+     "source": "https://math.scholastic.com/issues/2021-22/050122/lemonade.html",
+     "note": "'10% of the profits from her lemonade sales.' So the gift is reckoned after the profit, and that wrong choice is wrong."
+    },
+    {
+     "claim": "Wrong choices: the doll; next summer's savings",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Profits.html",
+     "note": "Uses of the profit, not costs of the stand."
+    },
+    {
+     "claim": "Context: enough for the doll; later more than a thousand stores",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mikaila_Ulmer",
+     "note": "'Mikaila soon earned enough money to buy the doll' (Scholastic); over 1,500 stores by February 2020."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 error, 1 uncertain. Error: Snow White's stem has hundreds of artists paid every week for three years to draw it, but drawing began in 1936 and the studio had about 200 people when the work started. Uncertain: the words on the Ben & Jerry's sign differ between sources, so do not quote them. Two pages refused to open (benjerry.com and Merriam-Webster); search extracts and Econlib stood in for them."
+}
