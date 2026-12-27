@@ -1,0 +1,79 @@
+{
+ "unit": "what-taxes-pay-for",
+ "questions": {
+  "de7e08f578": {
+   "verdict": "pass",
+   "why": "The bank is gone and two choices now name a tax; the bar that costs a dollar in Oregon shuts out a tax of the whole country. Candy is taxed in Indiana.",
+   "sources": [
+    "https://secure.in.gov/dor/files/reference/sib29.pdf",
+    "https://taxfoundation.org/2023-sales-taxes/"
+   ]
+  },
+  "55a3bf4d47": {
+   "verdict": "pass",
+   "why": "The house and the parking are both musts now, so the reader must tell a tax from a fine. One answer only.",
+   "sources": [
+    "https://grokipedia.com/page/Tax",
+    "https://taxfoundation.org/blog/how-money-used-federal-and-state-cases-distinguishing-taxes-and-fees/"
+   ]
+  },
+  "e27bb6769b": {
+   "verdict": "pass",
+   "why": "Oil, land, loans, printing and outside help are all shut out, so 'money of its own' is false here, and the context says 'nearly all'.",
+   "sources": [
+    "https://fte.org/teachers/teacher-resources/voluntary-national-content-standards-in-economics/standards-16-20/",
+    "https://www.law.cornell.edu/constitution-conan/article-1/section-10/clause-1"
+   ]
+  },
+  "5b1116265f": {
+   "verdict": "pass",
+   "why": "The interest is told, so 'smaller in the end' is false. The $5.9 million, the 20 years, the vote of May 28, 2019 and the rise in the tax on homes check; the pool was nearly built in September 2020.",
+   "sources": [
+    "https://www.thecantoncitizen.com/?p=56823",
+    "https://www.thecantoncitizen.com/?p=55933",
+    "https://www.thecantoncitizen.com/?p=69898"
+   ]
+  },
+  "df24a3265f": {
+   "verdict": "pass",
+   "why": "One man, no vote for the five, no use for the truck: the item (who decides, and that a no frees nobody) is now really asked. One answer only.",
+   "sources": [
+    "https://revenue.state.mn.us/mndor-pp/16161?type=html",
+    "https://grokipedia.com/page/Tax"
+   ]
+  },
+  "e38900af3b": {
+   "verdict": "pass",
+   "why": "The stem says only that the higher tax never came, and every wrong choice is false: the main property tax went on. Vote, lamps, parks and the last lamp of December 2012 check.",
+   "sources": [
+    "https://westsidepioneer.com/Articles/110509/BudgetCuts.html",
+    "https://westsidepioneer.com/Articles/090309/Budget.html",
+    "https://cpr.org/2012/12/11/last-of-the-darkened-streetlights-in-colorado-springs-illuminated"
+   ]
+  },
+  "849f17ca4d": {
+   "verdict": "pass",
+   "why": "The scene reader's thin spot is open: the stem never says where the city's other money came from, so 'It changed nothing for him' could stand. The Census Bureau's figures for 1909 give New York City $124.6 million from property, business and poll taxes out of $168.0 million of net revenue (74 percent), and $326,960 of tolls on this bridge. So the stem may say that most of the city's money came from taxes. The mended question is 657 of 660 characters.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "so any driver could cross for nothing. That left the city with less money than before, and it still had to paint the bridge and mend it. Suppose that a man lived far across the city, paid his city taxes, had no car and never once crossed the bridge.",
+     "new": "so anyone could cross for nothing. That left the city with less money, and it still had to mend the bridge. Most of the city's money came from taxes. Suppose that a man lived far from the bridge, paid those taxes, had no car and never crossed it."
+    }
+   ],
+   "sources": [
+    "https://fraser.stlouisfed.org/title/financial-statistics-cities-164/financial-statistics-cities-a-population-30-000-1518/fulltext",
+    "https://manhattan.institute/html/testimony-hope-cohen-new-york-city-council-6063.html",
+    "https://nyc.streetsblog.org/2011/07/19/mayor-william-gaynor-owes-new-york-city-31-billion-and-counting"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "so any driver could cross for nothing. That left the city with less money than before, and it still had to paint the bridge and mend it. Suppose that a man lived far across the city, paid his city taxes, had no car and never once crossed the bridge.",
+     "new": "so anyone could cross for nothing. That left the city with less money, and it still had to mend the bridge. Most of the city's money came from taxes. Suppose that a man lived far from the bridge, paid those taxes, had no car and never crossed it."
+    }
+   ],
+   "was": "e56677b8fd"
+  }
+ }
+}

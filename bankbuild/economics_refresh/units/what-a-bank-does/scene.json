@@ -186,5 +186,24 @@
   "left_asking": "Can a thief shop with a card if he does not know the PIN?",
   "verdict": "thin",
   "needs": "Say that a thief who has only the card's number can shop with it by phone or online, with no PIN. The stem says that she types the PIN in when she uses the card, so a reader who has never had one may think that no thief could shop without it, and that is one of the choices. It would help as well to say that a bank can stop a card from its own office."
+ },
+ "93c64d9b3b": {
+  "retell": "A man phones and says that he is from Mrs. Reed's bank. The phone shows the bank's name and he knows her card number. He wants her PIN to stop a thief. The stem tells me that a bank checks who you are from its own files. I am asked what a real bank man would need the PIN for.",
+  "guessed": [
+   "That he is likely to be a thief himself; the 'if he really were' tells me so."
+  ],
+  "could_be": [
+   "Nothing: a bank can stop a card without the PIN, so the man is a cheat."
+  ],
+  "fits": {
+   "Nothing, since no thief can shop without it": "could be, unless the stem says that a thief can shop with the card number alone; it tells me that she types the PIN in when she uses the card, so I may well think that nobody can shop without it",
+   "To be sure that he stops the right card": "no, because he has read out the card number",
+   "To be sure that he is talking to the card's owner": "no, because the bank asks about things in its own files for that",
+   "Nothing, since he could stop the card without it": "could be, and it is the best, though the stem never says that a card can be stopped without the PIN"
+  },
+  "left_asking": "Can a thief shop with a card if he does not know the PIN?",
+  "verdict": "thin",
+  "needs": "Say that a thief who has only the card's number can shop with it by phone or online, with no PIN. The stem says that she types the PIN in when she uses the card, so a reader who has never had one may think that no thief could shop without it, and that is one of the choices. It would help as well to say that a bank can stop a card from its own office.",
+  "mended": "read before a small mend by the re-checker"
  }
 }

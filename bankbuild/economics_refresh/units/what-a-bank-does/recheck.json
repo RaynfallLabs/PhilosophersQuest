@@ -1,0 +1,91 @@
+{
+ "unit": "what-a-bank-does",
+ "questions": {
+  "2f1234e947": {
+   "verdict": "pass",
+   "why": "No problem left. 'Left' has one meaning, so the old double sense of 'earn' is gone; no other income and savings owed back shut out the three wrong choices.",
+   "sources": [
+    "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/banks"
+   ]
+  },
+  "3ed9c08978": {
+   "verdict": "pass",
+   "why": "No problem left. One saver, one sum, one borrower and a plain question; the 1904 bank, the mattress savings, the interest, the loans to rebuild and 'every loan was repaid' (his own later words) all check.",
+   "sources": [
+    "https://grokipedia.com/page/Amadeo_Giannini",
+    "https://en.wikipedia.org/wiki/Amadeo_Giannini",
+    "https://www.americanheritage.com/decent-man-who-built-bank-america",
+    "https://occ.gov/about/who-we-are/history/history-of-the-occ/1866-1913/1866-1913-bank-of-america.html"
+   ]
+  },
+  "a565341395": {
+   "verdict": "pass",
+   "why": "No problem left. The context's false 'good in any shop' is now 'still good money', which the Federal Reserve bears out; the man has his own name.",
+   "sources": [
+    "https://www.federalreserve.gov/faqs/currency_12768.htm",
+    "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/banks"
+   ]
+  },
+  "952c8b939f": {
+   "verdict": "pass",
+   "why": "No problem left. The question asks for the result and not for the rule over again; each wrong choice is false by the stem, and about $30 is left after twelve fees.",
+   "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/why-am-i-being-charged-a-monthly-maintenance-fee-for-my-bank-or-credit-union-account-en-2151/"
+   ]
+  },
+  "93c64d9b3b": {
+   "verdict": "pass",
+   "why": "Sound, and the bank's own way of making sure of a customer now stands in the stem. The scene reader's thin spot was real: 'types in when she uses the card' let a reader think that no thief could shop without the PIN, which is a wrong choice. The mend says that an online shop does not ask for it (checked), and trims two clauses to stay within 660.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "says that he works at her bank",
+     "new": "says he is from her bank"
+    },
+    {
+     "where": "question",
+     "old": "banks do call people about their cards",
+     "new": "banks do call customers"
+    },
+    {
+     "where": "question",
+     "old": "A thief is shopping with it",
+     "new": "A thief is shopping online with it"
+    },
+    {
+     "where": "question",
+     "old": "she types in when she uses the card",
+     "new": "a cash machine asks for, and an online shop does not"
+    }
+   ],
+   "sources": [
+    "https://www.firstmid.com/articles/your-bank-will-never-ask-you-this",
+    "https://en.wikipedia.org/wiki/Credit_card_fraud",
+    "https://billshark.com/blogs/protect-against-card-not-present-fraud"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "says that he works at her bank",
+     "new": "says he is from her bank"
+    },
+    {
+     "where": "question",
+     "old": "banks do call people about their cards",
+     "new": "banks do call customers"
+    },
+    {
+     "where": "question",
+     "old": "A thief is shopping with it",
+     "new": "A thief is shopping online with it"
+    },
+    {
+     "where": "question",
+     "old": "she types in when she uses the card",
+     "new": "a cash machine asks for, and an online shop does not"
+    }
+   ],
+   "was": "80b0818e4e"
+  }
+ }
+}

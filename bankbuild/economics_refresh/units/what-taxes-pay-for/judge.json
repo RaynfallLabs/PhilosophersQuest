@@ -1,0 +1,118 @@
+{
+ "unit": "what-taxes-pay-for",
+ "questions": {
+  "de7e08f578": {
+   "verdict": "ok",
+   "blind_pick": "A tax for the state (right), from 'every shop in Indiana must' and 'may not keep it'. Naming the thing is welcome at this grade, and a dollar that will not buy a one-dollar bar is a scene to remember.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice that names a government or a tax, and nothing in the scene has to do with a bank.",
+     "fix": "Swap the bank for \"A tax that goes to the whole country\", a real belief about where taxes go. The bar with no tax in Oregon shuts it out for a reader who thinks."
+    }
+   ]
+  },
+  "9928fb063e": {
+   "verdict": "ok",
+   "blind_pick": "The mail carrier (right), because people buy stamps. The librarian pulls (late fees), and 'all of them work for the government' leads most children to think that taxes pay all four. It asks what taxes pay for without a list.",
+   "issues": []
+  },
+  "bc0405c09c": {
+   "verdict": "revise",
+   "blind_pick": "Owning a house (right), but only after passing over the parking, which is the one payment that the stem says somebody 'made him pay'.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'What the town asks each year' hides the one thing that makes it a tax. 'Asks' sounds like a request that he could turn down, while the policeman 'made him pay' for the parking. A careful reader who knows that a tax is a must is sent to the fine by the stem's own words. The framing note wants it said that a tax is not a choice.",
+     "fix": "Change one sentence: \"He sent in what the town makes every owner of a house there pay each year.\" Then the house and the parking are both musts, and the reader has to tell a tax from a fine. The gate's root_echo flag (house, own) is cleared: each choice names its own payment."
+    }
+   ]
+  },
+  "d0774c7f55": {
+   "verdict": "revise",
+   "blind_pick": "It cost him money (right), from 'the city still had to paint the bridge'. I had to supply that the tolls had been helping the city to pay.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's thin spot is open. The stem never says that the city was short by the lost tolls, so 'It changed nothing for him' is hard to rule out for a man whose tax bill is not said to have changed, and 'It saved him money' fits if the toll takers cost as much as they gathered.",
+     "fix": "Stem: \"New York City owned the Brooklyn Bridge, and in 1910 a driver paid the city a toll of ten cents to take a car across. The tolls brought in more than it cost to collect them. The mayor ended them in 1911, so any driver could cross for nothing. The city still had to paint the bridge and mend it. Suppose that a man lives far across the city, pays his city taxes, has no car and never once crosses that bridge. What did the end of the tolls do to him?\" Key: \"It cost him money, since the toll money was gone\". Wrong: \"It changed nothing for him, since he never crossed\"; \"It changed nothing for him, since the bridge was now free\"; \"It saved him money, since no toll takers had to be paid\". (659 of 660 characters.) The new line about the tolls needs a source line: the fact-check found about $7,541 of tolls on this bridge in one week of June 1911, and the mayor wanted a new tax to replace what was lost. If the cost of collecting cannot be sourced, write 'The city was left with less money than before' in its place."
+    }
+   ]
+  },
+  "844a89b282": {
+   "verdict": "ok",
+   "blind_pick": "Lowered, a family could wait (right), after a pull toward 'Raised it', which is the kinder guess. The idea is needed: a fee is left to each family and a tax is not. A true story that a kid would retell. The root_echo flag (fire) is cleared: the stem had to speak of fires.",
+   "issues": []
+  },
+  "d3b0d0924d": {
+   "verdict": "ok",
+   "blind_pick": "A family that pays nothing gets it anyway (right). 'Will leave less of it for the rest' is what is true of bread, and it pulls. Well built.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A family will not be able to see what it is buying' is near a joke, for a lamp.",
+     "fix": "\"A family will not know if the light is good until it has paid\", which is just as true of a loaf, so it is no difference between the two."
+    }
+   ]
+  },
+  "2e70b4fa4c": {
+   "verdict": "revise",
+   "blind_pick": "The people of all the towns (right). 'Out of money of its own' is what most children think, and it is the belief that the question is there to mend.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'The state, out of money of its own' is true, or partly true, of some real states: oil and land pay for schools in Texas and Alaska, and a boy from either may know it. The stem shuts out loans, printing, outside help and charges, and not this. The fact-check marks the context for the same thing: 'can spend only what it takes in taxes or fees, or what it borrows' goes further than the facts.",
+     "fix": "Stem: \"A state has a hundred towns, all of about the same size and none much richer than the rest. Each of them needs a new school. The state tells every town, \"We will pay for yours, and you will owe us nothing.\" It is not borrowing the money, it has no oil or land to sell, and the law does not let a state print any. Nobody outside the state is helping, and no pupil will be charged. Each mayor tells his town that its school is a gift, and that others are paying for it. Who is paying for the schools?\" Key: \"The people of all those towns together\". Wrong: \"The state, out of money of its own\"; \"Nobody, since every school is a gift\"; \"The people of a few of those towns\". (640 of 660 characters.) Context: \"A government gets nearly all that it spends from taxes and fees, or it borrows.\""
+    }
+   ]
+  },
+  "41ff8b8f2a": {
+   "verdict": "ok",
+   "blind_pick": "It moved the tax to later years (right). 'It took the place of the tax' is what the boy says and what most would. The root_echo flag (years) is mild: '20 years' must stand, and the step from the loan to the tax is still the reader's.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'It made the tax smaller in the end' is false only because lenders are paid interest, and the stem does not say that they are.",
+     "fix": "\"...borrow $5.9 million for a new pool and pay it back with interest, a part at a time, over 20 years.\" (602 characters in all.)"
+    }
+   ]
+  },
+  "a2e7fbf26f": {
+   "verdict": "revise",
+   "blind_pick": "Both (right), at once, from two clauses: the tax is on 'every house', and 'these two each own a house'. No idea about taxes or voting was needed.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer is plain logic. 'Raise the tax on every house' shuts out all three wrong choices, as the scene reader and the writer's own table both show, so the core item (who decides, and that a no does not free a man) is never tested.",
+     "fix": "Stem: \"The voters of Elmford choose five people to run their town, and those five set its taxes. The old fire truck keeps breaking down. Three of the five vote to buy a new one, and two vote no. To pay for it, the three raise the tax on all houses and land there. Mr. Boyd is not one of the five, and he had told them that the old truck could be mended. All that he owns in Elmford is a bare field, with nothing on it that could burn. His part of the new tax is $60 a year. Does he have to pay it?\" Key: \"Yes, since the voters chose the five to decide\". Wrong: \"Yes, but only if the truck comes to help him\"; \"No, since a fire truck is of no use to him\"; \"No, since he never agreed to the tax\". (658 of 660 characters.) One man, who does not want the thing, will not use it and did not agree. The yes and the no are split, and the reasons carry the idea: 'only if the truck comes to help him' takes a tax for a fee."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Two people compared, and the reader must keep straight who voted, who only spoke and who owns what.",
+     "fix": "Cured by the rewrite above."
+    }
+   ]
+  },
+  "7ebb7bafcf": {
+   "verdict": "revise",
+   "blind_pick": "They kept the money (right), from 'voted no'. 'They paid a smaller tax' was next.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The fact-check found that the tax did not stay as it was. A separate property tax of 0.665 mills ended on December 31, 2009, so in 2010 the families did pay the city less than the year before. The stem is wrong, and 'They paid a smaller tax than they had the year before' is a second right answer. 'They paid less for the power in their own homes' cannot be shown false either.",
+     "fix": "Stem: \"Colorado Springs was short of money, so in 2009 it asked its voters for a higher tax on houses and other property. Without it, the city said, there would be cuts. Most of them voted no, so the higher tax never came. In 2010 the city turned off thousands of its street lamps and cut back the water for the grass in its parks. \"The families here gave up their lamps,\" says a visitor, \"and got nothing in return.\" What has he missed?\" Key: \"They kept the money that the new tax would have taken\". Wrong: \"They were given the money that the city saved on lamps\"; \"They no longer had to pay any tax on their houses\"; \"The city could now spend the lamp money on its parks\". (638 of 660 characters.) All three wrong choices now say what the families got in return, and each is false."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every item of THE CORE is asked: what a tax is (Mr. Gray), what it pays for (the four workers), that a government has no money but the people's (the hundred towns) or what it borrows (Canton), the sales tax at the counter, who decides (Elmford), a toll beside a tax (the bridge), a fee beside a tax (Mr. Cranick), what cannot be sold one at a time (the lamp), and money spent only once (Colorado Springs). Elmford asks its item in name only until it is rebuilt. The stance is right: a tax is a must, what it buys is real, and nothing says too high or too low. Three questions turn on 'it looks free, and the people pay' (the bridge, the schools, the pool). Each has its own idea (tolls, the state's own money, a loan), so they may stand, but a fourth would be one too many. Two rest on people who wait for others to pay (the $75 and the lamp), a real danger seen from two sides; keep both. The fact-check's error in Colorado Springs must be mended in the stem and the choices together. No lane or overlap breach found. The key stands first in each fix here: mix the order."
+}

@@ -1,0 +1,64 @@
+{
+ "unit": "borrowing-and-paying-back",
+ "questions": {
+  "2433730b44": {
+   "verdict": "pass",
+   "why": "Context change only, and right: 'Another is' no longer says that there are just two reasons for interest.",
+   "sources": [
+    "https://www.econlib.org/library/Enc/InterestRates.html"
+   ]
+  },
+  "17ba2869ce": {
+   "verdict": "pass",
+   "why": "No problem left. 'Most of them were willing to take half' fits the record: one creditor, the printers Russell & Son, held out. The law did not make Twain pay more, and the last payments came by the end of January 1898.",
+   "sources": [
+    "https://grokipedia.com/page/Mark_Twain",
+    "https://en.wikipedia.org/wiki/Mark_Twain",
+    "https://www.mackinac.org/3098",
+    "https://twainsgeography.com/node/20645",
+    "https://authorama.com/boys-life-of-mark-twain-53.html"
+   ]
+  },
+  "da69fefeba": {
+   "verdict": "pass",
+   "why": "No problem left. The mower is paid for either way, so only the $160 is extra; $2,000 is a true price for a new riding mower.",
+   "sources": [
+    "https://www.slashgear.com/2202478/most-affordable-riding-lawn-mowers-2026-so-far/"
+   ]
+  },
+  "c5b171cfa4": {
+   "verdict": "pass",
+   "why": "No problem left. $11 to Hannah, $12 to Ivy, $13 to June: the debt moved and grew, and each half of the answer can be wrong by itself.",
+   "sources": [
+    "worked out by hand from the stem"
+   ]
+  },
+  "13f096826e": {
+   "verdict": "pass",
+   "why": "Facts check, and all four choices are live. One hole, made by the context: James Short gave the horse and tools back, so a second lender could have had them sold again and got 'as much as the first man got'. The mend makes that choice speak of each man, which is false with or without Short, since Lincoln owned little else.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "As much as the first man got, by the same law",
+     "new": "As much for each as the first man got"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/files/57555/57555-h/57555-h.htm",
+    "https://www.mrlincolnandfriends.org/the-boys/james-short/index.html",
+    "https://abrahamlincolnonline.org/lincoln/news/property.htm",
+    "https://papersofabrahamlincoln.org/organizations/LI25459",
+    "https://papersofabrahamlincoln.org/documents/D233927",
+    "https://www.nps.gov/liho/learn/historyculture/newsalem.htm"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "As much as the first man got, by the same law",
+     "new": "As much for each as the first man got"
+    }
+   ],
+   "was": "13f096826e"
+  }
+ }
+}

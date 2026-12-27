@@ -1,0 +1,446 @@
+{
+ "unit": "cash-cards-and-checks",
+ "questions": {
+  "1405a88acf": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: cash and the debit card are the two that have taken the $3 by that night",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Debit_card",
+     "note": "On approval the card's bank 'immediately reserves or deducts the transaction amount' from the balance, so Cara's count is $3 lower that night. Cash has left Ann's hand."
+    },
+    {
+     "claim": "Wrong: the check (either choice with it)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cheque",
+     "note": "A check is an order to the bank; nothing leaves Ben's account until it is brought in, next week by the stem."
+    },
+    {
+     "claim": "Wrong: the credit card (either choice with it)",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-checking-account-en-433/",
+     "note": "'When you use a credit card, you're borrowing money, and you must repay it on the payment due date.'"
+    },
+    {
+     "claim": "Context: 'Drew has not paid yet: his bank has paid the shop for him'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Credit_card",
+     "note": "As of that night this is most likely not so yet: the card's bank sends the money 'typically within 1-2 business days', and question 10 of this unit itself has the bank pay 'the next day'. Fix: 'his bank pays the shop for him'."
+    }
+   ]
+  },
+  "f39f1b7323": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two bags fell from an armored truck on a New Jersey highway in December 2018 and broke open",
+     "result": "ok",
+     "source": "https://www.inquirer.com/news/new-jersey/over-k-spilled-armored-truck-k-still-missing-20181214.html",
+     "note": "Thursday, December 13, 2018, Route 3, East Rutherford; the bags burst open on the road."
+    },
+    {
+     "claim": "About half a million dollars",
+     "result": "ok",
+     "source": "https://www.inquirer.com/news/new-jersey/over-k-spilled-armored-truck-k-still-missing-20181214.html",
+     "note": "Bags of $140,000 and $370,000: $510,000."
+    },
+    {
+     "claim": "Drivers stopped and grabbed bills",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/news/us-news/armored-truck-spills-cash-n-j-highway-drivers-rush-grab-n947456",
+     "note": "Several drivers got out of their cars to grab cash; two crashes followed."
+    },
+    {
+     "claim": "Nearly $300,000 still missing the next day",
+     "result": "ok",
+     "source": "https://www.inquirer.com/news/new-jersey/over-k-spilled-armored-truck-k-still-missing-20181214.html",
+     "note": "About $294,000 on Friday, December 14 (510,000 less about 205,000 and 11,000). More came back later: $188,955 missing some days after (NBC n949456). The stem says 'the next day', so it stands."
+    },
+    {
+     "claim": "Key: nothing, since each check names who is to be paid",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/ucc/3/3-109",
+     "note": "A check to an identified payee is payable to that payee; only one made to bearer or to 'cash', or with no payee, is good for its holder. These were written to pay a store."
+    },
+    {
+     "claim": "Wrong: a signed check is as good as cash",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/ucc/3/3-109",
+     "note": "False for a check with a named payee. (A forger may cheat with a stolen check, but he has no right to its money.)"
+    },
+    {
+     "claim": "Wrong: good only at that grocery store",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cheque",
+     "note": "A check is an order to a bank, not a store coupon."
+    },
+    {
+     "claim": "Wrong: the store had its money already",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cheque",
+     "note": "The checks were still on the way to the bank."
+    },
+    {
+     "claim": "Context: the bank is not to pay it to a stranger; lost cash is usually gone",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/ucc/4/4-401",
+     "note": "A bank may charge the account only for an item that is 'properly payable'; New York courts hold that a check paid on the payee's forged endorsement is not (seen in a search result)."
+    }
+   ]
+  },
+  "a264c0c831": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Shepherd-Barron thought up a cash machine; a London bank opened it in 1967",
+     "result": "ok",
+     "source": "https://home.barclays/news/2017/06/from-the-archives-the-atm-is-50",
+     "note": "Barclays, Enfield, north London, June 27, 1967. Others (Goodfellow) have a rival claim to the invention; the stem rightly says 'a cash machine', not 'the first'."
+    },
+    {
+     "claim": "Special paper checks and a secret number; ten pounds at most",
+     "result": "ok",
+     "source": "https://home.barclays/news/2017/06/from-the-archives-the-atm-is-50",
+     "note": "Checks marked with carbon 14, then the PIN; 'up to the value of £10'. (Small point: only approved customers were given them, by the Irish Times; 'gave its customers' would be safer than 'gave each customer'.)"
+    },
+    {
+     "claim": "He wanted six figures; his wife could remember only four",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Shepherd-Barron",
+     "note": "Also Barclays and ATM Marketplace, in his own words. Whether the 1967 machine itself used four or six is disputed (Barclays' archivist: 'we think it was four'); the stem does not say, which is right."
+    },
+    {
+     "claim": "Supposition: 'Suppose that the bank had printed each customer's number on his checks'",
+     "result": "uncertain",
+     "source": "https://www.ianvisits.co.uk/articles/worlds-first-cash-machine-bank-bulding-gets-heritage-protection-61884/",
+     "note": "It reads as if the number was not on the checks. It was, in a code: the voucher 'was punched with dots corresponding to the customer's four-digit PIN', which is how a machine with no line to the bank could check it (the article follows Historic England's listing notice, whose own page refused the fetch). What the stem means, a number that anyone can read, still holds. Fix: 'had printed each customer's number in plain figures on his checks'."
+    },
+    {
+     "claim": "Key: anyone who found a check could have used it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Personal_identification_number",
+     "note": "The PIN works by joining a thing that is held to a secret that is known. With the number readable on the check, the finder has both."
+    },
+    {
+     "claim": "Wrong: two customers could have had the same number",
+     "result": "ok",
+     "source": "https://home.barclays/news/2017/06/from-the-archives-the-atm-is-50",
+     "note": "Possible with any short number whether printed or not, so it is not what the printing would have caused."
+    },
+    {
+     "claim": "Wrong: too much for a check",
+     "result": "ok",
+     "source": "https://home.barclays/news/2017/06/from-the-archives-the-atm-is-50",
+     "note": "The machine's limit was ten pounds."
+    },
+    {
+     "claim": "Wrong: paid from the wrong account",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/business/personal-finance/the-atm-is-50-years-old-happy-birthday-friend-1.3135275",
+     "note": "The voucher was processed as a check on the customer's account; printing the number does not change whose check it is."
+    },
+    {
+     "claim": "Context: a birthday makes a poor PIN, since it is on the driver's license",
+     "result": "ok",
+     "source": "https://www.schneier.com/blog/archives/2012/02/1234_and_birthd.html",
+     "note": "Bonneau, Preibusch and Anderson: nearly all users carry their birth date; 'never use one's date of birth as a PIN'."
+    }
+   ]
+  },
+  "e47cace944": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Maria knocked out the power and nearly all the phones in Puerto Rico, September 2017",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hurricane_Maria",
+     "note": "Landfall September 20; the whole grid destroyed; 95 percent of cell networks down."
+    },
+    {
+     "claim": "Some food stores opened with generators",
+     "result": "ok",
+     "source": "https://6abc.com/post/puerto-rico-emerges-from-storm;-water-and-some-food-scarce/2457332/",
+     "note": "Econo reopened about 80 percent of its 63 stores, with hours set by the diesel supply."
+    },
+    {
+     "claim": "The stores took only cash, though no law told them to",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/puerto-rico-hurricane-maria-new-shortage-cash",
+     "note": "'The businesses are insisting on cash, even though that is technically illegal.'"
+    },
+    {
+     "claim": "The shoppers' money in the bank was still there",
+     "result": "ok",
+     "source": "https://www.yahoo.com/news/cash-demand-soars-puerto-rico-hurricane-hit-atms-064148136--sector.html",
+     "note": "People 'could not access paychecks directly deposited into their bank accounts'."
+    },
+    {
+     "claim": "Key: the machine could not reach the card's bank",
+     "result": "ok",
+     "source": "https://stripe.com/resources/more/card-authorization-explained",
+     "note": "The request goes from the store through the network to the card's bank and back. CBS ties the failure to the 'near total loss of telecommunications'."
+    },
+    {
+     "claim": "Wrong: no electricity; a government order; the card lost its money",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/puerto-rico-hurricane-maria-new-shortage-cash",
+     "note": "The first is ruled out by the supposition, the second by the record, and the third because the money is in the account, not on the card."
+    },
+    {
+     "claim": "Context: each time a card is used the machine asks the bank, and the answer comes in seconds",
+     "result": "ok",
+     "source": "https://stripe.com/resources/more/card-authorization-explained",
+     "note": "True as the ordinary rule. Some sellers can take a card offline at their own risk and ask later (Square's offline mode); 'Each time' is a fair simplification here, and 'As a rule' would be exact."
+    },
+    {
+     "claim": "Context: planes carried more than $670 million in bills in two weeks",
+     "result": "ok",
+     "source": "https://www.frbatlanta.org/economy-matters/annual-report/2017/a-critical-mission",
+     "note": "Atlanta Fed, Miami Branch: 'more than $670 million in currency to the island in the two weeks after Hurricane Maria made landfall'; charter planes on September 26 and 27, then commercial flights. Read in two search results: the page itself has moved and gives 404."
+    },
+    {
+     "claim": "Context: careful families keep a little cash at home",
+     "result": "ok",
+     "source": "https://www.ready.gov/financial-preparedness",
+     "note": "'Keep a small amount of cash at home in a safe place.'"
+    }
+   ]
+  },
+  "d41fc54307": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: her own count, since the bank has not seen the check yet",
+     "result": "ok",
+     "source": "https://dummies.com/article/how-to-balance-a-checkbook-187228",
+     "note": "The bank's or machine's figure 'will not give you an accurate number if you have any outstanding checks'. 100 - 70 = 30."
+    },
+    {
+     "claim": "Wrong: the bank's counts all that comes and goes",
+     "result": "ok",
+     "source": "https://dummies.com/article/how-to-balance-a-checkbook-187228",
+     "note": "It cannot count a check that has not come in."
+    },
+    {
+     "claim": "Wrong: the $70 is hers until the check comes in",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/ucc/4/4-402",
+     "note": "It is still in the account, but the check is paid from what is there when it arrives, so it is not safe to spend."
+    },
+    {
+     "claim": "Wrong: the bank may have added wrong",
+     "result": "ok",
+     "source": "https://dummies.com/article/how-to-balance-a-checkbook-187228",
+     "note": "The stem says that nobody made a mistake."
+    },
+    {
+     "claim": "Context: 'if she has spent it on a coat the check will come back unpaid'",
+     "result": "error",
+     "source": "https://www.helpwithmybank.gov/help-topics/bank-accounts/nsf-fees-overdraft-protection/overdraft-protection-programs/overdraft-check.html",
+     "note": "Not certain. A bank 'can either return the check unpaid or they can pay the check', letting the account run below zero, by its agreement with the customer (UCC 4-402(a) says the same). Question 7 has to state its bank's rule for this very reason. Fix: 'the check may come back unpaid'."
+    }
+   ]
+  },
+  "a92524cdac": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the $20 only, since whoever finds a bill can spend it",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards",
+     "note": "Reported before any unauthorized charge, the card's owner can lose $0."
+    },
+    {
+     "claim": "A lost card can be stopped and a new one mailed",
+     "result": "ok",
+     "source": "https://www.chase.com/personal/banking/education/basics/lost-debit-card-steps-to-take",
+     "note": "'Locking the debit card will deny purchases made with the card'; a new card comes in 3 to 5 business days."
+    },
+    {
+     "claim": "Wrong: the $300 was on the old card; both were in the purse",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-checking-account-en-433/",
+     "note": "A debit card spends 'money you have in your bank or credit union account'; the card holds none."
+    },
+    {
+     "claim": "Wrong: a bank pays back what is lost with its card",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.6",
+     "note": "The rule covers unauthorized transfers from the account, not a bill in a purse."
+    },
+    {
+     "claim": "Context: by law, reported before use, she loses nothing from the account",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.6",
+     "note": "The lesser of $50 or 'the amount of unauthorized transfers that occur before notice': here none, so $0."
+    }
+   ]
+  },
+  "d3e20ab685": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: nothing, since too little is left",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/ucc/4/4-402",
+     "note": "60 - 40 = 20, less than 50. A bank may refuse an item that would overdraw the account unless it has agreed to pay it; the stem says that this one never lends and pays all or none."
+    },
+    {
+     "claim": "Wrong: enough on the day he wrote it",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/ucc/4/4-402",
+     "note": "4-402(c): the balance is judged between the time that the bank receives the item and the time that it returns it."
+    },
+    {
+     "claim": "Wrong: $20; the bank makes up the rest",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/ucc/4/4-402",
+     "note": "Both ruled out by this bank's rule in the stem."
+    },
+    {
+     "claim": "Context: Dan still owes the shop",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/ucc/3/3-310",
+     "note": "3-310(b): the debt is only suspended until the check is dishonored; then it can be enforced again."
+    },
+    {
+     "claim": "Context: banks often charge a fee for a check that bounces",
+     "result": "ok",
+     "source": "https://www.bankrate.com/banking/checking/checking-account-survey/",
+     "note": "Still true, though less than it was: 61 percent of accounts charged such a fee in Bankrate's 2025 study, a record low, and most of the largest banks have dropped it. 'Often' stands; 'always' or 'will' would not."
+    }
+   ]
+  },
+  "726a0b1d95": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: no, since Leo gave Max the card and the number",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1005",
+     "note": "Regulation E, comment 2(m)-2: when a person given the card and authority goes beyond it, 'the consumer is fully liable for the transfers' until he tells the bank that this person may no longer use it. 80 - 20 = 60."
+    },
+    {
+     "claim": "Stem: when a thief uses a stolen card and the owner reports it at once, 'the law makes the bank pay back most or all of the money'",
+     "result": "error",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.6",
+     "note": "False for a small sum, and false for this one. Reported within two business days, the owner bears the lesser of $50 or the amount taken: had a thief taken $60, the law would make the bank give back only $10. (Many banks and card networks promise more, but that is not the law.) Fix, both together: raise the sum (Max takes out $220 and spends $200, and the question asks about Leo's $200, where the law would leave a robbed owner at most $50 short), and say 'the law makes the bank pay back all but a small part at most'."
+    },
+    {
+     "claim": "Wrong: yes, since Max took more than Leo had allowed",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1005",
+     "note": "The very case that comment 2(m)-2 decides the other way."
+    },
+    {
+     "claim": "Wrong: yes, since the card and number belong to Leo",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/",
+     "note": "A transfer by a person 'who was furnished the access device' by the consumer is not unauthorized. Max did not get the card by fraud or robbery, which would change it."
+    },
+    {
+     "claim": "Wrong: no, since cash from a machine cannot be traced",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1005",
+     "note": "A false reason: stolen withdrawals from a machine are covered."
+    },
+    {
+     "claim": "Context: by law the bank need not pay; 'Leo can only ask Max for his money'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1005",
+     "note": "The first half is right. 'Only ask' is a little strong, since he could also take Max to court; 'Leo must get his money back from Max' would be exact."
+    }
+   ]
+  },
+  "f95fdfccee": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Students in Copenhagen, 2013, each handed the same bill; one group paid with it and 'the other group' by debit card",
+     "result": "error",
+     "source": "https://research-api.cbs.dk/ws/files/45532821/jonas_hedman_do_consumers_pay_more_using_debit_cards_than_cash_postprint.pdf",
+     "note": "There were THREE groups, not two. Cash: a 100-kroner bill, kept on the desk, pay in cash. Card/cash: the same bill, put in the pocket, pay by debit card. Card/account: no bill at all, the 100 kroner sent by PayPal, pay by debit card. So not all the students were handed a bill, and 'The card group' hides that the second card group bid no more than the cash group (p = 0.923). Fix the stem: 'In a study in 2013, two groups of students in Copenhagen, Denmark, were each handed the same paper bill', then 'One group ... The other group ...' is true of those two. Fix the context: 'These two groups had the same money to spend'. The facts sheet (F31) already knows of the third group."
+    },
+    {
+     "claim": "They wrote bids up to the bill's worth, and some did buy",
+     "result": "ok",
+     "source": "https://research-api.cbs.dk/ws/files/45532821/jonas_hedman_do_consumers_pay_more_using_debit_cards_than_cash_postprint.pdf",
+     "note": "Becker-DeGroot-Marschak bids, 100 kroner at most per item; 'For each item, A, B, and C, there will be one buyer.'"
+    },
+    {
+     "claim": "The card group offered about half as much again for the black coffee pass",
+     "result": "ok",
+     "source": "https://research-api.cbs.dk/ws/files/45532821/jonas_hedman_do_consumers_pay_more_using_debit_cards_than_cash_postprint.pdf",
+     "note": "52 percent more than the cash group (p = 0.023)."
+    },
+    {
+     "claim": "Key: the reason that the authors gave, they hardly felt the money going",
+     "result": "ok",
+     "source": "https://research-api.cbs.dk/ws/files/45532821/jonas_hedman_do_consumers_pay_more_using_debit_cards_than_cash_postprint.pdf",
+     "note": "'The less transparent the payment is (the less the payer feels the outflow of money), the less painful it is to pay'; they conclude that the transparency of the payment method affects willingness to pay."
+    },
+    {
+     "claim": "Wrong: more money to spend",
+     "result": "ok",
+     "source": "https://research-api.cbs.dk/ws/files/45532821/jonas_hedman_do_consumers_pay_more_using_debit_cards_than_cash_postprint.pdf",
+     "note": "Both of these groups held 100 kroner and bids stopped at 100; the authors say that the effect 'is not solely due to cash-on-hand constraints'."
+    },
+    {
+     "claim": "Wrong: could pay later; the bank would pay",
+     "result": "ok",
+     "source": "https://research-api.cbs.dk/ws/files/45532821/jonas_hedman_do_consumers_pay_more_using_debit_cards_than_cash_postprint.pdf",
+     "note": "Debit payments are 'also immediate' and came from the students' own accounts."
+    }
+   ]
+  },
+  "fe3d9646a8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: $60, since the bank has already paid the store",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/i-want-to-close-my-credit-card-account-what-should-i-do-en-84/",
+     "note": "'If you still have a balance when you close your account, you are required to pay off any balance on schedule.'"
+    },
+    {
+     "claim": "The next day the bank pays the store",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Credit_card",
+     "note": "'Typically within 1-2 business days.'"
+    },
+    {
+     "claim": "Any customer may give up the card, even with a balance",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/i-want-to-close-my-credit-card-account-what-should-i-do-en-84/",
+     "note": "By a call to the company and a written notice."
+    },
+    {
+     "claim": "Wrong: nothing, since he gave the card back",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/i-want-to-close-my-credit-card-account-what-should-i-do-en-84/",
+     "note": "The balance outlives the account."
+    },
+    {
+     "claim": "Wrong: more than $60, since he quit before the bill came",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1026.52",
+     "note": "Regulation Z, 1026.52(b)(2)(i)(B)(3): no fee may be charged for 'The closure or termination of an account'. No interest is due before the first bill if he pays it in full."
+    },
+    {
+     "claim": "Wrong: nothing, since the store was paid and he has no shoes",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-checking-account-en-433/",
+     "note": "The bank lent the money; what became of the shoes does not touch the loan, and the stem rules out cover for lost goods."
+    },
+    {
+     "claim": "Context: giving up the card does not give the money back; the bill still comes",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/i-want-to-close-my-credit-card-account-what-should-i-do-en-84/",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong. The three errors are in a context (Ruth), a stem's line on the law (Leo) and a stem's count of the groups (Copenhagen). Limits of this check: the Copenhagen paper is a PDF that WebFetch could not decode, so it was read with WebFetch through a text rendering of the same open-access file (r.jina.ai); the Atlanta Fed page behind the $670 million and Historic England's page on the Enfield machine were read only in search results or in an article that follows them."
+}
