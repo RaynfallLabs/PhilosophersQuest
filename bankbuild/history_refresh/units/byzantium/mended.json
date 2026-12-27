@@ -1,0 +1,38 @@
+{
+ "e5a23efcda": {
+  "first": {
+   "question": "Messengers brought a letter from the pope to Constantinople in 968. It was meant for Nikephoros, the emperor there, and it called him \"emperor of the Greeks\". His officials were so angry that they threw the messengers into prison. What did Nikephoros, like the emperors before him, call himself?",
+   "answer": "Emperor of the Romans",
+   "choices": [
+    "Emperor of the Byzantines",
+    "Emperor of the Christians",
+    "Emperor of the Romans",
+    "Emperor of the East"
+   ],
+   "context": "The empire was the eastern half of the old Roman Empire, and its people never stopped calling themselves Romans, though they spoke Greek. Liutprand, a bishop who was in the city as the envoy of Otto, a German king, tells that the letter gave the Roman title to Otto instead. Scholars began to call the empire Byzantine in the 1500s, about a century after it fell."
+  },
+  "first_hash": "c080c5da30",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c080c5da30",
+    "was": {
+     "question": "Messengers brought a letter from the pope to Constantinople in 968. It was meant for Nikephoros, the emperor there, and it called him \"emperor of the Greeks\". His officials were so angry that they threw the messengers into prison. What did Nikephoros, like the emperors before him, call himself?",
+     "answer": "Emperor of the Romans",
+     "choices": [
+      "Emperor of the Byzantines",
+      "Emperor of the Christians",
+      "Emperor of the Romans",
+      "Emperor of the East"
+     ],
+     "context": "The empire was the eastern half of the old Roman Empire, and its people never stopped calling themselves Romans, though they spoke Greek. Liutprand, a bishop who was in the city as the envoy of Otto, a German king, tells that the letter gave the Roman title to Otto instead. Scholars began to call the empire Byzantine in the 1500s, about a century after it fell."
+    },
+    "why": "The stem never said which empire this was or why 'Greeks' was an insult. It now places it as the surviving half of an older empire whose people held that it had never ended, and says that the pope gave the title to Otto."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place the empire: the eastern half of an old empire whose western half had fallen five hundred years before. Then 'Greeks' is plainly an insult and the answer explains itself."
+  }
+ }
+}

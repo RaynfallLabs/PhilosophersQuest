@@ -1,27 +1,4 @@
 {
- "c080c5da30": {
-  "retell": "The pope writes to the emperor in Constantinople and calls him emperor of the Greeks. That is an insult, so the messengers are jailed. What title did he use?",
-  "guessed": [
-   "which empire this was: neither Byzantine nor Roman is said",
-   "why 'Greeks' was an insult"
-  ],
-  "could_be": [
-   "emperor of the Romans",
-   "emperor of the world",
-   "emperor of the Christians",
-   "emperor of the Byzantines"
-  ],
-  "fits": {
-   "Emperor of the Byzantines": "no, because that name was made up later; this is the usual trap and fair",
-   "Emperor of the Christians": "could be by the stem; I must know the real title",
-   "Emperor of the Romans": "could be: theirs was the Roman Empire that had never ended",
-   "Emperor of the East": "could be by the stem; I must know that they never called themselves half an empire"
-  },
-  "left_asking": "Why would an emperor in Constantinople call himself Roman?",
-  "verdict": "thin",
-  "needs": "Place the empire: the eastern half of an old empire whose western half had fallen five hundred years before. Then 'Greeks' is plainly an insult and the answer explains itself.",
-  "batch": "scene_check"
- },
  "1efd986531": {
   "retell": "Chariot fans riot in Constantinople, burn it and crown a rival; the emperor Justinian is ready to flee by ship until one person in the palace shames him into staying.",
   "guessed": [
@@ -148,5 +125,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r1_b14"
+ },
+ "e5a23efcda": {
+  "retell": "The emperor in Constantinople ruled what was left of the old Roman Empire. The pope's letter gave his title to a German king and called him only emperor of the Greeks, and his officials were furious.",
+  "guessed": [
+   "That the much older empire, whose west fell about 470, was Rome"
+  ],
+  "could_be": [
+   "Emperor of the Romans",
+   "Caesar",
+   "Emperor of the East"
+  ],
+  "fits": {
+   "Emperor of the Byzantines": "no, because that is a later name and not that of the old empire",
+   "Emperor of the East": "no, because it would make no sense to give it to a German king, and he claimed the whole old empire",
+   "Emperor of the Christians": "no, because the quarrel is over the old empire and not the faith",
+   "Emperor of the Romans": "yes: the old empire whose west fell in the 400s was Rome"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
  }
 }

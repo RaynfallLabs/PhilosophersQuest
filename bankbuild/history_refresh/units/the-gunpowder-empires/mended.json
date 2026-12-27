@@ -1,0 +1,74 @@
+{
+ "54106b80f8": {
+  "first": {
+   "question": "Orban, a gunmaker from Hungary, cast a bronze cannon about 27 feet long for the Ottoman sultan Mehmed II. It threw stone balls of 600 pounds or more at the walls of Constantinople in 1453. Mehmed's army broke in on May 29, and the last of the old Roman Empire was gone. But Orban had offered his skill to another ruler first, and that ruler could not pay him. Who was it?",
+   "answer": "The Byzantine emperor",
+   "choices": [
+    "The king of Hungary",
+    "The Holy Roman emperor",
+    "The doge of Venice",
+    "The Byzantine emperor"
+   ],
+   "context": "Constantine XI, the Byzantine emperor, ruled inside those very walls, and he died the day they fell. Mehmed had promised his soldiers three days of plunder. They killed thousands of people and carried off about 30,000 more to sell as slaves. Mehmed made the city his capital and called himself Caesar of Rome."
+  },
+  "first_hash": "11e06af713",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "11e06af713",
+    "was": {
+     "question": "Orban, a gunmaker from Hungary, cast a bronze cannon about 27 feet long for the Ottoman sultan Mehmed II. It threw stone balls of 600 pounds or more at the walls of Constantinople in 1453. Mehmed's army broke in on May 29, and the last of the old Roman Empire was gone. But Orban had offered his skill to another ruler first, and that ruler could not pay him. Who was it?",
+     "answer": "The Byzantine emperor",
+     "choices": [
+      "The king of Hungary",
+      "The Holy Roman emperor",
+      "The doge of Venice",
+      "The Byzantine emperor"
+     ],
+     "context": "Constantine XI, the Byzantine emperor, ruled inside those very walls, and he died the day they fell. Mehmed had promised his soldiers three days of plunder. They killed thousands of people and carried off about 30,000 more to sell as slaves. Mehmed made the city his capital and called himself Caesar of Rome."
+    },
+    "why": "Orban was from Hungary, so his own king came to mind first and nothing ruled him out. One sentence now says how poor and small the first ruler's lands were; the king of France replaces the doge, whose lands were also one city's."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how poor that ruler was, or that his own walls were later broken by the gun. Orban is from Hungary, so his own king is the first ruler that a reader thinks of, and nothing in the stem rules him out."
+  }
+ },
+ "9882dcb67d": {
+  "first": {
+   "question": "Suleiman ruled the Ottoman Empire for forty-six years, longer than any other sultan. He took Belgrade and Baghdad, destroyed the army of Hungary and marched as far as Vienna. Europeans, struck by the splendor of his court, called him \"the Magnificent\". The Turks call him by another name. What is it?",
+   "answer": "The Lawgiver",
+   "choices": [
+    "The Conqueror",
+    "The Grim",
+    "The Lawgiver",
+    "The Thunderbolt"
+   ],
+   "context": "Suleiman gathered the rulings of the nine sultans before him, cleared out what was repeated and made one code of law, which lasted more than 300 years. The Conqueror is Mehmed II. The Grim is Suleiman's father, Selim I, and the Thunderbolt is Bayezid I. Suleiman also broke the custom of the sultans when he married Hurrem, a woman whom slave raiders had carried off from what is now Ukraine."
+  },
+  "first_hash": "ce504219d4",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "ce504219d4",
+    "was": {
+     "question": "Suleiman ruled the Ottoman Empire for forty-six years, longer than any other sultan. He took Belgrade and Baghdad, destroyed the army of Hungary and marched as far as Vienna. Europeans, struck by the splendor of his court, called him \"the Magnificent\". The Turks call him by another name. What is it?",
+     "answer": "The Lawgiver",
+     "choices": [
+      "The Conqueror",
+      "The Grim",
+      "The Lawgiver",
+      "The Thunderbolt"
+     ],
+     "context": "Suleiman gathered the rulings of the nine sultans before him, cleared out what was repeated and made one code of law, which lasted more than 300 years. The Conqueror is Mehmed II. The Grim is Suleiman's father, Selim I, and the Thunderbolt is Bayezid I. Suleiman also broke the custom of the sultans when he married Hurrem, a woman whom slave raiders had carried off from what is now Ukraine."
+    },
+    "why": "The stem told only of war and splendor, so it pointed to the Conqueror. It now tells of the code of rules that he made at home and says that the Turks remember him for that."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One clause on what the Turks prized in him, such as that he had the empire's rules on land, taxes and crime put in order. The stem speaks only of conquest and splendor, so it points to the Conqueror."
+  }
+ }
+}

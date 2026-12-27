@@ -79,3 +79,7 @@ Adam of Bremen's line that the Icelanders had no king but the law (only a paraph
 
 ## For the card (the lead's list, with the fact that holds each)
 Danegeld (F48, F58); the monks' bad Latin (F49, F60) beside Charlemagne's schools (F27); the Althing (F59); that the Abd al-Rahman killed near Tours in 732 (F15) is not the prince who fled to Spain later (T3 baghdad-and-cordoba); the Rus (F44).
+
+## Added in the mending (2026-12-27)
+- F61. CLOVIS AND GAUL, more on F12 and F51: he took northern Gaul from Syagrius in 486 and the south from the Visigoths in 507. Before his baptism he told his wife that "It was at the command of our gods that all things were created", and in the battle he said that he had called on his own gods and had no help. The bishops of Gaul "provided administrative support, legitimacy, and ideological unity in a divided Gaul". The date of the baptism is disputed (F11), so never say that a war came before or after it. https://en.wikipedia.org/wiki/Clovis_I ; https://sourcebooks.fordham.edu/source/gregory-clovisconv.asp ; https://grokipedia.com/page/Clovis_I
+- F62. WHAT CHARLEMAGNE WANTED IN SAXONY, more on F22 and F24: the conquest came with "their forcible conversion from Germanic paganism to Christianity", and in 772 his army destroyed the Irminsul, a sacred symbol of the Saxons. https://en.wikipedia.org/wiki/Saxon_Wars

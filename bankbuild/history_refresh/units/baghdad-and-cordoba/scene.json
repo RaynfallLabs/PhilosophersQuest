@@ -1,28 +1,4 @@
 {
- "0af21420e0": {
-  "retell": "Spain's king and queen set up a church court to punish crimes against the faith; it put about 2,000 people to death in fifty years. What sort of people were most of the dead?",
-  "guessed": [
-   "that the Inquisition had power only over baptized Christians",
-   "that many Jews in Spain had been baptized, often by force"
-  ],
-  "could_be": [
-   "Christians of Jewish family, accused of keeping the old faith in secret",
-   "Jews",
-   "Muslims",
-   "Protestants",
-   "women called witches"
-  ],
-  "fits": {
-   "Women accused of witchcraft": "no, that was mostly elsewhere and later",
-   "Christians from Jewish families": "could be; right if I know that the court could judge only the baptized, which the stem does not say",
-   "Muslims who refused baptism": "could be; crimes against the faith sounds like it",
-   "Jews who refused baptism": "could be; it is what most readers would say, unless the stem gives the rule about who could be tried"
-  },
-  "left_asking": "How could Christians be the ones punished for crimes against the Christian faith?",
-  "verdict": "gap",
-  "needs": "'Jews who refused baptism' fits everything in the stem and is what most readers have heard. Give the rule: the court could try only people who had been baptized, and many Jews had been baptized since the mobs of 1391, some of them to save their lives.",
-  "batch": "r1_b02"
- },
  "95b4b34ff8": {
   "retell": "The Abbasids seize the Muslim empire and hunt down the old ruling family. One prince swims the Euphrates to escape and wanders for five years. I must say where he came to rule.",
   "guessed": [
@@ -133,75 +109,89 @@
   "needs": "",
   "batch": "r1_b05"
  },
- "31d5ffef6e": {
-  "retell": "In Baghdad in the 800s a Christian scholar, Hunayn, translates old books into Arabic for good pay. Whose books did he translate most?",
+ "4f963cd52f": {
+  "retell": "A Hebrew poet became chief minister of a Muslim kingdom. His son took over, a poem stirred up hatred, and a mob killed the son and many of his people.",
   "guessed": [
-   "What kind of books they were and in what language; the stem says only 'old books'",
-   "That Hunayn was a doctor, which would point to a medical writer"
+   "That a scholar who writes poems in Hebrew is a Jew"
   ],
   "could_be": [
-   "Galen's",
-   "Aristotle's",
-   "Hippocrates'",
-   "Plato's",
-   "Euclid's or Ptolemy's",
-   "the Christian Bible's"
+   "The Jews of Granada"
   ],
   "fits": {
-   "Indian astronomers": "could be: Baghdad did translate Indian star books; the stem would have to say what Hunayn's own trade was",
-   "Roman lawyers": "no, nobody teaches that Baghdad wanted Roman law",
-   "Persian poets": "could be by the stem, as Persia was next door, though 'old books' leans to learning",
-   "Greek doctors": "yes, if I know that he was a doctor or that Baghdad wanted Greek learning"
+   "Christians": "no, because the father wrote poems in Hebrew",
+   "Slavs": "no, because Slavs are not a faith and do not write in Hebrew",
+   "Jews": "yes: Hebrew is the language of the Jews",
+   "Berbers": "no, because Berbers were Muslims and the stem says that his people were of another faith"
   },
-  "left_asking": "Why doctors' books above all?",
-  "verdict": "thin",
-  "needs": "Say what Hunayn's own trade was (I believe a doctor) and which old language he worked from. 'Old books' does not say from where, so Indian star books fit too.",
-  "batch": "r1_b09"
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
  },
- "ab267d6694": {
-  "retell": "Gerard of Cremona wants Ptolemy's star book, cannot find it in Latin, and goes to Toledo about 1140 to learn a language in which he can read it there.",
+ "e53ae3f775": {
+  "retell": "The Spanish Inquisition could try only the baptized. Many Jews had been baptized out of fear in 1391 and after. The court had about 2,000 people put to death in its first fifty years.",
   "guessed": [
-   "that Toledo had been a Muslim city and kept Arabic books",
-   "that the copy in Toledo was a translation and not the Greek"
+   "That Jews who had been baptized, and their children, were suspected of keeping their old faith"
+  ],
+  "could_be": [
+   "Christians of Jewish family, accused of keeping the Jewish faith in secret",
+   "Baptized Muslims",
+   "Protestants",
+   "People accused of witchcraft"
+  ],
+  "fits": {
+   "Jews who refused baptism": "no, because the court could try only the baptized",
+   "Christians from Jewish families": "yes: thousands of Jews had been baptized in fear, and the court hunted for a hidden faith",
+   "Christians from Muslim families": "could be, since they were baptized too, but the stem tells only of the baptized Jews",
+   "Muslims who refused baptism": "no, because the court could try only the baptized"
+  },
+  "left_asking": "none: they were baptized in fear and suspected of keeping the old faith",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
+ },
+ "de67581b77": {
+  "retell": "Gerard wanted Ptolemy's book on the stars, could not find it in Latin, and went to Toledo, where Muslim libraries had it in a translation made in Baghdad.",
+  "guessed": [
+   "That books translated in Baghdad were in Arabic"
   ],
   "could_be": [
    "Arabic",
-   "Greek, since the stem says that the book was written in Greek",
-   "Hebrew",
-   "Spanish"
+   "Greek (ruled out: the copy is a translation)",
+   "Persian"
   ],
   "fits": {
-   "Greek": "could be; the stem says that the book was written in Greek and never says that the Toledo copy was not",
-   "Hebrew": "could be, though not likely for a book on the stars by Ptolemy",
-   "Arabic": "could be, if I know by myself that Muslims had ruled Toledo and had put Ptolemy into Arabic",
-   "Castilian": "no, because learned books were not in the everyday speech of Spain yet"
+   "Greek": "no, because the copy in Toledo was a translation out of Greek",
+   "Hebrew": "no, because Hebrew was not the language of Baghdad or of Toledo's Muslim rulers",
+   "Arabic": "yes: it was translated in Baghdad and kept in Muslim libraries",
+   "Castilian": "no, because no one in Baghdad would translate into it"
   },
-  "left_asking": "Why was a Greek book to be found in Arabic in Spain?",
-  "verdict": "thin",
-  "needs": "The stem says that the book was written in Greek and gives no reason to think that the Toledo copy was not. Add: 'Muslims had ruled Toledo until some fifty years before, and their libraries were still there.'",
-  "batch": "r1_b12"
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
  },
- "0bbb3d388e": {
-  "retell": "A poet becomes chief minister and commander in Muslim Granada, and his son follows him. In 1066 a Muslim mob kills the son and many of 'his people'. I must say who they were.",
+ "17832fe703": {
+  "retell": "Caliphs paid scholars in Baghdad to turn old learning into Arabic. The best was a Christian who knew Greek and was also the caliph's doctor.",
   "guessed": [
-   "That he was of another people than the Muslims of the city; the stem hints at it without saying it."
+   "That a doctor would translate mostly medical books",
+   "Which Greek doctor wrote the most"
   ],
   "could_be": [
-   "the Jews of Granada",
-   "the Christians of Granada",
-   "the Berbers",
-   "people of another branch of Islam",
-   "his own clan or family"
+   "Galen, the Greek doctor",
+   "Hippocrates, the Greek doctor",
+   "Aristotle",
+   "Ptolemy"
   ],
   "fits": {
-   "Slavs": "no, unless I know of the Slav soldiers of Spain; few would",
-   "Jews": "could be; class tells of Jews who rose high in Muslim Spain",
-   "Christians": "could be; there were Christians in Muslim Spain too, and the stem gives no sign which",
-   "Berbers": "no, they were Muslims, and the stem sets the mob of Muslims against his people"
+   "Greek poets": "no, because he was a doctor and the caliphs wanted learning",
+   "Indian doctors": "no, because he had gone abroad to master Greek",
+   "Indian poets": "no, because he knew Greek and was a doctor",
+   "Greek doctors": "yes: he knew Greek and he healed the sick"
   },
-  "left_asking": "How did a Jew come to command a Muslim king's army?",
-  "verdict": "gap",
-  "needs": "Christians lived in Muslim Spain too, and nothing in the stem rules them out. Say that he wrote his poems in Hebrew, or that he was a learned rabbi's pupil, and that a man of his faith seldom gave orders to Muslims.",
-  "batch": "r1_b13"
+  "left_asking": "none: a doctor who had mastered Greek",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
  }
 }

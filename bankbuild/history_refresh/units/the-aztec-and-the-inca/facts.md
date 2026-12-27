@@ -89,3 +89,7 @@ Chinampas floated; the Aztec put their own governors everywhere; the Inca lived 
 | the tax | Work for part of the year | A share of the harvest, since the storehouses are full | None |
 | the dead ruler's riches | The dead man kept them | The new ruler took them | None |
 | the stones | Pounded them with harder stones | Cut them with iron chisels | None |
+
+## Added at the mending (round m1, 2026-12-27)
+- F40. More on F11 and F12, what the songs were for. All children were made to go to the house of song for a few hours each evening. They learned by heart songs and poems that told of their people's past, and these taught them their history and how they stood toward their gods. The house was near the temple of each community. No page read says that the songs set the pace of field work, were for guests from other cities, or called men to war. (Aztec festivals had songs and dances too, so "for the feasts of the gods" can never be a wrong choice.) https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/pre-columbian-education ; https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/drama-mesoamerican-dance-and-drama
+- F41. More on F33, the marks. "Hammerstone impact marks can be seen on the faces of many stones" in Inca walls; the marks are "consistent with pounding and abrasion". The blocks were quarried rock, never poured. https://en.wikipedia.org/wiki/Inca_architecture ; https://grokipedia.com/page/Inca_architecture

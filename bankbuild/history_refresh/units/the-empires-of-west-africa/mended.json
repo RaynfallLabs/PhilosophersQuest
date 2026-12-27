@@ -1,0 +1,146 @@
+{
+ "4e88fb29af": {
+  "first": {
+   "question": "Taghaza was a mining town far out in the Sahara, where no tree grew. Ibn Battuta, a traveler from Morocco, stopped there in 1352. The only people who lived in it, he wrote, were slaves of the Masufa, a people of the desert, who made them work the mine. The houses and the mosque had roofs of camel skin. What were their walls built of?",
+   "answer": "Blocks of salt",
+   "choices": [
+    "Blocks of salt",
+    "Slabs of copper ore",
+    "The bones of camels",
+    "Blocks of dried mud"
+   ],
+   "context": "Salt was what the slaves dug out of the ground, and a camel could carry two thick slabs of it. Ibn Battuta saw traders cut it into pieces and use it as money. He disliked the town, with its salty water and its flies."
+  },
+  "first_hash": "ffa02c7407",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "ffa02c7407",
+    "was": {
+     "question": "Taghaza was a mining town far out in the Sahara, where no tree grew. Ibn Battuta, a traveler from Morocco, stopped there in 1352. The only people who lived in it, he wrote, were slaves of the Masufa, a people of the desert, who made them work the mine. The houses and the mosque had roofs of camel skin. What were their walls built of?",
+     "answer": "Blocks of salt",
+     "choices": [
+      "Blocks of salt",
+      "Slabs of copper ore",
+      "The bones of camels",
+      "Blocks of dried mud"
+     ],
+     "context": "Salt was what the slaves dug out of the ground, and a camel could carry two thick slabs of it. Ibn Battuta saw traders cut it into pieces and use it as money. He disliked the town, with its salty water and its flies."
+    },
+    "why": "The stem never said what kind of mine it was, so mud brick and copper both fitted. It now says that the walls were of what was mined, that it was sold for gold in Mali and that the water tasted of it; mud and bones give way to live rivals."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Dried mud is what desert towns are built of, and the stem does not rule it out or say what kind of mine this was. Add a pointer, for example: they built with what they dug, and camels carried the same blocks south to be traded for gold."
+  }
+ },
+ "54f4a7c6ac": {
+  "first": {
+   "question": "Leo Africanus, a traveler from Morocco, wrote about the city of Timbuktu in 1526. It belonged to the empire of Songhai then, and merchants came to its markets from far across the Sahara. One kind of goods, he said, sold there for more money than any other. What was it?",
+   "answer": "Books",
+   "choices": [
+    "Gold",
+    "Books",
+    "Salt",
+    "Horses"
+   ],
+   "context": "The books were written by hand and came from North Africa. The city had many judges, doctors and scholars, Leo wrote, and its ruler paid them himself. Timbuktu's families kept old books by the thousand. The armed Islamist group Ansar Dine and its allies took the city in 2012 and burned some of the books before they fled, but by then the librarian Abdel Kader Haidara and his helpers had smuggled most of them to safety."
+  },
+  "first_hash": "e15d9d2e1a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e15d9d2e1a",
+    "was": {
+     "question": "Leo Africanus, a traveler from Morocco, wrote about the city of Timbuktu in 1526. It belonged to the empire of Songhai then, and merchants came to its markets from far across the Sahara. One kind of goods, he said, sold there for more money than any other. What was it?",
+     "answer": "Books",
+     "choices": [
+      "Gold",
+      "Books",
+      "Salt",
+      "Horses"
+     ],
+     "context": "The books were written by hand and came from North Africa. The city had many judges, doctors and scholars, Leo wrote, and its ruler paid them himself. Timbuktu's families kept old books by the thousand. The armed Islamist group Ansar Dine and its allies took the city in 2012 and burned some of the books before they fled, but by then the librarian Abdel Kader Haidara and his helpers had smuggled most of them to safety."
+    },
+    "why": "The stem showed only merchants and the desert, which points to gold or salt. It now says that the city was full of learned men and that the goods came from North Africa; silk replaces horses, which another question of the unit prices very high."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the city was full of judges, teachers and scholars whom the king paid well. The stem shows only merchants and the desert, which points a reader to gold or salt."
+  }
+ },
+ "8f02311cf9": {
+  "first": {
+   "question": "King Sunni Ali of Songhai took Timbuktu in 1468. The city's scholars wrote Songhai's history in the 1600s. They called him a godless tyrant, and they praised Askia Muhammad, the general who seized the throne from his son. Historians read those pages with care, because Sunni Ali had wronged the scholars of Timbuktu. What had he done to them?",
+   "answer": "He had put many of them to death",
+   "choices": [
+    "He had put many of them to death",
+    "He had sent them to Morocco in chains",
+    "He had set them to dig salt in the desert",
+    "He had made them fight in his army"
+   ],
+   "context": "Sunni Ali suspected the scholars of siding with the Tuareg, the desert people he had driven out. Askia Muhammad honored and paid them, and he made Songhai the largest empire West Africa had ever seen. Songhai's own singers remembered Sunni Ali differently, as a mighty warrior and magician."
+  },
+  "first_hash": "638057e3ce",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "638057e3ce",
+    "was": {
+     "question": "King Sunni Ali of Songhai took Timbuktu in 1468. The city's scholars wrote Songhai's history in the 1600s. They called him a godless tyrant, and they praised Askia Muhammad, the general who seized the throne from his son. Historians read those pages with care, because Sunni Ali had wronged the scholars of Timbuktu. What had he done to them?",
+     "answer": "He had put many of them to death",
+     "choices": [
+      "He had put many of them to death",
+      "He had sent them to Morocco in chains",
+      "He had set them to dig salt in the desert",
+      "He had made them fight in his army"
+     ],
+     "context": "Sunni Ali suspected the scholars of siding with the Tuareg, the desert people he had driven out. Askia Muhammad honored and paid them, and he made Songhai the largest empire West Africa had ever seen. Songhai's own singers remembered Sunni Ali differently, as a mighty warrior and magician."
+    },
+    "why": "'Wronged' left four punishments that all fitted, and nobody could tell why he did it. The killing and its cause are now told, and the question keys what it did to the record: whom the writers praised, and why. Key and card changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say why he was against them (for example that he took them for friends of the people who had held the city before him) and that 'wronged' meant more than taxes or insults. Salt mines, chains and army service all fit 'wronged'."
+  }
+ },
+ "35fba202f8": {
+  "first": {
+   "question": "Kings in West Africa took captives in their wars and sold them to Arab and Berber merchants, who marched them north across the Sahara. The king of Bornu, east of Songhai, paid such merchants in captives, Leo Africanus wrote in 1526. For just one of a certain thing that they brought to sell, he would give as many as twenty people. What was it?",
+   "answer": "A horse",
+   "choices": [
+    "A gun",
+    "A sword",
+    "A camel",
+    "A horse"
+   ],
+   "context": "With horsemen a king could take still more captives and buy still more horses. The kings of Mali and Songhai sold captives too, and Ibn Battuta went home in 1353 with a caravan that was taking 600 enslaved women north. The historian Paul Lovejoy's figures add up to about 7.4 million people taken across the desert between 650 and 1900."
+  },
+  "first_hash": "115e316412",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "115e316412",
+    "was": {
+     "question": "Kings in West Africa took captives in their wars and sold them to Arab and Berber merchants, who marched them north across the Sahara. The king of Bornu, east of Songhai, paid such merchants in captives, Leo Africanus wrote in 1526. For just one of a certain thing that they brought to sell, he would give as many as twenty people. What was it?",
+     "answer": "A horse",
+     "choices": [
+      "A gun",
+      "A sword",
+      "A camel",
+      "A horse"
+     ],
+     "context": "With horsemen a king could take still more captives and buy still more horses. The kings of Mali and Songhai sold captives too, and Ibn Battuta went home in 1353 with a caravan that was taking 600 enslaved women north. The historian Paul Lovejoy's figures add up to about 7.4 million people taken across the desert between 650 and 1900."
+    },
+    "why": "A gun fitted as well as a horse, and the answer only raised the real question, why a horse cost twenty people. The odd fact is now told and the question keys the reason. Key changed; the card already teaches it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A gun fits too, as guns for slaves is the trade that I learned about. Say that the king needed them for his wars and that they sickened and died young in his country."
+  }
+ }
+}

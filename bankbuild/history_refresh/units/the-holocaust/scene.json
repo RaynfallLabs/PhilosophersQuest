@@ -1,195 +1,178 @@
 {
- "133463c8cb": {
-  "retell": "Jewish refugees are turned away everywhere in 1939. A year later Japan's consul in Lithuania writes visas for refugees to cross Japan, though they are meant to have somewhere to go on to. Another consul gives them a line about far-off places that ask for no visa. I must name one of the places.",
+ "541faef3ac": {
+  "retell": "A Swede saved thousands of Hungary's Jews with passes. Stalin's men arrested him in 1945 as a possible spy. Moscow lied twice, then in 1957 produced a prison doctor's note about him.",
   "guessed": [
-   "Which country the other consul worked for: he was Dutch, and that would point to the place",
-   "What the ship St. Louis has to do with it, beyond the times"
+   "That the note was about Wallenberg himself (a prison doctor makes that plain enough)",
+   "That he had been in a Soviet prison all along"
+  ],
+  "could_be": [
+   "That he had died in his cell years before",
+   "That he died of a heart attack in 1947",
+   "That he had been shot",
+   "That he had gone mad",
+   "That he was sick but alive"
+  ],
+  "fits": {
+   "That he did not want to go home": "no, because a prison doctor would not be the one to write that",
+   "That he had died ten years before": "yes: a prison doctor's note is what you get when a prisoner has died, and it explains why Moscow could not hand him over",
+   "That he had been let go in 1945": "no, because then no prison doctor would have had anything to write about him",
+   "That he was at work in a camp in Siberia": "could be at a stretch, but a doctor's note points to a death, and a living man Sweden would have asked for back"
+  },
+  "left_asking": "Was the note true, and what had he died of? (A fair thing to wonder, but the question is about Moscow's story, and that is answered.)",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
+ },
+ "d41a7ef05d": {
+  "retell": "The SS general who burned the Warsaw ghetto made a proud, illustrated report for his chief. The American prosecutor used it, and papers like it, as his main evidence against the Nazi leaders.",
+  "guessed": [
+   "That the accused could call the victims' stories lies or exaggerations"
+  ],
+  "could_be": [
+   "Nobody could say that the Nazis' own papers were made up by their enemies",
+   "Few victims were left alive to speak",
+   "Witnesses' memories can be attacked",
+   "Papers were quicker to put before the judges"
+  ],
+  "fits": {
+   "The court had a rule against hearing victims": "no, because the stem says only that he leaned on the papers more, so the victims could be heard",
+   "They gave the name of every man who had killed": "no, because the famous picture has an unnamed SS man in it and nothing says that the report lists names",
+   "Nobody from the ghettos was left alive to speak": "no, because the stem speaks of the word of the victims, so some could speak",
+   "Nobody could say that an enemy had made them up": "yes: an SS general made the report himself, and was proud of it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
+ },
+ "c0bbcf9cee": {
+  "retell": "The caretaker caught Hans and Sophie Scholl leaving leaflets against Hitler, and they were put to death four days later. That evening students cheered a man, who also got money and a better job.",
+  "guessed": [
+   "That the reward was for catching the Scholls"
+  ],
+  "could_be": [
+   "The caretaker who caught them",
+   "Judge Freisler",
+   "The Nazi student leader"
+  ],
+  "fits": {
+   "The Nazi chief who ruled the city": "no, because such a man is not given money and a better job for this",
+   "The judge who had sentenced them": "could be cheered, but the money and the better job fit a small man with a small job",
+   "The professor who ran the university": "could be, but the stem gives him no part in the story",
+   "The caretaker who had turned them in": "yes: he caught them, and a reward and a better job suit him"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
+ },
+ "df95780dc4": {
+  "retell": "SS men and police murdered 33,771 Jews of Kyiv. A Soviet report told of it, but Stalin's government wanted no one group singled out, so the propaganda chief altered the report before it was printed.",
+  "guessed": [
+   "That the report had said plainly that the dead were Jews"
+  ],
+  "could_be": [
+   "He cut the word Jews and called them peaceful Soviet citizens",
+   "He cut the part played by the Ukrainian police",
+   "He changed the number of the dead"
+  ],
+  "fits": {
+   "\"Germans\" became \"Fascists\"": "no, because it would not serve the claim that all the peoples suffered alike",
+   "\"Civilians\" became \"soldiers\"": "no, because men, women and children could not be called soldiers",
+   "\"Jews\" became \"Communists\"": "no, because that still singles out one group",
+   "\"Jews\" became \"civilians\"": "yes: it hides that the dead were chosen because they were Jews"
+  },
+  "left_asking": "none: the line that all the peoples suffered alike says why",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
+ },
+ "b5c29f4300": {
+  "retell": "The SS killed most of the Jews on arrival at Auschwitz without listing them and burned papers. The Soviets guessed four million. In the 1980s a museum historian worked out 1.1 million.",
+  "guessed": [
+   "That records of the people sent there were kept in other places"
+  ],
+  "could_be": [
+   "He added up the trains that had brought them, from lists kept where they set out",
+   "He compared the number of Jews before and after the war",
+   "He counted remains",
+   "He used the evidence of guards and survivors"
+  ],
+  "fits": {
+   "From the memories of former prisoners": "no, because no prisoner could count a million people forty years later",
+   "From the names sent in by their families": "could be, unless the stem says that whole families died, or that other papers had been kept elsewhere",
+   "From the belongings that they left behind": "no, because shoes and bags do not give so close a number",
+   "From the records of the trains sent there": "yes, but the stem says that the SS destroyed its papers, so I had to guess that lists were kept where the trains set out"
+  },
+  "left_asking": "If the SS had destroyed its papers, where did the records of the trains come from?",
+  "verdict": "thin",
+  "needs": "Say that papers lived on somewhere else, for example: 'But the Jews had been brought there from towns all over Europe, and the Germans had kept papers in those places too.' That would also rule out the names sent in by families, which the stem now leaves open; so would saying that whole families had been killed together.",
+  "batch": "r2_b01"
+ },
+ "d24b6807e5": {
+  "retell": "The Nuremberg judges punished only crimes tied to the war and left out what was done to Germany's Jews before 1939. Lemkin, who had made the word genocide, got the United Nations to adopt a treaty.",
+  "guessed": [
+   "That the treaty mended the very hole that angered him"
+  ],
+  "could_be": [
+   "Genocide is a crime in peace as well as in war",
+   "A government can be punished for what it does to its own people",
+   "Nations must prevent it as well as punish it"
+  ],
+  "fits": {
+   "That it covers political parties too": "no, because it is not what angered Lemkin",
+   "That it is a crime to keep silent of it": "no, because nothing leads there",
+   "That it must be punished with death": "no, because the judges had already hanged men",
+   "That it is a crime in peacetime too": "yes: the judges left out what was done before the war"
+  },
+  "left_asking": "none: it closes the very hole that angered Lemkin",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
+ },
+ "a3d1840fbc": {
+  "retell": "Jews trapped in Lithuania needed a land to go to before Japan would let them pass. The Dutch consul wrote that some far-off Dutch lands asked for no visa, and left out the catch.",
+  "guessed": [
+   "Which lands the Dutch ruled in 1940",
+   "That there was more than one, and which of them he picked"
   ],
   "could_be": [
    "Curacao",
    "Suriname",
-   "Shanghai",
-   "The Dutch East Indies",
-   "Madagascar",
-   "The Philippines"
+   "The Dutch East Indies (Indonesia), which is nearer to Japan"
   ],
   "fits": {
-   "Palestine, a land under British rule": "hardly, because I know that Britain kept Jews out of it",
-   "The Philippines, islands under American rule": "could be; it is on the way from Japan, unless the stem says whose consul wrote the line",
-   "Curaçao, a Dutch island in the Caribbean": "could be; the word Dutch in the stem would settle it",
-   "Madagascar, a French island off Africa": "could be, unless the stem says that the consul was not French"
+   "Madagascar, an island off Africa": "no, because it was French",
+   "The Philippines, islands off Asia": "no, because they were American",
+   "Jamaica, an island in the Caribbean": "no, because it was British",
+   "Curaçao, an island in the Caribbean": "yes: the only Dutch one of the four, which has to be known"
   },
-  "left_asking": "Why Curacao? Because the consul was Dutch, which nobody told me.",
-  "verdict": "gap",
-  "needs": "Say whose consul wrote the line: 'the consul of the Netherlands'. Then a reader can work it out; as it stands, the Philippines and Madagascar are just as likely. The St. Louis takes up room that this fact needs.",
-  "batch": "r1_b03"
+  "left_asking": "Did any of them ever go there? (Nice to know, but the trick is explained and the Dutch island is a fair thing to know.)",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
  },
- "d9d7b06912": {
-  "retell": "The number murdered at Auschwitz was first put at four million by a Soviet commission; a museum historian, Piper, counted again and got 1.1 million. What records did he use?",
+ "4b87413730": {
+  "retell": "The officials at Wannsee planned the murder of Europe's Jews in office words. Old Jews and decorated or wounded veterans would go to a special ghetto, so as to prevent 'interventions'. Himmler grumbled that every German had one Jew he thought decent.",
   "guessed": [
-   "Why the camp's own death records would not do: the stem does not say that most people were gassed on arrival and never written down",
-   "Whether the SS destroyed papers"
+   "That Germans of some standing would speak up for a Jew whom they knew",
+   "That the ghetto was a trick to keep such people quiet"
   ],
   "could_be": [
-   "Lists and timetables of the trains that brought people in",
-   "The camp's death books",
-   "Pilecki's reports",
-   "Survivors' and guards' testimony",
-   "How many bodies the ovens could burn",
-   "Census figures before and after the war"
+   "A German asking that a certain Jew be spared",
+   "A protest by a foreign government",
+   "Jewish veterans fighting back",
+   "The army stepping in for its old soldiers"
   ],
   "fits": {
-   "The camp's own books of the dead": "could be, and it is the first thing I would think of, unless the stem says that most people were killed on arrival and never written down",
-   "The names sent in by their families": "no, because whole families were killed, if I think of that",
-   "The records of the trains sent there": "could be, and it is good if I know that most were killed straight off the trains",
-   "The memories of its former prisoners": "could be, but memories do not give a number so exact; the Soviet count may have come from them"
+   "A claim on a house that a Jew had left": "no, because sending veterans to a special ghetto would not prevent it",
+   "A report of where a Jew was in hiding": "no, because the SS would have wanted such reports",
+   "A plea to spare a Jew whom someone knew": "yes: it goes with the medals and with every German's 'decent Jew'",
+   "A raid to set a trainload of Jews free": "no, because it does not go with old men, medals or Himmler's grumble"
   },
-  "left_asking": "Why not count from the camp's own books of the dead?",
-  "verdict": "gap",
-  "needs": "Say that the SS killed most people within hours of their coming, and never wrote their names in the camp's books. Without that, the books of the dead are the natural answer, and the train records seem an odd choice.",
-  "batch": "r1_b05"
- },
- "902d788f2e": {
-  "retell": "The Wannsee officials plan the murder of the Jews; old people and decorated or wounded veterans would go to a separate ghetto. What did the minutes say that would achieve?",
-  "guessed": [
-   "That people had been asking for exceptions for certain Jews; the stem does not mention it"
-  ],
-  "could_be": [
-   "put a stop to the many requests for exceptions",
-   "keep the German army and public quiet",
-   "hide the killing from the world",
-   "honor men who had served Germany",
-   "save trains or guards"
-  ],
-  "fits": {
-   "It would repay their service to Germany": "could be: medals and wounds point straight to it; the stem would have to say why the Nazis wanted a show camp",
-   "It would give Germany hostages to trade": "no, old men and wounded veterans make poor hostages",
-   "It would stop the many pleas for them": "could be, if I knew that Germans had been asking for exceptions; the stem says nothing of it",
-   "It would save trains that the army needed": "no, they would need trains to Theresienstadt too"
-  },
-  "left_asking": "Who was pleading for them, and why did these men care?",
-  "verdict": "gap",
-  "needs": "Say that Germans who would not speak up for all Jews had been writing to officials to ask that this or that old neighbor or war hero be spared. The stem's medals and wounds, and its remark that the minutes used false words, point to 'It would repay their service to Germany'.",
-  "batch": "r1_b09"
- },
- "22f6993326": {
-  "retell": "Lemkin coined 'genocide' after losing 49 relatives; the Nuremberg judges hanged Nazis, but something in their judgment angered him, so he got the UN to adopt a treaty whose first article says what the judges had not.",
-  "guessed": [
-   "What was wrong with the judgment; the stem says only that it left him angry",
-   "That the judges punished only what was tied to the war",
-   "Whether the judges had used his word at all"
-  ],
-  "could_be": [
-   "That genocide is a crime in peace as well as in war",
-   "That genocide is a crime at all, by that name",
-   "That nations must prevent it as well as punish it",
-   "That it covers any people, not Jews alone",
-   "That rulers can be tried for it"
-  ],
-  "fits": {
-   "That it must be punished with death": "no, they had already hanged men",
-   "That it is a crime to keep silent of it": "could be: Lemkin might well have wanted that; the stem does not say what angered him",
-   "That it covers political parties too": "could be: a reader might guess it; only a specialist knows that parties were left out",
-   "That it is a crime in peacetime too": "could be, and best if I know the judges looked only at crimes of the war; the stem would have to say so"
-  },
-  "left_asking": "Had the judges said that it was no crime before the war began?",
-  "verdict": "gap",
-  "needs": "Say what made him angry: the judges would punish only what the Nazis did in the course of the war, and left aside what they had done to Germany's Jews before 1939. The whole question hangs on that, and the stem hides it.",
-  "batch": "r1_b08"
- },
- "b08d2e3efb": {
-  "retell": "The White Rose students write secret leaflets against Hitler; the caretaker catches Hans and Sophie Scholl leaving them at the university and hands them over; they are tried and killed on February 22, 1943; that evening some 3,000 students meet at the university.",
-  "guessed": [
-   "To whom the caretaker gave them up: the Gestapo",
-   "Whether the students met freely or were called to a Nazi rally"
-  ],
-  "could_be": [
-   "Cheered the caretaker and shouted against the Scholls",
-   "Mourned the dead in silence",
-   "Marched in protest",
-   "Handed out the leaflets",
-   "Swore loyalty to Hitler"
-  ],
-  "fits": {
-   "Walked out on the Nazi who spoke": "could be, unless the stem says who called the meeting",
-   "Stood in silence for the dead": "could be, unless the stem says what sort of students these were",
-   "Burned what was left of the leaflets": "could be, unless the stem says what sort of meeting it was; Nazi students had burned books",
-   "Cheered the man who had caught them": "could be, but nothing in the stem leads there"
-  },
-  "left_asking": "Why did they cheer him? Were they Nazis, afraid, or ordered to come?",
-  "verdict": "gap",
-  "needs": "Say who called the meeting and who came: if it was the Nazi student leaders' rally, say so, and that the caretaker was brought in. As it stands, a silent vigil or a walkout fits, and is what a reader would sooner expect.",
-  "batch": "r1_b11"
- },
- "e3e2b2ff2a": {
-  "retell": "SS men and German police murder 33,771 Jews at Babyn Yar in Kyiv in September 1941; the Red Army retakes Kyiv, and a Soviet commission writes a report; in February 1944 the propaganda chief changes the lines about the first day before printing.",
-  "guessed": [
-   "Why a Soviet official would want to change a report on German crimes: nothing in the stem says that Stalin's government hid that the dead were Jews"
-  ],
-  "could_be": [
-   "Took out the word Jews and put 'peaceful Soviet citizens'",
-   "Took out the Ukrainian police",
-   "Raised the number of the dead",
-   "Lowered the number of the dead",
-   "Blamed Hitler by name"
-  ],
-  "fits": {
-   "\"Jews\" became \"civilians\"": "could be, if I supply that Stalin's government hid that the dead were Jews",
-   "\"Germans\" became \"Fascists\"": "could be, since it was the usual Soviet word for them",
-   "\"Ukrainians\" became \"Germans\"": "could be, unless the stem rules it out; it has just told me that Ukrainian police helped, and Moscow would want that hidden",
-   "\"Jews\" became \"Communists\"": "could be, to make martyrs for the Party"
-  },
-  "left_asking": "Why would Stalin's government hide that the dead were Jews?",
-  "verdict": "gap",
-  "needs": "Say what Moscow's line was: that all Soviet peoples had suffered alike under the Germans, and that no one people was to be named apart. As it stands, 'Ukrainians' to 'Germans' fits even better, since the stem has just told me of Ukrainian police. 'That first day' should also say September 29.",
-  "batch": "r1_b11"
- },
- "bcb62e7f2d": {
-  "retell": "After the story of the Danish rescue, Sweden's Wallenberg saves Jews in Budapest with passes; Stalin's officers take him in January 1945. Moscow later says it never knew him, then that he died in its prison. I am asked what it first said to Sweden.",
-  "guessed": [
-   "that Soviet troops had just taken Budapest",
-   "that the first story clashed with the 1947 one",
-   "why they took him at all"
-  ],
-  "could_be": [
-   "that he was safe in Soviet hands, under Soviet protection",
-   "that he had been killed in the fighting",
-   "that he was a spy and under arrest",
-   "that he had gone missing"
-  ],
-  "fits": {
-   "That its army was protecting him": "could be; it clashes with the 1947 story, as the stem seems to want",
-   "That it had caught him spying": "could be; it clashes with the 1947 story just as well",
-   "That the Germans had murdered him": "could be, a handy lie, unless the stem says that Moscow admitted having him",
-   "That he was helping it feed the city": "could be, unless the stem says what sort of word it sent"
-  },
-  "left_asking": "Why did Stalin's men seize a man who was saving Jews, and why lie about it?",
-  "verdict": "gap",
-  "needs": "No class teaches the first message, and any of the four could be it. Say that the Soviet army had just taken Budapest and that its first word to Sweden was a comforting one, which showed that it had him; or ask what Wallenberg did, and leave the Danish rescue to a question of its own.",
-  "batch": "r1_b12"
- },
- "6d86f586a1": {
-  "retell": "Jews left in the Warsaw ghetto fight the SS with a few small weapons; Stroop burns them out. There is a famous photo of a boy with his hands up, and I am asked where that photo came from.",
-  "guessed": [
-   "What 'come from' means: who took it, what book it was in, or where it was found.",
-   "What the ghetto was and why these were the 'last' Jews in it (the rest had been sent to be killed)."
-  ],
-  "could_be": [
-   "the Germans' own report on the crushing of the ghetto",
-   "a camera hidden by a Jewish fighter",
-   "a newspaper reporter",
-   "a German soldier's private album",
-   "a film made after the war"
-  ],
-  "fits": {
-   "The hidden camera of a Polish fireman": "could be; someone standing in the ghetto secretly could have taken it, and nothing in the stem rules it out",
-   "The archive that Emanuel Ringelblum buried": "could be; I have heard of the buried archive, and the stem does not say that it was hidden before the fighting",
-   "The knapsack of a German soldier shot there": "could be; a soldier might carry a camera",
-   "A leather album made for Heinrich Himmler": "could be, if I guess that Stroop wanted to boast; the stem never says that he reported to anyone"
-  },
-  "left_asking": "Why would the Germans put a picture like that in an album for their chief?",
-  "verdict": "gap",
-  "needs": "All four sources fit, and nothing in the stem points to the album. Say that Stroop was proud of the work and sent his chief a report on it with photographs his own men had taken; or ask what the Germans had taken the picture for.",
-  "batch": "r1_b13"
+  "left_asking": "none: the medals and the 'decent Jew' make sense of it",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
  }
 }
