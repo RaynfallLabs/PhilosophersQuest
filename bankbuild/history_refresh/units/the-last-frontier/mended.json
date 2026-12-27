@@ -304,19 +304,18 @@
    "needs": "The stem never says where they came from or why they fled, so the Oregon valley fits as well. Say: 'The army had ordered Joseph's people out of their valley in Oregon and onto a reservation in Idaho, and when fighting broke out they fled for Canada.' Then ask what Miles promised or who broke it."
   },
   "check": {
-   "of": "e165725421b4",
-   "round": "k5",
+   "of": "789c41d922aa",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
-   "note": "Polish: three choices open with a compass point and the key alone with 'Back'. 'West to Idaho' would level them (the band was stopped in Montana). They made for the Crow in Montana first and turned for Canada later, so 'fled toward Canada' is a fair shortening.",
+   "note": "The reservation in Idaho lay west (and a little south) of the place in Montana where they stopped, so the direction is true. The other three were never promised.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Battle_of_Bear_Paw",
-    "https://en.wikipedia.org/wiki/Chief_Joseph",
-    "https://www.okhistory.org/publications/enc/entry?entry=NE015"
+    "https://www.nps.gov/parkhistory/online_books/nepe/greene/chap14c.htm",
+    "https://en.wikipedia.org/wiki/Battle_of_Bear_Paw"
    ]
   }
  },
- "2199d046d9": {
+ "2ef20f1878": {
   "first": {
    "question": "George Custer led soldiers into the Black Hills in 1874, two years before he died at the Little Bighorn, and his men found gold there. The treaty of 1868 had set the hills apart for the Lakota, so the army had orders to turn miners back. The Lakota would not sell. President Ulysses S. Grant met with members of his cabinet and his generals in November 1875 to settle what the army would do about the miners. What did he decide?",
    "answer": "To keep the order but stop enforcing it",
@@ -361,6 +360,22 @@
      "context": "The order \"should not be rescinded,\" General Philip Sheridan wrote to General Alfred Terry, but soldiers were to put up \"no fixed resistance\" to the miners going in. In public the treaty still stood, and miners poured into the hills. George Custer died at the Little Bighorn in the war that followed. Congress then cut off the Lakota's food until they gave up the hills, and only about one man in ten signed, where the treaty asked for three in four. The Supreme Court ruled in 1980 that the nation must pay for the hills, and the Lakota have refused the money, now well over $1 billion, because they want the land."
     },
     "why": "only one choice fits now (F55)"
+   },
+   {
+    "round": "p14",
+    "from": "2199d046d9",
+    "was": {
+     "question": "George Custer led soldiers into the Black Hills in 1874, and they found gold. The hills belonged to the Lakota by a treaty of 1868, and a treaty is the law of the land, so the army was under orders to turn miners back. More than a thousand slipped in all the same. President Ulysses S. Grant's government wanted the hills and offered $6 million for them, but the Lakota would not sell. In November 1875 Grant met with members of his cabinet and his generals at the White House to settle what the army would do about the miners. People knew that they had met, but what he decided was kept secret. In public nothing changed, and the hills were still closed to miners. What was it?",
+     "answer": "To keep the order but stop enforcing it",
+     "choices": [
+      "To cancel the order and open the hills",
+      "To let in miners who paid the Lakota",
+      "To have soldiers dig the gold instead",
+      "To keep the order but stop enforcing it"
+     ],
+     "context": "The order \"should not be rescinded,\" General Philip Sheridan wrote to General Alfred Terry, but soldiers were to put up \"no fixed resistance\" to the miners going in. In public the treaty still stood, and miners poured into the hills. George Custer died at the Little Bighorn in the war that followed. Congress then cut off the Lakota's food until they gave up the hills, and only about one man in ten signed, where the treaty asked for three in four. The Supreme Court ruled in 1980 that the nation must pay for the hills, and the Lakota have refused the money, now well over $1 billion, because they want the land."
+    },
+    "why": "'it' hung loose (checker)"
    }
   ],
   "first_reading": {
@@ -368,14 +383,13 @@
    "needs": "Canceling the order fits the stem just as well. Say what he wanted and what he feared: 'Grant wanted the hills for the country but did not want to be seen breaking the treaty, and the decision was kept secret.'"
   },
   "check": {
-   "of": "a19bf167e6a9",
-   "round": "k5",
+   "of": "cecabf4bc1a0",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
-   "note": "'To have soldiers dig the gold instead' is a little weak as a wrong choice, but it does no harm.",
+   "note": "Sheridan's letter to Terry (printed by Peter Cozzens) has the order not rescinded and \"no fixed resistance\"; the papers reported that nothing definite had been decided. Polish: the new sentence now stands between \"what he decided\" and \"What was it?\", so \"it\" hangs loose. End with \"What had he decided?\"",
    "sources": [
-    "https://johnbrownnotesandessays.blogspot.com/2016/11/ulysses-s-grant-launched-illegal-war.html",
-    "https://www.law.cornell.edu/supremecourt/text/448/371"
+    "https://johnbrownnotesandessays.blogspot.com/2016/11/ulysses-s-grant-launched-illegal-war.html"
    ]
   }
  }

@@ -1,40 +1,4 @@
 {
- "83fe03f2d5": {
-  "first": {
-   "question": "Jean-Jacques Dessalines, born a slave, beat the last of Napoleon's army in Saint-Domingue. On January 1, 1804 he declared the country free and named it Haiti, the old Taíno name for the island. In the months that followed he ordered the killing of most of the French who had stayed, by the usual estimate 3,000 to 5,000 people. He spared Polish soldiers who had left Napoleon's army, and made them citizens. By what one name did his constitution of 1805 say that all Haitians must be known?",
-   "answer": "Blacks",
-   "choices": [
-    "Africans",
-    "Taínos",
-    "Blacks",
-    "Creoles"
-   ],
-   "context": "Differences of color had to end, the article said, so the name covered every citizen. The constitution barred white men from owning land there, but it let in the Poles and some Germans, who became \"Blacks\" by law. Dessalines's killings took in women and children. Before them Leclerc had written to Napoleon that every Black person over twelve in the mountains must be destroyed, and his successor, Rochambeau, had drowned prisoners and hunted people with dogs."
-  },
-  "first_hash": "1ea5bf6962",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "1ea5bf6962",
-    "was": {
-     "question": "Jean-Jacques Dessalines, born a slave, beat the last of Napoleon's army in Saint-Domingue. On January 1, 1804 he declared the country free and named it Haiti, the old Taíno name for the island. In the months that followed he ordered the killing of most of the French who had stayed, by the usual estimate 3,000 to 5,000 people. He spared Polish soldiers who had left Napoleon's army, and made them citizens. By what one name did his constitution of 1805 say that all Haitians must be known?",
-     "answer": "Blacks",
-     "choices": [
-      "Africans",
-      "Taínos",
-      "Blacks",
-      "Creoles"
-     ],
-     "context": "Differences of color had to end, the article said, so the name covered every citizen. The constitution barred white men from owning land there, but it let in the Poles and some Germans, who became \"Blacks\" by law. Dessalines's killings took in women and children. Before them Leclerc had written to Napoleon that every Black person over twelve in the mountains must be destroyed, and his successor, Rochambeau, had drowned prisoners and hunted people with dogs."
-    },
-    "why": "The Taíno name of the island pointed to Taínos, and nobody could reason to the word that the constitution used. The word is told now, with the ranks by color that the French had kept, and the question asks what the one name was for."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what the name was meant to end: under the French a person's rank had gone by the shade of his skin, and the constitution did away with all such ranks and used one word even for the Poles. The stem now points at Taínos, whose name he had just taken for the island."
-  }
- },
  "f6935e9453": {
   "first": {
    "question": "Miguel Hidalgo, a village priest in Mexico, rang his church bell before dawn on September 16, 1810 and called his people to rise against bad government, in the Cry of Dolores. Thousands of poor farmers and miners followed him. When they took the city of Guanajuato they killed creoles, the whites born in America, along with Spaniards. The king's soldiers shot Hidalgo the next year. Who led Mexico out of Spain's empire at last, in 1821?",
@@ -69,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that by 1820 the rebels were few, and that a new government in Spain had frightened the rich creoles and the Church, who had stood by the king till then. The priest who was once Hidalgo's student also needs ruling out, by a word that he was shot too."
+  },
+  "check": {
+   "of": "9f66087cf017",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "Iturbide refused a lieutenant general's rank from Hidalgo; Spain's liberal constitution came back in 1820; the plan of 1821 promised the Catholic faith alone and drew the clergy and the landed families. Ferdinand VII was alive, so that choice is false.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agust%C3%ADn_de_Iturbide",
+    "https://en.wikipedia.org/wiki/Mexican_War_of_Independence"
+   ]
   }
  },
  "25749c344d": {
@@ -105,6 +80,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem leaves him in Jamaica until he sails, so the governor there fits best. Say that Jamaica would not arm him and that he went on to another country, whose people had won their freedom from France. Or name Haiti's president and ask what he made Bolívar promise: to free the slaves."
+  },
+  "check": {
+   "of": "839a890fd4f8",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"The Liberator found only cold politeness\" is the historian Bradford Burns's phrase for Jamaica; he reached Les Cayes in December 1815, and Pétion gave rifles and powder and asked that he end slavery.",
+   "sources": [
+    "https://daily.jstor.org/bolivar-haiti/",
+    "https://islandluminous.fiu.edu/part03-slide03.html"
+   ]
   }
  },
  "3e4e5dd6f7": {
@@ -141,6 +127,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what he meant and let the reader find the picture for it: that all the man's hard work leaves no mark behind it. 'America' should be 'Spanish America', and 'He builds on sand' is too near in sense to stay."
+  },
+  "check": {
+   "of": "d9685cf2ec6e",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "The letter to Flores, November 9, 1830: \"La América es ingobernable para nosotros. El que sirve una revolución ara en el mar. La única cosa que se puede hacer en América es emigrar\", and he asks that it be torn up. The stem's gloss is a fair reading, and only one picture fits it.",
+   "sources": [
+    "https://es.wikisource.org/wiki/Carta_de_Bol%C3%ADvar_al_general_Juan_Jos%C3%A9_Flores_(1830)"
+   ]
   }
  },
  "11fdb54eb4": {
@@ -177,6 +173,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem tells only of a victory, so 'In Mexico City, with the French gone home' fits best. Say: 'Napoleon III sent some thirty thousand more men, who took Puebla the next spring and marched on Mexico City,' or ask what the French did after they lost."
+  },
+  "check": {
+   "of": "2ded1d3088ab",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "30,000 men under Forey, Puebla on May 17 and Mexico City in June 1863; an assembly called under the French offered the throne that July; Maximilian came into the city on June 12, 1864, with Juárez in the far north.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico",
+    "https://countrystudies.us/mexico/21.htm",
+    "https://www.historytoday.com/archive/emperor-maximilian-arrives-mexico-city"
+   ]
   }
  },
  "a644faf0d7": {
@@ -229,6 +237,71 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem tells only of the letter-writer's wrong, so it leads straight to Brunet. Name Leclerc as the commander of the 20,000, name Brunet as the writer of the letter, and say on whose orders he acted."
+  }
+ },
+ "956eb60ea6": {
+  "first": {
+   "question": "Jean-Jacques Dessalines, born a slave, beat the last of Napoleon's army in Saint-Domingue. On January 1, 1804 he declared the country free and named it Haiti, the old Taíno name for the island. In the months that followed he ordered the killing of most of the French who had stayed, by the usual estimate 3,000 to 5,000 people. He spared Polish soldiers who had left Napoleon's army, and made them citizens. By what one name did his constitution of 1805 say that all Haitians must be known?",
+   "answer": "Blacks",
+   "choices": [
+    "Africans",
+    "Taínos",
+    "Blacks",
+    "Creoles"
+   ],
+   "context": "Differences of color had to end, the article said, so the name covered every citizen. The constitution barred white men from owning land there, but it let in the Poles and some Germans, who became \"Blacks\" by law. Dessalines's killings took in women and children. Before them Leclerc had written to Napoleon that every Black person over twelve in the mountains must be destroyed, and his successor, Rochambeau, had drowned prisoners and hunted people with dogs."
+  },
+  "first_hash": "1ea5bf6962",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "1ea5bf6962",
+    "was": {
+     "question": "Jean-Jacques Dessalines, born a slave, beat the last of Napoleon's army in Saint-Domingue. On January 1, 1804 he declared the country free and named it Haiti, the old Taíno name for the island. In the months that followed he ordered the killing of most of the French who had stayed, by the usual estimate 3,000 to 5,000 people. He spared Polish soldiers who had left Napoleon's army, and made them citizens. By what one name did his constitution of 1805 say that all Haitians must be known?",
+     "answer": "Blacks",
+     "choices": [
+      "Africans",
+      "Taínos",
+      "Blacks",
+      "Creoles"
+     ],
+     "context": "Differences of color had to end, the article said, so the name covered every citizen. The constitution barred white men from owning land there, but it let in the Poles and some Germans, who became \"Blacks\" by law. Dessalines's killings took in women and children. Before them Leclerc had written to Napoleon that every Black person over twelve in the mountains must be destroyed, and his successor, Rochambeau, had drowned prisoners and hunted people with dogs."
+    },
+    "why": "The Taíno name of the island pointed to Taínos, and nobody could reason to the word that the constitution used. The word is told now, with the ranks by color that the French had kept, and the question asks what the one name was for."
+   },
+   {
+    "round": "p14",
+    "from": "83fe03f2d5",
+    "was": {
+     "question": "Jean-Jacques Dessalines, born a slave, beat the last of Napoleon's army in Saint-Domingue and declared the colony a free country, Haiti, in 1804. In the months that followed he ordered the killing of most of the French who had stayed, by the usual estimate 3,000 to 5,000 people. Among the few white men whom he spared were Polish soldiers who had left Napoleon's army, and he made them citizens. Under the French the law had put every white man first, free people of African descent below him, and slaves at the bottom. Dessalines's constitution of 1805 called all Haitians the children of one family and ordered that all of them, even the Poles, be known by one name, Blacks. What was the name meant to do?",
+     "answer": "End every rank that went by color",
+     "choices": [
+      "Honor the people who had died as slaves",
+      "End every rank that went by color",
+      "Keep the Poles from owning any land",
+      "Warn the French never to come back"
+     ],
+     "context": "Differences of color among Haitians had to end, the article said, and it named them all Blacks for that reason. The constitution barred white men from owning land there, but it let in the Poles and some Germans who had become citizens. Dessalines's killings took in women and children. Before them Leclerc had written to Napoleon that every Black person over twelve in the mountains must be destroyed, and his successor, Rochambeau, had drowned prisoners and hunted people with dogs."
+    },
+    "why": "France had changed it in 1792 and 1794 (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the name was meant to end: under the French a person's rank had gone by the shade of his skin, and the constitution did away with all such ranks and used one word even for the Poles. The stem now points at Taínos, whose name he had just taken for the island."
+  },
+  "check": {
+   "of": "2392d58c8c30",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "Article 14 says that all distinction of color among the children of one family must cease, and so the one name; Poles and Germans come under it. Polish: the ranks were the law of the old colony. France made free men of color equal in 1792 and ended slavery in 1794, so write \"Under the old French law every white man had come first, free people of African descent below him, and slaves at the bottom.\"",
+   "sources": [
+    "https://en.wikisource.org/wiki/Constitution_of_Hayti_(1805)",
+    "https://www.college.columbia.edu/sites/default/files/1805%20Haitian%20Constitution.pdf",
+    "https://en.wikipedia.org/wiki/1804_Haitian_massacre",
+    "https://en.wikipedia.org/wiki/Saint-Domingue"
+   ]
   }
  }
 }

@@ -65,28 +65,6 @@
   "needs": "",
   "batch": "r6_b01"
  },
- "faf678f8c1": {
-  "retell": "Morgan helps join two rivals that run from Minnesota to the Pacific under one company; farmers fear higher charges; Roosevelt's government sues to break it up.",
-  "guessed": [
-   "What kind of business it was; the route, the farmers and the charges point to railroads"
-  ],
-  "could_be": [
-   "Railroads across the Northwest",
-   "Grain dealers or grain elevators",
-   "Telegraph lines",
-   "Banks"
-  ],
-  "fits": {
-   "Oil refineries": "no, because farmers would not fear charges along a route",
-   "Packing plants": "no, because packers buy from farmers, and do not run from Minnesota to the ocean",
-   "Railroad lines": "yes: business all the way from Minnesota to the Pacific, and charges that farmers fear",
-   "Steel mills": "could be if I knew Morgan only for steel, but the route and the farmers say no"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r6_b01"
- },
  "e19e67ea4f": {
   "retell": "Senators tie a ban on new forests in six states to the farm department's money bill; just before the deadline Roosevelt makes 32 forests there, and then must decide about the bill.",
   "guessed": [
@@ -130,5 +108,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r7_b01"
+ },
+ "88ed87a6fc": {
+  "retell": "Morgan put two rivals under one company, Northern Securities; farmers from Minnesota to the Pacific feared high charges. Roosevelt's government sues to break it up. What did the company control?",
+  "guessed": [
+   "That the 'charges' were freight charges; it is the thing asked"
+  ],
+  "could_be": [
+   "Railroads",
+   "Grain elevators",
+   "Telegraph lines",
+   "Banks"
+  ],
+  "fits": {
+   "Steel mills": "no, because mills do not run all the way from Minnesota to the Pacific or charge farmers",
+   "Packing plants": "no, because plants pay farmers for cattle and do not charge them",
+   "Oil refineries": "no, because they are not strung from Minnesota to the ocean",
+   "Railroad lines": "yes: a business that stretches from Minnesota to the Pacific and charges farmers is a railroad"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b01"
  }
 }

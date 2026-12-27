@@ -140,7 +140,7 @@
    ]
   }
  },
- "0b9edd8bdf": {
+ "980f923e84": {
   "first": {
    "question": "Four settlers of Germantown, Pennsylvania, signed the first formal protest against slavery in the English colonies in 1688. They were Quakers, and they wrote it for other Quakers, some of whom held slaves. Those who steal men and those who buy them, they asked, \"are they not all alike?\" The paper went up to the yearly meeting, which spoke for all the Quakers of the region. What did the meeting do?",
    "answer": "It declined to judge the matter",
@@ -201,6 +201,22 @@
      "context": "A Quaker who was put out could still come to worship, but he was no longer a member. In 1688 the meeting had written that it was \"not to be so proper for this Meeting to give a Positive Judgment in the Case,\" and the Germantown paper lay forgotten until 1844. Woolman and Anthony Benezet, who taught Black children in his own home in the evenings, spent years changing other Quakers' minds. By the end of the Revolution nearly all the Quakers in America had freed their slaves."
     },
     "why": "plainer (checker)"
+   },
+   {
+    "round": "p14",
+    "from": "0b9edd8bdf",
+    "was": {
+     "question": "Four settlers of Germantown, Pennsylvania, signed the first formal protest against slavery in the English colonies in 1688. They were Quakers, and they wrote it for other Quakers, many of whom held slaves then. Those who steal men and those who buy them, they asked, \"are they not all alike?\" The yearly meeting, which spoke for all the Quakers of the region, declined to judge the matter. Others kept asking. John Woolman visited Quaker slaveholders in the 1750s and urged them to free the people they held, and when he was their guest he insisted on paying the slaves who served him. By 1774 the yearly meeting had forbidden buying or selling any person. In 1776 it made a rule for those who still held some. What was the rule?",
+     "answer": "Members must free their slaves or be put out",
+     "choices": [
+      "Members must pay their slaves a fair wage",
+      "Members must teach their slaves to read",
+      "Members must send their slaves to Africa",
+      "Members must free their slaves or be put out"
+     ],
+     "context": "A Quaker who was put out could still come to worship, but he was no longer a member. In 1688 the meeting had written that it was \"not to be so proper for this Meeting to give a Positive Judgment in the Case,\" and the Germantown paper lay forgotten until 1844. Woolman and Anthony Benezet, who taught Black children in his own home in the evenings, spent years changing other Quakers' minds. By the end of the Revolution nearly all the Quakers in America had freed their slaves."
+    },
+    "why": "'some' pointed to nothing (checker)"
    }
   ],
   "first_reading": {
@@ -208,14 +224,14 @@
    "needs": "Knowing Quakers as foes of slavery, I would say that it told them to free their slaves. Say that many leading Quakers held slaves then, and that nearly ninety years went by before the meeting forbade it; or tell that it declined and ask why."
   },
   "check": {
-   "of": "4278208132ea",
-   "round": "k5",
+   "of": "1e232a8b1639",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
-   "note": "The ban on buying and selling by 1774 and the putting out of 1776 both hold. Polish: \"buying or selling slaves\" is plainer than \"them\", which reaches back a sentence.",
+   "note": "Haverford and the Battlefield Trust bear out 1774 (no buying or selling) and 1776 (put out). Polish: with \"any person\" in place of \"them\", \"those who still held some\" has no plural to point to; \"a rule for members who still held slaves\" is cleaner.",
    "sources": [
     "https://www.battlefields.org/learn/primary-sources/quakers-address-problem-slavery",
-    "https://web.tricolib.brynmawr.edu/speccoll/quakersandslavery/commentary/themes/1754.php"
+    "https://manumissions.haverford.edu/about"
    ]
   }
  }

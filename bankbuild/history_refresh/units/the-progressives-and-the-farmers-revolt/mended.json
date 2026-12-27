@@ -47,54 +47,6 @@
    ]
   }
  },
- "ad4ff3ed02": {
-  "first": {
-   "question": "Grover Cleveland had been back in the White House for about two months when the stock market crashed in May 1893. More than 500 banks failed or shut their doors that year, great railroads went bankrupt, and by 1894 more than one worker in ten had no job. Cleveland called Congress back to Washington in August. He told the members that the trouble came chiefly from a law that Congress itself had passed in 1890, when Benjamin Harrison was president. What did that law have the government do?",
-   "answer": "Buy silver every month",
-   "choices": [
-    "Raise the tax on foreign goods",
-    "Buy silver every month",
-    "Pay pensions to more old soldiers",
-    "Sue companies that ran a whole trade"
-   ],
-   "context": "The Treasury had to buy 4.5 million ounces of silver a month with new paper notes, and people turned the notes in for gold. In 14 months it put out about $54 million of them and paid out about $49 million in gold, so savers and foreign lenders feared for the dollar, pulled their money out and brought on the panic. Congress ended the buying that fall; the other three laws were real ones of 1890 too."
-  },
-  "first_hash": "d912fa7299",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "d912fa7299",
-    "was": {
-     "question": "Grover Cleveland had been back in the White House for about two months when the stock market crashed in May 1893. More than 500 banks failed or shut their doors that year, great railroads went bankrupt, and by 1894 more than one worker in ten had no job. Cleveland called Congress back to Washington in August. He told the members that the trouble came chiefly from a law that Congress itself had passed in 1890, when Benjamin Harrison was president. What did that law have the government do?",
-     "answer": "Buy silver every month",
-     "choices": [
-      "Raise the tax on foreign goods",
-      "Buy silver every month",
-      "Pay pensions to more old soldiers",
-      "Sue companies that ran a whole trade"
-     ],
-     "context": "The Treasury had to buy 4.5 million ounces of silver a month with new paper notes, and people turned the notes in for gold. In 14 months it put out about $54 million of them and paid out about $49 million in gold, so savers and foreign lenders feared for the dollar, pulled their money out and brought on the panic. Congress ended the buying that fall; the other three laws were real ones of 1890 too."
-    },
-    "why": "Congress passed four big laws in 1890 and nothing pointed to the silver one, nor said how silver could cause a crash. The law and the shrinking gold are now in the stem, and the key is the fear that made the panic. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Congress passed a tariff law, a trust law and a pension law in 1890 too, and Cleveland hated high tariffs. Say: 'Anyone could change paper dollars for gold at the Treasury, and in 1893 people feared that its gold was running out.'"
-  },
-  "check": {
-   "of": "9fe186145bce",
-   "round": "k5",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://fee.org/articles/the-silver-panic/",
-    "https://grokipedia.com/page/Sherman_Silver_Purchase_Act",
-    "https://www.presidency.ucsb.edu/documents/special-session-message-0"
-   ]
-  }
- },
  "e19e67ea4f": {
   "first": {
    "question": "Theodore Roosevelt camped in Yosemite for three nights in May 1903 with John Muir, who told him about the loggers who were stripping the forests. As president Roosevelt put about 230 million acres of public land under protection, most of it as national forests. Western senators had had enough by 1907. They tied a rule to the yearly farm spending bill: no president could set aside any more forest in six Western states. The bill came to Roosevelt, and within days he set aside 16 million more acres in those very states. What did he do with the bill?",
@@ -337,16 +289,79 @@
    "needs": "Say what the Sherman Antitrust Act forbade and what the company had done, for example: the act made it a crime to join rival firms together so that they need not compete, and this company had put rivals across the Northwest under one roof. Then farmers and shippers can point to railroads over steel."
   },
   "check": {
-   "of": "bf20ae850166",
-   "round": "k5",
-   "verdict": "fail",
-   "why": "New error of date. The stem says: 'In February 1902 President Theodore Roosevelt's government asked a court to break Northern Securities up. Morgan came to the White House, angry that no one had warned him.' In February (the 19th) the government only ANNOUNCED that it would sue. Attorney General Philander Knox filed the suit in the federal court at St. Paul on March 10, 1902, and Morgan came to the White House a few days after the announcement, before any court had been asked for anything (which is why he could still hope to 'fix it up'). Write: 'In February 1902 President Theodore Roosevelt's government announced that it would ask a court to break Northern Securities up.' In the context, 'when the case began' is better as 'when the suit was announced'. The rest of the mend is sound.",
-   "note": "",
+   "of": "3629d1fba9ca",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "Announced on February 19, 1902 and filed at St. Paul on March 10, so \"announced that it would ask a court\" and \"only five months\" are both right.",
    "sources": [
     "https://www.ebsco.com/research-starters/politics-and-government/us-supreme-court-rules-against-northern-securities",
     "https://en.wikipedia.org/wiki/Northern_Securities_Company",
-    "https://grokipedia.com/page/Northern_Securities_Company",
     "https://chroniclingamerica.loc.gov/lccn/sn83045462/1902-03-11/ed-1/seq-12.pdf"
+   ]
+  }
+ },
+ "6d269a30e4": {
+  "first": {
+   "question": "Grover Cleveland had been back in the White House for about two months when the stock market crashed in May 1893. More than 500 banks failed or shut their doors that year, great railroads went bankrupt, and by 1894 more than one worker in ten had no job. Cleveland called Congress back to Washington in August. He told the members that the trouble came chiefly from a law that Congress itself had passed in 1890, when Benjamin Harrison was president. What did that law have the government do?",
+   "answer": "Buy silver every month",
+   "choices": [
+    "Raise the tax on foreign goods",
+    "Buy silver every month",
+    "Pay pensions to more old soldiers",
+    "Sue companies that ran a whole trade"
+   ],
+   "context": "The Treasury had to buy 4.5 million ounces of silver a month with new paper notes, and people turned the notes in for gold. In 14 months it put out about $54 million of them and paid out about $49 million in gold, so savers and foreign lenders feared for the dollar, pulled their money out and brought on the panic. Congress ended the buying that fall; the other three laws were real ones of 1890 too."
+  },
+  "first_hash": "d912fa7299",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d912fa7299",
+    "was": {
+     "question": "Grover Cleveland had been back in the White House for about two months when the stock market crashed in May 1893. More than 500 banks failed or shut their doors that year, great railroads went bankrupt, and by 1894 more than one worker in ten had no job. Cleveland called Congress back to Washington in August. He told the members that the trouble came chiefly from a law that Congress itself had passed in 1890, when Benjamin Harrison was president. What did that law have the government do?",
+     "answer": "Buy silver every month",
+     "choices": [
+      "Raise the tax on foreign goods",
+      "Buy silver every month",
+      "Pay pensions to more old soldiers",
+      "Sue companies that ran a whole trade"
+     ],
+     "context": "The Treasury had to buy 4.5 million ounces of silver a month with new paper notes, and people turned the notes in for gold. In 14 months it put out about $54 million of them and paid out about $49 million in gold, so savers and foreign lenders feared for the dollar, pulled their money out and brought on the panic. Congress ended the buying that fall; the other three laws were real ones of 1890 too."
+    },
+    "why": "Congress passed four big laws in 1890 and nothing pointed to the silver one, nor said how silver could cause a crash. The law and the shrinking gold are now in the stem, and the key is the fear that made the panic. KEY CHANGED."
+   },
+   {
+    "round": "p15",
+    "from": "ad4ff3ed02",
+    "was": {
+     "question": "Grover Cleveland was back in the White House in March 1893. In May the stock market crashed, more than 500 banks failed or shut their doors that year, and by 1894 more than one worker in ten had no job. Cleveland put most of the blame on a law of 1890, which Congress had passed to please the owners of silver mines and farmers in debt. It made the Treasury buy 4.5 million ounces of silver every month and pay with new paper notes, and the Treasury gave gold to anyone who brought such a note back. It had held about $190 million in gold in 1890. By late April 1893 it had less than $100 million. That spring savers took their money out of the banks, and foreign lenders took theirs out of the country. What were they afraid of?",
+     "answer": "There would soon be no gold left",
+     "choices": [
+      "There would soon be no silver left",
+      "The government would tax their savings",
+      "There would soon be no gold left",
+      "The new notes would turn out to be forged"
+     ],
+     "context": "In 14 months the Treasury put out about $54 million of the new notes and paid out about $49 million in gold for them. Once the gold was gone, a paper dollar would be paid in silver and be worth less, so people hurried to get their money out while they could, and that rush brought on the panic. The economist Lawrence Reed lays the chief blame on \"the attempted force-feeding of the nation's money supply by government policy.\" Congress ended the buying of silver that fall."
+    },
+    "why": "room; why savers cared"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Congress passed a tariff law, a trust law and a pension law in 1890 too, and Cleveland hated high tariffs. Say: 'Anyone could change paper dollars for gold at the Treasury, and in 1893 people feared that its gold was running out.'"
+  },
+  "check": {
+   "of": "9fe186145bce",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://fee.org/articles/the-silver-panic/",
+    "https://grokipedia.com/page/Sherman_Silver_Purchase_Act",
+    "https://www.presidency.ucsb.edu/documents/special-session-message-0"
    ]
   }
  }
