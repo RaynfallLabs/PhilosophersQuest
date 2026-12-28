@@ -1,6 +1,11 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "4ca29b066f: no scene reader has read this stem",
+  "442e9c0e1c: no scene reader has read this stem",
+  "769635d120: no scene reader has read this stem",
+  "26e4429ade: no scene reader has read this stem"
+ ],
  "questions": {
   "e0663f4d01": {
    "fail": [],
@@ -18,11 +23,11 @@
    ],
    "flag": []
   },
-  "415dc00299": {
+  "4ca29b066f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(98>70)"
+    "voice: too_long(115>70)"
    ],
    "flag": []
   },
@@ -36,19 +41,21 @@
     "root_echo: only the key shares with the stem the word root(s): bank"
    ]
   },
-  "9b61b2db12": {
+  "442e9c0e1c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(114>70)"
+    "voice: too_long(116>70)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): notebook"
+   ]
   },
-  "31d4646905": {
+  "769635d120": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(108>70)"
+    "voice: too_long(107>70)"
    ],
    "flag": []
   },
@@ -60,11 +67,11 @@
    ],
    "flag": []
   },
-  "587fc38bb0": {
+  "26e4429ade": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(100>70)"
+    "voice: too_long(110>70)"
    ],
    "flag": []
   },
@@ -85,5 +92,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 4
 }

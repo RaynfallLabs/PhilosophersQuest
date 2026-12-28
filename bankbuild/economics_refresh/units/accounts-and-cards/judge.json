@@ -1,0 +1,111 @@
+{
+ "unit": "accounts-and-cards",
+ "questions": {
+  "e0663f4d01": {
+   "verdict": "ok",
+   "blind_pick": "A check in all but name, on money that earned interest. Right, by joining 'the bank would pay the store out of his savings' to 'A savings account paid interest'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A loan' falls to 'out of his savings' and 'Cash' to 'a store's name on it', so 'earned no interest' is the one strong rival (the belief that the old law must still bite). The stem is at 767 of 770 characters, so nothing can be added to it.",
+     "fix": "Change the loan choice so that it does not stand apart: 'A check in all but name, on money that the bank had lent them'. Cut ten characters of the stem to pay for it, for the stem and choices are nearly at the limit already."
+    }
+   ]
+  },
+  "500958dc0a": {
+   "verdict": "ok",
+   "blind_pick": "Debit card, prepaid card, credit card. Right, by whose money each one spends. Four orders of the same three names, and each wrong order is a mix-up that people do make. T1 has debit against credit already; the prepaid card is what is new.",
+   "issues": []
+  },
+  "415dc00299": {
+   "verdict": "revise",
+   "blind_pick": "An overdraft. Right, by knowing the word; a child who has never met it gets there by striking out, since a deposit is money coming in and a fee is only a part of what is told.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The rare word is found by elimination. 'A direct deposit' is money put in and no rival at all, and 'often for a fee' shuts out 'A late fee' as the name of the thing. 'Do much the same' also leaves unsaid what the bank does today: the scene reader had to supply that it pays the store and that the customer owes it back.",
+     "fix": "Say it plainly, and offer four bank words that all belong to running short or owing. End the stem: 'Many American banks do much the same when a customer pays with a debit card and has too little in his account. The bank pays the store for him, he owes the bank what he was short, and often there is a fee. What is this called?' Choices: 'An overdraft' (key) / 'A bounced check' / 'A credit limit' / 'A grace period'. (About 630 characters in all.)"
+    }
+   ]
+  },
+  "6ca059e3cb": {
+   "verdict": "ok",
+   "blind_pick": "It is refused, since the bank still keeps back $100. Right, by taking the hold from the $120. The balance on the screen and the $20 of gas are both good traps. This is the hidden working part, and it is keyed. The gate's flag on 'bank' is cleared: the word points nowhere.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A card must rest until a bill is paid' is a rule that nobody believes, so the second 'refused' is no real rival.",
+     "fix": "'It is refused, since the station has taken $100 from him', which is what many people think a hold is. 'Until then nothing has been paid' makes it wrong."
+    }
+   ]
+  },
+  "9b61b2db12": {
+   "verdict": "revise",
+   "blind_pick": "Her own notes of what she bought that month. Right, because it is the careful habit among the four, and because it is the only record that is not the bank's or the company's.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's GAP is still open. The notes appear for the first time in the key: the stem never says that she keeps any. And 'The company's name, looked up on the internet' fits too, since the name on a statement often belongs to a shop that a buyer does know under another name, and looking it up is what most people would do first.",
+     "fix": "Put everything that she has to hand in the stem, and ask what would settle it. Stem: 'Rita's bank sends her a statement each month, a list of every payment from her account. One line says $7, to a company that she does not know. It may be a thief's. Until 2010 a gang took less than $10 each from more than a million stolen cards, for false companies with names almost the same as real ones. Or it may be hers: she buys many small things, and a shop may use another name on a statement. She has a notebook in which she writes down each thing that she buys and its price, last month's statement, and a phone. What would best show her that the $7 was not hers?' Choices: 'Nothing for $7 in her notebook that month' (key) / 'No payment to that company the month before' / 'No shop of that name on any street she knows' / 'A real company of that name, found by phone'. (743 characters with the choices; the limit is 770.) The fact-checker should source the line about a shop's other name."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "A moral tell: writing down what one buys is the thrifty, careful choice, and 'the balance for that day' and 'last month's statement' could not show it on any reading.",
+     "fix": "The rewrite above gives her all four things, so that the choice is about what each can prove and not about who is careful."
+    }
+   ]
+  },
+  "31d4646905": {
+   "verdict": "ok",
+   "blind_pick": "They had the money, and had not known they were short. Right, by reasoning: they paid in, so they had it; only the text was new, so they had not known. A two-by-two in which each half can be wrong.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'They had the money' is a little more than the study shows: the context says that some could have borrowed it cheaply.",
+     "fix": "'They could find the money, and had not known they were short', and the same words in the other three. (About 760 characters in all.)"
+    }
+   ]
+  },
+  "cd8097e3db": {
+   "verdict": "ok",
+   "blind_pick": "Kai would have less to lose by waiting. Right, by following what waiting costs him under each rule. The four turn the same words about, and the thief and the bank are real rivals. T4 the-credit-card asks who had the stronger reason before and after its $50 law; this is a grade simpler and about the owner's delay.",
+   "issues": []
+  },
+  "587fc38bb0": {
+   "verdict": "revise",
+   "blind_pick": "$6, since nothing was paid or lent. Right, from 'Luis said no' and 'declined'; but 'a refused card brings a fee' was not shut out by anything I had read.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's GAP is still open. 'His bank has the usual rules' tells a reader that there are rules that he ought to know, and gives none. Luis said no to a fee for being PAID FOR. A fee for being refused would be another fee, and nothing in the stem says that there is none, so 'Less than $6, since a refused card brings a fee' fits.",
+     "fix": "Tell the feared thing that does not happen, and key what his 'no' spared him. Stem: 'Luis has $6 in his checking account. When he opened it, the bank asked him something that American banks have had to ask since 2010. If he uses his debit card when his money has run out, should the bank pay the store for him, and charge him a fee for doing so? Luis said no. Today he orders a $9 burger, the machine says \"declined,\" and he leaves without it. He worries all the way home, but he still has his $6, for his bank charges nothing when a card is refused. Suppose that he had said yes, and that the bank had paid for him. What would he have now?' Choices: 'The burger, and a debt of more than $3' (key) / 'The burger, and a debt of just $3' / 'The burger, and a debt of the fee alone' / 'The burger, and his $6 still to spend'. (702 characters with the choices; the limit is 770.) Each wrong choice forgets one thing: the fee, the part of the price that the bank lent, or that his own $6 goes first. Keep `side` as 'used'."
+    }
+   ]
+  },
+  "3af3957c0e": {
+   "verdict": "ok",
+   "blind_pick": "Ten fees, since the largest used up his money. Right, by counting it through. 'One fee, since he was short the same sum' is the good first guess, and eleven is worse than the key, so the harshest choice does not win. The old rule is told as the rule of its time.",
+   "issues": []
+  },
+  "898171f873": {
+   "verdict": "ok",
+   "blind_pick": "Lent it to the company until Tapper went shopping. Right, partly from 'others whom the company owed'. 'Paid for goods' is what nearly everyone believes, and it pulls well.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Others whom the company owed' stands near to 'lent', and the scene reader wrote down 'Lent the $50 to the company' before he had seen a choice. The words are needed to shut out 'a small share', so the tell is the price of a fair stem.",
+     "fix": "If the choice about a share is changed (for example to 'Given it to the company, as it turned out'), the stem could say 'wait his turn, far back in a long line'. Otherwise leave it."
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 3 to revise; all ten picked right blind. Sides: 4 is, 4 used, 2 abused, and each tag fits. The hidden working part (the hold) is keyed, no figure is keyed as if it were fixed, no bank is praised or blamed outside the Wells Fargo case, and the harshest choice is not the habit of the key. Core: all of 'what it is' and 'how it is used well' is asked. Of the hurts, the order of payments and the gift card are asked; the plainest one, a small purchase that brings a fee larger than itself, is only in the context of the overdraft question. The rewrite of Luis's burger brings it nearer ('a debt of more than $3'). Both scene notes marked GAP (Rita, Luis) are still open, for the draft was not changed after that reading. No context makes a wrong choice of another question true."
+}

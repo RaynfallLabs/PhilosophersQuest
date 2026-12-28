@@ -1,0 +1,488 @@
+{
+ "unit": "your-good-name-with-lenders",
+ "questions": {
+  "f450e0c511": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a person who has never borrowed has no record at the credit bureaus",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-report-finds-26-million-consumers-are-credit-invisible/",
+     "note": "The CFPB calls them 'credit invisibles', people who 'do not have any credit record'."
+    },
+    {
+     "claim": "Credit bureaus are companies fed by lenders, card companies and other creditors",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-report-en-309/",
+     "note": "Lenders are not forced to report ('Creditors are not required to report to every credit reporting company'); the stem says how it works, not that it must."
+    },
+    {
+     "claim": "WRONG: a good record, since he never missed a payment / since the house and truck are paid for",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-report-en-309/",
+     "note": "Both false: a report holds accounts with creditors, collections, public records and looks; a cash purchase is sent in by nobody."
+    },
+    {
+     "claim": "WRONG: a poor record, since he never paid back a loan",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-report-finds-26-million-consumers-are-credit-invisible/",
+     "note": "False: no record is not a bad one."
+    },
+    {
+     "claim": "CONTEXT: a bank may still lend to him, judging by pay and savings",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-report-finds-26-million-consumers-are-credit-invisible/",
+     "note": "People with no record 'face greater hurdles in getting credit', which is not a bar."
+    }
+   ]
+  },
+  "a17c15b0b2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: a score sorts people into groups with the same odds and cannot tell one member from another",
+     "result": "ok",
+     "source": "https://www.fico.com/blogs/are-fico-scores-artificially-inflated",
+     "note": "FICO's own illustration: at 660, ten borrowers repay for each one who does not. Vera's nine in ten is a made-up figure of the right size."
+    },
+    {
+     "claim": "A score is worked out from the credit report, and a higher one may bring a better interest rate",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-score-en-315/",
+     "note": ""
+    },
+    {
+     "claim": "WRONG: the score shows that she had less money, or needed it more",
+     "result": "ok",
+     "source": "https://www.myfico.com/credit-education/whats-not-in-your-credit-score",
+     "note": "False: a FICO score leaves out salary, occupation and 'any information not found in your credit report'; Experian says that income and bank balances are not in the report."
+    },
+    {
+     "claim": "A short record with nothing bad in it can score below a long one",
+     "result": "ok",
+     "source": "https://www.myfico.com/credit-education/whats-in-your-credit-score",
+     "note": "Length of history is 15% of a FICO score; 'having a longer credit history is positive'."
+    },
+    {
+     "claim": "CONTEXT: 'All ten pay a little more, to make up for the one who does not pay back his loan'",
+     "result": "uncertain",
+     "source": "https://www.fico.com/blogs/are-fico-scores-artificially-inflated",
+     "note": "Two slips of wording. The tenth man does not pay, so not 'all ten pay'. And it is not 'a little': if one of ten equal $1,000 loans is lost whole, the nine must make up $1,000, about $111 each (worked out), an extra ninth of what each borrowed. Fix: 'All ten are charged more, so that the nine who pay back make up for the one who does not.'"
+    },
+    {
+     "claim": "CONTEXT: a score is no judgment of how rich or good a person is; payments on time help the next loan",
+     "result": "ok",
+     "source": "https://www.myfico.com/credit-education/credit-payment-history",
+     "note": "Payment history is 35% of the score."
+    }
+   ]
+  },
+  "91639cb4e8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the letters came from people the storekeeper had picked, the reports did not",
+     "result": "ok",
+     "source": "https://www.perlego.com/book/773910/creditworthy-a-history-of-consumer-surveillance-and-financial-identity-in-america-pdf",
+     "note": "Lauer: the Tappans gave credit to anyone with 'respectable letters', which were easy to get by persistence or collusion, and they lost heavily by them."
+    },
+    {
+     "claim": "Lewis Tappan and his brother sold silk in New York; storekeepers paid months later",
+     "result": "ok",
+     "source": "https://fhmagazine.org/financial-history-issue-120-winter-2017/0519470001489062195/p12",
+     "note": "Arthur Tappan & Co., with Lewis his partner from the 1820s. Country stores bought on six months' credit. Arthur had preferred cash until the 1830s."
+    },
+    {
+     "claim": "Letters from a minister or a friend at home",
+     "result": "ok",
+     "source": "https://www.perlego.com/book/773910/creditworthy-a-history-of-consumer-surveillance-and-financial-identity-in-america-pdf",
+     "note": "Lauer names clergymen, lawyers, bankers and business associates as the writers, so 'minister' is sourced. 'A friend' is a fair gloss, not a quotation; 'another merchant at home' would be nearer."
+    },
+    {
+     "claim": "In 1837 so many buyers failed to pay that the brothers could not pay their debts",
+     "result": "ok",
+     "source": "https://fhmagazine.org/financial-history-issue-120-winter-2017/0519470001489062195/p12",
+     "note": "Over $1 million owed by May 1837, payments suspended; Arthur later paid all of it. A second source says that the failure came of hundreds of thousands of dollars owed by country merchants."
+    },
+    {
+     "claim": "In 1841 Tappan began to sell reports to other merchants",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lewis_Tappan",
+     "note": "Mercantile Agency, summer of 1841."
+    },
+    {
+     "claim": "The reports covered storekeepers 'all over the country' from the start",
+     "result": "uncertain",
+     "source": "https://www.cambridge.org/core/journals/business-history-review/article/god-and-dun-bradstreet-18411851/97E0D78274B9099F5DB73E9B0C5931AE",
+     "note": "Too wide for 1841. His first writers were mostly in the Northern states (about 150 in the Northeast by 1843, by a search extract), and the agency's books hold 'few entries on southern firms' before 1845. Thoreau did call it an office 'for the whole country' in 1843. Fix: 'reports on storekeepers in distant towns', or 'in time, all over the country'."
+    },
+    {
+     "claim": "Twice a year lawyers in their towns wrote to him",
+     "result": "ok",
+     "source": "https://amistadresearchcenter.org/blog/the-mercantile-agency-a-curious-relationship-of-credit-reporting-and-abolitionism",
+     "note": "Correspondents 'would twice annually submit reports'. They were attorneys, ministers and fellow abolitionists at first, mostly lawyers later. The stem does not say 'only lawyers', so it stands."
+    },
+    {
+     "claim": "'In secret', about how each man lived and paid",
+     "result": "ok",
+     "source": "https://fhmagazine.org/financial-history-issue-120-winter-2017/0519470001489062195/p13",
+     "note": "'In the early years, Tappan's correspondents worked in secret'. The questions asked after character, habits and worth (Amistad Research Center)."
+    },
+    {
+     "claim": "WRONG: a lawyer knew him better than a friend or minister",
+     "result": "ok",
+     "source": "https://www.perlego.com/book/773910/creditworthy-a-history-of-consumer-surveillance-and-financial-identity-in-america-pdf",
+     "note": "No source says so, and lawyers wrote letters of recommendation too."
+    },
+    {
+     "claim": "WRONG: it was written later than the letters",
+     "result": "ok",
+     "source": "https://amistadresearchcenter.org/blog/the-mercantile-agency-a-curious-relationship-of-credit-reporting-and-abolitionism",
+     "note": "A report could be up to half a year old when read, while a letter was got for the trip. No source gives freshness as the reason."
+    },
+    {
+     "claim": "WRONG: it came from someone in his own town",
+     "result": "ok",
+     "source": "https://www.perlego.com/book/773910/creditworthy-a-history-of-consumer-surveillance-and-financial-identity-in-america-pdf",
+     "note": "True of the letters as well, so not the difference."
+    },
+    {
+     "claim": "CONTEXT: a merchant could hear the report read out",
+     "result": "ok",
+     "source": "https://www.library.hbs.edu/hc/credit/credit3b.html",
+     "note": "A clerk read it aloud in the reporting room."
+    },
+    {
+     "claim": "CONTEXT: the lawyers were paid in debt-collecting work, not money",
+     "result": "ok",
+     "source": "https://snaccooperative.org/view/5099032",
+     "note": "Read as a search extract (the page timed out): 'not compensated directly', but 'granted exclusive rights to collect the debts owed to Tappan's subscribers'."
+    },
+    {
+     "claim": "CONTEXT: the firm later said that Lincoln had been one of them",
+     "result": "ok",
+     "source": "https://time.com/archive/6750827/business-old-credit-raters",
+     "note": "Time, March 6, 1933: R. G. Dun & Co. 'is proud of the fact'. PBS, Financial History and Grokipedia repeat it as fact; the Papers of Abraham Lincoln do not mention it. 'The firm later said' is the right wording."
+    }
+   ]
+  },
+  "c5b8eef02b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: what the loan gives that saving does not is a record of a debt paid on time",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-study-shows-financial-product-could-help-consumers-build-credit/",
+     "note": "Payments appear on the credit report. For people with no other loan it raised the chance of having a score by 24 percent."
+    },
+    {
+     "claim": "How the loan works: the lender's own money, locked, paid for by the month, handed over at the end",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-study-shows-financial-product-could-help-consumers-build-credit/",
+     "note": "$300 to $1,000, 6 to 24 months, interest and fees included. Experian: 'Once you've paid the full loan amount, you'll get back the balance.' 12 x $50 = $600."
+    },
+    {
+     "claim": "WRONG: $600 to show / a habit of saving",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-study-shows-financial-product-could-help-consumers-build-credit/",
+     "note": "Not differences for Rosa: $50 a month gives $600 too, and she saves already. (The study did find that savings rose by $253 on average, but the stem shuts that out for her.)"
+    },
+    {
+     "claim": "WRONG: interest on the money that she puts in",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/what-is-a-credit-builder-loan/",
+     "note": "In the stem she pays interest. Some lenders do hand part of it back, but this one is not said to."
+    },
+    {
+     "claim": "CONTEXT: paying on time counts for more than anything else in a score",
+     "result": "ok",
+     "source": "https://www.myfico.com/credit-education/credit-payment-history",
+     "note": "35 percent, the largest part."
+    },
+    {
+     "claim": "CONTEXT: 'small sums show it as well as large ones'",
+     "result": "uncertain",
+     "source": "https://www.myfico.com/credit-education/credit-payment-history",
+     "note": "No source found says that a small loan counts the same as a large one; myFICO says that late items for small amounts have less impact than large ones. Fix: 'and small sums show it too'."
+    },
+    {
+     "claim": "CONTEXT: 'When a government office studied these credit builder loans in 2020'",
+     "result": "error",
+     "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-study-shows-financial-product-could-help-consumers-build-credit/",
+     "note": "2020 is the year of the report (July 13, 2020), not of the study: people were enrolled from September 2014 to February 2015, all at one Midwestern credit union. Fix: 'A government study of one lender's credit builder loans, printed in 2020, found that about four in ten borrowers had paid late at least once.'"
+    },
+    {
+     "claim": "CONTEXT: about four in ten paid late at least once, and a late payment goes on the record",
+     "result": "ok",
+     "source": "https://files.consumerfinance.gov/f/documents/cfpb_targeting-credit-builder-loans_report_2020-07.pdf",
+     "note": "39 percent in the report, about 40 percent in its guide (search extracts). A paper of 2022 on the same data puts it at 40 percent more than 30 days late, which is late enough to be reported."
+    }
+   ]
+  },
+  "9e090553a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the report shows the look, not the decision",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/does-a-declined-loan-appear-on-your-credit-report/",
+     "note": "A declined loan 'doesn't appear on your credit report'; the look shows the date and the company's name. The bureaus 'don't receive information on whether or not your credit applications are approved'."
+    },
+    {
+     "claim": "The letter gives the reason, and he may then see his report free",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/my-credit-application-was-denied-because-of-my-credit-report-what-can-i-do-en-1253/",
+     "note": "Main reasons, the name of the bureau, and a free copy within 60 days when the report played a part."
+    },
+    {
+     "claim": "Lenders cannot see that he looked, and it does no harm",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-hard-credit-inquiry-en-1317/",
+     "note": "'Soft inquiries are shown only to you' and 'will not affect your credit scores'."
+    },
+    {
+     "claim": "WRONG: the report says that he was turned down / gives the reason",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/does-a-declined-loan-appear-on-your-credit-report/",
+     "note": "False of what the report says. The question asks what the bank can LEARN, though, and a look with no new account after it lets a lender guess; the judge's wording ('What does his report say of the first?') closes that."
+    },
+    {
+     "claim": "WRONG: nothing at all",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-hard-credit-inquiry-en-1317/",
+     "note": "False: a hard inquiry can be seen by others who buy the report."
+    },
+    {
+     "claim": "CONTEXT: a few points for most people; off the list in about two years",
+     "result": "ok",
+     "source": "https://www.myfico.com/credit-education/credit-reports/credit-checks-and-inquiries",
+     "note": "'less than five points' for most people, more for one with a short history such as Theo; listed for up to two years, counted by FICO for one."
+    }
+   ]
+  },
+  "3b089eddec": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the stranger's loan comes off, the true late payment stays",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/15/1681i",
+     "note": "Items found inaccurate, incomplete or not verifiable must be deleted or mended. CFPB: no one can have accurate late payments removed."
+    },
+    {
+     "claim": "A law of 1970; checks with the lenders; free of charge",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/15/1681i",
+     "note": "Fair Credit Reporting Act, October 26, 1970. The first text already required a check within 'a reasonable period of time'."
+    },
+    {
+     "claim": "CONTEXT: usually within 30 days",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fair_Credit_Reporting_Act",
+     "note": "The 30 days came with the amendments of 1996. The context does not date them to 1970, so it stands."
+    },
+    {
+     "claim": "WRONG: both off / late bill off / both stay",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-information-stay-on-my-credit-report-en-323/",
+     "note": "All false under the rule given in the stem."
+    },
+    {
+     "claim": "CONTEXT: Equifax mixed up Julie Miller of Oregon with another Julie Miller",
+     "result": "ok",
+     "source": "https://www.insideprivacy.com/financial-privacy/judge-reduces-punitive-damages-awarded-against-equifax-in-fcra-suit/",
+     "note": "Her file was merged with that of a different person of the same name and a similar Social Security number."
+    },
+    {
+     "claim": "CONTEXT: she 'wrote to Equifax ... eight times in two years'",
+     "result": "uncertain",
+     "source": "https://www.nbcnews.com/businessmain/woman-wins-18-6-million-two-year-battle-over-credit-6c10772195",
+     "note": "The sources with eight say 'contacted' (NBC, AP) or 'tried' (ABC), and one paper has her filling in faxed forms; the lawyers at Mintz say that she 'wrote' nine times. Fix: 'tried eight times in two years to have her report put right, for Equifax, one of the big credit bureaus, had mixed her up with another Julie Miller'."
+    },
+    {
+     "claim": "CONTEXT: $18.6 million in 2013, cut by a judge to about $1.8 million",
+     "result": "ok",
+     "source": "https://www.insideprivacy.com/financial-privacy/judge-reduces-punitive-damages-awarded-against-equifax-in-fcra-suit/",
+     "note": "July 2013: $180,000 plus about $18.4 million. Judge Anna Brown cut the second sum to $1.62 million in January 2014; together $1.8 million."
+    }
+   ]
+  },
+  "391eee9ab3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a landlord hands over the home first and is paid month by month",
+     "result": "ok",
+     "source": "https://experian.com/blogs/ask-experian/what-landlords-look-for-credit-check",
+     "note": "'Landlords want tenants who pay rent on time, so they often run a credit check'. The likeness to a lender is reasoning, and holds."
+    },
+    {
+     "claim": "WRONG: he can see how much money Ahmed has in the bank",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/are-bank-accounts-affect-credit-report/",
+     "note": "False: bank balances 'cannot appear on your credit reports at all'."
+    },
+    {
+     "claim": "WRONG: he would have to pay if Ahmed did not pay his debts",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/cosigning-loan-faqs",
+     "note": "False: only one who signs for the debt owes it."
+    },
+    {
+     "claim": "WRONG: he can see whether Ahmed is likely to keep his job",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/does-a-credit-report-show-income/",
+     "note": "False: names of employers may be listed, nothing about how safe a job is."
+    },
+    {
+     "claim": "The landlord asks with permission",
+     "result": "ok",
+     "source": "https://experian.com/blogs/ask-experian/what-landlords-look-for-credit-check",
+     "note": "Usual practice. The sheet cites a second Experian page for the permission, not opened here."
+    },
+    {
+     "claim": "CONTEXT: the report says nothing of what a person earns or has saved",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/does-a-credit-report-show-income/",
+     "note": "'Income is not part of your credit report.'"
+    }
+   ]
+  },
+  "44a3938679": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the late payments show on both reports",
+     "result": "ok",
+     "source": "https://experian.com/blogs/ask-experian/how-cosigning-affects-credit",
+     "note": "'the loan and its payment history appear on your credit reports as well as the reports that belong to the primary borrower'."
+    },
+    {
+     "claim": "June has promised to pay the whole loan",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/cosigning-loan-faqs",
+     "note": "'You may have to pay up to the full amount of the debt.'"
+    },
+    {
+     "claim": "Nobody need tell her that he is late",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/bank-may-not-notify-you-when-cosigner-fails-to-pay/",
+     "note": "'The lender is not required to notify you.'"
+    },
+    {
+     "claim": "WRONG: his alone / hers alone / neither, since it was paid back",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/how-long-do-late-payments-stay-on-credit-reports/",
+     "note": "All false: both files carry the loan, and paying up does not remove the lateness."
+    },
+    {
+     "claim": "CONTEXT: in most states the bank could come to her first",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/cosigning-loan-faqs",
+     "note": "FTC: the creditor can collect 'without first trying to collect from the borrower', but 'in some states' must try him first. No count of states found; 'most' is a fair reading."
+    },
+    {
+     "claim": "CONTEXT: if he had stopped paying, 'the car would still have been his'",
+     "result": "error",
+     "source": "https://consumer.ftc.gov/articles/vehicle-repossession",
+     "note": "False of the case it is said of. A car loan is secured on the car, and 'in many states, your lender can take your car as soon as you default'; the CFPB's page on co-signing a car loan says the same. What is true is that signing gives June no right to it (FTC). Fix: 'She would have owed it all, and the car would never have been hers.'"
+    }
+   ]
+  },
+  "d04b61b4e6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the line records how he paid, so paying the bill does not remove it",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/how-long-do-late-payments-stay-on-credit-reports/",
+     "note": "Paying the past-due balance 'won't remove the late payments from your credit history'."
+    },
+    {
+     "claim": "Two months late is late enough to be reported",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/how-long-do-late-payments-stay-on-credit-reports/",
+     "note": "Lenders report from 30 days late."
+    },
+    {
+     "claim": "The law lets it stay up to seven years, and then it must come out",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/15/1681c",
+     "note": "15 U.S.C. 1681c(a)(5). Exceptions (reports for loans of $150,000 or more, jobs at $75,000 or more) are above this grade."
+    },
+    {
+     "claim": "WRONG: a penalty to be sat out",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/15/1681c",
+     "note": "False: the law sets a longest time, not a term to serve."
+    },
+    {
+     "claim": "WRONG: he may be short of money now / good payments push it out",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/15/1681c",
+     "note": "False: it tells of two years ago, and it leaves by the calendar."
+    },
+    {
+     "claim": "CONTEXT: it counts for less as time goes by",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/how-long-do-late-payments-stay-on-credit-reports/",
+     "note": "'The impact of late payments can also diminish as time goes on.'"
+    },
+    {
+     "claim": "CONTEXT: no company can wipe out true bad news for a fee",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/fixing-your-credit-faqs",
+     "note": "'Companies that promise to repair your credit can't remove true information.'"
+    }
+   ]
+  },
+  "bce0e2424f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: she will take one loan, but may use all the cards",
+     "result": "ok",
+     "source": "https://www.myfico.com/credit-education/blog/rate-shop",
+     "note": "Card applications in a row suggest that a person 'might be seeking multiple new lines of credit'; looks for one car loan are shopping for a rate."
+    },
+    {
+     "claim": "Five looks for one car loan in a week count as one",
+     "result": "ok",
+     "source": "https://www.myfico.com/credit-education/blog/rate-shop",
+     "note": "Within 14 days in older FICO scores, 45 in newer."
+    },
+    {
+     "claim": "Many looks in a short time pull a score down",
+     "result": "ok",
+     "source": "https://www.myfico.com/credit-education/credit-reports/credit-checks-and-inquiries",
+     "note": ""
+    },
+    {
+     "claim": "WRONG: she need not pay back a card",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-score-en-315/",
+     "note": "False: a card balance is debt and counts as such."
+    },
+    {
+     "claim": "WRONG: she could do without the cards / will owe more for the car",
+     "result": "ok",
+     "source": "https://www.myfico.com/credit-education/blog/rate-shop",
+     "note": "Neither is given as the reason; the score takes no note of need, and a larger debt would tell against the car."
+    },
+    {
+     "claim": "CONTEXT: six looks or more, up to eight times as likely to go bankrupt as people with none",
+     "result": "ok",
+     "source": "https://www.myfico.com/credit-education/credit-reports/credit-checks-and-inquiries",
+     "note": "Compared with 'people with no inquiries on their reports'. The page says 'eight times more likely'."
+    },
+    {
+     "claim": "CONTEXT: a look at one's own report does not count",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/does-it-hurt-my-credit-to-check-my-credit-report-en-1229/",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Both errors, and all four doubtful points but one (Tappan's 'all over the country'), are in contexts; every key and every wrong choice holds. The judge's rewrites, checked for fact: Vera, Theo, Nick and Grace are sound. Rosa's new key ('If she stops paying, it still has the $600') is sound: lenders may take what is owed from the locked account (search extracts from Experian and others). DO NOT take the judge's new wrong choice for Ahmed ('He can see in it whether Ahmed has paid his rent before'): it can be true. A TransUnion survey found rent reported to the bureaus for 13 percent of renters in 2025 (Kansas City Fed, https://www.kansascityfed.org/research/economic-review/building-credit-with-rent-data-the-potential-effects-of-rent-reporting-on-the-credit-scores-of-us-renters/), and unpaid rent can show as a collection. Not opened: the FDIC paper and Triedman's paper (PDFs that WebFetch could not read), the Miller opinion (blocked) and the SNAC page (timed out)."
+}

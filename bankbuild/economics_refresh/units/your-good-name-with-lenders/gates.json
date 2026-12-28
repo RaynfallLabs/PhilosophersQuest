@@ -1,6 +1,13 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "bcf220436d: no scene reader has read this stem",
+  "8dc7d62815: no scene reader has read this stem",
+  "fceab6ec6d: no scene reader has read this stem",
+  "09c7fbbe84: no scene reader has read this stem",
+  "c8bef6d84f: no scene reader has read this stem",
+  "6b00691cfa: no scene reader has read this stem"
+ ],
  "questions": {
   "f450e0c511": {
    "fail": [],
@@ -10,39 +17,37 @@
    ],
    "flag": []
   },
-  "a17c15b0b2": {
+  "bcf220436d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(111>70)"
+    "voice: too_long(112>70)"
    ],
    "flag": []
   },
-  "91639cb4e8": {
+  "8dc7d62815": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(107>70)"
+    "voice: too_long(104>70)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): wrot"
    ]
   },
-  "c5b8eef02b": {
+  "fceab6ec6d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(100>70)"
+    "voice: too_long(108>70)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): pay"
-   ]
+   "flag": []
   },
-  "9e090553a1": {
+  "09c7fbbe84": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(113>70)"
+    "voice: too_long(116>70)"
    ],
    "flag": []
   },
@@ -74,22 +79,22 @@
     "root_echo: only the key shares with the stem the word root(s): sign"
    ]
   },
-  "d04b61b4e6": {
+  "c8bef6d84f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(102>70)"
+    "voice: too_long(125>70)"
    ],
    "flag": []
   },
-  "bce0e2424f": {
+  "6b00691cfa": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>70)"
+    "voice: too_long(113>70)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 6
 }
