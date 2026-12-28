@@ -1,0 +1,74 @@
+{
+ "c79b35d352": {
+  "first": {
+   "question": "Children on remote ranches in the Red Centre of Australia's Outback live so far from any school that many learn through the School of the Air, by radio from 1951 and now by internet. Summer days there are often hotter than 95°F (35°C), yet some winter nights fall below freezing. What kind of natural region is the Red Centre?",
+   "answer": "the desert",
+   "choices": [
+    "the desert",
+    "the savanna",
+    "the rainforest",
+    "the temperate forest"
+   ],
+   "context": "The Red Centre is desert, where very little rain falls in most years. Australia's savanna spreads across its tropical north, and its rainforest grows along the wet north-east coast."
+  },
+  "first_hash": "94e6c97ffa",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "94e6c97ffa",
+    "was": {
+     "question": "Children on remote ranches in the Red Centre of Australia's Outback live so far from any school that many learn through the School of the Air, by radio from 1951 and now by internet. Summer days there are often hotter than 95°F (35°C), yet some winter nights fall below freezing. What kind of natural region is the Red Centre?",
+     "answer": "the desert",
+     "choices": [
+      "the desert",
+      "the savanna",
+      "the rainforest",
+      "the temperate forest"
+     ],
+     "context": "The Red Centre is desert, where very little rain falls in most years. Australia's savanna spreads across its tropical north, and its rainforest grows along the wet north-east coast."
+    },
+    "why": "The stem gave heat and cold but no word on rain, so a savanna fitted too: it now says how seldom rain falls. The card's 'only about 6 inches' was wrong for the Red Centre (its stations average about 11) and is corrected."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A desert is known by how little rain falls, and the stem gives only heat and cold; ranches and heat also suit a savanna. Add a word on the rain: 'little rain falls, and in some years almost none'."
+  }
+ },
+ "0b993e934c": {
+  "first": {
+   "question": "Siberia, the vast northern part of Russia in Asia, is famous for its long, harsh winters: in much of it the temperature often drops below -40°F (-40°C). Its summers are short and mild. Which natural region covers most of Siberia?",
+   "answer": "the taiga",
+   "choices": [
+    "the taiga",
+    "the tundra",
+    "the steppe",
+    "the ice cap"
+   ],
+   "context": "Most of Siberia is taiga, the great forest of spruce, pine, fir and larch that also stretches across Canada and Alaska. The treeless tundra is only a belt along Siberia's Arctic coast, and grassy steppe reaches into its south-west; at -40 degrees, the Fahrenheit and Celsius scales read the same."
+  },
+  "first_hash": "2b79d56c6c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2b79d56c6c",
+    "was": {
+     "question": "Siberia, the vast northern part of Russia in Asia, is famous for its long, harsh winters: in much of it the temperature often drops below -40°F (-40°C). Its summers are short and mild. Which natural region covers most of Siberia?",
+     "answer": "the taiga",
+     "choices": [
+      "the taiga",
+      "the tundra",
+      "the steppe",
+      "the ice cap"
+     ],
+     "context": "Most of Siberia is taiga, the great forest of spruce, pine, fir and larch that also stretches across Canada and Alaska. The treeless tundra is only a belt along Siberia's Arctic coast, and grassy steppe reaches into its south-west; at -40 degrees, the Fahrenheit and Celsius scales read the same."
+    },
+    "why": "Long, bitter winters and short summers are taught of the tundra too: the stem now says which trees grow there, which rules out every treeless region, and the temperate forest takes the ice cap's place as a live wrong choice."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what grows there: trees such as larch, spruce and pine that can stand such cold, mile after mile. Long, bitter winters and short summers are just how tundra is taught too, so two of the four fit."
+  }
+ }
+}

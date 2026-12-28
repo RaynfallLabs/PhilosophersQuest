@@ -38,28 +38,6 @@
   "needs": "",
   "batch": "s1_b01"
  },
- "8129ead999": {
-  "retell": "Singapore is at the end of the Malay Peninsula. Which climate zone is it in?",
-  "guessed": [
-   "That it is almost on the equator: the stem does not say it, though it is what I need to know.",
-   "Whether 'climate zone' means tropical, temperate and polar, or a finer kind such as rainforest or monsoon."
-  ],
-  "could_be": [
-   "the tropical zone",
-   "tropical rainforest",
-   "subtropical"
-  ],
-  "fits": {
-   "the tropical zone": "could be: it is almost on the equator, if I know that",
-   "the subtropical zone": "could be to one who knows only that it is warm; the stem does not say how near the equator",
-   "the south temperate zone": "no, it is north of the equator and hot",
-   "the north temperate zone": "no, that is for places far from the equator"
-  },
-  "left_asking": "none",
-  "verdict": "thin",
-  "needs": "The towers say nothing of climate, and 'subtropical' tempts. Give the fact that settles it: Singapore lies only about 137 km north of the equator, so every month is hot and wet and there is no winter.",
-  "batch": "s1_b01"
- },
  "14a6b18f47": {
   "retell": "A snow-topped volcano on Hawaii's Big Island is the state's highest point, with a name that means white mountain. Which?",
   "guessed": [],
@@ -97,30 +75,6 @@
   "needs": "",
   "batch": "s2_b02"
  },
- "838b7d1236": {
-  "retell": "A neighborhood of bright houses climbs a hill over Cape Town, a port on Africa's Atlantic coast. Which climate zone is Cape Town in?",
-  "guessed": [
-   "Cape Town's weather and how far it is from the equator: not a word of either",
-   "Which list of climate zones is meant",
-   "That it is at the southern end of the continent"
-  ],
-  "could_be": [
-   "The temperate zone",
-   "A Mediterranean climate",
-   "The tropical zone, since it is in Africa",
-   "Desert or dry"
-  ],
-  "fits": {
-   "the north temperate zone": "could be by the stem alone: Morocco is on Africa's Atlantic coast too",
-   "the south polar zone": "no, because Africa does not reach so far",
-   "the south temperate zone": "could be, if I know the city is at the southern end; the stem does not say",
-   "the tropical zone": "could be by the stem alone: most of Africa's Atlantic coast is tropical"
-  },
-  "left_asking": "Where in Africa is Cape Town, then?",
-  "verdict": "gap",
-  "needs": "Africa's Atlantic coast runs through three of the four zones, and the stem does not say how far south the city is. Say that Cape Town stands near the southern end of Africa, well south of the Tropic of Capricorn, with mild, rainy winters and warm, dry summers.",
-  "batch": "s2_b06"
- },
  "7cf916ed58": {
   "retell": "One state alone lies in the tropics, and its capital is warm in January; which?",
   "guessed": [
@@ -140,25 +94,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b07"
- },
- "955981b881": {
-  "retell": "Icebergs break off a glacier on Greenland's west coast into the Ilulissat Icefjord; which climate zone is that in?",
-  "guessed": [
-   "How far north on the coast it lies"
-  ],
-  "could_be": [
-   "the polar zone"
-  ],
-  "fits": {
-   "the north polar zone": "could be: ice and Greenland",
-   "the north temperate zone": "could be: the south of Greenland's west coast lies below the Arctic Circle, and the stem does not say how far north the icefjord is",
-   "the south temperate zone": "no, because Greenland is in the north",
-   "the south polar zone": "no, because Greenland is in the north"
-  },
-  "left_asking": "Is all of Greenland's west coast in the polar zone?",
-  "verdict": "thin",
-  "needs": "Say how far north it lies, such as about 250 km north of the Arctic Circle, or that the sun never sets there in midsummer. The south of that same coast is in the temperate zone, so 'the west coast of Greenland' does not settle it.",
-  "batch": "s2_b13"
  },
  "8b2deea7e5": {
   "retell": "A spire in Rockhampton marks a line round the globe that also crosses central Australia and Sao Paulo; name it.",

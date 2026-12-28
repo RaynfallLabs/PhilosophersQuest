@@ -1,0 +1,38 @@
+{
+ "04cfe52d3b": {
+  "first": {
+   "question": "Japan, the island country of snowy Mount Fuji, is home to about 123 million people. Most of them live crowded together on less than a third of the country's land. Where do most people in Japan live?",
+   "answer": "on plains along the coasts",
+   "choices": [
+    "on plains along the coasts",
+    "on a high plateau inland",
+    "in valleys high in the mountains",
+    "on the big island of Hokkaido"
+   ],
+   "context": "Steep, forested mountains cover most of Japan, so its farms and great cities crowd onto the flat land beside the sea. The largest of these coastal plains, the Kanto Plain, holds Tokyo and the huge city area around it. Hokkaido, the second-largest island, holds only about one Japanese in twenty-five, and about four in five live on Honshu, the largest."
+  },
+  "first_hash": "3429aded50",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3429aded50",
+    "was": {
+     "question": "Japan, the island country of snowy Mount Fuji, is home to about 123 million people. Most of them live crowded together on less than a third of the country's land. Where do most people in Japan live?",
+     "answer": "on plains along the coasts",
+     "choices": [
+      "on plains along the coasts",
+      "on a high plateau inland",
+      "in valleys high in the mountains",
+      "on the big island of Hokkaido"
+     ],
+     "context": "Steep, forested mountains cover most of Japan, so its farms and great cities crowd onto the flat land beside the sea. The largest of these coastal plains, the Kanto Plain, holds Tokyo and the huge city area around it. Hokkaido, the second-largest island, holds only about one Japanese in twenty-five, and about four in five live on Honshu, the largest."
+    },
+    "why": "The stem did not say what the rest of the land is like, and 'less than a third of the land' could be one island: it now tells of the mountains, of patches scattered around the islands, and of ships at the docks of the great cities."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the rest of the land is like: 'Steep, wooded mountains cover most of the rest.' As told, a 5th grader may take 'less than a third of the land' to be one big island such as Hokkaido."
+  }
+ }
+}

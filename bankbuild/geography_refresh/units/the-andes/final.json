@@ -25,7 +25,7 @@
    "tier": 2,
    "topic": "the-andes",
    "strand": "land",
-   "question": "Aconcagua, about 6,960 m high, is the highest mountain anywhere outside Asia, and climbers come from around the world to try for its summit. In which country does it stand?",
+   "question": "Aconcagua, about 6,960 m high, rises in the Andes of South America, and no mountain outside Asia is higher. The border between two countries runs along this part of the range. Many people put the mountain on the wrong side of it, but the whole peak stands about 15 km east of the line, in a country that reaches from the Andes to the Atlantic Ocean. Which country is it?",
    "answer": "Argentina",
    "choices": [
     "Argentina",
@@ -33,10 +33,11 @@
     "Peru",
     "Bolivia"
    ],
-   "context": "Aconcagua stands wholly inside Mendoza Province in western Argentina, only about 15 km from the border with Chile, which is why many people place it in Chile. It is one of the Seven Summits, the highest peaks of the seven continents.",
+   "context": "Aconcagua stands wholly inside Mendoza Province in western Argentina. Chile lies on the western side of that border, and Peru and Bolivia lie farther north. The mountain is one of the Seven Summits, the highest peaks of the seven continents, so climbers come from around the world to try for its top.",
    "facts": [
     "F28",
-    "F5"
+    "F5",
+    "F33"
    ],
    "hook": "the highest mountain outside Asia, a goal for climbers from around the world",
    "grade_note": "6th-grade Latin America units (G6.L1) return to Aconcagua with its country; the peak itself is met by 4th-5th grade (G5.L3), so it is the hook here, not the key."
@@ -45,19 +46,18 @@
    "tier": 2,
    "topic": "the-andes",
    "strand": "land",
-   "question": "Mount Everest, in the Himalaya, rises highest above sea level. Earth, though, bulges outward around the equator, and the summit that reaches farthest from Earth's center belongs to a snow-capped volcano close to the equator. Which volcano is it?",
-   "answer": "Chimborazo",
+   "question": "Chimborazo, a snow-capped volcano in the Andes of Ecuador, stands close to the equator. Measured from the level of the sea, its summit is about 2,600 m lower than the summit of Mount Everest, far to the north in the Himalaya of Asia. Measured from the center of Earth, though, Chimborazo's summit is the farthest point of all, Everest's included. How can both be true?",
+   "answer": "Earth bulges outward around its middle",
    "choices": [
-    "Chimborazo",
-    "Cotopaxi",
-    "Kilimanjaro",
-    "Mount Kenya"
+    "Earth bulges outward around its middle",
+    "Earth bulges outward at its two poles",
+    "Everest has sunk since it was first measured",
+    "Chimborazo rises from the deep sea floor"
    ],
-   "context": "Chimborazo, Ecuador's highest mountain, stands just south of the equator, where the bulge lifts its summit more than 2 km farther from Earth's center than Everest's. Cotopaxi, Kilimanjaro and Mount Kenya are lower peaks, so their summits do not reach as far.",
+   "context": "Earth is not a perfect ball: its spin makes it a little thicker at the equator than from pole to pole. Chimborazo, Ecuador's highest mountain, stands on that bulge, so its summit lies more than 2 km farther from Earth's center than Everest's. Everest is still the highest mountain above the level of the sea.",
    "facts": [
     "F8",
-    "F9",
-    "F10"
+    "F34"
    ],
    "hook": "the summit farthest from Earth's centre, beating Everest",
    "grade_note": "6th graders learn latitude and the equator as ideas; Chimborazo is the Andes' famous equator record, told with Earth's shape."
@@ -150,7 +150,7 @@
    "tier": 2,
    "topic": "the-andes",
    "strand": "people",
-   "question": "The Uros people make their homes out on Lake Titicaca, on the border of Peru and Bolivia, a lake about 3,800 m up that is often called the highest navigable lake in the world. How do the Uros live on the water?",
+   "question": "Lake Titicaca lies about 3,800 m up in the Andes, on the border of Peru and Bolivia. Trees are scarce on the high plain around it, but totora, a tall water plant, grows thick in the lake's shallows. Some families of the Uros people live out on the water, on ground that they make themselves. They must keep adding a fresh layer on top, for the bottom slowly rots away. How do these families live on the lake?",
    "answer": "on floating islands built of reeds",
    "choices": [
     "on floating islands built of reeds",
@@ -158,10 +158,12 @@
     "in houseboats anchored near shore",
     "on rocky islands linked by bridges"
    ],
-   "context": "The Uros pile up layers of totora reeds from the lake to make their islands, adding fresh reeds on top as the bottom ones rot, and they build their houses and boats of reeds too. The islands cluster near the port of Puno in Peru.",
+   "context": "Totora is a reed. The Uros lay cut reeds over thick, floating mats of totora roots to make their islands, and they build houses and boats of reeds too. In the past an island could be moved away when danger came. By a count made in 2011 about 1,200 Uros lived on some 60 of these islands, near the port of Puno in Peru; many more live on land.",
    "facts": [
     "F11",
-    "F12"
+    "F12",
+    "F35",
+    "F36"
    ],
    "hook": "Lake Titicaca, often called the highest navigable lake, and the Uros' reed islands",
    "grade_note": "Lake Titicaca and the Uros' reed islands are the 6th-grade example of people adapting to their environment (TEKS 6.5B); Core Knowledge meets the lake in grade 5."
@@ -191,7 +193,7 @@
    "tier": 2,
    "topic": "the-andes",
    "strand": "climate",
-   "question": "Quito, Ecuador's capital, lies only about 25 km south of the equator. Yet its afternoons are mild, with average highs of about 20°C, and its nights are cool all year round. What keeps Quito from being hot?",
+   "question": "Quito, Ecuador's capital, lies inland, only about 25 km south of the equator. Its afternoons are mild, averaging about 20°C (68°F), and its nights are cool all year round. Yet on Ecuador's Pacific coast, beaches just as near the equator are hot in every month. What keeps Quito from being hot?",
    "answer": "It sits high in the Andes",
    "choices": [
     "It sits high in the Andes",
@@ -199,11 +201,12 @@
     "Thick rainforest shades it",
     "Cool winds blow in off the Pacific"
    ],
-   "context": "Quito lies about 2,850 m up in a narrow Andean valley, and the air there stays cool, so the city has spring-like weather all year. The cold Humboldt Current cools the air along parts of South America's Pacific coast, but Quito lies inland, up in the mountains, and its cool air comes from its height.",
+   "context": "Quito lies about 2,850 m up in a narrow Andean valley, and the higher the land, the cooler the air, so the city has spring-like weather all year. The cold Humboldt Current cools the air along parts of South America's Pacific coast, but Quito lies far from the shore, and its cool air comes from its height.",
    "facts": [
     "F17",
     "F27",
-    "F32"
+    "F32",
+    "F37"
    ],
    "hook": "a capital almost on the equator with spring-like weather all year",
    "grade_note": "6th-grade texts teach that altitude, not only latitude, shapes climate (Glencoe grade 6: higher places are cooler); Quito near the equator is the standard example."

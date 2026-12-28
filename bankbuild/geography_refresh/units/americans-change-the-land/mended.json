@@ -1,0 +1,38 @@
+{
+ "059aad8dcc": {
+  "first": {
+   "question": "Shrimp boats bring their catch home to the fishing towns of the Gulf Coast, along the shores of Louisiana and Texas. How are more and more houses there being built?",
+   "answer": "raised high on stilts",
+   "choices": [
+    "raised high on stilts",
+    "built over storm cellars",
+    "walled with thick adobe",
+    "walled with thick stone"
+   ],
+   "context": "Near the Gulf of America (Gulf of Mexico) the land often lies less than 10 feet above the sea, and a big storm can push seawater far inland; a house on tall pilings lets the water and the waves pass beneath it. On so low a shore a storm cellar would fill with seawater, and a house of adobe or stone built on the ground would still be flooded."
+  },
+  "first_hash": "3e1a54c262",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3e1a54c262",
+    "was": {
+     "question": "Shrimp boats bring their catch home to the fishing towns of the Gulf Coast, along the shores of Louisiana and Texas. How are more and more houses there being built?",
+     "answer": "raised high on stilts",
+     "choices": [
+      "raised high on stilts",
+      "built over storm cellars",
+      "walled with thick adobe",
+      "walled with thick stone"
+     ],
+     "context": "Near the Gulf of America (Gulf of Mexico) the land often lies less than 10 feet above the sea, and a big storm can push seawater far inland; a house on tall pilings lets the water and the waves pass beneath it. On so low a shore a storm cellar would fill with seawater, and a house of adobe or stone built on the ground would still be flooded."
+    },
+    "why": "The stem never named the danger, so the answer only raised the real question: it now tells of the low land and the storm water, and asks what keeps a house safe from it. 'Walled with thick adobe', a dead choice from the dry Southwest, gives way to 'built low to the ground', which suits wind but not water."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never mentions the danger, so the answer only raises the real question. Say that the land there is flat and only a few feet above the sea, and that hurricanes push the Gulf's water over it and through the houses; then ask how new houses are built to be safe."
+  }
+ }
+}
