@@ -266,3 +266,5 @@ maids at a wedding: Grammar "an old woman with a knife for excising children's g
 with a dress decorated with figures of speech", and Dialectic, which is logic. The three were the first subjects of the
 schools, the trivium. (Prudence is no longer offered here: artists gave her a mirror too.)
    https://en.wikipedia.org/wiki/De_nuptiis_Philologiae_et_Mercurii ; https://en.wikipedia.org/wiki/Trivium
+
+F59. Luke 12:47-48 (King James): "And that servant, which knew his lord's will, and prepared not himself, neither did according to his will, shall be beaten with many stripes. But he that knew not ... shall be beaten with few stripes. For unto whomsoever much is given, of him shall be much required." The source of the wrong choice "The more a person knows, the more blame a wrong deed brings".

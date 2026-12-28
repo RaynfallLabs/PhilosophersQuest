@@ -1,40 +1,4 @@
 {
- "d2510110aa": {
-  "first": {
-   "question": "Heloise, once Peter Abelard's pupil and then his secret wife, later wrote to him of the ruin their love had brought on him: 'And, though exceedingly guilty, I am, as thou knowest, exceeding innocent.' Which idea let her call herself both?",
-   "answer": "A crime lies in the intention of the doer, not in the deed itself",
-   "choices": [
-    "No one does wrong knowingly, so all wrongdoing comes from ignorance",
-    "The stars fix every deed, so the blame lies in the heavens",
-    "A crime lies in the intention of the doer, not in the deed itself",
-    "All people inherit Adam's guilt, even those who did no wrong themselves"
-   ],
-   "context": "Her very next sentence reads: 'For it is not the deed but the intention that makes the crime.' Abelard later built his own Ethics on the same idea, that the intention behind an act decides its worth, while Socrates had held that no one does wrong knowingly and Augustine that all people inherit Adam's guilt."
-  },
-  "first_hash": "8284c9378f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "8284c9378f",
-    "was": {
-     "question": "Heloise, once Peter Abelard's pupil and then his secret wife, later wrote to him of the ruin their love had brought on him: 'And, though exceedingly guilty, I am, as thou knowest, exceeding innocent.' Which idea let her call herself both?",
-     "answer": "A crime lies in the intention of the doer, not in the deed itself",
-     "choices": [
-      "No one does wrong knowingly, so all wrongdoing comes from ignorance",
-      "The stars fix every deed, so the blame lies in the heavens",
-      "A crime lies in the intention of the doer, not in the deed itself",
-      "All people inherit Adam's guilt, even those who did no wrong themselves"
-     ],
-     "context": "Her very next sentence reads: 'For it is not the deed but the intention that makes the crime.' Abelard later built his own Ethics on the same idea, that the intention behind an act decides its worth, while Socrates had held that no one does wrong knowingly and Augustine that all people inherit Adam's guilt."
-    },
-    "why": "The ruin, the time and what she had meant were missing: told them, tied the line to her own deed so that Adam's guilt no longer fits, and gave the rival idea (results) the place of Socrates's."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what happened in France in the 1100s: her uncle's men attacked Abelard on account of the marriage and he ended as a monk; she had never wished him any harm. Say too that the idea was one that Abelard himself taught, for inherited guilt also makes a person guilty and innocent at once."
-  }
- },
  "e46d5e37df": {
   "first": {
    "question": "Heloise, famous in Paris as a girl for her learning, became abbess of the Paraclete and led its nuns for more than thirty years. She went on studying there alongside her nuns. What piece of scholarship came out of that study?",
@@ -285,6 +249,58 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place Christine (a writer at the French court about 1405) and say that the ladies are virtues made into persons, with a hint of what they bring: one holds a mirror to see herself truly, one a straight ruler, one a measure to give each her due. Prudence, Fortitude and Temperance, or Faith, Hope and Charity, fit the stem as it stands."
+  }
+ },
+ "5347046f0b": {
+  "first": {
+   "question": "Heloise, once Peter Abelard's pupil and then his secret wife, later wrote to him of the ruin their love had brought on him: 'And, though exceedingly guilty, I am, as thou knowest, exceeding innocent.' Which idea let her call herself both?",
+   "answer": "A crime lies in the intention of the doer, not in the deed itself",
+   "choices": [
+    "No one does wrong knowingly, so all wrongdoing comes from ignorance",
+    "The stars fix every deed, so the blame lies in the heavens",
+    "A crime lies in the intention of the doer, not in the deed itself",
+    "All people inherit Adam's guilt, even those who did no wrong themselves"
+   ],
+   "context": "Her very next sentence reads: 'For it is not the deed but the intention that makes the crime.' Abelard later built his own Ethics on the same idea, that the intention behind an act decides its worth, while Socrates had held that no one does wrong knowingly and Augustine that all people inherit Adam's guilt."
+  },
+  "first_hash": "8284c9378f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8284c9378f",
+    "was": {
+     "question": "Heloise, once Peter Abelard's pupil and then his secret wife, later wrote to him of the ruin their love had brought on him: 'And, though exceedingly guilty, I am, as thou knowest, exceeding innocent.' Which idea let her call herself both?",
+     "answer": "A crime lies in the intention of the doer, not in the deed itself",
+     "choices": [
+      "No one does wrong knowingly, so all wrongdoing comes from ignorance",
+      "The stars fix every deed, so the blame lies in the heavens",
+      "A crime lies in the intention of the doer, not in the deed itself",
+      "All people inherit Adam's guilt, even those who did no wrong themselves"
+     ],
+     "context": "Her very next sentence reads: 'For it is not the deed but the intention that makes the crime.' Abelard later built his own Ethics on the same idea, that the intention behind an act decides its worth, while Socrates had held that no one does wrong knowingly and Augustine that all people inherit Adam's guilt."
+    },
+    "why": "The ruin, the time and what she had meant were missing: told them, tied the line to her own deed so that Adam's guilt no longer fits, and gave the rival idea (results) the place of Socrates's."
+   },
+   {
+    "round": "q16",
+    "from": "d2510110aa",
+    "was": {
+     "question": "Heloise was famous in Paris for her learning in the early 1100s. She and her teacher, the philosopher Peter Abelard, fell in love and married in secret. Her uncle came to think that Abelard had tricked the family, so he had Abelard attacked by night and maimed. Abelard became a monk, and at his wish Heloise became a nun. Years later, in a letter to him, she weighed her own part in that ruin. All she had ever wanted from him, she wrote, was himself. 'And, though exceedingly guilty, I am, as thou knowest, exceeding innocent.' Which idea let her call herself both?",
+     "answer": "A crime lies in the intention of the doer, not in the deed itself",
+     "choices": [
+      "A deed is right or wrong by what comes of it in the end",
+      "The stars fix every deed, so the blame lies in the heavens",
+      "A crime lies in the intention of the doer, not in the deed itself",
+      "All people inherit Adam's guilt, even those who did no wrong themselves"
+     ],
+     "context": "Her very next sentence reads, 'For it is not the deed but the intention that makes the crime.' She had done the thing that led to his ruin, and she had meant him no harm. Abelard later built his own Ethics on the same idea. Augustine had taught that all people inherit Adam's guilt, but Heloise was weighing a deed of her own. To judge a deed by what comes of it was the way of Jeremy Bentham, an English philosopher born more than six hundred years after her."
+    },
+    "why": "says what she was guilty of; house style; the old choice also fitted both words; the context follows the choice"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what happened in France in the 1100s: her uncle's men attacked Abelard on account of the marriage and he ended as a monk; she had never wished him any harm. Say too that the idea was one that Abelard himself taught, for inherited guilt also makes a person guilty and innocent at once."
   }
  }
 }
