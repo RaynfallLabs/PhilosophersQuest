@@ -189,25 +189,12 @@
    "needs": "Give his time and place: he worked in Baghdad in the 800s, while the caliphs were having the Greek books put into Arabic for the first time. As it stands Al-Farabi or Avicenna, who both built on the Greeks, could have written the line."
   },
   "check": {
-   "of": "22afebb166eb",
-   "round": "k4",
+   "of": "5e9a65d977d8",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://plato.stanford.edu/entries/al-kindi/",
-    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md F1, F2, F39"
-   ],
-   "fix": [
-    [
-     "'We must not be ashamed to admire the truth or to acquire it, from wherever it comes,'",
-     "\"We must not be ashamed to admire the truth or to acquire it, from wherever it comes,\"",
-     "house style: double quotation marks"
-    ],
-    [
-     "'Even if it should come from far-flung nations and foreign peoples ...'",
-     "\"Even if it should come from far-flung nations and foreign peoples ...\"",
-     "house style: double quotation marks"
-    ]
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md (nothing but quotation marks changed; each quotation stands in the sheet)"
    ]
   }
  },
@@ -263,42 +250,15 @@
    "needs": "Say who al-Farabi was (a Muslim thinker of the 900s who read Plato and Aristotle) and what he held: that a city is best when its people help one another to reach true happiness, and that it needs a wise ruler to show the way. The line on kingdoms without justice fits a book on the best community as well as his own."
   },
   "check": {
-   "of": "a2f8a8fdb7d7",
-   "round": "k4",
-   "verdict": "fail",
-   "why": "A tell. The stem now says \"city\" six times and names the book The Virtuous City, and the key alone among the four lines has the word (\"The 'ignorant' city is the city whose inhabitants ...\"); the others speak of kingdoms, states and dynasties. A kid who knows nothing can match the word. Put in place of the line on laws and arms another line of Machiavelli's that is about a city, and about power over it, which the stem says is not al-Farabi's test: The Prince, ch. 5 (Marriott), \"And he who becomes master of a city accustomed to freedom and does not destroy it, may expect to be destroyed by it\". The context follows.",
+   "of": "b71a5e79c747",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://www.gutenberg.org/files/1232/1232-h/1232-h.htm",
-    "https://plato.stanford.edu/entries/al-farabi-soc-rel/",
-    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md F12, F25, F27, F42"
+    "https://www.gutenberg.org/files/1232/1232-h/1232-h.htm (The Prince, ch. V, Marriott)",
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md"
    ],
-   "fix": [
-    [
-     "The chief foundations of all states, new as well as old or composite, are good laws and good arms.",
-     "He who becomes master of a city accustomed to freedom and does not destroy it, may expect to be destroyed by it.",
-     "\"city\" stands only in the key"
-    ],
-    [
-     "Good laws and good arms are from Machiavelli's The Prince,",
-     "The line on the master of a free city is from Machiavelli's The Prince,",
-     "the context follows the choice"
-    ],
-    [
-     "The 'ignorant' city is the city whose inhabitants do not know true felicity [happiness].",
-     "The \"ignorant\" city is the city whose inhabitants do not know true felicity [happiness].",
-     "house style: double quotation marks"
-    ],
-    [
-     "The people of an 'ignorant' city",
-     "The people of an \"ignorant\" city",
-     "house style: double quotation marks"
-    ],
-    [
-     "In a 'wicked' city",
-     "In a \"wicked\" city",
-     "house style: double quotation marks"
-    ]
-   ]
+   "note": "The new line is Machiavelli's, word for word (Marriott: \"And he who becomes master ...\"), but it is not in this unit's facts.md, where the quote rule wants every quotation recorded with its place: The Prince, ch. V."
   }
  },
  "11c5cbcab8": {
@@ -353,20 +313,12 @@
    "needs": "Say who he was, a Muslim philosopher of the 900s who had learned from Plato that the wise should rule and from his own faith that God sends prophets. Say too that the ruler must know what true happiness is and be able to teach it to everyone; otherwise a king chosen by God fits."
   },
   "check": {
-   "of": "bc6c1f89ecf5",
-   "round": "k4",
+   "of": "75e0b3b05326",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://plato.stanford.edu/entries/al-farabi-soc-rel/",
-    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md F11, F35, F36, F43"
-   ],
-   "fix": [
-    [
-     "Al-Farabi, a Muslim philosopher of the 900s, had read Plato,",
-     "Al-Farabi, a Muslim thinker of the 900s, had read Plato,",
-     "\"philosopher\" stands only in the key"
-    ]
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md"
    ]
   }
  },
@@ -422,29 +374,12 @@
    "needs": "Give the writer an age and a place (a physician and philosopher of Persia, about the year 1000) and his purpose, to show that the soul is something other than the body. As it stands, Descartes, who doubted his body and not himself, fits every word."
   },
   "check": {
-   "of": "8d0d44c62ebb",
-   "round": "k4",
+   "of": "0905415d7f81",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md F14, F17, F23, F26"
-   ],
-   "fix": [
-    [
-     "'One of us must suppose that he was just created at a stroke, fully developed and perfectly formed,'",
-     "\"One of us must suppose that he was just created at a stroke, fully developed and perfectly formed,\"",
-     "house style: double quotation marks"
-    ],
-    [
-     "'floating man'",
-     "\"floating man\"",
-     "house style: double quotation marks"
-    ],
-    [
-     "'I am, I exist', some",
-     "\"I am, I exist,\" some",
-     "house style: double quotation marks"
-    ]
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md (nothing but quotation marks changed; each quotation stands in the sheet)"
    ]
   }
  },
@@ -500,35 +435,13 @@
    "needs": "'It began to exist at a certain moment, so someone must have made it' also sets trees and the world apart from God, and nothing in the stem shuts it out. Place him (a Persian doctor and philosopher of about the year 1000) and say that he thought the world had always existed and still called it only 'possible'."
   },
   "check": {
-   "of": "f65bc106a19b",
-   "round": "k4",
+   "of": "4a9072209929",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://plato.stanford.edu/entries/dialectical-school/",
-    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md F18, F19, F20, F37, F38, F44"
-   ],
-   "fix": [
-    [
-     "'what either is or will be' was how",
-     "\"that which either is or will be\" was how",
-     "the source's own words"
-    ],
-    [
-     "he called 'necessary', since",
-     "he called \"necessary,\" since",
-     "house style: double quotation marks"
-    ],
-    [
-     "he called only 'possible'.",
-     "he called only \"possible.\"",
-     "house style: double quotation marks"
-    ],
-    [
-     "calling a thing 'possible'?",
-     "calling a thing \"possible\"?",
-     "house style: double quotation marks"
-    ]
+    "https://plato.stanford.edu/entries/diodorus-cronus/",
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md F37, F38"
    ]
   }
  }

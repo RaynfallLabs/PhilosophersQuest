@@ -190,25 +190,12 @@
    "needs": "Say that a mystic seeks to meet God directly, and that he had read the masters' books through and found that something was still missing. Otherwise 'by close study of the writings of the great Sufi masters' is just what the stem shows him doing."
   },
   "check": {
-   "of": "4eeb727b3dfb",
-   "round": "k4",
+   "of": "916e6a1e1a18",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.ghazali.org/works/watt3.htm",
-    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md F2, F14, F16, F45, F46"
-   ],
-   "fix": [
-    [
-     "by immediate experience\", which",
-     "by immediate experience,\" which",
-     "house style: comma inside quotes"
-    ],
-    [
-     "not men of words\", and",
-     "not men of words,\" and",
-     "house style: comma inside quotes"
-    ]
+    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md (nothing but quotation marks changed; each quotation stands in the sheet)"
    ]
   }
  },
@@ -264,20 +251,12 @@
    "needs": "Place him (a famous professor at Baghdad in the 1090s, with hundreds of students) and say that nobody had yet answered the philosophers after really learning their teaching. As told, long commentaries on all of Aristotle, forty readings of the Metaphysics or lessons with an expert all fit 'so complete a grasp' better than the answer does."
   },
   "check": {
-   "of": "d5c212f13cc4",
-   "round": "k4",
+   "of": "9f0aa111c249",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.ghazali.org/works/watt3.htm",
-    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md F2, F11, F17, F51"
-   ],
-   "fix": [
-    [
-     "its most learned exponents\", and",
-     "its most learned exponents,\" and",
-     "house style: comma inside quotes"
-    ]
+    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md (nothing but quotation marks changed; each quotation stands in the sheet)"
    ]
   }
  },
@@ -326,6 +305,22 @@
      "context": "The book is called The Aims of the Philosophers. Al-Ghazali opened and closed it by saying that it was only a report of other men's views, but the men who put it into Latin, Dominicus Gundissalinus and a Master John, left those parts out. What remained follows a handbook by Avicenna, so Latin readers took Algazel for a faithful follower of Avicenna. They had no Latin copy of his attack, The Incoherence of the Philosophers."
     },
     "why": "the book did hold such words"
+   },
+   {
+    "round": "q19",
+    "from": "eeca9ea9f0",
+    "was": {
+     "question": "Al-Ghazali, a Muslim teacher of about 1100, wrote a famous attack on the philosophers who followed Aristotle, and late in his life he was still calling them unbelievers. But he had also written a book that set out, calmly and clearly, what those philosophers taught. In Arabic, its first and last pages told the reader why he had written it. It was the only book of his that was put into Latin in the 1100s, at Toledo in Spain. Thomas Aquinas and other Christian scholars used it, and they counted its author, whom they called Algazel, as a loyal follower of the very men he had attacked. What had misled them?",
+     "answer": "The Latin text lacked his words saying that he was only reporting",
+     "choices": [
+      "The Latin text lacked his words saying that he was only reporting",
+      "The book was a forgery, written by a man who borrowed his name",
+      "The translators had turned the attacks in his book into praise",
+      "He had changed sides when he was old, and joined the philosophers"
+     ],
+     "context": "The book is called The Aims of the Philosophers. Al-Ghazali opened and closed it by saying that it was only a report of other men's views, but the men who put it into Latin, Dominicus Gundissalinus and a Master John, left those parts out. What remained follows a handbook by Avicenna, so Latin readers took Algazel for a faithful follower of Avicenna. They had no Latin copy of his attack, The Incoherence of the Philosophers."
+    },
+    "why": "\"Latin\" stands only in the key"
    }
   ],
   "first_reading": {
@@ -333,13 +328,20 @@
    "needs": "Say who he was (a Muslim thinker of Baghdad, about 1100, who wrote against the philosophers), and that the one book they had in Latin only laid out Avicenna's teaching, with no word that he meant to attack it next. Then the mistake makes sense. Now a student who knows him will choose 'bitterest enemy of the philosophers', and rightly by the stem."
   },
   "check": {
-   "of": "4220fa088d35",
-   "round": "k4",
+   "of": "e48638b030e2",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://plato.stanford.edu/entries/al-ghazali/",
-    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md F17, F21, F53"
+    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md F21"
+   ],
+   "fix": [
+    [
+     "The translators had turned the attacks in his book into praise",
+     "The Latin translators had turned the attacks in his book into praise",
+     "\"Latin\" stands only in the key"
+    ]
    ]
   }
  }

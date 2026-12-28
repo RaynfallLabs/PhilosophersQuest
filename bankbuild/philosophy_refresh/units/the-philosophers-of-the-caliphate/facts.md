@@ -217,3 +217,6 @@ whether there are any horses.
 F45. A cure for grief (wrong choice for F16). Al-Kindi's On Dispelling Sadness is "a work in the genre of philosophical
 consolation" (SEP): advice for driving sorrow away. Not the aim of Avicenna's Book of Healing (F16).
    https://plato.stanford.edu/entries/al-kindi/
+
+F46. QUOTATION (wrong choice in the line on the virtuous city). Machiavelli, The Prince, ch. V (Marriott, Project Gutenberg):
+"And he who becomes master of a city accustomed to freedom and does not destroy it, may expect to be destroyed by it."
