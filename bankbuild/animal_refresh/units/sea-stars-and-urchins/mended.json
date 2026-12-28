@@ -292,22 +292,13 @@
    "needs": "Say what a sea urchin is: a round, spiny cousin of the starfish, with its body built in fives. As told, a snail's rasping tongue fits scraping algae off a rock better than the answer does."
   },
   "check": {
-   "of": "7e0b28688321",
-   "round": "k2",
+   "of": "90075fba2f26",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Sea_urchin",
-    "https://en.wikipedia.org/wiki/Radula",
     "https://en.wikipedia.org/wiki/Starfish"
-   ],
-   "note": "The facts are right; the last sentence of the context is hard to follow ('It is many of the sea stars, and not the urchins, that...').",
-   "fix": [
-    [
-     "It is many of the sea stars, and not the urchins, that push their stomachs out of their mouths to eat.",
-     "Many sea stars push their stomachs out of their mouths to eat, but a sea urchin does not.",
-     "easier to read"
-    ]
    ]
   }
  },

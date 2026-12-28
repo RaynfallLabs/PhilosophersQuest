@@ -399,6 +399,22 @@
      "context": "The silk comes from glands near the larva's mouth, and it sticks even to wet stones. The case is a shield and a disguise. An artist once gave larvae flakes of gold, pearls and gemstones in place of sand, and they built cases of jewels. Moths and caddisflies both come from an insect of long ago that spun silk."
     },
     "why": "\"it\" had nothing to mean"
+   },
+   {
+    "round": "p8",
+    "from": "a272c45b42",
+    "was": {
+     "question": "A caddisfly larva is the young of a small winged insect, close kin to the moths. In some kinds, the larva lives on a streambed and builds a tube of sand grains and tiny pebbles around its soft body. It drags this case everywhere it goes. Inside the case, fine sticky threads run back and forth from grain to grain and hold them together, even under water. What are the threads?",
+     "answer": "Silk it spins from its mouth",
+     "choices": [
+      "Silk it spins from its mouth",
+      "Slime it oozes from its skin",
+      "Hairs it sheds from its back",
+      "Roots it tears from water plants"
+     ],
+     "context": "The silk comes from glands near the larva's mouth, and it sticks even to wet stones. The case is a shield and a disguise. An artist once gave larvae flakes of gold, pearls and gemstones in place of sand, and they built cases of jewels. Moths and caddisflies both come from an insect of long ago that spun silk."
+    },
+    "why": "long glands, open at mouth"
    }
   ],
   "first_reading": {
@@ -406,24 +422,26 @@
    "needs": "Say what a caddisfly larva is: the young of a small winged insect that is close kin to moths and butterflies. That kinship is what leads to the answer; without it slime from its skin fits as well."
   },
   "check": {
-   "of": "31d032d5b828",
-   "round": "k2",
+   "of": "6b6e449127e3",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "The correction is right. The glands are a pair of long tubes that run back into the body and open at the lower lip, so the card's \"small body parts near its mouth\" gives the wrong picture.",
    "sources": [
-    "https://www.uky.edu/Ag/CritterFiles/casefile/insects/caddisflies/caddisflies.htm",
-    "https://tolweb.org/Trichoptera/8230"
+    "https://link.springer.com/10.1186/s42649-020-00036-5",
+    "https://link.springer.com/10.1186/s12864-024-10381-4",
+    "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/trichoptera-caddisflies"
    ],
    "fix": [
     [
-     "In some kinds, it lives on a streambed and builds",
-     "In some kinds, the larva lives on a streambed and builds",
-     "\"it\" had nothing to mean"
+     "The silk comes from glands near the larva's mouth,",
+     "The silk comes from two glands that open at the larva's mouth,",
+     "long glands, open at mouth"
     ],
     [
-     "card: A caddisfly larva, the young of a moth-like insect, creeps along a streambed inside a case.",
-     "Many a caddisfly larva, the young of a moth-like insect, creeps along a streambed inside a case.",
-     "many kinds build no case"
+     "card: It spins silk from glands, small body parts near its mouth, and uses it",
+     "It spins silk from two glands that open at its mouth, and uses it",
+     "the glands are long tubes"
     ]
    ]
   }

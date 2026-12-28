@@ -46,87 +46,6 @@
    ]
   }
  },
- "557dd07839": {
-  "first": {
-   "question": "A Linckia sea star on a Pacific reef sheds one of its arms. The arm breaks off about 2.5 centimetres out from the centre of the sea star's body, so it keeps no part of that centre. About a year later, what has become of the two pieces?",
-   "answer": "Both pieces are now whole sea stars",
-   "choices": [
-    "Both pieces are now whole sea stars",
-    "The sea star has a new arm; the arm died",
-    "The arm has a new body; the sea star died",
-    "Neither piece lived long after the break"
-   ],
-   "context": "Linckia sea stars shed arms so often that biologists count it as a way of making young. The arm crawls off on its own and grows a new centre and tiny new arms, looking for months like a comet with a tail, while the parent heals and grows a new arm. Most sea stars can rebuild a whole body only from a piece that keeps part of the centre."
-  },
-  "first_hash": "61e530a32c",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "61e530a32c",
-    "was": {
-     "question": "A Linckia sea star on a Pacific reef sheds one of its arms. The arm breaks off about 2.5 centimetres out from the centre of the sea star's body, so it keeps no part of that centre. About a year later, what has become of the two pieces?",
-     "answer": "Both pieces are now whole sea stars",
-     "choices": [
-      "Both pieces are now whole sea stars",
-      "The sea star has a new arm; the arm died",
-      "The arm has a new body; the sea star died",
-      "Neither piece lived long after the break"
-     ],
-     "context": "Linckia sea stars shed arms so often that biologists count it as a way of making young. The arm crawls off on its own and grows a new centre and tiny new arms, looking for months like a comet with a tail, while the parent heals and grows a new arm. Most sea stars can rebuild a whole body only from a piece that keeps part of the centre."
-    },
-    "why": "The stem stressed that the arm had no part of the centre, which read as the reason it would die. It now says how other sea stars fare and that Linckia makes young this way; the mouth that the arm must regrow is explained in the context."
-   },
-   {
-    "round": "p3",
-    "from": "e25ea0c830",
-    "was": {
-     "question": "A Linckia sea star creeps over a Pacific reef and slowly pulls itself in two. One arm walks one way, the rest of the body walks the other, and after about an hour the arm comes off. The mouth is in the centre of the body, so the arm has none. Most kinds of sea star can grow a new arm, but an arm with no piece of the centre cannot grow a new body. Linckia is different. It sheds arms so often that biologists count this as one of its ways of making young. About a year later, what has become of the two pieces?",
-     "answer": "Both pieces are now whole sea stars",
-     "choices": [
-      "Both pieces are now whole sea stars",
-      "The sea star has a new arm; the arm died",
-      "The arm has a new body; the sea star died",
-      "Neither piece lived long after the break"
-     ],
-     "context": "One sea star has become two. The old body grows a new arm, and the shed arm grows a new centre with tiny new arms of its own. For months it looks like a comet with a tail. It cannot eat at first, but a mouth is one of the first things that it grows. After ten months its new arms are still only about a centimetre long."
-    },
-    "why": "shuts out death by infection; many shed arms do die"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem stresses that the arm has no part of the centre, which reads as the reason it would die, and that is one of the choices. Say how it stands with others: in most sea stars a lost arm can do nothing without a piece of the centre, but Linckia sheds arms on purpose, and it is one of its ways to breed."
-  },
-  "check": {
-   "of": "186c9a906a38",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "A wrong choice is often true as well: 'The sea star has a new arm; the arm died'. In the Hawaiian study of this very sea star the death rate of newly shed arms was high, many dying of infection while the wound was fresh; an arm was likelier to live once the wound had healed, after about ten days. The stem says nothing that shuts this out. One sentence in it (the wounds heal) does, and the context should say that many arms are lost.",
-   "note": "Edmondson's own paper was not opened; the death rate is from Wikipedia's account of it.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Asexual_reproduction_in_starfish",
-    "https://en.wikipedia.org/wiki/Linckia_multifora",
-    "http://hbs.bishopmuseum.org/pubs-online/pdf/op11-8.pdf"
-   ],
-   "fix": [
-    [
-     "and after about an hour the arm comes off.",
-     "and after about an hour the arm comes off. In about ten days the wounds on both pieces heal.",
-     "shuts out death by infection"
-    ],
-    [
-     "One sea star has become two.",
-     "One sea star has become two. Many shed arms die of infection in the first days, but an arm whose wound has healed is likelier to live.",
-     "many shed arms do die"
-    ],
-    [
-     "card: so after about a year both pieces are whole sea stars",
-     "so, if the wounds heal, both pieces are whole sea stars after about a year",
-     "many shed arms do die"
-    ]
-   ]
-  }
- },
  "cee860a074": {
   "first": {
    "question": "A wingless female aphid on a rosebush in early summer gives birth to a live daughter, though there is no male aphid anywhere on the bush. Under a microscope, something can be seen inside the newborn daughter's body. What is it?",
@@ -179,21 +98,13 @@
    "needs": "Say what the question is about: that the daughter will also breed without a male and will give birth herself in little more than a week, so fast that people wondered how. As told, 'what is it?' could be asking for anything in her body, and a sac of yolk fits a newborn well."
   },
   "check": {
-   "of": "6789dd267fd1",
-   "round": "k2",
+   "of": "f77ca253918c",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.ableweb.org/biologylabs/wp-content/uploads/volumes/vol-15/18-sharp.pdf",
-    "https://doi.org/10.1186/1471-2164-13-76",
-    "https://en.wikipedia.org/wiki/Aphid"
-   ],
-   "fix": [
-    [
-     "In autumn the mothers bear males and egg-laying females, and their eggs wait out the winter.",
-     "Where winters are cold, the mothers bear males and egg-laying females in autumn, and the eggs wait out the winter.",
-     "warm places have no eggs"
-    ]
+    "https://en.wikipedia.org/wiki/Telescoping_generations",
+    "https://doi.org/10.1186/1471-2164-13-76"
    ]
   }
  },
@@ -249,28 +160,13 @@
    "needs": "Copies of the mother would be females, so the stem leads me wrong. Give the rule: a female Komodo dragon has two different sex chromosomes, Z and W, a male has two Zs, an egg gets only one of them, which was then doubled, and an egg with two Ws cannot live."
   },
   "check": {
-   "of": "0acfaf6e3d7b",
-   "round": "k2",
+   "of": "c44c3243636a",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "Wikipedia, Grokipedia and Scientific American say that Flora laid 11 eggs; Live Science says 25, of which 11 were viable, and Discover says 25. The paper in Nature could not be opened, so the number is better left out. Nothing turns on it.",
    "sources": [
     "https://en.wikipedia.org/wiki/Komodo_dragon",
-    "https://www.scientificamerican.com/article/strange-but-true-komodo-d",
-    "https://www.discovermagazine.com/planet-earth/virgin-birth-by-komodo-dragons",
-    "https://grokipedia.com/page/Komodo_dragon"
-   ],
-   "fix": [
-    [
-     "Yet in 2006 she laid eleven eggs, and young dragons hatched from several of them.",
-     "Yet in 2006 she laid a clutch of eggs, and young dragons hatched from several of them.",
-     "sources differ: 11 or 25"
-    ],
-    [
-     "card: laid eleven eggs, and several hatched with no father",
-     "laid a clutch of eggs, several of which hatched with no father",
-     "sources differ: 11 or 25"
-    ]
+    "https://www.scientificamerican.com/article/strange-but-true-komodo-d"
    ]
   }
  },
@@ -326,21 +222,103 @@
    "needs": "Say what the two were asking: they mixed eggs with sperm of the same colony, and with sperm of other colonies of the same kind, to see which would make young. As told, 'what did they find about the eggs' could be asking for anything, and eggs and sperm in one bundle point to a wrong choice."
   },
   "check": {
-   "of": "f5130907d534",
-   "round": "k2",
+   "of": "b6059b9a3ccb",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://researchonline.jcu.edu.au/24209/",
-    "https://researchonline.jcu.edu.au/27166/1/27166_Heyward_1987_thesis.pdf",
-    "https://en.wikipedia.org/wiki/Mushroom_coral",
-    "https://oceanservice.noaa.gov/facts/coral-spawning.html"
+    "https://en.wikipedia.org/wiki/Mushroom_coral"
+   ]
+  }
+ },
+ "898f77da94": {
+  "first": {
+   "question": "A Linckia sea star on a Pacific reef sheds one of its arms. The arm breaks off about 2.5 centimetres out from the centre of the sea star's body, so it keeps no part of that centre. About a year later, what has become of the two pieces?",
+   "answer": "Both pieces are now whole sea stars",
+   "choices": [
+    "Both pieces are now whole sea stars",
+    "The sea star has a new arm; the arm died",
+    "The arm has a new body; the sea star died",
+    "Neither piece lived long after the break"
+   ],
+   "context": "Linckia sea stars shed arms so often that biologists count it as a way of making young. The arm crawls off on its own and grows a new centre and tiny new arms, looking for months like a comet with a tail, while the parent heals and grows a new arm. Most sea stars can rebuild a whole body only from a piece that keeps part of the centre."
+  },
+  "first_hash": "61e530a32c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "61e530a32c",
+    "was": {
+     "question": "A Linckia sea star on a Pacific reef sheds one of its arms. The arm breaks off about 2.5 centimetres out from the centre of the sea star's body, so it keeps no part of that centre. About a year later, what has become of the two pieces?",
+     "answer": "Both pieces are now whole sea stars",
+     "choices": [
+      "Both pieces are now whole sea stars",
+      "The sea star has a new arm; the arm died",
+      "The arm has a new body; the sea star died",
+      "Neither piece lived long after the break"
+     ],
+     "context": "Linckia sea stars shed arms so often that biologists count it as a way of making young. The arm crawls off on its own and grows a new centre and tiny new arms, looking for months like a comet with a tail, while the parent heals and grows a new arm. Most sea stars can rebuild a whole body only from a piece that keeps part of the centre."
+    },
+    "why": "The stem stressed that the arm had no part of the centre, which read as the reason it would die. It now says how other sea stars fare and that Linckia makes young this way; the mouth that the arm must regrow is explained in the context."
+   },
+   {
+    "round": "p3",
+    "from": "e25ea0c830",
+    "was": {
+     "question": "A Linckia sea star creeps over a Pacific reef and slowly pulls itself in two. One arm walks one way, the rest of the body walks the other, and after about an hour the arm comes off. The mouth is in the centre of the body, so the arm has none. Most kinds of sea star can grow a new arm, but an arm with no piece of the centre cannot grow a new body. Linckia is different. It sheds arms so often that biologists count this as one of its ways of making young. About a year later, what has become of the two pieces?",
+     "answer": "Both pieces are now whole sea stars",
+     "choices": [
+      "Both pieces are now whole sea stars",
+      "The sea star has a new arm; the arm died",
+      "The arm has a new body; the sea star died",
+      "Neither piece lived long after the break"
+     ],
+     "context": "One sea star has become two. The old body grows a new arm, and the shed arm grows a new centre with tiny new arms of its own. For months it looks like a comet with a tail. It cannot eat at first, but a mouth is one of the first things that it grows. After ten months its new arms are still only about a centimetre long."
+    },
+    "why": "shuts out death by infection; many shed arms do die"
+   },
+   {
+    "round": "p8",
+    "from": "557dd07839",
+    "was": {
+     "question": "A Linckia sea star creeps over a Pacific reef and slowly pulls itself in two. One arm walks one way, the rest of the body walks the other, and after about an hour the arm comes off. In about ten days the wound on each of them heals. The mouth is in the centre of the body, so the arm has none. Most kinds of sea star can grow a new arm, but an arm with no piece of the centre cannot grow a new body. Linckia is different. It sheds arms so often that biologists count this as one of its ways of making young. About a year later, what has become of the two pieces?",
+     "answer": "Both pieces are now whole sea stars",
+     "choices": [
+      "Both pieces are now whole sea stars",
+      "The sea star has a new arm; the arm died",
+      "The arm has a new body; the sea star died",
+      "Neither piece lived long after the break"
+     ],
+     "context": "One sea star has become two. Many shed arms die of infection in the first days, but an arm whose wound has healed is likelier to live. The old body grows a new arm, and the shed arm grows a new centre with tiny new arms of its own. For months it looks like a comet with a tail. It cannot eat at first, but a mouth is one of the first things that it grows. After ten months its new arms are still only about a centimetre long."
+    },
+    "why": "plainer; \"them\" had no clear meaning; one study, one place"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem stresses that the arm has no part of the centre, which reads as the reason it would die, and that is one of the choices. Say how it stands with others: in most sea stars a lost arm can do nothing without a piece of the centre, but Linckia sheds arms on purpose, and it is one of its ways to breed."
+  },
+  "check": {
+   "of": "d1ab8e977bc5",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The corrections are right. 'The wound on each of them' reads awkwardly after a sentence that names the arm and the body, and the deaths by infection were seen in one study, in Hawaii.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Asexual_reproduction_in_starfish",
+    "https://en.wikipedia.org/wiki/Linckia_multifora"
    ],
    "fix": [
     [
-     "Reef corals are animals that live joined together in colonies",
-     "Most reef corals are animals that live joined together in colonies",
-     "mushroom corals live singly"
+     "In about ten days the wound on each of them heals.",
+     "In about ten days the wound on the arm heals, and so does the wound on the body.",
+     "plainer; \"them\" had no clear meaning"
+    ],
+    [
+     "Many shed arms die of infection in the first days, but an arm whose wound has healed is likelier to live.",
+     "In a study in Hawaii many shed arms died of infection in the first days, but an arm whose wound had healed was likelier to live.",
+     "one study, one place"
     ]
    ]
   }

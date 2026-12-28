@@ -99,105 +99,6 @@
    ]
   }
  },
- "f95c7bd604": {
-  "first": {
-   "question": "Some young mountain gorillas lose their mothers between the ages of two and eight. Robin Morrison's team searched over 50 years of records kept by the Dian Fossey Gorilla Fund and found these orphans were no more likely to die than other young gorillas. How did the troop's leading silverback treat them?",
-   "answer": "He kept closer to them, his own young or not",
-   "choices": [
-    "He kept closer to them, his own young or not",
-    "He watched over only the young he had fathered",
-    "He left each one to a female to raise",
-    "He paid them no more heed than before"
-   ],
-   "context": "The silverback, named for the saddle of grey hair a male grows on his back with age, leads the troop, settles its quarrels and guards it. After an orphan lost its mother, its bond with him grew stronger whether or not he was its father, and it kept closer to young gorillas of its own age too. Young chimpanzees that lose their mothers before they are grown are far less likely to survive."
-  },
-  "first_hash": "e4c45ed58e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e4c45ed58e",
-    "was": {
-     "question": "Some young mountain gorillas lose their mothers between the ages of two and eight. Robin Morrison's team searched over 50 years of records kept by the Dian Fossey Gorilla Fund and found these orphans were no more likely to die than other young gorillas. How did the troop's leading silverback treat them?",
-     "answer": "He kept closer to them, his own young or not",
-     "choices": [
-      "He kept closer to them, his own young or not",
-      "He watched over only the young he had fathered",
-      "He left each one to a female to raise",
-      "He paid them no more heed than before"
-     ],
-     "context": "The silverback, named for the saddle of grey hair a male grows on his back with age, leads the troop, settles its quarrels and guards it. After an orphan lost its mother, its bond with him grew stronger whether or not he was its father, and it kept closer to young gorillas of its own age too. Young chimpanzees that lose their mothers before they are grown are far less likely to survive."
-    },
-    "why": "A foster mother would have explained the good survival as well: the stem now says that the grown females did not step in, and the dead choice about a female is changed for a new one."
-   },
-   {
-    "round": "p3",
-    "from": "f0f7f68932",
-    "was": {
-     "question": "A young mountain gorilla depends on its mother for years. Robin Morrison's team searched over 50 years of records on the gorillas of Rwanda. Young ones that had lost their mothers between the ages of two and eight were no more likely to die than the others. The scientists then looked at how the rest of the troop had treated these orphans. They saw no clear rise in how much the grown females groomed or played with them. The silverback is the big grey-backed male that leads the troop. He was the father of some of the orphans, but not of all. How did he treat the orphans?",
-     "answer": "He kept closer to them, his own young or not",
-     "choices": [
-      "He kept closer to them, his own young or not",
-      "He watched over only the young he had fathered",
-      "He drove them off to find another troop",
-      "He paid them no more heed than before"
-     ],
-     "context": "After an orphan lost its mother, its bond with the silverback grew more than its bond with any other kind of gorilla in the troop, and it made no difference whether he was its father. Young gorillas of about its own age spent more time near it too. Young chimpanzees that lose their mothers before they are grown are far less likely to survive."
-    },
-    "why": "females did come nearer; who drew closer is unknown; the bond grew, either way; matches the new key; an average, not every one; the paper says so"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "'He left each one to a female to raise' would explain the good survival too. Say that the other females did not take the orphans as their own, or say what a mother does for a young gorilla (company, a warm nest at night, safety) and ask who gave it these, and how."
-  },
-  "check": {
-   "of": "974179a8d9f1",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "Two things are wrong. (1) The key and the question say what HE did ('How did he treat the orphans?' 'He kept closer to them'), but the paper says 'we cannot determine who was responsible for initiating the relationship changes': the records show only that he and the orphans grew closer. (2) The stem tells half of what was seen among the females. Young (subadult) females groomed, played with and stayed near the orphans more, and grown females spent more time near them too; only the grown females' grooming and play showed no clear rise. As it stands the stem lets a reader think that no female drew nearer. Also, about 36 percent of the troops hold more than one grown male, so 'the silverback' should be the chief one, and in the card 'Each orphan' is an average told of every one.",
-   "sources": [
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7987338/fullTextXML",
-    "https://elifesciences.org/digests/62939"
-   ],
-   "fix": [
-    [
-     "They saw no clear rise in how much the grown females groomed or played with them. The silverback is the big grey-backed male that leads the troop.",
-     "Young females groomed and played with them more than before. Grown females stayed near them more, but with no clear rise in grooming or play. A big grey-backed male, the chief silverback, leads the troop.",
-     "females did come nearer"
-    ],
-    [
-     "How did he treat the orphans?",
-     "How did things change between him and the orphans?",
-     "who drew closer is unknown"
-    ],
-    [
-     "He kept closer to them, his own young or not",
-     "He grew closer to them, his own young or not",
-     "the bond grew, either way"
-    ],
-    [
-     "He watched over only the young he had fathered",
-     "He grew closer only to the young he had fathered",
-     "matches the new key"
-    ],
-    [
-     "After an orphan lost its mother, its bond with the silverback grew",
-     "On average, after an orphan lost its mother, its bond with the silverback grew",
-     "an average, not every one"
-    ],
-    [
-     "and it made no difference whether he was its father.",
-     "and it made no difference whether he was its father. The records could not show who had drawn closer to whom.",
-     "the paper says so"
-    ],
-    [
-     "card: Each orphan grew closer to the leading silverback, and he kept closer to it, whether or not he was its father.",
-     "The orphans and the leading silverback grew closer, whether or not he was their father.",
-     "average; no one led it"
-    ]
-   ]
-  }
- },
  "c333099208": {
   "first": {
    "question": "Jane Goodall watched a chimpanzee named Mike at Gombe, in Tanzania. Eleven males outranked him, Goliath at their head. In 1964, in about four months, Mike became the top male of the whole community. How did he do it?",
@@ -250,22 +151,14 @@
    "needs": "Set the scene that leads there: 'Mike was not big, and no one saw him win a fight. Male chimpanzees frighten rivals with noisy charges, dragging branches, and at Goodall's camp there were empty metal things lying about.' Nothing in the stem hints at the camp or at bluff, and a fight, a gift of food or a friendship all fit."
   },
   "check": {
-   "of": "501dc2dea653",
-   "round": "k2",
+   "of": "aa630499d130",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.nationalgeographic.com/magazine/article/gombe-chimpanzees",
     "https://en.wikipedia.org/wiki/Kasakela_chimpanzee_community",
     "https://chimpsnw.org/2013/01/jamie-and-her-barrel/"
-   ],
-   "note": "Sources differ on the end of Mike's time at the top: Wikipedia gives 1969, others about 1970 or 'six years'.",
-   "fix": [
-    [
-     "Mike stayed at the top until 1969.",
-     "Mike stayed at the top for five or six years.",
-     "sources give 1969 or 1970"
-    ]
    ]
   }
  },
@@ -321,43 +214,14 @@
    "needs": "Fierceness, size and strength all fit what is said. Give the fact that rules them out: a cub too small to win any fight can already drive some grown hyenas off a carcass. And say who is who: the females lead the clan, and most fathers are newcomers who stand near the bottom."
   },
   "check": {
-   "of": "a1a8c1fbb4cb",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The new sentence 'some small cubs already outrank grown females many times their weight' goes beyond the record. The field study of this very point (Smale, Frank and Holekamp, 1993, in Kenya) found that cubs begin below all the grown females, start to challenge those of lower families at about six months, and only by 18 months stood above many of them (daughters above 76 percent, sons above 50 percent). National Geographic tells of a cub facing down 'a bigger but lower ranking female'; no source says 'many times their weight'. The context's 'usually puts it above' needs the time it takes. 'A female leads the clan' and, in the card, 'led by a female' need 'usually' (Wikipedia: there have been clans led by a male), and in Kenya about 60 percent of the grown males were newcomers, so the card's 'grown males join from other clans' needs 'most'. The key is right.",
+   "of": "c951714b9ed0",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://research-portal.najah.edu/migrant/5282/",
-    "https://nationalgeographic.com/animals/article/spotted-hyenas-queens",
-    "https://en.wikipedia.org/wiki/Spotted_hyena",
-    "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.934659/full"
-   ],
-   "note": "The card's 'up to about eighty' is low as well: National Geographic gives clans from fewer than 10 to about 130.",
-   "fix": [
-    [
-     "A female leads the clan.",
-     "A female usually leads the clan.",
-     "a few clans had males"
-    ],
-    [
-     "Yet some small cubs already outrank grown females many times their weight.",
-     "Yet many a young hyena, not yet full grown, already outranks grown females bigger than itself.",
-     "no source for the weights"
-    ],
-    [
-     "That usually puts it above even the grown females that rank below its mother.",
-     "By the age of a year and a half, that often puts it above grown females that rank below its mother, too.",
-     "it takes about 18 months"
-    ],
-    [
-     "card: Spotted hyenas live in clans of up to about eighty, led by a female, and",
-     "Spotted hyenas live in clans, some of more than a hundred, usually led by a female, and",
-     "up to 130; some male-led"
-    ],
-    [
-     "card: since grown males join from other clans and rank below every hyena born there.",
-     "since most grown males join from other clans and rank below the hyenas born there.",
-     "about 60 percent are newcomers"
-    ]
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7126080",
+    "https://en.wikipedia.org/wiki/Spotted_hyena"
    ]
   }
  },
@@ -429,21 +293,99 @@
    "needs": "The puzzle rests on a fact left out: male bonobos are somewhat bigger and stronger than females. Without it, 'they are bigger' fits. Say it, and say in a word that a bonobo is an ape, close kin of the chimpanzee."
   },
   "check": {
-   "of": "485f48b0002b",
-   "round": "k2",
+   "of": "a3981d2a7bd6",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "Checked with the choice that has since replaced 'Each is guarded by one big male', namely 'Each can beat a male on her own': it is false by the stem (the males are bigger and stronger) and by the study, so it stands.",
    "sources": [
     "https://www.mpg.de/24481870/female-bonobos-keep-males-in-check-with-solidarity",
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Drivers%20of%20female%20power%20in%20bonobos%22&resultType=core&format=json",
-    "https://sciencedaily.com/releases/2025/04/250424120801.htm"
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Drivers%20of%20female%20power%20in%20bonobos%22&resultType=core&format=json"
+   ]
+  }
+ },
+ "f95c7bd604": {
+  "first": {
+   "question": "Some young mountain gorillas lose their mothers between the ages of two and eight. Robin Morrison's team searched over 50 years of records kept by the Dian Fossey Gorilla Fund and found these orphans were no more likely to die than other young gorillas. How did the troop's leading silverback treat them?",
+   "answer": "He kept closer to them, his own young or not",
+   "choices": [
+    "He kept closer to them, his own young or not",
+    "He watched over only the young he had fathered",
+    "He left each one to a female to raise",
+    "He paid them no more heed than before"
    ],
-   "note": "The abstract says that females rank higher when they form coalitions more often. I could not open the full paper to see whether that was measured for each female or for a whole community, so the context should not say 'A female that joined in more often'.",
+   "context": "The silverback, named for the saddle of grey hair a male grows on his back with age, leads the troop, settles its quarrels and guards it. After an orphan lost its mother, its bond with him grew stronger whether or not he was its father, and it kept closer to young gorillas of its own age too. Young chimpanzees that lose their mothers before they are grown are far less likely to survive."
+  },
+  "first_hash": "e4c45ed58e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e4c45ed58e",
+    "was": {
+     "question": "Some young mountain gorillas lose their mothers between the ages of two and eight. Robin Morrison's team searched over 50 years of records kept by the Dian Fossey Gorilla Fund and found these orphans were no more likely to die than other young gorillas. How did the troop's leading silverback treat them?",
+     "answer": "He kept closer to them, his own young or not",
+     "choices": [
+      "He kept closer to them, his own young or not",
+      "He watched over only the young he had fathered",
+      "He left each one to a female to raise",
+      "He paid them no more heed than before"
+     ],
+     "context": "The silverback, named for the saddle of grey hair a male grows on his back with age, leads the troop, settles its quarrels and guards it. After an orphan lost its mother, its bond with him grew stronger whether or not he was its father, and it kept closer to young gorillas of its own age too. Young chimpanzees that lose their mothers before they are grown are far less likely to survive."
+    },
+    "why": "A foster mother would have explained the good survival as well: the stem now says that the grown females did not step in, and the dead choice about a female is changed for a new one."
+   },
+   {
+    "round": "p3",
+    "from": "f0f7f68932",
+    "was": {
+     "question": "A young mountain gorilla depends on its mother for years. Robin Morrison's team searched over 50 years of records on the gorillas of Rwanda. Young ones that had lost their mothers between the ages of two and eight were no more likely to die than the others. The scientists then looked at how the rest of the troop had treated these orphans. They saw no clear rise in how much the grown females groomed or played with them. The silverback is the big grey-backed male that leads the troop. He was the father of some of the orphans, but not of all. How did he treat the orphans?",
+     "answer": "He kept closer to them, his own young or not",
+     "choices": [
+      "He kept closer to them, his own young or not",
+      "He watched over only the young he had fathered",
+      "He drove them off to find another troop",
+      "He paid them no more heed than before"
+     ],
+     "context": "After an orphan lost its mother, its bond with the silverback grew more than its bond with any other kind of gorilla in the troop, and it made no difference whether he was its father. Young gorillas of about its own age spent more time near it too. Young chimpanzees that lose their mothers before they are grown are far less likely to survive."
+    },
+    "why": "females did come nearer; who drew closer is unknown; the bond grew, either way; matches the new key; an average, not every one; the paper says so"
+   },
+   {
+    "round": "p8",
+    "from": "f95c7bd604",
+    "was": {
+     "question": "A young mountain gorilla depends on its mother for years. Robin Morrison's team searched over 50 years of records on the gorillas of Rwanda. Young ones that had lost their mothers between the ages of two and eight were no more likely to die than the others. The scientists then looked at how the rest of the troop had treated these orphans. Young females groomed and played with them more than before. Grown females stayed near them more, but with no clear rise in grooming or play. A big grey-backed male, the chief silverback, leads the troop. He was the father of some of the orphans, but not of all. How did things change between him and the orphans?",
+     "answer": "He grew closer to them, his own young or not",
+     "choices": [
+      "He grew closer to them, his own young or not",
+      "He grew closer only to the young he had fathered",
+      "He drove them off to find another troop",
+      "He paid them no more heed than before"
+     ],
+     "context": "On average, after an orphan lost its mother, its bond with the silverback grew more than its bond with any other kind of gorilla in the troop, and it made no difference whether he was its father. The records could not show who had drawn closer to whom. Young gorillas of about its own age spent more time near it too. Young chimpanzees that lose their mothers before they are grown are far less likely to survive."
+    },
+    "why": "the study says less likely"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'He left each one to a female to raise' would explain the good survival too. Say that the other females did not take the orphans as their own, or say what a mother does for a young gorilla (company, a warm nest at night, safety) and ask who gave it these, and how."
+  },
+  "check": {
+   "of": "27475717e71e",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "All the corrections stand in the paper's own text. The last sentence of the context is a little strong: the Gombe study says 'less likely to survive' (sons orphaned before 15, daughters before 10).",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7987338/fullTextXML",
+    "https://link.springer.com/10.1007/s00265-020-2804-7"
+   ],
    "fix": [
     [
-     "A female that joined in more often tended to rank higher.",
-     "The more often females teamed up, the higher they tended to rank.",
-     "as the abstract has it"
+     "are far less likely to survive.",
+     "are less likely to survive.",
+     "the study says less likely"
     ]
    ]
   }

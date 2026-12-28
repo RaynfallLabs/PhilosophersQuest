@@ -238,21 +238,13 @@
    "needs": "Say what people believed and what he was testing: 'For years scientists took them for a kind of their own, shut in the lake by the rapids. Thorson tagged thousands, in the lake and at the river's mouth, to see where they went.' As it stands all four choices fit the stem."
   },
   "check": {
-   "of": "f918c705422a",
-   "round": "k2",
+   "of": "256877450fb9",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://digitalcommons.unl.edu/ichthynicar/41",
-    "https://digitalcommons.unl.edu/ichthynicar/38",
-    "https://en.wikipedia.org/wiki/Fauna_of_Nicaragua"
-   ],
-   "fix": [
-    [
-     "Sharks have long been caught in Lake Nicaragua",
-     "Sharks were caught for many years in Lake Nicaragua",
-     "now scarce, and fishing banned"
-    ]
+    "https://digitalcommons.unl.edu/ichthynicar/38"
    ]
   }
  },
@@ -308,31 +300,14 @@
    "needs": "Nothing tells how giant otters live, and a mother alone is the usual way of otters. Say that they live, hunt and sleep the whole year in groups of up to eight or so, and that the young stay on for two years or more."
   },
   "check": {
-   "of": "2ab60008ec93",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The context's reason for ruling out aunts and uncles is false: 'A mother has left her own parents, brothers and sisters behind by the time she has pups.' In a long study in Manu, Peru, when a breeding female died a sister or a daughter in her own group took her place (11 cases), and in the Pantanal a gene study twice saw a related female of the group take over, and found some groups of otters that were not kin. The stem's 'does not leave ... until its second or third year' is also too strict: females there began to leave at one, and some males stayed until past four. The key holds with 'most'.",
+   "of": "022d20389ebf",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0106202",
     "https://link.springer.com/doi/10.1007/s00265-015-2025-7",
     "https://en.wikipedia.org/wiki/Giant_otter"
-   ],
-   "fix": [
-    [
-     "A giant otter does not leave to start a group of its own until its second or third year.",
-     "A young giant otter usually stays for two or three years before it leaves to start a group of its own.",
-     "some leave sooner or later"
-    ],
-    [
-     "A mother has left her own parents, brothers and sisters behind by the time she has pups.",
-     "Now and then a daughter takes over from a mother who has died, and then some of the helpers are aunts and uncles. But most groups are one pair and the young of several years.",
-     "daughters do inherit a group"
-    ],
-    [
-     "card: by both parents together with their older brothers and sisters, who guard",
-     "by both parents, mostly with the help of older brothers and sisters, who guard",
-     "not every helper is one"
-    ]
    ]
   }
  }

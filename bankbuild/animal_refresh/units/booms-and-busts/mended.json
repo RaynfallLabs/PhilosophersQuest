@@ -294,31 +294,20 @@
    "needs": "Say what the marsh was and what happens after: 'The marsh was once a lawn of grass and sedge, and the geese arrive before any green leaf is up. Where they have fed, nothing sprouts again.' Without that, cropping every leaf to the ground fits as well."
   },
   "check": {
-   "of": "40317a2c34e0",
-   "round": "k2",
+   "of": "b00c4925d5b3",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "The correction is right, but the card still says flatly that nibbled grass grows back.",
    "sources": [
     "https://bioone.org/journals/applied-vegetation-science/volume-5/issue-1/1402-2001(2002)005[0007:FGVLAS]2.0.CO;2",
-    "https://mdc.mo.gov/magazines/missouri-conservationist/2024-11/blizzard-geese",
-    "https://www.nwf.org/en/Magazines/National-Wildlife/1998/Out-of-Control"
+    "https://agris.fao.org/search/en/records/65dfc02463b8185d9cae941c"
    ],
-   "note": "Jefferies and Rockwell (2002) blame grubbing for the loss, and heavy grazing and salt for the marsh not coming back. The stem shuts out the grazing choice, since no leaf is up yet.",
    "fix": [
     [
-     "Grazed grass grows back from its roots",
-     "Grazed grass can grow back from its roots",
-     "hard grazing also holds it back"
-    ],
-    [
-     "The bare mud turns salty, and other birds",
-     "The bare mud turns salty, so that little can sprout there, and other birds",
-     "says why little grows back"
-    ],
-    [
-     "card: Snow geese boomed after the 1970s by feasting",
-     "Snow geese boomed after the 1970s mostly by feasting",
-     "main cause, not the only"
+     "card: Nibbled grass grows back,",
+     "Nibbled grass can grow back,",
+     "same correction as the context"
     ]
    ]
   }
@@ -391,30 +380,21 @@
    "needs": "Give the reason that leads to it: 'The plants give them too little protein and salt, and a band soon strips what there is. A cricket's own body is full of both, and one that stops is soon hurt.' Nothing in the stem points to danger from behind; a far-off river in a dry land fits it better."
   },
   "check": {
-   "of": "73018e0b9605",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The corrected context says that \"the Idaho crickets\" walked less when they were given protein. The paper's walking test was not done on them: \"Crickets were collected on June 27, 2005 from marching bands south of Dinosaur National Monument in northwest Colorado\" (Simpson and others 2006). Idaho (Curlew National Grasslands) is where the team watched the band feed and found it short of protein and salt, so the stem stands. Say \"crickets caught from bands in Colorado\".",
+   "of": "128dcbdbd6d7",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The correction is right (the walking crickets were taken south of Dinosaur National Monument, in northwest Colorado). Card and stem share six words in a row, 'short of protein and salt. The'.",
    "sources": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC1449662",
-    "https://www.ars.usda.gov/is/pr/2006/060228.htm",
-    "https://sicb.org/abstracts/hannibal-goes-for-a-stroll-how-diet-and-migration-can-compromise-immunity/"
+    "https://www.scribd.com/document/465341356/PNAS-2006-Simpson-4152-6-pdf",
+    "https://www.ars.usda.gov/is/pr/2006/060228.htm"
    ],
    "fix": [
     [
-     "When the scientists gave the Idaho crickets plenty of protein, the crickets walked less.",
-     "When the scientists gave protein to crickets caught from bands in Colorado, those crickets walked less.",
-     "walking test was in Colorado"
-    ],
-    [
-     "card: so each one bit at the crickets in front.",
-     "so the crickets bit at the ones in front.",
-     "'each one' too sweeping"
-    ],
-    [
-     "card: so every cricket keeps moving to stay ahead",
-     "so a marching cricket keeps moving to stay ahead",
-     "'every' too sweeping"
+     "card: The richest supply nearby was other crickets,",
+     "Their richest supply nearby was other crickets,",
+     "six words shared with stem"
     ]
    ]
   }

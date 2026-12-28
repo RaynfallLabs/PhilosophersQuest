@@ -247,20 +247,12 @@
    "needs": "Damp air soaking in through the pores of the shell is not shut out. Say that the egg grows lighter day by day as a little water escapes through the shell, or that nothing but air passes in."
   },
   "check": {
-   "of": "ea6c51eaedb7",
-   "round": "k2",
+   "of": "90202f43ded8",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://agris.fao.org/search/en/records/65dfbc120f3e94b9e5dbcf76",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7587635"
-   ],
-   "fix": [
-    [
-     "while the yolk is its food",
-     "while the yolk is its main food",
-     "the white feeds it too"
-    ]
    ]
   }
  },
@@ -316,32 +308,21 @@
    "needs": "'How did they differ?' asks anything, and eating more for the young fits best as told. Say that a snake takes its heat from the sun and warm stones, and that the summers there are short and cool while the young must be ready by the end of summer."
   },
   "check": {
-   "of": "f88f011c43fc",
-   "round": "k2",
+   "of": "32a5de34e8cf",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The fact sheet (F31) says that no study measured this in garter snakes. One does: Hubert, Bentz and Mason, Journal of Thermal Biology, 2024, on red-sided garter snakes (read in its abstract only). The viper sentence is true too, but this one is about the snake in the question.",
+   "note": "The corrections are right. The card, though, tells the fasting as something that Charland saw in his pregnant females; the stem rightly gives it to other studies (Gregory and others, 1999), and the abstract of Charland's thesis does not speak of food.",
    "sources": [
-    "https://dspace.library.uvic.ca/items/238b7f74-85fe-4dba-b276-a3ce9e0ef419",
     "https://www.biorxiv.org/content/10.1101/2023.11.25.568677.full.pdf",
-    "https://doi.org/10.1016/j.jtherbio.2024.103990",
-    "https://deepblue.lib.umich.edu/items/3d6954e0-7fe6-4ba7-a70d-30f0cdb202db/full"
+    "https://dspace.library.uvic.ca/items/238b7f74-85fe-4dba-b276-a3ce9e0ef419",
+    "https://www.cambridge.org/core/journals/journal-of-zoology/article/conflicts-and-interactions-among-reproduction-thermoregulation-and-feeding-in-viviparous-reptiles-are-gravid-snakes-anorexic/A066411A0A9BF2011D499BD1E8FC281D"
    ],
    "fix": [
     [
-     "In a long study of wild asp vipers, which also bear live young, the young came sooner in years with a hot July.",
-     "In a laboratory test, garter snakes that were kept five degrees Celsius warmer than others gave birth sooner, and their young were heavier.",
-     "tested in garter snakes themselves"
-    ],
-    [
-     "why snakes and lizards that bear live young are commonest in cold places",
-     "why a bigger share of snakes and lizards bear live young in cold places",
-     "a share, not a head count"
-    ],
-    [
-     "card: why snakes and lizards that bear live young are commonest in cold places",
-     "why a bigger share of snakes and lizards bear live young in cold places",
-     "a share, not a head count"
+     "card: where they could bask, and late in pregnancy they ate little or nothing.",
+     "where they could bask. Other studies found that they hardly eat late in pregnancy.",
+     "other studies found it"
     ]
    ]
   }
@@ -398,29 +379,19 @@
    "needs": "A number that nothing leads to; fifteen fits as well as seven. Say what independent means here, and give a fact to reason from, such as that a mother nurses for six years or more and has her next baby only every seven or eight years; or ask why the mother has young so seldom."
   },
   "check": {
-   "of": "0b0ef02395f7",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The context gives a cause that the study does not give. It says that the mothers' long care helps to keep the young alive, and the card says 'That care pays off' of the same 94 in 100. Van Noordwijk's paper puts the high survival down to something else: 'Their high survival is likely due to their arboreal and non-gregarious lifestyle', which keeps orangutans from most predators and from contagious diseases. Stem and key are right.",
+   "of": "9ca8ffec6b6e",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The correction is the paper's own explanation. The card says that the share is higher than for any other wild mammal; the paper says higher 'than reported for' any other.",
    "sources": [
-    "https://par.nsf.gov/servlets/purl/10110379",
-    "https://nationalzoo.si.edu/node/7689"
+    "https://par.nsf.gov/servlets/purl/10110379"
    ],
    "fix": [
     [
-     "The young depend on their mothers for years, and that long care helps to keep them alive.",
-     "The team thinks that life high in the trees, and mostly alone, keeps orangutans safe from most hunters and from sicknesses that spread in groups.",
-     "the study's own explanation"
-    ],
-    [
-     "When most of them live, a few births are enough.",
-     "When most of the young live, a few births are enough.",
-     "'them' would mean the hunters"
-    ],
-    [
-     "card: That care pays off, for most of her young live to grow up:",
-     "Most of her young live to grow up:",
-     "the study names another cause"
+     "card: a higher share than for any other wild mammal.",
+     "a higher share than reported for any other wild mammal.",
+     "as the paper says"
     ]
    ]
   }

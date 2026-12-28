@@ -144,37 +144,14 @@
    "needs": "The stem's only clues, webbed feet and life on the water, point to loons and pelicans. Say that birds which live on water have often come to look alike without being near kin, and give the clue that tells, such as the DNA or the bones of the skull and jaw; then ask which birds those pointed to."
   },
   "check": {
-   "of": "e7bdaef265aa",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "As written it is not true that \"the closest living relatives of ducks, geese and swans are birds of the land\". The magpie goose and the screamers are nearer: they stand in the same order. The landfowl are the closest kin of the whole order, the waterfowl. The old stem spoke of the order, and the mend dropped it. For the same reason \"Ducks, geese and swans are the waterfowl\" leaves members out. Name the group, and let the kinship be the group's.",
+   "of": "c3fe4e0a77ce",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Anseriformes",
-    "https://en.wikipedia.org/wiki/Screamer",
     "https://en.wikipedia.org/wiki/Galloanserae",
-    "https://poultry.extension.org/articles/poultry-anatomy/avian-reproductive-female/precocial-and-altricial-birds/"
-   ],
-   "fix": [
-    [
-     "Bones and DNA both show that the closest living relatives of ducks, geese and swans are birds of the land.",
-     "Ducks, geese and swans belong to a big group called the waterfowl. Bones and DNA both show that the closest living relatives of that group are birds of the land.",
-     "screamers and magpie goose are nearer"
-    ],
-    [
-     "Ducks, geese and swans are the waterfowl, and their closest kin are the landfowl: chickens, turkeys, pheasants, grouse and quail.",
-     "Ducks, geese and swans are waterfowl, and so are a few less famous birds, such as the screamers of South America. The closest kin of the whole group are the landfowl: chickens, turkeys, pheasants, grouse and quail.",
-     "the group has other members"
-    ],
-    [
-     "card: form the waterfowl order",
-     "are the main family of the waterfowl order",
-     "the order has other members"
-    ],
-    [
-     "card: Their skeletons and their DNA agree that their closest living kin are not",
-     "Skeletons and DNA agree that the order's closest living kin are not",
-     "true of the whole order"
-    ]
+    "https://en.wikipedia.org/wiki/Screamer"
    ]
   }
  }

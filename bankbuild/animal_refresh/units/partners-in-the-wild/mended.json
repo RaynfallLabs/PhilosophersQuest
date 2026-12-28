@@ -485,22 +485,13 @@
    "needs": "Say that the stinging cells go off by themselves when they touch what feels like food, that the clownfish does brush against the tentacles, and that its scales are no tougher than those of the small fish that get stung."
   },
   "check": {
-   "of": "697d6356bba5",
-   "round": "k2",
+   "of": "2b80836d18e1",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.oist.jp/node/45440",
-    "https://doaj.org/article/eee76d65faaa438c92b01d5ec209ddcc",
-    "https://www.amnh.org/explore/news-blogs/research-posts/sea-anemones-host-clownfish"
-   ],
-   "note": "Ten is the count of named host anemones; the American Museum of Natural History says that the true number is probably higher.",
-   "fix": [
-    [
-     "Only ten kinds of anemone take clownfish in.",
-     "Only about ten kinds of anemone take clownfish in.",
-     "true number probably higher"
-    ]
+    "https://www.amnh.org/explore/news-blogs/research-posts/sea-anemones-host-clownfish",
+    "https://www.eurekalert.org/news-releases/1073724"
    ]
   }
  },
@@ -572,27 +563,13 @@
    "needs": "Say what a cattle egret eats: it is a small heron that lives on grasshoppers, flies and frogs. That rules out the seeds and gives me something to reason from."
   },
   "check": {
-   "of": "e818aa96135b",
-   "round": "k2",
+   "of": "d282f9398254",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://sora.unm.edu/sites/default/files/journals/wilson/v088n01/p0145-p0148.pdf",
-    "https://en.wikipedia.org/wiki/Bubulcus_coromandus",
-    "https://experts.umn.edu/en/publications/the-influence-of-foraging-benefits-on-association-of-cattle-egret/"
-   ],
-   "note": "The key and the wrong choices are right. The 'more than three times' is one count (Grubb, 1976: 462 catches in 225 minutes beside a cow, 84 in 145 minutes alone, read in a search extract), not a fact about every egret and every pasture; a popular account gives only about half as many again. Tell it as one study, in the stem and in the card.",
-   "fix": [
-    [
-     "Beside a cow, the egret finds food more than three times as often as it does alone. Why does it stay so close?",
-     "In one study, egrets beside a cow caught food more than three times as often as egrets alone. Why does the egret stay so close?",
-     "one study's count, not all"
-    ],
-    [
-     "card: Beside cattle it catches prey about three and a half times as often as alone.",
-     "In one study, egrets beside cattle caught about three and a half times as much prey as those hunting by themselves.",
-     "one study's count, not all"
-    ]
+    "https://en.wikipedia.org/wiki/Cattle_egret"
    ]
   }
  }

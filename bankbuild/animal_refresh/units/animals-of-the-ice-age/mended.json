@@ -330,7 +330,7 @@
    ]
   }
  },
- "2b4906b7e5": {
+ "8df3b7be09": {
   "first": {
    "question": "Ice Age animals were caught by the thousands in sticky asphalt seeping up from the ground at the La Brea Tar Pits in Los Angeles, and more than three million fossils have been dug from them. Which mammal turns up there more often than any other?",
    "answer": "The dire wolf",
@@ -391,6 +391,22 @@
      "context": "A pack feeds together, so one sticky pool could catch many wolves at once. Some of their bones had been badly broken and had healed, and a wolf too hurt to hunt may have lived because others let it eat. Nobody ever watched a living dire wolf, so this is what the bones suggest. The saber-toothed cat comes second at La Brea, with more than 2,000 found."
     },
     "why": "early people did see them"
+   },
+   {
+    "round": "p8",
+    "from": "2b4906b7e5",
+    "was": {
+     "question": "Pools of sticky asphalt trapped Ice Age animals at the La Brea Tar Pits, in what is now Los Angeles. The mammal found there most often is the dire wolf, a hunter built like a gray wolf but heavier. Diggers have found more than 4,000 of them. There are so many that scientists think several were often caught at one time. What does this suggest about dire wolves?",
+     "answer": "They hunted in packs",
+     "choices": [
+      "They hunted in packs",
+      "They hunted in pairs",
+      "They hunted alone",
+      "They hunted at night"
+     ],
+     "context": "A pack feeds together, so one sticky pool could catch many wolves at once. Some of their bones had been badly broken and had healed, and a wolf too hurt to hunt may have lived because others let it eat. No scientist ever watched a living dire wolf, so this is what the bones suggest. The saber-toothed cat comes second at La Brea, with more than 2,000 found."
+    },
+    "why": "museum gives 3,600 or 4,000"
    }
   ],
   "first_reading": {
@@ -398,20 +414,26 @@
    "needs": "The saber-toothed cat, the famous beast of La Brea, fits every word. Say that one stuck bison or horse drew many hunters to it and they were caught in turn, so that meat-eaters outnumber plant-eaters there, and that those that came in large packs were caught the most."
   },
   "check": {
-   "of": "715280ae0573",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The corrected sentences are sound, but the context says \"Nobody ever watched a living dire wolf\". People were already in North America when dire wolves still lived there (until about 13,000 to 10,000 years ago), and the unit's own card says of the Ice Age giants, \"Early people saw them alive.\" Say \"No scientist ever watched a living dire wolf\".",
+   "of": "98d47881140b",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The correction is right. The museum's own pages give two counts: 'more than 3,600 individuals' on its skull wall and 'topping 4,000 specimens' in its article, so 'about 4,000' is safer than 'more than 4,000'.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Dire_wolf",
-    "https://www.nps.gov/articles/000/dire-wolf.htm",
-    "https://hoopermuseum.earthsci.carleton.ca/labrea/candir.htm"
+    "https://nhm.org/stories/dire-wolf-ice-age-angeleno",
+    "https://nhm.org/stories/dire-wolf-skull-wall-reinstall",
+    "https://en.wikipedia.org/wiki/Paleobiota_of_the_La_Brea_Tar_Pits"
    ],
    "fix": [
     [
-     "Nobody ever watched a living dire wolf,",
-     "No scientist ever watched a living dire wolf,",
-     "early people did see them"
+     "Diggers have found more than 4,000 of them.",
+     "Diggers have found about 4,000 of them.",
+     "museum gives 3,600 or 4,000"
+    ],
+    [
+     "card: is the dire wolf, with more than 4,000 found.",
+     "is the dire wolf, with about 4,000 found.",
+     "museum gives 3,600 or 4,000"
     ]
    ]
   }

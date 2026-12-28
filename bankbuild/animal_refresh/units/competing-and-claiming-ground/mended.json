@@ -294,23 +294,14 @@
    "needs": "Say that a European robin spends the winter alone and that food is short then (an American reader knows a robin that winters in flocks), and that pairs do not form until later. As told, keeping a flock together fits."
   },
   "check": {
-   "of": "d04c8dcb0d63",
-   "round": "k2",
+   "of": "9187bf5cb828",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://ox.ac.uk/node/13669",
-    "https://www.rspb.org.uk/birds-and-wildlife/robin",
-    "https://www.bto.org/volunteer-surveys/gbw/gardens-wildlife/garden-birds/a-z-garden-birds/robin",
-    "https://en.wikipedia.org/wiki/European_robin"
-   ],
-   "note": "Migrants pass through and a few birds share ground, so \"each\" says too much here as it did in the context.",
-   "fix": [
-    [
-     "and each robin now lives alone.",
-     "and most robins now live alone.",
-     "'each' is too sweeping"
-    ]
+    "https://datadryad.org/dataset/doi:10.5061/dryad.s1rn8pkm3",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4375366",
+    "https://ox.ac.uk/node/13669"
    ]
   }
  }
