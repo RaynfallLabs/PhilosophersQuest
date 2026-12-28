@@ -251,42 +251,6 @@
    "needs": "Say that most Jews in Germany then spoke Yiddish and could read Hebrew letters but not German ones, and lived much apart from their neighbours. Say also that the Hebrew text stood beside the German with a commentary, which rules out the last two choices."
   }
  },
- "b3e1c1e5e9": {
-  "first": {
-   "question": "Gotthold Ephraim Lessing, librarian to the Duke of Brunswick at Wolfenbüttel, printed parts of a dead scholar's secret book attacking revealed religion and the Bible's miracles, then fought a war of pamphlets with the Hamburg pastor Johann Melchior Goeze. In 1778 the government of Brunswick took away his freedom to publish without the censor. How did Lessing carry on the argument?",
-   "answer": "In a play set in Jerusalem in the age of the Crusades",
-   "choices": [
-    "In letters from two imaginary Persian travellers in France",
-    "In a play set in Jerusalem in the age of the Crusades",
-    "In a comic tale of a young man's travels through disasters",
-    "In a book printed in Amsterdam under a false city's name"
-   ],
-   "context": "Lessing wrote Nathan the Wise (1779), set in Jerusalem during a truce in the Third Crusade, and so carried the quarrel into literature; its hero, a wise Jewish merchant, was modelled on his friend Moses Mendelssohn, and its official premiere came in Berlin in 1783, after Lessing's death. The Persian travellers are Montesquieu's (1721), the comic tale of disasters is Voltaire's Candide (1759), and the false city's name is on the title page of Spinoza's Theological-Political Treatise (1670)."
-  },
-  "first_hash": "5c10f4347f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5c10f4347f",
-    "was": {
-     "question": "Gotthold Ephraim Lessing, librarian to the Duke of Brunswick at Wolfenbüttel, printed parts of a dead scholar's secret book attacking revealed religion and the Bible's miracles, then fought a war of pamphlets with the Hamburg pastor Johann Melchior Goeze. In 1778 the government of Brunswick took away his freedom to publish without the censor. How did Lessing carry on the argument?",
-     "answer": "In a play set in Jerusalem in the age of the Crusades",
-     "choices": [
-      "In letters from two imaginary Persian travellers in France",
-      "In a play set in Jerusalem in the age of the Crusades",
-      "In a comic tale of a young man's travels through disasters",
-      "In a book printed in Amsterdam under a false city's name"
-     ],
-     "context": "Lessing wrote Nathan the Wise (1779), set in Jerusalem during a truce in the Third Crusade, and so carried the quarrel into literature; its hero, a wise Jewish merchant, was modelled on his friend Moses Mendelssohn, and its official premiere came in Berlin in 1783, after Lessing's death. The Persian travellers are Montesquieu's (1721), the comic tale of disasters is Voltaire's Candide (1759), and the false city's name is on the title page of Spinoza's Theological-Political Treatise (1670)."
-    },
-    "why": "the stem never said that Lessing wrote plays or what he was arguing, and a book printed abroad was the natural guess; it now tells his side of the quarrel and that he turned to the stage, and asks for the play itself, among four real plays about faith (key changed from \"In a play set in Jerusalem\")"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that Lessing was one of Germany's leading playwrights, and that he wrote to a friend that he would see whether they would let him preach from his old pulpit, the theatre. The natural guess from the stem is a book printed abroad under a false name, which is a choice marked wrong."
-  }
- },
  "00925bebcf": {
   "first": {
    "question": "'We did not choose a nation for ourselves. Are we our nations? What's a nation then?' These lines, here in an old English translation, come from a plea for friendship between people of different faiths, written in the 1700s. Who wrote them?",
@@ -357,6 +321,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Tell Boccaccio's tale first: a sultan asks a Jew which faith is true; he answers with a father who had two perfect copies made of his ring, and who the true heir is stays an open question. Three of the four choices are wrong only because they were in Boccaccio already, and the stem never says so."
+  }
+ },
+ "45039314b1": {
+  "first": {
+   "question": "Gotthold Ephraim Lessing, librarian to the Duke of Brunswick at Wolfenbüttel, printed parts of a dead scholar's secret book attacking revealed religion and the Bible's miracles, then fought a war of pamphlets with the Hamburg pastor Johann Melchior Goeze. In 1778 the government of Brunswick took away his freedom to publish without the censor. How did Lessing carry on the argument?",
+   "answer": "In a play set in Jerusalem in the age of the Crusades",
+   "choices": [
+    "In letters from two imaginary Persian travellers in France",
+    "In a play set in Jerusalem in the age of the Crusades",
+    "In a comic tale of a young man's travels through disasters",
+    "In a book printed in Amsterdam under a false city's name"
+   ],
+   "context": "Lessing wrote Nathan the Wise (1779), set in Jerusalem during a truce in the Third Crusade, and so carried the quarrel into literature; its hero, a wise Jewish merchant, was modelled on his friend Moses Mendelssohn, and its official premiere came in Berlin in 1783, after Lessing's death. The Persian travellers are Montesquieu's (1721), the comic tale of disasters is Voltaire's Candide (1759), and the false city's name is on the title page of Spinoza's Theological-Political Treatise (1670)."
+  },
+  "first_hash": "5c10f4347f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5c10f4347f",
+    "was": {
+     "question": "Gotthold Ephraim Lessing, librarian to the Duke of Brunswick at Wolfenbüttel, printed parts of a dead scholar's secret book attacking revealed religion and the Bible's miracles, then fought a war of pamphlets with the Hamburg pastor Johann Melchior Goeze. In 1778 the government of Brunswick took away his freedom to publish without the censor. How did Lessing carry on the argument?",
+     "answer": "In a play set in Jerusalem in the age of the Crusades",
+     "choices": [
+      "In letters from two imaginary Persian travellers in France",
+      "In a play set in Jerusalem in the age of the Crusades",
+      "In a comic tale of a young man's travels through disasters",
+      "In a book printed in Amsterdam under a false city's name"
+     ],
+     "context": "Lessing wrote Nathan the Wise (1779), set in Jerusalem during a truce in the Third Crusade, and so carried the quarrel into literature; its hero, a wise Jewish merchant, was modelled on his friend Moses Mendelssohn, and its official premiere came in Berlin in 1783, after Lessing's death. The Persian travellers are Montesquieu's (1721), the comic tale of disasters is Voltaire's Candide (1759), and the false city's name is on the title page of Spinoza's Theological-Political Treatise (1670)."
+    },
+    "why": "the stem never said that Lessing wrote plays or what he was arguing, and a book printed abroad was the natural guess; it now tells his side of the quarrel and that he turned to the stage, and asks for the play itself, among four real plays about faith (key changed from \"In a play set in Jerusalem\")"
+   },
+   {
+    "round": "q26",
+    "from": "b3e1c1e5e9",
+    "was": {
+     "question": "Gotthold Ephraim Lessing had made his name as a German playwright before he became the keeper of a duke's library. In the 1770s he printed parts of a dead scholar's book that denied the miracles in the Bible. Johann Melchior Goeze, a pastor in Hamburg, was outraged, and the two men fought it out in print. Lessing did not agree with all that the scholar had written. But the truth of a religion, he argued, shows in how its people live, and not in proofs that its miracles happened. In 1778 the duke's government ordered him to drop the quarrel. So he told a friend that he would see if he could still preach from his old pulpit, the stage. What happens in the play that he wrote?",
+     "answer": "People of three faiths in Jerusalem find that they are one family",
+     "choices": [
+      "A man who only pretends to be holy cheats a rich family",
+      "People of three faiths in Jerusalem find that they are one family",
+      "A new Christian in Roman times dies sooner than give up his faith",
+      "A young woman breaks a king's law to obey the gods, and dies for it"
+     ],
+     "context": "The play is Nathan the Wise (1779). Nathan, a wise Jew, has brought up a girl as his own, and at the end she turns out to be the sister of a Christian knight. Both are children of the lost brother of Saladin, the Muslim ruler of the city. Lessing modeled Nathan on his friend Moses Mendelssohn. The play had its official premiere in Berlin in 1783, after Lessing's death. The false holy man is Molière's Tartuffe, the new Christian is Pierre Corneille's Polyeucte, and the young woman is Antigone, in a play by Sophocles."
+    },
+    "why": "only Christians were quarrelling"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Lessing was one of Germany's leading playwrights, and that he wrote to a friend that he would see whether they would let him preach from his old pulpit, the theatre. The natural guess from the stem is a book printed abroad under a false name, which is a choice marked wrong."
   }
  }
 }

@@ -113,21 +113,23 @@
   "batch": "r13_b01"
  },
  "268e719deb": {
-  "retell": "Virginia's delegates, many of them slaveholders, fear that 'all men are equally free' will free the slaves, so they add that rights come to men when they enter a state of society.",
-  "guessed": [],
+  "retell": "Virginia's delegates want to say that all men are free without freeing their slaves, so they add that men have rights when they enter society. How did that leave the slaves out?",
+  "guessed": [
+   "That they held slaves to be outside the society"
+  ],
   "could_be": [
-   "They could say that slaves had never entered into the society, so the words did not cover them"
+   "They could say that slaves had never entered into that society, so the words did not cover them"
   ],
   "fits": {
-   "Slaves were counted as outside that society, so its rights were not theirs": "could be, since rights came only to those who had agreed to live together",
-   "Slaves were to enter that society only when the war with Britain was won": "no, because nothing speaks of a date or of the war",
-   "Slaves had been born in Africa, and that society was for the Virginia-born": "no, because the clause is about agreeing, not birthplace, and many slaves were born in Virginia",
-   "Slaves had entered that society as children, and children had no such rights": "no, because it says that they had entered, which would give them the rights"
+   "Slaves were counted as no part of that society, so its rights were not theirs": "could be, they had never agreed to live in it",
+   "Slaves were to enter that society only when the war with Britain was won": "no, because the owners did not want them in at all",
+   "Slaves had been born in Africa, and that society was for the Virginia-born": "no, because the clause speaks of agreeing, not of birthplace, and many slaves were born in Virginia",
+   "Slaves had entered that society as children, and children had no such rights": "no, because the slaves had never entered it"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "r13_b01"
+  "batch": "r14_b01"
  },
  "4929221048": {
   "retell": "A clergyman of Elizabeth's day writes a long book on church government that starts with the kinds of law and says that laws need the people's approval; Locke later calls him 'judicious'.",
@@ -180,5 +182,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r13_b01"
+ },
+ "922ac2c704": {
+  "retell": "A governor of Virginia, himself a slaveholder, answers a French diplomat's questions about his state; the answers grow into a book, and in it he admits that slavery makes tyrants of masters and their children, and that he fears God's justice.",
+  "guessed": [
+   "That this is the time of the American Revolution (1780 tells me)",
+   "That he trembles because the country keeps slaves (the lines before make it plain)"
+  ],
+  "could_be": [
+   "Thomas Jefferson",
+   "another Virginia governor such as Patrick Henry, if I did not know who wrote the book"
+  ],
+  "fits": {
+   "John Adams": "no, because he was from Massachusetts and kept no slaves",
+   "George Mason": "no, because he was a Virginian slaveholder but never the governor; fair to have to know it",
+   "James Madison": "no, because he was a Virginian but not the governor of 1780",
+   "Thomas Jefferson": "could be, he was governor of Virginia in 1780 and wrote a book on the state"
+  },
+  "left_asking": "Did he ever free his own slaves? (matters, but it is another question)",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r14_b01"
+ },
+ "ec2cab876e": {
+  "retell": "Filmer says that a king rules like a father; Sidney answers that even under a kind king people are not free if he could take everything back whenever he liked. I must pick Sidney's line on liberty.",
+  "guessed": [
+   "Who the other two Englishmen are (only Filmer is named)"
+  ],
+  "could_be": [
+   "A line that says liberty is not to depend on another man's will",
+   "A line that says a man with a master is a slave even if the master is kind"
+  ],
+  "fits": {
+   "The greatest liberty in the world (if it be duly considered) is for a people to live under a monarch.": "no, because that is the king's side, Filmer's",
+   "None can love freedom heartily, but good men; the rest love not freedom, but license.": "no, because it is about good and bad men, not about a king who could take things back",
+   "A free man is he that, in those things which by his strength and wit he is able to do, is not hindered to do what he has a will to.": "no, because under the kind king nobody is hindered, so this man would call them free",
+   "Liberty solely consists in an independency upon the will of another, and by the name of slave we understand a man, who can neither dispose of his person nor goods, but enjoys all at the will of his master.": "could be, it is the kind king who may take all back"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r14_b01"
  }
 }

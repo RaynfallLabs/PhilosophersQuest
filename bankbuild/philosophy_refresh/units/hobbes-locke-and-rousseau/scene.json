@@ -205,5 +205,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r12_b01"
+ },
+ "91a85e6fd9": {
+  "retell": "Three books on why there are governments: Hobbes writes as the English Civil War comes, Locke's comes out after James II is driven out, Rousseau's is used by the French Revolution after his death. Put them in order.",
+  "guessed": [
+   "The dates of those kings, though 'a son of that King Charles' puts Locke after Hobbes",
+   "That Rousseau was much later than 1688 (from the French Revolution)"
+  ],
+  "could_be": [
+   "Leviathan, then Two Treatises, then The Social Contract"
+  ],
+  "fits": {
+   "Locke, then Rousseau, then Hobbes": "no, because Hobbes wrote under Charles I and Locke after the fall of his son",
+   "Hobbes, then Rousseau, then Locke": "no, because Rousseau belongs to the 1700s, near the French Revolution; the stem only hints at it, but knowing his age is the test",
+   "Locke, then Hobbes, then Rousseau": "no, because the father's reign came before the son's",
+   "Hobbes, then Locke, then Rousseau": "could be, father, son, then the French Revolution"
+  },
+  "left_asking": "none; two of the three are pinned to kings, and Rousseau's age is what is tested",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r14_b01"
  }
 }

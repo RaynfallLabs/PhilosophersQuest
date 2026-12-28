@@ -89,51 +89,6 @@
    ]
   }
  },
- "ed04eb7222": {
-  "first": {
-   "question": "Denis Diderot's Letter on the Blind (1749) gave a dying blind mathematician, Nicholas Saunderson, the words 'if you wish me to believe in God, you will have to make me touch him.' That summer Diderot was arrested and held for three months in the fortress of Vincennes, outside Paris. What did he do afterward with his boldest books, such as Rameau's Nephew and D'Alembert's Dream?",
-   "answer": "He left them in manuscript, to be printed after his death",
-   "choices": [
-    "He printed them first in London, beyond the French censors",
-    "He left them in manuscript, to be printed after his death",
-    "He published them, then fled abroad when Paris condemned them",
-    "He had them printed in Amsterdam without his name"
-   ],
-   "context": "In a letter from his cell Diderot had promised that such writings would be his last, and afterward he cut back his open attacks on religion in print. Rameau's Nephew was first printed in 1805, in Goethe's German, and D'Alembert's Dream in 1830, long after his death in 1784; in his lifetime the Dream went out only in the handwritten copies of Grimm's newsletter for a handful of princely subscribers (1782). Voltaire's Letters on the English first came out in London (1733), Rousseau fled France when Paris condemned his Emile (1762), and Baron d'Holbach had his System of Nature printed in Amsterdam without his name (1770)."
-  },
-  "first_hash": "a1ca7e7b4e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a1ca7e7b4e",
-    "was": {
-     "question": "Denis Diderot's Letter on the Blind (1749) gave a dying blind mathematician, Nicholas Saunderson, the words 'if you wish me to believe in God, you will have to make me touch him.' That summer Diderot was arrested and held for three months in the fortress of Vincennes, outside Paris. What did he do afterward with his boldest books, such as Rameau's Nephew and D'Alembert's Dream?",
-     "answer": "He left them in manuscript, to be printed after his death",
-     "choices": [
-      "He printed them first in London, beyond the French censors",
-      "He left them in manuscript, to be printed after his death",
-      "He published them, then fled abroad when Paris condemned them",
-      "He had them printed in Amsterdam without his name"
-     ],
-     "context": "In a letter from his cell Diderot had promised that such writings would be his last, and afterward he cut back his open attacks on religion in print. Rameau's Nephew was first printed in 1805, in Goethe's German, and D'Alembert's Dream in 1830, long after his death in 1784; in his lifetime the Dream went out only in the handwritten copies of Grimm's newsletter for a handful of princely subscribers (1782). Voltaire's Letters on the English first came out in London (1733), Rousseau fled France when Paris condemned his Emile (1762), and Baron d'Holbach had his System of Nature printed in Amsterdam without his name (1770)."
-    },
-    "why": "Printing abroad or without a name fitted as well; the stem now says who he was, that the book put him in prison, what he promised, and that hardly anyone knew the later books existed. The key says the same fact without echoing the stem."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Printing in Amsterdam, in London or without a name was what many writers did, so all four choices fit. Say who Diderot was, that the arrest was for the Letter, and what he had to promise the police in order to get out (to publish nothing more of that kind). Then what he did with the bold books follows from the scene."
-  },
-  "check": {
-   "of": "2dd6113881ca",
-   "round": "k8",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Denis_Diderot"
-   ]
-  }
- },
  "d259d91353": {
   "first": {
    "question": "Émilie du Châtelet, a mathematician who lived and worked with Voltaire at Cirey, was pregnant at 42 in 1749 and feared she would not survive the birth. Through her last months she worked long hours to finish one great task, and she died six days after her daughter was born. What had she finished?",
@@ -358,6 +313,67 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Marquis_de_Condorcet",
     "https://plato.stanford.edu/entries/histfem-condorcet/"
+   ]
+  }
+ },
+ "2ce3ea1a0d": {
+  "first": {
+   "question": "Denis Diderot's Letter on the Blind (1749) gave a dying blind mathematician, Nicholas Saunderson, the words 'if you wish me to believe in God, you will have to make me touch him.' That summer Diderot was arrested and held for three months in the fortress of Vincennes, outside Paris. What did he do afterward with his boldest books, such as Rameau's Nephew and D'Alembert's Dream?",
+   "answer": "He left them in manuscript, to be printed after his death",
+   "choices": [
+    "He printed them first in London, beyond the French censors",
+    "He left them in manuscript, to be printed after his death",
+    "He published them, then fled abroad when Paris condemned them",
+    "He had them printed in Amsterdam without his name"
+   ],
+   "context": "In a letter from his cell Diderot had promised that such writings would be his last, and afterward he cut back his open attacks on religion in print. Rameau's Nephew was first printed in 1805, in Goethe's German, and D'Alembert's Dream in 1830, long after his death in 1784; in his lifetime the Dream went out only in the handwritten copies of Grimm's newsletter for a handful of princely subscribers (1782). Voltaire's Letters on the English first came out in London (1733), Rousseau fled France when Paris condemned his Emile (1762), and Baron d'Holbach had his System of Nature printed in Amsterdam without his name (1770)."
+  },
+  "first_hash": "a1ca7e7b4e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a1ca7e7b4e",
+    "was": {
+     "question": "Denis Diderot's Letter on the Blind (1749) gave a dying blind mathematician, Nicholas Saunderson, the words 'if you wish me to believe in God, you will have to make me touch him.' That summer Diderot was arrested and held for three months in the fortress of Vincennes, outside Paris. What did he do afterward with his boldest books, such as Rameau's Nephew and D'Alembert's Dream?",
+     "answer": "He left them in manuscript, to be printed after his death",
+     "choices": [
+      "He printed them first in London, beyond the French censors",
+      "He left them in manuscript, to be printed after his death",
+      "He published them, then fled abroad when Paris condemned them",
+      "He had them printed in Amsterdam without his name"
+     ],
+     "context": "In a letter from his cell Diderot had promised that such writings would be his last, and afterward he cut back his open attacks on religion in print. Rameau's Nephew was first printed in 1805, in Goethe's German, and D'Alembert's Dream in 1830, long after his death in 1784; in his lifetime the Dream went out only in the handwritten copies of Grimm's newsletter for a handful of princely subscribers (1782). Voltaire's Letters on the English first came out in London (1733), Rousseau fled France when Paris condemned his Emile (1762), and Baron d'Holbach had his System of Nature printed in Amsterdam without his name (1770)."
+    },
+    "why": "Printing abroad or without a name fitted as well; the stem now says who he was, that the book put him in prison, what he promised, and that hardly anyone knew the later books existed. The key says the same fact without echoing the stem."
+   },
+   {
+    "round": "q26",
+    "from": "ed04eb7222",
+    "was": {
+     "question": "Denis Diderot, a French writer, brought out a small book in 1749 in which a dying blind man says, \"if you wish me to believe in God, you will have to make me touch him.\" A writer in France could be jailed for such words, and Diderot was. He spent three months locked in the fortress of Vincennes, near Paris, and from there he gave his word that he would bring out no more books of the kind. Yet he went on to write bolder ones still, such as Rameau's Nephew and D'Alembert's Dream. For the rest of his life hardly a reader in France knew that they existed. What had he done with them?",
+     "answer": "He kept them in handwriting and never had them printed",
+     "choices": [
+      "He printed them first in London, beyond the French censors",
+      "He kept them in handwriting and never had them printed",
+      "He published them, then fled abroad when Paris condemned them",
+      "He had them printed in Amsterdam without his name"
+     ],
+     "context": "Rameau's Nephew he seems not to have shown even to his friends. It was first printed in 1805, in a German translation by Goethe, more than twenty years after Diderot died. D'Alembert's Dream went out only in a newsletter copied by hand for a few princes abroad, and was printed in 1830. Other writers had taken other ways around the censors. Voltaire's Letters on the English first came out in London (1733), Baron d'Holbach had his System of Nature printed in Amsterdam without his name (1770), and Rousseau fled France when Paris condemned his Emile (1762)."
+    },
+    "why": "printing abroad could also explain it; the book bore the name of a dead man; exact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Printing in Amsterdam, in London or without a name was what many writers did, so all four choices fit. Say who Diderot was, that the arrest was for the Letter, and what he had to promise the police in order to get out (to publish nothing more of that kind). Then what he did with the bold books follows from the scene."
+  },
+  "check": {
+   "of": "2dd6113881ca",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denis_Diderot"
    ]
   }
  }
