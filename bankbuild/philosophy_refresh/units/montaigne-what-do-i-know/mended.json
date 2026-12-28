@@ -462,21 +462,14 @@
    "needs": "Say who he was (a French nobleman of the 1500s who wrote about himself) and that he wrote the Essays in French, the language of his neighbours. Without that, 'He wrote them in Latin' is the most natural answer for a boy whose first language was Latin."
   },
   "check": {
-   "of": "8a72738b5765",
-   "round": "k17",
-   "verdict": "fail",
-   "why": "The new sentence \"He alone speaks in them\" is not true as written and speaks against the key. The Essays are full of Roman authors quoted in their own Latin, and the context says that \"he let the Romans speak in his pages in their own words.\" A kid who reasons from \"he alone speaks\" would strike out the right answer. Put: \"In them he speaks in his own voice, straight to the reader, about himself and the life around him.\" That still shuts out the talks between friends and ancient Rome, and leaves room for the quotations. (Facts F3: more than a thousand classical quotations; Bennett: the quotations from Latin writers stand in Latin in the original.)",
+   "of": "37cf092c2fe4",
+   "round": "k18",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://www.gutenberg.org/cache/epub/3600/pg3600-images.html",
-    "https://www.earlymoderntexts.com/assets/pdfs/montaigne1580book1.pdf",
-    "bankbuild/philosophy_refresh/units/montaigne-what-do-i-know/facts.md"
-   ],
-   "fix": [
-    [
-     "He alone speaks in them, straight to the reader,",
-     "In them he speaks in his own voice, straight to the reader,",
-     "\"alone\" denies the quoted Romans"
-    ]
+    "https://grokipedia.com/page/Michel_de_Montaigne",
+    "https://en.wikipedia.org/wiki/Michel_de_Montaigne",
+    "https://plato.stanford.edu/entries/montaigne/"
    ]
   }
  }

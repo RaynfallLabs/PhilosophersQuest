@@ -20,5 +20,28 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b03"
+ },
+ "101d75594a": {
+  "retell": "A big black cat walks along a branch in a forest; what kind of animal is a 'black panther' really?",
+  "guessed": [
+   "that the name does not belong to a species of its own",
+   "that 'What is it?' asks which species"
+  ],
+  "could_be": [
+   "a leopard or jaguar with a black coat",
+   "a separate species of big cat",
+   "a black lion",
+   "a black puma"
+  ],
+  "fits": {
+   "A big cat of a kind all its own": "could be: it has its own name; this is the common mistake being tested",
+   "A leopard or a jaguar with black fur": "could be: a cat on a branch in a forest; no spots are mentioned",
+   "A mountain lion with black fur": "could be: the Florida panther is a mountain lion, so the word itself points here; the stem would have to mention spots under the black",
+   "A cross between a leopard and a jaguar": "no, because the two live on different continents"
+  },
+  "left_asking": "Does it still have its spots?",
+  "verdict": "thin",
+  "needs": "In America 'panther' is also a name for the mountain lion, so give a fact that settles it: in slanting sunlight dark spots show through the black, and its litter-mates may be the ordinary spotted colour.",
+  "batch": "s1_b08"
  }
 }
