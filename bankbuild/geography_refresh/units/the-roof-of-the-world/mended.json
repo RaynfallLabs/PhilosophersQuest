@@ -1,0 +1,38 @@
+{
+ "0773eea15e": {
+  "first": {
+   "question": "The Sherpa, famous as guides on the world's highest peaks, take their name from Tibetan words for 'east' and 'people'. Their homeland is a high region of north-eastern Nepal below Mount Everest, whose chief town, Namche Bazaar, about 3,440 m up, holds a market every Saturday. What is this region called?",
+   "answer": "Khumbu",
+   "choices": [
+    "Khumbu",
+    "Mustang",
+    "Dolpo",
+    "Langtang"
+   ],
+   "context": "The Khumbu, on the southern flanks of Mount Everest, is the ancestral homeland of the Sherpa, whose forebears came over the mountains from Kham, in eastern Tibet; most Sherpa follow Tibetan Buddhism. Visitors often call any Himalayan guide a sherpa, but the Sherpa are a people. Mustang, where the old kingdom of Lo lies, borders Tibet in north-central Nepal, Dolpo lies in the remote west, and Langtang lies just north of the Kathmandu Valley."
+  },
+  "first_hash": "b1c9604c57",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b1c9604c57",
+    "was": {
+     "question": "The Sherpa, famous as guides on the world's highest peaks, take their name from Tibetan words for 'east' and 'people'. Their homeland is a high region of north-eastern Nepal below Mount Everest, whose chief town, Namche Bazaar, about 3,440 m up, holds a market every Saturday. What is this region called?",
+     "answer": "Khumbu",
+     "choices": [
+      "Khumbu",
+      "Mustang",
+      "Dolpo",
+      "Langtang"
+     ],
+     "context": "The Khumbu, on the southern flanks of Mount Everest, is the ancestral homeland of the Sherpa, whose forebears came over the mountains from Kham, in eastern Tibet; most Sherpa follow Tibetan Buddhism. Visitors often call any Himalayan guide a sherpa, but the Sherpa are a people. Mustang, where the old kingdom of Lo lies, borders Tibet in north-central Nepal, Dolpo lies in the remote west, and Langtang lies just north of the Kathmandu Valley."
+    },
+    "why": "Only a local name (Khumbu among four high districts of Nepal) decided: the stem now names the Khumbu and says that it is on Everest's southern side, and asks what land just north of the Himalaya the Sherpa's stories say they came from. KEY CHANGED from Khumbu to Tibet."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four choices are high districts of Nepal and only the local name decides. Give a hook to it, such as the great icefall on Everest's usual climbing route that bears the region's name, or ask what the Sherpa homeland is known for and give Khumbu in the stem."
+  }
+ }
+}

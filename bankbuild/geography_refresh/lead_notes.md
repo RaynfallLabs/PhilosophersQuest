@@ -516,7 +516,7 @@ stays the place. T4 stays about 72% US ("keep it").
   Bay, the Red River (Hanoi), the Tonle Sap (the river that runs backward),
   Indonesia (spans wider than the 48 states). Singapore, Malaysia's two
   halves and the Mekong Delta are unkeyed.
-- **T3 texas keys:** Galveston, the North Central Plains (Fort Worth), Big
+- **T3 texas keys:** Galveston, why trail crews stopped at Fort Worth (since 2026-12-28; before that, its region), Big
   Bend, Guadalupe Peak, the Llano Estacado, Padre Island, the Colorado River
   of Texas, the Mountains and Basins (driest region), El Paso (closer to San
   Diego than to Beaumont). Dallas's region and Palo Duro's canyon record are

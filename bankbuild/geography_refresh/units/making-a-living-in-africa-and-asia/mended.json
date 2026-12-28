@@ -1,0 +1,38 @@
+{
+ "4d0a589967": {
+  "first": {
+   "question": "At dawn, boats piled with fruit and vegetables crowd the floating market of Cai Rang, on one of the channels into which a great river divides as it nears the sea. The farmers of this delta grow more than half of their country's rice, often three crops a year, and they call the river the Nine Dragons. Which delta is it?",
+   "answer": "the Mekong Delta",
+   "choices": [
+    "the Mekong Delta",
+    "the Red River Delta",
+    "the Chao Phraya Delta",
+    "the Pearl River Delta"
+   ],
+   "context": "The Mekong Delta, in southern Vietnam, is the country's rice bowl, and Vietnamese call the river there the Cuu Long, the Nine Dragons. The Red River Delta around Hanoi grows about a sixth of Vietnam's rice, the Chao Phraya's plain about a quarter of Thailand's, and the Pearl River Delta in southern China is now mostly a land of factory cities."
+  },
+  "first_hash": "3ce1e38820",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3ce1e38820",
+    "was": {
+     "question": "At dawn, boats piled with fruit and vegetables crowd the floating market of Cai Rang, on one of the channels into which a great river divides as it nears the sea. The farmers of this delta grow more than half of their country's rice, often three crops a year, and they call the river the Nine Dragons. Which delta is it?",
+     "answer": "the Mekong Delta",
+     "choices": [
+      "the Mekong Delta",
+      "the Red River Delta",
+      "the Chao Phraya Delta",
+      "the Pearl River Delta"
+     ],
+     "context": "The Mekong Delta, in southern Vietnam, is the country's rice bowl, and Vietnamese call the river there the Cuu Long, the Nine Dragons. The Red River Delta around Hanoi grows about a sixth of Vietnam's rice, the Chao Phraya's plain about a quarter of Thailand's, and the Pearl River Delta in southern China is now mostly a land of factory cities."
+    },
+    "why": "Neither the country nor the part of Asia was given, and the Red River and the Chao Phraya have rice deltas too: the stem now puts the market in the far south of Vietnam."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Neither the country nor even its part of Asia is given, and the Chao Phraya and Red River deltas are rice lands too. Say that the market is in the far south of Vietnam."
+  }
+ }
+}

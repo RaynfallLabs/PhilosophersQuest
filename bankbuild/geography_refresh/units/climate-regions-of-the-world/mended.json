@@ -1,0 +1,38 @@
+{
+ "dd4d222c0f": {
+  "first": {
+   "question": "Most of Siberia lies in one climate region, of long, bitter winters and short, cool summers, where forests of larch, spruce and fir cover much of the land. The same region reaches across North America, from Alaska through central Canada. Which Canadian city, where a snow castle rises on a frozen lake each winter, lies within it?",
+   "answer": "Yellowknife",
+   "choices": [
+    "Yellowknife",
+    "Iqaluit",
+    "Winnipeg",
+    "Edmonton"
+   ],
+   "context": "Yellowknife, on Great Slave Lake in the Northwest Territories, is famous for its northern lights and for the snow castle of its Snowking Winter Festival. It lies in the subarctic region among spruce and birch, with January averaging colder than -20°C and short, mild summers. Iqaluit, in Nunavut, lies north of the tree line in the tundra, while Winnipeg, in Manitoba, and Edmonton, in Alberta, farther south, have longer, warmer summers."
+  },
+  "first_hash": "3b711da816",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3b711da816",
+    "was": {
+     "question": "Most of Siberia lies in one climate region, of long, bitter winters and short, cool summers, where forests of larch, spruce and fir cover much of the land. The same region reaches across North America, from Alaska through central Canada. Which Canadian city, where a snow castle rises on a frozen lake each winter, lies within it?",
+     "answer": "Yellowknife",
+     "choices": [
+      "Yellowknife",
+      "Iqaluit",
+      "Winnipeg",
+      "Edmonton"
+     ],
+     "context": "Yellowknife, on Great Slave Lake in the Northwest Territories, is famous for its northern lights and for the snow castle of its Snowking Winter Festival. It lies in the subarctic region among spruce and birch, with January averaging colder than -20°C and short, mild summers. Iqaluit, in Nunavut, lies north of the tree line in the tundra, while Winnipeg, in Manitoba, and Edmonton, in Alberta, farther south, have longer, warmer summers."
+    },
+    "why": "Winnipeg and Edmonton are cold too, 'central Canada' is Winnipeg's own place, and only a local snow castle decided: the stem now names Yellowknife, tells its winters, its three warm months against Winnipeg's five and its woods, and asks its climate region. KEY CHANGED from Yellowknife to subarctic."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say where the city lies: on Great Slave Lake, far north of the prairies but still south of the line where trees stop. The stem says the region runs 'through central Canada', which is Winnipeg's own place, and only a local snow castle decides."
+  }
+ }
+}
