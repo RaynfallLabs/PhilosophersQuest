@@ -26,21 +26,23 @@
    "tier": 5,
    "topic": "the-animal-phyla",
    "strand": "past",
-   "question": "Biologists still argue over which split first from the rest of the animal family tree, the sponges or the comb jellies. Darrin Schultz's team read whole chromosomes of a comb jelly, sponges and three single-celled relatives of animals, and compared which genes sit together on them in groupings. Once two chromosomes fuse and mix their genes, the old groupings almost never come back. What did the team find?",
-   "answer": "Comb jellies kept old groupings that sponges had fused and mixed",
+   "question": "Sponges sit fixed to the sea floor and have no nerves and no muscles. Comb jellies are clear, soft animals that swim with rows of beating hairs, and they have both. Biologists argue over which of the two split off first from the family tree of all the other animals. In 2023 Darrin Schultz's team looked for an answer in the chromosomes, the long threads that carry an animal's genes. Now and then two chromosomes join, and their genes get mixed together like two packs of cards. A mix like that almost never comes undone. The team found four such mixes that sponges share with jellyfish and with the other animals that they compared, all but the comb jellies. In comb jellies those genes still sit apart, as they do in one-celled relatives of the animals. What did the team conclude?",
+   "answer": "Comb jellies split off first, before those mixes happened",
    "choices": [
-    "Comb jellies kept old groupings that sponges had fused and mixed",
-    "Sponges kept old groupings that comb jellies had fused and mixed",
-    "Sponges and comb jellies had fused and mixed the same groupings",
-    "Sponges and comb jellies had kept every old grouping just as it was"
+    "Comb jellies split off first, before those mixes happened",
+    "Sponges split off first, before those mixes happened",
+    "Sponges and comb jellies split off together, as one branch",
+    "Comb jellies split off last, and their mixes came undone"
    ],
-   "context": "Sponges share their fused and mixed groupings with jellyfish and the bilateral animals, so the team placed comb jellies on the first branch of the tree. Comb jellies have nerves and muscles and sponges have neither, so if the team is right, either nerves arose twice or sponges lost them; other gene studies have put sponges first, and the question is still argued.",
+   "context": "If the four mixes happened after the line of the comb jellies had left, all the other animals would inherit them, and that is the pattern that the team saw. It leads to a puzzle. Either nerves arose more than once, or the first animals had nerve cells and the sponges lost them. Other gene studies have put sponges first, and the question is still open.",
    "facts": [
+    "F2",
     "F6",
     "F7",
     "F8",
     "F9",
-    "F2"
+    "F29",
+    "F30"
    ],
    "grade_note": "A 9th-grade biology course draws the animal family tree and asks what a branching order implies; the sponge-or-comb-jelly root is the live case of reading evidence for it."
   },
@@ -48,19 +50,20 @@
    "tier": 5,
    "topic": "the-animal-phyla",
    "strand": "kinds",
-   "question": "A moon jellyfish's bell is mostly clear jelly. An earthworm's body grows from three layers of cells laid down in the embryo: an outer one, an inner one and a middle one. How many such layers build the moon jellyfish's body?",
-   "answer": "Two, with the jelly lying between them",
+   "question": "The bodies of most animals grow from layers of cells that the embryo lays down. The outer layer makes the skin, and the inner layer makes the lining of the gut. An earthworm has a middle layer too, which makes its muscles and its blood. A moon jellyfish has a skin, and it has a stomach with a lining. But it has no blood, and the muscle fibers that squeeze its bell are parts of its skin cells. Between the skin and the stomach lies thick, clear jelly, which is mostly water with a few cells scattered through it. From how many layers of cells does the jellyfish's body grow?",
+   "answer": "Two, an outer one and an inner one",
    "choices": [
-    "Two, with the jelly lying between them",
+    "Two, an outer one and an inner one",
     "Three, with the jelly as the middle one",
-    "Three, with a thin middle one in the jelly",
-    "One, wrapped round a ball of jelly"
+    "Three, with its muscles as the middle one",
+    "One, which makes both skin and stomach"
    ],
-   "context": "A jellyfish grows from an outer layer and an inner one that lines its gut, and the jelly between them, the mesoglea, is a mesh of water and protein fibres with scattered cells, mostly water and not a third layer. Biologists call such animals diploblasts; they lack the middle layer that builds a worm's muscles, and a jellyfish swims with muscle fibres in the cells of its outer layer instead.",
+   "context": "The jelly is called the mesoglea. It is a watery mesh of protein fibers and not a layer of cells, and it springs the bell back into shape after each squeeze. Biologists call animals with two layers diploblasts. Those with three, such as worms, insects and people, are triploblasts. In some other jellyfish, the hydrozoans, an extra layer of cells does form as the bell grows, and biologists argue over whether it should count as a third.",
    "facts": [
     "F10",
     "F11",
-    "F12"
+    "F12",
+    "F31"
    ],
    "grade_note": "Two embryo layers against three is one of the features a first biology course uses to divide the phyla, and the jellyfish is its standard two-layered example."
   },
@@ -68,19 +71,20 @@
    "tier": 5,
    "topic": "the-animal-phyla",
    "strand": "kinds",
-   "question": "A planarian, a flatworm no longer than a fingernail, glides under the stones of a pond, hunting tiny worms and other small animals. Flatworms are among the simplest animals built with a left side and a right side. How are a planarian's nerve cells laid out?",
-   "answer": "Two knots at the front, two cords running back",
+   "question": "A planarian is a flatworm about as long as a fingernail. It glides over the stones of a pond and hunts tiny worms. A jellyfish has no head and no brain, only a net of nerve cells spread through its bell. But a planarian does have a head, with two eyespots and two lobes that taste the water, and it has a simple brain. Its thin body is all one piece, not a row of rings as an earthworm's is. Its main nerves run along its belly. How are a planarian's nerve cells laid out?",
+   "answer": "Two knots in the head, two cords to the tail",
    "choices": [
-    "Two knots at the front, two cords running back",
-    "A net spread evenly through its whole body",
-    "One hollow cord along its back, from head to tail",
-    "A chain of knots, one in each body segment"
+    "Two knots in the head, two cords to the tail",
+    "An even net, spread from the head to the tail",
+    "One hollow cord down the back, from head to tail",
+    "A chain of knots, one in each ring of the body"
    ],
-   "context": "A planarian's brain is a pair of nerve-cell clusters at its head end, joined to two nerve cords that run back along its underside, linked by cross-connections along their length. With the flatworms a first biology course sees the start of cephalization: nerves and senses gathered at the end that meets the world first. A jellyfish has a net, an earthworm a chain of knots, one in each segment, and a lancelet a hollow cord along its back.",
+   "context": "The two knots are the brain. The two cords run back along the underside, with links across from one to the other. In a first biology course the flatworms are where a head begins: nerves and senses are gathered at the end that meets the world first. An earthworm does have a chain of knots, one in each ring. A lancelet, a small fishlike cousin of the animals with backbones, has one hollow cord along its back.",
    "facts": [
     "F13",
     "F14",
-    "F27"
+    "F27",
+    "F32"
    ],
    "grade_note": "Cephalization, a head end with a brain, is one of the body-plan features a 9th-grade course uses to sort the phyla, and the planarian is where the textbook first shows it."
   },
@@ -88,19 +92,20 @@
    "tier": 5,
    "topic": "the-animal-phyla",
    "strand": "kinds",
-   "question": "A roundworm's straight gut runs through a fluid-filled space inside its wall of muscle. Biologists call that space a false body cavity, a pseudocoelom, and an earthworm's a true one, a coelom, by how each is lined with the embryo's middle layer, the mesoderm. How is the roundworm's space lined?",
-   "answer": "Mesoderm on the muscle side, none round the gut",
+   "question": "An earthworm's gut runs down the middle of a space filled with fluid. A layer of cells from the embryo, called the mesoderm, lines that space all the way around. On the outer side it makes the body wall's muscle, and on the inner side it wraps the gut in muscle too. Biologists call such a space a true body cavity. A roundworm also has a gut inside a space filled with fluid, and it too has muscle in its body wall. But behind the throat its gut is a bare tube, with a wall one cell thick and no coat of muscle. Biologists call its space a false body cavity. Where does mesoderm line the roundworm's space?",
+   "answer": "Along the body wall, but not around the gut",
    "choices": [
-    "Mesoderm on the muscle side, none round the gut",
-    "Mesoderm round the gut, none on the muscle side",
-    "Mesoderm on both sides, wrapping the gut as well",
-    "Mesoderm on neither side of the fluid space"
+    "Along the body wall, but not around the gut",
+    "Around the gut, but not along the body wall",
+    "Along the body wall, and around the gut too",
+    "Nowhere, for a roundworm has no mesoderm"
    ],
-   "context": "The roundworm's space lies between its muscle, built by the mesoderm, and its gut wall, built by the inner layer, the endoderm; in an earthworm's true coelom, mesoderm lines the body wall and wraps the gut too. A flatworm has no cavity at all, only solid tissue round its gut. Gene studies now put roundworms beside the arthropods, which have true coeloms, so the three kinds of cavity are no longer read as branches of the family tree.",
+   "context": "The muscle gives it away, for a worm's body muscle grows from the mesoderm. The cells of the gut's own wall come from another layer of the embryo, the inner one. An earthworm can push food along with the muscle around its gut, while a roundworm pumps food in with its throat. A flatworm has no such space at all. Biologists once took the three plans for three branches of the family tree. Gene studies have since set roundworms, with their false cavity, beside insects and crabs, which have a true one.",
    "facts": [
+    "F11",
     "F15",
     "F16",
-    "F11"
+    "F33"
    ],
    "grade_note": "No cavity, a false one and a true coelom are the body-cavity grades every first biology course teaches when it divides the phyla, with the roundworm as the false-cavity example."
   },
@@ -108,18 +113,19 @@
    "tier": 5,
    "topic": "the-animal-phyla",
    "strand": "kinds",
-   "question": "A sea star's larva drifts in the plankton, a tiny swimmer whose left and right halves mirror each other. Then it settles on the sea floor and turns into a young five-armed star. What does the larva's left side become?",
-   "answer": "The star's underside, where its mouth opens",
+   "question": "A sea star begins life as a tiny larva that drifts and swims in the sea. Its left side and its right side mirror each other, as a fish's do. When the larva settles on the sea floor, it changes into a young star with five arms. The star no longer has a left side and a right side. It has a top and a bottom, and all five arms creep over the rock on rows of little tube feet. Those tube feet grow from a small pouch in the larva, and the pouch lies on the left. What does the larva's left side become?",
+   "answer": "The star's underside, where its mouth is",
    "choices": [
-    "The star's underside, where its mouth opens",
-    "The star's upper side, where its anus opens",
-    "Two and a half of the star's five arms",
-    "Nothing, for it shrinks and is absorbed"
+    "The star's underside, where its mouth is",
+    "The star's upper side, where its anus is",
+    "Two or three of the star's five arms",
+    "No part of the star, for it is thrown away"
    ],
-   "context": "As the larva settles, a new mouth forms on its left side, which becomes the star's lower surface, and a new anus on its right side, which becomes the upper surface; the larval arms wither and the gut is rebuilt. The five-part body comes only after the larva settles, which is why biologists class echinoderms with the bilateral animals, not with the round jellyfish.",
+   "context": "The tube feet point the way, for they all stand on the side that grips the rock. As the larva settles, a new mouth opens on its left side, which becomes the star's underside. A new anus opens on its right side, which becomes the top. The larva's own arms wither away. The five arms come only after the two-sided larva, and that is one reason why biologists place sea stars with the two-sided animals and not with the round jellyfish.",
    "facts": [
     "F21",
-    "F22"
+    "F22",
+    "F34"
    ],
    "grade_note": "A first biology course teaches that echinoderms are bilateral as larvae and radial as adults; this question shows how the change happens."
   },
@@ -127,20 +133,21 @@
    "tier": 5,
    "topic": "the-animal-phyla",
    "strand": "kinds",
-   "question": "Biologists place a sea star and a lancelet on one great branch of the animal family tree, and an octopus and an earthworm on another, a split Karl Grobben drew in 1908. Which feature of the embryo did he draw it by?",
-   "answer": "What its first opening into the gut becomes",
+   "question": "Many an animal's embryo is a hollow ball of cells at first. At one spot the ball folds inward and makes a pocket, which grows into the gut. The way into that pocket is the body's first opening. Most animals end up with two, a mouth at one end of the gut and an anus at the other, so a second one has to break through after the first. Karl Grobben, an Austrian zoologist, used this in 1908 to divide the two-sided animals into two great branches. Octopuses, earthworms and insects are in the one that he named, in Greek, \"first mouth.\" Sea stars are in the other, along with all the animals that have backbones. He named that one \"second mouth.\" What does a sea star's first opening become?",
+   "answer": "The anus, and the mouth comes later",
    "choices": [
-    "What its first opening into the gut becomes",
-    "Whether its body is laid out in segments",
-    "Whether it grows from two cell layers or three",
-    "Whether its body cavity is lined all round"
+    "The anus, and the mouth comes later",
+    "The mouth, and the anus comes later",
+    "Both of them, joined in one opening",
+    "Neither of them, for it closes up"
    ],
-   "context": "In a sea star the embryo's first opening, the blastopore, becomes the anus and the mouth forms later, so the branch of the sea star and the chordates is the deuterostomes, 'second mouth'; in the protostomes, 'first mouth', it often becomes the mouth. Segments, three layers and a true coelom do not split these four. By this split a sea star is nearer kin to people than an octopus is, though Paschalia Kapli's team found in 2021 that the genes barely back the deuterostome branch, and the question is open.",
+   "context": "In a sea star the mouth is the second opening to form, and the first is left to be the anus. Biologists still use Grobben's names, protostomes for \"first mouth\" and deuterostomes for \"second mouth.\" The rule has exceptions. In some \"first mouth\" animals the first opening does not become the mouth, and in one burrowing sea-floor worm it becomes the anus. Gene studies back the first branch firmly. In 2021 Paschalia Kapli's team found that they barely back the second, so just how sea stars, people and octopuses are related is still being worked out.",
    "facts": [
     "F17",
     "F18",
-    "F15",
-    "F11"
+    "F20",
+    "F21",
+    "F35"
    ],
    "grade_note": "Protostomes and deuterostomes, sorted by the blastopore, are the deepest split a 9th-grade course draws among the bilateral animals."
   },
@@ -169,20 +176,21 @@
    "tier": 5,
    "topic": "the-animal-phyla",
    "strand": "kinds",
-   "question": "A roundworm in garden soil and a grasshopper in the grass above it look nothing alike. Yet gene studies since 1997 put both on one great branch of the animals. Which of these do both of them do?",
-   "answer": "Shed their outer covering now and then",
+   "question": "A roundworm is a thin, smooth thread of an animal, and many of those in the soil are too small to see without a lens. It has no legs, no heart and no air tubes. A grasshopper has all three, and it looks nothing like a roundworm. Yet in 1997 a team compared one gene across many kinds of animals, and roundworms came out on the same great branch as insects, spiders and crabs. Earthworms came out on a different one. The team named the roundworms' branch after something that its members do and earthworms do not. What is it?",
+   "answer": "They shed their outer covering as they grow",
    "choices": [
-    "Shed their outer covering now and then",
-    "Breathe through tubes along their sides",
-    "Pump blood with a heart along the back",
-    "See with eyes built of many lenses"
+    "They shed their outer covering as they grow",
+    "They lay eggs that hatch outside the body",
+    "They build their bodies from a row of rings",
+    "They breathe through tubes along their sides"
    ],
-   "context": "A roundworm sheds its cuticle four times as it grows up, and a grasshopper sheds its hard outer skeleton five or six times as a nymph; the branch is the Ecdysozoa, the molting animals, named in 1997 from 18S ribosomal DNA. Breathing tubes, a heart and eyes of many lenses are the grasshopper's alone here: a roundworm has no heart or blood vessels and no such eyes, and takes in oxygen through its thin body wall.",
+   "context": "The branch is called the Ecdysozoa, from Greek words for shedding and for animal. A roundworm sheds its tough coat four times as it grows up. A young grasshopper sheds its hard outer skeleton five or six times. An earthworm grows without shedding its skin, though it does lay eggs, in a cocoon, and its body is a row of rings. Anna Marie Aguinaldo led the 1997 study, and most biologists now accept the branch.",
    "facts": [
     "F23",
     "F24",
     "F26",
-    "F28"
+    "F28",
+    "F36"
    ],
    "grade_note": "A first biology course now splits the protostomes into the molting animals and the rest; the roundworm beside the grasshopper is its standard surprise."
   },
@@ -190,19 +198,19 @@
    "tier": 5,
    "topic": "the-animal-phyla",
    "strand": "kinds",
-   "question": "Georges Cuvier set earthworms in one great branch with insects, crabs and spiders in 1817, since the bodies of all of them are built of repeated segments. Gene studies since the 1990s have split that branch. Which of these animals do they show to be nearer kin to the earthworm than any insect is?",
-   "answer": "Garden snails, clams and octopuses",
+   "question": "Georges Cuvier, a French naturalist, sorted the animals in 1817 by how their bodies are built. An earthworm's body is a row of repeated rings, called segments. The bodies of insects, crabs and spiders are built of segments too, so he put them all in one branch. Since the 1990s biologists have compared animals by their genes as well. The genes show that earthworms are nearer kin to snails, clams and octopuses, which have no segments, than to any insect. Insects, in turn, are nearer kin to roundworms, which have none either, than to any earthworm. What do the genes say about segments as a sign of kinship?",
+   "answer": "Two animals can both have them and not be close kin",
    "choices": [
-    "Garden snails, clams and octopuses",
-    "Centipedes, millipedes and crabs",
-    "Roundworms, pinworms and hookworms",
-    "Sea stars, urchins and sea lilies"
+    "Two animals can both have them and not be close kin",
+    "Two animals that both have them must be close kin",
+    "An animal without them is no kin to one that has them",
+    "Only insects, crabs and spiders really have them"
    ],
-   "context": "Earthworms and the other annelids sit with the molluscs, the flatworms and their kin on the branch called the Lophotrochozoa, and many sea-living annelids and molluscs start life as the same kind of larva, a top-shaped swimmer ringed with beating hairs. Insects, crabs and spiders went with the roundworms among the molting animals, so segments are no longer taken as proof of close kinship; whether segments arose once or more than once is still argued.",
+   "context": "A likeness in build can mislead. Whether segments arose once, in some far-off ancestor, or more than once is still argued. One older clue agrees with the genes. Many sea worms of the earthworm's group and many sea snails and clams start life as the same kind of larva, a top-shaped swimmer ringed with beating hairs. Biologists call the branch that holds them both the Lophotrochozoa.",
    "facts": [
-    "F25",
     "F23",
-    "F17"
+    "F24",
+    "F25"
    ],
    "grade_note": "A 9th-grade course teaches that DNA redrew the animal tree; the earthworm moved from the insects to the snails is the textbook example."
   }
