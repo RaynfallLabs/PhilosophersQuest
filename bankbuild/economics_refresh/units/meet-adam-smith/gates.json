@@ -1,7 +1,7 @@
 {
  "kind": "final",
  "unit": [
-  "c956b3bed7: no scene reader has read this stem"
+  "7786b8a01f: no scene reader has read this stem"
  ],
  "questions": {
   "020d52ab88": {
@@ -68,13 +68,11 @@
    ],
    "flag": []
   },
-  "c956b3bed7": {
-   "fail": [
-    "length_budget: Total record cost 813 chars > tier 2 hard cap 808 (target 770 + 5%)"
-   ],
+  "7786b8a01f": {
+   "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(128>70)"
+    "voice: too_long(122>70)"
    ],
    "flag": []
   },
@@ -87,5 +85,5 @@
    "flag": []
   }
  },
- "n_fail": 2
+ "n_fail": 1
 }
