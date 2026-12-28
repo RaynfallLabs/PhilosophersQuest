@@ -46,6 +46,8 @@ and only one of the four choices may fit what the stem says.
 4. **Cut what does no work.** A stem that spends its words on a detail the question never uses
    (a daughter's marriage, a prize, a second quotation) hides the scene. Move it to the context
    or drop it, and spend the room on the scene.
+**When a question has failed twice on the same point, stop adding clues and turn it round** (way 3). A comparison of
+numbers can seldom be settled from a scene: tell the numbers and ask how it could be so.
 Use the smallest change that does the whole job. A `thin` often needs one phrase: "a small
 bat that hunts by sound", "the group of eighteen islands between Scotland and Iceland".
 
@@ -103,7 +105,7 @@ Read your new question against each of these before you hand it in:
 - **A mended stem must still be a pleasure to read.** The scene is a story told in order, never a
   heap of clauses. Two or three plain sentences beat one crowded one.
 - **Length** is never a rule for a scene. What limits it is the screen: keep the stem plus the four
-  choices under T1 620 characters, T2 700, T3 770, T4 900, T5 1,100. A 5th grader's scene is whole in
+  choices under T1 620 characters, T2 700, T3 770, T4 900, T5 1,100 (unless the page of notes on your bank gives other limits). A 5th grader's scene is whole in
   three or four short sentences; a 9th grader's may need six.
 - **STANCE and OPEN units** (the unit's `framing_note` is in your packet): the lean, or the lack of
   a verdict, stays exactly as it was.

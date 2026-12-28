@@ -35,6 +35,45 @@ which famous lines and ideas are theirs (`goal` in `config.json`).
 - The unit's `framing_note` rules the stance: a STANCE unit keeps its lean, an open question keys no verdict (who
   held what, and what it means). Arguments about God are told with strict symmetry.
 
+### What the blind readers found (about four in five questions of this bank)
+1. **A bare name with four lines, or a bare line with four names.** The commonest fault by far. Give who he was, his
+   land and age, what he cared about, and the occasion of the line. Then ONE of the four must sound like that man on that
+   occasion, and each of the others must clash with something the stem has told.
+2. **The quarrel is missing.** A philosopher answers somebody. Say what the other side held, in one plain sentence,
+   before you ask for his answer. (Al-Ghazali was answering thinkers who said that the world had no beginning.)
+3. **The word is missing.** Say in plain words what a term means (sublime, monad, jian ai, forensic) before the
+   question leans on it, unless the meaning is the question. Then give an everyday example.
+4. **The key is a scrap that no class teaches**: the magazine that first printed a riddle, the town of a birth, which of
+   four dates. Tell the scrap or drop it, and ask for the idea.
+5. **The key is an odd phrase** ("men without chests", "hollow men", "last men", "men without qualities"). Give the phrase and
+   ask what he meant by it.
+6. **The best-known wrong choice fits as well** (the Golden Rule in three wordings). Change that choice.
+
+**Before.** "C. S. Lewis, a teacher of English at Magdalen College, Oxford, gave three lectures in 1943 that answered a school
+English textbook. The textbook taught that calling a waterfall sublime only describes the speaker's own feelings. What did
+Lewis say teaching of that kind produces?" Key: "Men without chests". Wrong: "Men without qualities", "Hollow men", "Last men".
+The reader: what on earth is a man without a chest?
+
+**After (the way in).** Say what "sublime" means (so grand that it fills one with awe). Say that Lewis, like Plato, pictured a person
+in three parts: the head thinks, the belly wants, and the chest between them feels what is noble and is trained to love it.
+A textbook that laughs at such feelings, he said, turns out "men without chests". Ask what such a man lacks, or what he
+would fail to do.
+
+**Before.** "Aristotle used a puzzle about flutes to explain what is fair. If a city has only a few of the finest flutes, who did he
+say should be given them?" The reader: turns or lots sound fair too.
+
+**After (the way in).** Name the rivals in the stem (some would say the rich, some the well-born, some whoever wins the draw), tell
+that he gave them to the best players, and ask for his reason: a flute is made to be played well.
+
+**Do not turn every question into "what did he mean?"** The bank's goal is that a kid knows the great thinkers and can tie the
+famous lines and ideas to them. Where the old question asks WHO, or WHICH LINE, first try to keep it so and give the scene:
+a man can be drawn without his name (an Athenian who wrote nothing down, asked everyone what goodness was, and was put to
+death for it). Turn it round only when no scene can settle it. When you do, name the thinker and give the line in full.
+
+### Limits in this bank
+Stem plus choices: under T1 660 characters, T2 770, T3 930, T4 1,100, T5 1,200 (quotations in the choices take room). The card stays
+under its own limit. Philosophy is not timed.
+
 ## For the checker
 - Look up every quotation that is new or changed: the words, the work, the speaker, the translation. A line put in a
   character's mouth is the character's.
