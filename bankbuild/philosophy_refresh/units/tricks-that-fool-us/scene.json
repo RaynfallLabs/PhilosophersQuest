@@ -122,5 +122,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r21_b01"
+ },
+ "90e966ffa7": {
+  "retell": "Jack reasons: all cats are animals, Ginger is an animal, so Ginger is a cat. He has never seen her, and she does happen to be a cat. I am asked how it can be a mistake in reasoning when the ending is true.",
+  "guessed": [
+   "Nothing."
+  ],
+  "could_be": [
+   "His reasons do not prove it: a dog or a fish is an animal too, so he was right only by luck",
+   "The ending does not follow from the two lines before it"
+  ],
+  "fits": {
+   "One of his reasons is false, so the truth at the end cannot count": "no, because cats are animals and Ginger, a cat, is an animal, so both reasons are true",
+   "It was a mistake only until somebody checked that it was the truth": "no, because the stem calls it a mistake in reasoning even though the ending is true",
+   "His reasons do not show it, so he hit on the truth only by luck": "could be, since a dog is an animal too, and he had never seen Ginger",
+   "He meant to fool his listeners, so even the truth became a lie": "no, because nothing says that he meant to fool anyone"
+  },
+  "left_asking": "none; I can see that a dog would fit his two reasons as well as a cat",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r23_b01"
  }
 }

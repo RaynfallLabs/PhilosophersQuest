@@ -45,5 +45,50 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b03"
+ },
+ "b35906acff": {
+  "retell": "Scientists took heat pictures of emperor penguins in midwinter in Antarctica under a clear sky. The birds are wrapped in thick feathers. I am asked what the pictures showed about the outside of the feathers.",
+  "guessed": [
+   "That the question is about how warm the outside of the coat is, set against the air.",
+   "Why the clear sky is told at all; nothing says what a clear sky does."
+  ],
+  "could_be": [
+   "It was colder than the air around it",
+   "It was just as cold as the air",
+   "It was a little warmer than the air, with heat leaking out",
+   "It was warm only in patches"
+  ],
+  "fits": {
+   "It was just as cold as the air around it": "could be, if the coat holds in all the heat; the stem would have to say what a clear sky does",
+   "It was warmer than the air around it": "could be, and it is what most people would expect of a warm bird",
+   "It was nearly as warm as the bird's body": "no, because then the thick feathers would hold in nothing",
+   "It was colder than the air around it": "could be, but only if I knew that things lose heat to a clear sky, which the stem does not say"
+  },
+  "left_asking": "How can the outside of a warm bird be colder than the air?",
+  "verdict": "gap",
+  "needs": "Say that the question is how warm the outside of the coat was, set against the air. Say what a clear sky does: on a clear night things give off heat to the sky, so that a car roof can grow frost while the air is still above freezing. Say too that very little of the bird's heat gets through the feathers.",
+  "batch": "s1_b07"
+ },
+ "aaed2a5e31": {
+  "retell": "On a cool morning a bumblebee must warm its middle to 30 degrees before it can fly, and it does so in about five minutes while the air is at 13. I am asked how.",
+  "guessed": [
+   "Whether the sun is shining on the flower; the stem does not say."
+  ],
+  "could_be": [
+   "By shivering its flight muscles",
+   "By sitting in the sun",
+   "By buzzing its wings",
+   "By drinking nectar"
+  ],
+  "fits": {
+   "It hides deep in the flower's sheltering petals": "no, because the stem has it sitting on the flower in air at 13 degrees, and shelter does not reach 30",
+   "It rubs its legs hard against its furry body": "no, because that would warm the outside and not the middle, though the stem does not say so",
+   "It beats its wings fast while gripping the flower": "could be, unless the stem says that its wings do not stir",
+   "It shivers hard, with its wings held still": "could be, and I have heard it; the stem gives nothing to tell it from beating the wings"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Beating its wings fits as well. Say what a watcher sees: the sun is not on it, and its wings do not stir, yet its body pumps and grows warm. Say too that the thorax is packed with the muscles that it flies with.",
+  "batch": "s1_b07"
  }
 }

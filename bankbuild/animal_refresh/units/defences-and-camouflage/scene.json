@@ -42,5 +42,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b04"
+ },
+ "2adf3557d7": {
+  "retell": "A leaf insect looks like a green leaf, veins and all, and some kinds even copy a damaged leaf. I am asked what the edges of their bodies look like.",
+  "guessed": [
+   "What sort of damage is copied; nibbled, torn, brown and curled would all be damage."
+  ],
+  "could_be": [
+   "As if something had bitten pieces out",
+   "Brown and dried up",
+   "Torn or ragged",
+   "With spots of mould"
+  ],
+  "fits": {
+   "Curls dried by the sun": "could be, unless the stem says that the copy is still flat and green",
+   "Bites chewed out of them": "could be, since something is always eating leaves; the stem does not say what did the damage",
+   "Rips torn by the wind": "could be, unless the stem says what sort of damage it is",
+   "Holes punched by hail": "no, because holes would be in the middle and not at the edges"
+  },
+  "left_asking": "none",
+  "verdict": "gap",
+  "needs": "Rips fit a damaged leaf as well as bites do. Say what sort of damage is copied without naming it: in that forest caterpillars and beetles are at the leaves all year, and hardly a leaf stays whole. Then ask what the edges look like.",
+  "batch": "s1_b07"
  }
 }
