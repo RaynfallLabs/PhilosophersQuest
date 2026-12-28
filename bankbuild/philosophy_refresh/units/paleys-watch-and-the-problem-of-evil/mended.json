@@ -244,69 +244,6 @@
    ]
   }
  },
- "46ffa1bc20": {
-  "first": {
-   "question": "David Hume's reputation as a sceptic about religion stirred opposition when he sought a chair of philosophy at Edinburgh in 1745, and he did not get it. In the 1750s he began a book in which three speakers argue over what reason can tell of God, but on the advice of friends he held it back, and it was printed only after his death. What did the book argue that made it risky to publish?",
-   "answer": "It pressed hard against proving a wise and good God from the world's order",
-   "choices": [
-    "It declared outright that there is no God, only nature and its laws",
-    "It held that reason alone teaches all of religion, so Scripture adds nothing",
-    "It pressed hard against proving a wise and good God from the world's order",
-    "It argued that no report of a miracle is strong enough to prove one"
-   ],
-   "context": "In the Dialogues Concerning Natural Religion the sceptic Philo argues that the order of the world falls far short of proving an all-wise, all-good maker, though no speaker denies that some god exists; Hume kept revising the book for about 25 years and, as he was dying, arranged for it to be printed, which was done in 1779. Outright denial of God came in Baron d'Holbach's The System of Nature (1770), reason as enough without Scripture in Matthew Tindal's Christianity as Old as the Creation (1730), and the case against believing reports of miracles in Hume's own Enquiry (1748), which he did publish."
-  },
-  "first_hash": "a22f5d0440",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a22f5d0440",
-    "was": {
-     "question": "David Hume's reputation as a sceptic about religion stirred opposition when he sought a chair of philosophy at Edinburgh in 1745, and he did not get it. In the 1750s he began a book in which three speakers argue over what reason can tell of God, but on the advice of friends he held it back, and it was printed only after his death. What did the book argue that made it risky to publish?",
-     "answer": "It pressed hard against proving a wise and good God from the world's order",
-     "choices": [
-      "It declared outright that there is no God, only nature and its laws",
-      "It held that reason alone teaches all of religion, so Scripture adds nothing",
-      "It pressed hard against proving a wise and good God from the world's order",
-      "It argued that no report of a miracle is strong enough to prove one"
-     ],
-     "context": "In the Dialogues Concerning Natural Religion the sceptic Philo argues that the order of the world falls far short of proving an all-wise, all-good maker, though no speaker denies that some god exists; Hume kept revising the book for about 25 years and, as he was dying, arranged for it to be printed, which was done in 1779. Outright denial of God came in Baron d'Holbach's The System of Nature (1770), reason as enough without Scripture in Matthew Tindal's Christianity as Old as the Creation (1730), and the case against believing reports of miracles in Hume's own Enquiry (1748), which he did publish."
-    },
-    "why": "Did not say what most people took for granted, so a flat denial of God looked the riskiest book: the stem now says that nature was held to show its Maker and that no speaker denies God, and Hume's own essay on the soul replaces the denial."
-   },
-   {
-    "round": "q29",
-    "from": "46ffa1bc20",
-    "was": {
-     "question": "David Hume, a Scottish philosopher, was known for his doubts about religion, and in 1745 they helped to cost him a post at the University of Edinburgh. A few years later he began a book in which three speakers argue over what reason can tell of God. None of them says that there is no God. But preachers and scientists alike were then fond of saying that the stars, and the bodies of animals, plainly showed the hand of a perfect Maker. Friends advised Hume to hold the book back, and it was printed only after his death. What did Philo, the doubter among the three, argue in it?",
-     "answer": "That nature's order cannot prove a wise and good God",
-     "choices": [
-      "That the soul most likely dies along with the body",
-      "That nature's order cannot prove a wise and good God",
-      "That no report of a miracle is strong enough to prove one",
-      "That reason alone teaches all of religion, so Scripture adds nothing"
-     ],
-     "context": "In the Dialogues Concerning Natural Religion, Philo grants that nature is full of order, but he says that this falls far short of proving an all-wise, all-good maker. Hume went on revising the book for about 25 years, and as he was dying he arranged for it to be printed. It came out in 1779. He had argued against reports of miracles in a book of 1748, which he did publish. He also held back an essay which said that all signs in nature point to the soul's dying with the body, and it was printed in 1777. That reason alone teaches all of religion was the claim of Matthew Tindal, an English writer, in 1730."
-    },
-    "why": "'God' stood only in key; match the changed choice"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what most people around him took for granted: that the fine order of nature was the plainest proof of a wise and good maker. Without it, a flat denial of God looks like the riskiest book and so the best answer."
-  },
-  "check": {
-   "of": "96a2d59f30d4",
-   "round": "k11",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Matthew_Tindal",
-    "https://plato.stanford.edu/entries/hume-religion/",
-    "https://en.wikipedia.org/wiki/Dialogues_Concerning_Natural_Religion"
-   ]
-  }
- },
  "2baebe1d9c": {
   "first": {
    "question": "Philo, one of the three speakers in David Hume's Dialogues Concerning Natural Religion, argued about what the world is most like, and so what most likely caused it. What did he conclude?",
@@ -451,6 +388,85 @@
      "Three of his letters and many of his sayings can still be read.",
      "'survive' echoes the key"
     ]
+   ]
+  }
+ },
+ "882150f341": {
+  "first": {
+   "question": "David Hume's reputation as a sceptic about religion stirred opposition when he sought a chair of philosophy at Edinburgh in 1745, and he did not get it. In the 1750s he began a book in which three speakers argue over what reason can tell of God, but on the advice of friends he held it back, and it was printed only after his death. What did the book argue that made it risky to publish?",
+   "answer": "It pressed hard against proving a wise and good God from the world's order",
+   "choices": [
+    "It declared outright that there is no God, only nature and its laws",
+    "It held that reason alone teaches all of religion, so Scripture adds nothing",
+    "It pressed hard against proving a wise and good God from the world's order",
+    "It argued that no report of a miracle is strong enough to prove one"
+   ],
+   "context": "In the Dialogues Concerning Natural Religion the sceptic Philo argues that the order of the world falls far short of proving an all-wise, all-good maker, though no speaker denies that some god exists; Hume kept revising the book for about 25 years and, as he was dying, arranged for it to be printed, which was done in 1779. Outright denial of God came in Baron d'Holbach's The System of Nature (1770), reason as enough without Scripture in Matthew Tindal's Christianity as Old as the Creation (1730), and the case against believing reports of miracles in Hume's own Enquiry (1748), which he did publish."
+  },
+  "first_hash": "a22f5d0440",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a22f5d0440",
+    "was": {
+     "question": "David Hume's reputation as a sceptic about religion stirred opposition when he sought a chair of philosophy at Edinburgh in 1745, and he did not get it. In the 1750s he began a book in which three speakers argue over what reason can tell of God, but on the advice of friends he held it back, and it was printed only after his death. What did the book argue that made it risky to publish?",
+     "answer": "It pressed hard against proving a wise and good God from the world's order",
+     "choices": [
+      "It declared outright that there is no God, only nature and its laws",
+      "It held that reason alone teaches all of religion, so Scripture adds nothing",
+      "It pressed hard against proving a wise and good God from the world's order",
+      "It argued that no report of a miracle is strong enough to prove one"
+     ],
+     "context": "In the Dialogues Concerning Natural Religion the sceptic Philo argues that the order of the world falls far short of proving an all-wise, all-good maker, though no speaker denies that some god exists; Hume kept revising the book for about 25 years and, as he was dying, arranged for it to be printed, which was done in 1779. Outright denial of God came in Baron d'Holbach's The System of Nature (1770), reason as enough without Scripture in Matthew Tindal's Christianity as Old as the Creation (1730), and the case against believing reports of miracles in Hume's own Enquiry (1748), which he did publish."
+    },
+    "why": "Did not say what most people took for granted, so a flat denial of God looked the riskiest book: the stem now says that nature was held to show its Maker and that no speaker denies God, and Hume's own essay on the soul replaces the denial."
+   },
+   {
+    "round": "q29",
+    "from": "46ffa1bc20",
+    "was": {
+     "question": "David Hume, a Scottish philosopher, was known for his doubts about religion, and in 1745 they helped to cost him a post at the University of Edinburgh. A few years later he began a book in which three speakers argue over what reason can tell of God. None of them says that there is no God. But preachers and scientists alike were then fond of saying that the stars, and the bodies of animals, plainly showed the hand of a perfect Maker. Friends advised Hume to hold the book back, and it was printed only after his death. What did Philo, the doubter among the three, argue in it?",
+     "answer": "That nature's order cannot prove a wise and good God",
+     "choices": [
+      "That the soul most likely dies along with the body",
+      "That nature's order cannot prove a wise and good God",
+      "That no report of a miracle is strong enough to prove one",
+      "That reason alone teaches all of religion, so Scripture adds nothing"
+     ],
+     "context": "In the Dialogues Concerning Natural Religion, Philo grants that nature is full of order, but he says that this falls far short of proving an all-wise, all-good maker. Hume went on revising the book for about 25 years, and as he was dying he arranged for it to be printed. It came out in 1779. He had argued against reports of miracles in a book of 1748, which he did publish. He also held back an essay which said that all signs in nature point to the soul's dying with the body, and it was printed in 1777. That reason alone teaches all of religion was the claim of Matthew Tindal, an English writer, in 1730."
+    },
+    "why": "'God' stood only in key; match the changed choice"
+   },
+   {
+    "round": "q32",
+    "from": "46ffa1bc20",
+    "was": {
+     "question": "David Hume, a Scottish philosopher, was known for his doubts about religion, and in 1745 they helped to cost him a post at the University of Edinburgh. A few years later he began a book in which three speakers argue over what reason can tell of God. None of them says that there is no God. But preachers and scientists alike were then fond of saying that the stars, and the bodies of animals, plainly showed the hand of a perfect Maker. Friends advised Hume to hold the book back, and it was printed only after his death. What did Philo, the doubter among the three, argue in it?",
+     "answer": "That nature's order cannot prove a wise and good God",
+     "choices": [
+      "That the soul most likely dies along with the body",
+      "That nature's order cannot prove a wise and good God",
+      "That no report of a miracle is strong enough to prove one",
+      "That reason alone teaches all that God asks, so Scripture adds nothing"
+     ],
+     "context": "In the Dialogues Concerning Natural Religion, Philo grants that nature is full of order, but he says that this falls far short of proving an all-wise, all-good maker. Hume went on revising the book for about 25 years, and as he was dying he arranged for it to be printed. It came out in 1779. He had argued against reports of miracles in a book of 1748, which he did publish. He also held back an essay which said that all signs in nature point to the soul's dying with the body, and it was printed in 1777. That reason alone teaches all that God asks was the claim of Matthew Tindal, an English writer, in 1730."
+    },
+    "why": "a reason of Philo's"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what most people around him took for granted: that the fine order of nature was the plainest proof of a wise and good maker. Without it, a flat denial of God looks like the riskiest book and so the best answer."
+  },
+  "check": {
+   "of": "96a2d59f30d4",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Matthew_Tindal",
+    "https://plato.stanford.edu/entries/hume-religion/",
+    "https://en.wikipedia.org/wiki/Dialogues_Concerning_Natural_Religion"
    ]
   }
  }

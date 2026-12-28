@@ -60,26 +60,6 @@
   "needs": "",
   "batch": "r16_b01"
  },
- "46ffa1bc20": {
-  "retell": "Hume, a known doubter, wrote a book of three speakers on what reason can tell of God. Most people then said that nature plainly showed a perfect Maker. Nobody in the book denies God. What did Philo the doubter argue?",
-  "guessed": [
-   "Nothing; the common view he answers is told."
-  ],
-  "could_be": [
-   "That the world does not prove a perfect maker; its order may have another cause and its evils count against it",
-   "That we know too little to say anything of God's nature"
-  ],
-  "fits": {
-   "That the soul most likely dies along with the body": "no, because the soul is not what the stars and the bodies of animals are called on to prove",
-   "That reason alone teaches all of religion, so Scripture adds nothing": "no, because a doubter would not say that reason teaches all of religion",
-   "That no report of a miracle is strong enough to prove one": "no, though Hume argued it elsewhere, because this book is on what reason can tell from nature, not on miracles",
-   "That nature's order cannot prove a wise and good God": "could be: it answers the preachers and scientists who saw a perfect Maker in nature"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r16_b01"
- },
  "ce0f22bf6a": {
   "retell": "A speaker in Hume says that we know houses have builders because we have seen it, but nobody has seen a world made. Paley took up a doubt of the same kind near the start of his book and said that it did not hurt his case. What was his reason?",
   "guessed": [
@@ -101,5 +81,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r16_b01"
+ },
+ "c8fc2987f5": {
+  "retell": "An English clergyman opens a book of 1802 with a walk over open land: a stone could have lain there always, but a watch must have been made, and so nature has a maker too. Name him.",
+  "guessed": [
+   "Nothing; heath is explained, and the point of the watch is given"
+  ],
+  "could_be": [
+   "William Paley"
+  ],
+  "fits": {
+   "David Hume": "no, because he was a doubter and no clergyman, and dead by 1802",
+   "Thomas Paine": "no, because he was a pamphlet writer against kings and churches, not a clergyman",
+   "William Paley": "could be: the clergyman of the watch",
+   "Isaac Newton": "no, because he was a scientist who died long before 1802"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r17_b01"
+ },
+ "2baebe1d9c": {
+  "retell": "In Hume's Dialogues, Cleanthes says the world is like a machine and so has a mind behind it. Philo says first ask what the world is most like: it wears away and is made good again everywhere, and the whole goes on.",
+  "guessed": [
+   "Nothing; 'made good again' means healed or renewed"
+  ],
+  "could_be": [
+   "An animal's body, a living thing",
+   "A plant",
+   "A river or the tides"
+  ],
+  "fits": {
+   "It is one living creature, given a soul and a mind by a divine craftsman": "no, because Philo says that the cause need not have been a mind",
+   "It is like an animal or a plant, so it more likely grew than was planned": "could be: it wears away and is made good again, as a living body is, and it needs no mind behind it",
+   "It is like a fine house, so it more likely had a builder than had none": "no, because that is Cleanthes's side, and a house does not mend itself",
+   "It is an ever-living fire, which always was and which no god or man made": "no, because a fire does not make good its worn parts, and he is guessing at a cause, not saying that there was none"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r17_b01"
  }
 }

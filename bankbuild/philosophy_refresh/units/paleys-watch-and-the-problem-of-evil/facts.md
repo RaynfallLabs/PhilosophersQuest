@@ -464,3 +464,6 @@ F52. QUOTATION. Natural Theology, ch. 1, the first objection: "Nor would it, I a
 
 F53. The wrong choices of e4b6a67360 and 75f7f8584d. George Berkeley (1685-1753), Bishop of Cloyne from 1734: Three Dialogues between Hylas and Philonous, "in opposition to sceptics and atheists" (1713), and Alciphron (1732), "a Christian apologetic against the free-thinkers", both printed in his lifetime (locke-and-berkeley F13, F14, F20). John Locke (1632-1704) (locke-and-berkeley F1). Adam Smith (1723-1790), Hume's close friend (david-hume F31), reluctant to see the Dialogues printed (F4). Isaac Newton died on 31 March 1727 (Grokipedia). Thomas Paine had lived in America; F37 has his lines.
    https://grokipedia.com/page/Isaac_Newton
+
+F54. QUOTATION. Dialogues, Part X, Philo: "Observe too ... the curious artifices of Nature, in order to embitter the life of every living being. The stronger prey upon the weaker, and keep them in perpetual terror and anxiety."
+    https://davidhume.org/texts/d/10
