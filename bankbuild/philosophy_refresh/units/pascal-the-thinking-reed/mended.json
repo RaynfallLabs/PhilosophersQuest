@@ -364,7 +364,53 @@
    ]
   }
  },
- "35f94f3b57": {
+ "f3bb1bcd9e": {
+  "first": {
+   "question": "\"I have made this one longer only because I did not have the leisure to make it shorter.\" The line is often credited to Mark Twain, but Blaise Pascal wrote it in French about two centuries earlier. In which letter did he write it?",
+   "answer": "One of his Provincial Letters, against the Jesuits' moral teaching",
+   "choices": [
+    "A letter to Pierre de Fermat on dividing the stakes of an unfinished game",
+    "A letter to Chancellor Séguier presenting his new calculating machine",
+    "One of his Provincial Letters, against the Jesuits' moral teaching",
+    "A letter to his sister on the meaning of their father's death"
+   ],
+   "context": "Pascal wrote this near the end of the sixteenth Provincial Letter (4 December 1656); the English is a literal rendering of his French. The eighteen letters, printed under the false name Louis de Montalte, defended his Port-Royal friend Antoine Arnauld and mocked what he saw as the Jesuit moralists' excuses for sin. No one has found the line in Twain's writings, and the French writer Guez de Balzac had recorded a similar quip a few years before Pascal; Pascal's other letters went to Fermat on games of chance (1654), to Chancellor Séguier on his machine (1645) and to his sister after their father's death (1651)."
+  },
+  "first_hash": "10a1931a28",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "10a1931a28",
+    "was": {
+     "question": "\"I have made this one longer only because I did not have the leisure to make it shorter.\" The line is often credited to Mark Twain, but Blaise Pascal wrote it in French about two centuries earlier. In which letter did he write it?",
+     "answer": "One of his Provincial Letters, against the Jesuits' moral teaching",
+     "choices": [
+      "A letter to Pierre de Fermat on dividing the stakes of an unfinished game",
+      "A letter to Chancellor Séguier presenting his new calculating machine",
+      "One of his Provincial Letters, against the Jesuits' moral teaching",
+      "A letter to his sister on the meaning of their father's death"
+     ],
+     "context": "Pascal wrote this near the end of the sixteenth Provincial Letter (4 December 1656); the English is a literal rendering of his French. The eighteen letters, printed under the false name Louis de Montalte, defended his Port-Royal friend Antoine Arnauld and mocked what he saw as the Jesuit moralists' excuses for sin. No one has found the line in Twain's writings, and the French writer Guez de Balzac had recorded a similar quip a few years before Pascal; Pascal's other letters went to Fermat on games of chance (1654), to Chancellor Séguier on his machine (1645) and to his sister after their father's death (1651)."
+    },
+    "why": "Any of his four letters could have been the long one. The stem now tells the quarrel, the haste and where the line stands (the old key), keeps the false credit to Twain, and asks what the joke means. New key."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Any of the four letters could be the long one. Tell the scene: in 1656-57 Pascal was in a public quarrel, bringing out one unsigned letter after another in haste while the police looked for the printer. Or turn it round: say it is from the Provincial Letters and ask what he meant, or whom the letters were against."
+  },
+  "check": {
+   "of": "4a079c39e3cf",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://quoteinvestigator.com/2012/04/28/shorter-letter/",
+    "bankbuild/philosophy_refresh/units/pascal-the-thinking-reed/facts.md (F9, F57)"
+   ]
+  }
+ },
+ "7d49e8514d": {
   "first": {
    "question": "A night of religious experience in November 1654 turned Blaise Pascal's life toward his faith, and in his last years he gathered notes for a book defending Christianity. He died in Paris in 1662, aged 39, after years of illness. What became of those notes?",
    "answer": "His family and friends sorted them and printed them eight years later",
@@ -393,6 +439,22 @@
      "context": "Pascal had tied his notes into bundles but left no order for them; his sister Gilberte kept the papers, and the Port-Royal circle, with his nephew Étienne Périer among the editors, published them in 1670 as the Pensées, or \"Thoughts\". A copy of Lucretius's lost poem was found in a monastery in 1417; Heraclitus survives only in other writers' quotations; and Virgil, dying with his Aeneid unfinished, asked that it be burned, but the emperor Augustus had it published."
     },
     "why": "Nothing pointed to one fate of the notes over another, so a reader could only guess. The stem now tells what became of them (the old key) and gives the odd thing that came of his early death, two numbers for one note, and asks its cause. New key."
+   },
+   {
+    "round": "q21b",
+    "from": "35f94f3b57",
+    "was": {
+     "question": "Blaise Pascal, a French mathematician, spent his last years on notes for a book in defense of the Christian faith. He died in Paris in 1662, aged thirty-nine, before he could write it. His sister kept the papers, and in 1670 his family and friends printed the notes. The book is known as the Pensées, which means \"Thoughts\" in French. A reader today meets something odd. The same note, on betting that God exists, is number 233 in one edition and number 418 in another. The numbers are the editors' own. Why do the editors not agree?",
+     "answer": "Pascal never said in what order the notes should go",
+     "choices": [
+      "Pascal never said in what order the notes should go",
+      "Pascal numbered the notes twice, in two different orders",
+      "Pascal went on changing the book each time it was printed",
+      "Only bits of the notes survive, quoted by later writers"
+     ],
+     "context": "Pascal had tied his notes into bundles, but he left no word of how they should follow one another. Every editor since has had to choose an order for himself, so scholars name the edition when they give a number. The note on betting is famous today as Pascal's wager. Another French writer, Michel de Montaigne, did go on adding to his book as it was printed again. The book of Heraclitus, in ancient Greece, is lost, and all that is left of it is what later writers quoted."
+    },
+    "why": "he did tell friends the order; they left many out; what he did and left undone"
    }
   ],
   "first_reading": {
@@ -437,52 +499,6 @@
      "He had never finished putting them in order",
      "teaches the new key"
     ]
-   ]
-  }
- },
- "f3bb1bcd9e": {
-  "first": {
-   "question": "\"I have made this one longer only because I did not have the leisure to make it shorter.\" The line is often credited to Mark Twain, but Blaise Pascal wrote it in French about two centuries earlier. In which letter did he write it?",
-   "answer": "One of his Provincial Letters, against the Jesuits' moral teaching",
-   "choices": [
-    "A letter to Pierre de Fermat on dividing the stakes of an unfinished game",
-    "A letter to Chancellor Séguier presenting his new calculating machine",
-    "One of his Provincial Letters, against the Jesuits' moral teaching",
-    "A letter to his sister on the meaning of their father's death"
-   ],
-   "context": "Pascal wrote this near the end of the sixteenth Provincial Letter (4 December 1656); the English is a literal rendering of his French. The eighteen letters, printed under the false name Louis de Montalte, defended his Port-Royal friend Antoine Arnauld and mocked what he saw as the Jesuit moralists' excuses for sin. No one has found the line in Twain's writings, and the French writer Guez de Balzac had recorded a similar quip a few years before Pascal; Pascal's other letters went to Fermat on games of chance (1654), to Chancellor Séguier on his machine (1645) and to his sister after their father's death (1651)."
-  },
-  "first_hash": "10a1931a28",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "10a1931a28",
-    "was": {
-     "question": "\"I have made this one longer only because I did not have the leisure to make it shorter.\" The line is often credited to Mark Twain, but Blaise Pascal wrote it in French about two centuries earlier. In which letter did he write it?",
-     "answer": "One of his Provincial Letters, against the Jesuits' moral teaching",
-     "choices": [
-      "A letter to Pierre de Fermat on dividing the stakes of an unfinished game",
-      "A letter to Chancellor Séguier presenting his new calculating machine",
-      "One of his Provincial Letters, against the Jesuits' moral teaching",
-      "A letter to his sister on the meaning of their father's death"
-     ],
-     "context": "Pascal wrote this near the end of the sixteenth Provincial Letter (4 December 1656); the English is a literal rendering of his French. The eighteen letters, printed under the false name Louis de Montalte, defended his Port-Royal friend Antoine Arnauld and mocked what he saw as the Jesuit moralists' excuses for sin. No one has found the line in Twain's writings, and the French writer Guez de Balzac had recorded a similar quip a few years before Pascal; Pascal's other letters went to Fermat on games of chance (1654), to Chancellor Séguier on his machine (1645) and to his sister after their father's death (1651)."
-    },
-    "why": "Any of his four letters could have been the long one. The stem now tells the quarrel, the haste and where the line stands (the old key), keeps the false credit to Twain, and asks what the joke means. New key."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Any of the four letters could be the long one. Tell the scene: in 1656-57 Pascal was in a public quarrel, bringing out one unsigned letter after another in haste while the police looked for the printer. Or turn it round: say it is from the Provincial Letters and ask what he meant, or whom the letters were against."
-  },
-  "check": {
-   "of": "4a079c39e3cf",
-   "round": "k6",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://quoteinvestigator.com/2012/04/28/shorter-letter/",
-    "bankbuild/philosophy_refresh/units/pascal-the-thinking-reed/facts.md (F9, F57)"
    ]
   }
  }
