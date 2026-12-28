@@ -203,6 +203,10 @@ at most one a unit. No exclamation marks. At most one dash (prefer none). No "Wh
 the following", "Imagine", "Picture", "Did you know", "Here is", "Let's", hype words or
 capitals for stress. One short question sentence at the end, ending in "?".
 
+**American spelling** (Brandon, 2026-12-28; the gate checks it): color, labor, neighbor,
+center, meter, gray, plow, check, traveled, defense, organize. A proper name keeps its own
+spelling (the Labour Party). A quotation keeps its words but takes American spelling.
+
 **Choices (where most questions fail).**
 - All four are the same kind of thing (four effects, four reasons, four terms, four
   deeds), parallel and of similar length. The answer is never the longest, the only

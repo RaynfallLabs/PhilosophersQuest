@@ -176,6 +176,23 @@ def title_problems(title: str) -> list[str]:
     return [f'title not Title Case: {", ".join(bad)}'] if bad else []
 
 
+# Brandon, 2026-12-28: "use american spelling". Lower case only, so a proper name
+# (the Labour Party, the Barter Theatre) keeps its own spelling.
+BRITISH = re.compile(
+    r"\b(\w*(?:col|fav|hon|lab|neighb|harb|flav|rum|vap|arm|parl|hum|behavi|endeav|od|splend|sav)our\w*"
+    r"|centres?|theatres?|\w*metres?|litres?|fibres?|calibre|sombre|meagre|grey\w*|cheques?|plough\w*"
+    r"|tyres?|kerbs?|storeys?|programmes?|jewellery|jewellers?|(?:travel|cancel|label|model|quarrel|fuel|level)l(?:ed|ing|ers?)"
+    r"|defence|offence|licence|pretence|practis(?:e|ed|es|ing)|sceptic\w*|aluminium|mould\w*|gaols?|whilst|amongst"
+    r"|learnt|spelt|judgement|skilful\w*|instalments?|woollen"
+    r"|(?:real|organ|recogn|special|civil|critic|econom|apolog|author|memor|minim|maxim|modern|national|util|emphas|mobil|stabil|legal|penal)is(?:e|ed|es|ing)"
+    r"|\w+isations?|analys(?:e|ed|ing))\b")
+
+
+def spelling_problems(q: dict) -> list[str]:
+    text = ' '.join([str(q.get('question', '')), str(q.get('context', '')), *map(str, q.get('choices') or [])])
+    return sorted(set(BRITISH.findall(text)))
+
+
 def unit_problems(u: dict, lines: dict[str, dict], qs: list[dict]) -> list[str]:
     errs = []
     tier = u.get('tier')
@@ -199,6 +216,9 @@ def unit_problems(u: dict, lines: dict[str, dict], qs: list[dict]) -> list[str]:
             errs.append(f'{h}: topic {q.get("topic")!r} is not the unit id')
         if q.get('strand') not in STRANDS:
             errs.append(f'{h}: strand {q.get("strand")!r} is not one of {", ".join(STRANDS)}')
+        british = spelling_problems(q)
+        if british:
+            errs.append(f'{h}: British spelling: {", ".join(british)}')
     errs += side_problems(u, qs)
     errs += selfcheck_problems(u['id'])
     errs += scene_problems(u['id'], qs)

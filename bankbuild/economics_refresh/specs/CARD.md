@@ -31,6 +31,8 @@ core economics and basic financial literacy, and the great economists by what ea
    wrong; `teaches` copied word for word; facts only from the questions'
    contexts, stems and the unit's `facts.md`; the length band in the packet;
    no singular "they"; no quiz talk, sources or URLs.
+8. **American spelling** (color, labor, center, gray, plow, check, traveled). A proper
+   name keeps its own spelling (the Labour Party).
 
 ## Your loop
 1. Read `_cards/economics/bNNN_in.json` (your batch) and, for each topic, the
