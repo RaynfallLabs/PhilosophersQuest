@@ -1,40 +1,4 @@
 {
- "580267152d": {
-  "first": {
-   "question": "A hydra, a tiny freshwater cousin of the jellyfish, catches tiny animals with the stinging cells along its tentacles. Each stinging cell holds a capsule with a long thread coiled tightly within it, barbed near its base. When prey brushes the cell's trigger hair, the capsule can burst open in less than a millionth of a second, and the whole thread is out within a few thousandths of a second. How does the thread get out of the capsule?",
-   "answer": "It turns itself inside out as it shoots",
-   "choices": [
-    "It turns itself inside out as it shoots",
-    "A ring of muscle squeezes it straight out",
-    "It slides out whole, like a drawn sword",
-    "A jet of venom washes it out of the cell"
-   ],
-   "context": "The hollow thread lies inside out in the capsule, and when the lid flips open it turns right side out as it bursts free, driven by pressure built up inside the capsule, not by a muscle or a jet of venom. Thomas Holstein's team filmed the first burst of a hydra capsule's firing in as little as 700 billionths of a second, with an acceleration of up to 5.4 million times gravity, one of the fastest movements of any cell. Each stinging cell fires only once and is then replaced."
-  },
-  "first_hash": "4cd780f11d",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "4cd780f11d",
-    "was": {
-     "question": "A hydra, a tiny freshwater cousin of the jellyfish, catches tiny animals with the stinging cells along its tentacles. Each stinging cell holds a capsule with a long thread coiled tightly within it, barbed near its base. When prey brushes the cell's trigger hair, the capsule can burst open in less than a millionth of a second, and the whole thread is out within a few thousandths of a second. How does the thread get out of the capsule?",
-     "answer": "It turns itself inside out as it shoots",
-     "choices": [
-      "It turns itself inside out as it shoots",
-      "A ring of muscle squeezes it straight out",
-      "It slides out whole, like a drawn sword",
-      "A jet of venom washes it out of the cell"
-     ],
-     "context": "The hollow thread lies inside out in the capsule, and when the lid flips open it turns right side out as it bursts free, driven by pressure built up inside the capsule, not by a muscle or a jet of venom. Thomas Holstein's team filmed the first burst of a hydra capsule's firing in as little as 700 billionths of a second, with an acceleration of up to 5.4 million times gravity, one of the fastest movements of any cell. Each stinging cell fires only once and is then replaced."
-    },
-    "why": "'How' could mean what drives it, and sliding out whole fitted. The stem now says that the thread is a tube, joined at its near end, with its barbs within, and every choice is a way of moving."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say how the thread is fixed: it is a hollow tube, and its near end is joined to the mouth of the capsule, so that it cannot simply slip out. Say too that the barbs lie inside the tube until it fires. As told, sliding out whole fits as well."
-  }
- },
  "0d97bfb632": {
   "first": {
    "question": "Tripedalia cystophora, a box jellyfish about a centimetre across, hunts tiny crustaceans in shallow Caribbean lagoons. Its 24 eyes sit in four weighted pods that hang so that one lens eye in each always looks straight up, through the water's surface. What did Anders Garm's team find those upper eyes watch?",
@@ -107,42 +71,6 @@
    "needs": "Give the clue in its body: 'Each of its spores holds tiny capsules, and in each lies a coiled thread that shoots out to fasten on a fish.' As told, a parasite of fish sounds like a worm, two of the wrong choices are worms, and nothing points to the answer."
   }
  },
- "5d2e089aed": {
-  "first": {
-   "question": "Turritopsis dohrnii is a jellyfish only a few millimetres across. When one of its grown medusae is starved or hurt, it shrinks, loses its tentacles and sinks to the sea floor as a small blob. Over the next day or so, what does the blob become?",
-   "answer": "A polyp, which later buds new medusae",
-   "choices": [
-    "A polyp, which later buds new medusae",
-    "A larva, which swims off to settle",
-    "A medusa again, once it has fed",
-    "A clutch of eggs, ready to hatch"
-   ],
-   "context": "Within 24 to 36 hours the blob becomes a polyp, the fixed stage that young jellyfish grow from, and the polyp colony later buds off new medusae with the same genes: the jellyfish has run its life cycle backward, its cells changing from one kind into another. That is why it is called the immortal jellyfish, yet in the wild most are eaten or killed by disease before they ever turn back."
-  },
-  "first_hash": "ec92259596",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ec92259596",
-    "was": {
-     "question": "Turritopsis dohrnii is a jellyfish only a few millimetres across. When one of its grown medusae is starved or hurt, it shrinks, loses its tentacles and sinks to the sea floor as a small blob. Over the next day or so, what does the blob become?",
-     "answer": "A polyp, which later buds new medusae",
-     "choices": [
-      "A polyp, which later buds new medusae",
-      "A larva, which swims off to settle",
-      "A medusa again, once it has fed",
-      "A clutch of eggs, ready to hatch"
-     ],
-     "context": "Within 24 to 36 hours the blob becomes a polyp, the fixed stage that young jellyfish grow from, and the polyp colony later buds off new medusae with the same genes: the jellyfish has run its life cycle backward, its cells changing from one kind into another. That is why it is called the immortal jellyfish, yet in the wild most are eaten or killed by disease before they ever turn back."
-    },
-    "why": "Medusa and polyp were used as if known, and a larva or a new medusa fitted. The life story and the change are now told, and the question asks what sort of change it is (key changed; the card already teaches it)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Tell the jellyfish's life first: 'A jellyfish begins as a tiny swimming larva, which settles on the bottom and grows into a small stalk. The stalk buds off medusae, the swimming bells that we call jellyfish, and in other kinds a medusa only grows old and dies.' Medusa and polyp are used as if I knew them."
-  }
- },
  "9043852461": {
   "first": {
    "question": "John Sulston watched living C. elegans, a see-through roundworm about a millimetre long, under a microscope and followed every cell division from the egg onward. A C. elegans hermaphrodite makes 1,090 body cells as it grows, yet the adult has only 959. What became of the other 131?",
@@ -179,7 +107,111 @@
    "needs": "Say what a hermaphrodite is (here, a worm that makes both eggs and sperm), that egg and sperm cells are not in the count, and that he followed worm after worm and found the same numbers each time. The better question may be what such a planned loss of cells shows."
   }
  },
- "c35bbba773": {
+ "fa11a21366": {
+  "first": {
+   "question": "A hydra, a tiny freshwater cousin of the jellyfish, catches tiny animals with the stinging cells along its tentacles. Each stinging cell holds a capsule with a long thread coiled tightly within it, barbed near its base. When prey brushes the cell's trigger hair, the capsule can burst open in less than a millionth of a second, and the whole thread is out within a few thousandths of a second. How does the thread get out of the capsule?",
+   "answer": "It turns itself inside out as it shoots",
+   "choices": [
+    "It turns itself inside out as it shoots",
+    "A ring of muscle squeezes it straight out",
+    "It slides out whole, like a drawn sword",
+    "A jet of venom washes it out of the cell"
+   ],
+   "context": "The hollow thread lies inside out in the capsule, and when the lid flips open it turns right side out as it bursts free, driven by pressure built up inside the capsule, not by a muscle or a jet of venom. Thomas Holstein's team filmed the first burst of a hydra capsule's firing in as little as 700 billionths of a second, with an acceleration of up to 5.4 million times gravity, one of the fastest movements of any cell. Each stinging cell fires only once and is then replaced."
+  },
+  "first_hash": "4cd780f11d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4cd780f11d",
+    "was": {
+     "question": "A hydra, a tiny freshwater cousin of the jellyfish, catches tiny animals with the stinging cells along its tentacles. Each stinging cell holds a capsule with a long thread coiled tightly within it, barbed near its base. When prey brushes the cell's trigger hair, the capsule can burst open in less than a millionth of a second, and the whole thread is out within a few thousandths of a second. How does the thread get out of the capsule?",
+     "answer": "It turns itself inside out as it shoots",
+     "choices": [
+      "It turns itself inside out as it shoots",
+      "A ring of muscle squeezes it straight out",
+      "It slides out whole, like a drawn sword",
+      "A jet of venom washes it out of the cell"
+     ],
+     "context": "The hollow thread lies inside out in the capsule, and when the lid flips open it turns right side out as it bursts free, driven by pressure built up inside the capsule, not by a muscle or a jet of venom. Thomas Holstein's team filmed the first burst of a hydra capsule's firing in as little as 700 billionths of a second, with an acceleration of up to 5.4 million times gravity, one of the fastest movements of any cell. Each stinging cell fires only once and is then replaced."
+    },
+    "why": "'How' could mean what drives it, and sliding out whole fitted. The stem now says that the thread is a tube, joined at its near end, with its barbs within, and every choice is a way of moving."
+   },
+   {
+    "round": "p15",
+    "from": "580267152d",
+    "was": {
+     "question": "A hydra is a tiny freshwater cousin of the jellyfish. It catches small water animals with the stinging cells along its tentacles. Each of these cells holds a capsule, and in the capsule lies a long thread, ready made and tightly coiled. The thread is really a hollow tube. Its near end is all one piece with the rim of the capsule, so it cannot come loose, and the sharp barbs near that end are hidden within the tube. When prey touches the cell, the capsule bursts open. A few thousandths of a second later the thread stands at full length, and now its barbs bristle in plain view. What does the thread do as it shoots from the capsule?",
+     "answer": "It turns inside out, like a sleeve",
+     "choices": [
+      "It turns inside out, like a sleeve",
+      "It slides out whole, like a sword",
+      "It breaks off and flies, like a dart",
+      "It is spun on the spot, like silk"
+     ],
+     "context": "The thread is stored the wrong way around. As it bursts from the capsule, the inner wall of the tube becomes the outer one, and that brings the barbs out where they can catch in the prey. Pressure built up in the capsule helps to drive it; no muscle pulls or pushes. Thomas Holstein's team filmed the first burst of a hydra's capsule in as little as 700 billionths of a second, one of the fastest movements of any cell. Each stinging cell fires only once and is then replaced."
+    },
+    "why": "only some kinds have barbs"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how the thread is fixed: it is a hollow tube, and its near end is joined to the mouth of the capsule, so that it cannot simply slip out. Say too that the barbs lie inside the tube until it fires. As told, sliding out whole fits as well."
+  }
+ },
+ "5d2e089aed": {
+  "first": {
+   "question": "Turritopsis dohrnii is a jellyfish only a few millimetres across. When one of its grown medusae is starved or hurt, it shrinks, loses its tentacles and sinks to the sea floor as a small blob. Over the next day or so, what does the blob become?",
+   "answer": "A polyp, which later buds new medusae",
+   "choices": [
+    "A polyp, which later buds new medusae",
+    "A larva, which swims off to settle",
+    "A medusa again, once it has fed",
+    "A clutch of eggs, ready to hatch"
+   ],
+   "context": "Within 24 to 36 hours the blob becomes a polyp, the fixed stage that young jellyfish grow from, and the polyp colony later buds off new medusae with the same genes: the jellyfish has run its life cycle backward, its cells changing from one kind into another. That is why it is called the immortal jellyfish, yet in the wild most are eaten or killed by disease before they ever turn back."
+  },
+  "first_hash": "ec92259596",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ec92259596",
+    "was": {
+     "question": "Turritopsis dohrnii is a jellyfish only a few millimetres across. When one of its grown medusae is starved or hurt, it shrinks, loses its tentacles and sinks to the sea floor as a small blob. Over the next day or so, what does the blob become?",
+     "answer": "A polyp, which later buds new medusae",
+     "choices": [
+      "A polyp, which later buds new medusae",
+      "A larva, which swims off to settle",
+      "A medusa again, once it has fed",
+      "A clutch of eggs, ready to hatch"
+     ],
+     "context": "Within 24 to 36 hours the blob becomes a polyp, the fixed stage that young jellyfish grow from, and the polyp colony later buds off new medusae with the same genes: the jellyfish has run its life cycle backward, its cells changing from one kind into another. That is why it is called the immortal jellyfish, yet in the wild most are eaten or killed by disease before they ever turn back."
+    },
+    "why": "Medusa and polyp were used as if known, and a larva or a new medusa fitted. The life story and the change are now told, and the question asks what sort of change it is (key changed; the card already teaches it)."
+   },
+   {
+    "round": "p15",
+    "from": "5d2e089aed",
+    "was": {
+     "question": "Many jellyfish begin as a tiny larva that settles on the sea floor and grows into a polyp, a little stalk with a mouth and tentacles. The polyp buds off medusae, the swimming bells that people call jellyfish. A medusa breeds, and in the end it dies. Turritopsis dohrnii is a jellyfish less than half a centimeter across. When one of its grown medusae is starved or hurt, it can shrink to a blob and sink to the bottom, and in a day or two the blob has become a polyp. What would a butterfly have to do to match this?",
+     "answer": "Turn back into a caterpillar",
+     "choices": [
+      "Turn back into a caterpillar",
+      "Grow a new wing for a lost one",
+      "Sleep all winter in its chrysalis",
+      "Lay its eggs just before it dies"
+     ],
+     "context": "The jellyfish has gone back to an earlier stage of its own life. Its cells change from one kind into another, and later the polyp buds off new medusae with the same genes. Very few other animals are known to do anything like it, though a comb jelly was added to the list in 2024. People call Turritopsis the immortal jellyfish, yet in the wild most are eaten or die of disease before they ever turn back."
+    },
+    "why": "one report, since disputed"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Tell the jellyfish's life first: 'A jellyfish begins as a tiny swimming larva, which settles on the bottom and grows into a small stalk. The stalk buds off medusae, the swimming bells that we call jellyfish, and in other kinds a medusa only grows old and dies.' Medusa and polyp are used as if I knew them."
+  }
+ },
+ "527e49badf": {
   "first": {
    "question": "A tardigrade walks on eight stubby legs tipped with claws, and anatomists place it beside the arthropods. Yet when Yuki Yoshida's team built family trees from the whole genomes of two kinds of tardigrade in 2017, the trees did not agree with the anatomy. Which animals did those gene trees put nearest the tardigrades?",
    "answer": "The roundworms",
@@ -208,6 +240,22 @@
      "context": "The whole-genome trees put tardigrades beside the roundworms, which, like tardigrades, shed their outer skins as they grow. Rarer clues in the same genomes leaned toward the arthropods, as the body does, so Kazuharu Arakawa called the question still unresolved, and most biologists keep tardigrades with the arthropods and velvet worms for now."
     },
     "why": "Nothing in the stem led to one legless group over another. The habit of shedding, which only roundworms have of the four, is now told, and what a tardigrade and an arthropod are; the context tells the 2025 study."
+   },
+   {
+    "round": "p15",
+    "from": "c35bbba773",
+    "was": {
+     "question": "A tardigrade, or water bear, is an animal about half a millimeter long that walks on eight stubby legs tipped with claws. Going by its body, biologists place it beside the arthropods, the animals with jointed legs, such as insects and spiders. In 2017 Yuki Yoshida's team read the whole genomes of two kinds of tardigrade and built family trees from the genes. Those trees put the tardigrades next to another group, whose animals have no legs at all. They do share one habit with tardigrades and arthropods, though. As they grow, they shed the whole outer layer of the body. Which group was it?",
+     "answer": "The roundworms",
+     "choices": [
+      "The roundworms",
+      "The rotifers",
+      "The earthworms",
+      "The flatworms"
+     ],
+     "context": "Of these four, only the roundworms shed their outer layer as they grow. The trees did not settle the matter. Rarer clues in the same genomes leaned toward the arthropods, as the body does. Some biologists think that the match with roundworms is a trick of genes that change fast and come to look alike by chance. In 2025 another team, with a new way of building trees from genes, put the tardigrades back beside the arthropods and the velvet worms."
+    },
+    "why": "most are smaller than that"
    }
   ],
   "first_reading": {
@@ -215,7 +263,7 @@
    "needs": "Say that a tardigrade, or water bear, is a creature smaller than a grain of sand, and give the one fact that leads to the answer: tardigrades, arthropods and the animals in question all grow by shedding their whole skin. Without it flatworms, rotifers and earthworms fit just as well, and the finding is one no class teaches."
   }
  },
- "dc94093fd3": {
+ "c8fb3e2258": {
   "first": {
    "question": "In some small animals a female can make young from eggs that need no sperm, so a whole generation can arise with no father at all. Biologists have searched such animals for males, kind after kind. Which of these groups has never been found to include a single male?",
    "answer": "Bdelloid rotifers",
@@ -244,6 +292,22 @@
      "context": "No male has ever been seen among the 460 or so kinds of bdelloid rotifer: every one is female and lays eggs that need no father, a way of life many biologists think has lasted tens of millions of years, though their genes hint at rare hidden mixing. Water fleas make males when crowding or shorter days set in, aphids make them in autumn, and most kinds of tardigrade have males and females. In 2021 a bdelloid thawed from 24,000-year-old Siberian permafrost went on to found a line of daughters on its own."
     },
     "why": "No class teaches which of four small animals lacks males. That is now told, with what the animal is, and the question asks why it puzzled biologists (key changed; new card sentence)."
+   },
+   {
+    "round": "p15",
+    "from": "dc94093fd3",
+    "was": {
+     "question": "Bdelloid rotifers are see-through animals, most of them well under a millimeter long, that live in ponds and damp moss. Biologists have looked at hundreds of thousands of them and have never found a male. As far as anyone can tell, every one is a female whose eggs hatch with no father, so her daughters are very nearly copies of her. Aphids and water fleas breed that way too, but only for part of the year. Then they make males as well, and young with two parents differ from one another. When a new disease strikes, some of them may live through it. Fossils and DNA suggest that bdelloids have had no males for tens of millions of years. The biologist John Maynard Smith called that \"an evolutionary scandal.\" Why was it so hard to explain?",
+     "answer": "Animals so alike should have died out by now",
+     "choices": [
+      "Animals so alike should have died out by now",
+      "Eggs with no father should never have hatched",
+      "Mothers with no mate should have had few young",
+      "Animals so small should have left no fossils"
+     ],
+     "context": "Most kinds of animals that give up males seem not to last long. A sickness that can kill one can kill nearly all, and harmful changes in the genes pile up with no way to shuffle them out. Yet there are more than 400 kinds of bdelloid. How they have managed is still argued. Some biologists see signs in their genes of rare mixing between one bdelloid and another, and others doubt it. In 2021 biologists thawed one from Siberian ground that had been frozen for about 24,000 years, and it went on to found a line of daughters by itself."
+    },
+    "why": "some lines never make males; his words in full; 2021 is the report's year"
    }
   ],
   "first_reading": {
