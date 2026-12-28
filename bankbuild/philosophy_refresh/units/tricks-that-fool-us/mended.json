@@ -1,0 +1,74 @@
+{
+ "df8fe61016": {
+  "first": {
+   "question": "Logicians say that an argument can commit a fallacy and still end in a true conclusion. How can that be?",
+   "answer": "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
+   "choices": [
+    "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
+    "A fallacy is a lie, and even a liar sometimes says what is true",
+    "A fallacy is a popular false belief, and a true conclusion can sit beside it",
+    "A fallacy is a rude remark, and a rude speaker can still be right"
+   ],
+   "context": "A fallacy is a fault in the way reasons are said to lead to a claim, so a person can reach a true claim by a bad route, as a guess can be right by luck. A fallacy is not a lie, since honest people often commit fallacies by mistake; not a rude remark, since the fault is in the reasoning, not the manners; and in the logician's sense not a popular false belief either, though the word is used that way too."
+  },
+  "first_hash": "ee35718544",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ee35718544",
+    "was": {
+     "question": "Logicians say that an argument can commit a fallacy and still end in a true conclusion. How can that be?",
+     "answer": "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
+     "choices": [
+      "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
+      "A fallacy is a lie, and even a liar sometimes says what is true",
+      "A fallacy is a popular false belief, and a true conclusion can sit beside it",
+      "A fallacy is a rude remark, and a rude speaker can still be right"
+     ],
+     "context": "A fallacy is a fault in the way reasons are said to lead to a claim, so a person can reach a true claim by a bad route, as a guess can be right by luck. A fallacy is not a lie, since honest people often commit fallacies by mistake; not a rude remark, since the fault is in the reasoning, not the manners; and in the logician's sense not a popular false belief either, though the word is used that way too."
+    },
+    "why": "The stem never said what a fallacy is or showed one, and the key nearly repeated it. It now says so and gives a short argument with a true ending; the wrong choices are the common mix-ups (a false reason, a lie, a true ending that clears the reasoning). Same fact, reworded key."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The answer nearly repeats the question. Give an argument in the stem, such as: all dogs are animals, Rex is an animal, so Rex is a dog, and Rex is indeed a dog. Then ask what is wrong when the ending is true."
+  }
+ },
+ "69502a982e": {
+  "first": {
+   "question": "\"If Sam eats one cookie before dinner, next he will eat the whole jar, then he will never touch a vegetable again, and soon he will be sick all the time.\" Logicians call a chain of warnings like this a slippery slope. Why is it a fallacy?",
+   "answer": "It never shows why each step must lead to the next",
+   "choices": [
+    "It never shows why each step must lead to the next",
+    "One cookie before dinner is too small a thing to argue about",
+    "Any warning about what might happen later is a fallacy",
+    "It offers only two choices when there are many more"
+   ],
+   "context": "A slippery slope pictures a first step as the start of a slide that cannot be stopped, but each link here (one cookie, then the jar, then no vegetables, then sickness) is only claimed, never shown. A warning whose every step really is likely can be a good argument, so the fault lies in the missing links, not in warning about the future or in how small the matter is."
+  },
+  "first_hash": "4c8093a66e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4c8093a66e",
+    "was": {
+     "question": "\"If Sam eats one cookie before dinner, next he will eat the whole jar, then he will never touch a vegetable again, and soon he will be sick all the time.\" Logicians call a chain of warnings like this a slippery slope. Why is it a fallacy?",
+     "answer": "It never shows why each step must lead to the next",
+     "choices": [
+      "It never shows why each step must lead to the next",
+      "One cookie before dinner is too small a thing to argue about",
+      "Any warning about what might happen later is a fallacy",
+      "It offers only two choices when there are many more"
+     ],
+     "context": "A slippery slope pictures a first step as the start of a slide that cannot be stopped, but each link here (one cookie, then the jar, then no vegetables, then sickness) is only claimed, never shown. A warning whose every step really is likely can be a good argument, so the fault lies in the missing links, not in warning about the future or in how small the matter is."
+    },
+    "why": "\"Fallacy\" was used as if a 6th grader knew it; the stem now says what it means and who the logicians are, and gives the warning a speaker. Key and choices kept."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a fallacy is where the word is first used: a mistake in reasoning that can sound convincing. Many in grade 6 will not have met the word, and the whole question hangs on it."
+  }
+ }
+}

@@ -169,3 +169,23 @@ F38. Corrections from the fact-check. (a) Jäsche: F27's "his student" is not su
     https://korpora.org/kant/aa09/003.html ; https://de.wikipedia.org/wiki/Gottlob_Benjamin_Jäsche ; https://en.wikipedia.org/wiki/De_Monarchia ; https://plato.stanford.edu/entries/dante/
 
 LEAD (recheck, 2026-12-09): correction to F28. augustine-of-hippo 548b99a8f0 keys the sentence after "What then is time?" in Confessions XI.14, so the line is effectively keyed elsewhere; it is the one keyed-elsewhere choice of 9b1a4e9272.
+
+## Added in the mending (p1_g53, 2026-12-28)
+
+F39. Metaphysics before Kant, Preface to the second edition (Kemp Smith): "Metaphysics is a completely isolated speculative science of reason" (B xiv), whose procedure has so far been "a merely random groping" (B xv), while logic, mathematics and physics had found the secure path of a science. Its great objects are God, freedom and the immortality of the soul (B xxix-xxx; SEP: "our ideas of the soul, the world-whole, and God"). B xviii: "we can know a priori of things only what we ourselves put into them."
+    https://ia801604.us.archive.org/22/items/immanuel-kant-critique-of-pure-reason-norman-kemp-smith-translation/immanuel-kant-critique-of-pure-reason-norman-kemp-smith-translation_djvu.txt ; https://plato.stanford.edu/entries/kant/
+
+F40. What experience cannot give, B3 (Kemp Smith): "Experience teaches us that a thing is so and so, but not that it cannot be otherwise." On common sense as an answer to Hume, Prolegomena, introduction (Carus): "To appeal to common sense, when insight and science fail, and no sooner", is a trick of modern times; Reid, Oswald and Beattie had answered Hume so (F19).
+    https://ia801604.us.archive.org/22/items/immanuel-kant-critique-of-pure-reason-norman-kemp-smith-translation/immanuel-kant-critique-of-pure-reason-norman-kemp-smith-translation_djvu.txt ; https://www.gutenberg.org/files/52821/52821-h/52821-h.htm
+
+F41. Why kings go to war lightly, Perpetual Peace, First Definitive Article (Campbell Smith): a ruler who owns the state and is no citizen of it "does not lose a whit by the war" and goes on enjoying "his table or sport, or of his pleasure palaces and gala days"; he can decide on war "as if it were a kind of pleasure party". The citizens of a republic "must fight themselves" and "hand over the costs of the war out of their own property". Second Definitive Article: a treaty of peace "merely puts an end to one war", while the covenant of peace "would seek to put an end to war for ever". By a republic he meant a state of free and equal citizens under one law, whose consent is needed for war.
+    https://www.gutenberg.org/files/50922/50922-h/50922-h.htm
+
+F42. What the third question is about. Canon of Pure Reason (A805-811/B833-839, Kemp Smith's text as Stanford posts it): "If I do what I ought to do, what may I then hope?"; "all hoping is directed to happiness"; reason approves happiness only when it is joined with "worthiness to be happy"; the world of sense does not show the two joined, so the moral world must be "for us a future world", and "God and a future life are two postulates" (things reason must assume). SEP (Kant's Philosophy of Religion): the highest good is "a proportional distribution of happiness in accordance with moral worth".
+    https://web.stanford.edu/class/history34q/readings/Kant/CritiqueMethod.html ; https://plato.stanford.edu/entries/kant-religion/
+
+F43. Kant's own example of an intuition without a concept. Logic (1800), Introduction V, AA 9:33: "Sieht z. B. ein Wilder ein Haus aus der Ferne, dessen Gebrauch er nicht kennt" (if, say, a man from the wild sees a house from far away and does not know what it is for), he has before him the same object as another man who knows it as a dwelling made for people; "Bei dem Einen ist es blosse Anschauung, bei dem Andern Anschauung und Begriff zugleich" (in the one it is intuition only, in the other intuition and concept together).
+    https://korpora.org/kant/aa09/033.html
+
+F44. Limits of reason as a gain. SEP (Kant): since knowledge reaches only to appearances, "it is impossible to disprove claims about God and the freedom or immortality of the soul", and moral arguments may justify us in believing them. Hume's "impression" (EHU 2.3, Gutenberg #9662): "all our more lively perceptions, when we hear, or see, or feel, or love, or hate, or desire, or will". Locke, "Of Enthusiasm": a supposed message from God has to be tested by reason (hume-the-fork-miracles-and-ought F50).
+    https://plato.stanford.edu/entries/kant/ ; https://www.gutenberg.org/files/9662/9662-h/9662-h.htm

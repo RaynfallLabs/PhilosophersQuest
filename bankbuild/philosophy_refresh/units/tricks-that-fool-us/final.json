@@ -26,22 +26,20 @@
    "tier": 2,
    "topic": "tricks-that-fool-us",
    "strand": "ideas",
-   "question": "Logicians say that an argument can commit a fallacy and still end in a true conclusion. How can that be?",
-   "answer": "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
+   "question": "Jack's cousin has a pet called Ginger. \"All cats are animals,\" says Jack. \"Ginger is an animal. So Ginger is a cat.\" Ginger really is a cat. Even so, logicians, the people who study arguments, would call this one a fallacy, which means a mistake in reasoning. How can Jack have made a mistake when what he says at the end is true?",
+   "answer": "His reasons do not show it, so he hit on the truth only by luck",
    "choices": [
-    "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
-    "A fallacy is a lie, and even a liar sometimes says what is true",
-    "A fallacy is a popular false belief, and a true conclusion can sit beside it",
-    "A fallacy is a rude remark, and a rude speaker can still be right"
+    "One of his reasons is false, so the truth at the end cannot count",
+    "He meant to fool his listeners, so even the truth became a lie",
+    "His reasons do not show it, so he hit on the truth only by luck",
+    "It was a mistake only until somebody checked that it was the truth"
    ],
-   "context": "A fallacy is a fault in the way reasons are said to lead to a claim, so a person can reach a true claim by a bad route, as a guess can be right by luck. A fallacy is not a lie, since honest people often commit fallacies by mistake; not a rude remark, since the fault is in the reasoning, not the manners; and in the logician's sense not a popular false belief either, though the word is used that way too.",
+   "context": "Both of Jack's reasons are true, but they would be just as true if Ginger were a dog. A dog is an animal too, and nobody would call it a cat. So the reasons do not lead to the ending, and Jack got there by luck, as a wild guess does. The mistake is in the reasoning, not in the last line. A fallacy is not a lie either, because honest people often reason badly without meaning to.",
    "facts": [
+    "F36",
     "F1",
-    "F4",
     "F5",
-    "F6",
-    "F11",
-    "F35"
+    "F6"
    ],
    "grade_note": "Sixth graders learn to tell a claim from the reasons given for it (Common Core RI.6.8), and seeing that a true claim can rest on bad reasons is the first step in judging any argument."
   },
@@ -159,7 +157,7 @@
    "tier": 2,
    "topic": "tricks-that-fool-us",
    "strand": "ideas",
-   "question": "\"If Sam eats one cookie before dinner, next he will eat the whole jar, then he will never touch a vegetable again, and soon he will be sick all the time.\" Logicians call a chain of warnings like this a slippery slope. Why is it a fallacy?",
+   "question": "Sam wants a cookie before dinner. \"If Sam eats one cookie now,\" his sister warns, \"he will eat the whole jar. Then he will give up vegetables for good, and soon he will be sick all the time.\" Logicians, the people who study arguments, call a chain of warnings like this a slippery slope. They count it as a fallacy, which means a mistake in reasoning that can sound convincing. Why is it a fallacy?",
    "answer": "It never shows why each step must lead to the next",
    "choices": [
     "It never shows why each step must lead to the next",
@@ -167,8 +165,9 @@
     "Any warning about what might happen later is a fallacy",
     "It offers only two choices when there are many more"
    ],
-   "context": "A slippery slope pictures a first step as the start of a slide that cannot be stopped, but each link here (one cookie, then the jar, then no vegetables, then sickness) is only claimed, never shown. A warning whose every step really is likely can be a good argument, so the fault lies in the missing links, not in warning about the future or in how small the matter is.",
+   "context": "A slippery slope makes a first step sound like the start of a slide that nobody can stop. But each link here (one cookie, then the jar, then no vegetables, then sickness) is only claimed, never shown. A warning whose every step really is likely can be a good argument. So the fault lies in the missing links, not in warning about the future or in how small the matter is.",
    "facts": [
+    "F1",
     "F26",
     "F27",
     "F28",
