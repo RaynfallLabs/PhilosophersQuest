@@ -1,0 +1,38 @@
+{
+ "af436c4366": {
+  "first": {
+   "question": "Paro Taktsang, the Tiger's Nest, clings to a sheer granite cliff about 900 m above its valley, and visitors climb for two to four hours through pine forest to reach it. Legend says a Buddhist teacher, Guru Rinpoche, flew to the cliff on the back of a tigress. In which country does the monastery stand?",
+   "answer": "Bhutan",
+   "choices": [
+    "Bhutan",
+    "Nepal",
+    "India",
+    "China"
+   ],
+   "context": "The Tiger's Nest stands above the Paro valley in Bhutan, a small mountain country between India and China. The monastery was built there in 1692 around a far older meditation cave and rebuilt after a fire in 1998. Bhutan's own name for itself, Druk Yul, means Land of the Thunder Dragon."
+  },
+  "first_hash": "8cfaa23b38",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8cfaa23b38",
+    "was": {
+     "question": "Paro Taktsang, the Tiger's Nest, clings to a sheer granite cliff about 900 m above its valley, and visitors climb for two to four hours through pine forest to reach it. Legend says a Buddhist teacher, Guru Rinpoche, flew to the cliff on the back of a tigress. In which country does the monastery stand?",
+     "answer": "Bhutan",
+     "choices": [
+      "Bhutan",
+      "Nepal",
+      "India",
+      "China"
+     ],
+     "context": "The Tiger's Nest stands above the Paro valley in Bhutan, a small mountain country between India and China. The monastery was built there in 1692 around a far older meditation cave and rebuilt after a fire in 1998. Bhutan's own name for itself, Druk Yul, means Land of the Thunder Dragon."
+    },
+    "why": "The stem named no mountains and nothing of the country, so Nepal, India and Tibet fitted: it now says the Himalaya, and gives the king, the faith and the year the country opened."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says that this is in the Himalayas, and nothing in it tells the country from Nepal or Tibet. Add a fact about the country: a small Buddhist kingdom in the mountains between India and China, which kept nearly all foreign visitors out until the 1970s."
+  }
+ }
+}
