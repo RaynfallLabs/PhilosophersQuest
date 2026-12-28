@@ -62,5 +62,66 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r9_b01"
+ },
+ "c9c1248363": {
+  "retell": "American soldiers killed hundreds of unarmed villagers at My Lai. A helicopter pilot stood between them and saved some. The army hid it and gave him a medal for saving a child 'caught in intense crossfire'.",
+  "guessed": [
+   "That crossfire means shooting from two sides"
+  ],
+  "could_be": [
+   "That there had been a battle with the enemy there",
+   "That the child was hit by accident",
+   "That the enemy had shot the villagers"
+  ],
+  "fits": {
+   "That Thompson had shot at the soldiers": "no, because he did not get a medal for that",
+   "That bombs had hit the wrong village": "no, because crossfire is gunfire",
+   "That the child was with the Viet Cong": "no, because the words speak of saving him",
+   "That a battle had been fought there": "yes: crossfire needs two sides shooting, and nobody had fired on them"
+  },
+  "left_asking": "none: nobody had fired on them, so there was no crossfire",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b01"
+ },
+ "9e09198d40": {
+  "retell": "To end the missile crisis Kennedy publicly promised not to invade Cuba and secretly promised to take American missiles out of Turkey. His brother handed back the letter that wrote it down.",
+  "guessed": [
+   "That Turkey and the other allies had not been asked"
+  ],
+  "could_be": [
+   "The allies would think that America traded away their safety to save itself",
+   "He would look weak to American voters",
+   "The Soviets would ask for more"
+  ],
+  "fits": {
+   "The president did not mean to keep the promise": "no, because America kept its word",
+   "The Soviets had not known of the missiles in Turkey": "no, because Khrushchev had asked for their removal",
+   "Khrushchev would look weak to his own generals": "no, because the promise was a gain for him",
+   "America's allies would think it had sold them out": "yes: the missiles helped to guard them"
+  },
+  "left_asking": "none: the missiles helped to guard those allies",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b01"
+ },
+ "267d14bd9e": {
+  "retell": "A Soviet officer sees an alarm for five American missiles. America has about a thousand, and whoever strikes first must destroy the other's missiles. He calls it false, partly because of the number.",
+  "guessed": [
+   "Nothing: all that is needed is given"
+  ],
+  "could_be": [
+   "That a real attack would have come with far more than five"
+  ],
+  "fits": {
+   "Five were too few for a real attack": "yes: a first strike would have to destroy all of the Soviet missiles",
+   "Five must have been fired by mistake": "no, because he said that no missile was coming at all",
+   "Five could be shot down before they landed": "no, because that would not make the alarm false",
+   "Five could do the country little harm": "no, because five nuclear missiles would do great harm"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b01"
  }
 }

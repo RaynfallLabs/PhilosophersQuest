@@ -231,86 +231,6 @@
    ]
   }
  },
- "8f8a47f8c2": {
-  "first": {
-   "question": "What an American family bought for $1.00 in 1914 cost it about $2.00 by 1920. President Wilson blamed hoarders and profiteers, and his government took merchants to court, among them a St. Louis grocery that had charged $19.50 for a hundred pounds of sugar. What had driven prices up all over the country?",
-   "answer": "New money made by the central bank",
-   "choices": [
-    "The army's orders for food and steel",
-    "New money made by the central bank",
-    "New taxes on food and clothing",
-    "The loss of farmhands to the army"
-   ],
-   "context": "Taxes paid for about 22 percent of the war, by the economist Hugh Rockoff's count. The Federal Reserve lent cheaply to banks so that people could borrow to buy war bonds, and it made new money to do it. By Murray Rothbard's reckoning the country's money about doubled, and prices followed. They were still rising in 1920, long after the fighting had stopped. In 1921 the Supreme Court threw out the part of the law that had been used against the grocer. Wilson's government had also taken over the railroads and set prices, and the economist Robert Higgs wrote that what a government takes on in such a crisis is never all given back: through the 1920s Washington spent more than three times what it had in 1916."
-  },
-  "first_hash": "2b02a350d0",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "2b02a350d0",
-    "was": {
-     "question": "What an American family bought for $1.00 in 1914 cost it about $2.00 by 1920. President Wilson blamed hoarders and profiteers, and his government took merchants to court, among them a St. Louis grocery that had charged $19.50 for a hundred pounds of sugar. What had driven prices up all over the country?",
-     "answer": "New money made by the central bank",
-     "choices": [
-      "The army's orders for food and steel",
-      "New money made by the central bank",
-      "New taxes on food and clothing",
-      "The loss of farmhands to the army"
-     ],
-     "context": "Taxes paid for about 22 percent of the war, by the economist Hugh Rockoff's count. The Federal Reserve lent cheaply to banks so that people could borrow to buy war bonds, and it made new money to do it. By Murray Rothbard's reckoning the country's money about doubled, and prices followed. They were still rising in 1920, long after the fighting had stopped. In 1921 the Supreme Court threw out the part of the law that had been used against the grocer. Wilson's government had also taken over the railroads and set prices, and the economist Robert Higgs wrote that what a government takes on in such a crisis is never all given back: through the 1920s Washington spent more than three times what it had in 1916."
-    },
-    "why": "The stem never spoke of the war, never said that all prices rose together, and never said how the war was paid for. All three are told now, with the fact that the fastest rise came after the army had gone home, which rules out its orders and the farmhands."
-   },
-   {
-    "round": "p15",
-    "from": "f882ad855d",
-    "was": {
-     "question": "What an American family bought for $1.00 in 1914 cost it about $2.00 by 1920. Food, clothing, rent and fuel had all gone up. President Woodrow Wilson blamed hoarders and profiteers, sellers who held goods back or charged too much, and his government took a St. Louis grocery to court over the price of its sugar. But the fastest rise of all came after the First World War was over and most of the soldiers were home. Taxes had paid for less than a quarter of that war. To raise most of the rest, the government had told people to borrow and buy its war bonds. What had driven prices up all over the country?",
-     "answer": "New money made by the central bank",
-     "choices": [
-      "The army's orders for food and steel",
-      "New money made by the central bank",
-      "New taxes on food and clothing",
-      "The loss of farmhands to the army"
-     ],
-     "context": "The Federal Reserve, the central bank that had opened in 1914, lent cheaply to the banks so that people could borrow to buy the bonds, and it made new money to do it. By Murray Rothbard's reckoning the country's money about doubled, so each dollar bought about half as much. A hoarder can raise the price of sugar, but not of everything at once. In 1921 the Supreme Court threw out the part of the law that had been used against the grocer. The economist Robert Higgs wrote that what a government takes on in such a crisis is never all given back: through the 1920s Washington spent more than three times what it had in 1916."
-    },
-    "why": "where the borrowed money came from (F70)"
-   },
-   {
-    "round": "p16",
-    "from": "74612ac3d7",
-    "was": {
-     "question": "What an American family bought for $1.00 in 1914 cost it about $2.00 by 1920. Food, clothing, rent and fuel had all gone up. President Woodrow Wilson blamed hoarders and profiteers, sellers who held goods back or charged too much, and his government took a St. Louis grocery to court over the price of its sugar. But the fastest rise of all came after the First World War was over and most of the soldiers were home. Taxes had paid for less than a quarter of that war. To raise most of the rest, the government had told people to borrow and buy its war bonds. They borrowed from their banks, and the banks borrowed in turn from the Federal Reserve, which had opened in 1914. What had driven prices up all over the country?",
-     "answer": "New money made by the central bank",
-     "choices": [
-      "The army's orders for food and steel",
-      "New money made by the central bank",
-      "New taxes on food and clothing",
-      "The loss of farmhands to the army"
-     ],
-     "context": "The Federal Reserve, the central bank that had opened in 1914, lent cheaply to the banks so that people could borrow to buy the bonds, and it made new money to do it. By Murray Rothbard's reckoning the country's money about doubled, so each dollar bought about half as much. A hoarder can raise the price of sugar, but not of everything at once. In 1921 the Supreme Court threw out the part of the law that had been used against the grocer. The economist Robert Higgs wrote that what a government takes on in such a crisis is never all given back: through the 1920s Washington spent more than three times what it had in 1916."
-    },
-    "why": "says what it is; the stem names the central bank now"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem never says that there was a war on, that Wilson was wrong, or that a new central bank existed. Add that the prices of nearly everything rose together, and went on rising for more than a year after the army had stopped buying in 1918; that rules out the army's orders and the farmhands. Then a line that the government had borrowed billions for the war with the help of the new Federal Reserve."
-  },
-  "check": {
-   "of": "0c82cab0d8f7",
-   "round": "k8",
-   "verdict": "pass",
-   "why": "",
-   "note": "The new key names the lending and no longer leans on a term from the stem. The Federal Reserve Banks opened in November 1914, so 'since 1914' is right.",
-   "sources": [
-    "https://mises.org/mises-daily/how-fed-helped-pay-world-war-i",
-    "https://mises.org/mises-wire/partnership-hell",
-    "https://www.federalreservehistory.org/essays/liberty-bonds"
-   ]
-  }
- },
  "0ed8df100a": {
   "first": {
    "question": "The influenza of 1918 killed about 50 million people around the world, by the count most often given. It spread in army camps, in the trenches and on crowded troopships. When the American army's acting chief doctor advised that the sailings stop, General Peyton March told President Wilson that the Germans would take heart if they did, and the ships sailed on. Much of the world called the sickness the Spanish flu. How had it come by that name?",
@@ -387,6 +307,102 @@
    "sources": [
     "https://www.history.com/articles/1918-pandemic-spanish-flu-censorship",
     "https://www.sciencefriday.com/articles/the-origin-of-the-spanish-flu/"
+   ]
+  }
+ },
+ "eaa04c52cd": {
+  "first": {
+   "question": "What an American family bought for $1.00 in 1914 cost it about $2.00 by 1920. President Wilson blamed hoarders and profiteers, and his government took merchants to court, among them a St. Louis grocery that had charged $19.50 for a hundred pounds of sugar. What had driven prices up all over the country?",
+   "answer": "New money made by the central bank",
+   "choices": [
+    "The army's orders for food and steel",
+    "New money made by the central bank",
+    "New taxes on food and clothing",
+    "The loss of farmhands to the army"
+   ],
+   "context": "Taxes paid for about 22 percent of the war, by the economist Hugh Rockoff's count. The Federal Reserve lent cheaply to banks so that people could borrow to buy war bonds, and it made new money to do it. By Murray Rothbard's reckoning the country's money about doubled, and prices followed. They were still rising in 1920, long after the fighting had stopped. In 1921 the Supreme Court threw out the part of the law that had been used against the grocer. Wilson's government had also taken over the railroads and set prices, and the economist Robert Higgs wrote that what a government takes on in such a crisis is never all given back: through the 1920s Washington spent more than three times what it had in 1916."
+  },
+  "first_hash": "2b02a350d0",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "2b02a350d0",
+    "was": {
+     "question": "What an American family bought for $1.00 in 1914 cost it about $2.00 by 1920. President Wilson blamed hoarders and profiteers, and his government took merchants to court, among them a St. Louis grocery that had charged $19.50 for a hundred pounds of sugar. What had driven prices up all over the country?",
+     "answer": "New money made by the central bank",
+     "choices": [
+      "The army's orders for food and steel",
+      "New money made by the central bank",
+      "New taxes on food and clothing",
+      "The loss of farmhands to the army"
+     ],
+     "context": "Taxes paid for about 22 percent of the war, by the economist Hugh Rockoff's count. The Federal Reserve lent cheaply to banks so that people could borrow to buy war bonds, and it made new money to do it. By Murray Rothbard's reckoning the country's money about doubled, and prices followed. They were still rising in 1920, long after the fighting had stopped. In 1921 the Supreme Court threw out the part of the law that had been used against the grocer. Wilson's government had also taken over the railroads and set prices, and the economist Robert Higgs wrote that what a government takes on in such a crisis is never all given back: through the 1920s Washington spent more than three times what it had in 1916."
+    },
+    "why": "The stem never spoke of the war, never said that all prices rose together, and never said how the war was paid for. All three are told now, with the fact that the fastest rise came after the army had gone home, which rules out its orders and the farmhands."
+   },
+   {
+    "round": "p15",
+    "from": "f882ad855d",
+    "was": {
+     "question": "What an American family bought for $1.00 in 1914 cost it about $2.00 by 1920. Food, clothing, rent and fuel had all gone up. President Woodrow Wilson blamed hoarders and profiteers, sellers who held goods back or charged too much, and his government took a St. Louis grocery to court over the price of its sugar. But the fastest rise of all came after the First World War was over and most of the soldiers were home. Taxes had paid for less than a quarter of that war. To raise most of the rest, the government had told people to borrow and buy its war bonds. What had driven prices up all over the country?",
+     "answer": "New money made by the central bank",
+     "choices": [
+      "The army's orders for food and steel",
+      "New money made by the central bank",
+      "New taxes on food and clothing",
+      "The loss of farmhands to the army"
+     ],
+     "context": "The Federal Reserve, the central bank that had opened in 1914, lent cheaply to the banks so that people could borrow to buy the bonds, and it made new money to do it. By Murray Rothbard's reckoning the country's money about doubled, so each dollar bought about half as much. A hoarder can raise the price of sugar, but not of everything at once. In 1921 the Supreme Court threw out the part of the law that had been used against the grocer. The economist Robert Higgs wrote that what a government takes on in such a crisis is never all given back: through the 1920s Washington spent more than three times what it had in 1916."
+    },
+    "why": "where the borrowed money came from (F70)"
+   },
+   {
+    "round": "p16",
+    "from": "74612ac3d7",
+    "was": {
+     "question": "What an American family bought for $1.00 in 1914 cost it about $2.00 by 1920. Food, clothing, rent and fuel had all gone up. President Woodrow Wilson blamed hoarders and profiteers, sellers who held goods back or charged too much, and his government took a St. Louis grocery to court over the price of its sugar. But the fastest rise of all came after the First World War was over and most of the soldiers were home. Taxes had paid for less than a quarter of that war. To raise most of the rest, the government had told people to borrow and buy its war bonds. They borrowed from their banks, and the banks borrowed in turn from the Federal Reserve, which had opened in 1914. What had driven prices up all over the country?",
+     "answer": "New money made by the central bank",
+     "choices": [
+      "The army's orders for food and steel",
+      "New money made by the central bank",
+      "New taxes on food and clothing",
+      "The loss of farmhands to the army"
+     ],
+     "context": "The Federal Reserve, the central bank that had opened in 1914, lent cheaply to the banks so that people could borrow to buy the bonds, and it made new money to do it. By Murray Rothbard's reckoning the country's money about doubled, so each dollar bought about half as much. A hoarder can raise the price of sugar, but not of everything at once. In 1921 the Supreme Court threw out the part of the law that had been used against the grocer. The economist Robert Higgs wrote that what a government takes on in such a crisis is never all given back: through the 1920s Washington spent more than three times what it had in 1916."
+    },
+    "why": "says what it is; the stem names the central bank now"
+   },
+   {
+    "round": "p22",
+    "from": "8f8a47f8c2",
+    "was": {
+     "question": "What an American family bought for $1.00 in 1914 cost it about $2.00 by 1920. Food, clothing, rent and fuel had all gone up. President Woodrow Wilson blamed hoarders and profiteers, sellers who held goods back or charged too much, and his government took a St. Louis grocery to court over the price of its sugar. But the fastest rise of all came after the First World War was over and most of the soldiers were home. Taxes had paid for less than a quarter of that war. To raise most of the rest, the government had told people to borrow and buy its war bonds. They borrowed from their banks, and the banks borrowed in turn from the Federal Reserve, the country's central bank since 1914. What had driven prices up all over the country?",
+     "answer": "New money made for all that lending",
+     "choices": [
+      "The army's orders for food and steel",
+      "New money made for all that lending",
+      "New taxes on food and clothing",
+      "The loss of farmhands to the army"
+     ],
+     "context": "The Federal Reserve, the central bank that had opened in 1914, lent cheaply to the banks so that people could borrow to buy the bonds, and it made new money to do it. By Murray Rothbard's reckoning the country's money about doubled, so each dollar bought about half as much. A hoarder can raise the price of sugar, but not of everything at once. In 1921 the Supreme Court threw out the part of the law that had been used against the grocer. The economist Robert Higgs wrote that what a government takes on in such a crisis is never all given back: through the 1920s Washington spent more than three times what it had in 1916."
+    },
+    "why": "who made the money, and why prices rose after the war (F75a)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says that there was a war on, that Wilson was wrong, or that a new central bank existed. Add that the prices of nearly everything rose together, and went on rising for more than a year after the army had stopped buying in 1918; that rules out the army's orders and the farmhands. Then a line that the government had borrowed billions for the war with the help of the new Federal Reserve."
+  },
+  "check": {
+   "of": "0c82cab0d8f7",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new key names the lending and no longer leans on a term from the stem. The Federal Reserve Banks opened in November 1914, so 'since 1914' is right.",
+   "sources": [
+    "https://mises.org/mises-daily/how-fed-helped-pay-world-war-i",
+    "https://mises.org/mises-wire/partnership-hell",
+    "https://www.federalreservehistory.org/essays/liberty-bonds"
    ]
   }
  }

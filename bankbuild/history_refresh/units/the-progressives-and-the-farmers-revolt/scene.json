@@ -130,5 +130,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r8_b01"
+ },
+ "cef1982db2": {
+  "retell": "An income tax is near passing in the Senate in 1909. Aldrich, who hates it, lacks votes, so he offers a constitutional amendment instead, while saying that he still means to stop the tax.",
+  "guessed": [
+   "That an amendment must be approved by three quarters of the states; the stem says only 'much harder to pass than a law'"
+  ],
+  "could_be": [
+   "That too few states would approve the amendment",
+   "That the delay would cool people's interest",
+   "That the Supreme Court would strike it down"
+  ],
+  "fits": {
+   "Too few states would approve it": "yes: it is why an amendment is harder to pass than a law",
+   "The next Congress would cancel it": "no, because an amendment would settle the question for good",
+   "The Supreme Court would strike it down": "no, because an amendment is part of the Constitution; the stem says that it would settle the matter",
+   "The president would refuse to sign it": "no, because an amendment goes to the states, not to the president; fair to know in grade 8"
+  },
+  "left_asking": "none: 'much harder to pass than a law' points to the states",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b01"
+ },
+ "a359262c3d": {
+  "retell": "Bank loans add to the money in the country. Before 1913 a bank that lent too fast ran out of cash. The new Federal Reserve lends cash to all of them, so all can lend more together. What happens to the dollars people hold?",
+  "guessed": [
+   "That more money for the same goods makes each dollar buy less; that is the idea tested"
+  ],
+  "could_be": [
+   "They came to buy less",
+   "They became safer in the bank"
+  ],
+  "fits": {
+   "Made each one buy more": "no, because there was more money about, not less",
+   "Put more gold behind each one": "no, because loans add money and no gold",
+   "Made each one buy less": "yes: more money chasing the same goods",
+   "Made each one earn more interest": "no, because easy lending does not raise interest"
+  },
+  "left_asking": "none: more loans are more money, as the stem says at the start",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b01"
  }
 }

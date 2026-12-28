@@ -45,5 +45,70 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r1_b11"
+ },
+ "802ef57be1": {
+  "retell": "The FBI asked a secret court to let it watch a former Trump adviser. Only the FBI speaks there. It left out that Page had told the CIA about his Russian meetings. An inspector general later listed this among seven serious errors and said what such errors had done.",
+  "guessed": [
+   "That 'errors of this kind' means leaving out what spoke for Page",
+   "What an inspector general is: someone who checks on the department"
+  ],
+  "could_be": [
+   "Made the case against Page look stronger than it was",
+   "Misled the court",
+   "Broken the law",
+   "Harmed Trump's campaign"
+  ],
+  "fits": {
+   "Let Page find out that he was watched": "no, because leaving a fact out of a secret request tells Page nothing",
+   "Made the case look weaker than it was": "no, because what was left out spoke for Page",
+   "Made the case look stronger than it was": "yes: the judges were not told what spoke for him",
+   "Put the life of the former spy in danger": "no, because the omission has nothing to do with his safety"
+  },
+  "left_asking": "none: the judges hear one side only, and what spoke for Page was left out",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b01"
+ },
+ "b2579d755e": {
+  "retell": "Obama announced a program sparing some four million parents from deportation. States sued because the rule had not gone out for public comment. The government said it was only advice, each case judged by itself. The judge looked at the earlier program's 700,000 requests and was not persuaded.",
+  "guessed": [
+   "That the record would show whether officers really used judgment"
+  ],
+  "could_be": [
+   "That officers had approved nearly everyone who met the list, with no judgment of their own",
+   "That very few were ever refused",
+   "That officers had been told what to decide"
+  ],
+  "fits": {
+   "Its officers had often disagreed on like cases": "no, because that would show that they did use their own judgment",
+   "The public had been heard before it began": "no, because that would help the government's side",
+   "Most of those who asked had been refused": "no, because that would show judgment at work",
+   "Nobody who met its terms had been refused": "yes: then no officer was judging anything and it was a rule"
+  },
+  "left_asking": "none: if nobody who fits is refused, no officer is using judgment",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b01"
+ },
+ "41977e5705": {
+  "retell": "Obama filled three posts without a Senate vote while the Senate was holding token meetings to avoid a recess. The Supreme Court ruled against him 9 to 0. The trick began in November 2007 against another president. Who did it and to whom?",
+  "guessed": [
+   "Who was president in 2007: George W. Bush, fair to know",
+   "Which party ran the Senate in 2007"
+  ],
+  "could_be": [
+   "The Senate's Democrats, against George W. Bush",
+   "The Senate's Republicans, against Bush"
+  ],
+  "fits": {
+   "Democrats, against George H. W. Bush": "no, because he left office in 1993",
+   "Democrats, against George W. Bush": "yes: he was president in 2007 and the other party would block him",
+   "Republicans, against Bill Clinton": "no, because he left office in 2001",
+   "Republicans, against George W. Bush": "no, because he was of their own party"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b01"
  }
 }
