@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The fact that makes the answer: a male bee hatches from an unfertilized egg and has only one set of genes, so every daughter gets that same whole set from him, while the queen gives each daughter half of hers. With that a reader can work it out; without it 'about one-half' is what school teaches."
+  },
+  "check": {
+   "of": "c5d5dbe14c15",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haplodiploidy",
+    "https://grokipedia.com/page/Kin_selection"
+   ]
   }
  },
  "3fa2055766": {
@@ -69,6 +79,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Tell the case before leaning on it: 'Hamilton explained why a worker raises her sisters and lays no eggs of her own: if all have one father, sisters are closer kin than a daughter would be.' Then ask 'What have they found that troubles his case?'"
+  },
+  "check": {
+   "of": "7009c12a964a",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Queen_bee",
+    "https://www.biology.ox.ac.uk/node/4809026",
+    "https://en.wikipedia.org/wiki/Haplodiploidy"
+   ]
   }
  },
  "09127be995": {
@@ -105,6 +126,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the helpers are the pair's own young, that a young Damaraland mole-rat will not mate inside its family, and that after rain some leave to meet others and dig a new burrow; and say that the tests compared the breeders with each other."
+  },
+  "check": {
+   "of": "3aef342ae0d8",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:12028759&resultType=core&format=json",
+    "https://www.sciencedaily.com/releases/2015/10/151022141702.htm",
+    "https://zenodo.org/records/4934885"
+   ]
   }
  },
  "6c281ec2ed": {
@@ -141,6 +173,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "I can reason to close kin but not to the sex. Say that daughters settle beside their mothers for life, while sons move away before they breed; then the males have no close kin near, and the reader can work it out."
+  },
+  "check": {
+   "of": "775a71cb01f0",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://science.umd.edu/faculty/wilkinson/BIOL608W/Sherman77.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12376037"
+   ]
   }
  },
  "bba2522acc": {
@@ -177,6 +219,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the Florida birds live only in patches of low oak scrub, that a pair must hold its own patch to breed and keeps it for life, that the young could breed at about two, and that western jays find usable ground almost anywhere around them."
+  },
+  "check": {
+   "of": "0fac1a222069",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://press.princeton.edu/node/29527",
+    "https://web.stanford.edu/group/stanfordbirds/text/essays/Cooperative_Breeding.html",
+    "https://doaj.org/article/669ee76827a744a18f62abfaa1766ab9"
+   ]
   }
  },
  "01bf73d8d2": {
@@ -213,6 +266,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say which ideas were being tested: that meerkats take strict turns, that a guard gives up food for the others' sake, or that a meerkat guards when it is no longer hungry. As told, 'take its turn' suggests a strict order, and the same turns or fewer turns are fair guesses."
+  },
+  "check": {
+   "of": "5be8eb526753",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://static.nsta.org/case_study_docs/case_studies/meerkats.pdf",
+    "https://www.cam.ac.uk/research/news/research-suggests-meerkat-predator-scanning-behaviour-is-altruistic"
+   ]
   }
  },
  "9dffc81aea": {
@@ -249,6 +312,23 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Kinship is what anybody would guess, and nothing rules it out. Say: 'Some of the bats were mothers and daughters, but many were strangers brought together from different places, and these fed one another too. The team kept count of every gift for two years.'"
+  },
+  "check": {
+   "of": "f275ae207c34",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3574350",
+    "https://science.umd.edu/faculty/wilkinson/Carter&Wilkinson2013cib.pdf"
+   ],
+   "fix": [
+    [
+     "card: In the wild, most gifts seen went to kin.",
+     "In the wild, most gifts seen went to relatives.",
+     "six words shared with stem"
+    ]
+   ]
   }
  }
 }

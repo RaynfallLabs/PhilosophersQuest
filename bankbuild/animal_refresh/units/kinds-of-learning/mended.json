@@ -1,40 +1,4 @@
 {
- "fd6dbe2fc4": {
-  "first": {
-   "question": "Seth Magle's team walked up to four colonies of black-tailed prairie dogs in Boulder, Colorado, more than 100 times over seven months, to see how the animals' response to people on foot would change. What did the prairie dogs do as the visits went on?",
-   "answer": "Hid in their burrows sooner and sooner",
-   "choices": [
-    "Hid in their burrows sooner and sooner",
-    "Let the walkers come closer and closer",
-    "Barked their alarms more and more often",
-    "Kept on feeding as the walkers went by"
-   ],
-   "context": "Biology textbooks give prairie dogs as their example of habituation, learning to ignore harmless human footsteps. Magle's prairie dogs did bark their alarms less often as the visits went on, but they ducked into their burrows while the walker was still farther off, the opposite of habituation. Rural colonies hid sooner from the start and grew warier faster than city colonies."
-  },
-  "first_hash": "f5cd158940",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f5cd158940",
-    "was": {
-     "question": "Seth Magle's team walked up to four colonies of black-tailed prairie dogs in Boulder, Colorado, more than 100 times over seven months, to see how the animals' response to people on foot would change. What did the prairie dogs do as the visits went on?",
-     "answer": "Hid in their burrows sooner and sooner",
-     "choices": [
-      "Hid in their burrows sooner and sooner",
-      "Let the walkers come closer and closer",
-      "Barked their alarms more and more often",
-      "Kept on feeding as the walkers went by"
-     ],
-     "context": "Biology textbooks give prairie dogs as their example of habituation, learning to ignore harmless human footsteps. Magle's prairie dogs did bark their alarms less often as the visits went on, but they ducked into their burrows while the walker was still farther off, the opposite of habituation. Rural colonies hid sooner from the start and grew warier faster than city colonies."
-    },
-    "why": "The natural guess, that they got used to people, was marked wrong with nothing in the stem against it. The stem now tells what the textbooks say, that the barking faded, and that the second measure told the opposite story. KEY REWORDED (same fact)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The natural guess is that they got used to people, and the stem says nothing against it. Say that the team expected them to grow used to walkers, as animals in towns often do, and that the opposite happened; then ask what they did. Or give the reason: each walker came straight at the colony, as a hunter would."
-  }
- },
  "33c9a14348": {
   "first": {
    "question": "A sea hare, a big sea slug, pulls its gill in when its siphon is touched. Eric Kandel's team touched the siphon lightly again and again, and the gill pulled in less each time. Then they gave a strong touch to another part of the animal. How did the gill respond to the next light touch on the siphon?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say why it pulls the gill in and why it stopped bothering: the gill is soft and easily bitten, and a light touch that never hurts is soon ignored. And say that the strong touch was startling. As told, going on as weakly as before fits, since the strong touch was somewhere else."
+  },
+  "check": {
+   "of": "75b5220341e1",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Habituation%20and%20dishabituation%20of%20the%20gill-withdrawal%20reflex%20in%20Aplysia%22&resultType=core&format=json",
+    "https://en.wikipedia.org/wiki/Habituation"
+   ]
   }
  },
  "8870a7d618": {
@@ -105,78 +79,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A bare number that no class teaches, with nothing to reason from. Tell the two pulls: 'In its first hours a duckling is too wobbly to keep up with its mother; by its second day it has begun to fear anything strange.' Then the age between can be reasoned out. Or ask why the bond weakens after the first day."
-  }
- },
- "28c113f15b": {
-  "first": {
-   "question": "Ivan Pavlov counted the drops of saliva that dogs make when they see or smell food. In one lecture he told of puppies that a Dr. Zitovich took from their mother and raised on nothing but milk until they were a few months old. Then Zitovich showed them bread and meat. What did the puppies' mouths do?",
-   "answer": "Watered at neither food",
-   "choices": [
-    "Watered at neither food",
-    "Watered at the meat only",
-    "Watered at both foods alike",
-    "Watered a little at each food"
-   ],
-   "context": "Not a drop of saliva came at either food until the puppies had eaten bread and meat several times; only then did the sight or smell of them set their mouths watering. Pavlov took this as proof that a dog's mouth waters at the sight of food by a learned reflex, built the same way as drooling at a sound that always comes before a meal."
   },
-  "first_hash": "2b0ebfe7d1",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2b0ebfe7d1",
-    "was": {
-     "question": "Ivan Pavlov counted the drops of saliva that dogs make when they see or smell food. In one lecture he told of puppies that a Dr. Zitovich took from their mother and raised on nothing but milk until they were a few months old. Then Zitovich showed them bread and meat. What did the puppies' mouths do?",
-     "answer": "Watered at neither food",
-     "choices": [
-      "Watered at neither food",
-      "Watered at the meat only",
-      "Watered at both foods alike",
-      "Watered a little at each food"
-     ],
-     "context": "Not a drop of saliva came at either food until the puppies had eaten bread and meat several times; only then did the sight or smell of them set their mouths watering. Pavlov took this as proof that a dog's mouth waters at the sight of food by a learned reflex, built the same way as drooling at a sound that always comes before a meal."
-    },
-    "why": "The stem never said what was on trial, so a born meat eater might drool at the meat. The two possibilities and Pavlov's verdict are now told. 'A little at each food' replaced by a choice that the verdict shuts out. Key kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The stem never says what was on trial. Say that a grown dog's mouth waters at the mere sight or smell of meat, that Pavlov wanted to know whether a dog is born with this or has to learn it, and that these pups had never once tasted solid food. Without it, 'at the meat only' fits, since a dog is a born meat eater."
-  }
- },
- "6a8fa516da": {
-  "first": {
-   "question": "B. F. Skinner put a hungry pigeon in a cage where a feeder swung grain within reach at fixed times, whatever the bird was doing, so nothing it did could bring the food any sooner. He tried eight pigeons this way. What did six of them come to do?",
-   "answer": "Each repeated an odd move of its own",
-   "choices": [
-    "Each repeated an odd move of its own",
-    "Each sat still by the feeder and waited",
-    "Each flapped its wings until grain came",
-    "Each dozed quietly until the next feed"
-   ],
-   "context": "One bird turned counter-clockwise two or three times between feeds, another thrust its head into a top corner of the cage, and two swung their heads like pendulums. Skinner explained that whatever a bird happened to be doing when grain arrived was strengthened, though it caused nothing, and called it a sort of superstition. Staddon and Simmelhag, who repeated the test in 1971, found no support for that account and argued that such moves come instead from a pigeon's own food-related behaviour."
-  },
-  "first_hash": "65b9dccf87",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "65b9dccf87",
-    "was": {
-     "question": "B. F. Skinner put a hungry pigeon in a cage where a feeder swung grain within reach at fixed times, whatever the bird was doing, so nothing it did could bring the food any sooner. He tried eight pigeons this way. What did six of them come to do?",
-     "answer": "Each repeated an odd move of its own",
-     "choices": [
-      "Each repeated an odd move of its own",
-      "Each sat still by the feeder and waited",
-      "Each flapped its wings until grain came",
-      "Each dozed quietly until the next feed"
-     ],
-     "context": "One bird turned counter-clockwise two or three times between feeds, another thrust its head into a top corner of the cage, and two swung their heads like pendulums. Skinner explained that whatever a bird happened to be doing when grain arrived was strengthened, though it caused nothing, and called it a sort of superstition. Staddon and Simmelhag, who repeated the test in 1971, found no support for that account and argued that such moves come instead from a pigeon's own food-related behaviour."
-    },
-    "why": "Nothing said how a reward teaches, so waiting by the feeder fitted, and the answer only raised a why. The odd habits are now told as Skinner's report and his explanation is asked. KEY CHANGED. Told as his, for tests in 1971 and 2020 went against it; card brought up to date."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "One sentence on how a pigeon learns: it tends to do again whatever it happened to be doing just before food came. Without it, waiting by the feeder fits as well."
+  "check": {
+   "of": "bf70b9a075fc",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/biostor-199729/biostor-199729_djvu.txt",
+    "https://www.usgs.gov/publications/sitting-ducklings-timing-hatch-nest-departure-and-predation-risk-dabbling-duck-broods"
+   ]
   }
  },
  "3ff728c9ef": {
@@ -213,6 +125,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what was at stake and what was seen: 'Many scientists held that animals solve problems only by trying things until one works by luck. Köhler said that what Sultan did next was not that.' Without it, edging the box along and chancing to be under the fruit fit the stem just as well. Say also that the box could be stood on."
+  },
+  "check": {
+   "of": "aa0a41518003",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/in.ernet.dli.2015.187610/2015.187610.The-Mentality-Of-Apes_djvu.txt",
+    "https://pigeon.psy.tufts.edu/psych26/kohler.htm"
+   ]
   }
  },
  "e07c86d31e": {
@@ -249,6 +171,225 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'A little better, then better day by day' is what anyone would expect, and the stem never says so. Say that people then held that an animal learns only by being rewarded, that wrong turns were counted, and that for ten days the third group blundered on like the unfed one; tell the sudden change and ask what it showed."
+  },
+  "check": {
+   "of": "f2cc26b8ca84",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://psychclassics.yorku.ca/Tolman/Maps/maps.htm",
+    "https://en.wikipedia.org/wiki/Latent_learning"
+   ]
+  }
+ },
+ "fd6dbe2fc4": {
+  "first": {
+   "question": "Seth Magle's team walked up to four colonies of black-tailed prairie dogs in Boulder, Colorado, more than 100 times over seven months, to see how the animals' response to people on foot would change. What did the prairie dogs do as the visits went on?",
+   "answer": "Hid in their burrows sooner and sooner",
+   "choices": [
+    "Hid in their burrows sooner and sooner",
+    "Let the walkers come closer and closer",
+    "Barked their alarms more and more often",
+    "Kept on feeding as the walkers went by"
+   ],
+   "context": "Biology textbooks give prairie dogs as their example of habituation, learning to ignore harmless human footsteps. Magle's prairie dogs did bark their alarms less often as the visits went on, but they ducked into their burrows while the walker was still farther off, the opposite of habituation. Rural colonies hid sooner from the start and grew warier faster than city colonies."
+  },
+  "first_hash": "f5cd158940",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f5cd158940",
+    "was": {
+     "question": "Seth Magle's team walked up to four colonies of black-tailed prairie dogs in Boulder, Colorado, more than 100 times over seven months, to see how the animals' response to people on foot would change. What did the prairie dogs do as the visits went on?",
+     "answer": "Hid in their burrows sooner and sooner",
+     "choices": [
+      "Hid in their burrows sooner and sooner",
+      "Let the walkers come closer and closer",
+      "Barked their alarms more and more often",
+      "Kept on feeding as the walkers went by"
+     ],
+     "context": "Biology textbooks give prairie dogs as their example of habituation, learning to ignore harmless human footsteps. Magle's prairie dogs did bark their alarms less often as the visits went on, but they ducked into their burrows while the walker was still farther off, the opposite of habituation. Rural colonies hid sooner from the start and grew warier faster than city colonies."
+    },
+    "why": "The natural guess, that they got used to people, was marked wrong with nothing in the stem against it. The stem now tells what the textbooks say, that the barking faded, and that the second measure told the opposite story. KEY REWORDED (same fact)."
+   },
+   {
+    "round": "p11",
+    "from": "fd6dbe2fc4",
+    "was": {
+     "question": "Seth Magle's team wanted to see whether the prairie dogs of Boulder, Colorado, would get used to people on foot. Prairie dogs are ground squirrels that live in colonies of burrows, bark when danger comes and dive underground to hide. Many animals learn to ignore a harmless thing that keeps coming back, which is called habituation, and textbooks say that prairie dogs do so with human footsteps. The team walked up to four colonies more than 100 times over seven months. As the visits went on the animals barked less often, which looked like habituation. But the team had also measured the distance of the walker when the prairie dogs went into their burrows, and that told the opposite story. How had their hiding changed?",
+     "answer": "They hid with the walker farther and farther away",
+     "choices": [
+      "They hid with the walker farther and farther away",
+      "They hid with the walker closer and closer",
+      "They hid with the walker always at one distance",
+      "They gave up hiding and went on feeding"
+     ],
+     "context": "The prairie dogs had grown warier of people on foot, not used to them. A response that gets stronger as a thing keeps coming is called sensitization. So two kinds of learning went on at once: anyone who had counted only the barks would have got the story wrong. Country colonies hid sooner than city colonies from the start, and they also grew warier faster."
+    },
+    "why": "the team did not claim it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The natural guess is that they got used to people, and the stem says nothing against it. Say that the team expected them to grow used to walkers, as animals in towns often do, and that the opposite happened; then ask what they did. Or give the reason: each walker came straight at the colony, as a hunter would."
+  },
+  "check": {
+   "of": "85cccb1a9049",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.mail-archive.com/bioacoustics-l@cornell.edu/msg00588.html",
+    "https://en.wikipedia.org/wiki/Habituation"
+   ],
+   "note": "The authors' abstract says only that the animals showed more response 'rather than exhibiting habituation', and that they barked less often. That the fading barks were habituation, going on beside sensitization, is Wikipedia's reading of the paper, so the context should say 'may'.",
+   "fix": [
+    [
+     "So two kinds of learning went on at once:",
+     "So two kinds of learning may have gone on at once:",
+     "the team did not claim it"
+    ]
+   ]
+  }
+ },
+ "28c113f15b": {
+  "first": {
+   "question": "Ivan Pavlov counted the drops of saliva that dogs make when they see or smell food. In one lecture he told of puppies that a Dr. Zitovich took from their mother and raised on nothing but milk until they were a few months old. Then Zitovich showed them bread and meat. What did the puppies' mouths do?",
+   "answer": "Watered at neither food",
+   "choices": [
+    "Watered at neither food",
+    "Watered at the meat only",
+    "Watered at both foods alike",
+    "Watered a little at each food"
+   ],
+   "context": "Not a drop of saliva came at either food until the puppies had eaten bread and meat several times; only then did the sight or smell of them set their mouths watering. Pavlov took this as proof that a dog's mouth waters at the sight of food by a learned reflex, built the same way as drooling at a sound that always comes before a meal."
+  },
+  "first_hash": "2b0ebfe7d1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2b0ebfe7d1",
+    "was": {
+     "question": "Ivan Pavlov counted the drops of saliva that dogs make when they see or smell food. In one lecture he told of puppies that a Dr. Zitovich took from their mother and raised on nothing but milk until they were a few months old. Then Zitovich showed them bread and meat. What did the puppies' mouths do?",
+     "answer": "Watered at neither food",
+     "choices": [
+      "Watered at neither food",
+      "Watered at the meat only",
+      "Watered at both foods alike",
+      "Watered a little at each food"
+     ],
+     "context": "Not a drop of saliva came at either food until the puppies had eaten bread and meat several times; only then did the sight or smell of them set their mouths watering. Pavlov took this as proof that a dog's mouth waters at the sight of food by a learned reflex, built the same way as drooling at a sound that always comes before a meal."
+    },
+    "why": "The stem never said what was on trial, so a born meat eater might drool at the meat. The two possibilities and Pavlov's verdict are now told. 'A little at each food' replaced by a choice that the verdict shuts out. Key kept."
+   },
+   {
+    "round": "p11",
+    "from": "28c113f15b",
+    "was": {
+     "question": "A dog's mouth waters when food is put into it, and the dog is born that way. But a grown dog's mouth also waters when the dog only sees or smells its food. It might be born with that too, or it might have to learn it. Ivan Pavlov, who counted dogs' saliva by the drop, told in a lecture how a Dr. Zitovich had looked into the matter. Zitovich took puppies from their mother and fed them nothing but milk until they were a few months old. They had never eaten solid food when he showed them bread and meat. What he saw then persuaded Pavlov that this kind of watering has to be learned. What did the puppies' mouths do?",
+     "answer": "Watered at neither food",
+     "choices": [
+      "Watered at neither food",
+      "Watered at the meat only",
+      "Watered at both foods alike",
+      "Watered mostly at the meat"
+     ],
+     "context": "Not a drop of saliva came until the puppies had eaten bread and meat several times. After that the sight or smell of either food was enough. Pavlov explained that the look and smell of food become a signal that a meal is coming. In the same way another of his dogs came to drool at the beat of a metronome that always sounded before it was fed."
+    },
+    "why": "the puppies were Zitovich's, not his"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says what was on trial. Say that a grown dog's mouth waters at the mere sight or smell of meat, that Pavlov wanted to know whether a dog is born with this or has to learn it, and that these pups had never once tasted solid food. Without it, 'at the meat only' fits, since a dog is a born meat eater."
+  },
+  "check": {
+   "of": "884af3e4f680",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://psychclassics.yorku.ca/Pavlov/lecture2.htm"
+   ],
+   "note": "'Another of his dogs' makes the puppies Pavlov's. They were Zitovich's, and he worked in another man's laboratory (Vartanov's).",
+   "fix": [
+    [
+     "In the same way another of his dogs came to drool",
+     "In the same way one of Pavlov's own dogs came to drool",
+     "the puppies were Zitovich's, not his"
+    ]
+   ]
+  }
+ },
+ "6a8fa516da": {
+  "first": {
+   "question": "B. F. Skinner put a hungry pigeon in a cage where a feeder swung grain within reach at fixed times, whatever the bird was doing, so nothing it did could bring the food any sooner. He tried eight pigeons this way. What did six of them come to do?",
+   "answer": "Each repeated an odd move of its own",
+   "choices": [
+    "Each repeated an odd move of its own",
+    "Each sat still by the feeder and waited",
+    "Each flapped its wings until grain came",
+    "Each dozed quietly until the next feed"
+   ],
+   "context": "One bird turned counter-clockwise two or three times between feeds, another thrust its head into a top corner of the cage, and two swung their heads like pendulums. Skinner explained that whatever a bird happened to be doing when grain arrived was strengthened, though it caused nothing, and called it a sort of superstition. Staddon and Simmelhag, who repeated the test in 1971, found no support for that account and argued that such moves come instead from a pigeon's own food-related behaviour."
+  },
+  "first_hash": "65b9dccf87",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "65b9dccf87",
+    "was": {
+     "question": "B. F. Skinner put a hungry pigeon in a cage where a feeder swung grain within reach at fixed times, whatever the bird was doing, so nothing it did could bring the food any sooner. He tried eight pigeons this way. What did six of them come to do?",
+     "answer": "Each repeated an odd move of its own",
+     "choices": [
+      "Each repeated an odd move of its own",
+      "Each sat still by the feeder and waited",
+      "Each flapped its wings until grain came",
+      "Each dozed quietly until the next feed"
+     ],
+     "context": "One bird turned counter-clockwise two or three times between feeds, another thrust its head into a top corner of the cage, and two swung their heads like pendulums. Skinner explained that whatever a bird happened to be doing when grain arrived was strengthened, though it caused nothing, and called it a sort of superstition. Staddon and Simmelhag, who repeated the test in 1971, found no support for that account and argued that such moves come instead from a pigeon's own food-related behaviour."
+    },
+    "why": "Nothing said how a reward teaches, so waiting by the feeder fitted, and the answer only raised a why. The odd habits are now told as Skinner's report and his explanation is asked. KEY CHANGED. Told as his, for tests in 1971 and 2020 went against it; card brought up to date."
+   },
+   {
+    "round": "p11",
+    "from": "6a8fa516da",
+    "was": {
+     "question": "B. F. Skinner, a psychologist, studied how rewards teach. A rat that happens to press a lever and gets food for it will soon press the lever again. In a test that he reported in 1948 he tried something odd. He put hungry pigeons, one at a time, into a cage where a feeder offered grain by the clock. Nothing that a pigeon did could bring the grain any sooner, and nobody trained the birds to do anything. Yet six of the eight, Skinner wrote, each took up an odd habit that it had not shown while it was getting used to the cage. One turned in circles between feeds, one kept thrusting its head up into a corner, and two swung their heads from side to side. How did Skinner explain the habits?",
+     "answer": "Each bird repeated what it was doing as food came",
+     "choices": [
+      "Each bird repeated what it was doing as food came",
+      "Each bird repeated what it saw another pigeon do",
+      "Each bird did what it always did when it wanted food",
+      "Each bird was looking for a way out of the cage"
+     ],
+     "context": "Skinner said that the grain strengthened whatever a bird happened to be doing when it arrived, though the act had caused nothing. He called this \"a sort of superstition\" and compared it to the rituals by which card players hope to change their luck. Later tests went against him. John Staddon and Virginia Simmelhag repeated the experiment in 1971 and found no support for his explanation. In tests reported in 2020, pigeons fed by the clock showed no such private habits. The birds behaved much alike, as pigeons do when they search for food."
+    },
+    "why": "1971 is the paper's year"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One sentence on how a pigeon learns: it tends to do again whatever it happened to be doing just before food came. Without it, waiting by the feeder fits as well."
+  },
+  "check": {
+   "of": "db4167f30250",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://psychclassics.yorku.ca/Skinner/Pigeon/",
+    "https://about.illinoisstate.edu/vfdouga/files/2019/10//Staddon_Simmelhag_1971.pdf",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Superstition%20revisited%22&resultType=core&format=json"
+   ],
+   "fix": [
+    [
+     "repeated the experiment in 1971 and found no support for his explanation.",
+     "repeated the experiment and reported in 1971 that they had found no support for his explanation.",
+     "1971 is the paper's year"
+    ]
+   ]
   }
  }
 }
