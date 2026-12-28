@@ -1,40 +1,4 @@
 {
- "b7e98e2dfb": {
-  "first": {
-   "question": "By an old story, young Plato heard Socrates talking one day in Athens and chose to follow him from then on. Then he fed something to the fire, calling out an old line with his own name put in: \"Come hither, O fire-god, Plato now has need of thee.\" What did he burn?",
-   "answer": "The poems and plays he had written",
-   "choices": [
-    "The poems and plays he had written",
-    "The pictures he had painted",
-    "The speeches he had written for the courts",
-    "The books of a teacher Athens had banned"
-   ],
-   "context": "Diogenes Laertius, writing some 600 years later, tells that Plato was about to enter a tragedy in the contest at the theatre of Dionysus when he heard Socrates there, and that he burned his poems and became Socrates's pupil at about twenty. The line is the call to the smith-god Hephaestus in Homer's Iliad, with Plato's name in place of Thetis's. Plato also painted as a youth, but the story burns only his poems; speeches for the courts were the trade of writers such as Lysias; and by a later story, which scholars doubt, Athens burned Protagoras's books in the marketplace."
-  },
-  "first_hash": "3d7e293604",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "3d7e293604",
-    "was": {
-     "question": "By an old story, young Plato heard Socrates talking one day in Athens and chose to follow him from then on. Then he fed something to the fire, calling out an old line with his own name put in: \"Come hither, O fire-god, Plato now has need of thee.\" What did he burn?",
-     "answer": "The poems and plays he had written",
-     "choices": [
-      "The poems and plays he had written",
-      "The pictures he had painted",
-      "The speeches he had written for the courts",
-      "The books of a teacher Athens had banned"
-     ],
-     "context": "Diogenes Laertius, writing some 600 years later, tells that Plato was about to enter a tragedy in the contest at the theatre of Dionysus when he heard Socrates there, and that he burned his poems and became Socrates's pupil at about twenty. The line is the call to the smith-god Hephaestus in Homer's Iliad, with Plato's name in place of Thetis's. Plato also painted as a youth, but the story burns only his poems; speeches for the courts were the trade of writers such as Lysias; and by a later story, which scholars doubt, Athens burned Protagoras's books in the marketplace."
-    },
-    "why": "Nothing said what he had written, so anything could have burned: the stem now tells the contest and the burning, and keys why he did it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing says what Plato did before that day; speeches, pictures and books all burn. Say that he had hoped to win a name in the theatre and was on his way to enter a contest there when he heard Socrates."
-  }
- },
  "63c3ebad0e": {
   "first": {
    "question": "After Socrates was put to death, Plato travelled for years. In southern Italy he became a close friend of Archytas, a general who led the Greek city of Tarentum, and of the thinkers around him. Plato already loved one study, learned a great deal more of it from them, and put it at the heart of the learning at his school. Which study was it?",
@@ -69,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who 'the thinkers around him' were: followers of Pythagoras, who held that number lies behind all things. The only thing told of Archytas is that he was a general and led a city, and that points to warfare or speech-making."
+  },
+  "check": {
+   "of": "59ff03c4fda1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/republic.8.vii.html",
+    "https://plato.stanford.edu/entries/archytas/"
+   ]
   }
  },
  "b03a8735c5": {
@@ -105,6 +80,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four punishments fit an angry tyrant, and Syracuse did put prisoners in its quarries, so a reader can only guess. Tell the sale in the stem and ask what came of it (a man who knew him bought him and set him free), or give the ruler's jest, that a just man would be happy even so."
+  },
+  "check": {
+   "of": "0eb0c2fea125",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The key echoes \"just man\" and \"happy\" from the stem, but the stem tells the reader to turn Plato's own words round, so it is reasoning and not a tell.",
+   "sources": [
+    "https://classics.mit.edu/Plutarch/dion.html",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III"
+   ]
   }
  },
  "610d7fff0d": {
@@ -141,6 +127,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Plato had long written that cities would be well ruled only when philosophers became kings or kings became philosophers, and that Syracuse was a rich Greek city in Sicily. Then 'all words and no deeds' answers something."
+  },
+  "check": {
+   "of": "44ee45ebb102",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"No city had ever tried his ideas\" rests on the Seventh Letter (\"if ever anyone was to try to carry out in practice my ideas about laws and constitutions\"); it is safe.",
+   "sources": [
+    "https://classics.mit.edu/Plato/seventh_letter.html",
+    "https://classics.mit.edu/Plutarch/dion.html"
+   ]
   }
  },
  "5a53984a8a": {
@@ -177,6 +174,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Syracuse is the one clue that marks him, and a fifth grader may think of New York. Say that it was a rich Greek city in Sicily under a tyrant, and that he had sailed there hoping to make a philosopher of its ruler. A plain gloss on 'inferiors of the law has salvation' (the state is safe when the law stands over its rulers) would help too."
+  },
+  "check": {
+   "of": "d2dfb9cd2a62",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/laws.4.iv.html",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III"
+   ]
   }
  },
  "171e566d8d": {
@@ -213,42 +221,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who Plato was (an Athenian, the pupil of Socrates) and that the book explains why even a good man should not be put above the laws. As it stands, 'he is loved if he does his people good' is true of a good king and nothing rules it out."
-  }
- },
- "501bc380e3": {
-  "first": {
-   "question": "A letter that comes down under Plato's name says that Dionysius II, the young ruler of Syracuse, wrote a handbook of the deepest teachings he had heard from Plato and passed it off as his own. The letter answers that understanding of such things is lit in the soul suddenly, \"by a flame that leaps to it from another.\" What does the letter mean?",
-   "answer": "It grows from years of talk and study together",
-   "choices": [
-    "It grows from years of talk and study together",
-    "It begins with what the eyes and ears show",
-    "It comes from taking a great teacher's word for it",
-    "It comes from learning the great poets by heart"
-   ],
-   "context": "The Seventh Letter says such knowledge cannot be written down like other subjects: it comes 'after much converse about the matter itself and a life lived together', so no handbook could hold it. Scholars still argue over whether Plato wrote the letter. Aristotle taught that knowing begins with the senses, Cicero faulted the Pythagoreans, who settled every question by quoting Pythagoras, and some Athenian fathers made their sons learn Homer by heart to make them good."
   },
-  "first_hash": "9120cf5c4c",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "9120cf5c4c",
-    "was": {
-     "question": "A letter that comes down under Plato's name says that Dionysius II, the young ruler of Syracuse, wrote a handbook of the deepest teachings he had heard from Plato and passed it off as his own. The letter answers that understanding of such things is lit in the soul suddenly, \"by a flame that leaps to it from another.\" What does the letter mean?",
-     "answer": "It grows from years of talk and study together",
-     "choices": [
-      "It grows from years of talk and study together",
-      "It begins with what the eyes and ears show",
-      "It comes from taking a great teacher's word for it",
-      "It comes from learning the great poets by heart"
-     ],
-     "context": "The Seventh Letter says such knowledge cannot be written down like other subjects: it comes 'after much converse about the matter itself and a life lived together', so no handbook could hold it. Scholars still argue over whether Plato wrote the letter. Aristotle taught that knowing begins with the senses, Cicero faulted the Pythagoreans, who settled every question by quoting Pythagoras, and some Athenian fathers made their sons learn Homer by heart to make them good."
-    },
-    "why": "The stem said 'suddenly' and the key said 'years', and a teacher's word fitted the flame too: the stem now tells that one talk and a book both fall short, and each wrong choice clashes with it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem says 'suddenly' and the answer says 'years', and nothing in the stem joins them; taking a great teacher's word for it fits the flame as well. Give the words just before the flame: that it comes only after long talk about the thing itself and a life lived together."
+  "check": {
+   "of": "87a2d924f4dc",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/laws.4.iv.html"
+   ]
   }
  },
  "dcf3986e45": {
@@ -301,6 +283,140 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Socrates was his teacher and friend, and that Plato looked at other cities besides Athens and saw the same faults; otherwise Sparta's laws remain a fair guess. Better still, ask what he decided would cure it: that philosophers must rule."
+  },
+  "check": {
+   "of": "7a97d32ba0c3",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Stem plus choices is 670 characters, 10 over the T1 limit of 660. \"Rule by soldiers, as in the city of Sparta\" could lose \"the city of\".",
+   "sources": [
+    "https://classics.mit.edu/Plato/seventh_letter.html"
+   ]
+  }
+ },
+ "376259482b": {
+  "first": {
+   "question": "By an old story, young Plato heard Socrates talking one day in Athens and chose to follow him from then on. Then he fed something to the fire, calling out an old line with his own name put in: \"Come hither, O fire-god, Plato now has need of thee.\" What did he burn?",
+   "answer": "The poems and plays he had written",
+   "choices": [
+    "The poems and plays he had written",
+    "The pictures he had painted",
+    "The speeches he had written for the courts",
+    "The books of a teacher Athens had banned"
+   ],
+   "context": "Diogenes Laertius, writing some 600 years later, tells that Plato was about to enter a tragedy in the contest at the theatre of Dionysus when he heard Socrates there, and that he burned his poems and became Socrates's pupil at about twenty. The line is the call to the smith-god Hephaestus in Homer's Iliad, with Plato's name in place of Thetis's. Plato also painted as a youth, but the story burns only his poems; speeches for the courts were the trade of writers such as Lysias; and by a later story, which scholars doubt, Athens burned Protagoras's books in the marketplace."
+  },
+  "first_hash": "3d7e293604",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3d7e293604",
+    "was": {
+     "question": "By an old story, young Plato heard Socrates talking one day in Athens and chose to follow him from then on. Then he fed something to the fire, calling out an old line with his own name put in: \"Come hither, O fire-god, Plato now has need of thee.\" What did he burn?",
+     "answer": "The poems and plays he had written",
+     "choices": [
+      "The poems and plays he had written",
+      "The pictures he had painted",
+      "The speeches he had written for the courts",
+      "The books of a teacher Athens had banned"
+     ],
+     "context": "Diogenes Laertius, writing some 600 years later, tells that Plato was about to enter a tragedy in the contest at the theatre of Dionysus when he heard Socrates there, and that he burned his poems and became Socrates's pupil at about twenty. The line is the call to the smith-god Hephaestus in Homer's Iliad, with Plato's name in place of Thetis's. Plato also painted as a youth, but the story burns only his poems; speeches for the courts were the trade of writers such as Lysias; and by a later story, which scholars doubt, Athens burned Protagoras's books in the marketplace."
+    },
+    "why": "Nothing said what he had written, so anything could have burned: the stem now tells the contest and the burning, and keys why he did it."
+   },
+   {
+    "round": "q4",
+    "from": "b7e98e2dfb",
+    "was": {
+     "question": "Plato wrote poems and plays when he was young. At about twenty he was going to enter a tragedy, a serious play, in a contest at the theater in Athens. By an old story, he stopped outside to hear Socrates, who spent his days asking people how they should live. Then Plato burned all his poems and plays, calling out, \"Come hither, O fire-god, Plato now has need of thee.\" Why did he do it?",
+     "answer": "He wanted to follow Socrates, not write plays",
+     "choices": [
+      "He hoped the god would help him win the prize",
+      "The judges had laughed at his play",
+      "He wanted to follow Socrates, not write plays",
+      "Socrates had written far better plays"
+     ],
+     "context": "Diogenes Laertius, who told the story some 600 years later, says that Plato then became the pupil of Socrates. Even his farewell to poetry was a line of poetry: in Homer's Iliad the same words call the smith-god Hephaestus because the goddess Thetis needs him, and Plato put his own name in place of hers. He gave the rest of his life to philosophy."
+    },
+    "why": "a legend was told as fact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing says what Plato did before that day; speeches, pictures and books all burn. Say that he had hoped to win a name in the theatre and was on his way to enter a contest there when he heard Socrates."
+  },
+  "check": {
+   "of": "d07db28513fd",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "A legend is now told as fact. That Plato, at about twenty, was going to enter a tragedy in a contest comes only from the same old story in Diogenes Laertius (3.5-6), written some 600 years later; the old stem put all of it under \"By an old story\", and the card still does. The mended stem states the plays, his age and the contest flatly and says \"By an old story\" only after them. Put the words first: \"By an old story, Plato wrote poems and plays when he was young, and at about twenty he was going to enter a tragedy, a serious play, in a contest at the theater in Athens. Outside it he stopped to hear Socrates, who spent his days asking people how they should live. Then Plato burned all his poems and plays, calling out, \"Come hither, O fire-god, Plato now has need of thee.\" Why, in the story, did he do it?\" Key, choices and context can stay.",
+   "note": "The quotation is exact (Hicks).",
+   "sources": [
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III"
+   ]
+  }
+ },
+ "c111b14ebd": {
+  "first": {
+   "question": "A letter that comes down under Plato's name says that Dionysius II, the young ruler of Syracuse, wrote a handbook of the deepest teachings he had heard from Plato and passed it off as his own. The letter answers that understanding of such things is lit in the soul suddenly, \"by a flame that leaps to it from another.\" What does the letter mean?",
+   "answer": "It grows from years of talk and study together",
+   "choices": [
+    "It grows from years of talk and study together",
+    "It begins with what the eyes and ears show",
+    "It comes from taking a great teacher's word for it",
+    "It comes from learning the great poets by heart"
+   ],
+   "context": "The Seventh Letter says such knowledge cannot be written down like other subjects: it comes 'after much converse about the matter itself and a life lived together', so no handbook could hold it. Scholars still argue over whether Plato wrote the letter. Aristotle taught that knowing begins with the senses, Cicero faulted the Pythagoreans, who settled every question by quoting Pythagoras, and some Athenian fathers made their sons learn Homer by heart to make them good."
+  },
+  "first_hash": "9120cf5c4c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9120cf5c4c",
+    "was": {
+     "question": "A letter that comes down under Plato's name says that Dionysius II, the young ruler of Syracuse, wrote a handbook of the deepest teachings he had heard from Plato and passed it off as his own. The letter answers that understanding of such things is lit in the soul suddenly, \"by a flame that leaps to it from another.\" What does the letter mean?",
+     "answer": "It grows from years of talk and study together",
+     "choices": [
+      "It grows from years of talk and study together",
+      "It begins with what the eyes and ears show",
+      "It comes from taking a great teacher's word for it",
+      "It comes from learning the great poets by heart"
+     ],
+     "context": "The Seventh Letter says such knowledge cannot be written down like other subjects: it comes 'after much converse about the matter itself and a life lived together', so no handbook could hold it. Scholars still argue over whether Plato wrote the letter. Aristotle taught that knowing begins with the senses, Cicero faulted the Pythagoreans, who settled every question by quoting Pythagoras, and some Athenian fathers made their sons learn Homer by heart to make them good."
+    },
+    "why": "The stem said 'suddenly' and the key said 'years', and a teacher's word fitted the flame too: the stem now tells that one talk and a book both fall short, and each wrong choice clashes with it."
+   },
+   {
+    "round": "q4",
+    "from": "501bc380e3",
+    "was": {
+     "question": "Dionysius II, the young ruler of Syracuse in Sicily, heard Plato, the philosopher of Athens, explain his deepest ideas just once. Then he wrote a handbook of them and called it his own. A letter that may be Plato's answers him. Plato has written no book on these things and never will, it says, for the light of understanding is lit in one soul \"by a flame that leaps to it from another.\" By this answer, how does a person come to understand such things?",
+     "answer": "By talking and studying with others for years",
+     "choices": [
+      "By learning one wise book by heart",
+      "By talking and studying with others for years",
+      "By hearing a great teacher once",
+      "By thinking alone, far from other people"
+     ],
+     "context": "The letter says the light comes only \"after much converse about the matter itself and a life lived together\". Converse means talk. When two people have thought hard side by side for a long time, one of them suddenly sees, as a cold lamp catches fire from a lit one. So no handbook could hold what Plato taught, and one talk could not give it. Scholars still argue over whether Plato wrote the letter himself."
+    },
+    "why": "known only from a disputed letter"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says 'suddenly' and the answer says 'years', and nothing in the stem joins them; taking a great teacher's word for it fits the flame as well. Give the words just before the flame: that it comes only after long talk about the thing itself and a life lived together."
+  },
+  "check": {
+   "of": "ed70164ffed4",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The mend dropped the attribution. That Dionysius II wrote a handbook of Plato's ideas and called it his own is told only in the Seventh Letter, and even there as hearsay (\"I hear also that he has since written about what he heard from me, composing what professes to be his own handbook\"); scholars dispute who wrote the letter. The unit's own facts.md rules that \"a fact found ONLY in the letter is told as the letter's\", the old stem did so, and the card does (\"By the letter's account\"). The mended stem states it as plain fact. Put: \"A letter that may be Plato's own tells of Dionysius II, the young ruler of Syracuse in Sicily. He heard Plato, the philosopher of Athens, explain his deepest ideas just once, it says, and then he wrote a handbook of them and called it his own. The letter answers that Plato has written no book on these things and never will, for the light of understanding is lit in one soul 'by a flame that leaps to it from another.' By this answer, how does a person come to understand such things?\" Key, choices and context can stay.",
+   "note": "Quotations are exact (Harward).",
+   "sources": [
+    "https://classics.mit.edu/Plato/seventh_letter.html"
+   ]
   }
  }
 }

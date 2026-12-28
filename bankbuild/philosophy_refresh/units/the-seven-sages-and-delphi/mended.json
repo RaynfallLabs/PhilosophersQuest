@@ -1,40 +1,4 @@
 {
- "3fb6b540c6": {
-  "first": {
-   "question": "Plato wrote that the Seven Sages of Greece once came together at Apollo's temple at Delphi and carved there, as the first fruits of their wisdom, two sayings that were \"on every tongue.\" Which saying was one of the two?",
-   "answer": "Nothing in excess",
-   "choices": [
-    "Nothing in excess",
-    "Know thine opportunity",
-    "Most men are bad",
-    "Practice makes perfect"
-   ],
-   "context": "Plato named the two in his Protagoras: \"Know thyself\" and \"Nothing in excess,\" which tells a person to keep to the right measure in everything. Later writers gave the other three sayings to single sages: \"Know thine opportunity\" to Pittacus of Mytilene, \"Most men are bad\" to Bias of Priene, and \"Practice makes perfect\" to Periander of Corinth."
-  },
-  "first_hash": "2c50b6ead4",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2c50b6ead4",
-    "was": {
-     "question": "Plato wrote that the Seven Sages of Greece once came together at Apollo's temple at Delphi and carved there, as the first fruits of their wisdom, two sayings that were \"on every tongue.\" Which saying was one of the two?",
-     "answer": "Nothing in excess",
-     "choices": [
-      "Nothing in excess",
-      "Know thine opportunity",
-      "Most men are bad",
-      "Practice makes perfect"
-     ],
-     "context": "Plato named the two in his Protagoras: \"Know thyself\" and \"Nothing in excess,\" which tells a person to keep to the right measure in everything. Later writers gave the other three sayings to single sages: \"Know thine opportunity\" to Pittacus of Mytilene, \"Most men are bad\" to Bias of Priene, and \"Practice makes perfect\" to Periander of Corinth."
-    },
-    "why": "All four are short wise sayings and nothing chose between them. The stem now says who the Sages were and what Delphi was, and gives an everyday case that breaks only one of the four. 'Know thyself' is left out, because the sibling question keys where it was carved."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Give the other saying, 'Know thyself', and say what the wanted one warned against (too much of anything, even of a good thing). 'Know thine opportunity' has the same shape as the saying that kids half remember, and 'Practice makes perfect' is the one that is on every tongue today."
-  }
- },
  "cabcaca6ce": {
   "first": {
    "question": "One of the Seven Sages was asked what is hard. \"To know oneself,\" he answered. And what is easy? \"To give advice to another.\" Who was he?",
@@ -69,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Any of the seven could have said it. Say who the Seven Sages were (wise men of Greece, some 2,600 years ago) and mark this one: he was also the one who watched the stars and said that all things come from water. Or name Thales and ask what he answered."
+  },
+  "check": {
+   "of": "477fcdf60de3",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I",
+    "https://grokipedia.com/page/Thales_of_Miletus"
+   ]
   }
  },
  "a83639d2e8": {
@@ -105,6 +80,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Each of the four is a good reason for a wise man to refuse a rich king. Say whom he named instead: Tellus, a plain Athenian who saw his children and grandchildren grow up and died bravely in battle. Then the reason about how a life ends is the only one that fits."
+  },
+  "check": {
+   "of": "1c1abc42e9bf",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://lexundria.com/hdt/1.30/mcly",
+    "https://lexundria.com/hdt/1.32/mcly"
+   ]
   }
  },
  "45f03e8604": {
@@ -141,6 +127,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "A student who has learned that Solon freed the debt slaves will pick the poor. Say that both sides had agreed to let him judge between them, and that the poor hoped he would share out the land while the rich hoped he would change nothing."
+  },
+  "check": {
+   "of": "044bc3ac8d36",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/athenian_const.1.1.html"
+   ]
   }
  },
  "58982a1d10": {
@@ -177,6 +173,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "'The Spartan way of life' makes one think of hard training and war. Say that Spartans were famous for using few words, or that they seemed poor talkers until they let fly one sharp remark; and say who the Seven Sages were."
+  },
+  "check": {
+   "of": "4f032b0cf281",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The story of the long speech is Herodotus's (3.46), and neither stem nor context says so. \"The historian Herodotus tells how some men from the island of Samos came to Sparta for help and made a long speech\" would credit him.",
+   "sources": [
+    "https://lexundria.com/hdt/3.46/mcly",
+    "https://www.gutenberg.org/files/1591/1591-h/1591-h.htm"
+   ]
   }
  },
  "3fe81c4161": {
@@ -213,6 +220,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing in the stem tells one Sage from another, and no fifth grade class teaches Bias. Turn it round: name Bias of Priene, one of the Seven Sages of early Greece, tell the story, and ask what he meant by 'all that is mine' (his wisdom and character, which no enemy can take)."
+  },
+  "check": {
+   "of": "feb23ad8b007",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Omnia_mea_mecum_porto",
+    "https://laudatortemporisacti.blogspot.com/2004/05/omnia-mea-mecum-porto.html"
+   ]
   }
  },
  "7416c1fd1d": {
@@ -249,6 +267,78 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The contrast it turns on: Thales was called wise for studying the sky and the world of nature, while the others, such as Solon of Athens, were wise in something nearer to daily life. As it stands, writing poems about gods and heroes fits just as well. Say who Plutarch was (a Greek writer some 700 years later)."
+  },
+  "check": {
+   "of": "177a14eb01b4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Solon*.html"
+   ]
+  }
+ },
+ "f414c09381": {
+  "first": {
+   "question": "Plato wrote that the Seven Sages of Greece once came together at Apollo's temple at Delphi and carved there, as the first fruits of their wisdom, two sayings that were \"on every tongue.\" Which saying was one of the two?",
+   "answer": "Nothing in excess",
+   "choices": [
+    "Nothing in excess",
+    "Know thine opportunity",
+    "Most men are bad",
+    "Practice makes perfect"
+   ],
+   "context": "Plato named the two in his Protagoras: \"Know thyself\" and \"Nothing in excess,\" which tells a person to keep to the right measure in everything. Later writers gave the other three sayings to single sages: \"Know thine opportunity\" to Pittacus of Mytilene, \"Most men are bad\" to Bias of Priene, and \"Practice makes perfect\" to Periander of Corinth."
+  },
+  "first_hash": "2c50b6ead4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2c50b6ead4",
+    "was": {
+     "question": "Plato wrote that the Seven Sages of Greece once came together at Apollo's temple at Delphi and carved there, as the first fruits of their wisdom, two sayings that were \"on every tongue.\" Which saying was one of the two?",
+     "answer": "Nothing in excess",
+     "choices": [
+      "Nothing in excess",
+      "Know thine opportunity",
+      "Most men are bad",
+      "Practice makes perfect"
+     ],
+     "context": "Plato named the two in his Protagoras: \"Know thyself\" and \"Nothing in excess,\" which tells a person to keep to the right measure in everything. Later writers gave the other three sayings to single sages: \"Know thine opportunity\" to Pittacus of Mytilene, \"Most men are bad\" to Bias of Priene, and \"Practice makes perfect\" to Periander of Corinth."
+    },
+    "why": "All four are short wise sayings and nothing chose between them. The stem now says who the Sages were and what Delphi was, and gives an everyday case that breaks only one of the four. 'Know thyself' is left out, because the sibling question keys where it was carved."
+   },
+   {
+    "round": "q4",
+    "from": "3fb6b540c6",
+    "was": {
+     "question": "The Greeks honored seven men of about 2,600 years ago as the wisest of all, and called them the Seven Sages. Plato, who wrote about them later, says that they once met at Delphi, where Greeks went to get advice from the god Apollo. At his temple they carved short sayings as a gift to him. A man who eats at a feast until he is sick has forgotten one of them. Which saying is it?",
+     "answer": "Nothing in excess",
+     "choices": [
+      "Nothing in excess",
+      "Know thine opportunity",
+      "Most men are bad",
+      "Practice makes perfect"
+     ],
+     "context": "Excess means too much. The saying tells people to keep to the right measure in everything, even in good things such as food. Plato gives it in a book called the Protagoras. Later writers gave each of the other three to a single man: \"Know thine opportunity\" to Pittacus of Mytilene, \"Most men are bad\" to Bias of Priene, and \"Practice makes perfect\" to Periander of Corinth."
+    },
+    "why": "it gave away where the sayings were carved, which another question asks"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the other saying, 'Know thyself', and say what the wanted one warned against (too much of anything, even of a good thing). 'Know thine opportunity' has the same shape as the saying that kids half remember, and 'Practice makes perfect' is the one that is on every tongue today."
+  },
+  "check": {
+   "of": "00e402b88387",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "As before the mend, the stem says that the sages carved sayings at Apollo's temple at Delphi, which is the key of the sibling \"Where were they carved?\". If the stem is touched again, \"they once met and cut short sayings in stone as a gift to the god Apollo\" would keep that answer back.",
+   "sources": [
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0178:text=Prot.:page=343"
+   ]
   }
  }
 }

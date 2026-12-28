@@ -70,6 +70,11 @@ famous lines and ideas to them. Where the old question asks WHO, or WHICH LINE, 
 a man can be drawn without his name (an Athenian who wrote nothing down, asked everyone what goodness was, and was put to
 death for it). Turn it round only when no scene can settle it. When you do, name the thinker and give the line in full.
 
+**Keep every "by an old story", "is said to have" and "a letter that may be Plato's own".** The checkers' commonest fail so far: the
+old stem hedged a legend, and the fuller new stem tells part of it flat. The hedge goes FIRST and covers the whole tale, new
+details included ("By an old story, Plato wrote plays when he was young, and..."). Look in `facts.md` for what is tradition,
+what one late writer says, and what scholars doubt.
+
 ### Limits in this bank
 Stem plus choices: under T1 660 characters, T2 770, T3 930, T4 1,100, T5 1,200 (quotations in the choices take room). The card stays
 under its own limit. Philosophy is not timed.

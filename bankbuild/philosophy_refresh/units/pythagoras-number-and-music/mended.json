@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that he left no writings, which shuts out the book, and that in Plato's day men still called themselves by his name. A line on how they lived (they shared their goods and kept strict rules) would make the answer mean something."
+  },
+  "check": {
+   "of": "986c91b0724f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The burning is sound, but the old accounts differ on the details, and facts.md F10 says that questions put it \"by the old accounts\". \"In the end, by the old accounts, enemies burned the house ...\" would keep that rule.",
+   "sources": [
+    "https://classics.mit.edu/Plato/republic.11.x.html",
+    "https://tertullian.org/fathers/porphyry_life_of_pythagoras_02_text.htm",
+    "https://grokipedia.com/page/Pythagoras"
+   ]
   }
  },
  "074c5ea9f5": {
@@ -69,6 +81,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Birds, reeds, strings and hammers all make notes that one could hear on a walk, so this is a guess. Tell the next step of the story: he weighed the things that made the notes and found that their weights stood in simple numbers, such as two to one."
+  },
+  "check": {
+   "of": "b4567fe7e592",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pythagorean_hammers",
+    "https://plato.stanford.edu/entries/pythagoras/"
+   ]
   }
  },
  "b52247a80e": {
@@ -105,78 +128,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing points to one of the four; 'the heavens and the Earth' leans to the whirling sky that holds the Earth still. Say that the Pythagoreans had found that the notes of a string follow simple numbers and believed that numbers rule the whole sky too, then ask what they said that the planets do."
-  }
- },
- "3c731c139c": {
-  "first": {
-   "question": "Pythagoras was said to be the first to call the whole universe a kosmos, the Greek word that English borrowed as \"cosmos\". What did the Greek word mean?",
-   "answer": "Order",
-   "choices": [
-    "Emptiness",
-    "Order",
-    "Boundlessness",
-    "Wanderer"
-   ],
-   "context": "Kosmos meant order or arrangement, a fitting name for a man who believed that number puts everything in its place; Diogenes Laertius reported that Pythagoras first used it for the universe, though others gave the honour to Parmenides or the poet Hesiod. Chaos meant a gap or emptiness, the boundless was Anaximander's name for the source of all things, and planet comes from the Greek for wanderer."
   },
-  "first_hash": "2353912db6",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2353912db6",
-    "was": {
-     "question": "Pythagoras was said to be the first to call the whole universe a kosmos, the Greek word that English borrowed as \"cosmos\". What did the Greek word mean?",
-     "answer": "Order",
-     "choices": [
-      "Emptiness",
-      "Order",
-      "Boundlessness",
-      "Wanderer"
-     ],
-     "context": "Kosmos meant order or arrangement, a fitting name for a man who believed that number puts everything in its place; Diogenes Laertius reported that Pythagoras first used it for the universe, though others gave the honour to Parmenides or the poet Hesiod. Chaos meant a gap or emptiness, the boundless was Anaximander's name for the source of all things, and planet comes from the Greek for wanderer."
-    },
-    "why": "A kid thinks of space and picks 'boundlessness' or 'emptiness': the stem now says who he was and what he saw in the universe; 'Wanderer', which nobody would pick, is replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say who Pythagoras was and what he had noticed: a Greek thinker of about 2,500 years ago who found that numbers lie behind the notes of music, and thought that they lay behind the movements of the stars too. As it stands, a fifth grader thinks of space and picks 'boundlessness' or 'emptiness'."
-  }
- },
- "bd2b4db700": {
-  "first": {
-   "question": "The followers of Pythagoras at Croton lived by rules and short sayings that he taught them. An old report says that Pythagoras was the first to use one famous saying about friends. Which saying was it?",
-   "answer": "Friends have all things in common.",
-   "choices": [
-    "Speak no ill of a friend, nor even of an enemy.",
-    "Friends have all things in common.",
-    "A friend is a single soul dwelling in two bodies.",
-    "Be more ready to visit friends in adversity than in prosperity."
-   ],
-   "context": "By a report of Timaeus that Diogenes Laertius passed on, Pythagoras was the first to say it, and his followers did put all their belongings into one common store. Diogenes Laertius also tells that Aristotle, asked what a friend is, answered that he is a single soul dwelling in two bodies, and he gives the other two sayings to Pittacus and Chilon, two of the Seven Sages of Greece."
-  },
-  "first_hash": "274c75c977",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "274c75c977",
-    "was": {
-     "question": "The followers of Pythagoras at Croton lived by rules and short sayings that he taught them. An old report says that Pythagoras was the first to use one famous saying about friends. Which saying was it?",
-     "answer": "Friends have all things in common.",
-     "choices": [
-      "Speak no ill of a friend, nor even of an enemy.",
-      "Friends have all things in common.",
-      "A friend is a single soul dwelling in two bodies.",
-      "Be more ready to visit friends in adversity than in prosperity."
-     ],
-     "context": "By a report of Timaeus that Diogenes Laertius passed on, Pythagoras was the first to say it, and his followers did put all their belongings into one common store. Diogenes Laertius also tells that Aristotle, asked what a friend is, answered that he is a single soul dwelling in two bodies, and he gives the other two sayings to Pittacus and Chilon, two of the Seven Sages of Greece."
-    },
-    "why": "Four sayings on friends with nothing to choose between them: the stem now tells how the followers lived, from one store, and asks for the saying behind that rule; Chilon's hard line is changed for Solon's plainer one."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Four sayings on friends and nothing to choose between them; 'a single soul in two bodies' even sounds like the man who taught that souls move. Say that those who joined him put their goods into one store and lived together, then ask for the saying that went with it."
+  "check": {
+   "of": "4123682701a1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+   ]
   }
  },
  "f2e28b6fa0": {
@@ -213,6 +174,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Something about the teacher: that he led a brotherhood in southern Italy with strict rules and secrets, whose members held that all things are number. As told, Plato, Socrates and Thales fit as well."
+  },
+  "check": {
+   "of": "1fb8d1a0deb5",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Pythagoras"
+   ]
   }
  },
  "73c8cb2368": {
@@ -249,6 +220,144 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'Number' is the answer that anyone who has heard of Pythagoras would give, and nothing in the stem rules it out. Say that another of the questions, 'What is the wisest?', had the answer 'Number', and that he had found that notes which sound well together stand in simple ratios."
+  },
+  "check": {
+   "of": "e69ea9324efd",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/files/63300/old/63300-h/63300-h.htm"
+   ]
+  }
+ },
+ "cdb46369a3": {
+  "first": {
+   "question": "Pythagoras was said to be the first to call the whole universe a kosmos, the Greek word that English borrowed as \"cosmos\". What did the Greek word mean?",
+   "answer": "Order",
+   "choices": [
+    "Emptiness",
+    "Order",
+    "Boundlessness",
+    "Wanderer"
+   ],
+   "context": "Kosmos meant order or arrangement, a fitting name for a man who believed that number puts everything in its place; Diogenes Laertius reported that Pythagoras first used it for the universe, though others gave the honour to Parmenides or the poet Hesiod. Chaos meant a gap or emptiness, the boundless was Anaximander's name for the source of all things, and planet comes from the Greek for wanderer."
+  },
+  "first_hash": "2353912db6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2353912db6",
+    "was": {
+     "question": "Pythagoras was said to be the first to call the whole universe a kosmos, the Greek word that English borrowed as \"cosmos\". What did the Greek word mean?",
+     "answer": "Order",
+     "choices": [
+      "Emptiness",
+      "Order",
+      "Boundlessness",
+      "Wanderer"
+     ],
+     "context": "Kosmos meant order or arrangement, a fitting name for a man who believed that number puts everything in its place; Diogenes Laertius reported that Pythagoras first used it for the universe, though others gave the honour to Parmenides or the poet Hesiod. Chaos meant a gap or emptiness, the boundless was Anaximander's name for the source of all things, and planet comes from the Greek for wanderer."
+    },
+    "why": "A kid thinks of space and picks 'boundlessness' or 'emptiness': the stem now says who he was and what he saw in the universe; 'Wanderer', which nobody would pick, is replaced."
+   },
+   {
+    "round": "q4",
+    "from": "3c731c139c",
+    "was": {
+     "question": "Pythagoras, a Greek thinker of about 2,500 years ago, found that notes which sound sweet together follow simple numbers. He believed that the stars follow numbers too, each one keeping to its own path and its own time as it circles the sky. An old report says that he was the first to call the whole universe a kosmos, a Greek word that English borrowed as \"cosmos\". What did the word mean to the Greeks?",
+     "answer": "Order",
+     "choices": [
+      "Emptiness",
+      "Order",
+      "Boundlessness",
+      "Night"
+     ],
+     "context": "The Greeks used kosmos for things set in good order, such as soldiers drawn up in their ranks. It was a fitting name for a world in which number puts everything in its place. Diogenes Laertius passed on the report about Pythagoras, though others gave the honor to Parmenides or to the poet Hesiod. The Greek word for a gap or emptiness was chaos, the very opposite of kosmos."
+    },
+    "why": "a doubted tradition was told as fact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Pythagoras was and what he had noticed: a Greek thinker of about 2,500 years ago who found that numbers lie behind the notes of music, and thought that they lay behind the movements of the stars too. As it stands, a fifth grader thinks of space and picks 'boundlessness' or 'emptiness'."
+  },
+  "check": {
+   "of": "0f22f17c2e1d",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "A tradition is now told as fact. The mended stem says that Pythagoras \"found that notes which sound sweet together follow simple numbers\". That he found it himself is a later tradition that scholars doubt: the Stanford Encyclopedia says \"none of the techniques for the discovery ascribed to him would, in fact, work\", and that he may have known the ratios without discovering them. The unit's own facts.md (F15) rules that the discovery is asked as \"by the old story\". Put: \"Pythagoras, a Greek thinker of about 2,500 years ago, is said to have found that notes which sound sweet together follow simple numbers. He believed that the stars and planets follow numbers too, each one keeping to its own path and its own time as it circles the sky.\" The rest of the stem, the key, the choices and the context can stay.",
+   "note": "\"The stars ... each one keeping to its own path\" is truer of the planets, so the words above say \"the stars and planets\".",
+   "sources": [
+    "https://plato.stanford.edu/entries/pythagoras/",
+    "https://grokipedia.com/page/Pythagoras"
+   ]
+  }
+ },
+ "182e6f9fe2": {
+  "first": {
+   "question": "The followers of Pythagoras at Croton lived by rules and short sayings that he taught them. An old report says that Pythagoras was the first to use one famous saying about friends. Which saying was it?",
+   "answer": "Friends have all things in common.",
+   "choices": [
+    "Speak no ill of a friend, nor even of an enemy.",
+    "Friends have all things in common.",
+    "A friend is a single soul dwelling in two bodies.",
+    "Be more ready to visit friends in adversity than in prosperity."
+   ],
+   "context": "By a report of Timaeus that Diogenes Laertius passed on, Pythagoras was the first to say it, and his followers did put all their belongings into one common store. Diogenes Laertius also tells that Aristotle, asked what a friend is, answered that he is a single soul dwelling in two bodies, and he gives the other two sayings to Pittacus and Chilon, two of the Seven Sages of Greece."
+  },
+  "first_hash": "274c75c977",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "274c75c977",
+    "was": {
+     "question": "The followers of Pythagoras at Croton lived by rules and short sayings that he taught them. An old report says that Pythagoras was the first to use one famous saying about friends. Which saying was it?",
+     "answer": "Friends have all things in common.",
+     "choices": [
+      "Speak no ill of a friend, nor even of an enemy.",
+      "Friends have all things in common.",
+      "A friend is a single soul dwelling in two bodies.",
+      "Be more ready to visit friends in adversity than in prosperity."
+     ],
+     "context": "By a report of Timaeus that Diogenes Laertius passed on, Pythagoras was the first to say it, and his followers did put all their belongings into one common store. Diogenes Laertius also tells that Aristotle, asked what a friend is, answered that he is a single soul dwelling in two bodies, and he gives the other two sayings to Pittacus and Chilon, two of the Seven Sages of Greece."
+    },
+    "why": "Four sayings on friends with nothing to choose between them: the stem now tells how the followers lived, from one store, and asks for the saying behind that rule; Chilon's hard line is changed for Solon's plainer one."
+   },
+   {
+    "round": "q4",
+    "from": "bd2b4db700",
+    "was": {
+     "question": "The followers of Pythagoras lived by his rules at Croton, in southern Italy, about 2,500 years ago. No one who joined them kept money or goods for himself. All of it went into one store, and the whole group lived from that. An old report says that Pythagoras was the first to say the words behind this rule. They became a famous saying about friends. Which saying was it?",
+     "answer": "Friends have all things in common.",
+     "choices": [
+      "Speak no ill of a friend, nor even of an enemy.",
+      "Friends have all things in common.",
+      "A friend is a single soul dwelling in two bodies.",
+      "In giving advice seek to help, not to please, your friend."
+     ],
+     "context": "To have a thing in common is to own it together. The report comes from an old historian, Timaeus, and Diogenes Laertius passed it on, adding that the followers did put all their belongings into one common stock. He also tells that Aristotle, asked what a friend is, answered that he is a single soul dwelling in two bodies. The other two sayings belong to Pittacus and Solon, two of the Seven Sages of Greece."
+    },
+    "why": "the report claims it, and other reports differ"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Four sayings on friends and nothing to choose between them; 'a single soul in two bodies' even sounds like the man who taught that souls move. Say that those who joined him put their goods into one store and lived together, then ask for the saying that went with it."
+  },
+  "check": {
+   "of": "478903a90c55",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The new sentences \"No one who joined them kept money or goods for himself\" and \"the whole group lived from that\" claim too much and are told as fact. Grokipedia: \"Initiates progressed to communal living with shared property among the core Pythagoreans, while others retained private holdings but participated in joint studies.\" Iamblichus, chapter 18 (Taylor): one group's \"possessions should be shared in common\", but \"each of the others should possess his own property apart from the rest.\" The common store reaches us as an old report (Timaeus, in Diogenes Laertius 8.10: \"his disciples did put all their possessions into one common stock\"), in the same place as the saying, so let the report carry both. Put: \"The followers of Pythagoras lived by his rules at Croton, in southern Italy, about 2,500 years ago. An old report says that they kept no money or goods of their own. All of it went into one store, and they lived from that. Pythagoras, it says, was the first to say the words behind this rule, and they became a famous saying about friends. Which saying was it?\" Key, choices and context can stay.",
+   "note": "The new wrong choice (Solon, Diogenes Laertius 1.60) is exact.",
+   "sources": [
+    "https://grokipedia.com/page/Pythagoras",
+    "https://www.gutenberg.org/files/63300/old/63300-h/63300-h.htm",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I"
+   ]
   }
  }
 }
