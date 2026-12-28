@@ -67,7 +67,7 @@ from bankbuild.history_refresh.common import (STRANDS, SUBJECT, TIER_GRADE, UNIT
 
 LINE_RE = re.compile(r'^\s+(FAIL|warn) ([0-9a-f]{10}) \(([^,]*), T(\d)\): (.*)$')
 INFO_ALWAYS = ('voice: short(', 'voice: long(', 'voice: too_long(',
-               'voice: closer_long(', 'voice: closer_too_long(',
+               'voice: closer_long(',
                'forcing_constraint:')
 INFO_LOW_TIERS = ('anti_rote:',)
 WARN_ALWAYS = ('history_named_anchor:', 'wonder_in_stem_check:')

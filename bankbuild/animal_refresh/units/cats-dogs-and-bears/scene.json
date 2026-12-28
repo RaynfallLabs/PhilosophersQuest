@@ -90,5 +90,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b09"
+ },
+ "a50c00b042": {
+  "retell": "There are some pairs of animals from the cat, dog or bear families. In one pair the two are the same species. Which pair?",
+  "guessed": [
+   "That 'one and the same kind' means one species under two names or two colours"
+  ],
+  "could_be": [
+   "the black panther and the leopard",
+   "the puma and the mountain lion",
+   "a black bear and a cinnamon bear",
+   "a Great Dane and a chihuahua"
+  ],
+  "fits": {
+   "A leopard and a jaguar": "no, because they are two kinds of spotted cat; taught",
+   "A Chihuahua and a Great Dane": "could be: two breeds of dog",
+   "A mountain lion and an African lion": "no, because they are different cats in spite of the name",
+   "A black bear and a grizzly bear": "no, because they are two kinds of bear; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b14"
  }
 }

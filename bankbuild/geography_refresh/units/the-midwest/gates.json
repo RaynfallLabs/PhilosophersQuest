@@ -6,7 +6,7 @@
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.50 > 1.30",
-    "answer_collision: Answer collides with 1 other question(s); top match idx=98 jaccard=1.00"
+    "answer_collision: Answer collides with 1 other question(s); top match idx=700 jaccard=1.00"
    ],
    "info": [],
    "flag": []
@@ -40,7 +40,8 @@
   "ee321c077d": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=740 jaccard=1.00"
    ],
    "info": [],
    "flag": []

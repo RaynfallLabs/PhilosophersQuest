@@ -85,5 +85,28 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b11"
+ },
+ "51ee80f95d": {
+  "retell": "A red crossbill has a bill with crossing tips. What does it use the tips for?",
+  "guessed": [
+   "What it eats: the stem does not say it lives on conifer cones"
+  ],
+  "could_be": [
+   "prising open pine cone scales to get the seeds",
+   "cracking nuts",
+   "digging insects out of bark",
+   "holding slippery fish",
+   "cutting fruit"
+  ],
+  "fits": {
+   "Prying apart the scales of cones": "could be: crossed tips would push two scales apart, if I know it lives on cones",
+   "Digging grubs out of rotten wood": "could be: the stem does not say what it eats",
+   "Cracking the hard shells of nuts": "no, because crossed tips do not meet to crack",
+   "Snipping needles off pine twigs": "could be: the stem compares the bill to scissors, which leads straight here"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Say where it lives and what it eats: a finch of the northern evergreen woods that lives on seeds. The one picture that the stem gives, scissors, leads to snipping needles; twist or push would be a fairer picture than cut.",
+  "batch": "s1_b13"
  }
 }

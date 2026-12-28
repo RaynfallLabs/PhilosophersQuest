@@ -91,51 +91,6 @@
    ]
   }
  },
- "fc28c3bdf7": {
-  "first": {
-   "question": "Philosophers of the 1600s and 1700s argued hard over whether knowledge comes from the senses, from the mind itself, or from both. John Locke, Gottfried Leibniz, David Hume and Immanuel Kant each gave his own answer in a line still quoted today. Which line did Kant write?",
-   "answer": "Thoughts without content are empty, intuitions without concepts are blind.",
-   "choices": [
-    "No man's knowledge here can go beyond his experience.",
-    "Thoughts without content are empty, intuitions without concepts are blind.",
-    "All our ideas or more feeble perceptions are copies of our impressions or more lively ones.",
-    "Nothing is in the intellect that was not first in the senses, except the intellect itself."
-   ],
-   "context": "Kant wrote it in the Critique of Pure Reason (A51/B75, Kemp Smith's translation) and went on: 'The understanding can intuit nothing, the senses can think nothing. Only through their union can knowledge arise.' So he answered both sides: Locke in his Essay (1689) and Hume in his Enquiry (1748) traced all ideas to experience, and Leibniz, in his New Essays (finished 1704, printed 1765), added to the old saying that nothing is in the intellect that was not first in the senses the words 'except the intellect itself'."
-  },
-  "first_hash": "ae494c52cb",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ae494c52cb",
-    "was": {
-     "question": "Philosophers of the 1600s and 1700s argued hard over whether knowledge comes from the senses, from the mind itself, or from both. John Locke, Gottfried Leibniz, David Hume and Immanuel Kant each gave his own answer in a line still quoted today. Which line did Kant write?",
-     "answer": "Thoughts without content are empty, intuitions without concepts are blind.",
-     "choices": [
-      "No man's knowledge here can go beyond his experience.",
-      "Thoughts without content are empty, intuitions without concepts are blind.",
-      "All our ideas or more feeble perceptions are copies of our impressions or more lively ones.",
-      "Nothing is in the intellect that was not first in the senses, except the intellect itself."
-     ],
-     "context": "Kant wrote it in the Critique of Pure Reason (A51/B75, Kemp Smith's translation) and went on: 'The understanding can intuit nothing, the senses can think nothing. Only through their union can knowledge arise.' So he answered both sides: Locke in his Essay (1689) and Hume in his Enquiry (1748) traced all ideas to experience, and Leibniz, in his New Essays (finished 1704, printed 1765), added to the old saying that nothing is in the intellect that was not first in the senses the words 'except the intellect itself'."
-    },
-    "why": "The stem said that each man had an answer but not which, and Leibniz's line also says \"both.\" Each man's view is told now, and the three hard words are explained. Key and choices kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem says that each had an answer but not which was Kant's, and the Leibniz line also says 'both'. Say that Kant, a German professor of the 1700s, held that neither the senses nor the mind can give knowledge alone, that they must work together, and that by 'intuition' he meant what the senses bring in."
-  },
-  "check": {
-   "of": "28a42654ecac",
-   "round": "k16",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "bankbuild/philosophy_refresh/units/kant-what-can-we-know/facts.md"
-   ]
-  }
- },
  "e47536451b": {
   "first": {
    "question": "Immanuel Kant brought out a second edition of the Critique of Pure Reason in 1787, with a new preface. Tertullian, Francis Bacon and John Locke, before him, each wrote a famous line about religion and reason, as Kant did in that preface. Which line is Kant's?",
@@ -347,6 +302,67 @@
    "why": "",
    "sources": [
     "https://www.gutenberg.org/files/50922/50922-h/50922-h.htm",
+    "bankbuild/philosophy_refresh/units/kant-what-can-we-know/facts.md"
+   ]
+  }
+ },
+ "df1a59c4dd": {
+  "first": {
+   "question": "Philosophers of the 1600s and 1700s argued hard over whether knowledge comes from the senses, from the mind itself, or from both. John Locke, Gottfried Leibniz, David Hume and Immanuel Kant each gave his own answer in a line still quoted today. Which line did Kant write?",
+   "answer": "Thoughts without content are empty, intuitions without concepts are blind.",
+   "choices": [
+    "No man's knowledge here can go beyond his experience.",
+    "Thoughts without content are empty, intuitions without concepts are blind.",
+    "All our ideas or more feeble perceptions are copies of our impressions or more lively ones.",
+    "Nothing is in the intellect that was not first in the senses, except the intellect itself."
+   ],
+   "context": "Kant wrote it in the Critique of Pure Reason (A51/B75, Kemp Smith's translation) and went on: 'The understanding can intuit nothing, the senses can think nothing. Only through their union can knowledge arise.' So he answered both sides: Locke in his Essay (1689) and Hume in his Enquiry (1748) traced all ideas to experience, and Leibniz, in his New Essays (finished 1704, printed 1765), added to the old saying that nothing is in the intellect that was not first in the senses the words 'except the intellect itself'."
+  },
+  "first_hash": "ae494c52cb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ae494c52cb",
+    "was": {
+     "question": "Philosophers of the 1600s and 1700s argued hard over whether knowledge comes from the senses, from the mind itself, or from both. John Locke, Gottfried Leibniz, David Hume and Immanuel Kant each gave his own answer in a line still quoted today. Which line did Kant write?",
+     "answer": "Thoughts without content are empty, intuitions without concepts are blind.",
+     "choices": [
+      "No man's knowledge here can go beyond his experience.",
+      "Thoughts without content are empty, intuitions without concepts are blind.",
+      "All our ideas or more feeble perceptions are copies of our impressions or more lively ones.",
+      "Nothing is in the intellect that was not first in the senses, except the intellect itself."
+     ],
+     "context": "Kant wrote it in the Critique of Pure Reason (A51/B75, Kemp Smith's translation) and went on: 'The understanding can intuit nothing, the senses can think nothing. Only through their union can knowledge arise.' So he answered both sides: Locke in his Essay (1689) and Hume in his Enquiry (1748) traced all ideas to experience, and Leibniz, in his New Essays (finished 1704, printed 1765), added to the old saying that nothing is in the intellect that was not first in the senses the words 'except the intellect itself'."
+    },
+    "why": "The stem said that each man had an answer but not which, and Leibniz's line also says \"both.\" Each man's view is told now, and the three hard words are explained. Key and choices kept."
+   },
+   {
+    "round": "q48",
+    "from": "fc28c3bdf7",
+    "was": {
+     "question": "Philosophers of the 1600s and 1700s argued over where our knowledge comes from. John Locke and David Hume said that all our ideas come to us through experience. Gottfried Leibniz granted that we need the senses, but he held that the mind has something of its own from the start. Then Immanuel Kant, a German professor, gave an answer of a new kind. Knowing takes two partners, he said. The senses put a thing before us, and the understanding thinks about it. Neither can do the other's work, and neither one alone gives us any knowledge. Each of the four wrote a line that is still quoted. (In these lines the intellect is the power to think, an impression is what we see or feel at the moment, and an intuition is not a hunch but the plain sight or feel of a thing.) Which line is Kant's?",
+     "answer": "Thoughts without content are empty, intuitions without concepts are blind.",
+     "choices": [
+      "No man's knowledge here can go beyond his experience.",
+      "Thoughts without content are empty, intuitions without concepts are blind.",
+      "All our ideas or more feeble perceptions are copies of our impressions or more lively ones.",
+      "Nothing is in the intellect that was not first in the senses, except the intellect itself."
+     ],
+     "context": "A concept is a general idea, such as \"tree.\" If the senses never gave us anything, our concepts would have nothing to be about, and they would be empty. If we had no concepts, we would stare at things and understand nothing, as good as blind. \"Only through their union can knowledge arise,\" Kant wrote in the Critique of Pure Reason. The line that ends with experience is Locke's, and the one about copies is Hume's. Leibniz took an old saying, that nothing is in the intellect that was not first in the senses, and added the last four words."
+    },
+    "why": "the brackets made one long closing sentence of it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says that each had an answer but not which was Kant's, and the Leibniz line also says 'both'. Say that Kant, a German professor of the 1700s, held that neither the senses nor the mind can give knowledge alone, that they must work together, and that by 'intuition' he meant what the senses bring in."
+  },
+  "check": {
+   "of": "023defa2f8dc",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
     "bankbuild/philosophy_refresh/units/kant-what-can-we-know/facts.md"
    ]
   }

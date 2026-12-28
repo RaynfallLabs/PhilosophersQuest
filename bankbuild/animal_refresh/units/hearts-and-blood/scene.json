@@ -88,5 +88,72 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b12"
+ },
+ "5aea8465b9": {
+  "retell": "A giraffe's heart must push blood up two metres at twice our pressure. Biologists weighed 56 giraffes and their hearts and compared with other mammals. How heavy is the heart for the body?",
+  "guessed": [
+   "What other mammals' hearts weigh as a share of the body",
+   "That the expected answer was a giant heart"
+  ],
+  "could_be": [
+   "about the same as in other mammals",
+   "about twice as heavy",
+   "much heavier",
+   "a little lighter"
+  ],
+  "fits": {
+   "About half as heavy as other mammals'": "no, because twice the pressure would not come from a half-sized heart",
+   "About twice as heavy as other mammals'": "could be: twice the pressure, twice the heart is where the stem leads",
+   "About four times as heavy as other mammals'": "could be: a very long neck; only the figures could rule it out",
+   "About as heavy as other mammals'": "could be, but the stem would have to say how an ordinary-sized heart can push so hard"
+  },
+  "left_asking": "Then how does an ordinary-sized heart push twice as hard?",
+  "verdict": "gap",
+  "needs": "The stem leads only to 'twice as heavy', and the answer raises the real question. Say that the heart weighs no more for the body than other mammals' do, and ask how it still makes such pressure (thick walls round a small chamber); or say that people had long believed in a giant heart until these were weighed.",
+  "batch": "s1_b13"
+ },
+ "1b2d9e9280": {
+  "retell": "An octopus has one big heart and two small ones. What do the small ones do?",
+  "guessed": [
+   "That an octopus breathes with gills"
+  ],
+  "could_be": [
+   "push blood through the gills",
+   "pump blood to the arms",
+   "act as spares",
+   "pump ink or the jet"
+  ],
+  "fits": {
+   "Pump blood round its gut": "could be, but no known animal is told of so; knowing is fair",
+   "Pump blood through its gills": "could be: two gills, two hearts; a well-known fact of the octopus",
+   "Pump blood up to its brain": "could be if I only guess; knowing is fair",
+   "Pump blood out to its arms": "could be if I only guess, but eight arms and two hearts do not match"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b13"
+ },
+ "febe230f34": {
+  "retell": "Most reptiles have a heart with two upper rooms and one lower room partly split. One living group has the lower room fully split, so four chambers. Which?",
+  "guessed": [
+   "That birds are not being counted as reptiles here"
+  ],
+  "could_be": [
+   "crocodiles and alligators",
+   "birds, if they count as reptiles",
+   "turtles",
+   "monitor lizards"
+  ],
+  "fits": {
+   "Rattlesnakes, cobras and mambas": "no, because snakes have the three-chambered heart; fair to know",
+   "Iguanas, geckos and chameleons": "no, because lizards have the three-chambered heart; fair to know",
+   "Crocodiles, alligators and caimans": "could be: taught as the exception",
+   "Turtles, tortoises and terrapins": "no, because turtles have the three-chambered heart; fair to know"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b14"
  }
 }

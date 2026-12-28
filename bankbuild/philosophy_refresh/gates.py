@@ -57,12 +57,13 @@ import re
 import sys
 
 from bankbuild.cards.common import QDIR, stem_hash
+from bankbuild.philosophy_refresh.build_bank import drops
 from bankbuild.philosophy_refresh.common import (STRANDS, SUBJECT, TIER_GRADE, UNITS_DIR, load_units,
                                                  map_lines, unit_questions, write_json)
 
 LINE_RE = re.compile(r'^\s+(FAIL|warn) ([0-9a-f]{10}) \(([^,]*), T(\d)\): (.*)$')
 INFO_ALWAYS = ('length_budget:', 'voice: short(', 'voice: long(', 'voice: too_long(',
-               'voice: closer_long(', 'voice: closer_too_long(',
+               'voice: closer_long(',
                'forcing_constraint:', 'scenario_anchored_correct:',
                "anti_rote: Matches anti-rote pattern: '^Who (wrote")
 INFO_LOW_TIERS = ('anti_rote:',)
@@ -143,6 +144,7 @@ def run(kind_pref: tuple[str, ...] = ('final', 'draft'), write: set[str] | None 
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
         check(SUBJECT, [changes])
+    left_out = drops()
     found: dict[str, dict[str, list[str]]] = {}
     loose: list[str] = []
     for raw in buf.getvalue().splitlines():
@@ -154,6 +156,8 @@ def run(kind_pref: tuple[str, ...] = ('final', 'draft'), write: set[str] | None 
         level, h, _topic, tier, msg = m.groups()
         slot = 'fail' if level == 'FAIL' else 'warn'
         if msg.startswith(INFO_ALWAYS) or (msg.startswith(INFO_LOW_TIERS) and int(tier) <= 2):
+            slot = 'info'
+        elif msg.startswith('voice: closer_too_long(') and h in left_out:   # the pick left it out: no kid reads it
             slot = 'info'
         found.setdefault(h, {'fail': [], 'warn': [], 'info': [], 'flag': []})[slot].append(msg)
 

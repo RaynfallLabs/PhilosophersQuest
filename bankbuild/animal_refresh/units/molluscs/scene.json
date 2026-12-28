@@ -67,5 +67,50 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b06"
+ },
+ "fee59420b4": {
+  "retell": "A nautilus has a coiled shell with about thirty chambers. In which part is its body?",
+  "guessed": [
+   "What a nautilus is (a sea animal, kin to squid)",
+   "That it adds chambers as it grows"
+  ],
+  "could_be": [
+   "in the last, outermost and biggest chamber",
+   "spread through all the chambers",
+   "in the middle of the coil",
+   "it moves from one to another"
+  ],
+  "fits": {
+   "In the first chamber, at the centre": "no, because it is the smallest and is shut in",
+   "In the middle chambers, safe from bites": "could be if I do not know how it eats; the stem never says that it must reach out",
+   "In the last chamber, at the open end": "could be: it has to get at its food; the stem would have to say that it builds a bigger room as it grows",
+   "Coiled through all of the chambers": "could be: a snail's body does coil up its shell; the stem would have to say that the chambers are walled off from one another"
+  },
+  "left_asking": "Then what are the other chambers for?",
+  "verdict": "thin",
+  "needs": "Say what a nautilus is and how its shell comes to have rooms: a sea animal, cousin to the squid, that catches food with its arms and walls off a new chamber behind it as it grows. I took it for a kind of snail, whose body does wind up through its shell.",
+  "batch": "s1_b13"
+ },
+ "f3bebe3594": {
+  "retell": "A blue dragon is a tiny sea slug that floats upside down on the open sea. It can sting a person badly. Where does it get its sting?",
+  "guessed": [
+   "What it eats: the stem does not say"
+  ],
+  "could_be": [
+   "from the Portuguese man o' war it eats, saving up the stinging cells",
+   "it makes venom in its own body",
+   "from bacteria in its fingers",
+   "from algae it eats"
+  ],
+  "fits": {
+   "Stinging cells taken from its prey": "could be: if it eats jellyfish or the like, but the stem does not say what it eats",
+   "Poison it soaks up from seaweed": "could be but unlikely: it floats on open ocean, and a poison is not a sting",
+   "Sharp spines hidden in its fingers": "could be: nothing in the stem rules it out",
+   "Stinging cells grown in its own skin": "could be: as jellyfish grow theirs; the stem would have to say something about its food"
+  },
+  "left_asking": "What does it eat that has stinging cells?",
+  "verdict": "thin",
+  "needs": "Say what it eats: the Portuguese man o' war and other floating stingers, tentacles and all. Then I can reason where the sting comes from; as told, stinging cells of its own fit just as well.",
+  "batch": "s1_b14"
  }
 }

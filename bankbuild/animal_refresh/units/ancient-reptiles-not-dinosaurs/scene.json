@@ -114,5 +114,27 @@
   "verdict": "gap",
   "needs": "Say what an ichthyosaur was and give a measure: 'a sea reptile shaped like a dolphin, with a skull about as long as a tall man, that hunted in deep, dim water. Its eyes are among the largest known of any animal.' That rules out the tennis ball and the grapefruit, and the skull the bicycle wheel. Or give the size and ask what such eyes were good for.",
   "batch": "s1_b12"
+ },
+ "a5b3cc66af": {
+  "retell": "Quetzalcoatlus flew over Texas 68 million years ago on wings 10 metres across. What group of animals was it in?",
+  "guessed": [
+   "That it lived in the time of the dinosaurs"
+  ],
+  "could_be": [
+   "the pterosaurs",
+   "the birds",
+   "the dinosaurs",
+   "the bats"
+  ],
+  "fits": {
+   "Pterosaurs": "could be: the flying reptiles of the dinosaurs' time",
+   "Dinosaurs": "no, because pterosaurs are not dinosaurs; the common mistake being tested",
+   "Lizards": "no, because no lizard flies on wings like that",
+   "Bats": "no, because bats came later and are small"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b14"
  }
 }

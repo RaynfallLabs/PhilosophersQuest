@@ -64,7 +64,7 @@ from bankbuild.animal_refresh.common import (STRANDS, SUBJECT, TIER_GRADE, UNITS
 
 LINE_RE = re.compile(r'^\s+(FAIL|warn) ([0-9a-f]{10}) \(([^,]*), T(\d)\): (.*)$')
 INFO_ALWAYS = ('length_budget:', 'voice: short(', 'voice: long(', 'voice: too_long(',
-               'voice: closer_long(', 'voice: closer_too_long(',
+               'voice: closer_long(',
                'forcing_constraint:')
 INFO_LOW_TIERS = ('anti_rote:',)
 # The content gate's own strict parity, and its wonder signal: warnings.

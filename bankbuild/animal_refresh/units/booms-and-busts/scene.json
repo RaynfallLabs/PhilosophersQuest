@@ -115,5 +115,28 @@
   "verdict": "gap",
   "needs": "Say what the animal is and how it lives through the year: a small, plump rodent, kin of voles, that never sleeps the winter away, stores no food, and can go on having litters in any season so long as it is warm and hidden from foxes and owls. As it stands all four seasons fit, and spring or summer fits best.",
   "batch": "s1_b09"
+ },
+ "5ee621aae3": {
+  "retell": "A huge flock of snow geese is on a lake. Counters count small patches and multiply up. Which patches should they choose?",
+  "guessed": [
+   "That geese are packed more tightly in some parts of the flock than others"
+  ],
+  "could_be": [
+   "patches picked at random or spread evenly over the whole flock",
+   "some thick and some thin patches",
+   "the densest patches",
+   "the patches nearest the shore",
+   "the middle"
+  ],
+  "fits": {
+   "The patches where the geese sit still": "no, because the still ones may be packed differently from the rest",
+   "One big patch in the middle of the flock": "no, because the middle may be more crowded than the edge",
+   "The patches nearest to the shore": "no, because one side is not like the whole",
+   "Several patches picked at random": "could be: a fair sample, the idea being tested"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b13"
  }
 }

@@ -50,7 +50,7 @@ from bankbuild.science_refresh.common import (SUBJECT, TIER_GRADE, UNITS_DIR, lo
 
 LINE_RE = re.compile(r'^\s+(FAIL|warn) ([0-9a-f]{10}) \(([^,]*), T(\d)\): (.*)$')
 INFO_ALWAYS = ('length_budget:', 'voice: short(', 'voice: long(', 'voice: too_long(',
-               'voice: closer_long(', 'voice: closer_too_long(')
+               'voice: closer_long(')
 INFO_LOW_TIERS = ('anti_rote:',)
 SMALL_WORDS = frozenset('a an the and or nor but of in on at to for by with from as vs via into'.split())
 

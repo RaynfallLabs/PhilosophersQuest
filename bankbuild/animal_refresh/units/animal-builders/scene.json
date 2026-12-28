@@ -45,5 +45,50 @@
   "verdict": "gap",
   "needs": "The only temperature told is a burning day, which points to 'cool air on hot nights'. Say that the dry desert air holds no heat once the sun is down, or that winter nights can drop below 0°C, and that thick thatch slows heat from passing through.",
   "batch": "s1_b09"
+ },
+ "7a5b7dcf35": {
+  "retell": "A beaver lodge, a stick and mud dome with a dry room, sits at the edge of the pond. A coyote walks round it and finds no door. How do beavers get in and out?",
+  "guessed": [
+   "Very little: a door that cannot be seen from the bank must be under water"
+  ],
+  "could_be": [
+   "through underwater tunnels",
+   "through a hole in the roof",
+   "by a tunnel from the bank further off"
+  ],
+  "fits": {
+   "Through a hole in the roof they climb to": "no, because the coyote could climb there too",
+   "Through a door hidden among the reeds": "no, because the coyote circled it and would smell it out",
+   "Through a door they block with sticks": "could just be, but the pond's edge and the coyote point to the water",
+   "Through tunnels that open underwater": "could be: a swimmer's door that a coyote on the bank cannot find"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b13"
+ },
+ "0714897e16": {
+  "retell": "A caddisfly larva drags a tube of sand and pebbles over a stream bed with its soft body inside. What holds the grains together under water?",
+  "guessed": [
+   "What a caddisfly larva is (the young of a moth-like insect)",
+   "That the larva made the tube itself"
+  ],
+  "could_be": [
+   "sticky silk that it spins",
+   "slime",
+   "mud",
+   "glue from its skin",
+   "bits of plant"
+  ],
+  "fits": {
+   "Sticky sap from water plants": "could be but odd: it would wash off",
+   "Mud it packs in with its legs": "no, because the stream would wash mud out",
+   "Slime that oozes from its skin": "could be: snails and fish make slime, and nothing in the stem rules it out",
+   "Silk it spins from its mouth": "could be: like a caterpillar, but the stem does not say that a caddisfly is anything like one"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Say what a caddisfly larva is: the young of a small winged insect that is close kin to moths and butterflies. That kinship is what leads to the answer; without it slime from its skin fits as well.",
+  "batch": "s1_b14"
  }
 }
