@@ -1,40 +1,4 @@
 {
- "df8fe61016": {
-  "first": {
-   "question": "Logicians say that an argument can commit a fallacy and still end in a true conclusion. How can that be?",
-   "answer": "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
-   "choices": [
-    "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
-    "A fallacy is a lie, and even a liar sometimes says what is true",
-    "A fallacy is a popular false belief, and a true conclusion can sit beside it",
-    "A fallacy is a rude remark, and a rude speaker can still be right"
-   ],
-   "context": "A fallacy is a fault in the way reasons are said to lead to a claim, so a person can reach a true claim by a bad route, as a guess can be right by luck. A fallacy is not a lie, since honest people often commit fallacies by mistake; not a rude remark, since the fault is in the reasoning, not the manners; and in the logician's sense not a popular false belief either, though the word is used that way too."
-  },
-  "first_hash": "ee35718544",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ee35718544",
-    "was": {
-     "question": "Logicians say that an argument can commit a fallacy and still end in a true conclusion. How can that be?",
-     "answer": "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
-     "choices": [
-      "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
-      "A fallacy is a lie, and even a liar sometimes says what is true",
-      "A fallacy is a popular false belief, and a true conclusion can sit beside it",
-      "A fallacy is a rude remark, and a rude speaker can still be right"
-     ],
-     "context": "A fallacy is a fault in the way reasons are said to lead to a claim, so a person can reach a true claim by a bad route, as a guess can be right by luck. A fallacy is not a lie, since honest people often commit fallacies by mistake; not a rude remark, since the fault is in the reasoning, not the manners; and in the logician's sense not a popular false belief either, though the word is used that way too."
-    },
-    "why": "The stem never said what a fallacy is or showed one, and the key nearly repeated it. It now says so and gives a short argument with a true ending; the wrong choices are the common mix-ups (a false reason, a lie, a true ending that clears the reasoning). Same fact, reworded key."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The answer nearly repeats the question. Give an argument in the stem, such as: all dogs are animals, Rex is an animal, so Rex is a dog, and Rex is indeed a dog. Then ask what is wrong when the ending is true."
-  }
- },
  "69502a982e": {
   "first": {
    "question": "\"If Sam eats one cookie before dinner, next he will eat the whole jar, then he will never touch a vegetable again, and soon he will be sick all the time.\" Logicians call a chain of warnings like this a slippery slope. Why is it a fallacy?",
@@ -69,6 +33,85 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what a fallacy is where the word is first used: a mistake in reasoning that can sound convincing. Many in grade 6 will not have met the word, and the whole question hangs on it."
+  },
+  "check": {
+   "of": "00b25f58a7c6",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/tricks-that-fool-us/facts.md"
+   ]
+  }
+ },
+ "90e966ffa7": {
+  "first": {
+   "question": "Logicians say that an argument can commit a fallacy and still end in a true conclusion. How can that be?",
+   "answer": "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
+   "choices": [
+    "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
+    "A fallacy is a lie, and even a liar sometimes says what is true",
+    "A fallacy is a popular false belief, and a true conclusion can sit beside it",
+    "A fallacy is a rude remark, and a rude speaker can still be right"
+   ],
+   "context": "A fallacy is a fault in the way reasons are said to lead to a claim, so a person can reach a true claim by a bad route, as a guess can be right by luck. A fallacy is not a lie, since honest people often commit fallacies by mistake; not a rude remark, since the fault is in the reasoning, not the manners; and in the logician's sense not a popular false belief either, though the word is used that way too."
+  },
+  "first_hash": "ee35718544",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ee35718544",
+    "was": {
+     "question": "Logicians say that an argument can commit a fallacy and still end in a true conclusion. How can that be?",
+     "answer": "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
+     "choices": [
+      "A fallacy is a flaw in the reasoning, and the conclusion can still be true",
+      "A fallacy is a lie, and even a liar sometimes says what is true",
+      "A fallacy is a popular false belief, and a true conclusion can sit beside it",
+      "A fallacy is a rude remark, and a rude speaker can still be right"
+     ],
+     "context": "A fallacy is a fault in the way reasons are said to lead to a claim, so a person can reach a true claim by a bad route, as a guess can be right by luck. A fallacy is not a lie, since honest people often commit fallacies by mistake; not a rude remark, since the fault is in the reasoning, not the manners; and in the logician's sense not a popular false belief either, though the word is used that way too."
+    },
+    "why": "The stem never said what a fallacy is or showed one, and the key nearly repeated it. It now says so and gives a short argument with a true ending; the wrong choices are the common mix-ups (a false reason, a lie, a true ending that clears the reasoning). Same fact, reworded key."
+   },
+   {
+    "round": "q44",
+    "from": "df8fe61016",
+    "was": {
+     "question": "Jack's cousin has a pet called Ginger. \"All cats are animals,\" says Jack. \"Ginger is an animal. So Ginger is a cat.\" Ginger really is a cat. Even so, logicians, the people who study arguments, would call this one a fallacy, which means a mistake in reasoning. How can Jack have made a mistake when what he says at the end is true?",
+     "answer": "His reasons do not show it, so he hit on the truth only by luck",
+     "choices": [
+      "One of his reasons is false, so the truth at the end cannot count",
+      "He meant to fool his listeners, so even the truth became a lie",
+      "His reasons do not show it, so he hit on the truth only by luck",
+      "It was a mistake only until somebody checked that it was the truth"
+     ],
+     "context": "Both of Jack's reasons are true, but they would be just as true if Ginger were a dog. A dog is an animal too, and nobody would call it a cat. So the reasons do not lead to the ending, and Jack got there by luck, as a wild guess does. The mistake is in the reasoning, not in the last line. A fallacy is not a lie either, because honest people often reason badly without meaning to."
+    },
+    "why": "makes 'only by luck' sure"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The answer nearly repeats the question. Give an argument in the stem, such as: all dogs are animals, Rex is an animal, so Rex is a dog, and Rex is indeed a dog. Then ask what is wrong when the ending is true."
+  },
+  "check": {
+   "of": "70dff53308ee",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Argument_from_fallacy",
+    "bankbuild/philosophy_refresh/units/tricks-that-fool-us/facts.md"
+   ],
+   "note": "A sharp reader may say that Jack has seen his cousin's cat, and then he was not right by luck. One clause shuts that out.",
+   "fix": [
+    [
+     "Jack's cousin has a pet called Ginger.",
+     "Jack's cousin has a pet called Ginger, which Jack has never seen.",
+     "makes 'only by luck' sure"
+    ]
+   ]
   }
  }
 }

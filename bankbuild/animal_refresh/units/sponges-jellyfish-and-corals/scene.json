@@ -44,5 +44,27 @@
   "verdict": "thin",
   "needs": "The picture given is a jellyfish and no more, and 'What is it?' could ask for anything. Say what sets it apart: 'Most people take it for a jellyfish, but naturalists who looked closely found that the float, the stinging threads and the stomachs had each grown as something separate.' Then ask what sort of living thing it turned out to be.",
   "batch": "s1_b02"
+ },
+ "6d42a76f77": {
+  "retell": "Two young shrimp live inside a vase-shaped glass sponge, feeding on scraps and cleaning it. I am asked what happens to them.",
+  "guessed": [
+   "That they got in through small holes while they were small, and that the sponge is closed at the top; neither is said"
+  ],
+  "could_be": [
+   "They grow too big to get out and live there all their lives",
+   "They leave when grown to find mates",
+   "The sponge digests them",
+   "They are driven out by their young"
+  ],
+  "fits": {
+   "They chew a way out through the wall": "no, because they keep the walls clean and get their food there",
+   "They grow too big to get back out": "could be, if I knew that they slipped in through small holes and that the vase has a lid",
+   "They move on to a bigger sponge": "could be, as a hermit crab changes shells; nothing says that they cannot get out",
+   "They are squeezed out as the sponge grows": "no, because a growing sponge would have more room, not less"
+  },
+  "left_asking": "How did they get in, then?",
+  "verdict": "gap",
+  "needs": "Say that they slipped in through the small holes in the lacy wall while they were tiny, and that a lid of the same lace closes the top of the vase. As told, moving on to a bigger sponge, as a hermit crab moves to a bigger shell, fits just as well.",
+  "batch": "s1_b04"
  }
 }

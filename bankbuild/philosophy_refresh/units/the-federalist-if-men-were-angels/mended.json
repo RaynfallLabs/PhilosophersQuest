@@ -232,84 +232,12 @@
    "needs": "Say that James Madison wrote Federalist 10, that a faction is a group out for its own gain against everyone else's good, and that the small-republic side leaned on a famous French writer. Give the essayist a line of his own, such as a Scottish thinker whose essays Madison had read."
   },
   "check": {
-   "of": "79ecbd657c4c",
-   "round": "k15",
+   "of": "703cc626d8b4",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://davidhume.org/texts/empl2/ipc",
-    "https://en.wikipedia.org/wiki/David_Hume",
-    "https://en.wikipedia.org/wiki/Federalist_No._10"
-   ],
-   "note": "Smith became professor at Glasgow in 1751, before Hume was passed over there, and Reid in 1764.",
-   "fix": [
-    [
-     "the university that had turned Hume away",
-     "the university that turned Hume away",
-     "Smith was there before that"
-    ]
-   ]
-  }
- },
- "9946e3570b": {
-  "first": {
-   "question": "Alexander Hamilton, James Madison, John Jay and the Anti-Federalist who signed himself Brutus all wrote for New York's newspapers while the Constitution was being debated. Which line did Hamilton write?",
-   "answer": "The Constitution is itself, in every rational sense ... a bill of rights.",
-   "choices": [
-    "Liberty is to faction what air is to fire, an aliment without which it instantly expires.",
-    "The Constitution is itself, in every rational sense ... a bill of rights.",
-    "Providence has been pleased to give this one connected country to one united people.",
-    "A free republic cannot succeed over a country of such immense extent ... as that of the whole United States."
-   ],
-   "context": "Hamilton wrote it in Federalist 84 (1788), arguing that a separate bill of rights was unnecessary, since the new government held no power to invade those rights, and even dangerous, since forbidding powers never granted might give rulers a pretext to claim them. The Anti-Federalists won this argument: Massachusetts and Virginia ratified while asking for amendments, and the first ten, the Bill of Rights, were ratified in 1791. The fire line is Madison's (Federalist 10), the 'one united people' Jay's (Federalist 2), and the warning about a vast republic Brutus's, from the middle of his first essay (October 1787)."
-  },
-  "first_hash": "0275020e93",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "0275020e93",
-    "was": {
-     "question": "Alexander Hamilton, James Madison, John Jay and the Anti-Federalist who signed himself Brutus all wrote for New York's newspapers while the Constitution was being debated. Which line did Hamilton write?",
-     "answer": "The Constitution is itself, in every rational sense ... a bill of rights.",
-     "choices": [
-      "Liberty is to faction what air is to fire, an aliment without which it instantly expires.",
-      "The Constitution is itself, in every rational sense ... a bill of rights.",
-      "Providence has been pleased to give this one connected country to one united people.",
-      "A free republic cannot succeed over a country of such immense extent ... as that of the whole United States."
-     ],
-     "context": "Hamilton wrote it in Federalist 84 (1788), arguing that a separate bill of rights was unnecessary, since the new government held no power to invade those rights, and even dangerous, since forbidding powers never granted might give rulers a pretext to claim them. The Anti-Federalists won this argument: Massachusetts and Virginia ratified while asking for amendments, and the first ten, the Bill of Rights, were ratified in 1791. The fire line is Madison's (Federalist 10), the 'one united people' Jay's (Federalist 2), and the warning about a vast republic Brutus's, from the middle of his first essay (October 1787)."
-    },
-    "why": "A bare name with four lines, three of them by men on one side. The stem now tells the complaint that Hamilton was answering and gives each of the others his own concern. Key and choices kept."
-   },
-   {
-    "round": "q40",
-    "from": "e9582b6bc7",
-    "was": {
-     "question": "New York had to decide in 1788 whether to accept the new plan of government drawn up in Philadelphia, and its newspapers were full of the quarrel. One loud complaint was that the plan held no list of the freedoms that no ruler might touch. Alexander Hamilton, a New York lawyer, was for the plan, and he answered that no such list was needed. The other three lines here are by James Madison, who wrote about groups that grab what they want at the cost of everyone else; by John Jay, who wanted the states to hold together; and by Brutus, the pen name of a writer who was against the plan. Which line is Hamilton's?",
-     "answer": "The Constitution is itself, in every rational sense ... a bill of rights.",
-     "choices": [
-      "Liberty is to faction what air is to fire, an aliment without which it instantly expires.",
-      "The Constitution is itself, in every rational sense ... a bill of rights.",
-      "Providence has been pleased to give this one connected country to one united people.",
-      "A free republic cannot succeed over a country of such immense extent ... as that of the whole United States."
-     ],
-     "context": "Hamilton wrote it in Federalist 84. The Constitution already promised trial by jury for crimes and forbade titles of nobility, he pointed out, and it gave the government no power to do the things that people feared: \"why declare that things shall not be done which there is no power to do?\" The Anti-Federalists won this argument all the same. Massachusetts and Virginia ratified while asking for amendments, and the first ten, the Bill of Rights, were ratified in 1791. The line about fire is Madison's, the \"one united people\" is Jay's, and the warning about so vast a country is Brutus's."
-    },
-    "why": "his reason; the stem tells the rest now"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A bare name with four lines, and three of the four men were on the same side. Say what Hamilton was answering: opponents said that the Constitution was dangerous because it had no bill of rights, and he wrote that none was needed. Better to ask what he meant by the line."
-  },
-  "check": {
-   "of": "1b18c1bfa4b0",
-   "round": "k15",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://avalon.law.yale.edu/18th_century/fed84.asp",
-    "https://teachingamericanhistory.org/document/brutus-i/"
+    "bankbuild/philosophy_refresh/units/the-federalist-if-men-were-angels/facts.md"
    ]
   }
  },
@@ -365,20 +293,98 @@
    "needs": "All four wrote against the Constitution in 1787-88 and the bare line could be any one's. Give what is his alone (New York essays that gave several numbers to the Supreme Court, under the name of a Roman who struck down a would-be king), or name Brutus and ask what he feared from judges whom nobody could remove."
   },
   "check": {
-   "of": "76ad0cadc13a",
-   "round": "k15",
+   "of": "fa2962c27945",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://teachingamericanhistory.org/document/brutus-xv/",
-    "https://en.wikipedia.org/wiki/List_of_pseudonyms_used_in_the_American_Constitutional_debates"
+    "https://www.constitution.org/1-Constitution/afp/brutus15.htm",
+    "bankbuild/philosophy_refresh/units/the-federalist-if-men-were-angels/facts.md"
+   ]
+  }
+ },
+ "9946e3570b": {
+  "first": {
+   "question": "Alexander Hamilton, James Madison, John Jay and the Anti-Federalist who signed himself Brutus all wrote for New York's newspapers while the Constitution was being debated. Which line did Hamilton write?",
+   "answer": "The Constitution is itself, in every rational sense ... a bill of rights.",
+   "choices": [
+    "Liberty is to faction what air is to fire, an aliment without which it instantly expires.",
+    "The Constitution is itself, in every rational sense ... a bill of rights.",
+    "Providence has been pleased to give this one connected country to one united people.",
+    "A free republic cannot succeed over a country of such immense extent ... as that of the whole United States."
    ],
-   "note": "Cato the Younger fought Caesar in the civil war, so \"struck at Caesar\" can be disputed.",
+   "context": "Hamilton wrote it in Federalist 84 (1788), arguing that a separate bill of rights was unnecessary, since the new government held no power to invade those rights, and even dangerous, since forbidding powers never granted might give rulers a pretext to claim them. The Anti-Federalists won this argument: Massachusetts and Virginia ratified while asking for amendments, and the first ten, the Bill of Rights, were ratified in 1791. The fire line is Madison's (Federalist 10), the 'one united people' Jay's (Federalist 2), and the warning about a vast republic Brutus's, from the middle of his first essay (October 1787)."
+  },
+  "first_hash": "0275020e93",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0275020e93",
+    "was": {
+     "question": "Alexander Hamilton, James Madison, John Jay and the Anti-Federalist who signed himself Brutus all wrote for New York's newspapers while the Constitution was being debated. Which line did Hamilton write?",
+     "answer": "The Constitution is itself, in every rational sense ... a bill of rights.",
+     "choices": [
+      "Liberty is to faction what air is to fire, an aliment without which it instantly expires.",
+      "The Constitution is itself, in every rational sense ... a bill of rights.",
+      "Providence has been pleased to give this one connected country to one united people.",
+      "A free republic cannot succeed over a country of such immense extent ... as that of the whole United States."
+     ],
+     "context": "Hamilton wrote it in Federalist 84 (1788), arguing that a separate bill of rights was unnecessary, since the new government held no power to invade those rights, and even dangerous, since forbidding powers never granted might give rulers a pretext to claim them. The Anti-Federalists won this argument: Massachusetts and Virginia ratified while asking for amendments, and the first ten, the Bill of Rights, were ratified in 1791. The fire line is Madison's (Federalist 10), the 'one united people' Jay's (Federalist 2), and the warning about a vast republic Brutus's, from the middle of his first essay (October 1787)."
+    },
+    "why": "A bare name with four lines, three of them by men on one side. The stem now tells the complaint that Hamilton was answering and gives each of the others his own concern. Key and choices kept."
+   },
+   {
+    "round": "q40",
+    "from": "e9582b6bc7",
+    "was": {
+     "question": "New York had to decide in 1788 whether to accept the new plan of government drawn up in Philadelphia, and its newspapers were full of the quarrel. One loud complaint was that the plan held no list of the freedoms that no ruler might touch. Alexander Hamilton, a New York lawyer, was for the plan, and he answered that no such list was needed. The other three lines here are by James Madison, who wrote about groups that grab what they want at the cost of everyone else; by John Jay, who wanted the states to hold together; and by Brutus, the pen name of a writer who was against the plan. Which line is Hamilton's?",
+     "answer": "The Constitution is itself, in every rational sense ... a bill of rights.",
+     "choices": [
+      "Liberty is to faction what air is to fire, an aliment without which it instantly expires.",
+      "The Constitution is itself, in every rational sense ... a bill of rights.",
+      "Providence has been pleased to give this one connected country to one united people.",
+      "A free republic cannot succeed over a country of such immense extent ... as that of the whole United States."
+     ],
+     "context": "Hamilton wrote it in Federalist 84. The Constitution already promised trial by jury for crimes and forbade titles of nobility, he pointed out, and it gave the government no power to do the things that people feared: \"why declare that things shall not be done which there is no power to do?\" The Anti-Federalists won this argument all the same. Massachusetts and Virginia ratified while asking for amendments, and the first ten, the Bill of Rights, were ratified in 1791. The line about fire is Madison's, the \"one united people\" is Jay's, and the warning about so vast a country is Brutus's."
+    },
+    "why": "his reason; the stem tells the rest now"
+   },
+   {
+    "round": "q44",
+    "from": "9946e3570b",
+    "was": {
+     "question": "New York had to decide in 1788 whether to accept the new plan of government drawn up in Philadelphia, and its newspapers were full of the quarrel. One loud complaint was that the plan held no list of the freedoms that no ruler might touch. Alexander Hamilton, a New York lawyer, was for the plan. It already promised that crimes would be tried by a jury, he pointed out, and it forbade titles of nobility. No other list was needed, he answered. The other three lines here are by James Madison, who wrote about groups that grab what they want at the cost of everyone else; by John Jay, who wanted the states to hold together; and by Brutus, the pen name of a writer who was against the plan. Which line is Hamilton's?",
+     "answer": "The Constitution is itself, in every rational sense ... a bill of rights.",
+     "choices": [
+      "Liberty is to faction what air is to fire, an aliment without which it instantly expires.",
+      "The Constitution is itself, in every rational sense ... a bill of rights.",
+      "Providence has been pleased to give this one connected country to one united people.",
+      "A free republic cannot succeed over a country of such immense extent ... as that of the whole United States."
+     ],
+     "context": "Hamilton wrote it in Federalist 84. A longer list would even be dangerous, he argued there, since the Constitution gave the government no power to do the things that people feared: \"why declare that things shall not be done which there is no power to do?\" The Anti-Federalists won this argument all the same. Massachusetts and Virginia ratified while asking for amendments, and the first ten, the Bill of Rights, were ratified in 1791. The line about fire is Madison's, the \"one united people\" is Jay's, and the warning about so vast a country is Brutus's."
+    },
+    "why": "why he called it dangerous"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare name with four lines, and three of the four men were on the same side. Say what Hamilton was answering: opponents said that the Constitution was dangerous because it had no bill of rights, and he wrote that none was needed. Better to ask what he meant by the line."
+  },
+  "check": {
+   "of": "71f188ae167a",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/fed84.asp",
+    "bankbuild/philosophy_refresh/units/the-federalist-if-men-were-angels/facts.md"
+   ],
+   "note": "The context says \"dangerous, since the Constitution gave ... no power\", which is the reason why the list was needless. The danger, in Federalist 84, is that forbidding a power never given would \"afford a colorable pretext to claim more than were granted\". The card has it right.",
    "fix": [
     [
-     "drove out a king or struck at Caesar",
-     "drove out a king or had a hand in killing Caesar",
-     "Cato did fight Caesar"
+     "A longer list would even be dangerous, he argued there, since the Constitution gave the government no power to do the things that people feared:",
+     "A longer list would even be dangerous, he argued there. The Constitution gave the government no power to do the things that people feared, and a list that forbade them would hint that it had such a power:",
+     "why he called it dangerous"
     ]
    ]
   }

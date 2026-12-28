@@ -63,5 +63,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b03"
+ },
+ "1ace2c41d9": {
+  "retell": "Three dinosaurs are named and I am asked which living animal is in the same group of backboned animals.",
+  "guessed": [
+   "That 'group of backboned animals' means reptiles, amphibians, birds, mammals or fish",
+   "What dinosaurs were like (nothing is told)"
+  ],
+  "could_be": [
+   "A crocodile or lizard (reptiles)",
+   "A bird",
+   "An elephant or rhinoceros, going by looks"
+  ],
+  "fits": {
+   "The salamander": "no, because it is an amphibian and dinosaurs were reptiles, which is schooling by grade 5",
+   "The armadillo": "no, because it is a mammal, for all its armor",
+   "The crocodile": "yes, because it is a reptile, as the dinosaurs were",
+   "The rhinoceros": "no, because it is a mammal, for all its horns"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b04"
  }
 }

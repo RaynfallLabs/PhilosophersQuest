@@ -180,87 +180,6 @@
    ]
   }
  },
- "8ea74eba05": {
-  "first": {
-   "question": "René Descartes was born in France about 400 years ago, but he did nearly all his writing in the Dutch Republic, today's Netherlands, where he lived for some twenty years, for a time in the city of Amsterdam. What did he say life among the Dutch gave him?",
-   "answer": "Quiet to think, as no one there took notice of him",
-   "choices": [
-    "Crowds of people to question in the marketplace",
-    "Quiet to think, as no one there took notice of him",
-    "A tower library, far from the noise of the town",
-    "Students from far and wide who came to hear him teach"
-   ],
-   "context": "In the Discourse on the Method (1637) Descartes wrote that among a great crowd busy with their own affairs he could live \"as solitary and as retired as in the midst of the most remote deserts,\" and there he wrote his great books. Socrates questioned people in the marketplace of Athens, Michel de Montaigne wrote his Essays in his tower library, and crowds of students came to hear Peter Abelard teach in Paris."
-  },
-  "first_hash": "b48c69f655",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b48c69f655",
-    "was": {
-     "question": "René Descartes was born in France about 400 years ago, but he did nearly all his writing in the Dutch Republic, today's Netherlands, where he lived for some twenty years, for a time in the city of Amsterdam. What did he say life among the Dutch gave him?",
-     "answer": "Quiet to think, as no one there took notice of him",
-     "choices": [
-      "Crowds of people to question in the marketplace",
-      "Quiet to think, as no one there took notice of him",
-      "A tower library, far from the noise of the town",
-      "Students from far and wide who came to hear him teach"
-     ],
-     "context": "In the Discourse on the Method (1637) Descartes wrote that among a great crowd busy with their own affairs he could live \"as solitary and as retired as in the midst of the most remote deserts,\" and there he wrote his great books. Socrates questioned people in the marketplace of Athens, Michel de Montaigne wrote his Essays in his tower library, and crowds of students came to hear Peter Abelard teach in Paris."
-    },
-    "why": "The stem did not say who he was, what he had left behind, or what Amsterdam was like. Now friends who broke in on his work rule out the crowds and the students, and the port city rules out the tower. Key and choices kept."
-   },
-   {
-    "round": "q43",
-    "from": "eee5e52cb2",
-    "was": {
-     "question": "René Descartes, a French philosopher of about 400 years ago, had friends in Paris who broke in on his work. So he moved to the Dutch Republic, today's Netherlands, and stayed for about twenty years. For a time he lived in Amsterdam, a great port full of merchants, and he walked in its crowds every day. Yet he said that life there gave him just what he could not find in Paris. What was it?",
-     "answer": "Quiet to think, as no one there took notice of him",
-     "choices": [
-      "Crowds of people to question in the marketplace",
-      "Quiet to think, as no one there took notice of him",
-      "A tower library, far from the noise of the town",
-      "Students from far and wide who came to hear him teach"
-     ],
-     "context": "Everyone in Amsterdam was so busy with his own trade, Descartes told a friend, that he could live there all his life and never be noticed. In the middle of that great crowd, he wrote, he was \"as solitary and as retired as in the midst of the most remote deserts.\" There he wrote his great books. Socrates questioned people in the marketplace of Athens, Michel de Montaigne wrote his Essays in his tower library, and crowds of students came to hear Peter Abelard teach in Paris."
-    },
-    "why": "he never compared the two; said of the whole country; not written in Amsterdam alone"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say who he was (a philosopher and mathematician) and what he had left behind: in Paris friends and visitors kept breaking in on his thinking. Say too that Amsterdam was a city of merchants busy with their own trade. Then the students and the crowds are ruled out by the scene and not by a guess."
-  },
-  "check": {
-   "of": "1aaa9117d524",
-   "round": "k15",
-   "verdict": "fail",
-   "why": "Two new faults of fact; the key stands. (1) The stem has Descartes say that Amsterdam gave him \"just what he could not find in Paris\". He never says so: his letter to Balzac (Amsterdam, 5 May 1631) sets the city against a house in the country, and names Paris only for the visitors whom Balzac has there. Told in our own voice it is true (Discourse III: he left \"all those places where interruption from any of my acquaintances was possible\"). (2) The context now puts the \"remote deserts\" and \"There he wrote his great books\" in Amsterdam. The deserts line (Discourse III) is about the whole country and names no city, and he wrote and finished his books in several towns (the Principles, for one, at Egmond). The words in fix put both right; the card already says it of the Dutch Republic.",
-   "sources": [
-    "https://fr.wikisource.org/wiki/%C5%92uvres_de_Descartes/%C3%89dition_Adam_et_Tannery/Correspondance/Lettre_XXXIII",
-    "https://www.gutenberg.org/files/59/59-h/59-h.htm",
-    "https://plato.stanford.edu/entries/descartes-works/",
-    "https://grokipedia.com/page/Ren%C3%A9_Descartes"
-   ],
-   "fix": [
-    [
-     "Yet he said that life there gave him just what he could not find in Paris.",
-     "Yet life there gave him just what he could not find in Paris.",
-     "he never compared the two"
-    ],
-    [
-     "In the middle of that great crowd, he wrote, he was",
-     "In a later book he wrote that among the busy crowds of the Dutch he had lived",
-     "said of the whole country"
-    ],
-    [
-     "There he wrote his great books.",
-     "He moved from town to town, and in those twenty years he wrote his great books.",
-     "not written in Amsterdam alone"
-    ]
-   ]
-  }
- },
  "1865f283e6": {
   "first": {
    "question": "René Descartes lived about 400 years ago, nearly 2,000 years after Aristotle, yet the schools of his day still taught philosophy from Aristotle's books. Descartes is often called the father of modern philosophy. What did he do to earn the name?",
@@ -313,25 +232,98 @@
    "needs": "By the stem alone, building on experiments is just as good a break with Aristotle. Say that he was a French thinker and mathematician who found that much of what he had been taught at school could be doubted, and wanted knowledge as certain as mathematics."
   },
   "check": {
-   "of": "f7b50fcce910",
-   "round": "k15",
+   "of": "f23aff4c142f",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/59/59-h/59-h.htm",
+    "bankbuild/philosophy_refresh/units/descartes-who-doubted-everything/facts.md"
+   ]
+  }
+ },
+ "9d776b4ca2": {
+  "first": {
+   "question": "René Descartes was born in France about 400 years ago, but he did nearly all his writing in the Dutch Republic, today's Netherlands, where he lived for some twenty years, for a time in the city of Amsterdam. What did he say life among the Dutch gave him?",
+   "answer": "Quiet to think, as no one there took notice of him",
+   "choices": [
+    "Crowds of people to question in the marketplace",
+    "Quiet to think, as no one there took notice of him",
+    "A tower library, far from the noise of the town",
+    "Students from far and wide who came to hear him teach"
+   ],
+   "context": "In the Discourse on the Method (1637) Descartes wrote that among a great crowd busy with their own affairs he could live \"as solitary and as retired as in the midst of the most remote deserts,\" and there he wrote his great books. Socrates questioned people in the marketplace of Athens, Michel de Montaigne wrote his Essays in his tower library, and crowds of students came to hear Peter Abelard teach in Paris."
+  },
+  "first_hash": "b48c69f655",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b48c69f655",
+    "was": {
+     "question": "René Descartes was born in France about 400 years ago, but he did nearly all his writing in the Dutch Republic, today's Netherlands, where he lived for some twenty years, for a time in the city of Amsterdam. What did he say life among the Dutch gave him?",
+     "answer": "Quiet to think, as no one there took notice of him",
+     "choices": [
+      "Crowds of people to question in the marketplace",
+      "Quiet to think, as no one there took notice of him",
+      "A tower library, far from the noise of the town",
+      "Students from far and wide who came to hear him teach"
+     ],
+     "context": "In the Discourse on the Method (1637) Descartes wrote that among a great crowd busy with their own affairs he could live \"as solitary and as retired as in the midst of the most remote deserts,\" and there he wrote his great books. Socrates questioned people in the marketplace of Athens, Michel de Montaigne wrote his Essays in his tower library, and crowds of students came to hear Peter Abelard teach in Paris."
+    },
+    "why": "The stem did not say who he was, what he had left behind, or what Amsterdam was like. Now friends who broke in on his work rule out the crowds and the students, and the port city rules out the tower. Key and choices kept."
+   },
+   {
+    "round": "q43",
+    "from": "eee5e52cb2",
+    "was": {
+     "question": "René Descartes, a French philosopher of about 400 years ago, had friends in Paris who broke in on his work. So he moved to the Dutch Republic, today's Netherlands, and stayed for about twenty years. For a time he lived in Amsterdam, a great port full of merchants, and he walked in its crowds every day. Yet he said that life there gave him just what he could not find in Paris. What was it?",
+     "answer": "Quiet to think, as no one there took notice of him",
+     "choices": [
+      "Crowds of people to question in the marketplace",
+      "Quiet to think, as no one there took notice of him",
+      "A tower library, far from the noise of the town",
+      "Students from far and wide who came to hear him teach"
+     ],
+     "context": "Everyone in Amsterdam was so busy with his own trade, Descartes told a friend, that he could live there all his life and never be noticed. In the middle of that great crowd, he wrote, he was \"as solitary and as retired as in the midst of the most remote deserts.\" There he wrote his great books. Socrates questioned people in the marketplace of Athens, Michel de Montaigne wrote his Essays in his tower library, and crowds of students came to hear Peter Abelard teach in Paris."
+    },
+    "why": "he never compared the two; said of the whole country; not written in Amsterdam alone"
+   },
+   {
+    "round": "q44",
+    "from": "8ea74eba05",
+    "was": {
+     "question": "René Descartes, a French philosopher of about 400 years ago, had friends in Paris who broke in on his work. So he moved to the Dutch Republic, today's Netherlands, and stayed for about twenty years. For a time he lived in Amsterdam, a great port full of merchants, and he walked in its crowds every day. Yet life there gave him just what he could not find in Paris. What was it?",
+     "answer": "Quiet to think, as no one there took notice of him",
+     "choices": [
+      "Crowds of people to question in the marketplace",
+      "Quiet to think, as no one there took notice of him",
+      "A tower library, far from the noise of the town",
+      "Students from far and wide who came to hear him teach"
+     ],
+     "context": "Everyone in Amsterdam was so busy with his own trade, Descartes told a friend, that he could live there all his life and never be noticed. In a later book he wrote that among the busy crowds of the Dutch he had lived \"as solitary and as retired as in the midst of the most remote deserts.\" He moved from town to town, and in those twenty years he wrote his great books. Socrates questioned people in the marketplace of Athens, Michel de Montaigne wrote his Essays in his tower library, and crowds of students came to hear Peter Abelard teach in Paris."
+    },
+    "why": "'there' only in the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who he was (a philosopher and mathematician) and what he had left behind: in Paris friends and visitors kept breaking in on his thinking. Say too that Amsterdam was a city of merchants busy with their own trade. Then the students and the crowds are ruled out by the scene and not by a guess."
+  },
+  "check": {
+   "of": "ce38c1269f75",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.gutenberg.org/files/59/59-h/59-h.htm",
     "bankbuild/philosophy_refresh/units/descartes-who-doubted-everything/facts.md"
    ],
-   "note": "That philosophers settled nothing is Descartes's own complaint (\"there is not a single matter within its sphere which is not still in dispute\", Discourse I), and the stem tells it as plain fact. In the context, \"how rulers really live\" sounds like their private lives; the choice says \"act\".",
+   "note": "\"there\" stands in the stem's last lines and in the key, and in no wrong choice.",
    "fix": [
     [
-     "yet philosophers still argued about everything and settled nothing. Descartes wanted truths",
-     "yet Descartes found that philosophers still argued about everything and settled nothing. He wanted truths",
-     "his complaint, not plain fact"
-    ],
-    [
-     "wrote of how rulers really live.",
-     "wrote of how rulers really act.",
-     "same word as the choice"
+     "Yet life there gave him just what",
+     "Yet life in that city gave him just what",
+     "'there' only in the key"
     ]
    ]
   }

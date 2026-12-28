@@ -189,20 +189,12 @@
    "needs": "A bare name and four fine lines about books. Say who he was, an English lawyer and statesman, and what he advised: that not every book deserves the same care. Or give the line and ask what he meant by books that are to be chewed and digested."
   },
   "check": {
-   "of": "c8f492b70dc0",
-   "round": "k15",
+   "of": "540af426e437",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.gutenberg.org/files/575/575-h/575-h.htm"
-   ],
-   "note": "The context says that Bacon explained the line himself, and then adds a gloss of the writer's own to his explanation.",
-   "fix": [
-    [
-     ", \"with diligence and attention,\" until they become part of the reader's own thinking.",
-     ", \"with diligence and attention.\"",
-     "That gloss is not Bacon's"
-    ]
+    "bankbuild/philosophy_refresh/units/francis-bacon-knowledge-is-power/facts.md"
    ]
   }
  },
@@ -258,20 +250,12 @@
    "needs": "Say what the new way was and what it was for: to learn nature's rules by patient observation and trial, so that people could put them to use. Now only the word 'aim' leads to the line, and the line itself stays a riddle."
   },
   "check": {
-   "of": "390166b8e864",
-   "round": "k15",
+   "of": "86963a3787d0",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikisource.org/wiki/Novum_Organum/Book_I_(Spedding)"
-   ],
-   "note": "The miller could be read as Bacon's own example.",
-   "fix": [
-    [
-     "A miller cannot order water to run uphill.",
-     "A water mill, though it is not Bacon's own example, shows the point. The miller cannot order water to run uphill.",
-     "Illustration is not Bacon's"
-    ]
+    "bankbuild/philosophy_refresh/units/francis-bacon-knowledge-is-power/facts.md"
    ]
   }
  },
@@ -327,20 +311,12 @@
    "needs": "The other way, which he was against: to fly at once from a few facts to the grandest rules and argue down from them, as the schools had done since Aristotle. Say that he was an English statesman who wanted a new science. Doubting everything and reading nature by mathematics are not ruled out by what is told."
   },
   "check": {
-   "of": "733f0c180d53",
-   "round": "k15",
+   "of": "e0535cdc1665",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikisource.org/wiki/Novum_Organum/Book_I_(Spedding)"
-   ],
-   "note": "I.19 says only \"And this way is now in fashion\"; it does not name the universities.",
-   "fix": [
-    [
-     "the one that the universities used",
-     "the one then in fashion",
-     "Bacon: \"now in fashion\""
-    ]
+    "bankbuild/philosophy_refresh/units/francis-bacon-knowledge-is-power/facts.md"
    ]
   }
  },
@@ -396,25 +372,12 @@
    "needs": "Say that the Pillars were for the Greeks and Romans the edge of the known sea, and that the Novum Organum offers a new way of finding out about nature by experiment, in place of the old books. Without that the ancients in the answer come from nowhere."
   },
   "check": {
-   "of": "f3985795e914",
-   "round": "k15",
-   "verdict": "fail",
-   "why": "Two slips in the new stem. (1) Drake did not go \"out past\" the Pillars: he sailed from Plymouth in England, already on the ocean side of them, down the Atlantic. The stem makes a reader see him leaving the Mediterranean. (2) \"For them the known world ended there\" is told flat of the Greeks and Romans, but the Romans ruled Spain's Atlantic coast and Britain; it was the edge of the world in their old tales. The words in fix put both right.",
+   "of": "d943171a5a84",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Francis_Drake",
-    "https://en.wikipedia.org/wiki/Plus_ultra_(motto)"
-   ],
-   "fix": [
-    [
-     "and for them the known world ended there",
-     "and in their old tales the known world ended there",
-     "Romans knew lands beyond it"
-    ],
-    [
-     "when Francis Drake went out past them and all the way round the globe",
-     "when Francis Drake went far beyond them, all the way round the globe",
-     "Drake set out from Plymouth"
-    ]
+    "bankbuild/philosophy_refresh/units/francis-bacon-knowledge-is-power/facts.md"
    ]
   }
  }

@@ -134,75 +134,6 @@
    ]
   }
  },
- "394f2857a4": {
-  "first": {
-   "question": "Aristotle's Sophistical Refutations, written in the 300s BC, sorts thirteen kinds of fallacy into two groups, one of six and one of seven. Equivocation falls in the group of six; begging the question and the complex question fall in the group of seven. What divides the two groups?",
-   "answer": "Whether the trick lies in the words or outside them",
-   "choices": [
-    "Whether the trick lies in the words or outside them",
-    "Whether the speaker means to deceive or is fooled himself",
-    "Whether the conclusion turns out to be true or false",
-    "Whether the trick attacks the speaker or his argument"
-   ],
-   "context": "Aristotle wrote that some refutations 'depend on the language used, while some are independent of language': the six in the words are equivocation, amphiboly, combination, division, accent and form of expression, and the seven outside them include begging the question, false cause and 'the making of more than one question into one'. His grouping says nothing of the speaker's honesty, and a fallacy can even end in a true conclusion."
-  },
-  "first_hash": "6d02680773",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "6d02680773",
-    "was": {
-     "question": "Aristotle's Sophistical Refutations, written in the 300s BC, sorts thirteen kinds of fallacy into two groups, one of six and one of seven. Equivocation falls in the group of six; begging the question and the complex question fall in the group of seven. What divides the two groups?",
-     "answer": "Whether the trick lies in the words or outside them",
-     "choices": [
-      "Whether the trick lies in the words or outside them",
-      "Whether the speaker means to deceive or is fooled himself",
-      "Whether the conclusion turns out to be true or false",
-      "Whether the trick attacks the speaker or his argument"
-     ],
-     "context": "Aristotle wrote that some refutations 'depend on the language used, while some are independent of language': the six in the words are equivocation, amphiboly, combination, division, accent and form of expression, and the seven outside them include begging the question, false cause and 'the making of more than one question into one'. His grouping says nothing of the speaker's honesty, and a fallacy can even end in a true conclusion."
-    },
-    "why": "The stem used three names as if the reader knew them: each is now shown or told in plain words, so the division can be worked out. The dead choice about attacking the speaker is changed."
-   },
-   {
-    "round": "q40",
-    "from": "4730a8c7ec",
-    "was": {
-     "question": "Aristotle, a Greek philosopher of the 300s BC, wrote a book about arguments that look sound and are not. In it, the Sophistical Refutations, he sorted thirteen kinds of fallacy into two groups. In the first he put equivocation, as when a man argues that whatever runs has feet, that a river runs, and so that a river has feet. He also put there lines that can be read in two ways. In the second he put begging the question, which takes for granted the very thing that was to be proved. The complex question, which slips in two questions as if they were one, went there as well. What divides the two groups?",
-     "answer": "Whether the trick lies in the words or outside them",
-     "choices": [
-      "Whether the trick lies in the words or outside them",
-      "Whether the speaker means to deceive or is fooled himself",
-      "Whether the conclusion turns out to be true or false",
-      "Whether the trick needs one sentence or several"
-     ],
-     "context": "Some refutations, Aristotle wrote, \"depend on the language used, while some are independent of language.\" The argument about the river works only because \"runs\" has two meanings: say \"flows\" instead, and the trick is gone. To take for granted what was to be proved is a fault whatever words are used. The first group has six kinds and the second seven, false cause among them. Aristotle's grouping says nothing of the speaker's honesty, and a fallacy can even end in a true conclusion."
-    },
-    "why": "Example is not Aristotle's; a worked example for the second group"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say in a few words what each named fallacy is: equivocation uses one word in two meanings, begging the question takes for granted the thing to be proved, and a complex question packs two questions into one. The answer can be worked out from those, but the stem uses the names as if I knew them."
-  },
-  "check": {
-   "of": "8b963f7fd1f2",
-   "round": "k15",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "http://classics.mit.edu/Aristotle/sophist_refut.1.1.html"
-   ],
-   "note": "The river with feet stands beside \"he put\" in the stem and could be taken for Aristotle's example; it is not among those in his chapter 4.",
-   "fix": [
-    [
-     "The argument about the river works only because",
-     "The argument about the river, which is not Aristotle's own example, works only because",
-     "Example is not Aristotle's"
-    ]
-   ]
-  }
- },
  "3ab28be975": {
   "first": {
    "question": "John Locke described four kinds of argument in his Essay Concerning Human Understanding (1690). Of one of them he wrote, 'This is already known under the name of argumentum ad hominem.' What did that name mean to Locke?",
@@ -255,11 +186,12 @@
    "needs": "Attacking a man's character is what the name means now, and the stem gives no warning that Locke meant another thing. Say that the Latin means 'to the man', that today it is the name for an insult in place of a reason, and that Locke used it otherwise. Say too who Locke was."
   },
   "check": {
-   "of": "09a4534a2ce5",
-   "round": "k15",
+   "of": "0bb8ce78143b",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
+    "https://en.wikisource.org/wiki/An_Essay_Concerning_Human_Understanding/Book_IV/Chapter_XVII",
     "https://plato.stanford.edu/entries/fallacies/"
    ]
   }
@@ -316,18 +248,101 @@
    "needs": "The stem spends itself on the prison and never says what a fallacy is. Say that Bentham was an English philosopher who wanted laws judged by the happiness they bring, that a fallacy is a bad argument that sounds good, and that the ones in his book were heard whenever anyone proposed a reform."
   },
   "check": {
-   "of": "e76d8a680277",
-   "round": "k15",
+   "of": "c53b92f36004",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://archive.org/stream/bookoffallaciesf00bent/bookoffallaciesf00bent_djvu.txt"
+    "https://plato.stanford.edu/entries/fallacies/"
+   ]
+  }
+ },
+ "16e9398669": {
+  "first": {
+   "question": "Aristotle's Sophistical Refutations, written in the 300s BC, sorts thirteen kinds of fallacy into two groups, one of six and one of seven. Equivocation falls in the group of six; begging the question and the complex question fall in the group of seven. What divides the two groups?",
+   "answer": "Whether the trick lies in the words or outside them",
+   "choices": [
+    "Whether the trick lies in the words or outside them",
+    "Whether the speaker means to deceive or is fooled himself",
+    "Whether the conclusion turns out to be true or false",
+    "Whether the trick attacks the speaker or his argument"
    ],
+   "context": "Aristotle wrote that some refutations 'depend on the language used, while some are independent of language': the six in the words are equivocation, amphiboly, combination, division, accent and form of expression, and the seven outside them include begging the question, false cause and 'the making of more than one question into one'. His grouping says nothing of the speaker's honesty, and a fallacy can even end in a true conclusion."
+  },
+  "first_hash": "6d02680773",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6d02680773",
+    "was": {
+     "question": "Aristotle's Sophistical Refutations, written in the 300s BC, sorts thirteen kinds of fallacy into two groups, one of six and one of seven. Equivocation falls in the group of six; begging the question and the complex question fall in the group of seven. What divides the two groups?",
+     "answer": "Whether the trick lies in the words or outside them",
+     "choices": [
+      "Whether the trick lies in the words or outside them",
+      "Whether the speaker means to deceive or is fooled himself",
+      "Whether the conclusion turns out to be true or false",
+      "Whether the trick attacks the speaker or his argument"
+     ],
+     "context": "Aristotle wrote that some refutations 'depend on the language used, while some are independent of language': the six in the words are equivocation, amphiboly, combination, division, accent and form of expression, and the seven outside them include begging the question, false cause and 'the making of more than one question into one'. His grouping says nothing of the speaker's honesty, and a fallacy can even end in a true conclusion."
+    },
+    "why": "The stem used three names as if the reader knew them: each is now shown or told in plain words, so the division can be worked out. The dead choice about attacking the speaker is changed."
+   },
+   {
+    "round": "q40",
+    "from": "4730a8c7ec",
+    "was": {
+     "question": "Aristotle, a Greek philosopher of the 300s BC, wrote a book about arguments that look sound and are not. In it, the Sophistical Refutations, he sorted thirteen kinds of fallacy into two groups. In the first he put equivocation, as when a man argues that whatever runs has feet, that a river runs, and so that a river has feet. He also put there lines that can be read in two ways. In the second he put begging the question, which takes for granted the very thing that was to be proved. The complex question, which slips in two questions as if they were one, went there as well. What divides the two groups?",
+     "answer": "Whether the trick lies in the words or outside them",
+     "choices": [
+      "Whether the trick lies in the words or outside them",
+      "Whether the speaker means to deceive or is fooled himself",
+      "Whether the conclusion turns out to be true or false",
+      "Whether the trick needs one sentence or several"
+     ],
+     "context": "Some refutations, Aristotle wrote, \"depend on the language used, while some are independent of language.\" The argument about the river works only because \"runs\" has two meanings: say \"flows\" instead, and the trick is gone. To take for granted what was to be proved is a fault whatever words are used. The first group has six kinds and the second seven, false cause among them. Aristotle's grouping says nothing of the speaker's honesty, and a fallacy can even end in a true conclusion."
+    },
+    "why": "Example is not Aristotle's; a worked example for the second group"
+   },
+   {
+    "round": "q44",
+    "from": "394f2857a4",
+    "was": {
+     "question": "Aristotle, a Greek philosopher of the 300s BC, wrote a book about arguments that look sound and are not. In it, the Sophistical Refutations, he sorted thirteen kinds of fallacy into two groups. In the first he put equivocation, as when a man argues that whatever runs has feet, that a river runs, and so that a river has feet. He also put there lines that can be read in two ways. In the second he put begging the question, which takes for granted the very thing that was to be proved, as when a man argues that he never lies because he always tells the truth. What divides the two groups?",
+     "answer": "Whether the trick lies in the words or outside them",
+     "choices": [
+      "Whether the trick lies in the words or outside them",
+      "Whether the speaker means to deceive or is fooled himself",
+      "Whether the conclusion turns out to be true or false",
+      "Whether the trick needs one sentence or several"
+     ],
+     "context": "Some refutations, Aristotle wrote, \"depend on the language used, while some are independent of language.\" The argument about the river, which is not Aristotle's own example, works only because \"runs\" has two meanings: say \"flows\" instead, and the trick is gone. To take for granted what was to be proved is a fault whatever words are used. The first group has six kinds and the second seven, false cause among them. Aristotle's grouping says nothing of the speaker's honesty, and a fallacy can even end in a true conclusion."
+    },
+    "why": "'lies' only in the key; neither example is his"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say in a few words what each named fallacy is: equivocation uses one word in two meanings, begging the question takes for granted the thing to be proved, and a complex question packs two questions into one. The answer can be worked out from those, but the stem uses the names as if I knew them."
+  },
+  "check": {
+   "of": "795ec12e49d5",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/fallacies/"
+   ],
+   "note": "The new example brings \"lies\" into the stem, and the key alone has \"lies\" (in the other sense). And the context says that the river is not Aristotle's example, but the second example is not his either.",
    "fix": [
     [
-     "A friend put the book together from his unfinished papers in 1824, and it was meant",
-     "A friend put the book together from his unfinished papers, and it was printed in 1824. It was meant",
-     "1824 is the printing date"
+     "as when a man argues that he never lies because he always tells the truth.",
+     "as when a man argues that he is honest because he always tells the truth.",
+     "'lies' only in the key"
+    ],
+    [
+     "The argument about the river, which is not Aristotle's own example, works only because",
+     "Neither example here is Aristotle's own. The argument about the river works only because",
+     "neither example is his"
     ]
    ]
   }

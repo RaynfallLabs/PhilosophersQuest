@@ -367,29 +367,18 @@
    "needs": "Place him and his neighbours: a French writer of the 1500s, when most Europeans called the people of the New World savages, while Frenchmen were burning and torturing one another over religion."
   },
   "check": {
-   "of": "c5c34c88ad4f",
-   "round": "k15",
-   "verdict": "fail",
-   "why": "The stem says that Montaigne \"talked with three of the Tupinamba\". Three men came to Rouen, but he writes \"I talked to one of them a great while together\", through a poor interpreter (Of Cannibals). The context also says that Vitoria laid the seeming dullness of the Indians \"only\" to a bad upbringing; his words are \"for the most part\". The words in fix put both right.",
+   "of": "c98b0e6b63bc",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_XXX",
-    "https://www.constitution.org/victoria/victoria_4.htm"
-   ],
-   "fix": [
-    [
-     "Montaigne talked with three of the Tupinamba when they came to the French city of Rouen.",
-     "Three of the Tupinamba came to the French city of Rouen, and Montaigne had a long talk with one of them.",
-     "He talked with only one"
-    ],
-    [
-     "seemed dull only because of a bad upbringing",
-     "seemed dull mostly because of a bad upbringing",
-     "Vitoria: \"for the most part\""
-    ]
+    "https://teachingamericanhistory.org/document/de-indis/",
+    "https://www.gutenberg.org/cache/epub/3586/pg3586-images.html",
+    "bankbuild/philosophy_refresh/units/montaigne-what-do-i-know/facts.md"
    ]
   }
  },
- "4c502664b3": {
+ "46a16a8a0b": {
   "first": {
    "question": "Michel de Montaigne's father gave him a German tutor who spoke to him only in Latin, and the household did the same, so that the boy was past six before he understood any French. How did this upbringing show in the Essays he wrote as a man?",
    "answer": "He filled them with lines quoted from the Roman poets and thinkers",
@@ -434,6 +423,22 @@
      "context": "The Essays carry more than a thousand quotations from the classics, many of them from Seneca, Cicero and Lucretius. The Romans had been his company since he was small: his first taste for books, he said, came from the fables of Ovid's Metamorphoses, a Latin poem. He chose all the same to write in French, so that more people could read him, and he let the Romans speak in his pages in their own words. Cicero, a Roman statesman, did set out his philosophy as talks between friends."
     },
     "why": "Montaigne himself denies that motive"
+   },
+   {
+    "round": "q45",
+    "from": "4c502664b3",
+    "was": {
+     "question": "Michel de Montaigne was the son of a French nobleman in the 1500s. His father gave him a German tutor who spoke to him only in Latin, the language of ancient Rome, and everyone else in the house had to do the same. The boy learned it with no rules, no whipping and no tears, and he was past six before he understood any French. As a man he wrote his Essays in French and in his own voice, about the life around him. How did this upbringing show in them?",
+     "answer": "He filled them with lines quoted from the Roman poets and thinkers",
+     "choices": [
+      "He left the Romans out of them, for he had come to hate their language",
+      "He filled them with lines quoted from the Roman poets and thinkers",
+      "He set them in ancient Rome, among its generals and its emperors",
+      "He wrote them as talks between friends, as Cicero had written his books"
+     ],
+     "context": "The Essays carry more than a thousand quotations from the classics, many of them from Seneca, Cicero and Lucretius. The Romans had been his company since he was small: his first taste for books, he said, came from the fables of Ovid's Metamorphoses, a Latin poem. He chose all the same to write in French, the language of his own day, and he let the Romans speak in his pages in their own words. Cicero, a Roman statesman, did set out his philosophy as talks between friends."
+    },
+    "why": "shuts out the talks between friends"
    }
   ],
   "first_reading": {
@@ -441,20 +446,13 @@
    "needs": "Say who he was (a French nobleman of the 1500s who wrote about himself) and that he wrote the Essays in French, the language of his neighbours. Without that, 'He wrote them in Latin' is the most natural answer for a boy whose first language was Latin."
   },
   "check": {
-   "of": "38fe849e2496",
-   "round": "k15",
-   "verdict": "fail",
-   "why": "The context gives a new motive that Montaigne himself denies: that he wrote in French \"so that more people could read him\". In \"Of Vanity\" (III.9) he says \"I write my book for few men and for few years. Had it been matter of duration, I should have put it into firmer language.\" Drop the motive; the words in fix do it. Stem, key and choices are right.",
+   "of": "89cba7ab1448",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_III/Chapter_IX",
-    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_XXV"
-   ],
-   "fix": [
-    [
-     "to write in French, so that more people could read him, and he let",
-     "to write in French, the language of his own day, and he let",
-     "Montaigne himself denies that motive"
-    ]
+    "https://www.gutenberg.org/cache/epub/3586/pg3586-images.html",
+    "bankbuild/philosophy_refresh/units/montaigne-what-do-i-know/facts.md"
    ]
   }
  }

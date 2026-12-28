@@ -325,26 +325,12 @@
    "needs": "What Locke held, since the story is aimed at it: that a man is the same person as someone in the past just so far as he remembers doing what that person did. The choices speak of 'the memory test' and the stem never does; without it 'memory cannot be trusted' and 'should not be punished' both fit."
   },
   "check": {
-   "of": "f2c44c54acc3",
-   "round": "k15",
+   "of": "d639e9033248",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://plato.stanford.edu/entries/locke-personal-identity/",
     "bankbuild/philosophy_refresh/units/who-am-i-over-time/facts.md"
-   ],
-   "note": "Reid takes the pairs in the order boy and officer, officer and general, general and boy (Essays III.6); the stem tells another order. And \"boy\" and \"flogged\" stand in the stem and in the key but in no wrong choice; the new wrong choice carries them too, and is false because the general does remember taking the flag.",
-   "fix": [
-    [
-     "Reid applied the rule to the general and the officer, then to the officer and the boy, and last to the general and the boy.",
-     "Reid applied the rule to the boy and the officer, then to the officer and the general, and last to the general and the boy.",
-     "Reid's own order"
-    ],
-    [
-     "The general is two persons, who live side by side in one body",
-     "The general is neither the officer nor the boy who was flogged",
-     "'boy', 'flogged' only in key"
-    ]
    ]
   }
  },
@@ -416,23 +402,12 @@
    "needs": "Say what Hume's book claimed (that when he looked inside he found only passing perceptions and no lasting self) and that Reid set out to answer him. As it stands, 'set thinking by that book' reads as if Reid followed Hume, and the choice with Hume's own view fits."
   },
   "check": {
-   "of": "e5f9e2115dc3",
-   "round": "k15",
+   "of": "9b901fd56c11",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://archive.org/stream/inquiryintohuman00reiduoft/inquiryintohuman00reiduoft_djvu.txt",
-    "https://www.gutenberg.org/cache/epub/10616/pg10616.html",
-    "https://plato.stanford.edu/entries/reid/",
-    "https://archive.org/stream/essaysonintellec00reiduoft/essaysonintellec00reiduoft_djvu.txt"
-   ],
-   "note": "Locke did teach it, with one word more: the mind \"hath no other immediate object but its own ideas\" (Essay IV.1.1). He held that things outside us cause those ideas, so \"directly\" makes the sentence exact.",
-   "fix": [
-    [
-     "the mind has nothing before it but its own ideas",
-     "the mind has nothing directly before it but its own ideas",
-     "Locke: 'no other immediate object'"
-    ]
+    "bankbuild/philosophy_refresh/units/who-am-i-over-time/facts.md"
    ]
   }
  }

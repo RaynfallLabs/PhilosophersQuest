@@ -133,5 +133,49 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r20_b01"
+ },
+ "167403355d": {
+  "retell": "Locke says you are the same person as far back as you can remember; Reid tests this with a boy who becomes an officer who becomes a general, where each remembers the stage before but the general has forgotten the boy. I am asked what Reid says follows.",
+  "guessed": [
+   "That being the same person passes along a chain (if A is B and B is C then A is C), which is the hinge and is only hinted at by the order of the steps"
+  ],
+  "could_be": [
+   "The general both is and is not the same person as the boy",
+   "The general is not the same person as the boy",
+   "The general is the same person as the boy, so memory is not what matters",
+   "Locke's rule contradicts itself"
+  ],
+  "fits": {
+   "The general is a new person each day, with no lasting self": "no, because by the rule he is the same as the officer whose deed he remembers",
+   "The general is the boy who was flogged, and he is not that boy": "yes, because boy is officer and officer is general, so general is boy, and yet he has forgotten the flogging, so he is not",
+   "The general is neither the officer nor the boy who was flogged": "no, because he remembers taking the flag, so he is the officer",
+   "The general is too old to trust what he remembers of his youth": "no, because the rule is about who he is and not about how good a memory is"
+  },
+  "left_asking": "none; that he both is and is not the boy is the trouble with the rule, and the three pairs in the stem lead there",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r22_b01"
+ },
+ "33b935bd73": {
+  "retell": "Reid found that Hume, starting from Locke's idea that the mind sees only its own ideas, had argued away the lasting self; Reid questioned the starting point. He was sure we stay the same person, but offered no proof. I am asked why.",
+  "guessed": [
+   "What Reid thought about beliefs that need no proof: the stem does not say he had a view of first principles or common sense, that is the thing asked"
+  ],
+  "could_be": [
+   "It is one of the plain first truths that everyone relies on, and proofs must start from something",
+   "He could not find one",
+   "Nothing he could use as proof would be more certain than the thing itself",
+   "He took it on faith from God"
+  ],
+  "fits": {
+   "It is a thing to be doubted until someone can prove it": "no, because the stem says that he was sure of it",
+   "It is a first principle of common sense, known at once": "yes, because he was sure of it and needed no proof",
+   "It is a habit of the imagination, as Hume had argued": "no, because he set out to answer Hume",
+   "It is a truth that John Locke had already fully proved": "no, because it was Locke's teaching that he turned back to question"
+  },
+  "left_asking": "none; a thing known at once needs no proof",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r22_b01"
  }
 }

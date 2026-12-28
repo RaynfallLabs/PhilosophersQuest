@@ -189,21 +189,13 @@
    "needs": "Place Montesquieu (a French judge and thinker, 1748), say why a republic needs more (those who make the laws must also bear them), and why he had to explain: readers thought that he meant moral or Christian goodness. The stem speaks only of 'honesty', which points to the wrong virtue."
   },
   "check": {
-   "of": "b88740eec3d0",
-   "round": "k15",
+   "of": "8323eda2c700",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.constitution.org/2-Authors/cm/sol_03.htm",
-    "https://www.constitution.org/2-Authors/cm/sol_05.htm"
-   ],
-   "note": "III.3 gives two forces: \"The force of laws in one, and the prince's arm in the other\". Bare \"force\" makes a monarchy sound like a despotism.",
-   "fix": [
-    [
-     "Under a king or a despot, he wrote, force can hold the state together, and no great honesty is needed.",
-     "Under a king or a despot, he wrote, the force of the laws or the ruler's own arm can hold the state together, and no great honesty is needed.",
-     "Under a king, laws do it"
-    ]
+    "bankbuild/philosophy_refresh/units/montesquieu-the-spirit-of-the-laws/facts.md"
    ]
   }
  },
@@ -259,21 +251,12 @@
    "needs": "Say who he was (a French judge and noble of the 1700s) and that the book asks why laws that suit one nation do not suit another, from hot lands to cold and from traders to farmers. As told, 'the will of the whole people' is what most readers would take the spirit of a nation's laws to be."
   },
   "check": {
-   "of": "8cbc9f0f0812",
-   "round": "k15",
+   "of": "338bc25ba5a9",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_I",
-    "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Volume_I/Preface"
-   ],
-   "note": "A second question in the middle of the stem can be taken for the one to answer.",
-   "fix": [
-    [
-     "Why do the laws of one nation hardly ever suit another? It was not mere whim that made them differ, he decided.",
-     "The laws of one nation hardly ever suit another, he wrote, and it was not mere whim that made them differ.",
-     "One question, at the end"
-    ]
+    "bankbuild/philosophy_refresh/units/montesquieu-the-spirit-of-the-laws/facts.md"
    ]
   }
  },
@@ -329,26 +312,12 @@
    "needs": "Tell the occasion: crowds stared at Rica in his Persian robes, he put on French clothes and nobody looked at him, and then someone said that he was a Persian. Without that, plain ignorance of where Persia lay, or scorn for his dress, fits the cry as well."
   },
   "check": {
-   "of": "c26c4e175fbf",
-   "round": "k15",
+   "of": "e04227ed67e0",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikisource.org/wiki/Persian_Letters/Letter_30",
-    "https://en.wikipedia.org/wiki/Persian_Letters"
-   ],
-   "note": "Usbek and Rica write 113 of the 150 letters of 1721; wives, servants and friends write the rest.",
-   "fix": [
-    [
-     "It is made up of letters by two travelers from Persia. One of them, Rica,",
-     "It is told in letters, most of them by two travelers from Persia. One of the two, Rica,",
-     "Others write letters in it too"
-    ],
-    [
-     "Then he put on French clothes",
-     "Then he put on European clothes",
-     "Letter 30: \"a European one\""
-    ]
+    "bankbuild/philosophy_refresh/units/montesquieu-the-spirit-of-the-laws/facts.md"
    ]
   }
  },
@@ -404,22 +373,12 @@
    "needs": "Say what the book is (a comparison of how many nations are governed and why their laws differ) and that he wanted to see those governments for himself. As it stands a law librarian, an embassy secretary or a law lecturer could each have fed a book on laws. Better: ask what he admired in England when he got there."
   },
   "check": {
-   "of": "1fada46d4a84",
-   "round": "k15",
+   "of": "efc3a33f07b9",
+   "round": "k16",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.constitution.org/2-Authors/cm/sol_11.htm",
-    "https://en.wikipedia.org/wiki/Montesquieu",
-    "https://grokipedia.com/page/Montesquieu"
-   ],
-   "note": "Wikipedia gives boredom, Grokipedia debts; SEP gives no reason. The stem rightly makes no claim that the tour changed his mind about republics.",
-   "fix": [
-    [
-     "The work bored him, so he sold the post",
-     "The work bored him and he had debts to pay, so he sold the post",
-     "Sources give debts as well"
-    ]
+    "bankbuild/philosophy_refresh/units/montesquieu-the-spirit-of-the-laws/facts.md"
    ]
   }
  },
@@ -475,19 +434,13 @@
    "needs": "Say what Montesquieu held and how the others answered: in The Spirit of the Laws (1748) he gave climate more power over people than other writers would allow, and Voltaire and Hume pushed back. Even then the 'liberty not being a fruit of all climates' line says just what Montesquieu taught, so it needs replacing, or the question should be what he claimed."
   },
   "check": {
-   "of": "67872ce75637",
-   "round": "k15",
-   "verdict": "fail",
-   "why": "The context misreports the sheep's tongue (XIV.2). The experiment was not about vigor: it was to show that people in cold lands FEEL less keenly, since the bumps on the frozen half shrank and drew in. And he saw them shrink with the naked eye, not under a microscope. Stem, key and choices are right; the words in fix mend the context.",
+   "of": "7bb76794af54",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_XIV"
-   ],
-   "fix": [
-    [
-     "Cold air makes them more vigorous, he had argued, and he had tried to show how by freezing half a sheep's tongue and watching it shrink under a microscope.",
-     "Cold air makes them more vigorous, he had argued, but it also dulls their senses. He froze half a sheep's tongue, saw the tiny bumps on it shrink, and took this as a sign that people in cold lands feel less keenly.",
-     "Experiment showed feeling, not vigor"
-    ]
+    "https://www.constitution.org/2-Authors/cm/sol_14.htm",
+    "bankbuild/philosophy_refresh/units/montesquieu-the-spirit-of-the-laws/facts.md"
    ]
   }
  }

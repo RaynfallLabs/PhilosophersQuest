@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "'His book on human understanding' sends a reader to Locke, whose great book has that very name. Place the man: he wrote in the middle of the 1700s, about sixty years after Locke, and was known as a doubter who aimed at books of theology and metaphysics."
+  },
+  "check": {
+   "of": "da5682414bdc",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/e/12",
+    "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
+   ]
   }
  },
  "f4ace76447": {
@@ -69,6 +79,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Four bare names and four lines on one subject. Say who Hume was (a Scottish doubter of the 1700s) and the occasion: he was asking how far to trust people who say they have seen a miracle."
+  },
+  "check": {
+   "of": "0dc83df93aaf",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/e/10",
+    "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
+   ]
   }
  },
  "bd8bfb95db": {
@@ -105,6 +125,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what Hume had suggested (that we never see a cause at work, only one thing following another, so that science seems to rest on habit) and that the writer was a professor in Prussia who then set out to show what the mind itself brings to knowledge. Reid too was stirred by Hume, so the reader needs that to tell them apart. Put 'dogmatic slumber' in plain words."
+  },
+  "check": {
+   "of": "7048dce61175",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/52821/52821-h/52821-h.htm",
+    "https://plato.stanford.edu/entries/kant-hume-causality/",
+    "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
+   ]
   }
  },
  "00aff05519": {
@@ -141,114 +172,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Name the second kind: 'Matters of Fact', such as that the sun will rise tomorrow, which we know only from experience. Place Hume too (a Scottish philosopher, 1748). A student who knows him as the man of experience will otherwise pick 'learned from experience'."
-  }
- },
- "a5d6646480": {
-  "first": {
-   "question": "In \"Of Miracles\" David Hume set down what he called \"a general maxim worthy of our attention\" about the testimony of witnesses. When, by that maxim, could testimony establish a miracle?",
-   "answer": "Only if its being false would be a greater miracle than the event it reports",
-   "choices": [
-    "Only if its being false would be a greater miracle than the event it reports",
-    "Never, since a miracle against the laws of nature is an absurdity",
-    "When honest witnesses report it, since testimony is trusted by nature",
-    "Once a person believes there is a God able to work one"
-   ],
-   "context": "Hume wrote in Section 10 of the Enquiry (1748) that no testimony suffices \"unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish.\" He did not call miracles impossible; Spinoza had called a miracle against the laws of nature \"a mere absurdity.\" George Campbell answered Hume in A Dissertation on Miracles (1762) that people trust testimony by nature, before experience, and William Paley wrote, \"once believe that there is a God, and miracles are not incredible.\""
   },
-  "first_hash": "294734fc23",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "294734fc23",
-    "was": {
-     "question": "In \"Of Miracles\" David Hume set down what he called \"a general maxim worthy of our attention\" about the testimony of witnesses. When, by that maxim, could testimony establish a miracle?",
-     "answer": "Only if its being false would be a greater miracle than the event it reports",
-     "choices": [
-      "Only if its being false would be a greater miracle than the event it reports",
-      "Never, since a miracle against the laws of nature is an absurdity",
-      "When honest witnesses report it, since testimony is trusted by nature",
-      "Once a person believes there is a God able to work one"
-     ],
-     "context": "Hume wrote in Section 10 of the Enquiry (1748) that no testimony suffices \"unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish.\" He did not call miracles impossible; Spinoza had called a miracle against the laws of nature \"a mere absurdity.\" George Campbell answered Hume in A Dissertation on Miracles (1762) that people trust testimony by nature, before experience, and William Paley wrote, \"once believe that there is a God, and miracles are not incredible.\""
-    },
-    "why": "It did not say who Hume was, what he meant by a miracle or what the rule was for, and \"Never\" fitted a known doubter. The stem now tells all three and that he did not say \"never\"; a choice that a law-breaking event rules out replaces it. Key kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place Hume (a Scottish philosopher of the 1700s who said that a wise man fits his belief to the evidence) and say what he meant by a miracle, a breaking of a law of nature. Then 'honest witnesses' falls away. Knowing him only as a doubter, a reader could still take 'Never'."
-  }
- },
- "22400fc122": {
-  "first": {
-   "question": "David Hume wrote in A Treatise of Human Nature: \"In every system of morality, which I have hitherto met with, I have always remark'd, that the author proceeds for some time in the ordinary way of reasoning,\" until, \"of a sudden,\" every proposition is \"connected with an ought, or an ought not.\" What point was Hume making?",
-   "answer": "Writers seldom show how what ought to be follows from what is",
-   "choices": [
-    "Writers seldom show how what ought to be follows from what is",
-    "What ought to be can be proved, step by step, from what is",
-    "Writers on morals should leave out ought and keep only to what is",
-    "Whatever is, is right, and so is just as it ought to be"
-   ],
-   "context": "This is the Treatise, Book 3 (1740): Hume asked that a reason be given for \"how this new relation can be a deduction from others, which are entirely different from it,\" since \"authors do not commonly use this precaution.\" He did not want \"ought\" left out of morals, for later in the same Book he wrote of the duty to keep a promise (\"Of the obligation of promises\"); R. M. Hare later called his point \"Hume's law,\" and G. E. Moore's \"naturalistic fallacy\" (1903) is a different idea. Alexander Pope had written \"Whatever is, is right\" in An Essay on Man (1733-34)."
-  },
-  "first_hash": "66f02786d7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "66f02786d7",
-    "was": {
-     "question": "David Hume wrote in A Treatise of Human Nature: \"In every system of morality, which I have hitherto met with, I have always remark'd, that the author proceeds for some time in the ordinary way of reasoning,\" until, \"of a sudden,\" every proposition is \"connected with an ought, or an ought not.\" What point was Hume making?",
-     "answer": "Writers seldom show how what ought to be follows from what is",
-     "choices": [
-      "Writers seldom show how what ought to be follows from what is",
-      "What ought to be can be proved, step by step, from what is",
-      "Writers on morals should leave out ought and keep only to what is",
-      "Whatever is, is right, and so is just as it ought to be"
-     ],
-     "context": "This is the Treatise, Book 3 (1740): Hume asked that a reason be given for \"how this new relation can be a deduction from others, which are entirely different from it,\" since \"authors do not commonly use this precaution.\" He did not want \"ought\" left out of morals, for later in the same Book he wrote of the duty to keep a promise (\"Of the obligation of promises\"); R. M. Hare later called his point \"Hume's law,\" and G. E. Moore's \"naturalistic fallacy\" (1903) is a different idea. Alexander Pope had written \"Whatever is, is right\" in An Essay on Man (1733-34)."
-    },
-    "why": "The quotation was cut so that \"is\" never appeared. The stem now tells how such books begin and gives a plain example of the jump; the question asks what Hume found missing, so each wrong choice is a thing he did not ask for. Same fact, reworded key."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The quotation is cut so that the word 'is' never appears. Say that the writers begin with what is so (there is a God, people behave in such a way), and that Hume asked for a reason to be given for the step. An example would help: people do eat meat, so people ought to eat meat."
-  }
- },
- "deb77cb207": {
-  "first": {
-   "question": "David Hume asked his reader to take \"Wilful murder, for instance,\" and to \"examine it in all lights, and see if you can find that matter of fact, or real existence, which you call vice.\" Where did he say the vice is found?",
-   "answer": "In a feeling of disapproval that arises in the one who considers it",
-   "choices": [
-    "In a feeling of disapproval that arises in the one who considers it",
-    "In a law that reason gives itself, the same for every rational being",
-    "In a proof as certain as any demonstration in Euclid",
-    "In a law of nature that would hold even if there were no God"
-   ],
-   "context": "In A Treatise of Human Nature, Book 3 (1740), Hume answered: \"You never can find it, till you turn your reflection into your own breast, and find a sentiment of disapprobation, which arises in you, towards this action\"; morality, he wrote, is \"more properly felt than judg'd of.\" John Locke had hoped morals could be proved as surely as Euclid, Hugo Grotius had set out a law of nature that would hold even without God, and Immanuel Kant later placed morality in a law that reason gives itself."
-  },
-  "first_hash": "6270acb2ac",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "6270acb2ac",
-    "was": {
-     "question": "David Hume asked his reader to take \"Wilful murder, for instance,\" and to \"examine it in all lights, and see if you can find that matter of fact, or real existence, which you call vice.\" Where did he say the vice is found?",
-     "answer": "In a feeling of disapproval that arises in the one who considers it",
-     "choices": [
-      "In a feeling of disapproval that arises in the one who considers it",
-      "In a law that reason gives itself, the same for every rational being",
-      "In a proof as certain as any demonstration in Euclid",
-      "In a law of nature that would hold even if there were no God"
-     ],
-     "context": "In A Treatise of Human Nature, Book 3 (1740), Hume answered: \"You never can find it, till you turn your reflection into your own breast, and find a sentiment of disapprobation, which arises in you, towards this action\"; morality, he wrote, is \"more properly felt than judg'd of.\" John Locke had hoped morals could be proved as surely as Euclid, Hugo Grotius had set out a law of nature that would hold even without God, and Immanuel Kant later placed morality in a law that reason gives itself."
-    },
-    "why": "The stem stopped at the challenge. It now says that the search of the deed fails, whom Hume was answering, and where he told the reader to look; two choices that reasoning rules out are replaced by other things found within. Same fact, reworded key."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Finish the scene: say that Hume, a Scottish philosopher of the 1700s, held that however long you look at the deed itself the vice escapes you. The stem stops at the challenge, so I had to supply that the search fails."
+  "check": {
+   "of": "c460d27e384f",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/e/4",
+    "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
+   ]
   }
  },
  "84d7eb59d1": {
@@ -285,9 +218,231 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem tells of the job and the pamphlet but not of the doubts. Say that Hume had found that reason could not prove even that the world outside his mind is real, and that he said reason could not chase the gloom away but nature did. Without that, common sense or holding back judgement could be the cure."
+  },
+  "check": {
+   "of": "4630f65795f8",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/t/1/4/7",
+    "https://davidhume.org/texts/t/1/4/2",
+    "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
+   ]
   }
  },
- "696215917a": {
+ "8bb2c67841": {
+  "first": {
+   "question": "In \"Of Miracles\" David Hume set down what he called \"a general maxim worthy of our attention\" about the testimony of witnesses. When, by that maxim, could testimony establish a miracle?",
+   "answer": "Only if its being false would be a greater miracle than the event it reports",
+   "choices": [
+    "Only if its being false would be a greater miracle than the event it reports",
+    "Never, since a miracle against the laws of nature is an absurdity",
+    "When honest witnesses report it, since testimony is trusted by nature",
+    "Once a person believes there is a God able to work one"
+   ],
+   "context": "Hume wrote in Section 10 of the Enquiry (1748) that no testimony suffices \"unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish.\" He did not call miracles impossible; Spinoza had called a miracle against the laws of nature \"a mere absurdity.\" George Campbell answered Hume in A Dissertation on Miracles (1762) that people trust testimony by nature, before experience, and William Paley wrote, \"once believe that there is a God, and miracles are not incredible.\""
+  },
+  "first_hash": "294734fc23",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "294734fc23",
+    "was": {
+     "question": "In \"Of Miracles\" David Hume set down what he called \"a general maxim worthy of our attention\" about the testimony of witnesses. When, by that maxim, could testimony establish a miracle?",
+     "answer": "Only if its being false would be a greater miracle than the event it reports",
+     "choices": [
+      "Only if its being false would be a greater miracle than the event it reports",
+      "Never, since a miracle against the laws of nature is an absurdity",
+      "When honest witnesses report it, since testimony is trusted by nature",
+      "Once a person believes there is a God able to work one"
+     ],
+     "context": "Hume wrote in Section 10 of the Enquiry (1748) that no testimony suffices \"unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish.\" He did not call miracles impossible; Spinoza had called a miracle against the laws of nature \"a mere absurdity.\" George Campbell answered Hume in A Dissertation on Miracles (1762) that people trust testimony by nature, before experience, and William Paley wrote, \"once believe that there is a God, and miracles are not incredible.\""
+    },
+    "why": "It did not say who Hume was, what he meant by a miracle or what the rule was for, and \"Never\" fitted a known doubter. The stem now tells all three and that he did not say \"never\"; a choice that a law-breaking event rules out replaces it. Key kept."
+   },
+   {
+    "round": "q44",
+    "from": "a5d6646480",
+    "was": {
+     "question": "David Hume, a Scottish philosopher of the 1700s, asked how far we should trust a report of a miracle. By a miracle he meant something that breaks a law of nature, as when a dead man comes back to life. He did not say that this could never happen. But suppose that a man tells us he saw it. He may be lying, Hume wrote, or he may be honest and have been fooled. Hume laid that on one side of the scales, and on the other side he laid the thing itself, that a dead man really came back to life. Then he gave a rule for weighing the two, and he called it \"a general maxim worthy of our attention.\" By that rule, when is the word of a witness enough?",
+     "answer": "Only if its being false would be a greater miracle than the event it reports",
+     "choices": [
+      "Only if other miracles of the same kind had been seen many times before",
+      "When several honest people swear to the miracle and gain nothing by it",
+      "Once a person believes in a God who has the power to work miracles",
+      "Only if its being false would be a greater miracle than the event it reports"
+     ],
+     "context": "No testimony is enough, Hume wrote in Section 10 of the Enquiry (1748), \"unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish.\" He put it in another way too: \"I weigh the one miracle against the other.\" Other thinkers answered him. George Campbell, a Scottish minister, argued in 1762 that people trust testimony by nature, before experience teaches them to. William Paley wrote in 1794, \"once believe that there is a God, and miracles are not incredible.\""
+    },
+    "why": "the maxim comes first"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Hume (a Scottish philosopher of the 1700s who said that a wise man fits his belief to the evidence) and say what he meant by a miracle, a breaking of a law of nature. Then 'honest witnesses' falls away. Knowing him only as a doubter, a reader could still take 'Never'."
+  },
+  "check": {
+   "of": "71e237bd18af",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/e/10",
+    "https://plato.stanford.edu/entries/hume-religion/",
+    "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
+   ],
+   "note": "In 10.13 the maxim comes first and the dead man after it, so \"Then\" turns the order round.",
+   "fix": [
+    [
+     "Then he gave a rule for weighing the two,",
+     "Hume gave a rule for weighing the two,",
+     "the maxim comes first"
+    ]
+   ]
+  }
+ },
+ "8e546c92ed": {
+  "first": {
+   "question": "David Hume wrote in A Treatise of Human Nature: \"In every system of morality, which I have hitherto met with, I have always remark'd, that the author proceeds for some time in the ordinary way of reasoning,\" until, \"of a sudden,\" every proposition is \"connected with an ought, or an ought not.\" What point was Hume making?",
+   "answer": "Writers seldom show how what ought to be follows from what is",
+   "choices": [
+    "Writers seldom show how what ought to be follows from what is",
+    "What ought to be can be proved, step by step, from what is",
+    "Writers on morals should leave out ought and keep only to what is",
+    "Whatever is, is right, and so is just as it ought to be"
+   ],
+   "context": "This is the Treatise, Book 3 (1740): Hume asked that a reason be given for \"how this new relation can be a deduction from others, which are entirely different from it,\" since \"authors do not commonly use this precaution.\" He did not want \"ought\" left out of morals, for later in the same Book he wrote of the duty to keep a promise (\"Of the obligation of promises\"); R. M. Hare later called his point \"Hume's law,\" and G. E. Moore's \"naturalistic fallacy\" (1903) is a different idea. Alexander Pope had written \"Whatever is, is right\" in An Essay on Man (1733-34)."
+  },
+  "first_hash": "66f02786d7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "66f02786d7",
+    "was": {
+     "question": "David Hume wrote in A Treatise of Human Nature: \"In every system of morality, which I have hitherto met with, I have always remark'd, that the author proceeds for some time in the ordinary way of reasoning,\" until, \"of a sudden,\" every proposition is \"connected with an ought, or an ought not.\" What point was Hume making?",
+     "answer": "Writers seldom show how what ought to be follows from what is",
+     "choices": [
+      "Writers seldom show how what ought to be follows from what is",
+      "What ought to be can be proved, step by step, from what is",
+      "Writers on morals should leave out ought and keep only to what is",
+      "Whatever is, is right, and so is just as it ought to be"
+     ],
+     "context": "This is the Treatise, Book 3 (1740): Hume asked that a reason be given for \"how this new relation can be a deduction from others, which are entirely different from it,\" since \"authors do not commonly use this precaution.\" He did not want \"ought\" left out of morals, for later in the same Book he wrote of the duty to keep a promise (\"Of the obligation of promises\"); R. M. Hare later called his point \"Hume's law,\" and G. E. Moore's \"naturalistic fallacy\" (1903) is a different idea. Alexander Pope had written \"Whatever is, is right\" in An Essay on Man (1733-34)."
+    },
+    "why": "The quotation was cut so that \"is\" never appeared. The stem now tells how such books begin and gives a plain example of the jump; the question asks what Hume found missing, so each wrong choice is a thing he did not ask for. Same fact, reworded key."
+   },
+   {
+    "round": "q44",
+    "from": "22400fc122",
+    "was": {
+     "question": "David Hume, a Scottish philosopher of the 1700s, had read many books on right and wrong, and he noticed the same thing in every one of them. The author begins with what is so. There is a God, he says, or people live in such and such a way. Then, \"of a sudden,\" every sentence is \"connected with an ought, or an ought not.\" It is as if a man said, \"Our fathers always did it this way,\" and then, in the next breath, \"We ought to do it this way.\" An \"ought\" is not the same sort of statement at all, Hume wrote, yet nobody ever points out the change. What did he say was missing?",
+     "answer": "A reason why the ought should follow from what is so",
+     "choices": [
+      "A proof that what the author says is so is really so",
+      "A law or a command of God to stand behind the ought",
+      "A reason why the ought should follow from what is so",
+      "An example of somebody who has lived by the ought"
+     ],
+     "context": "Hume asked, in Book 3 of A Treatise of Human Nature (1740), that \"a reason should be given\" for the step, but he found that authors \"do not commonly use this precaution.\" To say that our fathers did a thing tells us what was done. It does not yet tell us that we must do it. He did not want the word dropped, for in the same book he wrote of the duty to keep a promise. Readers still argue over whether he thought that the step can never be made, or only that nobody had explained it. R. M. Hare later called the point \"Hume's law.\""
+    },
+    "why": "Hume: \"This change is imperceptible\""
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The quotation is cut so that the word 'is' never appears. Say that the writers begin with what is so (there is a God, people behave in such a way), and that Hume asked for a reason to be given for the step. An example would help: people do eat meat, so people ought to eat meat."
+  },
+  "check": {
+   "of": "d75e7d691876",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/t/3/1/1",
+    "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
+   ],
+   "note": "Hume says that the change \"is imperceptible\" and that authors \"do not commonly\" take the trouble; \"nobody ever points out\", put under \"Hume wrote\", is stronger than both, and than the context.",
+   "fix": [
+    [
+     "yet nobody ever points out the change.",
+     "yet the change goes by unnoticed.",
+     "Hume: \"This change is imperceptible\""
+    ]
+   ]
+  }
+ },
+ "1b8ee8b549": {
+  "first": {
+   "question": "David Hume asked his reader to take \"Wilful murder, for instance,\" and to \"examine it in all lights, and see if you can find that matter of fact, or real existence, which you call vice.\" Where did he say the vice is found?",
+   "answer": "In a feeling of disapproval that arises in the one who considers it",
+   "choices": [
+    "In a feeling of disapproval that arises in the one who considers it",
+    "In a law that reason gives itself, the same for every rational being",
+    "In a proof as certain as any demonstration in Euclid",
+    "In a law of nature that would hold even if there were no God"
+   ],
+   "context": "In A Treatise of Human Nature, Book 3 (1740), Hume answered: \"You never can find it, till you turn your reflection into your own breast, and find a sentiment of disapprobation, which arises in you, towards this action\"; morality, he wrote, is \"more properly felt than judg'd of.\" John Locke had hoped morals could be proved as surely as Euclid, Hugo Grotius had set out a law of nature that would hold even without God, and Immanuel Kant later placed morality in a law that reason gives itself."
+  },
+  "first_hash": "6270acb2ac",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6270acb2ac",
+    "was": {
+     "question": "David Hume asked his reader to take \"Wilful murder, for instance,\" and to \"examine it in all lights, and see if you can find that matter of fact, or real existence, which you call vice.\" Where did he say the vice is found?",
+     "answer": "In a feeling of disapproval that arises in the one who considers it",
+     "choices": [
+      "In a feeling of disapproval that arises in the one who considers it",
+      "In a law that reason gives itself, the same for every rational being",
+      "In a proof as certain as any demonstration in Euclid",
+      "In a law of nature that would hold even if there were no God"
+     ],
+     "context": "In A Treatise of Human Nature, Book 3 (1740), Hume answered: \"You never can find it, till you turn your reflection into your own breast, and find a sentiment of disapprobation, which arises in you, towards this action\"; morality, he wrote, is \"more properly felt than judg'd of.\" John Locke had hoped morals could be proved as surely as Euclid, Hugo Grotius had set out a law of nature that would hold even without God, and Immanuel Kant later placed morality in a law that reason gives itself."
+    },
+    "why": "The stem stopped at the challenge. It now says that the search of the deed fails, whom Hume was answering, and where he told the reader to look; two choices that reasoning rules out are replaced by other things found within. Same fact, reworded key."
+   },
+   {
+    "round": "q44",
+    "from": "deb77cb207",
+    "was": {
+     "question": "David Hume, a Scottish philosopher of the 1700s, agreed that murder is wicked. He asked how we know it. Many thinkers of his time said that reason finds it out, as it finds out a truth of geometry. Hume told them to look for themselves. \"Wilful murder, for instance,\" he wrote. \"Examine it in all lights, and see if you can find that matter of fact, or real existence, which you call vice.\" (Vice is wickedness.) Such a search finds what the killer wished, thought and did, he said, but the vice \"entirely escapes you.\" We know it in another way, he held, much as we know that a thing is beautiful. So he told his readers to turn from the deed and look into their own hearts. What did he say they would find there?",
+     "answer": "A feeling of disapproval that rises in them against the deed",
+     "choices": [
+      "A feeling of disapproval that rises in them against the deed",
+      "A law of right that reason gives to every human being",
+      "The voice of God, telling them that the deed is forbidden",
+      "A fear of being punished if they did such a thing"
+     ],
+     "context": "\"You never can find it, till you turn your reflection into your own breast,\" Hume wrote in A Treatise of Human Nature, Book 3 (1740), \"and find a sentiment of disapprobation, which arises in you, towards this action.\" Morality, he said, is \"more properly felt than judg'd of.\" He did not say that murder is no vice, only that the vice is not to be found in the deed taken by itself. Thomas Reid answered that to call a deed wrong is a judgment, true or false, and not a feeling only. Immanuel Kant later placed morality in a law that reason gives itself."
+    },
+    "why": "Hume: passions, motives, volitions, thoughts"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Finish the scene: say that Hume, a Scottish philosopher of the 1700s, held that however long you look at the deed itself the vice escapes you. The stem stops at the challenge, so I had to supply that the search fails."
+  },
+  "check": {
+   "of": "71633c688392",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/t/3/1/1",
+    "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
+   ],
+   "note": "Hume's list is \"passions, motives, volitions and thoughts\" (3.1.1.26); what the killer did is not in it.",
+   "fix": [
+    [
+     "Such a search finds what the killer wished, thought and did, he said,",
+     "Such a search, Hume said, turns up what moved the killer, what he wanted and what he thought,",
+     "Hume: passions, motives, volitions, thoughts"
+    ]
+   ]
+  }
+ },
+ "a6cb332183": {
   "first": {
    "question": "About a year before A Treatise of Human Nature came out, David Hume wrote from London to a friend that he was \"cutting off its nobler parts,\" among them his \"Reasonings concerning Miracles.\" Why did he cut them?",
    "answer": "So the book would give less offence when he showed it to Joseph Butler",
@@ -316,11 +471,51 @@
      "context": "Hume wrote to Henry Home, later Lord Kames, in December 1737 that he was \"endeavouring it shall give as little offence as possible, before which, I could not pretend to put it into the Doctor's hands\"; the doctor was Joseph Butler, author of The Analogy of Religion (1736), whose notice Hume hoped to win. The miracles reasonings waited eleven years and appeared in 1748 as Section 10 of the Enquiry. Descartes held back The World when Galileo was condemned, Spinoza his Ethics over the rumour, and Hobbes his Behemoth when Charles II withheld approval."
     },
     "why": "Butler was never placed, so a rumor or a ban fitted as well. The stem now says who both men were, what the pages asked, what Hume wanted of Butler and that he blamed himself for cowardice; each wrong choice is another way to please or fear Butler that clashes with this. Key kept in new words."
+   },
+   {
+    "round": "q44",
+    "from": "696215917a",
+    "was": {
+     "question": "David Hume was twenty-six and unknown, and he was getting his first book, A Treatise of Human Nature, ready for the printer. Some of its pages asked whether any report of a miracle deserves to be believed, and he counted them among the best in the book. Joseph Butler, a well-known clergyman, had lately defended the Christian religion in a book of his own. Hume hoped to meet him, put the Treatise into his hands and win his good opinion. So he wrote from London to a friend in December 1737 that he was \"cutting off its nobler parts,\" and the pages on miracles were among them. It was \"a piece of cowardice, for which I blame myself,\" he added. Why did he do it?",
+     "answer": "So that Butler would read the rest of it without taking offense",
+     "choices": [
+      "So that Butler could not print the best ideas first as his own",
+      "So that the book would be short enough for so busy a clergyman",
+      "So that Butler would read the rest of it without taking offense",
+      "So that there would be room for some praise of Butler's book"
+     ],
+     "context": "Hume told his friend, Henry Home, that the book must give \"as little offence as possible\" before he could \"pretend to put it into the Doctor's hands.\" The doctor was Joseph Butler, whose Analogy of Religion had come out in 1736. The pages on miracles would give too much offense, Hume thought, \"even as the world is disposed at present.\" He kept them back for more than ten years, and they came out in 1748 as Section 10 of An Enquiry Concerning Human Understanding."
+    },
+    "why": "the letter never says so; old sense of 'pretend'"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the pages argued that no report of a miracle should be believed, that Hume was young and unknown, and that he hoped for the good opinion of Joseph Butler, a leading clergyman and thinker. As told, fear of a rumour that the book denied God is as good a reason, and the answer turns on a name that is never placed."
+  },
+  "check": {
+   "of": "c601bae41828",
+   "round": "k16",
+   "verdict": "fail",
+   "why": "The stem gives Hume an opinion that his letter does not hold: \"he counted them among the best in the book\", said of the miracles pages. The letter of 2 December 1737 (Burton, vol. 1) says only that he enclosed some \"Reasonings concerning Miracles\", which he \"once thought of publishing with the rest\" and feared would \"give too much offence\"; he asks Home to judge the argument and whether the style is \"too diffuse\". The \"nobler parts\" are said of the cuts as a whole. Leave the clause out; the quotation tells the rest. Key and choices stand.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/42843/pg42843-images.html",
+    "https://en.wikipedia.org/wiki/Of_Miracles",
+    "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
+   ],
+   "note": "In the context, \"pretend to put it\" means \"dare to\"; a teenager will read it as make-believe.",
+   "fix": [
+    [
+     "asked whether any report of a miracle deserves to be believed, and he counted them among the best in the book.",
+     "asked whether any report of a miracle deserves to be believed.",
+     "the letter never says so"
+    ],
+    [
+     "\"pretend to put it into the Doctor's hands.\" The doctor was",
+     "\"pretend to put it into the Doctor's hands,\" that is, dare to do so. The doctor was",
+     "old sense of 'pretend'"
+    ]
+   ]
   }
  }
 }
