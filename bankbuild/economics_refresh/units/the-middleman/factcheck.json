@@ -1,0 +1,410 @@
+{
+ "unit": "the-middleman",
+ "questions": {
+  "11570da56d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Radford, a British soldier, held in camps in the Second World War (captured in Libya, 1942)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Richard_A._Radford",
+     "note": ""
+    },
+    {
+     "claim": "The priest set out with a tin of cheese and five cigarettes and came back with a whole parcel besides both; told as a story that went round",
+     "result": "ok",
+     "source": "https://gist.github.com/vwkd/feab35e71288746faad401eb13911c8b",
+     "note": "'Stories circulated of a padre...'; 'a complete parcel in addition to his original cheese and cigarettes.'"
+    },
+    {
+     "claim": "Men seldom visited the other huts, and prices differed from hut to hut",
+     "result": "ok",
+     "source": "https://gist.github.com/vwkd/feab35e71288746faad401eb13911c8b",
+     "note": "'we did not visit other bungalows very much and prices varied from place to place.'"
+    },
+    {
+     "claim": "Key: with twenty men on the same round the gains shrink as prices draw together",
+     "result": "ok",
+     "source": "https://gist.github.com/vwkd/feab35e71288746faad401eb13911c8b",
+     "note": "Radford's own account of how known prices tended to equality, which left less to gain."
+    },
+    {
+     "claim": "Wrong: ran out of things; stay the same; grow",
+     "result": "ok",
+     "source": "https://gist.github.com/vwkd/feab35e71288746faad401eb13911c8b",
+     "note": "Trade moves goods and uses none up, and parcels kept coming; twenty buyers bid for the same cheap tins; the gain came from the gap in prices."
+    },
+    {
+     "claim": "Context: posted prices came to be nearly equal all over the camp",
+     "result": "ok",
+     "source": "https://gist.github.com/vwkd/feab35e71288746faad401eb13911c8b",
+     "note": "True ('tending to equality throughout the camp'), but this was the later, permanent camp, not the transit camp in Italy of the priest's story. Optional touch: 'in a later camp, once prices were posted...'."
+    }
+   ]
+  },
+  "d7dcc2217e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A wholesaler buys in huge lots from factories and sells small lots to stores",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wholesaling",
+     "note": ""
+    },
+    {
+     "claim": "Sum: ten boxes a month for eight years is one truckload",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wholesaling",
+     "note": "Worked in Python: 10 x 12 x 8 = 960 boxes, a fair truckload. The case is made up."
+    },
+    {
+     "claim": "Key: with his money in the soap he cannot fill the rest of his shelves",
+     "result": "ok",
+     "source": "https://lightspeedhq.com/blog/manage-surplus-overstock-inventory",
+     "note": "Lightspeed: retailers who overbuy tie up their cash and 'can't refresh their shelves with new goods.' Read in the search report."
+    },
+    {
+     "claim": "Wrong: no trouble, saves a tenth; sells more soap; must ask a higher price for soap",
+     "result": "ok",
+     "source": "https://lightspeedhq.com/blog/manage-surplus-overstock-inventory",
+     "note": "The stem has nearly all his money gone; a full garage brings no more washers; each box cost him less than before."
+    },
+    {
+     "claim": "Context: the wholesaler held the stock and tied up his own money",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wholesaling",
+     "note": "Merchant wholesalers take ownership of stock, hold it and break bulk."
+    }
+   ]
+  },
+  "bed31c7397": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: speculators who buy at harvest and sell in spring raise the August price and lower the spring price",
+     "result": "ok",
+     "source": "https://capitalismmagazine.com/2022/10/commodity-speculation-in-a-free-market",
+     "note": "Buying now raises today's price; the stored wheat adds to later supply and lowers the later price."
+    },
+    {
+     "claim": "Wrong: higher in both; lower then higher; lower in both",
+     "result": "ok",
+     "source": "https://capitalismmagazine.com/2022/10/commodity-speculation-in-a-free-market",
+     "note": "Each contradicts one or both halves of that effect; the stem fixes the crop and shuts out other grain."
+    },
+    {
+     "claim": "The swing is real: harvest gluts and very low prices",
+     "result": "ok",
+     "source": "https://encyclopedia.com/books/politics-and-business-magazines/chicago-board-trade",
+     "note": "The valley and Mr. Vance are made up."
+    },
+    {
+     "claim": "A speculator buys because he thinks the price will rise",
+     "result": "ok",
+     "source": "https://capitalismmagazine.com/2022/10/commodity-speculation-in-a-free-market",
+     "note": ""
+    }
+   ]
+  },
+  "83b5cee02e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Smith (1776) likened the grain dealer to a careful ship's captain who shortens his crew's food",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=30",
+     "note": "Book IV, chapter 5: 'prudent master of a vessel'; 'When he foresees that provisions are likely to run short, he puts them upon short allowance.'"
+    },
+    {
+     "claim": "Key: the high price got people to eat less early and left some for later",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=30",
+     "note": "'By raising the price he discourages the consumption' and puts people upon 'thrift and good management.'"
+    },
+    {
+     "claim": "The dealer thinks of his own gain; people were angry",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=30",
+     "note": "Smith says that he acts from his own interest, and writes of the popular hatred of the trade."
+    },
+    {
+     "claim": "Wrong: hid the shortage; equal shares; paid for ships",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=30",
+     "note": "None is in the comparison. High prices can draw in imports, but that is not what the captain stands for, and the stem asks what Smith meant."
+    },
+    {
+     "claim": "Context: a price kept too low early could end in famine",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=30",
+     "note": "'the dreadful horrors of a famine' in place of a dearth."
+    }
+   ]
+  },
+  "00e2c7c395": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Leiter tried to corner Chicago's wheat in 1897; the price went from about 67 cents to well over a dollar",
+     "result": "ok",
+     "source": "https://encyclopedia.com/books/politics-and-business-magazines/chicago-board-trade",
+     "note": "67 cents in April 1897 to $1.85 a year later. Other accounts give 73 or about 50 cents for the start; 'about' covers it."
+    },
+    {
+     "claim": "Millions and millions of bushels",
+     "result": "ok",
+     "source": "https://www.farmanddairy.com/columns/speculators-and-the-wheat-market-of-1897-98/278767.html",
+     "note": "Armour alone delivered 9 million; about 15 million were sold off in June."
+    },
+    {
+     "claim": "The price broke in June 1898 with a huge crop on the way",
+     "result": "ok",
+     "source": "https://www.farmanddairy.com/columns/speculators-and-the-wheat-market-of-1897-98/278767.html",
+     "note": "Prices slid from May; he gave up in mid-June (June 13); crop forecast 650 million bushels. Two company histories say May."
+    },
+    {
+     "claim": "He lost about $10 million, and his father paid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Levi_Leiter",
+     "note": "The usual figure; estimates run from $5 million to $20 million. Levi Leiter paid the debts."
+    },
+    {
+     "claim": "Key: the money was with the farmers and dealers who sold to him",
+     "result": "ok",
+     "source": "https://www.farmanddairy.com/columns/speculators-and-the-wheat-market-of-1897-98/278767.html",
+     "note": "They were paid the high prices. A small part went to storage and interest, which does not make another choice right."
+    },
+    {
+     "claim": "Wrong: nowhere; the grain market kept it; the bakers",
+     "result": "ok",
+     "source": "https://www.farmanddairy.com/columns/speculators-and-the-wheat-market-of-1897-98/278767.html",
+     "note": "The dollars had been paid to sellers; the Board of Trade was a meeting place and no party to the sale; bakers paid the going price."
+    },
+    {
+     "claim": "Context: farmers sold all that they could; it was said that many named sons after him",
+     "result": "ok",
+     "source": "https://www.farmanddairy.com/columns/speculators-and-the-wheat-market-of-1897-98/278767.html",
+     "note": "Stated there as fact; 'it was said' is right, since no 1898 count was found."
+    },
+    {
+     "claim": "Context: a speculator who guesses wrong bears the loss",
+     "result": "ok",
+     "source": "https://capitalismmagazine.com/2022/10/commodity-speculation-in-a-free-market",
+     "note": ""
+    }
+   ]
+  },
+  "bdd7e6a527": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two traders held nearly all of Chicago's onions in 1955",
+     "result": "ok",
+     "source": "https://fhmagazine.org/financial-history-138-summer-2021/0640922001627557817/p10",
+     "note": "98 percent (99.3 in one count)."
+    },
+    {
+     "claim": "They let growers think that they would hold the price up, then sold",
+     "result": "ok",
+     "source": "https://fhmagazine.org/financial-history-138-summer-2021/0640922001627557817/p10",
+     "note": ""
+    },
+    {
+     "claim": "By March 1956 the onions were worth less than the bag",
+     "result": "ok",
+     "source": "https://fhmagazine.org/financial-history-138-summer-2021/0640922001627557817/p10",
+     "note": "10 to 15 cents for 50 pounds; the bag cost 20 cents."
+    },
+    {
+     "claim": "Growers asked for the ban; Congress passed it in 1958",
+     "result": "ok",
+     "source": "https://fhmagazine.org/financial-history-138-summer-2021/0640922001627557817/p10",
+     "note": "Signed August 28, 1958."
+    },
+    {
+     "claim": "The ban still stands, so 'Suppose that the ban were gone' holds",
+     "result": "ok",
+     "source": "https://predictionscout.com/research/prediction-market-regulation-tracker/",
+     "note": "No repeal found as of December 2026 (search report); a student campaign for repeal is under way."
+    },
+    {
+     "claim": "Bob Debruyn, Michigan grower, 2008: would like futures back, though his father fought for the ban",
+     "result": "ok",
+     "source": "https://ryanmccomb.substack.com/p/a-volatile-vegetable",
+     "note": "Supported by this page, by CEI's quotation of Fortune (search report) and by a reprint without his name (anewscafe.com/?p=2062: he thinks the market would run more smoothly with futures). The Fortune page itself would not open. His words were milder: a futures market 'would make some sense today'. Closer wording: 'said that onion futures would make sense again'. The fact sheet's F17 is wrong that the reprint names him."
+    },
+    {
+     "claim": "Key: the buyer bears the drop, since he must pay the spring price",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/FuturesandOptionsMarkets.html",
+     "note": "A farmer who sells ahead has a fixed price for his fall crop; the other side takes the risk."
+    },
+    {
+     "claim": "Wrong: the grower; both alike; neither",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/FuturesandOptionsMarkets.html",
+     "note": "The grower is paid the spring price; nothing in the contract shares the loss; the buyer now holds onions worth less than he pays."
+    },
+    {
+     "claim": "Context: the two traders were cheats",
+     "result": "ok",
+     "source": "https://www.cftc.gov/idc/groups/public/@lrceacases/documents/ceacases/kosuga-jun1960-555.pdf",
+     "note": "The 1960 federal decision found that they had manipulated March 1956 onion prices downward (search report)."
+    },
+    {
+     "claim": "Context: up about fivefold from fall 2006, then down more than nine tenths by March 2008",
+     "result": "ok",
+     "source": "https://anewscafe.com/?p=2062",
+     "note": "Up 400 percent October 2006 to April 2007 (five times), down 96 percent by March 2008."
+    }
+   ]
+  },
+  "8b981c6f7b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "John Rusby bought oats at the Corn Market on November 8, 1799, and sold a third there the same day for a little more",
+     "result": "ok",
+     "source": "https://pasttense.co.uk/2020/09/13/__trashed/",
+     "note": "90 quarters at 41 shillings, 30 sold at 44 (43 in Wikipedia)."
+    },
+    {
+     "claim": "An old rule made it a crime to buy food at a market and sell it again there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Engrossing_(law)",
+     "note": "Regrating: resale in the same market or within four miles."
+    },
+    {
+     "claim": "Harvests had been poor, and bread cost far more than usual",
+     "result": "ok",
+     "source": "https://crimesofthecenturies.com/index.php/2024/07/28/wheaten-bread/",
+     "note": "Northampton: a sixpenny loaf in October to December 1799 weighed about half of January's. Malthus calls the 1799 harvest bad; 1800 was poor too."
+    },
+    {
+     "claim": "Guilty in 1800; the judge praised the jury; a crowd wrecked his house",
+     "result": "ok",
+     "source": "https://pasttense.co.uk/2020/09/13/__trashed/",
+     "note": "July 4, 1800, Lord Kenyon; house in Blackfriars Road ransacked in the September riots."
+    },
+    {
+     "claim": "Key: he took on the chance that the price would drop",
+     "result": "ok",
+     "source": "https://capitalismmagazine.com/2022/10/commodity-speculation-in-a-free-market",
+     "note": "He owned the oats from the purchase on. That nobody forced the seller is a fair reading of an open-market sale."
+    },
+    {
+     "claim": "Wrong: nothing, same oats; nothing, man lost what Rusby gained; found him a better buyer",
+     "result": "ok",
+     "source": "https://capitalismmagazine.com/2022/10/commodity-speculation-in-a-free-market",
+     "note": "The seller got a sure sale at a price he accepted; the later price went to Rusby, not to him."
+    },
+    {
+     "claim": "Context: the Annual Register's fear, and 'a very useful body of men'",
+     "result": "ok",
+     "source": "https://pasttense.co.uk/2020/09/13/__trashed/",
+     "note": "'by rendering a very useful body of men odious in the eyes of the mob.'"
+    }
+   ]
+  },
+  "d6e155b9d4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "October 2003: Jiao, a student in Xi'an, bought a used camera on Taobao from a seller in Japan",
+     "result": "ok",
+     "source": "https://hznews.hangzhou.com.cn/jingji/content/2019-12/08/content_7317674.htm",
+     "note": "Jiao Zhenzhong and Cui Weiping (Yokohama). One 2018 brand film gives other names; Wikipedia, Baidu and this paper agree on Jiao."
+    },
+    {
+     "claim": "Before that, most Taobao deals were local, with goods and cash handed over",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alipay",
+     "note": "Mostly within one city, like cash on delivery."
+    },
+    {
+     "claim": "Taobao held the money, had the seller ship, and paid him once the buyer was content",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alipay",
+     "note": "The escrow method as described; the seller shipped after Taobao confirmed payment."
+    },
+    {
+     "claim": "Key: neither had to trust the other",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alipay",
+     "note": "The service was built because buyer and seller had to trust each other first."
+    },
+    {
+     "claim": "Wrong: found out that each was honest; checked the camera's worth; made cheating a crime",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alipay",
+     "note": "Escrow only holds the money; the camera went straight to the buyer; a website makes no law."
+    },
+    {
+     "claim": "Context: the service was named Alipay and became one of the biggest payment companies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alipay",
+     "note": "Passed PayPal in mobile payments in 2013; over 1.3 billion users in 2020."
+    }
+   ]
+  },
+  "4c4d70f3e3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: she pays for his work with her own Saturdays",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/renewable-agriculture-and-food-systems/article/determining-marketing-costs-and-returns-in-alternative-marketing-channels/E03E7935001D6ECD0FFDAA68D23B4721",
+     "note": "Sound: selling direct moves the hauling and selling onto the farmer."
+    },
+    {
+     "claim": "Wrong: 'Yes, since nobody stands between her and the shoppers'",
+     "result": "uncertain",
+     "source": "https://www.cambridge.org/core/journals/renewable-agriculture-and-food-systems/article/determining-marketing-costs-and-returns-in-alternative-marketing-channels/E03E7935001D6ECD0FFDAA68D23B4721",
+     "note": "The sign says only 'No middleman to pay.' Read plainly, that is true: she pays none, and nobody stands between. A careful reader can defend this choice. Fix: have her make a claim that is false. Replace the last two sentences with: She tells a friend, \"Now I get the extra $1.50 for nothing.\" Is she right? The four choices can stay."
+    },
+    {
+     "claim": "Wrong: the square is her middleman; the $1.50 is all clear gain",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/renewable-agriculture-and-food-systems/article/determining-marketing-costs-and-returns-in-alternative-marketing-channels/E03E7935001D6ECD0FFDAA68D23B4721",
+     "note": "The square is free and does no selling; the $1.50 costs her a day's work and four hours of driving."
+    },
+    {
+     "claim": "Sum: $2.50 less $1.00 is $1.50",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/renewable-agriculture-and-food-systems/article/determining-marketing-costs-and-returns-in-alternative-marketing-channels/E03E7935001D6ECD0FFDAA68D23B4721",
+     "note": "Worked in Python. Hannah is made up."
+    },
+    {
+     "claim": "Context: two researchers, three farms, selling cost more of each dollar at the farmers' market than through a wholesaler",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/renewable-agriculture-and-food-systems/article/determining-marketing-costs-and-returns-in-alternative-marketing-channels/E03E7935001D6ECD0FFDAA68D23B4721",
+     "note": "Hardesty and Leff: 'marketing costs per dollar of revenue were lowest in the wholesale channel and highest in the farmers' market channel.'"
+    }
+   ]
+  },
+  "dcddf292d4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a dealer who may earn nothing makes no offer",
+     "result": "ok",
+     "source": "https://digitaldealer.com/news/four-ways-to-keep-more-trades-and-maximize-profitability/36688/",
+     "note": "The spread between buying and selling price is what covers a dealer's costs and pay; with none he has no reason to buy. The town and its rule are made up."
+    },
+    {
+     "claim": "Wrong: more than $6,000; the same; less",
+     "result": "ok",
+     "source": "https://digitaldealer.com/news/four-ways-to-keep-more-trades-and-maximize-profitability/36688/",
+     "note": "At any price he pays, he may ask no more than that and may add no fee, so he works and waits for nothing."
+    },
+    {
+     "claim": "Context: the $1,500 paid for buying at once, waiting and the risk of no buyer",
+     "result": "ok",
+     "source": "https://www.wardsauto.com/dealer/reconditioning-gets-undeserved-bad-rap",
+     "note": "$7,500 less $6,000 is $1,500. Dealers bear repair and holding costs, and some cars will not sell at retail (search report)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "9 ok, 1 uncertain (the lettuce: the sign is literally true, so a 'yes' can be defended). Optional touches: the priest's context mixes two camps; Debruyn's words were a little milder than 'would like futures back'. Fact sheet F17 says that the anewscafe reprint carries Debruyn's name; it does not. Not opened: the Fortune article (503), the text of the 1960 Kosuga decision (seen in the search report only)."
+}
