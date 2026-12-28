@@ -1,0 +1,488 @@
+{
+ "unit": "the-law-of-demand",
+ "questions": {
+  "819dc95666": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with demand raised by the heat, the old lower price would have sold even more in July",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": "The law holds with other factors constant; tastes and the like shift demand itself. The page does not name weather; that hot days raise demand for ice cream is plain sense."
+    },
+    {
+     "claim": "The law as stated in the stem, with its clause",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Demand.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the law is only about things people need",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Demand.html",
+     "note": "False: the law is stated of any good."
+    },
+    {
+     "claim": "Wrong: one dollar more is too little to matter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": "False: the law sets no smallest change, and it would not explain ninety in place of fifty."
+    },
+    {
+     "claim": "Wrong: buyers took the price as a sign of a better cone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": "No support in the scene: the cones were the same, and the heat accounts for the rise. Made-up scene, no source claimed."
+    },
+    {
+     "claim": "Context: two things changed at once",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": ""
+    }
+   ]
+  },
+  "60bc6d928e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the driver with a close substitute (the train) is the likeliest to leave the car",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Price_elasticity_of_demand",
+     "note": "Close alternatives make buyers respond more to a price."
+    },
+    {
+     "claim": "Wrong: cleaner, plumber, salesman",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Price_elasticity_of_demand",
+     "note": "Each lacks a substitute by the stem's own words. Made-up people."
+    },
+    {
+     "claim": "February 2003, Mayor Ken Livingstone, five pounds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/London_congestion_charge",
+     "note": "February 17, 2003. Grokipedia agrees."
+    },
+    {
+     "claim": "Hours: weekdays, seven in the morning to half past six in the evening",
+     "result": "ok",
+     "source": "https://moderngov.southwark.gov.uk/Data/Executive/20030225/Agenda/230%20-%20Introduction%20ofCongestion%20Charging.pdf",
+     "note": "Seen in search reports only: Litman's paper, a Southwark council paper of February 2003 and another all give 7:00 am to 6:30 pm. Grokipedia's 6:00 pm is the later closing hour."
+    },
+    {
+     "claim": "Five pounds was about eight dollars",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/releases/g5/20030303/g5.txt",
+     "note": "1.6079 dollars to the pound in February 2003, so $8.04 (search report)."
+    },
+    {
+     "claim": "'Anyone who drove there on a weekday ... now had to pay the city five pounds for the day'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/London_congestion_charge",
+     "note": "Not true of anyone. People who lived inside the zone got 90 percent off, and motorcycles, licensed taxis, vehicles used by disabled people and some alternative-fuel cars paid nothing (Grokipedia, opened, for the residents, the motorcycles and the alternative-fuel cars; Litman's 'London Congestion Pricing', search report, for all of them). The key is not affected. Fix: 'Most people who drove a car or van there on a weekday, at any time from ..., now had to pay the city five pounds for the day'."
+    },
+    {
+     "claim": "People who came by bus, train or bicycle paid no such charge",
+     "result": "ok",
+     "source": "https://moneyweek.com/380544/17-february-2003-london-introduces-the-congestion-charge",
+     "note": "The charge was on motor vehicles; buses were exempt."
+    },
+    {
+     "claim": "Context: about 60,000 fewer cars and vans a day in the first months; at least half of the drop moved to public transport",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/London_congestion_charge",
+     "note": "Transport for London's six-month report of October 2003 as given by Wikipedia: 60,000 fewer cars and delivery vehicles, 50 to 60 percent of the drop to public transport. Grokipedia gives about 40 percent of deterred CAR DRIVERS switching to other modes, a different measure; the context names the city's count, so it stands. The report itself would not open."
+    }
+   ]
+  },
+  "624472dab4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the rival gains some, but fewer than 120, since some buy less often",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": "A higher price sends some buyers to substitutes and makes others buy less. Made-up numbers; 400 - 280 = 120."
+    },
+    {
+     "claim": "Wrong: about 120, since each lost wash went somewhere",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Demand.html",
+     "note": "False: the amount bought falls as the price rises; it does not all move to a rival."
+    },
+    {
+     "claim": "Wrong: more than 120, by word of mouth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": "False: any friend who leaves Mr. Ortiz is among his 120 already."
+    },
+    {
+     "claim": "Wrong: none, since the rival did nothing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Price_elasticity_of_demand",
+     "note": "False: a rival's higher price raises demand for the substitute."
+    },
+    {
+     "claim": "Context: three ways to buy less",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": ""
+    }
+   ]
+  },
+  "6aa1513c98": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: much of the earlier use was worth very little to them",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Demand.html",
+     "note": "Econlib uses water as the example of a needed thing that people still use less of at a higher price."
+    },
+    {
+     "claim": "Wrong: needed water now too costly",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Demand.html",
+     "note": "False at 35 cents for a thousand gallons."
+    },
+    {
+     "claim": "Wrong: paid for but never came out of the tap",
+     "result": "ok",
+     "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/WR006i005p01253",
+     "note": "False: the study measured water used."
+    },
+    {
+     "claim": "Wrong: no longer needed",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Demand.html",
+     "note": "Nothing but the way of paying changed."
+    },
+    {
+     "claim": "A flat monthly charge whatever the use, then 35 cents for a thousand gallons",
+     "result": "ok",
+     "source": "https://collections.lib.utah.edu/details?id=1142991",
+     "note": "One source, seen in search reports only (the page refused to open)."
+    },
+    {
+     "claim": "'By 1962 it had put in meters', said of the whole city",
+     "result": "uncertain",
+     "source": "https://dnrweblink.state.co.us/CWCB/0/doc/23893/Page6.aspx",
+     "note": "Sources differ. The Utah bulletin says that 'the areas' studied were metered in 1962; Boulder's own water plan of 1996 says that the city has been fully metered since 1965, and a Colorado study of water delivery says that the meters came in the mid-1960s (all search reports). Fix that holds either way: 'In the 1960s it put in meters, which count the gallons, and a family then paid 35 cents ...'."
+    },
+    {
+     "claim": "'No rule told anyone to use less'",
+     "result": "uncertain",
+     "source": "https://collections.lib.utah.edu/details?id=1142991",
+     "note": "No page found says whether Boulder limited lawn watering in those years. Fix: source it, or drop the clause: 'Every home needs water. Yet over the next few years the average home used about a third less than it had before.'"
+    },
+    {
+     "claim": "The average home used about a third less",
+     "result": "ok",
+     "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/WR006i005p01253",
+     "note": "36 percent: per household in the Utah bulletin (1962 to 1968), use inside the home in Hanke's abstract, which adds that lawn watering fell too. 'About a third' is safe (search reports)."
+    },
+    {
+     "claim": "A thousand gallons is about 25 baths",
+     "result": "ok",
+     "source": "https://allianceforwaterefficiency.org/node/1472",
+     "note": "25 to 45 gallons a tub; 1,000 / 25 = 40 gallons a bath (search report)."
+    },
+    {
+     "claim": "Context: Steve Hanke, economist, found that people did not slide back",
+     "result": "ok",
+     "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/WR006i005p01253",
+     "note": "Abstract: users 'do not return to their old use patterns' (search report)."
+    }
+   ]
+  },
+  "bd2a20a5b9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the cut grows with time as people change cars",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Price_elasticity_of_demand",
+     "note": "Long-run response is larger; the page names fuel-efficient cars and moving closer to work."
+    },
+    {
+     "claim": "Wrong: shrinks as people get used to it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Price_elasticity_of_demand",
+     "note": "False: the measured response grows with time."
+    },
+    {
+     "claim": "Wrong: stays small, all who could had cut back",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Price_elasticity_of_demand",
+     "note": "False, same reason."
+    },
+    {
+     "claim": "Wrong: grows because it takes more of their pay each year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": "Shut by the stem: pay and prices stand still."
+    },
+    {
+     "claim": "About three dollars in the summer of 2007",
+     "result": "ok",
+     "source": "https://www.eia.gov/outlooks/steo/special/summer/2008_summer_fuels.pdf",
+     "note": "$2.93 for the season (search report)."
+    },
+    {
+     "claim": "'More than four in the summer of 2008'",
+     "result": "uncertain",
+     "source": "https://www.eia.gov/outlooks/steo/archives/apr09.pdf",
+     "note": "Gasoline topped $4 only in June and July 2008 (EIA, https://www.eia.gov/todayinEnergy/detail.php?id=7510), with a peak of $4.11 on July 7. EIA's average for the summer season (April to September) was $3.81, and the $2.93 set beside it is that kind of average. Fix: 'Gasoline in the United States cost about three dollars a gallon in the summer of 2007, and in the summer of 2008 it passed four.'"
+    },
+    {
+     "claim": "May 2008: about 4 miles fewer in every hundred than May 2007",
+     "result": "ok",
+     "source": "https://highways.dot.gov/newsroom/nearly-10-billion-fewer-miles-driven-may-2008-may-2007",
+     "note": "3.7 percent, 9.6 billion miles (search report). It counts all vehicles."
+    },
+    {
+     "claim": "The price came down by the end of 2008",
+     "result": "ok",
+     "source": "https://www.eia.gov/todayinEnergy/detail.php?id=7510",
+     "note": ""
+    },
+    {
+     "claim": "Context: buyers cut back more than twice as much in the long run",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/eee/eneeco/v30y2008i5p2105-2122.html",
+     "note": "Means of -0.34 and -0.84 (2.5 times); Espey -0.26 and -0.58 (2.2 times); a later survey corrected for bias, -0.09 and -0.31 (3.4 times). Holds in all three (search reports)."
+    }
+   ]
+  },
+  "c9bdd97d58": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: fewer ivory balls (substitute), more tables (complement)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Complementary_good",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: as many tables",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Complementary_good",
+     "note": "False: a cheaper complement raises demand for the other."
+    },
+    {
+     "claim": "Wrong: as many ivory balls; more ivory balls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Complementary_good",
+     "note": "False: a cheaper substitute lowers demand."
+    },
+    {
+     "claim": "Nothing else rolled and bounced so well; few balls to a tusk; costly",
+     "result": "ok",
+     "source": "https://99percentinvisible.org/episode/the-post-billiards-age/",
+     "note": "Three to a tusk on average."
+    },
+    {
+     "claim": "Michael Phelan of New York made billiard tables",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Michael_Phelan_(billiards_player)",
+     "note": "Phelan & Collender, 1854 to 1871."
+    },
+    {
+     "claim": "The firm offered $10,000 in the 1860s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Wesley_Hyatt",
+     "note": "1863 here, 1864 in other accounts; 'in the 1860s' covers both. The stem rightly does not say that anyone was paid."
+    },
+    {
+     "claim": "Context: the cost of ivory held Phelan's business back",
+     "result": "ok",
+     "source": "https://99percentinvisible.org/episode/the-post-billiards-age/",
+     "note": ""
+    },
+    {
+     "claim": "Context: hot dogs and buns",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Complementary_good",
+     "note": ""
+    }
+   ]
+  },
+  "e83a8c0cf4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: more bought at the SAME price shows that demand rose",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": "Made-up numbers."
+    },
+    {
+     "claim": "Wrong: 350 at 30 cents again",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": "The same point as the first sale: a move along the same demand."
+    },
+    {
+     "claim": "Wrong: 450 at 20 cents",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": "A lower price, more bought: no change in demand shown."
+    },
+    {
+     "claim": "Wrong: 150 at 90 cents",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": "A higher price, less bought: no change in demand shown."
+    },
+    {
+     "claim": "Context: economists say that demand has gone up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": ""
+    }
+   ]
+  },
+  "a1412dac23": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Carl, $13, had both at $9.99 and not at $15.98",
+     "result": "ok",
+     "source": "https://thenextweb.com/news/do-you-stream-and-rent-dvds-from-netflix-your-plan-just-went-up-60",
+     "note": "9.99 < 13 < 15.98. Made-up neighbors."
+    },
+    {
+     "claim": "Wrong: Ed, $7",
+     "result": "ok",
+     "source": "https://thenextweb.com/news/do-you-stream-and-rent-dvds-from-netflix-your-plan-just-went-up-60",
+     "note": "Below $9.99, so he never had both."
+    },
+    {
+     "claim": "Wrong: Dora, $20; Bea, $40",
+     "result": "ok",
+     "source": "https://thenextweb.com/news/do-you-stream-and-rent-dvds-from-netflix-your-plan-just-went-up-60",
+     "note": "Above $15.98, so both keep both."
+    },
+    {
+     "claim": "$9.99 for both before; $7.99 each and $15.98 for both in 2011",
+     "result": "ok",
+     "source": "https://thenextweb.com/news/do-you-stream-and-rent-dvds-from-netflix-your-plan-just-went-up-60",
+     "note": "Announced July 12, 2011; a 60 percent rise. The old plan was one disc at a time."
+    },
+    {
+     "claim": "800,000 fewer American customers in three months, from 24.6 million",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/news/amp/wbna45023556",
+     "note": "Ended September 2011 at 23.8 million; the 24.6 million is in the AP report of October 24, 2011 (search report)."
+    },
+    {
+     "claim": "Context: the first to leave are those to whom it was worth only a little more than the old price",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_demand",
+     "note": ""
+    }
+   ]
+  },
+  "4acd4d704e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: far fewer bags, a little less weight",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:nbr:nberwo:4670",
+     "note": "37 percent fewer containers, 14 percent less weight."
+    },
+    {
+     "claim": "Wrong: far less weight (twice); as many bags (twice)",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:nbr:nberwo:4670",
+     "note": "All false by the same counts."
+    },
+    {
+     "claim": "Charlottesville, July 1992, 80-cent sticker, 32-gallon bag",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/aea/aecrev/v86y1996i4p971-84.html",
+     "note": "July 1, 1992, 'per 32-gallon bag or can' (search report)."
+    },
+    {
+     "claim": "Only bags with a sticker were taken",
+     "result": "ok",
+     "source": "https://www.city-journal.org/article/garbage-in-garbage-out",
+     "note": ""
+    },
+    {
+     "claim": "Two economists counted and weighed the trash of 75 families before and after",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:nbr:nberwo:4670",
+     "note": "Don Fullerton and Thomas Kinnaman."
+    },
+    {
+     "claim": "Context: 37 percent, 14 percent, more packed into each bag",
+     "result": "ok",
+     "source": "https://www.city-journal.org/article/garbage-in-garbage-out",
+     "note": "True. Not told: about 28 percent of the drop in weight was likely dumped elsewhere, so the true fall in trash was smaller still, which only strengthens the point."
+    }
+   ]
+  },
+  "4a94d4de1a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the price turned away many who would have used a net",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/free-distribution-or-cost-sharing-evidence-malaria-prevention-experiment-kenya",
+     "note": "Take-up fell 60 points and use was the same among payers and those given nets. The authors conclude the same."
+    },
+    {
+     "claim": "Wrong: it turned away the non-users",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/free-distribution-or-cost-sharing-evidence-malaria-prevention-experiment-kenya",
+     "note": "False: those who paid were no more likely to use theirs."
+    },
+    {
+     "claim": "Wrong: paying led women to value the net more",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/free-distribution-or-cost-sharing-evidence-malaria-prevention-experiment-kenya",
+     "note": "False in this trial, same result."
+    },
+    {
+     "claim": "Wrong: most women did not care to have a net",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/free-distribution-or-cost-sharing-evidence-malaria-prevention-experiment-kenya",
+     "note": "False: far more took one where it was free."
+    },
+    {
+     "claim": "About sixty fewer in every hundred at 60 cents than at no charge",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/free-distribution-or-cost-sharing-evidence-malaria-prevention-experiment-kenya",
+     "note": "60 percentage points."
+    },
+    {
+     "claim": "Two economists, clinics for pregnant women in Kenya",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/free-distribution-or-cost-sharing-evidence-malaria-prevention-experiment-kenya",
+     "note": "Jessica Cohen and Pascaline Dupas; 20 clinics."
+    },
+    {
+     "claim": "Visitors went to their homes later",
+     "result": "ok",
+     "source": "https://www.nber.org/papers/w14406.pdf",
+     "note": "A sample of the women was visited a few months later (search report). The stem's 'their homes' is fair."
+    },
+    {
+     "claim": "The belief that payers would use nets more",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/free-distribution-or-cost-sharing-evidence-malaria-prevention-experiment-kenya",
+     "note": ""
+    },
+    {
+     "claim": "Context: those turned away were as ready to use one as anybody",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/free-distribution-or-cost-sharing-evidence-malaria-prevention-experiment-kenya",
+     "note": "Follows from equal use in the two groups."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Several sites refused WebFetch on 2026-12-28; a note says 'search report' where a page was seen only through the search tool. Weakest sourcing: Boulder (35 cents, the flat charge and 1962 rest on one bulletin). None of the flagged claims changes a key."
+}
