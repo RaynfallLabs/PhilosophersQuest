@@ -1,0 +1,254 @@
+{
+ "15e4701f08": {
+  "first": {
+   "question": "Some people suppose that by now scientists must have found nearly every kind of animal on Earth. John Wiens's team at the University of Arizona counted the new kinds of animals that scientists described in each year from 2015 to 2020. In an average year, how many new kinds of animals were described?",
+   "answer": "More than 10,000",
+   "choices": [
+    "Fewer than 100",
+    "A few hundred",
+    "A few thousand",
+    "More than 10,000"
+   ],
+   "context": "Scientists described more than 10,000 new kinds of animals a year, most of them arthropods, roughly 6,000 of them insects, among more than 16,000 new species of every kind. They are naming species faster than ever, and the pace shows no sign of slowing."
+  },
+  "first_hash": "fde112b309",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fde112b309",
+    "was": {
+     "question": "Some people suppose that by now scientists must have found nearly every kind of animal on Earth. John Wiens's team at the University of Arizona counted the new kinds of animals that scientists described in each year from 2015 to 2020. In an average year, how many new kinds of animals were described?",
+     "answer": "More than 10,000",
+     "choices": [
+      "Fewer than 100",
+      "A few hundred",
+      "A few thousand",
+      "More than 10,000"
+     ],
+     "context": "Scientists described more than 10,000 new kinds of animals a year, most of them arthropods, roughly 6,000 of them insects, among more than 16,000 new species of every kind. They are naming species faster than ever, and the pace shows no sign of slowing."
+    },
+    "why": "A bare number with nothing to measure it by; the stem now tells the number and that the pace is rising, and asks which group most of the new animals belong to. Key changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare number with nothing to measure by; only the tone of the stem ('some people suppose') points to the biggest. Better to give the number and ask what it shows (whether the finding is slowing down or going faster than ever), or what sort of animals most of the new ones are."
+  }
+ },
+ "52c513b063": {
+  "first": {
+   "question": "Terry Erwin, a beetle expert at the Smithsonian, set out to find every kind of beetle living in the crowns of one kind of rainforest tree in Panama, Luehea seemannii, high above the forest floor. He sampled 19 of these trees through the seasons of the year. How did he gather the beetles?",
+   "answer": "He fogged each crown with insecticide and caught what fell",
+   "choices": [
+    "He fogged each crown with insecticide and caught what fell",
+    "He climbed into each crown and swept its leaves with nets",
+    "He hung light traps in each crown to lure them by night",
+    "He set sticky traps along each trunk and branch"
+   ],
+   "context": "A machine sent a warm cloud of insecticide up into the crown, and the insects that dropped landed in trays below. Erwin put the beetles at about 1,200 kinds, and from them he suggested in 1982 that the world might hold some 30 million kinds of arthropods; most later estimates are lower, around 7 million on land, still far more than have been named."
+  },
+  "first_hash": "c1e4ca7772",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c1e4ca7772",
+    "was": {
+     "question": "Terry Erwin, a beetle expert at the Smithsonian, set out to find every kind of beetle living in the crowns of one kind of rainforest tree in Panama, Luehea seemannii, high above the forest floor. He sampled 19 of these trees through the seasons of the year. How did he gather the beetles?",
+     "answer": "He fogged each crown with insecticide and caught what fell",
+     "choices": [
+      "He fogged each crown with insecticide and caught what fell",
+      "He climbed into each crown and swept its leaves with nets",
+      "He hung light traps in each crown to lure them by night",
+      "He set sticky traps along each trunk and branch"
+     ],
+     "context": "A machine sent a warm cloud of insecticide up into the crown, and the insects that dropped landed in trays below. Erwin put the beetles at about 1,200 kinds, and from them he suggested in 1982 that the world might hold some 30 million kinds of arthropods; most later estimates are lower, around 7 million on land, still far more than have been named."
+    },
+    "why": "Nets, lamps and sticky traps would all gather beetles; the stem now says what a fair count needed (night and day beetles, sitting ones, none from other trees), which only the fog can do."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Nets, light traps and sticky traps would all gather beetles. Say what stood in the way: the crowns were too high and their twigs too thin to climb among, many beetles hide in bark and flowers and never come to a lamp, and he wanted only those living in that very tree."
+  }
+ },
+ "4061725169": {
+  "first": {
+   "question": "Sir Harry Johnston heard of the okapi, a shy animal of the Congo rainforest that the Mbuti people knew well, though it was unknown to science. He never saw a living one himself. He sent the first pieces of it to Philip Sclater in London late in 1900, and Sclater named a new species from them. What were those pieces?",
+   "answer": "Two belts that soldiers had cut from its hide",
+   "choices": [
+    "Two belts that soldiers had cut from its hide",
+    "A skull with a pair of short, skin-covered horns",
+    "A tail that a hunter had used as a fly whisk",
+    "A pair of hooves from an animal hunters killed"
+   ],
+   "context": "Soldiers had cut the hide into strips to wear as belts, and Johnston was allowed to take two. From those strips alone Sclater named the animal Equus johnstoni, an apparently new kind of zebra, until a whole skin and two skulls reached Johnston in 1901 and showed it was a relative of the giraffe; it is now Okapia johnstoni."
+  },
+  "first_hash": "70a40baa28",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "70a40baa28",
+    "was": {
+     "question": "Sir Harry Johnston heard of the okapi, a shy animal of the Congo rainforest that the Mbuti people knew well, though it was unknown to science. He never saw a living one himself. He sent the first pieces of it to Philip Sclater in London late in 1900, and Sclater named a new species from them. What were those pieces?",
+     "answer": "Two belts that soldiers had cut from its hide",
+     "choices": [
+      "Two belts that soldiers had cut from its hide",
+      "A skull with a pair of short, skin-covered horns",
+      "A tail that a hunter had used as a fly whisk",
+      "A pair of hooves from an animal hunters killed"
+     ],
+     "context": "Soldiers had cut the hide into strips to wear as belts, and Johnston was allowed to take two. From those strips alone Sclater named the animal Equus johnstoni, an apparently new kind of zebra, until a whole skin and two skulls reached Johnston in 1901 and showed it was a relative of the giraffe; it is now Okapia johnstoni."
+    },
+    "why": "Nothing led to two belts; the stem now tells how Johnston, looking for a horse, turned his back on real okapi tracks as an antelope's, and asks what they looked like. Key changed; the belts move to the context."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "An odd detail with nothing that leads to it. Say that the pieces made Sclater think that the animal was a new kind of zebra, though they told him nothing of its feet, teeth or horns, so that only striped hide fits; or ask what he took the animal for and why."
+  }
+ },
+ "886ab714ef": {
+  "first": {
+   "question": "The megamouth is a shark about 5 metres long that cruises the open ocean with its huge mouth wide open, straining out krill. No scientist had ever seen one until November 1976, off the island of Oahu in Hawaii, and it was so unlike any other shark that it was given a family of its own. How was that first megamouth found?",
+   "answer": "Caught in the sea anchor of a Navy ship",
+   "choices": [
+    "Caught in the sea anchor of a Navy ship",
+    "Washed up dead on a beach after a storm",
+    "Hooked on the long line of a tuna boat",
+    "Filmed from a deep-diving research submarine"
+   ],
+   "context": "A US Navy research ship had lowered two big parachute-like sea anchors more than 150 metres down to hold itself in place, and one came up with a 4.5-metre shark tangled in it. Only about 300 megamouths have been caught or seen since."
+  },
+  "first_hash": "8b2d52bdbb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8b2d52bdbb",
+    "was": {
+     "question": "The megamouth is a shark about 5 metres long that cruises the open ocean with its huge mouth wide open, straining out krill. No scientist had ever seen one until November 1976, off the island of Oahu in Hawaii, and it was so unlike any other shark that it was given a family of its own. How was that first megamouth found?",
+     "answer": "Caught in the sea anchor of a Navy ship",
+     "choices": [
+      "Caught in the sea anchor of a Navy ship",
+      "Washed up dead on a beach after a storm",
+      "Hooked on the long line of a tuna boat",
+      "Filmed from a deep-diving research submarine"
+     ],
+     "context": "A US Navy research ship had lowered two big parachute-like sea anchors more than 150 metres down to hold itself in place, and one came up with a 4.5-metre shark tangled in it. Only about 300 megamouths have been caught or seen since."
+    },
+    "why": "Any of the four finds could have happened; the stem now tells the find and how a tagged shark spent its days and nights, and asks why. Key changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Any of the four could have happened, no class teaches it, and the ship comes from nowhere. Tell the find in the stem (a Navy research ship had let two great parachutes down into deep water to hold it still, and one came up with the shark in it) and ask what a reader can reason to: why had so big a shark never been seen or hooked before?"
+  }
+ },
+ "193fa69cc6": {
+  "first": {
+   "question": "A survey team from Vietnam's Ministry of Forestry was exploring the Vu Quang forest in May 1992 when a hunter showed them a skull with a pair of long, straight, pointed horns. It came from a large animal no scientist knew: the saola, a shy forest dweller of the mountains between Vietnam and Laos. Which animals are its closest living relatives?",
+   "answer": "Wild cattle and buffalo",
+   "choices": [
+    "Wild cattle and buffalo",
+    "Goats and wild sheep",
+    "Oryxes and gazelles",
+    "Deer and muntjacs"
+   ],
+   "context": "Its horns recall an oryx's, and early studies placed it with the goats and sheep, among other guesses, but its DNA puts it in the cattle tribe, beside the buffalo, bison and yaks. No trained scientist has ever seen a saola in the wild; the last sure record is a camera-trap photo from 2013."
+  },
+  "first_hash": "dc8bd11042",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dc8bd11042",
+    "was": {
+     "question": "A survey team from Vietnam's Ministry of Forestry was exploring the Vu Quang forest in May 1992 when a hunter showed them a skull with a pair of long, straight, pointed horns. It came from a large animal no scientist knew: the saola, a shy forest dweller of the mountains between Vietnam and Laos. Which animals are its closest living relatives?",
+     "answer": "Wild cattle and buffalo",
+     "choices": [
+      "Wild cattle and buffalo",
+      "Goats and wild sheep",
+      "Oryxes and gazelles",
+      "Deer and muntjacs"
+     ],
+     "context": "Its horns recall an oryx's, and early studies placed it with the goats and sheep, among other guesses, but its DNA puts it in the cattle tribe, beside the buffalo, bison and yaks. No trained scientist has ever seen a saola in the wild; the last sure record is a camera-trap photo from 2013."
+    },
+    "why": "The only clue pointed to the oryx; the stem now tells that its looks misled people, that DNA ruled out oryx and goats, and what kind of horns it has, and deer, giraffes and rhinos give live choices."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that its horns made people think of an oryx or other antelope, and that its DNA was then compared with that of deer, goats, antelopes and cattle; give one body clue that leads to the cattle. The stem's only clue points at a wrong choice."
+  }
+ },
+ "4d127c61a1": {
+  "first": {
+   "question": "For centuries giant squid were known mostly from dead or dying ones washed ashore or caught in nets, and from pieces found in sperm whales' stomachs. Tsunemi Kubodera and Kyoichi Mori hung a camera and a bait squid on a line 900 metres down off Japan's Ogasawara Islands, and in September 2004 it photographed a living giant squid in the deep sea for the first time. What did the photographs show about how a giant squid hunts?",
+   "answer": "It strikes and tangles its prey in its long tentacles",
+   "choices": [
+    "It strikes and tangles its prey in its long tentacles",
+    "It drifts and eats whatever happens to float by",
+    "It hunts in packs that circle a school of fish",
+    "It waits on the sea floor with its arms spread"
+   ],
+   "context": "The squid struck the bait and snagged a tentacle on the hooks below it. The photos suggest that a giant squid attacks with its body held level and coils its two long tentacles round its prey in a ball, as a python does, so it is a far more active hunter than the old picture of a slow drifter; it tore free after four hours, leaving a 5.5-metre piece of tentacle on the line."
+  },
+  "first_hash": "679ef50c69",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "679ef50c69",
+    "was": {
+     "question": "For centuries giant squid were known mostly from dead or dying ones washed ashore or caught in nets, and from pieces found in sperm whales' stomachs. Tsunemi Kubodera and Kyoichi Mori hung a camera and a bait squid on a line 900 metres down off Japan's Ogasawara Islands, and in September 2004 it photographed a living giant squid in the deep sea for the first time. What did the photographs show about how a giant squid hunts?",
+     "answer": "It strikes and tangles its prey in its long tentacles",
+     "choices": [
+      "It strikes and tangles its prey in its long tentacles",
+      "It drifts and eats whatever happens to float by",
+      "It hunts in packs that circle a school of fish",
+      "It waits on the sea floor with its arms spread"
+     ],
+     "context": "The squid struck the bait and snagged a tentacle on the hooks below it. The photos suggest that a giant squid attacks with its body held level and coils its two long tentacles round its prey in a ball, as a python does, so it is a far more active hunter than the old picture of a slow drifter; it tore free after four hours, leaving a 5.5-metre piece of tentacle on the line."
+    },
+    "why": "The stem never told the old picture or what the squid did at the bait, so a drifter fitted; it now tells both, and how a squid's limbs are made, and three live ways of seizing prey stand beside the key. Key reworded."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that many scientists had pictured the giant squid as a slow, weak drifter, and that the camera caught it going for the bait. Then ask what the pictures showed of how it hunts. A drifter that eats what floats by still fits a squid photographed beside a hanging bait."
+  }
+ },
+ "8cd88a3cc5": {
+  "first": {
+   "question": "Ringerl, a small tree dweller of the raccoon family, came to American zoos from the mountains of Colombia in 1967, labelled an olingo. Keepers moved her from zoo to zoo in the hope that she would breed with olingos, but she never did. Decades later Kristofer Helgen's team studied her DNA alongside old museum skins and skulls. What was she?",
+   "answer": "A member of a species no one had named",
+   "choices": [
+    "A member of a species no one had named",
+    "A kinkajou, a look-alike from another genus",
+    "A hybrid of an olingo and a kinkajou",
+    "An olingo too old by then to have young"
+   ],
+   "context": "Ringerl was an olinguito, a species of the Andean cloud forests that museums had held for more than a century under the names of other olingos. Helgen first noticed its smaller, differently shaped skulls and teeth, DNA confirmed it, and in 2013 it became the first new species of the order Carnivora named in the Americas in 35 years."
+  },
+  "first_hash": "f03bc37533",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f03bc37533",
+    "was": {
+     "question": "Ringerl, a small tree dweller of the raccoon family, came to American zoos from the mountains of Colombia in 1967, labelled an olingo. Keepers moved her from zoo to zoo in the hope that she would breed with olingos, but she never did. Decades later Kristofer Helgen's team studied her DNA alongside old museum skins and skulls. What was she?",
+     "answer": "A member of a species no one had named",
+     "choices": [
+      "A member of a species no one had named",
+      "A kinkajou, a look-alike from another genus",
+      "A hybrid of an olingo and a kinkajou",
+      "An olingo too old by then to have young"
+     ],
+     "context": "Ringerl was an olinguito, a species of the Andean cloud forests that museums had held for more than a century under the names of other olingos. Helgen first noticed its smaller, differently shaped skulls and teeth, DNA confirmed it, and in 2013 it became the first new species of the order Carnivora named in the Americas in 35 years."
+    },
+    "why": "A cross or a mislabelled kinkajou fitted, since the stem never said what the skins and DNA showed; it now tells that museums held a century of wild animals just like her, unlike olingos in skull, teeth and DNA. Key unchanged."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the team found: her DNA matched neither the olingos nor the kinkajou, but it did match some skins that had lain in museum drawers under the olingo's name. As told, a kinkajou or a hybrid fits just as well."
+  }
+ }
+}

@@ -133,3 +133,30 @@ F24. The yearly animal figure as the sources state it: from 2015 to 2020 scienti
 F25. Erwin's 1,200 beetle species from Luehea seemannii was a count plus an allowance: in his own words he "added 206 (weevils) to the Luehea count and rounded to 1,200 for convenience" (the Erwin and Scott 1980 count is given as 945 beetle species). So the context says Erwin "put the beetles at about 1,200 kinds".
   - https://repository.si.edu/handle/10088/4383 (Erwin 1982, The Coleopterists Bulletin 36(1): 74-75; the quoted sentence via a search summary of the paper's text)
   - https://en.wikipedia.org/wiki/Luehea_seemannii (945 beetle species in the Panama Canal Zone study; via search summary)
+
+## Added in the mend (2026-12-28)
+F26. Collecting beetles in a rainforest crown. For a long time research was held back by the lack of ways to get up there, and most methods do not reach the uppermost branches, which fogging does. Light traps catch more night-active than day-active insects; some kinds of beetles are strictly day-active and others night-active; fogging also brings down insects that are sitting still. Beetles live on trees from the bark to the leaves and flowers.
+  - https://en.wikipedia.org/wiki/Canopy_research ("was hampered for a long time by lack of means of access to the tree canopies")
+  - https://journals.flvc.org/selbyana/article/download/122798/121741 (via search summary: most methods do not allow access to the uppermost branches; fogging samples the top of the canopy, usually inaccessible to other methods)
+  - https://pmc.ncbi.nlm.nih.gov/articles/PMC11139999 (via search summary: light traps over-sample nocturnal insects; canopy fogging "inadvertently capture[s] inactive individuals")
+  - https://en.wikipedia.org/wiki/Beetle ("from trees and their bark to flowers, leaves, and underground near roots")
+
+F27. Johnston and the okapi's tracks (his 1899-1900 expedition). He took the okapi for a member of the horse family. Guides showed him okapi tracks in the Ituri forest; because they had been made by a cloven-hoofed animal, he concluded that they could not be an okapi's but must be those of a big antelope such as an eland, and he refused to follow the trail. (He had heard of "more than one hoof on each foot" and thought for a while of a late-surviving fossil horse, so neither the question nor the card says that he expected a one-hoofed animal.) The skin that Eriksson got had cloven hooves, "thereby confirming what Johnston had heard"; they fell away before it reached Johnston.
+  - https://tetzoo.com/blog/2023/4/11/the-discovery-of-the-okapi-part-1 ("Because they were made by a cloven-hoofed animal, he concluded that they couldn't be Okapi tracks but must be those made a big antelope, like an eland"; "he refused to follow the trail")
+  - https://en.wikipedia.org/wiki/Okapi ("while he had expected to be on the trail of some sort of forest-dwelling horse, the tracks were of a cloven-hoofed beast")
+
+F28. A 4.9 m megamouth caught off Dana Point, California, on 21 October 1990 was fitted with a sound tag and followed for 50.5 hours (Nelson and colleagues, Environmental Biology of Fishes, 1997): it kept to about 120-166 m by day and 12-25 m by night, changing depth at each dusk and dawn. Writers since take it that it was following its food (an inference, so "most likely"). A 2024 tagging study found other megamouths deeper still by day (200-1,000 m) and nearer the surface at night.
+  - https://en.wikipedia.org/wiki/Megamouth_shark ("During the day, the shark swam at a depth around 120-160 m"; "as the sun set, it would ascend and spend the night at depths between 12 and 25 m"; a pattern "seen in many marine animals as they track the movement of plankton in the water column")
+  - https://grokipedia.com/page/Megamouth_shark (120-166 m by day, 12-25 m at night; "where euphausiids and other plankton ascend nocturnally in response to reduced light levels")
+  - https://www.doi.org/10.1023/A:1007369619576 (the paper; abstract via search summary)
+
+F29. Krill feed mainly on tiny drifting algae; they spend the day deeper and rise at night toward the surface, apparently to keep clear of hunters that need light.
+  - https://en.wikipedia.org/wiki/Krill ("feed on phytoplankton"; "they spend the day at greater depths and rise during the night toward the surface"; deeper "apparently to reduce encounters with predators and to conserve energy")
+  - https://en.wikipedia.org/wiki/Diel_vertical_migration ("Light-dependent predation by fish is a common pressure that causes DVM behavior in zooplankton and krill")
+
+F30. The horns of the cattle family (Bovidae, the saola with them) are unbranched, a core of live bone in a permanent sheath of keratin. A deer's antlers are bone with no sheath, shed and grown again each year; a giraffe's ossicones are covered with furred skin; a rhinoceros's horn has no bone core.
+  - https://en.wikipedia.org/wiki/Bovidae ("a permanent sheath of keratin")
+  - https://en.wikipedia.org/wiki/Horn_(anatomy) ("a covering of keratin and other proteins surrounding a core of live bone"; ossicones "covered with furred skin"; rhinoceros horns "do not have a bone core")
+
+F31. A giant squid has eight arms and two much longer feeding tentacles, and seizes prey with the two tentacles.
+  - https://en.wikipedia.org/wiki/Giant_squid ("eight arms, and two longer tentacles"; "They catch prey using the two tentacles, gripping it with serrated sucker rings on the ends")
