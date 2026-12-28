@@ -442,20 +442,12 @@
    "needs": "The stem says that the seas fell, which points straight at the crawlers of the shallow floor. Tell the surprise (the open-sea kinds died out and those that began life on the bottom came through) and ask what may have failed for the swimmers, such as the drifting food they lived on."
   },
   "check": {
-   "of": "caeb938d8d8f",
-   "round": "k8",
-   "verdict": "fail",
-   "why": "The new stem, key, context and card match the abstract (all kinds with open-water adults gone; those with wholly drifting young 'all but disappeared'; those whose young drifted, then settled, 'suffered least'; 'the proportion of the life cycle spent in the water column ... was a critical factor'). But the new wrong choice 'How near it lived to the spreading sheets of ice' is partly true by the same abstract: the surviving genera with drifting young had been 'severely constricted to lower latitude' provinces, far from the ice, and the two scientists name 'biogeographic restriction' among the causes of the loss. So they did think that where a kind lived helped to settle its fate. A choice that the stem itself rules out (the swimmers all died) is 'How fast it could move away as the seas fell'.",
+   "of": "24aa0b08eefb",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://api.openalex.org/works/doi:10.1017/S0094837300009313?select=title,abstract_inverted_index",
     "https://www.cambridge.org/core/journals/paleobiology/article/larval-ecology-life-history-strategies-and-patterns-of-extinction-and-survivorship-among-ordovician-trilobites/ABD0735C7F5312639FE775B71FA7D087"
-   ],
-   "fix": [
-    [
-     "How near it lived to the spreading sheets of ice",
-     "How fast it could move away as the seas fell",
-     "where it lived mattered too"
-    ]
    ]
   }
  }

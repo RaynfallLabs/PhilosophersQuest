@@ -360,21 +360,13 @@
    "needs": "Say how the birds and the bugs live: the mud nests are packed wall to wall under a cliff or bridge, from a few nests to thousands, and the bugs crawl from nest to nest or ride in on visiting birds. Without it, 'large and small alike' fits, and so does the idea that a large colony shares the bugs out."
   },
   "check": {
-   "of": "aed02d6f761f",
-   "round": "k6",
+   "of": "f8a2f10602cc",
+   "round": "k11",
    "verdict": "pass",
    "why": "",
-   "note": "The abstract says that half the nests were fumigated 'in some colonies' (11 of them in 1984); the card's 'each colony' is too wide.",
    "sources": [
     "https://digitalcommons.unl.edu/natrespapers/470",
     "https://cliffswallow.org/_files/ugd/1f12c8_94088f1820064c7e82e539a3ad4ce8a6.pdf"
-   ],
-   "fix": [
-    [
-     "card: in half the nests of each colony.",
-     "in half the nests of several colonies.",
-     "only some colonies were sprayed"
-    ]
    ]
   }
  }
