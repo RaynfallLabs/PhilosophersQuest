@@ -516,20 +516,14 @@
    "needs": "Say that in the real sky the stars seem to turn about the North Star, which stays still, and that nobody knew whether buntings hatch with a map of the stars or learn which one stands still; and that they were tested under the same false sky."
   },
   "check": {
-   "of": "4d3474ae7796",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The last sentence of the context says it of all grown buntings. Emlen's own report (1972) says that shutting out the northern sky upset \"the orientation of most buntings\": one bird needed the whole area within 35 degrees of the North Star, another only a small part of it, and \"for one additional bird, the northern stars were not essential at all\". The new sentences on magnetism are right.",
+   "of": "1e68dcbf90f3",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19720017424.pdf",
-    "https://scilit.com/publications/13911db18e31147d0347a29b43837e3d"
-   ],
-   "fix": [
-    [
-     "Grown buntings under a planetarium sky lose their way when the stars within about 35 degrees of the North Star are blacked out.",
-     "When he blacked out the stars within about 35 degrees of the North Star, most grown buntings lost their way, though one could still steer without them.",
-     "one did without those stars"
-    ]
+    "https://nationalzoo.si.edu/migratory-birds/news/stellar-migrant",
+    "https://www.discovermagazine.com/planet-earth/from-songbirds-to-dung-beetles-these-animals-can-navigate-by-starlight"
    ]
   }
  }

@@ -328,22 +328,14 @@
    "needs": "Say what the thing is good for: a leatherback has no teeth, its food is soft and slippery, and it has to squeeze out the seawater that it gulps without losing the jellyfish. Then ask what holds the bag as well."
   },
   "check": {
-   "of": "041aea18e72f",
-   "round": "k2",
+   "of": "111865210d9b",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://blog.nature.org/2024/05/26/meet-the-leatherback-a-giant-deep-diving-migrant-of-the-open-seas/",
-    "https://www.floridaocean.org/node/2676",
-    "https://www.nhm.ac.uk/discover/giant-prehistoric-turtles.html",
-    "https://ocean.si.edu/what-largest-sea-turtle-sea-turtle-size-comparison-chart"
-   ],
-   "fix": [
-    [
-     "A leatherback, the largest of all turtles,",
-     "A leatherback, the largest of all living turtles,",
-     "extinct Archelon was far bigger"
-    ]
+    "https://seamap.env.duke.edu/species/173843/html",
+    "https://www.dal.ca/news/2009/03/23/leatherbacks.html"
    ]
   }
  },
@@ -399,21 +391,13 @@
    "needs": "Say how a condor lives: it eats only dead animals, among them deer and pigs that hunters have shot. The stem leaves this to one of the choices, and old gasoline lead in the soil sounds as likely."
   },
   "check": {
-   "of": "b84f9248d0b8",
-   "round": "k2",
+   "of": "5efde2cc7ece",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The paper tells of five lead-poisoned condors that roosted on or near one old fire lookout tower, so \"one case\" reads as one bird.",
    "sources": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3396531/",
     "https://news.ucsc.edu/2012/06/condors-and-lead/"
-   ],
-   "fix": [
-    [
-     "Old paint was to blame in one case, where the lead matched the paint of a tower on which condors roosted.",
-     "Old paint was to blame for a few of the birds, whose lead matched the paint of an old fire tower on which they roosted.",
-     "five birds, not one bird"
-    ]
    ]
   }
  }

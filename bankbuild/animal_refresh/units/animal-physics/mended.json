@@ -190,20 +190,13 @@
    "needs": "The stem never says what was being tested, and any result fits. Say that some thought a thin film of water glued the hairs on, which should fail where water beads up, while others thought that the hairs and the wall pull on each other directly, wet or not. Then ask which idea won, or what the result was."
   },
   "check": {
-   "of": "a2260a63f177",
-   "round": "k2",
+   "of": "4fbfbac25eaf",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431",
     "https://en.wikipedia.org/wiki/Synthetic_setae"
-   ],
-   "fix": [
-    [
-     "What is left is the faint pull between molecules",
-     "The team concluded that the hairs hold by the faint pull between molecules",
-     "this test ruled out water only"
-    ]
    ]
   }
  },
@@ -259,20 +252,13 @@
    "needs": "The first sentence itself says that the claw snaps shut with a crack, so the two halves banging is the natural answer. Say that the pictures and the sound, set side by side, showed the crack coming just after the claw had already closed, and that the claw had shot out a jet too fast for the water to follow."
   },
   "check": {
-   "of": "18d84fa733c0",
-   "round": "k2",
+   "of": "f03b667bbc6d",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.sciencedaily.com/releases/2000/09/000922072104.htm",
     "https://physicsworld.com/a/the-bubble-bursts-for-shrimps/"
-   ],
-   "fix": [
-    [
-     "tickled pistol shrimp with a paintbrush in a tank, filmed",
-     "tickled pistol shrimp in a tank with a paintbrush to make them snap, filmed",
-     "says why they were tickled"
-    ]
    ]
   }
  },
@@ -328,26 +314,13 @@
    "needs": "'What about the spray?' could be its speed, heat, aim or shape, and one loud pop points to one big blast. Tell that the spray looked like one jet until the film was slowed and showed hundreds of tiny blasts a second, and ask what the pauses do for the beetle (they let its chamber cool and refill)."
   },
   "check": {
-   "of": "6544e1cd3ec3",
-   "round": "k2",
+   "of": "323d7d90ad74",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://news.mit.edu/2015/how-bombardier-beetles-produce-defensive-spray-0430",
-    "https://www.nationalgeographic.com/science/article/how-this-beetle-creates-500-explosions-per-second-in-its-bum",
     "https://en.wikipedia.org/wiki/Bombardier_beetle"
-   ],
-   "fix": [
-    [
-     "Each explosion presses on a soft membrane that closes the valve.",
-     "Each explosion seems to press on a soft membrane that closes the valve.",
-     "MIT itself says \"seems\""
-    ],
-    [
-     "A team at MIT worked this out in 2015",
-     "A team led from MIT worked this out in 2015",
-     "Arizona and Brookhaven shared it"
-    ]
    ]
   }
  },
@@ -403,27 +376,13 @@
    "needs": "Say that the spider breathes the air in the dome, and that the oxygen it carries down would last it far less than a day. That rules out a whole day's oxygen carried at once, which fits the stem as it is."
   },
   "check": {
-   "of": "beecd9ebffab",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The stem and the key are right. The new reason in the context is false: 'more spreads in from the water, where there is more of it'. There is far less oxygen in the water: a litre of fresh water holds about 8 cubic centimetres of it, a litre of air about 210, so even a half-used bubble holds more. Oxygen moves by its pressure: as the spider breathes, the pressure of the oxygen in the dome drops below that of the oxygen in the water, and more comes in. The card's last clause teaches the same wrong rule ('from where there is more to where there is less').",
+   "of": "bbbc82273644",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Diving_bell_spider",
-    "https://en.wikipedia.org/wiki/Gill",
-    "https://genent.cals.ncsu.edu/bug-bytes/aquatic-respiration/",
     "https://www.nationalgeographic.com/science/article/the-diving-bell-and-the-spider"
-   ],
-   "fix": [
-    [
-     "As the spider uses up its oxygen, more spreads in from the water, where there is more of it, and carbon dioxide spreads out.",
-     "As the spider breathes, the pressure of the oxygen in the dome drops below that of the oxygen in the water. So more oxygen spreads in, and carbon dioxide spreads out.",
-     "water holds less, pressure decides"
-    ],
-    [
-     "card: from where there is more to where there is less",
-     "from where its pressure is higher to where it is lower",
-     "water holds less, pressure decides"
-    ]
    ]
   }
  }

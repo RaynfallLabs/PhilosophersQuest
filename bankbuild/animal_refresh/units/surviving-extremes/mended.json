@@ -146,165 +146,13 @@
    "needs": "Every other hibernator that a student knows stops just above freezing, so the best reasoner picks that. Tell that the soil round the nest falls far below freezing and that the squirrels' bodies fell to about 3 degrees below; then ask why they did not turn to ice, or what they do every few weeks to stay alive."
   },
   "check": {
-   "of": "4e90303a03d8",
-   "round": "k2",
+   "of": "3ccd0da16dfa",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "Clearing the blood of specks is still called the leading explanation and has not been proved; the stem and the context both say so.",
    "sources": [
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:2740905&resultType=core&format=json",
-    "https://en.wikipedia.org/wiki/Arctic_ground_squirrel",
-    "https://audubon.org/news/arctic-ground-squirrels-active-now-supercooled-all-winter",
+    "https://scilit.net/publications/3242917877e4537c9e97cdae4a73e159",
     "https://uaf.edu/centennial/uaf100/ideas/frozen-squirrels.php"
-   ],
-   "fix": [
-    [
-     "He tested the blood of squirrels that cold. It held no antifreeze, and it was no saltier or sweeter than usual.",
-     "He tested the blood of squirrels chilled below freezing. He found no antifreeze in it, and it was no saltier or sweeter than usual.",
-     "tested below zero, found no sign"
-    ],
-    [
-     "Ice needs something to start on, such as a speck or a tiny crystal.",
-     "Only a few degrees below freezing, ice needs something to start on, such as a speck or a tiny crystal.",
-     "far colder water freezes alone"
-    ]
-   ]
-  }
- },
- "1981a673f1": {
-  "first": {
-   "question": "A northern elephant seal spends months at sea on each long feeding trip, diving again and again. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. How does an elephant seal sleep out at sea?",
-   "answer": "In naps, deep down during its dives",
-   "choices": [
-    "In naps, deep down during its dives",
-    "In naps, afloat at the surface between dives",
-    "In naps, hanging upright near the surface",
-    "Not at all, until it is back ashore"
-   ],
-   "context": "Its naps last about ten minutes, inside dives about half an hour long. A seal first glides down in steady, slow-wave sleep; then, in rapid-eye-movement (REM) sleep, its muscles go slack and it rolls upside down and drifts in a slow spiral, like a falling leaf. Deep down it is safer from the sharks and killer whales near the surface, where it stays only a minute or two to breathe, and it averages about two hours of sleep a day at sea."
-  },
-  "first_hash": "3c7d6ae7cd",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "3c7d6ae7cd",
-    "was": {
-     "question": "A northern elephant seal spends months at sea on each long feeding trip, diving again and again. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. How does an elephant seal sleep out at sea?",
-     "answer": "In naps, deep down during its dives",
-     "choices": [
-      "In naps, deep down during its dives",
-      "In naps, afloat at the surface between dives",
-      "In naps, hanging upright near the surface",
-      "Not at all, until it is back ashore"
-     ],
-     "context": "Its naps last about ten minutes, inside dives about half an hour long. A seal first glides down in steady, slow-wave sleep; then, in rapid-eye-movement (REM) sleep, its muscles go slack and it rolls upside down and drifts in a slow spiral, like a falling leaf. Deep down it is safer from the sharks and killer whales near the surface, where it stays only a minute or two to breathe, and it averages about two hours of sleep a day at sea."
-    },
-    "why": "An air-breather would seem to nap best afloat, and nothing spoke against it. The stem now gives the danger at the surface, the minute or two spent there and the ten-minute naps, which cannot fit into it."
-   },
-   {
-    "round": "p3",
-    "from": "1981a673f1",
-    "was": {
-     "question": "A northern elephant seal spends months at sea on each long feeding trip. It breathes air, but it comes up for only a minute or two at a time. Sharks and killer whales can catch it most easily at the surface. Then it dives again, for about half an hour. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. The caps showed that the seals did sleep at sea, about two hours a day in all, in naps of some ten minutes each. Where did they take these naps?",
-     "answer": "Deep under water, partway through a dive",
-     "choices": [
-      "Deep under water, partway through a dive",
-      "Afloat at the surface, between two dives",
-      "Hanging upright, just below the surface",
-      "Hauled out on a beach, halfway through a trip"
-     ],
-     "context": "A seal first glides down in steady, slow-wave sleep. Then, in rapid-eye-movement (REM) sleep, its muscles go slack, and it rolls upside down and drifts in a slow spiral, like a falling leaf. Down there it is safer from the hunters near the surface. On land, in the breeding season, it sleeps about ten hours a day."
-    },
-    "why": "the source says over ten"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "An animal that breathes air would seem to nap best afloat, and nothing told speaks against it. Say that great white sharks and orcas hunt seals near the surface, that a seal spends only a minute or two there between dives, and that it can hold its breath for half an hour or more."
-  },
-  "check": {
-   "of": "4bcc1215b063",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://news.ucsc.edu/2023/04/sleeping-seals/"
-   ],
-   "fix": [
-    [
-     "it sleeps about ten hours a day.",
-     "it sleeps more than ten hours a day.",
-     "the source says over ten"
-    ]
-   ]
-  }
- },
- "557b76f443": {
-  "first": {
-   "question": "The Saharan silver ant stays in its nest through the cool desert morning and comes out to forage around midday, for only about ten minutes, when the sand can reach 70°C. The ant itself begins to fail at about 53°C. Why does it wait for the hottest part of the day?",
-   "answer": "Its lizard hunters are sheltering from the heat",
-   "choices": [
-    "Its lizard hunters are sheltering from the heat",
-    "Its underground nest grows too hot to stay in",
-    "The high sun shows it the way back home",
-    "The flowers it sips from open at midday"
-   ],
-   "context": "At midday the lizards that hunt it hide from the heat, leaving the ant a few safe minutes to gather insects and other small animals the heat has killed. Its silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, keeping it cooler than it would be without them."
-  },
-  "first_hash": "24b34ff901",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "24b34ff901",
-    "was": {
-     "question": "The Saharan silver ant stays in its nest through the cool desert morning and comes out to forage around midday, for only about ten minutes, when the sand can reach 70°C. The ant itself begins to fail at about 53°C. Why does it wait for the hottest part of the day?",
-     "answer": "Its lizard hunters are sheltering from the heat",
-     "choices": [
-      "Its lizard hunters are sheltering from the heat",
-      "Its underground nest grows too hot to stay in",
-      "The high sun shows it the way back home",
-      "The flowers it sips from open at midday"
-     ],
-     "context": "At midday the lizards that hunt it hide from the heat, leaving the ant a few safe minutes to gather insects and other small animals the heat has killed. Its silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, keeping it cooler than it would be without them."
-    },
-    "why": "What the ant eats and what eats it were missing, so the hunter in the answer came from nowhere. The stem now tells both and asks what makes the hour safe; the morning in the nest rules out 'eaten its fill' and 'hunts by night'."
-   },
-   {
-    "round": "p3",
-    "from": "557b76f443",
-    "was": {
-     "question": "The Saharan silver ant gathers insects that have died of the heat. A small lizard digs its burrow close to the ants' nests, and it snaps up any ant that it can catch. All through the cool morning the ants stay below. Then, around midday, when the sand can reach 70°C, hundreds of them pour out together for about ten minutes. An ant itself begins to fail at about 53°C. Why is so deadly an hour the safest one for them?",
-     "answer": "The lizard has gone underground to escape the heat",
-     "choices": [
-      "The lizard has gone underground to escape the heat",
-      "The lizard has eaten its fill of ants by then",
-      "The lizard sleeps all day and hunts only at night",
-      "The lizard cannot swallow ants that are so hot"
-     ],
-     "context": "The lizard cannot stand as much heat as the ants can. Once it has hidden, they have a few minutes to work before the heat drives them in as well; if they came out earlier, it would catch them. Their silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, which keeps an ant cooler than it would be without them."
-    },
-    "why": "it would not catch all"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what it eats and what eats it: it runs out to gather insects that the heat has killed, and a desert lizard often waits near the nest to snap up ants. Now the flowers and the sun as a guide cannot be ruled out, and the enemy in the answer comes from nowhere."
-  },
-  "check": {
-   "of": "410a2af91819",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.downtoearth.org.in/environment/ants-forage-at-safe-temperatures-30205",
-    "https://dx.doi.org/10.1038/357586a0"
-   ],
-   "fix": [
-    [
-     "if they came out earlier, it would catch them.",
-     "if they came out earlier, it would still be out to catch them.",
-     "it would not catch all"
-    ]
    ]
   }
  },
@@ -360,25 +208,185 @@
    "needs": "Say what the camel stands to lose: a person in such heat keeps an even temperature by sweating, and sweat is water that a thirsty camel cannot spare. Then a reader can reason that it lets the heat build up and gives it off in the cold night."
   },
   "check": {
-   "of": "38386d54f8e7",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The key is right, but the new wrong choice \"It rose a little higher each day until it drank\" is partly true as well. In the camels that Bouaouda and others kept short of water (2014), the daily swing grew from day to day and the average temperature crept up, from 36.39 degrees in the first dry days to 36.95 in the last four (read in a search summary of the paper; its page would not open). Make it a rise with no fall at night: \"It climbed day and night until the camel drank\", and its partner \"It sank day and night until the camel drank\".",
+   "of": "c80caa6cb3f0",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4270234",
-    "https://www.pubmed.gov/25263204/",
-    "https://biology.duke.edu/news/studying-extreme-environments-knut-schmidt-nielsen-reoriented-biology"
+    "https://biology.duke.edu/news/studying-extreme-environments-knut-schmidt-nielsen-reoriented-biology",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4270234"
+   ]
+  }
+ },
+ "f2ba505232": {
+  "first": {
+   "question": "A northern elephant seal spends months at sea on each long feeding trip, diving again and again. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. How does an elephant seal sleep out at sea?",
+   "answer": "In naps, deep down during its dives",
+   "choices": [
+    "In naps, deep down during its dives",
+    "In naps, afloat at the surface between dives",
+    "In naps, hanging upright near the surface",
+    "Not at all, until it is back ashore"
+   ],
+   "context": "Its naps last about ten minutes, inside dives about half an hour long. A seal first glides down in steady, slow-wave sleep; then, in rapid-eye-movement (REM) sleep, its muscles go slack and it rolls upside down and drifts in a slow spiral, like a falling leaf. Deep down it is safer from the sharks and killer whales near the surface, where it stays only a minute or two to breathe, and it averages about two hours of sleep a day at sea."
+  },
+  "first_hash": "3c7d6ae7cd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3c7d6ae7cd",
+    "was": {
+     "question": "A northern elephant seal spends months at sea on each long feeding trip, diving again and again. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. How does an elephant seal sleep out at sea?",
+     "answer": "In naps, deep down during its dives",
+     "choices": [
+      "In naps, deep down during its dives",
+      "In naps, afloat at the surface between dives",
+      "In naps, hanging upright near the surface",
+      "Not at all, until it is back ashore"
+     ],
+     "context": "Its naps last about ten minutes, inside dives about half an hour long. A seal first glides down in steady, slow-wave sleep; then, in rapid-eye-movement (REM) sleep, its muscles go slack and it rolls upside down and drifts in a slow spiral, like a falling leaf. Deep down it is safer from the sharks and killer whales near the surface, where it stays only a minute or two to breathe, and it averages about two hours of sleep a day at sea."
+    },
+    "why": "An air-breather would seem to nap best afloat, and nothing spoke against it. The stem now gives the danger at the surface, the minute or two spent there and the ten-minute naps, which cannot fit into it."
+   },
+   {
+    "round": "p3",
+    "from": "1981a673f1",
+    "was": {
+     "question": "A northern elephant seal spends months at sea on each long feeding trip. It breathes air, but it comes up for only a minute or two at a time. Sharks and killer whales can catch it most easily at the surface. Then it dives again, for about half an hour. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. The caps showed that the seals did sleep at sea, about two hours a day in all, in naps of some ten minutes each. Where did they take these naps?",
+     "answer": "Deep under water, partway through a dive",
+     "choices": [
+      "Deep under water, partway through a dive",
+      "Afloat at the surface, between two dives",
+      "Hanging upright, just below the surface",
+      "Hauled out on a beach, halfway through a trip"
+     ],
+     "context": "A seal first glides down in steady, slow-wave sleep. Then, in rapid-eye-movement (REM) sleep, its muscles go slack, and it rolls upside down and drifts in a slow spiral, like a falling leaf. Down there it is safer from the hunters near the surface. On land, in the breeding season, it sleeps about ten hours a day."
+    },
+    "why": "the source says over ten"
+   },
+   {
+    "round": "p10",
+    "from": "1981a673f1",
+    "was": {
+     "question": "A northern elephant seal spends months at sea on each long feeding trip. It breathes air, but it comes up for only a minute or two at a time. Sharks and killer whales can catch it most easily at the surface. Then it dives again, for about half an hour. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. The caps showed that the seals did sleep at sea, about two hours a day in all, in naps of some ten minutes each. Where did they take these naps?",
+     "answer": "Deep under water, partway through a dive",
+     "choices": [
+      "Deep under water, partway through a dive",
+      "Afloat at the surface, between two dives",
+      "Hanging upright, just below the surface",
+      "Hauled out on a beach, halfway through a trip"
+     ],
+     "context": "A seal first glides down in steady, slow-wave sleep. Then, in rapid-eye-movement (REM) sleep, its muscles go slack, and it rolls upside down and drifts in a slow spiral, like a falling leaf. Down there it is safer from the hunters near the surface. On land, in the breeding season, it sleeps more than ten hours a day."
+    },
+    "why": "the caps did not show it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "An animal that breathes air would seem to nap best afloat, and nothing told speaks against it. Say that great white sharks and orcas hunt seals near the surface, that a seal spends only a minute or two there between dives, and that it can hold its breath for half an hour or more."
+  },
+  "check": {
+   "of": "38ec8ee7da45",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The caps, on 13 young seals, showed the naps. The two hours a day came from another step: the team worked it out from the dive records of 334 grown seals. The stem says that the caps showed both. The new words leave the dives out, since they would point to the key.",
+   "sources": [
+    "https://news.ucsc.edu/2023/04/sleeping-seals/",
+    "https://par.nsf.gov/servlets/purl/10440726"
    ],
    "fix": [
     [
-     "It rose a little higher each day until it drank",
-     "It climbed day and night until the camel drank",
-     "the old one is partly true"
-    ],
+     "about two hours a day in all, in naps of some ten minutes each. Where did they take these naps?",
+     "in naps of some ten minutes each. By the team's reckoning, the naps add up to about two hours a day. Where did the seals take them?",
+     "the caps did not show it"
+    ]
+   ]
+  }
+ },
+ "2205878c0d": {
+  "first": {
+   "question": "The Saharan silver ant stays in its nest through the cool desert morning and comes out to forage around midday, for only about ten minutes, when the sand can reach 70°C. The ant itself begins to fail at about 53°C. Why does it wait for the hottest part of the day?",
+   "answer": "Its lizard hunters are sheltering from the heat",
+   "choices": [
+    "Its lizard hunters are sheltering from the heat",
+    "Its underground nest grows too hot to stay in",
+    "The high sun shows it the way back home",
+    "The flowers it sips from open at midday"
+   ],
+   "context": "At midday the lizards that hunt it hide from the heat, leaving the ant a few safe minutes to gather insects and other small animals the heat has killed. Its silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, keeping it cooler than it would be without them."
+  },
+  "first_hash": "24b34ff901",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "24b34ff901",
+    "was": {
+     "question": "The Saharan silver ant stays in its nest through the cool desert morning and comes out to forage around midday, for only about ten minutes, when the sand can reach 70°C. The ant itself begins to fail at about 53°C. Why does it wait for the hottest part of the day?",
+     "answer": "Its lizard hunters are sheltering from the heat",
+     "choices": [
+      "Its lizard hunters are sheltering from the heat",
+      "Its underground nest grows too hot to stay in",
+      "The high sun shows it the way back home",
+      "The flowers it sips from open at midday"
+     ],
+     "context": "At midday the lizards that hunt it hide from the heat, leaving the ant a few safe minutes to gather insects and other small animals the heat has killed. Its silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, keeping it cooler than it would be without them."
+    },
+    "why": "What the ant eats and what eats it were missing, so the hunter in the answer came from nowhere. The stem now tells both and asks what makes the hour safe; the morning in the nest rules out 'eaten its fill' and 'hunts by night'."
+   },
+   {
+    "round": "p3",
+    "from": "557b76f443",
+    "was": {
+     "question": "The Saharan silver ant gathers insects that have died of the heat. A small lizard digs its burrow close to the ants' nests, and it snaps up any ant that it can catch. All through the cool morning the ants stay below. Then, around midday, when the sand can reach 70°C, hundreds of them pour out together for about ten minutes. An ant itself begins to fail at about 53°C. Why is so deadly an hour the safest one for them?",
+     "answer": "The lizard has gone underground to escape the heat",
+     "choices": [
+      "The lizard has gone underground to escape the heat",
+      "The lizard has eaten its fill of ants by then",
+      "The lizard sleeps all day and hunts only at night",
+      "The lizard cannot swallow ants that are so hot"
+     ],
+     "context": "The lizard cannot stand as much heat as the ants can. Once it has hidden, they have a few minutes to work before the heat drives them in as well; if they came out earlier, it would catch them. Their silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, which keeps an ant cooler than it would be without them."
+    },
+    "why": "it would not catch all"
+   },
+   {
+    "round": "p10",
+    "from": "557b76f443",
+    "was": {
+     "question": "The Saharan silver ant gathers insects that have died of the heat. A small lizard digs its burrow close to the ants' nests, and it snaps up any ant that it can catch. All through the cool morning the ants stay below. Then, around midday, when the sand can reach 70°C, hundreds of them pour out together for about ten minutes. An ant itself begins to fail at about 53°C. Why is so deadly an hour the safest one for them?",
+     "answer": "The lizard has gone underground to escape the heat",
+     "choices": [
+      "The lizard has gone underground to escape the heat",
+      "The lizard has eaten its fill of ants by then",
+      "The lizard sleeps all day and hunts only at night",
+      "The lizard cannot swallow ants that are so hot"
+     ],
+     "context": "The lizard cannot stand as much heat as the ants can. Once it has hidden, they have a few minutes to work before the heat drives them in as well; if they came out earlier, it would still be out to catch them. Their silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, which keeps an ant cooler than it would be without them."
+    },
+    "why": "a few scouts keep watch"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what it eats and what eats it: it runs out to gather insects that the heat has killed, and a desert lizard often waits near the nest to snap up ants. Now the flowers and the sun as a guide cannot be ruled out, and the enemy in the answer comes from nowhere."
+  },
+  "check": {
+   "of": "8df37f78a690",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "A few scouts are out from early morning; they test the heat and watch for the lizards to go in. Sources differ on the outing: about ten minutes a day, or a burst of three or four.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saharan_silver_ant",
+    "https://www.downtoearth.org.in/environment/ants-forage-at-safe-temperatures-30205",
+    "https://dx.doi.org/10.1038/357586a0"
+   ],
+   "fix": [
     [
-     "It fell a little lower each day until it drank",
-     "It sank day and night until the camel drank",
-     "keeps the pair alike"
+     "All through the cool morning the ants stay below.",
+     "Through the cool morning nearly all the ants stay below.",
+     "a few scouts keep watch"
     ]
    ]
   }

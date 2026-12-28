@@ -301,20 +301,13 @@
    "needs": "Say that her caterpillars will eat yucca seeds and that a yucca flower sets no seed by itself. Without that, packing the pollen beside her eggs as food, as bees do, fits the stem better than the key does."
   },
   "check": {
-   "of": "d65c529e54d3",
-   "round": "k2",
+   "of": "e934d45f0545",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://uwm.edu/field-station/bug-of-the-week/yucca-moth/",
     "https://en.wikipedia.org/wiki/Prodoxidae"
-   ],
-   "fix": [
-    [
-     "and she herself never eats at all.",
-     "and she herself, now that she is grown, never eats at all.",
-     "as a caterpillar she ate"
-    ]
    ]
   }
  },
@@ -386,20 +379,13 @@
    "needs": "Nothing says that any of the relatives has another visitor today. Say: 'The tree showed that the long tubes arose once, long ago. Yet some kinds that sprang from the long-tubed ones have short tubes today, or wide flowers that open at night.' Then a kid can work out what happened, and 'every line kept it' and 'again and again' are ruled out."
   },
   "check": {
-   "of": "4a7adfcce7f2",
-   "round": "k2",
+   "of": "cc061d6eb10c",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://phys.org/news/2014-10-evolutionary-cul-de-sac.html",
-    "https://idw-online.de/de/news605884"
-   ],
-   "fix": [
-    [
-     "Renner's team thinks that the land was changing as the Andes rose, and that this set off the change of partners.",
-     "Renner's team thinks that changes in the places where the flowers grew set off the change of partners.",
-     "team ties Andes to barriers"
-    ]
+    "https://en.wikipedia.org/wiki/Sword-billed_hummingbird"
    ]
   }
  },
@@ -471,36 +457,13 @@
    "needs": "Maggots, beetle grubs, mould and poison all fit, and no reader could choose. Say what was seen (small insects laying eggs in the ripe flesh, and the bird's gut stripping the flesh and all in it off the seed), then ask how the bird helps the tree, and drop the beetle grubs."
   },
   "check": {
-   "of": "bc5188db459d",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The stem, the key and the trial's figures now match the scientists' own report (its trial read whole). But the context ends on a sweep that does not hold: 'It is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far.' Wild pigs live in the same forests, eat big fruits and pass whole seeds in their dung, as rainforest scientists found with the pond apple (Rainforest CRC, 2002). Say 'the only big native fruit-eater' and 'hardly any other animal'. The card has the same words.",
+   "of": "22b5147af979",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://aff.org.au/wp-content/uploads/Webber_Ryparosa_final.pdf",
-    "https://rainforest-crc.jcu.edu.au/infosheets/feral_fruit.pdf",
-    "https://caws.org.nz/old-site/awc/2002/awc200211731.pdf"
-   ],
-   "fix": [
-    [
-     "that the lots of seeds with the most maggot damage sprouted least.",
-     "that the batches of seeds with the most maggot damage sprouted least.",
-     "'lots of seeds' misreads"
-    ],
-    [
-     "It is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far.",
-     "It is the only big native fruit-eater in Australia's tropical rainforest, and hardly any other animal there can carry such large fruits far.",
-     "wild pigs carry seeds too"
-    ],
-    [
-     "card: the only big fruit-eater in Australia's tropical rainforest,",
-     "the only big native fruit-eater in Australia's tropical rainforest,",
-     "wild pigs eat fruit too"
-    ],
-    [
-     "card: In trials by Ian Woodrow and Bruce Webber,",
-     "In Ian Woodrow and Bruce Webber's trials,",
-     "saves the word added above"
-    ]
+    "https://aff.org.au/?p=1089"
    ]
   }
  }

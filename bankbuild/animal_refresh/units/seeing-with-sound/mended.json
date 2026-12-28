@@ -191,21 +191,26 @@
    "needs": "'Which way' sounds like a direction; ask 'Through which parts of its head?' And the stem says nothing of the head: say that its ear openings are mere pinholes, that a rounded lump of fat sits above its beak, and that a hollow bone lower down is filled with fat that carries sound well."
   },
   "check": {
-   "of": "0e33c7312e40",
-   "round": "k2",
+   "of": "7e8bbd59feba",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "The card still gives the jaw as the one way in, where the context now says 'mainly'. The card's 'about seven kinds in ten' is out of date: only the 200 or so fruit bats do without calls from the throat, and Physics Today gives about 85 percent that echolocate.",
    "sources": [
     "https://apps.dtic.mil/sti/pdfs/ADA271816.pdf",
-    "https://ecommons.luc.edu/luc_diss/2574",
-    "https://en.wikipedia.org/wiki/Animal_echolocation"
+    "https://en.wikipedia.org/wiki/Animal_echolocation",
+    "https://physicstoday.aip.org/news/bats-ears-may-solve-an-evolutionary-puzzle"
    ],
-   "note": "Confirmed from Brill's later paper: with the covering that blocked sound the dolphin did significantly worse, and the control hood let sound pass. That it did 'as well as ever' in the control hood rests on lecture slides; the 1988 paper would not open.",
    "fix": [
     [
-     "The echoes enter through a thin part of the lower jaw",
-     "The echoes enter mainly through a thin part of the lower jaw",
-     "other ways in are known"
+     "card: the echoes come in through the lower jaw",
+     "the echoes come in mainly through the lower jaw",
+     "same correction in the card"
+    ],
+    [
+     "card: though about seven kinds in ten do,",
+     "though most kinds do,",
+     "about 85 percent, not 70"
     ]
    ]
   }
@@ -262,25 +267,13 @@
    "needs": "Say what the moth is up against: 'A bat flies far faster than a moth, and it finds the moth by echoes, which are hard to sort out near leaves and grass.' Without it, flying straight away at full speed is just as sensible a choice."
   },
   "check": {
-   "of": "a8334f0b01c5",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The stem says that Roeder and Treat 'filmed moths over a floodlit field as wild bats swooped at them'. By the report of 1961 (TIME) that is two tests run together. They watched wild bats meet moths in the floodlight, 402 times, and noted which moths dodged and which were caught. The camera pictures of power dives, turns and loops were of moths answering an electronic beeper that imitated a bat. The bats and moths themselves moved too fast to follow. The key is right. The card has the same slip ('filmed wild bats chasing moths').",
+   "of": "4a51b44e5fd9",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://time.com/archive/6871191/science-sound-survival",
+    "https://time.com/archive/6871191/science-sound-survival/",
     "https://en.wikipedia.org/wiki/Ultrasound_avoidance"
-   ],
-   "fix": [
-    [
-     "Kenneth Roeder and Asher Treat filmed moths over a floodlit field as wild bats swooped at them. When a bat's calls came loud and close",
-     "Kenneth Roeder and Asher Treat watched wild bats swoop at moths over a floodlit field, and they took pictures of moths in flight while a machine beeped like a bat. When the calls came loud and close",
-     "pictures showed a beeper, not bats"
-    ],
-    [
-     "card: Asher Treat and Kenneth Roeder filmed wild bats chasing moths under floodlights.",
-     "Asher Treat and Kenneth Roeder watched wild bats chasing moths under floodlights.",
-     "the bats were watched, not filmed"
-    ]
    ]
   }
  }

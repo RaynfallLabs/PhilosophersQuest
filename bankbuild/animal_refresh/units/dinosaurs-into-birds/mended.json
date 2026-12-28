@@ -378,7 +378,7 @@
    ]
   }
  },
- "33fc9e7046": {
+ "c6d281e20b": {
   "first": {
    "question": "Edward Hitchcock, a geologist at Amherst College in Massachusetts, began in 1836 to describe trails of big footprints in the rocks of the Connecticut River valley, the biggest of them up to half a metre long. In his first paper on them, which animals did he say had made them?",
    "answer": "Giant birds that could not fly",
@@ -439,6 +439,22 @@
      "context": "Three toes and two feet looked to Hitchcock like a bird's track, so he called the prints ornithichnites, stony bird tracks. In Greenfield, where paving slabs first brought them to notice, townspeople had blamed turkeys. The big prints were made about 200 million years ago by two-legged meat-eating dinosaurs with feet built like a bird's. Since birds are dinosaurs, he was closer to the truth than he knew."
     },
     "why": "others found some in 1802"
+   },
+   {
+    "round": "p10",
+    "from": "33fc9e7046",
+    "was": {
+     "question": "Edward Hitchcock, a geologist at Amherst College in Massachusetts, began in 1836 to describe trails of big footprints in the rocks of the Connecticut River valley. The biggest prints were up to half a metre long. Most showed three toes, and they ran left, right, left, right, as an animal makes them when it walks on two feet. Nobody had yet made up the word \"dinosaur,\" and the giant land reptiles then known from bones were thought to have gone on four legs. What animals did his first paper say had made the trails?",
+     "answer": "Giant birds that could not fly",
+     "choices": [
+      "Giant lizards that ran upright",
+      "Giant birds that could not fly",
+      "Giant kangaroos that hopped along",
+      "Giant apes that walked upright"
+     ],
+     "context": "Three toes and two feet looked to Hitchcock like a bird's track, so he called the prints ornithichnites, stony bird tracks. In Greenfield, where paving slabs first brought them to his notice, townspeople had blamed turkeys. The big prints were made about 200 million years ago by two-legged meat-eating dinosaurs with feet built like a bird's. Since birds are dinosaurs, he was closer to the truth than he knew."
+    },
+    "why": "he measured about 43 centimeters"
    }
   ],
   "first_reading": {
@@ -446,20 +462,21 @@
    "needs": "Describe the prints and the state of knowledge: each had three toes, the trails were made by two feet and no hands or tail, and the word 'dinosaur' would not be made until 1842. Without the toes and the two feet, lizards on their hind legs or crocodiles fit as well."
   },
   "check": {
-   "of": "a803a8267fe0",
-   "round": "k2",
+   "of": "3ef029546808",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "Buckland, retelling Hitchcock in 1837, gives the great print as 15 inches without its 2-inch claw, about 43 centimeters. Half a metre is the top of the range for such prints today, not what Hitchcock measured. The pages of his own paper opened only as pictures, so 'could not fly' rests on the reference pages.",
    "sources": [
-    "https://www.lindahall.org/experience/digital-exhibitions/paper-dinosaurs/08-first-north-american-fossils/",
-    "https://en.wikipedia.org/wiki/Connecticut_River_Valley_trackways"
+    "https://geology.19thcenturyscience.org/books/Bridgewater-Treatises/06-1837-BW-Buckland/platedescr/26ab.htm",
+    "https://en.wikipedia.org/wiki/19th_century_in_ichnology",
+    "https://www.lindahall.org/experience/digital-exhibitions/paper-dinosaurs/08-first-north-american-fossils/"
    ],
-   "note": "Pliny Moody had turned up such prints at South Hadley in 1802, so Greenfield was first for Hitchcock only.",
    "fix": [
     [
-     "where paving slabs first brought them to notice",
-     "where paving slabs first brought them to his notice",
-     "others found some in 1802"
+     "up to half a metre long",
+     "more than 40 centimeters long",
+     "he measured about 43 centimeters"
     ]
    ]
   }
