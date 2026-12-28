@@ -1,0 +1,254 @@
+{
+ "30234f5054": {
+  "first": {
+   "question": "In a village weaver colony in Africa, dozens of nests hang from the tips of one tree's branches, each a ball woven from hundreds of strips of palm leaf and grass. Which bird weaves the outside of each nest?",
+   "answer": "The male, to win over a female",
+   "choices": [
+    "The male, to win over a female",
+    "The female, to lay her eggs in",
+    "Both parents, working in turns",
+    "The whole colony, all together"
+   ],
+   "context": "The male alone weaves the outer ball, from about 300 strips he tears from leaves, and displays at it to passing females. A female looks over several nests and lines the one she chooses with soft grass; a nest that no female accepts, the male tears down and weaves again."
+  },
+  "first_hash": "125a0b0012",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "125a0b0012",
+    "was": {
+     "question": "In a village weaver colony in Africa, dozens of nests hang from the tips of one tree's branches, each a ball woven from hundreds of strips of palm leaf and grass. Which bird weaves the outside of each nest?",
+     "answer": "The male, to win over a female",
+     "choices": [
+      "The male, to win over a female",
+      "The female, to lay her eggs in",
+      "Both parents, working in turns",
+      "The whole colony, all together"
+     ],
+     "context": "The male alone weaves the outer ball, from about 300 strips he tears from leaves, and displays at it to passing females. A female looks over several nests and lines the one she chooses with soft grass; a nest that no female accepts, the male tears down and weaves again."
+    },
+    "why": "Nothing in the stem told male from female, pair or flock: it now tells how one bird shows the nest off and tears it down if nobody moves in, and two wrong choices are new."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Both parents, or the female, fit as well, since many birds build so. Give a clue to the reason: 'When a nest is finished, its maker hangs upside down from it, fluttering and calling, and if nobody moves in, tears it down and starts again.' Say that the lining is done afterwards by the other bird, or drop 'the outside of'."
+  }
+ },
+ "0fc0cac9a3": {
+  "first": {
+   "question": "Sociable weavers of the Kalahari in southern Africa build one giant shared nest, a thatched dome of dry grass up to six metres wide, with a room for each pair. Kalahari days can pass 40°C. The birds sleep in the rooms deep in the middle of the nest. What do those rooms give them?",
+   "answer": "Warmth on freezing nights",
+   "choices": [
+    "Warmth on freezing nights",
+    "Cool air on hot nights",
+    "Dew to drink by morning",
+    "A store of seeds for winter"
+   ],
+   "context": "Kalahari nights can drop below freezing, and the thick thatch holds in the birds' warmth: the rooms near the middle stay warm for sleeping, while the outer rooms give shade by day. They store no food or water there; they get all the water they need from the insects and seeds they eat. A colony's nest can stay in use for more than a hundred years."
+  },
+  "first_hash": "1caa6c3dd4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1caa6c3dd4",
+    "was": {
+     "question": "Sociable weavers of the Kalahari in southern Africa build one giant shared nest, a thatched dome of dry grass up to six metres wide, with a room for each pair. Kalahari days can pass 40°C. The birds sleep in the rooms deep in the middle of the nest. What do those rooms give them?",
+     "answer": "Warmth on freezing nights",
+     "choices": [
+      "Warmth on freezing nights",
+      "Cool air on hot nights",
+      "Dew to drink by morning",
+      "A store of seeds for winter"
+     ],
+     "context": "Kalahari nights can drop below freezing, and the thick thatch holds in the birds' warmth: the rooms near the middle stay warm for sleeping, while the outer rooms give shade by day. They store no food or water there; they get all the water they need from the insects and seeds they eat. A colony's nest can stay in use for more than a hundred years."
+    },
+    "why": "The only temperature told was a burning day, which pointed to cool air: the freezing winter night and the huddling are now told, and the question asks how the deep rooms help. Key reworded (how the warmth is kept)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The only temperature told is a burning day, which points to 'cool air on hot nights'. Say that the dry desert air holds no heat once the sun is down, or that winter nights can drop below 0°C, and that thick thatch slows heat from passing through."
+  }
+ },
+ "943f43ab5d": {
+  "first": {
+   "question": "Magnetic termites in northern Australia build flat mounds up to about four metres tall, shaped like giant gravestones. On the plains where they stand, nearly every mound has its thin edges pointing north and south. How does that help the termites inside?",
+   "answer": "It spares the nest the midday heat",
+   "choices": [
+    "It spares the nest the midday heat",
+    "It guides the workers home like a compass",
+    "It keeps strong winds from toppling it",
+    "It catches rain to last the dry season"
+   ],
+   "context": "The broad faces turn east and west to take the gentle morning and evening sun, while at midday the Sun meets only the narrow edge. When a scientist turned one mound to face east and west, its inside climbed to 40 to 42°C, where it had held near 33 to 35°C. The mounds are called magnetic for the way they line up, not because they guide anyone home."
+  },
+  "first_hash": "a682667558",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a682667558",
+    "was": {
+     "question": "Magnetic termites in northern Australia build flat mounds up to about four metres tall, shaped like giant gravestones. On the plains where they stand, nearly every mound has its thin edges pointing north and south. How does that help the termites inside?",
+     "answer": "It spares the nest the midday heat",
+     "choices": [
+      "It spares the nest the midday heat",
+      "It guides the workers home like a compass",
+      "It keeps strong winds from toppling it",
+      "It catches rain to last the dry season"
+     ],
+     "context": "The broad faces turn east and west to take the gentle morning and evening sun, while at midday the Sun meets only the narrow edge. When a scientist turned one mound to face east and west, its inside climbed to 40 to 42°C, where it had held near 33 to 35°C. The mounds are called magnetic for the way they line up, not because they guide anyone home."
+    },
+    "why": "Sun and heat were never mentioned, so wind and compass fitted too: the hot plain and the Sun's path are now told, and three wrong choices are new, each settled by that path."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Sun and heat are never mentioned, and a thin edge turned to the wind would fit as well. Say that the plains are open and very hot, with no shade, and where the sun stands in the morning, at noon and in the evening."
+  }
+ },
+ "b80fe79d31": {
+  "first": {
+   "question": "A black-tailed prairie dog sits up on the cone of packed soil around its burrow's entrance to watch for hawks and coyotes. The cone keeps something out of the burrow, too. What does it keep out?",
+   "answer": "Rainwater that would flood it",
+   "choices": [
+    "Rainwater that would flood it",
+    "Badgers that would dig it open",
+    "Cold winds that would chill it",
+    "Hot sun that would bake it"
+   ],
+   "context": "Prairie dogs pile the soil they dig into cone-shaped mounds about 30 to 90 centimetres across around their entrances. A mound is a raised lookout, and it keeps rainwater from pouring in and flooding the tunnels, which can run 3 metres or more down to a nest room lined with grass."
+  },
+  "first_hash": "363dffff95",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "363dffff95",
+    "was": {
+     "question": "A black-tailed prairie dog sits up on the cone of packed soil around its burrow's entrance to watch for hawks and coyotes. The cone keeps something out of the burrow, too. What does it keep out?",
+     "answer": "Rainwater that would flood it",
+     "choices": [
+      "Rainwater that would flood it",
+      "Badgers that would dig it open",
+      "Cold winds that would chill it",
+      "Hot sun that would bake it"
+     ],
+     "context": "Prairie dogs pile the soil they dig into cone-shaped mounds about 30 to 90 centimetres across around their entrances. A mound is a raised lookout, and it keeps rainwater from pouring in and flooding the tunnels, which can run 3 metres or more down to a nest room lined with grass."
+    },
+    "why": "Wind, sun and badgers fitted a rim round a hole as well as rain did: turned round, so the stem tells the flood and the lookout and asks what does both jobs. Key changed from the rainwater to the cone."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the land is like: flat, open prairie where a summer storm can send a sheet of water over the hard ground. Without it, a rim that breaks a cold wind fits nearly as well."
+  }
+ },
+ "e2b2a906e2": {
+  "first": {
+   "question": "A caddisfly larva crawls over a streambed, dragging a tube built of sand grains and tiny pebbles, with its soft body tucked safely inside. What holds the grains of its case together underwater?",
+   "answer": "Silk it spins from its mouth",
+   "choices": [
+    "Silk it spins from its mouth",
+    "Mud it packs in with its legs",
+    "Slime that oozes from its skin",
+    "Sticky sap from water plants"
+   ],
+   "context": "A caddisfly larva makes silk in glands near its mouth and glues sand, pebbles, twigs or bits of leaf into a case it carries everywhere, a shield and a disguise on the streambed. An artist who gave larvae flakes of gold, pearls and gemstones in place of sand got cases of gold and jewels. The grown caddisfly is a hairy-winged insect, close kin to the moths."
+  },
+  "first_hash": "0714897e16",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0714897e16",
+    "was": {
+     "question": "A caddisfly larva crawls over a streambed, dragging a tube built of sand grains and tiny pebbles, with its soft body tucked safely inside. What holds the grains of its case together underwater?",
+     "answer": "Silk it spins from its mouth",
+     "choices": [
+      "Silk it spins from its mouth",
+      "Mud it packs in with its legs",
+      "Slime that oozes from its skin",
+      "Sticky sap from water plants"
+     ],
+     "context": "A caddisfly larva makes silk in glands near its mouth and glues sand, pebbles, twigs or bits of leaf into a case it carries everywhere, a shield and a disguise on the streambed. An artist who gave larvae flakes of gold, pearls and gemstones in place of sand got cases of gold and jewels. The grown caddisfly is a hairy-winged insect, close kin to the moths."
+    },
+    "why": "Never said what a caddisfly is, and slime or mud fitted: its kinship with the moths and the fine sticky threads are now told, and the choices are four things a thread could be."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a caddisfly larva is: the young of a small winged insect that is close kin to moths and butterflies. That kinship is what leads to the answer; without it slime from its skin fits as well."
+  }
+ },
+ "36a7a49f03": {
+  "first": {
+   "question": "A small olive-green songbird with a rusty cap lives in gardens across tropical Asia. For its nest, it draws the edges of a big, living leaf together into a pouch. How does it hold the edges together?",
+   "answer": "It sews them with spider silk",
+   "choices": [
+    "It sews them with spider silk",
+    "It glues them with sticky spit",
+    "It plasters them with wet mud",
+    "It ties them with strips of grass"
+   ],
+   "context": "This is the common tailorbird. It pierces tiny holes along the leaf edges with its sharp bill and pulls threads of spider silk or plant fibre through them; it ties no knots, but the fluffed-out ends of each thread hold like rivets. Inside the leaf pouch it builds a soft cup for its eggs."
+  },
+  "first_hash": "dd9d761a22",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dd9d761a22",
+    "was": {
+     "question": "A small olive-green songbird with a rusty cap lives in gardens across tropical Asia. For its nest, it draws the edges of a big, living leaf together into a pouch. How does it hold the edges together?",
+     "answer": "It sews them with spider silk",
+     "choices": [
+      "It sews them with spider silk",
+      "It glues them with sticky spit",
+      "It plasters them with wet mud",
+      "It ties them with strips of grass"
+     ],
+     "context": "This is the common tailorbird. It pierces tiny holes along the leaf edges with its sharp bill and pulls threads of spider silk or plant fibre through them; it ties no knots, but the fluffed-out ends of each thread hold like rivets. Inside the leaf pouch it builds a soft cup for its eggs."
+    },
+    "why": "Spit, mud and grass all fitted: the row of holes and the silk are now told, and the question asks what the bird does with them. Key reworded (the silk moved into the stem), and all four choices now use silk."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Spit, grass and mud all fit the scene, and the bird is not named. Say that with its thin, sharp bill it first pricks a row of small holes along both edges of the leaf."
+  }
+ },
+ "529ba96b50": {
+  "first": {
+   "question": "A female black-and-yellow mud dauber builds a row of mud cells under a porch roof, carrying mud in little balls. Before she seals each cell, she stocks it with food for the larva that will hatch from her egg. What does she stock it with?",
+   "answer": "Spiders she has paralysed",
+   "choices": [
+    "Spiders she has paralysed",
+    "Caterpillars she has paralysed",
+    "Crickets she has paralysed",
+    "Balls of pollen and nectar"
+   ],
+   "context": "She stings each spider so that it cannot move but stays alive, which keeps it fresh. She packs a cell with six to fifteen or so, lays one egg on a spider inside and seals it with mud, and the legless larva that hatches eats only the stored spiders. Blue mud daubers even hunt black widows."
+  },
+  "first_hash": "a70f4c8d45",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a70f4c8d45",
+    "was": {
+     "question": "A female black-and-yellow mud dauber builds a row of mud cells under a porch roof, carrying mud in little balls. Before she seals each cell, she stocks it with food for the larva that will hatch from her egg. What does she stock it with?",
+     "answer": "Spiders she has paralysed",
+     "choices": [
+      "Spiders she has paralysed",
+      "Caterpillars she has paralysed",
+      "Crickets she has paralysed",
+      "Balls of pollen and nectar"
+     ],
+     "context": "She stings each spider so that it cannot move but stays alive, which keeps it fresh. She packs a cell with six to fifteen or so, lays one egg on a spider inside and seals it with mud, and the legless larva that hatches eats only the stored spiders. Blue mud daubers even hunt black widows."
+    },
+    "why": "Never said she was a wasp, and nothing told spiders from caterpillars or crickets: the spiders are now told and the question asks why she leaves them alive. Key changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that a mud dauber is a slim wasp and not a bee; even then crickets and caterpillars, which other wasps use, fit as well as spiders. Better: tell that she packs in spiders that lie still but live, and ask why she does not kill them (they stay fresh)."
+  }
+ }
+}
