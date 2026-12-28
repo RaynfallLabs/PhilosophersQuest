@@ -5,21 +5,22 @@
    "tier": 4,
    "topic": "maps-today",
    "strand": "maps",
-   "question": "Nadar, a Paris photographer, took the first photographs from the air in 1858, from a balloon tied to the ground near the city. By the First World War, fliers were photographing the trenches straight down from aircraft in long runs, each picture overlapping the one before by about three-fifths, and mapmakers updated their trench maps from the prints. Seen as a pair, what did two overlapping prints show them?",
+   "question": "Fliers of the First World War photographed the trenches from straight overhead, so that mapmakers could keep their maps of the front up to date. A plane flew along in a line, and its camera clicked again so soon that each picture overlapped the one before by about three-fifths. The same ground was then in both, seen moments apart from two spots a little way apart. A mapmaker laid the two gray prints under a viewer that let his left eye see only one and his right eye only the other. What did he see that a single print did not show?",
    "answer": "The ground in depth, in three dimensions",
    "choices": [
     "The ground in depth, in three dimensions",
-    "The ground in sharper detail than either print",
-    "The ground in color rather than gray",
+    "The ground in its own natural colors",
+    "The ground as it had changed overnight",
     "The ground in motion, like a short film"
    ],
-   "context": "Each print was taken from a slightly different spot, so a viewer that shows one print to each eye makes the trenches, craters and hills stand up in depth, as a person's two eyes see the world, and their heights can be measured. Many topographic maps are still drawn from such overlapping photographs taken from the air.",
+   "context": "A person's two eyes always look at a thing from two slightly different spots, and the brain joins the two views into one that has depth. The viewer did the same with the prints: trenches, craters and hills seemed to stand up from the paper, and their heights could be measured. Many topographic maps are still based on overlapping photographs of this kind. The first photographs from the air were taken in 1858 by Nadar, a Paris photographer, from a balloon.",
    "facts": [
     "F1",
     "F4",
     "F5",
     "F6",
-    "F7"
+    "F7",
+    "F35"
    ],
    "hook": "the first photograph from the air, from Nadar's balloon near Paris, and the trench maps of the First World War",
    "grade_note": "8th-grade geography teaches how maps are made today, starting from aerial photographs and the overlapping pairs that show the land in depth."
@@ -51,20 +52,20 @@
    "tier": 4,
    "topic": "maps-today",
    "strand": "maps",
-   "question": "A survey team carried two Global Positioning System (GPS) receivers to the summit of Mount McKinley (Denali), the tallest mountain in North America, in 2015, and the survey put its height at 20,310 feet, ten feet lower than the figure on maps since the 1950s. Each receiver fixes its place, height included, from signals sent by the system's satellites, about thirty of which circle the Earth. From how many must it pick up signals at once?",
-   "answer": "At least four",
+   "question": "A survey team carried two Global Positioning System (GPS) receivers to the top of Mount McKinley (Denali), the tallest mountain in North America, in 2015. By their survey it stands ten feet lower than older maps said. A receiver times how long a signal takes to come down from each satellite, and so works out how far off that satellite is. If the timing is exact, the distances to three satellites are enough to fix a spot on the Earth and its height. Yet a receiver cannot do the job without a signal from a fourth. What is the fourth one for?",
+   "answer": "Setting the receiver's own clock right",
    "choices": [
-    "At least two",
-    "At least three",
-    "At least four",
-    "At least eight"
+    "Setting the receiver's own clock right",
+    "Measuring how high the receiver stands",
+    "Standing by in case another signal fails",
+    "Showing the receiver which way is north"
    ],
-   "context": "A receiver needs at least four satellites: three to fix where it stands and how high, and a fourth to correct its own clock. The satellites are spread so that at least four are in view from almost any point on the planet, the top of Mount McKinley (Denali) included; the old height had been worked out from photographs taken from the air.",
+   "context": "Each satellite carries atomic clocks, but the clock in a receiver is far less exact. A signal travels at the speed of light, about 186 miles in a thousandth of a second, so a tiny error in the time makes a great error in the distance. The fourth signal lets the receiver work out how far wrong its own clock is. About thirty of the satellites circle the Earth, spread out so that at least four are in view from nearly any place on it.",
    "facts": [
     "F11",
     "F12",
     "F13",
-    "F7"
+    "F36"
    ],
    "hook": "Mount McKinley (Denali), North America's tallest peak, measured with GPS receivers on its summit",
    "grade_note": "8th-grade geography teaches the Global Positioning System: satellites whose signals let a receiver work out its position anywhere on Earth."
@@ -137,20 +138,21 @@
    "tier": 4,
    "topic": "maps-today",
    "strand": "maps",
-   "question": "Kibera, the largest informal settlement in Nairobi, Kenya, crowded with homes, schools and clinics, was a blank spot on the map until November 2009. Then young people who lived there began to map it themselves, and their work went onto a world map that anyone may add to, begun in London in 2004. Which map is it?",
+   "question": "Kibera, the largest informal settlement in Nairobi, Kenya, is crowded with homes, schools and clinics, but the government long treated it as unauthorized, and until November 2009 it was a blank spot on the map. Then young people who lived there walked its lanes with GPS receivers and marked what stood where. They put their work on a world map that belongs to no business: volunteers draw it, and anyone may correct it, or copy it and use it for free. Which map is it?",
    "answer": "OpenStreetMap",
    "choices": [
     "OpenStreetMap",
     "Google Maps",
-    "Wikimapia",
-    "Waze"
+    "MapQuest",
+    "Bing Maps"
    ],
-   "context": "OpenStreetMap, begun by Steve Coast at University College London because Britain's official map data was not free to use, is drawn by volunteers, more than ten million of them registered, who walk and ride with GPS devices or trace roads from photographs taken from the air and from space. Kibera's mappers have added its schools, clinics, water points and public toilets. Wikimapia was begun in Russia in 2006, Waze grew from a project begun in Israel the same year, and Google Maps is the company Google's own.",
+   "context": "Steve Coast began OpenStreetMap in 2004, when he was at University College London, because Britain's official map data was not free to use. Its volunteers walk with GPS devices or trace roads from photographs taken from the air and from space. Kibera's mappers have added its schools, clinics, water points and public toilets, about which little had been written down before. Google Maps and Bing Maps, which is Microsoft's, belong to big companies, and MapQuest is a business too.",
    "facts": [
     "F22",
     "F23",
     "F24",
-    "F33"
+    "F37",
+    "F38"
    ],
    "hook": "Kibera in Nairobi, a blank spot on the map until its young people mapped it",
    "grade_note": "8th-grade geography teaches today's digital maps, including maps drawn by many hands such as OpenStreetMap."
@@ -159,20 +161,20 @@
    "tier": 4,
    "topic": "maps-today",
    "strand": "people",
-   "question": "The census has counted Americans every ten years since 1790. After each count the Census Bureau marks the center of population, the point where a flat map of the country would balance if every person counted stood on it at home, each the same weight. The first lay in Maryland, east of Baltimore; since 1980 it has lain in one state, the 2020 point in the Ozark hills near Hartville. Which state?",
+   "question": "After each census the Census Bureau marks the center of population, the point where a flat map of the country would balance if every person counted stood on it at home, each the same weight. The first, in 1790, lay in Maryland. As Americans moved west the point moved west too, and in 1950 it reached Illinois. By the count of 1980 it had crossed the Mississippi River from Illinois into the state on the far bank. It has been in that state ever since, and in 2020 it lay among the Ozark hills. Which state is it?",
    "answer": "Missouri",
    "choices": [
     "Missouri",
     "Arkansas",
-    "Illinois",
+    "Iowa",
     "Kansas"
    ],
-   "context": "The 2020 point lies in Wright County, Missouri, on the Salem Plateau of the Ozarks, farther west and south than ever before. It has crept west as Americans moved west, through Virginia (much of that stretch in what is now West Virginia), Ohio, Kentucky, Indiana and Illinois, and more to the south since 1950. Arkansas holds the southern Ozarks, Illinois held the point from 1950 to 1970, and Kansas lies farther west.",
+   "context": "Two states face Illinois across the Mississippi, Iowa and Missouri, and of the two only Missouri has Ozark hills. The Ozarks run on into Arkansas, but Arkansas lies farther south and does not touch Illinois. The 2020 point is in Wright County, Missouri, near the small town of Hartville, farther west and farther south than ever before. Since 1950 it has moved south as well as west, for the South and the West have been growing faster than the North and the Northeast.",
    "facts": [
-    "F25",
     "F26",
     "F27",
-    "F32"
+    "F32",
+    "F39"
    ],
    "hook": "the balance point of the American people, crawling west from Maryland to the Ozark hills",
    "grade_note": "8th-grade geography maps the census, taken every ten years, and the westward and southward shift of where Americans live."

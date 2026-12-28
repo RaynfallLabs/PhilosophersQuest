@@ -34,5 +34,149 @@
    "verdict": null,
    "needs": null
   }
+ },
+ "b10556f460": {
+  "first": {
+   "question": "Nadar, a Paris photographer, took the first photographs from the air in 1858, from a balloon tied to the ground near the city. By the First World War, fliers were photographing the trenches straight down from aircraft in long runs, each picture overlapping the one before by about three-fifths, and mapmakers updated their trench maps from the prints. Seen as a pair, what did two overlapping prints show them?",
+   "answer": "The ground in depth, in three dimensions",
+   "choices": [
+    "The ground in depth, in three dimensions",
+    "The ground in sharper detail than either print",
+    "The ground in color rather than gray",
+    "The ground in motion, like a short film"
+   ],
+   "context": "Each print was taken from a slightly different spot, so a viewer that shows one print to each eye makes the trenches, craters and hills stand up in depth, as a person's two eyes see the world, and their heights can be measured. Many topographic maps are still drawn from such overlapping photographs taken from the air."
+  },
+  "first_hash": "6795f8ff0a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6795f8ff0a",
+    "was": {
+     "question": "Nadar, a Paris photographer, took the first photographs from the air in 1858, from a balloon tied to the ground near the city. By the First World War, fliers were photographing the trenches straight down from aircraft in long runs, each picture overlapping the one before by about three-fifths, and mapmakers updated their trench maps from the prints. Seen as a pair, what did two overlapping prints show them?",
+     "answer": "The ground in depth, in three dimensions",
+     "choices": [
+      "The ground in depth, in three dimensions",
+      "The ground in sharper detail than either print",
+      "The ground in color rather than gray",
+      "The ground in motion, like a short film"
+     ],
+     "context": "Each print was taken from a slightly different spot, so a viewer that shows one print to each eye makes the trenches, craters and hills stand up in depth, as a person's two eyes see the world, and their heights can be measured. Many topographic maps are still drawn from such overlapping photographs taken from the air."
+    },
+    "why": "\"Seen as a pair\" did not say how: the stem now says that the two prints were taken from two spots and that each eye was shown one. Nadar's balloon, which the question never used, moves to the context, and sharper detail, a fair guess, gives way."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Seen as a pair' does not say how, and sharper detail is a fair guess. Say that the prints were taken from two slightly different places and laid under a viewer that showed one to the left eye and the other to the right."
+  }
+ },
+ "103147fbac": {
+  "first": {
+   "question": "A survey team carried two Global Positioning System (GPS) receivers to the summit of Mount McKinley (Denali), the tallest mountain in North America, in 2015, and the survey put its height at 20,310 feet, ten feet lower than the figure on maps since the 1950s. Each receiver fixes its place, height included, from signals sent by the system's satellites, about thirty of which circle the Earth. From how many must it pick up signals at once?",
+   "answer": "At least four",
+   "choices": [
+    "At least two",
+    "At least three",
+    "At least four",
+    "At least eight"
+   ],
+   "context": "A receiver needs at least four satellites: three to fix where it stands and how high, and a fourth to correct its own clock. The satellites are spread so that at least four are in view from almost any point on the planet, the top of Mount McKinley (Denali) included; the old height had been worked out from photographs taken from the air."
+  },
+  "first_hash": "fa7ae90fb7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fa7ae90fb7",
+    "was": {
+     "question": "A survey team carried two Global Positioning System (GPS) receivers to the summit of Mount McKinley (Denali), the tallest mountain in North America, in 2015, and the survey put its height at 20,310 feet, ten feet lower than the figure on maps since the 1950s. Each receiver fixes its place, height included, from signals sent by the system's satellites, about thirty of which circle the Earth. From how many must it pick up signals at once?",
+     "answer": "At least four",
+     "choices": [
+      "At least two",
+      "At least three",
+      "At least four",
+      "At least eight"
+     ],
+     "context": "A receiver needs at least four satellites: three to fix where it stands and how high, and a fourth to correct its own clock. The satellites are spread so that at least four are in view from almost any point on the planet, the top of Mount McKinley (Denali) included; the old height had been worked out from photographs taken from the air."
+    },
+    "why": "KEY CHANGED. \"Height included\" led a thinking reader to three satellites: the stem now tells that three would do if the timing were exact, says that a fourth is always needed, and asks what it is for."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem's 'height included' leads a thinking reader to three. Say that each signal lets the receiver work out one unknown, and that besides its latitude, longitude and height it must also set its own cheap clock right."
+  }
+ },
+ "431d0c4d9d": {
+  "first": {
+   "question": "Kibera, the largest informal settlement in Nairobi, Kenya, crowded with homes, schools and clinics, was a blank spot on the map until November 2009. Then young people who lived there began to map it themselves, and their work went onto a world map that anyone may add to, begun in London in 2004. Which map is it?",
+   "answer": "OpenStreetMap",
+   "choices": [
+    "OpenStreetMap",
+    "Google Maps",
+    "Wikimapia",
+    "Waze"
+   ],
+   "context": "OpenStreetMap, begun by Steve Coast at University College London because Britain's official map data was not free to use, is drawn by volunteers, more than ten million of them registered, who walk and ride with GPS devices or trace roads from photographs taken from the air and from space. Kibera's mappers have added its schools, clinics, water points and public toilets. Wikimapia was begun in Russia in 2006, Waze grew from a project begun in Israel the same year, and Google Maps is the company Google's own."
+  },
+  "first_hash": "ae619700ad",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ae619700ad",
+    "was": {
+     "question": "Kibera, the largest informal settlement in Nairobi, Kenya, crowded with homes, schools and clinics, was a blank spot on the map until November 2009. Then young people who lived there began to map it themselves, and their work went onto a world map that anyone may add to, begun in London in 2004. Which map is it?",
+     "answer": "OpenStreetMap",
+     "choices": [
+      "OpenStreetMap",
+      "Google Maps",
+      "Wikimapia",
+      "Waze"
+     ],
+     "context": "OpenStreetMap, begun by Steve Coast at University College London because Britain's official map data was not free to use, is drawn by volunteers, more than ten million of them registered, who walk and ride with GPS devices or trace roads from photographs taken from the air and from space. Kibera's mappers have added its schools, clinics, water points and public toilets. Wikimapia was begun in Russia in 2006, Waze grew from a project begun in Israel the same year, and Google Maps is the company Google's own."
+    },
+    "why": "\"A map that anyone may add to\" was Wikimapia's description too, and only a founding town and year told them apart: the stem now says that no business owns the map and that anyone may copy it free, and Wikimapia and Waze, which volunteers also edit, give way to two companies' maps."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what sets it apart: volunteers draw its streets and paths, and anyone may copy and use all of its data for free. 'A world map that anyone may add to' is Wikimapia's own description too, and only a founding town and year that no student knows rule it out."
+  }
+ },
+ "b9584816c9": {
+  "first": {
+   "question": "The census has counted Americans every ten years since 1790. After each count the Census Bureau marks the center of population, the point where a flat map of the country would balance if every person counted stood on it at home, each the same weight. The first lay in Maryland, east of Baltimore; since 1980 it has lain in one state, the 2020 point in the Ozark hills near Hartville. Which state?",
+   "answer": "Missouri",
+   "choices": [
+    "Missouri",
+    "Arkansas",
+    "Illinois",
+    "Kansas"
+   ],
+   "context": "The 2020 point lies in Wright County, Missouri, on the Salem Plateau of the Ozarks, farther west and south than ever before. It has crept west as Americans moved west, through Virginia (much of that stretch in what is now West Virginia), Ohio, Kentucky, Indiana and Illinois, and more to the south since 1950. Arkansas holds the southern Ozarks, Illinois held the point from 1950 to 1970, and Kansas lies farther west."
+  },
+  "first_hash": "4ed2a6e564",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4ed2a6e564",
+    "was": {
+     "question": "The census has counted Americans every ten years since 1790. After each count the Census Bureau marks the center of population, the point where a flat map of the country would balance if every person counted stood on it at home, each the same weight. The first lay in Maryland, east of Baltimore; since 1980 it has lain in one state, the 2020 point in the Ozark hills near Hartville. Which state?",
+     "answer": "Missouri",
+     "choices": [
+      "Missouri",
+      "Arkansas",
+      "Illinois",
+      "Kansas"
+     ],
+     "context": "The 2020 point lies in Wright County, Missouri, on the Salem Plateau of the Ozarks, farther west and south than ever before. It has crept west as Americans moved west, through Virginia (much of that stretch in what is now West Virginia), Ohio, Kentucky, Indiana and Illinois, and more to the south since 1950. Arkansas holds the southern Ozarks, Illinois held the point from 1950 to 1970, and Kansas lies farther west."
+    },
+    "why": "Arkansas has Ozark hills too, and only the town of Hartville told it from Missouri: the stem now has the point cross the Mississippi straight from Illinois, and Iowa replaces Illinois among the choices."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The Ozark hills lie in Arkansas as well as Missouri, so only the tiny town of Hartville decides. Give one fact that is Missouri's alone, such as that St. Louis and Kansas City stand at the state's two ends, or that the point moved west across the Mississippi into it in 1980."
+  }
  }
 }
