@@ -1,0 +1,74 @@
+{
+ "726319f4e7": {
+  "first": {
+   "question": "Thebes, the capital of Egypt's pharaohs at the height of their power, lies under the modern city of Luxor, where the great temples of Karnak and Luxor still rise beside the Nile. For nearly 500 years its kings were buried in tombs cut deep into the rock of the Valley of the Kings, which holds 65 known tombs and chambers. Where is that valley?",
+   "answer": "Opposite Luxor, on the Nile's west bank",
+   "choices": [
+    "Opposite Luxor, on the Nile's west bank",
+    "Behind Luxor's temples, on the east bank",
+    "Beside the pyramids, on the Giza Plateau",
+    "Far upriver, near the great dam at Aswan"
+   ],
+   "context": "The Valley of the Kings lies in the desert hills of the west bank, opposite Luxor's temples on the east bank, because the Egyptians linked the west, where the sun sets, with the journey of the dead to the afterlife. The pyramids of Giza, near Cairo far to the north, are the tombs of much older kings, and Aswan, farther south, stands where the rapids of the Nile's First Cataract once broke the river."
+  },
+  "first_hash": "0b91d8e05c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0b91d8e05c",
+    "was": {
+     "question": "Thebes, the capital of Egypt's pharaohs at the height of their power, lies under the modern city of Luxor, where the great temples of Karnak and Luxor still rise beside the Nile. For nearly 500 years its kings were buried in tombs cut deep into the rock of the Valley of the Kings, which holds 65 known tombs and chambers. Where is that valley?",
+     "answer": "Opposite Luxor, on the Nile's west bank",
+     "choices": [
+      "Opposite Luxor, on the Nile's west bank",
+      "Behind Luxor's temples, on the east bank",
+      "Beside the pyramids, on the Giza Plateau",
+      "Far upriver, near the great dam at Aswan"
+     ],
+     "context": "The Valley of the Kings lies in the desert hills of the west bank, opposite Luxor's temples on the east bank, because the Egyptians linked the west, where the sun sets, with the journey of the dead to the afterlife. The pyramids of Giza, near Cairo far to the north, are the tombs of much older kings, and Aswan, farther south, stands where the rapids of the Nile's First Cataract once broke the river."
+    },
+    "why": "Thin: nothing ruled out the east bank behind the temples. Put the temples on the east bank and the setting sun into the stem, and made the four choices parallel."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Nothing in the stem rules out the east bank behind the temples. Say that Thebes and its temples stood on the east bank and that the Egyptians linked the setting sun with death and buried their dead on the side where it went down."
+  }
+ },
+ "d659aa6813": {
+  "first": {
+   "question": "In a dry hill village of North Africa, Amazigh (Berber) families dug their homes straight down into the soft ground: a round open pit several meters deep, with rooms carved into its walls, cool through the hot summer and warm in winter. One of these pit homes, now a hotel, was filmed as the inside of Luke Skywalker's home in the first Star Wars movie. Which village?",
+   "answer": "Matmata",
+   "choices": [
+    "Matmata",
+    "Aït Ben Haddou",
+    "Ghardaïa",
+    "Timimoun"
+   ],
+   "context": "Matmata, in southern Tunisia, is famous for its pit homes, and its Hotel Sidi Driss played the inside of Luke Skywalker's home in 1977. Aït Ben Haddou in Morocco is a fortified village of earth climbing a hill, a favorite of film-makers too, while Ghardaïa, a hilltop town of the M'zab Valley, and Timimoun, an oasis of red ocher buildings, lie in Algeria."
+  },
+  "first_hash": "ba0740b784",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ba0740b784",
+    "was": {
+     "question": "In a dry hill village of North Africa, Amazigh (Berber) families dug their homes straight down into the soft ground: a round open pit several meters deep, with rooms carved into its walls, cool through the hot summer and warm in winter. One of these pit homes, now a hotel, was filmed as the inside of Luke Skywalker's home in the first Star Wars movie. Which village?",
+     "answer": "Matmata",
+     "choices": [
+      "Matmata",
+      "Aït Ben Haddou",
+      "Ghardaïa",
+      "Timimoun"
+     ],
+     "context": "Matmata, in southern Tunisia, is famous for its pit homes, and its Hotel Sidi Driss played the inside of Luke Skywalker's home in 1977. Aït Ben Haddou in Morocco is a fortified village of earth climbing a hill, a favorite of film-makers too, while Ghardaïa, a hilltop town of the M'zab Valley, and Timimoun, an oasis of red ocher buildings, lie in Algeria."
+    },
+    "why": "Gap: only an untaught village name decided it. Named Matmata and the country, gave a traveler's first sight of a pit home, and asked what it was. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The country is never named, and all four are dry Berber or desert towns of North Africa, so only a village name that no class teaches decides. Say 'in southern Tunisia' (the other three are in Algeria and Morocco), or name Matmata and ask which country it is in, or why the families dug down."
+  }
+ }
+}

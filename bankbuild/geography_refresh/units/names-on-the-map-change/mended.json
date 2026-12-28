@@ -1,0 +1,110 @@
+{
+ "77d2e25b06": {
+  "first": {
+   "question": "Nanjing, a great city of eastern China, was the first capital of the Ming emperors. Their founder proclaimed his empire there in 1368, and his tomb lies at the foot of Purple Mountain, at the edge of the city. Its name, first given under the Ming, still tells what the city once was. What does the name Nanjing mean?",
+   "answer": "Southern capital",
+   "choices": [
+    "Southern capital",
+    "Northern capital",
+    "Eastern capital",
+    "Western capital"
+   ],
+   "context": "Nanjing means 'southern capital', and Beijing, which the Yongle emperor made a second capital in the north in 1403, means 'northern capital'. The Ming court moved north to Beijing in 1421, and under the Qing emperors who came after, the city's official name was Jiangning."
+  },
+  "first_hash": "05e8e6da9e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "05e8e6da9e",
+    "was": {
+     "question": "Nanjing, a great city of eastern China, was the first capital of the Ming emperors. Their founder proclaimed his empire there in 1368, and his tomb lies at the foot of Purple Mountain, at the edge of the city. Its name, first given under the Ming, still tells what the city once was. What does the name Nanjing mean?",
+     "answer": "Southern capital",
+     "choices": [
+      "Southern capital",
+      "Northern capital",
+      "Eastern capital",
+      "Western capital"
+     ],
+     "context": "Nanjing means 'southern capital', and Beijing, which the Yongle emperor made a second capital in the north in 1403, means 'northern capital'. The Ming court moved north to Beijing in 1421, and under the Qing emperors who came after, the city's official name was Jiangning."
+    },
+    "why": "Gap: \"a city of eastern China\" fitted \"Eastern capital\". Told of the second capital to the north and took the word \"eastern\" out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that a later Ming emperor moved the court about 1,000 km north to Beijing, and that Nanjing's name sets it apart from that newer seat. As told, a 'city of eastern China' that was once a capital fits 'Eastern capital' just as well."
+  }
+ },
+ "8141e6fa49": {
+  "first": {
+   "question": "In Burma (Myanmar), many women and girls paint their cheeks each day with thanaka, a pale paste of ground bark. The country has two names in English: its military government swapped Burma for Myanmar in 1989, and the United Nations uses Myanmar, while the US government writes Burma. Both names grow from one root. Where do they come from?",
+   "answer": "The name of its largest people",
+   "choices": [
+    "The name of its largest people",
+    "The name of its greatest river",
+    "The name of its first royal city",
+    "The name of its founding king"
+   ],
+   "context": "Myanmar is the formal, written form and Bama the everyday spoken form of the name of the Bamar (Burmans), the country's largest people, and the English Burma mirrors the spoken form. In the same change of 1989, Rangoon became Yangon in English."
+  },
+  "first_hash": "93c78f48f1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "93c78f48f1",
+    "was": {
+     "question": "In Burma (Myanmar), many women and girls paint their cheeks each day with thanaka, a pale paste of ground bark. The country has two names in English: its military government swapped Burma for Myanmar in 1989, and the United Nations uses Myanmar, while the US government writes Burma. Both names grow from one root. Where do they come from?",
+     "answer": "The name of its largest people",
+     "choices": [
+      "The name of its largest people",
+      "The name of its greatest river",
+      "The name of its first royal city",
+      "The name of its founding king"
+     ],
+     "context": "Myanmar is the formal, written form and Bama the everyday spoken form of the name of the Bamar (Burmans), the country's largest people, and the English Burma mirrors the spoken form. In the same change of 1989, Rangoon became Yangon in English."
+    },
+    "why": "Gap: river, king, city and people all fitted. Told of the smaller peoples' complaint, which only a people's name explains; changed two of the wrong choices."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A river, a king, a city and a people all fit, and nothing in the stem points to any of them. Say that more than a hundred peoples live there and that one of them, the Bamar, makes up about two in three, or say that the many smaller peoples have complained that the name leaves them out."
+  }
+ },
+ "43d2fd4487": {
+  "first": {
+   "question": "Every second year, film-makers from across Africa gather in Ouagadougou for FESPACO, the great festival of African film, whose top prize is the Golden Stallion of Yennenga. The country's leader, Thomas Sankara, renamed his country Burkina Faso in 1984, a name often translated as 'land of upright people'. What had it been called as a colony and for 24 years after independence?",
+   "answer": "Upper Volta",
+   "choices": [
+    "Upper Volta",
+    "French Sudan",
+    "Dahomey",
+    "French Guinea"
+   ],
+   "context": "France named the colony Upper Volta in 1919 for the upper basin of the Volta, whose Black, White and Red branches rise there, and it kept the name from independence in 1960 until 1984. French Sudan became Mali, Dahomey became Benin and French Guinea became Guinea."
+  },
+  "first_hash": "689d8f51d2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "689d8f51d2",
+    "was": {
+     "question": "Every second year, film-makers from across Africa gather in Ouagadougou for FESPACO, the great festival of African film, whose top prize is the Golden Stallion of Yennenga. The country's leader, Thomas Sankara, renamed his country Burkina Faso in 1984, a name often translated as 'land of upright people'. What had it been called as a colony and for 24 years after independence?",
+     "answer": "Upper Volta",
+     "choices": [
+      "Upper Volta",
+      "French Sudan",
+      "Dahomey",
+      "French Guinea"
+     ],
+     "context": "France named the colony Upper Volta in 1919 for the upper basin of the Volta, whose Black, White and Red branches rise there, and it kept the name from independence in 1960 until 1984. French Sudan became Mali, Dahomey became Benin and French Guinea became Guinea."
+    },
+    "why": "Gap: Dahomey fitted, and the country was not placed. Told that the name came from a river that runs through Ghana; put Middle Congo, named for another river, in place of French Guinea."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Dahomey fits as well by the stem, and Burkina Faso is not placed. Say that it is in West Africa, was a French colony, and that its old name came from the river whose three upper branches rise there."
+  }
+ }
+}
