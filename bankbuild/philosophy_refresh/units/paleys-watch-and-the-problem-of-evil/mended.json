@@ -235,21 +235,12 @@
    "needs": "Say what the watch was for: he argued that as a watch must have had a maker, so must the living world; and say he was an English clergyman writing in 1802. Without that the scene is a man tripping on a heath, and Hume or Paine, who wrote on the same matter, are open."
   },
   "check": {
-   "of": "d99411ceb8f3",
-   "round": "k10",
+   "of": "bc7df5fb9b99",
+   "round": "k11",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt",
-    "https://grokipedia.com/page/The_Age_of_Reason"
-   ],
-   "note": "'Opened a book in 1802 by crossing a heath' reads as if he took the walk; Paley only supposes it ('In crossing a heath, suppose I pitched my foot against a stone').",
-   "fix": [
-    [
-     "opened a book in 1802 by crossing a heath",
-     "began a book of 1802 by supposing that he was crossing a heath",
-     "he only supposes the walk"
-    ]
+    "https://en.wikipedia.org/wiki/Watchmaker_analogy"
    ]
   }
  },
@@ -305,97 +296,14 @@
    "needs": "Say what most people around him took for granted: that the fine order of nature was the plainest proof of a wise and good maker. Without it, a flat denial of God looks like the riskiest book and so the best answer."
   },
   "check": {
-   "of": "e23ce342a3cd",
-   "round": "k10",
+   "of": "96a2d59f30d4",
+   "round": "k11",
    "verdict": "pass",
    "why": "",
    "sources": [
+    "https://en.wikipedia.org/wiki/Matthew_Tindal",
     "https://plato.stanford.edu/entries/hume-religion/",
-    "https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
-    "https://grokipedia.com/page/Matthew_Tindal"
-   ],
-   "note": "A small tell: the stem says 'God' twice, and since the denial of God left the choices the key is the only one with the word. Put it into Tindal's choice too; his claim was that the religion of nature already holds every duty to God.",
-   "fix": [
-    [
-     "That reason alone teaches all of religion, so Scripture adds nothing",
-     "That reason alone teaches all that God asks, so Scripture adds nothing",
-     "'God' stood only in key"
-    ],
-    [
-     "That reason alone teaches all of religion was the claim",
-     "That reason alone teaches all that God asks was the claim",
-     "match the changed choice"
-    ]
-   ]
-  }
- },
- "bcf96a8967": {
-  "first": {
-   "question": "A god who could stop evil but will not is not good, and one who would but cannot is not mighty: David Hume's Philo calls this one of 'Epicurus's old questions', and it is often credited to Epicurus. On what does that link to Epicurus rest?",
-   "answer": "A Christian writer who set the argument down as Epicurus's, in order to answer it",
-   "choices": [
-    "A Christian writer who set the argument down as Epicurus's, in order to answer it",
-    "A letter of Epicurus's own, copied into Diogenes Laertius's Lives of the philosophers",
-    "A follower's summary of Epicurus's teaching, carved on a wall in Asia Minor",
-    "A Roman dialogue on the gods, in which an Epicurean speaker sets out his school's view"
-   ],
-   "context": "Lactantius, a Christian teacher of Latin rhetoric, gave the argument as Epicurus's about 313 in On the Anger of God, chapter 13, citing no source, and replied that God allows evils because knowing them teaches wisdom. No surviving writing of Epicurus contains it, and in Cicero's On the Nature of the Gods the Epicurean Velleius sets out his school's gods without it; some scholars think it came from a sceptic such as Carneades, and the oldest version that survives is in the sceptic Sextus Empiricus, about AD 200."
-  },
-  "first_hash": "aad537ecb7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "aad537ecb7",
-    "was": {
-     "question": "A god who could stop evil but will not is not good, and one who would but cannot is not mighty: David Hume's Philo calls this one of 'Epicurus's old questions', and it is often credited to Epicurus. On what does that link to Epicurus rest?",
-     "answer": "A Christian writer who set the argument down as Epicurus's, in order to answer it",
-     "choices": [
-      "A Christian writer who set the argument down as Epicurus's, in order to answer it",
-      "A letter of Epicurus's own, copied into Diogenes Laertius's Lives of the philosophers",
-      "A follower's summary of Epicurus's teaching, carved on a wall in Asia Minor",
-      "A Roman dialogue on the gods, in which an Epicurean speaker sets out his school's view"
-     ],
-     "context": "Lactantius, a Christian teacher of Latin rhetoric, gave the argument as Epicurus's about 313 in On the Anger of God, chapter 13, citing no source, and replied that God allows evils because knowing them teaches wisdom. No surviving writing of Epicurus contains it, and in Cicero's On the Nature of the Gods the Epicurean Velleius sets out his school's gods without it; some scholars think it came from a sceptic such as Carneades, and the oldest version that survives is in the sceptic Sextus Empiricus, about AD 200."
-    },
-    "why": "Which source it was is a scholar's detail that nothing pointed to, and Epicurus was not placed: the stem now tells who he was, what of his survives and who first gave him the puzzle, and asks why scholars doubt it (new key)."
-   },
-   {
-    "round": "q29",
-    "from": "bcf96a8967",
-    "was": {
-     "question": "A god who can stop evil and does not is not good. A god who wants to and cannot is not almighty. A god who was both, it seems, would leave no evil in the world. This old puzzle is named for Epicurus, a Greek who taught in a garden at Athens about 300 BC. Three of his letters and many of his sayings survive. The gods in them are happy, and leave the world and its people alone. Some six hundred years after him Lactantius, a Christian writer, set the puzzle down under his name, in order to answer it. Why do some scholars doubt that Epicurus ever made it?",
-     "answer": "It is in none of his writings that survive, and Lactantius names no source",
-     "choices": [
-      "It is in none of his writings that survive, and Lactantius names no source",
-      "Epicurus said that there are no gods, and so he had no use for such a puzzle",
-      "Epicurus wrote nothing down, and so all that is said of him is in doubt",
-      "Epicurus held that the gods care for people and put an end to evils"
-     ],
-     "context": "Lactantius gave the puzzle as Epicurus's about AD 313, in On the Anger of God. God could take evils away, he answered, but he leaves them because people learn wisdom from knowing evil as well as good. He did not say where he had found the puzzle. An older version, from about AD 200, is in Sextus Empiricus, a Greek skeptic, and some scholars think that a skeptic made it first. In 1779 David Hume had a speaker call it one of \"Epicurus's old questions,\" and the name has stuck."
-    },
-    "why": "'Lactantius' stood only in key"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four sources fit; which one it was is a scholar's detail that nothing points to. Say that Epicurus was a Greek of about 300 BC, that none of his writings that survive holds the argument, and that it is first tied to his name some 600 years later; then ask who reported it and why, or better, ask what the argument tries to show."
-  },
-  "check": {
-   "of": "af1a66e6e98a",
-   "round": "k10",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Epicurean_paradox",
-    "https://www.newadvent.org/fathers/0703.htm"
-   ],
-   "note": "A small tell: Lactantius is the striking name in the stem, and only the key repeats it. Name him in one wrong choice too; the stem (three letters and many sayings survive) still makes it false.",
-   "fix": [
-    [
-     "Epicurus wrote nothing down, and so all that is said of him is in doubt",
-     "Epicurus wrote nothing down, and so Lactantius could only guess at his views",
-     "'Lactantius' stood only in key"
-    ]
+    "https://en.wikipedia.org/wiki/Dialogues_Concerning_Natural_Religion"
    ]
   }
  },
@@ -457,6 +365,92 @@
    "why": "",
    "sources": [
     "https://www.gutenberg.org/cache/epub/4583/pg4583.txt"
+   ]
+  }
+ },
+ "66d677b9bb": {
+  "first": {
+   "question": "A god who could stop evil but will not is not good, and one who would but cannot is not mighty: David Hume's Philo calls this one of 'Epicurus's old questions', and it is often credited to Epicurus. On what does that link to Epicurus rest?",
+   "answer": "A Christian writer who set the argument down as Epicurus's, in order to answer it",
+   "choices": [
+    "A Christian writer who set the argument down as Epicurus's, in order to answer it",
+    "A letter of Epicurus's own, copied into Diogenes Laertius's Lives of the philosophers",
+    "A follower's summary of Epicurus's teaching, carved on a wall in Asia Minor",
+    "A Roman dialogue on the gods, in which an Epicurean speaker sets out his school's view"
+   ],
+   "context": "Lactantius, a Christian teacher of Latin rhetoric, gave the argument as Epicurus's about 313 in On the Anger of God, chapter 13, citing no source, and replied that God allows evils because knowing them teaches wisdom. No surviving writing of Epicurus contains it, and in Cicero's On the Nature of the Gods the Epicurean Velleius sets out his school's gods without it; some scholars think it came from a sceptic such as Carneades, and the oldest version that survives is in the sceptic Sextus Empiricus, about AD 200."
+  },
+  "first_hash": "aad537ecb7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "aad537ecb7",
+    "was": {
+     "question": "A god who could stop evil but will not is not good, and one who would but cannot is not mighty: David Hume's Philo calls this one of 'Epicurus's old questions', and it is often credited to Epicurus. On what does that link to Epicurus rest?",
+     "answer": "A Christian writer who set the argument down as Epicurus's, in order to answer it",
+     "choices": [
+      "A Christian writer who set the argument down as Epicurus's, in order to answer it",
+      "A letter of Epicurus's own, copied into Diogenes Laertius's Lives of the philosophers",
+      "A follower's summary of Epicurus's teaching, carved on a wall in Asia Minor",
+      "A Roman dialogue on the gods, in which an Epicurean speaker sets out his school's view"
+     ],
+     "context": "Lactantius, a Christian teacher of Latin rhetoric, gave the argument as Epicurus's about 313 in On the Anger of God, chapter 13, citing no source, and replied that God allows evils because knowing them teaches wisdom. No surviving writing of Epicurus contains it, and in Cicero's On the Nature of the Gods the Epicurean Velleius sets out his school's gods without it; some scholars think it came from a sceptic such as Carneades, and the oldest version that survives is in the sceptic Sextus Empiricus, about AD 200."
+    },
+    "why": "Which source it was is a scholar's detail that nothing pointed to, and Epicurus was not placed: the stem now tells who he was, what of his survives and who first gave him the puzzle, and asks why scholars doubt it (new key)."
+   },
+   {
+    "round": "q29",
+    "from": "bcf96a8967",
+    "was": {
+     "question": "A god who can stop evil and does not is not good. A god who wants to and cannot is not almighty. A god who was both, it seems, would leave no evil in the world. This old puzzle is named for Epicurus, a Greek who taught in a garden at Athens about 300 BC. Three of his letters and many of his sayings survive. The gods in them are happy, and leave the world and its people alone. Some six hundred years after him Lactantius, a Christian writer, set the puzzle down under his name, in order to answer it. Why do some scholars doubt that Epicurus ever made it?",
+     "answer": "It is in none of his writings that survive, and Lactantius names no source",
+     "choices": [
+      "It is in none of his writings that survive, and Lactantius names no source",
+      "Epicurus said that there are no gods, and so he had no use for such a puzzle",
+      "Epicurus wrote nothing down, and so all that is said of him is in doubt",
+      "Epicurus held that the gods care for people and put an end to evils"
+     ],
+     "context": "Lactantius gave the puzzle as Epicurus's about AD 313, in On the Anger of God. God could take evils away, he answered, but he leaves them because people learn wisdom from knowing evil as well as good. He did not say where he had found the puzzle. An older version, from about AD 200, is in Sextus Empiricus, a Greek skeptic, and some scholars think that a skeptic made it first. In 1779 David Hume had a speaker call it one of \"Epicurus's old questions,\" and the name has stuck."
+    },
+    "why": "'Lactantius' stood only in key"
+   },
+   {
+    "round": "q31",
+    "from": "bcf96a8967",
+    "was": {
+     "question": "A god who can stop evil and does not is not good. A god who wants to and cannot is not almighty. A god who was both, it seems, would leave no evil in the world. This old puzzle is named for Epicurus, a Greek who taught in a garden at Athens about 300 BC. Three of his letters and many of his sayings survive. The gods in them are happy, and leave the world and its people alone. Some six hundred years after him Lactantius, a Christian writer, set the puzzle down under his name, in order to answer it. Why do some scholars doubt that Epicurus ever made it?",
+     "answer": "It is in none of his writings that survive, and Lactantius names no source",
+     "choices": [
+      "It is in none of his writings that survive, and Lactantius names no source",
+      "Epicurus said that there are no gods, and so he had no use for such a puzzle",
+      "Epicurus wrote nothing down, and so Lactantius could only guess at his views",
+      "Epicurus held that the gods care for people and put an end to evils"
+     ],
+     "context": "Lactantius gave the puzzle as Epicurus's about AD 313, in On the Anger of God. God could take evils away, he answered, but he leaves them because people learn wisdom from knowing evil as well as good. He did not say where he had found the puzzle. An older version, from about AD 200, is in Sextus Empiricus, a Greek skeptic, and some scholars think that a skeptic made it first. In 1779 David Hume had a speaker call it one of \"Epicurus's old questions,\" and the name has stuck."
+    },
+    "why": "'survive' echoes the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four sources fit; which one it was is a scholar's detail that nothing points to. Say that Epicurus was a Greek of about 300 BC, that none of his writings that survive holds the argument, and that it is first tied to his name some 600 years later; then ask who reported it and why, or better, ask what the argument tries to show."
+  },
+  "check": {
+   "of": "75c9035e3bdf",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Epicurus",
+    "https://plato.stanford.edu/entries/epicurus/"
+   ],
+   "note": "'Survive' stands in the stem and in the key, and in no wrong choice.",
+   "fix": [
+    [
+     "Three of his letters and many of his sayings survive.",
+     "Three of his letters and many of his sayings can still be read.",
+     "'survive' echoes the key"
+    ]
    ]
   }
  }

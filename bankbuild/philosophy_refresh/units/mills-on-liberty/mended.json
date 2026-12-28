@@ -33,42 +33,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Locke also said that each man owns his own person, so the line could be his. Give the age and the quarrel: it was written in 1859, when the writer feared not kings but the pressure of the crowd and its opinions."
-  }
- },
- "5b3cf9f27a": {
-  "first": {
-   "question": "John Stuart Mill took the case of a grown man whose conduct harms no one but himself, though others think it foolish or even wrong. What did Mill say those others may rightly do about it?",
-   "answer": "Reason with him and try to persuade him, but never compel him",
-   "choices": [
-    "Punish him by law, since putting down vice makes men better",
-    "Restrain him by law, since a shared morality holds society together",
-    "Say nothing to him at all, since his conduct is none of their business",
-    "Reason with him and try to persuade him, but never compel him"
-   ],
-   "context": "In chapter 1 of On Liberty (1859) Mill wrote that a man's own good 'is not a sufficient warrant' for compelling him: it is a good reason 'for remonstrating with him, or reasoning with him, or persuading him, or entreating him, but not for compelling him.' James Fitzjames Stephen answered in Liberty, Equality, Fraternity (1873) that the law rightly puts down vice to make people better, and the judge Patrick Devlin argued in 1959 that the law may guard the shared morality that holds a society together."
   },
-  "first_hash": "bd7481ea94",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "bd7481ea94",
-    "was": {
-     "question": "John Stuart Mill took the case of a grown man whose conduct harms no one but himself, though others think it foolish or even wrong. What did Mill say those others may rightly do about it?",
-     "answer": "Reason with him and try to persuade him, but never compel him",
-     "choices": [
-      "Punish him by law, since putting down vice makes men better",
-      "Restrain him by law, since a shared morality holds society together",
-      "Say nothing to him at all, since his conduct is none of their business",
-      "Reason with him and try to persuade him, but never compel him"
-     ],
-     "context": "In chapter 1 of On Liberty (1859) Mill wrote that a man's own good 'is not a sufficient warrant' for compelling him: it is a good reason 'for remonstrating with him, or reasoning with him, or persuading him, or entreating him, but not for compelling him.' James Fitzjames Stephen answered in Liberty, Equality, Fraternity (1873) that the law rightly puts down vice to make people better, and the judge Patrick Devlin argued in 1959 that the law may guard the shared morality that holds a society together."
-    },
-    "why": "Mill was not placed, and 'say nothing to him' followed from the case. The stem now gives him, the book and its question, says that scorn is force too, and that he did not want people to stop caring; the second law choice gave way to public shaming."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place Mill: an Englishman of the 1800s, writing in On Liberty about how much power society may have over one person. A word that he did not want people to stop caring about each other would settle 'say nothing to him at all', which otherwise follows from the case."
+  "check": {
+   "of": "baeb4cd92961",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm"
+   ]
   }
  },
  "91d742a736": {
@@ -105,6 +78,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who Mill was (an English thinker of the 1800s) and what was special in his case for free speech: that even a true belief goes dead in us unless we hear it argued against. Or turn it round: give Mill's line and ask what he meant by it. Four lines on one subject and a bare name leave nothing to go on."
+  },
+  "check": {
+   "of": "9b9797969b8f",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+    "https://en.wikipedia.org/wiki/Abrams_v._United_States"
+   ]
   }
  },
  "9e63f96ad2": {
@@ -141,6 +124,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A bare name with four lines on one subject. Say what Mill was defending in On Liberty (1859): the right to speak against even the opinions that nearly everyone holds. Then ask what he said becomes of a true belief that no one may dispute."
+  },
+  "check": {
+   "of": "f14be59e3771",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm"
+   ]
   }
  },
  "2a3d135f3c": {
@@ -177,6 +169,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A bare name with four lines, and 'each in a different way' without the ways. Say that Mill was a member of Parliament who asked it in 1867 to give women the vote, and that he judged a law by whether it made mankind better and happier."
+  },
+  "check": {
+   "of": "21efbb5deae1",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/27083/27083-h/27083-h.htm",
+    "https://grokipedia.com/page/Caroline_Norton",
+    "https://grokipedia.com/page/Declaration_of_Sentiments"
+   ]
   }
  },
  "8446cbd8fd": {
@@ -213,6 +216,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who Mill was (an English philosopher who later argued for women's equality himself), and that for twenty years he had talked over all his work with the writer. Three of the four women worked for the cause in those years, and only 'scribe' hints that it was someone close to him."
+  },
+  "check": {
+   "of": "c1db28701eca",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/harriet-mill/",
+    "https://www.gutenberg.org/files/10378/10378-h/10378-h.htm"
+   ]
   }
  },
  "0a007824e9": {
@@ -317,6 +330,75 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the bill would do (give the vote to many more working men in the towns) and whom it left out without a word, or say who Mill was: the author of books on liberty who had long held that half of mankind was kept down by law. A vote for every man of twenty-one suits a bill to widen the vote just as well. Add that he lost, 73 to 196."
+  }
+ },
+ "d6c033e93d": {
+  "first": {
+   "question": "John Stuart Mill took the case of a grown man whose conduct harms no one but himself, though others think it foolish or even wrong. What did Mill say those others may rightly do about it?",
+   "answer": "Reason with him and try to persuade him, but never compel him",
+   "choices": [
+    "Punish him by law, since putting down vice makes men better",
+    "Restrain him by law, since a shared morality holds society together",
+    "Say nothing to him at all, since his conduct is none of their business",
+    "Reason with him and try to persuade him, but never compel him"
+   ],
+   "context": "In chapter 1 of On Liberty (1859) Mill wrote that a man's own good 'is not a sufficient warrant' for compelling him: it is a good reason 'for remonstrating with him, or reasoning with him, or persuading him, or entreating him, but not for compelling him.' James Fitzjames Stephen answered in Liberty, Equality, Fraternity (1873) that the law rightly puts down vice to make people better, and the judge Patrick Devlin argued in 1959 that the law may guard the shared morality that holds a society together."
+  },
+  "first_hash": "bd7481ea94",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bd7481ea94",
+    "was": {
+     "question": "John Stuart Mill took the case of a grown man whose conduct harms no one but himself, though others think it foolish or even wrong. What did Mill say those others may rightly do about it?",
+     "answer": "Reason with him and try to persuade him, but never compel him",
+     "choices": [
+      "Punish him by law, since putting down vice makes men better",
+      "Restrain him by law, since a shared morality holds society together",
+      "Say nothing to him at all, since his conduct is none of their business",
+      "Reason with him and try to persuade him, but never compel him"
+     ],
+     "context": "In chapter 1 of On Liberty (1859) Mill wrote that a man's own good 'is not a sufficient warrant' for compelling him: it is a good reason 'for remonstrating with him, or reasoning with him, or persuading him, or entreating him, but not for compelling him.' James Fitzjames Stephen answered in Liberty, Equality, Fraternity (1873) that the law rightly puts down vice to make people better, and the judge Patrick Devlin argued in 1959 that the law may guard the shared morality that holds a society together."
+    },
+    "why": "Mill was not placed, and 'say nothing to him' followed from the case. The stem now gives him, the book and its question, says that scorn is force too, and that he did not want people to stop caring; the second law choice gave way to public shaming."
+   },
+   {
+    "round": "q31",
+    "from": "5b3cf9f27a",
+    "was": {
+     "question": "John Stuart Mill, an English philosopher, asked in On Liberty (1859) how far society may go in ruling a grown man. It may use force to keep him from harming others, he said, and for no other reason. Force, to Mill, meant more than the law: a crowd can bully a man with its scorn. Then he took the case of a man whose conduct hurts no one but himself, though others think it foolish or even wrong. Mill did not want those others to stop caring what became of him. What did he say that they may rightly do?",
+     "answer": "Reason with him and try to persuade him, but never compel him",
+     "choices": [
+      "Have the law punish him, since putting down vice makes men better",
+      "Leave him alone and say nothing, since it is no business of theirs",
+      "Shame him in public until he gives way, but never call in the law",
+      "Reason with him and try to persuade him, but never compel him"
+     ],
+     "context": "A man's own good \"is not a sufficient warrant\" for forcing him, Mill wrote. It is a good reason \"for remonstrating with him, or reasoning with him, or persuading him, or entreating him, but not for compelling him.\" It would be \"a great misunderstanding,\" he added later in the book, to take this for \"selfish indifference.\" James Fitzjames Stephen, a lawyer, answered him in Liberty, Equality, Fraternity (1873) that the law rightly puts down vice to make people better."
+    },
+    "why": "'reason' echoes the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Mill: an Englishman of the 1800s, writing in On Liberty about how much power society may have over one person. A word that he did not want people to stop caring about each other would settle 'say nothing to him at all', which otherwise follows from the case."
+  },
+  "check": {
+   "of": "b703fb875d52",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm"
+   ],
+   "note": "'Reason' stands in the stem ('for no other reason') and in the key ('Reason with him'), and in no wrong choice.",
+   "fix": [
+    [
+     "he said, and for no other reason.",
+     "he said, and for nothing else.",
+     "'reason' echoes the key"
+    ]
+   ]
   }
  }
 }

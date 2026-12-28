@@ -371,20 +371,12 @@
    "needs": "Say that the writer had spent a night in jail for refusing to pay a tax to a government that upheld slavery and was at war with Mexico. Garrison, the fiercest voice against slavery in New England, fits the stem as it is."
   },
   "check": {
-   "of": "38e15eed17e0",
-   "round": "k10",
+   "of": "5bf0138d7374",
+   "round": "k11",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.gutenberg.org/files/71/71-h/71-h.htm",
-    "https://grokipedia.com/page/Henry_David_Thoreau"
-   ],
-   "fix": [
-    [
-     "in protest at slavery and at the war his country was making on Mexico",
-     "in protest against slavery and the war his country was making on Mexico",
-     "American wording, as in sibling 13dbf7d732"
-    ]
+    "https://en.wikipedia.org/wiki/Civil_Disobedience_(Thoreau)"
    ]
   }
  },
@@ -440,27 +432,14 @@
    "needs": "Training teachers and fighting slavery fit Boston in 1839 as well as the key does. Tell what went on: Fuller named a subject such as Greek myths or art, and each woman had to speak and defend her own view, because girls, Fuller said, were taught things but never asked to use them."
   },
   "check": {
-   "of": "45d9c0e7d71f",
-   "round": "k10",
+   "of": "0b351a3364c8",
+   "round": "k11",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikisource.org/wiki/Memoirs_of_Margaret_Fuller_Ossoli/5_Boston",
-    "https://grokipedia.com/page/Grimk%C3%A9_sisters",
-    "https://en.wikipedia.org/wiki/Oberlin_College"
-   ],
-   "note": "Two small dates. Oberlin in Ohio took women from 1833 and into its degree course from 1837, so by 1839 'the colleges were closed to women' is true only of Fuller's youth. Angelina Grimke's lectures were in 1837 and 1838 and ended when she married in May 1838, before the Conversations began.",
-   "fix": [
-    [
-     "but the colleges were closed to women",
-     "but in her youth the colleges were closed to women",
-     "Oberlin took women from 1833"
-    ],
-    [
-     "Angelina Grimké did rouse the women of Massachusetts against slavery in those years",
-     "Angelina Grimké had roused the women of Massachusetts against slavery in 1837",
-     "her tour came before 1839"
-    ]
+    "https://en.wikipedia.org/wiki/Margaret_Fuller",
+    "https://en.wikipedia.org/wiki/Oberlin_College",
+    "https://news.harvard.edu/gazette/story/2015/02/the-rule-breaking-sisters-grimke"
    ]
   }
  }

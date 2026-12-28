@@ -1,40 +1,4 @@
 {
- "5302f78dd7": {
-  "first": {
-   "question": "Karl Marx joined the Young Hegelians, the radical followers of Georg Wilhelm Friedrich Hegel, as a student at Berlin, where Hegel had taught until his death in 1831. Marx kept Hegel's idea that history moves forward through its own conflicts, but in Capital he wrote that with Hegel this way of thinking 'is standing on its head. It must be turned right side up again.' In place of Hegel's unfolding Spirit, what did Marx put at the base of history?",
-   "answer": "The way people produce the food and goods they need to live",
-   "choices": [
-    "The climate and soil of each land, which shape its laws",
-    "The way people produce the food and goods they need to live",
-    "The deeds of great men, whose will shapes their age",
-    "Society's growth, like a living body's, from simple to complex"
-   ],
-   "context": "In the Afterword to the second German edition of Capital (1873) Marx called his method the 'direct opposite' of Hegel's: for him 'the ideal is nothing else than the material world reflected by the human mind', and his preface of 1859 says that 'the mode of production of material life conditions the general process of social, political and intellectual life.' Climate and soil shaping laws is Montesquieu's idea, great men making history Thomas Carlyle's, and society growing like a living body from simple to complex Herbert Spencer's (The Social Organism, 1860)."
-  },
-  "first_hash": "8697f609c4",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "8697f609c4",
-    "was": {
-     "question": "Karl Marx joined the Young Hegelians, the radical followers of Georg Wilhelm Friedrich Hegel, as a student at Berlin, where Hegel had taught until his death in 1831. Marx kept Hegel's idea that history moves forward through its own conflicts, but in Capital he wrote that with Hegel this way of thinking 'is standing on its head. It must be turned right side up again.' In place of Hegel's unfolding Spirit, what did Marx put at the base of history?",
-     "answer": "The way people produce the food and goods they need to live",
-     "choices": [
-      "The climate and soil of each land, which shape its laws",
-      "The way people produce the food and goods they need to live",
-      "The deeds of great men, whose will shapes their age",
-      "Society's growth, like a living body's, from simple to complex"
-     ],
-     "context": "In the Afterword to the second German edition of Capital (1873) Marx called his method the 'direct opposite' of Hegel's: for him 'the ideal is nothing else than the material world reflected by the human mind', and his preface of 1859 says that 'the mode of production of material life conditions the general process of social, political and intellectual life.' Climate and soil shaping laws is Montesquieu's idea, great men making history Thomas Carlyle's, and society growing like a living body from simple to complex Herbert Spencer's (The Social Organism, 1860)."
-    },
-    "why": "\"Unfolding Spirit\" was used as if the reader knew it, so \"standing on its head\" made no sense: the stem now says that Hegel put mind first and that laws, states and beliefs show how far Spirit has come, and asks what Marx put beneath them."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "'Unfolding Spirit' is used as if I knew it. Add a clause: Hegel had held that mind, or Spirit, comes first, and that its growing understanding of itself drives history and shapes how men live. Then 'standing on its head' makes sense."
-  }
- },
  "c2aa30346b": {
   "first": {
    "question": "One thinker of the 1800s wrote of the worker in the new industrial age: 'He feels at home when he is not working, and when he is working he does not feel at home. His labor is therefore not voluntary, but coerced; it is forced labor.' Who wrote it?",
@@ -69,6 +33,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Ruskin and Fourier also said that factory work was hateful to the worker. Give the occasion: notes written in Paris in 1844 by a young German who said that the worker is a stranger to the very things he makes, because they belong to someone else."
+  },
+  "check": {
+   "of": "3632a67ac39a",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1844/manuscripts/labour.htm"
+   ]
   }
  },
  "20edf92708": {
@@ -105,42 +78,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Most readers know opium as a harmful drug and know that Communist states fought religion, so the ban looks right. Say that opium was then a common painkiller, and that Marx was answering critics in Germany who thought it enough to attack religion itself."
-  }
- },
- "978f39fe05": {
-  "first": {
-   "question": "Karl Marx wrote eleven short theses on the philosophy of Ludwig Feuerbach in 1845. The eleventh, 'The philosophers have only interpreted the world in various ways; the point, however, is to change it', is carved on his tomb in Highgate Cemetery, London. How did the theses first reach readers?",
-   "answer": "They were found in an old notebook and printed after he died",
-   "choices": [
-    "He printed them himself as a pamphlet in the year he wrote them",
-    "They were read aloud as a speech beside his grave at Highgate",
-    "They were found in an old notebook and printed after he died",
-    "He set them as the closing words of The Communist Manifesto"
-   ],
-   "context": "Friedrich Engels found them 'in an old notebook of Marx's' and printed them in 1888, five years after Marx's death, as an appendix to his book on Feuerbach, calling them 'notes hurriedly scribbled down for later elaboration, absolutely not intended for publication'. He edited them lightly: Marx's own words lack the 'however', and Marx's unedited text was printed only in 1924. The monument at Highgate, unveiled in 1956, carries Engels's version beside the Manifesto's call to the workers of all lands to unite."
   },
-  "first_hash": "95c4a030cb",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "95c4a030cb",
-    "was": {
-     "question": "Karl Marx wrote eleven short theses on the philosophy of Ludwig Feuerbach in 1845. The eleventh, 'The philosophers have only interpreted the world in various ways; the point, however, is to change it', is carved on his tomb in Highgate Cemetery, London. How did the theses first reach readers?",
-     "answer": "They were found in an old notebook and printed after he died",
-     "choices": [
-      "He printed them himself as a pamphlet in the year he wrote them",
-      "They were read aloud as a speech beside his grave at Highgate",
-      "They were found in an old notebook and printed after he died",
-      "He set them as the closing words of The Communist Manifesto"
-     ],
-     "context": "Friedrich Engels found them 'in an old notebook of Marx's' and printed them in 1888, five years after Marx's death, as an appendix to his book on Feuerbach, calling them 'notes hurriedly scribbled down for later elaboration, absolutely not intended for publication'. He edited them lightly: Marx's own words lack the 'however', and Marx's unedited text was printed only in 1924. The monument at Highgate, unveiled in 1956, carries Engels's version beside the Manifesto's call to the workers of all lands to unite."
-    },
-    "why": "Nothing ruled out that Marx had printed them himself, and how they came out was a detail that no class teaches: the stem now tells how Engels found and printed them and who Feuerbach was, and asks the question that this raised for the reader, why Marx never had."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing in the stem rules out that he printed them himself in 1845, and how they came out is an odd detail that no class teaches. Better ask what the eleventh thesis means, or whom he was answering, after saying who Feuerbach was. If this is kept, say that they were jottings for his own use and bring in Engels."
+  "check": {
+   "of": "a5e07c64fa42",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1843/critique-hpr/intro.htm",
+    "https://en.wikipedia.org/wiki/Opium_of_the_people"
+   ]
   }
  },
  "bbd8707c97": {
@@ -177,6 +124,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Dickens and Carlyle also attacked the state of England's workers in the 1840s. Give one clue to the man: a young German, a mill owner's son, sent to Manchester to work in the family firm, who walked the workers' streets and wrote a book on what he saw."
+  },
+  "check": {
+   "of": "8bf35f8cea61",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch00.htm",
+    "https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch07.htm",
+    "https://grokipedia.com/page/Friedrich_Engels"
+   ]
   }
  },
  "5b3e4ad860": {
@@ -213,6 +171,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Germany then had far fewer factories than England, and that Marx expected German readers to shrug at the misery of English workers as somebody else's trouble."
+  },
+  "check": {
+   "of": "2f8cf78f6ca2",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1867-c1/p1.htm",
+    "https://grokipedia.com/page/Alexander_Herzen"
+   ]
   }
  },
  "0f022b5c0e": {
@@ -249,6 +217,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the Gotha Programme was (the plan of a new German workers' party, which asked for co-operatives with state help) and what the first phase was like (each is paid by the work he does). Then the co-operatives choice is out, because that is what he was attacking."
+  },
+  "check": {
+   "of": "7ee8b5581f82",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm",
+    "https://grokipedia.com/page/Fran%C3%A7ois-No%C3%ABl_Babeuf"
+   ]
   }
  },
  "d2545c76fd": {
@@ -285,6 +263,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "One yardstick, so the number can be reasoned out and not guessed: for example, that the famine Mao's orders brought on is by itself put at about 30 million dead or more. As it stands 30 to 40 million and 250 to 300 million both fit. Say too when Marx and Engels wrote (1848)."
+  },
+  "check": {
+   "of": "875387eca982",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stephen_Kotkin",
+    "https://en.wikipedia.org/wiki/The_Black_Book_of_Communism",
+    "https://en.wikipedia.org/wiki/Mass_killings_under_communist_regimes"
+   ]
   }
  },
  "c8169fc03e": {
@@ -321,6 +310,157 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Chance is also something that no one can predict and that sways history. Say who Popper was (a philosopher of science, born in Vienna, who left before the Nazis came) and give the step in his argument that rules out luck: the thing is something people themselves keep adding to, and if we could foretell it we would have it already. Say too that he counted Marx among those who claimed to know history's laws."
+  },
+  "check": {
+   "of": "949dd79c08d2",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/karl-r.-popper-the-poverty-of-historicism/Karl%20R.%20Popper%20-%20The%20Poverty%20of%20Historicism_djvu.txt"
+   ]
+  }
+ },
+ "59f4ac0e5c": {
+  "first": {
+   "question": "Karl Marx joined the Young Hegelians, the radical followers of Georg Wilhelm Friedrich Hegel, as a student at Berlin, where Hegel had taught until his death in 1831. Marx kept Hegel's idea that history moves forward through its own conflicts, but in Capital he wrote that with Hegel this way of thinking 'is standing on its head. It must be turned right side up again.' In place of Hegel's unfolding Spirit, what did Marx put at the base of history?",
+   "answer": "The way people produce the food and goods they need to live",
+   "choices": [
+    "The climate and soil of each land, which shape its laws",
+    "The way people produce the food and goods they need to live",
+    "The deeds of great men, whose will shapes their age",
+    "Society's growth, like a living body's, from simple to complex"
+   ],
+   "context": "In the Afterword to the second German edition of Capital (1873) Marx called his method the 'direct opposite' of Hegel's: for him 'the ideal is nothing else than the material world reflected by the human mind', and his preface of 1859 says that 'the mode of production of material life conditions the general process of social, political and intellectual life.' Climate and soil shaping laws is Montesquieu's idea, great men making history Thomas Carlyle's, and society growing like a living body from simple to complex Herbert Spencer's (The Social Organism, 1860)."
+  },
+  "first_hash": "8697f609c4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8697f609c4",
+    "was": {
+     "question": "Karl Marx joined the Young Hegelians, the radical followers of Georg Wilhelm Friedrich Hegel, as a student at Berlin, where Hegel had taught until his death in 1831. Marx kept Hegel's idea that history moves forward through its own conflicts, but in Capital he wrote that with Hegel this way of thinking 'is standing on its head. It must be turned right side up again.' In place of Hegel's unfolding Spirit, what did Marx put at the base of history?",
+     "answer": "The way people produce the food and goods they need to live",
+     "choices": [
+      "The climate and soil of each land, which shape its laws",
+      "The way people produce the food and goods they need to live",
+      "The deeds of great men, whose will shapes their age",
+      "Society's growth, like a living body's, from simple to complex"
+     ],
+     "context": "In the Afterword to the second German edition of Capital (1873) Marx called his method the 'direct opposite' of Hegel's: for him 'the ideal is nothing else than the material world reflected by the human mind', and his preface of 1859 says that 'the mode of production of material life conditions the general process of social, political and intellectual life.' Climate and soil shaping laws is Montesquieu's idea, great men making history Thomas Carlyle's, and society growing like a living body from simple to complex Herbert Spencer's (The Social Organism, 1860)."
+    },
+    "why": "\"Unfolding Spirit\" was used as if the reader knew it, so \"standing on its head\" made no sense: the stem now says that Hegel put mind first and that laws, states and beliefs show how far Spirit has come, and asks what Marx put beneath them."
+   },
+   {
+    "round": "q31",
+    "from": "5302f78dd7",
+    "was": {
+     "question": "Karl Marx came to Berlin as a student in 1836. The philosopher Georg Wilhelm Friedrich Hegel had taught there until his death five years earlier, and Marx joined his radical young followers. Hegel had held that mind comes first. A great Mind, which he called Spirit, is coming step by step to know itself, and the laws, states and beliefs of each age show how far it has got. Marx kept Hegel's idea that history moves forward through its own conflicts. But with Hegel, he wrote in Capital, this way of thinking \"is standing on its head. It must be turned right side up again.\" What did Marx put at the bottom, to hold up laws, states and beliefs?",
+     "answer": "The way people produce the food and goods they need to live",
+     "choices": [
+      "The climate and soil of each land, which shape its laws",
+      "The way people produce the food and goods they need to live",
+      "The deeds of great men, whose will shapes their age",
+      "Society's growth, like a living body's, from simple to complex"
+     ],
+     "context": "For Hegel, Marx said, ideas make the world; for himself \"the ideal is nothing else than the material world reflected by the human mind.\" He had put it plainly in 1859: \"The mode of production of material life conditions the general process of social, political and intellectual life.\" So when people change how they make their living, he held, their laws and beliefs change after it. Climate and soil shaping laws is Montesquieu's idea, great men making history Thomas Carlyle's, and society growing like a living body Herbert Spencer's (1860)."
+    },
+    "why": "American English"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Unfolding Spirit' is used as if I knew it. Add a clause: Hegel had held that mind, or Spirit, comes first, and that its growing understanding of itself drives history and shapes how men live. Then 'standing on its head' makes sense."
+  },
+  "check": {
+   "of": "9d0cf1344e50",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1867-c1/p3.htm",
+    "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm",
+    "https://www.marxists.org/reference/archive/hegel/works/hi/introduction.htm"
+   ],
+   "note": "'How far it has got' is British; the bank is in plain American English.",
+   "fix": [
+    [
+     "show how far it has got",
+     "show how far it has come",
+     "American English"
+    ]
+   ]
+  }
+ },
+ "77841b1363": {
+  "first": {
+   "question": "Karl Marx wrote eleven short theses on the philosophy of Ludwig Feuerbach in 1845. The eleventh, 'The philosophers have only interpreted the world in various ways; the point, however, is to change it', is carved on his tomb in Highgate Cemetery, London. How did the theses first reach readers?",
+   "answer": "They were found in an old notebook and printed after he died",
+   "choices": [
+    "He printed them himself as a pamphlet in the year he wrote them",
+    "They were read aloud as a speech beside his grave at Highgate",
+    "They were found in an old notebook and printed after he died",
+    "He set them as the closing words of The Communist Manifesto"
+   ],
+   "context": "Friedrich Engels found them 'in an old notebook of Marx's' and printed them in 1888, five years after Marx's death, as an appendix to his book on Feuerbach, calling them 'notes hurriedly scribbled down for later elaboration, absolutely not intended for publication'. He edited them lightly: Marx's own words lack the 'however', and Marx's unedited text was printed only in 1924. The monument at Highgate, unveiled in 1956, carries Engels's version beside the Manifesto's call to the workers of all lands to unite."
+  },
+  "first_hash": "95c4a030cb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "95c4a030cb",
+    "was": {
+     "question": "Karl Marx wrote eleven short theses on the philosophy of Ludwig Feuerbach in 1845. The eleventh, 'The philosophers have only interpreted the world in various ways; the point, however, is to change it', is carved on his tomb in Highgate Cemetery, London. How did the theses first reach readers?",
+     "answer": "They were found in an old notebook and printed after he died",
+     "choices": [
+      "He printed them himself as a pamphlet in the year he wrote them",
+      "They were read aloud as a speech beside his grave at Highgate",
+      "They were found in an old notebook and printed after he died",
+      "He set them as the closing words of The Communist Manifesto"
+     ],
+     "context": "Friedrich Engels found them 'in an old notebook of Marx's' and printed them in 1888, five years after Marx's death, as an appendix to his book on Feuerbach, calling them 'notes hurriedly scribbled down for later elaboration, absolutely not intended for publication'. He edited them lightly: Marx's own words lack the 'however', and Marx's unedited text was printed only in 1924. The monument at Highgate, unveiled in 1956, carries Engels's version beside the Manifesto's call to the workers of all lands to unite."
+    },
+    "why": "Nothing ruled out that Marx had printed them himself, and how they came out was a detail that no class teaches: the stem now tells how Engels found and printed them and who Feuerbach was, and asks the question that this raised for the reader, why Marx never had."
+   },
+   {
+    "round": "q31",
+    "from": "978f39fe05",
+    "was": {
+     "question": "Karl Marx wrote eleven short notes in 1845 about Ludwig Feuerbach, a German philosopher whose work had once excited him. The last one is carved on Marx's tomb in London: \"The philosophers have only interpreted the world in various ways; the point, however, is to change it.\" Yet it was never printed while he lived. Feuerbach died in 1872 and Marx in 1883. Then Marx's friend Friedrich Engels came on the notes in an old notebook. He printed them in 1888, and called them the first seed of Marx's whole new way of thinking. How did Engels explain why Marx had never printed them?",
+     "answer": "They were hasty jottings, which Marx had meant to work up later",
+     "choices": [
+      "They were a part of Capital, which he had not lived to finish",
+      "They were mistaken, as Marx himself had come to think",
+      "They were hasty jottings, which Marx had meant to work up later",
+      "They were too harsh on Feuerbach, whom he did not wish to hurt"
+     ],
+     "context": "Engels called them \"notes hurriedly scribbled down for later elaboration, absolutely not intended for publication.\" So the line on his tomb lay unread in a notebook for more than forty years. Engels also touched it up: the word \"however\" is his, as readers learned when Marx's own text was printed in 1924. The monument in Highgate Cemetery, unveiled in 1956, carries Engels's version, beside the call of The Communist Manifesto to the workers of all lands to unite."
+    },
+    "why": "'work' echoes the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem rules out that he printed them himself in 1845, and how they came out is an odd detail that no class teaches. Better ask what the eleventh thesis means, or whom he was answering, after saying who Feuerbach was. If this is kept, say that they were jottings for his own use and bring in Engels."
+  },
+  "check": {
+   "of": "35625d9f13fb",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1886/ludwig-feuerbach/foreword.htm",
+    "https://en.wikipedia.org/wiki/Tomb_of_Karl_Marx",
+    "https://en.wikipedia.org/wiki/Theses_on_Feuerbach"
+   ],
+   "note": "'Work' stands in the stem ('whose work had once excited him') and in the key ('to work up later'), and in no wrong choice.",
+   "fix": [
+    [
+     "whose work had once excited him",
+     "whose books had once excited him",
+     "'work' echoes the key"
+    ]
+   ]
   }
  }
 }

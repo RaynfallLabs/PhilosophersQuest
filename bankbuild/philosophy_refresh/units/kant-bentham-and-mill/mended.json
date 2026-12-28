@@ -33,42 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem is a bare line. Put it in plain words (a person is never just a tool for getting what you want) and place the thinker: a professor in Prussia in the 1780s who held that right and wrong come from reason and duty, not from feelings or from how things turn out."
-  }
- },
- "9f340fe1fe": {
-  "first": {
-   "question": "Immanuel Kant tested a rule with a case: a man in need borrows money, promising to repay it by a set day, though he knows he never can. Kant judged the man's rule wrong. On what ground?",
-   "answer": "If everyone made such promises, no one would believe a promise",
-   "choices": [
-    "If everyone made such promises, no one would believe a promise",
-    "The lender would lose more happiness than the borrower would gain",
-    "It is not what a person of good character would choose to do",
-    "If he were found out, he would lose his good name and his credit"
-   ],
-   "context": "In the Groundwork (1785) Kant made the man's rule a law for everyone, and the promise itself became impossible, since no one would believe what was promised. Weighing happiness gained and lost is Bentham's way, asking what a good person would do is Aristotle's, and fear of losing his credit is the merely prudent reason Kant set aside."
   },
-  "first_hash": "a6bcd1ae68",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a6bcd1ae68",
-    "was": {
-     "question": "Immanuel Kant tested a rule with a case: a man in need borrows money, promising to repay it by a set day, though he knows he never can. Kant judged the man's rule wrong. On what ground?",
-     "answer": "If everyone made such promises, no one would believe a promise",
-     "choices": [
-      "If everyone made such promises, no one would believe a promise",
-      "The lender would lose more happiness than the borrower would gain",
-      "It is not what a person of good character would choose to do",
-      "If he were found out, he would lose his good name and his credit"
-     ],
-     "context": "In the Groundwork (1785) Kant made the man's rule a law for everyone, and the promise itself became impossible, since no one would believe what was promised. Weighing happiness gained and lost is Bentham's way, asking what a good person would do is Aristotle's, and fear of losing his credit is the merely prudent reason Kant set aside."
-    },
-    "why": "The man's rule was never written out and the test was not told, so losing his good name sounded like a fair ground. The stem now gives both, and says that results are not Kant's ground; two dead or loose choices became reasons that the stem rules out, and the key says why disbelief matters."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Write out the man's rule ('When I need money, I will promise to repay it, though I know I cannot') and say that Kant, a German philosopher of the 1700s, did not judge a deed by whether it paid or whom it pleased. Losing his good name sounds like a sound ground to a reader who is not told so."
+  "check": {
+   "of": "899ec683abf9",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/persons-means/",
+    "https://www.gutenberg.org/files/5682/5682-h/5682-h.htm"
+   ]
   }
  },
  "ea0e43c10e": {
@@ -105,6 +79,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Kant, a German thinker, taught that a moral rule must hold for everyone with no exceptions, by reason alone, and that he was answering a French writer who had said that a murderer has no right to the truth. That also drops the choice about the liar's soul fairly."
+  },
+  "check": {
+   "of": "3e4d86e59c35",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/On_a_Supposed_Right_to_Tell_Lies_from_Benevolent_Motives",
+    "https://www.newadvent.org/fathers/1312.htm",
+    "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+   ]
   }
  },
  "8985c8293e": {
@@ -141,6 +126,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what land this is: the chief city of East Prussia, on the Baltic coast. The stem names no country at all, and all four choices are trading ports that fit its description."
+  },
+  "check": {
+   "of": "1b68a5801204",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://assets.cambridge.org/97805216/71651/excerpt/9780521671651_excerpt.pdf"
+   ]
   }
  },
  "b85115629b": {
@@ -177,6 +171,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A bare name with four lines gives a reader nothing to work with. Say who he was and what he was after: an English law reformer who thought the laws of his day a muddle of old custom, and wanted every law judged by what it does to all the people who live under it."
+  },
+  "check": {
+   "of": "cd41221a93a0",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/bentham/",
+    "https://en.wikipedia.org/wiki/Jeremy_Bentham"
+   ]
   }
  },
  "5323584dae": {
@@ -213,6 +217,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what the book defends: that right actions are those that bring the most happiness, by which he meant pleasure. And say whom he was answering: critics who called it a philosophy fit for swine. Without that, 'only virtue is good' and 'happiness only for the worthy' fit the quotation too."
+  },
+  "check": {
+   "of": "a4cb6c5afedc",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+   ]
   }
  },
  "85a5726cfa": {
@@ -249,6 +262,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "How this writer knew Bentham and why he disagreed: his father was Bentham's friend and raised him in Bentham's creed, but he came to hold that some pleasures are higher than others. Carlyle, Hazlitt and Dickens all disagreed with Bentham too. Say that Bentham counted only how much pleasure a thing gives."
+  },
+  "check": {
+   "of": "70b836069ae8",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://earlymoderntexts.com/assets/pdfs/mill1838_1.pdf",
+    "https://www.gutenberg.org/files/10378/10378-h/10378-h.htm",
+    "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+    "https://plato.stanford.edu/entries/bentham/"
+   ]
   }
  },
  "5eb36320bb": {
@@ -285,6 +310,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says what Bentham taught or what the boy's lessons lacked, so duty or honour fits as well. Add: Bentham judged every act by the pleasure and pain it brought, and James Mill trained his son's reason hard but thought little of poetry or strong emotion; the son found that he could take apart any argument and care about nothing, until reading poems helped him."
+  },
+  "check": {
+   "of": "9c1c771c50bf",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/10378/10378-h/10378-h.htm"
+   ]
   }
  },
  "9902863c8e": {
@@ -321,6 +355,90 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who Kant was (a professor in a Prussian city who had written on the heavens as well as on duty) and that the book asks how we know right from wrong. Or give the line and ask what two things he meant and why they filled him with awe. A bare name, a hard book title and four fine lines leave a reader to guess; the line on conscience suits a book on morals as well."
+  },
+  "check": {
+   "of": "8acfe2d8376d",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Critique_of_Practical_Reason",
+    "https://en.wikipedia.org/wiki/Universal_Natural_History_and_Theory_of_the_Heavens"
+   ]
+  }
+ },
+ "9f340fe1fe": {
+  "first": {
+   "question": "Immanuel Kant tested a rule with a case: a man in need borrows money, promising to repay it by a set day, though he knows he never can. Kant judged the man's rule wrong. On what ground?",
+   "answer": "If everyone made such promises, no one would believe a promise",
+   "choices": [
+    "If everyone made such promises, no one would believe a promise",
+    "The lender would lose more happiness than the borrower would gain",
+    "It is not what a person of good character would choose to do",
+    "If he were found out, he would lose his good name and his credit"
+   ],
+   "context": "In the Groundwork (1785) Kant made the man's rule a law for everyone, and the promise itself became impossible, since no one would believe what was promised. Weighing happiness gained and lost is Bentham's way, asking what a good person would do is Aristotle's, and fear of losing his credit is the merely prudent reason Kant set aside."
+  },
+  "first_hash": "a6bcd1ae68",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a6bcd1ae68",
+    "was": {
+     "question": "Immanuel Kant tested a rule with a case: a man in need borrows money, promising to repay it by a set day, though he knows he never can. Kant judged the man's rule wrong. On what ground?",
+     "answer": "If everyone made such promises, no one would believe a promise",
+     "choices": [
+      "If everyone made such promises, no one would believe a promise",
+      "The lender would lose more happiness than the borrower would gain",
+      "It is not what a person of good character would choose to do",
+      "If he were found out, he would lose his good name and his credit"
+     ],
+     "context": "In the Groundwork (1785) Kant made the man's rule a law for everyone, and the promise itself became impossible, since no one would believe what was promised. Weighing happiness gained and lost is Bentham's way, asking what a good person would do is Aristotle's, and fear of losing his credit is the merely prudent reason Kant set aside."
+    },
+    "why": "The man's rule was never written out and the test was not told, so losing his good name sounded like a fair ground. The stem now gives both, and says that results are not Kant's ground; two dead or loose choices became reasons that the stem rules out, and the key says why disbelief matters."
+   },
+   {
+    "round": "q31",
+    "from": "9f340fe1fe",
+    "was": {
+     "question": "Immanuel Kant, a German philosopher of the 1700s, held that what comes of a deed, good or bad, is not what makes it right or wrong. He had another test. Find the rule behind the deed, he said, and ask whether it could be a law for everyone. He tried this on a man who needs money badly. No one will lend to him unless he promises to pay it back by a set day. He knows that he never can, but he promises all the same. Kant put the man's rule in these words: \"When I think myself in want of money, I will borrow money and promise to repay it, although I know that I never can do so.\" What did Kant find wrong with that rule?",
+     "answer": "If everyone lived by it, no promise would be believed, and the rule would defeat itself",
+     "choices": [
+      "If everyone lived by it, lenders would lose far more than borrowers could ever gain",
+      "If everyone lived by it, no promise would be believed, and the rule would defeat itself",
+      "If he were found out, he would lose his good name, and no one would lend to him again",
+      "If the lender were poor, the loss could ruin him, and to ruin a poor man is cruel"
+     ],
+     "context": "As a law for everyone, Kant wrote in the Groundwork of the Metaphysics of Morals (1785), \"the promise itself would become impossible.\" No one would believe it, and people would laugh at all such words as \"vain pretences.\" The man's trick works only as long as other people keep their word. Kant granted that a prudent man would fear for his credit, but that, he said, is a different thing from being truthful because it is right. Adding up one side's losses against the other side's gains was Jeremy Bentham's way of judging."
+    },
+    "why": "'rule' only in the key; 'promise' only in the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Write out the man's rule ('When I need money, I will promise to repay it, though I know I cannot') and say that Kant, a German philosopher of the 1700s, did not judge a deed by whether it paid or whom it pleased. Losing his good name sounds like a sound ground to a reader who is not told so."
+  },
+  "check": {
+   "of": "618aeefaaaef",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/5682/5682-h/5682-h.htm"
+   ],
+   "note": "'Promise' and 'rule' run all through the stem, and among the choices they stand in the key alone, so a kid can match them. Two wrong choices should carry them too; both stay false, since the stem says that results are not Kant's ground.",
+   "fix": [
+    [
+     "If everyone lived by it, lenders would lose far more than borrowers could ever gain",
+     "If everyone lived by the rule, lenders would lose far more than borrowers could ever gain",
+     "'rule' only in the key"
+    ],
+    [
+     "If the lender were poor, the loss could ruin him, and to ruin a poor man is cruel",
+     "If the lender were poor, the broken promise could ruin him, and to ruin a poor man is cruel",
+     "'promise' only in the key"
+    ]
+   ]
   }
  },
  "2c8e8dbc51": {
@@ -368,6 +486,22 @@
      "context": "His friend Thomas Southwood Smith spoke over the body at a school of anatomy in London in June 1832. Bentham had a use for the skeleton too. In an essay called \"Auto-Icon; or, Farther Uses of the Dead to the Living\" he proposed that the dead be put on show to teach those who came after them; an auto-icon is a man who serves as his own image. That same summer Parliament passed the Anatomy Act, which gave surgeons a lawful supply of bodies, and the grave-robbers' trade soon died out."
     },
     "why": "what the figure was for"
+   },
+   {
+    "round": "q31",
+    "from": "2c8e8dbc51",
+    "was": {
+     "question": "Jeremy Bentham, an English philosopher, judged every law and custom by how much good it does. In his day surgeons learned their work by dissecting corpses, but they never had enough of them. The law gave them only the bodies of hanged murderers, and many people thought it a disgrace to be cut up, so thieves dug up fresh graves and sold what they found. Bentham first left his own body to a doctor in a will that he made at twenty-one. When he died in London in 1832, his last will asked that he be dissected before an audience. Then his skeleton was to be dressed in his own clothes and seated in a case, which could be carried into the room when his friends and followers met. It still sits in a glass case at University College London, with a head of wax. He hoped that others would leave their bodies in the same way. What did Bentham mean to do by all this?",
+     "answer": "To make even his dead body useful to the living",
+     "choices": [
+      "To keep his body safe from the men who robbed graves",
+      "To make even his dead body useful to the living",
+      "To earn money for his heirs from those who came to look",
+      "To let doctors find out what illness had killed him"
+     ],
+     "context": "His friend Thomas Southwood Smith spoke over the body at a school of anatomy in London in June 1832. Bentham had a use for the skeleton too. In an essay called \"Auto-Icon; or, Farther Uses of the Dead to the Living\" he proposed that the dead be put on show to teach those who came after them; an auto-icon is a man who serves as his own image. That same summer Parliament passed the Anatomy Act, which gave surgeons a lawful supply of bodies, and the grave-robbers' trade soon died out."
+    },
+    "why": "It lingered into the 1840s"
    }
   ],
   "first_reading": {
