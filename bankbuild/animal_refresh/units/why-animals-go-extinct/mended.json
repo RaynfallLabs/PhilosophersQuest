@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Everyone expects a stampede, and nothing in the stem speaks against it. Say that the hunter lay far off and downwind, so that the herd neither saw nor smelled him, that he shot the leader first, and that he could go on shooting from one spot for an hour; or tell that they gathered and stayed, and ask why that doomed them."
+  },
+  "check": {
+   "of": "ccc6fb951643",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/17748/17748-h/17748-h.htm",
+    "https://www.ebsco.com/research-starters/history/great-american-buffalo-slaughter",
+    "https://en.wikipedia.org/wiki/Bison_hunting"
+   ]
   }
  },
  "c5c79e3219": {
@@ -69,6 +80,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says that anybody hunted the sea cow. Say: 'Crews on their way to the fur grounds stopped at the islands to kill sea cows for meat. A sea cow bore perhaps one calf in some years; the records show the crews taking several times more each year than could be born.' Without such a comparison, 'both were needed' fits as well."
+  },
+  "check": {
+   "of": "12d9d20a27cf",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://scienceblogs.com/laelaps/2010/06/24/sea-otters-hunters-and-steller",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4743786",
+    "https://escholarship.org/uc/item/0q14t4kb"
+   ]
   }
  },
  "5e981da7f7": {
@@ -105,78 +128,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what a frog's skin does: 'A frog does not drink; it takes in water and salts through its skin, and healthy skin keeps the salts from leaking out into the pond.' Without it, a frog that dries out and has too much salt in its blood fits just as well."
-  }
- },
- "4a1c150a6e": {
-  "first": {
-   "question": "Frogs vanished from mountain streams across Costa Rica and Panama from the late 1980s on, and the golden toad of Monteverde, in Costa Rica, was last seen in 1989, though what ended it is still argued. Karen Lips's team mapped where the frogs crashed and when. What pattern did they find?",
-   "answer": "A front creeping along the mountains, year by year",
-   "choices": [
-    "A front creeping along the mountains, year by year",
-    "Crashes that followed the warmest, driest years",
-    "The highest peaks first, then the lower slopes",
-    "Crashes first in streams nearest farms and roads"
-   ],
-   "context": "The crashes crept southeast along the mountains at about 26 kilometres a year, which Lips's team read as the mark of a newly arrived germ, the chytrid fungus, spreading from place to place; they even foresaw its arrival at El Copé in Panama, where it struck in 2004, a year of ordinary weather, with no sign that land clearing or other causes played a part. Alan Pounds's team argued that warming helps the fungus strike, while Lips's team found no support for warming as the trigger. The golden toad's own cause is unproven, as no preserved golden toad has tested positive."
   },
-  "first_hash": "62d8b74591",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "62d8b74591",
-    "was": {
-     "question": "Frogs vanished from mountain streams across Costa Rica and Panama from the late 1980s on, and the golden toad of Monteverde, in Costa Rica, was last seen in 1989, though what ended it is still argued. Karen Lips's team mapped where the frogs crashed and when. What pattern did they find?",
-     "answer": "A front creeping along the mountains, year by year",
-     "choices": [
-      "A front creeping along the mountains, year by year",
-      "Crashes that followed the warmest, driest years",
-      "The highest peaks first, then the lower slopes",
-      "Crashes first in streams nearest farms and roads"
-     ],
-     "context": "The crashes crept southeast along the mountains at about 26 kilometres a year, which Lips's team read as the mark of a newly arrived germ, the chytrid fungus, spreading from place to place; they even foresaw its arrival at El Copé in Panama, where it struck in 2004, a year of ordinary weather, with no sign that land clearing or other causes played a part. Alan Pounds's team argued that warming helps the fungus strike, while Lips's team found no support for warming as the trigger. The golden toad's own cause is unproven, as no preserved golden toad has tested positive."
-    },
-    "why": "Four patterns, each with its own cause, all fitted. The moving front is now told and the question asks what sort of cause moves like that; what the team saw at El Copé shuts out the other three. KEY CHANGED (from the pattern to its cause)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem does not say what the scientists wanted to know. All four patterns fit, each with its own cause (warming, poison, drought, disease). Say that some blamed the weather and others a spreading disease, and that the map was to decide; or tell of the moving front and ask what sort of cause moves like that."
-  }
- },
- "578a647df7": {
-  "first": {
-   "question": "The Bramble Cay melomys, a small brown rodent, lived on a single sandy coral cay of about 4 hectares in Torres Strait, at the northern end of the Great Barrier Reef, and nowhere else known. Several hundred lived there in 1978. A fisherman saw the last one known in 2009, and a careful search in 2014 found none. What do the scientists who searched for it blame for its loss?",
-   "answer": "Seawater washing over it, killing its plants",
-   "choices": [
-    "Seawater washing over it, killing its plants",
-    "Black rats that came ashore from fishing boats",
-    "Feral cats left behind by visiting fishermen",
-    "A disease that swept through the last few dozen"
-   ],
-   "context": "The cay rises no more than about 3 metres above the sea, and high tides and storm surges washed over it again and again, shrinking its plant cover from about 2.2 hectares in 2004 to less than a tenth of a hectare in 2014; no invading predators were known there. The searchers called it probably the first mammal lost to human-caused climate change, though the same kind, or a close relative, might still live in the Fly River delta of Papua New Guinea."
-  },
-  "first_hash": "e1eea3187e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e1eea3187e",
-    "was": {
-     "question": "The Bramble Cay melomys, a small brown rodent, lived on a single sandy coral cay of about 4 hectares in Torres Strait, at the northern end of the Great Barrier Reef, and nowhere else known. Several hundred lived there in 1978. A fisherman saw the last one known in 2009, and a careful search in 2014 found none. What do the scientists who searched for it blame for its loss?",
-     "answer": "Seawater washing over it, killing its plants",
-     "choices": [
-      "Seawater washing over it, killing its plants",
-      "Black rats that came ashore from fishing boats",
-      "Feral cats left behind by visiting fishermen",
-      "A disease that swept through the last few dozen"
-     ],
-     "context": "The cay rises no more than about 3 metres above the sea, and high tides and storm surges washed over it again and again, shrinking its plant cover from about 2.2 hectares in 2004 to less than a tenth of a hectare in 2014; no invading predators were known there. The searchers called it probably the first mammal lost to human-caused climate change, though the same kind, or a close relative, might still live in the Fly River delta of Papua New Guinea."
-    },
-    "why": "Rats from a fishing boat fitted as well as the sea. The stem now says how low the island is, how the plants shrank, and that no brought animals lived there; it also shuts out drought (heavy rains) and turtles (they were there when it throve). Three wrong choices changed. Key kept, in fewer words."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that the cay stands at most about 3 metres above high tide, that the melomys ate its few low plants, and that the searchers found no trace of cats or rats. Say that the plants had shrunk to a small patch. Now rats from a fishing boat, the usual story on islands, fit just as well."
+  "check": {
+   "of": "45ab27ae3dc4",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ui.adsabs.harvard.edu/abs/2009Sci...326..582V/abstract",
+    "https://www.the-scientist.com/frog-fungus-disrupts-skin-function-43802"
+   ]
   }
  },
  "a8c99c974b": {
@@ -213,9 +174,179 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give what threatens each size: 'People hunt, fish and trap the heavy ones for meat, horn and hide. Many of the lightest live in a single stream or on one patch of hill, which a dam or a farm can wipe out.' As told, the largest alone is what everything I have heard would lead me to pick."
+  },
+  "check": {
+   "of": "89f134aa27c0",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5635868",
+    "https://phys.org/news/2017-09-threat-extinction-size.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042110"
+   ]
   }
  },
- "93565870de": {
+ "4a1c150a6e": {
+  "first": {
+   "question": "Frogs vanished from mountain streams across Costa Rica and Panama from the late 1980s on, and the golden toad of Monteverde, in Costa Rica, was last seen in 1989, though what ended it is still argued. Karen Lips's team mapped where the frogs crashed and when. What pattern did they find?",
+   "answer": "A front creeping along the mountains, year by year",
+   "choices": [
+    "A front creeping along the mountains, year by year",
+    "Crashes that followed the warmest, driest years",
+    "The highest peaks first, then the lower slopes",
+    "Crashes first in streams nearest farms and roads"
+   ],
+   "context": "The crashes crept southeast along the mountains at about 26 kilometres a year, which Lips's team read as the mark of a newly arrived germ, the chytrid fungus, spreading from place to place; they even foresaw its arrival at El Copé in Panama, where it struck in 2004, a year of ordinary weather, with no sign that land clearing or other causes played a part. Alan Pounds's team argued that warming helps the fungus strike, while Lips's team found no support for warming as the trigger. The golden toad's own cause is unproven, as no preserved golden toad has tested positive."
+  },
+  "first_hash": "62d8b74591",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "62d8b74591",
+    "was": {
+     "question": "Frogs vanished from mountain streams across Costa Rica and Panama from the late 1980s on, and the golden toad of Monteverde, in Costa Rica, was last seen in 1989, though what ended it is still argued. Karen Lips's team mapped where the frogs crashed and when. What pattern did they find?",
+     "answer": "A front creeping along the mountains, year by year",
+     "choices": [
+      "A front creeping along the mountains, year by year",
+      "Crashes that followed the warmest, driest years",
+      "The highest peaks first, then the lower slopes",
+      "Crashes first in streams nearest farms and roads"
+     ],
+     "context": "The crashes crept southeast along the mountains at about 26 kilometres a year, which Lips's team read as the mark of a newly arrived germ, the chytrid fungus, spreading from place to place; they even foresaw its arrival at El Copé in Panama, where it struck in 2004, a year of ordinary weather, with no sign that land clearing or other causes played a part. Alan Pounds's team argued that warming helps the fungus strike, while Lips's team found no support for warming as the trigger. The golden toad's own cause is unproven, as no preserved golden toad has tested positive."
+    },
+    "why": "Four patterns, each with its own cause, all fitted. The moving front is now told and the question asks what sort of cause moves like that; what the team saw at El Copé shuts out the other three. KEY CHANGED (from the pattern to its cause)."
+   },
+   {
+    "round": "p19",
+    "from": "4a1c150a6e",
+    "was": {
+     "question": "The frogs of mountain streams began to vanish in the late 1980s, first in Costa Rica and then in Panama. Scientists argued over the reason. Karen Lips's team put the place and the date of each crash on a map. The crashes had not come all at once. They had moved southeast from range to range, by some 26 kilometers a year. The team expected El Copé, a place farther along in Panama, to be struck next, and kept watch on its frogs. Late in 2004 the frogs there began to die. The weather that year was ordinary. There was no sign that forest was being cleared, or that a new hunter of frogs had come in. What did the team take to be the cause?",
+     "answer": "A germ new to the region, passed from place to place",
+     "choices": [
+      "A germ new to the region, passed from place to place",
+      "A run of hot, dry years all along the mountains",
+      "Poison from new farms, washed down into the streams",
+      "A fish let loose in the streams that ate the frogs"
+     ],
+     "context": "A front that moves on from place to place is what a newly arrived disease would make. Here it was the chytrid fungus. The team had tested more than 1,500 frogs and salamanders at El Copé and found none with it until September 2004, and within months 38 kinds had been found dead. Alan Pounds's team argued that a warming climate helps the fungus to strike, but Lips's team found no support for that. The golden toad of Monteverde, in Costa Rica, was last seen in 1989, and what ended it is still argued."
+    },
+    "why": "A later study complicates it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem does not say what the scientists wanted to know. All four patterns fit, each with its own cause (warming, poison, drought, disease). Say that some blamed the weather and others a spreading disease, and that the map was to decide; or tell of the moving front and ask what sort of cause moves like that."
+  },
+  "check": {
+   "of": "f850800795fd",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "'New to the region' is the team's own reading, and the question asks for that, so the key stands. De Leon's team (PLOS ONE, 2019) found the fungus in Costa Rican museum frogs from 1964 on; they say that their data cannot settle whether it was new.",
+   "sources": [
+    "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060072",
+    "https://phys.org/news/2006-02-panamanian-amphibians-fungus.html",
+    "https://news.siu.edu/2006/02/020606kj6013.php",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0208969"
+   ],
+   "fix": [
+    [
+     "but Lips's team found no support for that.",
+     "but Lips's team found no support for that. A study of 2019 found the fungus in a frog collected in Costa Rica in 1964, so it may have come earlier, and spread more slowly, than the team thought.",
+     "A later study complicates it"
+    ],
+    [
+     "card: the mark of a newly arrived germ.",
+     "the mark, they judged, of a new germ.",
+     "Their reading, not a fact"
+    ]
+   ]
+  }
+ },
+ "578a647df7": {
+  "first": {
+   "question": "The Bramble Cay melomys, a small brown rodent, lived on a single sandy coral cay of about 4 hectares in Torres Strait, at the northern end of the Great Barrier Reef, and nowhere else known. Several hundred lived there in 1978. A fisherman saw the last one known in 2009, and a careful search in 2014 found none. What do the scientists who searched for it blame for its loss?",
+   "answer": "Seawater washing over it, killing its plants",
+   "choices": [
+    "Seawater washing over it, killing its plants",
+    "Black rats that came ashore from fishing boats",
+    "Feral cats left behind by visiting fishermen",
+    "A disease that swept through the last few dozen"
+   ],
+   "context": "The cay rises no more than about 3 metres above the sea, and high tides and storm surges washed over it again and again, shrinking its plant cover from about 2.2 hectares in 2004 to less than a tenth of a hectare in 2014; no invading predators were known there. The searchers called it probably the first mammal lost to human-caused climate change, though the same kind, or a close relative, might still live in the Fly River delta of Papua New Guinea."
+  },
+  "first_hash": "e1eea3187e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e1eea3187e",
+    "was": {
+     "question": "The Bramble Cay melomys, a small brown rodent, lived on a single sandy coral cay of about 4 hectares in Torres Strait, at the northern end of the Great Barrier Reef, and nowhere else known. Several hundred lived there in 1978. A fisherman saw the last one known in 2009, and a careful search in 2014 found none. What do the scientists who searched for it blame for its loss?",
+     "answer": "Seawater washing over it, killing its plants",
+     "choices": [
+      "Seawater washing over it, killing its plants",
+      "Black rats that came ashore from fishing boats",
+      "Feral cats left behind by visiting fishermen",
+      "A disease that swept through the last few dozen"
+     ],
+     "context": "The cay rises no more than about 3 metres above the sea, and high tides and storm surges washed over it again and again, shrinking its plant cover from about 2.2 hectares in 2004 to less than a tenth of a hectare in 2014; no invading predators were known there. The searchers called it probably the first mammal lost to human-caused climate change, though the same kind, or a close relative, might still live in the Fly River delta of Papua New Guinea."
+    },
+    "why": "Rats from a fishing boat fitted as well as the sea. The stem now says how low the island is, how the plants shrank, and that no brought animals lived there; it also shuts out drought (heavy rains) and turtles (they were there when it throve). Three wrong choices changed. Key kept, in fewer words."
+   },
+   {
+    "round": "p19",
+    "from": "578a647df7",
+    "was": {
+     "question": "The Bramble Cay melomys, a small brown rodent, ate mostly plants. Its only known home was a sandy island at the northern end of the Great Barrier Reef, in the tropics, where the wet season brings heavy rain. The island's highest point is about as high as a basketball hoop. Hundreds of melomys lived there in 1978, among nesting turtles and birds. In 2004 green plants covered about half of the island, but ten years later they covered less than a fiftieth of it. A careful search then found no melomys at all. No animals brought by people had been found living there. What do the searchers think killed the plants, and so the melomys?",
+     "answer": "Seawater that washed over them",
+     "choices": [
+      "Seawater that washed over them",
+      "Years when hardly any rain fell",
+      "Goats that fishermen set loose",
+      "Turtles that dug nests in them"
+     ],
+     "context": "The island rises only about 3 meters above the sea. High tides and storm surges washed over it again and again, and the low plants died. In those years the sea around it was rising about twice as fast as the world's average. The searchers called the melomys probably the first mammal lost to climate change caused by people. The same kind, or a close relative, might still live near the mouth of the Fly River in Papua New Guinea."
+    },
+    "why": "The searchers once blamed turtles; Searchers' words; turtles' share"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the cay stands at most about 3 metres above high tide, that the melomys ate its few low plants, and that the searchers found no trace of cats or rats. Say that the plants had shrunk to a small patch. Now rats from a fishing boat, the usual story on islands, fit just as well."
+  },
+  "check": {
+   "of": "268d902a2531",
+   "round": "k6",
+   "verdict": "fail",
+   "why": "A wrong choice is partly true. In 2013 Luke Leung and Natalie Waller, two of the three who wrote the 2016 report on the search, said that turtles disturb the cay's plants from October to March, that the area they disturbed in December 2011 was 'quite extensive', and that the plants had shrunk 'possibly thanks to the activities of turtles and seabirds'. So turtles cannot be a wrong choice; frost can, since the stem puts the island in the tropics. The repeated flooding is also the searchers' inference ('very likely on multiple occasions'), not a thing seen.",
+   "sources": [
+    "https://theconversation.com/australian-endangered-species-bramble-cay-melomys-18036",
+    "https://news.mongabay.com/2016/06/scientists-declare-first-mammal-extinction-due-to-climate-change/",
+    "https://bioone.org/doi/abs/10.1071/WR16157",
+    "https://en.wikipedia.org/wiki/Bramble_Cay_melomys",
+    "https://grokipedia.com/page/Bramble_Cay_melomys"
+   ],
+   "fix": [
+    [
+     "Turtles that dug nests in them",
+     "Frost that came on winter nights",
+     "The searchers once blamed turtles"
+    ],
+    [
+     "High tides and storm surges washed over it again and again, and the low plants died.",
+     "High tides and storm surges very likely washed over it again and again, and the low plants died. Digging turtles and nesting birds may have harmed the plants too.",
+     "Searchers' words; turtles' share"
+    ],
+    [
+     "card: Seawater from high tides and storm surges washed over the cay",
+     "Seawater from high tides and storms very likely washed over the cay",
+     "The searchers say 'very likely'"
+    ]
+   ]
+  }
+ },
+ "fd1f06720e": {
   "first": {
    "question": "The Red List of threatened species names about 900 kinds of animal and plant as extinct since 1500, from Steller's sea cow to the great auk. Which group of animals has lost the most recorded kinds?",
    "answer": "Land snails and other molluscs",
@@ -244,11 +375,54 @@
      "context": "Molluscs make up about a third of the recorded losses, more than birds and mammals together and about five times the insects, most of them land snails, many from Hawaii and other Pacific islands, lost to cleared forest and introduced predatory snails. Nearly every bird and mammal has been assessed but only a small share of animals without backbones, so Claire Régnier's team argued the true toll is far higher."
     },
     "why": "Nothing led to snails, and the answer only raised the question why. The surprise is now told and its cause asked. KEY CHANGED (from which group has lost most to why a kind of snail is so easily lost)."
+   },
+   {
+    "round": "p19",
+    "from": "93565870de",
+    "was": {
+     "question": "The Red List of threatened species names about 900 kinds of animal and plant that have died out since 1500. About a third of them are mollusks, more than the birds and the mammals together, and most of those mollusks are land snails. Many lived in the forests of Hawaii. A Hawaiian tree snail creeps about so little that it may spend its whole life in a single tree. People cut down forests for farms, and later they brought in a snail that hunts other snails. When the forest on one mountain range was cut down, a whole kind of snail could be lost, even though other forests still stood on the same island. How could that be?",
+     "answer": "It lived there and nowhere else",
+     "choices": [
+      "It lived there and nowhere else",
+      "It went there each year to breed",
+      "It fled, and then it soon starved",
+      "No other forest was left for it"
+     ],
+     "context": "Snails that seldom leave their tree do not mix with those on the next mountain, and over a very long time each group can become a kind of its own. Hawaii had more than 750 kinds of land snail, and often each mountain range had its own. An animal with one small home can lose all of it at once. Nearly every bird and mammal has been checked for the Red List, but only a small share of the animals without backbones, so Claire Régnier's team argued that the true toll is far higher."
+    },
+    "why": "Sources name ridges and valleys; Gives the key firmer ground"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The two animals named are a mammal and a bird, and nothing points to snails. Tell the surprise (it is not birds or mammals but land snails) and ask why they are so easily lost: each kind lived on one island or one valley, could not flee, and met rats and a hunting snail that people brought."
+  },
+  "check": {
+   "of": "072590aaa213",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "The writer's inference is now sourced. Alan Solem (Bishop Museum, 1990): the islands' many kinds had 'small, mainly allopatric ranges', with 'single ridge effects'; changes in the plant cover were probably the chief cause of tree snail extinction until very recently; and total, immediate extinction comes where an area is 'clear-cut and burned'. National Geographic: most of the kinds left live on a single ridge or in one valley. That each range often had its own kinds is the Florida Museum's sentence, and the ranges given for the Oahu tree snails bear it out.",
+   "sources": [
+    "https://hbs.bishopmuseum.org/pubs-online/pdf/op30p27.pdf",
+    "https://www.nationalgeographic.com/animals/article/george-the-lonely-snail-dies-in-hawaii-extinction",
+    "https://www.floridamuseum.ufl.edu/100-years/object/native-hawaiian-snails",
+    "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Kahuli-Tree-Snails",
+    "https://dlnr.hawaii.gov/ecosystems/sepp/threats/",
+    "https://pbil.univ-lyon1.fr/CRAN/web/packages/redlist/vignettes/profile-of-extinction.html"
+   ],
+   "fix": [
+    [
+     "When the forest on one mountain range was cut down,",
+     "When the forest on one ridge was cut down,",
+     "Sources name ridges and valleys"
+    ],
+    [
+     "An animal with one small home can lose all of it at once.",
+     "Most of those still alive are found on only one ridge or in one valley. An animal with one small home can lose all of it at once.",
+     "Gives the key firmer ground"
+    ]
+   ]
   }
  },
  "5e1b140bac": {
@@ -280,11 +454,45 @@
      "context": "The team chose the high background rate to keep its comparison cautious, and still found backboned animals dying out up to 100 times faster than the fossil record's pace, which it called the start of a sixth mass extinction. Kristen Saban and John Wiens, studying 912 recorded extinctions of the last 500 years, found that the rate peaked about a century ago and argued that claims of a mass extinction under way now may rest on shaky assumptions."
     },
     "why": "No reader could reach a span of years with neither the count nor the rate. Both are now given, so the answer can be worked out (53 times 114 years). 'About 100 years' gave way to '8 to 100 years', the mix-up with 'up to 100 times faster'. Key kept."
+   },
+   {
+    "round": "p19",
+    "from": "5e1b140bac",
+    "was": {
+     "question": "Kinds of animal have always died out now and then, and fossils show about how often. Gerardo Ceballos's team set that ordinary pace beside the pace of our own time. So as not to exaggerate, they chose a high figure for the ordinary pace. By that figure, only about 9 kinds of backboned animal should have died out between 1900 and 2014. The team counted 477 that were gone from the wild or probably gone. The sum comes out differently for each group, such as birds or frogs, so the team gave a span of years. At the ordinary pace, how long would it have taken to lose as many kinds?",
+     "answer": "800 to 10,000 years",
+     "choices": [
+      "8 to 100 years",
+      "200 to 500 years",
+      "800 to 10,000 years",
+      "1 to 10 million years"
+     ],
+     "context": "The count of 477 is about 53 times 9, so for all the groups together it comes to some 6,000 years. The figure for the ordinary pace came from the fossils of mammals and was twice as high as most earlier ones. The team called what it found the start of a sixth mass extinction. Kristen Saban and John Wiens, who studied 912 extinctions of the last 500 years, found that in many groups the losses were fastest about a century ago. They argued that claims of a mass extinction may rest on shaky assumptions."
+    },
+    "why": "477 alone never gives 800"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "No reader can reach a span of years when neither the count nor the rate is given. Give both: how many kinds the team counted as lost since 1900 (over 400, by its wider count) and how many the background rate would have led one to expect in that time (about nine). Or ask what the comparison showed."
+  },
+  "check": {
+   "of": "7cb0dbe5fc9e",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.echosciences-grenoble.fr/uploads/attachment/attached_file/23338500/6th_extinction-Ceballos-2015.pdf",
+    "https://pubmed.ncbi.nlm.nih.gov/26601195/",
+    "https://www.eurekalert.org/news-releases/1103029"
+   ],
+   "fix": [
+    [
+     "so for all the groups together it comes to some 6,000 years.",
+     "so for all the groups together it comes to some 6,000 years. The low end of the span is for the reptiles, when only the kinds gone for certain are counted.",
+     "477 alone never gives 800"
+    ]
+   ]
   }
  }
 }
