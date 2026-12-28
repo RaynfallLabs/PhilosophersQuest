@@ -292,6 +292,22 @@
      "context": "The league's silver had been moved from the island of Delos to Athens in 454 BC, and Pericles spent much of it on the temple. He answered his rivals that Athens owed the other cities no account of the money as long as it kept them safe. Athens forced cities that tried to leave back into the league, now called the Delian League, and it became an Athenian empire."
     },
     "why": "the temple took only a part of the league's silver"
+   },
+   {
+    "round": "t10",
+    "from": "87252bfdac",
+    "was": {
+     "question": "Persia's armies had invaded Greece twice. To keep them away, well over a hundred Greek cities joined a league under Athens, and every year they sent it ships or silver. In the 440s BC Pericles, the leading man in Athens, began the Parthenon, a great marble temple above the city. His rivals said that the way he paid for it was an insult to all of Greece, the Greek writer Plutarch tells. How had he paid for much of it?",
+     "answer": "With what the allies paid for their defense",
+     "choices": [
+      "With what the allies paid for their defense",
+      "With a new tax on the farmers near Athens",
+      "With fines taken from rich men in Athens",
+      "With land that the city of Athens had sold"
+     ],
+     "context": "The league's silver had been moved from the island of Delos to Athens in 454 BC, and much of the money for the temple came from it. He answered his rivals that Athens owed the other cities no account of the money as long as it kept them safe. Athens forced cities that tried to leave back into the league, now called the Delian League, and it became an Athenian empire."
+    },
+    "why": "no name stood near"
    }
   ],
   "first_reading": {
@@ -299,16 +315,12 @@
    "needs": "Say that Athens led a league of Greek cities against Persia, which sent it money every year for ships and soldiers, and that the rivals said the money was not Athens's to spend. Then ask why the rivals called the temple shameful."
   },
   "check": {
-   "of": "9eb5fa0d2a36",
-   "round": "k20",
-   "verdict": "fail",
-   "why": "The stem, the key and the wrong choices are sound. The NEW first sentence of the context is false: 'The league's silver had been moved ... to Athens in 454 BC, and Pericles spent much of it on the temple.' Much of the TEMPLE'S cost came out of the league's silver; the temple did not take much of the silver. The Parthenon cost about 469 talents by the usual figure (a study in the Journal of Hellenic Studies goes up to about 640), while the allies paid about 600 talents EVERY year and the hoard on the Acropolis had once stood at 9,700 talents, with 6,000 still there in 431 BC after all the buildings and Potidaea (Thucydides 2.13). The unit's own fact sheet (F8) puts 'much of' on the temple's money, not on the treasury. Put it right: 'The league's silver had been moved from the island of Delos to Athens in 454 BC, and much of the money for the temple came from it.' The card sentence makes the same slip ('Pericles used much of this money ... to build the Parthenon'). Put it right: 'Much of the money for the Parthenon came from these payments, which the allies had made for their defense.'",
-   "note": "Everything else is confirmed: the league and its payments, the start in the 440s BC (447), and the rivals' 'insufferable affront' to all Greece in Plutarch, Pericles 12.",
+   "of": "3d86d8bb6476",
+   "round": "k22",
+   "verdict": "pass",
+   "why": "",
+   "note": "True: Pericles's answer is in Plutarch, Pericles 12, and the name removes the doubt about 'He'.",
    "sources": [
-    "https://grokipedia.com/page/Parthenon",
-    "https://doi.org/10.2307/628237",
-    "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_2",
-    "https://en.wikipedia.org/wiki/Delian_League",
     "https://classics.mit.edu/Plutarch/pericles.html"
    ]
   }

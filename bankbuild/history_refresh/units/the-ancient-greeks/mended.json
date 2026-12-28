@@ -99,17 +99,14 @@
    "needs": "Say that a play had only two or three actors, all of them grown citizens of Athens, who shared all the parts, or that women were not allowed on the stage. As it stands a boy with a high voice fits, since that is how it was done in Shakespeare's day."
   },
   "check": {
-   "of": "9cd71128068d",
-   "round": "k20",
-   "verdict": "fail",
-   "why": "The stem, the key and the choices are sound. The new sentence in the context is false: 'Hers is called the largest part in any Greek tragedy that we still have.' Only one line in Wikipedia's Clytemnestra article says so, and the plays do not bear it out. In the English texts at MIT, Clytemnestra has roughly 2,400 words in most of the Agamemnon, Medea roughly 4,900 in most of her play, and Oedipus roughly 3,500 in most of Oedipus the King (rough counts, but the gap is wide). Alan Sommerstein's count of the Greek gives Clytemnestra about 929 lines in all SIX plays that she is in, against about 1,329 for Oedipus in three. Words that put it right: 'Each mask showed a kind of person, such as an old king or a young woman, so the queen in this play, who says far more than the king, was a man in a woman's mask. Boys played the women in Shakespeare's England, about 2,000 years later.' Correct F32 in facts.md as well, which carries the same claim.",
-   "note": "",
+   "of": "59dfe8d17e8c",
+   "round": "k21",
+   "verdict": "pass",
+   "why": "",
+   "note": "The queen speaks all through the play; the king has one scene and two cries from inside the house, so 'far more' holds.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Clytemnestra",
-    "https://classics.mit.edu/Aeschylus/agamemnon.html",
-    "https://classics.mit.edu/Euripides/medea.html",
-    "https://classics.mit.edu/Sophocles/oedipus.html",
-    "https://blogs.nottingham.ac.uk/ancientdrama/?p=1281"
+    "http://classics.mit.edu/Aeschylus/agamemnon.html",
+    "https://www.usu.edu/markdamen/1320AncLit/chapters/07aes.htm"
    ]
   }
  }

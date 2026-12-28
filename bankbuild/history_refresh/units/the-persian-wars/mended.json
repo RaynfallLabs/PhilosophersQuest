@@ -161,16 +161,12 @@
    "needs": "Place the two names: 'King Xerxes of Persia' and 'Themistocles, a leader of Athens'. Say that he took the wall for a riddle and what he wanted done, for instance that the people should leave the city, so that a fence or shields no longer fit."
   },
   "check": {
-   "of": "01a6a341a02b",
-   "round": "k20",
+   "of": "2a586bc0a47c",
+   "round": "k21",
    "verdict": "pass",
    "why": "",
-   "note": "'Athens had few soldiers' is true only beside Xerxes's army (it had put about 10,000 in the field at Marathon). Better: 'Athens had far fewer soldiers than he did, but it had lately spent its silver on a great fleet.'",
-   "sources": [
-    "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/7.142.1-7.143.3",
-    "https://en.wikipedia.org/wiki/Battle_of_Marathon",
-    "https://grokipedia.com/page/Battle_of_Salamis"
-   ]
+   "note": "'far fewer soldiers' is right beside the king's army in the sentence before. Nothing else is new.",
+   "sources": []
   }
  },
  "7c546a7bdb": {
@@ -218,6 +214,22 @@
      "context": "Xerxes wanted to catch the whole Greek fleet before it got away. In the night his captains sent ships to shut the Greeks in, and then the fleet came into the strait after them. There the Persian ships crowded together and lost their order. The Persians lost 200 ships or more and the Greeks about 40, while Xerxes watched it all from a seat on the shore."
     },
     "why": "'them' was unclear"
+   },
+   {
+    "round": "t10",
+    "from": "7c546a7bdb",
+    "was": {
+     "question": "The Greek fleet lay in the narrow strait at Salamis in 480 BC, with only about half as many ships as King Xerxes of Persia had. Out at sea his ships could sail around the Greeks and trap them. In the strait so many ships would only get in one another's way. Themistocles, who led the Athenians, had a servant tell the Persians in secret that the Greeks were terrified and meant to escape. It was a trick. What did he want Xerxes to do?",
+     "answer": "Attack at once, inside the strait",
+     "choices": [
+      "Attack at once, inside the strait",
+      "Sail home, sure that he had won",
+      "Wait out at sea, beyond the strait",
+      "Let the Greek ships go in peace"
+     ],
+     "context": "Xerxes wanted to catch the whole Greek fleet before it got away. In the night his captains sent ships to shut the Greeks in, and at dawn the rest of the fleet rowed into the strait to attack. There the Persian ships crowded together and lost their order. The Persians lost 200 ships or more and the Greeks about 40, while Xerxes watched it all from a seat on the shore."
+    },
+    "why": "accounts differ on when it rowed in"
    }
   ],
   "first_reading": {
@@ -225,13 +237,13 @@
    "needs": "Say what Xerxes wanted: to destroy the whole Greek fleet at one blow and not to have to chase it. Without that, hiding half the ships or showing only the old ones would tempt him in just as well."
   },
   "check": {
-   "of": "149c9189a873",
-   "round": "k20",
+   "of": "60d65e128672",
+   "round": "k22",
    "verdict": "pass",
    "why": "",
-   "note": "Context polish: in 'then the fleet came into the strait after them', 'them' could be the Persian captains. 'At dawn the rest of the fleet rowed into the strait to attack' is plainer.",
+   "note": "True: whatever the hour they rowed in, the Persians did not attack until daylight. Polish: the last fleet named is the Greek one, so say 'at dawn his fleet attacked inside the strait'.",
    "sources": [
-    "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/8.75.1-8.76.3",
+    "https://en.wikipedia.org/wiki/Battle_of_Salamis",
     "https://grokipedia.com/page/Battle_of_Salamis"
    ]
   }

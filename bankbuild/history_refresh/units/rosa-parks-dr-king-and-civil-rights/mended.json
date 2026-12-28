@@ -90,6 +90,22 @@
      "context": "They walked, some of them for miles, or shared cars. A protest like this is called a boycott. The city's leaders still would not change the law, but four Black women took it to court, and in November 1956 the Supreme Court ruled that it broke the Constitution. Black riders came back in December 1956 and sat where they liked."
     },
     "why": "only the wrong choices ended in 'each day'"
+   },
+   {
+    "round": "t10",
+    "from": "fd41266e36",
+    "was": {
+     "question": "Lawmakers in Montgomery, Alabama, had made Black riders sit apart from white riders on the city's buses. The police arrested Rosa Parks in December 1955 because she would not give her seat to a white man. A young minister, Martin Luther King Jr., then led Black people there in a peaceful protest that lasted 381 days. Most of the bus company's riders were Black, and it lost about $3,000 a day. What did the protesters do?",
+     "answer": "They stopped riding the buses",
+     "choices": [
+      "They marched to city hall",
+      "They sat in the white seats",
+      "They stopped riding the buses",
+      "They wrote to the president"
+     ],
+     "context": "They walked, some of them for miles, or shared cars. A protest like this is called a boycott. The city's leaders still would not change the law, but four Black women took it to court, and in November 1956 the Supreme Court ruled that it broke the Constitution. Black riders came back in December 1956 and sat where they liked."
+    },
+    "why": "the leaders did write to the president"
    }
   ],
   "first_reading": {
@@ -97,13 +113,15 @@
    "needs": "Say that neither the bus company nor the city would give in, and that Black riders also took the city to court or that the fight went on elsewhere. As told, a deal with the losing bus company or a vote by the city that made the law fits just as well. Also say that the driver had told Parks to give her seat to a white rider."
   },
   "check": {
-   "of": "9c2833655cd8",
-   "round": "k20",
+   "of": "191c655ec47f",
+   "round": "k22",
    "verdict": "pass",
    "why": "",
-   "note": "All three wrong choices end in 'each day' and the key does not, so the key is the odd one out. Better without it: 'They marched to city hall', 'They sat in the white seats', 'They wrote to the president'. The stem still names Rosa Parks, the key of a sibling, as the old one did.",
+   "note": "The new wrong choice is false by the record: no account read has the protesters block streets; they walked, shared cars and took cut-price taxis. The old choice was rightly dropped: King, Nixon and others wrote to Eisenhower on August 27, 1956.",
    "sources": [
-    "https://grokipedia.com/page/Montgomery_bus_boycott"
+    "https://grokipedia.com/page/Montgomery_bus_boycott",
+    "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+    "https://okra.stanford.edu/link/document560827-004"
    ]
   }
  }

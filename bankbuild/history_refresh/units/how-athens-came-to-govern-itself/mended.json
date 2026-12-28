@@ -262,6 +262,22 @@
      "context": "Athens passed that law in 451 BC, on a motion by its leader Pericles, because the number of citizens had grown so large. People from elsewhere, and their children, paid a special tax and served in the army, but they could not vote. Nor could women or slaves. Of perhaps 300,000 people in and around Athens, about 30,000 to 60,000 men had the vote."
     },
     "why": "the reason rests on one old text"
+   },
+   {
+    "round": "t10",
+    "from": "de60650098",
+    "was": {
+     "question": "Lysias was born in Athens, and he was rich and free. In 404 BC thirty men whom Sparta had put in power ended the democracy there. Lysias gave money and 200 shields to the men who won it back, an old account says. Yet he had no vote in that democracy, because his father had come to Athens from Syracuse, a city in Sicily. Only citizens could vote, and Lysias was not one. What did a man need to be a citizen?",
+     "answer": "Two Athenian parents",
+     "choices": [
+      "A farm of his own",
+      "An Athenian wife",
+      "Two Athenian parents",
+      "Ten years in the army"
+     ],
+     "context": "Athens passed that law in 451 BC, on a motion by its leader Pericles. An old account from Aristotle's school says that the number of citizens had grown too large. People from elsewhere, and their children, paid a special tax and served in the army, but they could not vote. Nor could women or slaves. Of perhaps 300,000 people in and around Athens, about 30,000 to 60,000 men had the vote."
+    },
+    "why": "nearer to the old text"
    }
   ],
   "first_reading": {
@@ -269,15 +285,13 @@
    "needs": "Say that Athens had a strict law about who could be a citizen, that only citizens voted, and that being rich, or giving to the city, or being born there was not enough. Say too that plenty of citizens ran workshops; as it stands the shield workshop points straight at 'he had made all his money from a trade'."
   },
   "check": {
-   "of": "f76f02054a9e",
-   "round": "k20",
+   "of": "05d68e84aec6",
+   "round": "k22",
    "verdict": "pass",
    "why": "",
-   "note": "The reason for the law of 451 BC (the number of citizens had grown so large) rests on one ancient text, the Constitution of the Athenians 26. Safer: 'Athens passed that law in 451 BC, on a motion by its leader Pericles. An old account from Aristotle's school says that the number of citizens had grown too large.'",
+   "note": "Matches the old text: the law was passed because of the great increase in the number of citizens, on the motion of Pericles.",
    "sources": [
-    "https://classics.mit.edu/Aristotle/athenian_const.2.2.html",
-    "https://en.wikipedia.org/wiki/Lysias",
-    "https://grokipedia.com/page/Lysias"
+    "https://classics.mit.edu/Aristotle/athenian_const.2.2.html"
    ]
   }
  }

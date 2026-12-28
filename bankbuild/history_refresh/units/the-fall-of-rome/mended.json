@@ -109,7 +109,7 @@
    ]
   }
  },
- "a27912e340": {
+ "84399d52a1": {
   "first": {
    "question": "The emperor Valens let the Goths cross the Danube into the empire, and they promised to live in peace. Two years later, in 378, they killed him and most of his army near the city of Adrianople. What had turned the Goths against Rome?",
    "answer": "Roman officers had starved and cheated them",
@@ -170,6 +170,22 @@
      "context": "The Goths had left their fields behind, so they had to live on food from Rome. The officers let them go hungry, then gave them dogs to eat and took one person as a slave for each dog, even the sons of chiefs. Ammianus could think of only one Roman defeat as bloody as Adrianople, the one by Hannibal at Cannae almost 600 years before."
     },
     "why": "no wrong choice was one that a greedy man might make"
+   },
+   {
+    "round": "t9",
+    "from": "a27912e340",
+    "was": {
+     "question": "Enemies had driven the Goths from their homes, and in 376 the emperor Valens let them cross the river Danube into the Roman Empire. They promised him peace, and he promised them land, and food until they could grow their own. Two years later, near the city of Adrianople, they killed him and most of his army. Ammianus, a Roman soldier who wrote the history of those years, blamed the greed of two Roman officers who were in charge of the Goths and their food. What had these officers done?",
+     "answer": "Traded them dogs to eat, each for a slave",
+     "choices": [
+      "Ordered the Goths back over the river",
+      "Sold off the land promised to the Goths",
+      "Traded them dogs to eat, each for a slave",
+      "Left the Goths to fight their enemies alone"
+     ],
+     "context": "The Goths had left their fields behind, so they had to live on food from Rome. The officers let them go hungry, then gave them dogs to eat and took one person as a slave for each dog, even the sons of chiefs. Ammianus could think of only one Roman defeat as bloody as Adrianople, the one by Hannibal at Cannae almost 600 years before."
+    },
+    "why": "the reader was not told that the Goths were starving, and a wrong choice fitted the officers' greed"
    }
   ],
   "first_reading": {
@@ -177,13 +193,14 @@
    "needs": "Say why the Goths came and what they were promised: 'They were running from the Huns and had left their farms behind, and Valens promised them food and land until they could feed themselves.' As it stands an order to go back, or Persian gold, fits just as well."
   },
   "check": {
-   "of": "ceaa7819f1d6",
-   "round": "k20",
+   "of": "3928d4618fb4",
+   "round": "k22",
    "verdict": "pass",
    "why": "",
-   "note": "The stem now points to greed and to food, and only the key speaks of either. A reader reasons his way to it, so it is no fault, but one wrong choice that a greedy officer might make would keep him thinking.",
+   "note": "True to Ammianus 31.4.8-11 and 31.5.1: the emperor assigned the Goths food, they 'were not supplied with the necessary provisions', and he blames the generals' greed. No source read has the officers hire them to Persia, set them to dig gold or rent them farms. Polish: only the key speaks of food, so a reader can match 'hunger' to 'eat'; one wrong choice could carry food too, such as 'Made them dig for gold to earn bread'.",
    "sources": [
-    "http://www.tertullian.org/fathers/ammianus_31_book31.htm"
+    "http://www.tertullian.org/fathers/ammianus_31_book31.htm",
+    "https://en.wikipedia.org/wiki/Gothic_War_(376%E2%80%93382)"
    ]
   }
  }

@@ -92,7 +92,7 @@
    ]
   }
  },
- "7778553ccb": {
+ "6ad947075d": {
   "first": {
    "question": "The palaces of the Mycenaeans were destroyed about 1200 BC, several of them by fire, and no one is sure why. Many towns in Greece were left empty. The people who lived on there also lost a skill, and it did not come back for about 400 years. What had they forgotten?",
    "answer": "How to write",
@@ -137,6 +137,22 @@
      "context": "The handwriting on the tablets from one palace, Pylos, shows only about 45 different writers. Their work was to list what came into the palace and what went out, and when the palaces fell it was not needed any more. Historians have called the next few hundred years the Dark Age of Greece."
     },
     "why": "Greeks on Cyprus did write"
+   },
+   {
+    "round": "t10",
+    "from": "7778553ccb",
+    "was": {
+     "question": "The Mycenaeans, an early Greek people, kept written lists of the sheep, wool and oil in their palaces. About 1200 BC the palaces were destroyed, several of them by fire, and no one is sure why. The Greeks who lived on had no palaces and no great kings. They still farmed, made pots and worked metal in small villages, but for about 400 years no one in Greece left any writing at all. How could a whole people forget how to write?",
+     "answer": "Only a few palace clerks had known how",
+     "choices": [
+      "All of their books had burned in the fires",
+      "A new king had made writing a crime",
+      "Only a few palace clerks had known how",
+      "They had no more clay to write on"
+     ],
+     "context": "The handwriting on the tablets from one palace, Pylos, shows only about 45 different writers. Their work was to list what came into the palace and what went out, and when the palaces fell it was not needed any more. Historians have called the next few hundred years the Dark Age of Greece."
+    },
+    "why": "a foreigner's bowl has writing on it"
    }
   ],
   "first_reading": {
@@ -144,15 +160,16 @@
    "needs": "Say that only a few clerks in the palaces had the skill, and that they used it to keep the kings' lists of goods. That explains how it could be lost with the palaces, and sets it apart from metalwork, ships and pots, which villagers went on making."
   },
   "check": {
-   "of": "a0c6652451e0",
-   "round": "k20",
+   "of": "42e117c65649",
+   "round": "k22",
    "verdict": "pass",
    "why": "",
-   "note": "Put the place back, as the old stem had it and as F25 of the fact sheet asks: 'but for about 400 years no one in Greece left any writing at all'. Greeks on Cyprus did write: a bronze spit from a tomb near Paphos of about 1050 to 950 BC bears the Greek name Opheltas.",
+   "note": "True as the standard account has it; the inscribed bowl from Knossos is Phoenician, and Greeks on Cyprus did write, so the narrowing is right. Polish: 'there' points only at 'small villages'; 'but for about 400 years the Greeks of Greece itself left no writing at all' is clearer. A few scholars (Waal, 2025) now date the first Greek letters to the 800s or 900s BC, which would shorten the gap; that is still disputed.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Linear_B",
+    "https://grokipedia.com/page/Greek_Dark_Ages",
     "https://en.wikipedia.org/wiki/Greek_Dark_Ages",
-    "https://www.aegeussociety.org/en/new_article/the-most-ancient-cypriot-text-written-in-greek-the-opheltas-spit/"
+    "https://fhw.gr/chronos/03/en/gallery/eph37.html",
+    "https://www.tovima.com/society/new-research-challenges-the-origins-of-the-greek-alphabet/"
    ]
   }
  }

@@ -187,7 +187,7 @@
    ]
   }
  },
- "9221fa7284": {
+ "270c3b04cc": {
   "first": {
    "question": "The kings and queens of Kush began to raise pyramids over their tombs about 750 BC, more than 1,500 years after Egypt's Great Pyramid was built. Theirs were narrow and steep, and they stand in what is now Sudan. How does the number of Kush's pyramids compare with the number of Egypt's?",
    "answer": "About twice as many",
@@ -248,6 +248,22 @@
      "context": "Sudan has more than 200 of Kush's pyramids, and Egypt has about 118. Because they were small, many could stand side by side in one burial ground. The Great Pyramid of Egypt was already about 1,800 years old when Kush began to build."
     },
     "why": "for how long Egypt built its own was missing"
+   },
+   {
+    "round": "t9",
+    "from": "9221fa7284",
+    "was": {
+     "question": "Egypt has a little over a hundred pyramids, built over more than 1,000 years, but its kings had long given them up when the rulers of Kush, the land to the south in what is now Sudan, began to raise their own about 750 BC. Theirs were narrow and steep, and most were under 100 feet tall, so each took far less stone than the great ones of Egypt. Queens had pyramids as well as kings, and in time rich families did too. Kush went on building for about 1,000 years, almost as long as Egypt had. How does the number of Kush's pyramids compare with Egypt's?",
+     "answer": "About twice as many",
+     "choices": [
+      "About a tenth as many",
+      "About half as many",
+      "About the same number",
+      "About twice as many"
+     ],
+     "context": "Sudan has more than 200 of Kush's pyramids, and Egypt has about 118. Because they were small, many could stand side by side in one burial ground. The Great Pyramid of Egypt was already about 1,800 years old when Kush began to build."
+    },
+    "why": "the comparison could not be settled from the scene; the odd fact is now told, and the question asks how it could be"
    }
   ],
   "first_reading": {
@@ -255,13 +271,16 @@
    "needs": "The key is a count that no class teaches and nothing points to. Say that Kush went on building them for about a thousand years, small ones, for kings, queens and nobles, long after Egypt's kings had stopped; or ask why there are so many."
   },
   "check": {
-   "of": "2575285a6cb2",
-   "round": "k20",
+   "of": "2b52c5503fc8",
+   "round": "k22",
    "verdict": "pass",
    "why": "",
-   "note": "Both spans hold: Egypt from about 2650 to about 1525 BC, Kush from about 750 BC to AD 350.",
+   "note": "Facts hold: about 220 to 255 pyramids against about 118; 6 to 30 m tall; the Great Pyramid once 481 ft. Its side is 756 ft, so 'about 755 feet' would be nearer than 'about 750'. Polish: 'has about twice as many. This was Kush' jumps from present to past; 'That neighbor was Kush' reads better. No source read has Egypt send builders or Kush reuse stones from Egypt's tombs.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    "https://grokipedia.com/page/Nubian_pyramids",
+    "https://en.wikipedia.org/wiki/Nubian_pyramids",
+    "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "https://www.iflscience.com/which-country-has-the-most-pyramids-its-not-egypt-77332"
    ]
   }
  }

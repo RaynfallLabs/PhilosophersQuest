@@ -9,7 +9,7 @@ Every command names the bank first:
                                            as a round; `card:<unit>` in place of the hash rewords a card
   mend <subject> checks <round> [size]     packets and briefs for the checkers (specs/CHECK_MEND.md)
   mend <subject> take   <round> <next>     put their verdicts in mended.json; what failed goes to <next>_findings.json
-  mend <subject> cards  <batch> <size>     card-test packets for every unit with a mended question
+  mend <subject> cards  <batch> <size> [unit ...]   card-test packets for every unit with a mended question (or those named)
   mend <subject> ship                      card packets for all units, then build_bank --write
 
 A question to mend is one whose reading as it now stands is `gap` or `thin`, or that a checker failed
@@ -297,12 +297,13 @@ def take(b: Bank, rnd: str, nxt: str) -> None:
     print(f'{n} verdicts, {len(fails)} failed: {nxt}_findings.json')
 
 
-def cards(b: Bank, first: int, size: int) -> None:
-    """Packets for a reader who knows only the card (cards.py's own form), for every unit with a mended question."""
+def cards(b: Bank, first: int, size: int, only: list[str] | None = None) -> None:
+    """Packets for a reader who knows only the card (cards.py's own form), for every unit with a mended question,
+    or for the units named."""
     drop, units = b.drops(), []
     for u in b.load_units():
         qs = [q for q in b.unit_questions(u['id'], ('final',))[1] if stem_hash(q['question']) not in drop]
-        if (b.units_dir / u['id'] / 'mended.json').exists():
+        if u['id'] in only if only else (b.units_dir / u['id'] / 'mended.json').exists():
             units.append((u['id'], qs))
     for i in range(0, len(units), size):
         batch, part = first + i // size, units[i:i + size]
@@ -330,7 +331,7 @@ def main(argv: list[str]) -> None:
     if cmd in ('plan', 'checks'):
         {'plan': plan, 'checks': checks}[cmd](b, rest[0], *(int(x) for x in rest[1:]))
     elif cmd == 'cards':
-        cards(b, int(rest[0]), int(rest[1]))
+        cards(b, int(rest[0]), int(rest[1]), rest[2:])
     elif cmd in ('try', 'show', 'apply'):
         {'try': check, 'show': show, 'apply': apply}[cmd](b, rest[0], rest[1:])
     else:

@@ -92,7 +92,7 @@
    ]
   }
  },
- "58765fd27d": {
+ "aff965162c": {
   "first": {
    "question": "Naunakhte, a free woman of Egypt, went before her village court about 1145 BC. The law let an Egyptian woman own land, make contracts and go to court in her own name. In Athens, centuries later, a woman needed a man of her family to act for her. What did Naunakhte use her right to do?",
    "answer": "Cut some of her children out of her will",
@@ -137,6 +137,22 @@
      "context": "\"I have grown old, and see, they are not taking care of me in turn,\" she said. Those who had helped her would have her things, and those who had given her nothing would get nothing from her. Her words were written down on papyrus. She lived in the village of the craftsmen who cut the tombs of Egypt's kings."
     },
     "why": "women of Athens could own some things"
+   },
+   {
+    "round": "t10",
+    "from": "58765fd27d",
+    "was": {
+     "question": "Naunakhte, a free woman of Egypt, had eight children. The law of Egypt let a woman own land and go to court in her own name. In Athens, even centuries later, a man of her family had to go for her. So about 1145 BC Naunakhte went before her village court to say who should have her goods when she died. She reminded the court that she had raised all eight, and that now she was old. Then she left some of them out. Why did she do that?",
+     "answer": "They were not taking care of her",
+     "choices": [
+      "They were daughters, not sons",
+      "They had married without her leave",
+      "They had quarreled over her land",
+      "They were not taking care of her"
+     ],
+     "context": "\"I have grown old, and see, they are not taking care of me in turn,\" she said. Those who had helped her would have her things, and those who had given her nothing would get nothing from her. Her words were written down on papyrus. She lived in the village of the craftsmen who cut the tombs of Egypt's kings."
+    },
+    "why": "it could be read as her own family"
    }
   ],
   "first_reading": {
@@ -144,16 +160,13 @@
    "needs": "Tell her story, since no class teaches it and all four choices fit: 'She had brought up eight children, and now that she was old some of them looked after her and others gave her nothing.' Then ask what she told the court to do."
   },
   "check": {
-   "of": "362b8c96d915",
-   "round": "k20",
-   "verdict": "fail",
-   "why": "The key, the choices and the context are right and match the will. One new sentence in the stem is wrong: 'The law of Egypt let a woman own things and go to court in her own name, which a woman of Athens could not do even centuries later.' It tells the reader that Athenian women could not own things. Their rights were limited, but they could come to own property by gift, dowry and inheritance; what the law kept from them was going to court for themselves, all but the smallest contracts and (by the usual account) land. The old stem said 'own land'. Words that put it right: 'The law of Egypt let a woman own land and go to court in her own name. In Athens, even centuries later, a man of her family had to go to court for her. So about 1145 BC Naunakhte went before her village court ...' (the card already says it this way).",
-   "note": "",
+   "of": "c3c2e2eeadab",
+   "round": "k22",
+   "verdict": "pass",
+   "why": "",
+   "note": "True: Athenian women could not appear as litigants and were represented by their kyrios, a husband or the closest male relative.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Women_in_Classical_Athens",
-    "https://fathom.lib.uchicago.edu/1/777777190170",
-    "https://en.wikipedia.org/wiki/Women_in_ancient_Greece",
-    "https://nickyvandebeek.com/2017/02/mrs-naunakhte/"
+    "https://en.wikipedia.org/wiki/Women_in_Classical_Athens"
    ]
   }
  }

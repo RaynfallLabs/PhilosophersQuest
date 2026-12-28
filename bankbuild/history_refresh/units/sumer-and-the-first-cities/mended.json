@@ -230,6 +230,22 @@
      "context": "Only four to eight inches of rain fell there in a year, too little to farm on, so the farmers lived by their canals. No earlier war between two states is so well recorded, though Lagash wrote most of the record and gave its own side. Each Sumerian city ruled itself and the land around it, which is why historians call them city-states."
     },
     "why": "canals there did carry boats"
+   },
+   {
+    "round": "t10",
+    "from": "935372a238",
+    "was": {
+     "question": "Umma and Lagash were neighboring cities of Sumer, a flat land in what is now Iraq, about 4,500 years ago. Each had its own ruler and its own army. Between them lay a wide plain of good soil, with a canal that led river water to its fields, and the two cities fought over that plain on and off for about 150 years. Why was watered land worth so long a war?",
+     "answer": "Hardly any rain fell in Sumer",
+     "choices": [
+      "Most of Sumer was rocky hills",
+      "Its canal was always full of fish",
+      "Hardly any rain fell in Sumer",
+      "River mud often held gold"
+     ],
+     "context": "Only four to eight inches of rain fell there in a year, too little to farm on, so the farmers lived by their canals. No earlier war between two states is so well recorded, though Lagash wrote most of the record and gave its own side. Each Sumerian city ruled itself and the land around it, which is why historians call them city-states."
+    },
+    "why": "the marshes did give fish"
    }
   ],
   "first_reading": {
@@ -237,15 +253,17 @@
    "needs": "The stem does not say where Sumer was, when this happened, or what the land was like, and 'its own god' points me to the temple. Add: 'Sumer lay in what is now Iraq, where little rain falls, and this was about 4,500 years ago.'"
   },
   "check": {
-   "of": "d1a4182f41af",
-   "round": "k20",
+   "of": "c80cd275cacd",
+   "round": "k22",
    "verdict": "pass",
    "why": "",
-   "note": "The choice 'Its canal let ships reach the sea' is wrong as the reason, but canals of Lagash did carry boats, and that branch of the river ran on to the Gulf, so it is not plainly false by the record. A cleaner wrong choice: 'Its canal was full of fish' or 'Its soil was rich in copper'.",
+   "note": "The new wrong choice is false: the southern plain had no good timber and brought it in from outside, and the stem says that the plain was fields. (Umma did keep some riverside woods, known from records about 400 years later, so keep the words 'thick' and 'for timber'.)",
    "sources": [
     "https://en.wikipedia.org/wiki/Gu-Edin",
     "https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war",
-    "https://web.sas.upenn.edu/lagash/?p=326"
+    "https://en.wikipedia.org/wiki/Sumer",
+    "https://www.penn.museum/sites/expedition?p=25989",
+    "https://ocb.uni-tuebingen.de/Record/KEI00055185"
    ]
   }
  },
@@ -294,6 +312,22 @@
      "context": "The long poem tells how rebels drove her out of Ur and how she won her place back. A carved stone disk found at Ur still shows her at a ceremony. Most of the copies of her works that we have were made about 500 years after her time, and some scholars doubt that she wrote them all."
     },
     "why": "the note told the stem's 500 years again"
+   },
+   {
+    "round": "t10",
+    "from": "3638636212",
+    "was": {
+     "question": "Enheduanna was a conqueror's daughter, and her father made her high priestess of the moon god at Ur, a city in what is now Iraq, about 2300 BC. Hymns in praise of the temples and a long poem to a goddess carry her name, and scribes were still copying them about 500 years later. What is she often called today?",
+     "answer": "The first author known by name",
+     "choices": [
+      "The first queen known by name",
+      "The first doctor known by name",
+      "The first historian known by name",
+      "The first author known by name"
+     ],
+     "context": "The long poem tells how rebels drove her out of Ur and how she won her place back. A carved stone disk found at Ur still shows her at a ceremony. The copies that we have are so much later than she was that some scholars doubt that she wrote them all."
+    },
+    "why": "'them' pointed at the copies"
    }
   ],
   "first_reading": {
@@ -301,13 +335,13 @@
    "needs": "Say that hymns to the gods were copied out by scribes for centuries afterwards with her name on them. As told, a ruler's daughter with power in a great city could as well be the first queen known by name."
   },
   "check": {
-   "of": "9a29da885f7c",
-   "round": "k20",
+   "of": "8dd29a333a89",
+   "round": "k22",
    "verdict": "pass",
    "why": "",
-   "note": "The context tells again that the copies were made about 500 years after her time, which the stem has already said.",
+   "note": "The new sentence is true and clearer: some scholars (Lambert, Foster, Delnero) question whether the works are hers, and the copies are 500 years or more later.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Enheduanna"
+    "https://grokipedia.com/page/Enheduanna"
    ]
   }
  }
