@@ -67,5 +67,51 @@
   "verdict": "thin",
   "needs": "Say what it wants to do: 'A chameleon catches an insect by shooting out its tongue, and it must first judge just how far off the insect is.' Without the aim, each eye keeping to its own half fits an animal whose eyes move separately.",
   "batch": "s1_b06"
+ },
+ "d7bd607b72": {
+  "retell": "A barn owl hunts voles by listening in the dark; its leading wing feather has a comb of small hooks that a hawk lacks; what is the comb for?",
+  "guessed": [
+   "That flapping wings make noise from rushing air, which could drown out the vole or warn it"
+  ],
+  "could_be": [
+   "breaks up the air so the wing is quiet",
+   "feels the air",
+   "gives more lift",
+   "keeps insects or dirt off",
+   "grips prey"
+  ],
+  "fits": {
+   "It bends the sound of the wings upward, away from prey": "could be to a kid, unless one asks how a comb could bend sound",
+   "It soaks up sound, as the foam in a speaker does": "no, because stiff hooks do not soak up sound as something soft would",
+   "It breaks the rushing air into small, quiet swirls": "could be, since the comb is on the front edge where air meets the wing",
+   "It hooks the feathers together so they cannot rustle": "no, because it is on the front edge of the outermost feather, with no feather before it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b15"
+ },
+ "236492a644": {
+  "retell": "A scientist drew a cheetah's sprint from film, frame by frame, next to a racehorse's gallop, and noted the moments in each stride when no foot touched the ground.",
+  "guessed": [
+   "That a horse leaves the ground only once in a stride, with its legs gathered; the stem does not tell what the horse did",
+   "That the choices are about legs bunched under the body or stretched out"
+  ],
+  "could_be": [
+   "twice: when legs were gathered under and when they were stretched out",
+   "once, with legs gathered",
+   "once, with legs stretched",
+   "never"
+  ],
+  "fits": {
+   "Never, as one foot is always on the ground": "no, because the question says it was off the ground",
+   "Only when bunched up, legs gathered beneath it": "could be, as a horse does, unless the stem says the cheetah did more than the horse",
+   "Both when bunched up and when stretched out": "could be; pictures of a cheetah at full stretch in the air are well known",
+   "Only when stretched out at full length": "could be, unless the stem says how often it was in the air"
+  },
+  "left_asking": "What did the racehorse do in its stride?",
+  "verdict": "gap",
+  "needs": "The horse is brought in and then dropped, and 'bunched' alone, 'stretched' alone and both all fit. Say that the horse left the ground once in a stride, with its legs gathered, and that the cheetah's back bends and straightens like a spring, so that a far smaller animal matches the horse's stride.",
+  "batch": "s1_b15"
  }
 }

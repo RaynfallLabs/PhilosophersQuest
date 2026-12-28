@@ -110,5 +110,51 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b13"
+ },
+ "45d8c7d0bb": {
+  "retell": "A great blue heron wades and spears fish in a marsh by day; where is its nest usually?",
+  "guessed": [
+   "That it needs safety from land hunters such as raccoons; not said"
+  ],
+  "could_be": [
+   "high in a tree, often with other herons",
+   "in the reeds",
+   "on the ground by the water",
+   "on a floating raft",
+   "on a cliff"
+  ],
+  "fits": {
+   "In a tunnel dug into the riverbank": "no, because a heron is far too long-legged for a tunnel",
+   "High in a tall tree near the water": "could be; must be known",
+   "On a floating raft of water plants": "could be, as grebes do, unless the stem says what hunts the eggs",
+   "On the ground among the tall reeds": "could be, as a wading marsh bird might, unless the stem says that raccoons and the like hunt there"
+  },
+  "left_asking": "Why would a bird that wades in a marsh nest high in a tree?",
+  "verdict": "thin",
+  "needs": "Everything in the stem points down to the reeds and the water. Say what the nest must be safe from (raccoons and other hunters on the ground take eggs and chicks), and that many herons nest close together.",
+  "batch": "s1_b15"
+ },
+ "e9bb114a3e": {
+  "retell": "A tree frog lives up in the rainforest trees but its tadpoles need water; where does she put her eggs?",
+  "guessed": [
+   "Nothing much: tree above, water below suggests leaves over a pond"
+  ],
+  "could_be": [
+   "on a leaf hanging over a pond",
+   "in the pond itself",
+   "in rainwater held in a plant high in the tree",
+   "in a tree hole of water",
+   "in a foam nest"
+  ],
+  "fits": {
+   "In a damp hole dug in the soil": "no, because the tadpoles need water and she lives in the trees",
+   "In a floating clump in the pond": "could be, as most frogs do, unless the stem says she does not go in or what eats eggs there",
+   "On a leaf hanging over a pond": "could be; it joins tree and water, and is well known",
+   "In rainwater held in a plant": "could be, as some tree frogs do so, unless the stem says the tadpoles grow up in a pond"
+  },
+  "left_asking": "none",
+  "verdict": "gap",
+  "needs": "Rainwater held in a plant high in a tree joins tree and water just as well, and a clump in the pond fits too. Say that the tadpoles grow up in the ponds below the trees, and that fish and other hunters in the pond would eat eggs laid there.",
+  "batch": "s1_b15"
  }
 }
