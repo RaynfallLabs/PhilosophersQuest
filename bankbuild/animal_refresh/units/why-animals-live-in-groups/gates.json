@@ -1,47 +1,83 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 591bfd0dee: no scene reader has read this stem",
+  "SCENE 591bfd0dee: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE ba81dec40c: no scene reader has read this stem",
+  "SCENE ba81dec40c: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 96e47907b4: no scene reader has read this stem",
+  "SCENE 96e47907b4: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 8ec6211833: no scene reader has read this stem",
+  "SCENE 8ec6211833: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE ba60ad9153: no scene reader has read this stem",
+  "SCENE ba60ad9153: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 699063ff8e: no scene reader has read this stem",
+  "SCENE 699063ff8e: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE bf5d5b9e91: no scene reader has read this stem",
+  "SCENE bf5d5b9e91: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
-  "6f54f722b2": {
+  "591bfd0dee": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 512 > 360",
+    "voice: too_long(97>85)"
+   ],
    "flag": []
   },
-  "8c7037ed6c": {
+  "ba81dec40c": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 586 > 360",
+    "voice: too_long(114>85)"
+   ],
    "flag": []
   },
-  "e685386dc9": {
+  "96e47907b4": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 621 > 360",
+    "voice: too_long(126>85)"
+   ],
    "flag": []
   },
-  "b66a4c429c": {
+  "8ec6211833": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 680 > 360",
+    "voice: too_long(123>85)"
+   ],
    "flag": []
   },
-  "66de88c2ea": {
+  "ba60ad9153": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 509 > 360",
+    "voice: too_long(99>85)"
+   ],
    "flag": []
   },
-  "c882280544": {
+  "699063ff8e": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 652 > 360",
+    "voice: too_long(128>85)"
+   ],
    "flag": []
   },
-  "f340370cbf": {
+  "bf5d5b9e91": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 632 > 360",
+    "voice: too_long(121>85)"
+   ],
    "flag": []
   },
   "325e1e2125": {
@@ -59,5 +95,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 14
 }

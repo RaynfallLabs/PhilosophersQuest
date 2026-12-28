@@ -1,6 +1,9 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 86e3164498: no scene reader has read this stem",
+  "SCENE 86e3164498: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
   "84f85579b5": {
    "fail": [],
@@ -17,12 +20,12 @@
    ],
    "flag": []
   },
-  "6dcc9e094e": {
+  "86e3164498": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 700 > 360",
-    "voice: too_long(128>85)"
+    "length_budget: length_budget: stem 684 > 360",
+    "voice: too_long(124>85)"
    ],
    "flag": []
   },
@@ -86,5 +89,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 2
 }
