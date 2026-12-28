@@ -479,3 +479,41 @@ Atlantis was located before its cataclysmic destruction" (Grokipedia, Pillars of
 Plus Ultra (1516), his realm reaching beyond the Old World, since the same Wikipedia article says "Sir
 Francis Bacon used 'plus ultra' as his personal motto", so a student could defend it.
    https://en.wikipedia.org/wiki/Plus_ultra_(motto) ; https://grokipedia.com/page/Pillars_of_Hercules
+
+
+## Added in the scene mend (p1, 2026-12-28; every page read on the web)
+
+F53. QUOTATION. What the two ways share, Novum Organum I.22 (Spedding): "Both ways set out from the senses and particulars,
+and rest in the highest generalities; but the difference between them is infinite." In plain words: both begin with what
+people see, hear and touch and both end in the most general rules; one leaps there, the other climbs. I.19 says of the
+leaping way that it is the one now in fashion.
+   https://en.wikisource.org/wiki/Novum_Organum/Book_I_(Spedding)
+
+F54. QUOTATIONS. More of I.46 (Spedding), on astrology, dreams and omens: men "mark the events where they are fulfilled" and
+pass by the failures; in setting up any true axiom, "the negative instance is the more forcible of the two".
+   https://en.wikisource.org/wiki/Novum_Organum/Book_I_(Spedding)
+
+F55. QUOTATION. "Of Revenge", its second sentence (Gutenberg #575): "For as for the first wrong, it doth but offend the law;
+but the revenge of that wrong, putteth the law out of office." In plain words: revenge does a court's work and pushes the
+law aside to do it.
+   https://www.gutenberg.org/files/575/575-h/575-h.htm
+
+F56. QUOTATION (wrong choice in the revenge question). Aristotle, Rhetoric I.11 (W. Rhys Roberts): "Revenge, too, is pleasant;
+it is pleasant to get anything that it is painful to fail to get". Not Bacon's: he warns against revenge.
+   https://classics.mit.edu/Aristotle/rhetoric.mb.txt
+
+F57. The Lord Chancellor was the chief judge of the Court of Chancery in London (Wikipedia, Lord Chancellor). So Bacon, Lord
+Chancellor from January 1618 (F6), was one of the highest judges in England.
+   https://en.wikipedia.org/wiki/Lord_Chancellor
+
+F58. Descartes against the schools on the senses (wrong choice in the Cambridge question). Discourse Part IV (Veitch): the
+philosophers of the Schools accept as a maxim that "there is nothing in the understanding which was not previously in the
+senses", and Descartes answers that the ideas of God and of the soul never were in the senses. Not Bacon's complaint:
+his own way begins from the senses (F53).
+   https://www.gutenberg.org/files/59/59-h/59-h.htm
+
+F59. The Pillars again. The Strait of Gibraltar, with a rock or headland on either side, is where the Mediterranean opens into
+the Atlantic; the Pillars "marked the edge of the known world in antiquity" (Wikipedia, Plus ultra (motto)). On Bacon's
+title page the galleon passes out of the "well-charted waters of the Mediterranean into the Atlantic Ocean" (Wikipedia,
+Novum Organum).
+   https://en.wikipedia.org/wiki/Plus_ultra_(motto) ; https://en.wikipedia.org/wiki/Pillars_of_Hercules ; https://en.wikipedia.org/wiki/Novum_Organum

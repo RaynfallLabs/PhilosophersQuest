@@ -401,3 +401,54 @@ writing (F6).
 F44. The count of Montaigne's quotations (lead ruling, 2026-12-08): say "more than a thousand" Latin or classical
 quotations; never print 1,300 (F3's "over 1,300" rests on a weak source, and fr.wikipedia's "plus de 1300" is
 unsourced).
+
+
+## Added in the scene mend (p1, 2026-12-28; every page read on the web)
+
+F45. Why the scales. The Greek doubters called Pyrrhonists held back judgment when the reasons on either side weighed the
+same: "equipollence where contrary arguments or impressions appear equally compelling", and suspension of judgment
+(epoche) answers it; Sextus's own words speak of "the equipollence in the opposed objects and accounts" (Grokipedia,
+Pyrrhonism). Montaigne "adopted the image of a balance scale for his motto", which "became a modern symbol of
+Pyrrhonism" (Wikipedia, Pyrrhonism). He was a retired judge when the medal was made (F4, F10, F40).
+    https://grokipedia.com/page/Pyrrhonism ; https://en.wikipedia.org/wiki/Pyrrhonism
+
+F46. QUOTATIONS. "The Author to the Reader", more of it (Cotton): "I have proposed to myself no other than a domestic
+and private end"; "I have had no consideration at all either to thy service or to my glory"; his kinsfolk and friends,
+"having lost me (which they must do shortly)", "may therein recover some traits of my conditions and humours"; "Thus,
+reader, myself am the matter of my book: there's no reason thou shouldst employ thy leisure about so frivolous and vain a
+subject." (Horace's boast of a monument more lasting than brass, F30, is the glory that this note turns down.)
+    https://www.gutenberg.org/cache/epub/3581/pg3581-images.html
+
+F47. QUOTATIONS. The chapter on death, more of it (Cotton I.19). His brother, "Captain St. Martin, a young man,
+three-and-twenty years old", "playing a match at tennis", "received a blow of a ball a little above his right ear"; "he took
+no notice of it" and "died within five or six hours after of an apoplexy". "They affright people with the very mention of
+death, and many cross themselves, as it were the name of the devil." The chapter leans on the Romans (Cicero, Seneca,
+Lucretius, Horace and others) and some Greeks; it names Scripture once in passing and makes no argument from it.
+    https://www.gutenberg.org/cache/epub/3583/pg3583-images.html (I.19)
+
+F48. QUOTATIONS. "Of Cruelty", just after the line on the civil wars (Cotton II.11): "I could hardly persuade myself, before I
+saw it with my eyes, that there could be found souls so cruel and fell, who, for the sole pleasure of murder, would commit
+it"; they would "sharpen their wits to invent unusual torments and new kinds of death, without hatred, without profit, and
+for no other end but only to enjoy the pleasant spectacle of the gestures and motions, the lamentable groans and cries of a
+man dying in anguish. For this is the utmost point to which cruelty can arrive". He then gives a Latin line, that a man
+should kill a man not in anger and not in fear, only to look on ("non iratus, non timens, tantum spectaturus").
+    https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_II/Chapter_XI
+
+F49. How he wrote. The chapters run from friendship and cannibals to "Of Thumbs" (Book II, ch. 26), "Of Smells" and "Of
+Sleep"; his topics "spanned the entire spectrum of the profound to the trivial" (Wikipedia, Essays). In most chapters he "now
+and then reverses his judgment" (SEP). QUOTATIONS, "Of Repentance" (Cotton III.2): "Others form man; I only report him";
+"I do not teach; I only relate."; "Could my soul once take footing, I would not essay but resolve: but it is always learning
+and making trial."
+    https://en.wikipedia.org/wiki/Essays_(Montaigne) ; https://plato.stanford.edu/entries/montaigne/ ;
+    https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_III/Chapter_II
+
+F50. QUOTATIONS. "Of Idleness", what he had hoped (Cotton I.8): that at full leisure his mind would "entertain and divert
+itself", being by time "more settled and mature"; and what he found: "quite contrary, it is like a horse that has broke from
+his rider". In plain words: he hoped for calm and got the opposite.
+    https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_VIII
+
+F51. QUOTATIONS. "Of Cannibals", what his countrymen made of the Tupinamba (Cotton I.30): "They are savages at the same rate that
+we say fruits are wild"; "I am not sorry that we should here take notice of the barbarous horror" of the deed, but that,
+"seeing so clearly into their faults, we should be so blind to our own". The tortures at home were such "as we have not
+only read, but lately seen", "among neighbours and fellow-citizens", "under colour of piety and religion".
+    https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_XXX ; https://www.gutenberg.org/cache/epub/3586/pg3586-images.html
