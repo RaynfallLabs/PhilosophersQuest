@@ -422,23 +422,16 @@
    "needs": "Place Shankara (a Hindu teacher in India about 1,200 years ago) and say what he taught: only Brahman is real, and we take it for a world of separate things until knowledge clears the mistake away. As told, a bare name faces four pictures on one subject."
   },
   "check": {
-   "of": "91e58f5af2fd",
-   "round": "k6",
+   "of": "2a817d961e2b",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.ibiblio.org/sripedia/ebooks/sbe34/sbe34153.htm"
-   ],
-   "fix": [
-    [
-     "The world of separate people and things that we seem to see",
-     "The world of separate people and things around us",
-     "\"we see\" echoes the stem"
-    ]
+    "https://plato.stanford.edu/entries/shankara/"
    ]
   }
  },
- "898abb6e6a": {
+ "fba41c7744": {
   "first": {
    "question": "Nagarjuna answered critics from many schools, Hindu and Buddhist alike, in his Dispeller of Disputes. What was his way of arguing?",
    "answer": "He put forward no claim to defend, and showed each rival claim led to absurdity",
@@ -531,6 +524,22 @@
      "context": "Nagarjuna answered in a book called The Dispeller of Disputes: \"If I had any proposition, then this defect would be mine. I have, however, no proposition. Therefore, there is no defect that is mine.\" (Verse 29, in Kamaleswar Bhattacharya's translation.) A proposition is a claim that a debater sets out to prove. Later readers have argued over what he meant, for \"all things are empty\" sounds like a claim itself. Had he made an exception for his own words, he could no longer have said it. The five-step proof belonged to the Nyaya logicians, who were among his critics, and the Jains taught that each view holds a part of the truth."
     },
     "why": "'empty' was never explained"
+   },
+   {
+    "round": "q23",
+    "from": "898abb6e6a",
+    "was": {
+     "question": "Nagarjuna, a Buddhist monk of South India about 1,800 years ago, said that all things are empty, for none of them has a fixed nature of its own. His critics thought that they had caught him. If everything is empty, they said, then his words are empty too, and empty words can prove nothing. In the debates of ancient India each side set out a view and gave its proof. Nagarjuna did not debate that way. He took up what the other side believed and showed, one step after another, that it led to nonsense, and there he stopped. The fault they had found, he answered his critics, was not his. Why not?",
+     "answer": "He was defending no view of his own, so he needed no proof",
+     "choices": [
+      "His words alone, in all the world, were not empty",
+      "Every view holds a part of the truth, and so did his",
+      "He was defending no view of his own, so he needed no proof",
+      "His proof had all five steps that the rules asked for"
+     ],
+     "context": "Nagarjuna answered in a book called The Dispeller of Disputes: \"If I had any proposition, then this defect would be mine. I have, however, no proposition. Therefore, there is no defect that is mine.\" (Verse 29, in Kamaleswar Bhattacharya's translation.) A proposition is a claim that a debater sets out to prove. Later readers have argued over what he meant, for \"all things are empty\" sounds like a claim itself. Had he made an exception for his own words, he could no longer have said it. The five-step proof belonged to the Nyaya logicians, who were among his critics, and the Jains taught that each view holds a part of the truth."
+    },
+    "why": "\"of its own\" echoes the key"
    }
   ],
   "first_reading": {
@@ -538,19 +547,20 @@
    "needs": "Say he was a Buddhist monk of ancient India who taught that all things are 'empty', with no fixed nature of their own, and give the critics' trap: if everything is empty, your own words are empty too and can prove nothing. Then ask how he got out of it."
   },
   "check": {
-   "of": "77383219bb4d",
-   "round": "k6",
+   "of": "a994c90cb707",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://philarchive.org/archive/WESTNV",
-    "bankbuild/philosophy_refresh/units/nagarjuna-and-shankara/facts.md (Vigrahavyavartani 29)"
+    "https://plato.stanford.edu/entries/nagarjuna/",
+    "https://iep.utm.edu/nagarjun/"
    ],
+   "note": "The new words \"of its own\" match \"no view of his own\", which stands in the key alone, and they come near a sibling's answer (\"Nothing exists on its own ...\").",
    "fix": [
     [
-     "then so are his own words, and",
-     "then his words are empty too, and",
-     "\"own\" stands in key alone"
+     "for none of them has a fixed nature of its own",
+     "for none of them has any fixed nature",
+     "\"of its own\" echoes the key"
     ]
    ]
   }

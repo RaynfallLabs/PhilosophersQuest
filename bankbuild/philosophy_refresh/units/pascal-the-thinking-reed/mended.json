@@ -462,43 +462,13 @@
    "needs": "Nothing in the stem points to one fate over another; the reader can only guess. Say that he left them as hundreds of loose scraps, some cut up and sewn into bundles, and name the Pensees ('Thoughts'). Better: tell what became of them and ask what the book argues, or whose it is."
   },
   "check": {
-   "of": "8ce3f0780b8e",
-   "round": "k6",
-   "verdict": "fail",
-   "why": "The key is false as it stands. The preface to the first edition (1670) says that Pascal, years before, told several friends the plan of the whole book and \"expliqua l'ordre et la suite des choses\" that he meant to treat; he also cut up his papers and sorted a large part of them into some 27 bundles, each with a title of his own. This unit says as much: the context of 81576795cd gives his first part and his second. What is true is that the work was left half done: the papers were found \"sans aucun ordre et sans aucune suite\", and the note on betting (Brunschvicg 233, Lafuma 418) is in none of the titled bundles. So key: \"Pascal never finished putting the notes in order\". The context and the card need the same change.",
+   "of": "1dae85c60a0b",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://fr.wikisource.org/wiki/Pens%C3%A9es_(Pascal)/2e_%C3%A9d._Desprez/Pr%C3%A9face",
-    "https://www.universalis.fr/encyclopedie/pensees/",
-    "http://www.penseesdepascal.fr/II/II1-moderne.php",
-    "https://plato.stanford.edu/entries/pascal/",
+    "https://iep.utm.edu/pascal-b/",
     "https://en.wikipedia.org/wiki/Pens%C3%A9es"
-   ],
-   "fix": [
-    [
-     "Pascal never said in what order the notes should go",
-     "Pascal never finished putting the notes in order",
-     "he did tell friends the order"
-    ],
-    [
-     "his family and friends printed the notes",
-     "his family and friends printed many of the notes",
-     "they left many out"
-    ],
-    [
-     "Pascal had tied his notes into bundles, but he left no word of how they should follow one another.",
-     "Pascal once told friends the plan of his book, and he sorted some of the notes into bundles with titles. But he left many others out of the bundles, the one on betting among them, and nobody is sure where he meant them to go.",
-     "what he did and left undone"
-    ],
-    [
-     "card: his notes tied in bundles",
-     "only some of his notes sorted into bundles",
-     "many were never bundled"
-    ],
-    [
-     "card: He had never said in what order they should go",
-     "He had never finished putting them in order",
-     "teaches the new key"
-    ]
    ]
   }
  }

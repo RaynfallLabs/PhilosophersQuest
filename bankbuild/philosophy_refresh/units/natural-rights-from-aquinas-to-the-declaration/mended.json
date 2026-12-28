@@ -1,40 +1,4 @@
 {
- "4929221048": {
-  "first": {
-   "question": "'Laws they are not therefore which public approbation hath not made so.' John Locke quoted these words in the notes to his Second Treatise of Government, from an earlier English writer whom he called 'judicious'. Public approbation here means the consent of the people. Who wrote the words?",
-   "answer": "Richard Hooker",
-   "choices": [
-    "John Milton",
-    "Edward Coke",
-    "Richard Hooker",
-    "Francis Bacon"
-   ],
-   "context": "Richard Hooker wrote them in Of the Laws of Ecclesiastical Polity (Book 1, chapter 10, printed in the 1590s): a prince who makes laws on his own, without a commission from God or the people's consent, rules by 'mere tyranny'. Locke quoted him often in the Second Treatise as 'the judicious Hooker', a century after Hooker wrote."
-  },
-  "first_hash": "d0bd0d61bf",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "d0bd0d61bf",
-    "was": {
-     "question": "'Laws they are not therefore which public approbation hath not made so.' John Locke quoted these words in the notes to his Second Treatise of Government, from an earlier English writer whom he called 'judicious'. Public approbation here means the consent of the people. Who wrote the words?",
-     "answer": "Richard Hooker",
-     "choices": [
-      "John Milton",
-      "Edward Coke",
-      "Richard Hooker",
-      "Francis Bacon"
-     ],
-     "context": "Richard Hooker wrote them in Of the Laws of Ecclesiastical Polity (Book 1, chapter 10, printed in the 1590s): a prince who makes laws on his own, without a commission from God or the people's consent, rules by 'mere tyranny'. Locke quoted him often in the Second Treatise as 'the judicious Hooker', a century after Hooker wrote."
-    },
-    "why": "Nothing said what sort of man he was, so the lawyers fitted better than he did. The stem now places him: a clergyman of Queen Elizabeth's day, his book, and what he said of princes."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Place the writer: a churchman in the time of Queen Elizabeth I who wrote a long book on the laws of the Church, to defend the Church of England against the Puritans. As told, the lawyers Coke and Bacon fit better than he does, and Milton fits too."
-  }
- },
  "5bb1cd21de": {
   "first": {
    "question": "Algernon Sidney was tried for treason in London in 1683, after a plot against King Charles II came to light. English law required two witnesses to treason, but only one man, Lord Howard, swore against Sidney. What did the court accept as the second witness?",
@@ -69,42 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who he was: an old enemy of absolute kings who held that a people may cast off a tyrant. Then the better question: the judges let his unprinted book stand as the second witness; what did the chief judge say to excuse it? Or say that the second witness was no man at all, and that officers had searched his study."
-  }
- },
- "5a39a00e81": {
-  "first": {
-   "question": "'...liberty solely consists in an independency upon the will of another, and by the name of slave we understand a man, who can neither dispose of his person nor goods, but enjoys all at the will of his master.' Which English writer of the 1600s wrote it?",
-   "answer": "Algernon Sidney",
-   "choices": [
-    "Thomas Hobbes",
-    "Algernon Sidney",
-    "James Harrington",
-    "John Milton"
-   ],
-   "context": "Algernon Sidney wrote it in his Discourses Concerning Government (chapter 1, section 5, headed 'To depend upon the Will of a Man is Slavery'), and went on that men who hold what they have only by 'the grace of the prince' are slaves. Milton defended the people's right to call a tyrant to account (1649), Harrington traced a state's form of government to who owns its land (Oceana, 1656), and Hobbes defended an all-powerful sovereign."
   },
-  "first_hash": "863c0dc5e7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "863c0dc5e7",
-    "was": {
-     "question": "'...liberty solely consists in an independency upon the will of another, and by the name of slave we understand a man, who can neither dispose of his person nor goods, but enjoys all at the will of his master.' Which English writer of the 1600s wrote it?",
-     "answer": "Algernon Sidney",
-     "choices": [
-      "Thomas Hobbes",
-      "Algernon Sidney",
-      "James Harrington",
-      "John Milton"
-     ],
-     "context": "Algernon Sidney wrote it in his Discourses Concerning Government (chapter 1, section 5, headed 'To depend upon the Will of a Man is Slavery'), and went on that men who hold what they have only by 'the grace of the prince' are slaves. Milton defended the people's right to call a tyrant to account (1649), Harrington traced a state's form of government to who owns its land (Oceana, 1656), and Hobbes defended an all-powerful sovereign."
-    },
-    "why": "Milton and Harrington wrote for liberty against kings too, and only the bare line was given. It now names Sidney, tells whom he was answering and what he held, and asks which line is his; the three others clash with that. KEY CHANGED (from the man to his line)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Milton and Harrington wrote for liberty against kings in the same years, and a student who knows all of them could not choose. Tell the occasion: he was answering Sir Robert Filmer, who said that kings rule their people as fathers rule children, and the unprinted pages were used against him at the trial that cost him his head in 1683."
+  "check": {
+   "of": "3d69d2d430b4",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Algernon_Sidney",
+    "https://grokipedia.com/page/Algernon_Sidney",
+    "https://www.kentarchaeology.org.uk/journal/76/algernon-sidney-1623-1683"
+   ]
   }
  },
  "1890d4df81": {
@@ -141,6 +80,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Two choices say 'he cannot', each with a fair reason, and the stem gives nothing of Locke's thought. Say who he was (an English philosopher of the late 1600s) and that he held that people are made by God and belong to God, so a man may not destroy himself either. That settles the choice and answers the 'why'."
+  },
+  "check": {
+   "of": "8f1c96e64d3a",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm",
+    "https://plato.stanford.edu/entries/grotius/",
+    "https://www.constitution.org/2-Authors/cm/sol_15.htm"
+   ]
   }
  },
  "bb0e63de1b": {
@@ -177,6 +127,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place Hooker (an English churchman defending the way the Church of England was governed, against Puritans who followed Calvin) and say that he drew on a teacher of the Middle Ages who had sorted law into eternal, natural, divine and human. Calvin and Augustine both stay open now."
+  },
+  "check": {
+   "of": "d64589427915",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Of_the_Laws_of_Ecclesiastical_Polity",
+    "https://www.newadvent.org/summa/2091.htm"
+   ]
   }
  },
  "bf6df37762": {
@@ -213,42 +173,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A bare name with four lines. Sidney's 'that which is not just, is not law' would suit Blackstone too. Say who Blackstone was, an Oxford professor who set out England's law in order for students, and who held that God's law of nature stands above all laws that men make."
-  }
- },
- "268e719deb": {
-  "first": {
-   "question": "George Mason's draft of Virginia's Declaration of Rights said that all men 'are born equally free and independent.' Before adopting it in June 1776, the Virginia convention changed 'born' to 'by nature' and added that men hold these rights 'when they enter into a state of society.' Why did delegates want that added clause?",
-   "answer": "So that its rights would not reach the people they held as slaves",
-   "choices": [
-    "So that men without land could not claim the vote as their right",
-    "So that its rights would not reach the people they held as slaves",
-    "So that the assembly could still condemn dangerous men by law, without a trial",
-    "So that no separate government could be set up inside Virginia's borders"
-   ],
-   "context": "Edmund Pendleton is credited with proposing the clause, and it let slaveholders support the declaration: its rights were understood not to reach slaves, who were held to be no part of civil society. Mason himself held more than a hundred people in slavery. The convention met its other worries elsewhere: Section 6 gave the vote to men with 'permanent common interest with, and attachment to, the community', which in practice meant owning land; Patrick Henry had a ban on bills of attainder struck out; and Section 14 forbade any government 'separate from, or independent of' Virginia's within its limits."
   },
-  "first_hash": "d3ed851abd",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "d3ed851abd",
-    "was": {
-     "question": "George Mason's draft of Virginia's Declaration of Rights said that all men 'are born equally free and independent.' Before adopting it in June 1776, the Virginia convention changed 'born' to 'by nature' and added that men hold these rights 'when they enter into a state of society.' Why did delegates want that added clause?",
-     "answer": "So that its rights would not reach the people they held as slaves",
-     "choices": [
-      "So that men without land could not claim the vote as their right",
-      "So that its rights would not reach the people they held as slaves",
-      "So that the assembly could still condemn dangerous men by law, without a trial",
-      "So that no separate government could be set up inside Virginia's borders"
-     ],
-     "context": "Edmund Pendleton is credited with proposing the clause, and it let slaveholders support the declaration: its rights were understood not to reach slaves, who were held to be no part of civil society. Mason himself held more than a hundred people in slavery. The convention met its other worries elsewhere: Section 6 gave the vote to men with 'permanent common interest with, and attachment to, the community', which in practice meant owning land; Patrick Henry had a ban on bills of attainder struck out; and Section 14 forbade any government 'separate from, or independent of' Virginia's within its limits."
-    },
-    "why": "Nothing said that slavery was the worry or what a \"state of society\" was, and the answer only made the reader ask how those words could shut the slaves out. The stem now tells the worry and the term, and asks that. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what the clause meant: a 'state of society' is a community that men have joined by agreement, and enslaved people were held not to be members of it. Say also that some delegates had risen to object to 'all men' as it stood. Else 'men without land could not claim the vote' reads as a fair guess too."
+  "check": {
+   "of": "d41c9b452b82",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/blackstone_intro.asp",
+    "https://plato.stanford.edu/archives/sum2023/entries/austin-john/"
+   ]
   }
  },
  "bf8e8350ca": {
@@ -285,6 +219,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what he was turning down: Jefferson, who wrote the Declaration of Independence, would not let the law be the measure of liberty, because a law can itself be a tyrant's and trample a man's rights. Without that 'Doing whatever the laws permit' and 'Obeying the laws that a free people has prescribed to itself' both suit him."
+  },
+  "check": {
+   "of": "d85b26cfdf35",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://founders.archives.gov/documents/Jefferson/03-14-02-0191",
+    "https://www.monticello.org/encyclopedia/isaac-h-tiffany"
+   ]
   }
  },
  "3676de31c4": {
@@ -321,9 +265,231 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Something of what the two ancients taught: one a Greek who asked which kinds of government serve the whole people, the other a Roman statesman who wrote of a true law above all rulers. Plato and Seneca, or Polybius and Plutarch, fit the stem just as well. Say what 'public right' means and that Lee was a friend or fellow Virginian."
+  },
+  "check": {
+   "of": "9df4779bfa8b",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://teachingamericanhistory.org/document/letter-to-henry-lee/"
+   ]
   }
  },
- "46f7784204": {
+ "4929221048": {
+  "first": {
+   "question": "'Laws they are not therefore which public approbation hath not made so.' John Locke quoted these words in the notes to his Second Treatise of Government, from an earlier English writer whom he called 'judicious'. Public approbation here means the consent of the people. Who wrote the words?",
+   "answer": "Richard Hooker",
+   "choices": [
+    "John Milton",
+    "Edward Coke",
+    "Richard Hooker",
+    "Francis Bacon"
+   ],
+   "context": "Richard Hooker wrote them in Of the Laws of Ecclesiastical Polity (Book 1, chapter 10, printed in the 1590s): a prince who makes laws on his own, without a commission from God or the people's consent, rules by 'mere tyranny'. Locke quoted him often in the Second Treatise as 'the judicious Hooker', a century after Hooker wrote."
+  },
+  "first_hash": "d0bd0d61bf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d0bd0d61bf",
+    "was": {
+     "question": "'Laws they are not therefore which public approbation hath not made so.' John Locke quoted these words in the notes to his Second Treatise of Government, from an earlier English writer whom he called 'judicious'. Public approbation here means the consent of the people. Who wrote the words?",
+     "answer": "Richard Hooker",
+     "choices": [
+      "John Milton",
+      "Edward Coke",
+      "Richard Hooker",
+      "Francis Bacon"
+     ],
+     "context": "Richard Hooker wrote them in Of the Laws of Ecclesiastical Polity (Book 1, chapter 10, printed in the 1590s): a prince who makes laws on his own, without a commission from God or the people's consent, rules by 'mere tyranny'. Locke quoted him often in the Second Treatise as 'the judicious Hooker', a century after Hooker wrote."
+    },
+    "why": "Nothing said what sort of man he was, so the lawyers fitted better than he did. The stem now places him: a clergyman of Queen Elizabeth's day, his book, and what he said of princes."
+   },
+   {
+    "round": "q23",
+    "from": "4929221048",
+    "was": {
+     "question": "An English clergyman brought out the first parts of a long book in the 1590s, when Elizabeth I was queen. It was about how a church should be governed, but it began with laws of every kind and asked who may make them. The whole people may, he said, and a prince who takes that power for himself alone is no better than a tyrant. \"Laws they are not therefore which public approbation hath not made so,\" he wrote. (Approbation means approval.) About a century later John Locke quoted him again and again in his own book on government, and called him \"judicious,\" or wise. Who was he?",
+     "answer": "Richard Hooker",
+     "choices": [
+      "John Milton",
+      "Edward Coke",
+      "Richard Hooker",
+      "Francis Bacon"
+     ],
+     "context": "Richard Hooker wrote it in Of the Laws of Ecclesiastical Polity, that is, the laws by which a church is governed. A prince who makes laws without a commission from God or the people's consent, he said, is \"no better than mere tyranny.\" So when Locke argued that rulers need the consent of the people, he could point to a churchman whose monument had called him \"judicious\" since 1632. Edward Coke and Francis Bacon were lawyers of Hooker's own day. John Milton, who wrote against tyrants, was born eight years after Hooker died."
+    },
+    "why": "tyranny is the act, not him"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Place the writer: a churchman in the time of Queen Elizabeth I who wrote a long book on the laws of the Church, to defend the Church of England against the Puritans. As told, the lawyers Coke and Bacon fit better than he does, and Milton fits too."
+  },
+  "check": {
+   "of": "50a174bfdde6",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm",
+    "https://en.wikipedia.org/wiki/Richard_Hooker"
+   ],
+   "note": "Hooker's words say that the making of such laws is tyranny; a prince cannot himself be \"no better than mere tyranny\".",
+   "fix": [
+    [
+     "A prince who makes laws without a commission from God or the people's consent, he said, is",
+     "For a prince to make laws without a commission from God or the people's consent, he said, is",
+     "tyranny is the act, not him"
+    ]
+   ]
+  }
+ },
+ "ec2cab876e": {
+  "first": {
+   "question": "'...liberty solely consists in an independency upon the will of another, and by the name of slave we understand a man, who can neither dispose of his person nor goods, but enjoys all at the will of his master.' Which English writer of the 1600s wrote it?",
+   "answer": "Algernon Sidney",
+   "choices": [
+    "Thomas Hobbes",
+    "Algernon Sidney",
+    "James Harrington",
+    "John Milton"
+   ],
+   "context": "Algernon Sidney wrote it in his Discourses Concerning Government (chapter 1, section 5, headed 'To depend upon the Will of a Man is Slavery'), and went on that men who hold what they have only by 'the grace of the prince' are slaves. Milton defended the people's right to call a tyrant to account (1649), Harrington traced a state's form of government to who owns its land (Oceana, 1656), and Hobbes defended an all-powerful sovereign."
+  },
+  "first_hash": "863c0dc5e7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "863c0dc5e7",
+    "was": {
+     "question": "'...liberty solely consists in an independency upon the will of another, and by the name of slave we understand a man, who can neither dispose of his person nor goods, but enjoys all at the will of his master.' Which English writer of the 1600s wrote it?",
+     "answer": "Algernon Sidney",
+     "choices": [
+      "Thomas Hobbes",
+      "Algernon Sidney",
+      "James Harrington",
+      "John Milton"
+     ],
+     "context": "Algernon Sidney wrote it in his Discourses Concerning Government (chapter 1, section 5, headed 'To depend upon the Will of a Man is Slavery'), and went on that men who hold what they have only by 'the grace of the prince' are slaves. Milton defended the people's right to call a tyrant to account (1649), Harrington traced a state's form of government to who owns its land (Oceana, 1656), and Hobbes defended an all-powerful sovereign."
+    },
+    "why": "Milton and Harrington wrote for liberty against kings too, and only the bare line was given. It now names Sidney, tells whom he was answering and what he held, and asks which line is his; the three others clash with that. KEY CHANGED (from the man to his line)."
+   },
+   {
+    "round": "q23",
+    "from": "5a39a00e81",
+    "was": {
+     "question": "Robert Filmer's book, printed in 1680, said that a king rules his people as a father rules his children. Algernon Sidney, the son of an English earl, wrote a long book of his own to answer it. Even where such a king was kind, and let his people keep everything they owned, Sidney held that they were not free, for he could take it back whenever he pleased. Each of these lines about liberty was written by an Englishman of the 1600s, Filmer among them. Which one is Sidney's?",
+     "answer": "Liberty solely consists in an independency upon the will of another, and by the name of slave we understand a man, who can neither dispose of his person nor goods, but enjoys all at the will of his master.",
+     "choices": [
+      "A free man is he that, in those things which by his strength and wit he is able to do, is not hindered to do what he has a will to.",
+      "Liberty solely consists in an independency upon the will of another, and by the name of slave we understand a man, who can neither dispose of his person nor goods, but enjoys all at the will of his master.",
+      "The greatest liberty in the world (if it be duly considered) is for a people to live under a monarch.",
+      "None can love freedom heartily, but good men; the rest love not freedom, but license."
+     ],
+     "context": "The line is in Sidney's Discourses Concerning Government, in a section headed \"To depend upon the Will of a Man is Slavery.\" By \"an independency upon the will of another\" he meant not having to depend on it. A man is a slave, he says later in the book, even if he serves \"the best and gentlest man in the world.\" It was Filmer who found the greatest liberty under a monarch. Thomas Hobbes thought a man free so long as nothing hinders him, whoever rules, and John Milton wrote in 1649 that only good men truly love freedom."
+    },
+    "why": "\"he\" could be Sidney"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Milton and Harrington wrote for liberty against kings in the same years, and a student who knows all of them could not choose. Tell the occasion: he was answering Sir Robert Filmer, who said that kings rule their people as fathers rule children, and the unprinted pages were used against him at the trial that cost him his head in 1683."
+  },
+  "check": {
+   "of": "0c5c2b40ace2",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.constitution.org/2-Authors/as/dcg_105.htm",
+    "https://www.constitution.org/2-Authors/as/dcg_321.htm",
+    "https://constitution.org/1-History/eng/patriarcha.htm",
+    "https://oll.libertyfund.org/quote/john-milton-believes-men-live-under-a-double-tyranny-within-the-tyranny-of-custom-and-passions-which-makes-them-blind-to-the-tyranny-of-government-without-1649",
+    "https://en.wikisource.org/wiki/Leviathan_(1651)/Chapter_21"
+   ],
+   "fix": [
+    [
+     "for he could take it back whenever he pleased",
+     "for the king could take it back whenever he pleased",
+     "\"he\" could be Sidney"
+    ]
+   ]
+  }
+ },
+ "268e719deb": {
+  "first": {
+   "question": "George Mason's draft of Virginia's Declaration of Rights said that all men 'are born equally free and independent.' Before adopting it in June 1776, the Virginia convention changed 'born' to 'by nature' and added that men hold these rights 'when they enter into a state of society.' Why did delegates want that added clause?",
+   "answer": "So that its rights would not reach the people they held as slaves",
+   "choices": [
+    "So that men without land could not claim the vote as their right",
+    "So that its rights would not reach the people they held as slaves",
+    "So that the assembly could still condemn dangerous men by law, without a trial",
+    "So that no separate government could be set up inside Virginia's borders"
+   ],
+   "context": "Edmund Pendleton is credited with proposing the clause, and it let slaveholders support the declaration: its rights were understood not to reach slaves, who were held to be no part of civil society. Mason himself held more than a hundred people in slavery. The convention met its other worries elsewhere: Section 6 gave the vote to men with 'permanent common interest with, and attachment to, the community', which in practice meant owning land; Patrick Henry had a ban on bills of attainder struck out; and Section 14 forbade any government 'separate from, or independent of' Virginia's within its limits."
+  },
+  "first_hash": "d3ed851abd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d3ed851abd",
+    "was": {
+     "question": "George Mason's draft of Virginia's Declaration of Rights said that all men 'are born equally free and independent.' Before adopting it in June 1776, the Virginia convention changed 'born' to 'by nature' and added that men hold these rights 'when they enter into a state of society.' Why did delegates want that added clause?",
+     "answer": "So that its rights would not reach the people they held as slaves",
+     "choices": [
+      "So that men without land could not claim the vote as their right",
+      "So that its rights would not reach the people they held as slaves",
+      "So that the assembly could still condemn dangerous men by law, without a trial",
+      "So that no separate government could be set up inside Virginia's borders"
+     ],
+     "context": "Edmund Pendleton is credited with proposing the clause, and it let slaveholders support the declaration: its rights were understood not to reach slaves, who were held to be no part of civil society. Mason himself held more than a hundred people in slavery. The convention met its other worries elsewhere: Section 6 gave the vote to men with 'permanent common interest with, and attachment to, the community', which in practice meant owning land; Patrick Henry had a ban on bills of attainder struck out; and Section 14 forbade any government 'separate from, or independent of' Virginia's within its limits."
+    },
+    "why": "Nothing said that slavery was the worry or what a \"state of society\" was, and the answer only made the reader ask how those words could shut the slaves out. The stem now tells the worry and the term, and asks that. KEY CHANGED."
+   },
+   {
+    "round": "q23",
+    "from": "268e719deb",
+    "was": {
+     "question": "George Mason drafted a Declaration of Rights for Virginia in 1776. All men, it said, \"are born equally free and independent.\" Many of the delegates who had to vote on it held slaves, and some feared that these words would make a slave his master's equal. So the convention added a clause: men have their rights \"when they enter into a state of society.\" A state of society meant a people who have agreed to live together under one government. With that clause in it, the declaration passed. How did the new words leave the slaves out?",
+     "answer": "Slaves were counted as outside that society, so its rights were not theirs",
+     "choices": [
+      "Slaves were to enter that society only when the war with Britain was won",
+      "Slaves were counted as outside that society, so its rights were not theirs",
+      "Slaves had entered that society as children, and children had no such rights",
+      "Slaves had been born in Africa, and that society was for the Virginia-born"
+     ],
+     "context": "The clause let slaveholders vote for the declaration, since its rights were understood not to reach the people they held, who had no part in civil society. Edmund Pendleton is credited with proposing it. The convention also changed Mason's \"born equally free\" to \"by nature equally free.\" Mason himself held more than a hundred people in slavery."
+    },
+    "why": "\"outside\" echoes \"leave ... out\""
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the clause meant: a 'state of society' is a community that men have joined by agreement, and enslaved people were held not to be members of it. Say also that some delegates had risen to object to 'all men' as it stood. Else 'men without land could not claim the vote' reads as a fair guess too."
+  },
+  "check": {
+   "of": "cc2f13d37a72",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://encyclopediavirginia.org/entries/the-virginia-declaration-of-rights/",
+    "https://jeffersonpapers.princeton.edu/declaration-of-independence/virginia-declaration-rights/",
+    "https://www.colonialwilliamsburg.org/discover/sources/revolutionary-documents/the-virginia-declaration-of-rights/"
+   ],
+   "note": "The new wording is also nearer to Edmund Randolph's own (\"slaves not being constituent members of our society\").",
+   "fix": [
+    [
+     "Slaves were counted as outside that society, so its rights were not theirs",
+     "Slaves were counted as no part of that society, so its rights were not theirs",
+     "\"outside\" echoes \"leave ... out\""
+    ]
+   ]
+  }
+ },
+ "922ac2c704": {
   "first": {
    "question": "Writing in the 1780s on the harm that slavery did to masters and their children, one founder of the United States held that a nation's liberties have only one firm basis: 'a conviction in the minds of the people that these liberties are of the gift of God.' Who wrote it?",
    "answer": "Thomas Jefferson",
@@ -352,11 +518,46 @@
      "context": "Thomas Jefferson wrote it in Query XVIII of his Notes on the State of Virginia, and went on: 'Indeed I tremble for my country when I reflect that God is just: that his justice cannot sleep for ever.' Rights as God's gift rather than the state's is the claim the Declaration makes when it says men are 'endowed by their Creator' with them."
     },
     "why": "Mason and Madison, slaveholders of Virginia, fitted as well. The stem now tells how the book came about, that he was the governor and a slaveholder, and the line that follows."
+   },
+   {
+    "round": "q23",
+    "from": "46f7784204",
+    "was": {
+     "question": "A French diplomat sent out a list of questions about each of the American states in 1780. Virginia's governor answered for his own state, and his answers grew into a book. He was a slaveholder, yet one chapter tells what slavery did to families like his: it made tyrants of the masters, and their children watched and learned to do the same. A nation's liberties have only one firm basis, he wrote there, \"a conviction in the minds of the people that these liberties are of the gift of God.\" He went on, \"Indeed I tremble for my country when I reflect that God is just.\" Who was he?",
+     "answer": "Thomas Jefferson",
+     "choices": [
+      "John Adams",
+      "James Madison",
+      "George Mason",
+      "Thomas Jefferson"
+     ],
+     "context": "Thomas Jefferson wrote it in his Notes on the State of Virginia (Query XVIII). A few years before, he had drafted the Declaration of Independence, which says that men are \"endowed by their Creator with certain unalienable Rights.\" Liberties that God has given are \"not to be violated but with his wrath,\" he wrote here, and he warned slaveholders that God's justice \"cannot sleep for ever.\" Yet Jefferson held more than six hundred people in slavery in the course of his life. James Madison and George Mason were slaveholders of Virginia too, but neither was ever its governor."
+    },
+    "why": "he finished after leaving office"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Mason and Madison were slave owners of Virginia who worried about the same thing. Say that the line stands in a book about Virginia, and that the writer owned slaves himself and yet went on, 'I tremble for my country when I reflect that God is just', or that he had been the chief writer of the Declaration."
+  },
+  "check": {
+   "of": "bf56df5db8cf",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/jeffvir.asp",
+    "https://founders.archives.gov/documents/Jefferson/01-04-02-0197",
+    "https://founders.archives.gov/documents/Jefferson/01-06-02-0139"
+   ],
+   "note": "Jefferson began the answers as governor in late 1780 but sent them on 20 December 1781, six months after his term ended.",
+   "fix": [
+    [
+     "Virginia's governor answered for his own state, and his answers grew into a book.",
+     "The governor of Virginia set to work on the answers for his own state, and they grew into a book.",
+     "he finished after leaving office"
+    ]
+   ]
   }
  }
 }
