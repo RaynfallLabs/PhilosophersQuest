@@ -160,3 +160,47 @@ F29. Correction to F28 (the fact-check and the lead's ruling): Maryland official
 F30. McCleery's rabbits outside the park (F3, re-keyed): at the control sites no rabbit was killed by a python, and 71 percent of the deaths whose cause could be attributed were by mammal predators, "most often" bobcats and coyotes, so no other cause (birds of prey, native snakes, pythons) can have been the commonest. The question keys "what most often killed them", as the USGS release words it.
   - https://www.usgs.gov/news/national-news-release/new-study-sheds-light-mammal-declines-everglades-national-park (outside the park "they're most often the victims of bobcats and coyotes"; "no sign of a rabbit population in the areas where they released them in the park one year later")
   - https://pubs.usgs.gov/publication/70144030 (abstract: "On control sites outside the park, no rabbits were killed by pythons and 71% of attributable marsh rabbit mortalities were classified as mammal predations")
+
+## Added in the mending (2026-12-28)
+F31. Why McCleery's team used rabbits, and how the rabbits outside fared (F3, F30): the control sites were places where the team "knew there would be few, if any, pythons"; rabbits were chosen because "the high reproductive rates of rabbits mean that their populations are typically resilient to predators"; rabbits "remained common at the control site after the experiment"; the team concluded that "pythons are capable of eliminating marsh rabbit populations in Everglades National Park".
+  - https://www.usgs.gov/news/national-news-release/new-study-sheds-light-mammal-declines-everglades-national-park
+  - https://wildlife.org/burmese-pythons-dine-on-marsh-rabbits/ (rabbits "are pretty resilient to predation and shouldn't have been susceptible to pythons"; "no sign of marsh rabbits" a year later where the team had released them; "We designed the experiment to tell us if the pythons were the problem")
+
+F32. The rabbits counted as eaten by pythons were found inside pythons, with the collars still sending; at first the rabbits in the park did well and bred.
+  - https://www.cbsnews.com/news/burmese-pythons-are-taking-over-the-everglades ("Every one (of the rabbits) we are saying was eaten by a python, we found inside a python"; "The radio collar was transmitting from inside the python"; "Initially the rabbits thrived and even bred successfully")
+
+F33. Koenig's 2003 paper, now read in full (F8): "contrary to the fears of many North American ornithologists", starlings "have yet to unambiguously and significantly threaten any species of North American cavity-nesting bird, with the possible exception of sapsuckers". Starlings depend on woodpeckers "to make the cavities they will eventually use". "How and why native cavity-nesting species have avoided being severely affected by starlings is unclear." Some are "suitably aggressive in defending their nest cavities" (red-headed woodpeckers, northern flickers), or "able to nest successfully later in the season when competition with starlings declines" (acorn woodpeckers, northern flickers). Troetschler's acorn woodpeckers had a longer and more flexible breeding season, "which allowed them to breed successfully after the starlings had finished". Ingold's flickers in Ohio had to delay; pairs were "ultimately successful", with fewer young as the season went on.
+  - https://nyis.info/wp-content/uploads/2024/06/Starlings-and-Cavity-Nesters-Koenig-2003.pdf
+
+F34. Woodpeckers that lose a hole dig another. SEARCH SNIPPETS ONLY: Ruth Troetschler (The Condor, 1976) found that acorn woodpeckers in California answered the loss of holes to starlings by excavating more holes, and that their local numbers stayed steady; Danny Ingold (1994, 1998) found that some robbed pairs in Ohio nested again later in the season, that 64 percent of the flicker pairs that had lost a hole in one study still fledged young from holes they had dug, and that late nests had fewer eggs and young.
+  - search snippets of https://sora.unm.edu/sites/default/files/journals/condor/v078n02/p0151-p0165.pdf ; https://sora.unm.edu/sites/default/files/journals/wilson/v106n02/p0227-p0241.pdf ; https://sora.unm.edu/sites/default/files/journals/wilson/v110n02/p0218-p0225.pdf
+
+F35. Why the lionfish's jets turn its prey: "fish typically face the currents to reduce drag". In the later test with the devil firefish (Pterois miles), prey that met a jet turned toward the lionfish, and the lionfish "catch more prey head-first when blowing". Not every hunt has jets: a secondary report gives 18 percent of hunts in the Atlantic, so the stem says "sometimes".
+  - https://www.practicalfishkeeping.co.uk/fishkeeping-news/lionfish-huff-and-puff-for-their-dinner/
+  - https://datadryad.org/dataset/doi:10.5061/dryad.ncjsxktbd
+  - the 18 percent: search snippet only
+
+F36. Why head first is the best way down: the prey's fins fold back, where otherwise they can catch in the hunter's mouth or throat, and large prey swallowed tail first can lodge there.
+  - https://www.brainkart.com/article/Handling---Fishes-as-predators_22254/ (a chapter of The Diversity of Fishes)
+
+F37. Guam's birds went from the south first: in the 1960s they were gone from the southern third of the island, by the end of the 1970s from the southern two-thirds, and by 1985 most kinds were gone or held only small pockets at the northern tip. The snake had spread northward "on approximately the same schedule". An introduced bird disease was "the second, and leading, hypothesis"; Savidge was hired to find it and "came up empty-handed". When she named the snake at a meeting in 1983, "she met with skepticism from some members of the audience".
+  - https://cs.brynmawr.edu/Courses/cs361/spring2008/Readings/Rhodda1997.pdf (Rodda, Fritts and Chiszar, "The Disappearance of Guam's Wildlife", BioScience 47: 565-574, 1997; read in full)
+
+F38. Why still water is scarce in some of Hawaii's forests without the pigs: on the windward slope of Mauna Loa "the porous nature of young volcanic soil prevents most standing water".
+  - https://www.usgs.gov/news/volcano-watch-mosquito-and-pig-cautionary-tale-two-alien-species
+
+F39. How fine a silver carp's strainers are: a strong pump in the mouth forces water through gill rakers that work like a sponge, and they hold back particles as small as 4 micrometres.
+  - https://en.wikipedia.org/wiki/Silver_carp ("capable of filtering particles as small as 4 μm"; "A strong buccal pump forces water through this filter")
+
+F40. More of Porter's 1997 abstract (F25): most, not all, of the weather measures failed to explain the gap; the way roadsides are kept may explain part of it; and tests with bait showed stronger competition from other ants in South America. So "rival ants" is never offered as a wrong choice, and the weather "did not seem to" explain it.
+  - https://academic.oup.com/ee/article-abstract/26/2/373/2464512
+
+F41. The Crofton pond was "a small pond behind the local post office", near the Little Patuxent River. State biologists sampled the river in 2002 and recorded 28 kinds of fish, no snakehead among them (SEARCH SNIPPET of the state's advisory panel report, July 26, 2002). Crofton was the first breeding population of the northern snakehead known in the United States. In China the fish is made into a soup that is thought to help healing.
+  - https://fws.gov/story/snakehead-dilemma
+  - https://invasions.si.edu/nemesis/species_summary/166680 (a pond "near the Little Patuxent River"; Crofton the first confirmed population; two neighbouring ponds also poisoned; the Potomac in 2004)
+  - search snippet of https://webarchive.library.unt.edu/web/20121014043820/http://www.dnr.state.md.us/irc/ssap_report.html
+  - https://grokipedia.com/page/Northern_snakehead ("the first documented reproducing population"; the soup)
+
+F42. Why the man let them go (context only, never keyed): NBC and the Smithsonian's NEMESIS database say that he bought the fish in New York for a soup or remedy for a sick relative, no longer needed them, and put them in the pond when they had grown too big; PBS says that he kept them as pets (F28). Sources disagree on whether an adult can move over land (Wikipedia: only the young; Grokipedia: adults too), so the context no longer says.
+  - https://www.nbcnews.com/news/amp/wbna4864378 ("to make soup for a sick relative")
+  - https://invasions.si.edu/nemesis/species_summary/166680
