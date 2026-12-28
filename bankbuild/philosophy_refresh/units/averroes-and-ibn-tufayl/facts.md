@@ -502,7 +502,8 @@ He answers those who say "This kind of study of intellectual reasoning is a here
 woman: "when she told him that God was in the sky", the Prophet said "Free her; for she is a believer", since she
 was of "the class of people to whom assent comes only through the imagination", "who do not assent to a thing
 except in so far as they can imagine it". On telling an allegorical interpretation to someone unfit for it:
-"both he who expresses it and he to whom it is expressed are led into unbelief." His own examples of texts that
+"both he who expresses it and he to whom it is expressed are led into unbelief", for "the
+apparent meaning is rejected" in his mind "without the allegorical meaning being affirmed" there. His own examples of texts that
 some read in a figure and some as they stand: "the verse about God's directing Himself" (Quran 2:29) and the
 Tradition of His descent. IEP: teaching the masses such a reading "is to hurt the faith of the believers".
     https://www.muslimphilosophy.com/ir/fasl.htm ; https://iep.utm.edu/ibn-rushd/

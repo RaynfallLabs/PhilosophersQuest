@@ -9,6 +9,7 @@ Every command names the bank first:
                                            as a round; `card:<unit>` in place of the hash rewords a card
   mend <subject> checks <round> [size]     packets and briefs for the checkers (specs/CHECK_MEND.md)
   mend <subject> take   <round> <next>     put their verdicts in mended.json; what failed goes to <next>_findings.json
+  mend <subject> fixes  <file> <batch> ... gather the checkers' `fix` lists into _briefs/mend/<file> for `polish`
   mend <subject> cards  <batch> <size> [unit ...]   card-test packets for every unit with a mended question (or those named)
   mend <subject> ship                      card packets for all units, then build_bank --write
 
@@ -239,6 +240,31 @@ def polish(b: Bank, rnd: str, src: str) -> None:
     check(b, rnd, list(units))
 
 
+def fixes(b: Bank, dest: str, *batches: str) -> None:
+    """Gather the `fix` lists of the checkers' batches into a file for `polish`, and print each with its question."""
+    out = []
+    for name in batches:
+        said = read_json(b.mend / f'{name}_out.json')
+        for x in read_json(b.mend / f'{name}_in.json'):
+            for q in x['questions']:
+                v, now = said.get(q['hash']) or {}, q['now']
+                if v.get('verdict') != 'fail' and not v.get('fix'):
+                    if v.get('note'):
+                        print(f"pass {q['hash']} {x['unit']}: NOTE {v['note']}\n")
+                    continue
+                print(f"{v['verdict'].upper()} {q['hash']} {x['unit']}: {v.get('why') or v.get('note', '')}")
+                print(f"  {now['question']} || " + ' | '.join(('*' if c == now['answer'] else '') + c for c in now['choices']))
+                for old, new, *why in v.get('fix') or []:
+                    card = old.startswith('card: ')
+                    old = old[6:] if card else old
+                    text = b.of(x['unit'], 'card.json')['context_blurb'] if card else '\n'.join([now['question'], *now['choices'], now['context']])
+                    print(f'  - {old}\n  + {new}' + ('' if text.count(old) == 1 else f'   <<< found {text.count(old)} times'))
+                    out.append([f"card:{x['unit']}" if card else q['hash'], old, new, (why or ['checker'])[0]])
+                print()
+    write_json(b.mend / dest, out)
+    print(f'{len(out)} fixes in {dest}')
+
+
 def checks(b: Bank, rnd: str, size: int = 28) -> None:
     """Every mended question whose check does not cover it as it now stands, by unit."""
     drop, units = b.drops(), {}
@@ -335,7 +361,7 @@ def main(argv: list[str]) -> None:
     elif cmd in ('try', 'show', 'apply'):
         {'try': check, 'show': show, 'apply': apply}[cmd](b, rest[0], rest[1:])
     else:
-        {'take': take, 'polish': polish, 'ship': ship}[cmd](b, *rest)
+        {'take': take, 'polish': polish, 'fixes': fixes, 'ship': ship}[cmd](b, *rest)
 
 
 if __name__ == '__main__':

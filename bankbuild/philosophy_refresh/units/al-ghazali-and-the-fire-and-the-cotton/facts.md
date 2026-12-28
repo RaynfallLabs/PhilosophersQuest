@@ -493,7 +493,8 @@ followers as unbelievers (F17), so he never went over to them.
 
 F54. The Pyrrhonists' way out of doubt (wrong choice for how his own ended). Grokipedia, quoting Sextus
 Empiricus: "we come first to suspension of judgment and afterward to mental tranquility", "an untroubled and
-tranquil condition of the soul". In plain words: they gave up the search for certainty and found peace.
+tranquil condition of the soul". In plain words: they held back from judging and found
+peace. (So a context says that they "held back from judging", never that they "gave up the search".)
 Descartes's way out (another wrong choice) was an argument: while he doubted he was thinking, and what thinks
 must exist (unit descartes-who-doubted-everything F10). Al-Ghazali was sure of his reason again (F9), and
 no argument had done it (F9, F51).

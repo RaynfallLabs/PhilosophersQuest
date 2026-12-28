@@ -42,8 +42,14 @@ Do not fail a stem for its length, nor for telling the reader much: the scene is
 ## Output
 Write the file your brief names:
 ```json
-{"<hash of now>": {"verdict": "pass", "why": "", "note": "", "sources": ["<url>"]}}
+{"<hash of now>": {"verdict": "pass", "why": "", "note": "", "sources": ["<url>"],
+                  "fix": [["<old words, copied exactly>", "<the new words>", "<why, in five words>"]]}}
 ```
+**`fix` is how a correction gets in,** for a fail and for a pass worth polishing alike. Each old text must stand once in
+the question, one choice or the context, copied to the letter (for a choice, give the whole choice). Give the smallest piece
+that does it. For the unit's card, write `card: ` before the old words. Read the question again with your fixes in it: does a
+new word echo the key, is a "One" or a "he" left pointing at the wrong thing, does the context still fit the choices?
+Leave `note` and `fix` out where there is nothing to correct; a note that only says "this is right" helps no one.
 Every question in the packet, by the hash the packet gives.
 
 ## Rules
