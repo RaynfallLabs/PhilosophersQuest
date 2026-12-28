@@ -184,52 +184,6 @@
    ]
   }
  },
- "a206a780f0": {
-  "first": {
-   "question": "Wang Yangming told a student that seeing a beautiful colour belongs to knowledge, and loving that colour belongs to action. What did he use the example to teach?",
-   "answer": "Knowing and doing are one, never two separate steps",
-   "choices": [
-    "A person must first learn what is right, then do it",
-    "Knowing what is right is easy; doing it is the hard part",
-    "Knowing and doing are one, never two separate steps",
-    "A good man acts first, and only afterwards speaks"
-   ],
-   "context": "Wang said that as soon as a man sees a beautiful colour he has already loved it; he does not see it first and then decide to love it, and so 'those who are supposed to know but do not act simply do not yet know.' Zhu Xi had put knowledge first in order; in the Book of Documents, one of the Five Classics, a minister tells his king, 'It is not the knowing that is difficult, but the doing'; and acting before speaking was Confucius's mark of a good man."
-  },
-  "first_hash": "1226a5b54d",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1226a5b54d",
-    "was": {
-     "question": "Wang Yangming told a student that seeing a beautiful colour belongs to knowledge, and loving that colour belongs to action. What did he use the example to teach?",
-     "answer": "Knowing and doing are one, never two separate steps",
-     "choices": [
-      "A person must first learn what is right, then do it",
-      "Knowing what is right is easy; doing it is the hard part",
-      "Knowing and doing are one, never two separate steps",
-      "A good man acts first, and only afterwards speaks"
-     ],
-     "context": "Wang said that as soon as a man sees a beautiful colour he has already loved it; he does not see it first and then decide to love it, and so 'those who are supposed to know but do not act simply do not yet know.' Zhu Xi had put knowledge first in order; in the Book of Documents, one of the Five Classics, a minister tells his king, 'It is not the knowing that is difficult, but the doing'; and acting before speaking was Confucius's mark of a good man."
-    },
-    "why": "The step that makes the point (nobody sees first and then decides to love) was missing, so the example looked like two things. The stem now gives it, with the student's objection that Wang was answering; a dead choice about speaking gives way to Zhu Xi's view that doing matters more."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The step that makes the point: as soon as one sees the beautiful colour one already loves it; nobody sees it first and then makes up his mind to love it. Say too who Wang was (a Chinese official and teacher about 1500) and that most scholars then taught that one must learn first and act later."
-  },
-  "check": {
-   "of": "e0c352d2a5cb",
-   "round": "k5",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt (sec. 5, p. 668)",
-    "bankbuild/philosophy_refresh/units/the-neo-confucians/facts.md F14, F19, F40"
-   ]
-  }
- },
  "8e8208d9a6": {
   "first": {
    "question": "Wang Yangming taught that every person knows good from evil from birth, and he called this knowing liangzhi, 'innate knowledge'. He took the word from a book written long before his time, which says that 'the knowledge possessed by them without the exercise of thought is their intuitive knowledge' (liangzhi, in the Chinese). Whose words were these?",
@@ -444,6 +398,68 @@
      "that Zhu Xi (1130-1200) set beside them",
      "the Cheng brothers separated them first"
     ]
+   ]
+  }
+ },
+ "3ab33efc50": {
+  "first": {
+   "question": "Wang Yangming told a student that seeing a beautiful colour belongs to knowledge, and loving that colour belongs to action. What did he use the example to teach?",
+   "answer": "Knowing and doing are one, never two separate steps",
+   "choices": [
+    "A person must first learn what is right, then do it",
+    "Knowing what is right is easy; doing it is the hard part",
+    "Knowing and doing are one, never two separate steps",
+    "A good man acts first, and only afterwards speaks"
+   ],
+   "context": "Wang said that as soon as a man sees a beautiful colour he has already loved it; he does not see it first and then decide to love it, and so 'those who are supposed to know but do not act simply do not yet know.' Zhu Xi had put knowledge first in order; in the Book of Documents, one of the Five Classics, a minister tells his king, 'It is not the knowing that is difficult, but the doing'; and acting before speaking was Confucius's mark of a good man."
+  },
+  "first_hash": "1226a5b54d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1226a5b54d",
+    "was": {
+     "question": "Wang Yangming told a student that seeing a beautiful colour belongs to knowledge, and loving that colour belongs to action. What did he use the example to teach?",
+     "answer": "Knowing and doing are one, never two separate steps",
+     "choices": [
+      "A person must first learn what is right, then do it",
+      "Knowing what is right is easy; doing it is the hard part",
+      "Knowing and doing are one, never two separate steps",
+      "A good man acts first, and only afterwards speaks"
+     ],
+     "context": "Wang said that as soon as a man sees a beautiful colour he has already loved it; he does not see it first and then decide to love it, and so 'those who are supposed to know but do not act simply do not yet know.' Zhu Xi had put knowledge first in order; in the Book of Documents, one of the Five Classics, a minister tells his king, 'It is not the knowing that is difficult, but the doing'; and acting before speaking was Confucius's mark of a good man."
+    },
+    "why": "The step that makes the point (nobody sees first and then decides to love) was missing, so the example looked like two things. The stem now gives it, with the student's objection that Wang was answering; a dead choice about speaking gives way to Zhu Xi's view that doing matters more."
+   },
+   {
+    "round": "q20",
+    "from": "a206a780f0",
+    "was": {
+     "question": "Wang Yangming was an official and teacher in China about 500 years ago. A student said to him that plenty of people know it is right to honor their parents and yet do not do it, so knowing and doing must be two different things. Wang answered with an example. To see a beautiful color is a kind of knowing, he said, and to love it is a kind of doing. Yet nobody looks at the color and then decides to love it. As soon as he sees it, he loves it. What was Wang teaching?",
+     "answer": "Knowing and doing are one, never two separate steps",
+     "choices": [
+      "Knowing has to come first, and doing follows after it",
+      "Knowing what is right is easy; doing it is the hard part",
+      "Knowing and doing are one, never two separate steps",
+      "Doing what is right counts for more than knowing it"
+     ],
+     "context": "Seeing the color and loving it happen in the same instant, and Wang said that real knowing is always like that: \"Those who are supposed to know but do not act simply do not yet know.\" Zhu Xi, whose books every student had to master, had put knowing first in order and doing first in importance. In the old Book of Documents a minister tells his king, \"It is not the knowing that is difficult, but the doing.\" All of these take knowing and doing for two things."
+    },
+    "why": "the example never came back to the student's objection: now the question is what Wang said of those very people"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The step that makes the point: as soon as one sees the beautiful colour one already loves it; nobody sees it first and then makes up his mind to love it. Say too who Wang was (a Chinese official and teacher about 1500) and that most scholars then taught that one must learn first and act later."
+  },
+  "check": {
+   "of": "e0c352d2a5cb",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt (sec. 5, p. 668)",
+    "bankbuild/philosophy_refresh/units/the-neo-confucians/facts.md F14, F19, F40"
    ]
   }
  }
