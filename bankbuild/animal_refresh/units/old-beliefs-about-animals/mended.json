@@ -366,27 +366,13 @@
    "needs": "Nothing is said of how the sums were made or how a bee's wing works. Say that a bee's wings sweep to and fro and twist some 200 times a second, stirring the air into little whirls, and that the sums were for insects in general and not for the bumblebee alone."
   },
   "check": {
-   "of": "db6318a96a8b",
-   "round": "k3",
+   "of": "527f6b0fa513",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
-   "note": "The corrections are right. 'From that grew the story' is told more firmly than the sources tell it: Magnan's book is the earliest source anyone has found, but Wikipedia also gives accounts that credit Ludwig Prandtl or Jakob Ackeret, and the Irish Times calls the origin uncertain.",
    "sources": [
     "https://en.wikipedia.org/wiki/Antoine_Magnan",
-    "https://en.wikipedia.org/wiki/Bumblebee",
-    "https://www.irishtimes.com/news/science/flight-of-the-bumble-bee-generating-a-lot-of-buzz-1.6154"
-   ],
-   "fix": [
-    [
-     "From that grew the story that science had proved that a bumblebee cannot fly.",
-     "The story that science had proved that a bumblebee cannot fly is often traced to him.",
-     "the tale's origin is uncertain"
-    ],
-    [
-     "card: The tale grew from a 1934 book by Antoine Magnan,",
-     "The tale is often traced to a 1934 book by Antoine Magnan,",
-     "the tale's origin is uncertain"
-    ]
+    "https://en.wikipedia.org/wiki/Bumblebee"
    ]
   }
  }

@@ -206,28 +206,14 @@
    "needs": "Say that the gliding skin is no clue and give one that is: 'Flying squirrels and sugar gliders each came by their gliding skin on their own, so the skin tells nothing of kin.' And tell the reader that lemurs belong with one of the four groups. As told, 'it is no lemur' steers away from the answer, and squirrels or bats fit better."
   },
   "check": {
-   "of": "4fbeb1ea1001",
-   "round": "k3",
-   "verdict": "fail",
-   "why": "Two sentences are not true as written. (1) 'Its nearest living kin neither glide nor fly': the Sunda colugo's nearest living kin is the Philippine colugo, the only other member of its order, and it glides just as well (the card tells of this second kind). The order's nearest kin are meant, so set the other colugo aside. (2) 'Far more distant kin' does not hold for flying squirrels: rodents stand in the same large group of mammals as colugos and primates, and by the usual estimates they parted from them about 88 million years ago, against about 80 million for colugos and primates. 'More distant' is right for all three. The key stands.",
-   "note": "The correction to the context ('Most recent studies') is right.",
+   "of": "b2b0b184ed6b",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
    "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4980104",
     "https://en.wikipedia.org/wiki/Colugo",
-    "https://en.wikipedia.org/wiki/Primatomorpha",
-    "https://en.wikipedia.org/wiki/Euarchonta",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4980104"
-   ],
-   "fix": [
-    [
-     "By that test its nearest living kin neither glide nor fly.",
-     "By that test its nearest living kin, apart from the one other kind of colugo, neither glide nor fly.",
-     "the Philippine colugo glides too"
-    ],
-    [
-     "and are far more distant kin.",
-     "and are more distant kin.",
-     "squirrels not much farther off"
-    ]
+    "https://science.psu.edu/news/flying-lemurs-are-closest-relatives-primates"
    ]
   }
  }

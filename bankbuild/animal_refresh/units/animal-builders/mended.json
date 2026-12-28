@@ -422,27 +422,15 @@
    "needs": "Say what a caddisfly larva is: the young of a small winged insect that is close kin to moths and butterflies. That kinship is what leads to the answer; without it slime from its skin fits as well."
   },
   "check": {
-   "of": "6b6e449127e3",
-   "round": "k3",
+   "of": "ac6661715f03",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
-   "note": "The correction is right. The glands are a pair of long tubes that run back into the body and open at the lower lip, so the card's \"small body parts near its mouth\" gives the wrong picture.",
    "sources": [
-    "https://link.springer.com/10.1186/s42649-020-00036-5",
-    "https://link.springer.com/10.1186/s12864-024-10381-4",
-    "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/trichoptera-caddisflies"
-   ],
-   "fix": [
-    [
-     "The silk comes from glands near the larva's mouth,",
-     "The silk comes from two glands that open at the larva's mouth,",
-     "long glands, open at mouth"
-    ],
-    [
-     "card: It spins silk from glands, small body parts near its mouth, and uses it",
-     "It spins silk from two glands that open at its mouth, and uses it",
-     "the glands are long tubes"
-    ]
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2691926",
+    "https://link.springer.com/article/10.1007/s00239-009-9234-5",
+    "https://en.wikipedia.org/wiki/Caddisfly",
+    "https://www.eurekalert.org/news-releases/682844"
    ]
   }
  }

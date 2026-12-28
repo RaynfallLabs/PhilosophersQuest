@@ -319,22 +319,13 @@
    "needs": "Say what an orca is to a white shark: 'Orcas are bigger, hunt in packs, find prey by echo however deep it hides, and have been seen to kill a white shark there.' The stem gives no sign that the orcas are a danger, and even with it hiding on the bottom till they pass would fit."
   },
   "check": {
-   "of": "7d194b61186f",
-   "round": "k3",
+   "of": "d0e096d8eba1",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
-   "note": "All the corrections stand in the paper: 17 tagged sharks, gone in 7 hours 50 minutes, orcas there from 12:48 to 15:30, one shark back on 8 November, and flights in 2011 and 2013. The older half of the sentence on 1997 says that two orcas killed the shark: two came, but the paper on it is titled 'Predation on a white shark by a killer whale', and witnesses saw one of the pair with the shark.",
    "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6467992/",
-    "https://www.nwf.org/Magazines/National-Wildlife/2004/Showdown-at-Sea",
-    "https://openpolar.no/Record/crwiley:10.1111%2Fj.1748-7692.1999.tb00822.x"
-   ],
-   "fix": [
-    [
-     "and in 1997 two of them killed a great white at these islands.",
-     "and in 1997 one of a pair killed a great white at these islands.",
-     "two came, one made the kill"
-    ]
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6467992/fullTextXML",
+    "https://www.nwf.org/Magazines/National-Wildlife/2004/Showdown-at-Sea"
    ]
   }
  }

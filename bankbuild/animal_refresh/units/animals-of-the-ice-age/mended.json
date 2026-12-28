@@ -414,27 +414,14 @@
    "needs": "The saber-toothed cat, the famous beast of La Brea, fits every word. Say that one stuck bison or horse drew many hunters to it and they were caught in turn, so that meat-eaters outnumber plant-eaters there, and that those that came in large packs were caught the most."
   },
   "check": {
-   "of": "98d47881140b",
-   "round": "k3",
+   "of": "a1ac778e387e",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
-   "note": "The correction is right. The museum's own pages give two counts: 'more than 3,600 individuals' on its skull wall and 'topping 4,000 specimens' in its article, so 'about 4,000' is safer than 'more than 4,000'.",
    "sources": [
-    "https://nhm.org/stories/dire-wolf-ice-age-angeleno",
     "https://nhm.org/stories/dire-wolf-skull-wall-reinstall",
-    "https://en.wikipedia.org/wiki/Paleobiota_of_the_La_Brea_Tar_Pits"
-   ],
-   "fix": [
-    [
-     "Diggers have found more than 4,000 of them.",
-     "Diggers have found about 4,000 of them.",
-     "museum gives 3,600 or 4,000"
-    ],
-    [
-     "card: is the dire wolf, with more than 4,000 found.",
-     "is the dire wolf, with about 4,000 found.",
-     "museum gives 3,600 or 4,000"
-    ]
+    "https://en.wikipedia.org/wiki/Paleobiota_of_the_La_Brea_Tar_Pits",
+    "https://hoopermuseum.earthsci.carleton.ca/labrea/candir.htm"
    ]
   }
  }

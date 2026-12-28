@@ -350,7 +350,7 @@
    ]
   }
  },
- "fab4f1103e": {
+ "b0ee030c96": {
   "first": {
    "question": "An army ant colony of hundreds of thousands raids across the rainforest floor by day. What shelters its queen and young at night?",
    "answer": "The workers' own bodies, hooked together",
@@ -411,6 +411,22 @@
      "context": "The workers cling to one another by little hooks on their feet, layer on layer, into a living nest about a metre across. It is called a bivouac, and the queen and the larvae are in the middle. In the morning it melts back into marching ants."
     },
     "why": "a quick mound for one night still fitted"
+   },
+   {
+    "round": "p18",
+    "from": "fab4f1103e",
+    "was": {
+     "question": "A colony of army ants in a South American rainforest may hold hundreds of thousands of ants. In its wandering weeks it hunts across the forest floor by day, and almost every night it moves to a new place. It builds no nest, not even for one night. Yet its queen and her young need shelter each time the ants stop. What shelters them?",
+     "answer": "The workers' own bodies, hooked together",
+     "choices": [
+      "The workers' own bodies, hooked together",
+      "A mound of soil the workers pile up",
+      "Leaves the workers sew together with silk",
+      "Paper walls the workers chew from wood"
+     ],
+     "context": "The workers cling to one another by little hooks on their feet, layer on layer, into a living nest about a metre across. It is called a bivouac, and the queen and the larvae are in the middle. In the morning it melts back into marching ants."
+    },
+    "why": "the bivouac is a nest"
    }
   ],
   "first_reading": {
@@ -418,14 +434,21 @@
    "needs": "Say that army ants are always on the move: they strip a stretch of forest bare, march on, and seldom stay long enough to build. As told, a mound of soil or a nest of sewn leaves fits, for other ants do both."
   },
   "check": {
-   "of": "cc0c4d318804",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
+   "of": "f93fc6e7909d",
+   "round": "k7",
+   "verdict": "fail",
+   "why": "The new sentence \"It builds no nest, not even for one night\" is not true, and the question's own context and card say the opposite: the workers form \"a living nest\" each night. The sources also call the bivouac a nest, \"constructed out of the living ant workers' own bodies\". What the ants never do is build with soil, leaves or wood, and that is what has to be said to shut out the three wrong choices. Put: \"It builds nothing out of what it finds in the forest, not even for one night.\"",
    "sources": [
-    "https://grokipedia.com/page/Eciton_burchellii",
-    "https://animaldiversity.org/accounts/Eciton_burchellii/",
-    "https://en.wikipedia.org/wiki/Bivouac_(ants)"
+    "https://en.wikipedia.org/wiki/Bivouac_(ants)",
+    "https://en.wikipedia.org/wiki/Eciton_burchellii",
+    "https://animaldiversity.org/accounts/Eciton_burchellii/"
+   ],
+   "fix": [
+    [
+     "It builds no nest, not even for one night.",
+     "It builds nothing out of what it finds in the forest, not even for one night.",
+     "the bivouac is a nest"
+    ]
    ]
   }
  }

@@ -287,27 +287,13 @@
    "needs": "Give his marks: about 2,000 pounds or so against her mother's few hundred, nearly black all over, with 44 teeth to the bottlenose's 88. That puts out the white beluga, the black and white killer whale and the round-headed pilot whale; as told, three of the four fit."
   },
   "check": {
-   "of": "0ad9e22dc407",
-   "round": "k3",
+   "of": "382d8d68509e",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
-   "note": "Born 15 May 1985, died 8 July 2024, so 39 is right by the dates that Wikipedia and Grokipedia give; but both cite the same single Instagram post for her death, Wikipedia tags the paragraph \"better source needed\", and no report from the park or the press was found. The number does no work in the question.",
    "sources": [
     "https://en.wikipedia.org/wiki/Wholphin",
-    "https://grokipedia.com/page/Wholphin",
-    "https://en.wikipedia.org/wiki/False_killer_whale"
-   ],
-   "fix": [
-    [
-     "Kekaimalu lived for 39 years and had calves of her own.",
-     "Kekaimalu grew up and had calves of her own.",
-     "39 rests on one Instagram post"
-    ],
-    [
-     "card: Her mother, Punahele, was a bottlenose dolphin.",
-     "Punahele, a bottlenose dolphin, was her mother.",
-     "six words shared with stem"
-    ]
+    "https://grokipedia.com/page/Wholphin"
    ]
   }
  },
@@ -363,27 +349,13 @@
    "needs": "The places named point to India, the nearest on a map. Give the fact that settles it: the scientists think that tigers spread west across the northern edge of the deserts of Central Asia, by way of China and not over the Himalayas, and that hunters broke the chain only in the last few hundred years."
   },
   "check": {
-   "of": "ed1312d9c105",
-   "round": "k3",
-   "verdict": "fail",
-   "why": "The wrong choice \"All tigers everywhere have nearly the same DNA\" is true by the record: studies of tigers (Wentzel 1999, Luo 2004, Wilting 2015) found very little difference in DNA among all of them, so it stands as a second true reason why these two are alike. Put a false reason in its place: \"Both had bred with the same kind of leopard\" (no such crossing is known). The rest of the question is right.",
+   "of": "51a0299a6708",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004125",
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41559-023-02185-8&format=json&resultType=core",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC534810",
-    "https://experts.umn.edu/en/publications/phylogeography-and-genetic-ancestry-of-tigers-panthera-tigris/"
-   ],
-   "fix": [
-    [
-     "All tigers everywhere have nearly the same DNA",
-     "Both had bred with the same kind of leopard",
-     "true of tigers, so it competes"
-    ],
-    [
-     "also pointed to the north-east as the place it came from",
-     "also pointed to northeast Asia as the place the Caspian tiger came from",
-     "north-east of what? which \"it\"?"
-    ]
+    "https://link.springer.com/10.1038/s41559-023-02185-8",
+    "https://en.wikipedia.org/wiki/Caspian_tiger"
    ]
   }
  },
@@ -439,27 +411,14 @@
    "needs": "Give the facts that lead there: 'Grizzly males roam far, and in spring a few wander out onto the ice where polar bears live. The DNA showed that all eight were close kin: two matings, and then the young of one daughter.' As told nothing hints that the eight are kin, and no reader could tell which kind the mother was."
   },
   "check": {
-   "of": "692ff6242445",
-   "round": "k3",
+   "of": "836eaf18ef96",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
-   "note": "The creamy fur, long claws and brown patches are the description of the bear shot in 2006; the bear shot in 2010 looked otherwise, and no source describes the rest.",
    "sources": [
-    "https://journalhosting.ucalgary.ca/index.php/arctic/article/download/67681/51577/191242",
-    "https://en.wikipedia.org/wiki/Grizzly%E2%80%93polar_bear_hybrid",
+    "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/67681",
+    "https://en.wikipedia.org/wiki/Grizzly–polar_bear_hybrid",
     "https://polarbearsinternational.org/news-media/articles/hybridization-extremely-rare-between-grizzly-and-polar-bears-study-finds"
-   ],
-   "fix": [
-    [
-     ", white like a polar bear but with a grizzly's long claws and brown patches. They were hybrids,",
-     ". The first was white like a polar bear but had a grizzly's long claws and brown patches. These were hybrids,",
-     "those looks are one bear's"
-    ],
-    [
-     "card: white like polar bears but with grizzly claws and brown patches",
-     "the first white but with grizzly claws and brown patches",
-     "those looks are one bear's"
-    ]
    ]
   }
  }
