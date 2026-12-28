@@ -1,0 +1,458 @@
+{
+ "unit": "the-pasture-nobody-owns",
+ "questions": {
+  "c4c1359833": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Garrett Hardin, an American scientist, wrote 'The Tragedy of the Commons' in 1968",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tragedy_of_the_commons",
+     "note": "Science, December 13, 1968; then professor of biology at Santa Barbara, by the article's own page: https://www.garretthardinsociety.org/articles/art_tragedy_of_the_commons.html"
+    },
+    {
+     "claim": "Key: the man with eleven cows gets more milk, and each of the others a little less",
+     "result": "ok",
+     "source": "worked out in Python and by reasoning",
+     "note": "If the grass gives 100 units of milk in all, 101 cows give 100/101 each: he gets 10.89 against 10, each of the others 9.90. Hardin: the gain is 'nearly +1', the loss 'only a fraction of -1'."
+    },
+    {
+     "claim": "The three wrong choices are wrong",
+     "result": "ok",
+     "source": "worked out in Python and by reasoning",
+     "note": "He does not lose (10.89 against 10), and the others do not stay the same (9.90)."
+    },
+    {
+     "claim": "Context: he bears only about a tenth of the harm; each adds a cow until all are ruined",
+     "result": "ok",
+     "source": "https://www.garretthardinsociety.org/articles/art_tragedy_of_the_commons.html",
+     "note": "Ten men share it, so about a tenth. Hardin's own argument."
+    }
+   ]
+  },
+  "9c90ab55e9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The shared house and Theo are made up; no claim of fact about a real person",
+     "result": "ok",
+     "source": "worked out in Python and by reasoning",
+     "note": "A made-up person with a first name is allowed."
+    },
+    {
+     "claim": "Key: nobody need be a slob; each is tidy where the mess is his alone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tragedy_of_the_commons",
+     "note": "The result comes from ordinary self-interest, 'independent of malice or ignorance among participants'."
+    },
+    {
+     "claim": "Wrong: 'Yes, since a cup or two from each would never fill it'",
+     "result": "ok",
+     "source": "worked out in Python and by reasoning",
+     "note": "A cup or two from each of six is 6 to 12 things, which can fill a sink, so it is wrong; but 'now and then a friend' does not say how many. The judge's 'two or three of them on most days' settles it and brings in no new fact."
+    },
+    {
+     "claim": "Wrong: none of them has the time; tidy people are tidy everywhere",
+     "result": "ok",
+     "source": "worked out in Python and by reasoning",
+     "note": "Both are ruled out by the six neat rooms and the full sink."
+    }
+   ]
+  },
+  "e02e631e05": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "One block in the middle of Kilgore, hardly bigger than an acre, had 24 wells of six owners",
+     "result": "ok",
+     "source": "https://atlas.thc.texas.gov/Details/5183010007",
+     "note": "1.195 acres, 24 wells on 10 lots, six operators; the marker reads 'owned by six different operators'. SAH Archipedia says 44 wells; the marker and the other sources say 24."
+    },
+    {
+     "claim": "By 1940",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kilgore,_Texas",
+     "note": "'24 producing wells crammed into one acre by 1940'. The first came in during June 1937."
+    },
+    {
+     "claim": "One well went down through the floor of a bank",
+     "result": "ok",
+     "source": "https://texastimetravel.com/directory/worlds-richest-acre-park-kilgore/",
+     "note": "The terrazzo floor of the Kilgore National Bank."
+    },
+    {
+     "claim": "By law the oil belonged to the man whose well brought it up, wherever it had lain; a well draws from under its neighbors' lots",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rule_of_capture",
+     "note": "Ownership 'even if it is drained from the subsurface of another's land'. The Texas courts upheld it: https://www.tsl.texas.gov/exhibits/railroad/oil/page5.html"
+    },
+    {
+     "claim": "Key: waiting would not pay, since the neighbors' wells would draw the oil off",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rule_of_capture",
+     "note": "Holds in 1940 too: the state's limits slowed each well and did not stop the draining."
+    },
+    {
+     "claim": "Wrong choices: his to keep; the neighbors would wait too; already paid for the wells",
+     "result": "ok",
+     "source": "worked out in Python and by reasoning",
+     "note": "The first is against the rule of capture. No owner could bind the others. Money already spent is the same either way."
+    },
+    {
+     "claim": "Context: in 1931 the price fell from about a dollar to about ten cents",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/East_Texas_Oil_Field",
+     "note": "From about $1 to 13 cents by July 1931; the Texas State Library says to 5 cents. 'About ten cents' is fair."
+    },
+    {
+     "claim": "Context: in time the state limited how much each well might pump",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/East_Texas_Oil_Field",
+     "note": "First order in April 1931, stricter quotas from 1932."
+    }
+   ]
+  },
+  "c1b7626be0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A New Zealand share is a lasting right to the same part of each year's catch, and may be sold; the government sets the total",
+     "result": "ok",
+     "source": "https://www.fao.org/4/y2498e/y2498e0e.htm",
+     "note": "'A perpetual right to a part of the fish harvest', a percentage of the total since 1990, freely transferable."
+    },
+    {
+     "claim": "Rock lobster on one coast (area CRA 4), 2007: 577 metric tons allowed, 340 taken by agreement",
+     "result": "ok",
+     "source": "https://fs.fish.govt.nz/Doc/22439/09-CRA_2010.pdf.ashx",
+     "note": "Read in the search extract, since the PDF would not open as text: the holders agreed to shelve catch 'to 340 t' in 2007-08 and to 250 t in 2008-09; the limit was 577 t until 2009."
+    },
+    {
+     "claim": "The lobsters were growing fewer",
+     "result": "ok",
+     "source": "https://m.scoop.co.nz/stories/PA0802/S00206.htm",
+     "note": "The minister's release of February 2008: numbers in CRA 4 'have declined'. It also calls the reduction voluntary."
+    },
+    {
+     "claim": "Key: a better price for his share if lobsters are many",
+     "result": "ok",
+     "source": "https://www.motu.nz/our-research/environment-and-resources/fisheries-management/fishing-quota-markets",
+     "note": "Share prices follow expected profit, and rose more where the catch had been cut most (the paper's abstract, https://dukespace.lib.duke.edu/items/25220253-c500-402a-b700-974208261206 , read in the search extract)."
+    },
+    {
+     "claim": "Wrong choices: nothing, since others catch them; for as long as he lives; the price he once paid",
+     "result": "ok",
+     "source": "worked out in Python and by reasoning",
+     "note": "He sells the right to part of what the others would catch; he keeps no part after the sale; share prices rise and fall."
+    },
+    {
+     "claim": "Context: Iceland shares out its cod catch in much the same way",
+     "result": "ok",
+     "source": "https://www.fao.org/4/y2498e/y2498e04.htm",
+     "note": "Shares are 'permanent, perfectly divisible and, with minor restrictions, transferable'; cod from 1984: https://grokipedia.com/page/Individual_fishing_quota"
+    }
+   ]
+  },
+  "f4960c64c1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Rule of 1517: no citizen could send more cows to the alp than he could feed during the winter; made by the villagers",
+     "result": "ok",
+     "source": "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt",
+     "note": "Ostrom, chapter 3, quoting Netting word for word. All citizens vote on the statutes."
+    },
+    {
+     "claim": "Still kept more than 450 years later",
+     "result": "ok",
+     "source": "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt",
+     "note": "Netting, who studied the village in the 1970s, 'reports to be still enforced'."
+    },
+    {
+     "claim": "Each family's winter hay comes from its own land",
+     "result": "ok",
+     "source": "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt",
+     "note": "Privately owned plots with 'hay for winter fodder'."
+    },
+    {
+     "claim": "'In summer the cows go up to the pasture, where the grass costs them nothing'",
+     "result": "error",
+     "source": "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt",
+     "note": "Not true of Törbel. Ostrom: 'Labor contributions or fees related to the use of the meadows usually are set in proportion to the number of cattle sent by each owner.' Each cow sent up cost its owner work or a fee. Fix, stem: 'In summer the cows go up to the pasture and eat grass that nobody had to sow or cut, but too many cows would ruin it.' Fix, context: 'fatten them on the shared grass' in place of 'on the free grass'. The key is not touched."
+    },
+    {
+     "claim": "Key: no one can bring in extra cows for the summer alone",
+     "result": "ok",
+     "source": "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt",
+     "note": "The number of cows is tied to each man's own hay."
+    },
+    {
+     "claim": "Wrong choices: winter rest for the grass; well-fed cows eat less; no more than the neighbor",
+     "result": "ok",
+     "source": "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt",
+     "note": "The grass rests under snow with or without the rule; nothing supports the second; the rule goes by each family's own hay and not by equal numbers."
+    },
+    {
+     "claim": "Context: an official could fine a man who broke it, and kept half of the fine",
+     "result": "ok",
+     "source": "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt",
+     "note": "The Gewalthaber levied the fines and kept one half."
+    }
+   ]
+  },
+  "50cfe02b8e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "About a hundred fishermen near the shore at Alanya; fights over places in the early 1970s; a rule of their own",
+     "result": "ok",
+     "source": "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt",
+     "note": "Ostrom, chapter 1, from Fikret Berkes: 'approximately 100 local fishers'; 'at times, violent conflict'."
+    },
+    {
+     "claim": "'Each September they draw lots for the places, and each day every boat moves on to the next one' (present tense)",
+     "result": "uncertain",
+     "source": "https://seslibrary.asu.edu/node/539",
+     "note": "The rule is right (one place east a day from September to January, then west). But every source rests on Berkes's fieldwork of 1976-78 and on what was written up to about 1986; none that I could open says that it is still done. Fix, past tense: 'Each September they drew lots for the places, and each day every boat moved on to the next one, so each man had his turn at the best. Nobody was paid to keep watch at sea. Elinor Ostrom, who studied how people share things, wrote in 1990 that few of them cheated.' Then 'Who would catch him at it?' and 'The man whose turn it was to fish there', with the other choices and the context to match."
+    },
+    {
+     "claim": "Nobody is paid to keep watch; Ostrom wrote that few cheat",
+     "result": "ok",
+     "source": "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt",
+     "note": "The fishermen do the watching and enforcing themselves; 'the few infractions that have occurred' were settled at the coffeehouse."
+    },
+    {
+     "claim": "Key: the man whose turn it is to fish there",
+     "result": "ok",
+     "source": "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt",
+     "note": "Cheating 'will be observed by the very fishers who have rights to be in the best spots'."
+    },
+    {
+     "claim": "Wrong: the mayor, who is given a copy of the list",
+     "result": "ok",
+     "source": "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt",
+     "note": "The list is left with the mayor and the local gendarme, but neither watches at sea."
+    },
+    {
+     "claim": "Wrong: the man of the day before; nobody",
+     "result": "ok",
+     "source": "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt",
+     "note": "The first has moved on to his next place; Ostrom says a cheat has little chance of going unseen."
+    },
+    {
+     "claim": "Context: Ostrom shared the 2009 Nobel Prize in economics",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elinor_Ostrom",
+     "note": "With Oliver Williamson, 'for her analysis of economic governance, especially the commons'. Watching by the users themselves is one of her principles, not the prize's words; the gloss is fair."
+    }
+   ]
+  },
+  "bcf0c21b7a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A female carries her eggs for months; Maine lets nobody keep her while she has them",
+     "result": "ok",
+     "source": "https://www.mlcalliance.org/post/protecting-female-lobsters-a-maine-tradition-for-generations",
+     "note": "First law 1872. Eggs are carried for 10 to 11 months: https://en.wikipedia.org/wiki/American_lobster"
+    },
+    {
+     "claim": "In the 1930s lobstermen began to notch egg-bearing females, which no law asked",
+     "result": "ok",
+     "source": "https://www.mlcalliance.org/post/protecting-female-lobsters-a-maine-tradition-for-generations",
+     "note": "'During this time the practice of voluntarily V-notching began to spread.' The state's own mark, from 1917, was a hole punched by wardens."
+    },
+    {
+     "claim": "The notch lasts for two years or more",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/American_lobster",
+     "note": "Two molts. Maine officials say two to three years."
+    },
+    {
+     "claim": "Key: to tell whoever caught her next to let her go too",
+     "result": "ok",
+     "source": "https://www.bostonglobe.com/business/2014/08/03/scientists-worry-lobster-conservation-faltering/dCmsGqQvSn6sVagsDJ9xKN/story.html",
+     "note": "The notch alerts other lobstermen that she is off limits (search extract)."
+    },
+    {
+     "claim": "Wrong choices: his mark of ownership; old enough to sell; how far she had gone",
+     "result": "ok",
+     "source": "https://www.mlcalliance.org/post/protecting-female-lobsters-a-maine-tradition-for-generations",
+     "note": "None was its purpose. A lobster belongs to the man who traps her, and the notch meant that she was not to be sold."
+    },
+    {
+     "claim": "Context: kept up for about seventy years before it became a rule for all",
+     "result": "ok",
+     "source": "https://www.mlcalliance.org/post/protecting-female-lobsters-a-maine-tradition-for-generations",
+     "note": "1930s to 2002. A Marine Patrol officer dates the start of the duty to 2003; 'about seventy' fits both."
+    },
+    {
+     "claim": "The judge's question: did the law already forbid keeping a notched female in the 1930s?",
+     "result": "ok",
+     "source": "https://newengland.com/yankee/history/high-water-marks/",
+     "note": "I could not confirm it, and the sources point the other way. Maine's 'V-notch law', which protected females marked by a cut in the tail, is dated 1948 (also https://lobsterfrommaine.com/?p=2508). Before that the law covered females that the state's wardens had marked with a punched hole (1917). So the draft's stem is right as it stands, and F21's 'which the law already protected' is not. The judge's 'nobody may keep a lobster that has one' must carry its date: '... before he let her go. It lasts for two years or more, and in 1948 a law said that nobody might keep a lobster that had one.' The cutting itself stayed a man's own choice until 2002."
+    }
+   ]
+  },
+  "499e8153d2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "J. Wright Mooar is said to have shot about 22,000 buffalo",
+     "result": "ok",
+     "source": "https://atlas.thc.texas.gov/Details/5415002520",
+     "note": "The state marker's figure; his own memoir says 20,000. 'Is said to have' covers it. He began in 1870."
+    },
+    {
+     "claim": "In 1877 he and his brother began to raise cattle on a ranch in Texas",
+     "result": "ok",
+     "source": "https://www.waymarking.com/waymarks/WMJE0G_Home_County_of_Famous_Frontiersman_J_Wright_Mooar",
+     "note": "Marker: 'Began ranching with his brother in 1877', Scurry County. Cattle: https://en.wikipedia.org/wiki/J._Wright_Mooar"
+    },
+    {
+     "claim": "Nobody owned the buffalo, and any hunter might shoot them",
+     "result": "ok",
+     "source": "https://fee.org/articles/the-bison-commons-was-not-a-tragedy-after-all/",
+     "note": "'Anyone could kill bison on the plains as rapidly as they wished.'"
+    },
+    {
+     "claim": "Key: it would have paid to spare his own cow, since someone else would soon get the buffalo",
+     "result": "ok",
+     "source": "worked out in Python and by reasoning",
+     "note": "Follows from the 'Suppose', which claims nothing of the real man. Hill (the FEE page) doubts that owners would have kept wild herds; the question does not say that they would."
+    },
+    {
+     "claim": "Wrong choices: both; the buffalo; neither",
+     "result": "ok",
+     "source": "worked out in Python and by reasoning",
+     "note": "He could not count on the buffalo's calf; what she cost him does not matter; the stem says that a cow with her calf is worth far more than a hide."
+    },
+    {
+     "claim": "Context: buffalo shot until about a thousand were left",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/17748/17748-h/17748-h.htm",
+     "note": "Hornaday's count for January 1, 1889: 1,091 living, wild and captive."
+    },
+    {
+     "claim": "Context: about 29 million cattle in 1867 and about 60 million in 1890",
+     "result": "ok",
+     "source": "https://www.farmprogress.com/beef/brief-history-cattle-cycles",
+     "note": "28.6 million and 60 million (search extract)."
+    },
+    {
+     "claim": "Context: ranchers sent cattle to be killed by the million",
+     "result": "ok",
+     "source": "https://collaborativehistory.gse.upenn.edu/node/813",
+     "note": "Chicago alone took in more than a million a year from 1876 to 1879 (search extract)."
+    }
+   ]
+  },
+  "65067e2492": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sidinda first got most of the money; poaching stopped within six months, said the man who ran the hunts; the herds grew",
+     "result": "ok",
+     "source": "https://docs.aiddata.org/ad4/pdfs/usaid-archive/txt/PDACT554.txt",
+     "note": "'According to the safari operator, poaching ceased within six months'; buffalo and sable 'increased steadily'. The summary says that the community stopped poaching once the benefits came, so the poachers were villagers."
+    },
+    {
+     "claim": "Villagers could not hunt by law; visitors paid to hunt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Communal_Areas_Management_Programme_for_Indigenous_Resources",
+     "note": "Hunting by visitors brought 89% of the income from 1989 to 2001; the money passed through the district councils."
+    },
+    {
+     "claim": "Places with few wild animals outvoted Sidinda, and the money was shared",
+     "result": "ok",
+     "source": "https://docs.aiddata.org/ad4/pdfs/usaid-archive/txt/PDACT554.txt",
+     "note": "'Outvoted by the non-producing wards'; spread over 'some twelve wards' in one place of the report and eight in another. The judge's 'spread thin over all of them' is also true."
+    },
+    {
+     "claim": "Key: poaching came back, since live buffalo now paid people little",
+     "result": "ok",
+     "source": "https://docs.aiddata.org/ad4/pdfs/usaid-archive/txt/PDACT554.txt",
+     "note": "'Benefits in Sidinda fell, and poaching again increased'; the people no longer had 'a significant conservation incentive'."
+    },
+    {
+     "claim": "Wrong choices: poaching stayed away (two reasons); others could now hunt there",
+     "result": "ok",
+     "source": "https://docs.aiddata.org/ad4/pdfs/usaid-archive/txt/PDACT554.txt",
+     "note": "Poaching resumed. The other wards got money and no leave to hunt."
+    },
+    {
+     "claim": "Context: the herds fell back to where they had begun, or lower",
+     "result": "ok",
+     "source": "https://docs.aiddata.org/ad4/pdfs/usaid-archive/txt/PDACT554.txt",
+     "note": "'Wildlife populations are now at or below their initial levels.'"
+    },
+    {
+     "claim": "Context: in the first ten years the elephants grew from about 4,000 to about 8,000",
+     "result": "ok",
+     "source": "https://docs.aiddata.org/ad4/pdfs/usaid-archive/txt/PDACT554.txt",
+     "note": "The summary says so, with 'appear to have increased'. Another page of the same report says 'from about 4,000 to as much as 10-12,000'. 'To 8,000 or more' would be true by both."
+    },
+    {
+     "claim": "Context: poachers have since killed many of them in some parts",
+     "result": "ok",
+     "source": "https://africanelephantdatabase.org/population_submissions/462",
+     "note": "The Sebungwe: about 3,400 in 2014, 76% fewer than in 2001 (search extract). Poaching blamed: https://savetheelephants.org/news/poachers-decimate-zim-elephants-zimbabwe"
+    }
+   ]
+  },
+  "df49d5d0d6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cod fished for about five hundred years; foreign ships took more than ever in the 1960s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Collapse_of_the_Atlantic_northwest_cod_fishery",
+     "note": "500 years; the peak was about 810,000 tons in 1968."
+    },
+    {
+     "claim": "In 1977 Canada drew its line at 200 miles and sent most foreign ships away",
+     "result": "ok",
+     "source": "https://publications.gc.ca/collections/Collection-R/LoPBdP/BP/bp313-e.htm",
+     "note": "January 1, 1977; since then 'mainly a Canadian endeavour'."
+    },
+    {
+     "claim": "The cod began to come back",
+     "result": "ok",
+     "source": "https://www.nafo.int/Portals/0/PDFs/sc/1999/scr99-028.pdf",
+     "note": "Search extract of the NAFO papers on this stock (which paper says it I could not tell): a partial recovery, to just over 1 million tons in the mid-1980s."
+    },
+    {
+     "claim": "A yearly limit on the whole catch; no fisherman or village owned any part of the cod",
+     "result": "ok",
+     "source": "https://publications.gc.ca/collections/Collection-R/LoPBdP/BP/bp313-e.htm",
+     "note": "135,000 tons in 1978, rising to 266,000 in 1984-88. Company shares for the offshore boats came only in 1982, so the line is true of the years just after 1977."
+    },
+    {
+     "claim": "Key: they bought more boats, and bigger ones",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Collapse_of_the_Atlantic_northwest_cod_fishery",
+     "note": "Loans and grants for vessels let fishermen get 'more powerful boats'. A trade paper of October 1978 has 100 new longliners planned, 20 already being built, and trawlers to go from 80 to over 100: https://magazines.marinelink.com/Magazines/MaritimeReporter/19781015/content/newfoundland-75billion-investment-210213 . F33 gives bp313-e for the inshore men's larger boats, but that line of the page is about the years before 1977; use these two instead."
+    },
+    {
+     "claim": "Wrong choices: left the cod alone; marked off the sea by village; went on with the same boats",
+     "result": "ok",
+     "source": "https://publications.gc.ca/collections/Collection-R/LoPBdP/BP/bp313-e.htm",
+     "note": "The Canadian catch grew from 36,000 tons (1974) to 214,000 (1983), with 'highly leveraged capital investment in both fishing vessels and processing plants'. No source tells of a division by village."
+    },
+    {
+     "claim": "Context: borrowed money; the count was wrong and the limit too high; stopped in July 1992; about 19,000 out of work",
+     "result": "ok",
+     "source": "https://publications.gc.ca/collections/Collection-R/LoPBdP/BP/bp313-e.htm",
+     "note": "'Highly leveraged'; the stock was later put at two-thirds of the 1987 estimate; July 2, 1992; 'some 19,000 fishermen and plant workers'."
+    },
+    {
+     "claim": "The judge's question: in the first years after 1977, did no boat have a set part of the limit?",
+     "result": "ok",
+     "source": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/143565.pdf",
+     "note": "Yes for the big offshore boats: company shares began in 1982, 'to avoid the \"rush\"' (search extract), so there was a rush before. But 'any Canadian boat might take what it could until the limit was reached' is too wide: a boat needed a license, and from 1978 the inshore boats had an allowance of their own, which I could not show ever stopped them. Safer: 'The government set a limit each year on the whole catch, but gave no boat a set part of it.' The key 'To take more before the others reached the limit' then stands."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The judge's two questions are answered in the last check of bcf0c21b7a (the notched lobster got the law's protection in 1948, not in the 1930s) and of df49d5d0d6 (no set shares for boats until 1982, but licenses and an inshore allowance). Both rewrites need the wording given there. Several sources were read only as search extracts, because the PDF or page would not open: New Zealand's 577 and 340 tons, the cattle counts, the Sebungwe elephants, Chicago's receipts, the cod's partial recovery and the start of company shares; each is marked. The sources give no years for Sidinda, and the stem rightly gives none."
+}

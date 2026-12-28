@@ -1,20 +1,29 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "9c3ef7980c: no scene reader has read this stem",
+  "33562befab: no scene reader has read this stem",
+  "f686692382: no scene reader has tried these choices: [\"In 1945 most of Korea's crops were grown in the South\"]",
+  "26ccc7142b: no scene reader has read this stem",
+  "7c2b137b9b: no scene reader has read this stem",
+  "7ddc0547d4: no scene reader has read this stem",
+  "fa7e9fbc54: no scene reader has read this stem",
+  "1d1d37d667: no scene reader has read this stem"
+ ],
  "questions": {
-  "5f24452b47": {
+  "9c3ef7980c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(105>70)"
+    "voice: too_long(106>70)"
    ],
    "flag": []
   },
-  "fc4e8aa16e": {
+  "33562befab": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(109>70)"
+    "voice: too_long(115>70)"
    ],
    "flag": []
   },
@@ -42,46 +51,46 @@
    ],
    "flag": []
   },
-  "63aea216ed": {
+  "26ccc7142b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(102>70)"
+    "voice: too_long(107>70)"
    ],
    "flag": []
   },
-  "1b660babfa": {
+  "7c2b137b9b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(110>70)"
+    "voice: too_long(111>70)"
    ],
    "flag": []
   },
-  "b4adb926d0": {
+  "7ddc0547d4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(97>70)"
+    "voice: too_long(100>70)"
    ],
    "flag": []
   },
-  "78caa40a7f": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(85>70)"
-   ],
-   "flag": []
-  },
-  "5cd85b0ba5": {
+  "fa7e9fbc54": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(96>70)"
    ],
    "flag": []
+  },
+  "1d1d37d667": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(107>70)"
+   ],
+   "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }
