@@ -1,4 +1,118 @@
 {
+ "349e2a73f3": {
+  "first": {
+   "question": "Christine de Pizan, who supported her children by her writing, took up the defence of women once more when a royal secretary praised a long poem in French. In an open letter she answered that it slandered women and used coarse words, and Jean Gerson, chancellor of the University of Paris, took her side. Which poem started the quarrel?",
+   "answer": "The Romance of the Rose",
+   "choices": [
+    "The Song of Roland",
+    "The Lamentations of Matheolus",
+    "The Romance of the Rose",
+    "Lancelot, the Knight of the Cart"
+   ],
+   "context": "The Romance of the Rose, a French dream poem begun about 1230 and finished by Jean de Meun, was perhaps the most read book in Europe, and the quarrel over it ran through letters in 1401 and 1402. Christine gathered the letters for Queen Isabeau, and four years later answered such writers at length in The Book of the City of Ladies, which opens with her reading another book that mocked women, the Lamentations of Matheolus. The Song of Roland is a war poem about the battle of Roncevaux, and Chrétien de Troyes's Lancelot a romance of a knight's love for Queen Guinevere."
+  },
+  "first_hash": "9faa243d75",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9faa243d75",
+    "was": {
+     "question": "Christine de Pizan, who supported her children by her writing, took up the defence of women once more when a royal secretary praised a long poem in French. In an open letter she answered that it slandered women and used coarse words, and Jean Gerson, chancellor of the University of Paris, took her side. Which poem started the quarrel?",
+     "answer": "The Romance of the Rose",
+     "choices": [
+      "The Song of Roland",
+      "The Lamentations of Matheolus",
+      "The Romance of the Rose",
+      "Lancelot, the Knight of the Cart"
+     ],
+     "context": "The Romance of the Rose, a French dream poem begun about 1230 and finished by Jean de Meun, was perhaps the most read book in Europe, and the quarrel over it ran through letters in 1401 and 1402. Christine gathered the letters for Queen Isabeau, and four years later answered such writers at length in The Book of the City of Ladies, which opens with her reading another book that mocked women, the Lamentations of Matheolus. The Song of Roland is a war poem about the battle of Roncevaux, and Chrétien de Troyes's Lancelot a romance of a knight's love for Queen Guinevere."
+    },
+    "why": "Placed her in Paris and said what sort of poem it was (a young man's dream of love), which shuts out Matheolus; cut 'once more', which pointed to a quarrel not told."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place her: a writer at Paris about 1400. Say what sort of poem it was, such as a dream of a lover seeking to win his lady, the most read poem in France. 'Once more' points to an earlier quarrel that is not told, and Matheolus, the book that slandered women in that one, fits the stem too."
+  },
+  "check": {
+   "of": "9078e1188638",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Roman_de_la_Rose",
+    "bankbuild/philosophy_refresh/units/women-of-medieval-learning/facts.md F21, F22, F46, F47, F55"
+   ]
+  }
+ },
+ "5347046f0b": {
+  "first": {
+   "question": "Heloise, once Peter Abelard's pupil and then his secret wife, later wrote to him of the ruin their love had brought on him: 'And, though exceedingly guilty, I am, as thou knowest, exceeding innocent.' Which idea let her call herself both?",
+   "answer": "A crime lies in the intention of the doer, not in the deed itself",
+   "choices": [
+    "No one does wrong knowingly, so all wrongdoing comes from ignorance",
+    "The stars fix every deed, so the blame lies in the heavens",
+    "A crime lies in the intention of the doer, not in the deed itself",
+    "All people inherit Adam's guilt, even those who did no wrong themselves"
+   ],
+   "context": "Her very next sentence reads: 'For it is not the deed but the intention that makes the crime.' Abelard later built his own Ethics on the same idea, that the intention behind an act decides its worth, while Socrates had held that no one does wrong knowingly and Augustine that all people inherit Adam's guilt."
+  },
+  "first_hash": "8284c9378f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8284c9378f",
+    "was": {
+     "question": "Heloise, once Peter Abelard's pupil and then his secret wife, later wrote to him of the ruin their love had brought on him: 'And, though exceedingly guilty, I am, as thou knowest, exceeding innocent.' Which idea let her call herself both?",
+     "answer": "A crime lies in the intention of the doer, not in the deed itself",
+     "choices": [
+      "No one does wrong knowingly, so all wrongdoing comes from ignorance",
+      "The stars fix every deed, so the blame lies in the heavens",
+      "A crime lies in the intention of the doer, not in the deed itself",
+      "All people inherit Adam's guilt, even those who did no wrong themselves"
+     ],
+     "context": "Her very next sentence reads: 'For it is not the deed but the intention that makes the crime.' Abelard later built his own Ethics on the same idea, that the intention behind an act decides its worth, while Socrates had held that no one does wrong knowingly and Augustine that all people inherit Adam's guilt."
+    },
+    "why": "The ruin, the time and what she had meant were missing: told them, tied the line to her own deed so that Adam's guilt no longer fits, and gave the rival idea (results) the place of Socrates's."
+   },
+   {
+    "round": "q16",
+    "from": "d2510110aa",
+    "was": {
+     "question": "Heloise was famous in Paris for her learning in the early 1100s. She and her teacher, the philosopher Peter Abelard, fell in love and married in secret. Her uncle came to think that Abelard had tricked the family, so he had Abelard attacked by night and maimed. Abelard became a monk, and at his wish Heloise became a nun. Years later, in a letter to him, she weighed her own part in that ruin. All she had ever wanted from him, she wrote, was himself. 'And, though exceedingly guilty, I am, as thou knowest, exceeding innocent.' Which idea let her call herself both?",
+     "answer": "A crime lies in the intention of the doer, not in the deed itself",
+     "choices": [
+      "A deed is right or wrong by what comes of it in the end",
+      "The stars fix every deed, so the blame lies in the heavens",
+      "A crime lies in the intention of the doer, not in the deed itself",
+      "All people inherit Adam's guilt, even those who did no wrong themselves"
+     ],
+     "context": "Her very next sentence reads, 'For it is not the deed but the intention that makes the crime.' She had done the thing that led to his ruin, and she had meant him no harm. Abelard later built his own Ethics on the same idea. Augustine had taught that all people inherit Adam's guilt, but Heloise was weighing a deed of her own. To judge a deed by what comes of it was the way of Jeremy Bentham, an English philosopher born more than six hundred years after her."
+    },
+    "why": "says what she was guilty of; house style; the old choice also fitted both words; the context follows the choice"
+   },
+   {
+    "round": "q17b",
+    "from": "5347046f0b",
+    "was": {
+     "question": "Heloise was famous in Paris for her learning in the early 1100s. She and her teacher, the philosopher Peter Abelard, fell in love and married in secret. Her uncle came to think that Abelard had tricked the family, so he had Abelard attacked by night and maimed. Abelard became a monk, and at his wish Heloise became a nun. Years later, in a letter to him, she weighed her own part in that ruin. It had come on him because of her. Yet all she had ever wanted from him, she wrote, was himself. \"And, though exceedingly guilty, I am, as thou knowest, exceeding innocent.\" Which idea let her call herself both?",
+     "answer": "A crime lies in the intention of the doer, not in the deed itself",
+     "choices": [
+      "A deed is right or wrong by what comes of it in the end",
+      "The stars fix every deed, so the blame lies in the heavens",
+      "A crime lies in the intention of the doer, not in the deed itself",
+      "The more a person knows, the more blame a wrong deed brings"
+     ],
+     "context": "Her very next sentence reads, 'For it is not the deed but the intention that makes the crime.' She had done the thing that led to his ruin, and she had meant him no harm. Abelard later built his own Ethics on the same idea. In the Gospel of Luke, Jesus says that the servant who knew what his master wanted will be punished more than the one who did not, but that would only make a learned woman guiltier. To judge a deed by what comes of it was the way of Jeremy Bentham, an English philosopher born more than six hundred years after her."
+    },
+    "why": "house style: double quotation marks"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what happened in France in the 1100s: her uncle's men attacked Abelard on account of the marriage and he ended as a monk; she had never wished him any harm. Say too that the idea was one that Abelard himself taught, for inherited guilt also makes a person guilty and innocent at once."
+  }
+ },
  "e46d5e37df": {
   "first": {
    "question": "Heloise, famous in Paris as a girl for her learning, became abbess of the Paraclete and led its nuns for more than thirty years. She went on studying there alongside her nuns. What piece of scholarship came out of that study?",
@@ -28,6 +142,22 @@
      "context": "Heloise sent Peter Abelard, her old teacher, forty-two questions on passages that she and her nuns had met in their reading of the Bible, now called the Problemata, and he wrote a solution to each. Setting the early Church teachers' sayings side by side was Abelard's own method in Sic et Non, gathering them by topic into settled teaching was Peter Lombard's in his Sentences, and reading scripture by the light of visions was Hildegard of Bingen's way."
     },
     "why": "Nothing said what they studied or where they stuck, and any work of scholarship could have come of it: told the forty-two questions and keyed the reason she gave for them (new key)."
+   },
+   {
+    "round": "q17b",
+    "from": "e46d5e37df",
+    "was": {
+     "question": "Heloise, famous in Paris as a girl for her learning, led a house of nuns in France in the 1100s. She and her nuns studied the Bible together every day, and passage after passage puzzled them. So she sent a list of forty-two questions to Peter Abelard, who had once been her teacher. It was Abelard who had told the nuns to study, and she asked him not to scorn the task of answering. What reason did she give him for wanting answers?",
+     "answer": "What readers do not understand, they come to love less",
+     "choices": [
+      "What is left unanswered teaches readers to think for themselves",
+      "What readers do not understand, they come to love less",
+      "What the page hides, God will show to readers in visions",
+      "What is hard in the Bible, the early Church teachers had settled"
+     ],
+     "context": "The nuns' work seemed to bear no fruit, Heloise told him, and so 'our ignorance of sacred learning makes us love it less.' Abelard wrote an answer to every question, and the list is now called the Problemata. To leave hard questions open, so that students would learn to reason, was Abelard's own way in his book Sic et Non. Peter Lombard gathered the early Church teachers' views into a textbook of settled teaching, and Hildegard of Bingen read the Bible by the light of visions."
+    },
+    "why": "house style: double quotation marks"
    }
   ],
   "first_reading": {
@@ -81,6 +211,22 @@
      "context": "For Hildegard viriditas, 'greenness', was the life God pours into plants, healthy bodies and faithful souls, and its loss was a drying up. A world soul turning the heavens was Plato's idea, a world that is itself God, whose fiery breath is its reason, the Stoics', and the soul as a body's form Aristotle's."
     },
     "why": "A rare word stood alone: told where she saw it at work (trees, a mending body, a soul that does good) and what happens when it is lost."
+   },
+   {
+    "round": "q17b",
+    "from": "acf94b7b03",
+    "was": {
+     "question": "Hildegard of Bingen was a German abbess, the head of a house of nuns, in the 1100s. She wrote about her visions, about plants and healing, and about the soul. One Latin word comes back again and again in her books: viriditas. By it trees put out leaves and fruit, and by it a sick body mends. A soul can have it too, she wrote, but a soul that gives up doing good begins to fade and dry up. What did she mean by viriditas?",
+     "answer": "A greening power from God that keeps all creation fresh and alive",
+     "choices": [
+      "A soul of the whole universe that turns the heavens in their circles",
+      "A greening power from God that keeps all creation fresh and alive",
+      "The fiery breath and reason of a world that is itself God",
+      "The form that makes each living body the kind of thing it is"
+     ],
+     "context": "The word means 'greenness'. For Hildegard it was the life that God pours into plants, healthy bodies and faithful souls, and its opposite was ariditas, dryness, which was her word for life turned away from God. A world soul turning the heavens was Plato's idea. A world that is itself God, with fiery breath for its reason, was the Stoics'. The soul as a body's form was Aristotle's."
+    },
+    "why": "house style: double quotation marks"
    }
   ],
   "first_reading": {
@@ -105,7 +251,7 @@
    ]
   }
  },
- "c7c56108c8": {
+ "d22a5782a2": {
   "first": {
    "question": "When the Emperor Frederick Barbarossa backed one rival pope after another against Pope Alexander III, a letter reached him in God's name: 'Listen, O King, if you wish to live! Otherwise my sword will pierce you!' Who wrote it?",
    "answer": "Hildegard of Bingen",
@@ -134,6 +280,22 @@
      "context": "Hildegard of Bingen wrote it, speaking as she often did in God's name, though the emperor had taken her convent under his protection in 1163. About 400 of her letters to popes, kings and abbots survive, and Bernard of Clairvaux, an earlier correspondent of hers, had died in 1153, before the quarrel of the popes began."
     },
     "why": "Gave the decade (after Bernard's death) and what the writer was known for, visions and advice."
+   },
+   {
+    "round": "q17b",
+    "from": "c7c56108c8",
+    "was": {
+     "question": "Frederick Barbarossa, the emperor who ruled Germany, helped to split the Church in the 1160s. He backed one rival pope after another against Pope Alexander III. Then a letter reached him that spoke in God's own voice: 'Listen, O King, if you wish to live! Otherwise my sword will pierce you!' The writer was famous for visions, and bishops and abbots wrote to ask the same person for advice. Who sent the emperor this warning?",
+     "answer": "Hildegard of Bingen",
+     "choices": [
+      "Bernard of Clairvaux",
+      "John of Salisbury",
+      "Hildegard of Bingen",
+      "Heloise d'Argenteuil"
+     ],
+     "context": "Hildegard of Bingen led a convent on the Rhine, and she wrote what she believed God had told her in her visions. The emperor had taken her convent under his protection in 1163, and she warned him all the same. About 400 of her letters to popes, kings and abbots survive. Bernard of Clairvaux had answered a letter of hers years before, but he died in 1153, before the quarrel of the popes began. John of Salisbury and Heloise were known for their learning, not for visions."
+    },
+    "why": "house style: double quotation marks"
    }
   ],
   "first_reading": {
@@ -158,7 +320,7 @@
    ]
   }
  },
- "62e6d5e57c": {
+ "e9631bb903": {
   "first": {
    "question": "One medieval writer wrote: 'if it were customary to send daughters to school like sons, and if they were then taught the natural sciences, they would learn as thoroughly and understand the subtleties of all the arts and sciences as well as sons.' Who wrote it?",
    "answer": "Christine de Pizan",
@@ -187,6 +349,22 @@
      "context": "Christine de Pizan gave the words to Lady Reason in The Book of the City of Ladies (1405). Her own father, astrologer to the king of France, delighted in her learning, while her mother wanted her kept at her spinning; Hildegard of Bingen had written books of nature and healing, but the call to school girls is Christine's."
     },
     "why": "Gave the land, the time, the quarrel and her own home; the two men, now ruled out by the scene, gave way to two learned women of other ages."
+   },
+   {
+    "round": "q17b",
+    "from": "62e6d5e57c",
+    "was": {
+     "question": "Learned men in France around 1400 wrote that a woman's mind could learn only a little, and some said that schooling was bad for girls. One writer in Paris had her own life to set against them. Her father, a scholar at the king's court, had been proud of her learning, though her mother had tried to keep her busy with spinning. About 1405 she answered in a book: 'if it were customary to send daughters to school like sons, and if they were then taught the natural sciences, they would learn as thoroughly and understand the subtleties of all the arts and sciences as well as sons.' (Subtleties are fine points.) Who was she?",
+     "answer": "Christine de Pizan",
+     "choices": [
+      "Hildegard of Bingen",
+      "Heloise d'Argenteuil",
+      "Marguerite of Navarre",
+      "Christine de Pizan"
+     ],
+     "context": "Christine de Pizan was born in Venice and grew up in Paris, where her father was the king's astrologer and physician. In The Book of the City of Ladies she asks whether God has ever wished to give women minds for the sciences, and this line is part of the answer. Heloise and Hildegard were learned women too, but they had lived in the 1100s. Marguerite of Navarre, a learned queen who had been taught six languages, was born in 1492."
+    },
+    "why": "house style: double quotation marks"
    }
   ],
   "first_reading": {
@@ -211,53 +389,7 @@
    ]
   }
  },
- "349e2a73f3": {
-  "first": {
-   "question": "Christine de Pizan, who supported her children by her writing, took up the defence of women once more when a royal secretary praised a long poem in French. In an open letter she answered that it slandered women and used coarse words, and Jean Gerson, chancellor of the University of Paris, took her side. Which poem started the quarrel?",
-   "answer": "The Romance of the Rose",
-   "choices": [
-    "The Song of Roland",
-    "The Lamentations of Matheolus",
-    "The Romance of the Rose",
-    "Lancelot, the Knight of the Cart"
-   ],
-   "context": "The Romance of the Rose, a French dream poem begun about 1230 and finished by Jean de Meun, was perhaps the most read book in Europe, and the quarrel over it ran through letters in 1401 and 1402. Christine gathered the letters for Queen Isabeau, and four years later answered such writers at length in The Book of the City of Ladies, which opens with her reading another book that mocked women, the Lamentations of Matheolus. The Song of Roland is a war poem about the battle of Roncevaux, and Chrétien de Troyes's Lancelot a romance of a knight's love for Queen Guinevere."
-  },
-  "first_hash": "9faa243d75",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "9faa243d75",
-    "was": {
-     "question": "Christine de Pizan, who supported her children by her writing, took up the defence of women once more when a royal secretary praised a long poem in French. In an open letter she answered that it slandered women and used coarse words, and Jean Gerson, chancellor of the University of Paris, took her side. Which poem started the quarrel?",
-     "answer": "The Romance of the Rose",
-     "choices": [
-      "The Song of Roland",
-      "The Lamentations of Matheolus",
-      "The Romance of the Rose",
-      "Lancelot, the Knight of the Cart"
-     ],
-     "context": "The Romance of the Rose, a French dream poem begun about 1230 and finished by Jean de Meun, was perhaps the most read book in Europe, and the quarrel over it ran through letters in 1401 and 1402. Christine gathered the letters for Queen Isabeau, and four years later answered such writers at length in The Book of the City of Ladies, which opens with her reading another book that mocked women, the Lamentations of Matheolus. The Song of Roland is a war poem about the battle of Roncevaux, and Chrétien de Troyes's Lancelot a romance of a knight's love for Queen Guinevere."
-    },
-    "why": "Placed her in Paris and said what sort of poem it was (a young man's dream of love), which shuts out Matheolus; cut 'once more', which pointed to a quarrel not told."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place her: a writer at Paris about 1400. Say what sort of poem it was, such as a dream of a lover seeking to win his lady, the most read poem in France. 'Once more' points to an earlier quarrel that is not told, and Matheolus, the book that slandered women in that one, fits the stem too."
-  },
-  "check": {
-   "of": "9078e1188638",
-   "round": "k4",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://grokipedia.com/page/Roman_de_la_Rose",
-    "bankbuild/philosophy_refresh/units/women-of-medieval-learning/facts.md F21, F22, F46, F47, F55"
-   ]
-  }
- },
- "975d9daec1": {
+ "f1c6edb520": {
   "first": {
    "question": "In the years of civil war, Christine de Pizan withdrew from Paris to the abbey at Poissy, where her daughter was a nun. In her last poem she wrote that she had 'wept for eleven years in a walled abbey' and would 'now, for the very first time, begin to laugh.' What news made her laugh?",
    "answer": "A peasant girl, Joan of Arc, had led France's army to victory",
@@ -286,6 +418,22 @@
      "context": "Christine finished her Ditié de Jehanne d'Arc on 31 July 1429, days after Joan brought Charles VII to be crowned at Reims, and praised her victories as a glory to all women. It was her last work."
     },
     "why": "Any good news fitted, and peace with Burgundy fitted best: told the news and keyed what it meant to her after a lifetime of defending women (new key)."
+   },
+   {
+    "round": "q17b",
+    "from": "975d9daec1",
+    "was": {
+     "question": "Christine de Pizan, a writer in Paris, had filled a whole book with the deeds of great women, to answer the men who ran women down. Then civil war drove her from the city, and for eleven years she lived in an abbey and wept. In the summer of 1429 the English still held Paris and much of France. Then news came that Joan of Arc, a girl from a peasant family, had beaten the English at Orléans and brought the French king to be crowned. Christine wrote that she would 'now, for the very first time, begin to laugh.' All who loved France were glad. What more did Christine see in the news?",
+     "answer": "A woman had done what thousands of men could not, an honor to all women",
+     "choices": [
+      "A woman had done what thousands of men could not, an honor to all women",
+      "She could go home that week to Paris, now free of the English",
+      "The king had won by his own courage, as a true king should",
+      "Even a victory brings more tears than joy, so no one should fight"
+     ],
+     "context": "'Oh! What honour for the female sex!' Christine wrote of Joan, who had done 'something that 5000 men could not have done.' She had gathered great women out of old books and legends, and now there was one alive in France. She finished the poem on July 31, 1429, two weeks after the crowning, and it was her last. Paris was still in English hands when she wrote."
+    },
+    "why": "\"women\" stands only in the key; house style: double quotation marks"
    }
   ],
   "first_reading": {
@@ -325,7 +473,7 @@
    ]
   }
  },
- "5004fe69d3": {
+ "2b2a69430f": {
   "first": {
    "question": "Christine de Pizan's Book of the City of Ladies opens with her reading a book that mocked women until, she wrote, 'I detested myself and the entire feminine sex, as though we were monstrosities in nature.' Then three crowned ladies appeared to help her build a walled city of famous women. Who were they?",
    "answer": "Reason, Rectitude and Justice",
@@ -354,6 +502,22 @@
      "context": "Lady Reason helped Christine dig the foundations and raise the walls, Rectitude built the houses and Justice the high roofs, each answering the slanders with the lives of real women. Faith, Hope and Charity are the theological virtues, Prudence, Fortitude and Temperance three of the cardinal virtues, and Reason, Nature and Genius speakers in the Romance of the Rose."
     },
     "why": "Placed her, said that the ladies were ideas in the shape of persons and what each one carried; Prudence, whose own sign is a mirror, gave way to the ladies of the schools."
+   },
+   {
+    "round": "q17b",
+    "from": "5004fe69d3",
+    "was": {
+     "question": "Christine de Pizan, a writer in Paris, opened a book of about 1405 with a scene in her own study. She was reading a man's book that mocked women, she wrote, until 'I detested myself and the entire feminine sex, as though we were monstrosities in nature.' Then three crowned ladies stood before her, each of them an idea in the shape of a person. They would help her build a walled city for the good women of all ages. The first held a mirror, to show people as they truly are. The second held a straight ruler, to divide right from wrong. The third held a golden measure, to give each person a fair share. Who were they?",
+     "answer": "Reason, Rectitude and Justice",
+     "choices": [
+      "Faith, Hope and Charity",
+      "Reason, Nature and Genius",
+      "Grammar, Logic and Rhetoric",
+      "Reason, Rectitude and Justice"
+     ],
+     "context": "Rectitude means uprightness, the habit of doing right. In The Book of the City of Ladies, Reason helped Christine dig the foundations and raise the walls, Rectitude built the houses and Justice the high roofs, and each answered the slanders with the lives of real women. Faith, Hope and Charity are the three virtues that Saint Paul named together. Grammar, Logic and Rhetoric, the first subjects of the schools, were pictured as ladies in an old Roman book, and Reason, Nature and Genius speak in the Romance of the Rose."
+    },
+    "why": "house style: double quotation marks"
    }
   ],
   "first_reading": {
@@ -376,58 +540,6 @@
      "house style: double quotation marks"
     ]
    ]
-  }
- },
- "5347046f0b": {
-  "first": {
-   "question": "Heloise, once Peter Abelard's pupil and then his secret wife, later wrote to him of the ruin their love had brought on him: 'And, though exceedingly guilty, I am, as thou knowest, exceeding innocent.' Which idea let her call herself both?",
-   "answer": "A crime lies in the intention of the doer, not in the deed itself",
-   "choices": [
-    "No one does wrong knowingly, so all wrongdoing comes from ignorance",
-    "The stars fix every deed, so the blame lies in the heavens",
-    "A crime lies in the intention of the doer, not in the deed itself",
-    "All people inherit Adam's guilt, even those who did no wrong themselves"
-   ],
-   "context": "Her very next sentence reads: 'For it is not the deed but the intention that makes the crime.' Abelard later built his own Ethics on the same idea, that the intention behind an act decides its worth, while Socrates had held that no one does wrong knowingly and Augustine that all people inherit Adam's guilt."
-  },
-  "first_hash": "8284c9378f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "8284c9378f",
-    "was": {
-     "question": "Heloise, once Peter Abelard's pupil and then his secret wife, later wrote to him of the ruin their love had brought on him: 'And, though exceedingly guilty, I am, as thou knowest, exceeding innocent.' Which idea let her call herself both?",
-     "answer": "A crime lies in the intention of the doer, not in the deed itself",
-     "choices": [
-      "No one does wrong knowingly, so all wrongdoing comes from ignorance",
-      "The stars fix every deed, so the blame lies in the heavens",
-      "A crime lies in the intention of the doer, not in the deed itself",
-      "All people inherit Adam's guilt, even those who did no wrong themselves"
-     ],
-     "context": "Her very next sentence reads: 'For it is not the deed but the intention that makes the crime.' Abelard later built his own Ethics on the same idea, that the intention behind an act decides its worth, while Socrates had held that no one does wrong knowingly and Augustine that all people inherit Adam's guilt."
-    },
-    "why": "The ruin, the time and what she had meant were missing: told them, tied the line to her own deed so that Adam's guilt no longer fits, and gave the rival idea (results) the place of Socrates's."
-   },
-   {
-    "round": "q16",
-    "from": "d2510110aa",
-    "was": {
-     "question": "Heloise was famous in Paris for her learning in the early 1100s. She and her teacher, the philosopher Peter Abelard, fell in love and married in secret. Her uncle came to think that Abelard had tricked the family, so he had Abelard attacked by night and maimed. Abelard became a monk, and at his wish Heloise became a nun. Years later, in a letter to him, she weighed her own part in that ruin. All she had ever wanted from him, she wrote, was himself. 'And, though exceedingly guilty, I am, as thou knowest, exceeding innocent.' Which idea let her call herself both?",
-     "answer": "A crime lies in the intention of the doer, not in the deed itself",
-     "choices": [
-      "A deed is right or wrong by what comes of it in the end",
-      "The stars fix every deed, so the blame lies in the heavens",
-      "A crime lies in the intention of the doer, not in the deed itself",
-      "All people inherit Adam's guilt, even those who did no wrong themselves"
-     ],
-     "context": "Her very next sentence reads, 'For it is not the deed but the intention that makes the crime.' She had done the thing that led to his ruin, and she had meant him no harm. Abelard later built his own Ethics on the same idea. Augustine had taught that all people inherit Adam's guilt, but Heloise was weighing a deed of her own. To judge a deed by what comes of it was the way of Jeremy Bentham, an English philosopher born more than six hundred years after her."
-    },
-    "why": "says what she was guilty of; house style; the old choice also fitted both words; the context follows the choice"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what happened in France in the 1100s: her uncle's men attacked Abelard on account of the marriage and he ended as a monk; she had never wished him any harm. Say too that the idea was one that Abelard himself taught, for inherited guilt also makes a person guilty and innocent at once."
   }
  }
 }

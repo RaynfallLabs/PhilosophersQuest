@@ -49,6 +49,7 @@ Write the file your brief names:
 the question, one choice or the context, copied to the letter (for a choice, give the whole choice). Give the smallest piece
 that does it. For the unit's card, write `card: ` before the old words. Read the question again with your fixes in it: does a
 new word echo the key, is a "One" or a "he" left pointing at the wrong thing, does the context still fit the choices?
+Leave single and double quotation marks as they are: a tool (`quotes`) sets them for the whole bank at the end.
 Leave `note` and `fix` out where there is nothing to correct; a note that only says "this is right" helps no one.
 Every question in the packet, by the hash the packet gives.
 
