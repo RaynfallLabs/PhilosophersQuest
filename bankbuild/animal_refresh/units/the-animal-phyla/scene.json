@@ -22,5 +22,26 @@
   "verdict": "gap",
   "needs": "Tell the reasoning and ask for the verdict: the single-celled relatives have the old groupings; sponges and all other animals share the same fused and mixed ones; comb jellies still have the old ones. Which branch split off first? As it is, the answer and its mirror image, sponges kept what comb jellies mixed, fit the stem equally.",
   "batch": "s1_b01"
+ },
+ "cb5a7fda6e": {
+  "retell": "An earthworm is built of three layers of cells. I am asked how many build a jellyfish, whose bell is mostly jelly.",
+  "guessed": [
+   "Whether the jelly counts as a layer of cells"
+  ],
+  "could_be": [
+   "Two",
+   "One",
+   "Three"
+  ],
+  "fits": {
+   "Two, with the jelly lying between them": "could be; taught in biology",
+   "Three, with the jelly as the middle one": "could be, unless the stem says that the jelly is not made of cells",
+   "Three, with a thin middle one in the jelly": "no, for one who knows jellyfish have two",
+   "One, wrapped round a ball of jelly": "no, because an animal needs an outside and a gut lining"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Say that the jelly has hardly any living cells in it, and what the layers do: 'one forms its skin, one lines its gut, and in a worm the third makes muscle and blood vessels, which a jellyfish does not have.' As told, the jelly could be counted as the middle layer.",
+  "batch": "s1_b03"
  }
 }

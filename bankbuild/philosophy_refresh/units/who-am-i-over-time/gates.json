@@ -1,22 +1,10 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE 32f8eb3bfc: no scene reader has read this stem",
-  "SCENE 32f8eb3bfc: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 1225acc5e5: no scene reader has read this stem",
-  "SCENE 1225acc5e5: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE a0338106bf: no scene reader has read this stem",
-  "SCENE a0338106bf: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 2fd06ecafc: no scene reader has read this stem",
-  "SCENE 2fd06ecafc: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE c1ee052d09: no scene reader has read this stem",
-  "SCENE c1ee052d09: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE e916020cbd: no scene reader has read this stem",
-  "SCENE e916020cbd: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE ad819711f9: no scene reader has read this stem",
-  "SCENE ad819711f9: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 07eb19ddec: no scene reader has read this stem",
-  "SCENE 07eb19ddec: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+  "SCENE 167403355d: no scene reader has read this stem",
+  "SCENE 167403355d: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 33b935bd73: no scene reader has read this stem",
+  "SCENE 33b935bd73: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
  ],
  "questions": {
   "32f8eb3bfc": {
@@ -43,7 +31,7 @@
    ],
    "flag": []
   },
-  "2fd06ecafc": {
+  "167403355d": {
    "fail": [],
    "warn": [],
    "info": [
@@ -51,12 +39,12 @@
    ],
    "flag": []
   },
-  "c1ee052d09": {
+  "33b935bd73": {
    "fail": [],
    "warn": [],
    "info": [
     "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
-    "voice: too_long(115>85)"
+    "voice: too_long(128>85)"
    ],
    "flag": []
   },
@@ -91,5 +79,5 @@
    "flag": []
   }
  },
- "n_fail": 16
+ "n_fail": 4
 }

@@ -1,18 +1,10 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE 0f784d4199: no scene reader has read this stem",
-  "SCENE 0f784d4199: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 2dd425801a: no scene reader has read this stem",
-  "SCENE 2dd425801a: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 9b77c7f78c: no scene reader has read this stem",
-  "SCENE 9b77c7f78c: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE eee5e52cb2: no scene reader has read this stem",
-  "SCENE eee5e52cb2: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE c16cd7176b: no scene reader has read this stem",
-  "SCENE c16cd7176b: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 0b7636d032: no scene reader has read this stem",
-  "SCENE 0b7636d032: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+  "SCENE 8ea74eba05: no scene reader has read this stem",
+  "SCENE 8ea74eba05: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 1865f283e6: no scene reader has read this stem",
+  "SCENE 1865f283e6: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
  ],
  "questions": {
   "8c81919999": {
@@ -51,11 +43,11 @@
    "info": [],
    "flag": []
   },
-  "eee5e52cb2": {
+  "8ea74eba05": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(75>60)"
+    "voice: too_long(72>60)"
    ],
    "flag": []
   },
@@ -73,11 +65,11 @@
    "info": [],
    "flag": []
   },
-  "c16cd7176b": {
+  "1865f283e6": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(61>60)"
+    "voice: too_long(64>60)"
    ],
    "flag": []
   },
@@ -90,5 +82,5 @@
    "flag": []
   }
  },
- "n_fail": 12
+ "n_fail": 4
 }

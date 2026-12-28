@@ -1,12 +1,15 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 5892411efe: no scene reader has read this stem",
+  "SCENE 5892411efe: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
-  "87cba61af4": {
+  "5892411efe": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(82>70)"
+    "voice: too_long(114>85)"
    ],
    "flag": []
   },
@@ -63,18 +66,21 @@
    "info": [],
    "flag": []
   },
-  "45cc6ac3de": {
+  "15f52d6bfc": {
    "fail": [],
    "warn": [],
    "info": [
-    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)"
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
+    "voice: too_long(120>85)"
    ],
    "flag": []
   },
-  "57c172b628": {
+  "4f8c907b7f": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(101>85)"
+   ],
    "flag": []
   },
   "3bc93a55ac": {
@@ -86,5 +92,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 2
 }

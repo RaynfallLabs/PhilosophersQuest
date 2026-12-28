@@ -1,20 +1,12 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE 663df8dc81: no scene reader has read this stem",
-  "SCENE 663df8dc81: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
   "SCENE 65ae659388: no scene reader has read this stem",
   "SCENE 65ae659388: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 352fc5c6fa: no scene reader has read this stem",
-  "SCENE 352fc5c6fa: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 6d3cdc9308: no scene reader has read this stem",
-  "SCENE 6d3cdc9308: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE e9582b6bc7: no scene reader has read this stem",
-  "SCENE e9582b6bc7: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 9946e3570b: no scene reader has read this stem",
+  "SCENE 9946e3570b: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
   "SCENE 23a12e1696: no scene reader has read this stem",
-  "SCENE 23a12e1696: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE cff208c771: no scene reader has read this stem",
-  "SCENE cff208c771: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+  "SCENE 23a12e1696: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
  ],
  "questions": {
   "663df8dc81": {
@@ -58,11 +50,11 @@
    ],
    "flag": []
   },
-  "e9582b6bc7": {
+  "9946e3570b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(116>85)"
+    "voice: too_long(134>85)"
    ],
    "flag": []
   },
@@ -97,5 +89,5 @@
    "flag": []
   }
  },
- "n_fail": 14
+ "n_fail": 6
 }

@@ -21,5 +21,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b01"
+ },
+ "37ba94b82c": {
+  "retell": "A cheetah is sprinting, and I am asked its top speed.",
+  "guessed": [
+   "Miles or kilometres an hour"
+  ],
+  "could_be": [
+   "About 60 to 70 miles an hour",
+   "About 45 miles an hour",
+   "About 100 miles an hour"
+  ],
+  "fits": {
+   "As fast as a racing car on a track": "no, because that is some 200 miles an hour",
+   "As fast as a high-speed train": "no, because that is well over 150 miles an hour",
+   "As fast as a car on a highway": "could be; 60 to 70 miles an hour",
+   "As fast as a car on a town street": "no, because other animals, such as horses, run that fast or faster"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
+ },
+ "f8183b048c": {
+  "retell": "One living bird lays the biggest egg, about 1.4 kilograms. I am asked which.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "The ostrich"
+  ],
+  "fits": {
+   "The cassowary": "no, because it is smaller than an ostrich",
+   "The ostrich": "could be; the largest living bird",
+   "The emperor penguin": "no, because it is far smaller",
+   "The emu": "no, because it is smaller than an ostrich"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
  }
 }
