@@ -1,0 +1,548 @@
+{
+ "unit": "new-things-push-out-old",
+ "questions": {
+  "cabd4f25d2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Schumpeter, an economist from Austria, taught at Harvard",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Joseph_Schumpeter",
+     "note": "Born in Triesch, Moravia (Austria-Hungary, now Czech); 'Austrian-born'; Harvard 1932 to 1950."
+    },
+    {
+     "claim": "Wrote in 1942 that new goods and new ways of making and carrying things keep free enterprise moving, not price rivalry in the same goods",
+     "result": "ok",
+     "source": "https://richard-langlois.uconn.edu/home/teaching/creative-destruction",
+     "note": "'the new consumers' goods ...'; 'it is not that kind of competition which counts' but 'the competition from the new commodity, the new technology'."
+    },
+    {
+     "claim": "He called this creative destruction",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Creative_destruction",
+     "note": "True as worded. The stem does not say that he was the first: Werner Sombart had the idea in 1913 (Grokipedia, Wikipedia)."
+    },
+    {
+     "claim": "Quotation 'the essential fact about capitalism'",
+     "result": "ok",
+     "source": "https://richard-langlois.uconn.edu/home/teaching/creative-destruction",
+     "note": "'This process of Creative Destruction is the essential fact about capitalism.'"
+    },
+    {
+     "claim": "Key: families buy refrigerators, and the ice seller closes",
+     "result": "ok",
+     "source": "https://richard-langlois.uconn.edu/home/teaching/creative-destruction",
+     "note": "A new consumers' good ends an old trade."
+    },
+    {
+     "claim": "Wrong: the fire / the shoe shop's price war / the mine that runs out",
+     "result": "ok",
+     "source": "https://richard-langlois.uconn.edu/home/teaching/creative-destruction",
+     "note": "No new good or method ends the old in any of them; the price war is the very rivalry that he sets aside."
+    }
+   ]
+  },
+  "61b07af0d4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "About 22,000 Americans played in movie theaters in 1926",
+     "result": "ok",
+     "source": "https://www.local802afm.org/allegro/articles/music-history-musicians-vs-the-talkies/",
+     "note": "'By 1926, around 22,000 musicians were working in movie theatre pits nationally'."
+    },
+    {
+     "claim": "Within a few years most of them had lost the work",
+     "result": "ok",
+     "source": "https://www.local802afm.org/allegro/articles/music-history-musicians-vs-the-talkies/",
+     "note": "'Within two years, most of the movie musicians became unemployed.' Counts differ (10,000 to 35,000 in Time; 22,000 by the union); the stem gives none."
+    },
+    {
+     "claim": "Their union paid for ads all over the country; an iron man, a harp and an angel who cries",
+     "result": "ok",
+     "source": "https://www.local802afm.org/allegro/articles/music-history-musicians-vs-the-talkies/",
+     "note": "'an iron man ripping out the strings of a harp while a dog howls and an angel cries'; paid for by a 2 percent tax on the members."
+    },
+    {
+     "claim": "50 million tickets a week in 1926, 90 million in 1930",
+     "result": "ok",
+     "source": "https://www.local802afm.org/allegro/articles/music-history-musicians-vs-the-talkies/",
+     "note": "'from 50 million a week in 1926 to 90 million a week in 1930' (attendance)."
+    },
+    {
+     "claim": "People heard 'hardly anything about a gain to the moviegoers'",
+     "result": "error",
+     "source": "https://encyclopedia.com/arts/culture-magazines/enticing-audience-warner-bros-and-vitaphone",
+     "note": "The case does not show this, and the fact sheet has no source for it. The film companies advertised the gain loudly. Warner's trailers of 1928 promised a 'symphony Orchestra of seventy-five pieces' and 'the living voices' of the stars, and a Tacoma theater's ad for The Jazz Singer said 'You'll see and hear him on Vitaphone as you've never seen or heard before' (https://en.wikipedia.org/wiki/Sound_film). Fix, with the same key and choices: 'Why did the musicians spend so much to stop the change, while the moviegoers only bought their tickets?' The context's general lines on who tells everyone may stay."
+    },
+    {
+     "claim": "Key: each musician lost a great deal, each moviegoer gained a little",
+     "result": "ok",
+     "source": "https://time.com/archive/6861263/music-musicians-plight/",
+     "note": "Time: to patrons the talkies are 'only a new form of amusement'; to the musicians' union a great hardship. True as a claim about size; only the question asked of it is wrong."
+    },
+    {
+     "claim": "Wrong: years later / no real gain / gained nothing",
+     "result": "ok",
+     "source": "https://www.local802afm.org/allegro/articles/music-history-musicians-vs-the-talkies/",
+     "note": "False: attendance rose in the same years, and people went on paying to come."
+    }
+   ]
+  },
+  "af86f80fff": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Mary Smith, East London, sixpence a week, dried peas, hundreds each morning",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mary_Smith_(knocker_upper)",
+     "note": "A headline of 1934 has her rousing 600 people each morning."
+    },
+    {
+     "claim": "Did not move on until a man showed that he was up; a late worker could be fined",
+     "result": "ok",
+     "source": "https://jvc.oup.com/2020/06/12/waking-up-industrial-britain/",
+     "note": "She 'wouldn't leave the door or window of her clients until she received confirmation that they were awake.'"
+    },
+    {
+     "claim": "Early 1900s to 1934",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mary_Smith_(knocker_upper)",
+     "note": "'1900s-1934'; retired in 1934, aged 69."
+    },
+    {
+     "claim": "In the early 1900s an alarm clock cost him several days' pay",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Knocker-up",
+     "note": "Only Grokipedia says it ('the equivalent of several days' wages for many workers'), and it names no price. Wikipedia says only 'neither cheap nor reliable'. No British price of those years could be found. Fix: 'an alarm clock cost him a good deal'."
+    },
+    {
+     "claim": "He could shut it off and go back to sleep",
+     "result": "ok",
+     "source": "https://jvc.oup.com/2020/06/12/waking-up-industrial-britain/",
+     "note": "Mrs. Waters of Leeds: 'easy to turn off an alarm clock and go back to sleep'."
+    },
+    {
+     "claim": "Then clocks grew cheap, and people in the trade lost customers",
+     "result": "ok",
+     "source": "https://daily.jstor.org/who-and-what-was-a-knocker-upper",
+     "note": "The Guardian, 1914: 'the cheap American clock ... killing the industry' in London; 'Alarm clocks put most of the knocker-ups out of business.'"
+    },
+    {
+     "claim": "Key: worth less to the workers, though done as well as ever",
+     "result": "ok",
+     "source": "https://jvc.oup.com/2020/06/12/waking-up-industrial-britain/",
+     "note": "Nothing read says that her work grew worse; the cheap clock took the customers."
+    },
+    {
+     "claim": "Wrong: not done so well / could no longer pay / others did it better",
+     "result": "ok",
+     "source": "https://daily.jstor.org/who-and-what-was-a-knocker-upper",
+     "note": "The clock is the only cause that any page names."
+    }
+   ]
+  },
+  "a255157188": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Operator: one of the most common jobs for young American women",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:nbr:nberwo:28061",
+     "note": "'among the most common jobs for American women'."
+    },
+    {
+     "claim": "Between 1920 and 1940 the telephone company put in machines, city after city",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:nbr:nberwo:28061",
+     "note": "AT&T, in over half of the network."
+    },
+    {
+     "claim": "'Most of the young operators in such a city lost their jobs at once'",
+     "result": "error",
+     "source": "https://fraser.stlouisfed.org/title/change-manual-dial-operation-telephone-industry-6601/fulltext",
+     "note": "Not so. What fell at once by 50 to 80 percent is the NUMBER of women of 16 to 25 working as operators in the city (Conversable Economist, on the paper), and that counts girls who were never taken on as well as those let go. The Women's Bureau followed a New England city that went over to dialing in 1930: of 534 operators 260 were kept, 131 moved to other offices, 27 resigned and 116 were laid off, and only 4 of those were regular workers, the rest temporary or occasional. In its second city all 61 laid off were temporary. Its later bulletin says 'few if any large layoffs' (https://fraser.stlouisfed.org/title/women-telephone-workers-changing-technology-5551/fulltext). Fix: 'In such a city more than half of these jobs for young women were soon gone.' The closing note leans on the old sentence for the key and must change with it."
+    },
+    {
+     "claim": "Offices were hiring typists and restaurants waitresses",
+     "result": "ok",
+     "source": "https://conversableeconomist.com/2024/08/19/telephone-operators-the-elimination-of-a-job/",
+     "note": "'typists and secretaries', 'food service workers'."
+    },
+    {
+     "claim": "Two economists compared these cities with cities not yet changed",
+     "result": "ok",
+     "source": "https://conversableeconomist.com/2024/08/19/telephone-operators-the-elimination-of-a-job/",
+     "note": "Feigenbaum and Gross 'compare the labor market in cities that switched sooner, later, and not at all'."
+    },
+    {
+     "claim": "Key, first half: ten years on the operators did worse",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:oup:qjecon:v:139:y:2024:i:3:p:1879-1939.",
+     "note": "'a decade later more likely to be in lower-paying occupations or no longer working'. Holds without mass dismissal."
+    },
+    {
+     "claim": "Key, second half: the girls who came later found work as often",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:oup:qjecon:v:139:y:2024:i:3:p:1879-1939.",
+     "note": "'it did not reduce future cohorts' overall employment'."
+    },
+    {
+     "claim": "Wrong: the other three pairings",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:oup:qjecon:v:139:y:2024:i:3:p:1879-1939.",
+     "note": "Each contradicts one or both of the findings."
+    },
+    {
+     "claim": "Context: 'less often at work ... more often in jobs that paid less'; the girls went to offices and restaurants",
+     "result": "ok",
+     "source": "https://conversableeconomist.com/2024/08/19/telephone-operators-the-elimination-of-a-job/",
+     "note": "True beside like women in cities without the change, which is what the stem compares."
+    }
+   ]
+  },
+  "7b426d8459": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Sasson, a Kodak engineer, built a camera with no film in 1975, as big as a toaster",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Steven_Sasson",
+     "note": "'roughly the size of a toaster'."
+    },
+    {
+     "claim": "'it showed small gray pictures on a television set'",
+     "result": "uncertain",
+     "source": "https://laughingsquid.com/the-first-digital-camera-1975/",
+     "note": "Black and white, yes. 'Small' has no source: the player spread the 100 lines to 400 and sent an ordinary signal to the set. Fix: 'it showed rough black-and-white pictures on a television set'."
+    },
+    {
+     "claim": "About three quarters of Kodak's profit came from film and photo paper",
+     "result": "ok",
+     "source": "https://fortune.com/article/embattled-kodak-enters-the-electronic-age-fortune-1983",
+     "note": "Color film and paper 'historically accounted for 75% of the company's profits' (1983)."
+    },
+    {
+     "claim": "By 1989 he and a partner had built one good enough to sell; he was told that Kodak could sell it but would not, for the sake of film",
+     "result": "ok",
+     "source": "https://finance.yahoo.com/news/man-invented-digital-camera-1975-210632789.html",
+     "note": "With Robert Hills; 'Sasson was told they \"could\" sell the camera, but that they wouldn't, for fear it would cannibalize film sales.'"
+    },
+    {
+     "claim": "Key: companies that made no film would sell such cameras",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kodak",
+     "note": "'digital cameras from competitors like Canon and Sony eroded Kodak's share'."
+    },
+    {
+     "claim": "Wrong: more from cameras / buyers would stay with film / fewer pictures",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Steven_Sasson",
+     "note": "Film demand fell 60 percent from 2000 to 2006, and film, not cameras, had been the profit."
+    },
+    {
+     "claim": "Context: 'Kodak sold them too in the end, but by then its film was less and less wanted'",
+     "result": "error",
+     "source": "https://www.cambridge.org/core/product/BE8CCCEC173E0D91B1E7F0BBE2BF2744/core-reader",
+     "note": "The order is wrong. Kodak sold a digital camera in 1991 (the DCS, 'the first commercially available' of its kind, for professionals), made Apple's QuickTake in 1994 and sold its own DC40 to families in 1995 (Grokipedia), while film was still near its height; its sales 'started to decline in 2001'. Fix: 'Kodak sold some too, from 1991 on, but film still brought in most of its profit. When people stopped buying film it had nothing as good to take its place, and in 2012 it went bankrupt.'"
+    },
+    {
+     "claim": "Context: bankrupt in 2012",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kodak",
+     "note": "January 19, 2012."
+    }
+   ]
+  },
+  "21874c9359": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Keynes, 1930: machines do away with work faster than people find 'new uses for labor'",
+     "result": "ok",
+     "source": "https://www.marxists.org/reference/subject/economics/keynes/1930/our-grandchildren.htm",
+     "note": "'outrunning the pace at which we can find new uses for labour'. The spelling is made American."
+    },
+    {
+     "claim": "In a hundred years about fifteen hours of work a week each",
+     "result": "ok",
+     "source": "https://www.marxists.org/reference/subject/economics/keynes/1930/our-grandchildren.htm",
+     "note": "'Three-hour shifts or a fifteen-hour week'; the essay looks 'a hundred years' ahead."
+    },
+    {
+     "claim": "'Others have warned of the same thing since then'",
+     "result": "uncertain",
+     "source": "https://www.marxists.org/reference/subject/economics/keynes/1930/our-grandchildren.htm",
+     "note": "This makes Keynes's line a warning. His next sentence is 'But this is only a temporary phase of maladjustment', and he looked forward to the short week. Fix: 'Others have said since then that work will run out.'"
+    },
+    {
+     "claim": "A full week was about forty hours in both years",
+     "result": "ok",
+     "source": "https://www.bls.gov/cps/data/aa2023/cpsaat21.htm",
+     "note": "41.9 hours for full-time workers outside farming in 2023; the week 'stabilized around forty hours' after the war (https://eh.net/encyclopedia/hours-of-work-in-u-s-history/)."
+    },
+    {
+     "claim": "More than twice as many people of sixteen and older in 2023",
+     "result": "ok",
+     "source": "https://www.bls.gov/cps/cpsaat01.htm",
+     "note": "117.2 million and 266.9 million (civilians outside institutions), 2.28 times."
+    },
+    {
+     "claim": "Key: a larger share had jobs in 2023; context: about 56 and about 60 of every 100",
+     "result": "ok",
+     "source": "https://www.bls.gov/cps/cpsaat01.htm",
+     "note": "56.1 and 60.3 percent."
+    },
+    {
+     "claim": "Other choice: tens of millions more had jobs (true, but not the best)",
+     "result": "ok",
+     "source": "https://www.bls.gov/cps/cpsaat01.htm",
+     "note": "65.8 million and 161.0 million, 95 million more."
+    },
+    {
+     "claim": "Other choice: factories turned out about four times as much (true, but not the best)",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/IPMANSICS.txt",
+     "note": "Worked out from the monthly figures: 4.4 times. 'More than four times' would be closer."
+    },
+    {
+     "claim": "Other choice: many had jobs that no one had in 1960 (true, but not the best)",
+     "result": "ok",
+     "source": "https://www.bls.gov/cps/cpsaat01.htm",
+     "note": "Plain sense (web and phone app work); it says nothing of the jobs that ended."
+    }
+   ]
+  },
+  "95ef5d501b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cash machines spread from the 1970s on",
+     "result": "ok",
+     "source": "https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm",
+     "note": "'first installed ... in the 1970s'; the very first was in 1969."
+    },
+    {
+     "claim": "About 20 tellers to an average city branch in 1988, about 13 in 2004",
+     "result": "ok",
+     "source": "https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm",
+     "note": "'fell from 20 to 13' 'between 1988 and 2004', in the average urban market."
+    },
+    {
+     "claim": "More tellers by 2010 than in the 1980s",
+     "result": "ok",
+     "source": "https://ccianet.org/articles/what-bank-tellers-and-radiologists-can-tell-us-about-our-job-security-in-the-ai-era/",
+     "note": "'from around 500,000 to nearly 600,000'. A search report has David Autor giving 550,000 for 2010; still more."
+    },
+    {
+     "claim": "Many states had dropped their limits on branches",
+     "result": "ok",
+     "source": "https://conversableeconomist.com/2015/03/03/atms-and-a-rising-number-of-bank-tellers/",
+     "note": "'many states were relaxing their rules and allowing banks to open more branches'."
+    },
+    {
+     "claim": "Key: a branch with fewer tellers cost less to run",
+     "result": "ok",
+     "source": "https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm",
+     "note": "City branches rose 43 percent. 'you could now open a branch with fewer bank tellers than before' (Conversable Economist)."
+    },
+    {
+     "claim": "Wrong: a machine had to stand inside a branch",
+     "result": "ok",
+     "source": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2005/12/bank-atms-and-atm-surcharges/",
+     "note": "False: by 2005 'the majority of ATMs are located at sites other than banks'."
+    },
+    {
+     "claim": "Wrong: could not take in money / a branch to give tellers work",
+     "result": "ok",
+     "source": "https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm",
+     "note": "False: the stem has the machine taking money in, and banks opened branches 'to compete for greater market share'."
+    },
+    {
+     "claim": "Context: less counting, more helping; fewer tellers since 2010 as people bank by phone",
+     "result": "ok",
+     "source": "https://www.bls.gov/ooh/office-and-administrative-support/tellers.htm",
+     "note": "339,200 in 2025 and falling; online and mobile banking named."
+    }
+   ]
+  },
+  "58f79bccf8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Local ice: clay pots on cold nights, up the river, dirty slush, costly, about six weeks",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/cold-mine",
+     "note": "'the Hooghly slush for six weeks at four-pence the pound'; clay pots; 'filthy ice, more like slush' (Down to Earth)."
+    },
+    {
+     "claim": "Tudor already shipped to Havana and New Orleans, and to Calcutta from 1833",
+     "result": "ok",
+     "source": "https://www.downtoearth.org.in/coverage/americas-frozen-aid-1766",
+     "note": "'only supplied ice as far as New Orleans, Havana and West Indies'."
+    },
+    {
+     "claim": "It was clean and came all year",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/cold-mine",
+     "note": "'the purest ice at three half-pence a pound during the whole year'."
+    },
+    {
+     "claim": "It cost about half as much",
+     "result": "uncertain",
+     "source": "https://www.americanheritage.com/cold-mine",
+     "note": "Sources disagree: three halfpence against fourpence is well under half (American Heritage), threepence a pound is three quarters (https://en.wikipedia.org/wiki/Ice_trade). All agree that it was cheaper. Fix: 'and it cost much less'."
+    },
+    {
+     "claim": "The men with the clay pots lost their trade",
+     "result": "ok",
+     "source": "https://www.bu.edu/sequitur/2026/01/14/crystal-currents-the-indo-american-ice-trade-and-colonial-comfort-in-tropical-nineteenth-century-india/",
+     "note": "Hooghly ice 'was rendered obsolete by the purer, cheaper imports from Boston'."
+    },
+    {
+     "claim": "Key: the buyers would have borne the cost, with less ice and worse",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/cold-mine",
+     "note": "Only the six weeks of slush would have been left. In fact the government let the ice in free of duty (Down to Earth); the stem says 'Suppose'."
+    },
+    {
+     "claim": "Wrong: Tudor had nowhere else / the rulers would pay / no one",
+     "result": "ok",
+     "source": "https://www.downtoearth.org.in/coverage/americas-frozen-aid-1766",
+     "note": "False: he had other ports, and a closed port makes the buyers pay the men."
+    },
+    {
+     "claim": "Context: by 1842 hospitals gave ice to their poorest patients",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/cold-mine",
+     "note": "The Statesman, 1842: 'the poorest patients'."
+    },
+    {
+     "claim": "Context: from 1878 machines in Calcutta made ice for less, and Boston's trade ended",
+     "result": "ok",
+     "source": "https://daily.jstor.org/on-the-rocks",
+     "note": "The Bengal Ice Company 'obviated the need for imports' and 'lowered its price'. 'Boston's trade' means its trade with Calcutta: better said so."
+    }
+   ]
+  },
+  "d8856b68c4": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "About 128,000 horses in 1910 and 56,000 in 1920, in the whole city",
+     "result": "ok",
+     "source": "https://archives.nyc/blog/tag/Horse-drawn+buses",
+     "note": "'Between 1910 and 1920, the number of horses in the City declined from 128,000 to 56,000.'"
+    },
+    {
+     "claim": "About 22 pounds of dung a day each; flies; doctors blamed them; paid street cleaners",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/urban-pollution-many-long-years-ago",
+     "note": "'between fifteen and thirty pounds', 'the average being something like twenty-two pounds'."
+    },
+    {
+     "claim": "Less than half as much dung in 1920",
+     "result": "ok",
+     "source": "https://archives.nyc/blog/tag/Horse-drawn+buses",
+     "note": "Worked out: 56 / 128 = 44 percent."
+    },
+    {
+     "claim": "A magazine writer said that the horse had no more place in the city",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/urban-pollution-many-long-years-ago",
+     "note": "Harold Bolce, Appleton's, 1908."
+    },
+    {
+     "claim": "The city did not ban it",
+     "result": "ok",
+     "source": "https://archives.nyc/blog/tag/Horse-drawn+buses",
+     "note": "The page has rules on horses, no ban, and 56,000 still there in 1920."
+    },
+    {
+     "claim": "A motor truck did as much in a day as two and a half horses",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/urban-pollution-many-long-years-ago",
+     "note": "A writer in American City: 'two and a half times as much work in the same time as the horse'. The page gives no year for him."
+    },
+    {
+     "claim": "Key: shop owners, who wanted to earn more from their trade, did the most",
+     "result": "uncertain",
+     "source": "https://www.inventionandtech.com/node/86087",
+     "note": "The motive is right: firms took up trucks for business reasons. But no page counts whose horses went, and the coal, milk and moving firms that owned many were not shops. Fix: 'Business owners, who wanted to earn more from their trade' (and in the context)."
+    },
+    {
+     "claim": "Wrong: doctors / street sweepers / magazine writers",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/urban-pollution-many-long-years-ago",
+     "note": "They complained or cleaned up; no page credits any of them with the fall in the number of horses."
+    },
+    {
+     "claim": "Context: 'A shop owner bought a truck when it did the work for less than his horses did'",
+     "result": "uncertain",
+     "source": "https://www.inventionandtech.com/node/86087",
+     "note": "Often not so in those years: 'Merely substituting a truck for a horse-drawn wagon would not reduce costs', and firms that bought trucks did it for 'better service even if they didn't save money' (faster, farther). Fix: 'A business owner bought a truck when it served his trade better than his horses did'."
+    },
+    {
+     "claim": "Context: cars and trucks later filled the air with smoke",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/urban-pollution-many-long-years-ago",
+     "note": "Engine fumes 'irritate people's eyes and lungs', and car troubles may 'dwarf those produced by horses'."
+    }
+   ]
+  },
+  "9891a975d5": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Three lines a minute by hand machine, 150 by the new one, with fewer people",
+     "result": "ok",
+     "source": "https://time.com/archive/6842489/the-press-new-york-goes-modern/",
+     "note": "'150 lines a minute, compared to three lines a minute for a man and a Linotype'; 'fewer and less skilled operators'."
+    },
+    {
+     "claim": "The union had long refused; the printers voted yes in the summer of 1974",
+     "result": "ok",
+     "source": "https://time.com/archive/6842489/the-press-new-york-goes-modern/",
+     "note": "1,009 to 41; its president had 'refused to allow the introduction' of such machines."
+    },
+    {
+     "claim": "Promise: none would ever be dismissed, even with nothing to do",
+     "result": "ok",
+     "source": "https://time.com/archive/6842489/the-press-new-york-goes-modern/",
+     "note": "'no printer presently employed will be dismissed, even if there is no work at all for him to do.' The last man covered retired in 2016 (Tofel)."
+    },
+    {
+     "claim": "Key: the machines would save the owners more than the idle men's pay",
+     "result": "ok",
+     "source": "https://time.com/archive/6842489/the-press-new-york-goes-modern/",
+     "note": "The owners' expectation: 'great economies'. The Times's automated papers earned 26.6 percent before tax, the Times itself 6.2."
+    },
+    {
+     "claim": "Wrong: a spare for breakdowns / the skill wanted again / training not wasted",
+     "result": "ok",
+     "source": "https://time.com/archive/6842489/the-press-new-york-goes-modern/",
+     "note": "None is given as a reason, and the contract also paid men to retire early."
+    },
+    {
+     "claim": "Context: the gain was so large that the owners 'could pay every printer until he retired and still come out ahead'",
+     "result": "uncertain",
+     "source": "https://dicktofel.substack.com/p/a-forgotten-machine-and-its-lessons",
+     "note": "Stated as a result, with no source for the sum. This page says that the Times spent 'likely scores of millions if not more' on men whose skill it no longer needed, and gives no saving. Fix: 'The owners expected the machines to save so much that they could pay every printer until he retired and still come out ahead.'"
+    },
+    {
+     "claim": "Context: last page in metal, July 1978",
+     "result": "ok",
+     "source": "https://www.openculture.com/2015/08/the-end-of-an-era-a-short-film-about-the-last-day-of-hot-metal-typesetting-at-the-new-york-times-1978.html",
+     "note": "The issue of July 2, 1978."
+    },
+    {
+     "claim": "Quotation 'locked up in a little box now called a computer', 26 years",
+     "result": "ok",
+     "source": "https://www.openculture.com/2015/08/the-end-of-an-era-a-short-film-about-the-last-day-of-hot-metal-typesetting-at-the-new-york-times-1978.html",
+     "note": "'All the knowledge I've acquired over my 26 years is all locked up in a little box now called a computer.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Three errors: the musicians' stem (its premise that the moviegoers' gain went unheard), the operators' stem (no mass dismissal at the change to dialing), and Kodak's context (it sold digital cameras from 1991, before film fell). All three keys stand. Every uncertain item has a small rewording. Not opened (blocked or unreadable): the full text of the operators' paper (abstract and two summaries read), Smithsonian on the musicians, Snopes and Atlas Obscura on the alarm clock, Scroll and Quartz on Calcutta's ice."
+}
