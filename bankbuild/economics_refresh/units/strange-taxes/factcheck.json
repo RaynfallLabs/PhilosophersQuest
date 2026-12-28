@@ -1,0 +1,446 @@
+{
+ "unit": "strange-taxes",
+ "questions": {
+  "e61ff0bd45": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: from 1747 the tenth window made all ten taxable, at 6d each for every window in the house",
+     "result": "ok",
+     "source": "https://www.lincolninst.edu/publications/articles/window-tax",
+     "note": ""
+    },
+    {
+     "claim": "1696, under William III, to raise money; windows taken as a sign of wealth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Window_tax",
+     "note": ""
+    },
+    {
+     "claim": "Nine or fewer paid no window tax from 1747; 10 to 14 paid 6d for each, 15 to 19 9d, 20 or more 1s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Window_tax",
+     "note": "The separate two-shilling house tax still fell on such a house; \"paid nothing for them\" is right as worded."
+    },
+    {
+     "claim": "Ludlow, 493 houses: 18.4% had nine windows, 4.6% had ten; 16.6% had fourteen, 7.1% nineteen (Oates and Schwab, economists)",
+     "result": "ok",
+     "source": "https://www.lincolninst.edu/publications/articles/window-tax",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice \"first nine stayed free\": false, the rate fell on every window",
+     "result": "ok",
+     "source": "https://www.lincolninst.edu/publications/articles/window-tax",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice \"nine let in all the light wanted\": false in the case, since 14 and 19 were common",
+     "result": "ok",
+     "source": "https://www.lincolninst.edu/publications/articles/window-tax",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice \"only a rich man was allowed\": false, any owner could pay and have ten",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Window_tax",
+     "note": ""
+    },
+    {
+     "claim": "Context: ten windows cost five shillings a year (10 x 6d = 60d); rate rises on every window at fifteen, 1.8% of houses had fifteen",
+     "result": "ok",
+     "source": "https://www.lincolninst.edu/publications/articles/window-tax",
+     "note": ""
+    },
+    {
+     "claim": "Context: tax ended July 24, 1851; some bricked-up windows can still be seen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Window_tax",
+     "note": ""
+    }
+   ]
+  },
+  "76b73e2ccd": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: owners hid watches or left them off the lists, and buyers stayed away",
+     "result": "ok",
+     "source": "https://www.icaew.com/library/historical-resources/icaew-history/chartered-accountants-hall/act-of-parliament-clock",
+     "note": "Thompson adds a \"buyer's strike\" and \"impossible to collect\"; https://ahsoc.org/blog/time-to-pay says people hid timepieces and swore false statements."
+    },
+    {
+     "claim": "Rates 2s 6d silver, 10s gold, 5s clock (gold is four times silver); tax from July 1797",
+     "result": "ok",
+     "source": "https://libcom.org/article/time-work-discipline-and-industrial-capitalism-e-p-thompson",
+     "note": "The AHS blog alone gives 1s 6d for silver; Thompson, ICAEW and Wikipedia agree on 2s 6d."
+    },
+    {
+     "claim": "Pitt reckoned on 700,000 taxed houses with probably one watch wearer in each, and expected £200,000 a year; every householder had to return a list",
+     "result": "ok",
+     "source": "https://libcom.org/article/time-work-discipline-and-industrial-capitalism-e-p-thompson",
+     "note": ""
+    },
+    {
+     "claim": "By the next April it had brought in £2,600, and hiding and not buying explain the gap",
+     "result": "uncertain",
+     "source": "https://libcom.org/article/time-work-discipline-and-industrial-capitalism-e-p-thompson",
+     "note": "The £2,600 is true (year ending April 5, 1798, Thompson note 41), but much of THAT gap is late collection, which neither stem nor context tells: note 43 gives arrears of £35,420 and £14,966 paid in the two years after, about £53,000 in all. The key still holds against that total, a bit over a quarter of £200,000 in a tax that ran about nine months. Fix the stem: \"By the next April the tax had brought in £2,600, and only about £50,000 more ever came in.\" Or say it in the context."
+    },
+    {
+     "claim": "Wrong choices (two or three watches; gold at four times; clocks too): each would raise the yield, so none explains a low one",
+     "result": "ok",
+     "source": "https://libcom.org/article/time-work-discipline-and-industrial-capitalism-e-p-thompson",
+     "note": ""
+    },
+    {
+     "claim": "Context: gold cases changed for cheaper ones, orders canceled, watchmakers out of work, repealed in under a year (March or April 1798)",
+     "result": "ok",
+     "source": "https://www.icaew.com/library/historical-resources/icaew-history/chartered-accountants-hall/act-of-parliament-clock",
+     "note": ""
+    }
+   ]
+  },
+  "03a7f60225": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Say wrote that he would have one enjoyment less and that the walled-up window would bring the treasury nothing",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Mémoires_(Jean-Baptiste_Say)",
+     "note": ""
+    },
+    {
+     "claim": "Not yet nineteen; lodged at Croydon, ten miles from London; his room had two windows; a pair of masons came with bricks and mortar; his host had worked out that one window was enough",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Mémoires_(Jean-Baptiste_Say)",
+     "note": "The house was Mr. Bisset's boarding school, where Say and his brother were paying lodgers; \"took a room in a house\" is a fair simplification."
+    },
+    {
+     "claim": "Parliament had just raised the window tax (Say wrote \"decreed\"; the Commutation Act of 1784 put an additional tax on windows)",
+     "result": "ok",
+     "source": "https://collections.library.yale.edu/catalog/10727853",
+     "note": "Read in a search result; the British Museum print P_1868-0808-5356 says the same."
+    },
+    {
+     "claim": "\"Perhaps the first\" of his thoughts on political economy: his own words",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Mémoires_(Jean-Baptiste_Say)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the tax was not got from that window; Say was the poorer by its light; the saving had a cost",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Mémoires_(Jean-Baptiste_Say)",
+     "note": ""
+    },
+    {
+     "claim": "Context: Dr. Southwood Smith, February 1845, \"grope my way in total darkness\" in many hundreds of poor people's houses, from windows blocked to avoid the tax; sixty years after about 1785",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1845/mar/18/the-window-duties",
+     "note": "He wrote \"one story after the other\" and does not name stairs. \"up the stairs\" is a fair inference; \"from floor to floor\" would match the letter exactly."
+    }
+   ]
+  },
+  "78dc0a8096": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the duty was by number of bricks, so a charge by weight would remove the gain from bigger ones",
+     "result": "ok",
+     "source": "https://scottishbrickhistory.co.uk/brick-tax-1784-1850",
+     "note": ""
+    },
+    {
+     "claim": "1784, to help pay for the American war; 2s 6d per thousand; charged on the maker; no upper limit on size at first",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brick_tax",
+     "note": "Older laws set a least size, not a greatest; the stem says only \"how big\"."
+    },
+    {
+     "claim": "Joseph Wilkes of Measham made double bricks (about 9 1/4 x 4 1/4 x 4 1/4 inches) to cut the tax",
+     "result": "ok",
+     "source": "https://jaharrison.me.uk/Brickwork/Sizes.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: double the charge raises the gain from big bricks; by the hundred is still a count; charging the buyer leaves the count",
+     "result": "ok",
+     "source": "https://scottishbrickhistory.co.uk/brick-tax-1784-1850",
+     "note": ""
+    },
+    {
+     "claim": "Context: 1803 law charged double on bricks over a set size",
+     "result": "ok",
+     "source": "https://scottishbrickhistory.co.uk/brick-tax-1784-1850",
+     "note": "Wikipedia (Brick tax) says 1801; the Scottish brick history, Wikipedia on Wilkes and Inside Croydon say 1803."
+    },
+    {
+     "claim": "Context: called gobs; buildings of them still stand in Measham",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Joseph_Wilkes",
+     "note": "Historic England lists 1-6 Brickyard Cottages, Bosworth Road, as built of Measham gobs (read in a search result)."
+    }
+   ]
+  },
+  "b6da0c4fc8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: families bought plain paper and had it stenciled by hand, which escaped the wallpaper duty",
+     "result": "ok",
+     "source": "https://cowperandnewtonmuseum.org.uk/?p=20140",
+     "note": "Also Wikipedia, Wallpaper tax."
+    },
+    {
+     "claim": "\"Paper with no pattern was not taxed.\"",
+     "result": "error",
+     "source": "https://thegazette.co.uk/London/issue/5018/page/2/data.pdf",
+     "note": "False. The same Act of 1712 taxed plain paper too: the London Gazette of June 14 to 17, 1712 prints its rates for paper made in Great Britain, from 4d to 1s 6d a ream by kind and 12 per cent of the value on \"all other Paper, white or brown\", and then 1d a square yard on painted paper for hangings. The Act's title is \"several Duties upon all Soap and Paper made in Great Britain\" (Lords Journal, May 19, 1712), and Historic New England says the penny came on top of the tax on the plain sheets. Fix: \"Paper with no pattern did not owe this penny.\" The key and the wrong choices stand."
+    },
+    {
+     "claim": "The law's words quoted as \"painted, printed or stained\"",
+     "result": "error",
+     "source": "https://www.thegazette.co.uk/London/issue/5018/page/1/data.pdf",
+     "note": "The order is wrong for words given as the law's. The Gazette's abstract of the Act has \"Paper printed, painted, or stained for Hangings or other Uses\". The draft's order comes from a FEE article. Fix: quote \"printed, painted, or stained\", or drop the quotation marks."
+    },
+    {
+     "claim": "1712, Queen Anne; a penny for each square yard; the printers, painters and stainers were charged",
+     "result": "ok",
+     "source": "https://thegazette.co.uk/London/issue/5018/page/2/data.pdf",
+     "note": ""
+    },
+    {
+     "claim": "Patterned wallpaper was popular, the Excise saw a rich source of money, and prices rose",
+     "result": "ok",
+     "source": "https://www.vam.ac.uk/articles/a-brief-history-of-wallpaper",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: small pattern and small sheets still paid by the square yard; paper printed by a maker was taxed",
+     "result": "ok",
+     "source": "https://thegazette.co.uk/London/issue/5018/page/2/data.pdf",
+     "note": ""
+    },
+    {
+     "claim": "Context: the rate rose over the years and the tax ended in 1836",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wallpaper_tax",
+     "note": ""
+    }
+   ]
+  },
+  "f7f33addf0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: if every man shaved, no one would owe the tax",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beard_tax",
+     "note": ""
+    },
+    {
+     "claim": "1705 decree: beards banned, with a yearly payment for those who kept them; clergy let off, peasants paid at the town gate; part of making Russians look like western Europeans",
+     "result": "ok",
+     "source": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/beard-tax",
+     "note": "1698 is often given for the first order, to courtiers; 1705 is right for the decree and the tokens. \"ordered the men of the towns\" left out priests, which is a fair simplification."
+    },
+    {
+     "claim": "Copper token with a beard on it, words \"money taken\"; police could shave a man who refused to pay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beard_tax",
+     "note": ""
+    },
+    {
+     "claim": "Purpose: to change people. Some writers (Smithsonian) say Peter also saw money in it, but it was never a large part of state income",
+     "result": "ok",
+     "source": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/beard-tax",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a shaved man owes nothing; bearded faces are not what Peter hoped for",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beard_tax",
+     "note": ""
+    },
+    {
+     "claim": "Context: it never brought in much (about 3,588 rubles a year, 1705 to 1708)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beard_tax",
+     "note": ""
+    }
+   ]
+  },
+  "e779be3616": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the same salt at the same price is the same sum, and a larger share of a poor man's pay",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gabelle",
+     "note": "Grokipedia and encyclopedia.com (Taxes, Regressive) both name the gabelle as a tax that weighed more on the poor for this reason."
+    },
+    {
+     "claim": "Near Paris salt sold for as much as ten times its actual cost",
+     "result": "ok",
+     "source": "https://www.library.hbs.edu/working-knowledge/mapping-the-salt-tax-that-helped-shatter-a-monarchy",
+     "note": "The page does not tie the figure to one decade; its study runs from 1750 to 1789 and dwells on the 1780s."
+    },
+    {
+     "claim": "In that region only the king's salt stores (run by tax farmers) could sell it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gabelle",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the two families use the same amount, so the merchant pays no bigger sum; equal sums are not equal shares",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gabelle",
+     "note": "Nobles, clergy and some officials had privileges; a merchant as such did not."
+    },
+    {
+     "claim": "Context: smugglers risked prison, the galleys or death; ended March 1790; Napoleon brought back a salt tax in 1806",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gabelle",
+     "note": ""
+    }
+   ]
+  },
+  "020b485719": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a tax on each grown person cannot be escaped by giving a thing up",
+     "result": "ok",
+     "source": "https://encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/taxes-regressive",
+     "note": "The page: a fixed sum on each individual, whatever his income and property."
+    },
+    {
+     "claim": "1795, Pitt, a guinea a year, for the war with France; about £200,000 in the first year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Duty_on_Hair_Powder_Act_1795",
+     "note": "IanVisits gives £210,136. A guinea is 21 shillings, a little more than a pound."
+    },
+    {
+     "claim": "\"he made anyone who used hair powder pay a guinea\"",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Duty_on_Hair_Powder_Act_1795",
+     "note": "Small, but \"anyone\" is false. The royal family and their servants, clergymen with under £100 a year, common soldiers, sailors and junior officers were let off, and one certificate could cover a master's servants. Fix: \"so he made people who used hair powder pay a guinea\"."
+    },
+    {
+     "claim": "By 1812 fewer than 47,000 still paid (46,684, or 46,664 in another account)",
+     "result": "ok",
+     "source": "https://wshc.org.uk/tag/hair-powder-tax/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a horse can be sold, a servant sent away, wheat bread replaced by potatoes or oats",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/mod/1695potato.asp",
+     "note": "Writers of 1795 put potatoes forward in place of bread; the page dates its oatmeal passages to 1797."
+    },
+    {
+     "claim": "Context: powder was already going out of fashion and the tax hurried it; payers were mocked as \"guinea pigs\"",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Duty_on_Hair_Powder_Act_1795",
+     "note": ""
+    }
+   ]
+  },
+  "1d9fa225cf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the coin does not smell of where it came from, so its worth is the same",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pecunia_non_olet",
+     "note": ""
+    },
+    {
+     "claim": "Vespasian held a coin from the first payment to Titus's nose; Titus said no; \"Yet it comes from urine\" (Rolfe's translation)",
+     "result": "ok",
+     "source": "https://lexundria.com/suet_ves/23.3/r",
+     "note": ""
+    },
+    {
+     "claim": "Titus found fault with the tax as disgusting",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pecunia_non_olet",
+     "note": ""
+    },
+    {
+     "claim": "Emperor after a civil war, treasury in a \"desperate state\"",
+     "result": "ok",
+     "source": "https://lexundria.com/suet_ves/16/r",
+     "note": ""
+    },
+    {
+     "claim": "Urine gathered from public toilets was sold, to clean wool and to tan leather",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pecunia_non_olet",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Vespasian denied the shame, reminded his son of the source, and gave no smell-based reason for the tax",
+     "result": "ok",
+     "source": "https://lexundria.com/suet_ves/23.3/r",
+     "note": ""
+    },
+    {
+     "claim": "Context: Suetonius told the story; \"money does not smell\" is a later saying that grew out of it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pecunia_non_olet",
+     "note": ""
+    }
+   ]
+  },
+  "efd827b700": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Act itself explains the badge of slavery by every man's house being \"entred into and searched at pleasure by persons unknowne to him\"",
+     "result": "ok",
+     "source": "https://www.legislation.gov.uk/aep/WillandMar/1/10/enacted",
+     "note": ""
+    },
+    {
+     "claim": "\"a badge of slavery upon the whole people\", and a great oppression to the poorer sort",
+     "result": "ok",
+     "source": "https://www.legislation.gov.uk/aep/WillandMar/1/10/enacted",
+     "note": "Spelling modernized, words right."
+    },
+    {
+     "claim": "1662, Charles II; two shillings a year for each hearth (one shilling twice a year)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hearth_tax",
+     "note": ""
+    },
+    {
+     "claim": "Officers could go in to count; a hearth stopped up to dodge the tax was charged double",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hearth_tax",
+     "note": ""
+    },
+    {
+     "claim": "Ended 1689 under William III (and Mary II)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hearth_tax",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: no mark was worn, no forced labor for not paying, no leave needed to light a fire",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hearth_tax",
+     "note": ""
+    },
+    {
+     "claim": "Context: window tax of 1696 could be counted from outside",
+     "result": "ok",
+     "source": "https://www.lincolninst.edu/publications/articles/window-tax",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two sure errors, neither touching a key: question 5 (plain paper WAS taxed by the same Act of 1712, and the quoted words are out of order) and question 8 (\"anyone\": many users were exempt). Question 2 is uncertain only in what it leaves out: about £50,000 of arrears came in after the £2,600. Optional: in the context of question 3, \"from floor to floor\" is closer to the doctor's letter than \"up the stairs\". Facts.md F17 and closing.md section 5 repeat the plain paper mistake."
+}
