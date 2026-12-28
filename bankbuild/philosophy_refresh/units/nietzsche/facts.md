@@ -178,3 +178,23 @@ F47. Prometheus Bound, a Greek tragedy traditionally attributed to Aeschylus, th
     https://grokipedia.com/page/Prometheus_Bound
 
 Revision notes: Q10's context now says that after his collapse he wrote no more BOOKS (he wrote the mad letters of January 1889, F8); F36's "he dictated nothing to her" stands. Keyed-elsewhere wrong choices after the revision: Q2 Epicurus's gods (paleys-watch); Q4 none (Kant's law is out); Q5 Epictetus (the-stoics); Q6 Schopenhauer's compassion (hegel-and-schopenhauer).
+
+## Mending facts (added 2026-12-28, round p1)
+
+F48. He lost his faith as a student. He began theology and philology at Bonn in October 1864; "After one semester (and to the anger of his mother), he stopped his theological studies and lost his faith" (Wikipedia); Grokipedia: "soon abandoning theology amid doubts about Christianity".
+    https://en.wikipedia.org/wiki/Friedrich_Nietzsche ; https://grokipedia.com/page/Friedrich_Nietzsche
+
+F49. Two rival views of morals once faith fades (wrong choices for F14). Kant rested morality on reason: "Duty is the necessity of acting from respect for the law" (hegel-and-schopenhauer F33); SEP (Kant's Philosophy of Religion): the moral law's authority does not depend upon God. Comte: the mind passes from a theological stage to a "positive", scientific one (hegel-and-schopenhauer F44), and the science of society was to guide the social order (Grokipedia). No unit keys either as a view of morals without faith.
+    https://plato.stanford.edu/entries/kant-religion/ ; https://grokipedia.com/page/Auguste_Comte ; hegel-and-schopenhauer facts F33, F44
+
+F50. QUOTATIONS. The Prologue again. Kaufmann, as Grokipedia quotes it: "I teach you the overman. Man is something that shall be overcome. What have you done to overcome him?" Grokipedia: the overman is "not a biological successor" but the fruit of self-overcoming; the last man seeks comfort and security. Common, section 5, the last men: "They have left the regions where it is hard to live; for they need warmth"; "No shepherd, and one herd! Every one wanteth the same; every one is equal". The crowd: "Give us this last man, O Zarathustra".
+    https://grokipedia.com/page/Übermensch ; https://www.gutenberg.org/files/1998/1998-h/1998-h.htm
+
+F51. QUOTATIONS. On the Genealogy of Morals, First Essay (Samuel). Section 7, the slaves' reversal: "the wretched are alone the good; the poor, the weak, the lowly, are alone the good"; "you aristocrats, you men of power, you are to all eternity the evil". Section 10: the resentment of creatures "deprived as they are of the proper outlet of action" and "forced to find their compensation in an imaginary revenge"; to the nobles "bad" is only "a pale late-born foil" to their own "good". Section 14: "Weakness is turned to merit".
+    https://www.gutenberg.org/cache/epub/52319/pg52319-images.html
+
+F52. QUOTATIONS. The Birth of Tragedy, sections 1-2 (William A. Haussmann's translation): "Apollo and Dionysus, the two art-deities of the Greeks"; "the art of the shaper, the Apollonian, and the non-plastic art of music, that of Dionysus"; "the separate art-worlds of dreamland and drunkenness"; Apollo's "measured limitation, that freedom from the wilder emotions, that philosophical calmness of the sculptor-god"; under Dionysus "the subjective vanishes to complete self-forgetfulness", "singing and dancing crowds, ever increasing in number". Grokipedia (Nietzsche): the Apollonian "embodies principles of order, individuation, clarity, and serene beauty".
+    https://www.gutenberg.org/cache/epub/51356/pg51356-images.html ; https://grokipedia.com/page/Friedrich_Nietzsche
+
+F53. Hephaestus, "God of fire, metalworking, blacksmiths, and craftsmanship"; Ares, "God of violent war and bloodshed" (Grokipedia, Twelve Olympians). A wrong choice in the question on the two gods, in place of the two Muses.
+    https://grokipedia.com/page/Twelve_Olympians
