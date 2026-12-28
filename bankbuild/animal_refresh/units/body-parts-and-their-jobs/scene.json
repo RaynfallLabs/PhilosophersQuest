@@ -90,5 +90,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b23"
+ },
+ "934529f8f8": {
+  "retell": "A giraffe's two-metre neck has seven bones, as a mouse's and a person's have. How can seven fill so much neck?",
+  "guessed": [],
+  "could_be": [
+   "each bone is very long",
+   "there are big gaps between them"
+  ],
+  "fits": {
+   "The bones slide apart as it reaches up": "no, they are joined one to the next",
+   "The bones themselves are very long": "could be: 2 metres over seven bones",
+   "The bones sit far apart from each other": "no, they are joined one to the next",
+   "The bones stop halfway up the neck": "no, the row fills the neck"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b02"
+ },
+ "552c72af8f": {
+  "retell": "A hippo stands on the river bottom with body and mouth under water, yet breathes whenever it needs to. How?",
+  "guessed": [],
+  "could_be": [
+   "its nostrils are on top of its snout and stick out of the water",
+   "it pushes up from the bottom"
+  ],
+  "fits": {
+   "Its nostrils sit on top of its head": "could be: only the very top is out of the water",
+   "Its cheeks store air from the shore": "no, it takes a fresh breath each time",
+   "Its lungs hold one breath for hours": "no, it takes a fresh breath whenever it needs one",
+   "Its wet skin takes in air from the water": "no, a mammal with thick skin does not"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b02"
+ },
+ "125830800b": {
+  "retell": "A pelican scoops up fish with much more seawater than it could hold in its stomach. What must it do before it swallows?",
+  "guessed": [],
+  "could_be": [
+   "tip its bill down and let the water drain out"
+  ],
+  "fits": {
+   "Tip its bill down to drain the water": "could be, and it fits: too much water to swallow or lift",
+   "Drink all of the water down first": "no, because it is three times what the stomach can hold",
+   "Fly to dry land with its bill full": "no, because the full pouch is heavier than the bird",
+   "Wait for the fish to stop wriggling": "no, because this leaves the water where it was"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
  }
 }

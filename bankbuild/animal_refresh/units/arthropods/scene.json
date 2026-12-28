@@ -130,5 +130,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b23"
+ },
+ "4551e39360": {
+  "retell": "A barnacle glues itself headfirst to rock and lives upside down in a cone with a trapdoor; when the tide covers it the door opens. How does it catch drifting food?",
+  "guessed": [
+   "that its legs, being uppermost, reach out of the door"
+  ],
+  "could_be": [
+   "it sweeps the water with its feathery legs",
+   "it sucks in water",
+   "it shoots out a sticky thread or tongue"
+  ],
+  "fits": {
+   "It flicks out a long, sticky tongue": "no, a crab's cousin has no such tongue",
+   "It sucks them in through a long, thin tube": "no, its head is glued down at the rock",
+   "It sweeps the water with feathery legs": "could be: it is upside down with its legs at the door",
+   "It stings them with soft tentacles": "no, that is an anemone, not a cousin of crabs"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b02"
+ },
+ "d46cd6c8ad": {
+  "retell": "A hard-shelled beach-laying animal called a crab is not one: no feelers, two small pincers at the mouth, jointed legs. What is it nearest to?",
+  "guessed": [
+   "that spiders and scorpions also lack feelers and have small mouth pincers"
+  ],
+  "could_be": [
+   "spiders and scorpions"
+  ],
+  "fits": {
+   "Spiders and scorpions": "could be, and it fits: no feelers, jointed legs, small pincers at the mouth",
+   "Centipedes and millipedes": "no, because centipedes and millipedes have feelers",
+   "Clams and snails": "no, because clams and snails have no jointed legs",
+   "Beetles and cockroaches": "no, because insects have feelers"
+  },
+  "left_asking": "none: no feelers and small mouth pincers settle it",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
+ },
+ "f800c01641": {
+  "retell": "A blood-feeding tick hatches with six legs and after its first meal has eight for life. What group is it in?",
+  "guessed": [],
+  "could_be": [
+   "the arachnids, with spiders and mites"
+  ],
+  "fits": {
+   "Arachnids": "could be, and it fits: eight legs when grown",
+   "Centipedes": "no, because a centipede has far more legs",
+   "Insects": "no, because an insect has six legs when grown",
+   "Crustaceans": "no, because a crab or shrimp has more legs and lives mostly in water"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
  }
 }

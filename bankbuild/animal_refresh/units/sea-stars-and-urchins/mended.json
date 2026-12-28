@@ -102,53 +102,6 @@
    ]
   }
  },
- "f7d72ee9f1": {
-  "first": {
-   "question": "A crab seizes a sea cucumber on the sea floor. The sea cucumber has no shell and no sharp spines, and it is far too slow to crawl away. How does it defend itself?",
-   "answer": "It throws out some of its insides",
-   "choices": [
-    "It throws out some of its insides",
-    "It squirts a cloud of dark ink",
-    "It gives the crab an electric shock",
-    "It stings the crab with its tentacles"
-   ],
-   "context": "Many sea cucumbers throw out part of their gut through the mouth or the rear end, which startles or puts off the attacker, and some shoot out sticky threads that tangle a crab like cobwebs. Over the next few weeks the sea cucumber grows the lost parts back."
-  },
-  "first_hash": "12d47832ba",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "12d47832ba",
-    "was": {
-     "question": "A crab seizes a sea cucumber on the sea floor. The sea cucumber has no shell and no sharp spines, and it is far too slow to crawl away. How does it defend itself?",
-     "answer": "It throws out some of its insides",
-     "choices": [
-      "It throws out some of its insides",
-      "It squirts a cloud of dark ink",
-      "It gives the crab an electric shock",
-      "It stings the crab with its tentacles"
-     ],
-     "context": "Many sea cucumbers throw out part of their gut through the mouth or the rear end, which startles or puts off the attacker, and some shoot out sticky threads that tangle a crab like cobwebs. Over the next few weeks the sea cucumber grows the lost parts back."
-    },
-    "why": "The reader took it for something like a stinging anemone and asked how it could live: the stem now says what it is, that it cannot sting and that it grows lost parts again. The stinging choice gave way to a beak."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what a sea cucumber is (a soft, sausage-shaped cousin of the sea stars) and that, like a sea star, it can grow lost parts again. Without the first I took it for something like a sea anemone, which stings with its tentacles, and that is one of the choices."
-  },
-  "check": {
-   "of": "197d17071307",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://grokipedia.com/page/Sea_cucumber",
-    "https://en.wikipedia.org/wiki/Evisceration_(autotomy)",
-    "https://utmsi.utexas.edu/science-and-the-sea/print-article/this-cool-cucumber-regrows-itself/"
-   ]
-  }
- },
  "2c32b32898": {
   "first": {
    "question": "About 7,000 kinds of one group of animals without backbones live everywhere from the seashore to the deepest ocean floor. Yet not a single kind lives in a pond, a river or a lake. Which group is it?",
@@ -355,6 +308,69 @@
      "Many sea stars push their stomachs out of their mouths to eat, but a sea urchin does not.",
      "easier to read"
     ]
+   ]
+  }
+ },
+ "00cdf4db79": {
+  "first": {
+   "question": "A crab seizes a sea cucumber on the sea floor. The sea cucumber has no shell and no sharp spines, and it is far too slow to crawl away. How does it defend itself?",
+   "answer": "It throws out some of its insides",
+   "choices": [
+    "It throws out some of its insides",
+    "It squirts a cloud of dark ink",
+    "It gives the crab an electric shock",
+    "It stings the crab with its tentacles"
+   ],
+   "context": "Many sea cucumbers throw out part of their gut through the mouth or the rear end, which startles or puts off the attacker, and some shoot out sticky threads that tangle a crab like cobwebs. Over the next few weeks the sea cucumber grows the lost parts back."
+  },
+  "first_hash": "12d47832ba",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "12d47832ba",
+    "was": {
+     "question": "A crab seizes a sea cucumber on the sea floor. The sea cucumber has no shell and no sharp spines, and it is far too slow to crawl away. How does it defend itself?",
+     "answer": "It throws out some of its insides",
+     "choices": [
+      "It throws out some of its insides",
+      "It squirts a cloud of dark ink",
+      "It gives the crab an electric shock",
+      "It stings the crab with its tentacles"
+     ],
+     "context": "Many sea cucumbers throw out part of their gut through the mouth or the rear end, which startles or puts off the attacker, and some shoot out sticky threads that tangle a crab like cobwebs. Over the next few weeks the sea cucumber grows the lost parts back."
+    },
+    "why": "The reader took it for something like a stinging anemone and asked how it could live: the stem now says what it is, that it cannot sting and that it grows lost parts again. The stinging choice gave way to a beak."
+   },
+   {
+    "round": "p5",
+    "from": "f7d72ee9f1",
+    "was": {
+     "question": "A sea cucumber creeps slowly over the sea floor, eating mud. It is a soft animal, shaped like a fat sausage. It has no shell and no sharp spines, and it cannot sting. But when it loses a part of its body, it can grow that part again. Now a crab seizes it, and it is far too slow to get away. How does it defend itself?",
+     "answer": "It throws out some of its insides",
+     "choices": [
+      "It throws out some of its insides",
+      "It squirts a cloud of dark ink",
+      "It gives the crab an electric shock",
+      "It bites back with a hard beak"
+     ],
+     "context": "Many sea cucumbers push part of their gut out through the mouth or the rear end, which startles the attacker or puts it off. The animal can live through this because a new gut grows within a few weeks. Some kinds shoot out sticky threads instead, which tangle a crab like cobwebs. Clouds of ink are what squid and octopuses use."
+    },
+    "why": "how the trick helps"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a sea cucumber is (a soft, sausage-shaped cousin of the sea stars) and that, like a sea star, it can grow lost parts again. Without the first I took it for something like a sea anemone, which stings with its tentacles, and that is one of the choices."
+  },
+  "check": {
+   "of": "197d17071307",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Sea_cucumber",
+    "https://en.wikipedia.org/wiki/Evisceration_(autotomy)",
+    "https://utmsi.utexas.edu/science-and-the-sea/print-article/this-cool-cucumber-regrows-itself/"
    ]
   }
  }

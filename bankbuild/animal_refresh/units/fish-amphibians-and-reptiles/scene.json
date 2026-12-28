@@ -111,5 +111,59 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b22"
+ },
+ "345a512444": {
+  "retell": "Sawfish and sawshark look alike, but one is a ray and one a shark; a tail sting does not settle it, so what feature that all rays share marks the sawfish?",
+  "guessed": [],
+  "could_be": [
+   "gill slits underneath its body and not at the sides",
+   "front fins joined to the head"
+  ],
+  "fits": {
+   "A bony flap that covers its gill slits": "no, its skeleton is cartilage; that is a bony fish",
+   "Two long whiskers that hang from its saw": "no, rays as a whole have no saw, so all rays cannot share it",
+   "A thin tail with no fin at its tip": "no, its body is like a shark's",
+   "Gill slits that open on its underside": "could be: all rays have them there and sharks have them at the sides"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b02"
+ },
+ "9b22855ec7": {
+  "retell": "Toads are warty and hop, leopard frogs are smooth and leap; both start as tadpoles, and a tree frog is closer kin to the toad than to the leopard frog. How are toads related to frogs?",
+  "guessed": [],
+  "could_be": [
+   "toads are one kind of frog",
+   "they are cousins from one ancestor"
+  ],
+  "fits": {
+   "Every frog is a kind of toad": "no, then the leopard frog would be a toad",
+   "Toads are a group apart from frogs": "no, a tree frog is closer to the toad than to the leopard frog",
+   "Toads are nearer kin to salamanders": "no, a tree frog is close kin to them",
+   "Every toad is a kind of frog": "could be: toads sit in among the frogs"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b02"
+ },
+ "e3d7cca006": {
+  "retell": "The tuatara was counted as a lizard; in 1867 Gunther found hips like a lizard's, a skull like a crocodile's, hooks like a bird's and backbones like a fish's. What did he conclude?",
+  "guessed": [],
+  "could_be": [
+   "it is not a lizard and belongs in a group of its own",
+   "it is a link between several groups"
+  ],
+  "fits": {
+   "It belonged with the lizards after all": "no, because the skull and ribs were not a lizard's",
+   "It belonged with the turtles instead": "no, because no turtle part is named",
+   "It belonged with the crocodiles instead": "no, because only the skull was like a crocodile's",
+   "It belonged in a group of its own": "could be, and it fits: a mix that fits no one group"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
  }
 }

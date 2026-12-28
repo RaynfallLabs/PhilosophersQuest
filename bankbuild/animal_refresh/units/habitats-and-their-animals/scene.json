@@ -121,5 +121,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r2_b01"
+ },
+ "1034990704": {
+  "retell": "An alligator that needs air is in a North Carolina pond that is freezing over; it is too cold to walk off and ice may last for days. How does it breathe?",
+  "guessed": [],
+  "could_be": [
+   "it keeps its snout poking up through the ice",
+   "it keeps a hole open in the ice",
+   "it holds its breath"
+  ],
+  "fits": {
+   "It sips air from bubbles under the ice": "no, because it needs fresh air from above the water",
+   "It breathes through its skin under the ice": "no, because it has lungs and needs air",
+   "It holds its snout up as the ice forms": "could be, and it fits: the nose stays out as the ice closes round",
+   "It holds one long breath until the thaw": "no, because the ice may last for days"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
+ },
+ "f84f26ca30": {
+  "retell": "A tall wading bird fishes in a marsh where many hunters walk or swim about after eggs and chicks. Where does it put its nest?",
+  "guessed": [],
+  "could_be": [
+   "high in a tree",
+   "on an island"
+  ],
+  "fits": {
+   "In a tunnel dug into the riverbank": "no, because it is a tall wading bird, not a digger",
+   "On the ground among the tall reeds": "no, because hunters walk through the reeds",
+   "On a floating raft of water plants": "no, because hunters swim through the marsh",
+   "High in a tall tree near the water": "could be, and it fits: out of reach of those that walk or swim"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
  }
 }

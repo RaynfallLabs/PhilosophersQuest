@@ -132,5 +132,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b14"
+ },
+ "9509775814": {
+  "retell": "A giraffe's heart has to push twice as hard as others, but it is not heavier for the animal's size. How is it built for it?",
+  "guessed": [
+   "that a thick wall round a small space can push harder"
+  ],
+  "could_be": [
+   "thick muscle walls round a small chamber",
+   "stronger muscle fibres",
+   "more beats a minute"
+  ],
+  "fits": {
+   "With an extra chamber just for the neck": "no, because an extra chamber would be a strange thing the stem would mention",
+   "With thin walls round a large chamber": "no, because thin walls push weakly",
+   "With a long tip that reaches into the neck": "no, because it still would not push harder",
+   "With thick walls round a small chamber": "could be, and it fits: more muscle round less blood pushes harder at the same weight"
+  },
+  "left_asking": "none: more muscle round less blood, at the same weight",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
+ },
+ "d3aaefbf11": {
+  "retell": "A goldfish's blood goes heart, gills, body, heart in one loop; the body uses up much of the oxygen. How much is in the blood in the heart?",
+  "guessed": [],
+  "could_be": [
+   "little, in both chambers"
+  ],
+  "fits": {
+   "Little in the first, plenty in the second": "no, because the blood goes to the gills only after both chambers",
+   "Plenty in the first, little in the second": "no, because the blood does not lose oxygen between the chambers",
+   "Little in both chambers": "could be, and it fits: it comes from the body and has not reached the gills",
+   "Plenty in both chambers": "no, because the body has used much of it up"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b04"
  }
 }

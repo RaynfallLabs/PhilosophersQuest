@@ -269,77 +269,6 @@
    ]
   }
  },
- "dd42ee31e4": {
-  "first": {
-   "question": "Martin Surbeck and Barbara Fruth studied 30 years of records from six wild bonobo communities in the Democratic Republic of the Congo. On average, the females outranked about seven in ten of the males and won most of their quarrels with them. How do the females hold that power?",
-   "answer": "They team up against the males",
-   "choices": [
-    "They team up against the males",
-    "They are bigger than the males",
-    "Each is guarded by a big male",
-    "The grown males leave the group"
-   ],
-   "context": "Bonobo males are bigger and stronger, and the grown females are newcomers from other communities, not sisters. In 85 percent of the alliances the scientists saw, females joined forces against a male and made him back down. Sons stay in the community they were born in, while in their close cousins, the chimpanzees, the males hold the power."
-  },
-  "first_hash": "2d03e5e369",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2d03e5e369",
-    "was": {
-     "question": "Martin Surbeck and Barbara Fruth studied 30 years of records from six wild bonobo communities in the Democratic Republic of the Congo. On average, the females outranked about seven in ten of the males and won most of their quarrels with them. How do the females hold that power?",
-     "answer": "They team up against the males",
-     "choices": [
-      "They team up against the males",
-      "They are bigger than the males",
-      "Each is guarded by a big male",
-      "The grown males leave the group"
-     ],
-     "context": "Bonobo males are bigger and stronger, and the grown females are newcomers from other communities, not sisters. In 85 percent of the alliances the scientists saw, females joined forces against a male and made him back down. Sons stay in the community they were born in, while in their close cousins, the chimpanzees, the males hold the power."
-    },
-    "why": "The puzzle rested on a fact left out: the stem now says what a bonobo is and that the males are bigger and stronger, and the two choices that this kills are changed for live ones."
-   },
-   {
-    "round": "p3",
-    "from": "dd42ee31e4",
-    "was": {
-     "question": "Bonobos are apes, close cousins of the chimpanzee, and the males are bigger and stronger than the females. The grown females of a community are usually not even kin, for they have moved in from other communities. Martin Surbeck and Barbara Fruth studied 30 years of records from six wild communities in the Democratic Republic of the Congo. On average, the females still outranked about seven in ten of the males and won most of their quarrels with them. How do the females hold that power?",
-     "answer": "They team up against the males",
-     "choices": [
-      "They team up against the males",
-      "Each is backed by her brothers",
-      "Each is guarded by one big male",
-      "They keep out of the males' way"
-     ],
-     "context": "In 85 percent of the alliances the scientists saw, females joined forces against a male and made him back down. A female that joined in more often tended to rank higher. A female's brothers cannot help her, since sons stay in the community where they were born. Among chimpanzees the males hold the power."
-    },
-    "why": "as the abstract has it"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The puzzle rests on a fact left out: male bonobos are somewhat bigger and stronger than females. Without it, 'they are bigger' fits. Say it, and say in a word that a bonobo is an ape, close kin of the chimpanzee."
-  },
-  "check": {
-   "of": "485f48b0002b",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.mpg.de/24481870/female-bonobos-keep-males-in-check-with-solidarity",
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Drivers%20of%20female%20power%20in%20bonobos%22&resultType=core&format=json",
-    "https://sciencedaily.com/releases/2025/04/250424120801.htm"
-   ],
-   "note": "The abstract says that females rank higher when they form coalitions more often. I could not open the full paper to see whether that was measured for each female or for a whole community, so the context should not say 'A female that joined in more often'.",
-   "fix": [
-    [
-     "A female that joined in more often tended to rank higher.",
-     "The more often females teamed up, the higher they tended to rank.",
-     "as the abstract has it"
-    ]
-   ]
-  }
- },
  "dd10fdf71c": {
   "first": {
    "question": "A spotted hyena clan in Kenya can hold dozens of hyenas, and every one of them has a rank, from the top of the clan to the bottom. What mostly decides the rank a young hyena takes in its clan?",
@@ -428,6 +357,93 @@
      "card: since grown males join from other clans and rank below every hyena born there.",
      "since most grown males join from other clans and rank below the hyenas born there.",
      "about 60 percent are newcomers"
+    ]
+   ]
+  }
+ },
+ "dd42ee31e4": {
+  "first": {
+   "question": "Martin Surbeck and Barbara Fruth studied 30 years of records from six wild bonobo communities in the Democratic Republic of the Congo. On average, the females outranked about seven in ten of the males and won most of their quarrels with them. How do the females hold that power?",
+   "answer": "They team up against the males",
+   "choices": [
+    "They team up against the males",
+    "They are bigger than the males",
+    "Each is guarded by a big male",
+    "The grown males leave the group"
+   ],
+   "context": "Bonobo males are bigger and stronger, and the grown females are newcomers from other communities, not sisters. In 85 percent of the alliances the scientists saw, females joined forces against a male and made him back down. Sons stay in the community they were born in, while in their close cousins, the chimpanzees, the males hold the power."
+  },
+  "first_hash": "2d03e5e369",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2d03e5e369",
+    "was": {
+     "question": "Martin Surbeck and Barbara Fruth studied 30 years of records from six wild bonobo communities in the Democratic Republic of the Congo. On average, the females outranked about seven in ten of the males and won most of their quarrels with them. How do the females hold that power?",
+     "answer": "They team up against the males",
+     "choices": [
+      "They team up against the males",
+      "They are bigger than the males",
+      "Each is guarded by a big male",
+      "The grown males leave the group"
+     ],
+     "context": "Bonobo males are bigger and stronger, and the grown females are newcomers from other communities, not sisters. In 85 percent of the alliances the scientists saw, females joined forces against a male and made him back down. Sons stay in the community they were born in, while in their close cousins, the chimpanzees, the males hold the power."
+    },
+    "why": "The puzzle rested on a fact left out: the stem now says what a bonobo is and that the males are bigger and stronger, and the two choices that this kills are changed for live ones."
+   },
+   {
+    "round": "p3",
+    "from": "dd42ee31e4",
+    "was": {
+     "question": "Bonobos are apes, close cousins of the chimpanzee, and the males are bigger and stronger than the females. The grown females of a community are usually not even kin, for they have moved in from other communities. Martin Surbeck and Barbara Fruth studied 30 years of records from six wild communities in the Democratic Republic of the Congo. On average, the females still outranked about seven in ten of the males and won most of their quarrels with them. How do the females hold that power?",
+     "answer": "They team up against the males",
+     "choices": [
+      "They team up against the males",
+      "Each is backed by her brothers",
+      "Each is guarded by one big male",
+      "They keep out of the males' way"
+     ],
+     "context": "In 85 percent of the alliances the scientists saw, females joined forces against a male and made him back down. A female that joined in more often tended to rank higher. A female's brothers cannot help her, since sons stay in the community where they were born. Among chimpanzees the males hold the power."
+    },
+    "why": "as the abstract has it"
+   },
+   {
+    "round": "p5",
+    "from": "dd42ee31e4",
+    "was": {
+     "question": "Bonobos are apes, close cousins of the chimpanzee, and the males are bigger and stronger than the females. The grown females of a community are usually not even kin, for they have moved in from other communities. Martin Surbeck and Barbara Fruth studied 30 years of records from six wild communities in the Democratic Republic of the Congo. On average, the females still outranked about seven in ten of the males and won most of their quarrels with them. How do the females hold that power?",
+     "answer": "They team up against the males",
+     "choices": [
+      "They team up against the males",
+      "Each is backed by her brothers",
+      "Each is guarded by one big male",
+      "They keep out of the males' way"
+     ],
+     "context": "In 85 percent of the alliances the scientists saw, females joined forces against a male and made him back down. The more often females teamed up, the higher they tended to rank. A female's brothers cannot help her, since sons stay in the community where they were born. Among chimpanzees the males hold the power."
+    },
+    "why": "the stem did not rule out a guard"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The puzzle rests on a fact left out: male bonobos are somewhat bigger and stronger than females. Without it, 'they are bigger' fits. Say it, and say in a word that a bonobo is an ape, close kin of the chimpanzee."
+  },
+  "check": {
+   "of": "485f48b0002b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.mpg.de/24481870/female-bonobos-keep-males-in-check-with-solidarity",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Drivers%20of%20female%20power%20in%20bonobos%22&resultType=core&format=json",
+    "https://sciencedaily.com/releases/2025/04/250424120801.htm"
+   ],
+   "note": "The abstract says that females rank higher when they form coalitions more often. I could not open the full paper to see whether that was measured for each female or for a whole community, so the context should not say 'A female that joined in more often'.",
+   "fix": [
+    [
+     "A female that joined in more often tended to rank higher.",
+     "The more often females teamed up, the higher they tended to rank.",
+     "as the abstract has it"
     ]
    ]
   }

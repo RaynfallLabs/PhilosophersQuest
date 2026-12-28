@@ -35,42 +35,6 @@
    "needs": "Say how the program works: 'It takes no notice of lines or edges. It looks only at bright points on a dark ground and at the triangles they make with one another.' As told, 'a pattern all its own' matched against thousands sounds most like fingerprints."
   }
  },
- "731cfec1e7": {
-  "first": {
-   "question": "Biologists in Banff National Park, Alberta, gathered hair from grizzly bears and black bears in two ways. At lure traps, barbed wire round a pile of debris soaked in cattle blood and fish oil snagged hair from bears that stepped in to sniff. At rub trees, strips of barbed wire caught hair from bears that rubbed against the bark. DNA in each tuft named the bear and its sex. Which bears were least likely to leave hair at the lure traps?",
-   "answer": "Male grizzlies",
-   "choices": [
-    "Male grizzlies",
-    "Female grizzlies",
-    "Male black bears",
-    "Female black bears"
-   ],
-   "context": "The lure traps caught hair from female grizzlies and from black bears of both sexes at high rates, but from male grizzlies at very low rates, while the rub trees did well for grizzlies of both sexes and poorly for black bears. The team, which had set out to compare the two methods, suggests many males had met traps or been caught before and so kept out of the wire; counting bears both ways caught bears that either method alone would have missed."
-  },
-  "first_hash": "11380e187f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "11380e187f",
-    "was": {
-     "question": "Biologists in Banff National Park, Alberta, gathered hair from grizzly bears and black bears in two ways. At lure traps, barbed wire round a pile of debris soaked in cattle blood and fish oil snagged hair from bears that stepped in to sniff. At rub trees, strips of barbed wire caught hair from bears that rubbed against the bark. DNA in each tuft named the bear and its sex. Which bears were least likely to leave hair at the lure traps?",
-     "answer": "Male grizzlies",
-     "choices": [
-      "Male grizzlies",
-      "Female grizzlies",
-      "Male black bears",
-      "Female black bears"
-     ],
-     "context": "The lure traps caught hair from female grizzlies and from black bears of both sexes at high rates, but from male grizzlies at very low rates, while the rub trees did well for grizzlies of both sexes and poorly for black bears. The team, which had set out to compare the two methods, suggests many males had met traps or been caught before and so kept out of the wire; counting bears both ways caught bears that either method alone would have missed."
-    },
-    "why": "Any of the four bears fitted and the answer only made one ask why; the finding is now told and the question asks the team's reason (key changed; the card already teaches it)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The answer is an odd finding with no reason given, and it runs against what one would guess: any of the four fits. Say what lies behind it, if the study does (for instance, what big males do at rub trees and when), or ask instead what the count would have missed if the team had used only the lure traps."
-  }
- },
  "5eba31a298": {
   "first": {
    "question": "Mammoth teeth frozen in the Siberian ground still held DNA after more than a million years. Biologists now look for great crested newts, a protected species, by testing a jar of pond water for the DNA the newts shed from their skin and in their droppings. In an experiment, great crested newts and spadefoot toads were kept in test ponds, then taken out while the water went on being tested. For how long after could their DNA still be found?",
@@ -285,6 +249,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what the biologists were after (can fear alone, with no dog near, change what a hunter does?) and tell a fact that settles 'got used to it' and 'stayed away', such as what became of the crabs and fish of the shore by the month's end. Or tell that the raccoons fed far less all month and ask what that did to the crabs that they eat."
+  }
+ },
+ "f033041ae0": {
+  "first": {
+   "question": "Biologists in Banff National Park, Alberta, gathered hair from grizzly bears and black bears in two ways. At lure traps, barbed wire round a pile of debris soaked in cattle blood and fish oil snagged hair from bears that stepped in to sniff. At rub trees, strips of barbed wire caught hair from bears that rubbed against the bark. DNA in each tuft named the bear and its sex. Which bears were least likely to leave hair at the lure traps?",
+   "answer": "Male grizzlies",
+   "choices": [
+    "Male grizzlies",
+    "Female grizzlies",
+    "Male black bears",
+    "Female black bears"
+   ],
+   "context": "The lure traps caught hair from female grizzlies and from black bears of both sexes at high rates, but from male grizzlies at very low rates, while the rub trees did well for grizzlies of both sexes and poorly for black bears. The team, which had set out to compare the two methods, suggests many males had met traps or been caught before and so kept out of the wire; counting bears both ways caught bears that either method alone would have missed."
+  },
+  "first_hash": "11380e187f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "11380e187f",
+    "was": {
+     "question": "Biologists in Banff National Park, Alberta, gathered hair from grizzly bears and black bears in two ways. At lure traps, barbed wire round a pile of debris soaked in cattle blood and fish oil snagged hair from bears that stepped in to sniff. At rub trees, strips of barbed wire caught hair from bears that rubbed against the bark. DNA in each tuft named the bear and its sex. Which bears were least likely to leave hair at the lure traps?",
+     "answer": "Male grizzlies",
+     "choices": [
+      "Male grizzlies",
+      "Female grizzlies",
+      "Male black bears",
+      "Female black bears"
+     ],
+     "context": "The lure traps caught hair from female grizzlies and from black bears of both sexes at high rates, but from male grizzlies at very low rates, while the rub trees did well for grizzlies of both sexes and poorly for black bears. The team, which had set out to compare the two methods, suggests many males had met traps or been caught before and so kept out of the wire; counting bears both ways caught bears that either method alone would have missed."
+    },
+    "why": "Any of the four bears fitted and the answer only made one ask why; the finding is now told and the question asks the team's reason (key changed; the card already teaches it)."
+   },
+   {
+    "round": "p4",
+    "from": "731cfec1e7",
+    "was": {
+     "question": "Biologists in Banff National Park, Alberta, compared two ways to count its bears by the DNA in their hair. First, from late May to August, they set lure traps: a strand of barbed wire at about the height of a person's knee, strung round a heap of old wood that reeked of cattle blood and fish oil. A bear that stepped in to sniff left some hair on the wire. Second, they nailed short strips of barbed wire to trees that bears rub against. The lure traps did well with black bears and with female grizzlies, but the chance that they would catch hair from any one male grizzly was very low, though the rubbing trees showed that plenty of males lived there. In the 1990s other biologists had caught grizzlies alive in the same valley to fit them with radio collars, and other counts had just been made with lure traps to the north and south of it. What did the team think might have kept males out of the lure traps?",
+     "answer": "They had learned to be wary of traps",
+     "choices": [
+      "They had learned to be wary of traps",
+      "They were too big to step over the wire",
+      "They were afraid of meeting black bears",
+      "They were asleep when the traps were set"
+     ],
+     "context": "The team thought it plausible that many of the males had been caught before, or had met such traps on their travels, and so did not go in to look. It was a suggestion and not a proof. Male grizzlies may also spend less time in the parts of the valley that are busy with people, where many of the traps stood. Counting the bears in both ways found bears that either way alone would have missed."
+    },
+    "why": "a blind reader asked why only the males should have learned"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The answer is an odd finding with no reason given, and it runs against what one would guess: any of the four fits. Say what lies behind it, if the study does (for instance, what big males do at rub trees and when), or ask instead what the count would have missed if the team had used only the lure traps."
   }
  }
 }

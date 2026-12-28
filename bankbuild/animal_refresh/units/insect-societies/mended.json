@@ -154,69 +154,6 @@
    ]
   }
  },
- "8e04c5e04c": {
-  "first": {
-   "question": "An army ant colony of hundreds of thousands raids across the rainforest floor by day. What shelters its queen and young at night?",
-   "answer": "The workers' own bodies, hooked together",
-   "choices": [
-    "The workers' own bodies, hooked together",
-    "A mound of soil the workers pile up",
-    "Leaves the workers sew together with silk",
-    "Paper walls the workers chew from wood"
-   ],
-   "context": "In its wandering weeks the colony moves on almost every night, and it never builds a lasting nest. The workers cling to one another by little hooks on their feet, layer on layer, into a living nest called a bivouac, with the queen and the larvae in the middle; in the morning it melts back into marching ants."
-  },
-  "first_hash": "7e60f7bc13",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "7e60f7bc13",
-    "was": {
-     "question": "An army ant colony of hundreds of thousands raids across the rainforest floor by day. What shelters its queen and young at night?",
-     "answer": "The workers' own bodies, hooked together",
-     "choices": [
-      "The workers' own bodies, hooked together",
-      "A mound of soil the workers pile up",
-      "Leaves the workers sew together with silk",
-      "Paper walls the workers chew from wood"
-     ],
-     "context": "In its wandering weeks the colony moves on almost every night, and it never builds a lasting nest. The workers cling to one another by little hooks on their feet, layer on layer, into a living nest called a bivouac, with the queen and the larvae in the middle; in the morning it melts back into marching ants."
-    },
-    "why": "The stem did not say that army ants keep moving and never build, so a mound or sewn leaves fitted; it now does."
-   },
-   {
-    "round": "p2",
-    "from": "f149258d55",
-    "was": {
-     "question": "A colony of army ants in a South American rainforest may hold hundreds of thousands of ants. In its wandering weeks it hunts across the forest floor by day, and almost every night it moves to a new place. It has no time to build a nest. Yet its queen and her young need shelter each time the ants stop. What shelters them?",
-     "answer": "The workers' own bodies, hooked together",
-     "choices": [
-      "The workers' own bodies, hooked together",
-      "A mound of soil the workers pile up",
-      "Leaves the workers sew together with silk",
-      "Paper walls the workers chew from wood"
-     ],
-     "context": "The workers cling to one another by little hooks on their feet, layer on layer, into a living nest about a metre across. It is called a bivouac, and the queen and the larvae are in the middle. In the morning it melts back into marching ants."
-    },
-    "why": "lack of time not the cause"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that army ants are always on the move: they strip a stretch of forest bare, march on, and seldom stay long enough to build. As told, a mound of soil or a nest of sewn leaves fits, for other ants do both."
-  },
-  "check": {
-   "of": "cc0c4d318804",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://grokipedia.com/page/Eciton_burchellii",
-    "https://animaldiversity.org/accounts/Eciton_burchellii/",
-    "https://en.wikipedia.org/wiki/Bivouac_(ants)"
-   ]
-  }
- },
  "b444245f1c": {
   "first": {
    "question": "Honeypot ants nest underground in the dry lands of the American Southwest and Mexico. After rain the desert blooms and food is easy to find, but then come long months with almost none. Where does the colony keep its store of food?",
@@ -410,6 +347,85 @@
      "The queen rides in the middle, the young are carried along too, and the raft can drift for days.",
      "larger young lie underneath"
     ]
+   ]
+  }
+ },
+ "fab4f1103e": {
+  "first": {
+   "question": "An army ant colony of hundreds of thousands raids across the rainforest floor by day. What shelters its queen and young at night?",
+   "answer": "The workers' own bodies, hooked together",
+   "choices": [
+    "The workers' own bodies, hooked together",
+    "A mound of soil the workers pile up",
+    "Leaves the workers sew together with silk",
+    "Paper walls the workers chew from wood"
+   ],
+   "context": "In its wandering weeks the colony moves on almost every night, and it never builds a lasting nest. The workers cling to one another by little hooks on their feet, layer on layer, into a living nest called a bivouac, with the queen and the larvae in the middle; in the morning it melts back into marching ants."
+  },
+  "first_hash": "7e60f7bc13",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7e60f7bc13",
+    "was": {
+     "question": "An army ant colony of hundreds of thousands raids across the rainforest floor by day. What shelters its queen and young at night?",
+     "answer": "The workers' own bodies, hooked together",
+     "choices": [
+      "The workers' own bodies, hooked together",
+      "A mound of soil the workers pile up",
+      "Leaves the workers sew together with silk",
+      "Paper walls the workers chew from wood"
+     ],
+     "context": "In its wandering weeks the colony moves on almost every night, and it never builds a lasting nest. The workers cling to one another by little hooks on their feet, layer on layer, into a living nest called a bivouac, with the queen and the larvae in the middle; in the morning it melts back into marching ants."
+    },
+    "why": "The stem did not say that army ants keep moving and never build, so a mound or sewn leaves fitted; it now does."
+   },
+   {
+    "round": "p2",
+    "from": "f149258d55",
+    "was": {
+     "question": "A colony of army ants in a South American rainforest may hold hundreds of thousands of ants. In its wandering weeks it hunts across the forest floor by day, and almost every night it moves to a new place. It has no time to build a nest. Yet its queen and her young need shelter each time the ants stop. What shelters them?",
+     "answer": "The workers' own bodies, hooked together",
+     "choices": [
+      "The workers' own bodies, hooked together",
+      "A mound of soil the workers pile up",
+      "Leaves the workers sew together with silk",
+      "Paper walls the workers chew from wood"
+     ],
+     "context": "The workers cling to one another by little hooks on their feet, layer on layer, into a living nest about a metre across. It is called a bivouac, and the queen and the larvae are in the middle. In the morning it melts back into marching ants."
+    },
+    "why": "lack of time not the cause"
+   },
+   {
+    "round": "p5",
+    "from": "8e04c5e04c",
+    "was": {
+     "question": "A colony of army ants in a South American rainforest may hold hundreds of thousands of ants. In its wandering weeks it hunts across the forest floor by day, and almost every night it moves to a new place. It never builds a lasting nest. Yet its queen and her young need shelter each time the ants stop. What shelters them?",
+     "answer": "The workers' own bodies, hooked together",
+     "choices": [
+      "The workers' own bodies, hooked together",
+      "A mound of soil the workers pile up",
+      "Leaves the workers sew together with silk",
+      "Paper walls the workers chew from wood"
+     ],
+     "context": "The workers cling to one another by little hooks on their feet, layer on layer, into a living nest about a metre across. It is called a bivouac, and the queen and the larvae are in the middle. In the morning it melts back into marching ants."
+    },
+    "why": "a quick mound for one night still fitted"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that army ants are always on the move: they strip a stretch of forest bare, march on, and seldom stay long enough to build. As told, a mound of soil or a nest of sewn leaves fits, for other ants do both."
+  },
+  "check": {
+   "of": "cc0c4d318804",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Eciton_burchellii",
+    "https://animaldiversity.org/accounts/Eciton_burchellii/",
+    "https://en.wikipedia.org/wiki/Bivouac_(ants)"
    ]
   }
  }

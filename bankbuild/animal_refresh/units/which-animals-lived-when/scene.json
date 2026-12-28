@@ -82,5 +82,47 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b23"
+ },
+ "9f129f8b5a": {
+  "retell": "An opossum-sized mammal from 125 million years ago in China had the bones of a young animal in its stomach; adults of that animal had a beak, ate plants, walked on two legs and were near 2 metres long. What was it?",
+  "guessed": [
+   "that it was not a big bird"
+  ],
+  "could_be": [
+   "a young dinosaur",
+   "a young flightless bird"
+  ],
+  "fits": {
+   "A young pterosaur": "no, pterosaurs flew and did not walk on two legs eating plants",
+   "A young lizard": "no, lizards have no beak and go on four legs",
+   "A young dinosaur": "could be: a beak, plants, two legs, 2 metres and the date all fit",
+   "A young crocodile": "no, no beak, eats meat, goes on four legs"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b01"
+ },
+ "bb01ab9e2b": {
+  "retell": "Dimetrodon, a sail-backed four-legged hunter, is sold with toy dinosaurs but was not one; its bones are in rock 272 to 295 million years old and there were no birds or mammals. When did it live?",
+  "guessed": [
+   "when the first dinosaurs came, to place it before them",
+   "in what form the answer is wanted, since the stem already gives a date"
+  ],
+  "could_be": [
+   "before the first dinosaurs",
+   "in the Permian period",
+   "272 to 295 million years ago"
+  ],
+  "fits": {
+   "Alongside Stegosaurus and Allosaurus": "no, those are Jurassic, far younger than 272 million years",
+   "Long before the first dinosaurs": "could be: 272 million years and more is before dinosaurs, and there were no mammals yet",
+   "Soon after the dinosaurs died out": "no, that is only 66 million years ago, with birds and mammals about",
+   "Alongside T. rex and Triceratops": "no, that is close to 66 million years ago"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b01"
  }
 }
