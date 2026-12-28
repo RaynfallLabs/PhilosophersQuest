@@ -155,3 +155,17 @@ F40. "Jefferson owned over 600 slaves throughout his life, including at his Mont
 
 F41. Jean-Jacques Rousseau (Geneva, 1712-1778), Emile (1762): "human beings are born inherently good, with vices arising not from innate depravity but from societal corruption" (Grokipedia). The book's first sentence in Foxley's translation is "God makes all things good; man meddles with them and they become evil" (as recorded, with its Gutenberg source, in kant-bentham-and-mill F28). In plain words: people are born good, and the world around them spoils them (wrong choice for the saddles letter).
    https://grokipedia.com/page/Emile,_or_On_Education ; https://www.gutenberg.org/files/5427/5427-h/5427-h.htm
+
+## Mending, round p1, 2026-12-27 (new facts, checked on the web that day)
+
+F42. WHAT THE SUMMARY VIEW ARGUED (Avalon text): "the British parliament has no right to exercise authority over us"; the colonists speak as "claiming their rights, as derived from the laws of nature, and not as the gift of their chief magistrate"; "kings are the servants, not the proprietors of the people". Jefferson wrote it in 1774 for the delegates to the First Continental Congress, over the king's and Parliament's answer to the Boston Tea Party (Wikipedia). With F18.
+   https://avalon.law.yale.edu/18th_century/jeffsumm.asp ; https://en.wikipedia.org/wiki/A_Summary_View_of_the_Rights_of_British_America
+
+F43. FROM ASHLEY'S HOUSE TO THE BOOK. SEP: "In 1666 Lord Ashley, one of the richest men in England, came to Oxford in order to drink some medicinal waters there"; Locke had been studying medicine; "As a result of this encounter, Ashley invited Locke to come to London as his personal physician." "We now know that the Two Treatises of Government were written during the Exclusion crisis in 1681." Grokipedia (Two Treatises): Locke was "secretary and political confidant" to Ashley (by then Earl of Shaftesbury), "leader of the Exclusionist Whigs"; he began the book "amid the political ferment of the Exclusion Crisis (1679-1681)", when Parliament "sought to bar James from the throne via three Exclusion Bills".
+   https://plato.stanford.edu/entries/locke/ ; https://grokipedia.com/page/Two_Treatises_of_Government
+
+F44. WHAT ASHLEY'S SIDE FEARED. Shaftesbury was the "principal leader" of those who would keep James, King Charles II's Catholic brother, from the throne; they feared "absolutist rule akin to Louis XIV's France" and "absolutist governance unchecked by legislative oversight" (Grokipedia, Exclusion Crisis). Wikipedia: he "headed the movement to bar the Catholic heir, James II, from the royal succession". In plain words: they feared that James would rule just as he pleased.
+   https://grokipedia.com/page/Exclusion_Crisis ; https://en.wikipedia.org/wiki/Anthony_Ashley_Cooper,_1st_Earl_of_Shaftesbury
+
+F45. OTHER BOOKS (wrong choices for F43). Machiavelli's The Prince (written 1513, printed 1532): "a concise treatise offering pragmatic counsel to rulers" on gaining and keeping power (Grokipedia). Filmer's Patriarcha (printed 1680): kings are "accountable to God alone" (F10, F11). WILLIAM HARVEY (born Folkestone, Kent, 1 April 1578; died 3 June 1657), "English physician and anatomist", showed in De Motu Cordis (1628) that the heart drives the blood round and round the body (Grokipedia).
+   https://grokipedia.com/page/The_Prince ; https://grokipedia.com/page/Two_Treatises_of_Government ; https://grokipedia.com/page/William_Harvey

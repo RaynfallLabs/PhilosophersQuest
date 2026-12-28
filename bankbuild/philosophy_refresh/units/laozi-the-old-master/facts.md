@@ -181,3 +181,44 @@ F49. Note on F44 and F45: checked for ebf0fb368a but not used. Sun Tzu's III.2 (
 
 F50. Sources for F49 (checked 2026-12-07): Daodejing ch. 68, D. C. Lau: "One who excels in defeating his enemy does not join issue;"; ch. 58, Legge: "Misery!—happiness is to be found by its side! Happiness!—misery lurks beneath it!" Context and note only; no question keys them.
    https://www.centertao.org/essays/tao-te-ching/dc-lau/chapter-68-commentary/ ; https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+## Mending, round p1, 2026-12-27 (new facts, checked on the web that day)
+
+F51. QUOTATION. Softness. Daodejing ch. 78 (Legge): "There is nothing in the world more soft and weak than water, and yet for attacking things that are firm and strong there is nothing that can take precedence of it"; "Every one in the world knows that the soft overcomes the hard". (Setting only: history keys ch. 78.) Plain: Laozi's book praises what is soft over what is hard; with ch. 64 (F15) it praises what is small.
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F52. QUOTATION. Wanting more. Daodejing ch. 46 (Legge): "no calamity greater than to be discontented with one's lot"; "no fault greater than the wish to be getting". Plain: no fault is greater than always wanting more.
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F53. QUOTATION. More of ch. 80 (Legge; see F20): "They should think their (coarse) food sweet; their (plain) clothes beautiful; their (poor) dwellings places of rest; and their common (simple) ways sources of enjoyment." Plain: the people of the little land are content with what they have.
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F54. QUOTATION. What the people of the age wanted, ch. 67 (Legge; goes on from F22): "Now-a-days they give up gentleness and are all for being bold; economy, and are all for being liberal; the hindmost place, and seek only to be foremost;—(of all which the end is) death." Plain: people wanted only to be bold, to spend freely and to come first, and it would be the death of them.
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F55. QUOTATION. The end of ch. 17. D. C. Lau: "The people all say, 'It happened to us naturally.'"; Legge: "We are as we are, of ourselves!" Plain: when the best ruler's work is done, the people say that it came about by itself.
+   https://www.centertao.org/essays/tao-te-ching/dc-lau/chapter-17-commentary/ ; https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F56. QUOTATION. Letting people be. Daodejing ch. 57 (Legge): "I will do nothing (of purpose), and the people will be transformed of themselves". Plain: things go best when nobody forces them.
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F57. QUOTATION. Why be kind to a man who does one wrong. Daodejing ch. 49 (Legge): "To those who are good (to me), I am good; and to those who are not good (to me), I am also good;—and thus (all) get to be good."
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F58. QUOTATION. Showing off. Daodejing ch. 24 (Legge): "he who displays himself does not shine".
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F59. QUOTATION. No name. Daodejing ch. 32 (Legge): "The Tao, considered as unchanging, has no name."; ch. 1: "The name that can be named is not the enduring and unchanging name." (Setting only; history keys the opening line.)
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F60. QUOTATIONS (wrong choices for F18). Confucius on words. Analects 15.40 (Legge): "In language it is simply required that it convey the meaning." Analects 20.3 (Legge): "Without knowing the force of words, it is impossible to know men." He held that words can do their work, where Laozi held that they fall short of the Dao.
+   https://www.gutenberg.org/cache/epub/3330/pg3330-images.html
+
+F61. GAOZI on water (wrong choice for F14). Mencius 6A2 (Legge): "Man's nature is indifferent to good and evil, just as the water is indifferent to the east and west." Plain: people can be led to good or bad, as water is led east or west. (Used as setting by mencius-and-xunzi; keyed nowhere.)
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11
+
+F62. SUN TZU on water (wrong choice for F14). The Art of War VI.29-30 (Lionel Giles): "Military tactics are like unto water; for water in its natural course runs away from high places and hastens downwards. So in war, the way is to avoid what is strong and to strike at what is weak." (sun-tzu-and-the-art-of-war facts.) And I.18: "All warfare is based on deception." (wrong choice for F23; keyed by sun-tzu-and-the-art-of-war, T2.)
+   https://www.gutenberg.org/files/132/132-h/132-h.htm
+
+F63. WHAT KINGS OF THE AGE WANTED, AND MENCIUS'S HOPES (setting and wrong choices for F20). Mencius 1A3 (Legge), King Hui of Liang: "the people of the neighboring kingdoms do not decrease, nor do my people increase. How is this?" (kings wanted more people, as well as more land, F24, and more soldiers, F35). 1A6: asked how the kingdom could be settled, Mencius said, "It will be settled by being united under one sway", by a ruler "who has no pleasure in killing men". 1A7: under a kind king "all the farmers" would "wish to plough in your Majesty's fields" and "all travelling strangers" would wish to use his roads. Plain: one great land joined under a kind king; a land so kindly ruled that strangers flock to it.
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter01

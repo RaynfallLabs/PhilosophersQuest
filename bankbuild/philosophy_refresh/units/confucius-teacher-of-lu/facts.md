@@ -142,3 +142,23 @@ F35. QUOTATION (context only). Analects 13.2 (Legge): "Chung-kung ... asked abou
 
 F36. After his return to Lu in 484 BC Confucius never left it again: he "returned to Lu in 484 BCE" and "died in 479 BCE at the age of 73 from natural causes in his home state of Lu" (Grokipedia; F19, F25). So "he left Lu again to look for a ruler who would use him" is false of his last years (looking for such a ruler was the aim of his earlier wandering, which the history bank keys; used here only as a wrong choice).
    https://grokipedia.com/page/Confucius
+
+## Added for the scene mend (2026-12-27)
+
+F37. The years of travel and the return (Grokipedia, Confucius): from 497 BC "a 14-year period of wandering across multiple states", in which he "sought rulers amenable to adopting his principles of moral governance"; the states' leaders "favored pragmatic power maneuvers", and no ruler took up his program; back in Lu he "rejected offers to resume official duties" and chose teaching and scholarship. SEP: he had to "continue to travel in search of an incorrupt ruler."
+   https://grokipedia.com/page/Confucius ; https://plato.stanford.edu/entries/confucius/
+
+F38. Music and character. Analects 8.8, SEP's translation: "Raise yourself up with the Classic of Odes. Establish yourself with ritual. Complete yourself with music." (Legge in F17: "It is from Music that the finish is received.") Grokipedia: music was "a primary vehicle for achieving inner harmony and emotional regulation", and he called the Shao "perfectly beautiful and perfectly good". In plain words: good music helps to form a person's character. That is why the old songs and music mattered to him.
+   https://plato.stanford.edu/entries/confucius/ ; https://www.gutenberg.org/cache/epub/3330/pg3330.txt ; https://grokipedia.com/page/Confucius
+
+F39. Years in office (Grokipedia): he entered Lu's service about 501 BC, rose to be minister "responsible for criminal law and penal enforcement", and "resigned without formal leave" in 498 BC. So he held high office for only a few years (F8), and spent most of his life studying and teaching.
+   https://grokipedia.com/page/Confucius
+
+F40. Force or goodness (Grokipedia): Confucius rejected "rule by force in favor of leading by exemplary character." (The rival view, fear and punishment, is F22a and b.)
+   https://grokipedia.com/page/Confucius
+
+F41. QUOTATION. Serving parents, Analects 2.5 (Legge): "That parents, when alive, be served according to propriety; that, when dead, they should be buried according to propriety; and that they should be sacrificed to according to propriety." And 2.7: "without reverence, what is there to distinguish the one support given from the other?" With 4.18 (F15): a son serves and honors his parents all their lives, and still may tell them, gently, that they are wrong.
+   https://www.gutenberg.org/cache/epub/3330/pg3330.txt
+
+F42. Taiwan is an island off the southeast coast of China (geography, for placing F29).
+   https://en.wikipedia.org/wiki/Taiwan

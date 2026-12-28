@@ -135,3 +135,32 @@ F31. QUOTATION. More of the Foolish Old Man's tale (Lionel Giles, Taoist Teachin
 
 F32. Laozi's Daodejing is a book of sayings, not tales: "comprising roughly 5,000 characters organized into 81 short, aphoristic chapters of poetic and paradoxical prose" (Grokipedia). Checked 2026-12-07.
    https://grokipedia.com/page/Tao_Te_Ching
+
+## Mending, round p1, 2026-12-27 (new facts, checked on the web that day)
+
+F33. QUOTATION. WHAT LIU XIANG SAID THE THREE HOMES SHOWED. Right after the tale of the graveyard, the market and the school the Lienü zhuan adds: "The gentleman says, 'Mencius' mother understood enculturation by immersion.'" (the page's note takes the gentleman to be Liu Xiang himself). Plain: she knew that a child takes in the life around him. The family moves twice (graveyard to market, market to school), so there are three homes; the idiom says "three moves".
+   https://cyh.rrchnm.org/primary-sources/189.html
+
+F34. HAN FEIZI ON WINNING OVER A KING. Shiji 63: 然韓非知說之難，為《說難》書甚具，終死於秦，不能自脫。 ("Han Fei understood how hard persuasion is, and he wrote 'The Difficulties of Persuasion' very fully, yet in the end he died in Qin and could not save himself.") Sima Qian then copies the essay out; it opens: 凡說之難，非吾知之有以說之難也 ... 凡說之難，在知所說之心，可以吾說當之。 ("The difficulty of persuading is not the difficulty of knowing what to say ... The difficulty lies in knowing the heart of the man to be persuaded, so that my words can fit it.") Wikipedia: because of his stutter he "could not properly present his ideas in court"; the king of Han "did not agree to employ him". Plain: one of his essays is about how hard it is to win a king over with words.
+   https://zh.wikisource.org/wiki/史記/卷063 ; https://en.wikipedia.org/wiki/Han_Fei
+
+F35. WHY THE OLD WAYS NO LONGER FIT, "The Five Vermin": in the oldest times "the people were few whereas goods were plenty; hence people did not compete"; that age had passed, and Han Feizi held that the way of ruling must change with it (SEP, Legalism).
+   https://plato.stanford.edu/entries/chinese-legalism/
+
+F36. MENCIUS ON YAO AND SHUN. Mencius 3A1 (Legge): when he spoke he "always made laudatory reference to Yao and Shun." So he was one of the teachers who praised both kings.
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter05
+
+F37. QUOTATION. The end of the man of Song (Mencius 2A2, Legge; see F13): "They who assist it to grow long, pull out their corn. What they do is not only of no benefit to the nature, but it also injures it." Plain: some people harm their own spirit just when they mean to do it good.
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter03
+
+F38. THE ZHUANGZI'S TALKERS. SEP: its "central feature is the parable, typified as a discussion between imaginary or real interlocutors"; "Some discussants are animals (real and fictional fish, birds, snakes), a talking skull"; the tales are "Typically short, pithy, and amusing". Wikipedia: Zhuang Zhou "carries the arguments to absurdity to demonstrate the limitations of human knowledge". Giles, ch. 1: "Small knowledge has not the compass of great knowledge". Plain: a book of playful tales in which birds, fish and even a skull talk, and which laughs at people sure that they know everything.
+   https://plato.stanford.edu/entries/zhuangzi/ ; https://en.wikipedia.org/wiki/Zhuangzi_(book) ; https://gutenberg.org/cache/epub/59709/pg59709-images.html
+
+F39. QUOTATION (wrong choice for F14). Mencius 1A5 (Legge), on bad rulers: they "rob their people of their time, so that they cannot plough and weed their fields." Plain: rulers who take farmers away from their plowing.
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter01
+
+F40. MENCIUS ON BEING BORN GOOD. Mencius 6A6 (Legge), on the beginnings of goodness that every person has: "Seek and you will find them. Neglect and you will lose them." (Keyed in other words by mencius-and-xunzi, T2; context only here.)
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11
+
+F41. SUN TZU (wrong choice for F34). The Art of War III.2 (Lionel Giles): "supreme excellence consists in breaking the enemy's resistance without fighting." (laozi-the-old-master F37; keyed by sun-tzu-and-the-art-of-war, T2.) Plain: how a general can win a war without a battle.
+   https://www.gutenberg.org/files/132/132-h/132-h.htm

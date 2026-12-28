@@ -146,3 +146,17 @@ F37. JAIN ASCETICS GO BAREFOOT; WHAT THE BROOM IS FOR. Grokipedia (Ahimsa in Jai
 
 F38. THE KANDAHAR ROCK (the place and the Greeks; its words are F25). Grokipedia (Kandahar Bilingual Rock Inscription): "carved into the limestone rock face on the mountainside of Chehel Zina", near Kandahar, Afghanistan, "commissioned by the Mauryan emperor Ashoka around 260 BCE in the 10th year of his reign", in Greek and Aramaic; the Greek says that "ten years after his coronation" King Piyadasi showed piety to men; the area held "Greek-speaking settlers, known as Yonas in Ashokan texts", "remnants of Alexander the Great's campaigns and subsequent Seleucid colonization". Wikipedia: the edict "shows the presence of a sizable Greek population in the area". The Greek text (Carratelli, Wikipedia): "And the king abstains from (killing) living beings, and other men and those who (are) huntsmen and fishermen of the king have desisted from hunting." The Aramaic text: only a few animals are killed for the king's table, and "those men who catch fish (i.e. the fishermen) are subject to prohibition". Nothing in either text says the huntsmen became soldiers, fed the poor with their catch, or hunted only beasts that harmed herds.
    https://grokipedia.com/page/Kandahar_Bilingual_Rock_Inscription ; https://en.wikipedia.org/wiki/Kandahar_Bilingual_Rock_Inscription
+
+## Mending, round p1, 2026-12-27 (new facts, checked on the web that day)
+
+F39. HOW THE GREEKS WORSHIPPED. "Worship in Greece typically consisted of sacrificing domestic animals at the altar with hymn and prayer"; bulls or oxen, cows, sheep (the most common), goats and pigs; parts were "burnt as the deity's portion of the offering" and the people ate the meat (Wikipedia, Ancient Greek religion). Grokipedia (Animal sacrifice): "Typically involving bovines, sheep, goats, or pigs"; "The thighbones, fat, and gall were burned as an offering to the gods." Setting for F17.
+   https://en.wikipedia.org/wiki/Ancient_Greek_religion ; https://grokipedia.com/page/Animal_sacrifice
+
+F40. THE ALTAR OF HORNS at Delos (wrong choice for F17). Callimachus, Hymn to Apollo, l. 60 and after (Mair): "Artemis hunted and brought continually the heads of Cynthian goats and Phoebus plaited an altar"; "of horns framed he the altar". (Cynthus is the hill on Delos.) Diogenes Laertius 8.13 (F17) says that the altar where Pythagoras worshipped stood BEHIND this one.
+   https://topostext.org/work/121 ; https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII
+
+F41. WHAT JAINS DO BECAUSE OF AHIMSA (Grokipedia, Ahimsa in Jainism): the diet "prohibits the consumption of meat, fish, eggs, and honey"; "Night eating is forbidden to avoid accidental harm to nocturnal creatures"; Jains drink "only boiled and filtered water through multi-layered cloth sieves", so that no tiny water creature is swallowed. Ahimsa extends to "all jivas, or souls, classified by their sensory capacities from one to five senses": every living thing, great or small, has a soul.
+   https://grokipedia.com/page/Ahimsa_in_Jainism
+
+F42. ASHOKA'S WAR AND HIS SORROW (setting only; history and kautilya-and-ashoka key it). Rock Edict 13 (Dhammika): "One hundred and fifty thousand were deported, one hundred thousand were killed and many more died"; "Now Beloved-of-the-Gods feels deep remorse for having conquered the Kalingas." Rock Edict 4: he "promotes restraint in the killing and harming of living beings".
+   https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html

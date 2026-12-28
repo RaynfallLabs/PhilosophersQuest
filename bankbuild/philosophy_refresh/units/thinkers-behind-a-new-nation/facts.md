@@ -160,3 +160,21 @@ F40. Mercy Otis Warren (Grokipedia): The Adulateur (1772), a satire of Governor 
 
 F41. John Dickinson's Letters from a Farmer in Pennsylvania (Grokipedia): published under the pseudonym "A Farmer in Pennsylvania", "serially in the Pennsylvania Chronicle and Universal Advertiser", a weekly Philadelphia newspaper, from 2 December 1767 to 15 February 1768; Dickinson, "a prominent Pennsylvania lawyer", "relied on English legal precedents and treatises" (with F31).
    https://grokipedia.com/page/Letters_from_a_Farmer_in_Pennsylvania
+
+
+## Added in the mending (2026-12-27)
+
+F42. Franklin on arguing for its own sake (Autobiography, of himself and John Collins as boys in Boston): "very fond we were of argument"; this "disputatious turn" is apt to become "a very bad habit", which, besides "souring and spoiling the conversation", brings "disgusts and, perhaps enmities". The Junto (with F17): formed "in the autumn of the preceding year" (1727) of "most of my ingenious acquaintance"; debates "under the direction of a president"; flat contradiction was banned "to prevent warmth"; queries "on any point of Morals, Politics, or Natural Philosophy".
+   https://www.gutenberg.org/files/20203/20203-h/20203-h.htm
+
+F43. The Constitutional Convention sat in Philadelphia from 25 May to 17 September 1787, about four months of long and heated debate (near impasse over representation by early July). 39 of the 55 delegates who attended signed; George Mason and Elbridge Gerry were among those who refused (Grokipedia). Franklin's speech, on the last day, asked every member to sign (F20).
+   https://grokipedia.com/page/Constitutional_Convention_(United_States)
+
+F44. Cicero, On Old Age, ch. 6 (Cato speaking; Shuckburgh): "The great affairs of life are not performed by physical strength, or activity, or nimbleness of body," but "by deliberation, character, expression of opinion", which old age as a rule has in greater degree. In plain words: old men judge great matters better than young ones (a wrong choice for F20, with F35).
+   https://www.gutenberg.org/files/2808/2808-h/2808-h.htm
+
+F45. Patrick Henry was born "on May 29, 1736, at Studley, the family plantation in Hanover County", Virginia (Grokipedia). So Henry, Adams and Jefferson (F28) were all born in the colonies, and Paine was not (F4).
+   https://grokipedia.com/page/Patrick_Henry
+
+F46. Why people need government, by Paine (Common Sense, first section): "Society is produced by our wants, and government by our wickedness"; government does its good by restraining our vices.
+   https://www.gutenberg.org/files/147/147-h/147-h.htm

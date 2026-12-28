@@ -188,3 +188,24 @@ F50. How the Laches ends (Jowett, 199e-201a). Socrates: "Then, Nicias, we have n
 
 F51. Parmenides questions the young Socrates in Plato's Parmenides: "the elderly Eleatic philosopher Parmenides and his student Zeno engage a youthful Socrates", "recounting events from about 450 BCE when Parmenides and Zeno visited Athens"; Socrates is "around 20" and "Parmenides interrogates Socrates on the theory of Forms"; the meeting is probably invented (Grokipedia, Parmenides (dialogue)). Parmenides does not appear in the Euthyphro.
    https://grokipedia.com/page/Parmenides_(dialogue)
+
+
+## Added in the mending (2026-12-27)
+
+F52. The cook and the doctor (Plato, Gorgias 464d-e, Jowett; Socrates says it to Polus, with Gorgias present): "if the physician and the cook had to enter into a competition in which children were the judges", or men with no more sense than children, over which of them best understands the goodness or badness of food, "the physician would be starved to death."
+   https://classics.mit.edu/Plato/gorgias.html
+
+F53. What was going wrong before Zeus's gift (Protagoras 322a-c, Jowett, with F25): "mankind at first lived dispersed, and there were no cities"; they had speech, houses, clothes and food from the earth, but "they were destroyed by the wild beasts"; "when they were gathered together, having no art of government, they evil intreated one another", and were scattered again. Hermes's example of an art given to a few: "one skilled individual having enough of medicine or of any other art for many unskilled ones".
+   https://classics.mit.edu/Plato/protagoras.html
+
+F54. The question that Protagoras answers at 318a (Protagoras, Jowett). Socrates says of his young friend Hippocrates of Athens (not the physician of Cos): "he would like to know what will happen to him if he associates with you". Protagoras's reply is F24.
+   https://classics.mit.edu/Plato/protagoras.html
+
+F55. Impiety (asebeia) was a crime in classical Athens: any citizen could bring the charge, and a large jury of citizens judged it; penalties ran from fines and exile to death. Socrates was tried for it in 399 BC (Grokipedia).
+   https://grokipedia.com/page/Asebeia
+
+F56. More of the Laches (Jowett). The fathers, Lysimachus and Melesias, ask which "studies or pursuits are likely to be most improving" to their sons. Socrates asks whether "a good decision is based on knowledge and not on numbers" (184e). He shows Nicias that his definition makes courage, "instead of being a part of virtue only", "all virtue" (199e), though they had agreed that it is a part. Laches and Nicias tell the fathers to turn to Socrates for the boys; he answers "we are all in the same perplexity, why should one of us be preferred to another?" and gives the advice in F50.
+   https://classics.mit.edu/Plato/laches.html
+
+F57. Hope in Pandora's jar (Hesiod, Works and Days): "Only Hope remains confined within the jar under its rim" (Grokipedia). (A wrong choice for Zeus's gift.)
+   https://grokipedia.com/page/Pandora's_box

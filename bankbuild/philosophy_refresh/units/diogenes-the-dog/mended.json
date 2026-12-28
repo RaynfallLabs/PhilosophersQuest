@@ -179,42 +179,6 @@
    "needs": "Who Diogenes was: a Greek who slept in a big storage jar, owned a cloak and a bag, and laughed at people who worked themselves weary for fine things. As it stands the anger of Zeus, living as if asleep, and the fear of death all fit."
   }
  },
- "a9822aaac0": {
-  "first": {
-   "question": "An old story says that pirates seized Diogenes at sea and put him up for sale as a slave in Crete, where Xeniades, a rich man of Corinth, bought him. When friends offered to pay his price and set him free, Diogenes called them simpletons. What reason did he give?",
-   "answer": "Fear, not being sold, is what makes a man a slave",
-   "choices": [
-    "Fear, not being sold, is what makes a man a slave",
-    "A man who takes money from others sells himself into bondage",
-    "Some people are slaves by nature, born to obey others",
-    "A man owes obedience to those who raised and fed him"
-   ],
-   "context": "Diogenes said that lions are not the slaves of those who feed them, but those who feed them are at the mercy of the lions, for fear is the mark of the slave. Xeniades soon put him in charge of his sons and his whole house in Corinth, where Diogenes lived out his life. Socrates said that men who took fees for their company sold themselves into bondage, Aristotle taught that some people are slaves by nature, and in Plato's Crito the laws claim obedience from the man they raised."
-  },
-  "first_hash": "7ab227d13e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "7ab227d13e",
-    "was": {
-     "question": "An old story says that pirates seized Diogenes at sea and put him up for sale as a slave in Crete, where Xeniades, a rich man of Corinth, bought him. When friends offered to pay his price and set him free, Diogenes called them simpletons. What reason did he give?",
-     "answer": "Fear, not being sold, is what makes a man a slave",
-     "choices": [
-      "Fear, not being sold, is what makes a man a slave",
-      "A man who takes money from others sells himself into bondage",
-      "Some people are slaves by nature, born to obey others",
-      "A man owes obedience to those who raised and fed him"
-     ],
-     "context": "Diogenes said that lions are not the slaves of those who feed them, but those who feed them are at the mercy of the lions, for fear is the mark of the slave. Xeniades soon put him in charge of his sons and his whole house in Corinth, where Diogenes lived out his life. Socrates said that men who took fees for their company sold themselves into bondage, Aristotle taught that some people are slaves by nature, and in Plato's Crito the laws claim obedience from the man they raised."
-    },
-    "why": "'A man who takes money sells himself' fitted friends who came with a purse. The stem now shows what he was like at the sale and gives the first half of his answer, the lions, and asks what he thought makes a slave; key and choices shortened to answer that, and the money choice is gone."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say who Diogenes was (he lived in a jar, owned almost nothing and feared nobody), and tell the first half of his answer, that lions are not the slaves of the men who feed them. 'A man who takes money from others sells himself' fits friends with a purse just as well now, so change that choice or the scene."
-  }
- },
  "e3d00efddc": {
   "first": {
    "question": "Diogenes of Sinope had his own view of what is shameful and what is not. What did he hold?",
@@ -393,6 +357,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four choices fit a taunt about a man's past, and the best fit by the stem is bursting drunk into a class. Say who Diogenes was: a man born in Sinope on the Black Sea, whose father ran the city's money and was accused with him of tampering with the coins, and who came to Athens with nothing. Or tell of the exile and ask what he meant by his answer."
+  }
+ },
+ "1761785c45": {
+  "first": {
+   "question": "An old story says that pirates seized Diogenes at sea and put him up for sale as a slave in Crete, where Xeniades, a rich man of Corinth, bought him. When friends offered to pay his price and set him free, Diogenes called them simpletons. What reason did he give?",
+   "answer": "Fear, not being sold, is what makes a man a slave",
+   "choices": [
+    "Fear, not being sold, is what makes a man a slave",
+    "A man who takes money from others sells himself into bondage",
+    "Some people are slaves by nature, born to obey others",
+    "A man owes obedience to those who raised and fed him"
+   ],
+   "context": "Diogenes said that lions are not the slaves of those who feed them, but those who feed them are at the mercy of the lions, for fear is the mark of the slave. Xeniades soon put him in charge of his sons and his whole house in Corinth, where Diogenes lived out his life. Socrates said that men who took fees for their company sold themselves into bondage, Aristotle taught that some people are slaves by nature, and in Plato's Crito the laws claim obedience from the man they raised."
+  },
+  "first_hash": "7ab227d13e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7ab227d13e",
+    "was": {
+     "question": "An old story says that pirates seized Diogenes at sea and put him up for sale as a slave in Crete, where Xeniades, a rich man of Corinth, bought him. When friends offered to pay his price and set him free, Diogenes called them simpletons. What reason did he give?",
+     "answer": "Fear, not being sold, is what makes a man a slave",
+     "choices": [
+      "Fear, not being sold, is what makes a man a slave",
+      "A man who takes money from others sells himself into bondage",
+      "Some people are slaves by nature, born to obey others",
+      "A man owes obedience to those who raised and fed him"
+     ],
+     "context": "Diogenes said that lions are not the slaves of those who feed them, but those who feed them are at the mercy of the lions, for fear is the mark of the slave. Xeniades soon put him in charge of his sons and his whole house in Corinth, where Diogenes lived out his life. Socrates said that men who took fees for their company sold themselves into bondage, Aristotle taught that some people are slaves by nature, and in Plato's Crito the laws claim obedience from the man they raised."
+    },
+    "why": "'A man who takes money sells himself' fitted friends who came with a purse. The stem now shows what he was like at the sale and gives the first half of his answer, the lions, and asks what he thought makes a slave; key and choices shortened to answer that, and the money choice is gone."
+   },
+   {
+    "round": "q2",
+    "from": "a9822aaac0",
+    "was": {
+     "question": "Diogenes was a Greek philosopher of about 2,400 years ago who lived in a big clay jar and owned almost nothing. By an old story, pirates seized him at sea and put him up for sale as a slave. He pointed to a rich man in a fine robe. \"Sell me to this man,\" he said. \"He needs a master.\" Later his friends offered to buy his freedom, and he called them fools. \"Lions are not the slaves of those who feed them,\" he said. What did he think makes a man a slave?",
+     "answer": "Living in fear of someone else",
+     "choices": [
+      "Living in fear of someone else",
+      "Being bought and sold for money",
+      "Eating the bread of another man",
+      "Being born to obey other people"
+     ],
+     "context": "The men who feed a lion are afraid of it, Diogenes said, and the lion is not afraid of them. A man who feared nobody was free, whoever had paid for him, so he saw no reason for his friends to buy what he already had. The rich man, Xeniades of Corinth, put him in charge of his sons and his whole house. That some people are born to obey others was what Aristotle taught."
+    },
+    "why": "fear, on which the answer turns, was never mentioned; the scene moved into the stem"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who Diogenes was (he lived in a jar, owned almost nothing and feared nobody), and tell the first half of his answer, that lions are not the slaves of the men who feed them. 'A man who takes money from others sells himself' fits friends with a purse just as well now, so change that choice or the scene."
   }
  }
 }
