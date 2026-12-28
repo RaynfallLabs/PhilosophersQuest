@@ -1,0 +1,38 @@
+{
+ "907093039c": {
+  "first": {
+   "question": "Hurricane Charley was forecast in August 2004 to come ashore near Tampa, on Florida's Gulf coast. In its last hours at sea it turned toward land sooner than expected and struck farther south, near Punta Gorda, as a Category 4 storm, catching many people there unprepared. The National Hurricane Center draws each storm's forecast on its maps as a cone. What does the cone show?",
+   "answer": "Where the storm's center may travel",
+   "choices": [
+    "Where the storm's center may travel",
+    "Where the storm's strong winds may reach",
+    "Where the storm's damage may fall",
+    "Where the storm's heaviest rain may fall"
+   ],
+   "context": "The cone maps where the storm's center may travel: each of its circles is drawn wide enough to hold about two-thirds of past forecast errors, so it widens day by day, and the center stays inside it roughly 60 to 70 percent of the time. Charley's late turn lay well within the forecast's margin of error, and a hurricane warning had covered its landfall nearly a day before. The cone says nothing of the storm's size: wind, rain and storm surge can reach well beyond it."
+  },
+  "first_hash": "418960e314",
+  "steps": [
+   {
+    "round": "sp2",
+    "from": "418960e314",
+    "was": {
+     "question": "Hurricane Charley was forecast in August 2004 to come ashore near Tampa, on Florida's Gulf coast. In its last hours at sea it turned toward land sooner than expected and struck farther south, near Punta Gorda, as a Category 4 storm, catching many people there unprepared. The National Hurricane Center draws each storm's forecast on its maps as a cone. What does the cone show?",
+     "answer": "Where the storm's center may travel",
+     "choices": [
+      "Where the storm's center may travel",
+      "Where the storm's strong winds may reach",
+      "Where the storm's damage may fall",
+      "Where the storm's heaviest rain may fall"
+     ],
+     "context": "The cone maps where the storm's center may travel: each of its circles is drawn wide enough to hold about two-thirds of past forecast errors, so it widens day by day, and the center stays inside it roughly 60 to 70 percent of the time. Charley's late turn lay well within the forecast's margin of error, and a hurricane warning had covered its landfall nearly a day before. The cone says nothing of the storm's size: wind, rain and storm surge can reach well beyond it."
+    },
+    "why": "the word center is in the answer"
+   }
+  ],
+  "first_reading": {
+   "verdict": null,
+   "needs": null
+  }
+ }
+}
