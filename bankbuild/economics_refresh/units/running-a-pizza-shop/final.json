@@ -5,11 +5,11 @@
    "tier": 3,
    "topic": "running-a-pizza-shop",
    "strand": "markets",
-   "question": "Gina has a small pizza shop in a rented room, and she runs it alone. In January she sold 900 pizzas and bought a great deal of cheese. In February she broke her leg and kept the shop shut all month. She sold nothing and bought no cheese, but she still owed the landlord $2,000 for the room, the same as in January. A cost like the rent is called a fixed cost. A cost like the cheese is called a variable cost. From March on, the landlord asks $2,200 a month, and Gina agrees to pay it. \"The rent is a fixed cost even so,\" says her brother. Is he right?",
-   "answer": "Yes, since it does not depend on how many pizzas she sells",
+   "question": "Gina has a small pizza shop in a rented room, and she runs it alone. In January she sold 900 pizzas and bought a great deal of cheese. In February she broke her leg, kept the shop shut and sold none. She bought no cheese, but she still owed the landlord $2,000 for the room. A cost that is the same for a month with many sales as for a month with none is called a fixed cost. A cost that grows with each sale is called a variable cost. From March on, the landlord asks $2,200 a month, and Gina agrees to pay it. \"The rent is a fixed cost even so,\" says her brother. Is he right?",
+   "answer": "Yes, since it still does not depend on how many pizzas she sells",
    "choices": [
     "No, since a fixed cost is one that stays the same over the years",
-    "Yes, since it does not depend on how many pizzas she sells",
+    "Yes, since it still does not depend on how many pizzas she sells",
     "Yes, since it is the landlord, and not Gina, who sets the rent",
     "No, since it has gone up, as the cheese for a pizza can"
    ],
@@ -204,10 +204,6 @@
   }
  ],
  "revised": {
-  "c62ad6b9f8": {
-   "old_hash": "6b56dde8a9",
-   "why": "Judge low: in this unit the person who is quoted was always wrong (four questions), and a player can learn that. The brother is now right, against the first guess, and the four reasons are the same."
-  },
   "afe0e8fcf7": {
    "old_hash": "382abef5b2",
    "why": "Judge low and the fact-checker's polish: the sheet left out the gas for the oven, which closing would save and which the question on the two letters counts. 'Nearly all of that $40' allows for the few who would come on another day."
@@ -227,6 +223,10 @@
   "b797b48f55": {
    "old_hash": "3ff0422da1",
    "why": "Judge low: 'Who does better in which year?' told the reader that the two years differ and so took away the two choices with 'in both'. The scene reader had to suppose that the two sell the same number, and the stem now says so. The choices are unchanged."
+  },
+  "dd3a067362": {
+   "old_hash": "6b56dde8a9",
+   "why": "Judge low: in this unit the person who is quoted was always wrong (four questions), and a player can learn that. The brother is now right, against the first guess, and the four reasons are the same. | repaired: The blind reader found that the stem never said what makes a cost fixed, only that the rent was the same as in January. The meaning of both words is now given, so 'stays the same over the years' and 'it has gone up' are ruled out by the stem."
   }
  },
  "added": {},

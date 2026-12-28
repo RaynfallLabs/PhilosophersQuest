@@ -1,15 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "5777d5add1: no scene reader has read this stem",
-  "25b7aa98a0: no scene reader has read this stem",
-  "9ae1ee96b9: no scene reader has read this stem",
-  "bd5174c56f: no scene reader has read this stem",
-  "2438b8c318: no scene reader has read this stem",
-  "64b6c101ce: no scene reader has tried these choices: ['He sold his for 15 cents too, and waited for them to tire']",
-  "ee299cf06d: no scene reader has read this stem",
-  "084aaeed4e: no scene reader has read this stem",
-  "a61199be9c: no scene reader has read this stem"
+  "9fc44fc927: no scene reader has read this stem",
+  "4be32faadf: no scene reader has read this stem"
  ],
  "questions": {
   "5777d5add1": {
@@ -23,19 +16,19 @@
     "tell:key_noun_leak: answer word 'company' is in the stem and no distractor"
    ]
   },
-  "25b7aa98a0": {
+  "9fc44fc927": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(124>85)"
+    "voice: too_long(131>85)"
    ],
    "flag": []
   },
-  "9ae1ee96b9": {
+  "4be32faadf": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(140>85)"
+    "voice: too_long(149>85)"
    ],
    "flag": []
   },
@@ -96,5 +89,5 @@
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 2
 }
