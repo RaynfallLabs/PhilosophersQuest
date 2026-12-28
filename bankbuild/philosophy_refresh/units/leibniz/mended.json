@@ -227,81 +227,6 @@
    ]
   }
  },
- "992f62dad9": {
-  "first": {
-   "question": "Gottfried Wilhelm Leibniz was born at Leipzig two years before the end of the Thirty Years' War, which had begun as a fight between Catholic and Protestant states in Germany. He took a doctorate in law, turned down a professorship, and spent his life as a diplomat and counsellor to German princes; for years he wrote to churchmen such as the French bishop Bossuet, hoping to reunite the Catholic and Lutheran churches. What did he say two thinkers who disagree should do instead of quarrelling?",
-   "answer": "Write their claims in exact signs, then sit down and calculate",
-   "choices": [
-    "Write their claims in exact signs, then sit down and calculate",
-    "Set up a judge between them, and both agree to accept his sentence",
-    "Question each other until one side sees its own answers clash",
-    "Both hold back judgment, since every argument meets an equal one"
-   ],
-   "context": "Leibniz dreamed of a universal script of signs for thoughts, so that there would be 'no more need of disputation between two philosophers than between two calculators'; they would take pencils in hand, sit down at the abacus and say to each other, 'Let us calculate' (in Latin, calculemus). Hobbes wanted the two sides of a dispute to set up an arbitrator or judge (Leviathan, chapter 5), Socrates questioned people until their answers clashed, and the Greek sceptics held back judgment, since 'to every argument an equal argument is opposed.'"
-  },
-  "first_hash": "5dfc604cde",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5dfc604cde",
-    "was": {
-     "question": "Gottfried Wilhelm Leibniz was born at Leipzig two years before the end of the Thirty Years' War, which had begun as a fight between Catholic and Protestant states in Germany. He took a doctorate in law, turned down a professorship, and spent his life as a diplomat and counsellor to German princes; for years he wrote to churchmen such as the French bishop Bossuet, hoping to reunite the Catholic and Lutheran churches. What did he say two thinkers who disagree should do instead of quarrelling?",
-     "answer": "Write their claims in exact signs, then sit down and calculate",
-     "choices": [
-      "Write their claims in exact signs, then sit down and calculate",
-      "Set up a judge between them, and both agree to accept his sentence",
-      "Question each other until one side sees its own answers clash",
-      "Both hold back judgment, since every argument meets an equal one"
-     ],
-     "context": "Leibniz dreamed of a universal script of signs for thoughts, so that there would be 'no more need of disputation between two philosophers than between two calculators'; they would take pencils in hand, sit down at the abacus and say to each other, 'Let us calculate' (in Latin, calculemus). Hobbes wanted the two sides of a dispute to set up an arbitrator or judge (Leviathan, chapter 5), Socrates questioned people until their answers clashed, and the Greek sceptics held back judgment, since 'to every argument an equal argument is opposed.'"
-    },
-    "why": "Law and diplomacy pointed to \"set up a judge\", and the mathematician was left out: the stem now gives him, and what he admired in mathematics; the law degree and the professorship are cut."
-   },
-   {
-    "round": "q25",
-    "from": "992f62dad9",
-    "was": {
-     "question": "Gottfried Wilhelm Leibniz was born in Germany in 1646, in the last years of a long war that had begun between Catholics and Protestants. For years he worked to bring their churches together again. He was also a great mathematician, and he built a machine that could multiply and divide. In mathematics, he saw, a quarrel need not last. A mistake can be found and put right, and nobody has to take another man's word for it. He dreamed of a day when thinkers of every kind could end their quarrels just as surely. What, by his plan, would two philosophers do then if they disagreed?",
-     "answer": "Write their claims in exact signs, then sit down and calculate",
-     "choices": [
-      "Write their claims in exact signs, then sit down and calculate",
-      "Set up a judge between them, and both agree to accept his sentence",
-      "Question each other until one side sees its own answers clash",
-      "Both hold back judgment, since every argument meets an equal one"
-     ],
-     "context": "Leibniz dreamed of an alphabet of human thought, with a sign for every basic idea, so that a claim could be worked out as a sum is. Then, he wrote, there would be \"no more need of disputation between two philosophers than between two calculators.\" They would sit down at the abacus and say to each other, \"Let us calculate\" (in Latin, calculemus). Thomas Hobbes wanted the two sides of a dispute to set up a judge, Socrates questioned people until their answers clashed, and the Greek sceptics held back judgment, since \"to every argument an equal argument is opposed.\""
-    },
-    "why": "a calculator was a person; American spelling"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Everything told of him (law, diplomacy, two churches) points to 'set up a judge', and the one fact that leads to the key is left out: he was one of the inventors of the calculus, built a calculating machine, and dreamed of an alphabet of signs in which any thought could be written as exactly as a sum. Cut the professorship and Leipzig and give that."
-  },
-  "check": {
-   "of": "fa9db61c8b31",
-   "round": "k8",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
-    "https://grokipedia.com/page/Gottfried_Wilhelm_Leibniz"
-   ],
-   "note": "A kid today reads \"calculators\" as machines; Leibniz meant people who do sums. American spelling for \"sceptics\".",
-   "fix": [
-    [
-     "than between two calculators.\" They would sit down",
-     "than between two calculators,\" by which he meant two people doing sums. They would sit down",
-     "a calculator was a person"
-    ],
-    [
-     "the Greek sceptics",
-     "the Greek skeptics",
-     "American spelling"
-    ]
-   ]
-  }
- },
  "109caaba9a": {
   "first": {
    "question": "Gottfried Wilhelm Leibniz printed only one full-length book of philosophy in his lifetime, the Theodicy, and his short Monadology appeared only after his death. How have scholars pieced together most of the rest of his thought?",
@@ -354,21 +279,100 @@
    "needs": "Friends' notes and a friend's journal fit just as well, and the word 'only after his death' leads to the friends. Say that he served the dukes of Hanover, taught no students, and spent his life writing to more than a thousand people all over Europe. Say too that he was a German of about 1700."
   },
   "check": {
-   "of": "48dfefd44447",
-   "round": "k8",
+   "of": "a82559db0276",
+   "round": "k9",
    "verdict": "pass",
    "why": "",
-   "sources": [
-    "https://grokipedia.com/page/Gottfried_Wilhelm_Leibniz",
-    "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
-    "https://www.uni-muenster.de/Leibniz/presse/Hapaper_2023.pdf"
-   ],
-   "note": "The count holds: a Muenster paper of July 2023 gives 68 volumes, and more than 120 are planned.",
+   "note": "Only the card: British spelling.",
+   "sources": [],
    "fix": [
     [
-     "He was a counsellor to the dukes",
-     "He was a counselor to the dukes",
+     "card: as diplomat and counsellor",
+     "as diplomat and counselor",
      "American spelling"
+    ]
+   ]
+  }
+ },
+ "992f62dad9": {
+  "first": {
+   "question": "Gottfried Wilhelm Leibniz was born at Leipzig two years before the end of the Thirty Years' War, which had begun as a fight between Catholic and Protestant states in Germany. He took a doctorate in law, turned down a professorship, and spent his life as a diplomat and counsellor to German princes; for years he wrote to churchmen such as the French bishop Bossuet, hoping to reunite the Catholic and Lutheran churches. What did he say two thinkers who disagree should do instead of quarrelling?",
+   "answer": "Write their claims in exact signs, then sit down and calculate",
+   "choices": [
+    "Write their claims in exact signs, then sit down and calculate",
+    "Set up a judge between them, and both agree to accept his sentence",
+    "Question each other until one side sees its own answers clash",
+    "Both hold back judgment, since every argument meets an equal one"
+   ],
+   "context": "Leibniz dreamed of a universal script of signs for thoughts, so that there would be 'no more need of disputation between two philosophers than between two calculators'; they would take pencils in hand, sit down at the abacus and say to each other, 'Let us calculate' (in Latin, calculemus). Hobbes wanted the two sides of a dispute to set up an arbitrator or judge (Leviathan, chapter 5), Socrates questioned people until their answers clashed, and the Greek sceptics held back judgment, since 'to every argument an equal argument is opposed.'"
+  },
+  "first_hash": "5dfc604cde",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5dfc604cde",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz was born at Leipzig two years before the end of the Thirty Years' War, which had begun as a fight between Catholic and Protestant states in Germany. He took a doctorate in law, turned down a professorship, and spent his life as a diplomat and counsellor to German princes; for years he wrote to churchmen such as the French bishop Bossuet, hoping to reunite the Catholic and Lutheran churches. What did he say two thinkers who disagree should do instead of quarrelling?",
+     "answer": "Write their claims in exact signs, then sit down and calculate",
+     "choices": [
+      "Write their claims in exact signs, then sit down and calculate",
+      "Set up a judge between them, and both agree to accept his sentence",
+      "Question each other until one side sees its own answers clash",
+      "Both hold back judgment, since every argument meets an equal one"
+     ],
+     "context": "Leibniz dreamed of a universal script of signs for thoughts, so that there would be 'no more need of disputation between two philosophers than between two calculators'; they would take pencils in hand, sit down at the abacus and say to each other, 'Let us calculate' (in Latin, calculemus). Hobbes wanted the two sides of a dispute to set up an arbitrator or judge (Leviathan, chapter 5), Socrates questioned people until their answers clashed, and the Greek sceptics held back judgment, since 'to every argument an equal argument is opposed.'"
+    },
+    "why": "Law and diplomacy pointed to \"set up a judge\", and the mathematician was left out: the stem now gives him, and what he admired in mathematics; the law degree and the professorship are cut."
+   },
+   {
+    "round": "q25",
+    "from": "992f62dad9",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz was born in Germany in 1646, in the last years of a long war that had begun between Catholics and Protestants. For years he worked to bring their churches together again. He was also a great mathematician, and he built a machine that could multiply and divide. In mathematics, he saw, a quarrel need not last. A mistake can be found and put right, and nobody has to take another man's word for it. He dreamed of a day when thinkers of every kind could end their quarrels just as surely. What, by his plan, would two philosophers do then if they disagreed?",
+     "answer": "Write their claims in exact signs, then sit down and calculate",
+     "choices": [
+      "Write their claims in exact signs, then sit down and calculate",
+      "Set up a judge between them, and both agree to accept his sentence",
+      "Question each other until one side sees its own answers clash",
+      "Both hold back judgment, since every argument meets an equal one"
+     ],
+     "context": "Leibniz dreamed of an alphabet of human thought, with a sign for every basic idea, so that a claim could be worked out as a sum is. Then, he wrote, there would be \"no more need of disputation between two philosophers than between two calculators.\" They would sit down at the abacus and say to each other, \"Let us calculate\" (in Latin, calculemus). Thomas Hobbes wanted the two sides of a dispute to set up a judge, Socrates questioned people until their answers clashed, and the Greek sceptics held back judgment, since \"to every argument an equal argument is opposed.\""
+    },
+    "why": "a calculator was a person; American spelling"
+   },
+   {
+    "round": "q27",
+    "from": "992f62dad9",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz was born in Germany in 1646, in the last years of a long war that had begun between Catholics and Protestants. For years he worked to bring their churches together again. He was also a great mathematician, and he built a machine that could multiply and divide. In mathematics, he saw, a quarrel need not last. A mistake can be found and put right, and nobody has to take another man's word for it. He dreamed of a day when thinkers of every kind could end their quarrels just as surely. What, by his plan, would two philosophers do then if they disagreed?",
+     "answer": "Write their claims in exact signs, then sit down and calculate",
+     "choices": [
+      "Write their claims in exact signs, then sit down and calculate",
+      "Set up a judge between them, and both agree to accept his sentence",
+      "Question each other until one side sees its own answers clash",
+      "Both hold back judgment, since every argument meets an equal one"
+     ],
+     "context": "Leibniz dreamed of an alphabet of human thought, with a sign for every basic idea, so that a claim could be worked out as a sum is. Then, he wrote, there would be \"no more need of disputation between two philosophers than between two calculators,\" by which he meant two people doing sums. They would sit down at the abacus and say to each other, \"Let us calculate\" (in Latin, calculemus). Thomas Hobbes wanted the two sides of a dispute to set up a judge, Socrates questioned people until their answers clashed, and the Greek skeptics held back judgment, since \"to every argument an equal argument is opposed.\""
+    },
+    "why": "\"they\" had lost its noun"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Everything told of him (law, diplomacy, two churches) points to 'set up a judge', and the one fact that leads to the key is left out: he was one of the inventors of the calculus, built a calculating machine, and dreamed of an alphabet of signs in which any thought could be written as exactly as a sum. Cut the professorship and Leipzig and give that."
+  },
+  "check": {
+   "of": "c59bbc7a208a",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "With the new words in between, \"They would sit down at the abacus\" points at the two people doing sums, not at the philosophers.",
+   "sources": [],
+   "fix": [
+    [
+     "They would sit down at the abacus",
+     "The philosophers would sit down at the abacus",
+     "\"they\" had lost its noun"
     ]
    ]
   }

@@ -368,12 +368,21 @@
    "needs": "Printing in Amsterdam, in London or without a name was what many writers did, so all four choices fit. Say who Diderot was, that the arrest was for the Letter, and what he had to promise the police in order to get out (to publish nothing more of that kind). Then what he did with the bold books follows from the scene."
   },
   "check": {
-   "of": "2dd6113881ca",
-   "round": "k8",
+   "of": "ba74eeff3b75",
+   "round": "k9",
    "verdict": "pass",
    "why": "",
+   "note": "Only the card: British spelling.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Denis_Diderot"
+    "https://plato.stanford.edu/entries/holbach/",
+    "https://ebooks.mpdl.mpg.de/ebooks/Record/EB000463404"
+   ],
+   "fix": [
+    [
+     "card: that other's faith, colour or sex",
+     "that other's faith, color or sex",
+     "American spelling"
+    ]
    ]
   }
  }

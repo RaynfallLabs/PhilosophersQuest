@@ -188,25 +188,22 @@
    "needs": "Say who Williams was, and why he wrote: he had founded the town as a refuge for people punished for their faith, and some there were now saying that nobody need obey any officer at all. Without it, 'only those who choose to obey' sounds like him."
   },
   "check": {
-   "of": "860aa3eb2a0e",
-   "round": "k8",
+   "of": "1880601458b6",
+   "round": "k9",
    "verdict": "pass",
    "why": "",
-   "sources": [
-    "https://gutenberg.org/cache/epub/63358/pg63358-images.html",
-    "https://en.wikipedia.org/wiki/Roger_Williams"
-   ],
-   "note": "Providence was founded in 1636 and the letter is of January 1655: nearly nineteen years is not \"before long\". A 13-year-old may not know \"commonwealth\".",
+   "note": "Only the card: British spelling.",
+   "sources": [],
    "fix": [
     [
-     "Before long some people there claimed",
-     "In time some people there claimed",
-     "nearly nineteen years had passed"
+     "card: to God as well as to their neighbours",
+     "to God as well as to their neighbors",
+     "American spelling"
     ],
     [
-     "A commonwealth, he said, is like a ship at sea",
-     "A commonwealth (a people under one government), he said, is like a ship at sea",
-     "says what the word means"
+     "card: a neighbour who believes in twe",
+     "a neighbor who believes in twe",
+     "American spelling"
     ]
    ]
   }
@@ -263,92 +260,11 @@
    "needs": "All four pleaded for toleration in the same century, and each could have written this line. Give the man: an English physician and friend of a hunted lord, who wrote the letter in Latin while in exile in Holland and is better known for his book on government by consent. Or name him and ask what reason he gave."
   },
   "check": {
-   "of": "e3c3c0cc4b61",
-   "round": "k8",
+   "of": "22c97c0870b5",
+   "round": "k9",
    "verdict": "pass",
    "why": "",
-   "sources": [
-    "https://www.constitution.org/jl/tolerati.htm",
-    "https://grokipedia.com/page/John_Locke"
-   ],
-   "note": "\"He was a scholar\" follows \"a Dutch friend\" and can be read of the friend.",
-   "fix": [
-    [
-     "He was a scholar who had studied medicine",
-     "The writer was a scholar who had studied medicine",
-     "\"he\" could be the friend"
-    ]
-   ]
-  }
- },
- "1ff16bc9ef": {
-  "first": {
-   "question": "John Locke was ten when England's civil wars began, and his father rode as a captain of cavalry for Parliament; of those years Locke wrote, 'I found myself in a storm.' About 1660, as a young scholar at Christ Church, Oxford, he wrote his first essays on rulers and religion. What did he argue in them?",
-   "answer": "The ruler may fix the forms of worship, lest the sects take up arms",
-   "choices": [
-    "No ruler may force one faith, since forcing faith breeds civil war",
-    "Worshippers must be left free in the things God left open",
-    "The ruler may fix the forms of worship, lest the sects take up arms",
-    "A ruler should put to death heretics who spread their errors"
-   ],
-   "context": "In his Two Tracts on Government (1660 to 1662), unpublished until 1967, Locke answered Edward Bagshaw's plea for freedom in 'things indifferent' and held that the ruler may impose them in worship, fearing that liberty would set each sect in arms against the others. By 1667 he had changed his mind, and his Letter Concerning Toleration (1689) took the other side. Roger Williams had called forced uniformity 'the greatest occasion of civill Warre' (1644), and John Calvin had defended the burning of the heretic Michael Servetus at Geneva."
-  },
-  "first_hash": "1f1541f7a0",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1f1541f7a0",
-    "was": {
-     "question": "John Locke was ten when England's civil wars began, and his father rode as a captain of cavalry for Parliament; of those years Locke wrote, 'I found myself in a storm.' About 1660, as a young scholar at Christ Church, Oxford, he wrote his first essays on rulers and religion. What did he argue in them?",
-     "answer": "The ruler may fix the forms of worship, lest the sects take up arms",
-     "choices": [
-      "No ruler may force one faith, since forcing faith breeds civil war",
-      "Worshippers must be left free in the things God left open",
-      "The ruler may fix the forms of worship, lest the sects take up arms",
-      "A ruler should put to death heretics who spread their errors"
-     ],
-     "context": "In his Two Tracts on Government (1660 to 1662), unpublished until 1967, Locke answered Edward Bagshaw's plea for freedom in 'things indifferent' and held that the ruler may impose them in worship, fearing that liberty would set each sect in arms against the others. By 1667 he had changed his mind, and his Letter Concerning Toleration (1689) took the other side. Roger Williams had called forced uniformity 'the greatest occasion of civill Warre' (1644), and John Calvin had defended the burning of the heretic Michael Servetus at Geneva."
-    },
-    "why": "the storm of civil war fitted the famous Locke as well as the young one; the stem now tells what he argued and whom he answered, and asks his reason"
-   },
-   {
-    "round": "q25",
-    "from": "1ff16bc9ef",
-    "was": {
-     "question": "John Locke is famous for arguing that rulers should leave people's faith alone, but as a young man he wrote the opposite. He was ten when England fell into a civil war that was fought partly over how churches should worship. \"I found myself in a storm,\" he wrote of those years. In 1660, just as a king came back to the throne, another scholar at Oxford wrote that worshippers may choose for themselves wherever the Bible gives no rule, as in whether a minister wears a white robe. Locke agreed that God had left such things open, and that nobody's soul hung on them. All the same, he answered, the ruler should settle them, and everyone should obey. Why did he think so?",
-     "answer": "Left free, the churches would soon be fighting one another again",
-     "choices": [
-      "Left free, the churches would soon be fighting one another again",
-      "God had given the king the care of every one of his people's souls",
-      "People who were made to worship rightly would come to believe rightly",
-      "God would send more wars until all worshipped in the one right way"
-     ],
-     "context": "Freedom of worship, Locke feared, would set each sect in arms against the others. He said so in two essays that he wrote between 1660 and 1662 against Edward Bagshaw, and they stayed out of print until 1967. By 1667 he had changed his mind. His Letter Concerning Toleration, printed in 1689, says that what brings wars over religion is not \"the diversity of opinions\" but \"the refusal of toleration.\""
-    },
-    "why": "first printed at Turin, 1961"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that these essays argue against what he is famous for later, and whom he was answering: another Oxford scholar had written that worshippers must be left free in things that God's word leaves open, such as robes and kneeling, and Locke, fearing new civil war, wrote against him. As told, the storm fits the first choice as well as the key."
-  },
-  "check": {
-   "of": "e185c47d99ad",
-   "round": "k8",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Two_Tracts_on_Government",
-    "https://www.journal.edizioniets.eu/index.php/studilockiani/article/view/216"
-   ],
-   "note": "Wikipedia gives 1967 (Abrams's Cambridge edition), but C. A. Viano had already printed the English text of the tracts at Turin in 1961 (G. Di Biase in Studi lockiani, with the pages: Scritti editi e inediti sulla tolleranza, pp. 20-61).",
-   "fix": [
-    [
-     "they stayed out of print until 1967",
-     "they stayed out of print until the 1960s",
-     "first printed at Turin, 1961"
-    ]
-   ]
+   "sources": []
   }
  },
  "8d76f73387": {
@@ -403,20 +319,17 @@
    "needs": "Say that the Church of England was Virginia's official church, kept up by law, and that these men were Baptists, outside it, whom the law did not leave free to do as their faith asked. Taxes, oaths and denying the Trinity all fit the stem now, since each is a matter of conscience that men were punished for."
   },
   "check": {
-   "of": "2013321fe943",
-   "round": "k8",
+   "of": "fe5a4dc53feb",
+   "round": "k9",
    "verdict": "pass",
    "why": "",
-   "sources": [
-    "https://encyclopediavirginia.org/entries/baptists-in-colonial-virginia/",
-    "https://www.heritage.org/research/reports/2001/03/james-madison-and-religious-liberty"
-   ],
-   "note": "Most of the jailed preachers had themselves refused to ask for a license (Encyclopedia Virginia), so \"as Virginia had refused the preachers\" says more than the record.",
+   "note": "Only the card: British spelling.",
+   "sources": [],
    "fix": [
     [
-     "as Virginia had refused the preachers",
-     "as the jailed preachers had learned",
-     "many never asked for one"
+     "card: not a favour that a government",
+     "not a favor that a government",
+     "American spelling"
     ]
    ]
   }
@@ -473,19 +386,94 @@
    "needs": "Jefferson and Mason, both Virginians for religious freedom, fit every word. Say that Jefferson was away in France, and that the writer's petition was handed round for signatures without his name on it; or that he later drafted much of the Bill of Rights."
   },
   "check": {
-   "of": "149bca898609",
-   "round": "k8",
+   "of": "3f1519d59c1b",
+   "round": "k9",
    "verdict": "pass",
    "why": "",
-   "sources": [
-    "https://firstamendment.mtsu.edu/article/memorial-and-remonstrance/"
+   "sources": []
+  }
+ },
+ "1ff16bc9ef": {
+  "first": {
+   "question": "John Locke was ten when England's civil wars began, and his father rode as a captain of cavalry for Parliament; of those years Locke wrote, 'I found myself in a storm.' About 1660, as a young scholar at Christ Church, Oxford, he wrote his first essays on rulers and religion. What did he argue in them?",
+   "answer": "The ruler may fix the forms of worship, lest the sects take up arms",
+   "choices": [
+    "No ruler may force one faith, since forcing faith breeds civil war",
+    "Worshippers must be left free in the things God left open",
+    "The ruler may fix the forms of worship, lest the sects take up arms",
+    "A ruler should put to death heretics who spread their errors"
    ],
-   "note": "After the sentence on Patrick Henry, \"they\" has lost the lawmakers.",
+   "context": "In his Two Tracts on Government (1660 to 1662), unpublished until 1967, Locke answered Edward Bagshaw's plea for freedom in 'things indifferent' and held that the ruler may impose them in worship, fearing that liberty would set each sect in arms against the others. By 1667 he had changed his mind, and his Letter Concerning Toleration (1689) took the other side. Roger Williams had called forced uniformity 'the greatest occasion of civill Warre' (1644), and John Calvin had defended the burning of the heretic Michael Servetus at Geneva."
+  },
+  "first_hash": "1f1541f7a0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1f1541f7a0",
+    "was": {
+     "question": "John Locke was ten when England's civil wars began, and his father rode as a captain of cavalry for Parliament; of those years Locke wrote, 'I found myself in a storm.' About 1660, as a young scholar at Christ Church, Oxford, he wrote his first essays on rulers and religion. What did he argue in them?",
+     "answer": "The ruler may fix the forms of worship, lest the sects take up arms",
+     "choices": [
+      "No ruler may force one faith, since forcing faith breeds civil war",
+      "Worshippers must be left free in the things God left open",
+      "The ruler may fix the forms of worship, lest the sects take up arms",
+      "A ruler should put to death heretics who spread their errors"
+     ],
+     "context": "In his Two Tracts on Government (1660 to 1662), unpublished until 1967, Locke answered Edward Bagshaw's plea for freedom in 'things indifferent' and held that the ruler may impose them in worship, fearing that liberty would set each sect in arms against the others. By 1667 he had changed his mind, and his Letter Concerning Toleration (1689) took the other side. Roger Williams had called forced uniformity 'the greatest occasion of civill Warre' (1644), and John Calvin had defended the burning of the heretic Michael Servetus at Geneva."
+    },
+    "why": "the storm of civil war fitted the famous Locke as well as the young one; the stem now tells what he argued and whom he answered, and asks his reason"
+   },
+   {
+    "round": "q25",
+    "from": "1ff16bc9ef",
+    "was": {
+     "question": "John Locke is famous for arguing that rulers should leave people's faith alone, but as a young man he wrote the opposite. He was ten when England fell into a civil war that was fought partly over how churches should worship. \"I found myself in a storm,\" he wrote of those years. In 1660, just as a king came back to the throne, another scholar at Oxford wrote that worshippers may choose for themselves wherever the Bible gives no rule, as in whether a minister wears a white robe. Locke agreed that God had left such things open, and that nobody's soul hung on them. All the same, he answered, the ruler should settle them, and everyone should obey. Why did he think so?",
+     "answer": "Left free, the churches would soon be fighting one another again",
+     "choices": [
+      "Left free, the churches would soon be fighting one another again",
+      "God had given the king the care of every one of his people's souls",
+      "People who were made to worship rightly would come to believe rightly",
+      "God would send more wars until all worshipped in the one right way"
+     ],
+     "context": "Freedom of worship, Locke feared, would set each sect in arms against the others. He said so in two essays that he wrote between 1660 and 1662 against Edward Bagshaw, and they stayed out of print until 1967. By 1667 he had changed his mind. His Letter Concerning Toleration, printed in 1689, says that what brings wars over religion is not \"the diversity of opinions\" but \"the refusal of toleration.\""
+    },
+    "why": "first printed at Turin, 1961"
+   },
+   {
+    "round": "q27",
+    "from": "1ff16bc9ef",
+    "was": {
+     "question": "John Locke is famous for arguing that rulers should leave people's faith alone, but as a young man he wrote the opposite. He was ten when England fell into a civil war that was fought partly over how churches should worship. \"I found myself in a storm,\" he wrote of those years. In 1660, just as a king came back to the throne, another scholar at Oxford wrote that worshippers may choose for themselves wherever the Bible gives no rule, as in whether a minister wears a white robe. Locke agreed that God had left such things open, and that nobody's soul hung on them. All the same, he answered, the ruler should settle them, and everyone should obey. Why did he think so?",
+     "answer": "Left free, the churches would soon be fighting one another again",
+     "choices": [
+      "Left free, the churches would soon be fighting one another again",
+      "God had given the king the care of every one of his people's souls",
+      "People who were made to worship rightly would come to believe rightly",
+      "God would send more wars until all worshipped in the one right way"
+     ],
+     "context": "Freedom of worship, Locke feared, would set each sect in arms against the others. He said so in two essays that he wrote between 1660 and 1662 against Edward Bagshaw, and they stayed out of print until the 1960s. By 1667 he had changed his mind. His Letter Concerning Toleration, printed in 1689, says that what brings wars over religion is not \"the diversity of opinions\" but \"the refusal of toleration.\""
+    },
+    "why": "never printed before then"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that these essays argue against what he is famous for later, and whom he was answering: another Oxford scholar had written that worshippers must be left free in things that God's word leaves open, such as robes and kneeling, and Locke, fearing new civil war, wrote against him. As told, the storm fits the first choice as well as the key."
+  },
+  "check": {
+   "of": "39f2b15abbf5",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Stayed out of print\" says that they had been in print before; they had never been printed at all.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Two_Tracts_on_Government"
+   ],
    "fix": [
     [
-     "In January 1786 they passed",
-     "In January 1786 the lawmakers passed",
-     "\"they\" had lost its noun"
+     "they stayed out of print until the 1960s",
+     "they were not printed until the 1960s",
+     "never printed before then"
     ]
    ]
   }

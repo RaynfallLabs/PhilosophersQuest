@@ -277,21 +277,12 @@
    "needs": "Say that Voltaire, twice locked in the Bastille, spent some years in England in the 1720s and was struck that men of many churches lived there side by side, while France allowed only one. Now it is four bare names and four lines, and praise of England's constitution fits him as well."
   },
   "check": {
-   "of": "33fd5a5db3ae",
-   "round": "k8",
+   "of": "0f51f1ec531e",
+   "round": "k9",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.gutenberg.org/files/2445/2445-h/2445-h.htm",
-    "https://museeprotestant.org/en/notice/alsace-in-the-xviith-century/"
-   ],
-   "note": "The law of 1685 did not reach Alsace, where Lutherans kept their churches under the Peace of Westphalia (Musee protestant).",
-   "fix": [
-    [
-     "The law of France let people worship in no church but the Catholic one.",
-     "In most of France the law allowed no church but the Catholic one.",
-     "Alsace kept its Lutheran churches"
-    ]
+    "https://en.wikipedia.org/wiki/Province_of_Alsace"
    ]
   }
  },
@@ -347,19 +338,17 @@
    "needs": "One line that draws the writer: he held that nature makes men good and that crowded cities and society spoil them. All four choices were thinkers of that day, and Kant wrote about the earthquake too."
   },
   "check": {
-   "of": "f08b015cdec3",
-   "round": "k8",
+   "of": "40816a63e37d",
+   "round": "k9",
    "verdict": "pass",
    "why": "",
-   "sources": [
-    "https://erenow.org/modern/rousseau-revolution-a-history-of-civilization-in-france-england-and-germany-from-1756-and-in-the-remainder-of-europe-from-1715-1789/38.php"
-   ],
-   "note": "\"One reader sent him an answer. In the spring of 1756 he had left Paris\": \"he\" can be read of Voltaire.",
+   "note": "Only the card: British spelling.",
+   "sources": [],
    "fix": [
     [
-     "In the spring of 1756 he had left Paris for a cottage beside a forest",
-     "This reader had left Paris in the spring of 1756 for a cottage beside a forest",
-     "\"he\" could be Voltaire"
+     "card: six and seven storeys high",
+     "six and seven stories high",
+     "American spelling"
     ]
    ]
   }
@@ -432,20 +421,12 @@
    "needs": "Say that Voltaire mocked priests all his life but did believe in a God, and that he thought the book dangerous. Without it, 'God is only an idea that people made up' is just what 'invent him' seems to say."
   },
   "check": {
-   "of": "51dc98dac248",
-   "round": "k8",
+   "of": "ecfab121c3f1",
+   "round": "k9",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://fr.wikisource.org/wiki/%C3%89p%C3%AEtres_(Voltaire)/%C3%89p%C3%AEtre_104"
-   ],
-   "note": "The tenant comes eleven lines after the famous line.",
-   "fix": [
-    [
-     "A few lines later he asks",
-     "Some lines later he asks",
-     "it is eleven lines on"
-    ]
+    "https://www.whitman.edu/VSA/trois.imposteurs.html"
    ]
   }
  }
