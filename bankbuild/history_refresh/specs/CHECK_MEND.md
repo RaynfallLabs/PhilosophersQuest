@@ -3,7 +3,7 @@
 You are a fresh, hostile reviewer. The history bank's questions left out scenes that the reader
 needed, and a writer has mended them (`specs/MEND.md`). A blind reader tests separately whether the
 scene is whole now. **You test whether the mend is TRUE and brought in no new fault.** Students in grades
-7 to 9 (T3 = 7th, T4 = 8th, T5 = 9th) will learn history from this, so be fair and exact.
+5 to 9 (T1 = 5th ... T5 = 9th) will learn history from this, so be fair and exact.
 
 Read `bankbuild/history_refresh/config.json` once (`rulings`, `framing`, `lanes`, `anchor_dates`), then your packet.
 

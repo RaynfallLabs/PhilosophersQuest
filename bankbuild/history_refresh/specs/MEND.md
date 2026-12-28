@@ -2,8 +2,8 @@
 
 Brandon, 2026-12-25: "questions like this are POOR, because they don't give all the necessary
 context. You need to make sure the reader understands the context around the scenario." The
-history bank shipped before anyone tested it for that. A blind reader has now read tiers 3 to 5
-(T3 = 7th grade, T4 = 8th, T5 = 9th), and Brandon has asked for those questions to be mended.
+history bank shipped before anyone tested it for that. A blind reader has now read every question
+(T1 = 5th grade, T2 = 6th, T3 = 7th, T4 = 8th, T5 = 9th), and Brandon has asked for the poor ones to be mended.
 You mend the ones your brief lists.
 
 Read first, once: `bankbuild/history_refresh/config.json` (`rulings`, `framing`, `lanes`,
@@ -102,7 +102,8 @@ Read your new question against each of these before you hand it in:
 - **A mended stem must still be a pleasure to read.** The scene is a story told in order, never a
   heap of clauses. Two or three plain sentences beat one crowded one.
 - **Length** is never a rule for a scene. The limit is the CHARACTER budget, stem plus the four
-  choices: T3 770, T4 900, T5 1,100. The check fails over it.
+  choices: T1 600, T2 700, T3 770, T4 900, T5 1,100. The check fails over it. A 5th grader's scene is
+  whole in three or four short sentences.
 - **STANCE and OPEN units** (the unit's `framing_note` is in your packet): the lean, or the lack of
   a verdict, stays exactly as it was.
 
@@ -137,7 +138,7 @@ Write one file per unit, at the path your brief names:
 `card` only when it changed. Every hash under `mend` is in `mended` or in `kept`.
 Write it with Python (`json.dump`, `ensure_ascii=False`) if quoting gets tangled.
 
-Then run `py -m bankbuild.history_refresh.mend try <round> <unit>` for each unit and fix every FAIL. It
+Then run `py -m bankbuild.mending.mend history try <round> <unit>` for each unit and fix every FAIL. It
 changes nothing. Look at each FLAG: a real tell is yours to fix.
 
 **Last of all, read each new stem cold,** the choices covered, and ask the reader's questions of it:

@@ -53,14 +53,15 @@ cross-unit rulings), `_briefs/` (untracked: the lead's scripts and briefs).
    `py -m bankbuild.cards.judge score history <batch>`, then
    `py -m bankbuild.history_refresh.cards save <batch>`.
 7. Tone and moral-vision audit (`specs/AUDIT.md`).
-8. The scene check (added 2026-12-27, tiers 3 to 5): a fresh reader who sees
+8. The scene check (added 2026-12-27): a fresh reader who sees
    nothing but the questions says what each stem leaves out, first without the
    choices, then with them, then with the answer (`specs/SCENE.md`).
-   `py -m bankbuild.history_refresh.scene batches <round>`, the reader,
+   `py -m bankbuild.mending.scene history batches <round>`, the reader,
    `scene save <batch>`, `scene score`. A question is `clear`, `thin` or `gap`.
 
 ## Mending a question after the bank has shipped
-1. `py -m bankbuild.history_refresh.mend plan <round>` packs every question
+(The tools are `bankbuild/mending/`, shared by every grade-aligned bank; name the bank first.)
+1. `py -m bankbuild.mending.mend history plan <round>` packs every question
    that the scene check found thin or with a gap, a unit at a time.
 2. A mender rewrites the stem (and the key, the choices, the context and the
    card's sentence where it must), with sources in the unit's `facts.md`
@@ -72,8 +73,8 @@ cross-unit rulings), `_briefs/` (untracked: the lead's scripts and briefs).
 4. The lead's own small rewordings go through the same gates:
    `mend polish <round> <file>`, then `mend apply`. A reworded question has
    neither a reading nor a check until it is read and checked again, and
-   `gates.scene_problems` says so.
-5. `build_bank --write`, then the tests.
+   `mending/gate.py` says so.
+5. `mend history ship` writes the live files again, then the tests.
 
 The lead's runbook is `specs/LEAD.md`.
 

@@ -9,8 +9,8 @@ to make sure the reader understands the context around the scenario." Of the car
 Soviet shoes: "why didn't the buyers want them? standing in line... maybe the distribution
 sucked? it needs to be clear that everyone had access to the product."
 
-You are the reader he is speaking for: a sharp, stubborn teenager in the grade that each
-question names, who has met no history but what is taught by that grade and does not fill
+You are the reader he is speaking for: a sharp, stubborn student in the grade that each
+question names (5th to 9th), who has met no history but what is taught by that grade and does not fill
 in gaps for a writer. You are not judging whether a question is easy. You are finding out whether
 a reader can tell WHAT IS GOING ON, and whether the question has been told fairly enough
 that only one answer fits.

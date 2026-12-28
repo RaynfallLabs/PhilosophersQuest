@@ -7,10 +7,7 @@
      `py -m bankbuild.cards.judge score history <batch>`)
     py -m bankbuild.history_refresh.cards save <batch>
         -> units/<id>/card.json for every card that passes the gate AND full coverage
-    py -m bankbuild.history_refresh.cards again <first batch> <units a batch>
-        -> packets, with their saved cards and only the questions that ship, for every
-           unit mended since it shipped (mended.json), so that a cold reader can test
-           the cards again: judge packet, the reader, judge score, as above
+(To test the cards of mended units again: `py -m bankbuild.mending.mend history cards <batch> <size>`.)
 
 Refresh batches are numbered from 901, clear of the 2026-10 rollout's batches.
 `_cards/` is scratch (untracked); a saved card.json is the unit's durable copy.
@@ -56,32 +53,11 @@ def save(batch: int) -> None:
         print(f'  {t}: saved')
 
 
-def again(first: int, size: int) -> None:
-    from bankbuild.cards.common import stem_hash
-    from bankbuild.history_refresh.build_bank import drops
-    from bankbuild.history_refresh.common import load_units, read_json
-    drop = drops()
-    uids = [u['id'] for u in load_units() if (UNITS_DIR / u['id'] / 'mended.json').exists()]
-    for i in range(0, len(uids), size):
-        batch, topics, cards = first + i // size, [], {}
-        for uid in uids[i:i + size]:
-            qs = [q for q in read_json(UNITS_DIR / uid / 'final.json')['questions']
-                  if stem_hash(q['question']) not in drop]
-            topics.append(card_packet(SUBJECT, uid, qs, None))
-            card = read_json(UNITS_DIR / uid / 'card.json')
-            cards[uid] = {k: card[k] for k in ('context_blurb', 'teaches')}
-        cwrite(batch_path(SUBJECT, batch, 'in'), {'subject': SUBJECT, 'batch': batch, 'topics': topics})
-        cwrite(batch_path(SUBJECT, batch, 'cards'), cards)
-        print(f'{SUBJECT} b{batch:03d}: {len(topics)} units, {sum(len(t["questions"]) for t in topics)} questions')
-
-
 def main() -> None:
     sys.stdout.reconfigure(encoding='utf-8')
     cmd, batch = sys.argv[1], int(sys.argv[2])
     if cmd == 'packet':
         make_packet(batch, sys.argv[3:])
-    elif cmd == 'again':
-        again(batch, int(sys.argv[3]))
     elif cmd == 'save':
         save(batch)
     else:
