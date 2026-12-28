@@ -1,0 +1,41 @@
+{
+ "07fd403a10": {
+  "retell": "A giant cattle station in dry South Australia is described, then I am asked what kind of map shows grazing, wheat and forests across the whole country.",
+  "guessed": [
+   "that 'which map' means a kind of map, not a named sheet or atlas page"
+  ],
+  "could_be": [
+   "a land use map",
+   "a resource or economic map",
+   "an agriculture map",
+   "a vegetation map, if grazing land and wheat count as plant cover"
+  ],
+  "fits": {
+   "a physical map": "no, because it shows mountains, rivers and heights, not farming",
+   "a climate map": "no, because it shows heat and rain, not what people do with the land",
+   "a land-use map": "could be: grazing, wheat and forest are uses of land",
+   "a population map": "no, because it shows where people live"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
+ },
+ "353c31fd4f": {
+  "retell": "A map colours each whole state by its number of people; Alaska is pale; two in five Alaskans live in Anchorage; I am asked what colour that city's spot has.",
+  "guessed": [],
+  "could_be": [
+   "the same pale colour as all of Alaska"
+  ],
+  "fits": {
+   "a colour halfway between dark and light": "no, because the map gives one shade to a whole state",
+   "no colour, since cities are left blank": "no, because nothing says that cities are cut out of the shading",
+   "a darker colour of its own, for its crowd": "no, because the map counts by state, not by city; this is the mistake being tested",
+   "the same colour as the land around it": "could be: every spot in Alaska gets Alaska's shade"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
+ }
+}

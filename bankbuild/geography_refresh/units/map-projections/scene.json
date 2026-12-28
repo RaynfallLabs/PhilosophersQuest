@@ -21,5 +21,51 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b01"
+ },
+ "3a91ca8100": {
+  "retell": "A captain going from Lisbon to the Azores lays a ruler on a Mercator chart to plan the trip; I am asked what that chart shows truly.",
+  "guessed": [
+   "what the projection does to size and distance: the stem says only that he made it for sailors"
+  ],
+  "could_be": [
+   "the compass direction from one place to the other",
+   "the shapes of small coasts and islands",
+   "her latitude and longitude",
+   "distance, since Lisbon and the Azores lie at nearly the same latitude"
+  ],
+  "fits": {
+   "Compass courses as straight lines": "could be: this is what the projection was made for",
+   "Every island at its true size": "no, because Mercator swells land away from the equator",
+   "Shortest routes as straight lines": "no, because the shortest way is a curve on this map; this is the mistake being tested",
+   "All distances at a single scale": "no, because the scale grows toward the poles"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
+ },
+ "ad92a8c2d7": {
+  "retell": "Fuller made a world map from twenty triangles that can be laid out in different ways, and I am asked how the continents are arranged in his 1954 layout.",
+  "guessed": [
+   "what Fuller wanted the map to show or do",
+   "what 'how do they lie' asks for: joined, apart, upside down, in a ring"
+  ],
+  "could_be": [
+   "nearly joined, like one island in one ocean",
+   "scattered round the edge with the ocean in the middle",
+   "in a ring round the North Pole",
+   "with south at the top",
+   "split up among the triangles"
+  ],
+  "fits": {
+   "As two halves, the Old World and the New": "could be, unless the stem says where Fuller made his cuts; many maps show the two apart",
+   "As a ring of land around the South Pole": "could be, unless the stem says what is in the middle; it would suit a map with no right way up",
+   "As seven pieces scattered far apart": "could be, unless the stem says that Fuller cut only through the oceans; twenty loose triangles sound scattered",
+   "Almost as one island in one ocean": "could be: but nothing in the stem leads to it"
+  },
+  "left_asking": "Why did Fuller want the world to look like that?",
+  "verdict": "gap",
+  "needs": "Nothing in the stem leads to the layout, so all four choices are guesses. Say what Fuller was after: he made his cuts through the oceans so that no continent was split, and set the triangles round the Arctic, where the great lands come closest together.",
+  "batch": "s1_b03"
  }
 }
