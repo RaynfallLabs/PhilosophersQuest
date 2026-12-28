@@ -32,7 +32,8 @@ anaesthetised anesthetized|anaesthetist anesthetist|oestrogen estrogen|diarrhoea
 analyse analyze|analysed analyzed|analysing analyzing|paralyse paralyze|paralysed paralyzed|catalogue catalog|programme program|storey story|tyre tire|practise practice|practised practiced|practising practicing"""
 ISE = ('organ recogn real special fertil steril neutral crystall recrystall magnet memor general random public pressur vernal photosynthes plagiar colon '
        'emphas summar special unspecial unfertil apolog civil util minim maxim standard symbol visual philosoph bapt hypnot oxid ion polymer '
-       'local central mobil capital industrial national modern urban immun penal critic harmon pasteur dramat hospital vapor').split()
+       'local central mobil capital industrial national modern urban immun penal critic harmon pasteur dramat hospital vapor anglic caramel tender sanit latin popular scandal tantal optim christian '
+       'sensit subsid appet vandal personal deodor stabil terror idol fictional digit weapon euthan monopol homogen caution').split()
 # only towards American (Brandon's choice for every bank, 2026-12-28: "use american spelling")
 AMERICAN = """enquirer inquirer|enquire inquire|enquiry inquiry|enquiries inquiries|fulfil fulfill|skilful skillful|wilful willful|whilst while|encyclopaedia encyclopedia
 sulphur sulfur|sulphide sulfide|sulphate sulfate|sulphuric sulfuric|judgement judgment|counsellor counselor|counselling counseling|gramme gram|kilogramme kilogram
@@ -40,8 +41,16 @@ smoulder smolder|smouldering smoldering|smouldered smoldered|spelt spelled|agein
 cosy cozy|manoeuvre maneuver|pyjama pajama|kerb curb|cheque check|tonne metric ton|sceptre scepter|spectre specter|calibre caliber|sombre somber|meagre meager
 jewelled jeweled|panelled paneled|panelling paneling|chiselled chiseled|channelled channeled|unravelled unraveled|dishevelled disheveled|totalled totaled|dialled dialed
 tranquillity tranquility|enrol enroll|instalment installment|aeon eon|palaeontologist paleontologist|palaeontology paleontology|oesophagus esophagus|faeces feces
-leukaemia leukemia|mediaeval medieval|yoghurt yogurt|pretence pretense|per cent percent|snowplough snowplow|parlour parlor|glycaemic glycemic|haemorrhage hemorrhage"""
+leukaemia leukemia|mediaeval medieval|yoghurt yogurt|pretence pretense|snowplough snowplow|parlour parlor|glycaemic glycemic|haemorrhage hemorrhage
+saviour savior|armoury armory|marvellous marvelous|councillor councilor|revelling reveling|revelled reveled|shovelled shoveled|petalled petaled|sandalled sandaled
+duelling dueling|duelled dueled|unravelling unraveling|rivalling rivaling|marvelling marveling|barrelled barreled|relabelling relabeling|shrivelling shriveling|labeller labeler
+chiselling chiseling|goitre goiter|mitre miter|hypoglycaemia hypoglycemia|palaeolithic paleolithic|haemocyanin hemocyanin|phytohaemagglutinin phytohemagglutinin
+speciality specialty|specialities specialties|amongst among|hydrolyse hydrolyze|hydrolysed hydrolyzed|analogue analog|draughty drafty|unfavourable unfavorable"""
 TWO = {'meter', 'story', 'program', 'tire', 'practice', 'practiced', 'practicing', 'catalog'}  # never turned into British
+
+
+PHRASES = [(re.compile(r'\bper cent\b'), 'percent'),  # a tonne is a metric ton, but not in "a three-tonne plant-eater" or "by the tonne"
+           (re.compile(r'(?:(?<=\w-)|(?<=by the ))tonne(s?)\b'), r'ton\1')]
 
 
 def table(to: str) -> list[tuple[re.Pattern, str]]:
@@ -63,14 +72,12 @@ def table(to: str) -> list[tuple[re.Pattern, str]]:
         out.append((re.compile(rf'\b({pre}){stem}{plural}\b', re.I), rf'\g<1>{new}\g<2>'))
         if b == 'storey' and not british:
             out.append((re.compile(r'\b()storeys()\b', re.I), r'\g<1>stories\g<2>'))
-    if not british:  # a tonne is a metric ton, but not in "a three-tonne plant-eater" or "krill by the tonne"
-        out.append((re.compile(r'(?:(?<=\w-)|(?<=by the ))(t)onne(s?)\b', re.I), r'\g<1>on\g<2>'))
     for pair in () if british else re.split(r'[|\n]', AMERICAN):
-        b, a = pair.rsplit(' ', 1) if pair.startswith('per cent') else pair.split(' ', 1)
+        b, a = pair.split(' ', 1)
         out.append((re.compile(rf'\b(){b}(s?)\b', re.I), rf'\g<1>{a}\g<2>'))
     for s in ISE:
         z, x = ('z', 's') if british else ('s', 'z')
-        out.append((re.compile(rf'\b({s}[iy]){z}(?=(?:e|ed|es|er|ers|ing|ation|ations)\b)', re.I), rf'\g<1>{x}'))
+        out.append((re.compile(rf'\b((?:un|re|de|non|over|im)?{s}[iy]){z}(?=(?:e|ed|es|er|ers|ing|ation|ations)\b)', re.I), rf'\g<1>{x}'))
     return out
 
 
@@ -78,33 +85,50 @@ KEEP = {'': r'Tyre\b|Theatre Square|Sulphur City', 'history': r'Grey\b|Coloured\
 
 
 # names put into English from another language: an American book spells these its own way
-TRANSLATED = [('Legion of Honour', 'Legion of Honor'), ('Gotha Programme', 'Gotha Program'),
+TRANSLATED = [('Last Judgement', 'Last Judgment'), ('Day of Judgement', 'Day of Judgment'), ('Judgement Day', 'Judgment Day'),
+              ('Legion of Honour', 'Legion of Honor'), ('Gotha Programme', 'Gotha Program'),
               ('Encyclopaedia of the Philosophical', 'Encyclopedia of the Philosophical')]
 
 
 def speller(to: str, subject: str = ''):
     rows = table(to)
     names = re.compile('|'.join(KEEP[k] for k in {'', subject} if k in KEEP))
+    known: dict[str, str] = {}
+
+    def word(w: str) -> str:
+        """The new spelling of one lower-case word (looked up once, then remembered: a bank has 300,000 words)."""
+        if w not in known:
+            new = w
+            for pat, to_what in rows:
+                new = pat.sub(to_what, new)
+            known[w] = new
+        return known[w]
 
     def restyle(text: str) -> tuple[str, bool]:
         doubt = False
-        for b, a in TRANSLATED if to == 'american' else ():
-            text = text.replace(b, a)
-        for pat, new in rows:
-            def one(m: re.Match) -> str:
-                nonlocal doubt
-                old, out = m.group(0), m.expand(new)
-                first = not re.search(r'[\w,;:)\]"\'’-]\s*$', text[:m.start()]) or re.search(r'[.?!]["\'”]?\s+"?$', text[:m.start()])
-                if old[0].isupper():
-                    if names.match(text, m.start()):
-                        return old
-                    if not first and m.start():
-                        doubt = True
-                        return old
-                    return out[0].upper() + out[1:]
-                return out
-            text = pat.sub(one, text)
-        return text, doubt
+        if to == 'american':
+            for b, a in TRANSLATED:
+                text = text.replace(b, a)
+            for pat, a in PHRASES:
+                text = pat.sub(a, text)
+
+        def one(m: re.Match) -> str:
+            nonlocal doubt
+            old = m.group(0)
+            new = word(old.lower())
+            if new == old.lower():
+                return old
+            if old.islower():
+                return new
+            if names.match(m.string, m.start()):
+                return old
+            before = m.string[max(0, m.start() - 40):m.start()]
+            first = not re.search(r'[\w,;:)\]"\'’-]\s*$', before) or re.search(r'[.?!]["\'”]?\s+"?$', before)
+            if (not first and m.start()) or not old[1:].islower():
+                doubt = True  # a name, or a word in capitals: for a person to decide
+                return old
+            return new[0].upper() + new[1:]
+        return re.sub(r'[^\W\d_]+', one, text), doubt
     return restyle
 
 
