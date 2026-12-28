@@ -460,3 +460,41 @@ the-medieval-schools keys Bacon for experience, not for this; no unit keys it.
 F50. QUOTATION. Watt, Deliverance from Error: "the philosophical sciences are six in number: mathematics,
 logic, natural science, theology, politics, ethics." So mathematics is the first of the six he judged.
    https://www.ghazali.org/works/watt3.htm
+
+## Added in the mending (2026-12-27; WebFetch and WebSearch, read now)
+
+F51. QUOTATION. Watt, Deliverance from Error, read again. On beliefs taken from parents and teachers: "in
+distinguishing the true in them from the false differences appeared", so some are true and some false. On why
+no argument could cure his doubt: "Such ideas can only be repelled by demonstration; but a demonstration
+requires a knowledge of first principles", and he trusted none. On those who had written against the
+philosophers before him: "none of the doctors of Islam had devoted thought and attention to philosophy";
+their answers were "obscure and scattered utterances", "so plainly erroneous and inconsistent" that no person
+of ordinary intelligence would be deceived by them; "to refute a system before understanding it and becoming
+acquainted with its depths is to act blindly." On the Sufis: "What remained for me was not to be attained by
+oral instruction and study".
+   https://www.ghazali.org/works/watt3.htm
+
+F52. QUOTATION. John Locke, A Discourse of Miracles (dated 1701/2 at its close; Works, 1823, vol. 9, pp.
+256-265): "By all which it is plain, that where the miracle is admitted, the doctrine cannot be rejected; it
+comes with the assurance of a divine attestation to him that allows the miracle". The choice trims it to its
+main clause, capitalised, with a gloss: "Where the miracle is admitted, the doctrine [the teaching] cannot be
+rejected." In plain words: whoever works a true miracle must be believed. It is the rival of the rod and the
+serpent (F6), and shows the common argument of F37. Wrong choice only; no unit keys it.
+   https://history.hanover.edu/courses/excerpts/347jlmir.html
+
+F53. The Aims in Latin (SEP, al-Ghazali, read again): it was the only book of al-Ghazali's put into Latin in the
+age when Arabic philosophy passed to Christian Europe; its introduction and brief ending call it an
+"uncommitted report" of the philosophers' teachings (SEP: they were almost certainly written, or added, after
+the Incoherence, so no stem says that he wrote the book in order to refute them); the translators left both
+out, and so the Latin text "concealed its character as a report"; Latin readers took Algazel for a faithful
+follower of Avicenna. Late in life, in Deliverance (F3), he still counted the philosophers and their Muslim
+followers as unbelievers (F17), so he never went over to them.
+   https://plato.stanford.edu/entries/al-ghazali/
+
+F54. The Pyrrhonists' way out of doubt (wrong choice for how his own ended). Grokipedia, quoting Sextus
+Empiricus: "we come first to suspension of judgment and afterward to mental tranquility", "an untroubled and
+tranquil condition of the soul". In plain words: they gave up the search for certainty and found peace.
+Descartes's way out (another wrong choice) was an argument: while he doubted he was thinking, and what thinks
+must exist (unit descartes-who-doubted-everything F10). Al-Ghazali was sure of his reason again (F9), and
+no argument had done it (F9, F51).
+   https://grokipedia.com/page/Pyrrhonism

@@ -333,76 +333,13 @@
    "needs": "Say where and when: China, in the 400s BC, when its states were at war with each other. Add what the thinker taught, that men should care for all alike and that attacking another state is a crime; otherwise a reader who knows Sun Tzu for war will pick him."
   },
   "check": {
-   "of": "b07a595b0407",
-   "round": "k2",
+   "of": "f37a011a3220",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "'Cloud ladders' stands in single quotation marks where the bank uses double ones.",
+   "note": "Only the quotation marks changed.",
    "sources": [
-    "https://zh.wikisource.org/wiki/墨子/公輸",
-    "https://plato.stanford.edu/entries/mohism/"
-   ]
-  }
- },
- "f291178540": {
-  "first": {
-   "question": "Han Feizi taught that a wise ruler controls his ministers with two 'handles.' What were they?",
-   "answer": "Punishment and reward",
-   "choices": [
-    "Virtue and ritual",
-    "Punishment and reward",
-    "Humaneness and righteousness",
-    "Thrift and the will of Heaven"
-   ],
-   "context": "In \"The Two Handles\" Han Feizi wrote that killing and executing are called punishment and praising and rewarding are called favour, and that a ruler who lets a minister wield them is like a tiger that gives its claws and fangs to a dog and is then mastered by the dog. Confucius would lead people by virtue and ritual, Mencius urged humaneness and righteousness, and Mozi taught thrift and obedience to the will of Heaven."
-  },
-  "first_hash": "e42623ccd1",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e42623ccd1",
-    "was": {
-     "question": "Han Feizi taught that a wise ruler controls his ministers with two 'handles.' What were they?",
-     "answer": "Punishment and reward",
-     "choices": [
-      "Virtue and ritual",
-      "Punishment and reward",
-      "Humaneness and righteousness",
-      "Thrift and the will of Heaven"
-     ],
-     "context": "In \"The Two Handles\" Han Feizi wrote that killing and executing are called punishment and praising and rewarding are called favour, and that a ruler who lets a minister wield them is like a tiger that gives its claws and fangs to a dog and is then mastered by the dog. Confucius would lead people by virtue and ritual, Mencius urged humaneness and righteousness, and Mozi taught thrift and obedience to the will of Heaven."
-    },
-    "why": "Neither the man, his age nor his view of ministers was given, and 'handle' was not explained: the stem now says all three, and farming and war take the place of the will of Heaven, which no ruler could hold in his hand."
-   },
-   {
-    "round": "q12",
-    "from": "8a36b22d37",
-    "was": {
-     "question": "Han Feizi, a prince of a small Chinese state about 2,250 years ago, wrote advice for rulers. He warned them not to count on the loyalty of their ministers, the high officials who helped them govern, for every man looks first to his own gain. Yet a wise ruler can still control such men. He has two 'handles' to turn them by, said Han Feizi, as a workman turns a tool by its handle, and he must never let anyone take them from him. What were the two handles?",
-     "answer": "Punishment and reward",
-     "choices": [
-      "Good example and ceremony",
-      "Punishment and reward",
-      "Kindness and right conduct",
-      "Farming and war"
-     ],
-     "context": "Ministers fear punishment and want rewards, Han Feizi wrote, so a ruler who holds both can make them do as he wishes. A ruler who hands the two over to a minister is like a tiger that gives its claws and fangs to a dog: from then on the dog is master of the tiger. Confucius had told rulers to lead by good example and ceremony, and Mencius had told them to be kind and to do right. Farming and war were the two kinds of work that Shang Yang's book wanted from the common people."
-    },
-    "why": "the comparison is the teller's"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place him and his quarrel: a thinker of China's warring kingdoms, more than 2,200 years ago, who thought that ministers look after their own gain and that a ruler who trusts to good example, as Confucius's followers advised, will be cheated. And say that a handle is what a ruler grips to turn other men."
-  },
-  "check": {
-   "of": "c1a6e715e119",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "\"Said Han Feizi, as a workman turns a tool by its handle\" gives him a comparison that is not in his chapter, which has only the tiger and the dog. Let the gloss be the teller's: \"He has two 'handles' to turn them by, said Han Feizi, and he must never let anyone take them from him. (A handle is the part of a tool that a workman holds to turn it.)\"",
-   "sources": [
-    "https://zh.wikisource.org/wiki/韓非子/二柄"
+    "bankbuild/philosophy_refresh/units/mozi-and-han-feizi/facts.md"
    ]
   }
  },
@@ -474,13 +411,91 @@
    "needs": "Say that this is ancient China, over 2,200 years ago, and that Han Feizi parted from the followers of Confucius: he wanted strict law and a state strong in food and arms. Name one or two of the vermin (speechmakers, men who dodge war service) so that a reader sees what he despised."
   },
   "check": {
-   "of": "80f6f844fb2f",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The new sentence broke the next one. \"In his essays he told its king how to make the state strong. A state lives, he held, by its farmers and its soldiers. One is called 'The Five Vermin'\": \"One\" used to mean one of the essays, and now it reads as one of the farmers and soldiers, or as the state. The stem and choices also come to 800 characters, over the 770 of this tier. The new fact itself is right (Han Feizi 49: they are rich \"without the toil of the plow\" and honored \"without the danger of battle\"). Put: \"Han Feizi, a prince of the small state of Han in ancient China, saw strong neighbors cut away its land about 2,250 years ago. A state lives, he told its king, by its farmers and its soldiers. One of his essays is called 'The Five Vermin,' and vermin are pests. He meant five kinds of people who eat away at a state as beetles eat wood: scholars who praised the kings of old, clever talkers, swordsmen with their gangs, men who bribed their way out of the army, and merchants and craftsmen. What did he have against all five?\" The key, the choices and the context can stay.",
-   "note": "",
+   "of": "444a64eb3659",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "It reads clearly now, and it is 762 characters, under the limit. Sima Qian says that he wrote to the king again and again, so 'he told its king' stands.",
    "sources": [
-    "https://zh.wikisource.org/wiki/韓非子/五蠹"
+    "bankbuild/philosophy_refresh/units/mozi-and-han-feizi/facts.md F28, F47, F54"
+   ]
+  }
+ },
+ "92bed8fefd": {
+  "first": {
+   "question": "Han Feizi taught that a wise ruler controls his ministers with two 'handles.' What were they?",
+   "answer": "Punishment and reward",
+   "choices": [
+    "Virtue and ritual",
+    "Punishment and reward",
+    "Humaneness and righteousness",
+    "Thrift and the will of Heaven"
+   ],
+   "context": "In \"The Two Handles\" Han Feizi wrote that killing and executing are called punishment and praising and rewarding are called favour, and that a ruler who lets a minister wield them is like a tiger that gives its claws and fangs to a dog and is then mastered by the dog. Confucius would lead people by virtue and ritual, Mencius urged humaneness and righteousness, and Mozi taught thrift and obedience to the will of Heaven."
+  },
+  "first_hash": "e42623ccd1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e42623ccd1",
+    "was": {
+     "question": "Han Feizi taught that a wise ruler controls his ministers with two 'handles.' What were they?",
+     "answer": "Punishment and reward",
+     "choices": [
+      "Virtue and ritual",
+      "Punishment and reward",
+      "Humaneness and righteousness",
+      "Thrift and the will of Heaven"
+     ],
+     "context": "In \"The Two Handles\" Han Feizi wrote that killing and executing are called punishment and praising and rewarding are called favour, and that a ruler who lets a minister wield them is like a tiger that gives its claws and fangs to a dog and is then mastered by the dog. Confucius would lead people by virtue and ritual, Mencius urged humaneness and righteousness, and Mozi taught thrift and obedience to the will of Heaven."
+    },
+    "why": "Neither the man, his age nor his view of ministers was given, and 'handle' was not explained: the stem now says all three, and farming and war take the place of the will of Heaven, which no ruler could hold in his hand."
+   },
+   {
+    "round": "q12",
+    "from": "8a36b22d37",
+    "was": {
+     "question": "Han Feizi, a prince of a small Chinese state about 2,250 years ago, wrote advice for rulers. He warned them not to count on the loyalty of their ministers, the high officials who helped them govern, for every man looks first to his own gain. Yet a wise ruler can still control such men. He has two 'handles' to turn them by, said Han Feizi, as a workman turns a tool by its handle, and he must never let anyone take them from him. What were the two handles?",
+     "answer": "Punishment and reward",
+     "choices": [
+      "Good example and ceremony",
+      "Punishment and reward",
+      "Kindness and right conduct",
+      "Farming and war"
+     ],
+     "context": "Ministers fear punishment and want rewards, Han Feizi wrote, so a ruler who holds both can make them do as he wishes. A ruler who hands the two over to a minister is like a tiger that gives its claws and fangs to a dog: from then on the dog is master of the tiger. Confucius had told rulers to lead by good example and ceremony, and Mencius had told them to be kind and to do right. Farming and war were the two kinds of work that Shang Yang's book wanted from the common people."
+    },
+    "why": "the comparison is the teller's"
+   },
+   {
+    "round": "q14",
+    "from": "f291178540",
+    "was": {
+     "question": "Han Feizi, a prince of a small Chinese state about 2,250 years ago, wrote advice for rulers. He warned them not to count on the loyalty of their ministers, the high officials who helped them govern, for every man looks first to his own gain. Yet a wise ruler can still control such men. He has two \"handles\" to turn them by, said Han Feizi, and he must never let anyone take them from him. (A handle is the part of a tool that a workman holds to turn it.) What were the two handles?",
+     "answer": "Punishment and reward",
+     "choices": [
+      "Good example and ceremony",
+      "Punishment and reward",
+      "Kindness and right conduct",
+      "Farming and war"
+     ],
+     "context": "Ministers fear punishment and want rewards, Han Feizi wrote, so a ruler who holds both can make them do as he wishes. A ruler who hands the two over to a minister is like a tiger that gives its claws and fangs to a dog: from then on the dog is master of the tiger. Confucius had told rulers to lead by good example and ceremony, and Mencius had told them to be kind and to do right. Farming and war were the two kinds of work that Shang Yang's book wanted from the common people."
+    },
+    "why": "plainer"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place him and his quarrel: a thinker of China's warring kingdoms, more than 2,200 years ago, who thought that ministers look after their own gain and that a ruler who trusts to good example, as Confucius's followers advised, will be cheated. And say that a handle is what a ruler grips to turn other men."
+  },
+  "check": {
+   "of": "f8ff2c8c5627",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The picture of the workman no longer passes for Han Feizi's own. Polish: 'to turn it' does not fit an axe or a broom; 'that a workman holds to use it' would.",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/mozi-and-han-feizi/facts.md F25, F56"
    ]
   }
  }

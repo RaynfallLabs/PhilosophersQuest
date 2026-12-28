@@ -253,14 +253,13 @@
    "needs": "A reader who knows that Confucius loved the old ceremonies will choose 'every step just as the old books lay down', and the stem gives nothing against it. Say that the great families of his day put on costly shows and fussed over the fine points, and that Lin Fang asked what lay at the root of it all."
   },
   "check": {
-   "of": "502c06b99c7e",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "A guess about a man's thoughts is told as fact. The Analects (3.4) say only that Lin Fang asked and what Confucius answered. That other people cared for nothing but the small steps, and that Lin Fang \"doubted\" this was what mattered, is Zhu Xi's explanation, written more than 1,600 years later; the context calls it \"an old commentary\", but the stem does not. \"Any of this\" also stretches it over the sixty-four dancers, whom Zhu Xi does not name here (they are from Analects 3.1). Put: \"Confucius loved the old ceremonies of China, but some of what he saw, about 2,500 years ago, made him angry. The head of one great family had sixty-four dancers perform at his house, an honor that belonged to the king alone. Other people, an old commentary says, thought only about getting each small step right, and a man named Lin Fang doubted that this was what mattered most. He asked Confucius what should come first in a ceremony, such as a feast or a funeral. \"A great question indeed!\" said Confucius. What was his answer?\" The key, the choices and the context can stay.",
-   "note": "",
+   "of": "1597a05eaba6",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The guess about the other people and about Lin Fang's doubt is now given to the commentary (Zhu Xi on Analects 3.4), as it should be.",
    "sources": [
-    "https://zh.wikisource.org/zh-hans/四書大全_(四庫全書本)/論語集註大全卷03",
-    "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+    "bankbuild/philosophy_refresh/units/confucius-teachings/facts.md F15, F45"
    ]
   }
  },
@@ -332,13 +331,13 @@
    "needs": "Say what was happening in Wei, a state of ancient China: its young duke held the throne and kept his own father out of the country, so that neither a father nor a son nor a ruler was acting as one."
   },
   "check": {
-   "of": "f0eb8ff73bfa",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "A tell that the mend brought in. The new sentence says that \"a name such as father, son or duke was a duty to live up to\", and the key alone has the word \"names\" (\"Setting names right\"). A kid who knows nothing of Confucius can match the word. The idea is true and the reader needs it, so keep it without the word. Put: \"To Confucius, a man who was called a father, a son or a duke had a duty to live up to it.\" The rest of the stem, the key, the choices and the context can stay. The card teaches the key, and the quotation is right (Analects 13.3, Legge: \"What is necessary is to rectify names\").",
-   "note": "",
+   "of": "c515ad6ba240",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Name' is gone from the stem, so the key's 'names' can no longer be matched, and the idea still comes through.",
    "sources": [
-    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XIII"
+    "bankbuild/philosophy_refresh/units/confucius-teachings/facts.md F24, F25, F46"
    ]
   }
  },
@@ -394,15 +393,14 @@
    "needs": "Say whose stables they were, and that horses were costly while stable hands were thought to be worth little; that is what makes his question worth remembering. As told, duty or the omen sounds Confucian too."
   },
   "check": {
-   "of": "560e42c6380c",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "A disputed detail is told as fact. The old stem did not say whose stable it was, and neither do the Analects; the new one says \"the stable at his house\". The page that the fact sheet cites for this gives both views: one gloss and Xing Bing's commentary make it Confucius's own, but the same gloss reports that Wang Bi read it as the ruler's stable, and the Kongzi Jiayu tells of the fire as one in the state's stable (\"When Confucius was minister of justice, the state stable burned\"). The question does not need it. Put: \"One day, while Confucius was away at the ruler's court, a stable burned down. The question that he asked when he came back is still told as an example of ren, the goodness toward other people that he taught. What did he ask about?\" The rest of the stem, the key, the choices and the context can stay.",
-   "note": "",
+   "of": "8b39d7da330d",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "Whose stable it was is now left open, as in the Analects (10.12).",
    "sources": [
-    "https://zh.wikisource.org/zh-hans/論語注疏_(四庫全書本)/卷10",
-    "https://zh.wikisource.org/zh-hans/孔子家語/卷十",
-    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/X"
+    "https://suaveg.com/?p=15681",
+    "bankbuild/philosophy_refresh/units/confucius-teachings/facts.md F12, F47"
    ]
   }
  }

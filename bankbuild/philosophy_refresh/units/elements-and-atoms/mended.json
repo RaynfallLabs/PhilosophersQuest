@@ -378,13 +378,12 @@
    "needs": "Tell who he was and how he lived: a thinker and healer of the 400s BC, whom crowds followed from town to town asking for cures and prophecies, and who went about in a purple robe and a crown. 'Something about himself' could be anything, and nothing now leads to so odd a boast."
   },
   "check": {
-   "of": "12824df61d1b",
-   "round": "k2",
+   "of": "aa0282c52475",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The purple robe and the wreath come only from a later writer's report (Diogenes Laertius 8.73); the crowds are in his own poem. \"He is said to have dressed in a purple robe, with a wreath on his head\" would be a shade more careful.",
+   "note": "The robe and the laurel wreath are Favorinus's report (Diogenes Laertius 8.73), so 'people told of' is right.",
    "sources": [
-    "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Empedokles_of_Akragas",
     "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII"
    ]
   }
@@ -434,6 +433,22 @@
      "context": "To the Greeks the sun was a god who crossed the sky each day, so a man who called it a hot stone seemed to be denying a god. The Peloponnese is the whole south of Greece, and even that was far too small a guess. By one report a politician named Cleon brought the charge. Anaxagoras went to live in Lampsacus, far to the north, where he died about 428 BC. In a comedy by Aristophanes the clouds make the thunder, Anaximander told of the rings of mist, and Heraclitus wrote that the sun is new every day."
     },
     "why": "he claimed the old choice too; the wrong place; hedge; follows the choice"
+   },
+   {
+    "round": "q14",
+    "from": "f8bdcfd6b5",
+    "was": {
+     "question": "Anaxagoras, a Greek thinker who came to Athens in the 400s BC, spent his life studying the sky. Most Greeks prayed to the great lights up there as gods. He held that they were made of the same stuff as the ground. When a stone the size of a wagon fell from the sky in Thrace, north of Greece, people said that he had foretold it. In the end he was charged with impiety, the crime of offending the gods, and he had to leave the city. By ancient reports, what had he claimed?",
+     "answer": "That the sun is a red-hot stone, bigger than the Peloponnese",
+     "choices": [
+      "That the stars are nails, driven into a sky of crystal",
+      "That the stars are fire, seen through holes in rings of mist",
+      "That a new sun is lit each morning and put out each night",
+      "That the sun is a red-hot stone, bigger than the Peloponnese"
+     ],
+     "context": "To the Greeks the sun was a god who crossed the sky each day, so a man who called it a hot stone seemed to be denying a god. The Peloponnese is the whole south of Greece, and even that was far too small a guess. By one report a politician named Cleon brought the charge. Anaxagoras went to live in Lampsacus, far to the north, where he died about 428 BC. Anaximenes is said to have taught that the stars are fixed in crystal like nails, Anaximander told of the rings of mist, and Heraclitus wrote that the sun is new every day."
+    },
+    "why": "nearer"
    }
   ],
   "first_reading": {
@@ -441,16 +456,16 @@
    "needs": "Say that he studied the sky and looked for natural causes, and that most Athenians held the sun and moon to be gods. The jibe at praying to statues offends the gods just as well as the key does."
   },
   "check": {
-   "of": "d2b046388f37",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "Two faults, both brought in by the mend. (1) A second right answer. The new wrong choice \"That the clouds make the thunder, and not Zeus\" is also something that Anaxagoras claimed: Diogenes Laertius 2.9 (Hicks) says that he held thunder to be \"a clashing together of the clouds\". The stem asks only \"What had he claimed?\", and that claim too would offend people who gave the thunder to Zeus. (2) A wrong place. The stone the size of a wagon fell at Aegospotami, on the north shore of the Hellespont, in Thrace, which is in Turkey now, not \"in northern Greece\" (the fact sheet, F66, has the same slip). Put for the choice: \"That the stars are nails, driven into a sky of crystal\" (reported of Anaximenes: \"fixed like nails in the crystalline vault of the heavens\", Aetius, in Burnet, section 29). Put in the stem: \"When a stone the size of a wagon fell from the sky in Thrace, north of Greece, people said that he had foretold it.\" Put in the context, for \"In a comedy by Aristophanes the clouds make the thunder\": \"Anaximenes is said to have taught that the stars are fixed in crystal like nails\". The key, the other two choices and the rest can stay.",
-   "note": "The old stem said \"By ancient reports\" of the charge. The new one ends flat; \"By ancient reports, what had he claimed?\" would keep the hedge, for the reports of the trial differ.",
+   "of": "92bff7c7d46c",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new wrong choice is Anaximenes's, by Aetius, and Anaxagoras is not known to have said it. Polish: the report is 'like nails', so 'That the stars are fixed like nails in a sky of crystal' would be nearer than 'That the stars are nails, driven into a sky of crystal'. Aegospotami was in Thrace, on the Hellespont; 'northeast of Greece' would be a little nearer than 'north of Greece'.",
    "sources": [
-    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II",
-    "https://plato.stanford.edu/entries/anaxagoras/",
+    "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School",
     "https://en.wikipedia.org/wiki/Aegospotami",
-    "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School"
+    "https://plato.stanford.edu/entries/anaxagoras/",
+    "https://grokipedia.com/page/Anaxagoras"
    ]
   }
  }

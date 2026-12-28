@@ -1,76 +1,4 @@
 {
- "84245d309b": {
-  "first": {
-   "question": "Great teachers of the ancient world each named what matters most. Which line comes from the Dhammapada, a book of the Buddha's sayings in verse?",
-   "answer": "The best of ways is the eightfold; the best of truths the four words.",
-   "choices": [
-    "The highest excellence is like (that of) water.",
-    "If a man in the morning hear the right way, he may die in the evening without regret.",
-    "The best of ways is the eightfold; the best of truths the four words.",
-    "The great man is he who does not lose his child's-heart."
-   ],
-   "context": "Verse 273 of the Dhammapada, in Max Müller's translation, sets the Eightfold Path first among all ways and the Four Noble Truths, the 'four words', first among all truths. Laozi likened the highest goodness to water, Confucius said that a man who hears the right Way in the morning may die content that evening, and Mencius said that the great man keeps the heart of a child."
-  },
-  "first_hash": "16368a8310",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "16368a8310",
-    "was": {
-     "question": "Great teachers of the ancient world each named what matters most. Which line comes from the Dhammapada, a book of the Buddha's sayings in verse?",
-     "answer": "The best of ways is the eightfold; the best of truths the four words.",
-     "choices": [
-      "The highest excellence is like (that of) water.",
-      "If a man in the morning hear the right way, he may die in the evening without regret.",
-      "The best of ways is the eightfold; the best of truths the four words.",
-      "The great man is he who does not lose his child's-heart."
-     ],
-     "context": "Verse 273 of the Dhammapada, in Max Müller's translation, sets the Eightfold Path first among all ways and the Four Noble Truths, the 'four words', first among all truths. Laozi likened the highest goodness to water, Confucius said that a man who hears the right Way in the morning may die content that evening, and Mencius said that the great man keeps the heart of a child."
-    },
-    "why": "The Buddha was a bare name, and 'hear the right way' sounded like him: the stem says who he was and what he taught, in four parts and step by step, and another line of Confucius's takes that one's place. Same key."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say in a sentence who the Buddha was and what he cared about: a teacher of northern India about 2,500 years ago, who taught people the way out of suffering. The stem gives the bare name, and 'hear the right way' tempts."
-  }
- },
- "cd162a6f1b": {
-  "first": {
-   "question": "The Buddha was staying in a mango grove near Nalanda, in the kingdom of Magadha, where many followed Mahavira, the Jain teacher of the same age. Upali, a rich follower of Mahavira, came there to argue with him about karma. What did the Buddha teach that karma really is?",
-   "answer": "The intention behind what a person does",
-   "choices": [
-    "A fine dust of matter that clings to the soul",
-    "A fate fixed for each person before birth",
-    "The intention behind what a person does",
-    "A god's reward or punishment for each deed"
-   ],
-   "context": "In the Upali Sutta the Jains held that deeds of the body are the worst, but the Buddha said that deeds of the mind weigh most, and elsewhere he taught, 'Intention, I tell you, is kamma'; Upali was won over, and the Buddha told him to keep giving to the Jain monks when they came. The Jains held karma to be a fine matter that sticks to the soul, while the Buddha taught that karma is neither fate nor a god's sentence."
-  },
-  "first_hash": "f8f8f86bb1",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f8f8f86bb1",
-    "was": {
-     "question": "The Buddha was staying in a mango grove near Nalanda, in the kingdom of Magadha, where many followed Mahavira, the Jain teacher of the same age. Upali, a rich follower of Mahavira, came there to argue with him about karma. What did the Buddha teach that karma really is?",
-     "answer": "The intention behind what a person does",
-     "choices": [
-      "A fine dust of matter that clings to the soul",
-      "A fate fixed for each person before birth",
-      "The intention behind what a person does",
-      "A god's reward or punishment for each deed"
-     ],
-     "context": "In the Upali Sutta the Jains held that deeds of the body are the worst, but the Buddha said that deeds of the mind weigh most, and elsewhere he taught, 'Intention, I tell you, is kamma'; Upali was won over, and the Buddha told him to keep giving to the Jain monks when they came. The Jains held karma to be a fine matter that sticks to the soul, while the Buddha taught that karma is neither fate nor a god's sentence."
-    },
-    "why": "The stem never said what karma means or what Upali came to defend: it now says both, with the Buddha's answer about the mind, so that a reader can reason to intention. The Jain dust, which only a fact outside the stem ruled out, moves to the context, and the Jains' stress on the deed itself takes its place. Same key."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what karma means (deeds that bring good or bad to the doer later on) and what Upali came to defend: that a harmful deed of the body weighs more than a bad thought. Then the Buddha's answer has something to answer."
-  }
- },
  "f149a14c22": {
   "first": {
    "question": "Teachers in the Buddha's India, about 2,500 years ago, argued over what a person's self really is. The Buddha's own answer is the third of the three marks of existence in his teaching. What did he teach?",
@@ -105,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give the first two marks (everything changes; nothing that changes can satisfy for good) and say what the other teachers held, that a deathless self lies within. Then his answer has something to stand against; as told, an eternal soul weighed down by karma sounds like him to many."
+  },
+  "check": {
+   "of": "d3e5bdb216bf",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The two sides are Ajita's and the soul-teachers', and the Buddha refused both. The candle in the context is Buddhaghosa's, so 'a later Buddhist writer' is right.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rebirth_(Buddhism)",
+    "bankbuild/philosophy_refresh/units/the-buddhas-teaching/facts.md F12, F13, F14, F44"
+   ]
   }
  },
  "9253570911": {
@@ -141,6 +80,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "One line of scene: a person who becomes a Buddhist says three times that he goes for shelter to each of the three. As it stands 'things' could be virtues or steps, and 'Right faith, right knowledge and right conduct' looks like the Eightfold Path to a student who half remembers it."
+  },
+  "check": {
+   "of": "d2c2d62aaf32",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/the-buddhas-teaching/facts.md F27, F28, F43"
+   ]
   }
  },
  "90244273ae": {
@@ -177,6 +126,143 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Four lines on one subject and nothing said of how the Buddha saw it; the river, the storm and 'passes on just like this' all fit. Say what the Dhammapada is (a book of his sayings in verse) and what he drew from it: that we suffer because we cling to a world that has nothing solid in it. Or give the line and ask what he was telling people to do."
+  },
+  "check": {
+   "of": "1fcc129cff7d",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new sentences follow the Buddha's own words on foam, bubble and mirage (Samyutta Nikaya 22.95: 'empty, void, without substance') and the end of verse 170.",
+   "sources": [
+    "https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.095.than.html",
+    "https://www.gutenberg.org/cache/epub/2017/pg2017-images.html"
+   ]
+  }
+ },
+ "05b39f135e": {
+  "first": {
+   "question": "Great teachers of the ancient world each named what matters most. Which line comes from the Dhammapada, a book of the Buddha's sayings in verse?",
+   "answer": "The best of ways is the eightfold; the best of truths the four words.",
+   "choices": [
+    "The highest excellence is like (that of) water.",
+    "If a man in the morning hear the right way, he may die in the evening without regret.",
+    "The best of ways is the eightfold; the best of truths the four words.",
+    "The great man is he who does not lose his child's-heart."
+   ],
+   "context": "Verse 273 of the Dhammapada, in Max Müller's translation, sets the Eightfold Path first among all ways and the Four Noble Truths, the 'four words', first among all truths. Laozi likened the highest goodness to water, Confucius said that a man who hears the right Way in the morning may die content that evening, and Mencius said that the great man keeps the heart of a child."
+  },
+  "first_hash": "16368a8310",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "16368a8310",
+    "was": {
+     "question": "Great teachers of the ancient world each named what matters most. Which line comes from the Dhammapada, a book of the Buddha's sayings in verse?",
+     "answer": "The best of ways is the eightfold; the best of truths the four words.",
+     "choices": [
+      "The highest excellence is like (that of) water.",
+      "If a man in the morning hear the right way, he may die in the evening without regret.",
+      "The best of ways is the eightfold; the best of truths the four words.",
+      "The great man is he who does not lose his child's-heart."
+     ],
+     "context": "Verse 273 of the Dhammapada, in Max Müller's translation, sets the Eightfold Path first among all ways and the Four Noble Truths, the 'four words', first among all truths. Laozi likened the highest goodness to water, Confucius said that a man who hears the right Way in the morning may die content that evening, and Mencius said that the great man keeps the heart of a child."
+    },
+    "why": "The Buddha was a bare name, and 'hear the right way' sounded like him: the stem says who he was and what he taught, in four parts and step by step, and another line of Confucius's takes that one's place. Same key."
+   },
+   {
+    "round": "q14",
+    "from": "84245d309b",
+    "was": {
+     "question": "The Buddha taught in northern India about 2,500 years ago, and he wanted people to be free from suffering. He told them what it is, where it comes from, that it can end, and how to walk toward its end, one step after another. Other great teachers of the ancient world also said what they thought was best. Which line comes from the Dhammapada, the book of the Buddha's sayings in verse?",
+     "answer": "The best of ways is the eightfold; the best of truths the four words.",
+     "choices": [
+      "The highest excellence is like (that of) water.",
+      "The best of ways is the eightfold; the best of truths the four words.",
+      "Hold faithfulness and sincerity as first principles.",
+      "The great man is he who does not lose his child's-heart."
+     ],
+     "context": "The eightfold way is the Eightfold Path, which has eight parts, such as right speech, right action and right effort. The \"four words\" are the Four Noble Truths: that there is suffering, that it has a cause, that it can end, and that a path leads to its end. The line about water is from Laozi's book. It was Confucius who told people to put faithfulness and sincerity first, and Mencius who said that a great man keeps the heart he had as a child."
+    },
+    "why": "an echo of the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say in a sentence who the Buddha was and what he cared about: a teacher of northern India about 2,500 years ago, who taught people the way out of suffering. The stem gives the bare name, and 'hear the right way' tempts."
+  },
+  "check": {
+   "of": "313a3aeb98a2",
+   "round": "k3",
+   "verdict": "fail",
+   "why": "A tell that the mend brought in. The new stem says that other teachers 'also said what they thought was best', and 'best' stands in the key alone, twice ('The best of ways ... the best of truths'). The key is also the longest line. A kid who knows nothing of the Buddha can match the word. For 'Other great teachers of the ancient world also said what they thought was best.' put 'Other great teachers of the ancient world also said what they thought mattered most.'",
+   "note": "The rest is right: the four parts in the stem lead a reader who reasons to 'the four words', and the new line of Confucius (Analects 1.8) is false for the Dhammapada.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/2017/pg2017-images.html",
+    "bankbuild/philosophy_refresh/units/the-buddhas-teaching/facts.md F7, F10, F46"
+   ]
+  }
+ },
+ "b57a283052": {
+  "first": {
+   "question": "The Buddha was staying in a mango grove near Nalanda, in the kingdom of Magadha, where many followed Mahavira, the Jain teacher of the same age. Upali, a rich follower of Mahavira, came there to argue with him about karma. What did the Buddha teach that karma really is?",
+   "answer": "The intention behind what a person does",
+   "choices": [
+    "A fine dust of matter that clings to the soul",
+    "A fate fixed for each person before birth",
+    "The intention behind what a person does",
+    "A god's reward or punishment for each deed"
+   ],
+   "context": "In the Upali Sutta the Jains held that deeds of the body are the worst, but the Buddha said that deeds of the mind weigh most, and elsewhere he taught, 'Intention, I tell you, is kamma'; Upali was won over, and the Buddha told him to keep giving to the Jain monks when they came. The Jains held karma to be a fine matter that sticks to the soul, while the Buddha taught that karma is neither fate nor a god's sentence."
+  },
+  "first_hash": "f8f8f86bb1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f8f8f86bb1",
+    "was": {
+     "question": "The Buddha was staying in a mango grove near Nalanda, in the kingdom of Magadha, where many followed Mahavira, the Jain teacher of the same age. Upali, a rich follower of Mahavira, came there to argue with him about karma. What did the Buddha teach that karma really is?",
+     "answer": "The intention behind what a person does",
+     "choices": [
+      "A fine dust of matter that clings to the soul",
+      "A fate fixed for each person before birth",
+      "The intention behind what a person does",
+      "A god's reward or punishment for each deed"
+     ],
+     "context": "In the Upali Sutta the Jains held that deeds of the body are the worst, but the Buddha said that deeds of the mind weigh most, and elsewhere he taught, 'Intention, I tell you, is kamma'; Upali was won over, and the Buddha told him to keep giving to the Jain monks when they came. The Jains held karma to be a fine matter that sticks to the soul, while the Buddha taught that karma is neither fate nor a god's sentence."
+    },
+    "why": "The stem never said what karma means or what Upali came to defend: it now says both, with the Buddha's answer about the mind, so that a reader can reason to intention. The Jain dust, which only a fact outside the stem ruled out, moves to the context, and the Jains' stress on the deed itself takes its place. Same key."
+   },
+   {
+    "round": "q14",
+    "from": "cd162a6f1b",
+    "was": {
+     "question": "Many people in the Buddha's India believed in karma: what a person does comes back to him sooner or later, for good or for ill. An old Buddhist text tells of Upali, who followed Mahavira, the great teacher of the Jains. He came to argue with the Buddha that harm done with the body is the worst kind of all. The Buddha answered that harm done in the mind weighs more. What did the Buddha teach that karma really is?",
+     "answer": "The intention behind what a person does",
+     "choices": [
+      "The deed itself, whatever a person meant by it",
+      "A fate fixed for each person before birth",
+      "The intention behind what a person does",
+      "A god's reward or punishment for each deed"
+     ],
+     "context": "\"Intention, I tell you, is kamma,\" the Buddha said. Kamma is the same word as karma, in the language of the old Buddhist texts. A person intends a thing first, and then he does it with his body, his words or his mind. The Jains thought of karma as a fine dust that sticks to the soul, and they held that a harmful act brings it whatever the doer meant. The text says that Upali was won over, and that the Buddha told him to go on giving to the Jain monks when they came to him."
+    },
+    "why": "an echo of the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what karma means (deeds that bring good or bad to the doer later on) and what Upali came to defend: that a harmful deed of the body weighs more than a bad thought. Then the Buddha's answer has something to answer."
+  },
+  "check": {
+   "of": "bdf8cca2e56f",
+   "round": "k3",
+   "verdict": "fail",
+   "why": "A tell that the mend brought in. The new stem says of karma that 'what a person does comes back to him', and the key alone has those same words ('The intention behind what a person does'), so a kid can match the phrase without a thought about the mind or the body. For 'Many people in the Buddha's India believed in karma: what a person does comes back to him sooner or later, for good or for ill.' put 'Many people in the Buddha's India believed in karma: every deed comes back sooner or later to the one who did it, for good or for ill.' Then the stem's word 'deed' stands in two of the wrong choices and not in the key.",
+   "note": "The facts, the key and the new wrong choice are right.",
+   "sources": [
+    "https://grokipedia.com/page/Karma_in_Buddhism",
+    "bankbuild/philosophy_refresh/units/the-buddhas-teaching/facts.md F16, F18, F19, F45"
+   ]
   }
  }
 }

@@ -96,6 +96,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who Zhuangzi was (a Chinese thinker of the 300s BC, a Daoist who taught by odd, funny stories) and that later followers added to the book. The better question is what makes scholars think that the first seven are his own; now the word 'Inner' alone gives it away."
+  },
+  "check": {
+   "of": "11b815565276",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The question now says what kind of answer it wants, and no choice gains by it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zhuangzi_(book)",
+    "https://plato.stanford.edu/entries/zhuangzi/"
+   ]
   }
  },
  "1648974504": {
@@ -150,76 +161,13 @@
    "needs": "Say that this is China, about 2,300 years ago, and mark the friend: he served as chief minister of the state of Wei, and when he died Zhuangzi said that he had no one left to talk with. 'A famous debater' alone fits Gongsun Long as well."
   },
   "check": {
-   "of": "9b5da03f74a7",
-   "round": "k2",
+   "of": "48cfbd555089",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "As before the mend, a word is missing from the quotation. Giles on Wikisource has \"You not being a fish yourself,\" said Hui Tzŭ, \"how can you possibly know in what consists the pleasure of fishes?\" Put \"You not being a fish yourself,\" his friend objected. The fact sheet (F12) has the same slip.",
+   "note": "Giles's words exactly: 'You not being a fish yourself'.",
    "sources": [
-    "https://en.wikisource.org/wiki/Chuang_Tzŭ_(Giles)/Chapter_17",
-    "https://en.wikisource.org/wiki/Chuang_Tzŭ_(Giles)/Chapter_24"
-   ]
-  }
- },
- "fe21a35fc9": {
-  "first": {
-   "question": "Cook Ding carved up an ox for Lord Wenhui so smoothly that every stroke kept time like a dance. His knife had cut up thousands of oxen in nineteen years and was still as sharp as new. How, by his own account, had he kept it so sharp?",
-   "answer": "He let the blade find the open spaces at the joints",
-   "choices": [
-    "He sharpened the edge on a whetstone after every ox",
-    "He let the blade find the open spaces at the joints",
-    "He chopped only through the thinnest bones",
-    "He rubbed the blade with oil each night to keep its edge"
-   ],
-   "context": "In the third chapter of the Zhuangzi the cook says that a good cook changes his knife once a year, because he cuts, and an ordinary cook once a month, because he hacks. He himself no longer saw a whole ox but worked \"with my mind and not with my eye\", following the animal's natural build, guiding the blade through the hollows at the joints and never cutting through a joint, still less a large bone, and at a hard spot he slowed down with great care. Lord Wenhui said that from the cook's words he had learned how to nourish life: whoever goes with the grain of things instead of forcing his way keeps himself whole."
-  },
-  "first_hash": "ec3d4606d6",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ec3d4606d6",
-    "was": {
-     "question": "Cook Ding carved up an ox for Lord Wenhui so smoothly that every stroke kept time like a dance. His knife had cut up thousands of oxen in nineteen years and was still as sharp as new. How, by his own account, had he kept it so sharp?",
-     "answer": "He let the blade find the open spaces at the joints",
-     "choices": [
-      "He sharpened the edge on a whetstone after every ox",
-      "He let the blade find the open spaces at the joints",
-      "He chopped only through the thinnest bones",
-      "He rubbed the blade with oil each night to keep its edge"
-     ],
-     "context": "In the third chapter of the Zhuangzi the cook says that a good cook changes his knife once a year, because he cuts, and an ordinary cook once a month, because he hacks. He himself no longer saw a whole ox but worked \"with my mind and not with my eye\", following the animal's natural build, guiding the blade through the hollows at the joints and never cutting through a joint, still less a large bone, and at a hard spot he slowed down with great care. Lord Wenhui said that from the cook's words he had learned how to nourish life: whoever goes with the grain of things instead of forcing his way keeps himself whole."
-    },
-    "why": "The tale had no land, age or book, and sharpening the knife was as good an answer: the stem places it and tells how other cooks wear out their knives, and the choices are now four ways of using the blade, three of which would dull it. Same key."
-   },
-   {
-    "round": "q12",
-    "from": "fe21a35fc9",
-    "was": {
-     "question": "The book of Zhuangzi, a teacher of the Way in ancient China, tells of Cook Ding, who cut up an ox for a lord so smoothly that it was like a dance. An ordinary cook must change his knife once a month, he told the lord, because he hacks. A good cook changes his once a year, because he cuts. But his own knife had cut up thousands of oxen in nineteen years, and its edge was still like new. How did Cook Ding use his knife?",
-     "answer": "He let the blade find the open spaces at the joints",
-     "choices": [
-      "He chopped only through the thinnest of the bones",
-      "He struck so hard that each bone broke at one blow",
-      "He sawed slowly back and forth through every joint",
-      "He let the blade find the open spaces at the joints"
-     ],
-     "context": "Cook Ding said that he no longer saw a whole ox. He worked \"with my mind and not with my eye,\" and he followed the way that the animal was made. There is always a little space at a joint, he said, and a thin blade has room to move there. At a hard spot he went slowly and took great care. The lord answered that the cook's words had taught him how to take care of his own life: not by forcing his way, but by going with the grain of things."
-    },
-    "why": "the explanation is the teller's"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place the tale: a story told in ancient China in the book of Zhuangzi. Say too that an ordinary cook had to change his knife every month because he hacked, so that sharpening it each night is no answer."
-  },
-  "check": {
-   "of": "5c4784aa0f62",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "In the context the lord says only that he has learned from the cook \"how to take care of my life\". \"Not by forcing his way, but by going with the grain of things\" is the teller's explanation, and is better in a sentence of its own.",
-   "sources": [
-    "https://en.wikisource.org/wiki/Chuang_Tzŭ_(Giles)/Chapter_3"
+    "https://en.wikisource.org/wiki/Chuang_Tz%C5%AD_(Giles)/Chapter_17"
    ]
   }
  },
@@ -275,13 +223,13 @@
    "needs": "Zhuangzi is never placed. One clause would do: a Chinese thinker of about 2,300 years ago who taught people to go along with the changes of nature (the Dao) and not fight them. Without it 'she had only been given back' comforts a widower just as well."
   },
   "check": {
-   "of": "f2ce3046f3c3",
-   "round": "k2",
+   "of": "0b530e718bbd",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "\"The friend said that this was going too far. He had grieved at first, Zhuangzi answered\": for a moment \"He\" is the friend. \"Zhuangzi answered that he had grieved at first\" is plain.",
+   "note": "",
    "sources": [
-    "https://en.wikisource.org/wiki/Chuang_Tzŭ_(Giles)/Chapter_18"
+    "https://en.wikisource.org/wiki/Chuang_Tz%C5%AD_(Giles)/Chapter_18"
    ]
   }
  },
@@ -337,15 +285,92 @@
    "needs": "Say who Zhuangzi was and what he cared about: a teacher of the Way in the 300s BC who loved odd tales and wanted people to stop dividing the world into this and that, mine and yours. A bare name with four lines on Heaven and all things leaves only a guess, and the line on the Tao fits him as well."
   },
   "check": {
-   "of": "b4e7ff9dc323",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "A small thing, but wrong, and new. Zhuangzi did not write of \"the tip of an ear of grain\". The Chinese is the tip of an autumn hair (秋豪之末), the finest hair or down that an animal or a bird grows in autumn, and another standard English version has \"There is nothing in the world bigger than the tip of an autumn hair, and Mount T'ai is tiny\". The ear of grain comes from Giles's \"autumn spikelet\" alone, and his is the version that the fact sheet used. Put: \"A vast mountain is a small thing, he wrote, and nothing is greater than the tip of a fine hair.\" The rest of the stem, the key, the choices and the context can stay.",
-   "note": "",
+   "of": "fd062afbb119",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The Chinese is the tip of an autumn hair, the finest hair that an animal grows, so 'a fine hair' is right.",
    "sources": [
-    "https://en.wikisource.org/wiki/Chuang_Tzŭ_(Giles)/Chapter_2",
-    "https://en.wiktionary.org/wiki/秋毫",
-    "https://wuecampus.uni-wuerzburg.de/moodle/pluginfile.php/2555505/mod_resource/content/1/Zhuangzi%20Excerps.pdf"
+    "https://terebess.hu/english/tao/Zhuangzi-Burton-Watson.pdf",
+    "https://en.wiktionary.org/wiki/秋毫"
+   ]
+  }
+ },
+ "fe21a35fc9": {
+  "first": {
+   "question": "Cook Ding carved up an ox for Lord Wenhui so smoothly that every stroke kept time like a dance. His knife had cut up thousands of oxen in nineteen years and was still as sharp as new. How, by his own account, had he kept it so sharp?",
+   "answer": "He let the blade find the open spaces at the joints",
+   "choices": [
+    "He sharpened the edge on a whetstone after every ox",
+    "He let the blade find the open spaces at the joints",
+    "He chopped only through the thinnest bones",
+    "He rubbed the blade with oil each night to keep its edge"
+   ],
+   "context": "In the third chapter of the Zhuangzi the cook says that a good cook changes his knife once a year, because he cuts, and an ordinary cook once a month, because he hacks. He himself no longer saw a whole ox but worked \"with my mind and not with my eye\", following the animal's natural build, guiding the blade through the hollows at the joints and never cutting through a joint, still less a large bone, and at a hard spot he slowed down with great care. Lord Wenhui said that from the cook's words he had learned how to nourish life: whoever goes with the grain of things instead of forcing his way keeps himself whole."
+  },
+  "first_hash": "ec3d4606d6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ec3d4606d6",
+    "was": {
+     "question": "Cook Ding carved up an ox for Lord Wenhui so smoothly that every stroke kept time like a dance. His knife had cut up thousands of oxen in nineteen years and was still as sharp as new. How, by his own account, had he kept it so sharp?",
+     "answer": "He let the blade find the open spaces at the joints",
+     "choices": [
+      "He sharpened the edge on a whetstone after every ox",
+      "He let the blade find the open spaces at the joints",
+      "He chopped only through the thinnest bones",
+      "He rubbed the blade with oil each night to keep its edge"
+     ],
+     "context": "In the third chapter of the Zhuangzi the cook says that a good cook changes his knife once a year, because he cuts, and an ordinary cook once a month, because he hacks. He himself no longer saw a whole ox but worked \"with my mind and not with my eye\", following the animal's natural build, guiding the blade through the hollows at the joints and never cutting through a joint, still less a large bone, and at a hard spot he slowed down with great care. Lord Wenhui said that from the cook's words he had learned how to nourish life: whoever goes with the grain of things instead of forcing his way keeps himself whole."
+    },
+    "why": "The tale had no land, age or book, and sharpening the knife was as good an answer: the stem places it and tells how other cooks wear out their knives, and the choices are now four ways of using the blade, three of which would dull it. Same key."
+   },
+   {
+    "round": "q12",
+    "from": "fe21a35fc9",
+    "was": {
+     "question": "The book of Zhuangzi, a teacher of the Way in ancient China, tells of Cook Ding, who cut up an ox for a lord so smoothly that it was like a dance. An ordinary cook must change his knife once a month, he told the lord, because he hacks. A good cook changes his once a year, because he cuts. But his own knife had cut up thousands of oxen in nineteen years, and its edge was still like new. How did Cook Ding use his knife?",
+     "answer": "He let the blade find the open spaces at the joints",
+     "choices": [
+      "He chopped only through the thinnest of the bones",
+      "He struck so hard that each bone broke at one blow",
+      "He sawed slowly back and forth through every joint",
+      "He let the blade find the open spaces at the joints"
+     ],
+     "context": "Cook Ding said that he no longer saw a whole ox. He worked \"with my mind and not with my eye,\" and he followed the way that the animal was made. There is always a little space at a joint, he said, and a thin blade has room to move there. At a hard spot he went slowly and took great care. The lord answered that the cook's words had taught him how to take care of his own life: not by forcing his way, but by going with the grain of things."
+    },
+    "why": "the explanation is the teller's"
+   },
+   {
+    "round": "q14",
+    "from": "fe21a35fc9",
+    "was": {
+     "question": "The book of Zhuangzi, a teacher of the Way in ancient China, tells of Cook Ding, who cut up an ox for a lord so smoothly that it was like a dance. An ordinary cook must change his knife once a month, he told the lord, because he hacks. A good cook changes his once a year, because he cuts. But his own knife had cut up thousands of oxen in nineteen years, and its edge was still like new. How did Cook Ding use his knife?",
+     "answer": "He let the blade find the open spaces at the joints",
+     "choices": [
+      "He chopped only through the thinnest of the bones",
+      "He struck so hard that each bone broke at one blow",
+      "He sawed slowly back and forth through every joint",
+      "He let the blade find the open spaces at the joints"
+     ],
+     "context": "Cook Ding said that he no longer saw a whole ox. He worked \"with my mind and not with my eye,\" and he followed the way that the animal was made. There is always a little space at a joint, he said, and a thin blade has room to move there. At a hard spot he went slowly and took great care. The lord answered that the cook's words had taught him how to take care of his own life. A man, too, does best when he does not force his way but goes with the grain of things."
+    },
+    "why": "the tale's, not ours"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place the tale: a story told in ancient China in the book of Zhuangzi. Say too that an ordinary cook had to change his knife every month because he hacked, so that sharpening it each night is no answer."
+  },
+  "check": {
+   "of": "b3f457b6d0df",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The lord's words end where they should. The last sentence of the context now stands as the bank's own advice; to keep it the tale's, for 'A man, too, does best when he does not force his way but goes with the grain of things.' put 'The tale seems to say that a man, too, does best when he does not force his way but goes with the grain of things.'",
+   "sources": [
+    "https://en.wikisource.org/wiki/Chuang_Tz%C5%AD_(Giles)/Chapter_3"
    ]
   }
  }

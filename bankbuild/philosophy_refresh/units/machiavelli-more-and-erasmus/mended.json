@@ -1,40 +1,4 @@
 {
- "693883db28": {
-  "first": {
-   "question": "Thomas More, Niccolò Machiavelli, Desiderius Erasmus and Michel de Montaigne each wrote a line about human beings. Which line comes from More's Utopia?",
-   "answer": "You first make thieves and then punish them.",
-   "choices": [
-    "You first make thieves and then punish them.",
-    "Men ought either to be well treated or crushed.",
-    "Invite a wise man to a feast and he'll spoil the company.",
-    "Every man carries the entire form of human condition."
-   ],
-   "context": "In Book I of Utopia (1516), the traveller Raphael Hythloday tells an English lawyer that a land which lets its people grow up badly taught, then punishes them for the crimes their upbringing led them to, has made the thieves it hangs. 'Well treated or crushed' is Machiavelli's, from The Prince; the wise man who spoils a feast is mocked by Erasmus's Folly; and the line on the human condition is Montaigne's, from his Essays."
-  },
-  "first_hash": "975a047738",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "975a047738",
-    "was": {
-     "question": "Thomas More, Niccolò Machiavelli, Desiderius Erasmus and Michel de Montaigne each wrote a line about human beings. Which line comes from More's Utopia?",
-     "answer": "You first make thieves and then punish them.",
-     "choices": [
-      "You first make thieves and then punish them.",
-      "Men ought either to be well treated or crushed.",
-      "Invite a wise man to a feast and he'll spoil the company.",
-      "Every man carries the entire form of human condition."
-     ],
-     "context": "In Book I of Utopia (1516), the traveller Raphael Hythloday tells an English lawyer that a land which lets its people grow up badly taught, then punishes them for the crimes their upbringing led them to, has made the thieves it hangs. 'Well treated or crushed' is Machiavelli's, from The Prince; the wise man who spoils a feast is mocked by Erasmus's Folly; and the line on the human condition is Montaigne's, from his Essays."
-    },
-    "why": "Four bare names and four lines on no one subject; now the quarrel in Utopia is told, and all four lines are about crime, law or harshness."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Four bare names and four lines are only a guess. Say who More was (an English lawyer and statesman) and that in Utopia (1516) a traveller finds fault with England for hanging poor men who stole because they had lost their land and work. Place the other three in a few words each."
-  }
- },
  "0b3d38df77": {
   "first": {
    "question": "Desiderius Erasmus wrote a handbook on how to rule for the young Prince Charles, who became the Emperor Charles V. Which idea about rulers did Erasmus teach in it?",
@@ -69,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem tells nothing of Erasmus or of what he cared about, and the fox and the lion or the king above his own laws would suit a handbook for an emperor. Say that he was a Dutch priest and scholar who hated war and wrote for a prince of sixteen that a ruler lives for his people's good and not his own."
+  },
+  "check": {
+   "of": "3b8379aaf095",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The bees, the laws that the prince himself obeys and the hatred of war are all in the handbook (Born, pp. 166, 221, 249).",
+   "sources": [
+    "https://stoics.com/erasmus_s_education_of_a_chris.html",
+    "bankbuild/philosophy_refresh/units/machiavelli-more-and-erasmus/facts.md F26, F34, F35, F44"
+   ]
   }
  },
  "25159704da": {
@@ -105,9 +80,85 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place him: Italy in about 1512, when it was cut up into rival city-states. Say what The Prince is (a book of advice on how a ruler wins and keeps power). Better, ask what the fall of the republic led him to write about, since a bare city is all that is asked for now."
+  },
+  "check": {
+   "of": "96425b3cfeee",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "He was already free when he wrote it, so the pardon is false by the stem, and the Medici had ended the republic, so its return is no gift to ask of them.",
+   "sources": [
+    "https://plato.stanford.edu/entries/machiavelli/",
+    "bankbuild/philosophy_refresh/units/machiavelli-more-and-erasmus/facts.md F1, F2, F43"
+   ]
   }
  },
- "e71170c01a": {
+ "3f9cd37510": {
+  "first": {
+   "question": "Thomas More, Niccolò Machiavelli, Desiderius Erasmus and Michel de Montaigne each wrote a line about human beings. Which line comes from More's Utopia?",
+   "answer": "You first make thieves and then punish them.",
+   "choices": [
+    "You first make thieves and then punish them.",
+    "Men ought either to be well treated or crushed.",
+    "Invite a wise man to a feast and he'll spoil the company.",
+    "Every man carries the entire form of human condition."
+   ],
+   "context": "In Book I of Utopia (1516), the traveller Raphael Hythloday tells an English lawyer that a land which lets its people grow up badly taught, then punishes them for the crimes their upbringing led them to, has made the thieves it hangs. 'Well treated or crushed' is Machiavelli's, from The Prince; the wise man who spoils a feast is mocked by Erasmus's Folly; and the line on the human condition is Montaigne's, from his Essays."
+  },
+  "first_hash": "975a047738",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "975a047738",
+    "was": {
+     "question": "Thomas More, Niccolò Machiavelli, Desiderius Erasmus and Michel de Montaigne each wrote a line about human beings. Which line comes from More's Utopia?",
+     "answer": "You first make thieves and then punish them.",
+     "choices": [
+      "You first make thieves and then punish them.",
+      "Men ought either to be well treated or crushed.",
+      "Invite a wise man to a feast and he'll spoil the company.",
+      "Every man carries the entire form of human condition."
+     ],
+     "context": "In Book I of Utopia (1516), the traveller Raphael Hythloday tells an English lawyer that a land which lets its people grow up badly taught, then punishes them for the crimes their upbringing led them to, has made the thieves it hangs. 'Well treated or crushed' is Machiavelli's, from The Prince; the wise man who spoils a feast is mocked by Erasmus's Folly; and the line on the human condition is Montaigne's, from his Essays."
+    },
+    "why": "Four bare names and four lines on no one subject; now the quarrel in Utopia is told, and all four lines are about crime, law or harshness."
+   },
+   {
+    "round": "q14",
+    "from": "693883db28",
+    "was": {
+     "question": "Thomas More, a lawyer who judged cases in London, wrote Utopia in 1516, when England hanged people for stealing. In the book an English lawyer boasts of how strictly his country deals with thieves, and a traveler who has seen many lands answers him. Hanging will never cure theft, the traveler says, while the country lets its children grow up badly taught. Which line ends his answer?",
+     "answer": "You first make thieves and then punish them.",
+     "choices": [
+      "You first make thieves and then punish them.",
+      "Men ought either to be well treated or crushed.",
+      "We do not correct the man we hang; we correct others by him.",
+      "As poverty and hunger are needed to make men industrious, so laws are needed to make them good."
+     ],
+     "context": "The traveler, Raphael Hythloday, means that the country itself brings children up to the crimes that it later hangs them for. More was asking his readers to look for the cause of a crime, and not only for its punishment. The line on hanging is Michel de Montaigne's, who said that such deaths are meant as a warning to others. The other two are Niccolò Machiavelli's, from The Prince and from his Discourses on Livy."
+    },
+    "why": "an echo of the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Four bare names and four lines are only a guess. Say who More was (an English lawyer and statesman) and that in Utopia (1516) a traveller finds fault with England for hanging poor men who stole because they had lost their land and work. Place the other three in a few words each."
+  },
+  "check": {
+   "of": "0e5286795366",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The line does end Hythloday's answer to the lawyer. Polish: 'thieves' stands in the stem and in the key. The hanging in another choice balances it, but 'how strictly his country deals with men who steal' would take the word away.",
+   "sources": [
+    "https://www.gutenberg.org/files/2130/2130-h/2130-h.htm",
+    "https://hyperessays.net/essays/book/III/chapter/8",
+    "https://standardebooks.org/ebooks/niccolo-machiavelli/discourses-on-livy/ninian-hill-thomson/text/chapter-1-3",
+    "bankbuild/philosophy_refresh/units/machiavelli-more-and-erasmus/facts.md F17, F46, F47"
+   ]
+  }
+ },
+ "08a3cb3bf2": {
   "first": {
    "question": "Utopia was written early in the 1500s, within a few years of The Prince and The Praise of Folly, while printed letters about voyages to lands across the Atlantic were being read all over Europe. The book drew on them: its storyteller says he found Utopia on travels that began with a real explorer's voyages. Which explorer?",
    "answer": "Amerigo Vespucci",
@@ -136,11 +187,39 @@
      "context": "In Book I of Thomas More's Utopia (printed 1516), the traveller Raphael Hythloday is said to have sailed on three of Amerigo Vespucci's four voyages, to have stayed behind at the farthest point of the last, and to have travelled on until he found Utopia, placed somewhere in the New World. Vespucci's printed letters ran through many editions across Europe, and in 1507 two mapmakers named the new continent America after him; Columbus had first crossed the Atlantic in 1492 and John Cabot reached Newfoundland for England's king in 1497, while Magellan's fleet did not sail until 1519."
     },
     "why": "Columbus fitted as well, and the name was a scrap that the history bank already asks with the same clues; the voyage with Vespucci is now told and the question asks what it did for the book."
+   },
+   {
+    "round": "q14",
+    "from": "e71170c01a",
+    "was": {
+     "question": "An English lawyer's book called Utopia was printed in 1516. It describes a country that he had made up, and sets its laws beside those of Europe. All over Europe, people were then reading printed letters about Amerigo Vespucci's voyages to lands across the Atlantic. In the book a traveler says that he sailed with Vespucci three times, stayed behind on the last voyage, and wandered on until he came to Utopia. What did the link with Vespucci do for the book?",
+     "answer": "It made an invented country sound like one more real discovery",
+     "choices": [
+      "It made an invented country sound like one more real discovery",
+      "It let the author boast of the voyages that he himself had made",
+      "It gave England a claim to the lands that Vespucci had reached",
+      "It explained why Utopia lived by the same laws as Europe"
+     ],
+     "context": "In Thomas More's day explorers kept bringing home news of lands that Europe had never heard of, so one more was easy to believe in, and some early readers did think that Utopia was real. The traveler, Raphael Hythloday, was as invented as the country. Setting it far across the ocean let More show readers a people who lived by quite different rules, and so made them look again at their own."
+    },
+    "why": "another man says it"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Columbus's letter was printed all over Europe too, and the stem does not rule him out. Say what Utopia is (Thomas More's book of 1516 about an ideal island) and give a clue to the man: his printed letters said that these lands were a new world and not Asia, and a mapmaker had just named them after him."
+  },
+  "check": {
+   "of": "011518c966b0",
+   "round": "k3",
+   "verdict": "fail",
+   "why": "The wrong man says it. The new stem has 'In the book a traveler says that he sailed with Vespucci three times, stayed behind on the last voyage'. In Utopia it is Peter Giles, a citizen of Antwerp, who tells More this about the traveler: he 'bore a share in three of his four voyages that are now published; only he did not return with him in his last' (Burnet, Book I). Hythloday himself tells only what he did after Vespucci had sailed away. For 'In the book a traveler says that he sailed with Vespucci three times, stayed behind on the last voyage, and wandered on until he came to Utopia.' put 'The book tells of a traveler who sailed with Vespucci three times, stayed behind on the last voyage, and wandered on until he came to Utopia.'",
+   "note": "The new question, its key and its wrong choices are good, and some early readers did take the island for real.",
+   "sources": [
+    "https://www.gutenberg.org/files/2130/2130-h/2130-h.htm",
+    "https://grokipedia.com/page/Utopia_(book)",
+    "bankbuild/philosophy_refresh/units/machiavelli-more-and-erasmus/facts.md F16, F39, F40, F47"
+   ]
   }
  }
 }

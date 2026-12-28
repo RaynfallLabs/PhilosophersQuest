@@ -241,15 +241,13 @@
    "needs": "Say that Philo was a philosopher who admired Plato, that the books of Moses had already been put into Greek long before him, and that educated Greeks around him smiled at tales such as a talking snake. As told, a play, a translation or a history in Greek fits a double schooling just as well."
   },
   "check": {
-   "of": "bc538810f098",
-   "round": "k2",
+   "of": "41901f4900a3",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The two questions read as if the mockers asked them. The mockers whom Philo reports (On the Confusion of Tongues 2) laughed at the tower of Babel and \"fables\" in general; it is Philo himself who asks how anyone could believe that a woman was made from a man's rib (Allegorical Interpretation II, 19). \"Some people laughed at the old stories. Philo himself asked how anyone could believe that a woman was made from a man's rib. Such a tale, he agreed, was a fable if it was taken word for word.\" would be exact.",
+   "note": "Allegorical Interpretation 2.19: 'The literal statement conveyed in these words is a fabulous one', and he goes on to ask how anyone could believe that a woman was made from a man's rib. The question is his own, as the stem now says.",
    "sources": [
-    "http://www.earlychristianwritings.com/yonge/book1.html",
-    "http://www.earlychristianwritings.com/yonge/book3.html",
-    "http://www.earlychristianwritings.com/yonge/book15.html"
+    "https://www.earlychristianwritings.com/yonge/book3.html"
    ]
   }
  },
@@ -305,77 +303,13 @@
    "needs": "Say that Plotinus was a philosopher of the 200s AD who spent his life explaining Plato, and that Plato had drawn up in his books how a perfect city should be run. The stem never calls him a philosopher, and 'live there with his friends' points to the wrong choice, the quiet town of friends."
   },
   "check": {
-   "of": "75a00ee26684",
-   "round": "k2",
+   "of": "7984c064e198",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The wrong choice \"A school for boys, like the one Plato had in Athens\" teaches a small error by the way: men studied at the Academy (Aristotle for twenty years), and two women. \"A school for young men, like the one Plato had in Athens\" is truer and no nearer to the key.",
+   "note": "The new wrong choice is truer to the Academy, and Porphyry (Life of Plotinus 12) names only a city.",
    "sources": [
-    "https://en.wikisource.org/wiki/Page:Life_of_plotinus_by_porphyry.pdf/12",
-    "https://en.wikipedia.org/wiki/Platonic_Academy"
-   ]
-  }
- },
- "9cf07c90fa": {
-  "first": {
-   "question": "Hypatia learned mathematics from her father Theon in Alexandria about 1,600 years ago, but by an ancient account she was not satisfied with his teaching and took up philosophy as well. She put on the plain cloak that philosophers wore. How did she teach philosophy?",
-   "answer": "Explained Plato and Aristotle to all in the city who wished to hear",
-   "choices": [
-    "Explained Plato and Aristotle to all in the city who wished to hear",
-    "Made her new students keep silent and only listen for five years",
-    "Travelled from city to city, teaching young men for a fee",
-    "Questioned people about justice and courage, giving no answers herself"
-   ],
-   "context": "An ancient account says Hypatia put on the philosopher's cloak \"although a woman\" and, walking through the middle of the city, explained Plato or Aristotle to all who wished to hear; she also wrote on mathematics and astronomy. Pythagoras's new pupils, it was said, kept silent for five whole years; the Sophists went from city to city teaching young men for a fee; and Socrates questioned people about justice and courage."
-  },
-  "first_hash": "9f8939cf3f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "9f8939cf3f",
-    "was": {
-     "question": "Hypatia learned mathematics from her father Theon in Alexandria about 1,600 years ago, but by an ancient account she was not satisfied with his teaching and took up philosophy as well. She put on the plain cloak that philosophers wore. How did she teach philosophy?",
-     "answer": "Explained Plato and Aristotle to all in the city who wished to hear",
-     "choices": [
-      "Explained Plato and Aristotle to all in the city who wished to hear",
-      "Made her new students keep silent and only listen for five years",
-      "Travelled from city to city, teaching young men for a fee",
-      "Questioned people about justice and courage, giving no answers herself"
-     ],
-     "context": "An ancient account says Hypatia put on the philosopher's cloak \"although a woman\" and, walking through the middle of the city, explained Plato or Aristotle to all who wished to hear; she also wrote on mathematics and astronomy. Pythagoras's new pupils, it was said, kept silent for five whole years; the Sophists went from city to city teaching young men for a fee; and Socrates questioned people about justice and courage."
-    },
-    "why": "\"How did she teach\" could ask about place, style, pay or pupils: the stem now says what was unusual, that she had mastered the old philosophers, and asks how she used that learning; the silent students, whom she could not have met in the street, are gone."
-   },
-   {
-    "round": "q12",
-    "from": "decf8ae5a3",
-    "was": {
-     "question": "Hypatia lived in Alexandria, in Egypt, about 1,600 years ago. Her father, Theon, taught her mathematics, but she wanted more. She studied the old Greek philosophers until she knew more than any other philosopher of her day. Those who taught philosophy wore a plain cloak, and nearly all of them were men. Hypatia put on the cloak as well and went out into the middle of the city. How did she use her learning there?",
-     "answer": "She explained Plato and Aristotle to all who wished to hear.",
-     "choices": [
-      "She asked people what courage is, and gave no answer herself.",
-      "She told people to live in the street and own almost nothing.",
-      "She explained Plato and Aristotle to all who wished to hear.",
-      "She offered to train young men to win in court, for a fee."
-     ],
-     "context": "An old account says that Hypatia did this \"although a woman,\" for it was not what people expected of one. Students came from far away to learn from her, Christians among them, and one of these, Synesius, later became a bishop. She wrote about mathematics and the stars as well. The other three ways belong to teachers who were in Athens about 800 years before her: Socrates asked questions about courage and justice, the Sophists taught young men to speak well for a fee, and Diogenes lived in the marketplace on almost nothing."
-    },
-    "why": "the hedge had been dropped"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "'How did she teach' could ask about place, style, pay or pupils. Say what was unusual: women seldom taught, and many philosophers kept their teaching to a small circle of pupils. Then ask whom she taught, and what. The other three ways are shut out only if I know that they belong to Socrates, the sophists and Pythagoras."
-  },
-  "check": {
-   "of": "08aa3e563dcc",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The mend dropped the hedge and added a boast told as fact. The old stem said \"by an ancient account she was not satisfied with his teaching\"; now nothing in the stem says that this is a report. It comes from the Suda (10th century, from Damascius, about a hundred years after her death). \"She studied the old Greek philosophers until she knew more than any other philosopher of her day\" is new, and is one admirer's judgment: Socrates Scholasticus wrote that she came \"to far surpass all the philosophers of her own time\". Put: \"Hypatia lived in Alexandria, in Egypt, about 1,600 years ago. Her father, Theon, taught her mathematics, but by an old account she wanted more and took up the old Greek philosophers too. A historian of the next generation wrote that she went far beyond all the philosophers of her time. Those who taught philosophy wore a plain cloak, and nearly all of them were men. Hypatia put on the cloak as well, the old account says, and went out into the middle of the city. How did she use her learning there?\" The key, the choices and the context can stay.",
-   "note": "",
-   "sources": [
-    "https://www.cs.uky.edu/~raphael/sol/sol-entries/upsilon/166",
-    "https://www.newadvent.org/fathers/26017.htm"
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-alexandria/facts.md F20"
    ]
   }
  },
@@ -431,12 +365,91 @@
    "needs": "Say that Hypatia taught philosophy and mathematics and was no Christian, that Alexandria is in Egypt, and that the Roman governor, who often talked with her, was in a bitter quarrel with the city's bishop over who should have the power there. Without the quarrel, the book, the Library and the magic all fit a mob as well."
   },
   "check": {
-   "of": "6395e75f1482",
-   "round": "k2",
+   "of": "8cb040993036",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "\"The bishop sent men to end it\" can be misread as men sent to use force. \"The bishop sent men to settle it\" is plain, and still keeps the word \"peace\" for the key.",
+   "note": "Cyril 'sent persons to Orestes' to make peace, so 'settle' is right and plainer.",
    "sources": [
+    "https://www.newadvent.org/fathers/26017.htm"
+   ]
+  }
+ },
+ "5d7a844276": {
+  "first": {
+   "question": "Hypatia learned mathematics from her father Theon in Alexandria about 1,600 years ago, but by an ancient account she was not satisfied with his teaching and took up philosophy as well. She put on the plain cloak that philosophers wore. How did she teach philosophy?",
+   "answer": "Explained Plato and Aristotle to all in the city who wished to hear",
+   "choices": [
+    "Explained Plato and Aristotle to all in the city who wished to hear",
+    "Made her new students keep silent and only listen for five years",
+    "Travelled from city to city, teaching young men for a fee",
+    "Questioned people about justice and courage, giving no answers herself"
+   ],
+   "context": "An ancient account says Hypatia put on the philosopher's cloak \"although a woman\" and, walking through the middle of the city, explained Plato or Aristotle to all who wished to hear; she also wrote on mathematics and astronomy. Pythagoras's new pupils, it was said, kept silent for five whole years; the Sophists went from city to city teaching young men for a fee; and Socrates questioned people about justice and courage."
+  },
+  "first_hash": "9f8939cf3f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9f8939cf3f",
+    "was": {
+     "question": "Hypatia learned mathematics from her father Theon in Alexandria about 1,600 years ago, but by an ancient account she was not satisfied with his teaching and took up philosophy as well. She put on the plain cloak that philosophers wore. How did she teach philosophy?",
+     "answer": "Explained Plato and Aristotle to all in the city who wished to hear",
+     "choices": [
+      "Explained Plato and Aristotle to all in the city who wished to hear",
+      "Made her new students keep silent and only listen for five years",
+      "Travelled from city to city, teaching young men for a fee",
+      "Questioned people about justice and courage, giving no answers herself"
+     ],
+     "context": "An ancient account says Hypatia put on the philosopher's cloak \"although a woman\" and, walking through the middle of the city, explained Plato or Aristotle to all who wished to hear; she also wrote on mathematics and astronomy. Pythagoras's new pupils, it was said, kept silent for five whole years; the Sophists went from city to city teaching young men for a fee; and Socrates questioned people about justice and courage."
+    },
+    "why": "\"How did she teach\" could ask about place, style, pay or pupils: the stem now says what was unusual, that she had mastered the old philosophers, and asks how she used that learning; the silent students, whom she could not have met in the street, are gone."
+   },
+   {
+    "round": "q12",
+    "from": "decf8ae5a3",
+    "was": {
+     "question": "Hypatia lived in Alexandria, in Egypt, about 1,600 years ago. Her father, Theon, taught her mathematics, but she wanted more. She studied the old Greek philosophers until she knew more than any other philosopher of her day. Those who taught philosophy wore a plain cloak, and nearly all of them were men. Hypatia put on the cloak as well and went out into the middle of the city. How did she use her learning there?",
+     "answer": "She explained Plato and Aristotle to all who wished to hear.",
+     "choices": [
+      "She asked people what courage is, and gave no answer herself.",
+      "She told people to live in the street and own almost nothing.",
+      "She explained Plato and Aristotle to all who wished to hear.",
+      "She offered to train young men to win in court, for a fee."
+     ],
+     "context": "An old account says that Hypatia did this \"although a woman,\" for it was not what people expected of one. Students came from far away to learn from her, Christians among them, and one of these, Synesius, later became a bishop. She wrote about mathematics and the stars as well. The other three ways belong to teachers who were in Athens about 800 years before her: Socrates asked questions about courage and justice, the Sophists taught young men to speak well for a fee, and Diogenes lived in the marketplace on almost nothing."
+    },
+    "why": "the hedge had been dropped"
+   },
+   {
+    "round": "q14",
+    "from": "9cf07c90fa",
+    "was": {
+     "question": "Hypatia lived in Alexandria, in Egypt, about 1,600 years ago. Her father, Theon, taught her mathematics. An old account says that this was not enough for her, and that she went on to the old Greek philosophers. A historian of the next generation wrote that she went far beyond all the philosophers of her time. Those who taught philosophy wore a plain cloak, and nearly all of them were men. Hypatia put on the cloak as well, says the same account, and went out into the middle of the city. How did she use her learning there?",
+     "answer": "She explained Plato and Aristotle to all who wished to hear.",
+     "choices": [
+      "She asked people what courage is, and gave no answer herself.",
+      "She told people to live in the street and own almost nothing.",
+      "She explained Plato and Aristotle to all who wished to hear.",
+      "She offered to train young men to win in court, for a fee."
+     ],
+     "context": "An old account says that Hypatia did this \"although a woman,\" for it was not what people expected of one. Students came from far away to learn from her, Christians among them, and one of these, Synesius, later became a bishop. She wrote about mathematics and the stars as well. The other three ways belong to teachers who were in Athens about 800 years before her: Socrates asked questions about courage and justice, the Sophists taught young men to speak well for a fee, and Diogenes lived in the marketplace on almost nothing."
+    },
+    "why": "nearer; plainer"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'How did she teach' could ask about place, style, pay or pupils. Say what was unusual: women seldom taught, and many philosophers kept their teaching to a small circle of pupils. Then ask whom she taught, and what. The other three ways are shut out only if I know that they belong to Socrates, the sophists and Pythagoras."
+  },
+  "check": {
+   "of": "7c127f8564cd",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "Both hedges are right now. The Suda says that she was not satisfied with her father's mathematical teaching and 'also embraced the rest of philosophy', so nearer than 'and that she went on to the old Greek philosophers' would be 'and that she went on to the rest of philosophy'. 'Says the same account' comes after the historian; 'says the old account' would be plainer.",
+   "sources": [
+    "https://cs.uky.edu/~raphael/sol/sol-entries/upsilon/166",
     "https://www.newadvent.org/fathers/26017.htm"
    ]
   }

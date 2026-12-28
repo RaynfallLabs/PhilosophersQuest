@@ -75,6 +75,12 @@ old stem hedged a legend, and the fuller new stem tells part of it flat. The hed
 details included ("By an old story, Plato wrote plays when he was young, and..."). Look in `facts.md` for what is tradition,
 what one late writer says, and what scholars doubt.
 
+**Search each key against its NEW stem.** The next commonest fail: a word that you brought into the stem stands in the key and in no
+wrong choice, even a small one ("best", "does", "human", "names"). A kid can match it and knows nothing. Say it another way in the stem.
+And when you change a wrong choice, change what the context says of it.
+
+**Quotation marks are double** (single only inside double). Never put your own paraphrase inside them.
+
 ### Limits in this bank
 Stem plus choices: under T1 660 characters, T2 770, T3 930, T4 1,100, T5 1,200 (quotations in the choices take room). The card stays
 under its own limit. Philosophy is not timed.

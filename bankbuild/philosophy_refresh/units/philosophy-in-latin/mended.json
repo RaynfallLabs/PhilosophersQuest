@@ -98,13 +98,13 @@
    "needs": "The stem sets up grief and a lost career, which lead to writing for himself or praising a quiet life. Say what the answer rests on: philosophy could then be read almost only in Greek, and he had served Rome all his life and looked for some way to go on serving when he could no longer speak in the Senate."
   },
   "check": {
-   "of": "127079fa55bf",
-   "round": "k2",
+   "of": "4f3cc9d5b6cc",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "\"Romans who had learned it could not share it\" is wider than Cicero, who says \"a great many\" (On the Nature of the Gods 1.8), and Lucretius, in this same unit, had already put Epicurus into Latin verse. \"Many Romans who had learned it, he wrote, could not share it with others at home, for they doubted that it could be put into Latin at all\" is exact.",
+   "note": "Cicero, On the Nature of the Gods 1.8 (Rackham): 'A great many accomplished students of Greek learning were unable to share their acquisitions with their fellow-citizens', for they doubted that it could be put into Latin. 'Many ... he wrote' fits.",
    "sources": [
-    "https://handbook.epicureanfriends.com/Library/Text-Cicero-OnTheNatureOfTheGods-Rackham/"
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Natura_Deorum/1A*.html"
    ]
   }
  },
@@ -160,76 +160,13 @@
    "needs": "Tell the scene that sets it off: a flatterer, Damocles, told the tyrant that no man was ever happier, and Dionysius let him try that life for one feast. Then ask what he did, or what the sword was meant to teach: that a tyrant lives every hour in fear of death."
   },
   "check": {
-   "of": "d3d0b2abba67",
-   "round": "k2",
+   "of": "7108227a7625",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The feast is an old moral tale, and the stem says so only at the end (\"Cicero, a Roman, told the story\"). The bank's notes want that first. Better to open: \"Cicero, a Roman, told this story in a book about what makes a life happy. Dionysius held the rich Greek city of Syracuse by force, more than 2,300 years ago.\" and to drop the later sentence about Cicero.",
+   "note": "",
    "sources": [
-    "https://www.livius.org/sources/content/cicero/tusculan-deputations/damocles/",
-    "https://en.wikipedia.org/wiki/Damocles"
-   ]
-  }
- },
- "79bbf2cf9b": {
-  "first": {
-   "question": "Lucretius, a Roman poet, wrote his poem On the Nature of Things more than 2,000 years ago, in the last troubled years of the Republic, when Roman leaders fought one another for riches and power, even in civil war. What did he say feeds such greed and ambition, in no small part?",
-   "answer": "The fear of death, since want and disgrace feel like dying",
-   "choices": [
-    "The body and its desires, for all wars are fought to gain money",
-    "Ease and wealth, once Rome had no rival left to fear",
-    "Fear, honour and self-interest, the strongest of motives",
-    "The fear of death, since want and disgrace feel like dying"
-   ],
-   "context": "In Book 3 Lucretius wrote that greed and 'the blind lust of honours' are kept festering 'in no mean part' by the fear of death, since poverty and disgrace feel like waiting at death's door, so men pile up fortunes 'with civic blood'; his cure was the teaching of Epicurus. Sallust, a Roman historian writing some ten years after Lucretius died, blamed the ease that followed Carthage's fall, Socrates in Plato's Phaedo blamed the body's desires, and Thucydides's Athenians named fear, honour and interest."
-  },
-  "first_hash": "b8318f6ed9",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b8318f6ed9",
-    "was": {
-     "question": "Lucretius, a Roman poet, wrote his poem On the Nature of Things more than 2,000 years ago, in the last troubled years of the Republic, when Roman leaders fought one another for riches and power, even in civil war. What did he say feeds such greed and ambition, in no small part?",
-     "answer": "The fear of death, since want and disgrace feel like dying",
-     "choices": [
-      "The body and its desires, for all wars are fought to gain money",
-      "Ease and wealth, once Rome had no rival left to fear",
-      "Fear, honour and self-interest, the strongest of motives",
-      "The fear of death, since want and disgrace feel like dying"
-     ],
-     "context": "In Book 3 Lucretius wrote that greed and 'the blind lust of honours' are kept festering 'in no mean part' by the fear of death, since poverty and disgrace feel like waiting at death's door, so men pile up fortunes 'with civic blood'; his cure was the teaching of Epicurus. Sallust, a Roman historian writing some ten years after Lucretius died, blamed the ease that followed Carthage's fall, Socrates in Plato's Phaedo blamed the body's desires, and Thucydides's Athenians named fear, honour and interest."
-    },
-    "why": "Nothing in the stem pointed to death, and three other causes fitted Rome better. The odd claim is told now, with the poet's own picture, and the stem asks how it explains the greed."
-   },
-   {
-    "round": "q12",
-    "from": "2bfcb9039b",
-    "was": {
-     "question": "Lucretius was a Roman poet of about 2,070 years ago. In his day Rome's leaders fought one another for riches and power, even in civil war. What made men so greedy? In no small part, he wrote, it was the fear of death. In his poem he pictured Want and Disgrace as two shapes that stand waiting \"before the doors of death.\" Want is being poor, and Disgrace is being looked down on by everyone. How does the picture explain the greed?",
-     "answer": "Men flee from being poor and shamed as if from death itself",
-     "choices": [
-      "Men who are poor and shamed are not afraid of death at all",
-      "Men flee from being poor and shamed as if from death itself",
-      "Men who are rich and famous must die just like all others",
-      "Men who are greedy end up poor and shamed before they die"
-     ],
-     "context": "To be poor or despised, Lucretius wrote, feels like standing at death's door already. So men run from it, \"driven by false terror,\" and pile up money and power, even \"with civic blood,\" the blood of their own fellow citizens. The cure, he held, was to learn that death is nothing to fear. A Roman historian of the same years, Sallust, gave another reason: Rome had grown rich and idle once it had no rival left to fear."
-    },
-    "why": "nearer"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that Lucretius followed Epicurus, the Greek who taught that people spoil their lives by dreading what cannot hurt them, and that his poem was written to free them. Without that, 'ease and wealth, once Rome had no rival left to fear' suits a Roman of the last years of the Republic best."
-  },
-  "check": {
-   "of": "35f4001c4d89",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "\"About 2,070 years ago\" falls near 45 BC, some ten years after Lucretius died (about 55 BC). \"About 2,080 years ago\" is nearer. The same words stand in three stems of this unit. In the context, Sallust wrote some ten years after Lucretius died, so \"of the same age\" is better than \"of the same years\".",
-   "sources": [
-    "http://classics.mit.edu/Carus/nature_things.3.iii.html"
+    "bankbuild/philosophy_refresh/units/philosophy-in-latin/facts.md F11, F12, F57"
    ]
   }
  },
@@ -285,13 +222,13 @@
    "needs": "Say who he was (a Roman poet of the first century BC) and set up the puzzle: if atoms only ever moved in fixed paths, each move settled by the one before, then everything we do would be settled too. Say as well that Epicurus held that the gods take no hand in the world."
   },
   "check": {
-   "of": "8ac83d4b3e92",
-   "round": "k2",
+   "of": "445531b92c1b",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "\"About 2,070 years ago\" falls near 45 BC, some ten years after Lucretius died (about 55 BC). \"About 2,080 years ago\" is nearer. The same words stand in three stems of this unit.",
+   "note": "",
    "sources": [
-    "http://classics.mit.edu/Carus/nature_things.2.ii.html"
+    "https://grokipedia.com/page/Lucretius"
    ]
   }
  },
@@ -347,13 +284,92 @@
    "needs": "Place him and his purpose: a Roman poet of about 2,000 years ago who followed Epicurus, held that the soul breaks up with the body, and wrote to free people from the fear of death. That also rules out being born again, which a reader could see in the mirror."
   },
   "check": {
-   "of": "5dd792499701",
-   "round": "k2",
+   "of": "af27658db80f",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "\"About 2,070 years ago\" falls near 45 BC, some ten years after Lucretius died (about 55 BC). \"About 2,080 years ago\" is nearer. The same words stand in three stems of this unit.",
+   "note": "",
    "sources": [
-    "http://classics.mit.edu/Carus/nature_things.3.iii.html"
+    "https://grokipedia.com/page/Lucretius"
+   ]
+  }
+ },
+ "79bbf2cf9b": {
+  "first": {
+   "question": "Lucretius, a Roman poet, wrote his poem On the Nature of Things more than 2,000 years ago, in the last troubled years of the Republic, when Roman leaders fought one another for riches and power, even in civil war. What did he say feeds such greed and ambition, in no small part?",
+   "answer": "The fear of death, since want and disgrace feel like dying",
+   "choices": [
+    "The body and its desires, for all wars are fought to gain money",
+    "Ease and wealth, once Rome had no rival left to fear",
+    "Fear, honour and self-interest, the strongest of motives",
+    "The fear of death, since want and disgrace feel like dying"
+   ],
+   "context": "In Book 3 Lucretius wrote that greed and 'the blind lust of honours' are kept festering 'in no mean part' by the fear of death, since poverty and disgrace feel like waiting at death's door, so men pile up fortunes 'with civic blood'; his cure was the teaching of Epicurus. Sallust, a Roman historian writing some ten years after Lucretius died, blamed the ease that followed Carthage's fall, Socrates in Plato's Phaedo blamed the body's desires, and Thucydides's Athenians named fear, honour and interest."
+  },
+  "first_hash": "b8318f6ed9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b8318f6ed9",
+    "was": {
+     "question": "Lucretius, a Roman poet, wrote his poem On the Nature of Things more than 2,000 years ago, in the last troubled years of the Republic, when Roman leaders fought one another for riches and power, even in civil war. What did he say feeds such greed and ambition, in no small part?",
+     "answer": "The fear of death, since want and disgrace feel like dying",
+     "choices": [
+      "The body and its desires, for all wars are fought to gain money",
+      "Ease and wealth, once Rome had no rival left to fear",
+      "Fear, honour and self-interest, the strongest of motives",
+      "The fear of death, since want and disgrace feel like dying"
+     ],
+     "context": "In Book 3 Lucretius wrote that greed and 'the blind lust of honours' are kept festering 'in no mean part' by the fear of death, since poverty and disgrace feel like waiting at death's door, so men pile up fortunes 'with civic blood'; his cure was the teaching of Epicurus. Sallust, a Roman historian writing some ten years after Lucretius died, blamed the ease that followed Carthage's fall, Socrates in Plato's Phaedo blamed the body's desires, and Thucydides's Athenians named fear, honour and interest."
+    },
+    "why": "Nothing in the stem pointed to death, and three other causes fitted Rome better. The odd claim is told now, with the poet's own picture, and the stem asks how it explains the greed."
+   },
+   {
+    "round": "q12",
+    "from": "2bfcb9039b",
+    "was": {
+     "question": "Lucretius was a Roman poet of about 2,070 years ago. In his day Rome's leaders fought one another for riches and power, even in civil war. What made men so greedy? In no small part, he wrote, it was the fear of death. In his poem he pictured Want and Disgrace as two shapes that stand waiting \"before the doors of death.\" Want is being poor, and Disgrace is being looked down on by everyone. How does the picture explain the greed?",
+     "answer": "Men flee from being poor and shamed as if from death itself",
+     "choices": [
+      "Men who are poor and shamed are not afraid of death at all",
+      "Men flee from being poor and shamed as if from death itself",
+      "Men who are rich and famous must die just like all others",
+      "Men who are greedy end up poor and shamed before they die"
+     ],
+     "context": "To be poor or despised, Lucretius wrote, feels like standing at death's door already. So men run from it, \"driven by false terror,\" and pile up money and power, even \"with civic blood,\" the blood of their own fellow citizens. The cure, he held, was to learn that death is nothing to fear. A Roman historian of the same years, Sallust, gave another reason: Rome had grown rich and idle once it had no rival left to fear."
+    },
+    "why": "nearer"
+   },
+   {
+    "round": "q14",
+    "from": "79bbf2cf9b",
+    "was": {
+     "question": "Lucretius was a Roman poet of about 2,080 years ago. In his day Rome's leaders fought one another for riches and power, even in civil war. What made men so greedy? In no small part, he wrote, it was the fear of death. In his poem he pictured Want and Disgrace as two shapes that stand waiting \"before the doors of death.\" Want is being poor, and Disgrace is being looked down on by everyone. How does the picture explain the greed?",
+     "answer": "Men flee from being poor and shamed as if from death itself",
+     "choices": [
+      "Men who are poor and shamed are not afraid of death at all",
+      "Men flee from being poor and shamed as if from death itself",
+      "Men who are rich and famous must die just like all others",
+      "Men who are greedy end up poor and shamed before they die"
+     ],
+     "context": "To be poor or despised, Lucretius wrote, feels like standing at death's door already. So men run from it, \"driven by false terror,\" and pile up money and power, even \"with civic blood,\" the blood of their own fellow citizens. The cure, he held, was to learn that death is nothing to fear. A Roman historian of the same age, Sallust, gave another reason: Rome had grown rich and idle once it had no rival left to fear."
+    },
+    "why": "plainer"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Lucretius followed Epicurus, the Greek who taught that people spoil their lives by dreading what cannot hurt them, and that his poem was written to free them. Without that, 'ease and wealth, once Rome had no rival left to fear' suits a Roman of the last years of the Republic best."
+  },
+  "check": {
+   "of": "c94680010c59",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "Lucretius lived about 99 to 55 BC, so 'about 2,080 years ago' is right. Polish in the context: 'A Roman historian of the same age, Sallust' can be read as 'just as old'; put 'A Roman historian of those times, Sallust'.",
+   "sources": [
+    "https://grokipedia.com/page/Lucretius",
+    "bankbuild/philosophy_refresh/units/philosophy-in-latin/facts.md F26, F37"
    ]
   }
  }
