@@ -101,6 +101,16 @@ Read your new question against each of these before you hand it in:
 - **Keep every hedge.** The commonest fail: the old stem hedged a legend, an estimate or one study's finding ("is said to have",
   "about", "in this herd"), and the fuller new stem tells part of it flat. The hedge goes FIRST and covers all that follows from it.
   A party's charge or a man's own belief stays his ("he believed that", "they charged that"), never the teller's.
+- **Do not say more than the source.** Of the first 338 mended animal questions, one in nine failed its fact check, nearly always for one of these:
+  - A flat word where the truth is "most" or "many": "every", "only", "never", "nothing", "no other", "most of its food", "all of them".
+    Look for the exception before you write it. (Male birds never have it: some given hormones grew it.)
+  - What one study found, at one place or in one kind, told of the whole group or of every place. Say whose birds, which herd, what town.
+    (A godwit flies from Alaska to New Zealand: only those that nest in Alaska do.)
+  - A cause, a motive or a circumstance that no source gives, put in because it is likely. ("Kept out of the sun", "so his team was sure".)
+    What the scientists only suggest stays "they think" or "it may", in the stem, the context AND the card.
+  - A claim that a later study has overturned. Search the finding with a recent year before you lean on it.
+  - A wrong choice that is true as well, though it is not what the study was about. (Buntings do sense the Earth's magnetism. A shed arm
+    often does die.) Shut it out with a fact in the stem, or change it.
 - **Quotation marks are double,** single only inside double. Never put your own paraphrase inside them.
 - **Two right answers.** Read each wrong choice as if it were true, and do it again whenever you
   widen or narrow what the question asks about (one county to all of China): a dead choice can come alive. Could a student defend it from

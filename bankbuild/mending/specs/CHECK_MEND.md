@@ -19,6 +19,9 @@ The old text was fact-checked when the bank was built. **Give your time to what 
    Wikipedia, Britannica, archives, the documents themselves). Every NEW name, date, number, quotation,
    cause, motive and circumstance in the stem, the choices and the context is true as written. Who did it
    is right, and he held that office then. No legend told as true, no invented weather, gesture or thought.
+   **Where most of the fails have been:** a word too sweeping ("every", "only", "never", "no other"); one study, place or kind told of the
+   whole group; a likely cause or detail that no source gives; a suggestion told as a finding; a claim that later work overturned.
+   Test every such sentence of the stem, the context and the card for each of them.
 2. **One right answer.** The key is true and answers THIS question. Take each wrong choice in turn: is it
    false, by the stem or by the record? A second real cause, or something else that also happened, is a
    fail. Read the new context against each wrong choice: does it make one of them right?
