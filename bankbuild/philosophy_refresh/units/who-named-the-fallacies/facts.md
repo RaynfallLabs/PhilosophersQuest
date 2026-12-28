@@ -141,3 +141,20 @@ F37. Why composition fails, and when a parts-to-whole step holds. Fallacy Files 
 
 F38. SEP (Jeremy Bentham), checked 2026-12-08: "the government's betrayal over the panopticon continued to anger Bentham for many years"; he saw such actions as typical of the "sinister interests" ranged against beneficial reform, and the experience drew him into open engagement with parliamentary reform. A Fragment on Government (1776) was "an offshoot of a larger critique of Blackstone"; Bentham disputed Blackstone's defence of England's "mixed and balanced" government and of English common law. Plan of Parliamentary Reform (1817): his "first public statement in support of representative democracy" (wider franchise, annual elections, secret ballot). The Book of Fallacies (1824) used "a humorous vein of barbs" to expose reasoning that propped up sinister interests and blocked reform. In plain words: the Panopticon defeat stayed with him for years and shaped the Book of Fallacies; the attack on Blackstone's defence of English law was a different, earlier book (a wrong choice).
     https://plato.stanford.edu/entries/bentham/
+
+## Added in the mending (2026-12-28)
+
+F39. An example of equivocation (Grokipedia, Equivocation): "Everything that runs has feet. Rivers run. Therefore, rivers have feet"; "runs" means moving on legs in the first step and flowing in the second. Amphiboly comes from how a sentence is built, not from a word's meaning (Grokipedia; F14).
+    https://grokipedia.com/page/Equivocation
+
+F40. "Ad hominem" "translates literally to 'to the man' or 'to the person'" (Grokipedia, as recorded in units/tricks-that-fool-us/facts.md, F8). Today it is the name for an attack on the man in place of an answer to his argument (F20).
+    https://grokipedia.com/page/Ad_hominem
+
+F41. QUOTATIONS. The Book of Fallacies (1824). Contents: Part III, ch. IV, Snail's-pace Argument, "One thing at a time! Not too fast! Slow and sure!"; Part III, ch. III, Procrastinator's Argument, "Wait a little, this is not the time"; Part II, ch. II, Hobgoblin Argument, "No Innovation!". Part III, ch. IV (pp. 201-202): the Snail's-pace Argument is "a contrivance for making out of a mere word an excuse for leaving undone an indefinite multitude of things". Part II, ch. II: "the hobgoblin, the eventual appearance of which is denounced by this argument, is Anarchy".
+    https://archive.org/stream/bookoffallaciesf00bent/bookoffallaciesf00bent_djvu.txt
+
+F42. Bentham's test for a law (SEP, Jeremy Bentham; A Fragment on Government, 1776): "it is the greatest happiness of the greatest number that is the measure of right and wrong." With F3 (called to the Bar in 1769, "his legal career lasted only one brief", then a critic and reformer of the law) and his dates (1748-1832): he was 76 when The Book of Fallacies was printed in 1824; Burke (died 1797) and Paine (died 1809) were dead, and J. S. Mill (born 1806) was 18 (F26).
+    https://plato.stanford.edu/entries/bentham/
+
+F43. QUOTATION (Saunders; "Preliminary: Logic and Dialectic", straight after F29): "But, with most men, innate vanity is accompanied by loquacity and innate dishonesty. They speak before they think; and even though they may afterwards perceive that they are wrong, and that what they assert is false, they want it to seem the contrary. The interest in truth, which may be presumed to have been their only motive when they stated the proposition alleged to be true, now gives way to the interests of vanity: and so, for the sake of vanity, what is true must seem false, and what is false must seem true."
+    https://www.gutenberg.org/cache/epub/10731/pg10731-images.html

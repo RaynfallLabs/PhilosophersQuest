@@ -1,0 +1,110 @@
+{
+ "337372ea69": {
+  "first": {
+   "question": "William Cobbett, an English journalist, wrote early in the 1800s that as a boy he had once dragged a red herring, a strong-smelling smoked fish, on a string over hedges and ditches to draw the hounds off the scent of a hare. His story spread the phrase, and logicians later gave the name to a fallacy that they set beside the straw man, since both leave the real question unanswered. What does a red herring do that a straw man does not?",
+   "answer": "It leads the argument away to a different matter",
+   "choices": [
+    "It brings a false claim into the argument as though it were true",
+    "It leads the argument away to a different matter",
+    "It brings up a point too small to matter",
+    "It sets out to deceive the other side on purpose"
+   ],
+   "context": "Cobbett told the tale in his Political Register in February 1807, to mock newspapers taken in by a false report of Napoleon's defeat. A red herring changes the subject: a driver stopped for speeding who answers that the roads are full of potholes may be right about the roads, and they may matter a great deal, but they have nothing to do with his speed. A straw man stays on the subject and twists the other side's view, and a red herring can be dragged in by honest mistake as well as on purpose."
+  },
+  "first_hash": "87cba61af4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "87cba61af4",
+    "was": {
+     "question": "William Cobbett, an English journalist, wrote early in the 1800s that as a boy he had once dragged a red herring, a strong-smelling smoked fish, on a string over hedges and ditches to draw the hounds off the scent of a hare. His story spread the phrase, and logicians later gave the name to a fallacy that they set beside the straw man, since both leave the real question unanswered. What does a red herring do that a straw man does not?",
+     "answer": "It leads the argument away to a different matter",
+     "choices": [
+      "It brings a false claim into the argument as though it were true",
+      "It leads the argument away to a different matter",
+      "It brings up a point too small to matter",
+      "It sets out to deceive the other side on purpose"
+     ],
+     "context": "Cobbett told the tale in his Political Register in February 1807, to mock newspapers taken in by a false report of Napoleon's defeat. A red herring changes the subject: a driver stopped for speeding who answers that the roads are full of potholes may be right about the roads, and they may matter a great deal, but they have nothing to do with his speed. A straw man stays on the subject and twists the other side's view, and a red herring can be dragged in by honest mistake as well as on purpose."
+    },
+    "why": "The straw man was never explained, so half the comparison was missing: told it. Two weak choices ('too small', 'on purpose') changed for ones that clash with the hounds and the fish."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say in one sentence what a straw man is: a twisted, weaker copy of what the other person said, set up because it is easy to knock down. The question asks for a difference and explains only one of the two sides."
+  }
+ },
+ "15f52d6bfc": {
+  "first": {
+   "question": "Sherlock Holmes once pointed Inspector Gregory to 'the curious incident of the dog in the night-time': on the night a racehorse was led from its stable, the watchdog made no sound. Logicians call it an appeal to ignorance to treat a mere lack of evidence as proof, yet they agree that Holmes reasoned well. When does a missing piece of evidence count?",
+   "answer": "When it would surely have turned up if the claim were true",
+   "choices": [
+    "When no one can show that the opposite is true",
+    "When it is the only clue that anyone has found",
+    "When it would surely have turned up if the claim were true",
+    "When it points to the very man whom everyone already suspects"
+   ],
+   "context": "Holmes reasoned that a stranger would have set the dog barking, so its silence showed that the midnight visitor was 'some one whom the dog knew well': he was the horse's own trainer. A missing sign counts when it would surely have been there, as a thorough search that finds no tiger in a room shows there is none; the appeal to ignorance takes a lack of proof as proof where nothing says proof should have turned up."
+  },
+  "first_hash": "45cc6ac3de",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "45cc6ac3de",
+    "was": {
+     "question": "Sherlock Holmes once pointed Inspector Gregory to 'the curious incident of the dog in the night-time': on the night a racehorse was led from its stable, the watchdog made no sound. Logicians call it an appeal to ignorance to treat a mere lack of evidence as proof, yet they agree that Holmes reasoned well. When does a missing piece of evidence count?",
+     "answer": "When it would surely have turned up if the claim were true",
+     "choices": [
+      "When no one can show that the opposite is true",
+      "When it is the only clue that anyone has found",
+      "When it would surely have turned up if the claim were true",
+      "When it points to the very man whom everyone already suspects"
+     ],
+     "context": "Holmes reasoned that a stranger would have set the dog barking, so its silence showed that the midnight visitor was 'some one whom the dog knew well': he was the horse's own trainer. A missing sign counts when it would surely have been there, as a thorough search that finds no tiger in a room shows there is none; the appeal to ignorance takes a lack of proof as proof where nothing says proof should have turned up."
+    },
+    "why": "The stem never said what Holmes concluded from the silence: told it, placed Holmes, and gave the appeal to ignorance an example to set against him."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what Holmes concluded: the dog would have barked at a stranger, so the visitor was someone it knew well. Without that a reader who has not read the story cannot see why his reasoning was good."
+  }
+ },
+ "4f8c907b7f": {
+  "first": {
+   "question": "Diogenes Laërtius tells how Alexinus, a Greek philosopher nicknamed 'the wrangler', once asked Menedemus of Eretria whether he had stopped beating his father. Logicians call a trap of this kind a loaded question. What is the fair way to answer one?",
+   "answer": "Deny the charge buried in the question itself",
+   "choices": [
+    "Say no, as an honest man who never did it would",
+    "Turn the same question back on the man who asked it",
+    "Deny the charge buried in the question itself",
+    "Change the subject to some other matter entirely"
+   ],
+   "context": "Menedemus answered, 'Why, I was not beating him and have not left off,' and only when Alexinus then insisted on a plain yes or no did he refuse to play by Alexinus's rules (Lives of the Eminent Philosophers 2.135; both men lived around 300 BC). Either a yes or a no would have admitted the beating, so the fair reply denies the charge hidden inside, as he did; logicians also call such a question complex, in Latin plurium interrogationum, 'of many questions'."
+  },
+  "first_hash": "57c172b628",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "57c172b628",
+    "was": {
+     "question": "Diogenes Laërtius tells how Alexinus, a Greek philosopher nicknamed 'the wrangler', once asked Menedemus of Eretria whether he had stopped beating his father. Logicians call a trap of this kind a loaded question. What is the fair way to answer one?",
+     "answer": "Deny the charge buried in the question itself",
+     "choices": [
+      "Say no, as an honest man who never did it would",
+      "Turn the same question back on the man who asked it",
+      "Deny the charge buried in the question itself",
+      "Change the subject to some other matter entirely"
+     ],
+     "context": "Menedemus answered, 'Why, I was not beating him and have not left off,' and only when Alexinus then insisted on a plain yes or no did he refuse to play by Alexinus's rules (Lives of the Eminent Philosophers 2.135; both men lived around 300 BC). Either a yes or a no would have admitted the beating, so the fair reply denies the charge hidden inside, as he did; logicians also call such a question complex, in Latin plurium interrogationum, 'of many questions'."
+    },
+    "why": "The stem hid that he was innocent and that a plain yes or no was wanted, so 'no' and turning it back looked fair: told both, said what 'fair' means here, and changed the dead choice for the other plain answer."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Menedemus had never beaten his father, and that Alexinus wanted a plain yes or no. Then let the reader see that both answers would own up to the beating."
+  }
+ }
+}
