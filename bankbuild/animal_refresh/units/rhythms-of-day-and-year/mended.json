@@ -150,133 +150,6 @@
    ]
   }
  },
- "3ca78a87b6": {
-  "first": {
-   "question": "Erich Eberts kept male ruby-throated hummingbirds in a laboratory from midsummer until the time came to fly south, and weighed their fat every day. On many nights he checked whether each bird let its body cool into torpor, a deep power-down that saves energy. In late summer, on which nights did the birds go torpid?",
-   "answer": "Even on nights when they were already fat",
-   "choices": [
-    "Even on nights when they were already fat",
-    "Only on nights when their fat had run very low",
-    "On fewer nights than they had in midsummer",
-    "On no nights at all, with the flight so near"
-   ],
-   "context": "In midsummer a bird went torpid only as an emergency, when its fat fell to about 5 per cent of its weight. In late summer that limit vanished: the birds went torpid about as often as before, but now even with about a third of their weight in fat, and the longer a bird spent in torpor, the more weight it gained for its journey of thousands of kilometres to Central America."
-  },
-  "first_hash": "02114c0615",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "02114c0615",
-    "was": {
-     "question": "Erich Eberts kept male ruby-throated hummingbirds in a laboratory from midsummer until the time came to fly south, and weighed their fat every day. On many nights he checked whether each bird let its body cool into torpor, a deep power-down that saves energy. In late summer, on which nights did the birds go torpid?",
-     "answer": "Even on nights when they were already fat",
-     "choices": [
-      "Even on nights when they were already fat",
-      "Only on nights when their fat had run very low",
-      "On fewer nights than they had in midsummer",
-      "On no nights at all, with the flight so near"
-     ],
-     "context": "In midsummer a bird went torpid only as an emergency, when its fat fell to about 5 per cent of its weight. In late summer that limit vanished: the birds went torpid about as often as before, but now even with about a third of their weight in fat, and the longer a bird spent in torpor, the more weight it gained for its journey of thousands of kilometres to Central America."
-    },
-    "why": "Every clue led to 'only when their fat was low'. Told both seasons and asked why a fat bird should power down (key changed)."
-   },
-   {
-    "round": "p3",
-    "from": "e7de0ba934",
-    "was": {
-     "question": "A hummingbird can power down for the night. It lets its body cool down and uses very little energy, which is called torpor. Erich Eberts kept male ruby-throated hummingbirds in a laboratory from midsummer until the time came to fly south. In midsummer a bird went into torpor, as a rule, only when its fat had almost run out. In late summer the birds did it even when they were so plump that about one third of them was fat. Their room was no colder than before, and they had plenty of food. Why, most likely, did such fat birds go into torpor?",
-     "answer": "To save up fuel for the long flight",
-     "choices": [
-      "To save up fuel for the long flight",
-      "To burn off some of their extra fat",
-      "To stay alive until the morning",
-      "To make up for a colder room"
-     ],
-     "context": "A bird in torpor burns very little of its fat overnight, so more is left for its journey of thousands of kilometres to Central America. In late summer, the longer a bird spent in torpor, the more weight it gained. In midsummer torpor was for emergencies, when a bird's fat had fallen to about 5 per cent of its weight."
-    },
-    "why": "reads as one bird in three"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem leads straight to 'only when their fat was low'. Say that in midsummer the birds powered down only when they were nearly out of fat, as in an emergency, and that in late summer they were laying up fat for the long flight south. Then ask what changed, or why they now did it on nights when they were already fat."
-  },
-  "check": {
-   "of": "00bfc2d096e9",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://elifesciences.org/digests/70062",
-    "https://utoronto.ca/news/hummingbirds-enter-overnight-hibernation-state-save-energy-long-trip-south-u-t-research"
-   ]
-  }
- },
- "48eb049734": {
-  "first": {
-   "question": "Edmund Jaeger and two students were exploring a desert canyon in southeastern California in December 1946 when they found a small bird tucked into a crack in the rock. Its feet and eyelids were cold, and they could find no heartbeat or breathing, yet it was alive. Jaeger found the same bird in the same crack winter after winter. Which bird was it?",
-   "answer": "The common poorwill",
-   "choices": [
-    "The common poorwill",
-    "Anna's hummingbird",
-    "The barn swallow",
-    "The burrowing owl"
-   ],
-   "context": "The common poorwill, a small nightjar of the western deserts, is the only bird known to stay torpid for weeks at a time, the nearest any bird comes to true hibernation. Jaeger's bird slept about three months; when he measured it, its body was about 18 degrees Celsius instead of its usual 41. A hummingbird such as Anna's goes torpid only for a night, and swallows fly south for the winter; the Hopi call the poorwill the sleeping one."
-  },
-  "first_hash": "7f22924e7b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "7f22924e7b",
-    "was": {
-     "question": "Edmund Jaeger and two students were exploring a desert canyon in southeastern California in December 1946 when they found a small bird tucked into a crack in the rock. Its feet and eyelids were cold, and they could find no heartbeat or breathing, yet it was alive. Jaeger found the same bird in the same crack winter after winter. Which bird was it?",
-     "answer": "The common poorwill",
-     "choices": [
-      "The common poorwill",
-      "Anna's hummingbird",
-      "The barn swallow",
-      "The burrowing owl"
-     ],
-     "context": "The common poorwill, a small nightjar of the western deserts, is the only bird known to stay torpid for weeks at a time, the nearest any bird comes to true hibernation. Jaeger's bird slept about three months; when he measured it, its body was about 18 degrees Celsius instead of its usual 41. A hummingbird such as Anna's goes torpid only for a night, and swallows fly south for the winter; the Hopi call the poorwill the sleeping one."
-    },
-    "why": "A hummingbird that goes cold at night fitted a small bird in a crack. Added how long it lay there and the marks of its kind, which no other choice has."
-   },
-   {
-    "round": "p3",
-    "from": "5957f523ff",
-    "was": {
-     "question": "Edmund Jaeger, a naturalist, was exploring a desert canyon in southeastern California with two students in December 1946 when they found a small bird tucked into a crack in the rock. Its feet and eyelids were cold, and they could find no heartbeat or breathing, yet it was alive. The same bird was back in the crack for several winters, and once it lay there cold and still for nearly three months. It was mottled grey and brown, with a short bill and a very wide mouth for snapping up moths in the dark. Which bird was it?",
-     "answer": "The common poorwill",
-     "choices": [
-      "The common poorwill",
-      "Anna's hummingbird",
-      "The barn swallow",
-      "The burrowing owl"
-     ],
-     "context": "Jaeger had put a band on the bird's leg, and so he knew it again. The common poorwill, a small nightjar of western North America, is the only bird known to stay torpid for weeks at a time, the nearest any bird comes to true hibernation. Jaeger's bird had cooled to about 18 degrees Celsius instead of its usual 41. A hummingbird such as Anna's goes torpid only for a night, and barn swallows fly south for the winter. The Hopi call the poorwill the sleeping one."
-    },
-    "why": "Jaeger wrote 'presumably the same'; banded only in January 1948"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that the bird lay there for weeks without eating, and one mark of its kind that no hummingbird has: a wide-mouthed, mottled bird that catches insects on the wing by night. As told, a hummingbird that goes cold at night fits a small bird in a California crack just as well."
-  },
-  "check": {
-   "of": "e29ec4919180",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "note": "Jaeger's own paper of 1949 would not open; a search extract of it gives about 85 days for the second winter and weights from 4 January 1948, which agrees with the correction. A radio script (Erickson) has the bird banded in the first winter, so 'what seemed to be the same bird' is the safe wording.",
-   "sources": [
-    "https://www.lauraerickson.com/radio/program/10843/hibernation/",
-    "https://sora.unm.edu/sites/default/files/journals/condor/v051n03/p0105-p0109.pdf",
-    "https://en.wikipedia.org/wiki/Common_poorwill",
-    "https://grokipedia.com/page/Common_poorwill"
-   ]
-  }
- },
  "3e67317f56": {
   "first": {
    "question": "When the last pools of rainwater shrink away in the dry inland of Australia, the water-holding frog digs down into the clay and waits underground, for many months or even years, until rain comes again. Once it has settled in, it slowly wraps its whole body, all but its nostrils, in a snug cocoon. What is the cocoon made of?",
@@ -336,6 +209,133 @@
    "sources": [
     "https://connectsci.au/zo/article/43/5/429/43183/Cocoon-Formation-and-Structure-in-the-Estivating",
     "https://www.open.edu/openlearn/mod/oucontent/view.php?id=18463&section=2.2"
+   ]
+  }
+ },
+ "3ca78a87b6": {
+  "first": {
+   "question": "Erich Eberts kept male ruby-throated hummingbirds in a laboratory from midsummer until the time came to fly south, and weighed their fat every day. On many nights he checked whether each bird let its body cool into torpor, a deep power-down that saves energy. In late summer, on which nights did the birds go torpid?",
+   "answer": "Even on nights when they were already fat",
+   "choices": [
+    "Even on nights when they were already fat",
+    "Only on nights when their fat had run very low",
+    "On fewer nights than they had in midsummer",
+    "On no nights at all, with the flight so near"
+   ],
+   "context": "In midsummer a bird went torpid only as an emergency, when its fat fell to about 5 per cent of its weight. In late summer that limit vanished: the birds went torpid about as often as before, but now even with about a third of their weight in fat, and the longer a bird spent in torpor, the more weight it gained for its journey of thousands of kilometres to Central America."
+  },
+  "first_hash": "02114c0615",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "02114c0615",
+    "was": {
+     "question": "Erich Eberts kept male ruby-throated hummingbirds in a laboratory from midsummer until the time came to fly south, and weighed their fat every day. On many nights he checked whether each bird let its body cool into torpor, a deep power-down that saves energy. In late summer, on which nights did the birds go torpid?",
+     "answer": "Even on nights when they were already fat",
+     "choices": [
+      "Even on nights when they were already fat",
+      "Only on nights when their fat had run very low",
+      "On fewer nights than they had in midsummer",
+      "On no nights at all, with the flight so near"
+     ],
+     "context": "In midsummer a bird went torpid only as an emergency, when its fat fell to about 5 per cent of its weight. In late summer that limit vanished: the birds went torpid about as often as before, but now even with about a third of their weight in fat, and the longer a bird spent in torpor, the more weight it gained for its journey of thousands of kilometres to Central America."
+    },
+    "why": "Every clue led to 'only when their fat was low'. Told both seasons and asked why a fat bird should power down (key changed)."
+   },
+   {
+    "round": "p3",
+    "from": "e7de0ba934",
+    "was": {
+     "question": "A hummingbird can power down for the night. It lets its body cool down and uses very little energy, which is called torpor. Erich Eberts kept male ruby-throated hummingbirds in a laboratory from midsummer until the time came to fly south. In midsummer a bird went into torpor, as a rule, only when its fat had almost run out. In late summer the birds did it even when they were so plump that about one third of them was fat. Their room was no colder than before, and they had plenty of food. Why, most likely, did such fat birds go into torpor?",
+     "answer": "To save up fuel for the long flight",
+     "choices": [
+      "To save up fuel for the long flight",
+      "To burn off some of their extra fat",
+      "To stay alive until the morning",
+      "To make up for a colder room"
+     ],
+     "context": "A bird in torpor burns very little of its fat overnight, so more is left for its journey of thousands of kilometres to Central America. In late summer, the longer a bird spent in torpor, the more weight it gained. In midsummer torpor was for emergencies, when a bird's fat had fallen to about 5 per cent of its weight."
+    },
+    "why": "reads as one bird in three"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem leads straight to 'only when their fat was low'. Say that in midsummer the birds powered down only when they were nearly out of fat, as in an emergency, and that in late summer they were laying up fat for the long flight south. Then ask what changed, or why they now did it on nights when they were already fat."
+  },
+  "check": {
+   "of": "adeb94dbf6f4",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://elifesciences.org/digests/70062",
+    "https://utoronto.ca/news/hummingbirds-enter-overnight-hibernation-state-save-energy-long-trip-south-u-t-research"
+   ]
+  }
+ },
+ "f7e30aef20": {
+  "first": {
+   "question": "Edmund Jaeger and two students were exploring a desert canyon in southeastern California in December 1946 when they found a small bird tucked into a crack in the rock. Its feet and eyelids were cold, and they could find no heartbeat or breathing, yet it was alive. Jaeger found the same bird in the same crack winter after winter. Which bird was it?",
+   "answer": "The common poorwill",
+   "choices": [
+    "The common poorwill",
+    "Anna's hummingbird",
+    "The barn swallow",
+    "The burrowing owl"
+   ],
+   "context": "The common poorwill, a small nightjar of the western deserts, is the only bird known to stay torpid for weeks at a time, the nearest any bird comes to true hibernation. Jaeger's bird slept about three months; when he measured it, its body was about 18 degrees Celsius instead of its usual 41. A hummingbird such as Anna's goes torpid only for a night, and swallows fly south for the winter; the Hopi call the poorwill the sleeping one."
+  },
+  "first_hash": "7f22924e7b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7f22924e7b",
+    "was": {
+     "question": "Edmund Jaeger and two students were exploring a desert canyon in southeastern California in December 1946 when they found a small bird tucked into a crack in the rock. Its feet and eyelids were cold, and they could find no heartbeat or breathing, yet it was alive. Jaeger found the same bird in the same crack winter after winter. Which bird was it?",
+     "answer": "The common poorwill",
+     "choices": [
+      "The common poorwill",
+      "Anna's hummingbird",
+      "The barn swallow",
+      "The burrowing owl"
+     ],
+     "context": "The common poorwill, a small nightjar of the western deserts, is the only bird known to stay torpid for weeks at a time, the nearest any bird comes to true hibernation. Jaeger's bird slept about three months; when he measured it, its body was about 18 degrees Celsius instead of its usual 41. A hummingbird such as Anna's goes torpid only for a night, and swallows fly south for the winter; the Hopi call the poorwill the sleeping one."
+    },
+    "why": "A hummingbird that goes cold at night fitted a small bird in a crack. Added how long it lay there and the marks of its kind, which no other choice has."
+   },
+   {
+    "round": "p3",
+    "from": "5957f523ff",
+    "was": {
+     "question": "Edmund Jaeger, a naturalist, was exploring a desert canyon in southeastern California with two students in December 1946 when they found a small bird tucked into a crack in the rock. Its feet and eyelids were cold, and they could find no heartbeat or breathing, yet it was alive. The same bird was back in the crack for several winters, and once it lay there cold and still for nearly three months. It was mottled grey and brown, with a short bill and a very wide mouth for snapping up moths in the dark. Which bird was it?",
+     "answer": "The common poorwill",
+     "choices": [
+      "The common poorwill",
+      "Anna's hummingbird",
+      "The barn swallow",
+      "The burrowing owl"
+     ],
+     "context": "Jaeger had put a band on the bird's leg, and so he knew it again. The common poorwill, a small nightjar of western North America, is the only bird known to stay torpid for weeks at a time, the nearest any bird comes to true hibernation. Jaeger's bird had cooled to about 18 degrees Celsius instead of its usual 41. A hummingbird such as Anna's goes torpid only for a night, and barn swallows fly south for the winter. The Hopi call the poorwill the sleeping one."
+    },
+    "why": "Jaeger wrote 'presumably the same'; banded only in January 1948"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the bird lay there for weeks without eating, and one mark of its kind that no hummingbird has: a wide-mouthed, mottled bird that catches insects on the wing by night. As told, a hummingbird that goes cold at night fits a small bird in a California crack just as well."
+  },
+  "check": {
+   "of": "f89dac2c92fc",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "Jaeger's own paper of 1949 would not open; a search extract of it gives about 85 days for the second winter and weights from 4 January 1948, which agrees with the correction. A radio script (Erickson) has the bird banded in the first winter, so 'what seemed to be the same bird' is the safe wording.",
+   "sources": [
+    "https://www.lauraerickson.com/radio/program/10843/hibernation/",
+    "https://sora.unm.edu/sites/default/files/journals/condor/v051n03/p0105-p0109.pdf",
+    "https://en.wikipedia.org/wiki/Common_poorwill",
+    "https://grokipedia.com/page/Common_poorwill"
    ]
   }
  }

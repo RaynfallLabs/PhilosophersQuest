@@ -17,5 +17,49 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "1cb80ae1bf": {
+  "retell": "Kiritimati is an island nearly due south of Honolulu. It is noon on Tuesday in Honolulu and I must give the time on Kiritimati.",
+  "guessed": [
+   "Which side of the date line Kiribati keeps: nothing in the stem tells me it moved the line",
+   "That Kiribati is in the central Pacific"
+  ],
+  "could_be": [
+   "Noon on Tuesday",
+   "Noon on Wednesday",
+   "About noon on Tuesday, give or take an hour"
+  ],
+  "fits": {
+   "Noon on Wednesday": "could be, if I know that Kiribati moved the date line round its islands",
+   "Noon on Tuesday": "could be, unless the stem speaks of the date line; the island is nearly due south, so it should share the clock and the day",
+   "11:00 on Wednesday morning": "could be, unless the stem gives the two clocks as a full day apart",
+   "Noon on Monday": "could be, if the line were crossed the other way; the stem does not say"
+  },
+  "left_asking": "How can an island due south of Honolulu be a whole day ahead of it?",
+  "verdict": "gap",
+  "needs": "The one fact that decides is missing: in the 1990s Kiribati moved the International Date Line to run east of all its islands, so that the whole country keeps one day, while Hawaii stayed on the other side. Without it, an island due south of Honolulu shares its clock and its day, and 'Noon on Tuesday' is the sensible answer.",
+  "batch": "s2_b03"
+ },
+ "04bf36db04": {
+  "retell": "All China runs on Beijing's clock, so in far-western Xinjiang the sun rises and sets late by it. Many people there keep a local time of their own. I am asked how it compares.",
+  "guessed": [
+   "How far west Xinjiang is; 'far later' gives no figure"
+  ],
+  "could_be": [
+   "Two hours behind Beijing's",
+   "One hour behind",
+   "Three hours behind",
+   "Behind by some hours"
+  ],
+  "fits": {
+   "Three hours behind": "could be, unless the stem says how far west Xinjiang lies",
+   "Two hours behind": "could be, unless the stem says how far west Xinjiang lies",
+   "One hour behind": "no, because 'far later' sounds like more than an hour, though I cannot be sure",
+   "Four hours behind": "could be, unless the stem gives a distance or degrees; China is very wide"
+  },
+  "left_asking": "How far west is Xinjiang, to make it two hours and not three?",
+  "verdict": "gap",
+  "needs": "Give the distance that settles the number: 'Its capital, Urumqi, lies nearly 30 degrees of longitude west of Beijing, and the Earth turns 15 degrees an hour.' 'Far later' fits two, three or four hours.",
+  "batch": "s2_b04"
  }
 }

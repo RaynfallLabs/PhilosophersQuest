@@ -16,5 +16,69 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b02"
+ },
+ "60366906ae": {
+  "retell": "Each American town kept its own Sun time until one day in 1883, when many reset their clocks to four time zones. I am asked who set up the zones.",
+  "guessed": [
+   "Why anyone wanted the same time in many towns; the stem gives no reason",
+   "Whether it was a law or a private agreement; the towns simply 'reset their clocks'"
+  ],
+  "could_be": [
+   "The railroads",
+   "Congress",
+   "The President",
+   "Astronomers at an observatory",
+   "The telegraph companies"
+  ],
+  "fits": {
+   "The United States Congress": "could be, unless the stem says that no law ordered the change",
+   "The federal Post Office": "could be, since mail needs timetables too; nothing in the stem rules it out",
+   "The state governments": "no, because the same four zones came to towns across the whole country on one day",
+   "The railroad companies": "could be, if I know the story; the stem never mentions trains or timetables"
+  },
+  "left_asking": "Why did the railroads care what time the towns kept?",
+  "verdict": "thin",
+  "needs": "Say what trouble the many local times made, and that no law had ordered the change: 'A traveler could meet dozens of local times on one trip. No law ordered the change; Congress did not make the zones law until 1918.' As told, Congress or the Post Office could have done it.",
+  "batch": "s2_b03"
+ },
+ "7ff3d51de0": {
+  "retell": "Arizona does not change its clocks in summer but the Navajo Nation does. Inside the Navajo land is another nation's land that does not change either, so a driver keeps changing clocks. I am asked whose land it is.",
+  "guessed": [
+   "That the inner nation keeps Arizona's time; the stem leaves me to work it out"
+  ],
+  "could_be": [
+   "The Hopi"
+  ],
+  "fits": {
+   "the Havasupai Reservation": "no, because it is in the Grand Canyon",
+   "the Tohono O'odham Nation": "no, because it is in the south by Mexico",
+   "the Hualapai Reservation": "no, because it is in the west by the Grand Canyon",
+   "the Hopi Reservation": "could be, and it is known for lying inside the Navajo Nation"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "5f4da30837": {
+  "retell": "A clock in Bristol shows London's time and Bristol's own Sun time. Bristol lies west of London. I am asked how the two compare.",
+  "guessed": [
+   "How far west Bristol is; no distance or degrees are given"
+  ],
+  "could_be": [
+   "About ten minutes behind London's",
+   "Behind by some minutes",
+   "An hour behind"
+  ],
+  "fits": {
+   "About an hour ahead": "no, because places to the west see the Sun later",
+   "About an hour behind": "could be, unless the stem says how far west Bristol is",
+   "About ten minutes behind": "could be, if I know how small England is",
+   "About ten minutes ahead": "no, because places to the west see the Sun later"
+  },
+  "left_asking": "How far west of London is it?",
+  "verdict": "thin",
+  "needs": "Give the distance: 'Bristol lies about 2.5 degrees of longitude (some 105 miles) west of London, in England.' As told, the direction settles 'behind', but an American reader cannot tell ten minutes from an hour.",
+  "batch": "s2_b04"
  }
 }

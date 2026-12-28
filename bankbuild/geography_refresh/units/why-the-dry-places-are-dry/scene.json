@@ -59,5 +59,47 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "3a3c6fb903": {
+  "retell": "Washington's apple orchards are in dry valleys because a mountain range on their west side keeps the Pacific's rain off. I am to name the range.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "The Cascades",
+   "The Olympic Mountains, for a reader who knows only their rain"
+  ],
+  "fits": {
+   "the Rocky Mountains": "no, because they are far to the east",
+   "the Blue Mountains": "no, because they are in the south-east corner",
+   "the Olympic Mountains": "no, because they are out on the peninsula, far from these valleys",
+   "the Cascade Range": "could be, and it splits wet west from dry east in Washington"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "5cf040fff1": {
+  "retell": "Herders cross the Gobi, a gravel desert in Mongolia and China with hot summers and very cold winters. Deserts are sorted by why they are dry; which sort is it?",
+  "guessed": [
+   "What the kinds of desert are",
+   "Why the Gobi is dry: nothing is said of the mountains around it or how far it is from the sea; the temperatures I am given say nothing about dryness"
+  ],
+  "could_be": [
+   "A rain-shadow desert (behind the Himalaya and Tibet)",
+   "An interior desert, too far from any ocean",
+   "A cold desert, since the stem dwells on cold"
+  ],
+  "fits": {
+   "A polar desert, its cold air holding little water": "no, because summer days pass 40°C and it is nowhere near a pole",
+   "A coastal desert, beside a cold current": "no, because Mongolia has no coast at all",
+   "A subtropical desert, near a Tropic": "no, because Mongolia is far north and its winters reach -40°C",
+   "An interior desert, far from any sea": "could be: Mongolia is deep inside Asia, and such swings of heat and cold fit"
+  },
+  "left_asking": "none; the heat, the cold and the place rule out the other three",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
  }
 }

@@ -1,69 +1,4 @@
 {
- "a85f91b850": {
-  "retell": "A bald eagle is looking for salmon from a tree. Its scientific name is made from Greek words and I am asked to translate it.",
-  "guessed": [
-   "That the name describes how it looks or where it lives",
-   "The roots: leuco is white, cephalus is head, hali is sea"
-  ],
-  "could_be": [
-   "White-headed sea eagle",
-   "Bald river eagle",
-   "White-tailed fish eagle"
-  ],
-  "fits": {
-   "White-headed sea eagle": "could be; it has a white head and leuco means white",
-   "Bald-headed river eagle": "could be to one with no Greek, since the stem sets it by a river; leuco as white settles it",
-   "White-tailed river eagle": "no, because cephalus is head",
-   "Dark-tailed sea eagle": "no, because the tail is white and leuco means white"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b02"
- },
- "c0bd1c1720": {
-  "retell": "The guinea pig has a wild cousin in its own family whose genus name means 'water pig'; I name that animal.",
-  "guessed": [
-   "That it is a rodent that lives by or in water",
-   "How big it is"
-  ],
-  "could_be": [
-   "the capybara",
-   "the coypu, if I did not know its family",
-   "the beaver, if I did not know its family"
-  ],
-  "fits": {
-   "The beaver": "no, because it is no cavy, though the stem lets me know this only if I know the family",
-   "The capybara": "could be, and best: a big pig-like rodent of South American water, kin of the guinea pig",
-   "The muskrat": "no, because it is a kind of vole and not a cavy",
-   "The nutria": "no, because it is in another family, but it too is a South American water rodent, so I must know the family"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b09"
- },
- "bff5931a7e": {
-  "retell": "Marsh named Triceratops from three Greek words. What does the name mean?",
-  "guessed": [
-   "Nothing: 'great horned' and 'three words' lead there"
-  ],
-  "could_be": [
-   "three-horned face",
-   "three horns",
-   "three-horned lizard"
-  ],
-  "fits": {
-   "Three-horned giant": "could be, unless one knows that 'ops' is face",
-   "Three-horned shield": "could be: it has a frill; no, if one knows the Greek",
-   "Three-horned lizard": "no: that would end in 'saurus', which students know",
-   "Three-horned face": "could be: tri, cerat, ops"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b21"
- },
  "7d066cabc1": {
   "retell": "Dutch-descended settlers in South Africa saw a stout, long-snouted burrowing animal that eats termites, and gave it a name in Afrikaans for how it looks and for its digging.",
   "guessed": [
@@ -141,5 +76,70 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b04"
+ },
+ "bff5931a7e": {
+  "retell": "Marsh named Triceratops from three Greek words. What does the name mean?",
+  "guessed": [
+   "Nothing: 'great horned' and 'three words' lead there"
+  ],
+  "could_be": [
+   "three-horned face",
+   "three horns",
+   "three-horned lizard"
+  ],
+  "fits": {
+   "Three-horned giant": "could be, unless one knows that 'ops' is face",
+   "Three-horned shield": "could be: it has a frill; no, if one knows the Greek",
+   "Three-horned lizard": "no: that would end in 'saurus', which students know",
+   "Three-horned face": "could be: tri, cerat, ops"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b21"
+ },
+ "28013a2192": {
+  "retell": "The guinea pig has a wild cousin in its own family whose genus name means 'water pig'; I name that animal.",
+  "guessed": [
+   "That it is a rodent that lives by or in water",
+   "How big it is"
+  ],
+  "could_be": [
+   "the capybara",
+   "the coypu, if I did not know its family",
+   "the beaver, if I did not know its family"
+  ],
+  "fits": {
+   "The beaver": "no, because it is no cavy, though the stem lets me know this only if I know the family",
+   "The capybara": "could be, and best: a big pig-like rodent of South American water, kin of the guinea pig",
+   "The muskrat": "no, because it is a kind of vole and not a cavy",
+   "The nutria": "no, because it is in another family, but it too is a South American water rodent, so I must know the family"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b09"
+ },
+ "a85f91b850": {
+  "retell": "A bald eagle is looking for salmon from a tree. Its scientific name is made from Greek words and I am asked to translate it.",
+  "guessed": [
+   "That the name describes how it looks or where it lives",
+   "The roots: leuco is white, cephalus is head, hali is sea"
+  ],
+  "could_be": [
+   "White-headed sea eagle",
+   "Bald river eagle",
+   "White-tailed fish eagle"
+  ],
+  "fits": {
+   "White-headed sea eagle": "could be; it has a white head and leuco means white",
+   "Bald-headed river eagle": "could be to one with no Greek, since the stem sets it by a river; leuco as white settles it",
+   "White-tailed river eagle": "no, because cephalus is head",
+   "Dark-tailed sea eagle": "no, because the tail is white and leuco means white"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
  }
 }

@@ -1,24 +1,4 @@
 {
- "0ceaefa6ab": {
-  "retell": "A thin, pale, blind animal deep underground in Australia has 1,306 legs, a record. I am asked what kind of animal it is.",
-  "guessed": [
-   "Nothing that matters"
-  ],
-  "could_be": [
-   "A millipede",
-   "A centipede"
-  ],
-  "fits": {
-   "A caterpillar": "no, because it has only a few pairs of legs and does not live deep underground",
-   "A millipede": "yes, because its name means a thousand feet and it is the many-legged one",
-   "A velvet worm": "no, because it has a few dozen legs at most and lives in damp litter",
-   "A centipede": "no, because its name means a hundred feet and it has fewer legs than a millipede"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b04"
- },
  "57f677aaad": {
   "retell": "A grasshopper's body has a head, a thorax and an abdomen. The question asks which part carries the legs and wings.",
   "guessed": [],
@@ -102,27 +82,6 @@
   "needs": "",
   "batch": "s1_b20"
  },
- "18b749f012": {
-  "retell": "A garden spider sits in a web made of its own silk. Where does the silk come out?",
-  "guessed": [
-   "Nothing"
-  ],
-  "could_be": [
-   "from spinnerets at the tip of its abdomen",
-   "from its mouth",
-   "from its feet"
-  ],
-  "fits": {
-   "From the tips of its fangs": "no: fangs give venom",
-   "From the tip of its abdomen": "could be: spinnerets, a taught fact",
-   "From its two front legs": "no: as in the films only",
-   "From glands in its mouth": "no: caterpillars do so, but not spiders"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b22"
- },
  "dd6020a9b1": {
   "retell": "Mosquitoes land on people round a campfire and drink blood; I am asked which of them do the biting.",
   "guessed": [
@@ -146,24 +105,6 @@
   "needs": "",
   "batch": "s1_b23"
  },
- "648b86193d": {
-  "retell": "A dragonfly that hunts gnats in flight has two huge eyes covering its head, each with thousands of lenses pointing in different directions, and I am asked what that lets it do.",
-  "guessed": [],
-  "could_be": [
-   "see nearly all around it at once without turning its head",
-   "notice small moving things from any side"
-  ],
-  "fits": {
-   "See right down through muddy water": "no, more lenses do not see through mud, and it hunts in the air",
-   "See nearly all the way around at once": "could be: the lenses point every way and cover the head",
-   "See clearly in the dark of the night": "no, nothing in the stem is about dim light",
-   "See a tiny gnat from a kilometre away": "no, too far, and the stem is about directions, not distance"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b01"
- },
  "266f1b2dfc": {
   "retell": "A monarch stands on four legs though it has six; the front two are very hard to spot. What are they like?",
   "guessed": [],
@@ -181,5 +122,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b02"
+ },
+ "0ceaefa6ab": {
+  "retell": "A thin, pale, blind animal deep underground in Australia has 1,306 legs, a record. I am asked what kind of animal it is.",
+  "guessed": [
+   "Nothing that matters"
+  ],
+  "could_be": [
+   "A millipede",
+   "A centipede"
+  ],
+  "fits": {
+   "A caterpillar": "no, because it has only a few pairs of legs and does not live deep underground",
+   "A millipede": "yes, because its name means a thousand feet and it is the many-legged one",
+   "A velvet worm": "no, because it has a few dozen legs at most and lives in damp litter",
+   "A centipede": "no, because its name means a hundred feet and it has fewer legs than a millipede"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b04"
+ },
+ "648b86193d": {
+  "retell": "A dragonfly that hunts gnats in flight has two huge eyes covering its head, each with thousands of lenses pointing in different directions, and I am asked what that lets it do.",
+  "guessed": [],
+  "could_be": [
+   "see nearly all around it at once without turning its head",
+   "notice small moving things from any side"
+  ],
+  "fits": {
+   "See right down through muddy water": "no, more lenses do not see through mud, and it hunts in the air",
+   "See nearly all the way around at once": "could be: the lenses point every way and cover the head",
+   "See clearly in the dark of the night": "no, nothing in the stem is about dim light",
+   "See a tiny gnat from a kilometer away": "no, too far, and the stem is about directions, not distance"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b01"
+ },
+ "2a2bf672fd": {
+  "retell": "A garden spider sits in a web made of its own silk. Where does the silk come out?",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "from spinnerets at the tip of its abdomen",
+   "from its mouth",
+   "from its feet"
+  ],
+  "fits": {
+   "From the tips of its fangs": "no: fangs give venom",
+   "From the tip of its abdomen": "could be: spinnerets, a taught fact",
+   "From its two front legs": "no: as in the films only",
+   "From glands in its mouth": "no: caterpillars do so, but not spiders"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b22"
  }
 }

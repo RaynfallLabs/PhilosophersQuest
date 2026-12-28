@@ -41,25 +41,6 @@
   "needs": "",
   "batch": "r4_b03"
  },
- "48cefcdbba": {
-  "retell": "A mantis shrimp's club flies faster than muscle alone could swing it; before the blow the muscles strain while the arm stays still. Where does the speed come from?",
-  "guessed": [
-   "that something is bent and held by a catch"
-  ],
-  "could_be": [
-   "the muscles load a spring-like part, and a catch lets it go at once"
-  ],
-  "fits": {
-   "Its club is so light that a small pull is enough": "no, because muscles alone could never swing it that fast",
-   "Its whole body lunges forward behind the blow": "no, because the arm is what flies out, and the body is not said to move",
-   "Its muscles load a spring that a latch lets go": "could be, and it fits: the muscles strain while the arm is held still",
-   "Many small muscles all pull at the same moment": "no, because muscles alone could never do it"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b03"
- },
  "e1008e686a": {
   "retell": "A lizard as long as an arm runs upright across a stream, only as long as it is fast, though it is far too heavy to stand as insects do. What keeps it up?",
   "guessed": [],
@@ -113,7 +94,7 @@
   "needs": "",
   "batch": "r4_b05"
  },
- "d56bf9f279": {
+ "ac7b01b9dc": {
   "retell": "A small shrimp's claw shuts, a jet leaves, a hollow opens in the water, and only then comes the crack; what made it?",
   "guessed": [
    "that the hollow does not last"
@@ -133,5 +114,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b03"
+ },
+ "c6840c767e": {
+  "retell": "A mantis shrimp's club flies faster than muscle alone could swing it; before the blow the muscles strain while the arm stays still. Where does the speed come from?",
+  "guessed": [
+   "that something is bent and held by a catch"
+  ],
+  "could_be": [
+   "the muscles load a spring-like part, and a catch lets it go at once"
+  ],
+  "fits": {
+   "Its club is so light that a small pull is enough": "no, because muscles alone could never swing it that fast",
+   "Its whole body lunges forward behind the blow": "no, because the arm is what flies out, and the body is not said to move",
+   "Its muscles load a spring that a latch lets go": "could be, and it fits: the muscles strain while the arm is held still",
+   "Many small muscles all pull at the same moment": "no, because muscles alone could never do it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
  }
 }

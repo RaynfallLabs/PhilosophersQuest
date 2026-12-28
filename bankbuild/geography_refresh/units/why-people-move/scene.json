@@ -65,5 +65,69 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "ad6c87932d": {
+  "retell": "War spread in Syria from 2011 and more than half the people had to leave home; millions fled abroad. I am asked which country took in the most.",
+  "guessed": [
+   "That it was a civil war against the ruler; the stem says only 'fighting spread'",
+   "That neighbors take in the most"
+  ],
+  "could_be": [
+   "Turkey",
+   "Lebanon",
+   "Jordan",
+   "Germany"
+  ],
+  "fits": {
+   "Jordan": "no, because it is a small country and took in fewer",
+   "Germany": "no, because it is far off and took in about a million",
+   "Lebanon": "no, because it is tiny; it took in many for its size but not the most of all",
+   "Türkiye": "could be, and it is the big neighbor with the long border near Aleppo"
+  },
+  "left_asking": "Who was fighting whom? It does not change the answer.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "4296a10c70": {
+  "retell": "Most of Europe has far more people than in 1850, but one land has fewer than in 1841, because emigrants left in waves; it grew again only from the 1960s. Which?",
+  "guessed": [
+   "Why they left; the stem says emigration but not the famine"
+  ],
+  "could_be": [
+   "Ireland"
+  ],
+  "fits": {
+   "Iceland": "no, because it has grown and was never so emptied",
+   "Sicily": "no, because it has more people now, though many left",
+   "Ireland": "could be: the famine and the emigration after it",
+   "Scotland": "no, because it has more people now than in 1841"
+  },
+  "left_asking": "none; the famine explains the rest",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "64cb6265bf": {
+  "retell": "Ravenstein compared where people were born and where they lived in Britain's censuses and drew laws of migration in 1885. Which pattern did he find?",
+  "guessed": [
+   "What sort of pattern is asked for: how far, who, or where to"
+  ],
+  "could_be": [
+   "Most people moved only a short way",
+   "People moved from the country to the cities",
+   "Women moved more than men within the country",
+   "Each stream has a counter-stream"
+  ],
+  "fits": {
+   "Most of them headed straight for London": "could be: London was growing fast; the stem gives no hint of what the counts showed",
+   "Country people moved less than townsfolk": "could be by the stem alone",
+   "Big towns grew mostly from their own births": "could be by the stem alone",
+   "Most moved only a short way from home": "could be: his best-known law, if I was taught it"
+  },
+  "left_asking": "What did the counts show that made him say so?",
+  "verdict": "gap",
+  "needs": "'Which pattern did he find?' could ask for anything, and the stem gives no hint of what the counts showed; that most headed for London fits just as well. Say that in county after county most of the newcomers had been born in the county next door, and few at the far end of the country, and ask how far most migrants went.",
+  "batch": "s2_b06"
  }
 }

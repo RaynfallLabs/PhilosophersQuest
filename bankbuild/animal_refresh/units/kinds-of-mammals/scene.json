@@ -44,28 +44,6 @@
   "needs": "",
   "batch": "s1_b14"
  },
- "ae92b9681a": {
-  "retell": "Of about 27 orders of mammals, two hold some 60 percent of all kinds; name both.",
-  "guessed": [
-   "None: 'orders' is explained"
-  ],
-  "could_be": [
-   "rodents and bats",
-   "rodents and shrews",
-   "rodents and primates",
-   "bats and meat-eaters"
-  ],
-  "fits": {
-   "Rodents and bats": "could be; known from any table of mammals",
-   "Primates and carnivores": "no, because there are only a few hundred of each",
-   "Rodents and primates": "could be by the stem; must be known not to be",
-   "Bats and carnivores": "could be by the stem; must be known not to be"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b16"
- },
  "b97f03bc5d": {
   "retell": "A spiny Australian animal carries a baby in a belly pouch; how did the baby get in?",
   "guessed": [
@@ -161,5 +139,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b01"
+ },
+ "ae92b9681a": {
+  "retell": "Of about 27 orders of mammals, two hold some 60 percent of all kinds; name both.",
+  "guessed": [
+   "None: 'orders' is explained"
+  ],
+  "could_be": [
+   "rodents and bats",
+   "rodents and shrews",
+   "rodents and primates",
+   "bats and meat-eaters"
+  ],
+  "fits": {
+   "Rodents and bats": "could be; known from any table of mammals",
+   "Primates and carnivores": "no, because there are only a few hundred of each",
+   "Rodents and primates": "could be by the stem; must be known not to be",
+   "Bats and carnivores": "could be by the stem; must be known not to be"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b16"
  }
 }

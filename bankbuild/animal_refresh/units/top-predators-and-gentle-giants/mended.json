@@ -1,51 +1,4 @@
 {
- "bc47e4d175": {
-  "first": {
-   "question": "Whale sharks gather at sunset off Gladden Spit, a point of the barrier reef off Belize, in April and May. Will Heyman and his colleagues were the first to report what brings them there. What is it?",
-   "answer": "Clouds of eggs from spawning snappers",
-   "choices": [
-    "Clouds of eggs from spawning snappers",
-    "Swarms of krill rising toward the surface",
-    "Other whale sharks gathered to mate",
-    "Warm, sheltered water to give birth in"
-   ],
-   "context": "Cubera and dog snappers gather at the spit to spawn in the days after the full moon, and the whale sharks swim through the fresh clouds of eggs, filtering them from the water. Until then scientists had not known that the largest fish alive feeds on the eggs of other fish."
-  },
-  "first_hash": "ea196ce795",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ea196ce795",
-    "was": {
-     "question": "Whale sharks gather at sunset off Gladden Spit, a point of the barrier reef off Belize, in April and May. Will Heyman and his colleagues were the first to report what brings them there. What is it?",
-     "answer": "Clouds of eggs from spawning snappers",
-     "choices": [
-      "Clouds of eggs from spawning snappers",
-      "Swarms of krill rising toward the surface",
-      "Other whale sharks gathered to mate",
-      "Warm, sheltered water to give birth in"
-     ],
-     "context": "Cubera and dog snappers gather at the spit to spawn in the days after the full moon, and the whale sharks swim through the fresh clouds of eggs, filtering them from the water. Until then scientists had not known that the largest fish alive feeds on the eggs of other fish."
-    },
-    "why": "Mating, giving birth and rising krill all fitted. Told what a whale shark eats, when it comes, that the snappers are there to breed and that the sharks swim with open mouths; every choice now has the snappers in it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what the sharks eat and what is odd about the place: 'A whale shark strains tiny food from the water. The sharks come only in the days after the full moon, when thousands of reef fish crowd at the same spot at dusk, and they swim through with their mouths wide open.' Now rising krill, mating and giving birth all fit."
-  },
-  "check": {
-   "of": "586566d2c317",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://2025.maralliance.org/wp-content/uploads/2022/06/pubs_research_2001_05_31.pdf",
-    "https://int-res.com/abstracts/meps/v215/p275-282",
-    "https://www.nwf.org/Magazines/National-Wildlife/2008/Rescuing-the-Reefs"
-   ]
-  }
- },
  "6117939386": {
   "first": {
    "question": "Several great white sharks washed up dead on beaches near Gansbaai, South Africa, in 2017. Researchers believe a pair of orcas known as Port and Starboard killed them. What had the orcas eaten from most of the sharks?",
@@ -106,77 +59,6 @@
     "https://www.sciencedaily.com/releases/2022/06/220629202942.htm",
     "https://www.nationalgeographic.com/animals/article/killer-whales-orcas-eat-great-white-sharks",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10078210"
-   ]
-  }
- },
- "0e667f1ab7": {
-  "first": {
-   "question": "Whalers killed vast numbers of blue whales and other krill-eating whales in the Southern Ocean in the 1900s. Many expected the krill there to swarm as never before. Instead krill grew scarcer, most of all where the whaling had been heaviest. How do Matthew Savoca and other scientists think the whales had helped the krill?",
-   "answer": "Their dung fertilised the krill's food",
-   "choices": [
-    "Their dung fertilised the krill's food",
-    "They ate weak krill, keeping swarms healthy",
-    "They kept krill from eating up all their food",
-    "They drove krill-eating fish away from the swarms"
-   ],
-   "context": "Whale dung is rich in iron, which is scarce in those seas, and whales release it near the surface, where it feeds the tiny floating algae that krill eat. A blue whale off California can eat about 16 tonnes of krill in a day of its feeding season, by Savoca's estimate, yet in the Southern Ocean krill seem to have done better with the whales than without them. Climate change and fishing play a part too, and scientists are still testing how much each matters."
-  },
-  "first_hash": "df0dc032d2",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "df0dc032d2",
-    "was": {
-     "question": "Whalers killed vast numbers of blue whales and other krill-eating whales in the Southern Ocean in the 1900s. Many expected the krill there to swarm as never before. Instead krill grew scarcer, most of all where the whaling had been heaviest. How do Matthew Savoca and other scientists think the whales had helped the krill?",
-     "answer": "Their dung fertilised the krill's food",
-     "choices": [
-      "Their dung fertilised the krill's food",
-      "They ate weak krill, keeping swarms healthy",
-      "They kept krill from eating up all their food",
-      "They drove krill-eating fish away from the swarms"
-     ],
-     "context": "Whale dung is rich in iron, which is scarce in those seas, and whales release it near the surface, where it feeds the tiny floating algae that krill eat. A blue whale off California can eat about 16 tonnes of krill in a day of its feeding season, by Savoca's estimate, yet in the Southern Ocean krill seem to have done better with the whales than without them. Climate change and fishing play a part too, and scientists are still testing how much each matters."
-    },
-    "why": "The stem never said what krill eat or what that food lacks, and 'they kept krill from eating up all their food' fitted perfectly. Added the algae and the iron, and replaced the choices that the stem could not rule out."
-   },
-   {
-    "round": "p3",
-    "from": "f6d90715b4",
-    "was": {
-     "question": "Krill are small, shrimp-like animals that feed on tiny floating algae. In the Southern Ocean, around Antarctica, the algae are often short of iron, which they need to grow. Krill bodies hold a good deal of iron, and the great whales there gulped down krill by the tonne. Whalers killed most of those whales in the 1900s. Many people expected the krill to swarm as never before. Instead krill grew scarcer, most of all where the whaling had been heaviest. How do Matthew Savoca and other scientists think the whales had helped the krill?",
-     "answer": "Their dung fertilised the krill's food",
-     "choices": [
-      "Their dung fertilised the krill's food",
-      "They broke up ice to let in more light",
-      "They ate weak krill and left the strong",
-      "They strained the iron out of the water"
-     ],
-     "context": "The iron that whales swallow with their krill comes out again in their dung, which holds about ten million times as much iron as the sea water there. Whales release it near the surface, where it feeds the floating algae. So the krill seem to have done better with the whales than without them. Climate change and fishing play a part too, and scientists are still testing how much each matters."
-    },
-    "why": "one team finds no decline"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that krill eat tiny drifting algae, that those waters have too little iron for the algae to grow well, and that krill bodies are full of iron which the whales swallowed by the ton. Say also that the krill did not first boom and then starve, or the choice that they ate up all their food fits perfectly."
-  },
-  "check": {
-   "of": "8f875d51389d",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "note": "The corrections are right. On the card, whalers killed 'most of the blue whales and other krill-eaters', which takes in penguins, seals and fish.",
-   "sources": [
-    "https://www.nationalgeographic.com/animals/article/whales-eat-three-times-more-than-thought",
-    "https://figshare.utas.edu.au/articles/journal_contribution/No_evidence_for_a_decline_in_the_density_of_Antarctic_krill_Euphausia_superba_Dana_1850_in_the_Southwest_Atlantic_sector_between_1976_and_2016/22985816",
-    "https://www.eurekalert.org/news-releases/933143"
-   ],
-   "fix": [
-    [
-     "card: most of the blue whales and other krill-eaters of the Southern Ocean.",
-     "most of the blue whales and other krill-eating whales of the Southern Ocean.",
-     "penguins and fish eat krill too"
-    ]
    ]
   }
  },
@@ -326,6 +208,124 @@
    "sources": [
     "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6467992/fullTextXML",
     "https://www.nwf.org/Magazines/National-Wildlife/2004/Showdown-at-Sea"
+   ]
+  }
+ },
+ "e9bb020259": {
+  "first": {
+   "question": "Whalers killed vast numbers of blue whales and other krill-eating whales in the Southern Ocean in the 1900s. Many expected the krill there to swarm as never before. Instead krill grew scarcer, most of all where the whaling had been heaviest. How do Matthew Savoca and other scientists think the whales had helped the krill?",
+   "answer": "Their dung fertilised the krill's food",
+   "choices": [
+    "Their dung fertilised the krill's food",
+    "They ate weak krill, keeping swarms healthy",
+    "They kept krill from eating up all their food",
+    "They drove krill-eating fish away from the swarms"
+   ],
+   "context": "Whale dung is rich in iron, which is scarce in those seas, and whales release it near the surface, where it feeds the tiny floating algae that krill eat. A blue whale off California can eat about 16 tonnes of krill in a day of its feeding season, by Savoca's estimate, yet in the Southern Ocean krill seem to have done better with the whales than without them. Climate change and fishing play a part too, and scientists are still testing how much each matters."
+  },
+  "first_hash": "df0dc032d2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "df0dc032d2",
+    "was": {
+     "question": "Whalers killed vast numbers of blue whales and other krill-eating whales in the Southern Ocean in the 1900s. Many expected the krill there to swarm as never before. Instead krill grew scarcer, most of all where the whaling had been heaviest. How do Matthew Savoca and other scientists think the whales had helped the krill?",
+     "answer": "Their dung fertilised the krill's food",
+     "choices": [
+      "Their dung fertilised the krill's food",
+      "They ate weak krill, keeping swarms healthy",
+      "They kept krill from eating up all their food",
+      "They drove krill-eating fish away from the swarms"
+     ],
+     "context": "Whale dung is rich in iron, which is scarce in those seas, and whales release it near the surface, where it feeds the tiny floating algae that krill eat. A blue whale off California can eat about 16 tonnes of krill in a day of its feeding season, by Savoca's estimate, yet in the Southern Ocean krill seem to have done better with the whales than without them. Climate change and fishing play a part too, and scientists are still testing how much each matters."
+    },
+    "why": "The stem never said what krill eat or what that food lacks, and 'they kept krill from eating up all their food' fitted perfectly. Added the algae and the iron, and replaced the choices that the stem could not rule out."
+   },
+   {
+    "round": "p3",
+    "from": "f6d90715b4",
+    "was": {
+     "question": "Krill are small, shrimp-like animals that feed on tiny floating algae. In the Southern Ocean, around Antarctica, the algae are often short of iron, which they need to grow. Krill bodies hold a good deal of iron, and the great whales there gulped down krill by the tonne. Whalers killed most of those whales in the 1900s. Many people expected the krill to swarm as never before. Instead krill grew scarcer, most of all where the whaling had been heaviest. How do Matthew Savoca and other scientists think the whales had helped the krill?",
+     "answer": "Their dung fertilised the krill's food",
+     "choices": [
+      "Their dung fertilised the krill's food",
+      "They broke up ice to let in more light",
+      "They ate weak krill and left the strong",
+      "They strained the iron out of the water"
+     ],
+     "context": "The iron that whales swallow with their krill comes out again in their dung, which holds about ten million times as much iron as the sea water there. Whales release it near the surface, where it feeds the floating algae. So the krill seem to have done better with the whales than without them. Climate change and fishing play a part too, and scientists are still testing how much each matters."
+    },
+    "why": "one team finds no decline"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that krill eat tiny drifting algae, that those waters have too little iron for the algae to grow well, and that krill bodies are full of iron which the whales swallowed by the ton. Say also that the krill did not first boom and then starve, or the choice that they ate up all their food fits perfectly."
+  },
+  "check": {
+   "of": "8f5e3d998657",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The corrections are right. On the card, whalers killed 'most of the blue whales and other krill-eaters', which takes in penguins, seals and fish.",
+   "sources": [
+    "https://www.nationalgeographic.com/animals/article/whales-eat-three-times-more-than-thought",
+    "https://figshare.utas.edu.au/articles/journal_contribution/No_evidence_for_a_decline_in_the_density_of_Antarctic_krill_Euphausia_superba_Dana_1850_in_the_Southwest_Atlantic_sector_between_1976_and_2016/22985816",
+    "https://www.eurekalert.org/news-releases/933143"
+   ],
+   "fix": [
+    [
+     "card: most of the blue whales and other krill-eaters of the Southern Ocean.",
+     "most of the blue whales and other krill-eating whales of the Southern Ocean.",
+     "penguins and fish eat krill too"
+    ]
+   ]
+  }
+ },
+ "bc47e4d175": {
+  "first": {
+   "question": "Whale sharks gather at sunset off Gladden Spit, a point of the barrier reef off Belize, in April and May. Will Heyman and his colleagues were the first to report what brings them there. What is it?",
+   "answer": "Clouds of eggs from spawning snappers",
+   "choices": [
+    "Clouds of eggs from spawning snappers",
+    "Swarms of krill rising toward the surface",
+    "Other whale sharks gathered to mate",
+    "Warm, sheltered water to give birth in"
+   ],
+   "context": "Cubera and dog snappers gather at the spit to spawn in the days after the full moon, and the whale sharks swim through the fresh clouds of eggs, filtering them from the water. Until then scientists had not known that the largest fish alive feeds on the eggs of other fish."
+  },
+  "first_hash": "ea196ce795",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ea196ce795",
+    "was": {
+     "question": "Whale sharks gather at sunset off Gladden Spit, a point of the barrier reef off Belize, in April and May. Will Heyman and his colleagues were the first to report what brings them there. What is it?",
+     "answer": "Clouds of eggs from spawning snappers",
+     "choices": [
+      "Clouds of eggs from spawning snappers",
+      "Swarms of krill rising toward the surface",
+      "Other whale sharks gathered to mate",
+      "Warm, sheltered water to give birth in"
+     ],
+     "context": "Cubera and dog snappers gather at the spit to spawn in the days after the full moon, and the whale sharks swim through the fresh clouds of eggs, filtering them from the water. Until then scientists had not known that the largest fish alive feeds on the eggs of other fish."
+    },
+    "why": "Mating, giving birth and rising krill all fitted. Told what a whale shark eats, when it comes, that the snappers are there to breed and that the sharks swim with open mouths; every choice now has the snappers in it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the sharks eat and what is odd about the place: 'A whale shark strains tiny food from the water. The sharks come only in the days after the full moon, when thousands of reef fish crowd at the same spot at dusk, and they swim through with their mouths wide open.' Now rising krill, mating and giving birth all fit."
+  },
+  "check": {
+   "of": "555b6ce8a9fb",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://2025.maralliance.org/wp-content/uploads/2022/06/pubs_research_2001_05_31.pdf",
+    "https://int-res.com/abstracts/meps/v215/p275-282",
+    "https://www.nwf.org/Magazines/National-Wildlife/2008/Rescuing-the-Reefs"
    ]
   }
  }

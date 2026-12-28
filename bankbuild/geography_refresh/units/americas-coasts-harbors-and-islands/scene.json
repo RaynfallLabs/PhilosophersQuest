@@ -19,5 +19,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "5688d3a383": {
+  "retell": "Brooklyn and Queens are at one end of a big island and Montauk Point is at the other. I am to name the island.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Long Island"
+  ],
+  "fits": {
+   "Staten Island": "no, because it is a borough of its own",
+   "Long Island": "could be, and Brooklyn and Queens are on it",
+   "Manhattan": "no, because it is small and a borough of its own",
+   "Martha's Vineyard": "no, because it is in Massachusetts"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "dd42d1d671": {
+  "retell": "Spanish ships missed a foggy bay on California's coast for two hundred years; a land expedition found it in 1769. Which bay?",
+  "guessed": [],
+  "could_be": [
+   "San Francisco Bay",
+   "Monterey Bay, which the 1769 march was looking for, but ships had already seen it"
+  ],
+  "fits": {
+   "San Francisco Bay": "could be: its narrow, foggy mouth is the Golden Gate",
+   "San Diego Bay": "no, because ships had been in it since 1542 and the march began there",
+   "Monterey Bay": "no, because ships had charted it; it is wide open to the sea",
+   "Drakes Bay": "no, because ships had landed there in the 1500s"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
  }
 }

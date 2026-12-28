@@ -1,27 +1,4 @@
 {
- "9e146e9d60": {
-  "retell": "Sand dollars are found as white discs on beaches; the live ones are velvety and half buried in the sea floor. I am asked what kind of animal it is.",
-  "guessed": [
-   "That the disc is a skeleton",
-   "How wide 'what kind' is: its group, or its nearest kin"
-  ],
-  "could_be": [
-   "A flattened sea urchin",
-   "A kind of starfish",
-   "A shellfish, like a clam",
-   "A coral"
-  ],
-  "fits": {
-   "A flat kind of sea urchin": "could be; five parts, a hard shell and a velvet of tiny spines",
-   "A flat kind of sea sponge": "no, because a sponge has no five-part pattern",
-   "A flat kind of stony coral": "no, because it is one free animal, not fixed",
-   "A flat kind of scallop": "no, because a scallop has two shells"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b02"
- },
  "7d9598bb07": {
   "retell": "A brittle star, a thin-armed cousin of the sea star, is grabbed by a fish. The question asks how it escapes.",
   "guessed": [
@@ -59,26 +36,6 @@
    "A tongue lined with thousands of teeth": "no, that would leave stripes and not stars; it is a snail's",
    "A stomach it pushes out of its mouth": "no, a soft stomach does not scratch rock",
    "Two jaws that bite from side to side": "no, two jaws would not leave a star"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b02"
- },
- "c80a5566a5": {
-  "retell": "A sea star has one small eye for each arm, can crawl home by sight, and curls the arms up at the ends, it seems, to see better. Where are the eyes?",
-  "guessed": [
-   "that it is the ends of the arms that curl up"
-  ],
-  "could_be": [
-   "at the tip of each arm",
-   "under each arm"
-  ],
-  "fits": {
-   "Halfway along each arm": "no, curling the arm up would not help much there",
-   "Around its mouth, underneath": "no, they would see only the sand",
-   "In the middle, on top": "no, curled arms would block the view",
-   "At the tip of each arm": "could be: lifting the end gives a clearer view"
   },
   "left_asking": "none",
   "verdict": "clear",
@@ -157,5 +114,48 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b03"
+ },
+ "3e266b2862": {
+  "retell": "Sand dollars are found as white discs on beaches; the live ones are velvety and half buried in the sea floor. I am asked what kind of animal it is.",
+  "guessed": [
+   "That the disc is a skeleton",
+   "How wide 'what kind' is: its group, or its nearest kin"
+  ],
+  "could_be": [
+   "A flattened sea urchin",
+   "A kind of starfish",
+   "A shellfish, like a clam",
+   "A coral"
+  ],
+  "fits": {
+   "A flat kind of sea urchin": "could be; five parts, a hard shell and a velvet of tiny spines",
+   "A flat kind of sea sponge": "no, because a sponge has no five-part pattern",
+   "A flat kind of stony coral": "no, because it is one free animal, not fixed",
+   "A flat kind of scallop": "no, because a scallop has two shells"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
+ },
+ "c80a5566a5": {
+  "retell": "A sea star has one small eye for each arm, can crawl home by sight, and curls the arms up at the ends, it seems, to see better. Where are the eyes?",
+  "guessed": [
+   "that it is the ends of the arms that curl up"
+  ],
+  "could_be": [
+   "at the tip of each arm",
+   "under each arm"
+  ],
+  "fits": {
+   "Halfway along each arm": "no, curling the arm up would not help much there",
+   "Around its mouth, underneath": "no, they would see only the sand",
+   "In the middle, on top": "no, curled arms would block the view",
+   "At the tip of each arm": "could be: lifting the end gives a clearer view"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b02"
  }
 }

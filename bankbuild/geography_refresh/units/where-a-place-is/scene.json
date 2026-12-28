@@ -1,0 +1,102 @@
+{
+ "83159ae5ec": {
+  "retell": "A South American country with no coast still has a navy, on Lake Titicaca and on rivers. I am to name the country.",
+  "guessed": [
+   "Why a country with no coast keeps a navy (it lost its coast in a war); not asked"
+  ],
+  "could_be": [
+   "Bolivia"
+  ],
+  "fits": {
+   "Ecuador": "no, because it has a coast",
+   "Peru": "no, because it has a coast, though it shares the lake",
+   "Chile": "no, because it is nearly all coast",
+   "Bolivia": "could be, and it is the only one of the four with no coast"
+  },
+  "left_asking": "Why does it keep a navy with no coast? Interesting, but not the question.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "d77f6faccb": {
+  "retell": "Swimmers cross the narrowest water between Britain and France, about 33 km. I am to name that narrow stretch.",
+  "guessed": [
+   "That the narrow part has its own name apart from the whole Channel"
+  ],
+  "could_be": [
+   "The Strait of Dover",
+   "The English Channel"
+  ],
+  "fits": {
+   "the Strait of Dover": "could be, and it is the narrowest water between England and France",
+   "the Menai Strait": "no, because it is in Wales",
+   "the Pentland Firth": "no, because it is off the north of Scotland",
+   "the Solent": "no, because it lies between England and the Isle of Wight"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "bb8d408269": {
+  "retell": "The Brenner Pass is a low way over the Alps with a motorway and railway between north and south Europe. I am asked which two countries meet there.",
+  "guessed": [
+   "Nothing; I must know the map"
+  ],
+  "could_be": [
+   "Austria and Italy",
+   "Switzerland and Italy",
+   "France and Italy"
+  ],
+  "fits": {
+   "Austria and Italy": "could be, if I know where the Brenner is",
+   "Germany and Austria": "no, because the main chain does not lie between them",
+   "Switzerland and Italy": "could be, unless the stem names a town on the road; the main chain runs between them too",
+   "Switzerland and Germany": "no, because the main chain does not lie between them"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Put one known place on the road: 'The road climbs from Innsbruck on the north side and comes down toward Verona on the south.' As told, all that is said fits a pass between Switzerland and Italy too.",
+  "batch": "s2_b04"
+ },
+ "7b9404391e": {
+  "retell": "A hurt climber's phone sends its coordinates to the Swiss air-rescue center so that the helicopter can find the place on a map. I am asked what the coordinates tell the crew.",
+  "guessed": [
+   "What more is wanted than 'where it is', which the stem has already said"
+  ],
+  "could_be": [
+   "Its exact place: how far north and how far east",
+   "Its height above the sea",
+   "How far it is from the rescue center"
+  ],
+  "fits": {
+   "its absolute location": "could be, and coordinates are the exact place on the grid",
+   "its region": "no, because that would be far too rough",
+   "its distance from the nearest hut": "no, because coordinates do not name huts",
+   "its relative location": "no, because that says what it is near"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "64a4d879e6": {
+  "retell": "A landlocked country has ocean ships with Basel as home port, and barges go down the Rhine to the sea. It meets France and Germany at a point in the river. I am to name it.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Switzerland"
+  ],
+  "fits": {
+   "Austria": "no, because Basel is not there",
+   "Switzerland": "could be, and Basel is its city on the Rhine",
+   "Liechtenstein": "no, because it is tiny and does not touch France or Germany",
+   "Czechia": "no, because the Rhine does not touch it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ }
+}

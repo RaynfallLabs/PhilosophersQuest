@@ -44,139 +44,6 @@
    ]
   }
  },
- "d2446489b1": {
-  "first": {
-   "question": "A frog's egg, once fertilised, splits into two cells, then four, then eight, and goes on dividing until it is a ball of thousands of cells. How big is that ball of cells, compared with the egg it came from?",
-   "answer": "About the same size as the egg",
-   "choices": [
-    "About the same size as the egg",
-    "About twice the size of the egg",
-    "Many times the size of the egg",
-    "Much smaller than the egg was"
-   ],
-   "context": "These first divisions, called cleavage, split the egg's own material into smaller and smaller cells, so the embryo does not grow while it divides. The ball of thousands, the blastula, with a space full of fluid inside, is about the size of the single egg; it grows bigger only later."
-  },
-  "first_hash": "ecaee79355",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ecaee79355",
-    "was": {
-     "question": "A frog's egg, once fertilised, splits into two cells, then four, then eight, and goes on dividing until it is a ball of thousands of cells. How big is that ball of cells, compared with the egg it came from?",
-     "answer": "About the same size as the egg",
-     "choices": [
-      "About the same size as the egg",
-      "About twice the size of the egg",
-      "Many times the size of the egg",
-      "Much smaller than the egg was"
-     ],
-     "context": "These first divisions, called cleavage, split the egg's own material into smaller and smaller cells, so the embryo does not grow while it divides. The ball of thousands, the blastula, with a space full of fluid inside, is about the size of the single egg; it grows bigger only later."
-    },
-    "why": "What settles it was missing: the egg takes in no food, and its cells do not stop to grow between divisions; both are told."
-   },
-   {
-    "round": "p7",
-    "from": "d2446489b1",
-    "was": {
-     "question": "A frog lays her eggs in a pond. An egg cannot eat. Until it has grown into a tadpole with a working mouth, all it has to live on is the yolk packed inside it. Once it is fertilised, the egg splits into two cells, then four, then eight. The cells go on splitting, again and again, without stopping to grow in between, until there is a ball of thousands of cells. How big is that ball, compared with the egg it came from?",
-     "answer": "About the same size as the egg",
-     "choices": [
-      "About the same size as the egg",
-      "About twice the size of the egg",
-      "Many times the size of the egg",
-      "Much smaller than the egg was"
-     ],
-     "context": "With nothing added from outside, each division only cuts the egg's own material into smaller cells. Biologists call these first divisions cleavage. The ball of cells, called a blastula, has a space full of fluid inside it and is still about the size of the single egg. The embryo grows bigger only later."
-    },
-    "why": "it takes in oxygen and water"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that in this time the egg takes in no food and the cells do not stop to grow between one division and the next; without that, a much bigger ball is a fair guess."
-  },
-  "check": {
-   "of": "cc475ad54fea",
-   "round": "k5",
-   "verdict": "pass",
-   "why": "",
-   "note": "The context was corrected (the egg takes in oxygen and water, so not 'nothing'), but the card still says the old thing in this question's own teaching sentence.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Cleavage_(embryo)",
-    "https://grokipedia.com/page/Cleavage_(embryo)"
-   ],
-   "fix": [
-    [
-     "card: Nothing is added while it divides, so",
-     "No food comes in while it divides, so",
-     "it takes in oxygen, water"
-    ]
-   ]
-  }
- },
- "dcf849e64f": {
-  "first": {
-   "question": "Hilde Mangold cut a tiny patch from a newt embryo, at the upper lip of the dent where its cells were starting to fold inward. She grafted it onto the belly side of an embryo of another kind of newt, whose cells were a different colour. The host embryo grew a second body joined to its own, with a second brain and spinal cord. Whose cells built them?",
-   "answer": "Host cells that would have made belly skin",
-   "choices": [
-    "Host cells that would have made belly skin",
-    "Graft cells that spread across its belly",
-    "Host cells that crept over from its first brain",
-    "Graft and host cells in about equal shares"
-   ],
-   "context": "The colours showed that the graft itself became chiefly the notochord, a stiff rod along the back, while the second brain and spinal cord were almost all the host's own cells, which would otherwise have become belly skin. The patch had organised its neighbours into a body, so it is called the Spemann-Mangold organizer, after Mangold and Hans Spemann, in whose laboratory she worked; Spemann won a Nobel Prize for the work in 1935, after Mangold had died in an accident in 1924."
-  },
-  "first_hash": "e8cf8266bd",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e8cf8266bd",
-    "was": {
-     "question": "Hilde Mangold cut a tiny patch from a newt embryo, at the upper lip of the dent where its cells were starting to fold inward. She grafted it onto the belly side of an embryo of another kind of newt, whose cells were a different colour. The host embryo grew a second body joined to its own, with a second brain and spinal cord. Whose cells built them?",
-     "answer": "Host cells that would have made belly skin",
-     "choices": [
-      "Host cells that would have made belly skin",
-      "Graft cells that spread across its belly",
-      "Host cells that crept over from its first brain",
-      "Graft and host cells in about equal shares"
-     ],
-     "context": "The colours showed that the graft itself became chiefly the notochord, a stiff rod along the back, while the second brain and spinal cord were almost all the host's own cells, which would otherwise have become belly skin. The patch had organised its neighbours into a body, so it is called the Spemann-Mangold organizer, after Mangold and Hans Spemann, in whose laboratory she worked; Spemann won a Nobel Prize for the work in 1935, after Mangold had died in an accident in 1924."
-    },
-    "why": "The patch's own cells, or half and half, fitted all that was said; whose cells they were is now told, with a patch that did nothing of the kind, and the question asks what this patch did (key changed)."
-   },
-   {
-    "round": "p7",
-    "from": "842dfb3f4e",
-    "was": {
-     "question": "A newt begins life as a tiny ball of cells. Hilde Mangold cut a small patch from one such embryo, at the rim of the dent where its cells were starting to fold inward. She set it into the belly side of another embryo, from a kind of newt whose cells were a different colour. A second body grew there, joined to the first, with a brain and a spinal cord of its own. The colours showed that nearly all of that new brain was built by the cells of the embryo that got the patch, cells that would have become belly skin. Hans Spemann, in whose laboratory she worked, had earlier moved a patch from another part of a young embryo to the belly side, and it had only turned into skin. What had Mangold's patch done?",
-     "answer": "It had changed what the cells around it became",
-     "choices": [
-      "It had changed what the cells around it became",
-      "It had grown into a new brain all by itself",
-      "It had left a wound that grew into a new body",
-      "It had drawn in cells from the first brain"
-     ],
-     "context": "The patch itself became chiefly the notochord, a stiff rod along the back. It set the belly cells around it on a new course, and they built a brain and spinal cord where they would have made skin. Because the patch had organised its neighbours into a body, it is called the Spemann-Mangold organizer. Spemann won a Nobel Prize for the work in 1935. Mangold had died in an accident in 1924."
-    },
-    "why": "life begins as one cell; the paper found no brain; to match the stem"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The graft's own cells, or half and half, fit all that is said. Say that the patch was only a speck, far too small to supply a second body, and that a patch cut from anywhere else on the embryo just healed in and did nothing; then ask what this patch did to the cells around it."
-  },
-  "check": {
-   "of": "8255bcb75102",
-   "round": "k5",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://ijdb.ehu.eus/article/pdf/11291841",
-    "https://en.wikipedia.org/wiki/Spemann-Mangold_organizer",
-    "https://embryo.asu.edu/pages/spemann-mangold-organizer"
-   ]
-  }
- },
  "cace624356": {
   "first": {
    "question": "A monarch caterpillar has no wings at all. Inside its chrysalis, much of its body breaks down into a kind of soup, and days later a butterfly with four broad wings climbs out. What did the butterfly's wings grow from?",
@@ -316,6 +183,139 @@
     "https://www.biomed.cas.cz/physiolres/pdf/44/44_339.pdf",
     "https://cs.wikipedia.org/wiki/Vil%C3%A9m_Laufberger",
     "https://cob.silverchair.com/jeb/article-pdf/1/1/1/2559459/jexbio_1_1.pdf"
+   ]
+  }
+ },
+ "5180403c3a": {
+  "first": {
+   "question": "A frog's egg, once fertilised, splits into two cells, then four, then eight, and goes on dividing until it is a ball of thousands of cells. How big is that ball of cells, compared with the egg it came from?",
+   "answer": "About the same size as the egg",
+   "choices": [
+    "About the same size as the egg",
+    "About twice the size of the egg",
+    "Many times the size of the egg",
+    "Much smaller than the egg was"
+   ],
+   "context": "These first divisions, called cleavage, split the egg's own material into smaller and smaller cells, so the embryo does not grow while it divides. The ball of thousands, the blastula, with a space full of fluid inside, is about the size of the single egg; it grows bigger only later."
+  },
+  "first_hash": "ecaee79355",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ecaee79355",
+    "was": {
+     "question": "A frog's egg, once fertilised, splits into two cells, then four, then eight, and goes on dividing until it is a ball of thousands of cells. How big is that ball of cells, compared with the egg it came from?",
+     "answer": "About the same size as the egg",
+     "choices": [
+      "About the same size as the egg",
+      "About twice the size of the egg",
+      "Many times the size of the egg",
+      "Much smaller than the egg was"
+     ],
+     "context": "These first divisions, called cleavage, split the egg's own material into smaller and smaller cells, so the embryo does not grow while it divides. The ball of thousands, the blastula, with a space full of fluid inside, is about the size of the single egg; it grows bigger only later."
+    },
+    "why": "What settles it was missing: the egg takes in no food, and its cells do not stop to grow between divisions; both are told."
+   },
+   {
+    "round": "p7",
+    "from": "d2446489b1",
+    "was": {
+     "question": "A frog lays her eggs in a pond. An egg cannot eat. Until it has grown into a tadpole with a working mouth, all it has to live on is the yolk packed inside it. Once it is fertilised, the egg splits into two cells, then four, then eight. The cells go on splitting, again and again, without stopping to grow in between, until there is a ball of thousands of cells. How big is that ball, compared with the egg it came from?",
+     "answer": "About the same size as the egg",
+     "choices": [
+      "About the same size as the egg",
+      "About twice the size of the egg",
+      "Many times the size of the egg",
+      "Much smaller than the egg was"
+     ],
+     "context": "With nothing added from outside, each division only cuts the egg's own material into smaller cells. Biologists call these first divisions cleavage. The ball of cells, called a blastula, has a space full of fluid inside it and is still about the size of the single egg. The embryo grows bigger only later."
+    },
+    "why": "it takes in oxygen and water"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that in this time the egg takes in no food and the cells do not stop to grow between one division and the next; without that, a much bigger ball is a fair guess."
+  },
+  "check": {
+   "of": "cb7ad028c817",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The context was corrected (the egg takes in oxygen and water, so not 'nothing'), but the card still says the old thing in this question's own teaching sentence.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cleavage_(embryo)",
+    "https://grokipedia.com/page/Cleavage_(embryo)"
+   ],
+   "fix": [
+    [
+     "card: Nothing is added while it divides, so",
+     "No food comes in while it divides, so",
+     "it takes in oxygen, water"
+    ]
+   ]
+  }
+ },
+ "78cdb02d82": {
+  "first": {
+   "question": "Hilde Mangold cut a tiny patch from a newt embryo, at the upper lip of the dent where its cells were starting to fold inward. She grafted it onto the belly side of an embryo of another kind of newt, whose cells were a different colour. The host embryo grew a second body joined to its own, with a second brain and spinal cord. Whose cells built them?",
+   "answer": "Host cells that would have made belly skin",
+   "choices": [
+    "Host cells that would have made belly skin",
+    "Graft cells that spread across its belly",
+    "Host cells that crept over from its first brain",
+    "Graft and host cells in about equal shares"
+   ],
+   "context": "The colours showed that the graft itself became chiefly the notochord, a stiff rod along the back, while the second brain and spinal cord were almost all the host's own cells, which would otherwise have become belly skin. The patch had organised its neighbours into a body, so it is called the Spemann-Mangold organizer, after Mangold and Hans Spemann, in whose laboratory she worked; Spemann won a Nobel Prize for the work in 1935, after Mangold had died in an accident in 1924."
+  },
+  "first_hash": "e8cf8266bd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e8cf8266bd",
+    "was": {
+     "question": "Hilde Mangold cut a tiny patch from a newt embryo, at the upper lip of the dent where its cells were starting to fold inward. She grafted it onto the belly side of an embryo of another kind of newt, whose cells were a different colour. The host embryo grew a second body joined to its own, with a second brain and spinal cord. Whose cells built them?",
+     "answer": "Host cells that would have made belly skin",
+     "choices": [
+      "Host cells that would have made belly skin",
+      "Graft cells that spread across its belly",
+      "Host cells that crept over from its first brain",
+      "Graft and host cells in about equal shares"
+     ],
+     "context": "The colours showed that the graft itself became chiefly the notochord, a stiff rod along the back, while the second brain and spinal cord were almost all the host's own cells, which would otherwise have become belly skin. The patch had organised its neighbours into a body, so it is called the Spemann-Mangold organizer, after Mangold and Hans Spemann, in whose laboratory she worked; Spemann won a Nobel Prize for the work in 1935, after Mangold had died in an accident in 1924."
+    },
+    "why": "The patch's own cells, or half and half, fitted all that was said; whose cells they were is now told, with a patch that did nothing of the kind, and the question asks what this patch did (key changed)."
+   },
+   {
+    "round": "p7",
+    "from": "842dfb3f4e",
+    "was": {
+     "question": "A newt begins life as a tiny ball of cells. Hilde Mangold cut a small patch from one such embryo, at the rim of the dent where its cells were starting to fold inward. She set it into the belly side of another embryo, from a kind of newt whose cells were a different colour. A second body grew there, joined to the first, with a brain and a spinal cord of its own. The colours showed that nearly all of that new brain was built by the cells of the embryo that got the patch, cells that would have become belly skin. Hans Spemann, in whose laboratory she worked, had earlier moved a patch from another part of a young embryo to the belly side, and it had only turned into skin. What had Mangold's patch done?",
+     "answer": "It had changed what the cells around it became",
+     "choices": [
+      "It had changed what the cells around it became",
+      "It had grown into a new brain all by itself",
+      "It had left a wound that grew into a new body",
+      "It had drawn in cells from the first brain"
+     ],
+     "context": "The patch itself became chiefly the notochord, a stiff rod along the back. It set the belly cells around it on a new course, and they built a brain and spinal cord where they would have made skin. Because the patch had organised its neighbours into a body, it is called the Spemann-Mangold organizer. Spemann won a Nobel Prize for the work in 1935. Mangold had died in an accident in 1924."
+    },
+    "why": "life begins as one cell; the paper found no brain; to match the stem"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The graft's own cells, or half and half, fit all that is said. Say that the patch was only a speck, far too small to supply a second body, and that a patch cut from anywhere else on the embryo just healed in and did nothing; then ask what this patch did to the cells around it."
+  },
+  "check": {
+   "of": "b56e0fd318c4",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ijdb.ehu.eus/article/pdf/11291841",
+    "https://en.wikipedia.org/wiki/Spemann-Mangold_organizer",
+    "https://embryo.asu.edu/pages/spemann-mangold-organizer"
    ]
   }
  }

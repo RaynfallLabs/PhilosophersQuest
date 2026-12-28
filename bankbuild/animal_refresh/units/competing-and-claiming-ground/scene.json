@@ -65,48 +65,6 @@
   "needs": "",
   "batch": "s1_b13"
  },
- "b98e1bda37": {
-  "retell": "Bull elk in autumn compete for herds of cows. Some lock antlers and shove, but most contests end before that. What usually settles it?",
-  "guessed": [
-   "How they size each other up",
-   "Whether it is about what they do or what they are"
-  ],
-  "could_be": [
-   "bugling at each other",
-   "walking side by side to compare size and antlers",
-   "the one with bigger antlers wins by show",
-   "the cows choose",
-   "the older bull wins"
-  ],
-  "fits": {
-   "Bugling and showing off their antlers": "could be: a way to size each other up without getting hurt",
-   "Whichever bull reached the cows first": "no, because then there would be no contest to settle",
-   "Whichever bull leads them to better grass": "no, because that is not two rivals facing each other",
-   "A race to see which bull is fastest": "no, because it is not a thing elk are known for"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b14"
- },
- "dff4a4ec63": {
-  "retell": "Puffins fly home fast with fish; slower gulls that steal fish wait for a puffin to land before lunging; why wait?",
-  "guessed": [],
-  "could_be": [
-   "it cannot catch the faster puffin in the air",
-   "on the ground the puffin is slow and easy to rob"
-  ],
-  "fits": {
-   "It could not see the fish until then": "no, because the fish hang from the beak",
-   "It lets the puffin feed its chick first": "no, because then the fish would be gone",
-   "It cannot carry a fish while it flies": "no, because it does not explain waiting to lunge, and gulls do carry food",
-   "It could not catch the puffin in the air": "could be: 45 against 60 kilometres an hour"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r2_b02"
- },
  "4da873088b": {
   "retell": "A damselfish lives on a patch of red algae and guards it; when a kind it cannot digest sprouts there, it pulls it up and spits it out away from the patch; why?",
   "guessed": [
@@ -125,25 +83,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r2_b02"
- },
- "d46ec338a9": {
-  "retell": "A hummingbird guards a patch with just as many flowers as it needs; scientists cover half of them and leave the flowers outside open. What does it do?",
-  "guessed": [],
-  "could_be": [
-   "it makes its patch bigger to take in more flowers",
-   "it leaves for another meadow",
-   "it pulls at the cloth"
-  ],
-  "fits": {
-   "It guarded only the half that was left": "could be, unless it needs all the flowers it had, which the stem says it does",
-   "It took over more of the meadow": "could be, and it fits: it needs that many flowers and there are open ones outside",
-   "It left to find another meadow": "could be, unless the reader sees that open flowers lie just outside the patch",
-   "It stopped chasing other birds away": "no, because it needs the flowers more than before"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b03"
  },
  "5517454c34": {
   "retell": "A male fiddler crab at his burrow has one huge claw that slows his feeding; females have two small ones. What is the huge one for?",
@@ -180,5 +119,66 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b04"
+ },
+ "b98e1bda37": {
+  "retell": "Bull elk in autumn compete for herds of cows. Some lock antlers and shove, but most contests end before that. What usually settles it?",
+  "guessed": [
+   "How they size each other up",
+   "Whether it is about what they do or what they are"
+  ],
+  "could_be": [
+   "bugling at each other",
+   "walking side by side to compare size and antlers",
+   "the one with bigger antlers wins by show",
+   "the cows choose",
+   "the older bull wins"
+  ],
+  "fits": {
+   "Bugling and showing off their antlers": "could be: a way to size each other up without getting hurt",
+   "Whichever bull reached the cows first": "no, because then there would be no contest to settle",
+   "Whichever bull leads them to better grass": "no, because that is not two rivals facing each other",
+   "A race to see which bull is fastest": "no, because it is not a thing elk are known for"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b14"
+ },
+ "c9f2103c4a": {
+  "retell": "Puffins fly home fast with fish; slower gulls that steal fish wait for a puffin to land before lunging; why wait?",
+  "guessed": [],
+  "could_be": [
+   "it cannot catch the faster puffin in the air",
+   "on the ground the puffin is slow and easy to rob"
+  ],
+  "fits": {
+   "It could not see the fish until then": "no, because the fish hang from the beak",
+   "It lets the puffin feed its chick first": "no, because then the fish would be gone",
+   "It cannot carry a fish while it flies": "no, because it does not explain waiting to lunge, and gulls do carry food",
+   "It could not catch the puffin in the air": "could be: 45 against 60 kilometres an hour"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b02"
+ },
+ "ffe207cb97": {
+  "retell": "A hummingbird guards a patch with just as many flowers as it needs; scientists cover half of them and leave the flowers outside open. What does it do?",
+  "guessed": [],
+  "could_be": [
+   "it makes its patch bigger to take in more flowers",
+   "it leaves for another meadow",
+   "it pulls at the cloth"
+  ],
+  "fits": {
+   "It guarded only the half that was left": "could be, unless it needs all the flowers it had, which the stem says it does",
+   "It took over more of the meadow": "could be, and it fits: it needs that many flowers and there are open ones outside",
+   "It left to find another meadow": "could be, unless the reader sees that open flowers lie just outside the patch",
+   "It stopped chasing other birds away": "no, because it needs the flowers more than before"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
  }
 }

@@ -1,72 +1,4 @@
 {
- "69987e3ba8": {
-  "retell": "A breadcrumb sponge is a crust with little openings; a biologist studies its shape and I say along which lines a cut would give mirror halves.",
-  "guessed": [
-   "That the crust spreads with no set shape",
-   "That the asker allows the answer 'none'"
-  ],
-  "could_be": [
-   "none at all",
-   "any line through the middle",
-   "one line from front to back",
-   "five lines, like a starfish"
-  ],
-  "fits": {
-   "Along no line, however it is cut": "could be, and best: a spreading crust has no set shape, and sponges are taught as the animals without symmetry",
-   "Along five lines through its centre": "no, because that is a starfish",
-   "Along any line through its centre": "could be for one who pictures a round patch, or a single little volcano",
-   "Along one line, down its middle": "no, because that is an animal with a head and a tail end"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b10"
- },
- "bba2060d7d": {
-  "retell": "A sea urchin called the sea potato lives buried in sand and always creeps with the same end first, passing sand back along itself, and I am asked how its body is laid out.",
-  "guessed": [
-   "What an ordinary urchin's layout is (round, five-part, no front); the stem does not say",
-   "That laid out means symmetry"
-  ],
-  "could_be": [
-   "It has a front and a back, with matching left and right sides",
-   "Five equal parts around a centre like other urchins",
-   "A long body in rings like a worm",
-   "Mouth at one end and gut to the other"
-  ],
-  "fits": {
-   "With no two parts matching at all": "no, because hardly any animal but a sponge is like that",
-   "In five matching parts round a centre": "could be from what I was taught of urchins, but such a body has no front end, and this one has",
-   "In two halves that mirror each other": "could be; an animal that always leads with one end has a front, a left and a right",
-   "In a long row of matching segments": "no, because that is a worm's or a centipede's body, not an urchin's"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b17"
- },
- "3aff876d7a": {
-  "retell": "Of four sea animals that sit fixed in one place and catch food from the current, one has a left side and a right side as a fish has; the others must be round or five-sided or have no shape.",
-  "guessed": [
-   "which four animals: the choices must tell"
-  ],
-  "could_be": [
-   "a barnacle",
-   "a lamp shell",
-   "a mussel",
-   "a sea squirt"
-  ],
-  "fits": {
-   "A breadcrumb sponge": "no, because a sponge has no set shape",
-   "A stalked sea lily": "no, because it is built in fives like its kin the starfish",
-   "A beadlet anemone": "no, because it is round, with many lines through the middle",
-   "An acorn barnacle": "could be: it is kin to crabs, inside its cone"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b23"
- },
  "56a101cc21": {
   "retell": "A harvestman, eight long legs, is taken for a spider but is only a cousin; its body shape shows it. How is its body built?",
   "guessed": [
@@ -104,6 +36,68 @@
   "needs": "",
   "batch": "r4_b03"
  },
+ "5c762c7bb4": {
+  "retell": "A sea star is rough and stiff but skin-covered all over and can bend its arms; dried, it keeps its shape. What holds it firm?",
+  "guessed": [],
+  "could_be": [
+   "Many small hard plates under the skin"
+  ],
+  "fits": {
+   "Fluid squeezed by its muscles": "no, because a dried one still keeps its shape",
+   "Chalky plates under its skin": "yes, stiff, bends a little, and stays when dried",
+   "A hard shell outside its skin": "no, because a living skin covers it all",
+   "One long bone in each arm": "no, because then the arm could not bend to fit the rock"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
+ },
+ "69987e3ba8": {
+  "retell": "A breadcrumb sponge is a crust with little openings; a biologist studies its shape and I say along which lines a cut would give mirror halves.",
+  "guessed": [
+   "That the crust spreads with no set shape",
+   "That the asker allows the answer 'none'"
+  ],
+  "could_be": [
+   "none at all",
+   "any line through the middle",
+   "one line from front to back",
+   "five lines, like a starfish"
+  ],
+  "fits": {
+   "Along no line, however it is cut": "could be, and best: a spreading crust has no set shape, and sponges are taught as the animals without symmetry",
+   "Along five lines through its center": "no, because that is a starfish",
+   "Along any line through its center": "could be for one who pictures a round patch, or a single little volcano",
+   "Along one line, down its middle": "no, because that is an animal with a head and a tail end"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b10"
+ },
+ "3aff876d7a": {
+  "retell": "Of four sea animals that sit fixed in one place and catch food from the current, one has a left side and a right side as a fish has; the others must be round or five-sided or have no shape.",
+  "guessed": [
+   "which four animals: the choices must tell"
+  ],
+  "could_be": [
+   "a barnacle",
+   "a lamp shell",
+   "a mussel",
+   "a sea squirt"
+  ],
+  "fits": {
+   "A breadcrumb sponge": "no, because a sponge has no set shape",
+   "A stalked sea lily": "no, because it is built in fives like its kin the starfish",
+   "A beadlet anemone": "no, because it is round, with many lines through the middle",
+   "An acorn barnacle": "could be: it is kin to crabs, inside its cone"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b23"
+ },
  "2e9f365280": {
   "retell": "A brittle star crawls with one arm ahead and the arms beside it rowing. Its arms are all alike. When it went off to one side the disc did not turn. How did it change direction?",
   "guessed": [],
@@ -121,21 +115,27 @@
   "needs": "",
   "batch": "r4_b06"
  },
- "5c762c7bb4": {
-  "retell": "A sea star is rough and stiff but skin-covered all over and can bend its arms; dried, it keeps its shape. What holds it firm?",
-  "guessed": [],
+ "bba2060d7d": {
+  "retell": "A sea urchin called the sea potato lives buried in sand and always creeps with the same end first, passing sand back along itself, and I am asked how its body is laid out.",
+  "guessed": [
+   "What an ordinary urchin's layout is (round, five-part, no front); the stem does not say",
+   "That laid out means symmetry"
+  ],
   "could_be": [
-   "Many small hard plates under the skin"
+   "It has a front and a back, with matching left and right sides",
+   "Five equal parts around a centre like other urchins",
+   "A long body in rings like a worm",
+   "Mouth at one end and gut to the other"
   ],
   "fits": {
-   "Fluid squeezed by its muscles": "no, because a dried one still keeps its shape",
-   "Chalky plates under its skin": "yes, stiff, bends a little, and stays when dried",
-   "A hard shell outside its skin": "no, because a living skin covers it all",
-   "One long bone in each arm": "no, because then the arm could not bend to fit the rock"
+   "With no two parts matching at all": "no, because hardly any animal but a sponge is like that",
+   "In five matching parts round a center": "could be from what I was taught of urchins, but such a body has no front end, and this one has",
+   "In two halves that mirror each other": "could be; an animal that always leads with one end has a front, a left and a right",
+   "In a long row of matching segments": "no, because that is a worm's or a centipede's body, not an urchin's"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "r4_b06"
+  "batch": "s1_b17"
  }
 }

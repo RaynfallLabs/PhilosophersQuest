@@ -18,45 +18,6 @@
   "needs": "",
   "batch": "s1_b19"
  },
- "15edea2788": {
-  "retell": "Whale shark spots are matched by a program written for bright dots on a dark ground that keep the same places year after year, by comparing triangles. What was it first for?",
-  "guessed": [],
-  "could_be": [
-   "matching stars in pictures of the night sky",
-   "matching city lights seen from space"
-  ],
-  "fits": {
-   "Recognise faces in photographs": "no, because faces are not bright dots on dark",
-   "Match fingerprints from crime scenes": "no, because fingerprints are lines, not dots",
-   "Follow aeroplanes on a radar screen": "no, because aeroplanes do not keep their places",
-   "Match patterns of stars in the sky": "could be, and it fits: bright dots on dark that keep their places for years"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b03"
- },
- "e91a2b9ecf": {
-  "retell": "Greenland sharks swim at 34 centimetres a second and even their bursts are slower than a seal; but fresh seals are in their stomachs; polar bears hunt the seals up on the ice. How might the shark catch one?",
-  "guessed": [
-   "that seals sleep in the water, perhaps to keep clear of bears"
-  ],
-  "could_be": [
-   "it creeps up on seals asleep in the water",
-   "it waits at a breathing hole",
-   "it takes seals that bears have hurt"
-  ],
-  "fits": {
-   "It follows a seal until the seal is worn out": "no, because it is far too slow to follow a seal",
-   "It eats the seals that polar bears leave": "no, because the team thought that they take living seals",
-   "It creeps up on seals while they sleep": "could be, and it fits: a slow hunter needs prey that does not flee",
-   "It warms its muscles for one quick dash": "no, because its fastest bursts are far slower than a seal"
-  },
-  "left_asking": "why would seals sleep in the water? The bears on the ice answer it",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b04"
- },
  "11cc34bff7": {
   "retell": "On islands where dogs are the only big hunters left, biologists played dog barks or harmless seal calls to raccoons feeding on the shore. The raccoons fed about two-thirds less in the dog weeks and never got used to it.",
   "guessed": [
@@ -112,26 +73,6 @@
   "needs": "",
   "batch": "r6_b04"
  },
- "a9661fb7c8": {
-  "retell": "To date a shark by radiocarbon the team needed a part made before birth and never renewed.",
-  "guessed": [
-   "which body part is never renewed (I have met the eye lens)"
-  ],
-  "could_be": [
-   "the middle of the eye lens",
-   "a tooth, if I do not know that sharks shed teeth"
-  ],
-  "fits": {
-   "The oil stored in its liver": "no, because oil is used up and made again",
-   "The front teeth of its jaw": "no, because sharks shed teeth and grow new ones, which I have to know",
-   "The core of its eye lens": "yes: the core is the oldest part of the lens and stays",
-   "The scales of its skin": "no, because skin and its scales are renewed, which I have to know"
-  },
-  "left_asking": "none; that sharks shed their teeth is common knowledge",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r6_b04"
- },
  "5eba31a298": {
   "retell": "Newt DNA in water fades within two weeks after the newts go; now it is found in a real pond.",
   "guessed": [],
@@ -172,5 +113,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r9_b01"
+ },
+ "15edea2788": {
+  "retell": "Whale shark spots are matched by a program written for bright dots on a dark ground that keep the same places year after year, by comparing triangles. What was it first for?",
+  "guessed": [],
+  "could_be": [
+   "matching stars in pictures of the night sky",
+   "matching city lights seen from space"
+  ],
+  "fits": {
+   "Recognize faces in photographs": "no, because faces are not bright dots on dark",
+   "Match fingerprints from crime scenes": "no, because fingerprints are lines, not dots",
+   "Follow airplanes on a radar screen": "no, because aeroplanes do not keep their places",
+   "Match patterns of stars in the sky": "could be, and it fits: bright dots on dark that keep their places for years"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
+ },
+ "ee979a88c6": {
+  "retell": "To date a shark by radiocarbon the team needed a part made before birth and never renewed.",
+  "guessed": [
+   "which body part is never renewed (I have met the eye lens)"
+  ],
+  "could_be": [
+   "the middle of the eye lens",
+   "a tooth, if I do not know that sharks shed teeth"
+  ],
+  "fits": {
+   "The oil stored in its liver": "no, because oil is used up and made again",
+   "The front teeth of its jaw": "no, because sharks shed teeth and grow new ones, which I have to know",
+   "The core of its eye lens": "yes: the core is the oldest part of the lens and stays",
+   "The scales of its skin": "no, because skin and its scales are renewed, which I have to know"
+  },
+  "left_asking": "none; that sharks shed their teeth is common knowledge",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
+ },
+ "1305aecdb0": {
+  "retell": "Greenland sharks swim at 34 centimetres a second and even their bursts are slower than a seal; but fresh seals are in their stomachs; polar bears hunt the seals up on the ice. How might the shark catch one?",
+  "guessed": [
+   "that seals sleep in the water, perhaps to keep clear of bears"
+  ],
+  "could_be": [
+   "it creeps up on seals asleep in the water",
+   "it waits at a breathing hole",
+   "it takes seals that bears have hurt"
+  ],
+  "fits": {
+   "It follows a seal until the seal is worn out": "no, because it is far too slow to follow a seal",
+   "It eats the seals that polar bears leave": "no, because the team thought that they take living seals",
+   "It creeps up on seals while they sleep": "could be, and it fits: a slow hunter needs prey that does not flee",
+   "It warms its muscles for one quick dash": "no, because its fastest bursts are far slower than a seal"
+  },
+  "left_asking": "why would seals sleep in the water? The bears on the ice answer it",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b04"
  }
 }

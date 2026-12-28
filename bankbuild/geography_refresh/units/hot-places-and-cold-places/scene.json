@@ -96,5 +96,29 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "838b7d1236": {
+  "retell": "A neighborhood of bright houses climbs a hill over Cape Town, a port on Africa's Atlantic coast. Which climate zone is Cape Town in?",
+  "guessed": [
+   "Cape Town's weather and how far it is from the equator: not a word of either",
+   "Which list of climate zones is meant",
+   "That it is at the southern end of the continent"
+  ],
+  "could_be": [
+   "The temperate zone",
+   "A Mediterranean climate",
+   "The tropical zone, since it is in Africa",
+   "Desert or dry"
+  ],
+  "fits": {
+   "the north temperate zone": "could be by the stem alone: Morocco is on Africa's Atlantic coast too",
+   "the south polar zone": "no, because Africa does not reach so far",
+   "the south temperate zone": "could be, if I know the city is at the southern end; the stem does not say",
+   "the tropical zone": "could be by the stem alone: most of Africa's Atlantic coast is tropical"
+  },
+  "left_asking": "Where in Africa is Cape Town, then?",
+  "verdict": "gap",
+  "needs": "Africa's Atlantic coast runs through three of the four zones, and the stem does not say how far south the city is. Say that Cape Town stands near the southern end of Africa, well south of the Tropic of Capricorn, with mild, rainy winters and warm, dry summers.",
+  "batch": "s2_b06"
  }
 }

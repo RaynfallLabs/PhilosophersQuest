@@ -92,55 +92,6 @@
    ]
   }
  },
- "25940a525c": {
-  "first": {
-   "question": "Gilbert White, the parson-naturalist of Selborne, had specimens of three look-alike 'willow-wrens' before him in 1768, the birds now called the chiffchaff, the willow warbler and the wood warbler. He declared them three distinct species, each of which 'constantly and invariably' used its own notes. Besides its song, what did he see that set the smallest, the chiffchaff, apart?",
-   "answer": "Black legs, where the others had flesh-coloured ones",
-   "choices": [
-    "Black legs, where the others had flesh-coloured ones",
-    "A bright yellow breast, where the others had dull ones",
-    "Long wingtips, where the others had short ones",
-    "White-tipped wings, where the others had plain ones"
-   ],
-   "context": "White wrote that 'the least has black legs, and the other two flesh-coloured ones', and that the largest and yellowest of the three had wing feathers tipped with white. Birders still tell a silent chiffchaff from a willow warbler by its dark legs and shorter wingtips; in song the chiffchaff repeats its own name, while the willow warbler's soft notes run down the scale."
-  },
-  "first_hash": "ebf31d0df5",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ebf31d0df5",
-    "was": {
-     "question": "Gilbert White, the parson-naturalist of Selborne, had specimens of three look-alike 'willow-wrens' before him in 1768, the birds now called the chiffchaff, the willow warbler and the wood warbler. He declared them three distinct species, each of which 'constantly and invariably' used its own notes. Besides its song, what did he see that set the smallest, the chiffchaff, apart?",
-     "answer": "Black legs, where the others had flesh-coloured ones",
-     "choices": [
-      "Black legs, where the others had flesh-coloured ones",
-      "A bright yellow breast, where the others had dull ones",
-      "Long wingtips, where the others had short ones",
-      "White-tipped wings, where the others had plain ones"
-     ],
-     "context": "White wrote that 'the least has black legs, and the other two flesh-coloured ones', and that the largest and yellowest of the three had wing feathers tipped with white. Birders still tell a silent chiffchaff from a willow warbler by its dark legs and shorter wingtips; in song the chiffchaff repeats its own name, while the willow warbler's soft notes run down the scale."
-    },
-    "why": "The colour of a bird's legs is an odd detail that nothing led to. The question now asks what told White that there were three kinds, small birds high in the trees; the legs move to the context. KEY CHANGED from 'Black legs, where the others had flesh-coloured ones'."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The colour of a bird's legs is an odd detail that nothing in the stem leads to; all four choices fit. A better question: tell that the three look so alike that people took them for one bird, and ask what first told White that they were three (their songs). If the legs are kept, say that their feathers were all but the same and that he had to look at the bare parts of the bird."
-  },
-  "check": {
-   "of": "6790b08d510d",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.gutenberg.org/files/1408/1408-h/1408-h.htm",
-    "https://en.wikipedia.org/wiki/Common_chiffchaff",
-    "https://grokipedia.com/page/Common_chiffchaff",
-    "https://grokipedia.com/page/Willow_warbler",
-    "https://grokipedia.com/page/Wood_warbler"
-   ]
-  }
- },
  "682c6eff39": {
   "first": {
    "question": "Africa's forest elephants are smaller than its savanna elephants, with rounder ears and straight tusks that point down, yet scientists long counted the two as one species. Nadin Rohland's team compared the two elephants' DNA. By the team's estimate, how long ago did their two lines split?",
@@ -235,130 +186,6 @@
    ]
   }
  },
- "07c166a293": {
-  "first": {
-   "question": "Kekaimalu, the first wholphin known to survive, was born at Sea Life Park in Hawaii in 1985 to a bottlenose dolphin, Punahele, who had shared a pool with a much bigger male of another kind. In size, colour and number of teeth Kekaimalu came out between her two parents. What was her father?",
-   "answer": "A false killer whale",
-   "choices": [
-    "A false killer whale",
-    "A killer whale",
-    "A short-finned pilot whale",
-    "A beluga whale"
-   ],
-   "context": "Her father was a false killer whale, which despite its name is a large member of the oceanic dolphin family, as are the killer whale and the pilot whales. Kekaimalu's 66 teeth fell between a bottlenose dolphin's 88 and a false killer whale's 44."
-  },
-  "first_hash": "5c72b47cf2",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5c72b47cf2",
-    "was": {
-     "question": "Kekaimalu, the first wholphin known to survive, was born at Sea Life Park in Hawaii in 1985 to a bottlenose dolphin, Punahele, who had shared a pool with a much bigger male of another kind. In size, colour and number of teeth Kekaimalu came out between her two parents. What was her father?",
-     "answer": "A false killer whale",
-     "choices": [
-      "A false killer whale",
-      "A killer whale",
-      "A short-finned pilot whale",
-      "A beluga whale"
-     ],
-     "context": "Her father was a false killer whale, which despite its name is a large member of the oceanic dolphin family, as are the killer whale and the pilot whales. Kekaimalu's 66 teeth fell between a bottlenose dolphin's 88 and a false killer whale's 44."
-    },
-    "why": "Three of the four fathers fitted. The father is now named and described, the rule about crosses is given, and the question asks why the cross worked. KEY CHANGED from 'A false killer whale'."
-   },
-   {
-    "round": "p6",
-    "from": "a8d67e9d9c",
-    "was": {
-     "question": "Kekaimalu was born at Sea Life Park in Hawaii in 1985, and nobody had planned it. Punahele, her mother, was a bottlenose dolphin. Her father, who shared the pool, was a false killer whale, a nearly black animal about five times as heavy as Punahele. People called Kekaimalu a wholphin. As a rule, two kinds of animal can have young together only if they are closely related. Kekaimalu lived for 39 years and had calves of her own. What is the likeliest reason that her parents could have a calf?",
-     "answer": "Both kinds belong to the dolphin family",
-     "choices": [
-      "Both kinds belong to the dolphin family",
-      "Any kind of whale can breed with a dolphin",
-      "Her father was himself half dolphin",
-      "Years in one pool had made the two alike"
-     ],
-     "context": "In spite of its name, the false killer whale is a large member of the oceanic dolphin family. It is called after its skull, which looks like a killer whale's. The two parents even had the same number of chromosomes, 44. Kekaimalu came out between them in size and in colour, and in teeth as well: she had 66, where a bottlenose dolphin has 88 and a false killer whale 44. She was the first wholphin known to survive."
-    },
-    "why": "39 rests on one Instagram post"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Give his marks: about 2,000 pounds or so against her mother's few hundred, nearly black all over, with 44 teeth to the bottlenose's 88. That puts out the white beluga, the black and white killer whale and the round-headed pilot whale; as told, three of the four fit."
-  },
-  "check": {
-   "of": "382d8d68509e",
-   "round": "k7",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Wholphin",
-    "https://grokipedia.com/page/Wholphin"
-   ]
-  }
- },
- "33434edf29": {
-  "first": {
-   "question": "The Caspian tiger once hunted in the reed beds and riverside forests from eastern Turkey to Central Asia, until it died out in the 20th century. Carlos Driscoll's team read DNA from the bones and tissue of 20 Caspian tigers kept in museums. Which living tiger turned out to carry almost the same DNA?",
-   "answer": "The Siberian tiger of the Russian Far East",
-   "choices": [
-    "The Siberian tiger of the Russian Far East",
-    "The Bengal tiger of India and Bangladesh",
-    "The Sumatran tiger of the island of Sumatra",
-    "The Malayan tiger of the Malay Peninsula"
-   ],
-   "context": "In the stretch of DNA the team read, most of the Caspian tigers differed from every living Siberian tiger by a single letter: their ancestors had spread west from eastern China along the Silk Road less than 10,000 years ago, not up from India. Siberian and Bengal tigers both belong to one species, Panthera tigris, though experts still debate how many subspecies to divide it into, and Kazakhstan has begun bringing Siberian tigers to the Caspian tiger's old country."
-  },
-  "first_hash": "c476e8bd21",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c476e8bd21",
-    "was": {
-     "question": "The Caspian tiger once hunted in the reed beds and riverside forests from eastern Turkey to Central Asia, until it died out in the 20th century. Carlos Driscoll's team read DNA from the bones and tissue of 20 Caspian tigers kept in museums. Which living tiger turned out to carry almost the same DNA?",
-     "answer": "The Siberian tiger of the Russian Far East",
-     "choices": [
-      "The Siberian tiger of the Russian Far East",
-      "The Bengal tiger of India and Bangladesh",
-      "The Sumatran tiger of the island of Sumatra",
-      "The Malayan tiger of the Malay Peninsula"
-     ],
-     "context": "In the stretch of DNA the team read, most of the Caspian tigers differed from every living Siberian tiger by a single letter: their ancestors had spread west from eastern China along the Silk Road less than 10,000 years ago, not up from India. Siberian and Bengal tigers both belong to one species, Panthera tigris, though experts still debate how many subspecies to divide it into, and Kazakhstan has begun bringing Siberian tigers to the Caspian tiger's old country."
-    },
-    "why": "The map pointed to India and nothing told of the northern link. The surprise is now told, with what DNA differences mean, and the question asks the reason. KEY CHANGED from 'The Siberian tiger of the Russian Far East'. A 2023 genome study that adds some Bengal ancestry is put into context and card."
-   },
-   {
-    "round": "p6",
-    "from": "33434edf29",
-    "was": {
-     "question": "The Caspian tiger hunted in reed beds and riverside forests from eastern Turkey to Central Asia, until it died out in the 20th century. On a map, the nearest wild tigers left were those of India, beyond high mountains. Carlos Driscoll's team read a stretch of DNA from 20 Caspian tigers kept in museums. The best match was not India's tigers but the Siberian tiger, which lives thousands of kilometres away at the Pacific end of Russia. Most of the Caspian tigers differed from it by a single letter. The longer two kinds of tiger live apart, the more letters of their DNA come to differ. Why, most likely, were these two so alike?",
-     "answer": "Both came from one group of tigers not long ago",
-     "choices": [
-      "Both came from one group of tigers not long ago",
-      "Both came from the tigers of India not long ago",
-      "Both had grown alike in the same cold winters",
-      "All tigers everywhere have nearly the same DNA"
-     ],
-     "context": "A single letter's difference means that the two had not been apart for long. Driscoll's team thinks that tigers from China spread west into Central Asia less than 10,000 years ago, along what later became the Silk Road, and that some then went on east across Siberia. A later study of whole genomes also pointed to the north-east as the place it came from, though it found that some Bengal tigers had bred with it as well. Kazakhstan has begun bringing Siberian tigers to the Caspian tiger's old country."
-    },
-    "why": "true of tigers, so it competes; north-east of what? which \"it\"?"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The places named point to India, the nearest on a map. Give the fact that settles it: the scientists think that tigers spread west across the northern edge of the deserts of Central Asia, by way of China and not over the Himalayas, and that hunters broke the chain only in the last few hundred years."
-  },
-  "check": {
-   "of": "51a0299a6708",
-   "round": "k7",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://link.springer.com/10.1038/s41559-023-02185-8",
-    "https://en.wikipedia.org/wiki/Caspian_tiger"
-   ]
-  }
- },
  "468fde4306": {
   "first": {
    "question": "Hunters in Canada's western Arctic have shot a few odd bears since 2006, with a polar bear's creamy white fur but a grizzly's long claws and brown patches. Jodie Pongracz's team tested the DNA of eight such hybrid bears from the region. What did the tests show about where the eight came from?",
@@ -419,6 +246,179 @@
     "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/67681",
     "https://en.wikipedia.org/wiki/Grizzly–polar_bear_hybrid",
     "https://polarbearsinternational.org/news-media/articles/hybridization-extremely-rare-between-grizzly-and-polar-bears-study-finds"
+   ]
+  }
+ },
+ "07c166a293": {
+  "first": {
+   "question": "Kekaimalu, the first wholphin known to survive, was born at Sea Life Park in Hawaii in 1985 to a bottlenose dolphin, Punahele, who had shared a pool with a much bigger male of another kind. In size, colour and number of teeth Kekaimalu came out between her two parents. What was her father?",
+   "answer": "A false killer whale",
+   "choices": [
+    "A false killer whale",
+    "A killer whale",
+    "A short-finned pilot whale",
+    "A beluga whale"
+   ],
+   "context": "Her father was a false killer whale, which despite its name is a large member of the oceanic dolphin family, as are the killer whale and the pilot whales. Kekaimalu's 66 teeth fell between a bottlenose dolphin's 88 and a false killer whale's 44."
+  },
+  "first_hash": "5c72b47cf2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5c72b47cf2",
+    "was": {
+     "question": "Kekaimalu, the first wholphin known to survive, was born at Sea Life Park in Hawaii in 1985 to a bottlenose dolphin, Punahele, who had shared a pool with a much bigger male of another kind. In size, colour and number of teeth Kekaimalu came out between her two parents. What was her father?",
+     "answer": "A false killer whale",
+     "choices": [
+      "A false killer whale",
+      "A killer whale",
+      "A short-finned pilot whale",
+      "A beluga whale"
+     ],
+     "context": "Her father was a false killer whale, which despite its name is a large member of the oceanic dolphin family, as are the killer whale and the pilot whales. Kekaimalu's 66 teeth fell between a bottlenose dolphin's 88 and a false killer whale's 44."
+    },
+    "why": "Three of the four fathers fitted. The father is now named and described, the rule about crosses is given, and the question asks why the cross worked. KEY CHANGED from 'A false killer whale'."
+   },
+   {
+    "round": "p6",
+    "from": "a8d67e9d9c",
+    "was": {
+     "question": "Kekaimalu was born at Sea Life Park in Hawaii in 1985, and nobody had planned it. Punahele, her mother, was a bottlenose dolphin. Her father, who shared the pool, was a false killer whale, a nearly black animal about five times as heavy as Punahele. People called Kekaimalu a wholphin. As a rule, two kinds of animal can have young together only if they are closely related. Kekaimalu lived for 39 years and had calves of her own. What is the likeliest reason that her parents could have a calf?",
+     "answer": "Both kinds belong to the dolphin family",
+     "choices": [
+      "Both kinds belong to the dolphin family",
+      "Any kind of whale can breed with a dolphin",
+      "Her father was himself half dolphin",
+      "Years in one pool had made the two alike"
+     ],
+     "context": "In spite of its name, the false killer whale is a large member of the oceanic dolphin family. It is called after its skull, which looks like a killer whale's. The two parents even had the same number of chromosomes, 44. Kekaimalu came out between them in size and in colour, and in teeth as well: she had 66, where a bottlenose dolphin has 88 and a false killer whale 44. She was the first wholphin known to survive."
+    },
+    "why": "39 rests on one Instagram post"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give his marks: about 2,000 pounds or so against her mother's few hundred, nearly black all over, with 44 teeth to the bottlenose's 88. That puts out the white beluga, the black and white killer whale and the round-headed pilot whale; as told, three of the four fit."
+  },
+  "check": {
+   "of": "248b28da492a",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wholphin",
+    "https://grokipedia.com/page/Wholphin"
+   ]
+  }
+ },
+ "eb57e8551b": {
+  "first": {
+   "question": "The Caspian tiger once hunted in the reed beds and riverside forests from eastern Turkey to Central Asia, until it died out in the 20th century. Carlos Driscoll's team read DNA from the bones and tissue of 20 Caspian tigers kept in museums. Which living tiger turned out to carry almost the same DNA?",
+   "answer": "The Siberian tiger of the Russian Far East",
+   "choices": [
+    "The Siberian tiger of the Russian Far East",
+    "The Bengal tiger of India and Bangladesh",
+    "The Sumatran tiger of the island of Sumatra",
+    "The Malayan tiger of the Malay Peninsula"
+   ],
+   "context": "In the stretch of DNA the team read, most of the Caspian tigers differed from every living Siberian tiger by a single letter: their ancestors had spread west from eastern China along the Silk Road less than 10,000 years ago, not up from India. Siberian and Bengal tigers both belong to one species, Panthera tigris, though experts still debate how many subspecies to divide it into, and Kazakhstan has begun bringing Siberian tigers to the Caspian tiger's old country."
+  },
+  "first_hash": "c476e8bd21",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c476e8bd21",
+    "was": {
+     "question": "The Caspian tiger once hunted in the reed beds and riverside forests from eastern Turkey to Central Asia, until it died out in the 20th century. Carlos Driscoll's team read DNA from the bones and tissue of 20 Caspian tigers kept in museums. Which living tiger turned out to carry almost the same DNA?",
+     "answer": "The Siberian tiger of the Russian Far East",
+     "choices": [
+      "The Siberian tiger of the Russian Far East",
+      "The Bengal tiger of India and Bangladesh",
+      "The Sumatran tiger of the island of Sumatra",
+      "The Malayan tiger of the Malay Peninsula"
+     ],
+     "context": "In the stretch of DNA the team read, most of the Caspian tigers differed from every living Siberian tiger by a single letter: their ancestors had spread west from eastern China along the Silk Road less than 10,000 years ago, not up from India. Siberian and Bengal tigers both belong to one species, Panthera tigris, though experts still debate how many subspecies to divide it into, and Kazakhstan has begun bringing Siberian tigers to the Caspian tiger's old country."
+    },
+    "why": "The map pointed to India and nothing told of the northern link. The surprise is now told, with what DNA differences mean, and the question asks the reason. KEY CHANGED from 'The Siberian tiger of the Russian Far East'. A 2023 genome study that adds some Bengal ancestry is put into context and card."
+   },
+   {
+    "round": "p6",
+    "from": "33434edf29",
+    "was": {
+     "question": "The Caspian tiger hunted in reed beds and riverside forests from eastern Turkey to Central Asia, until it died out in the 20th century. On a map, the nearest wild tigers left were those of India, beyond high mountains. Carlos Driscoll's team read a stretch of DNA from 20 Caspian tigers kept in museums. The best match was not India's tigers but the Siberian tiger, which lives thousands of kilometres away at the Pacific end of Russia. Most of the Caspian tigers differed from it by a single letter. The longer two kinds of tiger live apart, the more letters of their DNA come to differ. Why, most likely, were these two so alike?",
+     "answer": "Both came from one group of tigers not long ago",
+     "choices": [
+      "Both came from one group of tigers not long ago",
+      "Both came from the tigers of India not long ago",
+      "Both had grown alike in the same cold winters",
+      "All tigers everywhere have nearly the same DNA"
+     ],
+     "context": "A single letter's difference means that the two had not been apart for long. Driscoll's team thinks that tigers from China spread west into Central Asia less than 10,000 years ago, along what later became the Silk Road, and that some then went on east across Siberia. A later study of whole genomes also pointed to the north-east as the place it came from, though it found that some Bengal tigers had bred with it as well. Kazakhstan has begun bringing Siberian tigers to the Caspian tiger's old country."
+    },
+    "why": "true of tigers, so it competes; north-east of what? which \"it\"?"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The places named point to India, the nearest on a map. Give the fact that settles it: the scientists think that tigers spread west across the northern edge of the deserts of Central Asia, by way of China and not over the Himalayas, and that hunters broke the chain only in the last few hundred years."
+  },
+  "check": {
+   "of": "c9a3e8390adb",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://link.springer.com/10.1038/s41559-023-02185-8",
+    "https://en.wikipedia.org/wiki/Caspian_tiger"
+   ]
+  }
+ },
+ "25940a525c": {
+  "first": {
+   "question": "Gilbert White, the parson-naturalist of Selborne, had specimens of three look-alike 'willow-wrens' before him in 1768, the birds now called the chiffchaff, the willow warbler and the wood warbler. He declared them three distinct species, each of which 'constantly and invariably' used its own notes. Besides its song, what did he see that set the smallest, the chiffchaff, apart?",
+   "answer": "Black legs, where the others had flesh-coloured ones",
+   "choices": [
+    "Black legs, where the others had flesh-coloured ones",
+    "A bright yellow breast, where the others had dull ones",
+    "Long wingtips, where the others had short ones",
+    "White-tipped wings, where the others had plain ones"
+   ],
+   "context": "White wrote that 'the least has black legs, and the other two flesh-coloured ones', and that the largest and yellowest of the three had wing feathers tipped with white. Birders still tell a silent chiffchaff from a willow warbler by its dark legs and shorter wingtips; in song the chiffchaff repeats its own name, while the willow warbler's soft notes run down the scale."
+  },
+  "first_hash": "ebf31d0df5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ebf31d0df5",
+    "was": {
+     "question": "Gilbert White, the parson-naturalist of Selborne, had specimens of three look-alike 'willow-wrens' before him in 1768, the birds now called the chiffchaff, the willow warbler and the wood warbler. He declared them three distinct species, each of which 'constantly and invariably' used its own notes. Besides its song, what did he see that set the smallest, the chiffchaff, apart?",
+     "answer": "Black legs, where the others had flesh-coloured ones",
+     "choices": [
+      "Black legs, where the others had flesh-coloured ones",
+      "A bright yellow breast, where the others had dull ones",
+      "Long wingtips, where the others had short ones",
+      "White-tipped wings, where the others had plain ones"
+     ],
+     "context": "White wrote that 'the least has black legs, and the other two flesh-coloured ones', and that the largest and yellowest of the three had wing feathers tipped with white. Birders still tell a silent chiffchaff from a willow warbler by its dark legs and shorter wingtips; in song the chiffchaff repeats its own name, while the willow warbler's soft notes run down the scale."
+    },
+    "why": "The colour of a bird's legs is an odd detail that nothing led to. The question now asks what told White that there were three kinds, small birds high in the trees; the legs move to the context. KEY CHANGED from 'Black legs, where the others had flesh-coloured ones'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The colour of a bird's legs is an odd detail that nothing in the stem leads to; all four choices fit. A better question: tell that the three look so alike that people took them for one bird, and ask what first told White that they were three (their songs). If the legs are kept, say that their feathers were all but the same and that he had to look at the bare parts of the bird."
+  },
+  "check": {
+   "of": "8cb54a33f898",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/1408/1408-h/1408-h.htm",
+    "https://en.wikipedia.org/wiki/Common_chiffchaff",
+    "https://grokipedia.com/page/Common_chiffchaff",
+    "https://grokipedia.com/page/Willow_warbler",
+    "https://grokipedia.com/page/Wood_warbler"
    ]
   }
  }

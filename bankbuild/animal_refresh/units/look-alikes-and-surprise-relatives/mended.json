@@ -46,56 +46,6 @@
    ]
   }
  },
- "7513259a73": {
-  "first": {
-   "question": "The spotted hyena of the African savanna lives in clans of up to 80, led by females. Alone or in groups, hyenas chase a wildebeest or a zebra for several kilometres to run it down, and their front legs are longer than their hind legs. Which of these animals is the spotted hyena's closest living kin?",
-   "answer": "The meerkat",
-   "choices": [
-    "The meerkat",
-    "The gray wolf",
-    "The brown bear",
-    "The honey badger"
-   ],
-   "context": "Hyenas belong to the cat-like branch of the meat-eaters, with cats, civets and mongooses, and their nearest kin are the mongooses, the meerkat among them; their dog-like build arose on its own. The gray wolf, the brown bear and the honey badger all sit on the dog-like branch, and the binturong of Asia, nicknamed the bearcat, is a civet on the cat-like one."
-  },
-  "first_hash": "8e1342f4db",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "8e1342f4db",
-    "was": {
-     "question": "The spotted hyena of the African savanna lives in clans of up to 80, led by females. Alone or in groups, hyenas chase a wildebeest or a zebra for several kilometres to run it down, and their front legs are longer than their hind legs. Which of these animals is the spotted hyena's closest living kin?",
-     "answer": "The meerkat",
-     "choices": [
-      "The meerkat",
-      "The gray wolf",
-      "The brown bear",
-      "The honey badger"
-     ],
-     "context": "Hyenas belong to the cat-like branch of the meat-eaters, with cats, civets and mongooses, and their nearest kin are the mongooses, the meerkat among them; their dog-like build arose on its own. The gray wolf, the brown bear and the honey badger all sit on the dog-like branch, and the binturong of Asia, nicknamed the bearcat, is a civet on the cat-like one."
-    },
-    "why": "Every clue pointed to the wolf. The stem now says that the likeness misleads, what the two branches of meat-eaters hold, and which one the hyena is on."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Everything told points to the wolf, and nothing points to the meerkat. Say that the hyena only looks like a dog, that meat-eating mammals fall into a dog side (with bears, badgers and seals) and a cat side (with mongooses), and that the hyena's skull or genes put it on the cat side."
-  },
-  "check": {
-   "of": "c970ad9194f4",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "The mend turned the American 'gray wolf' of the old choice into the British 'grey wolf'; this one did not stand there before. Left for the spelling pass.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Hyena",
-    "https://grokipedia.com/page/Hyena",
-    "https://grokipedia.com/page/Spotted_hyena",
-    "https://en.wikipedia.org/wiki/Feeding_behavior_of_spotted_hyenas",
-    "https://www.pbs.org/wnet/nature/animal-guide-spotted-hyena/3297/"
-   ]
-  }
- },
  "3fc4546036": {
   "first": {
    "question": "The rock hyrax weighs about four kilograms, as much as a house cat, and lives in groups among the rocks of Africa and the Middle East. The soles of its feet carry soft pads kept moist with a sweat-like fluid, and it spends long spells basking in the sun. Studies of its DNA place it with which animals as its closest living kin?",
@@ -410,6 +360,56 @@
      "so the reptile probably kept its body warmer than the sea.",
      "teaches the key; no overclaim"
     ]
+   ]
+  }
+ },
+ "5fa1a9215e": {
+  "first": {
+   "question": "The spotted hyena of the African savanna lives in clans of up to 80, led by females. Alone or in groups, hyenas chase a wildebeest or a zebra for several kilometres to run it down, and their front legs are longer than their hind legs. Which of these animals is the spotted hyena's closest living kin?",
+   "answer": "The meerkat",
+   "choices": [
+    "The meerkat",
+    "The gray wolf",
+    "The brown bear",
+    "The honey badger"
+   ],
+   "context": "Hyenas belong to the cat-like branch of the meat-eaters, with cats, civets and mongooses, and their nearest kin are the mongooses, the meerkat among them; their dog-like build arose on its own. The gray wolf, the brown bear and the honey badger all sit on the dog-like branch, and the binturong of Asia, nicknamed the bearcat, is a civet on the cat-like one."
+  },
+  "first_hash": "8e1342f4db",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8e1342f4db",
+    "was": {
+     "question": "The spotted hyena of the African savanna lives in clans of up to 80, led by females. Alone or in groups, hyenas chase a wildebeest or a zebra for several kilometres to run it down, and their front legs are longer than their hind legs. Which of these animals is the spotted hyena's closest living kin?",
+     "answer": "The meerkat",
+     "choices": [
+      "The meerkat",
+      "The gray wolf",
+      "The brown bear",
+      "The honey badger"
+     ],
+     "context": "Hyenas belong to the cat-like branch of the meat-eaters, with cats, civets and mongooses, and their nearest kin are the mongooses, the meerkat among them; their dog-like build arose on its own. The gray wolf, the brown bear and the honey badger all sit on the dog-like branch, and the binturong of Asia, nicknamed the bearcat, is a civet on the cat-like one."
+    },
+    "why": "Every clue pointed to the wolf. The stem now says that the likeness misleads, what the two branches of meat-eaters hold, and which one the hyena is on."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Everything told points to the wolf, and nothing points to the meerkat. Say that the hyena only looks like a dog, that meat-eating mammals fall into a dog side (with bears, badgers and seals) and a cat side (with mongooses), and that the hyena's skull or genes put it on the cat side."
+  },
+  "check": {
+   "of": "8d475ebbf0a7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The mend turned the American 'gray wolf' of the old choice into the British 'grey wolf'; this one did not stand there before. Left for the spelling pass.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyena",
+    "https://grokipedia.com/page/Hyena",
+    "https://grokipedia.com/page/Spotted_hyena",
+    "https://en.wikipedia.org/wiki/Feeding_behavior_of_spotted_hyenas",
+    "https://www.pbs.org/wnet/nature/animal-guide-spotted-hyena/3297/"
    ]
   }
  }

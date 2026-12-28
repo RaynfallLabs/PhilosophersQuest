@@ -1,50 +1,4 @@
 {
- "015cac6380": {
-  "first": {
-   "question": "Tony Pitcher's team covered the eyes of five saithe, fish of the cod family, and set each one among 25 sighted saithe swimming round a ring-shaped tank. The blinded fish joined the school, kept their places in it and followed their neighbours' movements. Five more blinded saithe, whose lateral lines had been cut just behind the gill covers, could not school. What had the first blinded fish been sensing?",
-   "answer": "The water pushed aside by their neighbours",
-   "choices": [
-    "The water pushed aside by their neighbours",
-    "The touch of their neighbours' bodies",
-    "The scent given off by their neighbours",
-    "The weak electricity of their neighbours"
-   ],
-   "context": "The lateral line, a row of pores along each side over sensors whose hairs stand in a jelly cap that bends as the water moves, let the blinded fish feel each neighbour's push through the water. The fish whose lateral lines were cut still had their skin and their noses, yet could not school, so neither touch nor smell was enough; like most bony fish, saithe have no electric sense. In the wild, a school steers by sight as well."
-  },
-  "first_hash": "eadbef6796",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "eadbef6796",
-    "was": {
-     "question": "Tony Pitcher's team covered the eyes of five saithe, fish of the cod family, and set each one among 25 sighted saithe swimming round a ring-shaped tank. The blinded fish joined the school, kept their places in it and followed their neighbours' movements. Five more blinded saithe, whose lateral lines had been cut just behind the gill covers, could not school. What had the first blinded fish been sensing?",
-     "answer": "The water pushed aside by their neighbours",
-     "choices": [
-      "The water pushed aside by their neighbours",
-      "The touch of their neighbours' bodies",
-      "The scent given off by their neighbours",
-      "The weak electricity of their neighbours"
-     ],
-     "context": "The lateral line, a row of pores along each side over sensors whose hairs stand in a jelly cap that bends as the water moves, let the blinded fish feel each neighbour's push through the water. The fish whose lateral lines were cut still had their skin and their noses, yet could not school, so neither touch nor smell was enough; like most bony fish, saithe have no electric sense. In the wild, a school steers by sight as well."
-    },
-    "why": "Said what a lateral line is and that schooling fish mostly do not touch, which shuts out touch; the electricity choice, which nothing in the stem ruled out, is replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The lateral line is used as if known, and touch or electricity fits without it. Say that it is a row of tiny hair-tipped sense organs in the skin along each side of a fish, and that the fish in the school did not touch one another."
-  },
-  "check": {
-   "of": "3f932c5a8772",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://ui.adsabs.harvard.edu/abs/1976Sci...194..963P/abstract",
-    "https://en.wikipedia.org/wiki/Shoaling_and_schooling"
-   ]
-  }
- },
  "03be4e2c41": {
   "first": {
    "question": "Gen Del Raye's team read satellite tags carried by great white sharks swimming between California and Hawaii. Now and then a shark stopped beating its tail and sank slowly, gliding down. As each crossing went on, the sharks sank faster and faster in these glides, while sharks that stayed near the coast did not. What did the faster sinking show?",
@@ -180,6 +134,52 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Four-eyed_fish",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5998667"
+   ]
+  }
+ },
+ "015cac6380": {
+  "first": {
+   "question": "Tony Pitcher's team covered the eyes of five saithe, fish of the cod family, and set each one among 25 sighted saithe swimming round a ring-shaped tank. The blinded fish joined the school, kept their places in it and followed their neighbours' movements. Five more blinded saithe, whose lateral lines had been cut just behind the gill covers, could not school. What had the first blinded fish been sensing?",
+   "answer": "The water pushed aside by their neighbours",
+   "choices": [
+    "The water pushed aside by their neighbours",
+    "The touch of their neighbours' bodies",
+    "The scent given off by their neighbours",
+    "The weak electricity of their neighbours"
+   ],
+   "context": "The lateral line, a row of pores along each side over sensors whose hairs stand in a jelly cap that bends as the water moves, let the blinded fish feel each neighbour's push through the water. The fish whose lateral lines were cut still had their skin and their noses, yet could not school, so neither touch nor smell was enough; like most bony fish, saithe have no electric sense. In the wild, a school steers by sight as well."
+  },
+  "first_hash": "eadbef6796",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "eadbef6796",
+    "was": {
+     "question": "Tony Pitcher's team covered the eyes of five saithe, fish of the cod family, and set each one among 25 sighted saithe swimming round a ring-shaped tank. The blinded fish joined the school, kept their places in it and followed their neighbours' movements. Five more blinded saithe, whose lateral lines had been cut just behind the gill covers, could not school. What had the first blinded fish been sensing?",
+     "answer": "The water pushed aside by their neighbours",
+     "choices": [
+      "The water pushed aside by their neighbours",
+      "The touch of their neighbours' bodies",
+      "The scent given off by their neighbours",
+      "The weak electricity of their neighbours"
+     ],
+     "context": "The lateral line, a row of pores along each side over sensors whose hairs stand in a jelly cap that bends as the water moves, let the blinded fish feel each neighbour's push through the water. The fish whose lateral lines were cut still had their skin and their noses, yet could not school, so neither touch nor smell was enough; like most bony fish, saithe have no electric sense. In the wild, a school steers by sight as well."
+    },
+    "why": "Said what a lateral line is and that schooling fish mostly do not touch, which shuts out touch; the electricity choice, which nothing in the stem ruled out, is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The lateral line is used as if known, and touch or electricity fits without it. Say that it is a row of tiny hair-tipped sense organs in the skin along each side of a fish, and that the fish in the school did not touch one another."
+  },
+  "check": {
+   "of": "ea2d382b6389",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ui.adsabs.harvard.edu/abs/1976Sci...194..963P/abstract",
+    "https://en.wikipedia.org/wiki/Shoaling_and_schooling"
    ]
   }
  }

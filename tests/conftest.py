@@ -57,6 +57,17 @@ def pytest_collection_modifyitems(config, items):
         items[:] = keep
 
 
+@pytest.fixture(autouse=True)
+def _fresh_turn():
+    """Each test starts with the defaults of senses.TURN, the game's one record of this turn. A test that played a
+    turn of rest left `rested` on for whichever test its worker ran next, and Old Nickel, who darts in on a hero at
+    rest, then failed WB-C05 now and then (2026-12-28)."""
+    senses = sys.modules.get('senses')
+    if senses is not None:
+        vars(senses.TURN).clear()          # back to the class's own defaults
+    yield
+
+
 @pytest.fixture(autouse=True, scope='session')
 def _isolate_dev_save_dir():
     try:

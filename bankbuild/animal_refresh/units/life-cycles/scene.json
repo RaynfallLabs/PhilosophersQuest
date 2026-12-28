@@ -1,27 +1,4 @@
 {
- "fc7798aaf2": {
-  "retell": "A spotted Dalmatian has puppies; I am asked what their coats are like at birth.",
-  "guessed": [
-   "Nothing much"
-  ],
-  "could_be": [
-   "plain white",
-   "spotted like the mother",
-   "all black",
-   "faint grey spots",
-   "bare skin"
-  ],
-  "fits": {
-   "A white coat with brown spots": "no, because the mother's spots are black",
-   "A plain grey coat with no spots": "no, because nothing in a white and black dog leads to grey",
-   "A plain white coat with no spots": "could be: the well-known fact about Dalmatians",
-   "A white coat with black spots": "could be, unless I know that the spots come later: that is the knowledge tested"
-  },
-  "left_asking": "none: the spots come later",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b01"
- },
  "aa100d1ea1": {
   "retell": "A horse is old at thirty. I must pick an animal that can live past a hundred.",
   "guessed": [
@@ -88,28 +65,6 @@
   "needs": "",
   "batch": "s1_b12"
  },
- "bd8efaec68": {
-  "retell": "A green-eyed tabby has kittens, their eyes open after a week or two, and I am asked what colour most kittens' eyes are then.",
-  "guessed": [
-   "That the colour can be other than the mother's and can change later"
-  ],
-  "could_be": [
-   "Blue",
-   "Green like the mother's",
-   "Brown",
-   "Grey"
-  ],
-  "fits": {
-   "Green": "could be, if kittens took their mother's colour at once; common knowledge says not",
-   "Orange": "no, because that comes later if at all",
-   "Blue": "could be; most people who have seen kittens know it",
-   "Yellow": "no, because that comes later if at all"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b17"
- },
  "d75525b07a": {
   "retell": "Robin eggs hatch in a nest in spring. What are the new chicks like?",
   "guessed": [
@@ -155,5 +110,50 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b21"
+ },
+ "fc7798aaf2": {
+  "retell": "A spotted Dalmatian has puppies; I am asked what their coats are like at birth.",
+  "guessed": [
+   "Nothing much"
+  ],
+  "could_be": [
+   "plain white",
+   "spotted like the mother",
+   "all black",
+   "faint grey spots",
+   "bare skin"
+  ],
+  "fits": {
+   "A white coat with brown spots": "no, because the mother's spots are black",
+   "A plain gray coat with no spots": "no, because nothing in a white and black dog leads to grey",
+   "A plain white coat with no spots": "could be: the well-known fact about Dalmatians",
+   "A white coat with black spots": "could be, unless I know that the spots come later: that is the knowledge tested"
+  },
+  "left_asking": "none: the spots come later",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b01"
+ },
+ "1bd9a1ec67": {
+  "retell": "A green-eyed tabby has kittens, their eyes open after a week or two, and I am asked what colour most kittens' eyes are then.",
+  "guessed": [
+   "That the colour can be other than the mother's and can change later"
+  ],
+  "could_be": [
+   "Blue",
+   "Green like the mother's",
+   "Brown",
+   "Grey"
+  ],
+  "fits": {
+   "Green": "could be, if kittens took their mother's colour at once; common knowledge says not",
+   "Orange": "no, because that comes later if at all",
+   "Blue": "could be; most people who have seen kittens know it",
+   "Yellow": "no, because that comes later if at all"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b17"
  }
 }

@@ -48,98 +48,6 @@
    "note": "Night flight holds: radio-tracked robins at the Courish Spit on the Baltic left after dusk, and the papers call the robin a nocturnal migrant (read in search extracts). A tracked loggerhead crossed the other way, from Mexico to Japan, and young ones hatched in Japan reach Mexico."
   }
  },
- "2a4b70ff69": {
-  "first": {
-   "question": "A star-nosed mole hunts for worms and insect larvae in the dark, waterlogged tunnels of a marsh, its eyes too tiny to help. Around its nostrils sit 22 fleshy pink rays, in constant motion as it explores. What do the rays do?",
-   "answer": "They feel for prey by touch",
-   "choices": [
-    "They feel for prey by touch",
-    "They pick up the smell of prey",
-    "They taste the mud for prey",
-    "They sense the warmth of prey"
-   ],
-   "context": "The star is a touch organ, among the most sensitive known: its 22 rays carry about 25,000 tiny touch domes, wired to the mole's brain by some 100,000 nerve fibres. The mole smells with the nostrils in the middle of the star, even underwater, by blowing out bubbles and sniffing them back in."
-  },
-  "first_hash": "21aaa776e4",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "21aaa776e4",
-    "was": {
-     "question": "A star-nosed mole hunts for worms and insect larvae in the dark, waterlogged tunnels of a marsh, its eyes too tiny to help. Around its nostrils sit 22 fleshy pink rays, in constant motion as it explores. What do the rays do?",
-     "answer": "They feel for prey by touch",
-     "choices": [
-      "They feel for prey by touch",
-      "They pick up the smell of prey",
-      "They taste the mud for prey",
-      "They sense the warmth of prey"
-     ],
-     "context": "The star is a touch organ, among the most sensitive known: its 22 rays carry about 25,000 tiny touch domes, wired to the mole's brain by some 100,000 nerve fibres. The mole smells with the nostrils in the middle of the star, even underwater, by blowing out bubbles and sniffing them back in."
-    },
-    "why": "The rays sit round the nostrils, so smell fitted as well: the stem now tells how the mole taps them on the mud and that their bumps answer to pressing."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "One line on what the rays do as it goes: 'It taps the star against the mud a dozen times a second, and each ray is covered in thousands of tiny bumps.' They sit round the nostrils, so smell fits the stem just as well."
-  },
-  "check": {
-   "of": "dee6b4a25733",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Star-nosed_mole",
-    "https://as.vanderbilt.edu/catanialab/?p=106"
-   ]
-  }
- },
- "0257f1d8d3": {
-  "first": {
-   "question": "An African elephant at a waterhole leans forward up onto its toes and lifts one foot into the air. What is it doing?",
-   "answer": "Feeling far-off rumbles in the ground",
-   "choices": [
-    "Feeling far-off rumbles in the ground",
-    "Standing tall to look far over the grass",
-    "Resting one leg after a long walk",
-    "Cooling the sole of its foot"
-   ],
-   "context": "Elephants' rumbles and footsteps travel through the ground as well as the air, carrying for kilometres, and an elephant picks them up with sensors in the pads of its feet and the tip of its trunk. Herds that felt other elephants' alarm calls played through the ground froze and bunched together."
-  },
-  "first_hash": "d483ba32a7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "d483ba32a7",
-    "was": {
-     "question": "An African elephant at a waterhole leans forward up onto its toes and lifts one foot into the air. What is it doing?",
-     "answer": "Feeling far-off rumbles in the ground",
-     "choices": [
-      "Feeling far-off rumbles in the ground",
-      "Standing tall to look far over the grass",
-      "Resting one leg after a long walk",
-      "Cooling the sole of its foot"
-     ],
-     "context": "Elephants' rumbles and footsteps travel through the ground as well as the air, carrying for kilometres, and an elephant picks them up with sensors in the pads of its feet and the tip of its trunk. Herds that felt other elephants' alarm calls played through the ground froze and bunched together."
-    },
-    "why": "As told, one elephant was resting a leg: the stem now shows a whole herd stopping as if to listen, with its ears flat, so the feet must be doing the work."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "As told, it is resting a leg after a walk. Say what is odd about the moment: 'It has stopped drinking and stands stock-still, and so do the others of its herd, though there is nothing in sight and nothing that a person can hear. Some time later another herd comes in from far away.' Then the foot's task can be reasoned out."
-  },
-  "check": {
-   "of": "7aba3b17f8cc",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds",
-    "https://grokipedia.com/page/Seismic_communication"
-   ]
-  }
- },
  "7daa2d3405": {
   "first": {
    "question": "An elephantnose fish hunts worms and insect larvae at night in a muddy African river, where the water is too murky to see far. How does it sense the riverbed around it?",
@@ -198,6 +106,98 @@
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Peters%27s_elephantnose_fish"
+   ]
+  }
+ },
+ "2a4b70ff69": {
+  "first": {
+   "question": "A star-nosed mole hunts for worms and insect larvae in the dark, waterlogged tunnels of a marsh, its eyes too tiny to help. Around its nostrils sit 22 fleshy pink rays, in constant motion as it explores. What do the rays do?",
+   "answer": "They feel for prey by touch",
+   "choices": [
+    "They feel for prey by touch",
+    "They pick up the smell of prey",
+    "They taste the mud for prey",
+    "They sense the warmth of prey"
+   ],
+   "context": "The star is a touch organ, among the most sensitive known: its 22 rays carry about 25,000 tiny touch domes, wired to the mole's brain by some 100,000 nerve fibres. The mole smells with the nostrils in the middle of the star, even underwater, by blowing out bubbles and sniffing them back in."
+  },
+  "first_hash": "21aaa776e4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "21aaa776e4",
+    "was": {
+     "question": "A star-nosed mole hunts for worms and insect larvae in the dark, waterlogged tunnels of a marsh, its eyes too tiny to help. Around its nostrils sit 22 fleshy pink rays, in constant motion as it explores. What do the rays do?",
+     "answer": "They feel for prey by touch",
+     "choices": [
+      "They feel for prey by touch",
+      "They pick up the smell of prey",
+      "They taste the mud for prey",
+      "They sense the warmth of prey"
+     ],
+     "context": "The star is a touch organ, among the most sensitive known: its 22 rays carry about 25,000 tiny touch domes, wired to the mole's brain by some 100,000 nerve fibres. The mole smells with the nostrils in the middle of the star, even underwater, by blowing out bubbles and sniffing them back in."
+    },
+    "why": "The rays sit round the nostrils, so smell fitted as well: the stem now tells how the mole taps them on the mud and that their bumps answer to pressing."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One line on what the rays do as it goes: 'It taps the star against the mud a dozen times a second, and each ray is covered in thousands of tiny bumps.' They sit round the nostrils, so smell fits the stem just as well."
+  },
+  "check": {
+   "of": "546e27623820",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Star-nosed_mole",
+    "https://as.vanderbilt.edu/catanialab/?p=106"
+   ]
+  }
+ },
+ "0257f1d8d3": {
+  "first": {
+   "question": "An African elephant at a waterhole leans forward up onto its toes and lifts one foot into the air. What is it doing?",
+   "answer": "Feeling far-off rumbles in the ground",
+   "choices": [
+    "Feeling far-off rumbles in the ground",
+    "Standing tall to look far over the grass",
+    "Resting one leg after a long walk",
+    "Cooling the sole of its foot"
+   ],
+   "context": "Elephants' rumbles and footsteps travel through the ground as well as the air, carrying for kilometres, and an elephant picks them up with sensors in the pads of its feet and the tip of its trunk. Herds that felt other elephants' alarm calls played through the ground froze and bunched together."
+  },
+  "first_hash": "d483ba32a7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d483ba32a7",
+    "was": {
+     "question": "An African elephant at a waterhole leans forward up onto its toes and lifts one foot into the air. What is it doing?",
+     "answer": "Feeling far-off rumbles in the ground",
+     "choices": [
+      "Feeling far-off rumbles in the ground",
+      "Standing tall to look far over the grass",
+      "Resting one leg after a long walk",
+      "Cooling the sole of its foot"
+     ],
+     "context": "Elephants' rumbles and footsteps travel through the ground as well as the air, carrying for kilometres, and an elephant picks them up with sensors in the pads of its feet and the tip of its trunk. Herds that felt other elephants' alarm calls played through the ground froze and bunched together."
+    },
+    "why": "As told, one elephant was resting a leg: the stem now shows a whole herd stopping as if to listen, with its ears flat, so the feet must be doing the work."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "As told, it is resting a leg after a walk. Say what is odd about the moment: 'It has stopped drinking and stands stock-still, and so do the others of its herd, though there is nothing in sight and nothing that a person can hear. Some time later another herd comes in from far away.' Then the foot's task can be reasoned out."
+  },
+  "check": {
+   "of": "14e2e9f24194",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds",
+    "https://grokipedia.com/page/Seismic_communication"
    ]
   }
  }

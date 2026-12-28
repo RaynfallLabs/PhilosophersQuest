@@ -1,50 +1,4 @@
 {
- "d958837a07": {
-  "first": {
-   "question": "A young common cuckoo hatches in a reed warbler's nest in England, and the warblers raise it as their own. Late in the summer it flies thousands of kilometres to the rainforests of Africa, where it has never been. How does it know where to fly?",
-   "answer": "It is born knowing the way",
-   "choices": [
-    "It is born knowing the way",
-    "Its foster parents taught it",
-    "It trails the warblers south",
-    "It flies with older cuckoos"
-   ],
-   "context": "A young cuckoo never meets its parents and makes its first journey alone, steered by a sense of direction it is born with. Reed warblers fly to Africa for the winter too, but the young cuckoo neither learns the way from them nor follows them; it finds its own way to a place it has never seen."
-  },
-  "first_hash": "c087f0e8af",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c087f0e8af",
-    "was": {
-     "question": "A young common cuckoo hatches in a reed warbler's nest in England, and the warblers raise it as their own. Late in the summer it flies thousands of kilometres to the rainforests of Africa, where it has never been. How does it know where to fly?",
-     "answer": "It is born knowing the way",
-     "choices": [
-      "It is born knowing the way",
-      "Its foster parents taught it",
-      "It trails the warblers south",
-      "It flies with older cuckoos"
-     ],
-     "context": "A young cuckoo never meets its parents and makes its first journey alone, steered by a sense of direction it is born with. Reed warblers fly to Africa for the winter too, but the young cuckoo neither learns the way from them nor follows them; it finds its own way to a place it has never seen."
-    },
-    "why": "Following the warblers or older cuckoos fitted all that was said; the stem now says that it flies alone, at night, and reaches the same forests as its kind."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Reed warblers winter in Africa too, so following them, or the old cuckoos, fits all that is said. Say that the grown cuckoos left weeks before, and that the young one sets out by itself, at night, on a road that its foster parents do not take."
-  },
-  "check": {
-   "of": "9641270158f1",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5179092/",
-    "https://www.nature.com/articles/s41598-020-64230-x"
-   ]
-  }
- },
  "d37395c00b": {
   "first": {
    "question": "Young sea lions splash in the shallow surf at the edge of a beach in Argentina. The young orcas there spend years learning, from the grown-ups of their pod, how to catch them. What do the orcas learn to do?",
@@ -135,6 +89,52 @@
    "sources": [
     "https://elephantvoices.org/elephant-ethogram/ethogram-table/behavior?id=68",
     "https://news.yahoo.com/baby-elephant-struggles-drink-water-170002954.html"
+   ]
+  }
+ },
+ "4c650b4147": {
+  "first": {
+   "question": "A young common cuckoo hatches in a reed warbler's nest in England, and the warblers raise it as their own. Late in the summer it flies thousands of kilometres to the rainforests of Africa, where it has never been. How does it know where to fly?",
+   "answer": "It is born knowing the way",
+   "choices": [
+    "It is born knowing the way",
+    "Its foster parents taught it",
+    "It trails the warblers south",
+    "It flies with older cuckoos"
+   ],
+   "context": "A young cuckoo never meets its parents and makes its first journey alone, steered by a sense of direction it is born with. Reed warblers fly to Africa for the winter too, but the young cuckoo neither learns the way from them nor follows them; it finds its own way to a place it has never seen."
+  },
+  "first_hash": "c087f0e8af",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c087f0e8af",
+    "was": {
+     "question": "A young common cuckoo hatches in a reed warbler's nest in England, and the warblers raise it as their own. Late in the summer it flies thousands of kilometres to the rainforests of Africa, where it has never been. How does it know where to fly?",
+     "answer": "It is born knowing the way",
+     "choices": [
+      "It is born knowing the way",
+      "Its foster parents taught it",
+      "It trails the warblers south",
+      "It flies with older cuckoos"
+     ],
+     "context": "A young cuckoo never meets its parents and makes its first journey alone, steered by a sense of direction it is born with. Reed warblers fly to Africa for the winter too, but the young cuckoo neither learns the way from them nor follows them; it finds its own way to a place it has never seen."
+    },
+    "why": "Following the warblers or older cuckoos fitted all that was said; the stem now says that it flies alone, at night, and reaches the same forests as its kind."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Reed warblers winter in Africa too, so following them, or the old cuckoos, fits all that is said. Say that the grown cuckoos left weeks before, and that the young one sets out by itself, at night, on a road that its foster parents do not take."
+  },
+  "check": {
+   "of": "2f6d5c5813af",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5179092/",
+    "https://www.nature.com/articles/s41598-020-64230-x"
    ]
   }
  }

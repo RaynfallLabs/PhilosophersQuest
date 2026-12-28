@@ -1,49 +1,4 @@
 {
- "0f32bc158e": {
-  "first": {
-   "question": "A sea squirt begins life as a tadpole-shaped larva with every feature that marks a chordate. After a few days of swimming it fixes itself by the head to a rock and changes shape. Which chordate feature does the grown sea squirt keep?",
-   "answer": "Slits in the wall of its throat",
-   "choices": [
-    "Slits in the wall of its throat",
-    "A stiff rod running along its back",
-    "A hollow nerve cord along its back",
-    "A tail that runs on past its anus"
-   ],
-   "context": "As it changes shape, the larva loses its tail, its notochord (the stiff rod) and its nerve cord, keeping only a small nerve centre, so the old saying that a sea squirt eats its own brain goes too far. Only the slits in its throat stay with it for life."
-  },
-  "first_hash": "2c3298b55b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2c3298b55b",
-    "was": {
-     "question": "A sea squirt begins life as a tadpole-shaped larva with every feature that marks a chordate. After a few days of swimming it fixes itself by the head to a rock and changes shape. Which chordate feature does the grown sea squirt keep?",
-     "answer": "Slits in the wall of its throat",
-     "choices": [
-      "Slits in the wall of its throat",
-      "A stiff rod running along its back",
-      "A hollow nerve cord along its back",
-      "A tail that runs on past its anus"
-     ],
-     "context": "As it changes shape, the larva loses its tail, its notochord (the stiff rod) and its nerve cord, keeping only a small nerve centre, so the old saying that a sea squirt eats its own brain goes too far. Only the slits in its throat stay with it for life."
-    },
-    "why": "The stem never said what the four marks are or how the grown animal lives; both are told, so a student can work out which mark is still of use. 'Most kinds' because a few have tailless young."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say how the grown one lives: a soft bag fixed to a rock that never moves again, draws seawater in and strains its food out of it. Then a student can work out which feature is still of use."
-  },
-  "check": {
-   "of": "b50392309269",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Ascidiacea"
-   ]
-  }
- },
  "ea94b56862": {
   "first": {
    "question": "A lancelet, a finger-length animal that swims like a little fish, keeps a notochord, a nerve cord, throat slits and a tail all its life. Frédéric Delsuc's team compared 146 genes from many kinds of animal to find which animals without a backbone are the closest living kin of the vertebrates. Which did the genes point to?",
@@ -86,52 +41,6 @@
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Olfactores"
-   ]
-  }
- },
- "d44854e1ae": {
-  "first": {
-   "question": "Vincent Zintzen's team lowered baited cameras to the sea floor off northern New Zealand, as deep as 1,200 metres. Sharks and big bony fish lunged at the hagfish feeding there, biting them or trying to suck them in. In under half a second each hagfish shot out slime, and every attacker let go. How did the slime make them let go?",
-   "answer": "It clogged their mouths and gills, choking them",
-   "choices": [
-    "It clogged their mouths and gills, choking them",
-    "It glued their jaws shut, so they could not bite",
-    "It stung them with a poison carried in the mucus",
-    "It used up the oxygen in the water around them"
-   ],
-   "context": "The films showed each attacker gagging and heaving its gill arches as it spat the hagfish out, while the hagfish swam off unhurt and often went on feeding. The slime swells in seawater up to 10,000 times over, strung with fine threads, and a hagfish can tie itself in a knot and slide the knot along its body to wipe the slime off."
-  },
-  "first_hash": "0f3ddaa789",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "0f3ddaa789",
-    "was": {
-     "question": "Vincent Zintzen's team lowered baited cameras to the sea floor off northern New Zealand, as deep as 1,200 metres. Sharks and big bony fish lunged at the hagfish feeding there, biting them or trying to suck them in. In under half a second each hagfish shot out slime, and every attacker let go. How did the slime make them let go?",
-     "answer": "It clogged their mouths and gills, choking them",
-     "choices": [
-      "It clogged their mouths and gills, choking them",
-      "It glued their jaws shut, so they could not bite",
-      "It stung them with a poison carried in the mucus",
-      "It used up the oxygen in the water around them"
-     ],
-     "context": "The films showed each attacker gagging and heaving its gill arches as it spat the hagfish out, while the hagfish swam off unhurt and often went on feeding. The slime swells in seawater up to 10,000 times over, strung with fine threads, and a hagfish can tie itself in a knot and slide the knot along its body to wipe the slime off."
-    },
-    "why": "Poison and glue fitted as well as choking; the stem now says that the slime is nearly all seawater, not sticky and with no sign of poison, and how a fish breathes."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "A poison in the slime would make them let go too. Say that it was no poison: 'The slime is harmless to touch, and the attackers swam off unhurt, shaking their heads.' A reminder that a shark and a fish must keep water flowing in at the mouth to breathe would give the reason."
-  },
-  "check": {
-   "of": "b7360496e3f6",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.vliz.be/imisdocs/publications/ocrd/227727.pdf",
-    "https://nhm.ac.uk/discover/how-much-slime-can-a-hagfish-make.html"
    ]
   }
  },
@@ -350,6 +259,97 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Evolution_of_mammalian_auditory_ossicles",
     "https://en.wikipedia.org/wiki/Cynodontia"
+   ]
+  }
+ },
+ "0f32bc158e": {
+  "first": {
+   "question": "A sea squirt begins life as a tadpole-shaped larva with every feature that marks a chordate. After a few days of swimming it fixes itself by the head to a rock and changes shape. Which chordate feature does the grown sea squirt keep?",
+   "answer": "Slits in the wall of its throat",
+   "choices": [
+    "Slits in the wall of its throat",
+    "A stiff rod running along its back",
+    "A hollow nerve cord along its back",
+    "A tail that runs on past its anus"
+   ],
+   "context": "As it changes shape, the larva loses its tail, its notochord (the stiff rod) and its nerve cord, keeping only a small nerve centre, so the old saying that a sea squirt eats its own brain goes too far. Only the slits in its throat stay with it for life."
+  },
+  "first_hash": "2c3298b55b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2c3298b55b",
+    "was": {
+     "question": "A sea squirt begins life as a tadpole-shaped larva with every feature that marks a chordate. After a few days of swimming it fixes itself by the head to a rock and changes shape. Which chordate feature does the grown sea squirt keep?",
+     "answer": "Slits in the wall of its throat",
+     "choices": [
+      "Slits in the wall of its throat",
+      "A stiff rod running along its back",
+      "A hollow nerve cord along its back",
+      "A tail that runs on past its anus"
+     ],
+     "context": "As it changes shape, the larva loses its tail, its notochord (the stiff rod) and its nerve cord, keeping only a small nerve centre, so the old saying that a sea squirt eats its own brain goes too far. Only the slits in its throat stay with it for life."
+    },
+    "why": "The stem never said what the four marks are or how the grown animal lives; both are told, so a student can work out which mark is still of use. 'Most kinds' because a few have tailless young."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how the grown one lives: a soft bag fixed to a rock that never moves again, draws seawater in and strains its food out of it. Then a student can work out which feature is still of use."
+  },
+  "check": {
+   "of": "1c999c59a6b0",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ascidiacea"
+   ]
+  }
+ },
+ "41edf2f918": {
+  "first": {
+   "question": "Vincent Zintzen's team lowered baited cameras to the sea floor off northern New Zealand, as deep as 1,200 metres. Sharks and big bony fish lunged at the hagfish feeding there, biting them or trying to suck them in. In under half a second each hagfish shot out slime, and every attacker let go. How did the slime make them let go?",
+   "answer": "It clogged their mouths and gills, choking them",
+   "choices": [
+    "It clogged their mouths and gills, choking them",
+    "It glued their jaws shut, so they could not bite",
+    "It stung them with a poison carried in the mucus",
+    "It used up the oxygen in the water around them"
+   ],
+   "context": "The films showed each attacker gagging and heaving its gill arches as it spat the hagfish out, while the hagfish swam off unhurt and often went on feeding. The slime swells in seawater up to 10,000 times over, strung with fine threads, and a hagfish can tie itself in a knot and slide the knot along its body to wipe the slime off."
+  },
+  "first_hash": "0f3ddaa789",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0f3ddaa789",
+    "was": {
+     "question": "Vincent Zintzen's team lowered baited cameras to the sea floor off northern New Zealand, as deep as 1,200 metres. Sharks and big bony fish lunged at the hagfish feeding there, biting them or trying to suck them in. In under half a second each hagfish shot out slime, and every attacker let go. How did the slime make them let go?",
+     "answer": "It clogged their mouths and gills, choking them",
+     "choices": [
+      "It clogged their mouths and gills, choking them",
+      "It glued their jaws shut, so they could not bite",
+      "It stung them with a poison carried in the mucus",
+      "It used up the oxygen in the water around them"
+     ],
+     "context": "The films showed each attacker gagging and heaving its gill arches as it spat the hagfish out, while the hagfish swam off unhurt and often went on feeding. The slime swells in seawater up to 10,000 times over, strung with fine threads, and a hagfish can tie itself in a knot and slide the knot along its body to wipe the slime off."
+    },
+    "why": "Poison and glue fitted as well as choking; the stem now says that the slime is nearly all seawater, not sticky and with no sign of poison, and how a fish breathes."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A poison in the slime would make them let go too. Say that it was no poison: 'The slime is harmless to touch, and the attackers swam off unhurt, shaking their heads.' A reminder that a shark and a fish must keep water flowing in at the mouth to breathe would give the reason."
+  },
+  "check": {
+   "of": "d0438767071d",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.vliz.be/imisdocs/publications/ocrd/227727.pdf",
+    "https://nhm.ac.uk/discover/how-much-slime-can-a-hagfish-make.html"
    ]
   }
  }

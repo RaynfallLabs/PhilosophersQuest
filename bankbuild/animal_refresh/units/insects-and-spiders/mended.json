@@ -1,50 +1,4 @@
 {
- "648b86193d": {
-  "first": {
-   "question": "A dragonfly's two huge eyes cover nearly its whole head. A person's eye has a single lens, but each dragonfly eye is covered with tiny lenses packed side by side. How many lenses are in each eye?",
-   "answer": "Thousands",
-   "choices": [
-    "Thousands",
-    "Dozens",
-    "Hundreds",
-    "Millions"
-   ],
-   "context": "Each dragonfly eye is a compound eye, built of thousands of tiny units, each with its own lens: up to about 30,000 in the biggest dragonflies. Together they let it see almost all the way round itself."
-  },
-  "first_hash": "9fdfe2967a",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "9fdfe2967a",
-    "was": {
-     "question": "A dragonfly's two huge eyes cover nearly its whole head. A person's eye has a single lens, but each dragonfly eye is covered with tiny lenses packed side by side. How many lenses are in each eye?",
-     "answer": "Thousands",
-     "choices": [
-      "Thousands",
-      "Dozens",
-      "Hundreds",
-      "Millions"
-     ],
-     "context": "Each dragonfly eye is a compound eye, built of thousands of tiny units, each with its own lens: up to about 30,000 in the biggest dragonflies. Together they let it see almost all the way round itself."
-    },
-    "why": "Nothing settled thousands against hundreds or millions; the stem now tells it and asks what so many lenses are good for (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Give something to reckon the number from: 'Each lens is no wider than a hair, and each eye is about as big as a pea.' With only 'huge' and 'tiny', hundreds and millions fit as well."
-  },
-  "check": {
-   "of": "fc74ca6ed084",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.nhm.ac.uk/discover/amazing-eyes-vision-champions.html",
-    "https://en.wikipedia.org/wiki/Compound_eye"
-   ]
-  }
- },
  "266f1b2dfc": {
   "first": {
    "question": "A monarch butterfly stands on a garden flower on just four thin legs, though nearly every grown insect has six. What has become of the monarch's other two legs?",
@@ -111,6 +65,52 @@
      "Since most grown insects walk on six legs,",
      "as the mended stem says"
     ]
+   ]
+  }
+ },
+ "648b86193d": {
+  "first": {
+   "question": "A dragonfly's two huge eyes cover nearly its whole head. A person's eye has a single lens, but each dragonfly eye is covered with tiny lenses packed side by side. How many lenses are in each eye?",
+   "answer": "Thousands",
+   "choices": [
+    "Thousands",
+    "Dozens",
+    "Hundreds",
+    "Millions"
+   ],
+   "context": "Each dragonfly eye is a compound eye, built of thousands of tiny units, each with its own lens: up to about 30,000 in the biggest dragonflies. Together they let it see almost all the way round itself."
+  },
+  "first_hash": "9fdfe2967a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9fdfe2967a",
+    "was": {
+     "question": "A dragonfly's two huge eyes cover nearly its whole head. A person's eye has a single lens, but each dragonfly eye is covered with tiny lenses packed side by side. How many lenses are in each eye?",
+     "answer": "Thousands",
+     "choices": [
+      "Thousands",
+      "Dozens",
+      "Hundreds",
+      "Millions"
+     ],
+     "context": "Each dragonfly eye is a compound eye, built of thousands of tiny units, each with its own lens: up to about 30,000 in the biggest dragonflies. Together they let it see almost all the way round itself."
+    },
+    "why": "Nothing settled thousands against hundreds or millions; the stem now tells it and asks what so many lenses are good for (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give something to reckon the number from: 'Each lens is no wider than a hair, and each eye is about as big as a pea.' With only 'huge' and 'tiny', hundreds and millions fit as well."
+  },
+  "check": {
+   "of": "9469870a9c05",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nhm.ac.uk/discover/amazing-eyes-vision-champions.html",
+    "https://en.wikipedia.org/wiki/Compound_eye"
    ]
   }
  }

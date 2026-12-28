@@ -82,5 +82,28 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "1c23836372": {
+  "retell": "Ancestral Puebloans built about 600 cliff dwellings in canyon alcoves near springs, mostly between 1180 and 1300. Where are they?",
+  "guessed": [
+   "What state or part of the country is meant; nothing places it",
+   "What sort of answer where wants: a park, a state, a canyon, or a spot on the cliff"
+  ],
+  "could_be": [
+   "Mesa Verde in Colorado",
+   "Canyon de Chelly in Arizona",
+   "Bandelier in New Mexico",
+   "In the alcoves of canyon walls, as the stem itself says"
+  ],
+  "fits": {
+   "Bandelier": "could be by the stem alone: Puebloan homes in canyon walls; the state would rule it out",
+   "Hovenweep": "no, because it is known for its towers",
+   "Canyon de Chelly": "could be: cliff dwellings in the alcoves of canyon walls; saying Colorado would rule it out",
+   "Mesa Verde": "could be: the best-known cliff dwellings"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "The dwellings are not placed in any state, and Canyon de Chelly's homes also stand in alcoves of canyon walls. Say 'in the south-west corner of Colorado', and ask 'Which national park keeps them?' rather than 'Where do the dwellings stand?', which the stem has answered already (in alcoves).",
+  "batch": "s2_b06"
  }
 }

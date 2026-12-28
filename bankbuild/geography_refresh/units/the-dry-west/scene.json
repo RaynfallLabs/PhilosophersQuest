@@ -54,5 +54,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "8869579ef9": {
+  "retell": "A log has floated upright since 1896 in the deepest lake in the United States. Which lake?",
+  "guessed": [
+   "Which state it is in",
+   "Why the log floats upright"
+  ],
+  "could_be": [
+   "Crater Lake",
+   "Lake Tahoe, if I only half remember which is deepest"
+  ],
+  "fits": {
+   "Lake Chelan": "no, because it is third deepest",
+   "Crater Lake": "could be: the deepest in the country",
+   "Lake Superior": "no, because it is the largest, not the deepest",
+   "Lake Tahoe": "no, because it is second deepest"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
+ },
+ "f6d6ce654c": {
+  "retell": "A land of canyons and arches in the American West covers 130,000 square miles and holds nine national parks. What is the region called?",
+  "guessed": [],
+  "could_be": [
+   "The Colorado Plateau",
+   "The Four Corners, loosely"
+  ],
+  "fits": {
+   "the Colorado Plateau": "could be: Arches and Monument Valley",
+   "the Columbia Plateau": "no, because it is lava land in Washington and Oregon",
+   "the Edwards Plateau": "no, because it is in Texas",
+   "the Great Basin": "no, because it is farther west, in Nevada"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
  }
 }

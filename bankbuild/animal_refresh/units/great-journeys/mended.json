@@ -1,50 +1,4 @@
 {
- "1c315e8b69": {
-  "first": {
-   "question": "Arctic terns nest round the Arctic and spend the southern summer in the icy seas off Antarctica. Carsten Egevang's team tracked terns from Greenland and Iceland with tiny tracking tags, and the birds averaged about 70,900 kilometres a year. Flying home in spring, they swung up the Atlantic in a giant S. Why did they take that path?",
-   "answer": "It let them ride the winds that circle the ocean",
-   "choices": [
-    "It let them ride the winds that circle the ocean",
-    "It kept them in sight of land for most of the way",
-    "It took them past islands where they could rest",
-    "It was the shortest path over the curved Earth"
-   ],
-   "context": "The S ran counterclockwise round the South Atlantic and clockwise round the North Atlantic, the same ways the great wind systems of those oceans turn, so the terns could fly with the winds and save effort. It is far longer than the shortest path, yet the trip north took about 40 days, less than half the 93 days of the trip south."
-  },
-  "first_hash": "5231a6758b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5231a6758b",
-    "was": {
-     "question": "Arctic terns nest round the Arctic and spend the southern summer in the icy seas off Antarctica. Carsten Egevang's team tracked terns from Greenland and Iceland with tiny tracking tags, and the birds averaged about 70,900 kilometres a year. Flying home in spring, they swung up the Atlantic in a giant S. Why did they take that path?",
-     "answer": "It let them ride the winds that circle the ocean",
-     "choices": [
-      "It let them ride the winds that circle the ocean",
-      "It kept them in sight of land for most of the way",
-      "It took them past islands where they could rest",
-      "It was the shortest path over the curved Earth"
-     ],
-     "context": "The S ran counterclockwise round the South Atlantic and clockwise round the North Atlantic, the same ways the great wind systems of those oceans turn, so the terns could fly with the winds and save effort. It is far longer than the shortest path, yet the trip north took about 40 days, less than half the 93 days of the trip south."
-    },
-    "why": "The stem never said what the S cost or gained, so rest stops fitted; it now tells the detour and the quick trip home, and a live choice replaces the shortest path, which a detour rules out."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what the long way gained: 'The S added thousands of kilometres to the straight way, yet the trip home took them about 40 days, less than half the time of the trip out.' That rules out stops at islands, which the stem now leaves open."
-  },
-  "check": {
-   "of": "14e5d364fac7",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
-    "https://phys.org/news/2010-01-arctic-terns-longest-animal-migration.html"
-   ]
-  }
- },
  "34003a34ba": {
   "first": {
    "question": "A migrating monarch butterfly steers by the sun. Christine Merlin, Robert Gegear and Steven Reppert painted the antennae of migrating monarchs, some with clear paint and some with black paint that kept the light out, and tested them one at a time, tethered in a flight simulator out of doors. The clear-painted butterflies flew south, as migrants do. How did the black-painted ones fly?",
@@ -135,194 +89,6 @@
     "https://www.nationalgeographic.com/science/article/dung-beetles-watch-the-galaxy-thats-how-they-roll",
     "https://lup.lub.lu.se/record/3438257",
     "https://www.scientificamerican.com/article/dung-beetles-follow-the-stars/"
-   ]
-  }
- },
- "5c2de977b1": {
-  "first": {
-   "question": "A monarch butterfly that emerges in early summer lives only a few weeks. A monarch that emerges at the end of summer can live up to about nine months, long enough to fly thousands of kilometres south, spend the winter there and start north again in spring. How does it spend the autumn and winter?",
-   "answer": "Not mating or laying eggs until late winter",
-   "choices": [
-    "Not mating or laying eggs until late winter",
-    "Laying eggs on milkweed all along the way",
-    "Laying eggs on the trees where it winters",
-    "Not drinking nectar again until late winter"
-   ],
-   "context": "Short days and cool nights as it grows shut down the hormone that readies a monarch to breed, so this last generation of the year stays unready to mate while it flies south and sits out the winter. Mating begins in the winter colonies around mid-February, and in spring the females lay their eggs on new milkweed as they move north into the southern United States; their children and grandchildren carry the journey on, and no single monarch makes the whole round trip."
-  },
-  "first_hash": "bf0946b4a0",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "bf0946b4a0",
-    "was": {
-     "question": "A monarch butterfly that emerges in early summer lives only a few weeks. A monarch that emerges at the end of summer can live up to about nine months, long enough to fly thousands of kilometres south, spend the winter there and start north again in spring. How does it spend the autumn and winter?",
-     "answer": "Not mating or laying eggs until late winter",
-     "choices": [
-      "Not mating or laying eggs until late winter",
-      "Laying eggs on milkweed all along the way",
-      "Laying eggs on the trees where it winters",
-      "Not drinking nectar again until late winter"
-     ],
-     "context": "Short days and cool nights as it grows shut down the hormone that readies a monarch to breed, so this last generation of the year stays unready to mate while it flies south and sits out the winter. Mating begins in the winter colonies around mid-February, and in spring the females lay their eggs on new milkweed as they move north into the southern United States; their children and grandchildren carry the journey on, and no single monarch makes the whole round trip."
-    },
-    "why": "The stem had already said how they spend the winter and never asked about the long life it set up; it now tells what summer monarchs do and that milkweed is past its best, and asks what the autumn ones do differently. Key reworded."
-   },
-   {
-    "round": "p2",
-    "from": "28dd16806c",
-    "was": {
-     "question": "Monarch butterflies that come out in early summer soon mate, lay their eggs and die, all within about five weeks. Those that come out at the end of summer can live as long as nine months. They fly thousands of kilometres south, drinking nectar on the way, sit out the winter there and start north again in spring. Milkweed, the only plant that their caterpillars can eat, is already past its best when they set off. What do these autumn monarchs do differently, that helps them to live so long?",
-     "answer": "They hold off breeding until late winter",
-     "choices": [
-      "They hold off feeding until late winter",
-      "They lay their eggs early, on the way south",
-      "They hold off breeding until late winter",
-      "They lay their eggs in the place where they winter"
-     ],
-     "context": "Short days and cool nights while they are growing shut down the hormone that readies a monarch to breed. In a laboratory, summer monarchs that could no longer make this hormone lived about twice as long, so the same change seems to slow their aging. Mating begins in the winter colonies around mid-February, and the females lay their eggs on fresh milkweed as they move north. Their children and grandchildren carry the journey on, and no single monarch makes the whole round trip."
-    },
-    "why": "not all monarchs migrate so"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem already says how it spends those months: it flies south and winters there. Ask the real question: 'A summer monarch spends its strength on breeding within days. What does the autumn monarch do differently, that helps it live so long?' and say that milkweed, the only plant its young can eat, is dying back by then."
-  },
-  "check": {
-   "of": "e094c3e8c9a9",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://grokipedia.com/page/Monarch_butterfly_migration",
-    "https://en.wikipedia.org/wiki/Monarch_butterfly_migration",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1088908"
-   ]
-  }
- },
- "444616c754": {
-  "first": {
-   "question": "A bar-tailed godwit leaving Alaska flies more than 11,000 kilometres across the Pacific to New Zealand in about eight days, without stopping to eat, drink or rest. Before it sets off, fat makes up about 55 percent of its weight. Theunis Piersma and Robert Gill compared godwits that had died striking a radar dome, most likely just after leaving Alaska, with godwits about to fly north from New Zealand. What was different inside the Alaskan birds?",
-   "answer": "Their gizzards, livers and guts were tiny",
-   "choices": [
-    "Their gizzards, livers and guts were tiny",
-    "Their flight muscles and hearts were tiny",
-    "Their gizzards and guts were full of food",
-    "Their livers were swollen with stored fat"
-   ],
-   "context": "A gizzard and gut that digest food are dead weight on a flight with no meals, so a godwit shrinks them, along with its liver and kidneys, before it leaves and rebuilds them when it lands; its flight muscles and heart grow instead. In 2022 a young godwit flew about 13,560 kilometres from Alaska to Tasmania in 11 days without a stop."
-  },
-  "first_hash": "7d61a2a6f1",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "7d61a2a6f1",
-    "was": {
-     "question": "A bar-tailed godwit leaving Alaska flies more than 11,000 kilometres across the Pacific to New Zealand in about eight days, without stopping to eat, drink or rest. Before it sets off, fat makes up about 55 percent of its weight. Theunis Piersma and Robert Gill compared godwits that had died striking a radar dome, most likely just after leaving Alaska, with godwits about to fly north from New Zealand. What was different inside the Alaskan birds?",
-     "answer": "Their gizzards, livers and guts were tiny",
-     "choices": [
-      "Their gizzards, livers and guts were tiny",
-      "Their flight muscles and hearts were tiny",
-      "Their gizzards and guts were full of food",
-      "Their livers were swollen with stored fat"
-     ],
-     "context": "A gizzard and gut that digest food are dead weight on a flight with no meals, so a godwit shrinks them, along with its liver and kidneys, before it leaves and rebuilds them when it lands; its flight muscles and heart grow instead. In 2022 a young godwit flew about 13,560 kilometres from Alaska to Tasmania in 11 days without a stop."
-    },
-    "why": "A liver swollen with fat fitted, and the New Zealand birds only raised a puzzle; the stem now says that everything aboard must be carried and asks which parts were small, and the comparison birds move to the context. Key reworded."
-   },
-   {
-    "round": "p2",
-    "from": "8bf758b14a",
-    "was": {
-     "question": "A bar-tailed godwit is a long-billed shorebird. It flies from Alaska across the Pacific to New Zealand, more than 11,000 kilometres, in about eight days, without once stopping to eat, drink or rest. It lives on its fat, which makes up more than half its weight when it sets off. Everything else inside it has to be carried the whole way as well, used or not. Theunis Piersma and Robert Gill examined godwits that had struck a radar dome, most likely just after leaving Alaska. Set beside other godwits, these birds had some parts inside them that were very small. Which parts?",
-     "answer": "Their livers and guts",
-     "choices": [
-      "Their hearts and lungs",
-      "Their livers and guts",
-      "Their flight muscles",
-      "Their brains and eyes"
-     ],
-     "context": "A bird that will eat nothing for eight days has little use for the parts that deal with food, so a godwit shrinks its gut, liver and kidneys before it leaves and builds them up again after it lands. Its heart and flight muscles come to make up a bigger share of its lean body. The other godwits were birds in New Zealand about to fly north, a journey broken by weeks of feeding beside the Yellow Sea. In 2022 a young godwit flew about 13,560 kilometres from Alaska to Tasmania in 11 days without a stop."
-    },
-    "why": "only Alaska's godwits do this"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say how the two journeys differ: the birds going north stop on the shores of Asia to feed, and those from Alaska eat nothing on the way. Say too that what a bird does not use in the air is only weight to carry."
-  },
-  "check": {
-   "of": "2c45dbbb4448",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.usgs.gov/publications/guts-dont-fly-small-digestive-organs-obese-bar-tailed-godwits",
-    "https://www.frontiersin.org/articles/10.3389/fevo.2021.685764/full",
-    "https://en.wikipedia.org/wiki/Bar-tailed_godwit"
-   ]
-  }
- },
- "ce2f40ed66": {
-  "first": {
-   "question": "Humpback whales of the North Pacific spend the summer in the cold seas off Alaska. In autumn many swim about 4,800 kilometres to the warm seas around Hawaii to mate and give birth, and they swim back north in spring. Martin van Aswegen's team flew drones over mothers nursing their newborn calves off Hawaii and measured the same whales from the photos again and again. What did the measurements show?",
-   "answer": "The mothers grew thinner while their calves grew",
-   "choices": [
-    "The mothers grew thinner while their calves grew",
-    "The mothers kept their size while their calves grew",
-    "The mothers grew fatter while their calves grew",
-    "The mothers and their calves both grew thinner"
-   ],
-   "context": "Humpbacks eat little or nothing in the warm breeding seas, so a nursing mother makes her milk from the blubber she stored in the north: the mothers off Hawaii lost about a fifth of their body volume in two months of nursing, nearly 100 kilograms of blubber a day, while their calves grew fast. Most humpbacks fast for three to five months on the journey and in the breeding seas."
-  },
-  "first_hash": "af3f400023",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "af3f400023",
-    "was": {
-     "question": "Humpback whales of the North Pacific spend the summer in the cold seas off Alaska. In autumn many swim about 4,800 kilometres to the warm seas around Hawaii to mate and give birth, and they swim back north in spring. Martin van Aswegen's team flew drones over mothers nursing their newborn calves off Hawaii and measured the same whales from the photos again and again. What did the measurements show?",
-     "answer": "The mothers grew thinner while their calves grew",
-     "choices": [
-      "The mothers grew thinner while their calves grew",
-      "The mothers kept their size while their calves grew",
-      "The mothers grew fatter while their calves grew",
-      "The mothers and their calves both grew thinner"
-     ],
-     "context": "Humpbacks eat little or nothing in the warm breeding seas, so a nursing mother makes her milk from the blubber she stored in the north: the mothers off Hawaii lost about a fifth of their body volume in two months of nursing, nearly 100 kilograms of blubber a day, while their calves grew fast. Most humpbacks fast for three to five months on the journey and in the breeding seas."
-    },
-    "why": "The stem never said where the whales feed, so mothers that kept their size or fattened fitted; it now says that they eat little or nothing off Hawaii, and asks how the bodies changed."
-   },
-   {
-    "round": "p2",
-    "from": "ce2f40ed66",
-    "was": {
-     "question": "Humpback whales of the North Pacific do most of their feeding in summer, in the cold seas off Alaska. In autumn many of them swim about 4,800 kilometres to the warm seas around Hawaii, where they mate and give birth. They eat little or nothing there. A newborn calf lives on its mother's milk. Martin van Aswegen's team flew drones over mothers and calves off Hawaii and measured the same whales from the photos again and again. How did the whales' bodies change over the weeks?",
-     "answer": "The mothers grew thinner while their calves grew",
-     "choices": [
-      "The mothers kept their size while their calves grew",
-      "The mothers grew fatter while their calves grew",
-      "The mothers and their calves both grew thinner",
-      "The mothers grew thinner while their calves grew"
-     ],
-     "context": "With almost no food coming in, a mother makes her milk out of the blubber that she stored in the north. The mothers off Hawaii lost about a fifth of their body volume in two months of nursing, nearly 100 kilograms of blubber a day. Most humpbacks go without food for three to five months, on the journey and in the breeding seas."
-    },
-    "why": "some feeding seen off Hawaii"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that the whales do their feeding in the summer seas off Alaska and find next to nothing to eat off Hawaii, and ask what the photos showed of the size of the mothers and calves. Without that, mothers that keep their size, or grow fatter, fit as well."
-  },
-  "check": {
-   "of": "33d637ae3c73",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://manoa.hawaii.edu/news/article.php?aId=13629",
-    "https://cosmosmagazine.com/nature/drones-assess-mother-and-baby-whales"
    ]
   }
  },
@@ -524,6 +290,240 @@
     "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19720017424.pdf",
     "https://nationalzoo.si.edu/migratory-birds/news/stellar-migrant",
     "https://www.discovermagazine.com/planet-earth/from-songbirds-to-dung-beetles-these-animals-can-navigate-by-starlight"
+   ]
+  }
+ },
+ "327535ceed": {
+  "first": {
+   "question": "Arctic terns nest round the Arctic and spend the southern summer in the icy seas off Antarctica. Carsten Egevang's team tracked terns from Greenland and Iceland with tiny tracking tags, and the birds averaged about 70,900 kilometres a year. Flying home in spring, they swung up the Atlantic in a giant S. Why did they take that path?",
+   "answer": "It let them ride the winds that circle the ocean",
+   "choices": [
+    "It let them ride the winds that circle the ocean",
+    "It kept them in sight of land for most of the way",
+    "It took them past islands where they could rest",
+    "It was the shortest path over the curved Earth"
+   ],
+   "context": "The S ran counterclockwise round the South Atlantic and clockwise round the North Atlantic, the same ways the great wind systems of those oceans turn, so the terns could fly with the winds and save effort. It is far longer than the shortest path, yet the trip north took about 40 days, less than half the 93 days of the trip south."
+  },
+  "first_hash": "5231a6758b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5231a6758b",
+    "was": {
+     "question": "Arctic terns nest round the Arctic and spend the southern summer in the icy seas off Antarctica. Carsten Egevang's team tracked terns from Greenland and Iceland with tiny tracking tags, and the birds averaged about 70,900 kilometres a year. Flying home in spring, they swung up the Atlantic in a giant S. Why did they take that path?",
+     "answer": "It let them ride the winds that circle the ocean",
+     "choices": [
+      "It let them ride the winds that circle the ocean",
+      "It kept them in sight of land for most of the way",
+      "It took them past islands where they could rest",
+      "It was the shortest path over the curved Earth"
+     ],
+     "context": "The S ran counterclockwise round the South Atlantic and clockwise round the North Atlantic, the same ways the great wind systems of those oceans turn, so the terns could fly with the winds and save effort. It is far longer than the shortest path, yet the trip north took about 40 days, less than half the 93 days of the trip south."
+    },
+    "why": "The stem never said what the S cost or gained, so rest stops fitted; it now tells the detour and the quick trip home, and a live choice replaces the shortest path, which a detour rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the long way gained: 'The S added thousands of kilometres to the straight way, yet the trip home took them about 40 days, less than half the time of the trip out.' That rules out stops at islands, which the stem now leaves open."
+  },
+  "check": {
+   "of": "d13f319e92e1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+    "https://phys.org/news/2010-01-arctic-terns-longest-animal-migration.html"
+   ]
+  }
+ },
+ "71afc3de84": {
+  "first": {
+   "question": "A monarch butterfly that emerges in early summer lives only a few weeks. A monarch that emerges at the end of summer can live up to about nine months, long enough to fly thousands of kilometres south, spend the winter there and start north again in spring. How does it spend the autumn and winter?",
+   "answer": "Not mating or laying eggs until late winter",
+   "choices": [
+    "Not mating or laying eggs until late winter",
+    "Laying eggs on milkweed all along the way",
+    "Laying eggs on the trees where it winters",
+    "Not drinking nectar again until late winter"
+   ],
+   "context": "Short days and cool nights as it grows shut down the hormone that readies a monarch to breed, so this last generation of the year stays unready to mate while it flies south and sits out the winter. Mating begins in the winter colonies around mid-February, and in spring the females lay their eggs on new milkweed as they move north into the southern United States; their children and grandchildren carry the journey on, and no single monarch makes the whole round trip."
+  },
+  "first_hash": "bf0946b4a0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bf0946b4a0",
+    "was": {
+     "question": "A monarch butterfly that emerges in early summer lives only a few weeks. A monarch that emerges at the end of summer can live up to about nine months, long enough to fly thousands of kilometres south, spend the winter there and start north again in spring. How does it spend the autumn and winter?",
+     "answer": "Not mating or laying eggs until late winter",
+     "choices": [
+      "Not mating or laying eggs until late winter",
+      "Laying eggs on milkweed all along the way",
+      "Laying eggs on the trees where it winters",
+      "Not drinking nectar again until late winter"
+     ],
+     "context": "Short days and cool nights as it grows shut down the hormone that readies a monarch to breed, so this last generation of the year stays unready to mate while it flies south and sits out the winter. Mating begins in the winter colonies around mid-February, and in spring the females lay their eggs on new milkweed as they move north into the southern United States; their children and grandchildren carry the journey on, and no single monarch makes the whole round trip."
+    },
+    "why": "The stem had already said how they spend the winter and never asked about the long life it set up; it now tells what summer monarchs do and that milkweed is past its best, and asks what the autumn ones do differently. Key reworded."
+   },
+   {
+    "round": "p2",
+    "from": "28dd16806c",
+    "was": {
+     "question": "Monarch butterflies that come out in early summer soon mate, lay their eggs and die, all within about five weeks. Those that come out at the end of summer can live as long as nine months. They fly thousands of kilometres south, drinking nectar on the way, sit out the winter there and start north again in spring. Milkweed, the only plant that their caterpillars can eat, is already past its best when they set off. What do these autumn monarchs do differently, that helps them to live so long?",
+     "answer": "They hold off breeding until late winter",
+     "choices": [
+      "They hold off feeding until late winter",
+      "They lay their eggs early, on the way south",
+      "They hold off breeding until late winter",
+      "They lay their eggs in the place where they winter"
+     ],
+     "context": "Short days and cool nights while they are growing shut down the hormone that readies a monarch to breed. In a laboratory, summer monarchs that could no longer make this hormone lived about twice as long, so the same change seems to slow their aging. Mating begins in the winter colonies around mid-February, and the females lay their eggs on fresh milkweed as they move north. Their children and grandchildren carry the journey on, and no single monarch makes the whole round trip."
+    },
+    "why": "not all monarchs migrate so"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem already says how it spends those months: it flies south and winters there. Ask the real question: 'A summer monarch spends its strength on breeding within days. What does the autumn monarch do differently, that helps it live so long?' and say that milkweed, the only plant its young can eat, is dying back by then."
+  },
+  "check": {
+   "of": "e2047ae7af8b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Monarch_butterfly_migration",
+    "https://en.wikipedia.org/wiki/Monarch_butterfly_migration",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1088908"
+   ]
+  }
+ },
+ "f1c8c49281": {
+  "first": {
+   "question": "A bar-tailed godwit leaving Alaska flies more than 11,000 kilometres across the Pacific to New Zealand in about eight days, without stopping to eat, drink or rest. Before it sets off, fat makes up about 55 percent of its weight. Theunis Piersma and Robert Gill compared godwits that had died striking a radar dome, most likely just after leaving Alaska, with godwits about to fly north from New Zealand. What was different inside the Alaskan birds?",
+   "answer": "Their gizzards, livers and guts were tiny",
+   "choices": [
+    "Their gizzards, livers and guts were tiny",
+    "Their flight muscles and hearts were tiny",
+    "Their gizzards and guts were full of food",
+    "Their livers were swollen with stored fat"
+   ],
+   "context": "A gizzard and gut that digest food are dead weight on a flight with no meals, so a godwit shrinks them, along with its liver and kidneys, before it leaves and rebuilds them when it lands; its flight muscles and heart grow instead. In 2022 a young godwit flew about 13,560 kilometres from Alaska to Tasmania in 11 days without a stop."
+  },
+  "first_hash": "7d61a2a6f1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7d61a2a6f1",
+    "was": {
+     "question": "A bar-tailed godwit leaving Alaska flies more than 11,000 kilometres across the Pacific to New Zealand in about eight days, without stopping to eat, drink or rest. Before it sets off, fat makes up about 55 percent of its weight. Theunis Piersma and Robert Gill compared godwits that had died striking a radar dome, most likely just after leaving Alaska, with godwits about to fly north from New Zealand. What was different inside the Alaskan birds?",
+     "answer": "Their gizzards, livers and guts were tiny",
+     "choices": [
+      "Their gizzards, livers and guts were tiny",
+      "Their flight muscles and hearts were tiny",
+      "Their gizzards and guts were full of food",
+      "Their livers were swollen with stored fat"
+     ],
+     "context": "A gizzard and gut that digest food are dead weight on a flight with no meals, so a godwit shrinks them, along with its liver and kidneys, before it leaves and rebuilds them when it lands; its flight muscles and heart grow instead. In 2022 a young godwit flew about 13,560 kilometres from Alaska to Tasmania in 11 days without a stop."
+    },
+    "why": "A liver swollen with fat fitted, and the New Zealand birds only raised a puzzle; the stem now says that everything aboard must be carried and asks which parts were small, and the comparison birds move to the context. Key reworded."
+   },
+   {
+    "round": "p2",
+    "from": "8bf758b14a",
+    "was": {
+     "question": "A bar-tailed godwit is a long-billed shorebird. It flies from Alaska across the Pacific to New Zealand, more than 11,000 kilometres, in about eight days, without once stopping to eat, drink or rest. It lives on its fat, which makes up more than half its weight when it sets off. Everything else inside it has to be carried the whole way as well, used or not. Theunis Piersma and Robert Gill examined godwits that had struck a radar dome, most likely just after leaving Alaska. Set beside other godwits, these birds had some parts inside them that were very small. Which parts?",
+     "answer": "Their livers and guts",
+     "choices": [
+      "Their hearts and lungs",
+      "Their livers and guts",
+      "Their flight muscles",
+      "Their brains and eyes"
+     ],
+     "context": "A bird that will eat nothing for eight days has little use for the parts that deal with food, so a godwit shrinks its gut, liver and kidneys before it leaves and builds them up again after it lands. Its heart and flight muscles come to make up a bigger share of its lean body. The other godwits were birds in New Zealand about to fly north, a journey broken by weeks of feeding beside the Yellow Sea. In 2022 a young godwit flew about 13,560 kilometres from Alaska to Tasmania in 11 days without a stop."
+    },
+    "why": "only Alaska's godwits do this"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how the two journeys differ: the birds going north stop on the shores of Asia to feed, and those from Alaska eat nothing on the way. Say too that what a bird does not use in the air is only weight to carry."
+  },
+  "check": {
+   "of": "9506d13a429a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.usgs.gov/publications/guts-dont-fly-small-digestive-organs-obese-bar-tailed-godwits",
+    "https://www.frontiersin.org/articles/10.3389/fevo.2021.685764/full",
+    "https://en.wikipedia.org/wiki/Bar-tailed_godwit"
+   ]
+  }
+ },
+ "21acec0e59": {
+  "first": {
+   "question": "Humpback whales of the North Pacific spend the summer in the cold seas off Alaska. In autumn many swim about 4,800 kilometres to the warm seas around Hawaii to mate and give birth, and they swim back north in spring. Martin van Aswegen's team flew drones over mothers nursing their newborn calves off Hawaii and measured the same whales from the photos again and again. What did the measurements show?",
+   "answer": "The mothers grew thinner while their calves grew",
+   "choices": [
+    "The mothers grew thinner while their calves grew",
+    "The mothers kept their size while their calves grew",
+    "The mothers grew fatter while their calves grew",
+    "The mothers and their calves both grew thinner"
+   ],
+   "context": "Humpbacks eat little or nothing in the warm breeding seas, so a nursing mother makes her milk from the blubber she stored in the north: the mothers off Hawaii lost about a fifth of their body volume in two months of nursing, nearly 100 kilograms of blubber a day, while their calves grew fast. Most humpbacks fast for three to five months on the journey and in the breeding seas."
+  },
+  "first_hash": "af3f400023",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "af3f400023",
+    "was": {
+     "question": "Humpback whales of the North Pacific spend the summer in the cold seas off Alaska. In autumn many swim about 4,800 kilometres to the warm seas around Hawaii to mate and give birth, and they swim back north in spring. Martin van Aswegen's team flew drones over mothers nursing their newborn calves off Hawaii and measured the same whales from the photos again and again. What did the measurements show?",
+     "answer": "The mothers grew thinner while their calves grew",
+     "choices": [
+      "The mothers grew thinner while their calves grew",
+      "The mothers kept their size while their calves grew",
+      "The mothers grew fatter while their calves grew",
+      "The mothers and their calves both grew thinner"
+     ],
+     "context": "Humpbacks eat little or nothing in the warm breeding seas, so a nursing mother makes her milk from the blubber she stored in the north: the mothers off Hawaii lost about a fifth of their body volume in two months of nursing, nearly 100 kilograms of blubber a day, while their calves grew fast. Most humpbacks fast for three to five months on the journey and in the breeding seas."
+    },
+    "why": "The stem never said where the whales feed, so mothers that kept their size or fattened fitted; it now says that they eat little or nothing off Hawaii, and asks how the bodies changed."
+   },
+   {
+    "round": "p2",
+    "from": "ce2f40ed66",
+    "was": {
+     "question": "Humpback whales of the North Pacific do most of their feeding in summer, in the cold seas off Alaska. In autumn many of them swim about 4,800 kilometres to the warm seas around Hawaii, where they mate and give birth. They eat little or nothing there. A newborn calf lives on its mother's milk. Martin van Aswegen's team flew drones over mothers and calves off Hawaii and measured the same whales from the photos again and again. How did the whales' bodies change over the weeks?",
+     "answer": "The mothers grew thinner while their calves grew",
+     "choices": [
+      "The mothers kept their size while their calves grew",
+      "The mothers grew fatter while their calves grew",
+      "The mothers and their calves both grew thinner",
+      "The mothers grew thinner while their calves grew"
+     ],
+     "context": "With almost no food coming in, a mother makes her milk out of the blubber that she stored in the north. The mothers off Hawaii lost about a fifth of their body volume in two months of nursing, nearly 100 kilograms of blubber a day. Most humpbacks go without food for three to five months, on the journey and in the breeding seas."
+    },
+    "why": "some feeding seen off Hawaii"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the whales do their feeding in the summer seas off Alaska and find next to nothing to eat off Hawaii, and ask what the photos showed of the size of the mothers and calves. Without that, mothers that keep their size, or grow fatter, fit as well."
+  },
+  "check": {
+   "of": "e45f7fa8286a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://manoa.hawaii.edu/news/article.php?aId=13629",
+    "https://cosmosmagazine.com/nature/drones-assess-mother-and-baby-whales"
    ]
   }
  }

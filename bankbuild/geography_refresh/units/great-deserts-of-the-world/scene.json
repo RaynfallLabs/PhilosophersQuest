@@ -33,5 +33,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "5966da5b97": {
+  "retell": "The Sahara is the largest hot desert, but an even larger desert has almost no sand. I am to name it.",
+  "guessed": [
+   "That a desert is a place with very little rain or snow, hot or cold; the stem hints by 'hot desert'"
+  ],
+  "could_be": [
+   "Antarctica"
+  ],
+  "fits": {
+   "the Antarctic Desert": "could be, and it is larger than the Sahara, dry and covered in ice",
+   "the Gobi Desert": "no, because it is much smaller than the Sahara",
+   "the Great Basin Desert": "no, because it fits inside a few American states",
+   "the Patagonian Desert": "no, because it fits inside Argentina"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "b2c02ea353": {
+  "retell": "NASA tested a drilling rover in one desert because it is so like Mars; it is the driest outside the polar regions. Which?",
+  "guessed": [
+   "Which continent it is on"
+  ],
+  "could_be": [
+   "The Atacama"
+  ],
+  "fits": {
+   "the Gobi": "no, because it gets more rain and snow",
+   "the Sahara": "no, because it is the largest hot desert, not the driest; a fair trap",
+   "the Atacama": "could be: the driest",
+   "the Namib": "no, because it is very dry but not the record holder"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
  }
 }

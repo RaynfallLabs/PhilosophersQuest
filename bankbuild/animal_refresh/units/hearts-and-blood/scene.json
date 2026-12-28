@@ -22,26 +22,6 @@
   "needs": "",
   "batch": "s1_b01"
  },
- "f6c658d301": {
-  "retell": "Octopus and horseshoe crab blood goes blue when it takes up oxygen; I name the metal that carries the oxygen.",
-  "guessed": [
-   "That our own blood uses iron and is red"
-  ],
-  "could_be": [
-   "copper",
-   "cobalt, by its blue name"
-  ],
-  "fits": {
-   "Cobalt": "could be for one who goes by 'cobalt blue', but school teaches that copper goes blue-green",
-   "Copper": "could be, and best: copper compounds are blue",
-   "Zinc": "no, because zinc compounds are white",
-   "Iron": "no, because iron makes blood red"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b09"
- },
  "b8e97f516c": {
   "retell": "A hummingbird burns energy at a huge rate. Its heart has four chambers where a frog's has three, and I must say what good the four chambers do for such a fast life.",
   "guessed": [
@@ -64,30 +44,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b11"
- },
- "02fba16fd1": {
-  "retell": "The icefish has clear blood that can carry only a tenth of the usual oxygen; I must say what about its body makes up for it.",
-  "guessed": [
-   "That very cold water holds more oxygen",
-   "Whether it is about taking oxygen in or moving it round: 'get enough oxygen round its body' says the second"
-  ],
-  "could_be": [
-   "A very big heart that pumps a lot of blood",
-   "Wide blood vessels and more blood",
-   "Bare skin that takes in oxygen",
-   "Extra large gills",
-   "A slow life that needs little"
-  ],
-  "fits": {
-   "Blood that carries its oxygen on copper": "no, because such blood is blue, and this is clear as water",
-   "A swim bladder that stores spare oxygen": "unlikely: a store does not send oxygen 'round its body'",
-   "A lung for gulping air at the surface": "no, because the sea there is often under ice, and air in a lung would still have to be carried by the blood",
-   "An extra-large heart pumping more blood": "yes: if each drop carries little, more drops must go round"
-  },
-  "left_asking": "none that matters more; one could ask why it lost its red blood at all",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b12"
  },
  "1b2d9e9280": {
   "retell": "An octopus has one big heart and two small ones. What do the small ones do?",
@@ -133,7 +89,68 @@
   "needs": "",
   "batch": "s1_b14"
  },
- "9509775814": {
+ "d3aaefbf11": {
+  "retell": "A goldfish's blood goes heart, gills, body, heart in one loop; the body uses up much of the oxygen. How much is in the blood in the heart?",
+  "guessed": [],
+  "could_be": [
+   "little, in both chambers"
+  ],
+  "fits": {
+   "Little in the first, plenty in the second": "no, because the blood goes to the gills only after both chambers",
+   "Plenty in the first, little in the second": "no, because the blood does not lose oxygen between the chambers",
+   "Little in both chambers": "could be, and it fits: it comes from the body and has not reached the gills",
+   "Plenty in both chambers": "no, because the body has used much of it up"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b04"
+ },
+ "5cfa24bef3": {
+  "retell": "Octopus and horseshoe crab blood goes blue when it takes up oxygen; I name the metal that carries the oxygen.",
+  "guessed": [
+   "That our own blood uses iron and is red"
+  ],
+  "could_be": [
+   "copper",
+   "cobalt, by its blue name"
+  ],
+  "fits": {
+   "Cobalt": "could be for one who goes by 'cobalt blue', but school teaches that copper goes blue-green",
+   "Copper": "could be, and best: copper compounds are blue",
+   "Zinc": "no, because zinc compounds are white",
+   "Iron": "no, because iron makes blood red"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b09"
+ },
+ "02fba16fd1": {
+  "retell": "The icefish has clear blood that can carry only a tenth of the usual oxygen; I must say what about its body makes up for it.",
+  "guessed": [
+   "That very cold water holds more oxygen",
+   "Whether it is about taking oxygen in or moving it round: 'get enough oxygen round its body' says the second"
+  ],
+  "could_be": [
+   "A very big heart that pumps a lot of blood",
+   "Wide blood vessels and more blood",
+   "Bare skin that takes in oxygen",
+   "Extra large gills",
+   "A slow life that needs little"
+  ],
+  "fits": {
+   "Blood that carries its oxygen on copper": "no, because such blood is blue, and this is clear as water",
+   "A swim bladder that stores spare oxygen": "unlikely: a store does not send oxygen 'round its body'",
+   "A lung for gulping air at the surface": "no, because the sea there is often under ice, and air in a lung would still have to be carried by the blood",
+   "An extra-large heart pumping more blood": "yes: if each drop carries little, more drops must go round"
+  },
+  "left_asking": "none that matters more; one could ask why it lost its red blood at all",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b12"
+ },
+ "6475d7434c": {
   "retell": "A giraffe's heart has to push twice as hard as others, but it is not heavier for the animal's size. How is it built for it?",
   "guessed": [
    "that a thick wall round a small space can push harder"
@@ -153,22 +170,5 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b03"
- },
- "d3aaefbf11": {
-  "retell": "A goldfish's blood goes heart, gills, body, heart in one loop; the body uses up much of the oxygen. How much is in the blood in the heart?",
-  "guessed": [],
-  "could_be": [
-   "little, in both chambers"
-  ],
-  "fits": {
-   "Little in the first, plenty in the second": "no, because the blood goes to the gills only after both chambers",
-   "Plenty in the first, little in the second": "no, because the blood does not lose oxygen between the chambers",
-   "Little in both chambers": "could be, and it fits: it comes from the body and has not reached the gills",
-   "Plenty in both chambers": "no, because the body has used much of it up"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b04"
  }
 }

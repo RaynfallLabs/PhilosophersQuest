@@ -1,25 +1,4 @@
 {
- "cd5124f4ea": {
-  "retell": "Ruminants chew cud and have a stomach in four parts. I must pick which African plant-eater is one too.",
-  "guessed": [
-   "Nothing; the stem explains the word"
-  ],
-  "could_be": [
-   "The giraffe",
-   "An antelope or the wildebeest",
-   "The African buffalo"
-  ],
-  "fits": {
-   "The elephant": "no, because it does not chew cud",
-   "The rhinoceros": "no, because it is kin of the horse",
-   "The zebra": "no, because it is a horse, with one stomach",
-   "The giraffe": "could be; kin of deer, with split hooves"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b03"
- },
  "a1933e1187": {
   "retell": "A big swamp bird eats leaves, and germs in a pouch before its stomach break them down. I am to name another animal whose food is broken down by germs before the acid stomach.",
   "guessed": [
@@ -42,51 +21,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b05"
- },
- "ef240a4e27": {
-  "retell": "A rabbit drops two kinds of droppings and eats the soft ones in its burrow; I say why.",
-  "guessed": [
-   "That it eats grass, which is hard to digest",
-   "That the soft ones still hold food"
-  ],
-  "could_be": [
-   "to get the food and vitamins it missed the first time",
-   "to keep the burrow clean",
-   "to hide its smell from hunters",
-   "to get water"
-  ],
-  "fits": {
-   "To hide its scent from foxes and hawks": "could be by the burrow, but then it would eat the dry ones too, and hawks hunt by sight",
-   "To digest that food a second time": "could be, and best: soft ones still hold food",
-   "To build up fat for the winter": "no, because nothing in the stem speaks of winter",
-   "Because it is short of other food": "could be, but it is told as a thing every rabbit usually does"
-  },
-  "left_asking": "Why did it not get the good of the food the first time? (a lesser question)",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b09"
- },
- "e2447bd4db": {
-  "retell": "An elephant has two tusks that grow all its life; I must say what part of the body a tusk really is.",
-  "guessed": [
-   "Nothing"
-  ],
-  "could_be": [
-   "Teeth",
-   "Horns",
-   "Bones of the skull",
-   "Hard hair or nail"
-  ],
-  "fits": {
-   "Bones that grow out, like a deer's antlers": "no, because antlers are shed each year, and these grow all its life",
-   "Horns, like the horn of a rhinoceros": "no, because horn is made of the stuff of hair, and tusks are ivory; the thing being tested",
-   "Front teeth, the incisors, grown long": "yes: they come from the front of the jaw on either side of the trunk",
-   "Canine teeth grown long, like a walrus's": "no, though near; which teeth they are is the thing being tested"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b12"
  },
  "526d894d36": {
   "retell": "An elephant grinds plants with one great cheek tooth on each side of each jaw, each tooth wears away, and I am asked how it is replaced.",
@@ -126,23 +60,6 @@
   "needs": "",
   "batch": "r4_b05"
  },
- "7f1e60719d": {
-  "retell": "A python swallowed a deer much wider than its head. The jaw does not come out of joint. Our lower jaw is one bone. What lets the snake's mouth open so wide?",
-  "guessed": [],
-  "could_be": [
-   "Its lower jaw is two halves joined at the front by a stretchy band, so they spread apart"
-  ],
-  "fits": {
-   "The two halves of its lower jaw spread apart": "yes, ours is one bone, the snake's is not",
-   "Its teeth fold down flat to leave more room": "no, because folded teeth would not widen a mouth past a deer",
-   "Its jaws are bendy cartilage, like a shark's": "no, because snakes have bones, unlike sharks",
-   "Its lower jaw is only muscle, with no bone": "no, because the jaw has joints at the back and snakes have bones"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b05"
- },
  "7a69149817": {
   "retell": "A panda is a bear that eats only bamboo, for 10 to 16 hours a day all year, and moves little. Why so much?",
   "guessed": [
@@ -161,5 +78,88 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b06"
+ },
+ "c6e9b50516": {
+  "retell": "An elephant has two tusks that grow all its life; I must say what part of the body a tusk really is.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Teeth",
+   "Horns",
+   "Bones of the skull",
+   "Hard hair or nail"
+  ],
+  "fits": {
+   "Bones that grow out, like a deer's antlers": "no, because antlers are shed each year, and these grow all its life",
+   "Horns, like the horn of a rhinoceros": "no, because horn is made of the stuff of hair, and tusks are ivory; the thing being tested",
+   "Front teeth, the incisors, grown long": "yes: they come from the front of the jaw on either side of the trunk",
+   "Canine teeth grown long, like a walrus's": "no, though near; which teeth they are is the thing being tested"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b12"
+ },
+ "cd5124f4ea": {
+  "retell": "Ruminants chew cud and have a stomach in four parts. I must pick which African plant-eater is one too.",
+  "guessed": [
+   "Nothing; the stem explains the word"
+  ],
+  "could_be": [
+   "The giraffe",
+   "An antelope or the wildebeest",
+   "The African buffalo"
+  ],
+  "fits": {
+   "The elephant": "no, because it does not chew cud",
+   "The rhinoceros": "no, because it is kin of the horse",
+   "The zebra": "no, because it is a horse, with one stomach",
+   "The giraffe": "could be; kin of deer, with split hooves"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b03"
+ },
+ "9e28eab45b": {
+  "retell": "A python swallowed a deer much wider than its head. The jaw does not come out of joint. Our lower jaw is one bone. What lets the snake's mouth open so wide?",
+  "guessed": [],
+  "could_be": [
+   "Its lower jaw is two halves joined at the front by a stretchy band, so they spread apart"
+  ],
+  "fits": {
+   "The two halves of its lower jaw spread apart": "yes, ours is one bone, the snake's is not",
+   "Its teeth fold down flat to leave more room": "no, because folded teeth would not widen a mouth past a deer",
+   "Its jaws are bendy cartilage, like a shark's": "no, because snakes have bones, unlike sharks",
+   "Its lower jaw is only muscle, with no bone": "no, because the jaw has joints at the back and snakes have bones"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "ef240a4e27": {
+  "retell": "A rabbit drops two kinds of droppings and eats the soft ones in its burrow; I say why.",
+  "guessed": [
+   "That it eats grass, which is hard to digest",
+   "That the soft ones still hold food"
+  ],
+  "could_be": [
+   "to get the food and vitamins it missed the first time",
+   "to keep the burrow clean",
+   "to hide its smell from hunters",
+   "to get water"
+  ],
+  "fits": {
+   "To hide its scent from foxes and hawks": "could be by the burrow, but then it would eat the dry ones too, and hawks hunt by sight",
+   "To digest that food a second time": "could be, and best: soft ones still hold food",
+   "To build up fat for the winter": "no, because nothing in the stem speaks of winter",
+   "Because it is short of other food": "could be, but it is told as a thing every rabbit usually does"
+  },
+  "left_asking": "Why did it not get the good of the food the first time? (a lesser question)",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b09"
  }
 }

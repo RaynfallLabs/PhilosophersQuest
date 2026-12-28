@@ -1,50 +1,4 @@
 {
- "18dbb4b680": {
-  "first": {
-   "question": "Foragers from one hive find two clover fields in the same direction, one about 500 metres away and one about 2 kilometres away. Back in the hive, foragers from both fields dance on the comb to send more bees out. How do the two groups' dances compare?",
-   "answer": "The far field's waggle runs last longer",
-   "choices": [
-    "The far field's waggle runs last longer",
-    "The two groups' dances look just the same",
-    "The far field's waggle runs tilt more steeply",
-    "The near field's foragers do a round dance"
-   ],
-   "context": "The length of the waggle run gives the distance: the farther the food, the longer the bee waggles, roughly a second for each kilometre. The tilt gives only the direction, the same for both fields, and the round dance is kept for food within a few dozen metres of the hive."
-  },
-  "first_hash": "8ef6a763ea",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "8ef6a763ea",
-    "was": {
-     "question": "Foragers from one hive find two clover fields in the same direction, one about 500 metres away and one about 2 kilometres away. Back in the hive, foragers from both fields dance on the comb to send more bees out. How do the two groups' dances compare?",
-     "answer": "The far field's waggle runs last longer",
-     "choices": [
-      "The far field's waggle runs last longer",
-      "The two groups' dances look just the same",
-      "The far field's waggle runs tilt more steeply",
-      "The near field's foragers do a round dance"
-     ],
-     "context": "The length of the waggle run gives the distance: the farther the food, the longer the bee waggles, roughly a second for each kilometre. The tilt gives only the direction, the same for both fields, and the round dance is kept for food within a few dozen metres of the hive."
-    },
-    "why": "Books teach a round dance for near food, so that choice fitted; the stem now says that both groups waggle and that the run is a small copy of the flight, and the round-dance choice is gone."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Books teach that bees do a round dance for near food, and the stem calls one field nearer without saying that 500 metres is well past that. Say that both groups do the waggle dance, running straight and shaking, or change the round-dance choice."
-  },
-  "check": {
-   "of": "767492ae13e8",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://content.ces.ncsu.edu/honey-bee-dance-language",
-    "https://grokipedia.com/page/Waggle_dance"
-   ]
-  }
- },
  "2112efc58a": {
   "first": {
    "question": "White-crowned sparrows sing in local dialects along the coast of California, so that males from different stretches of the coast sing their song in noticeably different ways. Peter Marler raised young males in his laboratory and let them hear only recordings of the dialect sung by another population. What did they sing when grown?",
@@ -87,51 +41,6 @@
    "why": "",
    "sources": [
     "https://www.scilit.com/publications/26053b992e648e6720302fcf718ad9c0"
-   ]
-  }
- },
- "c9e8398848": {
-  "first": {
-   "question": "Katy Payne recorded the elephants at a zoo in Portland, Oregon, in 1984. The tapes showed an old bull and a female in the next enclosure calling back and forth, though nobody standing by the pens had heard the calls. Why had no one heard them?",
-   "answer": "Their pitch was too low for human ears",
-   "choices": [
-    "Their pitch was too low for human ears",
-    "Their pitch was too high for human ears",
-    "They were too soft to carry far",
-    "The zoo's crowds drowned them out"
-   ],
-   "context": "Elephants call in deep rumbles, many of them below 20 hertz, under the lowest pitch human ears can hear; Payne first noticed them as a throbbing in the air. Such low sounds carry far, perhaps 10 kilometres, which helps elephants keep in touch when they are spread out of sight of each other."
-  },
-  "first_hash": "f33c272c06",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f33c272c06",
-    "was": {
-     "question": "Katy Payne recorded the elephants at a zoo in Portland, Oregon, in 1984. The tapes showed an old bull and a female in the next enclosure calling back and forth, though nobody standing by the pens had heard the calls. Why had no one heard them?",
-     "answer": "Their pitch was too low for human ears",
-     "choices": [
-      "Their pitch was too low for human ears",
-      "Their pitch was too high for human ears",
-      "They were too soft to carry far",
-      "The zoo's crowds drowned them out"
-     ],
-     "context": "Elephants call in deep rumbles, many of them below 20 hertz, under the lowest pitch human ears can hear; Payne first noticed them as a throbbing in the air. Such low sounds carry far, perhaps 10 kilometres, which helps elephants keep in touch when they are spread out of sight of each other."
-    },
-    "why": "Too high fitted as well as too low, and it was not clear how a tape could show what nobody heard; the stem now gives the throbbing and the speeded tape, which settle it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Too high fits as well as too low. Say what made her look: 'Standing beside the elephants, Payne had felt a throbbing in the air, like the feeling near the biggest pipes of a church organ.' And say how the calls came to light: that the tapes were played much faster than they were recorded, or drawn as a picture by a machine."
-  },
-  "check": {
-   "of": "202cd2b75d9a",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.kpbs.org/news/2015/08/19/to-decode-elephant-conversation-you-must-feel-the"
    ]
   }
  },
@@ -194,75 +103,6 @@
    "sources": [
     "https://pubmed.ncbi.nlm.nih.gov/7433999/",
     "https://carta.anthropogeny.org/node/309603"
-   ]
-  }
- },
- "58f870b36a": {
-  "first": {
-   "question": "Con Slobodchikoff's team had three women of the same size take turns walking through a colony of Gunnison's prairie dogs near Flagstaff, Arizona. Between walks, each woman changed just one thing, and the prairie dogs' alarm calls changed with it. What did she change?",
-   "answer": "The colour of her shirt",
-   "choices": [
-    "The colour of her shirt",
-    "The hat on her head",
-    "The shoes on her feet",
-    "The scent on her skin"
-   ],
-   "context": "Each woman walked through in a blue, a green and a yellow shirt in turn, and the calls for blue and yellow came out clearly different, so a prairie dog's alarm seems to carry a label for an intruder's colour. Keeping the women's size the same and changing one thing at a time let the team tell what the calls were describing."
-  },
-  "first_hash": "1c8548e52e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1c8548e52e",
-    "was": {
-     "question": "Con Slobodchikoff's team had three women of the same size take turns walking through a colony of Gunnison's prairie dogs near Flagstaff, Arizona. Between walks, each woman changed just one thing, and the prairie dogs' alarm calls changed with it. What did she change?",
-     "answer": "The colour of her shirt",
-     "choices": [
-      "The colour of her shirt",
-      "The hat on her head",
-      "The shoes on her feet",
-      "The scent on her skin"
-     ],
-     "context": "Each woman walked through in a blue, a green and a yellow shirt in turn, and the calls for blue and yellow came out clearly different, so a prairie dog's alarm seems to carry a label for an intruder's colour. Keeping the women's size the same and changing one thing at a time let the team tell what the calls were describing."
-    },
-    "why": "A hat or a scent fitted as well as a shirt; the stem now tells the shirts and the calls, says what was kept the same, and asks what the green and yellow result showed."
-   },
-   {
-    "round": "p2",
-    "from": "591182102f",
-    "was": {
-     "question": "Gunnison's prairie dogs bark an alarm when a person walks into their colony. Con Slobodchikoff's team wanted to know whether the alarm changes with what the walker looks like. Near Flagstaff, Arizona, three women of about the same size walked through a colony again and again, always in blue jeans and sunglasses. Each took turns in a blue, a green and a yellow T-shirt. Whoever wore them, blue shirts and yellow shirts drew clearly different calls. But green and yellow shirts drew calls that were much the same. What did the team think this showed about prairie dogs?",
-     "answer": "They can hardly tell green from yellow",
-     "choices": [
-      "They can hardly tell green from yellow",
-      "They are more afraid of green than of yellow",
-      "They give the same call for every colour",
-      "They know a walker by her face, not her shirt"
-     ],
-     "context": "A prairie dog's eyes pick out blue and yellow well, but green and yellow look much alike to it. So its alarm seems to carry a label for the colour that it sees, and not only a warning. In an earlier test each of four people had worn one colour, and nobody could be sure whether the calls told of the shirt or of the person. This time every woman wore every shirt, so the difference had to come from the shirts."
-    },
-    "why": "Only 55% were told apart; The paper says 'more difficult'"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A hat or a scent fits as well as a shirt. Say what the team wanted to know, whether the calls tell what a walker looks like, and rule the others out: each wore the same jeans, boots and no hat every time, and walked at the same pace; or ask what the change in the calls showed."
-  },
-  "check": {
-   "of": "d8561501a1a8",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://jan.ucc.nau.edu/~shuster/shustercourses/BIO%20666/Documents/Slobochikoff/SlobodchikoffPasekaVerdolin2009.pdf"
-   ],
-   "note": "The stem, the key and the context agree with the paper (blue against yellow p = 0.021, yellow against green p = 0.487; no difference between the three women). The card gives the eyes as the plain cause; the paper says only that the results 'appear to reflect' what a prairie dog can see.",
-   "fix": [
-    [
-     "card: too alike to tell apart, because a prairie dog's eyes",
-     "too alike to tell apart, probably because a prairie dog's eyes",
-     "authors say 'appear to reflect'"
-    ]
    ]
   }
  },
@@ -338,6 +178,166 @@
      "card: answered most often, then held their ground.",
      "answered most often, and mostly held their ground.",
      "'usually' in the abstract"
+    ]
+   ]
+  }
+ },
+ "01d7e32360": {
+  "first": {
+   "question": "Foragers from one hive find two clover fields in the same direction, one about 500 metres away and one about 2 kilometres away. Back in the hive, foragers from both fields dance on the comb to send more bees out. How do the two groups' dances compare?",
+   "answer": "The far field's waggle runs last longer",
+   "choices": [
+    "The far field's waggle runs last longer",
+    "The two groups' dances look just the same",
+    "The far field's waggle runs tilt more steeply",
+    "The near field's foragers do a round dance"
+   ],
+   "context": "The length of the waggle run gives the distance: the farther the food, the longer the bee waggles, roughly a second for each kilometre. The tilt gives only the direction, the same for both fields, and the round dance is kept for food within a few dozen metres of the hive."
+  },
+  "first_hash": "8ef6a763ea",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8ef6a763ea",
+    "was": {
+     "question": "Foragers from one hive find two clover fields in the same direction, one about 500 metres away and one about 2 kilometres away. Back in the hive, foragers from both fields dance on the comb to send more bees out. How do the two groups' dances compare?",
+     "answer": "The far field's waggle runs last longer",
+     "choices": [
+      "The far field's waggle runs last longer",
+      "The two groups' dances look just the same",
+      "The far field's waggle runs tilt more steeply",
+      "The near field's foragers do a round dance"
+     ],
+     "context": "The length of the waggle run gives the distance: the farther the food, the longer the bee waggles, roughly a second for each kilometre. The tilt gives only the direction, the same for both fields, and the round dance is kept for food within a few dozen metres of the hive."
+    },
+    "why": "Books teach a round dance for near food, so that choice fitted; the stem now says that both groups waggle and that the run is a small copy of the flight, and the round-dance choice is gone."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Books teach that bees do a round dance for near food, and the stem calls one field nearer without saying that 500 metres is well past that. Say that both groups do the waggle dance, running straight and shaking, or change the round-dance choice."
+  },
+  "check": {
+   "of": "02faa43a6a82",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://content.ces.ncsu.edu/honey-bee-dance-language",
+    "https://grokipedia.com/page/Waggle_dance"
+   ]
+  }
+ },
+ "c9e8398848": {
+  "first": {
+   "question": "Katy Payne recorded the elephants at a zoo in Portland, Oregon, in 1984. The tapes showed an old bull and a female in the next enclosure calling back and forth, though nobody standing by the pens had heard the calls. Why had no one heard them?",
+   "answer": "Their pitch was too low for human ears",
+   "choices": [
+    "Their pitch was too low for human ears",
+    "Their pitch was too high for human ears",
+    "They were too soft to carry far",
+    "The zoo's crowds drowned them out"
+   ],
+   "context": "Elephants call in deep rumbles, many of them below 20 hertz, under the lowest pitch human ears can hear; Payne first noticed them as a throbbing in the air. Such low sounds carry far, perhaps 10 kilometres, which helps elephants keep in touch when they are spread out of sight of each other."
+  },
+  "first_hash": "f33c272c06",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f33c272c06",
+    "was": {
+     "question": "Katy Payne recorded the elephants at a zoo in Portland, Oregon, in 1984. The tapes showed an old bull and a female in the next enclosure calling back and forth, though nobody standing by the pens had heard the calls. Why had no one heard them?",
+     "answer": "Their pitch was too low for human ears",
+     "choices": [
+      "Their pitch was too low for human ears",
+      "Their pitch was too high for human ears",
+      "They were too soft to carry far",
+      "The zoo's crowds drowned them out"
+     ],
+     "context": "Elephants call in deep rumbles, many of them below 20 hertz, under the lowest pitch human ears can hear; Payne first noticed them as a throbbing in the air. Such low sounds carry far, perhaps 10 kilometres, which helps elephants keep in touch when they are spread out of sight of each other."
+    },
+    "why": "Too high fitted as well as too low, and it was not clear how a tape could show what nobody heard; the stem now gives the throbbing and the speeded tape, which settle it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Too high fits as well as too low. Say what made her look: 'Standing beside the elephants, Payne had felt a throbbing in the air, like the feeling near the biggest pipes of a church organ.' And say how the calls came to light: that the tapes were played much faster than they were recorded, or drawn as a picture by a machine."
+  },
+  "check": {
+   "of": "f53dec06882d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.kpbs.org/news/2015/08/19/to-decode-elephant-conversation-you-must-feel-the"
+   ]
+  }
+ },
+ "58f870b36a": {
+  "first": {
+   "question": "Con Slobodchikoff's team had three women of the same size take turns walking through a colony of Gunnison's prairie dogs near Flagstaff, Arizona. Between walks, each woman changed just one thing, and the prairie dogs' alarm calls changed with it. What did she change?",
+   "answer": "The colour of her shirt",
+   "choices": [
+    "The colour of her shirt",
+    "The hat on her head",
+    "The shoes on her feet",
+    "The scent on her skin"
+   ],
+   "context": "Each woman walked through in a blue, a green and a yellow shirt in turn, and the calls for blue and yellow came out clearly different, so a prairie dog's alarm seems to carry a label for an intruder's colour. Keeping the women's size the same and changing one thing at a time let the team tell what the calls were describing."
+  },
+  "first_hash": "1c8548e52e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1c8548e52e",
+    "was": {
+     "question": "Con Slobodchikoff's team had three women of the same size take turns walking through a colony of Gunnison's prairie dogs near Flagstaff, Arizona. Between walks, each woman changed just one thing, and the prairie dogs' alarm calls changed with it. What did she change?",
+     "answer": "The colour of her shirt",
+     "choices": [
+      "The colour of her shirt",
+      "The hat on her head",
+      "The shoes on her feet",
+      "The scent on her skin"
+     ],
+     "context": "Each woman walked through in a blue, a green and a yellow shirt in turn, and the calls for blue and yellow came out clearly different, so a prairie dog's alarm seems to carry a label for an intruder's colour. Keeping the women's size the same and changing one thing at a time let the team tell what the calls were describing."
+    },
+    "why": "A hat or a scent fitted as well as a shirt; the stem now tells the shirts and the calls, says what was kept the same, and asks what the green and yellow result showed."
+   },
+   {
+    "round": "p2",
+    "from": "591182102f",
+    "was": {
+     "question": "Gunnison's prairie dogs bark an alarm when a person walks into their colony. Con Slobodchikoff's team wanted to know whether the alarm changes with what the walker looks like. Near Flagstaff, Arizona, three women of about the same size walked through a colony again and again, always in blue jeans and sunglasses. Each took turns in a blue, a green and a yellow T-shirt. Whoever wore them, blue shirts and yellow shirts drew clearly different calls. But green and yellow shirts drew calls that were much the same. What did the team think this showed about prairie dogs?",
+     "answer": "They can hardly tell green from yellow",
+     "choices": [
+      "They can hardly tell green from yellow",
+      "They are more afraid of green than of yellow",
+      "They give the same call for every colour",
+      "They know a walker by her face, not her shirt"
+     ],
+     "context": "A prairie dog's eyes pick out blue and yellow well, but green and yellow look much alike to it. So its alarm seems to carry a label for the colour that it sees, and not only a warning. In an earlier test each of four people had worn one colour, and nobody could be sure whether the calls told of the shirt or of the person. This time every woman wore every shirt, so the difference had to come from the shirts."
+    },
+    "why": "Only 55% were told apart; The paper says 'more difficult'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A hat or a scent fits as well as a shirt. Say what the team wanted to know, whether the calls tell what a walker looks like, and rule the others out: each wore the same jeans, boots and no hat every time, and walked at the same pace; or ask what the change in the calls showed."
+  },
+  "check": {
+   "of": "b41bd28aaa52",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://jan.ucc.nau.edu/~shuster/shustercourses/BIO%20666/Documents/Slobochikoff/SlobodchikoffPasekaVerdolin2009.pdf"
+   ],
+   "note": "The stem, the key and the context agree with the paper (blue against yellow p = 0.021, yellow against green p = 0.487; no difference between the three women). The card gives the eyes as the plain cause; the paper says only that the results 'appear to reflect' what a prairie dog can see.",
+   "fix": [
+    [
+     "card: too alike to tell apart, because a prairie dog's eyes",
+     "too alike to tell apart, probably because a prairie dog's eyes",
+     "authors say 'appear to reflect'"
     ]
    ]
   }

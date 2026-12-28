@@ -45,52 +45,6 @@
    ]
   }
  },
- "e718588a2e": {
-  "first": {
-   "question": "A tiny mollusc larva drifts in the sea, its soft body topped by a little shell. Over about two hours, the hump of its body, shell and all, turns half a circle while its head and foot stay put, so that its anus ends up over its head. Which mollusc is it the larva of?",
-   "answer": "A limpet",
-   "choices": [
-    "A limpet",
-    "A mussel",
-    "A chiton",
-    "A nautilus"
-   ],
-   "context": "The twist, called torsion, marks the gastropods, the snails, slugs and limpets, which make up more than half of all named molluscs; it carries the anus and the mantle cavity round over the head, and in one limpet it is done in about two hours. A mussel grows two hinged shells and a chiton eight plates, but neither one twists. Why the twist evolved is still argued, and Walter Garstang thought it let the larva pull its head into its shell first."
-  },
-  "first_hash": "8be0c57137",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "8be0c57137",
-    "was": {
-     "question": "A tiny mollusc larva drifts in the sea, its soft body topped by a little shell. Over about two hours, the hump of its body, shell and all, turns half a circle while its head and foot stay put, so that its anus ends up over its head. Which mollusc is it the larva of?",
-     "answer": "A limpet",
-     "choices": [
-      "A limpet",
-      "A mussel",
-      "A chiton",
-      "A nautilus"
-     ],
-     "context": "The twist, called torsion, marks the gastropods, the snails, slugs and limpets, which make up more than half of all named molluscs; it carries the anus and the mantle cavity round over the head, and in one limpet it is done in about two hours. A mussel grows two hinged shells and a chiton eight plates, but neither one twists. Why the twist evolved is still argued, and Walter Garstang thought it let the larva pull its head into its shell first."
-    },
-    "why": "Nothing said which molluscs twist, and the coiled nautilus drew the eye. The stem now says that only the snails and their kin do it, and what the grown animal is like, which shuts out the two-part, the eight-part and the coiled shell. Key the same."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The twist is taught in no school class, and nothing leads from it to a limpet; the coiled nautilus draws the eye instead. Say: 'Of all the molluscs, only the gastropods, the snails and their kin, make this twist.' Then the question asks fairly which of the four is a snail's kin though its shell is a plain cone."
-  },
-  "check": {
-   "of": "81976bfc41bc",
-   "round": "k4",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Torsion_(gastropod)",
-    "https://bioone.org/journals/invertebrate-biology/volume-119/issue-2/j.1744-7410.2000.tb00006.x/Torsion-in-Patella-caerulea-Mollusca-Patellogastropoda--ontogenetic-process-timing/10.1111/j.1744-7410.2000.tb00006.x.full"
-   ]
-  }
- },
  "9a4cfbed0f": {
   "first": {
    "question": "A chambered nautilus walls off a new chamber behind its body as its shell grows, and the chamber starts out full of liquid. To keep from growing heavier in the water, the nautilus empties it through the siphuncle, a living tube that threads through every chamber. How does the siphuncle empty the chamber?",
@@ -352,6 +306,52 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Clitellum",
     "https://grokipedia.com/page/Clitellum"
+   ]
+  }
+ },
+ "f0322e5511": {
+  "first": {
+   "question": "A tiny mollusc larva drifts in the sea, its soft body topped by a little shell. Over about two hours, the hump of its body, shell and all, turns half a circle while its head and foot stay put, so that its anus ends up over its head. Which mollusc is it the larva of?",
+   "answer": "A limpet",
+   "choices": [
+    "A limpet",
+    "A mussel",
+    "A chiton",
+    "A nautilus"
+   ],
+   "context": "The twist, called torsion, marks the gastropods, the snails, slugs and limpets, which make up more than half of all named molluscs; it carries the anus and the mantle cavity round over the head, and in one limpet it is done in about two hours. A mussel grows two hinged shells and a chiton eight plates, but neither one twists. Why the twist evolved is still argued, and Walter Garstang thought it let the larva pull its head into its shell first."
+  },
+  "first_hash": "8be0c57137",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8be0c57137",
+    "was": {
+     "question": "A tiny mollusc larva drifts in the sea, its soft body topped by a little shell. Over about two hours, the hump of its body, shell and all, turns half a circle while its head and foot stay put, so that its anus ends up over its head. Which mollusc is it the larva of?",
+     "answer": "A limpet",
+     "choices": [
+      "A limpet",
+      "A mussel",
+      "A chiton",
+      "A nautilus"
+     ],
+     "context": "The twist, called torsion, marks the gastropods, the snails, slugs and limpets, which make up more than half of all named molluscs; it carries the anus and the mantle cavity round over the head, and in one limpet it is done in about two hours. A mussel grows two hinged shells and a chiton eight plates, but neither one twists. Why the twist evolved is still argued, and Walter Garstang thought it let the larva pull its head into its shell first."
+    },
+    "why": "Nothing said which molluscs twist, and the coiled nautilus drew the eye. The stem now says that only the snails and their kin do it, and what the grown animal is like, which shuts out the two-part, the eight-part and the coiled shell. Key the same."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The twist is taught in no school class, and nothing leads from it to a limpet; the coiled nautilus draws the eye instead. Say: 'Of all the molluscs, only the gastropods, the snails and their kin, make this twist.' Then the question asks fairly which of the four is a snail's kin though its shell is a plain cone."
+  },
+  "check": {
+   "of": "627f144bad24",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Torsion_(gastropod)",
+    "https://bioone.org/journals/invertebrate-biology/volume-119/issue-2/j.1744-7410.2000.tb00006.x/Torsion-in-Patella-caerulea-Mollusca-Patellogastropoda--ontogenetic-process-timing/10.1111/j.1744-7410.2000.tb00006.x.full"
    ]
   }
  }

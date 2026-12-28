@@ -60,40 +60,6 @@
   "needs": "",
   "batch": "r4_b03"
  },
- "64feea62df": {
-  "retell": "Bats are not blind; echoes from a midge carry a few metres and even a wood's edge only 100 metres. What can eyes do that echoes cannot?",
-  "guessed": [],
-  "could_be": [
-   "see far-off things, such as hills, to find its way"
-  ],
-  "fits": {
-   "Spot a moth hidden behind a thick leaf": "no, because eyes cannot see through a leaf",
-   "Pick out midges on a pitch-dark night": "no, because there is no light to see by",
-   "Guide it through a cave with no light": "no, because eyes are no use with no light",
-   "Show it hills and treetops far away": "could be, and it fits: far beyond 100 metres"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b04"
- },
- "9c5784b3d8": {
-  "retell": "Storks leave Germany for winter; some said they slept in mud. In 1822 one was shot that already had a weapon through its neck from its winter home. What was it?",
-  "guessed": [],
-  "could_be": [
-   "A spear or arrow from Africa"
-  ],
-  "fits": {
-   "A bone harpoon from Greenland": "no, because Greenland is no winter home for a bird of frogs and insects",
-   "A fish spear from a German lake": "no, because it was wounded in its winter home, not in Germany",
-   "An iron arrow from Siberia": "no, because Siberia is colder than Germany in winter",
-   "A wooden spear from Africa": "yes, a warm winter home"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b06"
- },
  "fcc7d112ef": {
   "retell": "Goldfish learned over four weeks that a lever gave food for one set hour a day, pressed more as the hour came near, and went on pressing at that hour after the food stopped.",
   "guessed": [
@@ -114,6 +80,40 @@
   "needs": "",
   "batch": "r6_b01"
  },
+ "9c5784b3d8": {
+  "retell": "Storks leave Germany for winter; some said they slept in mud. In 1822 one was shot that already had a weapon through its neck from its winter home. What was it?",
+  "guessed": [],
+  "could_be": [
+   "A spear or arrow from Africa"
+  ],
+  "fits": {
+   "A bone harpoon from Greenland": "no, because Greenland is no winter home for a bird of frogs and insects",
+   "A fish spear from a German lake": "no, because it was wounded in its winter home, not in Germany",
+   "An iron arrow from Siberia": "no, because Siberia is colder than Germany in winter",
+   "A wooden spear from Africa": "yes, a warm winter home"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
+ },
+ "13604f75bb": {
+  "retell": "Bats are not blind; echoes from a midge carry a few metres and even a wood's edge only 100 metres. What can eyes do that echoes cannot?",
+  "guessed": [],
+  "could_be": [
+   "see far-off things, such as hills, to find its way"
+  ],
+  "fits": {
+   "Spot a moth hidden behind a thick leaf": "no, because eyes cannot see through a leaf",
+   "Pick out midges on a pitch-dark night": "no, because there is no light to see by",
+   "Guide it through a cave with no light": "no, because eyes are no use with no light",
+   "Show it hills and treetops far away": "could be, and it fits: far beyond 100 metres"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b04"
+ },
  "0e4db424fa": {
   "retell": "Sums said that insect flight was impossible; they left out all the sweeping and whirling of real wings; what wings did they assume?",
   "guessed": [],
@@ -124,7 +124,7 @@
    "Folding wings, like a bat's": "no, because folding wings move, and the sums left out all movement",
    "Spinning blades, like a propeller's": "no, because spinning is movement",
    "Flapping wings, like a sparrow's": "no, because flapping is what was left out",
-   "Stiff wings, like an aeroplane's": "yes: wings with no sweep and no whirl"
+   "Stiff wings, like an airplane's": "yes: wings with no sweep and no whirl"
   },
   "left_asking": "none",
   "verdict": "clear",

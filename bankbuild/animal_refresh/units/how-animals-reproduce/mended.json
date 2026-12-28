@@ -170,69 +170,7 @@
    ]
   }
  },
- "c3ea34dd1c": {
-  "first": {
-   "question": "Many reef corals send tiny bundles floating up to the sea's surface, each holding both a colony's eggs and its sperm. Russell Babcock and Andrew Heyward, two young coral scientists, studied four kinds of reef coral on the Great Barrier Reef in 1984, each of which makes both eggs and sperm. What did they find about the eggs of all four kinds?",
-   "answer": "Most were fertilised by other colonies' sperm",
-   "choices": [
-    "Most were fertilised by other colonies' sperm",
-    "Most were fertilised by their own colony's sperm",
-    "Most grew into young with no sperm at all",
-    "Most died unless sperm met them within minutes"
-   ],
-   "context": "Cross-fertilisation was the main way in all four kinds, and one, Montipora digitata, took no sperm from its own colony at all; the eggs could still be fertilised at least six hours after spawning. In the corals that send up bundles, spawning within the same few hours lets an egg meet sperm from other colonies when the bundles break apart at the surface. Babcock was one of the young team, with Peter Harrison, who in 1981 first recorded many of the reef's corals spawning together."
-  },
-  "first_hash": "beffd6969e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "beffd6969e",
-    "was": {
-     "question": "Many reef corals send tiny bundles floating up to the sea's surface, each holding both a colony's eggs and its sperm. Russell Babcock and Andrew Heyward, two young coral scientists, studied four kinds of reef coral on the Great Barrier Reef in 1984, each of which makes both eggs and sperm. What did they find about the eggs of all four kinds?",
-     "answer": "Most were fertilised by other colonies' sperm",
-     "choices": [
-      "Most were fertilised by other colonies' sperm",
-      "Most were fertilised by their own colony's sperm",
-      "Most grew into young with no sperm at all",
-      "Most died unless sperm met them within minutes"
-     ],
-     "context": "Cross-fertilisation was the main way in all four kinds, and one, Montipora digitata, took no sperm from its own colony at all; the eggs could still be fertilised at least six hours after spawning. In the corals that send up bundles, spawning within the same few hours lets an egg meet sperm from other colonies when the bundles break apart at the surface. Babcock was one of the young team, with Peter Harrison, who in 1981 first recorded many of the reef's corals spawning together."
-    },
-    "why": "Nothing said what the two wanted to know, and eggs packed with sperm pointed to a wrong choice. The stem now gives the puzzle (why let go together, if each colony has both?), what they did and what it bears on. Same finding, key reworded."
-   },
-   {
-    "round": "p3",
-    "from": "1682a53215",
-    "was": {
-     "question": "Reef corals are animals that live joined together in colonies, and a colony stays fixed to the reef for life. It cannot go looking for a mate. In many kinds each colony makes both eggs and sperm, so it might seem to need no other. Yet colonies of the same kind, all over a reef, let their eggs and sperm go into the sea at almost the same time. Andrew Heyward and Russell Babcock tested four such kinds from the Great Barrier Reef. They kept some eggs with sperm from their own colony only. To others they added eggs and sperm from another colony. The result helps to explain the timing. What was it?",
-     "answer": "More eggs grew when two colonies mixed",
-     "choices": [
-      "More eggs grew when two colonies mixed",
-      "More eggs grew when a colony was alone",
-      "Just as many eggs grew either way",
-      "Hardly any eggs grew either way"
-     ],
-     "context": "In all four kinds more eggs were fertilised, and began to grow, when another colony's sperm was there. One kind took no sperm from its own colony at all. So a coral that let its eggs go by itself might lose most of them. Eggs and sperm last only a few hours in the sea, and when all the colonies of a kind let go together, they have the best chance to meet."
-    },
-    "why": "mushroom corals live singly"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what the two were asking: they mixed eggs with sperm of the same colony, and with sperm of other colonies of the same kind, to see which would make young. As told, 'what did they find about the eggs' could be asking for anything, and eggs and sperm in one bundle point to a wrong choice."
-  },
-  "check": {
-   "of": "b6059b9a3ccb",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://researchonline.jcu.edu.au/24209/",
-    "https://en.wikipedia.org/wiki/Mushroom_coral"
-   ]
-  }
- },
- "898f77da94": {
+ "5666f43150": {
   "first": {
    "question": "A Linckia sea star on a Pacific reef sheds one of its arms. The arm breaks off about 2.5 centimetres out from the centre of the sea star's body, so it keeps no part of that centre. About a year later, what has become of the two pieces?",
    "answer": "Both pieces are now whole sea stars",
@@ -300,7 +238,7 @@
    "needs": "The stem stresses that the arm has no part of the centre, which reads as the reason it would die, and that is one of the choices. Say how it stands with others: in most sea stars a lost arm can do nothing without a piece of the centre, but Linckia sheds arms on purpose, and it is one of its ways to breed."
   },
   "check": {
-   "of": "18e1a667e78e",
+   "of": "b19c52819089",
    "round": "k7",
    "verdict": "pass",
    "why": "",
@@ -308,6 +246,68 @@
     "https://en.wikipedia.org/wiki/Asexual_reproduction_in_starfish",
     "https://en.wikipedia.org/wiki/Linckia_multifora",
     "https://www.floridamuseum.ufl.edu/iz/2012/11/07/from-the-field-in-the-sea-comets-become-stars/"
+   ]
+  }
+ },
+ "c3ea34dd1c": {
+  "first": {
+   "question": "Many reef corals send tiny bundles floating up to the sea's surface, each holding both a colony's eggs and its sperm. Russell Babcock and Andrew Heyward, two young coral scientists, studied four kinds of reef coral on the Great Barrier Reef in 1984, each of which makes both eggs and sperm. What did they find about the eggs of all four kinds?",
+   "answer": "Most were fertilised by other colonies' sperm",
+   "choices": [
+    "Most were fertilised by other colonies' sperm",
+    "Most were fertilised by their own colony's sperm",
+    "Most grew into young with no sperm at all",
+    "Most died unless sperm met them within minutes"
+   ],
+   "context": "Cross-fertilisation was the main way in all four kinds, and one, Montipora digitata, took no sperm from its own colony at all; the eggs could still be fertilised at least six hours after spawning. In the corals that send up bundles, spawning within the same few hours lets an egg meet sperm from other colonies when the bundles break apart at the surface. Babcock was one of the young team, with Peter Harrison, who in 1981 first recorded many of the reef's corals spawning together."
+  },
+  "first_hash": "beffd6969e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "beffd6969e",
+    "was": {
+     "question": "Many reef corals send tiny bundles floating up to the sea's surface, each holding both a colony's eggs and its sperm. Russell Babcock and Andrew Heyward, two young coral scientists, studied four kinds of reef coral on the Great Barrier Reef in 1984, each of which makes both eggs and sperm. What did they find about the eggs of all four kinds?",
+     "answer": "Most were fertilised by other colonies' sperm",
+     "choices": [
+      "Most were fertilised by other colonies' sperm",
+      "Most were fertilised by their own colony's sperm",
+      "Most grew into young with no sperm at all",
+      "Most died unless sperm met them within minutes"
+     ],
+     "context": "Cross-fertilisation was the main way in all four kinds, and one, Montipora digitata, took no sperm from its own colony at all; the eggs could still be fertilised at least six hours after spawning. In the corals that send up bundles, spawning within the same few hours lets an egg meet sperm from other colonies when the bundles break apart at the surface. Babcock was one of the young team, with Peter Harrison, who in 1981 first recorded many of the reef's corals spawning together."
+    },
+    "why": "Nothing said what the two wanted to know, and eggs packed with sperm pointed to a wrong choice. The stem now gives the puzzle (why let go together, if each colony has both?), what they did and what it bears on. Same finding, key reworded."
+   },
+   {
+    "round": "p3",
+    "from": "1682a53215",
+    "was": {
+     "question": "Reef corals are animals that live joined together in colonies, and a colony stays fixed to the reef for life. It cannot go looking for a mate. In many kinds each colony makes both eggs and sperm, so it might seem to need no other. Yet colonies of the same kind, all over a reef, let their eggs and sperm go into the sea at almost the same time. Andrew Heyward and Russell Babcock tested four such kinds from the Great Barrier Reef. They kept some eggs with sperm from their own colony only. To others they added eggs and sperm from another colony. The result helps to explain the timing. What was it?",
+     "answer": "More eggs grew when two colonies mixed",
+     "choices": [
+      "More eggs grew when two colonies mixed",
+      "More eggs grew when a colony was alone",
+      "Just as many eggs grew either way",
+      "Hardly any eggs grew either way"
+     ],
+     "context": "In all four kinds more eggs were fertilised, and began to grow, when another colony's sperm was there. One kind took no sperm from its own colony at all. So a coral that let its eggs go by itself might lose most of them. Eggs and sperm last only a few hours in the sea, and when all the colonies of a kind let go together, they have the best chance to meet."
+    },
+    "why": "mushroom corals live singly"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the two were asking: they mixed eggs with sperm of the same colony, and with sperm of other colonies of the same kind, to see which would make young. As told, 'what did they find about the eggs' could be asking for anything, and eggs and sperm in one bundle point to a wrong choice."
+  },
+  "check": {
+   "of": "4bdcd4d010c4",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://researchonline.jcu.edu.au/24209/",
+    "https://en.wikipedia.org/wiki/Mushroom_coral"
    ]
   }
  }

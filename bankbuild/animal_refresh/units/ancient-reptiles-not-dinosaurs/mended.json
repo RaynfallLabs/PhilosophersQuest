@@ -1,51 +1,4 @@
 {
- "6fc26a4544": {
-  "first": {
-   "question": "Mosasaurs hunted in the seas for about the last 30 million years of the age of dinosaurs. The biggest grew more than 12 metres long, and they swam with four paddle-shaped limbs and a powerful tail. What kind of reptile was a mosasaur?",
-   "answer": "A giant lizard",
-   "choices": [
-    "A giant lizard",
-    "A giant crocodile",
-    "A giant dinosaur",
-    "A giant turtle"
-   ],
-   "context": "Mosasaurs were lizards that took to the sea about 100 million years ago. Their closest living kin are the monitor lizards, such as the Komodo dragon, or the snakes; scientists still debate which. They were not dinosaurs, crocodiles or turtles."
-  },
-  "first_hash": "a14f4b153f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a14f4b153f",
-    "was": {
-     "question": "Mosasaurs hunted in the seas for about the last 30 million years of the age of dinosaurs. The biggest grew more than 12 metres long, and they swam with four paddle-shaped limbs and a powerful tail. What kind of reptile was a mosasaur?",
-     "answer": "A giant lizard",
-     "choices": [
-      "A giant lizard",
-      "A giant crocodile",
-      "A giant dinosaur",
-      "A giant turtle"
-     ],
-     "context": "Mosasaurs were lizards that took to the sea about 100 million years ago. Their closest living kin are the monitor lizards, such as the Komodo dragon, or the snakes; scientists still debate which. They were not dinosaurs, crocodiles or turtles."
-    },
-    "why": "A long hunter with a strong tail sounded like a crocodile and no mark of a lizard was given; the stem now gives the skull and the scales."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Give one mark of a lizard: its skull and hinged jaws are like those of today's monitor lizards, and its skin had tiny scales. As told, a long hunter with a powerful tail is a crocodile."
-  },
-  "check": {
-   "of": "0e2a121fe071",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Mosasaur",
-    "https://en.wikipedia.org/wiki/Mosasaurus",
-    "https://grokipedia.com/page/Mosasaur"
-   ]
-  }
- },
  "0737cd00e7": {
   "first": {
    "question": "Ichthyosaurs were sea reptiles of the dinosaur age that swam on flippers and came up to the surface to breathe air. How did a mother ichthyosaur have her young?",
@@ -137,113 +90,6 @@
    ]
   }
  },
- "732d0be001": {
-  "first": {
-   "question": "Deinosuchus lived in North America about 75 million years ago, late in the age of dinosaurs. The biggest grew about 10 metres long, and its tooth marks have been found on the bones of dinosaurs. Which living animals are its closest kin?",
-   "answer": "Crocodiles and alligators",
-   "choices": [
-    "Crocodiles and alligators",
-    "Komodo dragons and iguanas",
-    "Sea turtles and tortoises",
-    "Ostriches and other birds"
-   ],
-   "context": "Deinosuchus, whose name means 'terrible crocodile', was a giant cousin of today's crocodiles and alligators; scientists still debate whether it was an early alligator relative or an older cousin of the whole crocodile family. Sarcosuchus, the 'SuperCroc' of Africa, about 9 metres long, was another giant crocodile relative. Neither was a dinosaur."
-  },
-  "first_hash": "63f0de5420",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "63f0de5420",
-    "was": {
-     "question": "Deinosuchus lived in North America about 75 million years ago, late in the age of dinosaurs. The biggest grew about 10 metres long, and its tooth marks have been found on the bones of dinosaurs. Which living animals are its closest kin?",
-     "answer": "Crocodiles and alligators",
-     "choices": [
-      "Crocodiles and alligators",
-      "Komodo dragons and iguanas",
-      "Sea turtles and tortoises",
-      "Ostriches and other birds"
-     ],
-     "context": "Deinosuchus, whose name means 'terrible crocodile', was a giant cousin of today's crocodiles and alligators; scientists still debate whether it was an early alligator relative or an older cousin of the whole crocodile family. Sarcosuchus, the 'SuperCroc' of Africa, about 9 metres long, was another giant crocodile relative. Neither was a dinosaur."
-    },
-    "why": "The stem never said what sort of animal it was or how it lived; it now does, and says that it was no dinosaur."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Picture it: a huge reptile that lay in wait in rivers and swamps, with bony plates down its back, and that was no dinosaur itself. Now it could be a meat-eating dinosaur, whose closest living kin are birds, or a giant sea lizard, kin of the monitors."
-  },
-  "check": {
-   "of": "61b5d7d4a95a",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Deinosuchus"
-   ]
-  }
- },
- "2dd9be1cc5": {
-  "first": {
-   "question": "Temnodontosaurus, an ichthyosaur about 9 metres long, hunted in the seas about 190 million years ago. The bony rings that held its eyes survive in its fossil skulls. About how wide was each eye?",
-   "answer": "As wide as a dinner plate",
-   "choices": [
-    "As wide as a dinner plate",
-    "As wide as a grapefruit",
-    "As wide as a tennis ball",
-    "As wide as a bicycle wheel"
-   ],
-   "context": "Temnodontosaurus's eyes were about 25 centimetres across, as wide as a dinner plate and rivalling the eyes of the colossal squid. No other animal with a backbone, living or extinct, is known to have had bigger eyes."
-  },
-  "first_hash": "1323b3a6ca",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1323b3a6ca",
-    "was": {
-     "question": "Temnodontosaurus, an ichthyosaur about 9 metres long, hunted in the seas about 190 million years ago. The bony rings that held its eyes survive in its fossil skulls. About how wide was each eye?",
-     "answer": "As wide as a dinner plate",
-     "choices": [
-      "As wide as a dinner plate",
-      "As wide as a grapefruit",
-      "As wide as a tennis ball",
-      "As wide as a bicycle wheel"
-     ],
-     "context": "Temnodontosaurus's eyes were about 25 centimetres across, as wide as a dinner plate and rivalling the eyes of the colossal squid. No other animal with a backbone, living or extinct, is known to have had bigger eyes."
-    },
-    "why": "The bare size could not be reasoned out; the stem now tells it and asks how anyone can know it, when eyes rot away."
-   },
-   {
-    "round": "p2",
-    "from": "bf437689f0",
-    "was": {
-     "question": "Temnodontosaurus was a sea reptile of the dinosaur age, shaped like a dolphin but about 9 metres long. Each of its eyes was about the width of a dinner plate. Even a blue whale, a far bigger animal, has eyes less than half as wide. Eyes are soft, and they rot away when an animal dies. What shows scientists how wide these eyes were?",
-     "answer": "Rings of bone that sat in its eyes",
-     "choices": [
-      "Rings of bone that sat in its eyes",
-      "The length of its whole skeleton",
-      "The size of a dolphin's eyes today",
-      "The size of its teeth and jaws"
-     ],
-     "context": "A ring of thin bone helped each eye keep its shape, and the rings lasted as fossils. The biggest are at least 25 centimetres across. No other animal with a backbone, living or extinct, is known to have had bigger eyes. Big eyes take in more light, so they may have helped it hunt in deep, dim water."
-    },
-    "why": "whale figures run 11-15 cm"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what an ichthyosaur was and give a measure: 'a sea reptile shaped like a dolphin, with a skull about as long as a tall man, that hunted in deep, dim water. Its eyes are among the largest known of any animal.' That rules out the tennis ball and the grapefruit, and the skull the bicycle wheel. Or give the size and ask what such eyes were good for."
-  },
-  "check": {
-   "of": "75e30265f807",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.guinnessworldrecords.com/world-records/716787-largest-eyes-on-a-living-vertebrate",
-    "https://www.guinnessworldrecords.com/world-records/495131-largest-reptile-eyes"
-   ]
-  }
- },
  "7f43a6265d": {
   "first": {
    "question": "Pteranodon flew over the sea that once covered Kansas about 85 million years ago and caught fish, whose bones have been found inside its fossils. What were its long, pointed jaws like?",
@@ -320,6 +166,160 @@
     "https://en.wikipedia.org/wiki/Pteranodon",
     "https://grokipedia.com/page/Pteranodon",
     "https://grokipedia.com/page/Pterosaur"
+   ]
+  }
+ },
+ "eec3078282": {
+  "first": {
+   "question": "Mosasaurs hunted in the seas for about the last 30 million years of the age of dinosaurs. The biggest grew more than 12 metres long, and they swam with four paddle-shaped limbs and a powerful tail. What kind of reptile was a mosasaur?",
+   "answer": "A giant lizard",
+   "choices": [
+    "A giant lizard",
+    "A giant crocodile",
+    "A giant dinosaur",
+    "A giant turtle"
+   ],
+   "context": "Mosasaurs were lizards that took to the sea about 100 million years ago. Their closest living kin are the monitor lizards, such as the Komodo dragon, or the snakes; scientists still debate which. They were not dinosaurs, crocodiles or turtles."
+  },
+  "first_hash": "a14f4b153f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a14f4b153f",
+    "was": {
+     "question": "Mosasaurs hunted in the seas for about the last 30 million years of the age of dinosaurs. The biggest grew more than 12 metres long, and they swam with four paddle-shaped limbs and a powerful tail. What kind of reptile was a mosasaur?",
+     "answer": "A giant lizard",
+     "choices": [
+      "A giant lizard",
+      "A giant crocodile",
+      "A giant dinosaur",
+      "A giant turtle"
+     ],
+     "context": "Mosasaurs were lizards that took to the sea about 100 million years ago. Their closest living kin are the monitor lizards, such as the Komodo dragon, or the snakes; scientists still debate which. They were not dinosaurs, crocodiles or turtles."
+    },
+    "why": "A long hunter with a strong tail sounded like a crocodile and no mark of a lizard was given; the stem now gives the skull and the scales."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give one mark of a lizard: its skull and hinged jaws are like those of today's monitor lizards, and its skin had tiny scales. As told, a long hunter with a powerful tail is a crocodile."
+  },
+  "check": {
+   "of": "0e0f2d3a0f92",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mosasaur",
+    "https://en.wikipedia.org/wiki/Mosasaurus",
+    "https://grokipedia.com/page/Mosasaur"
+   ]
+  }
+ },
+ "e44a38694a": {
+  "first": {
+   "question": "Temnodontosaurus, an ichthyosaur about 9 metres long, hunted in the seas about 190 million years ago. The bony rings that held its eyes survive in its fossil skulls. About how wide was each eye?",
+   "answer": "As wide as a dinner plate",
+   "choices": [
+    "As wide as a dinner plate",
+    "As wide as a grapefruit",
+    "As wide as a tennis ball",
+    "As wide as a bicycle wheel"
+   ],
+   "context": "Temnodontosaurus's eyes were about 25 centimetres across, as wide as a dinner plate and rivalling the eyes of the colossal squid. No other animal with a backbone, living or extinct, is known to have had bigger eyes."
+  },
+  "first_hash": "1323b3a6ca",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1323b3a6ca",
+    "was": {
+     "question": "Temnodontosaurus, an ichthyosaur about 9 metres long, hunted in the seas about 190 million years ago. The bony rings that held its eyes survive in its fossil skulls. About how wide was each eye?",
+     "answer": "As wide as a dinner plate",
+     "choices": [
+      "As wide as a dinner plate",
+      "As wide as a grapefruit",
+      "As wide as a tennis ball",
+      "As wide as a bicycle wheel"
+     ],
+     "context": "Temnodontosaurus's eyes were about 25 centimetres across, as wide as a dinner plate and rivalling the eyes of the colossal squid. No other animal with a backbone, living or extinct, is known to have had bigger eyes."
+    },
+    "why": "The bare size could not be reasoned out; the stem now tells it and asks how anyone can know it, when eyes rot away."
+   },
+   {
+    "round": "p2",
+    "from": "bf437689f0",
+    "was": {
+     "question": "Temnodontosaurus was a sea reptile of the dinosaur age, shaped like a dolphin but about 9 metres long. Each of its eyes was about the width of a dinner plate. Even a blue whale, a far bigger animal, has eyes less than half as wide. Eyes are soft, and they rot away when an animal dies. What shows scientists how wide these eyes were?",
+     "answer": "Rings of bone that sat in its eyes",
+     "choices": [
+      "Rings of bone that sat in its eyes",
+      "The length of its whole skeleton",
+      "The size of a dolphin's eyes today",
+      "The size of its teeth and jaws"
+     ],
+     "context": "A ring of thin bone helped each eye keep its shape, and the rings lasted as fossils. The biggest are at least 25 centimetres across. No other animal with a backbone, living or extinct, is known to have had bigger eyes. Big eyes take in more light, so they may have helped it hunt in deep, dim water."
+    },
+    "why": "whale figures run 11-15 cm"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what an ichthyosaur was and give a measure: 'a sea reptile shaped like a dolphin, with a skull about as long as a tall man, that hunted in deep, dim water. Its eyes are among the largest known of any animal.' That rules out the tennis ball and the grapefruit, and the skull the bicycle wheel. Or give the size and ask what such eyes were good for."
+  },
+  "check": {
+   "of": "6b19d3523310",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/716787-largest-eyes-on-a-living-vertebrate",
+    "https://www.guinnessworldrecords.com/world-records/495131-largest-reptile-eyes"
+   ]
+  }
+ },
+ "54d7986539": {
+  "first": {
+   "question": "Deinosuchus lived in North America about 75 million years ago, late in the age of dinosaurs. The biggest grew about 10 metres long, and its tooth marks have been found on the bones of dinosaurs. Which living animals are its closest kin?",
+   "answer": "Crocodiles and alligators",
+   "choices": [
+    "Crocodiles and alligators",
+    "Komodo dragons and iguanas",
+    "Sea turtles and tortoises",
+    "Ostriches and other birds"
+   ],
+   "context": "Deinosuchus, whose name means 'terrible crocodile', was a giant cousin of today's crocodiles and alligators; scientists still debate whether it was an early alligator relative or an older cousin of the whole crocodile family. Sarcosuchus, the 'SuperCroc' of Africa, about 9 metres long, was another giant crocodile relative. Neither was a dinosaur."
+  },
+  "first_hash": "63f0de5420",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "63f0de5420",
+    "was": {
+     "question": "Deinosuchus lived in North America about 75 million years ago, late in the age of dinosaurs. The biggest grew about 10 metres long, and its tooth marks have been found on the bones of dinosaurs. Which living animals are its closest kin?",
+     "answer": "Crocodiles and alligators",
+     "choices": [
+      "Crocodiles and alligators",
+      "Komodo dragons and iguanas",
+      "Sea turtles and tortoises",
+      "Ostriches and other birds"
+     ],
+     "context": "Deinosuchus, whose name means 'terrible crocodile', was a giant cousin of today's crocodiles and alligators; scientists still debate whether it was an early alligator relative or an older cousin of the whole crocodile family. Sarcosuchus, the 'SuperCroc' of Africa, about 9 metres long, was another giant crocodile relative. Neither was a dinosaur."
+    },
+    "why": "The stem never said what sort of animal it was or how it lived; it now does, and says that it was no dinosaur."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Picture it: a huge reptile that lay in wait in rivers and swamps, with bony plates down its back, and that was no dinosaur itself. Now it could be a meat-eating dinosaur, whose closest living kin are birds, or a giant sea lizard, kin of the monitors."
+  },
+  "check": {
+   "of": "388bda32d8bd",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deinosuchus"
    ]
   }
  }

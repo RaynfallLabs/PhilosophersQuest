@@ -1,144 +1,4 @@
 {
- "15edea2788": {
-  "first": {
-   "question": "Each whale shark is speckled with pale spots in a pattern all its own, and divers photograph the patch just behind its gills so that the shark can be known again. To match each new photo against thousands of older ones, whale shark researchers adapted a computer program. What was the program first written to do?",
-   "answer": "Match patterns of stars in the sky",
-   "choices": [
-    "Match patterns of stars in the sky",
-    "Match fingerprints from crime scenes",
-    "Recognise faces in photographs",
-    "Read barcodes on goods in shops"
-   ],
-   "context": "A whale shark's spots lie scattered like stars in a photograph of the sky, so the team adapted a method astronomers use to match patterns of stars. By 2017 the shared photo library, Wildbook for Whale Sharks, had told apart about 6,000 whale sharks, each by its own spots, with no tag to fit."
-  },
-  "first_hash": "286daefc6e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "286daefc6e",
-    "was": {
-     "question": "Each whale shark is speckled with pale spots in a pattern all its own, and divers photograph the patch just behind its gills so that the shark can be known again. To match each new photo against thousands of older ones, whale shark researchers adapted a computer program. What was the program first written to do?",
-     "answer": "Match patterns of stars in the sky",
-     "choices": [
-      "Match patterns of stars in the sky",
-      "Match fingerprints from crime scenes",
-      "Recognise faces in photographs",
-      "Read barcodes on goods in shops"
-     ],
-     "context": "A whale shark's spots lie scattered like stars in a photograph of the sky, so the team adapted a method astronomers use to match patterns of stars. By 2017 the shared photo library, Wildbook for Whale Sharks, had told apart about 6,000 whale sharks, each by its own spots, with no tag to fit."
-    },
-    "why": "'A pattern all its own' matched against thousands sounded most like fingerprints; the stem now says what the program looks at and how it works. The dead barcode choice is replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say how the program works: 'It takes no notice of lines or edges. It looks only at bright points on a dark ground and at the triangles they make with one another.' As told, 'a pattern all its own' matched against thousands sounds most like fingerprints."
-  },
-  "check": {
-   "of": "ec042c1311fe",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://spinoff.nasa.gov/node/10581",
-    "https://www.sciencedaily.com/releases/2017/11/171129131442.htm"
-   ]
-  }
- },
- "a9661fb7c8": {
-  "first": {
-   "question": "The Greenland shark of the Arctic deep grows only about a centimetre a year. To learn how long it lives, Julius Nielsen's team measured the radiocarbon in 28 females, from 81 centimetres to just over 5 metres long. Which part of each shark did they date?",
-   "answer": "The core of its eye lens",
-   "choices": [
-    "The core of its eye lens",
-    "The layers in its teeth",
-    "The bands in its backbone",
-    "The tiny scales of its skin"
-   ],
-   "context": "Other sharks are often aged from growth bands in their backbones, but a Greenland shark's backbone is too soft to lay down bands that can be counted. The middle of an eye's lens forms before birth, and its cells are never shed or replaced, so its carbon dates from the shark's birth. Only the smallest sharks carried carbon from the nuclear bomb tests of the 1950s and early 1960s; the largest, 502 centimetres long, came out at about 392 years, give or take 120, and the team put the species' lifespan at 272 years or more."
-  },
-  "first_hash": "75f964ec24",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "75f964ec24",
-    "was": {
-     "question": "The Greenland shark of the Arctic deep grows only about a centimetre a year. To learn how long it lives, Julius Nielsen's team measured the radiocarbon in 28 females, from 81 centimetres to just over 5 metres long. Which part of each shark did they date?",
-     "answer": "The core of its eye lens",
-     "choices": [
-      "The core of its eye lens",
-      "The layers in its teeth",
-      "The bands in its backbone",
-      "The tiny scales of its skin"
-     ],
-     "context": "Other sharks are often aged from growth bands in their backbones, but a Greenland shark's backbone is too soft to lay down bands that can be counted. The middle of an eye's lens forms before birth, and its cells are never shed or replaced, so its carbon dates from the shark's birth. Only the smallest sharks carried carbon from the nuclear bomb tests of the 1950s and early 1960s; the largest, 502 centimetres long, came out at about 392 years, give or take 120, and the team put the species' lifespan at 272 years or more."
-    },
-    "why": "The stem never said what the team needed or why the usual way fails; both are told, with what radiocarbon does. The backbone choice, now dead, is replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what the team was looking for and why the usual way fails: 'Other sharks are aged by bands in the backbone, but this one's is too soft to have any. The team needed a part that formed before birth and was never renewed.' Then teeth, scales and backbone fall away. Say in a few words that radiocarbon tells how long ago a tissue was made."
-  },
-  "check": {
-   "of": "e2deb40fe000",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://ora.ox.ac.uk/objects/uuid:6c040460-9519-4720-9669-9911bdd03b09/files/m8d8be8a2bdf855663da5c02698af1bd7",
-    "https://pubmed.ncbi.nlm.nih.gov/27516602/",
-    "https://thebiologist.rsb.org.uk/biologist-features/very-cold-and-very-old"
-   ]
-  }
- },
- "e91a2b9ecf": {
-  "first": {
-   "question": "Greenland sharks live in Arctic water near 2 degrees Celsius, yet they seem to prey on seals. Scientists fixed data-logging tags to six free-swimming Greenland sharks to record their speed and the beats of their tails. What did the tags show about the way a Greenland shark swims?",
-   "answer": "Slower for its size than any fish measured",
-   "choices": [
-    "Slower for its size than any fish measured",
-    "In quick bursts, as fast as a swimming seal",
-    "About as fast as other sharks of its size",
-    "Fast, on muscles kept warm like a tuna's"
-   ],
-   "context": "The sharks cruised at about a third of a metre a second, with one tail beat about every seven seconds, and their fastest bursts were far slower than a seal's. Cold water slows a fish's muscles, and the team suggests the sharks take seals that sleep in the water, where seals rest out of reach of polar bears."
-  },
-  "first_hash": "bd53b5cfd0",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "bd53b5cfd0",
-    "was": {
-     "question": "Greenland sharks live in Arctic water near 2 degrees Celsius, yet they seem to prey on seals. Scientists fixed data-logging tags to six free-swimming Greenland sharks to record their speed and the beats of their tails. What did the tags show about the way a Greenland shark swims?",
-     "answer": "Slower for its size than any fish measured",
-     "choices": [
-      "Slower for its size than any fish measured",
-      "In quick bursts, as fast as a swimming seal",
-      "About as fast as other sharks of its size",
-      "Fast, on muscles kept warm like a tuna's"
-     ],
-     "context": "The sharks cruised at about a third of a metre a second, with one tail beat about every seven seconds, and their fastest bursts were far slower than a seal's. Cold water slows a fish's muscles, and the team suggests the sharks take seals that sleep in the water, where seals rest out of reach of polar bears."
-    },
-    "why": "The word 'yet' sent the reader looking for a fast shark. The slow swimming is now told and the question asks how so slow a shark could catch a seal (key changed; the card already teaches it)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The 'yet' leads the reader to look for a fast shark, and quick bursts or warm muscles would fit it better. Say that the shark's body is as cold as the water and that cold muscles work slowly; then ask the real question, how it can catch a quick seal (it is thought to creep up on seals asleep in the water)."
-  },
-  "check": {
-   "of": "206e0b5f9d33",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://scholar.uwindsor.ca/glierpub/385",
-    "https://www.nationalgeographic.com/animals/article/120626-greenland-sharks-seals-sleeping-animals-science",
-    "https://www.nationalgeographic.com/science/article/sleeper-sharks-slurp-snoozing-seals"
-   ]
-  }
- },
  "519bc85897": {
   "first": {
    "question": "Alaska Native whalers have found old harpoon points of stone and of ivory lodged in the bodies of bowhead whales they landed, which set the biologist Craig George wondering how long bowheads live. The geochemist Jeffrey Bada then aged 48 bowheads from a slow chemical change in their bodies that works like a clock. How old was the oldest, a male?",
@@ -456,6 +316,146 @@
    "why": "",
    "sources": [
     "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034777"
+   ]
+  }
+ },
+ "15edea2788": {
+  "first": {
+   "question": "Each whale shark is speckled with pale spots in a pattern all its own, and divers photograph the patch just behind its gills so that the shark can be known again. To match each new photo against thousands of older ones, whale shark researchers adapted a computer program. What was the program first written to do?",
+   "answer": "Match patterns of stars in the sky",
+   "choices": [
+    "Match patterns of stars in the sky",
+    "Match fingerprints from crime scenes",
+    "Recognise faces in photographs",
+    "Read barcodes on goods in shops"
+   ],
+   "context": "A whale shark's spots lie scattered like stars in a photograph of the sky, so the team adapted a method astronomers use to match patterns of stars. By 2017 the shared photo library, Wildbook for Whale Sharks, had told apart about 6,000 whale sharks, each by its own spots, with no tag to fit."
+  },
+  "first_hash": "286daefc6e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "286daefc6e",
+    "was": {
+     "question": "Each whale shark is speckled with pale spots in a pattern all its own, and divers photograph the patch just behind its gills so that the shark can be known again. To match each new photo against thousands of older ones, whale shark researchers adapted a computer program. What was the program first written to do?",
+     "answer": "Match patterns of stars in the sky",
+     "choices": [
+      "Match patterns of stars in the sky",
+      "Match fingerprints from crime scenes",
+      "Recognise faces in photographs",
+      "Read barcodes on goods in shops"
+     ],
+     "context": "A whale shark's spots lie scattered like stars in a photograph of the sky, so the team adapted a method astronomers use to match patterns of stars. By 2017 the shared photo library, Wildbook for Whale Sharks, had told apart about 6,000 whale sharks, each by its own spots, with no tag to fit."
+    },
+    "why": "'A pattern all its own' matched against thousands sounded most like fingerprints; the stem now says what the program looks at and how it works. The dead barcode choice is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how the program works: 'It takes no notice of lines or edges. It looks only at bright points on a dark ground and at the triangles they make with one another.' As told, 'a pattern all its own' matched against thousands sounds most like fingerprints."
+  },
+  "check": {
+   "of": "594f583b82c0",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://spinoff.nasa.gov/node/10581",
+    "https://www.sciencedaily.com/releases/2017/11/171129131442.htm"
+   ]
+  }
+ },
+ "ee979a88c6": {
+  "first": {
+   "question": "The Greenland shark of the Arctic deep grows only about a centimetre a year. To learn how long it lives, Julius Nielsen's team measured the radiocarbon in 28 females, from 81 centimetres to just over 5 metres long. Which part of each shark did they date?",
+   "answer": "The core of its eye lens",
+   "choices": [
+    "The core of its eye lens",
+    "The layers in its teeth",
+    "The bands in its backbone",
+    "The tiny scales of its skin"
+   ],
+   "context": "Other sharks are often aged from growth bands in their backbones, but a Greenland shark's backbone is too soft to lay down bands that can be counted. The middle of an eye's lens forms before birth, and its cells are never shed or replaced, so its carbon dates from the shark's birth. Only the smallest sharks carried carbon from the nuclear bomb tests of the 1950s and early 1960s; the largest, 502 centimetres long, came out at about 392 years, give or take 120, and the team put the species' lifespan at 272 years or more."
+  },
+  "first_hash": "75f964ec24",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "75f964ec24",
+    "was": {
+     "question": "The Greenland shark of the Arctic deep grows only about a centimetre a year. To learn how long it lives, Julius Nielsen's team measured the radiocarbon in 28 females, from 81 centimetres to just over 5 metres long. Which part of each shark did they date?",
+     "answer": "The core of its eye lens",
+     "choices": [
+      "The core of its eye lens",
+      "The layers in its teeth",
+      "The bands in its backbone",
+      "The tiny scales of its skin"
+     ],
+     "context": "Other sharks are often aged from growth bands in their backbones, but a Greenland shark's backbone is too soft to lay down bands that can be counted. The middle of an eye's lens forms before birth, and its cells are never shed or replaced, so its carbon dates from the shark's birth. Only the smallest sharks carried carbon from the nuclear bomb tests of the 1950s and early 1960s; the largest, 502 centimetres long, came out at about 392 years, give or take 120, and the team put the species' lifespan at 272 years or more."
+    },
+    "why": "The stem never said what the team needed or why the usual way fails; both are told, with what radiocarbon does. The backbone choice, now dead, is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the team was looking for and why the usual way fails: 'Other sharks are aged by bands in the backbone, but this one's is too soft to have any. The team needed a part that formed before birth and was never renewed.' Then teeth, scales and backbone fall away. Say in a few words that radiocarbon tells how long ago a tissue was made."
+  },
+  "check": {
+   "of": "3974df7bd020",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ora.ox.ac.uk/objects/uuid:6c040460-9519-4720-9669-9911bdd03b09/files/m8d8be8a2bdf855663da5c02698af1bd7",
+    "https://pubmed.ncbi.nlm.nih.gov/27516602/",
+    "https://thebiologist.rsb.org.uk/biologist-features/very-cold-and-very-old"
+   ]
+  }
+ },
+ "1305aecdb0": {
+  "first": {
+   "question": "Greenland sharks live in Arctic water near 2 degrees Celsius, yet they seem to prey on seals. Scientists fixed data-logging tags to six free-swimming Greenland sharks to record their speed and the beats of their tails. What did the tags show about the way a Greenland shark swims?",
+   "answer": "Slower for its size than any fish measured",
+   "choices": [
+    "Slower for its size than any fish measured",
+    "In quick bursts, as fast as a swimming seal",
+    "About as fast as other sharks of its size",
+    "Fast, on muscles kept warm like a tuna's"
+   ],
+   "context": "The sharks cruised at about a third of a metre a second, with one tail beat about every seven seconds, and their fastest bursts were far slower than a seal's. Cold water slows a fish's muscles, and the team suggests the sharks take seals that sleep in the water, where seals rest out of reach of polar bears."
+  },
+  "first_hash": "bd53b5cfd0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bd53b5cfd0",
+    "was": {
+     "question": "Greenland sharks live in Arctic water near 2 degrees Celsius, yet they seem to prey on seals. Scientists fixed data-logging tags to six free-swimming Greenland sharks to record their speed and the beats of their tails. What did the tags show about the way a Greenland shark swims?",
+     "answer": "Slower for its size than any fish measured",
+     "choices": [
+      "Slower for its size than any fish measured",
+      "In quick bursts, as fast as a swimming seal",
+      "About as fast as other sharks of its size",
+      "Fast, on muscles kept warm like a tuna's"
+     ],
+     "context": "The sharks cruised at about a third of a metre a second, with one tail beat about every seven seconds, and their fastest bursts were far slower than a seal's. Cold water slows a fish's muscles, and the team suggests the sharks take seals that sleep in the water, where seals rest out of reach of polar bears."
+    },
+    "why": "The word 'yet' sent the reader looking for a fast shark. The slow swimming is now told and the question asks how so slow a shark could catch a seal (key changed; the card already teaches it)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The 'yet' leads the reader to look for a fast shark, and quick bursts or warm muscles would fit it better. Say that the shark's body is as cold as the water and that cold muscles work slowly; then ask the real question, how it can catch a quick seal (it is thought to creep up on seals asleep in the water)."
+  },
+  "check": {
+   "of": "6fd9c4922184",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://scholar.uwindsor.ca/glierpub/385",
+    "https://www.nationalgeographic.com/animals/article/120626-greenland-sharks-seals-sleeping-animals-science",
+    "https://www.nationalgeographic.com/science/article/sleeper-sharks-slurp-snoozing-seals"
    ]
   }
  }

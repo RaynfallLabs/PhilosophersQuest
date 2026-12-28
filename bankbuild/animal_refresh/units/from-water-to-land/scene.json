@@ -1,96 +1,4 @@
 {
- "57ece59135": {
-  "retell": "A museum curator in South Africa finds a big blue fish with heavy scales and limb-like fins in a catch in 1938, of a kind known only from fossils, and I am asked its name.",
-  "guessed": [],
-  "could_be": [
-   "A coelacanth",
-   "A lungfish",
-   "A sturgeon"
-  ],
-  "fits": {
-   "A longnose gar": "no, because gars live in American rivers and were never known only from fossils",
-   "A sturgeon": "no, because sturgeons are well known alive and have thin fins",
-   "A lungfish": "no, because living lungfish were known by then, in rivers",
-   "A coelacanth": "could be; the famous living fossil with limb-like fins"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b17"
- },
- "1f4f9db1a4": {
-  "retell": "Acanthostega had legs and toes but gills, a tail fin, elbows that could not bear weight and short ribs; what were the legs for?",
-  "guessed": [],
-  "could_be": [
-   "paddling or pushing through shallow, weedy water"
-  ],
-  "fits": {
-   "Wading with its back clear of the water": "no, because its legs and ribs could not hold it up",
-   "Paddling and gripping plants in shallow water": "could be: gills, tail fin, toes, weak elbows",
-   "Climbing up the bank to bask in the sun": "no, because its legs could not carry it",
-   "Crawling from one drying pond to the next": "no, because its legs could not carry it"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r2_b02"
- },
- "5c0369bf45": {
-  "retell": "Eryops, an alligator-like hunter of 300 million years ago with short legs, had relatives whose young lived in water with outside gills that they lost. Which living animal is in the same class?",
-  "guessed": [
-   "that the gilled young of its relatives stand for Eryops too"
-  ],
-  "could_be": [
-   "a frog, toad or salamander"
-  ],
-  "fits": {
-   "The duck-billed platypus": "no, a mammal with no gilled young",
-   "The American alligator": "no, built alike, but a reptile whose young have no gills",
-   "The longnose gar": "no, a fish with no legs",
-   "The hellbender salamander": "could be: an amphibian, whose young have gills outside and lose them"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b02"
- },
- "4e01cedc79": {
-  "retell": "An ancient fish's fin had one big bone, then two, then a cluster of small ones, then only rays. Beside a human arm and hand, what is missing?",
-  "guessed": [],
-  "could_be": [
-   "the fingers",
-   "the hand beyond the wrist"
-  ],
-  "fits": {
-   "The forearm": "no, because the two bones side by side match it",
-   "The upper arm": "no, because the one big bone matches it",
-   "The fingers": "could be, and it fits: only rays come after the small bones",
-   "The wrist": "no, because the cluster of small bones matches it"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b03"
- },
- "98352bcc7f": {
-  "retell": "Scientists filmed coelacanths, big deep-sea fish with two pairs of fleshy fins. They swim, but move the four fins in the order of a walking lizard's legs. Which move together?",
-  "guessed": [
-   "How a lizard walks: the left front leg with the right back one"
-  ],
-  "could_be": [
-   "The left front with the right back, and the other way about"
-  ],
-  "fits": {
-   "The right front fin with the left front fin": "no, because a lizard does not hop with both front feet",
-   "The right front fin with all the other three": "no, because then no foot would be left to stand on",
-   "The right front fin with the left rear fin": "yes, a walking lizard puts down opposite corners together",
-   "The right front fin with the right rear fin": "no, because a lizard does not lift both feet of one side"
-  },
-  "left_asking": "none; picturing a lizard, or a baby crawling, gives it",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b05"
- },
  "4674d05a42": {
   "retell": "People supposed the first hands had five fingers. One of the earliest four-legged animals had eight, and others as old had seven and six toes. What does that suggest about five?",
   "guessed": [],
@@ -127,7 +35,80 @@
   "needs": "",
   "batch": "r6_b01"
  },
- "ba45a4be3a": {
+ "d8256ce51b": {
+  "retell": "An ancient fish's fin had one big bone, then two, then a cluster of small ones, then only rays. Beside a human arm and hand, what is missing?",
+  "guessed": [],
+  "could_be": [
+   "the fingers",
+   "the hand beyond the wrist"
+  ],
+  "fits": {
+   "The forearm": "no, because the two bones side by side match it",
+   "The upper arm": "no, because the one big bone matches it",
+   "The fingers": "could be, and it fits: only rays come after the small bones",
+   "The wrist": "no, because the cluster of small bones matches it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
+ },
+ "eb5537f0ae": {
+  "retell": "A museum curator in South Africa finds a big blue fish with heavy scales and limb-like fins in a catch in 1938, of a kind known only from fossils, and I am asked its name.",
+  "guessed": [],
+  "could_be": [
+   "A coelacanth",
+   "A lungfish",
+   "A sturgeon"
+  ],
+  "fits": {
+   "A longnose gar": "no, because gars live in American rivers and were never known only from fossils",
+   "A sturgeon": "no, because sturgeons are well known alive and have thin fins",
+   "A lungfish": "no, because living lungfish were known by then, in rivers",
+   "A coelacanth": "could be; the famous living fossil with limb-like fins"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b17"
+ },
+ "9d88f4bb3a": {
+  "retell": "Scientists filmed coelacanths, big deep-sea fish with two pairs of fleshy fins. They swim, but move the four fins in the order of a walking lizard's legs. Which move together?",
+  "guessed": [
+   "How a lizard walks: the left front leg with the right back one"
+  ],
+  "could_be": [
+   "The left front with the right back, and the other way about"
+  ],
+  "fits": {
+   "The right front fin with the left front fin": "no, because a lizard does not hop with both front feet",
+   "The right front fin with all the other three": "no, because then no foot would be left to stand on",
+   "The right front fin with the left rear fin": "yes, a walking lizard puts down opposite corners together",
+   "The right front fin with the right rear fin": "no, because a lizard does not lift both feet of one side"
+  },
+  "left_asking": "none; picturing a lizard, or a baby crawling, gives it",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "9d067430f4": {
+  "retell": "Acanthostega had legs and toes but gills, a tail fin, elbows that could not bear weight and short ribs; what were the legs for?",
+  "guessed": [],
+  "could_be": [
+   "paddling or pushing through shallow, weedy water"
+  ],
+  "fits": {
+   "Wading with its back clear of the water": "no, because its legs and ribs could not hold it up",
+   "Paddling and gripping plants in shallow water": "could be: gills, tail fin, toes, weak elbows",
+   "Climbing up the bank to bask in the sun": "no, because its legs could not carry it",
+   "Crawling from one drying pond to the next": "no, because its legs could not carry it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b02"
+ },
+ "56394f6529": {
   "retell": "A computer model of an early legged animal shows legs that cannot twist for a walking step, paddle-like small back legs and a stiff trunk; how did it move on land?",
   "guessed": [
    "that the front legs were the strong ones, since only the back ones are called small"
@@ -145,5 +126,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b01"
+ },
+ "19c7cf7d15": {
+  "retell": "Eryops, an alligator-like hunter of 300 million years ago with short legs, had relatives whose young lived in water with outside gills that they lost. Which living animal is in the same class?",
+  "guessed": [
+   "that the gilled young of its relatives stand for Eryops too"
+  ],
+  "could_be": [
+   "a frog, toad or salamander"
+  ],
+  "fits": {
+   "The duck-billed platypus": "no, a mammal with no gilled young",
+   "The American alligator": "no, built alike, but a reptile whose young have no gills",
+   "The longnose gar": "no, a fish with no legs",
+   "The hellbender salamander": "could be: an amphibian, whose young have gills outside and lose them"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b02"
  }
 }

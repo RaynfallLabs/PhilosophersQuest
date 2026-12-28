@@ -47,28 +47,6 @@
   "needs": "",
   "batch": "s1_b06"
  },
- "ef1e49859d": {
-  "retell": "A vampire bat creeps up to a sleeping cow at night and picks a spot on its leg; I am asked how it takes its meal.",
-  "guessed": [
-   "That it feeds on blood (the name says it)",
-   "Whether it sucks or laps"
-  ],
-  "could_be": [
-   "it makes a small cut with sharp teeth and laps the blood",
-   "it sucks blood through hollow fangs",
-   "it bites and drinks from the wound"
-  ],
-  "fits": {
-   "It sucks the blood through hollow fangs": "no, because that is the vampire of films, the wrong idea being tested",
-   "It sucks hard on the wound, like a leech": "no, because a bat laps, a fact of vampire bats taught in every animal book, though the stem does not point to it",
-   "It laps up the blood with its tongue": "could be, and is the known fact",
-   "It sips through a hollow, straw-like tongue": "no, because a mammal's tongue is not a tube"
-  },
-  "left_asking": "How does it open the skin without waking the cow? (a lesser question)",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b09"
- },
  "78024b13da": {
   "retell": "A flea runs through cat fur and slips between hairs when the cat nibbles at it. What shape is its body?",
   "guessed": [
@@ -90,50 +68,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b14"
- },
- "11dce85dd3": {
-  "retell": "A gardener sees a hornworm caterpillar on a tomato plant with dozens of white rice-like specks standing up on its back. What are the specks?",
-  "guessed": [
-   "That the specks belong to some other creature and not to the caterpillar"
-  ],
-  "could_be": [
-   "cocoons of a parasitic wasp",
-   "the eggs of a wasp or fly",
-   "the caterpillar's own eggs",
-   "spines of the caterpillar",
-   "a fungus"
-  ],
-  "fits": {
-   "Eggs that a moth has laid on its skin": "no, moths lay on leaves; though a child might think that eggs fit the look",
-   "Cocoons of wasps that grew inside it": "could be: the well-known garden sight",
-   "Spines it grows to keep hungry birds off": "no: rice grains are not spines",
-   "A fungus sprouting out of its body": "could be, but separate grains of one shape do not look like a fungus"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b21"
- },
- "ed7a697650": {
-  "retell": "A small shark fastens on to a tuna with its lips, sinks in saw-like lower teeth and leaves a neat round hole instead of a ragged tear; how does it get the plug of flesh loose?",
-  "guessed": [
-   "that the shark itself turns to make the round cut"
-  ],
-  "could_be": [
-   "it twists or spins its body round so the teeth cut a circle",
-   "it rolls its jaw like a scoop",
-   "it lets the tuna's own swimming swing it round"
-  ],
-  "fits": {
-   "It pulls back hard with its tail": "no, that would tear the flesh and leave a ragged hole",
-   "It twists its whole body around": "could be: turning a row of saw teeth cuts a neat circle",
-   "It sucks until the flesh breaks off": "no, flesh that breaks off would be torn and ragged",
-   "It shakes its head from side to side": "no, that would tear a ragged hole"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b01"
  },
  "3973744a98": {
   "retell": "A jawless eel-like fish with a toothed sucker mouth hangs on a trout's side for days and leaves it thin and weak with an open wound. What was it feeding on?",
@@ -189,5 +123,71 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r8_b01"
+ },
+ "11dce85dd3": {
+  "retell": "A gardener sees a hornworm caterpillar on a tomato plant with dozens of white rice-like specks standing up on its back. What are the specks?",
+  "guessed": [
+   "That the specks belong to some other creature and not to the caterpillar"
+  ],
+  "could_be": [
+   "cocoons of a parasitic wasp",
+   "the eggs of a wasp or fly",
+   "the caterpillar's own eggs",
+   "spines of the caterpillar",
+   "a fungus"
+  ],
+  "fits": {
+   "Eggs that a moth has laid on its skin": "no, moths lay on leaves; though a child might think that eggs fit the look",
+   "Cocoons of wasps that grew inside it": "could be: the well-known garden sight",
+   "Spines it grows to keep hungry birds off": "no: rice grains are not spines",
+   "A fungus sprouting out of its body": "could be, but separate grains of one shape do not look like a fungus"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b21"
+ },
+ "ef1e49859d": {
+  "retell": "A vampire bat creeps up to a sleeping cow at night and picks a spot on its leg; I am asked how it takes its meal.",
+  "guessed": [
+   "That it feeds on blood (the name says it)",
+   "Whether it sucks or laps"
+  ],
+  "could_be": [
+   "it makes a small cut with sharp teeth and laps the blood",
+   "it sucks blood through hollow fangs",
+   "it bites and drinks from the wound"
+  ],
+  "fits": {
+   "It sucks the blood through hollow fangs": "no, because that is the vampire of films, the wrong idea being tested",
+   "It sucks hard on the wound, like a leech": "no, because a bat laps, a fact of vampire bats taught in every animal book, though the stem does not point to it",
+   "It laps up the blood with its tongue": "could be, and is the known fact",
+   "It sips through a hollow, straw-like tongue": "no, because a mammal's tongue is not a tube"
+  },
+  "left_asking": "How does it open the skin without waking the cow? (a lesser question)",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b09"
+ },
+ "b40681d7b6": {
+  "retell": "A small shark fastens on to a tuna with its lips, sinks in saw-like lower teeth and leaves a neat round hole instead of a ragged tear; how does it get the plug of flesh loose?",
+  "guessed": [
+   "that the shark itself turns to make the round cut"
+  ],
+  "could_be": [
+   "it twists or spins its body round so the teeth cut a circle",
+   "it rolls its jaw like a scoop",
+   "it lets the tuna's own swimming swing it round"
+  ],
+  "fits": {
+   "It pulls back hard with its tail": "no, that would tear the flesh and leave a ragged hole",
+   "It twists its whole body around": "could be: turning a row of saw teeth cuts a neat circle",
+   "It sucks until the flesh breaks off": "no, flesh that breaks off would be torn and ragged",
+   "It shakes its head from side to side": "no, that would tear a ragged hole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b01"
  }
 }

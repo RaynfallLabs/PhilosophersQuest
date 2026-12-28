@@ -1,52 +1,5 @@
 {
- "3aa7b31a73": {
-  "first": {
-   "question": "A skull 71 centimetres long, ending in a tall, hooked beak, was dug from rock about 15 million years old near Comallo, in Patagonia, Argentina. Which animal was it?",
-   "answer": "A terror bird",
-   "choices": [
-    "A terror bird",
-    "A pterosaur",
-    "A horned dinosaur",
-    "A giant eagle"
-   ],
-   "context": "It was Kelenken, a terror bird whose head stood up to about 3 metres off the ground, and its skull is the largest of any bird known. Terror birds, flightless hunters with great hooked beaks, were among the top land hunters of South America for tens of millions of years after the non-bird dinosaurs were gone; the pterosaurs and horned dinosaurs had died out some 50 million years before Kelenken, and the largest eagle known had a skull only about 16 centimetres long."
-  },
-  "first_hash": "8d4f80ba0b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "8d4f80ba0b",
-    "was": {
-     "question": "A skull 71 centimetres long, ending in a tall, hooked beak, was dug from rock about 15 million years old near Comallo, in Patagonia, Argentina. Which animal was it?",
-     "answer": "A terror bird",
-     "choices": [
-      "A terror bird",
-      "A pterosaur",
-      "A horned dinosaur",
-      "A giant eagle"
-     ],
-     "context": "It was Kelenken, a terror bird whose head stood up to about 3 metres off the ground, and its skull is the largest of any bird known. Terror birds, flightless hunters with great hooked beaks, were among the top land hunters of South America for tens of millions of years after the non-bird dinosaurs were gone; the pterosaurs and horned dinosaurs had died out some 50 million years before Kelenken, and the largest eagle known had a skull only about 16 centimetres long."
-    },
-    "why": "A hooked beak fitted a giant eagle; the runner's leg bone, the height and the small wings are told, and the horned dinosaur gives way to an ostrich."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The hooked beak fits a giant eagle. Say that a foot bone found with the skull was long and slim, like a fast runner's, or that its kind had wings too small to fly with, and about how tall it stood."
-  },
-  "check": {
-   "of": "e054afbb2cf8",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Kelenken",
-    "https://en.wikipedia.org/wiki/Phorusrhacidae",
-    "https://en.wikipedia.org/wiki/Common_ostrich"
-   ]
-  }
- },
- "bb11e56dd5": {
+ "d90261210a": {
   "first": {
    "question": "Trilobites, armoured sea creatures with jointed legs, lived in the seas from about 521 million years ago until about 252 million years ago, when the last of them died out. Which of these animals shared the seas with them?",
    "answer": "Sea scorpions",
@@ -98,7 +51,7 @@
    "needs": "Place the dates: the last trilobite died before the first dinosaur lived. And change 'true crabs', or give a hint of when they came: a grade 7 reader is never taught when crabs began, and an armoured animal with jointed legs is just what the stem describes."
   },
   "check": {
-   "of": "dca2da163b1b",
+   "of": "979711167d79",
    "round": "k3",
    "verdict": "pass",
    "why": "",
@@ -108,7 +61,7 @@
    ]
   }
  },
- "bb01ab9e2b": {
+ "5f080fe12e": {
   "first": {
    "question": "Dimetrodon, a four-legged hunter up to about 4.6 metres long, carried a tall sail of skin, held up by long spines, on its back. It caught fish and smaller four-legged animals, and its fossils come mostly from the southwestern United States. When did it live?",
    "answer": "Long before the first dinosaurs",
@@ -160,7 +113,7 @@
    "needs": "Say what sort of animal it was: it is sold in boxes of toy dinosaurs but was none, being nearer kin to the mammals, and its bones lie in rocks far below the deepest dinosaur bones (or give the period)."
   },
   "check": {
-   "of": "5263a2b2e5e1",
+   "of": "f72d730c3051",
    "round": "k3",
    "verdict": "pass",
    "why": "",
@@ -178,7 +131,7 @@
    ]
   }
  },
- "9f129f8b5a": {
+ "b6a3c0b132": {
   "first": {
    "question": "Yaoming Hu's team studied a skeleton of Repenomamus, a mammal about the size of an opossum, from rock about 125 million years old in Liaoning, China. As they cleaned the fossil, they found a small patch of bones inside its rib cage, where its stomach had been. What had it eaten?",
    "answer": "A young dinosaur",
@@ -230,7 +183,7 @@
    "needs": "Any small animal fits. Say what the bones showed (little worn teeth of a two-legged, beaked plant-eater) or what the find overturned: mammals of that time had been pictured as tiny creatures hiding from the great beasts around them."
   },
   "check": {
-   "of": "5d7fdf9fdfaa",
+   "of": "ab1a63b6a775",
    "round": "k3",
    "verdict": "pass",
    "why": "",
@@ -245,6 +198,53 @@
      "The bones belonged to a Psittacosaurus, a plant-eating dinosaur, so young that it was only about 13 centimeters long, so",
      "only the young one was"
     ]
+   ]
+  }
+ },
+ "f3fb205526": {
+  "first": {
+   "question": "A skull 71 centimetres long, ending in a tall, hooked beak, was dug from rock about 15 million years old near Comallo, in Patagonia, Argentina. Which animal was it?",
+   "answer": "A terror bird",
+   "choices": [
+    "A terror bird",
+    "A pterosaur",
+    "A horned dinosaur",
+    "A giant eagle"
+   ],
+   "context": "It was Kelenken, a terror bird whose head stood up to about 3 metres off the ground, and its skull is the largest of any bird known. Terror birds, flightless hunters with great hooked beaks, were among the top land hunters of South America for tens of millions of years after the non-bird dinosaurs were gone; the pterosaurs and horned dinosaurs had died out some 50 million years before Kelenken, and the largest eagle known had a skull only about 16 centimetres long."
+  },
+  "first_hash": "8d4f80ba0b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8d4f80ba0b",
+    "was": {
+     "question": "A skull 71 centimetres long, ending in a tall, hooked beak, was dug from rock about 15 million years old near Comallo, in Patagonia, Argentina. Which animal was it?",
+     "answer": "A terror bird",
+     "choices": [
+      "A terror bird",
+      "A pterosaur",
+      "A horned dinosaur",
+      "A giant eagle"
+     ],
+     "context": "It was Kelenken, a terror bird whose head stood up to about 3 metres off the ground, and its skull is the largest of any bird known. Terror birds, flightless hunters with great hooked beaks, were among the top land hunters of South America for tens of millions of years after the non-bird dinosaurs were gone; the pterosaurs and horned dinosaurs had died out some 50 million years before Kelenken, and the largest eagle known had a skull only about 16 centimetres long."
+    },
+    "why": "A hooked beak fitted a giant eagle; the runner's leg bone, the height and the small wings are told, and the horned dinosaur gives way to an ostrich."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The hooked beak fits a giant eagle. Say that a foot bone found with the skull was long and slim, like a fast runner's, or that its kind had wings too small to fly with, and about how tall it stood."
+  },
+  "check": {
+   "of": "53abb1a770d2",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kelenken",
+    "https://en.wikipedia.org/wiki/Phorusrhacidae",
+    "https://en.wikipedia.org/wiki/Common_ostrich"
    ]
   }
  }

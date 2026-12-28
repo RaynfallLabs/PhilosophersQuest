@@ -67,28 +67,6 @@
   "needs": "",
   "batch": "s1_b19"
  },
- "2afe25810d": {
-  "retell": "A deep-sea sponge has a vase-shaped body with walls of fine stiff strands. What is the stuff of the strands?",
-  "guessed": [
-   "Nothing about the scene; I would have to know that it is a glass sponge."
-  ],
-  "could_be": [
-   "silica, that is glass",
-   "calcium carbonate, like shell",
-   "spongin, like a bath sponge",
-   "chitin"
-  ],
-  "fits": {
-   "Chalk": "could be: many sea creatures build with it, and some sponges",
-   "Bone": "no, a sponge has no backbone or bones",
-   "Horn": "could be: a bath sponge is of a horny stuff, but that is soft, not stiff",
-   "Glass": "could be: fine stiff strands, and glass sponges are taught as such"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b25"
- },
  "69436fa5b0": {
   "retell": "A grown bath sponge never moves from its rock. How did it get there in the first place?",
   "guessed": [
@@ -131,25 +109,6 @@
   "needs": "",
   "batch": "r2_b01"
  },
- "4b3c26e79a": {
-  "retell": "A hydra is a tiny tube-shaped pond animal with a ring of tentacles round its one opening, and no brain or eyes; which animals are its nearest kin?",
-  "guessed": [
-   "That water fleas are caught by stinging, which would be the give-away; not told."
-  ],
-  "could_be": [
-   "jellyfish, sea anemones and corals"
-  ],
-  "fits": {
-   "Jellyfish and corals": "could be: tentacles round a single opening, soft hollow body, no brain",
-   "Snails and slugs": "no, because they have eyes, a brain and two openings",
-   "Octopuses and squids": "no, because they have eyes and big brains",
-   "Earthworms and leeches": "no, because a worm is a tube open at both ends"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r2_b01"
- },
  "f1a27b430e": {
   "retell": "A comb jelly fishes with two tentacles; when a copepod touches, cells burst and spill something that holds but does not sting; what?",
   "guessed": [],
@@ -185,5 +144,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b01"
+ },
+ "2afe25810d": {
+  "retell": "A deep-sea sponge has a vase-shaped body with walls of fine stiff strands. What is the stuff of the strands?",
+  "guessed": [
+   "Nothing about the scene; I would have to know that it is a glass sponge."
+  ],
+  "could_be": [
+   "silica, that is glass",
+   "calcium carbonate, like shell",
+   "spongin, like a bath sponge",
+   "chitin"
+  ],
+  "fits": {
+   "Chalk": "could be: many sea creatures build with it, and some sponges",
+   "Bone": "no, a sponge has no backbone or bones",
+   "Horn": "could be: a bath sponge is of a horny stuff, but that is soft, not stiff",
+   "Glass": "could be: fine stiff strands, and glass sponges are taught as such"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b25"
+ },
+ "1c70a91517": {
+  "retell": "A hydra is a tiny tube-shaped pond animal with a ring of tentacles round its one opening, and no brain or eyes; which animals are its nearest kin?",
+  "guessed": [
+   "That water fleas are caught by stinging, which would be the give-away; not told."
+  ],
+  "could_be": [
+   "jellyfish, sea anemones and corals"
+  ],
+  "fits": {
+   "Jellyfish and corals": "could be: tentacles round a single opening, soft hollow body, no brain",
+   "Snails and slugs": "no, because they have eyes, a brain and two openings",
+   "Octopuses and squids": "no, because they have eyes and big brains",
+   "Earthworms and leeches": "no, because a worm is a tube open at both ends"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
  }
 }

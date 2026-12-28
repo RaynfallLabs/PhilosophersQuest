@@ -37,5 +37,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b02"
+ },
+ "269aace37e": {
+  "retell": "A world map is darker where there is more of something: Russia and Suriname are pale, the United Kingdom dark. What is mapped?",
+  "guessed": [
+   "Whether each country is one color or shaded inside"
+  ],
+  "could_be": [
+   "Population density",
+   "Average income, perhaps",
+   "Not total population, since Russia has many people"
+  ],
+  "fits": {
+   "a map of population density": "could be: Russia and Suriname are empty, Britain is crowded",
+   "a map of yearly rainfall": "no, because tropical Suriname would be dark",
+   "a map of forest cover": "no, because Russia and Suriname would both be dark",
+   "a map of total population": "no, because Russia has more people than the United Kingdom"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "5baf7332ef": {
+  "retell": "An atlas map is darker for more: the Sahara is among the palest land, the Amazon basin among the darkest. What is mapped?",
+  "guessed": [],
+  "could_be": [
+   "Yearly rainfall",
+   "Forest or plant cover",
+   "Number of plant and animal kinds"
+  ],
+  "fits": {
+   "height of the land": "no, because the Amazon basin is low",
+   "hours of sunshine": "no, because the Sahara would be darkest",
+   "summer temperature": "no, because the Sahara would be among the darkest",
+   "yearly rainfall": "could be: desert pale, rainforest dark"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
  }
 }

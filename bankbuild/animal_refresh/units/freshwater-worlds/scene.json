@@ -1,4 +1,65 @@
 {
+ "67b3403456": {
+  "retell": "Wading birds nest in trees over water with alligators round them; the alligators keep raccoons off the nests. I say what the alligators gain.",
+  "guessed": [
+   "That chicks fall or are pushed out of nests",
+   "That alligators do not climb to the nests"
+  ],
+  "could_be": [
+   "chicks and eggs that fall in the water",
+   "the raccoons that try to swim across",
+   "fish drawn by the birds' droppings and scraps",
+   "shade"
+  ],
+  "fits": {
+   "Chicks that fall into the water": "could be, and best: nests hang over the water and alligators eat what drops",
+   "Birds that pick leeches off their skin": "could be: people tell such tales of crocodiles and birds, but nothing here points to it",
+   "Warning cries when danger comes near": "no, because a big alligator has little to fear",
+   "Sticks that drop for their own nests": "no, because alligators heap up plants from the marsh, and a few sticks are no great gain"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b10"
+ },
+ "e64d2d455b": {
+  "retell": "Piranhas in small groups breathed faster, that is, were more frightened, than those in big groups; so what are shoals for?",
+  "guessed": [
+   "that something eats piranhas"
+  ],
+  "could_be": [
+   "safety from predators"
+  ],
+  "fits": {
+   "Finding a mate in murky water": "no, because fright has nothing to do with it",
+   "Hunting big animals as a pack": "no, because that is the film idea and the test was of fright",
+   "Saving effort in a strong current": "no, because no current is told of in the tanks",
+   "Safety from their own predators": "yes: they are calmer in a big group"
+  },
+  "left_asking": "what eats a piranha, a smaller question",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b03"
+ },
+ "5eb24738c0": {
+  "retell": "Lake Nicaragua's sharks were thought to be shut in; Thorson tagged over a thousand at the river's mouth on the coast and waited to hear where they were caught.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "some of the sharks tagged at the coast were caught in the lake"
+  ],
+  "fits": {
+   "Some of the tagged sharks were caught in the lake": "yes, they had come up from the coast",
+   "Some of the tagged sharks were caught on the coast": "no, that is where they were tagged",
+   "Some of the sharks in the lake had no tags": "no, that fits the old idea as well",
+   "Some of the tagged sharks were never caught again": "no, that shows nothing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b02"
+ },
  "f1f0215c05": {
   "retell": "Students net small animals from a stream bed to judge its health; I am asked which catch shows clean, oxygen-rich water.",
   "guessed": [
@@ -23,30 +84,44 @@
   "needs": "",
   "batch": "s1_b01"
  },
- "67b3403456": {
-  "retell": "Wading birds nest in trees over water with alligators round them; the alligators keep raccoons off the nests. I say what the alligators gain.",
-  "guessed": [
-   "That chicks fall or are pushed out of nests",
-   "That alligators do not climb to the nests"
-  ],
+ "e0a4f5d9df": {
+  "retell": "A heavy diving bird with small wings and legs set far back lands on a wet parking lot, thinking it a lake, and cannot take off. What does it need?",
+  "guessed": [],
   "could_be": [
-   "chicks and eggs that fall in the water",
-   "the raccoons that try to swim across",
-   "fish drawn by the birds' droppings and scraps",
-   "shade"
+   "A long stretch of open water to run along"
   ],
   "fits": {
-   "Chicks that fall into the water": "could be, and best: nests hang over the water and alligators eat what drops",
-   "Birds that pick leeches off their skin": "could be: people tell such tales of crocodiles and birds, but nothing here points to it",
-   "Warning cries when danger comes near": "no, because a big alligator has little to fear",
-   "Sticks that drop for their own nests": "no, because alligators heap up plants from the marsh, and a few sticks are no great gain"
+   "A strong wind blowing from behind": "no, because a wind from behind gives no lift",
+   "A pond to spring straight up from": "no, because it is heavy with small wings",
+   "A long run across open water": "yes, it needs speed and it took the lot for a lake",
+   "A leap from a rock or a high bank": "no, because it can hardly walk to one"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s1_b10"
+  "batch": "r4_b06"
  },
- "c7d2e1364a": {
+ "e8a45ddf41": {
+  "retell": "Pink grown male river dolphins carry rows of thin side-by-side scars, more than the females do; what made the rows?",
+  "guessed": [
+   "that the row is the width of a jaw; the stem lets me see it by the rake"
+  ],
+  "could_be": [
+   "the teeth of other males, in fights",
+   "teeth of some other animal such as a caiman or piranha (females would have those too)"
+  ],
+  "fits": {
+   "The branches of sunken trees": "no, females in the same rivers would have as many",
+   "The claws of jaguars": "no, females would have as many",
+   "The teeth of their rivals": "yes, mostly on grown males and in rows like a rake",
+   "The spines of their prey": "no, females eat too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
+ },
+ "b353c37ba6": {
   "retell": "Tall long-legged cranes eat corn in dry fields by day and stand in shallow river all night, best of all in wide stretches with low banks. What do they gain?",
   "guessed": [
    "what hunts a crane in Nebraska"
@@ -67,23 +142,6 @@
   "needs": "",
   "batch": "r4_b02"
  },
- "e0a4f5d9df": {
-  "retell": "A heavy diving bird with small wings and legs set far back lands on a wet parking lot, thinking it a lake, and cannot take off. What does it need?",
-  "guessed": [],
-  "could_be": [
-   "A long stretch of open water to run along"
-  ],
-  "fits": {
-   "A strong wind blowing from behind": "no, because a wind from behind gives no lift",
-   "A pond to spring straight up from": "no, because it is heavy with small wings",
-   "A long run across open water": "yes, it needs speed and it took the lot for a lake",
-   "A leap from a rock or a high bank": "no, because it can hardly walk to one"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b06"
- },
  "b47f834818": {
   "retell": "Giant otters live in groups in which one pair breeds and the rest guard and feed the pups; the young stay two or three years before leaving.",
   "guessed": [
@@ -102,63 +160,5 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b01"
- },
- "c9113eb070": {
-  "retell": "Pink grown male river dolphins carry rows of thin side-by-side scars, more than the females do; what made the rows?",
-  "guessed": [
-   "that the row is the width of a jaw; the stem lets me see it by the rake"
-  ],
-  "could_be": [
-   "the teeth of other males, in fights",
-   "teeth of some other animal such as a caiman or piranha (females would have those too)"
-  ],
-  "fits": {
-   "The branches of sunken trees": "no, females in the same rivers would have as many",
-   "The claws of jaguars": "no, females would have as many",
-   "The teeth of their rivals": "yes, mostly on grown males and in rows like a rake",
-   "The spines of their prey": "no, females eat too"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r6_b01"
- },
- "cd3147d927": {
-  "retell": "Lake Nicaragua's sharks were thought to be shut in; Thorson tagged over a thousand at the river's mouth on the coast and waited to hear where they were caught.",
-  "guessed": [
-   "nothing"
-  ],
-  "could_be": [
-   "some of the sharks tagged at the coast were caught in the lake"
-  ],
-  "fits": {
-   "Some of the tagged sharks were caught in the lake": "yes, they had come up from the coast",
-   "Some of the tagged sharks were caught on the coast": "no, that is where they were tagged",
-   "Some of the sharks in the lake had no tags": "no, that fits the old idea as well",
-   "Some of the tagged sharks were never caught again": "no, that shows nothing"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r6_b02"
- },
- "e64d2d455b": {
-  "retell": "Piranhas in small groups breathed faster, that is, were more frightened, than those in big groups; so what are shoals for?",
-  "guessed": [
-   "that something eats piranhas"
-  ],
-  "could_be": [
-   "safety from predators"
-  ],
-  "fits": {
-   "Finding a mate in murky water": "no, because fright has nothing to do with it",
-   "Hunting big animals as a pack": "no, because that is the film idea and the test was of fright",
-   "Saving effort in a strong current": "no, because no current is told of in the tanks",
-   "Safety from their own predators": "yes: they are calmer in a big group"
-  },
-  "left_asking": "what eats a piranha, a smaller question",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r6_b03"
  }
 }

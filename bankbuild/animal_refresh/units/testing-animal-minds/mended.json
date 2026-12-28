@@ -45,144 +45,6 @@
    ]
   }
  },
- "084a543ea1": {
-  "first": {
-   "question": "Happy, an Asian elephant at the Bronx Zoo, stood before a mirror eight feet square with two marks on her head. Above her right eye was a white X. On the left side of her head was a second X of paint that matched the white one in smell and feel but could not be seen. What did she touch with her trunk?",
-   "answer": "Only the white X on her right side",
-   "choices": [
-    "Only the white X on her right side",
-    "Both marks, the white X more often",
-    "Both marks, about equally often",
-    "Neither mark, only the mirror glass"
-   ],
-   "context": "Happy touched at or near the white X again and again, at the mirror and in the 90 seconds after she left it, and never the unseen one. Since the two marks felt and smelled alike, only sight told them apart, and Joshua Plotnik, Frans de Waal and Diana Reiss read her touches as self-recognition. Maxine and Patty, tested with her, touched neither mark more than usual."
-  },
-  "first_hash": "c9271ad9cd",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c9271ad9cd",
-    "was": {
-     "question": "Happy, an Asian elephant at the Bronx Zoo, stood before a mirror eight feet square with two marks on her head. Above her right eye was a white X. On the left side of her head was a second X of paint that matched the white one in smell and feel but could not be seen. What did she touch with her trunk?",
-     "answer": "Only the white X on her right side",
-     "choices": [
-      "Only the white X on her right side",
-      "Both marks, the white X more often",
-      "Both marks, about equally often",
-      "Neither mark, only the mirror glass"
-     ],
-     "context": "Happy touched at or near the white X again and again, at the mirror and in the 90 seconds after she left it, and never the unseen one. Since the two marks felt and smelled alike, only sight told them apart, and Joshua Plotnik, Frans de Waal and Diana Reiss read her touches as self-recognition. Maxine and Patty, tested with her, touched neither mark more than usual."
-    },
-    "why": "The stem never said what the test was for or that she passed, so four outcomes fitted. The outcome is now told and the control is asked. KEY CHANGED: from what she touched to what the unseen mark ruled out."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "An animal that takes the mirror for a stranger touches the glass or nothing. Say what the test asks (does she know that the elephant in the mirror is herself?), why there was a hidden mark (to see whether she only felt the paint), and that she passed; or tell what she touched and ask what it showed."
-  },
-  "check": {
-   "of": "444c6fdde356",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/"
-   ]
-  }
- },
- "395865990d": {
-  "first": {
-   "question": "Helmut Prior's team reported in 2008 that two hand-raised Eurasian magpies scratched at coloured stickers on their throats, which they could see only in a mirror. Another team repeated the test in 2020 with more magpies, caught wild as adults, and set a sheet of cardboard the size of the mirror as a control. What did those marked magpies do?",
-   "answer": "Picked at themselves more at the cardboard",
-   "choices": [
-    "Picked at themselves more at the cardboard",
-    "Picked at themselves equally at both",
-    "Picked at their stickers more at the mirror",
-    "Took no notice of the mirror or the cardboard"
-   ],
-   "context": "Before the marks went on, the wild-caught magpies did act differently in front of the mirror than in front of the cardboard. But during the mark test they fussed at their own bodies more in front of the cardboard than the mirror, and the team wrote that their replication failed to confirm the 2008 result. Their birds differed from the hand-raised ones of 2008, so whether magpies pass the test is still an open question."
-  },
-  "first_hash": "960f46a031",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "960f46a031",
-    "was": {
-     "question": "Helmut Prior's team reported in 2008 that two hand-raised Eurasian magpies scratched at coloured stickers on their throats, which they could see only in a mirror. Another team repeated the test in 2020 with more magpies, caught wild as adults, and set a sheet of cardboard the size of the mirror as a control. What did those marked magpies do?",
-     "answer": "Picked at themselves more at the cardboard",
-     "choices": [
-      "Picked at themselves more at the cardboard",
-      "Picked at themselves equally at both",
-      "Picked at their stickers more at the mirror",
-      "Took no notice of the mirror or the cardboard"
-     ],
-     "context": "Before the marks went on, the wild-caught magpies did act differently in front of the mirror than in front of the cardboard. But during the mark test they fussed at their own bodies more in front of the cardboard than the mirror, and the team wrote that their replication failed to confirm the 2008 result. Their birds differed from the hand-raised ones of 2008, so whether magpies pass the test is still an open question."
-    },
-    "why": "The key was the one outcome that the reader had ruled out, and the use of the cardboard was not told. The surprise is now told and its meaning asked. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The key is the one choice that I had ruled out. Say what the test means (a bird that touches a mark it can see only in the mirror may know itself) and what the cardboard is for (before it, no bird can see its mark, so any picking there is chance or the feel of the sticker). Then ask what the result did to the first claim, not which sheet got more picks."
-  },
-  "check": {
-   "of": "f1b9a02a2069",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060202",
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1037/com0000223&resultType=core&format=json"
-   ]
-  }
- },
- "20d5157763": {
-  "first": {
-   "question": "Dogs have not passed the mirror mark test, but they know the world mostly by smell, so Alexandra Horowitz gave them an 'olfactory mirror' instead. In one test each dog sniffed three canisters: its own urine, a dab of anise oil, and its own urine and the anise together. Which canister held the dogs' noses longest?",
-   "answer": "Its urine mixed with anise",
-   "choices": [
-    "Its urine mixed with anise",
-    "The anise oil on its own",
-    "Its urine with nothing added",
-    "All three drew about the same"
-   ],
-   "context": "The dogs spent longer on their own urine with anise added than on the anise alone, and neither smell on its own drew much interest, so a new smell by itself does not explain it. Horowitz reads this as dogs recognizing their own scent and noticing it had changed; whether that is the same self-recognition the mirror test looks for is still debated."
-  },
-  "first_hash": "884eb9e3a2",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "884eb9e3a2",
-    "was": {
-     "question": "Dogs have not passed the mirror mark test, but they know the world mostly by smell, so Alexandra Horowitz gave them an 'olfactory mirror' instead. In one test each dog sniffed three canisters: its own urine, a dab of anise oil, and its own urine and the anise together. Which canister held the dogs' noses longest?",
-     "answer": "Its urine mixed with anise",
-     "choices": [
-      "Its urine mixed with anise",
-      "The anise oil on its own",
-      "Its urine with nothing added",
-      "All three drew about the same"
-     ],
-     "context": "The dogs spent longer on their own urine with anise added than on the anise alone, and neither smell on its own drew much interest, so a new smell by itself does not explain it. Horowitz reads this as dogs recognizing their own scent and noticing it had changed; whether that is the same self-recognition the mirror test looks for is still debated."
-    },
-    "why": "The mark test was never explained, so the reader could not tell that the anise stood for the mark, and a strange smell alone fitted as well. The likeness and Horowitz's reading are now told, which settles it. Same key, reworded."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Explain the mark test: a dab of paint is put on an animal's face, and if it sees the mirror and touches its own face, it seems to know itself. Then say that the anise added to its own scent was to be the smell's version of the mark. Without this the strange new smell of the anise alone fits as well."
-  },
-  "check": {
-   "of": "6eab9e5156e0",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28797909&resultType=core&format=json",
-    "https://dvm360.com/view/can-sniffing-behavior-help-dogs-recognize-themselves",
-    "https://www.scientificamerican.com/blog/dog-spies/do-dogs-know-themselves/"
-   ]
-  }
- },
  "2574bcf38c": {
   "first": {
    "question": "Rooks are not known to use tools in the wild. Christopher Bird and Nathan Emery gave four captive rooks a tube of water with a worm floating too low to reach, and a small pile of stones beside it. All four raised the worm by dropping stones into the tube. How did they time their reach for the worm?",
@@ -226,53 +88,6 @@
    "sources": [
     "https://www.nationalgeographic.com/science/article/confirming-aesop-rooks-use-stones-to-raise-the-level-of-water-in-a-pitcher",
     "https://www.sciencedaily.com/releases/2009/08/090806121754.htm"
-   ]
-  }
- },
- "56ee522247": {
-  "first": {
-   "question": "Irene Pepperberg's African grey parrot, Alex, had learned to say 'none' when nothing differed between two objects. In a 2005 counting test she showed him groups of two, three and six blocks, each a different colour, and asked which colour group had five. Alex said 'none', though no one had taught him to use the word for numbers. What did Sally Boysen suggest his 'none' might be?",
-   "answer": "A default answer when he was unsure",
-   "choices": [
-    "A default answer when he was unsure",
-    "A word for an empty group, like zero",
-    "A sign he had misheard the question",
-    "A sign he had grown tired of the test"
-   ],
-   "context": "Pepperberg called Alex's untaught 'none' a zero-like idea, while saying it is not the same as a person's idea of zero. Boysen argued it could just be a default response when he could not tell, and Herbert Terrace held that Alex performed by rote rather than by using language; how far his words show understanding is still argued."
-  },
-  "first_hash": "34da7b0901",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "34da7b0901",
-    "was": {
-     "question": "Irene Pepperberg's African grey parrot, Alex, had learned to say 'none' when nothing differed between two objects. In a 2005 counting test she showed him groups of two, three and six blocks, each a different colour, and asked which colour group had five. Alex said 'none', though no one had taught him to use the word for numbers. What did Sally Boysen suggest his 'none' might be?",
-     "answer": "A default answer when he was unsure",
-     "choices": [
-      "A default answer when he was unsure",
-      "A word for an empty group, like zero",
-      "A sign he had misheard the question",
-      "A sign he had grown tired of the test"
-     ],
-     "context": "Pepperberg called Alex's untaught 'none' a zero-like idea, while saying it is not the same as a person's idea of zero. Boysen argued it could just be a default response when he could not tell, and Herbert Terrace held that Alex performed by rote rather than by using language; how far his words show understanding is still argued."
-    },
-    "why": "The stem led to 'zero' and never said who Boysen was or that she doubted. Both readings are now told, and the question asks what result would tell them apart. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The whole stem leads to 'zero', and Sally Boysen is named without a word of who she is or that she doubted. Say that she studied counting in chimpanzees and warned that there might be a plainer reason; or ask what Pepperberg took his 'none' to mean."
-  },
-  "check": {
-   "of": "c32a0db62681",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.nationalgeographic.com/animals/article/birds-parrot-math-intelligence-animals",
-    "https://www.sciencedaily.com/releases/2005/07/050711013845.htm",
-    "https://en.wikipedia.org/wiki/Alex_(parrot)"
    ]
   }
  },
@@ -399,7 +214,98 @@
    ]
   }
  },
- "3cdf7934ff": {
+ "084a543ea1": {
+  "first": {
+   "question": "Happy, an Asian elephant at the Bronx Zoo, stood before a mirror eight feet square with two marks on her head. Above her right eye was a white X. On the left side of her head was a second X of paint that matched the white one in smell and feel but could not be seen. What did she touch with her trunk?",
+   "answer": "Only the white X on her right side",
+   "choices": [
+    "Only the white X on her right side",
+    "Both marks, the white X more often",
+    "Both marks, about equally often",
+    "Neither mark, only the mirror glass"
+   ],
+   "context": "Happy touched at or near the white X again and again, at the mirror and in the 90 seconds after she left it, and never the unseen one. Since the two marks felt and smelled alike, only sight told them apart, and Joshua Plotnik, Frans de Waal and Diana Reiss read her touches as self-recognition. Maxine and Patty, tested with her, touched neither mark more than usual."
+  },
+  "first_hash": "c9271ad9cd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c9271ad9cd",
+    "was": {
+     "question": "Happy, an Asian elephant at the Bronx Zoo, stood before a mirror eight feet square with two marks on her head. Above her right eye was a white X. On the left side of her head was a second X of paint that matched the white one in smell and feel but could not be seen. What did she touch with her trunk?",
+     "answer": "Only the white X on her right side",
+     "choices": [
+      "Only the white X on her right side",
+      "Both marks, the white X more often",
+      "Both marks, about equally often",
+      "Neither mark, only the mirror glass"
+     ],
+     "context": "Happy touched at or near the white X again and again, at the mirror and in the 90 seconds after she left it, and never the unseen one. Since the two marks felt and smelled alike, only sight told them apart, and Joshua Plotnik, Frans de Waal and Diana Reiss read her touches as self-recognition. Maxine and Patty, tested with her, touched neither mark more than usual."
+    },
+    "why": "The stem never said what the test was for or that she passed, so four outcomes fitted. The outcome is now told and the control is asked. KEY CHANGED: from what she touched to what the unseen mark ruled out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "An animal that takes the mirror for a stranger touches the glass or nothing. Say what the test asks (does she know that the elephant in the mirror is herself?), why there was a hidden mark (to see whether she only felt the paint), and that she passed; or tell what she touched and ask what it showed."
+  },
+  "check": {
+   "of": "de9955ed52d0",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/"
+   ]
+  }
+ },
+ "e1266a091e": {
+  "first": {
+   "question": "Helmut Prior's team reported in 2008 that two hand-raised Eurasian magpies scratched at coloured stickers on their throats, which they could see only in a mirror. Another team repeated the test in 2020 with more magpies, caught wild as adults, and set a sheet of cardboard the size of the mirror as a control. What did those marked magpies do?",
+   "answer": "Picked at themselves more at the cardboard",
+   "choices": [
+    "Picked at themselves more at the cardboard",
+    "Picked at themselves equally at both",
+    "Picked at their stickers more at the mirror",
+    "Took no notice of the mirror or the cardboard"
+   ],
+   "context": "Before the marks went on, the wild-caught magpies did act differently in front of the mirror than in front of the cardboard. But during the mark test they fussed at their own bodies more in front of the cardboard than the mirror, and the team wrote that their replication failed to confirm the 2008 result. Their birds differed from the hand-raised ones of 2008, so whether magpies pass the test is still an open question."
+  },
+  "first_hash": "960f46a031",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "960f46a031",
+    "was": {
+     "question": "Helmut Prior's team reported in 2008 that two hand-raised Eurasian magpies scratched at coloured stickers on their throats, which they could see only in a mirror. Another team repeated the test in 2020 with more magpies, caught wild as adults, and set a sheet of cardboard the size of the mirror as a control. What did those marked magpies do?",
+     "answer": "Picked at themselves more at the cardboard",
+     "choices": [
+      "Picked at themselves more at the cardboard",
+      "Picked at themselves equally at both",
+      "Picked at their stickers more at the mirror",
+      "Took no notice of the mirror or the cardboard"
+     ],
+     "context": "Before the marks went on, the wild-caught magpies did act differently in front of the mirror than in front of the cardboard. But during the mark test they fussed at their own bodies more in front of the cardboard than the mirror, and the team wrote that their replication failed to confirm the 2008 result. Their birds differed from the hand-raised ones of 2008, so whether magpies pass the test is still an open question."
+    },
+    "why": "The key was the one outcome that the reader had ruled out, and the use of the cardboard was not told. The surprise is now told and its meaning asked. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The key is the one choice that I had ruled out. Say what the test means (a bird that touches a mark it can see only in the mirror may know itself) and what the cardboard is for (before it, no bird can see its mark, so any picking there is chance or the feel of the sticker). Then ask what the result did to the first claim, not which sheet got more picks."
+  },
+  "check": {
+   "of": "9b4fffba3491",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060202",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1037/com0000223&resultType=core&format=json"
+   ]
+  }
+ },
+ "4559f38885": {
   "first": {
    "question": "Cleaner wrasse are small reef fish that live by picking parasites off other fish. Masanori Kohda's team marked their throats with brown specks they could see only in a mirror, and the fish scraped their throats on the bottom. Gordon Gallup argued that a fish built to hunt parasites might scrape at any parasite-like speck. Kohda's team then marked some wrasse in blue or green. What did those fish do?",
    "answer": "Left the blue and green marks alone",
@@ -451,7 +357,7 @@
    "needs": "The stem never says what scraping before a mirror is meant to show, nor what each outcome would mean. Say that touching a mark seen only in a mirror is taken as a sign that an animal knows itself, that Gallup made that test, and what each side would expect the fish to do with a mark that looks like no parasite."
   },
   "check": {
-   "of": "86a7b8b4a156",
+   "of": "296f5ecaf840",
    "round": "k5",
    "verdict": "pass",
    "why": "",
@@ -459,6 +365,100 @@
     "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001529",
     "https://en.wikipedia.org/wiki/Mirror_test",
     "https://www.nationalgeographic.com/animals/article/fish-cleaner-wrasse-self-aware-mirror-test-intelligence-news"
+   ]
+  }
+ },
+ "e0e8310061": {
+  "first": {
+   "question": "Dogs have not passed the mirror mark test, but they know the world mostly by smell, so Alexandra Horowitz gave them an 'olfactory mirror' instead. In one test each dog sniffed three canisters: its own urine, a dab of anise oil, and its own urine and the anise together. Which canister held the dogs' noses longest?",
+   "answer": "Its urine mixed with anise",
+   "choices": [
+    "Its urine mixed with anise",
+    "The anise oil on its own",
+    "Its urine with nothing added",
+    "All three drew about the same"
+   ],
+   "context": "The dogs spent longer on their own urine with anise added than on the anise alone, and neither smell on its own drew much interest, so a new smell by itself does not explain it. Horowitz reads this as dogs recognizing their own scent and noticing it had changed; whether that is the same self-recognition the mirror test looks for is still debated."
+  },
+  "first_hash": "884eb9e3a2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "884eb9e3a2",
+    "was": {
+     "question": "Dogs have not passed the mirror mark test, but they know the world mostly by smell, so Alexandra Horowitz gave them an 'olfactory mirror' instead. In one test each dog sniffed three canisters: its own urine, a dab of anise oil, and its own urine and the anise together. Which canister held the dogs' noses longest?",
+     "answer": "Its urine mixed with anise",
+     "choices": [
+      "Its urine mixed with anise",
+      "The anise oil on its own",
+      "Its urine with nothing added",
+      "All three drew about the same"
+     ],
+     "context": "The dogs spent longer on their own urine with anise added than on the anise alone, and neither smell on its own drew much interest, so a new smell by itself does not explain it. Horowitz reads this as dogs recognizing their own scent and noticing it had changed; whether that is the same self-recognition the mirror test looks for is still debated."
+    },
+    "why": "The mark test was never explained, so the reader could not tell that the anise stood for the mark, and a strange smell alone fitted as well. The likeness and Horowitz's reading are now told, which settles it. Same key, reworded."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Explain the mark test: a dab of paint is put on an animal's face, and if it sees the mirror and touches its own face, it seems to know itself. Then say that the anise added to its own scent was to be the smell's version of the mark. Without this the strange new smell of the anise alone fits as well."
+  },
+  "check": {
+   "of": "75ceb596c478",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28797909&resultType=core&format=json",
+    "https://dvm360.com/view/can-sniffing-behavior-help-dogs-recognize-themselves",
+    "https://www.scientificamerican.com/blog/dog-spies/do-dogs-know-themselves/"
+   ]
+  }
+ },
+ "4e5f61054f": {
+  "first": {
+   "question": "Irene Pepperberg's African grey parrot, Alex, had learned to say 'none' when nothing differed between two objects. In a 2005 counting test she showed him groups of two, three and six blocks, each a different colour, and asked which colour group had five. Alex said 'none', though no one had taught him to use the word for numbers. What did Sally Boysen suggest his 'none' might be?",
+   "answer": "A default answer when he was unsure",
+   "choices": [
+    "A default answer when he was unsure",
+    "A word for an empty group, like zero",
+    "A sign he had misheard the question",
+    "A sign he had grown tired of the test"
+   ],
+   "context": "Pepperberg called Alex's untaught 'none' a zero-like idea, while saying it is not the same as a person's idea of zero. Boysen argued it could just be a default response when he could not tell, and Herbert Terrace held that Alex performed by rote rather than by using language; how far his words show understanding is still argued."
+  },
+  "first_hash": "34da7b0901",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "34da7b0901",
+    "was": {
+     "question": "Irene Pepperberg's African grey parrot, Alex, had learned to say 'none' when nothing differed between two objects. In a 2005 counting test she showed him groups of two, three and six blocks, each a different colour, and asked which colour group had five. Alex said 'none', though no one had taught him to use the word for numbers. What did Sally Boysen suggest his 'none' might be?",
+     "answer": "A default answer when he was unsure",
+     "choices": [
+      "A default answer when he was unsure",
+      "A word for an empty group, like zero",
+      "A sign he had misheard the question",
+      "A sign he had grown tired of the test"
+     ],
+     "context": "Pepperberg called Alex's untaught 'none' a zero-like idea, while saying it is not the same as a person's idea of zero. Boysen argued it could just be a default response when he could not tell, and Herbert Terrace held that Alex performed by rote rather than by using language; how far his words show understanding is still argued."
+    },
+    "why": "The stem led to 'zero' and never said who Boysen was or that she doubted. Both readings are now told, and the question asks what result would tell them apart. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The whole stem leads to 'zero', and Sally Boysen is named without a word of who she is or that she doubted. Say that she studied counting in chimpanzees and warned that there might be a plainer reason; or ask what Pepperberg took his 'none' to mean."
+  },
+  "check": {
+   "of": "c4ce150b0fa2",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/animals/article/birds-parrot-math-intelligence-animals",
+    "https://www.sciencedaily.com/releases/2005/07/050711013845.htm",
+    "https://en.wikipedia.org/wiki/Alex_(parrot)"
    ]
   }
  }

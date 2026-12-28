@@ -1,50 +1,4 @@
 {
- "2e9f365280": {
-  "first": {
-   "question": "Henry Astley filmed brittle stars crawling over sand in a pool in Belize. Each has five long arms round a small disc. Most of the time one arm pointed ahead while the two arms beside it rowed the animal along. When a brittle star changed direction, how did it do it?",
-   "answer": "It made a different arm its front",
-   "choices": [
-    "It made a different arm its front",
-    "It spun its disc to face the new way",
-    "It pivoted round on its front arm",
-    "It swung its front arm toward the new way"
-   ],
-   "context": "Astley found that a brittle star turns without rotating its body at all: it makes a different arm its new front, and the two arms beside that one take up the rowing. Built round a centre with no fixed front end, it can let any arm lead, while a fish or a dog must swing its whole body round to turn."
-  },
-  "first_hash": "b3542076e5",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b3542076e5",
-    "was": {
-     "question": "Henry Astley filmed brittle stars crawling over sand in a pool in Belize. Each has five long arms round a small disc. Most of the time one arm pointed ahead while the two arms beside it rowed the animal along. When a brittle star changed direction, how did it do it?",
-     "answer": "It made a different arm its front",
-     "choices": [
-      "It made a different arm its front",
-      "It spun its disc to face the new way",
-      "It pivoted round on its front arm",
-      "It swung its front arm toward the new way"
-     ],
-     "context": "Astley found that a brittle star turns without rotating its body at all: it makes a different arm its new front, and the two arms beside that one take up the rowing. Built round a centre with no fixed front end, it can let any arm lead, while a fish or a dog must swing its whole body round to turn."
-    },
-    "why": "Turning the disc or swinging the front arm fitted as well: the stem now says what a brittle star is, that it has no head, that its arms are alike and that the disc did not turn; two wrong choices are new."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what a brittle star is (a slim-armed cousin of the sea star) and that it has no head and no front end: all five arms are alike. As told, turning its disc or swinging the front arm, as an animal with a front would, fits as well."
-  },
-  "check": {
-   "of": "08e7e1aa68b3",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://journals.biologists.com/jeb/article/215/11/1923/10888/Getting-around-when-you-re-round-quantitative",
-    "https://archive2.news.brown.edu/2007-2015/articles/2012/05/brittlestar.html"
-   ]
-  }
- },
  "5c762c7bb4": {
   "first": {
    "question": "A sea star clings to a rock at low tide, its arms stiff, rough and knobbly to the touch. What holds its body firm?",
@@ -183,6 +137,52 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Opiliones",
     "https://grokipedia.com/page/Opiliones"
+   ]
+  }
+ },
+ "2e9f365280": {
+  "first": {
+   "question": "Henry Astley filmed brittle stars crawling over sand in a pool in Belize. Each has five long arms round a small disc. Most of the time one arm pointed ahead while the two arms beside it rowed the animal along. When a brittle star changed direction, how did it do it?",
+   "answer": "It made a different arm its front",
+   "choices": [
+    "It made a different arm its front",
+    "It spun its disc to face the new way",
+    "It pivoted round on its front arm",
+    "It swung its front arm toward the new way"
+   ],
+   "context": "Astley found that a brittle star turns without rotating its body at all: it makes a different arm its new front, and the two arms beside that one take up the rowing. Built round a centre with no fixed front end, it can let any arm lead, while a fish or a dog must swing its whole body round to turn."
+  },
+  "first_hash": "b3542076e5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b3542076e5",
+    "was": {
+     "question": "Henry Astley filmed brittle stars crawling over sand in a pool in Belize. Each has five long arms round a small disc. Most of the time one arm pointed ahead while the two arms beside it rowed the animal along. When a brittle star changed direction, how did it do it?",
+     "answer": "It made a different arm its front",
+     "choices": [
+      "It made a different arm its front",
+      "It spun its disc to face the new way",
+      "It pivoted round on its front arm",
+      "It swung its front arm toward the new way"
+     ],
+     "context": "Astley found that a brittle star turns without rotating its body at all: it makes a different arm its new front, and the two arms beside that one take up the rowing. Built round a centre with no fixed front end, it can let any arm lead, while a fish or a dog must swing its whole body round to turn."
+    },
+    "why": "Turning the disc or swinging the front arm fitted as well: the stem now says what a brittle star is, that it has no head, that its arms are alike and that the disc did not turn; two wrong choices are new."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a brittle star is (a slim-armed cousin of the sea star) and that it has no head and no front end: all five arms are alike. As told, turning its disc or swinging the front arm, as an animal with a front would, fits as well."
+  },
+  "check": {
+   "of": "216136852efa",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.biologists.com/jeb/article/215/11/1923/10888/Getting-around-when-you-re-round-quantitative",
+    "https://archive2.news.brown.edu/2007-2015/articles/2012/05/brittlestar.html"
    ]
   }
  }

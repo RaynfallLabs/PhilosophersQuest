@@ -17,5 +17,48 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "7a80ab8a82": {
+  "retell": "Lay Nigeria's language map over its faith map: one big language region has many Muslims and many Christians, often in one family. Which region?",
+  "guessed": [
+   "What Nigeria's great language regions are (Hausa north, Yoruba south-west, Igbo south-east)",
+   "That the north is mostly Muslim and the south-east mostly Christian"
+  ],
+  "could_be": [
+   "The Yoruba south-west",
+   "The Middle Belt, where the two faiths also meet"
+  ],
+  "fits": {
+   "the Yoruba-speaking region": "could be: the south-west, where both faiths are strong",
+   "the Kanuri-speaking region": "no, because the far north-east is Muslim",
+   "the Igbo-speaking region": "no, because the south-east is mostly Christian",
+   "the Hausa-speaking region": "no, because the north is mostly Muslim"
+  },
+  "left_asking": "none; north mostly Muslim, south-east mostly Christian, the south-west both",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "30582b18e1": {
+  "retell": "A great lake of West Asia, crossed by a causeway, shrank after the 1990s to as little as a tenth and turns red with algae. Which?",
+  "guessed": [
+   "Which country it is in: only West Asia is said",
+   "That it is salty; not said"
+  ],
+  "could_be": [
+   "Lake Urmia in Iran",
+   "The Aral Sea, which shrank far more famously",
+   "The Dead Sea, which is shrinking too"
+  ],
+  "fits": {
+   "Lake Sevan": "could be by the stem alone; saying Iran would rule it out",
+   "the Sea of Galilee": "no, because no causeway crosses it and it is small",
+   "Lake Urmia": "could be: only the name decides, for the country is not given",
+   "Lake Van": "could be by the stem alone: a great salty lake of West Asia; saying Iran would rule it out"
+  },
+  "left_asking": "Why did it shrink?",
+  "verdict": "gap",
+  "needs": "Only 'West Asia' places it, so Lake Van and Lake Sevan fit and the bare name decides. Say that it is a salt lake in the north-west of Iran, and that dams and wells for farms took the water of its rivers.",
+  "batch": "s2_b06"
  }
 }

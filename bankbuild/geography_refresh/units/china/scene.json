@@ -34,5 +34,61 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "5a0f571c22": {
+  "retell": "Skyscrapers crowd a narrow shore under steep green hills; a cable railway of 1888, Asia's first, climbs the Peak; two-fifths of the land is park. Which city?",
+  "guessed": [],
+  "could_be": [
+   "Hong Kong"
+  ],
+  "fits": {
+   "Shanghai": "no, because it is flat",
+   "Hong Kong": "could be: the Peak Tram and the green hills",
+   "Singapore": "no, because it is mostly low",
+   "Macau": "no, because it has no such peak railway"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
+ },
+ "8e0b8ba798": {
+  "retell": "Between two Chinese towns a great river runs through sheer cliffs; trackers hauled boats and Li Bai wrote of monkeys crying. Which stretch of river?",
+  "guessed": [
+   "That this is China and the river is the Yangtze: neither is named",
+   "Who Li Bai was and when he lived"
+  ],
+  "could_be": [
+   "The Three Gorges of the Yangtze",
+   "One of the three alone, such as the Qutang Gorge"
+  ],
+  "fits": {
+   "Tiger Leaping Gorge": "no, if I know it is far upstream in Yunnan; the stem names neither China nor the Yangtze",
+   "the Yarlung Tsangpo Grand Canyon": "no, because it is in Tibet where no boats were hauled",
+   "the Three Gorges": "could be: the gorges of the middle Yangtze",
+   "the Nu River gorges": "no, because it is another river in the far south-west"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Neither China nor the Yangtze is named; Chongqing and Hubei do not tell a grade 7 reader where he is. Say 'in central China, the Yangtze squeezes between cliffs', and that Li Bai was a poet of the 700s.",
+  "batch": "s2_b06"
+ },
+ "79ca897c57": {
+  "retell": "In Shanghai a river runs between the old foreign buildings of the Bund and the towers of Pudong. Which river?",
+  "guessed": [],
+  "could_be": [
+   "The Huangpu",
+   "The Yangtze, which is near Shanghai but not between the two"
+  ],
+  "fits": {
+   "the Qiantang River": "no, because it is at Hangzhou, if I know that",
+   "the Yangtze River": "could be: I was taught that Shanghai is at the Yangtze's mouth; the stem would have to say that this river is a smaller one that joins it",
+   "the Huangpu River": "could be: the river of the Bund, if I know it",
+   "the Pearl River": "no, because it is in the far south"
+  },
+  "left_asking": "Is Shanghai not on the Yangtze?",
+  "verdict": "thin",
+  "needs": "The one thing a grade 7 class teaches is that Shanghai stands at the mouth of the Yangtze, so the Yangtze fits. Say that this is a smaller river, which joins the Yangtze just before the sea.",
+  "batch": "s2_b06"
  }
 }

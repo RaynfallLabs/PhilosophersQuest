@@ -45,100 +45,6 @@
    ]
   }
  },
- "01b34e9621": {
-  "first": {
-   "question": "An ostrich's wings stretch about 2 metres from tip to tip. Nina Schaller's team spent a long time watching hand-raised ostriches run. What do the wings do as the bird runs?",
-   "answer": "They help it brake and turn sharply",
-   "choices": [
-    "They help it brake and turn sharply",
-    "They beat hard to add speed on the straight",
-    "They stay folded tight against its body",
-    "They lift it into short, low glides"
-   ],
-   "context": "The ostriches used their wings as rudders and brakes whenever they stopped hard, swerved or zigzagged, and air-stream tests showed the wings can work the air well. The wings have other jobs as well: they cover the bare skin of the thighs to keep the bird warm, and a male shows them off in courtship."
-  },
-  "first_hash": "8e1ef40d66",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "8e1ef40d66",
-    "was": {
-     "question": "An ostrich's wings stretch about 2 metres from tip to tip. Nina Schaller's team spent a long time watching hand-raised ostriches run. What do the wings do as the bird runs?",
-     "answer": "They help it brake and turn sharply",
-     "choices": [
-      "They help it brake and turn sharply",
-      "They beat hard to add speed on the straight",
-      "They stay folded tight against its body",
-      "They lift it into short, low glides"
-     ],
-     "context": "The ostriches used their wings as rudders and brakes whenever they stopped hard, swerved or zigzagged, and air-stream tests showed the wings can work the air well. The wings have other jobs as well: they cover the bare skin of the thighs to keep the bird warm, and a male shows them off in courtship."
-    },
-    "why": "Beating the wings for speed fitted as well as steering. The stem now says what the feathers and breast cannot do and that the bird zigzags at speed; \"stay folded\" went, since the stem rules it out."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Beating the wings for speed fits the stem as well as steering does. Say that the ostrich cannot fly, that its feathers are loose and soft and its wing muscles too weak to push so heavy a bird, and that at its top speed it must swerve and stop to dodge a hunter."
-  },
-  "check": {
-   "of": "e98484ec92c4",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.sciencedaily.com/releases/2010/06/100630213614.htm",
-    "https://en.wikipedia.org/wiki/Common_ostrich"
-   ]
-  }
- },
- "8ed7350b0b": {
-  "first": {
-   "question": "An olm, a pale salamander of the flooded caves of south-eastern Europe, spends nearly all its life in the dark waters under the rock. A young olm has normal eyes, but they waste away within months, and skin grows over them. What does an olm do when a light shines on it?",
-   "answer": "It moves away from the light",
-   "choices": [
-    "It moves away from the light",
-    "It takes no notice of the light",
-    "It swims up toward the light",
-    "It freezes until the light is gone"
-   ],
-   "context": "The olm's buried eyes still sense light, and so does its skin, so it shies away into the dark. Left in the light for long, its pale skin slowly darkens, and back in the dark it pales again."
-  },
-  "first_hash": "e0ca9d2c9c",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e0ca9d2c9c",
-    "was": {
-     "question": "An olm, a pale salamander of the flooded caves of south-eastern Europe, spends nearly all its life in the dark waters under the rock. A young olm has normal eyes, but they waste away within months, and skin grows over them. What does an olm do when a light shines on it?",
-     "answer": "It moves away from the light",
-     "choices": [
-      "It moves away from the light",
-      "It takes no notice of the light",
-      "It swims up toward the light",
-      "It freezes until the light is gone"
-     ],
-     "context": "The olm's buried eyes still sense light, and so does its skin, so it shies away into the dark. Left in the light for long, its pale skin slowly darkens, and back in the dark it pales again."
-    },
-    "why": "By the old stem the olm was blind, so \"takes no notice\" fitted best. The stem now tells that it swims away from light and asks what senses it, with the slow darkening all over as the clue (key changed from the deed to its cause)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "By the stem the animal is blind, so 'it takes no notice' fits best. Say that its skin, and what is left of the eyes beneath it, can still sense light, and that light means the open water outside the cave, where fish and birds would eat it; or ask how it can still sense light."
-  },
-  "check": {
-   "of": "b02147a913b8",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Olm",
-    "https://amphibiaweb.org/species/4229",
-    "https://animaldiversity.org/accounts/Proteus_anguinus/",
-    "https://www.pubmed.gov/38329178/"
-   ]
-  }
- },
  "9c0809678e": {
   "first": {
    "question": "Najash rionegrina, a snake that lived in what is now Patagonia more than 90 million years ago, still had a pair of hind legs. Its fossils show something about its hips that no snake living today has. What is it?",
@@ -214,6 +120,100 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Najash",
     "https://grokipedia.com/page/Najash"
+   ]
+  }
+ },
+ "261380a9f7": {
+  "first": {
+   "question": "An ostrich's wings stretch about 2 metres from tip to tip. Nina Schaller's team spent a long time watching hand-raised ostriches run. What do the wings do as the bird runs?",
+   "answer": "They help it brake and turn sharply",
+   "choices": [
+    "They help it brake and turn sharply",
+    "They beat hard to add speed on the straight",
+    "They stay folded tight against its body",
+    "They lift it into short, low glides"
+   ],
+   "context": "The ostriches used their wings as rudders and brakes whenever they stopped hard, swerved or zigzagged, and air-stream tests showed the wings can work the air well. The wings have other jobs as well: they cover the bare skin of the thighs to keep the bird warm, and a male shows them off in courtship."
+  },
+  "first_hash": "8e1ef40d66",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8e1ef40d66",
+    "was": {
+     "question": "An ostrich's wings stretch about 2 metres from tip to tip. Nina Schaller's team spent a long time watching hand-raised ostriches run. What do the wings do as the bird runs?",
+     "answer": "They help it brake and turn sharply",
+     "choices": [
+      "They help it brake and turn sharply",
+      "They beat hard to add speed on the straight",
+      "They stay folded tight against its body",
+      "They lift it into short, low glides"
+     ],
+     "context": "The ostriches used their wings as rudders and brakes whenever they stopped hard, swerved or zigzagged, and air-stream tests showed the wings can work the air well. The wings have other jobs as well: they cover the bare skin of the thighs to keep the bird warm, and a male shows them off in courtship."
+    },
+    "why": "Beating the wings for speed fitted as well as steering. The stem now says what the feathers and breast cannot do and that the bird zigzags at speed; \"stay folded\" went, since the stem rules it out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Beating the wings for speed fits the stem as well as steering does. Say that the ostrich cannot fly, that its feathers are loose and soft and its wing muscles too weak to push so heavy a bird, and that at its top speed it must swerve and stop to dodge a hunter."
+  },
+  "check": {
+   "of": "58288c333ca4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sciencedaily.com/releases/2010/06/100630213614.htm",
+    "https://en.wikipedia.org/wiki/Common_ostrich"
+   ]
+  }
+ },
+ "d0fdad80c3": {
+  "first": {
+   "question": "An olm, a pale salamander of the flooded caves of south-eastern Europe, spends nearly all its life in the dark waters under the rock. A young olm has normal eyes, but they waste away within months, and skin grows over them. What does an olm do when a light shines on it?",
+   "answer": "It moves away from the light",
+   "choices": [
+    "It moves away from the light",
+    "It takes no notice of the light",
+    "It swims up toward the light",
+    "It freezes until the light is gone"
+   ],
+   "context": "The olm's buried eyes still sense light, and so does its skin, so it shies away into the dark. Left in the light for long, its pale skin slowly darkens, and back in the dark it pales again."
+  },
+  "first_hash": "e0ca9d2c9c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e0ca9d2c9c",
+    "was": {
+     "question": "An olm, a pale salamander of the flooded caves of south-eastern Europe, spends nearly all its life in the dark waters under the rock. A young olm has normal eyes, but they waste away within months, and skin grows over them. What does an olm do when a light shines on it?",
+     "answer": "It moves away from the light",
+     "choices": [
+      "It moves away from the light",
+      "It takes no notice of the light",
+      "It swims up toward the light",
+      "It freezes until the light is gone"
+     ],
+     "context": "The olm's buried eyes still sense light, and so does its skin, so it shies away into the dark. Left in the light for long, its pale skin slowly darkens, and back in the dark it pales again."
+    },
+    "why": "By the old stem the olm was blind, so \"takes no notice\" fitted best. The stem now tells that it swims away from light and asks what senses it, with the slow darkening all over as the clue (key changed from the deed to its cause)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "By the stem the animal is blind, so 'it takes no notice' fits best. Say that its skin, and what is left of the eyes beneath it, can still sense light, and that light means the open water outside the cave, where fish and birds would eat it; or ask how it can still sense light."
+  },
+  "check": {
+   "of": "41a80cc29174",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Olm",
+    "https://amphibiaweb.org/species/4229",
+    "https://animaldiversity.org/accounts/Proteus_anguinus/",
+    "https://www.pubmed.gov/38329178/"
    ]
   }
  }

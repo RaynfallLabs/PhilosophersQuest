@@ -61,5 +61,69 @@
   "verdict": "gap",
   "needs": "The stem spends its room on his son-in-law and leaves out the one fact that leads to the answer, so lines of latitude fit as well. Say that Köppen was trained as a botanist, and that weather stations were few in his day.",
   "batch": "s2_b02"
+ },
+ "a94466d795": {
+  "retell": "Ireland is mild and rainy with no great cold or heat, an oceanic climate. I must pick a far-off island with the same type.",
+  "guessed": [
+   "Nothing; the climate is described"
+  ],
+  "could_be": [
+   "New Zealand's South Island",
+   "Tasmania",
+   "Vancouver Island"
+  ],
+  "fits": {
+   "Sakhalin, in Russia's Far East": "no, because its winters are bitterly cold",
+   "Tasmania, in Australia": "could be, and it is a cool, wet island with mild winters in the sea",
+   "Hokkaido, in the north of Japan": "no, because it has cold, very snowy winters",
+   "Prince Edward Island, in Canada": "no, because its winters are long and frozen"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "dd69caa2db": {
+  "retell": "Mexico City and Bogotá are in the tropics but high up. School maps show 'highland', but Köppen has only five main groups. I am asked which group holds both.",
+  "guessed": [
+   "What the five groups are",
+   "How Köppen sorts places: by the temperature of the coldest month; the stem does not say",
+   "How cool the two cities are; no temperature is given"
+  ],
+  "could_be": [
+   "Temperate",
+   "Tropical, since both are in the tropics",
+   "Cold, since both are high"
+  ],
+  "fits": {
+   "the tropical group": "could be, unless the stem says how cool the months are; both cities are in the tropics",
+   "the continental group": "could be, unless the stem says how cool the months are; high places can be cold",
+   "the temperate group": "could be, if I supply that height makes them mild all year",
+   "the dry group": "no, because nothing speaks of drought"
+  },
+  "left_asking": "How cool are the two cities, and what does Köppen go by?",
+  "verdict": "gap",
+  "needs": "Give the weather and the rule: 'Köppen sorted places by their months' temperatures and rain, not by latitude or height, and in both cities every month averages about 13 to 19°C.' As told, two cities 'in the tropics' fit the tropical group.",
+  "batch": "s2_b04"
+ },
+ "e9fb17ed7b": {
+  "retell": "Buenos Aires has hot humid summers, cool winters and rain all year, the same climate type as Atlanta. Which Australian city shares it?",
+  "guessed": [
+   "Where on the globe Buenos Aires lies; the stem says only that Atlanta is far to the north"
+  ],
+  "could_be": [
+   "Brisbane",
+   "Sydney"
+  ],
+  "fits": {
+   "Perth, Western Australia": "no, because its summers are dry",
+   "Darwin, Northern Territory": "no, because it is tropical with a wet and a dry season",
+   "Sydney, New South Wales": "could be: warm, rain all year, on the east coast",
+   "Adelaide, South Australia": "no, because its summers are dry"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
  }
 }

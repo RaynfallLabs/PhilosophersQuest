@@ -1,23 +1,4 @@
 {
- "25940a525c": {
-  "retell": "Three greenish small birds looked so alike that they shared one name; one sort kept to the tops of tall beeches. White wrote that they were three kinds without catching any. How did he tell?",
-  "guessed": [],
-  "could_be": [
-   "by their songs",
-   "by where each lived",
-   "by when they came in spring"
-  ],
-  "fits": {
-   "Each kind had a beak of its own shape": "no, they looked alike and were high in the trees",
-   "Each kind had eggs of its own pattern": "no, that means finding nests, and does not tell a bird from another in a tree",
-   "Each kind had a song of its own": "could be: it can be heard from the ground",
-   "Each kind had legs of its own colour": "no, too small to see at the tops of beeches, and they looked alike"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b02"
- },
  "792b547c2f": {
   "retell": "A liger (lion father) is bigger than both parents, a tigon (tiger father) is not, though both are half lion and half tiger. What does that suggest?",
   "guessed": [],
@@ -52,25 +33,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b05"
- },
- "33434edf29": {
-  "retell": "DNA of the extinct Caspian tiger nearly matched that of the far-off Siberian tiger, not the nearer Indian one; differences pile up with time apart. Why so alike?",
-  "guessed": [
-   "nothing; the clock is explained"
-  ],
-  "could_be": [
-   "they had been one population not long before, and had been split only a short time"
-  ],
-  "fits": {
-   "Both had bred with the same kind of leopard": "no, nothing speaks of it and it is not likely",
-   "Both had grown alike in the same cold winters": "no, weather does not make a stretch of DNA letters match; the stem says time apart does the changing",
-   "Both came from one group of tigers not long ago": "yes, few letters differ, so little time apart",
-   "Both came from the tigers of India not long ago": "no, then India's tigers would match as well"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r6_b01"
  },
  "04e972e371": {
   "retell": "Coyotes spread east through Ontario, where a few wolves still lived, and came out bigger and wider-skulled; what did DNA show?",
@@ -110,6 +72,23 @@
   "needs": "",
   "batch": "r6_b02"
  },
+ "468fde4306": {
+  "retell": "Odd bears are hybrids; were the two kinds mating widely? DNA of eight showed one polar bear mother, two grizzly fathers and one hybrid daughter.",
+  "guessed": [],
+  "could_be": [
+   "such matings were few, all the work of a few bears"
+  ],
+  "fits": {
+   "They had become common in the region": "no, because all eight came from one polar bear mother and two fathers",
+   "They had happened only a few times": "yes: three bears account for all the first crosses",
+   "They took place only in captivity": "no, because these were wild bears that hunters shot",
+   "They never gave cubs that could breed": "no, because one of the cubs was the mother of four"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
+ },
  "07c166a293": {
   "retell": "A bottlenose dolphin and a false killer whale had a calf that later had calves; only close kin can do so; why could they?",
   "guessed": [
@@ -129,21 +108,42 @@
   "needs": "",
   "batch": "r6_b02"
  },
- "468fde4306": {
-  "retell": "Odd bears are hybrids; were the two kinds mating widely? DNA of eight showed one polar bear mother, two grizzly fathers and one hybrid daughter.",
-  "guessed": [],
+ "eb57e8551b": {
+  "retell": "DNA of the extinct Caspian tiger nearly matched that of the far-off Siberian tiger, not the nearer Indian one; differences pile up with time apart. Why so alike?",
+  "guessed": [
+   "nothing; the clock is explained"
+  ],
   "could_be": [
-   "such matings were few, all the work of a few bears"
+   "they had been one population not long before, and had been split only a short time"
   ],
   "fits": {
-   "They had become common in the region": "no, because all eight came from one polar bear mother and two fathers",
-   "They had happened only a few times": "yes: three bears account for all the first crosses",
-   "They took place only in captivity": "no, because these were wild bears that hunters shot",
-   "They never gave cubs that could breed": "no, because one of the cubs was the mother of four"
+   "Both had bred with the same kind of leopard": "no, nothing speaks of it and it is not likely",
+   "Both had grown alike in the same cold winters": "no, weather does not make a stretch of DNA letters match; the stem says time apart does the changing",
+   "Both came from one group of tigers not long ago": "yes, few letters differ, so little time apart",
+   "Both came from the tigers of India not long ago": "no, then India's tigers would match as well"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "r6_b04"
+  "batch": "r6_b01"
+ },
+ "25940a525c": {
+  "retell": "Three greenish small birds looked so alike that they shared one name; one sort kept to the tops of tall beeches. White wrote that they were three kinds without catching any. How did he tell?",
+  "guessed": [],
+  "could_be": [
+   "by their songs",
+   "by where each lived",
+   "by when they came in spring"
+  ],
+  "fits": {
+   "Each kind had a beak of its own shape": "no, they looked alike and were high in the trees",
+   "Each kind had eggs of its own pattern": "no, that means finding nests, and does not tell a bird from another in a tree",
+   "Each kind had a song of its own": "could be: it can be heard from the ground",
+   "Each kind had legs of its own color": "no, too small to see at the tops of beeches, and they looked alike"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b02"
  }
 }

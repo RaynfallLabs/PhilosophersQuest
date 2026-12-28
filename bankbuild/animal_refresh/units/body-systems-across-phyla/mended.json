@@ -1,51 +1,4 @@
 {
- "4f26151f50": {
-  "first": {
-   "question": "An insect's muscles get their air through branching tubes. Alexander Kaiser's team X-rayed living darkling beetles of four kinds, from a flour beetle of 2 milligrams to one nearly 700 times heavier, and measured the air tube that enters each hind leg through the opening where the leg joins the body. How did the tube's share of that opening compare between small beetles and big ones?",
-   "answer": "It grew larger in the bigger beetles",
-   "choices": [
-    "It grew larger in the bigger beetles",
-    "It stayed about the same at every size",
-    "It grew smaller in the bigger beetles",
-    "It was largest in the middle-sized beetles"
-   ],
-   "context": "The tube filled about 2 percent of the opening in the smallest beetle and 18 percent in the largest, while a mammal's lungs fill about the same share of its body at any size. Keeping room in the opening for nerves, tendons and blood, the team worked out from the trend that no beetle alive should be longer than about 16 centimetres, close to the 17 centimetres of the titan beetle, one of the biggest beetles alive: a sign that an insect's air tubes may set a limit on its size."
-  },
-  "first_hash": "78858edf25",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "78858edf25",
-    "was": {
-     "question": "An insect's muscles get their air through branching tubes. Alexander Kaiser's team X-rayed living darkling beetles of four kinds, from a flour beetle of 2 milligrams to one nearly 700 times heavier, and measured the air tube that enters each hind leg through the opening where the leg joins the body. How did the tube's share of that opening compare between small beetles and big ones?",
-     "answer": "It grew larger in the bigger beetles",
-     "choices": [
-      "It grew larger in the bigger beetles",
-      "It stayed about the same at every size",
-      "It grew smaller in the bigger beetles",
-      "It was largest in the middle-sized beetles"
-     ],
-     "context": "The tube filled about 2 percent of the opening in the smallest beetle and 18 percent in the largest, while a mammal's lungs fill about the same share of its body at any size. Keeping room in the opening for nerves, tendons and blood, the team worked out from the trend that no beetle alive should be longer than about 16 centimetres, close to the 17 centimetres of the titan beetle, one of the biggest beetles alive: a sign that an insect's air tubes may set a limit on its size."
-    },
-    "why": "Three results fitted and the stem never said why it mattered; the measurements are now told and the question asks what the team drew from them (key changed). A 2026 study that found no such limit in flight muscle is in the context and the card."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say why they measured it: air drifts slowly along these tubes, and the longer the tube, the harder it is to feed the far end; the team wondered what might limit an insect's size. As told, 'about the same at every size' and 'smaller' fit as well as the answer."
-  },
-  "check": {
-   "of": "4f9735ae41f5",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1941816/",
-    "https://www.wits.ac.za/news/sources/health-news/2026/the-breathing-myth-that-misled-insect-biology.html",
-    "https://www.sciencedaily.com/releases/2026/04/260424233208.htm"
-   ]
-  }
- },
  "4651a681f5": {
   "first": {
    "question": "An octopus has about 500 million nerve cells. Germán Sumbre's team severed the link between an octopus's arm and its brain, then stimulated the arm, mechanically or with electricity. What did the arm do?",
@@ -135,52 +88,6 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Malpighian_tubule_system",
     "https://www.ndsu.edu/agriculture/sites/default/files/2022-10/topic2_volume9_report08.pdf"
-   ]
-  }
- },
- "6b25aa8ec8": {
-  "first": {
-   "question": "A moon jellyfish pulses slowly through the sea, and fine canals show through its clear bell, branching out like the spokes of a wheel from the middle to a ring that runs round the rim. What do the canals carry out to the rim?",
-   "answer": "Food digested in its stomach",
-   "choices": [
-    "Food digested in its stomach",
-    "Signals from its nerve net",
-    "Eggs and sperm to be shed",
-    "Air that helps it float"
-   ],
-   "context": "The canals are part of its gut: tiny beating hairs keep fluid flowing through them, carrying food digested in the stomach out across the bell to the ring canal at the rim, so the gut does the work that blood does in other animals. A moon jellyfish has no heart or blood vessels, and oxygen seeps in through its thin skin. Its eggs and sperm grow in four horseshoe-shaped gonads beside the stomach, and the males shed their sperm from the arms below the mouth."
-  },
-  "first_hash": "070abcf3c2",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "070abcf3c2",
-    "was": {
-     "question": "A moon jellyfish pulses slowly through the sea, and fine canals show through its clear bell, branching out like the spokes of a wheel from the middle to a ring that runs round the rim. What do the canals carry out to the rim?",
-     "answer": "Food digested in its stomach",
-     "choices": [
-      "Food digested in its stomach",
-      "Signals from its nerve net",
-      "Eggs and sperm to be shed",
-      "Air that helps it float"
-     ],
-     "context": "The canals are part of its gut: tiny beating hairs keep fluid flowing through them, carrying food digested in the stomach out across the bell to the ring canal at the rim, so the gut does the work that blood does in other animals. A moon jellyfish has no heart or blood vessels, and oxygen seeps in through its thin skin. Its eggs and sperm grow in four horseshoe-shaped gonads beside the stomach, and the males shed their sperm from the arms below the mouth."
-    },
-    "why": "What lies in the middle and that it has no blood had to be supplied; both are told, and the eggs choice, which fitted as well, is replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that a jellyfish has no heart and no blood, and that its mouth opens in the middle of the underside of the bell. Then the reader can work out what has to travel from the middle to the rim; now what lies in the middle must be supplied."
-  },
-  "check": {
-   "of": "54ab9fa1dedd",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system",
-    "https://en.wikipedia.org/wiki/Aurelia_aurita"
    ]
   }
  },
@@ -314,6 +221,99 @@
      "A pond planarian, a small flatworm, has",
      "others live in sea or soil"
     ]
+   ]
+  }
+ },
+ "4f26151f50": {
+  "first": {
+   "question": "An insect's muscles get their air through branching tubes. Alexander Kaiser's team X-rayed living darkling beetles of four kinds, from a flour beetle of 2 milligrams to one nearly 700 times heavier, and measured the air tube that enters each hind leg through the opening where the leg joins the body. How did the tube's share of that opening compare between small beetles and big ones?",
+   "answer": "It grew larger in the bigger beetles",
+   "choices": [
+    "It grew larger in the bigger beetles",
+    "It stayed about the same at every size",
+    "It grew smaller in the bigger beetles",
+    "It was largest in the middle-sized beetles"
+   ],
+   "context": "The tube filled about 2 percent of the opening in the smallest beetle and 18 percent in the largest, while a mammal's lungs fill about the same share of its body at any size. Keeping room in the opening for nerves, tendons and blood, the team worked out from the trend that no beetle alive should be longer than about 16 centimetres, close to the 17 centimetres of the titan beetle, one of the biggest beetles alive: a sign that an insect's air tubes may set a limit on its size."
+  },
+  "first_hash": "78858edf25",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "78858edf25",
+    "was": {
+     "question": "An insect's muscles get their air through branching tubes. Alexander Kaiser's team X-rayed living darkling beetles of four kinds, from a flour beetle of 2 milligrams to one nearly 700 times heavier, and measured the air tube that enters each hind leg through the opening where the leg joins the body. How did the tube's share of that opening compare between small beetles and big ones?",
+     "answer": "It grew larger in the bigger beetles",
+     "choices": [
+      "It grew larger in the bigger beetles",
+      "It stayed about the same at every size",
+      "It grew smaller in the bigger beetles",
+      "It was largest in the middle-sized beetles"
+     ],
+     "context": "The tube filled about 2 percent of the opening in the smallest beetle and 18 percent in the largest, while a mammal's lungs fill about the same share of its body at any size. Keeping room in the opening for nerves, tendons and blood, the team worked out from the trend that no beetle alive should be longer than about 16 centimetres, close to the 17 centimetres of the titan beetle, one of the biggest beetles alive: a sign that an insect's air tubes may set a limit on its size."
+    },
+    "why": "Three results fitted and the stem never said why it mattered; the measurements are now told and the question asks what the team drew from them (key changed). A 2026 study that found no such limit in flight muscle is in the context and the card."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say why they measured it: air drifts slowly along these tubes, and the longer the tube, the harder it is to feed the far end; the team wondered what might limit an insect's size. As told, 'about the same at every size' and 'smaller' fit as well as the answer."
+  },
+  "check": {
+   "of": "dfe92a1a7bdb",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1941816/",
+    "https://www.wits.ac.za/news/sources/health-news/2026/the-breathing-myth-that-misled-insect-biology.html",
+    "https://www.sciencedaily.com/releases/2026/04/260424233208.htm"
+   ]
+  }
+ },
+ "26052daf5b": {
+  "first": {
+   "question": "A moon jellyfish pulses slowly through the sea, and fine canals show through its clear bell, branching out like the spokes of a wheel from the middle to a ring that runs round the rim. What do the canals carry out to the rim?",
+   "answer": "Food digested in its stomach",
+   "choices": [
+    "Food digested in its stomach",
+    "Signals from its nerve net",
+    "Eggs and sperm to be shed",
+    "Air that helps it float"
+   ],
+   "context": "The canals are part of its gut: tiny beating hairs keep fluid flowing through them, carrying food digested in the stomach out across the bell to the ring canal at the rim, so the gut does the work that blood does in other animals. A moon jellyfish has no heart or blood vessels, and oxygen seeps in through its thin skin. Its eggs and sperm grow in four horseshoe-shaped gonads beside the stomach, and the males shed their sperm from the arms below the mouth."
+  },
+  "first_hash": "070abcf3c2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "070abcf3c2",
+    "was": {
+     "question": "A moon jellyfish pulses slowly through the sea, and fine canals show through its clear bell, branching out like the spokes of a wheel from the middle to a ring that runs round the rim. What do the canals carry out to the rim?",
+     "answer": "Food digested in its stomach",
+     "choices": [
+      "Food digested in its stomach",
+      "Signals from its nerve net",
+      "Eggs and sperm to be shed",
+      "Air that helps it float"
+     ],
+     "context": "The canals are part of its gut: tiny beating hairs keep fluid flowing through them, carrying food digested in the stomach out across the bell to the ring canal at the rim, so the gut does the work that blood does in other animals. A moon jellyfish has no heart or blood vessels, and oxygen seeps in through its thin skin. Its eggs and sperm grow in four horseshoe-shaped gonads beside the stomach, and the males shed their sperm from the arms below the mouth."
+    },
+    "why": "What lies in the middle and that it has no blood had to be supplied; both are told, and the eggs choice, which fitted as well, is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that a jellyfish has no heart and no blood, and that its mouth opens in the middle of the underside of the bell. Then the reader can work out what has to travel from the middle to the rim; now what lies in the middle must be supplied."
+  },
+  "check": {
+   "of": "f0a7df582806",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system",
+    "https://en.wikipedia.org/wiki/Aurelia_aurita"
    ]
   }
  }

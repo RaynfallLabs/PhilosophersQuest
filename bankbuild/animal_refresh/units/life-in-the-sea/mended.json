@@ -1,97 +1,4 @@
 {
- "91a2dd269d": {
-  "first": {
-   "question": "Coral reefs are built by tiny coral animals, and all the reefs in the world put together cover less than one hundredth of the sea floor. About what share of all known kinds of sea life live on them?",
-   "answer": "About one in four",
-   "choices": [
-    "About one in a hundred",
-    "About one in twenty",
-    "About one in four",
-    "About three in four"
-   ],
-   "context": "Reefs may cover as little as a tenth of one per cent of the sea floor, yet an estimated quarter of all known sea species, among them more than 4,000 kinds of fish, live on them. So many kinds packed into so small a space make reefs one of the richest homes for life in the sea."
-  },
-  "first_hash": "b7ca08d7ea",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b7ca08d7ea",
-    "was": {
-     "question": "Coral reefs are built by tiny coral animals, and all the reefs in the world put together cover less than one hundredth of the sea floor. About what share of all known kinds of sea life live on them?",
-     "answer": "About one in four",
-     "choices": [
-      "About one in a hundred",
-      "About one in twenty",
-      "About one in four",
-      "About three in four"
-     ],
-     "context": "Reefs may cover as little as a tenth of one per cent of the sea floor, yet an estimated quarter of all known sea species, among them more than 4,000 kinds of fish, live on them. So many kinds packed into so small a space make reefs one of the richest homes for life in the sea."
-    },
-    "why": "The key was one of four bare numbers with nothing to choose between them; the numbers are now told and the reason is asked. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Four bare numbers, and only 'less than one hundredth of the sea floor' to go by. Say that the reefs hold far more than their share and yet that most kinds still live elsewhere, so that one in a hundred and three in four fall away, and make 'one in twenty' something that the stem rules out."
-  },
-  "check": {
-   "of": "40e00683f9a2",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Coral_reef",
-    "https://grokipedia.com/page/Coral_reef",
-    "https://en.wikipedia.org/wiki/Blacktip_reef_shark"
-   ]
-  }
- },
- "1acb99a53c": {
-  "first": {
-   "question": "The barreleye, a small fish of the dim water 600 to 800 metres down, has eyes that are two tubes with green lenses inside a clear, fluid-filled dome on its head, pointing straight up. Bruce Robison and Kim Reisenbichler's robot submarines filmed barreleyes hanging still, and the two kept one alive for several hours in a ship's tank. What did they see its eyes do there?",
-   "answer": "They swung round to look forward",
-   "choices": [
-    "They swung round to look forward",
-    "They turned to look down below it",
-    "They glowed to light the water above",
-    "They sank back down inside its head"
-   ],
-   "context": "In the tank the fish tipped its body from level to upright, and its tube eyes turned inside the dome to point forward. From this, and from bits of jellies in the stomachs of two net-caught fish, the two concluded that a barreleye scans the water above, then turns its eyes forward as it rises to food, keeping it in view all the way to its small mouth. Scientists had long thought the eyes were fixed, and older drawings left out the dome, which tears apart when a barreleye is hauled up in a net."
-  },
-  "first_hash": "3399195655",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "3399195655",
-    "was": {
-     "question": "The barreleye, a small fish of the dim water 600 to 800 metres down, has eyes that are two tubes with green lenses inside a clear, fluid-filled dome on its head, pointing straight up. Bruce Robison and Kim Reisenbichler's robot submarines filmed barreleyes hanging still, and the two kept one alive for several hours in a ship's tank. What did they see its eyes do there?",
-     "answer": "They swung round to look forward",
-     "choices": [
-      "They swung round to look forward",
-      "They turned to look down below it",
-      "They glowed to light the water above",
-      "They sank back down inside its head"
-     ],
-     "context": "In the tank the fish tipped its body from level to upright, and its tube eyes turned inside the dome to point forward. From this, and from bits of jellies in the stomachs of two net-caught fish, the two concluded that a barreleye scans the water above, then turns its eyes forward as it rises to food, keeping it in view all the way to its small mouth. Scientists had long thought the eyes were fixed, and older drawings left out the dome, which tears apart when a barreleye is hauled up in a net."
-    },
-    "why": "The puzzle was missing: that the eyes were thought to be fixed, and that the mouth is at the front."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what had been believed and what the puzzle was: 'Scientists had thought the eyes were fixed, always looking up. But its small mouth is at the front, so how did it see what it was biting?' Then only one of the four movements makes sense."
-  },
-  "check": {
-   "of": "b0b5ed22ff4d",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.mbari.org/news/researchers-solve-mystery-of-deep-sea-fish-with-tubular-eyes-and-transparent-head/",
-    "https://grokipedia.com/page/Barreleye"
-   ]
-  }
- },
  "9079fbc801": {
   "first": {
    "question": "Giant tube worms crowd round hot vents on the deep floor of the eastern Pacific, first found in 1977. Meredith Jones, the Smithsonian's expert on worms, told a lecture audience that a grown worm has no mouth and no gut, yet its body holds crystals of sulfur. Colleen Cavanaugh, a new graduate student in the audience, saw how it must be fed. What did she propose?",
@@ -185,7 +92,54 @@
    ]
   }
  },
- "9b49040dc9": {
+ "91a2dd269d": {
+  "first": {
+   "question": "Coral reefs are built by tiny coral animals, and all the reefs in the world put together cover less than one hundredth of the sea floor. About what share of all known kinds of sea life live on them?",
+   "answer": "About one in four",
+   "choices": [
+    "About one in a hundred",
+    "About one in twenty",
+    "About one in four",
+    "About three in four"
+   ],
+   "context": "Reefs may cover as little as a tenth of one per cent of the sea floor, yet an estimated quarter of all known sea species, among them more than 4,000 kinds of fish, live on them. So many kinds packed into so small a space make reefs one of the richest homes for life in the sea."
+  },
+  "first_hash": "b7ca08d7ea",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b7ca08d7ea",
+    "was": {
+     "question": "Coral reefs are built by tiny coral animals, and all the reefs in the world put together cover less than one hundredth of the sea floor. About what share of all known kinds of sea life live on them?",
+     "answer": "About one in four",
+     "choices": [
+      "About one in a hundred",
+      "About one in twenty",
+      "About one in four",
+      "About three in four"
+     ],
+     "context": "Reefs may cover as little as a tenth of one per cent of the sea floor, yet an estimated quarter of all known sea species, among them more than 4,000 kinds of fish, live on them. So many kinds packed into so small a space make reefs one of the richest homes for life in the sea."
+    },
+    "why": "The key was one of four bare numbers with nothing to choose between them; the numbers are now told and the reason is asked. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Four bare numbers, and only 'less than one hundredth of the sea floor' to go by. Say that the reefs hold far more than their share and yet that most kinds still live elsewhere, so that one in a hundred and three in four fall away, and make 'one in twenty' something that the stem rules out."
+  },
+  "check": {
+   "of": "23d11da55b19",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Coral_reef",
+    "https://grokipedia.com/page/Coral_reef",
+    "https://en.wikipedia.org/wiki/Blacktip_reef_shark"
+   ]
+  }
+ },
+ "1c28273f90": {
   "first": {
    "question": "Sonar operators in the Second World War kept finding a false sea floor a few hundred metres down, in water far deeper than that. The false floor turned out to be a dense crowd of small animals, many of them lanternfish. Followed through a day and a night, what did the false floor do?",
    "answer": "It rose at dusk and sank again at dawn",
@@ -237,7 +191,7 @@
    "needs": "One line on how they live: 'Their food is the tiny drifting life near the surface, and the bigger fish that hunt them hunt by sight.' Then I could tell dusk from dawn; now the two opposite choices rest on nothing in the stem."
   },
   "check": {
-   "of": "b9d394aef462",
+   "of": "fd72ce6ec526",
    "round": "k3",
    "verdict": "pass",
    "why": "",
@@ -248,7 +202,53 @@
    ]
   }
  },
- "b34cb568d2": {
+ "00e86b17eb": {
+  "first": {
+   "question": "The barreleye, a small fish of the dim water 600 to 800 metres down, has eyes that are two tubes with green lenses inside a clear, fluid-filled dome on its head, pointing straight up. Bruce Robison and Kim Reisenbichler's robot submarines filmed barreleyes hanging still, and the two kept one alive for several hours in a ship's tank. What did they see its eyes do there?",
+   "answer": "They swung round to look forward",
+   "choices": [
+    "They swung round to look forward",
+    "They turned to look down below it",
+    "They glowed to light the water above",
+    "They sank back down inside its head"
+   ],
+   "context": "In the tank the fish tipped its body from level to upright, and its tube eyes turned inside the dome to point forward. From this, and from bits of jellies in the stomachs of two net-caught fish, the two concluded that a barreleye scans the water above, then turns its eyes forward as it rises to food, keeping it in view all the way to its small mouth. Scientists had long thought the eyes were fixed, and older drawings left out the dome, which tears apart when a barreleye is hauled up in a net."
+  },
+  "first_hash": "3399195655",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3399195655",
+    "was": {
+     "question": "The barreleye, a small fish of the dim water 600 to 800 metres down, has eyes that are two tubes with green lenses inside a clear, fluid-filled dome on its head, pointing straight up. Bruce Robison and Kim Reisenbichler's robot submarines filmed barreleyes hanging still, and the two kept one alive for several hours in a ship's tank. What did they see its eyes do there?",
+     "answer": "They swung round to look forward",
+     "choices": [
+      "They swung round to look forward",
+      "They turned to look down below it",
+      "They glowed to light the water above",
+      "They sank back down inside its head"
+     ],
+     "context": "In the tank the fish tipped its body from level to upright, and its tube eyes turned inside the dome to point forward. From this, and from bits of jellies in the stomachs of two net-caught fish, the two concluded that a barreleye scans the water above, then turns its eyes forward as it rises to food, keeping it in view all the way to its small mouth. Scientists had long thought the eyes were fixed, and older drawings left out the dome, which tears apart when a barreleye is hauled up in a net."
+    },
+    "why": "The puzzle was missing: that the eyes were thought to be fixed, and that the mouth is at the front."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what had been believed and what the puzzle was: 'Scientists had thought the eyes were fixed, always looking up. But its small mouth is at the front, so how did it see what it was biting?' Then only one of the four movements makes sense."
+  },
+  "check": {
+   "of": "7a31dd37b75d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.mbari.org/news/researchers-solve-mystery-of-deep-sea-fish-with-tubular-eyes-and-transparent-head/",
+    "https://grokipedia.com/page/Barreleye"
+   ]
+  }
+ },
+ "646b2920e7": {
   "first": {
    "question": "A giant squid's eyes are about 27 centimetres across, with pupils some 9 centimetres wide; with the colossal squid's, they are the largest eyes of any animal. Dan-Eric Nilsson's team worked out what eyes so big could see in the dark below 600 metres that smaller eyes could not. What did they conclude the huge eyes are best suited to spot?",
    "answer": "Sperm whales coming to hunt it",
@@ -300,7 +300,7 @@
    "needs": "Say that no sunlight is left down there but that tiny creatures glow when something big pushes through them, and that for a small light nearby a smaller eye does as well; only a large, faint glow far off needs an eye this size."
   },
   "check": {
-   "of": "184fd51bb64c",
+   "of": "56a4d662bf6e",
    "round": "k3",
    "verdict": "pass",
    "why": "",
@@ -311,7 +311,7 @@
    ]
   }
  },
- "bfe39c1873": {
+ "4293a142c7": {
   "first": {
    "question": "The vampire squid, up to about 30 centimetres long, lives 600 metres or more down, in dark water with almost no oxygen in it. Its scientific name, Vampyroteuthis infernalis, means 'vampire squid of hell'. Henk-Jan Hoving and Bruce Robison studied years of video of it from robot submarines and kept live ones in a laboratory tank. How does it get its food?",
    "answer": "It catches falling crumbs on sticky threads",
@@ -363,7 +363,7 @@
    "needs": "'It lures small fish with lights on its arms' fits deep, dark water just as well. Say what the video and the tank showed short of the answer: it drifts almost still, was never seen to seize live prey, and has two long, thin threads that it lets out and draws in; and that dead bits of plankton and droppings sink from the water above."
   },
   "check": {
-   "of": "d09ede1a7383",
+   "of": "d65349836fe7",
    "round": "k3",
    "verdict": "pass",
    "why": "",
@@ -374,7 +374,7 @@
    ]
   }
  },
- "b674ca4414": {
+ "cda352c641": {
   "first": {
    "question": "A dead grey whale lay on the floor of Monterey Canyon, off California, almost 2,900 metres down, when scientists exploring with a robot submarine came upon it early in 2002. Its body was carpeted with small red worms of a kind no one had seen before. What do these worms feed on?",
    "answer": "The bones of the whale",
@@ -426,7 +426,7 @@
    "needs": "Say what was left of the whale: other animals had stripped it of nearly all its flesh. 'Its body was carpeted' makes me picture a whole dead whale, and then the blubber is the likelier food."
   },
   "check": {
-   "of": "15280b292557",
+   "of": "4febb773f966",
    "round": "k3",
    "verdict": "pass",
    "why": "",

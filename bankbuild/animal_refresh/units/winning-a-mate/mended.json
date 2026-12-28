@@ -1,57 +1,4 @@
 {
- "513923233c": {
-  "first": {
-   "question": "A male blue-footed booby courts a female by strutting before her and lifting his bright blue feet high. Alberto Velando's team found that his feet grow duller within 48 hours when he goes without food, and brighter again once he is fed fresh fish. The day after a female laid her first egg, they dulled her mate's feet with waterproof make-up. What did she do?",
-   "answer": "She laid a smaller second egg",
-   "choices": [
-    "She laid a smaller second egg",
-    "She laid a bigger second egg",
-    "She laid a second egg the same size",
-    "She laid no second egg at all"
-   ],
-   "context": "Her second egg was smaller than the second eggs of females whose mates were left alone. Because the blue fades within days when a male eats poorly, it is an honest, up-to-date sign of his condition, and the female matches what she puts into her eggs to it."
-  },
-  "first_hash": "b6a3fa4fb5",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b6a3fa4fb5",
-    "was": {
-     "question": "A male blue-footed booby courts a female by strutting before her and lifting his bright blue feet high. Alberto Velando's team found that his feet grow duller within 48 hours when he goes without food, and brighter again once he is fed fresh fish. The day after a female laid her first egg, they dulled her mate's feet with waterproof make-up. What did she do?",
-     "answer": "She laid a smaller second egg",
-     "choices": [
-      "She laid a smaller second egg",
-      "She laid a bigger second egg",
-      "She laid a second egg the same size",
-      "She laid no second egg at all"
-     ],
-     "context": "Her second egg was smaller than the second eggs of females whose mates were left alone. Because the blue fades within days when a male eats poorly, it is an honest, up-to-date sign of his condition, and the female matches what she puts into her eggs to it."
-    },
-    "why": "It was not said that a second egg was still to come or why his feet should matter to it, and 'no second egg' fitted too. The smaller egg is now told, with the shared feeding of the chicks, and the question asks what the feet told her. KEY CHANGED from 'She laid a smaller second egg'."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what she still has to decide and what is at stake: 'A booby lays her eggs some days apart, and she can put more or less food into each. Her mate must help feed the chicks. Her second egg came on time.' As told, no second egg fits the same idea, and a bigger egg to make up for a weak father fits too. Ask 'What was her second egg like?'"
-  },
-  "check": {
-   "of": "26f7c54961fd",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s00442-006-0457-5&format=json&resultType=core",
-    "https://en.wikipedia.org/wiki/Blue-footed_booby"
-   ],
-   "fix": [
-    [
-     "card: Each such female then laid a smaller second egg than females whose mates were left alone.",
-     "Their mates' second eggs came out smaller than other females' did.",
-     "a group result, not each"
-    ]
-   ]
-  }
- },
  "bb99110ae7": {
   "first": {
    "question": "A male túngara frog calls at night from a rain puddle in Panama: a long whine and then, sometimes, as many as seven short chucks. Michael Ryan found that chucks make the call about five times as attractive to females. Yet they also draw a hunter, which homes in on calls with chucks more readily than on a whine alone. Which hunter?",
@@ -95,53 +42,6 @@
    "sources": [
     "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7923531/fullTextXML",
     "https://en.wikipedia.org/wiki/T%C3%BAngara_frog"
-   ]
-  }
- },
- "f7474fa8ff": {
-  "first": {
-   "question": "A male satin bowerbird dances for a visiting female at his bower of twigs, strutting, buzzing and fluttering his wings. Gail Patricelli's team set robotic females at males' bowers and made them startle now and then, as real females sometimes do while a male dances. When a robot startled, what did the male do?",
-   "answer": "He toned his display down",
-   "choices": [
-    "He toned his display down",
-    "He displayed all the harder",
-    "He kept on just as before",
-    "He broke off and flew away"
-   ],
-   "context": "A fierce display can strike a female as a threat, and a female who crouches low is signalling that she tolerates it. Males eased off when the robot startled, and the most successful males give intense displays without startling the females, reading each female's response as they go. His bower is decorated with blue objects, from feathers and flowers to bottle caps and plastic."
-  },
-  "first_hash": "edf5971e81",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "edf5971e81",
-    "was": {
-     "question": "A male satin bowerbird dances for a visiting female at his bower of twigs, strutting, buzzing and fluttering his wings. Gail Patricelli's team set robotic females at males' bowers and made them startle now and then, as real females sometimes do while a male dances. When a robot startled, what did the male do?",
-     "answer": "He toned his display down",
-     "choices": [
-      "He toned his display down",
-      "He displayed all the harder",
-      "He kept on just as before",
-      "He broke off and flew away"
-     ],
-     "context": "A fierce display can strike a female as a threat, and a female who crouches low is signalling that she tolerates it. Males eased off when the robot startled, and the most successful males give intense displays without startling the females, reading each female's response as they go. His bower is decorated with blue objects, from feathers and flowers to bottle caps and plastic."
-    },
-    "why": "It was not said why a female startles or what the male stands to lose. The stem now says that the dance is like a threat and that a fright can end the courtship; the dead choice 'flew away' is replaced. Key the same, put in the plural."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say why a real female startles: the dance is fierce, much like the way a male threatens a rival, and a frightened female may fly off before she has chosen. Then I know what the male stands to lose; as told, dancing harder to win her back is a fair guess."
-  },
-  "check": {
-   "of": "e2117afadfee",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://science.umd.edu/biology/borgialab/bbnature.pdf",
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Male%20satin%20bowerbirds%22%20startling%20robotic&format=json&resultType=core",
-    "https://me.umd.edu/news/story/robotic-female-lures-male-bowerbirds-into-experiment"
    ]
   }
  },
@@ -196,52 +96,6 @@
      "he may collapse and lie motionless,",
      "only some males do it"
     ]
-   ]
-  }
- },
- "7c2c723916": {
-  "first": {
-   "question": "Bighorn rams battle for the chance to mate with a ewe by running at each other at about 30 kilometres an hour and crashing heads, some five times an hour, in contests that have lasted more than a day. Seth Donahue's team built computer models of a ram's head to see what protects his brain. What did the models show soaking up much of each blow?",
-   "answer": "Foam-like bone inside his horns",
-   "choices": [
-    "Foam-like bone inside his horns",
-    "A thick cushion of fat on his brow",
-    "One solid slab of extra-thick skull",
-    "Loose skin that slides over his skull"
-   ],
-   "context": "Each horn grows over a bony core, a thin shell filled with spongy, foam-like bone, and in the models that bone stored about three times as much energy as the horn around it; taking it away made the twisting jolt to the brain more than five times as strong. The skull itself has two layers braced by struts of bone."
-  },
-  "first_hash": "12e1b5f4d7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "12e1b5f4d7",
-    "was": {
-     "question": "Bighorn rams battle for the chance to mate with a ewe by running at each other at about 30 kilometres an hour and crashing heads, some five times an hour, in contests that have lasted more than a day. Seth Donahue's team built computer models of a ram's head to see what protects his brain. What did the models show soaking up much of each blow?",
-     "answer": "Foam-like bone inside his horns",
-     "choices": [
-      "Foam-like bone inside his horns",
-      "A thick cushion of fat on his brow",
-      "One solid slab of extra-thick skull",
-      "Loose skin that slides over his skull"
-     ],
-     "context": "Each horn grows over a bony core, a thin shell filled with spongy, foam-like bone, and in the models that bone stored about three times as much energy as the horn around it; taking it away made the twisting jolt to the brain more than five times as strong. The skull itself has two layers braced by struts of bone."
-    },
-    "why": "Horns were never mentioned, so nobody could tell what hits what. The stem now says horn against horn and what a shock absorber does; the fat and loose skin give way to parts of the horns and skull that were modelled. Key unchanged."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The horns are never mentioned, so I do not know what hits what. Say: 'The rams meet horn to horn; the great curled horns are a hard shell of the stuff of fingernails, growing over a core that belongs to the skull.' Then fat on the brow and loose skin fall away, for they are not what is struck."
-  },
-  "check": {
-   "of": "037839baa814",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.actbio.2016.08.019&format=json&resultType=core",
-    "https://animaldiversity.org/accounts/Ovis_canadensis/"
    ]
   }
  },
@@ -353,7 +207,7 @@
    ]
   }
  },
- "3190b8a640": {
+ "1a1321034c": {
   "first": {
    "question": "A male superb bird-of-paradise courts a female in a New Guinea mountain forest by snapping up a black cape around a bright blue breast patch. Dakota McCoy's team found that super-black feathers like his reflect as little as 0.05 percent of the light that hits them, where an ordinary black feather reflects about 3 to 5 percent. What makes the cape so black?",
    "answer": "Tiny branches curled up into light traps",
@@ -405,12 +259,158 @@
    "needs": "Say that an ordinary black feather is already full of black pigment and still shines a little, because its smooth surface throws some light back. That rules out 'extra dark pigment' and leads to the shape of the feather."
   },
   "check": {
-   "of": "d5b69782408f",
+   "of": "c59fff0cde2d",
    "round": "k7",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5760687/fullTextXML"
+   ]
+  }
+ },
+ "513923233c": {
+  "first": {
+   "question": "A male blue-footed booby courts a female by strutting before her and lifting his bright blue feet high. Alberto Velando's team found that his feet grow duller within 48 hours when he goes without food, and brighter again once he is fed fresh fish. The day after a female laid her first egg, they dulled her mate's feet with waterproof make-up. What did she do?",
+   "answer": "She laid a smaller second egg",
+   "choices": [
+    "She laid a smaller second egg",
+    "She laid a bigger second egg",
+    "She laid a second egg the same size",
+    "She laid no second egg at all"
+   ],
+   "context": "Her second egg was smaller than the second eggs of females whose mates were left alone. Because the blue fades within days when a male eats poorly, it is an honest, up-to-date sign of his condition, and the female matches what she puts into her eggs to it."
+  },
+  "first_hash": "b6a3fa4fb5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b6a3fa4fb5",
+    "was": {
+     "question": "A male blue-footed booby courts a female by strutting before her and lifting his bright blue feet high. Alberto Velando's team found that his feet grow duller within 48 hours when he goes without food, and brighter again once he is fed fresh fish. The day after a female laid her first egg, they dulled her mate's feet with waterproof make-up. What did she do?",
+     "answer": "She laid a smaller second egg",
+     "choices": [
+      "She laid a smaller second egg",
+      "She laid a bigger second egg",
+      "She laid a second egg the same size",
+      "She laid no second egg at all"
+     ],
+     "context": "Her second egg was smaller than the second eggs of females whose mates were left alone. Because the blue fades within days when a male eats poorly, it is an honest, up-to-date sign of his condition, and the female matches what she puts into her eggs to it."
+    },
+    "why": "It was not said that a second egg was still to come or why his feet should matter to it, and 'no second egg' fitted too. The smaller egg is now told, with the shared feeding of the chicks, and the question asks what the feet told her. KEY CHANGED from 'She laid a smaller second egg'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what she still has to decide and what is at stake: 'A booby lays her eggs some days apart, and she can put more or less food into each. Her mate must help feed the chicks. Her second egg came on time.' As told, no second egg fits the same idea, and a bigger egg to make up for a weak father fits too. Ask 'What was her second egg like?'"
+  },
+  "check": {
+   "of": "35a817c8193d",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s00442-006-0457-5&format=json&resultType=core",
+    "https://en.wikipedia.org/wiki/Blue-footed_booby"
+   ],
+   "fix": [
+    [
+     "card: Each such female then laid a smaller second egg than females whose mates were left alone.",
+     "Their mates' second eggs came out smaller than other females' did.",
+     "a group result, not each"
+    ]
+   ]
+  }
+ },
+ "fd34f69f42": {
+  "first": {
+   "question": "A male satin bowerbird dances for a visiting female at his bower of twigs, strutting, buzzing and fluttering his wings. Gail Patricelli's team set robotic females at males' bowers and made them startle now and then, as real females sometimes do while a male dances. When a robot startled, what did the male do?",
+   "answer": "He toned his display down",
+   "choices": [
+    "He toned his display down",
+    "He displayed all the harder",
+    "He kept on just as before",
+    "He broke off and flew away"
+   ],
+   "context": "A fierce display can strike a female as a threat, and a female who crouches low is signalling that she tolerates it. Males eased off when the robot startled, and the most successful males give intense displays without startling the females, reading each female's response as they go. His bower is decorated with blue objects, from feathers and flowers to bottle caps and plastic."
+  },
+  "first_hash": "edf5971e81",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "edf5971e81",
+    "was": {
+     "question": "A male satin bowerbird dances for a visiting female at his bower of twigs, strutting, buzzing and fluttering his wings. Gail Patricelli's team set robotic females at males' bowers and made them startle now and then, as real females sometimes do while a male dances. When a robot startled, what did the male do?",
+     "answer": "He toned his display down",
+     "choices": [
+      "He toned his display down",
+      "He displayed all the harder",
+      "He kept on just as before",
+      "He broke off and flew away"
+     ],
+     "context": "A fierce display can strike a female as a threat, and a female who crouches low is signalling that she tolerates it. Males eased off when the robot startled, and the most successful males give intense displays without startling the females, reading each female's response as they go. His bower is decorated with blue objects, from feathers and flowers to bottle caps and plastic."
+    },
+    "why": "It was not said why a female startles or what the male stands to lose. The stem now says that the dance is like a threat and that a fright can end the courtship; the dead choice 'flew away' is replaced. Key the same, put in the plural."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say why a real female startles: the dance is fierce, much like the way a male threatens a rival, and a frightened female may fly off before she has chosen. Then I know what the male stands to lose; as told, dancing harder to win her back is a fair guess."
+  },
+  "check": {
+   "of": "31e1d4e5bf49",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://science.umd.edu/biology/borgialab/bbnature.pdf",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Male%20satin%20bowerbirds%22%20startling%20robotic&format=json&resultType=core",
+    "https://me.umd.edu/news/story/robotic-female-lures-male-bowerbirds-into-experiment"
+   ]
+  }
+ },
+ "42363012bf": {
+  "first": {
+   "question": "Bighorn rams battle for the chance to mate with a ewe by running at each other at about 30 kilometres an hour and crashing heads, some five times an hour, in contests that have lasted more than a day. Seth Donahue's team built computer models of a ram's head to see what protects his brain. What did the models show soaking up much of each blow?",
+   "answer": "Foam-like bone inside his horns",
+   "choices": [
+    "Foam-like bone inside his horns",
+    "A thick cushion of fat on his brow",
+    "One solid slab of extra-thick skull",
+    "Loose skin that slides over his skull"
+   ],
+   "context": "Each horn grows over a bony core, a thin shell filled with spongy, foam-like bone, and in the models that bone stored about three times as much energy as the horn around it; taking it away made the twisting jolt to the brain more than five times as strong. The skull itself has two layers braced by struts of bone."
+  },
+  "first_hash": "12e1b5f4d7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "12e1b5f4d7",
+    "was": {
+     "question": "Bighorn rams battle for the chance to mate with a ewe by running at each other at about 30 kilometres an hour and crashing heads, some five times an hour, in contests that have lasted more than a day. Seth Donahue's team built computer models of a ram's head to see what protects his brain. What did the models show soaking up much of each blow?",
+     "answer": "Foam-like bone inside his horns",
+     "choices": [
+      "Foam-like bone inside his horns",
+      "A thick cushion of fat on his brow",
+      "One solid slab of extra-thick skull",
+      "Loose skin that slides over his skull"
+     ],
+     "context": "Each horn grows over a bony core, a thin shell filled with spongy, foam-like bone, and in the models that bone stored about three times as much energy as the horn around it; taking it away made the twisting jolt to the brain more than five times as strong. The skull itself has two layers braced by struts of bone."
+    },
+    "why": "Horns were never mentioned, so nobody could tell what hits what. The stem now says horn against horn and what a shock absorber does; the fat and loose skin give way to parts of the horns and skull that were modelled. Key unchanged."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The horns are never mentioned, so I do not know what hits what. Say: 'The rams meet horn to horn; the great curled horns are a hard shell of the stuff of fingernails, growing over a core that belongs to the skull.' Then fat on the brow and loose skin fall away, for they are not what is struck."
+  },
+  "check": {
+   "of": "dd82132150be",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.actbio.2016.08.019&format=json&resultType=core",
+    "https://animaldiversity.org/accounts/Ovis_canadensis/"
    ]
   }
  }

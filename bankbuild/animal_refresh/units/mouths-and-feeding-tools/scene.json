@@ -86,28 +86,6 @@
   "needs": "",
   "batch": "s1_b11"
  },
- "e3c2b920e2": {
-  "retell": "A humpback has taken in tonnes of water along with krill. I am asked where the water goes.",
-  "guessed": [
-   "That it has baleen plates in place of teeth; not said, but well known."
-  ],
-  "could_be": [
-   "It is pushed out through the baleen, which holds the krill back",
-   "It is swallowed",
-   "It is blown out of the blowhole",
-   "It just runs out of the open mouth"
-  ],
-  "fits": {
-   "It is pushed out through the baleen": "could be, and is what is taught of whales that eat krill",
-   "It drains away through the gills": "no, because a whale is a mammal and has no gills",
-   "It is blown out through the blowhole": "no, because the blowhole is for breath and leads to the lungs",
-   "It is swallowed along with the krill": "no, because tonnes of salt water at each gulp would harm it"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b20"
- },
  "0bee4bd102": {
   "retell": "A new monarch's mouth is two gutter-like halves; it curls and uncurls them until it has one straw. What does the curling do?",
   "guessed": [],
@@ -164,7 +142,7 @@
   "needs": "",
   "batch": "r6_b01"
  },
- "a00e54e5cb": {
+ "575ca98dc6": {
   "retell": "A woodpecker's tongue and its thin bendy bones are too long for its mouth; where does the length go?",
   "guessed": [],
   "could_be": [
@@ -181,5 +159,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b03"
+ },
+ "6d8e5e788b": {
+  "retell": "A humpback has taken in tonnes of water along with krill. I am asked where the water goes.",
+  "guessed": [
+   "That it has baleen plates in place of teeth; not said, but well known."
+  ],
+  "could_be": [
+   "It is pushed out through the baleen, which holds the krill back",
+   "It is swallowed",
+   "It is blown out of the blowhole",
+   "It just runs out of the open mouth"
+  ],
+  "fits": {
+   "It is pushed out through the baleen": "could be, and is what is taught of whales that eat krill",
+   "It drains away through the gills": "no, because a whale is a mammal and has no gills",
+   "It is blown out through the blowhole": "no, because the blowhole is for breath and leads to the lungs",
+   "It is swallowed along with the krill": "no, because tonnes of salt water at each gulp would harm it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b20"
  }
 }

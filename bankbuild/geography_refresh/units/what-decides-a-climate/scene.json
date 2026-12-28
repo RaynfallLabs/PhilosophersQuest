@@ -36,5 +36,48 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b02"
+ },
+ "6485856413": {
+  "retell": "A Swiss canton south of the Alps is sunny and warm, with palms beside its low lakes. I am to name the canton.",
+  "guessed": [
+   "That it lies on the south side, next to Italy: 'the Alps stand between it and the weather of northern Europe' says so in other words",
+   "That a canton is something like a state"
+  ],
+  "could_be": [
+   "Ticino"
+  ],
+  "fits": {
+   "Geneva": "no, because it is at the western end, not behind the Alps",
+   "Bern": "no, because it is north of the Alps",
+   "Lucerne": "no, because it is north of the Alps",
+   "Ticino": "could be, and it is the one on the south side"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "b68c8e565d": {
+  "retell": "A small Siberian town has both record Arctic heat and terrible winter cold. I am asked what makes the swing so wide.",
+  "guessed": [
+   "How far the town is from the sea; the stem gives only its distance from the Arctic Circle",
+   "Whether mountains hem it in"
+  ],
+  "could_be": [
+   "It lies far from any warm sea",
+   "The midnight sun in summer and the long dark in winter",
+   "It sits in a valley that traps the cold air",
+   "Changing winds"
+  ],
+  "fits": {
+   "It lies far inland": "could be, and land without the sea near it heats and cools fast",
+   "It stands very high up": "no, because a high place would not reach 38°C",
+   "Sea winds blow across it": "no, because the sea evens out the seasons",
+   "A cold current passes it": "no, because a current passes coasts and would keep summers cool"
+  },
+  "left_asking": "Why does being far from the sea do that? That is the idea the question tests.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
  }
 }

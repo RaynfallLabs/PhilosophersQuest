@@ -1,0 +1,62 @@
+{
+ "de0b07dc13": {
+  "retell": "The Republic of Texas claimed far more land than the state has now, ending in a narrow strip going north through the mountains. I am asked which state the tip reached into.",
+  "guessed": [
+   "That 'today's states' are meant, since that state did not exist then"
+  ],
+  "could_be": [
+   "Wyoming",
+   "Colorado",
+   "Montana"
+  ],
+  "fits": {
+   "Montana": "could be, unless the stem says how far north the strip ran or which states it crossed first",
+   "Wyoming": "could be, if I remember the map of the Republic of Texas",
+   "Nebraska": "no, because it has no mountains to cross",
+   "South Dakota": "no, because a strip due north through the mountains passes west of it"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Say how far the strip ran: 'due north right across today's Colorado and a little way into the next state'. As told, Montana fits a strip that runs north through the mountains, unless one remembers the textbook map.",
+  "batch": "s2_b04"
+ },
+ "61b150a6c4": {
+  "retell": "After the war Mexico lost, the new border ran along a river to the Colorado at Yuma; Phoenix's side was American and the south stayed Mexican for about five years. Which river?",
+  "guessed": [
+   "That the war is the Mexican-American War with the United States, 1846-48",
+   "That the south side was bought five years later (Gadsden Purchase)"
+  ],
+  "could_be": [
+   "The Gila"
+  ],
+  "fits": {
+   "the Gila": "could be: it crosses southern Arizona to Yuma",
+   "the Salt": "no, because it joins the Gila near Phoenix and never reaches Yuma",
+   "the San Pedro": "no, because it runs north into the Gila",
+   "the Santa Cruz": "no, because it runs north past Tucson"
+  },
+  "left_asking": "What happened after the five years?",
+  "verdict": "thin",
+  "needs": "'The war that Mexico lost' has no enemy and no date. Say 'After the United States beat Mexico in the war of 1846 to 1848', and that about five years later the United States bought the land south of the river too.",
+  "batch": "s2_b05"
+ },
+ "11fa3e5ce7": {
+  "retell": "At the sale of Alaska the flags were changed on Castle Hill in the capital of Russian America. Which town?",
+  "guessed": [
+   "The year, 1867"
+  ],
+  "could_be": [
+   "Sitka"
+  ],
+  "fits": {
+   "Sitka": "could be: the Russian capital",
+   "Anchorage": "no, because it was not founded until 1914",
+   "Juneau": "no, because it was founded after the sale; today's capital is the trap",
+   "Kodiak": "no, because the capital had moved from there long before"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
+ }
+}

@@ -150,3 +150,22 @@ any older not_here line in units.json.
 - the-flying-body fact-check: duck one-way flow (4717bd2be7) context is wrong ('only on the breath out'). The front air sacs also draw air through the lungs on the breath in; take the rewrite in factcheck.json. Bretz is first author of the 1971 paper. Tinamous also live in Central America.
 - why-animals-live-in-groups fact-check: 9/9 ok. Optional: starling context 'usually kept a flock whole'.
 - why-animals-go-extinct fact-check fixes: bison 'about a thousand' (Hornaday 1,091); Steller's sea cow context to add Estes, Burdin and Doak 2016 (the otter and kelp loss probably doomed it too); melomys 'nowhere else known' (it may live in PNG); Saban and Wiens 'may'.
+
+### Mending the whole bank so that every stem gives the whole scene (2026-12-27 and 28)
+- WHY: the blind scene check of the shipped banks. Brandon: "I need you to do all the banks, all tiers, and merge as you complete each bank."
+- FIRST BLIND READING of all 1,000: 348 clear, 652 not (by tier: 56, 123, 121, 176, 176). All 652 were mended by hand in 43 groups, none
+  kept. 378 of them have a new right answer or a reworded one.
+- THE COMMON FAULT here was an odd fact asked for cold ("What do its calls do?") when the way the thing works was missing. The common mend
+  tells the odd fact and asks for its cause, or tells the experiment and asks what it showed.
+- LAST BLIND READING: 1,000 clear, no thin one, no gap (rounds r1 to r11).
+- FACT CHECKS (k1 to k11): every mended question has a passing check of its present text. 1,004 verdicts, 96 fails, all put right. The
+  commonest: a sentence too sweeping; one herd or one place told of the whole kind; a cause that no source gives; a study since overturned;
+  a wrong choice that is true as well. Those five now stand in `bankbuild/mending/specs/MEND.md` for every bank.
+- OUR OWN REPAIRS failed too: about one in fifteen of the repaired ones failed the next check (army ants "build no nest", a lone female
+  bonobo "can beat a male"). So a repair is always checked again, however small.
+- CARDS: 119 cards read by a reader who knew only the card (batches 950 to 953): 967 of 967 questions answered. Three cards had lost a taught
+  line when they were trimmed for length; `bankbuild/mending/gate.py` now fails a card whose `teaches` line is not in it word for word.
+- LENGTH: the mean stem of a mended question went from 48 words to 94. Harvesting is not timed.
+- SPELLING AND QUOTATION MARKS: American, double outside (`bankbuild.mending.spelling`, `bankbuild.mending.quotes`), titles too.
+- SEEN ONLY AS ABSTRACTS OR SUMMARIES, so worth another look if a kid questions them: Chatterton and Speyer 1989 (trilobites), Kammerer
+  2023 (rubidgeines), Lips 2006 (frogs), Igielman 2026 (clawed tracks), Browns 1986 (swallow bugs), Bertram on ostriches.

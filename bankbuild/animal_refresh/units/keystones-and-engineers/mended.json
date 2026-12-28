@@ -45,51 +45,6 @@
    ]
   }
  },
- "a8854b52ea": {
-  "first": {
-   "question": "A gopher tortoise digs its burrow in a longleaf pine forest's sandy soil, on average about 4.6 metres long and 2 metres deep, and more than 350 other kinds of animal are known to use such burrows. Michelina Dziadzio and Lora Smith set motion-triggered cameras at burrows in Georgia one summer, some still lived in by a tortoise and some abandoned. How did other animals' visits to the two kinds compare?",
-   "answer": "Lived-in burrows drew more visits",
-   "choices": [
-    "Lived-in burrows drew more visits",
-    "Abandoned burrows drew more visits",
-    "Both kinds drew about the same visits",
-    "Lived-in burrows drew more mammals, fewer birds"
-   ],
-   "context": "Lived-in burrows drew more visits from every group of backboned animal, perhaps because a busy burrow offers more food, such as insects for the insect-eaters, though abandoned ones still sheltered some. More kinds of animal turned up on the fan of sand at the burrow's mouth than went down the tunnel; the commonest bird at the burrows was the Bachman's sparrow."
-  },
-  "first_hash": "10aa91d74a",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "10aa91d74a",
-    "was": {
-     "question": "A gopher tortoise digs its burrow in a longleaf pine forest's sandy soil, on average about 4.6 metres long and 2 metres deep, and more than 350 other kinds of animal are known to use such burrows. Michelina Dziadzio and Lora Smith set motion-triggered cameras at burrows in Georgia one summer, some still lived in by a tortoise and some abandoned. How did other animals' visits to the two kinds compare?",
-     "answer": "Lived-in burrows drew more visits",
-     "choices": [
-      "Lived-in burrows drew more visits",
-      "Abandoned burrows drew more visits",
-      "Both kinds drew about the same visits",
-      "Lived-in burrows drew more mammals, fewer birds"
-     ],
-     "context": "Lived-in burrows drew more visits from every group of backboned animal, perhaps because a busy burrow offers more food, such as insects for the insect-eaters, though abandoned ones still sheltered some. More kinds of animal turned up on the fan of sand at the burrow's mouth than went down the tunnel; the commonest bird at the burrows was the Bachman's sparrow."
-    },
-    "why": "More at the lived-in, more at the empty and the same at both all fitted. The stem now tells the result and where the visitors stayed, and asks what the tortoise had to offer (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "More at the lived-in, more at the empty and the same at both all fit. Say what the tortoise does or what becomes of a burrow it has left (sand slides in, the mouth closes, no fresh dung for insects), or tell the result and ask the reason."
-  },
-  "check": {
-   "of": "e598efd6f8f8",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://eaglehill.us/SENAonline/articles/SENA-15-4/11-Dziadzio.shtml"
-   ]
-  }
- },
  "c1fb9761c0": {
   "first": {
    "question": "In the Everglades, an American alligator keeps a pond open in the marsh, wallowing out mud and tearing out plants. Bradley Strickland's team sampled 10 alligator ponds in three zones: the open water of the pond, its edge, and the marsh beyond. Which zone held the most kinds of invertebrates?",
@@ -181,67 +136,6 @@
    ]
   }
  },
- "ae5a5ab1dd": {
-  "first": {
-   "question": "Desert elephants in the Kunene region of Namibia dig wells up to a metre deep in dry, sandy riverbeds with their feet and trunks, and springbok, jackals and baboons drink from the wells too. The elephants dig even where a pool of open water lies close by. Eva Ramey's team tested water from fresh elephant wells against the nearest open water. How did the well water compare?",
-   "answer": "Fewer dung bacteria, but about as much salt",
-   "choices": [
-    "Fewer dung bacteria, but about as much salt",
-    "Less salt, but about as many dung bacteria",
-    "Both less salt and fewer dung bacteria",
-    "About as much salt and as many dung bacteria"
-   ],
-   "context": "In every one of the team's 13 comparisons the elephant wells held fewer dung bacteria, while their saltiness was about the same, so the team concluded that the elephants dig to reach cleaner water. Once dug, the wells serve many other animals of the dry riverbeds."
-  },
-  "first_hash": "ceaae74ed4",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ceaae74ed4",
-    "was": {
-     "question": "Desert elephants in the Kunene region of Namibia dig wells up to a metre deep in dry, sandy riverbeds with their feet and trunks, and springbok, jackals and baboons drink from the wells too. The elephants dig even where a pool of open water lies close by. Eva Ramey's team tested water from fresh elephant wells against the nearest open water. How did the well water compare?",
-     "answer": "Fewer dung bacteria, but about as much salt",
-     "choices": [
-      "Fewer dung bacteria, but about as much salt",
-      "Less salt, but about as many dung bacteria",
-      "Both less salt and fewer dung bacteria",
-      "About as much salt and as many dung bacteria"
-     ],
-     "context": "In every one of the team's 13 comparisons the elephant wells held fewer dung bacteria, while their saltiness was about the same, so the team concluded that the elephants dig to reach cleaner water. Once dug, the wells serve many other animals of the dry riverbeds."
-    },
-    "why": "Three of the four results fitted, and the reader asked how sand could do it. The stem now tells the result and asks how digging cleans the water (key changed). 'Every one of 13' was wrong by the paper itself and is out of the context and the card."
-   },
-   {
-    "round": "p2",
-    "from": "ae5a5ab1dd",
-    "was": {
-     "question": "Desert elephants in the Kunene region of Namibia dig wells with their feet and trunks in the sand of dry riverbeds. The wells can be a metre deep, and springbok, jackals and baboons drink from them too. The elephants dig even where a stream or a pool lies close by. Eva Ramey's team tested water from freshly dug wells and from the nearest open water, which many animals foul with their dung. Taken together, the wells held far fewer of the bacteria that are a sign of dung. How does digging seem to give the elephants cleaner water?",
-     "answer": "Sand strains the water as it seeps into the well",
-     "choices": [
-      "Sand strains the water as it seeps into the well",
-      "Fresh rain fills the hole they make in the sand",
-      "The desert sun bakes the well clean for weeks",
-      "They keep every other animal away from the water"
-     ],
-     "context": "People clean water in much the same way, by letting it run through a bed of sand. The team had also wondered whether the elephants were after water with less salt in it, but the wells were no less salty than the open water. So the elephants seem to dig for water that is cleaner, and many other animals of the dry riverbeds share it."
-    },
-    "why": "one well was slightly fresher"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say how sand works: water seeping through it is strained of small solid things, dung and germs among them, but whatever is dissolved in the water goes through with it. Say too that the herds foul the open pools with dung. Then a reader can reason to the answer; now three of the four fit."
-  },
-  "check": {
-   "of": "33ff6cadd8f0",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://pachydermjournal.org/index.php/pachyderm/article/download/325/282"
-   ]
-  }
- },
  "79182c10d6": {
   "first": {
    "question": "Burrowing owls of the Great Plains seldom dig their own nests: they move into burrows dug by prairie dogs and other mammals. Martha Desmond's team counted nesting owls in 17 prairie-dog towns in Nebraska from 1990 to 1996, as fewer and fewer of the towns' burrows held living prairie dogs. What happened to the owls?",
@@ -300,68 +194,6 @@
    "why": "",
    "sources": [
     "https://digitalcommons.unl.edu/natrespapers/162"
-   ]
-  }
- },
- "bdd5d46e43": {
-  "first": {
-   "question": "A pileated woodpecker pair chisels out a fresh nest hole every year in a dead or dying tree, with an entrance about 9 centimetres across. Richard Bonar inspected pileated woodpecker holes in the foothill forests of Alberta, in Canada, over five years. Who was using the holes?",
-   "answer": "Many other kinds of animal, in two of every three",
-   "choices": [
-    "Many other kinds of animal, in two of every three",
-    "The woodpeckers themselves, in nearly every hole",
-    "A few owls and squirrels, in one hole of every ten",
-    "Hardly any animal, with four holes in five empty"
-   ],
-   "context": "More than 18 other kinds of animal used two-thirds of the holes he checked, while the pileateds themselves used fewer than half, and about a fifth stood empty. In Alberta's forests, big cavity-users such as the common goldeneye, a duck that nests in trees, and the fisher, a large weasel, cannot squeeze into smaller woodpeckers' holes, so they depend on the pileated's."
-  },
-  "first_hash": "3b99986df4",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "3b99986df4",
-    "was": {
-     "question": "A pileated woodpecker pair chisels out a fresh nest hole every year in a dead or dying tree, with an entrance about 9 centimetres across. Richard Bonar inspected pileated woodpecker holes in the foothill forests of Alberta, in Canada, over five years. Who was using the holes?",
-     "answer": "Many other kinds of animal, in two of every three",
-     "choices": [
-      "Many other kinds of animal, in two of every three",
-      "The woodpeckers themselves, in nearly every hole",
-      "A few owls and squirrels, in one hole of every ten",
-      "Hardly any animal, with four holes in five empty"
-     ],
-     "context": "More than 18 other kinds of animal used two-thirds of the holes he checked, while the pileateds themselves used fewer than half, and about a fifth stood empty. In Alberta's forests, big cavity-users such as the common goldeneye, a duck that nests in trees, and the fisher, a large weasel, cannot squeeze into smaller woodpeckers' holes, so they depend on the pileated's."
-    },
-    "why": "The choices differed only by a share that nobody could know. The stem now tells who uses the holes and why big ones are scarce, and asks which bird would lose most without the woodpecker (key changed)."
-   },
-   {
-    "round": "p2",
-    "from": "c011b8e29a",
-    "was": {
-     "question": "A pair of pileated woodpeckers chisels a new nest hole in a dead or dying tree every year and leaves the old one empty. The way in is about 9 centimetres across. Richard Bonar inspected such holes in the foothill forests of Alberta, in Canada, over five years, and he found more than 18 other kinds of animal using them. Few large hollows form by themselves in those forests. Another woodpecker, the flicker, digs holes too, but they are only about half as big. If the pileated woodpeckers disappeared, which of these birds would have the hardest time finding a nest?",
-     "answer": "The goldeneye, a big duck that nests in holes",
-     "choices": [
-      "The goldeneye, a big duck that nests in holes",
-      "The tree swallow, a small bird that nests in holes",
-      "The flicker, a woodpecker that digs its own holes",
-      "The raven, a big bird that builds a nest of sticks"
-     ],
-     "context": "A goldeneye cannot dig a hole, and it cannot squeeze into a flicker's. In Alberta's foothills it nests in the old holes of pileated woodpeckers, which are big enough for a marten, a cousin of the weasel, as well. A tree swallow fits into much smaller holes. Other animals were using two-thirds of the holes that Bonar checked, and only about a fifth stood empty."
-    },
-    "why": "only a fifth stood empty"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The four choices differ by a share (one in ten, one in five, two in three) that nobody could know or work out. Say that most forest animals that nest in holes cannot dig their own, and that a hole lasts for years after its makers leave; then ask what became of the old holes, with choices that differ in kind and not in number."
-  },
-  "check": {
-   "of": "b9dcc8468f33",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://friresearch.ca/data/null/PWP_2003_11_InfoSheet_PileatedWoodpeckerSecondaryCavityUsersNoVacancy.pdf",
-    "https://www.nps.gov/articles/pileated-woodpecker.htm"
    ]
   }
  },
@@ -501,6 +333,174 @@
    "sources": [
     "https://ore.exeter.ac.uk/repository/handle/10871/17081",
     "https://researchspace.auckland.ac.nz/handle/2292/37232?show=full"
+   ]
+  }
+ },
+ "15e0b51369": {
+  "first": {
+   "question": "Desert elephants in the Kunene region of Namibia dig wells up to a metre deep in dry, sandy riverbeds with their feet and trunks, and springbok, jackals and baboons drink from the wells too. The elephants dig even where a pool of open water lies close by. Eva Ramey's team tested water from fresh elephant wells against the nearest open water. How did the well water compare?",
+   "answer": "Fewer dung bacteria, but about as much salt",
+   "choices": [
+    "Fewer dung bacteria, but about as much salt",
+    "Less salt, but about as many dung bacteria",
+    "Both less salt and fewer dung bacteria",
+    "About as much salt and as many dung bacteria"
+   ],
+   "context": "In every one of the team's 13 comparisons the elephant wells held fewer dung bacteria, while their saltiness was about the same, so the team concluded that the elephants dig to reach cleaner water. Once dug, the wells serve many other animals of the dry riverbeds."
+  },
+  "first_hash": "ceaae74ed4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ceaae74ed4",
+    "was": {
+     "question": "Desert elephants in the Kunene region of Namibia dig wells up to a metre deep in dry, sandy riverbeds with their feet and trunks, and springbok, jackals and baboons drink from the wells too. The elephants dig even where a pool of open water lies close by. Eva Ramey's team tested water from fresh elephant wells against the nearest open water. How did the well water compare?",
+     "answer": "Fewer dung bacteria, but about as much salt",
+     "choices": [
+      "Fewer dung bacteria, but about as much salt",
+      "Less salt, but about as many dung bacteria",
+      "Both less salt and fewer dung bacteria",
+      "About as much salt and as many dung bacteria"
+     ],
+     "context": "In every one of the team's 13 comparisons the elephant wells held fewer dung bacteria, while their saltiness was about the same, so the team concluded that the elephants dig to reach cleaner water. Once dug, the wells serve many other animals of the dry riverbeds."
+    },
+    "why": "Three of the four results fitted, and the reader asked how sand could do it. The stem now tells the result and asks how digging cleans the water (key changed). 'Every one of 13' was wrong by the paper itself and is out of the context and the card."
+   },
+   {
+    "round": "p2",
+    "from": "ae5a5ab1dd",
+    "was": {
+     "question": "Desert elephants in the Kunene region of Namibia dig wells with their feet and trunks in the sand of dry riverbeds. The wells can be a metre deep, and springbok, jackals and baboons drink from them too. The elephants dig even where a stream or a pool lies close by. Eva Ramey's team tested water from freshly dug wells and from the nearest open water, which many animals foul with their dung. Taken together, the wells held far fewer of the bacteria that are a sign of dung. How does digging seem to give the elephants cleaner water?",
+     "answer": "Sand strains the water as it seeps into the well",
+     "choices": [
+      "Sand strains the water as it seeps into the well",
+      "Fresh rain fills the hole they make in the sand",
+      "The desert sun bakes the well clean for weeks",
+      "They keep every other animal away from the water"
+     ],
+     "context": "People clean water in much the same way, by letting it run through a bed of sand. The team had also wondered whether the elephants were after water with less salt in it, but the wells were no less salty than the open water. So the elephants seem to dig for water that is cleaner, and many other animals of the dry riverbeds share it."
+    },
+    "why": "one well was slightly fresher"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how sand works: water seeping through it is strained of small solid things, dung and germs among them, but whatever is dissolved in the water goes through with it. Say too that the herds foul the open pools with dung. Then a reader can reason to the answer; now three of the four fit."
+  },
+  "check": {
+   "of": "b0989c248aaf",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pachydermjournal.org/index.php/pachyderm/article/download/325/282"
+   ]
+  }
+ },
+ "a8854b52ea": {
+  "first": {
+   "question": "A gopher tortoise digs its burrow in a longleaf pine forest's sandy soil, on average about 4.6 metres long and 2 metres deep, and more than 350 other kinds of animal are known to use such burrows. Michelina Dziadzio and Lora Smith set motion-triggered cameras at burrows in Georgia one summer, some still lived in by a tortoise and some abandoned. How did other animals' visits to the two kinds compare?",
+   "answer": "Lived-in burrows drew more visits",
+   "choices": [
+    "Lived-in burrows drew more visits",
+    "Abandoned burrows drew more visits",
+    "Both kinds drew about the same visits",
+    "Lived-in burrows drew more mammals, fewer birds"
+   ],
+   "context": "Lived-in burrows drew more visits from every group of backboned animal, perhaps because a busy burrow offers more food, such as insects for the insect-eaters, though abandoned ones still sheltered some. More kinds of animal turned up on the fan of sand at the burrow's mouth than went down the tunnel; the commonest bird at the burrows was the Bachman's sparrow."
+  },
+  "first_hash": "10aa91d74a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "10aa91d74a",
+    "was": {
+     "question": "A gopher tortoise digs its burrow in a longleaf pine forest's sandy soil, on average about 4.6 metres long and 2 metres deep, and more than 350 other kinds of animal are known to use such burrows. Michelina Dziadzio and Lora Smith set motion-triggered cameras at burrows in Georgia one summer, some still lived in by a tortoise and some abandoned. How did other animals' visits to the two kinds compare?",
+     "answer": "Lived-in burrows drew more visits",
+     "choices": [
+      "Lived-in burrows drew more visits",
+      "Abandoned burrows drew more visits",
+      "Both kinds drew about the same visits",
+      "Lived-in burrows drew more mammals, fewer birds"
+     ],
+     "context": "Lived-in burrows drew more visits from every group of backboned animal, perhaps because a busy burrow offers more food, such as insects for the insect-eaters, though abandoned ones still sheltered some. More kinds of animal turned up on the fan of sand at the burrow's mouth than went down the tunnel; the commonest bird at the burrows was the Bachman's sparrow."
+    },
+    "why": "More at the lived-in, more at the empty and the same at both all fitted. The stem now tells the result and where the visitors stayed, and asks what the tortoise had to offer (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "More at the lived-in, more at the empty and the same at both all fit. Say what the tortoise does or what becomes of a burrow it has left (sand slides in, the mouth closes, no fresh dung for insects), or tell the result and ask the reason."
+  },
+  "check": {
+   "of": "8c08ffdfad5e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://eaglehill.us/SENAonline/articles/SENA-15-4/11-Dziadzio.shtml"
+   ]
+  }
+ },
+ "715bc0b24b": {
+  "first": {
+   "question": "A pileated woodpecker pair chisels out a fresh nest hole every year in a dead or dying tree, with an entrance about 9 centimetres across. Richard Bonar inspected pileated woodpecker holes in the foothill forests of Alberta, in Canada, over five years. Who was using the holes?",
+   "answer": "Many other kinds of animal, in two of every three",
+   "choices": [
+    "Many other kinds of animal, in two of every three",
+    "The woodpeckers themselves, in nearly every hole",
+    "A few owls and squirrels, in one hole of every ten",
+    "Hardly any animal, with four holes in five empty"
+   ],
+   "context": "More than 18 other kinds of animal used two-thirds of the holes he checked, while the pileateds themselves used fewer than half, and about a fifth stood empty. In Alberta's forests, big cavity-users such as the common goldeneye, a duck that nests in trees, and the fisher, a large weasel, cannot squeeze into smaller woodpeckers' holes, so they depend on the pileated's."
+  },
+  "first_hash": "3b99986df4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3b99986df4",
+    "was": {
+     "question": "A pileated woodpecker pair chisels out a fresh nest hole every year in a dead or dying tree, with an entrance about 9 centimetres across. Richard Bonar inspected pileated woodpecker holes in the foothill forests of Alberta, in Canada, over five years. Who was using the holes?",
+     "answer": "Many other kinds of animal, in two of every three",
+     "choices": [
+      "Many other kinds of animal, in two of every three",
+      "The woodpeckers themselves, in nearly every hole",
+      "A few owls and squirrels, in one hole of every ten",
+      "Hardly any animal, with four holes in five empty"
+     ],
+     "context": "More than 18 other kinds of animal used two-thirds of the holes he checked, while the pileateds themselves used fewer than half, and about a fifth stood empty. In Alberta's forests, big cavity-users such as the common goldeneye, a duck that nests in trees, and the fisher, a large weasel, cannot squeeze into smaller woodpeckers' holes, so they depend on the pileated's."
+    },
+    "why": "The choices differed only by a share that nobody could know. The stem now tells who uses the holes and why big ones are scarce, and asks which bird would lose most without the woodpecker (key changed)."
+   },
+   {
+    "round": "p2",
+    "from": "c011b8e29a",
+    "was": {
+     "question": "A pair of pileated woodpeckers chisels a new nest hole in a dead or dying tree every year and leaves the old one empty. The way in is about 9 centimetres across. Richard Bonar inspected such holes in the foothill forests of Alberta, in Canada, over five years, and he found more than 18 other kinds of animal using them. Few large hollows form by themselves in those forests. Another woodpecker, the flicker, digs holes too, but they are only about half as big. If the pileated woodpeckers disappeared, which of these birds would have the hardest time finding a nest?",
+     "answer": "The goldeneye, a big duck that nests in holes",
+     "choices": [
+      "The goldeneye, a big duck that nests in holes",
+      "The tree swallow, a small bird that nests in holes",
+      "The flicker, a woodpecker that digs its own holes",
+      "The raven, a big bird that builds a nest of sticks"
+     ],
+     "context": "A goldeneye cannot dig a hole, and it cannot squeeze into a flicker's. In Alberta's foothills it nests in the old holes of pileated woodpeckers, which are big enough for a marten, a cousin of the weasel, as well. A tree swallow fits into much smaller holes. Other animals were using two-thirds of the holes that Bonar checked, and only about a fifth stood empty."
+    },
+    "why": "only a fifth stood empty"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The four choices differ by a share (one in ten, one in five, two in three) that nobody could know or work out. Say that most forest animals that nest in holes cannot dig their own, and that a hole lasts for years after its makers leave; then ask what became of the old holes, with choices that differ in kind and not in number."
+  },
+  "check": {
+   "of": "2c7493f6c0a8",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://friresearch.ca/data/null/PWP_2003_11_InfoSheet_PileatedWoodpeckerSecondaryCavityUsersNoVacancy.pdf",
+    "https://www.nps.gov/articles/pileated-woodpecker.htm"
    ]
   }
  }

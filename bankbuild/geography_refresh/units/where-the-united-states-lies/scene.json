@@ -32,5 +32,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b03"
+ },
+ "5526cbb06f": {
+  "retell": "Alaska touches no other state, and a family driving from Seattle must cross another land first. I am asked which land.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Canada"
+  ],
+  "fits": {
+   "Mexico": "no, because it is to the south",
+   "Greenland": "no, because it is an island far to the east",
+   "Canada": "could be, and it lies between Washington and Alaska",
+   "Russia": "no, because it is across the water to the west"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "b594107e67": {
+  "retell": "Washington, D.C., is on the Potomac and in no state. Which two states touch it?",
+  "guessed": [],
+  "could_be": [
+   "Maryland and Virginia"
+  ],
+  "fits": {
+   "Delaware and Pennsylvania": "no, because neither reaches the Potomac",
+   "Maryland and Delaware": "no, because Delaware is not near the city",
+   "Virginia and Delaware": "no, because Delaware is not near the city",
+   "Maryland and Virginia": "could be: one on each side of the Potomac"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "9b8670f1b7": {
+  "retell": "A US territory in the Caribbean has El Yunque rain forest and the El Morro fort. Which island?",
+  "guessed": [],
+  "could_be": [
+   "Puerto Rico"
+  ],
+  "fits": {
+   "Jamaica": "no, because it is its own country",
+   "Puerto Rico": "could be: the US territory",
+   "Cuba": "no, because it is its own country",
+   "Hispaniola": "no, because it holds Haiti and the Dominican Republic"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
  }
 }

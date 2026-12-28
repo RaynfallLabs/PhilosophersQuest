@@ -124,68 +124,6 @@
    ]
   }
  },
- "ed7a697650": {
-  "first": {
-   "question": "A cigar shark, about half a metre long, fastens onto the side of a big tuna with its sucking lips and sinks in its razor-sharp lower teeth. How does it cut free its bite of the tuna's flesh?",
-   "answer": "It twists its whole body around",
-   "choices": [
-    "It twists its whole body around",
-    "It shakes its head from side to side",
-    "It nibbles a ring round the bite",
-    "It rasps with a rough, toothed tongue"
-   ],
-   "context": "The shark spins on the spot, and its lower teeth carve out a round plug about 5 centimetres across, as neat as a cookie cutter's, so it is better known as the cookiecutter shark. Whales, dolphins, seals, tuna and even great white sharks swim on with its round scars; a rasping tongue is the sea lamprey's tool."
-  },
-  "first_hash": "5a4a872c7d",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5a4a872c7d",
-    "was": {
-     "question": "A cigar shark, about half a metre long, fastens onto the side of a big tuna with its sucking lips and sinks in its razor-sharp lower teeth. How does it cut free its bite of the tuna's flesh?",
-     "answer": "It twists its whole body around",
-     "choices": [
-      "It twists its whole body around",
-      "It shakes its head from side to side",
-      "It nibbles a ring round the bite",
-      "It rasps with a rough, toothed tongue"
-     ],
-     "context": "The shark spins on the spot, and its lower teeth carve out a round plug about 5 centimetres across, as neat as a cookie cutter's, so it is better known as the cookiecutter shark. Whales, dolphins, seals, tuna and even great white sharks swim on with its round scars; a rasping tongue is the sea lamprey's tool."
-    },
-    "why": "Shaking the head fitted because the shape of the wound was not told; the stem now gives the neat circle, and each wrong choice would tear."
-   },
-   {
-    "round": "p2",
-    "from": "2ab98e2541",
-    "was": {
-     "question": "A cigar shark is only about half a metre long, but it feeds on much bigger animals. It sticks to the side of a tuna with its sucking lips and sinks in its lower teeth, which stand in a row like the blade of a saw. Flesh that is torn away leaves a ragged hole. But the hole that this shark leaves is a neat circle, about 5 centimetres across. How does it get its bite free?",
-     "answer": "It twists its whole body around",
-     "choices": [
-      "It twists its whole body around",
-      "It shakes its head from side to side",
-      "It pulls back hard with its tail",
-      "It sucks until the flesh breaks off"
-     ],
-     "context": "The shark spins on the spot, and its lower teeth carve out a plug of flesh as neatly as a cookie cutter. So it is better known as the cookiecutter shark. Whales, dolphins, seals, tuna and even great white sharks swim on with its round scars."
-    },
-    "why": "big animals under a tenth"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Tell the shape of the wound: a neat, round, bowl-shaped hole, as if cut with a cookie cutter (this is the shark's other name). Shaking the head, which is how other sharks tear meat, would leave a ragged tear; as told, it fits as well as twisting."
-  },
-  "check": {
-   "of": "0b5aac0d664b",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.floridamuseum.ufl.edu/science/small-cookiecutter-sharks-feed-on-flesh-of-great-whites/",
-    "https://en.wikipedia.org/wiki/Cookiecutter_shark"
-   ]
-  }
- },
  "39692a625f": {
   "first": {
    "question": "A lone common cuckoo chick sits in a reed warbler's nest, growing until it is three times the size of the warblers that feed it. All day long the pair rushes insects to it. What keeps them bringing food at such a pace?",
@@ -246,6 +184,68 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689031",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636083",
     "https://www.tau.ac.il/~lotem/pdf/tree98.pdf"
+   ]
+  }
+ },
+ "b40681d7b6": {
+  "first": {
+   "question": "A cigar shark, about half a metre long, fastens onto the side of a big tuna with its sucking lips and sinks in its razor-sharp lower teeth. How does it cut free its bite of the tuna's flesh?",
+   "answer": "It twists its whole body around",
+   "choices": [
+    "It twists its whole body around",
+    "It shakes its head from side to side",
+    "It nibbles a ring round the bite",
+    "It rasps with a rough, toothed tongue"
+   ],
+   "context": "The shark spins on the spot, and its lower teeth carve out a round plug about 5 centimetres across, as neat as a cookie cutter's, so it is better known as the cookiecutter shark. Whales, dolphins, seals, tuna and even great white sharks swim on with its round scars; a rasping tongue is the sea lamprey's tool."
+  },
+  "first_hash": "5a4a872c7d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5a4a872c7d",
+    "was": {
+     "question": "A cigar shark, about half a metre long, fastens onto the side of a big tuna with its sucking lips and sinks in its razor-sharp lower teeth. How does it cut free its bite of the tuna's flesh?",
+     "answer": "It twists its whole body around",
+     "choices": [
+      "It twists its whole body around",
+      "It shakes its head from side to side",
+      "It nibbles a ring round the bite",
+      "It rasps with a rough, toothed tongue"
+     ],
+     "context": "The shark spins on the spot, and its lower teeth carve out a round plug about 5 centimetres across, as neat as a cookie cutter's, so it is better known as the cookiecutter shark. Whales, dolphins, seals, tuna and even great white sharks swim on with its round scars; a rasping tongue is the sea lamprey's tool."
+    },
+    "why": "Shaking the head fitted because the shape of the wound was not told; the stem now gives the neat circle, and each wrong choice would tear."
+   },
+   {
+    "round": "p2",
+    "from": "2ab98e2541",
+    "was": {
+     "question": "A cigar shark is only about half a metre long, but it feeds on much bigger animals. It sticks to the side of a tuna with its sucking lips and sinks in its lower teeth, which stand in a row like the blade of a saw. Flesh that is torn away leaves a ragged hole. But the hole that this shark leaves is a neat circle, about 5 centimetres across. How does it get its bite free?",
+     "answer": "It twists its whole body around",
+     "choices": [
+      "It twists its whole body around",
+      "It shakes its head from side to side",
+      "It pulls back hard with its tail",
+      "It sucks until the flesh breaks off"
+     ],
+     "context": "The shark spins on the spot, and its lower teeth carve out a plug of flesh as neatly as a cookie cutter. So it is better known as the cookiecutter shark. Whales, dolphins, seals, tuna and even great white sharks swim on with its round scars."
+    },
+    "why": "big animals under a tenth"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Tell the shape of the wound: a neat, round, bowl-shaped hole, as if cut with a cookie cutter (this is the shark's other name). Shaking the head, which is how other sharks tear meat, would leave a ragged tear; as told, it fits as well as twisting."
+  },
+  "check": {
+   "of": "0e55fab98fe9",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.floridamuseum.ufl.edu/science/small-cookiecutter-sharks-feed-on-flesh-of-great-whites/",
+    "https://en.wikipedia.org/wiki/Cookiecutter_shark"
    ]
   }
  }

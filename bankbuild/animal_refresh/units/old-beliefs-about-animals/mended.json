@@ -46,53 +46,6 @@
    ]
   }
  },
- "64feea62df": {
-  "first": {
-   "question": "A little brown bat gives birth to a single pup in a summer roost in an old barn, among hundreds of other mothers. The pup weighs about 2 grams and is born with its eyes shut, as a kitten is. A kitten's eyes open when it is one to two weeks old. When do the bat pup's eyes open?",
-   "answer": "Within a few hours",
-   "choices": [
-    "Within a few hours",
-    "After two or three days",
-    "After about two weeks",
-    "At about three weeks"
-   ],
-   "context": "A little brown bat pup is born with its eyes and ears closed, but both open within a few hours, and the young bat starts to fly at about three weeks. 'Blind as a bat' is an old saying, yet no bat is blind: little brown bats hunt mostly by echoes, but their small eyes see well in dim light."
-  },
-  "first_hash": "1c2d4117b0",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1c2d4117b0",
-    "was": {
-     "question": "A little brown bat gives birth to a single pup in a summer roost in an old barn, among hundreds of other mothers. The pup weighs about 2 grams and is born with its eyes shut, as a kitten is. A kitten's eyes open when it is one to two weeks old. When do the bat pup's eyes open?",
-     "answer": "Within a few hours",
-     "choices": [
-      "Within a few hours",
-      "After two or three days",
-      "After about two weeks",
-      "At about three weeks"
-     ],
-     "context": "A little brown bat pup is born with its eyes and ears closed, but both open within a few hours, and the young bat starts to fly at about three weeks. 'Blind as a bat' is an old saying, yet no bat is blind: little brown bats hunt mostly by echoes, but their small eyes see well in dim light."
-    },
-    "why": "Nobody could reason to 'a few hours'; the early eyes are now told, with how far echoes reach, and the question asks what the eyes are good for (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing in the stem leads to hours over days or weeks; the kitten only misleads. Give the reason that goes with an early start (it must cling to its mother or the roost from its first day and flies at about three weeks), or ask something a reader can reason to, such as what it does while its mother hunts."
-  },
-  "check": {
-   "of": "d7ca68f217f0",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.frontiersin.org/articles/10.3389/fphys.2013.00248/full",
-    "https://animaldiversity.org/accounts/Myotis_lucifugus/",
-    "https://www.usgs.gov/faqs/are-bats-blind"
-   ]
-  }
- },
  "52f6d0d650": {
   "first": {
    "question": "Gerald of Wales wrote around 1188 that he had seen more than a thousand little barnacle geese hanging from driftwood on the Irish shore, still inside their shells. Nowhere on earth, he said, had anyone seen these geese mate or build a nest. Why had no one in Ireland ever seen a barnacle goose nest?",
@@ -164,77 +117,6 @@
    ]
   }
  },
- "9c5784b3d8": {
-  "first": {
-   "question": "Many naturalists once held that storks and swallows spent the winter asleep in the mud at the bottom of lakes and marshes, or turned into other creatures. A white stork shot near the village of Klütz, in northern Germany, in May 1822 showed where storks really go. What did it bring with it?",
-   "answer": "An African spear, right through its neck",
-   "choices": [
-    "An African spear, right through its neck",
-    "Seeds of African trees, still in its stomach",
-    "Red desert sand, caught deep in its feathers",
-    "A metal band put on its leg in Egypt"
-   ],
-   "context": "The stork had flown back from Africa with a spear about 75 centimetres long through its neck, and it still stands, stuffed, spear and all, in the University of Rostock's zoological collection. About 25 such 'arrow storks' have been found in Germany. Swallows got their proof in 1912, when a swallow ringed at its nest in Staffordshire, England, was caught in Natal, South Africa."
-  },
-  "first_hash": "5bbdc93583",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5bbdc93583",
-    "was": {
-     "question": "Many naturalists once held that storks and swallows spent the winter asleep in the mud at the bottom of lakes and marshes, or turned into other creatures. A white stork shot near the village of Klütz, in northern Germany, in May 1822 showed where storks really go. What did it bring with it?",
-     "answer": "An African spear, right through its neck",
-     "choices": [
-      "An African spear, right through its neck",
-      "Seeds of African trees, still in its stomach",
-      "Red desert sand, caught deep in its feathers",
-      "A metal band put on its leg in Egypt"
-     ],
-     "context": "The stork had flown back from Africa with a spear about 75 centimetres long through its neck, and it still stands, stuffed, spear and all, in the University of Rostock's zoological collection. About 25 such 'arrow storks' have been found in Germany. Swallows got their proof in 1912, when a swallow ringed at its nest in Staffordshire, England, was caught in Natal, South Africa."
-    },
-    "why": "Seeds, sand or a leg band would have shown the same; the stem now says that it was a weapon, met in the stork's winter home, and what storks eat, so a kid can work out which land it came from."
-   },
-   {
-    "round": "p3",
-    "from": "f90562e4be",
-    "was": {
-     "question": "White storks eat insects, frogs and other small animals. They nest in Germany in spring and summer, and they are gone before winter. Many naturalists once held that storks slept until spring in the mud at the bottom of lakes. Then, in May 1822, a landowner in northern Germany shot a white stork that already had a weapon stuck right through its neck. The bird had been wounded in its winter home and had flown back to Germany like that. What was stuck through its neck?",
-     "answer": "A wooden spear from Africa",
-     "choices": [
-      "A wooden spear from Africa",
-      "A bone harpoon from Greenland",
-      "An iron arrow from Siberia",
-      "A fish spear from a German lake"
-     ],
-     "context": "The spear was about 75 centimetres long, and it showed that the stork had spent the winter in Africa and not in the mud. The bird still stands, stuffed, spear and all, in the University of Rostock's zoological collection. About 25 such \"arrow storks\" had been found in Germany by 2003. Swallows got their proof in 1912, when a swallow ringed at its nest in Staffordshire, England, was caught in Natal, South Africa."
-    },
-    "why": "hundreds now stay all winter; no source says 'many'"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "A band from Egypt, seeds or sand would show the same. Say that nobody yet put bands on birds, and that the thing was lodged in its body and was plainly the work of people far away."
-  },
-  "check": {
-   "of": "b343f003c417",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "note": "The corrections are right (Grokipedia gives the lake mud for storks as well as swallows). The card says that the stork of 1822 was the proof for both birds; the context rightly says that swallows got theirs in 1912.",
-   "sources": [
-    "https://grokipedia.com/page/Pfeilstorch",
-    "https://en.wikipedia.org/wiki/Pfeilstorch",
-    "https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19130329.2.108.7"
-   ],
-   "fix": [
-    [
-     "card: The proof against them came in May 1822.",
-     "For storks the proof came in May 1822.",
-     "swallows' proof came in 1912"
-    ]
-   ]
-  }
- },
  "fcc7d112ef": {
   "first": {
    "question": "Goldfish are often said to forget everything within three seconds. Philip Gee's team at the University of Plymouth trained goldfish to push a lever that dropped food into their tank. Then they made the lever work for only one hour in every 24. What did the fish do?",
@@ -295,6 +177,124 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334363/",
     "https://animals.howstuffworks.com/pets/how-much-can-a-goldfish-remember.htm",
     "https://en.wikipedia.org/wiki/Goldfish"
+   ]
+  }
+ },
+ "9c5784b3d8": {
+  "first": {
+   "question": "Many naturalists once held that storks and swallows spent the winter asleep in the mud at the bottom of lakes and marshes, or turned into other creatures. A white stork shot near the village of Klütz, in northern Germany, in May 1822 showed where storks really go. What did it bring with it?",
+   "answer": "An African spear, right through its neck",
+   "choices": [
+    "An African spear, right through its neck",
+    "Seeds of African trees, still in its stomach",
+    "Red desert sand, caught deep in its feathers",
+    "A metal band put on its leg in Egypt"
+   ],
+   "context": "The stork had flown back from Africa with a spear about 75 centimetres long through its neck, and it still stands, stuffed, spear and all, in the University of Rostock's zoological collection. About 25 such 'arrow storks' have been found in Germany. Swallows got their proof in 1912, when a swallow ringed at its nest in Staffordshire, England, was caught in Natal, South Africa."
+  },
+  "first_hash": "5bbdc93583",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5bbdc93583",
+    "was": {
+     "question": "Many naturalists once held that storks and swallows spent the winter asleep in the mud at the bottom of lakes and marshes, or turned into other creatures. A white stork shot near the village of Klütz, in northern Germany, in May 1822 showed where storks really go. What did it bring with it?",
+     "answer": "An African spear, right through its neck",
+     "choices": [
+      "An African spear, right through its neck",
+      "Seeds of African trees, still in its stomach",
+      "Red desert sand, caught deep in its feathers",
+      "A metal band put on its leg in Egypt"
+     ],
+     "context": "The stork had flown back from Africa with a spear about 75 centimetres long through its neck, and it still stands, stuffed, spear and all, in the University of Rostock's zoological collection. About 25 such 'arrow storks' have been found in Germany. Swallows got their proof in 1912, when a swallow ringed at its nest in Staffordshire, England, was caught in Natal, South Africa."
+    },
+    "why": "Seeds, sand or a leg band would have shown the same; the stem now says that it was a weapon, met in the stork's winter home, and what storks eat, so a kid can work out which land it came from."
+   },
+   {
+    "round": "p3",
+    "from": "f90562e4be",
+    "was": {
+     "question": "White storks eat insects, frogs and other small animals. They nest in Germany in spring and summer, and they are gone before winter. Many naturalists once held that storks slept until spring in the mud at the bottom of lakes. Then, in May 1822, a landowner in northern Germany shot a white stork that already had a weapon stuck right through its neck. The bird had been wounded in its winter home and had flown back to Germany like that. What was stuck through its neck?",
+     "answer": "A wooden spear from Africa",
+     "choices": [
+      "A wooden spear from Africa",
+      "A bone harpoon from Greenland",
+      "An iron arrow from Siberia",
+      "A fish spear from a German lake"
+     ],
+     "context": "The spear was about 75 centimetres long, and it showed that the stork had spent the winter in Africa and not in the mud. The bird still stands, stuffed, spear and all, in the University of Rostock's zoological collection. About 25 such \"arrow storks\" had been found in Germany by 2003. Swallows got their proof in 1912, when a swallow ringed at its nest in Staffordshire, England, was caught in Natal, South Africa."
+    },
+    "why": "hundreds now stay all winter; no source says 'many'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A band from Egypt, seeds or sand would show the same. Say that nobody yet put bands on birds, and that the thing was lodged in its body and was plainly the work of people far away."
+  },
+  "check": {
+   "of": "43a5c91f0dcf",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The corrections are right (Grokipedia gives the lake mud for storks as well as swallows). The card says that the stork of 1822 was the proof for both birds; the context rightly says that swallows got theirs in 1912.",
+   "sources": [
+    "https://grokipedia.com/page/Pfeilstorch",
+    "https://en.wikipedia.org/wiki/Pfeilstorch",
+    "https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19130329.2.108.7"
+   ],
+   "fix": [
+    [
+     "card: The proof against them came in May 1822.",
+     "For storks the proof came in May 1822.",
+     "swallows' proof came in 1912"
+    ]
+   ]
+  }
+ },
+ "13604f75bb": {
+  "first": {
+   "question": "A little brown bat gives birth to a single pup in a summer roost in an old barn, among hundreds of other mothers. The pup weighs about 2 grams and is born with its eyes shut, as a kitten is. A kitten's eyes open when it is one to two weeks old. When do the bat pup's eyes open?",
+   "answer": "Within a few hours",
+   "choices": [
+    "Within a few hours",
+    "After two or three days",
+    "After about two weeks",
+    "At about three weeks"
+   ],
+   "context": "A little brown bat pup is born with its eyes and ears closed, but both open within a few hours, and the young bat starts to fly at about three weeks. 'Blind as a bat' is an old saying, yet no bat is blind: little brown bats hunt mostly by echoes, but their small eyes see well in dim light."
+  },
+  "first_hash": "1c2d4117b0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1c2d4117b0",
+    "was": {
+     "question": "A little brown bat gives birth to a single pup in a summer roost in an old barn, among hundreds of other mothers. The pup weighs about 2 grams and is born with its eyes shut, as a kitten is. A kitten's eyes open when it is one to two weeks old. When do the bat pup's eyes open?",
+     "answer": "Within a few hours",
+     "choices": [
+      "Within a few hours",
+      "After two or three days",
+      "After about two weeks",
+      "At about three weeks"
+     ],
+     "context": "A little brown bat pup is born with its eyes and ears closed, but both open within a few hours, and the young bat starts to fly at about three weeks. 'Blind as a bat' is an old saying, yet no bat is blind: little brown bats hunt mostly by echoes, but their small eyes see well in dim light."
+    },
+    "why": "Nobody could reason to 'a few hours'; the early eyes are now told, with how far echoes reach, and the question asks what the eyes are good for (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem leads to hours over days or weeks; the kitten only misleads. Give the reason that goes with an early start (it must cling to its mother or the roost from its first day and flies at about three weeks), or ask something a reader can reason to, such as what it does while its mother hunts."
+  },
+  "check": {
+   "of": "6b0364bb2314",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.frontiersin.org/articles/10.3389/fphys.2013.00248/full",
+    "https://animaldiversity.org/accounts/Myotis_lucifugus/",
+    "https://www.usgs.gov/faqs/are-bats-blind"
    ]
   }
  },
@@ -366,7 +366,7 @@
    "needs": "Nothing is said of how the sums were made or how a bee's wing works. Say that a bee's wings sweep to and fro and twist some 200 times a second, stirring the air into little whirls, and that the sums were for insects in general and not for the bumblebee alone."
   },
   "check": {
-   "of": "527f6b0fa513",
+   "of": "96f3f9eb0462",
    "round": "k7",
    "verdict": "pass",
    "why": "",

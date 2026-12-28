@@ -16,5 +16,70 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "30bc830ad5": {
+  "retell": "The Tropic of Capricorn crosses an island near a dry port called Toliara, where the Vezo fish from canoes by a reef. I am to name the island.",
+  "guessed": [
+   "Which ocean or continent it is near; the stem says neither",
+   "That the island is large enough to hold a dry port city"
+  ],
+  "could_be": [
+   "Madagascar"
+  ],
+  "fits": {
+   "Zanzibar": "no, because it is near the equator",
+   "Madagascar": "could be, if I remember where the line runs on the map",
+   "Réunion": "could be, unless the stem says how big the island is; it lies near the Tropic and has a reef",
+   "Mauritius": "could be, unless the stem says how big the island is; it lies near the Tropic and has a reef"
+  },
+  "left_asking": "Is this island large or small, and which ocean is it in?",
+  "verdict": "gap",
+  "needs": "Place it and give one fact that a 7th grader has met: 'one of the largest islands on Earth, off the south-east coast of Africa, home of the lemurs'. As told, 'an island near Toliara' could be a speck off the coast, and only Toliara and the Vezo part it from Réunion and Mauritius.",
+  "batch": "s2_b04"
+ },
+ "fb317b9b22": {
+  "retell": "A tiny islet on the equator lies off the south tip of a volcanic island off Africa. I am asked which country it belongs to.",
+  "guessed": [
+   "Which side of Africa; the stem does not say Atlantic or Indian Ocean",
+   "That the main island belongs to an island country"
+  ],
+  "could_be": [
+   "São Tomé and Príncipe",
+   "Equatorial Guinea, because of its name",
+   "The Comoros or the Seychelles, if I picture the east side"
+  ],
+  "fits": {
+   "Equatorial Guinea": "could be, unless the stem says which island; it has volcanic islands off Africa and the equator in its name",
+   "São Tomé and Príncipe": "could be, if I know that the equator runs past its southern tip",
+   "Cabo Verde": "no, because it is well north of the equator",
+   "Seychelles": "no, because it is south of the equator, though I am not told which ocean this is"
+  },
+  "left_asking": "Which island is this, and in what ocean?",
+  "verdict": "gap",
+  "needs": "Place it: 'in the Gulf of Guinea, off West Africa', and give a fact that parts it from Equatorial Guinea, such as 'a country of two main islands and no land on the mainland, once ruled by Portugal'. As told, a country with volcanic islands off Africa and the equator in its name fits as well.",
+  "batch": "s2_b04"
+ },
+ "0ed23bd9dd": {
+  "retell": "People skate on frozen lakes in Beijing in winter. Which American city is at about the same distance north of the equator?",
+  "guessed": [
+   "Beijing's latitude: only that its lakes freeze in winter helps"
+  ],
+  "could_be": [
+   "Philadelphia",
+   "Denver",
+   "New York",
+   "Columbus",
+   "Chicago, if near enough counts"
+  ],
+  "fits": {
+   "Philadelphia": "could be, if I know how far north Beijing is; the stem gives no help",
+   "Miami": "no, because its lakes never freeze",
+   "Minneapolis": "could be, and best of all by the stem: a city of lakes that freeze hard enough for skating crowds; the stem would have to say Beijing's winters are colder than its place on the globe suggests",
+   "Atlanta": "no, because its lakes hardly ever freeze"
+  },
+  "left_asking": "If Beijing is level with Philadelphia, why do its lakes freeze hard enough for skating crowds every winter?",
+  "verdict": "gap",
+  "needs": "The one clue, skating on frozen lakes, points to Minneapolis, a city of frozen lakes. Say that icy winds from Siberia make Beijing's winters far colder than those of other places as far north, and that it lies about level with Madrid in Spain.",
+  "batch": "s2_b05"
  }
 }

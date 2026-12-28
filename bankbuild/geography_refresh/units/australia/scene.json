@@ -58,5 +58,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "01dc010e7d": {
+  "retell": "Swimmers go out from Cairns and the Whitsundays to the Great Barrier Reef, which runs 2,300 km along a coast. Which part of Australia?",
+  "guessed": [
+   "Where Cairns and the Whitsundays are; that is what is tested"
+  ],
+  "could_be": [
+   "The north-east coast, Queensland"
+  ],
+  "fits": {
+   "the Northern Territory": "no, because Cairns is not there",
+   "Western Australia": "no, because the reef is on the Pacific side",
+   "Queensland": "could be: Cairns and the Whitsundays are there",
+   "New South Wales": "no, because it lies south of the reef; that is what is tested"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "b5218f818b": {
+  "retell": "The Yolngu of a region in Australia's tropical north make didgeridoos; their homeland became an Aboriginal reserve in 1931. Which region?",
+  "guessed": [],
+  "could_be": [
+   "Arnhem Land",
+   "Cape York or the Kimberley, also in the tropical north"
+  ],
+  "fits": {
+   "the Pilbara": "no, because it is in the dry north-west, if I know that",
+   "the Kimberley": "could be by the stem alone: Australia's tropical north with much Aboriginal land; saying Northern Territory would rule it out",
+   "Arnhem Land": "could be: only the name decides",
+   "Cape York": "could be by the stem alone: tropical north with much Aboriginal land; saying Northern Territory would rule it out"
+  },
+  "left_asking": "none",
+  "verdict": "gap",
+  "needs": "The Kimberley and Cape York are also in the tropical north with much Aboriginal land, so for a grade 6 reader only the name decides. Say that it is in the north-east of the Northern Territory, or name Arnhem Land and ask which part of Australia it is in.",
+  "batch": "s2_b06"
  }
 }

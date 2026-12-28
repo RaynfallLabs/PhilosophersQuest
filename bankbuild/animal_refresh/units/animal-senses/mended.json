@@ -94,55 +94,6 @@
    ]
   }
  },
- "28d0b27b97": {
-  "first": {
-   "question": "A golden eagle weighs about as much as a big house cat, yet it can spot a rabbit moving in the grass more than a kilometre away. How big are its eyes, compared with a person's?",
-   "answer": "About the same size",
-   "choices": [
-    "About the same size",
-    "About half the size",
-    "About a quarter the size",
-    "About twice the size"
-   ],
-   "context": "A golden eagle's eyes are roughly as big as a person's, about 2.5 centimetres across: huge for a bird of its weight. Its sight is about twice as sharp as ours. The biggest eyes on land, a horse's or an ostrich's, are about twice that size."
-  },
-  "first_hash": "16562566be",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "16562566be",
-    "was": {
-     "question": "A golden eagle weighs about as much as a big house cat, yet it can spot a rabbit moving in the grass more than a kilometre away. How big are its eyes, compared with a person's?",
-     "answer": "About the same size",
-     "choices": [
-      "About the same size",
-      "About half the size",
-      "About a quarter the size",
-      "About twice the size"
-     ],
-     "context": "A golden eagle's eyes are roughly as big as a person's, about 2.5 centimetres across: huge for a bird of its weight. Its sight is about twice as sharp as ours. The biggest eyes on land, a horse's or an ostrich's, are about twice that size."
-    },
-    "why": "A bare size that nothing led to; the stem now tells the size and asks what it is good for (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A bare size that nothing leads to: half as big fits the small bird, twice as big fits the far sight. Tell that its eyes are about as big as a grown person's though the bird weighs less than a tenth as much, and ask what that does for it, or what it cannot do with eyes so big (turn them in its head)."
-  },
-  "check": {
-   "of": "5055f72bc5a2",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "'Watch for danger behind its head' is safely wrong: in the one eagle whose field of view was measured (the short-toed eagle, Martin and Katzir 1999) there is a blind area about 100 degrees wide behind and above the head, whatever the popular '340 degrees' says.",
-   "sources": [
-    "https://grokipedia.com/page/Golden_eagle",
-    "https://en.wikipedia.org/wiki/Eagle_eye",
-    "https://karger.com/article/doi/10.1159/000006582",
-    "https://www.iowadnr.gov/news-release/2016-02-18/cool-things-you-should-know-about-golden-eagles"
-   ]
-  }
- },
  "de6abae28e": {
   "first": {
    "question": "A male field cricket chirps in the grass, and a female walks straight toward his song. Where are her ears?",
@@ -202,6 +153,55 @@
    "sources": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3896795",
     "https://www.zoo.cam.ac.uk/research/groups/neurobiology-acoustic-communication/motor-control-of-phonotactic-behaviour"
+   ]
+  }
+ },
+ "28d0b27b97": {
+  "first": {
+   "question": "A golden eagle weighs about as much as a big house cat, yet it can spot a rabbit moving in the grass more than a kilometre away. How big are its eyes, compared with a person's?",
+   "answer": "About the same size",
+   "choices": [
+    "About the same size",
+    "About half the size",
+    "About a quarter the size",
+    "About twice the size"
+   ],
+   "context": "A golden eagle's eyes are roughly as big as a person's, about 2.5 centimetres across: huge for a bird of its weight. Its sight is about twice as sharp as ours. The biggest eyes on land, a horse's or an ostrich's, are about twice that size."
+  },
+  "first_hash": "16562566be",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "16562566be",
+    "was": {
+     "question": "A golden eagle weighs about as much as a big house cat, yet it can spot a rabbit moving in the grass more than a kilometre away. How big are its eyes, compared with a person's?",
+     "answer": "About the same size",
+     "choices": [
+      "About the same size",
+      "About half the size",
+      "About a quarter the size",
+      "About twice the size"
+     ],
+     "context": "A golden eagle's eyes are roughly as big as a person's, about 2.5 centimetres across: huge for a bird of its weight. Its sight is about twice as sharp as ours. The biggest eyes on land, a horse's or an ostrich's, are about twice that size."
+    },
+    "why": "A bare size that nothing led to; the stem now tells the size and asks what it is good for (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare size that nothing leads to: half as big fits the small bird, twice as big fits the far sight. Tell that its eyes are about as big as a grown person's though the bird weighs less than a tenth as much, and ask what that does for it, or what it cannot do with eyes so big (turn them in its head)."
+  },
+  "check": {
+   "of": "5192d613a0ad",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Watch for danger behind its head' is safely wrong: in the one eagle whose field of view was measured (the short-toed eagle, Martin and Katzir 1999) there is a blind area about 100 degrees wide behind and above the head, whatever the popular '340 degrees' says.",
+   "sources": [
+    "https://grokipedia.com/page/Golden_eagle",
+    "https://en.wikipedia.org/wiki/Eagle_eye",
+    "https://karger.com/article/doi/10.1159/000006582",
+    "https://www.iowadnr.gov/news-release/2016-02-18/cool-things-you-should-know-about-golden-eagles"
    ]
   }
  }

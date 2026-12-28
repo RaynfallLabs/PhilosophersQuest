@@ -1,5 +1,5 @@
 {
- "072376fbcd": {
+ "b67775a964": {
   "retell": "One of the heaviest dinosaurs weighed about 70 tonnes; I am asked how the record blue whale compares in weight.",
   "guessed": [
    "That compare means by weight and not by length"
@@ -22,46 +22,6 @@
   "needs": "",
   "batch": "s1_b01"
  },
- "37ba94b82c": {
-  "retell": "A cheetah is sprinting, and I am asked its top speed.",
-  "guessed": [
-   "Miles or kilometres an hour"
-  ],
-  "could_be": [
-   "About 60 to 70 miles an hour",
-   "About 45 miles an hour",
-   "About 100 miles an hour"
-  ],
-  "fits": {
-   "As fast as a racing car on a track": "no, because that is some 200 miles an hour",
-   "As fast as a high-speed train": "no, because that is well over 150 miles an hour",
-   "As fast as a car on a highway": "could be; 60 to 70 miles an hour",
-   "As fast as a car on a town street": "no, because other animals, such as horses, run that fast or faster"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b02"
- },
- "f8183b048c": {
-  "retell": "One living bird lays the biggest egg, about 1.4 kilograms. I am asked which.",
-  "guessed": [
-   "Nothing"
-  ],
-  "could_be": [
-   "The ostrich"
-  ],
-  "fits": {
-   "The cassowary": "no, because it is smaller than an ostrich",
-   "The ostrich": "could be; the largest living bird",
-   "The emperor penguin": "no, because it is far smaller",
-   "The emu": "no, because it is smaller than an ostrich"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b02"
- },
  "d30a466e41": {
   "retell": "Elephants, rhinos and hippos are the biggest land animals. Which one is the heaviest?",
   "guessed": [
@@ -83,45 +43,26 @@
   "needs": "",
   "batch": "s1_b13"
  },
- "38a362b0bc": {
-  "retell": "The heaviest living reptile: males grow to about 6 metres and 1,000 kilograms. Which is it?",
+ "37ba94b82c": {
+  "retell": "A cheetah is sprinting, and I am asked its top speed.",
   "guessed": [
-   "Nothing"
+   "Miles or kilometres an hour"
   ],
   "could_be": [
-   "the saltwater crocodile",
-   "the leatherback turtle",
-   "the green anaconda, for length",
-   "the Nile crocodile"
+   "About 60 to 70 miles an hour",
+   "About 45 miles an hour",
+   "About 100 miles an hour"
   ],
   "fits": {
-   "The saltwater crocodile": "could be: the biggest crocodile; taught",
-   "The Komodo dragon": "no, because it is about 3 metres long",
-   "The reticulated python": "no, because it is as long but far lighter than 1,000 kilograms",
-   "The American alligator": "no, because it is smaller than the saltwater crocodile"
+   "As fast as a racing car on a track": "no, because that is some 200 miles an hour",
+   "As fast as a high-speed train": "no, because that is well over 150 miles an hour",
+   "As fast as a car on a highway": "could be; 60 to 70 miles an hour",
+   "As fast as a car on a town street": "no, because other animals, such as horses, run that fast or faster"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s1_b14"
- },
- "bfd5907bbd": {
-  "retell": "The world's smallest bird, 5 to 6 cm and 2 g; name it.",
-  "guessed": [],
-  "could_be": [
-   "the bee hummingbird",
-   "a hummingbird of some kind"
-  ],
-  "fits": {
-   "The bumblebee bat": "no, because a bat is not a bird and lays no eggs",
-   "The elf owl": "no, because an owl is far heavier than 2 grams",
-   "The bee hummingbird": "could be, and it is the known smallest",
-   "The ruby-throated hummingbird": "could be to one who knows only that hummingbirds are smallest, but it is larger; knowledge"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b15"
+  "batch": "s1_b02"
  },
  "1bf23d8e54": {
   "retell": "Of all animals on land, in the sea or in the air, which has gone fastest?",
@@ -146,7 +87,44 @@
   "needs": "",
   "batch": "s1_b16"
  },
- "f946f2fc17": {
+ "f8183b048c": {
+  "retell": "One living bird lays the biggest egg, about 1.4 kilograms. I am asked which.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "The ostrich"
+  ],
+  "fits": {
+   "The cassowary": "no, because it is smaller than an ostrich",
+   "The ostrich": "could be; the largest living bird",
+   "The emperor penguin": "no, because it is far smaller",
+   "The emu": "no, because it is smaller than an ostrich"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
+ },
+ "413a23d549": {
+  "retell": "The world's smallest bird, 5 to 6 cm and 2 g; name it.",
+  "guessed": [],
+  "could_be": [
+   "the bee hummingbird",
+   "a hummingbird of some kind"
+  ],
+  "fits": {
+   "The bumblebee bat": "no, because a bat is not a bird and lays no eggs",
+   "The elf owl": "no, because an owl is far heavier than 2 grams",
+   "The bee hummingbird": "could be, and it is the known smallest",
+   "The ruby-throated hummingbird": "could be to one who knows only that hummingbirds are smallest, but it is larger; knowledge"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b15"
+ },
+ "8d71aaf122": {
   "retell": "The largest living fish reaches 18 metres and more than 15 tonnes, and is a shark or a ray. Which?",
   "guessed": [
    "Nothing"
@@ -164,5 +142,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b22"
+ },
+ "a84f4d97f4": {
+  "retell": "The heaviest living reptile: males grow to about 6 metres and 1,000 kilograms. Which is it?",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "the saltwater crocodile",
+   "the leatherback turtle",
+   "the green anaconda, for length",
+   "the Nile crocodile"
+  ],
+  "fits": {
+   "The saltwater crocodile": "could be: the biggest crocodile; taught",
+   "The Komodo dragon": "no, because it is about 3 metres long",
+   "The reticulated python": "no, because it is as long but far lighter than 1,000 kilograms",
+   "The American alligator": "no, because it is smaller than the saltwater crocodile"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b14"
  }
 }

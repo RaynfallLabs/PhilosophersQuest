@@ -65,49 +65,6 @@
   "needs": "",
   "batch": "s1_b10"
  },
- "e20e739326": {
-  "retell": "A tiny red frog with blue legs hops about in daylight in Costa Rica without hiding, and I am asked what its colour tells a bird that might eat it.",
-  "guessed": [
-   "Nothing much; that it does not hide is the hint"
-  ],
-  "could_be": [
-   "I am poisonous, leave me alone",
-   "I taste bad",
-   "I look like a berry or flower"
-  ],
-  "fits": {
-   "It can give a painful bite": "no, because a frog that small has no bite to fear",
-   "It is too small for a meal": "no, because small birds eat small things, and colour says nothing of size",
-   "It is poisonous to eat": "could be; bright colour and no hiding is the standard warning",
-   "It is too quick to catch": "no, because it hops about in the open and makes no effort to get away"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b17"
- },
- "116547cd9b": {
-  "retell": "Some animals' colours hide them and others' warn; of four hunters, whose colour hides it from its prey?",
-  "guessed": [
-   "the four animals: the choices must tell"
-  ],
-  "could_be": [
-   "a polar bear",
-   "a tiger",
-   "a mantis",
-   "not a ladybird, a wasp, a poison frog or a skunk"
-  ],
-  "fits": {
-   "A polar bear": "could be: white on ice and snow",
-   "A seven-spot ladybug": "no, because its red and black warn",
-   "A striped skunk": "no, because its black and white warn",
-   "A strawberry poison frog": "no, because its bright red warns"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b23"
- },
  "07c50aeee2": {
   "retell": "A long-spined urchin in a reef crack feels the shadow of a fish that eats urchins. What does it do with its movable spines?",
   "guessed": [],
@@ -144,5 +101,48 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b04"
+ },
+ "cd7a62579f": {
+  "retell": "Some animals' colours hide them and others' warn; of four hunters, whose colour hides it from its prey?",
+  "guessed": [
+   "the four animals: the choices must tell"
+  ],
+  "could_be": [
+   "a polar bear",
+   "a tiger",
+   "a mantis",
+   "not a ladybird, a wasp, a poison frog or a skunk"
+  ],
+  "fits": {
+   "A polar bear": "could be: white on ice and snow",
+   "A seven-spot ladybug": "no, because its red and black warn",
+   "A striped skunk": "no, because its black and white warn",
+   "A strawberry poison frog": "no, because its bright red warns"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b23"
+ },
+ "d4a5e27e77": {
+  "retell": "A tiny red frog with blue legs hops about in daylight in Costa Rica without hiding, and I am asked what its colour tells a bird that might eat it.",
+  "guessed": [
+   "Nothing much; that it does not hide is the hint"
+  ],
+  "could_be": [
+   "I am poisonous, leave me alone",
+   "I taste bad",
+   "I look like a berry or flower"
+  ],
+  "fits": {
+   "It can give a painful bite": "no, because a frog that small has no bite to fear",
+   "It is too small for a meal": "no, because small birds eat small things, and colour says nothing of size",
+   "It is poisonous to eat": "could be; bright colour and no hiding is the standard warning",
+   "It is too quick to catch": "no, because it hops about in the open and makes no effort to get away"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b17"
  }
 }

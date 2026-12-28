@@ -43,44 +43,6 @@
   "needs": "",
   "batch": "s1_b16"
  },
- "bc47e4d175": {
-  "retell": "Whale sharks, which strain small food, gather at sunset near the full moon where thousands of big snappers crowd to breed, and swim by with mouths open. What are they eating?",
-  "guessed": [],
-  "could_be": [
-   "the eggs the snappers release",
-   "plankton that also gathers there"
-  ],
-  "fits": {
-   "The grown snappers, swallowed whole": "no, because it strains small food and snappers are big",
-   "Eggs that the snappers were releasing": "could be, and it fits: the snappers crowd there to breed",
-   "Scraps that the snappers had dropped": "no, because the snappers came to breed, not to feed",
-   "Krill that the snappers were hunting": "no, because the stem says they came to breed, not to hunt"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b03"
- },
- "0e667f1ab7": {
-  "retell": "Algae in the Southern Ocean lack iron; krill eat the algae and hold iron; whales ate krill; whales were killed off and krill then fell too. How had whales helped krill?",
-  "guessed": [
-   "that whale droppings float and give the iron back"
-  ],
-  "could_be": [
-   "their iron-rich droppings fed the algae that krill eat",
-   "their diving stirred iron up from below"
-  ],
-  "fits": {
-   "Their dung fertilised the krill's food": "could be, and it fits: krill are full of iron and the algae need it",
-   "They strained the iron out of the water": "no, because taking iron out would hurt the algae",
-   "They broke up ice to let in more light": "no, because the stem is about iron, not light",
-   "They ate weak krill and left the strong": "no, because nothing in the stem speaks of weak krill"
-  },
-  "left_asking": "none: the iron goes round from krill to whale to algae",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b03"
- },
  "ac5a8a3fb8": {
   "retell": "Great whites gather to hunt seals; orcas, which can kill them, came by while 17 tagged ones were there.",
   "guessed": [],
@@ -133,5 +95,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b04"
+ },
+ "e9bb020259": {
+  "retell": "Algae in the Southern Ocean lack iron; krill eat the algae and hold iron; whales ate krill; whales were killed off and krill then fell too. How had whales helped krill?",
+  "guessed": [
+   "that whale droppings float and give the iron back"
+  ],
+  "could_be": [
+   "their iron-rich droppings fed the algae that krill eat",
+   "their diving stirred iron up from below"
+  ],
+  "fits": {
+   "Their dung fertilized the krill's food": "could be, and it fits: krill are full of iron and the algae need it",
+   "They strained the iron out of the water": "no, because taking iron out would hurt the algae",
+   "They broke up ice to let in more light": "no, because the stem is about iron, not light",
+   "They ate weak krill and left the strong": "no, because nothing in the stem speaks of weak krill"
+  },
+  "left_asking": "none: the iron goes round from krill to whale to algae",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
+ },
+ "bc47e4d175": {
+  "retell": "Whale sharks, which strain small food, gather at sunset near the full moon where thousands of big snappers crowd to breed, and swim by with mouths open. What are they eating?",
+  "guessed": [],
+  "could_be": [
+   "the eggs the snappers release",
+   "plankton that also gathers there"
+  ],
+  "fits": {
+   "The grown snappers, swallowed whole": "no, because it strains small food and snappers are big",
+   "Eggs that the snappers were releasing": "could be, and it fits: the snappers crowd there to breed",
+   "Scraps that the snappers had dropped": "no, because the snappers came to breed, not to feed",
+   "Krill that the snappers were hunting": "no, because the stem says they came to breed, not to hunt"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
  }
 }

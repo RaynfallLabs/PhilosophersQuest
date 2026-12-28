@@ -35,5 +35,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "c5e558aa10": {
+  "retell": "Acadia National Park has granite mountains by the Atlantic, and the sun strikes its highest one first in the country for part of the year. I am asked which state.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Maine"
+  ],
+  "fits": {
+   "Maine": "could be, and it is the easternmost state",
+   "New Hampshire": "no, because it has only a scrap of coast",
+   "New York": "no, because it is farther south and west",
+   "Massachusetts": "no, because it is farther south and west"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "29737a2aec": {
+  "retell": "The Liberty Bell is on show in a hall near Independence Hall. Which city?",
+  "guessed": [
+   "That the country is the United States; it says only the country"
+  ],
+  "could_be": [
+   "Philadelphia"
+  ],
+  "fits": {
+   "New York City": "no, because Independence Hall is not there",
+   "Philadelphia": "could be: the home of Independence Hall",
+   "Boston": "no, because Independence Hall is not there",
+   "Washington, D.C.": "no, because Independence Hall is not there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
  }
 }

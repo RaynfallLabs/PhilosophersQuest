@@ -92,52 +92,6 @@
    ]
   }
  },
- "dd3aa716b8": {
-  "first": {
-   "question": "Straight-tusked elephants, about 4 metres tall, reached Sicily from the Italian mainland, most likely by swimming. Over many generations their descendants on the island shrank to about a metre tall, the size of an elephant calf today. What do biologists think favoured small elephants on the island?",
-   "answer": "Scarce food, and no big hunters to fear",
-   "choices": [
-    "Scarce food, and no big hunters to fear",
-    "Lions that ran down the biggest ones",
-    "People who hunted the biggest for meat",
-    "Cold winters that small ones came through better"
-   ],
-   "context": "A small island holds only so much food, and a smaller elephant needs less of it; with no big predators there, great size no longer kept an elephant safe. People reached Sicily long after these dwarfs lived, and cold favours big bodies, not small ones."
-  },
-  "first_hash": "b9a4920515",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b9a4920515",
-    "was": {
-     "question": "Straight-tusked elephants, about 4 metres tall, reached Sicily from the Italian mainland, most likely by swimming. Over many generations their descendants on the island shrank to about a metre tall, the size of an elephant calf today. What do biologists think favoured small elephants on the island?",
-     "answer": "Scarce food, and no big hunters to fear",
-     "choices": [
-      "Scarce food, and no big hunters to fear",
-      "Lions that ran down the biggest ones",
-      "People who hunted the biggest for meat",
-      "Cold winters that small ones came through better"
-     ],
-     "context": "A small island holds only so much food, and a smaller elephant needs less of it; with no big predators there, great size no longer kept an elephant safe. People reached Sicily long after these dwarfs lived, and cold favours big bodies, not small ones."
-    },
-    "why": "The stem never said what the island was like, so spears and lions fitted. It now says that there were no hunters and no people, and asks what was left for smallness to be good for (key narrowed to the food)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The stem never says what the island was like, so hunters with spears fit too. Say which animals lived on Sicily and which never crossed, that no people were there yet, and how much a 4-metre elephant must eat in a day."
-  },
-  "check": {
-   "of": "f8a27d2c072c",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Palaeoloxodon_falconeri",
-    "https://grokipedia.com/page/Insular_dwarfism"
-   ]
-  }
- },
  "2e498747ca": {
   "first": {
    "question": "Volkert Evertsz, a Dutch sailor shipwrecked in 1662, waded with other castaways to a small islet off Mauritius where dodos still lived. The men drove the birds together and grabbed them with their hands. When one dodo, held by its leg, cried out loudly, what did the other dodos do?",
@@ -495,6 +449,52 @@
    "sources": [
     "https://dml.reptilis.net/2005Jun/msg00195.html",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC2781955/"
+   ]
+  }
+ },
+ "09048ca517": {
+  "first": {
+   "question": "Straight-tusked elephants, about 4 metres tall, reached Sicily from the Italian mainland, most likely by swimming. Over many generations their descendants on the island shrank to about a metre tall, the size of an elephant calf today. What do biologists think favoured small elephants on the island?",
+   "answer": "Scarce food, and no big hunters to fear",
+   "choices": [
+    "Scarce food, and no big hunters to fear",
+    "Lions that ran down the biggest ones",
+    "People who hunted the biggest for meat",
+    "Cold winters that small ones came through better"
+   ],
+   "context": "A small island holds only so much food, and a smaller elephant needs less of it; with no big predators there, great size no longer kept an elephant safe. People reached Sicily long after these dwarfs lived, and cold favours big bodies, not small ones."
+  },
+  "first_hash": "b9a4920515",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b9a4920515",
+    "was": {
+     "question": "Straight-tusked elephants, about 4 metres tall, reached Sicily from the Italian mainland, most likely by swimming. Over many generations their descendants on the island shrank to about a metre tall, the size of an elephant calf today. What do biologists think favoured small elephants on the island?",
+     "answer": "Scarce food, and no big hunters to fear",
+     "choices": [
+      "Scarce food, and no big hunters to fear",
+      "Lions that ran down the biggest ones",
+      "People who hunted the biggest for meat",
+      "Cold winters that small ones came through better"
+     ],
+     "context": "A small island holds only so much food, and a smaller elephant needs less of it; with no big predators there, great size no longer kept an elephant safe. People reached Sicily long after these dwarfs lived, and cold favours big bodies, not small ones."
+    },
+    "why": "The stem never said what the island was like, so spears and lions fitted. It now says that there were no hunters and no people, and asks what was left for smallness to be good for (key narrowed to the food)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says what the island was like, so hunters with spears fit too. Say which animals lived on Sicily and which never crossed, that no people were there yet, and how much a 4-metre elephant must eat in a day."
+  },
+  "check": {
+   "of": "50d8fa893a7d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Palaeoloxodon_falconeri",
+    "https://grokipedia.com/page/Insular_dwarfism"
    ]
   }
  }

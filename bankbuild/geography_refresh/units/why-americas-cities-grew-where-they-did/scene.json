@@ -41,5 +41,68 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "21693f2174": {
+  "retell": "A Gold Rush ship left by its crew was found in 1978 under downtown San Francisco, six blocks from today's shore. I am asked why it is so far inland.",
+  "guessed": [
+   "That the shore was once farther in; the stem says 'today's waterfront', which hints at it"
+  ],
+  "could_be": [
+   "The city filled in the shallow bay around it",
+   "It was dragged ashore to be used as a building",
+   "An earthquake lifted the land",
+   "A great wave carried it in"
+  ],
+  "fits": {
+   "The cove it lay in was filled to make land": "could be, and it explains both why the ship is buried and why it is inland",
+   "The bay's waters have dropped since then": "could be, unless the stem says that the city wanted land; it would explain the distance but not the burying",
+   "The 1906 earthquake sank it into the mud": "no, because that would bury the ship but not move the shore six blocks off",
+   "A storm flung it far up the beach": "no, because six blocks is too far, and it would not be buried"
+  },
+  "left_asking": "Why did the city fill the cove with a ship still in it?",
+  "verdict": "thin",
+  "needs": "Tell what was going on at the shore: 'Hundreds of ships lay abandoned in a shallow cove, and the crowded new city was short of flat land near its docks.' As told, a drop in the bay's waters explains the six blocks as well.",
+  "batch": "s2_b04"
+ },
+ "59c8d89921": {
+  "retell": "Gold seekers going to the Klondike had to bring a year of food; from 1897 one port sold most of them their outfit and put them on a ship north. Name the city.",
+  "guessed": [
+   "That the Klondike is in the Yukon in north-west Canada",
+   "That the port is on the Pacific coast; nothing says which country it is in"
+  ],
+  "could_be": [
+   "Seattle",
+   "Vancouver, if I only follow the word Canada",
+   "San Francisco"
+  ],
+  "fits": {
+   "San Francisco": "could be: a bigger port with ships north; the stem would have to say the city was nearer or new to the trade",
+   "Seattle": "could be: known as the gateway to the Klondike",
+   "Portland": "could be by the stem alone, less likely as it is up a river",
+   "Vancouver": "could be: Canada made the rule, and it is a port nearer the Klondike; the stem would have to say an American port"
+  },
+  "left_asking": "Why this port and not Vancouver, which was in Canada and nearer?",
+  "verdict": "thin",
+  "needs": "Say that it was an American port on Puget Sound, the nearest big US harbor to Alaska, whose merchants advertised it across the country as the gateway to the gold; as told, the word Canada points to Vancouver and San Francisco fits too. Say also that the Klondike is in north-west Canada.",
+  "batch": "s2_b05"
+ },
+ "c274942e43": {
+  "retell": "A lake city has the most grain elevators in the world; the first steam one was built there in the 1840s to move grain from lake ships to canal boats going east to the Hudson. Which?",
+  "guessed": [
+   "That the canal is the Erie Canal"
+  ],
+  "could_be": [
+   "Buffalo"
+  ],
+  "fits": {
+   "Chicago": "no, because no canal ran from there to the Hudson",
+   "Buffalo": "could be: where Lake Erie meets the Erie Canal",
+   "Rochester": "no, because it is on the canal but was a milling city, not the lake end",
+   "Cleveland": "no, because its canal ran south to the Ohio"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
  }
 }

@@ -1,51 +1,4 @@
 {
- "59e79eedf2": {
-  "first": {
-   "question": "A moose of the northern forest lives through the winter on twigs and bark. In summer it wades into lakes and ponds, sometimes diving more than 5 metres down, to eat water plants. Daniel Botkin's team, on an island in Lake Superior, found the water plants rich in one thing the island's land plants hold very little of. What is it?",
-   "answer": "Sodium, a part of table salt",
-   "choices": [
-    "Sodium, a part of table salt",
-    "Potassium, for its nerves and muscles",
-    "Sugar, for quick bursts of energy",
-    "Fat, to store up for the winter"
-   ],
-   "context": "Land plants hold plenty of potassium but very little sodium, while pondweeds and other water plants are far richer in sodium, so a moose loads up on them in summer. The water plants give it more protein too, and moose also lick sodium from salty mineral licks."
-  },
-  "first_hash": "f48f269d0b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f48f269d0b",
-    "was": {
-     "question": "A moose of the northern forest lives through the winter on twigs and bark. In summer it wades into lakes and ponds, sometimes diving more than 5 metres down, to eat water plants. Daniel Botkin's team, on an island in Lake Superior, found the water plants rich in one thing the island's land plants hold very little of. What is it?",
-     "answer": "Sodium, a part of table salt",
-     "choices": [
-      "Sodium, a part of table salt",
-      "Potassium, for its nerves and muscles",
-      "Sugar, for quick bursts of energy",
-      "Fat, to store up for the winter"
-     ],
-     "context": "Land plants hold plenty of potassium but very little sodium, while pondweeds and other water plants are far richer in sodium, so a moose loads up on them in summer. The water plants give it more protein too, and moose also lick sodium from salty mineral licks."
-    },
-    "why": "Potassium fitted all that was told; the licked winter roads now point to salt and to nothing else, and the four choices are built alike."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Potassium fits as well, by all that I am told. Say what the moose does for want of this thing: it licks the bare ground at certain springs, and in winter the roads that people have salted (if that is not too plain, 'the roads after the winter trucks have been by'). Or say that the land plants have plenty of the other three."
-  },
-  "check": {
-   "of": "1386b63b27c4",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC427100",
-    "https://en.wikipedia.org/wiki/Moose",
-    "https://bioone.org/journals/journal-of-wildlife-management/volume-72/issue-5/2007-504/Behavioral-Adaptations-of-Moose-to-Roadside-Salt-Pools/10.2193/2007-504.short"
-   ]
-  }
- },
  "81d9712c1a": {
   "first": {
    "question": "Black bears in the oak and beech forests of western Massachusetts mate in early summer, then spend the autumn feasting on acorns and beechnuts. Biologists followed the females through several winters. What did they find after autumns when the trees bore very few nuts?",
@@ -187,54 +140,6 @@
    ]
   }
  },
- "90a9e4edd8": {
-  "first": {
-   "question": "Each year the rivers of the central Amazon rise about 10 metres and flood the rainforest of Brazil's Mamirauá Reserve for months. Biologists followed the jaguars there with GPS collars through the floods. Where did the jaguars spend the high water?",
-   "answer": "Up in the trees of the flooded forest",
-   "choices": [
-    "Up in the trees of the flooded forest",
-    "On dry land beyond the flooded forest",
-    "On the few patches of ground left dry",
-    "In caves in rocky hills nearby"
-   ],
-   "context": "The jaguars stayed in the flooded forest for up to four months, living in the trees, where they hunted, mated and raised their young, and swimming from tree to tree; two great rivers ring the reserve, so leaving for dry land was no choice. Their home ranges stayed about as large as in the dry season, though they moved less each day."
-  },
-  "first_hash": "a4284411ce",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a4284411ce",
-    "was": {
-     "question": "Each year the rivers of the central Amazon rise about 10 metres and flood the rainforest of Brazil's Mamirauá Reserve for months. Biologists followed the jaguars there with GPS collars through the floods. Where did the jaguars spend the high water?",
-     "answer": "Up in the trees of the flooded forest",
-     "choices": [
-      "Up in the trees of the flooded forest",
-      "On dry land beyond the flooded forest",
-      "On the few patches of ground left dry",
-      "In caves in rocky hills nearby"
-     ],
-     "context": "The jaguars stayed in the flooded forest for up to four months, living in the trees, where they hunted, mated and raised their young, and swimming from tree to tree; two great rivers ring the reserve, so leaving for dry land was no choice. Their home ranges stayed about as large as in the dry season, though they moved less each day."
-    },
-    "why": "Leaving for dry land was what anyone would expect; the surprise is now told, and the question is the one he was left with, what so big a cat eats up there. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that no dry ground was left inside the reserve and that the collars showed that the cats never left it; people had thought that they moved to higher land. Or tell that they lived in the treetops and ask what they ate there."
-  },
-  "check": {
-   "of": "47857c83d3d9",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "No figures were found for the diet in the flood. The stem asks only what they could hunt without coming down, so it does not lean on any; Rabelo's team names these two as the reserve's jaguars' \"main arboreal prey\".",
-   "sources": [
-    "https://news.mongabay.com/2025/03/in-a-seasonally-flooded-amazon-forest-jaguars-take-to-the-trees/",
-    "https://ppbio.inpa.gov.br/sites/default/files/Rabelo_R_M_et_al_2019_artigo.pdf",
-    "https://cris.bgu.ac.il/en/publications/impact-of-seasonal-flooding-on-jaguar-panthera-onca-home-range-an/"
-   ]
-  }
- },
  "86f8712ae3": {
   "first": {
    "question": "Snowy owls raise their young on the open Arctic tundra, where long, bitter winters and a growing season of under two months keep any tree from taking root. Where does a female snowy owl lay her eggs?",
@@ -295,69 +200,6 @@
     "https://audubon.org/field-guide/bird/snowy-owl",
     "https://sora.unm.edu/sites/default/files/journals/condor/v031n01/p0003-p0012.pdf",
     "https://animaldiversity.org/accounts/nyctea_scandiaca"
-   ]
-  }
- },
- "a6cb6cf330": {
-  "first": {
-   "question": "Winter snow can lie deep for months on the northern grasslands of North America, burying the grasses and sedges an American bison lives on. How does a bison feed when snow buries the grass?",
-   "answer": "It swings its head to sweep the snow aside",
-   "choices": [
-    "It swings its head to sweep the snow aside",
-    "It scrapes the snow off with its front hooves",
-    "It lives off the fat stored in its hump",
-    "It switches to the bark and twigs of trees"
-   ],
-   "context": "Big shoulder and neck muscles let a bison swing its huge head from side to side like a snowplough, clearing patches of grass. Its hump is those muscles on long spines, not a store of fat, and most other hoofed animals scrape snow away with their front hooves instead."
-  },
-  "first_hash": "c193c589cd",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c193c589cd",
-    "was": {
-     "question": "Winter snow can lie deep for months on the northern grasslands of North America, burying the grasses and sedges an American bison lives on. How does a bison feed when snow buries the grass?",
-     "answer": "It swings its head to sweep the snow aside",
-     "choices": [
-      "It swings its head to sweep the snow aside",
-      "It scrapes the snow off with its front hooves",
-      "It lives off the fat stored in its hump",
-      "It switches to the bark and twigs of trees"
-     ],
-     "context": "Big shoulder and neck muscles let a bison swing its huge head from side to side like a snowplough, clearing patches of grass. Its hump is those muscles on long spines, not a store of fat, and most other hoofed animals scrape snow away with their front hooves instead."
-    },
-    "why": "Hooves and stored fat both fitted; the stem now tells what the hump is made of and that a bison seldom paws, and asks what the hump is for. KEY CHANGED (same fact)."
-   },
-   {
-    "round": "p3",
-    "from": "8605a5025d",
-    "was": {
-     "question": "An American bison lives mostly on grass, and on the northern grasslands of North America snow can bury the grass for months. Most hoofed animals scrape snow away with their front hooves, but a bison seldom does. Over its shoulders stands a tall hump. Many people take it for a store of fat, like a camel's. It is really muscle, fixed to long bones that rise from the backbone, and it helps to move the bison's thick neck. How does the hump help a bison to eat in winter?",
-     "answer": "It swings the head to sweep the snow aside",
-     "choices": [
-      "It swings the head to sweep the snow aside",
-      "It gives the front legs the power to dig",
-      "It feeds the bison until the snow has gone",
-      "It lifts the head to eat from the trees"
-     ],
-     "context": "A bison swings its huge head from side to side like a snowplough and clears a patch of grass, sometimes through snow nearly a metre deep. The big muscles of its shoulders and neck do the work, and the long bones of the hump hold them up. It is still hard work, so bison keep out of the deepest snow when they can. A camel's hump really is a store of fat."
-    },
-    "why": "most hoofed kinds meet no snow"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Scraping with the hooves, as horses and reindeer do, fits just as well. Describe the animal: a huge, low-hung, shaggy head, and a hump that is not fat but muscle fixed to long bones of the back."
-  },
-  "check": {
-   "of": "dcd609d368c5",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.nps.gov/articles/bison-bellows-12-31-15.htm",
-    "https://watchers.news/epicenter/yellowstone-bison-clear-snow-with-heads-three-feet/",
-    "https://www.worldwildlife.org/resources/explainers/how-bison-survive-winter-in-the-great-plains/"
    ]
   }
  },
@@ -437,6 +279,164 @@
     "https://research.fs.usda.gov/treesearch/34712",
     "https://pubmed.ncbi.nlm.nih.gov/37566106/",
     "https://canadianfieldnaturalist.ca/index.php/cfn/article/download/2083/2199/9741"
+   ]
+  }
+ },
+ "dd528fb275": {
+  "first": {
+   "question": "A moose of the northern forest lives through the winter on twigs and bark. In summer it wades into lakes and ponds, sometimes diving more than 5 metres down, to eat water plants. Daniel Botkin's team, on an island in Lake Superior, found the water plants rich in one thing the island's land plants hold very little of. What is it?",
+   "answer": "Sodium, a part of table salt",
+   "choices": [
+    "Sodium, a part of table salt",
+    "Potassium, for its nerves and muscles",
+    "Sugar, for quick bursts of energy",
+    "Fat, to store up for the winter"
+   ],
+   "context": "Land plants hold plenty of potassium but very little sodium, while pondweeds and other water plants are far richer in sodium, so a moose loads up on them in summer. The water plants give it more protein too, and moose also lick sodium from salty mineral licks."
+  },
+  "first_hash": "f48f269d0b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f48f269d0b",
+    "was": {
+     "question": "A moose of the northern forest lives through the winter on twigs and bark. In summer it wades into lakes and ponds, sometimes diving more than 5 metres down, to eat water plants. Daniel Botkin's team, on an island in Lake Superior, found the water plants rich in one thing the island's land plants hold very little of. What is it?",
+     "answer": "Sodium, a part of table salt",
+     "choices": [
+      "Sodium, a part of table salt",
+      "Potassium, for its nerves and muscles",
+      "Sugar, for quick bursts of energy",
+      "Fat, to store up for the winter"
+     ],
+     "context": "Land plants hold plenty of potassium but very little sodium, while pondweeds and other water plants are far richer in sodium, so a moose loads up on them in summer. The water plants give it more protein too, and moose also lick sodium from salty mineral licks."
+    },
+    "why": "Potassium fitted all that was told; the licked winter roads now point to salt and to nothing else, and the four choices are built alike."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Potassium fits as well, by all that I am told. Say what the moose does for want of this thing: it licks the bare ground at certain springs, and in winter the roads that people have salted (if that is not too plain, 'the roads after the winter trucks have been by'). Or say that the land plants have plenty of the other three."
+  },
+  "check": {
+   "of": "b037610226d4",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC427100",
+    "https://en.wikipedia.org/wiki/Moose",
+    "https://bioone.org/journals/journal-of-wildlife-management/volume-72/issue-5/2007-504/Behavioral-Adaptations-of-Moose-to-Roadside-Salt-Pools/10.2193/2007-504.short"
+   ]
+  }
+ },
+ "a6cb6cf330": {
+  "first": {
+   "question": "Winter snow can lie deep for months on the northern grasslands of North America, burying the grasses and sedges an American bison lives on. How does a bison feed when snow buries the grass?",
+   "answer": "It swings its head to sweep the snow aside",
+   "choices": [
+    "It swings its head to sweep the snow aside",
+    "It scrapes the snow off with its front hooves",
+    "It lives off the fat stored in its hump",
+    "It switches to the bark and twigs of trees"
+   ],
+   "context": "Big shoulder and neck muscles let a bison swing its huge head from side to side like a snowplough, clearing patches of grass. Its hump is those muscles on long spines, not a store of fat, and most other hoofed animals scrape snow away with their front hooves instead."
+  },
+  "first_hash": "c193c589cd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c193c589cd",
+    "was": {
+     "question": "Winter snow can lie deep for months on the northern grasslands of North America, burying the grasses and sedges an American bison lives on. How does a bison feed when snow buries the grass?",
+     "answer": "It swings its head to sweep the snow aside",
+     "choices": [
+      "It swings its head to sweep the snow aside",
+      "It scrapes the snow off with its front hooves",
+      "It lives off the fat stored in its hump",
+      "It switches to the bark and twigs of trees"
+     ],
+     "context": "Big shoulder and neck muscles let a bison swing its huge head from side to side like a snowplough, clearing patches of grass. Its hump is those muscles on long spines, not a store of fat, and most other hoofed animals scrape snow away with their front hooves instead."
+    },
+    "why": "Hooves and stored fat both fitted; the stem now tells what the hump is made of and that a bison seldom paws, and asks what the hump is for. KEY CHANGED (same fact)."
+   },
+   {
+    "round": "p3",
+    "from": "8605a5025d",
+    "was": {
+     "question": "An American bison lives mostly on grass, and on the northern grasslands of North America snow can bury the grass for months. Most hoofed animals scrape snow away with their front hooves, but a bison seldom does. Over its shoulders stands a tall hump. Many people take it for a store of fat, like a camel's. It is really muscle, fixed to long bones that rise from the backbone, and it helps to move the bison's thick neck. How does the hump help a bison to eat in winter?",
+     "answer": "It swings the head to sweep the snow aside",
+     "choices": [
+      "It swings the head to sweep the snow aside",
+      "It gives the front legs the power to dig",
+      "It feeds the bison until the snow has gone",
+      "It lifts the head to eat from the trees"
+     ],
+     "context": "A bison swings its huge head from side to side like a snowplough and clears a patch of grass, sometimes through snow nearly a metre deep. The big muscles of its shoulders and neck do the work, and the long bones of the hump hold them up. It is still hard work, so bison keep out of the deepest snow when they can. A camel's hump really is a store of fat."
+    },
+    "why": "most hoofed kinds meet no snow"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Scraping with the hooves, as horses and reindeer do, fits just as well. Describe the animal: a huge, low-hung, shaggy head, and a hump that is not fat but muscle fixed to long bones of the back."
+  },
+  "check": {
+   "of": "2385dc17018f",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nps.gov/articles/bison-bellows-12-31-15.htm",
+    "https://watchers.news/epicenter/yellowstone-bison-clear-snow-with-heads-three-feet/",
+    "https://www.worldwildlife.org/resources/explainers/how-bison-survive-winter-in-the-great-plains/"
+   ]
+  }
+ },
+ "64cf2f3f01": {
+  "first": {
+   "question": "Each year the rivers of the central Amazon rise about 10 metres and flood the rainforest of Brazil's Mamirauá Reserve for months. Biologists followed the jaguars there with GPS collars through the floods. Where did the jaguars spend the high water?",
+   "answer": "Up in the trees of the flooded forest",
+   "choices": [
+    "Up in the trees of the flooded forest",
+    "On dry land beyond the flooded forest",
+    "On the few patches of ground left dry",
+    "In caves in rocky hills nearby"
+   ],
+   "context": "The jaguars stayed in the flooded forest for up to four months, living in the trees, where they hunted, mated and raised their young, and swimming from tree to tree; two great rivers ring the reserve, so leaving for dry land was no choice. Their home ranges stayed about as large as in the dry season, though they moved less each day."
+  },
+  "first_hash": "a4284411ce",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a4284411ce",
+    "was": {
+     "question": "Each year the rivers of the central Amazon rise about 10 metres and flood the rainforest of Brazil's Mamirauá Reserve for months. Biologists followed the jaguars there with GPS collars through the floods. Where did the jaguars spend the high water?",
+     "answer": "Up in the trees of the flooded forest",
+     "choices": [
+      "Up in the trees of the flooded forest",
+      "On dry land beyond the flooded forest",
+      "On the few patches of ground left dry",
+      "In caves in rocky hills nearby"
+     ],
+     "context": "The jaguars stayed in the flooded forest for up to four months, living in the trees, where they hunted, mated and raised their young, and swimming from tree to tree; two great rivers ring the reserve, so leaving for dry land was no choice. Their home ranges stayed about as large as in the dry season, though they moved less each day."
+    },
+    "why": "Leaving for dry land was what anyone would expect; the surprise is now told, and the question is the one he was left with, what so big a cat eats up there. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that no dry ground was left inside the reserve and that the collars showed that the cats never left it; people had thought that they moved to higher land. Or tell that they lived in the treetops and ask what they ate there."
+  },
+  "check": {
+   "of": "06017c5dbb66",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "No figures were found for the diet in the flood. The stem asks only what they could hunt without coming down, so it does not lean on any; Rabelo's team names these two as the reserve's jaguars' \"main arboreal prey\".",
+   "sources": [
+    "https://news.mongabay.com/2025/03/in-a-seasonally-flooded-amazon-forest-jaguars-take-to-the-trees/",
+    "https://ppbio.inpa.gov.br/sites/default/files/Rabelo_R_M_et_al_2019_artigo.pdf",
+    "https://cris.bgu.ac.il/en/publications/impact-of-seasonal-flooding-on-jaguar-panthera-onca-home-range-an/"
    ]
   }
  }

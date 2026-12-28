@@ -1,28 +1,4 @@
 {
- "9ed4895762": {
-  "retell": "Scientists took blood from diving seals. Nitrogen from the lungs went into the blood until 40 to 80 metres and then stopped rising, though the seals went on down.",
-  "guessed": [
-   "That water pressure squeezes the lungs as the seal goes down",
-   "That the seal is not breathing while it dives"
-  ],
-  "could_be": [
-   "The lungs were squeezed flat, so no more air reached the blood",
-   "The seal had breathed out",
-   "The nitrogen had all been used up",
-   "The blood could hold no more",
-   "The nitrogen went into its fat"
-  ],
-  "fits": {
-   "The blood could take up no more nitrogen": "could be at first, but at greater pressure blood takes more, and the level fell",
-   "The heart had stopped pumping to the lungs": "no, because a seal with a stopped heart would die",
-   "The kidneys had begun clearing the nitrogen": "no, because kidneys do not clear a gas",
-   "The lungs had collapsed under the pressure": "could be; it goes with the depth and the slow fall"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b02"
- },
  "aceeea2a39": {
   "retell": "In a cod's gills the water goes one way and the blood the other, and that gets more oxygen in than if both went the same way; why?",
   "guessed": [
@@ -106,23 +82,6 @@
   "needs": "",
   "batch": "r4_b03"
  },
- "015cac6380": {
-  "retell": "Fish blinded for a test could still school with sighted fish without touching; blinded fish with cut lateral lines could not. The line has pores with hair cells that bend. What were they sensing?",
-  "guessed": [],
-  "could_be": [
-   "Movements of the water made by the fish beside them"
-  ],
-  "fits": {
-   "The scent given off by their neighbours": "no, because cutting the hair cells in the side is what stopped them",
-   "The warmth of their neighbours' bodies": "no, because hairs that bend do not feel warmth",
-   "The touch of their neighbours' bodies": "no, because the fish keep far enough apart not to touch",
-   "The water pushed aside by their neighbours": "yes, moving water would bend the hairs"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b05"
- },
  "03be4e2c41": {
   "retell": "Sharks crossing to Hawaii hunt less; in glides they sank faster as the trip went on; warm water was not the cause.",
   "guessed": [
@@ -141,5 +100,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b04"
+ },
+ "015cac6380": {
+  "retell": "Fish blinded for a test could still school with sighted fish without touching; blinded fish with cut lateral lines could not. The line has pores with hair cells that bend. What were they sensing?",
+  "guessed": [],
+  "could_be": [
+   "Movements of the water made by the fish beside them"
+  ],
+  "fits": {
+   "The scent given off by their neighbors": "no, because cutting the hair cells in the side is what stopped them",
+   "The warmth of their neighbors' bodies": "no, because hairs that bend do not feel warmth",
+   "The touch of their neighbors' bodies": "no, because the fish keep far enough apart not to touch",
+   "The water pushed aside by their neighbors": "yes, moving water would bend the hairs"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "fa23474695": {
+  "retell": "Scientists took blood from diving seals. Nitrogen from the lungs went into the blood until 40 to 80 metres and then stopped rising, though the seals went on down.",
+  "guessed": [
+   "That water pressure squeezes the lungs as the seal goes down",
+   "That the seal is not breathing while it dives"
+  ],
+  "could_be": [
+   "The lungs were squeezed flat, so no more air reached the blood",
+   "The seal had breathed out",
+   "The nitrogen had all been used up",
+   "The blood could hold no more",
+   "The nitrogen went into its fat"
+  ],
+  "fits": {
+   "The blood could take up no more nitrogen": "could be at first, but at greater pressure blood takes more, and the level fell",
+   "The heart had stopped pumping to the lungs": "no, because a seal with a stopped heart would die",
+   "The kidneys had begun clearing the nitrogen": "no, because kidneys do not clear a gas",
+   "The lungs had collapsed under the pressure": "could be; it goes with the depth and the slow fall"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
  }
 }

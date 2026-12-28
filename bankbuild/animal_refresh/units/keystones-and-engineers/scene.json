@@ -19,51 +19,6 @@
   "needs": "",
   "batch": "r2_b01"
  },
- "a8854b52ea": {
-  "retell": "Cameras at tortoise burrows in Georgia showed that all sorts of animals came more to burrows with a tortoise than to abandoned ones, used the sand fan more than the tunnel, and the commonest was a ground-feeding sparrow. What did the lived-in burrow offer?",
-  "guessed": [
-   "that a tortoise keeps the sand open and dug up",
-   "that the visitors came for food and not for shelter or a dust bath"
-  ],
-  "could_be": [
-   "fresh, bare, turned-over sand where food is easy to find",
-   "insects drawn by the tortoise and its droppings",
-   "a warning of danger from the tortoise",
-   "a tunnel kept open",
-   "a place for a dust bath"
-  ],
-  "fits": {
-   "Plenty of insects, drawn there by its dung": "could be: food on the open sand at the mouth for ground feeders",
-   "Cool air to rest in, deep down in the tunnel": "no, they used the sand at the mouth more, and an empty burrow has cool air too",
-   "Scraps of meat, left over from its meals": "no, the tortoise eats plants",
-   "A store of nuts, kept at the tunnel's end": "no, they stayed at the mouth, and tortoises store nothing"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b01"
- },
- "bdd5d46e43": {
-  "retell": "Big woodpeckers dig a new nest hole each year in Alberta, and many animals use the old ones; large hollows are rare there and the flicker's holes are half the size. Which of four birds would suffer most without them?",
-  "guessed": [
-   "that the answer is a bigger bird that nests in holes but cannot dig its own"
-  ],
-  "could_be": [
-   "a small owl",
-   "a duck that nests in tree holes",
-   "a kestrel"
-  ],
-  "fits": {
-   "The tree swallow, a small bird that nests in holes": "no, a small bird can use the flicker's holes",
-   "The flicker, a woodpecker that digs its own holes": "no, it digs its own",
-   "The goldeneye, a big duck that nests in holes": "could be: it is too big for a flicker's hole and cannot dig",
-   "The raven, a big bird that builds a nest of sticks": "no, it needs no hole"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b01"
- },
  "d0cfc28452": {
   "retell": "In the Okavango swamp plants stop the flow except in channels; some channels choke. Hippos walk the same trails every night and keep them clear. What becomes of trails near a channel that chokes up?",
   "guessed": [],
@@ -121,24 +76,6 @@
   "needs": "",
   "batch": "r4_b05"
  },
- "ae5a5ab1dd": {
-  "retell": "Desert elephants dig wells in dry riverbed sand even near open water. The wells held far fewer dung bacteria than open water. How does digging give cleaner water?",
-  "guessed": [],
-  "could_be": [
-   "The water seeps through sand, which strains out the bacteria",
-   "Fresh wells have not been fouled yet"
-  ],
-  "fits": {
-   "The desert sun bakes the well clean for weeks": "no, because the wells were freshly dug",
-   "Sand strains the water as it seeps into the well": "yes, dung germs stay behind in the sand",
-   "Fresh rain fills the hole they make in the sand": "no, because the water comes up from the bed in a dry land",
-   "They keep every other animal away from the water": "no, because springbok, jackals and baboons drink there"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b06"
- },
  "1f42c8396a": {
   "retell": "Drowned wildebeest leave bones in the river for years, things in a river grow slippery, and months later fish still get food from the bones; what are they eating?",
   "guessed": [
@@ -177,5 +114,68 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b03"
+ },
+ "15e0b51369": {
+  "retell": "Desert elephants dig wells in dry riverbed sand even near open water. The wells held far fewer dung bacteria than open water. How does digging give cleaner water?",
+  "guessed": [],
+  "could_be": [
+   "The water seeps through sand, which strains out the bacteria",
+   "Fresh wells have not been fouled yet"
+  ],
+  "fits": {
+   "The desert sun bakes the well clean for weeks": "no, because the wells were freshly dug",
+   "Sand strains the water as it seeps into the well": "yes, dung germs stay behind in the sand",
+   "Fresh rain fills the hole they make in the sand": "no, because the water comes up from the bed in a dry land",
+   "They keep every other animal away from the water": "no, because springbok, jackals and baboons drink there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
+ },
+ "a8854b52ea": {
+  "retell": "Cameras at tortoise burrows in Georgia showed that all sorts of animals came more to burrows with a tortoise than to abandoned ones, used the sand fan more than the tunnel, and the commonest was a ground-feeding sparrow. What did the lived-in burrow offer?",
+  "guessed": [
+   "that a tortoise keeps the sand open and dug up",
+   "that the visitors came for food and not for shelter or a dust bath"
+  ],
+  "could_be": [
+   "fresh, bare, turned-over sand where food is easy to find",
+   "insects drawn by the tortoise and its droppings",
+   "a warning of danger from the tortoise",
+   "a tunnel kept open",
+   "a place for a dust bath"
+  ],
+  "fits": {
+   "Plenty of insects, drawn there by its dung": "could be: food on the open sand at the mouth for ground feeders",
+   "Cool air to rest in, deep down in the tunnel": "no, they used the sand at the mouth more, and an empty burrow has cool air too",
+   "Scraps of meat, left over from its meals": "no, the tortoise eats plants",
+   "A store of nuts, kept at the tunnel's end": "no, they stayed at the mouth, and tortoises store nothing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b01"
+ },
+ "715bc0b24b": {
+  "retell": "Big woodpeckers dig a new nest hole each year in Alberta, and many animals use the old ones; large hollows are rare there and the flicker's holes are half the size. Which of four birds would suffer most without them?",
+  "guessed": [
+   "that the answer is a bigger bird that nests in holes but cannot dig its own"
+  ],
+  "could_be": [
+   "a small owl",
+   "a duck that nests in tree holes",
+   "a kestrel"
+  ],
+  "fits": {
+   "The tree swallow, a small bird that nests in holes": "no, a small bird can use the flicker's holes",
+   "The flicker, a woodpecker that digs its own holes": "no, it digs its own",
+   "The goldeneye, a big duck that nests in holes": "could be: it is too big for a flicker's hole and cannot dig",
+   "The raven, a big bird that builds a nest of sticks": "no, it needs no hole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b01"
  }
 }

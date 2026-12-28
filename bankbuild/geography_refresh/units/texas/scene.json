@@ -75,5 +75,40 @@
   "verdict": "thin",
   "needs": "Pupils outside Texas have never seen this map, and the Great Plains are known as dry too. Say that the dry region lies in the far west of the state, round El Paso and Big Bend, where desert lies between high ranges.",
   "batch": "s2_b02"
+ },
+ "23a4a33b40": {
+  "retell": "A Texas city in the far west is nearer San Diego than Beaumont, keeps Mountain Time and has a lighted star on the Franklin Mountains. Which?",
+  "guessed": [],
+  "could_be": [
+   "El Paso"
+  ],
+  "fits": {
+   "Amarillo": "no, because it is in the north and on Central Time",
+   "El Paso": "could be: the far western tip, on Mountain Time",
+   "Midland": "no, because it is on Central Time",
+   "Lubbock": "no, because it is on Central Time"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
+ },
+ "a63b4282bb": {
+  "retell": "Hikers climb to a steel pyramid on the highest point of Texas, in the far west. Which peak?",
+  "guessed": [],
+  "could_be": [
+   "Guadalupe Peak",
+   "Emory Peak, in the Big Bend"
+  ],
+  "fits": {
+   "Guadalupe Peak": "could be: the highest in Texas",
+   "Mount Livermore": "no, because it is lower",
+   "El Capitan": "no, because it is the lower cliff beside it",
+   "Emory Peak": "no, because it is lower, in the Big Bend"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
  }
 }

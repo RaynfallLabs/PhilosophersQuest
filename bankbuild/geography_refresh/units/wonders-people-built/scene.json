@@ -1,0 +1,77 @@
+{
+ "c7e5b1294c": {
+  "retell": "The old stone city of Machu Picchu stands high on a ridge in the Andes. I am asked which country it is in.",
+  "guessed": [
+   "That the Incas built it; not said"
+  ],
+  "could_be": [
+   "Peru"
+  ],
+  "fits": {
+   "Ecuador": "no, because Machu Picchu is not there",
+   "Bolivia": "no, because Machu Picchu is not there, though the Andes are",
+   "Chile": "no, because Machu Picchu is not there, though the Andes are",
+   "Peru": "could be, and it is the famous sight of Peru"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "23b4fd5c55": {
+  "retell": "An opera house with roofs like sails stands on a harbor across from a steel arch bridge. Which city?",
+  "guessed": [],
+  "could_be": [
+   "Sydney"
+  ],
+  "fits": {
+   "Brisbane": "no, because it has no such opera house",
+   "Canberra": "no, because it is inland",
+   "Sydney": "could be: the Opera House and the Harbour Bridge",
+   "Melbourne": "no, because the sails are not there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "c84baab568": {
+  "retell": "The ruins of Chichén Itzá, with a stepped pyramid, stand on the Yucatán Peninsula. Which country?",
+  "guessed": [
+   "Where the Yucatán is; that is what is tested"
+  ],
+  "could_be": [
+   "Mexico",
+   "Guatemala or Belize, which also touch the peninsula"
+  ],
+  "fits": {
+   "Honduras": "no, because it is not on the Yucatán",
+   "Belize": "no, though it touches the peninsula, because Chichén Itzá is Mexico's",
+   "Guatemala": "no, because its great ruin is Tikal",
+   "Mexico": "could be: most of the Yucatán and Chichén Itzá"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
+ },
+ "820f416b0d": {
+  "retell": "A wall with watchtowers winds over mountains and deserts for some 21,000 km. Which wall?",
+  "guessed": [
+   "That it is in China; the country is not given"
+  ],
+  "could_be": [
+   "The Great Wall of China"
+  ],
+  "fits": {
+   "the Great Wall of China": "could be: the only one that long",
+   "the Walls of Constantinople": "no, because they ringed one city",
+   "the Berlin Wall": "no, because it was in one city",
+   "Hadrian's Wall": "no, because it is about 117 km long with no deserts"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
+ }
+}

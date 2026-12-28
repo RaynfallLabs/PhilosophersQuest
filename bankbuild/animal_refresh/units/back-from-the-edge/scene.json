@@ -1,25 +1,4 @@
 {
- "3b3bfc745b": {
-  "retell": "Stick insects thought wiped out on Lord Howe Island turned up on a nearby rock but look a bit different from museum ones; a team compared DNA, found under one percent difference, and I am asked what showed that this is too little for two species.",
-  "guessed": [
-   "that there is some yardstick to hold the one percent against, such as the gap between other stick insect species"
-  ],
-  "could_be": [
-   "stick insects known to be separate species differ by much more",
-   "the two museum ones differed from each other as much",
-   "the two kinds could still breed together"
-  ],
-  "fits": {
-   "The rock is near enough for insects to cross": "no, that says how they got there, not how big a DNA difference counts",
-   "The museum insects differed as much from each other": "could be: both came from Lord Howe and were one species, so it gives the yardstick",
-   "The museum insects had been without wings as well": "no, that is about looks and not about the size of the DNA gap",
-   "All stick insects have almost exactly the same DNA": "no, if so the DNA could not have told species apart at all"
-  },
-  "left_asking": "none: both museum insects came from Lord Howe, so they give the yardstick",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b01"
- },
  "7578f60727": {
   "retell": "Humpbacks off Brazil fell to 450 and are back to 24,900; a team worked out the number in 1830 although nobody counted then. They know the number and growth rate now. What else do they need?",
   "guessed": [
@@ -78,25 +57,6 @@
   "needs": "",
   "batch": "r6_b01"
  },
- "a11abba6a3": {
-  "retell": "Whooping cranes raised by sandhill foster parents grew old enough to nest but raised no chicks; crane chicks take the birds that raise them for their own kind.",
-  "guessed": [
-   "nothing"
-  ],
-  "could_be": [
-   "they took sandhills for their own kind and did not pair with other whoopers"
-  ],
-  "fits": {
-   "They were all still too young to lay eggs": "no, some grew past the nesting age",
-   "They kept losing their way back north": "no, they learned to migrate with the sandhills",
-   "They never chose one another as mates": "yes, they took sandhills for their own kind",
-   "They had been fed too little to grow up": "no, the chicks were fed and grew up"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r6_b01"
- },
  "8f98e86190": {
   "retell": "Nearly extinct condors lay one egg every other year; a wild pair lost theirs over a cliff and laid again in forty days; zoos can hatch such eggs.",
   "guessed": [],
@@ -132,5 +92,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r8_b01"
+ },
+ "14483ea098": {
+  "retell": "Whooping cranes raised by sandhill foster parents grew old enough to nest but raised no chicks; crane chicks take the birds that raise them for their own kind.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "they took sandhills for their own kind and did not pair with other whoopers"
+  ],
+  "fits": {
+   "They were all still too young to lay eggs": "no, some grew past the nesting age",
+   "They kept losing their way back north": "no, they learned to migrate with the sandhills",
+   "They never chose one another as mates": "yes, they took sandhills for their own kind",
+   "They had been fed too little to grow up": "no, the chicks were fed and grew up"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
+ },
+ "d42ed2f143": {
+  "retell": "Stick insects thought wiped out on Lord Howe Island turned up on a nearby rock but look a bit different from museum ones; a team compared DNA, found under one percent difference, and I am asked what showed that this is too little for two species.",
+  "guessed": [
+   "that there is some yardstick to hold the one percent against, such as the gap between other stick insect species"
+  ],
+  "could_be": [
+   "stick insects known to be separate species differ by much more",
+   "the two museum ones differed from each other as much",
+   "the two kinds could still breed together"
+  ],
+  "fits": {
+   "The rock is near enough for insects to cross": "no, that says how they got there, not how big a DNA difference counts",
+   "The museum insects differed as much from each other": "could be: both came from Lord Howe and were one species, so it gives the yardstick",
+   "The museum insects had been without wings as well": "no, that is about looks and not about the size of the DNA gap",
+   "All stick insects have almost exactly the same DNA": "no, if so the DNA could not have told species apart at all"
+  },
+  "left_asking": "none: both museum insects came from Lord Howe, so they give the yardstick",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b01"
  }
 }

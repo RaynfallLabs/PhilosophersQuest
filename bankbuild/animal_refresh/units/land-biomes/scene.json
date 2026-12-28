@@ -41,23 +41,6 @@
   "needs": "",
   "batch": "r4_b01"
  },
- "a6cb6cf330": {
-  "retell": "Bison eat grass that lies under snow for months; they do not scrape with hooves; the hump is muscle on tall bones that moves the neck. How does the hump help it feed?",
-  "guessed": [],
-  "could_be": [
-   "it powers the head as it swings and sweeps the snow aside"
-  ],
-  "fits": {
-   "It feeds the bison until the snow has gone": "no, because the stem says it is not a store of fat",
-   "It gives the front legs the power to dig": "no, because scraping with the hooves is not its way",
-   "It lifts the head to eat from the trees": "no, because it lives mostly on grass",
-   "It swings the head to sweep the snow aside": "could be, and it fits: the hump moves the neck"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b03"
- },
  "b1f37528c8": {
   "retell": "A slow desert lizard sniffs with its tongue, digs up hidden food, comes out in spring and needs three or four big meals a year. Where do most meals come from?",
   "guessed": [],
@@ -114,40 +97,6 @@
   "needs": "",
   "batch": "r4_b05"
  },
- "59e79eedf2": {
-  "retell": "Moose eat twigs in winter, dive for water plants in summer that are rich in something land plants lack, and lick roads where trucks have been out to melt ice. What do they want?",
-  "guessed": [],
-  "could_be": [
-   "Salt (sodium)"
-  ],
-  "fits": {
-   "Fat, which is found in nuts and seeds": "no, because no fat is spread on roads",
-   "Potassium, which is found in bananas": "no, because roads are melted with salt, not bananas' mineral",
-   "Sugar, which is found in ripe fruit": "no, because no sugar is spread on roads",
-   "Sodium, which is found in table salt": "yes, salt melts road ice"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b06"
- },
- "90a9e4edd8": {
-  "retell": "The Amazon floods a forest for four months; ground animals leave, but jaguars stay and live in the trees. What could they hunt without coming down?",
-  "guessed": [],
-  "could_be": [
-   "Tree animals such as sloths and monkeys"
-  ],
-  "fits": {
-   "Tapirs and wild pigs": "no, because they live on the ground",
-   "Capybaras and turtles": "no, because they live on the ground and in water",
-   "Armadillos and wild deer": "no, because they live on the ground",
-   "Sloths and howler monkeys": "yes, they live in the trees"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b06"
- },
  "72da0b68c5": {
   "retell": "Wolverine mothers den by tunnels not in earth, from late winter to mid-May; 562 dens compared.",
   "guessed": [],
@@ -164,5 +113,56 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b04"
+ },
+ "dd528fb275": {
+  "retell": "Moose eat twigs in winter, dive for water plants in summer that are rich in something land plants lack, and lick roads where trucks have been out to melt ice. What do they want?",
+  "guessed": [],
+  "could_be": [
+   "Salt (sodium)"
+  ],
+  "fits": {
+   "Fat, which is found in nuts and seeds": "no, because no fat is spread on roads",
+   "Potassium, which is found in bananas": "no, because roads are melted with salt, not bananas' mineral",
+   "Sugar, which is found in ripe fruit": "no, because no sugar is spread on roads",
+   "Sodium, which is found in table salt": "yes, salt melts road ice"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
+ },
+ "a6cb6cf330": {
+  "retell": "Bison eat grass that lies under snow for months; they do not scrape with hooves; the hump is muscle on tall bones that moves the neck. How does the hump help it feed?",
+  "guessed": [],
+  "could_be": [
+   "it powers the head as it swings and sweeps the snow aside"
+  ],
+  "fits": {
+   "It feeds the bison until the snow has gone": "no, because the stem says it is not a store of fat",
+   "It gives the front legs the power to dig": "no, because scraping with the hooves is not its way",
+   "It lifts the head to eat from the trees": "no, because it lives mostly on grass",
+   "It swings the head to sweep the snow aside": "could be, and it fits: the hump moves the neck"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
+ },
+ "64cf2f3f01": {
+  "retell": "The Amazon floods a forest for four months; ground animals leave, but jaguars stay and live in the trees. What could they hunt without coming down?",
+  "guessed": [],
+  "could_be": [
+   "Tree animals such as sloths and monkeys"
+  ],
+  "fits": {
+   "Tapirs and wild pigs": "no, because they live on the ground",
+   "Capybaras and turtles": "no, because they live on the ground and in water",
+   "Armadillos and wild deer": "no, because they live on the ground",
+   "Sloths and howler monkeys": "yes, they live in the trees"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
  }
 }

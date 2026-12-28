@@ -24,28 +24,6 @@
   "needs": "",
   "batch": "s1_b10"
  },
- "7c3d581d0a": {
-  "retell": "A ladybug opens its red spotted back, takes out clear wings from below and flies; I must say what the red parts are.",
-  "guessed": [
-   "Nothing"
-  ],
-  "could_be": [
-   "Its front wings, turned into hard covers",
-   "A shell like a turtle's",
-   "Its skin",
-   "Flaps that grew from its back"
-  ],
-  "fits": {
-   "Its hard front wings": "yes: a beetle's covers are its first pair of wings, taught with the insects",
-   "Its hard rear wings": "no, because the covers lie over the flying wings and hinge in front of them; the thing being tested",
-   "Two plates of its thorax": "no, because plates of the body do not lift like doors; the thing being tested",
-   "Two flaps of its abdomen": "no, because an insect's wings never grow from the abdomen"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b12"
- },
  "206cbc9aab": {
   "retell": "A dragonfly and a damselfly rest on a reed; both have four clear wings; how does the dragonfly hold its own?",
   "guessed": [
@@ -91,26 +69,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b17"
- },
- "a6f175be32": {
-  "retell": "A girl holds a white butterfly and lets it go, and her fingers have a pale powder on them, and I am asked what it is.",
-  "guessed": [],
-  "could_be": [
-   "Tiny scales off its wings",
-   "Pollen",
-   "Dust",
-   "Dried skin"
-  ],
-  "fits": {
-   "Tiny scales shed from its wings": "could be; the taught fact about butterfly wings",
-   "Pollen from the flowers it visited": "no, because pollen is mostly yellow and sits on legs and face; a fair wrong idea",
-   "Eggs it was just about to lay": "no, because eggs are laid on leaves, not dusted on fingers",
-   "Sugar from the nectar it drank": "no, because nectar is wet and swallowed"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b18"
  },
  "3eb93bb021": {
   "retell": "Termites are not ants: they hatch as tiny copies; their closest kin include a log-dwelling wood-eater and others that are flat, quick, brown and hide in cracks; who are they?",
@@ -181,5 +139,47 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b04"
+ },
+ "7c3d581d0a": {
+  "retell": "A ladybug opens its red spotted back, takes out clear wings from below and flies; I must say what the red parts are.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Its front wings, turned into hard covers",
+   "A shell like a turtle's",
+   "Its skin",
+   "Flaps that grew from its back"
+  ],
+  "fits": {
+   "Its hard front wings": "yes: a beetle's covers are its first pair of wings, taught with the insects",
+   "Its hard rear wings": "no, because the covers lie over the flying wings and hinge in front of them; the thing being tested",
+   "Two plates of its thorax": "no, because plates of the body do not lift like doors; the thing being tested",
+   "Two flaps of its abdomen": "no, because an insect's wings never grow from the abdomen"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b12"
+ },
+ "a6f175be32": {
+  "retell": "A girl holds a white butterfly and lets it go, and her fingers have a pale powder on them, and I am asked what it is.",
+  "guessed": [],
+  "could_be": [
+   "Tiny scales off its wings",
+   "Pollen",
+   "Dust",
+   "Dried skin"
+  ],
+  "fits": {
+   "Tiny scales shed from its wings": "could be; the taught fact about butterfly wings",
+   "Pollen from the flowers it visited": "no, because pollen is mostly yellow and sits on legs and face; a fair wrong idea",
+   "Eggs it was just about to lay": "no, because eggs are laid on leaves, not dusted on fingers",
+   "Sugar from the nectar it drank": "no, because nectar is wet and swallowed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b18"
  }
 }

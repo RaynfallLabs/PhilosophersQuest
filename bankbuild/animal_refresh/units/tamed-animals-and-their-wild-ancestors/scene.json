@@ -1,27 +1,4 @@
 {
- "8b29ae75ef": {
-  "retell": "Darwin bred chickens and decided they all came from one wild Asian bird, a shy one; I name it.",
-  "guessed": [
-   "Nothing much: the wild ancestor of the chicken is the thing tested"
-  ],
-  "could_be": [
-   "red junglefowl",
-   "pheasant",
-   "peafowl",
-   "partridge",
-   "grey junglefowl"
-  ],
-  "fits": {
-   "The Japanese quail": "no, because it is a tiny bird unlike a hen",
-   "The common pheasant": "could be, unless I know the chicken's ancestor, which is the knowledge tested",
-   "The Indian peafowl": "no, because it is a peacock and lives near people",
-   "The red junglefowl": "could be: the known ancestor of the chicken"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b01"
- },
  "e0ae1a6552": {
   "retell": "DNA of nearly a thousand house and wild cats showed wild cats in family lines by region, and all house cats in one of these lines; which wild cat is it?",
   "guessed": [
@@ -45,28 +22,6 @@
   "needs": "",
   "batch": "s1_b15"
  },
- "0fdaf95923": {
-  "retell": "A wool sheep runs off and is not shorn for six years. I am asked what his coat was like when he was found.",
-  "guessed": [
-   "That a merino's wool never stops growing and is not shed; not said, but known of wool sheep."
-  ],
-  "could_be": [
-   "It had grown into a huge, heavy mass of wool",
-   "It had fallen out or rubbed off",
-   "It had turned to short, wild hair",
-   "It had matted into felt"
-  ],
-  "fits": {
-   "It had worn away to a short coat of hair": "no, because a wool sheep does not turn into a hairy one",
-   "It had grown into one vast, heavy fleece": "could be, and is; everyone knows that wool sheep must be shorn each year",
-   "It had moulted each spring, as wild sheep's do": "no, because farm sheep have to be shorn, though the stem might have said that they do not moult",
-   "It had stopped growing at a set length, like fur": "no, because farm sheep have to be shorn again and again"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b20"
- },
  "ed062d4bff": {
   "retell": "Belyaev bred silver foxes only for tameness; they began to act like dogs, and after about ten generations some pups looked more like dogs too. What was new?",
   "guessed": [
@@ -88,27 +43,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b02"
- },
- "04b646803a": {
-  "retell": "On a silk farm a male moth smells a female and fans his wings but walks to her, though his wild kin would fly. Why?",
-  "guessed": [
-   "that breeding for silk could cost the moth its flight"
-  ],
-  "could_be": [
-   "after thousands of years of breeding it can no longer fly",
-   "she is only at the end of the tray, so there is no need",
-   "his wings have been clipped"
-  ],
-  "fits": {
-   "His wings have not finished growing": "no, because he is a grown male",
-   "His kind has lost the power to fly": "could be, and it fits: 5,000 years of breeding, while the wild kin flies",
-   "He could not smell her while flying": "no, because the wild male smells her and flies",
-   "He is saving his strength to spin silk": "no, because the caterpillars spin the silk"
-  },
-  "left_asking": "how did breeding for silk cost the moth its flight? The 5,000 years of breeding in the first line answer it well enough",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b03"
  },
  "54185e41b4": {
   "retell": "Llamas and alpacas are tame; guanaco (big) and vicuna (small, fine wool) are wild. People thought both tame kinds came from the guanaco; DNA said right for only one. Which came from which?",
@@ -145,5 +79,71 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b02"
+ },
+ "8b29ae75ef": {
+  "retell": "Darwin bred chickens and decided they all came from one wild Asian bird, a shy one; I name it.",
+  "guessed": [
+   "Nothing much: the wild ancestor of the chicken is the thing tested"
+  ],
+  "could_be": [
+   "red junglefowl",
+   "pheasant",
+   "peafowl",
+   "partridge",
+   "grey junglefowl"
+  ],
+  "fits": {
+   "The Japanese quail": "no, because it is a tiny bird unlike a hen",
+   "The common pheasant": "could be, unless I know the chicken's ancestor, which is the knowledge tested",
+   "The Indian peafowl": "no, because it is a peacock and lives near people",
+   "The red junglefowl": "could be: the known ancestor of the chicken"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b01"
+ },
+ "04b646803a": {
+  "retell": "On a silk farm a male moth smells a female and fans his wings but walks to her, though his wild kin would fly. Why?",
+  "guessed": [
+   "that breeding for silk could cost the moth its flight"
+  ],
+  "could_be": [
+   "after thousands of years of breeding it can no longer fly",
+   "she is only at the end of the tray, so there is no need",
+   "his wings have been clipped"
+  ],
+  "fits": {
+   "His wings have not finished growing": "no, because he is a grown male",
+   "His kind has lost the power to fly": "could be, and it fits: 5,000 years of breeding, while the wild kin flies",
+   "He could not smell her while flying": "no, because the wild male smells her and flies",
+   "He is saving his strength to spin silk": "no, because the caterpillars spin the silk"
+  },
+  "left_asking": "how did breeding for silk cost the moth its flight? The 5,000 years of breeding in the first line answer it well enough",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
+ },
+ "0fdaf95923": {
+  "retell": "A wool sheep runs off and is not shorn for six years. I am asked what his coat was like when he was found.",
+  "guessed": [
+   "That a merino's wool never stops growing and is not shed; not said, but known of wool sheep."
+  ],
+  "could_be": [
+   "It had grown into a huge, heavy mass of wool",
+   "It had fallen out or rubbed off",
+   "It had turned to short, wild hair",
+   "It had matted into felt"
+  ],
+  "fits": {
+   "It had worn away to a short coat of hair": "no, because a wool sheep does not turn into a hairy one",
+   "It had grown into one vast, heavy fleece": "could be, and is; everyone knows that wool sheep must be shorn each year",
+   "It had molted each spring, as wild sheep's do": "no, because farm sheep have to be shorn, though the stem might have said that they do not moult",
+   "It had stopped growing at a set length, like fur": "no, because farm sheep have to be shorn again and again"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b20"
  }
 }

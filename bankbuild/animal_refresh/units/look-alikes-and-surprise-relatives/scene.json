@@ -1,28 +1,4 @@
 {
- "5e85f23eda": {
-  "retell": "Okada's team traces jumping genes, which paste themselves into DNA. Sharing one at the same spot means a shared ancestor. In 1999 they report four that only the hippo and one other group have. Which group?",
-  "guessed": [
-   "Nothing about the method, it is explained",
-   "What people had thought the hippo's kin were (pigs)"
-  ],
-  "could_be": [
-   "whales and dolphins",
-   "pigs",
-   "elephants",
-   "rhinos",
-   "horses"
-  ],
-  "fits": {
-   "Camels and llamas": "could be by the stem; knowing is fair",
-   "Cattle and deer": "could be by the stem; knowing is fair",
-   "Whales and dolphins": "could be: taught as the hippo's nearest living kin",
-   "Pigs and peccaries": "could be by the look of a hippo; that is the old idea being tested"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b13"
- },
  "d1b66d8547": {
   "retell": "An egret wades in a river with many reptiles; DNA and bones show one group of reptiles is nearest to birds, and I am asked which of four reptiles that is.",
   "guessed": [],
@@ -42,24 +18,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b17"
- },
- "7513259a73": {
-  "retell": "A hyena looks and hunts like a wolf, but carnivores split into a cat-and-mongoose branch and a dog, bear and weasel branch, and DNA puts it with cats; which listed animal is its nearest kin?",
-  "guessed": [],
-  "could_be": [
-   "a mongoose or meerkat",
-   "a cat such as a lion"
-  ],
-  "fits": {
-   "The brown bear": "no, because bears are on the dog branch",
-   "The meerkat": "could be: a meerkat is a mongoose, on the cat branch",
-   "The grey wolf": "no, because it is a dog",
-   "The honey badger": "no, because it is of the weasel family"
-  },
-  "left_asking": "none; a meerkat is a mongoose, and the other three are plainly dog, bear or weasel kin",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r2_b01"
  },
  "c49c60d732": {
   "retell": "The red panda looks and eats like the giant panda, but is not a bear; DNA put it beside the group with raccoons and weasels, and I must pick its nearest relative from a list.",
@@ -174,5 +132,47 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b03"
+ },
+ "da790e3fc5": {
+  "retell": "Okada's team traces jumping genes, which paste themselves into DNA. Sharing one at the same spot means a shared ancestor. In 1999 they report four that only the hippo and one other group have. Which group?",
+  "guessed": [
+   "Nothing about the method, it is explained",
+   "What people had thought the hippo's kin were (pigs)"
+  ],
+  "could_be": [
+   "whales and dolphins",
+   "pigs",
+   "elephants",
+   "rhinos",
+   "horses"
+  ],
+  "fits": {
+   "Camels and llamas": "could be by the stem; knowing is fair",
+   "Cattle and deer": "could be by the stem; knowing is fair",
+   "Whales and dolphins": "could be: taught as the hippo's nearest living kin",
+   "Pigs and peccaries": "could be by the look of a hippo; that is the old idea being tested"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b13"
+ },
+ "5fa1a9215e": {
+  "retell": "A hyena looks and hunts like a wolf, but carnivores split into a cat-and-mongoose branch and a dog, bear and weasel branch, and DNA puts it with cats; which listed animal is its nearest kin?",
+  "guessed": [],
+  "could_be": [
+   "a mongoose or meerkat",
+   "a cat such as a lion"
+  ],
+  "fits": {
+   "The brown bear": "no, because bears are on the dog branch",
+   "The meerkat": "could be: a meerkat is a mongoose, on the cat branch",
+   "The gray wolf": "no, because it is a dog",
+   "The honey badger": "no, because it is of the weasel family"
+  },
+  "left_asking": "none; a meerkat is a mongoose, and the other three are plainly dog, bear or weasel kin",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
  }
 }

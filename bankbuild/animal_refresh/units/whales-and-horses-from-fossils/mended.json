@@ -1,50 +1,4 @@
 {
- "91f7482a82": {
-  "first": {
-   "question": "Ambulocetus, the 'walking whale', hunted along the shores and river mouths of what is now Pakistan about 48 million years ago. It was about 3 metres long and still had four legs. From the build of its skeleton, how did it most likely swim?",
-   "answer": "By kicking with its hind feet, like an otter",
-   "choices": [
-    "By kicking with its hind feet, like an otter",
-    "By beating a tail fluke, like a dolphin",
-    "By paddling with all four legs, like a dog",
-    "By rowing with its front legs, like a sea lion"
-   ],
-   "context": "Its front legs stayed tucked in while its hind feet kicked by turns, with its body and tail bending to help, much as a river otter swims. It probably had no tail fluke yet; flukes came later in the whale story. Hans Thewissen, who described it, pictured it lurking in the shallows to ambush prey, as a crocodile does."
-  },
-  "first_hash": "84ada40384",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "84ada40384",
-    "was": {
-     "question": "Ambulocetus, the 'walking whale', hunted along the shores and river mouths of what is now Pakistan about 48 million years ago. It was about 3 metres long and still had four legs. From the build of its skeleton, how did it most likely swim?",
-     "answer": "By kicking with its hind feet, like an otter",
-     "choices": [
-      "By kicking with its hind feet, like an otter",
-      "By beating a tail fluke, like a dolphin",
-      "By paddling with all four legs, like a dog",
-      "By rowing with its front legs, like a sea lion"
-     ],
-     "context": "Its front legs stayed tucked in while its hind feet kicked by turns, with its body and tail bending to help, much as a river otter swims. It probably had no tail fluke yet; flukes came later in the whale story. Hans Thewissen, who described it, pictured it lurking in the shallows to ambush prey, as a crocodile does."
-    },
-    "why": "The stem asked it \"from the build of its skeleton\" and never told the build, and one study argues for a dog paddle, which was a wrong choice; how it swam is now told, hedged, and the stem asks what in the skeleton shows it (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem says 'from the build of its skeleton' and then does not tell the build. Say: 'Its front legs were short; its hind feet were enormous, with long, spread toes; its back was supple, and its tail was long and thin, with no sign of a fluke.' As told, a dog's paddle fits a four-legged beast best."
-  },
-  "check": {
-   "of": "5ff9d78b6aae",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Ambulocetus",
-    "https://www.nyit.edu/?p=4479"
-   ]
-  }
- },
  "be90e65010": {
   "first": {
    "question": "Richard Harlan named Basilosaurus, the 'king lizard', in 1834 from huge fossil bones found in Louisiana, taking it for a giant sea reptile. He brought its bones, with pieces of jaw and teeth, to Britain, where Richard Owen studied them and declared it a mammal. What did Owen see in its teeth?",
@@ -88,52 +42,6 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Basilosaurus",
     "https://www.lindahall.org/about/news/scientist-of-the-day/richard-harlan"
-   ]
-  }
- },
- "d70a2c1a2f": {
-  "first": {
-   "question": "Wadi Al-Hitan, a valley in Egypt's Western Desert, lay under the sea almost 40 million years ago. Dorudon, an animal that grew to about 5 metres, is common in its rocks, and several skulls of its young carry deep bite marks. Manja Voss's team found bones of two young Dorudon inside another skeleton, where its stomach had been. Which animal had eaten them?",
-   "answer": "Basilosaurus, a far larger whale",
-   "choices": [
-    "Basilosaurus, a far larger whale",
-    "A giant shark of the same sea",
-    "A giant crocodile of the shore",
-    "A mosasaur, a great sea lizard"
-   ],
-   "context": "The Basilosaurus had bitten the young Dorudon, each 1.5 to 2 metres long, into pieces, and the bite marks on the skulls match its teeth. Its stomach held big fish too, and the find was the first direct proof that Basilosaurus isis ate other whales. Dorudon was a whale as well, and hundreds of whale skeletons lie in the valley, called the Valley of the Whales; mosasaurs had died out with the dinosaurs long before."
-  },
-  "first_hash": "ed6545106e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ed6545106e",
-    "was": {
-     "question": "Wadi Al-Hitan, a valley in Egypt's Western Desert, lay under the sea almost 40 million years ago. Dorudon, an animal that grew to about 5 metres, is common in its rocks, and several skulls of its young carry deep bite marks. Manja Voss's team found bones of two young Dorudon inside another skeleton, where its stomach had been. Which animal had eaten them?",
-     "answer": "Basilosaurus, a far larger whale",
-     "choices": [
-      "Basilosaurus, a far larger whale",
-      "A giant shark of the same sea",
-      "A giant crocodile of the shore",
-      "A mosasaur, a great sea lizard"
-     ],
-     "context": "The Basilosaurus had bitten the young Dorudon, each 1.5 to 2 metres long, into pieces, and the bite marks on the skulls match its teeth. Its stomach held big fish too, and the find was the first direct proof that Basilosaurus isis ate other whales. Dorudon was a whale as well, and hundreds of whale skeletons lie in the valley, called the Valley of the Whales; mosasaurs had died out with the dinosaurs long before."
-    },
-    "why": "The stem hid that Dorudon was a whale and how big the eater was, so a shark or a crocodile fitted; the meal is now told and the stem asks for the evidence (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem calls Dorudon only 'an animal', and a shark or a crocodile fits. Say that Dorudon was an early whale, and tell something of the eater's skeleton: some 15 metres or more long, an air-breather, with tiny hind legs too small to walk on."
-  },
-  "check": {
-   "of": "ea2acf5a7a92",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0209021",
-    "https://palaeo-electronica.org/content/pdfs/341.pdf"
    ]
   }
  },
@@ -336,6 +244,98 @@
     "https://zenodo.org/records/13521216",
     "https://en.wikipedia.org/wiki/Mesonychia",
     "https://en.wikipedia.org/wiki/Rodhocetus"
+   ]
+  }
+ },
+ "25efd72fce": {
+  "first": {
+   "question": "Ambulocetus, the 'walking whale', hunted along the shores and river mouths of what is now Pakistan about 48 million years ago. It was about 3 metres long and still had four legs. From the build of its skeleton, how did it most likely swim?",
+   "answer": "By kicking with its hind feet, like an otter",
+   "choices": [
+    "By kicking with its hind feet, like an otter",
+    "By beating a tail fluke, like a dolphin",
+    "By paddling with all four legs, like a dog",
+    "By rowing with its front legs, like a sea lion"
+   ],
+   "context": "Its front legs stayed tucked in while its hind feet kicked by turns, with its body and tail bending to help, much as a river otter swims. It probably had no tail fluke yet; flukes came later in the whale story. Hans Thewissen, who described it, pictured it lurking in the shallows to ambush prey, as a crocodile does."
+  },
+  "first_hash": "84ada40384",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "84ada40384",
+    "was": {
+     "question": "Ambulocetus, the 'walking whale', hunted along the shores and river mouths of what is now Pakistan about 48 million years ago. It was about 3 metres long and still had four legs. From the build of its skeleton, how did it most likely swim?",
+     "answer": "By kicking with its hind feet, like an otter",
+     "choices": [
+      "By kicking with its hind feet, like an otter",
+      "By beating a tail fluke, like a dolphin",
+      "By paddling with all four legs, like a dog",
+      "By rowing with its front legs, like a sea lion"
+     ],
+     "context": "Its front legs stayed tucked in while its hind feet kicked by turns, with its body and tail bending to help, much as a river otter swims. It probably had no tail fluke yet; flukes came later in the whale story. Hans Thewissen, who described it, pictured it lurking in the shallows to ambush prey, as a crocodile does."
+    },
+    "why": "The stem asked it \"from the build of its skeleton\" and never told the build, and one study argues for a dog paddle, which was a wrong choice; how it swam is now told, hedged, and the stem asks what in the skeleton shows it (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says 'from the build of its skeleton' and then does not tell the build. Say: 'Its front legs were short; its hind feet were enormous, with long, spread toes; its back was supple, and its tail was long and thin, with no sign of a fluke.' As told, a dog's paddle fits a four-legged beast best."
+  },
+  "check": {
+   "of": "91557b36c451",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ambulocetus",
+    "https://www.nyit.edu/?p=4479"
+   ]
+  }
+ },
+ "94d289f397": {
+  "first": {
+   "question": "Wadi Al-Hitan, a valley in Egypt's Western Desert, lay under the sea almost 40 million years ago. Dorudon, an animal that grew to about 5 metres, is common in its rocks, and several skulls of its young carry deep bite marks. Manja Voss's team found bones of two young Dorudon inside another skeleton, where its stomach had been. Which animal had eaten them?",
+   "answer": "Basilosaurus, a far larger whale",
+   "choices": [
+    "Basilosaurus, a far larger whale",
+    "A giant shark of the same sea",
+    "A giant crocodile of the shore",
+    "A mosasaur, a great sea lizard"
+   ],
+   "context": "The Basilosaurus had bitten the young Dorudon, each 1.5 to 2 metres long, into pieces, and the bite marks on the skulls match its teeth. Its stomach held big fish too, and the find was the first direct proof that Basilosaurus isis ate other whales. Dorudon was a whale as well, and hundreds of whale skeletons lie in the valley, called the Valley of the Whales; mosasaurs had died out with the dinosaurs long before."
+  },
+  "first_hash": "ed6545106e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ed6545106e",
+    "was": {
+     "question": "Wadi Al-Hitan, a valley in Egypt's Western Desert, lay under the sea almost 40 million years ago. Dorudon, an animal that grew to about 5 metres, is common in its rocks, and several skulls of its young carry deep bite marks. Manja Voss's team found bones of two young Dorudon inside another skeleton, where its stomach had been. Which animal had eaten them?",
+     "answer": "Basilosaurus, a far larger whale",
+     "choices": [
+      "Basilosaurus, a far larger whale",
+      "A giant shark of the same sea",
+      "A giant crocodile of the shore",
+      "A mosasaur, a great sea lizard"
+     ],
+     "context": "The Basilosaurus had bitten the young Dorudon, each 1.5 to 2 metres long, into pieces, and the bite marks on the skulls match its teeth. Its stomach held big fish too, and the find was the first direct proof that Basilosaurus isis ate other whales. Dorudon was a whale as well, and hundreds of whale skeletons lie in the valley, called the Valley of the Whales; mosasaurs had died out with the dinosaurs long before."
+    },
+    "why": "The stem hid that Dorudon was a whale and how big the eater was, so a shark or a crocodile fitted; the meal is now told and the stem asks for the evidence (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem calls Dorudon only 'an animal', and a shark or a crocodile fits. Say that Dorudon was an early whale, and tell something of the eater's skeleton: some 15 metres or more long, an air-breather, with tiny hind legs too small to walk on."
+  },
+  "check": {
+   "of": "e636e754159f",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0209021",
+    "https://palaeo-electronica.org/content/pdfs/341.pdf"
    ]
   }
  }

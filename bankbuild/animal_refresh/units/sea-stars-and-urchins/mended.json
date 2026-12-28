@@ -46,62 +46,6 @@
    ]
   }
  },
- "c80a5566a5": {
-  "first": {
-   "question": "A blue sea star swept off its coral reef onto the sand nearby crawls back to the reef, steering by sight. A sea star has no head at all. Where are its eyes?",
-   "answer": "At the tip of each arm",
-   "choices": [
-    "At the tip of each arm",
-    "Around its mouth, underneath",
-    "In the middle of its back",
-    "Along the sides of each arm"
-   ],
-   "context": "Most sea stars have a small eye at the tip of each arm. The eyes see no colour and no fine detail, but they can make out a big shape such as a reef: blue sea stars whose eyes had been removed only wandered at random."
-  },
-  "first_hash": "532d1601ba",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "532d1601ba",
-    "was": {
-     "question": "A blue sea star swept off its coral reef onto the sand nearby crawls back to the reef, steering by sight. A sea star has no head at all. Where are its eyes?",
-     "answer": "At the tip of each arm",
-     "choices": [
-      "At the tip of each arm",
-      "Around its mouth, underneath",
-      "In the middle of its back",
-      "Along the sides of each arm"
-     ],
-     "context": "Most sea stars have a small eye at the tip of each arm. The eyes see no colour and no fine detail, but they can make out a big shape such as a reef: blue sea stars whose eyes had been removed only wandered at random."
-    },
-    "why": "The middle of the back fitted as well as the arm tips: the stem now says that there is an eye for each arm, that any arm may lead, and that curling the arms up helps the eyes. One choice is new, and the middle of the back is now 'in the middle, on top'."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The middle of its back fits as well. Give what leads to the place: 'It has no front or back; any arm may lead the way, and as it crawls it lifts the end of the leading arm.'"
-  },
-  "check": {
-   "of": "a2b406d39890",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3896028",
-    "https://www.asnailsodyssey.com/index.php?x=381",
-    "https://en.wikipedia.org/wiki/Starfish",
-    "https://www.nationalgeographic.com/science/article/starfish-spot-the-way-home-with-eyes-on-their-arms"
-   ],
-   "note": "The arm-curling holds, and for the eyes' sake: Garm and Nilsson's own paper says that 'the tip bends 80-120 degrees upwards which raise the eyes from the substrate', and A Snail's Odyssey says that many species curl up the tips as they crawl, which leaves the eye exposed.",
-   "fix": [
-    [
-     "card: Sea stars have no head, yet most of them can see, with a small eye at the tip of each arm.",
-     "No part of a sea star looks like a head, yet most sea stars can see, with a small eye at the tip of each arm.",
-     "gene work since 2023 disputes"
-    ]
-   ]
-  }
- },
  "2c32b32898": {
   "first": {
    "question": "About 7,000 kinds of one group of animals without backbones live everywhere from the seashore to the deepest ocean floor. Yet not a single kind lives in a pond, a river or a lake. Which group is it?",
@@ -362,6 +306,62 @@
     "https://en.wikipedia.org/wiki/Evisceration_(autotomy)",
     "https://grokipedia.com/page/Sea_cucumber",
     "https://utmsi.utexas.edu/science-and-the-sea/print-article/slippery-characters/"
+   ]
+  }
+ },
+ "c80a5566a5": {
+  "first": {
+   "question": "A blue sea star swept off its coral reef onto the sand nearby crawls back to the reef, steering by sight. A sea star has no head at all. Where are its eyes?",
+   "answer": "At the tip of each arm",
+   "choices": [
+    "At the tip of each arm",
+    "Around its mouth, underneath",
+    "In the middle of its back",
+    "Along the sides of each arm"
+   ],
+   "context": "Most sea stars have a small eye at the tip of each arm. The eyes see no colour and no fine detail, but they can make out a big shape such as a reef: blue sea stars whose eyes had been removed only wandered at random."
+  },
+  "first_hash": "532d1601ba",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "532d1601ba",
+    "was": {
+     "question": "A blue sea star swept off its coral reef onto the sand nearby crawls back to the reef, steering by sight. A sea star has no head at all. Where are its eyes?",
+     "answer": "At the tip of each arm",
+     "choices": [
+      "At the tip of each arm",
+      "Around its mouth, underneath",
+      "In the middle of its back",
+      "Along the sides of each arm"
+     ],
+     "context": "Most sea stars have a small eye at the tip of each arm. The eyes see no colour and no fine detail, but they can make out a big shape such as a reef: blue sea stars whose eyes had been removed only wandered at random."
+    },
+    "why": "The middle of the back fitted as well as the arm tips: the stem now says that there is an eye for each arm, that any arm may lead, and that curling the arms up helps the eyes. One choice is new, and the middle of the back is now 'in the middle, on top'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The middle of its back fits as well. Give what leads to the place: 'It has no front or back; any arm may lead the way, and as it crawls it lifts the end of the leading arm.'"
+  },
+  "check": {
+   "of": "d8d92dad0a2d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3896028",
+    "https://www.asnailsodyssey.com/index.php?x=381",
+    "https://en.wikipedia.org/wiki/Starfish",
+    "https://www.nationalgeographic.com/science/article/starfish-spot-the-way-home-with-eyes-on-their-arms"
+   ],
+   "note": "The arm-curling holds, and for the eyes' sake: Garm and Nilsson's own paper says that 'the tip bends 80-120 degrees upwards which raise the eyes from the substrate', and A Snail's Odyssey says that many species curl up the tips as they crawl, which leaves the eye exposed.",
+   "fix": [
+    [
+     "card: Sea stars have no head, yet most of them can see, with a small eye at the tip of each arm.",
+     "No part of a sea star looks like a head, yet most sea stars can see, with a small eye at the tip of each arm.",
+     "gene work since 2023 disputes"
+    ]
    ]
   }
  }

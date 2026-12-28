@@ -44,53 +44,6 @@
    ]
   }
  },
- "6e55d219cc": {
-  "first": {
-   "question": "A walrus's two tusks are its upper teeth, grown so long that they can reach about a metre. What does a walrus use its tusks for?",
-   "answer": "Pulling itself out onto the ice",
-   "choices": [
-    "Pulling itself out onto the ice",
-    "Spearing fish as they dart past",
-    "Cracking open the shells of clams",
-    "Digging a winter den in the snow"
-   ],
-   "context": "A walrus uses its tusks to help haul its huge body out of the sea onto the ice, and that is how it got its scientific name, Odobenus, the 'tooth-walker'. It does not crack clams with them: it sucks the soft meat out of each shell with its lips and tongue."
-  },
-  "first_hash": "bf60f29d6f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "bf60f29d6f",
-    "was": {
-     "question": "A walrus's two tusks are its upper teeth, grown so long that they can reach about a metre. What does a walrus use its tusks for?",
-     "answer": "Pulling itself out onto the ice",
-     "choices": [
-      "Pulling itself out onto the ice",
-      "Spearing fish as they dart past",
-      "Cracking open the shells of clams",
-      "Digging a winter den in the snow"
-     ],
-     "context": "A walrus uses its tusks to help haul its huge body out of the sea onto the ice, and that is how it got its scientific name, Odobenus, the 'tooth-walker'. It does not crack clams with them: it sucks the soft meat out of each shell with its lips and tongue."
-    },
-    "why": "Nothing of its life was told, and cracking clams fitted; the stem now says how it eats, how heavy it is and where it rests, and the clam choice is changed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Cracking clams fits, and many children have heard it. Say that a walrus sucks clams out of their shells with its lips, and that it is as heavy as a car and must get from deep water up onto floating ice with only flippers."
-  },
-  "check": {
-   "of": "4865cdebac73",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "'As heavy as a small car' holds with its 'can be': most Pacific males weigh 800 to 1,700 kg, and the biggest pass 2,000 kg; a small car weighs about 1,000 to 1,200 kg.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Walrus",
-    "https://www.adfg.alaska.gov/index.cfm?adfg=walrus.main"
-   ]
-  }
- },
  "2852814169": {
   "first": {
    "question": "A rock ptarmigan, a plump bird of the Arctic and of high mountains, faces winter nights far below freezing. Where does it often spend the night?",
@@ -133,6 +86,53 @@
    "why": "",
    "sources": [
     "https://grokipedia.com/page/Rock_ptarmigan"
+   ]
+  }
+ },
+ "49d6913289": {
+  "first": {
+   "question": "A walrus's two tusks are its upper teeth, grown so long that they can reach about a metre. What does a walrus use its tusks for?",
+   "answer": "Pulling itself out onto the ice",
+   "choices": [
+    "Pulling itself out onto the ice",
+    "Spearing fish as they dart past",
+    "Cracking open the shells of clams",
+    "Digging a winter den in the snow"
+   ],
+   "context": "A walrus uses its tusks to help haul its huge body out of the sea onto the ice, and that is how it got its scientific name, Odobenus, the 'tooth-walker'. It does not crack clams with them: it sucks the soft meat out of each shell with its lips and tongue."
+  },
+  "first_hash": "bf60f29d6f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bf60f29d6f",
+    "was": {
+     "question": "A walrus's two tusks are its upper teeth, grown so long that they can reach about a metre. What does a walrus use its tusks for?",
+     "answer": "Pulling itself out onto the ice",
+     "choices": [
+      "Pulling itself out onto the ice",
+      "Spearing fish as they dart past",
+      "Cracking open the shells of clams",
+      "Digging a winter den in the snow"
+     ],
+     "context": "A walrus uses its tusks to help haul its huge body out of the sea onto the ice, and that is how it got its scientific name, Odobenus, the 'tooth-walker'. It does not crack clams with them: it sucks the soft meat out of each shell with its lips and tongue."
+    },
+    "why": "Nothing of its life was told, and cracking clams fitted; the stem now says how it eats, how heavy it is and where it rests, and the clam choice is changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Cracking clams fits, and many children have heard it. Say that a walrus sucks clams out of their shells with its lips, and that it is as heavy as a car and must get from deep water up onto floating ice with only flippers."
+  },
+  "check": {
+   "of": "b20b7e2ec690",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'As heavy as a small car' holds with its 'can be': most Pacific males weigh 800 to 1,700 kg, and the biggest pass 2,000 kg; a small car weighs about 1,000 to 1,200 kg.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Walrus",
+    "https://www.adfg.alaska.gov/index.cfm?adfg=walrus.main"
    ]
   }
  }

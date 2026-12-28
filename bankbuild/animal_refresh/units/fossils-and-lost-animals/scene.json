@@ -1,43 +1,4 @@
 {
- "daf97c57c9": {
-  "retell": "People dig up giant, saw-edged fossil shark teeth, as long as a hand. I am asked which shark had them.",
-  "guessed": [
-   "Nothing; there is one famous giant fossil shark."
-  ],
-  "could_be": [
-   "Megalodon",
-   "A great white, to one who does not know how small its teeth are beside these"
-  ],
-  "fits": {
-   "The tiger shark": "no, because it is a living shark of middling size",
-   "The great white": "no, because its teeth are saw-edged but less than half as long as a hand",
-   "The megalodon": "could be, and is; it is the famous giant fossil shark",
-   "The whale shark": "no, because it strains its food and has tiny teeth"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b20"
- },
- "7d1af2a1fd": {
-  "retell": "A lion-sized Ice Age cat with huge fangs, wrongly called a tiger. What is its scientific name?",
-  "guessed": [
-   "Nothing."
-  ],
-  "could_be": [
-   "Smilodon"
-  ],
-  "fits": {
-   "Smilodon": "could be: the known name",
-   "Mastodon": "no, that is a relative of the elephants",
-   "Dimetrodon": "no, that has a sail and is far older",
-   "Megalodon": "no, that is a giant shark"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b25"
- },
  "93071794e3": {
   "retell": "Shark teeth are the commonest backboned fossils; a person has 52 teeth in life but one shark leaves tens of thousands; how?",
   "guessed": [],
@@ -107,43 +68,45 @@
   "needs": "",
   "batch": "r4_b04"
  },
- "1509253cbe": {
-  "retell": "A giant ground sloth, 6 metres long, reached branches 4 metres up on its back legs. Which animal alive today weighs about the same?",
+ "c72df9ae6f": {
+  "retell": "Trilobites had a many-piece hard shell, feelers and jointed legs; which sea animal now is nearest kin?",
   "guessed": [],
   "could_be": [
-   "an elephant",
-   "a hippo",
-   "a rhino"
+   "a horseshoe crab",
+   "a crab, lobster or shrimp"
   ],
   "fits": {
-   "A horse": "no, because a horse is far smaller than something longer than a car",
-   "A humpback whale": "no, because a humpback is far longer and heavier",
-   "An elephant": "could be, and it fits: longer than a car and reaching 4 metres up",
-   "A grizzly bear": "no, because a grizzly is far shorter than 6 metres"
+   "A crab": "yes: hard shell in pieces, feelers and jointed legs",
+   "A clam": "no, because a clam has two shells and no legs",
+   "A sea snail": "no, because a snail has no jointed legs",
+   "A sea urchin": "no, because an urchin has no feelers or jointed legs"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "r4_b04"
+  "batch": "r6_b04"
  },
- "2d182b5091": {
-  "retell": "Mammoths lived on Wrangel Island, 140 km out in the Arctic Ocean. In the Ice Age the sea was far lower. How did they get there?",
-  "guessed": [],
+ "daf97c57c9": {
+  "retell": "People dig up giant, saw-edged fossil shark teeth, as long as a hand. I am asked which shark had them.",
+  "guessed": [
+   "Nothing; there is one famous giant fossil shark."
+  ],
   "could_be": [
-   "They walked over land that is now under the sea"
+   "Megalodon",
+   "A great white, to one who does not know how small its teeth are beside these"
   ],
   "fits": {
-   "They floated there on a sheet of ice": "no, because the lower sea is the clue",
-   "Hunters brought them there on rafts": "no, because nothing says that there were people, and the sea was low",
-   "They swam there across the open sea": "no, because the sea was not there to swim",
-   "They walked there before the sea rose": "yes, a far lower sea leaves dry land"
+   "The tiger shark": "no, because it is a living shark of middling size",
+   "The great white": "no, because its teeth are saw-edged but less than half as long as a hand",
+   "The megalodon": "could be, and is; it is the famous giant fossil shark",
+   "The whale shark": "no, because it strains its food and has tiny teeth"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "r4_b06"
+  "batch": "s1_b20"
  },
- "a772ba8d4e": {
+ "d9507d1ebe": {
   "retell": "Elephants stab with tusks. Mammoth tusks grew to 4 metres, yet scientists think they were no good for stabbing. Why?",
   "guessed": [
    "The shape of the tusks: the stem says only how long they were"
@@ -164,22 +127,59 @@
   "needs": "",
   "batch": "r4_b06"
  },
- "c72df9ae6f": {
-  "retell": "Trilobites had a many-piece hard shell, feelers and jointed legs; which sea animal now is nearest kin?",
+ "be3071cab5": {
+  "retell": "Mammoths lived on Wrangel Island, 140 km out in the Arctic Ocean. In the Ice Age the sea was far lower. How did they get there?",
   "guessed": [],
   "could_be": [
-   "a horseshoe crab",
-   "a crab, lobster or shrimp"
+   "They walked over land that is now under the sea"
   ],
   "fits": {
-   "A crab": "yes: hard shell in pieces, feelers and jointed legs",
-   "A clam": "no, because a clam has two shells and no legs",
-   "A sea snail": "no, because a snail has no jointed legs",
-   "A sea urchin": "no, because an urchin has no feelers or jointed legs"
+   "They floated there on a sheet of ice": "no, because the lower sea is the clue",
+   "Hunters brought them there on rafts": "no, because nothing says that there were people, and the sea was low",
+   "They swam there across the open sea": "no, because the sea was not there to swim",
+   "They walked there before the sea rose": "yes, a far lower sea leaves dry land"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "r6_b04"
+  "batch": "r4_b06"
+ },
+ "fef918815c": {
+  "retell": "A lion-sized Ice Age cat with huge fangs, wrongly called a tiger. What is its scientific name?",
+  "guessed": [
+   "Nothing."
+  ],
+  "could_be": [
+   "Smilodon"
+  ],
+  "fits": {
+   "Smilodon": "could be: the known name",
+   "Mastodon": "no, that is a relative of the elephants",
+   "Dimetrodon": "no, that has a sail and is far older",
+   "Megalodon": "no, that is a giant shark"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b25"
+ },
+ "53d84d892f": {
+  "retell": "A giant ground sloth, 6 metres long, reached branches 4 metres up on its back legs. Which animal alive today weighs about the same?",
+  "guessed": [],
+  "could_be": [
+   "an elephant",
+   "a hippo",
+   "a rhino"
+  ],
+  "fits": {
+   "A horse": "no, because a horse is far smaller than something longer than a car",
+   "A humpback whale": "no, because a humpback is far longer and heavier",
+   "An elephant": "could be, and it fits: longer than a car and reaching 4 metres up",
+   "A grizzly bear": "no, because a grizzly is far shorter than 6 metres"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b04"
  }
 }

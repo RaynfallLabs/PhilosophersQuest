@@ -45,53 +45,6 @@
    ]
   }
  },
- "a00e54e5cb": {
-  "first": {
-   "question": "A northern flicker, a kind of woodpecker, pushes its sticky tongue about 5 centimetres past the tip of its bill into an anthill and pulls it out coated with ants. Where is that long tongue kept when the bird pulls it back in?",
-   "answer": "Round the back of its skull",
-   "choices": [
-    "Round the back of its skull",
-    "Down in its neck, coiled up",
-    "In a pouch under its bill",
-    "Rolled up tight in its mouth"
-   ],
-   "context": "A woodpecker's tongue is fixed to a slender bony support whose two arms wrap over the top of its skull and round the back. When the bird pulls its tongue in, these long bony roots slide back round its skull. A flicker's sticky tongue mops up ants; other woodpeckers have barbed tips that hook grubs out of their tunnels."
-  },
-  "first_hash": "739172309c",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "739172309c",
-    "was": {
-     "question": "A northern flicker, a kind of woodpecker, pushes its sticky tongue about 5 centimetres past the tip of its bill into an anthill and pulls it out coated with ants. Where is that long tongue kept when the bird pulls it back in?",
-     "answer": "Round the back of its skull",
-     "choices": [
-      "Round the back of its skull",
-      "Down in its neck, coiled up",
-      "In a pouch under its bill",
-      "Rolled up tight in its mouth"
-     ],
-     "context": "A woodpecker's tongue is fixed to a slender bony support whose two arms wrap over the top of its skull and round the back. When the bird pulls its tongue in, these long bony roots slide back round its skull. A flicker's sticky tongue mops up ants; other woodpeckers have barbed tips that hook grubs out of their tunnels."
-    },
-    "why": "Nothing ruled out a tongue rolled in the mouth or coiled in the neck. The stem now says that it is too long for the mouth and stiffened by thin bones that will not roll up."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that the whole tongue is several times as long as it looks, is stiffened by thin, springy bones so that it cannot be rolled up small, and that there is no room for it in the mouth. Now rolled in the mouth or coiled in the neck are the natural guesses."
-  },
-  "check": {
-   "of": "8de14c916f4f",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://ojs.library.okstate.edu/osu/index.php/OBS/article/view/7264/6678",
-    "https://abcbirds.org/blog21/woodpecker-tongues/",
-    "https://talkorigins.org/faqs/woodpecker/woodpecker.html"
-   ]
-  }
- },
  "84f1df2236": {
   "first": {
    "question": "A female mosquito lands on a camper's arm and pushes her mouth into the skin to drink blood. What is that mouth made of?",
@@ -211,6 +164,53 @@
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Red_crossbill"
+   ]
+  }
+ },
+ "575ca98dc6": {
+  "first": {
+   "question": "A northern flicker, a kind of woodpecker, pushes its sticky tongue about 5 centimetres past the tip of its bill into an anthill and pulls it out coated with ants. Where is that long tongue kept when the bird pulls it back in?",
+   "answer": "Round the back of its skull",
+   "choices": [
+    "Round the back of its skull",
+    "Down in its neck, coiled up",
+    "In a pouch under its bill",
+    "Rolled up tight in its mouth"
+   ],
+   "context": "A woodpecker's tongue is fixed to a slender bony support whose two arms wrap over the top of its skull and round the back. When the bird pulls its tongue in, these long bony roots slide back round its skull. A flicker's sticky tongue mops up ants; other woodpeckers have barbed tips that hook grubs out of their tunnels."
+  },
+  "first_hash": "739172309c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "739172309c",
+    "was": {
+     "question": "A northern flicker, a kind of woodpecker, pushes its sticky tongue about 5 centimetres past the tip of its bill into an anthill and pulls it out coated with ants. Where is that long tongue kept when the bird pulls it back in?",
+     "answer": "Round the back of its skull",
+     "choices": [
+      "Round the back of its skull",
+      "Down in its neck, coiled up",
+      "In a pouch under its bill",
+      "Rolled up tight in its mouth"
+     ],
+     "context": "A woodpecker's tongue is fixed to a slender bony support whose two arms wrap over the top of its skull and round the back. When the bird pulls its tongue in, these long bony roots slide back round its skull. A flicker's sticky tongue mops up ants; other woodpeckers have barbed tips that hook grubs out of their tunnels."
+    },
+    "why": "Nothing ruled out a tongue rolled in the mouth or coiled in the neck. The stem now says that it is too long for the mouth and stiffened by thin bones that will not roll up."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the whole tongue is several times as long as it looks, is stiffened by thin, springy bones so that it cannot be rolled up small, and that there is no room for it in the mouth. Now rolled in the mouth or coiled in the neck are the natural guesses."
+  },
+  "check": {
+   "of": "330681d616ba",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ojs.library.okstate.edu/osu/index.php/OBS/article/view/7264/6678",
+    "https://abcbirds.org/blog21/woodpecker-tongues/",
+    "https://talkorigins.org/faqs/woodpecker/woodpecker.html"
    ]
   }
  }

@@ -108,69 +108,6 @@
    ]
   }
  },
- "62b2acf784": {
-  "first": {
-   "question": "Ammonites and nautiloids, two kinds of sea animal with coiled, chambered shells, both swam the seas of the dinosaurs' last age. After the asteroid strike every ammonite died out, but the nautiloids, the line of today's chambered nautilus, came through. A long-standing idea looks for the reason in how the young of each began life. How did young ammonites differ from young nautiloids?",
-   "answer": "They hatched far smaller, from tiny eggs",
-   "choices": [
-    "They hatched far smaller, from tiny eggs",
-    "They hatched with no shell of their own",
-    "They were born live, not from eggs",
-    "They hatched as fast-swimming young"
-   ],
-   "context": "Ammonites laid vast numbers of tiny eggs, and each hatchling, about a millimetre across, already had a tiny shell and may have drifted in the plankton; nautiloids laid fewer, bigger, yolk-rich eggs, and their young hatched many times larger and ready to swim. Whether this explains their fates is still argued: a study presented at a 2026 meeting reported that the few ammonites that lingered briefly after the strike were those with the smallest eggs."
-  },
-  "first_hash": "f053fbefa2",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f053fbefa2",
-    "was": {
-     "question": "Ammonites and nautiloids, two kinds of sea animal with coiled, chambered shells, both swam the seas of the dinosaurs' last age. After the asteroid strike every ammonite died out, but the nautiloids, the line of today's chambered nautilus, came through. A long-standing idea looks for the reason in how the young of each began life. How did young ammonites differ from young nautiloids?",
-     "answer": "They hatched far smaller, from tiny eggs",
-     "choices": [
-      "They hatched far smaller, from tiny eggs",
-      "They hatched with no shell of their own",
-      "They were born live, not from eggs",
-      "They hatched as fast-swimming young"
-     ],
-     "context": "Ammonites laid vast numbers of tiny eggs, and each hatchling, about a millimetre across, already had a tiny shell and may have drifted in the plankton; nautiloids laid fewer, bigger, yolk-rich eggs, and their young hatched many times larger and ready to swim. Whether this explains their fates is still argued: a study presented at a 2026 meeting reported that the few ammonites that lingered briefly after the strike were those with the smallest eggs."
-    },
-    "why": "Nothing said what the strike did to the sea or why the start of life should matter, and two choices were never shut out. The stem now tells both, and asks for the same difference from the nautiloid's side."
-   },
-   {
-    "round": "p3",
-    "from": "34bdd42545",
-    "was": {
-     "question": "Ammonites and nautiloids were sea animals that lived in coiled shells, as snails do. Both swam in the seas of the last dinosaurs. When the asteroid struck, its dust shut out the sun, and food in the sea ran short. In the end every kind of ammonite died out, but some nautiloids lived, and the chambered nautilus is still with us. The young of both hatched from eggs, already in a small shell. By one long-standing idea, a newly hatched nautiloid could go longer with little to eat than a newly hatched ammonite could. What did the young nautiloid have that the young ammonite lacked?",
-     "answer": "A far bigger body, built from a rich yolk",
-     "choices": [
-      "A far bigger body, built from a rich yolk",
-      "A thicker shell, to keep out the cold",
-      "Sharper eyes, to hunt in the dark",
-      "A home in a river, away from the sea"
-     ],
-     "context": "Nautiloids laid a few big eggs with plenty of yolk, and one kind from the dinosaurs' last age hatched at about 9 millimetres across. Ammonites laid huge numbers of tiny eggs, and a hatchling was only about a millimetre across. Whether this explains their fates is still argued. A study shown at a 2026 meeting reported that the few ammonites that lived on for a short time after the strike were those with the smallest eggs."
-    },
-    "why": "some last ammonites had straight shells"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what the strike did to the sea: 'Dust shut out the sunlight, and the drifting life near the surface, food and home for the smallest young, mostly died. A young nautiloid hatched with a good store of yolk and could live deep down. Both hatched from eggs with a shell already begun.' Without it every choice fits and the answer explains nothing."
-  },
-  "check": {
-   "of": "9b61a3597c46",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.egu.eu/news/1742/another-clue-in-an-extinction-mystery-why-one-ancient-ocean-creature-survived-while-another-vanished/",
-    "https://www.earth.ox.ac.uk/node/4856816",
-    "https://en.wikipedia.org/wiki/Baculites"
-   ]
-  }
- },
  "3f00a43616": {
   "first": {
    "question": "Peter Sheehan and David Fastovsky sorted the backboned animals of eastern Montana's last dinosaur-age rocks into two groups: land animals, and the fish, frogs, turtles and crocodiles of rivers and ponds. About nine in ten kinds of river and pond animals turned up again above the boundary, against about one in eight kinds of land animals. What reason did they give?",
@@ -300,6 +237,69 @@
      "Purgatorius, a little mammal that fed on fruit and insects and probably climbed trees, left its teeth",
      "bones only suggest climbing"
     ]
+   ]
+  }
+ },
+ "62b2acf784": {
+  "first": {
+   "question": "Ammonites and nautiloids, two kinds of sea animal with coiled, chambered shells, both swam the seas of the dinosaurs' last age. After the asteroid strike every ammonite died out, but the nautiloids, the line of today's chambered nautilus, came through. A long-standing idea looks for the reason in how the young of each began life. How did young ammonites differ from young nautiloids?",
+   "answer": "They hatched far smaller, from tiny eggs",
+   "choices": [
+    "They hatched far smaller, from tiny eggs",
+    "They hatched with no shell of their own",
+    "They were born live, not from eggs",
+    "They hatched as fast-swimming young"
+   ],
+   "context": "Ammonites laid vast numbers of tiny eggs, and each hatchling, about a millimetre across, already had a tiny shell and may have drifted in the plankton; nautiloids laid fewer, bigger, yolk-rich eggs, and their young hatched many times larger and ready to swim. Whether this explains their fates is still argued: a study presented at a 2026 meeting reported that the few ammonites that lingered briefly after the strike were those with the smallest eggs."
+  },
+  "first_hash": "f053fbefa2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f053fbefa2",
+    "was": {
+     "question": "Ammonites and nautiloids, two kinds of sea animal with coiled, chambered shells, both swam the seas of the dinosaurs' last age. After the asteroid strike every ammonite died out, but the nautiloids, the line of today's chambered nautilus, came through. A long-standing idea looks for the reason in how the young of each began life. How did young ammonites differ from young nautiloids?",
+     "answer": "They hatched far smaller, from tiny eggs",
+     "choices": [
+      "They hatched far smaller, from tiny eggs",
+      "They hatched with no shell of their own",
+      "They were born live, not from eggs",
+      "They hatched as fast-swimming young"
+     ],
+     "context": "Ammonites laid vast numbers of tiny eggs, and each hatchling, about a millimetre across, already had a tiny shell and may have drifted in the plankton; nautiloids laid fewer, bigger, yolk-rich eggs, and their young hatched many times larger and ready to swim. Whether this explains their fates is still argued: a study presented at a 2026 meeting reported that the few ammonites that lingered briefly after the strike were those with the smallest eggs."
+    },
+    "why": "Nothing said what the strike did to the sea or why the start of life should matter, and two choices were never shut out. The stem now tells both, and asks for the same difference from the nautiloid's side."
+   },
+   {
+    "round": "p3",
+    "from": "34bdd42545",
+    "was": {
+     "question": "Ammonites and nautiloids were sea animals that lived in coiled shells, as snails do. Both swam in the seas of the last dinosaurs. When the asteroid struck, its dust shut out the sun, and food in the sea ran short. In the end every kind of ammonite died out, but some nautiloids lived, and the chambered nautilus is still with us. The young of both hatched from eggs, already in a small shell. By one long-standing idea, a newly hatched nautiloid could go longer with little to eat than a newly hatched ammonite could. What did the young nautiloid have that the young ammonite lacked?",
+     "answer": "A far bigger body, built from a rich yolk",
+     "choices": [
+      "A far bigger body, built from a rich yolk",
+      "A thicker shell, to keep out the cold",
+      "Sharper eyes, to hunt in the dark",
+      "A home in a river, away from the sea"
+     ],
+     "context": "Nautiloids laid a few big eggs with plenty of yolk, and one kind from the dinosaurs' last age hatched at about 9 millimetres across. Ammonites laid huge numbers of tiny eggs, and a hatchling was only about a millimetre across. Whether this explains their fates is still argued. A study shown at a 2026 meeting reported that the few ammonites that lived on for a short time after the strike were those with the smallest eggs."
+    },
+    "why": "some last ammonites had straight shells"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the strike did to the sea: 'Dust shut out the sunlight, and the drifting life near the surface, food and home for the smallest young, mostly died. A young nautiloid hatched with a good store of yolk and could live deep down. Both hatched from eggs with a shell already begun.' Without it every choice fits and the answer explains nothing."
+  },
+  "check": {
+   "of": "ec9383988633",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.egu.eu/news/1742/another-clue-in-an-extinction-mystery-why-one-ancient-ocean-creature-survived-while-another-vanished/",
+    "https://www.earth.ox.ac.uk/node/4856816",
+    "https://en.wikipedia.org/wiki/Baculites"
    ]
   }
  }

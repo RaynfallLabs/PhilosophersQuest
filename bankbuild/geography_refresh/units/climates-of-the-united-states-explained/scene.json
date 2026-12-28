@@ -39,5 +39,91 @@
   "verdict": "gap",
   "needs": "Aspen and Telluride were silver towns high in the same mountains, and only a height that nobody is taught tells them apart. Say that the city is named for the metal found there along with the silver; or ask why frost can come in any month.",
   "batch": "s2_b02"
+ },
+ "f2b10bd160": {
+  "retell": "A stormy part of the United States got a nickname in 1971. It is wooded and hilly, its storms are often hidden and come at night, in late autumn and winter too. I am to name the belt.",
+  "guessed": [
+   "That the storms are tornadoes; the stem says only 'storms'",
+   "Which part of the country it is; it says only forests and hills"
+  ],
+  "could_be": [
+   "Dixie Alley",
+   "Tornado Alley",
+   "Hurricane Alley",
+   "The Snow Belt, for a reader who pictures winter storms"
+  ],
+  "fits": {
+   "Hurricane Alley": "could be, unless the stem says what sort of storm; nothing says that these are not hurricanes, save the winter ones",
+   "Tornado Alley": "no, because that is flat open plains, if I am sure that tornadoes are meant",
+   "Hail Alley": "could be, unless the stem says what sort of storm",
+   "Dixie Alley": "could be, and the South is wooded and hilly with winter tornadoes"
+  },
+  "left_asking": "What sort of storms are these, and where?",
+  "verdict": "thin",
+  "needs": "Say that the storms are tornadoes and that the belt lies in the South, away from the open plains. The choices turn on the sort of storm (hurricane, tornado, hail), yet the stem says only 'storms'.",
+  "batch": "s2_b03"
+ },
+ "8069c22541": {
+  "retell": "Ketchikan in south-east Alaska is very rainy but its winters stay just above freezing. I am asked what climate region it is in.",
+  "guessed": [
+   "That the sea keeps it mild; the stem gives the figures but not the reason"
+  ],
+  "could_be": [
+   "Marine west coast (oceanic)",
+   "Subarctic, if I go by Alaska alone",
+   "Temperate rainforest"
+  ],
+  "fits": {
+   "tundra": "no, because it is far wetter and milder than tundra",
+   "marine west coast": "could be, and it is wet with mild winters by the sea",
+   "humid continental": "no, because its winters are too mild for that",
+   "subarctic": "no, because January is above freezing"
+  },
+  "left_asking": "Why is it so mild that far north? (The sea.) The figures are enough for the answer.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "2a7df7ac30": {
+  "retell": "Tough evergreen shrubs cover California's coastal hills and grow back after fire. I am asked which climate region the map shows there.",
+  "guessed": [
+   "That tough waxy leaves mean dry summers; the stem says nothing of the rain or the heat"
+  ],
+  "could_be": [
+   "Mediterranean",
+   "Semi-arid, since small waxy leaves speak of dry land"
+  ],
+  "fits": {
+   "desert": "no, because a thick scrub covers the hills, though the waxy leaves point to dry land",
+   "Mediterranean": "could be, if I know that chaparral goes with that climate",
+   "humid subtropical": "no, because that is the South-East",
+   "marine west coast": "could be, unless the stem says that the summers are dry; this is a coast in the west"
+  },
+  "left_asking": "What is the weather like there?",
+  "verdict": "thin",
+  "needs": "Say something of the weather: 'Nearly all the rain falls in the mild winters, and the summers are hot and dry.' As told, no rain or heat is given at all, and 'marine west coast' looks right for a coast in the west.",
+  "batch": "s2_b04"
+ },
+ "d07b1d91c0": {
+  "retell": "On a climate map a band of semi-arid grassland runs down just east of the Rockies from Montana to Texas. I am asked which city lies in it.",
+  "guessed": [
+   "Nothing; I must know where the cities are"
+  ],
+  "could_be": [
+   "Denver",
+   "Amarillo",
+   "Cheyenne",
+   "Lubbock"
+  ],
+  "fits": {
+   "Tulsa, Oklahoma": "no, because it is in the green east of Oklahoma",
+   "Dallas, Texas": "no, because it is in the wetter east of Texas",
+   "Amarillo, Texas": "could be, and it is in the Panhandle, straight south of western Kansas",
+   "Omaha, Nebraska": "no, because it is at the eastern edge of Nebraska"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
  }
 }

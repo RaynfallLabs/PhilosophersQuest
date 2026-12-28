@@ -1,26 +1,4 @@
 {
- "10d7547584": {
-  "retell": "A polar bear looks white; I give the colour of the skin beneath the fur.",
-  "guessed": [
-   "Nothing: a plain fact to know"
-  ],
-  "could_be": [
-   "black",
-   "pink",
-   "white",
-   "grey"
-  ],
-  "fits": {
-   "White": "no, because the wrong idea is that skin matches coat",
-   "Black": "could be, and is the known fact",
-   "Pink": "could be for one who thinks of a pig or a cub, but black is widely taught",
-   "Brown": "no, because nothing speaks for it but its brown bear kin"
-  },
-  "left_asking": "none that matters more",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b09"
- },
  "5e6e3b2546": {
   "retell": "An arctic fox walks far out on the sea ice behind a polar bear, and I must say what it hopes to get.",
   "guessed": [
@@ -85,28 +63,6 @@
   "needs": "",
   "batch": "s1_b25"
  },
- "6e55d219cc": {
-  "retell": "A walrus is heavy, has flippers, sucks up clams with its mouth, rests on floating ice and has metre-long tusks; what are they for?",
-  "guessed": [
-   "That hauling a heavy body out of water onto ice is hard; the stem hints but does not say."
-  ],
-  "could_be": [
-   "haul itself out onto the ice",
-   "fight or show off to rivals",
-   "keep breathing holes open",
-   "defend itself from polar bears"
-  ],
-  "fits": {
-   "Dig a winter den in the snow": "no, because it rests on floating ice",
-   "Haul its body out of the sea": "could be: heavy, flippers only, rests on ice",
-   "Rake up seaweed for a meal": "no, because it eats clams",
-   "Spear fish as they dart past": "no, because it eats clams"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r2_b01"
- },
  "2852814169": {
   "retell": "A plump treeless-country bird must sleep through icy windy winter nights where the ground is frozen and deep in soft snow; where?",
   "guessed": [],
@@ -141,5 +97,49 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b04"
+ },
+ "ebad5e6669": {
+  "retell": "A polar bear looks white; I give the colour of the skin beneath the fur.",
+  "guessed": [
+   "Nothing: a plain fact to know"
+  ],
+  "could_be": [
+   "black",
+   "pink",
+   "white",
+   "grey"
+  ],
+  "fits": {
+   "White": "no, because the wrong idea is that skin matches coat",
+   "Black": "could be, and is the known fact",
+   "Pink": "could be for one who thinks of a pig or a cub, but black is widely taught",
+   "Brown": "no, because nothing speaks for it but its brown bear kin"
+  },
+  "left_asking": "none that matters more",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b09"
+ },
+ "49d6913289": {
+  "retell": "A walrus is heavy, has flippers, sucks up clams with its mouth, rests on floating ice and has metre-long tusks; what are they for?",
+  "guessed": [
+   "That hauling a heavy body out of water onto ice is hard; the stem hints but does not say."
+  ],
+  "could_be": [
+   "haul itself out onto the ice",
+   "fight or show off to rivals",
+   "keep breathing holes open",
+   "defend itself from polar bears"
+  ],
+  "fits": {
+   "Dig a winter den in the snow": "no, because it rests on floating ice",
+   "Haul its body out of the sea": "could be: heavy, flippers only, rests on ice",
+   "Rake up seaweed for a meal": "no, because it eats clams",
+   "Spear fish as they dart past": "no, because it eats clams"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
  }
 }

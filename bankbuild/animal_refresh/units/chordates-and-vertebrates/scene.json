@@ -66,23 +66,6 @@
   "needs": "",
   "batch": "s1_b17"
  },
- "d44854e1ae": {
-  "retell": "Hagfish bitten by sharks and big fish shoot out slime of seawater in a web of mucus and threads, not sticky and not poisonous; fish breathe by drawing water through the mouth and over gills. How did it make them let go?",
-  "guessed": [],
-  "could_be": [
-   "it clogged their mouths and gills so they could not breathe"
-  ],
-  "fits": {
-   "It burned the skin inside their mouths and gills": "no, there is no sign of poison",
-   "It glued their jaws, so they could not bite down": "no, it is not sticky",
-   "It clouded the water, so they lost their aim": "no, they had already bitten",
-   "It clogged their mouths and gills, choking them": "could be: threads and mucus in the mouth stop the water"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b02"
- },
  "de016f51bc": {
   "retell": "Turtles have solid skulls as the oldest reptiles did, so they were set apart; but DNA puts them beside crocodiles and birds, whose shared ancestor had openings in its skull. How is the solid skull explained?",
   "guessed": [],
@@ -117,25 +100,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b02"
- },
- "0f32bc158e": {
-  "retell": "Chordates share four marks: back rod, nerve cord, throat slits, tail past the anus. A sea squirt larva has all; the adult is a fixed soft bag that strains food from water. Which mark is left?",
-  "guessed": [
-   "That the straining is done with the throat slits"
-  ],
-  "could_be": [
-   "The slits in the throat wall"
-  ],
-  "fits": {
-   "A stiff rod running along its back": "no, because it is a soft bag",
-   "Slits in the wall of its throat": "yes, it takes in water and strains it, which is what throat slits do",
-   "A tail that runs on past its anus": "no, because it no longer swims and is a bag on a rock",
-   "A hollow nerve cord along its back": "no, because it has no back to speak of and stays put"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b05"
  },
  "ea94b56862": {
   "retell": "Genes show that sea squirts are nearer kin to vertebrates than the fish-like lancelet is. Kinship is by when lines parted. How can the lookalike be the more distant one?",
@@ -191,5 +155,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b04"
+ },
+ "0f32bc158e": {
+  "retell": "Chordates share four marks: back rod, nerve cord, throat slits, tail past the anus. A sea squirt larva has all; the adult is a fixed soft bag that strains food from water. Which mark is left?",
+  "guessed": [
+   "That the straining is done with the throat slits"
+  ],
+  "could_be": [
+   "The slits in the throat wall"
+  ],
+  "fits": {
+   "A stiff rod running along its back": "no, because it is a soft bag",
+   "Slits in the wall of its throat": "yes, it takes in water and strains it, which is what throat slits do",
+   "A tail that runs on past its anus": "no, because it no longer swims and is a bag on a rock",
+   "A hollow nerve cord along its back": "no, because it has no back to speak of and stays put"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "41edf2f918": {
+  "retell": "Hagfish bitten by sharks and big fish shoot out slime of seawater in a web of mucus and threads, not sticky and not poisonous; fish breathe by drawing water through the mouth and over gills. How did it make them let go?",
+  "guessed": [],
+  "could_be": [
+   "it clogged their mouths and gills so they could not breathe"
+  ],
+  "fits": {
+   "It burned the skin inside their mouths and gills": "no, there is no sign of poison",
+   "It glued their jaws, so they could not bite down": "no, it is not sticky",
+   "It clouded the water, so they lost their aim": "no, they had already bitten",
+   "It clogged their mouths and gills, choking them": "could be: threads and mucus in the mouth stop the water"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b02"
  }
 }

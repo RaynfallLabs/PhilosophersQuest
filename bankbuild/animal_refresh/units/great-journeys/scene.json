@@ -1,26 +1,4 @@
 {
- "1bc3b05eaf": {
-  "retell": "Salmon find their way back to their home branch. Half had their noses plugged. Of those with open noses nine in ten went back to the same branch. What share of the plugged ones did?",
-  "guessed": [
-   "That salmon who cannot smell still swim up one branch or the other, so guessing gives about half; the stem says 'splits in two', which is enough."
-  ],
-  "could_be": [
-   "about half, or six in ten",
-   "almost none",
-   "about nine in ten too",
-   "one in ten"
-  ],
-  "fits": {
-   "About three in ten": "no, less than chance has no reason, though 'they were lost' might seem to suit",
-   "About one in ten": "no, for that they would have to choose the wrong branch on purpose",
-   "About six in ten": "could be: near half, a coin toss between two branches",
-   "Almost nine in ten": "could be, if smell did not matter, but then why tell it"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b25"
- },
  "34003a34ba": {
   "retell": "Monarchs fly south by the sun, which moves; scientists blacked out the antennae of some, and those flew steadily but the wrong way, so something in the antennae that needs light was upset.",
   "guessed": [
@@ -40,23 +18,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r2_b01"
- },
- "ce2f40ed66": {
-  "retell": "Humpback mothers feed in Alaska, then go to Hawaii, eat almost nothing and nurse calves; drones measured the same whales again and again. How did their bodies change?",
-  "guessed": [],
-  "could_be": [
-   "the mothers got thinner while the calves grew"
-  ],
-  "fits": {
-   "The mothers and their calves both grew thinner": "no, the calf is living on milk",
-   "The mothers kept their size while their calves grew": "no, a mother that eats nothing and gives milk must lose fat",
-   "The mothers grew thinner while their calves grew": "could be: she turns her fat to milk",
-   "The mothers grew fatter while their calves grew": "no, she eats little or nothing"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b01"
  },
  "9733d01a60": {
   "retell": "Young loggerheads ride a warm loop of currents round the Atlantic and die of cold if they leave it. Hatchlings in a pool with copied magnetic fields swam a certain way for each of three places. What would each way do for a turtle there?",
@@ -95,27 +56,6 @@
   "needs": "",
   "batch": "r4_b02"
  },
- "5c2de977b1": {
-  "retell": "Summer monarchs breed at once and die in five weeks; autumn ones live nine months, fly south, winter and start back in spring. What do they do differently that makes them last?",
-  "guessed": [
-   "that breeding uses up a butterfly's body"
-  ],
-  "could_be": [
-   "they put off mating and laying eggs until spring",
-   "they rest in the cold and use little energy",
-   "they store fat from nectar"
-  ],
-  "fits": {
-   "They hold off feeding until late winter": "no, because they drink nectar on the way",
-   "They hold off breeding until late winter": "could be, and it fits: the summer ones breed at once and soon die",
-   "They lay their eggs early, on the way south": "no, because the milkweed is past its best and early laying goes with a short life",
-   "They lay their eggs in the place where they winter": "no, because nothing there says so, and laying eggs goes with dying soon"
-  },
-  "left_asking": "why does breeding wear a butterfly out? Slight: the stem shows the summer ones dying soon after it",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b03"
- },
  "781cae9bd5": {
   "retell": "Buntings raised indoors under a planetarium: one group saw the sky turn round the North Star, one round Betelgeuse; each later steered as if its turning point were north. How had each settled north?",
   "guessed": [],
@@ -150,25 +90,7 @@
   "needs": "",
   "batch": "r4_b04"
  },
- "444616c754": {
-  "retell": "A shorebird flies eight days from Alaska to New Zealand without food, living on fat, and must carry every part of its body whether used or not. Birds killed at the start had some very small inner parts.",
-  "guessed": [],
-  "could_be": [
-   "The parts that digest food: gizzard, liver, gut",
-   "Egg-making parts"
-  ],
-  "fits": {
-   "Their livers and guts": "yes, a bird that eats nothing for eight days has no use for them",
-   "Their brains and eyes": "no, because it must find its way over the sea",
-   "Their hearts and lungs": "no, because it needs them to fly",
-   "Their flight muscles": "no, because it flies with them"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b06"
- },
- "1c315e8b69": {
+ "327535ceed": {
   "retell": "Terns flew home by a longer S-shaped way over the Atlantic yet took less than half the time.",
   "guessed": [
    "that winds blow in great circles over the Atlantic"
@@ -187,5 +109,83 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b03"
+ },
+ "71afc3de84": {
+  "retell": "Summer monarchs breed at once and die in five weeks; autumn ones live nine months, fly south, winter and start back in spring. What do they do differently that makes them last?",
+  "guessed": [
+   "that breeding uses up a butterfly's body"
+  ],
+  "could_be": [
+   "they put off mating and laying eggs until spring",
+   "they rest in the cold and use little energy",
+   "they store fat from nectar"
+  ],
+  "fits": {
+   "They hold off feeding until late winter": "no, because they drink nectar on the way",
+   "They hold off breeding until late winter": "could be, and it fits: the summer ones breed at once and soon die",
+   "They lay their eggs early, on the way south": "no, because the milkweed is past its best and early laying goes with a short life",
+   "They lay their eggs in the place where they winter": "no, because nothing there says so, and laying eggs goes with dying soon"
+  },
+  "left_asking": "why does breeding wear a butterfly out? Slight: the stem shows the summer ones dying soon after it",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
+ },
+ "f1c8c49281": {
+  "retell": "A shorebird flies eight days from Alaska to New Zealand without food, living on fat, and must carry every part of its body whether used or not. Birds killed at the start had some very small inner parts.",
+  "guessed": [],
+  "could_be": [
+   "The parts that digest food: gizzard, liver, gut",
+   "Egg-making parts"
+  ],
+  "fits": {
+   "Their livers and guts": "yes, a bird that eats nothing for eight days has no use for them",
+   "Their brains and eyes": "no, because it must find its way over the sea",
+   "Their hearts and lungs": "no, because it needs them to fly",
+   "Their flight muscles": "no, because it flies with them"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
+ },
+ "21acec0e59": {
+  "retell": "Humpback mothers feed in Alaska, then go to Hawaii, eat almost nothing and nurse calves; drones measured the same whales again and again. How did their bodies change?",
+  "guessed": [],
+  "could_be": [
+   "the mothers got thinner while the calves grew"
+  ],
+  "fits": {
+   "The mothers and their calves both grew thinner": "no, the calf is living on milk",
+   "The mothers kept their size while their calves grew": "no, a mother that eats nothing and gives milk must lose fat",
+   "The mothers grew thinner while their calves grew": "could be: she turns her fat to milk",
+   "The mothers grew fatter while their calves grew": "no, she eats little or nothing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b01"
+ },
+ "e17946e489": {
+  "retell": "Salmon find their way back to their home branch. Half had their noses plugged. Of those with open noses nine in ten went back to the same branch. What share of the plugged ones did?",
+  "guessed": [
+   "That salmon who cannot smell still swim up one branch or the other, so guessing gives about half; the stem says 'splits in two', which is enough."
+  ],
+  "could_be": [
+   "about half, or six in ten",
+   "almost none",
+   "about nine in ten too",
+   "one in ten"
+  ],
+  "fits": {
+   "About three in ten": "no, less than chance has no reason, though 'they were lost' might seem to suit",
+   "About one in ten": "no, for that they would have to choose the wrong branch on purpose",
+   "About six in ten": "could be: near half, a coin toss between two branches",
+   "Almost nine in ten": "could be, if smell did not matter, but then why tell it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b25"
  }
 }

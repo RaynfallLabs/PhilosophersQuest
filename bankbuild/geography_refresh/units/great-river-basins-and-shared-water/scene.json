@@ -21,5 +21,47 @@
   "verdict": "gap",
   "needs": "As told, 'both oceans' fits better than the answer. Say that the Divide splits in two there and its branches run right round the basin, so that high ground stands on every side of it.",
   "batch": "s1_b03"
+ },
+ "f696b931aa": {
+  "retell": "Rain from many South American countries all drains to the Amazon's mouth. I am asked how large the land is that drains there.",
+  "guessed": [
+   "What sort of answer is wanted: a number of square km, a share of the continent, or a comparison with a country"
+  ],
+  "could_be": [
+   "About 7 million square km",
+   "About two-fifths of South America",
+   "Nearly as large as the 48 joined states",
+   "Larger than India"
+  ],
+  "fits": {
+   "Nearly as big as Australia": "could be, and parts of five countries with much of northern Brazil add up to something that size",
+   "Nearly as big as Russia": "no, because that would be nearly the whole of South America",
+   "Nearly as big as India": "no, if I judge the map well: half of Brazil alone is already more than that",
+   "Nearly as big as Mexico": "no, because that is much too small for the largest basin on Earth"
+  },
+  "left_asking": "What share of South America is that? The list of countries is enough to judge the size on a map.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "29d38e9673": {
+  "retell": "The Danube runs from Germany's Black Forest to the Black Sea and touches many countries, even a tiny bit of Moldova. I am asked how many countries.",
+  "guessed": [
+   "Nothing in the scene; the number is something to know or count on a map"
+  ],
+  "could_be": [
+   "Ten",
+   "Any number from about seven to twelve"
+  ],
+  "fits": {
+   "Twelve countries": "could be, unless the stem helps me count",
+   "Six countries": "no, because I can name about that many without trying",
+   "Ten countries": "could be, if I have learned the number",
+   "Eight countries": "could be, unless the stem helps me count"
+  },
+  "left_asking": "Which ten? That is what I would want to know.",
+  "verdict": "gap",
+  "needs": "A bare count that nothing in the stem leads to: 8, 10 and 12 all fit. Ask instead for something that a reader can reason or know, such as which four capitals stand on it, or name most of the countries and leave the last to be found.",
+  "batch": "s2_b04"
  }
 }

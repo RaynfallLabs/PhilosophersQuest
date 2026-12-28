@@ -20,5 +20,58 @@
   "verdict": "thin",
   "needs": "The stem gives neither the landmark's name nor its sea, and Scotland has such columns on Staffa while many readers know these only as 'in Ireland'. Name the Giant's Causeway, on the coast of the island of Ireland facing Scotland, and ask which country it is in.",
   "batch": "s2_b02"
+ },
+ "794b28ede0": {
+  "retell": "Boats on a great German river pass the Lorelei cliff and about 40 castles in a gorge. Which river?",
+  "guessed": [],
+  "could_be": [
+   "The Rhine"
+  ],
+  "fits": {
+   "the Moselle": "no, because the Lorelei is not on it, though it has castles",
+   "the Elbe": "no, because it is in the east and north",
+   "the Danube": "no, because it is in the south",
+   "the Rhine": "could be: the Lorelei and the castle gorge"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "e7be4a838a": {
+  "retell": "Swimming was banned in the river of Paris in 1923; Olympians raced in it in 2024 and the public returned in 2025. Which river?",
+  "guessed": [
+   "That it was banned because the water was foul or dangerous"
+  ],
+  "could_be": [
+   "The Seine"
+  ],
+  "fits": {
+   "the Seine": "could be: the river of Paris",
+   "the Garonne": "no, because it is Bordeaux's",
+   "the Rhône": "no, because it is Lyon's",
+   "the Loire": "no, because it is south of Paris"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
+ },
+ "f0a74b3cf7": {
+  "retell": "The river of central London rises and falls with the tide, and people search its mud for old things. Which river?",
+  "guessed": [],
+  "could_be": [
+   "The Thames"
+  ],
+  "fits": {
+   "the Thames": "could be: London's river",
+   "the Trent": "no, because it is Nottingham's",
+   "the Mersey": "no, because it is Liverpool's",
+   "the Severn": "no, because it is in the west"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
  }
 }

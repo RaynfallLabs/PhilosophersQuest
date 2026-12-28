@@ -1,50 +1,4 @@
 {
- "e04c78d932": {
-  "first": {
-   "question": "At dawn, the males of a troop of mantled howler monkeys roar from the treetops of a Central American rainforest, a deep, booming sound that rolls on for many minutes. What is the roaring mostly for?",
-   "answer": "Telling other troops where it is",
-   "choices": [
-    "Telling other troops where it is",
-    "Calling stray young back to the troop",
-    "Gathering the troop together to feed",
-    "Scaring birds off its fruit trees"
-   ],
-   "context": "A troop's roar tells the neighbouring troops where it is, and it can carry up to about 5 kilometres through the forest. Hearing each other, the troops can keep their distance, so they seldom meet and fight over the leaves and fruit they eat."
-  },
-  "first_hash": "7cf2728acc",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "7cf2728acc",
-    "was": {
-     "question": "At dawn, the males of a troop of mantled howler monkeys roar from the treetops of a Central American rainforest, a deep, booming sound that rolls on for many minutes. What is the roaring mostly for?",
-     "answer": "Telling other troops where it is",
-     "choices": [
-      "Telling other troops where it is",
-      "Calling stray young back to the troop",
-      "Gathering the troop together to feed",
-      "Scaring birds off its fruit trees"
-     ],
-     "context": "A troop's roar tells the neighbouring troops where it is, and it can carry up to about 5 kilometres through the forest. Hearing each other, the troops can keep their distance, so they seldom meet and fight over the leaves and fruit they eat."
-    },
-    "why": "Gathering to feed at dawn fitted as well; the stem now says how far the roar goes, who hears it and why they matter."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Gathering the troop to feed at dawn fits as well. Say that the roar carries for a kilometre or more, far beyond its own troop, that other troops live all round and want the same fruit trees, and that a fight could hurt both sides."
-  },
-  "check": {
-   "of": "79b082bcfbc1",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://nationalzoo.si.edu/node/6912",
-    "https://en.wikipedia.org/wiki/Mantled_howler"
-   ]
-  }
- },
  "1034990704": {
   "first": {
    "question": "An American alligator lives in a swamp pond in North Carolina, near the cold northern edge of where alligators live. One winter night the pond freezes over. How does the alligator keep breathing until the ice melts?",
@@ -135,6 +89,52 @@
    ]
   }
  },
+ "1c9c035f24": {
+  "first": {
+   "question": "At dawn, the males of a troop of mantled howler monkeys roar from the treetops of a Central American rainforest, a deep, booming sound that rolls on for many minutes. What is the roaring mostly for?",
+   "answer": "Telling other troops where it is",
+   "choices": [
+    "Telling other troops where it is",
+    "Calling stray young back to the troop",
+    "Gathering the troop together to feed",
+    "Scaring birds off its fruit trees"
+   ],
+   "context": "A troop's roar tells the neighbouring troops where it is, and it can carry up to about 5 kilometres through the forest. Hearing each other, the troops can keep their distance, so they seldom meet and fight over the leaves and fruit they eat."
+  },
+  "first_hash": "7cf2728acc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7cf2728acc",
+    "was": {
+     "question": "At dawn, the males of a troop of mantled howler monkeys roar from the treetops of a Central American rainforest, a deep, booming sound that rolls on for many minutes. What is the roaring mostly for?",
+     "answer": "Telling other troops where it is",
+     "choices": [
+      "Telling other troops where it is",
+      "Calling stray young back to the troop",
+      "Gathering the troop together to feed",
+      "Scaring birds off its fruit trees"
+     ],
+     "context": "A troop's roar tells the neighbouring troops where it is, and it can carry up to about 5 kilometres through the forest. Hearing each other, the troops can keep their distance, so they seldom meet and fight over the leaves and fruit they eat."
+    },
+    "why": "Gathering to feed at dawn fitted as well; the stem now says how far the roar goes, who hears it and why they matter."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Gathering the troop to feed at dawn fits as well. Say that the roar carries for a kilometre or more, far beyond its own troop, that other troops live all round and want the same fruit trees, and that a fight could hurt both sides."
+  },
+  "check": {
+   "of": "868291f6efba",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://nationalzoo.si.edu/node/6912",
+    "https://en.wikipedia.org/wiki/Mantled_howler"
+   ]
+  }
+ },
  "f84f26ca30": {
   "first": {
    "question": "A great blue heron spends its days wading in the shallows of a marsh, stabbing fish with its long, sharp bill. Where does it usually build its nest?",
@@ -171,7 +171,7 @@
    "needs": "Everything in the stem points down to the reeds and the water. Say what the nest must be safe from (raccoons and other hunters on the ground take eggs and chicks), and that many herons nest close together."
   },
   "check": {
-   "of": "e91efecae620",
+   "of": "1b5485d99c32",
    "round": "k1",
    "verdict": "pass",
    "why": "",

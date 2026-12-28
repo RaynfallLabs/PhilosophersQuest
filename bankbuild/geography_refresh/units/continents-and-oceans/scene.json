@@ -32,5 +32,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "1ab50759b7": {
+  "retell": "One continent, the largest, holds about three in five of all people. Which?",
+  "guessed": [],
+  "could_be": [
+   "Asia"
+  ],
+  "fits": {
+   "Africa": "no, because it holds under a fifth",
+   "Asia": "could be: the largest in land and people",
+   "North America": "no, because it holds far fewer",
+   "Europe": "no, because it is small"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
+ },
+ "6be7e02e77": {
+  "retell": "The smallest and shallowest ocean is almost all covered in sea ice each winter. Which?",
+  "guessed": [],
+  "could_be": [
+   "The Arctic Ocean"
+  ],
+  "fits": {
+   "the Atlantic Ocean": "no, because it is the second largest",
+   "the Southern Ocean": "no, because it is not the smallest or shallowest, though it has sea ice",
+   "the Indian Ocean": "no, because it is warm",
+   "the Arctic Ocean": "could be: the smallest, round the North Pole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
  }
 }

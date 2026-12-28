@@ -1,29 +1,4 @@
 {
- "bbd49e42c7": {
-  "retell": "A flightless green parrot freezes when it senses danger; that worked against hunting birds, but not against stoats and cats that people brought. Why not?",
-  "guessed": [
-   "that birds of prey hunt by sight and look for movement",
-   "that stoats and cats hunt by smell",
-   "that the parrot's green matches the plants"
-  ],
-  "could_be": [
-   "stoats and cats find it by smell",
-   "they hunt at night when it is active",
-   "they are too quick",
-   "they climb and get at its nest",
-   "it does not know them as danger"
-  ],
-  "fits": {
-   "They hunt in pairs, and one flushes it out": "no, because cats and stoats hunt alone",
-   "They hunt by heat, and its body is warm": "no, because only some snakes and the like can sense heat",
-   "They hunt by smell, and its scent is strong": "yes: keeping still hides it from eyes, not from noses",
-   "They see colour, and its green shows up": "no, because the birds of prey see colour better, and moss green blends in"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b08"
- },
  "08f3caa8ec": {
   "retell": "A flightless mouse-like wren died out on New Zealand's main islands after people and rats came about 1280, but lasted on tiny Stephens Island until cats came in 1894; why did it last there?",
   "guessed": [],
@@ -140,27 +115,6 @@
   "needs": "",
   "batch": "r4_b05"
  },
- "dd3aa716b8": {
-  "retell": "Huge elephants reached Sicily, where there were no lions, wolves, hyenas or people, and over generations shrank to a metre tall. What good was it to be small?",
-  "guessed": [
-   "That food on an island is limited"
-  ],
-  "could_be": [
-   "It needed less food, on an island where food could run short",
-   "It kept cooler",
-   "It could breed younger"
-  ],
-  "fits": {
-   "It could stay warmer on cold nights": "no, because a small body loses heat faster",
-   "It could live on much less food": "yes, a small body needs less, and size was no longer needed against hunters",
-   "It could swim home more easily": "no, because nothing says that they went home",
-   "It could hide better from hunters": "no, because there were no hunters"
-  },
-  "left_asking": "Was food short there? An island holds only so much, and no hunters means no gain in being big",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b05"
- },
  "79812d5d07": {
   "retell": "Madagascar's native meat-eaters were thought to come from several crossings; genes show them all closer to each other than to anything elsewhere.",
   "guessed": [
@@ -198,5 +152,51 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b04"
+ },
+ "bbd49e42c7": {
+  "retell": "A flightless green parrot freezes when it senses danger; that worked against hunting birds, but not against stoats and cats that people brought. Why not?",
+  "guessed": [
+   "that birds of prey hunt by sight and look for movement",
+   "that stoats and cats hunt by smell",
+   "that the parrot's green matches the plants"
+  ],
+  "could_be": [
+   "stoats and cats find it by smell",
+   "they hunt at night when it is active",
+   "they are too quick",
+   "they climb and get at its nest",
+   "it does not know them as danger"
+  ],
+  "fits": {
+   "They hunt in pairs, and one flushes it out": "no, because cats and stoats hunt alone",
+   "They hunt by heat, and its body is warm": "no, because only some snakes and the like can sense heat",
+   "They hunt by smell, and its scent is strong": "yes: keeping still hides it from eyes, not from noses",
+   "They see color, and its green shows up": "no, because the birds of prey see colour better, and moss green blends in"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b08"
+ },
+ "09048ca517": {
+  "retell": "Huge elephants reached Sicily, where there were no lions, wolves, hyenas or people, and over generations shrank to a metre tall. What good was it to be small?",
+  "guessed": [
+   "That food on an island is limited"
+  ],
+  "could_be": [
+   "It needed less food, on an island where food could run short",
+   "It kept cooler",
+   "It could breed younger"
+  ],
+  "fits": {
+   "It could stay warmer on cold nights": "no, because a small body loses heat faster",
+   "It could live on much less food": "yes, a small body needs less, and size was no longer needed against hunters",
+   "It could swim home more easily": "no, because nothing says that they went home",
+   "It could hide better from hunters": "no, because there were no hunters"
+  },
+  "left_asking": "Was food short there? An island holds only so much, and no hunters means no gain in being big",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
  }
 }

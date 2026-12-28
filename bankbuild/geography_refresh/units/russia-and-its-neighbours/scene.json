@@ -71,5 +71,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "966127f15b": {
+  "retell": "A Russian city lifts its bridges at night for ships and has the Hermitage museum in the Winter Palace on the river. I am to name the city.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Saint Petersburg"
+  ],
+  "fits": {
+   "St. Petersburg": "could be, and the Hermitage and Winter Palace are there",
+   "Moscow": "no, because the Hermitage is not there",
+   "Volgograd": "no, because the Hermitage is not there",
+   "Yekaterinburg": "no, because it is in the Urals, without the Hermitage"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "835f25c54c": {
+  "retell": "A flat, landlocked country of forest and marsh on Russia's western side owns most of an ancient forest, the Białowieża. Name the country.",
+  "guessed": [
+   "That the rest of the forest is in some other country (Poland), which the stem does not say"
+  ],
+  "could_be": [
+   "Belarus"
+  ],
+  "fits": {
+   "Belarus": "could be: the only one of the four with no coast",
+   "Ukraine": "no, because it has a Black Sea coast",
+   "Latvia": "no, because it is on the Baltic",
+   "Lithuania": "no, because it has a short Baltic coast"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
  }
 }

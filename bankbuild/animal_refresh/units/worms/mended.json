@@ -1,50 +1,4 @@
 {
- "a59666d38c": {
-  "first": {
-   "question": "A planarian, about as long as a fingernail, glides smoothly across the underside of a stone in a cool stream. Two dark eyespots sit on top of its wedge-shaped head. Which group of animals does it belong to?",
-   "answer": "Flatworms",
-   "choices": [
-    "Flatworms",
-    "Roundworms",
-    "Segmented worms",
-    "Molluscs"
-   ],
-   "context": "A planarian is a flatworm, its body thin and flat from top to bottom, and it glides on tiny beating hairs on its underside. The flatworms also include the flukes and tapeworms that live inside other animals. Its eyespots cannot make pictures: they only sense light, and a planarian creeps away from it."
-  },
-  "first_hash": "f99215e797",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f99215e797",
-    "was": {
-     "question": "A planarian, about as long as a fingernail, glides smoothly across the underside of a stone in a cool stream. Two dark eyespots sit on top of its wedge-shaped head. Which group of animals does it belong to?",
-     "answer": "Flatworms",
-     "choices": [
-      "Flatworms",
-      "Roundworms",
-      "Segmented worms",
-      "Molluscs"
-     ],
-     "context": "A planarian is a flatworm, its body thin and flat from top to bottom, and it glides on tiny beating hairs on its underside. The flatworms also include the flukes and tapeworms that live inside other animals. Its eyespots cannot make pictures: they only sense light, and a planarian creeps away from it."
-    },
-    "why": "The stem never said what its body was like behind the head, so a slug or a leech fitted; it now has the ribbon shape and no legs, shell or rings."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The stem never says what its body is like behind the head, so a slug or a leech fits. Say that it is soft, with no shell, no legs and no rings, and (without the word flat) that it is hardly thicker than a sheet of paper."
-  },
-  "check": {
-   "of": "82df51f56d7d",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://grokipedia.com/page/Planarian",
-    "https://grokipedia.com/page/Flatworm"
-   ]
-  }
- },
  "aa08c021e6": {
   "first": {
    "question": "A diver on a tropical reef sees tiny spiral 'fir trees' in red, blue and yellow poking out of a coral head. When her shadow falls across them, they vanish in less than a second. What are the spirals?",
@@ -134,67 +88,6 @@
    "sources": [
     "https://grokipedia.com/page/Onychophora",
     "https://australian.museum/Velvet-worm"
-   ]
-  }
- },
- "0ce77699c3": {
-  "first": {
-   "question": "The soil under one square metre of a grassy meadow can hold more than a million tiny wriggling animals, most of them too small to see clearly without a microscope. Which group do nearly all of them belong to?",
-   "answer": "Roundworms",
-   "choices": [
-    "Roundworms",
-    "Flatworms",
-    "Segmented worms",
-    "Insect larvae"
-   ],
-   "context": "Nearly all of them are roundworms, or nematodes: smooth worms, round in cross-section and tapered at both ends, with no segments. They are counted among the most numerous animals on Earth: a 2019 estimate put about 57 billion of them in the world's topsoil for every person then alive."
-  },
-  "first_hash": "cdb476120b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "cdb476120b",
-    "was": {
-     "question": "The soil under one square metre of a grassy meadow can hold more than a million tiny wriggling animals, most of them too small to see clearly without a microscope. Which group do nearly all of them belong to?",
-     "answer": "Roundworms",
-     "choices": [
-      "Roundworms",
-      "Flatworms",
-      "Segmented worms",
-      "Insect larvae"
-     ],
-     "context": "Nearly all of them are roundworms, or nematodes: smooth worms, round in cross-section and tapered at both ends, with no segments. They are counted among the most numerous animals on Earth: a 2019 estimate put about 57 billion of them in the world's topsoil for every person then alive."
-    },
-    "why": "'Wriggling' suited all four groups; the stem now gives the thread shape, the pointed ends and the lack of rings and legs, which shut out the other three."
-   },
-   {
-    "round": "p2",
-    "from": "80b52115c5",
-    "was": {
-     "question": "The soil of a grassy meadow is full of tiny wriggling animals. More than a million can live under one square metre, most of them too small to see clearly without a microscope. Nearly all of them have the same shape. Each is like a snip of thread, smooth all over, with a point at each end. It has no legs, and there are no rings on its body. Which group do they belong to?",
-     "answer": "Roundworms",
-     "choices": [
-      "Roundworms",
-      "Flatworms",
-      "Segmented worms",
-      "Insect larvae"
-     ],
-     "context": "They are roundworms, also called nematodes. Cut one across and the slice is a circle, while a flatworm is flat like a ribbon. A segmented worm, such as an earthworm, is built of rings. Roundworms are among the most numerous animals on Earth: a 2019 estimate put about 57 billion of them in the world's topsoil for every person then alive."
-    },
-    "why": "tapered; many heads are blunt; many have fine skin rings"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "'Wriggling' is the only mark given, and it suits all four. Say what they look like: smooth, thin as a thread and pointed at both ends, with no rings and no legs, and round if cut across."
-  },
-  "check": {
-   "of": "f2b3b2aa2ce6",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Nematode"
    ]
   }
  },
@@ -320,67 +213,6 @@
    ]
   }
  },
- "23d0c4c782": {
-  "first": {
-   "question": "A bobbit worm, which can grow nearly three metres long, lies buried in the sand of a warm sea floor with only its head showing. Five thin feelers stick up from the head. A small fish brushes one of them. What does the worm do?",
-   "answer": "It snaps the fish up in its jaws",
-   "choices": [
-    "It snaps the fish up in its jaws",
-    "It stings the fish with its feelers",
-    "It glues the fish down with slime",
-    "It sucks the fish in through its mouth"
-   ],
-   "context": "The bobbit worm is an ambush hunter. Its feelers sense the touch, and it strikes from the sand with sharp, scissor-like jaws, strong enough to cut some fish in half, then drags its catch down into its burrow. No venom in its bite has been confirmed."
-  },
-  "first_hash": "30de4382d6",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "30de4382d6",
-    "was": {
-     "question": "A bobbit worm, which can grow nearly three metres long, lies buried in the sand of a warm sea floor with only its head showing. Five thin feelers stick up from the head. A small fish brushes one of them. What does the worm do?",
-     "answer": "It snaps the fish up in its jaws",
-     "choices": [
-      "It snaps the fish up in its jaws",
-      "It stings the fish with its feelers",
-      "It glues the fish down with slime",
-      "It sucks the fish in through its mouth"
-     ],
-     "context": "The bobbit worm is an ambush hunter. Its feelers sense the touch, and it strikes from the sand with sharp, scissor-like jaws, strong enough to cut some fish in half, then drags its catch down into its burrow. No venom in its bite has been confirmed."
-    },
-    "why": "Stinging or sucking fitted as well; the stem now says that it waits for food, that the feelers sense, and that the strike can cut a fish in two, which only jaws could do."
-   },
-   {
-    "round": "p2",
-    "from": "003f43c67f",
-    "was": {
-     "question": "A bobbit worm can grow nearly three metres long, but little of it shows. It lies buried in the sand of a warm sea floor with only its head sticking out, and waits for food to come by. Five thin feelers on its head sense anything that passes. A small fish brushes one. The worm strikes in a flash, so hard that it sometimes cuts a fish in half. What does it catch the fish with?",
-     "answer": "Its snapping jaws",
-     "choices": [
-      "Its snapping jaws",
-      "Its stinging feelers",
-      "Its sticky slime",
-      "Its sucking mouth"
-     ],
-     "context": "The bobbit worm is an ambush hunter: it hides and waits. Its sharp jaws open wide and close like scissors, and after the strike it drags its catch down into its burrow. The feelers only tell it when to strike. Nobody has yet shown for certain that its bite has any venom."
-    },
-    "why": "'anything' is too sweeping"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that the worm is an ambush hunter of fish and what it hunts with: the feelers only feel, they cannot sting, and something hard and sharp lies open at its head. As told, stinging or sucking the fish in fits as well."
-  },
-  "check": {
-   "of": "6e7d02dfaec3",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Eunice_aphroditois"
-   ]
-  }
- },
  "3d702ce1b0": {
   "first": {
    "question": "Eggs of the sheep liver fluke, a flatworm, pass out in a sheep's dung. In fresh water an egg hatches into a tiny larva that swims off. Before it can grow up in another sheep, it must first live and multiply inside a different animal. Which animal?",
@@ -439,6 +271,174 @@
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Fasciola_hepatica"
+   ]
+  }
+ },
+ "16bc347ead": {
+  "first": {
+   "question": "The soil under one square metre of a grassy meadow can hold more than a million tiny wriggling animals, most of them too small to see clearly without a microscope. Which group do nearly all of them belong to?",
+   "answer": "Roundworms",
+   "choices": [
+    "Roundworms",
+    "Flatworms",
+    "Segmented worms",
+    "Insect larvae"
+   ],
+   "context": "Nearly all of them are roundworms, or nematodes: smooth worms, round in cross-section and tapered at both ends, with no segments. They are counted among the most numerous animals on Earth: a 2019 estimate put about 57 billion of them in the world's topsoil for every person then alive."
+  },
+  "first_hash": "cdb476120b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cdb476120b",
+    "was": {
+     "question": "The soil under one square metre of a grassy meadow can hold more than a million tiny wriggling animals, most of them too small to see clearly without a microscope. Which group do nearly all of them belong to?",
+     "answer": "Roundworms",
+     "choices": [
+      "Roundworms",
+      "Flatworms",
+      "Segmented worms",
+      "Insect larvae"
+     ],
+     "context": "Nearly all of them are roundworms, or nematodes: smooth worms, round in cross-section and tapered at both ends, with no segments. They are counted among the most numerous animals on Earth: a 2019 estimate put about 57 billion of them in the world's topsoil for every person then alive."
+    },
+    "why": "'Wriggling' suited all four groups; the stem now gives the thread shape, the pointed ends and the lack of rings and legs, which shut out the other three."
+   },
+   {
+    "round": "p2",
+    "from": "80b52115c5",
+    "was": {
+     "question": "The soil of a grassy meadow is full of tiny wriggling animals. More than a million can live under one square metre, most of them too small to see clearly without a microscope. Nearly all of them have the same shape. Each is like a snip of thread, smooth all over, with a point at each end. It has no legs, and there are no rings on its body. Which group do they belong to?",
+     "answer": "Roundworms",
+     "choices": [
+      "Roundworms",
+      "Flatworms",
+      "Segmented worms",
+      "Insect larvae"
+     ],
+     "context": "They are roundworms, also called nematodes. Cut one across and the slice is a circle, while a flatworm is flat like a ribbon. A segmented worm, such as an earthworm, is built of rings. Roundworms are among the most numerous animals on Earth: a 2019 estimate put about 57 billion of them in the world's topsoil for every person then alive."
+    },
+    "why": "tapered; many heads are blunt; many have fine skin rings"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Wriggling' is the only mark given, and it suits all four. Say what they look like: smooth, thin as a thread and pointed at both ends, with no rings and no legs, and round if cut across."
+  },
+  "check": {
+   "of": "bc8b4d108143",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nematode"
+   ]
+  }
+ },
+ "a59666d38c": {
+  "first": {
+   "question": "A planarian, about as long as a fingernail, glides smoothly across the underside of a stone in a cool stream. Two dark eyespots sit on top of its wedge-shaped head. Which group of animals does it belong to?",
+   "answer": "Flatworms",
+   "choices": [
+    "Flatworms",
+    "Roundworms",
+    "Segmented worms",
+    "Molluscs"
+   ],
+   "context": "A planarian is a flatworm, its body thin and flat from top to bottom, and it glides on tiny beating hairs on its underside. The flatworms also include the flukes and tapeworms that live inside other animals. Its eyespots cannot make pictures: they only sense light, and a planarian creeps away from it."
+  },
+  "first_hash": "f99215e797",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f99215e797",
+    "was": {
+     "question": "A planarian, about as long as a fingernail, glides smoothly across the underside of a stone in a cool stream. Two dark eyespots sit on top of its wedge-shaped head. Which group of animals does it belong to?",
+     "answer": "Flatworms",
+     "choices": [
+      "Flatworms",
+      "Roundworms",
+      "Segmented worms",
+      "Molluscs"
+     ],
+     "context": "A planarian is a flatworm, its body thin and flat from top to bottom, and it glides on tiny beating hairs on its underside. The flatworms also include the flukes and tapeworms that live inside other animals. Its eyespots cannot make pictures: they only sense light, and a planarian creeps away from it."
+    },
+    "why": "The stem never said what its body was like behind the head, so a slug or a leech fitted; it now has the ribbon shape and no legs, shell or rings."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says what its body is like behind the head, so a slug or a leech fits. Say that it is soft, with no shell, no legs and no rings, and (without the word flat) that it is hardly thicker than a sheet of paper."
+  },
+  "check": {
+   "of": "c202025ba32f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Planarian",
+    "https://grokipedia.com/page/Flatworm"
+   ]
+  }
+ },
+ "aac148bc00": {
+  "first": {
+   "question": "A bobbit worm, which can grow nearly three metres long, lies buried in the sand of a warm sea floor with only its head showing. Five thin feelers stick up from the head. A small fish brushes one of them. What does the worm do?",
+   "answer": "It snaps the fish up in its jaws",
+   "choices": [
+    "It snaps the fish up in its jaws",
+    "It stings the fish with its feelers",
+    "It glues the fish down with slime",
+    "It sucks the fish in through its mouth"
+   ],
+   "context": "The bobbit worm is an ambush hunter. Its feelers sense the touch, and it strikes from the sand with sharp, scissor-like jaws, strong enough to cut some fish in half, then drags its catch down into its burrow. No venom in its bite has been confirmed."
+  },
+  "first_hash": "30de4382d6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "30de4382d6",
+    "was": {
+     "question": "A bobbit worm, which can grow nearly three metres long, lies buried in the sand of a warm sea floor with only its head showing. Five thin feelers stick up from the head. A small fish brushes one of them. What does the worm do?",
+     "answer": "It snaps the fish up in its jaws",
+     "choices": [
+      "It snaps the fish up in its jaws",
+      "It stings the fish with its feelers",
+      "It glues the fish down with slime",
+      "It sucks the fish in through its mouth"
+     ],
+     "context": "The bobbit worm is an ambush hunter. Its feelers sense the touch, and it strikes from the sand with sharp, scissor-like jaws, strong enough to cut some fish in half, then drags its catch down into its burrow. No venom in its bite has been confirmed."
+    },
+    "why": "Stinging or sucking fitted as well; the stem now says that it waits for food, that the feelers sense, and that the strike can cut a fish in two, which only jaws could do."
+   },
+   {
+    "round": "p2",
+    "from": "003f43c67f",
+    "was": {
+     "question": "A bobbit worm can grow nearly three metres long, but little of it shows. It lies buried in the sand of a warm sea floor with only its head sticking out, and waits for food to come by. Five thin feelers on its head sense anything that passes. A small fish brushes one. The worm strikes in a flash, so hard that it sometimes cuts a fish in half. What does it catch the fish with?",
+     "answer": "Its snapping jaws",
+     "choices": [
+      "Its snapping jaws",
+      "Its stinging feelers",
+      "Its sticky slime",
+      "Its sucking mouth"
+     ],
+     "context": "The bobbit worm is an ambush hunter: it hides and waits. Its sharp jaws open wide and close like scissors, and after the strike it drags its catch down into its burrow. The feelers only tell it when to strike. Nobody has yet shown for certain that its bite has any venom."
+    },
+    "why": "'anything' is too sweeping"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the worm is an ambush hunter of fish and what it hunts with: the feelers only feel, they cannot sting, and something hard and sharp lies open at its head. As told, stinging or sucking the fish in fits as well."
+  },
+  "check": {
+   "of": "65384fced701",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eunice_aphroditois"
    ]
   }
  }

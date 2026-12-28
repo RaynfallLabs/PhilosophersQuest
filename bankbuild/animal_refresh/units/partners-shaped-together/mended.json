@@ -1,53 +1,4 @@
 {
- "dd48af4ca5": {
-  "first": {
-   "question": "James Bateman, an orchid grower, sent Charles Darwin flowers of a star orchid from Madagascar. Each had a spur about 29 cm long, with nectar only in its bottom 4 cm. 'Good Heavens what insect can suck it,' Darwin wrote to a friend. In his 1862 book on orchids, what did he predict must live in Madagascar?",
-   "answer": "A moth with a tongue nearly as long as the spur",
-   "choices": [
-    "A moth with a tongue nearly as long as the spur",
-    "A butterfly with a tongue nearly as long as the spur",
-    "A bee with a tongue nearly as long as the spur",
-    "A fly with a tongue nearly as long as the spur"
-   ],
-   "context": "Darwin predicted moths with tongues 25 to 28 cm long. Alfred Russel Wallace backed him in 1867 and named a hawk moth as the likely partner; in 1903 a Madagascar hawk moth with a tongue long enough to reach the nectar was named praedicta, 'predicted', and in the 1990s Lutz Wasserthal recorded it at the orchid by night with night-vision cameras."
-  },
-  "first_hash": "0fdf79a41a",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "0fdf79a41a",
-    "was": {
-     "question": "James Bateman, an orchid grower, sent Charles Darwin flowers of a star orchid from Madagascar. Each had a spur about 29 cm long, with nectar only in its bottom 4 cm. 'Good Heavens what insect can suck it,' Darwin wrote to a friend. In his 1862 book on orchids, what did he predict must live in Madagascar?",
-     "answer": "A moth with a tongue nearly as long as the spur",
-     "choices": [
-      "A moth with a tongue nearly as long as the spur",
-      "A butterfly with a tongue nearly as long as the spur",
-      "A bee with a tongue nearly as long as the spur",
-      "A fly with a tongue nearly as long as the spur"
-     ],
-     "context": "Darwin predicted moths with tongues 25 to 28 cm long. Alfred Russel Wallace backed him in 1867 and named a hawk moth as the likely partner; in 1903 a Madagascar hawk moth with a tongue long enough to reach the nectar was named praedicta, 'predicted', and in the 1990s Lutz Wasserthal recorded it at the orchid by night with night-vision cameras."
-    },
-    "why": "All four choices had the same tongue, so only the sort of insect was asked and nothing settled it. The prediction is now told, with what the orchid needs, and the question asks for Darwin's reason (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The length of the tongue is given in all four choices, so only the sort of insect is asked, and nothing told settles it. Say that the flower is white and gives off its sweet smell only after dark."
-  },
-  "check": {
-   "of": "c1f866c95003",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://wallacefund.myspecies.info/sites/wallacefund.myspecies.info/files/Beccaloni.2017.WallacesMoth%26DarwinsOrchid.pdf",
-    "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html",
-    "https://www.pbs.org/wgbh/nova/id/pred-13.html",
-    "https://grokipedia.com/page/Xanthopan",
-    "https://www.botanic.cam.ac.uk/the-garden/plant-list/angraecum-sesquipedale"
-   ]
-  }
- },
  "f9832a6eed": {
   "first": {
    "question": "Darwin argued that his Madagascar orchid and its moth had been in a race for many generations, the orchid's spur and the moth's tongue each growing longer. By his reasoning, why would a spur a little longer than the moth's tongue help the orchid leave more seeds?",
@@ -311,84 +262,6 @@
    ]
   }
  },
- "b68cca4466": {
-  "first": {
-   "question": "Thirty-seven passionflowers of the high Andes hide their nectar in tubes so long that only the sword-billed hummingbird, with a bill 8 to 12 cm long, can pollinate them. Susanne Renner's team built a family tree of these passionflowers and their relatives, showing which kinds branched from which. What became of the sword-bill partnership along its branches?",
-   "answer": "Some lines later dropped it for bats or other birds",
-   "choices": [
-    "Some lines later dropped it for bats or other birds",
-    "Every line kept it, its tubes growing ever longer",
-    "It arose again and again, in one line after another",
-    "It arose late, in only the newest lines of all"
-   ],
-   "context": "The long tubes and the sword-bill partnership arose early, perhaps about 11 million years ago, but several lines later broke away: some turned to bats, with shorter, pale greenish flowers, and others to short-billed hummingbirds. The sword-billed hummingbird is the only bird whose bill is longer than the rest of its body, tail aside."
-  },
-  "first_hash": "44d9d0b594",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "44d9d0b594",
-    "was": {
-     "question": "Thirty-seven passionflowers of the high Andes hide their nectar in tubes so long that only the sword-billed hummingbird, with a bill 8 to 12 cm long, can pollinate them. Susanne Renner's team built a family tree of these passionflowers and their relatives, showing which kinds branched from which. What became of the sword-bill partnership along its branches?",
-     "answer": "Some lines later dropped it for bats or other birds",
-     "choices": [
-      "Some lines later dropped it for bats or other birds",
-      "Every line kept it, its tubes growing ever longer",
-      "It arose again and again, in one line after another",
-      "It arose late, in only the newest lines of all"
-     ],
-     "context": "The long tubes and the sword-bill partnership arose early, perhaps about 11 million years ago, but several lines later broke away: some turned to bats, with shorter, pale greenish flowers, and others to short-billed hummingbirds. The sword-billed hummingbird is the only bird whose bill is longer than the rest of its body, tail aside."
-    },
-    "why": "Nothing said that any relative has another visitor today. The stem now gives the short tubes and the pale night flowers of the later kinds, from which the change can be worked out."
-   },
-   {
-    "round": "p2",
-    "from": "b68cca4466",
-    "was": {
-     "question": "Thirty-seven kinds of passionflower in the high Andes hide their nectar in very long tubes. They cannot make seeds with their own pollen, and only one animal can reach the nectar and carry pollen from flower to flower: the sword-billed hummingbird, whose bill is 8 to 12 centimetres long. Susanne Renner's team built a family tree of these flowers and their relatives. It showed that the long tubes and the tie with the sword-bill came early. Yet some later kinds, which sprang from long-tubed ones, have short tubes. Some of those have pale green flowers that show up well at night. What had happened in those lines?",
-     "answer": "They had changed partners, to bats or to other birds",
-     "choices": [
-      "They had changed partners, to bats or to other birds",
-      "They had given up partners, and made seeds alone",
-      "They had kept their partner, but its bill had shrunk",
-      "They had not yet found a partner of any kind"
-     ],
-     "context": "In the last few million years several lines broke their tie with the sword-bill. Bats carry the pollen of some of them, the ones with pale flowers, and hummingbirds with short bills carry the pollen of the rest. Biologists used to think that so close a partnership could only grow closer. But a plant that depends on one bird can die out wherever that bird is lost. Renner's team thinks that the rising Andes may have cut some of the flowers off from theirs."
-    },
-    "why": "the team's own account"
-   },
-   {
-    "round": "p3",
-    "from": "b68cca4466",
-    "was": {
-     "question": "Thirty-seven kinds of passionflower in the high Andes hide their nectar in very long tubes. They cannot make seeds with their own pollen, and only one animal can reach the nectar and carry pollen from flower to flower: the sword-billed hummingbird, whose bill is 8 to 12 centimetres long. Susanne Renner's team built a family tree of these flowers and their relatives. It showed that the long tubes and the tie with the sword-bill came early. Yet some later kinds, which sprang from long-tubed ones, have short tubes. Some of those have pale green flowers that show up well at night. What had happened in those lines?",
-     "answer": "They had changed partners, to bats or to other birds",
-     "choices": [
-      "They had changed partners, to bats or to other birds",
-      "They had given up partners, and made seeds alone",
-      "They had kept their partner, but its bill had shrunk",
-      "They had not yet found a partner of any kind"
-     ],
-     "context": "In the last few million years several lines broke their tie with the sword-bill. Bats carry the pollen of some of them, the ones with pale flowers, and hummingbirds with short bills carry the pollen of the rest. Biologists used to think that so close a partnership could only grow closer. But a plant that depends on one bird can die out wherever that bird is lost. Renner's team thinks that the land was changing as the Andes rose, and that this set off the change of partners."
-    },
-    "why": "team ties Andes to barriers"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing says that any of the relatives has another visitor today. Say: 'The tree showed that the long tubes arose once, long ago. Yet some kinds that sprang from the long-tubed ones have short tubes today, or wide flowers that open at night.' Then a kid can work out what happened, and 'every line kept it' and 'again and again' are ruled out."
-  },
-  "check": {
-   "of": "cc061d6eb10c",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://phys.org/news/2014-10-evolutionary-cul-de-sac.html",
-    "https://en.wikipedia.org/wiki/Sword-billed_hummingbird"
-   ]
-  }
- },
  "76ba736eee": {
   "first": {
    "question": "A southern cassowary swallows the big fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia, and drops the seeds whole in its dung hours later. Bruce Webber and Ian Woodrow found that many of the tree's seeds lost the power to sprout, and that passing through the bird seemed to cut that loss. What did they find was spoiling the seeds?",
@@ -464,6 +337,133 @@
    "sources": [
     "https://aff.org.au/wp-content/uploads/Webber_Ryparosa_final.pdf",
     "https://aff.org.au/?p=1089"
+   ]
+  }
+ },
+ "c03f67b47f": {
+  "first": {
+   "question": "James Bateman, an orchid grower, sent Charles Darwin flowers of a star orchid from Madagascar. Each had a spur about 29 cm long, with nectar only in its bottom 4 cm. 'Good Heavens what insect can suck it,' Darwin wrote to a friend. In his 1862 book on orchids, what did he predict must live in Madagascar?",
+   "answer": "A moth with a tongue nearly as long as the spur",
+   "choices": [
+    "A moth with a tongue nearly as long as the spur",
+    "A butterfly with a tongue nearly as long as the spur",
+    "A bee with a tongue nearly as long as the spur",
+    "A fly with a tongue nearly as long as the spur"
+   ],
+   "context": "Darwin predicted moths with tongues 25 to 28 cm long. Alfred Russel Wallace backed him in 1867 and named a hawk moth as the likely partner; in 1903 a Madagascar hawk moth with a tongue long enough to reach the nectar was named praedicta, 'predicted', and in the 1990s Lutz Wasserthal recorded it at the orchid by night with night-vision cameras."
+  },
+  "first_hash": "0fdf79a41a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0fdf79a41a",
+    "was": {
+     "question": "James Bateman, an orchid grower, sent Charles Darwin flowers of a star orchid from Madagascar. Each had a spur about 29 cm long, with nectar only in its bottom 4 cm. 'Good Heavens what insect can suck it,' Darwin wrote to a friend. In his 1862 book on orchids, what did he predict must live in Madagascar?",
+     "answer": "A moth with a tongue nearly as long as the spur",
+     "choices": [
+      "A moth with a tongue nearly as long as the spur",
+      "A butterfly with a tongue nearly as long as the spur",
+      "A bee with a tongue nearly as long as the spur",
+      "A fly with a tongue nearly as long as the spur"
+     ],
+     "context": "Darwin predicted moths with tongues 25 to 28 cm long. Alfred Russel Wallace backed him in 1867 and named a hawk moth as the likely partner; in 1903 a Madagascar hawk moth with a tongue long enough to reach the nectar was named praedicta, 'predicted', and in the 1990s Lutz Wasserthal recorded it at the orchid by night with night-vision cameras."
+    },
+    "why": "All four choices had the same tongue, so only the sort of insect was asked and nothing settled it. The prediction is now told, with what the orchid needs, and the question asks for Darwin's reason (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The length of the tongue is given in all four choices, so only the sort of insect is asked, and nothing told settles it. Say that the flower is white and gives off its sweet smell only after dark."
+  },
+  "check": {
+   "of": "e5ce9589eaba",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://wallacefund.myspecies.info/sites/wallacefund.myspecies.info/files/Beccaloni.2017.WallacesMoth%26DarwinsOrchid.pdf",
+    "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html",
+    "https://www.pbs.org/wgbh/nova/id/pred-13.html",
+    "https://grokipedia.com/page/Xanthopan",
+    "https://www.botanic.cam.ac.uk/the-garden/plant-list/angraecum-sesquipedale"
+   ]
+  }
+ },
+ "38c1acc350": {
+  "first": {
+   "question": "Thirty-seven passionflowers of the high Andes hide their nectar in tubes so long that only the sword-billed hummingbird, with a bill 8 to 12 cm long, can pollinate them. Susanne Renner's team built a family tree of these passionflowers and their relatives, showing which kinds branched from which. What became of the sword-bill partnership along its branches?",
+   "answer": "Some lines later dropped it for bats or other birds",
+   "choices": [
+    "Some lines later dropped it for bats or other birds",
+    "Every line kept it, its tubes growing ever longer",
+    "It arose again and again, in one line after another",
+    "It arose late, in only the newest lines of all"
+   ],
+   "context": "The long tubes and the sword-bill partnership arose early, perhaps about 11 million years ago, but several lines later broke away: some turned to bats, with shorter, pale greenish flowers, and others to short-billed hummingbirds. The sword-billed hummingbird is the only bird whose bill is longer than the rest of its body, tail aside."
+  },
+  "first_hash": "44d9d0b594",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "44d9d0b594",
+    "was": {
+     "question": "Thirty-seven passionflowers of the high Andes hide their nectar in tubes so long that only the sword-billed hummingbird, with a bill 8 to 12 cm long, can pollinate them. Susanne Renner's team built a family tree of these passionflowers and their relatives, showing which kinds branched from which. What became of the sword-bill partnership along its branches?",
+     "answer": "Some lines later dropped it for bats or other birds",
+     "choices": [
+      "Some lines later dropped it for bats or other birds",
+      "Every line kept it, its tubes growing ever longer",
+      "It arose again and again, in one line after another",
+      "It arose late, in only the newest lines of all"
+     ],
+     "context": "The long tubes and the sword-bill partnership arose early, perhaps about 11 million years ago, but several lines later broke away: some turned to bats, with shorter, pale greenish flowers, and others to short-billed hummingbirds. The sword-billed hummingbird is the only bird whose bill is longer than the rest of its body, tail aside."
+    },
+    "why": "Nothing said that any relative has another visitor today. The stem now gives the short tubes and the pale night flowers of the later kinds, from which the change can be worked out."
+   },
+   {
+    "round": "p2",
+    "from": "b68cca4466",
+    "was": {
+     "question": "Thirty-seven kinds of passionflower in the high Andes hide their nectar in very long tubes. They cannot make seeds with their own pollen, and only one animal can reach the nectar and carry pollen from flower to flower: the sword-billed hummingbird, whose bill is 8 to 12 centimetres long. Susanne Renner's team built a family tree of these flowers and their relatives. It showed that the long tubes and the tie with the sword-bill came early. Yet some later kinds, which sprang from long-tubed ones, have short tubes. Some of those have pale green flowers that show up well at night. What had happened in those lines?",
+     "answer": "They had changed partners, to bats or to other birds",
+     "choices": [
+      "They had changed partners, to bats or to other birds",
+      "They had given up partners, and made seeds alone",
+      "They had kept their partner, but its bill had shrunk",
+      "They had not yet found a partner of any kind"
+     ],
+     "context": "In the last few million years several lines broke their tie with the sword-bill. Bats carry the pollen of some of them, the ones with pale flowers, and hummingbirds with short bills carry the pollen of the rest. Biologists used to think that so close a partnership could only grow closer. But a plant that depends on one bird can die out wherever that bird is lost. Renner's team thinks that the rising Andes may have cut some of the flowers off from theirs."
+    },
+    "why": "the team's own account"
+   },
+   {
+    "round": "p3",
+    "from": "b68cca4466",
+    "was": {
+     "question": "Thirty-seven kinds of passionflower in the high Andes hide their nectar in very long tubes. They cannot make seeds with their own pollen, and only one animal can reach the nectar and carry pollen from flower to flower: the sword-billed hummingbird, whose bill is 8 to 12 centimetres long. Susanne Renner's team built a family tree of these flowers and their relatives. It showed that the long tubes and the tie with the sword-bill came early. Yet some later kinds, which sprang from long-tubed ones, have short tubes. Some of those have pale green flowers that show up well at night. What had happened in those lines?",
+     "answer": "They had changed partners, to bats or to other birds",
+     "choices": [
+      "They had changed partners, to bats or to other birds",
+      "They had given up partners, and made seeds alone",
+      "They had kept their partner, but its bill had shrunk",
+      "They had not yet found a partner of any kind"
+     ],
+     "context": "In the last few million years several lines broke their tie with the sword-bill. Bats carry the pollen of some of them, the ones with pale flowers, and hummingbirds with short bills carry the pollen of the rest. Biologists used to think that so close a partnership could only grow closer. But a plant that depends on one bird can die out wherever that bird is lost. Renner's team thinks that the land was changing as the Andes rose, and that this set off the change of partners."
+    },
+    "why": "team ties Andes to barriers"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing says that any of the relatives has another visitor today. Say: 'The tree showed that the long tubes arose once, long ago. Yet some kinds that sprang from the long-tubed ones have short tubes today, or wide flowers that open at night.' Then a kid can work out what happened, and 'every line kept it' and 'again and again' are ruled out."
+  },
+  "check": {
+   "of": "3cba28868985",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://phys.org/news/2014-10-evolutionary-cul-de-sac.html",
+    "https://en.wikipedia.org/wiki/Sword-billed_hummingbird"
    ]
   }
  }

@@ -93,54 +93,6 @@
    ]
   }
  },
- "886ab714ef": {
-  "first": {
-   "question": "The megamouth is a shark about 5 metres long that cruises the open ocean with its huge mouth wide open, straining out krill. No scientist had ever seen one until November 1976, off the island of Oahu in Hawaii, and it was so unlike any other shark that it was given a family of its own. How was that first megamouth found?",
-   "answer": "Caught in the sea anchor of a Navy ship",
-   "choices": [
-    "Caught in the sea anchor of a Navy ship",
-    "Washed up dead on a beach after a storm",
-    "Hooked on the long line of a tuna boat",
-    "Filmed from a deep-diving research submarine"
-   ],
-   "context": "A US Navy research ship had lowered two big parachute-like sea anchors more than 150 metres down to hold itself in place, and one came up with a 4.5-metre shark tangled in it. Only about 300 megamouths have been caught or seen since."
-  },
-  "first_hash": "8b2d52bdbb",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "8b2d52bdbb",
-    "was": {
-     "question": "The megamouth is a shark about 5 metres long that cruises the open ocean with its huge mouth wide open, straining out krill. No scientist had ever seen one until November 1976, off the island of Oahu in Hawaii, and it was so unlike any other shark that it was given a family of its own. How was that first megamouth found?",
-     "answer": "Caught in the sea anchor of a Navy ship",
-     "choices": [
-      "Caught in the sea anchor of a Navy ship",
-      "Washed up dead on a beach after a storm",
-      "Hooked on the long line of a tuna boat",
-      "Filmed from a deep-diving research submarine"
-     ],
-     "context": "A US Navy research ship had lowered two big parachute-like sea anchors more than 150 metres down to hold itself in place, and one came up with a 4.5-metre shark tangled in it. Only about 300 megamouths have been caught or seen since."
-    },
-    "why": "Any of the four finds could have happened; the stem now tells the find and how a tagged shark spent its days and nights, and asks why. Key changed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Any of the four could have happened, no class teaches it, and the ship comes from nowhere. Tell the find in the stem (a Navy research ship had let two great parachutes down into deep water to hold it still, and one came up with the shark in it) and ask what a reader can reason to: why had so big a shark never been seen or hooked before?"
-  },
-  "check": {
-   "of": "2646fd0c28f8",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Megamouth_shark",
-    "https://www.doi.org/10.1023/A:1007369619576",
-    "https://dlnr.hawaii.gov/sharks/?p=39",
-    "https://en.wikipedia.org/wiki/Krill"
-   ]
-  }
- },
  "193fa69cc6": {
   "first": {
    "question": "A survey team from Vietnam's Ministry of Forestry was exploring the Vu Quang forest in May 1992 when a hunter showed them a skull with a pair of long, straight, pointed horns. It came from a large animal no scientist knew: the saola, a shy forest dweller of the mountains between Vietnam and Laos. Which animals are its closest living relatives?",
@@ -185,137 +137,6 @@
     "https://en.wikipedia.org/wiki/Saola",
     "https://www.eurekalert.org/news-releases/1082651",
     "https://pubmed.ncbi.nlm.nih.gov/10380679/"
-   ]
-  }
- },
- "4d127c61a1": {
-  "first": {
-   "question": "For centuries giant squid were known mostly from dead or dying ones washed ashore or caught in nets, and from pieces found in sperm whales' stomachs. Tsunemi Kubodera and Kyoichi Mori hung a camera and a bait squid on a line 900 metres down off Japan's Ogasawara Islands, and in September 2004 it photographed a living giant squid in the deep sea for the first time. What did the photographs show about how a giant squid hunts?",
-   "answer": "It strikes and tangles its prey in its long tentacles",
-   "choices": [
-    "It strikes and tangles its prey in its long tentacles",
-    "It drifts and eats whatever happens to float by",
-    "It hunts in packs that circle a school of fish",
-    "It waits on the sea floor with its arms spread"
-   ],
-   "context": "The squid struck the bait and snagged a tentacle on the hooks below it. The photos suggest that a giant squid attacks with its body held level and coils its two long tentacles round its prey in a ball, as a python does, so it is a far more active hunter than the old picture of a slow drifter; it tore free after four hours, leaving a 5.5-metre piece of tentacle on the line."
-  },
-  "first_hash": "679ef50c69",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "679ef50c69",
-    "was": {
-     "question": "For centuries giant squid were known mostly from dead or dying ones washed ashore or caught in nets, and from pieces found in sperm whales' stomachs. Tsunemi Kubodera and Kyoichi Mori hung a camera and a bait squid on a line 900 metres down off Japan's Ogasawara Islands, and in September 2004 it photographed a living giant squid in the deep sea for the first time. What did the photographs show about how a giant squid hunts?",
-     "answer": "It strikes and tangles its prey in its long tentacles",
-     "choices": [
-      "It strikes and tangles its prey in its long tentacles",
-      "It drifts and eats whatever happens to float by",
-      "It hunts in packs that circle a school of fish",
-      "It waits on the sea floor with its arms spread"
-     ],
-     "context": "The squid struck the bait and snagged a tentacle on the hooks below it. The photos suggest that a giant squid attacks with its body held level and coils its two long tentacles round its prey in a ball, as a python does, so it is a far more active hunter than the old picture of a slow drifter; it tore free after four hours, leaving a 5.5-metre piece of tentacle on the line."
-    },
-    "why": "The stem never told the old picture or what the squid did at the bait, so a drifter fitted; it now tells both, and how a squid's limbs are made, and three live ways of seizing prey stand beside the key. Key reworded."
-   },
-   {
-    "round": "p2",
-    "from": "4d127c61a1",
-    "was": {
-     "question": "The giant squid has eight arms and two much longer tentacles. For centuries people knew it mostly from dead ones, and some scientists pictured a slow drifter that ate whatever floated by. Tsunemi Kubodera and Kyoichi Mori hung a camera and a bait squid 900 metres down off Japan, on a line with hooks below the bait. In September 2004 the camera took the first photographs of a living giant squid in the deep sea. It attacked the bait, and one of its tentacles was caught on the hooks. How does a giant squid seem to take its prey?",
-     "answer": "It strikes and coils its two tentacles round the prey",
-     "choices": [
-      "It lets its two tentacles dangle until prey swims in",
-      "It wraps its eight arms round the prey, tentacles tucked away",
-      "It bites the prey first, then holds it in its eight arms",
-      "It strikes and coils its two tentacles round the prey"
-     ],
-     "context": "The tentacle was on the hooks because the squid had struck with it. The photographs suggest that a giant squid attacks with its body held level, and that its tentacles coil round the prey in a ball, much as a python does. That makes it a far more active hunter than the slow drifter of the old picture. This one pulled for more than four hours until the tentacle broke, and a piece 5.5 metres long came up with the camera."
-    },
-    "why": "the photographs only suggest it"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that many scientists had pictured the giant squid as a slow, weak drifter, and that the camera caught it going for the bait. Then ask what the pictures showed of how it hunts. A drifter that eats what floats by still fits a squid photographed beside a hanging bait."
-  },
-  "check": {
-   "of": "b2fb3c450270",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1559985",
-    "https://en.wikipedia.org/wiki/Giant_squid"
-   ],
-   "fix": [
-    [
-     "card: So it is no slow drifter.",
-     "So it is probably no slow drifter.",
-     "the photographs only suggest it"
-    ]
-   ]
-  }
- },
- "4f7f3d2172": {
-  "first": {
-   "question": "Ringerl, a small tree dweller of the raccoon family, came to American zoos from the mountains of Colombia in 1967, labelled an olingo. Keepers moved her from zoo to zoo in the hope that she would breed with olingos, but she never did. Decades later Kristofer Helgen's team studied her DNA alongside old museum skins and skulls. What was she?",
-   "answer": "A member of a species no one had named",
-   "choices": [
-    "A member of a species no one had named",
-    "A kinkajou, a look-alike from another genus",
-    "A hybrid of an olingo and a kinkajou",
-    "An olingo too old by then to have young"
-   ],
-   "context": "Ringerl was an olinguito, a species of the Andean cloud forests that museums had held for more than a century under the names of other olingos. Helgen first noticed its smaller, differently shaped skulls and teeth, DNA confirmed it, and in 2013 it became the first new species of the order Carnivora named in the Americas in 35 years."
-  },
-  "first_hash": "f03bc37533",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f03bc37533",
-    "was": {
-     "question": "Ringerl, a small tree dweller of the raccoon family, came to American zoos from the mountains of Colombia in 1967, labelled an olingo. Keepers moved her from zoo to zoo in the hope that she would breed with olingos, but she never did. Decades later Kristofer Helgen's team studied her DNA alongside old museum skins and skulls. What was she?",
-     "answer": "A member of a species no one had named",
-     "choices": [
-      "A member of a species no one had named",
-      "A kinkajou, a look-alike from another genus",
-      "A hybrid of an olingo and a kinkajou",
-      "An olingo too old by then to have young"
-     ],
-     "context": "Ringerl was an olinguito, a species of the Andean cloud forests that museums had held for more than a century under the names of other olingos. Helgen first noticed its smaller, differently shaped skulls and teeth, DNA confirmed it, and in 2013 it became the first new species of the order Carnivora named in the Americas in 35 years."
-    },
-    "why": "A cross or a mislabelled kinkajou fitted, since the stem never said what the skins and DNA showed; it now tells that museums held a century of wild animals just like her, unlike olingos in skull, teeth and DNA. Key unchanged."
-   },
-   {
-    "round": "p2",
-    "from": "8cd88a3cc5",
-    "was": {
-     "question": "Ringerl, a small tree dweller of the raccoon family, came to American zoos from the mountains of Colombia in 1967, labelled an olingo. Keepers moved her from zoo to zoo in the hope that she would breed with olingos, but she never did. Years later Kristofer Helgen found that museums had held the skins and skulls of animals just like her for more than a century. They had been collected in the wild and put away under the names of olingos. Their skulls and teeth were smaller than an olingo's and of a different shape. Their DNA was different too, and so was hers. What was she?",
-     "answer": "A member of a species no one had named",
-     "choices": [
-      "A cross between an olingo and a kinkajou",
-      "A member of a species no one had named",
-      "An olingo that years in zoos had stunted",
-      "An olingo that was born unable to breed"
-     ],
-     "context": "Ringerl was an olinguito, a species of the misty mountain forests of Colombia and Ecuador and the smallest member of the raccoon family. \"It turns out she wasn't fussy,\" Helgen said. \"She wasn't the right species.\" Named in 2013, the olinguito was the first new species of the order Carnivora, which takes in cats, dogs, bears and raccoons, to be named in the Americas in 35 years."
-    },
-    "why": "rules out a cross; says why no cross"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what the team found: her DNA matched neither the olingos nor the kinkajou, but it did match some skins that had lain in museum drawers under the olingo's name. As told, a kinkajou or a hybrid fits just as well."
-  },
-  "check": {
-   "of": "d44c768f9ac5",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760134/",
-    "https://en.wikipedia.org/wiki/Olinguito"
    ]
   }
  },
@@ -394,6 +215,185 @@
    "sources": [
     "https://tetzoo.com/blog/2023/4/11/the-discovery-of-the-okapi-part-1",
     "https://en.wikipedia.org/wiki/Okapi"
+   ]
+  }
+ },
+ "3702471db6": {
+  "first": {
+   "question": "The megamouth is a shark about 5 metres long that cruises the open ocean with its huge mouth wide open, straining out krill. No scientist had ever seen one until November 1976, off the island of Oahu in Hawaii, and it was so unlike any other shark that it was given a family of its own. How was that first megamouth found?",
+   "answer": "Caught in the sea anchor of a Navy ship",
+   "choices": [
+    "Caught in the sea anchor of a Navy ship",
+    "Washed up dead on a beach after a storm",
+    "Hooked on the long line of a tuna boat",
+    "Filmed from a deep-diving research submarine"
+   ],
+   "context": "A US Navy research ship had lowered two big parachute-like sea anchors more than 150 metres down to hold itself in place, and one came up with a 4.5-metre shark tangled in it. Only about 300 megamouths have been caught or seen since."
+  },
+  "first_hash": "8b2d52bdbb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8b2d52bdbb",
+    "was": {
+     "question": "The megamouth is a shark about 5 metres long that cruises the open ocean with its huge mouth wide open, straining out krill. No scientist had ever seen one until November 1976, off the island of Oahu in Hawaii, and it was so unlike any other shark that it was given a family of its own. How was that first megamouth found?",
+     "answer": "Caught in the sea anchor of a Navy ship",
+     "choices": [
+      "Caught in the sea anchor of a Navy ship",
+      "Washed up dead on a beach after a storm",
+      "Hooked on the long line of a tuna boat",
+      "Filmed from a deep-diving research submarine"
+     ],
+     "context": "A US Navy research ship had lowered two big parachute-like sea anchors more than 150 metres down to hold itself in place, and one came up with a 4.5-metre shark tangled in it. Only about 300 megamouths have been caught or seen since."
+    },
+    "why": "Any of the four finds could have happened; the stem now tells the find and how a tagged shark spent its days and nights, and asks why. Key changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Any of the four could have happened, no class teaches it, and the ship comes from nowhere. Tell the find in the stem (a Navy research ship had let two great parachutes down into deep water to hold it still, and one came up with the shark in it) and ask what a reader can reason to: why had so big a shark never been seen or hooked before?"
+  },
+  "check": {
+   "of": "4fa5eb7fa7a4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Megamouth_shark",
+    "https://www.doi.org/10.1023/A:1007369619576",
+    "https://dlnr.hawaii.gov/sharks/?p=39",
+    "https://en.wikipedia.org/wiki/Krill"
+   ]
+  }
+ },
+ "7791432a44": {
+  "first": {
+   "question": "For centuries giant squid were known mostly from dead or dying ones washed ashore or caught in nets, and from pieces found in sperm whales' stomachs. Tsunemi Kubodera and Kyoichi Mori hung a camera and a bait squid on a line 900 metres down off Japan's Ogasawara Islands, and in September 2004 it photographed a living giant squid in the deep sea for the first time. What did the photographs show about how a giant squid hunts?",
+   "answer": "It strikes and tangles its prey in its long tentacles",
+   "choices": [
+    "It strikes and tangles its prey in its long tentacles",
+    "It drifts and eats whatever happens to float by",
+    "It hunts in packs that circle a school of fish",
+    "It waits on the sea floor with its arms spread"
+   ],
+   "context": "The squid struck the bait and snagged a tentacle on the hooks below it. The photos suggest that a giant squid attacks with its body held level and coils its two long tentacles round its prey in a ball, as a python does, so it is a far more active hunter than the old picture of a slow drifter; it tore free after four hours, leaving a 5.5-metre piece of tentacle on the line."
+  },
+  "first_hash": "679ef50c69",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "679ef50c69",
+    "was": {
+     "question": "For centuries giant squid were known mostly from dead or dying ones washed ashore or caught in nets, and from pieces found in sperm whales' stomachs. Tsunemi Kubodera and Kyoichi Mori hung a camera and a bait squid on a line 900 metres down off Japan's Ogasawara Islands, and in September 2004 it photographed a living giant squid in the deep sea for the first time. What did the photographs show about how a giant squid hunts?",
+     "answer": "It strikes and tangles its prey in its long tentacles",
+     "choices": [
+      "It strikes and tangles its prey in its long tentacles",
+      "It drifts and eats whatever happens to float by",
+      "It hunts in packs that circle a school of fish",
+      "It waits on the sea floor with its arms spread"
+     ],
+     "context": "The squid struck the bait and snagged a tentacle on the hooks below it. The photos suggest that a giant squid attacks with its body held level and coils its two long tentacles round its prey in a ball, as a python does, so it is a far more active hunter than the old picture of a slow drifter; it tore free after four hours, leaving a 5.5-metre piece of tentacle on the line."
+    },
+    "why": "The stem never told the old picture or what the squid did at the bait, so a drifter fitted; it now tells both, and how a squid's limbs are made, and three live ways of seizing prey stand beside the key. Key reworded."
+   },
+   {
+    "round": "p2",
+    "from": "4d127c61a1",
+    "was": {
+     "question": "The giant squid has eight arms and two much longer tentacles. For centuries people knew it mostly from dead ones, and some scientists pictured a slow drifter that ate whatever floated by. Tsunemi Kubodera and Kyoichi Mori hung a camera and a bait squid 900 metres down off Japan, on a line with hooks below the bait. In September 2004 the camera took the first photographs of a living giant squid in the deep sea. It attacked the bait, and one of its tentacles was caught on the hooks. How does a giant squid seem to take its prey?",
+     "answer": "It strikes and coils its two tentacles round the prey",
+     "choices": [
+      "It lets its two tentacles dangle until prey swims in",
+      "It wraps its eight arms round the prey, tentacles tucked away",
+      "It bites the prey first, then holds it in its eight arms",
+      "It strikes and coils its two tentacles round the prey"
+     ],
+     "context": "The tentacle was on the hooks because the squid had struck with it. The photographs suggest that a giant squid attacks with its body held level, and that its tentacles coil round the prey in a ball, much as a python does. That makes it a far more active hunter than the slow drifter of the old picture. This one pulled for more than four hours until the tentacle broke, and a piece 5.5 metres long came up with the camera."
+    },
+    "why": "the photographs only suggest it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that many scientists had pictured the giant squid as a slow, weak drifter, and that the camera caught it going for the bait. Then ask what the pictures showed of how it hunts. A drifter that eats what floats by still fits a squid photographed beside a hanging bait."
+  },
+  "check": {
+   "of": "9bb7a8686c57",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1559985",
+    "https://en.wikipedia.org/wiki/Giant_squid"
+   ],
+   "fix": [
+    [
+     "card: So it is no slow drifter.",
+     "So it is probably no slow drifter.",
+     "the photographs only suggest it"
+    ]
+   ]
+  }
+ },
+ "da29573e3a": {
+  "first": {
+   "question": "Ringerl, a small tree dweller of the raccoon family, came to American zoos from the mountains of Colombia in 1967, labelled an olingo. Keepers moved her from zoo to zoo in the hope that she would breed with olingos, but she never did. Decades later Kristofer Helgen's team studied her DNA alongside old museum skins and skulls. What was she?",
+   "answer": "A member of a species no one had named",
+   "choices": [
+    "A member of a species no one had named",
+    "A kinkajou, a look-alike from another genus",
+    "A hybrid of an olingo and a kinkajou",
+    "An olingo too old by then to have young"
+   ],
+   "context": "Ringerl was an olinguito, a species of the Andean cloud forests that museums had held for more than a century under the names of other olingos. Helgen first noticed its smaller, differently shaped skulls and teeth, DNA confirmed it, and in 2013 it became the first new species of the order Carnivora named in the Americas in 35 years."
+  },
+  "first_hash": "f03bc37533",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f03bc37533",
+    "was": {
+     "question": "Ringerl, a small tree dweller of the raccoon family, came to American zoos from the mountains of Colombia in 1967, labelled an olingo. Keepers moved her from zoo to zoo in the hope that she would breed with olingos, but she never did. Decades later Kristofer Helgen's team studied her DNA alongside old museum skins and skulls. What was she?",
+     "answer": "A member of a species no one had named",
+     "choices": [
+      "A member of a species no one had named",
+      "A kinkajou, a look-alike from another genus",
+      "A hybrid of an olingo and a kinkajou",
+      "An olingo too old by then to have young"
+     ],
+     "context": "Ringerl was an olinguito, a species of the Andean cloud forests that museums had held for more than a century under the names of other olingos. Helgen first noticed its smaller, differently shaped skulls and teeth, DNA confirmed it, and in 2013 it became the first new species of the order Carnivora named in the Americas in 35 years."
+    },
+    "why": "A cross or a mislabelled kinkajou fitted, since the stem never said what the skins and DNA showed; it now tells that museums held a century of wild animals just like her, unlike olingos in skull, teeth and DNA. Key unchanged."
+   },
+   {
+    "round": "p2",
+    "from": "8cd88a3cc5",
+    "was": {
+     "question": "Ringerl, a small tree dweller of the raccoon family, came to American zoos from the mountains of Colombia in 1967, labelled an olingo. Keepers moved her from zoo to zoo in the hope that she would breed with olingos, but she never did. Years later Kristofer Helgen found that museums had held the skins and skulls of animals just like her for more than a century. They had been collected in the wild and put away under the names of olingos. Their skulls and teeth were smaller than an olingo's and of a different shape. Their DNA was different too, and so was hers. What was she?",
+     "answer": "A member of a species no one had named",
+     "choices": [
+      "A cross between an olingo and a kinkajou",
+      "A member of a species no one had named",
+      "An olingo that years in zoos had stunted",
+      "An olingo that was born unable to breed"
+     ],
+     "context": "Ringerl was an olinguito, a species of the misty mountain forests of Colombia and Ecuador and the smallest member of the raccoon family. \"It turns out she wasn't fussy,\" Helgen said. \"She wasn't the right species.\" Named in 2013, the olinguito was the first new species of the order Carnivora, which takes in cats, dogs, bears and raccoons, to be named in the Americas in 35 years."
+    },
+    "why": "rules out a cross; says why no cross"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the team found: her DNA matched neither the olingos nor the kinkajou, but it did match some skins that had lain in museum drawers under the olingo's name. As told, a kinkajou or a hybrid fits just as well."
+  },
+  "check": {
+   "of": "eb349d84bd13",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760134/",
+    "https://en.wikipedia.org/wiki/Olinguito"
    ]
   }
  }

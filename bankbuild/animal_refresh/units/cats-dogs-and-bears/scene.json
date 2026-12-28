@@ -22,29 +22,6 @@
   "needs": "",
   "batch": "s1_b01"
  },
- "1b6af3bb71": {
-  "retell": "A bear walks over a mountain meadow, and its brown colour does not tell which kind it is. The question asks for the sign that it is a grizzly.",
-  "guessed": [
-   "That black bears can be brown; 'its colour is no help' gives that"
-  ],
-  "could_be": [
-   "A hump of muscle over its shoulders",
-   "Long, pale front claws",
-   "A dished face",
-   "Short round ears",
-   "Its great size"
-  ],
-  "fits": {
-   "A straight face from brow to nose": "no, because that is the black bear's; a grizzly's face is dished",
-   "A hump of muscle over its shoulders": "could be: it is the grizzly's best known mark",
-   "Tall ears that stand up on its head": "no, because those are a black bear's; a grizzly's are short and round",
-   "Short claws, curved for climbing": "no, because those are a black bear's, which climbs trees"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b05"
- },
  "c7a59617d9": {
   "retell": "A jaguar walks by a river with black markings on its sides; I say what they look like.",
   "guessed": [
@@ -133,6 +110,26 @@
   "needs": "",
   "batch": "s1_b21"
  },
+ "8698d509bd": {
+  "retell": "The maned wolf of South American grassland looks like a fox on long legs and is called a wolf but is neither; it barks. What is it?",
+  "guessed": [
+   "how wide or narrow an answer is wanted: dog family, or its own kind"
+  ],
+  "could_be": [
+   "a wild dog of its own kind",
+   "a member of the dog family"
+  ],
+  "fits": {
+   "A wild dog of its own kind": "yes, it barks and looks like wolf and fox but is neither",
+   "A long-legged kind of raccoon": "no, raccoons do not bark or look like foxes",
+   "A wild cat of its own kind": "no, cats do not bark or have a fox's face",
+   "A red-coated kind of bear": "no, nothing bear-like is told"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
+ },
  "240695c7da": {
   "retell": "A giant panda eats bamboo in central China. I am to say which animal family it is in.",
   "guessed": [
@@ -172,24 +169,27 @@
   "needs": "",
   "batch": "r4_b06"
  },
- "8698d509bd": {
-  "retell": "The maned wolf of South American grassland looks like a fox on long legs and is called a wolf but is neither; it barks. What is it?",
+ "6bcb632ae1": {
+  "retell": "A bear walks over a mountain meadow, and its brown colour does not tell which kind it is. The question asks for the sign that it is a grizzly.",
   "guessed": [
-   "how wide or narrow an answer is wanted: dog family, or its own kind"
+   "That black bears can be brown; 'its colour is no help' gives that"
   ],
   "could_be": [
-   "a wild dog of its own kind",
-   "a member of the dog family"
+   "A hump of muscle over its shoulders",
+   "Long, pale front claws",
+   "A dished face",
+   "Short round ears",
+   "Its great size"
   ],
   "fits": {
-   "A wild dog of its own kind": "yes, it barks and looks like wolf and fox but is neither",
-   "A long-legged kind of raccoon": "no, raccoons do not bark or look like foxes",
-   "A wild cat of its own kind": "no, cats do not bark or have a fox's face",
-   "A red-coated kind of bear": "no, nothing bear-like is told"
+   "A straight face from brow to nose": "no, because that is the black bear's; a grizzly's face is dished",
+   "A hump of muscle over its shoulders": "could be: it is the grizzly's best known mark",
+   "Tall ears that stand up on its head": "no, because those are a black bear's; a grizzly's are short and round",
+   "Short claws, curved for climbing": "no, because those are a black bear's, which climbs trees"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "r6_b01"
+  "batch": "s1_b05"
  }
 }

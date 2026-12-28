@@ -231,129 +231,6 @@
    ]
   }
  },
- "dbe5bdc7f8": {
-  "first": {
-   "question": "A remora clings to a shark's belly with an oval sucker on its head and rides along wherever the shark swims. The sucker is a part that other fish have too, greatly changed. Which part is it?",
-   "answer": "A fin on its back",
-   "choices": [
-    "A fin on its back",
-    "Two fins on its belly",
-    "The skin of its lips",
-    "Its two gill covers"
-   ],
-   "context": "The sucker is the remora's first back fin. As a young remora grows, the fin spreads and shifts forward onto the top of its head and becomes an oval disc of ridged plates that grips by suction. A remora is a bony fish, kin to the cobia, and it takes no blood: it eats scraps of its host's meals and its droppings."
-  },
-  "first_hash": "0ac145a248",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "0ac145a248",
-    "was": {
-     "question": "A remora clings to a shark's belly with an oval sucker on its head and rides along wherever the shark swims. The sucker is a part that other fish have too, greatly changed. Which part is it?",
-     "answer": "A fin on its back",
-     "choices": [
-      "A fin on its back",
-      "Two fins on its belly",
-      "The skin of its lips",
-      "Its two gill covers"
-     ],
-     "context": "The sucker is the remora's first back fin. As a young remora grows, the fin spreads and shifts forward onto the top of its head and becomes an oval disc of ridged plates that grips by suction. A remora is a bony fish, kin to the cobia, and it takes no blood: it eats scraps of its host's meals and its droppings."
-    },
-    "why": "Lips and gill covers were nearer guesses, since the sucker sits on the head; the stem now tells where the part starts, how it moves and that it has spines, and the choices are single parts."
-   },
-   {
-    "round": "p2",
-    "from": "797a5455f9",
-    "was": {
-     "question": "A remora is a fish that hitches rides on sharks. It holds on with a flat oval sucker on top of its head. A very young remora has no sucker. Scientists compared remoras of different ages. They saw that one part starts out behind the head, spreads wide and slides forward until it becomes the sucker. The tiny spines that once held that part up are still inside. Which part was it?",
-     "answer": "A fin on its back",
-     "choices": [
-      "A fin on its back",
-      "A fin on its belly",
-      "A flap over its gills",
-      "A patch of its scales"
-     ],
-     "context": "The sucker is the remora's first back fin, greatly changed. It is complete by the time the young fish is about 3 centimetres long. Inside it are rows of ridged plates that the remora raises and lowers to grip by suction. A remora takes no blood: it eats scraps of its host's meals, its droppings and the pests on its skin."
-    },
-    "why": "never shown holding it up; rays, whales and turtles too"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Describe the sucker: it lies flat on top of the head, and inside it are two rows of thin bony slats that can be raised and lowered like spines; in a very young remora it starts farther back and moves forward as the fish grows. Lips and gill covers are on the head already and seem better guesses."
-  },
-  "check": {
-   "of": "714843f2e7c6",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://phys.org/news/2013-01-sharksucker-fish-strange-disc.html",
-    "https://insider.si.edu/2013/02/new-study-proves-the-remoras-sucker-disc-is-a-highly-modified-dorsal-fin-qa-with-co-author-david-johnson/"
-   ]
-  }
- },
- "bb312bf94f": {
-  "first": {
-   "question": "A goby and a pistol shrimp share a burrow in the sandy sea floor. The shrimp digs and clears it, and the goby keeps watch at the door. When the shrimp comes out to push sand away, how does it learn the goby has spotted danger?",
-   "answer": "It feels the goby quiver against its antenna",
-   "choices": [
-    "It feels the goby quiver against its antenna",
-    "It hears the goby make a clicking call",
-    "It sees the goby's colours flash dark",
-    "It smells an alarm scent from the goby"
-   ],
-   "context": "The shrimp sees poorly, so whenever it leaves the burrow it rests one long antenna on the goby. At danger the goby's tail quivers and the shrimp backs inside; if the threat grows, the goby darts in too. The shrimp gets a lookout, and the goby a home it never had to dig."
-  },
-  "first_hash": "5975fc0550",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5975fc0550",
-    "was": {
-     "question": "A goby and a pistol shrimp share a burrow in the sandy sea floor. The shrimp digs and clears it, and the goby keeps watch at the door. When the shrimp comes out to push sand away, how does it learn the goby has spotted danger?",
-     "answer": "It feels the goby quiver against its antenna",
-     "choices": [
-      "It feels the goby quiver against its antenna",
-      "It hears the goby make a clicking call",
-      "It sees the goby's colours flash dark",
-      "It smells an alarm scent from the goby"
-     ],
-     "context": "The shrimp sees poorly, so whenever it leaves the burrow it rests one long antenna on the goby. At danger the goby's tail quivers and the shrimp backs inside; if the threat grows, the goby darts in too. The shrimp gets a lookout, and the goby a home it never had to dig."
-    },
-    "why": "A colour, a click or a smell fitted; the stem now says that the shrimp sees poorly and keeps a feeler on the goby, and asks what the goby did (same fact, key reworded)."
-   },
-   {
-    "round": "p2",
-    "from": "745650f792",
-    "was": {
-     "question": "A pistol shrimp and a small fish called a goby share a burrow in the sandy sea floor. The shrimp digs, but it sees very poorly. The goby has sharp eyes and keeps watch at the door. Whenever the shrimp comes out to push sand away, it lays one long feeler on the goby and keeps it there. A hunting fish swims near, and the shrimp backs quickly inside. How did the goby warn it?",
-     "answer": "It made its tail quiver",
-     "choices": [
-      "It made its tail quiver",
-      "It made a clicking call",
-      "It turned a darker colour",
-      "It let out a strong smell"
-     ],
-     "context": "The shrimp feels the quiver through its antenna, the long feeler that it rests on the goby. If the danger comes closer, the goby darts in too. The shrimp gets a lookout, and the goby gets a home that it never had to dig."
-    },
-    "why": "source says only 'poor eyesight'"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that the shrimp is nearly blind and never goes far from the goby when it is outside. As told, seeing the goby's colours, smelling an alarm or hearing a click all fit."
-  },
-  "check": {
-   "of": "83ade9357ed8",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://australian.museum/learn/animals/fishes/what-is-a-shrimpgoby/"
-   ]
-  }
- },
  "fdfbc5d4a7": {
   "first": {
    "question": "At night the anemone hermit crab of the Indian and Pacific Oceans strokes and taps a sea anemone until it lets go of its rock, then sets it on its own borrowed shell. What do the anemones do for the crab?",
@@ -570,6 +447,129 @@
    "sources": [
     "https://sora.unm.edu/sites/default/files/journals/wilson/v088n01/p0145-p0148.pdf",
     "https://en.wikipedia.org/wiki/Cattle_egret"
+   ]
+  }
+ },
+ "dbe5bdc7f8": {
+  "first": {
+   "question": "A remora clings to a shark's belly with an oval sucker on its head and rides along wherever the shark swims. The sucker is a part that other fish have too, greatly changed. Which part is it?",
+   "answer": "A fin on its back",
+   "choices": [
+    "A fin on its back",
+    "Two fins on its belly",
+    "The skin of its lips",
+    "Its two gill covers"
+   ],
+   "context": "The sucker is the remora's first back fin. As a young remora grows, the fin spreads and shifts forward onto the top of its head and becomes an oval disc of ridged plates that grips by suction. A remora is a bony fish, kin to the cobia, and it takes no blood: it eats scraps of its host's meals and its droppings."
+  },
+  "first_hash": "0ac145a248",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0ac145a248",
+    "was": {
+     "question": "A remora clings to a shark's belly with an oval sucker on its head and rides along wherever the shark swims. The sucker is a part that other fish have too, greatly changed. Which part is it?",
+     "answer": "A fin on its back",
+     "choices": [
+      "A fin on its back",
+      "Two fins on its belly",
+      "The skin of its lips",
+      "Its two gill covers"
+     ],
+     "context": "The sucker is the remora's first back fin. As a young remora grows, the fin spreads and shifts forward onto the top of its head and becomes an oval disc of ridged plates that grips by suction. A remora is a bony fish, kin to the cobia, and it takes no blood: it eats scraps of its host's meals and its droppings."
+    },
+    "why": "Lips and gill covers were nearer guesses, since the sucker sits on the head; the stem now tells where the part starts, how it moves and that it has spines, and the choices are single parts."
+   },
+   {
+    "round": "p2",
+    "from": "797a5455f9",
+    "was": {
+     "question": "A remora is a fish that hitches rides on sharks. It holds on with a flat oval sucker on top of its head. A very young remora has no sucker. Scientists compared remoras of different ages. They saw that one part starts out behind the head, spreads wide and slides forward until it becomes the sucker. The tiny spines that once held that part up are still inside. Which part was it?",
+     "answer": "A fin on its back",
+     "choices": [
+      "A fin on its back",
+      "A fin on its belly",
+      "A flap over its gills",
+      "A patch of its scales"
+     ],
+     "context": "The sucker is the remora's first back fin, greatly changed. It is complete by the time the young fish is about 3 centimetres long. Inside it are rows of ridged plates that the remora raises and lowers to grip by suction. A remora takes no blood: it eats scraps of its host's meals, its droppings and the pests on its skin."
+    },
+    "why": "never shown holding it up; rays, whales and turtles too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Describe the sucker: it lies flat on top of the head, and inside it are two rows of thin bony slats that can be raised and lowered like spines; in a very young remora it starts farther back and moves forward as the fish grows. Lips and gill covers are on the head already and seem better guesses."
+  },
+  "check": {
+   "of": "db72dca74adf",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://phys.org/news/2013-01-sharksucker-fish-strange-disc.html",
+    "https://insider.si.edu/2013/02/new-study-proves-the-remoras-sucker-disc-is-a-highly-modified-dorsal-fin-qa-with-co-author-david-johnson/"
+   ]
+  }
+ },
+ "bb312bf94f": {
+  "first": {
+   "question": "A goby and a pistol shrimp share a burrow in the sandy sea floor. The shrimp digs and clears it, and the goby keeps watch at the door. When the shrimp comes out to push sand away, how does it learn the goby has spotted danger?",
+   "answer": "It feels the goby quiver against its antenna",
+   "choices": [
+    "It feels the goby quiver against its antenna",
+    "It hears the goby make a clicking call",
+    "It sees the goby's colours flash dark",
+    "It smells an alarm scent from the goby"
+   ],
+   "context": "The shrimp sees poorly, so whenever it leaves the burrow it rests one long antenna on the goby. At danger the goby's tail quivers and the shrimp backs inside; if the threat grows, the goby darts in too. The shrimp gets a lookout, and the goby a home it never had to dig."
+  },
+  "first_hash": "5975fc0550",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5975fc0550",
+    "was": {
+     "question": "A goby and a pistol shrimp share a burrow in the sandy sea floor. The shrimp digs and clears it, and the goby keeps watch at the door. When the shrimp comes out to push sand away, how does it learn the goby has spotted danger?",
+     "answer": "It feels the goby quiver against its antenna",
+     "choices": [
+      "It feels the goby quiver against its antenna",
+      "It hears the goby make a clicking call",
+      "It sees the goby's colours flash dark",
+      "It smells an alarm scent from the goby"
+     ],
+     "context": "The shrimp sees poorly, so whenever it leaves the burrow it rests one long antenna on the goby. At danger the goby's tail quivers and the shrimp backs inside; if the threat grows, the goby darts in too. The shrimp gets a lookout, and the goby a home it never had to dig."
+    },
+    "why": "A colour, a click or a smell fitted; the stem now says that the shrimp sees poorly and keeps a feeler on the goby, and asks what the goby did (same fact, key reworded)."
+   },
+   {
+    "round": "p2",
+    "from": "745650f792",
+    "was": {
+     "question": "A pistol shrimp and a small fish called a goby share a burrow in the sandy sea floor. The shrimp digs, but it sees very poorly. The goby has sharp eyes and keeps watch at the door. Whenever the shrimp comes out to push sand away, it lays one long feeler on the goby and keeps it there. A hunting fish swims near, and the shrimp backs quickly inside. How did the goby warn it?",
+     "answer": "It made its tail quiver",
+     "choices": [
+      "It made its tail quiver",
+      "It made a clicking call",
+      "It turned a darker colour",
+      "It let out a strong smell"
+     ],
+     "context": "The shrimp feels the quiver through its antenna, the long feeler that it rests on the goby. If the danger comes closer, the goby darts in too. The shrimp gets a lookout, and the goby gets a home that it never had to dig."
+    },
+    "why": "source says only 'poor eyesight'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the shrimp is nearly blind and never goes far from the goby when it is outside. As told, seeing the goby's colours, smelling an alarm or hearing a click all fit."
+  },
+  "check": {
+   "of": "ea84e561e684",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://australian.museum/learn/animals/fishes/what-is-a-shrimpgoby/"
    ]
   }
  }

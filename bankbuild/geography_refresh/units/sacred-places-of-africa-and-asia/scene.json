@@ -39,5 +39,66 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "1b69d9b9d8": {
+  "retell": "The Sikhs' holiest shrine, covered in gold, stands in a sacred pool with free meals for all who come. The city is named after the pool. I am to name the city.",
+  "guessed": [
+   "That it is in India, in the Punjab; the stem never names a country"
+  ],
+  "could_be": [
+   "Amritsar"
+  ],
+  "fits": {
+   "Chandigarh": "no, because it is a modern planned city",
+   "Patna": "no, because the Golden Temple is not there",
+   "Lahore": "no, because it is in Pakistan and the Golden Temple is not there",
+   "Amritsar": "could be, and it is the city of the Golden Temple"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "1acaaf29db": {
+  "retell": "Every twelve years millions of Hindus come to bathe where the Ganges and Yamuna meet. I am to name the city there.",
+  "guessed": [
+   "That the third river is one that cannot be seen; two are named and three are counted",
+   "That the festival also goes to other cities in turn"
+  ],
+  "could_be": [
+   "Prayagraj (Allahabad)",
+   "Varanasi or Haridwar, for a reader who only knows holy cities on the Ganges"
+  ],
+  "fits": {
+   "Mathura": "no, because it is on the Yamuna alone",
+   "Allahabad (Prayagraj)": "could be, and it is where the Yamuna joins the Ganges",
+   "Varanasi (Banaras)": "no, because it is on the Ganges below the meeting",
+   "Haridwar (Hardwar)": "no, because it is on the Ganges near the mountains, though it holds the festival too"
+  },
+  "left_asking": "Which is the third river? Two are named and three are counted; a clause on the unseen Saraswati would close it.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "48a54719df": {
+  "retell": "Pilgrims of four faiths climb a cone-shaped mountain by night to a footprint-shaped hollow at the top, honored as the Buddha's or Shiva's. Which mountain?",
+  "guessed": [
+   "Which country or even which continent it is in: the stem says nothing at all of where"
+  ],
+  "could_be": [
+   "Adam's Peak (Sri Pada) in Sri Lanka",
+   "Mount Fuji, a steep cone climbed by night for sunrise, but not for a footprint",
+   "Mount Kailash, holy to four faiths, but nobody climbs it"
+  ],
+  "fits": {
+   "Mount Sinai": "could be by the stem alone: pilgrims climb it by night for sunrise; but Buddhists do not",
+   "Mount Kailash": "could be: holy to four faiths and Shiva's own home, unless I know that nobody may climb it; saying Sri Lanka would rule it out",
+   "Adam's Peak": "could be: the footprint, if I know it",
+   "Mount Fuji": "could be by the stem alone: a steep cone climbed by night for sunrise in a Buddhist land; saying Sri Lanka would rule it out"
+  },
+  "left_asking": "Why Adam's, if the footprint is the Buddha's or Shiva's? And where is this mountain?",
+  "verdict": "gap",
+  "needs": "The mountain is in no country at all, so Fuji (a steep cone climbed by night for sunrise) and Kailash (holy to four faiths, Shiva's home) fit too. Say that it stands in the south of Sri Lanka, the island off the tip of India, and that Muslims and Christians there tell of the print of the first man.",
+  "batch": "s2_b06"
  }
 }

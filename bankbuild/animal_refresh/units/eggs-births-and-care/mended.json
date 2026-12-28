@@ -47,53 +47,6 @@
    ]
   }
  },
- "2d197131f1": {
-  "first": {
-   "question": "A sand tiger shark mother has two wombs, and early in a pregnancy each womb holds several small embryos. About nine to twelve months later she gives birth to just two pups, each about a metre long. What became of the others?",
-   "answer": "Their biggest siblings ate them",
-   "choices": [
-    "Their biggest siblings ate them",
-    "Her body soaked them back up",
-    "They were born months earlier",
-    "They grew together into one pup"
-   ],
-   "context": "In each womb the embryo that grows biggest first eats its smaller brothers and sisters, then feeds on unfertilised eggs that its mother keeps making. Each pup is born big and able to hunt at once, and its mother gives it no care after birth."
-  },
-  "first_hash": "0012ae6749",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "0012ae6749",
-    "was": {
-     "question": "A sand tiger shark mother has two wombs, and early in a pregnancy each womb holds several small embryos. About nine to twelve months later she gives birth to just two pups, each about a metre long. What became of the others?",
-     "answer": "Their biggest siblings ate them",
-     "choices": [
-      "Their biggest siblings ate them",
-      "Her body soaked them back up",
-      "They were born months earlier",
-      "They grew together into one pup"
-     ],
-     "context": "In each womb the embryo that grows biggest first eats its smaller brothers and sisters, then feeds on unfertilised eggs that its mother keeps making. Each pup is born big and able to hunt at once, and its mother gives it no care after birth."
-    },
-    "why": "Her body taking the embryos back in fitted just as well: the stem now says that the first to hatch has working teeth and is already feeding, and that one pup comes from each womb. Key kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that the first embryo to hatch in each womb already has sharp teeth, or that a scientist who opened a mother found small embryos inside a bigger one's stomach region; without that, the mother taking them back into her body fits just as well."
-  },
-  "check": {
-   "of": "b8e222194918",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharias-taurus/",
-    "https://fisherybulletin.nmfs.noaa.gov/sites/default/files/pdf-content/1983/812/gilmore.pdf",
-    "https://www.nationalgeographic.com/science/article/shark-dads-lose-babies-to-unborn-cannibal-siblings"
-   ]
-  }
- },
  "2d7bc620ab": {
   "first": {
    "question": "Early European visitors to Australia found tiny, hairless kangaroo young fastened to teats inside their mothers' pouches, and some wrote that the young grew out of the teats. Biologists later watched captive red kangaroos give birth. How does a newborn, about the size of a jelly bean, get into the pouch?",
@@ -137,122 +90,6 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Red_kangaroo",
     "https://www.sciencedaily.com/releases/2013/03/130315202701.htm"
-   ]
-  }
- },
- "955e1a2101": {
-  "first": {
-   "question": "A big female Atlantic cod can release up to about 9 million eggs in a spawning season and leaves every one of them to drift in the sea. One fish of the open ocean goes far beyond that: a single female was estimated to carry about 300 million eggs at once, more than any other animal with a backbone is known to carry. Which fish?",
-   "answer": "The ocean sunfish",
-   "choices": [
-    "The ocean sunfish",
-    "The whale shark",
-    "The Atlantic bluefin tuna",
-    "The giant manta ray"
-   ],
-   "context": "The ocean sunfish sheds its eggs into the open sea and never tends them, and its young hatch only about 2.5 millimetres long and soon grow spines. The whale shark, the biggest fish, gives birth to live pups, about 300 in the largest litter ever found, and a giant manta ray usually has a single pup at a time."
-  },
-  "first_hash": "a7e20bb25f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a7e20bb25f",
-    "was": {
-     "question": "A big female Atlantic cod can release up to about 9 million eggs in a spawning season and leaves every one of them to drift in the sea. One fish of the open ocean goes far beyond that: a single female was estimated to carry about 300 million eggs at once, more than any other animal with a backbone is known to carry. Which fish?",
-     "answer": "The ocean sunfish",
-     "choices": [
-      "The ocean sunfish",
-      "The whale shark",
-      "The Atlantic bluefin tuna",
-      "The giant manta ray"
-     ],
-     "context": "The ocean sunfish sheds its eggs into the open sea and never tends them, and its young hatch only about 2.5 millimetres long and soon grow spines. The whale shark, the biggest fish, gives birth to live pups, about 300 in the largest litter ever found, and a giant manta ray usually has a single pup at a time."
-    },
-    "why": "Any big fish of the open sea fitted a bare record: the stem now lets the reader picture the fish. 'Ocean' taken out of the stem, since only the key held it. Key kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Let the reader picture it: a huge flat fish, nearly round, that looks as if its tail had been cut off and often lies on its side at the surface. The bare record fits any big fish of the open sea unless it has been learned by heart."
-  },
-  "check": {
-   "of": "8b9a47e68302",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "Guinness says that the fish of the 1920s count was never identified and may have been the ocean sunfish's close cousin, the bump-head sunfish. The stem's description fits both, and no other choice comes near, so the key stands.",
-   "sources": [
-    "https://www.guinnessworldrecords.com/world-records/70711-most-eggs-produced-by-a-fish-in-a-single-spawning",
-    "https://www.fishbase.se/summary/1732",
-    "https://en.wikipedia.org/wiki/Ocean_sunfish"
-   ],
-   "fix": [
-    [
-     "card: one female was found to hold about three hundred million eggs at once",
-     "one female was thought to hold about three hundred million eggs at once",
-     "an estimate, as the stem says"
-    ]
-   ]
-  }
- },
- "ddece7f99b": {
-  "first": {
-   "question": "A common frog's eggs, each wrapped in soft jelly, must lie in water, for they have no shell to keep them from drying out. A hen's egg sits under her on dry straw for three weeks while her chick grows inside it. How does the chick get the water its body needs?",
-   "answer": "It draws on the white of the egg",
-   "choices": [
-    "It draws on the white of the egg",
-    "It draws on the air space at one end",
-    "It soaks in damp air through the shell",
-    "It takes it from the hen as she sits"
-   ],
-   "context": "The egg white is nearly nine parts in ten water, the growing chick's main supply, while the yolk is its food. A hen's egg never soaks water in: it slowly loses some through the tiny pores of its shell, the same pores that let air in, so the air space at its blunt end grows. An egg that holds its own water inside a shell is what let reptiles and birds lay their eggs on dry land."
-  },
-  "first_hash": "1ef3b7913f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1ef3b7913f",
-    "was": {
-     "question": "A common frog's eggs, each wrapped in soft jelly, must lie in water, for they have no shell to keep them from drying out. A hen's egg sits under her on dry straw for three weeks while her chick grows inside it. How does the chick get the water its body needs?",
-     "answer": "It draws on the white of the egg",
-     "choices": [
-      "It draws on the white of the egg",
-      "It draws on the air space at one end",
-      "It soaks in damp air through the shell",
-      "It takes it from the hen as she sits"
-     ],
-     "context": "The egg white is nearly nine parts in ten water, the growing chick's main supply, while the yolk is its food. A hen's egg never soaks water in: it slowly loses some through the tiny pores of its shell, the same pores that let air in, so the air space at its blunt end grows. An egg that holds its own water inside a shell is what let reptiles and birds lay their eggs on dry land."
-    },
-    "why": "Damp air soaking in through the shell was not shut out: the stem now says that the egg grows lighter as water escapes. Key kept."
-   },
-   {
-    "round": "p3",
-    "from": "ddece7f99b",
-    "was": {
-     "question": "A common frog's eggs are wrapped only in soft jelly, with no shell to keep them from drying out, so they must lie in water. A hen's egg sits on dry straw for three weeks while a chick grows inside it. When it is weighed every few days, the egg turns out a little lighter each time, because some of its water slips out as vapour through tiny holes in the shell. How does the chick get the water its body needs?",
-     "answer": "It draws on the white of the egg",
-     "choices": [
-      "It draws on the white of the egg",
-      "It draws on the air space at one end",
-      "It soaks in damp air through the shell",
-      "It takes it from the hen as she sits"
-     ],
-     "context": "The egg white is nearly nine parts in ten water, and it is the growing chick's main supply, while the yolk is its food. Under the hen, water leaves through the shell and does not come in, so the chick has to live on what was packed into the egg when it was laid. As water leaves, the air space at the blunt end grows, but it holds only air. An egg that carries its own water inside a shell is what let reptiles and birds lay their eggs on dry land."
-    },
-    "why": "the white feeds it too"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Damp air soaking in through the pores of the shell is not shut out. Say that the egg grows lighter day by day as a little water escapes through the shell, or that nothing but air passes in."
-  },
-  "check": {
-   "of": "90202f43ded8",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7587635"
    ]
   }
  },
@@ -392,6 +229,169 @@
      "card: a higher share than for any other wild mammal.",
      "a higher share than reported for any other wild mammal.",
      "as the paper says"
+    ]
+   ]
+  }
+ },
+ "88f89186f3": {
+  "first": {
+   "question": "A common frog's eggs, each wrapped in soft jelly, must lie in water, for they have no shell to keep them from drying out. A hen's egg sits under her on dry straw for three weeks while her chick grows inside it. How does the chick get the water its body needs?",
+   "answer": "It draws on the white of the egg",
+   "choices": [
+    "It draws on the white of the egg",
+    "It draws on the air space at one end",
+    "It soaks in damp air through the shell",
+    "It takes it from the hen as she sits"
+   ],
+   "context": "The egg white is nearly nine parts in ten water, the growing chick's main supply, while the yolk is its food. A hen's egg never soaks water in: it slowly loses some through the tiny pores of its shell, the same pores that let air in, so the air space at its blunt end grows. An egg that holds its own water inside a shell is what let reptiles and birds lay their eggs on dry land."
+  },
+  "first_hash": "1ef3b7913f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1ef3b7913f",
+    "was": {
+     "question": "A common frog's eggs, each wrapped in soft jelly, must lie in water, for they have no shell to keep them from drying out. A hen's egg sits under her on dry straw for three weeks while her chick grows inside it. How does the chick get the water its body needs?",
+     "answer": "It draws on the white of the egg",
+     "choices": [
+      "It draws on the white of the egg",
+      "It draws on the air space at one end",
+      "It soaks in damp air through the shell",
+      "It takes it from the hen as she sits"
+     ],
+     "context": "The egg white is nearly nine parts in ten water, the growing chick's main supply, while the yolk is its food. A hen's egg never soaks water in: it slowly loses some through the tiny pores of its shell, the same pores that let air in, so the air space at its blunt end grows. An egg that holds its own water inside a shell is what let reptiles and birds lay their eggs on dry land."
+    },
+    "why": "Damp air soaking in through the shell was not shut out: the stem now says that the egg grows lighter as water escapes. Key kept."
+   },
+   {
+    "round": "p3",
+    "from": "ddece7f99b",
+    "was": {
+     "question": "A common frog's eggs are wrapped only in soft jelly, with no shell to keep them from drying out, so they must lie in water. A hen's egg sits on dry straw for three weeks while a chick grows inside it. When it is weighed every few days, the egg turns out a little lighter each time, because some of its water slips out as vapour through tiny holes in the shell. How does the chick get the water its body needs?",
+     "answer": "It draws on the white of the egg",
+     "choices": [
+      "It draws on the white of the egg",
+      "It draws on the air space at one end",
+      "It soaks in damp air through the shell",
+      "It takes it from the hen as she sits"
+     ],
+     "context": "The egg white is nearly nine parts in ten water, and it is the growing chick's main supply, while the yolk is its food. Under the hen, water leaves through the shell and does not come in, so the chick has to live on what was packed into the egg when it was laid. As water leaves, the air space at the blunt end grows, but it holds only air. An egg that carries its own water inside a shell is what let reptiles and birds lay their eggs on dry land."
+    },
+    "why": "the white feeds it too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Damp air soaking in through the pores of the shell is not shut out. Say that the egg grows lighter day by day as a little water escapes through the shell, or that nothing but air passes in."
+  },
+  "check": {
+   "of": "4f431a1be7af",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7587635"
+   ]
+  }
+ },
+ "2e9a37f42d": {
+  "first": {
+   "question": "A sand tiger shark mother has two wombs, and early in a pregnancy each womb holds several small embryos. About nine to twelve months later she gives birth to just two pups, each about a metre long. What became of the others?",
+   "answer": "Their biggest siblings ate them",
+   "choices": [
+    "Their biggest siblings ate them",
+    "Her body soaked them back up",
+    "They were born months earlier",
+    "They grew together into one pup"
+   ],
+   "context": "In each womb the embryo that grows biggest first eats its smaller brothers and sisters, then feeds on unfertilised eggs that its mother keeps making. Each pup is born big and able to hunt at once, and its mother gives it no care after birth."
+  },
+  "first_hash": "0012ae6749",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0012ae6749",
+    "was": {
+     "question": "A sand tiger shark mother has two wombs, and early in a pregnancy each womb holds several small embryos. About nine to twelve months later she gives birth to just two pups, each about a metre long. What became of the others?",
+     "answer": "Their biggest siblings ate them",
+     "choices": [
+      "Their biggest siblings ate them",
+      "Her body soaked them back up",
+      "They were born months earlier",
+      "They grew together into one pup"
+     ],
+     "context": "In each womb the embryo that grows biggest first eats its smaller brothers and sisters, then feeds on unfertilised eggs that its mother keeps making. Each pup is born big and able to hunt at once, and its mother gives it no care after birth."
+    },
+    "why": "Her body taking the embryos back in fitted just as well: the stem now says that the first to hatch has working teeth and is already feeding, and that one pup comes from each womb. Key kept."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the first embryo to hatch in each womb already has sharp teeth, or that a scientist who opened a mother found small embryos inside a bigger one's stomach region; without that, the mother taking them back into her body fits just as well."
+  },
+  "check": {
+   "of": "350673d6f0fa",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharias-taurus/",
+    "https://fisherybulletin.nmfs.noaa.gov/sites/default/files/pdf-content/1983/812/gilmore.pdf",
+    "https://www.nationalgeographic.com/science/article/shark-dads-lose-babies-to-unborn-cannibal-siblings"
+   ]
+  }
+ },
+ "955e1a2101": {
+  "first": {
+   "question": "A big female Atlantic cod can release up to about 9 million eggs in a spawning season and leaves every one of them to drift in the sea. One fish of the open ocean goes far beyond that: a single female was estimated to carry about 300 million eggs at once, more than any other animal with a backbone is known to carry. Which fish?",
+   "answer": "The ocean sunfish",
+   "choices": [
+    "The ocean sunfish",
+    "The whale shark",
+    "The Atlantic bluefin tuna",
+    "The giant manta ray"
+   ],
+   "context": "The ocean sunfish sheds its eggs into the open sea and never tends them, and its young hatch only about 2.5 millimetres long and soon grow spines. The whale shark, the biggest fish, gives birth to live pups, about 300 in the largest litter ever found, and a giant manta ray usually has a single pup at a time."
+  },
+  "first_hash": "a7e20bb25f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a7e20bb25f",
+    "was": {
+     "question": "A big female Atlantic cod can release up to about 9 million eggs in a spawning season and leaves every one of them to drift in the sea. One fish of the open ocean goes far beyond that: a single female was estimated to carry about 300 million eggs at once, more than any other animal with a backbone is known to carry. Which fish?",
+     "answer": "The ocean sunfish",
+     "choices": [
+      "The ocean sunfish",
+      "The whale shark",
+      "The Atlantic bluefin tuna",
+      "The giant manta ray"
+     ],
+     "context": "The ocean sunfish sheds its eggs into the open sea and never tends them, and its young hatch only about 2.5 millimetres long and soon grow spines. The whale shark, the biggest fish, gives birth to live pups, about 300 in the largest litter ever found, and a giant manta ray usually has a single pup at a time."
+    },
+    "why": "Any big fish of the open sea fitted a bare record: the stem now lets the reader picture the fish. 'Ocean' taken out of the stem, since only the key held it. Key kept."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Let the reader picture it: a huge flat fish, nearly round, that looks as if its tail had been cut off and often lies on its side at the surface. The bare record fits any big fish of the open sea unless it has been learned by heart."
+  },
+  "check": {
+   "of": "b9cd37d4e8a1",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "Guinness says that the fish of the 1920s count was never identified and may have been the ocean sunfish's close cousin, the bump-head sunfish. The stem's description fits both, and no other choice comes near, so the key stands.",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/70711-most-eggs-produced-by-a-fish-in-a-single-spawning",
+    "https://www.fishbase.se/summary/1732",
+    "https://en.wikipedia.org/wiki/Ocean_sunfish"
+   ],
+   "fix": [
+    [
+     "card: one female was found to hold about three hundred million eggs at once",
+     "one female was thought to hold about three hundred million eggs at once",
+     "an estimate, as the stem says"
     ]
    ]
   }

@@ -36,5 +36,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "3fd29ead5a": {
+  "retell": "Earth bulges at the equator, so the summit farthest from its center is a snow-capped volcano near the equator, not Everest. Which?",
+  "guessed": [
+   "Which continent it is on"
+  ],
+  "could_be": [
+   "Chimborazo",
+   "Kilimanjaro or Cotopaxi, also snow-capped volcanoes near the equator, by the stem alone"
+  ],
+  "fits": {
+   "Mount Kenya": "could be by the stem alone: a snowy volcano almost on the equator",
+   "Kilimanjaro": "could be by the stem alone: snowy, near the equator and very famous; the stem would have to say South America",
+   "Cotopaxi": "could be by the stem alone: a snowy volcano near the equator; the stem would have to say it is its country's highest",
+   "Chimborazo": "could be: known for just this record"
+  },
+  "left_asking": "Kilimanjaro is snowy and near the equator too; how does this one beat it?",
+  "verdict": "thin",
+  "needs": "Place it: 'in the Andes of South America, the highest mountain of Ecuador'. As told, all four choices are snowy volcanoes close to the equator.",
+  "batch": "s2_b05"
+ },
+ "aaf61f433e": {
+  "retell": "Quito is almost on the equator, yet mild by day and cool at night all year. Why is it not hot?",
+  "guessed": [
+   "That Quito is high in the Andes: the stem leaves it out, and it is the answer"
+  ],
+  "could_be": [
+   "It stands very high in the mountains",
+   "A cold ocean current or sea breeze",
+   "Clouds and rain"
+  ],
+  "fits": {
+   "Thick rainforest shades it": "no, because shade does not cool a whole city",
+   "Cool winds blow in off the Pacific": "could be: Ecuador is on the Pacific, and the stem does not say Quito is inland",
+   "It sits high in the Andes": "could be: high places are cool, by night most of all",
+   "A cold sea current runs past it": "could be: the stem does not say Quito is inland"
+  },
+  "left_asking": "none once I know where Quito is",
+  "verdict": "gap",
+  "needs": "The stem never says that Quito is inland, and Ecuador has a Pacific coast, so sea winds and a cold current fit as well. Say that Quito lies far from the sea, and that Guayaquil, Ecuador's port, is hot all year at nearly the same distance from the equator.",
+  "batch": "s2_b05"
  }
 }

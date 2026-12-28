@@ -48,51 +48,6 @@
    "note": "'For hours' is sound: of 4,856 rests on the ice by tagged Weddell seals, about a quarter lasted more than six hours, and the long ones averaged almost eleven (Boehme and others 2016, read). The half hour that an average successful attack took is from news reports of the 2009 study, read in search extracts."
   }
  },
- "7acb0f5d7c": {
-  "first": {
-   "question": "A horned viper lies still among the rocks of western Iran, its scales the same grey-brown as the stones. Only the tip of its tail moves, twitching on the rock beside it. Small birds swoop down to peck at the tail tip, and the viper strikes. What does the tail tip look like?",
-   "answer": "A small spider",
-   "choices": [
-    "A small spider",
-    "A caterpillar",
-    "A small beetle",
-    "An earthworm"
-   ],
-   "context": "This is the spider-tailed horned viper: its tail ends in a bulb fringed with long, thin scales like a spider's legs, and it wags the tip so it looks like a spider running over the rock. When a bird such as a warbler or a shrike dives at the 'spider', the snake's hidden head strikes."
-  },
-  "first_hash": "285a0b97d2",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "285a0b97d2",
-    "was": {
-     "question": "A horned viper lies still among the rocks of western Iran, its scales the same grey-brown as the stones. Only the tip of its tail moves, twitching on the rock beside it. Small birds swoop down to peck at the tail tip, and the viper strikes. What does the tail tip look like?",
-     "answer": "A small spider",
-     "choices": [
-      "A small spider",
-      "A caterpillar",
-      "A small beetle",
-      "An earthworm"
-     ],
-     "context": "This is the spider-tailed horned viper: its tail ends in a bulb fringed with long, thin scales like a spider's legs, and it wags the tip so it looks like a spider running over the rock. When a bird such as a warbler or a shrike dives at the 'spider', the snake's hidden head strikes."
-    },
-    "why": "Nothing told the tip's shape, so a worm, a caterpillar or a beetle fitted; the stem now gives its shape and how it moves, and the beetle, which also runs on legs, is a snail."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A twitching tail tip that birds peck at could as well be a worm, a caterpillar or a beetle. Say something of its shape and movement: 'The tip is a soft, round knob with long, thin scales sticking out on both sides, and it seems to scuttle over the rock.' Then ask what the birds take it for."
-  },
-  "check": {
-   "of": "c390c895b55f",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://grokipedia.com/page/Spider-tailed_horned_viper"
-   ]
-  }
- },
  "595f43c485": {
   "first": {
    "question": "A female bolas spider spins no web. At night she hangs from a twig, dangling a sticky blob of glue on a short silk line, and swings it at moths that fly close. What draws the moths to her?",
@@ -153,6 +108,51 @@
     "https://grokipedia.com/page/Bolas_spider",
     "https://en.wikipedia.org/wiki/Bolas_spider",
     "https://spiderbytes.org/2015/03/17/bolas-spiders-masters-of-deception/"
+   ]
+  }
+ },
+ "237bf4d99a": {
+  "first": {
+   "question": "A horned viper lies still among the rocks of western Iran, its scales the same grey-brown as the stones. Only the tip of its tail moves, twitching on the rock beside it. Small birds swoop down to peck at the tail tip, and the viper strikes. What does the tail tip look like?",
+   "answer": "A small spider",
+   "choices": [
+    "A small spider",
+    "A caterpillar",
+    "A small beetle",
+    "An earthworm"
+   ],
+   "context": "This is the spider-tailed horned viper: its tail ends in a bulb fringed with long, thin scales like a spider's legs, and it wags the tip so it looks like a spider running over the rock. When a bird such as a warbler or a shrike dives at the 'spider', the snake's hidden head strikes."
+  },
+  "first_hash": "285a0b97d2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "285a0b97d2",
+    "was": {
+     "question": "A horned viper lies still among the rocks of western Iran, its scales the same grey-brown as the stones. Only the tip of its tail moves, twitching on the rock beside it. Small birds swoop down to peck at the tail tip, and the viper strikes. What does the tail tip look like?",
+     "answer": "A small spider",
+     "choices": [
+      "A small spider",
+      "A caterpillar",
+      "A small beetle",
+      "An earthworm"
+     ],
+     "context": "This is the spider-tailed horned viper: its tail ends in a bulb fringed with long, thin scales like a spider's legs, and it wags the tip so it looks like a spider running over the rock. When a bird such as a warbler or a shrike dives at the 'spider', the snake's hidden head strikes."
+    },
+    "why": "Nothing told the tip's shape, so a worm, a caterpillar or a beetle fitted; the stem now gives its shape and how it moves, and the beetle, which also runs on legs, is a snail."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A twitching tail tip that birds peck at could as well be a worm, a caterpillar or a beetle. Say something of its shape and movement: 'The tip is a soft, round knob with long, thin scales sticking out on both sides, and it seems to scuttle over the rock.' Then ask what the birds take it for."
+  },
+  "check": {
+   "of": "38652bb6d193",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Spider-tailed_horned_viper"
    ]
   }
  }

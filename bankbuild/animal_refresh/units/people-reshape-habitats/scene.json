@@ -22,25 +22,6 @@
   "needs": "",
   "batch": "s1_b18"
  },
- "c24f2c86f3": {
-  "retell": "The vaquita, a small air-breathing porpoise in the northern Gulf of California, has dropped from hundreds to about ten although it is well fed and breeding; fishing crews who are not after it work there. What is killing it?",
-  "guessed": [],
-  "could_be": [
-   "they get caught in fishing nets and drown",
-   "boats hit them",
-   "noise or pollution"
-  ],
-  "fits": {
-   "Boats that hunt them for their meat": "no, the crews are not after vaquitas",
-   "Hunger as the fish of the gulf ran short": "no, the dead ones were well fed",
-   "Gill nets set for fish and shrimp": "could be: crews fish there, and an animal that must breathe drowns in a net",
-   "Inbreeding, so that no calves are born": "no, the last few still have calves"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b01"
- },
  "a79e61c579": {
   "retell": "Milkweed grew in Iowa's fields because the sprays used only set it back and the stronger glyphosate hurt the crops too. From 1996 farmers could spray glyphosate over growing crops. What had made that safe?",
   "guessed": [],
@@ -59,27 +40,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b01"
- },
- "5d77a3f0a7": {
-  "retell": "Monarchs spend winter in thick clusters in high Mexican fir forests, living on stored fat; nights are cold and storms bring rain or snow. Loggers have cut gaps. What do the gaps do to the monarchs?",
-  "guessed": [
-   "that the trees keep the cold and wet off"
-  ],
-  "could_be": [
-   "let in cold and wet so that more freeze",
-   "leave them with fewer trees to hang from",
-   "let in sun that wakes them and burns up their fat"
-  ],
-  "fits": {
-   "Fewer of them find a fir to lay eggs on": "no, they lay on milkweed farther north",
-   "More of them get soaked and freeze": "could be: rain, snow and cold get in through the gaps",
-   "More of them starve for lack of fir sap": "no, they live on stored fat",
-   "Most of them fly on to a warmer land": "no, the stem says they hang there until spring"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b02"
  },
  "2b61d2f699": {
   "retell": "Borneo lost over 100,000 orangutans in 16 years; most had lived in forest still standing; no tigers, few other enemies, no sickness. What took them?",
@@ -139,7 +99,45 @@
   "needs": "",
   "batch": "r4_b05"
  },
- "c1ac1b77b1": {
+ "a8801ef3a2": {
+  "retell": "Monarchs spend winter in thick clusters in high Mexican fir forests, living on stored fat; nights are cold and storms bring rain or snow. Loggers have cut gaps. What do the gaps do to the monarchs?",
+  "guessed": [
+   "that the trees keep the cold and wet off"
+  ],
+  "could_be": [
+   "let in cold and wet so that more freeze",
+   "leave them with fewer trees to hang from",
+   "let in sun that wakes them and burns up their fat"
+  ],
+  "fits": {
+   "Fewer of them find a fir to lay eggs on": "no, they lay on milkweed farther north",
+   "More of them get soaked and freeze": "could be: rain, snow and cold get in through the gaps",
+   "More of them starve for lack of fir sap": "no, they live on stored fat",
+   "Most of them fly on to a warmer land": "no, the stem says they hang there until spring"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b02"
+ },
+ "ddc362db78": {
+  "retell": "A fast plains animal that never had to jump meets wire fences; a low bottom wire stops the herd; how does it get past?",
+  "guessed": [],
+  "could_be": [
+   "it crawls or slides under the lowest wire"
+  ],
+  "fits": {
+   "It jumps between the top two wires": "no, because it never learned to jump, and then a low bottom wire would not stop it",
+   "It crawls under the bottom wire": "yes: it is the low bottom wire that stops the herd",
+   "It leaps clean over the top wire": "no, because then a low bottom wire would not stop it",
+   "It squeezes between the middle wires": "no, because then the height of the bottom wire would not matter"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
+ },
+ "840631632d": {
   "retell": "Albatrosses feed at the top of the sea and follow boats that let out long baited lines which end up 50 metres down. Drowned albatrosses are found on the deep hooks. How did they get there?",
   "guessed": [
    "That the hooks float for a while behind the boat before they sink"
@@ -158,21 +156,23 @@
   "needs": "",
   "batch": "r4_b06"
  },
- "ddc362db78": {
-  "retell": "A fast plains animal that never had to jump meets wire fences; a low bottom wire stops the herd; how does it get past?",
+ "2f70dbebda": {
+  "retell": "The vaquita, a small air-breathing porpoise in the northern Gulf of California, has dropped from hundreds to about ten although it is well fed and breeding; fishing crews who are not after it work there. What is killing it?",
   "guessed": [],
   "could_be": [
-   "it crawls or slides under the lowest wire"
+   "they get caught in fishing nets and drown",
+   "boats hit them",
+   "noise or pollution"
   ],
   "fits": {
-   "It jumps between the top two wires": "no, because it never learned to jump, and then a low bottom wire would not stop it",
-   "It crawls under the bottom wire": "yes: it is the low bottom wire that stops the herd",
-   "It leaps clean over the top wire": "no, because then a low bottom wire would not stop it",
-   "It squeezes between the middle wires": "no, because then the height of the bottom wire would not matter"
+   "Boats that hunt them for their meat": "no, the crews are not after vaquitas",
+   "Hunger as the fish of the gulf ran short": "no, the dead ones were well fed",
+   "Gill nets set for fish and shrimp": "could be: crews fish there, and an animal that must breathe drowns in a net",
+   "Inbreeding, so that no calves are born": "no, the last few still have calves"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "r6_b04"
+  "batch": "r4_b01"
  }
 }

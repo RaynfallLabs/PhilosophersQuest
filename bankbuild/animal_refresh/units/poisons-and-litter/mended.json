@@ -228,54 +228,6 @@
    ]
   }
  },
- "27702ad50e": {
-  "first": {
-   "question": "Peter Ross's team took small plugs of blubber from orcas off British Columbia and measured the PCBs in them, industrial chemicals called polychlorinated biphenyls. In the males, the PCBs rose with age. In the females of breeding age they were far lower. Where had the females' PCBs gone?",
-   "answer": "Into their calves, through their milk",
-   "choices": [
-    "Into their calves, through their milk",
-    "Broken down faster in their livers",
-    "Broken down by their pregnancy hormones",
-    "Passed out in their urine while nursing"
-   ],
-   "context": "A mother's fat-rich milk is made partly from her blubber, so nursing hands much of her PCB load to her calf, and a first-born calf gets the biggest dose; a male has no such way to shed his. PCBs are long-lasting, and they can weaken an orca's defences against disease and its ability to breed; one study warned that they threaten more than half of the world's orca populations."
-  },
-  "first_hash": "6dfdbdfd8f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "6dfdbdfd8f",
-    "was": {
-     "question": "Peter Ross's team took small plugs of blubber from orcas off British Columbia and measured the PCBs in them, industrial chemicals called polychlorinated biphenyls. In the males, the PCBs rose with age. In the females of breeding age they were far lower. Where had the females' PCBs gone?",
-     "answer": "Into their calves, through their milk",
-     "choices": [
-      "Into their calves, through their milk",
-      "Broken down faster in their livers",
-      "Broken down by their pregnancy hormones",
-      "Passed out in their urine while nursing"
-     ],
-     "context": "A mother's fat-rich milk is made partly from her blubber, so nursing hands much of her PCB load to her calf, and a first-born calf gets the biggest dose; a male has no such way to shed his. PCBs are long-lasting, and they can weaken an orca's defences against disease and its ability to breed; one study warned that they threaten more than half of the world's orca populations."
-    },
-    "why": "How PCBs behave was missing: the stem now says that they dissolve in fat, not water, and are hardly broken down. That killed the two 'broken down' choices, so they are replaced by ways out that a male has as well."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say how PCBs behave: they settle in fat, do not dissolve in water, and an orca's body can hardly break them down, so they pile up year by year. Without that, the two 'broken down' choices and the urine cannot be ruled out."
-  },
-  "check": {
-   "of": "52b772ba34fb",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "The Russian study does not stand against this: its fish-eating males averaged about 18,000 ng/g of PCBs and its females about 1,200, though with so few animals the difference between the sexes was not significant.",
-   "sources": [
-    "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/2182634",
-    "https://agris.fao.org/search/en/records/65de67e74c5aef494fdbf157",
-    "https://www.nfwf.org/programs/killer-whale-research-and-conservation-program/killer-whale-cow-and-calf-pollutant-transfer-study"
-   ]
-  }
- },
  "f0cb2eba57": {
   "first": {
    "question": "A leatherback sea turtle lives almost entirely on jellyfish, and a drifting plastic bag can look much like one; plastic turns up in the guts of about a third of the dead leatherbacks examined. Once a leatherback has swallowed a bag, it can hardly bring it back up. What in its body holds the bag in?",
@@ -398,6 +350,54 @@
    "sources": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3396531/",
     "https://news.ucsc.edu/2012/06/condors-and-lead/"
+   ]
+  }
+ },
+ "27702ad50e": {
+  "first": {
+   "question": "Peter Ross's team took small plugs of blubber from orcas off British Columbia and measured the PCBs in them, industrial chemicals called polychlorinated biphenyls. In the males, the PCBs rose with age. In the females of breeding age they were far lower. Where had the females' PCBs gone?",
+   "answer": "Into their calves, through their milk",
+   "choices": [
+    "Into their calves, through their milk",
+    "Broken down faster in their livers",
+    "Broken down by their pregnancy hormones",
+    "Passed out in their urine while nursing"
+   ],
+   "context": "A mother's fat-rich milk is made partly from her blubber, so nursing hands much of her PCB load to her calf, and a first-born calf gets the biggest dose; a male has no such way to shed his. PCBs are long-lasting, and they can weaken an orca's defences against disease and its ability to breed; one study warned that they threaten more than half of the world's orca populations."
+  },
+  "first_hash": "6dfdbdfd8f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6dfdbdfd8f",
+    "was": {
+     "question": "Peter Ross's team took small plugs of blubber from orcas off British Columbia and measured the PCBs in them, industrial chemicals called polychlorinated biphenyls. In the males, the PCBs rose with age. In the females of breeding age they were far lower. Where had the females' PCBs gone?",
+     "answer": "Into their calves, through their milk",
+     "choices": [
+      "Into their calves, through their milk",
+      "Broken down faster in their livers",
+      "Broken down by their pregnancy hormones",
+      "Passed out in their urine while nursing"
+     ],
+     "context": "A mother's fat-rich milk is made partly from her blubber, so nursing hands much of her PCB load to her calf, and a first-born calf gets the biggest dose; a male has no such way to shed his. PCBs are long-lasting, and they can weaken an orca's defences against disease and its ability to breed; one study warned that they threaten more than half of the world's orca populations."
+    },
+    "why": "How PCBs behave was missing: the stem now says that they dissolve in fat, not water, and are hardly broken down. That killed the two 'broken down' choices, so they are replaced by ways out that a male has as well."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how PCBs behave: they settle in fat, do not dissolve in water, and an orca's body can hardly break them down, so they pile up year by year. Without that, the two 'broken down' choices and the urine cannot be ruled out."
+  },
+  "check": {
+   "of": "6e196d6362eb",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "The Russian study does not stand against this: its fish-eating males averaged about 18,000 ng/g of PCBs and its females about 1,200, though with so few animals the difference between the sexes was not significant.",
+   "sources": [
+    "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/2182634",
+    "https://agris.fao.org/search/en/records/65de67e74c5aef494fdbf157",
+    "https://www.nfwf.org/programs/killer-whale-research-and-conservation-program/killer-whale-cow-and-calf-pollutant-transfer-study"
    ]
   }
  }

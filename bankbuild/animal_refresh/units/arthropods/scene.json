@@ -1,26 +1,4 @@
 {
- "259f92e8f5": {
-  "retell": "A hermit crab carries a snail shell and changes to a bigger one as it grows. I am asked why it needs one.",
-  "guessed": [
-   "That its own back end is soft, which is the thing asked"
-  ],
-  "could_be": [
-   "Its hind part is soft and has no hard cover",
-   "To keep its gills wet",
-   "To hide from hunters",
-   "To carry its eggs"
-  ],
-  "fits": {
-   "It never sheds its skin to grow": "no, because it grows and changes shells",
-   "Its long rear body is soft": "yes, because a soft part needs a hard cover",
-   "Its claws are too weak to guard it": "no, because crabs are known by their strong claws",
-   "It lost its own shell in a fight": "no, because the shell was a snail's, and every hermit crab carries one wherever it goes"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b04"
- },
  "4eb8d785c5": {
   "retell": "Of about a million named insects, one group is so big that it makes up a quarter of all named animals. Which?",
   "guessed": [
@@ -42,29 +20,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b14"
- },
- "60429646fb": {
-  "retell": "A small grey roly-poly under stones rolls up when touched; which animal group is it in?",
-  "guessed": [
-   "That it has many legs and a jointed shell; the stem does not say",
-   "How fine the group is meant to be"
-  ],
-  "could_be": [
-   "crustaceans",
-   "insects",
-   "arthropods",
-   "millipedes"
-  ],
-  "fits": {
-   "Crustaceans": "could be; must be known",
-   "Arachnids": "no, because these have eight legs, though the stem gives no legs to count",
-   "Insects": "could be to a reader who has never counted its legs, but the stem's gap is one of knowledge",
-   "Millipedes": "could be, since some millipedes roll up just so, unless one knows the pill bug has only seven pairs of legs"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b15"
  },
  "5b6abc0169": {
   "retell": "A millipede walks the forest floor at night, and I am asked what it mostly eats.",
@@ -204,5 +159,50 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b06"
+ },
+ "21f27fc49c": {
+  "retell": "A small grey roly-poly under stones rolls up when touched; which animal group is it in?",
+  "guessed": [
+   "That it has many legs and a jointed shell; the stem does not say",
+   "How fine the group is meant to be"
+  ],
+  "could_be": [
+   "crustaceans",
+   "insects",
+   "arthropods",
+   "millipedes"
+  ],
+  "fits": {
+   "Crustaceans": "could be; must be known",
+   "Arachnids": "no, because these have eight legs, though the stem gives no legs to count",
+   "Insects": "could be to a reader who has never counted its legs, but the stem's gap is one of knowledge",
+   "Millipedes": "could be, since some millipedes roll up just so, unless one knows the pill bug has only seven pairs of legs"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b15"
+ },
+ "259f92e8f5": {
+  "retell": "A hermit crab carries a snail shell and changes to a bigger one as it grows. I am asked why it needs one.",
+  "guessed": [
+   "That its own back end is soft, which is the thing asked"
+  ],
+  "could_be": [
+   "Its hind part is soft and has no hard cover",
+   "To keep its gills wet",
+   "To hide from hunters",
+   "To carry its eggs"
+  ],
+  "fits": {
+   "It never sheds its skin to grow": "no, because it grows and changes shells",
+   "Its long rear body is soft": "yes, because a soft part needs a hard cover",
+   "Its claws are too weak to guard it": "no, because crabs are known by their strong claws",
+   "It lost its own shell in a fight": "no, because the shell was a snail's, and every hermit crab carries one wherever it goes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b04"
  }
 }

@@ -23,23 +23,6 @@
   "needs": "",
   "batch": "s1_b11"
  },
- "a59666d38c": {
-  "retell": "A planarian is a small ribbon-flat gliding stream animal with eyespots, no legs, shell or rings; what group?",
-  "guessed": [],
-  "could_be": [
-   "flatworms"
-  ],
-  "fits": {
-   "Roundworms": "no, because its body is flat like ribbon",
-   "Molluscs": "no, because it is no slug and has no shell",
-   "Flatworms": "could be: flat as a ribbon",
-   "Segmented worms": "no, because it has no rings"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r2_b02"
- },
  "aa08c021e6": {
   "retell": "A diver sees pairs of tiny colored spirals on coral; each pair belongs to a soft animal hidden in a tube, and they snap back in when a shadow falls. What are the spirals?",
   "guessed": [
@@ -78,23 +61,6 @@
    "Thin fins with smooth edges": "no, because smooth thin fins could not grip mud"
   },
   "left_asking": "none; paddle and grip lead to flaps and bristles",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r4_b05"
- },
- "0ce77699c3": {
-  "retell": "Meadow soil swarms with over a million tiny legless, ringless, smooth, thread-shaped animals a square metre, thin at both ends.",
-  "guessed": [],
-  "could_be": [
-   "Roundworms (nematodes)"
-  ],
-  "fits": {
-   "Flatworms": "no, because a flatworm is flat, not like a snip of thread",
-   "Segmented worms": "no, because its body is not built of rings",
-   "Insect larvae": "no, because larvae have rings and mostly legs",
-   "Roundworms": "yes, thread-shaped, smooth, no rings"
-  },
-  "left_asking": "none",
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b05"
@@ -152,7 +118,41 @@
   "needs": "",
   "batch": "r6_b01"
  },
- "23d0c4c782": {
+ "16bc347ead": {
+  "retell": "Meadow soil swarms with over a million tiny legless, ringless, smooth, thread-shaped animals a square metre, thin at both ends.",
+  "guessed": [],
+  "could_be": [
+   "Roundworms (nematodes)"
+  ],
+  "fits": {
+   "Flatworms": "no, because a flatworm is flat, not like a snip of thread",
+   "Segmented worms": "no, because its body is not built of rings",
+   "Insect larvae": "no, because larvae have rings and mostly legs",
+   "Roundworms": "yes, thread-shaped, smooth, no rings"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "a59666d38c": {
+  "retell": "A planarian is a small ribbon-flat gliding stream animal with eyespots, no legs, shell or rings; what group?",
+  "guessed": [],
+  "could_be": [
+   "flatworms"
+  ],
+  "fits": {
+   "Roundworms": "no, because its body is flat like ribbon",
+   "Mollusks": "no, because it is no slug and has no shell",
+   "Flatworms": "could be: flat as a ribbon",
+   "Segmented worms": "no, because it has no rings"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b02"
+ },
+ "aac148bc00": {
   "retell": "A long buried worm with only its head out feels a fish and strikes so hard that it may cut it in half; with what?",
   "guessed": [],
   "could_be": [

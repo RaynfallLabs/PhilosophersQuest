@@ -1,67 +1,4 @@
 {
- "29cfa249c0": {
-  "retell": "A well-fed hydra in a tank grows a bump on its side that keeps growing. I am asked what the bump turns into.",
-  "guessed": [
-   "What a hydra is: small, clinging and catching water fleas is all I am told"
-  ],
-  "could_be": [
-   "A new little hydra that breaks away",
-   "An egg",
-   "A new tentacle or arm",
-   "A store of food"
-  ],
-  "fits": {
-   "It grows into a sticky foot to grip the plant": "no, because it is already clinging to the plant",
-   "It grows into a store of food kept for later": "weakly could be, since it is so well fed, but school teaches what a hydra's bump is",
-   "It grows into a young one that breaks away": "yes, because the hydra's bud is the school example of growing young with no mate",
-   "It grows into a long new tentacle for hunting": "no, because tentacles are at the mouth end and the bump is two-thirds of the way down"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b04"
- },
- "77e80f42aa": {
-  "retell": "Four mothers: a salmon, a small shark, a sea turtle and a penguin. In one of them the egg meets the sperm outside her body, after she has let the eggs go. Which?",
-  "guessed": [
-   "That a shark and a turtle mate, though they live in water"
-  ],
-  "could_be": [
-   "the salmon"
-  ],
-  "fits": {
-   "The turtle's": "no, because the shelled egg must be fertilised before the shell goes on; taught",
-   "The salmon's": "could be: most fish shed eggs and sperm into the water; taught",
-   "The shark's": "no, because sharks mate; fair to know",
-   "The penguin's": "no, because a bird's egg gets its shell inside her; taught"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b14"
- },
- "06a5353bd2": {
-  "retell": "Six clownfish share an anemone: the biggest is the breeding female, the second is her male and four do not breed; the female dies, and I am asked what becomes of the male.",
-  "guessed": [
-   "Whether another female can come from outside"
-  ],
-  "could_be": [
-   "He turns into a female",
-   "He leaves to find another female",
-   "He dies or is driven out",
-   "He mates with the next fish, which becomes a female"
-  ],
-  "fits": {
-   "He turns into a female": "could be; the well-known fact about clownfish",
-   "He stays, but stops breeding": "could be by the stem, but the known fact settles it",
-   "He is chased off by others": "no, because he is now the biggest",
-   "He leaves to find a female": "could be by the stem, but clownfish hardly leave their anemone, which is taught"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b18"
- },
  "acbd26002a": {
   "retell": "An all-female lizard whose eggs hatch with no father lives in the Southwest, but there is a group far off in Salt Lake City brought in by people. What is the least it took to start it?",
   "guessed": [],
@@ -97,25 +34,6 @@
   "needs": "",
   "batch": "r4_b06"
  },
- "898f77da94": {
-  "retell": "A Linckia sea star splits off an arm; both wounds heal; most sea stars' lone arms cannot regrow a body, but Linckia's sheds count as making young; what are the pieces a year later?",
-  "guessed": [
-   "nothing"
-  ],
-  "could_be": [
-   "two whole sea stars"
-  ],
-  "fits": {
-   "The sea star has a new arm; the arm died": "no, that is what most kinds do, and Linckia is different",
-   "The arm has a new body; the sea star died": "no, the wound on the body healed as well",
-   "Neither piece lived long after the break": "no, both wounds healed",
-   "Both pieces are now whole sea stars": "yes, it counts as a way of making young"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r6_b02"
- },
  "4fa3acc061": {
   "retell": "A Komodo dragon with no mate laid fertile eggs; each egg got one of her Z or W and doubled it; WW cannot live; what sex were the young?",
   "guessed": [
@@ -129,6 +47,47 @@
    "Most of them females": "no, a female needs a Z and a W, and a doubled one gives neither",
    "All of them females": "no, for the same reason",
    "All of them males": "yes, only ZZ can live"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b02"
+ },
+ "5771316a52": {
+  "retell": "A well-fed hydra in a tank grows a bump on its side that keeps growing. I am asked what the bump turns into.",
+  "guessed": [
+   "What a hydra is: small, clinging and catching water fleas is all I am told"
+  ],
+  "could_be": [
+   "A new little hydra that breaks away",
+   "An egg",
+   "A new tentacle or arm",
+   "A store of food"
+  ],
+  "fits": {
+   "It grows into a sticky foot to grip the plant": "no, because it is already clinging to the plant",
+   "It grows into a store of food kept for later": "weakly could be, since it is so well fed, but school teaches what a hydra's bump is",
+   "It grows into a young one that breaks away": "yes, because the hydra's bud is the school example of growing young with no mate",
+   "It grows into a long new tentacle for hunting": "no, because tentacles are at the mouth end and the bump is two-thirds of the way down"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b04"
+ },
+ "5666f43150": {
+  "retell": "A Linckia sea star splits off an arm; both wounds heal; most sea stars' lone arms cannot regrow a body, but Linckia's sheds count as making young; what are the pieces a year later?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "two whole sea stars"
+  ],
+  "fits": {
+   "The sea star has a new arm; the arm died": "no, that is what most kinds do, and Linckia is different",
+   "The arm has a new body; the sea star died": "no, the wound on the body healed as well",
+   "Neither piece lived long after the break": "no, both wounds healed",
+   "Both pieces are now whole sea stars": "yes, it counts as a way of making young"
   },
   "left_asking": "none",
   "verdict": "clear",
@@ -153,5 +112,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b03"
+ },
+ "2665b2021d": {
+  "retell": "Four mothers: a salmon, a small shark, a sea turtle and a penguin. In one of them the egg meets the sperm outside her body, after she has let the eggs go. Which?",
+  "guessed": [
+   "That a shark and a turtle mate, though they live in water"
+  ],
+  "could_be": [
+   "the salmon"
+  ],
+  "fits": {
+   "The turtle's": "no, because the shelled egg must be fertilised before the shell goes on; taught",
+   "The salmon's": "could be: most fish shed eggs and sperm into the water; taught",
+   "The shark's": "no, because sharks mate; fair to know",
+   "The penguin's": "no, because a bird's egg gets its shell inside her; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b14"
+ },
+ "74fc3c128a": {
+  "retell": "Six clownfish share an anemone: the biggest is the breeding female, the second is her male and four do not breed; the female dies, and I am asked what becomes of the male.",
+  "guessed": [
+   "Whether another female can come from outside"
+  ],
+  "could_be": [
+   "He turns into a female",
+   "He leaves to find another female",
+   "He dies or is driven out",
+   "He mates with the next fish, which becomes a female"
+  ],
+  "fits": {
+   "He turns into a female": "could be; the well-known fact about clownfish",
+   "He stays, but stops breeding": "could be by the stem, but the known fact settles it",
+   "He is chased off by others": "no, because he is now the biggest",
+   "He leaves to find a female": "could be by the stem, but clownfish hardly leave their anemone, which is taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b18"
  }
 }

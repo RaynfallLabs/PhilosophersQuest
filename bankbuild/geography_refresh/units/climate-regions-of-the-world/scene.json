@@ -39,5 +39,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "99c2504b7d": {
+  "retell": "Bogor on Java is hot, about the same every month, and rainy all year. I must pick another city in Southeast Asia with the same climate.",
+  "guessed": [
+   "That 'climate region' means the tropical rainforest type on a climate map"
+  ],
+  "could_be": [
+   "Singapore",
+   "Kuala Lumpur",
+   "Any city near the equator with rain in every month"
+  ],
+  "fits": {
+   "Kuching, Malaysia": "could be, because Malaysia lies close to the equator, where rain falls in every month",
+   "Phnom Penh, Cambodia": "no, because it has a long dry season",
+   "Hanoi, Vietnam": "no, because it has a cool winter",
+   "Ho Chi Minh City, Vietnam": "no, because it has a dry season, though it is as hot all year"
+  },
+  "left_asking": "Where is Kuching? (On Borneo, near the equator.) Malaysia's place on the map is enough to get there.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
  }
 }

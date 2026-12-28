@@ -46,54 +46,6 @@
    ]
   }
  },
- "04b646803a": {
-  "first": {
-   "question": "People have bred the domestic silk moth for its silk for thousands of years. On a silk farm a female moth gives off a scent, and a male at the far end of the tray picks it up. How do the two moths come together?",
-   "answer": "He walks to her, fanning his wings",
-   "choices": [
-    "He walks to her, fanning his wings",
-    "He flies to her in a zigzag path",
-    "Both fly up and meet in the air",
-    "He follows a silk thread she has spun"
-   ],
-   "context": "The domestic silk moth can no longer fly: its flight muscles have dwindled, so a male flaps his wings as he walks, zigzagging toward the female's scent. Its wild ancestor, a greyish-brown moth of East Asia, still flies, and its males fly to the females. Only the caterpillar spins silk."
-  },
-  "first_hash": "13d2d66047",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "13d2d66047",
-    "was": {
-     "question": "People have bred the domestic silk moth for its silk for thousands of years. On a silk farm a female moth gives off a scent, and a male at the far end of the tray picks it up. How do the two moths come together?",
-     "answer": "He walks to her, fanning his wings",
-     "choices": [
-      "He walks to her, fanning his wings",
-      "He flies to her in a zigzag path",
-      "Both fly up and meet in the air",
-      "He follows a silk thread she has spun"
-     ],
-     "context": "The domestic silk moth can no longer fly: its flight muscles have dwindled, so a male flaps his wings as he walks, zigzagging toward the female's scent. Its wild ancestor, a greyish-brown moth of East Asia, still flies, and its males fly to the females. Only the caterpillar spins silk."
-    },
-    "why": "The stem never said that these moths cannot fly, and flying up a scent is what a wild moth does. Told how the farm male and the wild male each reach a female, and asked why one walks (key changed, still the lost flight)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem never says that these moths can no longer fly, and flying in a zigzag up a scent is just what a wild moth does. Tell what thousands of years of breeding did to them (heavy bodies, small weak wings, never leaving the open tray), and then ask."
-  },
-  "check": {
-   "of": "481e610d8d2f",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7240457/",
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12915254/",
-    "https://en.wikipedia.org/wiki/Bombyx_mori",
-    "https://en.wikipedia.org/wiki/Bombyx_mandarina"
-   ]
-  }
- },
  "54185e41b4": {
   "first": {
    "question": "Herders in the Andes keep two kinds of woolly animals, the llama and the alpaca, and two wild kin still roam the same mountains, the vicuña and the guanaco. Miranda Kadwell's team compared the DNA of all four in 2001. Which wild animal did each tame one come from?",
@@ -241,6 +193,54 @@
     "https://www.scientificamerican.com/article/the-taming-of-the-cat/",
     "https://www.eurekalert.org/news-releases/1107158",
     "https://www.npr.org/2025/11/28/nx-s1-5619829/domestic-cats-reached-europe-far-more-recently-than-previously-thought-study-finds"
+   ]
+  }
+ },
+ "04b646803a": {
+  "first": {
+   "question": "People have bred the domestic silk moth for its silk for thousands of years. On a silk farm a female moth gives off a scent, and a male at the far end of the tray picks it up. How do the two moths come together?",
+   "answer": "He walks to her, fanning his wings",
+   "choices": [
+    "He walks to her, fanning his wings",
+    "He flies to her in a zigzag path",
+    "Both fly up and meet in the air",
+    "He follows a silk thread she has spun"
+   ],
+   "context": "The domestic silk moth can no longer fly: its flight muscles have dwindled, so a male flaps his wings as he walks, zigzagging toward the female's scent. Its wild ancestor, a greyish-brown moth of East Asia, still flies, and its males fly to the females. Only the caterpillar spins silk."
+  },
+  "first_hash": "13d2d66047",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "13d2d66047",
+    "was": {
+     "question": "People have bred the domestic silk moth for its silk for thousands of years. On a silk farm a female moth gives off a scent, and a male at the far end of the tray picks it up. How do the two moths come together?",
+     "answer": "He walks to her, fanning his wings",
+     "choices": [
+      "He walks to her, fanning his wings",
+      "He flies to her in a zigzag path",
+      "Both fly up and meet in the air",
+      "He follows a silk thread she has spun"
+     ],
+     "context": "The domestic silk moth can no longer fly: its flight muscles have dwindled, so a male flaps his wings as he walks, zigzagging toward the female's scent. Its wild ancestor, a greyish-brown moth of East Asia, still flies, and its males fly to the females. Only the caterpillar spins silk."
+    },
+    "why": "The stem never said that these moths cannot fly, and flying up a scent is what a wild moth does. Told how the farm male and the wild male each reach a female, and asked why one walks (key changed, still the lost flight)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says that these moths can no longer fly, and flying in a zigzag up a scent is just what a wild moth does. Tell what thousands of years of breeding did to them (heavy bodies, small weak wings, never leaving the open tray), and then ask."
+  },
+  "check": {
+   "of": "ec86dbb5fb27",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7240457/",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12915254/",
+    "https://en.wikipedia.org/wiki/Bombyx_mori",
+    "https://en.wikipedia.org/wiki/Bombyx_mandarina"
    ]
   }
  }

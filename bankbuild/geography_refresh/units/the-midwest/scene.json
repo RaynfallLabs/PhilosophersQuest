@@ -36,5 +36,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "0fd7e316bb": {
+  "retell": "Four presidents' faces are carved in Mount Rushmore, in hills sacred to the Lakota. I am asked which state it is in.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "South Dakota"
+  ],
+  "fits": {
+   "South Dakota": "could be, and the Black Hills with Mount Rushmore are there",
+   "Wyoming": "no, because Mount Rushmore is not there, though the hills reach into it",
+   "North Dakota": "no, because Mount Rushmore is not there",
+   "Nebraska": "no, because Mount Rushmore is not there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "abc6c98a92": {
+  "retell": "One Midwest state lies between the Mississippi on its east and the Missouri on its west. I am to name it.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Iowa"
+  ],
+  "fits": {
+   "Illinois": "no, because the Mississippi is on its west",
+   "Kansas": "no, because the Mississippi does not touch it",
+   "Missouri": "no, because the Missouri River runs through its middle",
+   "Iowa": "could be, and it lies between the two rivers"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
  }
 }
