@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what overkill means and what is different about Africa: 'He blamed human hunters, an idea called overkill.' and 'Humans did not arrive in Africa; they began there, and had hunted there for hundreds of thousands of years.' The word is used as if I knew it, and hunters who took small game would fit as well."
+  },
+  "check": {
+   "of": "9e266377162a",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.cambridge.org/core/journals/cambridge-prisms-extinction/article/latequaternary-megafauna-extinctions-patterns-causes-ecological-consequences-and-implications-for-ecosystem-management-in-the-anthropocene/E885D8C5C90424254C1C75A61DE9D087",
+    "https://ourworldindata.org/quaternary-megafauna-extinction"
+   ]
   }
  },
  "1f0d0e04ec": {
@@ -69,6 +79,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A number nobody can reason to. Give what leads to it, such as that moa laid only an egg or two a year and took years to grow up and that the youngest bones date from about 1400, or ask instead what about the moa let so few hunters kill them all."
+  },
+  "check": {
+   "of": "16f6b501a185",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sciencedaily.com/releases/2014/11/141107091656.htm",
+    "https://nzherald.co.nz/nz/moa-driven-to-extinction-by-slow-growth/6WBRLB6AEYAFVAQ4FSEF3U7IIQ",
+    "https://grokipedia.com/page/Moa",
+    "https://faculty.washington.edu/stevehar/GraysonMeltzer2003.pdf"
+   ]
   }
  },
  "826de8607d": {
@@ -105,6 +127,41 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The one clue, that the warming reached the islands too, points at 'the same time'. Nothing is said of people, so 'after Columbus' fits as well. Say that people were on the mainland by the end of the Ice Age but reached Cuba and Hispaniola only thousands of years later, and long before Columbus."
+  },
+  "check": {
+   "of": "6e27d7012f41",
+   "round": "k6",
+   "verdict": "fail",
+   "why": "Two flat statements at the start of the stem no longer hold. (1) 'On the American mainland they died out as the Ice Age was ending' was what Steadman's dates showed. In 2025 Fabio Faria's team dated two teeth of the giant ground sloth Eremotherium from Itapipoca, Brazil, to 6,161 and 7,415 radiocarbon years (about 7,000 and 8,000 calendar years), long after the Ice Age. The islands' sloths still lasted longest, but the mainland's end must be told as Steadman's dates had it, and the context should name the later find. (2) 'Ground sloths were plant-eaters' tells of all what holds for most: Julia Tejada's team (2021) found that Mylodon, one of the best known, ate some meat or other animal food. The key, the reasoning and the wrong choices are right, and 'no direct proof' of hunting on the islands holds (a 2020 study of Cuba found 'no conclusive evidence').",
+   "sources": [
+    "https://faperj.br/rp/downloads/TheLastSurvivaloftheMammalMegafaunaintheAmericas.pdf",
+    "https://www.amnh.org/about/press-center/extinct-sloth-omnivore",
+    "https://archive.news.ufl.edu/articles/2005/08/study-shows-big-game-hunters-not-climate-change-killed-off-sloths.html",
+    "https://www.nationalgeographic.com/science/article/you-just-missed-the-last-ground-sloths",
+    "https://www.biorxiv.org/content/10.1101/2020.01.27.922237v3.full.pdf"
+   ],
+   "fix": [
+    [
+     "Ground sloths were plant-eaters that walked on the ground, many of them huge, and kin to the small tree sloths of today.",
+     "Ground sloths, many of them huge, walked on the ground and ate mostly plants, and they were kin to the small tree sloths of today.",
+     "one kind ate meat too"
+    ],
+    [
+     "On the American mainland they died out as the Ice Age was ending. By David Steadman's account two suspects had arrived there together:",
+     "By the bones that David Steadman's team dated, they died out on the American mainland as the Ice Age was ending. In his account two suspects had arrived there together:",
+     "2025 dates are far later"
+    ],
+    [
+     "These are only the youngest bones found so far.",
+     "These are only the youngest bones found so far, and in 2025 a team in Brazil dated two ground sloth teeth from the mainland to only about 7,000 and 8,000 years ago.",
+     "later find, against Steadman's dates"
+    ],
+    [
+     "card: Mainland America's ground sloths vanished as the Ice Age closed,",
+     "By the dates then known, mainland America's ground sloths vanished as the Ice Age closed,",
+     "2025 dates are far later"
+    ]
+   ]
   }
  },
  "33af1bdfd5": {
@@ -141,6 +198,44 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say where the mud was and what the island was like: 'The mud came from the bottom of a lake, one of the few on an island that shrank as the sea rose. Its layers showed the lake growing shallow and cloudy, while the plants the mammoths ate stayed the same.' Now disease and inbreeding fit a small island herd better than the answer does."
+  },
+  "check": {
+   "of": "1af54c13cb6a",
+   "round": "k6",
+   "verdict": "fail",
+   "why": "'All that time the island was shrinking as the sea rose' is not true. 'All that time' is the herd's last 2,000 years (about 7,600 to 5,600 years ago), and Graham's own paper says that 'the modern size of the island (110 km2) was reached by 9,000 y ago, more than 3,000 y before extinction', which is why it says that the loss of land by itself was 'not a direct driver'; elsewhere it has a slow last shrinking end 6,000 years ago. Neither covers the whole time. Smaller: the paper says that the mammoths 'likely' made the water worse, where context and card tell it as a fact; and that the mainland's mammoths were long gone rests on their bones (youngest about 10,700 years old), for the DNA study keyed elsewhere in this unit puts them there far later, which is disputed. Key and choices are right.",
+   "sources": [
+    "https://repository.library.noaa.gov/view/noaa/29238/noaa_29238_DS1.pdf",
+    "https://www.psu.edu/news/research/story/st-paul-island-mammoths-most-accurately-dated-prehistoric-extinction-ever",
+    "https://www.sciencenews.org/article/mammoths-extinct-earlier-edna-evidence"
+   ],
+   "fix": [
+    [
+     "All that time the island was shrinking as the sea rose.",
+     "The rising sea had cut the island down as well, but it had done nearly all of that some 3,000 years before the herd's end.",
+     "small size reached far earlier"
+    ],
+    [
+     "long after the mainland's had gone.",
+     "long after the mainland's had gone, as far as their bones show.",
+     "DNA dates there are disputed"
+    ],
+    [
+     "Rising seas shrank the island, and a drier climate lowered its lake.",
+     "Rising seas had shrunk the island, and later a drier climate lowered its lake.",
+     "the order of the two"
+    ],
+    [
+     "The mammoths made things worse:",
+     "The mammoths probably made things worse:",
+     "the paper says 'likely'"
+    ],
+    [
+     "card: Their own digging round the shore helped to fill",
+     "Their own digging round the shore probably helped to fill",
+     "the paper says 'likely'"
+    ]
+   ]
   }
  },
  "2c2ad8d0eb": {
@@ -177,6 +272,25 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "By bringing in people first, the stem leads to 'dwindled'. Say that woolly rhinos died out about 14,000 years ago, that some blamed hunters, and that if hunters had slowly worn them down the numbers should have begun to fall soon after people came; then ask what the DNA did to that idea."
+  },
+  "check": {
+   "of": "b6dd7e7a0cc5",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "The wolf-stomach study came out in January 2026, so the DNA was read before then.",
+   "sources": [
+    "https://www.sciencedaily.com/releases/2020/08/200813113157.htm",
+    "https://globe.ku.dk/newslist/2024/human-activity-contributed-to-woolly-rhinoceros-extinction/",
+    "https://www.su.se/english/news/articles/2026-01-15-woolly-rhino-genome-recovered-from-ice-age-wolf-stomach"
+   ],
+   "fix": [
+    [
+     "read in 2026 from meat",
+     "reported in 2026, from meat",
+     "published January 2026, read earlier"
+    ]
+   ]
   }
  },
  "07eb2be70f": {
@@ -213,6 +327,28 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem says only 'a changing climate' and never which way it changed; drier weather and deeper snow fit it fully. Say: 'As the Ice Age ended the Arctic grew warmer, and more rain and snow fell on what had been cold, dry plains', then ask what took the place of the grass. Say that mammoths needed grass and other low plants of dry ground."
+  },
+  "check": {
+   "of": "16bb23a2c72c",
+   "round": "k6",
+   "verdict": "fail",
+   "why": "The context, and the card with it, gives half of what Mary Edwards said and so turns her into a doubter of the team's finding. Her whole sentence: 'While I might not consider the case closed, this dataset strongly supports the position that rapid climate change and related changes in vegetation were prime culprits.' Tell both halves. Stem, key and choices are right.",
+   "sources": [
+    "https://www.southampton.ac.uk/news/2021/10/woolly-mammoth-extinction.page",
+    "https://www.eurekalert.org/news-releases/932061"
+   ],
+   "fix": [
+    [
+     "said that she would not call the case closed.",
+     "said that the DNA strongly backed this view, though she might not call the case closed.",
+     "she sided with the team"
+    ],
+    [
+     "card: though co-author Mary Edwards would not call the case closed, and",
+     "and co-author Mary Edwards thought its evidence strong but not the last word. Yet",
+     "she sided with the team"
+    ]
+   ]
   }
  },
  "5ff564be08": {
@@ -249,6 +385,25 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "No time and no event is given. Say that the mud goes back to the end of the Ice Age, when mammoths and mastodons vanished from North America, and that some blamed a change of plants and some blamed fires for their end; then ask what the order of the layers did to those ideas."
+  },
+  "check": {
+   "of": "a1abbdc087b9",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "The 2022 study goes over this same lake again and has a slow fall from about 16,200 years ago, with the drop at about 14,500 (range 14,800 to 14,100), so the date should be told as the first team's. The order at this lake (spores, then leafy trees) still holds.",
+   "sources": [
+    "https://www.nationalgeographic.com/science/article/tiny-fungi-replay-the-fall-of-the-giant-beasts",
+    "https://par.nsf.gov/servlets/purl/10464874",
+    "https://api.crossref.org/works/10.1126/science.1179504"
+   ],
+   "fix": [
+    [
+     "The spores began to fall about 14,800 years ago,",
+     "By her team's dates the spores began to fall about 14,800 years ago,",
+     "2022 dates differ a little"
+    ]
+   ]
   }
  },
  "25e1ea2a2f": {

@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what they wanted to know: does a sheep simply run from the dog, or does it use the others as a shield? Then tell that each one pushed toward the middle and ask what it gains there. As told, following the one in front or running straight from the dog fits at least as well."
+  },
+  "check": {
+   "of": "a29fec75150c",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.scientificamerican.com/article/lambs-on-the-lam-selfish-herd/",
+    "https://www.sciencedaily.com/releases/2012/07/120723134627.htm",
+    "https://www.discovermagazine.com/geometry-proves-sheep-are-selfish-jerks-4642"
+   ]
   }
  },
  "ba81dec40c": {
@@ -69,6 +80,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four patterns can be argued and nothing told about the fish settles it. Tell that a group drew about as many strikes whether it was small or large, and ask what that meant for each single skater (its own risk falls as the crowd grows)."
+  },
+  "check": {
+   "of": "03eb5b264554",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.biologists.com/jeb/article/220/24/4551/18773/Safety-in-numbers",
+    "https://www.nature.com/articles/293466a0"
+   ]
   }
  },
  "96e47907b4": {
@@ -105,6 +126,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the birds look up for: lions can creep up on an ostrich whose head is down in the grass, and any bird that sees one runs. And say that each bird raised its head in its own time, or 'one bird kept watch for all' still stands."
+  },
+  "check": {
+   "of": "30027191bae2",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ostrichrdi.blogfa.com/post/69",
+    "https://en.wikipedia.org/wiki/Vigilance_(behavioural_ecology)"
+   ]
   }
  },
  "8ec6211833": {
@@ -141,6 +172,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the finding that settles it: 'Some flocks flew packed tight and others spread thin, yet each held together equally well, and a bird took its cue from no more others in the one than in the other.' Nothing in the stem tells a count from a distance, and no class teaches the number."
+  },
+  "check": {
+   "of": "53ab32a361fc",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://arxiv.org/pdf/0709.1916",
+    "https://ar5iv.arxiv.org/html/1107.0604"
+   ]
   }
  },
  "ba60ad9153": {
@@ -177,6 +218,30 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the reasons that lead there: 'One lioness can catch a warthog and need not share it. It takes many to pull down a buffalo, which feeds them all. A few together must share the small prey and cannot bring down the large.' Nothing in the stem lets me choose between the four, and the answer only raises the real question."
+  },
+  "check": {
+   "of": "95a7a9eb8acf",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "The pattern is a finding; the reason is Packer's own reading (his Lion Center page), so it should be told as his. That page says that five are 'large enough to subdue buffalo', not that it takes five.",
+   "sources": [
+    "https://lioncenter.umn.edu/our-work/lion-research/evolution-group-living",
+    "https://reflectionsonpaperspast.com/?p=1627",
+    "https://scholars.duke.edu/publication/794433"
+   ],
+   "fix": [
+    [
+     "Why did lionesses do worst in groups of two to four?",
+     "By Packer's account, why did lionesses do worst in groups of two to four?",
+     "the reason is his reading"
+    ],
+    [
+     "It takes about five lionesses to bring down a buffalo, and a warthog",
+     "Five lionesses together are enough to bring down a buffalo, and a warthog",
+     "source says enough, not needed"
+    ]
+   ]
   }
  },
  "699063ff8e": {
@@ -213,6 +278,40 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say how long the meat lasts and who else comes: two wolves need many days to finish a moose, and all that time other animals find the carcass; and say that the island has no bears and that big packs did not make more kills for each wolf. As told, all four choices fit, and ravens come from nowhere."
+  },
+  "check": {
+   "of": "c64670605f39",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "Right as the team's sums (a fixed daily loss of about 7.5 kilograms gives just 37 and 17 percent). But that a pair needs more days is worked out, not watched, and the Yukon study found almost equal times, so context and card should tell it as the sums'. The Yukon field work was done in 1991 and 1992; only its paper (2005) is later. The card fix changes the sentence in `teaches`.",
+   "sources": [
+    "https://wrrb.ca/sites/default/files/Vucetich%202004.pdf",
+    "https://uaf.edu/news/archives/news-archives-2010-2021/are-ravens-responsible-for-wolf-packs-hold-to-316.php",
+    "https://bioone.org/journals/wildlife-biology/volume-11/issue-2/0909-6396(2005)11[101:EORCCS]2.0.CO;2/Effect-of-raven-Corvus-corax-scavenging-on-the-kill-rates/10.2981/0909-6396(2005)11[101:EORCCS]2.0.CO;2.full"
+   ],
+   "fix": [
+    [
+     "Six wolves clear a moose sooner than two, so",
+     "In the team's sums six wolves clear a moose sooner than two, so",
+     "worked out, not watched"
+    ],
+    [
+     "a later study in the Yukon found small packs",
+     "a study in the Yukon, published in 2005, found small packs",
+     "field work was earlier (1991-92)"
+    ],
+    [
+     "card: found the missing piece: ravens,",
+     "pointed to a missing piece: ravens,",
+     "an argument, not a proof"
+    ],
+    [
+     "card: Two wolves need more days to finish a moose than six do, so by the team's sums a pair loses",
+     "By the team's sums two wolves need more days to finish a moose than six do, so a pair loses",
+     "the days are reckoned too"
+    ]
+   ]
   }
  },
  "bf5d5b9e91": {
@@ -249,6 +348,24 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say how the birds and the bugs live: the mud nests are packed wall to wall under a cliff or bridge, from a few nests to thousands, and the bugs crawl from nest to nest or ride in on visiting birds. Without it, 'large and small alike' fits, and so does the idea that a large colony shares the bugs out."
+  },
+  "check": {
+   "of": "aed02d6f761f",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "The abstract says that half the nests were fumigated 'in some colonies' (11 of them in 1984); the card's 'each colony' is too wide.",
+   "sources": [
+    "https://digitalcommons.unl.edu/natrespapers/470",
+    "https://cliffswallow.org/_files/ugd/1f12c8_94088f1820064c7e82e539a3ad4ce8a6.pdf"
+   ],
+   "fix": [
+    [
+     "card: in half the nests of each colony.",
+     "in half the nests of several colonies.",
+     "only some colonies were sprayed"
+    ]
+   ]
   }
  }
 }
