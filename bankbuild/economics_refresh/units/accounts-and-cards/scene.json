@@ -36,25 +36,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "415dc00299": {
-  "retell": "A merchant's bank let him take out more than he had, up to a limit, and he paid it back with interest. Banks now do much the same when a debit card customer has too little in his account, often for a fee. What is the name for it?",
-  "guessed": [
-   "That 'much the same' means the bank pays anyway and he owes it back. It is not said straight out for the modern case."
-  ],
-  "could_be": [
-   "An overdraft.",
-   "A loan or a line of credit."
-  ],
-  "fits": {
-   "An overdraft": "yes: the bank pays out more than is in the account",
-   "A bounced check": "no, because the bank pays in the stem, and a bounced check is one that it will not pay",
-   "A direct deposit": "no, because that is money coming in",
-   "A late fee": "no, because the fee is only a part of it, and nobody was late"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "6ca059e3cb": {
   "retell": "Cole has $120. The gas pump had his bank set aside $100. He used only $20, but the $100 stays set aside for two days. An hour later he tries to buy $60 shoes with only $20 free.",
   "guessed": [
@@ -69,50 +50,6 @@
    "It works, since nothing has left his account yet": "no, because the $100 is set aside, though he can still see it",
    "It works, since he has $100 left after the gas": "no, because the bank does not know yet that he took only $20",
    "It is refused, since a card must rest until a bill is paid": "no, because the stem gives no such rule and gives another reason"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "9b61b2db12": {
-  "retell": "A gang took small sums from a million stolen cards under company names that looked almost real, and few people noticed. Rita sees $7 on her statement to a company that she does not know. She wants to find out if she bought something from it.",
-  "guessed": [
-   "Whether she keeps receipts, or gets them by e-mail.",
-   "Whether the name on a statement can be different from the name on the shop, so an honest charge may look strange.",
-   "Whether her bank could tell her what was bought."
-  ],
-  "could_be": [
-   "Look for a receipt of hers for $7 on that day.",
-   "Look the company up.",
-   "Ring the company or the bank and ask what it was for.",
-   "Think back over what she bought."
-  ],
-  "fits": {
-   "Her own notes of what she bought that month": "yes, if she keeps such notes; the stem never says that she does",
-   "The balance that the bank shows for that day": "no, because a balance does not say what was bought",
-   "The company's name, looked up on the internet": "could be: the name might turn out to belong to a shop that she did go to. The hint is that the gang's names were almost real; the stem would settle it by saying that a look-up shows only that there is such a company",
-   "The statement that she got the month before": "no, because this charge is not on last month's"
-  },
-  "left_asking": "Does she keep any notes? And why not just look the company up, since the name on a statement may belong to a shop that she knows?",
-  "verdict": "gap",
-  "needs": "Say what she has to hand, all of it, so that the notes are not news in the answer: 'She has a notebook where she writes down what she buys and the price, last month's statement, and a phone to look things up on.' And say what a look-up can show: 'The gang's names looked real to anyone who looked them up.' Without that, looking the name up fits as well, and it is what most people would do first."
- },
- "31d4646905": {
-  "retell": "British banks would text you in the morning if a bill was due and you were short, so that you could put money in and owe no fee. Few asked for it. When it was sent to everyone, people paid a fifth less in fees.",
-  "guessed": [
-   "That these people had not known they were short until the text came.",
-   "Where the money that they put in came from: another account, cash at home, a friend."
-  ],
-  "could_be": [
-   "They could get hold of the money that day; they just did not know that they were short.",
-   "They had not known that the free text was to be had.",
-   "They had forgotten that the bill was due."
-  ],
-  "fits": {
-   "They had the money, and had known they were short": "no, because then they would have paid in without any text, though a person who puts things off might fit",
-   "They had no money, and had known they were short": "no, because without the money they could not have paid in",
-   "They had the money, and had not known they were short": "yes: they paid in once the text told them",
-   "They had no money, and had not known they were short": "no, because without the money they could not have paid in"
   },
   "left_asking": "none",
   "verdict": "clear",
@@ -137,25 +74,6 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
- },
- "587fc38bb0": {
-  "retell": "Luis told his bank not to pay for him when he runs out, and not to charge him for it. He tries to buy a $9 burger with $6 and the card is declined. He worries that he owes something.",
-  "guessed": [
-   "What 'the usual rules' of a bank are. I do not know them, and the words tell me that there is something I ought to know: does a bank charge for a card that is turned down?"
-  ],
-  "could_be": [
-   "His $6, with no fee.",
-   "Less than $6, because the bank charged him something for the refusal."
-  ],
-  "fits": {
-   "$6, since nothing was paid or lent": "yes, if the bank charges nothing for a card that it turns down, which the stem does not say",
-   "Less than nothing, since he owes for the burger": "no, because the card was declined and he left without the burger",
-   "Nothing, since the bank took what there was": "no, because the card was declined, so nothing was taken",
-   "Less than $6, since a refused card brings a fee": "could be: he said no to a fee for PAYING for him; a fee for refusing would be another one. 'The usual rules' are not told to me. The stem would settle it by saying what the bank charges for"
-  },
-  "left_asking": "Does a bank charge a fee for turning a card down? I have never had a card, and nobody told me.",
-  "verdict": "gap",
-  "needs": "Take out 'His bank has the usual rules', which tells a reader that there are rules that he ought to know, and give the rule: 'His bank charges a fee when it pays for a customer whose money has run out, and it has no other fee on the card.' As told, Luis said no to a fee for being paid for, and a fee for being refused could still be waiting for him."
  },
  "3af3957c0e": {
   "retell": "A man with $100 buys ten small things for $99 and one for $100. If the small ones are paid first, only the big one comes up short: one fee. If the big one is paid first, his money is gone and all ten small ones come up short.",
@@ -191,6 +109,86 @@
    "Paid for goods that were being kept for Tapper": "no, because then he could collect the goods; no goods had been picked",
    "Bought Tapper a small share of the company": "no, because he was owed $50 and did not own a part",
    "Put it in a bank account under Tapper's name": "no, because the money was gone and he had to ask a court"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "4ca29b066f": {
+  "retell": "A merchant's customers paid him late, so in 1728 a bank let him take out money when his account was empty, up to a limit, and pay it back with interest. American banks do nearly the same with debit cards: the bank pays the store what you are short, you owe it back, often with a fee. The question asks the name.",
+  "guessed": [
+   "The name itself, which you know or do not."
+  ],
+  "could_be": [
+   "An overdraft.",
+   "A line of credit, or a cash credit."
+  ],
+  "fits": {
+   "A bounced check": "no, because a bounced check is one that the bank does not pay, and here the bank pays",
+   "An overdraft": "could be, and it fits best: he draws out more than is there",
+   "A credit limit": "no, because that is the most that he may borrow, not the borrowing. The stem does say 'up to a limit', so a reader who does not know the words could be pulled this way, but that is the word being tested",
+   "A grace period": "no, because that is extra time to pay with no charge, and here he pays interest or a fee"
+  },
+  "left_asking": "none. It asks for a name, and the stem shows the thing twice over before it asks.",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "442e9c0e1c": {
+  "retell": "Rita sees a $7 payment to a company she does not know. It could be a card thief who takes small sums under names like real ones, or something she bought from a shop that goes by another name. She has a notebook of everything she buys with prices, last month's statement and a phone. She should look in the notebook for a $7 thing. If there is none, it is not hers.",
+  "guessed": [
+   "That the notebook is complete. 'All that she buys' says so.",
+   "That she would look for the price, since the name may differ."
+  ],
+  "could_be": [
+   "No $7 purchase in the notebook about that day.",
+   "Phoning the company or the bank and asking what the payment was for.",
+   "The company's name not being on last month's statement (weak)."
+  ],
+  "fits": {
+   "Last month's statement has no such payment": "no, because she buys many small things, and a new one would not be on last month's list either",
+   "Her notebook has nothing for $7 that month": "could be, and it fits best: all that she buys is in the notebook with its price, and the price does not change when the name does",
+   "Her town has no shop of that name": "no, because a shop may use another name on a statement, and she may have bought it from far away",
+   "Her phone finds no company of that name": "no, because a real shop may use another name on a statement, so finding nothing proves little"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "769635d120": {
+  "retell": "British banks would text you in the morning if a bill was due that day and your account was short. Put money in by a set hour and there is no fee. Hardly anyone asked for the text. Then some banks sent it to people who had not asked, and those people paid about a fifth less in fees. So those who escaped must have had money they could put in, and just had not known the account was short.",
+  "guessed": [
+   "That they had money somewhere else to put in, such as savings or another account.",
+   "Why so few had asked: they had not heard of the text, or did not get round to it, or thought that they would not need it."
+  ],
+  "could_be": [
+   "They had the money to pay but did not know that the account was short.",
+   "They had never heard that the text was offered.",
+   "They had meant to sign up and never got round to it.",
+   "They borrowed from family once they were warned."
+  ],
+  "fits": {
+   "They could not find the money, and had known they were short": "no, because they put the money in, so they could find it",
+   "They could find the money, and had known they were short": "could be, unless the stem says that a man who knew that he was short would have put the money in anyway. He might have known it, and not known that money put in by a set hour would save him the fee",
+   "They could not find the money, and had not known they were short": "no, because they put the money in, so they could find it",
+   "They could find the money, and had not known they were short": "could be, and it fits best: the text told them only that they were short, and that was enough to make them pay in"
+  },
+  "left_asking": "If the text was free and saved people the fee, why had so few asked for it? The stem makes a point of the eight in a hundred, and the answer explains it only if I work it out: people did not think that they would ever be short.",
+  "verdict": "thin",
+  "needs": "Say outright what the fee was for: 'A bank charged a fee when a bill came due and there was too little in the account to pay it.' I had to work that out backward from 'he owed no fee'. Also say what the text told them, for example 'It said that the account was short, and by what hour to put money in.' Without it, a man who knew that he was short, but not that he still had until a set hour, fits 'could find the money, and had known' as well."
+ },
+ "26e4429ade": {
+  "retell": "Luis has $6 in the bank. He told the bank not to cover him when he is short, so when he tries to buy a $9 burger the card is refused, and he keeps his $6 and pays nothing. If he had said yes, the bank would have lent him $3 and charged a fee, so he would have a burger, an empty account and a debt of $3 plus the fee.",
+  "guessed": [
+   "That the bank does lend when a customer said yes. It sounds as if it would."
+  ],
+  "could_be": [
+   "The burger, nothing in the account, and a debt of $3 and a fee."
+  ],
+  "fits": {
+   "The burger, and a debt of $3 and the fee": "could be, and it fits best: he has $6 of the $9, so the bank lends $3 and adds its fee",
+   "The burger, and a debt of $3 alone": "no, because the bank charges a fee for lending",
+   "The burger, and a debt of the fee alone": "no, because he must also give back the $3 that it lent",
+   "The burger, and a debt of $9 and the fee": "no, because his own $6 goes first and the bank lends only the rest"
   },
   "left_asking": "none",
   "verdict": "clear",

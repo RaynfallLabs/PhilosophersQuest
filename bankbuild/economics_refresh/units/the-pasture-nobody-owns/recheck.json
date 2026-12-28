@@ -1,0 +1,62 @@
+{
+ "unit": "the-pasture-nobody-owns",
+ "questions": {
+  "11d84b7baa": {
+   "verdict": "pass",
+   "why": "Fixed: two or three friends on most days fill a sink by Friday, and it cannot be one man. Made up; the idea is Hardin's.",
+   "mend": [],
+   "sources": [
+    "https://grokipedia.com/page/Tragedy_of_the_commons"
+   ]
+  },
+  "c9c5dbcb1b": {
+   "verdict": "pass",
+   "why": "Fixed: the summer grass is no longer said to be free. The rule of 1517, still enforced in the 1970s, and the official who kept half of each fine are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt"
+   ]
+  },
+  "b2670e80bf": {
+   "verdict": "pass",
+   "why": "Fixed: all in the past tense, with Ostrom's year. A hundred fishermen, the September lots, the daily move, the mayor's copy and cheats seen by the very men with the right to the best places are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://archive.org/stream/governingthecommons/Governing%20the%20Commons_djvu.txt"
+   ]
+  },
+  "3fa064ea8e": {
+   "verdict": "pass",
+   "why": "Fixed: the bigger boats and the missing share are told, and the race is the key. Heavy borrowing for vessels after 1977 is confirmed, and set parts for companies came only in 1982.",
+   "mend": [],
+   "sources": [
+    "https://publications.gc.ca/collections/Collection-R/LoPBdP/BP/bp313-e.htm",
+    "https://thecanadianencyclopedia.ca/en/article/fisheries-policy",
+    "https://library.mun.ca/cns/cod/chrono/"
+   ]
+  },
+  "f8bf5adf13": {
+   "verdict": "pass",
+   "why": "Fixed: the pasture's trap is in the stem and the way out of it is the key. The 1930s and 2002 are confirmed. A small addition to the context answers the reader's last question, what kept a man from selling a notched female: Maine's law of 1948.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "could see that she was one to leave, so she went on",
+     "new": "could see that she was one to leave, and from 1948 the law forbade keeping her, so she went on"
+    }
+   ],
+   "sources": [
+    "https://www.mlcalliance.org/post/protecting-female-lobsters-a-maine-tradition-for-generations",
+    "https://newengland.com/yankee/history/high-water-marks/"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "could see that she was one to leave, so she went on",
+     "new": "could see that she was one to leave, and from 1948 the law forbade keeping her, so she went on"
+    }
+   ],
+   "was": "f8bf5adf13"
+  }
+ }
+}

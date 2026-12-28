@@ -1,0 +1,108 @@
+{
+ "unit": "the-first-coins",
+ "questions": {
+  "73f828e855": {
+   "verdict": "pass",
+   "why": "Fixed: the student now applies the badge where nobody knows Phanes, and the metal is still money there, so only weighing and rubbing fits. Touchstone, stamp as guarantee, the inscription and the date are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+    "https://en.wikipedia.org/wiki/Phanes_coins"
+   ]
+  },
+  "3c6d9cdc73": {
+   "verdict": "pass",
+   "why": "Fixed: the silver and the later minting stand in the stem, so 'harder to get' and the war's outcome fall away. Xenophon on other ports and on silver sold at a profit, and the trust after 404 BC, are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://cts.perseids.org/read/greekLit/tlg0032/tlg011/perseus-eng2/3.1-3.7",
+    "https://slll.cass.anu.edu.au/classics-museum/catalogue/objects/tetradrachmon-athens-201402",
+    "https://coinweek.com/ancient-coins/the-tetradrachms-of-athens-"
+   ]
+  },
+  "90c4860b8e": {
+   "verdict": "pass",
+   "why": "Fixed: chisel and gash are gone, and the purpose of the cut is told. The museum's owl of about 430 BC, its test cut, and cuts on real owls and copies in Near Eastern hoards are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://slll.cass.anu.edu.au/classics-museum/catalogue/objects/tetradrachmon-athens-201402",
+    "https://en.wikipedia.org/wiki/Tetradrachm",
+    "https://www.academia.edu/294956/"
+   ]
+  },
+  "25e4d55403": {
+   "verdict": "pass",
+   "why": "Fixed: what the ridges were for is told, copper could take them, and the key is why only silver had them. Silver dimes and quarters of 1796, plain copper cents and their size are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://grokipedia.com/page/Reeding",
+    "https://en.wikipedia.org/wiki/Large_cent",
+    "https://en.wikipedia.org/wiki/Dime_(United_States_coin)"
+   ]
+  },
+  "3be2b5a911": {
+   "verdict": "pass",
+   "why": "Fixed: the Act paid the one who took the offender and prosecuted him to conviction. Forty pounds, juries 'so averse from beleiving witnesses' and 'swearing for money' are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://www.british-history.ac.uk/statutes-realm/vol6/pp598-600",
+    "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT00842"
+   ]
+  },
+  "d77be4cbfc": {
+   "verdict": "pass",
+   "why": "Fixed: the promise of the tools is told, as the Mint's own account, and the student says what it was worth. Haynes confirms the offer, the post, the members' opinion and the tools out of the Tower.",
+   "mend": [],
+   "sources": [
+    "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01101",
+    "https://en.wikipedia.org/wiki/William_Chaloner"
+   ]
+  },
+  "b51ed1ed02": {
+   "verdict": "pass",
+   "why": "Sound, and the old problems are fixed. One wrong choice is half true: worn and clipped old coins did hold less silver, and 'the same silver' may be read as quality alone. 'Of poorer silver' is plainly false, since both were sterling.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "They held less silver",
+     "new": "They were of poorer silver"
+    }
+   ],
+   "sources": [
+    "https://m.e-book.qq.com/read/1000804703/1034",
+    "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01848"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "They held less silver",
+     "new": "They were of poorer silver"
+    }
+   ],
+   "was": "b51ed1ed02"
+  },
+  "223bff5fe2": {
+   "verdict": "pass",
+   "why": "Fixed: how coiners dressed is told in Newton's words. The reader's 'thin' (whose side was Hall on, so that the suit might be his pay) is closed by 'his helper': Newton paid him 'to qualify him for conversing with a Gang of coyners' (September 11, 1696).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "a man named Humphrey Hall",
+     "new": "his helper Humphrey Hall"
+    }
+   ],
+   "sources": [
+    "https://newtonproject.ox.ac.uk/view/texts/normalized/MINT00855",
+    "https://newtonproject.ox.ac.uk/view/texts/diplomatic/MINT00849"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "a man named Humphrey Hall",
+     "new": "his helper Humphrey Hall"
+    }
+   ],
+   "was": "a4d0aa745a"
+  }
+ }
+}

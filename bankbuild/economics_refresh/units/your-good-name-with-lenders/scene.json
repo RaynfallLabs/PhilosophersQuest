@@ -17,88 +17,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "a17c15b0b2": {
-  "retell": "Vera has a short record and a middling score. One in ten of the people with that score did not pay back. The bank lent to her at a higher rate, and she paid everything. Why did it charge her more?",
-  "guessed": [
-   "That the bank had no way of telling which of the ten she was.",
-   "That the extra interest from the nine makes up for the one."
-  ],
-  "could_be": [
-   "The bank could not tell her from the one in ten who would not pay, so all of them paid extra to cover the loss.",
-   "Her record was too short to judge her by."
-  ],
-  "fits": {
-   "It could see that she needed the money more than most": "no, because the stem gives the bank nothing but the score, and the score says nothing of need",
-   "It could see that she had less money than most borrowers": "no, because the score does not know what she earns or has",
-   "It took her for the one in ten who would not pay": "no, because it would not have lent to her at all",
-   "It could not tell her from the one who would not pay": "yes: nine in ten pay, and the score cannot say which one she is"
-  },
-  "left_asking": "It could not tell her from the one who would not pay. But how does charging her more help with that?",
-  "verdict": "thin",
-  "needs": "Say what the extra interest is for: 'What one borrower in ten did not pay back, the bank had to make up from the interest that the others paid.' Then the question is why Vera, who paid, was charged with them, and the answer closes it."
- },
- "91639cb4e8": {
-  "retell": "New York merchants sold on credit to storekeepers far off, going by letters from a friend or a minister. After many failed to pay, Tappan sold reports written in secret by lawyers in those towns on how each man lived and paid.",
-  "guessed": [
-   "That the storekeeper chose who wrote his letter, and so it was sure to be kind.",
-   "What the lawyers got for writing, and whether they were honest.",
-   "Why secrecy mattered."
-  ],
-  "could_be": [
-   "The storekeeper picked the letter writers, and he did not pick the lawyers.",
-   "The lawyers wrote about whether he paid, and not only whether he was honest.",
-   "The reports were brought up to date twice a year.",
-   "The lawyers were writing in secret, so they could say bad things."
-  ],
-  "fits": {
-   "It came from someone in the storekeeper's own town": "no, because the friend and the minister were at home too, so it is no difference",
-   "A lawyer knew him better than a friend or minister did": "no, because nothing says so, and a friend would know him better",
-   "It was written later than the letters he brought": "no, because the reports came twice a year, and a letter could be newer than that",
-   "The storekeeper had not chosen who wrote it": "yes: he brought his own letters, and the lawyers wrote in secret"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "c5b8eef02b": {
-  "retell": "Rosa can save but has never borrowed, so lenders know nothing about her. The bank puts $600 where she cannot get at it, she pays $50 a month, and each payment is reported. In the end she gets the $600.",
-  "guessed": [
-   "That a lender will care about this record later on, when she wants a real loan."
-  ],
-  "could_be": [
-   "A record of having paid back a loan on time."
-  ],
-  "fits": {
-   "A habit of putting money aside": "no, because she already puts money aside with no trouble",
-   "Interest on the money that she puts in": "no, because it is she who pays the interest",
-   "A sum of $600 to show to a lender": "no, because $50 a month for a year would give her $600 too",
-   "A record of paying a debt on time": "yes: the bank sends in word of each payment"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "9e090553a1": {
-  "retell": "Theo asked a bank for a card and was turned down. Each time that a lender looks at his report, the look is listed. Lenders also list the cards and loans they have given. A second bank reads his report half a year later.",
-  "guessed": [
-   "Whether the first bank tells the report that it said no. The stem names two kinds of news and leaves me to notice that a refusal is neither.",
-   "Whether the second bank could work it out: a look, and then no card from that bank."
-  ],
-  "could_be": [
-   "That he applied there, but not what the bank said.",
-   "That he was turned down, since there was a look and no card came of it.",
-   "Nothing about it at all."
-  ],
-  "fits": {
-   "That it looked at his report, but not what it decided": "yes, by the two kinds of news that the stem names",
-   "Nothing at all, since it never gave him a card": "no, because the look is listed",
-   "That it looked at his report and then turned him down": "could be: a look, and then no card from that bank in six months, lets the second bank work out that he was turned down. The stem would settle it by saying that such a look may also mean that he was offered the card and did not take it, or by asking what the report SAYS",
-   "That it turned him down, and the reason that it gave": "no, because the reason went to Theo in a letter"
-  },
-  "left_asking": "If the second bank sees the look, and then no card from the first bank in six months, can it not work out that he was turned down?",
-  "verdict": "gap",
-  "needs": "Say what the listed look holds, and why it proves nothing: 'The look is listed with the lender's name and the date, and nothing more. Some people are offered a card and do not take it.' Or ask for what is written and not for what can be worked out: 'What does his report say about the first bank?'"
- },
  "3b089eddec": {
   "retell": "Nora's credit report has two bad lines. One is another woman's loan put there by mistake; the other is her own bill, paid two months late. She asks for both to go. The company must take out what the lenders cannot show is true of her.",
   "guessed": [
@@ -155,47 +73,122 @@
   "verdict": "clear",
   "needs": ""
  },
- "d04b61b4e6": {
-  "retell": "Nick forgot a $40 card bill for two months, then paid it. The report says paid, but late. He wants the line taken out because the bill is settled. The bureau says no.",
+ "bcf220436d": {
+  "retell": "Vera wants a loan. The bank only has her credit score to go by. Nine in ten people with that score pay back, one does not, and the bank charges all ten a bit extra to cover the one. Vera pays on time and still paid extra. It is because the bank could not know beforehand that she was one of the nine.",
   "guessed": [
-   "What lenders want such an old line for."
+   "Nothing much. The stem says the bank has nothing else to go by."
   ],
   "could_be": [
-   "It is still true that he paid late, and paying does not change that.",
-   "The law lets it stay seven years.",
-   "Lenders want to know how he paid, and not only whether he owes now."
+   "The bank could not tell which of the ten would fail to pay.",
+   "Her record was short, so her score was not high."
   ],
   "fits": {
-   "It warns that he may be running short of money now": "no, because he has a good job and has not been late since",
-   "It stays until enough bills paid on time push it out": "no, because the stem says it goes by years",
-   "It tells how he paid, and not what he owes": "yes: he did pay late, and that is still so",
-   "It is a penalty, which he must sit out to the end": "could be: a set number of years does sound like a sentence to be served. The stem never says what a credit report is for; saying so would settle it"
+   "It took her for the one in ten who would not pay": "no, because it charged all ten the same, and it would not lend to one that it took for a man who would not pay",
+   "It used the higher rate to make her pay on time": "no, because the stem gives the reason for the higher rate: to make up for the one who did not pay",
+   "It could not tell her from the one who would not pay": "could be, and it fits best: it had nothing to go by but the score, and all ten had the same score",
+   "It could see that she had less money than most": "no, because the score does not count what she earns or has saved, and the bank has nothing else"
   },
-  "left_asking": "What is the report for? Who wants to know, two years on, that he once paid $40 late?",
-  "verdict": "gap",
-  "needs": "This stem uses 'credit report' and 'credit bureau' and never says what they are. Add it: 'A credit report is the record of how a person has paid back what he borrowed. A company called a credit bureau keeps it, and lenders read it before they lend.' Without that, a line that stays for a set number of years looks just like a penalty to be sat out."
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
  },
- "bce0e2424f": {
-  "retell": "Looks at a credit report pull a score down. Grace asks five banks about one car loan and it counts as one look. She asks five banks for credit cards and it counts as five. Why the difference?",
+ "8dc7d62815": {
+  "retell": "The Tappans sold silk to storekeepers from far off who paid months later. Strangers brought letters from their minister or a friend saying they were honest. In 1837 many did not pay and the brothers could not pay their own debts. In 1841 Tappan started selling reports, made from what lawyers in the storekeepers' towns wrote him in secret about how they lived and paid. That beats the letters because the storekeeper picked who wrote the letters, and a friend says nice things.",
   "guessed": [
-   "That she will take just one car loan, but might take all five cards.",
-   "Why she asks for five cards. She could be shopping for the best card, just as she did for the loan, and the stem does not say.",
-   "Why wanting many cards makes a person look less likely to pay."
+   "That the storekeeper picks who writes his letter and carries only good ones. 'His minister or a friend' and 'would bring' let me see it.",
+   "That the lawyers had no reason to flatter or to run down the storekeeper."
   ],
   "could_be": [
-   "She can end up with all five cards and owe on each, but she will take only one car loan.",
-   "People who ask for many cards at once are often short of money.",
-   "Nobody needs five cards.",
-   "Each card is a separate thing to ask for."
+   "The storekeeper did not choose the writer, so bad news got in too.",
+   "The lawyers told how he paid, and the letters told only that he was honest.",
+   "The reports were fresh twice a year, and a letter was old.",
+   "Lawyers know the law and see debts in court."
   ],
   "fits": {
-   "She will take one of the loans, but may use all the cards": "yes: 'the one that charges the least' means one loan; that she could keep all five cards I had to supply",
-   "She needs a car, but she could do without any of the cards": "could be: asking for five cards that she does not need might well look bad; the stem would settle it by saying what a lender fears from new cards",
-   "She will owe more for the car than she can owe on a card": "no, because that would make the loan the more worrying one",
-   "She has to pay back a loan, but not what a card has paid": "no, because what a card pays has to be paid back too; the stem does not say so, but it is ordinary knowledge"
+   "The storekeeper had not chosen who wrote it": "could be, and it fits best: he brought letters from his own minister or friend, and the lawyers wrote to Tappan in secret",
+   "It was written later than the letters he brought": "no, because a man could bring a letter written last week, and a report could be months old. The stem does not date the letters, so I had to think about it",
+   "It came from someone in the storekeeper's own town": "no, because the minister and the friend were in his town too",
+   "A lawyer knew him better than a friend or minister did": "no, because a friend or a minister would know a man at least as well. A stubborn reader could say that a lawyer knows more of a man's debts, but the stem does not say so"
   },
-  "left_asking": "Why does wanting five cards make her less likely to pay? She may be shopping for the best card, just as she shopped for the loan.",
-  "verdict": "thin",
-  "needs": "Say what a lender fears from the cards: 'Each bank that says yes gives her a card, and she can borrow on every one of them.' Or say why the looks count at all: 'A person who takes on many new debts at once is less likely to pay them all.' Then one car loan against five cards is a fair comparison, and 'she could do without the cards' no longer fits."
+  "left_asking": "none. 'In secret' and 'his minister or a friend' carry it.",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "fceab6ec6d": {
+  "retell": "Rosa has never borrowed so no bank will lend to her. One bank puts $600 of its own in an account she cannot touch, she pays $50 a month for a year with some interest, and then she gets the $600. She ends with a record of paying on time. The bank can do this because it is holding the money all along, so it loses nothing if she stops.",
+  "guessed": [
+   "What happens if she stops paying: the bank keeps the $600. The stem says she cannot touch it and only gets it at the end, so I can work it out."
+  ],
+  "could_be": [
+   "The bank keeps hold of the money until she has paid, so it cannot lose it.",
+   "It earns interest for almost no risk.",
+   "She has a job, so she can pay."
+  ],
+  "fits": {
+   "Her job shows that she will pay on time": "no, because she had the job when the other banks turned her down",
+   "If she stops paying, her interest covers the loss": "no, because it is only a little interest, and it could not cover $600",
+   "If she stops paying, it still has the $600": "could be, and it fits best: she cannot touch the money, and it is handed over only at the end",
+   "If she stops paying, the report companies pay": "no, because those companies only keep reports, and nothing says that they pay anybody"
+  },
+  "left_asking": "What becomes of the payments that she has made, if she stops? A small question, and not the one that matters.",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "09c7fbbe84": {
+  "retell": "Theo is turned down for a card. He can look at his own report. Reports hold two sorts of news: what lenders say about cards and loans they gave and how they are paid, and a note of each lender's look, with name and date. The first bank gave him no card, so all the report has is that it looked, on that date. It does not say that it said no.",
+  "guessed": [
+   "That a look is still listed after six months. The stem does not say how long it stays.",
+   "That no other kind of news goes in, so a refusal is not there. 'Two kinds' says so."
+  ],
+  "could_be": [
+   "That the bank looked, and when, and nothing about its answer.",
+   "Nothing at all, if looks are wiped off within six months."
+  ],
+  "fits": {
+   "That it looked at his report, but not what it decided": "could be, and it fits best: a look is listed with the name and the date, and neither kind of news is about a refusal",
+   "Nothing at all, since it never gave him a card": "no, because a look is listed whether or not he got the card. (How long a look stays on the report is not said, but this choice gives a wrong reason)",
+   "That it looked at his report and then turned him down": "no, because the look is listed with only the name and the date",
+   "That it turned him down, and the reason that it gave": "no, because neither of the two kinds of news tells of a refusal or a reason"
+  },
+  "left_asking": "Does a look stay on the report for as long as six months? The stem does not say, but the choice 'nothing at all' gives another reason, and that reason is wrong, so it did not trip me.",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "c8bef6d84f": {
+  "retell": "Nick forgot a $40 store card bill and paid it two months late, two years ago. His credit report shows it paid but says it was late, and the line can stay up to seven years. He wants it out and the bureau says no. If bureaus wiped such lines once the bill was paid, a lender could not tell people who had paid late from people who always paid on time.",
+  "guessed": [
+   "Nothing much."
+  ],
+  "could_be": [
+   "Who had paid late and who had always paid on time."
+  ],
+  "fits": {
+   "Who has stopped paying, and who has not": "no, because a bill that is still not paid would stay on the report",
+   "Who still owes a lender, and who does not": "no, because only lines for paid bills would go, so what is still owed would show",
+   "Who earns enough for a loan, and who does not": "no, because the report is about paying what was owed, not about earning",
+   "Who makes a lender wait, and who does not": "could be, and it fits best: once the late line goes, a man who paid two months late looks the same as one who paid on the day"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "6b00691cfa": {
+  "retell": "When you ask for credit the lender's look is noted, and many looks soon lower your score, because people who pile up new debts are likelier not to pay. Grace asks five banks about one car loan and it counts as one look. She asks five banks for credit cards and it counts as five. It must be because she will take only one car loan but could end up with all five cards.",
+  "guessed": [
+   "That a person could take all five cards and run up debt on each. The stem says 'one car' and leaves the cards for me to work out."
+  ],
+  "could_be": [
+   "She could take and use all five cards, and she will take only one loan for one car.",
+   "The score does not think people shop around for the best card."
+  ],
+  "fits": {
+   "She will take one of the loans, but may use all the cards": "could be, and it fits best: many new debts are the worry, and five cards can be five debts, but one car is one loan",
+   "She needs a car, but she could do without the cards": "no, because whether she needs a thing does not change how many debts she may end up with",
+   "She must pay back a loan, but not what a card paid": "no, because the bank and the card company both want their money back, and the stem speaks of paying what a card or a loan runs up",
+   "She will owe more for the car than on any one card": "no, because it may be true, but the score is counting how many new debts there may be, not how big one is"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
  }
 }

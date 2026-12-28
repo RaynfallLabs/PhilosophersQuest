@@ -102,26 +102,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "00edb8684c": {
-  "retell": "Clippers shave silver off hand-made coins and pass them as whole. Machine-made coins come in with as much and as good silver, and the clippers leave those alone. Why were hand-made ones easy to clip?",
-  "guessed": [
-   "what the machine coins looked like: perfectly round, with a marked edge; the stem only says they were made by machine"
-  ],
-  "could_be": [
-   "hand-cut coins were never quite round or alike, so a missing sliver did not show",
-   "hand-made coins were thinner or softer",
-   "the old ones had no marks on the edge"
-  ],
-  "fits": {
-   "They showed dead kings, so no law guarded them": "no, because the stem says that clipping was a hanging crime, and nothing says old kings' coins were left out",
-   "They were older, so there was more silver to take": "no, because the stem says that old and new held about as much silver",
-   "The hammer had left them soft, so they cut well": "could be, unless the stem says that the old and new coins were equally hard; I do not know what a hammer does to silver",
-   "Few had ever been round, so a cut did not show": "could be: cut with shears by hand, so no two alike, and a missing sliver would not be seen"
-  },
-  "left_asking": "Were the old coins softer than the new ones? And what was different about the new ones, that a cut would show on them?",
-  "verdict": "gap",
-  "needs": "The closing question asks why the old ones were 'easy to clip', and 'the hammer had left them soft, so they cut well' answers those words more directly than the right answer does; nothing in the stem rules it out. Say that the old and new coins were equally soft, or ask what a clipper has to fear: 'Shears went through the new ones just as easily. Why did a clipper get away with cutting the old ones?'"
- },
  "25e4d55403": {
   "retell": "Cheats shave silver from coin edges and sell it. The Mint puts ridges on silver dimes and quarters so that shaving shows, but leaves copper pennies smooth.",
   "guessed": [
@@ -162,27 +142,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "a56169e3f1": {
-  "retell": "Newton hunts coiners for the Mint. To find out about a gang he spends five pounds on a suit for one Humphrey Hall. What is the suit for?",
-  "guessed": [
-   "who Humphrey Hall was: a spy, an informer, one of the gang, or a witness",
-   "what a fine suit would do among coiners"
-  ],
-  "could_be": [
-   "Hall would look rich enough to get in with the gang as a spy",
-   "it was a bribe for telling what he knew",
-   "it would make him look respectable as a witness in court"
-  ],
-  "fits": {
-   "Hall could look like an officer and make them talk": "could be, unless the stem says how an officer dressed or that Hall was to hide whom he worked for; Newton did get people to talk by questioning them",
-   "Hall could look honest when he spoke to the jury": "no, because the stem says that Newton wanted to find out about the gang, not to try it, though a witness is easy to imagine",
-   "Hall could look rich enough for them to rob him": "no, not likely: coiners make coins, they are not said to rob",
-   "Hall could mix with them as one of their own kind": "could be, but only if coiners went about in fine clothes, which the stem never says"
-  },
-  "left_asking": "Since when do coiners go about in suits that cost a third of a laborer's year? And who was Humphrey Hall?",
-  "verdict": "gap",
-  "needs": "Say who Hall was and how the gang dressed: 'Hall was to spy on them for Newton. The leaders of the gang had grown rich and dressed as gentlemen' (if that is what the record says). As it stands, a suit that makes Hall look like an officer fits too, since the stem has just shown Newton getting people to talk by questioning them."
- },
  "d77be4cbfc": {
   "retell": "Chaloner, a secret coiner, tells Parliament that he can improve the coins and asks for a post at the Mint. He has promised a partner to bring out the Mint's locked-up tools once he is in.",
   "guessed": [
@@ -200,5 +159,74 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "b51ed1ed02": {
+  "retell": "Clippers snip slivers of silver off coins and still spend the coins at full value, then sell the slivers. It is a crime you can hang for. Old coins were cut and struck by hand; from the 1660s new ones were made by machine out of the same silver, and shops took both. Clippers only went after the old ones, because a clipped old one gave them away less.",
+  "guessed": [
+   "That hand-cut coins came out uneven, no two alike, and machine coins came out round and all alike. The stem gives me shears and a hammer against machines and lets me work it out.",
+   "That getting caught means somebody notices that the coin has a piece missing."
+  ],
+  "could_be": [
+   "Hand-made coins were never quite round, so a missing sliver did not show.",
+   "The machine put something on the edge of the new coins (a pattern or letters) that a cut would spoil.",
+   "Old coins were already worn and clipped by others, so nobody could say who did it."
+  ],
+  "fits": {
+   "Few had ever been round, so a cut did not show": "could be, and it fits best: coins cut with shears and struck with a hammer come out uneven, so a missing sliver would not stand out",
+   "They were of poorer silver, so nobody missed a little": "no, because the new coins were of the same silver as the old, and nothing says that the old ones held less",
+   "They showed dead kings, so no law guarded them": "no, because clipping was a crime and a man could hang for it, and nothing says that the law left old coins out",
+   "They passed from hand to hand, so no one knew who did it": "no, because shops took both, so the new ones passed from hand to hand just as much, and this gives no reason to leave them alone"
+  },
+  "left_asking": "none. The shears and the hammer explain why the old coins were not round.",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "a4d0aa745a": {
+  "retell": "Newton works at the Mint and has to catch people who make false money. Coiners who do well go from rags to gentleman's clothes. He wants to learn about one gang and pays a lot of money for a good suit for a man named Humphrey Hall. I think Hall is to go among the gang dressed like a man who has made money at it.",
+  "guessed": [
+   "Who Hall is: a spy for Newton, a coiner who has turned, or somebody being paid for what he knows. The stem does not say.",
+   "That the suit is a fine one. The price tells me so.",
+   "That Hall is to go and meet the gang."
+  ],
+  "could_be": [
+   "Hall would look like a successful coiner, so the gang would take him for one of their own and talk.",
+   "Hall would look like a rich gentleman who could buy a lot of false coins from them.",
+   "The suit was Hall's pay for telling what he knew.",
+   "The suit was paid for as a trap, to see whether the tailor gave false coins in change."
+  ],
+  "fits": {
+   "Hall could look rich enough for them to rob him": "no, because these men make false coins, and nothing says that they rob people",
+   "Hall could look like an officer and make them talk": "no, because an officer is the last man that coiners would talk to, and the stem ties fine clothes to coiners, not to officers",
+   "Hall could mix with them as one of their own kind": "could be, and it fits best: a coiner who did well soon dressed as a gentleman, so a fine suit would make Hall look like one",
+   "Hall could look honest when he spoke to the jury": "no, because Newton still wanted to find out about the gang, so there was no trial yet. A reader who fixes on 'catch the gang' could think of a witness for a moment"
+  },
+  "left_asking": "Who was Humphrey Hall, and why would he do this for Newton? It does not matter more than the question, but I had three pictures of him (a spy, a coiner who had turned, a man paid to talk) until I saw the choices.",
+  "verdict": "thin",
+  "needs": "One phrase to say whose side Hall was on, without saying what the suit was for. For example: 'to buy a suit of clothes for Humphrey Hall, a man who was working for him.' As it stands the suit could be Hall's pay for telling what he knew."
+ },
+ "223bff5fe2": {
+  "retell": "Newton works at the Mint and has to catch people who make false money. Coiners who do well go from rags to gentleman's clothes. He wants to learn about one gang and pays a lot of money for a good suit for a man named Humphrey Hall. I think Hall is to go among the gang dressed like a man who has made money at it.",
+  "guessed": [
+   "Who Hall is: a spy for Newton, a coiner who has turned, or somebody being paid for what he knows. The stem does not say.",
+   "That the suit is a fine one. The price tells me so.",
+   "That Hall is to go and meet the gang."
+  ],
+  "could_be": [
+   "Hall would look like a successful coiner, so the gang would take him for one of their own and talk.",
+   "Hall would look like a rich gentleman who could buy a lot of false coins from them.",
+   "The suit was Hall's pay for telling what he knew.",
+   "The suit was paid for as a trap, to see whether the tailor gave false coins in change."
+  ],
+  "fits": {
+   "Hall could look rich enough for them to rob him": "no, because these men make false coins, and nothing says that they rob people",
+   "Hall could look like an officer and make them talk": "no, because an officer is the last man that coiners would talk to, and the stem ties fine clothes to coiners, not to officers",
+   "Hall could mix with them as one of their own kind": "could be, and it fits best: a coiner who did well soon dressed as a gentleman, so a fine suit would make Hall look like one",
+   "Hall could look honest when he spoke to the jury": "no, because Newton still wanted to find out about the gang, so there was no trial yet. A reader who fixes on 'catch the gang' could think of a witness for a moment"
+  },
+  "left_asking": "Who was Humphrey Hall, and why would he do this for Newton? It does not matter more than the question, but I had three pictures of him (a spy, a coiner who had turned, a man paid to talk) until I saw the choices.",
+  "verdict": "thin",
+  "needs": "One phrase to say whose side Hall was on, without saying what the suit was for. For example: 'to buy a suit of clothes for Humphrey Hall, a man who was working for him.' As it stands the suit could be Hall's pay for telling what he knew.",
+  "mended": "read before a small mend by the re-checker"
  }
 }

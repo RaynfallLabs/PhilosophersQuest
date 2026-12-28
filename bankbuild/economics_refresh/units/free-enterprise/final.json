@@ -5,7 +5,7 @@
    "tier": 2,
    "topic": "free-enterprise",
    "strand": "government",
-   "question": "Poor families built huts on a dump near Buenos Aires in 1981. They took it for public land, but it had private owners. A new government set out to buy it and give each family a title, the paper that makes a lot one's own. The owner of Mercedes's lot sold, and she got her title. The owner of her neighbor Valentín's lot argued in court over the price, and until he was paid the lot was still his. No one had put either family out. The lots were the same size, the families earned about the same, and banks lent almost nothing to either. Who had the better house by 2005?",
+   "question": "Poor families built huts on a dump near Buenos Aires in 1981. They took it for public land, but it had private owners. A new government set out to buy it and give each family a title, the paper that makes a lot one's own. The owner of Mercedes's lot sold, and she got her title. The owner of her neighbor Valentín's lot argued in court over the price, and until he was paid the lot was still his, so even in 2005 Valentín had no title. No one had put either family out. The lots were the same size, the families earned about the same, and banks lent almost nothing to either. Who had the better house by 2005?",
    "answer": "Mercedes, since no one could take it away from her",
    "choices": [
     "Valentín, since a good house might win him a title",
@@ -184,7 +184,7 @@
    "tier": 2,
    "topic": "free-enterprise",
    "strand": "government",
-   "question": "Spencer Silver, who worked at a company named 3M, made a glue so weak that paper stuck with it peeled right off. Art Fry, who also worked there, used it on a bookmark, and that gave him the idea of a sticky note. In 1977 the company put pads of them on sale in four cities. Few people bought any, since the thing was new and they did not know what it was for. In 1978 it gave pads away in Boise, Idaho, and more than nine in ten who tried them said that they would buy them. 3M did not have to go on. Why was it worth the company's money to try again?",
+   "question": "Spencer Silver, who worked at a company named 3M, made a glue so weak that paper stuck with it peeled right off. Art Fry, who also worked there, used it on a bookmark, and that gave him the idea of a sticky note. In 1977 the company put pads of them on sale in four cities. Few people bought any, since the thing was new and they did not know what it was for. In 1978 it gave pads away in Boise, Idaho, and more than nine in ten who tried them said that they would buy them. 3M did not have to go on. Why was it worth the company's money to put them on sale again?",
    "answer": "If people came to want them, the profit would be 3M's",
    "choices": [
     "If they failed again, 3M would get its money back",
@@ -224,10 +224,6 @@
   }
  ],
  "revised": {
-  "67a844cf82": {
-   "old_hash": "0d7b795bd9",
-   "why": "Judge (high) and scene reader (thin): the stem said that the families were let stay and never that Valentín could still lose the lot. It now says whose the lot was while the case went on (F49), and that nobody had been put out. 'He never got one' is gone."
-  },
   "9c29d526d9": {
    "old_hash": "042c77ee5d",
    "why": "Fact-check error: 'Every grown person' was too wide; the decree covered people fit to work. Judge (medium): the key was T1's and the trial did no work. The question now puts Brodsky himself into free enterprise and asks what few buyers would mean for him."
@@ -248,10 +244,6 @@
    "old_hash": "2797339f5f",
    "why": "Fact-check error in the context: not all 72 took the money, so 'offered'. 'Gone bankrupt' is now 'been declared bankrupt'. Judge (medium): two wrong choices fell to a clause each; two new ones, and a key on what failing costs."
   },
-  "02ceebfcb3": {
-   "old_hash": "49f1d8b0c8",
-   "why": "Judge (high) and scene reader (thin): the pads were free in Boise and paid for in the four cities, so the price fitted as well as the key. The reason is now told, and the question asks the unit's idea: who gains and who loses when a firm tries. Choices two and two."
-  },
   "cdf1eb74c5": {
    "old_hash": "a537177dbb",
    "why": "Judge (high) and scene reader (gap): the fine had no stated cause, and with the same bread at the same prices for thirty years competition looked missing too. The rule is now told with its purpose, the five are shown competing, and each choice names a part of free enterprise and says what it is. The baker has a new name, since a T1 unit has a Dora."
@@ -259,6 +251,14 @@
   "2a31407189": {
    "old_hash": "973495b92c",
    "why": "Fact-check: 'rented a room in Lima' was in no source; it is now a small workshop on the edge of Lima. Judge (medium): the wrong choices were one mistake said three times and 'in the eyes of the law' pointed at the court; new choices, and the closer is plainer. | repaired: a scene reader: the stem never said what the papers gave an owner; now it says that no court would hear a case about his shop, and asks what follows from it | repaired: within the character limit"
+  },
+  "e8cc61e03e": {
+   "old_hash": "0d7b795bd9",
+   "why": "Judge (high) and scene reader (thin): the stem said that the families were let stay and never that Valentín could still lose the lot. It now says whose the lot was while the case went on (F49), and that nobody had been put out. 'He never got one' is gone."
+  },
+  "f6863cd48d": {
+   "old_hash": "49f1d8b0c8",
+   "why": "Judge (high) and scene reader (thin): the pads were free in Boise and paid for in the four cities, so the price fitted as well as the key. The reason is now told, and the question asks the unit's idea: who gains and who loses when a firm tries. Choices two and two."
   }
  },
  "added": {},

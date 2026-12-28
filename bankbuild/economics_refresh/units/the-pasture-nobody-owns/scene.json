@@ -149,27 +149,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "c5396b3b8a": {
-  "retell": "Maine's lobstermen notch the tail of females with eggs and let them go. A notched one is later let go even when her eggs do not show. Others may catch her young. How does it pay the man who cuts the notch?",
-  "guessed": [
-   "whether other men honored the notch before the 1948 law",
-   "that all or most of the men cut notches, so each gains from the others' work"
-  ],
-  "could_be": [
-   "the others do it as well, so there are more lobsters for all, him included",
-   "she breeds again and again in his water",
-   "he can catch her later"
-  ],
-  "fits": {
-   "He could tell which young lobsters were hers": "no, because the young look alike and carry no mark",
-   "He could catch young from females that others notched": "could be: all the lobstermen cut notches, and each man's traps catch young from every female",
-   "He could sell her for more once the notch was gone": "no, because nothing says so, and a lobster is his whose trap brings it up",
-   "He could claim her if another man caught her": "no, because the stem says that a lobster belongs to the man whose trap brings it up"
-  },
-  "left_asking": "He would catch the young of the females that others notched whether he cut a notch himself or not. So why should he bother, and not leave it to the others?",
-  "verdict": "gap",
-  "needs": "Either ask it of all of them ('Other men might catch most of her young. How could it pay the lobstermen, all the same, to cut the notch?') or say what tied his notch to theirs: 'Each man cut it because he knew that the others did, and a man who did not was soon found out.'"
- },
  "3fa064ea8e": {
   "retell": "Canada clears out the foreign ships and sets a limit on the whole cod catch, but no boat has a share of its own. Fishermen borrow to buy more and bigger boats. Why, if the total is limited?",
   "guessed": [
@@ -188,5 +167,27 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "f8bf5adf13": {
+  "retell": "Lobstermen in Maine all fish the same water and a lobster belongs to whoever traps it. A female with eggs has to go back, but once the eggs hatch nobody can tell. So the men started notching the tails of egg-bearing females, and a notched one gets let go for two years or more. Each man who does it loses a lobster he could have sold, and the young mostly go to others. The question is how they can all still gain: if everybody does it, there are more young for everybody.",
+  "guessed": [
+   "That a saved female goes on to have more eggs in those years, so there are more lobsters later. The stem says 'her young', so it is nearly there.",
+   "That the men really did respect the notch though no law made them."
+  ],
+  "could_be": [
+   "If nearly all of them notch and let go, each man catches young from the females that the others spared.",
+   "The law could be changed to make everybody do it.",
+   "They could share out the catch or the money."
+  ],
+  "fits": {
+   "Each caught young from females that others notched": "could be, and it fits best: other men might catch most of her young, and so he catches the young of theirs",
+   "Each could sell his female for more in the end": "no, because she belongs to whoever traps her next, so he may never see her again",
+   "Each could claim the female that he had notched": "no, because a lobster belongs to the man whose trap brings it up",
+   "Each could tell if the young he caught were his": "no, because the stem gives no way to tell, and knowing would not give anybody more lobsters"
+  },
+  "left_asking": "What stopped a man from keeping a notched one while the others let theirs go? A fair next question, but it does not matter more than this one.",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  }
 }
