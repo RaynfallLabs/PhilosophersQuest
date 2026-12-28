@@ -107,42 +107,6 @@
    "needs": "The quarrel: Zeno, a Greek of about 2,450 years ago, was defending his teacher Parmenides, who said that change is only a seeming, and whom people laughed at. Say that Zeno knew as well as anyone that fast runners pass slow ones."
   }
  },
- "4594361140": {
-  "first": {
-   "question": "Several arguments of Zeno of Elea survive only in the words of later writers who reported them. Which line reports one of them?",
-   "answer": "A moving body moves neither where it is nor where it is not.",
-   "choices": [
-    "A moving body moves neither where it is nor where it is not.",
-    "You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.",
-    "How can hair come from what is not hair, or flesh from what is not flesh?",
-    "For it cannot be that aught can arise from what in no way is."
-   ],
-   "context": "Diogenes Laertius, writing centuries later, reported Zeno's argument in these words; it is the heart of his famous flying arrow, which at every instant fills a space exactly its own size, like a thing at rest. The river is Heraclitus's, the hair and flesh are Anaxagoras's, and the line that nothing can arise from what in no way is belongs to Empedocles."
-  },
-  "first_hash": "b86081c113",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b86081c113",
-    "was": {
-     "question": "Several arguments of Zeno of Elea survive only in the words of later writers who reported them. Which line reports one of them?",
-     "answer": "A moving body moves neither where it is nor where it is not.",
-     "choices": [
-      "A moving body moves neither where it is nor where it is not.",
-      "You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.",
-      "How can hair come from what is not hair, or flesh from what is not flesh?",
-      "For it cannot be that aught can arise from what in no way is."
-     ],
-     "context": "Diogenes Laertius, writing centuries later, reported Zeno's argument in these words; it is the heart of his famous flying arrow, which at every instant fills a space exactly its own size, like a thing at rest. The river is Heraclitus's, the hair and flesh are Anaxagoras's, and the line that nothing can arise from what in no way is belongs to Empedocles."
-    },
-    "why": "The stem did not say who Zeno was or what he argued for, and two of the wrong lines were puzzles that he might have made. Now it says so, and all four lines are about motion, but only his denies it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say who Zeno was (a Greek of southern Italy about 2,450 years ago) and that his puzzles were meant to show that motion cannot be real, in defence of his teacher Parmenides. Without that the lines on being, on rivers and on hair are all fair guesses."
-  }
- },
  "7821d85a43": {
   "first": {
    "question": "Zeno's own book is lost, and fewer than two hundred of his words survive. His arguments against motion, the Achilles and the flying arrow among them, come down to us mainly through a later Greek philosopher who set them down in order to show where they went wrong. Who was he?",
@@ -213,6 +177,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The love of argument points to no one puzzle, and the race and the ship fit it as well. Say what sort he was known for: puzzles that turn on an everyday word with no sharp edge, so that one small step at a time leads to nonsense. Or tell the puzzle and ask what it shows."
+  }
+ },
+ "fd5c5e95a6": {
+  "first": {
+   "question": "Several arguments of Zeno of Elea survive only in the words of later writers who reported them. Which line reports one of them?",
+   "answer": "A moving body moves neither where it is nor where it is not.",
+   "choices": [
+    "A moving body moves neither where it is nor where it is not.",
+    "You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.",
+    "How can hair come from what is not hair, or flesh from what is not flesh?",
+    "For it cannot be that aught can arise from what in no way is."
+   ],
+   "context": "Diogenes Laertius, writing centuries later, reported Zeno's argument in these words; it is the heart of his famous flying arrow, which at every instant fills a space exactly its own size, like a thing at rest. The river is Heraclitus's, the hair and flesh are Anaxagoras's, and the line that nothing can arise from what in no way is belongs to Empedocles."
+  },
+  "first_hash": "b86081c113",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b86081c113",
+    "was": {
+     "question": "Several arguments of Zeno of Elea survive only in the words of later writers who reported them. Which line reports one of them?",
+     "answer": "A moving body moves neither where it is nor where it is not.",
+     "choices": [
+      "A moving body moves neither where it is nor where it is not.",
+      "You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.",
+      "How can hair come from what is not hair, or flesh from what is not flesh?",
+      "For it cannot be that aught can arise from what in no way is."
+     ],
+     "context": "Diogenes Laertius, writing centuries later, reported Zeno's argument in these words; it is the heart of his famous flying arrow, which at every instant fills a space exactly its own size, like a thing at rest. The river is Heraclitus's, the hair and flesh are Anaxagoras's, and the line that nothing can arise from what in no way is belongs to Empedocles."
+    },
+    "why": "The stem did not say who Zeno was or what he argued for, and two of the wrong lines were puzzles that he might have made. Now it says so, and all four lines are about motion, but only his denies it."
+   },
+   {
+    "round": "q8",
+    "from": "4594361140",
+    "was": {
+     "question": "Zeno was a Greek thinker who lived in southern Italy about 2,450 years ago. Things only seem to move, he argued. Nothing really does, not even an arrow on its way to the target. His own book is lost, but later writers reported some of his arguments. Other Greeks wrote about motion too. Which line is one of Zeno's arguments?",
+     "answer": "A moving body moves neither where it is nor where it is not.",
+     "choices": [
+      "A moving body moves neither where it is nor where it is not.",
+      "You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.",
+      "Everything that is in motion must be moved by something.",
+      "The soul through all her being is immortal, for that which is ever in motion is immortal."
+     ],
+     "context": "Think of the arrow at one single instant. It fills a space just its own size, like a thing at rest, so it is not moving where it is. It cannot be moving in a place where it is not, either. So, Zeno argued, it never moves at all. A Greek writer named Diogenes Laertius set the line down hundreds of years later. In the other three lines things really do move: the river is from Heraclitus, the soul from a dialogue by Plato, and the rule that a moving thing is moved by something from Aristotle."
+    },
+    "why": "how he reasoned was missing"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who Zeno was (a Greek of southern Italy about 2,450 years ago) and that his puzzles were meant to show that motion cannot be real, in defence of his teacher Parmenides. Without that the lines on being, on rivers and on hair are all fair guesses."
   }
  }
 }

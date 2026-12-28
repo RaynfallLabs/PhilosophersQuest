@@ -172,3 +172,47 @@ F48. QUOTATION. John Locke, A Letter Concerning Toleration (1689; the English te
 
 F49. SHANG YANG'S FARMING AND FIGHTING (SEP, Chinese Legalism): the Book of Lord Shang channels the whole people into two occupations, "agriculture and warfare", which it calls "the One"; learning, commerce and crafts must not pull them from "farming and fighting"; it makes the "bitter and dangerous" work of "tilling and fighting" the only route to riches and glory; "a rich state and a strong army" was the goal of these thinkers. In plain words: farm the land and fight in war, so that the state grows rich and strong. (Han Feizi's praise of farmers and soldiers is keyed by mozi-and-han-feizi; this is eaf77ba766's one keyed-elsewhere idea.)
    https://plato.stanford.edu/entries/chinese-legalism/
+
+## Added in the mending (p1, 2026-12-27)
+
+F50. QUOTATION. HOMER, Iliad 2.204-205 (A. T. Murray): "No good thing is a multitude of lords; let there be one lord, one king". Odysseus says it to a common soldier brawling in the assembly. A wrong choice for the king's-happiness line; keyed by no unit.
+   https://www.theoi.com/Text/HomerIliad2.html
+
+F51. NATURAL ENEMY, NATURAL FRIEND. Arthashastra 6.2 (Shamasastry): "That foe who is equally of high birth and occupies a territory close to that of the conqueror is a natural enemy"; the natural friend's land lies close to the immediate enemy's. With F12: where a king's land lies tells what to expect of him.
+   https://en.wikisource.org/wiki/Arthashastra/Book_VI
+
+F52. LAOZI, Daodejing 46 (Legge): "Therefore the sufficiency of contentment is an enduring and unchanging sufficiency." In plain words: be content with what is enough. A wrong choice for the proverb of fishes. (The army as a part of the state is Kautilya's own: F13.)
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F53. HOW SHAMASASTRY SHOWED THAT IT WAS THE REAL BOOK. His preface to the translation: "the genuineness of the Arthasastra, as we now have it, is also supported by Dandi"; Dandin (about AD 680-720, Wikipedia) had said that it was made "into six thousand slokas" (verses) for the Maurya king, and the book found "is of about the same extent as stated by Dandi, i.e. 6,000 slokas". He also cites Bana ("the science of Kautilya, merciless in its precepts"), Kamandaka, the Panchatantra and Mallinatha, who "freely quoted from the Arthasastra". (Mallinatha lived about 1350-1450, later than Wikipedia's "until the 12th century": not used in the question.)
+   https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc365573.html ; https://en.wikipedia.org/wiki/Dandin
+
+F54. J. F. FLEET's introductory note to the same translation (1914): "various more or less early Indian writers, who have given quotations from it"; "the work itself remained hidden from modern eyes until it was found"; the manuscript "was handed over by a Pandit of the Tanjore District to the Mysore Government Oriental Library", and Shamasastry is credited with "practically discovering the work"; "two or three other manuscripts of the work have now been traced". So: no modern scholar had read it before 1905.
+   https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc365572.html
+
+F55. WHAT THE FIND CHANGED. The discovery "altered the perception of ancient India and changed the course of history studies", notably "the false belief of European scholars at the time that Indians learnt the art of administration from the Greeks" (Wikipedia, R. Shamasastry, citing A. V. Narasimha Murthy, 2009: one historian's account, so say so).
+   https://en.wikipedia.org/wiki/R._Shamasastry
+
+F56. THE PALM LEAVES WERE A LATE COPY. They were written in Grantha script (F16), which first appeared in the 4th century AD (Wikipedia), at least six hundred years after Kautilya by tradition lived.
+   https://en.wikipedia.org/wiki/Grantha_script
+
+F57. ASHOKA'S LAND AND FAITH. The third Maurya emperor, whose empire covered "much of the Indian subcontinent"; Kalinga lay on the eastern coast (today's Odisha and northern Andhra Pradesh). His dhamma was a broad teaching of right conduct and not the Buddha's religion made law; he supported Brahmins, Jains and Ajivikas. He died about 232 BC, about 29 years after the Kalinga war (about 261 BC), still emperor.
+   https://grokipedia.com/page/Ashoka
+
+F58. THE TOLL IN KALINGA. Rock Edict 13 (Dhammika): "One hundred and fifty thousand were deported, one hundred thousand were killed and many more died (from other causes)." (History T3 keys the toll: told here in a stem, not keyed.) The same edict asks his heirs not to think of new conquests by war and to seek "conquest by Dhamma only".
+   https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html
+
+F59. EVERY FAITH TO GROW; AKBAR. Rock Edict 12 (Dhammika): he does not value gifts and honors as much as he values this, "that there should be growth in the essentials of all religions." AKBAR, Mughal emperor of India, in 1582 set out the Din-i Ilahi for a small circle at his court, drawing on Islam, Hinduism, Jainism, Zoroastrianism, Christianity and others (Grokipedia). A wrong choice for Rock Edict 12 (join the faiths into one); keyed by no unit.
+   https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html ; https://grokipedia.com/page/Din-i_Ilahi
+
+F60. WHAT THE KALINGA ORDER WAS FOR. Kalinga Rock Edict 1 (Dhammika), to the judicial officers of the city of Tosali: "some people are imprisoned, treated harshly and even killed without cause so that many people suffer. Therefore your aim should be to act with impartiality." It names "envy, anger, cruelty, hate, indifference, laziness or tiredness" as what an officer must keep out of himself.
+   https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html
+
+F61. HELP FRIENDS, HARM ENEMIES. Plato, Republic 1, 332d-335e (Jowett): Polemarchus agrees that "justice is the art which gives good to friends and evil to enemies"; Socrates concludes that "the injuring of another can be in no case just". A wrong choice for Ashoka's dhamma; keyed by no unit.
+   https://classics.mit.edu/Plato/republic.2.i.html
+
+F62. THE REASON IN ARTHASHASTRA 1.19 (Shamasastry). The chapter divides both the day and the night into eight parts of work for the king; right after the happiness line it goes on: "Hence the king shall ever be active and discharge his duties". A king who makes himself inaccessible to his people risks "public disaffection" and becomes "a prey to his enemies."
+   https://en.wikisource.org/wiki/Arthashastra/Book_I
+
+F63. WHY HONORING OTHERS HELPS ONE'S OWN FAITH. Rock Edict 12 (Dhammika): "it is better to honor other religions for this reason. By so doing, one's own religion benefits, and so do other religions, while doing otherwise harms one's own religion" and the religions of others.
+   https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html

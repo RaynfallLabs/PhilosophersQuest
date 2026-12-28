@@ -169,3 +169,26 @@ F46. THE VAISHESHIKA'S ATOMS (fact-check of a20af29621): "the first four materia
 
 F47. QUOTATION (Svetaketu asks; Muller). Chandogya 6.1.3-4: after his father asks whether he has ever asked for "that instruction by which we hear what cannot be heard, by which we perceive what cannot be perceived, by which we know what cannot be known" (F8), Svetaketu answers: "What is that instruction, Sir?" A wrong choice in 4477d7374f (a line said to a father and teacher). Svetaketu had come home at twenty-four from twelve years of study (F8).
    https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_1/Khândogya-upanishad/Sixth_Prapâthaka
+
+## Added in the mending (p1, 2026-12-27)
+
+F48. YAJNAVALKYA ON THE KNOWER, AND HIS OLD TEACHER SILENCED. Brihadaranyaka 3.7.23 (Madhavananda), Yajnavalkya to Uddalaka Aruni at King Janaka's court: "He is never seen, but is the Witness; He is never heard, but is the Hearer"; the verse goes on that He is never thought but is the Thinker, never known but is the Knower. It ends: "Thereupon Uddalaka, the son of Aruna, kept silent." In plain words: the self is the one inside a person who sees, hears and thinks, and is never itself seen, heard or thought of as a thing. That Uddalaka was Yajnavalkya's teacher is one account (F7), so "is said to have been."
+   https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc118358.html
+
+F49. OTHER WAYS TO WIN A WORLD BEYOND (wrong choices for Maitreyi). Brihadaranyaka 1.5.16 (Madhavananda): "This world of men is to be won through the son alone, and by no other rite"; the world of the fathers (the Manes) is won through rites, and the world of the gods through meditation. In plain words: people of her age looked to a son or to sacred rites; Maitreyi asked for knowledge (F20: "Tell me, sir, of that alone which you know").
+   https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117941.html
+
+F50. SITA in the Ramayana insists on going with her husband Rama when he leaves for exile in the forest, and will not be parted from him; she vows to live on roots and fruits (Ayodhya Kanda 27) (Grokipedia). A wrong choice's idea for Maitreyi; no unit keys it.
+   https://grokipedia.com/page/Sita
+
+F51. QUOTATION. BHRIGU ASKS ABOUT BRAHMAN. Taittiriya Upanishad 3.1 (A. Mahadeva Sastri's translation, wisdomlib): "Bhrigu, that son of Varuna, approached Varuna, his father, saying 'Sir, teach me Brahman'"; Varuna: "Whence indeed these beings are born; whereby, when born, they live; wherein, when departing, they enter;" "That seek thou to know; That is Brahman." 3.2-3.6: Bhrigu concludes that food is Brahman, goes back and is told to seek again, then breath (life), then mind, then understanding, and last bliss, where the search ends. Date: "likely composed about 6th century BCE" (Wikipedia), 6th-5th century BCE, with wider estimates (Grokipedia): "ancient India".
+   https://www.wisdomlib.org/hinduism/book/the-taittiriya-upanishad/d/doc79852.html ; https://www.wisdomlib.org/hinduism/book/the-taittiriya-upanishad/d/doc79854.html ; https://en.wikipedia.org/wiki/Taittiriya_Upanishad ; https://grokipedia.com/page/Taittiriya_Upanishad
+
+F52. WHAT ARJUNA FEARED AND WHAT KRISHNA SAID (Besant). 1.32: "For I desire not victory, O Krishna, nor kingdom, nor pleasures; what is kingdom to us, O Govinda"; 1.40: "In the destruction of a family the immemorial family traditions perish; in the perishing of traditions, lawlessness overcomes the whole family"; 1.47: he sank down, "casting away his bow and arrow". Krishna, 2.3: "Stand up, Parantapa!"; 2.31: "Further, looking to thine own duty thou shouldst not tremble; for there is nothing more welcome to a Kshattriya than righteous war." (A Kshattriya is a man of the warrior class.) 2.5 (F26), "Better in this world to eat even the beggar's crust than to slay these most noble Gurus.", is Arjuna's own line: a wrong choice for Krishna's.
+   https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_1 ; https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2
+
+F53. THE BUDDHA'S FIRE. Majjhima Nikaya 72 (Thanissaro): asked where an awakened one reappears after death, the Buddha speaks of a fire that burned on grass and timber and, being fed no more, "is classified simply as 'out' (unbound)"; which way it went cannot be said. A wrong choice for Krishna's clothes (the self that goes on into a new body); keyed by no unit.
+   https://www.accesstoinsight.org/tipitaka/mn/mn.072.than.html
+
+F54. QUOTATION. PLATO, Phaedo 67d (Jowett), Socrates: "the release of the soul from the chains of the body". A wrong choice for Krishna's clothes (a prisoner set free for good goes into no new body); keyed by no unit.
+   https://classics.mit.edu/Plato/phaedo.html

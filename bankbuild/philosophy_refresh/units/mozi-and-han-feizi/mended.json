@@ -251,42 +251,6 @@
    "needs": "Place him (a prince and thinker of China in the 200s BC, whom the First Emperor admired) and finish the picture: craftsmen do not wait for straight wood, they bend and straighten it with a press. Also say that Confucius's followers wanted rulers to win people by good example. The laws in the answer come from nowhere in the stem."
   }
  },
- "7a70e58162": {
-  "first": {
-   "question": "Han Feizi, a prince of the small state of Han, watched his state being whittled away by its strong neighbours, and he wrote essays urging its king to change how he ruled. In one of them, 'The Five Vermin,' he named five kinds of people who eat away at a state like woodworms, and the king of Qin read it and said he could die without regret if he met its author. Which people did the essay praise as a state's true strength?",
-   "answer": "Farmers who till the fields and soldiers who fight",
-   "choices": [
-    "Scholars who study the ways of the ancient kings",
-    "Merchants who trade and craftsmen who make goods",
-    "Swordsmen who gather bands and fight for honour",
-    "Farmers who till the fields and soldiers who fight"
-   ],
-   "context": "The five vermin were the scholars who praised the ancient kings, the smooth talkers who leaned on foreign powers, the swordsmen with their bands, the men who bribed their way out of war service, and the merchants and craftsmen; a state, Han Feizi wrote, grows rich by its farmers and holds off its enemies by its soldiers. Later he was sent to Qin as an envoy and jailed there; Sima Qian tells that his old fellow student Li Si sent him poison in 233 BC, and that the king regretted it, but too late."
-  },
-  "first_hash": "d69bf89239",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "d69bf89239",
-    "was": {
-     "question": "Han Feizi, a prince of the small state of Han, watched his state being whittled away by its strong neighbours, and he wrote essays urging its king to change how he ruled. In one of them, 'The Five Vermin,' he named five kinds of people who eat away at a state like woodworms, and the king of Qin read it and said he could die without regret if he met its author. Which people did the essay praise as a state's true strength?",
-     "answer": "Farmers who till the fields and soldiers who fight",
-     "choices": [
-      "Scholars who study the ways of the ancient kings",
-      "Merchants who trade and craftsmen who make goods",
-      "Swordsmen who gather bands and fight for honour",
-      "Farmers who till the fields and soldiers who fight"
-     ],
-     "context": "The five vermin were the scholars who praised the ancient kings, the smooth talkers who leaned on foreign powers, the swordsmen with their bands, the men who bribed their way out of war service, and the merchants and craftsmen; a state, Han Feizi wrote, grows rich by its farmers and holds off its enemies by its soldiers. Later he was sent to Qin as an envoy and jailed there; Sima Qian tells that his old fellow student Li Si sent him poison in 233 BC, and that the king regretted it, but too late."
-    },
-    "why": "Three of the four choices were vermin, which nobody could know from the stem, and the answer left one asking why scholars and merchants were pests at all: the stem now names all five and asks what was wrong with them. KEY CHANGED, same fact (farmers and soldiers are a state's strength); the king of Qin's words move to the context."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that this is ancient China, over 2,200 years ago, and that Han Feizi parted from the followers of Confucius: he wanted strict law and a state strong in food and arms. Name one or two of the vermin (speechmakers, men who dodge war service) so that a reader sees what he despised."
-  }
- },
  "26e93778ac": {
   "first": {
    "question": "Mozi condemned wars of conquest, fought by rulers to seize their neighbours' lands. Which argument against such wars was his?",
@@ -321,6 +285,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four are good arguments against conquest, and Mozi is only a name. Say that he taught in China in the 400s BC, when strong states were swallowing weak ones, and that he judged a ruler's deeds by the same rule as a common man's; or give his orchard thief and ask what he was comparing him with."
+  }
+ },
+ "7c439cbf90": {
+  "first": {
+   "question": "Han Feizi, a prince of the small state of Han, watched his state being whittled away by its strong neighbours, and he wrote essays urging its king to change how he ruled. In one of them, 'The Five Vermin,' he named five kinds of people who eat away at a state like woodworms, and the king of Qin read it and said he could die without regret if he met its author. Which people did the essay praise as a state's true strength?",
+   "answer": "Farmers who till the fields and soldiers who fight",
+   "choices": [
+    "Scholars who study the ways of the ancient kings",
+    "Merchants who trade and craftsmen who make goods",
+    "Swordsmen who gather bands and fight for honour",
+    "Farmers who till the fields and soldiers who fight"
+   ],
+   "context": "The five vermin were the scholars who praised the ancient kings, the smooth talkers who leaned on foreign powers, the swordsmen with their bands, the men who bribed their way out of war service, and the merchants and craftsmen; a state, Han Feizi wrote, grows rich by its farmers and holds off its enemies by its soldiers. Later he was sent to Qin as an envoy and jailed there; Sima Qian tells that his old fellow student Li Si sent him poison in 233 BC, and that the king regretted it, but too late."
+  },
+  "first_hash": "d69bf89239",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d69bf89239",
+    "was": {
+     "question": "Han Feizi, a prince of the small state of Han, watched his state being whittled away by its strong neighbours, and he wrote essays urging its king to change how he ruled. In one of them, 'The Five Vermin,' he named five kinds of people who eat away at a state like woodworms, and the king of Qin read it and said he could die without regret if he met its author. Which people did the essay praise as a state's true strength?",
+     "answer": "Farmers who till the fields and soldiers who fight",
+     "choices": [
+      "Scholars who study the ways of the ancient kings",
+      "Merchants who trade and craftsmen who make goods",
+      "Swordsmen who gather bands and fight for honour",
+      "Farmers who till the fields and soldiers who fight"
+     ],
+     "context": "The five vermin were the scholars who praised the ancient kings, the smooth talkers who leaned on foreign powers, the swordsmen with their bands, the men who bribed their way out of war service, and the merchants and craftsmen; a state, Han Feizi wrote, grows rich by its farmers and holds off its enemies by its soldiers. Later he was sent to Qin as an envoy and jailed there; Sima Qian tells that his old fellow student Li Si sent him poison in 233 BC, and that the king regretted it, but too late."
+    },
+    "why": "Three of the four choices were vermin, which nobody could know from the stem, and the answer left one asking why scholars and merchants were pests at all: the stem now names all five and asks what was wrong with them. KEY CHANGED, same fact (farmers and soldiers are a state's strength); the king of Qin's words move to the context."
+   },
+   {
+    "round": "q8",
+    "from": "7a70e58162",
+    "was": {
+     "question": "Han Feizi, a prince of the small state of Han in ancient China, saw strong neighbors cut away its land about 2,250 years ago. In his essays he told its king how to make the state strong. One is called 'The Five Vermin,' and vermin are pests. He meant five kinds of people who eat away at a state as beetles eat wood: scholars who praised the kings of old, clever talkers, swordsmen with their gangs, men who bribed their way out of the army, and merchants and craftsmen. What did he have against all five?",
+     "answer": "They lived well without growing food or fighting for the state",
+     "choices": [
+      "They lived well without growing food or fighting for the state",
+      "They were working in secret for the strong states next door",
+      "They wanted to bring back the ways of the ancient kings",
+      "They had given up the old ceremonies and their duty to parents"
+     ],
+     "context": "A state grows rich by its farmers, Han Feizi wrote, and holds off its enemies with its soldiers. Yet the scholars and the talkers got rich without the toil of the plow, and they were honored without the danger of battle, so who would choose to farm or to fight? The king of Qin read the essay and said that he could die without regret if he met the man who wrote it. When Han Feizi did come to Qin, as an envoy from Han, he was put in prison, and he died there in 233 BC."
+    },
+    "why": "why these five were pests was missing"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that this is ancient China, over 2,200 years ago, and that Han Feizi parted from the followers of Confucius: he wanted strict law and a state strong in food and arms. Name one or two of the vermin (speechmakers, men who dodge war service) so that a reader sees what he despised."
   }
  }
 }

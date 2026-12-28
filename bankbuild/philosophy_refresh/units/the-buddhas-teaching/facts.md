@@ -151,3 +151,20 @@ F40. Ajita Kesakambalin on the next world (DN 2, Thanissaro, read again for the 
 
 F41. Notes for the revised choices, from the lines above. The Upanishads' atman is "the eternal, unchanging self that is identical to Brahman" (F14), so "Each person's true self is one with Brahman and never dies" states their view (the gloss "the reality behind all" is dropped, since the-upanishads-and-the-gita keys it). Sona himself thought to "return to the lower life, enjoy wealth, & make merit" before the Buddha spoke to him (AN 6.55, F23), so "To go back to the lute and the life he had left behind" is the choice the Buddha talked him out of.
    https://grokipedia.com/page/Anattā ; https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html
+
+## Added in the mending (round p1, 2026-12-27), each checked on the web now with WebFetch
+
+F42. QUOTATION. THE FOAM SUTTA (Samyutta Nikaya 22.95, Thanissaro), the Buddha on the banks of the Ganges: when a man with good eyesight examines a glob of foam, a water bubble or a mirage, "it would appear empty, void, without substance: for what substance would there be in a water bubble?" Closing verses: "Form is like a glob of foam; feeling, a bubble; perception, a mirage; fabrications, a banana tree; consciousness, a magic trick" ... "No substance here is found." In plain words: things seem solid, but whoever examines them with care finds nothing firm inside. (The thought behind Dhammapada 170, F15.)
+   https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.095.than.html
+
+F43. WHAT EACH OF THE THREE JEWELS DOES. The Buddha is "the enlightened teacher who discovered the path to awakening" (Grokipedia); the Dharma is his teaching, with the truths and the path that end suffering; the Sangha is "the monastic order of Buddhism that practices and preserves the Dharma" (Wikipedia), who "preserve and transmit the teachings" (Grokipedia, in WebFetch's summary). Refuge is "seeking protection and guidance from the Three Jewels" (Grokipedia).
+   https://grokipedia.com/page/Refuge_in_Buddhism ; https://en.wikipedia.org/wiki/Refuge_(Buddhism)
+
+F44. REBIRTH WITH NO LASTING SELF. Wikipedia (Rebirth (Buddhism)): Buddhaghosa, a Buddhist writer of the 400s AD, "held that the lack of an unchanging self (atman) does not mean that there is a lack of continuity in rebirth, since there is still a causal link between lives", and the process "was compared to how a flame is transferred from one candle to another"; "no 'thing' (not even consciousness) moves across lives to be reborn." So: a later Buddhist's picture, not the Buddha's own words.
+   https://en.wikipedia.org/wiki/Rebirth_(Buddhism)
+
+F45. KARMA BRINGS RESULTS, NOW OR LATER. Anguttara Nikaya 6.63 (Thanissaro): "The result of kamma is of three sorts, I tell you: that which arises right here & now, that which arises later [in this lifetime], and that which arises following that." In plain words: what a person does comes back to him, sooner or later. The Jain view (Grokipedia, Karma in Buddhism): "physical acts inherently produce karma regardless of mindset".
+   https://www.accesstoinsight.org/tipitaka/an/an06/an06.063.than.html ; https://grokipedia.com/page/Karma_in_Buddhism
+
+F46. QUOTATION. CONFUCIUS, Analects 1.8 (Legge): "Hold faithfulness and sincerity as first principles." A wrong choice beside Dhammapada 273 (F10); it takes the place of 4.8 ("hear the right way"), which sounds like the Buddha's path.
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/I

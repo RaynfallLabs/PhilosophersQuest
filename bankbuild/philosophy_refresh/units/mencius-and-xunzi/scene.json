@@ -63,5 +63,125 @@
   "verdict": "clear",
   "needs": "none",
   "batch": "s1_b25"
+ },
+ "6ae807ad1d": {
+  "retell": "Mencius defended Confucius's teaching but was born about a hundred years after Confucius died. The teaching came down from teacher to student; I am asked who, by Sima Qian, taught him.",
+  "guessed": [
+   "I have nobody to name from the stem; only that it was somebody down a line of students."
+  ],
+  "could_be": [
+   "a student of Confucius's grandson",
+   "Confucius's grandson himself",
+   "a student of one of Confucius's own students",
+   "his mother"
+  ],
+  "fits": {
+   "Confucius's best student, Yan Hui": "no, because a man who knew Confucius would be long dead a hundred years later",
+   "Students of Confucius's grandson, Zisi": "could be: a line of students reaches down the hundred years",
+   "Confucius's only son, Boyu": "no, because he too would be long dead",
+   "Students of Mozi, who had turned against Confucius": "no, because they would not teach him the way of Confucius"
+  },
+  "left_asking": "none; the hundred years rule out the son and the best student, and a grandson's students fit",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
+ },
+ "1f1830a1da": {
+  "retell": "Xunzi, who lived in worse wars, wrote against Mencius's belief that people are born with beginnings of goodness. He says that people left to their wishes would quarrel. Which line opens his chapter?",
+  "guessed": [
+   "Nothing; I look for a line saying that people are not good by nature."
+  ],
+  "could_be": [
+   "people's nature is bad, and goodness is learned by effort"
+  ],
+  "fits": {
+   "Man's nature is neither good nor bad.": "no, because he says that people who follow their wishes fight, so nature leans bad",
+   "The great man is he who does not lose his child's-heart.": "no, because that praises what one is born with, which is Mencius's side",
+   "If we could renounce our benevolence and discard our righteousness, the people would again become filial and kindly.": "no, because it trusts people to be kind if left alone",
+   "Human nature is evil: its goodness derives from conscious activity.": "could be: it says the opposite of Mencius"
+  },
+  "left_asking": "none; 'conscious activity' is a stiff way to say effort, but the first half settles it",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b02"
+ },
+ "99c2f31fce": {
+  "retell": "Mencius thought people are born with the start of goodness, Xunzi that they are born greedy. Both said that anyone can become a sage. How, for Xunzi?",
+  "guessed": [
+   "That goodness must then come from outside, by learning and practice; Confucius's love of learning is the hint."
+  ],
+  "could_be": [
+   "by long study and practice of right conduct",
+   "by strict laws",
+   "by following a teacher"
+  ],
+  "fits": {
+   "By long study and good deeds, piled up without stopping": "could be: what one is not born with must be learned and practiced",
+   "By tending the good feelings he was born with until they grow": "no, because that is Mencius's side",
+   "By giving up learning and going back to plain, simple ways": "no, because he followed Confucius, who loved learning",
+   "By caring for all people alike, as much as for his own family": "no, because a follower of Confucius put family first"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b02"
+ },
+ "7b34c623c5": {
+  "retell": "Others in China said that goodness must be put into people. Mencius answers with the child about to fall into the well: anyone at all feels alarm and pity at once, and not for thanks or praise.",
+  "guessed": [
+   "Nothing."
+  ],
+  "could_be": [
+   "everyone is born with a feeling for others, the start of goodness"
+  ],
+  "fits": {
+   "Everyone is born neither good nor bad, and can be led either way": "no, because the pity comes to any man at all with no leading",
+   "Everyone is born wanting gain for himself, even when he is kind": "no, because he does it for no thanks or praise",
+   "Everyone is born with a heart that cannot bear to see others suffer": "could be: alarm and pity come at once to anyone",
+   "Everyone is taught to care for children by his parents and teachers": "no, because that is goodness put in from outside, which he denied"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b02"
+ },
+ "6a4c6ad71c": {
+  "retell": "Mencius tells of Ox Mountain, once wooded, cut and grazed bare, so that people think it never had trees. He was talking about wicked men. What sort of person is like it?",
+  "guessed": [
+   "Nothing; trees stand for the goodness one is born with."
+  ],
+  "could_be": [
+   "one who was born good, but whose goodness has been worn away until people think he never had any"
+  ],
+  "fits": {
+   "A person whom no teacher ever taught to be good": "no, because the mountain had its trees by nature and lost them",
+   "A person who was born without any goodness in him": "no, because it was not bare by nature",
+   "A person who was born neither good nor bad": "no, because the trees were there at first and were beautiful",
+   "A person who has lost the goodness he was born with": "could be: the trees were there and were cut away"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b02"
+ },
+ "c5c18f58a5": {
+  "retell": "Mencius went from court to court and no king took his advice, so he gave up. Centuries later students learned his words by heart. What did he do after giving up?",
+  "guessed": [
+   "That his words had to be written down for later students to learn."
+  ],
+  "could_be": [
+   "went home and wrote his book with his students",
+   "opened a school"
+  ],
+  "fits": {
+   "He had become the magistrate of a town in the state of Chu": "no, because it would not explain how students later learned his words, though he did want to serve",
+   "He had trained his followers to defend small states against attack": "no, because that is Mozi's way and leaves no words to learn",
+   "He had written down his teaching in a book, with his students": "could be: later students learned his words by heart",
+   "He had ridden west through a border pass and never been seen again": "no, because that is the Laozi story"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b02"
  }
 }
