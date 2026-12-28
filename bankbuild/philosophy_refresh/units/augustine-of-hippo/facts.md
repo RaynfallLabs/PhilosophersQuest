@@ -365,3 +365,26 @@ chair in 386 AD". Grokipedia on Ambrose's preaching in Milan: his allegorical re
 longstanding objections to the Bible's anthropomorphic depictions of God" (with F12). He came to Milan
 late in 384 (F3), about 1,640 years ago (2026 - 384 = 1,642).
    https://www.newadvent.org/fathers/110109.htm ; https://grokipedia.com/page/Augustine_of_Hippo
+
+## Added in the mending (2026-12-27)
+
+F38. What he held against his old trade. Confessions 4.2.2 (Pilkington): overcome by greed, he "put to sale a loquacity by which to overcome", teaching "artifices" that were not to be used against the life of the guiltless, though sometimes for the life of the guilty. 6.6.9: at Milan he longed for "honours, gains, wedlock", and was "preparing to recite a panegyric on the Emperor, wherein I was to deliver many a lie", to be applauded by people who knew that he lied. 9.2.2: he wished to withdraw his tongue from "the talker's trade", since the young thought not on God's law and peace but on "mendacious follies and forensic strifes" and bought from his mouth "equipments for their vehemence". 9.2.4: he calls his chair "the seat of falsehood". (He also gives his weak lungs as a reason for leaving, 9.2.4 and 9.5.13.)
+   https://www.newadvent.org/fathers/110104.htm ; https://www.newadvent.org/fathers/110106.htm ; https://www.newadvent.org/fathers/110109.htm
+
+F39. The law against Christian teachers (a wrong choice). Confessions 8.5.10: "in the time of the Emperor Julian, there was a law made by which Christians were forbidden to teach grammar and oratory", and Victorinus gave up his school. Julian ruled alone from December 361 until he died on 26 June 363, and his successor Jovian "revoked the edicts against Christianity" (Wikipedia): more than twenty years before Augustine resigned.
+   https://www.newadvent.org/fathers/110108.htm ; https://en.wikipedia.org/wiki/Julian_(emperor)
+
+F40. More on time, Confessions Book 11 (Pilkington). 11.15.18: "For the past is not now, and the future is not yet." 11.15.20: "but the present has no space." 11.22.28: he begs God not to shut these things up from him; 11.25.32: "I am as yet ignorant as to what time is" and "Thou, O Lord my God, will enlighten my darkness."
+   https://www.newadvent.org/fathers/110111.htm
+
+F41. Seneca, On the Shortness of Life, ch. 1 (Basore): "It is not that we have a short space of time, but that we waste much of it." (A wrong choice.)
+   https://en.wikisource.org/wiki/On_the_shortness_of_life/Chapter_I
+
+F42. The two cities are two kinds of people. City of God 15.1 (Dods): "This race we have distributed into two parts, the one consisting of those who live according to man, the other of those who live according to God. And these we also mystically call the two cities, or the two communities of men". With 1.35 (F18): some "bound to her by the sacraments" will not share the lot of the saints, and the two cities are "entangled together in this world".
+   https://www.newadvent.org/fathers/120115.htm ; https://www.newadvent.org/fathers/120101.htm
+
+F43. The eternal law. On Free Choice of the Will, Book 1, chapters 5 and 6: the laws that cities make are just if they draw their principles from the eternal law, which requires that "everything be ordered in the highest degree" (Wikipedia's summary); nothing in a temporal law is just and lawful that men have not drawn from the eternal law (1.6).
+   https://en.wikipedia.org/wiki/On_Free_Choice_of_the_Will ; https://gregorybsadler.substack.com/p/the-virtues-in-augustines-on-free
+
+F44. Proclus (a wrong choice for F11): born 412 in Constantinople, head of the Platonic school at Athens from about 437, died 17 April 485. He was born 26 years after Augustine read the books of the Platonists in 386, and he taught in Athens, not Rome.
+   https://grokipedia.com/page/Proclus

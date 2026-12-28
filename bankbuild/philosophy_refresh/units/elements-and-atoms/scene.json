@@ -36,27 +36,6 @@
   "needs": "",
   "batch": "r5_b01"
  },
- "1160a17455": {
-  "retell": "Empedocles, poet and healer in purple and wreath, is followed by crowds who want prophecies and cures. He opens a poem with a greeting and a boast. I am asked what he claimed to be.",
-  "guessed": [
-   "That the boast goes beyond poet or healer; the honor and crowds hint at it."
-  ],
-  "could_be": [
-   "A god, no longer mortal",
-   "A prophet or healer who can cure anything",
-   "The wisest man of all"
-  ],
-  "fits": {
-   "A citizen of the world, not of one city": "no, because it is no great boast and he speaks to his own city, though 'wherever he went' brushes against it",
-   "An immortal god, no longer a mortal": "could be: he is honored, followed and begged for cures and prophecies as a god is",
-   "A lover of wisdom, and not a wise man": "no, because it is a modest thing to say, and he boasts",
-   "A gadfly, sent to sting a lazy city awake": "no, because crowds love him and he stings nobody"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r5_b01"
- },
  "1dda3e5bdd": {
   "retell": "Anaxagoras asks what arranged the world so well, and rules out luck and necessity. The opening of his book holds the answer. I must pick the line.",
   "guessed": [
@@ -149,24 +128,6 @@
   "needs": "",
   "batch": "r5_b01"
  },
- "c2af8865a9": {
-  "retell": "Anaxagoras studied the lights in the sky, which Greeks prayed to, and said they were made of the same stuff as the ground. A stone fell from the sky; he was charged with impiety. I am asked what he had claimed.",
-  "guessed": [],
-  "could_be": [
-   "The sun is a burning stone, not a god",
-   "The moon is earth"
-  ],
-  "fits": {
-   "That the clouds make the thunder, and not Zeus": "no, because thunder is not one of the lights in the sky",
-   "That the sun is a red-hot stone, bigger than the Peloponnese": "could be: a great light made of stone like the ground, and a stone fell from the sky",
-   "That a new sun is lit each morning and put out each night": "no, because a sun lit each day is not of the ground's stuff",
-   "That the stars are fire, seen through holes in rings of mist": "no, because fire and mist are not the ground's stuff"
-  },
-  "left_asking": "How big is the Peloponnese? The answer does not hang on it.",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r5_b01"
- },
  "1763ee5de8": {
   "retell": "Seneca tells of two thinkers facing one foolish world, Heraclitus who wept and another who laughed. He was ten years younger than Socrates, traveled east, taught atoms and a cheerful mind. I must name him.",
   "guessed": [],
@@ -183,5 +144,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r5_b01"
+ },
+ "db82663b48": {
+  "retell": "Empedocles of Akragas dressed in purple and a wreath, and crowds followed him wanting prophecies and cures. In a poem he greeted his city and boasted. What did he say he was?",
+  "guessed": [],
+  "could_be": [
+   "An immortal god, no longer a mortal man",
+   "The greatest healer",
+   "A prophet",
+   "A king"
+  ],
+  "fits": {
+   "A gadfly, sent to sting a lazy city awake": "no, because that is Socrates, and it is not a boast that fits the robe and the crowds",
+   "An immortal god, no longer a mortal": "could be: purple robe, wreath, honor and people begging for cures all fit",
+   "A lover of wisdom, and not a wise man": "no, because it is modest and he was boasting",
+   "A citizen of the world, not of one city": "no, because he was greeting his own city, and it does not fit the crowds wanting cures"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r7_b01"
+ },
+ "f8bdcfd6b5": {
+  "retell": "Anaxagoras studied the sky in Athens and held that the lights in it, which most Greeks prayed to, were made of the same stuff as the ground. A great stone fell. He was charged with offending the gods. What had he claimed?",
+  "guessed": [],
+  "could_be": [
+   "That the sun is a red-hot stone, not a god",
+   "That the moon is made of earth",
+   "That the gods do not exist"
+  ],
+  "fits": {
+   "That the stars are nails, driven into a sky of crystal": "no, because nails in crystal are not the same stuff as the ground",
+   "That the stars are fire, seen through holes in rings of mist": "no, because fire and mist are not the stuff of the ground",
+   "That the sun is a red-hot stone, bigger than the Peloponnese": "could be: stone is the stuff of the ground, and the sun was prayed to as a god",
+   "That a new sun is lit each morning and put out each night": "no, because it says nothing of stone or ground"
+  },
+  "left_asking": "none; the stone from the sky shows where the idea could come from",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r7_b01"
  }
 }

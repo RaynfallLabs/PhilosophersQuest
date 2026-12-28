@@ -1,40 +1,4 @@
 {
- "4ae6cb631f": {
-  "first": {
-   "question": "A teacher of the Upanishads closed one lesson after another with the same words: \"It is the True. It is the Self, and thou, O Svetaketu, art it.\" Who was he?",
-   "answer": "Uddalaka Aruni",
-   "choices": [
-    "Yajnavalkya",
-    "Pravahana Jaivali",
-    "Uddalaka Aruni",
-    "Satyakama Jabala"
-   ],
-   "context": "Uddalaka Aruni, a Brahmin teacher of northern India more than 2,500 years ago, said it to his son Svetaketu in the Chandogya Upanishad; its Sanskrit, tat tvam asi, is usually translated \"You are that\" or \"That thou art.\" Yajnavalkya was Uddalaka's own pupil, the king Pravahana Jaivali once questioned Svetaketu about what happens after death, and Satyakama Jabala was a teacher remembered for telling the truth about his birth."
-  },
-  "first_hash": "de449dc131",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "de449dc131",
-    "was": {
-     "question": "A teacher of the Upanishads closed one lesson after another with the same words: \"It is the True. It is the Self, and thou, O Svetaketu, art it.\" Who was he?",
-     "answer": "Uddalaka Aruni",
-     "choices": [
-      "Yajnavalkya",
-      "Pravahana Jaivali",
-      "Uddalaka Aruni",
-      "Satyakama Jabala"
-     ],
-     "context": "Uddalaka Aruni, a Brahmin teacher of northern India more than 2,500 years ago, said it to his son Svetaketu in the Chandogya Upanishad; its Sanskrit, tat tvam asi, is usually translated \"You are that\" or \"That thou art.\" Yajnavalkya was Uddalaka's own pupil, the king Pravahana Jaivali once questioned Svetaketu about what happens after death, and Satyakama Jabala was a teacher remembered for telling the truth about his birth."
-    },
-    "why": "Nothing said what the Upanishads are or that Svetaketu was the teacher's own son: the stem now tells the homecoming, the father and what he was teaching."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what the Upanishads are (old holy books of India, about 600 BC) and who Svetaketu was: the teacher's own son, home after twelve years of study and proud of all he had learned. Without the son there is nothing to tell this teacher from Yajnavalkya, who also taught of the Self."
-  }
- },
  "714501450c": {
   "first": {
    "question": "In the Chandogya Upanishad, a father told his son to put some salt in water and leave it overnight. In the morning the son could not find the salt, yet the water tasted of it at the top, in the middle and at the bottom. What was the lesson meant to show?",
@@ -285,6 +249,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The leech passing to a new blade of grass and the goldsmith's gold fit 'leaving one body and entering another' as well as the clothes do. Say what the picture must show: the old body is worn out and cast aside while the one within stays just as he was. Also place the scene: the warrior Arjuna, on a battlefield, will not fight his own kin."
+  }
+ },
+ "bfda0c35c7": {
+  "first": {
+   "question": "A teacher of the Upanishads closed one lesson after another with the same words: \"It is the True. It is the Self, and thou, O Svetaketu, art it.\" Who was he?",
+   "answer": "Uddalaka Aruni",
+   "choices": [
+    "Yajnavalkya",
+    "Pravahana Jaivali",
+    "Uddalaka Aruni",
+    "Satyakama Jabala"
+   ],
+   "context": "Uddalaka Aruni, a Brahmin teacher of northern India more than 2,500 years ago, said it to his son Svetaketu in the Chandogya Upanishad; its Sanskrit, tat tvam asi, is usually translated \"You are that\" or \"That thou art.\" Yajnavalkya was Uddalaka's own pupil, the king Pravahana Jaivali once questioned Svetaketu about what happens after death, and Satyakama Jabala was a teacher remembered for telling the truth about his birth."
+  },
+  "first_hash": "de449dc131",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "de449dc131",
+    "was": {
+     "question": "A teacher of the Upanishads closed one lesson after another with the same words: \"It is the True. It is the Self, and thou, O Svetaketu, art it.\" Who was he?",
+     "answer": "Uddalaka Aruni",
+     "choices": [
+      "Yajnavalkya",
+      "Pravahana Jaivali",
+      "Uddalaka Aruni",
+      "Satyakama Jabala"
+     ],
+     "context": "Uddalaka Aruni, a Brahmin teacher of northern India more than 2,500 years ago, said it to his son Svetaketu in the Chandogya Upanishad; its Sanskrit, tat tvam asi, is usually translated \"You are that\" or \"That thou art.\" Yajnavalkya was Uddalaka's own pupil, the king Pravahana Jaivali once questioned Svetaketu about what happens after death, and Satyakama Jabala was a teacher remembered for telling the truth about his birth."
+    },
+    "why": "Nothing said what the Upanishads are or that Svetaketu was the teacher's own son: the stem now tells the homecoming, the father and what he was teaching."
+   },
+   {
+    "round": "q11",
+    "from": "4ae6cb631f",
+    "was": {
+     "question": "A young man named Svetaketu came home after twelve years of study, sure that he had nothing left to learn. The story is told in the Upanishads, holy books of India more than 2,500 years old. His own father began to teach him again, about what lies at the root of all things. He ended one lesson after another with the same words: \"It is the True. It is the Self, and thou, O Svetaketu, art it.\" Who was this father?",
+     "answer": "Uddalaka Aruni",
+     "choices": [
+      "Yajnavalkya",
+      "Pravahana Jaivali",
+      "Uddalaka Aruni",
+      "Satyakama Jabala"
+     ],
+     "context": "Uddalaka Aruni, a Brahmin teacher of northern India, meant that the one true reality at the root of the whole world is also what his son truly is. In Sanskrit the last words are tat tvam asi, \"You are that,\" and they became one of the great sayings of the Upanishads. Yajnavalkya is said to have been Uddalaka's own pupil. The king Pravahana Jaivali once asked Svetaketu five questions about death that he could not answer, and Satyakama Jabala was a teacher remembered for telling the truth about his birth."
+    },
+    "why": "the father was not placed"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the Upanishads are (old holy books of India, about 600 BC) and who Svetaketu was: the teacher's own son, home after twelve years of study and proud of all he had learned. Without the son there is nothing to tell this teacher from Yajnavalkya, who also taught of the Self."
   }
  }
 }

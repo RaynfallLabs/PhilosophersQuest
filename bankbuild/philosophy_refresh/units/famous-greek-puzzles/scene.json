@@ -117,5 +117,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b02"
+ },
+ "fd5c5e95a6": {
+  "retell": "Zeno argued that nothing really moves; the flying arrow at any instant only fills its own space. Other Greeks wrote on motion too. Which line is one of his arguments?",
+  "guessed": [
+   "That his other arguments are also puzzles against motion."
+  ],
+  "could_be": [
+   "The fastest runner can never catch the slowest, since he must first reach where it was",
+   "A mover must get halfway first, and halfway again",
+   "The flying arrow is at rest"
+  ],
+  "fits": {
+   "You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.": "no, because it says that everything moves",
+   "The soul through all her being is immortal, for that which is ever in motion is immortal.": "no, because it says that something is always in motion",
+   "A moving body moves neither where it is nor where it is not.": "could be: it leaves no place where a thing could move",
+   "Everything that is in motion must be moved by something.": "no, because it takes motion to be real"
+  },
+  "left_asking": "none; the arrow in the stem shows how the line works",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r7_b01"
+ },
+ "5d397affa4": {
+  "retell": "Eubulides of Megara argued by questions, each one small step from the last, until the answerer had agreed to something absurd. Which puzzle is credited to him?",
+  "guessed": [],
+  "could_be": [
+   "The heap: when do grains become a heap?",
+   "The bald man: how many hairs make a man bald?",
+   "The liar, if I know he is given that too"
+  ],
+  "fits": {
+   "The race: can swift Achilles ever catch a slow tortoise?": "no, because it is not a string of questions with small steps, and it is Zeno's",
+   "The ship: with all its planks replaced, is it the same ship?": "no, because it is one question; one could ask it plank by plank, but it is not put so here",
+   "The ring: would a man who could turn invisible stay just?": "no, because it is one question with no small steps",
+   "The heap: is one grain of sand a heap? Are two? Are three?": "could be: easy first question, then one small step each time"
+  },
+  "left_asking": "none; the steps in the stem are the steps of the heap",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r7_b01"
  }
 }
