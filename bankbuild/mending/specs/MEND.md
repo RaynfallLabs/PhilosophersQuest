@@ -118,7 +118,7 @@ Read your new question against each of these before you hand it in:
 - **The doer** is named, in the active voice. They/them is only plural: every individual is he, she or it.
 - **The voice.** Third person, past tense. Person or scene first, never the date. No exclamation
   marks; at most one dash, better none; no hype, no judging adjective, no sermon. Plain American
-  words and spelling ("costly", not "dear"). "April 18, 1775". One short question at the end.
+  words and spelling ("costly", not "dear"; "color", "meters", "gray", "plow", even where the old question has the British form). "April 18, 1775". One short question at the end.
 - **A mended stem must still be a pleasure to read.** The scene is a story told in order, never a
   heap of clauses. Two or three plain sentences beat one crowded one.
 - **Length** is never a rule for a scene. What limits it is the screen: keep the stem plus the four
