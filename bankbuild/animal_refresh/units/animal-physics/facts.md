@@ -157,3 +157,32 @@ F29. Diving bell spider: over a day, the oxygen that diffuses into the bell from
   - https://www.sciencedaily.com/releases/2011/06/110609105527.htm ("the metabolic rate of the aquatic spider was low"; no tube or thread to the surface is described)
   - search summary of https://www.nature.com/articles/news.2011.357 ("at least five times the original supply of oxygen can diffuse into an occupied bell", Seymour)
 F30. (Revision note, no new fact.) The basilisk's new wrong choices rest on F2 and F3: support comes from the feet striking and stroking the water down, not from surface tension under skimming toes nor from air under the belly. The eel's new wrong choices rest on F18 (the fish is frozen stiff and still, not swimming dazed) and F20 (the voltage rose in proportion to height, so it did not peak halfway).
+
+## Added in the mend (p1, 2026-12-28)
+F31. A green basilisk grows to about 2 to 2.5 feet (60 to 75 cm) with its long tail and weighs up to 7 ounces (about 200 g). When threatened it sprints upright across the water; it is kept from sinking "provided they maintain their speed", and then it swims.
+  - https://www.nationalgeographic.com/animals/reptiles/facts/green-basilisk-lizard
+
+F32. The water-film idea in the gecko test: Autumn and Full's group had not been able to rule out that the hair tips were "interacting with the thin water film" on a surface. If that did the sticking, the hairs should have failed on water-repelling surfaces; live toes and single hairs held equally well on both. Geckos cling "to even molecularly smooth surfaces such as polished glass", where hooks have nothing to catch; toes still held in a vacuum in 1934, which ruled out suction. Later work found that damp air can strengthen the grip, so the question says "mainly".
+  - https://newsarchive.berkeley.edu/news/media/releases/2002/08/26_gecko.html ("van der Waals forces are the most likely adhesive mechanism"; "single setae stick equally well to hydrophobic and hydrophilic MEMS")
+  - https://en.wikipedia.org/wiki/Synthetic_setae (suction, glue, hooks)
+  - search summary of https://pmc.ncbi.nlm.nih.gov/articles/PMC1283435 (2005: humidity contributes to the grip)
+
+F33. Schmitz and Versluis's seven shrimp were tethered to a platform in an aquarium and tickled on the claw with a paintbrush until they snapped. The jet's speed makes the pressure in it drop, tiny bubbles in the water swell, and when the pressure returns they collapse with a shock wave. The main peak of the sound "always coincided with the collapse of the cavitation bubble", "not with closure of the claw".
+  - https://www.sciencedaily.com/releases/2000/09/000922072104.htm ("tickled the shrimps' snapper claws with a paintbrush"; "well after the claw itself had closed")
+  - https://physicsworld.com/a/the-bubble-bursts-for-shrimps/
+
+F34. The peacock mantis shrimp is 3 to 18 cm long and eats snails, crabs and clams. Its strike is not the work of muscle alone: the movement's power is "greater than possible by muscle contractions"; the muscles load elastic parts, and the arm stays locked in place for a moment before the latch lets go.
+  - https://en.wikipedia.org/wiki/Odontodactylus_scyllarus ("ranging in size from 3-18 cm")
+  - https://pateklab.biology.duke.edu/research/mechanics-of-ultrafast-movement/latch-mediated-spring-actuation-lamsa/
+  - https://seas.harvard.edu/news/2021/08/robot-mimics-powerful-punch-mantis-shrimp ("if it's not their muscles creating the fast movements, then there must be a mechanical mechanism"; the geometry goes on "holding the appendage in place")
+
+F35. Prey hit by an eel's volley are "usually not killed or disabled": when the eel's strike missed and the volley ended, "most fish immediately resumed their escape". Each pulse tends to set off one signal in the fish's motor nerves, and at such a rate the pulls run together into one long clench.
+  - https://www.frontiersin.org/articles/10.3389/fnint.2019.00023/full (Catania 2019)
+
+F36. How the bombardier's spray is pulsed (Arndt, Moore, Lee and Ortiz, Science, 2015): the beetle squeezes its reservoir "with a constant pressure"; a droplet passes the valve into the reaction chamber and explodes; the explosion also "pushes against a membrane that closes the valve, cutting off the supply"; as the pressure drops the membrane relaxes and the valve lets another droplet through. The opening and closing "seems to take place passively", with no special muscles for it. The gaps may give the chamber walls time to cool; "A continuous spray would heat the beetle up a lot more."
+  - https://news.mit.edu/2015/how-bombardier-beetles-produce-defensive-spray-0430
+  - https://www.nationalgeographic.com/science/article/how-this-beetle-creates-500-explosions-per-second-in-its-bum
+
+F37. Diving bell spider: absorbed oxygen makes up 70 percent of what the spider breathes over a day, the rest coming from the air first carried down (so the air carried down holds about a third of a day's oxygen). The spiders measured were sitting still in their bells; an active one may go up more often.
+  - https://www.nationalgeographic.com/science/article/the-diving-bell-and-the-spider ("70% of what the spider breathes"; "for more than a day")
+  - https://www.nbcnews.com/id/wbna43341938 ("were able to sit tight for more than a day")
