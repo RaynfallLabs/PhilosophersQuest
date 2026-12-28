@@ -25,12 +25,12 @@
    "tier": 3,
    "topic": "the-law-of-demand",
    "strand": "markets",
-   "question": "Too many cars crowded the middle of London. So in February 2003 the mayor, Ken Livingstone, began to charge for driving there. Most people who drove a car or a van there on a weekday, between seven in the morning and half past six in the evening, now had to pay the city five pounds for the day, or about eight dollars. People who came by bus or train paid no such charge. Say that four people had been driving to work there, and that each now has to pay. None of them needs the car for the work itself, and all must be there by nine. Which of the four is the likeliest to leave the car at home?",
+   "question": "Too many cars crowded the middle of London. So in February 2003 the mayor, Ken Livingstone, began to charge for driving there. Most people who drove a car or a van there on a weekday, between seven in the morning and half past six in the evening, now had to pay the city five pounds for the day, or about eight dollars. People who came by bus or train paid no such charge. Say that four people drove to work there because it suited them best, and that each now has to pay. None of them needs the car for the work itself, and all must be there by nine. Which of the four is the likeliest to leave the car at home?",
    "answer": "A banker with the highest pay, whose train takes no longer than his car",
    "choices": [
     "A cleaner with the lowest pay, whose nearest bus or train is two hours' walk away",
     "A banker with the highest pay, whose train takes no longer than his car",
-    "A teacher who pays it five days a week, whose train takes an hour longer",
+    "A teacher who pays it five days a week, whose train takes an hour longer each way",
     "A clerk who hates the charge, whose trip would take three trains and a bus"
    ],
    "context": "When a price goes up, the first to turn away are those who have something else that will do nearly as well. Economists call such a thing a substitute. The charge takes the biggest bite out of the cleaner's pay, but a train that is two hours' walk away is a poor substitute for a car. In the first months about 60,000 fewer cars and vans came in each day, and by the city's count at least half of that drop was people who had changed to buses and trains.",
@@ -150,7 +150,7 @@
    "tier": 3,
    "topic": "the-law-of-demand",
    "strand": "markets",
-   "question": "Netflix used to ask $9.99 a month for two things together: films over the Internet, and films on discs that came in the mail. In 2011 it began to ask $7.99 for each, so anyone who wanted both now had to pay $15.98. In three months the number of its American customers fell by 800,000, from 24.6 million. Say that Carl was one of those who left. He had taken both at the old price, and he had watched a film every night. The films were just as good as before, he liked them as well as ever, and he had money enough for the new price. Yet he gave up both. What does this show about Carl?",
+   "question": "Netflix used to ask $9.99 a month for two things together: films over the Internet, and films on discs that came in the mail. In 2011 it began to ask $7.99 for each, so anyone who wanted both now had to pay $15.98. In three months the number of its American customers fell by 800,000, from 24.6 million. Say that Carl was one of those who left. He had taken both at the old price, and he had watched a film every night. The films were just as good as before, he liked them as well as ever, and he had money enough for the new price. Yet he gave up both, since he had no use for one without the other. What does this show about Carl?",
    "answer": "Having both was worth more to him than $9.99, but less than $15.98",
    "choices": [
     "Having both had never been worth as much to him as $9.99",
@@ -208,10 +208,6 @@
   }
  ],
  "revised": {
-  "3e23e85889": {
-   "old_hash": "60bc6d928e",
-   "why": "Fact-check error: not 'anyone' paid (residents, taxis, motorcycles and others were let off), so 'most people who drove a car or a van'. Judge: the three wrong drivers could not leave the car at all, so each now has a train of some kind and none needs the car for his work; the bicycle is gone from the stem, and the banker's train takes no longer than his car."
-  },
   "49462ecbd2": {
    "old_hash": "624472dab4",
    "why": "Judge (two right) and scene gap: nothing said what going to the other wash costs a driver, so all 120 could simply move. It is now half an hour's drive from one to the other. The key says 'buy fewer washes', which covers the bucket at home too."
@@ -224,13 +220,17 @@
    "old_hash": "bd2a20a5b9",
    "why": "Fact-check doubt: gasoline was above four dollars only in June and July 2008, so 'in the summer of 2008 it passed four'. Judge (low): a cut that shrinks took a second reading, so it now asks of the amount that each driver bought."
   },
-  "cd603381e3": {
-   "old_hash": "a1412dac23",
-   "why": "Judge (tell): the stem printed the rule and each choice a number, so it was settled by finding the number in between. It is turned round: the reader works out from what Carl did what the films were worth to him. He gives up both, since giving up the discs alone would not have proved the key."
-  },
   "757b704412": {
    "old_hash": "4a94d4de1a",
    "why": "Judge (two right) and scene reader: 'no more likely' could have meant one woman in ten in both groups. The stem now says that most of those who got a net free were using it (F36). That shuts out 'most women did not care to have a net', so a live mistake took its place: looking at how often nets were used and forgetting the sixty who had none."
+  },
+  "80362cf146": {
+   "old_hash": "60bc6d928e",
+   "why": "Fact-check error: not 'anyone' paid (residents, taxis, motorcycles and others were let off), so 'most people who drove a car or a van'. Judge: the three wrong drivers could not leave the car at all, so each now has a train of some kind and none needs the car for his work; the bicycle is gone from the stem, and the banker's train takes no longer than his car."
+  },
+  "69d1858403": {
+   "old_hash": "a1412dac23",
+   "why": "Judge (tell): the stem printed the rule and each choice a number, so it was settled by finding the number in between. It is turned round: the reader works out from what Carl did what the films were worth to him. He gives up both, since giving up the discs alone would not have proved the key."
   }
  },
  "added": {},

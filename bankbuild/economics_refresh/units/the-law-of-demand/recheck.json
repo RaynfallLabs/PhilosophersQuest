@@ -1,0 +1,96 @@
+{
+ "unit": "the-law-of-demand",
+ "questions": {
+  "49462ecbd2": {
+   "verdict": "pass",
+   "why": "Half an hour between the two washes gives a driver a reason to buy fewer, so 'about 120' no longer fits. The key covers the bucket at home. Sums hold (400 less 280 is 120).",
+   "sources": [
+    "https://www.econlib.org/library/Enc/Demand.html",
+    "https://grokipedia.com/page/Law_of_demand"
+   ]
+  },
+  "db73c357d8": {
+   "verdict": "pass",
+   "why": "The near twin of the key is gone and the four choices are plain and unlike. Flat charge, meters, 35 cents and the drop of 36 percent hold; Hanke's abstract has lawns watered beyond the ideal under the flat charge and below it under meters, and his study refuted the slide back.",
+   "sources": [
+    "https://collections.lib.utah.edu/details?id=1142991",
+    "https://dnrweblink.state.co.us/CWCB/0/doc/23893/Page7.aspx",
+    "https://zendy.io/title/10.1029/wr006i005p01253"
+   ]
+  },
+  "f179daff3d": {
+   "verdict": "pass",
+   "why": "'In the summer of 2008 it passed four' is right for June and July 2008, and the question now asks of the amount bought, which reads at once. One choice fits, since pay and prices stand still.",
+   "sources": [
+    "https://www.eia.gov/todayinEnergy/detail.php?id=7510",
+    "https://grokipedia.com/page/Price_elasticity_of_demand"
+   ]
+  },
+  "757b704412": {
+   "verdict": "pass",
+   "why": "The missing fact is told: most of those given a net used it, and those who paid used theirs no more. Both confirmed on the Poverty Action Lab's page, with the drop of 60 points. One choice fits.",
+   "sources": [
+    "https://www.povertyactionlab.org/case-study/free-bednets-fight-malaria",
+    "https://www.nber.org/papers/w14406"
+   ]
+  },
+  "80362cf146": {
+   "verdict": "pass",
+   "why": "The exceptions are allowed for ('most people who drove a car or a van'), every driver has some train, and none needs the car for his work. Hours, sum and the count of 60,000 hold. Two small mends for the scene reader's thin: why the banker drove at all when his train is as quick, and an hour longer each way for the teacher, so that five pounds is plainly the smaller cost for that driver.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Say that four people had been driving to work there, and that each now has to pay.",
+     "new": "Say that four people drove to work there because it suited them best, and that each now has to pay."
+    },
+    {
+     "where": "choices",
+     "old": "whose train takes an hour longer",
+     "new": "whose train takes an hour longer each way"
+    }
+   ],
+   "sources": [
+    "https://tfl.gov.uk/info-for/media/press-releases/2004/february/ccharge-celebrates-successful-first-year",
+    "https://en.wikipedia.org/wiki/London_congestion_charge",
+    "https://grokipedia.com/page/London_congestion_charge"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Say that four people had been driving to work there, and that each now has to pay.",
+     "new": "Say that four people drove to work there because it suited them best, and that each now has to pay."
+    },
+    {
+     "where": "choices",
+     "old": "whose train takes an hour longer",
+     "new": "whose train takes an hour longer each way"
+    }
+   ],
+   "was": "3e23e85889"
+  },
+  "69d1858403": {
+   "verdict": "pass",
+   "why": "The reader now works out the worth from what the man did. Prices and the loss from 24.6 to 23.8 million hold. One clause added for the scene reader's thin: why he did not keep one of the two for $7.99.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Yet he gave up both.",
+     "new": "Yet he gave up both, since he had no use for one without the other."
+    }
+   ],
+   "sources": [
+    "https://www.rollingstone.com/culture/culture-news/netflix-continues-to-reel-losing-800000-subscribers-54512/",
+    "https://phys.org/news/2011-10-netflix-subscribers-tough-3q.pdf",
+    "https://www.econlib.org/library/Topics/College/demand.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Yet he gave up both.",
+     "new": "Yet he gave up both, since he had no use for one without the other."
+    }
+   ],
+   "was": "cd603381e3"
+  }
+ }
+}
