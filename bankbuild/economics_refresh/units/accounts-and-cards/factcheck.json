@@ -1,0 +1,536 @@
+{
+ "unit": "accounts-and-cards",
+ "questions": {
+  "e0663f4d01": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the slip was a check in all but name, on savings that went on earning interest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Negotiable_order_of_withdrawal_account",
+     "note": "A NOW account is an interest-paying account on which checks may be written; the Worcester Business Journal says that savers drew on savings accounts 'while the accounts continued to pay interest'."
+    },
+    {
+     "claim": "Ronald Haselton headed the savings bank and thought of the slip",
+     "result": "ok",
+     "source": "https://nebusinessmedia.uberflip.com/i/1467797/53",
+     "note": "Named as then president of Consumers Savings Bank, Worcester. Read as a search extract (the page opens only its masthead); Wikipedia also credits him as president and CEO. No source found states his title in 1970 itself, only for the years of the dispute."
+    },
+    {
+     "claim": "1970: the state official (Commissioner of Banks) said no; the state's highest court said yes in 1972",
+     "result": "ok",
+     "source": "https://law.justia.com/cases/massachusetts/supreme-court/1972/361-mass-717-2.html",
+     "note": "Asked July 28, 1970; denied September 28, 1970; Supreme Judicial Court decided May 2, 1972 for the bank. Read as a search extract (page blocked); Leagle's page confirms the court and May 2, 1972."
+    },
+    {
+     "claim": "In 1970 the law let no bank pay interest on checking; that law was of 1933 and ended in 2011",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Negotiable_order_of_withdrawal_account",
+     "note": "Banking Act of 1933; the ban ended July 21, 2011."
+    },
+    {
+     "claim": "Wrong choice 'earned no interest' is wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Negotiable_order_of_withdrawal_account",
+     "note": "The point of the account was that it paid interest."
+    },
+    {
+     "claim": "Wrong choice 'a loan' is wrong",
+     "result": "ok",
+     "source": "https://law.justia.com/cases/massachusetts/supreme-court/1972/361-mass-717-2.html",
+     "note": "It drew on the saver's own deposit."
+    },
+    {
+     "claim": "Wrong choice 'cash, good for whoever held it' is wrong",
+     "result": "ok",
+     "source": "https://law.justia.com/cases/massachusetts/supreme-court/1972/361-mass-717-2.html",
+     "note": "A signed order to pay a named party, not payable to any holder."
+    },
+    {
+     "claim": "CONTEXT: most checking accounts still pay little or none",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Transaction_account",
+     "note": ""
+    },
+    {
+     "claim": "CONTEXT: many banks still limit how often money can be taken out of savings",
+     "result": "ok",
+     "source": "https://www.aol.com/finance/most-savings-accounts-still-come-204853771.html",
+     "note": "The Federal Reserve dropped its limit of six a month in April 2020; many banks kept their own."
+    }
+   ]
+  },
+  "500958dc0a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: first card = debit (takes money from her checking account)",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-prepaid-card-a-credit-card-and-a-debit-card-en-433/",
+     "note": ""
+    },
+    {
+     "claim": "KEY: second card = prepaid (loaded by her, tied to no account)",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-prepaid-card-a-credit-card-and-a-debit-card-en-433/",
+     "note": "'A prepaid card is not linked to a bank or credit union account.'"
+    },
+    {
+     "claim": "KEY: third card = credit (she borrows and is billed later)",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-prepaid-card-a-credit-card-and-a-debit-card-en-433/",
+     "note": "'When you use a credit card, you're borrowing money.'"
+    },
+    {
+     "claim": "The three wrong orders each break on one card",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-prepaid-card-a-credit-card-and-a-debit-card-en-433/",
+     "note": ""
+    },
+    {
+     "claim": "A prepaid card can be bought or loaded at a drugstore and carries a card network's sign",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/prepaid-card-basics/",
+     "note": "Search extract: loaded at a retailer such as Walgreens; the card bears the Visa or Mastercard name."
+    },
+    {
+     "claim": "Sum: $50 less $10 leaves $40",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-prepaid-card-a-credit-card-and-a-debit-card-en-433/",
+     "note": "Worked out. Many real prepaid cards also take a monthly fee, so a card bought in June may hold less; harmless here, since the stem states the $40."
+    }
+   ]
+  },
+  "415dc00299": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: this is an overdraft",
+     "result": "ok",
+     "source": "https://www.natwestgroup.com/heritage/history-100/objects-by-theme/serving-our-customers/overdraft-authorisation-1728.html",
+     "note": "The bank itself calls Hog's cash credit an early form of the modern overdraft; Grokipedia's 'Overdraft' names Hog as the first to have one."
+    },
+    {
+     "claim": "William Hog, Edinburgh merchant, 1728, Royal Bank of Scotland; his bills came before his customers paid; the bank earned interest; a limit",
+     "result": "ok",
+     "source": "https://www.natwestgroup.com/heritage/history-100/objects-by-theme/serving-our-customers/overdraft-authorisation-1728.html",
+     "note": "May 1728. The limit: https://grokipedia.com/page/Overdraft"
+    },
+    {
+     "claim": "Many American banks pay a debit card purchase when the account is short, often for a fee",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-an-overdraft-en-1037/",
+     "note": "Still so in 2026, for customers who have agreed to it. Congress in 2025 voided the 2024 rule that would have capped the fee."
+    },
+    {
+     "claim": "Wrong choices: a bounced check is one the bank does not pay; a late fee is a charge; a direct deposit puts money in",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-an-overdraft-en-1037/",
+     "note": ""
+    },
+    {
+     "claim": "CONTEXT: 2014, most debit card overdraft fees on purchases of $24 or less; typical fee $34",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/",
+     "note": "July 31, 2014; $34 is the median. The study covered 'a set of large banks', so 'at big banks' would be more exact."
+    },
+    {
+     "claim": "CONTEXT: most customers paid back within three days",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/",
+     "note": "'More than half of consumers pay back negative balances within three days.'"
+    },
+    {
+     "claim": "CONTEXT: the fee is often the same for a small purchase as for a large one",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/about-us/blog/whats-your-status-when-it-comes-to-overdraft-coverage/",
+     "note": ""
+    }
+   ]
+  },
+  "6ca059e3cb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: with $100 held of $120, a $60 purchase is refused",
+     "result": "ok",
+     "source": "https://ndbf.nebraska.gov/node/919",
+     "note": "The state's own example: $200 in checking, $100 hold, balance still $200, available $100. Worked out: $120 - $100 = $20, less than $60."
+    },
+    {
+     "claim": "A pump does not know the final sum, so the station has the bank hold a set amount; the bank lets it go later",
+     "result": "ok",
+     "source": "https://www.convenience.org/stay-current/conveniencecorner/who-is-responsible-for-debit-card-holds",
+     "note": ""
+    },
+    {
+     "claim": "A hold of $100 and a wait of two days are true to life",
+     "result": "ok",
+     "source": "https://www.convenience.org/stay-current/conveniencecorner/who-is-responsible-for-debit-card-holds",
+     "note": "Holds may be up to $175 (raised from $125 in April 2022); 48 to 72 hours when no PIN was used."
+    },
+    {
+     "claim": "The balance on the screen stays the same while the hold lasts",
+     "result": "ok",
+     "source": "https://ndbf.nebraska.gov/node/919",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'a card must rest until a bill is paid' is wrong",
+     "result": "ok",
+     "source": "https://ndbf.nebraska.gov/node/919",
+     "note": "A hold keeps back a sum, not the card."
+    },
+    {
+     "claim": "Wrong choices 'he has $100 left' and 'nothing has left his account' are wrong",
+     "result": "ok",
+     "source": "https://ndbf.nebraska.gov/node/919",
+     "note": "What can be spent is the available sum."
+    },
+    {
+     "claim": "CONTEXT: hotels and car rental desks ask for holds too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Authorization_hold",
+     "note": ""
+    },
+    {
+     "claim": "CONTEXT: paying inside with the PIN usually clears the hold in minutes",
+     "result": "ok",
+     "source": "https://www.convenience.org/stay-current/conveniencecorner/who-is-responsible-for-debit-card-holds",
+     "note": "PIN holds 'should be released within minutes'. It is the PIN that does it, at the pump too where there is a pad; paying inside is the way where there is none."
+    }
+   ]
+  },
+  "9b61b2db12": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "STEM: the gang 'charged more than a million stolen cards'",
+     "result": "error",
+     "source": "https://www.ftc.gov/sites/default/files/documents/cases/2010/06/100628adelecmpt.pdf",
+     "note": "The cards were not stolen; the card NUMBERS were used without leave, while the owners kept their cards. The FTC: 'over a million consumers' debit and credit card numbers' (search extract). It also matters to the scene: Rita still has her card. Fix: 'a gang used the numbers of more than a million people's cards and took over $9 million'."
+    },
+    {
+     "claim": "About four years, until 2010; over $9 million; more than a million cards",
+     "result": "ok",
+     "source": "https://www.computerworld.com/?p=1443313",
+     "note": "1.35 million cards, $9.5 million, 'about four years'; the FTC sued in March 2010 and announced it June 28, 2010 with 'more than a million' and 'more than $10 million'."
+    },
+    {
+     "claim": "Less than $10 from most cards, and only once",
+     "result": "ok",
+     "source": "https://www.computerworld.com/?p=1443313",
+     "note": "'Typically between $0.25 and $9', 'just one charge per card number'. The stem's 'and only once' covers 'most cards', which is right."
+    },
+    {
+     "claim": "False companies, each almost the name of a real one",
+     "result": "ok",
+     "source": "https://www.computerworld.com/?p=1443313",
+     "note": "Registered with nearly identical names (Adele Services for Adele Organization). No source says every one of them was so; 'with names almost those of real ones' would be safer than 'each'."
+    },
+    {
+     "claim": "About 94 of every 100 charges brought no complaint",
+     "result": "ok",
+     "source": "https://www.computerworld.com/?p=1443313",
+     "note": "Worked out: 78,724 noticed of 1.35 million = 5.8 percent, so 94.2 percent were not."
+    },
+    {
+     "claim": "A customer who tells his bank of a charge that is not his can get the money back",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+     "note": "Within 60 days of the statement."
+    },
+    {
+     "claim": "A statement shows every payment, its sum and who was paid",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.9",
+     "note": ""
+    },
+    {
+     "claim": "KEY: her own notes would best show it; the balance and last month's statement cannot",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.9",
+     "note": "Follows from what a statement holds. The statement of the month before could not show a first purchase, and the balance has the $7 counted already."
+    },
+    {
+     "claim": "CONTEXT: 'The name would lead her to a real company'",
+     "result": "uncertain",
+     "source": "https://www.computerworld.com/?p=1443313",
+     "note": "True of the gang's charges, but Rita's $7 is not said to be one of them, and that gang was stopped in 2010. A look at the name can also help an honest buyer to remember. Fix: 'The name could lead her to a real company that never charged her'."
+    }
+   ]
+  },
+  "31d4646905": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: those who escaped the fee 'must' have 'had the money'",
+     "result": "uncertain",
+     "source": "https://researchonline.lse.ac.uk/id/eprint/126884",
+     "note": "The study says that the fees could have been avoided with cheaper money 'available in savings and credit card accounts', and the context says so too ('or could borrow more cheaply'). So some may have borrowed the sum, and did not have it. It is still the best of the four. Fix: 'They could find the money, and had not known they were short' (and the same words in the other choices), or stem: '... out of his savings'."
+    },
+    {
+     "claim": "KEY: they had not known they were short",
+     "result": "ok",
+     "source": "https://www.fca.org.uk/publications/occasional-papers/occasional-paper-no-36-sending-out-sms-impact-automatically-enrolling-consumers-overdraft-alerts",
+     "note": "Charges 'could have been avoided if consumers had been aware of their balance'; the study's account is inattention, which takes in those who had forgotten. 'What was most likely true' would be safer than 'What must have been true'."
+    },
+    {
+     "claim": "Wrong choices 'had no money' (two) and 'had known' are wrong",
+     "result": "ok",
+     "source": "https://www.fca.org.uk/publications/occasional-papers/occasional-paper-no-36-sending-out-sms-impact-automatically-enrolling-consumers-overdraft-alerts",
+     "note": "The fee was escaped only by putting money in, and the one new thing was the text."
+    },
+    {
+     "claim": "The text came in the morning, with a set hour to pay money in",
+     "result": "ok",
+     "source": "https://www.ulsterbank.co.uk/support-centre/general-banking-information/general/what-is-an-act-now-alert.html",
+     "note": "Search extract: sent by 10 a.m.; other banks give until 2 p.m. or 2:30 p.m. (smile.co.uk, bankofscotland.co.uk). The retry in the afternoon: https://www.fca.org.uk/news/press-releases/commitment-high-street-banks-retry-system"
+    },
+    {
+     "claim": "The text was free",
+     "result": "ok",
+     "source": "https://www.lloydsbank.com/banking-with-us/free-text-alerts.html",
+     "note": "Shown for Lloyds (search extract); not checked bank by bank."
+    },
+    {
+     "claim": "After several years no more than eight in a hundred had asked for it",
+     "result": "ok",
+     "source": "https://www.fca.org.uk/publications/occasional-papers/occasional-paper-no-36-sending-out-sms-impact-automatically-enrolling-consumers-overdraft-alerts",
+     "note": "'Only 3-8%'."
+    },
+    {
+     "claim": "Some big banks sent it to customers who had not asked, and they paid about a fifth less than other customers of the same banks",
+     "result": "ok",
+     "source": "https://researchonline.lse.ac.uk/id/eprint/126884",
+     "note": "17 to 19 percent in the printed paper; 21 to 24 percent in the FCA's of 2018 for unpaid payments. Field experiments at major British banks."
+    },
+    {
+     "claim": "CONTEXT: over half of such fees could have been avoided with savings or cheaper borrowing",
+     "result": "ok",
+     "source": "https://researchonline.lse.ac.uk/id/eprint/126884",
+     "note": "'Over half of overdrafts could have been avoided by using lower-cost liquidity available in savings and credit card accounts.'"
+    },
+    {
+     "claim": "CONTEXT: many American banks will text when an account runs low, if asked",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/about-us/blog/whats-your-status-when-it-comes-to-overdraft-coverage/",
+     "note": ""
+    }
+   ]
+  },
+  "cd8097e3db": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Told within two business days of learning of the loss: at most $50",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.6",
+     "note": "12 CFR 1005.6(b)(1)."
+    },
+    {
+     "claim": "Later: up to $500; after some months there may be no limit",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.6",
+     "note": "(b)(2) and (b)(3): 60 days after the statement is sent. The FTC's table: 'all the money taken'. "
+    },
+    {
+     "claim": "The bank bears the rest",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.6",
+     "note": "Follows from the limit on the owner's share."
+    },
+    {
+     "claim": "KEY: with $50 for all, Kai would have less to lose by waiting",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.6",
+     "note": "Today waiting raises his limit from $50 to $500 or more; then it would not."
+    },
+    {
+     "claim": "Wrong choice: the bank would have less to lose",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.6",
+     "note": "It would bear more."
+    },
+    {
+     "claim": "Wrong choice: a thief would have less to gain",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.6",
+     "note": "The rule limits the owner's loss, not what is taken."
+    },
+    {
+     "claim": "Wrong choice: more to lose by calling at once",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.6",
+     "note": "$50 in both cases."
+    },
+    {
+     "claim": "CONTEXT: if he calls before anyone has used the card he loses nothing",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards",
+     "note": "$0."
+    }
+   ]
+  },
+  "587fc38bb0": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "CONTEXT: 'A survey in 2008 found that three of every four banks had signed customers up without asking'",
+     "result": "error",
+     "source": "https://www.fdic.gov/bank/analytical/overdraft/fdic138_report_final_v508.pdf",
+     "note": "The 75.1 percent is of banks that RAN an automated overdraft program, and only 40.5 percent of the banks surveyed did, so it cannot be three of every four banks. (FDIC, November 2008; figures read in search extracts of the report. The Federal Register, 74 FR 59033, note 24, ties the 75.1 percent to 'their automated overdraft program', with 11.1 percent asking first.) Fix: 'A survey in 2008 found that of the banks which paid in this way by machine, three of every four had signed customers up without asking'."
+    },
+    {
+     "claim": "STEM: the bank asked him 'something that American banks have had to ask since 2010'",
+     "result": "uncertain",
+     "source": "https://www.govinfo.gov/content/pkg/FR-2009-11-17/html/E9-27474.htm",
+     "note": "The rule binds only a bank that means to charge the fee. A bank that simply refuses such payments need not ask (section 205.17(b)(4) as adopted), and some large banks (Capital One, Citibank, Ally) now charge no overdraft fee at all. The date is right: in force July 1, 2010. Fix: 'something that an American bank has had to ask since 2010 before it may charge such a fee'. The grade_note ('every American bank asks') is wrong for the same reason."
+    },
+    {
+     "claim": "The rule still stands",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.17",
+     "note": "What Congress voided in 2025 was the 2024 cap on the fee, not this rule."
+    },
+    {
+     "claim": "KEY: refused, nothing paid or lent, still $6",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-unveils-prototypes-know-you-owe-overdraft-disclosure-designed-make-costs-and-risks-easier-understand/",
+     "note": "'Declined with no charge.'"
+    },
+    {
+     "claim": "Wrong choice: a refused card brings a fee",
+     "result": "ok",
+     "source": "https://www.federalregister.gov/documents/2025/01/14/2024-31385/fees-for-instantaneously-declined-transactions-withdrawal-of-proposed-rule",
+     "note": "Banks almost never charge for a card refused in the store; a few prepaid cards and cash machines do. No rule forbids it (the proposed ban was withdrawn in January 2025), so 'His bank has the usual rules' is needed and must stay."
+    },
+    {
+     "claim": "Wrong choices: the bank took what there was; he owes for the burger",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/about-us/blog/whats-your-status-when-it-comes-to-overdraft-coverage/",
+     "note": "A card without the cover is refused whole; no sale was made."
+    },
+    {
+     "claim": "CONTEXT: most told the customer only after the purchase",
+     "result": "ok",
+     "source": "https://www.fdic.gov/bank/analytical/overdraft/fdic138_report_final_v508.pdf",
+     "note": "88.8 percent for debit card purchases (search extract), again of banks whose programs covered cards; so also https://consumerfed.org/news/press-releases/statement-of-jean-ann-fox-cfa-director-of-financial-services-on-fdic-study-of-bank-overdraft-programs/"
+    },
+    {
+     "claim": "CONTEXT: the 'no' covers the card in a store and at a cash machine, not checks or repeating bills",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.17",
+     "note": "One-time card purchases and ATM withdrawals only."
+    }
+   ]
+  },
+  "3af3957c0e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The example is Judge Alsup's, in the 2010 ruling: $100, ten small things for $99, one for $100",
+     "result": "ok",
+     "source": "https://getoutofdebt.org/21350/case-concludes-bank-intentionally-cleared-checks-and-debit-cards-to-generate-largest-overdraft-revenue",
+     "note": "An article of August 20, 2010 quotes it from his order after trial. The appeals court used it again in 2012 (https://case-law.vlex.com/vid/gutierrez-v-wells-fargo-894759662)."
+    },
+    {
+     "claim": "KEY: ten fees with the largest first, one with the smallest first",
+     "result": "ok",
+     "source": "https://getoutofdebt.org/21350/case-concludes-bank-intentionally-cleared-checks-and-debit-cards-to-generate-largest-overdraft-revenue",
+     "note": "Worked out in Python: 10 and 1."
+    },
+    {
+     "claim": "Until (April) 2001 the smallest were taken first, then the largest",
+     "result": "ok",
+     "source": "https://getoutofdebt.org/21350/case-concludes-bank-intentionally-cleared-checks-and-debit-cards-to-generate-largest-overdraft-revenue",
+     "note": "California accounts."
+    },
+    {
+     "claim": "Wrong choices: eleven, one, none",
+     "result": "ok",
+     "source": "https://getoutofdebt.org/21350/case-concludes-bank-intentionally-cleared-checks-and-debit-cards-to-generate-largest-overdraft-revenue",
+     "note": "The $100 payment is covered in full; each of the ten small ones then finds nothing."
+    },
+    {
+     "claim": "CONTEXT: Veronica Gutierrez paid four fees of $22",
+     "result": "ok",
+     "source": "https://abcnews.com/Business/overdrafts-banks-evil-stepmother/story?id=18738962",
+     "note": "$88 in place of $22."
+    },
+    {
+     "claim": "CONTEXT: 'the old order would have cost her one'",
+     "result": "ok",
+     "source": "https://case-law.vlex.com/vid/gutierrez-v-wells-fargo-894759662",
+     "note": "The sources compare with the order in which she bought (one fee). It holds for smallest first too: she was $49 short at most and her largest payment was $80, so only that last one would have come up short. My deduction; no page opened says it in words."
+    },
+    {
+     "claim": "CONTEXT: the bank changed the order to collect more fees; about $203 million to customers in California",
+     "result": "ok",
+     "source": "https://www.mprnews.org/story/2010/08/12/wells-fargo",
+     "note": "'Dominant, indeed sole, motive was to maximize the number of overdrafts'; restitution 'close to $203 million'. Reversed in part in 2012, ordered again in 2013, final in 2016: https://www.lieffcabraser.com/consumer/Wells-Fargo"
+    }
+   ]
+  },
+  "898171f873": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Jon Tapper of Boston, two Sharper Image cards, $50 together, not used",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/id/wbna23454533",
+     "note": "A public relations executive; the cards were business gifts."
+    },
+    {
+     "claim": "Bankruptcy in February 2008; the company stopped taking gift cards",
+     "result": "ok",
+     "source": "https://publish.illinois.edu/illinoisblj/?p=90684335",
+     "note": "Filed February 19, 2008."
+    },
+    {
+     "claim": "Its stores were open",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/id/wbna23454533",
+     "note": "184 stores, 90 of them to close after their goods were sold off; on March 7 the stores took cards again."
+    },
+    {
+     "claim": "To get the $50 he would have to ask the court and wait with others who were owed",
+     "result": "ok",
+     "source": "https://www.bostonfed.org/commdev/c&b/2009/winter/Frederick_gift_cards_and_bankruptcy.pdf",
+     "note": "Search extract: holders were told to file claims like other creditors; https://www.nbcnews.com/id/wbna23454533 calls them unsecured creditors, 'low in the pecking order'."
+    },
+    {
+     "claim": "KEY: the money was in truth lent to the company",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/id/wbna23454533",
+     "note": "The law treats gift cards 'as a loan to the company, not as cash'."
+    },
+    {
+     "claim": "Wrong choices: a bank account in his name, a share, goods kept for him",
+     "result": "ok",
+     "source": "https://publish.illinois.edu/illinoisblj/?p=90684335",
+     "note": "Holders are creditors: neither depositors nor owners, and no goods are set apart."
+    },
+    {
+     "claim": "CONTEXT: Tapper's words",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/id/wbna23454533",
+     "note": "'If I knew this was going to happen, I would have used them right away.' Word for word."
+    },
+    {
+     "claim": "CONTEXT: in March, only for those who spent twice the card's worth",
+     "result": "ok",
+     "source": "https://publish.illinois.edu/illinoisblj/?p=90684335",
+     "note": "March 7, 2008; at least twice."
+    },
+    {
+     "claim": "CONTEXT: the law lets a company take a fee each month after a year without use",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1005.20",
+     "note": "Once a month at most, and it must be stated on the card. Some states forbid it."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Pages that would not open and were read only as search extracts: the Massachusetts ruling of 1972, the Worcester Business Journal, the FDIC study of 2008, the FTC complaint, the Boston Fed paper on gift cards, the British banks' alert pages. No Grokipedia page was found for the NOW account or the prepaid card; Overdraft, Savings account and Authorization hold were read there. Both faults in question 8 and the one in question 5 are small changes of wording; no key is false."
+}

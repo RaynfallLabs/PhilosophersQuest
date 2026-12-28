@@ -1,0 +1,95 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "f450e0c511": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(101>70)"
+   ],
+   "flag": []
+  },
+  "a17c15b0b2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(111>70)"
+   ],
+   "flag": []
+  },
+  "91639cb4e8": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(107>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): wrot"
+   ]
+  },
+  "c5b8eef02b": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(100>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): pay"
+   ]
+  },
+  "9e090553a1": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(113>70)"
+   ],
+   "flag": []
+  },
+  "3b089eddec": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(110>70)"
+   ],
+   "flag": []
+  },
+  "391eee9ab3": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(99>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): paid"
+   ]
+  },
+  "44a3938679": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(108>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): sign"
+   ]
+  },
+  "d04b61b4e6": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(102>70)"
+   ],
+   "flag": []
+  },
+  "bce0e2424f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(106>70)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
