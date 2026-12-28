@@ -47,7 +47,7 @@ cosy cozy|manoeuvre maneuver|pyjama pajama|kerb curb|cheque check|tonne metric t
 jewelled jeweled|panelled paneled|panelling paneling|chiselled chiseled|channelled channeled|unravelled unraveled|dishevelled disheveled|totalled totaled|dialled dialed
 tranquillity tranquility|enrol enroll|instalment installment|aeon eon|palaeontologist paleontologist|palaeontology paleontology|oesophagus esophagus|faeces feces
 leukaemia leukemia|mediaeval medieval|yoghurt yogurt|pretence pretense|snowplough snowplow|parlour parlor|glycaemic glycemic|haemorrhage hemorrhage
-liquorice licorice|saviour savior|armoury armory|marvellous marvelous|councillor councilor|revelling reveling|revelled reveled|shovelled shoveled|petalled petaled|sandalled sandaled
+mollusc mollusk|molluscs mollusks|liquorice licorice|saviour savior|armoury armory|marvellous marvelous|councillor councilor|revelling reveling|revelled reveled|shovelled shoveled|petalled petaled|sandalled sandaled
 duelling dueling|duelled dueled|unravelling unraveling|rivalling rivaling|marvelling marveling|barrelled barreled|relabelling relabeling|shrivelling shriveling|labeller labeler
 chiselling chiseling|goitre goiter|mitre miter|hypoglycaemia hypoglycemia|palaeolithic paleolithic|haemocyanin hemocyanin|phytohaemagglutinin phytohemagglutinin
 speciality specialty|specialities specialties|amongst among|hydrolyse hydrolyze|hydrolysed hydrolyzed|analogue analog|draughty drafty|unfavourable unfavorable"""
