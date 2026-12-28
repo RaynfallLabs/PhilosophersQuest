@@ -1,0 +1,386 @@
+{
+ "unit": "prices-are-messengers",
+ "questions": {
+  "6e4da62209": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the high price gives a man who can wait a reason to sell now and build later",
+     "result": "ok",
+     "source": "https://fastmarkets.com/insights/katrina-caused-historic-damage",
+     "note": "Worked out: 40 sheets at $20 bring $800, and prices after storms do fall back. Panels rose from $361 to $524 in five weeks after Katrina and were at $361 again by Thanksgiving 2005 (search report of the page)."
+    },
+    {
+     "claim": "Wrong: build now; go on as before; keep the plywood because he paid more",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2007/Mungergouging.html",
+     "note": "Each is false in the stem: a sheet nailed up is $20 not taken; the yard's offer is open to anyone; what he paid two years ago is gone whether he sells or not."
+    },
+    {
+     "claim": "A storm in one region raises the price of plywood in the whole country within weeks",
+     "result": "ok",
+     "source": "https://www.lesprom.com/en/news/Connecticut_plywood_prices_surge_since_Katrina_20209/",
+     "note": "National mill price of Western plywood: $372 to $470 for 1,000 square feet in about two weeks; a like board in Connecticut, $12 to $15."
+    },
+    {
+     "claim": "Context: after Hurricane Katrina in 2005 a sheet in Los Angeles went from about $15 to about $23",
+     "result": "ok",
+     "source": "https://labusinessjournal.com/news/prices-for-key-raw-materials-soar/",
+     "note": "$23.15 at Far West Plywood in Northridge, about $15 before. The article lays the jump to Katrina AND Rita (Rita struck in late September, a week before the article). True as written; better: 'After Hurricanes Katrina and Rita in 2005'."
+    },
+    {
+     "claim": "Context: the price tells a mill in Oregon 'to run its saws on Saturday'",
+     "result": "ok",
+     "source": "https://labusinessjournal.com/news/prices-for-key-raw-materials-soar/",
+     "note": "Told as how a price works, not as an event; the article says that the industry can raise output quickly. A plywood mill mostly peels logs on lathes: 'to run on Saturday too' would be safer than 'its saws'."
+    }
+   ]
+  },
+  "be81cea505": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: at eight dollars each customer takes fewer bags, so the same 200 bags reach more homes",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2007/Mungergouging.html",
+     "note": "Munger's account of what a high price does: those who can easily do without leave the goods for others. Sum: 200 bags at four or more each reach about 50 homes at most from such buyers; fewer bags each reach more."
+    },
+    {
+     "claim": "Wrong: last year's, more could pay two dollars",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2007/Mungergouging.html",
+     "note": "Everyone in the line has money with him, and last year the bags ran out."
+    },
+    {
+     "claim": "Wrong: neither, 200 bags were sold both times",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2007/Mungergouging.html",
+     "note": "True of bags, false of homes, which is what is asked."
+    },
+    {
+     "claim": "Wrong: last year's, the price kept nobody away",
+     "result": "ok",
+     "source": "https://abcnews.com/2020/Stossel/story?id=1954352",
+     "note": "The first in line bought more than they needed and those at the back got none; Stossel's article makes the same point about low prices."
+    },
+    {
+     "claim": "Context: people give money and ice after a storm",
+     "result": "ok",
+     "source": "https://ncseagrant.ncsu.edu/ncseagrant_docs/cw/cw_2016summer_Fran.pdf",
+     "note": "A Raleigh grocery gave out ice after Hurricane Fran (search report of the page). The town and Mrs. Keane are made up."
+    }
+   ]
+  },
+  "94145ec149": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "September 1996: 'a state law ... let a seller ask hardly more than the price before the storm'",
+     "result": "error",
+     "source": "https://www.ncleg.net/enactedlegislation/sessionlaws/html/2003-2004/sl2003-412.html",
+     "note": "North Carolina had no price-gouging law in 1996. Session Law 2003-412, approved August 14, 2003, 'is amended by adding new sections' made G.S. 75-36 and 75-36.1; the legislature's own digest says 'Enacts new GS 75-36' (https://www.ncleg.gov/Sessions/2003/BillDigests/Senate/05000999/BDS0963.pdf). The John Locke Foundation (https://johnlocke.org/?p=100921) and the list of state laws at https://www.knowledgeproblem.com/p/list-of-price-gouging-laws both date the first law to 2003. Munger prints the 2003 text under the heading 'in 1996', and the writer took it from him. What was true in 1996: Reason (December 1996, https://reason.com/1996/12/01/gouge-away/) says that the state government held prices down 'by fiat' and some local governments 'by ordinance'; the governor set officers to look into gouging; the attorney general threatened those who charged too much (a search report says under the general law on unfair trade; not opened). FIX: 'But the state, so that no one would get rich on trouble, would not let a seller ask much more than before the storm, when a bag had cost $1.75.' Then: 'Suppose that the four had known this rule from the start and meant to keep it.'"
+    },
+    {
+     "claim": "Context: 'the law was written with that in mind'",
+     "result": "error",
+     "source": "https://www.ncleg.net/enactedlegislation/sessionlaws/html/2003-2004/sl2003-412.html",
+     "note": "Same error. FIX: 'and the rule was made with that in mind. North Carolina wrote it into a law in 2003.'"
+    },
+    {
+     "claim": "The men, the ice and the arrest: four from Goldsboro, an hour away; two trucks; 500 bags each at $1.70; trees cut; more than $8; arrested; the line clapped",
+     "result": "uncertain",
+     "source": "https://www.econlib.org/library/Columns/y2007/Mungergouging.html",
+     "note": "Every figure agrees with Munger, and an old price of $1.75 is his too. But he is the only root source: he says that his three sources each only 'knew someone who saw events', and that he found no sure word on the price. Reason's report of December 1996 mentions no ice arrests, and no newspaper report was found. FIX: credit him in the stem, as the unit's scope does: 'Michael Munger, an economist, tells of four young men in Goldsboro, North Carolina, who saw ...'"
+    },
+    {
+     "claim": "Key: no ice at all, the trip would not have paid",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2007/Mungergouging.html",
+     "note": "Sum checked: 5 cents on 500 bags is $25 a truck; even at 5 percent over $1.75 it is about $69 a truck, before the rent, fuel and work. The key stands with the fixed stem."
+    },
+    {
+     "claim": "Wrong: same ice; less ice with one truck; more ice",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2007/Mungergouging.html",
+     "note": "The same sum rules out each: at $1.75 neither one truck nor two pays."
+    },
+    {
+     "claim": "Food and medicine were spoiling; Raleigh had no power",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2007/Mungergouging.html",
+     "note": "Insulin, baby formula and food, in heat above 92 degrees; more than a million without power."
+    },
+    {
+     "claim": "Context: police took the ice away as evidence",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2007/Mungergouging.html",
+     "note": "The truck went to the police lot as evidence, and the ice was not given out. Munger says 'apparently'."
+    },
+    {
+     "claim": "Context: one grocery store in Raleigh gave ice away",
+     "result": "ok",
+     "source": "https://ncseagrant.ncsu.edu/ncseagrant_docs/cw/cw_2016summer_Fran.pdf",
+     "note": "The Cameron Village Harris Teeter, after Fran (a caption, seen in the search report; the PDF did not open as text)."
+    }
+   ]
+  },
+  "15d3850ed0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Shepperson: Kentucky, the news, 19 generators, a rented truck, 600 miles, twice what he paid, people eager to buy, jailed four days",
+     "result": "ok",
+     "source": "https://abcnews.com/2020/Stossel/story?id=1954352",
+     "note": "All in the ABC article of 2006, and told again by Stossel in 2018 (https://foxnews.com/opinion/john-stossel-the-hard-truth-about-price-gouging-and-disasters.amp). One root source (Stossel, who reported on the man himself); no court record or local report was found."
+    },
+    {
+     "claim": "A Mississippi law forbade such a price after a storm",
+     "result": "ok",
+     "source": "https://billstatus.ls.state.ms.us/documents/2006/html/SB/2800-2899/SB2828IN.htm",
+     "note": "Code section 75-24-25, on the books since 1986: in an emergency prices 'shall not exceed the prices ordinarily charged', with the seller's added costs allowed. Twice the cost was over it."
+    },
+    {
+     "claim": "Key: a price no higher than usual, with people still in the dark and able to pay, says that others have brought plenty",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2007/Mungergouging.html",
+     "note": "Follows from supply and demand: the price falls back when sellers bring more."
+    },
+    {
+     "claim": "Wrong: never worth more than it cost; less harm; did not know its worth",
+     "result": "ok",
+     "source": "https://abcnews.com/2020/Stossel/story?id=1954352",
+     "note": "People were in fact eager at double the price; the stem says 'still no power'."
+    },
+    {
+     "claim": "Context: nobody got the generators, and the police still had them the next year",
+     "result": "ok",
+     "source": "https://abcnews.com/2020/Stossel/story?id=1954352",
+     "note": "'His generators are still in police custody' (2006). Stossel's later guess that officers used them is only a guess and is rightly left out."
+    }
+   ]
+  },
+  "b2ba4d3e53": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: many merchants acted on the same old news and sent too much",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/12764/pg12764.html",
+     "note": "White: Eastern shippers sent 'many consignments of the same scarcity', and high prices were 'utterly destroyed by an oversupply'. Tobacco 'once worth two dollars a pound, was tossed into the street' (https://en.wikisource.org/wiki/Days_of_%2749/Appendix). A study of the trade puts the stock of chewing tobacco in 1850 at enough for sixty-five years (search report of https://www.cambridge.org/core/services/aop-cambridge-core/content/view/67D45756BC94820586CC53E80D60D7EE/S0007680500014446a.pdf/trade-with-california-in-the-fifties.pdf)."
+    },
+    {
+     "claim": "Boxes of tobacco laid in the mud because planks cost more; good Virginia tobacco",
+     "result": "ok",
+     "source": "https://preview-prod.w.sfchronicle.com/chronicle_vault/article/The-year-San-Francisco-s-mud-was-so-bad-it-15335769.php",
+     "note": "Bancroft: a sidewalk of 'boxes of 1st class Virginia tobacco'. White: goods in glut were 'actually cheaper' to use than planks, and he names tobacco among them."
+    },
+    {
+     "claim": "News took six or seven weeks to New York; the voyage about half a year",
+     "result": "ok",
+     "source": "https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S1405-22532010000200002",
+     "note": "Six or seven weeks by Panama; about 185 days from New York in 1849."
+    },
+    {
+     "claim": "'They smoked as much as before'",
+     "result": "uncertain",
+     "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/67D45756BC94820586CC53E80D60D7EE/S0007680500014446a.pdf/trade-with-california-in-the-fifties.pdf",
+     "note": "No source found for this; it was put in to rule out a choice. The study above calls the surplus CHEWING tobacco, so 'smoked' may be the wrong word for what lay in those boxes. FIX: drop the clause. 'It was good Virginia tobacco, and the town had more people in it than ever' does the work, and both halves are sourced."
+    },
+    {
+     "claim": "Wrong: cost little to grow; planks needed more; miners grew their own",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/12764/pg12764.html",
+     "note": "The price fell, while the cost in Virginia and the use of planks did not explain a fall; goods came by sea. No source tells of miners growing tobacco."
+    },
+    {
+     "claim": "Context: the news was the better part of a year old when the ships came; one house worth far less than the tobacco under it",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Days_of_%2749/Appendix",
+     "note": "About 7.5 months, or 9 with the loading. Bancroft: 'worth more than a dozen such houses'; the context says 'was said to be'."
+    }
+   ]
+  },
+  "60b836b015": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: shipments from day to day jumped about more",
+     "result": "ok",
+     "source": "https://www.richmondfed.org/publications/research/econ_focus/2018/q2/economic_history",
+     "note": "The variance of daily exports rose by 114 percent (Steinwender's study); the LSE summary says exports 'became more volatile and, on average, larger' (https://blogs.lse.ac.uk/businessreview/?p=19240)."
+    },
+    {
+     "claim": "Wrong: steadier; hardly changed; shrank",
+     "result": "ok",
+     "source": "https://www.richmondfed.org/publications/research/econ_focus/2018/q2/economic_history",
+     "note": "All three are against the figures: average daily exports rose by 37 percent."
+    },
+    {
+     "claim": "The gap in price shrank by more than a third",
+     "result": "ok",
+     "source": "https://www.richmondfed.org/publications/research/econ_focus/2018/q2/economic_history",
+     "note": "2.56 to 1.65 pence a pound, a fall of 35.5 percent (checked)."
+    },
+    {
+     "claim": "Until 1866 news crossed by ship in a week or more; the cable was finished that summer; then a day",
+     "result": "ok",
+     "source": "https://www.richmondfed.org/publications/research/econ_focus/2018/q2/economic_history",
+     "note": "July 27, 1866. The cable of 1858 worked for only about three weeks, so 'until 1866' holds at this grade."
+    },
+    {
+     "claim": "On some days cotton brought far more in Liverpool, on others hardly more",
+     "result": "ok",
+     "source": "https://blogs.lse.ac.uk/businessreview/?p=19240",
+     "note": "The gap swung widely before the cable."
+    },
+    {
+     "claim": "Context: more sent when Liverpool was short; more cotton in all",
+     "result": "ok",
+     "source": "https://blogs.lse.ac.uk/businessreview/?p=19240",
+     "note": "Agrees with the study's account."
+    }
+   ]
+  },
+  "64823fc4bc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the price to families fell a little (about 4 percent)",
+     "result": "ok",
+     "source": "https://nextbillion.net/news/economics-focus-to-do-with-the-price-of-fish/",
+     "note": "'Consumer prices fell by 4% on average'; the same in CORE (https://books.core-econ.org/the-economy/microeconomics/08-supply-demand-11-information-about-prices.html)."
+    },
+    {
+     "claim": "Wrong: rose (two reasons); stayed the same",
+     "result": "ok",
+     "source": "https://nextbillion.net/news/economics-focus-to-do-with-the-price-of-fish/",
+     "note": "Against the 4 percent fall."
+    },
+    {
+     "claim": "January 14, 1997: eleven boats threw their fish away; 27 buyers less than ten miles off",
+     "result": "ok",
+     "source": "https://nextbillion.net/news/economics-focus-to-do-with-the-price-of-fish/",
+     "note": "Badagara; 27 buyers within 15 km (9.3 miles). CORE: 'eleven boatloads'. Jensen's paper itself did not open as text."
+    },
+    {
+     "claim": "Phones worked at sea over the next few years; waste nearly ended; about 8 percent more money",
+     "result": "ok",
+     "source": "https://books.core-econ.org/the-economy/microeconomics/08-supply-demand-11-information-about-prices.html",
+     "note": "Phones from 1997; coverage 20 to 25 km out; 'No boats jettisoned their catches'; profits up 8 percent."
+    },
+    {
+     "claim": "Context: 5 to 8 percent of the catch wasted before; nearly one price at every beach",
+     "result": "ok",
+     "source": "https://nextbillion.net/news/economics-focus-to-do-with-the-price-of-fish/",
+     "note": "The paper's abstract speaks of 'near-perfect adherence to the Law of One Price'. Later researchers did not find the same elsewhere in Kerala; 'Robert Jensen ... found' covers this."
+    }
+   ]
+  },
+  "d0dea9b7a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Rotunden, Denmark, March 2020: 40 kroner for one, 1,000 each for more; about $6 and $143",
+     "result": "ok",
+     "source": "https://www.foxnews.com/lifestyle/danish-market-prices-hand-sanitizer-coronavirus-hoarding",
+     "note": "$5.75 and $143; the shop is in Hellerup."
+    },
+    {
+     "claim": "The sign gave scarcity as the reason",
+     "result": "ok",
+     "source": "https://www.foxnews.com/lifestyle/danish-market-prices-hand-sanitizer-coronavirus-hoarding",
+     "note": "It calls hand sanitizer a scarce commodity; the same prices in https://en.protothema.gr/2020/03/24/supermarket-charges-1-sanitiser-bottle-e5-50-2-bottles-e134-00-each-to-stop-hoarding."
+    },
+    {
+     "claim": "The man who ran it",
+     "result": "ok",
+     "source": "https://www.foxnews.com/lifestyle/danish-market-prices-hand-sanitizer-coronavirus-hoarding",
+     "note": "Rasmus Vejbaek-Zerr, named as owner; the stem does not name him."
+    },
+    {
+     "claim": "Key: the price made people leave bottles for others",
+     "result": "ok",
+     "source": "https://en.protothema.gr/2020/03/24/supermarket-charges-1-sanitiser-bottle-e5-50-2-bottles-e134-00-each-to-stop-hoarding",
+     "note": "The customer who posted the picture wrote 'Hoarding stopped!' That nobody paid the 1,000 is said as 'Suppose', which is right: no count was found."
+    },
+    {
+     "claim": "Wrong: enough money; works only when paid; could have sold more",
+     "result": "ok",
+     "source": "https://www.foxnews.com/lifestyle/danish-market-prices-hand-sanitizer-coronavirus-hoarding",
+     "note": "The sign's own reason was scarcity, not income; selling more to each was what it was meant to stop."
+    }
+   ]
+  },
+  "b2a9cb9548": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Helium cools hospital scanners and no other gas can do it; lost for good from a balloon",
+     "result": "ok",
+     "source": "https://phys.org/news/2010-08-world-helium-nobel-prize-winner.html",
+     "note": "'There is no substitute because no other substance has a lower boiling point'; helium let go 'is lost forever'."
+    },
+    {
+     "claim": "1996 law: sell the store by 2015 at a price worked out to pay the debt, not at the market's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/National_Helium_Reserve",
+     "note": "A formula 'not tied to prevailing market conditions', to repay a debt of about $1.4 billion; phys.org: sold at a fixed rate by 2015 whatever the market value."
+    },
+    {
+     "claim": "Robert Richardson, Nobel Prize, 2010: far too cheap; a balloon $100 and not $3",
+     "result": "ok",
+     "source": "https://gizmodo.com/the-world-is-running-out-of-helium-balloons-will-event-5618561",
+     "note": "'Party balloons will be $100 each rather than $3'; also https://discovermagazine.com/planet-earth/nobel-prize-winner-warns-world-were-running-out-of-helium. Nobel Prize in Physics, 1996, for superfluid helium-3."
+    },
+    {
+     "claim": "Key: people giving parties would cut back most",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/National_Helium_Reserve",
+     "note": "Balloons took about 8 percent of American helium around 2010 and can be done without; scanners have no other gas."
+    },
+    {
+     "claim": "Wrong: hospitals; no one; everyone alike",
+     "result": "ok",
+     "source": "https://phys.org/news/2010-08-world-helium-nobel-prize-winner.html",
+     "note": "Hospitals can recycle some helium but cannot do without it. 'No one' is true of scanners, not of balloons."
+    }
+   ]
+  },
+  "31b23ea40d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a gift adds water, a price order does not",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2007/Mungergouging.html",
+     "note": "The order changes only what is asked for the truckload already there."
+    },
+    {
+     "claim": "Wrong: price down for rich and poor; keep the man from getting rich",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2007/Mungergouging.html",
+     "note": "The stem says that the price falls either way, so both plans do these."
+    },
+    {
+     "claim": "Wrong: every family gets some",
+     "result": "ok",
+     "source": "https://fortune.com/2018/09/13/anheuser-busch-donating-300000-cans-water-hurricane-florence-victims",
+     "note": "The stem: 'enough for half the families'."
+    },
+    {
+     "claim": "Context: the brewery at Cartersville, Georgia, stops beer to can water for people in disasters",
+     "result": "ok",
+     "source": "https://fortune.com/2018/09/13/anheuser-busch-donating-300000-cans-water-hurricane-florence-victims",
+     "note": "It 'periodically pauses beer production to can emergency water'. The plant was still open and being enlarged in late 2025."
+    },
+    {
+     "claim": "Context: tens of millions of cans since 1988",
+     "result": "ok",
+     "source": "https://fortune.com/2018/09/13/anheuser-busch-donating-300000-cans-water-hurricane-florence-victims",
+     "note": "More than 79 million by 2018; more than 93 million by August 2024 (search report of the company's page, https://anheuser-busch.com/newsroom/anheuser-busch-delivered-more-than-50-000-cans-of-emergency-drinking-water-to-georgia-to-support-hurricane-debby-relief-efforts)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The one error matters for the card too: facts.md F7 (North Carolina's law 'as it stood in 1996') is wrong. North Carolina passed its first price-gouging law in 2003 (Session Law 2003-412); in 1996 the state held prices down by order, not by a price-gouging law. No line of the card may say 'a law' for Raleigh in 1996. Raleigh rests on Munger alone, at third hand, and Shepperson on Stossel alone: credit Munger in the stem. Small mends that would do good: 'Katrina and Rita' in question 1's context; 'run on Saturday too' for the plywood mill."
+}
