@@ -419,25 +419,12 @@
    "needs": "Write out the man's rule ('When I need money, I will promise to repay it, though I know I cannot') and say that Kant, a German philosopher of the 1700s, did not judge a deed by whether it paid or whom it pleased. Losing his good name sounds like a sound ground to a reader who is not told so."
   },
   "check": {
-   "of": "618aeefaaaef",
-   "round": "k11",
+   "of": "b54f3ba50eb3",
+   "round": "k12",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.gutenberg.org/files/5682/5682-h/5682-h.htm"
-   ],
-   "note": "'Promise' and 'rule' run all through the stem, and among the choices they stand in the key alone, so a kid can match them. Two wrong choices should carry them too; both stay false, since the stem says that results are not Kant's ground.",
-   "fix": [
-    [
-     "If everyone lived by it, lenders would lose far more than borrowers could ever gain",
-     "If everyone lived by the rule, lenders would lose far more than borrowers could ever gain",
-     "'rule' only in the key"
-    ],
-    [
-     "If the lender were poor, the loss could ruin him, and to ruin a poor man is cruel",
-     "If the lender were poor, the broken promise could ruin him, and to ruin a poor man is cruel",
-     "'promise' only in the key"
-    ]
+    "bankbuild/philosophy_refresh/units/kant-bentham-and-mill/facts.md"
    ]
   }
  },
@@ -507,6 +494,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "He sits in the college, so a place in it fits, and so does safety from grave-robbers. Say who Bentham was (the philosopher who judged every act by the good it does people), that surgeons were short of bodies because most people thought dissection shameful, and what he hoped the auto-icon itself would do."
+  },
+  "check": {
+   "of": "eca009b34b86",
+   "round": "k12",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anatomy_Act_1832",
+    "https://en.wikipedia.org/wiki/Resurrectionists_in_the_United_Kingdom"
+   ]
   }
  }
 }

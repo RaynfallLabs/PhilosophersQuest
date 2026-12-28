@@ -228,58 +228,6 @@
    ]
   }
  },
- "0a007824e9": {
-  "first": {
-   "question": "John Stuart Mill argued that an opinion ought not to be silenced even when the people who want to silence it are sure it is false. What reason did he give?",
-   "answer": "Even an error may hold a part of the truth that the accepted view lacks",
-   "choices": [
-    "Truth always wins out over persecution in the end, so a falsehood cannot last",
-    "Even an error may hold a part of the truth that the accepted view lacks",
-    "Free speech is one of the most precious natural rights of man",
-    "No ruler has the care of men's souls, so none may judge their beliefs"
-   ],
-   "context": "Mill summed up his grounds at the end of chapter 2 of On Liberty (1859): the silenced opinion may be true; even an error 'may, and very commonly does, contain a portion of truth'; and a truth never challenged is held like a prejudice. He called the saying that truth always triumphs over persecution one of 'those pleasant falsehoods', and he chose not to argue from natural rights, as France's Declaration of the Rights of Man (1789) did; the care of souls is John Locke's argument for religious toleration."
-  },
-  "first_hash": "62bd247439",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "62bd247439",
-    "was": {
-     "question": "John Stuart Mill argued that an opinion ought not to be silenced even when the people who want to silence it are sure it is false. What reason did he give?",
-     "answer": "Even an error may hold a part of the truth that the accepted view lacks",
-     "choices": [
-      "Truth always wins out over persecution in the end, so a falsehood cannot last",
-      "Even an error may hold a part of the truth that the accepted view lacks",
-      "Free speech is one of the most precious natural rights of man",
-      "No ruler has the care of men's souls, so none may judge their beliefs"
-     ],
-     "context": "Mill summed up his grounds at the end of chapter 2 of On Liberty (1859): the silenced opinion may be true; even an error 'may, and very commonly does, contain a portion of truth'; and a truth never challenged is held like a prejudice. He called the saying that truth always triumphs over persecution one of 'those pleasant falsehoods', and he chose not to argue from natural rights, as France's Declaration of the Rights of Man (1789) did; the care of souls is John Locke's argument for religious toleration."
-    },
-    "why": "Mill was not placed, and natural rights and the sure victory of truth were good reasons that nothing ruled out. The stem now rules both out by what he said; the natural-rights and care-of-souls choices, dead or off the point, gave way to live ones."
-   },
-   {
-    "round": "q30",
-    "from": "f26bf9a1d0",
-    "was": {
-     "question": "John Stuart Mill, an English philosopher, wrote in On Liberty (1859) that no opinion should be silenced, not even one that is surely false. He did not rest this on a natural right to speak. He argued from the good that open discussion does. Nor did he trust the truth to look after itself: history, he said, is full of truths that were put down by force. Why, then, did he think that even an error should be heard?",
-     "answer": "It may hold a part of the truth that the accepted view lacks",
-     "choices": [
-      "It would only spread the faster if people had to whisper it",
-      "It may hold a part of the truth that the accepted view lacks",
-      "It can do no harm, since the truth always wins in the end",
-      "Its holders will keep the peace once they have had their say"
-     ],
-     "context": "An opinion that is mistaken, Mill wrote, \"may, and very commonly does, contain a portion of truth.\" The common opinion on any subject \"is rarely or never the whole truth,\" so the missing part can be found only when opposite opinions meet and clash. This was one of several reasons he gave; another was that the silenced opinion may turn out to be true. The saying that truth always triumphs over persecution he called one of \"those pleasant falsehoods.\""
-    },
-    "why": "surely false clashed with the key; the good he meant is named"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place Mill (an Englishman, in On Liberty, 1859) and say that he made no appeal to natural rights and knew that persecution had often put truth down; say too that this is one of several reasons he gave. The choices about natural rights and about truth always winning are good reasons that the stem does not rule out."
-  }
- },
  "95cfa2921e": {
   "first": {
    "question": "John Stuart Mill sat in the House of Commons for Westminster, in London, from 1865 to 1868, his only years in Parliament. In May 1867, as the House debated a bill to widen the vote, he moved an amendment that he later called perhaps the only really important public service he performed as a member. What did it propose?",
@@ -330,6 +278,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the bill would do (give the vote to many more working men in the towns) and whom it left out without a word, or say who Mill was: the author of books on liberty who had long held that half of mankind was kept down by law. A vote for every man of twenty-one suits a bill to widen the vote just as well. Add that he lost, 73 to 196."
+  },
+  "check": {
+   "of": "0e42d4556ee7",
+   "round": "k12",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Reform_Act_1867",
+    "bankbuild/philosophy_refresh/units/mills-on-liberty/facts.md"
+   ]
   }
  },
  "d6c033e93d": {
@@ -384,19 +342,102 @@
    "needs": "Place Mill: an Englishman of the 1800s, writing in On Liberty about how much power society may have over one person. A word that he did not want people to stop caring about each other would settle 'say nothing to him at all', which otherwise follows from the case."
   },
   "check": {
-   "of": "b703fb875d52",
-   "round": "k11",
+   "of": "cb620303427b",
+   "round": "k12",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm"
+   ]
+  }
+ },
+ "0a007824e9": {
+  "first": {
+   "question": "John Stuart Mill argued that an opinion ought not to be silenced even when the people who want to silence it are sure it is false. What reason did he give?",
+   "answer": "Even an error may hold a part of the truth that the accepted view lacks",
+   "choices": [
+    "Truth always wins out over persecution in the end, so a falsehood cannot last",
+    "Even an error may hold a part of the truth that the accepted view lacks",
+    "Free speech is one of the most precious natural rights of man",
+    "No ruler has the care of men's souls, so none may judge their beliefs"
    ],
-   "note": "'Reason' stands in the stem ('for no other reason') and in the key ('Reason with him'), and in no wrong choice.",
+   "context": "Mill summed up his grounds at the end of chapter 2 of On Liberty (1859): the silenced opinion may be true; even an error 'may, and very commonly does, contain a portion of truth'; and a truth never challenged is held like a prejudice. He called the saying that truth always triumphs over persecution one of 'those pleasant falsehoods', and he chose not to argue from natural rights, as France's Declaration of the Rights of Man (1789) did; the care of souls is John Locke's argument for religious toleration."
+  },
+  "first_hash": "62bd247439",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "62bd247439",
+    "was": {
+     "question": "John Stuart Mill argued that an opinion ought not to be silenced even when the people who want to silence it are sure it is false. What reason did he give?",
+     "answer": "Even an error may hold a part of the truth that the accepted view lacks",
+     "choices": [
+      "Truth always wins out over persecution in the end, so a falsehood cannot last",
+      "Even an error may hold a part of the truth that the accepted view lacks",
+      "Free speech is one of the most precious natural rights of man",
+      "No ruler has the care of men's souls, so none may judge their beliefs"
+     ],
+     "context": "Mill summed up his grounds at the end of chapter 2 of On Liberty (1859): the silenced opinion may be true; even an error 'may, and very commonly does, contain a portion of truth'; and a truth never challenged is held like a prejudice. He called the saying that truth always triumphs over persecution one of 'those pleasant falsehoods', and he chose not to argue from natural rights, as France's Declaration of the Rights of Man (1789) did; the care of souls is John Locke's argument for religious toleration."
+    },
+    "why": "Mill was not placed, and natural rights and the sure victory of truth were good reasons that nothing ruled out. The stem now rules both out by what he said; the natural-rights and care-of-souls choices, dead or off the point, gave way to live ones."
+   },
+   {
+    "round": "q30",
+    "from": "f26bf9a1d0",
+    "was": {
+     "question": "John Stuart Mill, an English philosopher, wrote in On Liberty (1859) that no opinion should be silenced, not even one that is surely false. He did not rest this on a natural right to speak. He argued from the good that open discussion does. Nor did he trust the truth to look after itself: history, he said, is full of truths that were put down by force. Why, then, did he think that even an error should be heard?",
+     "answer": "It may hold a part of the truth that the accepted view lacks",
+     "choices": [
+      "It would only spread the faster if people had to whisper it",
+      "It may hold a part of the truth that the accepted view lacks",
+      "It can do no harm, since the truth always wins in the end",
+      "Its holders will keep the peace once they have had their say"
+     ],
+     "context": "An opinion that is mistaken, Mill wrote, \"may, and very commonly does, contain a portion of truth.\" The common opinion on any subject \"is rarely or never the whole truth,\" so the missing part can be found only when opposite opinions meet and clash. This was one of several reasons he gave; another was that the silenced opinion may turn out to be true. The saying that truth always triumphs over persecution he called one of \"those pleasant falsehoods.\""
+    },
+    "why": "surely false clashed with the key; the good he meant is named"
+   },
+   {
+    "round": "q33",
+    "from": "0a007824e9",
+    "was": {
+     "question": "John Stuart Mill, an English philosopher, wrote in On Liberty (1859) that no opinion should be silenced, not even one that is mistaken. He did not rest this on a natural right to speak. He argued that open discussion brings people nearer to the truth. Nor did he trust the truth to look after itself: history, he said, is full of truths that were put down by force. How, then, could hearing a mistaken opinion bring people nearer to the truth?",
+     "answer": "It may hold a part of the truth that the accepted view lacks",
+     "choices": [
+      "It would only spread the faster if people had to whisper it",
+      "It may hold a part of the truth that the accepted view lacks",
+      "It can do no harm, since the truth always wins in the end",
+      "Its holders will keep the peace once they have had their say"
+     ],
+     "context": "An opinion that is mistaken, Mill wrote, \"may, and very commonly does, contain a portion of truth.\" The common opinion on any subject \"is rarely or never the whole truth,\" so the missing part can be found only when opposite opinions meet and clash. This was one of several reasons he gave; another was that the silenced opinion may turn out to be true. The saying that truth always triumphs over persecution he called one of \"those pleasant falsehoods.\""
+    },
+    "why": "old choice misses new question"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Mill (an Englishman, in On Liberty, 1859) and say that he made no appeal to natural rights and knew that persecution had often put truth down; say too that this is one of several reasons he gave. The choices about natural rights and about truth always winning are good reasons that the stem does not rule out."
+  },
+  "check": {
+   "of": "2b1cdb6fef4b",
+   "round": "k12",
+   "verdict": "pass",
+   "why": "",
+   "note": "The question now asks how hearing a mistaken opinion brings people nearer to the truth, but two wrong choices (whispering, keeping the peace) still answer the old question, why it should be heard. That leaves only two real answers, and the stem kills one of them. Two new wrong choices answer the question asked, and Mill held neither.",
+   "sources": [
+    "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm",
+    "bankbuild/philosophy_refresh/units/mills-on-liberty/facts.md"
+   ],
    "fix": [
     [
-     "he said, and for no other reason.",
-     "he said, and for nothing else.",
-     "'reason' echoes the key"
+     "It would only spread the faster if people had to whisper it",
+     "It shows who the fools are, so that nobody need listen to them again",
+     "old choice misses new question"
+    ],
+    [
+     "Its holders will keep the peace once they have had their say",
+     "It lets people settle the matter by a vote, once every side has spoken",
+     "old choice misses new question"
     ]
    ]
   }

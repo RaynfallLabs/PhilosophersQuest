@@ -1,40 +1,4 @@
 {
- "cc4e230e94": {
-  "first": {
-   "question": "Friedrich Nietzsche wrote in The Gay Science (1882) that 'God is dead.' What did he mean by the words?",
-   "answer": "Faith in God was fading, and the morals built on it would fall",
-   "choices": [
-    "God made the world and its laws, then left it to run on its own",
-    "Faith in God was fading, and the morals built on it would fall",
-    "A blessed being lives apart and has no care for human affairs",
-    "Christ, who was God the Son, died on the cross and rose again"
-   ],
-   "context": "In section 343 of The Gay Science (added in 1887) Nietzsche wrote that belief in the Christian God had become unworthy of belief, and that much must collapse with it, 'for example, our entire European morality'; he was describing his age, not reporting that a being had died. A God who made the world and left it to its laws was the deists' God, a blessed being with no care for human affairs was Epicurus's picture of the gods, and a Lutheran hymn of the 1640s, which Hegel quoted, used 'God himself lies dead' of Christ on the cross."
-  },
-  "first_hash": "c059cbf54b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c059cbf54b",
-    "was": {
-     "question": "Friedrich Nietzsche wrote in The Gay Science (1882) that 'God is dead.' What did he mean by the words?",
-     "answer": "Faith in God was fading, and the morals built on it would fall",
-     "choices": [
-      "God made the world and its laws, then left it to run on its own",
-      "Faith in God was fading, and the morals built on it would fall",
-      "A blessed being lives apart and has no care for human affairs",
-      "Christ, who was God the Son, died on the cross and rose again"
-     ],
-     "context": "In section 343 of The Gay Science (added in 1887) Nietzsche wrote that belief in the Christian God had become unworthy of belief, and that much must collapse with it, 'for example, our entire European morality'; he was describing his age, not reporting that a being had died. A God who made the world and left it to its laws was the deists' God, a blessed being with no care for human affairs was Epicurus's picture of the gods, and a Lutheran hymn of the 1640s, which Hegel quoted, used 'God himself lies dead' of Christ on the cross."
-    },
-    "why": "The line was cut loose from its occasion and three choices (the deists' God, Epicurus's, Christ on the cross) were dead: the stem now tells what the words meant and whom he was answering, and asks for the second half of the old key, which was what the answer left the reader asking. Key narrowed, same fact."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The line is cut loose from its occasion. Add: Nietzsche, a German philosopher, put it in the mouth of a madman who runs into a market with a lantern, crying it to people who already do not believe and who laugh, and he tells them that they have not yet understood what they have done."
-  }
- },
  "699f4ba03b": {
   "first": {
    "question": "Zarathustra, the prophet of Friedrich Nietzsche's Thus Spoke Zarathustra, comes down from ten years on his mountain and tells a crowd in a market square, 'I teach you the overman. Man is something that shall be overcome.' Then he warns them of the 'last man', who says 'We have invented happiness' and blinks. What is the overman?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what is wrong with the last man (he wants only comfort, safety and to be like everybody else) and that Nietzsche thought belief in God was dying and the old values with it, so that new ones had to be made. A reader who has heard only what the Nazis made of him will take the 'master race'."
+  },
+  "check": {
+   "of": "1a123354de2b",
+   "round": "k12",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/%C3%9Cbermensch",
+    "bankbuild/philosophy_refresh/units/nietzsche/facts.md"
+   ]
   }
  },
  "6a24d1644e": {
@@ -105,6 +79,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what the two moralities are: the strong and noble called themselves good and the weak merely bad, while slave morality praises meekness, pity and patience. Say that Nietzsche held that the weak made it themselves; as told, 'clever rulers praised self-denial to tame the crowd' fits the bare name 'slave morality' as well."
+  },
+  "check": {
+   "of": "fb7324947380",
+   "round": "k12",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/52319/pg52319-images.html"
+   ]
   }
  },
  "e9ca759d19": {
@@ -141,6 +124,87 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the two forces are: one of calm, clear form, like a statue or a dream; the other of wild music, wine and losing oneself in the crowd. Without that the answer is a pair of names, and it teaches nothing of Nietzsche's idea."
+  },
+  "check": {
+   "of": "d1ba35a0d5f8",
+   "round": "k12",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/51356/pg51356-images.html",
+    "bankbuild/philosophy_refresh/units/nietzsche/facts.md"
+   ]
+  }
+ },
+ "cc4e230e94": {
+  "first": {
+   "question": "Friedrich Nietzsche wrote in The Gay Science (1882) that 'God is dead.' What did he mean by the words?",
+   "answer": "Faith in God was fading, and the morals built on it would fall",
+   "choices": [
+    "God made the world and its laws, then left it to run on its own",
+    "Faith in God was fading, and the morals built on it would fall",
+    "A blessed being lives apart and has no care for human affairs",
+    "Christ, who was God the Son, died on the cross and rose again"
+   ],
+   "context": "In section 343 of The Gay Science (added in 1887) Nietzsche wrote that belief in the Christian God had become unworthy of belief, and that much must collapse with it, 'for example, our entire European morality'; he was describing his age, not reporting that a being had died. A God who made the world and left it to its laws was the deists' God, a blessed being with no care for human affairs was Epicurus's picture of the gods, and a Lutheran hymn of the 1640s, which Hegel quoted, used 'God himself lies dead' of Christ on the cross."
+  },
+  "first_hash": "c059cbf54b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c059cbf54b",
+    "was": {
+     "question": "Friedrich Nietzsche wrote in The Gay Science (1882) that 'God is dead.' What did he mean by the words?",
+     "answer": "Faith in God was fading, and the morals built on it would fall",
+     "choices": [
+      "God made the world and its laws, then left it to run on its own",
+      "Faith in God was fading, and the morals built on it would fall",
+      "A blessed being lives apart and has no care for human affairs",
+      "Christ, who was God the Son, died on the cross and rose again"
+     ],
+     "context": "In section 343 of The Gay Science (added in 1887) Nietzsche wrote that belief in the Christian God had become unworthy of belief, and that much must collapse with it, 'for example, our entire European morality'; he was describing his age, not reporting that a being had died. A God who made the world and left it to its laws was the deists' God, a blessed being with no care for human affairs was Epicurus's picture of the gods, and a Lutheran hymn of the 1640s, which Hegel quoted, used 'God himself lies dead' of Christ on the cross."
+    },
+    "why": "The line was cut loose from its occasion and three choices (the deists' God, Epicurus's, Christ on the cross) were dead: the stem now tells what the words meant and whom he was answering, and asks for the second half of the old key, which was what the answer left the reader asking. Key narrowed, same fact."
+   },
+   {
+    "round": "q33",
+    "from": "cc4e230e94",
+    "was": {
+     "question": "Friedrich Nietzsche, a German philosopher, was a pastor's son who had lost his faith as a student. \"God is dead,\" he wrote in 1882. He did not mean that a being had died. He meant that Europe was ceasing to believe in the Christian God. He called this the most important event of recent times, and said that it was only beginning to cast its shadow. Many who had stopped believing saw no shadow at all. They were rid of God, they felt, but they would hold on to Christian right and wrong as tightly as ever. Nietzsche thought that they had not understood what had happened. What did he tell them?",
+     "answer": "Their morals had been built on that faith, and would fall with it",
+     "choices": [
+      "Their morals rested on reason, and would stand as firmly as before",
+      "Their morals had been built on that faith, and would fall with it",
+      "Science would soon teach them better rules to live by than faith had",
+      "They would have to answer one day to the God they had given up"
+     ],
+     "context": "Much must now collapse, he wrote in 1887, \"for example, our entire European morality\" (Thomas Common's translation). He soon gave the reason. Christianity is \"a system,\" and its rules draw their force from God's command. \"When we renounce the Christian faith, we abandon all right to Christian morality,\" he wrote in Twilight of the Idols (Anthony Ludovici's translation). This is his own claim about his age, and many have disputed it. Immanuel Kant had rested morals on reason, Auguste Comte hoped that science would guide society, and that all must answer to God is the Christian teaching."
+    },
+    "why": "names a sourced opponent"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The line is cut loose from its occasion. Add: Nietzsche, a German philosopher, put it in the mouth of a madman who runs into a market with a lantern, crying it to people who already do not believe and who laugh, and he tells them that they have not yet understood what they have done."
+  },
+  "check": {
+   "of": "f70fcdbd10cd",
+   "round": "k12",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Many have disputed it' has no source. The person he was answering in that very section gives one: George Eliot, who held to right and wrong without Christian belief (Stanford Encyclopedia, George Eliot, which also says that he misread her).",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/52881/pg52881-images.html",
+    "https://www.gutenberg.org/cache/epub/52263/pg52263-images.html",
+    "https://plato.stanford.edu/entries/george-eliot/"
+   ],
+   "fix": [
+    [
+     "and many have disputed it.",
+     "and it is disputed. The English novelist George Eliot, whom he was answering, had given up Christian belief and based right and wrong on sympathy with others.",
+     "names a sourced opponent"
+    ]
+   ]
   }
  }
 }
