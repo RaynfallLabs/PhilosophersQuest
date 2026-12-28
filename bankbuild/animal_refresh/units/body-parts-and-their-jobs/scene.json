@@ -136,5 +136,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b23"
+ },
+ "f07d137d81": {
+  "retell": "A giraffe has a 2-metre neck and I am asked how many bones are in it.",
+  "guessed": [
+   "That nearly every mammal has the same number of neck bones, which is the reason behind the answer; the stem gives no hint of it."
+  ],
+  "could_be": [
+   "7",
+   "14",
+   "more than a human has, twenty or so"
+  ],
+  "fits": {
+   "Eighteen": "could be, unless I know the mammal rule; a long neck suggests many bones",
+   "Four": "no, too few for such a long neck, but only by feel",
+   "Forty": "could be, by the length of the neck",
+   "Seven": "could be: the same as in people and nearly all mammals, if I have learned it"
+  },
+  "left_asking": "How can so few bones make so long a neck?",
+  "verdict": "thin",
+  "needs": "One sentence that gives the number a reason: a giraffe has as many neck bones as a person, a mouse or nearly any other mammal, only each is far longer.",
+  "batch": "s1_b25"
  }
 }

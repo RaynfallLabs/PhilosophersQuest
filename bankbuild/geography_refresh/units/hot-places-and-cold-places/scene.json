@@ -1,0 +1,63 @@
+{
+ "b22d5dfe9c": {
+  "retell": "A Santa village in northern Finland has a painted line for an imaginary line on the globe. Which one?",
+  "guessed": [
+   "Nothing."
+  ],
+  "could_be": [
+   "the Arctic Circle"
+  ],
+  "fits": {
+   "the Tropic of Cancer": "no, that is in hot lands",
+   "the Antarctic Circle": "no, that is at the other end of the globe",
+   "the prime meridian": "no, that runs through England",
+   "the Arctic Circle": "could be: it crosses northern Finland"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b01"
+ },
+ "9e3c843ff3": {
+  "retell": "Singapore is at the end of the Malay Peninsula. Which climate zone is it in?",
+  "guessed": [
+   "That it is almost on the equator: the stem does not say it, though it is what I need to know.",
+   "Whether 'climate zone' means tropical, temperate and polar, or a finer kind such as rainforest or monsoon."
+  ],
+  "could_be": [
+   "the tropical zone",
+   "tropical rainforest",
+   "subtropical"
+  ],
+  "fits": {
+   "the tropical zone": "could be: it is almost on the equator, if I know that",
+   "the subtropical zone": "could be to one who knows only that it is warm; the stem does not say how near the equator",
+   "the south temperate zone": "no, it is north of the equator and hot",
+   "the north temperate zone": "no, that is for places far from the equator"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "The towers say nothing of climate, and 'subtropical' tempts. Give the fact that settles it: Singapore lies only about 137 km north of the equator, so every month is hot and wet and there is no winter.",
+  "batch": "s1_b01"
+ },
+ "7edd8ec617": {
+  "retell": "A beach in the Bahamas has a second name from an imaginary line that crosses it and Mexico too. Which line?",
+  "guessed": [
+   "Nothing."
+  ],
+  "could_be": [
+   "the Tropic of Cancer",
+   "the equator to one who mixes them up"
+  ],
+  "fits": {
+   "the equator": "no, that crosses neither Mexico nor the Bahamas",
+   "the Tropic of Capricorn": "no, that is south of the equator",
+   "the prime meridian": "no, that is in England and Africa",
+   "the Tropic of Cancer": "could be: it crosses Mexico and lies north of the equator"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b01"
+ }
+}

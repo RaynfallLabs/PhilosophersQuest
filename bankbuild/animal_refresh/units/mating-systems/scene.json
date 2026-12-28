@@ -141,5 +141,30 @@
   "verdict": "gap",
   "needs": "A bare number that nothing leads to: 2, 5 and 20 all fit. Tell that five bulls did nearly all the mating, and ask how they managed it or what became of the other bulls; or give the size and number of the harems so that it can be worked out.",
   "batch": "s1_b21"
+ },
+ "d95702c57b": {
+  "retell": "Male blackbirds hold patches where females nest. Scientists made six of them unable to father young, then looked at the eggs in their patches to see whether they would hatch.",
+  "guessed": [
+   "That people had thought each female mated only with the holder of the patch.",
+   "That the question is about whether the eggs were fertile: the stem says only 'checked the clutches'.",
+   "That the sterilized males went on holding their patches and mating."
+  ],
+  "could_be": [
+   "many of the clutches still held fertile eggs, so other males had fathered them",
+   "no eggs were fertile",
+   "fewer eggs were laid",
+   "the females left",
+   "the eggs were bigger or smaller"
+  ],
+  "fits": {
+   "About two in three held fertile eggs": "could be: other males fathered them, but the number is a guess",
+   "Every clutch held fertile eggs": "could be, if females always mate elsewhere too",
+   "About one in four held fertile eggs": "could be: other males fathered some; the stem does not tell one in four from two in three",
+   "Not one clutch held a fertile egg": "could be, if females keep to the holder of the patch"
+  },
+  "left_asking": "Who fathered them, and what had people thought before?",
+  "verdict": "gap",
+  "needs": "Say that each female was thought to mate only with the holder of the patch, so his clutches should all have been barren. Then the reader still cannot tell two in three from one in four: tell the share and ask what it showed (that the females also mated with other males), or offer only choices that differ in kind.",
+  "batch": "s1_b25"
  }
 }

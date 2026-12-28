@@ -184,5 +184,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b23"
+ },
+ "4ced326eeb": {
+  "retell": "A zebra runs on hard hooves. How many toes are on each foot?",
+  "guessed": [
+   "That each hoof covers one toe."
+  ],
+  "could_be": [
+   "one",
+   "two",
+   "four"
+  ],
+  "fits": {
+   "Two": "no, that is for cattle and deer",
+   "Three": "no, that is a rhino",
+   "One": "could be: a horse's single hoof",
+   "Four": "no, that is a hippo or a pig"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b25"
  }
 }
