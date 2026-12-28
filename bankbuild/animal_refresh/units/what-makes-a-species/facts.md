@@ -161,3 +161,41 @@ F31. Rohland et al. 2010, re-read for the split's age: "forest-savanna divergenc
 
 F32. Guinness World Records lists Hercules, 418.2 kg, at Myrtle Beach Safari, as the largest living cat, with the record dated 2013 (from the fact-check); he was born in 2002, so the context dates the record.
   - https://www.guinnessworldrecords.com/world-records/largest-living-cat
+
+## Added in the mending (2026-12-28)
+F33. Why a liger outgrows its parents and a tigon does not: "Currently, the prevailing explanation for this difference in size is due to a phenomenon called imprinting"; which parent passes on a gene decides whether it is switched on. A tigon is "about the same size as its parents". Caveat: "Scientists have not yet done complete genetic analyses of lion/tiger hybrids, so we don't know the exact answer." So it is told as what biologists think, not as proved.
+  - https://www.thetech.org/ask-a-geneticist/why-are-ligers-so-big (The Tech Interactive, Ask a Geneticist)
+  - https://www.discovermagazine.com/why-ligers-are-huge-206 ("due in part to the parents' differently imprinted genes"; the tigon "about the same size as its parents")
+  - https://en.wikipedia.org/wiki/Tigon ("Tigons do not exceed the size of their parents' original species")
+
+F34. The quagga: a craniometric (skull) study of 1980 "seemed to confirm its affiliation with the horse". Plains zebras "tend to have less striping the further south they live": southern herds have "lesser amounts of striping on the under parts, the legs and the hindquarters". The 2018 study (Pedersen et al., "A southern African origin and cryptic structure in the highly mobile plains zebra") put the quagga inside the plains zebra and found "that it was less divergent from the other subspecies than the northernmost (Ugandan) extant population". The Quagga Project, begun in 1987, breeds plains zebras with few stripes.
+  - https://en.wikipedia.org/wiki/Quagga
+  - https://en.wikipedia.org/wiki/Plains_zebra
+  - https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22plains%20zebra%22%20AND%20TITLE%3A%22southern%20African%20origin%22&format=json&resultType=core (2018 abstract)
+
+F35. Kekaimalu's parents: an "accidental mating" of a "6-foot, 400-pound" bottlenose dolphin and a "14-foot, 2,000-pound" false killer whale (so about five times her weight); both kinds have 44 chromosomes; crosses within the family Delphinidae are helped by "the close phylogenetic relationships among member species". Kekaimalu had calves of her own by bottlenose dolphins (Pohaikealoha 1991, Kawili Kai 2004) and died on 8 July 2024, aged 39. The false killer whale "is in the family Delphinidae (oceanic dolphins)", black or dark grey, and is named for its skull, which is like a killer whale's.
+  - https://grokipedia.com/page/Wholphin
+  - https://en.wikipedia.org/wiki/Wholphin
+  - https://en.wikipedia.org/wiki/False_killer_whale
+
+F36. Caspian and Siberian tigers, how they came to be alike (Driscoll et al. 2009): the ancestor of both reached Central Asia from eastern China by the Gansu corridor (the Silk Road) less than 10,000 years ago and later spread EAST across Siberia to the Russian Far East; the two were probably one joined population until people broke it up within the last 200 years. A LATER STUDY of whole genomes (Sun et al., Nature Ecology & Evolution 7: 1914-1929, 2023, three Caspian tigers) agrees that the Caspian tiger "probably dispersed from an ancestral Northeast Asian population" but adds that it "experienced gene flow from southern Bengal tigers". So "not up from India" is too flat, and the card now gives both.
+  - https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004125
+  - https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41559-023-02185-8&format=json&resultType=core
+  - https://en.wikipedia.org/wiki/Caspian_tiger
+
+F37. Gilbert White on the willow-wrens: Letter X (4 August 1767), a small bird that makes "a sibilous shivering noise in the tops of tall woods"; Letter XVI (18 April 1768), "I make no doubt but there are three species of the willow-wrens: two I know perfectly; but have not been able yet to procure the third"; Letter XIX (17 August 1768), the three "constantly and invariably use distinct notes", and the largest "haunts only the tops of trees in high beechen woods". He lists all three under one Latin name, Motacilla trochilus. The chiffchaff is 10-12 cm long and dull green above; crosses with the willow warbler are rare.
+  - https://www.gutenberg.org/cache/epub/1408/pg1408.txt (Letters X, XVI and XIX)
+  - https://en.wikipedia.org/wiki/Common_chiffchaff
+
+F38. The yardstick in Rohland et al. 2010: forest and savanna elephants "are as or more divergent in the nuclear genome as mammoths and Asian elephants, which are considered to be distinct genera", "thus resolving a long-standing debate". The forest elephant "was long considered to be a subspecies of the African elephant"; the two still cross where their ranges meet, with little gene flow since they split.
+  - https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000564
+  - https://en.wikipedia.org/wiki/African_forest_elephant
+
+F39. CORRECTION on Ohio's coyotes: Kays's team (2010, mitochondrial DNA) found wolf genes only along the northern front, but Monzon, Kays and Dykhuizen (Molecular Ecology, 2014, nuclear markers) report that "Ohio coyotes, previously thought to be free of admixture, are also highly admixed with wolves and dogs". So no question or card says flatly that only the northern coyotes carry wolf genes. Why they mated: Kays says wolves were few because people had killed so many, and wolves that could not find their own kind "settled for coyotes". The coyotes that reached the Northeast were larger than those of the Great Plains, with larger skulls.
+  - https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22coyote-wolf-dog%20admixture%22&format=json&resultType=core
+  - https://www.scientificamerican.com/article/coyotes-are-the-new-top-dogs/
+
+F40. The hybrid bears, what it meant (Pongracz et al. 2017): grizzlies have become more common on the Arctic Islands, and the hybrids had set off "extensive discussion and speculation"; but "what initially appeared to be a sudden spate of hybridization in the western Canadian Arctic originated with the unusual mating between three non-hybrid parents". A check of 371 polar bears and 440 grizzlies from Canada, Alaska and Greenland (Rivkin's team, 2024, samples mostly from 1975-2015) found no hybrids but the eight already known. More are expected as grizzlies move north.
+  - https://journalhosting.ucalgary.ca/index.php/arctic/article/download/67681/51577/191242
+  - https://polarbearsinternational.org/news-media/articles/hybridization-extremely-rare-between-grizzly-and-polar-bears-study-finds
+  - https://www.usgs.gov/publications/development-8k-snp-chip-assess-adaptive-diversity-and-hybridization-polar-bears
