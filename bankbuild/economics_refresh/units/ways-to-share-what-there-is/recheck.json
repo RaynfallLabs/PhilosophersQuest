@@ -1,0 +1,105 @@
+{
+ "unit": "ways-to-share-what-there-is",
+ "questions": {
+  "7dc8ea4d5c": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://historynet.com/oklahomas-land-lottery-last-great-opening/",
+    "https://www.southwestledger.news/node/20703",
+    "https://www.okhistory.org/publications/enc/entry?entry=SO010"
+   ]
+  },
+  "cd762e42f3": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://sourcebooks.web.fordham.edu/mod/17stsimon.asp",
+    "https://grokipedia.com/page/Louis_XIV"
+   ]
+  },
+  "7b301ccdaa": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://spectrum.ieee.org/us-diversity-visa-lottery-programming-problem-22000-unhappy-147-million-happy-about-the-glitch",
+    "https://grokipedia.com/page/Diversity_Immigrant_Visa"
+   ]
+  },
+  "041135b9b2": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://marketdesigner.blogspot.com/2009/11/gaming-liver-transplant-market-by-jason.html?m=1",
+    "https://grokipedia.com/page/United_Network_for_Organ_Sharing",
+    "https://www.cbsnews.com/news/transplant-list-funny-business/"
+   ]
+  },
+  "608dbd9994": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://conversableeconomist.blogspot.com/2017/04/julian-simons-almost-practical-solution.html",
+    "https://www.wyomingpublicmedia.org/show/archives-on-the-air/2024-02-13/how-much-is-that-seat-worth-356-julian-lincoln-simon-papers"
+   ]
+  },
+  "bd0988a13a": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.cbsnews.com/news/uber-defends-surge-pricing-with-nyc-case-study/"
+   ]
+  },
+  "4c481e251d": {
+   "verdict": "pass",
+   "why": "Passes. Note: the 49 pounds rests on the earlier check's search extract of Prendergast (2017); I could not open the article. Works in Progress gives prices as far apart (116 pounds of produce for one of pasta).",
+   "sources": [
+    "https://www.aeaweb.org/research/charts/food-bank-reallocation-demand-prendergast",
+    "https://worksinprogress.co/issue/how-market-design-can-feed-the-poor/"
+   ]
+  },
+  "2932b12195": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lifeboats_of_the_Titanic",
+    "https://en.wikipedia.org/wiki/SS_Californian"
+   ]
+  },
+  "138c105f37": {
+   "verdict": "pass",
+   "why": "The mother belongs to the campout of November 2013 (the Fordham piece that tells of her is dated November 26, 2013), not to the sixteen days of fall 2014, where the stem puts her. She is moved to the year before, and the drawing gets its own year so that 'the next year' does not mislead. The rest is sound, and the old gap is closed.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "One mother, raising her child alone, badly wanted a place",
+     "new": "The year before, one mother, raising her child alone, badly wanted a place"
+    },
+    {
+     "where": "question",
+     "old": "The next year places were drawn by lot.",
+     "new": "In 2015 places were drawn by lot."
+    }
+   ],
+   "sources": [
+    "https://fordhaminstitute.org/commentary/education-gadfly-daily/ohio-gadfly-daily/cincinnatis-magnet-school-campouts-what-do-they",
+    "https://www.wcpo.com/news/education/cincinnati-public-schools-poised-to-scrap-campouts-for-magnet-schools-permanently",
+    "http://www.fox19.com/story/23953379/fairview-german-language-school-hopefuls-camp-out-in-cold/",
+    "https://www.citybeat.com/?p=172413"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "One mother, raising her child alone, badly wanted a place",
+     "new": "The year before, one mother, raising her child alone, badly wanted a place"
+    },
+    {
+     "where": "question",
+     "old": "The next year places were drawn by lot.",
+     "new": "In 2015 places were drawn by lot."
+    }
+   ],
+   "was": "56e6cea9d0"
+  }
+ }
+}

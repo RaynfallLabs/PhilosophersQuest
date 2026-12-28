@@ -1,0 +1,124 @@
+{
+ "unit": "the-box-that-changed-trade",
+ "questions": {
+  "893bfe4a6b": {
+   "verdict": "ok",
+   "blind_pick": "Getting through the two ports (right). My first thought was the ocean; the long sentence on the ports, and then 'nobody had to touch it' at sea, turned me. A true surprise, with every clause that it needs.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The source is an estimate worked out for such a load, not one shipment that a company is known to have sent; only the context says so.",
+     "fix": "'To send a truckload of medicine from Chicago to Nancy, a city in France, was a long business around 1960.' Then ask 'Which part of the trip cost the most?'"
+    }
+   ]
+  },
+  "90fbfbe4cd": {
+   "verdict": "revise",
+   "blind_pick": "They left them packed (right): fifty-eight truck bodies without wheels, and fifty-eight trucks. But I had to decide for myself that the trucks had no backs of their own.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's finding is still open. 'Fifty-eight trucks were waiting' makes a reader picture ordinary trucks, and then 'They unloaded them into the waiting trucks' is a fair answer.",
+     "fix": "'When it reached Houston, fifty-eight trucks were waiting on the pier, with bare frames on wheels behind them.' (706 characters with the choices. Source the frames: the boxes had been lifted off just such frames at Newark.)"
+    }
+   ]
+  },
+  "929dfefdbf": {
+   "verdict": "ok",
+   "blind_pick": "Open it and repack the goods (right). 'Set it in a longer space, with some room to spare' is what most would say, until they think of the frame that grips four corners 35 feet apart. A good APPLY IT: the rule is told and the trouble has to be found.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The reader may think of ropes, or of tying the box down on the deck.",
+     "fix": "Add 'and it had no other way to lift one' after '35-foot box'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Steel boxes' is in doubt for Sea-Land's own boxes of about 1960 (the fact-checker).",
+     "fix": "'Big metal boxes', here and in the question on the patents."
+    }
+   ]
+  },
+  "305e5aee5e": {
+   "verdict": "revise",
+   "blind_pick": "More ports where its boxes could be lifted (right), since the other three all shut rivals out and 'for nothing' lets them in. Why its boxes could not be lifted there before, I had to guess.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding is still open. The stem says that other lines had corners of their own, and never that a crane made for one kind could not grip another. The key rests on that fact, and without it the answer raises the question.",
+     "fix": "After 'Other lines had boxes and corners of their own' add: 'A crane made for one kind of corner could not grip another.' (747 characters with the choices.) The leap from 'free to all' to 'cranes everywhere that fit' is still the reader's."
+    }
+   ]
+  },
+  "41aeb3e1b0": {
+   "verdict": "ok",
+   "blind_pick": "Carry the same goods with fewer ships (right): days saved are more trips. 'Cross the ocean in fewer days' is what a quick reader says. The idea (an idle ship costs money) does the work.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Give the sailors on each ship a longer rest' goes against 'the short stay' and is the only choice about the crew.",
+     "fix": "'Put more goods on each ship': he takes more trips for more room."
+    }
+   ]
+  },
+  "3c4b7f00dd": {
+   "verdict": "revise",
+   "blind_pick": "A thief could not tell which box held whisky (right), from the stem's own words: 'long rows, all much alike, with a number painted on each'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says it in other words: 'all much alike, with a number' is 'could not tell which'. No idea of the unit is needed. The other three explain breakage, blame or price, and only the key explains stealing.",
+     "fix": "Do not cut the scene. Put the reason in it, and ask what the saving did, which is the economics and now stands in the context. Stem: 'Whisky makers in Scotland used to ship their bottles to America in wooden cases. Men on the piers carried each case by hand, and many bottles were broken or stolen. For each case the makers paid an insurance company a small fee, and it paid them for what was lost. In the 1960s they began to send whisky in locked metal boxes, each as big as a truck trailer. The boxes stood on the pier in long rows, all alike, and a thief could not tell which held whisky. One box now held hundreds of cases. What happened to the fee for a case?' Key: 'It fell, since there was less loss to pay for'. Wrong: 'It rose, since one lost box was a great loss'; 'It rose, since the makers sent more whisky'; 'It stayed the same, since whisky cost as much'. (706 characters with the choices; the limit is 770.) The lower insurance rates are in F21; source 'hundreds of cases'."
+    }
+   ]
+  },
+  "dac5e3da82": {
+   "verdict": "revise",
+   "blind_pick": "The trip cost more than the lower price saved (right), by striking out: allowed, hardly taxed, cheaper at the factory, and ships and trains go all the way. Only the cost of the trip was left.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's finding is still open, and the answer raises the real question: ships and trains went all the way to Kansas, so why did the trip cost so much? As it stands the key only says that it did.",
+     "fix": "Say how goods traveled, tell the answer, and ask what it had done for the maker at home, the side that nobody sees. Stem: 'The owner of a small factory in Kansas makes vacuum cleaners in 1956. A factory in Mexico can make one just as good for less, and any American store is free to order from it. But men must move every crate by hand, from truck to train to pier to ship and again at the other end, and the trip costs more than the lower price would save. So the stores buy from the man in Kansas. He sends nothing abroad himself. What does the high cost of shipping do for him?' Key: 'It keeps cheaper cleaners out of the stores'. Wrong: 'Nothing, since he ships nothing abroad'; 'It makes each cleaner cost him more to build'; 'It brings him buyers from other countries'. (623 characters with the choices; the limit is 770.) F22 and F23 hold it (high shipping costs sheltered makers near their buyers); the coffee makers from Malaysia can stay in the context. Do not key why the trip cost so much: the medicine question has that."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Kansas was too far from any port to be reached' is flatly denied by 'all the way to Kansas', and 'American factories made enough for everyone' by a store that would like the cheaper one.",
+     "fix": "See the rewrite: 'Nothing, since he ships nothing abroad' is what a reader says who has every fact and has missed the idea."
+    }
+   ]
+  },
+  "842cd0e93a": {
+   "verdict": "ok",
+   "blind_pick": "To bring back jobs that the box had taken (right). The union bargained for its men, so I looked for what the men would gain; 'to pack the goods more safely' and 'nothing had been stolen' pull, for each is a sound reason to open a box. The rule is told without a sneer.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'If other workers within fifty miles of the port had packed a box with goods from several owners' is a long clause to hold in the head at this grade.",
+     "fix": "'Some boxes held goods from several owners. If other workers within fifty miles of the port had packed such a box, longshoremen on the pier were to take the goods out and pack them again.'"
+    }
+   ]
+  },
+  "f122be3038": {
+   "verdict": "ok",
+   "blind_pick": "Wide flat land beside the water (right). 'Big warehouses' was my first thought, until I saw that a steel box needs no shed. The stem gives the size and the number of the boxes and leaves the rest to the reader.",
+   "issues": []
+  },
+  "280293b12f": {
+   "verdict": "ok",
+   "blind_pick": "To work out the tax that she owes (right): he works for the government and wants the price. 'To make sure that she was not overcharged' is a real mistake about what customs is for. Core, clear and plain.",
+   "issues": []
+  }
+ },
+ "unit_notes": "The whole core is asked: the cost before the box 1, the Ideal X 2, one size 3, the patents 4, days in port 5, theft 6, the shops 7, the men who lost 8, the old piers 9, customs 10. It reads as one story, no key repeats, and geography's question on the Suez Canal is left alone. The questions on the two box sizes, the days in port, New York's rule and Oakland are the best of it. Three findings of the scene reader (2, 4, 7) are still in the draft; two of them need one sentence each. Mend 7 so that it does not key the lifting by hand, which 1 has. The context of 7 also carries the fact-checker's error: 'four times as many kinds of foreign goods' counts one good from two countries twice; kinds about doubled. 'Metal boxes' is safer than 'steel boxes' in 3, 4 and 6. T3 tariffs: 10 rightly stops at who collects the tax and from what, not at who bears it."
+}

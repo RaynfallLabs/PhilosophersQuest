@@ -1,0 +1,518 @@
+{
+ "unit": "dollars-yen-and-euros",
+ "questions": {
+  "fdb8f202e3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Shops in Japan take yen, not dollars; money is changed at banks, post offices, some hotels and licensed changers, above all at airports",
+     "result": "ok",
+     "source": "https://www.japan-guide.com/e/e2196.html",
+     "note": "The page allows dollars 'perhaps at major international airports' only, so the stem's 'most will not take dollars' is right."
+    },
+    {
+     "claim": "About 140 yen for a dollar in 2023",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/releases/g5a/current/",
+     "note": "The year's average was 140.50; the daily rate ran from 127.85 to 151.56, so a booth's 140 fits the second half of the year."
+    },
+    {
+     "claim": "Key: the changer sells the dollars on for yen to people who want them, at a higher rate",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bureau_de_change",
+     "note": "'Makes its profit by buying foreign currency and then selling the same currency at a higher exchange rate.' Narita airport's own page lists yen-to-foreign-currency sales at its private counters (GPA, Travelex, two banks)."
+    },
+    {
+     "claim": "Wrong choice: a dollar is worth more than a yen, so he gains on each",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bureau_de_change",
+     "note": "False: he gives about 140 yen for each; his gain is the gap between his two rates."
+    },
+    {
+     "claim": "Wrong choice: the airport pays him for each visitor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bureau_de_change",
+     "note": "False: the pay is in the rates or a commission taken from customers."
+    },
+    {
+     "claim": "Wrong choice: he can hand them in to the government for new yen",
+     "result": "ok",
+     "source": "https://www.boj.or.jp/en/about/services/bn/index.htm",
+     "note": "The Bank of Japan's counter service changes damaged or old YEN cash; foreign cash is dealt in by banks and changers. No page was found that says in so many words that the bank refuses foreign notes."
+    },
+    {
+     "claim": "Context: a family bound for Hawaii pays a few more yen for each dollar than Nora was given",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bureau_de_change",
+     "note": ""
+    }
+   ]
+  },
+  "ca885d3b76": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an exchange rate is the price of one money in another; 17.50 beside 'US dollar' is pesos for one dollar",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Exchange_rate",
+     "note": ""
+    },
+    {
+     "claim": "Mexico writes the peso with the sign $",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexican_peso",
+     "note": ""
+    },
+    {
+     "claim": "17.50 pesos to the dollar was a real level in 2023",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/releases/h10/hist/dat00_mx.htm",
+     "note": "For example 17.4976 on June 2 and 17.4958 on September 26, 2023; the year's average was 17.73."
+    },
+    {
+     "claim": "Sums: 340 pesos is a little under twenty dollars; read the other way it is nearly six thousand",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/releases/h10/hist/dat00_mx.htm",
+     "note": "Python: 340 / 17.50 = 19.43; 340 x 17.50 = 5,950."
+    },
+    {
+     "claim": "Wrong choices: dollars for one peso; a fee; the year's rise in prices",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Exchange_rate",
+     "note": "All false of a rate on a bank's board."
+    }
+   ]
+  },
+  "21b2bc173b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Savers bought francs in 2011 as a safe place; the bank feared for exports",
+     "result": "ok",
+     "source": "https://www.swissinfo.ch/eng/business/swiss-national-bank-scraps-exchange-rate-ceiling/41217364",
+     "note": ""
+    },
+    {
+     "claim": "From September 6, 2011 the Swiss National Bank held the franc at 1.20 to the euro, ready to buy foreign money 'in unlimited quantities' and pay in francs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Swiss_franc",
+     "note": ""
+    },
+    {
+     "claim": "It stopped on January 15, 2015 with no warning",
+     "result": "ok",
+     "source": "https://www.swissinfo.ch/eng/business/swiss-national-bank-scraps-exchange-rate-ceiling/41217364",
+     "note": "'Caught markets by surprise'; its vice-chairman had defended the cap that Monday."
+    },
+    {
+     "claim": "Key: the franc jumped, since many wanted it and the bank no longer sold it without limit",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Swiss_franc",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: it fell (twice); goods made in Switzerland were worth more",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Swiss_franc",
+     "note": "It rose; a smaller supply lifts a price; nothing about Swiss goods changed that morning."
+    },
+    {
+     "claim": "Context: by evening a franc bought about a fifth more euros",
+     "result": "ok",
+     "source": "https://www.swissinfo.ch/eng/swiss-shoppers-lured-by-snb-bargains-get-extra-trams-to-germany/41220382",
+     "note": "Counts of the close differ: 15 percent (EUobserver, 1.04 to the euro) to 23 percent (Wikipedia). The 20 percent comes from this page, which was written the next day: 'By the next morning' would be the exact form. 'About a fifth' stands either way."
+    },
+    {
+     "claim": "Context: Swiss shoppers crowded the trams from Basel into Germany",
+     "result": "ok",
+     "source": "https://www.swissinfo.ch/eng/swiss-shoppers-lured-by-snb-bargains-get-extra-trams-to-germany/41220382",
+     "note": "High demand reported and more trams run; Tram 8 crosses the border."
+    },
+    {
+     "claim": "Context: quotation 'a tsunami', by the head of Swatch",
+     "result": "ok",
+     "source": "https://www.swissinfo.ch/eng/bloomberg/swiss-exporters-face--tsunami--after-snb-unexpectedly-drops-cap/41217736",
+     "note": "Nick Hayek: 'Today's SNB action is a tsunami; for the export industry and for tourism'. In the context 'it' follows the shoppers on the trams; 'called the bank's act' would be plainer."
+    }
+   ]
+  },
+  "4166187d82": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Books carried a lower American price beside a higher Canadian one",
+     "result": "ok",
+     "source": "https://publishersweekly.com/pw/print/20071203/10542-american-houses-contend-with-rising-canadian-dollar.html",
+     "note": ""
+    },
+    {
+     "claim": "A newspaper called it 'book rage'; some were said to have thrown books",
+     "result": "ok",
+     "source": "https://publishersweekly.com/pw/print/20071203/10542-american-houses-contend-with-rising-canadian-dollar.html",
+     "note": "The Globe and Mail; 'turn books into projectiles'. A bookseller's own account of thrown books: https://publishersweekly.com/pw/print/20080526/2776-canadian-publishing.html"
+    },
+    {
+     "claim": "For years few buyers in Canada minded",
+     "result": "ok",
+     "source": "https://publishersweekly.com/pw/print/20060529/7750-canada-tale-of-the-90-loonie.html",
+     "note": "In May 2006 customers were only 'beginning to complain', so the anger began over a year before the fall of 2007. The stem's words still hold for the years before."
+    },
+    {
+     "claim": "The covers had been printed months before",
+     "result": "ok",
+     "source": "https://www.publishersweekly.com/pw/print/20060710/8950-canadian-dollar-is-up-who-bears-the-burden.html",
+     "note": "Prices set 'up to six months in advance'."
+    },
+    {
+     "claim": "No shop had raised a price",
+     "result": "ok",
+     "source": "https://publishersweekly.com/pw/print/20071203/10542-american-houses-contend-with-rising-canadian-dollar.html",
+     "note": "Every report found is of prices cut, none of a price raised."
+    },
+    {
+     "claim": "Key: the Canadian dollar had risen, so a Canadian now paid more than an American",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Canadian_dollar",
+     "note": "At one for one the higher number is more money. By 2006, at about 90 cents, he already paid somewhat more; 'now' is still true."
+    },
+    {
+     "claim": "Wrong choices: it had fallen (twice); Canadians had fewer dollars to spend",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Canadian_dollar",
+     "note": "All false."
+    },
+    {
+     "claim": "Context: about 62 American cents early in 2002; a whole American dollar on September 20, 2007, first since 1976",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Canadian_dollar",
+     "note": "61.79 cents on January 21, 2002; last at par on November 25, 1976."
+    }
+   ]
+  },
+  "cd296cec08": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "In October 2022 the yen fell to its lowest in 32 years",
+     "result": "ok",
+     "source": "https://nippon.com/en/japan-data/h01477",
+     "note": "Past 150 on October 20, last seen in August 1990."
+    },
+    {
+     "claim": "One yen bought about a quarter less of a dollar than a year before",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+     "note": "114.24 on October 20, 2021 and 149.82 on October 20, 2022: 23.7 percent less (Python)."
+    },
+    {
+     "claim": "Prices in Japan had gone up only a little",
+     "result": "ok",
+     "source": "https://nippon.com/en/japan-data/h01512",
+     "note": "3.7 percent in the year to October 2022: small beside a quarter."
+    },
+    {
+     "claim": "Key: the trip costs her less, since her dollars buy more yen",
+     "result": "ok",
+     "source": "https://www.frommers.com/blogs/passportable/a-weak-yen-is-making-japan-vacations-cheaper-than-they-ve-been-in-30-years/",
+     "note": "Headline seen in a search extract; the sum bears it out."
+    },
+    {
+     "claim": "She could go: Japan let single travelers in again from October 11, 2022",
+     "result": "ok",
+     "source": "https://www.aljazeera.com/economy/2022/9/23/japan-to-reopen-to-mass-tourism-from-october",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: more (twice); the same",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+     "note": "A yen buys about 4 percent less in Japan, but each dollar brings about 31 percent more yen."
+    },
+    {
+     "claim": "Context: 115 at the start of 2022, 150 that October; 15,000 yen went from about 130 dollars to 100",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+     "note": "115.27 on January 3, 2022. Python: 130.13 and 100."
+    },
+    {
+     "claim": "Context: Japan's exports can get cheaper for American buyers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Exchange_rate",
+     "note": "'A depreciation of a currency makes exports cheaper and imports more expensive.'"
+    }
+   ]
+  },
+  "0c86a74eb6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Planes are priced in dollars",
+     "result": "ok",
+     "source": "https://flightglobal.com/the-yen-factor/9108.article",
+     "note": "Seen in a search extract: 'aircraft are priced and valued in dollars'."
+    },
+    {
+     "claim": "'As is usual for planes, the contract gives the price in dollars, and neither side may change it'",
+     "result": "uncertain",
+     "source": "https://www.sec.gov/Archives/edgar/data/12927/000001292718000007/a201712dec3110k.htm",
+     "note": "The dollars are usual; a price that cannot change is not. Boeing's own yearly report says that it sells planes under 'firm fixed-price aircraft sales contracts with indexed price escalation clauses', so the dollars due normally rise with American costs before delivery (also Reuters, https://www.ibtimes.com/analysis-jetmakers-inflation-shield-no-match-soaring-costs-3505058). As written, 'usual' can be read over both halves. Fix: 'The contract gives the price in dollars, as is usual for planes. In this one the number of dollars is fixed, and neither side may change it.'"
+    },
+    {
+     "claim": "One dollar cost 110 yen in the summer of 2021 and 150 in October 2023",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+     "note": "110.05 on July 15 and August 31, 2021; 149.57 on October 16, 2023."
+    },
+    {
+     "claim": "Key: higher than planned, though Boeing gets no more dollars",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+     "note": "True of the contract the stem sets out: 36 percent more yen."
+    },
+    {
+     "claim": "Wrong choices: lower; the same; Boeing is paid more dollars",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+     "note": "False by the stem's terms. The last would be the ordinary case under an escalation clause, one more reason to make the fixed sum this contract's own."
+    },
+    {
+     "claim": "Context: Japan asked in 2023 for 17 big helicopters, not 34; each cost about a third more; about half of the rise came from the weaker yen",
+     "result": "ok",
+     "source": "https://www.cnbc.com/2023/11/03/weak-yen-forces-japan-to-shrink-historic-military-spending-plan.html",
+     "note": "Reuters: about 15 billion yen each in December 2022, about 5 billion more by August 2023. The speaker is 'one government source', so 'an official' is fair."
+    }
+   ]
+  },
+  "8937f05c7b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "A coffee in Tokyo for 400 yen, about $3.50, in 2021",
+     "result": "ok",
+     "source": "https://archives.lincolndailynews.com/2021/Oct/14/NEWS/business_j.shtml",
+     "note": "Reuters, October 14, 2021."
+    },
+    {
+     "claim": "Japan: what cost 100 yen in 1995 cost about 104 in 2021",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/JPNCPIALLMINMEI",
+     "note": "Yearly averages 97.64 and 101.56: 104.0. January to January also gives 104."
+    },
+    {
+     "claim": "America: what cost $100 in 1995 cost about $174 in 2021",
+     "result": "error",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": "$174 is right only from January 1995 to January 2021 (150.3 to 261.582). The stem says '2021', and American prices rose fast that year. By yearly averages (152.4 to 271.0) it is $178; by October 2021, the month in which 400 yen was $3.50, it is $180 from October 1995 and $184 from January 1995. Fix: 'about $178'. The yen's 104 stays, and the key is untouched. Correct fact F28 too."
+    },
+    {
+     "claim": "Key: the yen kept its worth better from 1995 to 2021",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS",
+     "note": "Up 4 percent against 78 percent."
+    },
+    {
+     "claim": "Wrong choices: one dollar buys over a hundred yen; American prices rose more; the coffee costs the same",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS",
+     "note": "True as facts, false as reasons for the answer each gives."
+    },
+    {
+     "claim": "Context: a yen was worth a little less than a penny in 2021",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+     "note": "0.88 to 0.91 of a cent at the rates of July and October."
+    }
+   ]
+  },
+  "227da82461": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Banks were failing in 1998 and 1999; the central bank made huge amounts of new sucres to lend to them",
+     "result": "ok",
+     "source": "https://newbagehot.yale.edu/docs/ecuador-blanket-guarantee-1998",
+     "note": "Emergency loans near 30 percent of the money base by September 1998; a former head of the central bank wrote of a 'massive' printing. The International Monetary Fund: the money base grew 136 percent in 1999."
+    },
+    {
+     "claim": "Prices leaped",
+     "result": "ok",
+     "source": "https://www.imf.org/external/np/sec/pn/2000/pn0075.htm",
+     "note": "52 percent in 1999."
+    },
+    {
+     "claim": "In 1999 the sucre lost two thirds of its worth in dollars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ecuadorian_sucre",
+     "note": "67 percent; the Fund's 'depreciation of 200 percent' is the same thing counted from the dollar's side."
+    },
+    {
+     "claim": "President Jamil Mahuad announced the change in January 2000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ecuadorian_sucre",
+     "note": "January 9. He was ousted on January 21, and his successor carried it through."
+    },
+    {
+     "claim": "'The United States had signed no agreement with him and promised nothing'",
+     "result": "uncertain",
+     "source": "https://fortune.com/2026/10/13/dollarization-ecuador-rafael-correa-currency-venezuela-argentina-latin-america/",
+     "note": "'No agreement' is sourced (Lawrence Summers, https://archive.globalpolicy.org/pmscs/30433.html). 'Promised nothing' is not: no page says it, and it hides that President Clinton and Summers 'had encouraged the move', and that Clinton telephoned Mahuad before the speech to express his support (https://wsws.org/en/articles/2000/01/ecua-j13.html). What the sources do give is that Washington would not stand behind such a country's banks. Fix: 'The United States had signed no agreement with him, and it would not stand behind Ecuador's banks or its debts.'"
+    },
+    {
+     "claim": "Key: Ecuador's own rulers could not make more dollars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ecuadorian_centavo_coins",
+     "note": "Ecuador mints its own centavo coins, at par with American cents, but issues no notes. Fair at this grade."
+    },
+    {
+     "claim": "Wrong choices: its central bank would print dollars with care; a dollar was worth thousands of sucres; Americans would pay its debts",
+     "result": "ok",
+     "source": "https://archive.globalpolicy.org/pmscs/30433.html",
+     "note": "The first and third are false; the second is true but no reason for trust."
+    },
+    {
+     "claim": "Context: 25,000 sucres to the dollar, five million for 200 dollars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ecuadorian_sucre",
+     "note": "Python: 200."
+    },
+    {
+     "claim": "Context: many disliked it at first",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1998%E2%80%931999_Ecuador_economic_crisis",
+     "note": "'Unpopular'. An economist at the Minneapolis Fed recalled little public concern; 'many' stands."
+    },
+    {
+     "claim": "Context: prices settled within a few years; still the dollar over twenty years later",
+     "result": "ok",
+     "source": "https://www.riotimesonline.com/brazil-news/opinion-editorial/opinion/opinion-ecuador-vs-argentina-lessons-from-dollarization-as-a-tool-to-end-inflation/",
+     "note": "Search extract: 37.7 percent in 2001, 12.5 in 2002, 7.9 in 2003, 2.7 in 2004. Fortune (2026) has the dollar still in use, with about nine in ten in favor."
+    }
+   ]
+  },
+  "dc9a1c4010": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Until the end of 2001 the six countries had their own notes; from January 2002 all six used the euro",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Euro",
+     "note": "The old notes stayed good beside the euro for up to two months. Portugal to Germany by the route given crosses five borders."
+    },
+    {
+     "claim": "Drivers were given money of many countries before the euro, and one money after",
+     "result": "ok",
+     "source": "https://archive.commercialmotor.com/article/3rd-january-2002/37/e--day-is-here-at-last-the-electronic-or-virtual-e",
+     "note": "Seen in search extracts only (also the issue of May 28, 1998)."
+    },
+    {
+     "claim": "Key: each booth had given him a little less than it took",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/business/foreign-exchange-need-not-be-a-costly-business-for-travellers-1.308653",
+     "note": "May 18, 2001: banks and booths still charged commission and handling fees on the euro countries' notes, mostly 2 to 4 percent."
+    },
+    {
+     "claim": "Wrong choice: one euro was worth more than a franc or a mark",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Euro",
+     "note": "True as a fact (6.56 francs, 1.96 marks), false as the reason: he had fewer euros."
+    },
+    {
+     "claim": "Wrong choice: the notes from each booth had lost worth as he drove",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Euro",
+     "note": "False: from January 1, 1999 the rates among the six were fixed for good."
+    },
+    {
+     "claim": "Wrong choice: fuel had to cost the same in every euro country",
+     "result": "ok",
+     "source": "https://www.transportenvironment.org/articles/climate-benefits-measure-stop-fuel-tourism",
+     "note": "False: a 'large range in diesel taxes' sent truckers far out of their way for cheaper fuel."
+    },
+    {
+     "claim": "Context: 'A booth sells each money for more than it will pay to buy it back, and it lives on the gap'",
+     "result": "uncertain",
+     "source": "https://www.europarl.europa.eu/workingpapers/econ/pdf/114_en.pdf",
+     "note": "True of booths in general, not of these six moneys in the last three years before the euro notes: from 1999 their rates were fixed and the gap between buying and selling rates was dropped, with the charge shown apart as a fee (European Parliament paper, search extract; the page refused the fetch). The stem's story runs to the end of 2001. Fix: 'A booth lives on what it keeps back, by a fee or by selling each money for more than it pays for it.'"
+    },
+    {
+     "claim": "Context: five booths that each keep three parts in a hundred take about a seventh",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/business/foreign-exchange-need-not-be-a-costly-business-for-travellers-1.308653",
+     "note": "Python: 1 - 0.97^5 = 14.1 percent; a seventh is 14.3."
+    },
+    {
+     "claim": "Context: twelve countries gave up their notes and coins in 2002",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Euro",
+     "note": ""
+    }
+   ]
+  },
+  "82a370ff19": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Economist began the list in 1986, half as a joke",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Big_Mac_Index",
+     "note": "September 1986, by Pam Woodall; 'semi-humorous'."
+    },
+    {
+     "claim": "Each year it gives the price of a Big Mac in many countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Big_Mac_Index",
+     "note": "Now usually twice a year (Grokipedia); 'each year' is still true."
+    },
+    {
+     "claim": "Argentina's prices were climbing fast in 2012, and outside economists called the official figure far too low",
+     "result": "ok",
+     "source": "https://en.mercopress.com/2012/02/08/why-you-can-t-find-a-big-mac-on-argentina-s-mc-donald-s-menu",
+     "note": "Official: under 10 percent; private: more than double that, up to 25."
+    },
+    {
+     "claim": "Off the menu boards, but sold to anyone who asked for about a third less than other meals",
+     "result": "ok",
+     "source": "https://theworld.org/stories/2013/08/15/how-big-mac-can-hide-inflation",
+     "note": "The Big Mac meal was 22 pesos and others began at 33: a third (the page says 30 percent off)."
+    },
+    {
+     "claim": "Reporters wrote that the government had pressed the company",
+     "result": "ok",
+     "source": "https://slate.com/business/2012/05/why-big-macs-are-cheap-in-argentina.html",
+     "note": "'Leaned on Argentina's McDonaldses.'"
+    },
+    {
+     "claim": "Key: Argentina's own count of prices would look right abroad",
+     "result": "ok",
+     "source": "https://slate.com/business/2012/05/why-big-macs-are-cheap-in-argentina.html",
+     "note": "The page gives this motive: the list was an outside check on the official figures."
+    },
+    {
+     "claim": "Wrong choices: meat for the poor; other shops lowering theirs; visitors",
+     "result": "ok",
+     "source": "https://en.mercopress.com/2012/02/08/why-you-can-t-find-a-big-mac-on-argentina-s-mc-donald-s-menu",
+     "note": "No source gives any of them as a gain; other meals stayed a third or more dearer."
+    },
+    {
+     "claim": "Context: the Big Mac is nearly the same burger everywhere",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Big_Mac_Index",
+     "note": "India sells a chicken one; 'nearly the same almost everywhere' would be exact."
+    },
+    {
+     "claim": "Context: an economist was sure that Guillermo Moreno, the commerce secretary, had leaned on McDonald's",
+     "result": "ok",
+     "source": "https://theworld.org/stories/2013/08/15/how-big-mac-can-hide-inflation",
+     "note": "Miguel Angel Boyano: 'I'm 100 percent sure they told the guys at McDonalds'; the page names Moreno as the man who did such things."
+    },
+    {
+     "claim": "Context: the company said that it only wanted to show off its new burgers",
+     "result": "ok",
+     "source": "https://en.mercopress.com/2012/02/08/why-you-can-t-find-a-big-mac-on-argentina-s-mc-donald-s-menu",
+     "note": "'Just marketing new products, like a Triple Mac.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys are true and every wrong choice is wrong in its stem. One wrong number (Ben's $174 should be $178) and three loose claims, each mended by a sentence: Boeing's fixed price called usual, 'promised nothing' in Ecuador, and the booth's gap in the context of Paulo's trip. Pages that refused the fetch and were seen only as search extracts are named in the notes."
+}

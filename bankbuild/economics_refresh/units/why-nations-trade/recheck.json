@@ -1,0 +1,120 @@
+{
+ "unit": "why-nations-trade",
+ "questions": {
+  "c1c8e71aca": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.fruitnet.com/eurofruit/chilean-cherry-exports-set-new-record/248764.article",
+    "https://www.producereport.com/article/china-sees-continued-growth-cherry-production-imports"
+   ]
+  },
+  "34b35df47f": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.econlib.org/library/Enc/FreeTrade.html",
+    "https://en.seafood.no/countrypages/spain/"
+   ]
+  },
+  "50aa980d2b": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://swissinfo.ch/eng/business/swiss-chocolate-sales-pick-up-again/47473814",
+    "https://www.chocosuisse.ch/en/beitrag/schweizer-schokolade-2021-auf-erholungskurs-aber-noch-unter-vorkrisen-niveau",
+    "https://www.chocosuisse.ch/publicassets/CHOCOSUISSE/Dateien/Unterrichtsmaterial/Bulletin/Chocosuisse-Bulletin-2024_eng_fuer-PDF_neu.pdf"
+   ]
+  },
+  "3252c0e56a": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://bbbfin.blogspot.com/2011/12/how-iphone-widens-us-trade-deficit-with.html"
+   ]
+  },
+  "ab76cd6b39": {
+   "verdict": "pass",
+   "why": "The scene reader's 'thin' is still open: the cold-air choice looks fair to a reader who knows of computer halls, and nothing in the stem leads to the rivers. Two clauses mend it: the bath must be kept very hot (so cold air is no help), and the land is wet and mountainous (so its rivers fall far).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Iceland has no ore for aluminum.",
+     "new": "Iceland, a wet land of mountains, has no ore for aluminum."
+    },
+    {
+     "where": "question",
+     "old": "put the powder in a hot, melted bath and run",
+     "new": "put the powder in a melted bath, which must be kept very hot, and run"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aluminium_smelting",
+    "https://en.wikipedia.org/wiki/Geography_of_Iceland",
+    "https://en.vedur.is/knowledge-1/nr/2910",
+    "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/hydropower-expansion-and-improved-management-in-response-to-increased-glacier-melt-in-iceland/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Iceland has no ore for aluminum.",
+     "new": "Iceland, a wet land of mountains, has no ore for aluminum."
+    },
+    {
+     "where": "question",
+     "old": "put the powder in a hot, melted bath and run",
+     "new": "put the powder in a melted bath, which must be kept very hot, and run"
+    }
+   ],
+   "was": "5474f377c0"
+  },
+  "71bd753bbc": {
+   "verdict": "pass",
+   "why": "The facts and the key are sound. The stem opens with the date, which the Chronicler voice forbids; the year moves behind the person.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "It is 2010, and Nell is about to order a new car from a dealer in her Ohio town.",
+     "new": "Nell is about to order a new car from a dealer in her Ohio town. The year is 2010."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Fusion_(Americas)",
+    "https://www.cbsnews.com/news/the-top-american-made-cars-are-japanese"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "It is 2010, and Nell is about to order a new car from a dealer in her Ohio town.",
+     "new": "Nell is about to order a new car from a dealer in her Ohio town. The year is 2010."
+    }
+   ],
+   "was": "96735c252e"
+  },
+  "df5f06d468": {
+   "verdict": "pass",
+   "why": "Passes. The mend makes plain that the silk, not the tea, had gone to the weavers, and that it was silk of earlier years.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "much of which weavers in Japan's own cities had used before",
+     "new": "much of which used to go to weavers in Japan's own cities"
+    }
+   ],
+   "sources": [
+    "https://www.sciencedirect.com/science/article/abs/pii/S0889158310000444",
+    "https://onlinelibrary.wiley.com/doi/full-xml/10.1111/rode.12082",
+    "https://microeconomicinsights.org/?p=1555",
+    "https://visualizingcultures.mit.edu/yokohama/yb_essay04.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "much of which weavers in Japan's own cities had used before",
+     "new": "much of which used to go to weavers in Japan's own cities"
+    }
+   ],
+   "was": "0181406acb"
+  }
+ }
+}
