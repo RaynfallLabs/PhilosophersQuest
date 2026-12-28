@@ -48,70 +48,6 @@
    ]
   }
  },
- "8250180657": {
-  "first": {
-   "question": "Representative Albert Johnson and Senator David Reed wrote the Immigration Act of 1924, and the Ku Klux Klan, which had millions of members by then, was all for it. The law barred nearly everyone from Asia. To most other countries it gave a yearly limit: 2 percent of the people born there whom the census had counted in the United States in 1890, before most Italians, Poles and Russian Jews had come. But it left some countries with no limit at all. Which country was one of them?",
-   "answer": "Mexico",
-   "choices": [
-    "Great Britain",
-    "Mexico",
-    "Germany",
-    "Greece"
-   ],
-   "context": "Growers in the Southwest depended on Mexican workers, and members of Congress from those states would not vote for a limit on them, so the law set none for people born in Mexico, Canada and the other independent countries of the Americas. Germany was allowed 51,227 people a year, Great Britain and Northern Ireland 34,007, Italy 3,845 and Greece 100. About 200,000 Italians had come each year before the First World War. Johnson and Reed used the count of 1890, and not a newer one, because it favored northern and western Europe. The Klan's men whipped and killed Black Americans in those years, and its leaders also preached against Catholics, Jews and immigrants. Japan's government protested against the ban on its people."
-  },
-  "first_hash": "a88687039e",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "a88687039e",
-    "was": {
-     "question": "Representative Albert Johnson and Senator David Reed wrote the Immigration Act of 1924, and the Ku Klux Klan, which had millions of members by then, was all for it. The law barred nearly everyone from Asia. To most other countries it gave a yearly limit: 2 percent of the people born there whom the census had counted in the United States in 1890, before most Italians, Poles and Russian Jews had come. But it left some countries with no limit at all. Which country was one of them?",
-     "answer": "Mexico",
-     "choices": [
-      "Great Britain",
-      "Mexico",
-      "Germany",
-      "Greece"
-     ],
-     "context": "Growers in the Southwest depended on Mexican workers, and members of Congress from those states would not vote for a limit on them, so the law set none for people born in Mexico, Canada and the other independent countries of the Americas. Germany was allowed 51,227 people a year, Great Britain and Northern Ireland 34,007, Italy 3,845 and Greece 100. About 200,000 Italians had come each year before the First World War. Johnson and Reed used the count of 1890, and not a newer one, because it favored northern and western Europe. The Klan's men whipped and killed Black Americans in those years, and its leaders also preached against Catholics, Jews and immigrants. Japan's government protested against the ban on its people."
-    },
-    "why": "KEY CHANGED. The stem told of a law that favored the older immigrants, so it led to Great Britain and left the reader asking why Mexico was free. That Mexico had no limit is told now, with who would not vote for one, and the question asks why."
-   },
-   {
-    "round": "p19",
-    "from": "8250180657",
-    "was": {
-     "question": "Representative Albert Johnson and Senator David Reed wrote the Immigration Act of 1924, and the Ku Klux Klan, which had millions of members by then, was all for it. The law barred nearly everyone from Asia. It gave most other countries a yearly limit, worked out from the census of 1890, before most Italians, Poles and Russian Jews had come, so that few more of them could come now. Yet it set no limit at all for Mexico, though tens of thousands of Mexicans were crossing the border each year. Some members of Congress wanted to limit them too, but members from the western states would not vote for that. Why not?",
-     "answer": "Growers there needed Mexican workers",
-     "choices": [
-      "Mexico had fought beside America in the war",
-      "Growers there needed Mexican workers",
-      "A treaty had promised Mexicans free entry",
-      "Mexico had agreed to hold its people back"
-     ],
-     "context": "\"We are totally dependent\" on Mexico for labor, said the president of the Los Angeles Chamber of Commerce. Those who wanted to close the door had to leave Mexico out or get no limits at all. The law set none for Canada or the other independent countries of the Americas either. Johnson and Reed used the count of 1890, and not a newer one, because it favored northern and western Europe: Germany was allowed 51,227 people a year, Great Britain and Northern Ireland 34,007, Italy 3,845 and Greece 100. The Klan's men whipped and killed Black Americans in those years, and its leaders also preached against Catholics, Jews and immigrants."
-    },
-    "why": "date of the quotation (checker)"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem tells of a law that favors the older kind of immigrant, so it leads me to Great Britain, and it never says why any country was left free. Say, for example: farmers and railroads in the Southwest had told Congress that they could not do without workers from next door. Or ask why Mexico had no limit."
-  },
-  "check": {
-   "of": "418a66083dbf",
-   "round": "k8",
-   "verdict": "pass",
-   "why": "",
-   "note": "The quotation is from Senate hearings of 1928, four years after the law, so the context should say so: '\"We are totally dependent\" on Mexico for labor, the president of the Los Angeles Chamber of Commerce told senators in 1928.'",
-   "sources": [
-    "https://racism.org/articles/citizenship-rights/immigration-race-and-racism/9559-racial-animus?start=2",
-    "https://history.state.gov/milestones/1921-1936/immigration-act",
-    "https://www.ebsco.com/research-starters/history/immigration-act-1924"
-   ]
-  }
- },
  "1981bddc7c": {
   "first": {
    "question": "Calvin Coolidge was president in the best years of the 1920s, when families bought their first cars and radios, many of them on the installment plan, and the price of shares went up year after year. Then came the crash, and after it the Great Depression. Ludwig von Mises had written before the crash that every boom of this kind must end, and why. Friedrich Hayek, a younger economist from Vienna, carried his work on. In 1963 Murray Rothbard used it to explain America's boom. What did Rothbard show had caused both the boom and the crash?",
@@ -164,15 +100,95 @@
    "needs": "'Every boom of this kind': of what kind? Say that Mises had written of booms that run on easy borrowing and not on savings, and that somebody had set the borrowing going. The stem talks of rising shares, so the speculators look like the answer."
   },
   "check": {
-   "of": "2f9c4c020a3d",
-   "round": "k8",
+   "of": "baa4442ed0e2",
+   "round": "k10",
    "verdict": "pass",
    "why": "",
-   "note": "Mises, Rothbard's 61.8 percent and the New York bank's 6 percent (August 9, 1929) check. That was about eleven weeks before the crash: 'less than three months before' would be exact.",
+   "note": "New York's rate went to 6 percent in August 1929 (circular of August 8).",
    "sources": [
-    "https://fee.org/articles/great-myths-of-the-great-depression/",
-    "https://mises.org/online-book/essential-rothbard/7-austrian-economic-history",
-    "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929"
+    "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+    "https://fred.stlouisfed.org/data/M13009USM156NNBR",
+    "https://fraser.stlouisfed.org/title/federal-reserve-bank-new-york-circulars-466/938-rate-discount-15607"
+   ]
+  }
+ },
+ "8250180657": {
+  "first": {
+   "question": "Representative Albert Johnson and Senator David Reed wrote the Immigration Act of 1924, and the Ku Klux Klan, which had millions of members by then, was all for it. The law barred nearly everyone from Asia. To most other countries it gave a yearly limit: 2 percent of the people born there whom the census had counted in the United States in 1890, before most Italians, Poles and Russian Jews had come. But it left some countries with no limit at all. Which country was one of them?",
+   "answer": "Mexico",
+   "choices": [
+    "Great Britain",
+    "Mexico",
+    "Germany",
+    "Greece"
+   ],
+   "context": "Growers in the Southwest depended on Mexican workers, and members of Congress from those states would not vote for a limit on them, so the law set none for people born in Mexico, Canada and the other independent countries of the Americas. Germany was allowed 51,227 people a year, Great Britain and Northern Ireland 34,007, Italy 3,845 and Greece 100. About 200,000 Italians had come each year before the First World War. Johnson and Reed used the count of 1890, and not a newer one, because it favored northern and western Europe. The Klan's men whipped and killed Black Americans in those years, and its leaders also preached against Catholics, Jews and immigrants. Japan's government protested against the ban on its people."
+  },
+  "first_hash": "a88687039e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "a88687039e",
+    "was": {
+     "question": "Representative Albert Johnson and Senator David Reed wrote the Immigration Act of 1924, and the Ku Klux Klan, which had millions of members by then, was all for it. The law barred nearly everyone from Asia. To most other countries it gave a yearly limit: 2 percent of the people born there whom the census had counted in the United States in 1890, before most Italians, Poles and Russian Jews had come. But it left some countries with no limit at all. Which country was one of them?",
+     "answer": "Mexico",
+     "choices": [
+      "Great Britain",
+      "Mexico",
+      "Germany",
+      "Greece"
+     ],
+     "context": "Growers in the Southwest depended on Mexican workers, and members of Congress from those states would not vote for a limit on them, so the law set none for people born in Mexico, Canada and the other independent countries of the Americas. Germany was allowed 51,227 people a year, Great Britain and Northern Ireland 34,007, Italy 3,845 and Greece 100. About 200,000 Italians had come each year before the First World War. Johnson and Reed used the count of 1890, and not a newer one, because it favored northern and western Europe. The Klan's men whipped and killed Black Americans in those years, and its leaders also preached against Catholics, Jews and immigrants. Japan's government protested against the ban on its people."
+    },
+    "why": "KEY CHANGED. The stem told of a law that favored the older immigrants, so it led to Great Britain and left the reader asking why Mexico was free. That Mexico had no limit is told now, with who would not vote for one, and the question asks why."
+   },
+   {
+    "round": "p19",
+    "from": "8250180657",
+    "was": {
+     "question": "Representative Albert Johnson and Senator David Reed wrote the Immigration Act of 1924, and the Ku Klux Klan, which had millions of members by then, was all for it. The law barred nearly everyone from Asia. It gave most other countries a yearly limit, worked out from the census of 1890, before most Italians, Poles and Russian Jews had come, so that few more of them could come now. Yet it set no limit at all for Mexico, though tens of thousands of Mexicans were crossing the border each year. Some members of Congress wanted to limit them too, but members from the western states would not vote for that. Why not?",
+     "answer": "Growers there needed Mexican workers",
+     "choices": [
+      "Mexico had fought beside America in the war",
+      "Growers there needed Mexican workers",
+      "A treaty had promised Mexicans free entry",
+      "Mexico had agreed to hold its people back"
+     ],
+     "context": "\"We are totally dependent\" on Mexico for labor, said the president of the Los Angeles Chamber of Commerce. Those who wanted to close the door had to leave Mexico out or get no limits at all. The law set none for Canada or the other independent countries of the Americas either. Johnson and Reed used the count of 1890, and not a newer one, because it favored northern and western Europe: Germany was allowed 51,227 people a year, Great Britain and Northern Ireland 34,007, Italy 3,845 and Greece 100. The Klan's men whipped and killed Black Americans in those years, and its leaders also preached against Catholics, Jews and immigrants."
+    },
+    "why": "date of the quotation (checker)"
+   },
+   {
+    "round": "p25",
+    "from": "8250180657",
+    "was": {
+     "question": "Representative Albert Johnson and Senator David Reed wrote the Immigration Act of 1924, and the Ku Klux Klan, which had millions of members by then, was all for it. The law barred nearly everyone from Asia. It gave most other countries a yearly limit, worked out from the census of 1890, before most Italians, Poles and Russian Jews had come, so that few more of them could come now. Yet it set no limit at all for Mexico, though tens of thousands of Mexicans were crossing the border each year. Some members of Congress wanted to limit them too, but members from the western states would not vote for that. Why not?",
+     "answer": "Growers there needed Mexican workers",
+     "choices": [
+      "Mexico had fought beside America in the war",
+      "Growers there needed Mexican workers",
+      "A treaty had promised Mexicans free entry",
+      "Mexico had agreed to hold its people back"
+     ],
+     "context": "\"We are totally dependent\" on Mexico for labor, the president of the Los Angeles Chamber of Commerce told senators in 1928. Those who wanted to close the door had to leave Mexico out or get no limits at all. The law set none for Canada or the other independent countries of the Americas either. Johnson and Reed used the count of 1890, and not a newer one, because it favored northern and western Europe: Germany was allowed 51,227 people a year, Great Britain and Northern Ireland 34,007, Italy 3,845 and Greece 100. The Klan's men whipped and killed Black Americans in those years, and its leaders also preached against Catholics, Jews and immigrants."
+    },
+    "why": "no source gives his words a date (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem tells of a law that favors the older kind of immigrant, so it leads me to Great Britain, and it never says why any country was left free. Say, for example: farmers and railroads in the Southwest had told Congress that they could not do without workers from next door. Or ask why Mexico had no limit."
+  },
+  "check": {
+   "of": "db4f3eb3dffc",
+   "round": "k10",
+   "verdict": "fail",
+   "why": "The new circumstance in the context is not in any source. The page that prints 'We are totally dependent' (and the Supreme Court brief that it copies) gives the Los Angeles Chamber of Commerce president no date and no audience: it cites City of Inmates, p. 131, quoting Devra Weber, Dark Sweat, White Gold, p. 35. The Senate hearing of 1928 is the citation for the NEXT man on the page, the rancher Fred Bixby (Migra!, p. 30, quoting the hearings, pp. 24 and 26). The two were run together. Put either the old sentence back: '\"We are totally dependent\" on Mexico for labor, said the president of the Los Angeles Chamber of Commerce.' Or use the man who did tell senators: '\"The white man will not do the work,\" Fred Bixby, a California rancher, told senators in 1928.' The stem, key and choices are sound.",
+   "note": "Only the context fails. facts.md F31 and F66 should say that the 1928 date belongs to Bixby's words, not to the Chamber president's.",
+   "sources": [
+    "https://racism.org/articles/citizenship-rights/immigration-race-and-racism/9559-racial-animus?start=2",
+    "https://www.supremecourt.gov/DocketPDF/20/20-437/173626/20210331173526991_20-437%20Amici%20Brief.pdf",
+    "https://wbez.org/stories/mexican-immigrant-challenges-illegal-reentry-law/3524e803-4291-41ed-9b90-b3c18064eace"
    ]
   }
  }

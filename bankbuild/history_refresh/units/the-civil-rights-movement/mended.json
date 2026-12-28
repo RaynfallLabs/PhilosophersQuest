@@ -289,18 +289,18 @@
    "needs": "Say that Moton was the county's school for Black pupils and what it was like, for example: it had been built for 180 pupils, and the overflow sat in sheds covered with tar paper. Then the strike has a reason and the principal and the teachers' pay drop out."
   },
   "check": {
-   "of": "e55b8538334c",
-   "round": "k9",
+   "of": "5cec9a38ecfa",
+   "round": "k10",
    "verdict": "pass",
    "why": "",
-   "note": "The Park Service has the 180, the 450, the shacks and the lawyers' condition. In the context 'He had begun with law schools' follows 'died in 1950' and may be read as Hill for a moment; 'Houston had begun with law schools' is clearer. Taken from facts.md and not reopened: https://encyclopediavirginia.org/entries/moton-school-strike-and-prince-edward-county-school-closings/",
+   "note": "Only a name for a pronoun in the context, and it is clearer.",
    "sources": [
-    "https://www.nps.gov/brvb/learn/historyculture/virginia.htm",
-    "https://encyclopediavirginia.org/entries/moton-school-strike-and-prince-edward-county-school-closings/"
+    "https://encyclopedia.com/law/encyclopedias-almanacs-transcripts-and-maps/houston-charles-hamilton",
+    "https://www.pbs.org/beyondbrown/history/charleshouston.html"
    ]
   }
  },
- "163f586df9": {
+ "4dc6bc0ce5": {
   "first": {
    "question": "Orval Faubus, governor of Arkansas, used the state's National Guard in September 1957 to bar the Little Rock Nine, Black students whom a federal court had ordered Central High School to admit. He said that he feared a riot. President Eisenhower met him at Newport, Rhode Island, on September 14. What do the president's own notes say that he advised Faubus to do with the soldiers?",
    "answer": "Keep them there and let the nine in",
@@ -345,6 +345,22 @@
      "context": "Faubus had only to change their orders, Eisenhower told him, and the soldiers who had kept the nine out could keep a mob off. Faubus said that he would respect the court's order. Then a judge ruled that he must stop barring the nine, and he took the soldiers away instead. On September 23 a mob of more than a thousand gathered at the school. \"Mob rule cannot be allowed to override the decisions of our courts,\" the president told the country, and he took command of the Guard himself and sent about 1,000 paratroopers to see the nine in. The next fall Faubus closed all four of the city's high schools, but by his order the football games went on."
     },
     "why": "the danger was real (F81a); why somebody had to stand guard"
+   },
+   {
+    "round": "p25",
+    "from": "163f586df9",
+    "was": {
+     "question": "Nine Black students, known as the Little Rock Nine, were to start at Central High School in Little Rock, Arkansas, in September 1957, because a federal court had ordered the white school to admit them. Governor Orval Faubus sent the state's National Guard, soldiers under his own command, to keep them out. He said that he was only preventing a riot, and a crowd did scream threats at one of the nine when she came. President Eisenhower met with him on September 14. The president wanted the court obeyed and order kept at the school, and he wrote afterward that he did not want to see a governor humiliated. What did he advise Faubus to do with the soldiers?",
+     "answer": "Keep them there, but let the nine in",
+     "choices": [
+      "Send them home and let the nine in",
+      "Hand them over to federal command",
+      "Keep them there, but let the nine in",
+      "Keep them there until the court ruled again"
+     ],
+     "context": "Faubus had only to change their orders, Eisenhower told him, and the soldiers who had kept the nine out could keep a mob off. Faubus said that he would respect the court's order. Then a judge ruled that he must stop barring the nine, and he took the soldiers away instead. On September 23 a mob of more than a thousand gathered at the school. \"Mob rule cannot be allowed to override the decisions of our courts,\" the president told the country, and he took command of the Guard himself and sent about 1,000 paratroopers to see the nine in. The next fall Faubus closed all four of the city's high schools, but by his order the football games went on."
+    },
+    "why": "the danger without a nod to him (checker)"
    }
   ],
   "first_reading": {
@@ -352,13 +368,13 @@
    "needs": "Sending the soldiers home and keeping them there both let the nine in, and the stem does not choose between them. Give the president's reasoning, for example: Eisenhower wanted the court obeyed without shaming the governor, and he took him at his word about the riot. Or ask what Eisenhower did when Faubus took the Guard away and a mob came."
   },
   "check": {
-   "of": "856a4aa8652c",
-   "round": "k9",
+   "of": "8eff138c5977",
+   "round": "k10",
    "verdict": "pass",
    "why": "",
-   "note": "Taken from facts.md and not reopened: https://home.nps.gov/people/dwight-eisenhower-and-the-central-high-crisis.htm",
+   "note": "True: the crowd closed in on Elizabeth Eckford, and one voice called to 'Drag her over this tree'. Polish: 'a crowd did scream threats' lends Faubus's plea more than the record does, for his soldiers turned her back into that crowd, and the judge found on September 20 that he had not used them to prevent violence. 'He said that he was only preventing a riot. A crowd screamed threats at one of the nine when she came, and his soldiers turned her away.' gives the same danger without the nod.",
    "sources": [
-    "https://docsteach.org/document/diary-eisenhower-faubus/",
+    "https://en.wikipedia.org/wiki/Elizabeth_Eckford",
     "https://home.nps.gov/people/dwight-eisenhower-and-the-central-high-crisis.htm"
    ]
   }

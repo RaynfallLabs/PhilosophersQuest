@@ -264,7 +264,7 @@
    ]
   }
  },
- "7c0b90b572": {
+ "6b60045c23": {
   "first": {
    "question": "Miguel Hidalgo, a village priest in Mexico, rang his church bell before dawn on September 16, 1810 and called his people to rise against bad government, in the Cry of Dolores. Thousands of poor farmers and miners followed him. When they took the city of Guanajuato they killed creoles, the whites born in America, along with Spaniards. The king's soldiers shot Hidalgo the next year. Who led Mexico out of Spain's empire at last, in 1821?",
    "answer": "A creole officer who had fought Hidalgo's rebels",
@@ -325,6 +325,22 @@
      "context": "The reformers in Spain made the king bring back a constitution that cut his power, and it threatened the Church and great landowners too. Until then rich creoles had feared Hidalgo's crowd more than they disliked the king. Now a Mexico of their own looked safer to them than Spain. José María Morelos, a priest who had been Hidalgo's student, had led the rebels after him until the king's soldiers shot him in 1815. Iturbide made himself emperor in 1822, and he was gone within a year. No record of Hidalgo's words was made on the day, so every version of his call, the Cry of Dolores, comes from later."
     },
     "why": "says what the reformers did (F68a); the stem tells the rest"
+   },
+   {
+    "round": "p25",
+    "from": "7c0b90b572",
+    "was": {
+     "question": "Miguel Hidalgo, a village priest in Mexico, called his people to rise against Spain's government there in September 1810, and thousands of poor farmers and miners followed him. When they took the city of Guanajuato they killed creoles, the whites born in America, along with Spaniards. Most rich creoles took the king's side, and the king's soldiers shot Hidalgo the next year. One creole officer, Agustín de Iturbide, had turned down a high rank in Hidalgo's army and fought the rebels for years. By 1820 they held out only in the south. That year a revolt in Spain put reformers in power under the same king. They put Church lands up for sale, and they asked why priests and army officers should be judged only in courts of their own. In 1821 Iturbide changed sides and led Mexico out of Spain's empire. He promised a country with no religion but the Catholic one, and great landowners and men of the Church backed him. What did such people fear from Spain now?",
+     "answer": "An end to their old privileges",
+     "choices": [
+      "A new king sent from France",
+      "A sale of Mexico to Britain",
+      "An end to their old privileges",
+      "A war with the United States"
+     ],
+     "context": "The reformers in Spain had also made the king bring back a constitution that cut his power. Until then rich creoles had feared Hidalgo's crowd more than they disliked the king. Now a Mexico of their own looked safer to them than Spain. José María Morelos, a priest who had been Hidalgo's student, had led the rebels after him until the king's soldiers shot him in 1815. Iturbide made himself emperor in 1822, and he was gone within a year. No record of Hidalgo's words was made on the day, so every version of his call, the Cry of Dolores, comes from later."
+    },
+    "why": "closer to what they did (checker)"
    }
   ],
   "first_reading": {
@@ -332,15 +348,15 @@
    "needs": "Say that by 1820 the rebels were few, and that a new government in Spain had frightened the rich creoles and the Church, who had stood by the king till then. The priest who was once Hidalgo's student also needs ruling out, by a word that he was shot too."
   },
   "check": {
-   "of": "f8db7a4e81db",
-   "round": "k8",
+   "of": "29aeeca457f3",
+   "round": "k10",
    "verdict": "pass",
    "why": "",
-   "note": "The revolt of 1820, the same king (Ferdinand VII), the constitution forced on him and the fear for clerical and landed privilege all check. The three wrong choices are false by the record.",
+   "note": "The new sentence is true: the Cortes of 1820 suppressed the monastic orders and sold their property, and its decrees called the Church's and the army's fueros in question. 'They asked why' is weaker than what they did; 'they moved to take from priests and army officers the right to be judged only in courts of their own' would be closer.",
    "sources": [
-    "https://countrystudies.us/mexico/13.htm",
-    "https://en.wikipedia.org/wiki/Mexican_War_of_Independence",
-    "https://en.wikipedia.org/wiki/Plan_of_Iguala"
+    "https://es.wikipedia.org/wiki/Trienio_Liberal",
+    "https://signoshistoricos.izt.uam.mx/index.php/historicos/article/download/654/624",
+    "https://historicas.unam.mx/publicaciones/publicadigital/libros/clero/CNE006.pdf"
    ]
   }
  }

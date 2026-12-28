@@ -342,6 +342,22 @@
      "context": "A gallon cost about 26 cents in 1870, about 8 cents in 1885 and less than 6 cents by 1897. Refining that gallon cost Standard almost 3 cents in 1870 and less than half a cent in 1885, so it could sell for less than its rivals did and still make money. The one drop of solder, he said, saved $2,500 in the first year. Early in 1872 he and a few other big refiners also made a secret pact by which three railroads would pay the group for all the oil that its rivals shipped, but the oil producers found out, and it was dropped before any oil moved under it."
     },
     "why": "the right order of events (checker)"
+   },
+   {
+    "round": "p25",
+    "from": "1da6683206",
+    "was": {
+     "question": "John D. Rockefeller's company, Standard Oil, bought raw oil and refined it into kerosene, which Americans burned in their lamps. It refined no more than a tenth of the country's oil in 1870 and about nine-tenths by 1880. He bought out most of his rivals in Cleveland, and railroads secretly handed back part of his freight bill. He also hunted down waste. By his own account he once saw a machine seal cans of kerosene with forty drops of melted metal each, and had the plant try thirty-eight. A few cans leaked. With thirty-nine none did, so thirty-nine became the rule. By 1885 most of his rivals were gone, and he wrote to a partner that \"we are refining oil for the poor man and he must have it cheap and good.\" Was it cheap? What had happened to the price of kerosene since 1870?",
+     "answer": "It fell by about two-thirds",
+     "choices": [
+      "It rose by about two-thirds",
+      "It stayed about the same",
+      "It fell by about two-thirds",
+      "It more than doubled"
+     ],
+     "context": "A gallon cost about 26 cents in 1870, about 8 cents in 1885 and less than 6 cents by 1897. Refining that gallon cost Standard almost 3 cents in 1870 and less than half a cent in 1885, so it could sell for less than its rivals did and still make money. The one drop of solder, he said, saved $2,500 in the first year. Early in 1872 he and a few other big refiners also made a secret pact by which three railroads would pay the group for all the oil that its rivals shipped, but the oil producers found out, and it was dropped before any oil moved under it."
+    },
+    "why": "fits the question (checker); (checker)"
    }
   ],
   "first_reading": {
@@ -349,11 +365,11 @@
    "needs": "Nothing points to solder over tin or paint, so I can only guess. Say what he was watching: men sealed the lid of each can with drops of melted metal, and he asked how many drops they used. The prices and the rebates can go to make room."
   },
   "check": {
-   "of": "f1d86a10777b",
-   "round": "k8",
-   "verdict": "fail",
-   "why": "The new sentences turn the order of events around. 'He told a partner to remember that ... Did he keep to that once most of his rivals were gone?' makes his words a promise that came first and the price a test that came after. He wrote them in 1885, the last year of the question, when he had held about nine-tenths of the trade for five years and the price had already fallen. The quotation, the key and the choices are right. Words that put it right, in place of those two sentences and the question: 'By 1885 most of his rivals were gone, and he wrote to a partner that \"we are refining oil for the poor man and he must have it cheap and good.\" Was it cheap? What had happened to the price of kerosene since 1870?' Source: FEE article, which dates the letter to 1885 (so does the unit's own F67).",
-   "note": "",
+   "of": "9d0328201a4c",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "note": "The 1885 letter comes after the rivals were gone, so the order is right now. The question asks 'What had happened', so the choices would read better as 'It had fallen by about two-thirds', and so on.",
    "sources": [
     "https://fee.org/articles/john-d-rockefeller-and-the-oil-industry/"
    ]
