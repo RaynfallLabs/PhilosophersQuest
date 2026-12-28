@@ -115,5 +115,29 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b18"
+ },
+ "40e055adff": {
+  "retell": "The kea is a mountain bird of New Zealand with a long curved upper beak and feet with two toes forward and two back. Which bird group is it in?",
+  "guessed": [
+   "That it is a bird: beak and feet say so but the word is never used",
+   "That the toes settle it against hawks"
+  ],
+  "could_be": [
+   "parrots",
+   "birds of prey",
+   "cuckoos",
+   "woodpeckers",
+   "owls"
+  ],
+  "fits": {
+   "Woodpeckers": "no: two toes back fits, but not the hooked beak",
+   "Parrots": "could be: both the beak and the toes fit",
+   "Perching birds": "no: three toes forward and one back, and no hooked beak",
+   "Birds of prey": "no: the hooked beak fits, but not the toes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b21"
  }
 }

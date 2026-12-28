@@ -140,5 +140,28 @@
   "verdict": "gap",
   "needs": "Every choice fits as told. Give the finding that leads to the food: the same kind of frog, raised in a zoo on fruit flies and crickets, has hardly any poison in its skin.",
   "batch": "s1_b19"
+ },
+ "bb60f1fa00": {
+  "retell": "A stonefish looks like a lump of coral and has 13 spines with venom glands near the base. A wader steps on it. What pushes the venom into the foot?",
+  "guessed": [
+   "That the fish may or may not do something itself (squeeze a muscle)",
+   "How the venom gets from the gland to the tip (a groove in the spine)"
+  ],
+  "could_be": [
+   "the weight of the foot pressing on the glands",
+   "the fish's own muscles squeezing the glands",
+   "the fish jerking its back upward",
+   "pressure of the water"
+  ],
+  "fits": {
+   "The spine snapping off and leaking it in": "no: stout spines, and glands at the base",
+   "The fish's muscles, clenching round the glands": "could be, unless the stem says that the fish does nothing or that a dead one stings as well",
+   "The person's weight, squeezing the glands": "could be: stepping on it is what is told, and the fish lies still",
+   "The person's blood, washing it off the spine": "no: that would not force anything"
+  },
+  "left_asking": "Does the fish do nothing at all, then?",
+  "verdict": "thin",
+  "needs": "Muscles squeezing the glands, as a snake's do, fits what is told. Say that the fish does not strike or move, or that a dead stonefish stings just as badly.",
+  "batch": "s1_b21"
  }
 }

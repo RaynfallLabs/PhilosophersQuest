@@ -145,5 +145,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b16"
+ },
+ "f946f2fc17": {
+  "retell": "The largest living fish reaches 18 metres and more than 15 tonnes, and is a shark or a ray. Which?",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "the whale shark"
+  ],
+  "fits": {
+   "The whale shark": "could be: the known largest fish",
+   "The great white shark": "no: about six metres",
+   "The basking shark": "could be: second largest; no, if one knows, about ten metres",
+   "The giant manta ray": "no: wide, but not 18 metres long"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b22"
  }
 }

@@ -137,5 +137,50 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b14"
+ },
+ "c70d0d83d7": {
+  "retell": "Sawfish and sawshark look alike with their toothed saws, yet one is a ray and one a shark. What feature shows the sawfish is a ray?",
+  "guessed": [
+   "Nothing important: gills are what is tested"
+  ],
+  "could_be": [
+   "gill slits on the underside of the body",
+   "side fins joined to the head",
+   "a flat body",
+   "no whisker-like barbels",
+   "live young"
+  ],
+  "fits": {
+   "Two long whiskers hang from its saw": "could be: a feature that differs, but whiskers are not a mark of rays; the reader must know that the sawshark has them",
+   "Lost teeth on its saw grow back": "no: says nothing of rays",
+   "A venomous spine grows on its tail": "could be: stingrays have this, so a student may take it as the ray's mark; the stem does not say that sawfish lack it",
+   "Its gill slits open on its underside": "could be: the mark of rays that is taught"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "A venomous tail spine is what a student knows of rays, so it fits. Say that neither animal has a sting, or ask where on the body a ray differs from a shark, since both breathe by gill slits.",
+  "batch": "s1_b22"
+ },
+ "62116c7290": {
+  "retell": "The sea lamprey clings with its round mouth. It is neither eel nor shark, though its skeleton is cartilage. What does it lack that eels and sharks both have?",
+  "guessed": [
+   "Nothing: 'round mouth' points to jaws"
+  ],
+  "could_be": [
+   "jaws",
+   "paired fins",
+   "scales",
+   "a backbone of proper bones"
+  ],
+  "fits": {
+   "Gills": "no: it is a fish",
+   "Jaws": "could be: a round sucking mouth, and jawless fish are taught",
+   "Teeth": "could be to one who has not seen its mouth; no, for its rings of teeth are known",
+   "Eyes": "no: hagfish are nearly blind, but lampreys see"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b22"
  }
 }

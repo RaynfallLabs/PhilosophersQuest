@@ -112,5 +112,26 @@
   "verdict": "thin",
   "needs": "Flapping on is live until I am told what it costs. Say that such long, narrow wings are hard work to flap, and that the bird soon tires without wind to carry it.",
   "batch": "s1_b20"
+ },
+ "96f7c560c1": {
+  "retell": "A Cooper's hawk chases songbirds at speed through thick woods. What build of body suits this?",
+  "guessed": [
+   "That 'build' means wings and tail"
+  ],
+  "could_be": [
+   "short rounded wings and a long tail",
+   "long narrow wings",
+   "broad soaring wings and a short tail"
+  ],
+  "fits": {
+   "Long, narrow wings and a short tail": "no: these would hit the branches",
+   "Long, pointed wings and a long, forked tail": "no: that is a bird of open air",
+   "Short, pointed wings and a short tail": "could be: short wings fit between trees; the tail as a rudder must be reasoned",
+   "Short, rounded wings and a long tail": "could be: short to slip through, long tail to steer"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b22"
  }
 }

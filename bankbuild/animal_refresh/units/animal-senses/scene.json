@@ -134,5 +134,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b13"
+ },
+ "16562566be": {
+  "retell": "A golden eagle weighs as much as a big cat but sees a rabbit more than a kilometre off. How big are its eyes next to a person's?",
+  "guessed": [
+   "Whether size of eye is what makes for good sight: not told"
+  ],
+  "could_be": [
+   "about the same size",
+   "a bit smaller",
+   "twice as big",
+   "much smaller but sharper"
+  ],
+  "fits": {
+   "About half the size": "could be: the bird is small, and nothing told rules it out",
+   "About the same size": "could be: known fact of eagles; the sharp sight hints at big eyes",
+   "About twice the size": "could be to a child: such far sight; only a cat-sized head speaks against it",
+   "About a quarter the size": "could be by its size alone, but the sharp sight speaks against it"
+  },
+  "left_asking": "Is it the size that makes them so sharp?",
+  "verdict": "gap",
+  "needs": "A bare size that nothing leads to: half as big fits the small bird, twice as big fits the far sight. Tell that its eyes are about as big as a grown person's though the bird weighs less than a tenth as much, and ask what that does for it, or what it cannot do with eyes so big (turn them in its head).",
+  "batch": "s1_b22"
  }
 }

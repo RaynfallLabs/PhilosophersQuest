@@ -111,5 +111,28 @@
   "verdict": "gap",
   "needs": "The graft's own cells, or half and half, fit all that is said. Say that the patch was only a speck, far too small to supply a second body, and that a patch cut from anywhere else on the embryo just healed in and did nothing; then ask what this patch did to the cells around it.",
   "batch": "s1_b20"
+ },
+ "ecaee79355": {
+  "retell": "A frog's fertilised egg divides again and again into a ball of thousands of cells. How big is the ball compared with the egg?",
+  "guessed": [
+   "That the egg takes in no food in this time: not told, and it is what settles it",
+   "That the cells do not grow between divisions"
+  ],
+  "could_be": [
+   "about the same size",
+   "thousands of times bigger",
+   "twice as big",
+   "a little smaller"
+  ],
+  "fits": {
+   "About twice the size of the egg": "could be, unless the stem says that nothing is taken in",
+   "Much smaller than the egg was": "could be, if it used up food; not ruled out in words",
+   "Many times the size of the egg": "could be: more cells sounds like growth, and this is the trap being tested",
+   "About the same size as the egg": "could be: 'splits' suggests that each cell is a piece of the egg"
+  },
+  "left_asking": "Why does it not grow, with all that dividing?",
+  "verdict": "thin",
+  "needs": "Say that in this time the egg takes in no food and the cells do not stop to grow between one division and the next; without that, a much bigger ball is a fair guess.",
+  "batch": "s1_b21"
  }
 }
