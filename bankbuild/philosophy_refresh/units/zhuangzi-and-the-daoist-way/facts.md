@@ -150,7 +150,7 @@ be sure which was the dream and which was waking.
    https://en.wikisource.org/wiki/Chuang_Tzŭ_(Giles)/Chapter_2 ; https://zh.wikisource.org/wiki/莊子/齊物論 ; https://grokipedia.com/page/Zhuangzi_(book) ; https://en.wikipedia.org/wiki/Zhuang_Zhou
 
 F12. QUOTATION. THE HAPPY FISH, ch. 17 ("Autumn Floods"), Giles: on the bridge over the Hao, Zhuangzi said:
-"See how the minnows are darting about! That is the pleasure of fishes." "You not being a fish," said Hui
+"See how the minnows are darting about! That is the pleasure of fishes." "You not being a fish yourself," said Hui
 Tzŭ, "how can you possibly know in what consists the pleasure of fishes?" "And you not being I," retorted
 Chuang Tzŭ, "how can you know that I do not know?" ... and at the end: "I knew it from my own feelings on
 this bridge." SEP renders the reply: "You are not me, from whence do you know my not knowing fish at

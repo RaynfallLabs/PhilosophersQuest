@@ -1,76 +1,4 @@
 {
- "558f18403c": {
-  "first": {
-   "question": "Marcus Tullius Cicero, Rome's greatest orator, lost his part in governing Rome when Julius Caesar took sole power more than 2,000 years ago, and soon afterward his beloved daughter Tullia died. In the next two years he wrote most of his books of philosophy. What did he say he wrote them for?",
-   "answer": "To serve his country by bringing Greek wisdom into Latin",
-   "choices": [
-    "To win a post from the city's new masters by pleasing them",
-    "To serve his country by bringing Greek wisdom into Latin",
-    "To remind himself how to live, with no other reader in mind",
-    "To lead readers out of public life into a quiet, hidden one"
-   ],
-   "context": "Cicero, who had studied philosophy as a young man in Athens, wrote in On the Nature of the Gods that, kept from governing, he could still serve his country by setting out philosophy for his fellow citizens in Latin, and that the work eased his grief. Machiavelli hoped The Prince would win him a post with the Medici, Marcus Aurelius wrote his notes for himself alone, and Epicurus advised living unknown, away from public life."
-  },
-  "first_hash": "29af87aec7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "29af87aec7",
-    "was": {
-     "question": "Marcus Tullius Cicero, Rome's greatest orator, lost his part in governing Rome when Julius Caesar took sole power more than 2,000 years ago, and soon afterward his beloved daughter Tullia died. In the next two years he wrote most of his books of philosophy. What did he say he wrote them for?",
-     "answer": "To serve his country by bringing Greek wisdom into Latin",
-     "choices": [
-      "To win a post from the city's new masters by pleasing them",
-      "To serve his country by bringing Greek wisdom into Latin",
-      "To remind himself how to live, with no other reader in mind",
-      "To lead readers out of public life into a quiet, hidden one"
-     ],
-     "context": "Cicero, who had studied philosophy as a young man in Athens, wrote in On the Nature of the Gods that, kept from governing, he could still serve his country by setting out philosophy for his fellow citizens in Latin, and that the work eased his grief. Machiavelli hoped The Prince would win him a post with the Medici, Marcus Aurelius wrote his notes for himself alone, and Epicurus advised living unknown, away from public life."
-    },
-    "why": "The stem set up grief and a lost career, which led to the wrong choices. It now says what Cicero believed and that philosophy was locked up in Greek. The daughter moved to the context."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem sets up grief and a lost career, which lead to writing for himself or praising a quiet life. Say what the answer rests on: philosophy could then be read almost only in Greek, and he had served Rome all his life and looked for some way to go on serving when he could no longer speak in the Senate."
-  }
- },
- "d2cf315f10": {
-  "first": {
-   "question": "Cicero wrote in his Tusculan Disputations that Dionysius, the tyrant of Syracuse, was very miserable for all his wealth and power, and that the tyrant himself once showed how happy he really was. What did Dionysius do?",
-   "answer": "He seated a flatterer beneath a sword hung by a single horsehair",
-   "choices": [
-    "He threw his best-loved ring into the sea, and it came back inside a fish",
-    "He seated a flatterer beneath a sword hung by a single horsehair",
-    "He walked through a field, cutting off the tallest ears of grain",
-    "He asked a wise visitor to name the happiest man he had ever seen"
-   ],
-   "context": "Cicero tells how the flatterer Damocles called Dionysius the happiest of men, so the tyrant sat him at a royal feast beneath a sword hung by a single horsehair, until Damocles begged to leave; Cicero asked, \"Does not Dionysius, then, seem to have declared there can be no happiness for one who is under constant apprehensions?\" The other stories are Herodotus's: Polycrates of Samos found his ring inside a fish, Thrasybulus of Miletus lopped the tallest ears of grain to show how a tyrant keeps power, and Croesus asked Solon who was the happiest of men."
-  },
-  "first_hash": "275f1397ed",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "275f1397ed",
-    "was": {
-     "question": "Cicero wrote in his Tusculan Disputations that Dionysius, the tyrant of Syracuse, was very miserable for all his wealth and power, and that the tyrant himself once showed how happy he really was. What did Dionysius do?",
-     "answer": "He seated a flatterer beneath a sword hung by a single horsehair",
-     "choices": [
-      "He threw his best-loved ring into the sea, and it came back inside a fish",
-      "He seated a flatterer beneath a sword hung by a single horsehair",
-      "He walked through a field, cutting off the tallest ears of grain",
-      "He asked a wise visitor to name the happiest man he had ever seen"
-     ],
-     "context": "Cicero tells how the flatterer Damocles called Dionysius the happiest of men, so the tyrant sat him at a royal feast beneath a sword hung by a single horsehair, until Damocles begged to leave; Cicero asked, \"Does not Dionysius, then, seem to have declared there can be no happiness for one who is under constant apprehensions?\" The other stories are Herodotus's: Polycrates of Samos found his ring inside a fish, Thrasybulus of Miletus lopped the tallest ears of grain to show how a tyrant keeps power, and Croesus asked Solon who was the happiest of men."
-    },
-    "why": "The scene that led to the sword (the flatterer, the offer, the feast) was left out, and the sword only raised the question why. The scene is told now, sword and all, and the stem asks what it showed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Tell the scene that sets it off: a flatterer, Damocles, told the tyrant that no man was ever happier, and Dionysius let him try that life for one feast. Then ask what he did, or what the sword was meant to teach: that a tyrant lives every hour in fear of death."
-  }
- },
  "a3c1223351": {
   "first": {
    "question": "Cicero ended his book On the Republic with a dream, in which the great general Scipio Africanus, who had beaten Hannibal, appears to his grandson. What does he tell the young man awaits all who keep their country safe, defend it and make it greater?",
@@ -105,9 +33,145 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Scipio is long dead and speaks from among the stars, and that he shows his grandson how small the earth is and how little fame is worth. As told, undying fame is the likeliest thing for a great Roman general to promise."
+  },
+  "check": {
+   "of": "5ad5c2a6f353",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "Scipio Africanus was his grandfather by adoption. The short form is fair at this grade.",
+   "sources": [
+    "https://www.tertullian.org/fathers/cicero_dream_of_scipio_02_trans.htm",
+    "bankbuild/philosophy_refresh/units/philosophy-in-latin/facts.md"
+   ]
   }
  },
- "2bfcb9039b": {
+ "839795fed5": {
+  "first": {
+   "question": "Marcus Tullius Cicero, Rome's greatest orator, lost his part in governing Rome when Julius Caesar took sole power more than 2,000 years ago, and soon afterward his beloved daughter Tullia died. In the next two years he wrote most of his books of philosophy. What did he say he wrote them for?",
+   "answer": "To serve his country by bringing Greek wisdom into Latin",
+   "choices": [
+    "To win a post from the city's new masters by pleasing them",
+    "To serve his country by bringing Greek wisdom into Latin",
+    "To remind himself how to live, with no other reader in mind",
+    "To lead readers out of public life into a quiet, hidden one"
+   ],
+   "context": "Cicero, who had studied philosophy as a young man in Athens, wrote in On the Nature of the Gods that, kept from governing, he could still serve his country by setting out philosophy for his fellow citizens in Latin, and that the work eased his grief. Machiavelli hoped The Prince would win him a post with the Medici, Marcus Aurelius wrote his notes for himself alone, and Epicurus advised living unknown, away from public life."
+  },
+  "first_hash": "29af87aec7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "29af87aec7",
+    "was": {
+     "question": "Marcus Tullius Cicero, Rome's greatest orator, lost his part in governing Rome when Julius Caesar took sole power more than 2,000 years ago, and soon afterward his beloved daughter Tullia died. In the next two years he wrote most of his books of philosophy. What did he say he wrote them for?",
+     "answer": "To serve his country by bringing Greek wisdom into Latin",
+     "choices": [
+      "To win a post from the city's new masters by pleasing them",
+      "To serve his country by bringing Greek wisdom into Latin",
+      "To remind himself how to live, with no other reader in mind",
+      "To lead readers out of public life into a quiet, hidden one"
+     ],
+     "context": "Cicero, who had studied philosophy as a young man in Athens, wrote in On the Nature of the Gods that, kept from governing, he could still serve his country by setting out philosophy for his fellow citizens in Latin, and that the work eased his grief. Machiavelli hoped The Prince would win him a post with the Medici, Marcus Aurelius wrote his notes for himself alone, and Epicurus advised living unknown, away from public life."
+    },
+    "why": "The stem set up grief and a lost career, which led to the wrong choices. It now says what Cicero believed and that philosophy was locked up in Greek. The daughter moved to the context."
+   },
+   {
+    "round": "q12",
+    "from": "558f18403c",
+    "was": {
+     "question": "Marcus Tullius Cicero was the greatest speaker in ancient Rome. A good Roman, he believed, works for his country. Then, to his grief, Julius Caesar took all the power for himself, and there was no work left for Cicero in the government. Philosophy in those days was a Greek subject. Romans who had learned it could not share it with others at home, for they doubted that it could be put into Latin at all. In about two years Cicero wrote one book of philosophy after another, every one in Latin. What did he say he wrote them for?",
+     "answer": "To do his duty to Rome by teaching its people",
+     "choices": [
+      "To win a post from Caesar by pleasing him",
+      "To do his duty to Rome by teaching its people",
+      "To remind himself how to live, with no other reader in mind",
+      "To lead readers out of public life into a quiet, hidden one"
+     ],
+     "context": "Kept from governing, Cicero wrote, he found that \"to expound philosophy to my fellow-countrymen was actually my duty in the interests of the commonwealth.\" (To expound is to explain, and the commonwealth is Rome.) His beloved daughter Tullia died in those same years, and he said that the work eased his grief. In a later age Machiavelli hoped that The Prince would win him a post, and the emperor Marcus Aurelius wrote his notes for himself alone. Epicurus advised people to live unknown, away from public life."
+    },
+    "why": "exact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem sets up grief and a lost career, which lead to writing for himself or praising a quiet life. Say what the answer rests on: philosophy could then be read almost only in Greek, and he had served Rome all his life and looked for some way to go on serving when he could no longer speak in the Senate."
+  },
+  "check": {
+   "of": "127079fa55bf",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Romans who had learned it could not share it\" is wider than Cicero, who says \"a great many\" (On the Nature of the Gods 1.8), and Lucretius, in this same unit, had already put Epicurus into Latin verse. \"Many Romans who had learned it, he wrote, could not share it with others at home, for they doubted that it could be put into Latin at all\" is exact.",
+   "sources": [
+    "https://handbook.epicureanfriends.com/Library/Text-Cicero-OnTheNatureOfTheGods-Rackham/"
+   ]
+  }
+ },
+ "6bbbc371f6": {
+  "first": {
+   "question": "Cicero wrote in his Tusculan Disputations that Dionysius, the tyrant of Syracuse, was very miserable for all his wealth and power, and that the tyrant himself once showed how happy he really was. What did Dionysius do?",
+   "answer": "He seated a flatterer beneath a sword hung by a single horsehair",
+   "choices": [
+    "He threw his best-loved ring into the sea, and it came back inside a fish",
+    "He seated a flatterer beneath a sword hung by a single horsehair",
+    "He walked through a field, cutting off the tallest ears of grain",
+    "He asked a wise visitor to name the happiest man he had ever seen"
+   ],
+   "context": "Cicero tells how the flatterer Damocles called Dionysius the happiest of men, so the tyrant sat him at a royal feast beneath a sword hung by a single horsehair, until Damocles begged to leave; Cicero asked, \"Does not Dionysius, then, seem to have declared there can be no happiness for one who is under constant apprehensions?\" The other stories are Herodotus's: Polycrates of Samos found his ring inside a fish, Thrasybulus of Miletus lopped the tallest ears of grain to show how a tyrant keeps power, and Croesus asked Solon who was the happiest of men."
+  },
+  "first_hash": "275f1397ed",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "275f1397ed",
+    "was": {
+     "question": "Cicero wrote in his Tusculan Disputations that Dionysius, the tyrant of Syracuse, was very miserable for all his wealth and power, and that the tyrant himself once showed how happy he really was. What did Dionysius do?",
+     "answer": "He seated a flatterer beneath a sword hung by a single horsehair",
+     "choices": [
+      "He threw his best-loved ring into the sea, and it came back inside a fish",
+      "He seated a flatterer beneath a sword hung by a single horsehair",
+      "He walked through a field, cutting off the tallest ears of grain",
+      "He asked a wise visitor to name the happiest man he had ever seen"
+     ],
+     "context": "Cicero tells how the flatterer Damocles called Dionysius the happiest of men, so the tyrant sat him at a royal feast beneath a sword hung by a single horsehair, until Damocles begged to leave; Cicero asked, \"Does not Dionysius, then, seem to have declared there can be no happiness for one who is under constant apprehensions?\" The other stories are Herodotus's: Polycrates of Samos found his ring inside a fish, Thrasybulus of Miletus lopped the tallest ears of grain to show how a tyrant keeps power, and Croesus asked Solon who was the happiest of men."
+    },
+    "why": "The scene that led to the sword (the flatterer, the offer, the feast) was left out, and the sword only raised the question why. The scene is told now, sword and all, and the stem asks what it showed."
+   },
+   {
+    "round": "q12",
+    "from": "d2cf315f10",
+    "was": {
+     "question": "Dionysius held the rich Greek city of Syracuse by force, more than 2,300 years ago. Such a ruler was called a tyrant. Damocles, one of his flatterers, told him that no one had ever been happier. Dionysius offered to let him try that life for himself. He sat Damocles on a golden couch before a royal feast. Then he had a bright sword hung over his guest's head by a single horsehair. Damocles lost all his pleasure and begged to leave. Cicero, a Roman, told the story in a book about what makes a life happy. What did the sword show about the life of Dionysius?",
+     "answer": "For all his riches, he was never free from fear",
+     "choices": [
+      "For all his riches, he was never free from fear",
+      "He had grown tired of feasts and golden couches",
+      "He was happy only with a sword in his own hand",
+      "He believed that only the gods make men happy"
+     ],
+     "context": "A horsehair may snap at any moment, and a man who rules by force may be killed at any moment by those he rules. Cicero asked, \"Does not Dionysius, then, seem to have declared there can be no happiness for one who is under constant apprehensions?\" To be under constant apprehensions is to be always afraid. The story has been told ever since, and people still speak of \"the sword of Damocles\" when a danger hangs over someone all the time."
+    },
+    "why": "the credit comes first; moved to the front"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Tell the scene that sets it off: a flatterer, Damocles, told the tyrant that no man was ever happier, and Dionysius let him try that life for one feast. Then ask what he did, or what the sword was meant to teach: that a tyrant lives every hour in fear of death."
+  },
+  "check": {
+   "of": "d3d0b2abba67",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "The feast is an old moral tale, and the stem says so only at the end (\"Cicero, a Roman, told the story\"). The bank's notes want that first. Better to open: \"Cicero, a Roman, told this story in a book about what makes a life happy. Dionysius held the rich Greek city of Syracuse by force, more than 2,300 years ago.\" and to drop the later sentence about Cicero.",
+   "sources": [
+    "https://www.livius.org/sources/content/cicero/tusculan-deputations/damocles/",
+    "https://en.wikipedia.org/wiki/Damocles"
+   ]
+  }
+ },
+ "79bbf2cf9b": {
   "first": {
    "question": "Lucretius, a Roman poet, wrote his poem On the Nature of Things more than 2,000 years ago, in the last troubled years of the Republic, when Roman leaders fought one another for riches and power, even in civil war. What did he say feeds such greed and ambition, in no small part?",
    "answer": "The fear of death, since want and disgrace feel like dying",
@@ -136,14 +200,40 @@
      "context": "In Book 3 Lucretius wrote that greed and 'the blind lust of honours' are kept festering 'in no mean part' by the fear of death, since poverty and disgrace feel like waiting at death's door, so men pile up fortunes 'with civic blood'; his cure was the teaching of Epicurus. Sallust, a Roman historian writing some ten years after Lucretius died, blamed the ease that followed Carthage's fall, Socrates in Plato's Phaedo blamed the body's desires, and Thucydides's Athenians named fear, honour and interest."
     },
     "why": "Nothing in the stem pointed to death, and three other causes fitted Rome better. The odd claim is told now, with the poet's own picture, and the stem asks how it explains the greed."
+   },
+   {
+    "round": "q12",
+    "from": "2bfcb9039b",
+    "was": {
+     "question": "Lucretius was a Roman poet of about 2,070 years ago. In his day Rome's leaders fought one another for riches and power, even in civil war. What made men so greedy? In no small part, he wrote, it was the fear of death. In his poem he pictured Want and Disgrace as two shapes that stand waiting \"before the doors of death.\" Want is being poor, and Disgrace is being looked down on by everyone. How does the picture explain the greed?",
+     "answer": "Men flee from being poor and shamed as if from death itself",
+     "choices": [
+      "Men who are poor and shamed are not afraid of death at all",
+      "Men flee from being poor and shamed as if from death itself",
+      "Men who are rich and famous must die just like all others",
+      "Men who are greedy end up poor and shamed before they die"
+     ],
+     "context": "To be poor or despised, Lucretius wrote, feels like standing at death's door already. So men run from it, \"driven by false terror,\" and pile up money and power, even \"with civic blood,\" the blood of their own fellow citizens. The cure, he held, was to learn that death is nothing to fear. A Roman historian of the same years, Sallust, gave another reason: Rome had grown rich and idle once it had no rival left to fear."
+    },
+    "why": "nearer"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Lucretius followed Epicurus, the Greek who taught that people spoil their lives by dreading what cannot hurt them, and that his poem was written to free them. Without that, 'ease and wealth, once Rome had no rival left to fear' suits a Roman of the last years of the Republic best."
+  },
+  "check": {
+   "of": "35f4001c4d89",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"About 2,070 years ago\" falls near 45 BC, some ten years after Lucretius died (about 55 BC). \"About 2,080 years ago\" is nearer. The same words stand in three stems of this unit. In the context, Sallust wrote some ten years after Lucretius died, so \"of the same age\" is better than \"of the same years\".",
+   "sources": [
+    "http://classics.mit.edu/Carus/nature_things.3.iii.html"
+   ]
   }
  },
- "ba050c45ef": {
+ "73fb85471e": {
   "first": {
    "question": "Lucretius taught, following Epicurus, that atoms fall through empty space, and that one may swerve a tiny bit from its path. The swerve lets atoms meet and join. What else did he say it explains?",
    "answer": "How living things can choose freely, not bound by fate",
@@ -172,14 +262,40 @@
      "context": "The swerve comes at no fixed time or place. Without it, Lucretius asked, if every motion followed from the one before in an endless chain, 'whence this free will for creatures o'er the lands'? Leucippus held that everything happens by necessity and the Stoics that the gods' reason guides all things, and Lucretius denied that heavier atoms fall faster through empty space, where, he said, all fall at the same speed."
     },
     "why": "Why anything needed explaining was missing: the chain of motions, and that people are atoms too. The gods are ruled out in the stem, so that dead choice is replaced."
+   },
+   {
+    "round": "q12",
+    "from": "ba050c45ef",
+    "was": {
+     "question": "Lucretius was a Roman poet of about 2,070 years ago. Everything is made of tiny atoms, he taught, and so are people. The atoms move through empty space, and no god steers them. But he saw a problem. If each motion only follows from the one before it, then whatever a person does is just one more link in a long chain. So he wrote that now and then, at no fixed time or place, an atom swerves a tiny bit from its path. What did he say that the swerve explains?",
+     "answer": "How living things can choose freely, not bound by fate",
+     "choices": [
+      "Why everything happens by necessity, and nothing by chance",
+      "Why the stars keep to the same paths year after year",
+      "How living things can choose freely, not bound by fate",
+      "Why heavy atoms fall faster than light ones"
+     ],
+     "context": "If every motion came from the one before in an endless chain, Lucretius asked, \"Whence this free will for creatures o'er the lands\"? (Whence means from where.) The swerve breaks the chain. It also lets atoms meet: without it, he wrote, they would fall side by side like drops of rain, and nothing would ever be made. The idea came from Epicurus. An older thinker, Leucippus, held that everything happens by necessity. Lucretius said that heavy and light atoms fall through empty space at the same speed."
+    },
+    "why": "nearer"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who he was (a Roman poet of the first century BC) and set up the puzzle: if atoms only ever moved in fixed paths, each move settled by the one before, then everything we do would be settled too. Say as well that Epicurus held that the gods take no hand in the world."
+  },
+  "check": {
+   "of": "8ac83d4b3e92",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"About 2,070 years ago\" falls near 45 BC, some ten years after Lucretius died (about 55 BC). \"About 2,080 years ago\" is nearer. The same words stand in three stems of this unit.",
+   "sources": [
+    "http://classics.mit.edu/Carus/nature_things.2.ii.html"
+   ]
   }
  },
- "e01e0a65a9": {
+ "6f294e7750": {
   "first": {
    "question": "Lucretius asked his readers to look back at the endless ages that passed before they were born. Nature, he wrote, holds those ages up as a mirror of the time that will come after death. What did he mean?",
    "answer": "Death will be no more to us than the time before we were born",
@@ -208,11 +324,37 @@
      "context": "In Book 3 Lucretius wrote that all the time before our birth was nothing to us, and that 'Nature holds this like a mirror up of time-to-be when we are dead and gone': we felt no harm then, he argued, and will feel none after death. Pythagoras taught that souls are born again in new bodies, Socrates told his judges that death is either a dreamless sleep or a journey to the dead, and Homer's Achilles would rather be a poor man's servant on earth than a king among the dead."
     },
     "why": "Whom he wrote for and what he held about the soul were missing, so being born again could be seen in the mirror. Both are told now, and the key gives the step that was left out: those ages did us no harm."
+   },
+   {
+    "round": "q12",
+    "from": "e01e0a65a9",
+    "was": {
+     "question": "Lucretius, a Roman poet of about 2,070 years ago, wrote for people who were afraid of dying. The soul grows up with the body, he held, and when the body dies the soul comes apart too, \"like smoke.\" Then he asked his readers to look back at the endless ages that passed before they were born. Nature, he wrote, holds those ages up like a mirror, to show us the time when we are dead and gone. What did he mean?",
+     "answer": "Nothing hurt us then, and nothing will hurt us in death",
+     "choices": [
+      "After death the soul is born again, as it was born before",
+      "Nothing hurt us then, and nothing will hurt us in death",
+      "Death is either a dreamless sleep or a journey to the dead",
+      "The dead live on as ghosts who long to be alive once more"
+     ],
+     "context": "All the ages before our birth were nothing to us, Lucretius wrote, for we were not there to feel them. A mirror shows the same thing over again, so the time after our death will be nothing to us either, and there is no reason to dread it. Pythagoras taught that souls are born again in new bodies, Socrates told his judges that death is either a dreamless sleep or a journey to the dead, and Homer's Achilles would rather be a poor man's servant on earth than a king among the dead."
+    },
+    "why": "nearer"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Place him and his purpose: a Roman poet of about 2,000 years ago who followed Epicurus, held that the soul breaks up with the body, and wrote to free people from the fear of death. That also rules out being born again, which a reader could see in the mirror."
+  },
+  "check": {
+   "of": "5dd792499701",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"About 2,070 years ago\" falls near 45 BC, some ten years after Lucretius died (about 55 BC). \"About 2,080 years ago\" is nearer. The same words stand in three stems of this unit.",
+   "sources": [
+    "http://classics.mit.edu/Carus/nature_things.3.iii.html"
+   ]
   }
  }
 }

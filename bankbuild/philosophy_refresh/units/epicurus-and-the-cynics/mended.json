@@ -1,40 +1,4 @@
 {
- "76bb19eda7": {
-  "first": {
-   "question": "Epicurus taught that everything in the world, from the stars to the stones, is made of tiny atoms moving through empty space. Why did he say people need to study nature at all?",
-   "answer": "To free the mind from fear of the gods and of death",
-   "choices": [
-    "To find one true cause, worth more than a kingdom",
-    "To feed the desire to know, which all people have by nature",
-    "To free the mind from fear of the gods and of death",
-    "To order our own minds by the steady courses of the heavens"
-   ],
-   "context": "In his Principal Doctrines Epicurus wrote that if fears about the heavens and about death had never troubled people, \"we should have had no need to study natural science\": in his view, knowing nature shows that the heavens are not run by angry gods, and that the soul's atoms scatter at death, so no punishment waits beyond it. Aristotle opened his Metaphysics with \"All men by nature desire to know\", Plato's Timaeus says sight was given so that people could set their minds in order by the courses of the heavens, and Democritus, whose atoms Epicurus took up, is reported to have said he would rather find one true cause than be given the kingdom of Persia."
-  },
-  "first_hash": "3003cebbc8",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "3003cebbc8",
-    "was": {
-     "question": "Epicurus taught that everything in the world, from the stars to the stones, is made of tiny atoms moving through empty space. Why did he say people need to study nature at all?",
-     "answer": "To free the mind from fear of the gods and of death",
-     "choices": [
-      "To find one true cause, worth more than a kingdom",
-      "To feed the desire to know, which all people have by nature",
-      "To free the mind from fear of the gods and of death",
-      "To order our own minds by the steady courses of the heavens"
-     ],
-     "context": "In his Principal Doctrines Epicurus wrote that if fears about the heavens and about death had never troubled people, \"we should have had no need to study natural science\": in his view, knowing nature shows that the heavens are not run by angry gods, and that the soul's atoms scatter at death, so no punishment waits beyond it. Aristotle opened his Metaphysics with \"All men by nature desire to know\", Plato's Timaeus says sight was given so that people could set their minds in order by the courses of the heavens, and Democritus, whose atoms Epicurus took up, is reported to have said he would rather find one true cause than be given the kingdom of Persia."
-    },
-    "why": "The stem did not say what Epicurus wanted or what the atoms were to cure, so wanting to know fitted too. It now gives the cure and asks for the trouble; the key is the same."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "What troubled people: Epicurus, a Greek who taught in a garden in Athens about 2,300 years ago, wanted a calm life, and saw his neighbours tremble at thunder and at tales of the underworld. Without it, wanting to know, or finding one true cause, fits the stem as well."
-  }
- },
  "92e2dfdaf6": {
   "first": {
    "question": "Philodemus, an Epicurean teacher who lived about two hundred years after Epicurus, recorded a short summary of the master's teaching, called the four-part cure after a doctor's ointment of four ingredients. It begins, \"Don't fear god, don't worry about death.\" How does it go on?",
@@ -69,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "One sentence on what Epicurus taught at Athens about 300 BC: that a good life is a calm one, free from fear and pain, with simple pleasures. I got there only because the line has two parts and sounds comforting; the Stoic line has two parts too."
+  },
+  "check": {
+   "of": "469b44602416",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tetrapharmakos",
+    "https://classics.mit.edu/Epicurus/princdoc.html"
+   ]
   }
  },
  "b666e32e23": {
@@ -105,42 +80,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Epicurus is not placed and 'vain fancies' is an old phrase for a sixth grader. Say that he was a Greek philosopher who lived simply with his friends in a garden outside Athens, though people accused him of teaching luxury, and that by 'vain fancies' he means empty wishes."
-  }
- },
- "d8b82d9f09": {
-  "first": {
-   "question": "Crates came of a rich family of Thebes and was a grown man when Alexander the Great laid the city in ruins. He gave his fortune away to live as a Cynic, and when Alexander later asked, the story goes, whether he would like his city rebuilt, Crates said no. What reason did he give?",
-   "answer": "Another conqueror might only tear it down again",
-   "choices": [
-    "The gods had punished it for betraying Greece long ago",
-    "Another conqueror might only tear it down again",
-    "A city is walled best by brave men, not bricks",
-    "Its people would not agree to share goods equally"
-   ],
-   "context": "Diogenes Laertius tells the story, and has Crates go on to call Ignominy and Poverty his true country, \"which Fortune could never take captive\": a Cynic owned nothing that a conqueror could destroy. The historian Arrian wrote that the fall of Thebes was put down to the gods' anger at its betrayal of the Greeks in the Persian wars, Plutarch reports the Spartan lawgiver Lycurgus's answer that a city is well fortified by brave men and not by bricks, and Plato is said to have refused to write laws for the new city of Megalopolis when its founders would not accept equal shares of property."
   },
-  "first_hash": "dc1327d068",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "dc1327d068",
-    "was": {
-     "question": "Crates came of a rich family of Thebes and was a grown man when Alexander the Great laid the city in ruins. He gave his fortune away to live as a Cynic, and when Alexander later asked, the story goes, whether he would like his city rebuilt, Crates said no. What reason did he give?",
-     "answer": "Another conqueror might only tear it down again",
-     "choices": [
-      "The gods had punished it for betraying Greece long ago",
-      "Another conqueror might only tear it down again",
-      "A city is walled best by brave men, not bricks",
-      "Its people would not agree to share goods equally"
-     ],
-     "context": "Diogenes Laertius tells the story, and has Crates go on to call Ignominy and Poverty his true country, \"which Fortune could never take captive\": a Cynic owned nothing that a conqueror could destroy. The historian Arrian wrote that the fall of Thebes was put down to the gods' anger at its betrayal of the Greeks in the Persian wars, Plutarch reports the Spartan lawgiver Lycurgus's answer that a city is well fortified by brave men and not by bricks, and Plato is said to have refused to write laws for the new city of Megalopolis when its founders would not accept equal shares of property."
-    },
-    "why": "What a Cynic was, and what he cared about, was missing: one sentence each. Key and choices kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "One line on what a Cynic was: a man who lived with almost nothing, so that nobody could take anything from him, and who spoke bluntly even to kings. Without it a sixth grader may think that he refused because the people would not share their goods."
+  "check": {
+   "of": "88d317661f87",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Epicurus/princdoc.html",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
+   ]
   }
  },
  "b41963a05b": {
@@ -177,9 +127,145 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place the scene and her life: Greece, about 300 BC, when a wife was meant to stay home and weave; this woman had left a rich family to marry a poor philosopher and live as he did, in a rough cloak on the streets of Athens. As told, any woman who chose learning over the loom, Arete or Leontion too, could have said it."
+  },
+  "check": {
+   "of": "a8c8e306c95d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+    "https://iep.utm.edu/hipparch/"
+   ]
   }
  },
- "72e8915806": {
+ "604fdfa0ee": {
+  "first": {
+   "question": "Epicurus taught that everything in the world, from the stars to the stones, is made of tiny atoms moving through empty space. Why did he say people need to study nature at all?",
+   "answer": "To free the mind from fear of the gods and of death",
+   "choices": [
+    "To find one true cause, worth more than a kingdom",
+    "To feed the desire to know, which all people have by nature",
+    "To free the mind from fear of the gods and of death",
+    "To order our own minds by the steady courses of the heavens"
+   ],
+   "context": "In his Principal Doctrines Epicurus wrote that if fears about the heavens and about death had never troubled people, \"we should have had no need to study natural science\": in his view, knowing nature shows that the heavens are not run by angry gods, and that the soul's atoms scatter at death, so no punishment waits beyond it. Aristotle opened his Metaphysics with \"All men by nature desire to know\", Plato's Timaeus says sight was given so that people could set their minds in order by the courses of the heavens, and Democritus, whose atoms Epicurus took up, is reported to have said he would rather find one true cause than be given the kingdom of Persia."
+  },
+  "first_hash": "3003cebbc8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3003cebbc8",
+    "was": {
+     "question": "Epicurus taught that everything in the world, from the stars to the stones, is made of tiny atoms moving through empty space. Why did he say people need to study nature at all?",
+     "answer": "To free the mind from fear of the gods and of death",
+     "choices": [
+      "To find one true cause, worth more than a kingdom",
+      "To feed the desire to know, which all people have by nature",
+      "To free the mind from fear of the gods and of death",
+      "To order our own minds by the steady courses of the heavens"
+     ],
+     "context": "In his Principal Doctrines Epicurus wrote that if fears about the heavens and about death had never troubled people, \"we should have had no need to study natural science\": in his view, knowing nature shows that the heavens are not run by angry gods, and that the soul's atoms scatter at death, so no punishment waits beyond it. Aristotle opened his Metaphysics with \"All men by nature desire to know\", Plato's Timaeus says sight was given so that people could set their minds in order by the courses of the heavens, and Democritus, whose atoms Epicurus took up, is reported to have said he would rather find one true cause than be given the kingdom of Persia."
+    },
+    "why": "The stem did not say what Epicurus wanted or what the atoms were to cure, so wanting to know fitted too. It now gives the cure and asks for the trouble; the key is the same."
+   },
+   {
+    "round": "q12",
+    "from": "76bb19eda7",
+    "was": {
+     "question": "Epicurus taught in Athens about 2,300 years ago. No one can be happy, he held, without a quiet mind, and he saw that many people had none. If certain things had never troubled them, he wrote, they could have done without the study of nature. So he taught them what he believed nature to be: atoms moving through empty space. Nobody sends the thunder, he held. It may be only wind, rolling about inside the clouds. The soul is atoms too. In the end they scatter, and then there is nothing left to feel. What had been troubling people?",
+     "answer": "Fear of the gods and of death",
+     "choices": [
+      "Hunger and sickness in bad years",
+      "Fear of the gods and of death",
+      "The wars of kings and cities",
+      "Quarrels with family and friends"
+     ],
+     "context": "The old stories said that Zeus threw the lightning at those who angered him, and many people dreaded what might wait for them after death. Without such \"alarms\" at the sky, Epicurus wrote, and without the fear \"that death somehow affects us,\" people \"should have had no need to study natural science.\" The gods exist, he held, but they trouble no one. When the soul's atoms have scattered, no one is left to be punished. He took the idea of atoms from an older thinker, Democritus."
+    },
+    "why": "plainer"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "What troubled people: Epicurus, a Greek who taught in a garden in Athens about 2,300 years ago, wanted a calm life, and saw his neighbours tremble at thunder and at tales of the underworld. Without it, wanting to know, or finding one true cause, fits the stem as well."
+  },
+  "check": {
+   "of": "1756ab5a43ae",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"There is nothing left to feel\" could be read as \"nothing left to be felt\". \"Nothing is left that can feel\" is plainer.",
+   "sources": [
+    "https://classics.mit.edu/Epicurus/princdoc.html",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X"
+   ]
+  }
+ },
+ "d8b82d9f09": {
+  "first": {
+   "question": "Crates came of a rich family of Thebes and was a grown man when Alexander the Great laid the city in ruins. He gave his fortune away to live as a Cynic, and when Alexander later asked, the story goes, whether he would like his city rebuilt, Crates said no. What reason did he give?",
+   "answer": "Another conqueror might only tear it down again",
+   "choices": [
+    "The gods had punished it for betraying Greece long ago",
+    "Another conqueror might only tear it down again",
+    "A city is walled best by brave men, not bricks",
+    "Its people would not agree to share goods equally"
+   ],
+   "context": "Diogenes Laertius tells the story, and has Crates go on to call Ignominy and Poverty his true country, \"which Fortune could never take captive\": a Cynic owned nothing that a conqueror could destroy. The historian Arrian wrote that the fall of Thebes was put down to the gods' anger at its betrayal of the Greeks in the Persian wars, Plutarch reports the Spartan lawgiver Lycurgus's answer that a city is well fortified by brave men and not by bricks, and Plato is said to have refused to write laws for the new city of Megalopolis when its founders would not accept equal shares of property."
+  },
+  "first_hash": "dc1327d068",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dc1327d068",
+    "was": {
+     "question": "Crates came of a rich family of Thebes and was a grown man when Alexander the Great laid the city in ruins. He gave his fortune away to live as a Cynic, and when Alexander later asked, the story goes, whether he would like his city rebuilt, Crates said no. What reason did he give?",
+     "answer": "Another conqueror might only tear it down again",
+     "choices": [
+      "The gods had punished it for betraying Greece long ago",
+      "Another conqueror might only tear it down again",
+      "A city is walled best by brave men, not bricks",
+      "Its people would not agree to share goods equally"
+     ],
+     "context": "Diogenes Laertius tells the story, and has Crates go on to call Ignominy and Poverty his true country, \"which Fortune could never take captive\": a Cynic owned nothing that a conqueror could destroy. The historian Arrian wrote that the fall of Thebes was put down to the gods' anger at its betrayal of the Greeks in the Persian wars, Plutarch reports the Spartan lawgiver Lycurgus's answer that a city is well fortified by brave men and not by bricks, and Plato is said to have refused to write laws for the new city of Megalopolis when its founders would not accept equal shares of property."
+    },
+    "why": "What a Cynic was, and what he cared about, was missing: one sentence each. Key and choices kept."
+   },
+   {
+    "round": "q12",
+    "from": "d8b82d9f09",
+    "was": {
+     "question": "Crates was born to a rich family in the Greek city of Thebes. He gave his fortune away and became a Cynic, one of the philosophers who lived in the streets with a rough cloak, a staff and little else. The Cynics cared nothing for money or comfort, and they wanted to own nothing that anyone could take from them. When Crates was about thirty, Alexander the Great laid Thebes in ruins. Later, the story goes, Alexander asked him whether he would like his city to be rebuilt. Crates said no. What reason did he give?",
+     "answer": "Another conqueror might only tear it down again",
+     "choices": [
+      "The gods had punished it for betraying Greece long ago",
+      "Another conqueror might only tear it down again",
+      "A city is walled best by brave men, not bricks",
+      "Its people would not agree to share goods equally"
+     ],
+     "context": "\"Why should it be?\" Crates said. \"Perhaps another Alexander will destroy it again.\" He called Ignominy (a bad name) and Poverty his true country, \"which Fortune could never take captive,\" for no conqueror can carry off what a man does not have. The historian Arrian wrote that the fall of Thebes was put down to the gods' anger, because it had betrayed the Greeks in the Persian wars. Lycurgus of Sparta said that a city is well fortified by brave men and not by bricks, and Plato is said to have refused to write laws for a new city that would not share its goods equally."
+    },
+    "why": "credit"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One line on what a Cynic was: a man who lived with almost nothing, so that nobody could take anything from him, and who spoke bluntly even to kings. Without it a sixth grader may think that he refused because the people would not share their goods."
+  },
+  "check": {
+   "of": "9e2712dd630c",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "In the context, \"Lycurgus of Sparta said\" is firmer than the old \"Plutarch reports\". \"Lycurgus of Sparta is said to have answered\" would keep the hedge.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+   ]
+  }
+ },
+ "135593bc21": {
   "first": {
    "question": "The Cynics carried their few belongings in a beggar's bag, called in Greek a pera. One Cynic turned Homer's lines about the island of Crete into verses that begin: \"There is a city Pera in the midst of wine-dark vapour, / Fair, fruitful, passing squalid, owning nought.\" Who wrote them?",
    "answer": "Crates of Thebes",
@@ -208,11 +294,37 @@
      "context": "Diogenes Laertius preserves the poem of Crates of Thebes, which turns Homer's rich island into the Cynic's bag, a whole country where no fool or glutton sails and thyme, garlic, figs and loaves grow. Crates was called the Door-opener, because families welcomed him into their homes; Diogenes was his teacher, Antisthenes taught before them both, and Hipparchia was his wife."
     },
     "why": "All four choices were Cynics and nothing in the stem told them apart. Turned round: the stem names Crates and gives his riddle, and asks what Pera was."
+   },
+   {
+    "round": "q12",
+    "from": "72e8915806",
+    "was": {
+     "question": "Crates of Thebes was a Cynic, one of the philosophers who gave up all comfort and begged for their food. He wrote a playful poem in praise of a place called Pera: \"There is a city Pera in the midst of wine-dark vapour, / Fair, fruitful, passing squalid, owning nought.\" (That is, very dirty, and owning nothing.) No glutton ever sails there, the poem says, but there are thyme, garlic, figs and loaves of bread. Pera was not a city at all. It was the Greek word for a thing that a Cynic took with him everywhere. What was it?",
+     "answer": "A beggar's bag",
+     "choices": [
+      "A walking staff",
+      "A rough cloak",
+      "A beggar's bag",
+      "An oil lamp"
+     ],
+     "context": "A pera was the bag in which a beggar carried his food. Crates had given away a fortune, and he was saying that the poor man's bag on his shoulder was country enough for him. The joke is that his lines copy Homer's praise of the rich island of Crete. The staff and the rough cloak belonged to every Cynic as well. The lamp was that of his teacher, Diogenes, who is said to have carried one about in broad daylight, looking for a man."
+    },
+    "why": "an echo of the key"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what a Cynic was (a philosopher who threw off wealth and lived like a beggar) and something of this one: he was rich, gave his fortune away, and was welcomed into every house in Athens. All four choices are Cynics, and Diogenes, the best known, fits every word of the stem."
+  },
+  "check": {
+   "of": "1bd885d17de1",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "A small echo: the stem says that Cynics \"begged for their food\", and the key alone says \"beggar's\". \"The philosophers who gave up all comfort and owned almost nothing\" would drop it, and the thyme, garlic, figs and loaves still lead to the bag.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+   ]
   }
  }
 }

@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The bare line is all there is. Say what 'conversant with' and 'mean' mean here (he cares about; small-minded, not cruel), and draw the man: a teacher of about 500 BC who tried to make rulers good and used 'superior man' for one who is noble by conduct and not by birth."
+  },
+  "check": {
+   "of": "9172305ee6ec",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XV"
+   ]
   }
  },
  "6c821c817d": {
@@ -69,6 +80,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Four lines on one subject and a bare name. Say who Confucius was and what he cared about: a teacher in an age of warring lords who wanted rulers to lead by good example and good manners, not by fear."
+  },
+  "check": {
+   "of": "07df76c0e262",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+   ]
   }
  },
  "addfa98c62": {
@@ -105,78 +126,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that ren is something like humanity or goodness toward others, and that Confucius (China, about 2,500 years ago) thought that people became good by practice in the old courtesies and rites. 'Colours and music' fits 'look at, listen to' until a reader is told what he cared about."
-  }
- },
- "7d6cad68e5": {
-  "first": {
-   "question": "Lin Fang once asked Confucius what was the first thing to attend to in ceremonies, and Confucius praised the question. What was his answer?",
-   "answer": "True feeling, like sorrow at a funeral, matters more than exact steps.",
-   "choices": [
-    "Every step must be done just as the old books of ceremony lay down.",
-    "Rich gifts and costly offerings give the dead the honour they are owed.",
-    "Ceremony is only the thin shell of good faith, and the start of disorder.",
-    "True feeling, like sorrow at a funeral, matters more than exact steps."
-   ],
-   "context": "Confucius answered (Analects 3.4): \"In festive ceremonies, it is better to be sparing than extravagant. In the ceremonies of mourning, it is better that there be deep sorrow than a minute attention to observances.\" Laozi called ceremony \"the attenuated form of leal-heartedness and good faith\" and the start of disorder, and it was the Confucians of a later day whom Mozi blamed for costly burials."
   },
-  "first_hash": "c7f564bd80",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c7f564bd80",
-    "was": {
-     "question": "Lin Fang once asked Confucius what was the first thing to attend to in ceremonies, and Confucius praised the question. What was his answer?",
-     "answer": "True feeling, like sorrow at a funeral, matters more than exact steps.",
-     "choices": [
-      "Every step must be done just as the old books of ceremony lay down.",
-      "Rich gifts and costly offerings give the dead the honour they are owed.",
-      "Ceremony is only the thin shell of good faith, and the start of disorder.",
-      "True feeling, like sorrow at a funeral, matters more than exact steps."
-     ],
-     "context": "Confucius answered (Analects 3.4): \"In festive ceremonies, it is better to be sparing than extravagant. In the ceremonies of mourning, it is better that there be deep sorrow than a minute attention to observances.\" Laozi called ceremony \"the attenuated form of leal-heartedness and good faith\" and the start of disorder, and it was the Confucians of a later day whom Mozi blamed for costly burials."
-    },
-    "why": "A reader who knows that Confucius loved the old rites chose the exact steps, and nothing in the stem spoke against it: the stem now tells of the show and the fuss that made Lin Fang ask, which rule out the gifts and the steps."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A reader who knows that Confucius loved the old ceremonies will choose 'every step just as the old books lay down', and the stem gives nothing against it. Say that the great families of his day put on costly shows and fussed over the fine points, and that Lin Fang asked what lay at the root of it all."
-  }
- },
- "928eea817b": {
-  "first": {
-   "question": "The stables burned down one day while Confucius was away at the ruler's court. When he came back, what did he ask about the fire?",
-   "answer": "Whether any man had been hurt, for people came before horses",
-   "choices": [
-    "Whether the fire was an omen, for Heaven warns rulers by disasters",
-    "Whether any man had been hurt, for people came before horses",
-    "Whether the horses were saved, for every living creature deserves care",
-    "Whether the grooms had stayed at their posts, for each must do his duty"
-   ],
-   "context": "The Analects tell it plainly: \"on his return he said, 'Has any man been hurt?' He did not ask about the horses\" (Book X). The story has long been read as his ren, humaneness, at work: people mattered more to him than horses or property. Harming no living creature at all was the teaching of Mahavira in India, and reading fires and floods as Heaven's warnings to rulers was the teaching of the later Confucian Dong Zhongshu; the Analects say Confucius did not talk of extraordinary things."
-  },
-  "first_hash": "e0a0572416",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e0a0572416",
-    "was": {
-     "question": "The stables burned down one day while Confucius was away at the ruler's court. When he came back, what did he ask about the fire?",
-     "answer": "Whether any man had been hurt, for people came before horses",
-     "choices": [
-      "Whether the fire was an omen, for Heaven warns rulers by disasters",
-      "Whether any man had been hurt, for people came before horses",
-      "Whether the horses were saved, for every living creature deserves care",
-      "Whether the grooms had stayed at their posts, for each must do his duty"
-     ],
-     "context": "The Analects tell it plainly: \"on his return he said, 'Has any man been hurt?' He did not ask about the horses\" (Book X). The story has long been read as his ren, humaneness, at work: people mattered more to him than horses or property. Harming no living creature at all was the teaching of Mahavira in India, and reading fires and floods as Heaven's warnings to rulers was the teaching of the later Confucian Dong Zhongshu; the Analects say Confucius did not talk of extraordinary things."
-    },
-    "why": "Whose stable it was, and what horses and grooms were worth, was not told: the stem now says so and names ren, the idea at work; the grooms' duty and the omen, which sounded Confucian too, now clash with it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say whose stables they were, and that horses were costly while stable hands were thought to be worth little; that is what makes his question worth remembering. As told, duty or the omen sounds Confucian too."
+  "check": {
+   "of": "6e7900103c58",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+   ]
   }
  },
  "89a3bc5d53": {
@@ -229,9 +188,83 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A bare name with four lines on one subject. Say who Confucius was: a teacher of about 500 BC who saw the states at war, and who said that he had made up nothing new but was bringing back the ways of the good kings of old. Or give the line and ask what he meant by it."
+  },
+  "check": {
+   "of": "a69c867b4282",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+    "https://www.gutenberg.org/cache/epub/216/pg216-images.html"
+   ]
   }
  },
- "00cc7125b8": {
+ "12c1e3d358": {
+  "first": {
+   "question": "Lin Fang once asked Confucius what was the first thing to attend to in ceremonies, and Confucius praised the question. What was his answer?",
+   "answer": "True feeling, like sorrow at a funeral, matters more than exact steps.",
+   "choices": [
+    "Every step must be done just as the old books of ceremony lay down.",
+    "Rich gifts and costly offerings give the dead the honour they are owed.",
+    "Ceremony is only the thin shell of good faith, and the start of disorder.",
+    "True feeling, like sorrow at a funeral, matters more than exact steps."
+   ],
+   "context": "Confucius answered (Analects 3.4): \"In festive ceremonies, it is better to be sparing than extravagant. In the ceremonies of mourning, it is better that there be deep sorrow than a minute attention to observances.\" Laozi called ceremony \"the attenuated form of leal-heartedness and good faith\" and the start of disorder, and it was the Confucians of a later day whom Mozi blamed for costly burials."
+  },
+  "first_hash": "c7f564bd80",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c7f564bd80",
+    "was": {
+     "question": "Lin Fang once asked Confucius what was the first thing to attend to in ceremonies, and Confucius praised the question. What was his answer?",
+     "answer": "True feeling, like sorrow at a funeral, matters more than exact steps.",
+     "choices": [
+      "Every step must be done just as the old books of ceremony lay down.",
+      "Rich gifts and costly offerings give the dead the honour they are owed.",
+      "Ceremony is only the thin shell of good faith, and the start of disorder.",
+      "True feeling, like sorrow at a funeral, matters more than exact steps."
+     ],
+     "context": "Confucius answered (Analects 3.4): \"In festive ceremonies, it is better to be sparing than extravagant. In the ceremonies of mourning, it is better that there be deep sorrow than a minute attention to observances.\" Laozi called ceremony \"the attenuated form of leal-heartedness and good faith\" and the start of disorder, and it was the Confucians of a later day whom Mozi blamed for costly burials."
+    },
+    "why": "A reader who knows that Confucius loved the old rites chose the exact steps, and nothing in the stem spoke against it: the stem now tells of the show and the fuss that made Lin Fang ask, which rule out the gifts and the steps."
+   },
+   {
+    "round": "q12",
+    "from": "7d6cad68e5",
+    "was": {
+     "question": "Confucius loved the old ceremonies of China, but some of what he saw, about 2,500 years ago, made him angry. The head of one great family had sixty-four dancers perform at his house, an honor that belonged to the king alone. Other people thought only about getting each small step right. A man named Lin Fang doubted that any of this was what mattered most. He asked Confucius what should come first in a ceremony, such as a feast or a funeral. \"A great question indeed!\" said Confucius. What was his answer?",
+     "answer": "True feeling, such as real sorrow at a funeral",
+     "choices": [
+      "Exact steps, each one just as the old books say",
+      "Fine gifts, the best that a family can buy",
+      "True feeling, such as real sorrow at a funeral",
+      "Nothing at all, for ceremonies only do harm"
+     ],
+     "context": "\"In festive ceremonies, it is better to be sparing than extravagant,\" Confucius said. \"In the ceremonies of mourning, it is better that there be deep sorrow than a minute attention to observances.\" In other words, a small feast is better than a showy one, and real grief is better than perfect steps. An old commentary says that the people of that time cared only for the fine details, and that Confucius praised Lin Fang for asking what lay beneath them. It was Laozi who called ceremony the beginning of disorder."
+    },
+    "why": "a later writer's guess was told as fact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A reader who knows that Confucius loved the old ceremonies will choose 'every step just as the old books lay down', and the stem gives nothing against it. Say that the great families of his day put on costly shows and fussed over the fine points, and that Lin Fang asked what lay at the root of it all."
+  },
+  "check": {
+   "of": "502c06b99c7e",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "A guess about a man's thoughts is told as fact. The Analects (3.4) say only that Lin Fang asked and what Confucius answered. That other people cared for nothing but the small steps, and that Lin Fang \"doubted\" this was what mattered, is Zhu Xi's explanation, written more than 1,600 years later; the context calls it \"an old commentary\", but the stem does not. \"Any of this\" also stretches it over the sixty-four dancers, whom Zhu Xi does not name here (they are from Analects 3.1). Put: \"Confucius loved the old ceremonies of China, but some of what he saw, about 2,500 years ago, made him angry. The head of one great family had sixty-four dancers perform at his house, an honor that belonged to the king alone. Other people, an old commentary says, thought only about getting each small step right, and a man named Lin Fang doubted that this was what mattered most. He asked Confucius what should come first in a ceremony, such as a feast or a funeral. \"A great question indeed!\" said Confucius. What was his answer?\" The key, the choices and the context can stay.",
+   "note": "",
+   "sources": [
+    "https://zh.wikisource.org/zh-hans/四書大全_(四庫全書本)/論語集註大全卷03",
+    "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
+   ]
+  }
+ },
+ "3876ddeb1c": {
   "first": {
    "question": "Zilu, a student of Confucius, asked him what he would do first if the ruler of Wei put him in charge of the government. What did Confucius say must come first?",
    "answer": "Setting names right, so that words fit the truth of things",
@@ -276,11 +309,101 @@
      "context": "\"What is necessary is to rectify names,\" Confucius said, and to rectify is to set right. Zilu told him that he was wide of the mark. But when names are wrong, Confucius answered, words do not fit the truth of things, and then nothing can be done well. A man called a ruler must rule as he should, and a man called a father must be one. Many readers since, Zhu Xi among them, have thought that he had the quarrel in Wei in mind. Shang Yang wanted all men at farming and war, Xu Xing wanted rulers to plow, and Laozi wanted fewer laws and less learning."
     },
     "why": "what a name was to him was missing"
+   },
+   {
+    "round": "q12",
+    "from": "00cc7125b8",
+    "was": {
+     "question": "Confucius, the great teacher of ancient China, knew the state of Wei well. When its old duke died, his grandson took the throne and used an army to keep his own father out, for the father wanted to be duke himself. They were still called father and son, but neither one acted like it. To Confucius a name such as father, son or duke was a duty to live up to. Zilu, one of Confucius's students, asked him how he would begin if the young duke put him in charge of the government. What did Confucius say must come first?",
+     "answer": "Setting names right, so that words fit the truth of things",
+     "choices": [
+      "Putting every man to work at farming and at war",
+      "Having the ruler plow the fields beside his people",
+      "Setting names right, so that words fit the truth of things",
+      "Doing away with laws and clever learning, so people grow simple"
+     ],
+     "context": "\"What is necessary is to rectify names,\" Confucius said, and to rectify is to set right. Zilu told him that he was wide of the mark. But when names are wrong, Confucius answered, words do not fit the truth of things, and then nothing can be done well. A man called a ruler must rule as he should, and a man called a father must be one. Many readers since, Zhu Xi among them, have thought that he had the quarrel in Wei in mind. Shang Yang wanted all men at farming and war, Xu Xing wanted rulers to plow, and Laozi wanted fewer laws and less learning."
+    },
+    "why": "an echo of the key"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what was happening in Wei, a state of ancient China: its young duke held the throne and kept his own father out of the country, so that neither a father nor a son nor a ruler was acting as one."
+  },
+  "check": {
+   "of": "f0eb8ff73bfa",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "A tell that the mend brought in. The new sentence says that \"a name such as father, son or duke was a duty to live up to\", and the key alone has the word \"names\" (\"Setting names right\"). A kid who knows nothing of Confucius can match the word. The idea is true and the reader needs it, so keep it without the word. Put: \"To Confucius, a man who was called a father, a son or a duke had a duty to live up to it.\" The rest of the stem, the key, the choices and the context can stay. The card teaches the key, and the quotation is right (Analects 13.3, Legge: \"What is necessary is to rectify names\").",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XIII"
+   ]
+  }
+ },
+ "28544aec12": {
+  "first": {
+   "question": "The stables burned down one day while Confucius was away at the ruler's court. When he came back, what did he ask about the fire?",
+   "answer": "Whether any man had been hurt, for people came before horses",
+   "choices": [
+    "Whether the fire was an omen, for Heaven warns rulers by disasters",
+    "Whether any man had been hurt, for people came before horses",
+    "Whether the horses were saved, for every living creature deserves care",
+    "Whether the grooms had stayed at their posts, for each must do his duty"
+   ],
+   "context": "The Analects tell it plainly: \"on his return he said, 'Has any man been hurt?' He did not ask about the horses\" (Book X). The story has long been read as his ren, humaneness, at work: people mattered more to him than horses or property. Harming no living creature at all was the teaching of Mahavira in India, and reading fires and floods as Heaven's warnings to rulers was the teaching of the later Confucian Dong Zhongshu; the Analects say Confucius did not talk of extraordinary things."
+  },
+  "first_hash": "e0a0572416",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e0a0572416",
+    "was": {
+     "question": "The stables burned down one day while Confucius was away at the ruler's court. When he came back, what did he ask about the fire?",
+     "answer": "Whether any man had been hurt, for people came before horses",
+     "choices": [
+      "Whether the fire was an omen, for Heaven warns rulers by disasters",
+      "Whether any man had been hurt, for people came before horses",
+      "Whether the horses were saved, for every living creature deserves care",
+      "Whether the grooms had stayed at their posts, for each must do his duty"
+     ],
+     "context": "The Analects tell it plainly: \"on his return he said, 'Has any man been hurt?' He did not ask about the horses\" (Book X). The story has long been read as his ren, humaneness, at work: people mattered more to him than horses or property. Harming no living creature at all was the teaching of Mahavira in India, and reading fires and floods as Heaven's warnings to rulers was the teaching of the later Confucian Dong Zhongshu; the Analects say Confucius did not talk of extraordinary things."
+    },
+    "why": "Whose stable it was, and what horses and grooms were worth, was not told: the stem now says so and names ren, the idea at work; the grooms' duty and the omen, which sounded Confucian too, now clash with it."
+   },
+   {
+    "round": "q12",
+    "from": "928eea817b",
+    "was": {
+     "question": "Horses were worth a great deal in China about 2,500 years ago, for they pulled the lords' war chariots. The grooms who fed and cleaned them were servants of the very lowest rank. One day, while Confucius was away at the ruler's court, the stable at his house burned down. The question that he asked when he came home is still told as an example of ren, the goodness toward other people that he taught. What did he ask about?",
+     "answer": "Whether any man had been hurt",
+     "choices": [
+      "Whether any man had been hurt",
+      "How many of the horses were lost",
+      "Which of the grooms was to blame",
+      "Whether Heaven had sent the fire"
+     ],
+     "context": "The Analects, the book of his sayings, tell it in a line: \"on his return he said, 'Has any man been hurt?' He did not ask about the horses.\" A lord of his day might have thought first of the horses, but to Confucius the lowest servant mattered more than the costliest animal. An old commentary says that the story shows how he valued people above animals. It was a much later follower of his, Dong Zhongshu, who read fires and floods as Heaven's warnings to a ruler."
+    },
+    "why": "whose stable it was is disputed"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say whose stables they were, and that horses were costly while stable hands were thought to be worth little; that is what makes his question worth remembering. As told, duty or the omen sounds Confucian too."
+  },
+  "check": {
+   "of": "560e42c6380c",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "A disputed detail is told as fact. The old stem did not say whose stable it was, and neither do the Analects; the new one says \"the stable at his house\". The page that the fact sheet cites for this gives both views: one gloss and Xing Bing's commentary make it Confucius's own, but the same gloss reports that Wang Bi read it as the ruler's stable, and the Kongzi Jiayu tells of the fire as one in the state's stable (\"When Confucius was minister of justice, the state stable burned\"). The question does not need it. Put: \"One day, while Confucius was away at the ruler's court, a stable burned down. The question that he asked when he came back is still told as an example of ren, the goodness toward other people that he taught. What did he ask about?\" The rest of the stem, the key, the choices and the context can stay.",
+   "note": "",
+   "sources": [
+    "https://zh.wikisource.org/zh-hans/論語注疏_(四庫全書本)/卷10",
+    "https://zh.wikisource.org/zh-hans/孔子家語/卷十",
+    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/X"
+   ]
   }
  }
 }

@@ -33,42 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four complaints fit a man who turned against the Confucians. Say what Mozi cared for: he lived plainly, by tradition was a craftsman, and judged each custom by whether it fed and helped common people; and say that the Confucians kept long and grand ceremonies."
-  }
- },
- "fa273e7550": {
-  "first": {
-   "question": "The engineer Gongshu Ban built cloud ladders for scaling walls so that the great state of Chu could attack the small state of Song. A thinker said to have been a skilled craftsman walked ten days and nights to Chu, beat every one of Gongshu Ban's attacks in a war game played with models, and talked the king out of the war. Who was he?",
-   "answer": "Mozi",
-   "choices": [
-    "Sun Tzu",
-    "Mencius",
-    "Mozi",
-    "Laozi"
-   ],
-   "context": "The Mozi (chapter 50) tells how Mozi laid down his belt as a city wall, held off all nine of Gongshu Ban's attacks, and warned that three hundred of his students already stood on Song's walls with his machines of defence; he taught that a war of conquest is theft and murder on a grand scale, yet trained his followers to defend cities. Sun Tzu was a general who wrote on how to win wars, Mencius advised kings, and Laozi was by tradition a keeper of archives; none of them matched an engineer's siege machines."
   },
-  "first_hash": "f4ae97145d",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f4ae97145d",
-    "was": {
-     "question": "The engineer Gongshu Ban built cloud ladders for scaling walls so that the great state of Chu could attack the small state of Song. A thinker said to have been a skilled craftsman walked ten days and nights to Chu, beat every one of Gongshu Ban's attacks in a war game played with models, and talked the king out of the war. Who was he?",
-     "answer": "Mozi",
-     "choices": [
-      "Sun Tzu",
-      "Mencius",
-      "Mozi",
-      "Laozi"
-     ],
-     "context": "The Mozi (chapter 50) tells how Mozi laid down his belt as a city wall, held off all nine of Gongshu Ban's attacks, and warned that three hundred of his students already stood on Song's walls with his machines of defence; he taught that a war of conquest is theft and murder on a grand scale, yet trained his followers to defend cities. Sun Tzu was a general who wrote on how to win wars, Mencius advised kings, and Laozi was by tradition a keeper of archives; none of them matched an engineer's siege machines."
-    },
-    "why": "The land and age were not given, nor what the man taught, so a reader who knows Sun Tzu for war chose him: the stem now says when, and that this teacher held such attacks wrong and trained students to guard cities."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say where and when: China, in the 400s BC, when its states were at war with each other. Add what the thinker taught, that men should care for all alike and that attacking another state is a crime; otherwise a reader who knows Sun Tzu for war will pick him."
+  "check": {
+   "of": "b03012f5da3a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://zh.wikisource.org/wiki/淮南子/要略",
+    "https://zh.wikisource.org/wiki/韓非子/顯學"
+   ]
   }
  },
  "a992f5433f": {
@@ -105,6 +80,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "There is no scene at all. Say who Mozi was (a Chinese teacher soon after Confucius, in an age when states and great families attacked one another), what he blamed for the wars, and that he was arguing with followers of Confucius, for whom love begins at home. All four choices fit the bare stem."
+  },
+  "check": {
+   "of": "96c1bede899e",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://zh.wikisource.org/wiki/墨子/兼愛中",
+    "https://plato.stanford.edu/entries/mohism/"
+   ]
   }
  },
  "211153f347": {
@@ -141,6 +127,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A bare name with four rules. Say who he was and whom he answered: he lived after Confucius, in an age of wars between the Chinese states, and spoke out against wars, costly funerals and court music, because they used up what poor people needed."
+  },
+  "check": {
+   "of": "742fcf5c60a1",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://zh.wikisource.org/wiki/墨子/非樂上",
+    "https://plato.stanford.edu/entries/mohism/",
+    "https://www.gutenberg.org/cache/epub/216/pg216-images.html"
+   ]
   }
  },
  "849f14b942": {
@@ -177,42 +175,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what Mozi taught, that a man should care for other people's families just as he does for his own, and what Yang Zhu taught, each for himself. As it is, the charge about the ruler could be against either of them."
-  }
- },
- "8a36b22d37": {
-  "first": {
-   "question": "Han Feizi taught that a wise ruler controls his ministers with two 'handles.' What were they?",
-   "answer": "Punishment and reward",
-   "choices": [
-    "Virtue and ritual",
-    "Punishment and reward",
-    "Humaneness and righteousness",
-    "Thrift and the will of Heaven"
-   ],
-   "context": "In \"The Two Handles\" Han Feizi wrote that killing and executing are called punishment and praising and rewarding are called favour, and that a ruler who lets a minister wield them is like a tiger that gives its claws and fangs to a dog and is then mastered by the dog. Confucius would lead people by virtue and ritual, Mencius urged humaneness and righteousness, and Mozi taught thrift and obedience to the will of Heaven."
   },
-  "first_hash": "e42623ccd1",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e42623ccd1",
-    "was": {
-     "question": "Han Feizi taught that a wise ruler controls his ministers with two 'handles.' What were they?",
-     "answer": "Punishment and reward",
-     "choices": [
-      "Virtue and ritual",
-      "Punishment and reward",
-      "Humaneness and righteousness",
-      "Thrift and the will of Heaven"
-     ],
-     "context": "In \"The Two Handles\" Han Feizi wrote that killing and executing are called punishment and praising and rewarding are called favour, and that a ruler who lets a minister wield them is like a tiger that gives its claws and fangs to a dog and is then mastered by the dog. Confucius would lead people by virtue and ritual, Mencius urged humaneness and righteousness, and Mozi taught thrift and obedience to the will of Heaven."
-    },
-    "why": "Neither the man, his age nor his view of ministers was given, and 'handle' was not explained: the stem now says all three, and farming and war take the place of the will of Heaven, which no ruler could hold in his hand."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place him and his quarrel: a thinker of China's warring kingdoms, more than 2,200 years ago, who thought that ministers look after their own gain and that a ruler who trusts to good example, as Confucius's followers advised, will be cheated. And say that a handle is what a ruler grips to turn other men."
+  "check": {
+   "of": "327b266f23a1",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter06",
+    "https://zh.wikisource.org/wiki/韓非子/五蠹"
+   ]
   }
  },
  "e0da98733d": {
@@ -249,6 +222,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place him (a prince and thinker of China in the 200s BC, whom the First Emperor admired) and finish the picture: craftsmen do not wait for straight wood, they bend and straighten it with a press. Also say that Confucius's followers wanted rulers to win people by good example. The laws in the answer come from nowhere in the stem."
+  },
+  "check": {
+   "of": "48b225db21f9",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://zh.wikisource.org/wiki/韓非子/顯學"
+   ]
   }
  },
  "26e93778ac": {
@@ -285,9 +268,145 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four are good arguments against conquest, and Mozi is only a name. Say that he taught in China in the 400s BC, when strong states were swallowing weak ones, and that he judged a ruler's deeds by the same rule as a common man's; or give his orchard thief and ask what he was comparing him with."
+  },
+  "check": {
+   "of": "27d1ef5784ff",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://zh.wikisource.org/wiki/墨子/非攻上",
+    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XIII"
+   ]
   }
  },
- "7c439cbf90": {
+ "34e15a0412": {
+  "first": {
+   "question": "The engineer Gongshu Ban built cloud ladders for scaling walls so that the great state of Chu could attack the small state of Song. A thinker said to have been a skilled craftsman walked ten days and nights to Chu, beat every one of Gongshu Ban's attacks in a war game played with models, and talked the king out of the war. Who was he?",
+   "answer": "Mozi",
+   "choices": [
+    "Sun Tzu",
+    "Mencius",
+    "Mozi",
+    "Laozi"
+   ],
+   "context": "The Mozi (chapter 50) tells how Mozi laid down his belt as a city wall, held off all nine of Gongshu Ban's attacks, and warned that three hundred of his students already stood on Song's walls with his machines of defence; he taught that a war of conquest is theft and murder on a grand scale, yet trained his followers to defend cities. Sun Tzu was a general who wrote on how to win wars, Mencius advised kings, and Laozi was by tradition a keeper of archives; none of them matched an engineer's siege machines."
+  },
+  "first_hash": "f4ae97145d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f4ae97145d",
+    "was": {
+     "question": "The engineer Gongshu Ban built cloud ladders for scaling walls so that the great state of Chu could attack the small state of Song. A thinker said to have been a skilled craftsman walked ten days and nights to Chu, beat every one of Gongshu Ban's attacks in a war game played with models, and talked the king out of the war. Who was he?",
+     "answer": "Mozi",
+     "choices": [
+      "Sun Tzu",
+      "Mencius",
+      "Mozi",
+      "Laozi"
+     ],
+     "context": "The Mozi (chapter 50) tells how Mozi laid down his belt as a city wall, held off all nine of Gongshu Ban's attacks, and warned that three hundred of his students already stood on Song's walls with his machines of defence; he taught that a war of conquest is theft and murder on a grand scale, yet trained his followers to defend cities. Sun Tzu was a general who wrote on how to win wars, Mencius advised kings, and Laozi was by tradition a keeper of archives; none of them matched an engineer's siege machines."
+    },
+    "why": "The land and age were not given, nor what the man taught, so a reader who knows Sun Tzu for war chose him: the stem now says when, and that this teacher held such attacks wrong and trained students to guard cities."
+   },
+   {
+    "round": "q12",
+    "from": "fa273e7550",
+    "was": {
+     "question": "The great state of Chu, in an old Chinese story, was about to attack the little state of Song. It was the 400s BC, when China's states were often at war, and an engineer named Gongshu Ban had built 'cloud ladders' for climbing Song's walls. One teacher, said to have been a craftsman himself, taught that such attacks were wrong, and he trained his students to guard cities. He walked day and night for ten days to reach Chu. There he beat every one of Gongshu Ban's attacks in a war game played with models, and he talked the king out of the war. Who was he?",
+     "answer": "Mozi",
+     "choices": [
+      "Sun Tzu",
+      "Mencius",
+      "Mozi",
+      "Laozi"
+     ],
+     "context": "Mozi laid down his belt to stand for a city wall, and he beat back all nine of Gongshu Ban's attacks. Three hundred of his students, he told the king, were already standing on the walls of Song with his machines. The story is in the book called the Mozi. Sun Tzu wrote a book on how to win wars, not on how to stop them. Mencius, who gave advice to kings, lived a century later, and Laozi is said to have kept the old records for the kings of Zhou."
+    },
+    "why": "house style"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say where and when: China, in the 400s BC, when its states were at war with each other. Add what the thinker taught, that men should care for all alike and that attacking another state is a crime; otherwise a reader who knows Sun Tzu for war will pick him."
+  },
+  "check": {
+   "of": "b07a595b0407",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Cloud ladders' stands in single quotation marks where the bank uses double ones.",
+   "sources": [
+    "https://zh.wikisource.org/wiki/墨子/公輸",
+    "https://plato.stanford.edu/entries/mohism/"
+   ]
+  }
+ },
+ "f291178540": {
+  "first": {
+   "question": "Han Feizi taught that a wise ruler controls his ministers with two 'handles.' What were they?",
+   "answer": "Punishment and reward",
+   "choices": [
+    "Virtue and ritual",
+    "Punishment and reward",
+    "Humaneness and righteousness",
+    "Thrift and the will of Heaven"
+   ],
+   "context": "In \"The Two Handles\" Han Feizi wrote that killing and executing are called punishment and praising and rewarding are called favour, and that a ruler who lets a minister wield them is like a tiger that gives its claws and fangs to a dog and is then mastered by the dog. Confucius would lead people by virtue and ritual, Mencius urged humaneness and righteousness, and Mozi taught thrift and obedience to the will of Heaven."
+  },
+  "first_hash": "e42623ccd1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e42623ccd1",
+    "was": {
+     "question": "Han Feizi taught that a wise ruler controls his ministers with two 'handles.' What were they?",
+     "answer": "Punishment and reward",
+     "choices": [
+      "Virtue and ritual",
+      "Punishment and reward",
+      "Humaneness and righteousness",
+      "Thrift and the will of Heaven"
+     ],
+     "context": "In \"The Two Handles\" Han Feizi wrote that killing and executing are called punishment and praising and rewarding are called favour, and that a ruler who lets a minister wield them is like a tiger that gives its claws and fangs to a dog and is then mastered by the dog. Confucius would lead people by virtue and ritual, Mencius urged humaneness and righteousness, and Mozi taught thrift and obedience to the will of Heaven."
+    },
+    "why": "Neither the man, his age nor his view of ministers was given, and 'handle' was not explained: the stem now says all three, and farming and war take the place of the will of Heaven, which no ruler could hold in his hand."
+   },
+   {
+    "round": "q12",
+    "from": "8a36b22d37",
+    "was": {
+     "question": "Han Feizi, a prince of a small Chinese state about 2,250 years ago, wrote advice for rulers. He warned them not to count on the loyalty of their ministers, the high officials who helped them govern, for every man looks first to his own gain. Yet a wise ruler can still control such men. He has two 'handles' to turn them by, said Han Feizi, as a workman turns a tool by its handle, and he must never let anyone take them from him. What were the two handles?",
+     "answer": "Punishment and reward",
+     "choices": [
+      "Good example and ceremony",
+      "Punishment and reward",
+      "Kindness and right conduct",
+      "Farming and war"
+     ],
+     "context": "Ministers fear punishment and want rewards, Han Feizi wrote, so a ruler who holds both can make them do as he wishes. A ruler who hands the two over to a minister is like a tiger that gives its claws and fangs to a dog: from then on the dog is master of the tiger. Confucius had told rulers to lead by good example and ceremony, and Mencius had told them to be kind and to do right. Farming and war were the two kinds of work that Shang Yang's book wanted from the common people."
+    },
+    "why": "the comparison is the teller's"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place him and his quarrel: a thinker of China's warring kingdoms, more than 2,200 years ago, who thought that ministers look after their own gain and that a ruler who trusts to good example, as Confucius's followers advised, will be cheated. And say that a handle is what a ruler grips to turn other men."
+  },
+  "check": {
+   "of": "c1a6e715e119",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Said Han Feizi, as a workman turns a tool by its handle\" gives him a comparison that is not in his chapter, which has only the tiger and the dog. Let the gloss be the teller's: \"He has two 'handles' to turn them by, said Han Feizi, and he must never let anyone take them from him. (A handle is the part of a tool that a workman holds to turn it.)\"",
+   "sources": [
+    "https://zh.wikisource.org/wiki/韓非子/二柄"
+   ]
+  }
+ },
+ "f140f295d3": {
   "first": {
    "question": "Han Feizi, a prince of the small state of Han, watched his state being whittled away by its strong neighbours, and he wrote essays urging its king to change how he ruled. In one of them, 'The Five Vermin,' he named five kinds of people who eat away at a state like woodworms, and the king of Qin read it and said he could die without regret if he met its author. Which people did the essay praise as a state's true strength?",
    "answer": "Farmers who till the fields and soldiers who fight",
@@ -332,11 +451,37 @@
      "context": "A state grows rich by its farmers, Han Feizi wrote, and holds off its enemies with its soldiers. Yet the scholars and the talkers got rich without the toil of the plow, and they were honored without the danger of battle, so who would choose to farm or to fight? The king of Qin read the essay and said that he could die without regret if he met the man who wrote it. When Han Feizi did come to Qin, as an envoy from Han, he was put in prison, and he died there in 233 BC."
     },
     "why": "why these five were pests was missing"
+   },
+   {
+    "round": "q12",
+    "from": "7c439cbf90",
+    "was": {
+     "question": "Han Feizi, a prince of the small state of Han in ancient China, saw strong neighbors cut away its land about 2,250 years ago. In his essays he told its king how to make the state strong. A state lives, he held, by its farmers and its soldiers. One is called 'The Five Vermin,' and vermin are pests. He meant five kinds of people who eat away at a state as beetles eat wood: scholars who praised the kings of old, clever talkers, swordsmen with their gangs, men who bribed their way out of the army, and merchants and craftsmen. What did he have against all five?",
+     "answer": "They lived well without growing food or fighting for the state",
+     "choices": [
+      "They lived well without growing food or fighting for the state",
+      "They were working in secret for the strong states next door",
+      "They wanted to bring back the ways of the ancient kings",
+      "They had given up the old ceremonies and their duty to parents"
+     ],
+     "context": "A state grows rich by its farmers, Han Feizi wrote, and holds off its enemies with its soldiers. Yet the scholars and the talkers got rich without the toil of the plow, and they were honored without the danger of battle, so who would choose to farm or to fight? The king of Qin read the essay and said that he could die without regret if he met the man who wrote it. When Han Feizi did come to Qin, as an envoy from Han, he was put in prison, and he died there in 233 BC."
+    },
+    "why": "'One' pointed at the wrong thing"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that this is ancient China, over 2,200 years ago, and that Han Feizi parted from the followers of Confucius: he wanted strict law and a state strong in food and arms. Name one or two of the vermin (speechmakers, men who dodge war service) so that a reader sees what he despised."
+  },
+  "check": {
+   "of": "80f6f844fb2f",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "The new sentence broke the next one. \"In his essays he told its king how to make the state strong. A state lives, he held, by its farmers and its soldiers. One is called 'The Five Vermin'\": \"One\" used to mean one of the essays, and now it reads as one of the farmers and soldiers, or as the state. The stem and choices also come to 800 characters, over the 770 of this tier. The new fact itself is right (Han Feizi 49: they are rich \"without the toil of the plow\" and honored \"without the danger of battle\"). Put: \"Han Feizi, a prince of the small state of Han in ancient China, saw strong neighbors cut away its land about 2,250 years ago. A state lives, he told its king, by its farmers and its soldiers. One of his essays is called 'The Five Vermin,' and vermin are pests. He meant five kinds of people who eat away at a state as beetles eat wood: scholars who praised the kings of old, clever talkers, swordsmen with their gangs, men who bribed their way out of the army, and merchants and craftsmen. What did he have against all five?\" The key, the choices and the context can stay.",
+   "note": "",
+   "sources": [
+    "https://zh.wikisource.org/wiki/韓非子/五蠹"
+   ]
   }
  }
 }

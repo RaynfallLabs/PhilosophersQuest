@@ -1,40 +1,4 @@
 {
- "2bcbda4247": {
-  "first": {
-   "question": "Philo grew up about 2,000 years ago in a rich Jewish family of Alexandria, the great Greek-speaking city of Egypt. He was raised on the books of Moses and schooled in Greek learning as well. What did that double schooling lead him to do with the stories of Moses?",
-   "answer": "Read them as allegories, with lessons about the soul like Plato's",
-   "choices": [
-    "Translate them from Hebrew into Greek for the very first time",
-    "Retell the Exodus from Egypt as a play in Greek verse",
-    "Write a history of the Jews in Greek, from the creation to his own day",
-    "Read them as allegories, with lessons about the soul like Plato's"
-   ],
-   "context": "Philo read the story of Eden as a lesson about the soul: the man stands for the mind, the woman for the senses and the serpent for pleasure, and he called the tale of the rib, taken word for word, a fable; of the Greek philosophers, Plato shaped his thought the most. The books of Moses had been put into Greek in Alexandria more than 200 years before him, Ezekiel, a Jewish poet of Alexandria, had already retold the Exodus as a play in Greek verse, and Josephus wrote his history of the Jews some 40 years after Philo died."
-  },
-  "first_hash": "0609d623c0",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "0609d623c0",
-    "was": {
-     "question": "Philo grew up about 2,000 years ago in a rich Jewish family of Alexandria, the great Greek-speaking city of Egypt. He was raised on the books of Moses and schooled in Greek learning as well. What did that double schooling lead him to do with the stories of Moses?",
-     "answer": "Read them as allegories, with lessons about the soul like Plato's",
-     "choices": [
-      "Translate them from Hebrew into Greek for the very first time",
-      "Retell the Exodus from Egypt as a play in Greek verse",
-      "Write a history of the Jews in Greek, from the creation to his own day",
-      "Read them as allegories, with lessons about the soul like Plato's"
-     ],
-     "context": "Philo read the story of Eden as a lesson about the soul: the man stands for the mind, the woman for the senses and the serpent for pleasure, and he called the tale of the rib, taken word for word, a fable; of the Greek philosophers, Plato shaped his thought the most. The books of Moses had been put into Greek in Alexandria more than 200 years before him, Ezekiel, a Jewish poet of Alexandria, had already retold the Exodus as a play in Greek verse, and Josephus wrote his history of the Jews some 40 years after Philo died."
-    },
-    "why": "Nothing said that he was a philosopher or why a story should need a hidden meaning, and a play, a translation or a history fitted as well: the stem now gives Plato, the people who laughed and Philo's own half-agreement, and each new wrong choice clashes with one of them."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that Philo was a philosopher who admired Plato, that the books of Moses had already been put into Greek long before him, and that educated Greeks around him smiled at tales such as a talking snake. As told, a play, a translation or a history in Greek fits a double schooling just as well."
-  }
- },
  "50184753ec": {
   "first": {
    "question": "One thinker compared God making the world to an architect who first plans a whole city in his mind and only then builds it of stone and wood. God, he wrote, \"having determined to found a mighty state, first of all conceived its form in his mind.\" Who was he?",
@@ -69,6 +33,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who he was and what he was explaining: a Jewish thinker of Alexandria in Egypt, in the time of Jesus, reading the first chapter of Genesis with the help of Plato's Forms. With the bare line, Plato (a craftsman god, a planned city) and Augustine (the City of God, patterns in God's mind) both fit."
+  },
+  "check": {
+   "of": "5054203ba824",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "http://www.earlychristianwritings.com/yonge/book1.html",
+    "https://grokipedia.com/page/Hillel_the_Elder",
+    "https://grokipedia.com/page/Josephus"
+   ]
   }
  },
  "274db7d5db": {
@@ -105,42 +81,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The spider's thread from its own body fits 'everything comes from one source' as well as the light does. Say who Plotinus was (a follower of Plato, teaching in Rome in the 200s) and how he thought things come from the One: without its choosing, moving, or losing anything of itself."
-  }
- },
- "66ef1f8d74": {
-  "first": {
-   "question": "Plotinus taught in Rome, where the emperor Gallienus and his wife Salonina honoured him. He asked the emperor to rebuild a ruined town in Campania, south of Rome, and give it the land around, and he promised to go and live there with his friends. What was the town to become?",
-   "answer": "A city of philosophers, living under the laws of Plato",
-   "choices": [
-    "A town where friends would live quietly together, far from public life",
-    "A town of monks, all living, praying and working by one rule",
-    "A city of philosophers, living under the laws of Plato",
-    "A city with no temples, courts or money, where only the good were citizens"
-   ],
-   "context": "The ancient Life of Plotinus says the town was to be called Platonopolis, the city of Plato, and that its people were to live under Plato's laws, for Plotinus followed Plato above every other teacher; jealousy at the emperor's court ended the plan. Epicurus's Garden in Athens was a home for friends living quietly, Zeno the Stoic was reported to have pictured a city with no temples, courts or money, and Pachomius founded the first monastery of monks living by one rule, in Egypt about AD 320."
   },
-  "first_hash": "fd31dbdf10",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "fd31dbdf10",
-    "was": {
-     "question": "Plotinus taught in Rome, where the emperor Gallienus and his wife Salonina honoured him. He asked the emperor to rebuild a ruined town in Campania, south of Rome, and give it the land around, and he promised to go and live there with his friends. What was the town to become?",
-     "answer": "A city of philosophers, living under the laws of Plato",
-     "choices": [
-      "A town where friends would live quietly together, far from public life",
-      "A town of monks, all living, praying and working by one rule",
-      "A city of philosophers, living under the laws of Plato",
-      "A city with no temples, courts or money, where only the good were citizens"
-     ],
-     "context": "The ancient Life of Plotinus says the town was to be called Platonopolis, the city of Plato, and that its people were to live under Plato's laws, for Plotinus followed Plato above every other teacher; jealousy at the emperor's court ended the plan. Epicurus's Garden in Athens was a home for friends living quietly, Zeno the Stoic was reported to have pictured a city with no temples, courts or money, and Pachomius founded the first monastery of monks living by one rule, in Egypt about AD 320."
-    },
-    "why": "The stem never said that he was a philosopher or followed Plato, and \"live there with his friends\" pointed to the quiet town of friends: the stem now gives Plato's books on cities, the land and the people, and all four choices are things a follower of Plato might want."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that Plotinus was a philosopher of the 200s AD who spent his life explaining Plato, and that Plato had drawn up in his books how a perfect city should be run. The stem never calls him a philosopher, and 'live there with his friends' points to the wrong choice, the quiet town of friends."
+  "check": {
+   "of": "aaa3a51ce882",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "http://classics.mit.edu/Plotinus/enneads.5.fifth.html"
+   ]
   }
  },
  "0aad6c0811": {
@@ -177,6 +127,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who Plotinus was: a philosopher from Egypt who taught Plato's thought in Rome in the 200s AD. With no date or place, Ammonius can be ruled out only by one who knows that he was Plotinus's own teacher."
+  },
+  "check": {
+   "of": "140e730044f4",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Page:Life_of_plotinus_by_porphyry.pdf/1",
+    "https://plato.stanford.edu/entries/porphyry/"
+   ]
   }
  },
  "c0f17c10a6": {
@@ -213,9 +174,149 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The other three were Stoics of the same Empire who also told people to work on their souls. Say that this man lived in the 200s, followed Plato, and taught that the soul can climb by beauty to the One from which everything comes."
+  },
+  "check": {
+   "of": "fdc53b4a6041",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/plotinus/enneads-1.asp?pg=78",
+    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/plotinus/enneads-1.asp?pg=79",
+    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/plotinus/enneads-1.asp?pg=80",
+    "https://en.wikipedia.org/wiki/Plutarch"
+   ]
   }
  },
- "decf8ae5a3": {
+ "03b6ce6576": {
+  "first": {
+   "question": "Philo grew up about 2,000 years ago in a rich Jewish family of Alexandria, the great Greek-speaking city of Egypt. He was raised on the books of Moses and schooled in Greek learning as well. What did that double schooling lead him to do with the stories of Moses?",
+   "answer": "Read them as allegories, with lessons about the soul like Plato's",
+   "choices": [
+    "Translate them from Hebrew into Greek for the very first time",
+    "Retell the Exodus from Egypt as a play in Greek verse",
+    "Write a history of the Jews in Greek, from the creation to his own day",
+    "Read them as allegories, with lessons about the soul like Plato's"
+   ],
+   "context": "Philo read the story of Eden as a lesson about the soul: the man stands for the mind, the woman for the senses and the serpent for pleasure, and he called the tale of the rib, taken word for word, a fable; of the Greek philosophers, Plato shaped his thought the most. The books of Moses had been put into Greek in Alexandria more than 200 years before him, Ezekiel, a Jewish poet of Alexandria, had already retold the Exodus as a play in Greek verse, and Josephus wrote his history of the Jews some 40 years after Philo died."
+  },
+  "first_hash": "0609d623c0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0609d623c0",
+    "was": {
+     "question": "Philo grew up about 2,000 years ago in a rich Jewish family of Alexandria, the great Greek-speaking city of Egypt. He was raised on the books of Moses and schooled in Greek learning as well. What did that double schooling lead him to do with the stories of Moses?",
+     "answer": "Read them as allegories, with lessons about the soul like Plato's",
+     "choices": [
+      "Translate them from Hebrew into Greek for the very first time",
+      "Retell the Exodus from Egypt as a play in Greek verse",
+      "Write a history of the Jews in Greek, from the creation to his own day",
+      "Read them as allegories, with lessons about the soul like Plato's"
+     ],
+     "context": "Philo read the story of Eden as a lesson about the soul: the man stands for the mind, the woman for the senses and the serpent for pleasure, and he called the tale of the rib, taken word for word, a fable; of the Greek philosophers, Plato shaped his thought the most. The books of Moses had been put into Greek in Alexandria more than 200 years before him, Ezekiel, a Jewish poet of Alexandria, had already retold the Exodus as a play in Greek verse, and Josephus wrote his history of the Jews some 40 years after Philo died."
+    },
+    "why": "Nothing said that he was a philosopher or why a story should need a hidden meaning, and a play, a translation or a history fitted as well: the stem now gives Plato, the people who laughed and Philo's own half-agreement, and each new wrong choice clashes with one of them."
+   },
+   {
+    "round": "q12",
+    "from": "2bcbda4247",
+    "was": {
+     "question": "Philo was a Jewish philosopher of Alexandria, the great Greek-speaking city of Egypt, about 2,000 years ago. He honored the books of Moses, which Jews there had long read in Greek, and he learned from the Greek philosophers too, from Plato most of all. Some people laughed at the old stories. How could a snake talk, or God make a woman from a man's rib? Philo agreed that such a tale, taken word for word, was a fable. Yet it was no idle invention, he said. What did he think the stories of Moses really were?",
+     "answer": "Allegories, tales with a hidden lesson about the soul",
+     "choices": [
+      "Mistakes, made when the books were put into Greek",
+      "Allegories, tales with a hidden lesson about the soul",
+      "Real events, told exactly as they had happened",
+      "Children's tales, told only to make them smile"
+     ],
+     "context": "In the garden of Eden, as Philo read it, the man stands for the mind, the woman for the senses and the snake for pleasure. Such stories, he wrote, are \"not mere fabulous inventions\" but pictures of a deeper truth. Plato too had told tales to teach about the soul, and Philo found the wisdom of the Greeks and the wisdom of Moses in the same pages. Christian thinkers later took up his way of reading, and it was they who saved his books."
+    },
+    "why": "exact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Philo was a philosopher who admired Plato, that the books of Moses had already been put into Greek long before him, and that educated Greeks around him smiled at tales such as a talking snake. As told, a play, a translation or a history in Greek fits a double schooling just as well."
+  },
+  "check": {
+   "of": "bc538810f098",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "The two questions read as if the mockers asked them. The mockers whom Philo reports (On the Confusion of Tongues 2) laughed at the tower of Babel and \"fables\" in general; it is Philo himself who asks how anyone could believe that a woman was made from a man's rib (Allegorical Interpretation II, 19). \"Some people laughed at the old stories. Philo himself asked how anyone could believe that a woman was made from a man's rib. Such a tale, he agreed, was a fable if it was taken word for word.\" would be exact.",
+   "sources": [
+    "http://www.earlychristianwritings.com/yonge/book1.html",
+    "http://www.earlychristianwritings.com/yonge/book3.html",
+    "http://www.earlychristianwritings.com/yonge/book15.html"
+   ]
+  }
+ },
+ "66ef1f8d74": {
+  "first": {
+   "question": "Plotinus taught in Rome, where the emperor Gallienus and his wife Salonina honoured him. He asked the emperor to rebuild a ruined town in Campania, south of Rome, and give it the land around, and he promised to go and live there with his friends. What was the town to become?",
+   "answer": "A city of philosophers, living under the laws of Plato",
+   "choices": [
+    "A town where friends would live quietly together, far from public life",
+    "A town of monks, all living, praying and working by one rule",
+    "A city of philosophers, living under the laws of Plato",
+    "A city with no temples, courts or money, where only the good were citizens"
+   ],
+   "context": "The ancient Life of Plotinus says the town was to be called Platonopolis, the city of Plato, and that its people were to live under Plato's laws, for Plotinus followed Plato above every other teacher; jealousy at the emperor's court ended the plan. Epicurus's Garden in Athens was a home for friends living quietly, Zeno the Stoic was reported to have pictured a city with no temples, courts or money, and Pachomius founded the first monastery of monks living by one rule, in Egypt about AD 320."
+  },
+  "first_hash": "fd31dbdf10",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fd31dbdf10",
+    "was": {
+     "question": "Plotinus taught in Rome, where the emperor Gallienus and his wife Salonina honoured him. He asked the emperor to rebuild a ruined town in Campania, south of Rome, and give it the land around, and he promised to go and live there with his friends. What was the town to become?",
+     "answer": "A city of philosophers, living under the laws of Plato",
+     "choices": [
+      "A town where friends would live quietly together, far from public life",
+      "A town of monks, all living, praying and working by one rule",
+      "A city of philosophers, living under the laws of Plato",
+      "A city with no temples, courts or money, where only the good were citizens"
+     ],
+     "context": "The ancient Life of Plotinus says the town was to be called Platonopolis, the city of Plato, and that its people were to live under Plato's laws, for Plotinus followed Plato above every other teacher; jealousy at the emperor's court ended the plan. Epicurus's Garden in Athens was a home for friends living quietly, Zeno the Stoic was reported to have pictured a city with no temples, courts or money, and Pachomius founded the first monastery of monks living by one rule, in Egypt about AD 320."
+    },
+    "why": "The stem never said that he was a philosopher or followed Plato, and \"live there with his friends\" pointed to the quiet town of friends: the stem now gives Plato's books on cities, the land and the people, and all four choices are things a follower of Plato might want."
+   },
+   {
+    "round": "q12",
+    "from": "66ef1f8d74",
+    "was": {
+     "question": "Plotinus taught philosophy in Rome about 1,750 years ago, and anyone could come to hear him. He put Plato above all other teachers, and Plato had written long books about how the best city should be run. The emperor Gallienus and his wife honored Plotinus, so he asked the emperor for a favor. South of Rome lay a ruined town. He wanted it built up again, given all the land around it and filled with people, and he promised to live there with his friends. What was it to be?",
+     "answer": "A city whose people would live by Plato's laws",
+     "choices": [
+      "A school for boys, like the one Plato had in Athens",
+      "A library, to hold every book that Plato wrote",
+      "A city whose people would live by Plato's laws",
+      "A temple, where people would pray to Plato"
+     ],
+     "context": "The town was to be called Platonopolis, the city of Plato. In his Republic and his Laws, Plato had planned a good city down to its schools and its farms, and Plotinus asked for a real one. By the ancient story of his life, a city of philosophers had once stood on that very spot. Men at the emperor's court put a stop to the plan, out of jealousy or spite, and Platonopolis was never built."
+    },
+    "why": "truer"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Plotinus was a philosopher of the 200s AD who spent his life explaining Plato, and that Plato had drawn up in his books how a perfect city should be run. The stem never calls him a philosopher, and 'live there with his friends' points to the wrong choice, the quiet town of friends."
+  },
+  "check": {
+   "of": "75a00ee26684",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "The wrong choice \"A school for boys, like the one Plato had in Athens\" teaches a small error by the way: men studied at the Academy (Aristotle for twenty years), and two women. \"A school for young men, like the one Plato had in Athens\" is truer and no nearer to the key.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Page:Life_of_plotinus_by_porphyry.pdf/12",
+    "https://en.wikipedia.org/wiki/Platonic_Academy"
+   ]
+  }
+ },
+ "9cf07c90fa": {
   "first": {
    "question": "Hypatia learned mathematics from her father Theon in Alexandria about 1,600 years ago, but by an ancient account she was not satisfied with his teaching and took up philosophy as well. She put on the plain cloak that philosophers wore. How did she teach philosophy?",
    "answer": "Explained Plato and Aristotle to all in the city who wished to hear",
@@ -244,14 +345,41 @@
      "context": "An ancient account says Hypatia put on the philosopher's cloak \"although a woman\" and, walking through the middle of the city, explained Plato or Aristotle to all who wished to hear; she also wrote on mathematics and astronomy. Pythagoras's new pupils, it was said, kept silent for five whole years; the Sophists went from city to city teaching young men for a fee; and Socrates questioned people about justice and courage."
     },
     "why": "\"How did she teach\" could ask about place, style, pay or pupils: the stem now says what was unusual, that she had mastered the old philosophers, and asks how she used that learning; the silent students, whom she could not have met in the street, are gone."
+   },
+   {
+    "round": "q12",
+    "from": "decf8ae5a3",
+    "was": {
+     "question": "Hypatia lived in Alexandria, in Egypt, about 1,600 years ago. Her father, Theon, taught her mathematics, but she wanted more. She studied the old Greek philosophers until she knew more than any other philosopher of her day. Those who taught philosophy wore a plain cloak, and nearly all of them were men. Hypatia put on the cloak as well and went out into the middle of the city. How did she use her learning there?",
+     "answer": "She explained Plato and Aristotle to all who wished to hear.",
+     "choices": [
+      "She asked people what courage is, and gave no answer herself.",
+      "She told people to live in the street and own almost nothing.",
+      "She explained Plato and Aristotle to all who wished to hear.",
+      "She offered to train young men to win in court, for a fee."
+     ],
+     "context": "An old account says that Hypatia did this \"although a woman,\" for it was not what people expected of one. Students came from far away to learn from her, Christians among them, and one of these, Synesius, later became a bishop. She wrote about mathematics and the stars as well. The other three ways belong to teachers who were in Athens about 800 years before her: Socrates asked questions about courage and justice, the Sophists taught young men to speak well for a fee, and Diogenes lived in the marketplace on almost nothing."
+    },
+    "why": "the hedge had been dropped"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "'How did she teach' could ask about place, style, pay or pupils. Say what was unusual: women seldom taught, and many philosophers kept their teaching to a small circle of pupils. Then ask whom she taught, and what. The other three ways are shut out only if I know that they belong to Socrates, the sophists and Pythagoras."
+  },
+  "check": {
+   "of": "08aa3e563dcc",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "The mend dropped the hedge and added a boast told as fact. The old stem said \"by an ancient account she was not satisfied with his teaching\"; now nothing in the stem says that this is a report. It comes from the Suda (10th century, from Damascius, about a hundred years after her death). \"She studied the old Greek philosophers until she knew more than any other philosopher of her day\" is new, and is one admirer's judgment: Socrates Scholasticus wrote that she came \"to far surpass all the philosophers of her own time\". Put: \"Hypatia lived in Alexandria, in Egypt, about 1,600 years ago. Her father, Theon, taught her mathematics, but by an old account she wanted more and took up the old Greek philosophers too. A historian of the next generation wrote that she went far beyond all the philosophers of her time. Those who taught philosophy wore a plain cloak, and nearly all of them were men. Hypatia put on the cloak as well, the old account says, and went out into the middle of the city. How did she use her learning there?\" The key, the choices and the context can stay.",
+   "note": "",
+   "sources": [
+    "https://www.cs.uky.edu/~raphael/sol/sol-entries/upsilon/166",
+    "https://www.newadvent.org/fathers/26017.htm"
+   ]
   }
  },
- "cd03939732": {
+ "3bde6b7840": {
   "first": {
    "question": "Hypatia's learning won her such respect that the rulers of Alexandria came to hear her. In March of AD 415 a mob of Christians, led by a church reader named Peter, dragged her from her carriage and killed her. What reason did Socrates Scholasticus, a Christian historian writing about 25 years later, give for the murder?",
    "answer": "A rumour that she kept the Roman governor from making peace with the bishop",
@@ -280,11 +408,37 @@
      "context": "Socrates Scholasticus wrote that she \"fell a victim to the political jealousy\" of the time: she often met Orestes, the Roman governor, and a false rumour spread that she was keeping him from making peace with Cyril, the bishop of Alexandria; he added that \"nothing can be farther from the spirit of Christianity\" than such deeds. Some 270 years later the Egyptian bishop John of Nikiu blamed her magic; the great Library was gone long before her day, though Carl Sagan's television series Cosmos tied her death to its burning; and the book Against the Christians was Porphyry's."
     },
     "why": "No quarrel was told, so the book, the Library and the magic all fitted a mob: the stem now tells the quarrel and her place in it and asks what the rumor about the quarrel said; the magic, which would fit the governor, moves to the context."
+   },
+   {
+    "round": "q12",
+    "from": "cd03939732",
+    "was": {
+     "question": "Hypatia taught philosophy in Alexandria, in Egypt. She was not a Christian, though many of her students were. Orestes, the Roman governor, often asked her advice. He was in a bitter quarrel with Cyril, the city's bishop, over who should have more power there. The bishop sent men to end it, but the governor would not listen. In March of AD 415 a Christian mob dragged Hypatia from her carriage and killed her. Socrates Scholasticus, a Christian who wrote a history of the church about 25 years later, blamed a false rumor about the quarrel. What did it say she had done?",
+     "answer": "Turned the governor against making peace",
+     "choices": [
+      "Burned down the city's great Library",
+      "Turned the governor against making peace",
+      "Taught that the earth goes around the sun",
+      "Written a book that mocked the Christians"
+     ],
+     "context": "People saw the governor talking with Hypatia, and the rumor made her the reason why he would not make up with the bishop. Socrates Scholasticus wrote that she \"fell a victim to the political jealousy\" of the time, and that \"nothing can be farther from the spirit of Christianity\" than such a deed. Later writers told it in other ways. Some 270 years afterward a bishop named John of Nikiu said that she had bewitched the governor by magic. Carl Sagan's television series Cosmos tied her death to the burning of the great Library, which was gone long before her day, and a film of 2009 has her find out that the earth goes around the sun."
+    },
+    "why": "plainer"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Hypatia taught philosophy and mathematics and was no Christian, that Alexandria is in Egypt, and that the Roman governor, who often talked with her, was in a bitter quarrel with the city's bishop over who should have the power there. Without the quarrel, the book, the Library and the magic all fit a mob as well."
+  },
+  "check": {
+   "of": "6395e75f1482",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"The bishop sent men to end it\" can be misread as men sent to use force. \"The bishop sent men to settle it\" is plain, and still keeps the word \"peace\" for the key.",
+   "sources": [
+    "https://www.newadvent.org/fathers/26017.htm"
+   ]
   }
  }
 }
