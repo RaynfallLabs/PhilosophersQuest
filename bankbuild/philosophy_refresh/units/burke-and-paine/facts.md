@@ -174,3 +174,36 @@ F40. HOW WE KNOW, the wording used. Only Wikiquote says the long sentence ("The 
 
 F41. Correction for contexts (fact-check of 9c24da19af): in Rousseau's Emile, Book I (Foxley), the Spartan mother asks the Helot only for his news; told "Your five sons are slain", she answers "Vile slave, was that what I asked thee?", hears of the victory and goes to thank the gods (F30). She never asks about her sons. Contexts say she, "told her five sons were slain, cared only whether the battle was won."
     https://www.gutenberg.org/cache/epub/5427/pg5427.txt
+
+
+## Added at the scene mend (2026-12-28; each page read with WebFetch)
+
+F42. QUOTATION. Burke, Reflections, near the end, on reform: "I would not exclude alteration neither; but even when I changed, it should be to preserve." And "I would make the reparation as nearly as possible in the style of the building." (The "building" is the country's constitution.) In plain words: old laws may be repaired, in their own style, not pulled down.
+    https://www.gutenberg.org/ebooks/15679.txt.utf-8
+
+F43. The National Constituent Assembly replaced France's old provinces with departments on 4 March 1790, roughly equal in area and population, to build loyalty to the central state and weaken regional ties (Grokipedia). QUOTATION, Reflections: "It is boasted that the geometrical policy has been adopted, that all local ideas should be sunk, and that the people should be no longer Gascons, Picards, Bretons, Normans,--but Frenchmen, with one country, one heart, and one Assembly. But, instead of being all Frenchmen, the greater likelihood is that the inhabitants of that region will shortly have no country. No man ever was attached by a sense of pride, partiality, or real affection, to a description of square measurement."
+    https://grokipedia.com/page/Department_(administrative_division) ; https://www.gutenberg.org/ebooks/15679.txt.utf-8
+
+F44. QUOTATION. Reflections, the same paragraph as F43 (much later in the book than the "little platoon"): "We begin our public affections in our families. No cold relation is a zealous citizen. We pass on to our neighborhoods, and our habitual provincial connections. These are inns and resting-places."
+    https://www.gutenberg.org/ebooks/15679.txt.utf-8
+
+F45. QUOTATION. Reflections, in Burke's answer to Price's third right ("to frame a government for ourselves"), beside F6: "The very idea of the fabrication of a new government is enough to fill us with disgust and horror." Price's sermon of November 1789 also praised events in France: he called the Revolution a "glorious spectacle" (Grokipedia).
+    https://sourcebooks.web.fordham.edu/mod/1791burke.asp ; https://grokipedia.com/page/Richard_Price
+
+F46. Why James II was driven out: he claimed a power to ignore statutes and "ruled without" a parliament after dissolving that of 1687; the Convention Parliament offered the crown jointly to William of Orange and to Mary, James II's Protestant daughter, in February 1689 (Grokipedia).
+    https://grokipedia.com/page/Glorious_Revolution
+
+F47. Burke's resolutions of 22 March 1775 for peace with the colonies "were defeated in Parliament" (Grokipedia).
+    https://grokipedia.com/page/Edmund_Burke
+
+F48. QUOTATIONS. Paine, Rights of Man, Part I, just before F20: "Man did not enter into society to become worse than he was before, nor to have fewer rights than he had before, but to have those rights better secured." Of civil rights: "Of this kind are all those which relate to security and protection"; "A man, by natural right, has a right to judge in his own cause", but trades it for the arm of society (hence the example of a court). Part II (1792), ch. V: "It is a perversion of terms to say that a charter gives rights. It operates by a contrary effect--that of taking rights away."
+    https://www.gutenberg.org/ebooks/3742.txt.utf-8
+
+F49. Rights of Man, Part I, prints in full the National Assembly's "Declaration of the Rights of Man and of Citizens" (seventeen articles, 1789), followed by Paine's "Observations on the Declaration of Rights".
+    https://www.gutenberg.org/ebooks/3742.txt.utf-8
+
+F50. Shays' Rebellion: farmers and veterans of central and western Massachusetts, August 1786 to February 1787; Jefferson wrote to Madison of it from Paris on 30 January 1787 (Grokipedia; F36).
+    https://grokipedia.com/page/Shays'_Rebellion
+
+F51. QUOTATION. Reflections, on old institutions: "We procure reverence to our civil institutions on the principle upon which nature teaches us to revere individual men; on account of their age, and on account of those from whom they are descended." The passage speaks of the English constitution as an inheritance, the crown included ("We have an inheritable crown, an inheritable peerage").
+    https://sourcebooks.web.fordham.edu/mod/1791burke.asp

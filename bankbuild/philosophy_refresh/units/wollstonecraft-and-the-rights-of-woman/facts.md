@@ -177,3 +177,45 @@ F41. Abigail Adams's letter of 14 August 1776 (re-read): "What shall I say with 
 
 F42. Joseph Priestley (born 1733 at Fieldhead, Birstall, Yorkshire; died 6 February 1804 at Northumberland, Pennsylvania), "a rational Dissenter" whose post with Lord Shelburne came on Price's recommendation and who later succeeded Price at the Gravel Pit Chapel, Hackney (Grokipedia), answered Burke in Letters to the Right Honourable Edmund Burke, occasioned by his Reflections on the Revolution in France (Birmingham, 1791; Wikipedia's citations); Grokipedia: published "in March 1791". Used in 6329828ac5 in place of Macaulay's Observations, whose 62-character title failed the choice-length gate beside "Rights of Man"; Macaulay stays in that question's context. (Wollstonecraft's own book was also a letter to Burke: Wikipedia's page gives a full title of about 140 characters whose subtitle presents it as a letter to Edmund Burke occasioned by his Reflections (F4: "Her reply, a letter to Burke"); the choice prints only Priestley's own title, and the key only her short title.)
     https://grokipedia.com/page/Joseph_Priestley ; https://en.wikipedia.org/wiki/Joseph_Priestley
+
+
+## Added at the scene mend (2026-12-28; each page read with WebFetch)
+
+F43. Mary Astell came of a family of "devout Anglicans" and was shaped by "High Church piety" (Grokipedia).
+    https://grokipedia.com/page/Mary_Astell
+
+F44. QUOTATIONS. Rousseau, Emile, Book V (Foxley), on separate virtues: "To cultivate the masculine virtues in women and to neglect their own is evidently to do them an injury." "What is most wanted in a woman is gentleness". "God has given her modesty to restrain them." (them: her desires).
+    https://www.gutenberg.org/ebooks/5427.txt.utf-8
+
+F45. QUOTATIONS. Wollstonecraft, Vindication, ch. 7, in praise of modesty: "Modesty! Sacred offspring of sensibility and reason! true delicacy of mind!" And it is vain to expect much public or private virtue "till both men and women grow more modest".
+    https://www.gutenberg.org/ebooks/3420.txt.utf-8
+
+F46. To "throw down the gauntlet" is to issue a challenge: a knight dropped a gauntlet (armored glove) on the ground to challenge another to a duel (Wikipedia).
+    https://en.wikipedia.org/wiki/Gauntlet_(glove)
+
+F47. Price's sermon of November 1789 praised the French Revolution, which he called a "glorious spectacle" (Grokipedia); by Burke's account it claimed for the people the right to choose their governors and to cashier them for misconduct (burke-and-paine F5).
+    https://grokipedia.com/page/Richard_Price
+
+F48. The Declaration of the Rights of Man and of the Citizen (August 1789) "had overlooked" women; de Gouges extended its principles to them (Grokipedia).
+    https://grokipedia.com/page/Olympe_de_Gouges
+
+F49. The enemies of de Gouges's play: "slave traders and plantation owners used the conservative press to attack" those who condemned slavery (olympedegouges.eu); the slave trade lobby ran a press campaign and paid hecklers, and the play closed after three performances (Wikipedia). Plot: Zamore and Mirza, two runaway slaves in love, reach an island and befriend a French couple saved from a shipwreck (Engelsberg Ideas; that page misdates the three nights to 1785).
+    https://olympedegouges.eu/outlines/ ; https://en.wikipedia.org/wiki/Olympe_de_Gouges ; https://engelsbergideas.com/?p=1056
+
+F50. Saint-Domingue, France's sugar colony in the Caribbean, brought in about two-thirds of France's overseas trade by 1789; its planters "derived immense wealth from slave labor", some 450,000 or more enslaved people, and many owners lived in France (Grokipedia).
+    https://grokipedia.com/page/Saint-Domingue
+
+F51. Abigail Adams's children living in August 1776: Abigail (born 1765), John Quincy (1767), Charles (1770) and Thomas (1772); Susanna had died in 1770 (Grokipedia).
+    https://grokipedia.com/page/Abigail_Adams
+
+F52. Murray was the eldest child of "a prosperous merchant and shipowner"; her brother was tutored privately for Harvard, which was closed to her, and she could only observe his lessons; she taught herself from "her family's substantial library" (Grokipedia). Abigail Adams's letter of 31 March 1776 brings in "Remember the Ladies" with "in the new Code of Laws which I suppose it will be necessary for you to make".
+    https://grokipedia.com/page/Judith_Sargent_Murray ; https://www.masshist.org/digitaladams/archive/doc?id=L17760331aa
+
+F53. The British electorate before 1832: about 400,000 in England just before the Reform Act, by one estimate 1 per cent of the population; there were "occasional, rare, instances of women voting" (Wikipedia). So stems say that most men could not vote, and never that no woman ever had.
+    https://en.wikipedia.org/wiki/Reform_Act_1832
+
+F54. QUOTATION. Vindication, ch. 9, right after the hint (F13): "But, as the whole system of representation is now, in this country, only a convenient handle for despotism, they need not complain, for they are as well represented as a numerous class of hard working mechanics". Millicent Fawcett wrote the introduction to an edition of the book in 1891 and claimed Wollstonecraft as "the foremother of the struggle for the vote"; she led the National Union of Women's Suffrage Societies from 1897 to 1919 (Wikipedia).
+    https://www.gutenberg.org/ebooks/3420.txt.utf-8 ; https://en.wikipedia.org/wiki/Millicent_Fawcett ; https://en.wikipedia.org/wiki/A_Vindication_of_the_Rights_of_Woman
+
+F55. Other views of women and rule (wrong choices). James Mill, Essay on Government (1820): women may do without the vote, "the interest of almost all of whom is involved either in that of their fathers" or of their husbands (SEP). John Stuart Mill, The Subjection of Women (1869), ch. 3: reigning queens are few beside kings, yet "Of this smaller number a far larger proportion have shown talents for rule." Republican motherhood: mothers serve the nation by raising children in civic virtue (Wikipedia).
+    https://plato.stanford.edu/entries/james-mill/ ; https://www.marxists.org/reference/archive/mill-john-stuart/1869/subjection-women/ch03.htm ; https://en.wikipedia.org/wiki/Republican_motherhood
