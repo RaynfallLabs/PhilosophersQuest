@@ -1,0 +1,626 @@
+{
+ "unit": "spoiled-coins",
+ "questions": {
+  "e36ac76470": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: debasement is the ruler's own lowering of the gold or silver in a coin that keeps its face value",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Debasement",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: clipping is shaving metal off finished coins, done by private people and set apart from debasement",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Debasement",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: counterfeiting; the stem closes it (a forger works against the king, here the king gave the order)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Debasement",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: inflation is the rise in prices that follows, not the act on the coin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philip_IV_of_France",
+     "note": ""
+    },
+    {
+     "claim": "Philip IV cut the silver from 1295 to pay for his wars, and the coins kept their face value",
+     "result": "ok",
+     "source": "https://www.citeco.fr/10000-years-history-economics/antiquity-to-middle-ages/monetary-manipulations-in-particular-to-finance-royal-spending",
+     "note": ""
+    },
+    {
+     "claim": "'By 1302 a silver penny had only a third of the silver that it used to have'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Philip_IV_of_France",
+     "note": "The year should be 1303. Wikipedia: the two-thirds loss in the livres, sous and deniers was reached 'by 22 August 1303', and the coin fell by 37% in the 15 months AFTER the battle of July 1302, so in mid 1302 it still held about half (0.33 / 0.63 = 0.53). A Taylor & Francis chapter also puts it in 1303: the gros stood for 3.95 g of silver in 1285 and 1.35 g in 1303 (https://www.taylorfrancis.com/books/9781315615349/chapters/10.4324/9781315615349-7, read as a search extract). Only Grokipedia says 1302, and the fact sheet itself says '1302 or 1303'. Fix: 'By 1303 a silver penny had only a third of the silver that it used to have.'"
+    },
+    {
+     "claim": "'France's silver coins were made in his own mints'",
+     "result": "uncertain",
+     "source": "https://books.openedition.org/igpde/10408",
+     "note": "Too wide: great lords struck silver coins of their own (the Duke of Burgundy kept his own types; the lords of Brittany and Vendome, among others, copied royal ones). Fix: 'The king's silver coins were made in his own mints', which is all the question needs."
+    },
+    {
+     "claim": "Dante, a poet of the time, wrote 'falsifying of the coin' of the king on the Seine (Paradiso XIX, Longfellow's English); the king meant is Philip IV",
+     "result": "ok",
+     "source": "https://www.ccel.org/d/dante/paradiso/para19.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Philip made the coins good again in 1306, and debtors were ruined by having to pay in the strong coin; Paris rioted (December 1306)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philip_IV_of_France",
+     "note": ""
+    },
+    {
+     "claim": "Context: rents as well as debts were being asked for when Paris rose",
+     "result": "ok",
+     "source": "https://www.unicaen.fr/hiscod/fr/france/conflits_sociaux72.xml/ead/HISCOD_19678fr.pdf",
+     "note": "Read as a search extract: lords, tax agents and rural landlords demanded debts, taxes and rents from about December 25, 1306."
+    }
+   ]
+  },
+  "5caea87152": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the debasement gave the Crown money from the same silver (about 363,000 pounds in 1544-47) without asking Parliament for new taxes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Great_Debasement",
+     "note": ""
+    },
+    {
+     "claim": "Henry was at war with France and Scotland in the 1540s and the debasement helped to pay for it",
+     "result": "ok",
+     "source": "https://www.historyhit.com/old-coppernose-henry-viii-and-the-great-debasement/",
+     "note": ""
+    },
+    {
+     "claim": "Copper mixed in, a thin layer of silver on the testoon (shilling), worn off first at the nose; Old Coppernose",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Debasement",
+     "note": ""
+    },
+    {
+     "claim": "The same nickname and cause from the Royal Mint",
+     "result": "ok",
+     "source": "https://lifestyle.royalmint.com/collect/coin-history-and-tradition/debasement-and-tudor-coinage/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: fewer shillings (the output rose; the point was more coins)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Great_Debasement",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a mixed shilling buys more (prices rose, so it bought less)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Great_Debasement",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: sold abroad for more (foreign merchants found out by July 1544 and discounted English coin)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Great_Debasement",
+     "note": ""
+    },
+    {
+     "claim": "Context: 33.3% silver in 1546; 92.5 / 33.3 = 2.8, 'nearly three times as many'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Great_Debasement",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Amicable Grant of 1525 lacked Parliament's vote, Suffolk rose, Henry gave it up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amicable_Grant",
+     "note": ""
+    }
+   ]
+  },
+  "a2fe1021d7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the foreigners say the English made their coins less or less worth, so they ask for more of them",
+     "result": "ok",
+     "source": "https://archive.org/stream/discourseofcommo00lamouoft/discourseofcommo00lamouoft_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "The Merchant is the speaker who reports the foreigners' answer; for a tod of wool they give as much 'wine, spice or silke' as before",
+     "result": "ok",
+     "source": "https://archive.org/stream/discourseofcommo00lamouoft/discourseofcommo00lamouoft_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Sir Thomas Smith, scholar, is now taken as the author; written in 1549, printed in 1581",
+     "result": "ok",
+     "source": "https://cai.cam.ac.uk/library/featured-books/commons-and-commonweal",
+     "note": "Read as a search extract."
+    },
+    {
+     "claim": "Wrong: a bad wine harvest, or more eager buyers (either would have raised the price in wool too, and the stem says it did not)",
+     "result": "ok",
+     "source": "https://archive.org/stream/discourseofcommo00lamouoft/discourseofcommo00lamouoft_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: finer wool (it buys just as much wine as ever, not more)",
+     "result": "ok",
+     "source": "https://archive.org/stream/discourseofcommo00lamouoft/discourseofcommo00lamouoft_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: 'they cared not what names we would giue oure coynes'",
+     "result": "ok",
+     "source": "https://archive.org/stream/discourseofcommo00lamouoft/discourseofcommo00lamouoft_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: English sellers raised their prices as the coins fell",
+     "result": "ok",
+     "source": "https://www.cam.ac.uk/research/features/naughty-money-clippers-and-coiners-in-16th-century-england",
+     "note": ""
+    },
+    {
+     "claim": "Context: prices more than doubled from 1541 to 1556 (index 163.21 to 364.03, up 123%)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Great_Debasement",
+     "note": ""
+    }
+   ]
+  },
+  "3c67b4903e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: people on a fixed number of coins lost with the janissaries (the crisis 'hit the fixed income of servants and slave soldiers')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beylerbeyi_event",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a man who owes a fixed number of coins gains by debasement",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Debasement",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: savings in gold pieces kept their worth (gold went from about 60 to 120 silver coins)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beylerbeyi_event",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a baker who can ask for more coins is not caught as a man on fixed pay is",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Debasement",
+     "note": ""
+    },
+    {
+     "claim": "Murad III had the silver cut in 1585-86, during the war with Persia of 1578-1590",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Debasement",
+     "note": ""
+    },
+    {
+     "claim": "A gold piece at 60 silver coins (1547) or 63 (Suleyman's reign), then 120 under Murad",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beylerbeyi_event",
+     "note": ""
+    },
+    {
+     "claim": "The soldiers' real pay fell by about half",
+     "result": "ok",
+     "source": "https://www.lawrencewreed.com/blog/wwwlawrencewreedcom/ottomans",
+     "note": ""
+    },
+    {
+     "claim": "1589 revolt; their pay was raised",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beylerbeyi_event",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'The sultan had to hand over his treasurer to the soldiers, who killed the man'",
+     "result": "uncertain",
+     "source": "https://www.ebsco.com/research-starters/history/second-janissary-revolt-constantinople",
+     "note": "The treasurer (Mahmut Efendi) did die for it, but sources differ on whose hand. Wikipedia and Lawrence Reed say that the janissaries killed him; EBSCO says that Murad ordered the executions, and the TDV Islam Encyclopedia says only that he and Mehmed Pasha were executed (https://islamansiklopedisi.org.tr/abdulkadir-seyhi-efendi, search extract). Fix that is true either way: 'The sultan had to give up his treasurer to them as well, and the man was put to death.'"
+    }
+   ]
+  },
+  "c87d48224c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: from 12 pence to 6 with prices no lower, 60 shillings count for 360 pence in place of 720: half",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_England_(Froude)/Chapter_28",
+     "note": ""
+    },
+    {
+     "claim": "The shilling went to ninepence in July 1551 (July 9 in Froude; proclaimed July 8 in Machyn) and to sixpence in August (August 17 or 18)",
+     "result": "ok",
+     "source": "https://www.british-history.ac.uk/node/38120",
+     "note": ""
+    },
+    {
+     "claim": "Edward VI was thirteen (born October 12, 1537), and a council ruled for him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edward_VI",
+     "note": ""
+    },
+    {
+     "claim": "The council wanted good coin again: it planned a new coinage of pure standard",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_England_(Froude)/Chapter_28",
+     "note": ""
+    },
+    {
+     "claim": "Shop prices did not come down: they 'rather rose than declined' in July and 'would not subside' after August",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_England_(Froude)/Chapter_28",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: buys as much, since no coin is gone, or since the silver is the same (prices stayed up while each coin counted for half)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_England_(Froude)/Chapter_28",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: buys more, since the money is being made good (the old coins were only called down, not improved)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_England_(Froude)/Chapter_28",
+     "note": ""
+    },
+    {
+     "claim": "No one paid holders the difference: every holder of a silver coin bore the loss",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_England_(Froude)/Chapter_28",
+     "note": ""
+    },
+    {
+     "claim": "Context: the first order was settled on April 30; on May 30 and June 18 the council put out 80,000 and 40,000 pounds more base coin (120,000 in all)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_England_(Froude)/Chapter_28",
+     "note": ""
+    }
+   ]
+  },
+  "db4c306dce": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the San Francisco merchants agreed not to take or pay out legal-tender notes 'at any but the market value, gold being adhered to as the standard'",
+     "result": "ok",
+     "source": "https://bullionstar.com/blogs/jp-koning/how-california-stayed-with-gold-when-the-rest-of-the-u-s-adopted-fiat-money",
+     "note": ""
+    },
+    {
+     "claim": "Gresham's law: bad money drives out good; named (by Macleod, 1858) for Thomas Gresham, who advised Elizabeth I",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gresham's_law",
+     "note": ""
+    },
+    {
+     "claim": "Context: it works where both must be taken at the same value; without that the good money can stay in use",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/greshams-law/",
+     "note": ""
+    },
+    {
+     "claim": "Congress made paper dollars legal tender (Act of February 25, 1862), and 'gold disappeared before the depreciating paper'",
+     "result": "ok",
+     "source": "https://www.econlib.org/book-chapters/chapter-part-i-chapter-vi-the-gold-standard-1853-1873/",
+     "note": ""
+    },
+    {
+     "claim": "Gold was hoarded in the East from late December 1861",
+     "result": "ok",
+     "source": "https://www.numismaticnews.net/archive/coins-disappeared-in-war-year-1862",
+     "note": "The hoarding began a few weeks before the paper dollars were issued, as banks stopped paying in coin. The stem's order (paper sinks, gold is gone from the shops) still holds."
+    },
+    {
+     "claim": "The paper dollar was worth much less than gold (about 40 cents in 1864)",
+     "result": "ok",
+     "source": "https://bullionstar.com/blogs/jp-koning/how-california-stayed-with-gold-when-the-rest-of-the-u-s-adopted-fiat-money",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: counted as one gold dollar as the law said (they refused to)",
+     "result": "ok",
+     "source": "https://bullionstar.com/blogs/jp-koning/how-california-stayed-with-gold-when-the-rest-of-the-u-s-adopted-fiat-money",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: gave gold as change to all who paid in paper (the agreement was not to pay out or take notes but at market value)",
+     "result": "ok",
+     "source": "https://bullionstar.com/blogs/jp-koning/how-california-stayed-with-gold-when-the-rest-of-the-u-s-adopted-fiat-money",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: raised prices alike in paper and gold (prices stayed set in gold; a $4 horse cost $8 in paper at 50 cents)",
+     "result": "ok",
+     "source": "https://bullionstar.com/blogs/jp-koning/how-california-stayed-with-gold-when-the-rest-of-the-u-s-adopted-fiat-money",
+     "note": ""
+    },
+    {
+     "claim": "Context: the agreement dates from 1862 and gold stayed in use",
+     "result": "ok",
+     "source": "https://bullionstar.com/blogs/jp-koning/how-california-stayed-with-gold-when-the-rest-of-the-u-s-adopted-fiat-money",
+     "note": ""
+    }
+   ]
+  },
+  "d1e0e8ebd6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: good and bad left in use together means the bad is spent and the good hoarded, 'the natural consequence of permitting good and bad to be current at the same time'",
+     "result": "ok",
+     "source": "https://www.treasurerealm.com/coinpapers/books/Leake-1793/Edward_VI.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: good ones spent and thin ones kept (the reverse of what happened)",
+     "result": "ok",
+     "source": "https://www.treasurerealm.com/coinpapers/books/Leake-1793/Edward_VI.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: shops refuse the thin ones",
+     "result": "ok",
+     "source": "https://www.cam.ac.uk/research/features/naughty-money-clippers-and-coiners-in-16th-century-england",
+     "note": "It holds only because the stem says that by law people had to take them: Cambridge notes that English coins were 'on occasion' refused as currency. Keep that clause in the stem."
+    },
+    {
+     "claim": "Wrong: foreign traders prefer the thin ones (they discounted base coin, and good money left the realm)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gresham%27s_law",
+     "note": ""
+    },
+    {
+     "claim": "'Most of the silver coins in England were thin ones when Elizabeth I became queen in 1558'",
+     "result": "uncertain",
+     "source": "https://treasurerealm.com/coinpapers/books/Leake-1793/Elizabeth.html",
+     "note": "No page opened counts them, and the fact sheet gives no source. What is sourced: the queen's own declaration of 1560 says of the good silver and gold that 'no part thereof was seen commonly current', since it was carried off or hoarded. Fix: 'Most of the silver coins that people used in England were thin ones ...', which that supports and which also fits the good ones being hidden away."
+    },
+    {
+     "claim": "Her father and her brother's council had put copper in the coins, which passed for more than their silver was worth",
+     "result": "ok",
+     "source": "https://treasurerealm.com/coinpapers/books/Leake-1793/Elizabeth.html",
+     "note": ""
+    },
+    {
+     "claim": "The recoinage began with the proclamation of late September 1560; the Tower mint for it worked for about a year",
+     "result": "ok",
+     "source": "https://treasurerealm.com/coinpapers/books/Leake-1793/Elizabeth.html",
+     "note": ""
+    },
+    {
+     "claim": "The base coins were withdrawn, melted down and struck again as good ones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Debasement",
+     "note": ""
+    },
+    {
+     "claim": "Context: good silver of 1551 was bought up with the old bad money at a premium and hoarded; a statute followed",
+     "result": "ok",
+     "source": "https://www.treasurerealm.com/coinpapers/books/Leake-1793/Edward_VI.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: the recoinage came to be seen as 'one of the greatest achievements of her long reign'",
+     "result": "ok",
+     "source": "https://www.royalmintmuseum.org.uk/collection/medals/elizabethan-recoinage-medal/",
+     "note": ""
+    }
+   ]
+  },
+  "03a2fbd96e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the states began to get their own bad coins back in taxes and customs fees",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kipper_und_Wipper",
+     "note": ""
+    },
+    {
+     "claim": "Key, second source: taxes came to be paid in copper money",
+     "result": "ok",
+     "source": "https://mikedashhistory.com/2011/07/18/kipper-und-wipper-rogue-traders-rogue-princes-rogue-nuns-and-the-german-financial-meltdown-of-1621-23/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: bread too cheap (food rose about eightfold)",
+     "result": "ok",
+     "source": "https://mikedashhistory.com/2011/07/18/kipper-und-wipper-rogue-traders-rogue-princes-rogue-nuns-and-the-german-financial-meltdown-of-1621-23/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the good coins losing worth (the good Reichstaler rose from 90 kreuzer in 1617 to over 600 in 1622)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kipper_und_Wipper",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: bad coins cost more to make (the gain was the gap between cost and face value)",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2013/06/crisis-chronicles-300-years-of-financial-crises-1620-1920",
+     "note": ""
+    },
+    {
+     "claim": "The princes needed money for war; coins melted with copper into many more",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2013/06/crisis-chronicles-300-years-of-financial-crises-1620-1920",
+     "note": ""
+    },
+    {
+     "claim": "Money changers with bags of bad coin, booths, peasants and millers",
+     "result": "ok",
+     "source": "https://mikedashhistory.com/2011/07/18/kipper-und-wipper-rogue-traders-rogue-princes-rogue-nuns-and-the-german-financial-meltdown-of-1621-23/",
+     "note": ""
+    },
+    {
+     "claim": "Neighbors did the same back",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2013/06/crisis-chronicles-300-years-of-financial-crises-1620-1920",
+     "note": ""
+    },
+    {
+     "claim": "The name: clipping or tilting, and the see-saw of the scales that picked out heavy coins",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kipper_und_Wipper",
+     "note": ""
+    },
+    {
+     "claim": "By 1623 they were going back to good silver (the Mint Ordinance of 1559)",
+     "result": "ok",
+     "source": "https://mikedashhistory.com/2011/07/18/kipper-und-wipper-rogue-traders-rogue-princes-rogue-nuns-and-the-german-financial-meltdown-of-1621-23/",
+     "note": ""
+    },
+    {
+     "claim": "Context: soldiers would not fight unless paid in good money",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kipper_und_Wipper",
+     "note": ""
+    },
+    {
+     "claim": "Context: peasants would not bring food to market; it took months before people believed in the good coin",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2013/06/crisis-chronicles-300-years-of-financial-crises-1620-1920",
+     "note": ""
+    }
+   ]
+  },
+  "626b766ef4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: people spent the new coins and hoarded the 90% silver ones; both bought the same",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gresham's_law",
+     "note": ""
+    },
+    {
+     "claim": "Families kept back the silver coins as soon as the new ones came, 'millions' of them, so the 1966 scene fits",
+     "result": "ok",
+     "source": "https://coinweek.com/modern-coins/the-great-silver-coin-swindle/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: hands over the silver one, or either one (the silver ones were kept back)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gresham's_law",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the new one since it wears out first (the silver was the reason for the hoarding)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coinage_Act_of_1965",
+     "note": ""
+    },
+    {
+     "claim": "Johnson signed on July 23, 1965: the new dimes and quarters 'will contain no silver'; silver is 'a scarce material'; 'Our present silver coins won't disappear'",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/remarks-the-signing-the-coinage-act",
+     "note": ""
+    },
+    {
+     "claim": "The new quarter: copper-nickel faces on a copper core, out from November 1965",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coinage_Act_of_1965",
+     "note": ""
+    },
+    {
+     "claim": "'Within about three years hardly anyone found one': silver dimes and quarters 'virtually disappeared from circulation during the year 1968'",
+     "result": "ok",
+     "source": "https://www.numismaticnews.net/archive/will-class-1999-take",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: Mint Director Eva Adams to a House subcommittee, February 27, 1968, 'the silver coins just aren't there any more'",
+     "result": "ok",
+     "source": "https://coinweek.com/modern-coins/the-great-silver-coin-swindle/",
+     "note": "The words are hers. Worth knowing: from 1967 the Mint was itself taking silver coins back (212.3 million ounces in three years), and she was answering how many were left. The context gives only the hiding at home, which is true but half the story; 'and the Mint was taking them back too' would complete it."
+    }
+   ]
+  },
+  "d4d66b18de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a coin of Romanus held far more gold (Romanus III nearly pure; Romanus IV about 67%) than one of 1081 (at most about 33%)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Solidus_(coin)",
+     "note": ""
+    },
+    {
+     "claim": "Alexius's letter: 144,000 pieces, 'coins stamped with the head of Romanus and of ancient quality' (Dawes's translation)",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/annacomnena-alexiad03.asp",
+     "note": "True to Dawes. The fact sheet says that some translations make part of the sum worked silver; no such page could be opened."
+    },
+    {
+     "claim": "The coin kept its weight and purity for more than 700 years, about 312 to the 1030s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Solidus_(coin)",
+     "note": "'Always the same weight' is a fair simplification: some lighter pieces were struck in the 500s to 600s beside the full ones."
+    },
+    {
+     "claim": "Merchants took it far from the empire (Cosmas: 'from one extremity of the earth to the other')",
+     "result": "ok",
+     "source": "https://www.ellopos.net/elpenor/vasilief/commerce-justinian.asp?pg=3",
+     "note": ""
+    },
+    {
+     "claim": "1081: Normans from Italy under Robert Guiscard had invaded; Alexius paid Henry IV of Germany to attack them in Italy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alexios_I_Komnenos",
+     "note": ""
+    },
+    {
+     "claim": "Alexius had gold coins with his own picture from the start of his reign",
+     "result": "ok",
+     "source": "https://collections.vam.ac.uk/item/O310891/alexius-i-coin-nomismata-unknown",
+     "note": ""
+    },
+    {
+     "claim": "The Romanus meant (III died 1034, IV died 1072) had died years before in either case",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Byzantine_coinage",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: rare for age, never spent, or legal money in Germany (the letter speaks of quality, and what had changed was the gold)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Solidus_(coin)",
+     "note": ""
+    },
+    {
+     "claim": "Context: thinning began under Michael IV (1034-41), 40 to 47 years before; about a third gold by 1078-81 and no more under Alexius before 1092",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Solidus_(coin)",
+     "note": ""
+    },
+    {
+     "claim": "Context: merchants lost trust and went over to dinars and later ducats",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Solidus_(coin)",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error: Q1's year (1302 should be 1303). Three small doubts, each with a fix that keeps the question and its key: Q1 'France's silver coins were made in his own mints' (say 'The king's'), Q4 who killed the treasurer (context), Q7 'most of the silver coins in England' (say 'that people used'). No key and no wrong choice is in doubt. The Longfellow and Dawes wordings are translations, quoted exactly."
+}
