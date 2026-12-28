@@ -1,0 +1,506 @@
+{
+ "unit": "the-law-of-supply",
+ "questions": {
+  "a0116a36c3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The law of supply as stated, with its clause that nothing else has changed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Law_of_supply",
+     "note": "A higher price brings a larger quantity, other factors constant. Econlib agrees."
+    },
+    {
+     "claim": "Key: the higher pay draws others into the work",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Supply.html",
+     "note": "When buyers offer more, 'more owners will be willing to sell'; Grokipedia names entry in the long run."
+    },
+    {
+     "claim": "Wrong: Dale will soon be back to his old hours",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Supply.html",
+     "note": "Nothing says so, and one man may well choose fewer hours at higher pay (the backward-bending supply of labor, named by both pages). His old hours would be the same amount, not more."
+    },
+    {
+     "claim": "Wrong: a man who earns enough has no reason to do more",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Supply.html",
+     "note": "May be true of Dale; false of the market, which the law is about."
+    },
+    {
+     "claim": "Wrong: the law is about goods, and painting is work",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Supply.html",
+     "note": "False: the page applies the law to labor, 'a higher wage leads to more hours worked'."
+    },
+    {
+     "claim": "Context",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Supply.html",
+     "note": "Made-up scene, no source claimed."
+    }
+   ]
+  },
+  "bf0f45f57a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: at a higher price an old, shut well pays again",
+     "result": "ok",
+     "source": "https://www.csmonitor.com/2004/0604/p03s01-ussc.html",
+     "note": "June 2004, oil above $42: old low-output wells in Texas pumping again (search report; the page was not opened). The man is made up."
+    },
+    {
+     "claim": "An old well of a few barrels a day may not be worth running until oil is costly",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stripper_well",
+     "note": "15 barrels a day or less; in the late 1990s some such oil cost more to bring up than it sold for. The page adds that wells that were PLUGGED are costly to reopen; the stem says only 'shut', so it stands."
+    },
+    {
+     "claim": "Wrong: the driver who takes the bus",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Demand.html",
+     "note": "That is the law of demand."
+    },
+    {
+     "claim": "Wrong: a storm shuts wells off Louisiana, so oil goes up",
+     "result": "ok",
+     "source": "https://www.aljazeera.com/news/2005/8/29/oil-prices-leap-past-70",
+     "note": "It happened so in August 2005 (Katrina, oil above $70). There the price moves last, so it is not the law of supply (search report)."
+    },
+    {
+     "claim": "Wrong: the gas station charges more",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Supply.html",
+     "note": "A cost passed on; no more gasoline is brought out."
+    }
+   ]
+  },
+  "fe3751f9e8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: at a higher price poorer rock pays, so the average ton worked holds less gold",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Supply.html",
+     "note": "The hypothetical holds: half the gold at $2,000 brings what all of it would at $1,000, more than the $870 at which the first hill was worth working (worked out in Python), and both hills are worked."
+    },
+    {
+     "claim": "The hill: beside Johannesburg, about a hundred years old, once with a drive-in movie theater on top",
+     "result": "ok",
+     "source": "https://fse.org.za/?p=4838",
+     "note": "Top Star dump, begun in 1899, drive-in for about 40 years; 2008 less 1899 is 109 years."
+    },
+    {
+     "claim": "In 2008 a company began to take the hill away for its gold, because gold had risen",
+     "result": "ok",
+     "source": "https://www.theheritageportal.co.za/article/where-have-all-mine-dumps-gone",
+     "note": "August 2008 to April 2011. FSE: 'the rising price of gold made re-mining the dump feasible'. The AP report also credits new technology, which the stem need not say."
+    },
+    {
+     "claim": "'began to cart the hill away'",
+     "result": "ok",
+     "source": "https://foxnews.com/world/new-gold-rush-flattens-johannesburgs-famous-mining-dumps.amp",
+     "note": "The AP writes of 'carting away the waste'. FSE says that the earth was made into slurry and piped 40 km. 'Take the hill away' would be true on both accounts; optional."
+    },
+    {
+     "claim": "An ounce of gold brought about $270 in 2001 and about $870 in 2008",
+     "result": "ok",
+     "source": "https://metalcharts.org/gold-price-history/2008",
+     "note": "Yearly averages of $271 and $872 (search report; Gainesville Coins gives the same series)."
+    },
+    {
+     "claim": "Wrong: up, each ton is worth more; the same, a price cannot change the rock; down, as much with less",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Supply.html",
+     "note": "The first mixes worth with gold content, the second forgets which rock is used, the third gives a false reason: the company takes on more rock, not less."
+    },
+    {
+     "claim": "Context: more gold in all, less from the average ton; the stony field",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Supply.html",
+     "note": "Follows from the stem."
+    }
+   ]
+  },
+  "04fe16cea1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: keeping the teapot now means going without far more money",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": "The cost of using a thing is the value of its best other use."
+    },
+    {
+     "claim": "Silver about $6 early in 1979, nearly $50 in January 1980",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Silver_Thursday",
+     "note": "'Roughly $6' at the start of 1979; $49.45 to $50.35 on January 18 to 21, 1980. London: $6.08 and $49.45, which is 8.1 times."
+    },
+    {
+     "claim": "Two rich brothers in Texas, the Hunts, had been buying all that they could",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Silver_Thursday",
+     "note": "Nelson Bunker and William Herbert Hunt; about 195 million ounces with a partner company. Others doubt that they were the only cause; the stem does not say so."
+    },
+    {
+     "claim": "Long lines in January at coin shops with silver from home",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,921788,00.html",
+     "note": "Time, January 14, 1980: about 250 people in line at a Los Angeles coin shop; tea sets, candlesticks, ashtrays. Reason (1982): long lines, tea services, baby spoons. Trays are not named by either, but a tea service commonly has one."
+    },
+    {
+     "claim": "The shops paid by weight and sent the pieces to be melted",
+     "result": "ok",
+     "source": "https://coinweek.com/tales-from-the-bourse-crazy-times-the-hunt-brothers-stir-things-up/",
+     "note": "Melting: 'Most were sent off to be melted, no matter how nice'. Weight: no page opened says it of teapots in so many words; Reason (1982) has dealers paying a price per fine ounce, below the melt value, which is payment by weight."
+    },
+    {
+     "claim": "Wrong: it cost her no money, so any price is all gain",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": "As true a year ago, when she would not have sold."
+    },
+    {
+     "claim": "Wrong: the price shows that it is finer",
+     "result": "ok",
+     "source": "https://coinweek.com/tales-from-the-bourse-crazy-times-the-hunt-brothers-stir-things-up/",
+     "note": "False: bought for the metal and melted."
+    },
+    {
+     "claim": "Wrong: a new one just as good costs much less now",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Silver_Thursday",
+     "note": "False: silver had gone up eight times."
+    },
+    {
+     "claim": "Context: in 1980, for the first time, more silver came from old things melted down than from new mining",
+     "result": "ok",
+     "source": "https://reason.com/1981/06/01/looking-for-a-silver-lining/",
+     "note": "'For the first time in history, supplies from salvage exceeded new mine production.' The Silver Institute's figures agree: 302.0 million ounces recovered against 264.6 million mined in 1980 (search report)."
+    }
+   ]
+  },
+  "4882552731": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the makers whose next gallon costs the most stop first",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Supply.html",
+     "note": "Supply falls as the price falls, and the costliest go first. A real case: Catoctin Creek stopped because its ingredients had become too costly for it to compete (Whisky Advocate)."
+    },
+    {
+     "claim": "More than 800 small distilleries made it; about $50 a gallon fell to about $15",
+     "result": "ok",
+     "source": "https://www.wral.com/distilleries-raced-to-make-hand-sanitizer-for-the-pandemic-no-longer/19219169/",
+     "note": "Both in the page; The Counter and InsideHook give the same prices."
+    },
+    {
+     "claim": "Shops ran out in March 2020",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/health/looking-for-hand-sanitizer-good-luck-finding-it",
+     "note": "Search report."
+    },
+    {
+     "claim": "Some bought new equipment; some paid very high prices for what went into it",
+     "result": "ok",
+     "source": "https://www.whiskyadvocate.com/craft-distillers-struggle-amid-covid-19/",
+     "note": "Ingredients: the page. Equipment: Black Button (American Express) and a distillery in a Rutgers article bought bottle-filling and other gear (search reports; neither page could be read)."
+    },
+    {
+     "claim": "The big factories worked day and night",
+     "result": "ok",
+     "source": "https://cmmonline.com/news/gojo-pumps-up-sanitizer-production",
+     "note": "GOJO ran its plants around the clock (search report)."
+    },
+    {
+     "claim": "'By June their bottles were back on the shelves'",
+     "result": "error",
+     "source": "https://www.wral.com/archive/19221078/",
+     "note": "Not true of June. This CNN report of August 2020 says that Purell 'hasn't been available in many stores', since hospitals came first, that lesser-known brands had taken the place of the well-known ones on the shelves, and that GOJO began to ship more than twice its 2019 volume to retailers in July. Bloomberg Law, July 10, 2020: sanitizers still hard to find in American stores (https://news.bloomberglaw.com/daily-labor-report/hand-sanitizer-disinfectant-demands-hit-biblical-proportions). What did happen in June is that the big makers turned out far more and the price fell (WRAL). The key is not affected. Fix: 'The big factories worked day and night to catch up. By June they were turning out far more of it, and a gallon brought only about $15, whoever had made it.'"
+    },
+    {
+     "claim": "Distilleries stopped one after another",
+     "result": "ok",
+     "source": "https://www.wral.com/distilleries-raced-to-make-hand-sanitizer-for-the-pandemic-no-longer/19219169/",
+     "note": "Two of the four in the page stopped in June; more by August."
+    },
+    {
+     "claim": "Wrong: spent on new equipment",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sunk_cost",
+     "note": "Money already spent does not bear on whether to go on."
+    },
+    {
+     "claim": "Wrong: need for money; gallons sold that spring",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sunk_cost",
+     "note": "Only the coming costs and receipts count; need does not turn a loss into a gain."
+    },
+    {
+     "claim": "Context: $20 against $15 loses $5; $10 still gains",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Supply.html",
+     "note": "The sums are right and are told as examples."
+    }
+   ]
+  },
+  "07d590c829": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: high for some years, then below 70 cents",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/PCOFFOTMUSDA.txt",
+     "note": "Cents a pound: 1993 71; 1995 151; 1996 122; 1997 189; 1998 135; 1999 104; 2000 87; 2001 62. The series is for mild arabica, one kind of coffee; the FAO's all-coffee price has the same shape, with 2001 the lowest yearly average since 1971."
+    },
+    {
+     "claim": "Frost ruined a great part of Brazil's crop in 1994; Brazil the largest grower",
+     "result": "ok",
+     "source": "https://www.bostonfed.org/publications/regional-review/2002/quarter-2/trouble-in-coffee-lands.aspx",
+     "note": "Loss put at 25 to 35 percent of the next crop in August 1994 (Christian Science Monitor, search report), and more after that year's drought."
+    },
+    {
+     "claim": "Farmers in many countries planted more, Vietnam most of all",
+     "result": "ok",
+     "source": "http://www.fao.org/4/y5117e/y5117e03.htm",
+     "note": "Vietnam went from 60,578 to 463,450 hectares in the ten years to 2000/01."
+    },
+    {
+     "claim": "A new tree gives next to nothing for about three years, then bears for ten years or more",
+     "result": "ok",
+     "source": "https://www.bostonfed.org/publications/regional-review/2002/quarter-2/trouble-in-coffee-lands.aspx",
+     "note": "At least two years, more for some kinds, then 'over a decade'."
+    },
+    {
+     "claim": "People drank only a little more each year",
+     "result": "ok",
+     "source": "https://www.bostonfed.org/publications/regional-review/2002/quarter-2/trouble-in-coffee-lands.aspx",
+     "note": "'World coffee consumption has grown slowly over the past decade.'"
+    },
+    {
+     "claim": "Wrong: back to 70 cents within a year; stayed near $1.50; settled at 70 cents",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/PCOFFOTMUSDA.txt",
+     "note": "All false by the figures. 62, 61 and 64 cents in 2001 to 2003 are below 70, so the last one is false too."
+    },
+    {
+     "claim": "Context: 'so farmers kept picking even at a poor price'",
+     "result": "error",
+     "source": "https://commdocs.house.gov/committees/intlrel/hfa80964.000/hfa80964_0.htm",
+     "note": "Too sweeping. The record of a House hearing in 2002 says that many producers told their pickers not to come for the autumn 2001 crop, 'since prices were too low for harvesting'. Most did go on: 115 million bags were grown that year and 108 million drunk (same record), and the Boston Fed says that growers seldom uproot their trees. Fix: 'so most farmers kept picking even at a poor price'."
+    },
+    {
+     "claim": "Context: about 62 cents in 2001",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/PCOFFOTMUSDA.txt",
+     "note": ""
+    }
+   ]
+  },
+  "7b23fab76f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the promise to go on buying after the disease had passed",
+     "result": "ok",
+     "source": "https://www.hawaiipublicradio.org/2021-01-27/why-n95-masks-are-still-in-short-supply-in-the-u-s",
+     "note": "This is what he really asked for: NPR says that he wanted to be sure hospitals would not go back to the cheaper masks, asked them for deals of several years, and with those built nine new machines."
+    },
+    {
+     "claim": "2009: a bigger factory, 150 more people, then foreign masks again, 150 let go, nearly broke",
+     "result": "ok",
+     "source": "https://www.nhpr.org/national/2020-04-06/surgical-mask-manufacturer-in-texas-is-inundated-with-requests",
+     "note": "In his own words. He speaks of 'we': he owned the company with a partner, Dan Reese, its president."
+    },
+    {
+     "claim": "Spring 2020: more orders than he could fill; he would grow only so far",
+     "result": "ok",
+     "source": "https://www.nhpr.org/national/2020-04-06/surgical-mask-manufacturer-in-texas-is-inundated-with-requests",
+     "note": "'Ramping up past a certain point becomes a suicide mission' (April 2020). Later that spring he did expand, once he had the long deals; the context could say so."
+    },
+    {
+     "claim": "'new machines would take many months to build'",
+     "result": "uncertain",
+     "source": "https://www.hawaiipublicradio.org/2021-01-27/why-n95-masks-are-still-in-short-supply-in-the-u-s",
+     "note": "NPR gives about four months for each of his machines, in both its reports (also https://www.wusf.org/2020-03-05/not-enough-face-masks-are-made-in-america-to-deal-with-coronavirus). 'Many' overstates it; he himself says only 'a long time'. The year named by Frontline is for a machine that makes the filter cloth. The key holds, since four months is past that spring. Fix: 'new machines would take about four months to build'."
+    },
+    {
+     "claim": "Masks sold for several times the old price",
+     "result": "ok",
+     "source": "https://katu.com/news/nation-world/states-spent-over-7b-competing-for-early-virus-supplies",
+     "note": "AP: about 50 cents before, $3 on average that spring (search report)."
+    },
+    {
+     "claim": "Wrong: more for each mask that spring; twice as many that spring; nobody but him until it had passed",
+     "result": "ok",
+     "source": "https://www.nhpr.org/national/2020-04-06/surgical-mask-manufacturer-in-texas-is-inundated-with-requests",
+     "note": "None covers the time after, when he was hurt in 2009; and he could not fill the orders that he had."
+    },
+    {
+     "claim": "Context quotation: 'No one will guarantee volumes past 2021.'",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/frontline/article/covid-n95-medical-mask-shortage-manufacturing",
+     "note": "Mike Clark, a division president at Hollingsworth and Vose, which makes the filter cloth in N95 masks; September 10, 2020."
+    }
+   ]
+  },
+  "54618ce80d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the price goes up because fewer berries will be picked",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Essays/JPE/knCPP.html",
+     "note": "Frank Knight: 'cost affects price only as it affects supply'."
+    },
+    {
+     "claim": "Nobody has found a way to farm them",
+     "result": "ok",
+     "source": "https://flatheadbeacon.com/2019/09/17/no-taming-wild-huck/",
+     "note": "A Washington State professor calls it impossible. The Forest Service notes small plantings that grew, but most tries at a field crop failed, and the University of Idaho was still at work on it in 2023. 'A way to farm them that pays' would be safer; optional."
+    },
+    {
+     "claim": "Picked by hand in the mountains of Montana and sold to shops",
+     "result": "ok",
+     "source": "https://flatheadbeacon.com/2020/10/12/the-pickers/",
+     "note": "Restaurants and local buyers pay $40 to $50 a gallon."
+    },
+    {
+     "claim": "Shops make pies and jam of them",
+     "result": "ok",
+     "source": "https://flatheadbeacon.com/2019/09/17/no-taming-wild-huck/",
+     "note": "Jam, candy and ice cream in the page; pie is plain."
+    },
+    {
+     "claim": "Wrong: up, since buyers will pay for the pickers' walk",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Essays/JPE/knCPP.html",
+     "note": "False: supply on the market sells at the price that demand sets, 'irrespective of its cost'; the stem says that buyers neither know nor care."
+    },
+    {
+     "claim": "Wrong: the same, since people want them no more; the same, since they cost nothing to grow",
+     "result": "ok",
+     "source": "https://flatheadbeacon.com/2019/09/17/no-taming-wild-huck/",
+     "note": "False: prices rise when berries are scarcer, with the same buyers."
+    },
+    {
+     "claim": "Context",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Essays/JPE/knCPP.html",
+     "note": "The flood is made up and told as such."
+    }
+   ]
+  },
+  "7673cd411d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: they stole less in 2009",
+     "result": "ok",
+     "source": "https://cdn.prgloo.com/media/download/6b187c4b04c04d90a7442a3f18085104",
+     "note": "Network Rail: 742 cable thefts that caused delay in 2008/09, 656 in 2009/10, 995 in 2010/11. The Register: metal theft fell in 2009 after the price drop. The railway police had 48 percent fewer live cable offenses in the first part of 2009/10 than a year before (search report)."
+    },
+    {
+     "claim": "Close to $9,000 a ton in July 2008, about $3,000 by December",
+     "result": "ok",
+     "source": "https://www.dawn.com/news/310117",
+     "note": "A record $8,940 a metric ton early in July 2008 (search report); $3,000 in December 2008 (The Register). It recovered during 2009, but the year's average stayed well below that of 2008."
+    },
+    {
+     "claim": "The law on buying scrap did not change until 2012",
+     "result": "ok",
+     "source": "https://www.gov.uk/government/publications/guidance-on-the-offence-of-buying-scrap-metal-for-cash",
+     "note": "Cash for scrap was banned from December 3, 2012, in England and Wales (search report)."
+    },
+    {
+     "claim": "Cable cut beside the railways and sold as scrap",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Metal_theft_in_the_United_Kingdom",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: more, to make up the money; as much, since it cost nothing; as much, since the law was the same",
+     "result": "ok",
+     "source": "https://cdn.prgloo.com/media/download/6b187c4b04c04d90a7442a3f18085104",
+     "note": "The count fell, so all three are false."
+    },
+    {
+     "claim": "Context: back to about $8,000 in 2010, and theft rose again",
+     "result": "ok",
+     "source": "https://tollbit.theregister.com/2011/02/05/metal_thieves_disrupt_rail_comms_electric/",
+     "note": "$8,000 in October 2010; a record month in April 2010. Rail News: 1,593 cable thefts in 2009/10, 2,712 in 2010/11."
+    },
+    {
+     "claim": "Context: researchers found that the thefts followed the price of copper, not unemployment",
+     "result": "ok",
+     "source": "https://ojp.gov/ncjrs/virtual-library/abstracts/copper-cable-theft-revisiting-price-theft-hypothesis",
+     "note": "Price: this abstract (2006 to 2012). Unemployment: the abstract of the same group's first paper, of 2011, finds 'no support' for it (search report)."
+    }
+   ]
+  },
+  "f9c933ec5f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: worse, because farmers picked early for fear of thieves",
+     "result": "ok",
+     "source": "https://www.euronews.com/2018/07/26/vanilla-villainy-eats-away-at-madagascars-sweet-reputation",
+     "note": "They chose to 'harvest the green finger-like pods early rather than lose them altogether'. Reuters (2019) gives the same cause."
+    },
+    {
+     "claim": "'small farmers in Madagascar grow most of it'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Vanilla",
+     "note": "Sources disagree. The UN's figures for 2023 give Madagascar 3,113 of 7,433 tonnes, 42 percent: the most of any country, but not most of the whole. Reuters (2019) says about two thirds, Al Jazeera (2017) and Grokipedia about 80 percent. The stem is in the present tense, so it can be called wrong. Fix: 'Vanilla comes from the pods of a vine. Madagascar, where small farmers grow it, produces more than any other country.'"
+    },
+    {
+     "claim": "Eight or nine months on the vine; about three years before a new vine bears",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vanilla_planifolia",
+     "note": "7 to 9 months, and 2 to 4 years. Bloomberg: three years."
+    },
+    {
+     "claim": "A ripe pod has the most flavor; a green one can be sold too",
+     "result": "ok",
+     "source": "https://investing.com/news/stock-market-news/madagascar-vanilla-crop-quality-suffers-as-thieves-spark-violence-1927067",
+     "note": "Unripe pods have much less vanillin. Pods are commonly still mostly green when they are rightly picked, so 'an unripe one' would be more exact; optional."
+    },
+    {
+     "claim": "About $90 a kilogram in 2015, about $600 in 2017",
+     "result": "ok",
+     "source": "https://cooksvanilla.com/blogs/news/boom-and-bust",
+     "note": "A storm in March 2017 was part of the cause; the stem claims none."
+    },
+    {
+     "claim": "Farmers slept beside their vines with machetes; thieves came at night",
+     "result": "ok",
+     "source": "https://brp-prod-bcc.bloomberg.com/features/2019-economics-of-vanilla-markets-madagascar/",
+     "note": "'The farmers slept in the fields at night, machetes by their sides'. Euronews: thieves came in the dark."
+    },
+    {
+     "claim": "Wrong: better, more care; better, buyers would pay so much only for the best",
+     "result": "ok",
+     "source": "https://www.euronews.com/2018/07/26/vanilla-villainy-eats-away-at-madagascars-sweet-reputation",
+     "note": "False: vanillin fell from the usual 1.8 percent to 1."
+    },
+    {
+     "claim": "Wrong: worse, since the thieves took all of the best pods",
+     "result": "ok",
+     "source": "https://www.aljazeera.com/indepth/features/2017/01/bitter-taste-madagascar-vanilla-170131073036652.html",
+     "note": "False: stolen pods were mixed in with the rest and exported. Reuters: about a tenth of a crop was stolen, not all of the best."
+    },
+    {
+     "claim": "Context: about half the flavor lost in a few years; some buyers sent theirs back",
+     "result": "ok",
+     "source": "https://investing.com/news/stock-market-news/madagascar-vanilla-crop-quality-suffers-as-thieves-spark-violence-1927067",
+     "note": "Symrise: vanillin 'has halved to 1.2-1.3% over the last five years'. Shipments sent back: Euronews."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No error touches a key or a wrong choice. 'Search report' marks a page seen only through the search tool. Dale, the four stories, the second hill, Ruth and the washed-out road are made up, and nothing in them is told as record."
+}
