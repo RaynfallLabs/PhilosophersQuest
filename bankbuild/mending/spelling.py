@@ -11,10 +11,15 @@ Run it when no mender has a packet out: a stem that changes takes a new hash.
 """
 from __future__ import annotations
 
+import difflib
+import json
 import re
 import sys
 
+from bankbuild.cards.common import stem_hash
 from bankbuild.mending import quotes
+from bankbuild.mending.bank import ROOT, read_json
+from bankbuild.mending.mend import PARTS
 
 OUR = ('arm behavi col endeav fav flav harb hon hum lab neighb od rum sav tum vap val vig '
        'parl cand clam ferv splend succ ranc demean enam ard arb').split()
@@ -42,7 +47,7 @@ cosy cozy|manoeuvre maneuver|pyjama pajama|kerb curb|cheque check|tonne metric t
 jewelled jeweled|panelled paneled|panelling paneling|chiselled chiseled|channelled channeled|unravelled unraveled|dishevelled disheveled|totalled totaled|dialled dialed
 tranquillity tranquility|enrol enroll|instalment installment|aeon eon|palaeontologist paleontologist|palaeontology paleontology|oesophagus esophagus|faeces feces
 leukaemia leukemia|mediaeval medieval|yoghurt yogurt|pretence pretense|snowplough snowplow|parlour parlor|glycaemic glycemic|haemorrhage hemorrhage
-saviour savior|armoury armory|marvellous marvelous|councillor councilor|revelling reveling|revelled reveled|shovelled shoveled|petalled petaled|sandalled sandaled
+liquorice licorice|saviour savior|armoury armory|marvellous marvelous|councillor councilor|revelling reveling|revelled reveled|shovelled shoveled|petalled petaled|sandalled sandaled
 duelling dueling|duelled dueled|unravelling unraveling|rivalling rivaling|marvelling marveling|barrelled barreled|relabelling relabeling|shrivelling shriveling|labeller labeler
 chiselling chiseling|goitre goiter|mitre miter|hypoglycaemia hypoglycemia|palaeolithic paleolithic|haemocyanin hemocyanin|phytohaemagglutinin phytohemagglutinin
 speciality specialty|specialities specialties|amongst among|hydrolyse hydrolyze|hydrolysed hydrolyzed|analogue analog|draughty drafty|unfavourable unfavorable"""
@@ -81,11 +86,19 @@ def table(to: str) -> list[tuple[re.Pattern, str]]:
     return out
 
 
-KEEP = {'': r'Tyre\b|Theatre Square|Sulphur City', 'history': r'Grey\b|Coloured\b'}  # names, even as the first word of a sentence
+KEEP = {'': r'Tyre\b|Theatre Square|Sulphur City', 'history': r'Grey\b|Coloured\b', 'theology': r'Plough Monday',
+        'trivia': r'Grey DeLisle|Ochre Jelly|Traveller\b'}  # names, even as the first word of a sentence
 
 
 # names put into English from another language: an American book spells these its own way
-TRANSLATED = [('Last Judgement', 'Last Judgment'), ('Day of Judgement', 'Day of Judgment'), ('Judgement Day', 'Judgment Day'),
+# a word that is right as it stands in that bank: the grain, and the forms a grammar question is about.
+# "analyses" is nearly always the plural of "analysis" in the banks, which both spellings share.
+SKIP = {'': {'analyses'}, 'cooking': {'spelt'}, 'grammar': {'amongst', 'storey', 'storeys'}}
+TRANSLATED = [('Judgement of Paris', 'Judgment of Paris'), ('Latinised', 'Latinized'), ('God my Saviour', 'God my Savior'), ('my King and my Saviour', 'my King and my Savior'),
+              ('Flavian Amphitheatre', 'Flavian Amphitheater'), ("'Honour thy father", "'Honor thy father"), ('Christianis', 'Christianiz'), ('He Was Baptised', 'He Was Baptized'),
+              ('Royal Armoury', 'Royal Armory'), ('Indus Valley Civilisation', 'Indus Valley Civilization'), ('The Defence teacher', 'The Defense teacher'),
+              ('analyses games', 'analyzes games'), ("Artists' Defence", "Artists' Defense"),
+              ('Last Judgement', 'Last Judgment'), ('Day of Judgement', 'Day of Judgment'), ('Judgement Day', 'Judgment Day'),
               ('Legion of Honour', 'Legion of Honor'), ('Gotha Programme', 'Gotha Program'),
               ('Encyclopaedia of the Philosophical', 'Encyclopedia of the Philosophical')]
 
@@ -116,7 +129,7 @@ def speller(to: str, subject: str = ''):
             nonlocal doubt
             old = m.group(0)
             new = word(old.lower())
-            if new == old.lower():
+            if new == old.lower() or old.lower() in SKIP[''] | SKIP.get(subject, set()):
                 return old
             if old.islower():
                 return new
@@ -132,8 +145,71 @@ def speller(to: str, subject: str = ''):
     return restyle
 
 
+# the older banks (cooking, theology, trivia, ai, grammar) live only in data/, with no unit folders
+SPELLING_IS_THE_POINT = re.compile(r'\bBritish\b|\bBrits?\b|\bUK\b', re.I)
+
+
+def pairs(a: str, z: str) -> str:
+    a, z = a.split(), z.split()
+    return ' … '.join(' '.join(a[i:j]) + ' > ' + ' '.join(z[k:m]) for op, i, j, k, m in difflib.SequenceMatcher(None, a, z, False).get_opcodes() if op != 'equal')
+
+
+def flat(subject: str, to: str, write: bool) -> None:
+    """The same pass over data/questions and data/question_contexts. What follows "Source:" and every web address stays;
+    topics are keys and stay; the cards' sentences and the tests' one list of stems move with the questions."""
+    fix, qp, cp = speller(to, subject), ROOT / f'data/questions/{subject}.json', ROOT / f'data/question_contexts/{subject}.json'
+    qs, cards, moved, look, n = read_json(qp), read_json(cp), {}, [], 0
+
+    def go(text: str) -> str:
+        said, *source = re.split(r'(?=\s*\(?Sources?:)', text, maxsplit=1)
+        bits = re.split(r'(\S*(?:https?:|www\.|\.\w{2,4}/)\S*)', said)
+        return ''.join(b if i % 2 else fix(b)[0] for i, b in enumerate(bits)) + ''.join(source)
+
+    for q in qs:
+        was = {k: q[k] for k in PARTS}
+        now = {k: [go(c) for c in v] if k == 'choices' else go(v) for k, v in was.items()}
+        if now == was:
+            continue
+        every = ' '.join([q['question'], *q['choices'], q['context']])
+        if len(set(now['choices'])) < len(set(was['choices'])) or subject == 'grammar' and SPELLING_IS_THE_POINT.search(every):
+            look.append(f"left alone, spelling may be the point: {q['question']} | {' | '.join(q['choices'])}")
+            continue
+        n += 1
+        moved[stem_hash(was['question'])] = stem_hash(now['question'])
+        for k in PARTS:
+            if now[k] != was[k]:
+                a, z = ' '.join(was[k]) if k == 'choices' else was[k], ' '.join(now[k]) if k == 'choices' else now[k]
+                print(f"{k}: " + pairs(a, z))
+        assert now['answer'] in now['choices'], q['question']
+        q.update(now)
+    for topic, card in cards.items():
+        if subject == 'grammar' and SPELLING_IS_THE_POINT.search(card['context_blurb']):
+            look.append(f'card left alone: {topic}')
+            continue
+        for k in ('context_blurb', 'title'):
+            if go(card[k]) != card[k]:
+                print(f'card {topic}: ' + pairs(card[k], go(card[k])))
+            card[k] = go(card[k])
+        if card.get('teaches'):
+            card['teaches'] = {moved.get(h, h): go(t) if isinstance(t, str) else t for h, t in card['teaches'].items()}
+    print('\n'.join(['', *look, f'{n} questions; {len(look)} left alone']))
+    if write:
+        for p, x in ((qp, qs), (cp, cards)):
+            old = p.read_text(encoding='utf-8')
+            p.write_text(json.dumps(x, ensure_ascii=False, indent=len(old.split('\n', 2)[1]) - len(old.split('\n', 2)[1].lstrip()) or None)
+                         + ('\n' if old.endswith('\n') else ''), encoding='utf-8', newline='\n')
+        base = ROOT / 'tests/data/answer_whole_word_leak_baseline.json'
+        b = read_json(base)
+        if b.get(subject):
+            b[subject] = sorted([go(a), go(s)] for a, s in b[subject])
+            base.write_text(json.dumps(b, indent=2, ensure_ascii=False, sort_keys=True) + '\n', encoding='utf-8', newline='\n')
+
+
 def main(argv: list[str]) -> None:
     subject, to, *rest = argv
+    if not (ROOT / f'bankbuild/{subject}_refresh/units').exists():
+        sys.stdout.reconfigure(encoding='utf-8')
+        return flat(subject, to, rest == ['apply'])
     if to not in ('british', 'american'):
         raise SystemExit('british or american?')
     def shown(a: str, z: str) -> list[str]:
