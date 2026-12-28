@@ -145,58 +145,6 @@
    ]
   }
  },
- "d4b67239ea": {
-  "first": {
-   "question": "Václav Havel, a playwright whom the Communists had let out of prison in May 1989, led the Velvet Revolution, which broke the party's hold on Czechoslovakia that fall in a few weeks and without a war. In December his friends asked the old parliament, where Communists still held most of the seats, to make him president. The Communists demanded that the whole people choose instead, and Havel's friends refused. What were the Communists counting on?",
-   "answer": "The votes of farms and small towns",
-   "choices": [
-    "The votes of factory workers",
-    "The votes of soldiers and police",
-    "The votes of farms and small towns",
-    "Their own count of the votes"
-   ],
-   "context": "Havel's plays had been banned for years, and few people outside Prague knew him. In 1977 he had helped to write Charter 77, which asked the government only to keep the promises of human rights that it had signed at Helsinki in 1975. The Communists thought that the countryside would choose their own man, Ladislav Adamec, and Havel's friends were afraid of the same. In a street poll in Prague itself on December 6, one person in a hundred had named Havel, and one had named Adamec. Then the new prime minister, Marián Čalfa, a Communist, met Havel in secret and pressed the deputies hard. On December 29 they elected him without one vote against, and the people chose a new parliament freely in June 1990."
-  },
-  "first_hash": "0b0f4c7ecf",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "0b0f4c7ecf",
-    "was": {
-     "question": "Václav Havel, a playwright whom the Communists had let out of prison in May 1989, led the Velvet Revolution, which broke the party's hold on Czechoslovakia that fall in a few weeks and without a war. In December his friends asked the old parliament, where Communists still held most of the seats, to make him president. The Communists demanded that the whole people choose instead, and Havel's friends refused. What were the Communists counting on?",
-     "answer": "The votes of farms and small towns",
-     "choices": [
-      "The votes of factory workers",
-      "The votes of soldiers and police",
-      "The votes of farms and small towns",
-      "Their own count of the votes"
-     ],
-     "context": "Havel's plays had been banned for years, and few people outside Prague knew him. In 1977 he had helped to write Charter 77, which asked the government only to keep the promises of human rights that it had signed at Helsinki in 1975. The Communists thought that the countryside would choose their own man, Ladislav Adamec, and Havel's friends were afraid of the same. In a street poll in Prague itself on December 6, one person in a hundred had named Havel, and one had named Adamec. Then the new prime minister, Marián Čalfa, a Communist, met Havel in secret and pressed the deputies hard. On December 29 they elected him without one vote against, and the people chose a new parliament freely in June 1990."
-    },
-    "why": "The stem never said that few people outside Prague knew Havel, or why Communists with most of the seats would not just elect their own man. Both have moved forward. The false count, which fitted the old stem as well as the key did, is gone from the choices, and the stem says that the Communists no longer ran the government."
-   },
-   {
-    "round": "p22",
-    "from": "1a1e18846d",
-    "was": {
-     "question": "Václav Havel wrote plays. The Communists who ruled Czechoslovakia had kept them off its stages for twenty years and had sent him to prison, and outside Prague few people knew much about him. In November 1989 he led great crowds in Prague in the Velvet Revolution, and workers all over the country stopped work for two hours to back them. By the middle of December the Communists no longer controlled the government. A new president had to be chosen, and by law that was parliament's work. Communists still held most of its seats, but they dared not elect a man of their own there, for fear of new strikes. So they demanded that the whole people elect the president. Havel's friends had marched for free elections, yet they refused. What did the Communists hope, and Havel's friends fear?",
-     "answer": "That farms and small towns would vote against him",
-     "choices": [
-      "That farms and small towns would vote against him",
-      "That factory workers would vote against him",
-      "That soldiers would vote as their officers told them",
-      "That Moscow would have the last word on the winner"
-     ],
-     "context": "The Communists thought that the countryside would choose their own man, Ladislav Adamec. Havel's friends feared that the revolution had its strength in Prague and the big cities only, though it was hard for them to argue against a plan that sounded so democratic. Even in Prague, in a street poll on December 6, one person in a hundred had named Havel, and one had named Adamec. Then the new prime minister, Marián Čalfa, a Communist, met Havel in secret and pressed the deputies hard. On December 29 they elected him without one vote against, and the people chose a new parliament freely in June 1990. In 1977 Havel had helped to write Charter 77, which asked the government only to keep the promises of human rights that it had signed at Helsinki in 1975."
-    },
-    "why": "says that he stood (F76)"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say who knew Havel: 'His plays had been banned for twenty years, and state television had called him a criminal, so that outside Prague many people hardly knew of him.' Workers and a false count fit as well until then. It should also say why a parliament full of Communists would elect him."
-  }
- },
  "d090ea90f8": {
   "first": {
    "question": "Pope John Paul II, the first pope from Poland, went home for nine days in June 1979, to a country whose rulers were Communists. Before he came, the party sent its schoolteachers a secret memorandum. \"The Pope is our enemy,\" it said, and he was dangerous because he \"charms everyone, especially journalists.\" It warned them of his sense of humor and of his \"cheap gestures\" to the crowds, such as putting on a highlander's hat. On what, it said, was all this modeled?",
@@ -264,7 +212,7 @@
    ]
   }
  },
- "21ce04e367": {
+ "25b9a5aee9": {
   "first": {
    "question": "Peter Robinson flew to West Berlin in the spring of 1987 to gather ideas for a speech that Ronald Reagan was to give beside the Berlin Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about the Wall, because of how the people of West Berlin felt about it. Robinson wrote the line all the same, and on June 12 the president said, \"Mr. Gorbachev, tear down this wall!\" How did the diplomat say that the people felt?",
    "answer": "They had long since grown used to it",
@@ -309,6 +257,22 @@
      "context": "\"Do you think I can get used to that?\" the man asked. Another guest spoke of the soldier in an East German guard tower: \"One of us is a zookeeper and the other is an animal, and I am never certain which is which.\" The hostess, Ingeborg Elz, said that if Gorbachev was serious about his reforms he could prove it and \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. \"The boys at State are going to kill me,\" he said on June 12, on the way to the Wall, \"but it's the right thing to do.\" The diplomat has disputed parts of Robinson's story."
     },
     "why": "clearer (checker); exact (checker)"
+   },
+   {
+    "round": "p24",
+    "from": "21ce04e367",
+    "was": {
+     "question": "East Germany's Communist rulers built the Berlin Wall in 1961 to stop their people from leaving. It ran all the way around West Berlin, a free city, and it split many families. In the spring of 1987 Peter Robinson came to West Berlin to gather ideas for a speech that President Ronald Reagan was to give beside the Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about it, because of how the people of West Berlin felt. At dinner that evening Robinson asked some of them whether the diplomat was right. The diplomat was wrong about one guest at least. The man pointed and said that his sister lived twenty miles away in that direction, and that he had not seen her in more than twenty years. After that dinner Robinson wrote a line for Reagan to say to the Soviet leader: \"Mr. Gorbachev, tear down this wall!\" How had the diplomat said that the people felt?",
+     "answer": "They had long since grown used to it",
+     "choices": [
+      "They feared that harsh words would bring war",
+      "They had long since grown used to it",
+      "They blamed America for letting it rise",
+      "They hoped that quiet talks would open it"
+     ],
+     "context": "\"Do you think I can get used to that?\" the man asked. Another guest spoke of the soldier in an East German guard tower: \"One of us is a zookeeper and the other is an animal, and I am never certain which is which.\" The hostess, Ingeborg Elz, said that if Gorbachev was serious about his reforms he could prove it and \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. \"The boys at State are going to kill me,\" he said on June 12, on the way to the Wall, \"but it's the right thing to do.\" The diplomat has disputed parts of Robinson's story."
+    },
+    "why": "ties the guest's words to habit, not to fear (F70)"
    }
   ],
   "first_reading": {
@@ -324,6 +288,74 @@
    "sources": [
     "https://www.archives.gov/publications/prologue/2007/summer/berlin.html"
    ]
+  }
+ },
+ "cd3603a907": {
+  "first": {
+   "question": "Václav Havel, a playwright whom the Communists had let out of prison in May 1989, led the Velvet Revolution, which broke the party's hold on Czechoslovakia that fall in a few weeks and without a war. In December his friends asked the old parliament, where Communists still held most of the seats, to make him president. The Communists demanded that the whole people choose instead, and Havel's friends refused. What were the Communists counting on?",
+   "answer": "The votes of farms and small towns",
+   "choices": [
+    "The votes of factory workers",
+    "The votes of soldiers and police",
+    "The votes of farms and small towns",
+    "Their own count of the votes"
+   ],
+   "context": "Havel's plays had been banned for years, and few people outside Prague knew him. In 1977 he had helped to write Charter 77, which asked the government only to keep the promises of human rights that it had signed at Helsinki in 1975. The Communists thought that the countryside would choose their own man, Ladislav Adamec, and Havel's friends were afraid of the same. In a street poll in Prague itself on December 6, one person in a hundred had named Havel, and one had named Adamec. Then the new prime minister, Marián Čalfa, a Communist, met Havel in secret and pressed the deputies hard. On December 29 they elected him without one vote against, and the people chose a new parliament freely in June 1990."
+  },
+  "first_hash": "0b0f4c7ecf",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "0b0f4c7ecf",
+    "was": {
+     "question": "Václav Havel, a playwright whom the Communists had let out of prison in May 1989, led the Velvet Revolution, which broke the party's hold on Czechoslovakia that fall in a few weeks and without a war. In December his friends asked the old parliament, where Communists still held most of the seats, to make him president. The Communists demanded that the whole people choose instead, and Havel's friends refused. What were the Communists counting on?",
+     "answer": "The votes of farms and small towns",
+     "choices": [
+      "The votes of factory workers",
+      "The votes of soldiers and police",
+      "The votes of farms and small towns",
+      "Their own count of the votes"
+     ],
+     "context": "Havel's plays had been banned for years, and few people outside Prague knew him. In 1977 he had helped to write Charter 77, which asked the government only to keep the promises of human rights that it had signed at Helsinki in 1975. The Communists thought that the countryside would choose their own man, Ladislav Adamec, and Havel's friends were afraid of the same. In a street poll in Prague itself on December 6, one person in a hundred had named Havel, and one had named Adamec. Then the new prime minister, Marián Čalfa, a Communist, met Havel in secret and pressed the deputies hard. On December 29 they elected him without one vote against, and the people chose a new parliament freely in June 1990."
+    },
+    "why": "The stem never said that few people outside Prague knew Havel, or why Communists with most of the seats would not just elect their own man. Both have moved forward. The false count, which fitted the old stem as well as the key did, is gone from the choices, and the stem says that the Communists no longer ran the government."
+   },
+   {
+    "round": "p22",
+    "from": "1a1e18846d",
+    "was": {
+     "question": "Václav Havel wrote plays. The Communists who ruled Czechoslovakia had kept them off its stages for twenty years and had sent him to prison, and outside Prague few people knew much about him. In November 1989 he led great crowds in Prague in the Velvet Revolution, and workers all over the country stopped work for two hours to back them. By the middle of December the Communists no longer controlled the government. A new president had to be chosen, and by law that was parliament's work. Communists still held most of its seats, but they dared not elect a man of their own there, for fear of new strikes. So they demanded that the whole people elect the president. Havel's friends had marched for free elections, yet they refused. What did the Communists hope, and Havel's friends fear?",
+     "answer": "That farms and small towns would vote against him",
+     "choices": [
+      "That farms and small towns would vote against him",
+      "That factory workers would vote against him",
+      "That soldiers would vote as their officers told them",
+      "That Moscow would have the last word on the winner"
+     ],
+     "context": "The Communists thought that the countryside would choose their own man, Ladislav Adamec. Havel's friends feared that the revolution had its strength in Prague and the big cities only, though it was hard for them to argue against a plan that sounded so democratic. Even in Prague, in a street poll on December 6, one person in a hundred had named Havel, and one had named Adamec. Then the new prime minister, Marián Čalfa, a Communist, met Havel in secret and pressed the deputies hard. On December 29 they elected him without one vote against, and the people chose a new parliament freely in June 1990. In 1977 Havel had helped to write Charter 77, which asked the government only to keep the promises of human rights that it had signed at Helsinki in 1975."
+    },
+    "why": "says that he stood (F76)"
+   },
+   {
+    "round": "p24",
+    "from": "d4b67239ea",
+    "was": {
+     "question": "Václav Havel wrote plays. The Communists who ruled Czechoslovakia had kept them off its stages for twenty years and had sent him to prison, and outside Prague few people knew much about him. In November 1989 he led great crowds in Prague in the Velvet Revolution, and workers all over the country stopped work for two hours to back them. By the middle of December the Communists no longer controlled the government. A new president had to be chosen, and Havel's friends had named him for it. By law the choice was parliament's. Communists still held most of its seats, but they dared not elect a man of their own there, for fear of new strikes. So they demanded that the whole people elect the president. Havel's friends had marched for free elections, yet they refused. What did the Communists hope, and Havel's friends fear?",
+     "answer": "That farms and small towns would vote against him",
+     "choices": [
+      "That farms and small towns would vote against him",
+      "That factory workers would vote against him",
+      "That soldiers would vote as their officers told them",
+      "That Moscow would have the last word on the winner"
+     ],
+     "context": "The Communists thought that the countryside would choose their own man, Ladislav Adamec. Havel's friends feared that the revolution had its strength in Prague and the big cities only, though it was hard for them to argue against a plan that sounded so democratic. Even in Prague, in a street poll on December 6, one person in a hundred had named Havel, and one had named Adamec. Then the new prime minister, Marián Čalfa, a Communist, met Havel in secret and pressed the deputies hard. On December 29 they elected him without one vote against, and the people chose a new parliament freely in June 1990. In 1977 Havel had helped to write Charter 77, which asked the government only to keep the promises of human rights that it had signed at Helsinki in 1975."
+    },
+    "why": "says who would have run (F31, F72, F77); no phrase twice"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who knew Havel: 'His plays had been banned for twenty years, and state television had called him a criminal, so that outside Prague many people hardly knew of him.' Workers and a false count fit as well until then. It should also say why a parliament full of Communists would elect him."
   }
  }
 }
