@@ -54,7 +54,7 @@ def score(subject: str, batch: int) -> dict:
             j = (judged[t] or {}).get(q['hash']) or {}
             pick, quote = str(j.get('pick', '')), str(j.get('quote', ''))
             right = norm(pick) == norm(q['answer'])
-            supported = bool(norm(quote)) and norm(quote) in hay
+            supported = norm(quote) not in ('', 'none') and norm(quote) in hay   # NONE is a reader's no, even on a card with the word in it
             if not (right and supported):
                 fails.append({'hash': q['hash'], 'tier': q['tier'],
                               'why': ('wrong pick' if not right else '') +
