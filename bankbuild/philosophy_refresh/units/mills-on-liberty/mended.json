@@ -143,42 +143,6 @@
    "needs": "A bare name with four lines on one subject. Say what Mill was defending in On Liberty (1859): the right to speak against even the opinions that nearly everyone holds. Then ask what he said becomes of a true belief that no one may dispute."
   }
  },
- "f26bf9a1d0": {
-  "first": {
-   "question": "John Stuart Mill argued that an opinion ought not to be silenced even when the people who want to silence it are sure it is false. What reason did he give?",
-   "answer": "Even an error may hold a part of the truth that the accepted view lacks",
-   "choices": [
-    "Truth always wins out over persecution in the end, so a falsehood cannot last",
-    "Even an error may hold a part of the truth that the accepted view lacks",
-    "Free speech is one of the most precious natural rights of man",
-    "No ruler has the care of men's souls, so none may judge their beliefs"
-   ],
-   "context": "Mill summed up his grounds at the end of chapter 2 of On Liberty (1859): the silenced opinion may be true; even an error 'may, and very commonly does, contain a portion of truth'; and a truth never challenged is held like a prejudice. He called the saying that truth always triumphs over persecution one of 'those pleasant falsehoods', and he chose not to argue from natural rights, as France's Declaration of the Rights of Man (1789) did; the care of souls is John Locke's argument for religious toleration."
-  },
-  "first_hash": "62bd247439",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "62bd247439",
-    "was": {
-     "question": "John Stuart Mill argued that an opinion ought not to be silenced even when the people who want to silence it are sure it is false. What reason did he give?",
-     "answer": "Even an error may hold a part of the truth that the accepted view lacks",
-     "choices": [
-      "Truth always wins out over persecution in the end, so a falsehood cannot last",
-      "Even an error may hold a part of the truth that the accepted view lacks",
-      "Free speech is one of the most precious natural rights of man",
-      "No ruler has the care of men's souls, so none may judge their beliefs"
-     ],
-     "context": "Mill summed up his grounds at the end of chapter 2 of On Liberty (1859): the silenced opinion may be true; even an error 'may, and very commonly does, contain a portion of truth'; and a truth never challenged is held like a prejudice. He called the saying that truth always triumphs over persecution one of 'those pleasant falsehoods', and he chose not to argue from natural rights, as France's Declaration of the Rights of Man (1789) did; the care of souls is John Locke's argument for religious toleration."
-    },
-    "why": "Mill was not placed, and natural rights and the sure victory of truth were good reasons that nothing ruled out. The stem now rules both out by what he said; the natural-rights and care-of-souls choices, dead or off the point, gave way to live ones."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place Mill (an Englishman, in On Liberty, 1859) and say that he made no appeal to natural rights and knew that persecution had often put truth down; say too that this is one of several reasons he gave. The choices about natural rights and about truth always winning are good reasons that the stem does not rule out."
-  }
- },
  "2a3d135f3c": {
   "first": {
    "question": "Mary Wollstonecraft, Caroline Norton, Elizabeth Cady Stanton and John Stuart Mill all wrote on behalf of women, each in a different way. Which line did Mill write?",
@@ -251,7 +215,59 @@
    "needs": "Say who Mill was (an English philosopher who later argued for women's equality himself), and that for twenty years he had talked over all his work with the writer. Three of the four women worked for the cause in those years, and only 'scribe' hints that it was someone close to him."
   }
  },
- "82f6b6f90f": {
+ "0a007824e9": {
+  "first": {
+   "question": "John Stuart Mill argued that an opinion ought not to be silenced even when the people who want to silence it are sure it is false. What reason did he give?",
+   "answer": "Even an error may hold a part of the truth that the accepted view lacks",
+   "choices": [
+    "Truth always wins out over persecution in the end, so a falsehood cannot last",
+    "Even an error may hold a part of the truth that the accepted view lacks",
+    "Free speech is one of the most precious natural rights of man",
+    "No ruler has the care of men's souls, so none may judge their beliefs"
+   ],
+   "context": "Mill summed up his grounds at the end of chapter 2 of On Liberty (1859): the silenced opinion may be true; even an error 'may, and very commonly does, contain a portion of truth'; and a truth never challenged is held like a prejudice. He called the saying that truth always triumphs over persecution one of 'those pleasant falsehoods', and he chose not to argue from natural rights, as France's Declaration of the Rights of Man (1789) did; the care of souls is John Locke's argument for religious toleration."
+  },
+  "first_hash": "62bd247439",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "62bd247439",
+    "was": {
+     "question": "John Stuart Mill argued that an opinion ought not to be silenced even when the people who want to silence it are sure it is false. What reason did he give?",
+     "answer": "Even an error may hold a part of the truth that the accepted view lacks",
+     "choices": [
+      "Truth always wins out over persecution in the end, so a falsehood cannot last",
+      "Even an error may hold a part of the truth that the accepted view lacks",
+      "Free speech is one of the most precious natural rights of man",
+      "No ruler has the care of men's souls, so none may judge their beliefs"
+     ],
+     "context": "Mill summed up his grounds at the end of chapter 2 of On Liberty (1859): the silenced opinion may be true; even an error 'may, and very commonly does, contain a portion of truth'; and a truth never challenged is held like a prejudice. He called the saying that truth always triumphs over persecution one of 'those pleasant falsehoods', and he chose not to argue from natural rights, as France's Declaration of the Rights of Man (1789) did; the care of souls is John Locke's argument for religious toleration."
+    },
+    "why": "Mill was not placed, and natural rights and the sure victory of truth were good reasons that nothing ruled out. The stem now rules both out by what he said; the natural-rights and care-of-souls choices, dead or off the point, gave way to live ones."
+   },
+   {
+    "round": "q30",
+    "from": "f26bf9a1d0",
+    "was": {
+     "question": "John Stuart Mill, an English philosopher, wrote in On Liberty (1859) that no opinion should be silenced, not even one that is surely false. He did not rest this on a natural right to speak. He argued from the good that open discussion does. Nor did he trust the truth to look after itself: history, he said, is full of truths that were put down by force. Why, then, did he think that even an error should be heard?",
+     "answer": "It may hold a part of the truth that the accepted view lacks",
+     "choices": [
+      "It would only spread the faster if people had to whisper it",
+      "It may hold a part of the truth that the accepted view lacks",
+      "It can do no harm, since the truth always wins in the end",
+      "Its holders will keep the peace once they have had their say"
+     ],
+     "context": "An opinion that is mistaken, Mill wrote, \"may, and very commonly does, contain a portion of truth.\" The common opinion on any subject \"is rarely or never the whole truth,\" so the missing part can be found only when opposite opinions meet and clash. This was one of several reasons he gave; another was that the silenced opinion may turn out to be true. The saying that truth always triumphs over persecution he called one of \"those pleasant falsehoods.\""
+    },
+    "why": "surely false clashed with the key; the good he meant is named"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Mill (an Englishman, in On Liberty, 1859) and say that he made no appeal to natural rights and knew that persecution had often put truth down; say too that this is one of several reasons he gave. The choices about natural rights and about truth always winning are good reasons that the stem does not rule out."
+  }
+ },
+ "95cfa2921e": {
   "first": {
    "question": "John Stuart Mill sat in the House of Commons for Westminster, in London, from 1865 to 1868, his only years in Parliament. In May 1867, as the House debated a bill to widen the vote, he moved an amendment that he later called perhaps the only really important public service he performed as a member. What did it propose?",
    "answer": "To put 'person' for 'man', so women could vote on the same terms",
@@ -280,6 +296,22 @@
      "context": "On 20 May 1867 Mill moved to leave out 'man' and insert 'person' in the Reform Bill, arguing that taxation and representation should go together, and the House kept 'man' by 196 votes to 73; two years later he published The Subjection of Women. He had told Westminster's electors in 1865 that women were 'entitled to representation in Parliament on the same terms with men'; he opposed the secret ballot, and a vote for every man and yearly parliaments were demands of the Chartists."
     },
     "why": "A vote for every man, or a secret ballot, suited a bill to widen the vote just as well. The stem now says what the bill did, what Mill claimed for his change (no class gains by it) and how the House voted; yearly elections, which widen nothing, gave way to farm workers. The word change moved to the context, since only the key spoke of it."
+   },
+   {
+    "round": "q30",
+    "from": "82f6b6f90f",
+    "was": {
+     "question": "John Stuart Mill, the philosopher who wrote On Liberty, sat in the House of Commons from 1865 to 1868. In May 1867 the House was debating a bill to give the vote to many of the working men in the towns, and the members were arguing over which men should have it. Mill moved an amendment, that is, a change in the bill. It would widen the vote still more, he said, but in a way that could \"excite no party or class feeling,\" for it did not favor the rich over the poor or the poor over the rich. The House voted it down, 196 to 73, but he later called it perhaps the only really important public service he had performed there. What did the amendment propose?",
+     "answer": "To let women vote on the same terms as men",
+     "choices": [
+      "To give every man of twenty-one a vote, rich or poor",
+      "To give farm workers a vote as well as men in the towns",
+      "To let men vote in secret, safe from their landlords",
+      "To let women vote on the same terms as men"
+     ],
+     "context": "Mill moved to strike the word \"man\" from the bill and to put \"person\" in its place. Women paid taxes, he argued, and by an old rule of the English constitution those who are taxed should be represented. The poorest man might some day come to own enough to vote, but a woman was shut out whatever she did: \"There is no other example of an exclusion which is absolute.\" Two years later he published The Subjection of Women. He was against the secret ballot, and a vote for every man was an old demand of the working men called Chartists."
+    },
+    "why": "rules out every man's vote; rich or poor fitted the stem"
    }
   ],
   "first_reading": {

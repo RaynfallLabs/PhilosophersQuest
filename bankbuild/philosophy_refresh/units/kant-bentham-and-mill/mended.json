@@ -179,42 +179,6 @@
    "needs": "A bare name with four lines gives a reader nothing to work with. Say who he was and what he was after: an English law reformer who thought the laws of his day a muddle of old custom, and wanted every law judged by what it does to all the people who live under it."
   }
  },
- "6d0fdf47b6": {
-  "first": {
-   "question": "Jeremy Bentham asked in his will that his body be dissected in front of an audience and then kept as an 'auto-icon': his skeleton, dressed in his own clothes and given a wax head, still sits in a glass case at University College London. Why did he want this?",
-   "answer": "To make even his dead body useful to the living",
-   "choices": [
-    "To hold a place in the college he had founded",
-    "To keep a body for his soul, as the Egyptians believed",
-    "To make even his dead body useful to the living",
-    "To keep his body safe from London's grave-robbers"
-   ],
-   "context": "Bentham's will gave his body to be dissected for the teaching of anatomy, and his friend Thomas Southwood Smith spoke over it at a London school of anatomy in June 1832; Bentham's essay on the idea is titled 'Auto-Icon; or, Farther Uses of the Dead to the Living', his rule of usefulness carried past death. He did not found UCL, though it calls him its 'spiritual founder'; the Anatomy Act of 1832 was passed to end the grave-robbers' trade in bodies; and the ancient Egyptians preserved bodies as homes for the soul."
-  },
-  "first_hash": "ec9d2f5997",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ec9d2f5997",
-    "was": {
-     "question": "Jeremy Bentham asked in his will that his body be dissected in front of an audience and then kept as an 'auto-icon': his skeleton, dressed in his own clothes and given a wax head, still sits in a glass case at University College London. Why did he want this?",
-     "answer": "To make even his dead body useful to the living",
-     "choices": [
-      "To hold a place in the college he had founded",
-      "To keep a body for his soul, as the Egyptians believed",
-      "To make even his dead body useful to the living",
-      "To keep his body safe from London's grave-robbers"
-     ],
-     "context": "Bentham's will gave his body to be dissected for the teaching of anatomy, and his friend Thomas Southwood Smith spoke over it at a London school of anatomy in June 1832; Bentham's essay on the idea is titled 'Auto-Icon; or, Farther Uses of the Dead to the Living', his rule of usefulness carried past death. He did not found UCL, though it calls him its 'spiritual founder'; the Anatomy Act of 1832 was passed to end the grave-robbers' trade in bodies; and the ancient Egyptians preserved bodies as homes for the soul."
-    },
-    "why": "We were not told how Bentham judged things or why surgeons lacked bodies, and a place in the college fitted (it stands there). The stem now tells both, and that he planned it from the age of twenty-one; the college and the Egyptians gave way to live choices that the stem rules out."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "He sits in the college, so a place in it fits, and so does safety from grave-robbers. Say who Bentham was (the philosopher who judged every act by the good it does people), that surgeons were short of bodies because most people thought dissection shameful, and what he hoped the auto-icon itself would do."
-  }
- },
  "5323584dae": {
   "first": {
    "question": "John Stuart Mill wrote in Utilitarianism (1861) that 'it is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.' What was he saying about pleasure?",
@@ -357,6 +321,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who Kant was (a professor in a Prussian city who had written on the heavens as well as on duty) and that the book asks how we know right from wrong. Or give the line and ask what two things he meant and why they filled him with awe. A bare name, a hard book title and four fine lines leave a reader to guess; the line on conscience suits a book on morals as well."
+  }
+ },
+ "2c8e8dbc51": {
+  "first": {
+   "question": "Jeremy Bentham asked in his will that his body be dissected in front of an audience and then kept as an 'auto-icon': his skeleton, dressed in his own clothes and given a wax head, still sits in a glass case at University College London. Why did he want this?",
+   "answer": "To make even his dead body useful to the living",
+   "choices": [
+    "To hold a place in the college he had founded",
+    "To keep a body for his soul, as the Egyptians believed",
+    "To make even his dead body useful to the living",
+    "To keep his body safe from London's grave-robbers"
+   ],
+   "context": "Bentham's will gave his body to be dissected for the teaching of anatomy, and his friend Thomas Southwood Smith spoke over it at a London school of anatomy in June 1832; Bentham's essay on the idea is titled 'Auto-Icon; or, Farther Uses of the Dead to the Living', his rule of usefulness carried past death. He did not found UCL, though it calls him its 'spiritual founder'; the Anatomy Act of 1832 was passed to end the grave-robbers' trade in bodies; and the ancient Egyptians preserved bodies as homes for the soul."
+  },
+  "first_hash": "ec9d2f5997",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ec9d2f5997",
+    "was": {
+     "question": "Jeremy Bentham asked in his will that his body be dissected in front of an audience and then kept as an 'auto-icon': his skeleton, dressed in his own clothes and given a wax head, still sits in a glass case at University College London. Why did he want this?",
+     "answer": "To make even his dead body useful to the living",
+     "choices": [
+      "To hold a place in the college he had founded",
+      "To keep a body for his soul, as the Egyptians believed",
+      "To make even his dead body useful to the living",
+      "To keep his body safe from London's grave-robbers"
+     ],
+     "context": "Bentham's will gave his body to be dissected for the teaching of anatomy, and his friend Thomas Southwood Smith spoke over it at a London school of anatomy in June 1832; Bentham's essay on the idea is titled 'Auto-Icon; or, Farther Uses of the Dead to the Living', his rule of usefulness carried past death. He did not found UCL, though it calls him its 'spiritual founder'; the Anatomy Act of 1832 was passed to end the grave-robbers' trade in bodies; and the ancient Egyptians preserved bodies as homes for the soul."
+    },
+    "why": "We were not told how Bentham judged things or why surgeons lacked bodies, and a place in the college fitted (it stands there). The stem now tells both, and that he planned it from the age of twenty-one; the college and the Egyptians gave way to live choices that the stem rules out."
+   },
+   {
+    "round": "q30",
+    "from": "6d0fdf47b6",
+    "was": {
+     "question": "Jeremy Bentham, an English philosopher, judged every law and custom by how much good it does. In his day surgeons learned their work by dissecting corpses, but they never had enough of them. The law gave them only the bodies of hanged murderers, and many people thought it a disgrace to be cut up, so thieves dug up fresh graves and sold what they found. Bentham first left his own body to a doctor in a will that he made at twenty-one. When he died in London in 1832, his last will asked that he be dissected before an audience. Then his skeleton was to be dressed in his own clothes and kept where people could see it. It still sits in a glass case at University College London, with a head of wax. What did Bentham mean to do by this?",
+     "answer": "To make even his dead body useful to the living",
+     "choices": [
+      "To keep his body safe from the men who robbed graves",
+      "To make even his dead body useful to the living",
+      "To earn money for his heirs from those who came to look",
+      "To let doctors find out what illness had killed him"
+     ],
+     "context": "His friend Thomas Southwood Smith spoke over the body at a school of anatomy in London in June 1832. Bentham had a use for the skeleton too. In an essay called \"Auto-Icon; or, Farther Uses of the Dead to the Living\" he proposed that the dead be put on show to teach those who came after them; an auto-icon is a man who serves as his own image. That same summer Parliament passed the Anatomy Act, which gave surgeons a lawful supply of bodies, and the grave-robbers' trade soon died out."
+    },
+    "why": "what the figure was for"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "He sits in the college, so a place in it fits, and so does safety from grave-robbers. Say who Bentham was (the philosopher who judged every act by the good it does people), that surgeons were short of bodies because most people thought dissection shameful, and what he hoped the auto-icon itself would do."
   }
  }
 }

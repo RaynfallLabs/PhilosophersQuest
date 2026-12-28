@@ -1,49 +1,4 @@
 {
- "e388e7029c": {
-  "first": {
-   "question": "Philo, one of the three speakers in David Hume's Dialogues Concerning Natural Religion, argued about what the world is most like, and so what most likely caused it. What did he conclude?",
-   "answer": "It is like an animal or a plant, so it more likely grew than was planned",
-   "choices": [
-    "It is like one great machine, so its maker likely has a mind like ours",
-    "It is like an animal or a plant, so it more likely grew than was planned",
-    "It is one living creature, given a soul and a mind by a divine craftsman",
-    "It is an ever-living fire, which always was and which no god or man made"
-   ],
-   "context": "In Part VII Philo argues that 'the world plainly resembles more an animal or a vegetable, than it does a watch or a knitting-loom', so its cause more likely resembles 'generation or vegetation', the way plants and animals come from seeds and parents, than a mind's plan. Cleanthes, the speaker for design, had called the world 'one great machine' whose Author is 'somewhat similar to the mind of man'; Plato's Timaeus pictured the world as one living creature shaped by a divine craftsman, and Heraclitus as an ever-living fire that no god or man made."
-  },
-  "first_hash": "d607981242",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "d607981242",
-    "was": {
-     "question": "Philo, one of the three speakers in David Hume's Dialogues Concerning Natural Religion, argued about what the world is most like, and so what most likely caused it. What did he conclude?",
-     "answer": "It is like an animal or a plant, so it more likely grew than was planned",
-     "choices": [
-      "It is like one great machine, so its maker likely has a mind like ours",
-      "It is like an animal or a plant, so it more likely grew than was planned",
-      "It is one living creature, given a soul and a mind by a divine craftsman",
-      "It is an ever-living fire, which always was and which no god or man made"
-     ],
-     "context": "In Part VII Philo argues that 'the world plainly resembles more an animal or a vegetable, than it does a watch or a knitting-loom', so its cause more likely resembles 'generation or vegetation', the way plants and animals come from seeds and parents, than a mind's plan. Cleanthes, the speaker for design, had called the world 'one great machine' whose Author is 'somewhat similar to the mind of man'; Plato's Timaeus pictured the world as one living creature shaped by a divine craftsman, and Heraclitus as an ever-living fire that no god or man made."
-    },
-    "why": "The machine choice fitted the stem word for word, because nothing said that Philo was answering it: Cleanthes's argument is now in the stem, a house (his side again) takes its place, and the context says whether Philo meant it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what had just been said: Cleanthes had argued that the world is like a great machine, so it had a maker with a mind like ours, and Philo, the doubter, was answering him with another likeness. As it stands the machine choice fits the stem word for word. 'What did he say instead?' would be fairer than 'conclude'."
-  },
-  "check": {
-   "of": "8c938257691b",
-   "round": "k10",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.gutenberg.org/cache/epub/4583/pg4583.txt"
-   ]
-  }
- },
  "1b0df7a9b0": {
   "first": {
    "question": "William Paley wrote at length about the human eye in his book Natural Theology. What did he argue about it?",
@@ -441,6 +396,67 @@
      "Epicurus wrote nothing down, and so Lactantius could only guess at his views",
      "'Lactantius' stood only in key"
     ]
+   ]
+  }
+ },
+ "2baebe1d9c": {
+  "first": {
+   "question": "Philo, one of the three speakers in David Hume's Dialogues Concerning Natural Religion, argued about what the world is most like, and so what most likely caused it. What did he conclude?",
+   "answer": "It is like an animal or a plant, so it more likely grew than was planned",
+   "choices": [
+    "It is like one great machine, so its maker likely has a mind like ours",
+    "It is like an animal or a plant, so it more likely grew than was planned",
+    "It is one living creature, given a soul and a mind by a divine craftsman",
+    "It is an ever-living fire, which always was and which no god or man made"
+   ],
+   "context": "In Part VII Philo argues that 'the world plainly resembles more an animal or a vegetable, than it does a watch or a knitting-loom', so its cause more likely resembles 'generation or vegetation', the way plants and animals come from seeds and parents, than a mind's plan. Cleanthes, the speaker for design, had called the world 'one great machine' whose Author is 'somewhat similar to the mind of man'; Plato's Timaeus pictured the world as one living creature shaped by a divine craftsman, and Heraclitus as an ever-living fire that no god or man made."
+  },
+  "first_hash": "d607981242",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d607981242",
+    "was": {
+     "question": "Philo, one of the three speakers in David Hume's Dialogues Concerning Natural Religion, argued about what the world is most like, and so what most likely caused it. What did he conclude?",
+     "answer": "It is like an animal or a plant, so it more likely grew than was planned",
+     "choices": [
+      "It is like one great machine, so its maker likely has a mind like ours",
+      "It is like an animal or a plant, so it more likely grew than was planned",
+      "It is one living creature, given a soul and a mind by a divine craftsman",
+      "It is an ever-living fire, which always was and which no god or man made"
+     ],
+     "context": "In Part VII Philo argues that 'the world plainly resembles more an animal or a vegetable, than it does a watch or a knitting-loom', so its cause more likely resembles 'generation or vegetation', the way plants and animals come from seeds and parents, than a mind's plan. Cleanthes, the speaker for design, had called the world 'one great machine' whose Author is 'somewhat similar to the mind of man'; Plato's Timaeus pictured the world as one living creature shaped by a divine craftsman, and Heraclitus as an ever-living fire that no god or man made."
+    },
+    "why": "The machine choice fitted the stem word for word, because nothing said that Philo was answering it: Cleanthes's argument is now in the stem, a house (his side again) takes its place, and the context says whether Philo meant it."
+   },
+   {
+    "round": "q30",
+    "from": "e388e7029c",
+    "was": {
+     "question": "Cleanthes and Philo argue about God in David Hume's Dialogues Concerning Natural Religion, a book printed in 1779. (\"Natural religion\" is what reason alone can tell of God.) Cleanthes says that the world is like one great machine. Machines come from minds, so the world must have come from a mind something like ours. Philo, the doubter, thinks this a poor guess. If we must guess at the cause of the world, he answers, we should first ask what the world is most like. What does he say that it is like?",
+     "answer": "It is like an animal or a plant, so it more likely grew than was planned",
+     "choices": [
+      "It is like a fine house, so it more likely had a builder than had none",
+      "It is like an animal or a plant, so it more likely grew than was planned",
+      "It is one living creature, given a soul and a mind by a divine craftsman",
+      "It is an ever-living fire, which always was and which no god or man made"
+     ],
+     "context": "\"The world plainly resembles more an animal or a vegetable, than it does a watch or a knitting-loom,\" Philo says. Plants and animals come from seeds and parents, so perhaps the world came about in some such way. He does not claim to know this. He says that \"we have no data to establish any system of cosmogony,\" or account of how the world began, and his point is that one likeness proves no more than another. The house is an example on Cleanthes's side. Plato told of a craftsman god who made the world a living creature, and Heraclitus called it an ever-living fire."
+    },
+    "why": "why the likeness holds, and that he wants no mind behind it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what had just been said: Cleanthes had argued that the world is like a great machine, so it had a maker with a mind like ours, and Philo, the doubter, was answering him with another likeness. As it stands the machine choice fits the stem word for word. 'What did he say instead?' would be fairer than 'conclude'."
+  },
+  "check": {
+   "of": "8c938257691b",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/4583/pg4583.txt"
    ]
   }
  }
