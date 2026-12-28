@@ -1,0 +1,326 @@
+{
+ "e67c85804e": {
+  "first": {
+   "question": "A clownfish swims in and out of a sea anemone's tentacles all day long. Those tentacles are armed with stinging cells that stun most small fish that brush against them. What keeps the clownfish from being stung?",
+   "answer": "A coat of slime on its skin",
+   "choices": [
+    "A coat of slime on its skin",
+    "Scales too tough to pierce",
+    "Speed too great for the stings",
+    "A poison the anemone avoids"
+   ],
+   "context": "A clownfish's skin is coated in mucus, a slime that keeps the anemone's stinging cells from firing, though scientists are still working out exactly how. A clownfish settles into a new anemone slowly, touching its tentacles bit by bit, and only ten kinds of anemone take clownfish in."
+  },
+  "first_hash": "5b95b798af",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5b95b798af",
+    "was": {
+     "question": "A clownfish swims in and out of a sea anemone's tentacles all day long. Those tentacles are armed with stinging cells that stun most small fish that brush against them. What keeps the clownfish from being stung?",
+     "answer": "A coat of slime on its skin",
+     "choices": [
+      "A coat of slime on its skin",
+      "Scales too tough to pierce",
+      "Speed too great for the stings",
+      "A poison the anemone avoids"
+     ],
+     "context": "A clownfish's skin is coated in mucus, a slime that keeps the anemone's stinging cells from firing, though scientists are still working out exactly how. A clownfish settles into a new anemone slowly, touching its tentacles bit by bit, and only ten kinds of anemone take clownfish in."
+    },
+    "why": "Tough scales fitted, and nothing said that the fish touches the tentacles; the stem now says how the cells work and that they do not go off, and the two dead choices are replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the stinging cells go off by themselves when they touch what feels like food, that the clownfish does brush against the tentacles, and that its scales are no tougher than those of the small fish that get stung."
+  }
+ },
+ "65bb2494cf": {
+  "first": {
+   "question": "A big grouper, a hunter of small fish, swims to one spot on the reef and hangs still with its mouth and gill covers wide open. A little bluestreak cleaner wrasse darts in and out of its mouth. What is the wrasse eating?",
+   "answer": "Tiny parasites clinging to it",
+   "choices": [
+    "Tiny parasites clinging to it",
+    "Algae growing on its scales",
+    "Food scraps caught in its teeth",
+    "Eggs it keeps in its mouth"
+   ],
+   "context": "The cleaner wrasse picks parasites off its visitors, mostly tiny crustaceans, along with dead skin and some mucus; one wrasse may look over about 2,300 fish and eat some 1,200 parasites in a day. The grouper gets clean, the wrasse gets a meal, and fish that hunt small fish elsewhere hold still while it works."
+  },
+  "first_hash": "0f747e7afd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0f747e7afd",
+    "was": {
+     "question": "A big grouper, a hunter of small fish, swims to one spot on the reef and hangs still with its mouth and gill covers wide open. A little bluestreak cleaner wrasse darts in and out of its mouth. What is the wrasse eating?",
+     "answer": "Tiny parasites clinging to it",
+     "choices": [
+      "Tiny parasites clinging to it",
+      "Algae growing on its scales",
+      "Food scraps caught in its teeth",
+      "Eggs it keeps in its mouth"
+     ],
+     "context": "The cleaner wrasse picks parasites off its visitors, mostly tiny crustaceans, along with dead skin and some mucus; one wrasse may look over about 2,300 fish and eat some 1,200 parasites in a day. The grouper gets clean, the wrasse gets a meal, and fish that hunt small fish elsewhere hold still while it works."
+    },
+    "why": "Scraps in the teeth fitted, and the grouper's gain was not told; the stem now says that the same food is on skin, gills and mouth and that the grouper is better off without it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the grouper is there for: it comes to this spot again and again and lets the little fish work over its mouth, gills and skin, and goes away rid of something that was harming it. Now food scraps caught in its teeth fits the open mouth just as well."
+  }
+ },
+ "4dc1842bba": {
+  "first": {
+   "question": "Red-billed oxpeckers ride on a black rhinoceros all day, picking ticks off its thick hide. What else do the birds do that helps the rhino?",
+   "answer": "Hiss loudly when people come near",
+   "choices": [
+    "Hiss loudly when people come near",
+    "Lead it to water in the dry season",
+    "Pull thorns from between its toes",
+    "Pick burrs and seeds from its hide"
+   ],
+   "context": "Oxpeckers hiss an alarm when danger comes near. In tests in South Africa, black rhinos, which see poorly, noticed a person walking toward them every time with the birds aboard and only about one time in four without them; in Swahili the bird is called 'the rhino's guard'. Oxpeckers are not pure friends, though: they also peck at wounds and drink the blood."
+  },
+  "first_hash": "a1df1067a3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a1df1067a3",
+    "was": {
+     "question": "Red-billed oxpeckers ride on a black rhinoceros all day, picking ticks off its thick hide. What else do the birds do that helps the rhino?",
+     "answer": "Hiss loudly when people come near",
+     "choices": [
+      "Hiss loudly when people come near",
+      "Lead it to water in the dry season",
+      "Pull thorns from between its toes",
+      "Pick burrs and seeds from its hide"
+     ],
+     "context": "Oxpeckers hiss an alarm when danger comes near. In tests in South Africa, black rhinos, which see poorly, noticed a person walking toward them every time with the birds aboard and only about one time in four without them; in Swahili the bird is called 'the rhino's guard'. Oxpeckers are not pure friends, though: they also peck at wounds and drink the blood."
+    },
+    "why": "Pulling thorns or burrs fitted, and nothing said why a rhino needs a warning; its poor sight, its sharp ears and the walking test are moved from the context into the stem."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Pulling thorns or burrs fits a picking bird just as well. Say that a black rhino sees very poorly but hears well, and that people have long hunted it for its horn; then ask how the birds help."
+  }
+ },
+ "16da8e4d91": {
+  "first": {
+   "question": "Garden ants climb a rose stem crowded with aphids and stroke the aphids gently with their antennae. What do the ants collect from the aphids?",
+   "answer": "Sweet honeydew from their rear ends",
+   "choices": [
+    "Sweet honeydew from their rear ends",
+    "Milk from little tubes on their backs",
+    "Nectar they carried from flowers",
+    "Wax for building the ants' nest"
+   ],
+   "context": "Aphids suck far more sugary sap than they need, and the extra comes out of their rear ends as honeydew, a sweet, sticky liquid the ants lap up. The two little tubes on an aphid's back give off a waxy fluid that gums up attackers; people once wrongly thought the honeydew came from them. In return, the ants fight off ladybugs and other aphid hunters."
+  },
+  "first_hash": "f9fdacc7f6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f9fdacc7f6",
+    "was": {
+     "question": "Garden ants climb a rose stem crowded with aphids and stroke the aphids gently with their antennae. What do the ants collect from the aphids?",
+     "answer": "Sweet honeydew from their rear ends",
+     "choices": [
+      "Sweet honeydew from their rear ends",
+      "Milk from little tubes on their backs",
+      "Nectar they carried from flowers",
+      "Wax for building the ants' nest"
+     ],
+     "context": "Aphids suck far more sugary sap than they need, and the extra comes out of their rear ends as honeydew, a sweet, sticky liquid the ants lap up. The two little tubes on an aphid's back give off a waxy fluid that gums up attackers; people once wrongly thought the honeydew came from them. In return, the ants fight off ladybugs and other aphid hunters."
+    },
+    "why": "The stem never said what aphids are or that they take in too much sugar, so 'milk from tubes' fitted better; that is now told, and the choices are four things the drop could be (same fact, key reworded)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what aphids are and how they feed: tiny insects that suck the rose's sweet sap all day, far more than they can use. Then the honeydew follows; without it 'milk from little tubes on their backs' fits the stroking better."
+  }
+ },
+ "70d202b73d": {
+  "first": {
+   "question": "Yao honey-hunters in the woodlands of Mozambique set out calling \"brrr-hm\", a loud trill and then a grunt, again and again. What does the call do for them?",
+   "answer": "It brings a wild bird to lead them to bees",
+   "choices": [
+    "It brings a wild bird to lead them to bees",
+    "It calms the bees in the nest they climb to",
+    "It warns lions and buffalo to keep away",
+    "It keeps the hunters together in the bush"
+   ],
+   "context": "The call brings a greater honeyguide, a wild bird that chatters and flies ahead from tree to tree to a bees' nest; when scientists played recordings of the call, a honeyguide led the hunters twice as often as with other sounds. The hunters take the honey, and the bird eats the wax left behind, a food few birds can digest."
+  },
+  "first_hash": "29e150f2b8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "29e150f2b8",
+    "was": {
+     "question": "Yao honey-hunters in the woodlands of Mozambique set out calling \"brrr-hm\", a loud trill and then a grunt, again and again. What does the call do for them?",
+     "answer": "It brings a wild bird to lead them to bees",
+     "choices": [
+      "It brings a wild bird to lead them to bees",
+      "It calms the bees in the nest they climb to",
+      "It warns lions and buffalo to keep away",
+      "It keeps the hunters together in the bush"
+     ],
+     "context": "The call brings a greater honeyguide, a wild bird that chatters and flies ahead from tree to tree to a bees' nest; when scientists played recordings of the call, a honeyguide led the hunters twice as often as with other sounds. The hunters take the honey, and the bird eats the wax left behind, a food few birds can digest."
+    },
+    "why": "Nothing hinted at a helper bird, so keeping together or scaring lions fitted; the surprise is now told and the stem asks what the bird gains, which the reader was left asking. KEY CHANGED (the wax)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the hunters' trouble is: 'Wild bees nest high in hollow trees, and a man could walk for days and not find one by himself. The call is used only when they are after honey.' As told, keeping the hunters together or warning off lions fits a call made again and again on the walk, and nothing hints at a helper."
+  }
+ },
+ "797a5455f9": {
+  "first": {
+   "question": "A remora clings to a shark's belly with an oval sucker on its head and rides along wherever the shark swims. The sucker is a part that other fish have too, greatly changed. Which part is it?",
+   "answer": "A fin on its back",
+   "choices": [
+    "A fin on its back",
+    "Two fins on its belly",
+    "The skin of its lips",
+    "Its two gill covers"
+   ],
+   "context": "The sucker is the remora's first back fin. As a young remora grows, the fin spreads and shifts forward onto the top of its head and becomes an oval disc of ridged plates that grips by suction. A remora is a bony fish, kin to the cobia, and it takes no blood: it eats scraps of its host's meals and its droppings."
+  },
+  "first_hash": "0ac145a248",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0ac145a248",
+    "was": {
+     "question": "A remora clings to a shark's belly with an oval sucker on its head and rides along wherever the shark swims. The sucker is a part that other fish have too, greatly changed. Which part is it?",
+     "answer": "A fin on its back",
+     "choices": [
+      "A fin on its back",
+      "Two fins on its belly",
+      "The skin of its lips",
+      "Its two gill covers"
+     ],
+     "context": "The sucker is the remora's first back fin. As a young remora grows, the fin spreads and shifts forward onto the top of its head and becomes an oval disc of ridged plates that grips by suction. A remora is a bony fish, kin to the cobia, and it takes no blood: it eats scraps of its host's meals and its droppings."
+    },
+    "why": "Lips and gill covers were nearer guesses, since the sucker sits on the head; the stem now tells where the part starts, how it moves and that it has spines, and the choices are single parts."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Describe the sucker: it lies flat on top of the head, and inside it are two rows of thin bony slats that can be raised and lowered like spines; in a very young remora it starts farther back and moves forward as the fish grows. Lips and gill covers are on the head already and seem better guesses."
+  }
+ },
+ "0f2fab2095": {
+  "first": {
+   "question": "A cattle egret, a small white bird, walks through a pasture beside a grazing cow and keeps close to the cow wherever it wanders. Why does the egret stay so close?",
+   "answer": "To catch insects its hooves stir up",
+   "choices": [
+    "To catch insects its hooves stir up",
+    "To stay in the cow's cool shadow",
+    "To pick seeds from the trampled grass",
+    "To hide from hawks behind the cow"
+   ],
+   "context": "As the cow walks and grazes, its hooves flush grasshoppers, crickets and flies out of the grass, and the egret, a small heron, snaps them up. Beside cattle it catches prey about three and a half times as often as when it hunts alone, and it follows tractors the same way."
+  },
+  "first_hash": "85f56890fa",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "85f56890fa",
+    "was": {
+     "question": "A cattle egret, a small white bird, walks through a pasture beside a grazing cow and keeps close to the cow wherever it wanders. Why does the egret stay so close?",
+     "answer": "To catch insects its hooves stir up",
+     "choices": [
+      "To catch insects its hooves stir up",
+      "To stay in the cow's cool shadow",
+      "To pick seeds from the trampled grass",
+      "To hide from hawks behind the cow"
+     ],
+     "context": "As the cow walks and grazes, its hooves flush grasshoppers, crickets and flies out of the grass, and the egret, a small heron, snaps them up. Beside cattle it catches prey about three and a half times as often as when it hunts alone, and it follows tractors the same way."
+    },
+    "why": "Shade, hawks and seeds all fitted; the stem now says what the bird eats and that it finds much more food beside a cow."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a cattle egret eats: it is a small heron that lives on grasshoppers, flies and frogs. That rules out the seeds and gives me something to reason from."
+  }
+ },
+ "745650f792": {
+  "first": {
+   "question": "A goby and a pistol shrimp share a burrow in the sandy sea floor. The shrimp digs and clears it, and the goby keeps watch at the door. When the shrimp comes out to push sand away, how does it learn the goby has spotted danger?",
+   "answer": "It feels the goby quiver against its antenna",
+   "choices": [
+    "It feels the goby quiver against its antenna",
+    "It hears the goby make a clicking call",
+    "It sees the goby's colours flash dark",
+    "It smells an alarm scent from the goby"
+   ],
+   "context": "The shrimp sees poorly, so whenever it leaves the burrow it rests one long antenna on the goby. At danger the goby's tail quivers and the shrimp backs inside; if the threat grows, the goby darts in too. The shrimp gets a lookout, and the goby a home it never had to dig."
+  },
+  "first_hash": "5975fc0550",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5975fc0550",
+    "was": {
+     "question": "A goby and a pistol shrimp share a burrow in the sandy sea floor. The shrimp digs and clears it, and the goby keeps watch at the door. When the shrimp comes out to push sand away, how does it learn the goby has spotted danger?",
+     "answer": "It feels the goby quiver against its antenna",
+     "choices": [
+      "It feels the goby quiver against its antenna",
+      "It hears the goby make a clicking call",
+      "It sees the goby's colours flash dark",
+      "It smells an alarm scent from the goby"
+     ],
+     "context": "The shrimp sees poorly, so whenever it leaves the burrow it rests one long antenna on the goby. At danger the goby's tail quivers and the shrimp backs inside; if the threat grows, the goby darts in too. The shrimp gets a lookout, and the goby a home it never had to dig."
+    },
+    "why": "A colour, a click or a smell fitted; the stem now says that the shrimp sees poorly and keeps a feeler on the goby, and asks what the goby did (same fact, key reworded)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the shrimp is nearly blind and never goes far from the goby when it is outside. As told, seeing the goby's colours, smelling an alarm or hearing a click all fit."
+  }
+ },
+ "fdfbc5d4a7": {
+  "first": {
+   "question": "At night the anemone hermit crab of the Indian and Pacific Oceans strokes and taps a sea anemone until it lets go of its rock, then sets it on its own borrowed shell. What do the anemones do for the crab?",
+   "answer": "Their stings drive off octopuses",
+   "choices": [
+    "Their stings drive off octopuses",
+    "Their stings stun fish for it to eat",
+    "Their weight keeps waves from rolling it",
+    "Their slime keeps weed off its shell"
+   ],
+   "context": "An octopus is this crab's main enemy, and the anemones' stinging tentacles keep it at bay; a study in 1971 showed such anemones protect hermit crabs from octopuses. It is the anemones that gain food from the partnership, feeding on scraps stirred up as the crab moves and eats."
+  },
+  "first_hash": "27658384a9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "27658384a9",
+    "was": {
+     "question": "At night the anemone hermit crab of the Indian and Pacific Oceans strokes and taps a sea anemone until it lets go of its rock, then sets it on its own borrowed shell. What do the anemones do for the crab?",
+     "answer": "Their stings drive off octopuses",
+     "choices": [
+      "Their stings drive off octopuses",
+      "Their stings stun fish for it to eat",
+      "Their weight keeps waves from rolling it",
+      "Their slime keeps weed off its shell"
+     ],
+     "context": "An octopus is this crab's main enemy, and the anemones' stinging tentacles keep it at bay; a study in 1971 showed such anemones protect hermit crabs from octopuses. It is the anemones that gain food from the partnership, feeding on scraps stirred up as the crab moves and eats."
+    },
+    "why": "Stunning fish for the crab fitted, and the stings and the danger were not told; the stem now gives both and says that the crab finds its own food."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that anemones have stinging tentacles and what the crab has to fear: 'Octopuses crush shells like its own to get at the crab inside, and the crab finds its own food, scraps on the sea floor.' As told, anemones that stun fish for the crab fit too."
+  }
+ }
+}

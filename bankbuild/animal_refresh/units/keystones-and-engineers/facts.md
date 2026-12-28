@@ -166,3 +166,41 @@ F29. The lead's ruling on F25's number: the Mara drownings are a 2011-2015 avera
 F30. The goldeneye's dependence is regional (the lead's ruling): common goldeneyes nest in holes of large woodpeckers, specifically pileated (or in Europe black) woodpeckers, and also in broken-limb cavities and nest boxes; in the Alberta foothills study area, where large natural cavities are scarce, pileated holes are a key resource for large secondary cavity users too big to enter smaller woodpeckers' holes. The context says "In Alberta's forests".
   - https://friresearch.ca/project/pileated-woodpecker-project ("too large to enter cavities excavated by smaller woodpeckers")
   - https://en.wikipedia.org/wiki/Common_goldeneye ("those made by large woodpeckers, specifically pileated woodpeckers or black woodpeckers")
+
+## Added in the mending (2026-12-28)
+F31. How the beavers keep the ground wet: they dig little channels out from their ponds to swim along, and the channels act like a farmer's irrigation ditches, so the plants beside them stay too wet to burn even in a drought. The satellite measures were taken before, during and after each fire.
+  - https://eos.org/articles/are-beavers-natures-little-firefighters ("dig little channels radiating out from their pools"; "acted like irrigation channels"; "too wet to burn, even during drought"; greenness "before, during, and after the fires")
+
+F32. CORRECTION to F6, from the full text of Ramey et al. 2013 (its title: "Desert-dwelling African elephants in Namibia dig wells to purify drinking water"). The press account's "every test" is wrong: the signed-ranks test (W+ = 8, W- = 83, 13 pairs) means that at least one well had MORE bacteria than the open water beside it, and two wells had fairly high counts. Taken together the wells had far fewer. The wells were no less salty: two of three wells on the Hoanib River were much saltier than the pools, and one on the Hoarusib slightly less salty, so "about as much salt" is loose; say "no less salty". Surface water was visibly fouled with the dung of many kinds of animal. The paper likens the wells to the sand filters that people use; two of its authors say plainly that "the sand acts as a filter to remove bacteria".
+  - https://pachydermjournal.org/index.php/pachyderm/article/download/325/282 (full text read)
+  - https://www.wildernessdestinations.com/journal/conservation/studying-desert-giants-the-elephants-of-namibia (interview with Laura Brown and Rob Ramey: "the sand acts as a filter to remove bacteria"; "to access this cleaner sand-filtered water")
+
+F33. What becomes of a prairie-dog burrow with no prairie dogs: it decays and falls in, and the grass over it grows tall and dense, so that owls give the site up; without prairie dogs to keep them up, burrows are no use to the owls in one to three years. All 17 of Desmond's colonies were "controlled" (their prairie dogs killed) at least once during the study. Burrowing owls eat mostly large insects and small rodents. (For the individual Nebraska towns the cause is the likely one, not a measured one: the study measured owls, burrow numbers and badgers.)
+  - https://gf.nd.gov/ecology/species/birds/burrowing-owl ("Removal of prairie dogs or ground squirrels from colonies causes a deterioration of burrows" and "denser, taller vegetation, and owls may discontinue use of those sites")
+  - https://wildearthguardians.org/?p=8267 ("Without maintenance engineers like prairie dogs, burrow habitat becomes unusable for the owls in one to three years")
+  - https://extensionpubs.unl.edu/publication/ec1785/prairie-dog-legislation-and-burrowing-owls-in-nebraska (read as a search result: owls use killed-off towns for a short time, "but their presence stops once burrows become degraded and collapsed")
+  - https://digitalcommons.unl.edu/natrespapers/162 (all colonies controlled at least once)
+  - https://en.wikipedia.org/wiki/Burrowing_owl ("mainly eat large insects and small rodents")
+
+F34. More from Dziadzio and Smith (F15): why lived-in burrows may draw more visitors. They may hold more tortoise dung, "The presence of scat may attract coprophagous invertebrates" (dung-eaters), and so more insect-eating animals; the authors offer this as a likely reason, not a tested one. Bachman's sparrow, the commonest bird, feeds only on the ground. The gopher tortoise lives on grass and other plants.
+  - https://eaglehill.us/SENAonline/articles/SENA-15-4/11-Dziadzio.shtml (Discussion, quoted; mammals 54%, birds 32%, amphibians 9%, reptiles 5% of the 929 observations)
+  - https://en.wikipedia.org/wiki/Gopher_tortoise ("herbivore scavengers and opportunistic grazers")
+
+F35. More from the full text of Strickland et al. 2023 (F28): the edge is a dense ring of plants round the pond; "These thick stands of emergent macrophytes likely provide an abundance of food and habitat structure for aquatic invertebrates"; at times the edge dries out completely. The pond stays deep all year. The edge held clearly more kinds than the pond (almost 15 more kinds of water animal on average), but edge and MARSH overlapped widely and did not differ significantly: so set the edge against the pond, never flatly against the marsh. The invertebrates included water insects, mites, copepods and grass shrimp.
+  - https://par.nsf.gov/servlets/purl/10420390 (full text read)
+
+F36. Parrotfish feed mainly on algae scraped and bitten from the reef; the throat mill grinds the rock and coral to fine grains, which pass through the gut and come out as sand.
+  - https://nhm.ac.uk/discover/parrotfish-and-sand.html (mainly algae; pharyngeal jaws; the grains excreted as sand)
+
+F37. Why old pileated holes matter in the Alberta foothills: large natural hollows are rare there, no other animal in the Foothills digs holes so big, and the northern flicker's holes are only about half the size, "an impossible squeeze for a big duck like the common goldeneye", the American marten or the boreal owl. (The study found a surplus of holes; the woodpecker is not at risk.) The goldeneye is 40-51 cm long. The tree swallow (12-14 cm, about 20 g) also nests in ready-made holes; the common raven builds a big bowl of sticks in a tree or on a cliff.
+  - https://friresearch.ca/data/null/PWP_2003_11_InfoSheet_PileatedWoodpeckerSecondaryCavityUsersNoVacancy.pdf (full text read)
+  - https://grokipedia.com/page/Common_goldeneye (males 45-51 cm, females 40-50 cm)
+  - https://en.wikipedia.org/wiki/Tree_swallow ("nests in structures with pre-existing holes, both natural and artificial")
+  - https://en.wikipedia.org/wiki/Common_raven ("a deep bowl made of large sticks")
+
+F38. The Okavango's plants grow so thickly that they stop the water from flowing; papyrus and sand block old channels (the Nqoga channel, sailed in 1987, had disappeared by 2002), and new channels start on the hippos' trails.
+  - https://science.uct.ac.za/node/4031 ("The vegetation is so powerful [dense] and grows so vigorously that it prevents flow"; "By 2002 the channel had disappeared"; "This network of hippo trails picks up surface flow, erodes the bed, and forms new channels")
+  - https://news.uct.ac.za/article/-2015-09-22-complex-relationships-control-okavango ("What caused papyrus blockages and failure of the channels?"; "sedimentation drives change in the Okavango")
+
+F39. The microbial film on the bones was 7 to 24 percent of the diet of three common kinds of fish, not "nearly a quarter" of each (the card said that; corrected in the mending). Bones are nearly half of the weight that the drownings bring to the river.
+  - https://www.caryinstitute.org/news-insights/press-release/wildebeest-feast-mass-drownings-fuel-mara-river-ecosystem ("made up 7-24% of the diet of three common fish species"; bones "make up nearly half of biomass inputs")
