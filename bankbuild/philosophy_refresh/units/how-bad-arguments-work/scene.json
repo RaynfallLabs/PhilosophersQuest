@@ -19,5 +19,135 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b01"
+ },
+ "57c172b628": {
+  "retell": "Alexinus asks Menedemus 'Have you stopped beating your father?', which is a trap; how can one answer such a question fairly?",
+  "guessed": [
+   "Why it is a trap: a yes or a no both admit that he did beat him; the stem never says so",
+   "That Menedemus had never beaten his father",
+   "What Menedemus answered",
+   "What 'fair' means: fair to whom"
+  ],
+  "could_be": [
+   "Point out the false thing that the question takes for granted",
+   "Say neither yes nor no",
+   "Ask a question back",
+   "Say 'I never beat him'",
+   "Refuse to answer"
+  ],
+  "fits": {
+   "Turn the same question back on the man who asked it": "could be, since it is fair to give a trickster his own trick, unless 'fair' is explained",
+   "Say no, as an honest man who never did it would": "could be to a reader who has not seen the trap: the stem never says that 'no' means that he is still doing it",
+   "Change the subject to some other matter entirely": "no, because it dodges and lets the charge stand",
+   "Deny the charge buried in the question itself": "could be, and fits best once I see that the question takes the beating for granted"
+  },
+  "left_asking": "Why is a plain 'no' the wrong answer? (It means that he is still beating him.)",
+  "verdict": "thin",
+  "needs": "Say that Menedemus had never beaten his father, and that Alexinus wanted a plain yes or no. Then let the reader see that both answers would own up to the beating.",
+  "batch": "s1_b03"
+ },
+ "8e864da718": {
+  "retell": "Leaning on an authority's word is sometimes a fallacy and sometimes not. The question asks which case is one.",
+  "guessed": [
+   "what makes the difference; the stem says only that not every appeal counts, which is the thing being tested"
+  ],
+  "could_be": [
+   "the authority is an expert in some other subject",
+   "the experts disagree",
+   "the word is taken as proof that ends the matter",
+   "the authority is paid to say it"
+  ],
+  "fits": {
+   "When he lived and wrote many centuries ago": "no, an old expert may still be right",
+   "When he speaks on a matter outside his own field": "yes; then his knowledge gives his word no weight",
+   "When most people believe the opposite of what he says": "no, a crowd's opinion does not undo an expert's",
+   "When few people have ever heard his name": "no, fame is not knowledge"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b09"
+ },
+ "45cc6ac3de": {
+  "retell": "Holmes noticed that a watchdog did not bark on the night a horse was taken. Usually, 'no evidence' proves nothing, but here the silence did count. The question asks when silence or absence does count.",
+  "guessed": [
+   "What Holmes concluded from the silence (that the dog knew the thief): the stem never says it",
+   "That the horse was stolen, or at least taken in secret"
+  ],
+  "could_be": [
+   "when we would expect to find the evidence if the thing were true",
+   "when someone looked carefully and found nothing",
+   "when nobody can explain why it is missing",
+   "when other clues agree with it"
+  ],
+  "fits": {
+   "When it is the only clue that anyone has found": "no, being alone does not make a clue good",
+   "When no one can show that the opposite is true": "no, that is the very appeal to ignorance",
+   "When it points to the very man whom everyone already suspects": "no, suspicion proves nothing",
+   "When it would surely have turned up if the claim were true": "could be, and it fits the dog: he would have barked at a stranger"
+  },
+  "left_asking": "What did the silence tell Holmes?",
+  "verdict": "thin",
+  "needs": "Say what Holmes concluded: the dog would have barked at a stranger, so the visitor was someone it knew well. Without that a reader who has not read the story cannot see why his reasoning was good.",
+  "batch": "s1_b10"
+ },
+ "3bc93a55ac": {
+  "retell": "Someone argues that feathers are light, light things cannot be dark, so feathers cannot be dark. The argument goes wrong, and the mistake is called equivocation.",
+  "guessed": [
+   "Very little: the word equivocation is not explained, but the question asks for just that."
+  ],
+  "could_be": [
+   "The word 'light' is used in two senses, not heavy and not dark"
+  ],
+  "fits": {
+   "The word 'light' means 'not heavy' in one step and 'pale' in the next": "yes: this is what the three sentences show",
+   "It offers only two choices, light or dark, when there are many shades": "no, because grey feathers are not what makes the argument fail",
+   "The word 'dark' means 'black' in one step and 'gloomy' in the next": "no, because nobody means gloomy here",
+   "The word 'light' is too vague for anyone to tell what it means": "no, because each use of it is perfectly plain"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b14"
+ },
+ "988932dc77": {
+  "retell": "In a comedy a student doctor says opium puts you to sleep because it has a sleep-making power. The doctors cheer though he has explained nothing. The question asks why a circular argument gives no support.",
+  "guessed": [
+   "Little: the play shows the circle, though the stem never spells out that 'makes the senses drowsy' is the same as 'puts people to sleep'."
+  ],
+  "could_be": [
+   "Because it already assumes what it sets out to prove",
+   "Because it only says the same thing again in other words"
+  ],
+  "fits": {
+   "Its reason says the conclusion again, so it needs the same proof": "yes: the candidate has only said again that opium makes one sleepy",
+   "Its conclusion must be false, since a circle can prove nothing": "no, because opium really does put people to sleep",
+   "It rests on the cheers of learned men, not on any test": "no, because the question is about running in a circle and not about cheers",
+   "It hides its point in words too learned for most people to follow": "no, because the circle would be there in plain words too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b14"
+ },
+ "87cba61af4": {
+  "retell": "Cobbett told of dragging a smelly smoked fish to lead hounds off a hare. Logicians call a certain bad argument a red herring, and I must say how it differs from a straw man.",
+  "guessed": [
+   "What a straw man is: twisting what the other person said so that it is easy to knock down. The stem uses it as known"
+  ],
+  "could_be": [
+   "It changes the subject to something else",
+   "It leads the listener away instead of twisting the other person's claim"
+  ],
+  "fits": {
+   "It brings up a point too small to matter": "no, the smoked fish is strong, not small",
+   "It leads the argument away to a different matter": "could be: the fish leads the hounds away from the hare",
+   "It brings a false claim into the argument as though it were true": "could be for a reader who has never been told what a straw man is",
+   "It sets out to deceive the other side on purpose": "could be: the boy did mean to fool the hounds, and the stem does not say whether a straw man is on purpose too"
+  },
+  "left_asking": "What does a straw man do, then?",
+  "verdict": "thin",
+  "needs": "Say in one sentence what a straw man is: a twisted, weaker copy of what the other person said, set up because it is easy to knock down. The question asks for a difference and explains only one of the two sides.",
+  "batch": "s1_b17"
  }
 }
