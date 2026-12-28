@@ -95,5 +95,63 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b04"
+ },
+ "f128783906": {
+  "retell": "A fungus makes ants leave the treetops and bite a leaf near the ground; it grows well there but badly when the dead ants are moved up.",
+  "guessed": [
+   "nothing; the low place suits the fungus"
+  ],
+  "could_be": [
+   "it is a place just right for the fungus to grow"
+  ],
+  "fits": {
+   "The wind there blows the spores farthest": "no, because the test was about how it grew, not how far it spread",
+   "The ants have their nest close by there": "no, because they nest in the treetops",
+   "The leaves there are food for the fungus": "no, because it feeds on the dead body",
+   "The warmth and damp there suit the fungus": "could be; it grows well there and badly above"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b01"
+ },
+ "5a328c384b": {
+  "retell": "A worm in a snail must get into a bird to grow up; its banded sac throbs in the snail's eye stalk by day.",
+  "guessed": [
+   "that the throbbing sac looks like a caterpillar to a bird, which eats it"
+  ],
+  "could_be": [
+   "it draws the eye of a bird that will eat the sac"
+  ],
+  "fits": {
+   "A bird may take the sac for a snake and keep away": "no, because the worm needs to get into a bird",
+   "A bird may take the sac for a caterpillar and eat it": "could be; it can grow up only in a bird",
+   "A snail may take the sac for a leaf and eat it": "no, because it is in a snail already",
+   "A frog may take the sac for an earthworm and eat it": "no, because it can grow up only in a bird"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b01"
+ },
+ "6378fe5fa4": {
+  "retell": "Crickets with a hairworm inside end up in a stream twenty times more often; the full-grown worm is done feeding and would be digested if a fish ate it.",
+  "guessed": [
+   "that the grown worm lives and breeds in water; the stem never says so, but it rules out food and the fish"
+  ],
+  "could_be": [
+   "it gets into the water, where it can mate and lay eggs",
+   "it gets away from its host and swims free"
+  ],
+  "fits": {
+   "It can move into a fish and grow there": "no, because worms that were swallowed were digested and it is full grown",
+   "It can drown its host and feed on it": "no, because it never feeds again",
+   "It can swim out and find a mate": "could be; breeding is what is left for a grown animal that does not eat",
+   "It can find a new insect to feed on": "no, because it never feeds again"
+  },
+  "left_asking": "How does the worm get the cricket to go in? A good thing to wonder, but the question asks what it gains, and that is answered.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b01"
  }
 }

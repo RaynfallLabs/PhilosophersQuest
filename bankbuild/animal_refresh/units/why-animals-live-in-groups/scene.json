@@ -1,1 +1,80 @@
-{}
+{
+ "8ec6211833": {
+  "retell": "Starlings follow a fixed number of near neighbors however far off; in a computer, birds that follow only those within a fixed distance lose each other when a hunter strikes and stretches the flock.",
+  "guessed": [
+   "nothing; once neighbors are farther off than the set distance, there is nobody to follow"
+  ],
+  "could_be": [
+   "a bird pushed beyond the set distance had no neighbors left to heed and flew off alone"
+  ],
+  "fits": {
+   "A bird followed only the one just in front of it": "no, because it heeded all within the set distance",
+   "A bird in the crush had too many others to follow": "no, because the lost birds were alone, not crowded",
+   "A bird left behind had nobody close enough to follow": "could be; past the set distance it heeds nobody",
+   "A bird watched the hunter and forgot the others": "no, because the birds follow a rule in a computer, and the rule says nothing of that"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b02"
+ },
+ "ba81dec40c": {
+  "retell": "Sea insects sit on the water in crowds or alone; fish they cannot see peck from below at one at a time; a crowd is pecked about as often as a lone one, so each member is pecked far less.",
+  "guessed": [
+   "nothing; the pecks are shared out among a hundred"
+  ],
+  "could_be": [
+   "the same few strikes were shared among many insects",
+   "each was likely to have a neighbor taken instead"
+  ],
+  "fits": {
+   "The size of the crowd scared most of the fish away": "no, because the crowd was struck at as often as a lone one",
+   "The fish grew confused and struck less often": "no, because the crowd was struck at as often as a lone one",
+   "The same strikes were shared among more insects": "could be; as many pecks among a hundred",
+   "More eyes gave an earlier warning of the fish": "no, because the insects cannot see the fish coming"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b02"
+ },
+ "591bfd0dee": {
+  "retell": "Sheep with trackers move away from a dog as a flock, and inside it each pushes for the middle; Hamilton's idea is that each looks to its own safety.",
+  "guessed": [
+   "nothing; in the middle there are others between it and the dog"
+  ],
+  "could_be": [
+   "other sheep stand between it and the dog, so another is taken first"
+  ],
+  "fits": {
+   "It makes the flock look bigger to the dog": "no, because by Hamilton's idea each looks to itself, not the flock",
+   "It has the most room to turn and run": "no, because the middle is the most crowded place",
+   "It has the clearest view of the dog": "no, because the others block the view",
+   "It has other sheep between itself and the dog": "could be; it is safer at the others' cost"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b02"
+ },
+ "96e47907b4": {
+  "retell": "Ostriches lift their heads now and then to watch for lions; in a group each does so less, yet the group is a little safer than a lone bird.",
+  "guessed": [
+   "that when one bird sees a lion the others notice and run; the stem does not say so"
+  ],
+  "could_be": [
+   "with several birds looking at odd moments, one head or another is up more of the time",
+   "a group can fight or confuse a lion"
+  ],
+  "fits": {
+   "While one head was down, another might be up": "could be; they look up at odd moments, so between them they watch more",
+   "A group could drive any lion off with kicks": "no, because the stem is about looking up, and 'any lion' is too much",
+   "A lion would not go near more than one bird": "no, because lions did attack groups in his reckoning",
+   "One bird kept its head up for all the rest": "no, because every bird lifted its head only now and then"
+  },
+  "left_asking": "none; when one bird sees the lion and runs, the others will notice",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b02"
+ }
+}
