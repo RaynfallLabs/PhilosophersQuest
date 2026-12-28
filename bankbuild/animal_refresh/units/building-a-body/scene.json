@@ -83,5 +83,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b01"
+ },
+ "d2446489b1": {
+  "retell": "A frog's egg, living only on its yolk, splits again and again with no growing between splits until it is a ball of thousands of cells; how big is the ball beside the egg?",
+  "guessed": [
+   "that taking in water or the jelly round the egg does not count"
+  ],
+  "could_be": [
+   "about the same size as the egg"
+  ],
+  "fits": {
+   "About the same size as the egg": "yes, it cannot eat and the cells do not grow between splits",
+   "Many times the size of the egg": "no, nothing is added and there is no growing",
+   "About twice the size of the egg": "no, for the same reason",
+   "Much smaller than the egg was": "no, splitting takes nothing away; a little yolk is used but not most of it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
+ },
+ "2709fe594a": {
+  "retell": "An axolotl, which normally keeps its gills and stays in water for life, was given thyroid hormone and turned into a land salamander.",
+  "guessed": [
+   "nothing of weight"
+  ],
+  "could_be": [
+   "its body can still change if it gets the hormone",
+   "it keeps its gills because it makes too little of the hormone"
+  ],
+  "fits": {
+   "They can change, but make too little hormone": "yes, given the hormone it changed",
+   "They are not salamanders, but a kind of frog": "no, it became a salamander",
+   "They make the hormone only once they have bred": "no, they stay in the water all their lives",
+   "They have lost the power to answer the hormone": "no, it did answer"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
  }
 }

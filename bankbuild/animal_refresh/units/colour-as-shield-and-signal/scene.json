@@ -77,5 +77,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b02"
+ },
+ "df22f49892": {
+  "retell": "A cuttlefish shows bold blocks on a light-and-dark board, but no blocks on a blue-and-yellow board where both colors look equally bright.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "that it cannot tell colors apart, only light from dark"
+  ],
+  "fits": {
+   "It sees color, but not light and dark": "no, it is the other way about",
+   "It matches a floor by touch, not by sight": "no, the first board was matched by its light and dark squares",
+   "It sees moving things, but not still ones": "no, the first board was still",
+   "It sees light and dark, but not color": "yes, squares of equal brightness vanished for it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
+ },
+ "704dd42113": {
+  "retell": "A tiger is orange to us, but the deer it hunts sees like a red-green color-blind person; how does the coat look to the deer?",
+  "guessed": [
+   "how orange looks to a color-blind person, which is what is tested"
+  ],
+  "could_be": [
+   "greenish, like the leaves round it",
+   "a dull yellow-brown"
+  ],
+  "fits": {
+   "Much like the green leaves around it": "yes, red-green color-blind eyes cannot part orange from green",
+   "A glowing red that stands out from the forest": "no, a red-green color-blind eye does not see red stand out",
+   "A dull gray, like the shadows around it": "no, the deer's world is not all gray",
+   "Bright orange, just as a person sees it": "no, the deer has two kinds of cell, not three"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
  }
 }

@@ -102,5 +102,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b06"
+ },
+ "86e3726fb8": {
+  "retell": "Schmidt-Nielsen took the temperatures of thirsty camels in the Sahara day and night to see how they save water that a person would spend on sweat.",
+  "guessed": [
+   "nothing; hot days, cold nights and the need to save sweat are all there"
+  ],
+  "could_be": [
+   "it climbed several degrees through the day and dropped at night"
+  ],
+  "fits": {
+   "It rose through the day, then fell again at night": "yes, hot days, cold nights and no water to spare for sweat",
+   "It climbed day and night until the camel drank": "no, the cold nights would cool it",
+   "It held steady day and night, as a person's does": "no, that costs the water which the camel must save",
+   "It sank day and night until the camel drank": "no, not in blazing sun"
+  },
+  "left_asking": "How much water does that save? The stem lets me see that it saves some, which is enough",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
+ },
+ "2205878c0d": {
+  "retell": "Silver ants of the Sahara stay below through the cool morning while a lizard hunts them, and pour out for ten minutes at the hottest hour; why is that hour safest?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the lizard cannot stand that heat and has gone into its burrow"
+  ],
+  "fits": {
+   "The lizard has eaten its fill of ants by then": "no, nearly all the ants have stayed below",
+   "The lizard cannot swallow ants that are so hot": "no, nothing suggests it",
+   "The lizard has gone underground to escape the heat": "yes, it has a burrow and the sand is at 70",
+   "The lizard sleeps all day and hunts only at night": "no, then the ants could come out in the cool morning"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
  }
 }

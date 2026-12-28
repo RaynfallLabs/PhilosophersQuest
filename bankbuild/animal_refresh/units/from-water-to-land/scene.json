@@ -107,5 +107,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b06"
+ },
+ "2708c15139": {
+  "retell": "A mudskipper on the mud has bulging eyes that dry out, no tear glands and no lids like ours; on film the eyes went out of sight and came back wet and clean.",
+  "guessed": [
+   "nothing of weight"
+  ],
+  "could_be": [
+   "it pulls its eyes down into the head, where a fold of wet skin wipes them"
+  ],
+  "fits": {
+   "It wipes its eyes with its front fins": "no, the eyes would not go out of sight, and the fins prop it up",
+   "It rolls its eyes right over in their sockets": "no, a bulging eye that rolled would still bulge in sight",
+   "It squirts water up over its eyes": "no, the eyes would not go out of sight",
+   "It pulls its eyes down into their sockets": "yes, they go out of sight and come back"
+  },
+  "left_asking": "Where does the wet come from, with no tear glands? It matters less than the blink itself",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
+ },
+ "ba45a4be3a": {
+  "retell": "A computer model of an early legged animal shows legs that cannot twist for a walking step, paddle-like small back legs and a stiff trunk; how did it move on land?",
+  "guessed": [
+   "that the front legs were the strong ones, since only the back ones are called small"
+  ],
+  "could_be": [
+   "it hauled itself along on its front legs, as a seal or mudskipper does"
+  ],
+  "fits": {
+   "Hopping along on its back legs, like a frog": "no, the back legs were small paddles",
+   "Wriggling along on its belly, like a snake": "no, its body could hardly bend from side to side",
+   "Stepping with front and back legs in turn, like a salamander": "no, the legs could not twist as a step needs",
+   "Hauling itself on both front legs at once, like a seal": "yes, the only way left"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
  }
 }

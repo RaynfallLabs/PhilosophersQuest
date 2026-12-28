@@ -96,5 +96,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b06"
+ },
+ "898f77da94": {
+  "retell": "A Linckia sea star splits off an arm; both wounds heal; most sea stars' lone arms cannot regrow a body, but Linckia's sheds count as making young; what are the pieces a year later?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "two whole sea stars"
+  ],
+  "fits": {
+   "The sea star has a new arm; the arm died": "no, that is what most kinds do, and Linckia is different",
+   "The arm has a new body; the sea star died": "no, the wound on the body healed as well",
+   "Neither piece lived long after the break": "no, both wounds healed",
+   "Both pieces are now whole sea stars": "yes, it counts as a way of making young"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b02"
+ },
+ "4fa3acc061": {
+  "retell": "A Komodo dragon with no mate laid fertile eggs; each egg got one of her Z or W and doubled it; WW cannot live; what sex were the young?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "all male"
+  ],
+  "fits": {
+   "Half of them males": "no, the other half would be WW and cannot live",
+   "Most of them females": "no, a female needs a Z and a W, and a doubled one gives neither",
+   "All of them females": "no, for the same reason",
+   "All of them males": "yes, only ZZ can live"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b02"
  }
 }

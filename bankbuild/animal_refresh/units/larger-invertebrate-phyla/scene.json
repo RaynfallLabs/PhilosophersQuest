@@ -41,5 +41,102 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b11"
+ },
+ "9a4cfbed0f": {
+  "retell": "A nautilus empties each new salty-water chamber by a living tube; the liquid left is much less salty than the sea, the gas is thin, and the walls let no water through.",
+  "guessed": [
+   "that water follows salt (osmosis), which a 9th grader has been taught",
+   "that the low gas pressure is there to rule out blowing the water out"
+  ],
+  "could_be": [
+   "the tube takes the salt out of the liquid and the water follows it into the blood"
+  ],
+  "fits": {
+   "It takes out the salt, and the water follows": "yes, the liquid left is far less salty",
+   "It sucks up the salt water, as a straw does": "no, what is left would be as salty as before",
+   "It pumps in gas, which drives the salt water out": "no, the gas presses less hard than the air",
+   "It lets the salt water leak out through the shell": "no, the walls let no water through"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
+ },
+ "18c1281890": {
+  "retell": "A chiton with hundreds of tiny eyes clamps down for a black disc of 3 cm or more but not for a gray screen that cuts off as much light.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "that the eyes can make out a shape, not only a dimming of light"
+  ],
+  "fits": {
+   "They can tell only that the light has dimmed": "no, the gray screens dimmed it as much and nothing happened",
+   "They make out an object, if it is big enough": "yes, big discs worked and small ones and screens did not",
+   "They see small things as sharply as we do": "no, they took no notice of small discs",
+   "They are blind, and the skin feels the air move": "no, the screens would have moved the air too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
+ },
+ "fcf5216f1a": {
+  "retell": "A lobster is a crustacean, a horseshoe crab is nearer to spiders and scorpions; insects have one pair of antennae; how many has each?",
+  "guessed": [
+   "nothing beyond what is tested: crustaceans two, spiders none"
+  ],
+  "could_be": [
+   "the lobster two pairs, the horseshoe crab none"
+  ],
+  "fits": {
+   "Two on the lobster, none on the horseshoe crab": "yes, crustaceans have two pairs, and spiders and scorpions have none",
+   "Two on the lobster, one on the horseshoe crab": "no, the spider's branch has none",
+   "One on the lobster, one on the horseshoe crab": "no, then antennae would not tell the branches apart",
+   "One on the lobster, none on the horseshoe crab": "no, one pair is the insects' number, and 'the short ones as well as the long' points to two"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b02"
+ },
+ "55090f0247": {
+  "retell": "Earthworms and leeches share a thick band of skin that shows only when they breed, and ragworms never have one; what does it do?",
+  "guessed": [
+   "nothing; it is tied to breeding"
+  ],
+  "could_be": [
+   "it makes the cocoon that holds the eggs",
+   "it makes slime that holds two worms together as they mate"
+  ],
+  "fits": {
+   "It closes a wound where the worm was cut": "no, it shows with breeding, not with wounds",
+   "It pumps blood to the rest of the body": "no, a young worm needs blood pumped too",
+   "It stores food to last through the winter": "no, it shows with breeding",
+   "It makes a cocoon to hold the eggs": "yes, it is there only when they breed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b02"
+ },
+ "22b53b0589": {
+  "retell": "A sewn-on finger swells and turns dusky purple; leeches are set on it to draw blood for about a week; what has gone wrong?",
+  "guessed": [
+   "nothing; swelling, purple and drawing blood off point one way"
+  ],
+  "could_be": [
+   "blood gets in but cannot drain out, since the veins are not yet carrying it away"
+  ],
+  "fits": {
+   "Its flesh has died and must be cleared away": "no, a leech drinks blood and does not eat flesh, and the finger is saved",
+   "Blood flows in but cannot get out again": "yes, swollen, purple, and helped by drawing blood off",
+   "Germs have got in and made it fester": "no, the germs are told as the leech's own danger",
+   "Too little blood is flowing into it": "no, then it would be pale and flat, and taking blood would do harm"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b02"
  }
 }
