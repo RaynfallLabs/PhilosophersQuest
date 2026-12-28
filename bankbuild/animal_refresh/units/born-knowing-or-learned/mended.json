@@ -1,0 +1,110 @@
+{
+ "d958837a07": {
+  "first": {
+   "question": "A young common cuckoo hatches in a reed warbler's nest in England, and the warblers raise it as their own. Late in the summer it flies thousands of kilometres to the rainforests of Africa, where it has never been. How does it know where to fly?",
+   "answer": "It is born knowing the way",
+   "choices": [
+    "It is born knowing the way",
+    "Its foster parents taught it",
+    "It trails the warblers south",
+    "It flies with older cuckoos"
+   ],
+   "context": "A young cuckoo never meets its parents and makes its first journey alone, steered by a sense of direction it is born with. Reed warblers fly to Africa for the winter too, but the young cuckoo neither learns the way from them nor follows them; it finds its own way to a place it has never seen."
+  },
+  "first_hash": "c087f0e8af",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c087f0e8af",
+    "was": {
+     "question": "A young common cuckoo hatches in a reed warbler's nest in England, and the warblers raise it as their own. Late in the summer it flies thousands of kilometres to the rainforests of Africa, where it has never been. How does it know where to fly?",
+     "answer": "It is born knowing the way",
+     "choices": [
+      "It is born knowing the way",
+      "Its foster parents taught it",
+      "It trails the warblers south",
+      "It flies with older cuckoos"
+     ],
+     "context": "A young cuckoo never meets its parents and makes its first journey alone, steered by a sense of direction it is born with. Reed warblers fly to Africa for the winter too, but the young cuckoo neither learns the way from them nor follows them; it finds its own way to a place it has never seen."
+    },
+    "why": "Following the warblers or older cuckoos fitted all that was said; the stem now says that it flies alone, at night, and reaches the same forests as its kind."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Reed warblers winter in Africa too, so following them, or the old cuckoos, fits all that is said. Say that the grown cuckoos left weeks before, and that the young one sets out by itself, at night, on a road that its foster parents do not take."
+  }
+ },
+ "d37395c00b": {
+  "first": {
+   "question": "Young sea lions splash in the shallow surf at the edge of a beach in Argentina. The young orcas there spend years learning, from the grown-ups of their pod, how to catch them. What do the orcas learn to do?",
+   "answer": "Rush up onto the sand and grab one",
+   "choices": [
+    "Rush up onto the sand and grab one",
+    "Hide in the kelp until one swims close",
+    "Herd them out into deep water as a team",
+    "Trap them inside a ring of bubbles"
+   ],
+   "context": "An orca there charges right up onto the beach, seizes a sea lion and wriggles back into the sea. Stranding on a beach can kill a whale, so the young practise for years beside the grown-ups. A ring of bubbles is how humpback whales trap schools of fish, and it would be no help against a sea lion on the sand."
+  },
+  "first_hash": "607d9736dc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "607d9736dc",
+    "was": {
+     "question": "Young sea lions splash in the shallow surf at the edge of a beach in Argentina. The young orcas there spend years learning, from the grown-ups of their pod, how to catch them. What do the orcas learn to do?",
+     "answer": "Rush up onto the sand and grab one",
+     "choices": [
+      "Rush up onto the sand and grab one",
+      "Hide in the kelp until one swims close",
+      "Herd them out into deep water as a team",
+      "Trap them inside a ring of bubbles"
+     ],
+     "context": "An orca there charges right up onto the beach, seizes a sea lion and wriggles back into the sea. Stranding on a beach can kill a whale, so the young practise for years beside the grown-ups. A ring of bubbles is how humpback whales trap schools of fish, and it would be no help against a sea lion on the sand."
+    },
+    "why": "Driving the pups to deep water as a team fitted, and nothing said why the trick takes years; the stem now tells the shallow water and the danger."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what makes it hard, which also rules out driving the pups to deep water: 'The pups keep to water too shallow for an orca to swim in, and an orca that makes a mistake here can be stranded and die.'"
+  }
+ },
+ "2f803f90dc": {
+  "first": {
+   "question": "An African elephant calf a few weeks old comes to a water hole with its family. It cannot yet work its floppy trunk, a skill that takes months of practice to learn. How does it drink?",
+   "answer": "It kneels and drinks with its mouth",
+   "choices": [
+    "It kneels and drinks with its mouth",
+    "It laps the water up with its tongue",
+    "Its mother squirts water into its mouth",
+    "It licks the wet mud at the edge"
+   ],
+   "context": "Until it masters its trunk, a calf kneels or bends down at the water's edge and sucks water straight into its mouth. A grown elephant sucks water up its trunk and pours it into its mouth, a skill a calf learns over months by watching its mother and family."
+  },
+  "first_hash": "dc65db5066",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dc65db5066",
+    "was": {
+     "question": "An African elephant calf a few weeks old comes to a water hole with its family. It cannot yet work its floppy trunk, a skill that takes months of practice to learn. How does it drink?",
+     "answer": "It kneels and drinks with its mouth",
+     "choices": [
+      "It kneels and drinks with its mouth",
+      "It laps the water up with its tongue",
+      "Its mother squirts water into its mouth",
+      "It licks the wet mud at the edge"
+     ],
+     "context": "Until it masters its trunk, a calf kneels or bends down at the water's edge and sucks water straight into its mouth. A grown elephant sucks water up its trunk and pours it into its mouth, a skill a calf learns over months by watching its mother and family."
+    },
+    "why": "A mother squirting water, or a lapping tongue, was as easy to picture and nothing shut it out; those two choices are changed, and the stem says how grown elephants take up water."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Shut out the mother's help and the tongue: 'No grown elephant gives it water; it must get the water for itself, and an elephant cannot stick its tongue out far.' As told, a mother squirting water into her calf is just as easy to picture."
+  }
+ }
+}

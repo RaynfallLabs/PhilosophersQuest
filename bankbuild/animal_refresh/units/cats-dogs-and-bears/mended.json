@@ -1,0 +1,74 @@
+{
+ "034996ecc8": {
+  "first": {
+   "question": "A maned wolf stalks through the tall grass of a South American plain on long, thin black legs, its red coat glowing in the sun. What kind of animal is the maned wolf?",
+   "answer": "A wild dog of its own kind",
+   "choices": [
+    "A wild dog of its own kind",
+    "A wolf with extra-long legs",
+    "A fox with extra-long legs",
+    "A cross of a wolf and a fox"
+   ],
+   "context": "The maned wolf belongs to the dog family, but it is neither a true wolf nor a fox: it is the only member of its own group of wild dogs. It looks like a fox on very long legs, and fruit and other plants make up about half of what it eats."
+  },
+  "first_hash": "b582a2178a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b582a2178a",
+    "was": {
+     "question": "A maned wolf stalks through the tall grass of a South American plain on long, thin black legs, its red coat glowing in the sun. What kind of animal is the maned wolf?",
+     "answer": "A wild dog of its own kind",
+     "choices": [
+      "A wild dog of its own kind",
+      "A wolf with extra-long legs",
+      "A fox with extra-long legs",
+      "A cross of a wolf and a fox"
+     ],
+     "context": "The maned wolf belongs to the dog family, but it is neither a true wolf nor a fox: it is the only member of its own group of wild dogs. It looks like a fox on very long legs, and fruit and other plants make up about half of what it eats."
+    },
+    "why": "Its name and its coat led straight to two of the wrong choices; the stem now says that both mislead, gives its bark, and asks which family's kind it is."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that its name and coat both mislead: 'People have called it a wolf for its size and a fox for its red coat, but it hunts alone, eats as much fruit as meat, and its nearest living kin is neither.' As told, a red coat and black legs are just what a long-legged fox would have."
+  }
+ },
+ "fb5f65f9dc": {
+  "first": {
+   "question": "On a few islands off the coast of British Columbia, in Canada, some bears are born with white fur. People call them spirit bears. Which kind of bear is a spirit bear?",
+   "answer": "The black bear",
+   "choices": [
+    "The black bear",
+    "The polar bear",
+    "The grizzly bear",
+    "The Kodiak bear"
+   ],
+   "context": "A spirit bear is an American black bear with white fur, and it is not an albino: its eyes and skin keep their colour. Black bears are not always black; their coats can also be brown, cinnamon, blond or blue-grey."
+  },
+  "first_hash": "dc2617700a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dc2617700a",
+    "was": {
+     "question": "On a few islands off the coast of British Columbia, in Canada, some bears are born with white fur. People call them spirit bears. Which kind of bear is a spirit bear?",
+     "answer": "The black bear",
+     "choices": [
+      "The black bear",
+      "The polar bear",
+      "The grizzly bear",
+      "The Kodiak bear"
+     ],
+     "context": "A spirit bear is an American black bear with white fur, and it is not an albino: its eyes and skin keep their colour. Black bears are not always black; their coats can also be brown, cinnamon, blond or blue-grey."
+    },
+    "why": "Nothing led to the black bear, and grizzlies live on that coast too; the stem now gives the dark parents, the short claws and the climbing."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give something of the animal that tells a black bear from a grizzly, such as its small size, its lack of a shoulder hump or its climbing of trees, and say that its brothers and sisters are often not white. Grizzlies live on that coast too."
+  }
+ }
+}

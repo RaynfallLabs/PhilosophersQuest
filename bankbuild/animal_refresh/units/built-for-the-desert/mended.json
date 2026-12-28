@@ -1,0 +1,74 @@
+{
+ "b890e35d0d": {
+  "first": {
+   "question": "The addax, a pale antelope with long, twisted horns, wanders the sandy heart of the Sahara. It can go for months without drinking from a pool or a stream. Where does it get the water it needs?",
+   "answer": "From the grasses and leaves it eats",
+   "choices": [
+    "From the grasses and leaves it eats",
+    "From wells it digs in dry riverbeds",
+    "From water it keeps in its horns",
+    "From the cactus stems it chews"
+   ],
+   "context": "The addax gets nearly all its water from the desert grasses and leaves it eats, and the dew on them, so it barely needs to drink. Cacti are plants of the Americas, and none grows wild where the addax lives. In the summer heat it rests in the shade by day and feeds at night or at dusk."
+  },
+  "first_hash": "5ec03f3320",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5ec03f3320",
+    "was": {
+     "question": "The addax, a pale antelope with long, twisted horns, wanders the sandy heart of the Sahara. It can go for months without drinking from a pool or a stream. Where does it get the water it needs?",
+     "answer": "From the grasses and leaves it eats",
+     "choices": [
+      "From the grasses and leaves it eats",
+      "From wells it digs in dry riverbeds",
+      "From water it keeps in its horns",
+      "From the cactus stems it chews"
+     ],
+     "context": "The addax gets nearly all its water from the desert grasses and leaves it eats, and the dew on them, so it barely needs to drink. Cacti are plants of the Americas, and none grows wild where the addax lives. In the summer heat it rests in the shade by day and feeds at night or at dusk."
+    },
+    "why": "A kid pictures cactus in every desert, and nothing ruled out a well; the cactus and horn choices are changed, and the stem says that the air is dry and that it does not drink at all for months."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A fifth-grader pictures cactus in every desert, and cactus stems are plants as well as grasses are. Say what does grow there (scattered tufts of grass and small leafy shrubs, with no water near the surface), and drop or change the cactus choice."
+  }
+ },
+ "15a9b49e98": {
+  "first": {
+   "question": "At noon, a desert's sand dunes can look empty of life. After sunset, many animals that spent the hot day hidden away come out to feed. Which of these desert animals comes out only at night?",
+   "answer": "The jerboa",
+   "choices": [
+    "The jerboa",
+    "The Cape ground squirrel",
+    "The thorny devil",
+    "The roadrunner"
+   ],
+   "context": "The jerboa, a little rodent that hops on long back legs like a tiny kangaroo, spends the hot day in its burrow and comes out only after dark. The Cape ground squirrel of the Kalahari, the thorny devil and the roadrunner are all active by day; at midday the ground squirrel even shades itself with its bushy tail."
+  },
+  "first_hash": "107c9c4e83",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "107c9c4e83",
+    "was": {
+     "question": "At noon, a desert's sand dunes can look empty of life. After sunset, many animals that spent the hot day hidden away come out to feed. Which of these desert animals comes out only at night?",
+     "answer": "The jerboa",
+     "choices": [
+      "The jerboa",
+      "The Cape ground squirrel",
+      "The thorny devil",
+      "The roadrunner"
+     ],
+     "context": "The jerboa, a little rodent that hops on long back legs like a tiny kangaroo, spends the hot day in its burrow and comes out only after dark. The Cape ground squirrel of the Kalahari, the thorny devil and the roadrunner are all active by day; at midday the ground squirrel even shades itself with its bushy tail."
+    },
+    "why": "Three of the four animals were names that a 5th grader has never met; the stem now describes the jerboa and asks when it comes out (key changed, same fact)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Three of the four are names that a grade 5 reader has never met, and the stem describes none of them. Say what sort of animal is meant and how it is made for its hours, such as huge eyes and ears, long hind legs for hopping, and a burrow it plugs against the heat of the day; or use animals that a kid knows."
+  }
+ }
+}

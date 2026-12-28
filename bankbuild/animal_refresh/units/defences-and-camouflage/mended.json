@@ -1,0 +1,74 @@
+{
+ "a485cd0f4a": {
+  "first": {
+   "question": "A long-spined sea urchin rests in a crack in a coral reef, with only its long, sharp spines sticking out. A big fish swims over it, and the fish's shadow falls across the urchin. What does the urchin do with its spines?",
+   "answer": "Turns them to point at the fish",
+   "choices": [
+    "Turns them to point at the fish",
+    "Shoots a few off at the fish",
+    "Rattles them to warn the fish",
+    "Folds them flat against its body"
+   ],
+   "context": "A long-spined sea urchin senses the shadow and swings its sharp spines round toward the danger, so the fish meets a bristle of points. Each spine sits on a small ball-and-socket joint, so it can lean in any direction."
+  },
+  "first_hash": "60635ab810",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "60635ab810",
+    "was": {
+     "question": "A long-spined sea urchin rests in a crack in a coral reef, with only its long, sharp spines sticking out. A big fish swims over it, and the fish's shadow falls across the urchin. What does the urchin do with its spines?",
+     "answer": "Turns them to point at the fish",
+     "choices": [
+      "Turns them to point at the fish",
+      "Shoots a few off at the fish",
+      "Rattles them to warn the fish",
+      "Folds them flat against its body"
+     ],
+     "context": "A long-spined sea urchin senses the shadow and swings its sharp spines round toward the danger, so the fish meets a bristle of points. Each spine sits on a small ball-and-socket joint, so it can lean in any direction."
+    },
+    "why": "Shooting or rattling the spines fitted for a 10-year-old; the stem now says how the spines are joined and that the fish eats urchins, and the rattling choice is changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Shooting spines, as porcupines are said to do, or rattling them fits for a ten-year-old. Say that some fish eat urchins, that the spines are fixed to its shell at joints that let them swing, and that its skin can feel a shadow."
+  }
+ },
+ "d65298e465": {
+  "first": {
+   "question": "A leaf insect clings to a bush in a Southeast Asian forest. It is flat and green, with lines on its wings like the veins of a leaf. Some kinds even copy a leaf that has been damaged. What do the edges of their bodies look like?",
+   "answer": "Bites chewed out of them",
+   "choices": [
+    "Bites chewed out of them",
+    "Rips torn by the wind",
+    "Curls dried by the sun",
+    "Holes punched by hail"
+   ],
+   "context": "In some leaf insects the edges of the body look as if hungry insects had taken bites out of a real leaf, and the leaf insect rocks as it walks, like a leaf in the wind. Its cousin the stick insect looks like a twig and keeps still all day."
+  },
+  "first_hash": "2adf3557d7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2adf3557d7",
+    "was": {
+     "question": "A leaf insect clings to a bush in a Southeast Asian forest. It is flat and green, with lines on its wings like the veins of a leaf. Some kinds even copy a leaf that has been damaged. What do the edges of their bodies look like?",
+     "answer": "Bites chewed out of them",
+     "choices": [
+      "Bites chewed out of them",
+      "Rips torn by the wind",
+      "Curls dried by the sun",
+      "Holes punched by hail"
+     ],
+     "context": "In some leaf insects the edges of the body look as if hungry insects had taken bites out of a real leaf, and the leaf insect rocks as it walks, like a leaf in the wind. Its cousin the stick insect looks like a twig and keeps still all day."
+    },
+    "why": "Rips and curls were damage as well as bites; the stem now says what does the damage in that forest."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Rips fit a damaged leaf as well as bites do. Say what sort of damage is copied without naming it: in that forest caterpillars and beetles are at the leaves all year, and hardly a leaf stays whole. Then ask what the edges look like."
+  }
+ }
+}
