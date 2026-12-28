@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the French were arguing over, for example that men came out of their crowded jails worse than they went in, and that American states were trying something new. The one clue given, 'magistrates', points to the courts instead."
+  },
+  "check": {
+   "of": "bf616d97c008",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Democracy_in_America/Introduction",
+    "https://grokipedia.com/page/Alexis_de_Tocqueville"
+   ]
   }
  },
  "822350e855": {
@@ -69,42 +79,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that by 'equality of conditions' he meant the end of fixed ranks of noble and commoner, which he also called democracy, and that many French nobles still hoped to undo it. Say that he did not want France merely to copy America, or change that choice, since the book is about America."
-  }
- },
- "c0b7732eb6": {
-  "first": {
-   "question": "Alexis de Tocqueville opened Democracy in America by naming the thing that struck him more forcibly than anything else in the United States, 'the fundamental fact from which all others seem to be derived.' What was it?",
-   "answer": "The general equality of conditions among the people",
-   "choices": [
-    "The open frontier, with its free land in the West",
-    "The general equality of conditions among the people",
-    "The great size of the republic, with its many rival interests",
-    "The melting of all nations into a new race of men"
-   ],
-   "context": "The book's first sentence reads: 'Amongst the novel objects that attracted my attention during my stay in the United States, nothing struck me more forcibly than the general equality of conditions.' The open frontier was Frederick Jackson Turner's explanation of American democracy (1893), the many rival interests of a large republic James Madison's in Federalist No. 10 (1787), and the new race melted from all nations Crèvecoeur's in Letters from an American Farmer (1782)."
   },
-  "first_hash": "ce0ec25d59",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ce0ec25d59",
-    "was": {
-     "question": "Alexis de Tocqueville opened Democracy in America by naming the thing that struck him more forcibly than anything else in the United States, 'the fundamental fact from which all others seem to be derived.' What was it?",
-     "answer": "The general equality of conditions among the people",
-     "choices": [
-      "The open frontier, with its free land in the West",
-      "The general equality of conditions among the people",
-      "The great size of the republic, with its many rival interests",
-      "The melting of all nations into a new race of men"
-     ],
-     "context": "The book's first sentence reads: 'Amongst the novel objects that attracted my attention during my stay in the United States, nothing struck me more forcibly than the general equality of conditions.' The open frontier was Frederick Jackson Turner's explanation of American democracy (1893), the many rival interests of a large republic James Madison's in Federalist No. 10 (1787), and the new race melted from all nations Crèvecoeur's in Letters from an American Farmer (1782)."
-    },
-    "why": "Did not say who he was or give any clue to the kind of fact: it now tells of a land where birth settled rank, and that he saw the same thing growing in Europe, which rules out the frontier, the size and the melting of nations; the context answers \"but what of the slaves?\"."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say who he was and why it struck him: a young French noble, from a land where birth had long fixed a man's rank, touring the United States in 1831. Say in a few words what he meant: no nobles, and any man free to rise or fall. Then free land or size no longer fits as well."
+  "check": {
+   "of": "bae78a1701e5",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Democracy_in_America/Introduction",
+    "https://en.wikipedia.org/wiki/Alexis_de_Tocqueville"
+   ]
   }
  },
  "c5341b3ab7": {
@@ -141,6 +125,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "John Stuart Mill also warned of the majority 'enslaving the soul itself'. Say that this writer had travelled through America to see democracy at work, about when, and that he meant the shunning of anyone who disagreed."
+  },
+  "check": {
+   "of": "5159c787e9d1",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch15.htm"
+   ]
   }
  },
  "cda3b78c4a": {
@@ -177,6 +170,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Today the word means standing on one's own feet or thinking for oneself, and both that choice and the love of self fit the stem. Say who he was (a Frenchman writing of America in 1840), that he feared this thing, and that he set it apart from plain selfishness, which is as old as the world."
+  },
+  "check": {
+   "of": "c193c61bc621",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_2/Chapter_2"
+   ]
   }
  },
  "889a691349": {
@@ -213,6 +215,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who he was, a young French nobleman who toured the United States in 1831, and what surprised him: at home the government would have headed such a project, and in England a great lord. Churches fit the stem as it stands."
+  },
+  "check": {
+   "of": "a13c5c2ce1c6",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_2/Chapter_5"
+   ]
   }
  },
  "66abb0b07f": {
@@ -249,6 +260,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing is told of Tocqueville. Say that he was a young Frenchman who travelled through the United States in 1831-32 to see how a people governs itself, and was struck by how the townsfolk of New England ran their own affairs."
+  },
+  "check": {
+   "of": "3fcfaf55413f",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Democracy_in_America/Chapter_05",
+    "https://press-pubs.uchicago.edu/founders/documents/v1ch18s35.html"
+   ]
   }
  },
  "8f2f6576d3": {
@@ -285,6 +306,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Tocqueville was a Frenchman who had toured America in the 1830s, and that the power he feared was unlike the cruel tyrants of old: it was mild, and saw to everybody's comforts and safety. Without that, fear of punishment or hard work and poverty is what any despot wants."
+  },
+  "check": {
+   "of": "930f0d9d9279",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_4/Chapter_6"
+   ]
   }
  },
  "27ecdec931": {
@@ -321,6 +351,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'The many sects, none able to rule the rest' is a well-known reason, and the stem itself speaks of 'every sect'. Say when he went (1831) and that in France the Church had been tied to the throne and was hated along with it, so that the contrast points to one answer."
+  },
+  "check": {
+   "of": "9bdcae31d902",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch17.htm",
+    "https://grokipedia.com/page/Bourbon_Restoration_in_France"
+   ]
   }
  },
  "1181a19824": {
@@ -357,6 +397,87 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing in the stem tells the four lines apart. Say what each man believed: Tocqueville cared how a free people can keep its liberty; the other, Joseph de Maistre, was an envoy who defended kings and wrote it of Russia. Or name the false line and ask why it does not sound like Tocqueville."
+  },
+  "check": {
+   "of": "4aa72b24485b",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/lettresetopuscul01maisuoft/lettresetopuscul01maisuoft_djvu.txt",
+    "https://en.wikisource.org/wiki/Democracy_in_America/Introduction",
+    "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch15.htm"
+   ]
+  }
+ },
+ "c0b7732eb6": {
+  "first": {
+   "question": "Alexis de Tocqueville opened Democracy in America by naming the thing that struck him more forcibly than anything else in the United States, 'the fundamental fact from which all others seem to be derived.' What was it?",
+   "answer": "The general equality of conditions among the people",
+   "choices": [
+    "The open frontier, with its free land in the West",
+    "The general equality of conditions among the people",
+    "The great size of the republic, with its many rival interests",
+    "The melting of all nations into a new race of men"
+   ],
+   "context": "The book's first sentence reads: 'Amongst the novel objects that attracted my attention during my stay in the United States, nothing struck me more forcibly than the general equality of conditions.' The open frontier was Frederick Jackson Turner's explanation of American democracy (1893), the many rival interests of a large republic James Madison's in Federalist No. 10 (1787), and the new race melted from all nations Crèvecoeur's in Letters from an American Farmer (1782)."
+  },
+  "first_hash": "ce0ec25d59",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ce0ec25d59",
+    "was": {
+     "question": "Alexis de Tocqueville opened Democracy in America by naming the thing that struck him more forcibly than anything else in the United States, 'the fundamental fact from which all others seem to be derived.' What was it?",
+     "answer": "The general equality of conditions among the people",
+     "choices": [
+      "The open frontier, with its free land in the West",
+      "The general equality of conditions among the people",
+      "The great size of the republic, with its many rival interests",
+      "The melting of all nations into a new race of men"
+     ],
+     "context": "The book's first sentence reads: 'Amongst the novel objects that attracted my attention during my stay in the United States, nothing struck me more forcibly than the general equality of conditions.' The open frontier was Frederick Jackson Turner's explanation of American democracy (1893), the many rival interests of a large republic James Madison's in Federalist No. 10 (1787), and the new race melted from all nations Crèvecoeur's in Letters from an American Farmer (1782)."
+    },
+    "why": "Did not say who he was or give any clue to the kind of fact: it now tells of a land where birth settled rank, and that he saw the same thing growing in Europe, which rules out the frontier, the size and the melting of nations; the context answers \"but what of the slaves?\"."
+   },
+   {
+    "round": "q29",
+    "from": "c0b7732eb6",
+    "was": {
+     "question": "Alexis de Tocqueville was a young nobleman from France, where birth had long settled who would command and who would obey. In 1831 he toured the United States, and one fact there struck him more than all the rest. He saw its mark on the laws, on what Americans believed and on how they lived from day to day. He saw the same thing growing year by year in Europe too, though it had not gone so far. In Democracy in America (1835) he called it \"the fundamental fact from which all others seem to be derived.\" What was it?",
+     "answer": "The general equality of conditions among the people",
+     "choices": [
+      "The open frontier, with its free land in the West",
+      "The general equality of conditions among the people",
+      "The great size of the republic, with its many rival interests",
+      "The melting of all nations into a new race of men"
+     ],
+     "context": "His book opens by saying that \"nothing struck me more forcibly than the general equality of conditions.\" He meant that rank was not fixed at birth, as it had been in France. Slavery stood against this, and he gave slavery a long chapter at the end of the volume, calling such matters \"American without being democratic.\" The other choices are other men's accounts of America: the open frontier is Frederick Jackson Turner's (1893), the many rival interests of a large republic James Madison's (1787), and the new race of men J. Hector St. John de Crèvecoeur's (1782)."
+    },
+    "why": "chapter covers three races"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who he was and why it struck him: a young French noble, from a land where birth had long fixed a man's rank, touring the United States in 1831. Say in a few words what he meant: no nobles, and any man free to rise or fall. Then free land or size no longer fits as well."
+  },
+  "check": {
+   "of": "5f4af8c72a48",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Democracy_in_America/Introduction",
+    "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch18.htm"
+   ],
+   "note": "The last chapter of the volume is on 'the three races' (Indians, black people, white people), and slavery is one part of it.",
+   "fix": [
+    [
+     "and he gave slavery a long chapter at the end of the volume, calling such matters",
+     "and he wrote of it at length in the last chapter of the volume, calling such matters",
+     "chapter covers three races"
+    ]
+   ]
   }
  }
 }

@@ -1,40 +1,4 @@
 {
- "1b6bdb6ed4": {
-  "first": {
-   "question": "'Under a government which imprisons any unjustly, the true place for a just man is also a prison.' A New England writer set down these words in the 1840s, as the quarrel over slavery grew hotter. Who was he?",
-   "answer": "Henry David Thoreau",
-   "choices": [
-    "Ralph Waldo Emerson",
-    "Henry David Thoreau",
-    "Bronson Alcott",
-    "William Lloyd Garrison"
-   ],
-   "context": "Henry David Thoreau wrote it in 'Resistance to Civil Government' (1849), the essay now called 'Civil Disobedience', after his own night in the Concord jail. Bronson Alcott had been arrested in 1843 for refusing the same tax, but the line is Thoreau's; William Lloyd Garrison fought slavery with his Boston newspaper, The Liberator."
-  },
-  "first_hash": "afac0bb884",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "afac0bb884",
-    "was": {
-     "question": "'Under a government which imprisons any unjustly, the true place for a just man is also a prison.' A New England writer set down these words in the 1840s, as the quarrel over slavery grew hotter. Who was he?",
-     "answer": "Henry David Thoreau",
-     "choices": [
-      "Ralph Waldo Emerson",
-      "Henry David Thoreau",
-      "Bronson Alcott",
-      "William Lloyd Garrison"
-     ],
-     "context": "Henry David Thoreau wrote it in 'Resistance to Civil Government' (1849), the essay now called 'Civil Disobedience', after his own night in the Concord jail. Bronson Alcott had been arrested in 1843 for refusing the same tax, but the line is Thoreau's; William Lloyd Garrison fought slavery with his Boston newspaper, The Liberator."
-    },
-    "why": "Nothing in the stem set Thoreau apart from the other three: it now tells of the cabin in the woods, the night in jail, the tax he would not pay and what he was protesting."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that the writer had spent a night in jail for refusing to pay a tax to a government that upheld slavery and was at war with Mexico. Garrison, the fiercest voice against slavery in New England, fits the stem as it is."
-  }
- },
  "8d10a229a1": {
   "first": {
    "question": "One writer argued that women needed a far wider range of work than they were allowed. If anyone asked what offices women might fill, she wrote, her answer was 'any'. 'I do not care what case you put; let them be sea-captains, if you will.' Who wrote it?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "No land, no date, nothing of the writer; Wollstonecraft and Murray also asked for wider work for women. Say that she was a New England journalist of the 1840s who led conversations for the women of Boston and edited a magazine with Emerson."
+  },
+  "check": {
+   "of": "89737e40c7cb",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/8642/8642-h/8642-h.htm",
+    "https://grokipedia.com/page/Margaret_Fuller"
+   ]
   }
  },
  "df9fcdfd9c": {
@@ -105,6 +79,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who Emerson was: a New England minister who had left his church and looked for God in nature rather than in old books. Say too that light passes straight through a transparent thing, so that nothing of itself is seen. Without that the first choice, the simple feeling of his own existence, fits as well."
+  },
+  "check": {
+   "of": "5b824fe47328",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Nature_(1836)/Chapter_1",
+    "https://sourcebooks.fordham.edu/source/petrarch-ventoux.asp"
+   ]
   }
  },
  "9154d6d553": {
@@ -141,6 +125,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Something about the man, since all four were New England writers of the time: a former minister, 34 years old, living in Concord, who had printed a small book called Nature the year before. Say also that 'courtly muses' are the poets and artists who served Europe's kings."
+  },
+  "check": {
+   "of": "269b889f1990",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://emersoncentral.com/texts/nature-addresses-lectures/addresses/the-american-scholar/",
+    "https://en.wikipedia.org/wiki/The_American_Scholar"
+   ]
   }
  },
  "e0629917bb": {
@@ -177,6 +171,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The scene is told, but Whitman's 'Do I contradict myself?' and the 'last refuge' line answer the second fear just as well, so only having met the line helps. Say something that only Emerson fits (an American essayist who had left his pulpit, mocking the fear as a small household goblin would tell too much), or give his line and ask what he was telling the reader to do."
+  },
+  "check": {
+   "of": "e0ef5309d8c5",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/2944/2944-h/2944-h.htm"
+   ]
   }
  },
  "056ac85dab": {
@@ -213,6 +216,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem explains the tax and that he would not pay it, so protest at the tax itself is the plainest reading. Say that he had no quarrel with the amount and gladly paid the highway tax, and that his country had just marched into Mexico and held millions as slaves; then ask why he refused, or what he thought that paying would make him part of."
+  },
+  "check": {
+   "of": "02a169c1cbfe",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/71/71-h/71-h.htm",
+    "https://en.wikipedia.org/wiki/1840_United_States_census"
+   ]
   }
  },
  "72b86f522a": {
@@ -249,42 +262,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that he lived there alone for about two years and then went back to town, and that he thought his neighbours wore out their lives working for things they did not need. As told, leaving town for good and hiding from the constable after refusing his tax both fit."
-  }
- },
- "6876ec669e": {
-  "first": {
-   "question": "Margaret Fuller's father gave her an education as hard as any boy's, with Latin by the age of six, yet the women of her day had almost no way into a college. In 1839 she began holding paid 'Conversations' for the women of Boston. What did she say the meetings were for?",
-   "answer": "To help women think clearly about what they were born to do",
-   "choices": [
-    "To train young women to teach in the new schools of the West",
-    "To win for women the right to vote in elections",
-    "To help women think clearly about what they were born to do",
-    "To rouse women to speak out and act against slavery"
-   ],
-   "context": "Fuller wrote that the meetings would 'systematize thought' for women, who had 'so few inducements to test and classify what they receive', and she hoped to see women earnestly asking 'What were we born to do? and how shall we do it?' Catharine Beecher worked to train women as teachers for the West, Angelina Grimké had urged women to speak and act against slavery and lectured across Massachusetts with her sister Sarah in 1837, and the Seneca Falls convention of 1848 demanded the vote."
   },
-  "first_hash": "21638f4160",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "21638f4160",
-    "was": {
-     "question": "Margaret Fuller's father gave her an education as hard as any boy's, with Latin by the age of six, yet the women of her day had almost no way into a college. In 1839 she began holding paid 'Conversations' for the women of Boston. What did she say the meetings were for?",
-     "answer": "To help women think clearly about what they were born to do",
-     "choices": [
-      "To train young women to teach in the new schools of the West",
-      "To win for women the right to vote in elections",
-      "To help women think clearly about what they were born to do",
-      "To rouse women to speak out and act against slavery"
-     ],
-     "context": "Fuller wrote that the meetings would 'systematize thought' for women, who had 'so few inducements to test and classify what they receive', and she hoped to see women earnestly asking 'What were we born to do? and how shall we do it?' Catharine Beecher worked to train women as teachers for the West, Angelina Grimké had urged women to speak and act against slavery and lectured across Massachusetts with her sister Sarah in 1837, and the Seneca Falls convention of 1848 demanded the vote."
-    },
-    "why": "Never said what went on at the meetings: it now tells how Fuller ran them, that she was not teaching and that she kept off the quarrels of the day, so that the vote, slavery and lessons all clash; training teachers for the West, which nothing could rule out, gave way to teaching Latin and Greek."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Training teachers and fighting slavery fit Boston in 1839 as well as the key does. Tell what went on: Fuller named a subject such as Greek myths or art, and each woman had to speak and defend her own view, because girls, Fuller said, were taught things but never asked to use them."
+  "check": {
+   "of": "26400d09b147",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/205/205-h/205-h.htm"
+   ]
   }
  },
  "13dbf7d732": {
@@ -321,6 +307,161 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The key is a scrap of printing history that no class teaches, and Walden, The Dial and the talk are all open by the stem. Tell the scrap, say why he was in jail (he would not pay a tax to a government that kept slavery and made war on Mexico), and ask what he said an honest person should do about an unjust law."
+  },
+  "check": {
+   "of": "955af0ec0865",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/71/71-h/71-h.htm",
+    "https://en.wikipedia.org/wiki/Civil_Disobedience_(Thoreau)"
+   ]
+  }
+ },
+ "3a7e3e7b92": {
+  "first": {
+   "question": "'Under a government which imprisons any unjustly, the true place for a just man is also a prison.' A New England writer set down these words in the 1840s, as the quarrel over slavery grew hotter. Who was he?",
+   "answer": "Henry David Thoreau",
+   "choices": [
+    "Ralph Waldo Emerson",
+    "Henry David Thoreau",
+    "Bronson Alcott",
+    "William Lloyd Garrison"
+   ],
+   "context": "Henry David Thoreau wrote it in 'Resistance to Civil Government' (1849), the essay now called 'Civil Disobedience', after his own night in the Concord jail. Bronson Alcott had been arrested in 1843 for refusing the same tax, but the line is Thoreau's; William Lloyd Garrison fought slavery with his Boston newspaper, The Liberator."
+  },
+  "first_hash": "afac0bb884",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "afac0bb884",
+    "was": {
+     "question": "'Under a government which imprisons any unjustly, the true place for a just man is also a prison.' A New England writer set down these words in the 1840s, as the quarrel over slavery grew hotter. Who was he?",
+     "answer": "Henry David Thoreau",
+     "choices": [
+      "Ralph Waldo Emerson",
+      "Henry David Thoreau",
+      "Bronson Alcott",
+      "William Lloyd Garrison"
+     ],
+     "context": "Henry David Thoreau wrote it in 'Resistance to Civil Government' (1849), the essay now called 'Civil Disobedience', after his own night in the Concord jail. Bronson Alcott had been arrested in 1843 for refusing the same tax, but the line is Thoreau's; William Lloyd Garrison fought slavery with his Boston newspaper, The Liberator."
+    },
+    "why": "Nothing in the stem set Thoreau apart from the other three: it now tells of the cabin in the woods, the night in jail, the tax he would not pay and what he was protesting."
+   },
+   {
+    "round": "q29",
+    "from": "1b6bdb6ed4",
+    "was": {
+     "question": "A young New England writer was living alone in a cabin in the woods when the constable of his town put him in jail for a night. He had refused to pay a tax, in protest at slavery and at the war his country was making on Mexico. Three years later, in 1849, he printed an essay to explain himself. One line of it reads: \"Under a government which imprisons any unjustly, the true place for a just man is also a prison.\" Who was he?",
+     "answer": "Henry David Thoreau",
+     "choices": [
+      "Ralph Waldo Emerson",
+      "Henry David Thoreau",
+      "Bronson Alcott",
+      "William Lloyd Garrison"
+     ],
+     "context": "Henry David Thoreau wrote it in \"Resistance to Civil Government,\" the essay now called \"Civil Disobedience.\" He was twenty-nine, and living beside Walden Pond, when he was jailed in July 1846. In a state that upheld slavery, he wrote, prison was the only house in which a free man could \"abide with honor.\" Bronson Alcott, a Concord schoolmaster, had refused the same tax in 1843, before the war. William Lloyd Garrison, who printed a newspaper against slavery, once spent a night in a Boston jail, but only to keep him safe from a mob. Ralph Waldo Emerson owned the land that the cabin stood on."
+    },
+    "why": "American wording, as in sibling 13dbf7d732"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the writer had spent a night in jail for refusing to pay a tax to a government that upheld slavery and was at war with Mexico. Garrison, the fiercest voice against slavery in New England, fits the stem as it is."
+  },
+  "check": {
+   "of": "38e15eed17e0",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/71/71-h/71-h.htm",
+    "https://grokipedia.com/page/Henry_David_Thoreau"
+   ],
+   "fix": [
+    [
+     "in protest at slavery and at the war his country was making on Mexico",
+     "in protest against slavery and the war his country was making on Mexico",
+     "American wording, as in sibling 13dbf7d732"
+    ]
+   ]
+  }
+ },
+ "4c5e46fdad": {
+  "first": {
+   "question": "Margaret Fuller's father gave her an education as hard as any boy's, with Latin by the age of six, yet the women of her day had almost no way into a college. In 1839 she began holding paid 'Conversations' for the women of Boston. What did she say the meetings were for?",
+   "answer": "To help women think clearly about what they were born to do",
+   "choices": [
+    "To train young women to teach in the new schools of the West",
+    "To win for women the right to vote in elections",
+    "To help women think clearly about what they were born to do",
+    "To rouse women to speak out and act against slavery"
+   ],
+   "context": "Fuller wrote that the meetings would 'systematize thought' for women, who had 'so few inducements to test and classify what they receive', and she hoped to see women earnestly asking 'What were we born to do? and how shall we do it?' Catharine Beecher worked to train women as teachers for the West, Angelina Grimké had urged women to speak and act against slavery and lectured across Massachusetts with her sister Sarah in 1837, and the Seneca Falls convention of 1848 demanded the vote."
+  },
+  "first_hash": "21638f4160",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "21638f4160",
+    "was": {
+     "question": "Margaret Fuller's father gave her an education as hard as any boy's, with Latin by the age of six, yet the women of her day had almost no way into a college. In 1839 she began holding paid 'Conversations' for the women of Boston. What did she say the meetings were for?",
+     "answer": "To help women think clearly about what they were born to do",
+     "choices": [
+      "To train young women to teach in the new schools of the West",
+      "To win for women the right to vote in elections",
+      "To help women think clearly about what they were born to do",
+      "To rouse women to speak out and act against slavery"
+     ],
+     "context": "Fuller wrote that the meetings would 'systematize thought' for women, who had 'so few inducements to test and classify what they receive', and she hoped to see women earnestly asking 'What were we born to do? and how shall we do it?' Catharine Beecher worked to train women as teachers for the West, Angelina Grimké had urged women to speak and act against slavery and lectured across Massachusetts with her sister Sarah in 1837, and the Seneca Falls convention of 1848 demanded the vote."
+    },
+    "why": "Never said what went on at the meetings: it now tells how Fuller ran them, that she was not teaching and that she kept off the quarrels of the day, so that the vote, slavery and lessons all clash; training teachers for the West, which nothing could rule out, gave way to teaching Latin and Greek."
+   },
+   {
+    "round": "q29",
+    "from": "6876ec669e",
+    "was": {
+     "question": "Margaret Fuller's father had her studying Latin by the age of six, but the colleges were closed to women. In 1839 she began to hold paid \"Conversations\" for the women of Boston. She was \"not here to teach,\" she told the first meeting. The talk that winter was of the Greek gods, a subject that she chose in part because it was far from the quarrels of the day. At a later meeting she asked, \"What is life?\" A woman wanted time to write out an answer. \"That is of no use,\" said Fuller, and she had them answer aloud, then and there, one after another. What did she say the Conversations were for?",
+     "answer": "To help women think clearly about what they were born to do",
+     "choices": [
+      "To teach women the Latin and Greek that colleges kept from them",
+      "To plan how women might win the right to vote in elections",
+      "To help women think clearly about what they were born to do",
+      "To rouse the women of Boston to act against slavery"
+     ],
+     "context": "The meetings would \"systematize thought\" for women, Fuller wrote, and she hoped that they would ask in earnest, \"What were we born to do? and how shall we do it?\" Men are called on early to use what they learn, she told them, but women learn and are hardly ever asked to use it. To the woman who wanted to write her answer she said, \"When we go away to think of anything, we never do think.\" Angelina Grimké did rouse the women of Massachusetts against slavery in those years, and the Seneca Falls convention called for the vote in 1848."
+    },
+    "why": "Oberlin took women from 1833; her tour came before 1839"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Training teachers and fighting slavery fit Boston in 1839 as well as the key does. Tell what went on: Fuller named a subject such as Greek myths or art, and each woman had to speak and defend her own view, because girls, Fuller said, were taught things but never asked to use them."
+  },
+  "check": {
+   "of": "45d9c0e7d71f",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Memoirs_of_Margaret_Fuller_Ossoli/5_Boston",
+    "https://grokipedia.com/page/Grimk%C3%A9_sisters",
+    "https://en.wikipedia.org/wiki/Oberlin_College"
+   ],
+   "note": "Two small dates. Oberlin in Ohio took women from 1833 and into its degree course from 1837, so by 1839 'the colleges were closed to women' is true only of Fuller's youth. Angelina Grimke's lectures were in 1837 and 1838 and ended when she married in May 1838, before the Conversations began.",
+   "fix": [
+    [
+     "but the colleges were closed to women",
+     "but in her youth the colleges were closed to women",
+     "Oberlin took women from 1833"
+    ],
+    [
+     "Angelina Grimké did rouse the women of Massachusetts against slavery in those years",
+     "Angelina Grimké had roused the women of Massachusetts against slavery in 1837",
+     "her tour came before 1839"
+    ]
+   ]
   }
  }
 }

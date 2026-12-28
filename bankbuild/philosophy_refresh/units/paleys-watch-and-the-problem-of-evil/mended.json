@@ -1,40 +1,4 @@
 {
- "38c31c4ed7": {
-  "first": {
-   "question": "'In crossing a heath, suppose I pitched my foot against a stone, and were asked how the stone came to be there; I might possibly answer, that, for any thing I knew to the contrary, it had lain there for ever.' One writer opened a book with these words, then supposed that he had found a watch upon the ground instead. Who wrote it?",
-   "answer": "William Paley",
-   "choices": [
-    "William Paley",
-    "Isaac Newton",
-    "Thomas Paine",
-    "David Hume"
-   ],
-   "context": "William Paley, an English clergyman, opened Natural Theology (1802) with it: a stone might have lain there forever, but a watch's parts are 'framed and put together for a purpose', so, he argued, the watch must have had a maker, and living things show the same marks of design. Newton had argued for an intelligent maker of the solar system in the General Scholium, added in 1713 to his Principia (1687), and Paine called creation 'the Bible of the deist'."
-  },
-  "first_hash": "75f7f8584d",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "75f7f8584d",
-    "was": {
-     "question": "'In crossing a heath, suppose I pitched my foot against a stone, and were asked how the stone came to be there; I might possibly answer, that, for any thing I knew to the contrary, it had lain there for ever.' One writer opened a book with these words, then supposed that he had found a watch upon the ground instead. Who wrote it?",
-     "answer": "William Paley",
-     "choices": [
-      "William Paley",
-      "Isaac Newton",
-      "Thomas Paine",
-      "David Hume"
-     ],
-     "context": "William Paley, an English clergyman, opened Natural Theology (1802) with it: a stone might have lain there forever, but a watch's parts are 'framed and put together for a purpose', so, he argued, the watch must have had a maker, and living things show the same marks of design. Newton had argued for an intelligent maker of the solar system in the General Scholium, added in 1713 to his Principia (1687), and Paine called creation 'the Bible of the deist'."
-    },
-    "why": "A man tripping on a heath, with no word of who, when or why: it now says that he was an English clergyman of 1802 and what he wanted the watch to show, which rules out Newton, Paine and Hume."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what the watch was for: he argued that as a watch must have had a maker, so must the living world; and say he was an English clergyman writing in 1802. Without that the scene is a man tripping on a heath, and Hume or Paine, who wrote on the same matter, are open."
-  }
- },
  "e388e7029c": {
   "first": {
    "question": "Philo, one of the three speakers in David Hume's Dialogues Concerning Natural Religion, argued about what the world is most like, and so what most likely caused it. What did he conclude?",
@@ -69,6 +33,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what had just been said: Cleanthes had argued that the world is like a great machine, so it had a maker with a mind like ours, and Philo, the doubter, was answering him with another likeness. As it stands the machine choice fits the stem word for word. 'What did he say instead?' would be fairer than 'conclude'."
+  },
+  "check": {
+   "of": "8c938257691b",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/4583/pg4583.txt"
+   ]
   }
  },
  "1b0df7a9b0": {
@@ -105,42 +78,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Paley was an English clergyman, that the book came out in 1802, before Darwin, and that 'natural theology' means looking for signs of God in nature. The answer gives half the argument; the other half is that a thing made for a purpose must have a maker."
-  }
- },
- "46ffa1bc20": {
-  "first": {
-   "question": "David Hume's reputation as a sceptic about religion stirred opposition when he sought a chair of philosophy at Edinburgh in 1745, and he did not get it. In the 1750s he began a book in which three speakers argue over what reason can tell of God, but on the advice of friends he held it back, and it was printed only after his death. What did the book argue that made it risky to publish?",
-   "answer": "It pressed hard against proving a wise and good God from the world's order",
-   "choices": [
-    "It declared outright that there is no God, only nature and its laws",
-    "It held that reason alone teaches all of religion, so Scripture adds nothing",
-    "It pressed hard against proving a wise and good God from the world's order",
-    "It argued that no report of a miracle is strong enough to prove one"
-   ],
-   "context": "In the Dialogues Concerning Natural Religion the sceptic Philo argues that the order of the world falls far short of proving an all-wise, all-good maker, though no speaker denies that some god exists; Hume kept revising the book for about 25 years and, as he was dying, arranged for it to be printed, which was done in 1779. Outright denial of God came in Baron d'Holbach's The System of Nature (1770), reason as enough without Scripture in Matthew Tindal's Christianity as Old as the Creation (1730), and the case against believing reports of miracles in Hume's own Enquiry (1748), which he did publish."
   },
-  "first_hash": "a22f5d0440",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a22f5d0440",
-    "was": {
-     "question": "David Hume's reputation as a sceptic about religion stirred opposition when he sought a chair of philosophy at Edinburgh in 1745, and he did not get it. In the 1750s he began a book in which three speakers argue over what reason can tell of God, but on the advice of friends he held it back, and it was printed only after his death. What did the book argue that made it risky to publish?",
-     "answer": "It pressed hard against proving a wise and good God from the world's order",
-     "choices": [
-      "It declared outright that there is no God, only nature and its laws",
-      "It held that reason alone teaches all of religion, so Scripture adds nothing",
-      "It pressed hard against proving a wise and good God from the world's order",
-      "It argued that no report of a miracle is strong enough to prove one"
-     ],
-     "context": "In the Dialogues Concerning Natural Religion the sceptic Philo argues that the order of the world falls far short of proving an all-wise, all-good maker, though no speaker denies that some god exists; Hume kept revising the book for about 25 years and, as he was dying, arranged for it to be printed, which was done in 1779. Outright denial of God came in Baron d'Holbach's The System of Nature (1770), reason as enough without Scripture in Matthew Tindal's Christianity as Old as the Creation (1730), and the case against believing reports of miracles in Hume's own Enquiry (1748), which he did publish."
-    },
-    "why": "Did not say what most people took for granted, so a flat denial of God looked the riskiest book: the stem now says that nature was held to show its Maker and that no speaker denies God, and Hume's own essay on the soul replaces the denial."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what most people around him took for granted: that the fine order of nature was the plainest proof of a wise and good maker. Without it, a flat denial of God looks like the riskiest book and so the best answer."
+  "check": {
+   "of": "9478d49d3893",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt",
+    "https://en.wikipedia.org/wiki/Natural_Theology_or_Evidences_of_the_Existence_and_Attributes_of_the_Deity"
+   ]
   }
  },
  "ce0f22bf6a": {
@@ -177,6 +124,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A date or a life for either man; the stem gives none and 'questions arguments of that kind' makes it sound as if Hume was answering Paley. Better: say that Hume's book came out in 1779 and Paley's in 1802, say in one line what the argument from design is, and ask what Hume had objected or how Paley met it."
+  },
+  "check": {
+   "of": "53b4ee3ae064",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt",
+    "https://www.gutenberg.org/cache/epub/4583/pg4583.txt"
+   ]
   }
  },
  "cf45e32105": {
@@ -213,42 +170,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Voltaire and Diderot also mocked the idea of a perfect maker in books with speakers. Say what the book is: three friends argue over whether the order of the world proves a wise and perfect maker, and one of them says that it could as well prove a clumsy one. Add that the author was a Scot who kept it back until after his death."
-  }
- },
- "bcf96a8967": {
-  "first": {
-   "question": "A god who could stop evil but will not is not good, and one who would but cannot is not mighty: David Hume's Philo calls this one of 'Epicurus's old questions', and it is often credited to Epicurus. On what does that link to Epicurus rest?",
-   "answer": "A Christian writer who set the argument down as Epicurus's, in order to answer it",
-   "choices": [
-    "A Christian writer who set the argument down as Epicurus's, in order to answer it",
-    "A letter of Epicurus's own, copied into Diogenes Laertius's Lives of the philosophers",
-    "A follower's summary of Epicurus's teaching, carved on a wall in Asia Minor",
-    "A Roman dialogue on the gods, in which an Epicurean speaker sets out his school's view"
-   ],
-   "context": "Lactantius, a Christian teacher of Latin rhetoric, gave the argument as Epicurus's about 313 in On the Anger of God, chapter 13, citing no source, and replied that God allows evils because knowing them teaches wisdom. No surviving writing of Epicurus contains it, and in Cicero's On the Nature of the Gods the Epicurean Velleius sets out his school's gods without it; some scholars think it came from a sceptic such as Carneades, and the oldest version that survives is in the sceptic Sextus Empiricus, about AD 200."
   },
-  "first_hash": "aad537ecb7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "aad537ecb7",
-    "was": {
-     "question": "A god who could stop evil but will not is not good, and one who would but cannot is not mighty: David Hume's Philo calls this one of 'Epicurus's old questions', and it is often credited to Epicurus. On what does that link to Epicurus rest?",
-     "answer": "A Christian writer who set the argument down as Epicurus's, in order to answer it",
-     "choices": [
-      "A Christian writer who set the argument down as Epicurus's, in order to answer it",
-      "A letter of Epicurus's own, copied into Diogenes Laertius's Lives of the philosophers",
-      "A follower's summary of Epicurus's teaching, carved on a wall in Asia Minor",
-      "A Roman dialogue on the gods, in which an Epicurean speaker sets out his school's view"
-     ],
-     "context": "Lactantius, a Christian teacher of Latin rhetoric, gave the argument as Epicurus's about 313 in On the Anger of God, chapter 13, citing no source, and replied that God allows evils because knowing them teaches wisdom. No surviving writing of Epicurus contains it, and in Cicero's On the Nature of the Gods the Epicurean Velleius sets out his school's gods without it; some scholars think it came from a sceptic such as Carneades, and the oldest version that survives is in the sceptic Sextus Empiricus, about AD 200."
-    },
-    "why": "Which source it was is a scholar's detail that nothing pointed to, and Epicurus was not placed: the stem now tells who he was, what of his survives and who first gave him the puzzle, and asks why scholars doubt it (new key)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four sources fit; which one it was is a scholar's detail that nothing points to. Say that Epicurus was a Greek of about 300 BC, that none of his writings that survive holds the argument, and that it is first tied to his name some 600 years later; then ask who reported it and why, or better, ask what the argument tries to show."
+  "check": {
+   "of": "963fc0a70b10",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
+    "https://grokipedia.com/page/Dialogues_Concerning_Natural_Religion"
+   ]
   }
  },
  "56c1a184df": {
@@ -285,6 +216,232 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Four bare names. Say who Paley was: an English clergyman of about 1800 who argued that living bodies are made for a purpose, as a watch is, and who had to answer the question why such bodies suffer pain. Then the line about teeth makes sense."
+  },
+  "check": {
+   "of": "85b1ec75c9e3",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt",
+    "https://www.newadvent.org/fathers/0703.htm"
+   ]
+  }
+ },
+ "c8fc2987f5": {
+  "first": {
+   "question": "'In crossing a heath, suppose I pitched my foot against a stone, and were asked how the stone came to be there; I might possibly answer, that, for any thing I knew to the contrary, it had lain there for ever.' One writer opened a book with these words, then supposed that he had found a watch upon the ground instead. Who wrote it?",
+   "answer": "William Paley",
+   "choices": [
+    "William Paley",
+    "Isaac Newton",
+    "Thomas Paine",
+    "David Hume"
+   ],
+   "context": "William Paley, an English clergyman, opened Natural Theology (1802) with it: a stone might have lain there forever, but a watch's parts are 'framed and put together for a purpose', so, he argued, the watch must have had a maker, and living things show the same marks of design. Newton had argued for an intelligent maker of the solar system in the General Scholium, added in 1713 to his Principia (1687), and Paine called creation 'the Bible of the deist'."
+  },
+  "first_hash": "75f7f8584d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "75f7f8584d",
+    "was": {
+     "question": "'In crossing a heath, suppose I pitched my foot against a stone, and were asked how the stone came to be there; I might possibly answer, that, for any thing I knew to the contrary, it had lain there for ever.' One writer opened a book with these words, then supposed that he had found a watch upon the ground instead. Who wrote it?",
+     "answer": "William Paley",
+     "choices": [
+      "William Paley",
+      "Isaac Newton",
+      "Thomas Paine",
+      "David Hume"
+     ],
+     "context": "William Paley, an English clergyman, opened Natural Theology (1802) with it: a stone might have lain there forever, but a watch's parts are 'framed and put together for a purpose', so, he argued, the watch must have had a maker, and living things show the same marks of design. Newton had argued for an intelligent maker of the solar system in the General Scholium, added in 1713 to his Principia (1687), and Paine called creation 'the Bible of the deist'."
+    },
+    "why": "A man tripping on a heath, with no word of who, when or why: it now says that he was an English clergyman of 1802 and what he wanted the watch to show, which rules out Newton, Paine and Hume."
+   },
+   {
+    "round": "q29",
+    "from": "38c31c4ed7",
+    "was": {
+     "question": "An English clergyman opened a book in 1802 by crossing a heath, which is open, wild land. If his foot struck a stone there, he wrote, and someone asked how it came to be there, he might answer that, \"for any thing I knew to the contrary, it had lain there for ever.\" But if he found a watch upon the ground, that answer would not do, for the parts of a watch are fitted together for a purpose. He wanted to show that nature, too, is the work of a maker. Who was he?",
+     "answer": "William Paley",
+     "choices": [
+      "William Paley",
+      "Isaac Newton",
+      "Thomas Paine",
+      "David Hume"
+     ],
+     "context": "William Paley opened Natural Theology with it. The parts of a watch are \"framed and put together for a purpose,\" he wrote, so it must have had a maker, and he found the same marks of design in living things. Isaac Newton, who died in 1727, had argued for a maker from the order of the sun and planets. Thomas Paine, who wrote, \"I believe in one God, and no more,\" called creation \"the Bible of the deist.\" David Hume, who died in 1776, had doubted that arguments of this kind prove what they claim."
+    },
+    "why": "he only supposes the walk"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the watch was for: he argued that as a watch must have had a maker, so must the living world; and say he was an English clergyman writing in 1802. Without that the scene is a man tripping on a heath, and Hume or Paine, who wrote on the same matter, are open."
+  },
+  "check": {
+   "of": "d99411ceb8f3",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt",
+    "https://grokipedia.com/page/The_Age_of_Reason"
+   ],
+   "note": "'Opened a book in 1802 by crossing a heath' reads as if he took the walk; Paley only supposes it ('In crossing a heath, suppose I pitched my foot against a stone').",
+   "fix": [
+    [
+     "opened a book in 1802 by crossing a heath",
+     "began a book of 1802 by supposing that he was crossing a heath",
+     "he only supposes the walk"
+    ]
+   ]
+  }
+ },
+ "46ffa1bc20": {
+  "first": {
+   "question": "David Hume's reputation as a sceptic about religion stirred opposition when he sought a chair of philosophy at Edinburgh in 1745, and he did not get it. In the 1750s he began a book in which three speakers argue over what reason can tell of God, but on the advice of friends he held it back, and it was printed only after his death. What did the book argue that made it risky to publish?",
+   "answer": "It pressed hard against proving a wise and good God from the world's order",
+   "choices": [
+    "It declared outright that there is no God, only nature and its laws",
+    "It held that reason alone teaches all of religion, so Scripture adds nothing",
+    "It pressed hard against proving a wise and good God from the world's order",
+    "It argued that no report of a miracle is strong enough to prove one"
+   ],
+   "context": "In the Dialogues Concerning Natural Religion the sceptic Philo argues that the order of the world falls far short of proving an all-wise, all-good maker, though no speaker denies that some god exists; Hume kept revising the book for about 25 years and, as he was dying, arranged for it to be printed, which was done in 1779. Outright denial of God came in Baron d'Holbach's The System of Nature (1770), reason as enough without Scripture in Matthew Tindal's Christianity as Old as the Creation (1730), and the case against believing reports of miracles in Hume's own Enquiry (1748), which he did publish."
+  },
+  "first_hash": "a22f5d0440",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a22f5d0440",
+    "was": {
+     "question": "David Hume's reputation as a sceptic about religion stirred opposition when he sought a chair of philosophy at Edinburgh in 1745, and he did not get it. In the 1750s he began a book in which three speakers argue over what reason can tell of God, but on the advice of friends he held it back, and it was printed only after his death. What did the book argue that made it risky to publish?",
+     "answer": "It pressed hard against proving a wise and good God from the world's order",
+     "choices": [
+      "It declared outright that there is no God, only nature and its laws",
+      "It held that reason alone teaches all of religion, so Scripture adds nothing",
+      "It pressed hard against proving a wise and good God from the world's order",
+      "It argued that no report of a miracle is strong enough to prove one"
+     ],
+     "context": "In the Dialogues Concerning Natural Religion the sceptic Philo argues that the order of the world falls far short of proving an all-wise, all-good maker, though no speaker denies that some god exists; Hume kept revising the book for about 25 years and, as he was dying, arranged for it to be printed, which was done in 1779. Outright denial of God came in Baron d'Holbach's The System of Nature (1770), reason as enough without Scripture in Matthew Tindal's Christianity as Old as the Creation (1730), and the case against believing reports of miracles in Hume's own Enquiry (1748), which he did publish."
+    },
+    "why": "Did not say what most people took for granted, so a flat denial of God looked the riskiest book: the stem now says that nature was held to show its Maker and that no speaker denies God, and Hume's own essay on the soul replaces the denial."
+   },
+   {
+    "round": "q29",
+    "from": "46ffa1bc20",
+    "was": {
+     "question": "David Hume, a Scottish philosopher, was known for his doubts about religion, and in 1745 they helped to cost him a post at the University of Edinburgh. A few years later he began a book in which three speakers argue over what reason can tell of God. None of them says that there is no God. But preachers and scientists alike were then fond of saying that the stars, and the bodies of animals, plainly showed the hand of a perfect Maker. Friends advised Hume to hold the book back, and it was printed only after his death. What did Philo, the doubter among the three, argue in it?",
+     "answer": "That nature's order cannot prove a wise and good God",
+     "choices": [
+      "That the soul most likely dies along with the body",
+      "That nature's order cannot prove a wise and good God",
+      "That no report of a miracle is strong enough to prove one",
+      "That reason alone teaches all of religion, so Scripture adds nothing"
+     ],
+     "context": "In the Dialogues Concerning Natural Religion, Philo grants that nature is full of order, but he says that this falls far short of proving an all-wise, all-good maker. Hume went on revising the book for about 25 years, and as he was dying he arranged for it to be printed. It came out in 1779. He had argued against reports of miracles in a book of 1748, which he did publish. He also held back an essay which said that all signs in nature point to the soul's dying with the body, and it was printed in 1777. That reason alone teaches all of religion was the claim of Matthew Tindal, an English writer, in 1730."
+    },
+    "why": "'God' stood only in key; match the changed choice"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what most people around him took for granted: that the fine order of nature was the plainest proof of a wise and good maker. Without it, a flat denial of God looks like the riskiest book and so the best answer."
+  },
+  "check": {
+   "of": "e23ce342a3cd",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/hume-religion/",
+    "https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
+    "https://grokipedia.com/page/Matthew_Tindal"
+   ],
+   "note": "A small tell: the stem says 'God' twice, and since the denial of God left the choices the key is the only one with the word. Put it into Tindal's choice too; his claim was that the religion of nature already holds every duty to God.",
+   "fix": [
+    [
+     "That reason alone teaches all of religion, so Scripture adds nothing",
+     "That reason alone teaches all that God asks, so Scripture adds nothing",
+     "'God' stood only in key"
+    ],
+    [
+     "That reason alone teaches all of religion was the claim",
+     "That reason alone teaches all that God asks was the claim",
+     "match the changed choice"
+    ]
+   ]
+  }
+ },
+ "bcf96a8967": {
+  "first": {
+   "question": "A god who could stop evil but will not is not good, and one who would but cannot is not mighty: David Hume's Philo calls this one of 'Epicurus's old questions', and it is often credited to Epicurus. On what does that link to Epicurus rest?",
+   "answer": "A Christian writer who set the argument down as Epicurus's, in order to answer it",
+   "choices": [
+    "A Christian writer who set the argument down as Epicurus's, in order to answer it",
+    "A letter of Epicurus's own, copied into Diogenes Laertius's Lives of the philosophers",
+    "A follower's summary of Epicurus's teaching, carved on a wall in Asia Minor",
+    "A Roman dialogue on the gods, in which an Epicurean speaker sets out his school's view"
+   ],
+   "context": "Lactantius, a Christian teacher of Latin rhetoric, gave the argument as Epicurus's about 313 in On the Anger of God, chapter 13, citing no source, and replied that God allows evils because knowing them teaches wisdom. No surviving writing of Epicurus contains it, and in Cicero's On the Nature of the Gods the Epicurean Velleius sets out his school's gods without it; some scholars think it came from a sceptic such as Carneades, and the oldest version that survives is in the sceptic Sextus Empiricus, about AD 200."
+  },
+  "first_hash": "aad537ecb7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "aad537ecb7",
+    "was": {
+     "question": "A god who could stop evil but will not is not good, and one who would but cannot is not mighty: David Hume's Philo calls this one of 'Epicurus's old questions', and it is often credited to Epicurus. On what does that link to Epicurus rest?",
+     "answer": "A Christian writer who set the argument down as Epicurus's, in order to answer it",
+     "choices": [
+      "A Christian writer who set the argument down as Epicurus's, in order to answer it",
+      "A letter of Epicurus's own, copied into Diogenes Laertius's Lives of the philosophers",
+      "A follower's summary of Epicurus's teaching, carved on a wall in Asia Minor",
+      "A Roman dialogue on the gods, in which an Epicurean speaker sets out his school's view"
+     ],
+     "context": "Lactantius, a Christian teacher of Latin rhetoric, gave the argument as Epicurus's about 313 in On the Anger of God, chapter 13, citing no source, and replied that God allows evils because knowing them teaches wisdom. No surviving writing of Epicurus contains it, and in Cicero's On the Nature of the Gods the Epicurean Velleius sets out his school's gods without it; some scholars think it came from a sceptic such as Carneades, and the oldest version that survives is in the sceptic Sextus Empiricus, about AD 200."
+    },
+    "why": "Which source it was is a scholar's detail that nothing pointed to, and Epicurus was not placed: the stem now tells who he was, what of his survives and who first gave him the puzzle, and asks why scholars doubt it (new key)."
+   },
+   {
+    "round": "q29",
+    "from": "bcf96a8967",
+    "was": {
+     "question": "A god who can stop evil and does not is not good. A god who wants to and cannot is not almighty. A god who was both, it seems, would leave no evil in the world. This old puzzle is named for Epicurus, a Greek who taught in a garden at Athens about 300 BC. Three of his letters and many of his sayings survive. The gods in them are happy, and leave the world and its people alone. Some six hundred years after him Lactantius, a Christian writer, set the puzzle down under his name, in order to answer it. Why do some scholars doubt that Epicurus ever made it?",
+     "answer": "It is in none of his writings that survive, and Lactantius names no source",
+     "choices": [
+      "It is in none of his writings that survive, and Lactantius names no source",
+      "Epicurus said that there are no gods, and so he had no use for such a puzzle",
+      "Epicurus wrote nothing down, and so all that is said of him is in doubt",
+      "Epicurus held that the gods care for people and put an end to evils"
+     ],
+     "context": "Lactantius gave the puzzle as Epicurus's about AD 313, in On the Anger of God. God could take evils away, he answered, but he leaves them because people learn wisdom from knowing evil as well as good. He did not say where he had found the puzzle. An older version, from about AD 200, is in Sextus Empiricus, a Greek skeptic, and some scholars think that a skeptic made it first. In 1779 David Hume had a speaker call it one of \"Epicurus's old questions,\" and the name has stuck."
+    },
+    "why": "'Lactantius' stood only in key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four sources fit; which one it was is a scholar's detail that nothing points to. Say that Epicurus was a Greek of about 300 BC, that none of his writings that survive holds the argument, and that it is first tied to his name some 600 years later; then ask who reported it and why, or better, ask what the argument tries to show."
+  },
+  "check": {
+   "of": "af1a66e6e98a",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Epicurean_paradox",
+    "https://www.newadvent.org/fathers/0703.htm"
+   ],
+   "note": "A small tell: Lactantius is the striking name in the stem, and only the key repeats it. Name him in one wrong choice too; the stem (three letters and many sayings survive) still makes it false.",
+   "fix": [
+    [
+     "Epicurus wrote nothing down, and so all that is said of him is in doubt",
+     "Epicurus wrote nothing down, and so Lactantius could only guess at his views",
+     "'Lactantius' stood only in key"
+    ]
+   ]
   }
  }
 }
