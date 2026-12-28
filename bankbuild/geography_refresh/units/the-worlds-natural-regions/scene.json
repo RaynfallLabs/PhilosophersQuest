@@ -117,5 +117,59 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b12"
+ },
+ "099158527e": {
+  "retell": "The Serengeti is a warm plain with scattered thorn trees and grass that greens in the rains and dries from June to October; what natural region is it?",
+  "guessed": [],
+  "could_be": [
+   "savanna"
+  ],
+  "fits": {
+   "the prairie": "no, because prairies have cold winters and few trees",
+   "the desert": "no, because it has rainy months and grass",
+   "the steppe": "no, because it has cold winters and no thorn trees",
+   "the savanna": "could be: warm grassland with scattered trees and a dry season"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
+ },
+ "2b79d56c6c": {
+  "retell": "Siberia has long, bitter winters and short, mild summers; which natural region covers most of it?",
+  "guessed": [
+   "Whether trees grow there: the stem says nothing of plants"
+  ],
+  "could_be": [
+   "taiga",
+   "tundra"
+  ],
+  "fits": {
+   "the taiga": "could be, but the stem never says that trees grow there",
+   "the steppe": "no, because it is grassland along the southern edge",
+   "the tundra": "could be: bitter winters and short summers are just what a student is taught of tundra",
+   "the ice cap": "no, because the summers are mild"
+  },
+  "left_asking": "none",
+  "verdict": "gap",
+  "needs": "Say what grows there: trees such as larch, spruce and pine that can stand such cold, mile after mile. Long, bitter winters and short summers are just how tundra is taught too, so two of the four fit.",
+  "batch": "s2_b14"
+ },
+ "80cd841da6": {
+  "retell": "The South Pole never gets above freezing; which natural region covers nearly all of Antarctica?",
+  "guessed": [],
+  "could_be": [
+   "ice cap"
+  ],
+  "fits": {
+   "the tundra": "no, because tundra thaws in summer",
+   "the ice cap": "could be: never above freezing",
+   "the taiga": "no, because no trees grow there",
+   "the steppe": "no, because no grass grows there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  }
 }

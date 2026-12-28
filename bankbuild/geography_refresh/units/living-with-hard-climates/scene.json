@@ -175,5 +175,29 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b11"
+ },
+ "7b92848521": {
+  "retell": "A British station of eight modules on legs stands on a floating Antarctic ice shelf; cracks were spreading, so in 2017 the whole station was moved 23 km inland. How was it moved?",
+  "guessed": [
+   "That the modules come apart from each other",
+   "What the legs stand on",
+   "That heavy vehicles can drive on the ice shelf"
+  ],
+  "could_be": [
+   "towed on skis by tractors",
+   "lifted by helicopter",
+   "taken apart and carried by sledge",
+   "walked on their legs"
+  ],
+  "fits": {
+   "Towed on their own skis": "could be, but the stem speaks only of legs and never of what is under them",
+   "Lifted by helicopter": "could be, unless the stem says how heavy a module is",
+   "Driven on their own tracks": "could be, unless the stem says the modules have no engines",
+   "Rolled on giant wheels": "could be, unless the stem says wheels would sink in the soft snow"
+  },
+  "left_asking": "What skis? The stem spoke only of legs. And what towed them?",
+  "verdict": "gap",
+  "needs": "Say what stands under the legs and what rules the others out, such as: the modules come apart, have no engines, are far too heavy to lift by air, and each leg ends in a broad foot made to slide over snow. Nothing told now parts skis from tracks, wheels or helicopters.",
+  "batch": "s2_b13"
  }
 }

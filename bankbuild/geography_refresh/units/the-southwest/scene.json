@@ -86,5 +86,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b12"
+ },
+ "f2290bf132": {
+  "retell": "New Mexico's capital is the oldest and highest state capital; name it.",
+  "guessed": [],
+  "could_be": [
+   "Santa Fe"
+  ],
+  "fits": {
+   "Las Cruces": "no, because it is not the capital",
+   "Santa Fe": "could be: the capital",
+   "Albuquerque": "no, because it is the largest city, not the capital",
+   "Taos": "no, because it is a small town"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "6af31baf17": {
+  "retell": "NASA's Mission Control is in the biggest city in Texas; name it.",
+  "guessed": [],
+  "could_be": [
+   "Houston"
+  ],
+  "fits": {
+   "Dallas": "no, because it is smaller",
+   "Houston": "could be: 'Houston' is what astronauts call Mission Control",
+   "San Antonio": "no, because it is smaller",
+   "Austin": "no, because it is smaller"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
  }
 }

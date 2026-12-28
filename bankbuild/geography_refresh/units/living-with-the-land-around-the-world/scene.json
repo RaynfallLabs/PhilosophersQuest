@@ -92,5 +92,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b09"
+ },
+ "de5fb8204b": {
+  "retell": "A great northern island, mostly under ice, has all its towns on the coast and Nuuk for its capital; name it.",
+  "guessed": [],
+  "could_be": [
+   "Greenland"
+  ],
+  "fits": {
+   "Baffin Island": "no, because Nuuk is not there",
+   "Spitsbergen": "no, because Nuuk is not there and it is small",
+   "Greenland": "could be: Nuuk and the ice sheet",
+   "Iceland": "no, because its capital is Reykjavik and little of it is ice"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "75113eb3f9": {
+  "retell": "A flat country of north-western Europe is a quarter below sea level behind dikes and dunes; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Netherlands"
+  ],
+  "fits": {
+   "Belgium": "no, because only a strip of it is so low",
+   "Denmark": "no, because little of it is below the sea",
+   "the Netherlands": "could be: dikes and land below the sea",
+   "the United Kingdom": "no, because it is mostly well above the sea"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
+ },
+ "4c770749ad": {
+  "retell": "A city on over a hundred small islands in a lagoon has canals, 400 bridges and no cars; name it.",
+  "guessed": [
+   "The country and the sea are not named"
+  ],
+  "could_be": [
+   "Venice"
+  ],
+  "fits": {
+   "St. Petersburg": "no, because it has cars and stands on a river delta",
+   "Stockholm": "no, because it stands on a few larger islands and has cars",
+   "Venice": "could be: lagoon, canals, no cars",
+   "Amsterdam": "no, because cars drive there and it is not in a lagoon"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
  }
 }

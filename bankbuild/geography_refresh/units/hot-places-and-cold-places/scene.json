@@ -140,5 +140,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b07"
+ },
+ "955981b881": {
+  "retell": "Icebergs break off a glacier on Greenland's west coast into the Ilulissat Icefjord; which climate zone is that in?",
+  "guessed": [
+   "How far north on the coast it lies"
+  ],
+  "could_be": [
+   "the polar zone"
+  ],
+  "fits": {
+   "the north polar zone": "could be: ice and Greenland",
+   "the north temperate zone": "could be: the south of Greenland's west coast lies below the Arctic Circle, and the stem does not say how far north the icefjord is",
+   "the south temperate zone": "no, because Greenland is in the north",
+   "the south polar zone": "no, because Greenland is in the north"
+  },
+  "left_asking": "Is all of Greenland's west coast in the polar zone?",
+  "verdict": "thin",
+  "needs": "Say how far north it lies, such as about 250 km north of the Arctic Circle, or that the sun never sets there in midsummer. The south of that same coast is in the temperate zone, so 'the west coast of Greenland' does not settle it.",
+  "batch": "s2_b13"
+ },
+ "8b2deea7e5": {
+  "retell": "A spire in Rockhampton marks a line round the globe that also crosses central Australia and Sao Paulo; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Tropic of Capricorn"
+  ],
+  "fits": {
+   "the prime meridian": "no, because it runs north and south through London",
+   "the Tropic of Cancer": "no, because it is in the north",
+   "the Tropic of Capricorn": "could be: across Australia and southern Brazil",
+   "the equator": "no, because it passes well north of Australia"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  }
 }

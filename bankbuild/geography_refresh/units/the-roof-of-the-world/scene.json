@@ -95,5 +95,41 @@
   "verdict": "gap",
   "needs": "All four choices are high districts of Nepal and only the local name decides. Give a hook to it, such as the great icefall on Everest's usual climbing route that bears the region's name, or ask what the Sherpa homeland is known for and give Khumbu in the stem.",
   "batch": "s2_b07"
+ },
+ "761ad51885": {
+  "retell": "The third-highest mountain is on the border of Nepal and Sikkim, and its first climbers stopped short of the sacred top; name it.",
+  "guessed": [],
+  "could_be": [
+   "Kangchenjunga"
+  ],
+  "fits": {
+   "Dhaulagiri": "no, because it is in the middle of Nepal and seventh",
+   "Makalu": "no, because it is by Everest and fifth",
+   "Kangchenjunga": "could be: third highest, on Sikkim's border",
+   "Lhotse": "no, because it is beside Everest and fourth"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
+ },
+ "1f72a7c189": {
+  "retell": "The Potala Palace stands on a hill in a very high, sunny city; name it.",
+  "guessed": [
+   "The country and region are not given"
+  ],
+  "could_be": [
+   "Lhasa"
+  ],
+  "fits": {
+   "Kathmandu": "no, because it is much lower and in Nepal",
+   "Xigaze": "no, because the Potala is not there",
+   "Lhasa": "could be: the Potala Palace",
+   "Thimphu": "no, because it is in Bhutan and lower"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  }
 }

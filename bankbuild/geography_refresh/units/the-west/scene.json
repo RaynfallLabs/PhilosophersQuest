@@ -109,5 +109,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b10"
+ },
+ "1587eeec46": {
+  "retell": "The Golden Gate Bridge crosses the strait between a bay and the Pacific; which city is at its southern end?",
+  "guessed": [
+   "The state, though the bridge is famous"
+  ],
+  "could_be": [
+   "San Francisco"
+  ],
+  "fits": {
+   "Oakland": "no, because it is across the bay to the east",
+   "Los Angeles": "no, because it is far to the south",
+   "San Francisco": "could be: the city at the bay's mouth",
+   "San Diego": "no, because it is by the Mexican border"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "a251305d80": {
+  "retell": "El Capitan, Half Dome and a 2,400-foot waterfall are in one park; name it.",
+  "guessed": [
+   "The state, California"
+  ],
+  "could_be": [
+   "Yosemite National Park"
+  ],
+  "fits": {
+   "Zion National Park": "no, because it is red sandstone in Utah",
+   "Grand Canyon National Park": "no, because it is a canyon",
+   "Yellowstone National Park": "no, because it is known for geysers",
+   "Yosemite National Park": "could be: El Capitan and Half Dome"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  }
 }

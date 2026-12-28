@@ -99,5 +99,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b08"
+ },
+ "2c3c804129": {
+  "retell": "A library and opera house stands across the border between Stanstead, Quebec, and Derby Line; which state is Derby Line in?",
+  "guessed": [
+   "Where along Quebec's border Stanstead lies"
+  ],
+  "could_be": [
+   "Vermont",
+   "New York",
+   "New Hampshire",
+   "Maine"
+  ],
+  "fits": {
+   "New York": "could be: it borders Quebec, and the stem does not say where along the border the towns lie",
+   "Vermont": "could be: it borders Quebec",
+   "Maine": "could be: it borders Quebec",
+   "New Hampshire": "could be: it borders Quebec for a short way"
+  },
+  "left_asking": "none",
+  "verdict": "gap",
+  "needs": "Place the two towns along the border: between Lake Champlain and the Connecticut River, or in the Green Mountain State, or by Lake Memphremagog in the state's Northeast Kingdom. All four choices border Quebec, and only the names of two villages that nobody is taught decide.",
+  "batch": "s2_b14"
+ },
+ "f0bb1364a8": {
+  "retell": "Alaska's eastern border runs straight north to the Arctic Ocean, with Dawson City of the Klondike beyond it; which part of Canada is across the line?",
+  "guessed": [],
+  "could_be": [
+   "Yukon"
+  ],
+  "fits": {
+   "British Columbia": "no, because it is by Alaska's southern strip and does not reach the Arctic",
+   "Alberta": "no, because it does not touch Alaska",
+   "Yukon": "could be: Dawson City and the Klondike",
+   "Nunavut": "no, because it is far to the east"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
+ },
+ "6dfe3526a0": {
+  "retell": "Ships go down the Soo Locks from Lake Superior along the St. Marys River; into which lake?",
+  "guessed": [],
+  "could_be": [
+   "Lake Huron",
+   "Lake Michigan for one who looks at Michigan's name"
+  ],
+  "fits": {
+   "Lake St. Clair": "no, because it is by Detroit",
+   "Lake Huron": "could be: the St. Marys flows into it",
+   "Lake Erie": "no, because it is far below Detroit",
+   "Lake Michigan": "no, because it is reached by the Straits of Mackinac, not by this river"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  }
 }

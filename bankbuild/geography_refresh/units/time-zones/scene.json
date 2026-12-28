@@ -98,5 +98,69 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b11"
+ },
+ "413f022282": {
+  "retell": "Pensacola is 200 miles west of Tallahassee, in the same state; when it is noon in Tallahassee, what time is it in Pensacola?",
+  "guessed": [
+   "That a time zone line runs between them, which is the point tested"
+  ],
+  "could_be": [
+   "11 a.m.",
+   "noon, if the state keeps one time"
+  ],
+  "fits": {
+   "11:00 in the morning": "could be, if a time zone line runs between them; the stem does not say that one does",
+   "12:00 noon": "could be: they are in one state and only 200 miles apart",
+   "11:30 in the morning": "no, because US zones differ by whole hours",
+   "1:00 in the afternoon": "no, because it is later to the east, not the west"
+  },
+  "left_asking": "Where does the time change?",
+  "verdict": "thin",
+  "needs": "Say that the line between the Eastern and the Central time zones crosses Florida between the two cities. A reader who is told only that both are in one state, 200 miles apart, can fairly say noon; which way to turn the clock would still be the test.",
+  "batch": "s2_b14"
+ },
+ "b85e03e7f1": {
+  "retell": "At the Wagah border between Pakistan and India a flag show is held; what must a man do to his watch when he goes into India?",
+  "guessed": [
+   "That the two countries keep different times, and by how much"
+  ],
+  "could_be": [
+   "put it forward half an hour",
+   "put it forward an hour",
+   "leave it"
+  ],
+  "fits": {
+   "Set it ahead half an hour": "could be, if India keeps a half-hour time; the stem does not hint at it",
+   "Leave it just as it is": "could be: the two sides are a few steps apart",
+   "Set it back half an hour": "no, because clocks are later to the east",
+   "Set it ahead a full hour": "could be: most neighbors differ by a full hour, and the stem gives neither country's time"
+  },
+  "left_asking": "Why half an hour?",
+  "verdict": "gap",
+  "needs": "Give the clocks: Pakistan sets its time five hours ahead of Greenwich and India sets one time for the whole country at five and a half. Without the two figures the reader can only guess between no change, half an hour and an hour.",
+  "batch": "s2_b14"
+ },
+ "51c0694b2d": {
+  "retell": "In 1884 delegates in Washington chose Greenwich as the zero line, though France would not vote for it; why did Greenwich win?",
+  "guessed": [
+   "What anyone was using before",
+   "What the other choices on the table were"
+  ],
+  "could_be": [
+   "most ships already used charts drawn from Greenwich",
+   "Britain was the strongest power",
+   "it had the best observatory",
+   "the United States wanted it"
+  ],
+  "fits": {
+   "Most sea charts already counted from it": "could be, but the stem says nothing of what sailors used before",
+   "The calendar date already changed there": "no, because the date changes in the Pacific",
+   "Britain's delegates had the most votes": "no, if each nation had one vote, but the stem does not say so",
+   "Its observatory was the oldest in the world": "could be: a student cannot know that others were older"
+  },
+  "left_asking": "none",
+  "verdict": "gap",
+  "needs": "Say how things stood before: each seafaring nation had drawn its charts from a line of its own, and the delegates wanted the choice that would put the fewest captains to trouble. A student cannot know that other observatories were older, so 'the oldest in the world' fits what the stem says.",
+  "batch": "s2_b15"
  }
 }

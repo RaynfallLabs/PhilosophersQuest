@@ -102,5 +102,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b12"
+ },
+ "8ea819a77c": {
+  "retell": "The Chinese called California Gold Mountain, then Old Gold Mountain, and that name now means one city with the oldest Chinatown in North America; name it.",
+  "guessed": [],
+  "could_be": [
+   "San Francisco"
+  ],
+  "fits": {
+   "San Diego": "no, because it had no gold rush Chinatown of that fame",
+   "San Francisco": "could be: the gold rush port with the oldest Chinatown",
+   "Los Angeles": "no, because its Chinatown is later",
+   "Sacramento": "no, because its Chinatown is not the famous oldest one"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
+ },
+ "03ba78a584": {
+  "retell": "French explorers on the Mississippi saw a red pole hung with fish heads on a bluff, and Baton Rouge is named for it; what did the pole mark?",
+  "guessed": [
+   "Who had set it up: the stem names no people",
+   "What the land on each side was"
+  ],
+  "could_be": [
+   "the boundary between two nations' hunting grounds",
+   "a place for offerings",
+   "a good fishing place",
+   "a grave",
+   "a warning"
+  ],
+  "fits": {
+   "A trading ground that two nations shared": "could be, unless the stem says that the two peoples kept apart",
+   "A canoe landing that two nations shared": "could be: it stood on a river bank",
+   "The grave of a chief honored by two nations": "could be: a red pole hung with heads might well mark a grave",
+   "The border between two nations' hunting grounds": "could be, but the stem names no nations and no hunting"
+  },
+  "left_asking": "Which two nations?",
+  "verdict": "gap",
+  "needs": "Name the peoples and how they stood to each other: the Bayogoula lived to one side and the Houma to the other, and neither would take game past the pole. The stem names nobody and nothing of hunting, so a trading ground, a landing or a chief's grave fits as well.",
+  "batch": "s2_b15"
  }
 }

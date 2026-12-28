@@ -95,5 +95,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b12"
+ },
+ "0531c407cc": {
+  "retell": "Most Iraqis live on watered plains, but two-fifths of the country is desert with few people; in which part is the desert?",
+  "guessed": [
+   "Which part the rivers water",
+   "What lies on the other sides of Iraq"
+  ],
+  "could_be": [
+   "the west and south-west",
+   "the south",
+   "the north"
+  ],
+  "fits": {
+   "Between the rivers, south of Baghdad": "no, because that is the watered plain",
+   "West of the Euphrates": "could be: toward Syria, Jordan and Saudi Arabia",
+   "In the mountains of the north-east": "no, because mountains get the rain",
+   "East of the Tigris": "could be by the stem: also away from the plain between the rivers, and nothing says what lies on either side"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Say that the green plains lie along the Tigris and the Euphrates, and that the desert runs on without a break into Syria, Jordan and Saudi Arabia. As told, 'east of the Tigris' is just as far from the plains, and nothing says what lies on either side.",
+  "batch": "s2_b15"
+ },
+ "5f282056f0": {
+  "retell": "A high cold plateau region is an eighth of China but has only 3.6 million people; name it.",
+  "guessed": [],
+  "could_be": [
+   "Tibet",
+   "Qinghai"
+  ],
+  "fits": {
+   "Qinghai": "no, because it is smaller with more people, though it is high too",
+   "Inner Mongolia": "no, because it is grassland, not so high",
+   "Xinjiang": "no, because it is larger, with far more people and deserts",
+   "Tibet": "could be: the high, cold, empty plateau"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  }
 }

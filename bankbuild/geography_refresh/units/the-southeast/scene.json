@@ -107,5 +107,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b12"
+ },
+ "6ae79b2956": {
+  "retell": "A chain of thin sand islands off one state's shore holds the Cape Hatteras Lighthouse; name the chain.",
+  "guessed": [
+   "The state is North Carolina, not named"
+  ],
+  "could_be": [
+   "the Outer Banks"
+  ],
+  "fits": {
+   "the Outer Banks": "could be: Cape Hatteras",
+   "the Florida Keys": "no, because they are coral and have no Cape Hatteras",
+   "the Channel Islands": "no, because they are rocky and off California",
+   "the Sea Islands": "no, because they are off South Carolina and Georgia"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
+ },
+ "143c5c943d": {
+  "retell": "A Southeast state of bayous and cypress swamps is divided into parishes; name it.",
+  "guessed": [],
+  "could_be": [
+   "Louisiana"
+  ],
+  "fits": {
+   "Alabama": "no, because it has counties",
+   "Mississippi": "no, because it has counties",
+   "Florida": "no, because it has counties",
+   "Louisiana": "could be: bayous and parishes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
  }
 }

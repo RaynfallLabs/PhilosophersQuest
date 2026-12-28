@@ -121,5 +121,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b12"
+ },
+ "409dc7d5ca": {
+  "retell": "Yacht navigators measure distance by the latitude scale on the side of the chart, each degree in sixty minutes; how far is one minute?",
+  "guessed": [
+   "That a degree of latitude is the same length nearly everywhere"
+  ],
+  "could_be": [
+   "one nautical mile, about 1.85 km"
+  ],
+  "fits": {
+   "One ordinary mile": "no, because sailors use their own mile",
+   "One nautical league": "no, because a league is three nautical miles",
+   "One cable length": "no, because that is a tenth of a nautical mile",
+   "One nautical mile": "could be: that is how the nautical mile was set"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "815855f8bd": {
+  "retell": "Harrison's sea watch kept almost perfect time on a voyage to Jamaica; which two things did it let navigators compare to get longitude?",
+  "guessed": [
+   "That the watch was kept on the time of the home port",
+   "That longitude had been the unsolved problem"
+  ],
+  "could_be": [
+   "the time at home with the local time by the sun",
+   "speed with hours sailed"
+  ],
+  "fits": {
+   "The ship's speed with the speed of the current": "no, because that does not need a watch true for months",
+   "The noon Sun's height with its height at home": "no, because that gives latitude and needs no watch",
+   "The ship's hours of daylight with those at home": "no, because that also changes with latitude",
+   "The ship's noon with the time at home": "could be: a watch that keeps home time gives the difference"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
  }
 }

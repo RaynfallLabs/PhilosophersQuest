@@ -112,5 +112,47 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b12"
+ },
+ "9eff974984": {
+  "retell": "Aconcagua is the highest mountain outside Asia; which country is it in?",
+  "guessed": [
+   "The continent and the range: the stem says only 'outside Asia'"
+  ],
+  "could_be": [
+   "Argentina",
+   "Chile",
+   "Peru"
+  ],
+  "fits": {
+   "Peru": "no, because its highest is Huascaran",
+   "Bolivia": "no, because its high peaks are lower than this",
+   "Argentina": "could be: Aconcagua is Argentina's",
+   "Chile": "no, because the peak is just over the border, but a student must simply know it"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Place the mountain: in the Andes of South America, just east of the border with Chile, or near the wine city of Mendoza. The stem gives no continent, no range and nothing that leans to Argentina over Chile.",
+  "batch": "s2_b13"
+ },
+ "1c484c71e9": {
+  "retell": "The Uros live out on high Lake Titicaca; how do they live on the water?",
+  "guessed": [
+   "What they have to build with"
+  ],
+  "could_be": [
+   "on floating islands of reeds",
+   "in houses on stilts",
+   "on boats"
+  ],
+  "fits": {
+   "on rocky islands linked by bridges": "no, because that is living on land, though the lake does have rocky islands",
+   "in houses raised on wooden stilts": "could be, unless the stem says that there is no timber up there",
+   "in houseboats anchored near shore": "could be, unless the stem gives a reason to say no",
+   "on floating islands built of reeds": "could be, but the stem never mentions reeds"
+  },
+  "left_asking": "Why reeds?",
+  "verdict": "gap",
+  "needs": "Say that hardly any trees grow at that height but that tall, buoyant reeds crowd the lake's shallows, and that the Uros could move their homes away from enemies. Nothing in the stem now sets the answer apart from stilts or houseboats.",
+  "batch": "s2_b14"
  }
 }

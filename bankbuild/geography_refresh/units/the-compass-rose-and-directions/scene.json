@@ -90,5 +90,60 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b09"
+ },
+ "00733e3e3b": {
+  "retell": "A train goes from Washington, D.C., to Boston; which way is that?",
+  "guessed": [
+   "Where the two cities lie, which is what is tested"
+  ],
+  "could_be": [
+   "north-east"
+  ],
+  "fits": {
+   "Southeast": "no, because that is the open sea",
+   "Northeast": "could be: Boston is up the coast",
+   "Northwest": "no, because that is inland",
+   "Southwest": "no, because that is the way back"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "1b539d7860": {
+  "retell": "A plane flies from Mexico City to Chicago; which way does it mostly go?",
+  "guessed": [],
+  "could_be": [
+   "north",
+   "north-east"
+  ],
+  "fits": {
+   "South": "no, because that is the way back",
+   "North": "could be: the United States is north of Mexico",
+   "East": "no, because Chicago is only a little to the east",
+   "West": "no, because Chicago is not west of Mexico City"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
+ },
+ "466a5ec49f": {
+  "retell": "Families set out from Independence, Missouri, for Oregon by wagon; which way did they mostly go?",
+  "guessed": [],
+  "could_be": [
+   "west",
+   "north-west"
+  ],
+  "fits": {
+   "East": "no, because that is back toward the start",
+   "North": "no, because Oregon is far more to the west than to the north",
+   "West": "could be: Oregon is on the Pacific",
+   "South": "no, because Oregon is not to the south"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  }
 }

@@ -132,5 +132,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b11"
+ },
+ "b81752debc": {
+  "retell": "The ice at the South Pole moves 10 m a year, so the staff mark the true pole afresh each New Year; what is the pole's latitude?",
+  "guessed": [],
+  "could_be": [
+   "90 degrees south"
+  ],
+  "fits": {
+   "0 degrees": "no, because that is the equator",
+   "90 degrees east": "no, because latitude is counted north and south",
+   "90 degrees north": "no, because that is the North Pole",
+   "90 degrees south": "could be: the South Pole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
  }
 }

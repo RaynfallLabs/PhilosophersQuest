@@ -102,5 +102,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b12"
+ },
+ "5f47d96b8f": {
+  "retell": "The Atlantic runs along the coast from Maine to Florida; on a map with north up, which side of the 48 states is it on?",
+  "guessed": [
+   "'The country' is the United States; it is only shown by the states named"
+  ],
+  "could_be": [
+   "the east, the right-hand side"
+  ],
+  "fits": {
+   "South": "no, because that is the Gulf side",
+   "East": "could be: Maine to Florida is the east coast",
+   "West": "no, because that is the Pacific",
+   "North": "no, because that is Canada"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "bea92595bc": {
+  "retell": "Hawaii lies over 2,000 miles from the mainland; on a globe, which way is it from California?",
+  "guessed": [],
+  "could_be": [
+   "south-west",
+   "west"
+  ],
+  "fits": {
+   "Northeast": "no, because that is Canada",
+   "Southwest": "could be: out in the Pacific and nearer the equator",
+   "Southeast": "no, because that is Mexico",
+   "Northwest": "no, because that is toward Alaska"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
  }
 }

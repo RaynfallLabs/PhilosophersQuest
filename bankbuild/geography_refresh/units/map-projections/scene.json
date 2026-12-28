@@ -174,5 +174,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b08"
+ },
+ "4931d04640": {
+  "retell": "Planes from New York to Tokyo follow a great circle that bends on a flat map; which of some lands does it cross?",
+  "guessed": [
+   "That the path bends toward the north"
+  ],
+  "could_be": [
+   "Alaska",
+   "northern Canada",
+   "eastern Siberia"
+  ],
+  "fits": {
+   "California": "no, because that is the straight way on a flat map",
+   "Greenland": "no, because it is north-east of New York, the wrong way",
+   "Hawaii": "no, because it is far south of the path",
+   "Alaska": "could be: on the short way over the north"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
  }
 }

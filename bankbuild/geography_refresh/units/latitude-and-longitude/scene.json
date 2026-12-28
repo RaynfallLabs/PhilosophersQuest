@@ -132,5 +132,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b12"
+ },
+ "306ab0a9e7": {
+  "retell": "Iceland is an island counted as part of Europe; where on the globe does all of it lie?",
+  "guessed": [
+   "What kind of 'where' is meant: a hemisphere, a zone, an ocean, north or south of some line"
+  ],
+  "could_be": [
+   "in the Northern Hemisphere",
+   "in the Western Hemisphere",
+   "in the North Atlantic",
+   "just south of the Arctic Circle"
+  ],
+  "fits": {
+   "North of the equator, east of the prime meridian": "could be: the stem calls it one of the countries of Europe and never says it lies out to the west",
+   "North of the Arctic Circle, west of the prime meridian": "could be for one who goes by the glaciers; the stem gives no hint of how far north it is",
+   "North of the equator, west of the prime meridian": "could be: it is out in the Atlantic beyond Britain",
+   "North of the Arctic Circle, east of the prime meridian": "no, because that is northern Norway"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Place Iceland: in the North Atlantic, north-west of Scotland and nearer to Greenland than to Norway, with its north coast just short of the Arctic Circle. The stem says only that it counts as European, which leans to the east, and its question 'where on the globe' could mean anything until the choices come.",
+  "batch": "s2_b14"
+ },
+ "8e9628db55": {
+  "retell": "People run a race three times round the South Pole; how many lines of longitude does a runner cross each lap?",
+  "guessed": [],
+  "could_be": [
+   "all of them"
+  ],
+  "fits": {
+   "None of them": "no, because the lines all run to the pole and the runner goes round it",
+   "Only a few of them": "no, because going all the way round cuts every line",
+   "About half of them": "no, because a full lap is more than half way round",
+   "All of them": "could be: every one meets at the pole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  }
 }

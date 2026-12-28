@@ -119,5 +119,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b12"
+ },
+ "0291b485ec": {
+  "retell": "A country of Europe looks like a boot with Sicily off its toe; name it.",
+  "guessed": [],
+  "could_be": [
+   "Italy"
+  ],
+  "fits": {
+   "Spain": "no, because it is a square block",
+   "Greece": "no, because it is ragged and has no Sicily",
+   "Italy": "could be: the boot",
+   "France": "no, because it is a six-sided block"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
+ },
+ "4a0ec5f00b": {
+  "retell": "The largest country covers more than an eighth of the land where people live; name it.",
+  "guessed": [],
+  "could_be": [
+   "Russia"
+  ],
+  "fits": {
+   "China": "no, because it is much smaller than the largest",
+   "Russia": "could be: the largest",
+   "Canada": "no, because it is second",
+   "the United States": "no, because it is third or fourth"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  }
 }

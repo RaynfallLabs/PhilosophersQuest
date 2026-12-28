@@ -110,5 +110,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b06"
+ },
+ "2709f9ab10": {
+  "retell": "The deadliest hurricane in US history hit the chief port of Texas in 1900; name the city.",
+  "guessed": [],
+  "could_be": [
+   "Galveston"
+  ],
+  "fits": {
+   "Houston": "no, because it stands inland and was not yet the chief port",
+   "Port Arthur": "no, because it was small",
+   "Galveston": "could be: the chief port in 1900, on the open Gulf",
+   "Corpus Christi": "no, because it was not the chief port"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "994a7c5f01": {
+  "retell": "The longest river that starts and ends in Texas runs 862 miles through Austin to Matagorda Bay; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Colorado River of Texas",
+   "the Brazos"
+  ],
+  "fits": {
+   "the Guadalupe River": "no, because it is far shorter",
+   "the Brazos River": "no, because it runs through Waco, not Austin",
+   "the Colorado River": "could be: it runs through Austin",
+   "the Trinity River": "no, because it runs through Dallas"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "de0a503938": {
+  "retell": "A huge high plain in north-western Texas and eastern New Mexico, crossed by Coronado, ends at the Caprock cliff; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Llano Estacado",
+   "the Staked Plain"
+  ],
+  "fits": {
+   "the Edwards Plateau": "no, because it is in central Texas",
+   "the Llano Estacado": "could be: the Staked Plain above the Caprock",
+   "the Rolling Plains": "no, because they are the lower land east of the Caprock",
+   "the Colorado Plateau": "no, because it is by the Four Corners"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
  }
 }

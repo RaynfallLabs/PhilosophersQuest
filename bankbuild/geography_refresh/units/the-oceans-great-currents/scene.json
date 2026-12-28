@@ -111,5 +111,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b09"
+ },
+ "fa356dc2a8": {
+  "retell": "A Japanese rice ship lost its masts and rudder in 1832 and drifted for 14 months to Washington's coast; which warm current took it from Japan?",
+  "guessed": [],
+  "could_be": [
+   "the Kuroshio, or Japan Current"
+  ],
+  "fits": {
+   "the Oyashio Current": "no, because it is cold and flows south",
+   "the North Equatorial Current": "no, because it flows west, far to the south",
+   "the California Current": "no, because it is cold and off America",
+   "the Kuroshio Current": "could be: the warm current off Japan"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
+ },
+ "38b178d81d": {
+  "retell": "Columbus sailed south-west to the Canaries before crossing the Atlantic in about five weeks; which winds had he gone to catch?",
+  "guessed": [
+   "That these winds blow from the east toward America"
+  ],
+  "could_be": [
+   "the trade winds"
+  ],
+  "fits": {
+   "the Levanter": "no, because it is a local wind at Gibraltar",
+   "the sirocco": "no, because it blows north from the Sahara",
+   "the trade winds": "could be: steady from the north-east toward America",
+   "the westerlies": "no, because they blow the wrong way, toward Europe"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  }
 }

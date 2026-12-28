@@ -109,5 +109,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b10"
+ },
+ "66c6c6db33": {
+  "retell": "A country on the Adriatic has over a thousand islands and walled Dubrovnik; name it.",
+  "guessed": [],
+  "could_be": [
+   "Croatia"
+  ],
+  "fits": {
+   "Croatia": "could be: Dubrovnik and the thousand islands",
+   "Greece": "no, because it is not on the Adriatic with Dubrovnik",
+   "Italy": "no, because its Adriatic coast has few islands",
+   "Montenegro": "no, because its coast is short, though it is near Dubrovnik"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
+ },
+ "42ecfa0489": {
+  "retell": "San Marino's mountain belongs to a range running down Italy like a backbone; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Apennines"
+  ],
+  "fits": {
+   "the Pyrenees": "no, because they are between France and Spain",
+   "the Alps": "no, because they run across the north",
+   "the Dolomites": "no, because they are part of the Alps",
+   "the Apennines": "could be: Italy's backbone"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  }
 }

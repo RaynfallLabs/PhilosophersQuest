@@ -146,5 +146,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b12"
+ },
+ "3c07c56634": {
+  "retell": "The Panama Canal uses fresh lake water for each ship and ran short in 2023; the larger locks of 2016 waste less. How?",
+  "guessed": [
+   "How a lock works: a chamber filled from above and emptied below"
+  ],
+  "could_be": [
+   "side basins hold the water to be used again",
+   "pumps lift it back to the lake",
+   "they use seawater",
+   "they take more ships at once"
+  ],
+  "fits": {
+   "Wells that draw on groundwater beneath the locks": "could be: another source would spare the lake",
+   "Basins beside each chamber that store water for reuse": "could be, but nothing in the stem points to basins",
+   "Pumps that lift the used water back up to the lake": "could be, unless the stem says the canal works by gravity and uses no pumps",
+   "Sea water let in to fill the lowest chambers": "could be, unless the stem says that the lake must be kept fresh for drinking"
+  },
+  "left_asking": "none",
+  "verdict": "gap",
+  "needs": "Say how the locks work and what rules the others out: water moves in and out by its own weight with no pumps, and the lake must stay fresh because cities drink from it. Then only side basins fit; now pumps, wells and sea water all answer 'how do they save water?'",
+  "batch": "s2_b15"
  }
 }

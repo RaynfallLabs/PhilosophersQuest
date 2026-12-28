@@ -81,5 +81,82 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b10"
+ },
+ "5ac5379a21": {
+  "retell": "Red ibis flock on the llanos, a big plain of South America; I must say what the weather does through the year there.",
+  "guessed": [
+   "Whether the llanos flood, dry out, or stay the same: the stem says nothing of water or season"
+  ],
+  "could_be": [
+   "a rainy season and a dry season",
+   "rain all year",
+   "four seasons",
+   "dry nearly all year"
+  ],
+  "fits": {
+   "floods in the rainy season, then a dry season": "could be, but the stem says nothing of water, grass, country or distance from the equator",
+   "hot summers, then cool winters with some frost": "could be, unless the stem says how near the equator the plain lies; the pampas are a South American plain like this",
+   "rain in every month, with no dry season at all": "could be, unless the stem says that grass and not rainforest grows there",
+   "almost no rain in any month of the year": "no, because great flocks of ibis need water, though the stem leaves me to know that"
+  },
+  "left_asking": "none",
+  "verdict": "gap",
+  "needs": "Say where the llanos are and what they look like: a grassland in Venezuela and Colombia, a few hundred kilometers north of the equator, where the ibis wade in water that is gone some months later. Now the stem gives only birds, and frost or rain in every month fits it as well.",
+  "batch": "s2_b14"
+ },
+ "4ef6364df2": {
+  "retell": "Xalapa in Mexico is 1,400 m up a mountainside with coffee around it; which altitude zone is that?",
+  "guessed": [
+   "What the altitude zones are and where each begins"
+  ],
+  "could_be": [
+   "tierra templada, the temperate land"
+  ],
+  "fits": {
+   "the tierra fría": "no, because it begins higher up, where coffee would freeze",
+   "the tierra templada": "could be: middle height, coffee land",
+   "the tierra caliente": "no, because it is the hot lowland",
+   "the tierra helada": "no, because it is the frozen top"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
+ },
+ "79dc2bb3e3": {
+  "retell": "Bogota is near the equator but 2,640 m up and about 14 degrees all year; which altitude zone is it in?",
+  "guessed": [
+   "What the altitude zones are called"
+  ],
+  "could_be": [
+   "tierra fria, the cold land"
+  ],
+  "fits": {
+   "the tierra fría": "could be: that height belongs to the cold land",
+   "the tierra templada": "no, because it ends lower, at about 1,800 m, though 14 degrees sounds mild",
+   "the tierra helada": "no, because it is frozen land, higher still",
+   "the tierra caliente": "no, because it is the hot lowland"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
+ },
+ "0a3ee837b5": {
+  "retell": "Above the trees and below the snow in Colombia's Andes lies a cold, foggy land of grass and hairy plants; what is it called?",
+  "guessed": [],
+  "could_be": [
+   "the paramo"
+  ],
+  "fits": {
+   "the puna": "no, because it is the drier high grassland of Peru and Bolivia",
+   "the páramo": "could be: the wet, foggy one of Colombia with frailejones",
+   "the tierra fría": "no, because that is lower, with farms and trees",
+   "the Altiplano": "no, because it is the plateau by Lake Titicaca"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  }
 }

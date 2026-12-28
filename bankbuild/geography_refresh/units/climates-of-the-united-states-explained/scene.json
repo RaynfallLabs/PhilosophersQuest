@@ -189,5 +189,23 @@
   "verdict": "gap",
   "needs": "The Adirondacks are forested, snowy and east of Lake Ontario, and are the only name of the four that most students know in that place. Say that this is a flat-topped upland in New York between the lake and the higher Adirondacks, and give its odd name a hook.",
   "batch": "s2_b10"
+ },
+ "feba715eb0": {
+  "retell": "Sequim is dry and sunny because nearby mountains catch the rain from the Pacific; which mountains?",
+  "guessed": [],
+  "could_be": [
+   "the Olympic Mountains",
+   "the Cascades for one who does not know where Sequim is"
+  ],
+  "fits": {
+   "the Coast Mountains": "no, because they are in British Columbia",
+   "the Olympic Mountains": "could be: just south-west of Sequim",
+   "the Willapa Hills": "no, because they are low and farther south",
+   "the Cascade Range": "no, because it is east of Sequim, so the ocean rain reaches Sequim first"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
  }
 }
