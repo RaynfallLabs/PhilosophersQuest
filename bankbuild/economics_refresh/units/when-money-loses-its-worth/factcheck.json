@@ -1,0 +1,417 @@
+{
+ "unit": "when-money-loses-its-worth",
+ "questions": {
+  "d00be01529": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: silver buys less where there is more of it; Azpilcueta's own conclusion in 1556",
+     "result": "ok",
+     "source": "https://www.eumed.net/cursecon/economistas/azpilcueta.htm"
+    },
+    {
+     "claim": "'In France, he wrote, there was much less gold and silver'",
+     "result": "error",
+     "source": "https://www.eumed.net/cursecon/economistas/azpilcueta.htm",
+     "note": "Overstates what he wrote. His Spanish is 'en Francia, do ay menos dinero que en España, valen mucho menos el pan, vino, paños': LESS money, and prices MUCH less. Grice-Hutchinson's English agrees ('where money is scarcer than in Spain', https://frontiersandfortune.substack.com/p/the-silver-that-sank-an-empire). The 'much' belongs to the prices only. Fix: 'In France, he wrote, there was less money than in Spain, and bread, wine, cloth and a day's work all cost much less.'"
+    },
+    {
+     "claim": "Goods and work had cost much less in Spain itself before the treasure came",
+     "result": "ok",
+     "source": "https://eh.net/book_reviews/american-treasure-and-the-price-revolution-in-spain-1501-1650/"
+    },
+    {
+     "claim": "Spain had been getting American gold and silver for about fifty years by 1556 (first large shipments of gold from 1503)",
+     "result": "ok",
+     "source": "https://eh.net/book_reviews/american-treasure-and-the-price-revolution-in-spain-1501-1650/"
+    },
+    {
+     "claim": "The mints' coins were as heavy and as good as the old ones",
+     "result": "ok",
+     "source": "https://eh.net/book_reviews/american-treasure-and-the-price-revolution-in-spain-1501-1650/",
+     "note": "EH.net: no debasement of the gold and silver coinages from 1497 to 1686. The small copper-mixed change was thinned (1552), and a new gold coin, the escudo, came in in 1537, so 'silver coins' would be the safest wording; not required."
+    },
+    {
+     "claim": "Priest and scholar named Martín de Azpilcueta",
+     "result": "ok",
+     "source": "https://dbe.rah.es/biografias/7368/martin-de-azpilcueta",
+     "note": "Canon regular of Roncesvalles and professor of canon law at Salamanca (search report of the Royal Academy's page). No page opened says 'ordained' in so many words; 'churchman' would be beyond question."
+    },
+    {
+     "claim": "Wrong choices: keeps its worth; coins wear thin; buys more where there is more",
+     "result": "ok",
+     "source": "https://eh.net/book_reviews/american-treasure-and-the-price-revolution-in-spain-1501-1650/"
+    },
+    {
+     "claim": "Context: Potosí found in 1545 in what is now Bolivia and sent more and more silver",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Price_revolution"
+    },
+    {
+     "claim": "Context: prices in Spain about four times as high in 1600 as in 1500 (Hamilton)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Price_revolution"
+    }
+   ]
+  },
+  "8fde76aea0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: prices stopped climbing for the rest of 1864 (index 4,470 in April; 4,575 May; 4,001 October; 4,285 December), and the smaller stock of notes was the cause (Lerner)",
+     "result": "ok",
+     "source": "https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdEh128-130.html"
+    },
+    {
+     "claim": "Lerner: cutting the stock of money had more effect on prices than invasion, coming defeat and lost trade",
+     "result": "ok",
+     "source": "https://inflationdata.com/articles/confederate-inflation"
+    },
+    {
+     "claim": "Printed notes paid for most of the war (nearly 60 percent of real revenue)",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/money-and-finance-in-the-confederate-states-of-america/"
+    },
+    {
+     "claim": "About 44 times the prices of early 1861 by April 1864 (4,470 / 101 = 44.3)",
+     "result": "ok",
+     "source": "https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdEh128-130.html"
+    },
+    {
+     "claim": "The law took about a third of the notes out of use",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/money-and-finance-in-the-confederate-states-of-america/"
+    },
+    {
+     "claim": "Notes not funded by April 1 were exchanged two new dollars for three old",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/imls/lawsofcong/lawsofcong.html",
+     "note": "True of the main run of notes, east of the Mississippi. The act of February 17, 1864 also shut the $100 notes out of the exchange (they lost more), gave notes of $5 and under until July 1, and let notes be used for taxes. A fair simplification for grade 7."
+    },
+    {
+     "claim": "Wrong choices: climbed faster; climbed as before; fell to the level of 1861",
+     "result": "ok",
+     "source": "https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdEh128-130.html"
+    },
+    {
+     "claim": "Context: December 1864 a little lower than May (0.94); printing began again in the fall of 1864; April 1865 is 2.15 times December",
+     "result": "ok",
+     "source": "https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdEh128-130.html"
+    }
+   ]
+  },
+  "4fc95d0464": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the holder of notes and the holder of a fixed promise lost most",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html"
+    },
+    {
+     "claim": "The government printed more and more notes to pay its bills, 1790 to 1795, and prices rose many times over",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Assignat"
+    },
+    {
+     "claim": "Notes were lawful for paying debts from April 17, 1790",
+     "result": "ok",
+     "source": "https://fr.wikipedia.org/wiki/Assignat"
+    },
+    {
+     "claim": "Marie was paid in 1795 with exactly 1,000 livres in notes, 'as the law allowed'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/6949/pg6949.txt",
+     "note": "True early in 1795, not certain for the whole year. White tells of a law with a 'scale of proportion' that added a quarter to a debt for every 500 million of new notes; a second page (https://encyclopedia-of-money.blogspot.com/2010/03/french-revolution-hyperinflation.html) dates the scale to June 1795. No page opened says which debts it covered. Fix: 'to pay her 1,000 livres in the spring of 1795'. By April 1795 the notes were at 8 percent of face (https://en.wikipedia.org/wiki/Assignat), so 'many times as much' still holds."
+    },
+    {
+     "claim": "Wrong choices: a field and silver cups kept their worth against the notes",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6949/pg6949.txt"
+    },
+    {
+     "claim": "Luc's notes of 1790 kept in an iron box: they melted because each livre bought less",
+     "result": "ok",
+     "source": "https://iiif.persee.fr/b0e2cf11-597c-427d-8ac7-68bcc0acf13b/a2b45544-5d2b-4b42-a88a-fce3984b34f7/res/pdf",
+     "note": "True as a rule, but there is a trap. Notes of 1790 bore the king's face, and those above 100 livres were canceled by the decree of July 31, 1793 and were worth nothing after January 1, 1794. Notes of 100 livres and less went on passing. To make the case exact, say 'the government's new paper notes, all small ones'. The key does not change."
+    },
+    {
+     "claim": "The four children and the Lyon merchant are made up",
+     "result": "ok",
+     "source": "reasoned from the stem"
+    }
+   ]
+  },
+  "c69d88329b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: pay set at the value of a weight of wheat rose in livres as the notes lost worth",
+     "result": "ok",
+     "source": "https://www.elysee.fr/la-presidence/la-constitution-du-5-fructidor-an-iii-22-aout-1795"
+    },
+    {
+     "claim": "'A gold coin that had once cost 25 livres'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Louis_d%27or",
+     "note": "The louis d'or was worth 24 livres, from the 18th century's last change of its value until the Revolution (also https://moneymuseum.com/en/coins?&id=846: the new louis of 1785 kept its value of 24 livres). White writes '25 francs', in the later money, and the draft turned francs into livres. Fix: 'A gold coin that had once cost 24 livres now cost 920 livres in notes.'"
+    },
+    {
+     "claim": "920 in paper on August 1, 1795",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6949/pg6949.txt"
+    },
+    {
+     "claim": "Notes printed to pay the government's bills for more than five years by August 1795 (from April 1790)",
+     "result": "ok",
+     "source": "https://fr.wikipedia.org/wiki/Assignat"
+    },
+    {
+     "claim": "Constitution of 5 Fructidor, Year III (August 22, 1795), article 68: each lawmaker paid yearly the value of 3,000 myriagrams of wheat",
+     "result": "ok",
+     "source": "https://www.elysee.fr/la-presidence/la-constitution-du-5-fructidor-an-iii-22-aout-1795"
+    },
+    {
+     "claim": "3,000 myriagrams = 30,000 kg = about 66,100 pounds (worked in Python)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Constitutions_and_Other_Select_Documents_Illustrative_of_the_History_of_France,_1789%E2%80%931907/50",
+     "note": "The French text gives 613 quintals 32 livres in old pounds, which agrees; the English page's '630 quintals' is a slip there and is not used."
+    },
+    {
+     "claim": "Wrong choices: kept pay from rising; larger after a good harvest; gave him food",
+     "result": "ok",
+     "source": "https://www.elysee.fr/la-presidence/la-constitution-du-5-fructidor-an-iii-22-aout-1795"
+    },
+    {
+     "claim": "Context: people on a fixed pay felt the pressure first",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6949/pg6949.txt"
+    }
+   ]
+  },
+  "66ab1f0645": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a fixed payment took fewer sacks of wheat as the notes lost worth",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6949/pg6949.txt"
+    },
+    {
+     "claim": "Church lands taken by the decree of November 2, 1789 and sold",
+     "result": "ok",
+     "source": "https://fr.wikipedia.org/wiki/Biens_nationaux"
+    },
+    {
+     "claim": "A small part down and the rest over twelve years (decree of May 14, 1790)",
+     "result": "ok",
+     "source": "https://fr.wikipedia.org/wiki/Biens_nationaux"
+    },
+    {
+     "claim": "Buyers in debt for the land pressed for new issues of paper",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6949/pg6949.txt"
+    },
+    {
+     "claim": "Buyers got the land for far less than its real worth because the notes sank",
+     "result": "ok",
+     "source": "https://www.universalis.fr/encyclopedie/assignats/"
+    },
+    {
+     "claim": "Wrong choices: fewer livres asked; government paid their debts; more in the shops",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6949/pg6949.txt"
+    },
+    {
+     "claim": "Context: 'by the end of 1795 a payment that had once taken a hundred sacks took about one'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/6949/pg6949.txt",
+     "note": "The sum is right for flour (2 francs in 1790, 225 in 1795), but it takes for granted that land payments were still made at the old number of livres at the end of 1795. In June 1795 the Convention brought in a scale that raised payments as notes multiplied (White's 'scale of proportion'; dated by https://encyclopedia-of-money.blogspot.com/2010/03/french-revolution-hyperinflation.html), and no page opened says whether land payments came under it. Fix: 'so by the spring of 1795 a payment that had once taken a dozen sacks took about one' (notes at 8 percent of face in April 1795, https://en.wikipedia.org/wiki/Assignat)."
+    },
+    {
+     "claim": "Context: White, 10,000 francs borrowed in 1790 could be paid in 1796 for about 35",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6949/pg6949.txt"
+    }
+   ]
+  },
+  "9541bc0bdb": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: lenders began to have borrowers promise gold coin, to guard against weaker money",
+     "result": "ok",
+     "source": "https://reason.com/1974/12/01/money-6/",
+     "note": "Reason (1974) ties gold clauses to the greenbacks; its 1976 article (https://reason.com/1976/06/01/will-gold-clauses-return/) puts the habit after the court rulings of about 1869 to 1871, and the Supreme Court says the clauses were meant 'to protect against a depreciation of the currency' (https://www.law.cornell.edu/supremecourt/text/294/240). A few older contracts named coin too (Bronson v. Rodes, a bond of 1851), so 'begin' is true of the common habit, not of the first such promise."
+    },
+    {
+     "claim": "Note of June 20, 1860 for $11,250; only gold and silver coin was then lawful money for private debts",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/75/603"
+    },
+    {
+     "claim": "Congress made its notes lawful for debts on February 25, 1862; she had missed the due date of February 20, 1862",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/75/603"
+    },
+    {
+     "claim": "'in 1864 he took her to court'",
+     "result": "uncertain",
+     "source": "https://www.law.cornell.edu/supremecourt/text/75/603",
+     "note": "The Court says only that in March 1864, 'suit having been brought', she offered the notes. The suit was brought by then; the year it was filed is in no page found. Fix: 'She was late, and by March 1864 he had taken her to court.'"
+    },
+    {
+     "claim": "She offered the whole debt with interest in greenbacks ($12,720), and he refused and fought on (he appealed and won in Kentucky)",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/75/603"
+    },
+    {
+     "claim": "A greenback dollar was worth about 61 cents in gold (March 1864 average 61.34)",
+     "result": "ok",
+     "source": "https://datahub.io/core/greenback-gold-price"
+    },
+    {
+     "claim": "Wrong choices: more for each month late; a number that could not change; gold or greenbacks as they chose",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/75/603"
+    },
+    {
+     "claim": "Context: the Supreme Court sided with Griswold in 1870 and overruled itself in 1871",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hepburn_v._Griswold"
+    }
+   ]
+  },
+  "da65ef981d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the first to spend new money buys at old prices, the last pays the new ones first",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/LFBooks/Hume/hmMPL.html?chapter_num=31"
+    },
+    {
+     "claim": "The story adds up: notes doubled, prices and pay doubled in the end, the shipbuilder spent in the first week, the teacher's raise came a year late",
+     "result": "ok",
+     "source": "reasoned from the stem"
+    },
+    {
+     "claim": "Wrong choices: teacher ahead; all even; everyone ahead",
+     "result": "ok",
+     "source": "reasoned from the stem"
+    },
+    {
+     "claim": "Context: new money does not reach everyone at once",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/LFBooks/Hume/hmMPL.html?chapter_num=31"
+    }
+   ]
+  },
+  "dba626ecc5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: he who held the bills longer paid more of the tax",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2657/Franklin_1438-08.html"
+    },
+    {
+     "claim": "Quotation 'a kind of imperceptible tax', Franklin to his friend Samuel Cooper, April 22, 1779",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2657/Franklin_1438-08.html",
+     "note": "Also in the Founders Online copy, as the search reported it: https://founders.archives.gov/documents/Franklin/01-29-02-0298"
+    },
+    {
+     "claim": "Quotation 'the fall of value that took place between the receiving and paying'",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2657/Franklin_1438-08.html"
+    },
+    {
+     "claim": "Context: 'It fell hardest, he said, on \"salary men, widows, and orphans.\"'",
+     "result": "error",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2657/Franklin_1438-08.html",
+     "note": "The quoted words are his, but he did not say 'hardest'. He wrote that the fall in the money 'must, as you observe, greatly affect salary men, widows, and orphans', agreeing with Cooper. Fix: 'It must \"greatly affect salary men, widows, and orphans,\" he wrote.'"
+    },
+    {
+     "claim": "Congress printed the bills to pay for the war",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2657/Franklin_1438-08.html"
+    },
+    {
+     "claim": "Wrong choices: costlier things; bigger profit; bigger farm",
+     "result": "ok",
+     "source": "reasoned from the stem"
+    }
+   ]
+  },
+  "5bc17c4703": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: when all prices double, the change from sheep to wheat gains nothing",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html"
+    },
+    {
+     "claim": "One price rising alone is a change beside the others; a general rise blurs that news",
+     "result": "ok",
+     "source": "https://www.frbsf.org/economic-research/publications/economic-letter/1997/january/nobel-views-on-inflation-and-unemployment"
+    },
+    {
+     "claim": "The story adds up: a field earns the same from sheep as from wheat, and wool, meat, tools and labor have doubled as wheat has",
+     "result": "ok",
+     "source": "reasoned from the stem"
+    },
+    {
+     "claim": "Wrong choices: a great deal; a little; cheap again by the harvest",
+     "result": "ok",
+     "source": "reasoned from the stem"
+    }
+   ]
+  },
+  "693ae83538": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: gold bought more where few had new gold to spend",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/California_gold_rush"
+    },
+    {
+     "claim": "A fresh California egg at $1.00 on a San Francisco menu of December 1849",
+     "result": "ok",
+     "source": "https://www.theamericanmenu.com/2013/01/fresh-eggs-in-california_23.html",
+     "note": "The menu dated December 27, 1849 is the Ward House's, a hotel (https://www.7x7.com/tbt-vintage-san-francisco-eatery-menus-2441969899.html). 'At a hotel in San Francisco' would be exact; its dining room served as a restaurant, so the stem is not wrong."
+    },
+    {
+     "claim": "Tens of thousands had come (about 90,000 in 1849)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/California_gold_rush"
+    },
+    {
+     "claim": "About $16 a day at the diggings (an ounce a day to a man on Weaver's Creek), 10 to 15 times a laborer's pay in the East",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/71574/pg71574-images.html"
+    },
+    {
+     "claim": "A day's work at home in Ohio paid a dollar",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/California_gold_rush",
+     "note": "Amos is made up. Ten to 15 times a laborer's pay for $16 gives $1.07 to $1.60; no Ohio figure for 1849 was found."
+    },
+    {
+     "claim": "Wrong choices: San Francisco; the diggings; alike by weight",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/71574/pg71574-images.html"
+    },
+    {
+     "claim": "Context: at home a dollar bought several dozen eggs",
+     "result": "ok",
+     "source": "https://thosewerethedays.substack.com/p/grocery-and-other-retail-prices-in",
+     "note": "20 cents a dozen in 1860 gives five dozen. No figure for 1849 was found."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong and no wrong choice is right. The three errors are small and each has a one-line fix: a coin of 24 livres, not 25; 'less' money in France, not 'much less'; 'hardest' is not Franklin's word. Two French questions lean on fixed sums still being paid at face value late in 1795, after a law of June 1795 brought in a scale; moving both to the spring of 1795 closes it. Mises.org, World History Encyclopedia and the University of Chicago journals refused automated reading, and Founders Online came back empty, so those texts were checked on other pages. The facts sheet repeats two slips: F9 calls the louis '25 francs' (true to White, but it is not 25 livres), and F16 does not give the year the suit was filed."
+}
