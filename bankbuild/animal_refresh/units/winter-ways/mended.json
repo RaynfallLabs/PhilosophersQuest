@@ -1,0 +1,74 @@
+{
+ "da18b7a61d": {
+  "first": {
+   "question": "The caribou of the Porcupine herd spend the winter in the mountains of northern Alaska and Canada. Each spring many of them set out and walk hundreds of kilometres north, to the open tundra beside the Arctic Ocean. Why do they go?",
+   "answer": "To give birth to their calves",
+   "choices": [
+    "To give birth to their calves",
+    "To find their mates for the year",
+    "To dig for lichens under the snow",
+    "To find warmer summer weather"
+   ],
+   "context": "The pregnant cows lead the way north and give birth on the open tundra in late May and early June, in the same area year after year, and the bulls follow later in the summer. Caribou mate in the autumn, not the spring."
+  },
+  "first_hash": "836c6c68b8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "836c6c68b8",
+    "was": {
+     "question": "The caribou of the Porcupine herd spend the winter in the mountains of northern Alaska and Canada. Each spring many of them set out and walk hundreds of kilometres north, to the open tundra beside the Arctic Ocean. Why do they go?",
+     "answer": "To give birth to their calves",
+     "choices": [
+      "To give birth to their calves",
+      "To find their mates for the year",
+      "To dig for lichens under the snow",
+      "To find warmer summer weather"
+     ],
+     "context": "The pregnant cows lead the way north and give birth on the open tundra in late May and early June, in the same area year after year, and the bulls follow later in the summer. Caribou mate in the autumn, not the spring."
+    },
+    "why": "Mating fitted as well, and no reason was given for so long a walk; the stem now says that the females go first, that the males stay away until summer, and what makes the plain safer."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who goes first and what the coast has: 'The cows lead the way. In the mountains there are many wolves and bears; on the open coast there are few, and fresh green shoots come up in early June.' And say that the herd mates in autumn, or finding mates fits as well."
+  }
+ },
+ "0c1a9ad9ac": {
+  "first": {
+   "question": "A black bear mother crawls into a den in a hollow tree in late autumn and sleeps there all winter. When are her cubs born?",
+   "answer": "In midwinter, while she is in her den",
+   "choices": [
+    "In midwinter, while she is in her den",
+    "In spring, soon after she leaves her den",
+    "In summer, out among the berry bushes",
+    "In autumn, before she goes into her den"
+   ],
+   "context": "Black bear cubs are born in January or February while their mother sleeps out the winter in her den. Each newborn cub is blind and almost hairless and weighs less than half a kilogram, and the cubs nurse in the den until the family comes out in spring."
+  },
+  "first_hash": "2471a26572",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2471a26572",
+    "was": {
+     "question": "A black bear mother crawls into a den in a hollow tree in late autumn and sleeps there all winter. When are her cubs born?",
+     "answer": "In midwinter, while she is in her den",
+     "choices": [
+      "In midwinter, while she is in her den",
+      "In spring, soon after she leaves her den",
+      "In summer, out among the berry bushes",
+      "In autumn, before she goes into her den"
+     ],
+     "context": "Black bear cubs are born in January or February while their mother sleeps out the winter in her den. Each newborn cub is blind and almost hairless and weighs less than half a kilogram, and the cubs nurse in the den until the family comes out in spring."
+    },
+    "why": "Spring fitted what the stem told; it now shows the mother going in alone and coming out with cubs far too big to be newborn."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Spring fits what is told, and the stem even says that she sleeps all winter. Give the reason that leads to it: 'When she walks out in April, her cubs walk out behind her, already bigger than a kitten and able to climb; a newborn cub is blind and weighs less than a can of soup.'"
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "de6bd0ef99": {
+  "first": {
+   "question": "A white-tailed deer is a plant-eater that finds its meals in forests, on farms and even in towns. What makes up most of its food?",
+   "answer": "Leaves and twigs from bushes",
+   "choices": [
+    "Leaves and twigs from bushes",
+    "Grass from fields and lawns",
+    "Moss and lichens from rocks",
+    "Roots dug up from the soil"
+   ],
+   "context": "A white-tailed deer is a browser: it nibbles the tender tips, leaves and twigs of shrubs and trees, the leaves of weeds and wildflowers, and acorns in autumn. Grass is only a small part of its food, unlike a cow's."
+  },
+  "first_hash": "6a8f0d5eb2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6a8f0d5eb2",
+    "was": {
+     "question": "A white-tailed deer is a plant-eater that finds its meals in forests, on farms and even in towns. What makes up most of its food?",
+     "answer": "Leaves and twigs from bushes",
+     "choices": [
+      "Leaves and twigs from bushes",
+      "Grass from fields and lawns",
+      "Moss and lichens from rocks",
+      "Roots dug up from the soil"
+     ],
+     "context": "A white-tailed deer is a browser: it nibbles the tender tips, leaves and twigs of shrubs and trees, the leaves of weeds and wildflowers, and acorns in autumn. Grass is only a small part of its food, unlike a cow's."
+    },
+    "why": "Farms and towns pointed to grass and nothing spoke against it; the stem now says why a deer cannot live as a cow does and how it feeds, and a live wrong choice replaces grass."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Farms and towns make every reader think of fields and lawns, and nothing speaks against grass. Say how it feeds: 'Unlike a cow, it cannot live on tough grass; its narrow mouth nips off soft pieces one at a time, often at the height of its head.'"
+  }
+ },
+ "42c1d61a10": {
+  "first": {
+   "question": "A honey badger trots across the Kalahari Desert, looking for its next meal. What makes up most of its food?",
+   "answer": "Mice and lizards from their burrows",
+   "choices": [
+    "Mice and lizards from their burrows",
+    "Honey and grubs from bees' nests",
+    "Berries and roots of desert plants",
+    "Meat left over from lions' kills"
+   ],
+   "context": "Honey badgers in the Kalahari live mostly on rodents, lizards and scorpions that they dig out of their burrows, and they kill snakes as deadly as cobras. Honey and bee grubs make up only a small part of their food, along with some berries and roots."
+  },
+  "first_hash": "5b3d0d52ba",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5b3d0d52ba",
+    "was": {
+     "question": "A honey badger trots across the Kalahari Desert, looking for its next meal. What makes up most of its food?",
+     "answer": "Mice and lizards from their burrows",
+     "choices": [
+      "Mice and lizards from their burrows",
+      "Honey and grubs from bees' nests",
+      "Berries and roots of desert plants",
+      "Meat left over from lions' kills"
+     ],
+     "context": "Honey badgers in the Kalahari live mostly on rodents, lizards and scorpions that they dig out of their burrows, and they kill snakes as deadly as cobras. Honey and bee grubs make up only a small part of their food, along with some berries and roots."
+    },
+    "why": "The name said honey and nothing spoke against it; the stem now tells that surprise and gives the nose and the digging claws that lead to the burrows."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The name says honey and nothing in the stem speaks against it. Say that it has long digging claws and a keen nose, and that bees' nests are few and far apart in the desert, though it will raid one when it can."
+  }
+ },
+ "a0225d48a5": {
+  "first": {
+   "question": "A spotted hyena lopes across the Serengeti at dusk with the rest of its clan. Where does most of its food come from?",
+   "answer": "Animals it hunts and kills",
+   "choices": [
+    "Animals it hunts and kills",
+    "Leftovers from lions' kills",
+    "Termites it licks up at night",
+    "Animals found already dead"
+   ],
+   "context": "Spotted hyenas are skilled hunters that run down wildebeest, zebras and gazelles, and in places like the Serengeti they kill most of what they eat. They scavenge too, but the picture of the hyena as a mere eater of leftovers is wrong. It is the hyena's small cousin, the aardwolf, that lives on termites."
+  },
+  "first_hash": "9df2f4e009",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9df2f4e009",
+    "was": {
+     "question": "A spotted hyena lopes across the Serengeti at dusk with the rest of its clan. Where does most of its food come from?",
+     "answer": "Animals it hunts and kills",
+     "choices": [
+      "Animals it hunts and kills",
+      "Leftovers from lions' kills",
+      "Termites it licks up at night",
+      "Animals found already dead"
+     ],
+     "context": "Spotted hyenas are skilled hunters that run down wildebeest, zebras and gazelles, and in places like the Serengeti they kill most of what they eat. They scavenge too, but the picture of the hyena as a mere eater of leftovers is wrong. It is the hyena's small cousin, the aardwolf, that lives on termites."
+    },
+    "why": "Leftovers and dead animals fitted as well as hunting; the stem now tells the common belief and that it is wrong, and gives the running and the clan that lead to the answer."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Tell what people believed and how it was checked: for a long time hyenas were thought to live on what others left; then a scientist followed the clans night after night and wrote down every meal. What did he learn about where most of their food comes from?"
+  }
+ }
+}

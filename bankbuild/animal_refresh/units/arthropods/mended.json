@@ -1,0 +1,146 @@
+{
+ "772236276e": {
+  "first": {
+   "question": "A tick hatches from its egg on six tiny legs. Which group of animals does a tick belong to?",
+   "answer": "Arachnids",
+   "choices": [
+    "Arachnids",
+    "Insects",
+    "Crustaceans",
+    "Centipedes"
+   ],
+   "context": "A tick is an arachnid, grouped with the mites and kin to spiders and scorpions. It gains a fourth pair of legs when it first molts, and a grown tick has eight legs and no antennae. People often mistake ticks for insects."
+  },
+  "first_hash": "f0a8f1cf26",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f0a8f1cf26",
+    "was": {
+     "question": "A tick hatches from its egg on six tiny legs. Which group of animals does a tick belong to?",
+     "answer": "Arachnids",
+     "choices": [
+      "Arachnids",
+      "Insects",
+      "Crustaceans",
+      "Centipedes"
+     ],
+     "context": "A tick is an arachnid, grouped with the mites and kin to spiders and scorpions. It gains a fourth pair of legs when it first molts, and a grown tick has eight legs and no antennae. People often mistake ticks for insects."
+    },
+    "why": "Six legs, the only clue, is the rule for insects; the stem now finishes the story of the legs."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Finish the story of the legs: a newly hatched tick has six, but after its first meal of blood it sheds its skin and comes out with two more. The only fact in the stem, six legs, is the very rule that a kid is taught for insects."
+  }
+ },
+ "c10531d129": {
+  "first": {
+   "question": "A horseshoe crab crawls up a beach in late spring to lay its eggs in the sand, its domed shell wet from the waves. Which animals are its closest kin?",
+   "answer": "Spiders and scorpions",
+   "choices": [
+    "Spiders and scorpions",
+    "Crabs and lobsters",
+    "Clams and snails",
+    "Beetles and cockroaches"
+   ],
+   "context": "Despite its name, the horseshoe crab is not a crab or any other crustacean. Like spiders and scorpions it has no antennae, and its first pair of limbs are chelicerae, small feeding limbs by its mouth (pincers in a horseshoe crab or a scorpion, fangs in a spider), so it belongs with them among the chelicerates."
+  },
+  "first_hash": "bf0c58cd05",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bf0c58cd05",
+    "was": {
+     "question": "A horseshoe crab crawls up a beach in late spring to lay its eggs in the sand, its domed shell wet from the waves. Which animals are its closest kin?",
+     "answer": "Spiders and scorpions",
+     "choices": [
+      "Spiders and scorpions",
+      "Crabs and lobsters",
+      "Clams and snails",
+      "Beetles and cockroaches"
+     ],
+     "context": "Despite its name, the horseshoe crab is not a crab or any other crustacean. Like spiders and scorpions it has no antennae, and its first pair of limbs are chelicerae, small feeding limbs by its mouth (pincers in a horseshoe crab or a scorpion, fangs in a spider), so it belongs with them among the chelicerates."
+    },
+    "why": "The name, the shell and the beach all said crab; the stem now says that it is no true crab and gives the missing feelers, and a live choice replaces the crabs."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The name, the shell and the beach all say 'crabs and lobsters', and nothing told says otherwise. Say that it is no true crab: it has no feelers, and beside its mouth is a pair of small pincers such as no crab has."
+  }
+ },
+ "4551e39360": {
+  "first": {
+   "question": "A young barnacle glues itself head-first to a rock and stays there for life, walled inside a little cone of hard plates. When the tide washes over it, a trapdoor at the top opens. How does it catch its food?",
+   "answer": "It sweeps the water with feathery legs",
+   "choices": [
+    "It sweeps the water with feathery legs",
+    "It stings drifting prey with tentacles",
+    "It scrapes algae off the rock",
+    "It sucks water in through a siphon"
+   ],
+   "context": "A barnacle is a crustacean, kin to crabs and shrimp, lying upside down in its shell with its forehead glued to the rock. It combs tiny drifting food from the water with its feathery legs and sweeps it to its mouth. Limpets scrape algae, anemones sting with tentacles and clams draw in water through siphons."
+  },
+  "first_hash": "65fc1532bb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "65fc1532bb",
+    "was": {
+     "question": "A young barnacle glues itself head-first to a rock and stays there for life, walled inside a little cone of hard plates. When the tide washes over it, a trapdoor at the top opens. How does it catch its food?",
+     "answer": "It sweeps the water with feathery legs",
+     "choices": [
+      "It sweeps the water with feathery legs",
+      "It stings drifting prey with tentacles",
+      "It scrapes algae off the rock",
+      "It sucks water in through a siphon"
+     ],
+     "context": "A barnacle is a crustacean, kin to crabs and shrimp, lying upside down in its shell with its forehead glued to the rock. It combs tiny drifting food from the water with its feathery legs and sweeps it to its mouth. Limpets scrape algae, anemones sting with tentacles and clams draw in water through siphons."
+    },
+    "why": "The reader was never told what a barnacle is and thought of a clam; the stem now makes it a cousin of crabs, upside down, with drifting food to catch."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "I am never told what sort of animal a barnacle is, and a shut shell on a rock sounds like a clam or a mussel, which do suck water in. Say that it is a kin of crabs and shrimps, not of clams, and that it eats the tiny life that drifts by; then 'glued head-first' leads to the answer."
+  }
+ },
+ "2f8c3035d5": {
+  "first": {
+   "question": "A house centipede dashes across a basement floor and seizes a cockroach, and its venom soon stills the struggling roach. Which part of the centipede injects the venom?",
+   "answer": "Its first pair of legs",
+   "choices": [
+    "Its first pair of legs",
+    "Its long last pair of legs",
+    "A stinger at its tail end",
+    "Its two long antennae"
+   ],
+   "context": "A centipede's first pair of legs has become a pair of curved venom claws just behind its head, with venom glands running to their tips; no other animal has them. Its long last legs are not used for walking, and its long antennae sense touch and smell; neither carries venom."
+  },
+  "first_hash": "544ab932f1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "544ab932f1",
+    "was": {
+     "question": "A house centipede dashes across a basement floor and seizes a cockroach, and its venom soon stills the struggling roach. Which part of the centipede injects the venom?",
+     "answer": "Its first pair of legs",
+     "choices": [
+      "Its first pair of legs",
+      "Its long last pair of legs",
+      "A stinger at its tail end",
+      "Its two long antennae"
+     ],
+     "context": "A centipede's first pair of legs has become a pair of curved venom claws just behind its head, with venom glands running to their tips; no other animal has them. Its long last legs are not used for walking, and its long antennae sense touch and smell; neither carries venom."
+    },
+    "why": "A sting at the tail fitted just as well and the answer raised how a leg can inject venom; the stem now tells of the leg claws near the mouth and asks which legs they are."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A sting at the tail fits just as well. Say that a centipede has no sting at its tail, that its jaws only chew, and that it grabs its prey close under its head; or tell that a pair of its limbs turned into hollow claws long ago and ask which pair."
+  }
+ }
+}
