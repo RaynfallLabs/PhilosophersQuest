@@ -113,5 +113,29 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b16"
+ },
+ "1bea4ae215": {
+  "retell": "A bird that lived beside the last dinosaurs dived after fish and kicked with its feet, and it had a thin pointed beak; which living birds are nearest to it?",
+  "guessed": [
+   "what in the bones tells its kin, for the beak and the diving only tell how it lived",
+   "whether I should trust the way of life as a clue to kin"
+  ],
+  "could_be": [
+   "loons",
+   "grebes",
+   "cormorants",
+   "penguins",
+   "ducks and geese"
+  ],
+  "fits": {
+   "Loons and grebes": "could be, and it is the best fit: thin pointed beak, dives after fish, kicks with its feet",
+   "Penguins and petrels": "could be by the place, Antarctica, though penguins swim with their wings",
+   "Ducks and geese": "could be only if something in the bones says so; the beak in the stem speaks against it",
+   "Cormorants and gannets": "could be: cormorants chase fish underwater by kicking with their feet"
+  },
+  "left_asking": "How can a pointed-beaked diver that kicks after fish be a cousin of ducks, and what in the bones shows it?",
+  "verdict": "gap",
+  "needs": "Every clue leads to loons and grebes. Tell the surprise (it lived like a loon, yet its skull puts it by the ducks and geese) and ask why it looks so like a loon, or name what in the skull or brain showed its kin.",
+  "batch": "s1_b23"
  }
 }

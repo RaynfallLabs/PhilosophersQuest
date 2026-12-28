@@ -114,5 +114,50 @@
   "verdict": "thin",
   "needs": "Segments in a row fit woodlice and crabs as well. Say that it has no jointed legs and no hard shell, only a soft body with a pair of bristly stumps on each segment.",
   "batch": "s1_b21"
+ },
+ "3aff876d7a": {
+  "retell": "Of four sea animals that sit fixed in one place and catch food from the current, one has a left side and a right side as a fish has; the others must be round or five-sided or have no shape.",
+  "guessed": [
+   "which four animals: the choices must tell"
+  ],
+  "could_be": [
+   "a barnacle",
+   "a lamp shell",
+   "a mussel",
+   "a sea squirt"
+  ],
+  "fits": {
+   "A breadcrumb sponge": "no, because a sponge has no set shape",
+   "A stalked sea lily": "no, because it is built in fives like its kin the starfish",
+   "A beadlet anemone": "no, because it is round, with many lines through the middle",
+   "An acorn barnacle": "could be: it is kin to crabs, inside its cone"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b23"
+ },
+ "e2109188c2": {
+  "retell": "A long-legged creature walks on a wall and eats bits; how is its body put together?",
+  "guessed": [
+   "that it looks like a spider but is not one",
+   "that 'built' means how many parts the body has"
+  ],
+  "could_be": [
+   "one rounded piece with no waist",
+   "two parts like a spider's",
+   "three parts like an insect's",
+   "with silk glands or fangs or none"
+  ],
+  "fits": {
+   "In one oval piece, with no waist": "could be only if I know that this is not a spider; the stem does not say so",
+   "In many segments, each with legs": "no, because it has only eight legs",
+   "In three parts: head, thorax, abdomen": "no, because that is an insect, with six legs",
+   "In two parts, joined by a thin waist": "could be, and it is the best fit: eight long thin legs on a wall says spider"
+  },
+  "left_asking": "Then what is it, if it is not a spider?",
+  "verdict": "gap",
+  "needs": "Say that it is the daddy longlegs, that it is often taken for a spider and is not one, and ask what in its body shows that. As told, eight long thin legs on a wall says spider, and a spider has two parts.",
+  "batch": "s1_b24"
  }
 }

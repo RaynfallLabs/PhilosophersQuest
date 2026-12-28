@@ -83,8 +83,8 @@ def batches(b: Bank, rnd: str, size: int = 40) -> None:
         rel = b.scene.relative_to(ROOT).as_posix()
         (b.scene / f'{name}_brief.md').write_text(f"""# Brief: scene reader, batch {name} ({len(qs)} questions)
 
-Read `{b.spec('SCENE.md')}` and follow it exactly.{b.notes()}
-
+Read `{b.spec('SCENE.md')}` and follow it exactly.
+{b.reader_notes()}
 1. Read `{rel}/{name}_sheet_A.txt` (the stems alone). Write `{rel}/{name}_notes_A.json`.
 2. Run `py -m bankbuild.mending.scene {b.subject} next {name}`: it writes `{name}_sheet_B.txt` (the choices).
    Read it and write `{rel}/{name}_notes_B.json`.

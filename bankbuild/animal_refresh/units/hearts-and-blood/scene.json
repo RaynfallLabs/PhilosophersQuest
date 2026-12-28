@@ -155,5 +155,28 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b14"
+ },
+ "94e96bb5b6": {
+  "retell": "A goldfish rests in a pond; its heart has two chambers; I am asked what kind of blood is in it.",
+  "guessed": [
+   "that 'kind' means rich or poor in oxygen, or warm or cold",
+   "the path of the blood: heart, gills, body, heart"
+  ],
+  "could_be": [
+   "blood poor in oxygen",
+   "blood rich in oxygen",
+   "a mix of the two",
+   "cold blood"
+  ],
+  "fits": {
+   "Only blood that is low in oxygen": "could be, if the blood goes from the heart to the gills first; the stem does not give its path",
+   "Only blood that is rich in oxygen": "could be, if the gills came before the heart",
+   "Rich and poor blood, mixed together": "could be: a heart with so few rooms looks as if it must mix them, as a frog's does",
+   "Rich and poor blood, kept apart": "could be: two chambers, one for each kind, is what the stem seems to hint"
+  },
+  "left_asking": "Then where does the blood get its oxygen?",
+  "verdict": "gap",
+  "needs": "Give the path: a fish's blood goes round in one loop, from the heart to the gills, on to the body and back to the heart. 'Two chambers' alone hints at two kinds of blood, mixed or kept apart, and 'what kind of blood' could mean anything.",
+  "batch": "s1_b23"
  }
 }

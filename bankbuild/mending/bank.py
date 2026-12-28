@@ -40,6 +40,12 @@ class Bank:
         return (own if own.exists() else HERE / 'specs' / name).relative_to(ROOT).as_posix()
 
     def notes(self) -> str:
-        """The bank's own page for readers, menders and checkers, when it has one."""
+        """The bank's own page for menders and checkers, when it has one."""
         p = self.here / 'specs' / 'MENDING_NOTES.md'
         return f' Then read `{p.relative_to(ROOT).as_posix()}`, what is special to this bank.' if p.exists() else ''
+
+    def reader_notes(self) -> str:
+        """That page's part for the blind reader, given whole: the rest of the page names answers."""
+        p = self.here / 'specs' / 'MENDING_NOTES.md'
+        part = p.read_text(encoding='utf-8').split('## For the reader\n', 1)[1].split('\n## ', 1)[0] if p.exists() else ''
+        return f'\nWhat is special to this bank ({self.subject}):\n\n{part.strip()}\n' if part else ''

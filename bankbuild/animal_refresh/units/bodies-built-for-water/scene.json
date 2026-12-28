@@ -117,5 +117,48 @@
   "verdict": "thin",
   "needs": "The lateral line is used as if known, and touch or electricity fits without it. Say that it is a row of tiny hair-tipped sense organs in the skin along each side of a fish, and that the fish in the school did not touch one another.",
   "batch": "s1_b22"
+ },
+ "aceeea2a39": {
+  "retell": "In a cod's gills the water goes one way and the blood the other, and that gets more oxygen in than if both went the same way; why?",
+  "guessed": [
+   "that oxygen moves only from where there is more to where there is less"
+  ],
+  "could_be": [
+   "all along the plate the water has more oxygen than the blood beside it",
+   "the blood stays longer",
+   "the water is slowed",
+   "more blood is pushed through"
+  ],
+  "fits": {
+   "Its blood meets oxygen-richer water all along the plate": "could be: oxygen goes from more to less, so the difference has to last all the way",
+   "The oncoming water stirs the blood, mixing oxygen in": "no, because the blood is inside the plate and the water does not touch it",
+   "Its blood moves more slowly, giving oxygen more time": "no, because the direction does not change the speed of blood inside a vessel",
+   "The water pushes harder, pressing oxygen into the blood": "no, because oxygen crosses by diffusion and is not pressed in"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b24"
+ },
+ "c4f2852444": {
+  "retell": "A seabird drinks seawater and gets rid of the salt through glands and a dripping brine; how salty is the brine?",
+  "guessed": [
+   "that to gain any water the brine must hold more salt than the sea"
+  ],
+  "could_be": [
+   "saltier than seawater",
+   "as salty as seawater",
+   "a number such as 5 percent or 10 percent"
+  ],
+  "fits": {
+   "About 1 percent, far less salty than the sea": "no, because then the salt would build up in its body",
+   "About 5 percent, saltier than the sea": "could be: it must throw out more salt than it drinks for each drop of water, or it gains no water",
+   "About 2 percent, less salty than the sea": "no, by the same reasoning",
+   "About 3.5 percent, as salty as the sea": "no, because then it would have no water left over"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b24"
  }
 }
