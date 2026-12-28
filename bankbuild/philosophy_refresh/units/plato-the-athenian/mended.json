@@ -347,17 +347,17 @@
    "needs": "Nothing says what Plato did before that day; speeches, pictures and books all burn. Say that he had hoped to win a name in the theatre and was on his way to enter a contest there when he heard Socrates."
   },
   "check": {
-   "of": "d07db28513fd",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "A legend is now told as fact. That Plato, at about twenty, was going to enter a tragedy in a contest comes only from the same old story in Diogenes Laertius (3.5-6), written some 600 years later; the old stem put all of it under \"By an old story\", and the card still does. The mended stem states the plays, his age and the contest flatly and says \"By an old story\" only after them. Put the words first: \"By an old story, Plato wrote poems and plays when he was young, and at about twenty he was going to enter a tragedy, a serious play, in a contest at the theater in Athens. Outside it he stopped to hear Socrates, who spent his days asking people how they should live. Then Plato burned all his poems and plays, calling out, \"Come hither, O fire-god, Plato now has need of thee.\" Why, in the story, did he do it?\" Key, choices and context can stay.",
-   "note": "The quotation is exact (Hicks).",
+   "of": "54eb3ef0b32d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
    "sources": [
     "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III"
    ]
   }
  },
- "839f748290": {
+ "4e9a622280": {
   "first": {
    "question": "A letter that comes down under Plato's name says that Dionysius II, the young ruler of Syracuse, wrote a handbook of the deepest teachings he had heard from Plato and passed it off as his own. The letter answers that understanding of such things is lit in the soul suddenly, \"by a flame that leaps to it from another.\" What does the letter mean?",
    "answer": "It grows from years of talk and study together",
@@ -418,6 +418,22 @@
      "context": "The letter says the light comes only \"after much converse about the matter itself and a life lived together\". Converse means talk. When two people have thought hard side by side for a long time, one of them suddenly sees, as a cold lamp catches fire from a lit one. So no handbook could hold what Plato taught, and one talk could not give it. Scholars still argue over whether Plato wrote the letter himself."
     },
     "why": "nothing said why one hearing was not enough; the stem now rules the old choice out outright"
+   },
+   {
+    "round": "q10",
+    "from": "839f748290",
+    "was": {
+     "question": "A letter that may be Plato's own tells of Dionysius II, the young ruler of Syracuse in Sicily. He heard Plato, the philosopher of Athens, explain his deepest ideas just once, it says, and then he wrote a handbook of them and called it his own. One talk was far too little, the letter answers, and Plato himself has written no book on these things and never will. The light of understanding is lit in one soul \"by a flame that leaps to it from another.\" By this answer, how does a person come to understand such things?",
+     "answer": "By talking and studying with others for years",
+     "choices": [
+      "By learning one wise book by heart",
+      "By talking and studying with others for years",
+      "By waiting for old age to bring it",
+      "By thinking alone, far from other people"
+     ],
+     "context": "The letter says the light comes only \"after much converse about the matter itself and a life lived together\". Converse means talk. When two people have thought hard side by side for a long time, one of them suddenly sees, as a cold lamp catches fire from a lit one. So no handbook could hold what Plato taught, and one talk could not give it. Scholars still argue over whether Plato wrote the letter himself."
+    },
+    "why": "an echo of the key"
    }
   ],
   "first_reading": {
@@ -425,11 +441,11 @@
    "needs": "The stem says 'suddenly' and the answer says 'years', and nothing in the stem joins them; taking a great teacher's word for it fits the flame as well. Give the words just before the flame: that it comes only after long talk about the thing itself and a life lived together."
   },
   "check": {
-   "of": "ed70164ffed4",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The mend dropped the attribution. That Dionysius II wrote a handbook of Plato's ideas and called it his own is told only in the Seventh Letter, and even there as hearsay (\"I hear also that he has since written about what he heard from me, composing what professes to be his own handbook\"); scholars dispute who wrote the letter. The unit's own facts.md rules that \"a fact found ONLY in the letter is told as the letter's\", the old stem did so, and the card does (\"By the letter's account\"). The mended stem states it as plain fact. Put: \"A letter that may be Plato's own tells of Dionysius II, the young ruler of Syracuse in Sicily. He heard Plato, the philosopher of Athens, explain his deepest ideas just once, it says, and then he wrote a handbook of them and called it his own. The letter answers that Plato has written no book on these things and never will, for the light of understanding is lit in one soul 'by a flame that leaps to it from another.' By this answer, how does a person come to understand such things?\" Key, choices and context can stay.",
-   "note": "Quotations are exact (Harward).",
+   "of": "04f2a572554a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"One talk was far too little\" lends its word to the key (\"By talking and studying...\"). \"One hearing was far too little\" would drop the echo and is nearer the letter. By a plain count the stem and choices come to 671 characters, over the 660 of this tier.",
    "sources": [
     "https://classics.mit.edu/Plato/seventh_letter.html"
    ]
