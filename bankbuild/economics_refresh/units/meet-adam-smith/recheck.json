@@ -1,0 +1,82 @@
+{
+ "unit": "meet-adam-smith",
+ "questions": {
+  "16acf277b2": {
+   "verdict": "pass",
+   "why": "The half-true choice is gone; saving is ruled out, since he spends the money on food and trades the coat.",
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=5"
+   ]
+  },
+  "55a5dbcd22": {
+   "verdict": "pass",
+   "why": "The Declaration now does work, and no choice falls to the quotation alone. Quotation confirmed.",
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=34",
+    "https://www.archives.gov/founding-docs/declaration-transcript"
+   ]
+  },
+  "4c6fb9d828": {
+   "verdict": "pass",
+   "why": "The herds are in the context, the case is clear, and the key is Smith's (money is good only for purchasing; the needless kitchen pots). The first guess, yes, is live.",
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=26"
+   ]
+  },
+  "6ee9e036a3": {
+   "verdict": "pass",
+   "why": "'Each' and 'the two sides' leave one reading and one right choice; the coat is that of the young man next to him, as Rae prints it.",
+   "sources": [
+    "https://www.econlib.org/library/YPDBooks/Rae/raeLS.html?chapter_num=12"
+   ]
+  },
+  "ef814fb35b": {
+   "verdict": "pass",
+   "why": "Sound: Smith names skill first, whatever the soil or climate. The scene reader's thin is real: 'how much it has' could mean gold, so the gold choice was not closed. Smith is speaking of the necessaries and conveniences of life, and the mend says so.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "how much it has depends",
+     "new": "how much its people have to eat, wear and use depends"
+    }
+   ],
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN1.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "how much it has depends",
+     "new": "how much its people have to eat, wear and use depends"
+    }
+   ],
+   "was": "e256cf2909"
+  },
+  "a39acaef1c": {
+   "verdict": "pass",
+   "why": "Facts hold: customs commissioner from January 1778, studies 'entirely suspended' at first (Stewart), the slow workman letter of 1788. 'Sooner' is now closed. The mend only straightens a clause that a 6th grader would trip on.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "he once wrote, who redid everything",
+     "new": "he once wrote, and he redid everything"
+    }
+   ],
+   "sources": [
+    "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/scottish/adamsmith.html",
+    "https://www.econlib.org/library/YPDBooks/Rae/raeLS.html?chapter_num=21",
+    "https://www.econlib.org/library/YPDBooks/Rae/raeLS.html?chapter_num=22",
+    "https://www.econlib.org/library/YPDBooks/Rae/raeLS.html?chapter_num=17",
+    "https://www.econlib.org/library/YPDBooks/Rae/raeLS.html?chapter_num=12"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "he once wrote, who redid everything",
+     "new": "he once wrote, and he redid everything"
+    }
+   ],
+   "was": "7786b8a01f"
+  }
+ }
+}
