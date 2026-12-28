@@ -282,6 +282,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Tell the reasoning and ask for the verdict: the single-celled relatives have the old groupings; sponges and all other animals share the same fused and mixed ones; comb jellies still have the old ones. Which branch split off first? As it is, the answer and its mirror image, sponges kept what comb jellies mixed, fit the stem equally."
+  },
+  "check": {
+   "of": "78d50c0b78d4",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232365",
+    "https://qb3.berkeley.edu/research-news/did-the-first-animal-look-like-a-sponge-or-a-comb-jelly-the-debate-continues/"
+   ]
   }
  },
  "727682ae8b": {
@@ -334,6 +344,26 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the grown star has two faces, a mouth side pressed to the rock and an upper side with the anus, that each half of the larva makes one of them, and give a clue to which: for instance that the larva's first tube feet, or its new mouth, form on its left."
+  },
+  "check": {
+   "of": "c914d707a0d8",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "The question holds for the common sea star that it now names. The card still tells the same story of any sea star, though some kinds brood their young with no drifting larva and some have no anus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brachiolaria",
+    "https://en.wikipedia.org/wiki/Common_starfish",
+    "https://en.wikipedia.org/wiki/Starfish",
+    "https://lanwebs.lander.edu/faculty/rsfox/invertebrates/asterias.html"
+   ],
+   "fix": [
+    [
+     "card: A sea star looks built around a center like a jellyfish,",
+     "The common sea star looks built around a center like a jellyfish,",
+     "not true of every kind"
+    ]
+   ]
   }
  },
  "76590ab2dc": {
@@ -388,23 +418,14 @@
    "needs": "Lancelet is used as if known (a small fishlike sea animal, near kin of the backboned animals), and nothing is told of how an embryo grows. Add that each begins as a hollow ball that folds inward at one place to make a gut."
   },
   "check": {
-   "of": "f092c0b9f357",
-   "round": "k5",
+   "of": "1a5c86a36cff",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
-   "note": "The first opening becomes the larva's anus; the grown star's anus is a new one that forms when the larva settles, as the unit's other sea star question says.",
    "sources": [
+    "https://lanwebs.lander.edu/faculty/rsfox/invertebrates/asterias.html",
     "https://en.wikipedia.org/wiki/Protostome",
-    "https://openstax.org/books/biology-2e/pages/27-2-features-used-to-classify-animals",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7978419",
     "https://en.wikipedia.org/wiki/Brachiolaria"
-   ],
-   "fix": [
-    [
-     "and the first is left to be the anus.",
-     "and the first is left to be the larva's anus.",
-     "the grown star's is new"
-    ]
    ]
   }
  }

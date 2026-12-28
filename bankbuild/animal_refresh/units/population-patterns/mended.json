@@ -279,6 +279,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four are sensible guesses and nothing told decides. Tell the surprise (the chance was about one in two each year at any age) and ask why: cats, hawks, cold and hunger take robins long before old age can."
+  },
+  "check": {
+   "of": "81a64e12390e",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/biostor-199533/biostor-199533_djvu.txt"
+   ]
   }
  },
  "49be1e8aa4": {
@@ -326,6 +335,22 @@
      "context": "Least weasels make up fewer than two in five of the vole hunters there. When they alone were cut down, the voles still had many other enemies. Only when stoats, kestrels and owls were cut down too did the voles hold up. The argument is not over, though. Xavier Lambin's team counted field voles every month for ten years, and it holds that the cycle is driven by how long the voles go on breeding each year, not by how many of them are killed."
     },
     "why": "the paper only suggests it"
+   },
+   {
+    "round": "p20",
+    "from": "49be1e8aa4",
+    "was": {
+     "question": "Voles are small, short-tailed rodents. In western Finland their numbers climb and then crash every three to five years. Least weasels, the smallest of all carnivores, eat voles, and their own numbers rise and fall about a year behind. Erkki Korpimäki's team wanted to know whether hunters bring on the crash, so it made two tests, each at a time when the voles were falling. In 1992 the team cut down the number of least weasels in some areas. The voles there went on falling, just as they did in areas left alone. In 1995 it cut down the stoats, kestrels and owls along with the least weasels. That time, in those areas, the crash did not come the next summer. What did the team conclude brings on the crash?",
+     "answer": "Several kinds of hunter together",
+     "choices": [
+      "Several kinds of hunter together",
+      "The least weasels by themselves",
+      "Hunger, with or without hunters",
+      "Disease, with or without hunters"
+     ],
+     "context": "Least weasels make up fewer than two in five of the vole hunters there. When they alone were cut down, the voles still had many other enemies. Only when stoats, kestrels and owls were cut down too did the voles hold up. The argument is not over, though. Xavier Lambin's team counted field voles every month for ten years, and it argues that the cycle is driven by how long the voles go on breeding each year, not by how many of them are killed."
+    },
+    "why": "one English forest, not Finland"
    }
   ],
   "first_reading": {
@@ -333,25 +358,25 @@
    "needs": "Say what was being tested and what else was there: 'Weasels eat voles, and the team wanted to know whether weasels alone cause the crash. Owls, hawks, foxes and stoats still hunted in the same fields.' As told, the weasels' lag points to a wrong choice, and the answer only raises the real question."
   },
   "check": {
-   "of": "1d1342f2a54b",
-   "round": "k5",
+   "of": "131e572498e8",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
-   "note": "Lambin's paper says its results 'suggest' the breeding season, not predation, so 'argues' is nearer than 'holds'. In the card, stoats are weasels too, and small weasels and stoats together make most of the kills: say 'least weasels'.",
+   "note": "Lambin's team watched one population, in Kielder Forest in northern England, and says itself that \"no definite answer can be given until similar work is carried out in other systems\". The context reads as if the count told of the Finnish cycle.",
    "sources": [
     "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12059622/fullTextXML",
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Density-dependent%20recruitment%20but%20not%20survival%20drives%20cyclic%20dynamics%20in%20a%20field%20vole%20population%22&resultType=core&format=json"
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12519211/fullTextXML"
    ],
    "fix": [
     [
-     "and it holds that the cycle is driven by",
-     "and it argues that the cycle is driven by",
-     "the paper only suggests it"
+     "counted field voles every month for ten years, and it argues that the cycle is driven by",
+     "counted field voles in one forest in England every month for ten years, and it argues that the cycle there is driven by",
+     "one English forest, not Finland"
     ],
     [
-     "card: Weasels are under two in five of the vole hunters there.",
-     "Least weasels are under two in five of the vole hunters there.",
-     "stoats are weasels too"
+     "card: Xavier Lambin's team blames the breeding season's length instead,",
+     "In England, Xavier Lambin's team blames the breeding season's length instead,",
+     "one English forest, not Finland"
     ]
    ]
   }

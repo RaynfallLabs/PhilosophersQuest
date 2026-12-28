@@ -355,21 +355,13 @@
    "needs": "A bare number that nothing leads to: 2, 5 and 20 all fit. Tell that five bulls did nearly all the mating, and ask how they managed it or what became of the other bulls; or give the size and number of the harems so that it can be worked out."
   },
   "check": {
-   "of": "be48f6559dfc",
-   "round": "k5",
+   "of": "31da66eb91a9",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
-   "note": "The four top bulls fathered 26.7, 7.7, 23.5 and 26.9 percent, each of the pups tested in his own harem. As written, 'a quarter of them' can be read as a quarter of the pups of all four harems together.",
    "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11009102",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11009102/fullTextXML",
     "https://publishing.cdlib.org/ucpressebooks/view?docId=ft7b69p131&chunk.id=d0e756&doc.view=print"
-   ],
-   "fix": [
-    [
-     "no top bull was the father of much more than a quarter of them.",
-     "no top bull was the father of much more than a quarter of the pups tested in his own harem.",
-     "'them' was all four harems"
-    ]
    ]
   }
  }

@@ -301,27 +301,13 @@
    "needs": "Shut out the weather and hint at the cause: 'The insects jumped in by themselves on calm nights, though they cannot swim. Something living inside them has to get to water to breed.' As told, autumn floods are the first thing anyone would think of, and nothing says that the insects were sick."
   },
   "check": {
-   "of": "6b1a8262717b",
-   "round": "k5",
+   "of": "432636db850c",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
-   "note": "The 2026 study watched one small man-made pond in Nagano; the context tells it of camel crickets in general.",
    "sources": [
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1890/09-1565.1&resultType=core&format=json",
-    "https://www.nationalgeographic.com/science/article/the-great-escape",
-    "https://www.kyoto-u.ac.jp/en/research-news/2026-09-29"
-   ],
-   "fix": [
-    [
-     "In 2026 Sato and a colleague reported that camel crickets go into the water at new moon as well as at full moon,",
-     "In 2026 Sato and a colleague reported that at one pond in Japan camel crickets went into the water at new moon as well as at full moon,",
-     "one pond, not everywhere"
-    ],
-    [
-     "card: In Japan, Takuya Sato's team found that camel crickets",
-     "In Japan, Takuya Sato's team learned that camel crickets",
-     "six words shared with stem"
-    ]
+    "https://www.kyoto-u.ac.jp/en/research-news/2026-09-29",
+    "https://www.nationalgeographic.com/science/article/the-great-escape"
    ]
   }
  },
@@ -377,33 +363,14 @@
    "needs": "The hour is an odd detail that nothing in the stem leads to. Give a sign (the team thought the sun, or the heat of the day, might be the signal), or ask the better question: why does it serve the fungus that the ant dies clamped low under a leaf and not up in the treetops?"
   },
   "check": {
-   "of": "a98f0264ce82",
-   "round": "k5",
-   "verdict": "fail",
-   "why": "The stem says of the ants moved up and of those put on the forest floor that 'in neither place did the fungus grow as it should', and lets that show that the warmth and damp of the bite's place suit the fungus. A press release put it so, but the accounts that tell the two results apart say otherwise of the floor: 'the ants simply disappeared', most likely eaten or washed away by rain (Zimmer, National Geographic), most of them within a day (a later account of the paper adds that the few left grew abnormally before they too were gone). So the floor says little about warmth and damp. The test that bears the key is the other one: ants moved up into the canopy, where the fungus grew abnormally and never fully developed, against ants left in place, on which it grew normally (Scientific American). Tell that one in the stem and in the card, and tell what became of the ants on the floor in the context. The key and the wrong choices stand.",
+   "of": "26f54511354f",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://www.nationalgeographic.com/science/article/respect-for-the-fungus-overlords",
     "https://www.scientificamerican.com/article/fungus-makes-zombie-ants/",
-    "https://molecularmargin.substack.com/p/the-zombie-ant-fungus-ophiocordyceps",
-    "https://www.eurekalert.org/news-releases/535902",
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1086/603640&resultType=core&format=json"
-   ],
-   "fix": [
-    [
-     "David Hughes and his team moved some of the dead ants higher up and put others on the forest floor. In neither place did the fungus grow as it should.",
-     "David Hughes and his team moved some of the dead ants up into the treetops. There the fungus grew badly and never made its stalk, though it grew well on ants left where they had bitten.",
-     "floor ants vanished, not tested"
-    ],
-    [
-     "The team found the warmth and the damp at that height to be the best for the fungus.",
-     "The team found the warmth and the damp at the height of the bite to be the best for the fungus. Ants that they laid on the forest floor soon disappeared, probably eaten by other animals or washed away by rain.",
-     "what happened on the floor"
-    ],
-    [
-     "card: moved dead ants higher up or down to the forest floor, the fungus grew badly:",
-     "moved dead ants to the treetops, the fungus grew badly:",
-     "floor ants vanished"
-    ]
+    "https://www.eurekalert.org/news-releases/535902"
    ]
   }
  },
@@ -459,21 +426,12 @@
    "needs": "Say that birds which would pass over a snail are quick to snap up caterpillars, and that the sacs push into the parts that the snail holds up, where its skin is thin enough to see through. As told, a lure from the mouth or a wriggling foot would draw a bird just as well. The stem also calls the animal a flatworm and then, with no word of warning, 'the fluke'."
   },
   "check": {
-   "of": "f98cbd5d2ede",
-   "round": "k5",
+   "of": "aaeb8bd37979",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
-   "note": "Leucochloridium is a whole group. The green and dark brown bands and the snails that were watched belong to one kind of it, paradoxum, which the old question named.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Leucochloridium_paradoxum",
-    "https://www.discoverwildlife.com/wildlife/insects-invertebrates/green-banded-broodsac"
-   ],
-   "fix": [
-    [
-     "Leucochloridium is a flatworm that lives inside other animals.",
-     "Leucochloridium paradoxum is a flatworm that lives inside other animals.",
-     "other kinds have other bands"
-    ]
+    "https://en.wikipedia.org/wiki/Leucochloridium_paradoxum"
    ]
   }
  }

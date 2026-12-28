@@ -188,6 +188,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say how the thread is fixed: it is a hollow tube, and its near end is joined to the mouth of the capsule, so that it cannot simply slip out. Say too that the barbs lie inside the tube until it fires. As told, sliding out whole fits as well."
+  },
+  "check": {
+   "of": "a08d016c619c",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hydra_(genus)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9205923",
+    "https://sites.pitt.edu/~sshostak/cnidocyst_database/hy.at.mo.html"
+   ]
   }
  },
  "5d2e089aed": {
@@ -242,22 +253,13 @@
    "needs": "Tell the jellyfish's life first: 'A jellyfish begins as a tiny swimming larva, which settles on the bottom and grows into a small stalk. The stalk buds off medusae, the swimming bells that we call jellyfish, and in other kinds a medusa only grows old and dies.' Medusa and polyp are used as if I knew them."
   },
   "check": {
-   "of": "0e550c0af01b",
-   "round": "k5",
+   "of": "00c43d6951e6",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
-   "note": "The butterfly turned caterpillar is the usual comparison (EBSCO's article uses it). The comb jelly's change back is one team's report, and a critic has disputed that it is a true reversal, so attribute it.",
    "sources": [
-    "https://www.ebsco.com/research-starters/biology/turritopsis-dohrnii-immortal-jellyfish",
     "https://en.wikipedia.org/wiki/Turritopsis_dohrnii",
     "https://ui.adsabs.harvard.edu/abs/2024PNAS..12111499S"
-   ],
-   "fix": [
-    [
-     "though a comb jelly was added to the list in 2024.",
-     "though in 2024 two biologists reported that a comb jelly can.",
-     "one report, since disputed"
-    ]
    ]
   }
  },
@@ -311,6 +313,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that a tardigrade, or water bear, is a creature smaller than a grain of sand, and give the one fact that leads to the answer: tardigrades, arthropods and the animals in question all grow by shedding their whole skin. Without it flatworms, rotifers and earthworms fit just as well, and the finding is one no class teaches."
+  },
+  "check": {
+   "of": "1e5107bd3f05",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tardigrade"
+   ]
   }
  },
  "c8fb3e2258": {
@@ -363,6 +374,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "No class teaches this and nothing in the stem points to it. Picture the animal: 'One group, microscopic swimmers of ponds and wet moss with what look like spinning wheels on their heads, has gone without males for tens of millions of years.' Say that aphids and water fleas bear males when autumn or hard times come, so that they fall away."
+  },
+  "check": {
+   "of": "1af51c383492",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://link.springer.com/article/10.1186/gb-2000-1-3-reports0068",
+    "https://www.nsf.gov/news/arctic-rotifers-still-alive-after-24000-years",
+    "https://sciencedaily.com/releases/2021/06/210607161159.htm"
+   ]
   }
  }
 }
