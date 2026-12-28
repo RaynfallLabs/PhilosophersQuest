@@ -1,0 +1,110 @@
+{
+ "441a569f6e": {
+  "first": {
+   "question": "A Weddell seal has hauled itself out onto a small, flat floe of ice off Antarctica, out of reach of a pod of orcas nearby. How do the orcas get the seal off the ice?",
+   "answer": "They charge the floe together to raise a wave",
+   "choices": [
+    "They charge the floe together to raise a wave",
+    "They leap up onto the ice floe to grab it",
+    "They wait below until it has to dive back in",
+    "They call loudly to frighten it into the sea"
+   ],
+   "context": "Orcas of the Antarctic pack ice line up, sometimes seven abreast, and charge the floe together, and the wave they raise washes the seal into the sea or breaks the ice apart. Scientists who watched them found they picked Weddell seals almost every time, though most seals on the ice were of other kinds."
+  },
+  "first_hash": "5743b534cc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5743b534cc",
+    "was": {
+     "question": "A Weddell seal has hauled itself out onto a small, flat floe of ice off Antarctica, out of reach of a pod of orcas nearby. How do the orcas get the seal off the ice?",
+     "answer": "They charge the floe together to raise a wave",
+     "choices": [
+      "They charge the floe together to raise a wave",
+      "They leap up onto the ice floe to grab it",
+      "They wait below until it has to dive back in",
+      "They call loudly to frighten it into the sea"
+     ],
+     "context": "Orcas of the Antarctic pack ice line up, sometimes seven abreast, and charge the floe together, and the wave they raise washes the seal into the sea or breaks the ice apart. Scientists who watched them found they picked Weddell seals almost every time, though most seals on the ice were of other kinds."
+    },
+    "why": "Leaping onto the ice and waiting were both live; the stem now says the orcas stay in the water and that it takes less than an hour, and a spray from the blowholes replaces the leap."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Orcas do slide up onto beaches after sea lions, so leaping onto the floe is live. Say that the floe is too small and thin to bear an orca, and that the seal can lie there for many hours, longer than the pod will wait."
+  }
+ },
+ "595f43c485": {
+  "first": {
+   "question": "A female bolas spider spins no web. At night she hangs from a twig, dangling a sticky blob of glue on a short silk line, and swings it at moths that fly close. What draws the moths to her?",
+   "answer": "A smell like a female moth's",
+   "choices": [
+    "A smell like a female moth's",
+    "A glow like a female firefly's",
+    "A sweet smell like a flower's",
+    "A buzz like a moth's beating wings"
+   ],
+   "context": "She gives off a scent that copies the perfume a female moth releases to call a mate, so male moths fly straight to her, into reach of her swinging glue, and nearly all the moths she catches are males. By day she rests, looking like a bird dropping."
+  },
+  "first_hash": "1668719b87",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1668719b87",
+    "was": {
+     "question": "A female bolas spider spins no web. At night she hangs from a twig, dangling a sticky blob of glue on a short silk line, and swings it at moths that fly close. What draws the moths to her?",
+     "answer": "A smell like a female moth's",
+     "choices": [
+      "A smell like a female moth's",
+      "A glow like a female firefly's",
+      "A sweet smell like a flower's",
+      "A buzz like a moth's beating wings"
+     ],
+     "context": "She gives off a scent that copies the perfume a female moth releases to call a mate, so male moths fly straight to her, into reach of her swinging glue, and nearly all the moths she catches are males. By day she rests, looking like a bird dropping."
+    },
+    "why": "A flower's smell or a light fitted as well; the stem now says that nearly all the moths that come are males, and the buzz, which could also call males, is gone."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A flower's smell fits everything told, for moths go to flowers at night. Give the fact that settles it: 'Every moth that she catches is a male, and only of a few kinds.'"
+  }
+ },
+ "7acb0f5d7c": {
+  "first": {
+   "question": "A horned viper lies still among the rocks of western Iran, its scales the same grey-brown as the stones. Only the tip of its tail moves, twitching on the rock beside it. Small birds swoop down to peck at the tail tip, and the viper strikes. What does the tail tip look like?",
+   "answer": "A small spider",
+   "choices": [
+    "A small spider",
+    "A caterpillar",
+    "A small beetle",
+    "An earthworm"
+   ],
+   "context": "This is the spider-tailed horned viper: its tail ends in a bulb fringed with long, thin scales like a spider's legs, and it wags the tip so it looks like a spider running over the rock. When a bird such as a warbler or a shrike dives at the 'spider', the snake's hidden head strikes."
+  },
+  "first_hash": "285a0b97d2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "285a0b97d2",
+    "was": {
+     "question": "A horned viper lies still among the rocks of western Iran, its scales the same grey-brown as the stones. Only the tip of its tail moves, twitching on the rock beside it. Small birds swoop down to peck at the tail tip, and the viper strikes. What does the tail tip look like?",
+     "answer": "A small spider",
+     "choices": [
+      "A small spider",
+      "A caterpillar",
+      "A small beetle",
+      "An earthworm"
+     ],
+     "context": "This is the spider-tailed horned viper: its tail ends in a bulb fringed with long, thin scales like a spider's legs, and it wags the tip so it looks like a spider running over the rock. When a bird such as a warbler or a shrike dives at the 'spider', the snake's hidden head strikes."
+    },
+    "why": "Nothing told the tip's shape, so a worm, a caterpillar or a beetle fitted; the stem now gives its shape and how it moves, and the beetle, which also runs on legs, is a snail."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A twitching tail tip that birds peck at could as well be a worm, a caterpillar or a beetle. Say something of its shape and movement: 'The tip is a soft, round knob with long, thin scales sticking out on both sides, and it seems to scuttle over the rock.' Then ask what the birds take it for."
+  }
+ }
+}
