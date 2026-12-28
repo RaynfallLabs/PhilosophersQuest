@@ -1,40 +1,4 @@
 {
- "69c2d7ebcf": {
-  "first": {
-   "question": "In one philosopher's tale, a boy who was growing up alone on an island cut open the body of the doe that had nursed him, to find what had stopped her life. Looking into her heart, he reasoned: 'I cannot think but that the same thing which I am in search of, once dwelt here, but has now deserted his Habitation and left it empty.' Who wrote the tale?",
-   "answer": "Ibn Tufayl",
-   "choices": [
-    "Averroes",
-    "Ibn Tufayl",
-    "Maimonides",
-    "Judah Halevi"
-   ],
-   "context": "Ibn Tufayl, court physician to the Almohad caliph at Marrakesh in the 1100s, wrote the tale of Hayy ibn Yaqzan, 'Alive, Son of Awake'; Hayy, then about seven, found the left chamber of the doe's heart empty and decided that what he had loved in her was the thing that had left, not the body. Averroes and Maimonides were fellow philosophers born in Córdoba, and Judah Halevi wrote a different philosophical tale, the Kuzari."
-  },
-  "first_hash": "7e3fadb698",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "7e3fadb698",
-    "was": {
-     "question": "In one philosopher's tale, a boy who was growing up alone on an island cut open the body of the doe that had nursed him, to find what had stopped her life. Looking into her heart, he reasoned: 'I cannot think but that the same thing which I am in search of, once dwelt here, but has now deserted his Habitation and left it empty.' Who wrote the tale?",
-     "answer": "Ibn Tufayl",
-     "choices": [
-      "Averroes",
-      "Ibn Tufayl",
-      "Maimonides",
-      "Judah Halevi"
-     ],
-     "context": "Ibn Tufayl, court physician to the Almohad caliph at Marrakesh in the 1100s, wrote the tale of Hayy ibn Yaqzan, 'Alive, Son of Awake'; Hayy, then about seven, found the left chamber of the doe's heart empty and decided that what he had loved in her was the thing that had left, not the body. Averroes and Maimonides were fellow philosophers born in Córdoba, and Judah Halevi wrote a different philosophical tale, the Kuzari."
-    },
-    "why": "The stem gave no land, age, language or purpose. It now says that the tale was written in Arabic in Muslim Spain in the 1100s by a doctor and philosopher (true of all four), and that its hero must learn everything by his own thinking."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Give the tale's land and age (written in Arabic in Muslim Spain in the 1100s, which fits all four) and its purpose: to show how far a mind can get by reason alone, with no teacher and no book. The stem gives no time, place or language at all."
-  }
- },
  "c3a18fecf4": {
   "first": {
    "question": "Late in Ibn Tufayl's tale, Hayy sailed with Absal, a devout man, to Absal's island and tried to teach its people, in plain words, the truths he had reached by reason alone. Before he sailed home again, what did he urge them to do?",
@@ -69,78 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem leaves out what happened. Say that the people grew uneasy and angry when he went past the plain sense of their scripture, and that he saw they could not follow him. As told, the reader expects him to urge them to use their own reason."
-  }
- },
- "6f7e516a95": {
-  "first": {
-   "question": "Averroes was born in Córdoba in the 1100s into a family of judges: his grandfather had been chief judge of the city, and Averroes himself became a judge of Islamic law, first in Seville, then in Córdoba. In The Decisive Treatise he took up philosophy the way a judge takes up a case, asking whether the Law forbids its study, allows it, or commands it. What did he rule?",
-   "answer": "It is a duty for those gifted enough to follow strict proof",
-   "choices": [
-    "It is a duty for those gifted enough to follow strict proof",
-    "It is forbidden, since its books came from men of another faith",
-    "It is allowed, but the Law asks it of no one",
-    "It is recommended as a good work, but it is never a duty"
-   ],
-   "context": "Averroes ruled that the Law, which bids believers 'Reflect, you have vision', makes the study of philosophy obligatory for anyone with natural intelligence, religious integrity and moral virtue. To the charge that the Greek philosophers were of another faith he answered that in a sacrifice no one asks whether the instrument belongs to a man of one's own religion; and keeping a gifted person from philosophy, he wrote, is like keeping a thirsty man from cool, fresh water because some people have choked on it."
   },
-  "first_hash": "2bae179a4c",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2bae179a4c",
-    "was": {
-     "question": "Averroes was born in Córdoba in the 1100s into a family of judges: his grandfather had been chief judge of the city, and Averroes himself became a judge of Islamic law, first in Seville, then in Córdoba. In The Decisive Treatise he took up philosophy the way a judge takes up a case, asking whether the Law forbids its study, allows it, or commands it. What did he rule?",
-     "answer": "It is a duty for those gifted enough to follow strict proof",
-     "choices": [
-      "It is a duty for those gifted enough to follow strict proof",
-      "It is forbidden, since its books came from men of another faith",
-      "It is allowed, but the Law asks it of no one",
-      "It is recommended as a good work, but it is never a duty"
-     ],
-     "context": "Averroes ruled that the Law, which bids believers 'Reflect, you have vision', makes the study of philosophy obligatory for anyone with natural intelligence, religious integrity and moral virtue. To the charge that the Greek philosophers were of another faith he answered that in a sacrifice no one asks whether the instrument belongs to a man of one's own religion; and keeping a gifted person from philosophy, he wrote, is like keeping a thirsty man from cool, fresh water because some people have choked on it."
-    },
-    "why": "Allowed, recommended and a duty all fitted, and nothing said why a religious law would command philosophy. The stem now gives the charge he was answering and the two steps of his argument (the Quran commands reflection; most people cannot follow proofs), from which the ruling follows; 'forbidden' gives way to 'a duty for every believer'."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that some teachers of his faith held philosophy to be a danger to belief, and that he answered from the Qur'an itself, which bids people to reflect on the made world. Without that, 'allowed', 'recommended' and 'a duty' all fit. A better question might be how he argued for his ruling."
-  }
- },
- "150538a833": {
-  "first": {
-   "question": "Averroes, a judge of Córdoba, wrote The Decisive Treatise on how philosophy stands with the revealed Law of Islam. Which line did he write in it?",
-   "answer": "Truth does not oppose truth but accords with it and bears witness to it.",
-   "choices": [
-    "Whoever thinks that the understanding of things Divine rests upon strict proofs has in his thought narrowed down the wideness of God's mercy.",
-    "Truth does not oppose truth but accords with it and bears witness to it.",
-    "The problems of physics are of no importance for us in our religious affairs or our livelihoods.",
-    "Grace does not destroy nature but perfects it."
-   ],
-   "context": "Averroes wrote it in the second chapter of The Decisive Treatise, about 1178: a conclusion proved by demonstration cannot conflict with what scripture teaches, and he called philosophy 'the friend and milk-sister of religion'. Grace perfecting nature is Thomas Aquinas's, from his Summa Theologiae, another way of joining faith and reason; the line on strict proofs is al-Ghazali's, from Deliverance from Error; and the problems of physics are set aside by Ibn Khaldun in his Muqaddimah."
-  },
-  "first_hash": "908fcf5ddd",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "908fcf5ddd",
-    "was": {
-     "question": "Averroes, a judge of Córdoba, wrote The Decisive Treatise on how philosophy stands with the revealed Law of Islam. Which line did he write in it?",
-     "answer": "Truth does not oppose truth but accords with it and bears witness to it.",
-     "choices": [
-      "Whoever thinks that the understanding of things Divine rests upon strict proofs has in his thought narrowed down the wideness of God's mercy.",
-      "Truth does not oppose truth but accords with it and bears witness to it.",
-      "The problems of physics are of no importance for us in our religious affairs or our livelihoods.",
-      "Grace does not destroy nature but perfects it."
-     ],
-     "context": "Averroes wrote it in the second chapter of The Decisive Treatise, about 1178: a conclusion proved by demonstration cannot conflict with what scripture teaches, and he called philosophy 'the friend and milk-sister of religion'. Grace perfecting nature is Thomas Aquinas's, from his Summa Theologiae, another way of joining faith and reason; the line on strict proofs is al-Ghazali's, from Deliverance from Error; and the problems of physics are set aside by Ibn Khaldun in his Muqaddimah."
-    },
-    "why": "The stem did not say which side he took, so the lines that belittle physics or strict proofs could have been a judge's own. It now says that he trusted both the Quran and proof, and that he wrote to defend philosophy."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say which side he was on: some scholars of Islam called the philosophers unbelievers, and he wrote to defend philosophy. Without that, the lines that belittle physics or strict proofs could be a judge's own."
+  "check": {
+   "of": "d62070708973",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/16831/pg16831-images.html",
+    "bankbuild/philosophy_refresh/units/averroes-and-ibn-tufayl/facts.md F23, F27, F34, F40"
+   ]
   }
  },
  "24c0d0cf8c": {
@@ -177,6 +79,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who Averroes was (a judge and philosopher of Muslim Spain in the 1100s), that he held that truth cannot go against truth, and that he thought most people cannot follow a strict proof. The last is what tells the key from 'teach the proof to everyone', and the stem never brings other people in: ask what the philosopher should do with the verse, and whom he should tell."
+  },
+  "check": {
+   "of": "06fc206339b3",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.muslimphilosophy.com/ir/fasl.htm",
+    "bankbuild/philosophy_refresh/units/averroes-and-ibn-tufayl/facts.md F14, F41, F42"
+   ]
   }
  },
  "f270e38489": {
@@ -213,6 +125,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that al-Andalus was Muslim Spain and tell the quarrel: al-Ghazali had written that fire does not burn cotton, but God does it each time, and this man wrote a whole book in reply. Otherwise Ibn Tufayl and Ibn Bajja, of the same land and century, fit as well."
+  },
+  "check": {
+   "of": "9494ade9a664",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.muslimphilosophy.com/ir/tt/tt-ns.htm",
+    "https://plato.stanford.edu/entries/ibn-rushd/",
+    "bankbuild/philosophy_refresh/units/averroes-and-ibn-tufayl/facts.md F16, F27, F28, F43, F44"
+   ]
   }
  },
  "cdaff9d04f": {
@@ -249,6 +172,228 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who he was, a Muslim judge and philosopher of the 1100s in Spain ('this peninsula'), who set out to explain all of Aristotle. Say that the book he took instead was by an older Greek and draws a city where philosophers rule; otherwise Plato's Laws and al-Farabi's book fit the stem too."
+  },
+  "check": {
+   "of": "678ddfad7a48",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/ibn-rushd/",
+    "bankbuild/philosophy_refresh/units/averroes-and-ibn-tufayl/facts.md F17, F18, F45"
+   ]
+  }
+ },
+ "69c2d7ebcf": {
+  "first": {
+   "question": "In one philosopher's tale, a boy who was growing up alone on an island cut open the body of the doe that had nursed him, to find what had stopped her life. Looking into her heart, he reasoned: 'I cannot think but that the same thing which I am in search of, once dwelt here, but has now deserted his Habitation and left it empty.' Who wrote the tale?",
+   "answer": "Ibn Tufayl",
+   "choices": [
+    "Averroes",
+    "Ibn Tufayl",
+    "Maimonides",
+    "Judah Halevi"
+   ],
+   "context": "Ibn Tufayl, court physician to the Almohad caliph at Marrakesh in the 1100s, wrote the tale of Hayy ibn Yaqzan, 'Alive, Son of Awake'; Hayy, then about seven, found the left chamber of the doe's heart empty and decided that what he had loved in her was the thing that had left, not the body. Averroes and Maimonides were fellow philosophers born in Córdoba, and Judah Halevi wrote a different philosophical tale, the Kuzari."
+  },
+  "first_hash": "7e3fadb698",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7e3fadb698",
+    "was": {
+     "question": "In one philosopher's tale, a boy who was growing up alone on an island cut open the body of the doe that had nursed him, to find what had stopped her life. Looking into her heart, he reasoned: 'I cannot think but that the same thing which I am in search of, once dwelt here, but has now deserted his Habitation and left it empty.' Who wrote the tale?",
+     "answer": "Ibn Tufayl",
+     "choices": [
+      "Averroes",
+      "Ibn Tufayl",
+      "Maimonides",
+      "Judah Halevi"
+     ],
+     "context": "Ibn Tufayl, court physician to the Almohad caliph at Marrakesh in the 1100s, wrote the tale of Hayy ibn Yaqzan, 'Alive, Son of Awake'; Hayy, then about seven, found the left chamber of the doe's heart empty and decided that what he had loved in her was the thing that had left, not the body. Averroes and Maimonides were fellow philosophers born in Córdoba, and Judah Halevi wrote a different philosophical tale, the Kuzari."
+    },
+    "why": "The stem gave no land, age, language or purpose. It now says that the tale was written in Arabic in Muslim Spain in the 1100s by a doctor and philosopher (true of all four), and that its hero must learn everything by his own thinking."
+   },
+   {
+    "round": "q17",
+    "from": "69c2d7ebcf",
+    "was": {
+     "question": "A doctor and philosopher of Muslim Spain wrote a tale in Arabic in the 1100s. Its hero grew up on an island with no other people, no teacher and no books, and he had to find out everything by thinking for himself. A doe nursed him as if he were her fawn. When she died, he cut open her body to learn what had stopped her life, and he found one chamber of her heart empty. \"I cannot think but that the same thing which I am in search of, once dwelt here,\" he said, \"but has now deserted his Habitation and left it empty.\" Who wrote the tale?",
+     "answer": "Ibn Tufayl",
+     "choices": [
+      "Averroes",
+      "Ibn Tufayl",
+      "Maimonides",
+      "Judah Halevi"
+     ],
+     "context": "Ibn Tufayl, court doctor to the caliph who ruled Muslim Spain and North Africa, named the tale for its hero: Hayy ibn Yaqzan, \"Alive, Son of Awake\". The boy decides that what he had loved in the doe was not her body but the thing that had lived in it and left. From there he reasons on for years, until he is sure that the world has a maker. Averroes was Ibn Tufayl's younger friend. Maimonides wrote The Guide for the Perplexed, and Judah Halevi wrote the Kuzari, a tale of a king who questions a philosopher, a Christian, a Muslim and a Jew."
+    },
+    "why": "house style: period inside quotes"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give the tale's land and age (written in Arabic in Muslim Spain in the 1100s, which fits all four) and its purpose: to show how far a mind can get by reason alone, with no teacher and no book. The stem gives no time, place or language at all."
+  },
+  "check": {
+   "of": "583c1a5f3f94",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/16831/pg16831-images.html",
+    "bankbuild/philosophy_refresh/units/averroes-and-ibn-tufayl/facts.md F1, F20, F21, F28, F29, F46"
+   ],
+   "fix": [
+    [
+     "\"Alive, Son of Awake\". The",
+     "\"Alive, Son of Awake.\" The",
+     "house style: period inside quotes"
+    ]
+   ]
+  }
+ },
+ "3bcc6fccbc": {
+  "first": {
+   "question": "Averroes was born in Córdoba in the 1100s into a family of judges: his grandfather had been chief judge of the city, and Averroes himself became a judge of Islamic law, first in Seville, then in Córdoba. In The Decisive Treatise he took up philosophy the way a judge takes up a case, asking whether the Law forbids its study, allows it, or commands it. What did he rule?",
+   "answer": "It is a duty for those gifted enough to follow strict proof",
+   "choices": [
+    "It is a duty for those gifted enough to follow strict proof",
+    "It is forbidden, since its books came from men of another faith",
+    "It is allowed, but the Law asks it of no one",
+    "It is recommended as a good work, but it is never a duty"
+   ],
+   "context": "Averroes ruled that the Law, which bids believers 'Reflect, you have vision', makes the study of philosophy obligatory for anyone with natural intelligence, religious integrity and moral virtue. To the charge that the Greek philosophers were of another faith he answered that in a sacrifice no one asks whether the instrument belongs to a man of one's own religion; and keeping a gifted person from philosophy, he wrote, is like keeping a thirsty man from cool, fresh water because some people have choked on it."
+  },
+  "first_hash": "2bae179a4c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2bae179a4c",
+    "was": {
+     "question": "Averroes was born in Córdoba in the 1100s into a family of judges: his grandfather had been chief judge of the city, and Averroes himself became a judge of Islamic law, first in Seville, then in Córdoba. In The Decisive Treatise he took up philosophy the way a judge takes up a case, asking whether the Law forbids its study, allows it, or commands it. What did he rule?",
+     "answer": "It is a duty for those gifted enough to follow strict proof",
+     "choices": [
+      "It is a duty for those gifted enough to follow strict proof",
+      "It is forbidden, since its books came from men of another faith",
+      "It is allowed, but the Law asks it of no one",
+      "It is recommended as a good work, but it is never a duty"
+     ],
+     "context": "Averroes ruled that the Law, which bids believers 'Reflect, you have vision', makes the study of philosophy obligatory for anyone with natural intelligence, religious integrity and moral virtue. To the charge that the Greek philosophers were of another faith he answered that in a sacrifice no one asks whether the instrument belongs to a man of one's own religion; and keeping a gifted person from philosophy, he wrote, is like keeping a thirsty man from cool, fresh water because some people have choked on it."
+    },
+    "why": "Allowed, recommended and a duty all fitted, and nothing said why a religious law would command philosophy. The stem now gives the charge he was answering and the two steps of his argument (the Quran commands reflection; most people cannot follow proofs), from which the ruling follows; 'forbidden' gives way to 'a duty for every believer'."
+   },
+   {
+    "round": "q17",
+    "from": "6f7e516a95",
+    "was": {
+     "question": "Averroes was a judge of Islamic law in Córdoba, in Muslim Spain, in the 1100s, and he was a philosopher too. Some scholars of Islam said that philosophy led people away from the faith. Averroes took up the question as a judge takes up a case: does the Law forbid philosophy, allow it, or command it? The Quran, he pointed out, tells believers to \"reflect\", and that is a command. The most perfect way to reflect is the philosopher's way, by strict proof. But most people, he thought, are not able to follow such proofs. What did he rule?",
+     "answer": "It is a duty for those who are gifted enough for it",
+     "choices": [
+      "It is a duty for every believer, learned or simple",
+      "It is allowed to anyone who likes it, but a duty for no one",
+      "It is a duty for those who are gifted enough for it",
+      "It is a fine thing in a learned man, but a duty for no one"
+     ],
+     "context": "The verse is \"Reflect, you have vision.\" The Law, Averroes wrote in The Decisive Treatise, \"has rendered obligatory the study of beings by the intellect\", and he laid that duty on people with a sharp mind, honest faith and good character. Philosophy had led some people astray, he granted. But to keep it from a gifted person for that reason is like keeping a thirsty man from cool, fresh water because others have choked on it. Some objected that the Greek philosophers were not Muslims, and he answered that nobody asks whose faith the tool of a sacrifice came from."
+    },
+    "why": "house style: comma inside quotes"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that some teachers of his faith held philosophy to be a danger to belief, and that he answered from the Qur'an itself, which bids people to reflect on the made world. Without that, 'allowed', 'recommended' and 'a duty' all fit. A better question might be how he argued for his ruling."
+  },
+  "check": {
+   "of": "845f38260763",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.muslimphilosophy.com/ir/fasl.htm",
+    "bankbuild/philosophy_refresh/units/averroes-and-ibn-tufayl/facts.md F9, F10, F11, F41"
+   ],
+   "fix": [
+    [
+     "to \"reflect\", and",
+     "to \"reflect,\" and",
+     "house style: comma inside quotes"
+    ],
+    [
+     "by the intellect\", and",
+     "by the intellect,\" and",
+     "house style: comma inside quotes"
+    ]
+   ]
+  }
+ },
+ "150538a833": {
+  "first": {
+   "question": "Averroes, a judge of Córdoba, wrote The Decisive Treatise on how philosophy stands with the revealed Law of Islam. Which line did he write in it?",
+   "answer": "Truth does not oppose truth but accords with it and bears witness to it.",
+   "choices": [
+    "Whoever thinks that the understanding of things Divine rests upon strict proofs has in his thought narrowed down the wideness of God's mercy.",
+    "Truth does not oppose truth but accords with it and bears witness to it.",
+    "The problems of physics are of no importance for us in our religious affairs or our livelihoods.",
+    "Grace does not destroy nature but perfects it."
+   ],
+   "context": "Averroes wrote it in the second chapter of The Decisive Treatise, about 1178: a conclusion proved by demonstration cannot conflict with what scripture teaches, and he called philosophy 'the friend and milk-sister of religion'. Grace perfecting nature is Thomas Aquinas's, from his Summa Theologiae, another way of joining faith and reason; the line on strict proofs is al-Ghazali's, from Deliverance from Error; and the problems of physics are set aside by Ibn Khaldun in his Muqaddimah."
+  },
+  "first_hash": "908fcf5ddd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "908fcf5ddd",
+    "was": {
+     "question": "Averroes, a judge of Córdoba, wrote The Decisive Treatise on how philosophy stands with the revealed Law of Islam. Which line did he write in it?",
+     "answer": "Truth does not oppose truth but accords with it and bears witness to it.",
+     "choices": [
+      "Whoever thinks that the understanding of things Divine rests upon strict proofs has in his thought narrowed down the wideness of God's mercy.",
+      "Truth does not oppose truth but accords with it and bears witness to it.",
+      "The problems of physics are of no importance for us in our religious affairs or our livelihoods.",
+      "Grace does not destroy nature but perfects it."
+     ],
+     "context": "Averroes wrote it in the second chapter of The Decisive Treatise, about 1178: a conclusion proved by demonstration cannot conflict with what scripture teaches, and he called philosophy 'the friend and milk-sister of religion'. Grace perfecting nature is Thomas Aquinas's, from his Summa Theologiae, another way of joining faith and reason; the line on strict proofs is al-Ghazali's, from Deliverance from Error; and the problems of physics are set aside by Ibn Khaldun in his Muqaddimah."
+    },
+    "why": "The stem did not say which side he took, so the lines that belittle physics or strict proofs could have been a judge's own. It now says that he trusted both the Quran and proof, and that he wrote to defend philosophy."
+   },
+   {
+    "round": "q17",
+    "from": "150538a833",
+    "was": {
+     "question": "Averroes was a judge of Islamic law in Córdoba, in Muslim Spain, in the 1100s. He was also a philosopher, who admired Aristotle above all other thinkers. Some scholars of Islam said that the philosophers' books led people into unbelief. Averroes trusted the Quran, and he trusted a philosopher's strict proofs as well. He wrote The Decisive Treatise to defend philosophy, and to show his fellow Muslims that they did not have to choose between the two. Which line did he write in it?",
+     "answer": "Truth does not oppose truth but accords with it and bears witness to it.",
+     "choices": [
+      "Whoever thinks that the understanding of things Divine rests upon strict proofs has in his thought narrowed down the wideness of God's mercy.",
+      "Truth does not oppose truth but accords with it and bears witness to it.",
+      "The problems of physics are of no importance for us in our religious affairs or our livelihoods.",
+      "Grace does not destroy nature but perfects it."
+     ],
+     "context": "Averroes wrote it about 1178. If the Quran is true and a proof is sound, he argued, the two can never really be at odds, and he called philosophy \"the friend and milk-sister of religion\", like two girls nursed by one mother. The line against resting everything on strict proofs is al-Ghazali's, and it was Ibn Khaldun, two centuries later, who told believers to leave the problems of physics alone. The line on grace is by Thomas Aquinas, a Christian who also joined faith and reason."
+    },
+    "why": "house style: comma inside quotes"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say which side he was on: some scholars of Islam called the philosophers unbelievers, and he wrote to defend philosophy. Without that, the lines that belittle physics or strict proofs could be a judge's own."
+  },
+  "check": {
+   "of": "78551c19b913",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.muslimphilosophy.com/ir/fasl.htm",
+    "bankbuild/philosophy_refresh/units/averroes-and-ibn-tufayl/facts.md F12, F13, F30, F31, F35"
+   ],
+   "fix": [
+    [
+     "milk-sister of religion\", like",
+     "milk-sister of religion,\" like",
+     "house style: comma inside quotes"
+    ]
+   ]
   }
  }
 }

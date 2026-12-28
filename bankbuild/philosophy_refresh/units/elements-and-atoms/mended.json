@@ -388,7 +388,7 @@
    ]
   }
  },
- "f8bdcfd6b5": {
+ "30610eba07": {
   "first": {
    "question": "Anaxagoras came from Clazomenae in Ionia, and in the 400s BC he became the first philosopher to settle in Athens, where the statesman Pericles was his friend and pupil. By ancient reports, what claim of his led the Athenians to charge him with impiety, the crime of offending the gods, so that he had to leave the city?",
    "answer": "That the sun is a red-hot stone, bigger than the Peloponnese",
@@ -449,6 +449,22 @@
      "context": "To the Greeks the sun was a god who crossed the sky each day, so a man who called it a hot stone seemed to be denying a god. The Peloponnese is the whole south of Greece, and even that was far too small a guess. By one report a politician named Cleon brought the charge. Anaxagoras went to live in Lampsacus, far to the north, where he died about 428 BC. Anaximenes is said to have taught that the stars are fixed in crystal like nails, Anaximander told of the rings of mist, and Heraclitus wrote that the sun is new every day."
     },
     "why": "nearer"
+   },
+   {
+    "round": "q17",
+    "from": "f8bdcfd6b5",
+    "was": {
+     "question": "Anaxagoras, a Greek thinker who came to Athens in the 400s BC, spent his life studying the sky. Most Greeks prayed to the great lights up there as gods. He held that they were made of the same stuff as the ground. When a stone the size of a wagon fell from the sky in Thrace, north of Greece, people said that he had foretold it. In the end he was charged with impiety, the crime of offending the gods, and he had to leave the city. By ancient reports, what had he claimed?",
+     "answer": "That the sun is a red-hot stone, bigger than the Peloponnese",
+     "choices": [
+      "That the stars are fixed like nails in a sky of crystal",
+      "That the stars are fire, seen through holes in rings of mist",
+      "That a new sun is lit each morning and put out each night",
+      "That the sun is a red-hot stone, bigger than the Peloponnese"
+     ],
+     "context": "To the Greeks the sun was a god who crossed the sky each day, so a man who called it a hot stone seemed to be denying a god. The Peloponnese is the whole south of Greece, and even that was far too small a guess. By one report a politician named Cleon brought the charge. Anaxagoras went to live in Lampsacus, far to the north, where he died about 428 BC. Anaximenes is said to have taught that the stars are fixed in crystal like nails, Anaximander told of the rings of mist, and Heraclitus wrote that the sun is new every day."
+    },
+    "why": "\"stone\" stands only in the key"
    }
   ],
   "first_reading": {
@@ -456,16 +472,20 @@
    "needs": "Say that he studied the sky and looked for natural causes, and that most Athenians held the sun and moon to be gods. The jibe at praying to statues offends the gods just as well as the key does."
   },
   "check": {
-   "of": "92bff7c7d46c",
-   "round": "k3",
+   "of": "2c43e1983b25",
+   "round": "k4",
    "verdict": "pass",
    "why": "",
-   "note": "The new wrong choice is Anaximenes's, by Aetius, and Anaxagoras is not known to have said it. Polish: the report is 'like nails', so 'That the stars are fixed like nails in a sky of crystal' would be nearer than 'That the stars are nails, driven into a sky of crystal'. Aegospotami was in Thrace, on the Hellespont; 'northeast of Greece' would be a little nearer than 'north of Greece'.",
    "sources": [
     "https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School",
-    "https://en.wikipedia.org/wiki/Aegospotami",
-    "https://plato.stanford.edu/entries/anaxagoras/",
-    "https://grokipedia.com/page/Anaxagoras"
+    "bankbuild/philosophy_refresh/units/elements-and-atoms/facts.md F66, F71"
+   ],
+   "fix": [
+    [
+     "When a stone the size of a wagon",
+     "When a rock the size of a wagon",
+     "\"stone\" stands only in the key"
+    ]
    ]
   }
  }

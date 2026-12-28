@@ -339,6 +339,22 @@
      "context": "If orders are \"not thoroughly understood,\" said Sun Tzu, \"then the general is to blame.\" By the second time the orders had been made clear, so the fault lay with the captains. The king sent word to spare them, but Sun Tzu would not. After that the women drilled without a sound, and the king made him a general. The rule about two handles is Han Feizi's, and Mozi taught that all should agree with the man above them."
     },
     "why": "the context follows the choice"
+   },
+   {
+    "round": "q17",
+    "from": "dfafcd6ccb",
+    "was": {
+     "question": "Sima Qian, the Grand Historian of China, tells a story of Sun Tzu, who had written a book on war. To test him, the king of Wu gave him 180 women of the palace to drill as soldiers. Sun Tzu made the king's two favorites their captains and explained the orders. The drum sounded, and the women only laughed. Sun Tzu punished nobody, and explained the orders all over again. They laughed a second time, and he had both captains put to death. What rule had kept him from punishing anyone the first time?",
+     "answer": "When orders are not clear, the general is to blame",
+     "choices": [
+      "When orders are not clear, the general is to blame",
+      "When soldiers do not obey, their captains are to blame",
+      "A ruler must never trust the men who serve him",
+      "What the man above thinks right, all below must think right"
+     ],
+     "context": "If orders are \"not thoroughly understood,\" said Sun Tzu, \"then the general is to blame.\" By the second time the orders had been made clear, so the fault lay with the captains. The king sent word to spare them, but Sun Tzu would not. After that the women drilled without a sound, and the king made him a general. That a ruler must never trust the men who serve him was Han Feizi's warning, and Mozi taught that all should agree with the man above them."
+    },
+    "why": "\"orders\" stands only in the key"
    }
   ],
   "first_reading": {
@@ -346,14 +362,19 @@
    "needs": "When soldiers laugh at an order, reward and punishment is the rule a reader expects. Say that the first time he punished nobody, but went over the orders again and again until all had them by heart. Then ask what rule made him do so."
   },
   "check": {
-   "of": "b91e67e813f3",
-   "round": "k3",
-   "verdict": "fail",
-   "why": "The new wrong choice is false and fair, but the context was not changed with it. It still says 'The rule about two handles is Han Feizi's', and no choice speaks of two handles now. The reader meets a rule that nobody has told of, and the choice that he did read ('A ruler must never trust the men who serve him') is left with no owner. In the context, for 'The rule about two handles is Han Feizi's, and Mozi taught that all should agree with the man above them.' put 'That a ruler must never trust the men who serve him was Han Feizi's warning, and Mozi taught that all should agree with the man above them.' (Han Feizi, ch. 17: 'A ruler's troubles come from trusting others; if he trusts others, he will be controlled by them', in Paul Goldin's translation.)",
-   "note": "The stem, the key and the choices pass as they are.",
+   "of": "45869fd788ed",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://ealc.sas.upenn.edu/sites/default/files/bio/%5Buser-raw%5D/papers/Introduction.pdf",
-    "bankbuild/philosophy_refresh/units/sun-tzu-and-the-art-of-war/facts.md F4, F29"
+    "bankbuild/philosophy_refresh/units/sun-tzu-and-the-art-of-war/facts.md F4"
+   ],
+   "fix": [
+    [
+     "When soldiers do not obey, their captains are to blame",
+     "When orders are not obeyed, the captains are to blame",
+     "\"orders\" stands only in the key"
+    ]
    ]
   }
  }

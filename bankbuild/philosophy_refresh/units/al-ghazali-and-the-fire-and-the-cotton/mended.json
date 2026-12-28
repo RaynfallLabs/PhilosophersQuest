@@ -33,42 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Hearing a Jew, a Christian and a Muslim argue follows straight from what he noticed, more directly than the answer does. Say that he was a Muslim who saw that a belief taken from others may be true or false, and that he wanted something as sure as ten being more than three."
-  }
- },
- "28bdbf0607": {
-  "first": {
-   "question": "Al-Ghazali was the star teacher of the Nizamiyya college in Baghdad, with some three hundred students, when he turned to the books of the Sufis, the mystics of Islam. What did their books show him about the knowledge the Sufis sought?",
-   "answer": "It comes only by living it, as being drunk differs from defining drunkenness",
-   "choices": [
-    "It comes only by living it, as being drunk differs from defining drunkenness",
-    "It comes by proof, laid out step by step, as in the logic of the philosophers",
-    "It comes by close study of the writings of the great Sufi masters",
-    "It comes by reasoning from what the Quran and the Prophet's sayings lay down"
-   ],
-   "context": "In Deliverance from Error al-Ghazali wrote that, once he had learned all that study could teach him of the Sufis, he saw that what is most distinctive of them 'cannot be apprehended by study, but only by immediate experience', by 'tasting': knowing the definition of drunkenness is not being drunk, and the mystics were 'men who had real experiences, not men of words.' The lesson led him into the crisis of 1095: he gave up his post and left Baghdad, spent about two years in Damascus and Jerusalem and on the pilgrimage to Mecca, then went home to Tus, some ten years away from teaching in all. Proof step by step was what the philosophers claimed to give, and reasoning from the Quran and the Prophet's sayings was the theologians' way."
   },
-  "first_hash": "da5767ef61",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "da5767ef61",
-    "was": {
-     "question": "Al-Ghazali was the star teacher of the Nizamiyya college in Baghdad, with some three hundred students, when he turned to the books of the Sufis, the mystics of Islam. What did their books show him about the knowledge the Sufis sought?",
-     "answer": "It comes only by living it, as being drunk differs from defining drunkenness",
-     "choices": [
-      "It comes only by living it, as being drunk differs from defining drunkenness",
-      "It comes by proof, laid out step by step, as in the logic of the philosophers",
-      "It comes by close study of the writings of the great Sufi masters",
-      "It comes by reasoning from what the Quran and the Prophet's sayings lay down"
-     ],
-     "context": "In Deliverance from Error al-Ghazali wrote that, once he had learned all that study could teach him of the Sufis, he saw that what is most distinctive of them 'cannot be apprehended by study, but only by immediate experience', by 'tasting': knowing the definition of drunkenness is not being drunk, and the mystics were 'men who had real experiences, not men of words.' The lesson led him into the crisis of 1095: he gave up his post and left Baghdad, spent about two years in Damascus and Jerusalem and on the pilgrimage to Mecca, then went home to Tus, some ten years away from teaching in all. Proof step by step was what the philosophers claimed to give, and reasoning from the Quran and the Prophet's sayings was the theologians' way."
-    },
-    "why": "Close study of the masters' books was just what the stem showed him doing. It now says what mystics seek and that study had given him all it could, tells the line on drunkenness, and asks what he meant by it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that a mystic seeks to meet God directly, and that he had read the masters' books through and found that something was still missing. Otherwise 'by close study of the writings of the great Sufi masters' is just what the stem shows him doing."
+  "check": {
+   "of": "eea2eea1c3e3",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ghazali.org/works/watt3.htm",
+    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md F1, F4, F5, F51"
+   ]
   }
  },
  "ad0a05b6d7": {
@@ -105,6 +79,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that he was looking for knowledge so certain that nothing could make him doubt it, and give the case as his test of what certain knowledge is like. As told, a man searching for certainty might just as well start to doubt whether two and three make five, and the line about portents fits a rod turned into a snake."
+  },
+  "check": {
+   "of": "3a93e8be9529",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ghazali.org/works/watt3.htm",
+    "https://history.hanover.edu/courses/excerpts/347jlmir.html",
+    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md F6, F35, F37, F42, F52"
+   ]
   }
  },
  "6ff2e2c868": {
@@ -141,6 +126,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Tell the story: al-Ghazali, a famous teacher in Baghdad about 1100, came to doubt his senses and then his reason, and no argument could cure him; after two months it ended, he said, not by proofs but by a light that God cast into his heart. Now the only line that speaks of doubt is a wrong one, and 'That light' points at nothing."
+  },
+  "check": {
+   "of": "09d24fc41dd7",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ghazali.org/works/watt3.htm",
+    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md F9, F51, F54"
+   ]
   }
  },
  "83e323d071": {
@@ -177,6 +172,90 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who he was (a Muslim thinker of Baghdad, about 1100, who wrote against the philosophers), and that the one book they had in Latin only laid out Avicenna's teaching, with no word that he meant to attack it next. Then the mistake makes sense. Now a student who knows him will choose 'bitterest enemy of the philosophers', and rightly by the stem."
+  },
+  "check": {
+   "of": "4220fa088d35",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/al-ghazali/",
+    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md F17, F21, F53"
+   ]
+  }
+ },
+ "28bdbf0607": {
+  "first": {
+   "question": "Al-Ghazali was the star teacher of the Nizamiyya college in Baghdad, with some three hundred students, when he turned to the books of the Sufis, the mystics of Islam. What did their books show him about the knowledge the Sufis sought?",
+   "answer": "It comes only by living it, as being drunk differs from defining drunkenness",
+   "choices": [
+    "It comes only by living it, as being drunk differs from defining drunkenness",
+    "It comes by proof, laid out step by step, as in the logic of the philosophers",
+    "It comes by close study of the writings of the great Sufi masters",
+    "It comes by reasoning from what the Quran and the Prophet's sayings lay down"
+   ],
+   "context": "In Deliverance from Error al-Ghazali wrote that, once he had learned all that study could teach him of the Sufis, he saw that what is most distinctive of them 'cannot be apprehended by study, but only by immediate experience', by 'tasting': knowing the definition of drunkenness is not being drunk, and the mystics were 'men who had real experiences, not men of words.' The lesson led him into the crisis of 1095: he gave up his post and left Baghdad, spent about two years in Damascus and Jerusalem and on the pilgrimage to Mecca, then went home to Tus, some ten years away from teaching in all. Proof step by step was what the philosophers claimed to give, and reasoning from the Quran and the Prophet's sayings was the theologians' way."
+  },
+  "first_hash": "da5767ef61",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "da5767ef61",
+    "was": {
+     "question": "Al-Ghazali was the star teacher of the Nizamiyya college in Baghdad, with some three hundred students, when he turned to the books of the Sufis, the mystics of Islam. What did their books show him about the knowledge the Sufis sought?",
+     "answer": "It comes only by living it, as being drunk differs from defining drunkenness",
+     "choices": [
+      "It comes only by living it, as being drunk differs from defining drunkenness",
+      "It comes by proof, laid out step by step, as in the logic of the philosophers",
+      "It comes by close study of the writings of the great Sufi masters",
+      "It comes by reasoning from what the Quran and the Prophet's sayings lay down"
+     ],
+     "context": "In Deliverance from Error al-Ghazali wrote that, once he had learned all that study could teach him of the Sufis, he saw that what is most distinctive of them 'cannot be apprehended by study, but only by immediate experience', by 'tasting': knowing the definition of drunkenness is not being drunk, and the mystics were 'men who had real experiences, not men of words.' The lesson led him into the crisis of 1095: he gave up his post and left Baghdad, spent about two years in Damascus and Jerusalem and on the pilgrimage to Mecca, then went home to Tus, some ten years away from teaching in all. Proof step by step was what the philosophers claimed to give, and reasoning from the Quran and the Prophet's sayings was the theologians' way."
+    },
+    "why": "Close study of the masters' books was just what the stem showed him doing. It now says what mystics seek and that study had given him all it could, tells the line on drunkenness, and asks what he meant by it."
+   },
+   {
+    "round": "q17",
+    "from": "28bdbf0607",
+    "was": {
+     "question": "Al-Ghazali taught some three hundred students at a great college in Baghdad in the 1090s. He wanted to understand the Sufis, the mystics of Islam, who seek to come into the presence of God. So he read the books of their masters until he had learned all that study could give him. Yet the main thing, he saw, was still missing. \"What a difference,\" he wrote, \"between being acquainted with the definition of drunkenness ... and being drunk!\" What was he saying about the knowledge that the Sufis seek?",
+     "answer": "It has to be lived, and no book can hand it on",
+     "choices": [
+      "It must be defined with care before it can be taught",
+      "It has to be lived, and no book can hand it on",
+      "It is no more than a dream, like a drunken man's",
+      "It lies in older books, which he had not yet found"
+     ],
+     "context": "A sober man can say exactly what drunkenness is and never have been drunk. In the same way, al-Ghazali wrote, what matters most in the Sufi way is known \"only by immediate experience\", which he also called tasting. The Sufis were \"men who had real experiences, not men of words\", and to know what they knew he would have to live as they did. In 1095 he gave up his post and left Baghdad, and he stayed away from teaching for some ten years."
+    },
+    "why": "house style: comma inside quotes"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that a mystic seeks to meet God directly, and that he had read the masters' books through and found that something was still missing. Otherwise 'by close study of the writings of the great Sufi masters' is just what the stem shows him doing."
+  },
+  "check": {
+   "of": "4eeb727b3dfb",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ghazali.org/works/watt3.htm",
+    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md F2, F14, F16, F45, F46"
+   ],
+   "fix": [
+    [
+     "by immediate experience\", which",
+     "by immediate experience,\" which",
+     "house style: comma inside quotes"
+    ],
+    [
+     "not men of words\", and",
+     "not men of words,\" and",
+     "house style: comma inside quotes"
+    ]
+   ]
   }
  },
  "12ff2d6f52": {
@@ -208,11 +287,44 @@
      "context": "In Deliverance from Error al-Ghazali says he did this reading in the hours left over from teaching three hundred students in Baghdad, mastered the philosophers' sciences in less than two years, and spent nearly a year more thinking them over; only then did he write against them. The forty readings, and the little book of al-Farabi's that at last made the Metaphysics clear, are young Avicenna's story; the commentaries were Averroes's; and the Christian teacher of logic was al-Farabi's."
     },
     "why": "Forty readings, long commentaries or an expert teacher all suited 'so complete a grasp' better than the key. The stem now places him, says whom he meant to answer and why others had failed, tells the three years of study, and asks for the rule behind it."
+   },
+   {
+    "round": "q17",
+    "from": "12ff2d6f52",
+    "was": {
+     "question": "Al-Ghazali was a famous teacher in Baghdad in the 1090s, with some three hundred students. The Muslim philosophers, who followed Aristotle, taught things that he believed went against the faith, and he meant to answer them. Other scholars had tried, he said, but they had never really studied philosophy, and their answers were muddled. By his own account he spent his free hours for almost two years reading the philosophers' books, with no one to help him. Then he thought them over for nearly another year. What rule was he following?",
+     "answer": "No one can show where a teaching is wrong until he knows it as well as its masters do",
+     "choices": [
+      "No one can understand a hard book unless he has a master at his side to explain it",
+      "No one should take a side in a quarrel when both sides argue equally well",
+      "No one should read more of a book than the part that he can put to use",
+      "No one can show where a teaching is wrong until he knows it as well as its masters do"
+     ],
+     "context": "A man \"cannot grasp what is defective in any of the sciences,\" al-Ghazali wrote, \"unless he has so complete a grasp of the science in question that he equals its most learned exponents\", and even goes beyond them. To attack a teaching without understanding it, he said, is to act blindly. Only after this long study did he write The Incoherence of the Philosophers, about 1095. In that book he took up twenty of their teachings, one by one, and argued against each."
+    },
+    "why": "house style: comma inside quotes"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Place him (a famous professor at Baghdad in the 1090s, with hundreds of students) and say that nobody had yet answered the philosophers after really learning their teaching. As told, long commentaries on all of Aristotle, forty readings of the Metaphysics or lessons with an expert all fit 'so complete a grasp' better than the answer does."
+  },
+  "check": {
+   "of": "d5c212f13cc4",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ghazali.org/works/watt3.htm",
+    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md F2, F11, F17, F51"
+   ],
+   "fix": [
+    [
+     "its most learned exponents\", and",
+     "its most learned exponents,\" and",
+     "house style: comma inside quotes"
+    ]
+   ]
   }
  }
 }

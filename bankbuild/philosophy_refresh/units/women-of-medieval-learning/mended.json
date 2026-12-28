@@ -33,6 +33,23 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says what they were studying or where they got stuck; a textbook or a book of clashing answers would come out of study just as well. Say that they read the Bible together and kept meeting passages that seemed to clash or make no sense, and that Abelard, once her teacher and husband, was still alive to write to. Then ask what she did."
+  },
+  "check": {
+   "of": "577fafca8885",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://epistolae.ctl.columbia.edu/letter/178.html",
+    "bankbuild/philosophy_refresh/units/women-of-medieval-learning/facts.md F7, F49"
+   ],
+   "fix": [
+    [
+     "'our ignorance of sacred learning makes us love it less.'",
+     "\"our ignorance of sacred learning makes us love it less.\"",
+     "house style: double quotation marks"
+    ]
+   ]
   }
  },
  "acf94b7b03": {
@@ -69,6 +86,23 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A rare Latin word with no sentence of hers around it can only be guessed at. Say where she used it: of meadows and trees, of a healthy body, and of a soul that does good, while a soul that turned from God she called dried up. Then ask what she meant."
+  },
+  "check": {
+   "of": "56f42b229760",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Viriditas",
+    "bankbuild/philosophy_refresh/units/women-of-medieval-learning/facts.md F14, F41, F52"
+   ],
+   "fix": [
+    [
+     "The word means 'greenness'.",
+     "The word means \"greenness.\"",
+     "house style: double quotation marks"
+    ]
+   ]
   }
  },
  "c7c56108c8": {
@@ -105,6 +139,23 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Bernard wrote sharp letters to kings too. Give the years (the 1160s) and say that the writer was famous for visions, and that popes and princes asked for counsel from them."
+  },
+  "check": {
+   "of": "a92d492b7dad",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100908.html",
+    "bankbuild/philosophy_refresh/units/women-of-medieval-learning/facts.md F16, F17, F34, F35, F53"
+   ],
+   "fix": [
+    [
+     "'Listen, O King, if you wish to live! Otherwise my sword will pierce you!'",
+     "\"Listen, O King, if you wish to live! Otherwise my sword will pierce you!\"",
+     "house style: double quotation marks"
+    ]
+   ]
   }
  },
  "62e6d5e57c": {
@@ -141,6 +192,23 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the writer was answering: in France about 1405, after reading book after book by men who ran women down, the writer imagined a city built of the lives of good and learned women. Hildegard, a learned woman, and Boccaccio, who wrote on famous women, both fit the bare line."
+  },
+  "check": {
+   "of": "ec6d2b690052",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Marguerite_de_Navarre",
+    "bankbuild/philosophy_refresh/units/women-of-medieval-learning/facts.md F18, F19, F20, F44, F54"
+   ],
+   "fix": [
+    [
+     "'if it were customary to send daughters to school like sons, and if they were then taught the natural sciences, they would learn as thoroughly and understand the subtleties of all the arts and sciences as well as sons.'",
+     "\"if it were customary to send daughters to school like sons, and if they were then taught the natural sciences, they would learn as thoroughly and understand the subtleties of all the arts and sciences as well as sons.\"",
+     "house style: double quotation marks"
+    ]
+   ]
   }
  },
  "349e2a73f3": {
@@ -177,6 +245,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place her: a writer at Paris about 1400. Say what sort of poem it was, such as a dream of a lover seeking to win his lady, the most read poem in France. 'Once more' points to an earlier quarrel that is not told, and Matheolus, the book that slandered women in that one, fits the stem too."
+  },
+  "check": {
+   "of": "9078e1188638",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Roman_de_la_Rose",
+    "bankbuild/philosophy_refresh/units/women-of-medieval-learning/facts.md F21, F22, F46, F47, F55"
+   ]
   }
  },
  "975d9daec1": {
@@ -213,6 +291,38 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Peace with Burgundy fits a woman driven out by civil war better than the key does. Give the year (1429), say that the English held much of France and that its uncrowned king was losing, and say who Christine was: a writer who had spent her life defending the worth of women."
+  },
+  "check": {
+   "of": "c19cb979b14d",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.jeanne-darc.info/?p=24322",
+    "bankbuild/philosophy_refresh/units/women-of-medieval-learning/facts.md F26, F27, F56"
+   ],
+   "fix": [
+    [
+     "Even a victory brings more tears than joy, so no one should fight",
+     "Even a victory makes widows of many women, so no one should fight",
+     "\"women\" stands only in the key"
+    ],
+    [
+     "'now, for the very first time, begin to laugh.'",
+     "\"now, for the very first time, begin to laugh.\"",
+     "house style: double quotation marks"
+    ],
+    [
+     "'Oh! What honour for the female sex!'",
+     "\"Oh! What honour for the female sex!\"",
+     "house style: double quotation marks"
+    ],
+    [
+     "'something that 5000 men could not have done.'",
+     "\"something that 5000 men could not have done.\"",
+     "house style: double quotation marks"
+    ]
+   ]
   }
  },
  "5004fe69d3": {
@@ -249,6 +359,23 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place Christine (a writer at the French court about 1405) and say that the ladies are virtues made into persons, with a hint of what they bring: one holds a mirror to see herself truly, one a straight ruler, one a measure to give each her due. Prudence, Fortitude and Temperance, or Faith, Hope and Charity, fit the stem as it stands."
+  },
+  "check": {
+   "of": "5574e31e1e27",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Book_of_the_City_of_Ladies",
+    "bankbuild/philosophy_refresh/units/women-of-medieval-learning/facts.md F23, F42, F57, F58"
+   ],
+   "fix": [
+    [
+     "'I detested myself and the entire feminine sex, as though we were monstrosities in nature.'",
+     "\"I detested myself and the entire feminine sex, as though we were monstrosities in nature.\"",
+     "house style: double quotation marks"
+    ]
+   ]
   }
  },
  "5347046f0b": {

@@ -296,69 +296,6 @@
    ]
   }
  },
- "b672b1c96f": {
-  "first": {
-   "question": "At the court of the king of Videha, in northern India more than 2,500 years ago, the king offered a thousand cows with gold on their horns to the most learned sage, and the sages debated before him. A woman philosopher asked Yajnavalkya on what the waters are woven, then on what that is woven, and so on, until he warned her that if she pushed too far, her head would fall off. Who was she?",
-   "answer": "Gargi",
-   "choices": [
-    "Maitreyi",
-    "Lopamudra",
-    "Katyayani",
-    "Gargi"
-   ],
-   "context": "Gargi Vachaknavi questioned Yajnavalkya at King Janaka's great debate in the Brihadaranyaka Upanishad (3.6 and 3.8); she came back with two questions she likened to a warrior's two arrows, and when he answered with the Imperishable, under whose rule the sun and moon keep their places, she told the other sages that none of them would ever beat him. Maitreyi and Katyayani were Yajnavalkya's two wives, and Lopamudra was a woman poet of the Rig Veda."
-  },
-  "first_hash": "460b3f2b73",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "460b3f2b73",
-    "was": {
-     "question": "At the court of the king of Videha, in northern India more than 2,500 years ago, the king offered a thousand cows with gold on their horns to the most learned sage, and the sages debated before him. A woman philosopher asked Yajnavalkya on what the waters are woven, then on what that is woven, and so on, until he warned her that if she pushed too far, her head would fall off. Who was she?",
-     "answer": "Gargi",
-     "choices": [
-      "Maitreyi",
-      "Lopamudra",
-      "Katyayani",
-      "Gargi"
-     ],
-     "context": "Gargi Vachaknavi questioned Yajnavalkya at King Janaka's great debate in the Brihadaranyaka Upanishad (3.6 and 3.8); she came back with two questions she likened to a warrior's two arrows, and when he answered with the Imperishable, under whose rule the sun and moon keep their places, she told the other sages that none of them would ever beat him. Maitreyi and Katyayani were Yajnavalkya's two wives, and Lopamudra was a woman poet of the Rig Veda."
-    },
-    "why": "Maitreyi also questioned Yajnavalkya: the stem now says that this woman was a sage's daughter who came to the court to debate and rose twice, that he had claimed the cows, and what 'woven on' means."
-   },
-   {
-    "round": "q14",
-    "from": "bbff7c8693",
-    "was": {
-     "question": "A king of northern India, more than 2,500 years ago, offered a thousand cows with gold on their horns to the most learned sage at his court. Yajnavalkya claimed them, and the angry sages rose one by one to test him. One was a woman, a sage's daughter who had come to the court to debate. On what are the waters woven, she asked, as cloth is woven on threads? And on what is that woven, and that? He warned her that if she pushed too far, her head would fall off. Later she rose again with two harder questions. Who was she?",
-     "answer": "Gargi",
-     "choices": [
-      "Maitreyi",
-      "Lopamudra",
-      "Katyayani",
-      "Gargi"
-     ],
-     "context": "Gargi Vachaknavi wanted to know what holds up the whole world, and she would not stop at the first answer. She likened her last two questions to a warrior's two arrows. Yajnavalkya answered with the Imperishable, under whose rule the sun and moon keep their places, and she told the other sages that none of them would ever beat him. Maitreyi and Katyayani were Yajnavalkya's two wives, and Lopamudra was a woman poet of the Rig Veda."
-    },
-    "why": "it gave away another question's answer"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "One line to part her from Maitreyi, the other woman known for questioning Yajnavalkya: that she was not of his household, but one of the sages who had come to the contest, and rose twice to challenge him. Say that Yajnavalkya was the sage who had claimed the cows, and that 'woven on' means 'what does it rest on?'"
-  },
-  "check": {
-   "of": "a05c733a0b13",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "note": "True to the text. It names Yajnavalkya as the one whom the sages tested at the king's court, and d583b6c041 now asks for the sage who out-argued all the others at a king's court, so whoever meets this one first is helped there. The name is not needed here. For 'Yajnavalkya claimed them, and the angry sages rose one by one to test him.' could stand 'One sage claimed them, and the others, angry, rose one by one to test him.'",
-   "sources": [
-    "https://grokipedia.com/page/Yajnavalkya",
-    "bankbuild/philosophy_refresh/units/the-upanishads-and-the-gita/facts.md F16, F18, F19, F20, F24"
-   ]
-  }
- },
  "8d4e38e93e": {
   "first": {
    "question": "In the Upanishads, what does the word Brahman mean?",
@@ -411,15 +348,97 @@
    "needs": "There is no scene, and older English books call the Hindu priest a 'Brahman' too, so that choice is true in another sense. Say that the Upanishads are ancient Indian teachings in which pupils ask sages what lies beneath everything that changes, and that the word there names what the sages found, not a priest."
   },
   "check": {
-   "of": "a5263aa3de17",
-   "round": "k3",
+   "of": "fb886fa2571b",
+   "round": "k4",
    "verdict": "pass",
    "why": "",
-   "note": "The search is told truly (Taittiriya Upanishad 3); it leaves out the fourth step, understanding, which does no harm. Polish: 'in which pupils ask what is real' leans toward the key's 'reality'; 'in which pupils question their teachers' would not.",
    "sources": [
-    "https://sanskritdocuments.org/sites/athayoga/taittiriya.html",
-    "https://en.wikipedia.org/wiki/Taittiriya_Upanishad",
-    "bankbuild/philosophy_refresh/units/the-upanishads-and-the-gita/facts.md F4, F5, F51"
+    "bankbuild/philosophy_refresh/units/the-upanishads-and-the-gita/facts.md F42, F51"
+   ]
+  }
+ },
+ "b672b1c96f": {
+  "first": {
+   "question": "At the court of the king of Videha, in northern India more than 2,500 years ago, the king offered a thousand cows with gold on their horns to the most learned sage, and the sages debated before him. A woman philosopher asked Yajnavalkya on what the waters are woven, then on what that is woven, and so on, until he warned her that if she pushed too far, her head would fall off. Who was she?",
+   "answer": "Gargi",
+   "choices": [
+    "Maitreyi",
+    "Lopamudra",
+    "Katyayani",
+    "Gargi"
+   ],
+   "context": "Gargi Vachaknavi questioned Yajnavalkya at King Janaka's great debate in the Brihadaranyaka Upanishad (3.6 and 3.8); she came back with two questions she likened to a warrior's two arrows, and when he answered with the Imperishable, under whose rule the sun and moon keep their places, she told the other sages that none of them would ever beat him. Maitreyi and Katyayani were Yajnavalkya's two wives, and Lopamudra was a woman poet of the Rig Veda."
+  },
+  "first_hash": "460b3f2b73",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "460b3f2b73",
+    "was": {
+     "question": "At the court of the king of Videha, in northern India more than 2,500 years ago, the king offered a thousand cows with gold on their horns to the most learned sage, and the sages debated before him. A woman philosopher asked Yajnavalkya on what the waters are woven, then on what that is woven, and so on, until he warned her that if she pushed too far, her head would fall off. Who was she?",
+     "answer": "Gargi",
+     "choices": [
+      "Maitreyi",
+      "Lopamudra",
+      "Katyayani",
+      "Gargi"
+     ],
+     "context": "Gargi Vachaknavi questioned Yajnavalkya at King Janaka's great debate in the Brihadaranyaka Upanishad (3.6 and 3.8); she came back with two questions she likened to a warrior's two arrows, and when he answered with the Imperishable, under whose rule the sun and moon keep their places, she told the other sages that none of them would ever beat him. Maitreyi and Katyayani were Yajnavalkya's two wives, and Lopamudra was a woman poet of the Rig Veda."
+    },
+    "why": "Maitreyi also questioned Yajnavalkya: the stem now says that this woman was a sage's daughter who came to the court to debate and rose twice, that he had claimed the cows, and what 'woven on' means."
+   },
+   {
+    "round": "q14",
+    "from": "bbff7c8693",
+    "was": {
+     "question": "A king of northern India, more than 2,500 years ago, offered a thousand cows with gold on their horns to the most learned sage at his court. Yajnavalkya claimed them, and the angry sages rose one by one to test him. One was a woman, a sage's daughter who had come to the court to debate. On what are the waters woven, she asked, as cloth is woven on threads? And on what is that woven, and that? He warned her that if she pushed too far, her head would fall off. Later she rose again with two harder questions. Who was she?",
+     "answer": "Gargi",
+     "choices": [
+      "Maitreyi",
+      "Lopamudra",
+      "Katyayani",
+      "Gargi"
+     ],
+     "context": "Gargi Vachaknavi wanted to know what holds up the whole world, and she would not stop at the first answer. She likened her last two questions to a warrior's two arrows. Yajnavalkya answered with the Imperishable, under whose rule the sun and moon keep their places, and she told the other sages that none of them would ever beat him. Maitreyi and Katyayani were Yajnavalkya's two wives, and Lopamudra was a woman poet of the Rig Veda."
+    },
+    "why": "it gave away another question's answer"
+   },
+   {
+    "round": "q17",
+    "from": "b672b1c96f",
+    "was": {
+     "question": "A king of northern India, more than 2,500 years ago, offered a thousand cows with gold on their horns to the most learned sage at his court. One sage claimed them, and the others, angry, rose one by one to test him. One was a woman, a sage's daughter who had come to the court to debate. On what are the waters woven, she asked, as cloth is woven on threads? And on what is that woven, and that? He warned her that if she pushed too far, her head would fall off. Later she rose again with two harder questions. Who was she?",
+     "answer": "Gargi",
+     "choices": [
+      "Maitreyi",
+      "Lopamudra",
+      "Katyayani",
+      "Gargi"
+     ],
+     "context": "Gargi Vachaknavi wanted to know what holds up the whole world, and she would not stop at the first answer. She likened her last two questions to a warrior's two arrows. Yajnavalkya answered with the Imperishable, under whose rule the sun and moon keep their places, and she told the other sages that none of them would ever beat him. Maitreyi and Katyayani were Yajnavalkya's two wives, and Lopamudra was a woman poet of the Rig Veda."
+    },
+    "why": "the stem no longer names him"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One line to part her from Maitreyi, the other woman known for questioning Yajnavalkya: that she was not of his household, but one of the sages who had come to the contest, and rose twice to challenge him. Say that Yajnavalkya was the sage who had claimed the cows, and that 'woven on' means 'what does it rest on?'"
+  },
+  "check": {
+   "of": "c1935cf03670",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc118357.html",
+    "bankbuild/philosophy_refresh/units/the-upanishads-and-the-gita/facts.md F16, F18, F19, F24"
+   ],
+   "fix": [
+    [
+     "Yajnavalkya answered with the Imperishable,",
+     "Yajnavalkya, the sage who had claimed the cows, answered with the Imperishable,",
+     "the stem no longer names him"
+    ]
    ]
   }
  }

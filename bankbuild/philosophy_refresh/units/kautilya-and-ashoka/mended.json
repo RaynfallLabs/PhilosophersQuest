@@ -190,68 +190,6 @@
    ]
   }
  },
- "814a3afe11": {
-  "first": {
-   "question": "Kautilya's Arthashastra pictured each king at the centre of a 'circle of states,' rings of kingdoms spreading out around his own. What did it teach about the kings around him?",
-   "answer": "The king next door is an enemy; the king beyond him is a friend",
-   "choices": [
-    "Neighbours are best won over by teaching right conduct, not by war",
-    "The best victory breaks an enemy's resistance without a battle",
-    "The king next door is an enemy; the king beyond him is a friend",
-    "Make those who are near happy, and those far off will be drawn in"
-   ],
-   "context": "Kautilya's circle of states (Arthashastra, book 6) calls the king on a ruler's border 'the enemy' and the king just beyond that enemy 'the friend': the old rule that the enemy of an enemy is a friend. Ashoka, Chandragupta's grandson, held 'conquest by Dhamma' to be the best conquest, Sun Tzu praised breaking an enemy's resistance without fighting, and Confucius said that good government makes those near happy and draws those far off."
-  },
-  "first_hash": "2e8d8756c8",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2e8d8756c8",
-    "was": {
-     "question": "Kautilya's Arthashastra pictured each king at the centre of a 'circle of states,' rings of kingdoms spreading out around his own. What did it teach about the kings around him?",
-     "answer": "The king next door is an enemy; the king beyond him is a friend",
-     "choices": [
-      "Neighbours are best won over by teaching right conduct, not by war",
-      "The best victory breaks an enemy's resistance without a battle",
-      "The king next door is an enemy; the king beyond him is a friend",
-      "Make those who are near happy, and those far off will be drawn in"
-     ],
-     "context": "Kautilya's circle of states (Arthashastra, book 6) calls the king on a ruler's border 'the enemy' and the king just beyond that enemy 'the friend': the old rule that the enemy of an enemy is a friend. Ashoka, Chandragupta's grandson, held 'conquest by Dhamma' to be the best conquest, Sun Tzu praised breaking an enemy's resistance without fighting, and Confucius said that good government makes those near happy and draws those far off."
-    },
-    "why": "Nobody said who Kautilya was or what the book was for, so a kindly rule about near and far fitted: the stem now does, and says that it was where a king's land lay that told what to expect of him."
-   },
-   {
-    "round": "q14",
-    "from": "7684c4d605",
-    "was": {
-     "question": "Kautilya, by tradition, was the adviser of the first Maurya emperor of India about 2,300 years ago. The Arthashastra, the book that bears his name, tells a king how to win and keep a kingdom. It put each king at the center of a 'circle of states,' with the lands of other kings spreading out around his own, ring after ring. A king could tell what to expect from each of the others, it said, by where that king's land lay. What did it teach about the kings around him?",
-     "answer": "The king next door is an enemy; the king beyond him is a friend",
-     "choices": [
-      "Neighbors are best won over by teaching right conduct, not by war",
-      "The best victory breaks an enemy's resistance without a battle",
-      "The king next door is an enemy; the king beyond him is a friend",
-      "Make those who are near happy, and those far off will be drawn in"
-     ],
-     "context": "Two kings whose lands touch are natural enemies, the book says. The king on the far side of the enemy has that same enemy for a neighbor, so he makes a natural friend. People still say that the enemy of an enemy is a friend. The Indian emperor Ashoka held that winning others by right conduct is the best conquest, Sun Tzu praised breaking an enemy's resistance without fighting, and Confucius said that good government makes those near happy and draws those far off."
-    },
-    "why": "house style"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say who Kautilya was and what the book is: by tradition the adviser of an emperor in India about 2,300 years ago, and a handbook on how to win and keep a kingdom. Then the reader knows that this is hard advice and not a sermon on peace."
-  },
-  "check": {
-   "of": "640aa900cefb",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "note": "House style: the stem should have double quotation marks round 'circle of states,'.",
-   "sources": [
-    "bankbuild/philosophy_refresh/units/kautilya-and-ashoka/facts.md F12, F45, F51"
-   ]
-  }
- },
  "711c84f653": {
   "first": {
    "question": "Kautilya warned that a land could fall into the disorder of 'the proverb of fishes,' in which 'the strong will swallow the weak.' What did he say would bring it on?",
@@ -304,14 +242,12 @@
    "needs": "Greed and lack of care for others would also make the strong swallow the weak. Say who Kautilya was (by tradition the adviser to the first Maurya emperor of India, who wrote a handbook for kings) and what he was defending: the king's rod of punishment, rightly used."
   },
   "check": {
-   "of": "47789dccf252",
-   "round": "k3",
+   "of": "211024c9d25d",
+   "round": "k4",
    "verdict": "pass",
    "why": "",
-   "note": "The three grades of punishment are the chapter's own, and they rule out the army and the kindly answers. House style: double quotation marks round 'the proverb of fishes' and 'the strong will swallow the weak,'.",
    "sources": [
-    "https://en.wikisource.org/wiki/Arthashastra/Book_I",
-    "bankbuild/philosophy_refresh/units/kautilya-and-ashoka/facts.md F8, F13, F35, F52"
+    "bankbuild/philosophy_refresh/units/kautilya-and-ashoka/facts.md F8, F13, F52"
    ]
   }
  },
@@ -367,14 +303,13 @@
    "needs": "Say that it is an ancient Indian book on how a king should rule, written by a king's adviser, and that it turned up in 1905. A cave 'sealed for some 900 years' fits 'after the 1100s' well, and nothing points away from it. How it was found is an odd detail that no class teaches; what the find changed would be a better question."
   },
   "check": {
-   "of": "0804346a8600",
-   "round": "k3",
+   "of": "0ffe3ece72d0",
+   "round": "k4",
    "verdict": "pass",
    "why": "",
-   "note": "Dandin and others had described the book and quoted from it, and Shamasastry's preface rests on that. Polish: 'or heard it read' is odd; for 'no scholar of modern times had ever read it or heard it read' put 'no scholar of modern times had ever read it or heard it recited'.",
    "sources": [
     "https://en.wikipedia.org/wiki/R._Shamasastry",
-    "bankbuild/philosophy_refresh/units/kautilya-and-ashoka/facts.md F16, F53, F54, F55, F56"
+    "bankbuild/philosophy_refresh/units/kautilya-and-ashoka/facts.md F16, F53, F56"
    ]
   }
  },
@@ -430,15 +365,98 @@
    "needs": "Say that the empire was in India, that by his own count a hundred thousand were killed and more were carried off, and that he went on ruling for many years. The last shuts out the Jain monk, which a sorry king might well become."
   },
   "check": {
-   "of": "04bcaa9e65a3",
-   "round": "k3",
+   "of": "963b7f24253c",
+   "round": "k4",
    "verdict": "pass",
    "why": "",
-   "note": "The numbers are those of Rock Edict 13, and about 29 years fits 'almost thirty'. House style: double quotation marks round 'deep remorse,'. As before the mend, the stem of 653231f9ba tells most of this key (dhamma, right conduct, carved messages).",
    "sources": [
-    "https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html",
-    "https://grokipedia.com/page/Ashoka",
-    "bankbuild/philosophy_refresh/units/kautilya-and-ashoka/facts.md F19, F40, F57, F58"
+    "bankbuild/philosophy_refresh/units/kautilya-and-ashoka/facts.md F19, F28, F40, F57"
+   ]
+  }
+ },
+ "814a3afe11": {
+  "first": {
+   "question": "Kautilya's Arthashastra pictured each king at the centre of a 'circle of states,' rings of kingdoms spreading out around his own. What did it teach about the kings around him?",
+   "answer": "The king next door is an enemy; the king beyond him is a friend",
+   "choices": [
+    "Neighbours are best won over by teaching right conduct, not by war",
+    "The best victory breaks an enemy's resistance without a battle",
+    "The king next door is an enemy; the king beyond him is a friend",
+    "Make those who are near happy, and those far off will be drawn in"
+   ],
+   "context": "Kautilya's circle of states (Arthashastra, book 6) calls the king on a ruler's border 'the enemy' and the king just beyond that enemy 'the friend': the old rule that the enemy of an enemy is a friend. Ashoka, Chandragupta's grandson, held 'conquest by Dhamma' to be the best conquest, Sun Tzu praised breaking an enemy's resistance without fighting, and Confucius said that good government makes those near happy and draws those far off."
+  },
+  "first_hash": "2e8d8756c8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2e8d8756c8",
+    "was": {
+     "question": "Kautilya's Arthashastra pictured each king at the centre of a 'circle of states,' rings of kingdoms spreading out around his own. What did it teach about the kings around him?",
+     "answer": "The king next door is an enemy; the king beyond him is a friend",
+     "choices": [
+      "Neighbours are best won over by teaching right conduct, not by war",
+      "The best victory breaks an enemy's resistance without a battle",
+      "The king next door is an enemy; the king beyond him is a friend",
+      "Make those who are near happy, and those far off will be drawn in"
+     ],
+     "context": "Kautilya's circle of states (Arthashastra, book 6) calls the king on a ruler's border 'the enemy' and the king just beyond that enemy 'the friend': the old rule that the enemy of an enemy is a friend. Ashoka, Chandragupta's grandson, held 'conquest by Dhamma' to be the best conquest, Sun Tzu praised breaking an enemy's resistance without fighting, and Confucius said that good government makes those near happy and draws those far off."
+    },
+    "why": "Nobody said who Kautilya was or what the book was for, so a kindly rule about near and far fitted: the stem now does, and says that it was where a king's land lay that told what to expect of him."
+   },
+   {
+    "round": "q14",
+    "from": "7684c4d605",
+    "was": {
+     "question": "Kautilya, by tradition, was the adviser of the first Maurya emperor of India about 2,300 years ago. The Arthashastra, the book that bears his name, tells a king how to win and keep a kingdom. It put each king at the center of a 'circle of states,' with the lands of other kings spreading out around his own, ring after ring. A king could tell what to expect from each of the others, it said, by where that king's land lay. What did it teach about the kings around him?",
+     "answer": "The king next door is an enemy; the king beyond him is a friend",
+     "choices": [
+      "Neighbors are best won over by teaching right conduct, not by war",
+      "The best victory breaks an enemy's resistance without a battle",
+      "The king next door is an enemy; the king beyond him is a friend",
+      "Make those who are near happy, and those far off will be drawn in"
+     ],
+     "context": "Two kings whose lands touch are natural enemies, the book says. The king on the far side of the enemy has that same enemy for a neighbor, so he makes a natural friend. People still say that the enemy of an enemy is a friend. The Indian emperor Ashoka held that winning others by right conduct is the best conquest, Sun Tzu praised breaking an enemy's resistance without fighting, and Confucius said that good government makes those near happy and draws those far off."
+    },
+    "why": "house style"
+   },
+   {
+    "round": "q17",
+    "from": "814a3afe11",
+    "was": {
+     "question": "Kautilya, by tradition, was the adviser of the first Maurya emperor of India about 2,300 years ago. The Arthashastra, the book that bears his name, tells a king how to win and keep a kingdom. It put each king at the center of a \"circle of states,\" with the lands of other kings spreading out around his own, ring after ring. A king could tell what to expect from each of the others, it said, by where that king's land lay. What did it teach about the kings around him?",
+     "answer": "The king next door is an enemy; the king beyond him is a friend",
+     "choices": [
+      "Neighbors are best won over by teaching right conduct, not by war",
+      "The best victory breaks an enemy's resistance without a battle",
+      "The king next door is an enemy; the king beyond him is a friend",
+      "Make those who are near happy, and those far off will be drawn in"
+     ],
+     "context": "Two kings whose lands touch are natural enemies, the book says. The king on the far side of the enemy has that same enemy for a neighbor, so he makes a natural friend. People still say that the enemy of an enemy is a friend. The Indian emperor Ashoka held that winning others by right conduct is the best conquest, Sun Tzu praised breaking an enemy's resistance without fighting, and Confucius said that good government makes those near happy and draws those far off."
+    },
+    "why": "only the key says \"king\""
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Kautilya was and what the book is: by tradition the adviser of an emperor in India about 2,300 years ago, and a handbook on how to win and keep a kingdom. Then the reader knows that this is hard advice and not a sermon on peace."
+  },
+  "check": {
+   "of": "b497e04b0507",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Ashoka's thirteenth rock edict counts the kings beyond his borders among those won by dhamma, so the new choice is still his.",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/kautilya-and-ashoka/facts.md F12, F19",
+    "https://grokipedia.com/page/Arthashastra"
+   ],
+   "fix": [
+    [
+     "Neighbors are best won over by teaching right conduct, not by war",
+     "Other kings are best won over by teaching right conduct, not by war",
+     "only the key says \"king\""
+    ]
    ]
   }
  }
