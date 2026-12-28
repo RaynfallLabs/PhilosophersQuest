@@ -1,0 +1,144 @@
+{
+ "unit": "stolen-names-and-fake-messages",
+ "questions": {
+  "d5d32c2345": {
+   "verdict": "ok",
+   "blind_pick": "The boxes, once he fills them in. Right, partly because 'cost Leo the most' cannot be 30 cents and there is no package, and partly by knowing what a card number can do. The gate's echo (box, fill) is cleared: text, package and 30 cents stand in the stem too. The feared thing that does no harm, opening a text, is a choice and is put right in the context.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The part that can cost Leo the most' strikes out the 30 cents by itself.",
+     "fix": "'Which part of this trick is the hook?' is enough, since the stem has just said what a hook is. The 30 cents is then what many would pick."
+    }
+   ]
+  },
+  "49d1f28736": {
+   "verdict": "revise",
+   "blind_pick": "The password, but not the code. Right, by reasoning from 'When the password is right, the bank sends a code' and from his asking for it. A good two-by-two, and the hidden working part is keyed.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "A false line in the context: 'A real bank has no need to ask for it, since the bank made it.' The fact-checker found banks that do ask for a code when the CUSTOMER has called them. A kid who trusts this line will take his own bank for a thief. Stem, key and choices are sound.",
+     "fix": "'A real bank never calls a customer and asks her for it.' The rest of the context stands."
+    }
+   ]
+  },
+  "3fbdd5feb9": {
+   "verdict": "ok",
+   "blind_pick": "Her bank, since the number is the bank's own. Right, but only after leaving the first guess, that a call back goes to whoever called. Two choices say 'her bank' for two reasons, so the key is not bare. The context rightly sends her to the number on her card.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Any number he likes' is a little too strong: American phone companies now have to block some false numbers.",
+     "fix": "'can send out almost any number he likes'. Change it in the stem only."
+    }
+   ]
+  },
+  "76867f64ee": {
+   "verdict": "revise",
+   "blind_pick": "The email password. Right, from the sentence just before the question: 'most sites send a link to his email, and with it he picks a new one'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem explains the whole mechanism and then asks which password it was talking about. 'Into the other two again' shuts out the bank and the photo page, since neither opens anything else, and 'None' falls to 'the same password'. The first guess of this subject, that the bank's password matters most, never gets its chance.",
+     "fix": "Keep the mechanism, for the reader needs it, and let the first guess work. Stem: 'RockYou made games for people's web pages. In December 2009 a thief broke into its computers and took about 32 million email addresses, each with the password that its owner used there. Suppose that Kim was on the list, and that she had the same password for her email and her bank. Her bank lets a customer who forgets his password pick a new one, through a link that it sends to his email. Kim hears of the theft at bedtime. She changes her password at the bank, leaves the email for the morning, and goes to sleep. The thief has not tried either one yet. Is her bank account safe from him tonight?' Choices: 'No, since he can open the link in her email' (key) / 'No, since he still has the bank's password' / 'Yes, since his password is no use there now' / 'Yes, since only Kim can ask for a new one'. (769 characters with the choices; the limit is 770.) 'Yes, since his password is no use there now' is what most people would say. The context as it stands still fits."
+    }
+   ]
+  },
+  "7f8a8a69b0": {
+   "verdict": "revise",
+   "blind_pick": "A store takes a card without looking her up. Right, from 'no new lender is shown it': a store that takes a card is not a new lender.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "Two wrong choices cannot be shut out by the stem. The scene reader could not be sure that stores are not told of a freeze ('only after some months'), and he saw that half of 'guards her savings, not her cards' is true: a freeze does not guard her cards.",
+     "fix": "Change the two. 'A freeze locks up only what is in her bank' (the belief that it freezes money; 'his report' shows what is frozen). 'The freeze came too late, since he has her number' (the belief that a lock after the theft is no use; but 'That stops a thief who wants a loan in her name'). Keep the key and the choice about lifting the freeze."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Until he says so' comes straight after 'a thief can ask', so for a moment 'he' is the thief.",
+     "fix": "'But anyone may freeze his own report for free, and then no new lender is shown it until he says so.' With the new choices the total is 770 of 770."
+    }
+   ]
+  },
+  "5a95c8b871": {
+   "verdict": "revise",
+   "blind_pick": "The lender, who let the thief have it. Right, by elimination: the law says that Nina does not owe it, the thief is never caught, and nobody else had handed over any money.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The one thing that would surprise a kid, that the victim need not pay, is told outright, and then 'Nina' is offered as a choice. What is left is plain sense: the one who gave the money away is out the money.",
+     "fix": "Put that in the stem's story and key what a report is good for. Stem: 'A thief finds out Nina's name, her birthday and her Social Security number, by which lenders know one person from another. He writes to a lender as if he were Nina, borrows $3,000 and spends it. This is called identity theft. When the lender asks Nina to pay, she says that she never borrowed. \"Anyone who did not want to pay would say that,\" it answers. So Nina tells her story at the government's own site, IdentityTheft.gov. The site looks into nothing. It prints a report for her to send, which says above her name that a lie in it is a crime. Why is the report worth more to the lender than her word?' Choices: 'A liar would have something to lose by it' (key) / 'The government has found her story true' / 'The government will now pay off the loan' / 'It helps the lender to find the thief'. (762 characters with the choices; the limit is 770.) The fact-checker must source two things first: that the report warns of the crime of a false statement above the signature, and that the site itself looks into no single case. Say who is out the $3,000 in the context, with the figures of 2003 ('a government survey', not 'count'). If the two facts cannot be sourced, keep the old question, tag it 'is', and give the law so that a step is left: 'In most states the law holds a person to a loan only if she took it herself or let another take it for her.'"
+    },
+    {
+     "axis": "tool",
+     "severity": "medium",
+     "what": "The tag is 'used', but the key says who bears the loss, and nothing that a careful person does is asked. The scope wants at least three of the careful person's acts keyed, and the unit has two (a password for each account, the freeze).",
+     "fix": "The rewrite above keys the report, which is the third, and then the tag fits."
+    }
+   ]
+  },
+  "de05fb426f": {
+   "verdict": "revise",
+   "blind_pick": "They had sent the money themselves. Right, by setting 'money that a thief takes out' against 'She sent $3,500'. The gate's echo on 'sent' is a real pointer.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The scene reader's finding is still open. A bank might well say 'you have no proof that anyone called', and nothing in the stem says that it believed them, so that choice fits as well as the key. The stem also names 'soon' and never says whether they were in time.",
+     "fix": "No source says that the bank believed them, so do not add it. Tell the bank's reason and ask what it turns on. Stem: 'Crystal Vaka of California got a call after work, and her phone showed the name of her bank. The caller said that somebody was stealing from her account, and that she must send her money out of it to keep it safe. She sent $3,500, and it went to him. American law makes a bank give back money that a thief takes out of a customer's account, if she reports it soon. But no thief had taken it, said the bank at first, for she had sent it herself. Suppose that he had tricked her out of her password instead, and had sent himself the $3,500, and that she had told the bank that day. What would the law say?' Choices: 'Pay her, since a thief took the money' (key) / 'Pay her, since the bank let him call' / 'Do not pay, since she gave him the password' / 'Do not pay, since she was tricked all the same'. (765 characters with the choices; the limit is 770.) 'She gave him the password' is what nearly everybody would say, and the law says otherwise: a payment that a thief makes with a password he tricked out of her is one that she did not make (F29). The fact-checker should copy the words from the Consumer Financial Protection Bureau's page. Keep in the context that the bank later paid some of them back, and the line on 2023."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'At first it said no to them all' leaves the reader asking whether the bank paid in the end. The context answers it.",
+     "fix": "None needed once the question is rebuilt."
+    }
+   ]
+  },
+  "802919ed54": {
+   "verdict": "revise",
+   "blind_pick": "A store needs a card's numbers, not the card. Right, because the stem has them 'read out the numbers' and has the money gone in thirteen minutes. The key only says that again.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer restates the stem, and the rivals are weak: 'send a new card to anyone who calls' falls to thirteen minutes, 'pay before their card comes' is a thing that nobody believes of a store, and 'sold the same numbers to two people' falls to 'read out'. The belief worth upsetting, that the money is safe while the card is in one's own hand, is not among the choices.",
+     "fix": "Ask it of that belief. Stem: 'Thieves phone people and frighten them. One tells Mr. Reed that the police have orders to arrest him, and that he can put it right with gift cards. A gift card holds the money that its buyer paid for it, to be spent in a store's shops or on its web page. Mr. Reed buys three, for $500 each. He reads out the numbers on the backs over the phone, and the caller hangs up. Then he locks the cards in his desk. In the evening he begins to doubt the caller. The cards are still there, and nobody else has touched them. How much money is most likely left on them?' Choices: 'None, since the numbers spend as well as the cards' (key) / 'None, since a card goes dead once its numbers are told' / 'All of it, since nobody else has held the cards' / 'All of it, since a store must see the card itself'. (757 characters with the choices; the limit is 770.) The Illinois buyer, the thirteen minutes, the helpers around Los Angeles and the three men sent to prison all go in the context."
+    }
+   ]
+  },
+  "7e10b006ba": {
+   "verdict": "revise",
+   "blind_pick": "A child asks for no loans, so nobody refuses her. Right, from the power company's look at her credit, but I had to know that a child's report may be asked for.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's GAP is still open. 'A child may not see her report until she is grown' fits the stem as well as the key does, since no line gives the rule. And he cared far more about who the thief was and where the bills went, which the stem holds back though the context knows it.",
+     "fix": "Tell who it was, and ask what makes a child's name worth more to a thief. Stem: 'Axton Betz-Hamilton was a college student of nineteen in 2001, when the power company looked up her credit. It was bad, so she had to leave $100 with it. Then she sent for her credit report, the record of what a person has borrowed and how it was paid back. It was full of credit cards that a thief had opened in her name, the oldest when she was eleven. No bill for them had ever reached her. Years later she learned that the thief was her mother. Suppose that a thief had used a grown woman's name, and that no bill had reached her either. When would she most likely have found out?' Choices: 'Sooner, since she would have asked for a loan' (key) / 'Later, since her report would have been longer' / 'Sooner, since he would have spent more in her name' / 'After as long, since no bill had come to her'. (769 characters with the choices; the limit is 770.) 'After as long, since no bill had come to her' is the strong rival. The context keeps the rest: a child asks for none of these things, so a thief may use her name for years, and a parent may freeze her report."
+    }
+   ]
+  },
+  "2e41972498": {
+   "verdict": "ok",
+   "blind_pick": "Nothing, since Mr. Hale gave him Ben's name. Right, by going back over the talk. 'Ben's name' is the natural first guess, and it is Mr. Hale's own. The answer is one that a kid will tell his grandfather, and nobody is mocked.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Nothing' is the one choice that does not begin with Ben, and a question that asks what he had to know invites it.",
+     "fix": "'No more than a telephone number, since Mr. Hale said the name' would stand out less."
+    }
+   ]
+  }
+ },
+ "unit_notes": "3 ok, 7 to revise; all ten picked right blind, though five (Leo, Kim, Nina, the gift cards, the bank) came from the stem's own words. The scene reader's gap (Axton) and his thin finding (the bank) are not closed: the draft has not changed since he read it. Sides as tagged: 3 is, 3 used, 4 abused, but Nina's question is tagged 'used' and keys who bears the loss. As it stands only two acts of a careful person are keyed, where the scope asks for three; hanging up and calling the number on the card is in two contexts and never keyed. The rewrite of Nina's question mends both. Phishing and identity theft are named, the code as a second lock and the false number are keyed, and all four of the ways it is done are asked. Nothing teaches how to do it, no victim is mocked, and the feared thing that does no harm (opening a text) is there. The AI bank keys password managers, cloned voices and AI-written bait, none of which is keyed here. The rewrites of the bank and of Nina each rest on a fact to be checked first."
+}

@@ -1,0 +1,136 @@
+{
+ "unit": "paying-for-college-or-a-trade",
+ "questions": {
+  "e968c7d16e": {
+   "verdict": "ok",
+   "blind_pick": "The fourth line, since it has a rate of interest. Right, from '5.5% a year' together with the idea that only borrowed money bears interest, which is the idea of the unit. Each wrong reason is a real mix-up of a condition with a debt.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The loan is the only line with a rate in it, and the only one whose note is not a condition on Mia, so it stands a little apart even for a reader who has never heard of interest.",
+     "fix": "Give the job a rate as well: 'Work-Study, $2,000, at $12 an hour' in place of 'up to ten hours a week'."
+    }
+   ]
+  },
+  "3a9c8c4ded": {
+   "verdict": "ok",
+   "blind_pick": "No, since Leo paid for it in wages that he gave up. Right, from 'for two years she paid him less than the warehouse in town would have', with one step to see that the gap is a price. 'The electrician bore the whole cost' is a strong rival, helped by 'at her own cost'. Neither path is called the better.",
+   "issues": []
+  },
+  "e8ce8a69a3": {
+   "verdict": "revise",
+   "blind_pick": "Students who had seen the old price and stayed away. Right, from 'The college had far fewer students ... So Susan Stuebner ... cut the price': any shop with few buyers cuts its price to get more. No idea of the unit was needed.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Common sense and the word 'So' give the key away, and the scene reader wrote it down before he saw a choice. Of the others, 'More money from each student' is shut by 'about what they had paid all along', and nobody would cut a price to win the name of a high-priced college or to make teaching cheaper. The scene reader's own question, why a college shows a price that nobody pays, is the better one, and its answer stands in the context.",
+     "fix": "Put the guessable reason in the stem and key the surprising one. Stem: 'Colby-Sawyer College in New Hampshire asked $46,364 for a year of classes in 2022. That was the price on its web page. Scholarships were then taken off it, so most students paid about $17,500, and the year before not one had paid the full price. Susan Stuebner, who ran the college, thought that the big number frightened families away. So she put $17,500 on the page for the next fall, and cut the scholarships to match. Most students would pay about what they had paid all along. What good might the old price have done, when nobody paid it?' Choices: 'Many families take a high price for a sign of quality' (key) / 'It brought in more money from each student who came' / 'It spared the college the work of giving scholarships' / 'Rich families paid it, and that helped all the others'. (753 characters with the choices; the limit is 770.) The old price's use is Stuebner's own point (F11); the fact-checker should confirm that she, or the article, gives it as a reason for such prices. The context keeps the parent who asked what had happened to the scholarship."
+    }
+   ]
+  },
+  "4abd7856bc": {
+   "verdict": "ok",
+   "blind_pick": "More than $5,275, since the interest goes on. Right, from 'nobody pays it for her' and 'three more years', after a step. '$5,000' and '$5,275' are the two mistakes that people do make with 'Amount due now: $0'. The hidden working part is keyed, and no sum is asked.",
+   "issues": []
+  },
+  "eb1f4f9677": {
+   "verdict": "ok",
+   "blind_pick": "Hers, since nurses and engineers are left out. Right, by asking what the loan is for. 'The lower of two numbers is the truer' is a good trap for a careful child.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'What people earn five years after they finish' names a span that the website has changed again and again; the fact-checker found four years on its page now.",
+     "fix": "'A government website shows what people earn a few years after they finish.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem asks two questions. 'Will the work pay enough to pay the loan back?' is never answered, and the scene reader was left asking whether $38,000 is enough.",
+     "fix": "Make it a statement: 'She wants to know if the work will pay enough to pay the loan back.'"
+    }
+   ]
+  },
+  "bc54ef1f33": {
+   "verdict": "revise",
+   "blind_pick": "They could not get through it by themselves. Right, by using the three groups: telling them did nothing, helping them did. A real piece of reasoning, and 'they had not known how much money' is what nearly everybody would say first.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The key says more than the trial shows. Many families of the first group sent the form in with no help, and nothing shows that the rest COULD not. It may have been trouble, time or putting it off, and the scene reader named all three. The fact-checker doubts the same words.",
+     "fix": "Key: 'They had found the form too much to do alone'. It covers all three, it keeps the 'They had ...' of the other choices, and the total is 768 of 770."
+    }
+   ]
+  },
+  "ce0004c902": {
+   "verdict": "revise",
+   "blind_pick": "\"Which classes must an engineer take?\" Right, from 'For each kind of degree the university sets some of the classes, and the student picks the others', the one sentence of the stem with no other use.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The scene reader's finding is still open. He was never told that the NUMBER was not the trouble: a university may take all 20 and let an engineer count only so many of them. Then 'How many classes may an engineer bring?' is a right answer too.",
+     "fix": "Close it in the stem, and drop the choice that it closes. Stem: 'Maya wants to be an engineer. She spent two years at the college in her town, where she lived at home and a class cost a third of what the state university asks. Then she moved to the university, to finish there in two more. Before she began, she had asked it, \"Will you accept my classes?\" It said yes, and it did accept all 20. It sets no limit on how many a student may bring. For each kind of degree it sets some of the classes, and the student picks the others. Now it told her that she would need three more years, not two. It had made no mistake. What should she have asked before she began?' Choices: '\"Which classes must an engineer take?\"' (key) / '\"Do you take classes from a small college?\"' / '\"What will two years cost an engineer?\"' / '\"Do engineers from my college do well?\"'. (757 characters with the choices; the limit is 770.) The context should go on saying outright that too many of the 20 were of the kind that a student picks."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'What grades must an engineer get?' falls to 'it did accept all 20', so with the number closed as well only two choices would be live.",
+     "fix": "The three wrong questions above are ones that a careful girl might ask, and each would have got her a pleasant answer and no warning."
+    }
+   ]
+  },
+  "c288684647": {
+   "verdict": "revise",
+   "blind_pick": "Little, since the college had paid for the job. Right, from 'The college had paid the company $2,000 to hire him' and 'it counted such jobs'. The stem tells the whole trick and then asks if it was one.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The context says without exception that 'A student loan is owed whether or not the job comes'. The fact-checker found that in 2022 the government wiped out what was left of its loans to this very owner's students, because they had been lied to. The kid is taught a rule by the one famous case that broke it.",
+     "fix": "Context: 'As a rule a student loan is owed whether or not the job comes, and whether or not the course is finished. In 2022, eleven years after Parms finished, the government wiped out what was left of its loans to this owner's students, because they had been lied to.' Name no president. In the stem: 'Two years later Parms still owed the loan.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The lie is told outright, and 'Little' is the only doubting choice of the four. 'A company paid him' falls to the $2,000, and 'His trade was in demand' falls to 'electric wires'. 'The college was a bad one' is a true verdict with a wrong reason, which is hard on a sharp child.",
+     "fix": "Tell what was done and ask what it bought. Stem: 'Eric Parms borrowed $17,000 for a nine-month course at Everest College in Georgia, where he learned to mend heaters and air conditioners. He finished in 2011. A company hired him to put in electric wires, and in less than two months it laid him off. The college had paid the company $2,000 to hire him, and it offered as much for any graduate who was hired and kept for 30 days. The college's owner told new students how many of its graduates had found work. Two years later Parms still owed the loan. What did the college get for its $2,000?' Choices: 'One more job to count when it spoke to new students' (key) / 'The company's promise to hire others from the course' / 'A part of his wages, toward what he owed for the course' / 'A month in which he could finish learning his trade'. (751 characters with the choices; the limit is 770.) The context then says that such jobs were counted (the government's charge, F28), and what the owner called it."
+    }
+   ]
+  },
+  "06d0d13858": {
+   "verdict": "revise",
+   "blind_pick": "It had won her trust, and cost the company little. Right, by striking out: she lost $179, the list was a poor one, and the letters could not be had. It is also the one cynical choice in a story about a cheat.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Last one standing. 'At risk, not hers' and 'lost only her time' fall to the $179, 'choose its list with care' falls to 'Some had closed', and the key is the only choice with two halves. The stem has already explained why the promise was worth nothing.",
+     "fix": "The stem is good, and the choices are the fault. A two-by-two makes each half able to be wrong. 'Both' is what an honest promise does, and 'Neither' forgets that she paid once she had heard it. Stem: 'A postcard came to a house in Oregon in 1996. It said that Janet Seydel's son could have a scholarship, a gift of money for college. She called, and a company offered to find one for a fee of $179. He would get at least $1,000, it said, or she would have her fee back. She paid. Weeks later came a list of about 36 scholarships. Some had closed, and others were not for students like him. To get her $179 back, she was now told, she must show a letter of refusal from every one. Many scholarships send no such letters. What had the promise taken away from her?' Choices: 'Her fear of losing the $179, but not the danger' (key) / 'The danger of losing the $179, but not her fear' / 'Both the danger of losing the $179 and her fear' / 'Neither the danger of losing the $179 nor her fear'. (751 characters with the choices; the limit is 770.)"
+    }
+   ]
+  },
+  "80f68707e9": {
+   "verdict": "revise",
+   "blind_pick": "They went to the judge just before good pay began. Right, by putting 'has what he owns sold' beside 'What he earns from then on is his own'. A real step, and a good one. The term is explained in full.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The stem rightly gives the story to the newspapers, and then asks 'How had the doctors and lawyers done it?' as if it were proved. The fact-checker found that writers call these tales largely a legend, and that no one was ever named.",
+     "fix": "Ask what the law allowed, whoever did it. Stem: 'A person who owes more than he can pay may go to a judge. The judge has what he owns sold, shares the money among those he owes, and wipes out most of the debt left. What he earns from then on is his own. This is called bankruptcy, and it could once wipe out a student loan too. Newspapers told of young doctors and lawyers who got rid of big student loans this way, and it broke no law. So in 1976 Congress said that a student loan must still be owed for at least five years, unless paying it was too great a hardship. How could a new doctor do such a thing?' Choices: 'By going to the judge just before good pay began' (key) / 'By staying in school, so that no payment came due' / 'By letting the judge take part of his pay for years' / 'By showing the judge that he had been badly taught'. (757 characters with the choices; the limit is 770.)"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'A count made in 1976' is not settled: the government's report is dated 1977.",
+     "fix": "'A government count of those years found that fewer than one student loan in a hundred had been wiped out.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "4 ok, 6 to revise; all ten picked right blind, six of them for a reason that was the unit's own idea and four (Colby-Sawyer, Maya, Parms, Seydel) from the stem's words or by striking out. Sides: 4 is, 3 used, 3 abused, and each tag fits. The hidden working part, interest while still in class, is keyed. Neither college nor a trade is keyed as the better life, no party or president is named, and no product is recommended. Core: grant, scholarship and loan (1), the apprentice (2), the price on the page (3), interest in class (4), what the work pays (5), the form (6) and two years near home (7) are all asked. Of the hurts, the fee for a scholarship (9) and bankruptcy (10) are keyed. The plainest one, that the loan is owed though the course was never finished or the job never came, is told in Eric Parms's question and never keyed; the scope is met without it, but the teaching card should say it, with the exception of 2022. No two keys say the same thing. No overlap with a finished unit or another bank: the T1 prize with a fee is a step below Janet Seydel. Three questions (3, 8, 9) share one fault: the stem explains the trick and then asks whether it was one."
+}

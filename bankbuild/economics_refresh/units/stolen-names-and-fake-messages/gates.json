@@ -1,6 +1,14 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "e2fe17b591: no scene reader has read this stem",
+  "31552683ea: no scene reader has read this stem",
+  "a0bacc2887: no scene reader has read this stem",
+  "4624753bdb: no scene reader has read this stem",
+  "fe8402c2ad: no scene reader has read this stem",
+  "7556c00cea: no scene reader has read this stem",
+  "b2c1a55141: no scene reader has read this stem"
+ ],
  "questions": {
   "d5d32c2345": {
    "fail": [],
@@ -20,63 +28,59 @@
    ],
    "flag": []
   },
-  "3fbdd5feb9": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(105>70)"
-   ],
-   "flag": []
-  },
-  "76867f64ee": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(116>70)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): email"
-   ]
-  },
-  "7f8a8a69b0": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(111>70)"
-   ],
-   "flag": []
-  },
-  "5a95c8b871": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(111>70)"
-   ],
-   "flag": []
-  },
-  "de05fb426f": {
+  "e2fe17b591": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(106>70)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): sent"
-   ]
-  },
-  "802919ed54": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(99>70)"
-   ],
    "flag": []
   },
-  "7e10b006ba": {
+  "31552683ea": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(110>70)"
+   ],
+   "flag": []
+  },
+  "a0bacc2887": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(112>70)"
+   ],
+   "flag": []
+  },
+  "4624753bdb": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(106>70)"
+   ],
+   "flag": []
+  },
+  "fe8402c2ad": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(115>70)"
+   ],
+   "flag": []
+  },
+  "7556c00cea": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(112>70)"
+   ],
+   "flag": []
+  },
+  "b2c1a55141": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(115>70)"
    ],
    "flag": []
   },
@@ -89,5 +93,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }
