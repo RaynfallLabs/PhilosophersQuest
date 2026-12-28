@@ -2,7 +2,7 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "a11d1bb78d": {
+  "cb49a9803a": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -10,7 +10,9 @@
   },
   "674a559f17": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "answer_collision: Answer collides with 1 other question(s); top match idx=373 jaccard=1.00"
+   ],
    "info": [],
    "flag": []
   },
@@ -48,16 +50,20 @@
    "info": [],
    "flag": []
   },
-  "9286331608": {
+  "db7d7fc8b1": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(77>70)"
+   ],
    "flag": []
   },
-  "d66917802a": {
+  "a5ca0c8b41": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(96>85)"
+   ],
    "flag": []
   },
   "d37aa49829": {

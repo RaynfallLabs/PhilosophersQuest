@@ -941,3 +941,13 @@ All eleven keys hold, and every mend of the fact-check is printed as it gives it
 - `build_bank.py --write` archived the old bank (checked equal to it) and wrote the new one: commit 99318eb4. The old bank's 10 + 9 + 1 baseline entries, two singular-they exceptions and two titles left with it.
 - Full suite, one process, `--run-slow`, as CI runs it: 12,151 passed, 12 skipped.
 - Report: `HISTORY_REFRESH_REPORT_2026_12_25.md` in the worktree root. Not merged, tagged or pushed: Brandon's call.
+
+### Mending tiers 3 to 5 so that every stem gives the whole scene (2026-12-27)
+- WHY: a blind scene check of the five shipped banks (`SCENE_CHECK_OF_SHIPPED_BANKS_REPORT.md`) found history the worst. Brandon: "Mend tiers 3 to 5".
+- FIRST BLIND READING of all 600: 229 clear, 134 thin, 237 with a gap. All 371 that were not clear were mended by hand, none kept: 88 in tier 3, 125 in tier 4, 158 in tier 5. 276 were right at the first try, 95 needed more than one. 259 have a new right answer or a reworded one.
+- THE COMMON FAULT was a quiz of recall in the clothes of a story: the stem hid the interesting fact and asked for it. The common mend tells that fact outright and asks what it means or why it happened.
+- LAST BLIND READING: 600 clear, no thin one, no gap. Twelve rounds of re-reading (r2 to r13).
+- FACT CHECKS (k1 to k12): every mended question has a passing check of its present text. 18 failed on the way, and all were put right.
+- CARDS: 77 cards changed or were tested again; a reader who knew only the card answered 591 of 591 questions of those units.
+- LENGTH: the mean stem of a mended question went from 82 words to 119. History is not timed. At 1280x720 every question fits the quiz screen without scrolling; at 960x540 six scroll.
+- LESSONS: (1) a question moved from one place to a whole country can make a dead choice true (the Great Leap: grain WAS traded for machines), so check the choices again after any change of scope. (2) A checker's date can belong to the next man on the page (the Los Angeles Chamber's words). (3) A key that a judge or a party disputes is asked as what he said, never as plain fact. (4) A wrong choice that the stem's own facts invite is the commonest gap: change the choice before adding a sentence.

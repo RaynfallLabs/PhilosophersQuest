@@ -208,84 +208,6 @@
    ]
   }
  },
- "25b9a5aee9": {
-  "first": {
-   "question": "Peter Robinson flew to West Berlin in the spring of 1987 to gather ideas for a speech that Ronald Reagan was to give beside the Berlin Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about the Wall, because of how the people of West Berlin felt about it. Robinson wrote the line all the same, and on June 12 the president said, \"Mr. Gorbachev, tear down this wall!\" How did the diplomat say that the people felt?",
-   "answer": "They had long since grown used to it",
-   "choices": [
-    "They feared that harsh words would bring war",
-    "They had long since grown used to it",
-    "They blamed America for letting it rise",
-    "They hoped that quiet talks would open it"
-   ],
-   "context": "That evening Robinson asked the guests at a dinner whether it was true. One man pointed and said that his sister lived twenty miles away, and that he had not seen her in more than two decades. The hostess, Ingeborg Elz, said that if Gorbachev was serious he could \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. The diplomat has disputed parts of Robinson's story."
-  },
-  "first_hash": "f3f912ddab",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "f3f912ddab",
-    "was": {
-     "question": "Peter Robinson flew to West Berlin in the spring of 1987 to gather ideas for a speech that Ronald Reagan was to give beside the Berlin Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about the Wall, because of how the people of West Berlin felt about it. Robinson wrote the line all the same, and on June 12 the president said, \"Mr. Gorbachev, tear down this wall!\" How did the diplomat say that the people felt?",
-     "answer": "They had long since grown used to it",
-     "choices": [
-      "They feared that harsh words would bring war",
-      "They had long since grown used to it",
-      "They blamed America for letting it rise",
-      "They hoped that quiet talks would open it"
-     ],
-     "context": "That evening Robinson asked the guests at a dinner whether it was true. One man pointed and said that his sister lived twenty miles away, and that he had not seen her in more than two decades. The hostess, Ingeborg Elz, said that if Gorbachev was serious he could \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. The diplomat has disputed parts of Robinson's story."
-    },
-    "why": "Fear of war and hope in quiet talks were just as good reasons to say nothing fiery. What Robinson heard at dinner has moved from the context into the stem, so that the man's answer shows what the diplomat had claimed. Key and choices kept."
-   },
-   {
-    "round": "p23",
-    "from": "e3ef02bd3f",
-    "was": {
-     "question": "East Germany's Communist rulers built the Berlin Wall in 1961 to stop their people from leaving. It ran all the way around West Berlin, a free city, and it split many families. In the spring of 1987 Peter Robinson came to West Berlin to gather ideas for a speech that President Ronald Reagan was to give beside the Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about it, because of how the people of West Berlin felt. At dinner that evening Robinson asked some of them whether the diplomat was right. He was wrong about one guest at least. The man pointed and said that his sister lived twenty miles away in that direction, and that he had not seen her in more than twenty years. So Robinson wrote a line for Reagan to say to the Soviet leader: \"Mr. Gorbachev, tear down this wall!\" How had the diplomat said that the people felt?",
-     "answer": "They had long since grown used to it",
-     "choices": [
-      "They feared that harsh words would bring war",
-      "They had long since grown used to it",
-      "They blamed America for letting it rise",
-      "They hoped that quiet talks would open it"
-     ],
-     "context": "\"Do you think I can get used to that?\" the man asked. Another guest spoke of the soldier in an East German guard tower: \"One of us is a zookeeper and the other is an animal, and I am never certain which is which.\" The hostess, Ingeborg Elz, said that if Gorbachev was serious about his reforms he could prove it and \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. \"The boys at State are going to kill me,\" he said on June 12, on the way to the Wall, \"but it's the right thing to do.\" The diplomat has disputed parts of Robinson's story."
-    },
-    "why": "clearer (checker); exact (checker)"
-   },
-   {
-    "round": "p24",
-    "from": "21ce04e367",
-    "was": {
-     "question": "East Germany's Communist rulers built the Berlin Wall in 1961 to stop their people from leaving. It ran all the way around West Berlin, a free city, and it split many families. In the spring of 1987 Peter Robinson came to West Berlin to gather ideas for a speech that President Ronald Reagan was to give beside the Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about it, because of how the people of West Berlin felt. At dinner that evening Robinson asked some of them whether the diplomat was right. The diplomat was wrong about one guest at least. The man pointed and said that his sister lived twenty miles away in that direction, and that he had not seen her in more than twenty years. After that dinner Robinson wrote a line for Reagan to say to the Soviet leader: \"Mr. Gorbachev, tear down this wall!\" How had the diplomat said that the people felt?",
-     "answer": "They had long since grown used to it",
-     "choices": [
-      "They feared that harsh words would bring war",
-      "They had long since grown used to it",
-      "They blamed America for letting it rise",
-      "They hoped that quiet talks would open it"
-     ],
-     "context": "\"Do you think I can get used to that?\" the man asked. Another guest spoke of the soldier in an East German guard tower: \"One of us is a zookeeper and the other is an animal, and I am never certain which is which.\" The hostess, Ingeborg Elz, said that if Gorbachev was serious about his reforms he could prove it and \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. \"The boys at State are going to kill me,\" he said on June 12, on the way to the Wall, \"but it's the right thing to do.\" The diplomat has disputed parts of Robinson's story."
-    },
-    "why": "ties the guest's words to habit, not to fear (F70)"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Fear of war and hope in quiet talks are just as good reasons to say nothing fiery. Tell what Robinson heard when he asked West Berliners himself, so that the diplomat's claim stands against something."
-  },
-  "check": {
-   "of": "c8b73a2f0580",
-   "round": "k9",
-   "verdict": "pass",
-   "why": "",
-   "note": "Polish. (1) 'Robinson asked some of them whether the diplomat was right. He was wrong about one guest at least': for a moment 'He' may be Robinson; write 'The diplomat was wrong about one guest at least.' (2) 'So Robinson wrote a line' hangs the line on the man with the sister, but Robinson says that it grew from the hostess's words ('He can get rid of this wall'); 'After that dinner Robinson wrote a line' would be exact.",
-   "sources": [
-    "https://www.archives.gov/publications/prologue/2007/summer/berlin.html"
-   ]
-  }
- },
  "cd3603a907": {
   "first": {
    "question": "Václav Havel, a playwright whom the Communists had let out of prison in May 1989, led the Velvet Revolution, which broke the party's hold on Czechoslovakia that fall in a few weeks and without a war. In December his friends asked the old parliament, where Communists still held most of the seats, to make him president. The Communists demanded that the whole people choose instead, and Havel's friends refused. What were the Communists counting on?",
@@ -352,6 +274,112 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who knew Havel: 'His plays had been banned for twenty years, and state television had called him a criminal, so that outside Prague many people hardly knew of him.' Workers and a false count fit as well until then. It should also say why a parliament full of Communists would elect him."
+  },
+  "check": {
+   "of": "b780f87f2eb5",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "note": "True: the Communists had a clear majority in parliament, feared demonstrations and strikes if they used it for their own man, and wanted a direct vote for 'their candidate Ladislav Adamec', who had resigned as prime minister on December 7, 1989. The new clause makes no wrong choice right.",
+   "sources": [
+    "https://www.moderni-dejiny.cz/clanek/volba-vaclava-havla-prezidentem-v-prosinci-1989/",
+    "https://havel.columbia.edu/december_7_1989_prime_minister.html"
+   ]
+  }
+ },
+ "c4d424f262": {
+  "first": {
+   "question": "Peter Robinson flew to West Berlin in the spring of 1987 to gather ideas for a speech that Ronald Reagan was to give beside the Berlin Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about the Wall, because of how the people of West Berlin felt about it. Robinson wrote the line all the same, and on June 12 the president said, \"Mr. Gorbachev, tear down this wall!\" How did the diplomat say that the people felt?",
+   "answer": "They had long since grown used to it",
+   "choices": [
+    "They feared that harsh words would bring war",
+    "They had long since grown used to it",
+    "They blamed America for letting it rise",
+    "They hoped that quiet talks would open it"
+   ],
+   "context": "That evening Robinson asked the guests at a dinner whether it was true. One man pointed and said that his sister lived twenty miles away, and that he had not seen her in more than two decades. The hostess, Ingeborg Elz, said that if Gorbachev was serious he could \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. The diplomat has disputed parts of Robinson's story."
+  },
+  "first_hash": "f3f912ddab",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "f3f912ddab",
+    "was": {
+     "question": "Peter Robinson flew to West Berlin in the spring of 1987 to gather ideas for a speech that Ronald Reagan was to give beside the Berlin Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about the Wall, because of how the people of West Berlin felt about it. Robinson wrote the line all the same, and on June 12 the president said, \"Mr. Gorbachev, tear down this wall!\" How did the diplomat say that the people felt?",
+     "answer": "They had long since grown used to it",
+     "choices": [
+      "They feared that harsh words would bring war",
+      "They had long since grown used to it",
+      "They blamed America for letting it rise",
+      "They hoped that quiet talks would open it"
+     ],
+     "context": "That evening Robinson asked the guests at a dinner whether it was true. One man pointed and said that his sister lived twenty miles away, and that he had not seen her in more than two decades. The hostess, Ingeborg Elz, said that if Gorbachev was serious he could \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. The diplomat has disputed parts of Robinson's story."
+    },
+    "why": "Fear of war and hope in quiet talks were just as good reasons to say nothing fiery. What Robinson heard at dinner has moved from the context into the stem, so that the man's answer shows what the diplomat had claimed. Key and choices kept."
+   },
+   {
+    "round": "p23",
+    "from": "e3ef02bd3f",
+    "was": {
+     "question": "East Germany's Communist rulers built the Berlin Wall in 1961 to stop their people from leaving. It ran all the way around West Berlin, a free city, and it split many families. In the spring of 1987 Peter Robinson came to West Berlin to gather ideas for a speech that President Ronald Reagan was to give beside the Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about it, because of how the people of West Berlin felt. At dinner that evening Robinson asked some of them whether the diplomat was right. He was wrong about one guest at least. The man pointed and said that his sister lived twenty miles away in that direction, and that he had not seen her in more than twenty years. So Robinson wrote a line for Reagan to say to the Soviet leader: \"Mr. Gorbachev, tear down this wall!\" How had the diplomat said that the people felt?",
+     "answer": "They had long since grown used to it",
+     "choices": [
+      "They feared that harsh words would bring war",
+      "They had long since grown used to it",
+      "They blamed America for letting it rise",
+      "They hoped that quiet talks would open it"
+     ],
+     "context": "\"Do you think I can get used to that?\" the man asked. Another guest spoke of the soldier in an East German guard tower: \"One of us is a zookeeper and the other is an animal, and I am never certain which is which.\" The hostess, Ingeborg Elz, said that if Gorbachev was serious about his reforms he could prove it and \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. \"The boys at State are going to kill me,\" he said on June 12, on the way to the Wall, \"but it's the right thing to do.\" The diplomat has disputed parts of Robinson's story."
+    },
+    "why": "clearer (checker); exact (checker)"
+   },
+   {
+    "round": "p24",
+    "from": "21ce04e367",
+    "was": {
+     "question": "East Germany's Communist rulers built the Berlin Wall in 1961 to stop their people from leaving. It ran all the way around West Berlin, a free city, and it split many families. In the spring of 1987 Peter Robinson came to West Berlin to gather ideas for a speech that President Ronald Reagan was to give beside the Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about it, because of how the people of West Berlin felt. At dinner that evening Robinson asked some of them whether the diplomat was right. The diplomat was wrong about one guest at least. The man pointed and said that his sister lived twenty miles away in that direction, and that he had not seen her in more than twenty years. After that dinner Robinson wrote a line for Reagan to say to the Soviet leader: \"Mr. Gorbachev, tear down this wall!\" How had the diplomat said that the people felt?",
+     "answer": "They had long since grown used to it",
+     "choices": [
+      "They feared that harsh words would bring war",
+      "They had long since grown used to it",
+      "They blamed America for letting it rise",
+      "They hoped that quiet talks would open it"
+     ],
+     "context": "\"Do you think I can get used to that?\" the man asked. Another guest spoke of the soldier in an East German guard tower: \"One of us is a zookeeper and the other is an animal, and I am never certain which is which.\" The hostess, Ingeborg Elz, said that if Gorbachev was serious about his reforms he could prove it and \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. \"The boys at State are going to kill me,\" he said on June 12, on the way to the Wall, \"but it's the right thing to do.\" The diplomat has disputed parts of Robinson's story."
+    },
+    "why": "ties the guest's words to habit, not to fear (F70)"
+   },
+   {
+    "round": "p26",
+    "from": "25b9a5aee9",
+    "was": {
+     "question": "East Germany's Communist rulers built the Berlin Wall in 1961 to stop their people from leaving. It ran all the way around West Berlin, a free city, and it split many families. In the spring of 1987 Peter Robinson came to West Berlin to gather ideas for a speech that President Ronald Reagan was to give beside the Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about it, because of how the people of West Berlin felt. At dinner that evening Robinson asked some of them whether this was so. For one man at least, twenty-six years had not made the Wall any easier to bear. He pointed and said that his sister lived twenty miles away in that direction, and that he had not seen her in more than twenty years. After that dinner Robinson wrote a line for Reagan to say to the Soviet leader: \"Mr. Gorbachev, tear down this wall!\" How had the diplomat said that the people felt?",
+     "answer": "They had long since grown used to it",
+     "choices": [
+      "They feared that harsh words would bring war",
+      "They had long since grown used to it",
+      "They blamed America for letting it rise",
+      "They hoped that quiet talks would open it"
+     ],
+     "context": "\"Do you think I can get used to that?\" the man asked. Another guest spoke of the soldier in an East German guard tower: \"One of us is a zookeeper and the other is an animal, and I am never certain which is which.\" The hostess, Ingeborg Elz, said that if Gorbachev was serious about his reforms he could prove it and \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. \"The boys at State are going to kill me,\" he said on June 12, on the way to the Wall, \"but it's the right thing to do.\" The diplomat has disputed parts of Robinson's story."
+    },
+    "why": "exact (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Fear of war and hope in quiet talks are just as good reasons to say nothing fiery. Tell what Robinson heard when he asked West Berliners himself, so that the diplomat's claim stands against something."
+  },
+  "check": {
+   "of": "92775f4bacf0",
+   "round": "k12",
+   "verdict": "pass",
+   "why": "",
+   "note": "One word added, and it is right: building began on August 13, 1961 and the dinner was in April 1987, so the Wall had stood about 25 years and 8 months. The key and the sister's story match Robinson's article. Optional polish: 'at least, almost' stumbles a little; 'Almost twenty-six years had not made the Wall any easier to bear for one man at least.' says the same.",
+   "sources": [
+    "https://www.archives.gov/publications/prologue/2007/summer/berlin.html",
+    "https://grokipedia.com/page/Berlin_Wall"
+   ]
   }
  }
 }

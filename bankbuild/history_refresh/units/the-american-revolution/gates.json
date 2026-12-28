@@ -28,7 +28,9 @@
   },
   "ba79322c5d": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "answer_collision: Answer collides with 2 other question(s); top match idx=128 jaccard=1.00"
+   ],
    "info": [
     "voice: long(52>45)"
    ],
@@ -75,7 +77,9 @@
   },
   "cb3a853349": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "answer_collision: Answer collides with 3 other question(s); top match idx=145 jaccard=1.00"
+   ],
    "info": [
     "voice: too_long(62>60)"
    ],

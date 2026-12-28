@@ -235,7 +235,7 @@
    ]
   }
  },
- "0082cb1dd3": {
+ "4ab466e75d": {
   "first": {
    "question": "Lord Roberts and Lord Kitchener had their soldiers burn about 30,000 farmhouses in the Boer War in South Africa, so that the Boer fighters could get no supplies there. The two generals put the Boer families in camps and Black Africans in camps of their own. The Englishwoman Emily Hobhouse saw the Boer camps and told London how fast the children were dying. About 26,000 Boer women and children were dead by 1902, and at least 14,000 Black Africans. What work did Kitchener's rules demand of the people in the Black camps?",
    "answer": "Growing the army's food",
@@ -296,6 +296,22 @@
      "context": "The camps' department, the historian Garth Benneyworth writes, was \"a labour reserve for the British Army,\" and those who refused to work paid double for their own food. The Englishwoman Emily Hobhouse saw the Boer camps, told London how fast the children were dying, and wrote that to keep those camps going was \"murder to the children.\" A commission of women under Millicent Fawcett, sent by the government, confirmed her account, and fewer died there once civilians ran them. Few people in Britain spoke up for those in the Black camps, where help came much more slowly and four in five of the dead were children. Some historians count about 20,000 Black dead, and Benneyworth says that it was certainly more."
     },
     "why": "says what killed them, and whose work is asked (F74)"
+   },
+   {
+    "round": "p26",
+    "from": "0082cb1dd3",
+    "was": {
+     "question": "White farmers called Boers had two republics of their own in South Africa, and from 1899 to 1902 they fought to keep Britain from taking them. Toward the end they fought in small bands that got their supplies from the farms. So the British generals, Lord Roberts and then Lord Kitchener, had their soldiers burn about 30,000 farmhouses and empty the country around them. They put the Boer families in camps and fed them for free. They put the Black Africans who had lived on those farms or near them in other camps. In the middle of 1901 the army began to move these people onto Boer farms that it had emptied, and there women, children and old men had to work for it and buy what they ate. Sickness swept all the camps. About 26,000 Boer women and children were dead by 1902, and at least 14,000 Black Africans. What work did Kitchener's rules demand of the Black Africans on those farms?",
+     "answer": "Growing the army's food",
+     "choices": [
+      "Sewing the army's uniforms",
+      "Growing the army's food",
+      "Making the army's boots",
+      "Weaving the army's blankets"
+     ],
+     "context": "The camps' department, the historian Garth Benneyworth writes, was \"a labour reserve for the British Army,\" and those who refused to work paid double for their own food. The Englishwoman Emily Hobhouse saw the Boer camps, told London how fast the children were dying, and wrote that to keep those camps going was \"murder to the children.\" A commission of women under Millicent Fawcett, sent by the government, confirmed her account, and fewer died there once civilians ran them. Few people in Britain spoke up for those in the Black camps, where help came much more slowly and four in five of the dead were children. Some historians count about 20,000 Black dead, and Benneyworth says that it was certainly more."
+    },
+    "why": "one small camp was healthy (checker)"
    }
   ],
   "first_reading": {
@@ -303,14 +319,16 @@
    "needs": "One sentence on who they were: they had lived and worked on the burned farms, and the army wanted neither them nor their crops left for the Boers. That gives the reason for the camps and makes growing food follow."
   },
   "check": {
-   "of": "afa1ed0ebfa0",
-   "round": "k7",
+   "of": "11094e120621",
+   "round": "k12",
    "verdict": "pass",
    "why": "",
-   "note": "Benneyworth: \"black refugees were to grow food for the army departments and pay for their food\"; Kitchener's order of March 1901 cleared \"all natives living on farms\"; those who refused paid double. Sewing, boots and blankets appear in no source.",
+   "note": "One word changed, and the sentence is now true as written: epidemics of measles, typhoid and dysentery ran through the Boer camps and the Black camps, without a claim about every single camp (the small Port Elizabeth camp stayed healthy). The change makes no wrong choice right. The key holds: 'Kitchener's policy was that black refugees were to grow food for the army departments and pay for their food' (Benneyworth).",
    "sources": [
     "https://www.scielo.org.za/scielo.php?script=sci_arttext&pid=S0018-229X2019000200001",
-    "https://en.wikipedia.org/wiki/Second_Boer_War_concentration_camps"
+    "https://grokipedia.com/page/Second_Boer_War_concentration_camps",
+    "https://en.wikipedia.org/wiki/Second_Boer_War_concentration_camps",
+    "https://www2.lib.uct.ac.za/mss/bccd/Histories/Port_Elizabeth/"
    ]
   }
  }

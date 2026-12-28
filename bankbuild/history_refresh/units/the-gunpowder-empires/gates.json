@@ -8,11 +8,13 @@
    "info": [],
    "flag": []
   },
-  "11e06af713": {
+  "54106b80f8": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "answer_collision: Answer collides with 1 other question(s); top match idx=602 jaccard=1.00"
+   ],
    "info": [
-    "voice: long(72>70)"
+    "voice: too_long(86>85)"
    ],
    "flag": []
   },
@@ -22,10 +24,12 @@
    "info": [],
    "flag": []
   },
-  "6a616d8f75": {
+  "b23b1eaf7a": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(90>85)"
+   ],
    "flag": []
   },
   "3ae8fe307b": {
