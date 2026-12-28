@@ -75,3 +75,19 @@ M9. A parasite catches its next host directly. A fluke must pass through a snail
 ## Added in the revision (2026-12-11)
 
 F21. (Re-checked for the velvet worm context.) A velvet worm ejects its slime from "paired oral papillae" set "lateral to the sclerotized jaws", that is, on either side of its mouth; the slime "hardens within seconds" and entangles prey such as "termites, woodlice (isopods), ants, beetles, and small spiders" before the jaws bite. Source: https://grokipedia.com/page/Onychophora
+
+## Added in the mending (2026-12-28)
+
+F22. A planarian's body is "dorsoventrally flattened", a "thin, ribbon-like form", soft ("soft, non-mineralized bodies"), with a head "often triangular or wedge-shaped" that bears two ear-like lobes (auricles); it glides by the beating of cilia on its underside. A slug or snail creeps on "a broad, muscular foot". Sources: https://grokipedia.com/page/Planarian ; https://grokipedia.com/page/Gastropoda
+
+F23. The medicinal leech (Hirudo medicinalis) lives in still, shallow fresh water ("ponds, lakes, and ditches with muddy bottoms") and feeds on blood; its body surface is ringed (102 small rings, which look like 34 or 35 broader ones), with a disc-like sucker at each end, the front one "encircling the mouth opening". Source: https://grokipedia.com/page/Hirudo_medicinalis
+
+F24. (Re-checked for the Christmas tree worm.) The worm has two spiral crowns; most of its body is "concealed within the calcareous tube", which is "deeply embedded within the living tissue of coral hosts"; it draws the crowns in "in less than a second" on "detecting vibrations or shadows". Source: https://grokipedia.com/page/Spirobranchus_giganteus
+
+F25. Velvet worms are "elongate, soft-bodied, terrestrial invertebrates" (no backbone), "nocturnal predators", with 13 to 43 pairs of clawed limbs and a cuticle that is "periodically molted to accommodate growth"; they are "the closest living relative to arthropods". A salamander (used as a wrong choice) has a "vertebral column", "four short limbs" and moist skin, and shelters in leaf litter and rotting logs. Sources: https://grokipedia.com/page/Onychophora ; https://grokipedia.com/page/Salamander
+
+F26. (Re-checked for the king ragworm.) Its parapodia are on each segment, "paddle-like and bearing clusters of chitinous chaetae", and work "as paddles" in swimming; it also crawls on the bottom; it lives in mudflats, sandy bottoms and estuaries. NOTE: the bristles themselves are "compound and jointed", so never say that the worm has no joints. Source: https://grokipedia.com/page/Alitta_virens
+
+F27. (Re-checked for the bobbit worm.) Its five antennae "aid in detecting environmental stimuli and prey"; it lies buried with only its front end out; in "a lightning-fast strike" it seizes prey with scissor-like jaws, and "strikes often sever victims in half"; "there is no confirmed evidence of toxin injection via the bite". NOTE: the page also says that it may use its antennae as a lure, so "it lures the fish" is never a wrong choice. Source: https://grokipedia.com/page/Eunice_aphroditois
+
+F28. The dwarf pond snail (Galba truncatula), the main in-between host of the sheep liver fluke in Europe, is amphibious: it lives in shallow water, marshes, ponds and ditches, "mostly on the edge between water and land, sometimes outside water layer on mud". Snails creep on "a broad, muscular foot". The fluke is passed on most where there is "shallow water or exposed moist mud", when sheep and cattle eat plants that carry its cysts. Sources: https://en.wikipedia.org/wiki/Galba_truncatula ; https://grokipedia.com/page/Gastropoda ; https://grokipedia.com/page/Fasciola_hepatica ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11894016 (via search summary: main host in Europe)

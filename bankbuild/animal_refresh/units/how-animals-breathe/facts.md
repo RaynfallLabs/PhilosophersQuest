@@ -143,3 +143,10 @@ F30. A betta's labyrinth organ sits above its gills and is built of folded plate
   - https://grokipedia.com/page/Siamese_fighting_fish ("suprabranchial accessory respiratory structure located above the gills"; folded bony lamellae lined with vascularized epithelium; "supplements gill-based respiration, allowing tolerance of hypoxic conditions through periodic air gulping at the surface"; habitats "often feature low oxygen levels")
   - https://en.wikipedia.org/wiki/Labyrinth_fish ("much-folded suprabranchial accessory breathing organ"; lets them "take in oxygen directly from the air")
   - Misconception used only as a wrong choice (not keyed or taught): 19th-century naturalists thought the climbing perch's chamber above the gills held water to keep its gills moist on land (search snippet of a 19th-century text, https://collections.lib.utah.edu/details?id=245567); the organ holds air.
+
+## Added in the mending (2026-12-28)
+F31. (Re-checked for the African lungfish.) In the dry season it burrows into the mud (tunnels up to about 50 cm deep) and curls up with its mouth toward the surface; the slime from its skin "hardens into a protective cocoon enveloping the body except for a small opening at the mouth", through which it breathes air with its lungs; it can last a year or longer.
+  - https://grokipedia.com/page/Protopterus
+F32. (Re-checked for the betta.) The labyrinth organ is a "vascularized expansion of the epibranchial bone of the first gill arch"; labyrinth fish "can rise to the surface of the water and take a breath", and the organ "helps the inhaled oxygen to be absorbed into the bloodstream". The betta gulps air "periodic[ally]" and has "a swim bladder for buoyancy control". NOTE: whether a betta kept from the surface would drown in water rich in oxygen could not be settled (a 2013 study calls bettas facultative air-breathers; a University of Florida page says that many labyrinth fish must breathe air), so no question says it.
+  - https://en.wikipedia.org/wiki/Labyrinth_fish
+  - https://grokipedia.com/page/Siamese_fighting_fish
