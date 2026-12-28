@@ -20,5 +20,30 @@
   "verdict": "gap",
   "needs": "Dying fits 'heart poisons', and refusing to swallow fits a bitter taste. Say how strong it is and why they would eat: 'The jays had learned that monarchs were good food and took them at once. The poison upsets the stomach long before there is enough of it to stop the heart.' Asking what the jays did at the next monarch would be a better question.",
   "batch": "s1_b02"
+ },
+ "85e1437bf9": {
+  "retell": "A sea snail shoots a barbed dart into a fish, stuns it and pulls it in. The question asks what the dart is made from or what part of the snail it is.",
+  "guessed": [
+   "What kind of answer is wanted: a body part, a material, or its job",
+   "That snails have rows of tiny teeth"
+  ],
+  "could_be": [
+   "A changed tooth",
+   "A splinter of its shell",
+   "A spine picked up from an urchin",
+   "A hardened tip of its tongue",
+   "A claw",
+   "A stinging cell like a jellyfish's"
+  ],
+  "fits": {
+   "A spine grown from its foot": "could be, unless the stem says that it comes up from the mouth",
+   "A sharp splinter of its shell": "could be, unless the stem says it is not made of shell",
+   "A stinging cell stolen from prey": "no, because a barbed dart that hauls in a fish is much bigger than a cell; and it eats fish",
+   "One of its own hollow teeth": "could be, if I know that snails have teeth; the stem never says so"
+  },
+  "left_asking": "Do snails have teeth?",
+  "verdict": "thin",
+  "needs": "Tell what snails have to work with, and ask it plainly: 'Most snails scrape up their food with a ribbon of tiny hard points inside the mouth. A cone snail grows its harpoons in the same place.' And ask 'What part of the snail is the harpoon?' As told, a splinter of shell or a spine fits as well.",
+  "batch": "s1_b05"
  }
 }

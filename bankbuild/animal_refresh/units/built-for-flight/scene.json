@@ -43,5 +43,29 @@
   "verdict": "thin",
   "needs": "Say how a feather is built: a shaft, with rows of thin side branches. Say that an ostrich plume has a shaft too and is made of the same stuff as a gull's. Then ask what is missing that lets the branches hang loose.",
   "batch": "s1_b07"
+ },
+ "920c45a8c6": {
+  "retell": "A small bat turns very sharply after a moth, more sharply than birds can. The question asks what in its wings makes that possible.",
+  "guessed": [
+   "That a bat's wing is a hand with skin between the fingers; the thing tested, and it is not said",
+   "How a bird's wing differs"
+  ],
+  "could_be": [
+   "Long finger bones with many joints let it change the wing's shape",
+   "The wing is thin, stretchy skin and not stiff feathers",
+   "The wings are short and broad",
+   "Each wing can beat by itself",
+   "The wings are very light"
+  ],
+  "fits": {
+   "Thin skin it can reshape with its long fingers": "could be: a hand can change a wing's shape more than feathers can",
+   "Skin held out by just one long finger": "no, because that is a pterosaur's wing",
+   "Wings that beat faster than a hummingbird's": "no, because a bat's wings can be seen to beat; and speed is not turning",
+   "Wing bones filled with air, like a bird's": "no, because then it would turn no better than a bird"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b06"
  }
 }

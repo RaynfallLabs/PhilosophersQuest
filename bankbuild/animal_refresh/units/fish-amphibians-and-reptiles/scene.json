@@ -43,5 +43,28 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b02"
+ },
+ "7a4dae00a8": {
+  "retell": "A toad is dry, warty and short-legged, and a frog is smooth and leaps. The question asks how the two are related.",
+  "guessed": [
+   "That 'how related' means their place in the animal family tree"
+  ],
+  "could_be": [
+   "Toads are a kind of frog",
+   "They are two separate orders of amphibian",
+   "Toads are reptiles and frogs amphibians",
+   "Toads are old frogs",
+   "They are the two sexes of one kind"
+  ],
+  "fits": {
+   "Toads are nearer kin to salamanders": "no, because salamanders have tails and do not hop",
+   "Toads are a group apart from frogs": "could be, and every fact in the stem is a difference that points this way",
+   "Every frog is a kind of toad": "no, because frogs are the bigger and older name; but the stem would not tell me",
+   "Every toad is a kind of frog": "could be, if I have learned it; the stem gives nothing that the two share"
+  },
+  "left_asking": "What makes it one, when everything about it is different?",
+  "verdict": "thin",
+  "needs": "Give what they share, and not only how they differ: 'Both hatch as tadpoles and lose their tails. And some smooth, long-legged leapers turn out to be closer kin to this toad than to the leopard frog.' Every fact in the stem points to a group apart.",
+  "batch": "s1_b06"
  }
 }

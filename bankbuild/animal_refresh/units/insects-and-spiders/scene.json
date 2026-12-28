@@ -18,5 +18,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b04"
+ },
+ "9fdfe2967a": {
+  "retell": "A dragonfly's big eyes are each made of many tiny lenses packed together. The question asks for how many.",
+  "guessed": [
+   "How close the number must be: hundreds, thousands or tens of thousands; the stem gives nothing to reckon from but 'huge' and 'tiny'"
+  ],
+  "could_be": [
+   "Up to about 30,000",
+   "A few hundred",
+   "A few thousand",
+   "A million"
+  ],
+  "fits": {
+   "Thousands": "could be: huge eyes and tiny lenses",
+   "Hundreds": "could be, unless the stem says how small one lens is",
+   "Millions": "could be, unless the stem says how small one lens is",
+   "Dozens": "no, because dozens would not be tiny on eyes that cover the head"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Give something to reckon the number from: 'Each lens is no wider than a hair, and each eye is about as big as a pea.' With only 'huge' and 'tiny', hundreds and millions fit as well.",
+  "batch": "s1_b05"
+ },
+ "57f677aaad": {
+  "retell": "A grasshopper's body has a head, a thorax and an abdomen. The question asks which part carries the legs and wings.",
+  "guessed": [],
+  "could_be": [
+   "All from the thorax",
+   "Legs from the thorax and wings from the abdomen",
+   "Some legs from the thorax and the big back legs from the abdomen"
+  ],
+  "fits": {
+   "Legs from the abdomen, wings from the thorax": "no, because all of an insect's legs are on the thorax",
+   "All from the abdomen": "no, because the abdomen holds the gut and eggs",
+   "All from the thorax": "could be: it is what every class on insects teaches",
+   "Legs from the thorax, wings from the abdomen": "no, because the wings sit just above the legs, though folded they lie over the abdomen"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b05"
  }
 }

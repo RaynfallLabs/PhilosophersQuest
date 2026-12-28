@@ -65,5 +65,52 @@
   "verdict": "thin",
   "needs": "Say that the stinging cells go off by themselves when they touch what feels like food, that the clownfish does brush against the tentacles, and that its scales are no tougher than those of the small fish that get stung.",
   "batch": "s1_b07"
+ },
+ "01cec688fd": {
+  "retell": "A fish that eats anemones comes to the anemone where some adult clownfish live. The question asks how the clownfish react.",
+  "guessed": [
+   "That clownfish shelter among the stinging tentacles and so need the anemone alive; the stem says only that they live there",
+   "How big each fish is"
+  ],
+  "could_be": [
+   "They rush out and chase it away",
+   "They hide deep among the tentacles",
+   "They swim off and find another anemone",
+   "They take no notice"
+  ],
+  "fits": {
+   "Dart out and chase it away": "could be: it has come to eat their home",
+   "Swim off to lead it away": "no, because it wants the anemone and not them, so it would not follow",
+   "Stay still and let it feed": "no, because they would lose the home that guards them",
+   "Hide deep among the tentacles": "could be for a fish that hunts clownfish, but this one eats the very tentacles they would hide in"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b05"
+ },
+ "29e150f2b8": {
+  "retell": "People who hunt for honey walk in the woods making a special call. The question asks what good the call does them.",
+  "guessed": [
+   "That there is a bird that leads people to bees' nests; the stem never speaks of any animal",
+   "Whether the call is for bees, for people or for something else"
+  ],
+  "could_be": [
+   "It brings a honeyguide bird that leads them to a nest",
+   "It keeps the hunters together",
+   "It scares off lions and elephants",
+   "It calms the bees or drives them out",
+   "It is a prayer or a song for luck"
+  ],
+  "fits": {
+   "It calms the bees in the nest they climb to": "no, because they call as they set out and not at the nest",
+   "It warns lions and buffalo to keep away": "could be, unless the stem says that the call is for finding bees",
+   "It keeps the hunters together in the bush": "could be: calling again and again as they walk is just what it would look like",
+   "It brings a wild bird to lead them to bees": "could be, if I have heard of the honeyguide; the stem names no bird and no trouble in finding nests"
+  },
+  "left_asking": "What bird, and why should it help them?",
+  "verdict": "gap",
+  "needs": "Say what the hunters' trouble is: 'Wild bees nest high in hollow trees, and a man could walk for days and not find one by himself. The call is used only when they are after honey.' As told, keeping the hunters together or warning off lions fits a call made again and again on the walk, and nothing hints at a helper.",
+  "batch": "s1_b06"
  }
 }
