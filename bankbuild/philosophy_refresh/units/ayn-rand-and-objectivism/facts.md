@@ -214,7 +214,7 @@ F49. QUOTATIONS. The title The Virtue of Selfishness. The Introduction opens wit
 F50. QUOTATIONS. Rand on helping others (Playboy interview, March 1964): "My views on charity are very simple. I do not consider it a major virtue and, above all, I do not consider it a moral duty. There is nothing wrong in helping other people, if and when they are worthy of the help and you can afford to help them."
     http://aynrandlexicon.com/lexicon/charity.html ; https://courses.aynrand.org/lexicon/charity/
 
-F51. QUOTATION. Work. "The Objectivist Ethics", The Virtue of Selfishness, p. 25: "Productive work is the central purpose of a rational man's life, the central value that integrates and determines the hierarchy of all his other values."
+F51. QUOTATION. Work. "The Objectivist Ethics", The Virtue of Selfishness, p. 25: "Productive work is the central purpose of a rational man's life".
     http://aynrandlexicon.com/lexicon/productiveness.html
 
 F52. Aristotle and logic, and his break with Plato. SEP (Aristotle's Logic): his "logical works contain the earliest formal study of logic that we have". Grokipedia: at Plato's Academy for about two decades, he turned from his teacher's idealism to "a more observation-based realism" (aristotles-logic-and-nature F2, F5). The debt, as a transcript of the Mike Wallace interview (25 February 1959) gives it: "with the sole acknowledgement of a debt to Aristotle, who is the only philosopher that ever influenced me."
@@ -225,3 +225,9 @@ F53. QUOTATIONS. Rand was no pacifist. Galt's speech (For the New Intellectual, 
 
 F54. Why Roark was expelled, and Peter Keating. Wikipedia: Roark is expelled "because he has not adhered to the school's preference for historical convention in building design"; his "popular but vacuous fellow student and housemate Peter Keating", whom Roark sometimes helped with projects, "graduates with high honors". Quote Investigator: before he leaves, the Dean asks whether he seriously means to build that way when he is an architect, and Roark says yes; then comes the exchange in F12.
     https://en.wikipedia.org/wiki/The_Fountainhead ; https://quoteinvestigator.com/2013/10/11/let-me/
+
+F55. Albert Camus (a wrong choice for the Oath): born 1913 at Mondovi in French Algeria; French novelist and thinker; won the 1957 Nobel Prize in Literature (albert-camus F1, F20).
+    https://grokipedia.com/page/Albert_Camus
+
+F56. The workers' rising (a wrong choice for Galt's plan). Marx and Engels, Manifesto of the Communist Party (1848), ch. II: the workers ("the proletariat") are to use their "political supremacy" to wrest all capital from the owners and to put the instruments of production in the hands of the State, that is, of the workers as the ruling class.
+    https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch02.htm
