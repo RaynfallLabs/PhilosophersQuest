@@ -136,5 +136,51 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b13"
+ },
+ "ac88c6a3cc": {
+  "retell": "A team studied a 180-million-year-old sea reptile from a German quarry, with bits of its real skin still bendy, and I am asked what the skin was like.",
+  "guessed": [
+   "What sort of sea reptile it is: long neck, big jaws or fish shape? Nothing says",
+   "What the question is about: colour, scales, thickness, slime?",
+   "What anyone expected a reptile's skin to be"
+  ],
+  "could_be": [
+   "Smooth with no scales, like a dolphin's",
+   "Scaly like a lizard's",
+   "Dark on top and pale below",
+   "Thick with blubber beneath",
+   "Covered in bony plates",
+   "Rough like a shark's"
+  ],
+  "fits": {
+   "Scaly, with plates of bone, like a crocodile's": "could be, unless the stem says how the animal was built or lived; crocodiles are water reptiles too",
+   "Rough, with tooth-like scales, like a shark's": "could be, unless the stem says it was a reptile whose scales had gone; it might have had a fast swimmer's skin",
+   "Smooth, with blubber beneath, like a dolphin's": "could be, if I were told it had a dolphin's shape and life",
+   "Covered in small scales, like a lizard's": "could be, and the likeliest guess, since the stem says only that it was a reptile"
+  },
+  "left_asking": "Why would a reptile have a dolphin's skin and blubber?",
+  "verdict": "gap",
+  "needs": "Say what sort of animal it was: an ichthyosaur, shaped and swimming like a dolphin, breathing air, chasing prey in cool open sea. Say what people had expected of a reptile (scales) and that the team looked for scales and for what lay under the skin.",
+  "batch": "s1_b17"
+ },
+ "d1b66d8547": {
+  "retell": "An egret wades in a river with many reptiles; DNA and bones show one group of reptiles is nearest to birds, and I am asked which of four reptiles that is.",
+  "guessed": [],
+  "could_be": [
+   "A crocodile, caiman or alligator",
+   "A turtle",
+   "A lizard",
+   "A snake"
+  ],
+  "fits": {
+   "The green anole": "no, because lizards split off earlier",
+   "The American crocodile": "could be; crocodiles and birds come from the same old stock as the dinosaurs",
+   "The snapping turtle": "no, because turtles are farther off, by what is taught",
+   "The Burmese python": "no, because snakes belong with the lizards"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b17"
  }
 }

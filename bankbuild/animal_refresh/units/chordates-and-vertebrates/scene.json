@@ -137,5 +137,50 @@
   "verdict": "gap",
   "needs": "All four are true of a mammal's skull, and no class teaches which of them the older cousins shared. Say that the cousins already had teeth of several shapes, a bony palate and a single opening behind each eye, and that some of the tiny bones of a mammal's ear once did another job in the older animals.",
   "batch": "s1_b15"
+ },
+ "0da107d1b3": {
+  "retell": "A coelacanth, a deep-sea fish, has fleshy fins with bones in them, and I am asked which of four animals is its nearest relative.",
+  "guessed": [
+   "That bones in the fins make it kin to the animals with limbs"
+  ],
+  "could_be": [
+   "A lungfish",
+   "A frog, a person or any animal with four limbs",
+   "A tuna",
+   "A shark"
+  ],
+  "fits": {
+   "The house mouse": "could be; bones in the fins are the start of limbs, so the four-legged animals are its kin",
+   "The great white shark": "no, because its skeleton is cartilage and its line split off long before",
+   "The Atlantic cod": "no, because its fins are thin rays with no arm bones; this is the idea tested",
+   "The mudskipper": "no, because it is a ray-finned fish that only looks the part"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b17"
+ },
+ "b4ecccd26f": {
+  "retell": "Turtles have no holes in the skull behind the eyes, so they were long put apart from all other living reptiles; a team read the genes of two turtles, and I am asked which living animals came out closest to them.",
+  "guessed": [
+   "That the DNA went against the old view; the way it is told suggests it"
+  ],
+  "could_be": [
+   "Crocodiles and birds",
+   "Lizards and snakes",
+   "The tuatara",
+   "Mammals",
+   "Frogs and salamanders"
+  ],
+  "fits": {
+   "The lizards and the snakes": "could be, unless the stem gives a clue against it; it is the likeliest guess for a scaly reptile",
+   "The tuatara of New Zealand": "could be, unless the stem gives a clue against it",
+   "All the other reptiles equally": "could be; that is the old view, which DNA might have borne out",
+   "The crocodiles and the birds": "could be, but nothing in the stem leads to it"
+  },
+  "left_asking": "Then where did the holes in a turtle's skull go?",
+  "verdict": "gap",
+  "needs": "Say that the DNA upset the old view and give one fact that leads to the right branch and not to the lizards, such as that the closest group includes animals very unlike a turtle, with a four-chambered heart. Now lizards and snakes, or the old view borne out, fit just as well.",
+  "batch": "s1_b18"
  }
 }
