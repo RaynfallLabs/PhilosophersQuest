@@ -158,3 +158,22 @@ F29. The Keller Lake survey of 2021: "Burnsville officials worked with Carp Solu
 
 F30. Agrawal, Laforsch and Tollrian 1999 (Nature 401: 60-63), full text read: one Daphnia cucullata clone from Thaler lake, kept at 20 C; caged Chaoborus flavicans larvae (phantom midges) almost doubled relative helmet length, and induced helmets lowered capture by Chaoborus and Leptodora. Four treatments: control (C), kairomone (K), C to K and K to C. "Pregnant mothers were transferred between environments shortly after they had deposited their first clutch into their brood pouch. At this stage, young daphnids are not yet sensitive to the kairomone." Result: "offspring from mothers in the kairomone environment always having larger helmets than offspring from mothers in the control environment"; "The K to C daphnids, which were born with large helmets, reached maturity with relatively small helmets", yet still larger than control daphnids; K adults' helmets stayed the largest. In the F2 generation, the young of K to C daphnids did not differ from controls, so the old "reached the grandchildren" clause (F27) is dropped.
   - https://www.ruhr-uni-bochum.de/ecoevo/Bilder/pubs/tollrianpu/Nature%20Tollrian.pdf (the paper, hosted by Tollrian's lab)
+
+## Added in the mending (2026-12-28)
+F31. Belgian Blue calves are born with about twice as many muscle fibers as calves without the mutation; the extra growth begins in the fetus.
+  - https://en.wikipedia.org/wiki/Belgian_Blue ("born with two times the number of muscle fibres at birth")
+
+F32. A full-grown feather is dead, like hair or nails: the opening that let blood into it closes when it is grown. "Since the feathers, which carry the colors of birds, are 'dead,' a bird cannot totally change its colors without changing its feathers."
+  - https://web.stanford.edu/group/stanfordbirds/text/essays/Molting.html
+  - https://www.allaboutbirds.org/news/the-basics-feather-molt (seen as a search result: a "dead" structure, like hair or nails; the opening closes when the feather is grown)
+
+F33. Lolavar and Wyneken (Endangered Species Research 28: 235-247, 2015) followed rain, sand and nest temperature and hatchling sex at a loggerhead beach at Boca Raton, Florida, over the 2010 to 2013 seasons, checking each hatchling's sex with a tiny camera (laparoscopy). Most hatchlings were female. "In the early portion of the nesting and in wet years, nest temperatures were cooler, and significantly more males hatched." Light rain cooled only the surface sand; the heaviest rains tended to lower sand temperatures, though the effect was small at nest depth.
+  - https://www.eurekalert.org/news-releases/916945
+  - https://sciencedaily.com/releases/2015/10/151015111047.htm
+  - https://www.doi.org/10.3354/ESR00684 (abstract, seen in a search summary: "across the 2010 to 2013 nesting seasons")
+
+F34. Wyneken's laboratory at Florida Atlantic University on sea turtles: "When eggs are laid, the embryos are neither male nor female"; most of its hatchlings are female, and "Some years we don't find a single male"; "wetter nesting seasons (whether they are hotter than normal, or not) result in some male hatchlings".
+  - https://www.fau.edu/science/research/labs/marine/projects/sexratios/
+
+F35. Why the hind leg: the Oxford team suggested that "the locust might self-stimulate other parts" such as its face, antennae and abdomen during feeding, grooming and walking, but "it would not normally touch its own hind legs". This is their explanation, not a tested result. (In another species, the Australian plague locust, touch on the antennae is what counts.)
+  - https://www.scientificamerican.com/article/how-locust-loners-form-a
