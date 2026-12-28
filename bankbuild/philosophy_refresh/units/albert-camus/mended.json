@@ -1,40 +1,4 @@
 {
- "3b5a29e4c9": {
-  "first": {
-   "question": "Albert Camus published The Myth of Sisyphus in 1942, in German-occupied France, the same year as his novel The Stranger. Which line comes from that essay?",
-   "answer": "The absurd is born of this confrontation between the human need and the unreasonable silence of the world.",
-   "choices": [
-    "The eternal silence of these infinite spaces frightens me.",
-    "The absurd is born of this confrontation between the human need and the unreasonable silence of the world.",
-    "We feel that even if all possible scientific questions be answered, the problems of life have still not been touched at all.",
-    "Every existing thing is born without reason, prolongs itself out of weakness and dies by chance."
-   ],
-   "context": "In The Myth of Sisyphus (Justin O'Brien's English, 1955) Camus placed the absurd in neither man nor the world alone but in the clash between our longing for meaning and a world that gives no answer. Blaise Pascal feared the silent spaces in his Pensées, Ludwig Wittgenstein wrote of the untouched problems of life in his Tractatus (1921), and Jean-Paul Sartre's novel Nausea (1938) found every existing thing born without reason."
-  },
-  "first_hash": "fef1a965f7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "fef1a965f7",
-    "was": {
-     "question": "Albert Camus published The Myth of Sisyphus in 1942, in German-occupied France, the same year as his novel The Stranger. Which line comes from that essay?",
-     "answer": "The absurd is born of this confrontation between the human need and the unreasonable silence of the world.",
-     "choices": [
-      "The eternal silence of these infinite spaces frightens me.",
-      "The absurd is born of this confrontation between the human need and the unreasonable silence of the world.",
-      "We feel that even if all possible scientific questions be answered, the problems of life have still not been touched at all.",
-      "Every existing thing is born without reason, prolongs itself out of weakness and dies by chance."
-     ],
-     "context": "In The Myth of Sisyphus (Justin O'Brien's English, 1955) Camus placed the absurd in neither man nor the world alone but in the clash between our longing for meaning and a world that gives no answer. Blaise Pascal feared the silent spaces in his Pensées, Ludwig Wittgenstein wrote of the untouched problems of life in his Tractatus (1921), and Jean-Paul Sartre's novel Nausea (1938) found every existing thing born without reason."
-    },
-    "why": "A bare title with four bleak lines: the stem now says who Sisyphus was and what Camus saw in him, and that the trouble lies in the meeting of the asking and the silence and has a name, which no other line has."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A bare title with four bleak lines, and the wrong ones suit it well. Say who Sisyphus was (a man the gods made to roll a rock uphill for ever) and what Camus was after: people long for the world to have a meaning, and the world gives no answer. Say that he had a name for that clash."
-  }
- },
  "b08bbf0a19": {
   "first": {
    "question": "In the last pages of The Myth of Sisyphus (1942), Albert Camus told of Sisyphus, whom the gods had sentenced to roll a rock up a mountain forever, and wrote that Sisyphus 'concludes that all is well.' Why, in Camus's account, could Sisyphus think so?",
@@ -69,6 +33,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the rock rolls back down each time, so the work comes to nothing, and that Camus's Sisyphus scorns the gods and expects no rescue. Without that, 'he had learned to wish things to happen as they do' explains 'all is well' just as well."
+  },
+  "check": {
+   "of": "36ad9f26c423",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://history.hanover.edu/courses/excerpts/111camus.html"
+   ]
   }
  },
  "9a139e794b": {
@@ -105,6 +78,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Tell the talk it comes from: a journalist, sick of people who die for grand ideas, says that he cares only for living and dying for love, and Rieux answers him; for Rieux it meant doing his job as a doctor. The key is a quotation that nothing in the stem points to, and love or a godless sainthood fits a man who works without hope as well."
+  },
+  "check": {
+   "of": "0fe9d68a7ee0",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/camus/",
+    "https://en.wikipedia.org/wiki/The_Plague_(novel)"
+   ]
   }
  },
  "a575f0bb82": {
@@ -141,6 +124,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Sartre fits the bare line as well or better. Say when and in what book: a novelist born in French Algeria, in a book of 1951 about revolt that ended his friendship with Sartre."
+  },
+  "check": {
+   "of": "0930f0282d61",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://autonomies.org/2021/11/for-albert-camus/",
+    "https://plato.stanford.edu/entries/camus/"
+   ]
   }
  },
  "1f0591c379": {
@@ -177,6 +170,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'Violence is just if it helps build a world without violence' answers the question as well as the key does. Say whom he was answering: writers in Paris who excused Stalin's camps and killings because they would bring a just world some day. Then ask what Camus replied."
+  },
+  "check": {
+   "of": "f96c14aeff7b",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/camus/",
+    "https://en.wikipedia.org/wiki/Maurice_Merleau-Ponty"
+   ]
   }
  },
  "eeb11bf3d9": {
@@ -213,42 +216,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Any of the four could have been a writer's war, and nothing in the stem shuts one out. Say that Camus, born in Algeria and sick in the lungs, was stuck in France when the war closed in; or tell of his secret paper and ask what the townsfolk who fight the plague stand for in the novel."
-  }
- },
- "fcd0325711": {
-  "first": {
-   "question": "Writers and critics in Paris after the Second World War often called Albert Camus an existentialist, along with his friend Jean-Paul Sartre. What did Camus say about the name?",
-   "answer": "He said that he was not one, and had no faith in systems",
-   "choices": [
-    "He said that he was one, just as Sartre and Beauvoir were",
-    "He said that he had coined the word, and pinned it on Sartre",
-    "He said that he was not one, and had no faith in systems",
-    "He said that the true kind was Thomas Aquinas's, not Sartre's"
-   ],
-   "context": "In an interview of November 1945, printed in English as 'No, I am not an existentialist' (Ellen Conroy Kennedy's translation, 1968), Camus refused the name and said he did not believe enough in reason to believe in a system; of their circle only Sartre and Simone de Beauvoir called themselves existentialists. The word was Gabriel Marcel's, who applied it to Sartre in 1945, and Jacques Maritain claimed the authentic kind for the thought of Thomas Aquinas in Existence and the Existent (1947)."
   },
-  "first_hash": "31a89a5542",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "31a89a5542",
-    "was": {
-     "question": "Writers and critics in Paris after the Second World War often called Albert Camus an existentialist, along with his friend Jean-Paul Sartre. What did Camus say about the name?",
-     "answer": "He said that he was not one, and had no faith in systems",
-     "choices": [
-      "He said that he was one, just as Sartre and Beauvoir were",
-      "He said that he had coined the word, and pinned it on Sartre",
-      "He said that he was not one, and had no faith in systems",
-      "He said that the true kind was Thomas Aquinas's, not Sartre's"
-     ],
-     "context": "In an interview of November 1945, printed in English as 'No, I am not an existentialist' (Ellen Conroy Kennedy's translation, 1968), Camus refused the name and said he did not believe enough in reason to believe in a system; of their circle only Sartre and Simone de Beauvoir called themselves existentialists. The word was Gabriel Marcel's, who applied it to Sartre in 1945, and Jacques Maritain claimed the authentic kind for the thought of Thomas Aquinas in Existence and the Existent (1947)."
-    },
-    "why": "The stem did not say what an existentialist is, who Camus was or that he and Sartre were still friends, and \"he was not one\" left the reader asking why: the stem now tells all that, and his refusal, and asks for his reason. Key narrowed to the second half of the old one; Marcel and Maritain move out of the choices."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say in a few words what the name meant (a thinker who holds that life comes with no ready-made purpose, so that each person must make his or her own) and who Camus was, a novelist from French Algeria. Then ask why he turned the name down."
+  "check": {
+   "of": "b0357fbd5541",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Plague_(novel)",
+    "https://grokipedia.com/page/Albert_Camus"
+   ]
   }
  },
  "6df106c4c1": {
@@ -285,6 +262,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four are things a man might say his game gave him. Say who Camus was (a French writer born in Algeria, who asked how to live rightly in a world with no plan), that the game was football (soccer), and what he found in it: a team that stands together, wins and loses together. Or give the line and ask what he meant."
+  },
+  "check": {
+   "of": "1743271522bb",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.camus-society.com/camus-football"
+   ]
   }
  },
  "85cd5b6a73": {
@@ -321,6 +307,172 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the year, 1957, and what his generation had lived through: two world wars, Hitler's camps, and now two great powers armed with nuclear bombs. Add that he said earlier generations had wished to remake the world. With only the First World War in the stem, 'making the world safe for democracy' fits as well."
+  },
+  "check": {
+   "of": "c1702455bd47",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.encyclopedia.com/arts/culture-magazines/camus-banquet-speech",
+    "https://quoteinvestigator.com/2019/11/07/preventing/"
+   ]
+  }
+ },
+ "76d685ded7": {
+  "first": {
+   "question": "Albert Camus published The Myth of Sisyphus in 1942, in German-occupied France, the same year as his novel The Stranger. Which line comes from that essay?",
+   "answer": "The absurd is born of this confrontation between the human need and the unreasonable silence of the world.",
+   "choices": [
+    "The eternal silence of these infinite spaces frightens me.",
+    "The absurd is born of this confrontation between the human need and the unreasonable silence of the world.",
+    "We feel that even if all possible scientific questions be answered, the problems of life have still not been touched at all.",
+    "Every existing thing is born without reason, prolongs itself out of weakness and dies by chance."
+   ],
+   "context": "In The Myth of Sisyphus (Justin O'Brien's English, 1955) Camus placed the absurd in neither man nor the world alone but in the clash between our longing for meaning and a world that gives no answer. Blaise Pascal feared the silent spaces in his Pensées, Ludwig Wittgenstein wrote of the untouched problems of life in his Tractatus (1921), and Jean-Paul Sartre's novel Nausea (1938) found every existing thing born without reason."
+  },
+  "first_hash": "fef1a965f7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fef1a965f7",
+    "was": {
+     "question": "Albert Camus published The Myth of Sisyphus in 1942, in German-occupied France, the same year as his novel The Stranger. Which line comes from that essay?",
+     "answer": "The absurd is born of this confrontation between the human need and the unreasonable silence of the world.",
+     "choices": [
+      "The eternal silence of these infinite spaces frightens me.",
+      "The absurd is born of this confrontation between the human need and the unreasonable silence of the world.",
+      "We feel that even if all possible scientific questions be answered, the problems of life have still not been touched at all.",
+      "Every existing thing is born without reason, prolongs itself out of weakness and dies by chance."
+     ],
+     "context": "In The Myth of Sisyphus (Justin O'Brien's English, 1955) Camus placed the absurd in neither man nor the world alone but in the clash between our longing for meaning and a world that gives no answer. Blaise Pascal feared the silent spaces in his Pensées, Ludwig Wittgenstein wrote of the untouched problems of life in his Tractatus (1921), and Jean-Paul Sartre's novel Nausea (1938) found every existing thing born without reason."
+    },
+    "why": "A bare title with four bleak lines: the stem now says who Sisyphus was and what Camus saw in him, and that the trouble lies in the meeting of the asking and the silence and has a name, which no other line has."
+   },
+   {
+    "round": "q36",
+    "from": "3b5a29e4c9",
+    "was": {
+     "question": "Albert Camus, a French writer from Algeria, published an essay in 1942 about Sisyphus. In the Greek myth the gods punish Sisyphus by making him roll a rock up a mountain forever. Camus saw something of every life in that story. People cannot help asking what it is all for, he thought, and nothing around them ever answers. He did not blame the asking, and he did not blame what stays quiet. The trouble comes when the two of them meet, and he had a name for it. Which line did he write?",
+     "answer": "The absurd is born of this confrontation between the human need and the unreasonable silence of the world.",
+     "choices": [
+      "The eternal silence of these infinite spaces frightens me.",
+      "The absurd is born of this confrontation between the human need and the unreasonable silence of the world.",
+      "We feel that even if all possible scientific questions be answered, the problems of life have still not been touched at all.",
+      "Every existing thing is born without reason, prolongs itself out of weakness and dies by chance."
+     ],
+     "context": "Camus wrote it in The Myth of Sisyphus (Justin O'Brien's translation). The absurd is not in people alone, he held, nor in the world alone, but in the clash between them. He did not take it as a reason to give up. A person should see it clearly, he thought, and live all the more. Blaise Pascal, a Christian of the 1600s, wrote of his fear of the silent spaces. The line on scientific questions is Ludwig Wittgenstein's, in his Tractatus (1921). The one on things born without reason is from Jean-Paul Sartre's novel Nausea (1938), and it leaves out the person who does the asking."
+    },
+    "why": "Sisyphus fills only last chapter"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare title with four bleak lines, and the wrong ones suit it well. Say who Sisyphus was (a man the gods made to roll a rock uphill for ever) and what Camus was after: people long for the world to have a meaning, and the world gives no answer. Say that he had a name for that clash."
+  },
+  "check": {
+   "of": "b547ffac41d7",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/camus/",
+    "https://en.wikiquote.org/wiki/Albert_Camus"
+   ],
+   "fix": [
+    [
+     "published an essay in 1942 about Sisyphus.",
+     "published an essay in 1942 that was named for Sisyphus.",
+     "Sisyphus fills only last chapter"
+    ]
+   ]
+  }
+ },
+ "27464094c2": {
+  "first": {
+   "question": "Writers and critics in Paris after the Second World War often called Albert Camus an existentialist, along with his friend Jean-Paul Sartre. What did Camus say about the name?",
+   "answer": "He said that he was not one, and had no faith in systems",
+   "choices": [
+    "He said that he was one, just as Sartre and Beauvoir were",
+    "He said that he had coined the word, and pinned it on Sartre",
+    "He said that he was not one, and had no faith in systems",
+    "He said that the true kind was Thomas Aquinas's, not Sartre's"
+   ],
+   "context": "In an interview of November 1945, printed in English as 'No, I am not an existentialist' (Ellen Conroy Kennedy's translation, 1968), Camus refused the name and said he did not believe enough in reason to believe in a system; of their circle only Sartre and Simone de Beauvoir called themselves existentialists. The word was Gabriel Marcel's, who applied it to Sartre in 1945, and Jacques Maritain claimed the authentic kind for the thought of Thomas Aquinas in Existence and the Existent (1947)."
+  },
+  "first_hash": "31a89a5542",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "31a89a5542",
+    "was": {
+     "question": "Writers and critics in Paris after the Second World War often called Albert Camus an existentialist, along with his friend Jean-Paul Sartre. What did Camus say about the name?",
+     "answer": "He said that he was not one, and had no faith in systems",
+     "choices": [
+      "He said that he was one, just as Sartre and Beauvoir were",
+      "He said that he had coined the word, and pinned it on Sartre",
+      "He said that he was not one, and had no faith in systems",
+      "He said that the true kind was Thomas Aquinas's, not Sartre's"
+     ],
+     "context": "In an interview of November 1945, printed in English as 'No, I am not an existentialist' (Ellen Conroy Kennedy's translation, 1968), Camus refused the name and said he did not believe enough in reason to believe in a system; of their circle only Sartre and Simone de Beauvoir called themselves existentialists. The word was Gabriel Marcel's, who applied it to Sartre in 1945, and Jacques Maritain claimed the authentic kind for the thought of Thomas Aquinas in Existence and the Existent (1947)."
+    },
+    "why": "The stem did not say what an existentialist is, who Camus was or that he and Sartre were still friends, and \"he was not one\" left the reader asking why: the stem now tells all that, and his refusal, and asks for his reason. Key narrowed to the second half of the old one; Marcel and Maritain move out of the choices."
+   },
+   {
+    "round": "q36",
+    "from": "fcd0325711",
+    "was": {
+     "question": "Paris in 1945 was full of talk about a new philosophy, existentialism. Life comes with no purpose ready-made, said Jean-Paul Sartre, the most famous of its thinkers, and so each person must give his own life a meaning. Sartre had worked this out into one great theory of human life, in a book of more than seven hundred pages. His friend Albert Camus, a novelist from Algeria, also held that life has no meaning handed to it from above. So critics began to call Camus an existentialist too. That November he told an interviewer that he was not one. How did he explain it?",
+     "answer": "He did not trust reason enough to believe in a system",
+     "choices": [
+      "He had come to think that reason can prove there is a God",
+      "He had thought of it before Sartre, and wanted the credit",
+      "He did not trust reason enough to believe in a system",
+      "He had fallen out with Sartre over politics"
+     ],
+     "context": "\"No, I am not an existentialist,\" Camus said. \"Sartre and I are always surprised to see our names linked\" (Ellen Conroy Kennedy's translation). He did \"not believe sufficiently in reason to believe in a system,\" and a system is what a philosopher builds when he tries to explain everything from a few first ideas. The one book of ideas that he had published, he added, was aimed against the existentialist philosophers. He and Sartre did fall out over politics, but not until 1952. Sartre and Simone de Beauvoir took the name for themselves. It had been coined by Gabriel Marcel, who was a Catholic."
+    },
+    "why": "the line is December's (Servir); this is the November interview"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say in a few words what the name meant (a thinker who holds that life comes with no ready-made purpose, so that each person must make his or her own) and who Camus was, a novelist from French Algeria. Then ask why he turned the name down."
+  },
+  "check": {
+   "of": "d9e66a46e93e",
+   "round": "k13",
+   "verdict": "fail",
+   "why": "The answer belongs to another interview. In November 1945 (Les Nouvelles littéraires, 15 November) Camus said 'No, I am not an existentialist' and gave as his grounds that he and Sartre differed and that his one book of ideas was aimed at the existentialist philosophers. 'I do not believe enough in reason to believe in a system' was his answer to the magazine Servir on 20 December 1945 (Œuvres complètes II, p. 659), when he was asked about the linking of his name with existentialism; it begins 'I am not a philosopher'. The Stanford Encyclopedia runs the two together, but Carlos Lévy (Persée), Esprit's note and Michel Onfray (L'ordre libertaire, p. 16) all give Servir. So 'That November ... How did he explain it?' has a false date, and the reasons he really gave in November are not among the choices. The fix adds the December interview and leaves the key as it is.",
+   "sources": [
+    "https://www.persee.fr/doc/bude_0004-5527_2002_num_1_3_2087",
+    "https://esprit.presse.fr/actualites/vincent-duclert/la-mesure-seule-maitresse-des-fleaux-la-peste-de-camus-42630",
+    "https://denisdambre.over-blog.net/article-albert-camus-je-ne-suis-pas-un-philosophe-114749165.html",
+    "https://www.philosophynow.org/issues/115/Why_Camus_Was_Not_An_Existentialist",
+    "https://minerva.mic.ul.ie/vol5/camus.html"
+   ],
+   "fix": [
+    [
+     "That November he told an interviewer that he was not one. How did he explain it?",
+     "That November he told an interviewer that he was not one. In December another journalist asked him about it again. How did he explain it then?",
+     "the line is December's (Servir)"
+    ],
+    [
+     "He did \"not believe sufficiently in reason to believe in a system,\" and a system is what a philosopher builds",
+     "In December he told the magazine Servir that he was no philosopher, for he did \"not believe sufficiently in reason to believe in a system.\" A system is what a philosopher builds",
+     "the line is December's (Servir)"
+    ],
+    [
+     "he added, was aimed",
+     "he had said in November, was aimed",
+     "this is the November interview"
+    ],
+    [
+     "card: In a 1945 interview he refused the label: he was not an existentialist, he said, and did not believe enough",
+     "In two interviews in 1945 he refused the label: he was not an existentialist, he said, and he did not believe enough",
+     "two interviews, not one"
+    ]
+   ]
   }
  }
 }

@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that these are the words of Jesus in the Sermon on the Mount, that churchmen had told Tolstoy they were too high to be kept or did not bind rulers and soldiers, and that he now took them just as they stand."
+  },
+  "check": {
+   "of": "db5c982f56bd",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/43794/pg43794-images.html",
+    "https://www.newadvent.org/fathers/1102138.htm"
+   ]
   }
  },
  "ac360ead7a": {
@@ -69,6 +79,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give the date (1908) and something of the man: an old and famous novelist who taught that evil should never be met with violence. Three of the four are men who moved Gandhi, and only the date rules out Thoreau and Ruskin."
+  },
+  "check": {
+   "of": "0e143dd02bdb",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/7176/pg7176-images.html",
+    "https://grokipedia.com/page/A_Letter_to_a_Hindu"
+   ]
   }
  },
  "38d4505e28": {
@@ -105,78 +125,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A seed and a tree make 'freedom must grow slowly' a fair reading. Tell the quarrel: the Reader says that the English took and held power by brute force, so Indians may use force to drive them out, and the Editor answers him with the seed and the tree."
-  }
- },
- "be144078fd": {
-  "first": {
-   "question": "Four men who wrote about resisting evil each wrote one of these lines. Which line did Mohandas Gandhi write, in the paper Young India in 1920?",
-   "answer": "Where there is only a choice between cowardice and violence, I would advise violence.",
-   "choices": [
-    "The Christian will not dispute with anyone, nor attack anyone, nor use violence against anyone.",
-    "Where there is only a choice between cowardice and violence, I would advise violence.",
-    "Under a government which imprisons any unjustly, the true place for a just man is also a prison.",
-    "True pacifism is not unrealistic submission to evil power, as Niebuhr contends."
-   ],
-   "context": "Gandhi wrote 'I do believe that, where there is only a choice between cowardice and violence, I would advise violence' in 'The Doctrine of the Sword' (Young India, 11 August 1920), and went on: 'But I believe that nonviolence is infinitely superior to violence, forgiveness is more manly than punishment.' For him nonviolence was the courage of the strong, never a cover for cowardice. The Christian who will use no violence is Tolstoy's (The Kingdom of God Is Within You, 1894), the just man's prison is Thoreau's (1849), and true pacifism is Martin Luther King Jr.'s (1958)."
   },
-  "first_hash": "cc74bcde8e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "cc74bcde8e",
-    "was": {
-     "question": "Four men who wrote about resisting evil each wrote one of these lines. Which line did Mohandas Gandhi write, in the paper Young India in 1920?",
-     "answer": "Where there is only a choice between cowardice and violence, I would advise violence.",
-     "choices": [
-      "The Christian will not dispute with anyone, nor attack anyone, nor use violence against anyone.",
-      "Where there is only a choice between cowardice and violence, I would advise violence.",
-      "Under a government which imprisons any unjustly, the true place for a just man is also a prison.",
-      "True pacifism is not unrealistic submission to evil power, as Niebuhr contends."
-     ],
-     "context": "Gandhi wrote 'I do believe that, where there is only a choice between cowardice and violence, I would advise violence' in 'The Doctrine of the Sword' (Young India, 11 August 1920), and went on: 'But I believe that nonviolence is infinitely superior to violence, forgiveness is more manly than punishment.' For him nonviolence was the courage of the strong, never a cover for cowardice. The Christian who will use no violence is Tolstoy's (The Kingdom of God Is Within You, 1894), the just man's prison is Thoreau's (1849), and true pacifism is Martin Luther King Jr.'s (1958)."
-    },
-    "why": "A name, a paper and a year pointed to Thoreau's prison line, and the key contradicts what everyone knows of Gandhi: the stem now tells the story of his son that the line was written with, so that only this line fits."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem says only his name, a paper and a year, and the key is the opposite of what I know of him; Thoreau's line about prison fits him better. Tell the occasion: he was calling on Indians to resist British rule without violence, and had to answer those who said that this was only a cover for fear. Then give the line and ask what he meant: that non-violence is for the brave, and he put it far above violence."
-  }
- },
- "3996131752": {
-  "first": {
-   "question": "'Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that.' Who wrote these lines?",
-   "answer": "Martin Luther King Jr.",
-   "choices": [
-    "Mohandas Gandhi",
-    "Martin Luther King Jr.",
-    "Leo Tolstoy",
-    "Henry David Thoreau"
-   ],
-   "context": "Martin Luther King Jr. printed them in 'Loving Your Enemies', a sermon he began drafting in an Albany, Georgia jail in the summer of 1962 and published in Strength to Love (1963); he used the lines again in Where Do We Go from Here (1967). Gandhi and Tolstoy also taught the law of love, but these lines are King's; Thoreau's own famous line is about the just man's place in prison."
-  },
-  "first_hash": "72078f403a",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "72078f403a",
-    "was": {
-     "question": "'Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that.' Who wrote these lines?",
-     "answer": "Martin Luther King Jr.",
-     "choices": [
-      "Mohandas Gandhi",
-      "Martin Luther King Jr.",
-      "Leo Tolstoy",
-      "Henry David Thoreau"
-     ],
-     "context": "Martin Luther King Jr. printed them in 'Loving Your Enemies', a sermon he began drafting in an Albany, Georgia jail in the summer of 1962 and published in Strength to Love (1963); he used the lines again in Where Do We Go from Here (1967). Gandhi and Tolstoy also taught the law of love, but these lines are King's; Thoreau's own famous line is about the just man's place in prison."
-    },
-    "why": "Only the bare lines were given, and Gandhi and Tolstoy taught the same: the stem now tells when, where and why they were written. The wrong choices are now three other Black Americans of 1962, so the scene fits all four on its face."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Only the bare lines are given, and Gandhi and Tolstoy both taught the same. Give the occasion: when and where it was written, to whom, and what had been done to them that made hating back a temptation."
+  "check": {
+   "of": "7925e1433bb8",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.mkgandhi.org/hindswaraj/chap16_bruteforce.php"
+   ]
   }
  },
  "f0ae3a3f9d": {
@@ -213,6 +170,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four were abolitionists at work in 1853, and nothing is said of the writer. Say that he was a Boston minister who preached to thousands, that the sentence comes from a sermon on justice, and that he hid runaway slaves."
+  },
+  "check": {
+   "of": "231f794e1d19",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://quoteinvestigator.com/2012/11/15/arc-of-universe/",
+    "https://en.wikipedia.org/wiki/Theodore_Parker"
+   ]
   }
  },
  "338f0f7909": {
@@ -249,6 +216,154 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem never says what Gandhi's methods were. Say that he led great crowds of Indians to break unjust British laws openly and without violence, and place the writer: an English journalist and novelist who had served in the police in British Burma and had come to hate Stalin's Russia."
+  },
+  "check": {
+   "of": "939f8e59fd8b",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/"
+   ]
+  }
+ },
+ "324ab9c8aa": {
+  "first": {
+   "question": "Four men who wrote about resisting evil each wrote one of these lines. Which line did Mohandas Gandhi write, in the paper Young India in 1920?",
+   "answer": "Where there is only a choice between cowardice and violence, I would advise violence.",
+   "choices": [
+    "The Christian will not dispute with anyone, nor attack anyone, nor use violence against anyone.",
+    "Where there is only a choice between cowardice and violence, I would advise violence.",
+    "Under a government which imprisons any unjustly, the true place for a just man is also a prison.",
+    "True pacifism is not unrealistic submission to evil power, as Niebuhr contends."
+   ],
+   "context": "Gandhi wrote 'I do believe that, where there is only a choice between cowardice and violence, I would advise violence' in 'The Doctrine of the Sword' (Young India, 11 August 1920), and went on: 'But I believe that nonviolence is infinitely superior to violence, forgiveness is more manly than punishment.' For him nonviolence was the courage of the strong, never a cover for cowardice. The Christian who will use no violence is Tolstoy's (The Kingdom of God Is Within You, 1894), the just man's prison is Thoreau's (1849), and true pacifism is Martin Luther King Jr.'s (1958)."
+  },
+  "first_hash": "cc74bcde8e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cc74bcde8e",
+    "was": {
+     "question": "Four men who wrote about resisting evil each wrote one of these lines. Which line did Mohandas Gandhi write, in the paper Young India in 1920?",
+     "answer": "Where there is only a choice between cowardice and violence, I would advise violence.",
+     "choices": [
+      "The Christian will not dispute with anyone, nor attack anyone, nor use violence against anyone.",
+      "Where there is only a choice between cowardice and violence, I would advise violence.",
+      "Under a government which imprisons any unjustly, the true place for a just man is also a prison.",
+      "True pacifism is not unrealistic submission to evil power, as Niebuhr contends."
+     ],
+     "context": "Gandhi wrote 'I do believe that, where there is only a choice between cowardice and violence, I would advise violence' in 'The Doctrine of the Sword' (Young India, 11 August 1920), and went on: 'But I believe that nonviolence is infinitely superior to violence, forgiveness is more manly than punishment.' For him nonviolence was the courage of the strong, never a cover for cowardice. The Christian who will use no violence is Tolstoy's (The Kingdom of God Is Within You, 1894), the just man's prison is Thoreau's (1849), and true pacifism is Martin Luther King Jr.'s (1958)."
+    },
+    "why": "A name, a paper and a year pointed to Thoreau's prison line, and the key contradicts what everyone knows of Gandhi: the stem now tells the story of his son that the line was written with, so that only this line fits."
+   },
+   {
+    "round": "q36",
+    "from": "be144078fd",
+    "was": {
+     "question": "Mohandas Gandhi was calling on Indians in 1920 to resist British rule without striking a blow. In his paper, Young India, he told a story about his eldest son. Gandhi had been attacked in 1908 and almost killed. The son had not been there, and he asked his father what he should have done. Should he have run away and seen his father killed, or used his strength to defend him? It was his duty, Gandhi told him, to defend him, even by force. Gandhi told the story to explain one line in his article. Which line was it?",
+     "answer": "Where there is only a choice between cowardice and violence, I would advise violence.",
+     "choices": [
+      "Where there is only a choice between cowardice and violence, I would advise violence.",
+      "Under a government which imprisons any unjustly, the true place for a just man is also a prison.",
+      "Love is the only way to rescue humanity from all ills.",
+      "The way of violence leads to bitterness in the survivors and brutality in the destroyers."
+     ],
+     "context": "The article is \"The Doctrine of the Sword.\" Gandhi was no friend of violence. \"But I believe that nonviolence is infinitely superior to violence,\" he went on, \"forgiveness is more manly than punishment.\" To him nonviolence was the courage of those who could strike and would not. To run away in fear was no part of it. The other lines come from three men who thought along the same path. Henry David Thoreau wrote of the just man's prison (1849), Leo Tolstoy of love as the only rescue (1908), and Martin Luther King Jr. of what violence leaves behind (1959)."
+    },
+    "why": "two men called 'him'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says only his name, a paper and a year, and the key is the opposite of what I know of him; Thoreau's line about prison fits him better. Tell the occasion: he was calling on Indians to resist British rule without violence, and had to answer those who said that this was only a cover for fear. Then give the line and ask what he meant: that non-violence is for the brave, and he put it far above violence."
+  },
+  "check": {
+   "of": "7bd2d72d4a23",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.mkgandhi.org/nonviolence/D_sword.php",
+    "https://www.gutenberg.org/cache/epub/7176/pg7176-images.html"
+   ],
+   "fix": [
+    [
+     "It was his duty, Gandhi told him, to defend him, even by force.",
+     "A son's duty, Gandhi told him, was to defend his father, even by force.",
+     "two men called 'him'"
+    ]
+   ]
+  }
+ },
+ "3996131752": {
+  "first": {
+   "question": "'Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that.' Who wrote these lines?",
+   "answer": "Martin Luther King Jr.",
+   "choices": [
+    "Mohandas Gandhi",
+    "Martin Luther King Jr.",
+    "Leo Tolstoy",
+    "Henry David Thoreau"
+   ],
+   "context": "Martin Luther King Jr. printed them in 'Loving Your Enemies', a sermon he began drafting in an Albany, Georgia jail in the summer of 1962 and published in Strength to Love (1963); he used the lines again in Where Do We Go from Here (1967). Gandhi and Tolstoy also taught the law of love, but these lines are King's; Thoreau's own famous line is about the just man's place in prison."
+  },
+  "first_hash": "72078f403a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "72078f403a",
+    "was": {
+     "question": "'Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that.' Who wrote these lines?",
+     "answer": "Martin Luther King Jr.",
+     "choices": [
+      "Mohandas Gandhi",
+      "Martin Luther King Jr.",
+      "Leo Tolstoy",
+      "Henry David Thoreau"
+     ],
+     "context": "Martin Luther King Jr. printed them in 'Loving Your Enemies', a sermon he began drafting in an Albany, Georgia jail in the summer of 1962 and published in Strength to Love (1963); he used the lines again in Where Do We Go from Here (1967). Gandhi and Tolstoy also taught the law of love, but these lines are King's; Thoreau's own famous line is about the just man's place in prison."
+    },
+    "why": "Only the bare lines were given, and Gandhi and Tolstoy taught the same: the stem now tells when, where and why they were written. The wrong choices are now three other Black Americans of 1962, so the scene fits all four on its face."
+   },
+   {
+    "round": "q36",
+    "from": "3996131752",
+    "was": {
+     "question": "Black people in Albany, Georgia, marched and prayed in public in 1961 and 1962 to end the laws that kept them apart from white people. Hundreds of them were put in jail. One of their leaders was arrested in the summer of 1962 for holding a prayer vigil outside City Hall, and he spent two weeks in a filthy cell. There he began to write a sermon on the command of Jesus to love one's enemies. When it was printed, the next year, it held these lines: \"Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that.\" Who was he?",
+     "answer": "Martin Luther King Jr.",
+     "choices": [
+      "Malcolm X",
+      "Martin Luther King Jr.",
+      "James Baldwin",
+      "Thurgood Marshall"
+     ],
+     "context": "Martin Luther King Jr. printed the sermon, \"Loving Your Enemies,\" in his book Strength to Love (1963), and he used the lines again in 1967. To answer hate with hate, he had preached earlier, only makes more of it. Gandhi and Tolstoy had taught the same law of love, but these words are King's. Malcolm X, a minister of the Nation of Islam, rejected nonviolence and said that Black people should defend themselves \"by any means necessary.\" James Baldwin, a novelist, wrote on race in The Fire Next Time (1963). Thurgood Marshall fought segregation as a lawyer and then became a judge."
+    },
+    "why": "the phrase dates from 1964, after he left"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Only the bare lines are given, and Gandhi and Tolstoy both taught the same. Give the occasion: when and where it was written, to whom, and what had been done to them that made hating back a temptation."
+  },
+  "check": {
+   "of": "58f30f523929",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://kinginstitute.stanford.edu/strength-love",
+    "https://kinginstitute.stanford.edu/albany-movement",
+    "https://en.wikipedia.org/wiki/By_any_means_necessary"
+   ],
+   "fix": [
+    [
+     "Malcolm X, a minister of the Nation of Islam, rejected",
+     "Malcolm X, long a minister of the Nation of Islam, rejected",
+     "the phrase dates from 1964, after he left"
+    ]
+   ]
   }
  }
 }

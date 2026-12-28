@@ -439,3 +439,5 @@ F54. The 1945 interview again: "I am not an existentialist"; he and Sartre were 
 
 F55. The Albert Camus Society on the sport line, once more: Camus thought that politicians and religious leaders often wrapped morality in complicated systems, sometimes to serve their own interests; the ethic he meant is loyalty to friends, courage and playing fair.
     https://www.camus-society.com/camus-football
+
+F56. CORRECTION to every fact above on Camus and the label "existentialist". Two interviews, not one. (1) Les Nouvelles litteraires, 15 November 1945: "No, I am not an existentialist"; he and Sartre differed, and his one book of ideas was aimed at the existentialist philosophers. (2) Servir, 20 December 1945 (OEuvres completes II, p. 659): "I am not a philosopher. I do not believe sufficiently in reason to believe in a system." The Stanford Encyclopedia runs the two together. Found by the fact-checker of round k13 (Carlos Levy on Persee; a note in Esprit; Michel Onfray, L'ordre libertaire, p. 16).
