@@ -402,25 +402,12 @@
    "needs": "Place him and give his reply: James, an American philosopher and psychologist, told them that it depends on what they mean by 'going round': passing north, east, south and west of the squirrel, or facing its front, side and back in turn. Then ask what he used the story to teach. As it stands, 'hold back your judgement' also fits two sides that seem equal."
   },
   "check": {
-   "of": "6ce7474f89df",
-   "round": "k14",
+   "of": "b6b6aa6330f0",
+   "round": "k15",
    "verdict": "pass",
    "why": "",
-   "note": "With the new sentence the stem and choices come to 1,280 characters, over this bank's limit of 1,200 for T5. James does not say that the friends agreed on the facts, so the shorter form also drops that. With both fixes it stands under the limit.",
    "sources": [
     "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm"
-   ],
-   "fix": [
-    [
-     "The friends agreed about every step that the man and the squirrel had taken, and nothing else hung on the answer. Yet they were evenly split,",
-     "Nothing at all hung on the answer, yet the friends were evenly split,",
-     "over the limit of 1,200"
-    ],
-    [
-     "The man is first to the north of the squirrel, then to the east, then the south, and then the west,",
-     "The man is first north of the squirrel, then east, then south, then west,",
-     "trims to the limit"
-    ]
    ]
   }
  }

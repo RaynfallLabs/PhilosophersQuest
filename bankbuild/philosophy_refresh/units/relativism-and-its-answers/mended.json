@@ -374,6 +374,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'Fragment' makes me picture a torn scrap of papyrus, so the papyrus fits best, and I could never know that none was found. Say who he was (a Sophist, a paid teacher, in Greece about 2,450 years ago) and that a fragment here is a single sentence, such as 'Man is the measure of all things'. Better, ask about what he said."
+  },
+  "check": {
+   "of": "689fb0d7da56",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/protagoras/"
+   ]
   }
  },
  "c5a0b6ce62": {
@@ -428,25 +437,13 @@
    "needs": "Say who Protagoras was (a paid teacher from abroad, famous in Athens) and that his rule covers every belief, not only right and wrong. Add that Socrates turned the rule upon itself by pointing out that most people think Protagoras is wrong. Now a reader is asked to choose among four answers with no hint of how Socrates went about it."
   },
   "check": {
-   "of": "700a637c8332",
-   "round": "k14",
-   "verdict": "fail",
-   "why": "The wrong choice about the larger side is close to something Socrates does say here. Just before 'the best of the joke' he counts heads (Theaetetus 171a, Jowett): 'in whatever proportion the many are more than one, in that proportion his truth is more untrue than true.' So a reader who knows the passage can defend that choice, and the context's 'a rule that makes every man right has no need to count votes' goes against the text. Put a choice there that breaks the rule outright, and let the context answer it.",
+   "of": "5796e6d7bd81",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://www.gutenberg.org/files/1726/1726-h/1726-h.htm",
-    "https://plato.stanford.edu/entries/protagoras/"
-   ],
-   "fix": [
-    [
-     "That the larger side decides what is true, so he is outvoted",
-     "That they are right about war and the sea, but wrong about him",
-     "Socrates himself counts heads, 171a"
-    ],
-    [
-     "and a rule that makes every man right has no need to count votes.",
-     "and the rule covers every subject, so he cannot call them right about the sea and wrong about himself.",
-     "fits new choice; text counts"
-    ]
+    "https://plato.stanford.edu/entries/protagoras/",
+    "https://www.gutenberg.org/files/1726/1726-h/1726-h.htm"
    ]
   }
  }

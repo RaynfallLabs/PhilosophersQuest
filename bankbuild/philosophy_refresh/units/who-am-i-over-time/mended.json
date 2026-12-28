@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Locke, an English philosopher of the 1600s, was asking what makes someone the same over the years, and that he used two words with care: 'man' for the living body, and 'person' for the thinking self that remembers its own past."
+  },
+  "check": {
+   "of": "8d8cf5fc759f",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://humanum.arts.cuhk.edu.hk/Philosophy/Locke/echu/lok0037.htm",
+    "https://plato.stanford.edu/entries/locke-personal-identity/"
+   ]
   }
  },
  "1225acc5e5": {
@@ -69,6 +79,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Open with the puzzle itself (what makes a grown man the same person as the child he once was?), place Butler in the England of 1736, and say that he was answering an English thinker of the generation before. The objection now comes before the view it objects to, and Leibniz and Descartes are not ruled out."
+  },
+  "check": {
+   "of": "70dc39f30687",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://humanum.arts.cuhk.edu.hk/Philosophy/Locke/echu/lok0037.htm",
+    "https://plato.stanford.edu/entries/locke-personal-identity/"
+   ]
   }
  },
  "a0338106bf": {
@@ -105,42 +125,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Two of the lines say nearly the same thing, that being the same person is what makes one answerable, and the stem says nothing of what any of the four held. Say that Locke tied being the same person to remembering one's own deeds, explain 'forensic' (a word of the law courts), and say that 'It' is the word 'person'."
-  }
- },
- "2fd06ecafc": {
-  "first": {
-   "question": "Thomas Reid told a story against John Locke. A boy is flogged at school for robbing an orchard; as a young officer he takes a standard, an enemy flag, and still remembers the flogging; made a general late in life, he remembers taking the standard but has \"absolutely lost the consciousness of his flogging.\" What did Reid say the story shows?",
-   "answer": "By the memory test, the general both is and is not the flogged boy",
-   "choices": [
-    "Memory fades with age, so it cannot be trusted to tell who a man was",
-    "A man should not be punished for a deed he no longer remembers",
-    "A person is only a bundle of perceptions, with no lasting self beneath",
-    "By the memory test, the general both is and is not the flogged boy"
-   ],
-   "context": "Reid told it in Essays on the Intellectual Powers of Man (1785): by Locke's test the general is the officer and the officer is the boy, so \"if there be any truth in logic\" the general is the boy, yet his memory does not reach the flogging, so he is not. \"Therefore the general is, and at the same time is not, the same person with him who was flogged at school.\" Reid himself held that the general is the boy, since memory shows who did a deed but does not make him the doer; the bundle of perceptions is David Hume's view."
   },
-  "first_hash": "b56dab3014",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b56dab3014",
-    "was": {
-     "question": "Thomas Reid told a story against John Locke. A boy is flogged at school for robbing an orchard; as a young officer he takes a standard, an enemy flag, and still remembers the flogging; made a general late in life, he remembers taking the standard but has \"absolutely lost the consciousness of his flogging.\" What did Reid say the story shows?",
-     "answer": "By the memory test, the general both is and is not the flogged boy",
-     "choices": [
-      "Memory fades with age, so it cannot be trusted to tell who a man was",
-      "A man should not be punished for a deed he no longer remembers",
-      "A person is only a bundle of perceptions, with no lasting self beneath",
-      "By the memory test, the general both is and is not the flogged boy"
-     ],
-     "context": "Reid told it in Essays on the Intellectual Powers of Man (1785): by Locke's test the general is the officer and the officer is the boy, so \"if there be any truth in logic\" the general is the boy, yet his memory does not reach the flogging, so he is not. \"Therefore the general is, and at the same time is not, the same person with him who was flogged at school.\" Reid himself held that the general is the boy, since memory shows who did a deed but does not make him the doer; the bundle of perceptions is David Hume's view."
-    },
-    "why": "Locke's rule, which the whole story is aimed at, was never told, and 'the memory test' was never explained. Both are in the stem now, with the three comparisons that Reid made; the choices that also fitted (fading memory, punishment) are gone or ruled out. Same key, in plainer words."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "What Locke held, since the story is aimed at it: that a man is the same person as someone in the past just so far as he remembers doing what that person did. The choices speak of 'the memory test' and the stem never does; without it 'memory cannot be trusted' and 'should not be punished' both fit."
+  "check": {
+   "of": "723f38797259",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://humanum.arts.cuhk.edu.hk/Philosophy/Locke/echu/lok0037.htm",
+    "https://plato.stanford.edu/entries/locke-personal-identity/"
+   ]
   }
  },
  "e916020cbd": {
@@ -177,6 +171,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what Reid held and whom he answered: he stood up for common sense against Hume, who had looked inside himself and found only passing feelings and no lasting self. A name and a country with four lines on one subject leaves nothing to reason from."
+  },
+  "check": {
+   "of": "1bb1054f79e8",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/who-am-i-over-time/facts.md",
+    "https://plato.stanford.edu/entries/reid/"
+   ]
   }
  },
  "ad819711f9": {
@@ -213,6 +217,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the section had claimed: that when he looked for his self he found only separate perceptions, one after another, so a person is 'nothing but a bundle' of them. Then the reader can see what is missing, and the choice about his senses is ruled out."
+  },
+  "check": {
+   "of": "a503b0dc7dc7",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/t/app"
+   ]
   }
  },
  "07eb19ddec": {
@@ -249,9 +262,93 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what view his twist was aimed at: that a thing stays the same while its shape stays the same, though all its matter changes. As told, the stem gives the puzzle and no hint of where Hobbes stood, so all four answers fit. 'Numerically the same' is also hard going; say 'one and the same ship' in plain words first."
+  },
+  "check": {
+   "of": "b3f8bf8a5a7a",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+   ]
   }
  },
- "ecb715e948": {
+ "167403355d": {
+  "first": {
+   "question": "Thomas Reid told a story against John Locke. A boy is flogged at school for robbing an orchard; as a young officer he takes a standard, an enemy flag, and still remembers the flogging; made a general late in life, he remembers taking the standard but has \"absolutely lost the consciousness of his flogging.\" What did Reid say the story shows?",
+   "answer": "By the memory test, the general both is and is not the flogged boy",
+   "choices": [
+    "Memory fades with age, so it cannot be trusted to tell who a man was",
+    "A man should not be punished for a deed he no longer remembers",
+    "A person is only a bundle of perceptions, with no lasting self beneath",
+    "By the memory test, the general both is and is not the flogged boy"
+   ],
+   "context": "Reid told it in Essays on the Intellectual Powers of Man (1785): by Locke's test the general is the officer and the officer is the boy, so \"if there be any truth in logic\" the general is the boy, yet his memory does not reach the flogging, so he is not. \"Therefore the general is, and at the same time is not, the same person with him who was flogged at school.\" Reid himself held that the general is the boy, since memory shows who did a deed but does not make him the doer; the bundle of perceptions is David Hume's view."
+  },
+  "first_hash": "b56dab3014",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b56dab3014",
+    "was": {
+     "question": "Thomas Reid told a story against John Locke. A boy is flogged at school for robbing an orchard; as a young officer he takes a standard, an enemy flag, and still remembers the flogging; made a general late in life, he remembers taking the standard but has \"absolutely lost the consciousness of his flogging.\" What did Reid say the story shows?",
+     "answer": "By the memory test, the general both is and is not the flogged boy",
+     "choices": [
+      "Memory fades with age, so it cannot be trusted to tell who a man was",
+      "A man should not be punished for a deed he no longer remembers",
+      "A person is only a bundle of perceptions, with no lasting self beneath",
+      "By the memory test, the general both is and is not the flogged boy"
+     ],
+     "context": "Reid told it in Essays on the Intellectual Powers of Man (1785): by Locke's test the general is the officer and the officer is the boy, so \"if there be any truth in logic\" the general is the boy, yet his memory does not reach the flogging, so he is not. \"Therefore the general is, and at the same time is not, the same person with him who was flogged at school.\" Reid himself held that the general is the boy, since memory shows who did a deed but does not make him the doer; the bundle of perceptions is David Hume's view."
+    },
+    "why": "Locke's rule, which the whole story is aimed at, was never told, and 'the memory test' was never explained. Both are in the stem now, with the three comparisons that Reid made; the choices that also fitted (fading memory, punishment) are gone or ruled out. Same key, in plainer words."
+   },
+   {
+    "round": "q43",
+    "from": "2fd06ecafc",
+    "was": {
+     "question": "John Locke, an English philosopher, had argued that a man is the same person as someone in the past just as far as he remembers doing what that person did. Thomas Reid, a Scottish philosopher, tried out this rule on a story in 1785. A boy is flogged at school for robbing an orchard. He grows up to be an officer, and in his first campaign he takes a standard, an enemy flag. On that day he still remembers the flogging. Late in life he is made a general. He remembers taking the flag, but he has \"absolutely lost the consciousness of his flogging.\" Reid applied the rule to the general and the officer, then to the officer and the boy, and last to the general and the boy. What did he say follows from the rule?",
+     "answer": "The general is the boy who was flogged, and he is not that boy",
+     "choices": [
+      "The general is too old to trust what he remembers of his youth",
+      "The general is a new person each day, with no lasting self",
+      "The general is two persons, who live side by side in one body",
+      "The general is the boy who was flogged, and he is not that boy"
+     ],
+     "context": "The general remembers what the officer did, so by Locke's rule he is the officer, and the officer remembered the flogging, so he is the boy. Then, \"if there be any truth in logic,\" the general is the boy as well. But his own memory does not reach back to the flogging, so by the same rule he is not, and the rule contradicts itself. Reid took this to show that memory is how a man knows what he did, and not what makes him the one who did it. Some of Locke's defenders have since answered that a chain of memories, each overlapping the next, is enough to make one person."
+    },
+    "why": "Reid's own order; 'boy', 'flogged' only in key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "What Locke held, since the story is aimed at it: that a man is the same person as someone in the past just so far as he remembers doing what that person did. The choices speak of 'the memory test' and the stem never does; without it 'memory cannot be trusted' and 'should not be punished' both fit."
+  },
+  "check": {
+   "of": "f2c44c54acc3",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/locke-personal-identity/",
+    "bankbuild/philosophy_refresh/units/who-am-i-over-time/facts.md"
+   ],
+   "note": "Reid takes the pairs in the order boy and officer, officer and general, general and boy (Essays III.6); the stem tells another order. And \"boy\" and \"flogged\" stand in the stem and in the key but in no wrong choice; the new wrong choice carries them too, and is false because the general does remember taking the flag.",
+   "fix": [
+    [
+     "Reid applied the rule to the general and the officer, then to the officer and the boy, and last to the general and the boy.",
+     "Reid applied the rule to the boy and the officer, then to the officer and the general, and last to the general and the boy.",
+     "Reid's own order"
+    ],
+    [
+     "The general is two persons, who live side by side in one body",
+     "The general is neither the officer nor the boy who was flogged",
+     "'boy', 'flogged' only in key"
+    ]
+   ]
+  }
+ },
+ "33b935bd73": {
   "first": {
    "question": "Thomas Reid, a Scot like David Hume, wrote in dedicating his Inquiry into the Human Mind (1764) that until Hume's Treatise of Human Nature was published in 1739, he had never thought to question what was commonly accepted about the human understanding. What did Reid, set thinking by that book, hold of each person's own identity, as far back as he remembers?",
    "answer": "It is a first principle of common sense, known at once and not by reasoning",
@@ -296,11 +393,47 @@
      "context": "Reasoning has to start somewhere, Reid held: \"before men can reason together, they must agree in first principles,\" and such truths \"require not proof.\" In his Essays of 1785 he counted among them our own identity, as far back as we clearly remember: \"This we know immediately, and not by reasoning.\" Hume had called the identity that we give the mind \"a fictitious one,\" and René Descartes had set aside all that his memory showed until it could be made certain. Reid answered that no philosophy can weaken a man's belief that he is himself \"without first producing some degree of insanity.\""
     },
     "why": "what Locke taught"
+   },
+   {
+    "round": "q43",
+    "from": "ecb715e948",
+    "was": {
+     "question": "Thomas Reid, a Scottish philosopher, wrote in 1764 that he had never questioned the usual beliefs about the human mind until David Hume, a fellow Scot, published A Treatise of Human Nature in 1739. John Locke had taught that the mind has nothing before it but its own ideas. Hume had set out from there, and he had argued his way to this: there is no lasting self, only a stream of passing thoughts and feelings. Reid could find no slip in the argument. So he turned back to question what Locke had taught, and he set out to answer Hume. Reid himself was sure that each of us is the same person that he was years ago. Yet he offered no proof of it. Why not?",
+     "answer": "It is a first principle of common sense, known at once",
+     "choices": [
+      "It is a truth that John Locke had already fully proved",
+      "It is a habit of the imagination, as Hume had argued",
+      "It is a first principle of common sense, known at once",
+      "It is a thing to be doubted until someone can prove it"
+     ],
+     "context": "Reasoning has to start somewhere, Reid held: \"before men can reason together, they must agree in first principles,\" and such truths \"require not proof.\" In his Essays of 1785 he counted among them our own identity, as far back as we clearly remember: \"This we know immediately, and not by reasoning.\" Hume had called the identity that we give the mind \"a fictitious one,\" and René Descartes had set aside all that his memory showed until it could be made certain. Reid answered that no philosophy can weaken a man's belief that he is himself \"without first producing some degree of insanity.\""
+    },
+    "why": "Locke: 'no other immediate object'"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what Hume's book claimed (that when he looked inside he found only passing perceptions and no lasting self) and that Reid set out to answer him. As it stands, 'set thinking by that book' reads as if Reid followed Hume, and the choice with Hume's own view fits."
+  },
+  "check": {
+   "of": "e5f9e2115dc3",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/inquiryintohuman00reiduoft/inquiryintohuman00reiduoft_djvu.txt",
+    "https://www.gutenberg.org/cache/epub/10616/pg10616.html",
+    "https://plato.stanford.edu/entries/reid/",
+    "https://archive.org/stream/essaysonintellec00reiduoft/essaysonintellec00reiduoft_djvu.txt"
+   ],
+   "note": "Locke did teach it, with one word more: the mind \"hath no other immediate object but its own ideas\" (Essay IV.1.1). He held that things outside us cause those ideas, so \"directly\" makes the sentence exact.",
+   "fix": [
+    [
+     "the mind has nothing before it but its own ideas",
+     "the mind has nothing directly before it but its own ideas",
+     "Locke: 'no other immediate object'"
+    ]
+   ]
   }
  }
 }
