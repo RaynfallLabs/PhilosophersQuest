@@ -1,0 +1,182 @@
+{
+ "b4ef73bdd1": {
+  "first": {
+   "question": "Chicago's weather forecasters often add 'cooler by the lake' on spring days, for the chilly water of Lake Michigan keeps the shore cooler than the neighborhoods inland. Chicago's January days average below freezing, and about 38 inches of snow fall in a usual winter, while its July afternoons average about 84°F. Which of these cities lies in the same climate region as Chicago?",
+   "answer": "Minneapolis",
+   "choices": [
+    "Minneapolis",
+    "Denver",
+    "Seattle",
+    "Memphis"
+   ],
+   "context": "Chicago and Minneapolis both lie in the humid continental region, which reaches across the Midwest and the Great Lakes to the Northeast, with warm or hot summers and cold, snowy winters: Minneapolis's January averages about 16°F, and about 51 inches of snow fall there in a usual winter. Denver lies in the dry semi-arid steppe at the foot of the Rockies, Seattle in the marine west coast region beside the Pacific, and Memphis in the humid subtropical South."
+  },
+  "first_hash": "482451bfc9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "482451bfc9",
+    "was": {
+     "question": "Chicago's weather forecasters often add 'cooler by the lake' on spring days, for the chilly water of Lake Michigan keeps the shore cooler than the neighborhoods inland. Chicago's January days average below freezing, and about 38 inches of snow fall in a usual winter, while its July afternoons average about 84°F. Which of these cities lies in the same climate region as Chicago?",
+     "answer": "Minneapolis",
+     "choices": [
+      "Minneapolis",
+      "Denver",
+      "Seattle",
+      "Memphis"
+     ],
+     "context": "Chicago and Minneapolis both lie in the humid continental region, which reaches across the Midwest and the Great Lakes to the Northeast, with warm or hot summers and cold, snowy winters: Minneapolis's January averages about 16°F, and about 51 inches of snow fall there in a usual winter. Denver lies in the dry semi-arid steppe at the foot of the Rockies, Seattle in the marine west coast region beside the Pacific, and Memphis in the humid subtropical South."
+    },
+    "why": "The stem gave cold, snow and heat but not the thing that parts Chicago from Denver. It now gives the year-round rain and snow and says what a climate region is sorted by, a much drier year among them."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem gives cold, snow and heat but not the thing that parts Chicago from Denver. Say that rain or snow falls there in every month of the year, or name the region: humid continental."
+  }
+ },
+ "13578eb2cc": {
+  "first": {
+   "question": "Chaparral, a thick scrub of evergreen shrubs with small, tough, waxy leaves, spreads over the hills and foothills of California's coastal ranges, and many of its shrubs sprout again from their roots after a wildfire. Which climate region does a US climate map show along California's southern and central coast?",
+   "answer": "Mediterranean",
+   "choices": [
+    "Mediterranean",
+    "humid subtropical",
+    "desert",
+    "marine west coast"
+   ],
+   "context": "California's southern and central coast has a Mediterranean climate, named for the lands around the Mediterranean Sea, which share its mild, wet winters and long, dry summers; the chaparral's waxy leaves hold water through the dry months, and its name comes from a Spanish word for a dwarf oak. The humid subtropical South has hot, humid summers, the true deserts lie inland in the Southwest, and the marine west coast region begins on the rainier coast farther north."
+  },
+  "first_hash": "2a7df7ac30",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2a7df7ac30",
+    "was": {
+     "question": "Chaparral, a thick scrub of evergreen shrubs with small, tough, waxy leaves, spreads over the hills and foothills of California's coastal ranges, and many of its shrubs sprout again from their roots after a wildfire. Which climate region does a US climate map show along California's southern and central coast?",
+     "answer": "Mediterranean",
+     "choices": [
+      "Mediterranean",
+      "humid subtropical",
+      "desert",
+      "marine west coast"
+     ],
+     "context": "California's southern and central coast has a Mediterranean climate, named for the lands around the Mediterranean Sea, which share its mild, wet winters and long, dry summers; the chaparral's waxy leaves hold water through the dry months, and its name comes from a Spanish word for a dwarf oak. The humid subtropical South has hot, humid summers, the true deserts lie inland in the Southwest, and the marine west coast region begins on the rainier coast farther north."
+    },
+    "why": "The stem gave the plant but no rain or heat, so a coast in the west pointed to \"marine west coast\". It now tells the mild, rainy winters and the long, nearly rainless summers."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say something of the weather: 'Nearly all the rain falls in the mild winters, and the summers are hot and dry.' As told, no rain or heat is given at all, and 'marine west coast' looks right for a coast in the west."
+  }
+ },
+ "b4f2f44c37": {
+  "first": {
+   "question": "Geographers map the high Rocky Mountains with a highland climate, in which the air grows colder the higher one climbs. One old silver-mining city in Colorado, about 10,150 feet above the sea, is the highest incorporated city in the United States. The thermometer there falls below freezing on about 270 mornings a year, and frost can come in any month. Which city is it?",
+   "answer": "Leadville",
+   "choices": [
+    "Leadville",
+    "Aspen",
+    "Telluride",
+    "Denver"
+   ],
+   "context": "Leadville, nicknamed the Two-Mile-High City, grew up in 1877 at the start of Colorado's silver boom, and by 1880 it was one of the richest silver camps in the world. Denver, the Mile High City, stands at 5,280 feet, about half as high, while Aspen and Telluride, two more old mining towns, lie between about 8,000 and 8,750 feet."
+  },
+  "first_hash": "e817c78ec6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e817c78ec6",
+    "was": {
+     "question": "Geographers map the high Rocky Mountains with a highland climate, in which the air grows colder the higher one climbs. One old silver-mining city in Colorado, about 10,150 feet above the sea, is the highest incorporated city in the United States. The thermometer there falls below freezing on about 270 mornings a year, and frost can come in any month. Which city is it?",
+     "answer": "Leadville",
+     "choices": [
+      "Leadville",
+      "Aspen",
+      "Telluride",
+      "Denver"
+     ],
+     "context": "Leadville, nicknamed the Two-Mile-High City, grew up in 1877 at the start of Colorado's silver boom, and by 1880 it was one of the richest silver camps in the world. Denver, the Mile High City, stands at 5,280 feet, about half as high, while Aspen and Telluride, two more old mining towns, lie between about 8,000 and 8,750 feet."
+    },
+    "why": "Only a height that nobody is taught parted Leadville from Aspen and Telluride. The stem now tells what the city was named for (the soft gray metal of bullets and pipes), so the name can be reasoned out and the other three cannot carry the clue."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Aspen and Telluride were silver towns high in the same mountains, and only a height that nobody is taught tells them apart. Say that the city is named for the metal found there along with the silver; or ask why frost can come in any month."
+  }
+ },
+ "09e76089df": {
+  "first": {
+   "question": "A forested upland rises from about 350 feet beside the eastern shore of Lake America (Lake Ontario) to more than 2,000 feet, and snowmobilers ride its trails all winter. Cold winds that sweep across the lake drop their moisture on it as lake-effect snow, usually more than 200 inches a winter, among the heaviest snowfalls east of the Rocky Mountains. Which upland is it?",
+   "answer": "the Tug Hill Plateau",
+   "choices": [
+    "the Tug Hill Plateau",
+    "the Adirondack Mountains",
+    "the Catskill Mountains",
+    "the Pocono Plateau"
+   ],
+   "context": "The Tug Hill Plateau, in northern New York, lies downwind of the lake, between it and the Adirondacks, and the Tug Hill Commission says its snowfall is usually described as the heaviest east of the Rockies. The Adirondacks rise farther east, beyond the Black River valley, the Catskills stand in south-eastern New York, and the Pocono Plateau in north-eastern Pennsylvania."
+  },
+  "first_hash": "87004b18ba",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "87004b18ba",
+    "was": {
+     "question": "A forested upland rises from about 350 feet beside the eastern shore of Lake America (Lake Ontario) to more than 2,000 feet, and snowmobilers ride its trails all winter. Cold winds that sweep across the lake drop their moisture on it as lake-effect snow, usually more than 200 inches a winter, among the heaviest snowfalls east of the Rocky Mountains. Which upland is it?",
+     "answer": "the Tug Hill Plateau",
+     "choices": [
+      "the Tug Hill Plateau",
+      "the Adirondack Mountains",
+      "the Catskill Mountains",
+      "the Pocono Plateau"
+     ],
+     "context": "The Tug Hill Plateau, in northern New York, lies downwind of the lake, between it and the Adirondacks, and the Tug Hill Commission says its snowfall is usually described as the heaviest east of the Rockies. The Adirondacks rise farther east, beyond the Black River valley, the Catskills stand in south-eastern New York, and the Pocono Plateau in north-eastern Pennsylvania."
+    },
+    "why": "Only a local name decided, and the Adirondacks fitted as well. The name is now told, with its place, and the question is why its snow is so heavy: Toronto across the lake is the comparison, and the wind, the latitude and the unfrozen lake each shut out a wrong choice."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The Adirondacks are forested, snowy and east of Lake Ontario, and are the only name of the four that most students know in that place. Say that this is a flat-topped upland in New York between the lake and the higher Adirondacks, and give its odd name a hook."
+  }
+ },
+ "f3777e85d0": {
+  "first": {
+   "question": "One belt of American storm country got its nickname in 1971 from the head of the National Severe Storms Forecast Center. Thick forests, rolling hills and curtains of rain often hide the worst of its storms from view, many of them strike after dark, and they come in late autumn and winter as well as in spring. Which belt is it?",
+   "answer": "Dixie Alley",
+   "choices": [
+    "Dixie Alley",
+    "Tornado Alley",
+    "Hail Alley",
+    "Hurricane Alley"
+   ],
+   "context": "Allen Pearson, head of the National Severe Storms Forecast Center, named Dixie Alley in 1971, after a tornado outbreak killed more than a hundred people across the Mississippi Delta; the belt reaches across the Deep South from eastern Texas and Arkansas to Alabama and Georgia, and its tornadoes are most common in early spring and late autumn. Tornado Alley lies farther west, its tornadoes coming mostly in late spring and early summer; Hail Alley lies where Colorado, Nebraska and Wyoming meet, and Hurricane Alley over the warm Atlantic, whose hurricane season ends with November."
+  },
+  "first_hash": "f2b10bd160",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f2b10bd160",
+    "was": {
+     "question": "One belt of American storm country got its nickname in 1971 from the head of the National Severe Storms Forecast Center. Thick forests, rolling hills and curtains of rain often hide the worst of its storms from view, many of them strike after dark, and they come in late autumn and winter as well as in spring. Which belt is it?",
+     "answer": "Dixie Alley",
+     "choices": [
+      "Dixie Alley",
+      "Tornado Alley",
+      "Hail Alley",
+      "Hurricane Alley"
+     ],
+     "context": "Allen Pearson, head of the National Severe Storms Forecast Center, named Dixie Alley in 1971, after a tornado outbreak killed more than a hundred people across the Mississippi Delta; the belt reaches across the Deep South from eastern Texas and Arkansas to Alabama and Georgia, and its tornadoes are most common in early spring and late autumn. Tornado Alley lies farther west, its tornadoes coming mostly in late spring and early summer; Hail Alley lies where Colorado, Nebraska and Wyoming meet, and Hurricane Alley over the warm Atlantic, whose hurricane season ends with November."
+    },
+    "why": "The stem said only \"storms\" and never where. It now says tornadoes, and places the belt in the Deep South; Hail Alley and Hurricane Alley, dead once the storms are named, give way to two real tornado belts."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the storms are tornadoes and that the belt lies in the South, away from the open plains. The choices turn on the sort of storm (hurricane, tornado, hail), yet the stem says only 'storms'."
+  }
+ }
+}
