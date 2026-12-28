@@ -270,3 +270,6 @@ F53. QUOTATIONS. Popper, The Poverty of Historicism (archive.org scan). Preface:
 
 F54. QUOTATION (Thesis III, W. Lough's translation): "The materialist doctrine concerning the changing of circumstances and upbringing forgets that circumstances are changed by men and that it is essential to educate the educator himself. This doctrine must, therefore, divide society into two parts, one of which is superior to society. The coincidence of the changing of circumstances and of human activity or self-changing can be conceived and rationally understood only as revolutionary practice." Engels's 1888 version adds Robert Owen as the example.
     https://www.marxists.org/archive/marx/works/1845/theses/theses.htm ; https://www.marxists.org/archive/marx/works/1845/theses/engels.htm
+
+F55. Marx agreed that circumstances shape people: "circumstances make men just as much as men make circumstances" (The German Ideology, 1845-46, with Engels, Part I B).
+    https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm

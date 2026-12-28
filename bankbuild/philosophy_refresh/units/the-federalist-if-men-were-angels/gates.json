@@ -1,11 +1,28 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 663df8dc81: no scene reader has read this stem",
+  "SCENE 663df8dc81: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 65ae659388: no scene reader has read this stem",
+  "SCENE 65ae659388: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 352fc5c6fa: no scene reader has read this stem",
+  "SCENE 352fc5c6fa: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 6d3cdc9308: no scene reader has read this stem",
+  "SCENE 6d3cdc9308: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE e9582b6bc7: no scene reader has read this stem",
+  "SCENE e9582b6bc7: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 23a12e1696: no scene reader has read this stem",
+  "SCENE 23a12e1696: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE cff208c771: no scene reader has read this stem",
+  "SCENE cff208c771: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
-  "063c2ddd07": {
+  "663df8dc81": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(101>85)"
+   ],
    "flag": []
   },
   "02cfc43c8e": {
@@ -16,31 +33,36 @@
    ],
    "flag": []
   },
-  "7fc926f449": {
+  "65ae659388": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(85>70)"
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
+    "voice: too_long(142>85)"
    ],
    "flag": []
   },
-  "a88a287b87": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "014d476fa7": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "0275020e93": {
+  "352fc5c6fa": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(30<40)"
+    "voice: too_long(90>85)"
+   ],
+   "flag": []
+  },
+  "6d3cdc9308": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(128>85)"
+   ],
+   "flag": []
+  },
+  "e9582b6bc7": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(116>85)"
    ],
    "flag": []
   },
@@ -52,10 +74,12 @@
    ],
    "flag": []
   },
-  "4347067b7f": {
+  "23a12e1696": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(119>85)"
+   ],
    "flag": []
   },
   "48d652a63f": {
@@ -64,14 +88,14 @@
    "info": [],
    "flag": []
   },
-  "a745a677c3": {
+  "cff208c771": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(36<40)"
+    "voice: too_long(104>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 14
 }

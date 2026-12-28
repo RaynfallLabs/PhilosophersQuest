@@ -1,6 +1,18 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 9f16acbf56: no scene reader has read this stem",
+  "SCENE 6f50855561: no scene reader has read this stem",
+  "SCENE c27d8b9dac: no scene reader has read this stem",
+  "SCENE 16c24f15d2: no scene reader has read this stem",
+  "SCENE 16c24f15d2: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 70b593f28d: no scene reader has read this stem",
+  "SCENE 70b593f28d: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 7ca9b0fddc: no scene reader has read this stem",
+  "SCENE 7ca9b0fddc: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE ab64cbb00b: no scene reader has read this stem",
+  "SCENE ab64cbb00b: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
   "2dbfe9eb99": {
    "fail": [],
@@ -8,28 +20,37 @@
    "info": [],
    "flag": []
   },
-  "13c6a15274": {
+  "9f16acbf56": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
+    "voice: too_long(88>85)"
+   ],
    "flag": []
   },
-  "67aac8e2d8": {
+  "6f50855561": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(100>85)"
+   ],
    "flag": []
   },
-  "71c793c1c3": {
+  "c27d8b9dac": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(107>85)"
+   ],
    "flag": []
   },
-  "c90859f3cf": {
+  "16c24f15d2": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(94>85)"
+   ],
    "flag": []
   },
   "a94cd8c136": {
@@ -38,11 +59,11 @@
    "info": [],
    "flag": []
   },
-  "4bc571f209": {
+  "70b593f28d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(72>70)"
+    "voice: too_long(112>85)"
    ],
    "flag": []
   },
@@ -54,20 +75,22 @@
    ],
    "flag": []
   },
-  "e17106ecc4": {
+  "7ca9b0fddc": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(28<40)"
+    "voice: too_long(92>85)"
    ],
    "flag": []
   },
-  "ee12cef614": {
+  "ab64cbb00b": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(109>85)"
+   ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 11
 }

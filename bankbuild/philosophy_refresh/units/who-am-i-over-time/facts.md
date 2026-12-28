@@ -190,3 +190,6 @@ F43. QUOTATION. Reid on first principles. "Before men can reason together, they 
 
 F44. The ship of Theseus before Hobbes. Plutarch, Life of Theseus 23.1: the Athenians preserved the ship "down to the time of Demetrius Phalereus" (about 317-307 BC), took away the old timbers and put in sound ones, and the philosophers disputed, "some declaring that it remained the same, others that it was not the same vessel" (famous-greek-puzzles F6-F7). Theseus is a hero of legend, so a stem says that the Athenians "were said to have kept" his ship. That the sameness lies in the form is the second opinion that Hobbes lists and refutes (F29).
     https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Theseus*.html ; https://en.wikipedia.org/wiki/Ship_of_Theseus
+
+F45. What Reid went back to question. The model of the mind "offered by Locke", kept in outline by Berkeley and Hume: when a man thinks of an apple, what he perceives is an idea of an apple, for "mental phenomena are perceptions of mental objects". Reid called it the theory of ideas. In plain words: the mind has nothing before it but its own ideas.
+    https://plato.stanford.edu/entries/reid/

@@ -8,19 +8,20 @@
    "info": [],
    "flag": []
   },
-  "c059cbf54b": {
+  "cc4e230e94": {
    "fail": [],
    "warn": [],
    "info": [
-    "forcing_constraint: forcing_constraint: stem too short (102 chars, need 150)",
-    "voice: short(19<40)"
+    "voice: too_long(112>85)"
    ],
    "flag": []
   },
-  "e6311f3ffb": {
+  "699f4ba03b": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(124>85)"
+   ],
    "flag": []
   },
   "ef9206b593": {
@@ -35,11 +36,11 @@
    "info": [],
    "flag": []
   },
-  "e3023df2ed": {
+  "6a24d1644e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(34<40)"
+    "voice: too_long(111>85)"
    ],
    "flag": []
   },
@@ -49,11 +50,11 @@
    "info": [],
    "flag": []
   },
-  "ab28b9eceb": {
+  "e9ca759d19": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(74>70)"
+    "voice: too_long(123>85)"
    ],
    "flag": []
   },

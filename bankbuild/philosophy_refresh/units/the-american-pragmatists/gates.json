@@ -1,67 +1,79 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 3c0b66a870: no scene reader has read this stem",
+  "SCENE 3c0b66a870: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
-  "6b871a0271": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "0b79be1f27": {
+  "4cc43e9aeb": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(84>70)"
+    "voice: too_long(121>85)"
    ],
    "flag": []
   },
-  "2cda5c9f88": {
+  "dde625b3f3": {
    "fail": [],
    "warn": [],
    "info": [
-    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
-    "voice: short(30<40)"
+    "voice: too_long(89>85)"
    ],
    "flag": []
   },
-  "45c1bc056c": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "02ef69d833": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "a7edcfd33a": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "51192ec522": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "4c2767bf45": {
+  "143c26b58f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(28<40)"
+    "voice: too_long(141>85)"
    ],
    "flag": []
   },
-  "036dcd89fa": {
+  "3a5ff90ce0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(36<40)"
+    "voice: too_long(108>85)"
+   ],
+   "flag": []
+  },
+  "3c0b66a870": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(180>85)"
+   ],
+   "flag": []
+  },
+  "89f067f889": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(134>85)"
+   ],
+   "flag": []
+  },
+  "e80b3d0ef6": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(138>85)"
+   ],
+   "flag": []
+  },
+  "b4289b0770": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(107>85)"
+   ],
+   "flag": []
+  },
+  "859087454c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(109>85)"
    ],
    "flag": []
   },
@@ -72,5 +84,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 2
 }

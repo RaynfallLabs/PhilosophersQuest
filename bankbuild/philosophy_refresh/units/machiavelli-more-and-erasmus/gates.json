@@ -10,12 +10,10 @@
    ],
    "flag": []
   },
-  "975a047738": {
+  "3f9cd37510": {
    "fail": [],
    "warn": [],
-   "info": [
-    "voice: short(23<40)"
-   ],
+   "info": [],
    "flag": []
   },
   "ec5e9774c9": {
@@ -32,11 +30,11 @@
    ],
    "flag": []
   },
-  "567fd451be": {
+  "0b3d38df77": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(29<40)"
+    "voice: too_long(89>85)"
    ],
    "flag": []
   },
@@ -56,16 +54,20 @@
    ],
    "flag": []
   },
-  "4c2db7235f": {
+  "25159704da": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(106>85)"
+   ],
    "flag": []
   },
-  "b6d260c76d": {
+  "08a3cb3bf2": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(81>70)"
+   ],
    "flag": []
   },
   "08f01b5d65": {

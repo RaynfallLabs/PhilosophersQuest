@@ -36,19 +36,19 @@
    "info": [],
    "flag": []
   },
-  "2658e25521": {
+  "ec39ca6068": {
    "fail": [],
    "warn": [],
    "info": [
-    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)"
+    "voice: too_long(75>60)"
    ],
    "flag": []
   },
-  "d8af6ac9c1": {
+  "f57e3ccf86": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(48>45)"
+    "voice: too_long(78>60)"
    ],
    "flag": []
   },
@@ -66,16 +66,20 @@
    "info": [],
    "flag": []
   },
-  "418d7a7ed6": {
+  "76fc1c56a8": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(72>60)"
+   ],
    "flag": []
   },
-  "d7913f7fe2": {
+  "194ff4b0dd": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(78>60)"
+   ],
    "flag": []
   }
  },

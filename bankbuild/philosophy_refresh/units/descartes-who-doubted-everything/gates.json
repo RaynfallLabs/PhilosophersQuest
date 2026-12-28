@@ -1,6 +1,19 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 0f784d4199: no scene reader has read this stem",
+  "SCENE 0f784d4199: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 2dd425801a: no scene reader has read this stem",
+  "SCENE 2dd425801a: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 9b77c7f78c: no scene reader has read this stem",
+  "SCENE 9b77c7f78c: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE eee5e52cb2: no scene reader has read this stem",
+  "SCENE eee5e52cb2: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE c16cd7176b: no scene reader has read this stem",
+  "SCENE c16cd7176b: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 0b7636d032: no scene reader has read this stem",
+  "SCENE 0b7636d032: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
   "8c81919999": {
    "fail": [],
@@ -8,24 +21,28 @@
    "info": [],
    "flag": []
   },
-  "2ad41a96a1": {
+  "0f784d4199": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(23<25)"
+    "voice: too_long(68>60)"
    ],
    "flag": []
   },
-  "9b28a5964f": {
+  "2dd425801a": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(63>60)"
+   ],
    "flag": []
   },
-  "13136f91de": {
+  "9b77c7f78c": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(73>60)"
+   ],
    "flag": []
   },
   "5cfcdfda66": {
@@ -34,11 +51,11 @@
    "info": [],
    "flag": []
   },
-  "b48c69f655": {
+  "eee5e52cb2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(48>45)"
+    "voice: too_long(75>60)"
    ],
    "flag": []
   },
@@ -56,18 +73,22 @@
    "info": [],
    "flag": []
   },
-  "b637d3d7ab": {
+  "c16cd7176b": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(61>60)"
+   ],
    "flag": []
   },
-  "b8fe4fff38": {
+  "0b7636d032": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(80>60)"
+   ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 12
 }
