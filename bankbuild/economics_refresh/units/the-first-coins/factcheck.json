@@ -1,0 +1,542 @@
+{
+ "unit": "the-first-coins",
+ "questions": {
+  "12f8cad2fd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the three moneys are named for a weight of silver or gold once paid on a scale (pound: Latin libra pondo, a pound weight of silver)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pound_sterling",
+     "note": ""
+    },
+    {
+     "claim": "Key, shekel: a weight of silver from about 3000 BC (the word is found about 2150 BC), money of Israel today",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shekel",
+     "note": ""
+    },
+    {
+     "claim": "Key, peso: Spanish for weight; in Spain the castellano or peso was a weight of about 4.6 grams of gold, and early Mexico paid by weighed metal ('al peso', 'peso de oro') before the name passed to a coin",
+     "result": "ok",
+     "source": "https://expansion.mx/tendencias/2023/12/13/por-que-se-llama-peso-moneda-mexicana",
+     "note": "A better source than the fact sheet's weak page; BBC Mundo's account says the same: https://www.prensalibre.com/?p=2111930"
+    },
+    {
+     "claim": "Wrong: the first coins weighed a pound (the largest Phanes coins weigh 14.1 grams)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phanes_coins",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: coins used as shop weights gave the names (the shekel weight is some 1,500 years or more older than any coin)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shekel",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: goods swapped for goods of equal weight (all three names go back to weights of silver or gold)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shekel",
+     "note": ""
+    },
+    {
+     "claim": "Context: Abraham weighs out 400 shekels of silver for the burial cave (Genesis 23:16)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Genesis%2023%3A15-16&version=KJV",
+     "note": ""
+    },
+    {
+     "claim": "Context: 240 silver pennies from one pound of silver",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pound_sterling",
+     "note": ""
+    },
+    {
+     "claim": "Context: big sums were sometimes weighed instead of counted (Domesday, royal manors above all)",
+     "result": "ok",
+     "source": "https://sites.google.com/site/domesdaymaterials/domesday-book/data-terminology/money-values/weighed",
+     "note": ""
+    }
+   ]
+  },
+  "ed5c708791": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the stamp was meant to vouch for the metal, so the coin could pass without weighing and testing",
+     "result": "ok",
+     "source": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+     "note": "The British Museum says the same of the Phanes coin: early designs look like seals and were probably a guarantee of the metal: https://artsandculture.google.com/asset/electrum-stater-inscribed-with-the-name-of-phanes/eQGeTjUPnu5aCA"
+    },
+    {
+     "claim": "Before coins, electrum was weighed and its quality judged by the streak on a touchstone",
+     "result": "ok",
+     "source": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+     "note": ""
+    },
+    {
+     "claim": "About 600 BC; the lion was the badge of Lydia's kings; among the oldest coins known",
+     "result": "ok",
+     "source": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+     "note": "Kroll puts the first coins in the 600s BC and the Phanes coins are dated 625 to 600 BC; 'about 600 BC' fits the brief and the usual schoolbook date."
+    },
+    {
+     "claim": "A stag and 'I am the badge of Phanes'; likely struck at Ephesus, a Greek town",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phanes_coins",
+     "note": ""
+    },
+    {
+     "claim": "Phanes was probably a rich man whom people there knew",
+     "result": "ok",
+     "source": "https://artsandculture.google.com/asset/electrum-stater-inscribed-with-the-name-of-phanes/eQGeTjUPnu5aCA",
+     "note": "Who he was is not certain; the stem's 'probably' is needed and is there."
+    },
+    {
+     "claim": "Wrong choices: to get it back, to show his riches far away, to keep strangers from spending it: no source gives any of these",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phanes_coins",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: 'to save the trouble of weighing' (Aristotle, Politics I.9, Jowett)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Aristotle/politics.1.one.html",
+     "note": ""
+    }
+   ]
+  },
+  "75f068a690": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: it was hard to tell how much gold and how much silver was in an electrum coin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Croeseid",
+     "note": "Wikipedia (Croeseid, Electrum), Grokipedia (Croeseid) and Kroll agree: the mix varied and could be thinned with silver, so electrum was unreliable."
+    },
+    {
+     "claim": "Lydians took the coins at the set price; the overvaluation kept them from passing outside Lydia; Croesus's pure coins 'traveled widely'",
+     "result": "ok",
+     "source": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+     "note": ""
+    },
+    {
+     "claim": "About 550 BC, Croesus, gold and silver parted",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Croeseid",
+     "note": "Some pages allow a date as early as the 570s; 'about 550 BC' is the common one."
+    },
+    {
+     "claim": "Wrong: electrum wore away too fast (it was harder and more durable than gold)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Electrum",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: cost too much to make (electrum came ready mixed; parting it was the extra work)",
+     "result": "ok",
+     "source": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: worth less than plain silver (about 54 percent gold, so worth far more)",
+     "result": "ok",
+     "source": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+     "note": ""
+    },
+    {
+     "claim": "Context: tests find about 54 percent gold; valued as if about 73 percent",
+     "result": "ok",
+     "source": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+     "note": ""
+    },
+    {
+     "claim": "Context: lumps of one weight can hold very different amounts of gold (natural alloys run from 40 to 80 percent gold)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Croeseid",
+     "note": ""
+    }
+   ]
+  },
+  "f9da951713": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the owl kept its weight (about 17.2 grams) and purity (seldom under 95 percent silver)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tetradrachm",
+     "note": ""
+    },
+    {
+     "claim": "Owls were taken in Egypt and Syria",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tetradrachm",
+     "note": ""
+    },
+    {
+     "claim": "Athens lost the war in 404 BC and its empire, and its coins stayed a trusted international currency",
+     "result": "ok",
+     "source": "https://slll.cass.anu.edu.au/classics-museum/catalogue/objects/tetradrachmon-athens-201402",
+     "note": ""
+    },
+    {
+     "claim": "Xenophon, about 355 BC: most ports' money has no circulation in other states; those who carry silver out of Athens make a profit wherever they sell it",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0032/tlg011/perseus-eng2/3.1-3.7",
+     "note": "404 to 355 is 49 years: 'about fifty' holds."
+    },
+    {
+     "claim": "Wrong: the owl was the biggest silver coin (Syracuse's ten-drachma coins weigh about 43 grams)",
+     "result": "ok",
+     "source": "https://silver.kbr.be/Syracuse,_silver,_decadrachms_(charioteer_driving_quadriga/Arethusa_with_four_dolphins)_(466-465_BCE)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: no more were being made (minting stopped at the end of the war and began again about 393 BC; large reminting about 353 BC)",
+     "result": "ok",
+     "source": "https://coinweek.com/ancient-coins/the-tetradrachms-of-athens-",
+     "note": "True for the time of Xenophon's words, which is what the stem asks."
+    },
+    {
+     "claim": "Wrong: the owl's goddess was prayed to by all (Egypt and Syria had their own gods; no source gives this as the reason)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tetradrachm",
+     "note": ""
+    },
+    {
+     "claim": "Context: rich mines at Laurion; merchants could leave Athens with silver but had to spend the money of other ports",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0032/tlg011/perseus-eng2/3.1-3.7",
+     "note": ""
+    },
+    {
+     "claim": "Context: Egypt made copies of the owl",
+     "result": "ok",
+     "source": "https://canterbury.ac.nz/about-uc/what-we-do/uc-in-the-community/exhibitions-and-collections/we-could-be-heroes/the-gods--/athena/silver-tetradrachm---side-a",
+     "note": ""
+    }
+   ]
+  },
+  "f7c87196d8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the cut was made to see whether the coin was solid silver or plated",
+     "result": "ok",
+     "source": "https://slll.cass.anu.edu.au/classics-museum/catalogue/objects/tetradrachmon-athens-201402",
+     "note": "Wikipedia (Tetradrachm, Fourree) agrees."
+    },
+    {
+     "claim": "A museum in Australia holds an Athenian owl of about 430 BC with a test cut on the back",
+     "result": "ok",
+     "source": "https://slll.cass.anu.edu.au/classics-museum/catalogue/objects/tetradrachmon-athens-201402",
+     "note": ""
+    },
+    {
+     "claim": "'someone put a chisel to the back of it and struck hard, and a deep gash runs across it'",
+     "result": "uncertain",
+     "source": "https://slll.cass.anu.edu.au/classics-museum/catalogue/objects/tetradrachmon-athens-201402",
+     "note": "The catalogue says only 'This piece exhibits a test cut on the reverse.' It does not name a chisel, a hard blow, the depth, or a cut that runs across the coin. Chisel or knife cuts are documented for such owls in general (van Alfen), not for this one. Fix: 'But someone made a deep cut in the back of it on purpose', or look at the museum's photograph of the reverse (linked on that page) and keep only what it shows."
+    },
+    {
+     "claim": "Many more Athenian coins with such cuts come from Middle Eastern hoards",
+     "result": "ok",
+     "source": "https://www.academia.edu/294956/",
+     "note": "Search extract only (the page refuses a fetch): van Alfen says real owls and copies in these hoards were 'validated by chisel or knife cuts'. The museum's own sentence is about coins in general, not Athenian ones, so cite van Alfen and Wikipedia (Tetradrachm: many owls bear test cuts)."
+    },
+    {
+     "claim": "Wrong: to show a tax had been paid; to spoil the coin for a thief: no source gives either",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tetradrachm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: to make them easier to break up for small change (the sources give testing as the purpose of these cuts, and the stem says the coins were kept whole)",
+     "result": "ok",
+     "source": "https://slll.cass.anu.edu.au/classics-museum/catalogue/objects/tetradrachmon-athens-201402",
+     "note": ""
+    },
+    {
+     "claim": "Context: cheats covered cheap metal with a thin skin of silver; a cut showed the inside",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fourr%C3%A9e",
+     "note": ""
+    }
+   ]
+  },
+  "12f94cc864": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: few of the hand-made coins were quite round (Macaulay: 'few pieces were exactly round; and the rims were not marked')",
+     "result": "ok",
+     "source": "https://m.e-book.qq.com/read/1000804703/1034",
+     "note": ""
+    },
+    {
+     "claim": "Clipping was high treason in England, and slivers were melted down",
+     "result": "ok",
+     "source": "https://m.e-book.qq.com/read/1000804703/1034",
+     "note": "Melting: https://en.wikipedia.org/wiki/Methods_of_coin_debasement . That page credits marked edges to Newton, which is wrong; the draft rightly does not."
+    },
+    {
+     "claim": "Hand-made with shears and hammer",
+     "result": "ok",
+     "source": "https://m.e-book.qq.com/read/1000804703/1034",
+     "note": ""
+    },
+    {
+     "claim": "'In the 1660s the Royal Mint ... began to make them with machines'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Eloy_Mestrelle",
+     "note": "True of the lasting change (1662), but not of the first machine-made coins: Eloy Mestrelle struck them at the Mint in the Tower from 1560 or 1561 for about ten years, and Briot made more in the 1630s. Fix: 'In the 1660s the Royal Mint, where England's coins are made, gave up the hammer for machines.'"
+    },
+    {
+     "claim": "Clippers left the machine-made coins alone (Lowndes, 1695: never practised on the milled money, for its thickness and edging)",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01848",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: softer silver (old and new were both sterling)",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01848",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: more silver in them than the new ones",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01848",
+     "note": "False as the cause, and false of coins made from 1601 on (62 shillings to the pound weight, as in 1695). Elizabeth's coins of 1560 to 1601 (60 shillings to the pound) began about 3 percent heavier, so the choice is a little true of the oldest coins. It does not answer what made them easy to clip; no change needed."
+    },
+    {
+     "claim": "Wrong: the law did not guard coins of old kings (men were hanged for clipping those very coins)",
+     "result": "ok",
+     "source": "https://m.e-book.qq.com/read/1000804703/1034",
+     "note": ""
+    },
+    {
+     "claim": "Context: letters or ridges on the edges of the new coins (king's warrant, May 17, 1662)",
+     "result": "ok",
+     "source": "https://hf-web-mint2.history.ox.ac.uk/transcriptions/normalised/MINT00736",
+     "note": ""
+    },
+    {
+     "claim": "Context: bags weighed in 1695, nearly half the silver gone",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01848",
+     "note": "Worked out: 113,771 of 221,418 ounces, so 48.6 percent gone. Lowndes says 'near one Half'."
+    },
+    {
+     "claim": "Context: buyer and seller had first to settle what the coins were worth",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01848",
+     "note": ""
+    }
+   ]
+  },
+  "9780548814": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: ridges guarded silver coins, since a shaved coin showed it; copper gave no reason to clip",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Reeding",
+     "note": ""
+    },
+    {
+     "claim": "First dimes and quarters 1796, silver (89.2 percent), ridged edges",
+     "result": "ok",
+     "source": "https://www.pcgs.com/coinfacts/coin/4461",
+     "note": "Quarter: https://www.pcgs.com/setregistry/mycoinfacts/1796-25c/682406 , also ridged."
+    },
+    {
+     "claim": "Cents were copper with smooth edges",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Large_cent",
+     "note": "True in 1796. The cents of 1793 to 1795 had words on the edge (ONE HUNDRED FOR A DOLLAR), dropped in 1795 when the cent was made thinner. The stem speaks of 1796, so it stands; do not add 'always'."
+    },
+    {
+     "claim": "No silver in any of these coins now (since the Coinage Act of 1965); edges the same",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dime_(United_States_coin)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: ridges keep a soft coin from bending: no source gives this",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Reeding",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: copper too hard to ridge (the Mint pressed words into copper cents, and four ridged cents of 1795 are known)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Large_cent",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: ridges would not have lasted on copper: no source gives this; the reason given is that nobody gained by clipping it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Reeding",
+     "note": ""
+    },
+    {
+     "claim": "Context: letters or ridges on England's machine-made coins since the 1660s; Latin 'an ornament and a safeguard'",
+     "result": "ok",
+     "source": "https://www.royalmintmuseum.org.uk/journal/british-monarchs/charles-ii/",
+     "note": ""
+    }
+   ]
+  },
+  "b22ed088f9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Newton wrote that the reward of forty pounds a head had made courts and juries 'so averse from beleiving witnesses'",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT00842",
+     "note": ""
+    },
+    {
+     "claim": "'Anyone whose word in court got one of them found guilty would be paid forty pounds'",
+     "result": "error",
+     "source": "https://www.british-history.ac.uk/statutes-realm/vol6/pp598-600",
+     "note": "The Act (6 and 7 William III, chapter 17, section 8) paid the person who should 'apprehend and take' the offender AND 'prosecute' him until he was convicted; the judge had to certify both, and shared the sum out if several claimed it. A witness's word alone did not earn it. Fix: 'Anyone who caught one of them and got him found guilty in court would be paid forty pounds'. The key still follows, since the man who claimed the money also spoke in court."
+    },
+    {
+     "claim": "The Act passed in 1695 (royal assent May 3, 1695)",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01096",
+     "note": "Haynes there says 40 shillings; the Act itself says forty pounds, so the draft is right."
+    },
+    {
+     "claim": "More than a laborer's family earned in two years (Gregory King: 15 pounds a year)",
+     "result": "ok",
+     "source": "https://www.york.ac.uk/depts/maths/histstat/king.htm",
+     "note": "40 / 15 = 2.7 years."
+    },
+    {
+     "claim": "Newton was Warden from spring 1696, and wrote this about summer 1696",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT00842",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: witnesses held out for more; too many witnesses to hear; jurors angry at no pay: the letter gives none of these",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT00842",
+     "note": "The letter's other complaint is that sheriffs were readier to pick bad juries; no choice says so."
+    },
+    {
+     "claim": "Context quotation 'swearing for money'; he asked to be let off, and went on",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT00842",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'The reward was meant to bring witnesses to court'",
+     "result": "ok",
+     "source": "https://www.british-history.ac.uk/statutes-realm/vol6/pp598-600",
+     "note": "Mend with the stem: 'The reward was meant to get more of the guilty caught, but it gave liars a reason to come to court too.'"
+    }
+   ]
+  },
+  "67e61d6d12": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the money went on hunting coiners, among informers and prisoners",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT00932",
+     "note": "Newton: 'The prosecution of Coyners during the three last years having put me to various small expenses in coach-hire & at Taverns & Prisons & other places.' That he met witnesses and informers in such places: https://www.technologyreview.com/2009/06/23/212346/paper-trail/"
+    },
+    {
+     "claim": "October 1, 1699; he could not swear to an account; 120 pounds",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT00932",
+     "note": ""
+    },
+    {
+     "claim": "Famous for gravity by 1696 (Principia, 1687); Warden in 1696",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Isaac_Newton",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: weighing coins, teaching people to tell false coins, handing out new coins: his paper names only the prosecution of coiners",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT00932",
+     "note": ""
+    },
+    {
+     "claim": "Context: five pounds to Humphrey Hall for a suit of clothes, to mix with a gang of coiners",
+     "result": "ok",
+     "source": "https://newtonproject.ox.ac.uk/view/texts/normalized/MINT00855",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'He questioned more than a hundred witnesses and suspects himself'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Later_life_of_Isaac_Newton",
+     "note": "The page counts more than 100 cross-examinations, June 1698 to Christmas 1699, not people; another page says some 200. Closer to the source, if the lead wants it: 'He questioned witnesses and suspects himself, more than a hundred times in a year and a half.'"
+    },
+    {
+     "claim": "Newton in disguise is not used in the question",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Isaac_Newton",
+     "note": "Grokipedia states it; I found no paper of his that does. Rightly left out."
+    }
+   ]
+  },
+  "7e4c75b148": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he promised Thomas Holloway tools out of the Tower (the Mint) once he was supervisor",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01101",
+     "note": "Newton says the same (MINT01868). Both are the Mint's own men; the claim is theirs."
+    },
+    {
+     "claim": "1697; he offered to show how easily the new money could be copied, and did trials before the members, who were satisfied of his skill",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01101",
+     "note": "Date: the committee's order is of February 15, 1697, and it reported for him on April 8, 1697: https://newtonproject.ox.ac.uk/catalogue/record/MINT00843"
+    },
+    {
+     "claim": "He would show a better way if made a supervisor of the Mint",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01101",
+     "note": ""
+    },
+    {
+     "claim": "He had made false coins for years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Chaloner",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: teach the Mint to make coins easy to copy; a pardon for both; honest work for the partner: neither Haynes nor Newton reports any of these",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01868",
+     "note": "Newton's charge is that Holloway would copy Chaloner's own new money with the Mint's tools, not that the new coins would be made easy to copy."
+    },
+    {
+     "claim": "Context: Newton would not let him in (he pleaded his oath)",
+     "result": "ok",
+     "source": "https://newtonandthemint.history.ox.ac.uk/transcriptions/normalised/MINT01868",
+     "note": ""
+    },
+    {
+     "claim": "Context: eight witnesses; hanged in March 1699",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Chaloner",
+     "note": "March 22, 1699 on both encyclopedias; 'March 1699' is safe."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every key is true and every wrong choice is wrong. One error and two uncertain points, all in the wording of stems: who earned the forty pounds (b22ed088f9), the look of the cut on the Australian museum's owl (f7c87196d8), and 'began to make them with machines' (12f94cc864). Each has a fix of about the same length. The quotations are all documented. Not opened: the US Mint's page on ridges and van Alfen's article (both refuse a fetch; search extracts only)."
+}
