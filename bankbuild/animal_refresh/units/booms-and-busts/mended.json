@@ -1,0 +1,218 @@
+{
+ "042db66cb7": {
+  "first": {
+   "question": "For years at a time, desert locusts live scattered and few across the deserts of North Africa and Arabia, each one keeping to itself. Then, in some years, their numbers explode into swarms of billions. What sets off the boom?",
+   "answer": "A rare spell of heavy rain",
+   "choices": [
+    "A rare spell of heavy rain",
+    "New crop fields close by",
+    "Fewer birds around to eat them",
+    "A hot, cloudless summer"
+   ],
+   "context": "Rare heavy rain dampens the sand, where the females lay their eggs, and turns the desert green with plants for the young hoppers, so their numbers can grow thousands of times over in nine months. Crops are what the swarms eat later, and birds eat locusts, but too few to hold a boom back. When the desert dries out again, the numbers fall as locusts die or fly away."
+  },
+  "first_hash": "e6e90824be",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e6e90824be",
+    "was": {
+     "question": "For years at a time, desert locusts live scattered and few across the deserts of North Africa and Arabia, each one keeping to itself. Then, in some years, their numbers explode into swarms of billions. What sets off the boom?",
+     "answer": "A rare spell of heavy rain",
+     "choices": [
+      "A rare spell of heavy rain",
+      "New crop fields close by",
+      "Fewer birds around to eat them",
+      "A hot, cloudless summer"
+     ],
+     "context": "Rare heavy rain dampens the sand, where the females lay their eggs, and turns the desert green with plants for the young hoppers, so their numbers can grow thousands of times over in nine months. Crops are what the swarms eat later, and birds eat locusts, but too few to hold a boom back. When the desert dries out again, the numbers fall as locusts die or fly away."
+    },
+    "why": "The stem never said what locusts need to breed; damp sand and green leaves are moved forward, and the crop fields (which have both) are changed for a drought."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Heat, new fields or fewer birds could each be meant. Say what locusts need in order to breed: damp sand for their eggs and fresh green leaves for the hoppers, both of which a desert hardly ever has."
+  }
+ },
+ "b2332db095": {
+  "first": {
+   "question": "On the mountain heaths of Norway and Sweden, Norway lemmings rise to huge numbers every few years, then crash. Biologists who study these booms find that one season of the year decides whether a peak year comes. Which season?",
+   "answer": "Winter, under the snow",
+   "choices": [
+    "Winter, under the snow",
+    "Spring, as the snow melts",
+    "Summer, in the long days",
+    "Autumn, as the seeds ripen"
+   ],
+   "context": "Lemmings do not hibernate: all winter they live in snug spaces between the ground and the snow, feeding and raising young. Biologists have found that the steep climbs to a peak come from breeding through the winter, and winters of icy, crusted snow are thought to stop a boom."
+  },
+  "first_hash": "219f6535d3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "219f6535d3",
+    "was": {
+     "question": "On the mountain heaths of Norway and Sweden, Norway lemmings rise to huge numbers every few years, then crash. Biologists who study these booms find that one season of the year decides whether a peak year comes. Which season?",
+     "answer": "Winter, under the snow",
+     "choices": [
+      "Winter, under the snow",
+      "Spring, as the snow melts",
+      "Summer, in the long days",
+      "Autumn, as the seeds ripen"
+     ],
+     "context": "Lemmings do not hibernate: all winter they live in snug spaces between the ground and the snow, feeding and raising young. Biologists have found that the steep climbs to a peak come from breeding through the winter, and winters of icy, crusted snow are thought to stop a boom."
+    },
+    "why": "One of four seasons could not be reasoned to, and the answer only raised a why; the stem now tells that the climb comes in winter and asks what the lemmings do under the snow (key changed, same fact)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the animal is and how it lives through the year: a small, plump rodent, kin of voles, that never sleeps the winter away, stores no food, and can go on having litters in any season so long as it is warm and hidden from foxes and owls. As it stands all four seasons fit, and spring or summer fits best."
+  }
+ },
+ "33b25a2090": {
+  "first": {
+   "question": "Snowy owls nest on the Arctic tundra and feed their chicks mostly on lemmings, whose numbers rise and crash from year to year. In some winters, large numbers of snowy owls turn up far to the south, some as far as Texas. What usually happened on the tundra the summer before?",
+   "answer": "Lemmings boomed, and owls had many young",
+   "choices": [
+    "Lemmings boomed, and owls had many young",
+    "Lemmings crashed, and owls went hungry",
+    "Wildfires burned, and owls lost their nests",
+    "Snow lingered, and owls could not nest"
+   ],
+   "context": "In a lemming year snowy owls lay big clutches and raise many young, and many of those young owls fly far south the next winter. Studies found the visitors mostly healthy, not starving: the old idea that hunger after a lemming crash drives them south does not fit."
+  },
+  "first_hash": "a0c72f322a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a0c72f322a",
+    "was": {
+     "question": "Snowy owls nest on the Arctic tundra and feed their chicks mostly on lemmings, whose numbers rise and crash from year to year. In some winters, large numbers of snowy owls turn up far to the south, some as far as Texas. What usually happened on the tundra the summer before?",
+     "answer": "Lemmings boomed, and owls had many young",
+     "choices": [
+      "Lemmings boomed, and owls had many young",
+      "Lemmings crashed, and owls went hungry",
+      "Wildfires burned, and owls lost their nests",
+      "Snow lingered, and owls could not nest"
+     ],
+     "context": "In a lemming year snowy owls lay big clutches and raise many young, and many of those young owls fly far south the next winter. Studies found the visitors mostly healthy, not starving: the old idea that hunger after a lemming crash drives them south does not fit."
+    },
+    "why": "Every clue led to hungry owls; the stem now tells the old belief and the two findings that overturned it (healthy birds, many hatched that summer)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem tells me that lemmings crash and that owls eat them, so hungry owls is the plain reading. Give the fact that settles it: 'Most of the owls that come south are young ones hatched that same summer, and most are in good flesh, not starving.'"
+  }
+ },
+ "a4a5a11a9f": {
+  "first": {
+   "question": "One small bird lives mostly on grass seeds and flies in flocks of millions that can strip a field of ripe grain. Its nesting colonies can hold millions of nests, and it is sometimes called the feathered locust. Which bird is it?",
+   "answer": "The red-billed quelea",
+   "choices": [
+    "The red-billed quelea",
+    "The European starling",
+    "The zebra finch",
+    "The Java sparrow"
+   ],
+   "context": "The red-billed quelea is a small weaver of Africa's dry grasslands that follows the rains to fresh grass seed; after breeding there are sometimes as many as 1.5 billion of them. Zebra finches and Java sparrows also live on seeds, and Java sparrows raid rice fields, but their flocks are far smaller and they do not nest in colonies of millions. Starlings gather in flocks of millions, but they eat mostly insects and other small animals."
+  },
+  "first_hash": "8e32a7d2b9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8e32a7d2b9",
+    "was": {
+     "question": "One small bird lives mostly on grass seeds and flies in flocks of millions that can strip a field of ripe grain. Its nesting colonies can hold millions of nests, and it is sometimes called the feathered locust. Which bird is it?",
+     "answer": "The red-billed quelea",
+     "choices": [
+      "The red-billed quelea",
+      "The European starling",
+      "The zebra finch",
+      "The Java sparrow"
+     ],
+     "context": "The red-billed quelea is a small weaver of Africa's dry grasslands that follows the rains to fresh grass seed; after breeding there are sometimes as many as 1.5 billion of them. Zebra finches and Java sparrows also live on seeds, and Java sparrows raid rice fields, but their flocks are far smaller and they do not nest in colonies of millions. Starlings gather in flocks of millions, but they eat mostly insects and other small animals."
+    },
+    "why": "The stem never said where the bird lives; it now says Africa, and the three wrong birds, none of them at home there, are changed for three that are."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say where it lives: the dry grasslands of Africa south of the Sahara, where it is a dread of millet farmers. Without a place, a Java sparrow in the rice or a flock of starlings fits too."
+  }
+ },
+ "a63e38ff1a": {
+  "first": {
+   "question": "Snow geese grew several times more numerous after the 1970s, fattened each winter on grain left in farm fields. Each spring many of them fly north to nest on the salt marshes along Hudson Bay, and much of that marsh is now bare mud. What do the geese do that leaves the mud bare?",
+   "answer": "They dig up the roots and eat them",
+   "choices": [
+    "They dig up the roots and eat them",
+    "They trample the plants flat as they nest",
+    "They graze every leaf down to the ground",
+    "They bury the plants under droppings"
+   ],
+   "context": "The geese grub: they dig into the wet ground with their bills and pull out the roots and buried stems of the marsh grasses. Grazed grass grows back from its roots, but grubbed plants cannot. The bare mud turns salty, and other birds that nested there have dwindled too."
+  },
+  "first_hash": "91648b2f32",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "91648b2f32",
+    "was": {
+     "question": "Snow geese grew several times more numerous after the 1970s, fattened each winter on grain left in farm fields. Each spring many of them fly north to nest on the salt marshes along Hudson Bay, and much of that marsh is now bare mud. What do the geese do that leaves the mud bare?",
+     "answer": "They dig up the roots and eat them",
+     "choices": [
+      "They dig up the roots and eat them",
+      "They trample the plants flat as they nest",
+      "They graze every leaf down to the ground",
+      "They bury the plants under droppings"
+     ],
+     "context": "The geese grub: they dig into the wet ground with their bills and pull out the roots and buried stems of the marsh grasses. Grazed grass grows back from its roots, but grubbed plants cannot. The bare mud turns salty, and other birds that nested there have dwindled too."
+    },
+    "why": "Cropping every leaf fitted as well; the stem now says that the geese come before any leaf is up and that little grows back where they have fed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the marsh was and what happens after: 'The marsh was once a lawn of grass and sedge, and the geese arrive before any green leaf is up. Where they have fed, nothing sprouts again.' Without that, cropping every leaf to the ground fits as well."
+  }
+ },
+ "cf2701c1c5": {
+  "first": {
+   "question": "A Mormon cricket is a big katydid that cannot fly. In boom years, millions of them march together across the sagebrush of the American West in bands up to 10 kilometres long, covering up to 2 kilometres a day. What keeps each cricket marching forward?",
+   "answer": "Crickets behind it that try to eat it",
+   "choices": [
+    "Crickets behind it that try to eat it",
+    "A leader cricket at the front of the band",
+    "The smell of water from a river far ahead",
+    "Birds diving down on the band from above"
+   ],
+   "context": "Marching crickets run short of protein and salt, and the richest source around is other crickets, so they bite at the ones in front. A cricket that stops moving is likely to be eaten, so each one keeps going to stay ahead of the crickets behind it."
+  },
+  "first_hash": "478f961c0b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "478f961c0b",
+    "was": {
+     "question": "A Mormon cricket is a big katydid that cannot fly. In boom years, millions of them march together across the sagebrush of the American West in bands up to 10 kilometres long, covering up to 2 kilometres a day. What keeps each cricket marching forward?",
+     "answer": "Crickets behind it that try to eat it",
+     "choices": [
+      "Crickets behind it that try to eat it",
+      "A leader cricket at the front of the band",
+      "The smell of water from a river far ahead",
+      "Birds diving down on the band from above"
+     ],
+     "context": "Marching crickets run short of protein and salt, and the richest source around is other crickets, so they bite at the ones in front. A cricket that stops moving is likely to be eaten, so each one keeps going to stay ahead of the crickets behind it."
+    },
+    "why": "Nothing hinted at danger from behind; the stem now tells what the crickets lack and where the best supply is, and the diving birds are changed for a live choice."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the reason that leads to it: 'The plants give them too little protein and salt, and a band soon strips what there is. A cricket's own body is full of both, and one that stops is soon hurt.' Nothing in the stem points to danger from behind; a far-off river in a dry land fits it better."
+  }
+ }
+}
