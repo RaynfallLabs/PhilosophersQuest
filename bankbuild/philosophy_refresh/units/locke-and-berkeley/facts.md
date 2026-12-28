@@ -168,3 +168,29 @@ F41. Why Berkeley went west. SEP (Berkeley): "He was convinced that Europe was i
 
 F42. Colleges and schools that clergymen of the colonies did found, all after Berkeley's time in Newport (wrong choices beside his Bermuda plan). (a) The College of New Jersey (later Princeton) "received its charter on October 22, 1746, from King George II"; "Founded with Presbyterian roots to train ministers"; first classes "at his parsonage in Elizabethtown, New Jersey" (Jonathan Dickinson's) (Grokipedia). (b) Eleazar Wheelock, "an American Congregational minister, educator, and college founder", founded Moor's Indian Charity School "in late 1754 in Lebanon, Connecticut", "dedicated to the education and Christian conversion of Native American children"; he later secured Dartmouth's charter (1769) (Grokipedia). (c) The college in Rhode Island (later Brown) was chartered in "March 1764, when the Rhode Island General Assembly chartered the College", "influenced by Baptist leaders"; its charter "emphasized religious liberty by prohibiting denominational requirements for students or faculty" (Grokipedia). None was Berkeley's plan.
     https://grokipedia.com/page/Princeton_University ; https://grokipedia.com/page/Eleazar_Wheelock ; https://grokipedia.com/page/Brown_University
+
+## Added in the mending (2026-12-27)
+
+F43. What the first job was for. QUOTATION, Essay, Introduction (Book I, ch. 1), sect. 4: the inquiry may be of use to "prevail with the busy mind of man to be more cautious in meddling with things exceeding its comprehension". SEP: "Perhaps the most important of his goals is to determine the limits of human understanding."
+    https://www.gutenberg.org/files/10615/10615-h/10615-h.htm (Introduction, 4) ; https://plato.stanford.edu/entries/locke/
+
+F44. Francis Bacon's way into a question (a wrong choice): Novum Organum I.19 (Spedding), the true way "derives axioms from the senses and particulars, rising by a gradual and unbroken ascent" (francis-bacon-knowledge-is-power F13, which keys the slow climb). In plain words: gather facts by watching and testing nature, and build on them. Not Locke's first step (F3).
+    https://en.wikisource.org/wiki/Novum_Organum/Book_I_(Spedding)
+
+F45. The rubbish, and the friends. QUOTATIONS, Essay, "The Epistle to the Reader", going on from F4: knowledge "certainly had been very much more advanced in the world, if the endeavours of ingenious and industrious men had not been much cumbered with the learned but frivolous use of uncouth, affected, or unintelligible terms, introduced into the sciences"; hard words with little or no meaning are "mistaken for deep learning"; "I have in the Third Book dwelt long on this subject". SEP: "Locke and Newton became friends after Locke's return from Holland in 1688." Wikipedia calls Boyle "his Oxford friend"; Grokipedia: Boyle was his "primary scientific mentor".
+    https://www.gutenberg.org/files/10615/10615-h/10615-h.htm (Epistle) ; https://plato.stanford.edu/entries/locke/ ; https://en.wikipedia.org/wiki/John_Locke ; https://grokipedia.com/page/John_Locke
+
+F46. Descartes's building pictures (three wrong choices beside Locke's laborer). Discourse on Method (1637), Part II (Veitch): "the buildings which a single architect has planned and executed, are generally more elegant and commodious"; "towns which a professional architect has freely planned on an open plain"; he would do better "than if I built only upon old foundations"; "a private individual takes down his own with the view of erecting it anew" (F29).
+    https://www.gutenberg.org/files/59/59-h/59-h.htm (Part II)
+
+F47. The objection that things would vanish, and Berkeley's reply. Principles sect. 45 puts it: by his principles things would be every moment annihilated and created anew, and "Upon shutting my eyes all the furniture in the room is reduced to nothing"; sect. 48 answers that they need not be, for "there may be some other spirit that perceives them though we do not", and by a mind he means "all minds whatsoever". Berkeley was ordained a deacon in 1709 and a priest in 1710 (Wikipedia), so in 1710 he was a clergyman; bishop from 1734 (F13).
+    https://www.gutenberg.org/files/4723/4723-h/4723-h.htm (sect. 45-48) ; https://en.wikipedia.org/wiki/George_Berkeley
+
+F48. The old rule that nothing turns into nothing (a wrong choice beside Berkeley's God). QUOTATION, Lucretius, On the Nature of Things, Book I (Leonard): "Nothing returns to naught; but all return / At their collapse to primal forms of stuff." In plain words: what is once made can never turn into nothing. It needs no perceiver, so it breaks Berkeley's rule. Keyed by no unit.
+    https://www.gutenberg.org/files/785/785-h/785-h.htm (Book I)
+
+F49. Noah Webster (a wrong choice beside Samuel Johnson) was born on 16 October 1758 in West Hartford, Connecticut, so he was four in August 1763; his American Dictionary of the English Language came out on 14 April 1828 (Grokipedia).
+    https://grokipedia.com/page/Noah_Webster
+
+F50. Two meanings of "sound". Grokipedia: the riddle rests on "a fundamental ambiguity in the meaning of 'sound'": if it means the "air pressure waves or mechanical vibrations produced by the falling tree", then "the tree does make a sound regardless of any listener"; if it means what is heard, "it does not, as no auditory perception occurs." The Chautauquan's answer (F27, F40), read again on the scan: "No. Sound is the sensation excited in the ear when the air or other medium is set in motion."
+    https://grokipedia.com/page/If_a_tree_falls_in_a_forest ; https://archive.org/stream/sim_chautauquan_1883-06_3_9/sim_chautauquan_1883-06_3_9_djvu.txt
