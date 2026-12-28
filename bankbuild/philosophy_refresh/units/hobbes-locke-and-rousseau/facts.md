@@ -161,3 +161,26 @@ F42. QUOTATION. The Social Contract, Book I, opening (G. D. H. Cole's translatio
 
 F43. Rousseau and Bern: in 1765 Rousseau, living on the island of St Peter in Lake Biel, received through the bailiff of Nidau an order from "their excellencies" of Berne "to quit the island and their states", every territory of "the republic of Berne", within twenty-four hours (Confessions, Book XII). Bern was a republic; with Venice (where he worked, F16) and Amsterdam (where The Social Contract was printed, F17), it gives three republics tied to his life, as wrong choices beside Geneva.
    https://www.gutenberg.org/cache/epub/3912/pg3912.html
+
+## Added in the mending round p1 (2026-12-27; every page read this round)
+
+F44. James II, "second surviving son of King Charles I", prorogued Parliament, dissolved it in 1687, used the royal dispensing and suspending powers to set laws aside, and fled to France in December 1688 after William of Orange landed. The Bill of Rights then declared the "suspension of laws without parliamentary consent" illegal. So Locke's book came out the year after the king was driven out. In plain words: he had pushed Parliament aside and ruled as he pleased.
+   https://grokipedia.com/page/James_II_of_England ; https://grokipedia.com/page/Glorious_Revolution
+
+F45. Why divided power leads to war, for Hobbes. SEP: government must have "absolute authority", and its powers "must be neither divided nor limited"; when partial powers sit with bodies that disagree, "paralysis of effective government, or degeneration into a civil war to settle their dispute, may occur". Grokipedia: "division of authority invites conflict and instability". Hobbes on harsh rulers, Leviathan ch. 18: "the estate of Man can never be without some incommodity or other; and that the greatest, that in any forme of Government can possibly happen to the people in generall, is scarce sensible, in respect of the miseries, and horrible calamities, that accompany a Civill Warre".
+   https://plato.stanford.edu/entries/hobbes-moral/ ; https://grokipedia.com/page/Thomas_Hobbes ; https://www.gutenberg.org/files/3207/3207-h/3207-h.htm (ch. XVIII)
+
+F46. England's civil wars ran from 1642 to 1651; Charles I was beheaded in January 1649 (burke-and-paine F34).
+   https://grokipedia.com/page/Thomas_Hobbes ("the English Civil War's chaos (1642-1651)") ; https://grokipedia.com/page/James_II_of_England (Charles I "until his execution in 1649")
+
+F47. Locke, Second Treatise, Sect. 93, just before the pole-cats: "Betwixt subject and subject, they will grant, there must be measures, laws and judges", but as for the ruler, "he ought to be absolute, and is above all such circumstances". A polecat is a mustelid, one of the weasel family, once "regarded as a serious poultry predator" in Britain. Locke studied medicine and was Lord Ashley's physician (locke-jefferson-and-the-declaration fact sheet).
+   https://www.gutenberg.org/files/7370/7370-h/7370-h.htm (Sect. 93) ; https://en.wikipedia.org/wiki/European_polecat
+
+F48. Louis XV was King of France in Rousseau's years there (rousseaus-other-books: the king meant to grant him a pension in 1752). Rousseau came to Paris in 1742 (F16).
+   https://grokipedia.com/page/Jean-Jacques_Rousseau
+
+F49. The Social Contract and the French Revolution: Jacobin clubs "integrated Rousseau's doctrines of the general will and indivisible sovereignty into their platform", and Robespierre "explicitly drew on the general will". The Revolution began in 1789; Rousseau had died in 1778 (F16). Rousseau names Hobbes in Book I, ch. 2: "The reasoning of Caligula agrees with that of Hobbes and Grotius."
+   https://grokipedia.com/page/The_Social_Contract ; https://www.gutenberg.org/files/46333/46333-h/46333-h.htm (Book I, ch. 2)
+
+F50. Rousseau's natural goodness and the pinned phrase. SEP: Rousseau "repeatedly claims that a single idea is at the centre of his world view, namely, that human beings are good by nature but are rendered corrupt by society." Wikipedia: John Crawfurd "deliberately ascribed coinage of the term to Jean-Jacques Rousseau"; he and James Hunt labeled the critics of their argument on race as proponents of "Rousseau's Noble Savage". Wrong choices: the mind as "white paper" is Locke's (locke-and-berkeley); that some are marked from birth to rule and others to be ruled is Aristotle's (Politics I; plato-republic-and-aristotle-politics); endless war without a common power is Hobbes's (F3).
+   https://plato.stanford.edu/entries/rousseau/ ; https://en.wikipedia.org/wiki/Noble_savage
