@@ -89,5 +89,73 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b08"
+ },
+ "a76e98a83d": {
+  "retell": "Wolves are lighter and slower than a grown elk but their packs still kill elk; I must say how.",
+  "guessed": [
+   "Whether 'how' asks about which elk they pick, or the way they chase, or the way they kill"
+  ],
+  "could_be": [
+   "They test the herd and go for an old, young or weak one",
+   "They chase in turns until the elk is worn out",
+   "They hide and ambush it",
+   "They surround it and all bite at once",
+   "They drive it into deep snow, water or over a cliff"
+  ],
+  "fits": {
+   "It surrounds a herd so that no elk can get out": "unlikely: a few light wolves could not pen in a herd of far heavier animals",
+   "It trips an elk with a swipe of its front paw": "no, because that is a cheetah's way, and it would have to catch it first",
+   "It keeps up a long chase until an elk tires": "yes: 'faster at full speed' tells me that the elk wins the dash and may lose the long run",
+   "It creeps up close, then pounces in one bound": "no, because that is a cat's way, alone, and the elk is much heavier"
+  },
+  "left_asking": "Which elk does the pack go after: any of them, or an old or weak one? A checker should also make sure of 'usually' and 'long chase'.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b11"
+ },
+ "1668719b87": {
+  "retell": "A spider without a web swings a sticky ball on a thread at moths in the dark; I must say what brings the moths near enough.",
+  "guessed": [
+   "Nothing, though I am not told which moths come (only males), which would be the clue"
+  ],
+  "could_be": [
+   "A smell like a female moth's",
+   "A glow",
+   "The smell of flowers or nectar",
+   "A sound",
+   "The shine of the glue"
+  ],
+  "fits": {
+   "A sweet smell like a flower's": "could be, and the likeliest: moths go to flowers at night; the stem would have to say that only males are caught",
+   "A buzz like a moth's beating wings": "unlikely, but not ruled out",
+   "A glow like a female firefly's": "could be: everybody knows that moths fly to light, and it is night",
+   "A smell like a female moth's": "could be, but nothing in the stem says which moths come"
+  },
+  "left_asking": "Which moths does she catch: only the males?",
+  "verdict": "gap",
+  "needs": "A flower's smell fits everything told, for moths go to flowers at night. Give the fact that settles it: 'Every moth that she catches is a male, and only of a few kinds.'",
+  "batch": "s1_b12"
+ },
+ "7b52775cf3": {
+  "retell": "A banded fish waits under the surface of a creek with a beetle on a leaf above it; I must say how the fish gets it.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "It shoots it down with a squirt of water",
+   "It leaps and grabs it",
+   "It waits until it falls",
+   "It shakes the plant"
+  ],
+  "fits": {
+   "It spits a jet of water to knock it down": "yes: this is the archerfish, and the banded fish of the mangroves fits it",
+   "It splashes it off with a flick of its tail": "unlikely, because a splash could not be aimed",
+   "It tugs at the plant's roots to shake it": "no, because a small fish could not shake a mangrove",
+   "It waits beneath the leaf until it falls": "no, because the question asks how it catches it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b12"
  }
 }

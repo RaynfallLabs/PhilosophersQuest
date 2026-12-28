@@ -42,5 +42,53 @@
   "verdict": "thin",
   "needs": "'A heavy toll' could mean a few hundred left, or twenty thousand. Say how heavy: more than nine in every ten were gone, and that guarding them has lately let the number rise a little.",
   "batch": "s1_b09"
+ },
+ "37ce86bac0": {
+  "retell": "The mountain gorilla has been on the endangered list since 2018, and I am asked what the word endangered tells me about it.",
+  "guessed": [
+   "What it was listed as before 2018: it reads as if it was safe until then"
+  ],
+  "could_be": [
+   "The whole kind is at high risk of dying out",
+   "There are few of them left",
+   "They are dangerous to people",
+   "They are already gone from the wild",
+   "Their numbers have dropped since 2018",
+   "Hunting them is against the law"
+  ],
+  "fits": {
+   "They are at risk of dying out": "yes: this is what the word means",
+   "They now live only in zoos": "no, that is 'extinct in the wild', another word",
+   "They are likely to attack people": "no, that is 'dangerous', the mix-up being tested",
+   "They are gone forever from Earth": "no, that is 'extinct', the other mix-up being tested"
+  },
+  "left_asking": "What were they listed as before 2018? 'Since 2018' sounds as if they had been safe until then; a word on that would help, though the answer does not hang on it.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b11"
+ },
+ "1c1bfe2d46": {
+  "retell": "Pandas once lived in the lowlands of southern China too and are now only in some mountains; I must say what pushed them there.",
+  "guessed": [
+   "When this happened, and whether people had come to live in the lowlands: neither is told"
+  ],
+  "could_be": [
+   "People clearing the lowland forest for farms",
+   "Hunters",
+   "A warming climate",
+   "Tigers or other hunters of the lowlands",
+   "Bamboo dying out there",
+   "Floods"
+  ],
+  "fits": {
+   "Tigers hunting them in the valleys": "unlikely: tigers live in the mountains too, and pandas had lived beside them for ages",
+   "Bamboo that grows only on high mountains": "no, because pandas once lived in the lowlands, so bamboo must have grown there",
+   "People clearing the lowlands for farms": "yes: the lowlands are where people farm, and it is what has driven most wild animals back",
+   "Floods that drowned the river valleys": "unlikely: a flood goes down again, and they lived on the hills as well"
+  },
+  "left_asking": "none that matters more; one could ask when it happened",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b12"
  }
 }
