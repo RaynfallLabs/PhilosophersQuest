@@ -1,0 +1,410 @@
+{
+ "unit": "where-buyers-and-sellers-meet",
+ "questions": {
+  "c60c7929ef": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Smith ran his first classroom market at Purdue in January 1956",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vernon_L._Smith",
+     "note": "Warsh gives the same month; Purdue from 1955 to 1967 is in Wikipedia."
+    },
+    {
+     "claim": "Secret cards with a buyer's most and a seller's least; offers called out to all",
+     "result": "ok",
+     "source": "https://davidwarsh.substack.com/p/the-vital-many",
+     "note": "Warsh for the cards of Chamberlin's game and the calling out; Econlib (Coursey) and Smith's 1962 paper (seen in a search report only) for a number known only to the one who held the card."
+    },
+    {
+     "claim": "Played round after round with the same cards",
+     "result": "ok",
+     "source": "https://gwern.net/doc/economics/mechanism-design/auction/1962-smith-2.pdf",
+     "note": "The scan could not be read through WebFetch. Search reports describe a sequence of trading days with the same demand and supply each day; Econlib and Warsh confirm the repeated rounds."
+    },
+    {
+     "claim": "Prices came close to the price that theory gave (the key's mechanism: a trader without a partner gives way)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/ExperimentalEconomics.html",
+     "note": "'When they repeated the exercise, prices were even tighter around the equilibrium.' Warsh: prices 'rapidly converged'."
+    },
+    {
+     "claim": "Wrong: they could tell what all the cards said",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/CourseyVSmith.html",
+     "note": "False: the students had 'no knowledge about others'."
+    },
+    {
+     "claim": "Wrong: a student who had got too much asked for less; the sellers had agreed on a price",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/ExperimentalEconomics.html",
+     "note": "False: a single price came about 'even though none of them desired this outcome'; no source has any agreement."
+    },
+    {
+     "claim": "Context: Smith had not expected it and ran it again and again",
+     "result": "ok",
+     "source": "https://davidwarsh.substack.com/p/the-vital-many",
+     "note": "'Smith didn't believe his results. So he ran another version, and another.'"
+    },
+    {
+     "claim": "Context: shared the Nobel Prize in economics in 2002",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vernon_L._Smith",
+     "note": "With Daniel Kahneman."
+    }
+   ]
+  },
+  "0535377aca": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: about two dollars; 40 baskets left, 40 buyers at $2",
+     "result": "ok",
+     "source": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+     "note": "Worked in Python: $4 sells 10, $3 sells 20, $2 sells 40, $1 is wanted by 80. Two dollars also brings in the most ($40, $60, $80, $40)."
+    },
+    {
+     "claim": "Wrong: three dollars, no farmer sells at a loss",
+     "result": "ok",
+     "source": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+     "note": "False: 20 baskets would be left, and an unsold basket brings nothing; the cost is already spent."
+    },
+    {
+     "claim": "Wrong: one dollar; four dollars",
+     "result": "ok",
+     "source": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+     "note": "False: at $1 there are twice as many buyers as baskets; at $4 thirty baskets are left."
+    },
+    {
+     "claim": "Surplus: goods left over at the price asked",
+     "result": "ok",
+     "source": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+     "note": ""
+    },
+    {
+     "claim": "Context: Adam Smith saw in 1776 that sellers cut their prices FASTER for oranges than for old iron",
+     "result": "uncertain",
+     "source": "https://www.econlib.org/book-chapters/chapter-b-i-ch-7-of-the-natural-and-market-price-of-commodities/",
+     "note": "Slightly off. Smith (book 1, chapter 7) says that the same excess causes 'a much greater competition' among sellers of oranges than of old iron, so the price sinks further. He says how hard they compete and how low the price goes, not how fast. Fix: 'Adam Smith saw in 1776 that sellers with too many oranges, which rot, cut their prices further than sellers with too much old iron, which can wait.'"
+    }
+   ]
+  },
+  "47a4492d36": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: about ten dollars, since another seller would take that",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=29",
+     "note": "With many sellers of like goods the keenest buyer pays the same as the rest: in the horse scheme the man who would give 30 pays about 21."
+    },
+    {
+     "claim": "Wrong: a hundred, or fifty-five in the middle",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=29",
+     "note": "False with twenty sellers who hear him and have plenty left. Splitting the difference belongs to one buyer facing one seller."
+    },
+    {
+     "claim": "Wrong: ten, since it is wrong to ask more of a rich man",
+     "result": "ok",
+     "source": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+     "note": "Right price, false reason: the stem says each family wants as much as it can get."
+    },
+    {
+     "claim": "Context: rivals undercut each other back to about ten; nobody sets the price",
+     "result": "ok",
+     "source": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+     "note": "Made-up scene; it claims no source."
+    }
+   ]
+  },
+  "19f96b0593": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Obama sworn in January 2009; hotels full weeks before",
+     "result": "ok",
+     "source": "https://www.salon.com/2008/12/11/inauguration",
+     "note": "December 11, 2008: hotel rooms 'are all booked'. Later about 4,500 rooms came free (UrbanTurf), and search reports of the city's figures give 98 percent full at about $600 on the three nights. 'Full' holds for the weeks named."
+    },
+    {
+     "claim": "Hotels were asking about $650 a night",
+     "result": "ok",
+     "source": "https://dc.urbanturf.com/articles/blog/inauguration_rentals_dcs_gold_rush/424?page=53",
+     "note": "December 24, 2008: 'around $650', said of the rooms that had just come free."
+    },
+    {
+     "claim": "A family was free to rent out its home that week",
+     "result": "ok",
+     "source": "https://p2008.org/chrninau08/fenty112008pr.html",
+     "note": "The mayor suspended the license rule for rentals from January 13 to 27, 2009."
+    },
+    {
+     "claim": "Key, first half: more beds for rent (and wrong: as many beds)",
+     "result": "ok",
+     "source": "https://www.salon.com/2008/12/11/inauguration",
+     "note": "More than 1,000 homes on Craigslist; almost 500 posted on November 11 alone (Washingtonian)."
+    },
+    {
+     "claim": "Key, second half: fewer people wanted one (and wrong: as many)",
+     "result": "ok",
+     "source": "https://www.inquirer.com/philly/news/homepage/20081229_Mandatory_dress_for_the_inaugural__Comfortable_shoes.html",
+     "note": "Some planned to come and go the same day because of what lodging cost; hotels were full or at 'completely over-the-top prices'. No source counts them. This page is a better source for the half than those in facts.md."
+    },
+    {
+     "claim": "Context: some looked for a bed an hour outside the city",
+     "result": "ok",
+     "source": "https://www.washingtonian.com/2008/11/14/yes-you-canfind-inaugural-housing",
+     "note": "'an hour outside of DC' or 'astronomically priced'."
+    },
+    {
+     "claim": "Context: $1,200 a night for an apartment, not taken weeks later",
+     "result": "ok",
+     "source": "https://dc.urbanturf.com/articles/blog/inauguration_rentals_dcs_gold_rush/424?page=53",
+     "note": "Listed November 10, no bites by December 24. UrbanTurf later said that the home rentals as a whole 'failed miserably', so 'it can go too far' is fair."
+    }
+   ]
+  },
+  "3c8de60821": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Definition of a shortage",
+     "result": "ok",
+     "source": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+     "note": "At a price below equilibrium there is excess demand, 'or a shortage'."
+    },
+    {
+     "claim": "Key: the pool passes",
+     "result": "ok",
+     "source": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+     "note": "People with the full price found none, so more were wanted at $10 than there were."
+    },
+    {
+     "claim": "Wrong: the violin, the strawberries, the diamonds",
+     "result": "ok",
+     "source": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+     "note": "None is a shortage: each price rose until no more was wanted than was for sale. They are scarce or costly."
+    },
+    {
+     "claim": "Context: scarce is not short",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shortage",
+     "note": "Seen in a search report. Econlib's page on scarcity (opened) defines scarcity by whether there would be enough at a price of zero."
+    }
+   ]
+  },
+  "65954dc9d4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "All gold ever mined makes a block about 74 feet on each side",
+     "result": "ok",
+     "source": "https://www.gold.org/goldhub/data/how-much-gold",
+     "note": "22.6 meters; about 222,600 tonnes mined. Python: 22.59 m, 74.1 ft."
+    },
+    {
+     "claim": "A year of mining makes it hardly any bigger",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gold",
+     "note": "About 3,300 to 3,700 tonnes a year, 1.5 to 1.7 percent: under half a foot on each side."
+    },
+    {
+     "claim": "Key: the price climbs until some give up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gold",
+     "note": "Jewelry use fell 18 percent in 2025 at record prices."
+    },
+    {
+     "claim": "Wrong: miners dig faster until there is enough",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gold",
+     "note": "False: supply is 'relatively inelastic in the short run'. Search reports of the World Gold Council say the same of 2025."
+    },
+    {
+     "claim": "Wrong: dealers hold some back; owners need no more",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gold",
+     "note": "False: over 1,200 tonnes were bought in the first quarter of 2025 alone, and nothing shows a daily reserve for late buyers."
+    },
+    {
+     "claim": "Gold is never sold out to one who pays the price of the day",
+     "result": "ok",
+     "source": "https://www.gold.org/goldhub/data/how-much-gold",
+     "note": "True of the metal. The US Mint's own gold COINS have sold out or been suspended (2013, 2020), so the stem is right to speak of gold for rings and must not be changed to coins."
+    }
+   ]
+  },
+  "f3ce0d82df": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "San Francisco began in 2011 to change some meters' prices by block",
+     "result": "ok",
+     "source": "https://sfmta.com/projects/sfpark-pilot-program",
+     "note": "Pilot from April 2011, first change of rates in August 2011, 7,000 spaces."
+    },
+    {
+     "claim": "Raised where spaces were full, lowered where plentiful; by a little; by time of day",
+     "result": "ok",
+     "source": "https://archives.sfmta.com/cms/apress/SFMTAMakesSecondRateAdjustmentatSFparkMetersForthesecondtimeovertwo-thirdsofnewrateswil.htm",
+     "note": "At most 25 cents up or 50 cents down at a time."
+    },
+    {
+     "claim": "Key: the drivers who found no space",
+     "result": "ok",
+     "source": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+     "note": "The number sold is not the number wanted. The city says the aim was less circling."
+    },
+    {
+     "claim": "Wrong: empty spaces on the next block; hours with fewer cars; what drivers could have paid",
+     "result": "ok",
+     "source": "https://sfmta.com/projects/sfpark-pilot-program",
+     "note": "None bears on whether his block matched at noon; the stated aim was open spaces, not money."
+    },
+    {
+     "claim": "Context: the average meter price went down in the first years",
+     "result": "ok",
+     "source": "https://www.sfmta.com/press-releases/sfpark-evaluation-shows-parking-easier-cheaper-pilot-areas",
+     "note": "Down $0.11 an hour, 4 percent, by 2014."
+    }
+   ]
+  },
+  "3b29977318": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "In June 2016 about 200 best seats went to $849, up by hundreds of dollars",
+     "result": "ok",
+     "source": "https://playbill.com/article/new-block-of-hamilton-tickets-will-go-on-sale-to-public-tonight",
+     "note": "On sale June 12, 2016, for shows from January 2017. The old high was $549 (Playbill) or $475 (search report), so $300 for Rick is possible."
+    },
+    {
+     "claim": "A reseller needs a state license",
+     "result": "ok",
+     "source": "https://www.nysenate.gov/legislation/laws/ACA/25.13",
+     "note": ""
+    },
+    {
+     "claim": "$1,200 as a resale price",
+     "result": "ok",
+     "source": "https://marketdesigner.blogspot.com/2016/07/",
+     "note": "Median resale price nearly $1,120 over nearly 100 shows."
+    },
+    {
+     "claim": "Key: Rick is out the $300",
+     "result": "ok",
+     "source": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+     "note": "The stem fixes the seats, the fans' wishes and the most he could get, so his cost cannot raise the price."
+    },
+    {
+     "claim": "Wrong: the fan; both by half; nobody",
+     "result": "ok",
+     "source": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+     "note": "False in the stem: $1,200 was already the most a fan would pay, and Rick does pay $300 more."
+    },
+    {
+     "claim": "Context: raised to take the money from the resellers",
+     "result": "ok",
+     "source": "https://www.fox5dc.com/news/top-hamilton-premium-ticket-pushed-to-record-849",
+     "note": "'take the air out of those very brokers who are using our tickets to make a killing'."
+    },
+    {
+     "claim": "Context: some of it pays for more $10 lottery seats",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/business/business-news/hamilton-producers-hike-premium-ticket-prices-thwart-scalpers-n589196",
+     "note": "'those premiums are subsidizing those $10 tickets'; 21 seats became 46."
+    }
+   ]
+  },
+  "edebda7f72": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A staple; three big dairies",
+     "result": "ok",
+     "source": "https://en.globes.co.il/en/article-1000659547",
+     "note": "Tnuva, Strauss and Tara; 'a staple food' is in Jewish Currents."
+    },
+    {
+     "claim": "Once under five shekels, about seven by 2011; no law set it any longer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cottage_cheese_boycott",
+     "note": "4.82 shekels when the control ended. Wikipedia says about 8 in 2011; Hendel, Lach and Spiegel (search report only) say about 7. The better source is theirs."
+    },
+    {
+     "claim": "Itzik Alrov, June 2011, five shekels, more than 100,000",
+     "result": "ok",
+     "source": "https://jewishcurrents.org/june-29-israels-cottage-cheese-boycott",
+     "note": "The five shekels: Globes, June 30, 2011."
+    },
+    {
+     "claim": "The biggest dairy first refused",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cottage_cheese_boycott",
+     "note": "Tnuva would neither raise nor lower its price."
+    },
+    {
+     "claim": "Its sales fell by a quarter",
+     "result": "ok",
+     "source": "https://en.globes.co.il/en/article-1000657182",
+     "note": "'sales of Tnuva cottage cheese have fallen 25%'."
+    },
+    {
+     "claim": "It gave way at the end of June; shops then asked a little less than six",
+     "result": "ok",
+     "source": "https://en.globes.co.il/en/article-1000658896",
+     "note": "Cut on June 29; Shufersal 5.90, Mega 5.49. In July Tnuva was found to have given its new price without the tax, but the shop prices stand."
+    },
+    {
+     "claim": "Key: neither side could set it alone; wrong: the dairies, the shoppers, the shops",
+     "result": "ok",
+     "source": "https://en.globes.co.il/en/article-1000659000",
+     "note": "The dairy had to cut and the shoppers did not get five as the regular price. 'Never got their five' is loose: one chain had a two-for-ten sale in June. It is in a wrong choice and does not make it right."
+    }
+   ]
+  },
+  "88cb3c8f64": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Boehm-Bawerk, an economist in Austria; a book of 1889",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eugen_von_B%C3%B6hm-Bawerk",
+     "note": "Positive Theorie des Kapitals, 1889. The pounds are those of Smart's English translation (1891 or 1892)."
+    },
+    {
+     "claim": "Ten buyers, eight sellers, horses all alike; 10 and 2 at 13 pounds; 5 and 5 a little above 21",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=29",
+     "note": "Checked in Python from his table."
+    },
+    {
+     "claim": "At 27 pounds eight would sell and two would buy",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=29",
+     "note": "Correct from the table, though he names no such price."
+    },
+    {
+     "claim": "On the way home the buyers all say that it should have been 13 pounds, and the sellers say 27",
+     "result": "error",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=29",
+     "note": "Not in the book. The chapter never mentions 27 pounds and has nobody speak after the sale; the stem runs it on as part of the fair that he 'made up'. Fix: mark it as ours, for example 'Suppose that on the way home the buyers all say that it should have been £13, and the sellers say £27.' The key and the numbers do not change."
+    },
+    {
+     "claim": "Key: fewer at 13, fewer at 27; the other three choices are false",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=29",
+     "note": "Two sales at either price against five (Python)."
+    },
+    {
+     "claim": "Context: eight of ten buyers would go home on foot at 13; the middle price serves the most people",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=29",
+     "note": "No price gives more than five sales."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Both faults are in one sentence each and touch no key. Seen only in search reports, not opened: Smith's 1962 paper (a scan), Hendel, Lach and Spiegel on cottage cheese, the city's hotel figures for the inauguration, and the $475 Hamilton price. Made-up scenes (peaches, crabs, Ms. Boyd, Asha, Gus, Rick) claim no source."
+}

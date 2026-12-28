@@ -83,3 +83,7 @@ Pages were read on 2026-12-28 with WebFetch. "Search only" marks a page seen thr
 
 What the check changed: the peach question first asked where the price stops and keyed "where the baskets are all taken", which only said surplus over again, so the stem now gives what people would buy at each price. The Oakland game went out (F30). Smith's key first said that the students had heard the offers, which the stem had told. The Washington stem did not say that a family might rent out its home, and the key turned on it. Gold first had banks and laws among its wrong choices, which no reader could rule out.
 Weakest: 5, which a careful reader can settle from the definition, and 9, where the choice that names both sides has a balanced sound. Core: one price and nobody works it out (1), surplus (2), shortage (4, 5), scarce but not short (5, 6), pleases neither side (10), nobody sets it (3, 9).
+
+## Added in the revision (2026-12-28)
+- F33. Smith on oranges and old iron (F6, page opened again): with too much of a thing that rots, sellers compete harder than with one that keeps, and the more they compete the further the price sinks. He speaks of how low the price goes, not of how fast it falls.
+- F34. In Boehm-Bawerk's horse fair (F9) nobody speaks after the sale, and no price of 27 pounds is named. The talk on the way home is ours, and the stem marks it with "Suppose that".

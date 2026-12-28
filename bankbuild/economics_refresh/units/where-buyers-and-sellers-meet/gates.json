@@ -1,12 +1,20 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "3167d41fbe: no scene reader has read this stem",
+  "0535377aca: no scene reader has tried these choices: ['At about three dollars, since no farmer will sell a basket at a loss', 'At about two dollars, since there would then be a buyer for each basket']",
+  "4bc6232c29: no scene reader has read this stem",
+  "7241d1e47b: no scene reader has read this stem",
+  "98032ec108: no scene reader has read this stem",
+  "d4b2671f29: no scene reader has read this stem",
+  "b01a6a6c16: no scene reader has read this stem"
+ ],
  "questions": {
-  "c60c7929ef": {
+  "3167d41fbe": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(125>85)"
+    "voice: too_long(129>85)"
    ],
    "flag": []
   },
@@ -18,20 +26,20 @@
    ],
    "flag": []
   },
-  "47a4492d36": {
+  "4bc6232c29": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(105>85)"
+    "voice: too_long(127>85)"
    ],
    "flag": []
   },
-  "19f96b0593": {
+  "7241d1e47b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(113>85)",
-    "voice: closer_long(23)"
+    "voice: too_long(115>85)",
+    "voice: closer_long(25)"
    ],
    "flag": []
   },
@@ -57,30 +65,30 @@
    ],
    "flag": []
   },
-  "3b29977318": {
+  "98032ec108": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(107>85)"
+    "voice: too_long(106>85)"
    ],
    "flag": []
   },
-  "edebda7f72": {
+  "d4b2671f29": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(109>85)"
+    "voice: too_long(112>85)"
    ],
    "flag": []
   },
-  "88cb3c8f64": {
+  "b01a6a6c16": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(122>85)"
+    "voice: too_long(128>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }
