@@ -42,25 +42,6 @@
   "needs": "",
   "batch": "r10_b01"
  },
- "f20a045c45": {
-  "retell": "Black pupils in a crowded Virginia school strike for a new building. The lawyers will only take a case that asks for more than a better building. The parents agree and it becomes part of Brown v. Board.",
-  "guessed": [
-   "Nothing: segregation by state law is told"
-  ],
-  "could_be": [
-   "An end to separate schools for Black and white pupils"
-  ],
-  "fits": {
-   "The same pay for Black and white teachers": "no, because it is not more than a better school for the pupils",
-   "An end to separate schools for the races": "yes: it is what Brown v. Board was about",
-   "New buildings for every crowded school": "no, because the lawyers would no longer sue for buildings",
-   "Black members on the county's school board": "no, because Brown was not about boards"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r10_b01"
- },
  "96f6d00968": {
   "retell": "Fannie Lou Hamer asks the Democratic Party to seat her group in place of Mississippi's all-white delegates. Other white Southern delegates threaten to walk out. Johnson pulls the cameras away. What did he fear to lose?",
   "guessed": [
@@ -101,5 +82,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r10_b01"
+ },
+ "52b3fb3bcf": {
+  "retell": "Southern senators talk endlessly to block the Civil Rights Act; the Senate votes by voice on ending the talk, and a dying senator who cannot speak wants to vote aye.",
+  "guessed": [
+   "That he was in the chamber in person."
+  ],
+  "could_be": [
+   "He pointed to his eye",
+   "He nodded or raised his hand",
+   "He wrote it down",
+   "Another senator spoke for him"
+  ],
+  "fits": {
+   "He raised a white card": "could be, but nothing on a white card says aye",
+   "He tapped on his desk": "could be, but it would not tell aye from no",
+   "He squeezed a friend's hand": "could be, but the clerk could not see it",
+   "He pointed to his eye": "yes; it sounds like the 'aye' that the stem quotes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b02"
  }
 }

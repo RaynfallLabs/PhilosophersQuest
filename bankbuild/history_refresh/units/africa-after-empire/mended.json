@@ -1,40 +1,4 @@
 {
- "1a87b69369": {
-  "first": {
-   "question": "Kwame Nkrumah went from a British prison cell to the head of the Gold Coast's government in 1951, and in 1957 he made the colony independent Ghana. The British left behind a state board that bought the farmers' cocoa at a price it fixed. Nkrumah kept the board, and by 1960 he had cut the price from 72 shillings a load to 60. What did he call the cut when he spoke to the farmers in January 1960?",
-   "answer": "The farmers' own free offer",
-   "choices": [
-    "A loan the state would repay",
-    "The farmers' own free offer",
-    "A share in the new factories",
-    "A fall in the world's price"
-   ],
-   "context": "He praised them for their \"voluntary deduction,\" which a farmers' council that was a wing of his own party had offered in their name. A board that pays too little gets less cocoa and more smuggling, and from the early 1960s to the early 1980s Ghana's recorded crop fell by about 60 percent, as much as half of it by smuggling. Nkrumah's government also built factories by order; one, two economists wrote, was to can mangoes in a part of the country that did not grow them."
-  },
-  "first_hash": "5f7962354a",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "5f7962354a",
-    "was": {
-     "question": "Kwame Nkrumah went from a British prison cell to the head of the Gold Coast's government in 1951, and in 1957 he made the colony independent Ghana. The British left behind a state board that bought the farmers' cocoa at a price it fixed. Nkrumah kept the board, and by 1960 he had cut the price from 72 shillings a load to 60. What did he call the cut when he spoke to the farmers in January 1960?",
-     "answer": "The farmers' own free offer",
-     "choices": [
-      "A loan the state would repay",
-      "The farmers' own free offer",
-      "A share in the new factories",
-      "A fall in the world's price"
-     ],
-     "context": "He praised them for their \"voluntary deduction,\" which a farmers' council that was a wing of his own party had offered in their name. A board that pays too little gets less cocoa and more smuggling, and from the early 1960s to the early 1980s Ghana's recorded crop fell by about 60 percent, as much as half of it by smuggling. Nkrumah's government also built factories by order; one, two economists wrote, was to can mangoes in a part of the country that did not grow them."
-    },
-    "why": "The key was a phrase from a speech that nobody could reason to, and a loan or the world price fitted too. The stem now tells how the board worked, where the money went and who offered the cut, and keys what came of it: the smuggling. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that the money was to pay for his development plan, and that a farmers' council run by his own party had agreed to the cut in the farmers' name. Now a loan, a share in factories or a fall in the world's price each fit, and the last is the plainest excuse."
-  }
- },
  "208132501e": {
   "first": {
    "question": "Seventeen African countries became independent in 1960, the Congo among them. Within months Patrice Lumumba, its first prime minister, was a hunted man. Washington planned to poison him. Soldiers of Colonel Mobutu, later called Mobutu Sese Seko, caught him. On January 17, 1961, the men who then ruled the capital had him flown, with Belgian help, to Katanga, a rich province that had broken away. He was shot that same night with Belgian officers at the scene. By the finding of Belgium's own parliament in 2001, who had ordered the killing?",
@@ -69,6 +33,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem leans to Belgium three times over (Belgian help, Belgian officers, Belgium's own parliament) and never brings Katanga's leaders on stage. Say who ran Katanga and why they hated him, for example: its president Moise Tshombe had broken away, and Lumumba had sent troops to take it back; and that the parliament also found Belgium morally responsible."
+  },
+  "check": {
+   "of": "d839239eb870",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "July 11 is eleven days after June 30; the August advance into Katanga in Soviet vehicles, the dismissal, the capture and the finding of 2001 check. Katanga held him 'the main threat to their independence'. Taken from facts.md and not reopened: https://www.lachambre.be/kvvcr/pdf_sections/comm/lmb/conclusions.pdf",
+   "sources": [
+    "https://en.wikipedia.org/wiki/State_of_Katanga",
+    "https://en.wikipedia.org/wiki/Assassination_of_Patrice_Lumumba",
+    "https://www.lachambre.be/kvvcr/pdf_sections/comm/lmb/conclusions.pdf"
+   ]
   }
  },
  "a04631d1dd": {
@@ -105,6 +81,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The story is about his marriage, and the question is about something else. Say that Botswana was very poor, that white-ruled countries lay on its borders, and that he chose to spend on schools and roads. Say that it voted freely and that a foreign firm dug its diamonds, or those choices fit."
+  },
+  "check": {
+   "of": "61750ef321c0",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The history of Botswana's army gives scarce means and 'fear of coups' as reasons and has Khama's 'ridiculous'. The stem gives the first and keys the second. Taken from facts.md and not reopened: https://dspace.mit.edu/handle/1721.1/63256",
+   "sources": [
+    "https://issafrica.s3.amazonaws.com/site/uploads/EVOLUTCHAP2.PDF",
+    "https://dspace.mit.edu/handle/1721.1/63256"
+   ]
   }
  },
  "e441ad12e2": {
@@ -141,6 +128,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what kind of law it was: one that ruled where Black people might go and work, and that police could check in the street. The stem says only 'one of the laws', then asks again what they were told to do when it has told half of it."
+  },
+  "check": {
+   "of": "5677dccb9736",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "Taken from facts.md and not reopened: https://sahistory.org.za/article/sharpeville-massacre-21-march-1960",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sharpeville_massacre",
+    "https://en.wikipedia.org/wiki/Pass_laws",
+    "https://sahistory.org.za/article/sharpeville-massacre-21-march-1960"
+   ]
   }
  },
  "6691e0153a": {
@@ -177,6 +176,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "By the stem the National Party, which ran apartheid, is the better guess, and the case is not taught in school. Say that the party had won the vote of 1994 and that the commission found that it too had tortured and killed; or name the ANC and ask what the report said of it."
+  },
+  "check": {
+   "of": "2cbbea345d87",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The party's statement of November 3, 1998 says that the findings 'criminalises the struggle for liberation'. The stem's own words rule out the first and last wrong choices. Taken from facts.md and not reopened: https://sabctrc.saha.org.za/reports/volume6/section1/chapter4/subsection1.htm",
+   "sources": [
+    "https://www.anc1912.org.za/?p=13455",
+    "https://sabctrc.saha.org.za/reports/volume6/section1/chapter4/subsection1.htm"
+   ]
   }
  },
  "2ceea42bb7": {
@@ -213,6 +223,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what the thing did: it called the Tutsi cockroaches and gave out the names of people to be killed and the places where they hid, all day long. Now a hate newspaper, roadblocks or identity cards could all be praised in those words."
+  },
+  "check": {
+   "of": "e4bbb01e01b9",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The nearest rival is a newspaper, since Kangura also printed names and called Tutsi cockroaches, but 'day after day' and Kambanda's own words, spoken of RTLM, rule out a weekly.",
+   "sources": [
+    "https://hrlibrary.umn.edu/instree/ICTR/KAMBANDA_ICTR-97-23/KAMBANDA_ICTR-97-23-S.html",
+    "https://hrlibrary.umn.edu/instree/ICTR/BARAYAGWIZA_ICTR-99-52/TRIAL_CHAMBER_Summary.html"
+   ]
   }
  },
  "77eb9459c8": {
@@ -249,6 +270,82 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the law of 1950 did not go by a person's parents or blood, but by looks and one thing more, which rested on what the neighbors thought. As it stands, white grandparents or the language of the home fit as well."
+  },
+  "check": {
+   "of": "dada03b54862",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The tie between the new law and her return to 'white' is in Wikipedia; the pages differ on whether that was 1966 or 1967, and the stem rightly gives no year for it. The card's 'A law of 1967 ... and she was white again' is just loose enough to stand. Taken from facts.md and not reopened: https://en.wikipedia.org/wiki/Population_Registration_Act,_1950",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sandra_Laing",
+    "https://en.wikipedia.org/wiki/Population_Registration_Act,_1950",
+    "https://www.npr.org/2007/06/13/11008759/when-she-was-white"
+   ]
+  }
+ },
+ "1bccc23cd0": {
+  "first": {
+   "question": "Kwame Nkrumah went from a British prison cell to the head of the Gold Coast's government in 1951, and in 1957 he made the colony independent Ghana. The British left behind a state board that bought the farmers' cocoa at a price it fixed. Nkrumah kept the board, and by 1960 he had cut the price from 72 shillings a load to 60. What did he call the cut when he spoke to the farmers in January 1960?",
+   "answer": "The farmers' own free offer",
+   "choices": [
+    "A loan the state would repay",
+    "The farmers' own free offer",
+    "A share in the new factories",
+    "A fall in the world's price"
+   ],
+   "context": "He praised them for their \"voluntary deduction,\" which a farmers' council that was a wing of his own party had offered in their name. A board that pays too little gets less cocoa and more smuggling, and from the early 1960s to the early 1980s Ghana's recorded crop fell by about 60 percent, as much as half of it by smuggling. Nkrumah's government also built factories by order; one, two economists wrote, was to can mangoes in a part of the country that did not grow them."
+  },
+  "first_hash": "5f7962354a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "5f7962354a",
+    "was": {
+     "question": "Kwame Nkrumah went from a British prison cell to the head of the Gold Coast's government in 1951, and in 1957 he made the colony independent Ghana. The British left behind a state board that bought the farmers' cocoa at a price it fixed. Nkrumah kept the board, and by 1960 he had cut the price from 72 shillings a load to 60. What did he call the cut when he spoke to the farmers in January 1960?",
+     "answer": "The farmers' own free offer",
+     "choices": [
+      "A loan the state would repay",
+      "The farmers' own free offer",
+      "A share in the new factories",
+      "A fall in the world's price"
+     ],
+     "context": "He praised them for their \"voluntary deduction,\" which a farmers' council that was a wing of his own party had offered in their name. A board that pays too little gets less cocoa and more smuggling, and from the early 1960s to the early 1980s Ghana's recorded crop fell by about 60 percent, as much as half of it by smuggling. Nkrumah's government also built factories by order; one, two economists wrote, was to can mangoes in a part of the country that did not grow them."
+    },
+    "why": "The key was a phrase from a speech that nobody could reason to, and a loan or the world price fitted too. The stem now tells how the board worked, where the money went and who offered the cut, and keys what came of it: the smuggling. KEY CHANGED."
+   },
+   {
+    "round": "p23",
+    "from": "1a87b69369",
+    "was": {
+     "question": "Kwame Nkrumah led Ghana, in West Africa, out of British rule in 1957. The country lived by its cocoa, and farmers could sell it only to the state, at a price that the state fixed. The British had begun this, and Nkrumah kept it up. In 1960 he cut the price from 72 shillings a load to 60, to help pay for his plans for the country. He called the cut the farmers' own \"voluntary deduction,\" though the council that had offered it in their name was a wing of his party. The rulers after him left the farmers a smaller share still. By the early 1980s a farmer got less than a quarter of what his cocoa fetched abroad, and the crop that Ghana's officials counted had fallen by 60 percent. But as much as half of the missing cocoa, by one economist's reckoning, was still being grown. Where was it going?",
+     "answer": "Over the border, to buyers who paid more",
+     "choices": [
+      "Into barns, to wait for a better price",
+      "Over the border, to buyers who paid more",
+      "Into the sea, to keep the price from falling",
+      "To factories at home, to be made into chocolate"
+     ],
+     "context": "Smugglers carried it into Ivory Coast, the country next door, where the price was higher. Farmers also grew less, for a board that pays too little gets less cocoa and more smuggling. The crop did not fall under Nkrumah himself: the season of 1964 to 1965 brought a record. His government also built factories by order, and one, two economists wrote, was to can mangoes in a part of the country that did not grow them. The army overthrew him in February 1966."
+    },
+    "why": "the date (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the money was to pay for his development plan, and that a farmers' council run by his own party had agreed to the cut in the farmers' name. Now a loan, a share in factories or a fall in the world's price each fit, and the last is the plainest excuse."
+  },
+  "check": {
+   "of": "4c15c3cbf52a",
+   "round": "k9",
+   "verdict": "fail",
+   "why": "One new date is unsupported and looks wrong. The old stem said 'by 1960 he had cut the price'; the new one says 'In 1960 he cut the price'. Nkrumah's own speech of January 29, 1960 speaks of the cut as already made ('By your voluntary deduction of the cocoa price by 12s. per load of sixty pounds, you have already clearly demonstrated your support'), and the farmers' council had offered it for the second development plan, which began in 1959. No page read dates the cut to 1960. Write: 'By 1960 he had cut the price from 72 shillings a load to 60, to help pay for his plans for the country.'",
+   "note": "With that one phrase mended it passes: the smuggling to Ivory Coast, the 60 percent, the half and the less than a quarter all check in Bulir and in Kolavalli and Vigneri.",
+   "sources": [
+    "https://panafricannews.blogspot.com/2014/10/ghana-needs-her-farmers-nkrumah-dr.html",
+    "https://cgspace.cgiar.org/server/api/core/bitstreams/47393b3d-d2b5-4e53-aade-90059edb989e/content",
+    "https://www.imf.org/en/publications/wp/issues/2016/12/30/the-price-incentive-to-smuggle-and-the-cocoa-supply-in-ghana-1950-96-2648"
+   ]
   }
  }
 }

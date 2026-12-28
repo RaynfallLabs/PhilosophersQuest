@@ -1,40 +1,4 @@
 {
- "3bd65fabbc": {
-  "first": {
-   "question": "Mao Zedong began the Great Leap Forward in 1958 and had China's farmers put into people's communes. Local officials, afraid to give him bad news, reported harvests that did not exist. In Xushui County that August he heard of so much grain on the way that he asked the officials what they would ever do with it all. One offered to trade it for machines. Every county had plenty, Mao told him, so nobody would want it. What did he say the farmers should do?",
-   "answer": "Eat five meals a day",
-   "choices": [
-    "Hold a feast every week",
-    "Save it for three bad years",
-    "Eat five meals a day",
-    "Fatten more pigs with it"
-   ],
-   "context": "The grain was not there. By its own chief's confession that December, Xushui had claimed four times what its fields gave. The state took its share of the invented figure, and by then the county was going hungry. Ludwig von Mises and Friedrich Hayek had warned that planners who do away with prices and private property cannot know what is needed or what it is worth, and men who punish bad news know even less. The famine began to ease after the party's leaders, by an emergency order of November 3, 1960, let families keep small plots of their own again."
-  },
-  "first_hash": "1e8846f6c7",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "1e8846f6c7",
-    "was": {
-     "question": "Mao Zedong began the Great Leap Forward in 1958 and had China's farmers put into people's communes. Local officials, afraid to give him bad news, reported harvests that did not exist. In Xushui County that August he heard of so much grain on the way that he asked the officials what they would ever do with it all. One offered to trade it for machines. Every county had plenty, Mao told him, so nobody would want it. What did he say the farmers should do?",
-     "answer": "Eat five meals a day",
-     "choices": [
-      "Hold a feast every week",
-      "Save it for three bad years",
-      "Eat five meals a day",
-      "Fatten more pigs with it"
-     ],
-     "context": "The grain was not there. By its own chief's confession that December, Xushui had claimed four times what its fields gave. The state took its share of the invented figure, and by then the county was going hungry. Ludwig von Mises and Friedrich Hayek had warned that planners who do away with prices and private property cannot know what is needed or what it is worth, and men who punish bad news know even less. The famine began to ease after the party's leaders, by an emergency order of November 3, 1960, let families keep small plots of their own again."
-    },
-    "why": "KEY CHANGED. \"Five meals a day\" was an odd line, and a feast or pigs used up the grain as well. It stands in the stem now, with the communes, the state's part of the crop and the true harvest, and the question asks how false figures made real hunger."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The key is an odd quotation, and the feast, the pigs and the store all use up the grain just as well. Say that Mao believed the reports and told the people to eat it up themselves, or ask the better question: what came of it when the state took its share of harvests that were never there?"
-  }
- },
  "c6c8d39412": {
   "first": {
    "question": "Peng Dehuai, the marshal who ran China's armed forces, sent Mao Zedong a private letter in July 1959. The Great Leap Forward had done much, he began, but a habit of exaggeration had spread, and the country was living as if it were rich. Mao had the letter copied for the whole meeting, and nine days after it was written he answered in a speech. Suppose that nine things in ten were bad and the newspapers printed them all, he said. Then he and his party would perish, and would deserve to. What did he say that he himself would do?",
@@ -69,6 +33,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The key is an odd quotation, and the stem leans toward 'give up his posts', since he says that he would deserve to perish. It never says what the Great Leap was or that people were starving. Tell that, and that Mao took the letter as an attack on himself; then ask what he did to Peng. If the quotation must stay, say that he was threatening to start a new revolution against his own comrades if they turned on him."
+  },
+  "check": {
+   "of": "0e7d484fdbf5",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "Dikotter reads the threat just so: the leaders 'would have to choose between Peng and himself'. Mao's words check. The rival 'ready to give up his posts' is weaker than the key, since he talks of finding another army. Taken from facts.md and not reopened: https://en.wikipedia.org/wiki/Peng_Dehuai",
+   "sources": [
+    "https://erenow.org/modern/maos-great-famine-the-history-of-chinas-most-devastating-catastrophe-1958-62/14.php",
+    "https://www.marxists.org/reference/archive/mao/selected-works/volume-8/mswv8_34.htm",
+    "https://en.wikipedia.org/wiki/Peng_Dehuai"
+   ]
   }
  },
  "e775f71d52": {
@@ -105,6 +81,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Orphans and people left ill are losses too. Say how he got the figure without naming it: 'For this one he set the provinces' registers of births, not of deaths, against an ordinary year', or ask what hunger does to a people besides killing."
+  },
+  "check": {
+   "of": "e2eb37bad97c",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "A good question about how a count is made. Yang's cover story and his 36 and 40 million check.",
+   "sources": [
+    "https://www.nybooks.com/online/2010/12/20/finding-facts-about-maos-victims/",
+    "https://en.wikipedia.org/wiki/Yang_Jisheng_(journalist)"
+   ]
   }
  },
  "a3d3b5c15a": {
@@ -141,78 +128,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what he meant to do: he wanted to keep proof of what had been done to her, for a day when somebody would answer for it. Without that, a gravestone is the natural thing for a widower to buy. Or name the camera and ask what he took pictures of."
-  }
- },
- "62669dc8a9": {
-  "first": {
-   "question": "Comrade Duch, once a teacher of mathematics, ran Pol Pot's secret prison at Tuol Sleng, in a high school in Phnom Penh. His men photographed the prisoners as they came in, listed more than 12,000 of them, and killed almost all. About four in five were the Khmer Rouge's own soldiers and officials, for Pol Pot saw traitors everywhere in his own movement. Outside the prison his rule starved or killed about 1.7 to 2 million people, near one Cambodian in four, by the count of Ben Kiernan and others. On a list of prisoners to be killed Duch wrote \"keep for use\" beside one name, Vann Nath. What could Vann Nath do for him?",
-   "answer": "Paint portraits",
-   "choices": [
-    "Print photographs",
-    "Mend sewing machines",
-    "Translate from French",
-    "Paint portraits"
-   ],
-   "context": "Vann Nath had been to a painting school before the Khmer Rouge put him to work in the rice fields. Duch gave him a photograph and set him to make portraits from it, and he learned only later that the man was Pol Pot. He was one of the few prisoners still alive when Vietnam's army drove the Khmer Rouge out of Phnom Penh on January 7, 1979. Afterward he painted what he had seen in the prison, and in 2009 he told it to the court that tried Duch. The court counted 12,273 names on the prison's lists, 5,609 of them Pol Pot's soldiers and 4,371 his officials. It convicted Duch in 2010, and in 2012 it gave him life in prison."
   },
-  "first_hash": "e982030da1",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "e982030da1",
-    "was": {
-     "question": "Comrade Duch, once a teacher of mathematics, ran Pol Pot's secret prison at Tuol Sleng, in a high school in Phnom Penh. His men photographed the prisoners as they came in, listed more than 12,000 of them, and killed almost all. About four in five were the Khmer Rouge's own soldiers and officials, for Pol Pot saw traitors everywhere in his own movement. Outside the prison his rule starved or killed about 1.7 to 2 million people, near one Cambodian in four, by the count of Ben Kiernan and others. On a list of prisoners to be killed Duch wrote \"keep for use\" beside one name, Vann Nath. What could Vann Nath do for him?",
-     "answer": "Paint portraits",
-     "choices": [
-      "Print photographs",
-      "Mend sewing machines",
-      "Translate from French",
-      "Paint portraits"
-     ],
-     "context": "Vann Nath had been to a painting school before the Khmer Rouge put him to work in the rice fields. Duch gave him a photograph and set him to make portraits from it, and he learned only later that the man was Pol Pot. He was one of the few prisoners still alive when Vietnam's army drove the Khmer Rouge out of Phnom Penh on January 7, 1979. Afterward he painted what he had seen in the prison, and in 2009 he told it to the court that tried Duch. The court counted 12,273 names on the prison's lists, 5,609 of them Pol Pot's soldiers and 4,371 his officials. It convicted Duch in 2010, and in 2012 it gave him life in prison."
-    },
-    "why": "KEY CHANGED. The stem spoke of photographs and never of painting, so the trade could only be guessed. It now says that he was a painter and that the rulers hid who they were, and asks whose face he did not know."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem speaks of photographs, so printing them looks right, and nothing leads to painting. Say what Duch was after or what the man had been, for example: Vann Nath had made signs for cinemas before the war, and Duch wanted likenesses of Pol Pot. Or ask whose picture he was kept alive to paint. The numbers on the deaths could make room for it."
-  }
- },
- "e712350ae6": {
-  "first": {
-   "question": "Students asking for freedom raised a white statue, the Goddess of Democracy, in Tiananmen Square in Beijing in May 1989. Deng Xiaoping, who ruled China, and Premier Li Peng sent in the army on the night of June 3 to clear them out. Soldiers killed hundreds of people, perhaps thousands, and a tank pushed the statue over. Where did most of the dead fall?",
-   "answer": "On the streets west of the square",
-   "choices": [
-    "In the square, around the statue",
-    "At the gates of the universities",
-    "In the prisons, after the arrests",
-    "On the streets west of the square"
-   ],
-   "context": "The soldiers shot their way along the avenues toward the square, and many of the dead were workers and passersby who had come out to stop them or to look. The government counted 241 dead, soldiers among them. Britain's ambassador cabled that it was at least 10,000. Feng Congde, who had been one of the student leaders, says that the ambassador sent another cable three weeks later and put it at 2,700 to 3,400. Mothers of the dead had listed 202 by name by 2011."
-  },
-  "first_hash": "fcc483fb71",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "fcc483fb71",
-    "was": {
-     "question": "Students asking for freedom raised a white statue, the Goddess of Democracy, in Tiananmen Square in Beijing in May 1989. Deng Xiaoping, who ruled China, and Premier Li Peng sent in the army on the night of June 3 to clear them out. Soldiers killed hundreds of people, perhaps thousands, and a tank pushed the statue over. Where did most of the dead fall?",
-     "answer": "On the streets west of the square",
-     "choices": [
-      "In the square, around the statue",
-      "At the gates of the universities",
-      "In the prisons, after the arrests",
-      "On the streets west of the square"
-     ],
-     "context": "The soldiers shot their way along the avenues toward the square, and many of the dead were workers and passersby who had come out to stop them or to look. The government counted 241 dead, soldiers among them. Britain's ambassador cabled that it was at least 10,000. Feng Congde, who had been one of the student leaders, says that the ambassador sent another cable three weeks later and put it at 2,700 to 3,400. Mothers of the dead had listed 202 by name by 2011."
-    },
-    "why": "All that the stem described happened in the square, so the square was the answer that fitted it. It now tells of the people in the roads for two weeks, of soldiers firing on those in their way, and of the last students let out. Key kept, the prisons replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All that the stem describes happens in the square, so the square is the answer that fits it. Say: 'For two weeks the people of Beijing had stood in the roads to keep the army from reaching the students,' and that the last students were let walk out."
+  "check": {
+   "of": "b0de24f8ba8c",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "Wang's words on the law and on history, his wish that later people should see, the months of pay and the refusals to prosecute are all in Radio Free Asia's report. 'See for themselves' leaves only the camera. Taken from facts.md and not reopened: https://en.wikipedia.org/wiki/Bian_Zhongyun ; https://en.wikipedia.org/wiki/Red_August",
+   "sources": [
+    "https://www.rfa.org/cantonese/news/wang-09012021111534.html",
+    "https://en.wikipedia.org/wiki/Bian_Zhongyun",
+    "https://en.wikipedia.org/wiki/Red_August"
+   ]
   }
  },
  "8d0734e803": {
@@ -265,6 +192,197 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem never says that Chiang's soldiers held the city, or that in October they gave up or changed sides without a battle. With that told, and a word that Mao's party still rules China, only one answer fits."
+  }
+ },
+ "decac0e80a": {
+  "first": {
+   "question": "Mao Zedong began the Great Leap Forward in 1958 and had China's farmers put into people's communes. Local officials, afraid to give him bad news, reported harvests that did not exist. In Xushui County that August he heard of so much grain on the way that he asked the officials what they would ever do with it all. One offered to trade it for machines. Every county had plenty, Mao told him, so nobody would want it. What did he say the farmers should do?",
+   "answer": "Eat five meals a day",
+   "choices": [
+    "Hold a feast every week",
+    "Save it for three bad years",
+    "Eat five meals a day",
+    "Fatten more pigs with it"
+   ],
+   "context": "The grain was not there. By its own chief's confession that December, Xushui had claimed four times what its fields gave. The state took its share of the invented figure, and by then the county was going hungry. Ludwig von Mises and Friedrich Hayek had warned that planners who do away with prices and private property cannot know what is needed or what it is worth, and men who punish bad news know even less. The famine began to ease after the party's leaders, by an emergency order of November 3, 1960, let families keep small plots of their own again."
+  },
+  "first_hash": "1e8846f6c7",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "1e8846f6c7",
+    "was": {
+     "question": "Mao Zedong began the Great Leap Forward in 1958 and had China's farmers put into people's communes. Local officials, afraid to give him bad news, reported harvests that did not exist. In Xushui County that August he heard of so much grain on the way that he asked the officials what they would ever do with it all. One offered to trade it for machines. Every county had plenty, Mao told him, so nobody would want it. What did he say the farmers should do?",
+     "answer": "Eat five meals a day",
+     "choices": [
+      "Hold a feast every week",
+      "Save it for three bad years",
+      "Eat five meals a day",
+      "Fatten more pigs with it"
+     ],
+     "context": "The grain was not there. By its own chief's confession that December, Xushui had claimed four times what its fields gave. The state took its share of the invented figure, and by then the county was going hungry. Ludwig von Mises and Friedrich Hayek had warned that planners who do away with prices and private property cannot know what is needed or what it is worth, and men who punish bad news know even less. The famine began to ease after the party's leaders, by an emergency order of November 3, 1960, let families keep small plots of their own again."
+    },
+    "why": "KEY CHANGED. \"Five meals a day\" was an odd line, and a feast or pigs used up the grain as well. It stands in the stem now, with the communes, the state's part of the crop and the true harvest, and the question asks how false figures made real hunger."
+   },
+   {
+    "round": "p23",
+    "from": "3bd65fabbc",
+    "was": {
+     "question": "Mao Zedong began the Great Leap Forward in 1958. China's farmers had to give up their own plots and work together in huge people's communes, and a part of every crop had to go to the state, to feed the cities. Local officials were afraid to give Mao bad news, so they made up harvests. In Xushui County that August they told him of more grain on the way than the people could ever eat. One offered to trade it for machines. No one would want it, Mao told him, for every county had plenty, and the farmers might as well eat five meals a day. In truth the fields gave about a quarter of what the officials claimed, and by December the county was starving. How had the officials' lies helped to starve it?",
+     "answer": "The state took its part by the false count",
+     "choices": [
+      "The state sent the county no seed for spring",
+      "The officials had traded the grain for machines",
+      "The state took its part by the false count",
+      "The state would not buy what the farmers grew"
+     ],
+     "context": "The county's own chief confessed the true figure that December. All over China the state took its grain by the claimed figures, and so it carried off 30 to 37 percent of what had really been grown, where 20 to 25 had been usual. Ludwig von Mises and Friedrich Hayek had warned that planners who do away with prices and private property cannot know what is needed or what it is worth, and men who punish bad news know even less. The famine began to ease after the party's leaders, by an emergency order of November 3, 1960, let families keep small plots of their own again."
+    },
+    "why": "sourced for China, not for the county (checker); (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The key is an odd quotation, and the feast, the pigs and the store all use up the grain just as well. Say that Mao believed the reports and told the people to eat it up themselves, or ask the better question: what came of it when the state took its share of harvests that were never there?"
+  },
+  "check": {
+   "of": "91418ff0c467",
+   "round": "k9",
+   "verdict": "fail",
+   "why": "The key is keyed for Xushui itself ('How had the officials' lies helped to starve it?'), and no page that I could open says that the state took Xushui's grain by the false count. Dikotter says only that the yield was a quarter of the boast and that Xushui 'in effect, was starving'; he names no cause. The one page that tells how Xushui ran out (Bai Xing) says that the state's store and the people had no grain and that the little in store was eaten up in the free canteens in under two months. For China as a whole the key is well sourced ('With inflated crops came procurement quotas which were far too high, leading to shortages and outright famine'). Ask it of China, and the key stands. Change the last sentence of the stem to: 'Officials all over China told such lies that year. How did the lies help to starve the villages?' The key stays as it is, and the choices need only one change of word (the county to the villages): 'The state sent the villages no seed for spring' / 'The officials had traded the grain for machines' / 'The state would not buy what the farmers grew'. The context already speaks of all China.",
+   "note": "The five meals, the machines, the fourfold claim and the December confession all check.",
+   "sources": [
+    "https://erenow.org/modern/maos-great-famine-the-history-of-chinas-most-devastating-catastrophe-1958-62/11.php",
+    "https://erenow.org/modern/maos-great-famine-the-history-of-chinas-most-devastating-catastrophe-1958-62/19.php",
+    "https://www.aisixiang.com/data/73678.html"
+   ]
+  }
+ },
+ "66ac478e29": {
+  "first": {
+   "question": "Comrade Duch, once a teacher of mathematics, ran Pol Pot's secret prison at Tuol Sleng, in a high school in Phnom Penh. His men photographed the prisoners as they came in, listed more than 12,000 of them, and killed almost all. About four in five were the Khmer Rouge's own soldiers and officials, for Pol Pot saw traitors everywhere in his own movement. Outside the prison his rule starved or killed about 1.7 to 2 million people, near one Cambodian in four, by the count of Ben Kiernan and others. On a list of prisoners to be killed Duch wrote \"keep for use\" beside one name, Vann Nath. What could Vann Nath do for him?",
+   "answer": "Paint portraits",
+   "choices": [
+    "Print photographs",
+    "Mend sewing machines",
+    "Translate from French",
+    "Paint portraits"
+   ],
+   "context": "Vann Nath had been to a painting school before the Khmer Rouge put him to work in the rice fields. Duch gave him a photograph and set him to make portraits from it, and he learned only later that the man was Pol Pot. He was one of the few prisoners still alive when Vietnam's army drove the Khmer Rouge out of Phnom Penh on January 7, 1979. Afterward he painted what he had seen in the prison, and in 2009 he told it to the court that tried Duch. The court counted 12,273 names on the prison's lists, 5,609 of them Pol Pot's soldiers and 4,371 his officials. It convicted Duch in 2010, and in 2012 it gave him life in prison."
+  },
+  "first_hash": "e982030da1",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e982030da1",
+    "was": {
+     "question": "Comrade Duch, once a teacher of mathematics, ran Pol Pot's secret prison at Tuol Sleng, in a high school in Phnom Penh. His men photographed the prisoners as they came in, listed more than 12,000 of them, and killed almost all. About four in five were the Khmer Rouge's own soldiers and officials, for Pol Pot saw traitors everywhere in his own movement. Outside the prison his rule starved or killed about 1.7 to 2 million people, near one Cambodian in four, by the count of Ben Kiernan and others. On a list of prisoners to be killed Duch wrote \"keep for use\" beside one name, Vann Nath. What could Vann Nath do for him?",
+     "answer": "Paint portraits",
+     "choices": [
+      "Print photographs",
+      "Mend sewing machines",
+      "Translate from French",
+      "Paint portraits"
+     ],
+     "context": "Vann Nath had been to a painting school before the Khmer Rouge put him to work in the rice fields. Duch gave him a photograph and set him to make portraits from it, and he learned only later that the man was Pol Pot. He was one of the few prisoners still alive when Vietnam's army drove the Khmer Rouge out of Phnom Penh on January 7, 1979. Afterward he painted what he had seen in the prison, and in 2009 he told it to the court that tried Duch. The court counted 12,273 names on the prison's lists, 5,609 of them Pol Pot's soldiers and 4,371 his officials. It convicted Duch in 2010, and in 2012 it gave him life in prison."
+    },
+    "why": "KEY CHANGED. The stem spoke of photographs and never of painting, so the trade could only be guessed. It now says that he was a painter and that the rulers hid who they were, and asks whose face he did not know."
+   },
+   {
+    "round": "p23",
+    "from": "62669dc8a9",
+    "was": {
+     "question": "Comrade Duch, once a teacher of mathematics, ran a secret prison in Phnom Penh for the Khmer Rouge, the communists who ruled Cambodia from 1975 to 1979. His men listed more than 12,000 prisoners there and killed almost all of them. About four in five were the Khmer Rouge's own soldiers and officials, for the men at the top saw traitors everywhere. Duch kept one man, Vann Nath, alive because he was a painter. He gave him a photograph and set him to make a large portrait from it. The men who gave the orders kept their names and faces hidden, and most people were told only that an order came from \"the Organization.\" Vann Nath did not know the man in the photograph, and he learned only later who it was. Whose portrait had he painted?",
+     "answer": "Pol Pot, the country's leader",
+     "choices": [
+      "Duch, the prison's commander",
+      "Mao Zedong, China's late leader",
+      "Pol Pot, the country's leader",
+      "Norodom Sihanouk, the former king"
+     ],
+     "context": "Pol Pot was a made-up name, and his own sister learned that the ruler was her brother only in 1978, when she saw his picture. His rule starved or killed about 1.7 to 2 million people, near one Cambodian in four, by the count of Ben Kiernan and others. On a list of prisoners to be killed Duch had written \"keep for use\" beside Vann Nath's name. He was one of the few prisoners still alive when Vietnam's army drove the Khmer Rouge out of Phnom Penh on January 7, 1979. Afterward he painted what he had seen in the prison, and in 2009 he told it to the court that tried Duch. The court counted 12,273 names on the prison's lists, 5,609 of them soldiers of the Khmer Rouge and 4,371 its officials. It convicted Duch in 2010, and in 2012 it gave him life in prison."
+    },
+    "why": "another painter was spared too (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem speaks of photographs, so printing them looks right, and nothing leads to painting. Say what Duch was after or what the man had been, for example: Vann Nath had made signs for cinemas before the war, and Duch wanted likenesses of Pol Pot. Or ask whose picture he was kept alive to paint. The numbers on the deaths could make room for it."
+  },
+  "check": {
+   "of": "ece260d04c70",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "True. Polish: 'Duch kept one man, Vann Nath, alive because he was a painter' may read as if he were the only one spared; Bou Meng, another painter, was kept too. 'Duch kept a man named Vann Nath alive because he was a painter' is safer. Taken from facts.md and not reopened: https://en.wikipedia.org/wiki/Vann_Nath",
+   "sources": [
+    "https://www.aljazeera.com/news/2009/6/29/cambodia-torture-survivor-testifies",
+    "https://www.deseret.com/1997/8/6/19327635/siblings-struggle-with-ties-to-pol-pot",
+    "https://en.wikipedia.org/wiki/Vann_Nath"
+   ]
+  }
+ },
+ "561955107e": {
+  "first": {
+   "question": "Students asking for freedom raised a white statue, the Goddess of Democracy, in Tiananmen Square in Beijing in May 1989. Deng Xiaoping, who ruled China, and Premier Li Peng sent in the army on the night of June 3 to clear them out. Soldiers killed hundreds of people, perhaps thousands, and a tank pushed the statue over. Where did most of the dead fall?",
+   "answer": "On the streets west of the square",
+   "choices": [
+    "In the square, around the statue",
+    "At the gates of the universities",
+    "In the prisons, after the arrests",
+    "On the streets west of the square"
+   ],
+   "context": "The soldiers shot their way along the avenues toward the square, and many of the dead were workers and passersby who had come out to stop them or to look. The government counted 241 dead, soldiers among them. Britain's ambassador cabled that it was at least 10,000. Feng Congde, who had been one of the student leaders, says that the ambassador sent another cable three weeks later and put it at 2,700 to 3,400. Mothers of the dead had listed 202 by name by 2011."
+  },
+  "first_hash": "fcc483fb71",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "fcc483fb71",
+    "was": {
+     "question": "Students asking for freedom raised a white statue, the Goddess of Democracy, in Tiananmen Square in Beijing in May 1989. Deng Xiaoping, who ruled China, and Premier Li Peng sent in the army on the night of June 3 to clear them out. Soldiers killed hundreds of people, perhaps thousands, and a tank pushed the statue over. Where did most of the dead fall?",
+     "answer": "On the streets west of the square",
+     "choices": [
+      "In the square, around the statue",
+      "At the gates of the universities",
+      "In the prisons, after the arrests",
+      "On the streets west of the square"
+     ],
+     "context": "The soldiers shot their way along the avenues toward the square, and many of the dead were workers and passersby who had come out to stop them or to look. The government counted 241 dead, soldiers among them. Britain's ambassador cabled that it was at least 10,000. Feng Congde, who had been one of the student leaders, says that the ambassador sent another cable three weeks later and put it at 2,700 to 3,400. Mothers of the dead had listed 202 by name by 2011."
+    },
+    "why": "All that the stem described happened in the square, so the square was the answer that fitted it. It now tells of the people in the roads for two weeks, of soldiers firing on those in their way, and of the last students let out. Key kept, the prisons replaced."
+   },
+   {
+    "round": "p23",
+    "from": "e712350ae6",
+    "was": {
+     "question": "Students camped in Tiananmen Square in Beijing in the spring of 1989 to ask China's Communist rulers for freedom, and raised a white statue there, the Goddess of Democracy. Deng Xiaoping, who ruled China, and Premier Li Peng sent for the army in May. But for two weeks the people of Beijing stood in the roads by the thousand and would not let it through to the students. On the night of June 3 the soldiers came again, and this time they opened fire on the people in their way. They killed hundreds, perhaps thousands. When they reached the square they let the last students walk out, and before long a tank pushed the statue over. Where did most of the dead fall?",
+     "answer": "On the streets west of the square",
+     "choices": [
+      "In the square, around the statue",
+      "At the gates of the universities",
+      "In the army's camps outside the city",
+      "On the streets west of the square"
+     ],
+     "context": "The worst of it was at Muxidi, about three miles west of the square, where a crowd had blocked the avenue. Many of the dead were workers and passersby who had come out to stop the soldiers or to look. The government counted 241 dead, soldiers among them. Britain's ambassador cabled that it was at least 10,000. Feng Congde, who had been one of the student leaders, says that the ambassador sent another cable three weeks later and put it at 2,700 to 3,400. Mothers of the dead had listed 202 by name by 2011."
+    },
+    "why": "the order is not sure (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All that the stem describes happens in the square, so the square is the answer that fits it. Say: 'For two weeks the people of Beijing had stood in the roads to keep the army from reaching the students,' and that the last students were let walk out."
+  },
+  "check": {
+   "of": "d4771fe603fc",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "True. Polish: the statue seems to have fallen before or while the last students left, so drop the order: 'When they reached the square a tank pushed the statue over, and they let the last students walk out.'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre",
+    "https://en.wikipedia.org/wiki/Goddess_of_Democracy"
+   ]
   }
  }
 }

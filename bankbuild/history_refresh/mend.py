@@ -199,6 +199,9 @@ def polish(rnd: str, src: str) -> None:
             new = json.loads(text.replace(a, b))
             whys.append(why)
         units.setdefault(uid, {})[h] = {**new, 'why': '; '.join(dict.fromkeys(whys))}
+    for key in todo:
+        if key.startswith('card:'):  # a card may change with no question of its unit
+            units.setdefault(key[5:], {})
     for uid, mended in units.items():
         write_json(path(rnd, uid, 'in'), {'unit': uid, 'mend': [{'hash': h} for h in mended]})
         out = {'unit': uid, 'mended': mended, 'kept': {}}

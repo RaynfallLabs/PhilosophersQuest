@@ -33,42 +33,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say why the insurers cancelled: the plans did not meet the new law's rules, and the law spared only old plans that had not been altered since it was signed. Without that, 'if it met all of the new rules' is the better answer."
-  }
- },
- "b2579d755e": {
-  "first": {
-   "question": "\"With respect to the notion that I can just suspend deportations through executive order,\" Barack Obama said in March 2011, \"that's just not the case, because there are laws on the books that Congress has passed.\" In June 2012 his secretary of homeland security, Janet Napolitano, put off the deportation of people brought to the country as children, a program called Deferred Action for Childhood Arrivals (DACA). In November 2014 he announced a larger one for some four million parents, Deferred Action for Parents of Americans (DAPA). Texas and 25 other states sued, and in February 2015 Judge Andrew Hanen stopped DAPA before it began. What fault did he find in it?",
-   "answer": "The public had been given no chance to comment",
-   "choices": [
-    "The money for it had not been voted by Congress",
-    "The public had been given no chance to comment",
-    "The president had not signed the order himself",
-    "The parents would have become citizens by it"
-   ],
-   "context": "A law of 1946 makes an agency publish a new rule and hear the public before the rule binds anyone. The Supreme Court split four to four in June 2016, and so DAPA stayed blocked. At that meeting in 2011 Obama had also said that he could choose which cases to press first."
   },
-  "first_hash": "0555944a5e",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "0555944a5e",
-    "was": {
-     "question": "\"With respect to the notion that I can just suspend deportations through executive order,\" Barack Obama said in March 2011, \"that's just not the case, because there are laws on the books that Congress has passed.\" In June 2012 his secretary of homeland security, Janet Napolitano, put off the deportation of people brought to the country as children, a program called Deferred Action for Childhood Arrivals (DACA). In November 2014 he announced a larger one for some four million parents, Deferred Action for Parents of Americans (DAPA). Texas and 25 other states sued, and in February 2015 Judge Andrew Hanen stopped DAPA before it began. What fault did he find in it?",
-     "answer": "The public had been given no chance to comment",
-     "choices": [
-      "The money for it had not been voted by Congress",
-      "The public had been given no chance to comment",
-      "The president had not signed the order himself",
-      "The parents would have become citizens by it"
-     ],
-     "context": "A law of 1946 makes an agency publish a new rule and hear the public before the rule binds anyone. The Supreme Court split four to four in June 2016, and so DAPA stayed blocked. At that meeting in 2011 Obama had also said that he could choose which cases to press first."
-    },
-    "why": "The opening quotation led to a clash with Congress, and nothing told of the law of 1946 that the ruling rested on. The law, the skipped step and the administration's answer are in the stem now, and the question asks for the evidence that beat that answer, which a reader can reason to. The old key is told in the stem; 'the president had not signed it himself', which was true, is gone."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The opening quotation leads the reader to a clash with Congress, and the key is about something else. Say that a law of 1946 makes a government office publish a new rule and hear the public before it takes effect. Say too that the program was set up by a memo from the department, for 'the president had not signed it himself' may well be true."
+  "check": {
+   "of": "461b88754124",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The rule of June 2010 gives 40 to 67 percent a year and says that the true share would be higher, so 'every year 40 percent or more' holds. The speech of November 4 names no condition of price, age or health.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2010-06-17/html/2010-14488.htm",
+    "https://www.presidency.ucsb.edu/documents/remarks-the-organizing-for-action-obamacare-summit",
+    "https://www.factcheck.org/2014/04/millions-lost-insurance/"
+   ]
   }
  },
  "41977e5705": {
@@ -105,6 +81,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who in Congress insisted on the short meetings that winter, and that it was done to keep Obama from filling posts. Then 'who did it first' has something to be first before, and the answer has its sting."
+  },
+  "check": {
+   "of": "1ddb63cac542",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "Boehner's aim ('block President Barack Obama from making any recess appointments') and Reid's of November 16, 2007 ('to prevent recess appointments') are both on record. The year 2007 now rules out two of the four choices for anyone who knows the presidents; what is left is a fair step of reasoning.",
+   "sources": [
+    "https://www.wilsoncenter.org/publication/congress-takes-recess-pro-formas",
+    "https://www.everycrsreport.com/reports/R42329.html",
+    "https://www.law.cornell.edu/supremecourt/text/12-1281"
+   ]
   }
  },
  "9d349577bf": {
@@ -141,6 +129,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Any of the four could be so. Say when the groups had applied, how long an answer usually took, and what tax-exempt status would have given them; then ask what the inspector found about how long they had been kept. The planted question at the lawyers' meeting can go."
+  },
+  "check": {
+   "of": "582bc6f0425a",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "160 of the 296 were still open (54 percent), for 206 to 1,138 days; 'criticize how the country is being run' is on the list of June 2011, and none of the three wrong choices is. The stem says 'and others too', as it must.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/IRS_targeting_controversy",
+    "https://www.thetaxadviser.com/issues/2013/jul/taxtrends-july2013-story-02/ (search extract, for the goal of 121 days)"
+   ]
   }
  },
  "2b42fc823f": {
@@ -177,6 +176,20 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Two long cases end in a guess among four press rooms, and the Pentagon fits a bomb plot best. Give a pointer: 'Members of another branch of the government were angry, for the president's men had no business in their building.' Better to ask what the department did to Rosen or to the agency."
+  },
+  "check": {
+   "of": "33fab8310d09",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The general rule (Zurcher v. Stanford Daily, 1978) and the law of 1980 with its exception for a suspect are both as told. Kim worked at the State Department on contract; 'worked for' is fair. 'Reporter' stands in the question and in the key only; 'before he could read Rosen's email' would take away that echo.",
+   "sources": [
+    "https://www.law.cornell.edu/uscode/text/42/2000aa",
+    "https://en.wikipedia.org/wiki/Zurcher_v._Stanford_Daily",
+    "https://fas.org/publication/kim-rosen-warrant/",
+    "https://en.wikipedia.org/wiki/Stephen_Jin-Woo_Kim",
+    "https://www.npr.org/2009/10/13/113744059/the-nation-the-white-house-vs-fox-news-its-war (search extract, for the words of October 2009)"
+   ]
   }
  },
  "9d19a86acd": {
@@ -213,6 +226,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A missed payment fits, since the stem never says how the quarrel ended. Say that they struck a bargain just in time and that every bill was paid, but that the firms that judge how safe a loan is had been watching."
+  },
+  "check": {
+   "of": "2a5607f3ea56",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "Standard and Poor's: the plan 'falls short' of what would steady the debt; the law held no tax increase and up to 2.4 trillion dollars of cuts. No change needed.",
+   "sources": [
+    "https://www.housingwire.com/articles/full-text-sp-downgrades-us-debt-rating/"
+   ]
   }
  },
  "802ef57be1": {
@@ -249,6 +272,81 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what Page was charged with, that his meetings with Russians were held against him, and what the request did tell the court of who paid for the reports. As it stands the stem leads the reader to 'ordered by a paying client', and his offer to answer questions sounds left out too."
+  },
+  "check": {
+   "of": "21fb481025b3",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The key is the inspector general's own finding: the applications made the evidence appear 'stronger than was actually the case.' The secret court hears only the government, the charge of working with Russia 'relied entirely' on Steele, and the memorandum of August 17, 2016 did carry the employee's view that Page had 'candidly described' his contact.",
+   "sources": [
+    "https://oig.justice.gov/node/1100",
+    "https://www.justsecurity.org/67691/the-crossfire-hurricane-reports-inconvenient-findings/",
+    "https://en.wikipedia.org/wiki/Carter_Page"
+   ]
+  }
+ },
+ "1af4a2d010": {
+  "first": {
+   "question": "\"With respect to the notion that I can just suspend deportations through executive order,\" Barack Obama said in March 2011, \"that's just not the case, because there are laws on the books that Congress has passed.\" In June 2012 his secretary of homeland security, Janet Napolitano, put off the deportation of people brought to the country as children, a program called Deferred Action for Childhood Arrivals (DACA). In November 2014 he announced a larger one for some four million parents, Deferred Action for Parents of Americans (DAPA). Texas and 25 other states sued, and in February 2015 Judge Andrew Hanen stopped DAPA before it began. What fault did he find in it?",
+   "answer": "The public had been given no chance to comment",
+   "choices": [
+    "The money for it had not been voted by Congress",
+    "The public had been given no chance to comment",
+    "The president had not signed the order himself",
+    "The parents would have become citizens by it"
+   ],
+   "context": "A law of 1946 makes an agency publish a new rule and hear the public before the rule binds anyone. The Supreme Court split four to four in June 2016, and so DAPA stayed blocked. At that meeting in 2011 Obama had also said that he could choose which cases to press first."
+  },
+  "first_hash": "0555944a5e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "0555944a5e",
+    "was": {
+     "question": "\"With respect to the notion that I can just suspend deportations through executive order,\" Barack Obama said in March 2011, \"that's just not the case, because there are laws on the books that Congress has passed.\" In June 2012 his secretary of homeland security, Janet Napolitano, put off the deportation of people brought to the country as children, a program called Deferred Action for Childhood Arrivals (DACA). In November 2014 he announced a larger one for some four million parents, Deferred Action for Parents of Americans (DAPA). Texas and 25 other states sued, and in February 2015 Judge Andrew Hanen stopped DAPA before it began. What fault did he find in it?",
+     "answer": "The public had been given no chance to comment",
+     "choices": [
+      "The money for it had not been voted by Congress",
+      "The public had been given no chance to comment",
+      "The president had not signed the order himself",
+      "The parents would have become citizens by it"
+     ],
+     "context": "A law of 1946 makes an agency publish a new rule and hear the public before the rule binds anyone. The Supreme Court split four to four in June 2016, and so DAPA stayed blocked. At that meeting in 2011 Obama had also said that he could choose which cases to press first."
+    },
+    "why": "The opening quotation led to a clash with Congress, and nothing told of the law of 1946 that the ruling rested on. The law, the skipped step and the administration's answer are in the stem now, and the question asks for the evidence that beat that answer, which a reader can reason to. The old key is told in the stem; 'the president had not signed it himself', which was true, is gone."
+   },
+   {
+    "round": "p23",
+    "from": "b2579d755e",
+    "was": {
+     "question": "Barack Obama said in March 2011 that he could not \"just suspend deportations through executive order,\" because \"there are laws on the books that Congress has passed.\" In November 2014 he announced a program to put off the deportation of some four million parents who were in the country unlawfully. It was called Deferred Action for Parents of Americans (DAPA), and Texas and 25 other states sued. A law of 1946 makes a government department publish a new rule and hear the public's comments before it binds anyone, and that had not been done. The administration answered that this was no rule, only advice: its officers would still use their own judgment in each case. Judge Andrew Hanen was not persuaded. A program of 2012, for people brought to the country as children, worked the same way, and it had taken in more than 700,000 requests. He looked at its record, and in February 2015 stopped DAPA. What did that record show?",
+     "answer": "Nobody who met its terms had been refused",
+     "choices": [
+      "Most of those who asked had been refused",
+      "Its officers had often disagreed on like cases",
+      "Nobody who met its terms had been refused",
+      "The public had been heard before it began"
+     ],
+     "context": "Hanen had asked the government's lawyers about anybody who met the terms and was still refused, and they gave him no evidence of one. So the officers were not using their own judgment, he held; the program bound them as a rule does, and the public should have been heard first. He did not decide whether it broke the Constitution. He also quoted what Obama had told a crowd in Chicago that November: \"I just took action to change the law.\" The Supreme Court split four to four in June 2016, and so DAPA stayed blocked."
+    },
+    "why": "his finding was disputed (checker); (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The opening quotation leads the reader to a clash with Congress, and the key is about something else. Say that a law of 1946 makes a government office publish a new rule and hear the public before it takes effect. Say too that the program was set up by a memo from the department, for 'the president had not signed it himself' may well be true."
+  },
+  "check": {
+   "of": "98a963c35e4e",
+   "round": "k9",
+   "verdict": "fail",
+   "why": "The key is a judge's finding, but the question asks for it as plain fact: 'What did that record show?' - 'Nobody who met its terms had been refused.' That was disputed on the record itself. A sworn paper by the government's Donald Neufeld said that applications 'have also been denied on the basis that deferred action was not appropriate for other reasons not expressly set forth in [the] 2012 DACA Memorandum', and that the government had no means of counting them. Hanen held that the government could not 'produce evidence concerning applicants who met the program's criteria but were denied'; the appeals court let his finding stand, and the judge who dissented called it clearly wrong. The unit's own rule is to claim only what each inquiry found, and the card already says 'he held'. Mend the end of the stem: 'He looked at its record, and in February 2015 he stopped DAPA. What did he say that the record showed?' Mend the first sentence of the context: 'Hanen had asked the government's lawyers how many people had met the terms and still been refused, and they could not give him a number.' Key and choices may stand.",
+   "note": "The rest is right: the quotation of March 2011, the law of 1946, the 700,000 requests, the four to four split.",
+   "sources": [
+    "https://caselaw.findlaw.com/us-5th-circuit/1717898.html",
+    "https://en.wikipedia.org/wiki/United_States_v._Texas_(2016)"
+   ]
   }
  }
 }

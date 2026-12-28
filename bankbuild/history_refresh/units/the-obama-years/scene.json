@@ -69,27 +69,6 @@
   "needs": "",
   "batch": "r10_b01"
  },
- "b2579d755e": {
-  "retell": "Obama announced a program sparing some four million parents from deportation. States sued because the rule had not gone out for public comment. The government said it was only advice, each case judged by itself. The judge looked at the earlier program's 700,000 requests and was not persuaded.",
-  "guessed": [
-   "That the record would show whether officers really used judgment"
-  ],
-  "could_be": [
-   "That officers had approved nearly everyone who met the list, with no judgment of their own",
-   "That very few were ever refused",
-   "That officers had been told what to decide"
-  ],
-  "fits": {
-   "Its officers had often disagreed on like cases": "no, because that would show that they did use their own judgment",
-   "The public had been heard before it began": "no, because that would help the government's side",
-   "Most of those who asked had been refused": "no, because that would show judgment at work",
-   "Nobody who met its terms had been refused": "yes: then no officer was judging anything and it was a rule"
-  },
-  "left_asking": "none: if nobody who fits is refused, no officer is using judgment",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r10_b01"
- },
  "41977e5705": {
   "retell": "Obama filled three posts without a Senate vote while the Senate was holding token meetings to avoid a recess. The Supreme Court ruled against him 9 to 0. The trick began in November 2007 against another president. Who did it and to whom?",
   "guessed": [
@@ -110,5 +89,93 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r10_b01"
+ },
+ "9d349577bf": {
+  "retell": "The tax office under Obama singled out groups with Tea Party style names that asked for tax-exempt status, and kept them waiting for years; a report said it used improper signs to choose them.",
+  "guessed": [
+   "That the other sign was political too, about what the group said or believed.",
+   "That the asking group would have put such a thing in its papers."
+  ],
+  "could_be": [
+   "Saying in its papers that the country was badly run",
+   "Being against government spending, debt or taxes",
+   "Being against the health law",
+   "Taking large gifts",
+   "Planning to work in elections"
+  ],
+  "fits": {
+   "Criticism of how the country was run": "yes; it goes with the names and with 'inappropriate'",
+   "Large salaries paid to its leaders": "no, because that would be a proper thing for a tax office to look into",
+   "A leader who had once been in prison": "could be, but nothing in the stem points to it",
+   "Gifts of money from other countries": "could be, but it too would be a proper thing to look into, and the report called the signs improper"
+  },
+  "left_asking": "none; the word 'inappropriate' rules out the signs that a tax office may fairly use",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b02"
+ },
+ "2b42fc823f": {
+  "retell": "The FBI hunts the man who leaked a secret report to a reporter; to read the reporter's email it swears to a judge that the reporter himself is a likely criminal, though he is never charged.",
+  "guessed": [
+   "That there is some special protection for reporters; the stem says that ordinary people have none and leaves the rest open."
+  ],
+  "could_be": [
+   "A law shields reporters' papers unless the reporter himself is suspected of the crime",
+   "The judge would have refused otherwise",
+   "To keep Rosen from being told of the search"
+  ],
+  "fits": {
+   "A secret told to one man alone was not yet a crime": "no, because Kim was already suspected of a crime for telling Rosen",
+   "A law shielded reporters who had no part in a crime": "yes; it explains why he was called a partner in the crime when an innocent man's papers may be searched",
+   "Kim could be tried only if he had had a partner": "no, because the question is about reading the email, not about trying Kim",
+   "Rosen had offered to pay Kim well for the secret": "no, because that would be a reason to charge him, and he never was charged"
+  },
+  "left_asking": "none; it explains both the oath and why he was never charged",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b02"
+ },
+ "9d19a86acd": {
+  "retell": "Obama and the House Republicans agree at the last minute on more borrowing and some cuts; three days later a rating firm lowers America's grade and blames the bargain.",
+  "guessed": [
+   "What the bargain held: how much was cut and how much more could be borrowed is not told."
+  ],
+  "could_be": [
+   "It cut too little to steady the debt",
+   "It cut too much and would hurt growth",
+   "It raised no taxes",
+   "It was reached so late that it showed politics could not be trusted"
+  ],
+  "fits": {
+   "It put foreign lenders first in line": "no, because lenders' safety is what the firm grades",
+   "It raised taxes much too steeply": "no, because more taxes would make a country likelier to pay, and Republicans were half of the bargain",
+   "It cut too deeply into spending": "no, because cuts make a borrower likelier to pay",
+   "It did too little to steady the debt": "yes; the firm grades how likely a country is to pay back what it owes"
+  },
+  "left_asking": "How much did it cut, and how much would have been enough? The answer still holds without the figures.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b02"
+ },
+ "29f995af03": {
+  "retell": "Obama promised that people could keep their plans; the law spared old plans from many rules on one condition; many lost that and were canceled; he later said that the condition was part of the promise.",
+  "guessed": [
+   "That the condition was about the plan and not about the person."
+  ],
+  "could_be": [
+   "That the plan had not changed since the law was passed",
+   "That the plan met the new rules",
+   "That the person had bought it before the law"
+  ],
+  "fits": {
+   "The plan had to cost less than a new one": "could be, but nothing in the stem is about cost",
+   "The plan's terms had to stay the same": "yes; plans change every year, which is how so many would lose the protection",
+   "The plan had to be five years old or more": "no, because plans would then gain protection with time, not lose it",
+   "The plan's owner had to stay in good health": "no, because it was the plans that lost it, and by the million"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b02"
  }
 }

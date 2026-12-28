@@ -33,42 +33,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Three choices all sound like his real charges, so only the order on a list decides. Say that he was a Saudi and that American troops had come to his country in 1990 for the war over Kuwait and stayed; then ask what about America had first turned him against it, with no second true charge among the choices."
-  }
- },
- "966cd117e1": {
-  "first": {
-   "question": "An FBI agent in New York was trying to find out who had bombed the USS Cole. Late in August 2001 he read that a man who might be linked to that attack was in the United States. The man was Khalid al-Mihdhar. The agent wanted to join the search for him, and headquarters said no. He wrote back that someday someone would die. On September 11 Mihdhar helped to hijack the plane that hit the Pentagon. The 9/11 Commission, set up to learn how the plot was missed, printed what the agent wrote. What reason had the agent been given?",
-   "answer": "He worked on crimes, and this was spy work",
-   "choices": [
-    "The CIA was already watching the man itself",
-    "He worked on crimes, and this was spy work",
-    "The man had entered on a lawful visa",
-    "He was needed on the case that he had"
-   ],
-   "context": "The FBI kept its criminal agents apart from its intelligence agents, and people called the line between them \"the wall.\" The 9/11 Commission found that headquarters seemed to have misunderstood the rules, and that the agent could have made the search. The job went to a man for whom it was his very first counterterrorism lead. The CIA had learned in January 2000 that Mihdhar held an American visa, and he was not put on the watch list until August 24, 2001. The Commission said that the most important failure \"was one of imagination.\" The Patriot Act took down much of the wall six weeks after the attacks."
   },
-  "first_hash": "6fa89af316",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "6fa89af316",
-    "was": {
-     "question": "An FBI agent in New York was trying to find out who had bombed the USS Cole. Late in August 2001 he read that a man who might be linked to that attack was in the United States. The man was Khalid al-Mihdhar. The agent wanted to join the search for him, and headquarters said no. He wrote back that someday someone would die. On September 11 Mihdhar helped to hijack the plane that hit the Pentagon. The 9/11 Commission, set up to learn how the plot was missed, printed what the agent wrote. What reason had the agent been given?",
-     "answer": "He worked on crimes, and this was spy work",
-     "choices": [
-      "The CIA was already watching the man itself",
-      "He worked on crimes, and this was spy work",
-      "The man had entered on a lawful visa",
-      "He was needed on the case that he had"
-     ],
-     "context": "The FBI kept its criminal agents apart from its intelligence agents, and people called the line between them \"the wall.\" The 9/11 Commission found that headquarters seemed to have misunderstood the rules, and that the agent could have made the search. The job went to a man for whom it was his very first counterterrorism lead. The CIA had learned in January 2000 that Mihdhar held an American visa, and he was not put on the watch list until August 24, 2001. The Commission said that the most important failure \"was one of imagination.\" The Patriot Act took down much of the wall six weeks after the attacks."
-    },
-    "why": "KEY CHANGED. The stem never said that the FBI kept two kinds of agents apart, so two of the wrong reasons fitted as well, and the right one only made the reader ask why it mattered. The rule and the refusal are now told, and the key is what the rule was for."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that the FBI kept its criminal agents and its intelligence agents apart, under rules that people called 'the wall', and ask what it was meant to do or what it stopped. As told, 'the CIA was already watching him' and 'he was needed on his own case' both fit."
+  "check": {
+   "of": "e7204842c514",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The 9/11 Commission says only 'the Saudi monarchy'; that he put the offer to King Fahd himself (with Prince Sultan, the defense minister) is in Wikipedia, and other accounts have Sultan refuse it. The stem's 'the king turned him down' holds for the crown's decision. The statement of 1998 says nothing of a new king, of Mecca shut to pilgrims or of money paid to a king.",
+   "sources": [
+    "https://www.9-11commission.gov/report/911Report_Ch2.htm",
+    "https://irp.fas.org/world/para/docs/980223-fatwa.htm",
+    "https://en.wikipedia.org/wiki/Osama_bin_Laden"
+   ]
   }
  },
  "3e0f68ad26": {
@@ -105,6 +81,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the sticking point: the Taliban said that they would never hand him straight to the United States, and the offer was about who would hold him. Even then the United Nations fits, so that choice should go; or ask what Bush answered to the offer."
+  },
+  "check": {
+   "of": "67fcc13b12f5",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The ambassador is Abdul Salam Zaeef, in Pakistan, reported on September 11 itself. The three wrong choices are false. No change needed.",
+   "sources": [
+    "https://www.irishtimes.com/news/taliban-ambassador-condemns-us-attacks-1.396144",
+    "https://en.wikipedia.org/wiki/Hijackers_in_the_September_11_attacks",
+    "https://abcnews.com/International/story?id=80482"
+   ]
   }
  },
  "cfe2241256": {
@@ -141,6 +129,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem leaves out September 11 and the fighting in Afghanistan, which the answer rests on. Say that America had been at war with the men behind the attacks of September 11 for less than a year. As told, 'Iraq would split apart' could just as well be the 'central' one of several reasons."
+  },
+  "check": {
+   "of": "2b1b15ec8860",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "Scowcroft's sentence is quoted exactly, and the excerpt speaks of none of the three wrong choices. (He also doubted that Saddam would hand weapons to terrorists; the stem says only that he agreed that Saddam wanted them, which is true.)",
+   "sources": [
+    "https://encyclopedia.com/defense/encyclopedias-almanacs-transcripts-and-maps/scowcroft-brent"
+   ]
   }
  },
  "68bfdf0214": {
@@ -177,6 +175,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem says that a rate carries news but never of what, and it has just told me that house prices fell, so 'House prices will never fall' fits it better than the key. Say how it works when nobody holds the rate down: when people put more money by, banks have more to lend, and the rate falls."
+  },
+  "check": {
+   "of": "4e9f47f86d62",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new text is the Austrian account, told rightly, and the Federal Reserve's figures hold. 'House prices will never fall' is a belief that many held, but not what the rate says in Mises and Hayek's account, and the question asks for that account.",
+   "sources": [
+    "https://grokipedia.com/page/Austrian_business_cycle_theory",
+    "https://en.wikipedia.org/wiki/Federal_funds_rate"
+   ]
   }
  },
  "279e651e3b": {
@@ -213,6 +222,83 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The key is an odd detail that no class teaches, and dogs, pools and bowling alleys fit as well. Give the arrow makers in the stem and ask why the Senate put them in a bank bill, or what the tax breaks were meant to do."
+  },
+  "check": {
+   "of": "c44ed8a51655",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "Steve Ellis gave a second aim, to tie a stalled tax package to a bill that had to pass; it is not among the choices, so the key stands alone. DeFazio's bill is dated December 6, 2006; 33 Democrats and 24 Republicans changed to yes, which makes 57.",
+   "sources": [
+    "https://www.heraldnet.com/news/pork-packed-into-700-billion-bailout-bill",
+    "https://www.govinfo.gov/content/pkg/BILLS-109hr6385ih/xml/BILLS-109hr6385ih.xml",
+    "https://en.wikipedia.org/wiki/Emergency_Economic_Stabilization_Act_of_2008",
+    "https://taxfoundation.org/blog/senate-approves-bailout-bill-crammed-tax-expenditures/"
+   ]
+  }
+ },
+ "a939f375e5": {
+  "first": {
+   "question": "An FBI agent in New York was trying to find out who had bombed the USS Cole. Late in August 2001 he read that a man who might be linked to that attack was in the United States. The man was Khalid al-Mihdhar. The agent wanted to join the search for him, and headquarters said no. He wrote back that someday someone would die. On September 11 Mihdhar helped to hijack the plane that hit the Pentagon. The 9/11 Commission, set up to learn how the plot was missed, printed what the agent wrote. What reason had the agent been given?",
+   "answer": "He worked on crimes, and this was spy work",
+   "choices": [
+    "The CIA was already watching the man itself",
+    "He worked on crimes, and this was spy work",
+    "The man had entered on a lawful visa",
+    "He was needed on the case that he had"
+   ],
+   "context": "The FBI kept its criminal agents apart from its intelligence agents, and people called the line between them \"the wall.\" The 9/11 Commission found that headquarters seemed to have misunderstood the rules, and that the agent could have made the search. The job went to a man for whom it was his very first counterterrorism lead. The CIA had learned in January 2000 that Mihdhar held an American visa, and he was not put on the watch list until August 24, 2001. The Commission said that the most important failure \"was one of imagination.\" The Patriot Act took down much of the wall six weeks after the attacks."
+  },
+  "first_hash": "6fa89af316",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "6fa89af316",
+    "was": {
+     "question": "An FBI agent in New York was trying to find out who had bombed the USS Cole. Late in August 2001 he read that a man who might be linked to that attack was in the United States. The man was Khalid al-Mihdhar. The agent wanted to join the search for him, and headquarters said no. He wrote back that someday someone would die. On September 11 Mihdhar helped to hijack the plane that hit the Pentagon. The 9/11 Commission, set up to learn how the plot was missed, printed what the agent wrote. What reason had the agent been given?",
+     "answer": "He worked on crimes, and this was spy work",
+     "choices": [
+      "The CIA was already watching the man itself",
+      "He worked on crimes, and this was spy work",
+      "The man had entered on a lawful visa",
+      "He was needed on the case that he had"
+     ],
+     "context": "The FBI kept its criminal agents apart from its intelligence agents, and people called the line between them \"the wall.\" The 9/11 Commission found that headquarters seemed to have misunderstood the rules, and that the agent could have made the search. The job went to a man for whom it was his very first counterterrorism lead. The CIA had learned in January 2000 that Mihdhar held an American visa, and he was not put on the watch list until August 24, 2001. The Commission said that the most important failure \"was one of imagination.\" The Patriot Act took down much of the wall six weeks after the attacks."
+    },
+    "why": "KEY CHANGED. The stem never said that the FBI kept two kinds of agents apart, so two of the wrong reasons fitted as well, and the right one only made the reader ask why it mattered. The rule and the refusal are now told, and the key is what the rule was for."
+   },
+   {
+    "round": "p23",
+    "from": "966cd117e1",
+    "was": {
+     "question": "An FBI agent in New York was trying to find out who had bombed an American warship, the USS Cole. Late in August 2001 he read that Khalid al-Mihdhar, a man who might be linked to that attack, was in the United States, and he asked to join the search for him. Headquarters said no, because of what people at the FBI called the wall. To listen in on a suspected criminal's telephone, agents had to show a judge that a crime was likely. To listen in on a foreign spy or terrorist they went to a secret court, and there they had to show only whom he was working for. So the FBI kept the agents who worked on crimes, as this one did, apart from the agents who worked on spies. He wrote back that someday someone would die. On September 11 Mihdhar helped to hijack the plane that hit the Pentagon. What was the wall supposed to prevent?",
+     "answer": "Using spy warrants to get around the rules for crimes",
+     "choices": [
+      "The CIA taking over the cases of the FBI",
+      "Two offices hunting for the same man at once",
+      "Using spy warrants to get around the rules for crimes",
+      "Spies finding out what the FBI knew about them"
+     ],
+     "context": "A judge might throw out a criminal case if agents had built it with orders from the secret court, which were meant for catching spies. But the 9/11 Commission, set up to learn how the plot was missed, found that headquarters seemed to have misunderstood its own rules, and that the agent could have made the search. The job went to a man for whom it was his very first counterterrorism lead. The CIA had learned in January 2000 that Mihdhar held an American visa, and he was not put on the watch list until August 24, 2001. The Commission said that the most important failure \"was one of imagination.\" The Patriot Act took down much of the wall six weeks after the attacks."
+    },
+    "why": "the old choice was a second real reason (checker); joins the stem to the key (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the FBI kept its criminal agents and its intelligence agents apart, under rules that people called 'the wall', and ask what it was meant to do or what it stopped. As told, 'the CIA was already watching him' and 'he was needed on his own case' both fit."
+  },
+  "check": {
+   "of": "f60d6e899618",
+   "round": "k9",
+   "verdict": "fail",
+   "why": "A wrong choice is a second real reason. 'Spies finding out what the FBI knew about them' is close to what the Justice Department's inspector general gives, in his section on the wall, as the other reason for keeping the two kinds of agents apart. The effect on the secret court's warrants 'was not the only issue': agents on intelligence cases feared the 'potential harm that disclosure would have on intelligence sources and methods', which are 'rendered useless if they are exposed', while a criminal case 'may require the disclosure of information about the source of evidence'. A trial would show a spy what the FBI knew, and how. The page is the mender's own source (F75). Put in place of that choice: 'One suspect being tried twice for the same crime' (no page gives this as a purpose of the wall; same form as the others, 48 characters against the key's 53). Stem, key and context may stand.",
+   "note": "The key is right and well sourced: the Commission says that the secret court's powers 'could not be used to circumvent traditional criminal warrant requirements'. The stem never uses the word 'warrant', which the key does; 'they went to a secret court for a warrant' would join the two.",
+   "sources": [
+    "https://oig.justice.gov/special/s0606/chapter2.htm",
+    "https://www.9-11commission.gov/report/911Report_Ch3.htm",
+    "https://www.9-11commission.gov/report/911Report_Ch8.htm"
+   ]
   }
  }
 }
