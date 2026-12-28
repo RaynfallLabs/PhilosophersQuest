@@ -76,6 +76,8 @@ def batches(b: Bank, rnd: str, size: int = 40) -> None:
     n = max(1, -(-len(todo) // size))
     for i in range(n):
         name, qs = f'{rnd}_b{i + 1:02d}', todo[i::n]
+        if qs and (b.scene / f'{name}.json').exists():
+            print(f'{name} is already packed and stays as it was: pack what is new under a new round name')
         if not qs or (b.scene / f'{name}.json').exists():
             continue
         write_json(b.scene / f'{name}.json', qs)
