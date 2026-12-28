@@ -115,5 +115,40 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b02"
+ },
+ "4651a681f5": {
+  "retell": "An octopus arm cut off from the brain was set going and still reached out in the ordinary way.",
+  "guessed": [],
+  "could_be": [
+   "the arm's own nerves can run the movement without the brain"
+  ],
+  "fits": {
+   "The brain must guide a reach from start to end": "no, because the link to the brain was cut",
+   "A reach is just the muscles jerking at a shock": "no, because it was as smooth as an ordinary reach, and prodding did it too",
+   "The brain has no part in how an arm moves": "no, because the brain seems to choose where the arm goes",
+   "The arm's own nerves hold the plan for a reach": "yes: it reached out with no brain"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b03"
+ },
+ "4f26151f50": {
+  "retell": "Beetles' legs get air by tubes through a joint opening shared with nerves and blood; in big beetles the tube takes a much bigger share.",
+  "guessed": [],
+  "could_be": [
+   "the opening would have no room for a wide enough air tube",
+   "too little air to the legs"
+  ],
+  "fits": {
+   "Its legs would run out of room for their air tubes": "yes: the tube fills more and more of the opening as beetles grow",
+   "Its shell would be too thick to let the air in": "no, because air comes by tubes and the shell's thickness is not told of",
+   "Its blood would be too thin to feed its muscles": "no, because the blood does not carry the oxygen",
+   "Its legs would be too thin to hold up its weight": "no, because what was measured was the opening and its air tube"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
  }
 }

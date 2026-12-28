@@ -77,5 +77,80 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b02"
+ },
+ "91f910378e": {
+  "retell": "A fungus makes ants bite a leaf about 25 cm up; moved higher or to the floor, the fungus grew badly.",
+  "guessed": [
+   "that damp or warmth is what differs at that height"
+  ],
+  "could_be": [
+   "it is the place that suits the fungus best"
+  ],
+  "fits": {
+   "The ants have their nest close by there": "no, because the stem says that they nest high in the treetops",
+   "The leaves there are food for the fungus": "no, because the fungus feeds on the dead ant",
+   "The wind there blows the spores farthest": "no, because the test was of how the fungus grew and not of how far spores went",
+   "The warmth and damp there suit the fungus": "yes: the fungus grew badly both above and below it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b03"
+ },
+ "61fd4fc18d": {
+  "retell": "A worm that must get into a bird fills a snail's eyestalk with a banded sac that throbs in daylight.",
+  "guessed": [
+   "that some birds eat caterpillars and not snails"
+  ],
+  "could_be": [
+   "it looks like a caterpillar, so a bird pecks it and swallows the worm's young"
+  ],
+  "fits": {
+   "A bird may take the sac for a caterpillar and eat it": "yes: it must get into a bird",
+   "A bird may take the sac for a snake and keep away": "no, because it needs a bird to eat it",
+   "A snail may take the sac for a leaf and eat it": "no, because it is in a snail already",
+   "A frog may take the sac for an earthworm and eat it": "no, because it can grow up only in a bird"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b03"
+ },
+ "6378fe5fa4": {
+  "retell": "Hairworm-carrying crickets go into streams far more often; the grown worm no longer eats and is mostly digested if a fish eats it.",
+  "guessed": [
+   "that it breeds in water"
+  ],
+  "could_be": [
+   "it reaches the water, where it leaves the host and mates"
+  ],
+  "fits": {
+   "It can move into a fish and grow there": "no, because most worms that were swallowed were digested",
+   "It can drown its host and feed on it": "no, because once full grown it never feeds",
+   "It can swim out and find a mate": "yes: it is all that is left for a grown worm that does not feed",
+   "It can find a new insect to feed on": "no, because once full grown it never feeds"
+  },
+  "left_asking": "how the worm makes the insect go in, which the question does not lean on",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
+ },
+ "fbf5b79f3a": {
+  "retell": "Rats with a cat parasite act normally except at the cat-smelling corner that healthy rats avoid.",
+  "guessed": [],
+  "could_be": [
+   "they went into the cat corner, some more than elsewhere",
+   "they lost their fear of it"
+  ],
+  "fits": {
+   "They stopped avoiding it, and some were drawn to it": "yes: the parasite needs a cat, and they were unlike the healthy rats there",
+   "They avoided it even more than the healthy rats did": "no, because it does the parasite no good",
+   "They hid in the box farthest from it and stayed there": "no, because it is what healthy rats might do",
+   "They avoided it and the rabbit corner alike": "no, because healthy rats do that at the cat corner"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
  }
 }

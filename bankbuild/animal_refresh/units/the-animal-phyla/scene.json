@@ -96,5 +96,77 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b02"
+ },
+ "dc0e9bd0d2": {
+  "retell": "Cuvier put worms and insects together because both have segments; genes put each nearer to animals with no segments.",
+  "guessed": [],
+  "could_be": [
+   "segments are not proof of close kinship",
+   "they arose more than once",
+   "they were lost in snails and roundworms"
+  ],
+  "fits": {
+   "Two animals can both have them and not be close kin": "yes: worms and insects both have them and are not near kin",
+   "Two animals that both have them must be close kin": "no, because the genes say otherwise of worms and insects",
+   "An animal without them is no kin to one that has them": "no, because snails without them are near kin to earthworms with them",
+   "Only insects, crabs and spiders really have them": "no, because the stem says that the earthworm has them"
+  },
+  "left_asking": "did segments arise twice or get lost, which the question does not lean on",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b03"
+ },
+ "76590ab2dc": {
+  "retell": "An embryo's first opening becomes the mouth in one branch; sea stars are in the branch named 'second mouth'.",
+  "guessed": [],
+  "could_be": [
+   "the anus"
+  ],
+  "fits": {
+   "The anus, and the mouth comes later": "yes: its mouth is the second opening",
+   "Both of them, joined in one opening": "no, because the stem says that a second one has to break through",
+   "Neither of them, for it closes up": "no, because the stem says that most animals end up with two openings made from it and a new one",
+   "The mouth, and the anus comes later": "no, because that is the other branch"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b03"
+ },
+ "b8440fef60": {
+  "retell": "A pond flatworm with a head and simple brain, main nerves along the belly, one-piece body; how are the nerves arranged?",
+  "guessed": [
+   "the number of main nerves (two cords)"
+  ],
+  "could_be": [
+   "a brain in the head with two long cords joined by cross links like a ladder"
+  ],
+  "fits": {
+   "One hollow cord down the back, from head to tail": "no, because the main nerves run along the belly",
+   "A chain of knots, one in each ring of the body": "no, because its body has no rings",
+   "Two knots in the head, two cords to the tail": "yes: a brain in the head and main nerves along the belly",
+   "An even net, spread from the head to the tail": "no, because an even net is the jellyfish's way, and it has a brain"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b03"
+ },
+ "84fd2858e3": {
+  "retell": "In an earthworm the mesoderm lines the cavity on both sides, making muscle on the wall and on the gut; a roundworm has wall muscle but a bare gut.",
+  "guessed": [],
+  "could_be": [
+   "only on the outer side, along the body wall"
+  ],
+  "fits": {
+   "Nowhere, for a roundworm has no mesoderm": "no, because it has muscle in its body wall",
+   "Around the gut, but not along the body wall": "no, because its gut is bare",
+   "Along the body wall, but not around the gut": "yes: wall muscle and a bare gut",
+   "Along the body wall, and around the gut too": "no, because that is the earthworm"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b03"
  }
 }

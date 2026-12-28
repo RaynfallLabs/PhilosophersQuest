@@ -138,5 +138,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b02"
+ },
+ "e718588a2e": {
+  "retell": "A larva that twists like snails do will grow into a one-footed creeper with a one-piece uncoiled shell.",
+  "guessed": [],
+  "could_be": [
+   "a limpet"
+  ],
+  "fits": {
+   "A chiton": "no, because a chiton has eight plates and does not twist",
+   "A mussel": "no, because a mussel has two shells and does not twist",
+   "A nautilus": "no, because a nautilus has a coil and no creeping foot",
+   "A limpet": "yes: a snail with a plain one-piece cap"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b03"
+ },
+ "dc38ca3ef1": {
+  "retell": "Limpet teeth are very strong though mostly a rust mineral; big pieces have many flaws, small ones few; how is it arranged?",
+  "guessed": [],
+  "could_be": [
+   "in very thin fibers packed together"
+  ],
+  "fits": {
+   "In one heavy coat wrapped round a soft core": "no, because one big piece holds many flaws",
+   "In fibers thousands of times finer than a hair": "yes: small pieces have the fewest flaws",
+   "In a few thick rods that stand side by side": "no, because thick rods hold more flaws",
+   "In one large crystal that fills the whole tooth": "no, because one big piece holds many flaws"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
  }
 }

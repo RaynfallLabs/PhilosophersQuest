@@ -102,5 +102,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b02"
+ },
+ "a234b463ee": {
+  "retell": "The Greek beast that is half horse and half fish is hippokampos; hippos is horse, so what is the other half?",
+  "guessed": [
+   "that the word need not be simply 'fish'"
+  ],
+  "could_be": [
+   "sea monster",
+   "fish",
+   "tail",
+   "of the sea"
+  ],
+  "fits": {
+   "Sea god": "no, because the god is the rider and not the beast",
+   "Sea chariot": "no, because the chariot is what the beast pulls",
+   "Sea wave": "no, because a wave is not a beast",
+   "Sea monster": "yes: the half that is not a horse is a beast of the sea"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b03"
+ },
+ "537e7cff52": {
+  "retell": "A gliding mammal, no lemur, has by DNA kin that do not glide or fly, live in trees mostly, have gripping hands and forward eyes.",
+  "guessed": [],
+  "could_be": [
+   "the primates: monkeys, apes and so on"
+  ],
+  "fits": {
+   "Bats and shrews": "no, because bats fly",
+   "Monkeys and apes": "yes: gripping hands and eyes that face forward",
+   "Squirrels and mice": "no, because their eyes do not face forward",
+   "Possums and gliders": "no, because gliders glide"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
  }
 }

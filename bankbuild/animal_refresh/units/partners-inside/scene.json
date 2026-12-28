@@ -74,5 +74,61 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b02"
+ },
+ "b3996834e8": {
+  "retell": "Koala mothers feed their young a wet, only mildly acid, bacteria-rich soft food; I am given the four gut stations and must match pap to one.",
+  "guessed": [
+   "that more live bacteria means nearer to the place where they do their work"
+  ],
+  "could_be": [
+   "the cecum",
+   "small intestine only if I ignore the bacteria"
+  ],
+  "fits": {
+   "Straight from her cecum": "yes: bacteria that work on gum leaves live there, and it comes before the drying colon",
+   "From the far end of her colon": "no, because the colon draws the water out and pap is wet",
+   "Straight from her small intestine": "no, because the leaf bacteria work in the next part, the cecum",
+   "Brought back up from her stomach": "no, because the stomach is acid and pap is less acid"
+  },
+  "left_asking": "none; the young one needs the bacteria for leaves, and I can see why",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b03"
+ },
+ "50cf07515c": {
+  "retell": "Twelve manna gum koalas were given only messmate; six got messmate-eaters' microbes and changed, six got manna-eaters' microbes and did not.",
+  "guessed": [
+   "that the second six are the comparison group"
+  ],
+  "could_be": [
+   "the new food or the capsule by itself does not change the gut microbes"
+  ],
+  "fits": {
+   "The new leaves alone did not change the gut microbes": "yes: they ate the new leaves and their microbes stayed as they were",
+   "The capsules could not carry microbes to the gut": "no, because the first six were changed by capsules",
+   "The two sorts of eaters had the same gut microbes": "no, because the stem says that they carry different ones",
+   "The new leaves killed off the old gut microbes": "no, because their microbes stayed much as they were"
+  },
+  "left_asking": "none; the second six are plainly the comparison",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
+ },
+ "8755d5c161": {
+  "retell": "A small squid squirts most of its glowing bacteria into the sea each morning; hatchlings have none but soon get the right kind; such water is rich in them.",
+  "guessed": [],
+  "could_be": [
+   "it stocks the water with the bacteria that the young need"
+  ],
+  "fits": {
+   "It leaves bacteria in the water for them to take in": "yes: the water near the squid is rich in them and the young have none",
+   "It warns them to hide in the sand until night": "no, because squirting bacteria is no warning",
+   "It clears the water of bacteria that would harm them": "no, because it adds bacteria and does not take them away",
+   "It lights the water so that they can see their prey": "no, because it is morning, and the young need them in their own organ"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
  }
 }

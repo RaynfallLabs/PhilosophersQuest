@@ -116,5 +116,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b01"
+ },
+ "123d9679f2": {
+  "retell": "Fish are dark above and pale below to cancel the light; one catfish lives belly up.",
+  "guessed": [],
+  "could_be": [
+   "dark on the belly and paler on the back"
+  ],
+  "fits": {
+   "One plain shade from back to belly": "no, because one shade would not cancel the light",
+   "Darker on its belly than on its back": "yes: its belly is the side that faces the light",
+   "Darker on its back than on its belly": "no, because that suits a fish that swims right way up",
+   "Darker along its sides than on back or belly": "no, because the light comes from above and not from the side"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
  }
 }

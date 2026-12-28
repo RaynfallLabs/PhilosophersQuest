@@ -1,50 +1,4 @@
 {
- "deba83cb38": {
-  "first": {
-   "question": "A lone common cuckoo chick sits in a reed warbler's nest, growing until it is three times the size of the warblers that feed it. All day long the pair rushes insects to it. What keeps them bringing food at such a pace?",
-   "answer": "Its begging sounds like many hungry chicks",
-   "choices": [
-    "Its begging sounds like many hungry chicks",
-    "It begs like one starving warbler chick",
-    "It pecks at them when they come back empty",
-    "It shrieks like a hawk when they are slow"
-   ],
-   "context": "A young cuckoo begs with a rapid stream of calls that sounds like a whole brood of warbler chicks, and the warblers feed it as fast as they would feed a full nest of their own young. Its real mother never comes back: she leaves all the raising to the warblers."
-  },
-  "first_hash": "405a571c31",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "405a571c31",
-    "was": {
-     "question": "A lone common cuckoo chick sits in a reed warbler's nest, growing until it is three times the size of the warblers that feed it. All day long the pair rushes insects to it. What keeps them bringing food at such a pace?",
-     "answer": "Its begging sounds like many hungry chicks",
-     "choices": [
-      "Its begging sounds like many hungry chicks",
-      "It begs like one starving warbler chick",
-      "It pecks at them when they come back empty",
-      "It shrieks like a hawk when they are slow"
-     ],
-     "context": "A young cuckoo begs with a rapid stream of calls that sounds like a whole brood of warbler chicks, and the warblers feed it as fast as they would feed a full nest of their own young. Its real mother never comes back: she leaves all the raising to the warblers."
-    },
-    "why": "One starving chick fitted, and nothing said that calls were the trick; the stem now tells the test that showed it, and that no single warbler chick is fed so much."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that warblers bring food by how much begging they see and hear, that one warbler chick never gets nearly so much, and that the cuckoo has only one mouth to show. Then 'like one starving chick' is shut out and the many voices follow."
-  },
-  "check": {
-   "of": "d5c831319949",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689031",
-    "https://ideas.repec.org/a/nat/nature/v397y1999i6721d10.1038_17746.html"
-   ]
-  }
- },
  "732add5400": {
   "first": {
    "question": "A medicinal leech fastens onto the leg of a horse standing in a pond and begins to drink its blood. A scratch on the horse's skin would soon stop bleeding, but the blood keeps flowing into the leech. Why does it not clot?",
@@ -229,6 +183,68 @@
    "sources": [
     "https://www.floridamuseum.ufl.edu/science/small-cookiecutter-sharks-feed-on-flesh-of-great-whites/",
     "https://en.wikipedia.org/wiki/Cookiecutter_shark"
+   ]
+  }
+ },
+ "39692a625f": {
+  "first": {
+   "question": "A lone common cuckoo chick sits in a reed warbler's nest, growing until it is three times the size of the warblers that feed it. All day long the pair rushes insects to it. What keeps them bringing food at such a pace?",
+   "answer": "Its begging sounds like many hungry chicks",
+   "choices": [
+    "Its begging sounds like many hungry chicks",
+    "It begs like one starving warbler chick",
+    "It pecks at them when they come back empty",
+    "It shrieks like a hawk when they are slow"
+   ],
+   "context": "A young cuckoo begs with a rapid stream of calls that sounds like a whole brood of warbler chicks, and the warblers feed it as fast as they would feed a full nest of their own young. Its real mother never comes back: she leaves all the raising to the warblers."
+  },
+  "first_hash": "405a571c31",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "405a571c31",
+    "was": {
+     "question": "A lone common cuckoo chick sits in a reed warbler's nest, growing until it is three times the size of the warblers that feed it. All day long the pair rushes insects to it. What keeps them bringing food at such a pace?",
+     "answer": "Its begging sounds like many hungry chicks",
+     "choices": [
+      "Its begging sounds like many hungry chicks",
+      "It begs like one starving warbler chick",
+      "It pecks at them when they come back empty",
+      "It shrieks like a hawk when they are slow"
+     ],
+     "context": "A young cuckoo begs with a rapid stream of calls that sounds like a whole brood of warbler chicks, and the warblers feed it as fast as they would feed a full nest of their own young. Its real mother never comes back: she leaves all the raising to the warblers."
+    },
+    "why": "One starving chick fitted, and nothing said that calls were the trick; the stem now tells the test that showed it, and that no single warbler chick is fed so much."
+   },
+   {
+    "round": "p13",
+    "from": "deba83cb38",
+    "was": {
+     "question": "A mother cuckoo leaves her egg in the nest of a smaller bird, the reed warbler. Her chick is soon alone in the nest. The two warblers feed it far more than they feed any one chick of their own. When scientists put a lone blackbird chick of the same size in a warbler nest, the warblers fed it less. Then a cuckoo chick's calls were played beside it, and they fed it as much as they feed a cuckoo. What do the cuckoo's calls sound like?",
+     "answer": "Many hungry warbler chicks",
+     "choices": [
+      "Many hungry warbler chicks",
+      "One starving warbler chick",
+      "Hawks close to the nest",
+      "Warblers calling for mates"
+     ],
+     "context": "A young cuckoo begs with a rapid stream of calls, like a whole brood of warbler chicks calling at once. The warblers bring it about as much food as they would bring to a full nest of their own. The cuckoo has only one mouth to show them, so its voice has to do the work of many. Its real mother never comes back."
+    },
+    "why": "one starving chick also fitted; now in the stem"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that warblers bring food by how much begging they see and hear, that one warbler chick never gets nearly so much, and that the cuckoo has only one mouth to show. Then 'like one starving chick' is shut out and the many voices follow."
+  },
+  "check": {
+   "of": "d5c831319949",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689031",
+    "https://ideas.repec.org/a/nat/nature/v397y1999i6721d10.1038_17746.html"
    ]
   }
  }
