@@ -1,40 +1,4 @@
 {
- "1931184ac2": {
-  "first": {
-   "question": "An English book of 1906 drew portraits of ten of Voltaire's friends and fellow-workers, among them Helvétius, whose book On the Mind was burned in Paris. In its pages first appeared a sentence now quoted everywhere as Voltaire's, though he never wrote it: 'I disapprove of what you say, but I will defend to the death your right to say it.' Who wrote the book?",
-   "answer": "Evelyn Beatrice Hall",
-   "choices": [
-    "John Morley",
-    "Evelyn Beatrice Hall",
-    "Lytton Strachey",
-    "John Churton Collins"
-   ],
-   "context": "Evelyn Beatrice Hall, who wrote as S. G. Tallentyre and had already published a Life of Voltaire (1903), put the sentence in her chapter on Helvétius, whose On the Mind was burned in 1759: it 'was his attitude now', she wrote, of how Voltaire stood by a friend whose book he had grumbled at. John Morley wrote a book on Voltaire, and John Churton Collins and Lytton Strachey wrote on Voltaire in England, but none of them wrote the line."
-  },
-  "first_hash": "6ea4ffd615",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "6ea4ffd615",
-    "was": {
-     "question": "An English book of 1906 drew portraits of ten of Voltaire's friends and fellow-workers, among them Helvétius, whose book On the Mind was burned in Paris. In its pages first appeared a sentence now quoted everywhere as Voltaire's, though he never wrote it: 'I disapprove of what you say, but I will defend to the death your right to say it.' Who wrote the book?",
-     "answer": "Evelyn Beatrice Hall",
-     "choices": [
-      "John Morley",
-      "Evelyn Beatrice Hall",
-      "Lytton Strachey",
-      "John Churton Collins"
-     ],
-     "context": "Evelyn Beatrice Hall, who wrote as S. G. Tallentyre and had already published a Life of Voltaire (1903), put the sentence in her chapter on Helvétius, whose On the Mind was burned in 1759: it 'was his attitude now', she wrote, of how Voltaire stood by a friend whose book he had grumbled at. John Morley wrote a book on Voltaire, and John Churton Collins and Lytton Strachey wrote on Voltaire in England, but none of them wrote the line."
-    },
-    "why": "Her name could only be guessed: the stem now tells that the sentence is Hall's, and asks which deed of Voltaire's she was summing up, among four real ones. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The name can only be guessed: nothing in the stem points to her, and three other English writers fit. Name Evelyn Beatrice Hall in the stem, tell that Voltaire thought little of Helvétius's book yet was angry that it was burned, and ask what her sentence was meant to do: sum up how he felt, in her own words."
-  }
- },
  "7291619253": {
   "first": {
    "question": "Burdette Kinne, a scholar at Columbia University, wrote to the English author who had printed 'I disapprove of what you say, but I will defend to the death your right to say it' in books about Voltaire in 1906 and 1919. What did the author's reply, dated 9 May 1939, say about those words?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say why Kinne wrote: the whole world was quoting the line as Voltaire's, but nobody could find it in anything he wrote. Place Voltaire, and name the author, Evelyn Beatrice Hall. As told, both letters fit as well, and nothing tells one from the other."
+  },
+  "check": {
+   "of": "1ab7073416d0",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://quoteinvestigator.com/2015/06/01/defend-say/",
+    "https://www.gutenberg.org/cache/epub/56618/pg56618.txt"
+   ]
   }
  },
  "4134be1403": {
@@ -105,6 +79,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say outright that the words are in none of Aristotle's books, and who Durant was: an American who wrote a best-selling story of philosophy in 1926. The last two choices differ by a hair; one of them should go."
+  },
+  "check": {
+   "of": "7617dfbad1c7",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikiquote.org/wiki/Aristotle",
+    "https://en.wikipedia.org/wiki/Will_Durant",
+    "https://en.wikipedia.org/wiki/Dale_Carnegie"
+   ]
   }
  },
  "4b8786ff67": {
@@ -141,42 +126,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing points to Aristotle, and Zeno of Elea, the puzzle-maker, is the likelier guess. Say what the man was for: an older Greek had said that the earth hangs still because it is at the same distance from everything and has no reason to move one way, and the writer mocked that. Better: name Aristotle, tell that, and ask what the hungry man was meant to show."
-  }
- },
- "f93cefa6b9": {
-  "first": {
-   "question": "Edmund Burke, an Irishman who sat in the British Parliament, is often quoted as saying 'The only thing necessary for the triumph of evil is for good men to do nothing,' but no one has found those words in his writings. Which line did he really write, in a pamphlet of 1770 on the discontents of his day?",
-   "answer": "When bad men combine, the good must associate; else they will fall, one by one, an unpitied sacrifice in a contemptible struggle.",
-   "choices": [
-    "Bad men need nothing more to compass their ends, than that good men should look on and do nothing.",
-    "The worst part of the punishment is that he who refuses to rule is liable to be ruled by one who is worse than himself.",
-    "When bad men combine, the good must associate; else they will fall, one by one, an unpitied sacrifice in a contemptible struggle.",
-    "As soon as public service ceases to be the chief business of the citizens, and they would rather serve with their money than with their persons, the State is not far from its fall."
-   ],
-   "context": "Burke wrote it in Thoughts on the Cause of the Present Discontents, urging honest men to band together against the court's growing hold on Parliament under George III. The look-on-and-do-nothing line is John Stuart Mill's, from his address at St Andrews in 1867; the punishment of refusing to rule is Plato's Republic, Book I; and the citizens who would rather serve with their money than with their persons are Rousseau's, in The Social Contract, Book III."
   },
-  "first_hash": "b079e11a93",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b079e11a93",
-    "was": {
-     "question": "Edmund Burke, an Irishman who sat in the British Parliament, is often quoted as saying 'The only thing necessary for the triumph of evil is for good men to do nothing,' but no one has found those words in his writings. Which line did he really write, in a pamphlet of 1770 on the discontents of his day?",
-     "answer": "When bad men combine, the good must associate; else they will fall, one by one, an unpitied sacrifice in a contemptible struggle.",
-     "choices": [
-      "Bad men need nothing more to compass their ends, than that good men should look on and do nothing.",
-      "The worst part of the punishment is that he who refuses to rule is liable to be ruled by one who is worse than himself.",
-      "When bad men combine, the good must associate; else they will fall, one by one, an unpitied sacrifice in a contemptible struggle.",
-      "As soon as public service ceases to be the chief business of the citizens, and they would rather serve with their money than with their persons, the State is not far from its fall."
-     ],
-     "context": "Burke wrote it in Thoughts on the Cause of the Present Discontents, urging honest men to band together against the court's growing hold on Parliament under George III. The look-on-and-do-nothing line is John Stuart Mill's, from his address at St Andrews in 1867; the punishment of refusing to rule is Plato's Republic, Book I; and the citizens who would rather serve with their money than with their persons are Rousseau's, in The Social Contract, Book III."
-    },
-    "why": "Mill's line, almost the false one in older words, was the best guess: the stem now tells the quarrel (a court circle at work, honest members each voting by himself) and that Burke asked for more than the false line does."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The first choice is almost the false line in older words, and nothing says that it is another man's, so it is the best guess. Say what the pamphlet argued (the king's friends were working together behind the scenes, so honest men in Parliament must form a party) and ask which line makes that case, or drop the first choice."
+  "check": {
+   "of": "643a0118436f",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/heavens.2.ii.html",
+    "https://en.wikipedia.org/wiki/Buridan%27s_ass"
+   ]
   }
  },
  "861333de18": {
@@ -213,6 +172,162 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Russell, known for opposing that war, fits better than the answer, and all four lived in England then. Say that the writer was a Spaniard who had taught for years at Harvard, and who also wrote that those who cannot remember the past are condemned to repeat it."
+  },
+  "check": {
+   "of": "949751603ce4",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/48429/pg48429.txt",
+    "https://plato.stanford.edu/entries/santayana/",
+    "https://www.plato-dialogues.org/faq/faq008.htm"
+   ]
+  }
+ },
+ "1931184ac2": {
+  "first": {
+   "question": "An English book of 1906 drew portraits of ten of Voltaire's friends and fellow-workers, among them Helvétius, whose book On the Mind was burned in Paris. In its pages first appeared a sentence now quoted everywhere as Voltaire's, though he never wrote it: 'I disapprove of what you say, but I will defend to the death your right to say it.' Who wrote the book?",
+   "answer": "Evelyn Beatrice Hall",
+   "choices": [
+    "John Morley",
+    "Evelyn Beatrice Hall",
+    "Lytton Strachey",
+    "John Churton Collins"
+   ],
+   "context": "Evelyn Beatrice Hall, who wrote as S. G. Tallentyre and had already published a Life of Voltaire (1903), put the sentence in her chapter on Helvétius, whose On the Mind was burned in 1759: it 'was his attitude now', she wrote, of how Voltaire stood by a friend whose book he had grumbled at. John Morley wrote a book on Voltaire, and John Churton Collins and Lytton Strachey wrote on Voltaire in England, but none of them wrote the line."
+  },
+  "first_hash": "6ea4ffd615",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6ea4ffd615",
+    "was": {
+     "question": "An English book of 1906 drew portraits of ten of Voltaire's friends and fellow-workers, among them Helvétius, whose book On the Mind was burned in Paris. In its pages first appeared a sentence now quoted everywhere as Voltaire's, though he never wrote it: 'I disapprove of what you say, but I will defend to the death your right to say it.' Who wrote the book?",
+     "answer": "Evelyn Beatrice Hall",
+     "choices": [
+      "John Morley",
+      "Evelyn Beatrice Hall",
+      "Lytton Strachey",
+      "John Churton Collins"
+     ],
+     "context": "Evelyn Beatrice Hall, who wrote as S. G. Tallentyre and had already published a Life of Voltaire (1903), put the sentence in her chapter on Helvétius, whose On the Mind was burned in 1759: it 'was his attitude now', she wrote, of how Voltaire stood by a friend whose book he had grumbled at. John Morley wrote a book on Voltaire, and John Churton Collins and Lytton Strachey wrote on Voltaire in England, but none of them wrote the line."
+    },
+    "why": "Her name could only be guessed: the stem now tells that the sentence is Hall's, and asks which deed of Voltaire's she was summing up, among four real ones. KEY CHANGED."
+   },
+   {
+    "round": "q38",
+    "from": "1931184ac2",
+    "was": {
+     "question": "Voltaire, a French writer of the 1700s, fought all his life against cruelty and intolerance. People everywhere quote him as saying, \"I disapprove of what you say, but I will defend to the death your right to say it.\" Nobody has ever found the sentence in his writings. It comes from a book of 1906 by Evelyn Beatrice Hall, an Englishwoman who had made Voltaire and his circle her life's subject. She was telling what he did on one real occasion, and she summed up how he felt in a sentence of her own. What had he done?",
+     "answer": "He thought little of a book by Helvétius, yet took its side when it was burned",
+     "choices": [
+      "He thought that Jean Calas was innocent, and cleared his name after his death",
+      "He thought little of a book by Helvétius, yet took its side when it was burned",
+      "He quarreled with a nobleman, and went to live in England for more than two years",
+      "He thought a secret book against all religion wicked, and answered it in verse"
+     ],
+     "context": "Claude-Adrien Helvétius had written On the Mind, and in 1759 it was condemned and burned in Paris. Voltaire had grumbled at the book. It \"put friendship among the bad passions,\" he complained. But when he heard of the burning, Hall wrote, he cried, \"What a fuss about an omelette!\" and forgave Helvétius everything. The sentence about disapproving and defending, she went on, \"was his attitude now.\" The other three things happened too. But Calas was put to death for a murder and not for anything he had said, and the book against religion was one that Voltaire argued with and did not defend."
+    },
+    "why": "his note: 'très-mauvais ouvrage'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The name can only be guessed: nothing in the stem points to her, and three other English writers fit. Name Evelyn Beatrice Hall in the stem, tell that Voltaire thought little of Helvétius's book yet was angry that it was burned, and ask what her sentence was meant to do: sum up how he felt, in her own words."
+  },
+  "check": {
+   "of": "975579704cda",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "note": "Voltaire's own note calls the book on the three impostors 'un très-mauvais ouvrage, plein d'un athéisme grossier, sans esprit, et sans philosophie': a bad piece of work, coarse and witless, not a wicked one.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/56618/pg56618.txt",
+    "https://quoteinvestigator.com/2015/06/01/defend-say/",
+    "https://fr.wikisource.org/wiki/%C3%89p%C3%AEtres_(Voltaire)/%C3%89p%C3%AEtre_104"
+   ],
+   "fix": [
+    [
+     "He thought a secret book against all religion wicked, and answered it in verse",
+     "He thought a secret book against all religion badly done, and answered it in verse",
+     "his note: 'très-mauvais ouvrage'"
+    ]
+   ]
+  }
+ },
+ "d5ed691baf": {
+  "first": {
+   "question": "Edmund Burke, an Irishman who sat in the British Parliament, is often quoted as saying 'The only thing necessary for the triumph of evil is for good men to do nothing,' but no one has found those words in his writings. Which line did he really write, in a pamphlet of 1770 on the discontents of his day?",
+   "answer": "When bad men combine, the good must associate; else they will fall, one by one, an unpitied sacrifice in a contemptible struggle.",
+   "choices": [
+    "Bad men need nothing more to compass their ends, than that good men should look on and do nothing.",
+    "The worst part of the punishment is that he who refuses to rule is liable to be ruled by one who is worse than himself.",
+    "When bad men combine, the good must associate; else they will fall, one by one, an unpitied sacrifice in a contemptible struggle.",
+    "As soon as public service ceases to be the chief business of the citizens, and they would rather serve with their money than with their persons, the State is not far from its fall."
+   ],
+   "context": "Burke wrote it in Thoughts on the Cause of the Present Discontents, urging honest men to band together against the court's growing hold on Parliament under George III. The look-on-and-do-nothing line is John Stuart Mill's, from his address at St Andrews in 1867; the punishment of refusing to rule is Plato's Republic, Book I; and the citizens who would rather serve with their money than with their persons are Rousseau's, in The Social Contract, Book III."
+  },
+  "first_hash": "b079e11a93",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b079e11a93",
+    "was": {
+     "question": "Edmund Burke, an Irishman who sat in the British Parliament, is often quoted as saying 'The only thing necessary for the triumph of evil is for good men to do nothing,' but no one has found those words in his writings. Which line did he really write, in a pamphlet of 1770 on the discontents of his day?",
+     "answer": "When bad men combine, the good must associate; else they will fall, one by one, an unpitied sacrifice in a contemptible struggle.",
+     "choices": [
+      "Bad men need nothing more to compass their ends, than that good men should look on and do nothing.",
+      "The worst part of the punishment is that he who refuses to rule is liable to be ruled by one who is worse than himself.",
+      "When bad men combine, the good must associate; else they will fall, one by one, an unpitied sacrifice in a contemptible struggle.",
+      "As soon as public service ceases to be the chief business of the citizens, and they would rather serve with their money than with their persons, the State is not far from its fall."
+     ],
+     "context": "Burke wrote it in Thoughts on the Cause of the Present Discontents, urging honest men to band together against the court's growing hold on Parliament under George III. The look-on-and-do-nothing line is John Stuart Mill's, from his address at St Andrews in 1867; the punishment of refusing to rule is Plato's Republic, Book I; and the citizens who would rather serve with their money than with their persons are Rousseau's, in The Social Contract, Book III."
+    },
+    "why": "Mill's line, almost the false one in older words, was the best guess: the stem now tells the quarrel (a court circle at work, honest members each voting by himself) and that Burke asked for more than the false line does."
+   },
+   {
+    "round": "q38",
+    "from": "f93cefa6b9",
+    "was": {
+     "question": "Edmund Burke, an Irishman, sat in the British Parliament in the 1700s. He is often quoted as saying, \"The only thing necessary for the triumph of evil is for good men to do nothing,\" but nobody has found those words in his writings. What he did write, in a pamphlet of 1770, asked for more than that. A small circle around King George III was working behind the scenes to control Parliament. Some honest members would not join any party. Each one meant well, spoke his mind and voted as his own conscience told him. That was not enough, Burke said. Which line in the pamphlet told such members what they must do?",
+     "answer": "When bad men combine, the good must associate; else they will fall, one by one, an unpitied sacrifice in a contemptible struggle.",
+     "choices": [
+      "When bad men combine, the good must associate; else they will fall, one by one, an unpitied sacrifice in a contemptible struggle.",
+      "Bad men need nothing more to compass their ends, than that good men should look on and do nothing.",
+      "The worst part of the punishment is that he who refuses to rule is liable to be ruled by one who is worse than himself.",
+      "As soon as public service ceases to be the chief business of the citizens, and they would rather serve with their money than with their persons, the State is not far from its fall."
+     ],
+     "context": "To associate is to join together. No man working by himself, Burke wrote, could beat \"the subtle designs and united cabals of ambitious citizens,\" so honest men had to form a party of their own. The line about good men who look on is John Stuart Mill's, from a speech at St Andrews in Scotland in 1867. It comes close to the famous false line, but it warns people who do nothing, and Burke's honest members were speaking and voting. The punishment for refusing to rule is from Plato's Republic, and the citizens who would rather pay than serve are from Jean-Jacques Rousseau's The Social Contract (1762)."
+    },
+    "why": "Burke's charge, disputed by historians; Namier denied it, others disagreed"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The first choice is almost the false line in older words, and nothing says that it is another man's, so it is the best guess. Say what the pamphlet argued (the king's friends were working together behind the scenes, so honest men in Parliament must form a party) and ask which line makes that case, or drop the first choice."
+  },
+  "check": {
+   "of": "27cbed6e0d37",
+   "round": "k14",
+   "verdict": "fail",
+   "why": "The stem states Burke's charge as plain fact: 'A small circle around King George III was working behind the scenes to control Parliament.' That is his party's claim (the 'Double Cabinet' and the 'King's friends'). Sir Lewis Namier found no such sinister party of King's Friends and no royal plot against the constitution; Herbert Butterfield attacked Namier's view and Richard Pares qualified it, so the matter is disputed (New York Review, 14 June 1990). Give the belief to Burke, and say in the context that historians dispute it.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/2173/pg2173.txt",
+    "https://www.nybooks.com/articles/1990/06/14/the-brilliant-misfit/"
+   ],
+   "fix": [
+    [
+     "A small circle around King George III was working",
+     "He believed that a small circle around King George III was working",
+     "Burke's charge, disputed by historians"
+    ],
+    [
+     "so honest men had to form a party of their own.",
+     "so honest men had to form a party of their own. Historians still dispute whether the secret circle he feared was real.",
+     "Namier denied it, others disagreed"
+    ]
+   ]
   }
  }
 }

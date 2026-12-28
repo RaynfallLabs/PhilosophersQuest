@@ -153,3 +153,17 @@ F40. Algebra, in school terms: "variables are symbols, typically letters such as
 
 F41. Pythagoras and music, told as a story: SEP (Huffman): "the stories of Pythagoras' discovery of these relationships are clearly false", and "The only early source to associate Pythagoras with the whole number ratios that govern the concords is Xenocrates". So F30's musical ratios are said of Pythagoras ("is said to"), not stated as his discovery.
    https://plato.stanford.edu/entries/pythagoras/
+
+## Added in the mending (2026-12-28)
+
+F42. QUOTATION. The dream fooled him. Meditation I (Veitch), after the words in F13: "I cannot forget that, at other times I have been deceived in sleep by similar illusions".
+   https://www.lancaster.ac.uk/users/philosophy/courses/211/meditationssinglefile.htm (Med. I)
+
+F43. QUOTATION. Aristotle, On Dreams, part 3 (J. I. Beare): often, when one is asleep, "there is something in consciousness which declares that what then presents itself is but a dream." In plain words: something in a sleeper often tells him that he is only dreaming. (A rival of Descartes's "no certain marks".)
+   https://classics.mit.edu/Aristotle/dreams.html
+
+F44. QUOTATION. What he had left behind in France. Discourse, end of Part III (Veitch): "it is now exactly eight years since this desire constrained me to remove from all those places where interruption from any of my acquaintances was possible, and betake myself to this country". Grokipedia: in the Netherlands he was away from "the distractions of Paris and friends", and he had "found the city's distractions incompatible with sustained reflection". Amsterdam, letter to Balzac of 5 May 1631 (F7): "je me vais promener tous les jours parmi la confusion d'un grand peuple" (spelling modernised; in plain words, I go walking every day through the bustle of a great crowd of people).
+   https://www.gutenberg.org/files/59/59-h/59-h.htm (Part III) ; https://grokipedia.com/page/Ren%C3%A9_Descartes ; https://fr.wikisource.org/wiki/%C5%92uvres_de_Descartes/%C3%89dition_Adam_et_Tannery/Correspondance/Lettre_XXXIII
+
+F45. QUOTATION. School, travel and custom, more of the Discourse (Veitch). Part I: when he had finished his studies "I found myself involved in so many doubts and errors, that I was convinced I had advanced no farther in all my attempts at learning, than the discovery at every turn of my own ignorance"; "I had always a most earnest desire to know how to distinguish the true from the false". Part II: on his travels he saw that many of the nations whose opinions are opposed to ours "make an equally good, if not better, use of their reason than we do"; he thought of "the very different character which a person brought up from infancy in France or Germany exhibits" from the one he would have had among the Chinese; and he inferred that "the ground of our opinions is far more custom and example than any certain knowledge". Part III: "there are some perhaps among the Persians and Chinese as judicious as among ourselves".
+   https://www.gutenberg.org/files/59/59-h/59-h.htm (Parts I-III)

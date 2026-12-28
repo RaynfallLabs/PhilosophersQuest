@@ -33,42 +33,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The bare line could be Stirner's too. Give the occasion: it is the oath of the hero of a long novel of 1957, in which the inventors and builders go on strike against a country that tells them to live for others; or that the writer had seen the Communists take her father's shop in Russia. Or name her and ask what the oath refuses."
-  }
- },
- "adabc36fca": {
-  "first": {
-   "question": "Ayn Rand's novel Atlas Shrugged (1957) opens with a question that its people go on repeating as a sigh of helplessness and despair. Which question opens the novel?",
-   "answer": "Who is John Galt?",
-   "choices": [
-    "Who is to blame?",
-    "What is to be done?",
-    "Who is John Galt?",
-    "Who, whom?"
-   ],
-   "context": "'Who is John Galt?' is the first line of Atlas Shrugged, a shrug that means 'Don't ask questions nobody can answer', until Galt proves to be the man leading the world's creators on strike to stop 'the motor of the world'. The other three are famous questions of Rand's native Russia: Who Is to Blame? is Alexander Herzen's novel (1845-46), What Is to Be Done? is Nikolay Chernyshevsky's novel of 1863, which inspired Russia's radicals and gave Lenin a title, and 'Who, whom?' is Lenin's own formula (1921) for the struggle in which one side must master the other."
   },
-  "first_hash": "cb6d516fa0",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "cb6d516fa0",
-    "was": {
-     "question": "Ayn Rand's novel Atlas Shrugged (1957) opens with a question that its people go on repeating as a sigh of helplessness and despair. Which question opens the novel?",
-     "answer": "Who is John Galt?",
-     "choices": [
-      "Who is to blame?",
-      "What is to be done?",
-      "Who is John Galt?",
-      "Who, whom?"
-     ],
-     "context": "'Who is John Galt?' is the first line of Atlas Shrugged, a shrug that means 'Don't ask questions nobody can answer', until Galt proves to be the man leading the world's creators on strike to stop 'the motor of the world'. The other three are famous questions of Rand's native Russia: Who Is to Blame? is Alexander Herzen's novel (1845-46), What Is to Be Done? is Nikolay Chernyshevsky's novel of 1863, which inspired Russia's radicals and gave Lenin a title, and 'Who, whom?' is Lenin's own formula (1921) for the struggle in which one side must master the other."
-    },
-    "why": "\"What is to be done?\" fitted a sigh of despair better than the key did: the stem now tells the story, gives the famous first line and what people mean by it, and asks what Galt is doing. KEY CHANGED (from the line itself to what lies behind it)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "By the stem, 'What is to be done?' fits a sigh of helplessness better than the key. Say what the story is: the country's ablest people are vanishing one by one, the country is breaking down, and people use a question about a man nobody has met to mean 'who can say?' Or give the question and ask what it turns out to mean."
+  "check": {
+   "of": "3e1eb07ea8c8",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikiquote.org/wiki/Atlas_Shrugged",
+    "https://en.wikipedia.org/wiki/John_Galt",
+    "https://en.wikipedia.org/wiki/Aleksandr_Solzhenitsyn",
+    "https://en.wikipedia.org/wiki/Ayn_Rand"
+   ]
   }
  },
  "d78692ff8e": {
@@ -105,6 +81,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The title alone fits three of the choices. Say who she was, and that she complained that people hear 'selfish' and picture a brute who tramples on others, while she meant only care for one's own interests; then ask what rule she gave."
+  },
+  "check": {
+   "of": "cb5f7908107d",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://courses.aynrand.org/works/introduction-to-virtue-of-selfishness/",
+    "http://aynrandlexicon.com/lexicon/selfishness.html",
+    "http://aynrandlexicon.com/lexicon/charity.html",
+    "https://en.wikipedia.org/wiki/Objectivism"
+   ]
   }
  },
  "9b3fdb1dda": {
@@ -141,42 +129,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Galt is the hero who speaks for Rand, and give one thing about the man meant, such as that he was the first to write down the rules of logic, or that Rand said he was the one philosopher to whom she owed a debt. Parmenides, who taught that what is, is, fits the quotation as it stands."
-  }
- },
- "3732e88ff6": {
-  "first": {
-   "question": "John Galt, in his radio speech in Ayn Rand's Atlas Shrugged (1957), says: 'Force and mind are opposites; morality ends where a gun begins.' When did Rand hold that force may rightly be used?",
-   "answer": "Only in answer to someone who has started using it against others",
-   "choices": [
-    "Never, not even to resist an evildoer, so courts and armies are wrong",
-    "Whenever law is not enough, since a ruler must know how to fight like a beast",
-    "Only in answer to someone who has started using it against others",
-    "Whenever an old society must give way, as the midwife of a new one"
-   ],
-   "context": "In the same speech Galt says that no man may initiate the use of physical force against others, and in The Virtue of Selfishness (1964) Rand wrote that men may use force 'only in retaliation and only against those who initiate its use', a power she gave government to hold under objective control. Leo Tolstoy taught that force must never answer evil; Niccolò Machiavelli wrote in The Prince that a ruler must fight as the beasts do when law is not enough; and Karl Marx called force 'the midwife of every old society pregnant with a new one.'"
   },
-  "first_hash": "d5abdbaf9d",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "d5abdbaf9d",
-    "was": {
-     "question": "John Galt, in his radio speech in Ayn Rand's Atlas Shrugged (1957), says: 'Force and mind are opposites; morality ends where a gun begins.' When did Rand hold that force may rightly be used?",
-     "answer": "Only in answer to someone who has started using it against others",
-     "choices": [
-      "Never, not even to resist an evildoer, so courts and armies are wrong",
-      "Whenever law is not enough, since a ruler must know how to fight like a beast",
-      "Only in answer to someone who has started using it against others",
-      "Whenever an old society must give way, as the midwife of a new one"
-     ],
-     "context": "In the same speech Galt says that no man may initiate the use of physical force against others, and in The Virtue of Selfishness (1964) Rand wrote that men may use force 'only in retaliation and only against those who initiate its use', a power she gave government to hold under objective control. Leo Tolstoy taught that force must never answer evil; Niccolò Machiavelli wrote in The Prince that a ruler must fight as the beasts do when law is not enough; and Karl Marx called force 'the midwife of every old society pregnant with a new one.'"
-    },
-    "why": "\"Morality ends where a gun begins\" sounds like \"never\": the stem now says that she was no pacifist and why she hated force. The choice \"never,\" which that kills, gives way to force for the good of the country, which the line about tyrants rules out. Key reworded to match the others, same fact."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say who Rand was (a Russian-born American novelist who held that each person has a right to live by his or her own mind) and that she was no pacifist, since she wanted police, courts and an army. As it stands, 'morality ends where a gun begins' sounds like 'Never'."
+  "check": {
+   "of": "8b2a61c34778",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "http://aynrandlexicon.com/lexicon/aristotle.html",
+    "https://en.wikipedia.org/wiki/Ayn_Rand",
+    "https://en.wikipedia.org/wiki/Law_of_identity"
+   ]
   }
  },
  "9d249cc497": {
@@ -213,6 +176,158 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem spends itself on the history of a misquotation and never tells the scene. Say that in The Fountainhead a student who has been thrown out of his school tells the Dean that he means to build in his own way, and the Dean asks who will let him. Then ask who he is, or what the answer shows about him."
+  },
+  "check": {
+   "of": "b4e9d5a5d86e",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://quoteinvestigator.com/2013/10/11/let-me/",
+    "https://en.wikipedia.org/wiki/The_Fountainhead"
+   ]
+  }
+ },
+ "adabc36fca": {
+  "first": {
+   "question": "Ayn Rand's novel Atlas Shrugged (1957) opens with a question that its people go on repeating as a sigh of helplessness and despair. Which question opens the novel?",
+   "answer": "Who is John Galt?",
+   "choices": [
+    "Who is to blame?",
+    "What is to be done?",
+    "Who is John Galt?",
+    "Who, whom?"
+   ],
+   "context": "'Who is John Galt?' is the first line of Atlas Shrugged, a shrug that means 'Don't ask questions nobody can answer', until Galt proves to be the man leading the world's creators on strike to stop 'the motor of the world'. The other three are famous questions of Rand's native Russia: Who Is to Blame? is Alexander Herzen's novel (1845-46), What Is to Be Done? is Nikolay Chernyshevsky's novel of 1863, which inspired Russia's radicals and gave Lenin a title, and 'Who, whom?' is Lenin's own formula (1921) for the struggle in which one side must master the other."
+  },
+  "first_hash": "cb6d516fa0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cb6d516fa0",
+    "was": {
+     "question": "Ayn Rand's novel Atlas Shrugged (1957) opens with a question that its people go on repeating as a sigh of helplessness and despair. Which question opens the novel?",
+     "answer": "Who is John Galt?",
+     "choices": [
+      "Who is to blame?",
+      "What is to be done?",
+      "Who is John Galt?",
+      "Who, whom?"
+     ],
+     "context": "'Who is John Galt?' is the first line of Atlas Shrugged, a shrug that means 'Don't ask questions nobody can answer', until Galt proves to be the man leading the world's creators on strike to stop 'the motor of the world'. The other three are famous questions of Rand's native Russia: Who Is to Blame? is Alexander Herzen's novel (1845-46), What Is to Be Done? is Nikolay Chernyshevsky's novel of 1863, which inspired Russia's radicals and gave Lenin a title, and 'Who, whom?' is Lenin's own formula (1921) for the struggle in which one side must master the other."
+    },
+    "why": "\"What is to be done?\" fitted a sigh of despair better than the key did: the stem now tells the story, gives the famous first line and what people mean by it, and asks what Galt is doing. KEY CHANGED (from the line itself to what lies behind it)."
+   },
+   {
+    "round": "q38",
+    "from": "adabc36fca",
+    "was": {
+     "question": "Ayn Rand, who had left Soviet Russia for America, set her novel Atlas Shrugged (1957) in an America that is falling apart. Trains stop running and factories shut down. The ablest inventors, owners, and artists quit of their own accord, one after another, and vanish, and nobody can find out why. When people have lost hope, they shrug and say, \"Who is John Galt?\" By that they mean, \"Don't ask questions nobody can answer.\" Those are the first words of the book. In the end Galt turns out to be a real man, an inventor. Years before, he had sworn, \"I will stop the motor of the world.\" How is he doing it?",
+     "answer": "He is leading a strike of the thinkers who keep the world going",
+     "choices": [
+      "He is buying up the railroads and factories, so that he can close them",
+      "He is leading a strike of the thinkers who keep the world going",
+      "He is stirring up the workers to seize the factories from their owners",
+      "He is taking over the government, so that he can rule by fear"
+     ],
+     "context": "\"This is the mind on strike,\" Galt says when he is found at last. Rand's first title for the book was The Strike, and its theme, she said, was \"the role of man's mind in existence\": trains and factories run only because somebody thought them out. The title she chose asks what would happen if Atlas, the giant who holds the world on his shoulders, were to shrug. A rising of the workers to seize the factories was the hope of Karl Marx, whose followers had taken over the Russia that Rand left."
+    },
+    "why": "her printed words"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "By the stem, 'What is to be done?' fits a sigh of helplessness better than the key. Say what the story is: the country's ablest people are vanishing one by one, the country is breaking down, and people use a question about a man nobody has met to mean 'who can say?' Or give the question and ask what it turns out to mean."
+  },
+  "check": {
+   "of": "ca13afaff7c3",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "note": "Wikipedia's wording comes from her private journals. In print (Capitalism: The Unknown Ideal, p. 1) she gave the theme as 'the role of the mind in man's existence', which is also plainer.",
+   "sources": [
+    "https://newideal.aynrand.org/p/atlas-shrugged-on-the-role-of-the-mind-in-mans-existence-part-1",
+    "https://en.wikipedia.org/wiki/Atlas_Shrugged",
+    "https://en.wikiquote.org/wiki/Atlas_Shrugged"
+   ],
+   "fix": [
+    [
+     "the role of man's mind in existence",
+     "the role of the mind in man's existence",
+     "her printed words"
+    ]
+   ]
+  }
+ },
+ "3732e88ff6": {
+  "first": {
+   "question": "John Galt, in his radio speech in Ayn Rand's Atlas Shrugged (1957), says: 'Force and mind are opposites; morality ends where a gun begins.' When did Rand hold that force may rightly be used?",
+   "answer": "Only in answer to someone who has started using it against others",
+   "choices": [
+    "Never, not even to resist an evildoer, so courts and armies are wrong",
+    "Whenever law is not enough, since a ruler must know how to fight like a beast",
+    "Only in answer to someone who has started using it against others",
+    "Whenever an old society must give way, as the midwife of a new one"
+   ],
+   "context": "In the same speech Galt says that no man may initiate the use of physical force against others, and in The Virtue of Selfishness (1964) Rand wrote that men may use force 'only in retaliation and only against those who initiate its use', a power she gave government to hold under objective control. Leo Tolstoy taught that force must never answer evil; Niccolò Machiavelli wrote in The Prince that a ruler must fight as the beasts do when law is not enough; and Karl Marx called force 'the midwife of every old society pregnant with a new one.'"
+  },
+  "first_hash": "d5abdbaf9d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d5abdbaf9d",
+    "was": {
+     "question": "John Galt, in his radio speech in Ayn Rand's Atlas Shrugged (1957), says: 'Force and mind are opposites; morality ends where a gun begins.' When did Rand hold that force may rightly be used?",
+     "answer": "Only in answer to someone who has started using it against others",
+     "choices": [
+      "Never, not even to resist an evildoer, so courts and armies are wrong",
+      "Whenever law is not enough, since a ruler must know how to fight like a beast",
+      "Only in answer to someone who has started using it against others",
+      "Whenever an old society must give way, as the midwife of a new one"
+     ],
+     "context": "In the same speech Galt says that no man may initiate the use of physical force against others, and in The Virtue of Selfishness (1964) Rand wrote that men may use force 'only in retaliation and only against those who initiate its use', a power she gave government to hold under objective control. Leo Tolstoy taught that force must never answer evil; Niccolò Machiavelli wrote in The Prince that a ruler must fight as the beasts do when law is not enough; and Karl Marx called force 'the midwife of every old society pregnant with a new one.'"
+    },
+    "why": "\"Morality ends where a gun begins\" sounds like \"never\": the stem now says that she was no pacifist and why she hated force. The choice \"never,\" which that kills, gives way to force for the good of the country, which the line about tyrants rules out. Key reworded to match the others, same fact."
+   },
+   {
+    "round": "q38",
+    "from": "3732e88ff6",
+    "was": {
+     "question": "Ayn Rand, an American novelist, had seen the Communists in Russia seize her father's pharmacy, and she wrote against rule by force for the rest of her life. All the tyrants in history, she said, had claimed to be serving \"the common good.\" In her novel Atlas Shrugged (1957) the hero, John Galt, says: \"Force and mind are opposites; morality ends where a gun begins.\" Yet Rand was no pacifist. She wanted a country to have police, courts, and an army. When did she hold that force is right?",
+     "answer": "Only when someone else has already used it against other people",
+     "choices": [
+      "Only when a ruler finds the law too weak and must fight like a beast",
+      "Only when it can bring a new society to birth out of an old one",
+      "Only when someone else has already used it against other people",
+      "Only when it will do more good than harm to the country as a whole"
+     ],
+     "context": "\"Men have the right to use physical force only in retaliation and only against those who initiate its use,\" Rand wrote in The Virtue of Selfishness. To make a man act against his own judgment, says Galt, is like making him act against his own eyes. She left it to the government to hold that answering force, under laws that everyone can know. Niccolò Machiavelli wrote that a prince must learn to fight as the beasts do, and Karl Marx called force \"the midwife of every old society pregnant with a new one.\" Leo Tolstoy went further than Rand, and held that force must never answer evil at all."
+    },
+    "why": "self-defense must fit as well"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Rand was (a Russian-born American novelist who held that each person has a right to live by his or her own mind) and that she was no pacifist, since she wanted police, courts and an army. As it stands, 'morality ends where a gun begins' sounds like 'Never'."
+  },
+  "check": {
+   "of": "07cfccf7561f",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "note": "Rand's rule is about who starts it ('only against those who initiate its use'). 'Against other people' could be read as leaving out a man who defends himself.",
+   "sources": [
+    "http://aynrandlexicon.com/lexicon/physical_force.html",
+    "http://aynrandlexicon.com/lexicon/common_good.html",
+    "http://aynrandlexicon.com/lexicon/government.html"
+   ],
+   "fix": [
+    [
+     "Only when someone else has already used it against other people",
+     "Only when someone else has been the first to use it",
+     "self-defense must fit as well"
+    ]
+   ]
   }
  }
 }

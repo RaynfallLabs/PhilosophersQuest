@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "'Account' sounds like a serious report. Say that it is a play put on in Athens in 423 BC that shows him hanging in a basket and teaching young men to cheat in argument, and that his pupils Plato and Xenophon were then small children."
+  },
+  "check": {
+   "of": "b3c876c07b8e",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/socrates/",
+    "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm"
+   ]
   }
  },
  "6f50855561": {
@@ -69,6 +79,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Thrasymachus did not believe him: he thought that Socrates knew well enough and was only pretending not to. As it stands, 'I do not know' fits scepticism, and the bitter laugh fits sarcasm."
+  },
+  "check": {
+   "of": "8559d4aabd4e",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D1%3Asection%3D337a",
+    "https://en.wikipedia.org/wiki/Irony"
+   ]
   }
  },
  "c27d8b9dac": {
@@ -105,9 +125,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what he found in the others: the politician thought himself wise and was not, and the poets could not explain their own poems. Then ask how the craftsmen were different. As told, 'a great name for wisdom, yet no real wisdom' and 'could give no reason for their work' fit just as well."
+  },
+  "check": {
+   "of": "731ed5812ebc",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/1656/1656-h/1656-h.htm"
+   ]
   }
  },
- "1bf288ca7c": {
+ "16c24f15d2": {
   "first": {
    "question": "Every good edition of Plato's Republic, in Greek or in translation, prints small numbers in its margins, and in every one of them the story of the cave begins at '514a'. So a reader in any country can find the very same lines. Where do these numbers come from?",
    "answer": "The pages of the Greek and Latin Plato printed by Henri Estienne in Geneva",
@@ -136,14 +165,47 @@
      "context": "Henri Estienne, called Stephanus, printed Plato's works in Greek beside a Latin translation at his press in Geneva in 1578; 514 is his page, and the letters a to e mark its five parts, so 'Republic 514a' points to the same lines in any edition. Aldus Manutius had printed Plato in Greek in Venice in 1513, but scholars count by Estienne's pages, and Plato wrote no numbers into his works."
     },
     "why": "Which printer it was is a scrap that no class teaches, and the Venice edition fitted as well. The stem now tells whose pages they are and asks what the numbers are for (key changed)."
+   },
+   {
+    "round": "q38",
+    "from": "1bf288ca7c",
+    "was": {
+     "question": "Plato's works had been in print for more than sixty years when Henri Estienne, a printer in Geneva, brought out an edition of his own in 1578. He marked each page into five parts, a to e. Good editions and translations of Plato today still carry the numbers of Estienne's pages in their margins. A small paperback in English and a heavy volume in Greek both put the start of the cave story at 514a, which means page 514 of Estienne's book, first part. What are his old numbers good for now?",
+     "answer": "They lead readers to the same lines, whichever Plato they own",
+     "choices": [
+      "They lead readers to the same lines, whichever Plato they own",
+      "They show which lines have stayed unchanged since 1578",
+      "They honor the man who saved Plato's works from being lost",
+      "They mark the places where Plato himself began a new part"
+     ],
+     "context": "Every edition and translation has page numbers of its own, so \"page 200\" of the Republic means something different in each. A scholar who writes \"Republic 514a\" sends any reader, in any language, to the same lines. Estienne, called Stephanus in Latin, did not save Plato from being lost: Aldus Manutius had printed the works in Greek in Venice in 1513. Plato himself wrote no numbers into his works."
+    },
+    "why": "Latin Plato printed since 1484"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "No class teaches this, and nothing in the stem tells one printer from the other. Tell that a printer in Geneva in 1578 set the Greek beside a Latin translation and marked each page into lettered parts, and ask what '514' and 'a' stand for; or give a clue that rules out the Venice edition."
+  },
+  "check": {
+   "of": "2fd7ecfcc72a",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stephanus_pagination",
+    "https://en.wikipedia.org/wiki/Aldus_Manutius"
+   ],
+   "fix": [
+    [
+     "Plato's works had been in print for more than sixty years",
+     "Plato's works had been in print in Greek for more than sixty years",
+     "Latin Plato printed since 1484"
+    ]
+   ]
   }
  },
- "c6f29c6d55": {
+ "70b593f28d": {
   "first": {
    "question": "Hermann Diels gathered what survives of the earliest Greek thinkers in The Fragments of the Presocratics, first published in 1903. Each thinker has a chapter, and each passage in it carries a letter. In the editions Walther Kranz later revised, known as Diels-Kranz (DK), Heraclitus has chapter 22, and one passage in it, about stepping into rivers, is cited as 'DK 22B12'. What does the B tell a reader about that passage?",
    "answer": "It gives what scholars take to be his own exact words",
@@ -172,11 +234,46 @@
      "context": "Diels sorted each chapter into A, later writers' reports of a thinker's life and teaching; B, the passages taken to be his own words, as later writers preserved them; and C, imitations. B12 reached us through the Stoic Cleanthes, and many scholars trust it as Heraclitus's own wording more than Plutarch's 'It is not possible to step twice into the same river', a retelling. Diogenes Laertius says the book had three parts, on the universe, on politics and on theology, but the letters do not mark them."
     },
     "why": "B was a code that no class teaches, and all four meanings fitted. The stem now says that the books are lost, how the thinkers are known and what A and B mean, and asks why the difference matters (key changed; how fragments survive is keyed by relativism-and-its-answers)."
+   },
+   {
+    "round": "q38",
+    "from": "c6f29c6d55",
+    "was": {
+     "question": "The first Greek thinkers, the men before Socrates, wrote books that are now lost. Nearly all that we know of them comes through later writers. Some of those writers copied out a thinker's own words. Others told, in words of their own, what he had taught. Hermann Diels, a scholar in Berlin, gathered it all in 1903, thinker by thinker, and gave each passage a letter: B for what he took to be the thinker's own words, A for what others told of him. A reader who wants to know what Heraclitus really thought turns to the B passages first. What is the trouble with the A passages?",
+     "answer": "They may have changed his ideas in passing them on",
+     "choices": [
+      "They turned out to be forgeries of a later age",
+      "They tell of his life but never of his ideas",
+      "They never say which thinker held the idea",
+      "They may have changed his ideas in passing them on"
+     ],
+     "context": "Whoever passes on another man's idea may change it without meaning to. Plutarch, some 600 years after Heraclitus, reported him as saying, \"It is not possible to step twice into the same river.\" In the line that many scholars trust as his own, the rivers stay the same while \"other and other waters flow.\" That line is cited as DK 22B12: DK for Diels and Walther Kranz, who revised his book, 22 for the chapter on Heraclitus, B for his own words, and 12 for the passage. The letters are a scholar's judgment, and scholars still argue over some of them; Plutarch's line is printed with a B as well."
+    },
+    "why": "stem never placed Heraclitus"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the books of these thinkers are lost, and that we know them only because later writers told of their lives and ideas, quoted them, or copied their style, so Diels sorted the passages by letter. As it stands B is a code that no class teaches, and all four meanings are as likely."
+  },
+  "check": {
+   "of": "a4feeb247eab",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "note": "The A and B sections do stand in the first edition of 1903: its chapters carry the headings 'A. Leben und Lehre' and 'B. Fragmente'.",
+   "sources": [
+    "https://archive.org/stream/b24869673/b24869673_djvu.txt",
+    "https://en.wikipedia.org/wiki/Diels%E2%80%93Kranz_numbering",
+    "https://plato.stanford.edu/entries/heraclitus/"
+   ],
+   "fix": [
+    [
+     "A reader who wants to know what Heraclitus really thought",
+     "A reader who wants to know what one of these thinkers, Heraclitus, really thought",
+     "stem never placed Heraclitus"
+    ]
+   ]
   }
  },
  "7ca9b0fddc": {
@@ -208,14 +305,47 @@
      "context": "Cicero wrote it in his Academica (II.119, in C. D. Yonge's translation). Aristotle wrote graceful dialogues for the public, probably while still at Plato's Academy; Cicero could still read them, but they are lost apart from fragments, and the thirty-odd works that survive read like notes for his lectures at the Lyceum. Even in Greek those notes are terse: Andronicus of Rhodes arranged them but did not cut them down, and careless copyists garbled words here and there, but the terseness is Aristotle's own."
     },
     "why": "Dull translators, editors and copyists all explained it as well. The stem now gives the years between, says that the Greek is as dry and that the style is Aristotle's own; the translator choice gives way to his speaking."
+   },
+   {
+    "round": "q38",
+    "from": "7ca9b0fddc",
+    "was": {
+     "question": "Cicero, a Roman statesman famed for his own fine style, lived nearly three hundred years after Aristotle. He read him in Greek, and wrote of him \"pouring forth a golden stream of eloquence.\" Anyone who opens Aristotle today finds dry, crowded pages, and they are just as hard going in Greek as in English. Scholars take that bare style to be Aristotle's own, and not the doing of later editors or copyists. Cicero knew good writing when he saw it, and today's readers are not mistaken either. How can both be right?",
+     "answer": "Cicero read polished works, now lost; we have Aristotle's lecture notes",
+     "choices": [
+      "Cicero read polished works, now lost; we have Aristotle's lecture notes",
+      "Cicero read Aristotle's books in full; we have summaries by later editors",
+      "Cicero had heard of Aristotle's fine speeches; we have only his books",
+      "Cicero read good copies; we have ones that careless scribes spoiled"
+     ],
+     "context": "Aristotle wrote graceful dialogues for the public, probably while he was still at Plato's Academy. Cicero could still read them, but only scraps are left. The thirty or so works that we have read like notes for his lectures at the Lyceum, his school in Athens, written and reworked for his own students. Cicero's words are from his Academica (II.119, in C. D. Yonge's translation)."
+    },
+    "why": "'have read' misleads the eye"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Cicero lived some 300 years after Aristotle, and that the books we have are just as dry in Greek. That shuts out the dull translators, which is the natural guess, and lets the reader work out that Cicero must have been reading something else."
+  },
+  "check": {
+   "of": "cf4e9d15680c",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/aristotle/",
+    "https://www.gutenberg.org/cache/epub/29247/pg29247.txt"
+   ],
+   "fix": [
+    [
+     "The thirty or so works that we have read like notes",
+     "The thirty or so works that survive read like notes",
+     "'have read' misleads the eye"
+    ]
+   ]
   }
  },
- "ff3819d8eb": {
+ "ab64cbb00b": {
   "first": {
    "question": "One Greek writer told how Aristotle's books passed to his pupil Theophrastus and then to Neleus of Scepsis, whose heirs, hearing that the kings of Pergamon were hunting books for their library, 'hid their books underground in a kind of trench'. He had been taught by Tyrannion, a scholar who got those very books into his hands in Rome. Who was the writer?",
    "answer": "Strabo",
@@ -244,11 +374,51 @@
      "context": "Strabo, the geographer from Amaseia in Pontus (about 64 BC to AD 24), told the tale in his Geography: the books, damaged by damp and moths, were sold to Apellicon of Teos, and Sulla carried them to Rome after taking Athens. Strabo blamed their long absence for the weakness of the Peripatetics after Theophrastus: lacking the books, they could only 'talk bombast about commonplace propositions'. Plutarch, Athenaeus and Diogenes Laertius were all born after Strabo died."
     },
     "why": "Who taught the writer is a thing no class teaches, and Plutarch tells of the same books. Turned round: Strabo is named, the story is told whole, and the question asks what the loss did to Aristotle's school (key changed)."
+   },
+   {
+    "round": "q38",
+    "from": "ff3819d8eb",
+    "was": {
+     "question": "Strabo, a Greek geographer, told this story of Aristotle's library, which held Aristotle's own writings. It passed to his pupil Theophrastus and then to a man named Neleus, who took it from Athens to his home at Scepsis, across the sea. Later the kings of Pergamon were hunting for books to fill a library of their own, so Neleus's heirs hid the scrolls in a trench, where damp and moths got at them. In Athens, Aristotle's school went on, but its teachers, said Strabo, could only \"talk bombast about commonplace propositions,\" which means to make big speeches on everyday subjects. How did his story explain their empty talk?",
+     "answer": "They had hardly anything of Aristotle's left to study",
+     "choices": [
+      "They wanted to please crowds, who paid them well",
+      "They had hardly anything of Aristotle's left to study",
+      "They had given up Aristotle for the ideas of Plato",
+      "They were afraid of the kings and kept to safe subjects"
+     ],
+     "context": "Strabo wrote that the teachers who came after Theophrastus \"had no books at all, with the exception of only a few,\" so they had nothing solid to work on. The damaged scrolls were sold to Apellicon of Teos, and the Roman general Sulla carried them to Rome after he took Athens in 86 BC. Strabo's own teacher, Tyrannion, handled them there, and Andronicus of Rhodes put Aristotle's works in order. Many scholars doubt that every other copy had been lost for so long."
+    },
+    "why": "Strabo's 'theses': stock debate themes"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Who taught this writer is a thing no class teaches, and Plutarch tells of the same books. Turn it round: tell the story of the trench and ask what the hiding did to Aristotle's works or to his school; or at least say that the writer's great work was a geography of the known world."
+  },
+  "check": {
+   "of": "c05a88df6622",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "note": "Strabo's story and Jones's words are quoted rightly. But 'commonplace' here means trite: the Greek 'theses' are the general themes that speakers were trained to argue ('rhetorically declaim general theses' in another translation), not everyday subjects.",
+   "sources": [
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0198%3Abook%3D13%3Achapter%3D1%3Asection%3D54",
+    "https://darkwing.uoregon.edu/%7Emwilson/AristotleCorpusHistory.html",
+    "https://antigonejournal.com/2022/06/aristotle-library-alexandria/"
+   ],
+   "fix": [
+    [
+     "which means to make big speeches on everyday subjects.",
+     "which means to make big speeches on worn old topics.",
+     "Strabo's 'theses': stock debate themes"
+    ],
+    [
+     "card: could only talk grandly about ordinary things.",
+     "could only talk grandly on worn old topics.",
+     "same gloss as the stem"
+    ]
+   ]
   }
  }
 }

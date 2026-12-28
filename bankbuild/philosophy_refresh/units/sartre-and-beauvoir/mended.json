@@ -326,19 +326,12 @@
    "needs": "Say who Sartre was (a French thinker of the 1940s) and what he saw in the man: he acts as if he were a waiter in the way that an inkwell is an inkwell, a thing with no say in what it is. Then hidden wishes and work that belongs to a master no longer fit."
   },
   "check": {
-   "of": "08d1ea646053",
-   "round": "k13",
+   "of": "01e00cf6db0a",
+   "round": "k14",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Bad_faith_(existentialism)"
-   ],
-   "fix": [
-    [
-     "The customers like the show, he added, for",
-     "The customers ask this of him, Sartre added, for",
-     "Sartre says 'demands', not 'like'"
-    ]
    ]
   }
  },
@@ -394,20 +387,13 @@
    "needs": "Anything about the writer: a Frenchwoman who had lived through the German occupation, wrote on ethics in 1947, and was answering the charge that a philosophy of freedom lets each person do as he likes. A bare line with four names from one time leaves all four standing."
   },
   "check": {
-   "of": "8f96594e9ae0",
-   "round": "k13",
+   "of": "b6190b20b619",
+   "round": "k14",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch01.htm",
-    "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch02.htm"
-   ],
-   "fix": [
-    [
-     "there is no God to give us orders,",
-     "there is no God to give anyone orders,",
-     "keeps the third person"
-    ]
+    "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch02.htm",
+    "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch03.htm"
    ]
   }
  }
