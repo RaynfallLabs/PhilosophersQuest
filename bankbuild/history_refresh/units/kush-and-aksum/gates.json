@@ -1,15 +1,6 @@
 {
  "kind": "final",
- "unit": [
-  "SCENE 1b005859bd: no scene reader has read this stem",
-  "SCENE 8f7d107d52: no scene reader has read this stem",
-  "SCENE b1c5de2263: no scene reader has read this stem",
-  "SCENE ac7fa64585: no scene reader has read this stem",
-  "SCENE e80a4591e5: the scene reader found a gap: Say that Meroë was the royal city of Kush and that the people there wanted to insult Augustus every day. Better: give the place and ask why they buried the head under the temple steps.",
-  "SCENE bbb36de63d: no scene reader has read this stem",
-  "SCENE 1234e8020b: no scene reader has read this stem",
-  "SCENE 9f4fa15cac: no scene reader has read this stem"
- ],
+ "unit": [],
  "questions": {
   "1b005859bd": {
    "fail": [],
@@ -19,11 +10,11 @@
    ],
    "flag": []
   },
-  "8f7d107d52": {
+  "22de735631": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(57>55)"
+    "voice: too_long(83>70)"
    ],
    "flag": []
   },
@@ -43,16 +34,20 @@
    "info": [],
    "flag": []
   },
-  "ac7fa64585": {
+  "270c3b04cc": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(90>70)"
+   ],
    "flag": []
   },
-  "e80a4591e5": {
+  "404bbfb033": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(78>70)"
+   ],
    "flag": []
   },
   "bbb36de63d": {
@@ -61,20 +56,22 @@
    "info": [],
    "flag": []
   },
-  "1234e8020b": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "9f4fa15cac": {
+  "32a7b5d200": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(56>55)"
+    "voice: too_long(75>70)"
+   ],
+   "flag": []
+  },
+  "9b2f1bb25c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(90>70)"
    ],
    "flag": []
   }
  },
- "n_fail": 8
+ "n_fail": 0
 }

@@ -1,26 +1,21 @@
 {
  "kind": "final",
- "unit": [
-  "SCENE 6222ec645e: no scene reader has read this stem",
-  "SCENE 8e27b74485: the scene reader found a gap: Say that the harvests had been good, that there was as much wheat in the market as ever, and that the prices of other goods leaped too. Say also that one emperor after another had needed money to pay his soldiers. Without it, hidden wheat or burned fields fit the stem just as well.",
-  "SCENE 752f2540ea: no scene reader has read this stem",
-  "SCENE 75444c1556: no scene reader has read this stem",
-  "SCENE 382338142c: no scene reader has read this stem",
-  "SCENE 1588213f54: no scene reader has read this stem",
-  "SCENE e91594d099: no scene reader has read this stem",
-  "SCENE 751ff1451b: no scene reader has read this stem"
- ],
+ "unit": [],
  "questions": {
-  "6222ec645e": {
+  "81cfd98e97": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(80>70)"
+   ],
    "flag": []
   },
-  "8e27b74485": {
+  "fbc5fd6b67": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(97>70)"
+   ],
    "flag": []
   },
   "752f2540ea": {
@@ -37,10 +32,12 @@
    "info": [],
    "flag": []
   },
-  "75444c1556": {
+  "84399d52a1": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(96>70)"
+   ],
    "flag": []
   },
   "382338142c": {
@@ -76,5 +73,5 @@
    "flag": []
   }
  },
- "n_fail": 8
+ "n_fail": 0
 }

@@ -1,22 +1,12 @@
 {
  "kind": "final",
- "unit": [
-  "SCENE d087ddb591: no scene reader has read this stem",
-  "SCENE d9efe7c46e: no scene reader has read this stem",
-  "SCENE ca3d7e8f50: no scene reader has read this stem",
-  "SCENE 2219bcbc82: no scene reader has read this stem",
-  "SCENE 5f1709c03a: no scene reader has read this stem",
-  "SCENE 69fec35b51: no scene reader has read this stem",
-  "SCENE 0b7c402e5a: no scene reader has read this stem",
-  "SCENE 8dec9f9c67: no scene reader has read this stem",
-  "SCENE ec7e9e3d4a: no scene reader has read this stem"
- ],
+ "unit": [],
  "questions": {
-  "d087ddb591": {
+  "6479bcc8a8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(57>45)"
+    "voice: too_long(84>60)"
    ],
    "flag": []
   },
@@ -65,10 +55,12 @@
     "a bare number answers a \"how much / what percentage\" stem (Wonder Pattern 4: key a named thing, or let the stem build the number)"
    ]
   },
-  "8dec9f9c67": {
+  "bf43ef06a1": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(68>60)"
+   ],
    "flag": []
   },
   "ec7e9e3d4a": {
@@ -88,5 +80,5 @@
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 0
 }

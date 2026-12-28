@@ -1,15 +1,6 @@
 {
  "kind": "final",
- "unit": [
-  "SCENE ae4a02a0de: no scene reader has read this stem",
-  "SCENE bc52c169d3: no scene reader has read this stem",
-  "SCENE 02a157d440: no scene reader has read this stem",
-  "SCENE 842cdb623e: no scene reader has read this stem",
-  "SCENE c7cf468ccb: no scene reader has read this stem",
-  "SCENE 74fab4a088: no scene reader has read this stem",
-  "SCENE 40c1f15d17: no scene reader has read this stem",
-  "SCENE 35a01e5c4d: no scene reader has read this stem"
- ],
+ "unit": [],
  "questions": {
   "2957d41444": {
    "fail": [],
@@ -17,50 +8,62 @@
    "info": [],
    "flag": []
   },
-  "ae4a02a0de": {
+  "039af9acbe": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(64>55)"
+   ],
    "flag": []
   },
-  "bc52c169d3": {
+  "5683cf90e8": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(58>55)"
+   ],
    "flag": []
   },
-  "02a157d440": {
+  "d42f7c1c36": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(80>70)"
+   ],
    "flag": []
   },
-  "842cdb623e": {
+  "9325a2925b": {
    "fail": [],
    "warn": [
     "history_named_anchor: history_named_anchor: stem contains no named person, no specific date/year, and no specific moment phrase -- voice rule violation"
    ],
-   "info": [],
-   "flag": []
-  },
-  "c7cf468ccb": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "74fab4a088": {
-   "fail": [],
-   "warn": [],
    "info": [
-    "voice: long(56>55)"
+    "voice: long(67>55)"
    ],
    "flag": []
   },
-  "40c1f15d17": {
+  "268b3e2ccd": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(67>55)"
+   ],
+   "flag": []
+  },
+  "721ed79458": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(70>55)"
+   ],
+   "flag": []
+  },
+  "58464cbb81": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(73>70)"
+   ],
    "flag": []
   },
   "35a01e5c4d": {
@@ -70,5 +73,5 @@
    "flag": []
   }
  },
- "n_fail": 8
+ "n_fail": 0
 }

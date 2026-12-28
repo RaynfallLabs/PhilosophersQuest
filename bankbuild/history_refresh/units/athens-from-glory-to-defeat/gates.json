@@ -1,14 +1,7 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE 162fa3eb39: the scene reader found a gap: Say that Athens led a league of Greek cities against Persia, which sent it money every year for ships and soldiers, and that the rivals said the money was not Athens's to spend. Then ask why the rivals called the temple shameful.",
-  "SCENE 717827d190: no scene reader has read this stem",
-  "SCENE a0e37f9a5c: no scene reader has read this stem",
-  "SCENE 9c7f10c453: no scene reader has read this stem",
-  "SCENE b3394ac6df: the scene reader found a gap: Say that Athens ruled most of the islands of that sea and made them pay it money every year, and that Melos was one of the few still free. Without it, grain for Sparta or gold mines are just as good a reason.",
-  "SCENE 96f4aa685c: no scene reader has read this stem",
-  "SCENE f04893130d: no scene reader has read this stem",
-  "SCENE 6c7f550b24: no scene reader has read this stem"
+  "SCENE 87252bfdac: no scene reader has read this stem"
  ],
  "questions": {
   "c5aeeb359d": {
@@ -19,22 +12,28 @@
    ],
    "flag": []
   },
-  "162fa3eb39": {
+  "87252bfdac": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(80>70)"
+   ],
    "flag": []
   },
-  "717827d190": {
+  "9e271d8f9c": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(80>70)"
+   ],
    "flag": []
   },
-  "a0e37f9a5c": {
+  "fb1648856f": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(79>70)"
+   ],
    "flag": []
   },
   "9c7f10c453": {
@@ -43,11 +42,11 @@
    "info": [],
    "flag": []
   },
-  "b3394ac6df": {
+  "ea721b6764": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(65>55)"
+    "voice: too_long(99>70)"
    ],
    "flag": []
   },
@@ -73,18 +72,22 @@
    "info": [],
    "flag": []
   },
-  "f04893130d": {
+  "cb1f54894c": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(95>70)"
+   ],
    "flag": []
   },
-  "6c7f550b24": {
+  "aabd5ff809": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(64>55)"
+   ],
    "flag": []
   }
  },
- "n_fail": 8
+ "n_fail": 1
 }
