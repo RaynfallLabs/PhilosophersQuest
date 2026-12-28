@@ -93,7 +93,7 @@ most: "Was he allowed to?" "Who made that rule, and why?" "Could they not just b
 else?" "Did they have the money?" "Was it like that before?" "What is a bond?" "The same as
 what?" "Why did nobody stop him?" A scene reader who has no key reads your stems next. Each one
 where he can picture another scene comes back.
-**The four holes that readers of the full build found most (27 of the first 120 stems had one).**
+**The holes that readers of the full build found most (27 of the first 120 stems had one).**
 Look for each in your own stems before you hand them over:
 1. *The key is something the stem never brought up*: ice cream that appears only in the answer, a job where he
    "learned" something no line mentions. Put the thing in the stem; ask what it did.
@@ -104,6 +104,15 @@ Look for each in your own stems before you hand them over:
    a trip costs a fisherman, how the wagons behind were loaded.
 4. *The answer only says again what the stem said* ("It caught on"). Tell what happened, and ask
    why anybody would do it.
+5. *The key is the very fact that you left out* (six of thirty stems on money, 2026-12-27). You know from your
+   research that Congress had no right to tax, that tobacco came in two kinds and one sold for more, that the
+   emperors had begun to thin the coin, that a bank may ask for more cheese halfway through a loan. The stem says
+   nothing of it, or even says the opposite ("nearly pure and always the same weight"), and the player is asked
+   to guess it. Put that fact in the stem and ask what follows from it, or what it shows.
+**Do this check in writing.** When the ten are drafted, write `closing.md` in the unit's folder. For each question:
+the reason for the key in one "because" sentence, with every fact in it followed by the words of the stem that
+give it (or "every child of this grade knows it"); then, for each wrong choice, the mistake it comes from and the
+words that make it wrong. Where you cannot copy out any words, the stem has a hole: mend it before you hand in.
 
 **THE LAST ONE STANDING (the judge's commonest fault from the 6th grade on: seven of ten in one unit).** The
 stem closes a rival explanation, and then that very explanation is offered as a wrong choice. A
