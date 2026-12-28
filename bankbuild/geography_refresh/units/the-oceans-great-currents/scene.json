@@ -35,5 +35,43 @@
   "verdict": "gap",
   "needs": "The town is never placed, so a reader may put it in Greenland, where the East Greenland Current also carries ice south. Say that Twillingate is on the north coast of the island of Newfoundland, in Canada, and that the ice comes to it down the Canadian side of the sea.",
   "batch": "s1_b03"
+ },
+ "6ab53ebf33": {
+  "retell": "Ships going round Cape Horn through the Drake Passage cross the biggest ocean current in the world, flowing west to east. Name it.",
+  "guessed": [
+   "That Cape Horn is the southern tip of South America and the Drake Passage lies between it and Antarctica"
+  ],
+  "could_be": [
+   "Antarctic Circumpolar Current",
+   "West Wind Drift, the same current by an older name"
+  ],
+  "fits": {
+   "the Agulhas Return Current": "no, Agulhas is at the tip of Africa, though I would have to know that",
+   "the Humboldt Current": "no, it runs north up the coast of Chile and Peru, not from west to east",
+   "the Benguela Current": "no, that runs up the west coast of southern Africa",
+   "the Antarctic Circumpolar Current": "yes, the Drake Passage lies off Antarctica and the name says it goes all round"
+  },
+  "left_asking": "Why is it so big? No land stands in its way",
+  "verdict": "thin",
+  "needs": "Neither Cape Horn nor the Drake Passage is placed, and the answer hangs on where they are. Say 'Cape Horn, the southern tip of South America', and that no land stands in the current's way anywhere round the globe.",
+  "batch": "s2_b01"
+ },
+ "f052868d90": {
+  "retell": "A warm current comes out past Florida, runs up the coast to Cape Hatteras, then heads across the Atlantic. Name it.",
+  "guessed": [],
+  "could_be": [
+   "the Gulf Stream",
+   "the Florida Current, for its first part"
+  ],
+  "fits": {
+   "the Caribbean Current": "no, that is in the Caribbean Sea, before Florida",
+   "the North Equatorial Current": "no, that runs west near the equator",
+   "the Antilles Current": "no, that passes outside the islands and not through the Straits of Florida",
+   "the Gulf Stream": "yes, up the US coast and across the Atlantic"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
  }
 }

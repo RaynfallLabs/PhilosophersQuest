@@ -1,0 +1,84 @@
+{
+ "d2f1ebd6f3": {
+  "retell": "The UN in New York flies one flag for each member state, plus two for observers. How many member flags are there?",
+  "guessed": [],
+  "could_be": [
+   "193",
+   "195 if I add the observers by mistake",
+   "about 200"
+  ],
+  "fits": {
+   "246": "no, far more than the countries there are",
+   "176": "no, too few, though I must know the figure",
+   "193": "yes, the number of members that is taught",
+   "211": "no, that is more than the world's countries (it is FIFA's number)"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "5d52e5735a": {
+  "retell": "Germany got a thin strip of land in 1890 so that its colony in what is now Namibia could reach a great river to the east. Which river?",
+  "guessed": [
+   "Nothing in the scene; I need the river near Botswana, Angola and Zambia"
+  ],
+  "could_be": [
+   "the Zambezi",
+   "the Okavango",
+   "the Congo",
+   "the Limpopo"
+  ],
+  "fits": {
+   "the Limpopo": "no, that is on the South African border, south-east of Botswana",
+   "the Orange": "no, that is Namibia's southern border",
+   "the Congo": "no, that is far to the north, beyond Angola",
+   "the Zambezi": "yes, it flows by where Botswana, Zambia and Namibia meet"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "869c4b86f4": {
+  "retell": "Afghanistan has a long thin arm running east between Tajikistan and Pakistan to China, fixed by diplomats in 1893 and 1895. Why was it drawn like that?",
+  "guessed": [
+   "Whose diplomats: the stem names no empire",
+   "That Russia held the land to the north and Britain held India to the south, and that they were rivals"
+  ],
+  "could_be": [
+   "to keep the Russian and British empires from touching",
+   "to give Afghanistan a way to China",
+   "to keep a trade road open",
+   "to keep the herders' pastures in one country"
+  ],
+  "fits": {
+   "To keep the Russian and British empires apart": "yes for a reader who knows of the rivalry of the two empires in Central Asia; the stem names neither",
+   "To keep the Wakhi people within one country": "could be: the stem opens with the Wakhi villagers and gives nothing against it",
+   "To give the Russian Empire a road to India": "no, since a strip of Afghan land would stop it, though the stem does not say who held what",
+   "To give Afghanistan a road of its own to China": "could be, and the stem as told points to it: the strip runs to a short border with China"
+  },
+  "left_asking": "Which of the lands round the strip did each empire hold?",
+  "verdict": "gap",
+  "needs": "The stem names no empire, only 'diplomats', and as told a road to China or a home for the Wakhi fits better. Say that in the 1890s Russia held the land to the north of the strip and Britain ruled India to the south, and that each feared the other's armies at its border.",
+  "batch": "s2_b02"
+ },
+ "19a3cdecc4": {
+  "retell": "Cabinda is an oil-rich piece of a country cut off from the rest by a strip of a neighbor's land just north of the Congo's mouth. Which country?",
+  "guessed": [],
+  "could_be": [
+   "Angola",
+   "the Republic of the Congo or Gabon, if I do not know"
+  ],
+  "fits": {
+   "Angola": "yes, just south of the Congo's mouth, and an oil country",
+   "Namibia": "no, far to the south and with a desert coast",
+   "Cameroon": "no, too far north",
+   "Gabon": "no, it is north of the strip and not cut in two by it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ }
+}

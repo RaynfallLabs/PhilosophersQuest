@@ -34,5 +34,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b02"
+ },
+ "a1f17884c9": {
+  "retell": "I fly due north for an hour from Salvador in Brazil. What do my latitude and longitude do?",
+  "guessed": [
+   "That Salvador is south of the equator, if the answer turns on whether the number goes up or down"
+  ],
+  "could_be": [
+   "the latitude changes and the longitude stays the same",
+   "the latitude number falls toward zero and the longitude stays the same"
+  ],
+  "fits": {
+   "The longitude changes; the latitude stays the same": "no, that is flying east or west",
+   "Both the latitude and the longitude change": "no, that is flying at a slant",
+   "The latitude changes; the longitude stays the same": "yes, due north runs along one line of longitude",
+   "Neither the latitude nor the longitude changes": "no, I have moved"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

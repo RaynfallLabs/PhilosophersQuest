@@ -18,5 +18,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b02"
+ },
+ "9b6fe8ddd0": {
+  "retell": "Konya is on a high plateau in Turkey, dry with some snow in winter, but wheat grows round it. What is its climate region?",
+  "guessed": [
+   "That about 325 mm is too little for forest and too much for a true desert"
+  ],
+  "could_be": [
+   "steppe, or semi-arid",
+   "Mediterranean, since this is Turkey",
+   "desert"
+  ],
+  "fits": {
+   "steppe": "yes, dry grassland inland, too dry for woods but good for wheat",
+   "humid continental": "no, 325 mm is not humid",
+   "Mediterranean": "could be to a reader who thinks of Turkey's coast, but the high inland plateau with winter snow rules it out",
+   "desert": "no, wheat grows there and a desert gets less than about 250 mm"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

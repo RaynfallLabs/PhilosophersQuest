@@ -20,5 +20,54 @@
   "verdict": "thin",
   "needs": "Say whose station it is, or at least that it stands about 1,300 km from the South Pole: as told, the station at the Pole and the French and Italian one, also high in East Antarctica, fit as well.",
   "batch": "s1_b01"
+ },
+ "13437cc76c": {
+  "retell": "The South Pole is about 30 degrees colder in midwinter than the North Pole. I am asked for the main reason.",
+  "guessed": [
+   "That the South Pole stands on ice almost 3 km thick, on land",
+   "That the North Pole is sea ice over an ocean",
+   "The stem tells me nothing of what lies under either pole"
+  ],
+  "could_be": [
+   "it is high up",
+   "it is on land while the North Pole is over ocean water",
+   "it gets less sun or is farther from the sun in its winter",
+   "stronger winds",
+   "ice reflects the sunlight"
+  ],
+  "fits": {
+   "It stands high up, on a thick ice sheet": "yes, high places are colder and Antarctica has a thick ice sheet",
+   "It rests on thin sea ice above a freezing ocean": "no, that is the North Pole, as every class teaches",
+   "It lies on bare rock, swept clear of snow by wind": "no, Antarctica is covered in ice",
+   "It lies at the bottom of a deep, sheltered valley": "no, the Pole is on a wide plateau, though a stubborn reader could say that cold air sinks into valleys"
+  },
+  "left_asking": "How high? About 2,800 m, but the answer stands without it",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "bb0f5dc72e": {
+  "retell": "At the South Pole every way is north, so the scientists use a made-up direction, grid north. Which way does it point?",
+  "guessed": [
+   "That somebody picked one line of longitude to be grid north, and which one",
+   "The stem says nothing about lines of longitude or how the grid was drawn"
+  ],
+  "could_be": [
+   "along the line of 0 degrees longitude, toward Greenwich",
+   "toward New Zealand, where the supplies come from",
+   "toward the magnetic pole",
+   "into the wind",
+   "toward the Clean Air Sector"
+  ],
+  "fits": {
+   "Along the prime meridian, toward Greenwich": "yes, the most likely line to start from, since longitude is counted from it; the stem does not say that the grid follows a line of longitude",
+   "Along the line to the South Magnetic Pole": "could be: compasses use a magnetic pole, but this one moves; the stem does not rule it out",
+   "Along the date line, toward the Pacific": "could be: it is the way to New Zealand, where the planes come from; the stem gives nothing against it",
+   "Along the meridian of Washington, D.C.": "could be: the station is American; the stem gives nothing against it"
+  },
+  "left_asking": "Who chose that line, and why that one?",
+  "verdict": "gap",
+  "needs": "The stem never says that the grid was laid along a line of longitude or how the line was picked, so the date line, the magnetic pole or Washington could serve. Say that the grid follows the line from which all longitude is counted, and ask what city it points toward.",
+  "batch": "s2_b01"
  }
 }

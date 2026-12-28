@@ -18,5 +18,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b01"
+ },
+ "61905fd33a": {
+  "retell": "A US map shows little pictures of potatoes on Idaho and apples on Washington. What is that kind of map called?",
+  "guessed": [
+   "Whether the kind is named for the pictures or for what it shows"
+  ],
+  "could_be": [
+   "a product map",
+   "a resource map",
+   "a pictorial map",
+   "an economic map"
+  ],
+  "fits": {
+   "a resource map": "yes, it shows what each state grows",
+   "a road map": "no, that shows roads",
+   "a political map": "no, that shows borders and capitals",
+   "a relief map": "no, that shows heights"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "915fed6309": {
+  "retell": "I follow the Iditarod trail on a map. What part of the map tells me how many real miles an inch is?",
+  "guessed": [],
+  "could_be": [
+   "the scale"
+  ],
+  "fits": {
+   "the scale bar": "yes, it turns inches into miles",
+   "the compass rose": "no, that is for directions",
+   "the grid": "no, that is for finding places",
+   "the title": "no, that names the map"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

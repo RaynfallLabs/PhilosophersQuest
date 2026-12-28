@@ -37,5 +37,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b03"
+ },
+ "2088b7e788": {
+  "retell": "Northern lights glow over the north of one region of Europe, with Tromso on its coast. Which region?",
+  "guessed": [
+   "That Tromso is in Norway",
+   "How big a region is meant: the whole north or only its tip"
+  ],
+  "could_be": [
+   "Scandinavia",
+   "Lapland",
+   "the Nordic countries"
+  ],
+  "fits": {
+   "the British Isles": "no, they do not reach the Arctic Circle",
+   "Scandinavia": "yes, Norway reaches far beyond the Arctic Circle",
+   "the Low Countries": "no, far to the south",
+   "the Baltic states": "no, south of the Arctic Circle"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "75f22707c1": {
+  "retell": "A giant red rock in the middle of Australia, sacred to the Anangu, no longer climbed. Its name?",
+  "guessed": [],
+  "could_be": [
+   "Uluru (Ayers Rock)"
+  ],
+  "fits": {
+   "Uluru (Ayers Rock)": "yes",
+   "Kata Tjuta (the Olgas)": "no, that is a group of many domes",
+   "Mount Augustus": "no, that is far away in Western Australia",
+   "Wave Rock": "no, a small curved cliff in the south-west"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

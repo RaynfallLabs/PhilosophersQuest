@@ -17,5 +17,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b02"
+ },
+ "e817c78ec6": {
+  "retell": "An old silver city in Colorado at 10,150 feet is the highest city in the US, with frost most mornings of the year. Which?",
+  "guessed": [
+   "Nothing in the scene; only having met the name helps"
+  ],
+  "could_be": [
+   "Leadville",
+   "Aspen",
+   "Breckenridge",
+   "Silverton"
+  ],
+  "fits": {
+   "Aspen": "could be: an old silver-mining town high in the Rockies too; only knowing its height rules it out",
+   "Denver": "no, a mile high, which is only 5,280 feet",
+   "Leadville": "could be: only having learned that it is the highest city settles it",
+   "Telluride": "could be: an old mining town high in the Rockies too; only knowing its height rules it out"
+  },
+  "left_asking": "none",
+  "verdict": "gap",
+  "needs": "Aspen and Telluride were silver towns high in the same mountains, and only a height that nobody is taught tells them apart. Say that the city is named for the metal found there along with the silver; or ask why frost can come in any month.",
+  "batch": "s2_b02"
  }
 }

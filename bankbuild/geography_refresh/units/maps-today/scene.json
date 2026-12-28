@@ -15,5 +15,28 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b03"
+ },
+ "6795f8ff0a": {
+  "retell": "First World War fliers took overlapping pictures of the trenches from straight above. When two overlapping prints were seen together, what could the mapmakers see?",
+  "guessed": [
+   "That each eye looked at one print through a viewer: 'seen as a pair' does not say how",
+   "That the two were taken from two slightly different places, which is why it works"
+  ],
+  "could_be": [
+   "the ground in three dimensions, its heights and depths",
+   "what had changed or moved between the two pictures",
+   "a wider view of the whole line",
+   "which way was north or the scale"
+  ],
+  "fits": {
+   "The ground in color rather than gray": "no, two gray prints cannot make color",
+   "The ground in motion, like a short film": "no, two stills are not a film, though things could be seen to have moved",
+   "The ground in sharper detail than either print": "could be: two pictures of one place might be thought to show more; the stem would have to say that each eye looked at one print",
+   "The ground in depth, in three dimensions": "yes, as with a 3D viewer, if I supply that each eye gets its own print"
+  },
+  "left_asking": "How can two flat prints show depth? Each eye sees one of them",
+  "verdict": "thin",
+  "needs": "'Seen as a pair' does not say how, and sharper detail is a fair guess. Say that the prints were taken from two slightly different places and laid under a viewer that showed one to the left eye and the other to the right.",
+  "batch": "s2_b01"
  }
 }

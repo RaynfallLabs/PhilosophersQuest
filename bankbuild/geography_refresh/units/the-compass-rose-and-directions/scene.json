@@ -19,5 +19,59 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b01"
+ },
+ "237ec396dc": {
+  "retell": "A huge pavement circle in Lisbon points to the eight directions; the same drawing is on maps. What is the drawing called?",
+  "guessed": [],
+  "could_be": [
+   "compass rose",
+   "wind rose"
+  ],
+  "fits": {
+   "a compass rose": "yes, it points in the eight directions",
+   "a map legend": "no, that explains the symbols",
+   "a scale bar": "no, that shows distance",
+   "a north arrow": "no, that points only north"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "a8287d9931": {
+  "retell": "Cape Flattery looks out on the Pacific where a strait divides the US from Canada. Which corner of the 48 states is it in?",
+  "guessed": [
+   "That the Makah Reservation is in Washington state: the Pacific and Canada tell me enough"
+  ],
+  "could_be": [
+   "the north-west"
+  ],
+  "fits": {
+   "Southwest": "no, that borders Mexico",
+   "Southeast": "no, that is Florida",
+   "Northeast": "no, that is on the Atlantic",
+   "Northwest": "yes, the Pacific and Canada meet there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "39759e6c95": {
+  "retell": "Dashed lines mean trails on one map and state borders on another. Where on the map do I look to find out what they mean?",
+  "guessed": [],
+  "could_be": [
+   "the legend or key"
+  ],
+  "fits": {
+   "the title": "no, that says what the map is of",
+   "the scale bar": "no, that is for distance",
+   "the legend": "yes, it explains the symbols",
+   "the compass rose": "no, that is for directions"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

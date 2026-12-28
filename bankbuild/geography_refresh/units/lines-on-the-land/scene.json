@@ -15,5 +15,48 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b02"
+ },
+ "ae62b4e2da": {
+  "retell": "Forty stones marked the ten-mile square chosen for Washington, D.C. They have mostly not moved, yet some are now outside the District. Why?",
+  "guessed": [
+   "That the square was made of land from Maryland and Virginia: the stem does not say whose land it was",
+   "That the District must have shrunk, since the stones did not move"
+  ],
+  "could_be": [
+   "Virginia's part was given back to Virginia",
+   "the District was made smaller for some other reason",
+   "some stones were moved",
+   "the surveyors measured wrong"
+  ],
+  "fits": {
+   "Part of the square was given back to Maryland": "could be by the stem alone: it does not say which states gave the land",
+   "Part of the square was given back to Virginia": "yes, for a reader who knows that Arlington and Alexandria were once in the District, or who sees that D.C. lies on the Maryland side today",
+   "The Potomac shifted and moved the line": "no, rivers rarely move that far, and the line was a square, not the river",
+   "The stones were found to be on the wrong line": "no, the stem says that most still stand where they were set, though not that they were set right"
+  },
+  "left_asking": "Why was the land given back?",
+  "verdict": "gap",
+  "needs": "The stem does not say whose land the square was, so Maryland fits as well as Virginia. Say that the square lay across the Potomac, with land from Maryland on the north bank and from Virginia on the south, and that today the District lies on the north bank only.",
+  "batch": "s2_b01"
+ },
+ "605a78a6f0": {
+  "retell": "A bit of land in Lake of the Woods is the most northern part of the lower 48, cut off by a map mistake. Which state has it?",
+  "guessed": [
+   "Where Lake of the Woods is: the stem says only that Canada is round it"
+  ],
+  "could_be": [
+   "Minnesota",
+   "North Dakota, Maine or Washington at a guess"
+  ],
+  "fits": {
+   "Michigan": "no, it does not reach so far north-west",
+   "Minnesota": "yes, Lake of the Woods is on its border, and the bump on the map is well known",
+   "North Dakota": "no, its northern border is a straight line",
+   "Maine": "no, it lies farther south than this"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

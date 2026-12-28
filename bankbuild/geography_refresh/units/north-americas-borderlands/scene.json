@@ -15,5 +15,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b03"
+ },
+ "b9486da760": {
+  "retell": "I stand on the river in downtown Detroit and look across at Windsor in Canada. Which way am I facing?",
+  "guessed": [
+   "How the river runs just there: the stem says nothing of its bend",
+   "That the question must be a trick, since Canada is mostly north"
+  ],
+  "could_be": [
+   "south, as I have heard",
+   "north, since Canada is north of the US",
+   "east, since Michigan's edge faces east to Ontario"
+  ],
+  "fits": {
+   "West": "no, that is back into Michigan",
+   "North": "could be, and it is what anyone would say of Canada; the stem gives no word on the river's bend",
+   "South": "could be: only a reader who has looked closely at a map of Detroit would know",
+   "East": "could be: Ontario does lie east of Michigan along most of the border, and the stem does not rule it out"
+  },
+  "left_asking": "How can Canada be to the south? The river bends there, which the stem never says",
+  "verdict": "gap",
+  "needs": "The stem leaves out the one fact that makes the answer follow, so north and east are both fair guesses. Say that the river runs south-west out of Lake St. Clair and bends almost due west past downtown, with Detroit on its right bank.",
+  "batch": "s2_b02"
  }
 }

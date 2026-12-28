@@ -17,5 +17,50 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b03"
+ },
+ "12350da7b8": {
+  "retell": "A comic British map of 1877 draws the countries of Europe as figures. What figure is Russia?",
+  "guessed": [
+   "That the mapmaker disliked or feared Russia: the stem does not say what he thought of it",
+   "What sort of figure to expect: Italy and Spain are people, so Russia should be one too"
+  ],
+  "could_be": [
+   "a bear",
+   "an octopus",
+   "a giant soldier",
+   "a czar",
+   "a wolf"
+  ],
+  "fits": {
+   "A great brown bear": "could be, and it is the best guess: the bear is the usual figure for Russia in cartoons",
+   "A two-headed eagle": "could be: it was the czar's own emblem",
+   "A giant octopus": "could be: only having seen the map settles it; the stem would have to say that Russia is shown reaching out and gripping its neighbors",
+   "A huge black spider": "could be: a creature that catches others, as good a fit as the octopus"
+  },
+  "left_asking": "Why an octopus? Because Russia is shown gripping its neighbors, which the stem never says",
+  "verdict": "gap",
+  "needs": "A bear or the czar's eagle fits better than the key as the stem is told. Say that Rose shows Russia reaching out in every direction at once to seize its neighbors, one of them by the foot and another by the arm.",
+  "batch": "s2_b01"
+ },
+ "2fb5c4a8a9": {
+  "retell": "An Australian student tired of being teased made a world map in 1979 with south at the top and Australia near the middle. Where on it is the United States?",
+  "guessed": [
+   "That turning the map puts east on the left as well as north at the bottom"
+  ],
+  "could_be": [
+   "near the bottom, upside down",
+   "at the lower left",
+   "at the lower right, if I forget that left and right swap too"
+  ],
+  "fits": {
+   "Lower down, to the right of Australia": "no, turning the page swaps left and right too, but a careless reader would pick it",
+   "Higher up, to the left of Australia": "no, north is at the bottom",
+   "Higher up, to the right of Australia": "no, north is at the bottom",
+   "Lower down, to the left of Australia": "yes, north is down and east is on the left when south is up"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

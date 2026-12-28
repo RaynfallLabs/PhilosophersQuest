@@ -59,5 +59,42 @@
   "verdict": "thin",
   "needs": "The towers say nothing of climate, and 'subtropical' tempts. Give the fact that settles it: Singapore lies only about 137 km north of the equator, so every month is hot and wet and there is no winter.",
   "batch": "s1_b01"
+ },
+ "14a6b18f47": {
+  "retell": "A snow-topped volcano on Hawaii's Big Island is the state's highest point, with a name that means white mountain. Which?",
+  "guessed": [],
+  "could_be": [
+   "Mauna Kea",
+   "Mauna Loa, which is nearly as high"
+  ],
+  "fits": {
+   "Mauna Kea": "yes, the highest point in Hawaii",
+   "Kilauea": "no, that is low and always erupting",
+   "Haleakala": "no, that is on Maui",
+   "Mauna Loa": "no, it is a little lower, and its name means long mountain"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "c0d200a8a6": {
+  "retell": "Ships leave Ushuaia at the bottom of Argentina and sail south to the ice, crossing a famous line. Which?",
+  "guessed": [
+   "That the ice is Antarctica's"
+  ],
+  "could_be": [
+   "the Antarctic Circle"
+  ],
+  "fits": {
+   "the equator": "no, that is far to the north",
+   "the Arctic Circle": "no, that is at the other end of the globe",
+   "the Antarctic Circle": "yes, south toward the ice",
+   "the Tropic of Capricorn": "no, that is north of Ushuaia"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

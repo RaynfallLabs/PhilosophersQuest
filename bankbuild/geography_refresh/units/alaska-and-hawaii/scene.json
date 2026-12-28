@@ -35,5 +35,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b03"
+ },
+ "38755bf383": {
+  "retell": "On an island called Kauaʻi there is a deep red canyon, nicknamed the Grand Canyon of the Pacific; the canyon, its river and the town at the river's mouth all have one name, and I must give it.",
+  "guessed": [
+   "That Kauaʻi is one of the islands of Hawaii: the stem never says so",
+   "Nothing about the name itself is hinted, not its meaning or its sound"
+  ],
+  "could_be": [
+   "Waimea",
+   "Hanalei",
+   "Wailua",
+   "any Hawaiian place name"
+  ],
+  "fits": {
+   "Wailua": "could be, a real Kauaʻi river and town, unless I know it is on the east side",
+   "Kalalau": "could be, a real Kauaʻi valley, unless I know it is on the north-west coast",
+   "Hanalei": "could be, a real Kauaʻi river and town, unless I know it is on the north shore",
+   "Waimea": "could be: only having met the name settles it; the stem would have to give the name's meaning (reddish water) to point here"
+  },
+  "left_asking": "Why that name? Waimea means reddish water, which would have made it stick",
+  "verdict": "gap",
+  "needs": "All four choices are real Kauaʻi places and nothing in the stem points to one. Say that Kauaʻi is one of the islands of Hawaii, and that the Hawaiian name means 'reddish water'; or ask what carved the canyon.",
+  "batch": "s2_b01"
+ },
+ "1af63b21ee": {
+  "retell": "A mountain range across northern Alaska has forest on its south side and only tundra on the north; Gates of the Arctic park is in it. Which range?",
+  "guessed": [],
+  "could_be": [
+   "the Brooks Range",
+   "the Alaska Range, if I miss 'northern'"
+  ],
+  "fits": {
+   "the Wrangell Mountains": "no, in the south-east of the state",
+   "the Alaska Range": "no, that is in the south with Denali, and the stem says northern Alaska",
+   "the Chugach Mountains": "no, by the southern coast",
+   "the Brooks Range": "yes, across the north of the state"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

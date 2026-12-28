@@ -1,0 +1,85 @@
+{
+ "2db627714f": {
+  "retell": "A capital city about 1,790 m up in a valley of the Hindu Kush, at the end of the Grand Trunk Road, where the emperor Babur is buried. Name it.",
+  "guessed": [
+   "That the Hindu Kush is in Afghanistan, which is the thing tested",
+   "Who Babur was: first Mughal emperor of India"
+  ],
+  "could_be": [
+   "Kabul",
+   "Islamabad, if I am unsure of the Hindu Kush"
+  ],
+  "fits": {
+   "Islamabad": "no, it is in Pakistan on lower ground, not in the Hindu Kush",
+   "Kathmandu": "no, that is in the Himalaya of Nepal",
+   "Kabul": "yes, Afghanistan's capital in the Hindu Kush",
+   "Thimphu": "no, that is in the Himalaya of Bhutan"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "e42a318d6e": {
+  "retell": "A Pacific port in South America, a stop for ships coming round Cape Horn, lost its trade when the Panama Canal opened. Which?",
+  "guessed": [
+   "Which country it is in"
+  ],
+  "could_be": [
+   "Valparaíso",
+   "Callao",
+   "Guayaquil",
+   "Antofagasta"
+  ],
+  "fits": {
+   "Coquimbo": "could be, a Chilean Pacific port too; only the fame of the name rules it out",
+   "Arica": "could be, but it is far to the north and small; only knowing the nickname settles it",
+   "Antofagasta": "could be: a great Chilean port, though of nitrates and copper, which the stem does not say",
+   "Valparaíso": "yes, the famous port of call before the canal"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "All four are ports of Chile that such a ship could have called at, and only the nickname tells them apart. Say that it is the port nearest to Santiago, the capital of Chile, or that its houses climb steep hills above the bay.",
+  "batch": "s2_b01"
+ },
+ "e629614f5a": {
+  "retell": "A Flemish city got rich when a storm opened a channel to the sea, went poor when it silted up, and so kept its old canals and belfry. Which?",
+  "guessed": [
+   "That Flemish means in today's Belgium"
+  ],
+  "could_be": [
+   "Bruges",
+   "Ghent, if I forget which one lost its port"
+  ],
+  "fits": {
+   "Brugge (Bruges)": "yes, the Zwin, and the old town kept by poverty",
+   "Gent (Ghent)": "could be: it too has canals and a belfry, unless I know that it did not lie on the Zwin and stayed busy",
+   "Antwerp": "no, that is the rival port that merchants moved to",
+   "Leuven (Louvain)": "no, that is a university town inland in Brabant"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "ec254f853f": {
+  "retell": "A fortress stands above the place where the Sava meets the Danube, in a capital city. Which?",
+  "guessed": [
+   "That Kalemegdan is in Serbia, which is the thing tested"
+  ],
+  "could_be": [
+   "Belgrade",
+   "Budapest, Vienna or Bratislava, if I only know they are on the Danube"
+  ],
+  "fits": {
+   "Bratislava": "no, on the Danube but not where the Sava joins it",
+   "Belgrade": "yes, the Sava meets the Danube there",
+   "Vienna": "no, on the Danube but not on the Sava",
+   "Budapest": "no, on the Danube but not on the Sava"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ }
+}
