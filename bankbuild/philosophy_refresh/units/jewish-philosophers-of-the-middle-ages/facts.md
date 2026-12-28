@@ -510,3 +510,69 @@ disagree. Saadia held the opposite: reason and revelation teach the same truths 
 choice in fd30700eef in place of F47, which stays card-only: with F47 in, three of the four choices doubted
 reason and the key was the only one that trusted both.)
    https://en.wikipedia.org/wiki/Double_truth ; https://en.wikipedia.org/wiki/Averroism
+
+## Added in the mending (2026-12-27; WebFetch and WebSearch)
+
+F49. The doubts of Saadia's age. SEP (Saadya): he wrote for believers "tortured by doubts and uncertainties
+caused by tensions between faith and rationality", and against the Karaites, who rejected the oral tradition of
+the rabbis. Grokipedia (Saadia Gaon): Karaism was "a scripturalist Jewish sect"; the book met "challenges from
+Aristotelian cosmology, Karaite scriptural literalism, and dualist sects". Saadia himself (Introduction, second
+part, para. 4, Kleiman): his "heart was pained for my species", and he was stirred for the people of Israel.
+   https://plato.stanford.edu/entries/saadya/ ; https://grokipedia.com/page/Saadia_Gaon ;
+   https://www.sefaria.org/api/texts/HaEmunot_veHaDeot,_Introduction.2?context=0&lang=en
+
+F50. Why a Jew could use the kalam. Husik (ch. on Saadia): the Emunot ve-Deot follows the Mu'tazilite plan, and
+the Jews had the same problems as the Muslim theologians: to defend the belief in one God and to square
+tradition with the science and philosophy of the day. Wikipedia (Jewish Kalam): Jewish thinkers took their
+method from the Islamic kalam; they shared with the Mu'tazila the creation of the world from nothing and the
+perfect unity of God. Maimonides on it: "our co-religionists took over certain things walking upon the road the
+Mu'tazila had taken" (as quoted there). SEP: kalam appeared as "an Islamic art of religious debates"; Saadia
+gives four rational proofs that the world had a beginning (the finite heavens, bodies made of parts, accidents
+that come and go, no infinite past).
+   https://www.gutenberg.org/cache/epub/27821/pg27821-images.html ; https://en.wikipedia.org/wiki/Jewish_Kalam ;
+   https://plato.stanford.edu/entries/saadya/
+
+F51. QUOTATION. The king's reproach. Kuzari 2:22-24 (Hirschfeld). The Rabbi has set the Land of Israel above
+every other land and cited sayings that rank living there above living abroad. 2:23 (the king): "If this be so,
+thou fallest short of the duty laid down in thy law, by not endeavouring to reach that place, and making it thy
+abode in life and death, although thou sayest: 'Have mercy on Zion, for it is the house of our life'"; "Thy
+bowing and kneeling in the direction of it is either mere appearance or thoughtless worship." 2:24 (the Rabbi):
+"This is a severe reproach, O king of the Khazars." In plain words: you pray toward the land, but you do not go
+to live there. (At the end of the book the Rabbi does set out for Jerusalem: F17.)
+   https://www.sefaria.org/api/texts/Sefer_Kuzari.2.22-24?context=0&lang=en ;
+   https://www.sefaria.org/api/texts/Sefer_Kuzari.2.23?context=0&lang=en
+
+F52. What Halevi left. Wikipedia (Judah Halevi): the choice came "late in life" and meant "leaving his friends,
+family, and status to live under Crusader rule"; the Kuzari's theme that God, the people and the land belong
+together "inspired the author himself to journey to Jerusalem". Grokipedia: he went at about 65. SEP (Halevi): the
+sage's departure at the book's end "corresponds to Halevi's own decision".
+   https://en.wikipedia.org/wiki/Judah_Halevi ; https://grokipedia.com/page/Judah_Halevi ;
+   https://plato.stanford.edu/entries/halevi/
+
+F53. Whom the Guide is NOT for. Prefatory Remarks (Friedlander): it is not meant for "the unlettered or to mere
+tyros" (beginners), nor for those who study only the Law in its legal part. (The rest as in F22.)
+   https://www.sefaria.org/api/texts/Guide_for_the_Perplexed,_Prefatory_Remarks?context=0&lang=en
+
+F54. Maimonides the rabbi. Grokipedia: "rabbi, philosopher, physician, astronomer, and codifier of Jewish law".
+Of his Thirteen Principles (Commentary on the Mishnah), one is that "the entire Torah was given by God to Moses
+at Sinai", another that God is "incorporeal, without body or form". (Stem and context only: theology keeps the
+Thirteen Principles.)
+   https://grokipedia.com/page/Maimonides
+
+F55. Everyone should learn that God has no body. Guide I:35 (Friedlander): this, unlike the harder questions
+about God's attributes, must be taught to all by simple authority; such truths "must be taught by way of
+tradition to children and women, to the stupid and ignorant".
+   https://www.sefaria.org/api/texts/Guide_for_the_Perplexed,_Part_1.35?context=0&lang=en
+
+F56. Cure by opposites. Grokipedia (Humorism): health was a balance of the body's humors, each hot or cold, wet or
+dry; "opposites cure opposites to restore balance", so cooling measures treated hot conditions and warming ones
+cold; the system of Galen, carried on by the physicians of the Islamic world. Maimonides puts the same rule in
+the Eight Chapters, ch. 4 (F29): force the body "to go in exactly the opposite direction until it shall return to
+its proper condition".
+   https://grokipedia.com/page/Humorism ; https://www.sefaria.org/api/texts/Shemonah_Perakim.4?context=0&lang=en
+
+F57. Averroes as a wrong choice: a Muslim judge of Seville and Córdoba, then court physician to the Almohad
+caliph; "Truth does not oppose truth but accords with it and bears witness to it" (Decisive Treatise ch. 2,
+Hourani), so strict proof and Scripture never truly conflict. (From averroes-and-ibn-tufayl's fact sheet, F12 and
+its lives.)
+   https://www.muslimphilosophy.com/ir/fasl.htm ; https://grokipedia.com/page/Averroes
