@@ -1,0 +1,182 @@
+{
+ "f64edba3d3": {
+  "first": {
+   "question": "Flatboats and early steamboats met only one great barrier on the whole course of the Ohio River: a stretch of rapids where the river drops 26 feet in about two miles, over limestone ledges full of fossil corals. Boats unloaded there, and their goods were carted round the rapids, so a town grew up beside them. Which city is it?",
+   "answer": "Louisville",
+   "choices": [
+    "Louisville",
+    "Cincinnati",
+    "Evansville",
+    "Wheeling"
+   ],
+   "context": "Louisville grew beside the Falls of the Ohio from 1778, and from 1830 the Louisville and Portland Canal let boats pass round them; today the city is best known for the Kentucky Derby. Cincinnati and Wheeling lie upriver and Evansville downriver, and the falls were the only great barrier on the whole river."
+  },
+  "first_hash": "aacc973fad",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "aacc973fad",
+    "was": {
+     "question": "Flatboats and early steamboats met only one great barrier on the whole course of the Ohio River: a stretch of rapids where the river drops 26 feet in about two miles, over limestone ledges full of fossil corals. Boats unloaded there, and their goods were carted round the rapids, so a town grew up beside them. Which city is it?",
+     "answer": "Louisville",
+     "choices": [
+      "Louisville",
+      "Cincinnati",
+      "Evansville",
+      "Wheeling"
+     ],
+     "context": "Louisville grew beside the Falls of the Ohio from 1778, and from 1830 the Louisville and Portland Canal let boats pass round them; today the city is best known for the Kentucky Derby. Cincinnati and Wheeling lie upriver and Evansville downriver, and the falls were the only great barrier on the whole river."
+    },
+    "why": "The rapids alone did not rule out the better-known Cincinnati. The stem now says that the town is Kentucky's largest city."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Add one thing the reader can know the city by, such as that it is the largest city of Kentucky or the home of the Kentucky Derby; the rapids alone do not rule out the other river towns for an 8th grader."
+  }
+ },
+ "2c55adc86f": {
+  "first": {
+   "question": "Atlanta, whose airport has long been one of the busiest in the world, began in the late 1830s round a spot in the Georgia Piedmont marked by a surveyor's stake. What did the stake mark?",
+   "answer": "The end of a railroad line",
+   "choices": [
+    "The end of a railroad line",
+    "A landing for river steamboats",
+    "A camp of gold miners",
+    "A new county courthouse"
+   ],
+   "context": "In 1837 the surveyor Stephen Harriman Long drove the stake to mark the end of the Western and Atlantic Railroad, on a ridge about seven miles from the Chattahoochee River, and the settlement round it was first called Terminus, the end of the line, before it became Marthasville and then Atlanta. By 1854 rail lines had arrived from four directions; Georgia's gold rush was in the mountains far to the north, round Dahlonega."
+  },
+  "first_hash": "e647d2f158",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e647d2f158",
+    "was": {
+     "question": "Atlanta, whose airport has long been one of the busiest in the world, began in the late 1830s round a spot in the Georgia Piedmont marked by a surveyor's stake. What did the stake mark?",
+     "answer": "The end of a railroad line",
+     "choices": [
+      "The end of a railroad line",
+      "A landing for river steamboats",
+      "A camp of gold miners",
+      "A new county courthouse"
+     ],
+     "context": "In 1837 the surveyor Stephen Harriman Long drove the stake to mark the end of the Western and Atlantic Railroad, on a ridge about seven miles from the Chattahoochee River, and the settlement round it was first called Terminus, the end of the line, before it became Marthasville and then Atlanta. By 1854 rail lines had arrived from four directions; Georgia's gold rush was in the mountains far to the north, round Dahlonega."
+    },
+    "why": "Nothing in the stem said what was being surveyed, so a courthouse or a gold camp fitted. The stem now tells what the stake marked and asks what made a city grow at a spot with no river and no harbor; the key is the railroads that came to meet there."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says what was being surveyed, so a courthouse or a gold camp fits as well, and the airport is no help. Say that no river big enough for boats runs there, that Georgia was then planning how to carry its cotton between the coast and the Tennessee River, and that the place was first called Terminus; or ask why a city grew at a spot with no river and no harbour."
+  }
+ },
+ "6d39d867e5": {
+  "first": {
+   "question": "Builders digging beside the Transamerica Pyramid in downtown San Francisco in 1978 uncovered the hull of the Niantic, a ship whose crew ran off to the gold fields soon after it arrived in 1849. The spot lies about six blocks from today's waterfront. Why is a ship buried so far inland?",
+   "answer": "The cove it lay in was filled to make land",
+   "choices": [
+    "The cove it lay in was filled to make land",
+    "The 1906 earthquake sank it into the mud",
+    "A storm flung it far up the beach",
+    "The bay's waters have dropped since then"
+   ],
+   "context": "The gold rush swelled San Francisco from about a thousand people in 1848 to about 25,000 by 1850, and ships crowded its shallow cove; many, like the Niantic, became warehouses, stores and hotels. By 1860 the cove was filled in and the downtown built over it, and the old beach ran along today's Montgomery Street. The Niantic's hull was first found in 1872, long before the earthquake of 1906."
+  },
+  "first_hash": "21693f2174",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "21693f2174",
+    "was": {
+     "question": "Builders digging beside the Transamerica Pyramid in downtown San Francisco in 1978 uncovered the hull of the Niantic, a ship whose crew ran off to the gold fields soon after it arrived in 1849. The spot lies about six blocks from today's waterfront. Why is a ship buried so far inland?",
+     "answer": "The cove it lay in was filled to make land",
+     "choices": [
+      "The cove it lay in was filled to make land",
+      "The 1906 earthquake sank it into the mud",
+      "A storm flung it far up the beach",
+      "The bay's waters have dropped since then"
+     ],
+     "context": "The gold rush swelled San Francisco from about a thousand people in 1848 to about 25,000 by 1850, and ships crowded its shallow cove; many, like the Niantic, became warehouses, stores and hotels. By 1860 the cove was filled in and the downtown built over it, and the old beach ran along today's Montgomery Street. The Niantic's hull was first found in 1872, long before the earthquake of 1906."
+    },
+    "why": "The stem did not tell what was going on at the shore, so a drop in the bay's water explained the six blocks as well. It now tells of the ships left in the shallows, the town's want of room and the streets that stood there by 1860, and says that the bay had not dropped."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Tell what was going on at the shore: 'Hundreds of ships lay abandoned in a shallow cove, and the crowded new city was short of flat land near its docks.' As told, a drop in the bay's waters explains the six blocks as well."
+  }
+ },
+ "7cfba9ed7f": {
+  "first": {
+   "question": "Canada made every gold seeker bound for the Klondike bring a year's food, and with tools and a tent an outfit could weigh as much as a ton. From 1897 one port city became the chief place to buy that outfit and board a steamer north, and it boomed on the trade. Which city is it?",
+   "answer": "Seattle",
+   "choices": [
+    "Seattle",
+    "San Francisco",
+    "Portland",
+    "Vancouver"
+   ],
+   "context": "Seattle won the larger share of the outfitting trade from San Francisco and became the chief supply center and departure point for the gold fields, after the steamer Portland docked there in July 1897 with miners and their gold. San Francisco, Portland and Vancouver in British Columbia also grew with the rush. Most gold seekers sailed on to Skagway or Dyea in Alaska and hauled their loads over the White Pass or the Chilkoot."
+  },
+  "first_hash": "59c8d89921",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "59c8d89921",
+    "was": {
+     "question": "Canada made every gold seeker bound for the Klondike bring a year's food, and with tools and a tent an outfit could weigh as much as a ton. From 1897 one port city became the chief place to buy that outfit and board a steamer north, and it boomed on the trade. Which city is it?",
+     "answer": "Seattle",
+     "choices": [
+      "Seattle",
+      "San Francisco",
+      "Portland",
+      "Vancouver"
+     ],
+     "context": "Seattle won the larger share of the outfitting trade from San Francisco and became the chief supply center and departure point for the gold fields, after the steamer Portland docked there in July 1897 with miners and their gold. San Francisco, Portland and Vancouver in British Columbia also grew with the rush. Most gold seekers sailed on to Skagway or Dyea in Alaska and hauled their loads over the White Pass or the Chilkoot."
+    },
+    "why": "The word Canada pointed to Vancouver, and San Francisco fitted as well. The stem now says where the Klondike is and how people got there, and that the port was American and nearer to the gold than the other big ones."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that it was an American port on Puget Sound, the nearest big US harbor to Alaska, whose merchants advertised it across the country as the gateway to the gold; as told, the word Canada points to Vancouver and San Francisco fits too. Say also that the Klondike is in north-west Canada."
+  }
+ },
+ "0bd39e8185": {
+  "first": {
+   "question": "Las Vegas, known the world over for the casino hotels of the Las Vegas Strip, grew from a town that a railroad founded in 1905 in the Mojave Desert, as a stop to water and service its steam engines. Where did the railroad's water come from?",
+   "answer": "Springs rising in the valley",
+   "choices": [
+    "Springs rising in the valley",
+    "Water hauled in by tank car",
+    "A canal from the Colorado River",
+    "Water piped from Lake Mead"
+   ],
+   "context": "Springs rising in the valley fed the grassy meadows that gave Las Vegas its Spanish name, 'the meadows'; Native Americans drew water there at least 5,000 years before a Mexican scout reached the valley in 1829. From 1905 the springs watered the railroad and the new town, until pumping lowered the water and they stopped flowing in 1962. Lake Mead, on the Colorado, began to fill only in 1935, though today the valley takes most of its water from it."
+  },
+  "first_hash": "2fa8ab68bf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2fa8ab68bf",
+    "was": {
+     "question": "Las Vegas, known the world over for the casino hotels of the Las Vegas Strip, grew from a town that a railroad founded in 1905 in the Mojave Desert, as a stop to water and service its steam engines. Where did the railroad's water come from?",
+     "answer": "Springs rising in the valley",
+     "choices": [
+      "Springs rising in the valley",
+      "Water hauled in by tank car",
+      "A canal from the Colorado River",
+      "Water piped from Lake Mead"
+     ],
+     "context": "Springs rising in the valley fed the grassy meadows that gave Las Vegas its Spanish name, 'the meadows'; Native Americans drew water there at least 5,000 years before a Mexican scout reached the valley in 1829. From 1905 the springs watered the railroad and the new town, until pumping lowered the water and they stopped flowing in 1962. Lake Mead, on the Colorado, began to fill only in 1935, though today the valley takes most of its water from it."
+    },
+    "why": "Nothing in the stem hinted at water in the ground, and a canal from the Colorado fitted as well. The stem now gives the meadows and their name, the scant rain and the distance of the river, so that only springs are left; the dead canal and tank-car choices gave way to rain and floods."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem hints at water in the ground, and a canal from the Colorado fits as well. Add the clue: 'Spanish-speaking traders had named the spot Las Vegas, the meadows, for the green grass that grew there in the middle of the desert.'"
+  }
+ }
+}
