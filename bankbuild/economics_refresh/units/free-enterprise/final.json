@@ -95,15 +95,15 @@
    "tier": 2,
    "topic": "free-enterprise",
    "strand": "government",
-   "question": "Hernando de Soto, an economist in Peru, wished to know why so many people there ran businesses without the papers that the law asked for. In the 1980s his team set up a small workshop with two sewing machines on the edge of Lima and tried to do it by the rules. Going from office to office, six hours a day, took them 289 days. A poor man could not spare that, so he just began to sew and sell, and his neighbors were glad to buy. But on paper his shop did not exist. What did the owner of a shop with papers have that he did not?",
-   "answer": "A court that would make a buyer pay what he owed",
+   "question": "Hernando de Soto, an economist in Peru, wished to know why so many people there ran shops without the papers that the law asked for. In the 1980s his team set up a small workshop with two sewing machines on the edge of Lima and tried to do it by the rules. The offices took them 289 days. A poor man could not spare that, so he just began to sew and sell to his neighbors. But to the law his shop did not exist, and no court would hear a case about it. Suppose that a stranger from across the city orders 100 shirts and says that he will pay a good price when they are done. Why might the poor man say no?",
+   "answer": "No one could make the stranger pay him",
    "choices": [
-    "A rule that no rival might open a shop nearby",
-    "A wage from the government when few people came",
-    "A court that would make a buyer pay what he owed",
-    "An official's word that his clothes were well made"
+    "No one could make the stranger pay him",
+    "The stranger might sell the shirts for more",
+    "He would have to get his papers for so big an order",
+    "He would have to charge the stranger less than his neighbors"
    ],
-   "context": "In free enterprise the government does not run the shops, but it has work to do: it keeps the peace, guards what people own and makes them keep their contracts. A man without papers could not go to a judge, so it was safest for him to deal with people he knew, and that kept his shop small. The papers for that one shop had cost as much as 31 months of the lowest lawful pay.",
+   "context": "In free enterprise the government does not run the shops, but it has work to do: it keeps the peace, guards what people own and makes them keep their contracts. A man without papers could not go to a judge, so it was safest for him to deal with people he knew, and that kept his shop small. The papers for that one workshop had cost as much as 31 months of the lowest lawful pay.",
    "facts": [
     "F23",
     "F24",
@@ -236,10 +236,6 @@
    "old_hash": "0890f94d2e",
    "why": "Judge (medium): the stem said the key three times, and two wrong choices were dead. It now asks against the first guess (a bigger crowd means a bigger profit). The claim that no other shop was like it is gone from stem and key."
   },
-  "885da8e0b2": {
-   "old_hash": "973495b92c",
-   "why": "Fact-check: 'rented a room in Lima' was in no source; it is now a small workshop on the edge of Lima. Judge (medium): the wrong choices were one mistake said three times and 'in the eyes of the law' pointed at the court; new choices, and the closer is plainer."
-  },
   "ad92ef1b01": {
    "old_hash": "8a106c9c73",
    "why": "Judge (medium): 'far ahead' in the stem was the key in other words. The outcome stays in the stem, and the question sets what buyers do against what they say, two choices for each drink."
@@ -259,6 +255,10 @@
   "cdf1eb74c5": {
    "old_hash": "a537177dbb",
    "why": "Judge (high) and scene reader (gap): the fine had no stated cause, and with the same bread at the same prices for thirty years competition looked missing too. The rule is now told with its purpose, the five are shown competing, and each choice names a part of free enterprise and says what it is. The baker has a new name, since a T1 unit has a Dora."
+  },
+  "2a31407189": {
+   "old_hash": "973495b92c",
+   "why": "Fact-check: 'rented a room in Lima' was in no source; it is now a small workshop on the edge of Lima. Judge (medium): the wrong choices were one mistake said three times and 'in the eyes of the law' pointed at the court; new choices, and the closer is plainer. | repaired: a scene reader: the stem never said what the papers gave an owner; now it says that no court would hear a case about his shop, and asks what follows from it | repaired: within the character limit"
   }
  },
  "added": {},

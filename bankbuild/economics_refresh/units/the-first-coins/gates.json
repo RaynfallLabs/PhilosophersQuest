@@ -1,14 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "73f828e855: no scene reader has read this stem",
-  "3c6d9cdc73: no scene reader has read this stem",
-  "90c4860b8e: no scene reader has read this stem",
-  "00edb8684c: no scene reader has read this stem",
-  "25e4d55403: no scene reader has read this stem",
-  "3be2b5a911: no scene reader has read this stem",
-  "a56169e3f1: no scene reader has read this stem",
-  "d77be4cbfc: no scene reader has read this stem"
+  "b51ed1ed02: no scene reader has read this stem",
+  "a4d0aa745a: no scene reader has read this stem"
  ],
  "questions": {
   "12f8cad2fd": {
@@ -55,11 +49,11 @@
     "root_echo: only the key shares with the stem the word root(s): stamp"
    ]
   },
-  "00edb8684c": {
+  "b51ed1ed02": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(116>70)"
+    "voice: too_long(121>70)"
    ],
    "flag": []
   },
@@ -81,11 +75,11 @@
    ],
    "flag": []
   },
-  "a56169e3f1": {
+  "a4d0aa745a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(102>70)"
+    "voice: too_long(120>70)"
    ],
    "flag": []
   },
@@ -98,5 +92,5 @@
    "flag": []
   }
  },
- "n_fail": 8
+ "n_fail": 2
 }

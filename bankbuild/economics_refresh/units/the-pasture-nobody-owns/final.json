@@ -127,13 +127,13 @@
    "tier": 2,
    "topic": "the-pasture-nobody-owns",
    "strand": "government",
-   "question": "A female lobster carries her eggs under her tail, and Maine's law lets nobody keep her while she has them. Once they hatch, she looks like any other lobster. A lobster belongs to the man whose trap brings it up, and many men set traps in the same water. In the 1930s Maine's lobstermen, with no law to make them, began to cut a notch in the tail of each female with eggs before they let her go. It lasts two years or more, and from 1948 the law let nobody keep a lobster that had one. Other men might catch most of her young. How could it pay a man to cut the notch?",
-   "answer": "He could catch young from females that others notched",
+   "question": "A female lobster carries her eggs under her tail, and Maine's law lets nobody keep her while she has them. Once they hatch, she looks like any other lobster. A lobster belongs to the man whose trap brings it up, and many men set traps in the same water. In the 1930s Maine's lobstermen, with no law to make them, began to cut a notch in the tail of each female with eggs. For two years or more it told anyone who caught her to let her go. A man who did this gave up a lobster that he might have sold later, and other men might catch most of her young. How could the lobstermen all come out ahead?",
+   "answer": "Each caught young from females that others notched",
    "choices": [
-    "He could tell which young lobsters were hers",
-    "He could claim her if another man caught her",
-    "He could catch young from females that others notched",
-    "He could sell her for more once the notch was gone"
+    "Each caught young from females that others notched",
+    "Each could tell if the young he caught were his",
+    "Each could claim the female that he had notched",
+    "Each could sell his female for more in the end"
    ],
    "context": "Each man gave up a lobster that he might have sold later, and each gained because the others did the same. Everyone who pulled up a notched female could see that she was one to leave, so she went on having young for all of them. The lobstermen kept the custom up by choice for about seventy years, until cutting the notch became a rule in 2002.",
    "facts": [
@@ -222,13 +222,13 @@
    "old_hash": "50cfe02b8e",
    "why": "Fact-check (uncertain): every source is from the 1970s and 1980s, and none says that the rule is still kept. Stem, choices and context are now in the past tense, and Ostrom's book has its year. The question is the same."
   },
-  "c5396b3b8a": {
-   "old_hash": "bcf0c21b7a",
-   "why": "Judge (high) and scene reader (thin): the stem did not say why the next man would let her go, and 'let her go' stood in stem and key. The law that protected a notched lobster is told with its date, 1948 (fact-checker; F35 corrects F21). The question now puts the pasture's own trap in the stem (other men catch her young) and keys the way out of it."
-  },
   "3fa064ea8e": {
    "old_hash": "df49d5d0d6",
    "why": "Judge (high) and scene reader (gap): with a limit on the whole catch, going on with the same boats fitted as well as the key. How the limit was shared out and the bigger boats are now told, in the fact-checker's wording, and the question asks why a man wanted one."
+  },
+  "f8bf5adf13": {
+   "old_hash": "bcf0c21b7a",
+   "why": "Judge (high) and scene reader (thin): the stem did not say why the next man would let her go, and 'let her go' stood in stem and key. The law that protected a notched lobster is told with its date, 1948 (fact-checker; F35 corrects F21). The question now puts the pasture's own trap in the stem (other men catch her young) and keys the way out of it. | repaired: a scene reader: one man would catch the young of others' females whether or not he cut a notch himself, so it now asks how they could all come out ahead | repaired: the notch was named in the right choice alone"
   }
  },
  "added": {},
