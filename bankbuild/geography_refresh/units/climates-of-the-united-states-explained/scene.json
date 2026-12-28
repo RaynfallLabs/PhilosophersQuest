@@ -125,5 +125,69 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b04"
+ },
+ "dec7f3c29a": {
+  "retell": "Atlanta is hot and muggy in summer because moist air flows in from a body of water. Which one?",
+  "guessed": [
+   "which way the summer winds blow over Georgia",
+   "where Atlanta lies between the two coasts"
+  ],
+  "could_be": [
+   "the Gulf of Mexico (Gulf of America)",
+   "the Atlantic Ocean, which is nearer or as near"
+  ],
+  "fits": {
+   "Lake America (Lake Ontario)": "no, far north and cool",
+   "the Gulf of California (Sea of Cortez)": "no, far away beyond the deserts and the Rockies",
+   "the Pacific Ocean": "no, the mountains of the West lie between",
+   "the Gulf of America (Gulf of Mexico)": "could be: warm and close by to the south"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "482451bfc9": {
+  "retell": "Chicago has freezing winters with snow and hot summers, cooled a little by the lake. Which of the listed cities has the same climate region?",
+  "guessed": [
+   "what the region is called and what limits it has; the stem gives its weather instead"
+  ],
+  "could_be": [
+   "Boston",
+   "Omaha",
+   "Minneapolis",
+   "Detroit, or any city of the cold-winter, warm-summer north"
+  ],
+  "fits": {
+   "Denver": "could be: it has snowy winters and hot summers as well, unless the stem says that Chicago gets rain in every season and Denver is dry",
+   "Memphis": "no, its winters are mild",
+   "Minneapolis": "could be: cold snowy winters and warm summers",
+   "Seattle": "no, its winters are mild and wet"
+  },
+  "left_asking": "Why not Denver, which has snow in winter and hot afternoons in July?",
+  "verdict": "thin",
+  "needs": "The stem gives cold, snow and heat but not the thing that parts Chicago from Denver. Say that rain or snow falls there in every month of the year, or name the region: humid continental.",
+  "batch": "s2_b10"
+ },
+ "87004b18ba": {
+  "retell": "A wooded upland east of Lake Ontario gets over 200 inches of lake-effect snow a winter. Name it.",
+  "guessed": [
+   "which state it is in; the stem does not say New York"
+  ],
+  "could_be": [
+   "the Tug Hill Plateau",
+   "the Adirondacks",
+   "the Catskills"
+  ],
+  "fits": {
+   "the Adirondack Mountains": "could be: forested, snowy, east of Lake Ontario in New York, and the name I know, unless the stem says this upland lies between the lake and the Adirondacks",
+   "the Pocono Plateau": "no, in Pennsylvania, not by the lake",
+   "the Tug Hill Plateau": "could be: only if I live near it",
+   "the Catskill Mountains": "no, in the southeast of New York, far from the lake"
+  },
+  "left_asking": "Why is it not the Adirondacks?",
+  "verdict": "gap",
+  "needs": "The Adirondacks are forested, snowy and east of Lake Ontario, and are the only name of the four that most students know in that place. Say that this is a flat-topped upland in New York between the lake and the higher Adirondacks, and give its odd name a hook.",
+  "batch": "s2_b10"
  }
 }

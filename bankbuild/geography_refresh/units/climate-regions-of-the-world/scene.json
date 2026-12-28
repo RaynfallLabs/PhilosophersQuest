@@ -60,5 +60,71 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b03"
+ },
+ "47767bd87d": {
+  "retell": "Harbin in north-east China has bitter winters and warm, rainy summers though it is as far north as mild Venice; what climate region is it in?",
+  "guessed": [
+   "why it is so much colder than Venice: far inland winds are not said, but the climate facts are"
+  ],
+  "could_be": [
+   "humid continental",
+   "continental",
+   "subarctic, if I did not weigh the warm summers"
+  ],
+  "fits": {
+   "tundra": "no, tundra has no warm summer",
+   "subarctic": "no, its summers are short and cool, though I must weigh the word 'warm' to see it",
+   "humid continental": "could be: bitter winter and warm, wet summer",
+   "marine west coast": "no, that has mild winters"
+  },
+  "left_asking": "Why is it so much colder than Venice? A fair next question, but the climate facts given settle this one",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "08ad140b09": {
+  "retell": "Shanghai is hot and muggy in summer, cool in winter and rainy all year; which American city has the same climate?",
+  "guessed": [
+   "that the east coasts of continents at the same distance from the equator share a climate"
+  ],
+  "could_be": [
+   "Atlanta",
+   "Charleston",
+   "New Orleans",
+   "Houston",
+   "Washington, D.C."
+  ],
+  "fits": {
+   "Minneapolis": "no, far too cold in winter",
+   "New Orleans": "could be: hot, muggy, rain all year, mild winter, great storms",
+   "Milwaukee": "no, too cold in winter",
+   "Los Angeles": "no, dry summers"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "c453da8830": {
+  "retell": "Houston and another great city are equally far from the equator and equally hot in July, but the other gets almost no rain; which?",
+  "guessed": [
+   "nothing about where the other city is"
+  ],
+  "could_be": [
+   "Cairo",
+   "Riyadh, a bit farther south and hotter",
+   "Phoenix, but it is farther north and wetter",
+   "Kuwait City"
+  ],
+  "fits": {
+   "Wuhan": "no, wet like Houston",
+   "New Delhi": "no, it has the monsoon rain",
+   "Cairo": "could be: a great desert city at that distance from the equator",
+   "Shiraz": "no, dry, but it has winter rain, though I must weigh 25 mm to see it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
  }
 }

@@ -92,5 +92,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "a2bfc89c7d": {
+  "retell": "The Schengen Area, named after a village in Luxembourg, dropped passport checks between its members, some of which are not in the EU. Which of the listed countries is one of those?",
+  "guessed": [
+   "which countries are outside the EU"
+  ],
+  "could_be": [
+   "Switzerland",
+   "Norway",
+   "Iceland",
+   "Liechtenstein"
+  ],
+  "fits": {
+   "the United Kingdom": "no, outside the EU, but it checks passports",
+   "Switzerland": "could be: not in the EU, with open borders all round",
+   "Albania": "no, not in the EU nor in Schengen",
+   "Serbia": "no, not in the EU nor in Schengen"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "047e7765b0": {
+  "retell": "There are five Nordic countries, of which Denmark, Norway and Sweden are Scandinavia; name the other two.",
+  "guessed": [],
+  "could_be": [
+   "Finland and Iceland"
+  ],
+  "fits": {
+   "Finland and Iceland": "yes: both fly the off-center cross",
+   "Ireland and Scotland": "no, because their flags are not of that design",
+   "Germany and Poland": "no, because their flags are plain bands",
+   "Estonia and Latvia": "no, because their flags are plain bands"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
  }
 }

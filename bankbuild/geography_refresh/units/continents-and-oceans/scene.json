@@ -66,5 +66,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b06"
+ },
+ "3c4893bbca": {
+  "retell": "South of Mexico the continent narrows to a neck between two seas, and where it ends another continent starts; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "South America"
+  ],
+  "fits": {
+   "Africa": "no, across the ocean",
+   "South America": "could be: it joins on at Panama",
+   "Antarctica": "no, joined to nothing",
+   "Australia": "no, across the Pacific"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "36a31259ab": {
+  "retell": "A frozen land has no native people; only scientists and helpers stay there. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Antarctica"
+  ],
+  "fits": {
+   "Greenland": "no, Inuit live there",
+   "Antarctica": "could be: no native people",
+   "Alaska": "no, native peoples live there",
+   "Siberia": "no, native peoples live there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "c8f849b97a": {
+  "retell": "The warmest ocean lies south of Asia between Africa and Australia; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Indian Ocean"
+  ],
+  "fits": {
+   "the Atlantic Ocean": "no, because it lies west of Africa",
+   "the Indian Ocean": "yes: south of Asia, between Africa and Australia",
+   "the Pacific Ocean": "no, because it lies east of Asia and Australia",
+   "the Southern Ocean": "no, because it is cold"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

@@ -86,5 +86,49 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b05"
+ },
+ "f3962dd0e5": {
+  "retell": "Near Longyearbyen, a far northern coal town, a tunnel in a frozen mountain keeps spare crop seeds from the world's gene banks. Where is the vault?",
+  "guessed": [
+   "which country or islands Longyearbyen is in; that is the thing asked"
+  ],
+  "could_be": [
+   "in Svalbard, Norway's Arctic islands",
+   "in northern Greenland",
+   "in Arctic Russia or Canada"
+  ],
+  "fits": {
+   "Greenland": "could be: frozen ground and far northern towns, unless the stem says the town is Norwegian",
+   "Baffin Island": "could be: frozen ground too, unless the same is said",
+   "Svalbard": "could be: if I have heard of the Svalbard seed vault",
+   "Iceland": "no, its ground is not frozen all year"
+  },
+  "left_asking": "Whose land is it?",
+  "verdict": "thin",
+  "needs": "Longyearbyen is never placed, and Greenland and Baffin Island have frozen ground and far northern towns too. Say that the town is Norwegian, or that it stands on islands about halfway between Norway and the North Pole.",
+  "batch": "s2_b10"
+ },
+ "c384b94b43": {
+  "retell": "Huts of a 1912 expedition stand at a spot with the fiercest steady winds on Earth; name the spot.",
+  "guessed": [
+   "that it is in Antarctica: the stem never names the continent",
+   "whose expedition it was"
+  ],
+  "could_be": [
+   "Cape Denison (Commonwealth Bay), Antarctica",
+   "Macquarie Island",
+   "Cape Evans or Cape Royds",
+   "Cape Horn"
+  ],
+  "fits": {
+   "Commonwealth Bay, in Antarctica": "yes: expeditions built huts in Antarctica about 1912",
+   "Mount Washington, in New Hampshire": "no, because no Australasian expedition would build huts there, though it is known for wind",
+   "Wellington, in New Zealand": "no, because a city needs no expedition huts",
+   "Cape Horn, at the tip of South America": "hardly, because explorers of 1912 were bound for the pole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
  }
 }

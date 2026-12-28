@@ -54,5 +54,83 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "bf9c4bfcd6": {
+  "retell": "Latitude runs from 0 at the equator to 90 at the poles. Ushuaia is the port for Antarctica; Quebec City has an ice palace in winter. Which one has the higher latitude and why?",
+  "guessed": [
+   "how far each city is from its nearer pole or from the equator; I would have to know the globe"
+  ],
+  "could_be": [
+   "Ushuaia's, because it lies farther from the equator",
+   "Quebec City's, because it is in the snowy north"
+  ],
+  "fits": {
+   "Neither: both lie equally far from the equator": "could be: the stem gives no distance for either",
+   "Ushuaia's, as it lies farther from the equator": "could be: it is the port for Antarctica",
+   "Quebec City's, as Canada lies so far north": "no, being north is no reason; this is the mistake being tested",
+   "Quebec City's, as it lies farther from the equator": "could be: a palace of ice sounds far from the equator, unless the stem says how far each one is"
+  },
+  "left_asking": "How far is each one from the equator?",
+  "verdict": "gap",
+  "needs": "The stem never says how far either city is from the equator, and an ice palace makes Quebec City sound the farther. Say that Ushuaia stands at the southern tip of South America and that Quebec City lies about as far north as the middle of France.",
+  "batch": "s2_b09"
+ },
+ "8a0b8473cd": {
+  "retell": "One city is in southern France, one in New Zealand, on opposite sides of the equator. Which latitude bands are they in?",
+  "guessed": [
+   "what the bands are and where each one starts and ends"
+  ],
+  "could_be": [
+   "both in the middle latitudes (temperate zones), one north and one south",
+   "one in the tropics and one in the polar zone, if I did not know the globe"
+  ],
+  "fits": {
+   "Both in the high latitudes": "no, neither is near a pole",
+   "Carcassonne in the high, Queenstown in the middle": "no, southern France is warm and halfway up",
+   "Carcassonne in the middle, Queenstown in the high": "no, New Zealand is not near the pole",
+   "Both in the middle latitudes": "could be: both about halfway between the equator and a pole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "b113ad3d38": {
+  "retell": "Santiago is on the Pacific side of South America; I must say whether it or New York City is farther east, and what line on a map would show that.",
+  "guessed": [
+   "what 'which line' means: a line of longitude, or a particular one"
+  ],
+  "could_be": [
+   "Santiago, shown by a line of longitude (meridian)",
+   "New York City, shown by a line of longitude"
+  ],
+  "fits": {
+   "Santiago, by its line of latitude": "no, because latitude shows north and south",
+   "New York City, by its line of longitude": "no, because South America lies east of where people picture it; that is the idea tested",
+   "New York City, by its line of latitude": "no, because latitude shows north and south",
+   "Santiago, by its line of longitude": "yes: even its Pacific side is east of New York"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
+ },
+ "551f999d3e": {
+  "retell": "Edinburgh lies on one line of latitude and the North Cape of Norway on another; I am asked where the two meet.",
+  "guessed": [],
+  "could_be": [
+   "nowhere: they are parallel",
+   "at a pole, for a reader who mixes them up with longitude"
+  ],
+  "fits": {
+   "On the far side of the Earth": "no, because lines of latitude are parallel",
+   "Where they cross the prime meridian": "no, because each crosses it at its own place",
+   "Nowhere: they never meet": "yes: parallels keep their distance",
+   "At the North Pole": "no, because that is where lines of longitude meet"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

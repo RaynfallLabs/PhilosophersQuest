@@ -73,5 +73,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "2b31c71f4b": {
+  "retell": "The Mall runs from the Capitol in the east to the Lincoln Memorial in the west. A map is printed with north to the right. Which edge is the Lincoln Memorial toward?",
+  "guessed": [],
+  "could_be": [
+   "the top"
+  ],
+  "fits": {
+   "the left edge": "no, that is south",
+   "the right edge": "no, that is north",
+   "the bottom edge": "no, that is east, where the Capitol is",
+   "the top edge": "could be: with north to the right, west is up"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
  }
 }

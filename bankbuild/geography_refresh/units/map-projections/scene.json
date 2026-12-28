@@ -153,5 +153,26 @@
   "verdict": "thin",
   "needs": "Say that no flat map of the round Earth can keep both sizes and shapes true, that some maps keep one and badly spoil the other, and that the magazine wanted a map with no great error anywhere. The answer should say 'both bent, but only a little'.",
   "batch": "s2_b06"
+ },
+ "e987360966": {
+  "retell": "The United Nations flag shows a round world map spread around one point, with olive branches; which point is in the middle?",
+  "guessed": [
+   "what azimuthal means: the stem says it, a map spread round a chosen point"
+  ],
+  "could_be": [
+   "the North Pole",
+   "New York, where the United Nations sits",
+   "the point on the equator at the prime meridian"
+  ],
+  "fits": {
+   "The North Pole": "could be: the lands of the flag ring the pole",
+   "New York City": "no, that is where the United Nations sits, but it would favor one country",
+   "The South Pole": "no, Antarctica does not fill the middle of the flag",
+   "Greenwich, London": "no, the prime meridian is a line and Greenwich is not in the flag's middle"
+  },
+  "left_asking": "Why that point? No one country sits there, which I can work out",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
  }
 }

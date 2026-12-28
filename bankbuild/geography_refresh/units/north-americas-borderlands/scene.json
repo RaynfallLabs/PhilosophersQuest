@@ -37,5 +37,67 @@
   "verdict": "gap",
   "needs": "The stem leaves out the one fact that makes the answer follow, so north and east are both fair guesses. Say that the river runs south-west out of Lake St. Clair and bends almost due west past downtown, with Detroit on its right bank.",
   "batch": "s2_b02"
+ },
+ "a07a86b8c6": {
+  "retell": "Ships cannot pass Niagara Falls, so they climb through eight locks of a canal between two Great Lakes; which canal?",
+  "guessed": [
+   "that the canal is in Canada",
+   "Lake America is a name I have hardly met, but Lake Ontario is given beside it"
+  ],
+  "could_be": [
+   "the Welland Canal",
+   "the Erie Canal, for one who knows only that name"
+  ],
+  "fits": {
+   "the Rideau Canal": "no, at Ottawa",
+   "the Oswego Canal": "no, a branch in New York State",
+   "the Erie Canal": "no, from the Hudson to Buffalo, and no ocean ship uses it",
+   "the Welland Canal": "could be: the seaway's way round the falls"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "467e1c3796": {
+  "retell": "Two small French islands lie 20 km off one large Canadian island and are all that is left of New France; which Canadian island?",
+  "guessed": [
+   "which ocean: the Atlantic is not said, though France and New France point to it"
+  ],
+  "could_be": [
+   "Newfoundland",
+   "Cape Breton or Prince Edward Island, for one who does not know the distance"
+  ],
+  "fits": {
+   "Prince Edward Island": "no, inside the Gulf of St. Lawrence, farther off",
+   "Anticosti Island": "no, in the river's mouth and nearly empty",
+   "Cape Breton Island": "no, some way to the south-west; only a map would tell me",
+   "Newfoundland": "could be: the large island out in the Atlantic, with the French islands off its south coast"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "52752e16d1": {
+  "retell": "The older Mexican town across the river gave El Paso its name and now has another name and is Chihuahua's largest city; what is it called?",
+  "guessed": [
+   "who it was renamed for: not said"
+  ],
+  "could_be": [
+   "Ciudad Juárez",
+   "Chihuahua City",
+   "Tijuana or Nuevo Laredo, other border towns"
+  ],
+  "fits": {
+   "Piedras Negras": "no, across from Eagle Pass and in another state",
+   "Ciudad Juárez": "could be: the city across from El Paso",
+   "Reynosa": "no, far down the river",
+   "Matamoros": "no, across from Brownsville"
+  },
+  "left_asking": "none; that it was renamed for President Benito Juárez would be good to hear",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
  }
 }

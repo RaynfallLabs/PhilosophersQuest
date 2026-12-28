@@ -37,5 +37,119 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b03"
+ },
+ "444a684dcd": {
+  "retell": "A volcano that glowed for sailors stands in Central America's smallest country, the only one without a Caribbean coast; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "El Salvador"
+  ],
+  "fits": {
+   "Costa Rica": "no, it has a Caribbean coast",
+   "Honduras": "no, a long Caribbean coast",
+   "El Salvador": "could be: smallest, on the Pacific only",
+   "Panama": "no, coasts on both sides"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "0f1d607632": {
+  "retell": "Mexico City is built on the bed of a lake drained after the Spanish conquest; which lake?",
+  "guessed": [
+   "that the Aztec capital stood on an island in it"
+  ],
+  "could_be": [
+   "Lake Texcoco",
+   "Lake Xochimilco or Chalco, which joined it",
+   "Lake Chapala, for one who knows only that name"
+  ],
+  "fits": {
+   "Lake Pátzcuaro": "no, a lake that is still there, farther west",
+   "Lake Texcoco": "could be: the Aztec capital's lake",
+   "Lake Chapala": "no, still there, near Guadalajara",
+   "Lake Cuitzeo": "no, farther west, though few would know"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "7fd8d4fa88": {
+  "retell": "The Great Blue Hole lies in a reef off the one Central American country whose official language is English. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Belize"
+  ],
+  "fits": {
+   "Nicaragua": "no, Spanish",
+   "Belize": "could be: English is official",
+   "Honduras": "no, Spanish",
+   "Panama": "no, Spanish"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "5ac0ed4d42": {
+  "retell": "Gray whales swim south from the Bering Sea to have calves in the lagoons of a peninsula's Pacific shore, with Land's End at its tip. Name the peninsula.",
+  "guessed": [
+   "which country it is in; the stem does not say Mexico"
+  ],
+  "could_be": [
+   "Baja California"
+  ],
+  "fits": {
+   "the Baja California Peninsula": "could be: the gray whales' lagoons and Land's End at Cabo",
+   "the Nicoya Peninsula": "no, in Costa Rica, farther than gray whales go",
+   "the Azuero Peninsula": "no, in Panama, farther still",
+   "the Olympic Peninsula": "no, in Washington State, cold and with no Land's End arch"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "1810ff9c33": {
+  "retell": "The Raramuri, great runners, live in the canyons of Chihuahua in north-western Mexico, where a train winds through 86 tunnels; name the mountains the canyons cut.",
+  "guessed": [],
+  "could_be": [
+   "the Sierra Madre Occidental",
+   "the Sierra Madre, if only one were known"
+  ],
+  "fits": {
+   "the Sierra Madre de Chiapas": "no, because Chiapas is in the far south",
+   "the Sierra Madre del Sur": "no, because it is in the south",
+   "the Sierra Madre Oriental": "no, because Oriental is the eastern range",
+   "the Sierra Madre Occidental": "yes: the western range, in the north-west"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
+ },
+ "2f73f2845a": {
+  "retell": "A flat limestone peninsula with thousands of water-filled sinkholes and hardly any surface rivers, whose towns long drew water from the pools; name it.",
+  "guessed": [
+   "the country or continent: the stem gives neither"
+  ],
+  "could_be": [
+   "the Yucatan Peninsula",
+   "Florida, which also has flat limestone and thousands of sinkholes"
+  ],
+  "fits": {
+   "the Delmarva Peninsula": "no, because it is sand, not limestone",
+   "the Yucatán Peninsula": "yes: limestone, cenotes, no rivers",
+   "the Baja California Peninsula": "no, because it is mountainous desert",
+   "the Florida Peninsula": "could be: flat limestone, thousands of sinkholes, clear springs; only 'almost no rivers' tells against it, for one who knows Florida's rivers"
+  },
+  "left_asking": "Why not Florida, which is flat limestone and famous for its sinkholes?",
+  "verdict": "thin",
+  "needs": "Say whose towns they were (the Maya) or that the peninsula parts the Gulf from the Caribbean; the only clue against Florida is that it has rivers, which a 6th grader may not know.",
+  "batch": "s2_b11"
  }
 }

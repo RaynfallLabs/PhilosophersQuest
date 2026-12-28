@@ -80,5 +80,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "0e07a5da86": {
+  "retell": "A long, S-shaped, thin country of South-East Asia has a coast railway that takes 30 hours; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Vietnam",
+   "Thailand or Myanmar, if I forget the S"
+  ],
+  "fits": {
+   "Thailand": "no, not an S and its railways spread from Bangkok",
+   "Vietnam": "could be: the long S by the sea",
+   "Malaysia": "no, in two parts",
+   "Cambodia": "no, round and with little coast"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "37e7f0cc95": {
+  "retell": "On a map of Central Asia a small district of 80,000 mostly Tajik people is surrounded by one country but belongs to another; to which?",
+  "guessed": [
+   "the names of the district and of the country round it are not given",
+   "whether 'a different country' means different from the ring or also different from Tajikistan"
+  ],
+  "could_be": [
+   "Tajikistan, since the people are Tajiks",
+   "Uzbekistan",
+   "Kyrgyzstan"
+  ],
+  "fits": {
+   "Uzbekistan": "could be, by the stem alone, but nothing points to it",
+   "Kyrgyzstan": "could be, by the stem alone, or it could be the country that rings it; the stem should name the ring",
+   "Tajikistan": "could be, and the likeliest by the stem: a district of Tajiks cut off from the Tajiks' own country; the stem would have to rule it out",
+   "Kazakhstan": "no, it is far to the north with no high valley of Tajiks"
+  },
+  "left_asking": "If its people are Tajiks, why does it belong to Uzbekistan and not to Tajikistan?",
+  "verdict": "gap",
+  "needs": "The stem names neither the district nor the country round it, and its last clue points at Tajikistan, which has a district of just this sort in the same mountains. Name them: 'Sokh is ringed by Kyrgyzstan, and its people are Tajiks, yet it belongs to neither Kyrgyzstan nor Tajikistan', or give Uzbekistan and ask how the borders came to be drawn so.",
+  "batch": "s2_b08"
+ },
+ "12416c7118": {
+  "retell": "A Pacific country that is one small coral island got rich on phosphate and was left with jagged rock over four-fifths of its land; name it.",
+  "guessed": [],
+  "could_be": [
+   "Nauru"
+  ],
+  "fits": {
+   "Samoa": "no, because it is volcanic islands",
+   "Tuvalu": "no, because it is a string of low atolls",
+   "Nauru": "yes: one island, stripped for phosphate",
+   "Tonga": "no, because it is many islands"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

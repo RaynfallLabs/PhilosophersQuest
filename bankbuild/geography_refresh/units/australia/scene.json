@@ -95,5 +95,61 @@
   "verdict": "gap",
   "needs": "The Kimberley and Cape York are also in the tropical north with much Aboriginal land, so for a grade 6 reader only the name decides. Say that it is in the north-east of the Northern Territory, or name Arnhem Land and ask which part of Australia it is in.",
   "batch": "s2_b06"
+ },
+ "93a0ed4042": {
+  "retell": "Ships for Antarctica sail from Hobart on an island south of mainland Australia; which island?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Tasmania"
+  ],
+  "fits": {
+   "Tasmania": "could be: Hobart is its capital",
+   "King Island": "no, tiny",
+   "Kangaroo Island": "no, close to South Australia",
+   "the South Island": "no, that is New Zealand"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "a129b3ba61": {
+  "retell": "A chain of mountains runs 3,500 km down eastern Australia and has the mainland's top peak in its south; what is it called?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the Great Dividing Range",
+   "the Australian Alps, which are only its southern part"
+  ],
+  "fits": {
+   "the Great Dividing Range": "could be: all down the east",
+   "the MacDonnell Ranges": "no, in the middle by Alice Springs",
+   "the Hamersley Range": "no, in the west",
+   "the Flinders Ranges": "no, in South Australia"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "ef5d0181cc": {
+  "retell": "Australia's lowest point is the bed of a huge salt lake that fills only in rare wet years, when pelicans come. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Lake Eyre (Kati Thanda)"
+  ],
+  "fits": {
+   "Lake Eyre": "could be: the lowest point of Australia",
+   "Lake Torrens": "no, near by but not the lowest point",
+   "Lake Gairdner": "no, near by but not the lowest",
+   "Lake Callabonna": "no, much smaller"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
  }
 }

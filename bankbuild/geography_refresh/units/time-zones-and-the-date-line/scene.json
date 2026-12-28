@@ -61,5 +61,70 @@
   "verdict": "gap",
   "needs": "Give the distance that settles the number: 'Its capital, Urumqi, lies nearly 30 degrees of longitude west of Beijing, and the Earth turns 15 degrees an hour.' 'Far later' fits two, three or four hours.",
   "batch": "s2_b04"
+ },
+ "efedaf74bc": {
+  "retell": "A group of South Pacific islands skipped a day in December 2011 to be on the same date as Australia and New Zealand. Name them.",
+  "guessed": [
+   "that this meant moving to the other side of the date line"
+  ],
+  "could_be": [
+   "Samoa",
+   "Tokelau, which did it too"
+  ],
+  "fits": {
+   "Tonga": "no, it always kept the Asian date",
+   "American Samoa": "no, it belongs to the United States and kept the American date",
+   "Fiji": "no, it was on the Asian date already",
+   "Samoa": "could be: it changed sides at the end of 2011"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "53c79b4261": {
+  "retell": "Nepal sets its time by a mountain north-east of Kathmandu while India has one time for all; I must say how far apart their clocks are.",
+  "guessed": [
+   "the line India sets its clocks by, and that it lies west of Nepal's",
+   "that the difference is an odd fraction of an hour"
+  ],
+  "could_be": [
+   "15 minutes ahead",
+   "30 minutes ahead",
+   "an hour ahead",
+   "the same",
+   "behind"
+  ],
+  "fits": {
+   "A quarter hour behind": "no, if I see that Nepal's line lies east of the line India uses; the stem does not say so",
+   "Half an hour ahead": "could be, unless the stem says how far apart the two lines are",
+   "A quarter hour ahead": "could be, and only knowing the odd number picks it",
+   "Half an hour behind": "no, if I see that Nepal's line lies to the east"
+  },
+  "left_asking": "Why a quarter of an hour, when most countries differ by whole hours?",
+  "verdict": "gap",
+  "needs": "Say that India's clocks follow a line a little less than 4 degrees of longitude to the west of Nepal's, and that the Earth turns one degree in four minutes; then a 9th grader can work the quarter hour out. As told, a quarter and a half hour are both guesses.",
+  "batch": "s2_b11"
+ },
+ "fea836e81b": {
+  "retell": "A country governs Pacific islands so far apart that when it is 10 pm in its capital some are in tomorrow morning and others in this morning, and it has the most time zones; name it.",
+  "guessed": [
+   "the working-out: 10 to 12 hours behind on some islands and 10 or so ahead on others puts the capital near Europe"
+  ],
+  "could_be": [
+   "France",
+   "the United Kingdom",
+   "the United States or Russia, for a reader who does not work the hours out"
+  ],
+  "fits": {
+   "Russia": "no, because it has nothing far enough west to be still at morning when Moscow is at 10 at night",
+   "France": "yes: New Caledonia is 10 hours ahead and Tahiti 11 behind",
+   "Britain": "no, because its one Pacific holding is Pitcairn, on one side only",
+   "the United States": "no, because at 10 in the evening in Washington it is afternoon in Hawaii and Samoa"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
  }
 }

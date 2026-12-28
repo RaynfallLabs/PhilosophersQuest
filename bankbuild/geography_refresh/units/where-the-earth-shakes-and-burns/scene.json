@@ -119,5 +119,47 @@
   "verdict": "gap",
   "needs": "'A narrow fjord on Alaska's coast' has already said where, and only a local name is left to know, with nothing to lead to it. Ask why it ran so high (the rock fell straight into a narrow, closed arm of the sea), or give the name a hook.",
   "batch": "s2_b04"
+ },
+ "f9ee79a373": {
+  "retell": "A tsunami struck Japan in January 1700 with no quake felt there; scientists traced it to a great quake far across the ocean and used Japan's records to date it. Where was the quake?",
+  "guessed": [
+   "that the ocean is the Pacific",
+   "what evidence on the far shore showed the scientists where it was"
+  ],
+  "could_be": [
+   "off the Pacific Northwest of North America (Cascadia)",
+   "off Chile",
+   "off Alaska",
+   "off Peru"
+  ],
+  "fits": {
+   "Off the coast of central and southern Chile": "could be: Chile's great quakes send waves to Japan, unless the stem says nobody in Chile felt one",
+   "Off the coast of the Alaska Peninsula": "could be: great quakes strike there too, unless some evidence points elsewhere",
+   "Off the coast of Oregon and Washington": "could be: if I have heard of the Cascadia quake",
+   "Off the coast of central Peru": "could be: far across the ocean and full of quakes, unless the stem speaks of Spanish records"
+  },
+  "left_asking": "How did they know which shore of the ocean it came from?",
+  "verdict": "gap",
+  "needs": "Chile, Peru and Alaska all fit 'far across the ocean', and Chile's quakes are known to send waves to Japan. Give the evidence: on the far shore, drowned forests of dead cedars showed that the coast had dropped into the sea about 1700, in a land where nobody yet kept written records.",
+  "batch": "s2_b09"
+ },
+ "381da5cda7": {
+  "retell": "Klyuchevskaya Sopka is a very active volcano on Kamchatka in Russia; I am asked the name of the great belt of volcanoes that it is on.",
+  "guessed": [
+   "that Kamchatka is on the Pacific; the stem does not say"
+  ],
+  "could_be": [
+   "the Ring of Fire"
+  ],
+  "fits": {
+   "the Alpide belt": "no, because it runs from the Mediterranean to Indonesia",
+   "the Ring of Fire": "yes: Kamchatka is on the Pacific rim",
+   "the Siberian Traps": "no, because they are ancient lava fields",
+   "the Mid-Atlantic Ridge": "no, because it is in the Atlantic"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

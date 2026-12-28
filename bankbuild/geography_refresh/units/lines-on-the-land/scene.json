@@ -101,5 +101,70 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b06"
+ },
+ "30da1286a3": {
+  "retell": "A surveyor marked the Four Corners in 1875, but his mark is up to 1,800 feet off the spot the laws described. The question asks which place counts as the corner in law.",
+  "guessed": [
+   "what rule settles it when the mark and the written law disagree",
+   "whether the states or a court accepted the mark"
+  ],
+  "could_be": [
+   "at Robbins's mark",
+   "at the spot the laws described, 1,800 feet away",
+   "nowhere until the states agree"
+  ],
+  "fits": {
+   "Where Robbins set his mark": "could be, if the states or a court accepted his mark, which the stem would have to say",
+   "Where a new survey puts it": "could be, if the law lets a better survey correct an old one",
+   "Where the laws described it": "could be: the laws made the states, so their spot sounds like the legal one, unless a rule says the mark wins",
+   "Where satellites place it": "no, satellites only measure; they do not make law"
+  },
+  "left_asking": "Why does a mark that was set in the wrong place beat what the law says?",
+  "verdict": "gap",
+  "needs": "The stem leaves out the rule that decides it: once the states accept a surveyor's mark on the ground, the mark is the border even if a better survey finds it off, and the four states have accepted Robbins's. Without that, 'Where the laws described it' is the natural answer.",
+  "batch": "s2_b09"
+ },
+ "37a7b09163": {
+  "retell": "Mason and Dixon marked a border with stones bearing two families' arms between two colonies in the 1760s. Which colonies?",
+  "guessed": [
+   "who the two families were"
+  ],
+  "could_be": [
+   "Pennsylvania and Maryland",
+   "Virginia and Maryland, if I only knew it as the line between North and South"
+  ],
+  "fits": {
+   "Pennsylvania and Maryland": "could be: the Penns and the Calverts, each family owning a colony",
+   "Maryland and Virginia": "no, the Potomac divides them, and Virginia had no owning family",
+   "New York and Pennsylvania": "no, not Mason and Dixon's line",
+   "Virginia and North Carolina": "no, an older line"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "d7c15e78f2": {
+  "retell": "Kentucky's border with Ohio, Indiana and Illinois follows the Ohio River and was fixed in 1792; I am asked just where in the river the line lies.",
+  "guessed": [
+   "who owned the river before, and why the line would lie anywhere but the middle",
+   "the rule that was set in 1792"
+  ],
+  "could_be": [
+   "the middle of the river",
+   "the deepest channel",
+   "the northern bank (low-water mark)",
+   "the southern bank"
+  ],
+  "fits": {
+   "Along the river's north bank": "could be, unless the stem leaves it unsaid who owned the river first, as it does",
+   "Along the river's deepest channel": "could be: many river borders run so",
+   "Along the river's south bank": "could be, by the stem alone",
+   "Down the middle of the river": "could be: the first thing anybody would think"
+  },
+  "left_asking": "Why the north bank and not the middle?",
+  "verdict": "gap",
+  "needs": "Say that Kentucky was part of Virginia, which gave the land north of the river to the nation in 1784 but kept the river itself; without that, the middle, the deepest channel and either bank are all open.",
+  "batch": "s2_b11"
  }
 }

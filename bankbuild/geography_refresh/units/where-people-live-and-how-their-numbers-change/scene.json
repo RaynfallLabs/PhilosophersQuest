@@ -39,5 +39,64 @@
   "verdict": "thin",
   "needs": "'Nappies' is the British word, and an American student may not know it: say 'diapers', and that they are worn by very old people who need them.",
   "batch": "s2_b05"
+ },
+ "74478003d2": {
+  "retell": "An independent country of grass, mountains and desert has the fewest people for its land. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Mongolia"
+  ],
+  "fits": {
+   "Kazakhstan": "no, more people for its land, though it has the same kinds of land",
+   "Australia": "no, a little more crowded and not known for this",
+   "Namibia": "no, close, but a little more crowded",
+   "Mongolia": "could be: the emptiest country"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "a753f696ab": {
+  "retell": "A population pyramid shows ages; one country has the youngest people of all, half under about 15, and a desert town called Agadez. Name the country.",
+  "guessed": [
+   "which part of Africa Agadez is in; the stem does not say Africa or the Sahara"
+  ],
+  "could_be": [
+   "Niger",
+   "Mali or Chad, if I did not know Agadez"
+  ],
+  "fits": {
+   "Nigeria": "no, not a desert in the north, and not the very youngest",
+   "Chad": "no, very young too and with desert in the north, but Agadez is not there",
+   "Niger": "could be: the youngest country of all, and Agadez",
+   "Mali": "no, very young too, but its famous desert town is Timbuktu"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "22fe627a64": {
+  "retell": "India's people nearly doubled in number from 1951 to 1981; I am asked why.",
+  "guessed": [
+   "that the growth came from births and deaths and not from migration"
+  ],
+  "could_be": [
+   "death rates fell while birth rates stayed high",
+   "families had more children than before",
+   "people moved in from neighboring lands",
+   "better harvests"
+  ],
+  "fits": {
+   "Its birth rate rose fast while its death rate stayed high": "no, because it was deaths that changed after 1950; that is the idea tested",
+   "Its birth rate and its death rate both fell fast": "no, because then the number would not have grown so",
+   "Its birth rate and its death rate both stayed high": "no, because the two would nearly cancel",
+   "Its death rate fell fast while its birth rate stayed high": "yes: the second stage of population change, as taught in 9th grade"
+  },
+  "left_asking": "Why did the death rate fall? (vaccines, the war on malaria, food in bad years); a good next question, but the answer fits what is taught",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

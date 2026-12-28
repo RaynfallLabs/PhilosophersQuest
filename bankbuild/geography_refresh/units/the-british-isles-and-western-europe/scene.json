@@ -73,5 +73,78 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b06"
+ },
+ "108821146e": {
+  "retell": "A pyramid-shaped rock mountain of 4,478 m stands over a car-free Swiss town. Name the mountain.",
+  "guessed": [],
+  "could_be": [
+   "the Matterhorn"
+  ],
+  "fits": {
+   "Mont Blanc": "no, taller, and between France and Italy",
+   "the Matterhorn": "could be: the pyramid over Zermatt",
+   "the Jungfrau": "no, not a pyramid",
+   "the Eiger": "no, famous for one great north wall and lower"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "8df56bb4ed": {
+  "retell": "A country of 83 million between the North and Baltic Seas and the Alps has the most people of those wholly in Europe. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Germany"
+  ],
+  "fits": {
+   "Poland": "no, fewer people and no Alps",
+   "France": "no, fewer people and no Baltic shore",
+   "Germany": "could be: 83 million, from the two seas to the Alps",
+   "Italy": "no, not on those seas"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "ddb2bad2c0": {
+  "retell": "Walkers have crossed a cast-iron arch over the Liffey since 1816, once for a halfpenny toll; it is in Ireland's capital, which I must name.",
+  "guessed": [],
+  "could_be": [
+   "Dublin"
+  ],
+  "fits": {
+   "Cork": "no, because it is not the capital",
+   "Belfast": "no, because it is in Northern Ireland",
+   "Galway": "no, because it is not the capital",
+   "Dublin": "yes: the capital, on the Liffey"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
+ },
+ "aa8921ba63": {
+  "retell": "One part of the United Kingdom had about 400 castles and is nicknamed the castle capital of the world; name the part.",
+  "guessed": [
+   "who built them and why; nothing marks one part from another"
+  ],
+  "could_be": [
+   "Wales",
+   "Scotland",
+   "England",
+   "Northern Ireland"
+  ],
+  "fits": {
+   "Northern Ireland": "hardly, because it is small and not known for castles",
+   "Wales": "could be, and only knowing the nickname tells",
+   "Scotland": "could be: the part of Britain I would think of first for castles, and nothing rules it out",
+   "England": "could be, unless the stem says how small the land is"
+  },
+  "left_asking": "Why so many castles there, and why not Scotland, which I would have named first?",
+  "verdict": "gap",
+  "needs": "Say who built them and why: Norman lords along the border with England, then King Edward I, who ringed the land with great castles such as Caernarfon and Conwy after he conquered its princes in 1283. As told, nothing rules out Scotland or England.",
+  "batch": "s2_b12"
  }
 }

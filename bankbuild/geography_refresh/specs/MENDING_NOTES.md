@@ -21,7 +21,37 @@ Every answer is a fact about a place: where it is, what it is like, its landform
   scene, and one fact in the stem has to settle it against every other choice. Brandon's rule of the whole scene
   (2026-12-25) outranks the older rule where they pull apart.
 
+### What the blind readers found (about three in ten questions of this bank)
+1. **Only a local name decides, and nobody was ever taught it.** The commonest fault: four real names of the same kind, all strange to the
+   student (Waimea among four Kauai names; the Khunjerab among four passes; St. Anthony Falls beside the better-known Minnehaha). The scene
+   may be told perfectly and it is still a guess. Best way out: TELL the name, with its hook, and ask about the place: why there, what made it,
+   what it did for the people, how anyone found out. Second way: keep the name as the key only when the stem gives something in it to
+   catch hold of (what the word means, whom it honors, what it sounds like) and the other three cannot carry that clue.
+2. **The place is never placed.** The stem says "its country", "the river", "the coast", "the island", and two or three of the four fit. Name the
+   continent, and the country or the sea, and the big thing nearby that a kid knows (Prague lies in the Czech Republic; the Yangtze is China's
+   longest river). When naming the country would give the key away, name what borders it.
+3. **The clue points to a wrong choice.** Skating on frozen lakes points to Minneapolis and not to Beijing; cowboys point to the Great Plains; a story
+   told in Europe points to Europe. Tell the surprise and ask for its cause, or give the one fact that turns it.
+4. **The land, the water or the weather that makes the answer follow is missing.** (The isthmus of Panama bends like an S, so the ship goes southeast.
+   Winter nights in the desert freeze, so the domes held ice. The sun stands overhead twice a year near the equator, so there are two rainy seasons.
+   The shuttle's path never went nearer the poles than Alaska.) One plain sentence of it, in the stem.
+5. **The key is a bare number, a share, a direction or an hour** (how many countries, how many times deeper, how many meters off). Tell it and ask what
+   makes it so, with choices that differ in KIND. Keep the number only when the stem gives enough to work it out.
+6. **The map question does not say how the map is made or what it is for** (Mercator, Gall-Peters, portolan lines, the baseline that a survey starts from).
+   Say in a sentence what the mapmaker does and what he wants, and what goes wrong.
+
+**A clear question of the old kind is not to be touched,** and seven in ten are clear. A kid at T1 or T2 may well be asked "which state?" or "which river?"
+when the hook is something he has met.
+
+**Before.** "Which town at the head of steamboat travel on the Missouri..." with Fort Benton, Fort Peck and two more forts of the same river: only the name decides.
+**After (the way in).** Name Fort Benton, say that it stood in Montana, far up the river from St. Louis, and ask why the steamboats stopped
+just there (the falls of the Missouri lie a little way above).
+
+**The limits here** are those of `MEND.md`, but T1 may go to 640 characters and T2 to 720. Plain American words as well as spelling ("diapers", not "nappies").
+
 ## For the checker
 - Look each place up on a map page as well as an article: directions, distances, which side of a border, what lies between.
   "Largest", "highest", "only" and "first" need a source that says so today.
 - Take each wrong choice in turn: does everything the stem says also fit that place?
+- Distances, directions and "nearest" or "farthest" are the easiest slips: measure them on a map, from the place itself and not from its country.
+- A place's name today, its spelling and its country follow the US government's usage (`rulings_2026_12_16`, `lead_notes.md`, "Names that differ").

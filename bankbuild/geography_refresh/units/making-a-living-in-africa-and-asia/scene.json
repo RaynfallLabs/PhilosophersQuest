@@ -56,5 +56,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b04"
+ },
+ "2e6201cb26": {
+  "retell": "Kitwe and Ndola are copper towns in the north of a landlocked country of southern Africa that lives by copper; name it.",
+  "guessed": [
+   "which country lies across the border (the Congo)"
+  ],
+  "could_be": [
+   "Zambia",
+   "Zimbabwe or Botswana, for one who only knows they are landlocked and south"
+  ],
+  "fits": {
+   "Malawi": "no, landlocked but it sells tobacco, not copper",
+   "Zimbabwe": "no, gold and tobacco, and south of the Copperbelt",
+   "Zambia": "could be: the copper country next to the Congo",
+   "Botswana": "no, diamonds"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "7507dc67b6": {
+  "retell": "An Indian city high on a plateau has mild weather, parks, the space agency and most of the country's software work; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Bengaluru",
+   "Hyderabad, for one who knows only that it too is a software city on the plateau"
+  ],
+  "fits": {
+   "Ahmadabad (Ahmedabad)": "no, hot and on a low plain, a cloth city",
+   "Hyderabad": "no, a software city too, but hotter, and neither the Garden City nor the space agency's home",
+   "Lucknow": "no, on the hot Ganges plain",
+   "Bengaluru (Bangalore)": "could be: India's software capital with the mild weather"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "d93e8ec683": {
+  "retell": "An Indian state on a hot, low plain, with wild native tea plants in its forests, grows half the country's tea; name the state.",
+  "guessed": [],
+  "could_be": [
+   "Assam"
+  ],
+  "fits": {
+   "West Bengal": "no, because its fame is Darjeeling's cool hills, and it grows less",
+   "Tamil Nadu": "no, because its tea is in the Nilgiri hills",
+   "Assam": "yes: the hot plain with its own native tea plant",
+   "Kerala": "no, because its tea is in the hills of Munnar"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
  }
 }

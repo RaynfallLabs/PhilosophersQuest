@@ -74,5 +74,60 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b04"
+ },
+ "14e1bae19e": {
+  "retell": "North Africa's highest peak, in Morocco, stands snowy in a range between the coast and the Sahara; name the range.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the Atlas Mountains"
+  ],
+  "fits": {
+   "the Atlas Mountains": "could be: Morocco's range",
+   "the Hoggar Mountains": "no, in the middle of the Sahara",
+   "the Tibesti Mountains": "no, in Chad",
+   "the Pyrenees": "no, between France and Spain"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "7a1a9ca800": {
+  "retell": "Africa's highest mountain stands alone near the equator with snow on top; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Mount Kilimanjaro"
+  ],
+  "fits": {
+   "Mount Elgon": "no, lower",
+   "Mount Kilimanjaro": "could be: Africa's highest",
+   "Mount Meru": "no, lower, its neighbor",
+   "Mount Kenya": "no, second-highest and on the equator"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "99219c7dff": {
+  "retell": "The highest range on Earth has a Sanskrit name meaning 'abode of snow'; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Himalaya"
+  ],
+  "fits": {
+   "the Alps": "no, because they are lower",
+   "the Andes": "no, because they are lower, and not named from Sanskrit",
+   "the Himalayas": "yes: the highest, in the lands of Sanskrit",
+   "the Rockies": "no, because they are lower"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

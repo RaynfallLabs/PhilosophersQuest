@@ -54,5 +54,80 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b04"
+ },
+ "cacc3f1b0e": {
+  "retell": "Lay an Asian country of more than 17,000 islands over the 48 states at the same scale and it is wider than they are. Name the country.",
+  "guessed": [],
+  "could_be": [
+   "Indonesia"
+  ],
+  "fits": {
+   "the Philippines": "no, about 7,000 islands and it runs north to south",
+   "Japan": "no, it runs north to south and is shorter",
+   "Malaysia": "no, not so many islands",
+   "Indonesia": "could be: 17,000 islands along the equator"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "22e2a36e08": {
+  "retell": "Over Legazpi on Luzon stands a volcano of perfect cone shape that buried the town of Cagsawa in 1814; name it.",
+  "guessed": [
+   "that Luzon is in the Philippines"
+  ],
+  "could_be": [
+   "Mayon",
+   "Pinatubo or Taal, for a reader who does not know the perfect cone"
+  ],
+  "fits": {
+   "Mount Apo": "no, because it is on Mindanao; the stem says Luzon",
+   "Mount Pinatubo": "could be for a reader who knows only its great eruption, unless he knows that it has no neat cone",
+   "Mayon Volcano": "yes: the 'perfect cone' is its fame",
+   "Taal Volcano": "no, because it is a low island in a lake"
+  },
+  "left_asking": "What country is this in?",
+  "verdict": "thin",
+  "needs": "Say that Luzon is the largest island of the Philippines; the stem never places it, and a reader who knows only the great eruption of Pinatubo has no more than the word 'perfect cone' to go by.",
+  "batch": "s2_b12"
+ },
+ "a3a238da11": {
+  "retell": "The island of Bohol has over 1,200 rounded hills that turn brown in the dry season and are called the Chocolate Hills; name the country.",
+  "guessed": [
+   "where Bohol is: the stem gives no sea, no neighbor and no people"
+  ],
+  "could_be": [
+   "the Philippines",
+   "Indonesia",
+   "Malaysia"
+  ],
+  "fits": {
+   "Indonesia": "could be, unless the stem says where Bohol is; a land of many islands with a dry season",
+   "the Solomon Islands": "could be, unless the stem says where Bohol is",
+   "Malaysia": "could be, unless the stem says where Bohol is",
+   "the Philippines": "could be, and only the name Bohol tells"
+  },
+  "left_asking": "Where is Bohol?",
+  "verdict": "gap",
+  "needs": "Place the island by things a 7th grader can use: for example that it lies between Luzon and Mindanao, or in a country of more than 7,000 islands that Spain ruled for over 300 years. As told, only the local name Bohol decides, and all four choices are tropical island lands.",
+  "batch": "s2_b12"
+ },
+ "513beb6dc6": {
+  "retell": "A shallow Southeast Asian lake swells each monsoon when its outflow river turns and runs backward; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Tonle Sap"
+  ],
+  "fits": {
+   "Lake Toba": "no, because it is a deep crater lake",
+   "Inle Lake": "no, because it is small and has no reversing river",
+   "Tonle Sap Lake": "yes: the lake whose river runs backward",
+   "Lake Lanao": "no, because it is a deep lake in the Philippines"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

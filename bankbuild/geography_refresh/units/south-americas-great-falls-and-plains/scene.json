@@ -75,5 +75,59 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b03"
+ },
+ "6d49f27c4c": {
+  "retell": "Angel Falls drops off a flat-topped mountain, and its water ends up in a great South American river with a many-channeled delta on the Atlantic. Name the river.",
+  "guessed": [
+   "which country Angel Falls is in; the stem does not say Venezuela"
+  ],
+  "could_be": [
+   "the Orinoco",
+   "the Amazon, which also meets the Atlantic through many channels"
+  ],
+  "fits": {
+   "the Essequibo": "no, not one of the great rivers, though it is in the right part of the continent",
+   "the Amazon": "could be: a great river with many mouths on the Atlantic, unless the stem says the falls are in Venezuela",
+   "the Orinoco": "could be: Venezuela's great river, if I know where Angel Falls is",
+   "the Magdalena": "no, it meets the Caribbean in Colombia"
+  },
+  "left_asking": "none",
+  "verdict": "gap",
+  "needs": "The falls are never placed, and the Amazon is also a great river that meets the Atlantic through many channels. Say that Angel Falls is in Venezuela and that the river crosses that country.",
+  "batch": "s2_b09"
+ },
+ "6ca353ce92": {
+  "retell": "Sailors who rounded a stormy headland at the southern end of the Americas won odd privileges, and clippers from Australia went round it to Europe; name the headland.",
+  "guessed": [],
+  "could_be": [
+   "Cape Horn"
+  ],
+  "fits": {
+   "Cape Horn": "yes: the stormy cape of the clippers",
+   "Cape Espíritu Santo": "no, because it is on the strait's Atlantic side and not famous",
+   "Cape Froward": "no, because it is inside the Strait of Magellan",
+   "Cape Vírgenes": "no, because it is at the strait's Atlantic mouth"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
+ },
+ "e7fee5eb01": {
+  "retell": "The Paraguay River floods a vast plain of cattle ranches in South America, the largest tropical wetland; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Pantanal"
+  ],
+  "fits": {
+   "the Pantanal": "yes: the largest tropical wetland, on the Paraguay",
+   "the llanos": "no, because they are on the Orinoco",
+   "the Paraná Delta": "no, because it is a delta near Buenos Aires",
+   "the Iberá Wetlands": "no, because they are smaller and in Argentina"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

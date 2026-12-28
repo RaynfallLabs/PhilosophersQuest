@@ -120,5 +120,81 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b05"
+ },
+ "97eee6145a": {
+  "retell": "The summer monsoon hits a long north-south wall of hills in India and drops its rain on the windward side, leaving the Deccan drier. Name the hills.",
+  "guessed": [
+   "that the summer monsoon comes from the southwest, off the Arabian Sea"
+  ],
+  "could_be": [
+   "the Western Ghats"
+  ],
+  "fits": {
+   "the Western Ghats": "could be: the wall that meets the southwest monsoon",
+   "the Aravalli Range": "no, in the dry northwest",
+   "the Vindhya Range": "no, it runs from east to west",
+   "the Eastern Ghats": "could be, unless the stem says the winds come off the Arabian Sea: the Deccan lies behind these hills too"
+  },
+  "left_asking": "Which sea do the winds come from?",
+  "verdict": "thin",
+  "needs": "The stem names no country and does not say where the winds come from, and the Deccan lies behind the Eastern Ghats too. Say that these are India's hills and that the winds come in off the Arabian Sea.",
+  "batch": "s2_b09"
+ },
+ "43c4bf53c3": {
+  "retell": "India's monsoon is declared begun when the steady rain reaches one seaside state known for its backwaters and houseboats. Name it.",
+  "guessed": [
+   "that the rains reach the southwest tip first"
+  ],
+  "could_be": [
+   "Kerala"
+  ],
+  "fits": {
+   "Tamil Nadu": "no, on the dry side in the summer monsoon",
+   "Kerala": "could be: the southwest tip, with the backwaters",
+   "West Bengal": "no, the rains get there later and it has the Sundarbans",
+   "Gujarat": "no, far up the west coast and drier"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "0ac9f0d5e9": {
+  "retell": "A river from Tibet runs east behind the Himalaya, bends round its end and joins the Ganges to build the largest delta; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Brahmaputra"
+  ],
+  "fits": {
+   "the Yangtze": "no, because it flows across China",
+   "the Indus": "no, because it goes west to Pakistan",
+   "the Brahmaputra": "yes: Tibet, round the Himalaya, to the Ganges",
+   "the Mekong": "no, because it goes to Vietnam"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
+ },
+ "0874488ede": {
+  "retell": "Two great rivers of southern India start in the Western Ghats close to the Arabian Sea; name the water they run into.",
+  "guessed": [
+   "which way the land slopes from the Western Ghats"
+  ],
+  "could_be": [
+   "the Bay of Bengal",
+   "the Arabian Sea, for a reader who goes by nearness",
+   "the Indian Ocean"
+  ],
+  "fits": {
+   "the Arabian Sea": "could be by nearness, unless the stem says which way the land slopes",
+   "the Gulf of Mannar": "no, because it is at the far southern tip",
+   "the Bay of Bengal": "yes, if I know that the Deccan tilts east",
+   "the Gulf of Khambhat": "could be for a reader who takes the west coast, unless the stem says which way the land slopes"
+  },
+  "left_asking": "Why do they cross the whole of India when the Arabian Sea is so near?",
+  "verdict": "thin",
+  "needs": "Say that the Deccan Plateau is highest along its western edge and slopes gently down to the east; the stem gives only the nearness of the Arabian Sea, which points the wrong way.",
+  "batch": "s2_b11"
  }
 }

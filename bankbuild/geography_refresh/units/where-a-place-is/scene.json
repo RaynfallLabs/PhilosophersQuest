@@ -98,5 +98,69 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b04"
+ },
+ "92de865cf5": {
+  "retell": "A tall limestone rock with wild monkeys stands at the way into the Mediterranean, across from Africa; which place?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Gibraltar"
+  ],
+  "fits": {
+   "Gibraltar": "could be: the Rock with the monkeys",
+   "Malta": "no, in the middle of the sea",
+   "Monaco": "no, on the French coast",
+   "Sicily": "no, a big island in the middle"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "4d7253e928": {
+  "retell": "Ships cross Panama by a canal of 80 km from Colón on the Caribbean to Balboa on the Pacific; which way is Balboa from Colón?",
+  "guessed": [
+   "how the land of Panama lies: it bends and runs mostly west to east there, which the stem does not say",
+   "I first pictured Atlantic on the east and Pacific on the west"
+  ],
+  "could_be": [
+   "south-east",
+   "west",
+   "south",
+   "south-west"
+  ],
+  "fits": {
+   "Northwest": "could be, by the stem alone; only the lie of the land would rule it out",
+   "Southwest": "could be, by the stem alone, and likely, since the Pacific is west and the ship is heading south",
+   "Southeast": "could be, but the stem gives no word on how the land bends to make it so",
+   "West": "could be, by the stem alone: the Pacific is west of the Atlantic, so it is the first guess"
+  },
+  "left_asking": "The Pacific is west of the Atlantic, so how can the ship come out farther east?",
+  "verdict": "gap",
+  "needs": "The bend of the land is the whole reason and it is left out. Say: 'At the canal the neck of land does not run north and south but curls round from west to east, with the Caribbean on its northern side and the Pacific on its southern', or give the direction and ask what makes it so.",
+  "batch": "s2_b08"
+ },
+ "5bf4e2fdc0": {
+  "retell": "A guidebook says that the ruined mission of Trinidad in Paraguay is about 30 km north of Encarnacion; I am asked what kind of thing the guide has given.",
+  "guessed": [
+   "that the question wants a geographer's term for a way of telling where a place is; 'what does the guide give' could ask for anything"
+  ],
+  "could_be": [
+   "its relative location",
+   "its absolute location",
+   "directions",
+   "a distance"
+  ],
+  "fits": {
+   "its region": "no, because no region is named",
+   "its latitude": "no, because no line is given",
+   "its relative location": "yes: where it lies as measured from another place",
+   "its absolute location": "no, because no coordinates or address are given"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

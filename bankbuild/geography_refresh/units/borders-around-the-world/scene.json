@@ -35,5 +35,65 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "7e619a0d2a": {
+  "retell": "Egypt's borders with Libya and Sudan are dead straight through empty desert. What do the lines follow?",
+  "guessed": [],
+  "could_be": [
+   "lines of latitude and longitude"
+  ],
+  "fits": {
+   "Lines drawn between desert wells": "no, those would zigzag",
+   "Old caravan roads between oases": "no, roads bend",
+   "Lines of longitude and latitude": "could be: one runs north-south and one east-west, dead straight",
+   "The routes of ancient Roman roads": "no, the Romans built none across the deep Sahara"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "9fd6ddb182": {
+  "retell": "A bronze statue at the top of the old pass road between Argentina and Chile, set up in 1904 to mark a peaceful end to a border quarrel; name the monument.",
+  "guessed": [
+   "whom the statue shows: the stem never says"
+  ],
+  "could_be": [
+   "Christ the Redeemer of the Andes",
+   "a statue of San Martin or another liberator"
+  ],
+  "fits": {
+   "the Monument to the Army of the Andes": "hardly, because an army's monument would not mark a peace",
+   "the Virgin of San Cristóbal Hill": "no, because that is a hill, not a border pass",
+   "the Christ of the Andes": "yes: at the pass, and the stem speaks of the Andes",
+   "the Cristo de la Concordia": "could be: its name means the Christ of Concord, which suits a peace; only knowing that it stands in Bolivia rules it out, and the stem never says whom the statue shows"
+  },
+  "left_asking": "Whom does the statue show? And why is it not the Cristo de la Concordia, whose name means the Christ of Concord?",
+  "verdict": "gap",
+  "needs": "Say whom the statue shows and that it was cast from old cannon, and take the Bolivian Cristo out of the choices; a statue put up for peace fits 'Christ of Concord' at least as well as 'Christ of the Andes'.",
+  "batch": "s2_b11"
+ },
+ "475a855ffb": {
+  "retell": "In Baarle the Belgian and Dutch border runs through houses; I am asked by what rule a house that lies in both gets its country.",
+  "guessed": [
+   "the rule itself: the stem does not hint at one",
+   "that the answer is a rule and not simply 'Belgium' or 'the Netherlands'"
+  ],
+  "could_be": [
+   "the one where the front door is",
+   "the one with the larger part of the house",
+   "the one the owner chooses",
+   "the one where the bedrooms are"
+  ],
+  "fits": {
+   "The country its front door is in": "could be, unless the stem gives the rule, which it does not",
+   "The country holding most of its rooms": "could be: just as sensible a rule",
+   "The country its street belongs to": "could be, though the streets themselves are cut by the line",
+   "The country its owner is a citizen of": "could be, though it is the least likely"
+  },
+  "left_asking": "Who made that rule, and why the door rather than the rooms?",
+  "verdict": "gap",
+  "needs": "The rule is an odd local detail that nothing in the stem points to, and 'most of its rooms' is just as sensible. Tell the rule in the stem and ask what a family did to change its country (moved the front door), or say that people have changed country without moving a wall or a bed.",
+  "batch": "s2_b12"
  }
 }

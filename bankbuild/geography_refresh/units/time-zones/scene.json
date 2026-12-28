@@ -80,5 +80,23 @@
   "verdict": "thin",
   "needs": "Give the distance: 'Bristol lies about 2.5 degrees of longitude (some 105 miles) west of London, in England.' As told, the direction settles 'behind', but an American reader cannot tell ten minutes from an hour.",
   "batch": "s2_b04"
+ },
+ "77eac51704": {
+  "retell": "China is as wide as the 48 states, which have four time zones, and Russia has eleven; how many does China have?",
+  "guessed": [],
+  "could_be": [
+   "one",
+   "four or five, by width, for a reader who has not learned it"
+  ],
+  "fits": {
+   "One": "yes: all China keeps Beijing time",
+   "Two": "no, because it is a fact to be known that there is one",
+   "Five": "no, for the same reason",
+   "Four": "no: it is what the width would suggest, and the question tests just that"
+  },
+  "left_asking": "Who decided on one, and why? A good next question, but the answer stands by itself",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
  }
 }

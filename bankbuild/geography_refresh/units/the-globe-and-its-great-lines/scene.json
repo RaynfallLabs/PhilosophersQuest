@@ -75,5 +75,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b05"
+ },
+ "87249352d0": {
+  "retell": "A giant globe shows lands truly, but flat wall maps stretch them; which continent is stretched most on many flat maps?",
+  "guessed": [
+   "which flat map: one that stretches lands more and more toward the poles is not said"
+  ],
+  "could_be": [
+   "Antarctica",
+   "North America, because of Greenland and Canada",
+   "Europe"
+  ],
+  "fits": {
+   "Australia": "no, it is not near a pole",
+   "Antarctica": "could be: it is spread along the whole bottom of the map",
+   "South America": "no, mostly near the equator, where maps stretch little",
+   "Africa": "no, on the equator, so it looks too small if anything"
+  },
+  "left_asking": "Why Antarctica? Flat maps stretch most near the poles, which is the idea being tested",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "a7e1607c14": {
+  "retell": "A ship goes from Japan to Australia. Which hemisphere does it enter?",
+  "guessed": [
+   "that Japan is north and Australia south of the equator"
+  ],
+  "could_be": [
+   "the Southern Hemisphere"
+  ],
+  "fits": {
+   "the Eastern Hemisphere": "no, Japan is in it already",
+   "the Western Hemisphere": "no, neither country is in it",
+   "the Northern Hemisphere": "no, the ship starts there",
+   "the Southern Hemisphere": "could be: Australia is south of the equator"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "296638b48a": {
+  "retell": "At Greenwich in London visitors stand with a foot on each side of a metal strip that parts the world in halves; name the line.",
+  "guessed": [],
+  "could_be": [
+   "the Prime Meridian"
+  ],
+  "fits": {
+   "the Tropic of Capricorn": "no, because it does not cross London",
+   "the equator": "no, because it does not cross London",
+   "the prime meridian": "yes: the line at Greenwich",
+   "the International Date Line": "no, because it is in the Pacific"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
  }
 }

@@ -42,5 +42,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b05"
+ },
+ "2eb087e475": {
+  "retell": "Mexico City is 2,240 m up; Acapulco is down on the Pacific shore. In which altitude zone is Acapulco?",
+  "guessed": [
+   "what the altitude zones are; the stem never says they go by how warm the land is"
+  ],
+  "could_be": [
+   "tierra caliente, the hot land",
+   "the lowest zone, by any name"
+  ],
+  "fits": {
+   "the tierra helada": "no, the frozen land at the top",
+   "the tierra fría": "no, the cold land high up",
+   "the tierra templada": "no, the mild land halfway up",
+   "the tierra caliente": "could be: the hot land by the sea"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "10bc829ee6": {
+  "retell": "Quakers from Alabama settled in Costa Rica's mountains in 1951 and helped save the cloudy forest above them. Name the place.",
+  "guessed": [
+   "whether a town, a park or a kind of forest is wanted: 'which place'"
+  ],
+  "could_be": [
+   "Monteverde"
+  ],
+  "fits": {
+   "Montezuma": "no, a beach village",
+   "Monteverde": "could be: the cloud forest, and the name means green mountain",
+   "Tortuguero": "no, low, on the Caribbean shore with turtles",
+   "Manuel Antonio": "no, a beach park"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
  }
 }

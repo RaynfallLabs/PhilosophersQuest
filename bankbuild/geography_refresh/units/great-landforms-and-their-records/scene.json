@@ -41,5 +41,71 @@
   "verdict": "thin",
   "needs": "Place the Vasyugan Swamp: say that it is in Russia, or that the plain lies east of the Ural Mountains. The stem says only 'the Northern Hemisphere', and the North European Plain is huge, low and boggy too.",
   "batch": "s2_b03"
+ },
+ "3fb2539292": {
+  "retell": "The Yarlung Tsangpo's gorge round a high peak in Tibet is the deepest canyon on land. How many times deeper than the Grand Canyon is it?",
+  "guessed": [
+   "how deep either canyon is; no depth and no height of the peak is given"
+  ],
+  "could_be": [
+   "about three times as deep",
+   "about twice as deep",
+   "a little deeper",
+   "ten times as deep"
+  ],
+  "fits": {
+   "About twice the depth": "could be: no depth is given for either canyon",
+   "About one and a half times the depth": "could be, the same",
+   "About three times the depth": "could be, the same",
+   "About four times the depth": "could be, the same"
+  },
+  "left_asking": "How deep are they, then?",
+  "verdict": "gap",
+  "needs": "Neither depth is given, so 1.5, 2, 3 and 4 times all fit and the reader can only guess a number. Give both depths to compare (the gorge about 6,000 m from the peaks to the river, the Grand Canyon about 1,800 m), or ask what makes the gorge so deep.",
+  "batch": "s2_b09"
+ },
+ "2ef625af3a": {
+  "retell": "The word for all sinkhole-and-cave country comes from one limestone upland with a river that vanishes underground and a cold wind called the bora; name the upland.",
+  "guessed": [
+   "the country: the stem never says where it is",
+   "that the bora blows by the Adriatic"
+  ],
+  "could_be": [
+   "the Karst (Kras) of Slovenia and Italy",
+   "the Causses",
+   "the Burren",
+   "the Dinaric Alps"
+  ],
+  "fits": {
+   "the Kras": "yes, if I know the word karst and hear it in the name; the stem gives neither the word nor the country",
+   "the Causses": "could be, unless the stem says where the upland is; they are stony limestone with caves",
+   "the Nullarbor": "no, because it is a flat Australian plain with no rivers",
+   "the Burren": "could be, unless the stem says where the upland is; it is stony limestone too"
+  },
+  "left_asking": "How did 'Kras' become the geographers' word?",
+  "verdict": "thin",
+  "needs": "Say where the upland is (on the border of Slovenia and Italy, above the Adriatic) or give the word it lent, karst; a reader who does not know where the bora blows cannot rule out the Causses or the Burren.",
+  "batch": "s2_b12"
+ },
+ "099976e20d": {
+  "retell": "In a lowland more than 100 m below the sea Afar miners cut salt, hot springs stain the ground and the hottest yearly average was recorded; name the lowland.",
+  "guessed": [
+   "the country or even the continent: the stem gives neither, only the names Afar and Dalol"
+  ],
+  "could_be": [
+   "the Danakil Depression",
+   "the Qattara Depression",
+   "the Dead Sea lowland"
+  ],
+  "fits": {
+   "the Danakil Depression": "yes, if I know that the Afar live in Ethiopia",
+   "the Qattara Depression": "could be, unless the stem names the country; it too is a hot, salty lowland below the sea in Africa",
+   "the Caspian Depression": "no, because it is not that deep, nor so hot",
+   "the Turpan Depression": "no, because it is in China and has cold winters"
+  },
+  "left_asking": "In what country is it? The stem never says, nor even names the continent.",
+  "verdict": "thin",
+  "needs": "Say that it is in the north of Ethiopia, near the Red Sea; as told, the reader must know where the Afar live to rule out Egypt's Qattara Depression.",
+  "batch": "s2_b12"
  }
 }

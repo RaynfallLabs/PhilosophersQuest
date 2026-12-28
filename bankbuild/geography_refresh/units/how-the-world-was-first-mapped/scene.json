@@ -82,5 +82,89 @@
   "verdict": "thin",
   "needs": "Say what a wind rose is (a star whose points show north, south and the directions between) and that these sailors had begun to steer by the magnetic compass. Without that the lines from 'wind roses' could be taken for winds or currents.",
   "batch": "s2_b06"
+ },
+ "723b13465e": {
+  "retell": "An English cathedral keeps a world map of about 1300 full of Bible scenes, with Eden at the top; which city is at its center?",
+  "guessed": [
+   "that its makers put the holiest city of their faith at the middle"
+  ],
+  "could_be": [
+   "Jerusalem",
+   "Rome",
+   "Hereford or London, as the makers' own"
+  ],
+  "fits": {
+   "Jerusalem": "could be: the holy city of a Bible map",
+   "Constantinople": "no, great, but not where the Bible's story centers",
+   "Rome": "no, though a church city; the Bible scenes point to Jerusalem",
+   "Babylon": "no, the Bible's wicked city"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "ad28c22f5c": {
+  "retell": "Vancouver named Mount Rainier for a friend in 1792, though the native peoples had their own names; one of those names became a Washington city's; which city?",
+  "guessed": [
+   "nothing in the stem gives the sound of the native name"
+  ],
+  "could_be": [
+   "Tacoma",
+   "Seattle, which is also a native name but a chief's",
+   "Spokane, Yakima, Olympia"
+  ],
+  "fits": {
+   "Tacoma": "could be, but nothing in the stem gives the sound or the meaning of the native name",
+   "Spokane": "no, on the far side of the state, though the stem does not say the city is near",
+   "Seattle": "could be, by the stem alone: a native name below the same mountain; I would have to know it was a chief's",
+   "Yakima": "could be, by the stem alone: a native name and in sight of the mountain; the old spelling would settle it"
+  },
+  "left_asking": "What was the native name, and how does the city's name come from it?",
+  "verdict": "gap",
+  "needs": "All four are Washington cities with native names, and the stem gives neither the sound of the mountain's name nor the city's place. Add the old spelling or the place: 'one of them, written Tahoma by some, ... a port city on Puget Sound in full view of the mountain', and note that Seattle bears a chief's name.",
+  "batch": "s2_b08"
+ },
+ "ef35d764e2": {
+  "retell": "Tasman sighted a high coast in 1642 and named it Staten Landt; mapmakers renamed it for a Dutch province. Name the land.",
+  "guessed": [
+   "where he was sailing when he saw it; the stem does not say which ocean"
+  ],
+  "could_be": [
+   "New Zealand (Zeeland)",
+   "Tasmania or Australia, if I missed the province clue"
+  ],
+  "fits": {
+   "New Zealand": "could be: named for Zeeland",
+   "the Fiji Islands": "no, not named for a Dutch province",
+   "Tasmania": "no, he named it Van Diemen's Land, and it was renamed for him",
+   "New Guinea": "no, not named for a Dutch province"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "76267dcaa8": {
+  "retell": "Jolliet and Marquette went down the Mississippi in 1673 looking for the Pacific, learned it ran to the Gulf, and turned back at a Quapaw village near a river's mouth; name the river.",
+  "guessed": [
+   "where the Quapaw lived"
+  ],
+  "could_be": [
+   "the Arkansas",
+   "the Red",
+   "the Ohio",
+   "the Missouri"
+  ],
+  "fits": {
+   "the Missouri": "no, because they passed it early on, not far downstream",
+   "the Arkansas": "yes: far downstream, in Quapaw country",
+   "the Ohio": "no, because they passed it about halfway",
+   "the Yazoo": "no, because it is farther down than they went"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
  }
 }

@@ -105,5 +105,47 @@
   "verdict": "thin",
   "needs": "The dwellings are not placed in any state, and Canyon de Chelly's homes also stand in alcoves of canyon walls. Say 'in the south-west corner of Colorado', and ask 'Which national park keeps them?' rather than 'Where do the dwellings stand?', which the stem has answered already (in alcoves).",
   "batch": "s2_b06"
+ },
+ "915ecc800e": {
+  "retell": "Farmers and mound builders raised a city, Cahokia, on the Mississippi floodplain about 900 years ago; 80 mounds are left. Which state are they in?",
+  "guessed": [
+   "which side of the Mississippi, and how far up it, Cahokia is"
+  ],
+  "could_be": [
+   "Illinois",
+   "Missouri",
+   "Mississippi",
+   "Tennessee or Iowa"
+  ],
+  "fits": {
+   "Iowa": "could be by the stem, which says only the Mississippi floodplain, though I doubt it",
+   "Louisiana": "could be by the stem: a broad Mississippi floodplain, and it has mounds",
+   "Missouri": "could be, unless the stem says which bank: the books say Cahokia was near St. Louis",
+   "Illinois": "could be: Cahokia Mounds are in Illinois, if I know it"
+  },
+  "left_asking": "Which bank of the river is it on?",
+  "verdict": "thin",
+  "needs": "All four states lie on the Mississippi, and the schoolbooks place Cahokia 'near St. Louis', which points a good student to Missouri. Say that the mounds stand on the east side of the river, across from St. Louis.",
+  "batch": "s2_b09"
+ },
+ "5e6465aaea": {
+  "retell": "Ancestral Puebloans built dead-straight wide roads across the desert to the great houses of one canyon between about 850 and 1250; name the canyon.",
+  "guessed": [
+   "the state or region: the stem says only 'the desert'"
+  ],
+  "could_be": [
+   "Chaco Canyon",
+   "Canyon de Chelly, for a reader who knows only that Puebloans lived there"
+  ],
+  "fits": {
+   "Frijoles Canyon": "no, because its people built small cliff rooms, not great houses with roads",
+   "Walnut Canyon": "no, because it has cliff rooms, not great houses",
+   "Canyon de Chelly": "hardly: Puebloans lived there, but great houses and roads are not its mark",
+   "Chaco Canyon": "yes: great houses and straight roads are what Chaco is taught for"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
  }
 }

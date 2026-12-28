@@ -85,5 +85,44 @@
   "verdict": "thin",
   "needs": "Say that no village had ever stood or been planned there, and that map companies of the day often copied one another. 'No village stood there' leaves an abandoned village and a planned one both open.",
   "batch": "s2_b03"
+ },
+ "2e0a6873d9": {
+  "retell": "Two newspapers map the same figure, share of people 65 and over, in five shades; one map is mostly dark, the other is not. What did they do differently?",
+  "guessed": [],
+  "could_be": [
+   "the cut-off numbers between the shades"
+  ],
+  "fits": {
+   "The colors each paper chose for its five shades": "no, five shades from pale to dark would still put the same states in the darkest",
+   "The values where one shade turns to the next": "could be: lower the last cut-off and most states turn dark",
+   "Whether each paper sized the states by land or by people": "no, that changes the size of a state and not its shade",
+   "The projection that draws each state's shape": "no, that changes the shape and not the shade"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "983c2be651": {
+  "retell": "Montana is about 140 times the land of Rhode Island and looks huge on an ordinary map; on a map that sizes states by people, I must say how the two compare.",
+  "guessed": [
+   "how many people live in each; the stem never says or hints beyond the contrast with land"
+  ],
+  "could_be": [
+   "about the same size",
+   "Montana a little bigger",
+   "Montana smaller than Rhode Island",
+   "Montana still several times bigger"
+  ],
+  "fits": {
+   "Rhode Island about twice as big": "could be, unless the stem gives the two populations",
+   "Montana about ten times as big": "no, or hardly: Montana is known to be thinly peopled",
+   "Montana about three times as big": "could be, unless the stem gives the two populations",
+   "The two about the same size": "could be, and I know no way to settle it from the stem"
+  },
+  "left_asking": "How many people live in each state? That is the whole answer, and the stem never says.",
+  "verdict": "gap",
+  "needs": "Give the fact that decides it: each state has a little over a million people (or each sends two members to the House of Representatives). Otherwise 'three times as big' and 'the same size' are both guesses.",
+  "batch": "s2_b11"
  }
 }

@@ -77,5 +77,40 @@
   "verdict": "gap",
   "needs": "The stem never says that Quito is inland, and Ecuador has a Pacific coast, so sea winds and a cold current fit as well. Say that Quito lies far from the sea, and that Guayaquil, Ecuador's port, is hot all year at nearly the same distance from the equator.",
   "batch": "s2_b05"
+ },
+ "a3015da7e6": {
+  "retell": "People watch ice fall from the Perito Moreno Glacier in Argentina, fed by an ice field in the far southern Andes. Which region is it in?",
+  "guessed": [],
+  "could_be": [
+   "Patagonia",
+   "Tierra del Fuego, if I only heard 'far south'"
+  ],
+  "fits": {
+   "the Altiplano": "no, high and dry in the north",
+   "the Pampas": "no, flat grassland",
+   "the Gran Chaco": "no, hot lowland in the north",
+   "Patagonia": "could be: the far south"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "dfa7a2aca7": {
+  "retell": "A city in a canyon 3,650 m up in the Andes is the highest seat of government of any country; name it.",
+  "guessed": [],
+  "could_be": [
+   "La Paz"
+  ],
+  "fits": {
+   "Cusco": "no, because it is not a seat of government",
+   "La Paz": "yes: Bolivia's government sits there, highest of all",
+   "Quito": "no, because it is lower, about 2,850 m",
+   "Bogotá": "no, because it is lower, about 2,600 m"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

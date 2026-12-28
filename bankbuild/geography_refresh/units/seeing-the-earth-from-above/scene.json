@@ -105,5 +105,72 @@
   "verdict": "thin",
   "needs": "Say how the pulses work: 'A few of the many pulses slip through gaps between the leaves and bounce back, and the time each takes tells how far it went.' Then the shape of the ground follows, and heat and color fall away.",
   "batch": "s2_b03"
+ },
+ "91c70bbc7e": {
+  "retell": "A shuttle flew eleven days with two radar antennas and mapped the height of four-fifths of the land on Earth; which fifth was missed?",
+  "guessed": [
+   "which way the shuttle's path ran over the Earth: the stem never says how far north or south it went",
+   "whether radar can see through cloud, forest or the dark"
+  ],
+  "could_be": [
+   "the lands near the poles",
+   "land under rainforest or cloud",
+   "deserts",
+   "the highest mountains",
+   "countries that forbade it"
+  ],
+  "fits": {
+   "The rainforests under thick cloud": "could be, unless I know that radar sees through cloud, which the stem does not say",
+   "The land of countries that forbade it": "could be, by the stem alone, though it sounds odd for a craft in space",
+   "The land it crossed by night": "no, radar brings its own beam, and in eleven days it would cross by day too",
+   "The land nearest the two poles": "could be, but only if the path stayed away from the poles, which the stem never says"
+  },
+  "left_asking": "Why the poles? Did the shuttle not fly over them?",
+  "verdict": "gap",
+  "needs": "The path is the whole reason and it is left out. Say: 'Its path slanted across the equator and never carried it farther north than about southern Alaska, or as far south as Antarctica.' And say that radar sees through cloud and darkness.",
+  "batch": "s2_b07"
+ },
+ "a34c72219b": {
+  "retell": "After the January 2010 quake wrecked a Caribbean capital, volunteers all over the world drew a map of it from satellite pictures so rescuers could find their way. Name the capital.",
+  "guessed": [
+   "that the 2010 quake was Haiti's; the country is not named, but the date and the Caribbean are given"
+  ],
+  "could_be": [
+   "Port-au-Prince"
+  ],
+  "fits": {
+   "Santo Domingo": "no, the 2010 quake struck Haiti, not the Dominican Republic",
+   "Port-au-Prince": "could be: Haiti's capital, wrecked in January 2010",
+   "Havana": "no, no such quake in Cuba",
+   "Kingston": "no, no such quake in Jamaica in 2010"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "2d449abe09": {
+  "retell": "In 1860 a photographer went up in a balloon and took the oldest surviving aerial photograph, of a city with wharves; I must say which city.",
+  "guessed": [
+   "the country: the stem never says it",
+   "anything that would mark one port city from another; streets, rooftops and wharves fit any of them"
+  ],
+  "could_be": [
+   "Boston",
+   "New York",
+   "Philadelphia",
+   "Baltimore",
+   "Providence"
+  ],
+  "fits": {
+   "Philadelphia": "could be: an American port city with wharves; nothing rules it out",
+   "New York City": "could be: wharves, rooftops, balloons, 1860; nothing rules it out",
+   "Boston": "could be, and only knowing the photograph picks it",
+   "Paris": "hardly, because of the American-sounding names, though the stem never names a country"
+  },
+  "left_asking": "How was I to know it was Boston? Streets, rooftops and wharves fit New York and Philadelphia as well.",
+  "verdict": "gap",
+  "needs": "Give one fact that marks the city, such as the harbor where the Sons of Liberty threw the tea overboard, or the Old South Meeting House seen in the photograph; and say that it is in the United States.",
+  "batch": "s2_b11"
  }
 }

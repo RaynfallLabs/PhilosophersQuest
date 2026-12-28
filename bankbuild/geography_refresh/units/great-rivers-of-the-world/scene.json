@@ -15,5 +15,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b05"
+ },
+ "72eb2c5694": {
+  "retell": "A great river of the central African rainforest crosses the equator twice; name it.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the Congo"
+  ],
+  "fits": {
+   "the Nile": "no, it runs north through desert",
+   "the Zambezi": "no, in the south, never at the equator",
+   "the Niger": "no, in West Africa",
+   "the Congo": "could be: the rainforest river that crosses the equator twice"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "3d7407d374": {
+  "retell": "Russians call one river Mother; it is Europe's longest and flows to the Caspian. Name it.",
+  "guessed": [],
+  "could_be": [
+   "the Volga"
+  ],
+  "fits": {
+   "the Don": "no, it flows to the Sea of Azov",
+   "the Dnieper": "no, it flows to the Black Sea",
+   "the Volga": "could be: Mother Volga to the Caspian",
+   "the Danube": "no, not in Russia"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "7c33e9f287": {
+  "retell": "Shanghai stands at the mouth of Asia's longest river, which crosses China from west to east; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Yangtze"
+  ],
+  "fits": {
+   "the Pearl River": "no, because it is in the south, by Hong Kong",
+   "the Yangtze": "yes: Asia's longest, with Shanghai at its mouth",
+   "the Yellow River": "no, because it is shorter and reaches the sea farther north",
+   "the Mekong": "no, because it reaches the sea in Vietnam"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
  }
 }

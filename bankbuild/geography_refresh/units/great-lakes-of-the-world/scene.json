@@ -51,5 +51,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b05"
+ },
+ "f60a552733": {
+  "retell": "South America's biggest lake by water, high in the Andes between Peru and Bolivia, with an Inca island; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Lake Titicaca"
+  ],
+  "fits": {
+   "Lake Llanquihue": "no, in Chile",
+   "Lake Titicaca": "could be: Peru and Bolivia",
+   "Lake Nahuel Huapi": "no, in Argentina",
+   "Lake Maracaibo": "no, by the sea in Venezuela"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "9b3f6a2739": {
+  "retell": "Green Bay, Wisconsin, stands on a bay of the one Great Lake wholly inside the United States; name the lake.",
+  "guessed": [],
+  "could_be": [
+   "Lake Michigan"
+  ],
+  "fits": {
+   "Lake Michigan": "yes: the one lake wholly in the United States, beside Wisconsin",
+   "Lake Erie": "no, because Canada shares it",
+   "Lake Huron": "no, because Canada shares it",
+   "Lake Superior": "no, because Canada shares it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
+ },
+ "49baedb064": {
+  "retell": "A salty body of water between Europe and Asia is called a sea but is landlocked and is the largest lake on Earth; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Caspian Sea"
+  ],
+  "fits": {
+   "the Aral Sea": "no, because it is in Central Asia and has nearly dried up",
+   "the Caspian Sea": "yes: the largest lake, salty, between Europe and Asia",
+   "the Dead Sea": "no, because it is small",
+   "the Black Sea": "no, because it opens to the Mediterranean"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
  }
 }

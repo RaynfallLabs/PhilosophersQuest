@@ -38,5 +38,89 @@
   "verdict": "thin",
   "needs": "'Seen as a pair' does not say how, and sharper detail is a fair guess. Say that the prints were taken from two slightly different places and laid under a viewer that showed one to the left eye and the other to the right.",
   "batch": "s2_b01"
+ },
+ "4ed2a6e564": {
+  "retell": "The Census Bureau finds the balance point of all the people after each count; it has moved from Maryland to one state where it has stayed since 1980, near Hartville in the Ozark hills. Name the state.",
+  "guessed": [
+   "which state Hartville is in",
+   "that the point has moved west and south as people did"
+  ],
+  "could_be": [
+   "Missouri",
+   "Arkansas, which has Ozark hills too"
+  ],
+  "fits": {
+   "Kansas": "no, its land is plains; the Ozarks barely touch it",
+   "Missouri": "could be: Ozark hills, and on the westward path from Maryland",
+   "Illinois": "no, no Ozark hills near a Hartville that I know, and the point had passed it by",
+   "Arkansas": "could be, unless I know where Hartville is: the Ozark hills are in Arkansas too"
+  },
+  "left_asking": "Why Missouri and not Arkansas, when both have Ozark hills?",
+  "verdict": "gap",
+  "needs": "The Ozark hills lie in Arkansas as well as Missouri, so only the tiny town of Hartville decides. Give one fact that is Missouri's alone, such as that St. Louis and Kansas City stand at the state's two ends, or that the point moved west across the Mississippi into it in 1980.",
+  "batch": "s2_b09"
+ },
+ "418960e314": {
+  "retell": "Hurricane Charley turned early in 2004 and hit farther south than forecast, surprising people. Forecast maps draw a cone. What does the cone show?",
+  "guessed": [
+   "that Punta Gorda was still inside the cone",
+   "how the cone is made"
+  ],
+  "could_be": [
+   "where the storm's center will probably go",
+   "how big the storm is",
+   "where the damage will be"
+  ],
+  "fits": {
+   "Where the storm's center may travel": "could be: the forecast was about where it would come ashore",
+   "Where the storm's damage may fall": "no, damage reaches outside the cone; this is the mistake being tested",
+   "Where the storm's heaviest rain may fall": "no, a rain map is another map",
+   "Where the storm's strong winds may reach": "no, winds reach outside the cone; the same mistake"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "fa7ae90fb7": {
+  "retell": "Surveyors measured Denali with GPS receivers in 2015; each receiver finds its position and height from satellite signals. How many satellites does it need at once?",
+  "guessed": [
+   "what the receiver works out from each signal, and that its own clock has to be corrected"
+  ],
+  "could_be": [
+   "four",
+   "three",
+   "two",
+   "all thirty"
+  ],
+  "fits": {
+   "At least four": "could be: if I was taught that a fourth is needed for the clock",
+   "At least eight": "no, more than anyone says",
+   "At least three": "could be: three numbers to find (north-south, east-west, height), so three signals, unless the stem mentions the receiver's clock",
+   "At least two": "no, too few to fix a spot with its height"
+  },
+  "left_asking": "Why four, when three signals would seem enough for three numbers?",
+  "verdict": "gap",
+  "needs": "The stem's 'height included' leads a thinking reader to three. Say that each signal lets the receiver work out one unknown, and that besides its latitude, longitude and height it must also set its own cheap clock right.",
+  "batch": "s2_b09"
+ },
+ "58fa28dc31": {
+  "retell": "Tomlinson's computer system in 1960s Canada held many maps of the same land so planners could judge its best use. How does such a system put the maps together?",
+  "guessed": [
+   "that it is a computer system"
+  ],
+  "could_be": [
+   "as layers laid over each other, matched by place"
+  ],
+  "fits": {
+   "It binds them into an atlas, page by page": "no, an atlas needs no new system",
+   "It sets them side by side on one screen": "no, that would not show what one piece of land is good for",
+   "It fixes their places by satellite signals": "no, that is GPS, and not in 1963",
+   "It lays them one over another as layers": "could be: all the facts about one spot then line up"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
  }
 }

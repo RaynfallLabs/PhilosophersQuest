@@ -77,5 +77,69 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b05"
+ },
+ "da5203d427": {
+  "retell": "A village in the far north of Sweden builds an ice hotel each winter; what sort of map would tell me where else in Europe has long, cold winters like that?",
+  "guessed": [
+   "what sorts of map there are to choose from"
+  ],
+  "could_be": [
+   "a climate map",
+   "a map of January temperatures",
+   "a map of latitude would half do"
+  ],
+  "fits": {
+   "a climate map": "could be: it shows how cold and long the winters are",
+   "a political map": "no, only borders and cities",
+   "a relief map": "no, height, not winter",
+   "a land-use map": "no, farms, forests and towns"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "020e745655": {
+  "retell": "A visitor drew Paris with two famous sights big and close together though they are 3 km apart, and left much of the city blank; why does it look so?",
+  "guessed": [
+   "whether she drew it from memory: 'sketch map' only hints at it",
+   "whether she meant it as a guide for others or for herself"
+  ],
+  "could_be": [
+   "she drew from memory what she saw and noticed",
+   "she wanted a map of the sights for tourists",
+   "she had no room on the page",
+   "she could not draw to scale"
+  ],
+  "fits": {
+   "It copies a map of the Métro's lines": "no, that would show lines and stations, not two sights drawn large",
+   "It shows what she remembers of Paris": "could be: big where she noticed, blank where she never went",
+   "It shows Paris as it stood long ago": "no, the glass pyramid is new",
+   "It shows Paris as seen from a plane overhead": "no, from above the distances would be true"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "0d13c40ed7": {
+  "retell": "Two sheets of the same size, one showing the lanes round the Trevi Fountain and one all of Italy; I must give the mapmakers' term for each.",
+  "guessed": [
+   "that the terms wanted are about scale"
+  ],
+  "could_be": [
+   "the Rome map is large-scale and the Italy map small-scale",
+   "a street map (city plan) and a country map"
+  ],
+  "fits": {
+   "Walking map large-scale, wall map small-scale": "yes: things are drawn larger on the walking map",
+   "Walking map and wall map both small-scale": "no, because the two differ in scale",
+   "Walking map and wall map both large-scale": "no, because the two differ in scale",
+   "Walking map small-scale, wall map large-scale": "no, because it is the common mix-up being tested"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
  }
 }

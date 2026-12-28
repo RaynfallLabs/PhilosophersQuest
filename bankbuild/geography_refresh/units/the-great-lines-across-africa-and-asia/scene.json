@@ -81,5 +81,65 @@
   "verdict": "gap",
   "needs": "The one clue, skating on frozen lakes, points to Minneapolis, a city of frozen lakes. Say that icy winds from Siberia make Beijing's winters far colder than those of other places as far north, and that it lies about level with Madrid in Spain.",
   "batch": "s2_b05"
+ },
+ "f7a54f53ae": {
+  "retell": "Salekhard, a town on the Arctic Circle in western Siberia east of the Urals, stands near the mouth of a great river; which?",
+  "guessed": [
+   "nothing: I need the order of Siberia's rivers from west to east"
+  ],
+  "could_be": [
+   "the Ob",
+   "the Yenisei, if I do not know which is farther west"
+  ],
+  "fits": {
+   "the Amur": "no, in the far east on China's border",
+   "the Lena": "no, in eastern Siberia",
+   "the Ob": "could be: the first great river east of the Urals",
+   "the Yenisei": "no, the next one east, in the middle of Siberia"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "b62403422a": {
+  "retell": "Null Island is the point in the sea where the equator meets the prime meridian; north from there the first land is at Tema, in the country of kente cloth; which country?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Ghana",
+   "Togo, Benin or Ivory Coast next to it, if I do not know kente"
+  ],
+  "fits": {
+   "Gabon": "no, on the equator and well east of the line",
+   "Côte d'Ivoire": "no, west of the line",
+   "Nigeria": "no, east of the line and not known for kente",
+   "Ghana": "could be: Tema and kente"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "5d91dba4a5": {
+  "retell": "An Indonesian city on the Kapuas River sits right on the equator, calls itself the Equator City and has a 1928 monument where shadows vanish at noon near the equinoxes; name it.",
+  "guessed": [
+   "the island: the stem does not say the Kapuas is on Borneo"
+  ],
+  "could_be": [
+   "Pontianak",
+   "another Indonesian city on the equator, for a reader who does not know the Kapuas"
+  ],
+  "fits": {
+   "Makassar": "could be, unless the stem says which island the Kapuas is on; Sulawesi is crossed by the equator too",
+   "Pontianak": "yes, for one who knows the Kapuas or the city; nothing taught in 7th grade tells me",
+   "Jakarta": "no, because Java is south of the equator and people would say it was the capital",
+   "Medan": "could be, unless the stem says which island; Sumatra is crossed by the equator too"
+  },
+  "left_asking": "Which island is this on? The equator crosses Sumatra, Borneo and Sulawesi, and three of the choices are on those islands.",
+  "verdict": "gap",
+  "needs": "Say that the Kapuas runs across the west of Borneo and that the city is the chief port of Indonesia's part of that island's west coast; as told, only the name Pontianak, which no 7th grader is taught, decides it.",
+  "batch": "s2_b11"
  }
 }

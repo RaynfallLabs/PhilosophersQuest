@@ -59,5 +59,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b04"
+ },
+ "19e1dc3b8d": {
+  "retell": "A shallow lake on the Sahara's edge, shared by four countries, shrank from the size of Lake Erie to a tenth; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Lake Chad"
+  ],
+  "fits": {
+   "Lake Turkana": "no, in Kenya, long and deep",
+   "Lake Victoria": "no, huge and far from the Sahara",
+   "Lake Chad": "could be: the shrinking lake",
+   "Lake Volta": "no, a dammed lake inside Ghana"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "8719d84a42": {
+  "retell": "Kenya has grassy safari plains and lies across the equator between Lake Victoria and the ocean. The question asks what the pattern of rain is over a year in most of it.",
+  "guessed": [
+   "what makes rain come and go near the equator",
+   "that grassland means there are dry months"
+  ],
+  "could_be": [
+   "in two rainy seasons with dry ones between",
+   "all year round, as at the equator elsewhere",
+   "in one long wet season and one long dry one",
+   "hardly at all"
+  ],
+  "fits": {
+   "Hardly at all, in any month of the year": "no, grassy plains full of animals need rain",
+   "In one rainy season, then a long dry season": "could be: that is what I was taught about savannas, unless the stem says the sun and its rain belt pass over twice",
+   "In two rainy seasons, with dry months between": "could be: if I know that the sun crosses the equator twice a year",
+   "In every month, with no real dry season": "could be: the stem stresses the equator, where I was taught it rains all year, though grassland speaks against it"
+  },
+  "left_asking": "Why two rainy seasons and not one, or rain all year as elsewhere at the equator?",
+  "verdict": "gap",
+  "needs": "The stem gives the equator and grassy plains, which fit one rainy season (the savanna of the schoolbook) as well as two. Say that the belt of rain follows the sun, and that at the equator the sun passes overhead twice a year, in March and in September.",
+  "batch": "s2_b10"
+ },
+ "afc6b1c334": {
+  "retell": "A dry grassland belt crosses Africa below the Sahara from Senegal to Eritrea and is named from the Arabic for 'shore'; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Sahel"
+  ],
+  "fits": {
+   "the Ogaden": "no, because it is only in eastern Ethiopia",
+   "the Sahel": "yes: the 'shore' of the Sahara",
+   "the Kalahari": "no, because it is in southern Africa",
+   "the Maghreb": "no, because it lies north of the Sahara and means 'west'"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

@@ -53,5 +53,61 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b06"
+ },
+ "dad96c1f17": {
+  "retell": "A hilly city with old yellow trams stands at the mouth of a wide river with an orange suspension bridge like the Golden Gate; which?",
+  "guessed": [
+   "the country and continent are not said"
+  ],
+  "could_be": [
+   "Lisbon",
+   "Porto, for one who knows only that Portugal has trams, hills and a river mouth"
+  ],
+  "fits": {
+   "Lisbon": "could be: yellow trams and the great orange bridge",
+   "Porto": "could be for a sixth grader: a hilly city with old trams near a river's mouth, in the same country; the word 'capital' or the river's name would settle it",
+   "Seville": "no, flat and far up its river",
+   "Barcelona": "could be for one who knows only hills and the sea; it has no wide river, but I would have to know that"
+  },
+  "left_asking": "Which country was I meant to be looking at?",
+  "verdict": "thin",
+  "needs": "The city is placed nowhere, not even in Europe, and Porto is also a hilly river-mouth city with old trams. Add 'the capital of its country, near the Atlantic', or name the river, the Tagus.",
+  "batch": "s2_b07"
+ },
+ "a8df58ed57": {
+  "retell": "Swiss Guards watch over the world's smallest country, which Rome surrounds; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Vatican City"
+  ],
+  "fits": {
+   "Vatican City": "could be: inside Rome, with the Swiss Guard",
+   "Liechtenstein": "no, in the Alps",
+   "San Marino": "no, inside Italy but not inside Rome",
+   "Monaco": "no, on the French coast"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "31b4afaeda": {
+  "retell": "A very active volcano about 3,400 m high crowns Sicily. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Mount Etna"
+  ],
+  "fits": {
+   "Hekla": "no, in Iceland",
+   "Mount Vesuvius": "no, by Naples",
+   "Stromboli": "no, a small island of its own",
+   "Mount Etna": "could be: the volcano of Sicily"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
  }
 }
