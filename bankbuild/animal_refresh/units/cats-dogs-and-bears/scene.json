@@ -68,5 +68,27 @@
   "verdict": "thin",
   "needs": "Say that its name and coat both mislead: 'People have called it a wolf for its size and a fox for its red coat, but it hunts alone, eats as much fruit as meat, and its nearest living kin is neither.' As told, a red coat and black legs are just what a long-legged fox would have.",
   "batch": "s1_b06"
+ },
+ "c7a59617d9": {
+  "retell": "A jaguar walks by a river with black markings on its sides; I say what they look like.",
+  "guessed": [
+   "That I need the shape of the markings on the jaguar, as against a leopard's or cheetah's"
+  ],
+  "could_be": [
+   "rings or rosettes with dots inside",
+   "plain rings, like a leopard's",
+   "solid spots",
+   "stripes"
+  ],
+  "fits": {
+   "Rings of spots with a dot inside": "could be, and is the known mark of a jaguar",
+   "Long spots that join into chains": "no, because that is an ocelot, which I must know",
+   "Solid round spots, each on its own": "no, because that is a cheetah",
+   "Rings of spots with nothing inside": "no, because that is a leopard, the well-known mix-up being tested"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b09"
  }
 }

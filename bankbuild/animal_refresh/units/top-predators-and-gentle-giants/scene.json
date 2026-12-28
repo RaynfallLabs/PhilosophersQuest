@@ -71,5 +71,27 @@
   "verdict": "gap",
   "needs": "Say what an orca is to a white shark: 'Orcas are bigger, hunt in packs, find prey by echo however deep it hides, and have been seen to kill a white shark there.' The stem gives no sign that the orcas are a danger, and even with it hiding on the bottom till they pass would fit.",
   "batch": "s1_b06"
+ },
+ "f5a3c645ba": {
+  "retell": "The team tells tigers apart by stripes in camera-trap pictures; one fact about stripes could make one tiger count as two.",
+  "guessed": [
+   "That a camera sees only one side as the tiger passes"
+  ],
+  "could_be": [
+   "the stripes on the left side do not match the right",
+   "stripes change with age",
+   "stripes change with the season",
+   "stripes look different at night"
+  ],
+  "fits": {
+   "A tigress's stripes change after she has cubs": "no, because stripes are for life, which the method itself needs",
+   "Its summer and winter coats are striped differently": "no, because the pattern is in the skin and stays the same",
+   "Its stripe pattern changes as it grows older": "no, because then the method would never work",
+   "Its left side is striped differently from its right": "could be, and best: a camera sees one side as it walks past"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b10"
  }
 }

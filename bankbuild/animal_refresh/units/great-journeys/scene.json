@@ -114,5 +114,29 @@
   "verdict": "gap",
   "needs": "The stem already says how it spends those months: it flies south and winters there. Ask the real question: 'A summer monarch spends its strength on breeding within days. What does the autumn monarch do differently, that helps it live so long?' and say that milkweed, the only plant its young can eat, is dying back by then.",
   "batch": "s1_b05"
+ },
+ "bcf43dfdb6": {
+  "retell": "The Wiltschkos flipped the magnetic field around caged robins wanting to migrate; a compass needle would turn the other way. Which way did the robins head?",
+  "guessed": [
+   "Which way robins were heading to begin with (the season is not told)",
+   "Whether a bird's compass works as a needle does",
+   "What 'flipped end for end' and 'swapping north and south' do to the slope of the field"
+  ],
+  "could_be": [
+   "the same way as before",
+   "the opposite way, like the needle",
+   "every way at random",
+   "nowhere, they stopped hopping"
+  ],
+  "fits": {
+   "Nowhere at all, sitting still in the cage": "no, because they were restless to migrate and still had a field",
+   "The opposite way, as a needle would": "could be, unless a bird's compass reads something other than north and south; the stem never says what else it could read",
+   "Just the same way as they had before": "could be, if their compass reads the slope of the field lines and not which end is north; only a reader who knows this could say so",
+   "Every which way, with no steady heading": "could be, if the flip confused them"
+  },
+  "left_asking": "How could they keep the same way when north and south were swapped? What is their compass reading?",
+  "verdict": "gap",
+  "needs": "Everything told points to 'the opposite way, as a needle would'. Give the fact that settles it: the lines of the field also slope down into the ground, more steeply toward the pole, and the flip left that slope as it was. Or tell the result and ask what the robins' compass reads.",
+  "batch": "s1_b09"
  }
 }
