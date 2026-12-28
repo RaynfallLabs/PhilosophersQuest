@@ -1,0 +1,74 @@
+{
+ "348643f00c": {
+  "first": {
+   "question": "The emperor Nero fiddled while Rome burned, an old story says. But no one had a fiddle in AD 64, and Nero was about 35 miles away when the great fire began. What did he do when he came back, as the Roman historian Tacitus tells it?",
+   "answer": "He opened his gardens to the homeless",
+   "choices": [
+    "He carried water beside his soldiers",
+    "He shut the city's gates on the crowds",
+    "He opened his gardens to the homeless",
+    "He moved the Senate to another city"
+   ],
+   "context": "Nero also had food brought in and cut the price of grain. But a rumor spread, Tacitus says, that he had sung about the fall of Troy while the city burned. He did love to sing and to play the lyre, a kind of small harp; the first fiddles in Europe were made more than 800 years after him. After the fire, Tacitus says, Nero had Christians in Rome put to death."
+  },
+  "first_hash": "0f309e3f1f",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "0f309e3f1f",
+    "was": {
+     "question": "The emperor Nero fiddled while Rome burned, an old story says. But no one had a fiddle in AD 64, and Nero was about 35 miles away when the great fire began. What did he do when he came back, as the Roman historian Tacitus tells it?",
+     "answer": "He opened his gardens to the homeless",
+     "choices": [
+      "He carried water beside his soldiers",
+      "He shut the city's gates on the crowds",
+      "He opened his gardens to the homeless",
+      "He moved the Senate to another city"
+     ],
+     "context": "Nero also had food brought in and cut the price of grain. But a rumor spread, Tacitus says, that he had sung about the fall of Troy while the city burned. He did love to sing and to play the lyre, a kind of small harp; the first fiddles in Europe were made more than 800 years after him. After the fire, Tacitus says, Nero had Christians in Rome put to death."
+    },
+    "why": "The stem hinted only that Nero was better than the story, so carrying water fitted as well as the gardens, and his bad name fitted the shut gates. What Tacitus says is now told, and the question asks for the fact that sinks the old story; the stem rules out the other three. (Key changed.)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem hints only that Nero was better than the story, so carrying water fits as well as the gardens, and his bad name points to the shut gates. Tell what he came back to: 'The fire burned for days, and crowds who had lost everything were sleeping among the tombs outside the city.' Then ask what he did for them."
+  }
+ },
+ "231fc80e03": {
+  "first": {
+   "question": "Hadrian became emperor in AD 117, when Rome ruled more land than ever before. The emperor before him had just conquered Mesopotamia, the rich land between the Tigris and the Euphrates. What did Hadrian do about Mesopotamia?",
+   "answer": "He pulled his armies out",
+   "choices": [
+    "He pulled his armies out",
+    "He moved his capital there",
+    "He settled his old soldiers there",
+    "He used it to attack India"
+   ],
+   "context": "Hadrian wanted borders that Rome could hold, not more conquests, and he made the Euphrates the edge of the empire again. In Britain his soldiers built a wall 73 miles long from coast to coast, Hadrian's Wall, to mark the edge there. He spent more than half of his reign away from Italy, going from one province to the next."
+  },
+  "first_hash": "ca666cdc6d",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "ca666cdc6d",
+    "was": {
+     "question": "Hadrian became emperor in AD 117, when Rome ruled more land than ever before. The emperor before him had just conquered Mesopotamia, the rich land between the Tigris and the Euphrates. What did Hadrian do about Mesopotamia?",
+     "answer": "He pulled his armies out",
+     "choices": [
+      "He pulled his armies out",
+      "He moved his capital there",
+      "He settled his old soldiers there",
+      "He used it to attack India"
+     ],
+     "context": "Hadrian wanted borders that Rome could hold, not more conquests, and he made the Euphrates the edge of the empire again. In Britain his soldiers built a wall 73 miles long from coast to coast, Hadrian's Wall, to mark the edge there. He spent more than half of his reign away from Italy, going from one province to the next."
+    },
+    "why": "Everything in the stem said to keep a rich land just won. It now tells the revolt, what he did there and the wall in Britain, and asks what both were for, which is what the reader was left asking. (Key changed.)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Everything in the stem says keep it. Tell the trouble: 'Its people had already risen against Rome, there were revolts elsewhere too, and Hadrian thought that the empire had more land than its armies could hold.' Or ask why he left it."
+  }
+ }
+}

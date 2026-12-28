@@ -62,5 +62,112 @@
   "verdict": "clear",
   "needs": "none",
   "batch": "s1_b07"
+ },
+ "05f536b202": {
+  "retell": "Nanni paid a merchant for good copper, was offered bad copper, and complained by letter; the letter turned up in a ruined house with other angry letters to the same merchant.",
+  "guessed": [
+   "That letters stay with the person who received them, which is the thinking the question wants"
+  ],
+  "could_be": [
+   "Ea-nasir's, the merchant's"
+  ],
+  "fits": {
+   "Nanni's": "no, because he sent his letter away, and the other buyers' letters would not be at his house",
+   "Another buyer's": "no, because one buyer would not have the letters of all the others",
+   "Ea-nasir's": "yes: every letter there was sent to him",
+   "The messenger's": "no, because he only carried Nanni's letter and not the others"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "93667cc879": {
+  "retell": "A king of Assyria in the 600s BC was proud that he could read ancient texts and had his men build him a huge library of clay tablets at Nineveh.",
+  "guessed": [
+   "Where Assyria was (not said; does not matter for the name)"
+  ],
+  "could_be": [
+   "Ashurbanipal",
+   "Sennacherib, if a reader knows only that he too ruled from Nineveh in the 600s BC"
+  ],
+  "fits": {
+   "Ashurbanipal": "yes: the king with the library",
+   "Hammurabi": "no, because he was king of Babylon and lived a thousand years earlier",
+   "Sennacherib": "no, though he too ruled Assyria from Nineveh in the 600s BC; the library settles it for one who has met it",
+   "Nebuchadnezzar": "no, because he was king of Babylon"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "ed38437cec": {
+  "retell": "Hammurabi had his laws cut in stone under a picture of the god of justice, and wrote that they protected widows and orphans and also served some wider purpose.",
+  "guessed": [
+   "What kind of reason 'wider' means: wider than widows and orphans, so all the weak, or the whole land"
+  ],
+  "could_be": [
+   "So that the strong would not harm the weak",
+   "To bring justice to the whole land",
+   "To please the god Shamash, who had given them to him",
+   "So that every city in his empire would have the same laws"
+  ],
+  "fits": {
+   "To keep the strong from harming the weak": "yes: it is widows and orphans made wider",
+   "To stop his judges from taking bribes": "no, because it is narrower and not wider",
+   "To make every city pay its taxes": "no, because it has nothing to do with protecting anyone or with justice",
+   "To keep robbers off the roads": "no, because it is one narrow thing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "dc78055c1d": {
+  "retell": "Later Greek and Roman writers told of a Babylonian king's high gardens; that king left many writings boasting of his buildings; many historians doubt that the gardens existed.",
+  "guessed": [
+   "That his writings do not mention the gardens (the answer, I think)",
+   "Whether diggers have looked and found nothing"
+  ],
+  "could_be": [
+   "His own writings never mention them",
+   "Nobody has dug up any sign of them",
+   "The writers who told of them lived long after and had not seen them",
+   "Water could not be raised so high"
+  ],
+  "fits": {
+   "Nothing written in Babylon at the time mentions them": "yes: he boasted of everything else he built",
+   "No river ran close enough to water so many trees": "no, because the Euphrates is named",
+   "The stories were older than the king himself": "no, because the writers lived long after him",
+   "The king in the story never really lived": "no, because his own writings survive"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "ea3e238300": {
+  "retell": "Judah stops paying Assyria; Sennacherib invades in 701 BC and takes Lachish; the carving shows families leaving with goods; Assyria often settles conquered families far off for good.",
+  "guessed": [
+   "What the families would do where they were sent",
+   "Whether 'why did they do it' means why the kings did it or why these families went: 'they' is a little loose"
+  ],
+  "could_be": [
+   "So that they could not rise up again away from home and neighbors",
+   "To have farmers and workers where the empire needed them",
+   "To punish them and frighten others",
+   "To empty the land for Assyrians"
+  ],
+  "fits": {
+   "To save them from hunger at home": "no, because an army that conquers a city is not being kind",
+   "To hold them until a ransom was paid": "no, because they were settled for good",
+   "To make them less likely to rebel": "could be, and Judah had just rebelled",
+   "To sell them as slaves to foreign kings": "no, because they were settled inside the empire"
+  },
+  "left_asking": "none: far from home and among strangers, they would find it hard to rise together",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
  }
 }

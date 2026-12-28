@@ -1,28 +1,4 @@
 {
- "1ef92c0397": {
-  "retell": "Rome's nobles held all the offices and could lock up common men for debt; about 494 BC the common people did something that made the nobles let them have tribunes.",
-  "guessed": [
-   "What a tribune could do for the plebeians.",
-   "What the plebeians had that the nobles needed: their work and their service as soldiers."
-  ],
-  "could_be": [
-   "They walked out of the city and stopped working and fighting",
-   "They rioted or took up arms",
-   "They held a vote",
-   "They took hostages",
-   "They threatened to join an enemy"
-  ],
-  "fits": {
-   "They left Rome and camped on a hill": "could be, but I can't see from the stem why nobles would care",
-   "They held the consuls' sons hostage": "could be, it would surely make fathers agree; the stem does not rule it out",
-   "They paid the nobles a yearly tax": "no, people locked up for debts have no money to pay",
-   "They burned down the Senate's hall": "could be, angry debtors might riot, unless the stem says that no blow was struck"
-  },
-  "left_asking": "Why would the nobles give in because common people were camping on a hill?",
-  "verdict": "gap",
-  "needs": "Say what the nobles stood to lose: 'Enemies were near, and most of Rome's foot soldiers were plebeians.' Taking hostages or burning a hall also fits as told, so add that no blood was shed. The better question may be why the walkout worked.",
-  "batch": "s1_b02"
- },
  "cf6c56b98f": {
   "retell": "Roman messengers find a man working his little farm and make him dictator because an army is trapped; he wins in two weeks, gives up the power and goes home.",
   "guessed": [
@@ -60,25 +36,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b04"
- },
- "06c520a191": {
-  "retell": "In Rome only patrician priests knew the unwritten laws. The plebeians wanted them written, and about 450 BC they were put up on bronze in the Forum. I must give their name.",
-  "guessed": [
-   "That patricians are the noble families and plebeians the common people; neither word is explained."
-  ],
-  "could_be": [
-   "The Twelve Tables"
-  ],
-  "fits": {
-   "The Code of Justinian": "no, because he was an emperor nearly a thousand years later",
-   "The Edict of Milan": "no, because it let Christians worship",
-   "The Twelve Tables": "could be, and is the first written law of Rome",
-   "The Laws of Solon": "no, because he was a Greek of Athens"
-  },
-  "left_asking": "none about the answer",
-  "verdict": "thin",
-  "needs": "Say who the two sides are, in a word each: priests from the noble families, the patricians, and the common people, the plebeians. As told, a reader who has not met the words does not see what the quarrel was.",
-  "batch": "s1_b06"
  },
  "323e2b7412": {
   "retell": "Brutus, Cassius and some sixty senators stab Caesar to death in the Senate on March 15, just after he is made dictator for life. I must give the year.",
@@ -199,5 +156,48 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b10"
+ },
+ "77431c3c73": {
+  "retell": "Roman law was unwritten and known only to patrician priests. The plebeians demanded laws that all could read. About 450 BC they were engraved on bronze and set up in the Forum. What were they called?",
+  "guessed": [
+   "Nothing; I must know the name"
+  ],
+  "could_be": [
+   "The Twelve Tables",
+   "The Code of Hammurabi, if I am careless about place",
+   "The Roman constitution"
+  ],
+  "fits": {
+   "The Laws of Solon": "no, because Solon was Greek",
+   "The Edict of Milan": "no, because that was about Christians, centuries later",
+   "The Twelve Tables": "could be; tables are the tablets set up in the Forum",
+   "The Code of Justinian": "no, because he was an emperor nearly a thousand years later"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "db53fae7a6": {
+  "retell": "Early Rome is often at war; nobles hold every office and commoners can be locked up for debt; about 494 BC the plebeians walk out and camp peacefully on a hill; the patricians give them tribunes.",
+  "guessed": [
+   "That the plebeians were most of the soldiers and workers: the first sentence hints at war but the stem never says who fought"
+  ],
+  "could_be": [
+   "Rome could not fight its wars without them",
+   "Nobody was left to do the work",
+   "They feared the plebeians would attack",
+   "They felt sorry or saw that it was just"
+  ],
+  "fits": {
+   "Most of Rome's judges were plebeians": "no, because patricians held all the high offices",
+   "Most of Rome's soldiers were plebeians": "could be, and the wars with neighbors make it matter",
+   "The plebeians were burning farms": "no, because they attacked no one",
+   "The plebeians had taken Rome's gold": "no, because they took only what they needed to live"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
  }
 }

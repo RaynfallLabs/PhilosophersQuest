@@ -71,42 +71,6 @@
    "needs": "Give the evidence that rules out storage and plain bathing: 'The city had hundreds of wells, and most houses had a washing place of their own. The pool stood apart from the homes, on a high mound among the great public buildings.'"
   }
  },
- "22d8c39ae3": {
-  "first": {
-   "question": "A people who called themselves Aryans moved into northern India after the great cities on the Indus had begun to empty. More than 3,000 years ago they made over a thousand hymns to their gods in Sanskrit, called the Rig Veda. Teachers passed the hymns on by ear for hundreds of years. How did students make sure that nothing was lost or changed?",
-   "answer": "They said words forward and backward",
-   "choices": [
-    "They tied a knot in a cord for each line",
-    "They said words forward and backward",
-    "They beat a drum once for each word",
-    "They drew a small picture for each hymn"
-   ],
-   "context": "Students learned every line by heart. Then they practiced its words in pairs, first and second, second and first, first and second again, so that a slip would show. The hymns were already very old when anyone wrote them down, and they are still chanted in India today."
-  },
-  "first_hash": "079f23e84a",
-  "steps": [
-   {
-    "round": "t1",
-    "from": "079f23e84a",
-    "was": {
-     "question": "A people who called themselves Aryans moved into northern India after the great cities on the Indus had begun to empty. More than 3,000 years ago they made over a thousand hymns to their gods in Sanskrit, called the Rig Veda. Teachers passed the hymns on by ear for hundreds of years. How did students make sure that nothing was lost or changed?",
-     "answer": "They said words forward and backward",
-     "choices": [
-      "They tied a knot in a cord for each line",
-      "They said words forward and backward",
-      "They beat a drum once for each word",
-      "They drew a small picture for each hymn"
-     ],
-     "context": "Students learned every line by heart. Then they practiced its words in pairs, first and second, second and first, first and second again, so that a slip would show. The hymns were already very old when anyone wrote them down, and they are still chanted in India today."
-    },
-    "why": "The drill was an odd detail that nobody could reason to. It is told now, with the belief that made every sound matter, and the question asks what it was for. KEY CHANGED; the card's sentence already teaches it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that students used nothing but voice and memory, and that they learned each line in several set orders so that a slip in one would show up against another. Without that, a drumbeat for each word or a knot for each line is just as good a guess."
-  }
- },
  "e49a5f6ffc": {
   "first": {
    "question": "King Ashoka of India conquered Kalinga, a land on the east coast, about 260 BC. Like many ancient kings, he had words about his war carved in stone. They can still be seen on rocks in far parts of what was once his empire. What did he count in them?",
@@ -177,6 +141,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing in the stem points to a son over an uncle, a doctor or a general, and it does not even say that the monk was tied to Ashoka. Give a hint such as 'He had grown up in Ashoka's palace and might have ruled after him, but he had become a monk'; or ask a better question, such as which faith the monk brought."
+  }
+ },
+ "518570f288": {
+  "first": {
+   "question": "A people who called themselves Aryans moved into northern India after the great cities on the Indus had begun to empty. More than 3,000 years ago they made over a thousand hymns to their gods in Sanskrit, called the Rig Veda. Teachers passed the hymns on by ear for hundreds of years. How did students make sure that nothing was lost or changed?",
+   "answer": "They said words forward and backward",
+   "choices": [
+    "They tied a knot in a cord for each line",
+    "They said words forward and backward",
+    "They beat a drum once for each word",
+    "They drew a small picture for each hymn"
+   ],
+   "context": "Students learned every line by heart. Then they practiced its words in pairs, first and second, second and first, first and second again, so that a slip would show. The hymns were already very old when anyone wrote them down, and they are still chanted in India today."
+  },
+  "first_hash": "079f23e84a",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "079f23e84a",
+    "was": {
+     "question": "A people who called themselves Aryans moved into northern India after the great cities on the Indus had begun to empty. More than 3,000 years ago they made over a thousand hymns to their gods in Sanskrit, called the Rig Veda. Teachers passed the hymns on by ear for hundreds of years. How did students make sure that nothing was lost or changed?",
+     "answer": "They said words forward and backward",
+     "choices": [
+      "They tied a knot in a cord for each line",
+      "They said words forward and backward",
+      "They beat a drum once for each word",
+      "They drew a small picture for each hymn"
+     ],
+     "context": "Students learned every line by heart. Then they practiced its words in pairs, first and second, second and first, first and second again, so that a slip would show. The hymns were already very old when anyone wrote them down, and they are still chanted in India today."
+    },
+    "why": "The drill was an odd detail that nobody could reason to. It is told now, with the belief that made every sound matter, and the question asks what it was for. KEY CHANGED; the card's sentence already teaches it."
+   },
+   {
+    "round": "t5",
+    "from": "22d8c39ae3",
+    "was": {
+     "question": "A people who called themselves Aryans made over a thousand hymns to their gods in northern India, more than 3,000 years ago. For centuries nobody wrote them down. Teachers passed them on to students by ear, and they believed that the power of a hymn lay in its exact sound. A student first learned each line as it was. Then he took its words two at a time and said them forward, then backward, then forward once more. What was the backward part for?",
+     "answer": "To make any mistake show up",
+     "choices": [
+      "To keep the words a secret",
+      "To make any mistake show up",
+      "To turn a blessing into a curse",
+      "To make the hymn easier to sing"
+     ],
+     "context": "Each way of saying a line could be checked against the others, so a word that was dropped or changed in one of them would not fit the rest. The hymns are called the Rig Veda. They were already very old when anyone wrote them down, and they are still chanted in India today."
+    },
+    "why": "the danger that the backward part guards against was missing"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that students used nothing but voice and memory, and that they learned each line in several set orders so that a slip in one would show up against another. Without that, a drumbeat for each word or a knot for each line is just as good a guess."
   }
  }
 }

@@ -19,54 +19,6 @@
   "needs": "",
   "batch": "s1_b03"
  },
- "162fa3eb39": {
-  "retell": "Pericles builds the Parthenon and his rivals complain about where much of the money came from; I am asked which money that was.",
-  "guessed": [
-   "That Athens led a league of other cities that paid it money; nothing says so",
-   "Why the rivals minded: was it stolen, borrowed, or somebody else's?"
-  ],
-  "could_be": [
-   "money the allied cities paid for defence against Persia",
-   "a tax on the citizens of Athens",
-   "treasure taken from Persia",
-   "silver from the city's mines",
-   "gold from the temples"
-  ],
-  "fits": {
-   "Money that judges had collected from rich men in fines": "could be, unless the stem says the money was not the city's own; rich rivals would grumble at that",
-   "Money that allied cities had paid for their defense": "could be, but the stem never says that Athens had allies who paid it",
-   "Money that the city had kept for dead soldiers' sons": "could be, and rivals would surely complain of it",
-   "Money that visitors had given to the oracle at Delphi": "could be, unless I know that Delphi was not Athens's to rob"
-  },
-  "left_asking": "Why were other cities paying Athens for their defense, and against whom?",
-  "verdict": "gap",
-  "needs": "Say that Athens led a league of Greek cities against Persia, which sent it money every year for ships and soldiers, and that the rivals said the money was not Athens's to spend. Then ask why the rivals called the temple shameful.",
-  "batch": "s1_b03"
- },
- "b3394ac6df": {
-  "retell": "Little Melos offers Athens friendship if it may stay out of the war with Sparta; Athens says no, takes it, kills the men and sells the rest; why did it refuse the offer?",
-  "guessed": [
-   "That Athens ruled other islands that were watching",
-   "Why a friendly neutral was no good to Athens"
-  ],
-  "could_be": [
-   "it would make Athens look weak to the islands it ruled",
-   "Athens wanted the island's land or money",
-   "Athens thought Melos was secretly helping Sparta",
-   "Athens needed its harbour or ships",
-   "Athens said everyone must take a side"
-  ],
-  "fits": {
-   "A free Melos would sell its grain to Sparta": "could be, that is a sound reason in a war; the stem would have to say that Athens did not fear Melos itself",
-   "Melos had gold mines that Athens wanted": "could be, unless I know that Melos had none",
-   "A free Melos would make Athens look weak": "could be, but weak to whom? The stem never says that Athens ruled other islands",
-   "Melos had refused to help Greece against Persia": "could be, unless I know that Melos did help"
-  },
-  "left_asking": "Weak in whose eyes? One small island hardly matters unless others are watching.",
-  "verdict": "gap",
-  "needs": "Say that Athens ruled most of the islands of that sea and made them pay it money every year, and that Melos was one of the few still free. Without it, grain for Sparta or gold mines are just as good a reason.",
-  "batch": "s1_b03"
- },
  "96f4aa685c": {
   "retell": "An Athenian persuades his city to attack Syracuse, is called home to be tried for mocking the gods, and runs to Sparta, the enemy, to help it.",
   "guessed": [
@@ -85,29 +37,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b01"
- },
- "717827d190": {
-  "retell": "Athens owns the silver mines, and chained slaves dig there. Nicias, a rich general, has a thousand slaves at the mines. I am asked how that made him money.",
-  "guessed": [
-   "How the mines were run: if Athens owned them, who worked them and kept the silver? The stem does not say that Athens leased them to other men.",
-   "Whether the thousand slaves were his own property; 'had' suggests it."
-  ],
-  "could_be": [
-   "He hired the slaves out to other men who ran the mines, at so much a day each",
-   "He leased a mine and sold the silver that they dug",
-   "Athens paid him a share of the silver",
-   "He bought and sold slaves there"
-  ],
-  "fits": {
-   "He had them strike coins for other cities": "no, because the stem has the slaves digging in the mines",
-   "He let them buy their freedom, bit by bit": "no, because chained men in a tunnel have nothing to pay with",
-   "He rented them out, each for a coin a day": "could be, and it fits a man who owns slaves but not the mine",
-   "He was paid for each new vein that they found": "could be, unless the stem says who ran the mines; Athens owned them and might pay for a find"
-  },
-  "left_asking": "Rented them out to whom, if Athens owned the mines?",
-  "verdict": "thin",
-  "needs": "Say how the mines were run: Athens leased the tunnels to private men, who kept the silver but had to find their own diggers. Then the reader sees who would pay Nicias, and why he was not paid for new veins.",
-  "batch": "s1_b06"
  },
  "9c7f10c453": {
   "retell": "Athens and Sparta go to war. Pericles brings all the country people inside the walls of Athens, leaves the farms to the Spartans and feeds the city by ship. I am asked what happened in the city the next year.",
@@ -131,74 +60,111 @@
   "needs": "",
   "batch": "s1_b05"
  },
- "f04893130d": {
-  "retell": "Sparta fought Athens but was weak at sea. In 405 BC its commander Lysander took the Athenian fleet, grain could not get in, and Athens gave up. Some foreign power had paid for the ships.",
+ "aabd5ff809": {
+  "retell": "Thucydides, a general of Athens, was banished for twenty years for coming too late to save a town, while the war he was writing about went on; he said that exile helped his book.",
   "guessed": [
-   "Which war this is; it is only called 'the war'",
-   "Who was fighting whom, which I had to work out from the rest",
-   "Why any foreign power would pay for Sparta's ships"
+   "Where he lived in exile and whom he could meet there",
+   "Whether he could go among the Spartans"
+  ],
+  "could_be": [
+   "He could see and ask both sides, the Spartans' too",
+   "He had time and quiet to write",
+   "He could write the truth about Athens without fear",
+   "He could travel to the places where they fought"
+  ],
+  "fits": {
+   "He could command more battles himself": "no, because he had been banished",
+   "He could watch the war from inside Athens": "no, because he had been sent out of Athens",
+   "He could copy what older writers had said": "no, because he was writing about his own time and asked people who had been there",
+   "He could spend time with both sides": "yes: no longer in Athens' army, he could go to the others too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "fb1648856f": {
+  "retell": "Athens and Sparta were once allies under Sparta's lead; Athens then grew a great fleet and took silver from over a hundred cities; war came in 431 BC, and a writer named a hidden cause.",
+  "guessed": [
+   "Nothing: the change in who was strongest is told"
+  ],
+  "could_be": [
+   "Sparta feared Athens' growing power",
+   "Athens wanted to rule all Greece",
+   "Sparta was jealous of Athens' silver"
+  ],
+  "fits": {
+   "Sparta feared how strong Athens had grown": "yes: Sparta once led, and now Athens had the fleet and the silver",
+   "Sparta blamed Athens for losing to Persia": "no, because they drove the Persians out",
+   "Athens had no silver left to pay for its fleet": "no, because over a hundred cities paid it every year",
+   "Athens had refused to help fight the Persians": "no, because they had fought side by side"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "cb1f54894c": {
+  "retell": "Sparta is weak at sea and Athens eats grain that comes by ship. A foreign king pays for a Spartan fleet because he wants back Greek cities in Asia that used to pay his family. With it Lysander takes the ships of Athens and wins the war. What land did the king rule?",
+  "guessed": [
+   "Nothing much; his family once taxed the Greek cities on the coast of Asia"
   ],
   "could_be": [
    "Persia",
-   "Egypt",
-   "Macedon",
-   "Carthage or Syracuse, if I did not know"
+   "Lydia, if I only remember Croesus"
   ],
   "fits": {
-   "Carthage": "could be, unless I know that it was busy far off in the west; the stem does not help",
-   "Macedon": "could be, unless I know that it was still small; it had timber for ships",
-   "Persia": "could be, because it was rich and had old scores with Athens, but I had to bring that myself",
-   "Egypt": "could be, unless the stem said something of the paymaster, such as that Athens had once beaten it"
+   "Persia": "could be; its kings once ruled the Greek cities of the coast of Asia",
+   "Macedon": "no, because it is in Europe and had not ruled those cities",
+   "Egypt": "no, because it never taxed the Greek cities of Asia",
+   "Assyria": "no, because it had fallen long before"
   },
-  "left_asking": "Why would Persia pay for Sparta's ships?",
-  "verdict": "thin",
-  "needs": "Name the war and say who fought whom: 'Athens and Sparta, the two strongest Greek cities, fought the Peloponnesian War for 27 years.' Then a word on the paymaster's motive: 'its king wanted back the Greek cities on his coast that Athens had taken from him.'",
-  "batch": "s1_b07"
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  },
- "6c7f550b24": {
-  "retell": "An Athenian general comes too late to save a town, is banished for twenty years and works on his history of the war. I must say how he said exile helped him.",
+ "87252bfdac": {
+  "retell": "Greek cities paid Athens ships or silver each year for defense against Persia. Pericles builds the Parthenon and his rivals call the way he paid for it an insult to all Greece. How did he pay for much of it?",
   "guessed": [
-   "Where he lived in exile",
-   "Whether he could go among the Spartans' side"
+   "That Athens held the league's silver and could reach it"
   ],
   "could_be": [
-   "He could see both sides, the Spartans' too",
-   "It gave him the time to write",
-   "It kept him safe from the fighting",
-   "He was free to blame Athens"
+   "With the league's defense money",
+   "With loot from the Persians",
+   "By taxing Athenians, though that would not insult all of Greece"
   ],
   "fits": {
-   "He could spend time with both sides": "could be: an exile might go among the Spartans, but the stem does not say that he did",
-   "He could copy the work of older writers": "no, because the war was in his own time",
-   "He could read Sparta's secret letters": "no, because no enemy would show him those",
-   "He could write without fear of Athens": "could be, unless the stem says something of where he went or whom he met; a man banished from Athens is out of its reach"
+   "With what the allies paid for their defense": "could be; that is why all of Greece was insulted",
+   "With land that the city of Athens had sold": "no, because that would be no business of the other Greeks",
+   "With fines taken from rich men in Athens": "no, because that would insult only Athenians",
+   "With a new tax on the farmers near Athens": "no, because that would insult only Athenians"
   },
-  "left_asking": "How could an Athenian general spend time with the Spartans in the middle of the war?",
-  "verdict": "gap",
-  "needs": "Say that an Athenian in Athens could not go among the enemy in wartime, and that Thucydides wanted to hear what happened from the people who were there. As told, 'write without fear of Athens' fits a banished man just as well.",
-  "batch": "s1_b09"
+  "left_asking": "none; it explains why all of Greece was insulted",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  },
- "a0e37f9a5c": {
-  "retell": "Athens and Sparta go to war after quarrels over smaller cities; an Athenian who lived through it says that the real cause was something people hardly mentioned.",
+ "ea721b6764": {
+  "retell": "Athens rules and taxes the islands round Melos. Melos, still free, offers to be friendly and stay out of the war. Athens says that its friendship would hurt more than its hatred, then destroys it. Why would friendship hurt?",
   "guessed": [
-   "What Athens and Sparta were each like before the war: nothing says that Athens had grown powerful"
+   "That the islands Athens ruled were watching and might rebel"
   ],
   "could_be": [
-   "Athens had grown so strong that Sparta was afraid",
-   "Greed for silver or trade",
-   "Athens was a democracy and Sparta was not",
-   "Old hatred between the two",
-   "The ambition of one leader"
+   "The other islands would think Athens too weak to conquer Melos",
+   "The other islands would want to be free too",
+   "Melos could spy for Sparta",
+   "A friend pays nothing"
   ],
   "fits": {
-   "Pericles wanted a war to keep his power": "could be by the stem: people would keep that quiet, too",
-   "Sparta feared how strong Athens had grown": "could be, and it is the famous line; but the stem never says that Athens had grown strong",
-   "Sparta hoped to win back a city it had lost": "no, because the stem has the quarrels over cities as the reason that people did speak of",
-   "Sparta wanted the silver mines at Laurion": "could be by the stem, though nothing in it speaks of silver"
+   "Melos would stop sending them its silver": "no, because Melos was free and sent none",
+   "They would have to make peace with Sparta": "no, because Melos asked only to stay out of the war",
+   "The islands they ruled would think them weak": "could be; if Melos may stay free, the others will ask why they may not",
+   "They would have to pay Melos every year": "no, because Melos asked for no pay"
   },
-  "left_asking": "How had Athens grown so strong, and why should Sparta fear it?",
-  "verdict": "thin",
-  "needs": "Say what had changed in the fifty years before the war: Athens had built the biggest fleet in Greece and took money from many other cities, while Sparta had been the leading power on land.",
-  "batch": "s1_b09"
+  "left_asking": "none; the islands that paid would ask why Melos did not have to",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

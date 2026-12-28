@@ -35,42 +35,6 @@
    "needs": "Say that Hatshepsut ruled Egypt as pharaoh, which the stem never does, and what Egypt wanted: 'Egypt's temples burned sweet incense every day, and it had to be bought from far away. Hatshepsut wanted Egypt to grow its own.' As it stands pepper or amber could be in the baskets, and the answer only makes me ask why."
   }
  },
- "f38a7534f3": {
-  "first": {
-   "question": "A boy of eight or nine became king of Egypt about 1332 BC under the name Tutankhaten. Within a few years he gave up that name and took the one he is known by today, Tutankhamun. What did the new name tell the people of Egypt?",
-   "answer": "That he had gone back to the old gods",
-   "choices": [
-    "That he was old enough to rule alone",
-    "That he had won his first war",
-    "That he had gone back to the old gods",
-    "That he was the true son of a king"
-   ],
-   "context": "Tutankhaten means \"living image of the Aten,\" the sun god that King Akhenaten had put above all others. Tutankhamun means \"living image of Amun,\" the great god whose name Akhenaten had cut off the walls. The boy's advisers probably made the choice for him, and the old temples were opened again."
-  },
-  "first_hash": "0a648064ce",
-  "steps": [
-   {
-    "round": "t1",
-    "from": "0a648064ce",
-    "was": {
-     "question": "A boy of eight or nine became king of Egypt about 1332 BC under the name Tutankhaten. Within a few years he gave up that name and took the one he is known by today, Tutankhamun. What did the new name tell the people of Egypt?",
-     "answer": "That he had gone back to the old gods",
-     "choices": [
-      "That he was old enough to rule alone",
-      "That he had won his first war",
-      "That he had gone back to the old gods",
-      "That he was the true son of a king"
-     ],
-     "context": "Tutankhaten means \"living image of the Aten,\" the sun god that King Akhenaten had put above all others. Tutankhamun means \"living image of Amun,\" the great god whose name Akhenaten had cut off the walls. The boy's advisers probably made the choice for him, and the old temples were opened again."
-    },
-    "why": "The stem did not say that the old gods had been put aside or that each name held a god's name. Both are told now, so only the change of god explains the change of name."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that the king before him, Akhenaten, had closed the temples of Egypt's many gods and worshipped only the Aten, and that each name carries a god's name in it. As told, a boy taking a grown man's name 'within a few years' fits just as well."
-  }
- },
  "5007d5c96c": {
   "first": {
    "question": "Ramesses II covered temple walls in Egypt with the story of his battle at Kadesh, about 1274 BC. In it his soldiers run away, and he charges 2,500 chariots alone and wins. The other side wrote about the battle too, on clay tablets. What do their tablets say of him?",
@@ -177,6 +141,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem gives a secret job and no reason for the secret, so burying the king's gold fits just as well. Add the reason: 'Robbers had broken into the pyramids of earlier kings, and Thutmose did not want the same to happen to him.'"
+  }
+ },
+ "cc85dc0957": {
+  "first": {
+   "question": "A boy of eight or nine became king of Egypt about 1332 BC under the name Tutankhaten. Within a few years he gave up that name and took the one he is known by today, Tutankhamun. What did the new name tell the people of Egypt?",
+   "answer": "That he had gone back to the old gods",
+   "choices": [
+    "That he was old enough to rule alone",
+    "That he had won his first war",
+    "That he had gone back to the old gods",
+    "That he was the true son of a king"
+   ],
+   "context": "Tutankhaten means \"living image of the Aten,\" the sun god that King Akhenaten had put above all others. Tutankhamun means \"living image of Amun,\" the great god whose name Akhenaten had cut off the walls. The boy's advisers probably made the choice for him, and the old temples were opened again."
+  },
+  "first_hash": "0a648064ce",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "0a648064ce",
+    "was": {
+     "question": "A boy of eight or nine became king of Egypt about 1332 BC under the name Tutankhaten. Within a few years he gave up that name and took the one he is known by today, Tutankhamun. What did the new name tell the people of Egypt?",
+     "answer": "That he had gone back to the old gods",
+     "choices": [
+      "That he was old enough to rule alone",
+      "That he had won his first war",
+      "That he had gone back to the old gods",
+      "That he was the true son of a king"
+     ],
+     "context": "Tutankhaten means \"living image of the Aten,\" the sun god that King Akhenaten had put above all others. Tutankhamun means \"living image of Amun,\" the great god whose name Akhenaten had cut off the walls. The boy's advisers probably made the choice for him, and the old temples were opened again."
+    },
+    "why": "The stem did not say that the old gods had been put aside or that each name held a god's name. Both are told now, so only the change of god explains the change of name."
+   },
+   {
+    "round": "t5",
+    "from": "f38a7534f3",
+    "was": {
+     "question": "An earlier king of Egypt had closed temples of the country's many gods and set the Aten, the disk of the sun, above them all. Then, about 1332 BC, a boy of eight or nine came to the throne as Tutankhaten, \"living image of the Aten.\" Within a few years he gave up that name for the one he is known by today, Tutankhamun. What did the new name tell the people of Egypt?",
+     "answer": "That he had gone back to the old gods",
+     "choices": [
+      "That he was old enough to rule alone",
+      "That the sun was now the only god",
+      "That he had gone back to the old gods",
+      "That he was the true son of a king"
+     ],
+     "context": "Tutankhamun means \"living image of Amun.\" Amun was a great old god, and the earlier king's men had cut his name off the walls. The boy's advisers probably made the choice for him, and the old temples were opened again."
+    },
+    "why": "the reader was never told who Amun was"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the king before him, Akhenaten, had closed the temples of Egypt's many gods and worshipped only the Aten, and that each name carries a god's name in it. As told, a boy taking a grown man's name 'within a few years' fits just as well."
   }
  }
 }

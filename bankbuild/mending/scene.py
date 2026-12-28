@@ -8,6 +8,7 @@ leans on its neighbors, as in the game. Every command names the bank first:
   scene <subject> next  <batch>           write the reader's next sheet; refuses until the last notes are whole
   scene <subject> check <batch>           what is missing from a reader's three files
   scene <subject> save  <batch> [...]     put the verdicts in each unit's scene.json (gate.py reads it)
+  scene <subject> show  <batch> [...]     print every question that was not clear, with what it needs
   scene <subject> score [round]           count the verdicts, by tier (of one round, or of what stands now)
 """
 from __future__ import annotations
@@ -161,6 +162,17 @@ def save(b: Bank, names: list[str]) -> None:
             write_json(b.units_dir / uid / 'scene.json', have)
 
 
+def show(b: Bank, names: list[str]) -> None:
+    for name in names:
+        got = merged(b, name)
+        for q in read_json(b.scene / f'{name}.json'):
+            v = got.get(stem_hash(q['question']), {})
+            if v.get('verdict') != 'clear':
+                print(f"\n{str(v.get('verdict')).upper()} {stem_hash(q['question'])} T{q['tier']} {q['unit']}\n{q['question']}")
+                print('  ' + ' | '.join(('*' if c == q['answer'] else '') + c for c in q['choices']))
+                print(f"  ASKS: {v.get('left_asking')}\n  NEEDS: {v.get('needs')}")
+
+
 def score(b: Bank, rnd: str | None = None) -> None:
     n: dict[int, Counter] = {t: Counter() for t in TIERS}
     for uid, q in shipping(b):
@@ -182,8 +194,8 @@ def main(argv: list[str]) -> None:
     b, cmd, args = Bank(argv[0]), argv[1], argv[2:]
     if cmd == 'batches':
         batches(b, args[0], *(int(x) for x in args[1:]))
-    elif cmd == 'save':
-        save(b, args)
+    elif cmd in ('save', 'show'):
+        {'save': save, 'show': show}[cmd](b, args)
     else:
         {'next': advance, 'check': check, 'score': score}[cmd](b, *args)
 

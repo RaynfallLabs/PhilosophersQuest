@@ -35,42 +35,6 @@
    "needs": "Name his land and his place in the line: he was king of Kush, the land up the Nile south of Egypt, and the first of its kings to make all the rulers of Egypt bow. Shabaka and Taharqa were also kings from the south who ruled Egypt, and only the date tells them apart."
   }
  },
- "f3bbd4643b": {
-  "first": {
-   "question": "The kings and queens of Kush began to raise pyramids over their tombs about 750 BC, more than 1,500 years after Egypt's Great Pyramid was built. Theirs were narrow and steep, and they stand in what is now Sudan. How does the number of Kush's pyramids compare with the number of Egypt's?",
-   "answer": "About twice as many",
-   "choices": [
-    "About a tenth as many",
-    "About half as many",
-    "About the same number",
-    "About twice as many"
-   ],
-   "context": "Sudan has more than 200 of Kush's pyramids, and Egypt has about 118. Most of Kush's are under 100 feet tall, far smaller than the famous ones at Giza. Each stood over the grave of a king, a queen or another important person."
-  },
-  "first_hash": "ac7fa64585",
-  "steps": [
-   {
-    "round": "t1",
-    "from": "ac7fa64585",
-    "was": {
-     "question": "The kings and queens of Kush began to raise pyramids over their tombs about 750 BC, more than 1,500 years after Egypt's Great Pyramid was built. Theirs were narrow and steep, and they stand in what is now Sudan. How does the number of Kush's pyramids compare with the number of Egypt's?",
-     "answer": "About twice as many",
-     "choices": [
-      "About a tenth as many",
-      "About half as many",
-      "About the same number",
-      "About twice as many"
-     ],
-     "context": "Sudan has more than 200 of Kush's pyramids, and Egypt has about 118. Most of Kush's are under 100 feet tall, far smaller than the famous ones at Giza. Each stood over the grave of a king, a queen or another important person."
-    },
-    "why": "Nothing in the stem pointed to more or to fewer. It now says that they were small, that queens and rich families had them too, and that the building went on for about 1,000 years."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The key is a count that no class teaches and nothing points to. Say that Kush went on building them for about a thousand years, small ones, for kings, queens and nobles, long after Egypt's kings had stopped; or ask why there are so many."
-  }
- },
  "404bbfb033": {
   "first": {
    "question": "Queen Amanirenas of Kush went to war with the Romans in Egypt about 25 BC, and her soldiers pulled down statues of the emperor Augustus. Archaeologists digging at Meroë in 1910 found a bronze head of him, hacked from its statue. Where had the people of Kush put it?",
@@ -177,6 +141,58 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place Aksum and the time ('Aksum, a kingdom in northeast Africa, about AD 330') and say that the coins changed because the king had taken up a new faith. As told, nothing says when or where this is, or that Frumentius had a faith to teach."
+  }
+ },
+ "655dbad679": {
+  "first": {
+   "question": "The kings and queens of Kush began to raise pyramids over their tombs about 750 BC, more than 1,500 years after Egypt's Great Pyramid was built. Theirs were narrow and steep, and they stand in what is now Sudan. How does the number of Kush's pyramids compare with the number of Egypt's?",
+   "answer": "About twice as many",
+   "choices": [
+    "About a tenth as many",
+    "About half as many",
+    "About the same number",
+    "About twice as many"
+   ],
+   "context": "Sudan has more than 200 of Kush's pyramids, and Egypt has about 118. Most of Kush's are under 100 feet tall, far smaller than the famous ones at Giza. Each stood over the grave of a king, a queen or another important person."
+  },
+  "first_hash": "ac7fa64585",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "ac7fa64585",
+    "was": {
+     "question": "The kings and queens of Kush began to raise pyramids over their tombs about 750 BC, more than 1,500 years after Egypt's Great Pyramid was built. Theirs were narrow and steep, and they stand in what is now Sudan. How does the number of Kush's pyramids compare with the number of Egypt's?",
+     "answer": "About twice as many",
+     "choices": [
+      "About a tenth as many",
+      "About half as many",
+      "About the same number",
+      "About twice as many"
+     ],
+     "context": "Sudan has more than 200 of Kush's pyramids, and Egypt has about 118. Most of Kush's are under 100 feet tall, far smaller than the famous ones at Giza. Each stood over the grave of a king, a queen or another important person."
+    },
+    "why": "Nothing in the stem pointed to more or to fewer. It now says that they were small, that queens and rich families had them too, and that the building went on for about 1,000 years."
+   },
+   {
+    "round": "t4",
+    "from": "f3bbd4643b",
+    "was": {
+     "question": "The rulers of Kush, in what is now Sudan, began to raise pyramids over their tombs about 750 BC. Theirs were narrow and steep, and most were under 100 feet tall, so each took far less stone than the great ones of Egypt. Queens had pyramids as well as kings, and in time rich families did too. The building went on for about 1,000 years. How does the number of Kush's pyramids compare with Egypt's?",
+     "answer": "About twice as many",
+     "choices": [
+      "About a tenth as many",
+      "About half as many",
+      "About the same number",
+      "About twice as many"
+     ],
+     "context": "Sudan has more than 200 of Kush's pyramids, and Egypt has about 118. Because they were small, many could stand side by side in one burial ground. The Great Pyramid of Egypt was already about 1,800 years old when Kush began to build."
+    },
+    "why": "Egypt's side of the comparison was missing"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The key is a count that no class teaches and nothing points to. Say that Kush went on building them for about a thousand years, small ones, for kings, queens and nobles, long after Egypt's kings had stopped; or ask why there are so many."
   }
  }
 }

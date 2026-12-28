@@ -71,42 +71,6 @@
    "needs": "Three weeks also fits, at about 75 miles a day. Give the reader the means to work it out: 'The message never stopped, day or night, and could cover more than 200 miles between one sunrise and the next.'"
   }
  },
- "e534dcf2cc": {
-  "first": {
-   "question": "King Darius began a great hall at Persepolis, and carvers covered its stairs with figures of people from 23 nations of his empire. Each group wore the clothes of its own land. How did the carvers show these conquered peoples?",
-   "answer": "Bringing gifts, led by the hand",
-   "choices": [
-    "Kneeling, with ropes on their necks",
-    "Riding to war, with bows drawn",
-    "Hauling stone, with bent backs",
-    "Bringing gifts, led by the hand"
-   ],
-   "context": "No one on the stairs is bound. That was the empire as its kings wanted it seen, with every people glad to serve. When provinces rebelled Darius crushed them, and on a cliff at Behistun he had nine captives carved with ropes around their necks."
-  },
-  "first_hash": "9bd5c5267b",
-  "steps": [
-   {
-    "round": "t1",
-    "from": "9bd5c5267b",
-    "was": {
-     "question": "King Darius began a great hall at Persepolis, and carvers covered its stairs with figures of people from 23 nations of his empire. Each group wore the clothes of its own land. How did the carvers show these conquered peoples?",
-     "answer": "Bringing gifts, led by the hand",
-     "choices": [
-      "Kneeling, with ropes on their necks",
-      "Riding to war, with bows drawn",
-      "Hauling stone, with bent backs",
-      "Bringing gifts, led by the hand"
-     ],
-     "context": "No one on the stairs is bound. That was the empire as its kings wanted it seen, with every people glad to serve. When provinces rebelled Darius crushed them, and on a cliff at Behistun he had nine captives carved with ropes around their necks."
-    },
-    "why": "'These conquered peoples' pointed to the ropes and nothing ruled them out. The odd fact (no ropes, gifts, led by the hand) is told against what other kings carved, and the question asks what it meant. KEY CHANGED; the card already teaches it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that kings of Assyria before him had carved beaten peoples bound or dying, and that Darius wanted his empire to look like one that its peoples were glad to serve. 'These conquered peoples' alone points to the ropes, and nothing in the stem rules them out."
-  }
- },
  "59501cecf1": {
   "first": {
    "question": "Clerks at Persepolis wrote on clay tablets what the workers of King Darius were given in grain and wine, women as well as men. A woman who had just had a baby got a special ration, and some mothers got twice as much as others. What made the difference?",
@@ -177,6 +141,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Reading, swimming and obeying the king all fit, and nothing hints that the third thing is not a skill. Add what Herodotus says of the Persians: 'They thought it shameful to owe money, he said, because a man in debt is sure to do something worse', or say that the third was a matter of honor."
+  }
+ },
+ "eed053a8e5": {
+  "first": {
+   "question": "King Darius began a great hall at Persepolis, and carvers covered its stairs with figures of people from 23 nations of his empire. Each group wore the clothes of its own land. How did the carvers show these conquered peoples?",
+   "answer": "Bringing gifts, led by the hand",
+   "choices": [
+    "Kneeling, with ropes on their necks",
+    "Riding to war, with bows drawn",
+    "Hauling stone, with bent backs",
+    "Bringing gifts, led by the hand"
+   ],
+   "context": "No one on the stairs is bound. That was the empire as its kings wanted it seen, with every people glad to serve. When provinces rebelled Darius crushed them, and on a cliff at Behistun he had nine captives carved with ropes around their necks."
+  },
+  "first_hash": "9bd5c5267b",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "9bd5c5267b",
+    "was": {
+     "question": "King Darius began a great hall at Persepolis, and carvers covered its stairs with figures of people from 23 nations of his empire. Each group wore the clothes of its own land. How did the carvers show these conquered peoples?",
+     "answer": "Bringing gifts, led by the hand",
+     "choices": [
+      "Kneeling, with ropes on their necks",
+      "Riding to war, with bows drawn",
+      "Hauling stone, with bent backs",
+      "Bringing gifts, led by the hand"
+     ],
+     "context": "No one on the stairs is bound. That was the empire as its kings wanted it seen, with every people glad to serve. When provinces rebelled Darius crushed them, and on a cliff at Behistun he had nine captives carved with ropes around their necks."
+    },
+    "why": "'These conquered peoples' pointed to the ropes and nothing ruled them out. The odd fact (no ropes, gifts, led by the hand) is told against what other kings carved, and the question asks what it meant. KEY CHANGED; the card already teaches it."
+   },
+   {
+    "round": "t2",
+    "from": "e534dcf2cc",
+    "was": {
+     "question": "King Darius of Persia began a great hall at Persepolis about 518 BC. Many kings before him, in Egypt and elsewhere, had their beaten enemies carved in stone as prisoners tied with ropes. On the stairs of this hall are people from 23 nations that Persia ruled, and nobody is tied. They wear the clothes of their own lands and bring the king gifts, and a court official leads each group in by the hand. What were the carvings meant to say about these peoples?",
+     "answer": "They were glad to serve the king",
+     "choices": [
+      "They had all become Persians",
+      "They lived in fear of the king",
+      "They were free to rule themselves",
+      "They were glad to serve the king"
+     ],
+     "context": "The stairs show the empire as its kings wanted it seen. The peoples were not always glad. When provinces rebelled Darius crushed them, and on a cliff at Behistun he had nine captives carved with ropes around their necks."
+    },
+    "why": "'free to rule themselves' stood open"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that kings of Assyria before him had carved beaten peoples bound or dying, and that Darius wanted his empire to look like one that its peoples were glad to serve. 'These conquered peoples' alone points to the ropes, and nothing in the stem rules them out."
   }
  }
 }

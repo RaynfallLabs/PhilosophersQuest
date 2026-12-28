@@ -119,5 +119,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b10"
+ },
+ "8295779db6": {
+  "retell": "The Maya cities in the forest emptied over 1,000 years ago because of drought, war and crowding. Many people died and many moved away. What has become of the Maya since?",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Millions of Maya still live in Mexico and Central America",
+   "They mixed into other peoples and lost their language",
+   "The Spanish wiped them out later"
+  ],
+  "fits": {
+   "They moved again and became the Aztec": "no, because the Aztec were another people from the north",
+   "They died out in the years that followed": "no, because many had moved to other Maya towns",
+   "They moved south and became the Inca": "no, because the Inca lived far off in Peru",
+   "They still live in the region today": "could be; many had moved to towns nearby and lived on"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "655c94fed3": {
+  "retell": "The Maya wrote numbers with a dot for one, a bar for five and a shell. Rows went up by twenties. Twenty is a dot in the second row and a shell in the bottom one. What is a shell?",
+  "guessed": [
+   "Nothing; one twenty and nothing more"
+  ],
+  "could_be": [
+   "Zero"
+  ],
+  "fits": {
+   "Nineteen": "no, because twenty and nineteen is thirty-nine",
+   "Zero": "could be; twenty and nothing is twenty",
+   "Ten": "no, because that would make thirty",
+   "Twenty": "no, because that would make forty"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

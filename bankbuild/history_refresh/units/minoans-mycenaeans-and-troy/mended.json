@@ -1,0 +1,110 @@
+{
+ "ab2ade45d7": {
+  "first": {
+   "question": "Arthur Evans, an archaeologist, had dug up clay tablets at Knossos, on the island of Crete, that no one could read. Michael Ventris was fourteen when Evans showed him and his schoolmates the finds. Ventris became an architect, but he kept working on the puzzle, and in 1952 he solved it. The answer astonished him. What language were the tablets in?",
+   "answer": "Greek",
+   "choices": [
+    "Minoan",
+    "Greek",
+    "Etruscan",
+    "Phoenician"
+   ],
+   "context": "Evans had held that the language was not Greek, and Ventris had expected something like Etruscan, a lost language of Italy. The script is now called Linear B, and its lists of sheep, wool and chariot wheels proved that the Mycenaeans, who had taken over Knossos, spoke an early kind of Greek. An older script from Crete still cannot be read."
+  },
+  "first_hash": "60950a51ec",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "60950a51ec",
+    "was": {
+     "question": "Arthur Evans, an archaeologist, had dug up clay tablets at Knossos, on the island of Crete, that no one could read. Michael Ventris was fourteen when Evans showed him and his schoolmates the finds. Ventris became an architect, but he kept working on the puzzle, and in 1952 he solved it. The answer astonished him. What language were the tablets in?",
+     "answer": "Greek",
+     "choices": [
+      "Minoan",
+      "Greek",
+      "Etruscan",
+      "Phoenician"
+     ],
+     "context": "Evans had held that the language was not Greek, and Ventris had expected something like Etruscan, a lost language of Italy. The script is now called Linear B, and its lists of sheep, wool and chariot wheels proved that the Mycenaeans, who had taken over Knossos, spoke an early kind of Greek. An older script from Crete still cannot be read."
+    },
+    "why": "The stem never said what anyone had expected, so nothing explained the surprise and every choice fitted. It now tells what Evans believed and what the tablets were, and asks what the Greek showed. (Key changed.)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what everyone expected: Evans had insisted that the people of the palace were not Greeks and had a language of their own, and Ventris himself had long believed that it was kin to Etruscan. That rules out two of the choices and explains the surprise."
+  }
+ },
+ "e4e607b557": {
+  "first": {
+   "question": "Homer told how the Greeks fought for ten years to take the city of Troy. Archaeologists digging on the hill where Troy stood, in what is now Turkey, found that a city there burned about 1200 BC. Historians still argue over whether Homer's war ever happened. What lay in the burned ruins that makes some of them think an army attacked?",
+   "answer": "Arrowheads and sling stones",
+   "choices": [
+    "Helmets and bronze shields",
+    "Chariot wheels and horse bits",
+    "Arrowheads and sling stones",
+    "Ladders and a battering ram"
+   ],
+   "context": "Nothing shows whose army it was. No one has found a trace of a wooden horse, or any writing from that time that tells of Helen or of Homer's Achilles. A real war may lie behind the tale, or may not."
+  },
+  "first_hash": "bd4d5d4724",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "bd4d5d4724",
+    "was": {
+     "question": "Homer told how the Greeks fought for ten years to take the city of Troy. Archaeologists digging on the hill where Troy stood, in what is now Turkey, found that a city there burned about 1200 BC. Historians still argue over whether Homer's war ever happened. What lay in the burned ruins that makes some of them think an army attacked?",
+     "answer": "Arrowheads and sling stones",
+     "choices": [
+      "Helmets and bronze shields",
+      "Chariot wheels and horse bits",
+      "Arrowheads and sling stones",
+      "Ladders and a battering ram"
+     ],
+     "context": "Nothing shows whose army it was. No one has found a trace of a wooden horse, or any writing from that time that tells of Helen or of Homer's Achilles. A real war may lie behind the tale, or may not."
+    },
+    "why": "Helmets or a ram in the ruins would have pointed to an army just as well. The finds are now told, and the question asks what they show and what they do not. (Key changed.)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Helmets, chariot gear or a ram in the ruins would point to an army just as well, and nothing tells me which was found. Point to it: 'A fire can start by accident. But small weapons that an enemy sends flying over a wall lay in the ruins', or ask why the find suggests an attack and not an accident."
+  }
+ },
+ "83f61f3e01": {
+  "first": {
+   "question": "The palaces of the Mycenaeans were destroyed about 1200 BC, several of them by fire, and no one is sure why. Many towns in Greece were left empty. The people who lived on there also lost a skill, and it did not come back for about 400 years. What had they forgotten?",
+   "answer": "How to write",
+   "choices": [
+    "How to work metal",
+    "How to write",
+    "How to build ships",
+    "How to use a potter's wheel"
+   ],
+   "context": "Only a small number of palace clerks had known how to write, and when the palaces fell their work ended. Historians have called the next few hundred years the Dark Age of Greece. People still worked metal, shaped pots on a wheel and built ships, but they made less and lived in smaller villages."
+  },
+  "first_hash": "72e222033d",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "72e222033d",
+    "was": {
+     "question": "The palaces of the Mycenaeans were destroyed about 1200 BC, several of them by fire, and no one is sure why. Many towns in Greece were left empty. The people who lived on there also lost a skill, and it did not come back for about 400 years. What had they forgotten?",
+     "answer": "How to write",
+     "choices": [
+      "How to work metal",
+      "How to write",
+      "How to build ships",
+      "How to use a potter's wheel"
+     ],
+     "context": "Only a small number of palace clerks had known how to write, and when the palaces fell their work ended. Historians have called the next few hundred years the Dark Age of Greece. People still worked metal, shaped pots on a wheel and built ships, but they made less and lived in smaller villages."
+    },
+    "why": "By the stem any skill could have been lost. It now says which one, and asks what the reader was left asking: how a whole people can forget it. (Key changed.)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that only a few clerks in the palaces had the skill, and that they used it to keep the kings' lists of goods. That explains how it could be lost with the palaces, and sets it apart from metalwork, ships and pots, which villagers went on making."
+  }
+ }
+}

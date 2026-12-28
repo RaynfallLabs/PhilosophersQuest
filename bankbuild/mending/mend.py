@@ -3,6 +3,7 @@ Every command names the bank first:
 
   mend <subject> plan  <round> [per]       write packets and briefs for every unit with a question to mend
   mend <subject> try   <round> <unit> ...  run every gate on a mender's file; changes nothing
+  mend <subject> show  <round> <unit> ...  print what a mender did, before and now
   mend <subject> apply <round> <unit> ...  the same, then write final.json, card.json and mended.json
   mend <subject> polish <round> <file>     the lead's own small rewordings, [[hash, old words, new words, why], ...],
                                            as a round; `card:<unit>` in place of the hash rewords a card
@@ -159,6 +160,19 @@ def check(b: Bank, rnd: str, uids: list[str]) -> dict[str, tuple]:
     return ok
 
 
+def show(b: Bank, rnd: str, uids: list[str]) -> None:
+    for uid in uids:
+        was = {q['hash']: q for q in read_json(path(b, rnd, uid, 'in'))['mend']}
+        out = read_json(path(b, rnd, uid, 'out'))
+        for h, m in out['mended'].items():
+            q = was[h]
+            print(f"\n[{uid} T{q['tier']} {h}]\nWAS   {q['question']} = {q['answer']}\nNEEDS {(q.get('reader') or {}).get('needs')}")
+            print(f"NOW   {m['question']}\n  * " + ' | '.join([m['answer'], *(c for c in m['choices'] if c != m['answer'])]))
+            print(f"  > {m['context']}")
+        for h, why in (out.get('kept') or {}).items():
+            print(f'\nKEPT {h}: {why}')
+
+
 def apply(b: Bank, rnd: str, uids: list[str]) -> None:
     for uid, (qs, card, out) in check(b, rnd, uids).items():
         d = b.units_dir / uid
@@ -190,10 +204,12 @@ def polish(b: Bank, rnd: str, src: str) -> None:
     for h, *rest in read_json(ROOT / src):
         todo.setdefault(h, []).append(rest)
     units: dict[str, dict] = {}
+    was: dict[str, dict] = {}
     for uid, q in shipping(b):
         h = stem_hash(q['question'])
         if h not in todo:
             continue
+        was[h] = {k: q[k] for k in ('tier', *PARTS)}
         new, whys = {k: q[k] for k in PARTS}, []
         for old, words, why in todo.pop(h):
             text = json.dumps(new, ensure_ascii=False)
@@ -207,7 +223,7 @@ def polish(b: Bank, rnd: str, src: str) -> None:
         if key.startswith('card:'):  # a card may change with no question of its unit
             units.setdefault(key[5:], {})
     for uid, mended in units.items():
-        write_json(path(b, rnd, uid, 'in'), {'unit': uid, 'mend': [{'hash': h} for h in mended]})
+        write_json(path(b, rnd, uid, 'in'), {'unit': uid, 'mend': [{'hash': h, **was[h]} for h in mended]})
         out = {'unit': uid, 'mended': mended, 'kept': {}}
         card = b.of(uid, 'card.json')
         for old, words, _ in todo.pop(f'card:{uid}', []):
@@ -315,8 +331,8 @@ def main(argv: list[str]) -> None:
         {'plan': plan, 'checks': checks}[cmd](b, rest[0], *(int(x) for x in rest[1:]))
     elif cmd == 'cards':
         cards(b, int(rest[0]), int(rest[1]))
-    elif cmd in ('try', 'apply'):
-        {'try': check, 'apply': apply}[cmd](b, rest[0], rest[1:])
+    elif cmd in ('try', 'show', 'apply'):
+        {'try': check, 'show': show, 'apply': apply}[cmd](b, rest[0], rest[1:])
     else:
         {'take': take, 'polish': polish, 'ship': ship}[cmd](b, *rest)
 
