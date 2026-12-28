@@ -143,7 +143,7 @@
    "topic": "stolen-names-and-fake-messages",
    "strand": "ownmoney",
    "side": "abused",
-   "question": "Crystal Vaka of California got a call after work, and her phone showed the name of her bank. The caller said that somebody was stealing from her account, and that she must send her money out to keep it safe. She sent $3,500, and it went to him. American law makes a bank give back money that a thief takes out of a customer's account, if she reports it soon. But no thief had taken it, said the bank at first, for Vaka had sent it herself. Suppose that he tricks another customer into telling him her password, and with it sends himself $3,500. She tells the bank that day. What does the law say?",
+   "question": "Crystal Vaka of California got a call, and her phone showed the name of her bank. The caller said that somebody was stealing from her account, and that she must send her money out to keep it safe. She sent $3,500, and it went to him. American law makes a bank give back a customer's money if two things are true: a thief took it out, and she reported it soon. But no thief had taken it, said the bank at first, for Vaka had sent it herself. Suppose that he tricks another customer into telling him her password, and with it sends himself $3,500. She tells the bank that day. What does the law say?",
    "answer": "The bank must pay, since he sent the money",
    "choices": [
     "The bank must pay, since he used its name",
@@ -250,10 +250,6 @@
    "old_hash": "5a95c8b871",
    "why": "Judge (medium, tell; medium, tool): the stem told that the victim need not pay and then offered her as a choice, and the question was tagged 'used' though it keyed who bears the loss. It now keys what the signed report is good for, from two facts sourced at the revision (F48, F49). Who is out the money is told in the context."
   },
-  "fe8402c2ad": {
-   "old_hash": "de05fb426f",
-   "why": "Judge (high, two right) and scene reader (thin): the bank might also have said that nobody had proof of a call, or that they were late. The bank's reason is now told, and the question asks what it turns on, by the law's own case of a password tricked out of a customer (F51). The made-up case is another customer's, so nothing is invented about Vaka."
-  },
   "7556c00cea": {
    "old_hash": "802919ed54",
    "why": "Judge (medium, tell): the key only said again what the stem had said, and the belief worth upsetting (the money is safe while the card is in my hand) was not offered. The real case moved to the context."
@@ -261,6 +257,10 @@
   "b2c1a55141": {
    "old_hash": "7e10b006ba",
    "why": "Scene reader (GAP) and judge (high): 'A child may not see her report until she is grown' fitted the stem as well as the key did, and the stem hid who the thief was. The stem now tells it, and the question asks what makes a child's name easier to use for years."
+  },
+  "d0fb172274": {
+   "old_hash": "de05fb426f",
+   "why": "Judge (high, two right) and scene reader (thin): the bank might also have said that nobody had proof of a call, or that they were late. The bank's reason is now told, and the question asks what it turns on, by the law's own case of a password tricked out of a customer (F51). The made-up case is another customer's, so nothing is invented about Vaka."
   }
  },
  "added": {},

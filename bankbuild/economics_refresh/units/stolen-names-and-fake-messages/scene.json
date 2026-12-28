@@ -188,5 +188,26 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "d0fb172274": {
+  "retell": "A caller tricked Crystal Vaka into sending him $3,500 herself, and the bank at first would not pay it back since she sent it. In the second case the thief gets the password by a trick and moves the money himself, and the customer tells the bank that day.",
+  "guessed": [
+   "Whether telling somebody your password makes it your own fault in the eyes of the law. The rule as told has only two parts: a thief took it, and she told the bank soon.",
+   "What happened to Vaka in the end ('at first')."
+  ],
+  "could_be": [
+   "The bank must give it back, since the thief took it out himself and she told them soon",
+   "The bank need not, since she gave him the password (nothing in the stem says that this matters or does not)"
+  ],
+  "fits": {
+   "The bank need not pay, since the money was sent": "no, because that was the excuse when she sent it herself, and here he sent it",
+   "The bank must pay, since he sent the money": "could be: he took it out himself, and she told the bank that day, which is all that the rule asks",
+   "The bank must pay, since he used its name": "no, because the stem's rule says nothing of names",
+   "The bank need not pay, since she told him": "could be, unless the stem says that being tricked out of a password does not count against her. The rule names no such exception, so I can reason it away, but I am not sure that I have been told the whole rule"
+  },
+  "left_asking": "She gave him the password. Why does that not count against her?",
+  "verdict": "thin",
+  "needs": "I reached the answer from the rule as told, but 'she told him' still looked right, because nobody says whether the rule has other conditions. Say that the law asks only two things: whether the thief took the money out himself, and how soon she reported it. The reader must still see that using her password is taking it himself.",
+  "mended": "read before a small mend by the re-checker"
  }
 }

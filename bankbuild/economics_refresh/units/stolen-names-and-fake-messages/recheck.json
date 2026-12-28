@@ -1,0 +1,100 @@
+{
+ "unit": "stolen-names-and-fake-messages",
+ "questions": {
+  "49d1f28736": {
+   "verdict": "pass",
+   "why": "The false line is gone. 'Bank representatives will never call you and request that you provide your authentication code' is the Comptroller's own sentence, and a stray code means that the password is known.",
+   "mend": [],
+   "sources": [
+    "https://helpwithmybank.gov/about/message-from-director/past-message-2021-july/index-past-message-2021-july.html"
+   ]
+  },
+  "e2fe17b591": {
+   "verdict": "pass",
+   "why": "'Almost any number' is right: phone companies may override or block some. Nothing else changed.",
+   "mend": [],
+   "sources": [
+    "https://grokipedia.com/page/Caller_ID_spoofing"
+   ]
+  },
+  "31552683ea": {
+   "verdict": "pass",
+   "why": "The first guess (the bank's password is changed, so she is safe) now has its chance, and the key needs a step. RockYou's 32 million email addresses and passwords are confirmed; Kim is plainly supposed.",
+   "mend": [],
+   "sources": [
+    "https://www.ftc.gov/news-events/news/press-releases/2012/03/ftc-charges-security-flaws-rockyou-game-site-exposed-32-million-email-addresses-passwords",
+    "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/use-a-strong-and-separate-password-for-email"
+   ]
+  },
+  "a0bacc2887": {
+   "verdict": "pass",
+   "why": "The two choices that the stem could not shut out are gone, and each new one is a real belief that the stem answers. A freeze stops new accounts and does not protect a card already open. 'His own report' clears up the 'he'.",
+   "mend": [],
+   "sources": [
+    "https://consumer.ftc.gov/articles/what-know-about-credit-freezes-and-fraud-alerts",
+    "https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-think-i-have-been-a-victim-of-identity-theft-en-31/"
+   ]
+  },
+  "4624753bdb": {
+   "verdict": "pass",
+   "why": "The report 'subjects the person filing the report to criminal penalties if the information is false', and businesses 'can treat it as they would a police report'. The key follows by one step, the other three are false by the stem, and the tag 'used' now fits.",
+   "mend": [],
+   "sources": [
+    "https://www.ftc.gov/node/54751",
+    "https://www.law.cornell.edu/uscode/text/15/1681a"
+   ]
+  },
+  "7556c00cea": {
+   "verdict": "pass",
+   "why": "The belief worth upsetting (the money is safe while the card is in my hand) is now offered, twice over. The number and PIN let a thief take the money 'even if you still have the card itself'. The Illinois buyer and the 13 minutes are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams",
+    "https://www.tampafp.com/3-people-convicted-for-laundering-money-california"
+   ]
+  },
+  "b2c1a55141": {
+   "verdict": "pass",
+   "why": "The gap is closed: the thief is named, and the question turns on who asks for credit. Nineteen, 2001, the $100, entries from when she was 11 and the mother are confirmed. That no bill reached her is still the writer's inference from the family's lost mail, as the fact-checker noted; every account has her learning of it only from the report.",
+   "mend": [],
+   "sources": [
+    "https://fortune.com/2023/11/04/parent-stealing-child-identity-theft-fraud/",
+    "https://www.wunc.org/post/criminal-catch-identity-thief"
+   ]
+  },
+  "d0fb172274": {
+   "verdict": "pass",
+   "why": "Key and law are right: a transfer that a thief makes with a password he tricked out of her is unauthorized, and her carelessness may not be held against her. But the scene reader's thin is open: nobody says whether the rule has other conditions, so 'she told him' still looks right. The mend states the rule's two conditions; 'after work' goes to keep the stem in its budget (768 of 770).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "American law makes a bank give back money that a thief takes out of a customer's account, if she reports it soon.",
+     "new": "American law makes a bank give back a customer's money if two things are true: a thief took it out, and she reported it soon."
+    },
+    {
+     "where": "question",
+     "old": " got a call after work, and",
+     "new": " got a call, and"
+    }
+   ],
+   "sources": [
+    "https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/",
+    "https://abc7news.com/post/bank-of-america-refunds-some-victims-of-zelle-scam/11118058/",
+    "https://www.cbsnews.com/news/zelle-refunds-imposter-scam-banks"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "American law makes a bank give back money that a thief takes out of a customer's account, if she reports it soon.",
+     "new": "American law makes a bank give back a customer's money if two things are true: a thief took it out, and she reported it soon."
+    },
+    {
+     "where": "question",
+     "old": " got a call after work, and",
+     "new": " got a call, and"
+    }
+   ],
+   "was": "fe8402c2ad"
+  }
+ }
+}
