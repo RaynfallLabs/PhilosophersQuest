@@ -202,5 +202,72 @@
   "left_asking": "Does the man have enough water to last the day once half of the families are served for free?",
   "verdict": "thin",
   "needs": "The closing question asks about one day, but there are two choices for the mayor, and I did not know that it wanted an answer for each until I saw the choices. Ask: 'What is she likely to find after the order, and what after the gift?' And say how much the truck holds: 'At five dollars, his load lasts until evening' or 'He has enough for about half of the families.'"
+ },
+ "7b9893de70": {
+  "retell": "Florida needs plywood after a storm, so new sheets rose from $15 to $23 everywhere. Mr. Boyd in Ohio has forty good sheets he paid $22 for and will use someday. The lumber yard offers $20 a sheet. He does not know about the storm. What do the prices push him to do?",
+  "guessed": [
+   "That the lumber yard means to send or sell the sheets on for $23",
+   "That he is in no hurry for his shed",
+   "That he could buy sheets again later for about $15"
+  ],
+  "could_be": [
+   "Sell his sheets now and buy others when the price drops",
+   "Keep them, since $20 is less than the $22 he paid",
+   "Build the shed now"
+  ],
+  "fits": {
+   "Leave the shed for later and sell his plywood": "could be: $20 is more than the $15 that a sheet usually costs, so he can sell now and buy again later. But I had to work out that the price will drop, and he has not heard of the storm, so he cannot know that",
+   "Build the shed now, since he need not pay $23 a sheet": "could be for a careless reader, since using his own sheets saves paying $23; it is wrong only if he sees that each sheet he uses now is $20 given up",
+   "Keep the plywood, since he paid more than $20 for it": "no, because what he paid two years ago is gone either way (the idea being tested)",
+   "Go on as before, since he has all the plywood he needs": "no, because the $20 is a new offer that he did not have before"
+  },
+  "left_asking": "How is he to know that the price will come down again, if he has not heard of the storm? If new sheets stay at $23, selling at $20 is a loss to him.",
+  "verdict": "thin",
+  "needs": "Say what he can see: 'New sheets usually cost about $15 in his town, and he is in no hurry for the shed.' Then $20 is plainly a good offer, and he can buy again later. As it stands, I had to put together the $15, the $20 and the drop after other storms, and he knows nothing of the last.",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "0abadb9a26": {
+  "retell": "New York merchants sold cotton at home or shipped it to Liverpool. Before the cable they had to guess Liverpool's needs, because the news was a week or more old. After 1866 they knew the price in a day, though ships were no faster. The usual gap between the two prices shrank by a third. What did the merchants do differently?",
+  "guessed": [
+   "That sending more cotton to a city brings its price down there"
+  ],
+  "could_be": [
+   "They sent more cotton when Liverpool was short and kept it home when Liverpool had plenty",
+   "They agreed on one price by telegraph",
+   "They sold the cotton by cable before it had arrived"
+  ],
+  "fits": {
+   "They sent about the same amount every day": "could be for a careless reader: a steady flow sounds as if it would even out the prices. The stem never says how they had been sending it before",
+   "They agreed by cable on one price for both cities": "no, because the stem says each merchant acted for himself",
+   "They sent less, since there was less to gain": "could be for a stubborn reader, since a smaller gap does leave less to gain; but sending less would leave Liverpool short and the gap bigger",
+   "They sent far more on some days than on others": "could be, and it fits: a lot when Liverpool is short, little when it has plenty"
+  },
+  "left_asking": "On which days did they send more, and how did that bring the two prices together?",
+  "verdict": "thin",
+  "needs": "Say how they had sent it before: 'Not knowing, they had sent about as much one week as the next.' Then 'begun to do' has a before. The answer would satisfy more if it said when: 'They sent much when Liverpool was short, and little when it had plenty.'",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "0b05734533": {
+  "retell": "A town's tap water is bad. One man sells bottled water from a truck at $5. The mayor can order him to sell at $1, or let a brewery hand out free water to half the families beside him, which would force him down to $1. A woman comes late with one dollar. What does she find?",
+  "guessed": [
+   "That the closing question is asking about each of the two choices in turn, which it does not say",
+   "How much water the man's truck holds, and whether it would last the day at either price",
+   "That the brewery's free water would leave enough people served for his to last"
+  ],
+  "could_be": [
+   "With the order, the truck is sold out; with the brewery, water is still there for a dollar",
+   "In both cases the water is a dollar and she gets some",
+   "The man has driven off"
+  ],
+  "fits": {
+   "None after either one, since a low price draws crowds": "could be: nothing says how much the truck holds, so half of the families at a dollar a bottle might empty it too",
+   "Water after the gift, but none after the order": "could be, and it is the likeliest: the order adds buyers and no water; the gift adds water and takes away half of the buyers",
+   "Water after either one, since the price is the same": "could be only if the truck holds enough for everybody, which the stem does not say either way",
+   "Water after the order, but none after the gift": "no, because the gift adds water"
+  },
+  "left_asking": "Does the man have enough water to last the day once half of the families are served for free?",
+  "verdict": "thin",
+  "needs": "The closing question asks about one day, but there are two choices for the mayor, and I did not know that it wanted an answer for each until I saw the choices. Ask: 'What is she likely to find after the order, and what after the gift?' And say how much the truck holds: 'At five dollars, his load lasts until evening' or 'He has enough for about half of the families.'",
+  "mended": "read before a small mend by the re-checker"
  }
 }

@@ -1,0 +1,111 @@
+{
+ "unit": "profit-and-loss",
+ "questions": {
+  "87c7bcfd73": {
+   "verdict": "pass",
+   "why": "One man, and each birdhouse loses, so making more cannot help. Other shops pay the same price, so the oak is not overpriced and the sawmill gains nothing by him. Hazlitt's words are exact.",
+   "sources": [
+    "https://fee.org/resources/economics-in-one-lesson/"
+   ]
+  },
+  "82157a6ecb": {
+   "verdict": "pass",
+   "why": "The notices cover 185 workers (87 and 98), so 'nearly 200' is right, and the number is out of the choice. Fruit and vegetables, $399, April 2017 and investors' money hold. 'Those people' is clear.",
+   "sources": [
+    "https://www.warntracker.com/company/juicero",
+    "https://en.wikipedia.org/wiki/Juicero"
+   ]
+  },
+  "277a041763": {
+   "verdict": "pass",
+   "why": "The reasons are out of the choices, and the two-by-two rests on the study's own two findings: 'investment and employment growth for healthy firms fell as the percentage of zombies in the industry rose'. What the government wanted is told fairly.",
+   "sources": [
+    "https://www.chicagobooth.edu/review/zombie-lending-japan"
+   ]
+  },
+  "285ef10cec": {
+   "verdict": "pass",
+   "why": "No date is claimed for the talks, the researchers were hired, and the loss is 'at least' $250 million (counts run to $350 million). Time has the medium-priced cars at 60 percent of the market and the small-car boom overlooked.",
+   "sources": [
+    "https://time.com/archive/6888827/autos-the-250-million-flop",
+    "https://grokipedia.com/page/Edsel"
+   ]
+  },
+  "41edd1c5c6": {
+   "verdict": "pass",
+   "why": "All four choices are now set in the warehouse, and only one makes the gathering cheaper: belts that take full bags out, buying programs and cold rooms do not. Kiva made the shelf-carrying robots and none of the others.",
+   "sources": [
+    "https://www.technologyreview.com/2013/08/21/176875/mick-mountz-87/"
+   ]
+  },
+  "15657c8b2b": {
+   "verdict": "pass",
+   "why": "'A batch' is the source's word, and 10 cents, 50 cents, a dollar and 'We only want those' hold. The new wrong choice is a cost, which a good profit cannot show. The mend clears the second 'those', which the scene reader had to read twice.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "it could still buy those if it liked",
+     "new": "it could still buy them if it liked"
+    }
+   ],
+   "sources": [
+    "https://priceonomics.com/?p=4273",
+    "https://fee.org/resources/economics-in-one-lesson/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "it could still buy those if it liked",
+     "new": "it could still buy them if it liked"
+    }
+   ],
+   "was": "03a3f4d407"
+  },
+  "1d52e84ee0": {
+   "verdict": "pass",
+   "why": "The buyer's belief is now what is tested, and 1993 is told as the first under his own name. One choice is still half right: a maker can ASK any price he likes. The mend makes it the mistake that is meant, that he gets whatever he asks.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "a maker can ask any price that he likes",
+     "new": "a maker gets any price that he likes to ask"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dyson_(company)",
+    "https://www.econlib.org/library/Enc/bios/Menger.html"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "a maker can ask any price that he likes",
+     "new": "a maker gets any price that he likes to ask"
+    }
+   ],
+   "was": "1d52e84ee0"
+  },
+  "1141d277e3": {
+   "verdict": "pass",
+   "why": "It asks what a sales figure can and cannot say, and each wrong choice is something that people read into one. About $474 million in the first year; Novak's 'I didn't want to hear it' is his own. Pepsi sold it again for a short time in 2016, so the mend takes 'the last of it' out of the context.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "and early in 1994 the company shipped the last of it",
+     "new": "and by early 1994 the company had stopped making it"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crystal_Pepsi",
+    "https://www.mashed.com/111261/crystal-pepsi-flop/"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "and early in 1994 the company shipped the last of it",
+     "new": "and by early 1994 the company had stopped making it"
+    }
+   ],
+   "was": "1141d277e3"
+  }
+ }
+}
