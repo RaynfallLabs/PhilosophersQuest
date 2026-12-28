@@ -215,3 +215,23 @@ F62. QUOTATION. Aristotle, *Nicomachean Ethics* III.6 (Ross): "Now death is the 
 
 F63. Arrian, *Anabasis of Alexander* 1.9 (E. J. Chinnock's translation, Wikisource): the fall of Thebes in 335 BC was "felt by the Greeks to be a general calamity," and "all this was attributed not without probability to the avenging wrath of the deity. It seemed as if the Thebans had after a long time suffered this punishment for their betrayal of the Greeks in the Median war" (the Persian Wars). Arrian (about AD 86-160) was a Greek historian of the Roman Empire (famous-greek-puzzles F11). In plain words: the gods had punished Thebes for betraying Greece long before. (Wrong choice for Crates's reason, in place of "a citizen of the world", which Crates himself could be said to have meant, DL 6.93 and 6.98.)
    https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_I/Chapter_IX ; https://grokipedia.com/page/Arrian
+
+## Added in the mending (2026-12-27), each checked on the web now
+
+F64. QUOTATIONS. Epicurus on the sky, *Letter to Pythocles*, DL 10.100-104 (Hicks): "Thunder may be due to the rolling of wind in the hollow parts of the clouds" (one of several causes he allows); "Lightnings too happen in a variety of ways"; of thunderbolts, "Exclusion of myth is the sole condition necessary; and it will be excluded, if one properly attends to the facts." In plain words: no god sends the thunder.
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X
+
+F65. What the legends said: Zeus was "the god of the sky, thunder, lightning, law, order, and justice", and in the myths he struck down those who angered him with thunderbolts (Salmoneus, Phaethon, Odysseus's crew), "instruments of divine justice" (Grokipedia).
+   https://grokipedia.com/page/Zeus
+
+F66. Epicurus's table. DL 10.11 (Hicks): "In his correspondence he himself mentions that he was content with plain bread and water"; Diocles says of him and his friends that "they were content with half a pint of thin wine" and otherwise drank water. DL 10.7: Timocrates, a man who had left the school and turned against it, claimed "that he spent a whole mina daily on his table."
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X
+
+F67. DL 6.93 (Hicks): it was Alexander himself who "inquired whether he would like his native city to be rebuilt", and Crates answered him, "Why should it be? Perhaps another Alexander will destroy it again."
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI
+
+F68. The Cynic's bag held his food. DL 6.22 (Hicks): Diogenes "carried a wallet to hold his victuals", and some say he was the first to fold his cloak, since he slept in it; DL 6.13: a doubled cloak, a staff and a wallet were the Cynic's kit (F35). The lamp is Diogenes's (DL 6.41; diogenes-the-dog F12). (The cloak, the staff and the lamp are the wrong choices for what Pera was.)
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI
+
+F69. What was expected of Hipparchia. IEP: "women of her social class typically would have been occupied with weaving and organizing the household servants"; "Greek symposiums" were "traditionally attended only by men", yet she is "reported to have regularly attended such functions with Crates."
+   https://iep.utm.edu/hipparch/

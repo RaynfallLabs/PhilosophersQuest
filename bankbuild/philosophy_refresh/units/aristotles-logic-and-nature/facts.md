@@ -179,3 +179,6 @@ F50. GALILEO'S TEST. Galileo Galilei (1564-1642), Italian scientist, "rolled bro
 
 F51. ARISTOTLE CUT OPEN ANIMALS (setting only). He "conducted extensive dissections on numerous animal species" (Grokipedia, Aristotle's biology; aristotle-who-studied-everything F7 and F53, whose unit keys the facts about his studies). SEP (Aristotle's Biology): "explanation by reference to goals and functions is the primary form of causal explanation in biology."
    https://plato.stanford.edu/entries/aristotle-biology/ ; https://grokipedia.com/page/Aristotle's_biology
+
+F52. QUOTATION. The living sky. Aristotle, On the Heavens II.2 (Stocks): "the heaven is animate and possesses a principle of movement"; II.12: "we have been thinking of the stars as mere bodies" and "entirely inanimate; but should rather conceive them as enjoying life and action." So the sky can be moved as a living thing is, by what it loves (F30).
+   https://classics.mit.edu/Aristotle/heavens.2.ii.html

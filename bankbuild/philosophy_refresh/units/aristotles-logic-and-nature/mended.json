@@ -143,42 +143,6 @@
    "needs": "Say what he used the rule for: he cut up and studied animals, and asked of each part what it was for. With only 'a rule about nature', all four lines about nature fit."
   }
  },
- "1e8f9e9b24": {
-  "first": {
-   "question": "In the twelfth book of his Metaphysics, Aristotle asked what first sets the heavens turning. Which line did he write about it?",
-   "answer": "There is something which moves without being moved.",
-   "choices": [
-    "The soul is the first origin and moving power of all that is.",
-    "Mind ruled the rotation of the whole, so that it set it in rotation in the beginning.",
-    "But without toil he swayeth all things by the thought of his mind.",
-    "There is something which moves without being moved."
-   ],
-   "context": "Aristotle reasoned that the first mover must be eternal and itself unmoved, and that it moves the heavens not by pushing them but \"as being loved,\" as a goal draws those who long for it. Plato, in his Laws, made the self-moving soul the first source of all motion; Anaxagoras taught that Mind set the whole world spinning; and the poet Xenophanes sang of one god who, never moving, shakes all things by his thought."
-  },
-  "first_hash": "2f6bf6f535",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2f6bf6f535",
-    "was": {
-     "question": "In the twelfth book of his Metaphysics, Aristotle asked what first sets the heavens turning. Which line did he write about it?",
-     "answer": "There is something which moves without being moved.",
-     "choices": [
-      "The soul is the first origin and moving power of all that is.",
-      "Mind ruled the rotation of the whole, so that it set it in rotation in the beginning.",
-      "But without toil he swayeth all things by the thought of his mind.",
-      "There is something which moves without being moved."
-     ],
-     "context": "Aristotle reasoned that the first mover must be eternal and itself unmoved, and that it moves the heavens not by pushing them but \"as being loved,\" as a goal draws those who long for it. Plato, in his Laws, made the self-moving soul the first source of all motion; Anaxagoras taught that Mind set the whole world spinning; and the poet Xenophanes sang of one god who, never moving, shakes all things by his thought."
-    },
-    "why": "'Mind set it in rotation in the beginning' answered the old stem better than the key, and the key only raised 'how can a thing move others and not move?': the stem now tells his reasoning and his line, and asks how the unmoved mover moves the sky (NEW KEY)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Give his reasoning: he held that whatever moves is moved by something else, and that this chain cannot run back for ever. As it stands, 'Mind ... set it in rotation in the beginning' answers the stem's question better than the key does."
-  }
- },
  "52f10034cc": {
   "first": {
    "question": "In his book On the Heavens, Aristotle wrote about how heavy bodies fall. Which line did he write?",
@@ -213,6 +177,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A student who has learned that Aristotle thought heavy things seek their own place would pick the 'kindred element' line. Say that the line is about how fast bodies fall, and that Galileo later showed that it was wrong."
+  }
+ },
+ "aba13024bb": {
+  "first": {
+   "question": "In the twelfth book of his Metaphysics, Aristotle asked what first sets the heavens turning. Which line did he write about it?",
+   "answer": "There is something which moves without being moved.",
+   "choices": [
+    "The soul is the first origin and moving power of all that is.",
+    "Mind ruled the rotation of the whole, so that it set it in rotation in the beginning.",
+    "But without toil he swayeth all things by the thought of his mind.",
+    "There is something which moves without being moved."
+   ],
+   "context": "Aristotle reasoned that the first mover must be eternal and itself unmoved, and that it moves the heavens not by pushing them but \"as being loved,\" as a goal draws those who long for it. Plato, in his Laws, made the self-moving soul the first source of all motion; Anaxagoras taught that Mind set the whole world spinning; and the poet Xenophanes sang of one god who, never moving, shakes all things by his thought."
+  },
+  "first_hash": "2f6bf6f535",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2f6bf6f535",
+    "was": {
+     "question": "In the twelfth book of his Metaphysics, Aristotle asked what first sets the heavens turning. Which line did he write about it?",
+     "answer": "There is something which moves without being moved.",
+     "choices": [
+      "The soul is the first origin and moving power of all that is.",
+      "Mind ruled the rotation of the whole, so that it set it in rotation in the beginning.",
+      "But without toil he swayeth all things by the thought of his mind.",
+      "There is something which moves without being moved."
+     ],
+     "context": "Aristotle reasoned that the first mover must be eternal and itself unmoved, and that it moves the heavens not by pushing them but \"as being loved,\" as a goal draws those who long for it. Plato, in his Laws, made the self-moving soul the first source of all motion; Anaxagoras taught that Mind set the whole world spinning; and the poet Xenophanes sang of one god who, never moving, shakes all things by his thought."
+    },
+    "why": "'Mind set it in rotation in the beginning' answered the old stem better than the key, and the key only raised 'how can a thing move others and not move?': the stem now tells his reasoning and his line, and asks how the unmoved mover moves the sky (NEW KEY)."
+   },
+   {
+    "round": "q5",
+    "from": "1e8f9e9b24",
+    "was": {
+     "question": "Aristotle, a Greek thinker who lived about 2,400 years ago, believed that the stars have always circled the earth, with no first day. Whatever is moved has a mover, he reasoned, but the line of movers cannot run back forever. So there must be a first one, \"something which moves without being moved.\" He called it God, living, eternal and \"most good.\" It never stirs, yet the whole sky turns because of it. How can that be, by Aristotle's account?",
+     "answer": "It is loved, and what is loved draws others toward it",
+     "choices": [
+      "It gave the sky one great push when the world began",
+      "It is loved, and what is loved draws others toward it",
+      "It spins in its place, and the stars are carried around",
+      "It breathes out, and its breath drives the stars along"
+     ],
+     "context": "The first mover, Aristotle wrote, \"produces motion as being loved.\" A thing that is wanted can draw others without stirring at all, as a bowl of milk draws a cat across a room. A push would not do, for whatever pushes must move, and a sky that has always turned never had a first push. His first mover is often called the unmoved mover, and in the 1200s Thomas Aquinas built one of his arguments that God exists on this reasoning."
+    },
+    "why": "how a sky could love anything was missing"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give his reasoning: he held that whatever moves is moved by something else, and that this chain cannot run back for ever. As it stands, 'Mind ... set it in rotation in the beginning' answers the stem's question better than the key does."
   }
  }
 }

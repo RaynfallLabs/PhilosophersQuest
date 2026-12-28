@@ -195,3 +195,38 @@ F53. Other ways of teaching, used as wrong choices in the Hypatia lives question
 
 F54. Notes for the revision. (a) The Library: Wikipedia (Hypatia) says "some portrayals have associated Hypatia's death with the destruction of the Library of Alexandria" and that "the library no longer existed during Hypatia's lifetime"; Grokipedia's Hypatia page names no ancient source that links her to the Library. The fact-checker found "centuries before she was born" too strong (the last references to the Mouseion date from the 260s, the Serapeum was pulled down in 391), so the context says "gone long before her day". (b) Epictetus, Seneca, Marcus Aurelius (F47) and Plotinus (F4) all lived and taught in the Roman Empire, so "a philosopher of the Roman Empire" fits all four choices of the statue question.
    https://en.wikipedia.org/wiki/Hypatia ; https://grokipedia.com/page/Hypatia
+
+## Added in the mending (p1, 2026-12-27)
+
+F55. QUOTATIONS. Why the stories needed a hidden meaning. (a) People laughed at them: Philo, *On the Confusion of Tongues* 2 (Yonge), reports men who mock the laws of Moses: "For, behold, the books which you call the sacred scriptures do also contain fables, at which you are accustomed to laugh, when you hear others relating to them." (b) *On the Creation* 156 speaks of "the serpent, uttering the voice of a man", and 157 answers: these things are "not mere fabulous inventions, in which the race of poets and sophists delights, but are rather types shadowing forth some allegorical truth". (c) SEP: the making of Eve from Adam's rib is, if taken literally, "a most improbable myth" (Leg. 2.19; F10). In plain words: taken word for word such a tale is a fable, but it is no idle invention; it stands for a deeper truth. (d) SEP: Philo "felt great admiration for Plato", and he held the Greek Bible "perfectly equivalent" to the Hebrew (F2), so he never blamed the translators.
+   http://www.earlychristianwritings.com/yonge/book15.html ; http://www.earlychristianwritings.com/yonge/book1.html ; https://plato.stanford.edu/entries/philo/
+
+F56. OTHER JEWISH TEACHERS (wrong choices for the architect line). HILLEL the Elder, born in Babylonia, came to Jerusalem at about forty and taught the law of Moses there, in the time just before Philo and in his youth; he is best known for his form of the Golden Rule, and Grokipedia notes no debt to Plato or the Greeks. JOSEPHUS, born in Jerusalem about AD 37/38, wrote in Rome: *The Jewish War* and the *Antiquities of the Jews*, histories (F36). Neither wrote on Genesis with Plato's patterns.
+   https://grokipedia.com/page/Hillel_the_Elder ; https://grokipedia.com/page/Josephus
+
+F57. QUOTATION. The One does nothing and loses nothing. *Enneads* 5.1.6 (MacKenna): "Given this immobility in the Supreme, it can neither have yielded assent nor uttered decree nor stirred in any way towards the existence of a secondary." With F15 (the light "ceaselessly generated from that unchanging substance"; the One is "in no way affected or diminished"). In plain words: the One does not decide, work, move or grow less, and yet everything comes from it.
+   http://classics.mit.edu/Plotinus/enneads.5.fifth.html
+
+F58. PLOTINUS AND PLATO'S CITY. *Enneads* 5.1.8 (MacKenna): his teachings are "no novelties, no inventions of today, but long since stated, if not stressed", and he shows it "on the testimony of Plato himself". SEP: his lectures "were open to the public". Plato's *Laws* is "the longest and one of the last dialogues" and sets out laws for Magnesia, a planned new colony, on education, property and much else (Grokipedia); his *Republic* also plans a whole city. Porphyry says that the people of the new town, its "population", were to live under Plato's laws, and that the land around it was to go with it (F20).
+   http://classics.mit.edu/Plotinus/enneads.5.fifth.html ; https://plato.stanford.edu/entries/plotinus/ ; https://grokipedia.com/page/Laws_(dialogue)
+
+F59. THE REAL MAN AND THE BODY. SEP: for Plotinus the "real man" is "certainly something different from the compound 'living being'" (soul's image and body together). In plain words: a person's true self is not the body. This is why he "seemed ashamed of being in the body" (F21).
+   https://plato.stanford.edu/entries/plotinus/
+
+F60. QUOTATION. The soul's home. *Enneads* 1.6.8 (MacKenna): "The Fatherland to us is There whence we have come, and There is The Father." With 1.6.9 (F17): "never can the soul have vision of the First Beauty unless itself be beautiful." In plain words: the soul comes from the highest beauty and should go back to it, and only a beautiful soul can see it.
+   https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/plotinus/enneads-1.asp?pg=78 ; https://classics.mit.edu/Plotinus/enneads.mb.txt
+
+F61. PLUTARCH (about AD 46 to 120), of Chaeronea in Greece, "Greek Middle Platonist philosopher", also lectured on philosophy in Rome (Grokipedia). A follower of Plato, but of an earlier century and no Egyptian. Wrong choice for the statue line.
+   https://grokipedia.com/page/Plutarch
+
+F62. THE QUARREL OF GOVERNOR AND BISHOP. Socrates Scholasticus 7.13 (NPNF): "Now Orestes had long regarded with jealousy the growing power of the bishops", because "they encroached on the jurisdiction of the authorities appointed by the emperor"; Cyril "sent persons to Orestes who should mediate concerning a reconciliation", but Orestes would not listen and stayed the bishop's enemy; 7.14: a monk on Cyril's side hit Orestes on the head with a stone; 7.15: "it was calumniously reported among the Christian populace" that Hypatia, who often met Orestes, kept him from being reconciled. Wikipedia: Orestes "frequently consulted Hypatia for advice"; she "was a pagan", and "every one of her known students was Christian".
+   https://www.newadvent.org/fathers/26017.htm ; https://en.wikipedia.org/wiki/Hypatia
+
+F63. FEW WOMEN TAUGHT PHILOSOPHY. An article of the Australian Academy of the Humanities calls the known women thinkers of the Greek and Roman world "intriguing exceptions in male-dominated fields". The Suda says that Hypatia put on the philosopher's cloak "although a woman" (F29). Socrates Scholasticus: she came "to far surpass all the philosophers of her own time" (F30).
+   https://humanities.org.au/power-of-the-humanities/forgotten-women-philosophers/ ; https://www.newadvent.org/fathers/26017.htm
+
+F64. HYPATIA AND THE SUN (a modern tale, wrong choice). The film *Agora* (2009) has her work out that the earth goes around the sun; "There is no evidence that the historical Hypatia ever studied the heliocentric model proposed by Aristarchus of Samos" (Wikipedia). No rumour of her day is known to say it.
+   https://en.wikipedia.org/wiki/Agora_(film)
+
+F65. DIOGENES THE CYNIC lived in the marketplace of Athens on as little as he could and told others to do so (diogenes-the-dog/facts.md F3, F7, F8). Wrong choice for how Hypatia taught.
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI
