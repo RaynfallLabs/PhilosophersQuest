@@ -1,7 +1,7 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE fab4f1103e: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+  "SCENE b0ee030c96: no scene reader has read this stem"
  ],
  "questions": {
   "3272670ebe": {
@@ -31,12 +31,12 @@
    "info": [],
    "flag": []
   },
-  "fab4f1103e": {
+  "b0ee030c96": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 333 > 240",
-    "voice: long(64>55)"
+    "length_budget: length_budget: stem 368 > 240",
+    "voice: too_long(71>70)"
    ],
    "flag": []
   },

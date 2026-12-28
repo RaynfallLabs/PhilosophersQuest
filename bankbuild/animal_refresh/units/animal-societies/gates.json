@@ -1,9 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE 205ffab6a3: no scene reader has read this stem",
-  "SCENE 205ffab6a3: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE dd42ee31e4: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+  "SCENE 7f2c8aa6dc: no scene reader has read this stem",
+  "SCENE dd42ee31e4: no scene reader has read this stem"
  ],
  "questions": {
   "91d8a6b840": {
@@ -32,13 +31,13 @@
    ],
    "flag": []
   },
-  "205ffab6a3": {
+  "7f2c8aa6dc": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: Total record cost 858 chars > tier 3 hard cap 808 (target 770 + 5%)",
-    "length_budget: length_budget: stem 695 > 280",
-    "voice: too_long(127>85)"
+    "length_budget: Total record cost 857 chars > tier 3 hard cap 808 (target 770 + 5%)",
+    "length_budget: length_budget: stem 694 > 280",
+    "voice: too_long(126>85)"
    ],
    "flag": []
   },
@@ -53,7 +52,9 @@
   },
   "dd42ee31e4": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.33 > 1.30"
+   ],
    "info": [
     "length_budget: length_budget: stem 490 > 280",
     "voice: too_long(86>85)"
@@ -81,5 +82,5 @@
    "flag": []
   }
  },
- "n_fail": 3
+ "n_fail": 2
 }

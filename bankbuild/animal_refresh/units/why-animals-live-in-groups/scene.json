@@ -76,5 +76,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r8_b02"
+ },
+ "699063ff8e": {
+  "retell": "Wolves on Isle Royale eat moose in winter. Ravens steal meat from the kill. A pair loses 37 percent of a moose and a pack of six only 17, though the moose are the same size and the ravens take the same weight each day.",
+  "guessed": [
+   "That a pair eats more slowly than six, so the carcass lies there for more days"
+  ],
+  "could_be": [
+   "Two wolves take more days to finish a moose, so the ravens have more days to steal"
+  ],
+  "fits": {
+   "Two wolves need more days to finish a moose": "could be; the same loss each day over more days makes a bigger share",
+   "Two wolves draw a bigger crowd of ravens": "no, because the ravens took the same weight each day from both",
+   "Two wolves bring down smaller moose than six": "no, because each moose was the same size",
+   "Two wolves drive off fewer ravens than six": "no, because the ravens took the same weight each day from both"
+  },
+  "left_asking": "none; the same loss each day over more days is a bigger share",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r9_b01"
  }
 }

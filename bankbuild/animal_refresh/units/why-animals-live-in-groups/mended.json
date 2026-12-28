@@ -184,60 +184,6 @@
    ]
   }
  },
- "bf5d5b9e91": {
-  "first": {
-   "question": "Swallow bugs suck the blood of cliff swallow nestlings. In Nebraska, Charles and Mary Brown fumigated half the nests in colonies of different sizes to kill the bugs, and left the rest alone. In which colonies did the bugs leave the untreated nestlings lighter and less likely to survive?",
-   "answer": "In large colonies, but not small ones",
-   "choices": [
-    "In large colonies, but not small ones",
-    "In small colonies, but not large ones",
-    "In large and small colonies alike",
-    "In neither large nor small colonies"
-   ],
-   "context": "The number of bugs in a nest rose with the size of the colony, and in big colonies the bugs cost a nestling up to 3.4 grams and cut its chance of surviving by up to half. Comparing fumigated nests with untouched ones in the same colonies showed the bugs were the cause, and cliff swallows in big colonies more often build fresh nests than reuse old ones."
-  },
-  "first_hash": "f340370cbf",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f340370cbf",
-    "was": {
-     "question": "Swallow bugs suck the blood of cliff swallow nestlings. In Nebraska, Charles and Mary Brown fumigated half the nests in colonies of different sizes to kill the bugs, and left the rest alone. In which colonies did the bugs leave the untreated nestlings lighter and less likely to survive?",
-     "answer": "In large colonies, but not small ones",
-     "choices": [
-      "In large colonies, but not small ones",
-      "In small colonies, but not large ones",
-      "In large and small colonies alike",
-      "In neither large nor small colonies"
-     ],
-     "context": "The number of bugs in a nest rose with the size of the colony, and in big colonies the bugs cost a nestling up to 3.4 grams and cut its chance of surviving by up to half. Comparing fumigated nests with untouched ones in the same colonies showed the bugs were the cause, and cliff swallows in big colonies more often build fresh nests than reuse old ones."
-    },
-    "why": "The stem did not say how the bugs spread, so equal harm everywhere fitted. It now tells how nests and bugs live and that nests in bigger colonies held more bugs; a dead choice is replaced. The 1980s are named, because the same team found the cost much smaller in 2015 to 2019. Key kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say how the birds and the bugs live: the mud nests are packed wall to wall under a cliff or bridge, from a few nests to thousands, and the bugs crawl from nest to nest or ride in on visiting birds. Without it, 'large and small alike' fits, and so does the idea that a large colony shares the bugs out."
-  },
-  "check": {
-   "of": "aed02d6f761f",
-   "round": "k6",
-   "verdict": "pass",
-   "why": "",
-   "note": "The abstract says that half the nests were fumigated 'in some colonies' (11 of them in 1984); the card's 'each colony' is too wide.",
-   "sources": [
-    "https://digitalcommons.unl.edu/natrespapers/470",
-    "https://cliffswallow.org/_files/ugd/1f12c8_94088f1820064c7e82e539a3ad4ce8a6.pdf"
-   ],
-   "fix": [
-    [
-     "card: in half the nests of each colony.",
-     "in half the nests of several colonies.",
-     "only some colonies were sprayed"
-    ]
-   ]
-  }
- },
  "476699b166": {
   "first": {
    "question": "Craig Packer's team followed lionesses hunting on Tanzania's Serengeti and worked out how much food each one got in hunting groups of different sizes, in the lean dry season when prey was scarce. Which group sizes did best for each lioness?",
@@ -359,6 +305,76 @@
    "sources": [
     "https://wrrb.ca/sites/default/files/Vucetich%202004.pdf",
     "https://agris.fao.org/search/fr/records/65dfc795f125065445a90d4e"
+   ]
+  }
+ },
+ "bf5d5b9e91": {
+  "first": {
+   "question": "Swallow bugs suck the blood of cliff swallow nestlings. In Nebraska, Charles and Mary Brown fumigated half the nests in colonies of different sizes to kill the bugs, and left the rest alone. In which colonies did the bugs leave the untreated nestlings lighter and less likely to survive?",
+   "answer": "In large colonies, but not small ones",
+   "choices": [
+    "In large colonies, but not small ones",
+    "In small colonies, but not large ones",
+    "In large and small colonies alike",
+    "In neither large nor small colonies"
+   ],
+   "context": "The number of bugs in a nest rose with the size of the colony, and in big colonies the bugs cost a nestling up to 3.4 grams and cut its chance of surviving by up to half. Comparing fumigated nests with untouched ones in the same colonies showed the bugs were the cause, and cliff swallows in big colonies more often build fresh nests than reuse old ones."
+  },
+  "first_hash": "f340370cbf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f340370cbf",
+    "was": {
+     "question": "Swallow bugs suck the blood of cliff swallow nestlings. In Nebraska, Charles and Mary Brown fumigated half the nests in colonies of different sizes to kill the bugs, and left the rest alone. In which colonies did the bugs leave the untreated nestlings lighter and less likely to survive?",
+     "answer": "In large colonies, but not small ones",
+     "choices": [
+      "In large colonies, but not small ones",
+      "In small colonies, but not large ones",
+      "In large and small colonies alike",
+      "In neither large nor small colonies"
+     ],
+     "context": "The number of bugs in a nest rose with the size of the colony, and in big colonies the bugs cost a nestling up to 3.4 grams and cut its chance of surviving by up to half. Comparing fumigated nests with untouched ones in the same colonies showed the bugs were the cause, and cliff swallows in big colonies more often build fresh nests than reuse old ones."
+    },
+    "why": "The stem did not say how the bugs spread, so equal harm everywhere fitted. It now tells how nests and bugs live and that nests in bigger colonies held more bugs; a dead choice is replaced. The 1980s are named, because the same team found the cost much smaller in 2015 to 2019. Key kept."
+   },
+   {
+    "round": "p25",
+    "from": "bf5d5b9e91",
+    "was": {
+     "question": "Cliff swallows build their mud nests packed together under a cliff or a bridge, in colonies of a few nests or of thousands. Swallow bugs hide in the nests and suck the blood of the chicks. They crawl from nest to nest, and they ride from colony to colony on the birds' feet. Charles and Mary Brown studied them in Nebraska in the 1980s. They found that the more nests a colony had, the more bugs there were in each nest. Then, in colonies of many sizes, they sprayed half of the nests to kill the bugs and left the other half alone. In which colonies did chicks in the unsprayed nests end up lighter than chicks in the sprayed ones?",
+     "answer": "In large colonies, but not small ones",
+     "choices": [
+      "In large colonies, but not small ones",
+      "In small colonies, but not large ones",
+      "In large and small colonies alike",
+      "In middle-sized colonies, but no others"
+     ],
+     "context": "In the large colonies the bugs cost a chick up to 3.4 grams and cut its chance of living by up to half. The sprayed nests stood in the same crowded colonies and their chicks did better, so the bugs were to blame and not the crowding alone. When Charles Brown's team ran the same test again in 2015 to 2019, the nests held about as many bugs as before, but the chicks suffered much less. The team thinks that the swallows have evolved to bear the bugs better."
+    },
+    "why": "the stem did not rule the old one out"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how the birds and the bugs live: the mud nests are packed wall to wall under a cliff or bridge, from a few nests to thousands, and the bugs crawl from nest to nest or ride in on visiting birds. Without it, 'large and small alike' fits, and so does the idea that a large colony shares the bugs out."
+  },
+  "check": {
+   "of": "aed02d6f761f",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "The abstract says that half the nests were fumigated 'in some colonies' (11 of them in 1984); the card's 'each colony' is too wide.",
+   "sources": [
+    "https://digitalcommons.unl.edu/natrespapers/470",
+    "https://cliffswallow.org/_files/ugd/1f12c8_94088f1820064c7e82e539a3ad4ce8a6.pdf"
+   ],
+   "fix": [
+    [
+     "card: in half the nests of each colony.",
+     "in half the nests of several colonies.",
+     "only some colonies were sprayed"
+    ]
    ]
   }
  }
