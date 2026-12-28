@@ -95,6 +95,13 @@ Read your new question against each of these before you hand it in:
   the longest choice, the only specific one, the only decent or the only cruel one, or the one
   common sense says next? Then change the CHOICES or ask the deeper question. Never cut context
   to cure a tell.
+- **Search each key against its NEW stem, word by word.** The checkers' second commonest finding: a small word that you brought into
+  the stem ("best", "does", "names", "can") stands in the key and in no wrong choice, and a kid can match it. Say it another way in the
+  stem, or give it to a wrong choice too. And when you change a wrong choice, change what the context says of it.
+- **Keep every hedge.** The commonest fail: the old stem hedged a legend, an estimate or one study's finding ("is said to have",
+  "about", "in this herd"), and the fuller new stem tells part of it flat. The hedge goes FIRST and covers all that follows from it.
+  A party's charge or a man's own belief stays his ("he believed that", "they charged that"), never the teller's.
+- **Quotation marks are double,** single only inside double. Never put your own paraphrase inside them.
 - **Two right answers.** Read each wrong choice as if it were true, and do it again whenever you
   widen or narrow what the question asks about (one county to all of China): a dead choice can come alive. Could a student defend it from
   the stem or from what is true? Read your new context against each wrong choice too.
