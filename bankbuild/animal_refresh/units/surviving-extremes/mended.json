@@ -1,76 +1,4 @@
 {
- "8396893c6e": {
-  "first": {
-   "question": "An Arctic ground squirrel hibernates for seven months or more in a burrow under the Alaskan tundra. Brian Barnes implanted small temperature transmitters in these squirrels and let them hibernate outdoors. At the coldest point of their winter, what did the transmitters show about their bodies?",
-   "answer": "They fell below freezing, yet did not freeze",
-   "choices": [
-    "They fell below freezing, yet did not freeze",
-    "They cooled almost to freezing, but no lower",
-    "They froze solid, as a wood frog does",
-    "They cooled only a few degrees, as a bear does"
-   ],
-   "context": "The squirrels' core temperature fell as low as -2.9 degrees Celsius, below the point where water turns to ice, yet their body fluids stayed liquid: they were supercooled. Every few weeks a squirrel warms itself back up for less than a day; squirrels that fail to do so die."
-  },
-  "first_hash": "a9004df5f0",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a9004df5f0",
-    "was": {
-     "question": "An Arctic ground squirrel hibernates for seven months or more in a burrow under the Alaskan tundra. Brian Barnes implanted small temperature transmitters in these squirrels and let them hibernate outdoors. At the coldest point of their winter, what did the transmitters show about their bodies?",
-     "answer": "They fell below freezing, yet did not freeze",
-     "choices": [
-      "They fell below freezing, yet did not freeze",
-      "They cooled almost to freezing, but no lower",
-      "They froze solid, as a wood frog does",
-      "They cooled only a few degrees, as a bear does"
-     ],
-     "context": "The squirrels' core temperature fell as low as -2.9 degrees Celsius, below the point where water turns to ice, yet their body fluids stayed liquid: they were supercooled. Every few weeks a squirrel warms itself back up for less than a day; squirrels that fail to do so die."
-    },
-    "why": "Every clue led to 'just above freezing', the way of other hibernators. The stem now tells the surprise and what Barnes's blood tests showed, and asks how it is possible. NEW KEY; the card has a sentence for it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Every other hibernator that a student knows stops just above freezing, so the best reasoner picks that. Tell that the soil round the nest falls far below freezing and that the squirrels' bodies fell to about 3 degrees below; then ask why they did not turn to ice, or what they do every few weeks to stay alive."
-  }
- },
- "1981a673f1": {
-  "first": {
-   "question": "A northern elephant seal spends months at sea on each long feeding trip, diving again and again. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. How does an elephant seal sleep out at sea?",
-   "answer": "In naps, deep down during its dives",
-   "choices": [
-    "In naps, deep down during its dives",
-    "In naps, afloat at the surface between dives",
-    "In naps, hanging upright near the surface",
-    "Not at all, until it is back ashore"
-   ],
-   "context": "Its naps last about ten minutes, inside dives about half an hour long. A seal first glides down in steady, slow-wave sleep; then, in rapid-eye-movement (REM) sleep, its muscles go slack and it rolls upside down and drifts in a slow spiral, like a falling leaf. Deep down it is safer from the sharks and killer whales near the surface, where it stays only a minute or two to breathe, and it averages about two hours of sleep a day at sea."
-  },
-  "first_hash": "3c7d6ae7cd",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "3c7d6ae7cd",
-    "was": {
-     "question": "A northern elephant seal spends months at sea on each long feeding trip, diving again and again. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. How does an elephant seal sleep out at sea?",
-     "answer": "In naps, deep down during its dives",
-     "choices": [
-      "In naps, deep down during its dives",
-      "In naps, afloat at the surface between dives",
-      "In naps, hanging upright near the surface",
-      "Not at all, until it is back ashore"
-     ],
-     "context": "Its naps last about ten minutes, inside dives about half an hour long. A seal first glides down in steady, slow-wave sleep; then, in rapid-eye-movement (REM) sleep, its muscles go slack and it rolls upside down and drifts in a slow spiral, like a falling leaf. Deep down it is safer from the sharks and killer whales near the surface, where it stays only a minute or two to breathe, and it averages about two hours of sleep a day at sea."
-    },
-    "why": "An air-breather would seem to nap best afloat, and nothing spoke against it. The stem now gives the danger at the surface, the minute or two spent there and the ten-minute naps, which cannot fit into it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "An animal that breathes air would seem to nap best afloat, and nothing told speaks against it. Say that great white sharks and orcas hunt seals near the surface, that a seal spends only a minute or two there between dives, and that it can hold its breath for half an hour or more."
-  }
- },
  "1b560cc2bb": {
   "first": {
    "question": "Bar-headed geese that winter near sea level in India fly north across the Himalayas each spring, climbing 4,000 to 6,000 metres in a single day. At 5,500 metres the air holds only about half the oxygen it does at sea level. Lucy Hawkes's team followed the geese with satellite tags. When did most of them make the climb?",
@@ -105,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'When' could mean hour, weather or wind, and all four fit. Ask 'At what time of day'. Say that these geese flap all the way and do not soar, that hard flapping heats them up, and that cold air is thicker, so that it gives more lift and more oxygen in each breath."
+  },
+  "check": {
+   "of": "36cf33f6fe51",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.scientificamerican.com/article/olympians-of-the-sky/",
+    "https://www.usgs.gov/publications/trans-himalayan-flights-bar-headed-geese-anser-indicus",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3574432"
+   ]
   }
  },
  "ab565551bf": {
@@ -141,6 +80,163 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four choices fit. Say that every tun met the cold, the lack of air and the cosmic rays, that some lay behind filters or in the shade, and that most of these woke; then ask what killed the others."
+  },
+  "check": {
+   "of": "ce710bc4fe6d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://scientificamerican.com/article/first-animal-that-can-survive-in-space",
+    "https://www.nationalgeographic.com/science/article/tardigrades-become-first-animals-to-survive-vacuum-of-space",
+    "https://phys.org/news140092992.html",
+    "https://elib.dlr.de/55523/"
+   ]
+  }
+ },
+ "b7ff745458": {
+  "first": {
+   "question": "An Arctic ground squirrel hibernates for seven months or more in a burrow under the Alaskan tundra. Brian Barnes implanted small temperature transmitters in these squirrels and let them hibernate outdoors. At the coldest point of their winter, what did the transmitters show about their bodies?",
+   "answer": "They fell below freezing, yet did not freeze",
+   "choices": [
+    "They fell below freezing, yet did not freeze",
+    "They cooled almost to freezing, but no lower",
+    "They froze solid, as a wood frog does",
+    "They cooled only a few degrees, as a bear does"
+   ],
+   "context": "The squirrels' core temperature fell as low as -2.9 degrees Celsius, below the point where water turns to ice, yet their body fluids stayed liquid: they were supercooled. Every few weeks a squirrel warms itself back up for less than a day; squirrels that fail to do so die."
+  },
+  "first_hash": "a9004df5f0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a9004df5f0",
+    "was": {
+     "question": "An Arctic ground squirrel hibernates for seven months or more in a burrow under the Alaskan tundra. Brian Barnes implanted small temperature transmitters in these squirrels and let them hibernate outdoors. At the coldest point of their winter, what did the transmitters show about their bodies?",
+     "answer": "They fell below freezing, yet did not freeze",
+     "choices": [
+      "They fell below freezing, yet did not freeze",
+      "They cooled almost to freezing, but no lower",
+      "They froze solid, as a wood frog does",
+      "They cooled only a few degrees, as a bear does"
+     ],
+     "context": "The squirrels' core temperature fell as low as -2.9 degrees Celsius, below the point where water turns to ice, yet their body fluids stayed liquid: they were supercooled. Every few weeks a squirrel warms itself back up for less than a day; squirrels that fail to do so die."
+    },
+    "why": "Every clue led to 'just above freezing', the way of other hibernators. The stem now tells the surprise and what Barnes's blood tests showed, and asks how it is possible. NEW KEY; the card has a sentence for it."
+   },
+   {
+    "round": "p3",
+    "from": "8396893c6e",
+    "was": {
+     "question": "An Arctic ground squirrel hibernates for seven months or more in a burrow under the Alaskan tundra, where the soil around it falls several degrees below freezing. Its heart slows to a few beats a minute. Most hibernators never cool below the freezing point. Brian Barnes put small temperature transmitters inside these squirrels, and the coldest body was nearly 3 degrees Celsius below it, yet it had not frozen. He tested the blood of squirrels that cold. It held no antifreeze, and it was no saltier or sweeter than usual. What is the best explanation for how the squirrels stayed unfrozen?",
+     "answer": "Their blood had no tiny specks for ice to form on",
+     "choices": [
+      "Their blood had no tiny specks for ice to form on",
+      "Their blood raced round too fast for ice to form",
+      "Their thick winter fat kept the deep cold outside",
+      "Their bodies had lost nearly all of their water"
+     ],
+     "context": "Ice needs something to start on, such as a speck or a tiny crystal. The best explanation so far is that the squirrel clears such specks from its blood, which can then be supercooled: chilled below freezing and still liquid. A squirrel cannot stay so cold all winter. Every few weeks it warms itself back up for less than a day, and squirrels that fail to do so die."
+    },
+    "why": "tested below zero, found no sign; far colder water freezes alone"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Every other hibernator that a student knows stops just above freezing, so the best reasoner picks that. Tell that the soil round the nest falls far below freezing and that the squirrels' bodies fell to about 3 degrees below; then ask why they did not turn to ice, or what they do every few weeks to stay alive."
+  },
+  "check": {
+   "of": "4e90303a03d8",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "Clearing the blood of specks is still called the leading explanation and has not been proved; the stem and the context both say so.",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:2740905&resultType=core&format=json",
+    "https://en.wikipedia.org/wiki/Arctic_ground_squirrel",
+    "https://audubon.org/news/arctic-ground-squirrels-active-now-supercooled-all-winter",
+    "https://uaf.edu/centennial/uaf100/ideas/frozen-squirrels.php"
+   ],
+   "fix": [
+    [
+     "He tested the blood of squirrels that cold. It held no antifreeze, and it was no saltier or sweeter than usual.",
+     "He tested the blood of squirrels chilled below freezing. He found no antifreeze in it, and it was no saltier or sweeter than usual.",
+     "tested below zero, found no sign"
+    ],
+    [
+     "Ice needs something to start on, such as a speck or a tiny crystal.",
+     "Only a few degrees below freezing, ice needs something to start on, such as a speck or a tiny crystal.",
+     "far colder water freezes alone"
+    ]
+   ]
+  }
+ },
+ "1981a673f1": {
+  "first": {
+   "question": "A northern elephant seal spends months at sea on each long feeding trip, diving again and again. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. How does an elephant seal sleep out at sea?",
+   "answer": "In naps, deep down during its dives",
+   "choices": [
+    "In naps, deep down during its dives",
+    "In naps, afloat at the surface between dives",
+    "In naps, hanging upright near the surface",
+    "Not at all, until it is back ashore"
+   ],
+   "context": "Its naps last about ten minutes, inside dives about half an hour long. A seal first glides down in steady, slow-wave sleep; then, in rapid-eye-movement (REM) sleep, its muscles go slack and it rolls upside down and drifts in a slow spiral, like a falling leaf. Deep down it is safer from the sharks and killer whales near the surface, where it stays only a minute or two to breathe, and it averages about two hours of sleep a day at sea."
+  },
+  "first_hash": "3c7d6ae7cd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3c7d6ae7cd",
+    "was": {
+     "question": "A northern elephant seal spends months at sea on each long feeding trip, diving again and again. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. How does an elephant seal sleep out at sea?",
+     "answer": "In naps, deep down during its dives",
+     "choices": [
+      "In naps, deep down during its dives",
+      "In naps, afloat at the surface between dives",
+      "In naps, hanging upright near the surface",
+      "Not at all, until it is back ashore"
+     ],
+     "context": "Its naps last about ten minutes, inside dives about half an hour long. A seal first glides down in steady, slow-wave sleep; then, in rapid-eye-movement (REM) sleep, its muscles go slack and it rolls upside down and drifts in a slow spiral, like a falling leaf. Deep down it is safer from the sharks and killer whales near the surface, where it stays only a minute or two to breathe, and it averages about two hours of sleep a day at sea."
+    },
+    "why": "An air-breather would seem to nap best afloat, and nothing spoke against it. The stem now gives the danger at the surface, the minute or two spent there and the ten-minute naps, which cannot fit into it."
+   },
+   {
+    "round": "p3",
+    "from": "1981a673f1",
+    "was": {
+     "question": "A northern elephant seal spends months at sea on each long feeding trip. It breathes air, but it comes up for only a minute or two at a time. Sharks and killer whales can catch it most easily at the surface. Then it dives again, for about half an hour. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. The caps showed that the seals did sleep at sea, about two hours a day in all, in naps of some ten minutes each. Where did they take these naps?",
+     "answer": "Deep under water, partway through a dive",
+     "choices": [
+      "Deep under water, partway through a dive",
+      "Afloat at the surface, between two dives",
+      "Hanging upright, just below the surface",
+      "Hauled out on a beach, halfway through a trip"
+     ],
+     "context": "A seal first glides down in steady, slow-wave sleep. Then, in rapid-eye-movement (REM) sleep, its muscles go slack, and it rolls upside down and drifts in a slow spiral, like a falling leaf. Down there it is safer from the hunters near the surface. On land, in the breeding season, it sleeps about ten hours a day."
+    },
+    "why": "the source says over ten"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "An animal that breathes air would seem to nap best afloat, and nothing told speaks against it. Say that great white sharks and orcas hunt seals near the surface, that a seal spends only a minute or two there between dives, and that it can hold its breath for half an hour or more."
+  },
+  "check": {
+   "of": "4bcc1215b063",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://news.ucsc.edu/2023/04/sleeping-seals/"
+   ],
+   "fix": [
+    [
+     "it sleeps about ten hours a day.",
+     "it sleeps more than ten hours a day.",
+     "the source says over ten"
+    ]
+   ]
   }
  },
  "557b76f443": {
@@ -172,11 +268,44 @@
      "context": "At midday the lizards that hunt it hide from the heat, leaving the ant a few safe minutes to gather insects and other small animals the heat has killed. Its silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, keeping it cooler than it would be without them."
     },
     "why": "What the ant eats and what eats it were missing, so the hunter in the answer came from nowhere. The stem now tells both and asks what makes the hour safe; the morning in the nest rules out 'eaten its fill' and 'hunts by night'."
+   },
+   {
+    "round": "p3",
+    "from": "557b76f443",
+    "was": {
+     "question": "The Saharan silver ant gathers insects that have died of the heat. A small lizard digs its burrow close to the ants' nests, and it snaps up any ant that it can catch. All through the cool morning the ants stay below. Then, around midday, when the sand can reach 70°C, hundreds of them pour out together for about ten minutes. An ant itself begins to fail at about 53°C. Why is so deadly an hour the safest one for them?",
+     "answer": "The lizard has gone underground to escape the heat",
+     "choices": [
+      "The lizard has gone underground to escape the heat",
+      "The lizard has eaten its fill of ants by then",
+      "The lizard sleeps all day and hunts only at night",
+      "The lizard cannot swallow ants that are so hot"
+     ],
+     "context": "The lizard cannot stand as much heat as the ants can. Once it has hidden, they have a few minutes to work before the heat drives them in as well; if they came out earlier, it would catch them. Their silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, which keeps an ant cooler than it would be without them."
+    },
+    "why": "it would not catch all"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what it eats and what eats it: it runs out to gather insects that the heat has killed, and a desert lizard often waits near the nest to snap up ants. Now the flowers and the sun as a guide cannot be ruled out, and the enemy in the answer comes from nowhere."
+  },
+  "check": {
+   "of": "410a2af91819",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.downtoearth.org.in/environment/ants-forage-at-safe-temperatures-30205",
+    "https://dx.doi.org/10.1038/357586a0"
+   ],
+   "fix": [
+    [
+     "if they came out earlier, it would catch them.",
+     "if they came out earlier, it would still be out to catch them.",
+     "it would not catch all"
+    ]
+   ]
   }
  },
  "86e3726fb8": {
@@ -208,11 +337,50 @@
      "context": "A thirsty camel's temperature can swing by more than 6 degrees Celsius in a day, from about 34 degrees at dawn to 40 or more by afternoon. Letting heat build up in its big body by day and shedding it in the cold desert night, the camel needs far less water for sweating; its hump stores fat, not water."
     },
     "why": "What the camel stands to lose was missing: the stem now says that an even temperature is paid for in sweat, and that desert nights are cold. The choice that needed sweat was then dead, so it is replaced."
+   },
+   {
+    "round": "p3",
+    "from": "86e3726fb8",
+    "was": {
+     "question": "A person in the heat of the Sahara keeps an even body temperature by sweating, and pays for it in water. A camel can sweat too, but it may have to go for days without a drink. Knut Schmidt-Nielsen went to the desert to learn how camels manage, through days of blazing sun and nights that turn cold. He took the temperatures of camels kept short of water every few hours, day and night. How did a thirsty camel's body temperature change?",
+     "answer": "It rose through the day, then fell again at night",
+     "choices": [
+      "It rose through the day, then fell again at night",
+      "It held steady day and night, as a person's does",
+      "It rose a little higher each day until it drank",
+      "It fell a little lower each day until it drank"
+     ],
+     "context": "A thirsty camel's temperature can swing by more than 6 degrees Celsius, from about 34 degrees at dawn to 40 or more by afternoon. Instead of sweating the day's heat away, it stores much of it in its big body and sheds it in the cold of the night, so it spends far less water. Its hump holds fat, not water."
+    },
+    "why": "the old one is partly true; keeps the pair alike"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the camel stands to lose: a person in such heat keeps an even temperature by sweating, and sweat is water that a thirsty camel cannot spare. Then a reader can reason that it lets the heat build up and gives it off in the cold night."
+  },
+  "check": {
+   "of": "38386d54f8e7",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "The key is right, but the new wrong choice \"It rose a little higher each day until it drank\" is partly true as well. In the camels that Bouaouda and others kept short of water (2014), the daily swing grew from day to day and the average temperature crept up, from 36.39 degrees in the first dry days to 36.95 in the last four (read in a search summary of the paper; its page would not open). Make it a rise with no fall at night: \"It climbed day and night until the camel drank\", and its partner \"It sank day and night until the camel drank\".",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4270234",
+    "https://www.pubmed.gov/25263204/",
+    "https://biology.duke.edu/news/studying-extreme-environments-knut-schmidt-nielsen-reoriented-biology"
+   ],
+   "fix": [
+    [
+     "It rose a little higher each day until it drank",
+     "It climbed day and night until the camel drank",
+     "the old one is partly true"
+    ],
+    [
+     "It fell a little lower each day until it drank",
+     "It sank day and night until the camel drank",
+     "keeps the pair alike"
+    ]
+   ]
   }
  }
 }

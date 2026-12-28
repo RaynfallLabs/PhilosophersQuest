@@ -144,25 +144,12 @@
    "needs": "Say that electricity passes through seawater jelly but not through plastic, and that every living fish gives off a faint electric field; then ask what the shark did. Or tell that the shark lost the plaice once the plastic was on, and ask what it had been sensing. Now I cannot tell why plastic should matter at all."
   },
   "check": {
-   "of": "c400b894054d",
-   "round": "k1",
+   "of": "8bb0442bfe30",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://journals.biologists.com/jeb/article/213/7/1005/10112/A-BIOLOGICAL-FUNCTION-FOR-ELECTRORECEPTION-IN",
-    "https://grokipedia.com/page/Small-spotted_catshark"
-   ],
-   "fix": [
-    [
-     "hunts on the sea floor at night.",
-     "hunts on the sea floor, mostly at night.",
-     "it is active by day too"
-    ],
-    [
-     "sight, smell and movement one after another, so",
-     "sight, smell and movement, so",
-     "the jelly blocked all three"
-    ]
+    "https://journals.biologists.com/jeb/article/213/7/1005/10112/A-BIOLOGICAL-FUNCTION-FOR-ELECTRORECEPTION-IN"
    ]
   }
  },
@@ -218,25 +205,16 @@
    "needs": "Say how hot it was: the mazes and arenas were as hot as a desert at midday, hot enough to kill a snake that stayed out, and no prey was in them. As told, heat pits lead straight to a warm patch or a mouse, and both fit."
   },
   "check": {
-   "of": "cb91a4f69c98",
-   "round": "k1",
+   "of": "6d5a000dfb8c",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://journals.biologists.com/jeb/article/206/15/2526/20232/SHADE-SEEKERS-USE-THEIR-PITS",
-    "https://journals.biologists.com/jeb/article/206/15/2539/20239/Thermoregulation-is-the-pits-use-of-thermal",
-    "https://animaldiversity.org/accounts/Crotalus_atrox/"
-   ],
-   "fix": [
-    [
-     "live in hot deserts, and on a hot day",
-     "live in hot, dry country, and on a hot day",
-     "also on plains and hills"
-    ]
+    "https://journals.biologists.com/jeb/article/206/15/2526/20232/SHADE-SEEKERS-USE-THEIR-PITS"
    ]
   }
  },
- "e0788ea63b": {
+ "4e9adcf165": {
   "first": {
    "question": "A honeybee's eyes, like a person's, have three kinds of colour receptor; a mantis shrimp's have twelve. Hanne Thoen's team rewarded a small reef mantis shrimp, Haptosquilla trispinosa, for striking at the right one of two coloured lights, then moved the two colours closer and closer. How well did it tell close colours apart?",
    "answer": "Worse than both people and honeybees",
@@ -281,6 +259,22 @@
      "context": "Comparing takes the brain time and work. Justin Marshall, one of the team, thinks that a mantis shrimp skips it and matches the whole pattern to a colour that it knows, much as a satellite's computer does. That would suit a hunter with a small brain and very fast arms, but nobody has confirmed the idea yet. The kind that was tested, Haptosquilla trispinosa, failed once the colours were 15 to 25 nanometres apart in wavelength. People can tell colours only a few nanometres apart, and honeybees and butterflies also do better than the shrimp."
     },
     "why": "Squilla's family has only one; later work found some comparing; many go out hunting; his view has changed since; the later study, honestly told"
+   },
+   {
+    "round": "p3",
+    "from": "e0788ea63b",
+    "was": {
+     "question": "People see colour with three kinds of receptor in their eyes. The brain compares what the three report, and so it can tell one shade from the next. Many mantis shrimps have twelve kinds, so people expected them to see finer differences than any other animal can. Hanne Thoen's team tested a small kind that lives on coral reefs. A shrimp saw two coloured lights, and got food if it struck the right one. As the team made the two colours more and more alike, the shrimp soon began to fail, though a person could still tell them apart easily. The team suggested that it might not compare at all, but read all twelve receptors together as one pattern. A mantis shrimp strikes its prey in an instant. What would it gain by seeing colour in this way?",
+     "answer": "It could recognise colours faster",
+     "choices": [
+      "It could recognise colours faster",
+      "It could see colours from farther off",
+      "It could see colours in dimmer light",
+      "It could remember more colours"
+     ],
+     "context": "Comparing takes the brain time and work. Justin Marshall, one of the team, thought that a mantis shrimp might skip it and match the whole pattern to a colour that it knows, much as a satellite's computer does. That would suit a hunter with a small brain and very fast arms, but the idea is not proved. In 2025 Marshall and a colleague found signs that the shrimp does some comparing too. The kind that was tested, Haptosquilla trispinosa, failed once the colours were 15 to 25 nanometres apart in wavelength. People can tell colours only a few nanometres apart, and honeybees and butterflies also do better than the shrimp."
+    },
+    "why": "'any other animal' is unsourced; could be read backwards"
    }
   ],
   "first_reading": {
@@ -288,52 +282,24 @@
    "needs": "Say that people had expected twelve receptors to give the finest colour sight of all, that the shrimp began to fail while the two colours still looked plainly different to a person, and that it seems to name a colour at a glance and not to compare. Nothing now leads away from 'better than both'."
   },
   "check": {
-   "of": "bcd23f33bd2f",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "Three things. (1) 'A mantis shrimp has twelve kinds' is told of the whole group; one large family, Squilla and its kin, is thought to have a single kind of light receptor. (2) 'A mantis shrimp lies in wait for its prey' is not true of all either: many are smashers that go out after crabs and snails, and the kind tested is a smasher. (3) 'The team suggests that it does not compare at all' and 'nobody has confirmed the idea yet' are out of date: in 2025 Marshall, the team's own leader, and Ching-Wen Judy Wang reported the first direct sign that this same kind does compare, and now propose a mixture of the two ways. The key stands as an answer to what the idea would give.",
+   "of": "cfebbd82141f",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11744319/",
-    "https://ui.adsabs.harvard.edu/abs/2022JExpB.225B3699S",
-    "https://link.springer.com/article/10.1007/s00359-015-1063-y",
-    "https://en.wikipedia.org/wiki/Mantis_shrimp",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11744319/fullTextXML",
     "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-sees-like-a-satellite"
    ],
    "fix": [
     [
-     "A mantis shrimp has twelve kinds, so people expected it to see finer differences than any other animal.",
-     "Many mantis shrimps have twelve kinds, so people expected them to see finer differences than any other animal can.",
-     "Squilla's family has only one"
+     "so people expected them to see finer differences than any other animal can.",
+     "so scientists expected them to see finer differences than people do.",
+     "'any other animal' is unsourced"
     ],
     [
-     "The team suggests that it does not compare at all, but reads all twelve receptors together as one pattern.",
-     "The team suggested that it might not compare at all, but read all twelve receptors together as one pattern.",
-     "later work found some comparing"
-    ],
-    [
-     "A mantis shrimp lies in wait for its prey and strikes in an instant.",
-     "A mantis shrimp strikes its prey in an instant.",
-     "many go out hunting"
-    ],
-    [
-     "thinks that a mantis shrimp skips it and matches the whole pattern",
-     "thought that a mantis shrimp might skip it and match the whole pattern",
-     "his view has changed since"
-    ],
-    [
-     "but nobody has confirmed the idea yet.",
-     "but the idea is not proved. In 2025 Marshall and a colleague found signs that the shrimp does some comparing too.",
-     "the later study, honestly told"
-    ],
-    [
-     "card: a mantis shrimp has twelve.",
-     "many mantis shrimps have twelve.",
-     "not true of every kind"
-    ],
-    [
-     "card: perhaps, the team suggests, the shrimp reads all twelve at once",
-     "perhaps, the team suggested, the shrimp reads all twelve at once",
-     "the idea has since shifted"
+     "People can tell colours only a few nanometres apart, and",
+     "People can tell apart colours that differ by only a few nanometres, and",
+     "could be read backwards"
     ]
    ]
   }

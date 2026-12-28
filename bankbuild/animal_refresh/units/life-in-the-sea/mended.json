@@ -33,42 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Four bare numbers, and only 'less than one hundredth of the sea floor' to go by. Say that the reefs hold far more than their share and yet that most kinds still live elsewhere, so that one in a hundred and three in four fall away, and make 'one in twenty' something that the stem rules out."
-  }
- },
- "9b49040dc9": {
-  "first": {
-   "question": "Sonar operators in the Second World War kept finding a false sea floor a few hundred metres down, in water far deeper than that. The false floor turned out to be a dense crowd of small animals, many of them lanternfish. Followed through a day and a night, what did the false floor do?",
-   "answer": "It rose at dusk and sank again at dawn",
-   "choices": [
-    "It sank at dusk and rose again at dawn",
-    "It stayed at one depth day and night",
-    "It rose at dusk and sank again at dawn",
-    "It rose and fell twice a day with the tides"
-   ],
-   "context": "After dark, lanternfish and the other animals of the layer swim up toward the surface to feed in the food-rich water, and before sunrise they sink back into the deep, where hunters that need light to find prey cannot see them. Made by billions of animals across the world's oceans, this daily rise and fall is often called the greatest migration on Earth; the first operators to see the false floor suspected faulty equipment."
   },
-  "first_hash": "eeb288e923",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "eeb288e923",
-    "was": {
-     "question": "Sonar operators in the Second World War kept finding a false sea floor a few hundred metres down, in water far deeper than that. The false floor turned out to be a dense crowd of small animals, many of them lanternfish. Followed through a day and a night, what did the false floor do?",
-     "answer": "It rose at dusk and sank again at dawn",
-     "choices": [
-      "It sank at dusk and rose again at dawn",
-      "It stayed at one depth day and night",
-      "It rose at dusk and sank again at dawn",
-      "It rose and fell twice a day with the tides"
-     ],
-     "context": "After dark, lanternfish and the other animals of the layer swim up toward the surface to feed in the food-rich water, and before sunrise they sink back into the deep, where hunters that need light to find prey cannot see them. Made by billions of animals across the world's oceans, this daily rise and fall is often called the greatest migration on Earth; the first operators to see the false floor suspected faulty equipment."
-    },
-    "why": "Dusk and dawn rested on nothing in the stem; where the food is and how the hunters hunt now tell them apart."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "One line on how they live: 'Their food is the tiny drifting life near the surface, and the bigger fish that hunt them hunt by sight.' Then I could tell dusk from dawn; now the two opposite choices rest on nothing in the stem."
+  "check": {
+   "of": "40e00683f9a2",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Coral_reef",
+    "https://grokipedia.com/page/Coral_reef",
+    "https://en.wikipedia.org/wiki/Blacktip_reef_shark"
+   ]
   }
  },
  "1acb99a53c": {
@@ -105,78 +80,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what had been believed and what the puzzle was: 'Scientists had thought the eyes were fixed, always looking up. But its small mouth is at the front, so how did it see what it was biting?' Then only one of the four movements makes sense."
-  }
- },
- "cae0ab1f79": {
-  "first": {
-   "question": "A giant squid's eyes are about 27 centimetres across, with pupils some 9 centimetres wide; with the colossal squid's, they are the largest eyes of any animal. Dan-Eric Nilsson's team worked out what eyes so big could see in the dark below 600 metres that smaller eyes could not. What did they conclude the huge eyes are best suited to spot?",
-   "answer": "Sperm whales coming to hunt it",
-   "choices": [
-    "Small glowing prey far away",
-    "Other giant squid to mate with",
-    "Sperm whales coming to hunt it",
-    "The deep sea floor far below it"
-   ],
-   "context": "A diving sperm whale sets the small jellyfish and crustaceans around it flashing, and the team worked out that a giant squid's eye could pick out that big glowing shape more than 120 metres away, early enough to flee, though the whale's sonar reaches farther still; for small points of light such as prey or a mate, eyes so huge would add little. The team calls this a hypothesis, and some scientists argue the eyes are not unusually large for so large an animal."
   },
-  "first_hash": "a4cd85e35e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a4cd85e35e",
-    "was": {
-     "question": "A giant squid's eyes are about 27 centimetres across, with pupils some 9 centimetres wide; with the colossal squid's, they are the largest eyes of any animal. Dan-Eric Nilsson's team worked out what eyes so big could see in the dark below 600 metres that smaller eyes could not. What did they conclude the huge eyes are best suited to spot?",
-     "answer": "Sperm whales coming to hunt it",
-     "choices": [
-      "Small glowing prey far away",
-      "Other giant squid to mate with",
-      "Sperm whales coming to hunt it",
-      "The deep sea floor far below it"
-     ],
-     "context": "A diving sperm whale sets the small jellyfish and crustaceans around it flashing, and the team worked out that a giant squid's eye could pick out that big glowing shape more than 120 metres away, early enough to flee, though the whale's sonar reaches farther still; for small points of light such as prey or a mate, eyes so huge would add little. The team calls this a hypothesis, and some scientists argue the eyes are not unusually large for so large an animal."
-    },
-    "why": "Small glowing prey was the natural guess, and he asked how a squid could see a dark whale in black water; the conclusion is now told and that question asked. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that no sunlight is left down there but that tiny creatures glow when something big pushes through them, and that for a small light nearby a smaller eye does as well; only a large, faint glow far off needs an eye this size."
-  }
- },
- "bfe39c1873": {
-  "first": {
-   "question": "The vampire squid, up to about 30 centimetres long, lives 600 metres or more down, in dark water with almost no oxygen in it. Its scientific name, Vampyroteuthis infernalis, means 'vampire squid of hell'. Henk-Jan Hoving and Bruce Robison studied years of video of it from robot submarines and kept live ones in a laboratory tank. How does it get its food?",
-   "answer": "It catches falling crumbs on sticky threads",
-   "choices": [
-    "It bites passing fish and drinks their blood",
-    "It catches falling crumbs on sticky threads",
-    "It chases shrimp and grabs them with its arms",
-    "It lures small fish with lights on its arms"
-   ],
-   "context": "The vampire squid lives on marine snow, the slow fall of dead bodies, droppings and mucus from the water above. It lets out one of its two thin threads at a time, up to eight times as long as its body, draws it through its arms once bits have stuck to it, wraps the food in mucus and passes the ball to its mouth: a low-energy way of life that suits water so poor in oxygen, where few hunters follow it."
-  },
-  "first_hash": "af203ec01d",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "af203ec01d",
-    "was": {
-     "question": "The vampire squid, up to about 30 centimetres long, lives 600 metres or more down, in dark water with almost no oxygen in it. Its scientific name, Vampyroteuthis infernalis, means 'vampire squid of hell'. Henk-Jan Hoving and Bruce Robison studied years of video of it from robot submarines and kept live ones in a laboratory tank. How does it get its food?",
-     "answer": "It catches falling crumbs on sticky threads",
-     "choices": [
-      "It bites passing fish and drinks their blood",
-      "It catches falling crumbs on sticky threads",
-      "It chases shrimp and grabs them with its arms",
-      "It lures small fish with lights on its arms"
-     ],
-     "context": "The vampire squid lives on marine snow, the slow fall of dead bodies, droppings and mucus from the water above. It lets out one of its two thin threads at a time, up to eight times as long as its body, draws it through its arms once bits have stuck to it, wraps the food in mucus and passes the ball to its mouth: a low-energy way of life that suits water so poor in oxygen, where few hunters follow it."
-    },
-    "why": "Luring fish with lights fitted deep, dark water as well; what the video showed is now told, and the question asks what the thread is for. Key reworded, same fact."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "'It lures small fish with lights on its arms' fits deep, dark water just as well. Say what the video and the tank showed short of the answer: it drifts almost still, was never seen to seize live prey, and has two long, thin threads that it lets out and draws in; and that dead bits of plankton and droppings sink from the water above."
+  "check": {
+   "of": "b0b5ed22ff4d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.mbari.org/news/researchers-solve-mystery-of-deep-sea-fish-with-tubular-eyes-and-transparent-head/",
+    "https://grokipedia.com/page/Barreleye"
+   ]
   }
  },
  "9079fbc801": {
@@ -213,6 +126,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that some bacteria were already known to live on the sulfur gas that comes from such vents and to leave sulfur behind. Without it the crystals look like the worm's own food, and only a reader who has met vent life gets past that."
+  },
+  "check": {
+   "of": "4ea5e74bd0b1",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://gsas.harvard.edu/news/qa-colleen-cavanaugh",
+    "https://en.wikipedia.org/wiki/Riftia"
+   ]
   }
  },
  "9dff8c3edc": {
@@ -249,9 +172,242 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the danger is and what its body is like: 'Its soft body is mostly water, with no skin to hold it in, and on a hot rock it can dry out or cook. It stays where it is until the tide comes back.' Then crawling away falls out, and a reader can see why a cover of pale grit helps."
+  },
+  "check": {
+   "of": "a01ff504531c",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.montereybayaquarium.org/animals/animals-a-to-z/aggregating-anemone",
+    "https://inverts.wallawalla.edu/Cnidaria/Class-Anthozoa/Subclass_Zoantharia/Order_Actiniaria/Anthopleura_elegantissima.html",
+    "https://en.wikipedia.org/wiki/Sea_anemone"
+   ]
   }
  },
- "bcd7193994": {
+ "9b49040dc9": {
+  "first": {
+   "question": "Sonar operators in the Second World War kept finding a false sea floor a few hundred metres down, in water far deeper than that. The false floor turned out to be a dense crowd of small animals, many of them lanternfish. Followed through a day and a night, what did the false floor do?",
+   "answer": "It rose at dusk and sank again at dawn",
+   "choices": [
+    "It sank at dusk and rose again at dawn",
+    "It stayed at one depth day and night",
+    "It rose at dusk and sank again at dawn",
+    "It rose and fell twice a day with the tides"
+   ],
+   "context": "After dark, lanternfish and the other animals of the layer swim up toward the surface to feed in the food-rich water, and before sunrise they sink back into the deep, where hunters that need light to find prey cannot see them. Made by billions of animals across the world's oceans, this daily rise and fall is often called the greatest migration on Earth; the first operators to see the false floor suspected faulty equipment."
+  },
+  "first_hash": "eeb288e923",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "eeb288e923",
+    "was": {
+     "question": "Sonar operators in the Second World War kept finding a false sea floor a few hundred metres down, in water far deeper than that. The false floor turned out to be a dense crowd of small animals, many of them lanternfish. Followed through a day and a night, what did the false floor do?",
+     "answer": "It rose at dusk and sank again at dawn",
+     "choices": [
+      "It sank at dusk and rose again at dawn",
+      "It stayed at one depth day and night",
+      "It rose at dusk and sank again at dawn",
+      "It rose and fell twice a day with the tides"
+     ],
+     "context": "After dark, lanternfish and the other animals of the layer swim up toward the surface to feed in the food-rich water, and before sunrise they sink back into the deep, where hunters that need light to find prey cannot see them. Made by billions of animals across the world's oceans, this daily rise and fall is often called the greatest migration on Earth; the first operators to see the false floor suspected faulty equipment."
+    },
+    "why": "Dusk and dawn rested on nothing in the stem; where the food is and how the hunters hunt now tell them apart."
+   },
+   {
+    "round": "p3",
+    "from": "9b49040dc9",
+    "was": {
+     "question": "Sonar finds the sea floor by sending down sound and timing the echo. Sonar operators in the Second World War kept finding a false sea floor a few hundred metres down, in water far deeper than that. The sound was bouncing off a dense crowd of small animals, many of them fish called lanternfish. There is much more for them to eat near the surface, but many of the hunters that eat them need light to find them. Followed through a day and a night, what did the false floor do?",
+     "answer": "It rose at dusk and sank again at dawn",
+     "choices": [
+      "It sank at dusk and rose again at dawn",
+      "It stayed at one depth day and night",
+      "It rose at dusk and sank again at dawn",
+      "It rose and fell twice a day with the tides"
+     ],
+     "context": "After dark the animals of the layer swim up to feed, when hunters that need light cannot see them. Before sunrise they sink back into the gloom of deep water. Some of the first operators to see the false floor suspected that their equipment was broken. Billions of animals make this trip every day across the world's oceans, and it is often called the greatest migration on Earth."
+    },
+    "why": "about half stay down"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One line on how they live: 'Their food is the tiny drifting life near the surface, and the bigger fish that hunt them hunt by sight.' Then I could tell dusk from dawn; now the two opposite choices rest on nothing in the stem."
+  },
+  "check": {
+   "of": "a31f9a887ef8",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "Not all of the layer climbs. Klevjer and others (2016) found that about half of its echo does on average, from some 20 percent in the Indian Ocean to 90 percent in the eastern Pacific, off whose coast the false floor was first studied.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4728495",
+    "https://grokipedia.com/page/Deep_scattering_layer",
+    "https://oceanexplorer.noaa.gov/facts/vertical-migration.html"
+   ],
+   "fix": [
+    [
+     "After dark the animals of the layer swim up to feed",
+     "After dark many animals of the layer swim up to feed",
+     "about half stay down"
+    ],
+    [
+     "card: its animals feed near the surface at night, then hide by day in the dark deep",
+     "many of its animals feed near the surface at night, then hide by day in the deep",
+     "about half stay down"
+    ]
+   ]
+  }
+ },
+ "b34cb568d2": {
+  "first": {
+   "question": "A giant squid's eyes are about 27 centimetres across, with pupils some 9 centimetres wide; with the colossal squid's, they are the largest eyes of any animal. Dan-Eric Nilsson's team worked out what eyes so big could see in the dark below 600 metres that smaller eyes could not. What did they conclude the huge eyes are best suited to spot?",
+   "answer": "Sperm whales coming to hunt it",
+   "choices": [
+    "Small glowing prey far away",
+    "Other giant squid to mate with",
+    "Sperm whales coming to hunt it",
+    "The deep sea floor far below it"
+   ],
+   "context": "A diving sperm whale sets the small jellyfish and crustaceans around it flashing, and the team worked out that a giant squid's eye could pick out that big glowing shape more than 120 metres away, early enough to flee, though the whale's sonar reaches farther still; for small points of light such as prey or a mate, eyes so huge would add little. The team calls this a hypothesis, and some scientists argue the eyes are not unusually large for so large an animal."
+  },
+  "first_hash": "a4cd85e35e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a4cd85e35e",
+    "was": {
+     "question": "A giant squid's eyes are about 27 centimetres across, with pupils some 9 centimetres wide; with the colossal squid's, they are the largest eyes of any animal. Dan-Eric Nilsson's team worked out what eyes so big could see in the dark below 600 metres that smaller eyes could not. What did they conclude the huge eyes are best suited to spot?",
+     "answer": "Sperm whales coming to hunt it",
+     "choices": [
+      "Small glowing prey far away",
+      "Other giant squid to mate with",
+      "Sperm whales coming to hunt it",
+      "The deep sea floor far below it"
+     ],
+     "context": "A diving sperm whale sets the small jellyfish and crustaceans around it flashing, and the team worked out that a giant squid's eye could pick out that big glowing shape more than 120 metres away, early enough to flee, though the whale's sonar reaches farther still; for small points of light such as prey or a mate, eyes so huge would add little. The team calls this a hypothesis, and some scientists argue the eyes are not unusually large for so large an animal."
+    },
+    "why": "Small glowing prey was the natural guess, and he asked how a squid could see a dark whale in black water; the conclusion is now told and that question asked. KEY CHANGED."
+   },
+   {
+    "round": "p3",
+    "from": "cae0ab1f79",
+    "was": {
+     "question": "A giant squid's eye is about 27 centimetres across, as wide as a dinner plate. With the colossal squid's, it is the largest eye of any living animal. Dan-Eric Nilsson's team worked out what so large an eye could do that a smaller one could not, in the black water below 600 metres. They concluded that it was best suited to spotting a sperm whale, which hunts giant squid, as a big, faint glow more than 120 metres away. Yet a sperm whale gives off no light of its own. Where, in their view, does the glow come from?",
+     "answer": "Small animals that flash when it bumps them",
+     "choices": [
+      "Small animals that flash when it bumps them",
+      "The glowing squid that it has swallowed",
+      "Moonlight that shines on its wet skin",
+      "The heat that comes off its big, warm body"
+     ],
+     "context": "The deep sea is full of small jellyfish and crustaceans that flash when something knocks into them, so a diving whale is outlined in faint sparks. The team worked out that a giant squid could see this early enough to flee, though the whale's sonar reaches farther still. For a small light such as prey or a mate, so huge an eye would add little. The team calls this a hypothesis, and some scientists argue that the eyes are not unusually large for so large an animal."
+    },
+    "why": "faint daylight reaches 1,000 metres"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that no sunlight is left down there but that tiny creatures glow when something big pushes through them, and that for a small light nearby a smaller eye does as well; only a large, faint glow far off needs an eye this size."
+  },
+  "check": {
+   "of": "02c88724a3eb",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://lup.lub.lu.se/record/2431696",
+    "https://www.nationalgeographic.com/science/article/giant-squid-what-big-eyes-you-have-all-the-better-to-spot-sperm-whales-with-my-dear",
+    "https://oceanservice.noaa.gov/facts/light_travel.html"
+   ],
+   "fix": [
+    [
+     "in the black water below 600 metres",
+     "in the dark water below 600 metres",
+     "faint daylight reaches 1,000 metres"
+    ]
+   ]
+  }
+ },
+ "bfe39c1873": {
+  "first": {
+   "question": "The vampire squid, up to about 30 centimetres long, lives 600 metres or more down, in dark water with almost no oxygen in it. Its scientific name, Vampyroteuthis infernalis, means 'vampire squid of hell'. Henk-Jan Hoving and Bruce Robison studied years of video of it from robot submarines and kept live ones in a laboratory tank. How does it get its food?",
+   "answer": "It catches falling crumbs on sticky threads",
+   "choices": [
+    "It bites passing fish and drinks their blood",
+    "It catches falling crumbs on sticky threads",
+    "It chases shrimp and grabs them with its arms",
+    "It lures small fish with lights on its arms"
+   ],
+   "context": "The vampire squid lives on marine snow, the slow fall of dead bodies, droppings and mucus from the water above. It lets out one of its two thin threads at a time, up to eight times as long as its body, draws it through its arms once bits have stuck to it, wraps the food in mucus and passes the ball to its mouth: a low-energy way of life that suits water so poor in oxygen, where few hunters follow it."
+  },
+  "first_hash": "af203ec01d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "af203ec01d",
+    "was": {
+     "question": "The vampire squid, up to about 30 centimetres long, lives 600 metres or more down, in dark water with almost no oxygen in it. Its scientific name, Vampyroteuthis infernalis, means 'vampire squid of hell'. Henk-Jan Hoving and Bruce Robison studied years of video of it from robot submarines and kept live ones in a laboratory tank. How does it get its food?",
+     "answer": "It catches falling crumbs on sticky threads",
+     "choices": [
+      "It bites passing fish and drinks their blood",
+      "It catches falling crumbs on sticky threads",
+      "It chases shrimp and grabs them with its arms",
+      "It lures small fish with lights on its arms"
+     ],
+     "context": "The vampire squid lives on marine snow, the slow fall of dead bodies, droppings and mucus from the water above. It lets out one of its two thin threads at a time, up to eight times as long as its body, draws it through its arms once bits have stuck to it, wraps the food in mucus and passes the ball to its mouth: a low-energy way of life that suits water so poor in oxygen, where few hunters follow it."
+    },
+    "why": "Luring fish with lights fitted deep, dark water as well; what the video showed is now told, and the question asks what the thread is for. Key reworded, same fact."
+   },
+   {
+    "round": "p3",
+    "from": "bfe39c1873",
+    "was": {
+     "question": "The vampire squid is a soft, slow animal up to about 30 centimetres long. It lives 600 metres or more down, in dark water with so little oxygen that few other animals can live there. Henk-Jan Hoving and Bruce Robison studied years of video of it from robot submarines. It often hung still and let out one thin thread, up to eight times as long as its body. Then it drew the thread in through its arms and passed something from it to its mouth. The two found hardly any sign that it catches living animals. What does the thread gather?",
+     "answer": "Dead scraps sinking from the water above",
+     "choices": [
+      "Dead scraps sinking from the water above",
+      "Tiny plants growing in the water around it",
+      "Small fish drawn to the lights on its arms",
+      "Blood from fish that brush against it"
+     ],
+     "context": "The vampire squid lives mostly on marine snow, the slow fall of dead bodies, droppings and mucus from the water above. Bits of it stick to the thread, and the animal wraps them in mucus before it eats them. Its scientific name means \"vampire squid of hell\", but it drinks no blood. Hanging still and waiting for scraps takes little energy, which suits water so poor in oxygen."
+    },
+    "why": "the young eat living animals; Golikov's later study, 2019"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'It lures small fish with lights on its arms' fits deep, dark water just as well. Say what the video and the tank showed short of the answer: it drifts almost still, was never seen to seize live prey, and has two long, thin threads that it lets out and draws in; and that dead bits of plankton and droppings sink from the water above."
+  },
+  "check": {
+   "of": "7f221da60bef",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "Golikov and others (2019), from the chemistry of 104 beaks, found that young vampire squid eat living zooplankton and turn to sinking matter as they grow.",
+   "sources": [
+    "https://www.mbari.org/news/mbari-researchers-discover-what-vampire-squids-eat-its-not-what-you-think/",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6910912/",
+    "https://grokipedia.com/page/Vampire_squid"
+   ],
+   "fix": [
+    [
+     "The vampire squid lives mostly on marine snow",
+     "A grown vampire squid lives mostly on marine snow",
+     "the young eat living animals"
+    ],
+    [
+     "which suits water so poor in oxygen.",
+     "which suits water so poor in oxygen. A later study suggests that young vampire squid hunt tiny living animals instead.",
+     "Golikov's later study, 2019"
+    ]
+   ]
+  }
+ },
+ "b674ca4414": {
   "first": {
    "question": "A dead grey whale lay on the floor of Monterey Canyon, off California, almost 2,900 metres down, when scientists exploring with a robot submarine came upon it early in 2002. Its body was carpeted with small red worms of a kind no one had seen before. What do these worms feed on?",
    "answer": "The bones of the whale",
@@ -280,11 +436,46 @@
      "context": "They are Osedax, whose name means 'bone devourer': they have no mouth and no gut, but grow roots into the bone that dissolve it, and bacteria inside the roots break down the oil locked within. Hagfish and other scavengers strip a whale's flesh first, and its oil-rich bones can then feed the animals of the deep floor for decades."
     },
     "why": "The stem pictured a whole whale, so blubber fitted, and in fact flesh was left when it was found; it now says where the worms sat, and asks what he was left asking, how a soft worm gets into bone. KEY CHANGED."
+   },
+   {
+    "round": "p3",
+    "from": "bcd7193994",
+    "was": {
+     "question": "Scientists with a robot submarine found a dead grey whale early in 2002, almost 2,900 metres down on the floor of Monterey Canyon, off California. Small red worms of a kind no one had seen before covered those of its bones that lay bare. Each worm was soft, with no mouth and no teeth, yet the lower end of its body sat in a hollow inside the solid bone. Scans of other bones where such worms had lived showed that each hole is only a millimetre or two wide at the top but spreads out much wider underneath. How does so soft a worm get into bone?",
+     "answer": "It gives off acid that dissolves the bone",
+     "choices": [
+      "It spins round to drill a hole in the bone",
+      "It creeps into a crack already in the bone",
+      "It gives off acid that dissolves the bone",
+      "It waits for crabs to break the bone open"
+     ],
+     "context": "The worms are Osedax, whose name means \"bone devourer\". Each one grows soft roots that give off acid and spread through the bone as it dissolves. Bacteria inside the roots break down the oil locked within. A whale's oil-rich bones can feed the animals of the deep floor for decades."
+    },
+    "why": "plainer English"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what was left of the whale: other animals had stripped it of nearly all its flesh. 'Its body was carpeted' makes me picture a whole dead whale, and then the blubber is the likelier food."
+  },
+  "check": {
+   "of": "a06baefdadc0",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://scripps.ucsd.edu/news/bizarre-bone-worms-emit-acid-feast-whale-skeletons",
+    "https://en.wikipedia.org/wiki/Osedax",
+    "https://eprints.whiterose.ac.uk/82860/1/Higgs%202014%20Journal%20of%20the%20Marine%20Biological%20Association%20of%20the%20United%20Kingdom.pdf",
+    "https://www.mbari.org/whale-carcass-yields-bone-devouring-worms/"
+   ],
+   "fix": [
+    [
+     "covered those of its bones that lay bare.",
+     "covered the bones that lay bare.",
+     "plainer English"
+    ]
+   ]
   }
  }
 }

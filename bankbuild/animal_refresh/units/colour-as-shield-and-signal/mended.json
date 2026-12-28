@@ -235,35 +235,12 @@
    "needs": "Say that sea snakes hunt damselfish, or, better, tell that it turned banded and stretched out two arms like a sea snake each time damselfish came, and ask why it chose that shape. A stinging jellyfish or a spiny lionfish would scare small fish too."
   },
   "check": {
-   "of": "8be3ffb6a5a9",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The key says flatly that banded sea snakes hunt and eat damselfish. That holds for some of them. The paper rests it on one line, 'M. Norman, personal observation' (Wikipedia and National Geographic say the same), and the best-known banded sea snake, Laticauda colubrina, lives almost wholly on eels, though damselfish have been found in some stomachs. Say 'are known to eat damselfish', and let the context say that Norman had seen it and that many of these snakes eat mostly eels. The card has the same slip. The context's 'dangerous to touch or bite' is also loose: the paper says that the clearest models (sea snake, lionfish and sole) all make strong toxins. The rest of the stem is right.",
+   "of": "34261fc55530",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://eprints.whiterose.ac.uk/91/1/tregenzat5.pdf",
-    "https://animaldiversity.org/accounts/Laticauda_colubrina/"
-   ],
-   "fix": [
-    [
-     "Banded sea snakes hunt and eat damselfish",
-     "Banded sea snakes are known to eat damselfish",
-     "Many eat almost only eels"
-    ],
-    [
-     "Norman's team saw the snake pose only when damselfish attacked,",
-     "Norman had seen sea snakes prey on damselfish, though many banded sea snakes live mostly on eels. His team saw the snake pose only when damselfish attacked,",
-     "Says how it is known"
-    ],
-    [
-     "The animals it copies are dangerous to touch or bite: a lionfish has venomous spines, and a banded sea snake has a venomous bite.",
-     "The animals that it copies most clearly all make strong poisons: a lionfish has them in its spines, a sole at the base of its fins, and a banded sea snake in its bite.",
-     "The paper's own three models"
-    ],
-    [
-     "card: a hunter that eats damselfish",
-     "a hunter known to eat damselfish",
-     "Many eat almost only eels"
-    ]
+    "https://eprints.whiterose.ac.uk/91/1/tregenzat5.pdf"
    ]
   }
  },
@@ -319,28 +296,14 @@
    "needs": "Say that for about a century books had called the viceroy a tasty butterfly that fooled birds with a borrowed coat, that nobody had properly tested it, and give one fact of the result to reason from, such as how many viceroy bodies the birds left uneaten."
   },
   "check": {
-   "of": "33f7a9e1dd4f",
-   "round": "k1",
+   "of": "ed7b32103986",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "41% of viceroys eaten against 98% of the tasty butterflies; monarchs about equally disliked (no exact figure found). Grokipedia and Wikipedia name salicylic acid, but the chemical studies (Prudic and others, 2007 and 2019) name phenolic glycosides, 'chemical relatives of aspirin'. I saw the 2007 paper only in search results and cannot say that salicylic acid is absent, so the safer words are better.",
    "sources": [
-    "https://envirobites.org/2022/02/14/hey-lay-off-the-viceroy/",
-    "https://link.springer.com/article/10.1007/BF00328409",
     "https://news.arizona.edu/news/tasty-florida-butterfly-turns-sour",
-    "https://link.springer.com/article/10.1007/s10886-007-9282-5"
-   ],
-   "fix": [
-    [
-     "Its caterpillars eat willow leaves and store bitter salicylic acid from them.",
-     "Its caterpillars eat willow leaves, and the butterfly keeps bitter chemicals from them, close kin of aspirin.",
-     "Studies name other willow chemicals"
-    ],
-    [
-     "card: feed on willows and store their bitter salicylic acid, so",
-     "feed on willows and keep bitter chemicals from the leaves, so",
-     "Studies name other willow chemicals"
-    ]
+    "https://experts.arizona.edu/en/publications/isolation-identification-and-quantification-of-potential-defensiv/",
+    "https://doi.org/10.1007/BF00328409"
    ]
   }
  }

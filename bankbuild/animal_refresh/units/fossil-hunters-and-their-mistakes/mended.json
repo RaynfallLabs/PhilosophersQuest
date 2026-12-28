@@ -186,20 +186,21 @@
    "needs": "Say what the teeth were like and what they came from: 'The teeth were leaf-shaped, with notched edges, and worn flat at the top as by chewing plants. Mantell was sure they came from a giant reptile that nobody had ever seen.' That rules out the crocodile, the barracuda and the rhinoceros; as told, a giant crocodile is the first thing one thinks of."
   },
   "check": {
-   "of": "3dc1dae6c954",
-   "round": "k1",
+   "of": "1758d1ce6603",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Iguanodon",
-    "https://www.nhm.ac.uk/discover/the-discovery-of-iguanodon.html"
+    "https://www.nhm.ac.uk/discover/the-discovery-of-iguanodon.html",
+    "https://grokipedia.com/page/Iguanodon"
    ],
-   "note": "The museum calls them 'fairly large teeth'; 'huge' would make a kid picture something far bigger.",
+   "note": "The question is right; the card still said \"huge\".",
    "fix": [
     [
-     "a handful of huge fossil teeth",
-     "a handful of large fossil teeth",
-     "'fairly large' in the source"
+     "card: Gideon Mantell's huge fossil teeth",
+     "Gideon Mantell's large fossil teeth",
+     "the source says fairly large"
     ]
    ]
   }
@@ -256,21 +257,14 @@
    "needs": "The stem still fits a thief on a stolen nest. Give the evidence: an egg of that same kind was opened and held an unhatched baby of Oviraptor's own family, and the skeletons lay with their arms spread round the eggs."
   },
   "check": {
-   "of": "5e72590aa091",
-   "round": "k1",
+   "of": "ed3dce237a76",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Oviraptor",
-    "https://en.wikipedia.org/wiki/Protoceratops"
-   ],
-   "note": "The eggs were taken for those of Protoceratops, which belongs to the horned dinosaurs' group but had no real horns; the horns do no work in the question.",
-   "fix": [
-    [
-     "Scientists took the eggs for a horned dinosaur's,",
-     "Scientists took the eggs for a different dinosaur's,",
-     "Protoceratops had no true horns"
-    ]
+    "https://embryo.asu.edu/pages/oviraptor-philoceratops-dinosaurs",
+    "https://grokipedia.com/page/Oviraptor"
    ]
   }
  },
@@ -326,22 +320,13 @@
    "needs": "Say what an ichthyosaur was: an air-breathing reptile of the dinosaurs' seas, shaped like a dolphin and swimming by its tail. Add that the bend was natural and ran down into the lower edge of something, so that a flat whale's fluke is shut out."
   },
   "check": {
-   "of": "65d13decc8e2",
-   "round": "k1",
+   "of": "37edc9fcb94c",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Ichthyosauria",
-    "https://grokipedia.com/page/Ichthyosauria",
-    "https://engines.egr.uh.edu/episode/973"
-   ],
-   "note": "The early kinds had long bodies more like a lizard's (Chaohusaurus, read in a search extract), so the dolphin's shape holds for many ichthyosaurs, not for all.",
-   "fix": [
-    [
-     "Their bodies were shaped much like a dolphin's.",
-     "Many of them had bodies shaped much like a dolphin's.",
-     "early kinds were lizard-shaped"
-    ]
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8995021"
    ]
   }
  }

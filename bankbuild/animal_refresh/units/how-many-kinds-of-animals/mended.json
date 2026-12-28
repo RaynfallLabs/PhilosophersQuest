@@ -188,85 +188,6 @@
    ]
   }
  },
- "1384c67d22": {
-  "first": {
-   "question": "Sir Harry Johnston heard of the okapi, a shy animal of the Congo rainforest that the Mbuti people knew well, though it was unknown to science. He never saw a living one himself. He sent the first pieces of it to Philip Sclater in London late in 1900, and Sclater named a new species from them. What were those pieces?",
-   "answer": "Two belts that soldiers had cut from its hide",
-   "choices": [
-    "Two belts that soldiers had cut from its hide",
-    "A skull with a pair of short, skin-covered horns",
-    "A tail that a hunter had used as a fly whisk",
-    "A pair of hooves from an animal hunters killed"
-   ],
-   "context": "Soldiers had cut the hide into strips to wear as belts, and Johnston was allowed to take two. From those strips alone Sclater named the animal Equus johnstoni, an apparently new kind of zebra, until a whole skin and two skulls reached Johnston in 1901 and showed it was a relative of the giraffe; it is now Okapia johnstoni."
-  },
-  "first_hash": "70a40baa28",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "70a40baa28",
-    "was": {
-     "question": "Sir Harry Johnston heard of the okapi, a shy animal of the Congo rainforest that the Mbuti people knew well, though it was unknown to science. He never saw a living one himself. He sent the first pieces of it to Philip Sclater in London late in 1900, and Sclater named a new species from them. What were those pieces?",
-     "answer": "Two belts that soldiers had cut from its hide",
-     "choices": [
-      "Two belts that soldiers had cut from its hide",
-      "A skull with a pair of short, skin-covered horns",
-      "A tail that a hunter had used as a fly whisk",
-      "A pair of hooves from an animal hunters killed"
-     ],
-     "context": "Soldiers had cut the hide into strips to wear as belts, and Johnston was allowed to take two. From those strips alone Sclater named the animal Equus johnstoni, an apparently new kind of zebra, until a whole skin and two skulls reached Johnston in 1901 and showed it was a relative of the giraffe; it is now Okapia johnstoni."
-    },
-    "why": "Nothing led to two belts; the stem now tells how Johnston, looking for a horse, turned his back on real okapi tracks as an antelope's, and asks what they looked like. Key changed; the belts move to the context."
-   },
-   {
-    "round": "p2",
-    "from": "4061725169",
-    "was": {
-     "question": "The okapi lives deep in the Congo rainforest. The Mbuti people there knew it well, but no scientist had ever seen one. Sir Harry Johnston went looking for it around 1900. From all that he had heard, he believed that it was some kind of horse. His guides showed him tracks and told him that an okapi had made them. He would not believe it. He took them for the tracks of a big antelope, such as an eland, and refused to follow them. What did each footprint look like?",
-     "answer": "Two hoof marks, side by side",
-     "choices": [
-      "One round hoof mark, unbroken",
-      "Three blunt toes, spread apart",
-      "A broad pad with claw marks",
-      "Two hoof marks, side by side"
-     ],
-     "context": "An antelope walks on two hooves to a foot, and so do a cow and a deer. An okapi does too, so the guides had been right. A horse has a single hoof on each foot. Johnston never saw a living okapi, but he sent Philip Sclater in London two belts that soldiers had cut from its striped hide, and from those alone Sclater named a new kind of zebra. A whole skin and two skulls reached Johnston in 1901 and showed that the animal was a relative of the giraffe."
-    },
-    "why": "he had heard of several hooves; nobody followed the trail; what he was really told"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "An odd detail with nothing that leads to it. Say that the pieces made Sclater think that the animal was a new kind of zebra, though they told him nothing of its feet, teeth or horns, so that only striped hide fits; or ask what he took the animal for and why."
-  },
-  "check": {
-   "of": "3830fccc3983",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://tetzoo.com/blog/2023/4/11/the-discovery-of-the-okapi-part-1",
-    "https://en.wikipedia.org/wiki/Okapi"
-   ],
-   "fix": [
-    [
-     "From all that he had heard, he believed that it was some kind of horse.",
-     "He had heard that it was like a donkey with a zebra's stripes, and he believed that it was some kind of horse.",
-     "he had heard of several hooves"
-    ],
-    [
-     "so the guides had been right.",
-     "so the guides may well have been right.",
-     "nobody followed the trail"
-    ],
-    [
-     "A horse has a single hoof on each foot.",
-     "A horse has a single hoof on each foot, though Johnston had been told of more than one, and had wondered about a three-toed horse of long ago.",
-     "what he was really told"
-    ]
-   ]
-  }
- },
  "4d127c61a1": {
   "first": {
    "question": "For centuries giant squid were known mostly from dead or dying ones washed ashore or caught in nets, and from pieces found in sperm whales' stomachs. Tsunemi Kubodera and Kyoichi Mori hung a camera and a bait squid on a line 900 metres down off Japan's Ogasawara Islands, and in September 2004 it photographed a living giant squid in the deep sea for the first time. What did the photographs show about how a giant squid hunts?",
@@ -319,8 +240,8 @@
    "needs": "Say that many scientists had pictured the giant squid as a slow, weak drifter, and that the camera caught it going for the bait. Then ask what the pictures showed of how it hunts. A drifter that eats what floats by still fits a squid photographed beside a hanging bait."
   },
   "check": {
-   "of": "c334776869b6",
-   "round": "k1",
+   "of": "b2fb3c450270",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
@@ -329,8 +250,8 @@
    ],
    "fix": [
     [
-     "That makes it a far more active hunter",
-     "That would make it a far more active hunter",
+     "card: So it is no slow drifter.",
+     "So it is probably no slow drifter.",
      "the photographs only suggest it"
     ]
    ]
@@ -388,26 +309,97 @@
    "needs": "Say what the team found: her DNA matched neither the olingos nor the kinkajou, but it did match some skins that had lain in museum drawers under the olingo's name. As told, a kinkajou or a hybrid fits just as well."
   },
   "check": {
-   "of": "3bd81d78cf5d",
-   "round": "k1",
+   "of": "d44c768f9ac5",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760134/",
-    "https://en.wikipedia.org/wiki/Olinguito",
-    "https://www.mprnews.org/story/2013/08/15/news/olinguito-new-mammal-species"
+    "https://en.wikipedia.org/wiki/Olinguito"
+   ]
+  }
+ },
+ "1384c67d22": {
+  "first": {
+   "question": "Sir Harry Johnston heard of the okapi, a shy animal of the Congo rainforest that the Mbuti people knew well, though it was unknown to science. He never saw a living one himself. He sent the first pieces of it to Philip Sclater in London late in 1900, and Sclater named a new species from them. What were those pieces?",
+   "answer": "Two belts that soldiers had cut from its hide",
+   "choices": [
+    "Two belts that soldiers had cut from its hide",
+    "A skull with a pair of short, skin-covered horns",
+    "A tail that a hunter had used as a fly whisk",
+    "A pair of hooves from an animal hunters killed"
    ],
-   "note": "No source names the idea that she was a cross, but the 2013 paper rules it out: genes of two sorts (one passed down by mothers alone, one from both parents) gave the same tree, with the olinguito as the first branch of the olingos' own line, the coatis next to them and the kinkajou far off; and the paper calls it reproductively isolated and a distinct biological species.",
+   "context": "Soldiers had cut the hide into strips to wear as belts, and Johnston was allowed to take two. From those strips alone Sclater named the animal Equus johnstoni, an apparently new kind of zebra, until a whole skin and two skulls reached Johnston in 1901 and showed it was a relative of the giraffe; it is now Okapia johnstoni."
+  },
+  "first_hash": "70a40baa28",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "70a40baa28",
+    "was": {
+     "question": "Sir Harry Johnston heard of the okapi, a shy animal of the Congo rainforest that the Mbuti people knew well, though it was unknown to science. He never saw a living one himself. He sent the first pieces of it to Philip Sclater in London late in 1900, and Sclater named a new species from them. What were those pieces?",
+     "answer": "Two belts that soldiers had cut from its hide",
+     "choices": [
+      "Two belts that soldiers had cut from its hide",
+      "A skull with a pair of short, skin-covered horns",
+      "A tail that a hunter had used as a fly whisk",
+      "A pair of hooves from an animal hunters killed"
+     ],
+     "context": "Soldiers had cut the hide into strips to wear as belts, and Johnston was allowed to take two. From those strips alone Sclater named the animal Equus johnstoni, an apparently new kind of zebra, until a whole skin and two skulls reached Johnston in 1901 and showed it was a relative of the giraffe; it is now Okapia johnstoni."
+    },
+    "why": "Nothing led to two belts; the stem now tells how Johnston, looking for a horse, turned his back on real okapi tracks as an antelope's, and asks what they looked like. Key changed; the belts move to the context."
+   },
+   {
+    "round": "p2",
+    "from": "4061725169",
+    "was": {
+     "question": "The okapi lives deep in the Congo rainforest. The Mbuti people there knew it well, but no scientist had ever seen one. Sir Harry Johnston went looking for it around 1900. From all that he had heard, he believed that it was some kind of horse. His guides showed him tracks and told him that an okapi had made them. He would not believe it. He took them for the tracks of a big antelope, such as an eland, and refused to follow them. What did each footprint look like?",
+     "answer": "Two hoof marks, side by side",
+     "choices": [
+      "One round hoof mark, unbroken",
+      "Three blunt toes, spread apart",
+      "A broad pad with claw marks",
+      "Two hoof marks, side by side"
+     ],
+     "context": "An antelope walks on two hooves to a foot, and so do a cow and a deer. An okapi does too, so the guides had been right. A horse has a single hoof on each foot. Johnston never saw a living okapi, but he sent Philip Sclater in London two belts that soldiers had cut from its striped hide, and from those alone Sclater named a new kind of zebra. A whole skin and two skulls reached Johnston in 1901 and showed that the animal was a relative of the giraffe."
+    },
+    "why": "he had heard of several hooves; nobody followed the trail; what he was really told"
+   },
+   {
+    "round": "p3",
+    "from": "1384c67d22",
+    "was": {
+     "question": "The okapi lives deep in the Congo rainforest. The Mbuti people there knew it well, but no scientist had ever seen one. Sir Harry Johnston went looking for it around 1900. He had heard that it was like a donkey with a zebra's stripes, and he believed that it was some kind of horse. His guides showed him tracks and told him that an okapi had made them. He would not believe it. He took them for the tracks of a big antelope, such as an eland, and refused to follow them. What did each footprint look like?",
+     "answer": "Two hoof marks, side by side",
+     "choices": [
+      "One round hoof mark, unbroken",
+      "Three blunt toes, spread apart",
+      "A broad pad with claw marks",
+      "Two hoof marks, side by side"
+     ],
+     "context": "An antelope walks on two hooves to a foot, and so do a cow and a deer. An okapi does too, so the guides may well have been right. A horse has a single hoof on each foot, though Johnston had been told of more than one, and had wondered about a three-toed horse of long ago. Johnston never saw a living okapi, but he sent Philip Sclater in London two belts that soldiers had cut from its striped hide, and from those alone Sclater named a new kind of zebra. A whole skin and two skulls reached Johnston in 1901 and showed that the animal was a relative of the giraffe."
+    },
+    "why": "says whose hooves were meant"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "An odd detail with nothing that leads to it. Say that the pieces made Sclater think that the animal was a new kind of zebra, though they told him nothing of its feet, teeth or horns, so that only striped hide fits; or ask what he took the animal for and why."
+  },
+  "check": {
+   "of": "34d3b7011329",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://tetzoo.com/blog/2023/4/11/the-discovery-of-the-okapi-part-1",
+    "https://en.wikipedia.org/wiki/Okapi"
+   ],
    "fix": [
     [
-     "Their DNA was different too, and so was hers.",
-     "Their DNA was different too, and so was hers: it set them on a branch of their own, beside the olingos and far from their look-alike, the kinkajou.",
-     "rules out a cross"
-    ],
-    [
-     "and the smallest member of the raccoon family.",
-     "and the smallest member of the raccoon family. A cross would have carried DNA from both of its parents' kinds, not DNA of a line of its own.",
-     "says why no cross"
+     "though Johnston had been told of more than one, and had wondered about a three-toed horse of long ago.",
+     "but Johnston had been told that the okapi had more, and for a while he wondered about a three-toed kind of horse from long ago.",
+     "says whose hooves were meant"
     ]
    ]
   }

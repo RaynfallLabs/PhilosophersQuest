@@ -191,88 +191,19 @@
    "needs": "Say what the land is like: flat, open prairie where a summer storm can send a sheet of water over the hard ground. Without it, a rim that breaks a cold wind fits nearly as well."
   },
   "check": {
-   "of": "7e9991fe4b56",
-   "round": "k1",
+   "of": "2557b3069954",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.nps.gov/wica/learn/nature/blacktail-prairie-dog-cynomys-ludovicianus.htm",
-    "https://grokipedia.com/page/Black-tailed_prairie_dog"
+    "https://scholarsarchive.byu.edu/gbn/vol49/iss4/19"
    ],
    "fix": [
     [
-     "that keeps the water out",
-     "that helps keep the water out",
-     "burrows do sometimes flood"
-    ]
-   ]
-  }
- },
- "a1510c9fd3": {
-  "first": {
-   "question": "A caddisfly larva crawls over a streambed, dragging a tube built of sand grains and tiny pebbles, with its soft body tucked safely inside. What holds the grains of its case together underwater?",
-   "answer": "Silk it spins from its mouth",
-   "choices": [
-    "Silk it spins from its mouth",
-    "Mud it packs in with its legs",
-    "Slime that oozes from its skin",
-    "Sticky sap from water plants"
-   ],
-   "context": "A caddisfly larva makes silk in glands near its mouth and glues sand, pebbles, twigs or bits of leaf into a case it carries everywhere, a shield and a disguise on the streambed. An artist who gave larvae flakes of gold, pearls and gemstones in place of sand got cases of gold and jewels. The grown caddisfly is a hairy-winged insect, close kin to the moths."
-  },
-  "first_hash": "0714897e16",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "0714897e16",
-    "was": {
-     "question": "A caddisfly larva crawls over a streambed, dragging a tube built of sand grains and tiny pebbles, with its soft body tucked safely inside. What holds the grains of its case together underwater?",
-     "answer": "Silk it spins from its mouth",
-     "choices": [
-      "Silk it spins from its mouth",
-      "Mud it packs in with its legs",
-      "Slime that oozes from its skin",
-      "Sticky sap from water plants"
-     ],
-     "context": "A caddisfly larva makes silk in glands near its mouth and glues sand, pebbles, twigs or bits of leaf into a case it carries everywhere, a shield and a disguise on the streambed. An artist who gave larvae flakes of gold, pearls and gemstones in place of sand got cases of gold and jewels. The grown caddisfly is a hairy-winged insect, close kin to the moths."
-    },
-    "why": "Never said what a caddisfly is, and slime or mud fitted: its kinship with the moths and the fine sticky threads are now told, and the choices are four things a thread could be."
-   },
-   {
-    "round": "p2",
-    "from": "e2b2a906e2",
-    "was": {
-     "question": "A caddisfly larva is the young of a small winged insect, close kin to the moths. It lives on a streambed and builds a tube of sand grains and tiny pebbles around its soft body. It drags this case everywhere it goes. Inside the case, fine sticky threads run back and forth from grain to grain and hold them together, even under water. What are the threads?",
-     "answer": "Silk it spins from its mouth",
-     "choices": [
-      "Silk it spins from its mouth",
-      "Slime it oozes from its skin",
-      "Hairs it sheds from its back",
-      "Roots it tears from water plants"
-     ],
-     "context": "The silk comes from glands near the larva's mouth, and it sticks even to wet stones. The case is a shield and a disguise. An artist once gave larvae flakes of gold, pearls and gemstones in place of sand, and they built cases of jewels. Moths and caddisflies both come from an insect of long ago that spun silk."
-    },
-    "why": "many kinds build no case"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what a caddisfly larva is: the young of a small winged insect that is close kin to moths and butterflies. That kinship is what leads to the answer; without it slime from its skin fits as well."
-  },
-  "check": {
-   "of": "1396b01b0a0f",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "Too sweeping. The stem now speaks of caddisfly larvae in general (\"It lives on a streambed and builds a tube of sand grains\"), where the old one showed one larva. Many kinds build no case at all (some live free, some spin nets or fixed shelters), others build with leaves and sticks, and many live in lakes and ponds. Say \"In some kinds, it lives on a streambed and builds ...\". The key is right.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Caddisfly",
-    "https://www.eurekalert.org/news-releases/682844"
-   ],
-   "fix": [
-    [
-     "It lives on a streambed and builds",
-     "In some kinds, it lives on a streambed and builds",
-     "many kinds build no case"
+     "card: The raised rim also keeps rainwater from pouring in and flooding the tunnels below.",
+     "The raised rim also helps keep rainwater from pouring in and flooding the tunnels below.",
+     "as the mended stem says"
     ]
    ]
   }
@@ -329,19 +260,19 @@
    "needs": "Spit, grass and mud all fit the scene, and the bird is not named. Say that with its thin, sharp bill it first pricks a row of small holes along both edges of the leaf."
   },
   "check": {
-   "of": "37fe36478f9a",
-   "round": "k1",
+   "of": "c4b0a96e9ac5",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Common_tailorbird",
-    "https://grokipedia.com/page/Common_tailorbird"
+    "https://www.nhm.ac.uk/discover/the-bird-that-stitches-its-home.html",
+    "https://en.wikipedia.org/wiki/Common_tailorbird"
    ],
    "fix": [
     [
-     "it picks a big leaf that is still growing on the plant",
-     "it may use one big leaf that is still growing on the plant",
-     "often two or three leaves"
+     "card: It pulls the edges of a large leaf, still on its plant, into a pouch.",
+     "It pulls the edges of a large leaf, or of two or three, still on the plant, into a pouch.",
+     "often more than one leaf"
     ]
    ]
   }
@@ -398,19 +329,101 @@
    "needs": "Say that a mud dauber is a slim wasp and not a bee; even then crickets and caterpillars, which other wasps use, fit as well as spiders. Better: tell that she packs in spiders that lie still but live, and ask why she does not kill them (they stay fresh)."
   },
   "check": {
-   "of": "d7d554239ce2",
-   "round": "k1",
+   "of": "e7d10d4cad91",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Sceliphron_caementarium",
-    "https://grokipedia.com/page/Mud_dauber"
+    "https://en.wikipedia.org/wiki/Sceliphron_caementarium"
+   ]
+  }
+ },
+ "a272c45b42": {
+  "first": {
+   "question": "A caddisfly larva crawls over a streambed, dragging a tube built of sand grains and tiny pebbles, with its soft body tucked safely inside. What holds the grains of its case together underwater?",
+   "answer": "Silk it spins from its mouth",
+   "choices": [
+    "Silk it spins from its mouth",
+    "Mud it packs in with its legs",
+    "Slime that oozes from its skin",
+    "Sticky sap from water plants"
+   ],
+   "context": "A caddisfly larva makes silk in glands near its mouth and glues sand, pebbles, twigs or bits of leaf into a case it carries everywhere, a shield and a disguise on the streambed. An artist who gave larvae flakes of gold, pearls and gemstones in place of sand got cases of gold and jewels. The grown caddisfly is a hairy-winged insect, close kin to the moths."
+  },
+  "first_hash": "0714897e16",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0714897e16",
+    "was": {
+     "question": "A caddisfly larva crawls over a streambed, dragging a tube built of sand grains and tiny pebbles, with its soft body tucked safely inside. What holds the grains of its case together underwater?",
+     "answer": "Silk it spins from its mouth",
+     "choices": [
+      "Silk it spins from its mouth",
+      "Mud it packs in with its legs",
+      "Slime that oozes from its skin",
+      "Sticky sap from water plants"
+     ],
+     "context": "A caddisfly larva makes silk in glands near its mouth and glues sand, pebbles, twigs or bits of leaf into a case it carries everywhere, a shield and a disguise on the streambed. An artist who gave larvae flakes of gold, pearls and gemstones in place of sand got cases of gold and jewels. The grown caddisfly is a hairy-winged insect, close kin to the moths."
+    },
+    "why": "Never said what a caddisfly is, and slime or mud fitted: its kinship with the moths and the fine sticky threads are now told, and the choices are four things a thread could be."
+   },
+   {
+    "round": "p2",
+    "from": "e2b2a906e2",
+    "was": {
+     "question": "A caddisfly larva is the young of a small winged insect, close kin to the moths. It lives on a streambed and builds a tube of sand grains and tiny pebbles around its soft body. It drags this case everywhere it goes. Inside the case, fine sticky threads run back and forth from grain to grain and hold them together, even under water. What are the threads?",
+     "answer": "Silk it spins from its mouth",
+     "choices": [
+      "Silk it spins from its mouth",
+      "Slime it oozes from its skin",
+      "Hairs it sheds from its back",
+      "Roots it tears from water plants"
+     ],
+     "context": "The silk comes from glands near the larva's mouth, and it sticks even to wet stones. The case is a shield and a disguise. An artist once gave larvae flakes of gold, pearls and gemstones in place of sand, and they built cases of jewels. Moths and caddisflies both come from an insect of long ago that spun silk."
+    },
+    "why": "many kinds build no case"
+   },
+   {
+    "round": "p3",
+    "from": "a1510c9fd3",
+    "was": {
+     "question": "A caddisfly larva is the young of a small winged insect, close kin to the moths. In some kinds, it lives on a streambed and builds a tube of sand grains and tiny pebbles around its soft body. It drags this case everywhere it goes. Inside the case, fine sticky threads run back and forth from grain to grain and hold them together, even under water. What are the threads?",
+     "answer": "Silk it spins from its mouth",
+     "choices": [
+      "Silk it spins from its mouth",
+      "Slime it oozes from its skin",
+      "Hairs it sheds from its back",
+      "Roots it tears from water plants"
+     ],
+     "context": "The silk comes from glands near the larva's mouth, and it sticks even to wet stones. The case is a shield and a disguise. An artist once gave larvae flakes of gold, pearls and gemstones in place of sand, and they built cases of jewels. Moths and caddisflies both come from an insect of long ago that spun silk."
+    },
+    "why": "\"it\" had nothing to mean"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a caddisfly larva is: the young of a small winged insect that is close kin to moths and butterflies. That kinship is what leads to the answer; without it slime from its skin fits as well."
+  },
+  "check": {
+   "of": "31d032d5b828",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.uky.edu/Ag/CritterFiles/casefile/insects/caddisflies/caddisflies.htm",
+    "https://tolweb.org/Trichoptera/8230"
    ],
    "fix": [
     [
-     "Under a porch roof she builds",
-     "Under a porch roof the female builds",
-     "\"she\" had no female named"
+     "In some kinds, it lives on a streambed and builds",
+     "In some kinds, the larva lives on a streambed and builds",
+     "\"it\" had nothing to mean"
+    ],
+    [
+     "card: A caddisfly larva, the young of a moth-like insect, creeps along a streambed inside a case.",
+     "Many a caddisfly larva, the young of a moth-like insect, creeps along a streambed inside a case.",
+     "many kinds build no case"
     ]
    ]
   }

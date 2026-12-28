@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem never says that flying squirrels are active only at night, so 'busy almost all of the time' in endless dark fits. Say that in the woods they come out at nightfall, and that she wanted to know whether the dark tells them when, or some clock inside."
+  },
+  "check": {
+   "of": "d95be02d3d87",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://halbergchronobiologycenter.umn.edu/removing-environmental-factors",
+    "https://en.wikipedia.org/wiki/Phase_response_curve",
+    "https://en.wikipedia.org/wiki/Patricia_DeCoursey"
+   ]
   }
  },
  "a7c6aa0193": {
@@ -69,6 +80,27 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'Also' makes the bear sound like the woodchuck, and 'as warm as in summer' lies a hair away from the key. Tell that the bear cools by only a few degrees and ask why it can (a big body with thick fur loses heat slowly), or say that a bear can wake and run off if disturbed and that its heat still sinks a little."
+  },
+  "check": {
+   "of": "63859ea41d05",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.pbs.org/wgbh/nova/article/bear-essentials-of-hibernation",
+    "https://www.nps.gov/articles/species-spotlight-black-bear.htm",
+    "https://pubmed.ncbi.nlm.nih.gov/21330544/",
+    "https://earthsky.org/earth/what-we-didnt-know-about-hibernating-black-bears",
+    "https://grokipedia.com/page/Groundhog"
+   ],
+   "note": "The key is right (NOVA: 'warm pelts and lower surface-to-mass ratio'), and the stem asks only what helps. The card gives it as the whole cause, but a denned bear also shivers for days at a time and so warms itself up again (Toien, 2011).",
+   "fix": [
+    [
+     "card: because a big body in thick fur loses its heat slowly.",
+     "partly because a big body in thick fur loses its heat slowly.",
+     "the bear shivers too"
+    ]
+   ]
   }
  },
  "5232ef97a9": {
@@ -105,9 +137,20 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The answer only raises the real question. Say that woodchucks sleep through the winter on their fat, that nothing is green in February and that they mate in March; tell that the males went back to sleep, and ask what the early visits were for (getting to know the females near them, so as to be ready)."
+  },
+  "check": {
+   "of": "5b3ab568130b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nwf.org/Magazines/National-Wildlife/2006/Groundhogs",
+    "https://www.psu.edu/news/research/story/male-groundhogs-hibernate-less-visit-ladies",
+    "https://grokipedia.com/page/Groundhog"
+   ]
   }
  },
- "e7de0ba934": {
+ "3ca78a87b6": {
   "first": {
    "question": "Erich Eberts kept male ruby-throated hummingbirds in a laboratory from midsummer until the time came to fly south, and weighed their fat every day. On many nights he checked whether each bird let its body cool into torpor, a deep power-down that saves energy. In late summer, on which nights did the birds go torpid?",
    "answer": "Even on nights when they were already fat",
@@ -136,14 +179,49 @@
      "context": "In midsummer a bird went torpid only as an emergency, when its fat fell to about 5 per cent of its weight. In late summer that limit vanished: the birds went torpid about as often as before, but now even with about a third of their weight in fat, and the longer a bird spent in torpor, the more weight it gained for its journey of thousands of kilometres to Central America."
     },
     "why": "Every clue led to 'only when their fat was low'. Told both seasons and asked why a fat bird should power down (key changed)."
+   },
+   {
+    "round": "p3",
+    "from": "e7de0ba934",
+    "was": {
+     "question": "A hummingbird can power down for the night. It lets its body cool down and uses very little energy, which is called torpor. Erich Eberts kept male ruby-throated hummingbirds in a laboratory from midsummer until the time came to fly south. In midsummer a bird went into torpor, as a rule, only when its fat had almost run out. In late summer the birds did it even when they were so plump that about one third of them was fat. Their room was no colder than before, and they had plenty of food. Why, most likely, did such fat birds go into torpor?",
+     "answer": "To save up fuel for the long flight",
+     "choices": [
+      "To save up fuel for the long flight",
+      "To burn off some of their extra fat",
+      "To stay alive until the morning",
+      "To make up for a colder room"
+     ],
+     "context": "A bird in torpor burns very little of its fat overnight, so more is left for its journey of thousands of kilometres to Central America. In late summer, the longer a bird spent in torpor, the more weight it gained. In midsummer torpor was for emergencies, when a bird's fat had fallen to about 5 per cent of its weight."
+    },
+    "why": "reads as one bird in three"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem leads straight to 'only when their fat was low'. Say that in midsummer the birds powered down only when they were nearly out of fat, as in an emergency, and that in late summer they were laying up fat for the long flight south. Then ask what changed, or why they now did it on nights when they were already fat."
+  },
+  "check": {
+   "of": "4ecb69b2795b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://elifesciences.org/digests/70062",
+    "https://elifesciences.org/articles/70062",
+    "https://utoronto.ca/news/hummingbirds-enter-overnight-hibernation-state-save-energy-long-trip-south-u-t-research"
+   ],
+   "note": "'So plump that about one third of them was fat' can be read as one bird in three being fat. Say that it is a third of each bird's weight. The rest agrees with the paper (as much nectar as they wanted by day, about 20 degrees Celsius all summer).",
+   "fix": [
+    [
+     "so plump that about one third of them was fat.",
+     "so plump that fat made up about one third of each bird's weight.",
+     "reads as one bird in three"
+    ]
+   ]
   }
  },
- "5957f523ff": {
+ "48eb049734": {
   "first": {
    "question": "Edmund Jaeger and two students were exploring a desert canyon in southeastern California in December 1946 when they found a small bird tucked into a crack in the rock. Its feet and eyelids were cold, and they could find no heartbeat or breathing, yet it was alive. Jaeger found the same bird in the same crack winter after winter. Which bird was it?",
    "answer": "The common poorwill",
@@ -172,14 +250,60 @@
      "context": "The common poorwill, a small nightjar of the western deserts, is the only bird known to stay torpid for weeks at a time, the nearest any bird comes to true hibernation. Jaeger's bird slept about three months; when he measured it, its body was about 18 degrees Celsius instead of its usual 41. A hummingbird such as Anna's goes torpid only for a night, and swallows fly south for the winter; the Hopi call the poorwill the sleeping one."
     },
     "why": "A hummingbird that goes cold at night fitted a small bird in a crack. Added how long it lay there and the marks of its kind, which no other choice has."
+   },
+   {
+    "round": "p3",
+    "from": "5957f523ff",
+    "was": {
+     "question": "Edmund Jaeger, a naturalist, was exploring a desert canyon in southeastern California with two students in December 1946 when they found a small bird tucked into a crack in the rock. Its feet and eyelids were cold, and they could find no heartbeat or breathing, yet it was alive. The same bird was back in the crack for several winters, and once it lay there cold and still for nearly three months. It was mottled grey and brown, with a short bill and a very wide mouth for snapping up moths in the dark. Which bird was it?",
+     "answer": "The common poorwill",
+     "choices": [
+      "The common poorwill",
+      "Anna's hummingbird",
+      "The barn swallow",
+      "The burrowing owl"
+     ],
+     "context": "Jaeger had put a band on the bird's leg, and so he knew it again. The common poorwill, a small nightjar of western North America, is the only bird known to stay torpid for weeks at a time, the nearest any bird comes to true hibernation. Jaeger's bird had cooled to about 18 degrees Celsius instead of its usual 41. A hummingbird such as Anna's goes torpid only for a night, and barn swallows fly south for the winter. The Hopi call the poorwill the sleeping one."
+    },
+    "why": "Jaeger wrote 'presumably the same'; banded only in January 1948"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the bird lay there for weeks without eating, and one mark of its kind that no hummingbird has: a wide-mouthed, mottled bird that catches insects on the wing by night. As told, a hummingbird that goes cold at night fits a small bird in a California crack just as well."
+  },
+  "check": {
+   "of": "a33438669529",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "It tells a guess as a fact. Jaeger's own paper (The Condor, 1949, read only in search extracts, as the full text would not open) says that on 26 November 1947 'presumably the same individual' was in the niche, and that he banded it on 5 January 1948. So the band cannot show that the bird of December 1946 was the one that came back; it shows only the return in November 1948. The long sleep of about 85 days was in the second winter, 1947-48. Tell it so, in the stem, the context and the card. The key stands.",
+   "sources": [
+    "https://sora.unm.edu/sites/default/files/journals/condor/v051n03/p0105-p0109.pdf",
+    "https://digitalcommons.usf.edu/condor/vol51/iss3/1",
+    "https://www.lauraerickson.com/radio/program/10843/hibernation/",
+    "https://grokipedia.com/page/Common_poorwill",
+    "https://en.wikipedia.org/wiki/Common_poorwill"
+   ],
+   "fix": [
+    [
+     "The same bird was back in the crack for several winters, and once it lay there cold and still for nearly three months.",
+     "The next winter what seemed to be the same bird was back in the crack, and it lay there cold and still for nearly three months.",
+     "Jaeger wrote 'presumably the same'"
+    ],
+    [
+     "Jaeger had put a band on the bird's leg, and so he knew it again.",
+     "In that second winter Jaeger put a band on the bird's leg, and so he knew it when it came back once more.",
+     "banded only in January 1948"
+    ],
+    [
+     "card: Jaeger's bird slept about three months, and he found it in that crevice again winter after winter.",
+     "Probably the same bird slept there for about three months the next winter, and it came back again after Jaeger banded it.",
+     "banded only in January 1948"
+    ]
+   ]
   }
  },
- "4eeefc95ee": {
+ "3e67317f56": {
   "first": {
    "question": "When the last pools of rainwater shrink away in the dry inland of Australia, the water-holding frog digs down into the clay and waits underground, for many months or even years, until rain comes again. Once it has settled in, it slowly wraps its whole body, all but its nostrils, in a snug cocoon. What is the cocoon made of?",
    "answer": "Layers of its own outer skin",
@@ -208,11 +332,46 @@
      "context": "Underground the frog keeps loosening the thin outer layer of its skin without casting it off, and the layers build up into a tough cocoon that keeps its body from drying out in the parched soil. This shutdown through heat and drought is called estivation. When rain soaks down, the frog breaks out, climbs to the surface, and may eat the cocoon."
     },
     "why": "Mud from the burrow and wax from the skin fitted as well. Told how the cocoon looks and grows while the frog lies still, and swapped the wax for silk."
+   },
+   {
+    "round": "p3",
+    "from": "4eeefc95ee",
+    "was": {
+     "question": "When the last pools of rainwater shrink away in the dry inland of Australia, the water-holding frog digs down into the clay and waits for rain, for many months or even years. It tucks in its legs and lies quite still. Within about a week a thin, see-through cocoon covers it all over, except for its nostrils. Every two days or so the cocoon gains one more sheet, far thinner than paper, and little by little it grows thick and tough. What is the cocoon made of?",
+     "answer": "Layers of its own outer skin",
+     "choices": [
+      "Layers of its own outer skin",
+      "Mud it plasters over its body",
+      "Silk it spins from its mouth",
+      "Leaves it drags into the burrow"
+     ],
+     "context": "Above ground a frog like this sheds its thin outer skin every few days. Underground it keeps loosening that skin but does not cast it off, and the sheets build up into a cocoon that keeps its body from drying out in the parched soil. This shutdown through heat and drought is called estivation. When rain soaks down, the frog breaks out, climbs to the surface, and may eat the cocoon."
+    },
+    "why": "still thin as paper"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Mud from the burrow or wax from the skin fits as well. Say what the cocoon looks like and how it grows: thin and see-through, like many sheets of tissue paper, with one more sheet added every few days while the frog lies still."
+  },
+  "check": {
+   "of": "b60ae5df06f0",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://connectsci.au/zo/article/43/5/429/43183/Cocoon-Formation-and-Structure-in-the-Estivating",
+    "https://www.open.edu/openlearn/mod/oucontent/view.php?id=18463&section=2.2",
+    "https://en.wikipedia.org/wiki/Water-holding_frog"
+   ],
+   "note": "Even some 200 sheets of 0.4 thousandths of a millimetre make a cocoon no thicker than a sheet of paper; the paper says 'progressively thicker'.",
+   "fix": [
+    [
+     "it grows thick and tough.",
+     "it grows thicker and tougher.",
+     "still thin as paper"
+    ]
+   ]
   }
  }
 }

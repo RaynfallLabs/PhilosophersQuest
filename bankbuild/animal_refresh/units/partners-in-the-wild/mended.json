@@ -45,84 +45,6 @@
    ]
   }
  },
- "e67c85804e": {
-  "first": {
-   "question": "A clownfish swims in and out of a sea anemone's tentacles all day long. Those tentacles are armed with stinging cells that stun most small fish that brush against them. What keeps the clownfish from being stung?",
-   "answer": "A coat of slime on its skin",
-   "choices": [
-    "A coat of slime on its skin",
-    "Scales too tough to pierce",
-    "Speed too great for the stings",
-    "A poison the anemone avoids"
-   ],
-   "context": "A clownfish's skin is coated in mucus, a slime that keeps the anemone's stinging cells from firing, though scientists are still working out exactly how. A clownfish settles into a new anemone slowly, touching its tentacles bit by bit, and only ten kinds of anemone take clownfish in."
-  },
-  "first_hash": "5b95b798af",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5b95b798af",
-    "was": {
-     "question": "A clownfish swims in and out of a sea anemone's tentacles all day long. Those tentacles are armed with stinging cells that stun most small fish that brush against them. What keeps the clownfish from being stung?",
-     "answer": "A coat of slime on its skin",
-     "choices": [
-      "A coat of slime on its skin",
-      "Scales too tough to pierce",
-      "Speed too great for the stings",
-      "A poison the anemone avoids"
-     ],
-     "context": "A clownfish's skin is coated in mucus, a slime that keeps the anemone's stinging cells from firing, though scientists are still working out exactly how. A clownfish settles into a new anemone slowly, touching its tentacles bit by bit, and only ten kinds of anemone take clownfish in."
-    },
-    "why": "Tough scales fitted, and nothing said that the fish touches the tentacles; the stem now says how the cells work and that they do not go off, and the two dead choices are replaced."
-   },
-   {
-    "round": "p2",
-    "from": "e67c85804e",
-    "was": {
-     "question": "A clownfish is a small fish that makes its home in a sea anemone. The anemone's tentacles are covered with stinging cells. When a fish touches them, the cells shoot out tiny poison darts, which stun most small fish. The clownfish brushes against the tentacles all day long, yet hardly any of the cells go off. What protects it?",
-     "answer": "A coat of slime on its skin",
-     "choices": [
-      "A coat of slime on its skin",
-      "Scales too tough to pierce",
-      "Blood that poison cannot harm",
-      "Stripes that warn the anemone"
-     ],
-     "context": "The slime, or mucus, does not set off the anemone's stinging cells as other fish do, though scientists are still working out exactly how. A clownfish settles into a new anemone slowly, touching its tentacles bit by bit. Only ten kinds of anemone take clownfish in."
-    },
-    "why": "says how its slime differs; every fish is slimy"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that the stinging cells go off by themselves when they touch what feels like food, that the clownfish does brush against the tentacles, and that its scales are no tougher than those of the small fish that get stung."
-  },
-  "check": {
-   "of": "ad417b1b2f54",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://grokipedia.com/page/Clownfish",
-    "https://www.eurekalert.org/news-releases/1073724",
-    "https://doaj.org/article/69a8e27e9e6c4d1186d73d1da3d13498",
-    "https://www.nwf.org/Magazines/National-Wildlife/1997/Friends-and-Anemones",
-    "https://australian.museum/learn/animals/fishes/why-dont-anemonefishes-get-stung/"
-   ],
-   "note": "The slime IS different. Two teams (published in BMC Biology and in Scientific Reports, both in 2025) measured less sialic acid, a sugar that can trigger the stinging cells, in the slime of anemonefish than in that of damselfish that do not live with anemones (13 to 16 against 21 to 30 micromoles a litre in one of them). The first team thinks that this is the reason; the second doubts that it is enough by itself. NWF adds that the slime is thought to be extra thick. The papers themselves would not open; read in the news release and in search extracts of the abstracts.",
-   "fix": [
-    [
-     "The slime, or mucus, does not set off the anemone's stinging cells as other fish do, though scientists are still working out exactly how.",
-     "Other fish are slimy too, but a clownfish's slime is different: it does not set off the stinging cells as theirs does. It holds less of a certain sugar, which can make the cells fire, than the slime of related fish that do not live with anemones. Scientists are still working out whether that is the whole reason.",
-     "says how its slime differs"
-    ],
-    [
-     "card: A coat of slime on its skin keeps the stinging cells from firing, though scientists are still working out exactly how.",
-     "A coat of slime on its skin keeps the stinging cells from firing. Other fish are slimy too, but a clownfish's slime holds less of a sugar that can set the cells off, and scientists are still working out whether that is the whole reason.",
-     "card says how it differs"
-    ]
-   ]
-  }
- },
  "241185c8eb": {
   "first": {
    "question": "Red-billed oxpeckers ride on a black rhinoceros all day, picking ticks off its thick hide. What else do the birds do that helps the rhino?",
@@ -175,50 +97,14 @@
    "needs": "Pulling thorns or burrs fits a picking bird just as well. Say that a black rhino sees very poorly but hears well, and that people have long hunted it for its horn; then ask how the birds help."
   },
   "check": {
-   "of": "0d36d8b75623",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "(1) 'Often when the person was still too far off for a rhino to see' is in no source. The reports of the walking test give only the distances (61 metres on average with the birds). A study of a black rhino's retina (Visual Neuroscience, 2008) worked out that it could make out a person at about 200 metres against a good background, and says that its name for poor sight is 'not supported'. Right words: 'and from much farther away'. (2) The wrong choice 'Keep its eyes clear of flies and dirt' is partly true: oxpeckers eat flies and mucus, and a study in the Kruger park lists feeding at the eyes among their usual habits. Put a false one in its place.",
+   "of": "c425a9d703b3",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://www.cambridge.org/core/journals/visual-neuroscience/article/retinal-ganglion-cell-density-of-the-black-rhinoceros-diceros-bicornis-calculating-visual-resolution/BDA8AE4B3A01755EF34342ED0681678F",
-    "https://en.wikipedia.org/wiki/Black_rhinoceros",
-    "https://www.vu.edu.au/about-vu/news-events/news/black-rhinos-eavesdrop-on-alarm-calls-of-hitchhiking-oxpeckers-to-avoid-humans",
     "https://www.eurekalert.org/news-releases/462810",
     "https://www.nationalgeographic.com/animals/article/bird-calls-warn-black-rhinos-humans-poachers",
-    "https://koedoe.co.za/index.php/koedoe/article/view/1316/1841"
-   ],
-   "note": "The rest of the test is right: 23 percent without the birds, 100 percent with them.",
-   "fix": [
-    [
-     "Rhinos with birds noticed every time, often when the person was still too far off for a rhino to see.",
-     "Rhinos with birds noticed every time, and from much farther away.",
-     "no source; eye study disagrees"
-    ],
-    [
-     "A black rhino has sharp ears, but it sees poorly.",
-     "A black rhino has sharp ears, but it sees far less clearly than a person does.",
-     "'poorly' is disputed; this holds"
-    ],
-    [
-     "Keep its eyes clear of flies and dirt",
-     "Fan its hot skin with their wings",
-     "oxpeckers eat flies, feed at eyes"
-    ],
-    [
-     "Birds called red-billed oxpeckers ride on the backs of black rhinos and eat their ticks.",
-     "Birds called red-billed oxpeckers ride on the backs of some black rhinos and eat their ticks.",
-     "only 17 of 100 carried birds"
-    ],
-    [
-     "a rhino that hears it nearly always turns to face the side from which it cannot smell a hunter coming.",
-     "in the tests a rhino that heard it nearly always turned to face the side from which it cannot smell a hunter coming.",
-     "one study in one place"
-    ],
-    [
-     "card: A black rhino sees poorly, and the birds are its watchmen.",
-     "A black rhino sees far less clearly than a person does, and the birds are its watchmen.",
-     "same correction in the card"
-    ]
+    "https://www.cambridge.org/core/journals/visual-neuroscience/article/retinal-ganglion-cell-density-of-the-black-rhinoceros-diceros-bicornis-calculating-visual-resolution/BDA8AE4B3A01755EF34342ED0681678F"
    ]
   }
  },
@@ -274,20 +160,12 @@
    "needs": "Say what aphids are and how they feed: tiny insects that suck the rose's sweet sap all day, far more than they can use. Then the honeydew follows; without it 'milk from little tubes on their backs' fits the stroking better."
   },
   "check": {
-   "of": "e2e8ed0b69a6",
-   "round": "k1",
+   "of": "54f93a2cdd18",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Aphid",
-    "https://en.wikipedia.org/wiki/Honeydew_(secretion)"
-   ],
-   "fix": [
-    [
-     "comes out as honeydew, a sticky liquid that ants love.",
-     "comes out as honeydew, a sticky liquid that many ants love.",
-     "not every kind of ant"
-    ]
+    "https://en.wikipedia.org/wiki/Aphid"
    ]
   }
  },
@@ -343,32 +221,13 @@
    "needs": "Say what the hunters' trouble is: 'Wild bees nest high in hollow trees, and a man could walk for days and not find one by himself. The call is used only when they are after honey.' As told, keeping the hunters together or warning off lions fits a call made again and again on the walk, and nothing hints at a helper."
   },
   "check": {
-   "of": "d4892eda1739",
-   "round": "k1",
+   "of": "3034ef03d007",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.cam.ac.uk/research/news/how-humans-and-wild-birds-collaborate-to-get-precious-resources-of-honey-and-wax",
-    "https://grokipedia.com/page/Greater_honeyguide",
-    "https://en.wikipedia.org/wiki/Greater_honeyguide"
-   ],
-   "note": "The wax is well sourced: Cambridge has the birds devour the wax combs left behind, and another account (read in a search extract) calls the honeyguide one of a handful of birds that can digest wax. Grokipedia says in passing that honey gives the bird some energy too; the stem still shuts honey out, since the hunters carry it off and other birds can digest it.",
-   "fix": [
-    [
-     "The Yao people of Mozambique gather honey from wild bees, which nest high up in trees.",
-     "Some of the Yao people of Mozambique gather honey from wild bees, which often nest high up in trees.",
-     "not all Yao, nor all nests"
-    ],
-    [
-     "A wild bird called the greater honeyguide hears them, comes, and leads them to a nest.",
-     "Often a wild bird called the greater honeyguide hears them, comes, and leads them to a nest.",
-     "it came two times in three"
-    ],
-    [
-     "The nests are hidden in cracks high in the trees",
-     "The nests are often hidden in cracks high in the trees",
-     "source says 'often hidden'"
-    ]
+    "https://www.audubon.org/magazine/meet-greater-honeyguide-bird-understands-humans"
    ]
   }
  },
@@ -424,98 +283,13 @@
    "needs": "Describe the sucker: it lies flat on top of the head, and inside it are two rows of thin bony slats that can be raised and lowered like spines; in a very young remora it starts farther back and moves forward as the fish grows. Lips and gill covers are on the head already and seem better guesses."
   },
   "check": {
-   "of": "592ba6748296",
-   "round": "k1",
+   "of": "714843f2e7c6",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://phys.org/news/2013-01-sharksucker-fish-strange-disc.html",
-    "https://www.scientificamerican.com/blog/running-ponies/how-the-sharksucker-got-its-suction-disc/",
-    "https://www.nationalgeographic.com/science/article/what-good-is-half-a-sucker",
-    "https://en.wikipedia.org/wiki/Remora"
-   ],
-   "note": "The sources say that the disc 'still has the components found in the dorsal fin, the tiny fin spines, spine bases and supporting bones'. None says that they held up the fin of the young remora itself.",
-   "fix": [
-    [
-     "The tiny spines that once held that part up are still inside.",
-     "The tiny spines that hold such a part up on other fish are still inside it.",
-     "never shown holding it up"
-    ],
-    [
-     "A remora is a fish that hitches rides on sharks.",
-     "A remora is a fish that hitches rides on sharks and other big sea animals.",
-     "rays, whales and turtles too"
-    ]
-   ]
-  }
- },
- "0f2fab2095": {
-  "first": {
-   "question": "A cattle egret, a small white bird, walks through a pasture beside a grazing cow and keeps close to the cow wherever it wanders. Why does the egret stay so close?",
-   "answer": "To catch insects its hooves stir up",
-   "choices": [
-    "To catch insects its hooves stir up",
-    "To stay in the cow's cool shadow",
-    "To pick seeds from the trampled grass",
-    "To hide from hawks behind the cow"
-   ],
-   "context": "As the cow walks and grazes, its hooves flush grasshoppers, crickets and flies out of the grass, and the egret, a small heron, snaps them up. Beside cattle it catches prey about three and a half times as often as when it hunts alone, and it follows tractors the same way."
-  },
-  "first_hash": "85f56890fa",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "85f56890fa",
-    "was": {
-     "question": "A cattle egret, a small white bird, walks through a pasture beside a grazing cow and keeps close to the cow wherever it wanders. Why does the egret stay so close?",
-     "answer": "To catch insects its hooves stir up",
-     "choices": [
-      "To catch insects its hooves stir up",
-      "To stay in the cow's cool shadow",
-      "To pick seeds from the trampled grass",
-      "To hide from hawks behind the cow"
-     ],
-     "context": "As the cow walks and grazes, its hooves flush grasshoppers, crickets and flies out of the grass, and the egret, a small heron, snaps them up. Beside cattle it catches prey about three and a half times as often as when it hunts alone, and it follows tractors the same way."
-    },
-    "why": "Shade, hawks and seeds all fitted; the stem now says what the bird eats and that it finds much more food beside a cow."
-   },
-   {
-    "round": "p2",
-    "from": "0f2fab2095",
-    "was": {
-     "question": "A cattle egret is a small white heron. It eats grasshoppers, flies and frogs. In a pasture it walks beside a grazing cow and keeps close to the cow wherever it wanders. Beside a cow, the egret finds food more than three times as often as it does alone. Why does it stay so close?",
-     "answer": "To catch insects its hooves stir up",
-     "choices": [
-      "To catch insects its hooves stir up",
-      "To stay in the cow's cool shadow",
-      "To pick seeds from the trampled grass",
-      "To hide from hawks behind the cow"
-     ],
-     "context": "Grasshoppers and crickets sit hidden in the grass until a hoof comes down near them. Then they jump, and the egret snaps them up. It follows tractors in the same way, for a wheel sends insects up as well as a hoof does."
-    },
-    "why": "a source hints at safety"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what a cattle egret eats: it is a small heron that lives on grasshoppers, flies and frogs. That rules out the seeds and gives me something to reason from."
-  },
-  "check": {
-   "of": "638368b5cbbd",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Cattle_egret",
-    "https://grokipedia.com/page/Cattle_egret"
-   ],
-   "note": "Grokipedia links feeding near livestock with 'reduced predation risk' as well as with more insects. No study found bears that out, and the stem points to food, but the choice about hawks is better replaced.",
-   "fix": [
-    [
-     "To hide from hawks behind the cow",
-     "To keep warm beside the big cow",
-     "a source hints at safety"
-    ]
+    "https://insider.si.edu/2013/02/new-study-proves-the-remoras-sucker-disc-is-a-highly-modified-dorsal-fin-qa-with-co-author-david-johnson/"
    ]
   }
  },
@@ -571,20 +345,12 @@
    "needs": "Say that the shrimp is nearly blind and never goes far from the goby when it is outside. As told, seeing the goby's colours, smelling an alarm or hearing a click all fit."
   },
   "check": {
-   "of": "1a0630431dbc",
-   "round": "k1",
+   "of": "83ade9357ed8",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://australian.museum/learn/animals/fishes/what-is-a-shrimpgoby/",
-    "https://www.reed.edu/biology/courses/BIO342/2014_syllabus_old/2014_WEBSITES/sr_jc_website%202/index.html"
-   ],
-   "fix": [
-    [
-     "The shrimp digs, but it sees very poorly.",
-     "The shrimp digs, but it sees poorly.",
-     "source says only 'poor eyesight'"
-    ]
+    "https://australian.museum/learn/animals/fishes/what-is-a-shrimpgoby/"
    ]
   }
  },
@@ -640,25 +406,192 @@
    "needs": "Say that anemones have stinging tentacles and what the crab has to fear: 'Octopuses crush shells like its own to get at the crab inside, and the crab finds its own food, scraps on the sea floor.' As told, anemones that stun fish for the crab fit too."
   },
   "check": {
-   "of": "0b53302e22f2",
-   "round": "k1",
+   "of": "90e3a32026b1",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Dardanus_pedunculatus",
-    "https://grokipedia.com/page/Hermit_crab",
-    "https://www.nature.com/articles/230401a0.pdf"
+    "https://www.nature.com/articles/230401a0.pdf",
+    "https://en.wikipedia.org/wiki/Dardanus_pedunculatus"
    ],
+   "note": "Ross's 1971 paper could be read only in its opening and as later reviews report it (the anemone's stinging tentacles help to drive off an octopus); 'some hermit crabs' and 'help to keep it away' fit that."
+  }
+ },
+ "e67c85804e": {
+  "first": {
+   "question": "A clownfish swims in and out of a sea anemone's tentacles all day long. Those tentacles are armed with stinging cells that stun most small fish that brush against them. What keeps the clownfish from being stung?",
+   "answer": "A coat of slime on its skin",
+   "choices": [
+    "A coat of slime on its skin",
+    "Scales too tough to pierce",
+    "Speed too great for the stings",
+    "A poison the anemone avoids"
+   ],
+   "context": "A clownfish's skin is coated in mucus, a slime that keeps the anemone's stinging cells from firing, though scientists are still working out exactly how. A clownfish settles into a new anemone slowly, touching its tentacles bit by bit, and only ten kinds of anemone take clownfish in."
+  },
+  "first_hash": "5b95b798af",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5b95b798af",
+    "was": {
+     "question": "A clownfish swims in and out of a sea anemone's tentacles all day long. Those tentacles are armed with stinging cells that stun most small fish that brush against them. What keeps the clownfish from being stung?",
+     "answer": "A coat of slime on its skin",
+     "choices": [
+      "A coat of slime on its skin",
+      "Scales too tough to pierce",
+      "Speed too great for the stings",
+      "A poison the anemone avoids"
+     ],
+     "context": "A clownfish's skin is coated in mucus, a slime that keeps the anemone's stinging cells from firing, though scientists are still working out exactly how. A clownfish settles into a new anemone slowly, touching its tentacles bit by bit, and only ten kinds of anemone take clownfish in."
+    },
+    "why": "Tough scales fitted, and nothing said that the fish touches the tentacles; the stem now says how the cells work and that they do not go off, and the two dead choices are replaced."
+   },
+   {
+    "round": "p2",
+    "from": "e67c85804e",
+    "was": {
+     "question": "A clownfish is a small fish that makes its home in a sea anemone. The anemone's tentacles are covered with stinging cells. When a fish touches them, the cells shoot out tiny poison darts, which stun most small fish. The clownfish brushes against the tentacles all day long, yet hardly any of the cells go off. What protects it?",
+     "answer": "A coat of slime on its skin",
+     "choices": [
+      "A coat of slime on its skin",
+      "Scales too tough to pierce",
+      "Blood that poison cannot harm",
+      "Stripes that warn the anemone"
+     ],
+     "context": "The slime, or mucus, does not set off the anemone's stinging cells as other fish do, though scientists are still working out exactly how. A clownfish settles into a new anemone slowly, touching its tentacles bit by bit. Only ten kinds of anemone take clownfish in."
+    },
+    "why": "says how its slime differs; every fish is slimy"
+   },
+   {
+    "round": "p3",
+    "from": "e67c85804e",
+    "was": {
+     "question": "A clownfish is a small fish that makes its home in a sea anemone. The anemone's tentacles are covered with stinging cells. When a fish touches them, the cells shoot out tiny poison darts, which stun most small fish. The clownfish brushes against the tentacles all day long, yet hardly any of the cells go off. What protects it?",
+     "answer": "Slime unlike that of other fish",
+     "choices": [
+      "Slime unlike that of other fish",
+      "Scales too tough to pierce",
+      "Blood that poison cannot harm",
+      "Stripes that warn the anemone"
+     ],
+     "context": "Other fish are slimy too, but a clownfish's slime is different: it does not set off the stinging cells as theirs does. It holds less of a certain sugar, which can make the cells fire, than the slime of related fish that do not live with anemones. Scientists are still working out whether that is the whole reason. A clownfish settles into a new anemone slowly, touching its tentacles bit by bit. Only ten kinds of anemone take clownfish in."
+    },
+    "why": "true number probably higher"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the stinging cells go off by themselves when they touch what feels like food, that the clownfish does brush against the tentacles, and that its scales are no tougher than those of the small fish that get stung."
+  },
+  "check": {
+   "of": "697d6356bba5",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.oist.jp/node/45440",
+    "https://doaj.org/article/eee76d65faaa438c92b01d5ec209ddcc",
+    "https://www.amnh.org/explore/news-blogs/research-posts/sea-anemones-host-clownfish"
+   ],
+   "note": "Ten is the count of named host anemones; the American Museum of Natural History says that the true number is probably higher.",
    "fix": [
     [
-     "A study in 1971 showed that hermit crabs are protected from octopuses by the anemones they carry.",
-     "A study in 1971 showed that some hermit crabs are protected from octopuses by the anemones they carry.",
-     "tested one group of crabs"
+     "Only ten kinds of anemone take clownfish in.",
+     "Only about ten kinds of anemone take clownfish in.",
+     "true number probably higher"
+    ]
+   ]
+  }
+ },
+ "4083948c52": {
+  "first": {
+   "question": "A cattle egret, a small white bird, walks through a pasture beside a grazing cow and keeps close to the cow wherever it wanders. Why does the egret stay so close?",
+   "answer": "To catch insects its hooves stir up",
+   "choices": [
+    "To catch insects its hooves stir up",
+    "To stay in the cow's cool shadow",
+    "To pick seeds from the trampled grass",
+    "To hide from hawks behind the cow"
+   ],
+   "context": "As the cow walks and grazes, its hooves flush grasshoppers, crickets and flies out of the grass, and the egret, a small heron, snaps them up. Beside cattle it catches prey about three and a half times as often as when it hunts alone, and it follows tractors the same way."
+  },
+  "first_hash": "85f56890fa",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "85f56890fa",
+    "was": {
+     "question": "A cattle egret, a small white bird, walks through a pasture beside a grazing cow and keeps close to the cow wherever it wanders. Why does the egret stay so close?",
+     "answer": "To catch insects its hooves stir up",
+     "choices": [
+      "To catch insects its hooves stir up",
+      "To stay in the cow's cool shadow",
+      "To pick seeds from the trampled grass",
+      "To hide from hawks behind the cow"
+     ],
+     "context": "As the cow walks and grazes, its hooves flush grasshoppers, crickets and flies out of the grass, and the egret, a small heron, snaps them up. Beside cattle it catches prey about three and a half times as often as when it hunts alone, and it follows tractors the same way."
+    },
+    "why": "Shade, hawks and seeds all fitted; the stem now says what the bird eats and that it finds much more food beside a cow."
+   },
+   {
+    "round": "p2",
+    "from": "0f2fab2095",
+    "was": {
+     "question": "A cattle egret is a small white heron. It eats grasshoppers, flies and frogs. In a pasture it walks beside a grazing cow and keeps close to the cow wherever it wanders. Beside a cow, the egret finds food more than three times as often as it does alone. Why does it stay so close?",
+     "answer": "To catch insects its hooves stir up",
+     "choices": [
+      "To catch insects its hooves stir up",
+      "To stay in the cow's cool shadow",
+      "To pick seeds from the trampled grass",
+      "To hide from hawks behind the cow"
+     ],
+     "context": "Grasshoppers and crickets sit hidden in the grass until a hoof comes down near them. Then they jump, and the egret snaps them up. It follows tractors in the same way, for a wheel sends insects up as well as a hoof does."
+    },
+    "why": "a source hints at safety"
+   },
+   {
+    "round": "p3",
+    "from": "0f2fab2095",
+    "was": {
+     "question": "A cattle egret is a small white heron. It eats grasshoppers, flies and frogs. In a pasture it walks beside a grazing cow and keeps close to the cow wherever it wanders. Beside a cow, the egret finds food more than three times as often as it does alone. Why does it stay so close?",
+     "answer": "To catch insects its hooves stir up",
+     "choices": [
+      "To catch insects its hooves stir up",
+      "To stay in the cow's cool shadow",
+      "To pick seeds from the trampled grass",
+      "To keep warm beside the big cow"
+     ],
+     "context": "Grasshoppers and crickets sit hidden in the grass until a hoof comes down near them. Then they jump, and the egret snaps them up. It follows tractors in the same way, for a wheel sends insects up as well as a hoof does."
+    },
+    "why": "one study's count, not all"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a cattle egret eats: it is a small heron that lives on grasshoppers, flies and frogs. That rules out the seeds and gives me something to reason from."
+  },
+  "check": {
+   "of": "e818aa96135b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://sora.unm.edu/sites/default/files/journals/wilson/v088n01/p0145-p0148.pdf",
+    "https://en.wikipedia.org/wiki/Bubulcus_coromandus",
+    "https://experts.umn.edu/en/publications/the-influence-of-foraging-benefits-on-association-of-cattle-egret/"
+   ],
+   "note": "The key and the wrong choices are right. The 'more than three times' is one count (Grubb, 1976: 462 catches in 225 minutes beside a cow, 84 in 145 minutes alone, read in a search extract), not a fact about every egret and every pasture; a popular account gives only about half as many again. Tell it as one study, in the stem and in the card.",
+   "fix": [
+    [
+     "Beside a cow, the egret finds food more than three times as often as it does alone. Why does it stay so close?",
+     "In one study, egrets beside a cow caught food more than three times as often as egrets alone. Why does the egret stay so close?",
+     "one study's count, not all"
     ],
     [
-     "The anemones' stings keep it away.",
-     "The anemones' stings help to keep it away.",
-     "not a perfect guard"
+     "card: Beside cattle it catches prey about three and a half times as often as alone.",
+     "In one study, egrets beside cattle caught about three and a half times as much prey as those hunting by themselves.",
+     "one study's count, not all"
     ]
    ]
   }

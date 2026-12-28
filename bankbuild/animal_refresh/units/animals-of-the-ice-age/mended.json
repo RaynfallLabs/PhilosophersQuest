@@ -191,103 +191,12 @@
    "needs": "Every clue leads to the moose. Tell the surprise: people took it for kin of the moose or the red deer, until genes from its bones set it beside the small fallow deer of English parks; then ask what in its body had hinted at this (the broad, flat antlers), or what settled it."
   },
   "check": {
-   "of": "9f9878fb0c1f",
-   "round": "k1",
+   "of": "765ef69e8c0d",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Irish_elk",
-    "https://grokipedia.com/page/Irish_elk"
-   ],
-   "fix": [
-    [
-     "It stood two meters tall at the shoulder",
-     "It stood about two meters tall at the shoulder",
-     "an estimate; \"about\" was lost"
-    ]
-   ]
-  }
- },
- "2b4906b7e5": {
-  "first": {
-   "question": "Ice Age animals were caught by the thousands in sticky asphalt seeping up from the ground at the La Brea Tar Pits in Los Angeles, and more than three million fossils have been dug from them. Which mammal turns up there more often than any other?",
-   "answer": "The dire wolf",
-   "choices": [
-    "The dire wolf",
-    "The saber-toothed cat",
-    "The American lion",
-    "The short-faced bear"
-   ],
-   "context": "More than 4,000 dire wolves have come out of the asphalt, more than any other mammal. Smilodon, the saber-toothed cat, comes next with more than 2,000, while the American lion (at least 80) and the short-faced bear (at least 30) are far rarer."
-  },
-  "first_hash": "42208fd313",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "42208fd313",
-    "was": {
-     "question": "Ice Age animals were caught by the thousands in sticky asphalt seeping up from the ground at the La Brea Tar Pits in Los Angeles, and more than three million fossils have been dug from them. Which mammal turns up there more often than any other?",
-     "answer": "The dire wolf",
-     "choices": [
-      "The dire wolf",
-      "The saber-toothed cat",
-      "The American lion",
-      "The short-faced bear"
-     ],
-     "context": "More than 4,000 dire wolves have come out of the asphalt, more than any other mammal. Smilodon, the saber-toothed cat, comes next with more than 2,000, while the American lion (at least 80) and the short-faced bear (at least 30) are far rarer."
-    },
-    "why": "The saber-toothed cat fitted every word, and a count cannot be reasoned to: the count is now told with how the wolves lay, and the question asks what it shows. Key changed from the dire wolf to its packs."
-   },
-   {
-    "round": "p2",
-    "from": "8c68b0e8e3",
-    "was": {
-     "question": "Pools of sticky asphalt trapped Ice Age animals at the La Brea Tar Pits, in what is now Los Angeles. The mammal found there most often is the dire wolf, a hunter built like a gray wolf but heavier. Diggers have found more than 4,000 of them. Many lay close together, as though they had been caught at the same time. What does this suggest about dire wolves?",
-     "answer": "They hunted in packs",
-     "choices": [
-      "They hunted in packs",
-      "They hunted in pairs",
-      "They hunted alone",
-      "They hunted at night"
-     ],
-     "context": "A pack goes everywhere together, so one sticky pool could catch many wolves at once. Some of their bones had been badly broken and had healed, and a wolf too hurt to hunt may have lived because others let it eat. Nobody ever watched a living dire wolf, so this is what the bones suggest. The saber-toothed cat comes second at La Brea, with more than 2,000 found."
-    },
-    "why": "bones there are mixed ages; packs do split up"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The saber-toothed cat, the famous beast of La Brea, fits every word. Say that one stuck bison or horse drew many hunters to it and they were caught in turn, so that meat-eaters outnumber plant-eaters there, and that those that came in large packs were caught the most."
-  },
-  "check": {
-   "of": "cbff466acfa1",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "\"Many lay close together, as though they had been caught at the same time\" does not stand. The Hooper museum page says that the wolves lay close together, but the bones at La Brea are churned: John Southon, who dates them, says that \"you can have 11,000-year-old bones right next to ones that are 30,000 years old\". So how close they lie shows nothing about being caught together. What scientists argue from is how MANY wolves there are. The context's \"A pack goes everywhere together\" is too sweeping as well. The key (packs) is right; the words in `fix` put the reason right, on the card too.",
-   "sources": [
-    "https://news.uci.edu/2014/04/30/down-to-the-bones",
-    "https://hoopermuseum.earthsci.carleton.ca/labrea/candir.htm",
-    "https://www.nps.gov/articles/000/dire-wolf.htm",
-    "https://www.scientificamerican.com/blog/laelaps/dire-wolves-were-real/",
-    "https://nhm.org/stories/dire-wolf-ice-age-angeleno",
-    "https://grokipedia.com/page/Dire_wolf"
-   ],
-   "fix": [
-    [
-     "Many lay close together, as though they had been caught at the same time.",
-     "There are so many that scientists think several were often caught at one time.",
-     "bones there are mixed ages"
-    ],
-    [
-     "A pack goes everywhere together, so",
-     "A pack feeds together, so",
-     "packs do split up"
-    ],
-    [
-     "card: So many of the wolves lay close together that scientists think they hunted in packs.",
-     "So many wolves were trapped there that scientists think several were often caught at one time, and that they hunted in packs.",
-     "same reason as the stem"
-    ]
+    "https://en.wikipedia.org/wiki/Irish_elk"
    ]
   }
  },
@@ -343,22 +252,13 @@
    "needs": "The stem never says what the pits were or how an animal died there. Say: 'The tar seeped up in shallow, sticky pools, often hidden under leaves and dust, and any animal that stepped in, large or small, was held fast.' That rules out paws against hooves and plant-eaters who knew better; add that the tar kept every sort of bone equally well."
   },
   "check": {
-   "of": "944743092abd",
-   "round": "k1",
+   "of": "870c23347fbd",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/La_Brea_Tar_Pits",
     "https://ucmp.berkeley.edu/quaternary/labrea.php",
-    "https://hoopermuseum.earthsci.carleton.ca/PleistoceneWebsite/tarpits03.htm",
-    "https://science.howstuffworks.com/environmental/earth/archaeology/la-brea-tar-pits.htm"
-   ],
-   "fix": [
-    [
-     "and it held fast any animal that stepped in, big or small",
-     "and in warm weather it could hold fast any animal that stepped in, big or small",
-     "asphalt is firm when cool"
-    ]
+    "https://hoopermuseum.earthsci.carleton.ca/PleistoceneWebsite/tarpits03.htm"
    ]
   }
  },
@@ -414,20 +314,104 @@
    "needs": "Bark is what any reader expects of a beaver, and grass fits too. Say that its great front teeth were blunt and rounded, no good for felling trees, and that it died out when the shallow lakes and swamps where it lived dried up."
   },
   "check": {
-   "of": "e652321e617f",
-   "round": "k1",
+   "of": "40724f50526b",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Castoroides",
-    "https://grokipedia.com/page/Castoroides",
     "https://news.westernu.ca/2019/05/a-giant-beaver-tale-of-extinction/"
    ],
    "fix": [
     [
-     "It weighed about 100 kilograms",
-     "It may have weighed about 100 kilograms",
-     "estimates run 60 to 125"
+     "card: It ate no wood, and its front teeth",
+     "It seems to have eaten no wood, and its front teeth",
+     "the study found no sign"
+    ]
+   ]
+  }
+ },
+ "2b4906b7e5": {
+  "first": {
+   "question": "Ice Age animals were caught by the thousands in sticky asphalt seeping up from the ground at the La Brea Tar Pits in Los Angeles, and more than three million fossils have been dug from them. Which mammal turns up there more often than any other?",
+   "answer": "The dire wolf",
+   "choices": [
+    "The dire wolf",
+    "The saber-toothed cat",
+    "The American lion",
+    "The short-faced bear"
+   ],
+   "context": "More than 4,000 dire wolves have come out of the asphalt, more than any other mammal. Smilodon, the saber-toothed cat, comes next with more than 2,000, while the American lion (at least 80) and the short-faced bear (at least 30) are far rarer."
+  },
+  "first_hash": "42208fd313",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "42208fd313",
+    "was": {
+     "question": "Ice Age animals were caught by the thousands in sticky asphalt seeping up from the ground at the La Brea Tar Pits in Los Angeles, and more than three million fossils have been dug from them. Which mammal turns up there more often than any other?",
+     "answer": "The dire wolf",
+     "choices": [
+      "The dire wolf",
+      "The saber-toothed cat",
+      "The American lion",
+      "The short-faced bear"
+     ],
+     "context": "More than 4,000 dire wolves have come out of the asphalt, more than any other mammal. Smilodon, the saber-toothed cat, comes next with more than 2,000, while the American lion (at least 80) and the short-faced bear (at least 30) are far rarer."
+    },
+    "why": "The saber-toothed cat fitted every word, and a count cannot be reasoned to: the count is now told with how the wolves lay, and the question asks what it shows. Key changed from the dire wolf to its packs."
+   },
+   {
+    "round": "p2",
+    "from": "8c68b0e8e3",
+    "was": {
+     "question": "Pools of sticky asphalt trapped Ice Age animals at the La Brea Tar Pits, in what is now Los Angeles. The mammal found there most often is the dire wolf, a hunter built like a gray wolf but heavier. Diggers have found more than 4,000 of them. Many lay close together, as though they had been caught at the same time. What does this suggest about dire wolves?",
+     "answer": "They hunted in packs",
+     "choices": [
+      "They hunted in packs",
+      "They hunted in pairs",
+      "They hunted alone",
+      "They hunted at night"
+     ],
+     "context": "A pack goes everywhere together, so one sticky pool could catch many wolves at once. Some of their bones had been badly broken and had healed, and a wolf too hurt to hunt may have lived because others let it eat. Nobody ever watched a living dire wolf, so this is what the bones suggest. The saber-toothed cat comes second at La Brea, with more than 2,000 found."
+    },
+    "why": "bones there are mixed ages; packs do split up"
+   },
+   {
+    "round": "p3",
+    "from": "2b4906b7e5",
+    "was": {
+     "question": "Pools of sticky asphalt trapped Ice Age animals at the La Brea Tar Pits, in what is now Los Angeles. The mammal found there most often is the dire wolf, a hunter built like a gray wolf but heavier. Diggers have found more than 4,000 of them. There are so many that scientists think several were often caught at one time. What does this suggest about dire wolves?",
+     "answer": "They hunted in packs",
+     "choices": [
+      "They hunted in packs",
+      "They hunted in pairs",
+      "They hunted alone",
+      "They hunted at night"
+     ],
+     "context": "A pack feeds together, so one sticky pool could catch many wolves at once. Some of their bones had been badly broken and had healed, and a wolf too hurt to hunt may have lived because others let it eat. Nobody ever watched a living dire wolf, so this is what the bones suggest. The saber-toothed cat comes second at La Brea, with more than 2,000 found."
+    },
+    "why": "early people did see them"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The saber-toothed cat, the famous beast of La Brea, fits every word. Say that one stuck bison or horse drew many hunters to it and they were caught in turn, so that meat-eaters outnumber plant-eaters there, and that those that came in large packs were caught the most."
+  },
+  "check": {
+   "of": "715280ae0573",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "The corrected sentences are sound, but the context says \"Nobody ever watched a living dire wolf\". People were already in North America when dire wolves still lived there (until about 13,000 to 10,000 years ago), and the unit's own card says of the Ice Age giants, \"Early people saw them alive.\" Say \"No scientist ever watched a living dire wolf\".",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dire_wolf",
+    "https://www.nps.gov/articles/000/dire-wolf.htm",
+    "https://hoopermuseum.earthsci.carleton.ca/labrea/candir.htm"
+   ],
+   "fix": [
+    [
+     "Nobody ever watched a living dire wolf,",
+     "No scientist ever watched a living dire wolf,",
+     "early people did see them"
     ]
    ]
   }

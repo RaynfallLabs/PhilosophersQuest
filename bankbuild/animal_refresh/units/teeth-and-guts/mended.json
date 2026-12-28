@@ -33,42 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what he wanted to know and what a gizzard is: 'He wanted to see how strong the gizzard is, the thick-walled bag of muscle where a bird with no teeth has its food ground up'; and that the turkey showed no harm. As told, 'a chamber of its stomach' points to juices, and stabbed walls fit too."
-  }
- },
- "7f1e60719d": {
-  "first": {
-   "question": "Biologists near Naples, Florida, watched a Burmese python about 4.5 metres long swallow a whole white-tailed deer that weighed about two-thirds as much as the snake. The deer was far wider than the python's head. What lets a python open its mouth so wide?",
-   "answer": "The two halves of its lower jaw spread apart",
-   "choices": [
-    "The two halves of its lower jaw spread apart",
-    "It pulls its lower jaw right out of joint",
-    "Its jaws are bendy cartilage, like a shark's",
-    "Its jaws hold no bone, only stretchy muscle"
-   ],
-   "context": "A snake's lower jaw is two separate bones, joined at the chin only by a stretchy ligament, so the halves can spread apart, and each half meets the skull at another movable joint. Snakes do not unhinge or dislocate their jaws, though the old saying claims they do; their mouths are simply very stretchy."
   },
-  "first_hash": "cf44adb1b7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "cf44adb1b7",
-    "was": {
-     "question": "Biologists near Naples, Florida, watched a Burmese python about 4.5 metres long swallow a whole white-tailed deer that weighed about two-thirds as much as the snake. The deer was far wider than the python's head. What lets a python open its mouth so wide?",
-     "answer": "The two halves of its lower jaw spread apart",
-     "choices": [
-      "The two halves of its lower jaw spread apart",
-      "It pulls its lower jaw right out of joint",
-      "Its jaws are bendy cartilage, like a shark's",
-      "Its jaws hold no bone, only stretchy muscle"
-     ],
-     "context": "A snake's lower jaw is two separate bones, joined at the chin only by a stretchy ligament, so the halves can spread apart, and each half meets the skull at another movable joint. Snakes do not unhinge or dislocate their jaws, though the old saying claims they do; their mouths are simply very stretchy."
-    },
-    "why": "Most readers have been told that the jaw comes out of joint, and nothing warned against it. The stem now says that it does not and how our own jaw is made; that choice gave way to folding teeth."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that people often think that a snake unhooks its jaw but that the joints at the back stay in place, or that its bite is as strong straight after the meal. Most readers have been told the wrong story, and nothing in the stem warns against it."
+  "check": {
+   "of": "59b8896042e5",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/dissertationsrel01spal/dissertationsrel01spal_djvu.txt",
+    "https://hackernoon.com/the-gizzard"
+   ]
   }
  },
  "7a69149817": {
@@ -105,6 +79,98 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that it is a bear and that it eats like this all the year round and never sleeps through the winter. A reader who knows that other bears stuff themselves before winter has a good reason to pick that."
+  },
+  "check": {
+   "of": "8d498c5075f7",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Giant_panda",
+    "https://www.nationalgeographic.com/science/article/111017-pandas-bamboo-bacteria-plants-meat-bears-animals-science",
+    "https://sciencedaily.com/releases/2015/07/150709144856.htm"
+   ]
+  }
+ },
+ "7f1e60719d": {
+  "first": {
+   "question": "Biologists near Naples, Florida, watched a Burmese python about 4.5 metres long swallow a whole white-tailed deer that weighed about two-thirds as much as the snake. The deer was far wider than the python's head. What lets a python open its mouth so wide?",
+   "answer": "The two halves of its lower jaw spread apart",
+   "choices": [
+    "The two halves of its lower jaw spread apart",
+    "It pulls its lower jaw right out of joint",
+    "Its jaws are bendy cartilage, like a shark's",
+    "Its jaws hold no bone, only stretchy muscle"
+   ],
+   "context": "A snake's lower jaw is two separate bones, joined at the chin only by a stretchy ligament, so the halves can spread apart, and each half meets the skull at another movable joint. Snakes do not unhinge or dislocate their jaws, though the old saying claims they do; their mouths are simply very stretchy."
+  },
+  "first_hash": "cf44adb1b7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cf44adb1b7",
+    "was": {
+     "question": "Biologists near Naples, Florida, watched a Burmese python about 4.5 metres long swallow a whole white-tailed deer that weighed about two-thirds as much as the snake. The deer was far wider than the python's head. What lets a python open its mouth so wide?",
+     "answer": "The two halves of its lower jaw spread apart",
+     "choices": [
+      "The two halves of its lower jaw spread apart",
+      "It pulls its lower jaw right out of joint",
+      "Its jaws are bendy cartilage, like a shark's",
+      "Its jaws hold no bone, only stretchy muscle"
+     ],
+     "context": "A snake's lower jaw is two separate bones, joined at the chin only by a stretchy ligament, so the halves can spread apart, and each half meets the skull at another movable joint. Snakes do not unhinge or dislocate their jaws, though the old saying claims they do; their mouths are simply very stretchy."
+    },
+    "why": "Most readers have been told that the jaw comes out of joint, and nothing warned against it. The stem now says that it does not and how our own jaw is made; that choice gave way to folding teeth."
+   },
+   {
+    "round": "p3",
+    "from": "7f1e60719d",
+    "was": {
+     "question": "Biologists near Naples, Florida, watched a Burmese python about 4.5 metres long swallow a whole white-tailed deer, which was far wider than the snake's head. An old story says that a snake puts its jaw out of joint to do this. It does not: the joints at the back of its jaws hold. A person's lower jaw is one solid bone, so our mouths could never do the same. What lets the python's mouth stretch so wide?",
+     "answer": "The two halves of its lower jaw spread apart",
+     "choices": [
+      "The two halves of its lower jaw spread apart",
+      "Its lower jaw is only muscle, with no bone",
+      "Its jaws are bendy cartilage, like a shark's",
+      "Its teeth fold down flat to leave more room"
+     ],
+     "context": "A snake's lower jaw is two separate bones, joined at the chin only by a stretchy ligament, so the halves can spread apart, and each half meets the skull at another movable joint. The skin between them stretches too. The deer weighed about two-thirds as much as the python, which needed about half an hour to swallow the second half of it."
+    },
+    "why": "each half has several bones"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that people often think that a snake unhooks its jaw but that the joints at the back stay in place, or that its bite is as strong straight after the meal. Most readers have been told the wrong story, and nothing in the stem warns against it."
+  },
+  "check": {
+   "of": "a15cdd2cf293",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nhm.ac.uk/discover/snakes-senses-stretchy-jaws-deadly-venom.html",
+    "https://www.scientificamerican.com/article/heres-how-a-python-jaw-can-fit-a-whole-deer1/",
+    "https://www.livescience.com/animals/snakes/truly-primal-watch-burmese-python-swallow-deer-whole-in-florida-everglades-by-stretching-its-mouth-to-the-absolute-limit"
+   ],
+   "note": "Each side of a snake's lower jaw is itself made of several bones, so 'two separate bones' is not exact; the museum says 'two parts'. The deer, its weight and the half hour are right.",
+   "fix": [
+    [
+     "A snake's lower jaw is two separate bones, joined at the chin only by a stretchy ligament, so the halves can spread apart,",
+     "A snake's lower jaw is in two separate halves, joined at the chin only by a stretchy ligament, so they can spread apart,",
+     "each half has several bones"
+    ],
+    [
+     "card: A snake's lower jaw is two separate bones, tied",
+     "A snake's lower jaw is in two separate halves, tied",
+     "each half has several bones"
+    ],
+    [
+     "card: so the two halves can spread apart.",
+     "so they can spread wide apart.",
+     "'halves' now stands just before"
+    ]
+   ]
   }
  }
 }

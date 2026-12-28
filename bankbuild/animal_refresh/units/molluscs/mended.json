@@ -282,28 +282,14 @@
    "needs": "Say what a nautilus is and how its shell comes to have rooms: a sea animal, cousin to the squid, that catches food with its arms and walls off a new chamber behind it as it grows. I took it for a kind of snail, whose body does wind up through its shell."
   },
   "check": {
-   "of": "5b17053ee3d0",
-   "round": "k1",
+   "of": "3ca6c4c448ab",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Chambered_nautilus",
     "https://www.montereybayaquarium.org/animals/animals-a-to-z/chambered-nautilus",
-    "https://en.wikipedia.org/wiki/Chambered_nautilus",
-    "https://australian.museum/learn/animals/molluscs/nautilus-pompilius/"
-   ],
-   "note": "How much a nautilus hunts is argued over: Monterey Bay Aquarium says that it preys on crabs and shrimp, the Australian Museum calls it a scavenger that hunts when it can, and Grokipedia says that no hunt of living prey has been verified. The new words hold on every view.",
-   "fix": [
-    [
-     "in a coiled shell up to about 20 centimetres across.",
-     "in a coiled shell about 20 centimetres across.",
-     "a few reach 25 centimetres"
-    ],
-    [
-     "It grabs crabs and shrimp with dozens of thin tentacles that it stretches out of the shell.",
-     "It feeds on crabs, shrimp and dead fish, and it holds them with dozens of thin tentacles that it stretches out of the shell.",
-     "mostly a scavenger, hunting disputed"
-    ]
+    "https://grokipedia.com/page/Chambered_nautilus",
+    "https://en.wikipedia.org/wiki/Nautilus"
    ]
   }
  },
@@ -352,6 +338,22 @@
      "context": "The man o' war's long tentacles are armed with stinging cells. The slug swallows the stingers without setting them off, and they pass into the tips of its fingers, ready to use. It keeps only the bigger of the two main kinds, probably to give its own sting the most power. Most fish leave the slug alone."
     },
     "why": "one prey among several"
+   },
+   {
+    "round": "p3",
+    "from": "8fb84f226b",
+    "was": {
+     "question": "A blue dragon is a sea slug only a few centimetres long that drifts upside down on the warm open ocean. It feeds on the Portuguese man o' war, a floating relative of the jellyfish. A person who picks up a blue dragon can be painfully stung, because the tips of its frilly blue fingers are packed with stinging cells. Yet only jellyfish and their relatives can grow stinging cells, and no slug is one of those. How does the blue dragon get them?",
+     "answer": "It takes them from its prey",
+     "choices": [
+      "It takes them from its prey",
+      "It hatches with a supply of them",
+      "It soaks them up from the seawater",
+      "It has tiny jellyfish living on its skin"
+     ],
+     "context": "The man o' war's long tentacles are armed with stinging cells. The slug swallows the stingers without setting them off, and they pass into the tips of its fingers, ready to use. It keeps only the bigger of the two main kinds, probably to give its own sting the most power. Most fish leave the slug alone."
+    },
+    "why": "no one has counted that"
    }
   ],
   "first_reading": {
@@ -359,24 +361,29 @@
    "needs": "Say what it eats: the Portuguese man o' war and other floating stingers, tentacles and all. Then I can reason where the sting comes from; as told, stinging cells of its own fit just as well."
   },
   "check": {
-   "of": "c999fe91e5f1",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "'Its main food, the Portuguese man o' war' is too sweeping. Wikipedia lists the man o' war among several prey (by-the-wind sailors, blue buttons, violet snails), Grokipedia names it as one of the stinging drifters that the slug eats, and feeding trials in the Sargasso Sea (Marine Biodiversity, 2021) found an equal preference for all the prey offered. An older preference for the man o' war is told only at second hand. The rest holds. Right words: 'It feeds on the Portuguese man o' war, a floating relative of the jellyfish.'",
+   "of": "707bc456c8fd",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
+    "https://www.nhm.ac.uk/discover/nudibranchs-psychedelic-thieves-of-the-sea.html",
     "https://en.wikipedia.org/wiki/Glaucus_atlanticus",
     "https://grokipedia.com/page/Glaucus_atlanticus",
-    "https://link.springer.com/article/10.1007/s12526-021-01233-5",
-    "https://www.nhm.ac.uk/discover/nudibranchs-psychedelic-thieves-of-the-sea.html"
+    "https://www.boem.gov/newsroom/ocean-science-news/blue-dragon-sea-slug"
    ],
+   "note": "Little is recorded of what does or does not eat a blue dragon, so \"most fish leave it alone\" is more than the sources can bear.",
    "fix": [
     [
-     "Its main food, the Portuguese man o' war, is a floating relative of the jellyfish.",
-     "It feeds on the Portuguese man o' war, a floating relative of the jellyfish.",
+     "Most fish leave the slug alone.",
+     "The stings are thought to keep fish from eating it.",
+     "no one has counted that"
+    ],
+    [
+     "card: Its prey, the Portuguese man o' war, is a drifting relative",
+     "One of the animals it eats, the Portuguese man o' war, is a drifting relative",
      "one prey among several"
     ]
-   ],
-   "note": "The 2021 study was read in a search extract of its abstract."
+   ]
   }
  }
 }

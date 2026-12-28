@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "'Most of them die of the cold before morning' could be true by the stem. Say that they sleep up in the branches, that an iguana makes no heat of its own, and that most are walking about again once the sun has warmed them."
+  },
+  "check": {
+   "of": "02a5ea72cd0f",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/animals/article/frozen-iguanas-falling-florida-freeze",
+    "https://wildlife.org/unusually-cold-florida-weather-causes-cold-stunned-iguanas/",
+    "https://grokipedia.com/page/Green_iguana"
+   ]
   }
  },
  "569afb75eb": {
@@ -69,78 +80,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'About half its own weight' is already a great deal and fits just as well. Give the reason that leads to the number: a body so small has a lot of skin for its size and loses heat very fast, its heart beats up to 1,500 times a minute or so, and it can starve within hours. Even so, half should give way to a choice farther from the truth."
-  }
- },
- "5ee07dd6b2": {
-  "first": {
-   "question": "A bumblebee sits on a flower on a cool spring morning, with the air at about 13 °C. Before it can fly, its thorax, the middle part of its body, must warm to at least 30 °C. About five minutes later it takes off. How has it warmed up?",
-   "answer": "It shivers hard, with its wings held still",
-   "choices": [
-    "It shivers hard, with its wings held still",
-    "It beats its wings fast while gripping the flower",
-    "It rubs its legs hard against its furry body",
-    "It hides deep in the flower's sheltering petals"
-   ],
-   "context": "A bumblebee warms up by shivering: the flight muscles that fill most of its thorax work against each other without moving the wings, so their energy turns to heat instead of flight. Insects are ectotherms, but this lets a bumblebee fly on mornings too cold for most bees."
   },
-  "first_hash": "aaed2a5e31",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "aaed2a5e31",
-    "was": {
-     "question": "A bumblebee sits on a flower on a cool spring morning, with the air at about 13 °C. Before it can fly, its thorax, the middle part of its body, must warm to at least 30 °C. About five minutes later it takes off. How has it warmed up?",
-     "answer": "It shivers hard, with its wings held still",
-     "choices": [
-      "It shivers hard, with its wings held still",
-      "It beats its wings fast while gripping the flower",
-      "It rubs its legs hard against its furry body",
-      "It hides deep in the flower's sheltering petals"
-     ],
-     "context": "A bumblebee warms up by shivering: the flight muscles that fill most of its thorax work against each other without moving the wings, so their energy turns to heat instead of flight. Insects are ectotherms, but this lets a bumblebee fly on mornings too cold for most bees."
-    },
-    "why": "Beating its wings fitted as well as shivering; the shivering is now told and the stem asks how muscles can work so hard with the wings still (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Beating its wings fits as well. Say what a watcher sees: the sun is not on it, and its wings do not stir, yet its body pumps and grows warm. Say too that the thorax is packed with the muscles that it flies with."
-  }
- },
- "817fb8eae5": {
-  "first": {
-   "question": "Leatherback sea turtles swim far north into cold seas, as far as the waters off Canada and Norway, to feed on jellyfish. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea around it. What keeps a leatherback so warm?",
-   "answer": "Heat its muscles make, held in by its huge size",
-   "choices": [
-    "Heat its muscles make, held in by its huge size",
-    "Antifreeze in its blood that stops it chilling",
-    "Warm water held against its skin, like a wetsuit",
-    "Warmth stored up in the tropics before it left"
-   ],
-   "context": "Swimming without rest, a leatherback makes heat in its big muscles, and its sheer size holds that heat in: a huge body has little skin for its bulk, so it cools slowly, and a layer of fat under the skin helps too. Young leatherbacks keep to warm seas; only the grown giants swim into icy water."
-  },
-  "first_hash": "3697ad7097",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "3697ad7097",
-    "was": {
-     "question": "Leatherback sea turtles swim far north into cold seas, as far as the waters off Canada and Norway, to feed on jellyfish. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea around it. What keeps a leatherback so warm?",
-     "answer": "Heat its muscles make, held in by its huge size",
-     "choices": [
-      "Heat its muscles make, held in by its huge size",
-      "Antifreeze in its blood that stops it chilling",
-      "Warm water held against its skin, like a wetsuit",
-      "Warmth stored up in the tropics before it left"
-     ],
-     "context": "Swimming without rest, a leatherback makes heat in its big muscles, and its sheer size holds that heat in: a huge body has little skin for its bulk, so it cools slowly, and a layer of fat under the skin helps too. Young leatherbacks keep to warm seas; only the grown giants swim into icy water."
-    },
-    "why": "The stem never said how big it is or that other turtles go limp in such cold; how it keeps warm is now told and the stem asks what the warmth is good for, well clear of the denned bear's 'a big body loses heat slowly' (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what sort of body it has: 'It is the largest of all turtles, as heavy as a big horse, it swims almost without rest, and it may stay in the cold for months.' That gives the size to reason from and shuts out heat stored up in the tropics."
+  "check": {
+   "of": "31233fc426c0",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Etruscan_shrew"
+   ]
   }
  },
  "813616584f": {
@@ -177,9 +125,161 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the question is how warm the outside of the coat was, set against the air. Say what a clear sky does: on a clear night things give off heat to the sky, so that a car roof can grow frost while the air is still above freezing. Say too that very little of the bird's heat gets through the feathers."
+  },
+  "check": {
+   "of": "c3073d39ff23",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gla.ac.uk/news/archiveofnews/2013/march/headline_269875_en.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3645025",
+    "https://en.wikipedia.org/wiki/Radiative_cooling"
+   ]
   }
  },
- "d5b70fc69d": {
+ "5ee07dd6b2": {
+  "first": {
+   "question": "A bumblebee sits on a flower on a cool spring morning, with the air at about 13 °C. Before it can fly, its thorax, the middle part of its body, must warm to at least 30 °C. About five minutes later it takes off. How has it warmed up?",
+   "answer": "It shivers hard, with its wings held still",
+   "choices": [
+    "It shivers hard, with its wings held still",
+    "It beats its wings fast while gripping the flower",
+    "It rubs its legs hard against its furry body",
+    "It hides deep in the flower's sheltering petals"
+   ],
+   "context": "A bumblebee warms up by shivering: the flight muscles that fill most of its thorax work against each other without moving the wings, so their energy turns to heat instead of flight. Insects are ectotherms, but this lets a bumblebee fly on mornings too cold for most bees."
+  },
+  "first_hash": "aaed2a5e31",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "aaed2a5e31",
+    "was": {
+     "question": "A bumblebee sits on a flower on a cool spring morning, with the air at about 13 °C. Before it can fly, its thorax, the middle part of its body, must warm to at least 30 °C. About five minutes later it takes off. How has it warmed up?",
+     "answer": "It shivers hard, with its wings held still",
+     "choices": [
+      "It shivers hard, with its wings held still",
+      "It beats its wings fast while gripping the flower",
+      "It rubs its legs hard against its furry body",
+      "It hides deep in the flower's sheltering petals"
+     ],
+     "context": "A bumblebee warms up by shivering: the flight muscles that fill most of its thorax work against each other without moving the wings, so their energy turns to heat instead of flight. Insects are ectotherms, but this lets a bumblebee fly on mornings too cold for most bees."
+    },
+    "why": "Beating its wings fitted as well as shivering; the shivering is now told and the stem asks how muscles can work so hard with the wings still (key changed)."
+   },
+   {
+    "round": "p3",
+    "from": "5ee07dd6b2",
+    "was": {
+     "question": "A bumblebee sits on a flower on a cool spring morning, with the air at about 13 °C. It cannot fly until the muscles that fill its thorax, the middle part of its body, have warmed to about 30 °C. In flight, one set of these muscles lifts its wings, and another set pulls them down. To warm up, the bee shivers. Both sets of muscles work hard, and hard work makes heat. After about five minutes the bee is ready to fly. Yet all the while its wings have hardly moved. How can that be?",
+     "answer": "The two sets pull at the same time",
+     "choices": [
+      "The two sets pull at the same time",
+      "The two sets take turns to pull",
+      "The bee holds its wings down with its legs",
+      "Its wings are stiff from the cold air"
+     ],
+     "context": "If the sets took turns, the wings would beat, as they do in flight. When both pull at once, they work against each other, like two teams in a tug-of-war, so the wings hardly move and the work turns into heat. Insects take most of their warmth from around them, and a bumblebee warms itself in the sun too. But because it can also make heat in this way, it can fly in weather that keeps most other bees at home."
+    },
+    "why": "not true of all insects"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Beating its wings fits as well. Say what a watcher sees: the sun is not on it, and its wings do not stir, yet its body pumps and grows warm. Say too that the thorax is packed with the muscles that it flies with."
+  },
+  "check": {
+   "of": "e7b26db4511e",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Insect_thermoregulation",
+    "https://en.wikipedia.org/wiki/Bumblebee",
+    "https://cob.silverchair.com/jeb/article-pdf/58/3/677/3182523/jexbio_58_3_677.pdf"
+   ],
+   "note": "The key stands. In warm-up both sets of flight muscles are driven at once. By Esch and Goller's 1991 study one set is driven somewhat harder and the parts jam against a stop, but neither set rests, so 'take turns' stays false.",
+   "fix": [
+    [
+     "Insects take most of their warmth from around them",
+     "Most insects take their warmth from around them",
+     "not true of all insects"
+    ]
+   ]
+  }
+ },
+ "817fb8eae5": {
+  "first": {
+   "question": "Leatherback sea turtles swim far north into cold seas, as far as the waters off Canada and Norway, to feed on jellyfish. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea around it. What keeps a leatherback so warm?",
+   "answer": "Heat its muscles make, held in by its huge size",
+   "choices": [
+    "Heat its muscles make, held in by its huge size",
+    "Antifreeze in its blood that stops it chilling",
+    "Warm water held against its skin, like a wetsuit",
+    "Warmth stored up in the tropics before it left"
+   ],
+   "context": "Swimming without rest, a leatherback makes heat in its big muscles, and its sheer size holds that heat in: a huge body has little skin for its bulk, so it cools slowly, and a layer of fat under the skin helps too. Young leatherbacks keep to warm seas; only the grown giants swim into icy water."
+  },
+  "first_hash": "3697ad7097",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3697ad7097",
+    "was": {
+     "question": "Leatherback sea turtles swim far north into cold seas, as far as the waters off Canada and Norway, to feed on jellyfish. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea around it. What keeps a leatherback so warm?",
+     "answer": "Heat its muscles make, held in by its huge size",
+     "choices": [
+      "Heat its muscles make, held in by its huge size",
+      "Antifreeze in its blood that stops it chilling",
+      "Warm water held against its skin, like a wetsuit",
+      "Warmth stored up in the tropics before it left"
+     ],
+     "context": "Swimming without rest, a leatherback makes heat in its big muscles, and its sheer size holds that heat in: a huge body has little skin for its bulk, so it cools slowly, and a layer of fat under the skin helps too. Young leatherbacks keep to warm seas; only the grown giants swim into icy water."
+    },
+    "why": "The stem never said how big it is or that other turtles go limp in such cold; how it keeps warm is now told and the stem asks what the warmth is good for, well clear of the denned bear's 'a big body loses heat slowly' (key changed)."
+   },
+   {
+    "round": "p3",
+    "from": "817fb8eae5",
+    "was": {
+     "question": "Green turtles and loggerheads grow about as warm or as cold as the sea around them. Where the water stays below about 10 °C, they grow so weak in time that they cannot swim, and they float helplessly at the surface. The leatherback, the largest of all turtles, is a reptile as well. But its hard-working muscles make heat, and a layer of fat and its great size help to hold that heat in. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea. What can a leatherback do because it keeps so warm?",
+     "answer": "Hunt in seas too cold for other turtles",
+     "choices": [
+      "Hunt in seas too cold for other turtles",
+      "Live on less food than other turtles",
+      "Stay under water for days at a time",
+      "Lay its eggs on cold northern beaches"
+     ],
+     "context": "Leatherbacks live mostly on jellyfish, and they follow them into cold northern waters, as far as Canada and Norway. All that heat has to be paid for in food: by one estimate a leatherback eats nearly three-quarters of its own weight in a day. It still nests on warm beaches, and young leatherbacks keep to warm seas until they have grown."
+    },
+    "why": "food fattens, not a heat bill"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what sort of body it has: 'It is the largest of all turtles, as heavy as a big horse, it swims almost without rest, and it may stay in the cold for months.' That gives the size to reason from and shuts out heat stored up in the tropics."
+  },
+  "check": {
+   "of": "89c9aa8849fe",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "The stem and the key are right. The context gives a cause that the source does not give: 'All that heat has to be paid for in food: by one estimate a leatherback eats nearly three-quarters of its own weight in a day.' The estimate (Heaslip and colleagues, 2012) comes from turtles feeding off Nova Scotia in August and September. The authors reckon it at three to seven times what the turtle needs, and explain it by the weight a turtle puts on before it swims south and breeds. They do not tie it to keeping warm. It is also no year-round figure. Tell it as summer feeding off Canada that fattens the turtle up.",
+   "sources": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0033259",
+    "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+    "https://www.fisheries.noaa.gov/national/marine-life-distress/cold-stunning-and-sea-turtles-frequently-asked-questions"
+   ],
+   "fix": [
+    [
+     "All that heat has to be paid for in food: by one estimate a leatherback eats nearly three-quarters of its own weight in a day. It still nests on warm beaches",
+     "Off Canada they feed hard in summer and fatten up before they swim south again: by one estimate, each eats nearly three-quarters of its own weight in a day. They still nest on warm beaches",
+     "food fattens, not a heat bill"
+    ]
+   ]
+  }
+ },
+ "a2838c96c4": {
   "first": {
    "question": "A racehorse gallops hard on a hot afternoon, and white foam piles up on its sweaty neck where the reins rub. The foam comes from latherin, a protein in horse sweat that works like soap. What does latherin do for the horse?",
    "answer": "It helps sweat spread along its hairs and dry",
@@ -208,11 +308,55 @@
      "context": "Latherin lowers the surface tension of sweat, as soap does, so the sweat soaks along the hairs of the thick, waterproof coat instead of beading up, then spreads out and evaporates, carrying heat away; the foam where the reins rub is only a side effect. Few mammals besides horses and people cool off mainly by sweating."
     },
     "why": "The stem left out that sweat cools only as it dries and that a horse's coat sheds water; both are told, and all four choices are now ways to cool a horse."
+   },
+   {
+    "round": "p3",
+    "from": "d5b70fc69d",
+    "was": {
+     "question": "On a hot afternoon a racehorse cools itself by sweating as it gallops. But sweat carries heat away only when it dries into the air. A horse's coat is thick and a little oily, and it sheds water, so the sweat might stay in beads down by the skin. A horse's sweat holds latherin, a protein that acts like soap. Where the reins rub, it even froths up into white foam. How does latherin help to cool the horse?",
+     "answer": "It helps sweat spread along the hairs",
+     "choices": [
+      "It helps sweat spread along the hairs",
+      "It makes a foam that shades the skin",
+      "It keeps the sweat from drying too fast",
+      "It makes the horse sweat for longer"
+     ],
+     "context": "Soapy water spreads out instead of beading up, and latherin does the same for sweat. The sweat runs along the hairs to the outside of the coat, dries there and takes heat with it. The foam, which shows mostly where something rubs, is only a side effect. Few mammals besides horses and people cool off mainly by sweating."
+    },
+    "why": "authors say \"probably\"; tested on surfaces, not hairs"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the trouble is: 'A horse cools itself by sweating, but sweat cools only as it dries, and a horse's coat is oily and sheds water.' As told, on a hot afternoon a foam that shades the skin sounds just as good."
+  },
+  "check": {
+   "of": "33e943b66e82",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005726",
+    "https://en.wikipedia.org/wiki/Latherin"
+   ],
+   "note": "What was measured is that latherin lowers water's surface tension and wets waxy surfaces. That it wets the hairs of a living horse is the authors' inference ('probably acts as a wetting agent'). Nobody disputes it and no other choice is true.",
+   "fix": [
+    [
+     "How does latherin help to cool the horse?",
+     "How does latherin probably help to cool the horse?",
+     "authors say \"probably\""
+    ],
+    [
+     "and latherin does the same for sweat. The sweat runs along the hairs to the outside of the coat, dries there and takes heat with it.",
+     "and in tests latherin made drops of water spread out in the same way. On the horse, it probably lets the sweat run along the hairs to the outside of the coat, where the sweat dries and takes heat with it.",
+     "tested on surfaces, not hairs"
+    ],
+    [
+     "card: so the sweat soaks along the hairs, spreads out and dries",
+     "so the sweat can soak along the hairs, spread out and dry",
+     "likely, not yet measured"
+    ]
+   ]
   }
  }
 }

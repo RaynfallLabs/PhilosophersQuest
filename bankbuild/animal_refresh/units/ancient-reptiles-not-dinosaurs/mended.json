@@ -234,23 +234,13 @@
    "needs": "Say what an ichthyosaur was and give a measure: 'a sea reptile shaped like a dolphin, with a skull about as long as a tall man, that hunted in deep, dim water. Its eyes are among the largest known of any animal.' That rules out the tennis ball and the grapefruit, and the skull the bicycle wheel. Or give the size and ask what such eyes were good for."
   },
   "check": {
-   "of": "e3a1f8e2ba38",
-   "round": "k1",
+   "of": "75e30265f807",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Temnodontosaurus",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1771016",
     "https://www.guinnessworldrecords.com/world-records/716787-largest-eyes-on-a-living-vertebrate",
-    "https://danawharf.com/blog/the-ultimate-guide-to-blue-whales"
-   ],
-   "note": "The best figure for a blue whale's eye is 10.9 cm (Guinness), but many popular sources say 13 to 15 cm, which is more than half of 25 cm; \"about half\" is true by both.",
-   "fix": [
-    [
-     "has eyes less than half as wide",
-     "has eyes only about half as wide",
-     "whale figures run 11-15 cm"
-    ]
+    "https://www.guinnessworldrecords.com/world-records/495131-largest-reptile-eyes"
    ]
   }
  },
@@ -306,21 +296,12 @@
    "needs": "Say what sort of animal it was and how it ate: 'Pteranodon was a pterosaur, a flying reptile. It snapped up fish and gulped them down whole, as a pelican does.' As told, jaws lined with sharp teeth are what anyone would expect of a fish catcher, and nothing in the stem says otherwise."
   },
   "check": {
-   "of": "32526464dc15",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The mend dropped \"Many\" from the context: \"Other pterosaurs had teeth\" now says that all the others did. Several whole groups had none (the azhdarchids such as Quetzalcoatlus, the tapejarids, the nyctosaurids), and Quetzalcoatlus is in this same unit. Say \"Many other pterosaurs had teeth\". The stem and the key are right.",
+   "of": "78e8c544c958",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://grokipedia.com/page/Pterosaur",
-    "https://en.wikipedia.org/wiki/Pteranodon",
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5614613/"
-   ],
-   "fix": [
-    [
-     "Other pterosaurs had teeth",
-     "Many other pterosaurs had teeth",
-     "several groups were toothless too"
-    ]
+    "https://en.wikipedia.org/wiki/Pteranodon"
    ]
   }
  }

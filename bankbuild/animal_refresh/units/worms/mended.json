@@ -189,31 +189,12 @@
    "needs": "'Wriggling' is the only mark given, and it suits all four. Say what they look like: smooth, thin as a thread and pointed at both ends, with no rings and no legs, and round if cut across."
   },
   "check": {
-   "of": "c932f255facd",
-   "round": "k1",
+   "of": "f2b3b2aa2ce6",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Nematode",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6829015",
-    "https://edis.ifas.ufl.edu/publication/IN138"
-   ],
-   "fix": [
-    [
-     "Each is like a snip of thread, smooth all over, with a point at each end.",
-     "Each is like a snip of thread, smooth to look at and thinner toward both ends.",
-     "tapered; many heads are blunt"
-    ],
-    [
-     "It has no legs, and there are no rings on its body.",
-     "It has no legs, and its body is not built of rings.",
-     "many have fine skin rings"
-    ],
-    [
-     "card: pointed at both ends, with no segments",
-     "thinner toward both ends, with no segments",
-     "tapered; many heads are blunt"
-    ]
+    "https://en.wikipedia.org/wiki/Nematode"
    ]
   }
  },
@@ -269,21 +250,12 @@
    "needs": "The stem tells only how it moves, which has no bearing on its kin, and never what a leech is. Say that it is a soft animal with no legs, whose body is made of a row of many rings; that settles it against the flatworm, the slug and the lamprey."
   },
   "check": {
-   "of": "3841c31ad397",
-   "round": "k1",
+   "of": "3fc6645c01f3",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Hirudo_medicinalis",
-    "https://grokipedia.com/page/Annelid",
     "https://en.wikipedia.org/wiki/Leech"
-   ],
-   "fix": [
-    [
-     "a row of rings is the mark of the whole group.",
-     "a row of rings is the mark of the group.",
-     "peanut worms have no rings"
-    ]
    ]
   }
  },
@@ -339,27 +311,12 @@
    "needs": "A small fin with stiff rays also fits an animal that swims, and is hard to tell from the key. Say what sort of worm it is: a soft, boneless sea cousin of the earthworm, whose rings bear stiff little hairs that grip the soil."
   },
   "check": {
-   "of": "74063a2c9eda",
-   "round": "k1",
+   "of": "f39dfe28a774",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Parapodium",
-    "https://grokipedia.com/page/Alitta_virens",
-    "https://apps.ecology.wa.gov/publications/documents/1803371.pdf"
-   ],
-   "note": "Grokipedia's page on the flaps has them start 'from the second or third segment'; its page on this worm says 'on each segment', with the first two pairs small. That the flaps both grip (by their bristles) and paddle is sourced.",
-   "fix": [
-    [
-     "One sticks out from each side of every ring.",
-     "One sticks out from each side of nearly every ring.",
-     "front ring or two lack them"
-    ],
-    [
-     "card: On each side of every body ring, a bristle worm carries",
-     "On each side of nearly every body ring, a bristle worm carries",
-     "front ring or two lack them"
-    ]
+    "https://en.wikipedia.org/wiki/Alitta_virens"
    ]
   }
  },
@@ -415,20 +372,12 @@
    "needs": "Say that the worm is an ambush hunter of fish and what it hunts with: the feelers only feel, they cannot sting, and something hard and sharp lies open at its head. As told, stinging or sucking the fish in fits as well."
   },
   "check": {
-   "of": "e077a35848bd",
-   "round": "k1",
+   "of": "6e7d02dfaec3",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Eunice_aphroditois",
     "https://en.wikipedia.org/wiki/Eunice_aphroditois"
-   ],
-   "fix": [
-    [
-     "Five thin feelers on its head sense anything that passes.",
-     "Five thin feelers on its head can feel when something passes.",
-     "'anything' is too sweeping"
-    ]
    ]
   }
  },
@@ -484,22 +433,12 @@
    "needs": "A mosquito and a water flea live in fresh water too, and nothing points to the snail. Say something of the other animal that fits it alone, such as that it creeps over wet mud and grass at the water's edge on one broad foot, and that sheep catch the fluke by grazing there."
   },
   "check": {
-   "of": "45d54fe30011",
-   "round": "k1",
+   "of": "5161615cf363",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Galba_truncatula",
-    "https://grokipedia.com/page/Fasciola_hepatica",
-    "https://www.cdc.gov/dpdx/fascioliasis/index.html"
-   ],
-   "note": "The snail on wet mud holds: the dwarf pond snail, the fluke's chief host in Europe, is amphibious and lives 'mostly on the edge between water and land, sometimes outside water layer on mud'.",
-   "fix": [
-    [
-     "In fresh water each egg hatches into a tiny larva that swims off,",
-     "In fresh water an egg hatches into a tiny larva that swims off,",
-     "many eggs never hatch"
-    ]
+    "https://en.wikipedia.org/wiki/Fasciola_hepatica"
    ]
   }
  }

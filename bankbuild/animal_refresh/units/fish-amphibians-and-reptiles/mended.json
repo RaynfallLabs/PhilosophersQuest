@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "A venomous tail spine is what a student knows of rays, so it fits. Say that neither animal has a sting, or ask where on the body a ray differs from a shark, since both breathe by gill slits."
+  },
+  "check": {
+   "of": "2337debf7277",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sawfish",
+    "https://en.wikipedia.org/wiki/Batoidea",
+    "https://grokipedia.com/page/Sawshark"
+   ]
   }
  },
  "9b22855ec7": {
@@ -69,9 +80,20 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give what they share, and not only how they differ: 'Both hatch as tadpoles and lose their tails. And some smooth, long-legged leapers turn out to be closer kin to this toad than to the leopard frog.' Every fact in the stem points to a group apart."
+  },
+  "check": {
+   "of": "482038750f8c",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frog",
+    "https://en.wikipedia.org/wiki/Neobatrachia",
+    "https://en.wikipedia.org/wiki/American_green_tree_frog"
+   ]
   }
  },
- "a534877c29": {
+ "e3d7cca006": {
   "first": {
    "question": "Albert Günther of the British Museum studied the tuatara of New Zealand closely in 1867, its body and its skeleton. Where did he place it?",
    "answer": "With fossil kin, in a group of its own",
@@ -100,11 +122,44 @@
      "context": "The tuatara had been sorted among the lizards since 1831, when a skull reached the British Museum. Günther found features it shared with birds, turtles and crocodiles rather than lizards, and he named a new order, the Rhynchocephalia or 'beak heads', for it and its fossil relatives, which lived across the world in the age of dinosaurs. The tuatara is the last of them alive, and its nearest living kin are the lizards and snakes."
     },
     "why": "The stem never said what a tuatara is, what people had taken it for, or what he found, and 'place' could mean a museum case. All three are now told. 'With fossil kin' dropped from the key: his own paper says that he knew of none. Key kept in substance."
+   },
+   {
+    "round": "p3",
+    "from": "a534877c29",
+    "was": {
+     "question": "The tuatara of New Zealand is a spiny reptile about 60 centimetres long. It looks like an iguana, and for 36 years scientists counted it as a lizard. Then, in 1867, Albert Günther of the British Museum studied its skeleton. Its hips were built like a lizard's. But its skull had two bars of bone behind each eye, like a crocodile's. Its ribs had little hooks like a bird's, and its backbones were hollow at both ends like a fish's. What did he decide about it?",
+     "answer": "It belonged in a group of its own",
+     "choices": [
+      "It belonged in a group of its own",
+      "It belonged with the lizards after all",
+      "It belonged with the crocodiles instead",
+      "It belonged with the turtles instead"
+     ],
+     "context": "No group then known had such a mixture, so Günther made a new one for the tuatara, the Rhynchocephalia, or \"beak heads\". He knew of no other member, and he wrote that the future would have to show whether it had ever had any. It had. Fossils show that its relatives lived across the world in the age of dinosaurs. The tuatara is the last of them alive, and its nearest living kin are the lizards and snakes."
+    },
+    "why": "an animal has one backbone"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what a tuatara is (a spiny reptile, about 60 centimetres long, that looks like an iguana), that others had put it among the lizards, and what he found (such as two arches of bone behind each eye, where a lizard has one at most). Then ask 'In which group of reptiles did he place it?', since 'Where did he place it?' could mean a museum case."
+  },
+  "check": {
+   "of": "0bae75a1a470",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-108983/",
+    "https://en.wikipedia.org/wiki/Tuatara"
+   ],
+   "fix": [
+    [
+     "its backbones were hollow at both ends like a fish's",
+     "the bones of its back were hollow at both ends like a fish's",
+     "an animal has one backbone"
+    ]
+   ]
   }
  }
 }

@@ -138,6 +138,22 @@
      "context": "The passenger pigeon is extinct. The last one, named Martha, had no mate left, and she died at the Cincinnati Zoo in 1914. The city pigeon is a different bird, the rock dove, brought over from Europe."
     },
     "why": "Sources say last known bird"
+   },
+   {
+    "round": "p3",
+    "from": "1f73ae580c",
+    "was": {
+     "question": "Passenger pigeons flew over North America in the 1800s in flocks so big that one flock could take hours to pass. Hunters killed them by the million for cheap meat, and people cut down their forests. By the end of 1910 only a single bird was known to be alive, a female in a zoo. What became of the passenger pigeon?",
+     "answer": "It has died out, every last one",
+     "choices": [
+      "It has died out, every last one",
+      "It survives only in a few zoos",
+      "Zoos bred it and set it free again",
+      "It became today's city pigeon"
+     ],
+     "context": "The passenger pigeon is extinct. The last one, named Martha, had no mate left, and she died at the Cincinnati Zoo in 1914. The city pigeon is a different bird, the rock dove, brought over from Europe."
+    },
+    "why": "as the mended stem says"
    }
   ],
   "first_reading": {
@@ -145,20 +161,24 @@
    "needs": "The answer is known, but it raises the question that matters. Say that hunters shot and netted them by the million and sent them to the cities by rail, and that people also felled the woods where they nested; or ask what brought so great a flock to its end."
   },
   "check": {
-   "of": "cfc6a811003a",
-   "round": "k1",
+   "of": "f47a24f5815c",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "Martha was the last KNOWN bird. Unproven sightings in the wild went on after 1910, so the sources say 'only known surviving'.",
    "sources": [
-    "https://grokipedia.com/page/Passenger_pigeon",
-    "https://en.wikipedia.org/wiki/Passenger_pigeon"
+    "https://naturalhistory.si.edu/research/vertebrate-zoology/birds/collections-overview/martha-last-passenger-pigeon",
+    "https://en.wikipedia.org/wiki/Martha_(passenger_pigeon)"
    ],
    "fix": [
     [
-     "only a single bird was alive, a female in a zoo",
-     "only a single bird was known to be alive, a female in a zoo",
-     "Sources say last known bird"
+     "The last one, named Martha,",
+     "The last one known, named Martha,",
+     "as the mended stem says"
+    ],
+    [
+     "card: Martha, the last of her kind,",
+     "Martha, the last known bird of her kind,",
+     "as the mended stem says"
     ]
    ]
   }

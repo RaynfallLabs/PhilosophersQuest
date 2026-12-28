@@ -146,20 +146,26 @@
    "needs": "Say where the slab was then: the sandy bed of a lake or river. Also that no print shows the weight of the body pressing down, which rules out a sprint, where the toes would dig in deep."
   },
   "check": {
-   "of": "3d22e5ea35a4",
-   "round": "k1",
+   "of": "dc96c7b314ea",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://sciencedaily.com/releases/2007/05/070524091023.htm",
-    "https://www.nbcnews.com/id/wbna18846942",
-    "https://ojs.uv.es/index.php/sjpalaeontology/article/view/111"
+    "https://www.eurekalert.org/news-releases/460918",
+    "https://www.nbcnews.com/id/wbna18846942"
    ],
+   "note": "The question is right; the card still had the paired scratches, and mud where the stem has sand.",
    "fix": [
     [
-     "There are only pairs of long scratches, some curved like an S, made by the tips of the claws, pair after pair for 15 metres.",
-     "There are only sets of two or three long scratches, some curved like an S, made by the tips of the claws, left foot and right foot in turn for 15 metres.",
-     "the prints pair, not scratches"
+     "card: only paired claw scratches, some shaped like an S",
+     "only claw scratches, in sets of two or three, some shaped like an S",
+     "the feet pair, not the scratches"
+    ],
+    [
+     "card: so only its claw tips raked the mud",
+     "so only its claw tips raked the sand",
+     "sandstone; the stem says sandy"
     ]
    ]
   }
@@ -216,21 +222,13 @@
    "needs": "Give the evidence they had: the eggshells were trodden to bits, the leg bones were not yet finished at the ends so the young could hardly walk, and yet their teeth were already worn. Without it, plant-eaters eating the plants that lined the nest is still possible."
   },
   "check": {
-   "of": "9ed376c4c3e9",
-   "round": "k1",
+   "of": "af3fc1ea7f2e",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Maiasaura",
-    "https://link.springer.com/article/10.1038/282296a0",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5255600"
-   ],
-   "fix": [
-    [
-     "Worn teeth meant that the young had been eating plants for some time.",
-     "To the fossil hunters, worn teeth meant that the young had been eating plants for some time.",
-     "unhatched duckbills wore teeth too"
-    ]
+    "https://grokipedia.com/page/Maiasaura"
    ]
   }
  },
@@ -286,22 +284,14 @@
    "needs": "Nothing shows who made the tunnel or how the bones came there. Add that the tunnel was only just wide enough for the grown one, that it had a broad snout and strong shoulders and hips for bracing, and that the bones showed no tooth marks."
   },
   "check": {
-   "of": "7c73fafeab95",
-   "round": "k1",
+   "of": "2911a45df122",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
+    "https://news.emory.edu/emory-report-archive/erarchive/2007/March/March%2026/SandRdinosaur.htm",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC2176205",
-    "https://en.wikipedia.org/wiki/Oryctodromeus",
-    "https://news.emory.edu/emory-report-archive/erarchive/2007/March/March%2026/SandRdinosaur.htm"
-   ],
-   "note": "The paper itself says \"the absence of bite marks\", and gives the tunnel as about 30 cm wide for a body 26 to 30 cm wide.",
-   "fix": [
-    [
-     "The three probably drowned",
-     "The three may have drowned",
-     "only a guess; paper silent"
-    ]
+    "https://en.wikipedia.org/wiki/Oryctodromeus"
    ]
   }
  }

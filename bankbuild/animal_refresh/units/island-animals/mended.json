@@ -285,21 +285,13 @@
    "needs": "Weeping from the eyes (as sea turtles do) fits just as well as sneezing. Give a sign to reason from: iguanas basking on the rocks send out little jets of spray, and wear a white crust on top of the head."
   },
   "check": {
-   "of": "33739715d935",
-   "round": "k1",
+   "of": "66acd53c0176",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Marine_iguana",
-    "https://en.wikipedia.org/wiki/Salt_gland",
-    "https://a-z-animals.com/articles/how-marine-iguanas-excrete-ocean-salt-through-their-snouts/"
-   ],
-   "fix": [
-    [
-     "because a reptile's skin lets no salt through.",
-     "because a reptile has no sweat glands and its skin lets hardly any salt through.",
-     "\"no salt\" is too sweeping"
-    ]
+    "https://en.wikipedia.org/wiki/Salt_gland"
    ]
   }
  },
@@ -355,21 +347,13 @@
    "needs": "Every clue leads to cats. Tell the surprise (for all its cat looks, its genes put it by the mongooses) and ask how it came to look like a cat, or what it means that all of the island's meat-eaters are one family."
   },
   "check": {
-   "of": "011845c0d00b",
-   "round": "k1",
+   "of": "326ca0275a30",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.eurekalert.org/news-releases/873059",
-    "https://en.wikipedia.org/wiki/Fossa_(animal)",
-    "https://en.wikipedia.org/wiki/Eupleridae"
-   ],
-   "fix": [
-    [
-     "All of the island's meat-eaters proved to be closer kin",
-     "All of the island's native meat-eaters proved to be closer kin",
-     "people brought cats, dogs, civets"
-    ]
+    "https://en.wikipedia.org/wiki/Eupleridae",
+    "https://en.wikipedia.org/wiki/Fossa_(animal)"
    ]
   }
  },
@@ -425,41 +409,18 @@
    "needs": "Everything told (huge, a hunter of big prey, near Australia) points to the wedge-tailed eagle. Say that biologists had expected big kin like the wedge-tailed eagle, and that the DNA pointed to eagles about a tenth of its weight. Even so a reader must know which of the four pairs are small, so say that size is the surprise."
   },
   "check": {
-   "of": "efd7d0451fc9",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The stem says that New Zealand had 'no other hunters on the ground'. That is false as written: the weka, a flightless rail, hunts mice, small birds and insects on foot, and the extinct adzebill is thought to have eaten lizards, tuatara and small birds (Wikipedia, Weka and Adzebill). Bunce's paper says only that there were no predatory land MAMMALS. Write 'no other big hunters on the ground'. The key is too sweeping in the same way: a smaller eagle could kill a moa chick, so it should say 'grown moa'.",
+   "of": "f47b18b9c6f3",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0030009",
-    "https://en.wikipedia.org/wiki/Adzebill",
-    "https://en.wikipedia.org/wiki/Weka",
-    "https://en.wikipedia.org/wiki/Haast's_eagle"
-   ],
-   "fix": [
-    [
-     "New Zealand had no wolves, no cats and no other hunters on the ground.",
-     "New Zealand had no wolves, no cats and no other big hunters on the ground.",
-     "weka and adzebills hunted there"
-    ],
-    [
-     "Only they were strong enough to kill moa",
-     "Only they were strong enough to kill grown moa",
-     "a chick needs no giant"
-    ],
-    [
-     "An eagle big enough to kill a moa had a great store of meat that no other hunter was taking.",
-     "An eagle big enough to kill a grown moa had a great store of meat almost to itself.",
-     "same sweep; matches new key"
-    ],
-    [
-     "card: evolved where every hunter flew",
-     "evolved where its own hunters all flew",
-     "weka and adzebills hunted afoot"
-    ]
+    "https://canterburymuseum.com/discover/blog-posts/decoding-the-dna-of-new-zealands-extinct-giant-eagle",
+    "https://www.pubmed.gov/30753886/"
    ]
   }
  },
- "1b16dcfca4": {
+ "434499c1f3": {
   "first": {
    "question": "Giant moa were flightless birds of New Zealand, and the biggest stood taller than a man. Most birds alive today reach full size within about a year of hatching. Samuel Turvey's team counted the yearly growth rings in giant moa bones kept in museums. How long did a giant moa take to reach its full size?",
    "answer": "Almost ten years",
@@ -504,6 +465,22 @@
      "context": "Hunted animals last only if their young grow up as fast as the hunters kill. A moa needed most of ten years to do what a bird of today does in one, so the losses soon outran the young. Turvey's team thought that this helps to explain why the moa died out so soon after people came. Birds alive today have no such rings, because they finish growing too fast to lay them down."
     },
     "why": "paper: \"in some instances\"; not all moa, not all birds; kiwi rings found in 2009"
+   },
+   {
+    "round": "p3",
+    "from": "1b16dcfca4",
+    "was": {
+     "question": "Giant moa were birds of New Zealand with no wings at all, and the biggest stood taller than a man. Most birds alive today reach full size within about a year of hatching. Samuel Turvey's team looked inside giant moa bones kept in museums and found growth rings, one for each year, like the rings in a tree. By the rings, some moa took almost ten years to reach full size. People from Polynesia settled New Zealand in the late 1200s and hunted moa for food. Why might growing so slowly have put the moa in danger from them?",
+     "answer": "The birds killed could not soon be replaced",
+     "choices": [
+      "Young birds learned to fly too late to escape",
+      "None ever grew big enough to fight back",
+      "The birds killed could not soon be replaced",
+      "Most died of old age before they were grown"
+     ],
+     "context": "Hunted animals last only if their young grow up as fast as the hunters kill. Some moa needed most of ten years to do what most birds of today do in one, so the losses soon outran the young. Turvey's team thought that this helps to explain why the moa died out so soon after people came. Most birds alive today have no such rings, because they finish growing too fast to lay them down. The kiwi, which also grows slowly, has them."
+    },
+    "why": "slowest was not the giant; several kinds of moa studied; it differed by kind"
    }
   ],
   "first_reading": {
@@ -511,38 +488,43 @@
    "needs": "Two, three, ten and twenty-five years all fit 'slower than most birds'. Give a clue to the size of the number, such as how many yearly rings a bone showed before they crowded together; or tell the ten years and ask what so slow a growth meant when hunters came, or what had let the moa grow so slowly (no hunters on the ground)."
   },
   "check": {
-   "of": "01298223cee1",
-   "round": "k1",
+   "of": "d875292df7d0",
+   "round": "k2",
    "verdict": "fail",
-   "why": "The context says that birds alive today have no such rings. A later study overturned that: Bourdon and colleagues (Biology Letters, 2009) found the same growth lines in the bones of living kiwi, which also grow for several years, and Heck and Woodward (2021) counted up to seven in one bird. The stem is too sweeping as well: the abstract of Turvey's own paper says that moa 'in some instances took almost a decade', and that the giant kinds grew faster when young than the smaller moa did, so 'some moa', not 'a giant moa'.",
+   "why": "The mend put 'some moa' but still sets them inside GIANT moa bones, so a reader learns that the giant moa took almost ten years. By the genus figures that a 2012 review draws from Turvey's own data, the giant moa (Dinornis) took at least three years, Megalapteryx up to five, Anomalopteryx up to eight and the smaller, stout Euryapteryx perhaps nine; the abstract of Turvey's paper says that the giants reached their size by growing faster when young, not by growing longer. So the near-ten years belong to a smaller kind. Tell the whole story of moa and 'some kinds'. The card says the same wrong thing ('In giant moa bones in museums').",
+   "note": "The review (Worthy and Scofield, 2012) and Turvey's paper would not open; the genus figures were read twice in search extracts, and a 2014 PLoS ONE paper, read in part, gives more than nine years for the larger Euryapteryx, citing the same review. Holdaway and others (2011), co-author of Turvey's paper, put the ten years on the family of the smaller moa too.",
    "sources": [
+    "https://www.birdsnz.org.nz/wp-content/uploads/2021/12/Holdaway_et_al._2011.pdf",
+    "https://www.tandfonline.com/doi/full/10.1080/03014223.2012.665060",
+    "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0099929",
     "https://dml.reptilis.net/2005Jun/msg00195.html",
-    "https://ideas.repec.org/a/nat/nature/v435y2005i7044d10.1038_nature03635.html",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2781955/",
-    "https://onlinelibrary.wiley.com/doi/10.1111/joa.13503",
-    "https://en.wikipedia.org/wiki/Moa"
+    "https://www.mdpi.com/1424-2818/14/4/298"
    ],
-   "note": "The abstract was read in a copy on the Dinosaur Mailing List; Nature's own summary does say almost a decade for the giant moa. The full paper was not open.",
    "fix": [
     [
-     "By its rings, a giant moa took almost ten years to reach full size.",
-     "By the rings, some moa took almost ten years to reach full size.",
-     "paper: \"in some instances\""
+     "Giant moa were birds of New Zealand with no wings at all, and the biggest stood taller than a man.",
+     "Moa were birds of New Zealand with no wings at all, and the biggest kinds stood taller than a man.",
+     "slowest was not the giant"
     ],
     [
-     "A moa needed most of ten years to do what a bird of today does in one,",
-     "Some moa needed most of ten years to do what most birds of today do in one,",
-     "not all moa, not all birds"
+     "looked inside giant moa bones kept in museums",
+     "looked inside moa bones kept in museums",
+     "several kinds of moa studied"
     ],
     [
-     "Birds alive today have no such rings, because they finish growing too fast to lay them down.",
-     "Most birds alive today have no such rings, because they finish growing too fast to lay them down. The kiwi, which also grows slowly, has them.",
-     "kiwi rings found in 2009"
+     "By the rings, some moa took almost ten years",
+     "By the rings, some kinds took almost ten years",
+     "it differed by kind"
     ],
     [
-     "card: a giant moa kept growing for almost ten years before it reached full size, while birds alive today finish within about a year.",
-     "some moa kept growing for almost ten years before they reached full size, while most birds alive today finish within about a year.",
-     "same two slips in card"
+     "card: In giant moa bones in museums,",
+     "In moa bones in museums,",
+     "same correction in the card"
+    ],
+    [
+     "card: The rings showed that some moa kept growing",
+     "The rings showed that some kinds kept growing",
+     "same correction in the card"
     ]
    ]
   }

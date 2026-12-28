@@ -236,20 +236,13 @@
    "needs": "Say what the second slab showed in front of the tail: the rest of its true owner, a crow-sized hunter with long feathers on its arms and on its legs too. Or ask what the matching tail proved about the missing link: that it was a fake made of two animals. Two of the four choices are small dinosaurs and nothing in the stem tells one from the other."
   },
   "check": {
-   "of": "80fb85b0bc31",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The stem and the key are right, but the context says 'Later scans showed parts of at least two animals and perhaps five', after telling of Xu's find. Timothy Rowe scanned the fossil on July 29, 1999, before it was shown to the world (October 15, 1999) and before Xu found the matching slab; only Rowe's paper came later, in 2001. Tell the scans as made before the fossil was put on show, as in the fix, or drop the word 'Later'.",
+   "of": "088b8594f306",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Archaeoraptor",
-    "https://grokipedia.com/page/Archaeoraptor"
-   ],
-   "fix": [
-    [
-     "Later scans showed parts of at least two animals and perhaps five.",
-     "X-ray scans, made before the fossil was ever put on show, had already found that its tail and lower legs did not belong with the rest. In all it held parts of at least two animals and perhaps five.",
-     "scanned July 1999, before Xu's find"
-    ]
+    "https://digimorph.ctlab.geo.utexas.edu/specimens/Archaeoraptor_forgery"
    ]
   }
  }

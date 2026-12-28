@@ -187,20 +187,13 @@
    "needs": "Say that vervets give a different alarm for a leopard, an eagle and a snake, that a leopard ambushes on the ground, and that a light monkey can go out on thin branches where it cannot follow."
   },
   "check": {
-   "of": "5dc74e47781d",
-   "round": "k1",
+   "of": "c680cfd95bbd",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "Vervets do race up a tree for a safe view, but Isbell also tells of leopards taking them from their sleeping trees at night, so 'can no longer take them by surprise' is too strong.",
    "sources": [
-    "https://laisbell.faculty.ucdavis.edu/wp-content/uploads/sites/741/2022/04/isbell_1994_nat_hist.pdf"
-   ],
-   "fix": [
-    [
-     "from up in a tree the monkeys can keep it in view, and it can no longer take them by surprise.",
-     "it hunts by surprise, and from up in a tree the monkeys can keep it in view.",
-     "Leopards surprise vervets in trees"
-    ]
+    "https://pubmed.ncbi.nlm.nih.gov/7433999/",
+    "https://carta.anthropogeny.org/node/309603"
    ]
   }
  },
@@ -256,34 +249,19 @@
    "needs": "A hat or a scent fits as well as a shirt. Say what the team wanted to know, whether the calls tell what a walker looks like, and rule the others out: each wore the same jeans, boots and no hat every time, and walked at the same pace; or ask what the change in the calls showed."
   },
   "check": {
-   "of": "b2ae613f266a",
-   "round": "k1",
+   "of": "d8561501a1a8",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The paper has the calls sorted rightly by shirt 54.9% of the time (33% by chance), so 'clearly' says too much; and it says only that prairie dogs have 'a more difficult time discriminating' green from yellow.",
    "sources": [
     "https://jan.ucc.nau.edu/~shuster/shustercourses/BIO%20666/Documents/Slobochikoff/SlobodchikoffPasekaVerdolin2009.pdf"
    ],
+   "note": "The stem, the key and the context agree with the paper (blue against yellow p = 0.021, yellow against green p = 0.487; no difference between the three women). The card gives the eyes as the plain cause; the paper says only that the results 'appear to reflect' what a prairie dog can see.",
    "fix": [
     [
-     "drew clearly different calls",
-     "drew different calls",
-     "Only 55% were told apart"
-    ],
-    [
-     "They can hardly tell green from yellow",
-     "They have trouble telling green from yellow",
-     "The paper says 'more difficult'"
-    ],
-    [
-     "card: came out clearly different",
-     "came out different",
-     "Only 55% were told apart"
-    ],
-    [
-     "card: a prairie dog's eyes can hardly tell green from yellow",
-     "a prairie dog's eyes have trouble telling green from yellow",
-     "The paper says 'more difficult'"
+     "card: too alike to tell apart, because a prairie dog's eyes",
+     "too alike to tell apart, probably because a prairie dog's eyes",
+     "authors say 'appear to reflect'"
     ]
    ]
   }
@@ -340,30 +318,26 @@
    "needs": "Say what a howl back does: it tells the stranger that this ground is held, but it also gives away where the wolves are and may bring a fight, so many wolves kept quiet or slipped away. Then I can reason to who would stand and answer; as told, a lonely wolf looking for company fits as well."
   },
   "check": {
-   "of": "f5dc28cf41f8",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The key is right, but the stem says that most of the silent wolves slipped away, and the figures reported from the study say that most of them stayed: a summary of the paper gives 69% of silent wolves staying put against 89% of those that replied, and a later Canadian Journal of Zoology paper has the silent ones retreating 34% of the time. (The abstract says only that they 'retreated if they remained silent'; I could not open the paper's own tables.) Say that the silent ones slipped away more often than the ones that howled back, which is true either way. The abstract also says 'human howls', so nothing was played; the card has that slip too.",
+   "of": "0e22462db7d1",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://www.usgs.gov/publications/wolf-howling-and-its-role-territory-maintenance",
-    "https://cdnsciencepub.com/doi/full/10.1139/cjz-2016-0191",
-    "https://originalwisdom.com/wp-content/uploads/bsk-pdf-manager/2019/04/Harrington-and-Mech_1979_Wolf-Howling-and-Its-Role-in-Territory-Maintenance.pdf"
+    "https://pubs.usgs.gov/publication/5221155",
+    "https://www.unm.edu/~aschultz/wolfpro.html"
    ],
+   "note": "The abstract says that wolves which replied 'usually' stayed near their place. The stem says 'mostly'; the card says it of all. The card also shares eight words in a row with the stem (from 'Fred Harrington' to 'imitated a').",
    "fix": [
     [
-     "played or imitated a stranger's howls",
-     "imitated a stranger's howls",
-     "The abstract says 'human howls'"
+     "card: Fred Harrington and L. David Mech imitated a strange wolf's howls",
+     "L. David Mech and Fred Harrington howled like a strange wolf",
+     "eight words shared with stem"
     ],
     [
-     "Many wolves kept silent, and most of those slipped away. The ones that howled back mostly stood their ground.",
-     "Many wolves kept silent, and these slipped away more often than the ones that howled back, which mostly stood their ground.",
-     "Only about a third left"
-    ],
-    [
-     "card: played a strange wolf's howls near wild packs",
-     "imitated a strange wolf's howls near wild packs",
-     "The abstract says 'human howls'"
+     "card: answered most often, then held their ground.",
+     "answered most often, and mostly held their ground.",
+     "'usually' in the abstract"
     ]
    ]
   }

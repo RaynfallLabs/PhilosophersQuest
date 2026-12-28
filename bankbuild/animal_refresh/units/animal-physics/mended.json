@@ -33,78 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say how big the lizard is (with its tail it can be as long as your arm, far heavier than any water strider) and that it sinks as soon as it slows; then the water's surface skin is shut out and the push of the feet is left."
-  }
- },
- "b1a472a137": {
-  "first": {
-   "question": "A tokay gecko climbs a pane of glass on millions of microscopic hairs under its toes. Kellar Autumn's team pressed gecko toes, and then single toe hairs, onto two smooth surfaces: one that water spreads across in a film, and one that water beads up on, like rain on a waxed car. How did they stick?",
-   "answer": "Just as strongly to both surfaces",
-   "choices": [
-    "Just as strongly to both surfaces",
-    "Only where water spreads in a film",
-    "Only where water beads up in drops",
-    "Far more strongly where water spreads"
-   ],
-   "context": "A single hair pulled almost exactly as hard on each surface, so it needs no film of water: the hairs grip by van der Waals forces, the faint pull between molecules that come very close together. Each hair splits into hundreds of tiny tips, and so many tips touch the glass that their faint pulls add up to hold the whole lizard."
   },
-  "first_hash": "1af093cd16",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1af093cd16",
-    "was": {
-     "question": "A tokay gecko climbs a pane of glass on millions of microscopic hairs under its toes. Kellar Autumn's team pressed gecko toes, and then single toe hairs, onto two smooth surfaces: one that water spreads across in a film, and one that water beads up on, like rain on a waxed car. How did they stick?",
-     "answer": "Just as strongly to both surfaces",
-     "choices": [
-      "Just as strongly to both surfaces",
-      "Only where water spreads in a film",
-      "Only where water beads up in drops",
-      "Far more strongly where water spreads"
-     ],
-     "context": "A single hair pulled almost exactly as hard on each surface, so it needs no film of water: the hairs grip by van der Waals forces, the faint pull between molecules that come very close together. Each hair splits into hundreds of tiny tips, and so many tips touch the glass that their faint pulls add up to hold the whole lizard."
-    },
-    "why": "The stem never said what was being tested, so any result fitted; it now tells the water idea and the result, and asks what holds the hairs (key changed from the result to what it showed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem never says what was being tested, and any result fits. Say that some thought a thin film of water glued the hairs on, which should fail where water beads up, while others thought that the hairs and the wall pull on each other directly, wet or not. Then ask which idea won, or what the result was."
-  }
- },
- "303b587835": {
-  "first": {
-   "question": "A pistol shrimp snaps its oversized claw shut with a crack loud enough to stun a small fish. Barbara Schmitz and Michel Versluis tethered pistol shrimp in a tank, filmed their snaps with a high-speed camera and recorded them with an underwater microphone. What makes the crack?",
-   "answer": "A bubble collapsing after the claw shuts",
-   "choices": [
-    "A bubble collapsing after the claw shuts",
-    "The claw's two halves banging together",
-    "The jet of water rushing from the claw",
-    "The claw's shell ringing like a struck bell"
-   ],
-   "context": "The film showed a bubble forming in the jet of water the snap shoots out; the crack came when that bubble collapsed, well after the claw had closed, and its shock wave is what stuns the prey. Until then scientists had assumed the claw's halves banging together made the sound, and the collapsing bubble even gives off a flash of light too faint for human eyes."
-  },
-  "first_hash": "b79f1620cb",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b79f1620cb",
-    "was": {
-     "question": "A pistol shrimp snaps its oversized claw shut with a crack loud enough to stun a small fish. Barbara Schmitz and Michel Versluis tethered pistol shrimp in a tank, filmed their snaps with a high-speed camera and recorded them with an underwater microphone. What makes the crack?",
-     "answer": "A bubble collapsing after the claw shuts",
-     "choices": [
-      "A bubble collapsing after the claw shuts",
-      "The claw's two halves banging together",
-      "The jet of water rushing from the claw",
-      "The claw's shell ringing like a struck bell"
-     ],
-     "context": "The film showed a bubble forming in the jet of water the snap shoots out; the crack came when that bubble collapsed, well after the claw had closed, and its shock wave is what stuns the prey. Until then scientists had assumed the claw's halves banging together made the sound, and the collapsing bubble even gives off a flash of light too faint for human eyes."
-    },
-    "why": "The stem's own words pointed at the claw's halves; it now tells that the crack came after the claw had shut, and how the jet opened a hollow in the water."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The first sentence itself says that the claw snaps shut with a crack, so the two halves banging is the natural answer. Say that the pictures and the sound, set side by side, showed the crack coming just after the claw had already closed, and that the claw had shot out a jet too fast for the water to follow."
+  "check": {
+   "of": "0b84b565a004",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC534722",
+    "https://en.wikipedia.org/wiki/Common_basilisk"
+   ]
   }
  },
  "48cefcdbba": {
@@ -141,6 +79,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that no muscle can shorten anywhere near that fast, and what the shrimp is doing (a sea animal as long as a hand, smashing open snail shells). Without the first, 'one huge muscle' and 'fluid pumped in' both stand."
+  },
+  "check": {
+   "of": "1b9f2b6dedb9",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml",
+    "https://pubmed.ncbi.nlm.nih.gov/19946078/",
+    "https://en.wikipedia.org/wiki/Odontodactylus_scyllarus"
+   ]
   }
  },
  "3d6e5eda1f": {
@@ -177,6 +126,154 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that nerves tell muscles to pull by tiny electric signals and that each of the eel's pulses sets those nerves off, and that the fish swims again if the eel misses it. As told, a fish knocked limp or killed outright fits as well."
+  },
+  "check": {
+   "of": "e22a51cf48c7",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.frontiersin.org/articles/10.3389/fnint.2019.00023/full",
+    "https://www.sciencedaily.com/releases/2014/12/141204140610.htm"
+   ]
+  }
+ },
+ "b1a472a137": {
+  "first": {
+   "question": "A tokay gecko climbs a pane of glass on millions of microscopic hairs under its toes. Kellar Autumn's team pressed gecko toes, and then single toe hairs, onto two smooth surfaces: one that water spreads across in a film, and one that water beads up on, like rain on a waxed car. How did they stick?",
+   "answer": "Just as strongly to both surfaces",
+   "choices": [
+    "Just as strongly to both surfaces",
+    "Only where water spreads in a film",
+    "Only where water beads up in drops",
+    "Far more strongly where water spreads"
+   ],
+   "context": "A single hair pulled almost exactly as hard on each surface, so it needs no film of water: the hairs grip by van der Waals forces, the faint pull between molecules that come very close together. Each hair splits into hundreds of tiny tips, and so many tips touch the glass that their faint pulls add up to hold the whole lizard."
+  },
+  "first_hash": "1af093cd16",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1af093cd16",
+    "was": {
+     "question": "A tokay gecko climbs a pane of glass on millions of microscopic hairs under its toes. Kellar Autumn's team pressed gecko toes, and then single toe hairs, onto two smooth surfaces: one that water spreads across in a film, and one that water beads up on, like rain on a waxed car. How did they stick?",
+     "answer": "Just as strongly to both surfaces",
+     "choices": [
+      "Just as strongly to both surfaces",
+      "Only where water spreads in a film",
+      "Only where water beads up in drops",
+      "Far more strongly where water spreads"
+     ],
+     "context": "A single hair pulled almost exactly as hard on each surface, so it needs no film of water: the hairs grip by van der Waals forces, the faint pull between molecules that come very close together. Each hair splits into hundreds of tiny tips, and so many tips touch the glass that their faint pulls add up to hold the whole lizard."
+    },
+    "why": "The stem never said what was being tested, so any result fitted; it now tells the water idea and the result, and asks what holds the hairs (key changed from the result to what it showed)."
+   },
+   {
+    "round": "p3",
+    "from": "b1a472a137",
+    "was": {
+     "question": "A tokay gecko can climb clean, smooth glass on millions of microscopic hairs under its toes. One idea was that a thin film of water stuck the hairs down, as a wet leaf sticks to a window. Kellar Autumn's team pressed a single hair from a gecko's toe onto two smooth surfaces: one that water spreads across in a film, and one that water beads up on, like rain on a waxed car. The lone hair gripped just as hard on both. What mainly holds a gecko's hairs to glass?",
+     "answer": "The pull between molecules in hair and glass",
+     "choices": [
+      "The pull between molecules in hair and glass",
+      "A film of water between the hair and the glass",
+      "Tiny hooks that catch in cracks in the glass",
+      "Suction under each toe, like a rubber cup"
+     ],
+     "context": "If water did the sticking, the hair should have lost its grip where water beads up. What is left is the faint pull between molecules that come very close together, called van der Waals forces. Each hair splits into hundreds of tiny tips, and so many tips touch the glass that their faint pulls add up to hold the whole lizard. Damp air can strengthen the grip, but the hairs hold without a film of water."
+    },
+    "why": "this test ruled out water only"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says what was being tested, and any result fits. Say that some thought a thin film of water glued the hairs on, which should fail where water beads up, while others thought that the hairs and the wall pull on each other directly, wet or not. Then ask which idea won, or what the result was."
+  },
+  "check": {
+   "of": "a2260a63f177",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431",
+    "https://en.wikipedia.org/wiki/Synthetic_setae"
+   ],
+   "fix": [
+    [
+     "What is left is the faint pull between molecules",
+     "The team concluded that the hairs hold by the faint pull between molecules",
+     "this test ruled out water only"
+    ]
+   ]
+  }
+ },
+ "d56bf9f279": {
+  "first": {
+   "question": "A pistol shrimp snaps its oversized claw shut with a crack loud enough to stun a small fish. Barbara Schmitz and Michel Versluis tethered pistol shrimp in a tank, filmed their snaps with a high-speed camera and recorded them with an underwater microphone. What makes the crack?",
+   "answer": "A bubble collapsing after the claw shuts",
+   "choices": [
+    "A bubble collapsing after the claw shuts",
+    "The claw's two halves banging together",
+    "The jet of water rushing from the claw",
+    "The claw's shell ringing like a struck bell"
+   ],
+   "context": "The film showed a bubble forming in the jet of water the snap shoots out; the crack came when that bubble collapsed, well after the claw had closed, and its shock wave is what stuns the prey. Until then scientists had assumed the claw's halves banging together made the sound, and the collapsing bubble even gives off a flash of light too faint for human eyes."
+  },
+  "first_hash": "b79f1620cb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b79f1620cb",
+    "was": {
+     "question": "A pistol shrimp snaps its oversized claw shut with a crack loud enough to stun a small fish. Barbara Schmitz and Michel Versluis tethered pistol shrimp in a tank, filmed their snaps with a high-speed camera and recorded them with an underwater microphone. What makes the crack?",
+     "answer": "A bubble collapsing after the claw shuts",
+     "choices": [
+      "A bubble collapsing after the claw shuts",
+      "The claw's two halves banging together",
+      "The jet of water rushing from the claw",
+      "The claw's shell ringing like a struck bell"
+     ],
+     "context": "The film showed a bubble forming in the jet of water the snap shoots out; the crack came when that bubble collapsed, well after the claw had closed, and its shock wave is what stuns the prey. Until then scientists had assumed the claw's halves banging together made the sound, and the collapsing bubble even gives off a flash of light too faint for human eyes."
+    },
+    "why": "The stem's own words pointed at the claw's halves; it now tells that the crack came after the claw had shut, and how the jet opened a hollow in the water."
+   },
+   {
+    "round": "p3",
+    "from": "303b587835",
+    "was": {
+     "question": "A pistol shrimp is a sea animal, usually only 3 to 5 centimetres long, with one oversized claw. As the claw snaps shut it squirts out a jet of water, and there is a crack that can stun small prey. Scientists had assumed that the claw's two halves banged together. Then Barbara Schmitz and Michel Versluis tickled pistol shrimp with a paintbrush in a tank, filmed the snaps at high speed and recorded the sound. The claw was shut and the jet had left it before the crack came. The water had rushed out so fast that a small hollow opened in it. What made the crack?",
+     "answer": "A bubble collapsing in the water",
+     "choices": [
+      "A bubble collapsing in the water",
+      "The claw's two halves banging together",
+      "The jet of water bursting from the claw",
+      "The jet of water striking its prey"
+     ],
+     "context": "The jet is so fast that the pressure in it drops, and a bubble swells up inside it. When the pressure comes back the bubble collapses, and the shock wave from that collapse is the crack that stuns the prey. The collapsing bubble even gives off a flash of light, too faint for human eyes."
+    },
+    "why": "says why they were tickled"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The first sentence itself says that the claw snaps shut with a crack, so the two halves banging is the natural answer. Say that the pictures and the sound, set side by side, showed the crack coming just after the claw had already closed, and that the claw had shot out a jet too fast for the water to follow."
+  },
+  "check": {
+   "of": "18d84fa733c0",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sciencedaily.com/releases/2000/09/000922072104.htm",
+    "https://physicsworld.com/a/the-bubble-bursts-for-shrimps/"
+   ],
+   "fix": [
+    [
+     "tickled pistol shrimp with a paintbrush in a tank, filmed",
+     "tickled pistol shrimp in a tank with a paintbrush to make them snap, filmed",
+     "says why they were tickled"
+    ]
+   ]
   }
  },
  "0c2e5bd16b": {
@@ -208,11 +305,50 @@
      "context": "The spray came as a rapid string of small explosions, about 500 a second and some 70 in a single burst, like the pulse-jet engine of a V-1 flying bomb. Each pulse is a dose of hydroquinones and hydrogen peroxide meeting enzymes in a thick-walled chamber, where they react so violently that the mixture heats to near boiling and bursts out."
     },
     "why": "'What did the film show about the spray?' could be anything and one pop pointed to one blast; the hundreds of blasts are now told and the question asks what keeps them apart (key changed)."
+   },
+   {
+    "round": "p3",
+    "from": "0c2e5bd16b",
+    "was": {
+     "question": "A bombardier beetle seized by an ant fires a scalding spray at it. The spray looks like one jet, but Thomas Eisner's team filmed it at high speed and saw hundreds of tiny blasts a second. The beetle keeps a steady squeeze on a soft bag of chemicals inside its body. Drop by drop they slip past a valve and into a strong little chamber, where they explode. After each drop the valve shuts for an instant, and no muscle seems to do it. What shuts the valve?",
+     "answer": "The push of the explosion in the chamber",
+     "choices": [
+      "The push of the explosion in the chamber",
+      "The beetle's steady squeeze on the bag",
+      "The weight of the chemicals in the bag",
+      "The chemicals drying hard inside it"
+     ],
+     "context": "Each explosion presses on a soft membrane that closes the valve. As the pressure falls the valve opens again, and the next drop goes in, about 500 times a second. A team at MIT worked this out in 2015 from X-ray films of living beetles. The gaps may also give the chamber time to cool, for the spray is nearly as hot as boiling water. Eisner's team likened it to the pulsing engine of a V-1 flying bomb."
+    },
+    "why": "MIT itself says \"seems\"; Arizona and Brookhaven shared it"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "'What about the spray?' could be its speed, heat, aim or shape, and one loud pop points to one big blast. Tell that the spray looked like one jet until the film was slowed and showed hundreds of tiny blasts a second, and ask what the pauses do for the beetle (they let its chamber cool and refill)."
+  },
+  "check": {
+   "of": "6544e1cd3ec3",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://news.mit.edu/2015/how-bombardier-beetles-produce-defensive-spray-0430",
+    "https://www.nationalgeographic.com/science/article/how-this-beetle-creates-500-explosions-per-second-in-its-bum",
+    "https://en.wikipedia.org/wiki/Bombardier_beetle"
+   ],
+   "fix": [
+    [
+     "Each explosion presses on a soft membrane that closes the valve.",
+     "Each explosion seems to press on a soft membrane that closes the valve.",
+     "MIT itself says \"seems\""
+    ],
+    [
+     "A team at MIT worked this out in 2015",
+     "A team led from MIT worked this out in 2015",
+     "Arizona and Brookhaven shared it"
+    ]
+   ]
   }
  },
  "7e03e99628": {
@@ -244,11 +380,51 @@
      "context": "The bubble works like a gill: as the spider uses up its oxygen, more diffuses in from the water and carbon dioxide diffuses out, even in warm, stagnant water, and over a day this supplies most of the oxygen the spider breathes. The spider itself breathes air like any spider, and the bubble slowly shrinks as nitrogen leaks out into the water, so it must still fetch more air now and then."
     },
     "why": "The stem did not say that the spider breathes the dome's air or that a day's oxygen was more than it had carried; both are told, and the choice of a whole day's oxygen carried at once is replaced."
+   },
+   {
+    "round": "p3",
+    "from": "7e03e99628",
+    "was": {
+     "question": "A diving bell spider lives under water in a silk dome, which it fills with air carried down from the surface. It breathes the air in the dome. Older accounts said that it had to swim up for more every 20 to 40 minutes. Then Roger Seymour and Stefan Hetz measured the oxygen inside with a thin probe and found that a resting spider needs to go up only about once a day. Yet the air it had carried down held less than a third of the oxygen it breathed in that day. Where did the rest of the oxygen come from?",
+     "answer": "It seeped in from the water around the dome",
+     "choices": [
+      "It seeped in from the water around the dome",
+      "It sank down in bubbles from the surface",
+      "It formed again out of the spider's used breath",
+      "It came in through gills on the spider's belly"
+     ],
+     "context": "The dome works like a gill. As the spider uses up its oxygen, more spreads in from the water, where there is more of it, and carbon dioxide spreads out. The spider itself has no gills and breathes air like any other spider. The bubble slowly shrinks as nitrogen leaks out into the water, so the spider must still fetch more air now and then."
+    },
+    "why": "water holds less, pressure decides"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the spider breathes the air in the dome, and that the oxygen it carries down would last it far less than a day. That rules out a whole day's oxygen carried at once, which fits the stem as it is."
+  },
+  "check": {
+   "of": "beecd9ebffab",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "The stem and the key are right. The new reason in the context is false: 'more spreads in from the water, where there is more of it'. There is far less oxygen in the water: a litre of fresh water holds about 8 cubic centimetres of it, a litre of air about 210, so even a half-used bubble holds more. Oxygen moves by its pressure: as the spider breathes, the pressure of the oxygen in the dome drops below that of the oxygen in the water, and more comes in. The card's last clause teaches the same wrong rule ('from where there is more to where there is less').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Diving_bell_spider",
+    "https://en.wikipedia.org/wiki/Gill",
+    "https://genent.cals.ncsu.edu/bug-bytes/aquatic-respiration/",
+    "https://www.nationalgeographic.com/science/article/the-diving-bell-and-the-spider"
+   ],
+   "fix": [
+    [
+     "As the spider uses up its oxygen, more spreads in from the water, where there is more of it, and carbon dioxide spreads out.",
+     "As the spider breathes, the pressure of the oxygen in the dome drops below that of the oxygen in the water. So more oxygen spreads in, and carbon dioxide spreads out.",
+     "water holds less, pressure decides"
+    ],
+    [
+     "card: from where there is more to where there is less",
+     "from where its pressure is higher to where it is lower",
+     "water holds less, pressure decides"
+    ]
+   ]
   }
  }
 }

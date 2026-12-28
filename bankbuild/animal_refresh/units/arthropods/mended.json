@@ -150,22 +150,13 @@
    "needs": "Finish the story of the legs: a newly hatched tick has six, but after its first meal of blood it sheds its skin and comes out with two more. The only fact in the stem, six legs, is the very rule that a kid is taught for insects."
   },
   "check": {
-   "of": "190c1c9bf215",
-   "round": "k1",
+   "of": "942cf46a164e",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Tick",
-    "https://en.wikipedia.org/wiki/Dermacentor_albipictus",
-    "https://extension.umaine.edu/ticks/tick-biology/"
-   ],
-   "note": "One-host ticks, such as the winter tick, shed their skin on the animal and do not drop off first.",
-   "fix": [
-    [
-     "Then it drops off, sheds its skin and comes out with two more legs",
-     "After that meal it sheds its skin and comes out with two more legs",
-     "some kinds stay on"
-    ]
+    "https://www.cdc.gov/dpdx/ticks",
+    "https://www.cdc.gov/ticks/about/tick-lifecycles.html"
    ]
   }
  },
@@ -221,26 +212,12 @@
    "needs": "The name, the shell and the beach all say 'crabs and lobsters', and nothing told says otherwise. Say that it is no true crab: it has no feelers, and beside its mouth is a pair of small pincers such as no crab has."
   },
   "check": {
-   "of": "ec1770d396b6",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "A horseshoe crab does not pick up its food with the two small pincers by its mouth. It catches soft food with the claws on its walking legs and grinds it between the bases of its legs; the small pincers (chelicerae) then put the food into the mouth. Say: 'It pushes food into its mouth with two small pincers.'",
+   "of": "2bd70300b5ae",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Horseshoe_crab",
-    "https://dnr.maryland.gov/ccs/pages/horseshoecrab-anatomy.aspx",
-    "https://grokipedia.com/page/Horseshoe_crab"
-   ],
-   "fix": [
-    [
-     "It picks up its food with two small pincers beside its mouth.",
-     "It pushes food into its mouth with two small pincers.",
-     "leg claws pick food up"
-    ],
-    [
-     "A spider's are fangs",
-     "A spider's end in fangs",
-     "the fang is the tip"
-    ]
+    "https://en.wikipedia.org/wiki/Horseshoe_crab"
    ]
   }
  }

@@ -33,42 +33,24 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "A sickness would empty standing forest too. Say that the losses were heavy where villages, farms or logging roads lay close to the forest, or that villagers had told of it when they were asked; and that an orangutan bears a baby only every seven or eight years, so a few losses each year are enough."
-  }
- },
- "af668379de": {
-  "first": {
-   "question": "Milkweed once grew in about half the corn and soybean fields of Iowa, and monarch butterflies laid many of their eggs on it there. John Pleasants and Karen Oberhauser estimated that the milkweed of the US Midwest fell by more than half between 1999 and 2010. What took most of that milkweed away?",
-   "answer": "A spray the crops were bred to survive",
-   "choices": [
-    "A spray the crops were bred to survive",
-    "Fields ploughed deeper every spring",
-    "A leaf-eating beetle from overseas",
-    "Dry summers that killed its roots"
-   ],
-   "context": "By 2007 nearly all US soybeans and more than half the corn were bred to survive glyphosate, a weedkiller, so farmers could spray whole fields to clear the weeds that compete with their crops, and the milkweed among the rows died with the other weeds. Milkweed in crop fields had carried up to four times as many monarch eggs as milkweed on prairies, though scientists still debate how much of the monarch's decline this loss explains."
   },
-  "first_hash": "c08026cb66",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c08026cb66",
-    "was": {
-     "question": "Milkweed once grew in about half the corn and soybean fields of Iowa, and monarch butterflies laid many of their eggs on it there. John Pleasants and Karen Oberhauser estimated that the milkweed of the US Midwest fell by more than half between 1999 and 2010. What took most of that milkweed away?",
-     "answer": "A spray the crops were bred to survive",
-     "choices": [
-      "A spray the crops were bred to survive",
-      "Fields ploughed deeper every spring",
-      "A leaf-eating beetle from overseas",
-      "Dry summers that killed its roots"
-     ],
-     "context": "By 2007 nearly all US soybeans and more than half the corn were bred to survive glyphosate, a weedkiller, so farmers could spray whole fields to clear the weeds that compete with their crops, and the milkweed among the rows died with the other weeds. Milkweed in crop fields had carried up to four times as many monarch eggs as milkweed on prairies, though scientists still debate how much of the monarch's decline this loss explains."
-    },
-    "why": "Nothing told what had changed on the farms, so drought, beetles and ploughs all fitted; the old sprays, the stronger one and why it could not be used are now told, and the question asks what changed that (same fact, key reworded)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say where the loss was and what had changed: 'Farmers had always fought milkweed as a weed, but until the late 1990s it kept coming back. Then it all but vanished from inside the fields, while the milkweed on the roadsides beside them lived on.' That rules out drought and the beetle; also say that farmers were ploughing less, not more."
+  "check": {
+   "of": "acf7b53e7642",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.mpg.de/11939623/orang-utans-decline",
+    "https://www.nationalgeographic.com/animals/article/orangutan-habitat-loss-hunting-killing-borneo-spd"
+   ],
+   "note": "The question is right, and the key is told as what the team thought. In the card the 45,000 are laid to oil palm; the team's figure is for the loss of forest of every kind.",
+   "fix": [
+    [
+     "card: Clearing for oil palm, which feeds",
+     "Forest loss alone, partly for oil palm, which feeds",
+     "45,000 covers all forest loss"
+    ]
+   ]
   }
  },
  "5d77a3f0a7": {
@@ -105,6 +87,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say how high and cold the place is and what a thick forest does: 'Nearly two miles up, winter nights drop below freezing and storms bring sleet; the close-packed firs hold in the day's warmth and keep the rain off.' Say too that they come back to the same few forests each year and hardly feed there, or moving south and lost sap still fit."
+  },
+  "check": {
+   "of": "4b756bd02c59",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://monarchwatch.org/read/article_snow.html",
+    "https://archive.journeynorth.org/jnorth/tm/monarch/StormJanuary2002.html",
+    "https://news.mongabay.com/2025/12/saving-critical-winter-habitat-for-monarch-butterflies-may-depend-on-buy-in-from-their-human-neighbors/"
+   ]
   }
  },
  "ddc362db78": {
@@ -141,6 +134,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem tells only of speed, which leads to the leap. Say that the pronghorn became what it is on open grassland with nothing to jump over, so that it hardly ever jumps even a low fence, though deer beside it do; then the wires that are left can be weighed, if the stem adds which strand hangs highest off the ground."
+  },
+  "check": {
+   "of": "2bcc26c1a8fa",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://blog.nature.org/2017/06/26/how-pronghorn-cross-fence-wildlife-connectivity/",
+    "https://wgfd.wyo.gov/wyoming-wildlife/wyoming-wildlife-magazine/access-wildlife"
+   ]
   }
  },
  "5df2020ff7": {
@@ -177,42 +180,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say how each kind lives: 'Pronghorn live on the open plain, and trust their far sight and their speed to keep them safe. Mule deer are used to slipping through brush and narrow gullies.' Then the reader can work it out; now all four choices fit and only a guess is left."
-  }
- },
- "ec73cf13a8": {
-  "first": {
-   "question": "Shrimp boats off the southern coasts of the United States drag cone-shaped trawl nets through the water, and sea turtles swept inside were once trapped among the shrimp. Since 1987, many US shrimp trawls have carried a grid of metal bars fitted across the neck of the net. What happens when a turtle reaches the grid?",
-   "answer": "It bumps the bars and swims out a hatch",
-   "choices": [
-    "It bumps the bars and swims out a hatch",
-    "It is held at the bars until the net comes up",
-    "It is steered into a side pocket of its own",
-    "It turns and swims back out the net's mouth"
-   ],
-   "context": "The bars stop anything as big as a turtle while shrimp slip through into the bag at the end, and the turtle leaves through a flap-covered opening in the top or bottom of the net. A turtle breathes air, so one held under water in a net for long drowns; today's grids let out about 97 of every 100 turtles."
   },
-  "first_hash": "16fc653a9e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "16fc653a9e",
-    "was": {
-     "question": "Shrimp boats off the southern coasts of the United States drag cone-shaped trawl nets through the water, and sea turtles swept inside were once trapped among the shrimp. Since 1987, many US shrimp trawls have carried a grid of metal bars fitted across the neck of the net. What happens when a turtle reaches the grid?",
-     "answer": "It bumps the bars and swims out a hatch",
-     "choices": [
-      "It bumps the bars and swims out a hatch",
-      "It is held at the bars until the net comes up",
-      "It is steered into a side pocket of its own",
-      "It turns and swims back out the net's mouth"
-     ],
-     "context": "The bars stop anything as big as a turtle while shrimp slip through into the bag at the end, and the turtle leaves through a flap-covered opening in the top or bottom of the net. A turtle breathes air, so one held under water in a net for long drowns; today's grids let out about 97 of every 100 turtles."
-    },
-    "why": "The stem never said what the grid was for or that turtles drown in a long tow; it does now, and that rules out every choice that keeps the turtle in the net (key reworded, same fact)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what the grid is for: turtles held under water in the net drowned, and the bars stand wide enough to let shrimp through but not a turtle. Say too that the net is towed faster than a tired turtle can swim out against, so that turning back is shut out."
+  "check": {
+   "of": "15ff2d3b2e3b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.eurekalert.org/news-releases/690386",
+    "https://phys.org/news/2016-05-overpasses-underpasses-migrating-animals-collisions.pdf",
+    "https://www.nps.gov/yell/learn/nature/pronghorn.htm",
+    "https://research.fs.usda.gov/feis/species-reviews/odhe"
+   ]
   }
  },
  "c1ac1b77b1": {
@@ -249,6 +228,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that an albatross feeds at the surface and hardly dives, which rules out the hooked fish far below, and that the line floats for a moment behind the boat before weights pull it down."
+  },
+  "check": {
+   "of": "cda275f19da0",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.antarctica.gov.au/science/conservation-and-management-research/southern-ocean-fisheries/seabird-bycatch/",
+    "https://www.fisheries.noaa.gov/feature-story/6-ways-us-fisheries-reduce-albatross-bycatch",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2930863",
+    "https://en.wikipedia.org/wiki/Wandering_albatross"
+   ]
   }
  },
  "c24f2c86f3": {
@@ -285,6 +276,166 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Orcas, hunger and inbreeding all fit what is told. Say that the few still alive are well fed and have healthy calves, that boats work the same waters for shrimp and a prized big fish, and that a porpoise must come up to breathe."
+  },
+  "check": {
+   "of": "ece626fdc79a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.fisheries.noaa.gov/species/vaquita",
+    "https://seashepherd.org/2025/10/28/results-of-the-2025-vaquita-monitoring-effort/",
+    "https://iucn-csg.org/joint-visual-and-acoustic-survey-finds-vaquitas-surviving-and-reproducing-mostly-in-and-near-the-sanctuary/",
+    "https://newsroom.ucla.edu/releases/endangered-vaquita-porpoise-is-not-doomed"
+   ]
+  }
+ },
+ "a79e61c579": {
+  "first": {
+   "question": "Milkweed once grew in about half the corn and soybean fields of Iowa, and monarch butterflies laid many of their eggs on it there. John Pleasants and Karen Oberhauser estimated that the milkweed of the US Midwest fell by more than half between 1999 and 2010. What took most of that milkweed away?",
+   "answer": "A spray the crops were bred to survive",
+   "choices": [
+    "A spray the crops were bred to survive",
+    "Fields ploughed deeper every spring",
+    "A leaf-eating beetle from overseas",
+    "Dry summers that killed its roots"
+   ],
+   "context": "By 2007 nearly all US soybeans and more than half the corn were bred to survive glyphosate, a weedkiller, so farmers could spray whole fields to clear the weeds that compete with their crops, and the milkweed among the rows died with the other weeds. Milkweed in crop fields had carried up to four times as many monarch eggs as milkweed on prairies, though scientists still debate how much of the monarch's decline this loss explains."
+  },
+  "first_hash": "c08026cb66",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c08026cb66",
+    "was": {
+     "question": "Milkweed once grew in about half the corn and soybean fields of Iowa, and monarch butterflies laid many of their eggs on it there. John Pleasants and Karen Oberhauser estimated that the milkweed of the US Midwest fell by more than half between 1999 and 2010. What took most of that milkweed away?",
+     "answer": "A spray the crops were bred to survive",
+     "choices": [
+      "A spray the crops were bred to survive",
+      "Fields ploughed deeper every spring",
+      "A leaf-eating beetle from overseas",
+      "Dry summers that killed its roots"
+     ],
+     "context": "By 2007 nearly all US soybeans and more than half the corn were bred to survive glyphosate, a weedkiller, so farmers could spray whole fields to clear the weeds that compete with their crops, and the milkweed among the rows died with the other weeds. Milkweed in crop fields had carried up to four times as many monarch eggs as milkweed on prairies, though scientists still debate how much of the monarch's decline this loss explains."
+    },
+    "why": "Nothing told what had changed on the farms, so drought, beetles and ploughs all fitted; the old sprays, the stronger one and why it could not be used are now told, and the question asks what changed that (same fact, key reworded)."
+   },
+   {
+    "round": "p3",
+    "from": "af668379de",
+    "was": {
+     "question": "Monarch butterflies lay their eggs on milkweed, because their caterpillars eat nothing else. To farmers milkweed is a weed, and in the 1990s it grew in about half of Iowa's corn and soybean fields. Many of the sprays that farmers used only set it back. A stronger one, glyphosate, harmed the corn and soybeans too, so farmers kept it off growing fields. Then, from 1996 on, more and more of them sprayed glyphosate right over their crops. By 2009 milkweed was gone from most of those fields. What had made it safe to spray glyphosate on growing crops?",
+     "answer": "Crops with a new gene could survive it",
+     "choices": [
+      "Crops with a new gene could survive it",
+      "A weaker kind of it spared the crops",
+      "Planes could now spread it from the air",
+      "Taller crops kept their leaves clear of it"
+     ],
+     "context": "Scientists had put a gene into soybeans, and soon into corn, that let the crops live through the spray while the weeds among them died. By 2007 nearly all US soybeans and more than half the corn were of this kind. The milkweed of the whole Midwest fell by an estimated 58 percent between 1999 and 2010. Milkweed in crop fields had carried up to four times as many monarch eggs as milkweed on prairies, though scientists still debate how much of the monarch's decline this loss explains."
+    },
+    "why": "they wiped it on weeds"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say where the loss was and what had changed: 'Farmers had always fought milkweed as a weed, but until the late 1990s it kept coming back. Then it all but vanished from inside the fields, while the milkweed on the roadsides beside them lived on.' That rules out drought and the beetle; also say that farmers were ploughing less, not more."
+  },
+  "check": {
+   "of": "8949c5f40838",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "'So farmers kept it off growing fields' is not true as written. From about 1980 farmers wiped glyphosate onto tall weeds, common milkweed among them, in fields of growing soybeans with rope wicks (University of Missouri guide G4920 names Roundup as the herbicide most used in them; a 1980 Nebraska dissertation found that rollers and gloves worked about as well as spraying). What they could not do was spray it over the crop. Say that. The key and the rest stand.",
+   "sources": [
+    "https://extension.missouri.edu/media/wysiwyg/Extensiondata/CountyPages/Webster/Docs/G4920_Rope_Wick_Applicators.pdf",
+    "https://core.ac.uk/download/224770456.pdf",
+    "https://digitalcommons.unl.edu/dissertations/AAI8109980",
+    "https://crops.extension.iastate.edu/post/milkweeds-monarchs-and-crop-production"
+   ],
+   "fix": [
+    [
+     "so farmers kept it off growing fields.",
+     "so farmers could not spray it over a growing field.",
+     "they wiped it on weeds"
+    ]
+   ]
+  }
+ },
+ "ec73cf13a8": {
+  "first": {
+   "question": "Shrimp boats off the southern coasts of the United States drag cone-shaped trawl nets through the water, and sea turtles swept inside were once trapped among the shrimp. Since 1987, many US shrimp trawls have carried a grid of metal bars fitted across the neck of the net. What happens when a turtle reaches the grid?",
+   "answer": "It bumps the bars and swims out a hatch",
+   "choices": [
+    "It bumps the bars and swims out a hatch",
+    "It is held at the bars until the net comes up",
+    "It is steered into a side pocket of its own",
+    "It turns and swims back out the net's mouth"
+   ],
+   "context": "The bars stop anything as big as a turtle while shrimp slip through into the bag at the end, and the turtle leaves through a flap-covered opening in the top or bottom of the net. A turtle breathes air, so one held under water in a net for long drowns; today's grids let out about 97 of every 100 turtles."
+  },
+  "first_hash": "16fc653a9e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "16fc653a9e",
+    "was": {
+     "question": "Shrimp boats off the southern coasts of the United States drag cone-shaped trawl nets through the water, and sea turtles swept inside were once trapped among the shrimp. Since 1987, many US shrimp trawls have carried a grid of metal bars fitted across the neck of the net. What happens when a turtle reaches the grid?",
+     "answer": "It bumps the bars and swims out a hatch",
+     "choices": [
+      "It bumps the bars and swims out a hatch",
+      "It is held at the bars until the net comes up",
+      "It is steered into a side pocket of its own",
+      "It turns and swims back out the net's mouth"
+     ],
+     "context": "The bars stop anything as big as a turtle while shrimp slip through into the bag at the end, and the turtle leaves through a flap-covered opening in the top or bottom of the net. A turtle breathes air, so one held under water in a net for long drowns; today's grids let out about 97 of every 100 turtles."
+    },
+    "why": "The stem never said what the grid was for or that turtles drown in a long tow; it does now, and that rules out every choice that keeps the turtle in the net (key reworded, same fact)."
+   },
+   {
+    "round": "p3",
+    "from": "ec73cf13a8",
+    "was": {
+     "question": "Shrimp boats off the southern coasts of the United States drag cone-shaped nets under water, often for two or three hours at a time. Sea turtles were swept in with the shrimp, and because a turtle must come up for air, many of them drowned. Since 1987 many US shrimp nets have carried a grid of metal bars across their narrow part. Shrimp slip through the gaps and on to the end of the net, but a turtle is too big to follow. How does the grid save a turtle?",
+     "answer": "It stops the turtle beside a way out",
+     "choices": [
+      "It stops the turtle beside a way out",
+      "It holds the turtle until the net comes up",
+      "It turns the turtle into a side pocket",
+      "It lifts the turtle up inside the net"
+     ],
+     "context": "The turtle bumps against the bars and swims out through a flap-covered hatch in the top or bottom of the net, while the shrimp go on into the bag at the end. A turtle held under water in a net for hours would drown, wherever in the net it was. When they are fitted properly, today's grids let out about 97 of every 100 turtles."
+    },
+    "why": "some come up alive"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the grid is for: turtles held under water in the net drowned, and the bars stand wide enough to let shrimp through but not a turtle. Say too that the net is towed faster than a tired turtle can swim out against, so that turning back is shut out."
+  },
+  "check": {
+   "of": "1bc0c7ecbc50",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.fisheries.noaa.gov/southeast/bycatch/turtle-excluder-devices",
+    "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/MFR/mfr742/mfr7423.pdf",
+    "https://www.nap.edu/read/1536/chapter/10",
+    "https://repository.library.noaa.gov/view/noaa/15880/noaa_15880_DS1.pdf"
+   ],
+   "note": "Deaths climb steeply once a tow lasts more than an hour (National Research Council, 1990), but not every turtle held for two or three hours drowns: many are hauled up alive or in a faint. The stem says 'many of them drowned', which is right; the context and the card say it of all.",
+   "fix": [
+    [
+     "for hours would drown, wherever in the net it was.",
+     "for hours may well drown, wherever in the net it is.",
+     "some come up alive"
+    ],
+    [
+     "card: soon drowns.",
+     "can drown there.",
+     "not every one, nor soon"
+    ]
+   ]
   }
  }
 }

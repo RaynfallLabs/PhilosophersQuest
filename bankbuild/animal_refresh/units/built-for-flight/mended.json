@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say how a feather is built: a shaft, with rows of thin side branches. Say that an ostrich plume has a shaft too and is made of the same stuff as a gull's. Then ask what is missing that lets the branches hang loose."
+  },
+  "check": {
+   "of": "7f9169604ffc",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Feather",
+    "https://en.wikipedia.org/wiki/Common_ostrich",
+    "https://en.wikipedia.org/wiki/Preening"
+   ]
   }
  },
  "b3fa259f10": {
@@ -69,9 +80,21 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Flapping on is live until I am told what it costs. Say that such long, narrow wings are hard work to flap, and that the bird soon tires without wind to carry it."
+  },
+  "check": {
+   "of": "5d7261614439",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albatross",
+    "https://www.whoi.edu/press-room/news-release/new-research-unlocks-clues-about-the-iconic-flight-of-the-wandering-albatross",
+    "https://elifesciences.org/articles/87016",
+    "https://science.uct.ac.za/media/192599"
+   ]
   }
  },
- "d2c1ffe264": {
+ "6e8176939d": {
   "first": {
    "question": "Anders Hedenström's team at Lund University, in Sweden, fixed tiny data loggers to common swifts to record what each bird was doing, day and night. A year later, after the swifts had spent some ten months away in Africa and come back to breed, the team caught them again and read the loggers. What did they show?",
    "answer": "They had taken almost no breaks from flying",
@@ -100,11 +123,50 @@
      "context": "Even the swifts that came down now and then spent more than 99 percent of those ten months in the air, catching flying insects and drinking on the wing, and some never landed at all; others rested only for part of a night, or a whole night, in midwinter. The team suspects they sleep in flight too, but no one yet knows for sure."
     },
     "why": "All four choices were ways a bird could spend ten months and the stem never said that landing was the point: it now tells how a swift eats and drinks, that no roost had been found in Africa, and what the team wanted to learn."
+   },
+   {
+    "round": "p3",
+    "from": "d2c1ffe264",
+    "was": {
+     "question": "A common swift is a small bird that eats flying insects and can even drink on the wing. Its tiny legs can cling to a wall, but it hardly ever settles on the ground. Swifts nest in Sweden in summer and then leave for Africa, and it is about ten months before they nest again. No one had ever found a place in Africa where they came down for the night. So Anders Hedenström's team fixed tiny recorders to some swifts to learn how often they stopped flying. A year later the team caught the birds again. What did the recorders show?",
+     "answer": "They had taken almost no breaks from flying",
+     "choices": [
+      "They had taken almost no breaks from flying",
+      "They had taken a break most nights to roost",
+      "They had taken a break every day or two to drink",
+      "They had taken weeks-long breaks to feed"
+     ],
+     "context": "Even the swifts that came down now and then spent more than 99 percent of those ten months in the air, and some never landed at all. The others rested only for part of a night, or a whole night, in midwinter. The team suspects that swifts sleep in flight too, but no one yet knows for sure."
+    },
+    "why": "swifts nest in North Africa; one bird rested four nights"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "All four choices are ways a bird could spend ten months and nothing told settles it; 'what did they show?' does not even say that landing is the point. Say that people had long guessed that swifts hardly ever land, as nobody found where they roosted in Africa; or tell the ten months aloft and ask how a swift feeds or drinks."
+  },
+  "check": {
+   "of": "4bf837a60fca",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://lup.lub.lu.se/record/223d24a5-e6c8-4ee1-b7ae-2d449e8d25ab",
+    "https://en.wikipedia.org/wiki/Common_swift",
+    "https://www.nationalgeographic.com/animals/article/swift-bird-10-month-migration"
+   ],
+   "fix": [
+    [
+     "No one had ever found a place in Africa where they came down for the night.",
+     "No one had ever found a place south of the Sahara where they came down for the night.",
+     "swifts nest in North Africa"
+    ],
+    [
+     "The others rested only for part of a night, or a whole night, in midwinter.",
+     "The others came down only for part of a night here and there, and one of them rested for four whole nights in February.",
+     "one bird rested four nights"
+    ]
+   ]
   }
  }
 }

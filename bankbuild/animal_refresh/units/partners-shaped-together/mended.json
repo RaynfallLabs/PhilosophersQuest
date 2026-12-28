@@ -100,22 +100,12 @@
    "needs": "Say where the pollen is: at the mouth of the spur, where it sticks only to a moth's head that is pressed right in. As told, a hungry moth that goes on to more flowers would carry more pollen and make more seeds."
   },
   "check": {
-   "of": "f55fb6e19881",
-   "round": "k1",
+   "of": "7852a13af820",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "Darwin's 1862 text says that the part holding the pollen arches over the opening of the spur, so the packets sit above the mouth and not inside it. Lutz Wasserthal has since argued that the long tongues came first, as a defence against spiders, and the orchids followed; the stem is safe because it gives the race as Darwin's argument.",
    "sources": [
-    "https://wallacefund.myspecies.info/sites/wallacefund.myspecies.info/files/Beccaloni.2017.WallacesMoth%26DarwinsOrchid.pdf",
-    "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html",
-    "https://en.wikipedia.org/wiki/Angraecum_sesquipedale"
-   ],
-   "fix": [
-    [
-     "just inside its narrow mouth,",
-     "right above its narrow mouth,",
-     "it arches over the opening"
-    ]
+    "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html"
    ]
   }
  },
@@ -171,39 +161,13 @@
    "needs": "Say that the fig is sealed tight all round and that the winged females must get out to carry pollen to another fig. As it stands, gathering pollen for them or guarding the door fits just as well."
   },
   "check": {
-   "of": "f34cfc91d7eb",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The key is right, but the stem tells of all fig wasps and all figs what holds for most. (1) A review of fig wasps (Frontiers in Ecology and Evolution, 2021) says that in MOST kinds of fig the females cannot leave without enough males to tunnel through the wall, but that in some the fig's own opening comes open again and the females walk out by it; growers say this of the common fig, the one people eat. (2) 'Not strong enough' comes from a news release about two kinds of wasp in one Asian fig. (3) 'Fig wasps' takes in the ones that bring no pollen, and some of those have winged males. The context also says that the male 'never leaves', while the stem lets him die just outside.",
-   "note": "Suleman's paper would not open; its abstract and extracts, the news release and the fact sheet's quotations were used. That the common fig's wasps leave by its own opening rests on a fruit growers' slide show and a forum, seen in search extracts only.",
+   "of": "82765b98d9d9",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2021.685542/full",
-    "https://www.sciencedaily.com/releases/2011/12/111201105355.htm",
-    "https://www.figweb.org/Interaction/How_do_fig_wasps_pollinate/index.htm",
-    "https://en.wikipedia.org/wiki/Fig_wasp",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3367739"
-   ],
-   "fix": [
-    [
-     "Fig wasps hatch and grow up shut inside a fig,",
-     "The wasps that pollinate figs hatch and grow up shut inside a fig,",
-     "other fig wasps differ"
-    ],
-    [
-     "but they are not strong enough to break out by themselves.",
-     "but in most kinds of fig they cannot get out by themselves.",
-     "some figs open again"
-    ],
-    [
-     "so his young live on though he never leaves.",
-     "so his young live on though he himself soon dies.",
-     "he may die just outside"
-    ],
-    [
-     "card: Then the males chew one or more holes out through the fig's wall:",
-     "Then, in most kinds of fig, the males chew one or more holes out through the wall:",
-     "same correction in the card"
-    ]
    ]
   }
  },
@@ -259,33 +223,17 @@
    "needs": "Say what each side gets: the wasp lays her eggs in the fig, and the tree gets seeds only if she brings pollen. Say too that the scientists wanted to know if a wasp that brings none gets away with it. As told, figs that ripen just the same fit the stem."
   },
   "check": {
-   "of": "8e11ea1ba71b",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The stem and the key are right, but the context's reason is too sweeping: 'A fig without seeds is all cost to the tree and no gain.' The same two scientists write that a fig without seeds can still help its tree if some of the young wasps carry its pollen away; a review gives this as a reason why some kinds of fig keep such fruit. And cheating does sometimes pay: a 2014 study found that in the pollen-free figs a tree keeps, the cheats raise young. Say that such a fig costs food and gives LITTLE back, and that cheating CAN cost the wasp dearly.",
-   "note": "The scientists' own papers would not open; the statement about seedless figs was read in search extracts of them, and the 2014 study in its abstract's extract.",
+   "of": "97036fbb136f",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://www.news.cornell.edu/stories/2010/01/figs-kill-wasp-larvae-when-wasps-do-not-pollinate-figs",
-    "https://phys.org/news/2010-01-trees-retaliate-fig-wasps-dont.html",
-    "https://bsapubs.onlinelibrary.wiley.com/doi/10.3732/ajb.1600082",
-    "https://pubmed.ncbi.nlm.nih.gov/25000769/",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC2871839"
-   ],
-   "fix": [
-    [
-     "A fig without seeds is all cost to the tree and no gain.",
-     "A fig without seeds costs the tree food and gives it little back, only some wasps that may carry its pollen away.",
-     "its wasps can spread pollen"
-    ],
-    [
-     "so cheating does not pay her either.",
-     "so cheating can cost her dearly too.",
-     "figs kept still raise cheats"
-    ]
    ]
   }
  },
- "e53aa7a46b": {
+ "fd95a8d72b": {
   "first": {
    "question": "A female yucca moth scrapes sticky pollen from a yucca flower with tentacles around her mouth and shapes it into a ball under her chin, up to a tenth of her own weight. She flies to another yucca flower and lays a few eggs inside its ovary. What does she do with her pollen ball there?",
    "answer": "Presses some of it onto the flower's stigma",
@@ -330,6 +278,22 @@
      "context": "The stigma is the part of a flower that catches pollen. Once it has some, the flower can grow the seeds that her caterpillars will need. So she does not pollinate by accident, as many insects do. The caterpillars eat only some of the seeds, and the plant keeps the rest. A flower loaded with too many eggs tends to be dropped, and then the caterpillars in it starve."
     },
     "why": "own pollen can work too; half stay on one plant"
+   },
+   {
+    "round": "p3",
+    "from": "e53aa7a46b",
+    "was": {
+     "question": "A yucca is an American plant with stiff, pointed leaves and pale flowers. A flower can make seeds only after pollen has reached the right part of it, and almost every kind of yucca depends on one insect to bring it, the yucca moth. A female moth gathers sticky pollen and shapes it into a ball under her chin. She flies to another flower, on the same yucca or a different one, and lays a few eggs deep inside it. Her caterpillars will eat nothing but yucca seeds, and she herself never eats at all. What does she do with her ball of pollen while she is there?",
+     "answer": "Presses some of it onto the flower's stigma",
+     "choices": [
+      "Presses some of it onto the flower's stigma",
+      "Packs some of it round her eggs as food",
+      "Eats some of it to fuel her next flight",
+      "Seals her eggs inside the flower with it"
+     ],
+     "context": "The stigma is the part of a flower that catches pollen. Once it has some, the flower can grow the seeds that her caterpillars will need. So she does not pollinate by accident, as many insects do. The caterpillars eat only some of the seeds, and the plant keeps the rest. A flower loaded with too many eggs tends to be dropped, and then the caterpillars in it starve."
+    },
+    "why": "as a caterpillar she ate"
    }
   ],
   "first_reading": {
@@ -337,28 +301,19 @@
    "needs": "Say that her caterpillars will eat yucca seeds and that a yucca flower sets no seed by itself. Without that, packing the pollen beside her eggs as food, as bees do, fits the stem better than the key does."
   },
   "check": {
-   "of": "9ec38655dcb7",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The key is right, but the mend made the journey too definite: 'She flies to a flower on another yucca.' In the best-studied yucca (Yucca filamentosa) 51% of the moths watched pollinated flowers on the SAME plant (Pellmyr and others, Oecologia, 1997), and a test with dye found the pollen moving within one plant about 55% of the time (Marr and others, 2000). The old stem said only 'another yucca flower'. That species can also set fruit with its own pollen (the 1997 study's hand-pollinated fruits did as well either way at first), so 'only after pollen from another flower' is too strong too.",
-   "note": "Both studies were read in search extracts of their abstracts; the pages themselves would not open.",
+   "of": "d65c529e54d3",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://link.springer.com/article/10.1007%2Fs004420050083",
-    "https://peeref.com/works/74897676",
     "https://uwm.edu/field-station/bug-of-the-week/yucca-moth/",
-    "https://en.wikipedia.org/wiki/Yucca",
     "https://en.wikipedia.org/wiki/Prodoxidae"
    ],
    "fix": [
     [
-     "only after pollen from another flower has reached the right part of it,",
-     "only after pollen has reached the right part of it,",
-     "own pollen can work too"
-    ],
-    [
-     "She flies to a flower on another yucca and lays",
-     "She flies to another flower, on the same yucca or a different one, and lays",
-     "half stay on one plant"
+     "and she herself never eats at all.",
+     "and she herself, now that she is grown, never eats at all.",
+     "as a caterpillar she ate"
     ]
    ]
   }
@@ -408,6 +363,22 @@
      "context": "In the last few million years several lines broke their tie with the sword-bill. Bats carry the pollen of some of them, the ones with pale flowers, and hummingbirds with short bills carry the pollen of the rest. Biologists used to think that so close a partnership could only grow closer. But a plant that depends on one bird can die out wherever that bird is lost. Renner's team thinks that the rising Andes may have cut some of the flowers off from theirs."
     },
     "why": "the team's own account"
+   },
+   {
+    "round": "p3",
+    "from": "b68cca4466",
+    "was": {
+     "question": "Thirty-seven kinds of passionflower in the high Andes hide their nectar in very long tubes. They cannot make seeds with their own pollen, and only one animal can reach the nectar and carry pollen from flower to flower: the sword-billed hummingbird, whose bill is 8 to 12 centimetres long. Susanne Renner's team built a family tree of these flowers and their relatives. It showed that the long tubes and the tie with the sword-bill came early. Yet some later kinds, which sprang from long-tubed ones, have short tubes. Some of those have pale green flowers that show up well at night. What had happened in those lines?",
+     "answer": "They had changed partners, to bats or to other birds",
+     "choices": [
+      "They had changed partners, to bats or to other birds",
+      "They had given up partners, and made seeds alone",
+      "They had kept their partner, but its bill had shrunk",
+      "They had not yet found a partner of any kind"
+     ],
+     "context": "In the last few million years several lines broke their tie with the sword-bill. Bats carry the pollen of some of them, the ones with pale flowers, and hummingbirds with short bills carry the pollen of the rest. Biologists used to think that so close a partnership could only grow closer. But a plant that depends on one bird can die out wherever that bird is lost. Renner's team thinks that the land was changing as the Andes rose, and that this set off the change of partners."
+    },
+    "why": "team ties Andes to barriers"
    }
   ],
   "first_reading": {
@@ -415,26 +386,24 @@
    "needs": "Nothing says that any of the relatives has another visitor today. Say: 'The tree showed that the long tubes arose once, long ago. Yet some kinds that sprang from the long-tubed ones have short tubes today, or wide flowers that open at night.' Then a kid can work out what happened, and 'every line kept it' and 'again and again' are ruled out."
   },
   "check": {
-   "of": "82f329a72818",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The stem and the key are right, but the context gives Renner's team a cause that its published accounts do not give: that the rising Andes 'may have cut some of the flowers off' from their bird. The university's release (English and German) says two other things: the team thinks that changes in the habitat set off the switch to new partners, and that barriers BETWEEN POPULATIONS of the plants, probably raised with the Andes, helped new species to form.",
-   "note": "The paper itself would not open, only its abstract in search extracts and the two releases.",
+   "of": "4a7adfcce7f2",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://phys.org/news/2014-10-evolutionary-cul-de-sac.html",
-    "https://idw-online.de/de/news605884",
-    "https://royalsocietypublishing.org/doi/10.1098/rspb.2014.0888"
+    "https://idw-online.de/de/news605884"
    ],
    "fix": [
     [
-     "Renner's team thinks that the rising Andes may have cut some of the flowers off from theirs.",
      "Renner's team thinks that the land was changing as the Andes rose, and that this set off the change of partners.",
-     "the team's own account"
+     "Renner's team thinks that changes in the places where the flowers grew set off the change of partners.",
+     "team ties Andes to barriers"
     ]
    ]
   }
  },
- "6bd0f72060": {
+ "76ba736eee": {
   "first": {
    "question": "A southern cassowary swallows the big fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia, and drops the seeds whole in its dung hours later. Bruce Webber and Ian Woodrow found that many of the tree's seeds lost the power to sprout, and that passing through the bird seemed to cut that loss. What did they find was spoiling the seeds?",
    "answer": "Fruit-fly maggots eating them",
@@ -479,6 +448,22 @@
      "context": "The maggots eat the seeds, and passing through the bird seemed to cut the damage. That may not be all. The two scientists treated other seeds to imitate the bird's gut, and could not get the same result. The cassowary matters to the tree in another way too. It is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
     },
     "why": "hand-cleaned seeds sprouted 25-35; 55%; compared lot by lot; maggots were only part; gut may act on shell; the report's own figures"
+   },
+   {
+    "round": "p3",
+    "from": "6bd0f72060",
+    "was": {
+     "question": "The southern cassowary, a flightless bird as tall as a man, swallows the big, fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia. Hours later it drops the seeds in its dung, still whole. Bruce Webber and Ian Woodrow planted some of the seeds in trays of the same soil. Only about 4 in 100 sprouted if they were still inside the whole fruit, but 92 in 100 did if they had been picked out of a cassowary's dung. They also found that fruit-fly maggots had got into more than half of the fruits, and that the lots of seeds with the most maggot damage sprouted least. The flesh of the ripe fruit held almost no poison. What was one way in which the trip through the bird seemed to help the seeds?",
+     "answer": "It saved them from the maggots",
+     "choices": [
+      "It saved them from the maggots",
+      "It washed off the poison in the flesh",
+      "It carried them to richer soil",
+      "It warmed them until they sprouted"
+     ],
+     "context": "The maggots eat the seeds, and passing through the bird seemed to cut the damage. But the maggots could not explain the whole difference. When the two scientists cleaned the flesh off other seeds by hand, about 30 in 100 sprouted. So losing the flesh helped too, and something more in the bird's gut must have helped as well. The cassowary matters to the tree in another way too. It is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
+    },
+    "why": "'lots of seeds' misreads; wild pigs carry seeds too"
    }
   ],
   "first_reading": {
@@ -486,50 +471,35 @@
    "needs": "Maggots, beetle grubs, mould and poison all fit, and no reader could choose. Say what was seen (small insects laying eggs in the ripe flesh, and the bird's gut stripping the flesh and all in it off the seed), then ask how the bird helps the tree, and drop the beetle grubs."
   },
   "check": {
-   "of": "9ea364476ab8",
-   "round": "k1",
+   "of": "bc5188db459d",
+   "round": "k2",
    "verdict": "fail",
-   "why": "The two scientists' own full report (Webber and Woodrow, Australian Flora Foundation) does not bear out the new stem. (1) The 4 in 100 were seeds left INSIDE THE WHOLE FRUIT, not all seeds that had 'not been through a cassowary': seeds cleaned by hand sprouted 25 to 35 in 100. The 92 in 100 were seeds picked out of the dung and planted in potting mix; seeds planted in the dung did no better than the 4. (2) The maggots were only part of it: the report says that their number 'was not sufficient to account for the low germination success' and that the gut must act 'in some additional way'. So ask for ONE way in which it helped. (3) That additional way may be the gut's acid working on the seed's hard shell, which is too near the wrong choice 'It cracked them so that water got in'. A choice that the test itself shuts out (richer soil) is safer.",
+   "why": "The stem, the key and the trial's figures now match the scientists' own report (its trial read whole). But the context ends on a sweep that does not hold: 'It is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far.' Wild pigs live in the same forests, eat big fruits and pass whole seeds in their dung, as rainforest scientists found with the pond apple (Rainforest CRC, 2002). Say 'the only big native fruit-eater' and 'hardly any other animal'. The card has the same words.",
    "sources": [
     "https://aff.org.au/wp-content/uploads/Webber_Ryparosa_final.pdf",
-    "https://aff.org.au/?p=1089",
-    "https://www.wettropics.gov.au/cassowaries"
+    "https://rainforest-crc.jcu.edu.au/infosheets/feral_fruit.pdf",
+    "https://caws.org.nz/old-site/awc/2002/awc200211731.pdf"
    ],
    "fix": [
     [
-     "Bruce Webber and Ian Woodrow found that only about 4 in 100 of the seeds sprouted if they had not been through a cassowary, and 92 in 100 if they had.",
-     "Bruce Webber and Ian Woodrow planted some of the seeds in trays of the same soil. Only about 4 in 100 sprouted if they were still inside the whole fruit, but 92 in 100 did if they had been picked out of a cassowary's dung.",
-     "hand-cleaned seeds sprouted 25-35"
+     "that the lots of seeds with the most maggot damage sprouted least.",
+     "that the batches of seeds with the most maggot damage sprouted least.",
+     "'lots of seeds' misreads"
     ],
     [
-     "They also found that fruit-fly maggots got into the fruits, and that where there were many maggots, few of the seeds could sprout.",
-     "They also found that fruit-fly maggots had got into more than half of the fruits, and that the lots of seeds with the most maggot damage sprouted least.",
-     "55%; compared lot by lot"
+     "It is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far.",
+     "It is the only big native fruit-eater in Australia's tropical rainforest, and hardly any other animal there can carry such large fruits far.",
+     "wild pigs carry seeds too"
     ],
     [
-     "How did the trip through the bird seem to help the seeds?",
-     "What was one way in which the trip through the bird seemed to help the seeds?",
-     "maggots were only part"
+     "card: the only big fruit-eater in Australia's tropical rainforest,",
+     "the only big native fruit-eater in Australia's tropical rainforest,",
+     "wild pigs eat fruit too"
     ],
     [
-     "It cracked them so that water got in",
-     "It carried them to richer soil",
-     "gut may act on shell"
-    ],
-    [
-     "That may not be all. The two scientists treated other seeds to imitate the bird's gut, and could not get the same result.",
-     "But the maggots could not explain the whole difference. When the two scientists cleaned the flesh off other seeds by hand, about 30 in 100 sprouted. So losing the flesh helped too, and something more in the bird's gut must have helped as well.",
-     "the report's own figures"
-    ],
-    [
-     "card: about 4 in 100 seeds sprouted without the bird and 92 in 100 after it.",
-     "about 4 in 100 seeds sprouted when they were left in the whole fruit, and 92 in 100 after a trip through the bird.",
-     "same correction in the card"
-    ],
-    [
-     "card: The trouble was fruit-fly maggots eating the seeds, and a trip through a cassowary apparently cut that damage.",
-     "Part of the trouble was fruit-fly maggots eating the seeds, and the bird apparently cut that damage.",
-     "maggots were only part"
+     "card: In trials by Ian Woodrow and Bruce Webber,",
+     "In Ian Woodrow and Bruce Webber's trials,",
+     "saves the word added above"
     ]
    ]
   }

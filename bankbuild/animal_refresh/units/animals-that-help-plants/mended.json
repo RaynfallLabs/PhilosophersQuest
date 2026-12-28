@@ -51,22 +51,14 @@
    "needs": "The stem fits any night moth and the bat as well. Say that the nectar lies at the bottom of a tube as long as a finger, so that the visitor hovers and uncurls a very long tongue; and that some big moths have no working mouth and never feed."
   },
   "check": {
-   "of": "b800f75f4892",
-   "round": "k1",
+   "of": "c607125fc70d",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "A moonflower stays open through the night and closes in the morning; 'By morning each flower has closed' puts it a little too early.",
    "sources": [
     "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/moonflower/",
-    "https://grokipedia.com/page/Ipomoea_alba",
-    "https://grokipedia.com/page/Sphingidae"
-   ],
-   "fix": [
-    [
-     "By morning each flower has closed for good.",
-     "In the morning each flower closes for good.",
-     "It closes after daybreak"
-    ]
+    "https://plantsinmotion.bio.indiana.edu/plantmotion/flowers/moonflower/moon.html",
+    "https://askabiologist.asu.edu/questions/moon-flower"
    ]
   }
  },
@@ -122,21 +114,13 @@
    "needs": "Say what the visitor comes for: sweet nectar deep down in the flower. As told, nothing but the bats' names tells three night-flying bats apart, and a grade 5 reader has not been told that most bats eat insects."
   },
   "check": {
-   "of": "f842f24c1d35",
-   "round": "k1",
+   "of": "ee3fbbceaa20",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "'One kind' reads as if only one kind of bat drank from flowers. The Mexican long-tongued bat visits the saguaro at night too, and many bats elsewhere drink nectar. No choice is made right by it.",
    "sources": [
-    "https://grokipedia.com/page/Saguaro",
-    "https://www.nps.gov/orpi/learn/nature/lesser-long-nosed-bats.htm"
-   ],
-   "fix": [
-    [
-     "but one kind pushes its face into the flower to drink, then flies to the next cactus with pollen on its head",
-     "but some drink nectar. One of these pushes its face into the flower, then flies to the next cactus with pollen on its head",
-     "More than one bat drinks nectar"
-    ]
+    "https://www.nps.gov/articles/lesser-long-nose-bat.htm",
+    "https://fs.usda.gov/wildflowers/pollinators/pollinator-of-the-month/mexican-long-tongued-bat.shtml"
    ]
   }
  },
@@ -192,27 +176,13 @@
    "needs": "Name the place: the tree grows wild only in Madagascar. The stem speaks of 'the rainforest where it grows wild' and never says where, and a spider monkey or a slow loris fits every word."
   },
   "check": {
-   "of": "82f717e91715",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The key is right, but the stem now states that the tree 'grows wild only in Madagascar', and that is not so: it is NATIVE only there. PROTA lists it as naturalized in the Mascarene Islands, and Plant Pono calls it 'a major environmental weed in Mauritius'. Say that it comes from Madagascar. The card has the same slip ('grows wild nowhere else').",
+   "of": "64ec53110b33",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://plantuse.plantnet.org/en/Ravenala_madagascariensis_(PROTA)",
-    "https://plantpono.org/?p=4254",
-    "https://grokipedia.com/page/Ravenala",
-    "https://nationalzoo.si.edu/animals/black-and-white-ruffed-lemur"
-   ],
-   "fix": [
-    [
-     "The traveller's tree grows wild only in Madagascar, a big island off the coast of Africa.",
-     "The traveller's tree comes from Madagascar, a big island off the coast of Africa.",
-     "It runs wild on Mauritius"
-    ],
-    [
-     "card: The tree grows wild nowhere else, and neither does this lemur.",
-     "The tree comes from this one island, and so does the lemur.",
-     "It runs wild on Mauritius"
-    ]
+    "https://en.wikipedia.org/wiki/Ravenala_madagascariensis",
+    "https://www.indefenseofplants.com/blog/tag/lemurs"
    ]
   }
  },
@@ -268,27 +238,13 @@
    "needs": "More, fewer and the same all fit, and the answer raises the real question. Tell that far more of the seeds from the dung sprouted, and ask why: the elephant's gut takes off the thick flesh and softens the hard shell, and the dung is wet and rich."
   },
   "check": {
-   "of": "3dd6eeccd1b9",
-   "round": "k1",
+   "of": "97379c83f831",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "'Scientists think' is right: the 1992 paper speaks of a 'thick seed coat' and 'possibly the need for passage through the disperser's gut to weaken the seed coat', so it is told as a likely cause and not as proved. The abstract gives 3 in 100 for seeds 'directly from the tree', but the methods say that the 457 fruits were freshly fallen and gathered from the ground (the crowns were too high), and the text counts only 3 sprouts in all. Cochrane's second study (2003) gives 2.9 against 54.9 in 100, so 'about 3 in 100' and 'about half' stand.",
    "sources": [
     "https://www.cambridge.org/core/journals/journal-of-tropical-ecology/article/balanites-wilsoniana-elephant-dependent-dispersal/9FC7686B0867CA40C217A94FE81B5BD1",
-    "https://static1.squarespace.com/static/579f7a82e3df28bd59b244eb/t/581213b9ebbd1ab354eae183/1477579709904/Balanites+wilsoniana+elephant+dependent+dispersal.pdf",
-    "https://www.cambridge.org/core/journals/journal-of-tropical-ecology/article/need-to-be-eaten-balanites-wilsoniana-with-and-without-elephant-seeddispersal/7BBAD30C775187C0417EFDA377D5A517"
-   ],
-   "fix": [
-    [
-     "Of seeds picked straight from the tree, only",
-     "Of seeds from fresh fruit that no elephant had eaten, only",
-     "The fruit was gathered fallen"
-    ],
-    [
-     "card: with seeds gathered off the tree",
-     "with seeds from fresh fruit that no elephant had eaten",
-     "The fruit was gathered fallen"
-    ]
+    "https://resolve.cambridge.org/core/journals/journal-of-tropical-ecology/article/need-to-be-eaten-balanites-wilsoniana-with-and-without-elephant-seeddispersal/7BBAD30C775187C0417EFDA377D5A517"
    ]
   }
  }

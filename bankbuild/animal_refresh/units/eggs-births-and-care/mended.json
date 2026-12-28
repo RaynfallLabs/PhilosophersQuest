@@ -1,40 +1,4 @@
 {
- "ddece7f99b": {
-  "first": {
-   "question": "A common frog's eggs, each wrapped in soft jelly, must lie in water, for they have no shell to keep them from drying out. A hen's egg sits under her on dry straw for three weeks while her chick grows inside it. How does the chick get the water its body needs?",
-   "answer": "It draws on the white of the egg",
-   "choices": [
-    "It draws on the white of the egg",
-    "It draws on the air space at one end",
-    "It soaks in damp air through the shell",
-    "It takes it from the hen as she sits"
-   ],
-   "context": "The egg white is nearly nine parts in ten water, the growing chick's main supply, while the yolk is its food. A hen's egg never soaks water in: it slowly loses some through the tiny pores of its shell, the same pores that let air in, so the air space at its blunt end grows. An egg that holds its own water inside a shell is what let reptiles and birds lay their eggs on dry land."
-  },
-  "first_hash": "1ef3b7913f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1ef3b7913f",
-    "was": {
-     "question": "A common frog's eggs, each wrapped in soft jelly, must lie in water, for they have no shell to keep them from drying out. A hen's egg sits under her on dry straw for three weeks while her chick grows inside it. How does the chick get the water its body needs?",
-     "answer": "It draws on the white of the egg",
-     "choices": [
-      "It draws on the white of the egg",
-      "It draws on the air space at one end",
-      "It soaks in damp air through the shell",
-      "It takes it from the hen as she sits"
-     ],
-     "context": "The egg white is nearly nine parts in ten water, the growing chick's main supply, while the yolk is its food. A hen's egg never soaks water in: it slowly loses some through the tiny pores of its shell, the same pores that let air in, so the air space at its blunt end grows. An egg that holds its own water inside a shell is what let reptiles and birds lay their eggs on dry land."
-    },
-    "why": "Damp air soaking in through the shell was not shut out: the stem now says that the egg grows lighter as water escapes. Key kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Damp air soaking in through the pores of the shell is not shut out. Say that the egg grows lighter day by day as a little water escapes through the shell, or that nothing but air passes in."
-  }
- },
  "05a7cd8561": {
   "first": {
    "question": "A North Island brown kiwi father sits on his mate's egg for about eleven weeks before the chick hatches. How much do its parents feed it after that?",
@@ -69,42 +33,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Tell of the egg: it is huge for the size of the bird and has far more yolk in it than most birds' eggs, and the chick hatches with a belly full of what is left. Then a reader can reason that it needs no feeding. Or tell that they never feed it, and ask what it lives on in its first days."
-  }
- },
- "06c0990a5c": {
-  "first": {
-   "question": "Most snakes lay eggs, but a garter snake carries her young inside her body until they are born alive in late summer. In southern British Columbia, Brent Charland followed garter snakes through three summers, comparing females carrying young with females carrying none. How did the pregnant females differ?",
-   "answer": "They kept their bodies warmer",
-   "choices": [
-    "They kept their bodies warmer",
-    "They hunted and ate far more",
-    "They roamed over much more ground",
-    "They kept to shady forest floors"
-   ],
-   "context": "The pregnant females kept warmer, steadier body temperatures, staying near the sunny rocks where they could bask, and moved little; garter snakes late in pregnancy eat little or nothing. A mother that carries her young can warm them in the sun, which many scientists think is why snakes and lizards that bear live young are commonest in cold places. Once born, the young garter snakes are on their own."
   },
-  "first_hash": "4f1a660510",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "4f1a660510",
-    "was": {
-     "question": "Most snakes lay eggs, but a garter snake carries her young inside her body until they are born alive in late summer. In southern British Columbia, Brent Charland followed garter snakes through three summers, comparing females carrying young with females carrying none. How did the pregnant females differ?",
-     "answer": "They kept their bodies warmer",
-     "choices": [
-      "They kept their bodies warmer",
-      "They hunted and ate far more",
-      "They roamed over much more ground",
-      "They kept to shady forest floors"
-     ],
-     "context": "The pregnant females kept warmer, steadier body temperatures, staying near the sunny rocks where they could bask, and moved little; garter snakes late in pregnancy eat little or nothing. A mother that carries her young can warm them in the sun, which many scientists think is why snakes and lizards that bear live young are commonest in cold places. Once born, the young garter snakes are on their own."
-    },
-    "why": "'How did they differ?' could mean anything, and eating for two fitted best. The stem now tells how a snake warms itself, the short summer and what Charland found (the old key), and asks what the warmth is for. Key changed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "'How did they differ?' asks anything, and eating more for the young fits best as told. Say that a snake takes its heat from the sun and warm stones, and that the summers there are short and cool while the young must be ready by the end of summer."
+  "check": {
+   "of": "76a113c96816",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kiwi/facts/",
+    "https://savethekiwi.nz/about-kiwi/kiwi-facts/kiwi-life-cycle/",
+    "https://www.birdsnz.org.nz/wp-content/uploads/2011/03/Notornis_19_3_261-266.pdf",
+    "https://grokipedia.com/page/North_Island_brown_kiwi"
+   ]
   }
  },
  "2d197131f1": {
@@ -141,6 +81,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the first embryo to hatch in each womb already has sharp teeth, or that a scientist who opened a mother found small embryos inside a bigger one's stomach region; without that, the mother taking them back into her body fits just as well."
+  },
+  "check": {
+   "of": "b8e222194918",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharias-taurus/",
+    "https://fisherybulletin.nmfs.noaa.gov/sites/default/files/pdf-content/1983/812/gilmore.pdf",
+    "https://www.nationalgeographic.com/science/article/shark-dads-lose-babies-to-unborn-cannibal-siblings"
+   ]
   }
  },
  "2d7bc620ab": {
@@ -177,6 +128,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "As told, 'tiny' and 'hairless' speak for the mother carrying it. Say: 'The mother licked her own fur but never touched the young one. It was blind, and its back legs were mere buds, but its front legs were strong and had claws.'"
+  },
+  "check": {
+   "of": "47a3de1704ee",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Red_kangaroo",
+    "https://www.sciencedaily.com/releases/2013/03/130315202701.htm"
+   ]
   }
  },
  "955e1a2101": {
@@ -213,6 +174,176 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Let the reader picture it: a huge flat fish, nearly round, that looks as if its tail had been cut off and often lies on its side at the surface. The bare record fits any big fish of the open sea unless it has been learned by heart."
+  },
+  "check": {
+   "of": "8b9a47e68302",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "Guinness says that the fish of the 1920s count was never identified and may have been the ocean sunfish's close cousin, the bump-head sunfish. The stem's description fits both, and no other choice comes near, so the key stands.",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/70711-most-eggs-produced-by-a-fish-in-a-single-spawning",
+    "https://www.fishbase.se/summary/1732",
+    "https://en.wikipedia.org/wiki/Ocean_sunfish"
+   ],
+   "fix": [
+    [
+     "card: one female was found to hold about three hundred million eggs at once",
+     "one female was thought to hold about three hundred million eggs at once",
+     "an estimate, as the stem says"
+    ]
+   ]
+  }
+ },
+ "ddece7f99b": {
+  "first": {
+   "question": "A common frog's eggs, each wrapped in soft jelly, must lie in water, for they have no shell to keep them from drying out. A hen's egg sits under her on dry straw for three weeks while her chick grows inside it. How does the chick get the water its body needs?",
+   "answer": "It draws on the white of the egg",
+   "choices": [
+    "It draws on the white of the egg",
+    "It draws on the air space at one end",
+    "It soaks in damp air through the shell",
+    "It takes it from the hen as she sits"
+   ],
+   "context": "The egg white is nearly nine parts in ten water, the growing chick's main supply, while the yolk is its food. A hen's egg never soaks water in: it slowly loses some through the tiny pores of its shell, the same pores that let air in, so the air space at its blunt end grows. An egg that holds its own water inside a shell is what let reptiles and birds lay their eggs on dry land."
+  },
+  "first_hash": "1ef3b7913f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1ef3b7913f",
+    "was": {
+     "question": "A common frog's eggs, each wrapped in soft jelly, must lie in water, for they have no shell to keep them from drying out. A hen's egg sits under her on dry straw for three weeks while her chick grows inside it. How does the chick get the water its body needs?",
+     "answer": "It draws on the white of the egg",
+     "choices": [
+      "It draws on the white of the egg",
+      "It draws on the air space at one end",
+      "It soaks in damp air through the shell",
+      "It takes it from the hen as she sits"
+     ],
+     "context": "The egg white is nearly nine parts in ten water, the growing chick's main supply, while the yolk is its food. A hen's egg never soaks water in: it slowly loses some through the tiny pores of its shell, the same pores that let air in, so the air space at its blunt end grows. An egg that holds its own water inside a shell is what let reptiles and birds lay their eggs on dry land."
+    },
+    "why": "Damp air soaking in through the shell was not shut out: the stem now says that the egg grows lighter as water escapes. Key kept."
+   },
+   {
+    "round": "p3",
+    "from": "ddece7f99b",
+    "was": {
+     "question": "A common frog's eggs are wrapped only in soft jelly, with no shell to keep them from drying out, so they must lie in water. A hen's egg sits on dry straw for three weeks while a chick grows inside it. When it is weighed every few days, the egg turns out a little lighter each time, because some of its water slips out as vapour through tiny holes in the shell. How does the chick get the water its body needs?",
+     "answer": "It draws on the white of the egg",
+     "choices": [
+      "It draws on the white of the egg",
+      "It draws on the air space at one end",
+      "It soaks in damp air through the shell",
+      "It takes it from the hen as she sits"
+     ],
+     "context": "The egg white is nearly nine parts in ten water, and it is the growing chick's main supply, while the yolk is its food. Under the hen, water leaves through the shell and does not come in, so the chick has to live on what was packed into the egg when it was laid. As water leaves, the air space at the blunt end grows, but it holds only air. An egg that carries its own water inside a shell is what let reptiles and birds lay their eggs on dry land."
+    },
+    "why": "the white feeds it too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Damp air soaking in through the pores of the shell is not shut out. Say that the egg grows lighter day by day as a little water escapes through the shell, or that nothing but air passes in."
+  },
+  "check": {
+   "of": "ea6c51eaedb7",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://agris.fao.org/search/en/records/65dfbc120f3e94b9e5dbcf76",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7587635"
+   ],
+   "fix": [
+    [
+     "while the yolk is its food",
+     "while the yolk is its main food",
+     "the white feeds it too"
+    ]
+   ]
+  }
+ },
+ "06c0990a5c": {
+  "first": {
+   "question": "Most snakes lay eggs, but a garter snake carries her young inside her body until they are born alive in late summer. In southern British Columbia, Brent Charland followed garter snakes through three summers, comparing females carrying young with females carrying none. How did the pregnant females differ?",
+   "answer": "They kept their bodies warmer",
+   "choices": [
+    "They kept their bodies warmer",
+    "They hunted and ate far more",
+    "They roamed over much more ground",
+    "They kept to shady forest floors"
+   ],
+   "context": "The pregnant females kept warmer, steadier body temperatures, staying near the sunny rocks where they could bask, and moved little; garter snakes late in pregnancy eat little or nothing. A mother that carries her young can warm them in the sun, which many scientists think is why snakes and lizards that bear live young are commonest in cold places. Once born, the young garter snakes are on their own."
+  },
+  "first_hash": "4f1a660510",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4f1a660510",
+    "was": {
+     "question": "Most snakes lay eggs, but a garter snake carries her young inside her body until they are born alive in late summer. In southern British Columbia, Brent Charland followed garter snakes through three summers, comparing females carrying young with females carrying none. How did the pregnant females differ?",
+     "answer": "They kept their bodies warmer",
+     "choices": [
+      "They kept their bodies warmer",
+      "They hunted and ate far more",
+      "They roamed over much more ground",
+      "They kept to shady forest floors"
+     ],
+     "context": "The pregnant females kept warmer, steadier body temperatures, staying near the sunny rocks where they could bask, and moved little; garter snakes late in pregnancy eat little or nothing. A mother that carries her young can warm them in the sun, which many scientists think is why snakes and lizards that bear live young are commonest in cold places. Once born, the young garter snakes are on their own."
+    },
+    "why": "'How did they differ?' could mean anything, and eating for two fitted best. The stem now tells how a snake warms itself, the short summer and what Charland found (the old key), and asks what the warmth is for. Key changed."
+   },
+   {
+    "round": "p3",
+    "from": "06c0990a5c",
+    "was": {
+     "question": "Most snakes lay eggs, but a garter snake carries her young inside her and gives birth in late summer. She makes hardly any heat of her own, so she has to warm herself in the sun. Her young must be born before the cold of autumn. Brent Charland followed garter snakes in southern British Columbia, in Canada. The females carrying young stayed mostly in rocky places and kept their bodies warmer than the other females did. Other studies show that garter snakes eat little or nothing late in pregnancy. What do biologists think the extra warmth does?",
+     "answer": "It speeds the growth of her young",
+     "choices": [
+      "It speeds the growth of her young",
+      "It keeps her young from coming too soon",
+      "It helps her digest bigger meals",
+      "It guards her young from the winter frost"
+     ],
+     "context": "Unborn snakes grow faster when their mother is warm. In a long study of wild asp vipers, which also bear live young, the young came sooner in years with a hot July. So a pregnant garter snake gives up roaming and hunting to keep warm. Many scientists think this is why snakes and lizards that bear live young are commonest in cold places: a mother can carry her young into the sun, but a nest of eggs has to stay where it is."
+    },
+    "why": "tested in garter snakes themselves; a share, not a head count"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'How did they differ?' asks anything, and eating more for the young fits best as told. Say that a snake takes its heat from the sun and warm stones, and that the summers there are short and cool while the young must be ready by the end of summer."
+  },
+  "check": {
+   "of": "f88f011c43fc",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "The fact sheet (F31) says that no study measured this in garter snakes. One does: Hubert, Bentz and Mason, Journal of Thermal Biology, 2024, on red-sided garter snakes (read in its abstract only). The viper sentence is true too, but this one is about the snake in the question.",
+   "sources": [
+    "https://dspace.library.uvic.ca/items/238b7f74-85fe-4dba-b276-a3ce9e0ef419",
+    "https://www.biorxiv.org/content/10.1101/2023.11.25.568677.full.pdf",
+    "https://doi.org/10.1016/j.jtherbio.2024.103990",
+    "https://deepblue.lib.umich.edu/items/3d6954e0-7fe6-4ba7-a70d-30f0cdb202db/full"
+   ],
+   "fix": [
+    [
+     "In a long study of wild asp vipers, which also bear live young, the young came sooner in years with a hot July.",
+     "In a laboratory test, garter snakes that were kept five degrees Celsius warmer than others gave birth sooner, and their young were heavier.",
+     "tested in garter snakes themselves"
+    ],
+    [
+     "why snakes and lizards that bear live young are commonest in cold places",
+     "why a bigger share of snakes and lizards bear live young in cold places",
+     "a share, not a head count"
+    ],
+    [
+     "card: why snakes and lizards that bear live young are commonest in cold places",
+     "why a bigger share of snakes and lizards bear live young in cold places",
+     "a share, not a head count"
+    ]
+   ]
   }
  },
  "2b6affd33c": {
@@ -244,11 +375,54 @@
      "context": "A young orangutan stays with its mother, learning from her, until it is about seven, so a mother has a baby only about every seven or eight years. Most of those young live to grow up: Maria van Noordwijk's team found that 94 in every 100 wild orangutan females lived to about 15, the age of a first birth, a higher share than reported for any other mammal in the wild."
     },
     "why": "A bare number (seven years) that nothing led to. The number is now told, set beside a frog's thousands of eggs, and the question asks what makes up for so few births. Key changed."
+   },
+   {
+    "round": "p3",
+    "from": "2b6affd33c",
+    "was": {
+     "question": "A common frog can lay thousands of eggs in a pond, but nearly all of them die or are eaten while they are still eggs or tadpoles. A Bornean orangutan mother has one baby at a time. She carries it, feeds it on her milk, and shows it for years what to eat and how to make a nest of branches to sleep in. It stays at her side for about seven years, and only at about the end of that time does she have another. So she may have only four or five babies in her life. What makes up for so few births?",
+     "answer": "Most of her young live to grow up",
+     "choices": [
+      "Most of her young live to grow up",
+      "Her babies are born big and strong",
+      "She lives longer than any other ape",
+      "Her young can live on very little food"
+     ],
+     "context": "Maria van Noordwijk's team put together birth records of wild orangutans from seven places in Borneo and Sumatra. About 94 in every 100 daughters lived to about 15, the age of a first birth, a higher share than reported for any other mammal in the wild. The young depend on their mothers for years, and that long care helps to keep them alive. When most of them live, a few births are enough."
+    },
+    "why": "the study's own explanation; 'them' would mean the hunters"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "A number that nothing leads to; fifteen fits as well as seven. Say what independent means here, and give a fact to reason from, such as that a mother nurses for six years or more and has her next baby only every seven or eight years; or ask why the mother has young so seldom."
+  },
+  "check": {
+   "of": "0b0ef02395f7",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "The context gives a cause that the study does not give. It says that the mothers' long care helps to keep the young alive, and the card says 'That care pays off' of the same 94 in 100. Van Noordwijk's paper puts the high survival down to something else: 'Their high survival is likely due to their arboreal and non-gregarious lifestyle', which keeps orangutans from most predators and from contagious diseases. Stem and key are right.",
+   "sources": [
+    "https://par.nsf.gov/servlets/purl/10110379",
+    "https://nationalzoo.si.edu/node/7689"
+   ],
+   "fix": [
+    [
+     "The young depend on their mothers for years, and that long care helps to keep them alive.",
+     "The team thinks that life high in the trees, and mostly alone, keeps orangutans safe from most hunters and from sicknesses that spread in groups.",
+     "the study's own explanation"
+    ],
+    [
+     "When most of them live, a few births are enough.",
+     "When most of the young live, a few births are enough.",
+     "'them' would mean the hunters"
+    ],
+    [
+     "card: That care pays off, for most of her young live to grow up:",
+     "Most of her young live to grow up:",
+     "the study names another cause"
+    ]
+   ]
   }
  }
 }

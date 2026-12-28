@@ -232,19 +232,20 @@
    "needs": "A number nobody can reason to: 180 and 500 million fit 'even longer' too. Give the two ends (first ones about 520 million years ago, last ones about 250 million), or say that it was more than a hundred million years longer than the dinosaurs and change the choices to suit."
   },
   "check": {
-   "of": "c99f667fbc21",
-   "round": "k1",
+   "of": "13eb1571d6c6",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://docta.ucm.es/entities/publication/fdc1facd-4abe-49e9-b450-c94ee01bf370",
+    "https://phys.org/news/2013-09-evidence-earliest-trilobites-partially-bodies.pdf",
     "https://cam.ac.uk/node/103622"
    ],
    "fix": [
     [
-     "Rolled up, a trilobite showed",
-     "Rolled up tight, a trilobite showed",
-     "early kinds closed only loosely"
+     "card: a trilobite could roll into a tight ball, its hard shell around its soft legs and belly.",
+     "many trilobites could roll into a tight ball, their hard shells around their soft legs and bellies.",
+     "early kinds could not lock"
     ]
    ]
   }
@@ -301,28 +302,13 @@
    "needs": "'Which way' does not say what is asked, and only the memory of a picture helps. Ask what shape they made, and give a clue: seen from in front, the two tusks of an old male made almost a ring; or that he swept snow off the grass with the bend of them."
   },
   "check": {
-   "of": "2db15c4afb13",
-   "round": "k1",
+   "of": "e34642db8fed",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Woolly_mammoth",
-    "https://www.sciencefocus.com/nature/the-story-of-two-mammoths-preserved-forever-in-a-fight-to-the-death",
-    "https://www.pbs.org/wgbh/nova/nature/mammoth-mystery.html",
-    "https://grokipedia.com/page/Woolly_mammoth"
-   ],
-   "note": "A second source (BBC Science Focus, on the two bull mammoths of Crawford, Nebraska) says curved tusks made stabbing impractical, so the point no longer rests on Wikipedia alone. But one of those Columbian mammoths had a tusk tip in the other's eye socket, so 'no good' is too strong.",
-   "fix": [
-    [
-     "Yet scientists think that a mammoth's tusks were no good for stabbing.",
-     "Yet scientists think that mammoths could not stab well with theirs.",
-     "one mammoth did gore another"
-    ],
-    [
-     "card: which made them no good for stabbing",
-     "which made them poor for stabbing",
-     "one mammoth did gore another"
-    ]
+    "https://www.sciencefocus.com/nature/the-story-of-two-mammoths-preserved-forever-in-a-fight-to-the-death"
    ]
   }
  },
@@ -378,19 +364,18 @@
    "needs": "'Somewhere on Earth' hides the story and nothing parts the mammoth from the woolly rhinoceros. Say that a last small band lived on, cut off on a cold Arctic island after the sea rose, and give one thing of the animal's own (its tusks, its kinship to elephants)."
   },
   "check": {
-   "of": "f1eb24466b46",
-   "round": "k1",
+   "of": "c62b34de5ed4",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Wrangel_Island",
     "https://www.eurekalert.org/news-releases/1048810",
-    "https://en.wikipedia.org/wiki/Woolly_mammoth"
+    "https://su.se/english/news/new-genetic-study-reveals-the-woolly-mammoths-journey-towards-extinction-1.746552"
    ],
    "fix": [
     [
-     "One last herd was still alive on Wrangel Island",
-     "A last few hundred were still alive on Wrangel Island",
+     "card: but a small herd lived on Wrangel Island,",
+     "but a few hundred lived on Wrangel Island,",
      "200 to 300, not one herd"
     ]
    ]
@@ -448,21 +433,13 @@
    "needs": "Give its size in some other measure, so that a horse can be ruled out: about 6 metres from nose to tail, thick-boned, able to rear up on its hind legs and pull down branches from high in a tree."
   },
   "check": {
-   "of": "bbb00d7be760",
-   "round": "k1",
+   "of": "c8ffc75d06db",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Megatherium",
-    "https://grokipedia.com/page/Megatherium",
     "https://en.wikipedia.org/wiki/Draft_horse"
-   ],
-   "fix": [
-    [
-     "Even a big horse weighs no more than about a tonne",
-     "Even a big draft horse weighs only about a tonne",
-     "the biggest pass a tonne"
-    ]
    ]
   }
  }

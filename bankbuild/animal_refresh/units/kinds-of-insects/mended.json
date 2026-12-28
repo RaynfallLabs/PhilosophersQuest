@@ -97,25 +97,21 @@
    "needs": "Say what happens without them: a fly that loses what is left of its back pair tumbles and cannot fly straight. As told, two useless stubs is the natural answer to 'what has become of its back pair?'."
   },
   "check": {
-   "of": "bc4496ff6b69",
-   "round": "k1",
+   "of": "643e9fac9337",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://case.edu/news/understanding-neurological-code-behind-how-flies-fly",
-    "https://grokipedia.com/page/Halteres"
+    "https://en.wikipedia.org/wiki/Halteres",
+    "https://newsarchive.berkeley.edu/news/berkeleyan/1998/0415/flies.html",
+    "https://case.edu/news/understanding-neurological-code-behind-how-flies-fly"
    ],
-   "note": "The knobs work together with the fly's eyes, which matter most in slow turns.",
+   "note": "The card still said \"every\".",
    "fix": [
     [
-     "They sense each tilt and turn it makes",
-     "They sense the tilts and turns it makes",
-     "'each' is too sweeping"
-    ],
-    [
-     "That is how it can zigzag around a kitchen",
-     "That helps it to zigzag around a kitchen",
-     "its eyes do much too"
+     "card: and sense every twist and turn, so",
+     "and sense its twists and turns, so",
+     "'every' is too sweeping"
     ]
    ]
   }
@@ -172,20 +168,13 @@
    "needs": "Fuzzy points to a bee, no wings to an ant, and nothing points to a wasp. Say that it is not an ant in spite of its name, and add a wasp's trait: only the females lack wings, they carry a fierce sting, and they lay their eggs on the young of other insects in their nests."
   },
   "check": {
-   "of": "f4fb7344e1ab",
-   "round": "k1",
+   "of": "baedb38b7a76",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
+    "https://mdc.mo.gov/index%2Ephp/node/219225",
     "https://grokipedia.com/page/Dasymutilla_occidentalis"
-   ],
-   "note": "The mother lays a single egg on one grub or pupa, and her young one eats that one; it does not look for others.",
-   "fix": [
-    [
-     "but hers eat the grubs that they find in the nest.",
-     "but hers eat the grubs in those nests.",
-     "each eats one, no searching"
-    ]
    ]
   }
  },
@@ -241,26 +230,14 @@
    "needs": "The only clues, heavy and flightless, point to beetles, and creeping on a branch at night to stick insects. Tell its looks: 'Its back legs are long and thick, bent up high beside its body and set with spines, and its feelers are longer than its body.'"
   },
   "check": {
-   "of": "fb994f4800c0",
-   "round": "k1",
+   "of": "e12af2d55281",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Giant_w%C4%93t%C4%81",
-    "https://en.wikipedia.org/wiki/Mole_cricket",
+    "https://en.wikipedia.org/wiki/Giant_weta",
+    "https://grokipedia.com/page/Orthoptera",
     "https://collections.tepapa.govt.nz/topic/1356"
-   ],
-   "fix": [
-    [
-     "Its big back legs show which family it belongs to.",
-     "Its big back legs show which group it belongs to.",
-     "the unit says 'group'"
-    ],
-    [
-     "Crickets, katydids and grasshoppers all have back legs built for jumping",
-     "Crickets, katydids and grasshoppers have big back legs built for jumping",
-     "mole crickets hardly jump"
-    ]
    ]
   }
  }

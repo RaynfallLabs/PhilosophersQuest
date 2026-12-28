@@ -1,40 +1,4 @@
 {
- "0fe79d607d": {
-  "first": {
-   "question": "Sharks were caught for many years in Lake Nicaragua, a great freshwater lake in Central America that drains to the Caribbean Sea down a river about 200 kilometres long, past rapids. Thomas Thorson tagged thousands of these sharks. What did his tags show about the lake's sharks?",
-   "answer": "They swam up the river from the sea and back",
-   "choices": [
-    "They swam up the river from the sea and back",
-    "They stayed in the lake their whole lives",
-    "They swam down to the sea and never came back",
-    "They never got past the rapids either way"
-   ],
-   "context": "Sharks tagged at the river's mouths were caught again in the lake, and sharks tagged where the river leaves the lake turned up on the coast: they were bull sharks travelling up and down the river, rapids and all. For years scientists had thought them a lake kind of their own, trapped when the lake was cut off from the sea. Bull sharks can live in fresh water, their kidneys pumping out the extra water, and have been found 4,000 kilometres up the Amazon."
-  },
-  "first_hash": "81e84f3309",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "81e84f3309",
-    "was": {
-     "question": "Sharks were caught for many years in Lake Nicaragua, a great freshwater lake in Central America that drains to the Caribbean Sea down a river about 200 kilometres long, past rapids. Thomas Thorson tagged thousands of these sharks. What did his tags show about the lake's sharks?",
-     "answer": "They swam up the river from the sea and back",
-     "choices": [
-      "They swam up the river from the sea and back",
-      "They stayed in the lake their whole lives",
-      "They swam down to the sea and never came back",
-      "They never got past the rapids either way"
-     ],
-     "context": "Sharks tagged at the river's mouths were caught again in the lake, and sharks tagged where the river leaves the lake turned up on the coast: they were bull sharks travelling up and down the river, rapids and all. For years scientists had thought them a lake kind of their own, trapped when the lake was cut off from the sea. Bull sharks can live in fresh water, their kidneys pumping out the extra water, and have been found 4,000 kilometres up the Amazon."
-    },
-    "why": "All four choices fitted, and nobody was told the old belief or how the test worked. Both are now told, and the question asks which catch proved the belief wrong. Key reworded, same fact."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what people believed and what he was testing: 'For years scientists took them for a kind of their own, shut in the lake by the rapids. Thorson tagged thousands, in the lake and at the river's mouth, to see where they went.' As it stands all four choices fit the stem."
-  }
- },
  "e0a4f5d9df": {
   "first": {
    "question": "A common loon flying over a town mistakes a wet parking lot, shining under the lights, for a lake, and lands on it. It is unhurt, yet it cannot fly away again. What does a loon need in order to take off?",
@@ -69,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say how a loon is built: heavy, with solid bones, small wings, and legs set so far back for diving that it can hardly walk on land. Then a leap from a bank and a spring straight up from a pond are both ruled out."
+  },
+  "check": {
+   "of": "e9c9c87efd3d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Loon",
+    "https://www.nps.gov/gaar/learn/nature/common-loon-3.htm",
+    "https://loon.org/looncam-blogs/loon-cam-2019/getting-airborne-why-loons-dont-visit-your-birdbath/"
+   ]
   }
  },
  "c9113eb070": {
@@ -105,6 +80,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The flamingo's reason, food, fits everything told, and so does red mud. Say who is pinkest: 'The brightest pink of all are the big old males, though the females swim in the same brown water and eat the same fish.' That rules out food, mud and algae and lets a kid work it out."
+  },
+  "check": {
+   "of": "890358ab87d0",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://research-portal.st-andrews.ac.uk/en/publications/sexual-dimorphism-and-body-scarring-in-the-boto-amazon-river-dolp/",
+    "https://en.wikipedia.org/wiki/Amazon_river_dolphin"
+   ]
   }
  },
  "e64d2d455b": {
@@ -141,6 +126,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The tank test is named but not its result, and I am never told that anything hunts piranhas, so the film idea of a hunting pack fits as well. Say that dolphins, caimans and big fish hunt them, and that in the tanks the fish in twos breathed fast, as frightened fish do, while those in groups of eight stayed calm."
+  },
+  "check": {
+   "of": "813ed02c6370",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://research-portal.st-andrews.ac.uk/en/publications/safety-in-numbers-shoaling-behaviour-of-the-amazonian-red-bellied/",
+    "https://www.scientificamerican.com/blog/not-bad-science/disproving-hollywood-stereotypes-the-bare-bones-of-piranha-behaviour/",
+    "https://news.st-andrews.ac.uk/archive/rehabilitating-piranhas/"
+   ]
   }
  },
  "c7d2e1364a": {
@@ -177,9 +173,90 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Trees, tall grass and floating all fit a bird by a river. Say that the Platte is very wide and only ankle- to knee-deep, that coyotes hunt along its banks at night, and that a crane's foot cannot grip a branch."
+  },
+  "check": {
+   "of": "b0ec29e03d88",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nwf.org/Magazines/National-Wildlife/2003/Great-Gathering-on-the-Great-Plains",
+    "https://pubs.usgs.gov/fs/2005/3029",
+    "https://bioone.org/journals/monographs-of-the-western-north-american-naturalist/volume-11/issue-1/042.011.0101/Sandhill-Crane-Use-of-Riverine-Roost-Sites-along-the-Central/10.3398/042.011.0101.full"
+   ]
   }
  },
- "780a4c9894": {
+ "cd3147d927": {
+  "first": {
+   "question": "Sharks were caught for many years in Lake Nicaragua, a great freshwater lake in Central America that drains to the Caribbean Sea down a river about 200 kilometres long, past rapids. Thomas Thorson tagged thousands of these sharks. What did his tags show about the lake's sharks?",
+   "answer": "They swam up the river from the sea and back",
+   "choices": [
+    "They swam up the river from the sea and back",
+    "They stayed in the lake their whole lives",
+    "They swam down to the sea and never came back",
+    "They never got past the rapids either way"
+   ],
+   "context": "Sharks tagged at the river's mouths were caught again in the lake, and sharks tagged where the river leaves the lake turned up on the coast: they were bull sharks travelling up and down the river, rapids and all. For years scientists had thought them a lake kind of their own, trapped when the lake was cut off from the sea. Bull sharks can live in fresh water, their kidneys pumping out the extra water, and have been found 4,000 kilometres up the Amazon."
+  },
+  "first_hash": "81e84f3309",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "81e84f3309",
+    "was": {
+     "question": "Sharks were caught for many years in Lake Nicaragua, a great freshwater lake in Central America that drains to the Caribbean Sea down a river about 200 kilometres long, past rapids. Thomas Thorson tagged thousands of these sharks. What did his tags show about the lake's sharks?",
+     "answer": "They swam up the river from the sea and back",
+     "choices": [
+      "They swam up the river from the sea and back",
+      "They stayed in the lake their whole lives",
+      "They swam down to the sea and never came back",
+      "They never got past the rapids either way"
+     ],
+     "context": "Sharks tagged at the river's mouths were caught again in the lake, and sharks tagged where the river leaves the lake turned up on the coast: they were bull sharks travelling up and down the river, rapids and all. For years scientists had thought them a lake kind of their own, trapped when the lake was cut off from the sea. Bull sharks can live in fresh water, their kidneys pumping out the extra water, and have been found 4,000 kilometres up the Amazon."
+    },
+    "why": "All four choices fitted, and nobody was told the old belief or how the test worked. Both are now told, and the question asks which catch proved the belief wrong. Key reworded, same fact."
+   },
+   {
+    "round": "p3",
+    "from": "0fe79d607d",
+    "was": {
+     "question": "Sharks have long been caught in Lake Nicaragua, a great freshwater lake in Central America. A river about 200 kilometres long, with rapids along it, runs from the lake down to the Caribbean Sea. For years scientists took the lake's sharks for a kind of their own, shut in there long ago and never in touch with the sea. Thomas Thorson wanted to know where the sharks really went. He fixed tags to more than a thousand sharks at the river's mouth, on the coast, and waited to hear where each one was caught next. What showed that the old idea was wrong?",
+     "answer": "Some of the tagged sharks were caught in the lake",
+     "choices": [
+      "Some of the tagged sharks were caught in the lake",
+      "Some of the tagged sharks were caught on the coast",
+      "Some of the tagged sharks were never caught again",
+      "Some of the sharks in the lake had no tags"
+     ],
+     "context": "Ten of the sharks tagged at the river's mouth were caught again in the lake. Others, tagged where the river leaves the lake, turned up on the coast. They were bull sharks from the sea, swimming up and down the river, rapids and all. A bull shark can live in fresh water because its kidneys pump out the extra water, and bull sharks have been found 4,000 kilometres up the Amazon."
+    },
+    "why": "now scarce, and fishing banned"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what people believed and what he was testing: 'For years scientists took them for a kind of their own, shut in the lake by the rapids. Thorson tagged thousands, in the lake and at the river's mouth, to see where they went.' As it stands all four choices fit the stem."
+  },
+  "check": {
+   "of": "f918c705422a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://digitalcommons.unl.edu/ichthynicar/41",
+    "https://digitalcommons.unl.edu/ichthynicar/38",
+    "https://en.wikipedia.org/wiki/Fauna_of_Nicaragua"
+   ],
+   "fix": [
+    [
+     "Sharks have long been caught in Lake Nicaragua",
+     "Sharks were caught for many years in Lake Nicaragua",
+     "now scarce, and fishing banned"
+    ]
+   ]
+  }
+ },
+ "b47f834818": {
   "first": {
    "question": "Giant otters live in the rivers and lakes of South America. Their pups are born in a den dug into a riverbank or lakeshore. Who raises the pups?",
    "answer": "Their parents and older siblings",
@@ -208,11 +285,55 @@
      "context": "Giant otters, the longest otters on Earth at up to 1.8 metres, live in families: a breeding pair and their young from earlier years, usually three to eight otters in all; the father helps, and older brothers and sisters guard the den and catch fish for the pups. A North American river otter mother, by contrast, raises her pups without help from any adult male."
     },
     "why": "Nothing told how giant otters live, and a mother alone is the usual way. The stem now tells of the group, its one pair, its helpers and when the young leave, and asks who the helpers are. Key reworded, same fact."
+   },
+   {
+    "round": "p3",
+    "from": "780a4c9894",
+    "was": {
+     "question": "Giant otters live in the rivers and lakes of South America, mostly in groups of three to eight. Usually only one pair in a group has pups, which are born in a den dug into the bank. Yet the others in the group guard the den and bring fish to the pups. A giant otter does not leave to start a group of its own until its second or third year. Who are most of these helpers?",
+     "answer": "The pups' older brothers and sisters",
+     "choices": [
+      "The pups' older brothers and sisters",
+      "The pups' uncles and aunts",
+      "The pups' grandfathers and grandmothers",
+      "Strangers from other groups nearby"
+     ],
+     "context": "The young of earlier years stay on with their parents and help to raise the pups that come after them. The father helps too. A mother has left her own parents, brothers and sisters behind by the time she has pups. Giant otters are the longest otters on Earth, at up to 1.8 metres. A North American river otter mother, by contrast, raises her pups without help from any grown male."
+    },
+    "why": "some leave sooner or later; daughters do inherit a group"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing tells how giant otters live, and a mother alone is the usual way of otters. Say that they live, hunt and sleep the whole year in groups of up to eight or so, and that the young stay on for two years or more."
+  },
+  "check": {
+   "of": "2ab60008ec93",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "The context's reason for ruling out aunts and uncles is false: 'A mother has left her own parents, brothers and sisters behind by the time she has pups.' In a long study in Manu, Peru, when a breeding female died a sister or a daughter in her own group took her place (11 cases), and in the Pantanal a gene study twice saw a related female of the group take over, and found some groups of otters that were not kin. The stem's 'does not leave ... until its second or third year' is also too strict: females there began to leave at one, and some males stayed until past four. The key holds with 'most'.",
+   "sources": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0106202",
+    "https://link.springer.com/doi/10.1007/s00265-015-2025-7",
+    "https://en.wikipedia.org/wiki/Giant_otter"
+   ],
+   "fix": [
+    [
+     "A giant otter does not leave to start a group of its own until its second or third year.",
+     "A young giant otter usually stays for two or three years before it leaves to start a group of its own.",
+     "some leave sooner or later"
+    ],
+    [
+     "A mother has left her own parents, brothers and sisters behind by the time she has pups.",
+     "Now and then a daughter takes over from a mother who has died, and then some of the helpers are aunts and uncles. But most groups are one pair and the young of several years.",
+     "daughters do inherit a group"
+    ],
+    [
+     "card: by both parents together with their older brothers and sisters, who guard",
+     "by both parents, mostly with the help of older brothers and sisters, who guard",
+     "not every helper is one"
+    ]
+   ]
   }
  }
 }

@@ -143,21 +143,14 @@
    "needs": "The answer only raises the real question. Say what a dolphin is: 'A dolphin is no fish but a mammal, and its ancestors, some 50 million years ago, walked on land; their back legs dwindled away as they took to the sea.' That also rules out the flukes being the back legs. And say that it floats without swimming, so that 'its heavy body would sink' goes."
   },
   "check": {
-   "of": "9ce90554c28e",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "'Fish, from a small trout to a huge shark, swim by sweeping the tail from side to side' tells of all fish what holds for most: rays swim by waves of their wide fins, up and down, and knifefish, triggerfish and others by their other fins. Right words: 'Most fish, from a small trout to a huge shark, swim ...' ('Most fishes generate thrust using lateral movements of their body and caudal fin', Wikipedia). The rest is sound.",
+   "of": "cd75f4be9545",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Fish_locomotion",
-    "https://en.wikipedia.org/wiki/Evolution_of_cetaceans",
-    "https://askdruniverse.wsu.edu/2024/01/11/why-do-marine-mammals-have-horizontal-tails/"
-   ],
-   "fix": [
-    [
-     "Fish, from a small trout",
-     "Most fish, from a small trout",
-     "rays and others do not"
-    ]
+    "https://askdruniverse.wsu.edu/2024/01/11/why-do-marine-mammals-have-horizontal-tails/",
+    "https://www.sciencefocus.com/nature/why-do-fish-have-vertical-tail-fins-and-whales-have-horizontal-ones/",
+    "https://grokipedia.com/page/Aquatic_locomotion"
    ]
   }
  },
@@ -213,21 +206,14 @@
    "needs": "Say something that settles the old belief that a snake walks on its ribs: that its ribs stay still inside it, or that a snake's skin is loose on its belly with wide scales that grip. The stem rules out only the curves."
   },
   "check": {
-   "of": "c9b3f6f02e65",
-   "round": "k1",
+   "of": "f56c20fd1f4b",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
+    "https://www.sciencedaily.com/releases/2018/01/180112132922.htm",
     "https://en.wikipedia.org/wiki/Rectilinear_locomotion",
-    "https://www.sciencedaily.com/releases/2018/01/180112132922.htm"
-   ],
-   "note": "The ribs ride forward with the body; what they do not do is walk. The card already says it so.",
-   "fix": [
-    [
-     "but the ribs do not move.",
-     "but the ribs take no steps.",
-     "ribs ride along with body"
-    ]
+    "https://en.wikipedia.org/wiki/Pelvic_spur"
    ]
   }
  }

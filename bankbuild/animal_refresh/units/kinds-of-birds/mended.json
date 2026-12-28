@@ -33,42 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem's clues (tall, long legs, stands still in a swamp) all point to the stork. Say so and turn it: 'It was long called the whale-headed stork, for its long legs, but its DNA put it beside a group of short-legged, web-footed fishers.' Or take storks out of the choices."
-  }
- },
- "a3acc4b719": {
-  "first": {
-   "question": "A mallard tips forward in a shallow pond to feed, its tail in the air. Ducks, geese and swans belong to one order of birds, with webbed feet and broad, flat bills edged with comb-like ridges. Which birds are their closest living relatives?",
-   "answer": "Chickens and turkeys",
-   "choices": [
-    "Chickens and turkeys",
-    "Pigeons and doves",
-    "Loons and grebes",
-    "Herons and pelicans"
-   ],
-   "context": "Their skeletons and their DNA agree that the waterfowl, as ducks, geese and swans are called, are closest kin to the landfowl: chickens, turkeys, pheasants, grouse and quail. Pigeons and doves, loons and grebes, and herons and pelicans all sit on other branches of the bird family tree."
   },
-  "first_hash": "ceb2cd9acb",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ceb2cd9acb",
-    "was": {
-     "question": "A mallard tips forward in a shallow pond to feed, its tail in the air. Ducks, geese and swans belong to one order of birds, with webbed feet and broad, flat bills edged with comb-like ridges. Which birds are their closest living relatives?",
-     "answer": "Chickens and turkeys",
-     "choices": [
-      "Chickens and turkeys",
-      "Pigeons and doves",
-      "Loons and grebes",
-      "Herons and pelicans"
-     ],
-     "context": "Their skeletons and their DNA agree that the waterfowl, as ducks, geese and swans are called, are closest kin to the landfowl: chickens, turkeys, pheasants, grouse and quail. Pigeons and doves, loons and grebes, and herons and pelicans all sit on other branches of the bird family tree."
-    },
-    "why": "The only clues, webbed feet and life on the water, led to the loons. The stem now says that such looks mislead and that the true kin live on land, with one thing about their young that settles which; the two water birds give way to land birds. Key kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem's only clues, webbed feet and life on the water, point to loons and pelicans. Say that birds which live on water have often come to look alike without being near kin, and give the clue that tells, such as the DNA or the bones of the skull and jaw; then ask which birds those pointed to."
+  "check": {
+   "of": "c0b7916ad829",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shoebill",
+    "https://en.wikipedia.org/wiki/Pelican",
+    "https://grokipedia.com/page/Shoebill"
+   ]
   }
  },
  "0e4ef6424c": {
@@ -105,6 +80,102 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that a puffin is a seabird that can feed and rest on the open ocean, that grown puffins come ashore only to breed, and that a young one will not breed for several years. As it stands, 'next spring', when the colony fills again, is just as good."
+  },
+  "check": {
+   "of": "c2c681fd98ae",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Atlantic_puffin",
+    "https://grokipedia.com/page/Atlantic_puffin"
+   ]
+  }
+ },
+ "6268de0a4b": {
+  "first": {
+   "question": "A mallard tips forward in a shallow pond to feed, its tail in the air. Ducks, geese and swans belong to one order of birds, with webbed feet and broad, flat bills edged with comb-like ridges. Which birds are their closest living relatives?",
+   "answer": "Chickens and turkeys",
+   "choices": [
+    "Chickens and turkeys",
+    "Pigeons and doves",
+    "Loons and grebes",
+    "Herons and pelicans"
+   ],
+   "context": "Their skeletons and their DNA agree that the waterfowl, as ducks, geese and swans are called, are closest kin to the landfowl: chickens, turkeys, pheasants, grouse and quail. Pigeons and doves, loons and grebes, and herons and pelicans all sit on other branches of the bird family tree."
+  },
+  "first_hash": "ceb2cd9acb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ceb2cd9acb",
+    "was": {
+     "question": "A mallard tips forward in a shallow pond to feed, its tail in the air. Ducks, geese and swans belong to one order of birds, with webbed feet and broad, flat bills edged with comb-like ridges. Which birds are their closest living relatives?",
+     "answer": "Chickens and turkeys",
+     "choices": [
+      "Chickens and turkeys",
+      "Pigeons and doves",
+      "Loons and grebes",
+      "Herons and pelicans"
+     ],
+     "context": "Their skeletons and their DNA agree that the waterfowl, as ducks, geese and swans are called, are closest kin to the landfowl: chickens, turkeys, pheasants, grouse and quail. Pigeons and doves, loons and grebes, and herons and pelicans all sit on other branches of the bird family tree."
+    },
+    "why": "The only clues, webbed feet and life on the water, led to the loons. The stem now says that such looks mislead and that the true kin live on land, with one thing about their young that settles which; the two water birds give way to land birds. Key kept."
+   },
+   {
+    "round": "p3",
+    "from": "a3acc4b719",
+    "was": {
+     "question": "A mallard duck tips forward in a pond to feed, with its tail in the air. Loons and grebes swim on ponds and lakes as well, and they look a good deal like ducks. But birds that live alike can come to look alike without being close kin. Bones and DNA both show that the closest living relatives of ducks, geese and swans are birds of the land. Their young are like ducklings in one way. They hatch covered in down, and they can soon walk about and feed themselves. Which birds are they?",
+     "answer": "Chickens and turkeys",
+     "choices": [
+      "Chickens and turkeys",
+      "Pigeons and doves",
+      "Crows and ravens",
+      "Hawks and eagles"
+     ],
+     "context": "Ducks, geese and swans are the waterfowl, and their closest kin are the landfowl: chickens, turkeys, pheasants, grouse and quail. Young pigeons, crows and hawks cannot leave the nest when they hatch, and their parents have to feed them. It is the bones and the DNA that show who is kin to whom. Lively young are only a clue, for some other birds have them too."
+    },
+    "why": "screamers and magpie goose are nearer; the group has other members"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem's only clues, webbed feet and life on the water, point to loons and pelicans. Say that birds which live on water have often come to look alike without being near kin, and give the clue that tells, such as the DNA or the bones of the skull and jaw; then ask which birds those pointed to."
+  },
+  "check": {
+   "of": "e7bdaef265aa",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "As written it is not true that \"the closest living relatives of ducks, geese and swans are birds of the land\". The magpie goose and the screamers are nearer: they stand in the same order. The landfowl are the closest kin of the whole order, the waterfowl. The old stem spoke of the order, and the mend dropped it. For the same reason \"Ducks, geese and swans are the waterfowl\" leaves members out. Name the group, and let the kinship be the group's.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anseriformes",
+    "https://en.wikipedia.org/wiki/Screamer",
+    "https://en.wikipedia.org/wiki/Galloanserae",
+    "https://poultry.extension.org/articles/poultry-anatomy/avian-reproductive-female/precocial-and-altricial-birds/"
+   ],
+   "fix": [
+    [
+     "Bones and DNA both show that the closest living relatives of ducks, geese and swans are birds of the land.",
+     "Ducks, geese and swans belong to a big group called the waterfowl. Bones and DNA both show that the closest living relatives of that group are birds of the land.",
+     "screamers and magpie goose are nearer"
+    ],
+    [
+     "Ducks, geese and swans are the waterfowl, and their closest kin are the landfowl: chickens, turkeys, pheasants, grouse and quail.",
+     "Ducks, geese and swans are waterfowl, and so are a few less famous birds, such as the screamers of South America. The closest kin of the whole group are the landfowl: chickens, turkeys, pheasants, grouse and quail.",
+     "the group has other members"
+    ],
+    [
+     "card: form the waterfowl order",
+     "are the main family of the waterfowl order",
+     "the order has other members"
+    ],
+    [
+     "card: Their skeletons and their DNA agree that their closest living kin are not",
+     "Skeletons and DNA agree that the order's closest living kin are not",
+     "true of the whole order"
+    ]
+   ]
   }
  }
 }

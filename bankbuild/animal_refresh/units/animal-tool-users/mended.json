@@ -283,93 +283,12 @@
    "needs": "Say something of the prey that fits only one: 'The animal in the hollow is itself a primate, small and big-eyed. It sleeps there by day and leaps off in a flash if it wakes.' Squirrels, chicks and bats all hide in tree hollows, so the stem gives no way to choose."
   },
   "check": {
-   "of": "0a8eb2af5ecd",
-   "round": "k1",
+   "of": "d34f6cccf82f",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The abstract claims the first account of HABITUAL tool use in hunting animals with backbones, not the first case of any.",
    "sources": [
-    "https://www.nationalgeographic.com/science/article/chimps-use-spears-to-hunt-mammals-study-says",
-    "https://carta.anthropogeny.org/node/308883",
-    "https://en.wikipedia.org/wiki/Senegal_bushbaby"
-   ],
-   "fix": [
-    [
-     "primates other than people using tools to hunt animals with backbones",
-     "primates other than people making a habit of using tools to hunt animals with backbones",
-     "First HABITUAL use, says abstract"
-    ]
-   ]
-  }
- },
- "7e646f3725": {
-  "first": {
-   "question": "A sea otter often cracks shellfish on a stone resting on its chest, but at Bennett Slough in California otters also pound mussels on rocks that jut from the water. Michael Haslam's team, joining biologists who had watched them there for ten years, sampled the heaps of empty shells in the mud beside the rocks. What pattern did the shells show?",
-   "answer": "Still joined, with the right half cracked",
-   "choices": [
-    "Still joined, with the right half cracked",
-    "Torn apart, with both halves smashed",
-    "Split cleanly apart along the hinge",
-    "Chipped away all round its outer edge"
-   ],
-   "context": "The otters held each mussel in both front paws, usually with the right paw on top, and struck it on a point or ridge of the rock, leaving a slanting crack through the shell's right half; the find hints that otters may favour one paw, as people favour one hand. Such shells, and the worn, paler edges of the rocks, let archaeologists tell an otter's work from a person's."
-  },
-  "first_hash": "314b1f6681",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "314b1f6681",
-    "was": {
-     "question": "A sea otter often cracks shellfish on a stone resting on its chest, but at Bennett Slough in California otters also pound mussels on rocks that jut from the water. Michael Haslam's team, joining biologists who had watched them there for ten years, sampled the heaps of empty shells in the mud beside the rocks. What pattern did the shells show?",
-     "answer": "Still joined, with the right half cracked",
-     "choices": [
-      "Still joined, with the right half cracked",
-      "Torn apart, with both halves smashed",
-      "Split cleanly apart along the hinge",
-      "Chipped away all round its outer edge"
-     ],
-     "context": "The otters held each mussel in both front paws, usually with the right paw on top, and struck it on a point or ridge of the rock, leaving a slanting crack through the shell's right half; the find hints that otters may favour one paw, as people favour one hand. Such shells, and the worn, paler edges of the rocks, let archaeologists tell an otter's work from a person's."
-    },
-    "why": "Nothing led to 'the right half', and smashed halves fit better: the odd damage is now told and the question asks what it hints at; the alike halves, the even grip and the size of the heaps close the rivals. Key changed."
-   },
-   {
-    "round": "p2",
-    "from": "323ed39553",
-    "was": {
-     "question": "Sea otters at Bennett Slough, in California, pound mussels on rocks that jut from the water, and the empty shells pile up in the mud below. An otter grips a mussel evenly between its two front paws and swings it down on a point of the rock. The two halves of a mussel shell are almost exactly alike. Yet when Michael Haslam's team sampled the heaps, which may hold more than 100,000 shells, they saw the same damage over and over: the halves still joined, and only the right one broken. What did the team think this might show?",
-     "answer": "Otters favor one paw over the other",
-     "choices": [
-      "Otters favor one paw over the other",
-      "One half of a mussel is the weaker one",
-      "A single otter had broken every shell",
-      "Gulls had pecked at the shells later"
-     ],
-     "context": "Video showed how it came about: as an otter swung a mussel down, its right paw sat slightly on top and its wrists turned, so the right half met the rock. The team watched only a few otters, so this is no more than a hint that otters favor one paw, as people favor one hand. The pattern has another use. It lets archaeologists tell shells that otters broke from shells that people broke long ago."
-    },
-    "why": "A proposed use, not proven; how one half breaks was missing"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing leads to this; smashed halves are what pounding on a rock would make me expect. Say what was seen and what they were after: 'An otter grips the mussel in both paws, always the same way round, and most seem to favour one paw. The team wanted to know whether shells an otter broke can be told from those people broke.'"
-  },
-  "check": {
-   "of": "be61c0d7b98a",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "The grip is as the stem has it: the press release says 'evenly in both paws', and the American Institute of Physics says 'symmetrically with one paw on each side of the shell', with the wrists turned on the way down. The team itself suggests 'pawedness', from few animals. The use for archaeologists is put forward as a help, not shown at an old site.",
-   "sources": [
-    "https://www.eurekalert.org/news-releases/697603",
-    "https://www.aip.org/inside-science/researchers-discover-that-sea-otters-leave-behind-archaeological-records",
-    "https://www.nature.com/articles/s41598-019-39902-y"
-   ],
-   "fix": [
-    [
-     "It lets archaeologists tell shells",
-     "It can help archaeologists tell shells",
-     "A proposed use, not proven"
-    ]
+    "https://news.mongabay.com/2007/02/chimps-hunt-bush-babies-with-spears/"
    ]
   }
  },
@@ -425,29 +344,12 @@
    "needs": "Any of the four could be true, and the clue ('as they tap nuts') is in the choice and not in the stem. Say that capuchins knock on a nut with a fingertip before they pick it, and that a full nut and a hollow one answer differently; or ask what the tapping could tell them."
   },
   "check": {
-   "of": "f424661c0b7c",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The key is right, but 'The monkeys picked up both and often tapped them' is false for the same-size stones. In that test tapping came in only 11.8% of the trials, and five of the eight monkeys did it; they took the heavier stone in about 86% of trials, so not always. Say that they moved or lifted the stones, that some of them tapped, and that they usually took the heavier. The context and the card have the same slip.",
+   "of": "600f60d517e7",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://psychology.uga.edu/sites/default/files/CVs/Visalberghi%20et%20al._2009_Current%20Biology.pdf"
-   ],
-   "fix": [
-    [
-     "The monkeys picked up both and often tapped them, as they tap a nut to learn whether it is full or empty inside, before making off with the heavier one as a hammer.",
-     "The monkeys moved or lifted the stones, and some of them tapped the stones too, as they tap a nut to learn whether it is full or empty inside. Then they usually made off with the heavier one as a hammer.",
-     "Tapped in 12% of trials"
-    ],
-    [
-     "so they found out by lifting and tapping",
-     "so they found out by lifting them and sometimes tapping them",
-     "Tapped in 12% of trials"
-    ],
-    [
-     "card: the monkeys hefted each one and often tapped it, the trick capuchins use to tell a full nut from an empty one, before taking the heavier.",
-     "the monkeys hefted the stones and sometimes tapped them, the trick capuchins use to tell a full nut from an empty one, and usually took the heavier.",
-     "Tapped in 12% of trials"
-    ]
+    "https://www.psychology.uga.edu/sites/default/files/CVs/Visalberghi%20et%20al._2009_Current%20Biology.pdf"
    ]
   }
  },
@@ -503,29 +405,98 @@
    "needs": "Louder, shriller, softer and lower are all live, and nothing points to one. Say that among apes the bigger the animal, the deeper its voice, and that the team thought the leaves helped a frightened ape to fool the hunter; then ask how."
   },
   "check": {
-   "of": "f63409877b6a",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The stem and the key are true to the 2009 paper, but the context tells what was found at Tuanan as true of every orangutan. A later study by some of the same people (Lameira and others, 2013) at Cabang Panti, also on Borneo, found that leaves lowered the call by less than 250 hertz, which was not significant, and that they 'neither conveyed larger body size nor was related to perceived threat'. 'Even a small one can sound as deep as a large male' is in neither paper. Say where the finding comes from, and tell of the second forest. The card's 'an idea not yet tested' needs the same.",
+   "of": "d05290f52fb4",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://storage.prod.researchhub.com/uploads/papers/2023/12/21/pmc2817314pdfrender.pdf",
-    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0069749"
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3702587/",
+    "https://www.nationalgeographic.com/science/article/orang-utans-use-leaves-to-lie-about-their-size"
+   ]
+  }
+ },
+ "7e646f3725": {
+  "first": {
+   "question": "A sea otter often cracks shellfish on a stone resting on its chest, but at Bennett Slough in California otters also pound mussels on rocks that jut from the water. Michael Haslam's team, joining biologists who had watched them there for ten years, sampled the heaps of empty shells in the mud beside the rocks. What pattern did the shells show?",
+   "answer": "Still joined, with the right half cracked",
+   "choices": [
+    "Still joined, with the right half cracked",
+    "Torn apart, with both halves smashed",
+    "Split cleanly apart along the hinge",
+    "Chipped away all round its outer edge"
    ],
+   "context": "The otters held each mussel in both front paws, usually with the right paw on top, and struck it on a point or ridge of the rock, leaving a slanting crack through the shell's right half; the find hints that otters may favour one paw, as people favour one hand. Such shells, and the worn, paler edges of the rocks, let archaeologists tell an otter's work from a person's."
+  },
+  "first_hash": "314b1f6681",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "314b1f6681",
+    "was": {
+     "question": "A sea otter often cracks shellfish on a stone resting on its chest, but at Bennett Slough in California otters also pound mussels on rocks that jut from the water. Michael Haslam's team, joining biologists who had watched them there for ten years, sampled the heaps of empty shells in the mud beside the rocks. What pattern did the shells show?",
+     "answer": "Still joined, with the right half cracked",
+     "choices": [
+      "Still joined, with the right half cracked",
+      "Torn apart, with both halves smashed",
+      "Split cleanly apart along the hinge",
+      "Chipped away all round its outer edge"
+     ],
+     "context": "The otters held each mussel in both front paws, usually with the right paw on top, and struck it on a point or ridge of the rock, leaving a slanting crack through the shell's right half; the find hints that otters may favour one paw, as people favour one hand. Such shells, and the worn, paler edges of the rocks, let archaeologists tell an otter's work from a person's."
+    },
+    "why": "Nothing led to 'the right half', and smashed halves fit better: the odd damage is now told and the question asks what it hints at; the alike halves, the even grip and the size of the heaps close the rivals. Key changed."
+   },
+   {
+    "round": "p2",
+    "from": "323ed39553",
+    "was": {
+     "question": "Sea otters at Bennett Slough, in California, pound mussels on rocks that jut from the water, and the empty shells pile up in the mud below. An otter grips a mussel evenly between its two front paws and swings it down on a point of the rock. The two halves of a mussel shell are almost exactly alike. Yet when Michael Haslam's team sampled the heaps, which may hold more than 100,000 shells, they saw the same damage over and over: the halves still joined, and only the right one broken. What did the team think this might show?",
+     "answer": "Otters favor one paw over the other",
+     "choices": [
+      "Otters favor one paw over the other",
+      "One half of a mussel is the weaker one",
+      "A single otter had broken every shell",
+      "Gulls had pecked at the shells later"
+     ],
+     "context": "Video showed how it came about: as an otter swung a mussel down, its right paw sat slightly on top and its wrists turned, so the right half met the rock. The team watched only a few otters, so this is no more than a hint that otters favor one paw, as people favor one hand. The pattern has another use. It lets archaeologists tell shells that otters broke from shells that people broke long ago."
+    },
+    "why": "A proposed use, not proven; how one half breaks was missing"
+   },
+   {
+    "round": "p3",
+    "from": "7e646f3725",
+    "was": {
+     "question": "Sea otters at Bennett Slough, in California, pound mussels on rocks that jut from the water, and the empty shells pile up in the mud below. An otter grips a mussel evenly between its two front paws, but as it swings the mussel down on a point of the rock its wrists turn, so that one half strikes first. The two halves of a mussel shell are almost exactly alike. Yet when Michael Haslam's team sampled the heaps, which may hold more than 100,000 shells, they saw the same damage over and over: the halves still joined, and only the right one broken. What did the team think this might show?",
+     "answer": "Otters favor one paw over the other",
+     "choices": [
+      "Otters favor one paw over the other",
+      "One half of a mussel is the weaker one",
+      "A single otter had broken every shell",
+      "Gulls had pecked at the shells later"
+     ],
+     "context": "Video showed how it came about: as an otter swung a mussel down, its right paw sat slightly on top and its wrists turned, so the right half met the rock. The team watched only a few otters, so this is no more than a hint that otters favor one paw, as people favor one hand. The pattern has another use. It can help archaeologists tell shells that otters broke from shells that people broke long ago."
+    },
+    "why": "the paper filmed two females"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing leads to this; smashed halves are what pounding on a rock would make me expect. Say what was seen and what they were after: 'An otter grips the mussel in both paws, always the same way round, and most seem to favour one paw. The team wanted to know whether shells an otter broke can be told from those people broke.'"
+  },
+  "check": {
+   "of": "f4494c0fe957",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6418163/fullTextXML",
+    "https://www.eurekalert.org/news-releases/697603"
+   ],
+   "note": "The turning wrists and the right half striking first are both in the paper. Its film showed two adult females.",
    "fix": [
     [
-     "The bigger the orangutan, the lower its kiss-squeak, and with leaves even a small one can sound as deep as a large male.",
-     "At Tuanan the bigger orangutans gave the lower kiss-squeaks, and leaves brought a call down further still.",
-     "One forest's finding, not all"
-    ],
-    [
-     "The team offered this as an idea still to be tested on the animals that hear the call.",
-     "The team offered this as an idea still to be tested on the animals that hear the call. In another forest on Borneo, a later study found that leaves hardly changed the pitch, so they may not do the same job everywhere.",
-     "A 2013 study found otherwise"
-    ],
-    [
-     "card: Bigger orangutans give lower kiss-squeaks, so the leaves may make a caller sound bigger, an idea not yet tested.",
-     "Bigger orangutans there gave lower kiss-squeaks, so the leaves may make a caller sound bigger, though in another forest a later study found that leaves hardly changed the pitch.",
-     "A 2013 study found otherwise"
+     "The team watched only a few otters, so this",
+     "The team had film of only two otters doing it, so this",
+     "the paper filmed two females"
     ]
    ]
   }

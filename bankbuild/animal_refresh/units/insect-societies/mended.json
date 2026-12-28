@@ -144,21 +144,13 @@
    "needs": "Say what a drone does: he gathers no food and does no work in the hive, eats its honey, and is of use only to mate with young queens in spring and summer; and that the winter's honey must last until the flowers return."
   },
   "check": {
-   "of": "76c6d2705299",
-   "round": "k1",
+   "of": "b0c0ed457f6b",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://grokipedia.com/page/Drone_(bee)",
-    "https://canr.udel.edu/maarec/honey-bee-biology/the-colony-and-its-organization/"
-   ],
-   "note": "Grokipedia says roughly four times as much honey; the University of Delaware (read in a search extract) says three times as much food.",
-   "fix": [
-    [
-     "A drone eats about four times as much honey as a worker, so without him the winter store lasts longer.",
-     "A drone eats several times as much food as a worker, so without him the winter store lasts longer.",
-     "sources differ: three or four"
-    ]
+    "https://canr.udel.edu/maarec/honey-bee-biology/"
    ]
   }
  },
@@ -214,20 +206,14 @@
    "needs": "Say that army ants are always on the move: they strip a stretch of forest bare, march on, and seldom stay long enough to build. As told, a mound of soil or a nest of sewn leaves fits, for other ants do both."
   },
   "check": {
-   "of": "f79e382b7ea3",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "'It has no time to build a nest' is an invented cause. In the other half of its cycle the colony stays in one place for about 20 days, and it builds nothing then either: its bivouac is still made only of its own workers and 'lacks any external architecture' (Grokipedia, Eciton burchellii). Right words: 'It never builds a lasting nest', which the old context and the card say.",
+   "of": "cc0c4d318804",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://grokipedia.com/page/Eciton_burchellii",
-    "https://en.wikipedia.org/wiki/Eciton_burchellii"
-   ],
-   "fix": [
-    [
-     "It has no time to build a nest.",
-     "It never builds a lasting nest.",
-     "lack of time not the cause"
-    ]
+    "https://animaldiversity.org/accounts/Eciton_burchellii/",
+    "https://en.wikipedia.org/wiki/Bivouac_(ants)"
    ]
   }
  },
@@ -283,20 +269,13 @@
    "needs": "Say what the food is and what ants lack: 'The food they gather is sweet nectar, a liquid, and ants cannot make wax as bees do.' The name honeypot pushes a reader to the wax cells, and 'food' alone leaves seeds open."
   },
   "check": {
-   "of": "27b74534dfe0",
-   "round": "k1",
+   "of": "61ea1aeddfe3",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Honeypot_ant",
-    "https://en.wikipedia.org/wiki/Myrmecocystus_mexicanus"
-   ],
-   "fix": [
-    [
-     "Honeypot ants live in the deserts of the American Southwest and Mexico.",
-     "Some kinds of honeypot ants live in the deserts of the American Southwest and Mexico.",
-     "others live in Australia, elsewhere"
-    ]
+    "https://en.wikipedia.org/wiki/Honeypot_ant",
+    "https://grokipedia.com/page/Honeypot_ant"
    ]
   }
  },
@@ -352,31 +331,14 @@
    "needs": "A lone mated queen is how ants do it, and nothing here says termites differ. Say that the fliers are both males and females, that they have not mated yet when they land, and that a termite colony, unlike an ant's, keeps a father all its life or that he is needed again and again."
   },
   "check": {
-   "of": "eed307ebff44",
-   "round": "k1",
+   "of": "d69c8945c1d8",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://grokipedia.com/page/Termite",
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5192810/"
-   ],
-   "note": "The wingless males of one group of ants (Cardiocondyla) live for weeks or months and mate again and again (Metzler and others, 2016, read in a search extract).",
-   "fix": [
-    [
-     "In most kinds of termite, who starts each new colony?",
-     "In most kinds of termite, who starts a new colony?",
-     "'each' is too sweeping"
-    ],
-    [
-     "A male ant dies soon after mating",
-     "A male ant usually dies soon after mating",
-     "a few kinds live longer"
-    ],
-    [
-     "card: A male ant dies soon after mating",
-     "A male ant usually dies soon after mating",
-     "a few kinds live longer"
-    ]
+    "https://katalog.lib.cas.cz/KNAV/EdsRecord/edsair,edsair.doi.dedup.....9d8a454d5d5be33f8accf4d8e8d4c80a",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3574362"
    ]
   }
  },
@@ -432,21 +394,21 @@
    "needs": "Sealing the nest and waiting would do for a short flood. Say that the water may stay for weeks and fills every tunnel, that workers have no wings, and that an ant alone in the water is soon lost."
   },
   "check": {
-   "of": "4af294bf9a10",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The stem and the key are right, and a raft can float for days (24 hours to 12 days in the laboratory). But the context's new number is wrong as a general fact: the paper gives 'approximately 100 s' in its discussion, while in its own test a ball of only 3,000 ants took 150 seconds to spread, and the raft came to rest 'within several minutes'. National Geographic gives three minutes. These were balls of ants set on water in a laboratory, and not a whole colony with its young leaving a flooded nest. Right words: 'within minutes'.",
+   "of": "c317799e94e2",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3093451",
-    "https://citybugs.tamu.edu/2017/08/29/fire-ants-make-water-rescue-interesting/",
-    "http://www.kqed.org/science/1980343/fire-ants-turn-their-babies-into-a-stinging-life-raft",
-    "https://nationalgeographic.com/science/article/fire-ants-assemble-into-living-waterproof-rafts"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3462402",
+    "http://www.kqed.org/science/1980343/fire-ants-turn-their-babies-into-a-stinging-life-raft"
    ],
+   "note": "The question is right. Adams and others (2011) saw fire ants put the larger young on the underside of the raft, so the card should not set them in the middle.",
    "fix": [
     [
-     "spread out into a floating raft in less than two minutes.",
-     "spread out into a floating raft within minutes.",
-     "3,000 ants took 150 seconds"
+     "card: The queen rides in the middle with the young, and the raft can drift for days.",
+     "The queen rides in the middle, the young are carried along too, and the raft can drift for days.",
+     "larger young lie underneath"
     ]
    ]
   }

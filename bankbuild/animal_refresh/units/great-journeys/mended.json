@@ -190,21 +190,14 @@
    "needs": "The stem already says how it spends those months: it flies south and winters there. Ask the real question: 'A summer monarch spends its strength on breeding within days. What does the autumn monarch do differently, that helps it live so long?' and say that milkweed, the only plant its young can eat, is dying back by then."
   },
   "check": {
-   "of": "e76f71729977",
-   "round": "k1",
+   "of": "e094c3e8c9a9",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/biology",
-    "https://monarchnet.org/node/209",
-    "https://en.wikipedia.org/wiki/Monarch_butterfly_migration"
-   ],
-   "fix": [
-    [
-     "Monarch butterflies that come out in early summer soon mate",
-     "In eastern North America, monarch butterflies that come out in early summer soon mate",
-     "not all monarchs migrate so"
-    ]
+    "https://grokipedia.com/page/Monarch_butterfly_migration",
+    "https://en.wikipedia.org/wiki/Monarch_butterfly_migration",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1088908"
    ]
   }
  },
@@ -260,21 +253,14 @@
    "needs": "Say how the two journeys differ: the birds going north stop on the shores of Asia to feed, and those from Alaska eat nothing on the way. Say too that what a bird does not use in the air is only weight to carry."
   },
   "check": {
-   "of": "2a3847bb66e6",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The mend tells of the whole species what one population does: 'A bar-tailed godwit ... flies from Alaska across the Pacific to New Zealand.' Only the birds that nest in Alaska make that flight (and some of them go to Australia); most bar-tailed godwits nest in northern Europe and Asia and never see the Pacific crossing. The old stem had it right ('leaving Alaska'). The key, the choices and the rest are true.",
+   "of": "2c45dbbb4448",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Bar-tailed_godwit",
     "https://www.usgs.gov/publications/guts-dont-fly-small-digestive-organs-obese-bar-tailed-godwits",
-    "https://www.usgs.gov/publications/physiomorphic-transformation-extreme-endurance-migrants-revisiting-case-bar-tailed"
-   ],
-   "fix": [
-    [
-     "It flies from Alaska across the Pacific to New Zealand, more than 11,000 kilometres, in about eight days, without once stopping to eat, drink or rest. It lives on its fat,",
-     "Many of those that nest in Alaska fly across the Pacific to New Zealand, more than 11,000 kilometres, in about eight days, without once stopping to eat, drink or rest. On the way a godwit lives on its fat,",
-     "only Alaska's godwits do this"
-    ]
+    "https://www.frontiersin.org/articles/10.3389/fevo.2021.685764/full",
+    "https://en.wikipedia.org/wiki/Bar-tailed_godwit"
    ]
   }
  },
@@ -330,21 +316,13 @@
    "needs": "Say that the whales do their feeding in the summer seas off Alaska and find next to nothing to eat off Hawaii, and ask what the photos showed of the size of the mothers and calves. Without that, mothers that keep their size, or grow fatter, fit as well."
   },
   "check": {
-   "of": "1882c56a0997",
-   "round": "k1",
+   "of": "33d637ae3c73",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://hawaii.edu/news/2024/12/17/humpback-whale-mother-calf/",
-    "https://sciencedaily.com/releases/2024/12/241217201533.htm",
-    "https://www.fisheries.noaa.gov/species/humpback-whale"
-   ],
-   "fix": [
-    [
-     "go without food for three to five months",
-     "go with little or no food for three to five months",
-     "some feeding seen off Hawaii"
-    ]
+    "https://manoa.hawaii.edu/news/article.php?aId=13629",
+    "https://cosmosmagazine.com/nature/drones-assess-mother-and-baby-whales"
    ]
   }
  },
@@ -400,121 +378,12 @@
    "needs": "Everything told points to 'the opposite way, as a needle would'. Give the fact that settles it: the lines of the field also slope down into the ground, more steeply toward the pole, and the flip left that slope as it was. Or tell the result and ask what the robins' compass reads."
   },
   "check": {
-   "of": "7446e28e9045",
-   "round": "k1",
+   "of": "837e1293c642",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://journals.biologists.com/jeb/article/199/1/29/7370/Magnetic-orientation-in-birds",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2686356"
-   ],
-   "fix": [
-    [
-     "and each keeps to the side of its cage",
-     "and each tends to keep to the side of its cage",
-     "a preference, not a rule"
-    ]
-   ]
-  }
- },
- "781cae9bd5": {
-  "first": {
-   "question": "Indigo buntings migrate by night. Stephen Emlen raised young buntings indoors, where the only night sky they ever saw was in a planetarium, and there the stars turned through the night round Betelgeuse, a bright star far from the North Star. When autumn came and the birds grew restless to migrate, how did they steer?",
-   "answer": "As if Betelgeuse marked the north",
-   "choices": [
-    "As if Betelgeuse marked the north",
-    "As if the North Star marked the north",
-    "By the magnetic field, not the stars",
-    "With no steady heading at all"
-   ],
-   "context": "A young bunting is not born knowing which star marks north. In its first summer it watches the night sky wheel round one still point and learns that point as north; in the wild it is the North Star, but Emlen's birds learned Betelgeuse. Caged buntings under a planetarium sky lose their way when the stars within about 35 degrees of the North Star are blacked out."
-  },
-  "first_hash": "fff140a180",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "fff140a180",
-    "was": {
-     "question": "Indigo buntings migrate by night. Stephen Emlen raised young buntings indoors, where the only night sky they ever saw was in a planetarium, and there the stars turned through the night round Betelgeuse, a bright star far from the North Star. When autumn came and the birds grew restless to migrate, how did they steer?",
-     "answer": "As if Betelgeuse marked the north",
-     "choices": [
-      "As if Betelgeuse marked the north",
-      "As if the North Star marked the north",
-      "By the magnetic field, not the stars",
-      "With no steady heading at all"
-     ],
-     "context": "A young bunting is not born knowing which star marks north. In its first summer it watches the night sky wheel round one still point and learns that point as north; in the wild it is the North Star, but Emlen's birds learned Betelgeuse. Caged buntings under a planetarium sky lose their way when the stars within about 35 degrees of the North Star are blacked out."
-    },
-    "why": "The stem never named the rival ideas or the way the real sky turns, so an inborn map or the magnetic field fitted; it now sets the two groups side by side and asks how a bunting finds north. Key changed."
-   },
-   {
-    "round": "p2",
-    "from": "9bca59b010",
-    "was": {
-     "question": "Indigo buntings migrate by night. All night long the stars seem to wheel round the North Star, which hardly moves. Stephen Emlen raised young buntings indoors, where the only night sky they saw was in a planetarium. For one group the stars turned round the North Star, as in the real sky. For another he made them turn round Betelgeuse, a bright star far away from it. In autumn the first group headed the way that wild buntings go. The second group steered as if Betelgeuse were the North Star. How does a young bunting find out where north is?",
-     "answer": "It learns which point overhead stays still",
-     "choices": [
-      "It hatches with a map of the stars in its head",
-      "It learns which point overhead stays still",
-      "It looks for the brightest star that it can see",
-      "It senses the pull of the Earth's magnetism"
-     ],
-     "context": "In its first summer a young bunting watches the night sky and takes the point that everything wheels round for north. A bird that hatched with a map of the stars would have used the North Star under either sky, so Emlen found no sign of such a map. Buntings that he kept from seeing any night sky could not find the right way at all when autumn came. Grown buntings under a planetarium sky lose their way when the stars within about 35 degrees of the North Star are blacked out."
-    },
-    "why": "shuts out the magnetism choice; buntings can use magnetism too; fits the new question; tells the other real compass"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that in the real sky the stars seem to turn about the North Star, which stays still, and that nobody knew whether buntings hatch with a map of the stars or learn which one stands still; and that they were tested under the same false sky."
-  },
-  "check": {
-   "of": "e5f8de66b097",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "A second real answer. The question asks how any young bunting finds north, and 'It senses the pull of the Earth's magnetism' is also true of indigo buntings: Emlen and others showed in 1976 (Science 193: 505-508) that caged ones turn with the magnetic field when it is turned. The stem never shuts it out. Ask only about the birds of this test, and say that the magnetism was the same for both groups.",
-   "sources": [
-    "https://scilit.com/publications/13911db18e31147d0347a29b43837e3d",
-    "https://link.springer.com/10.1007/s00359-021-01507-0",
-    "https://web.stanford.edu/group/stanfordbirds/text/essays/Navigation.html",
-    "https://ntrs.nasa.gov/citations/19720017424"
-   ],
-   "fix": [
-    [
-     "The second group steered as if Betelgeuse were the North Star.",
-     "The second group steered as if Betelgeuse were the North Star, though the Earth's magnetism was the same for both.",
-     "shuts out the magnetism choice"
-    ],
-    [
-     "How does a young bunting find out where north is?",
-     "How had each of these young buntings settled which way was north?",
-     "buntings can use magnetism too"
-    ],
-    [
-     "It hatches with a map of the stars in its head",
-     "It had hatched with a map of the stars in its head",
-     "fits the new question"
-    ],
-    [
-     "It learns which point overhead stays still",
-     "It had learned which point overhead stayed still",
-     "fits the new question"
-    ],
-    [
-     "It looks for the brightest star that it can see",
-     "It had looked for the brightest star that it could see",
-     "fits the new question"
-    ],
-    [
-     "It senses the pull of the Earth's magnetism",
-     "It had sensed the pull of the Earth's magnetism",
-     "fits the new question"
-    ],
-    [
-     "so Emlen found no sign of such a map.",
-     "so Emlen found no sign of such a map. Buntings can sense the Earth's magnetism as well, as he and others reported in 1976, but it was the stars that these birds went by.",
-     "tells the other real compass"
-    ]
+    "https://journals.biologists.com/jeb/article/199/1/29/7370/Magnetic-orientation-in-birds"
    ]
   }
  },
@@ -570,20 +439,96 @@
    "needs": "Say what the loop is for (warm water and food inside it, deadly cold outside it) and that a turtle must turn at different places to stay in it. Better, tell that they swam a different way in each field and ask what those ways had in common, or what it shows that a hatchling is born knowing."
   },
   "check": {
-   "of": "ac83c294987e",
-   "round": "k1",
+   "of": "08d4f23e679a",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://oceanweb.sites.oasis.unc.edu/www.unc.edu/depts/oceanweb/turtles/regionalfields.html",
-    "https://sciencedaily.com/releases/2001/10/011012073954.htm",
-    "https://www.scientificamerican.com/article/magnetic-fields-guide-tur/"
+    "https://oceanweb.sites.oasis.unc.edu/www.unc.edu/depts/oceanweb/turtles/regionalfields.html"
+   ]
+  }
+ },
+ "781cae9bd5": {
+  "first": {
+   "question": "Indigo buntings migrate by night. Stephen Emlen raised young buntings indoors, where the only night sky they ever saw was in a planetarium, and there the stars turned through the night round Betelgeuse, a bright star far from the North Star. When autumn came and the birds grew restless to migrate, how did they steer?",
+   "answer": "As if Betelgeuse marked the north",
+   "choices": [
+    "As if Betelgeuse marked the north",
+    "As if the North Star marked the north",
+    "By the magnetic field, not the stars",
+    "With no steady heading at all"
+   ],
+   "context": "A young bunting is not born knowing which star marks north. In its first summer it watches the night sky wheel round one still point and learns that point as north; in the wild it is the North Star, but Emlen's birds learned Betelgeuse. Caged buntings under a planetarium sky lose their way when the stars within about 35 degrees of the North Star are blacked out."
+  },
+  "first_hash": "fff140a180",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fff140a180",
+    "was": {
+     "question": "Indigo buntings migrate by night. Stephen Emlen raised young buntings indoors, where the only night sky they ever saw was in a planetarium, and there the stars turned through the night round Betelgeuse, a bright star far from the North Star. When autumn came and the birds grew restless to migrate, how did they steer?",
+     "answer": "As if Betelgeuse marked the north",
+     "choices": [
+      "As if Betelgeuse marked the north",
+      "As if the North Star marked the north",
+      "By the magnetic field, not the stars",
+      "With no steady heading at all"
+     ],
+     "context": "A young bunting is not born knowing which star marks north. In its first summer it watches the night sky wheel round one still point and learns that point as north; in the wild it is the North Star, but Emlen's birds learned Betelgeuse. Caged buntings under a planetarium sky lose their way when the stars within about 35 degrees of the North Star are blacked out."
+    },
+    "why": "The stem never named the rival ideas or the way the real sky turns, so an inborn map or the magnetic field fitted; it now sets the two groups side by side and asks how a bunting finds north. Key changed."
+   },
+   {
+    "round": "p2",
+    "from": "9bca59b010",
+    "was": {
+     "question": "Indigo buntings migrate by night. All night long the stars seem to wheel round the North Star, which hardly moves. Stephen Emlen raised young buntings indoors, where the only night sky they saw was in a planetarium. For one group the stars turned round the North Star, as in the real sky. For another he made them turn round Betelgeuse, a bright star far away from it. In autumn the first group headed the way that wild buntings go. The second group steered as if Betelgeuse were the North Star. How does a young bunting find out where north is?",
+     "answer": "It learns which point overhead stays still",
+     "choices": [
+      "It hatches with a map of the stars in its head",
+      "It learns which point overhead stays still",
+      "It looks for the brightest star that it can see",
+      "It senses the pull of the Earth's magnetism"
+     ],
+     "context": "In its first summer a young bunting watches the night sky and takes the point that everything wheels round for north. A bird that hatched with a map of the stars would have used the North Star under either sky, so Emlen found no sign of such a map. Buntings that he kept from seeing any night sky could not find the right way at all when autumn came. Grown buntings under a planetarium sky lose their way when the stars within about 35 degrees of the North Star are blacked out."
+    },
+    "why": "shuts out the magnetism choice; buntings can use magnetism too; fits the new question; tells the other real compass"
+   },
+   {
+    "round": "p3",
+    "from": "781cae9bd5",
+    "was": {
+     "question": "Indigo buntings migrate by night. All night long the stars seem to wheel round the North Star, which hardly moves. Stephen Emlen raised young buntings indoors, where the only night sky they saw was in a planetarium. For one group the stars turned round the North Star, as in the real sky. For another he made them turn round Betelgeuse, a bright star far away from it. In autumn the first group headed the way that wild buntings go. The second group steered as if Betelgeuse were the North Star, though the Earth's magnetism was the same for both. How had each of these young buntings settled which way was north?",
+     "answer": "It had learned which point overhead stayed still",
+     "choices": [
+      "It had hatched with a map of the stars in its head",
+      "It had learned which point overhead stayed still",
+      "It had looked for the brightest star that it could see",
+      "It had sensed the pull of the Earth's magnetism"
+     ],
+     "context": "In its first summer a young bunting watches the night sky and takes the point that everything wheels round for north. A bird that hatched with a map of the stars would have used the North Star under either sky, so Emlen found no sign of such a map. Buntings can sense the Earth's magnetism as well, as he and others reported in 1976, but it was the stars that these birds went by. Buntings that he kept from seeing any night sky could not find the right way at all when autumn came. Grown buntings under a planetarium sky lose their way when the stars within about 35 degrees of the North Star are blacked out."
+    },
+    "why": "one did without those stars"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that in the real sky the stars seem to turn about the North Star, which stays still, and that nobody knew whether buntings hatch with a map of the stars or learn which one stands still; and that they were tested under the same false sky."
+  },
+  "check": {
+   "of": "4d3474ae7796",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "The last sentence of the context says it of all grown buntings. Emlen's own report (1972) says that shutting out the northern sky upset \"the orientation of most buntings\": one bird needed the whole area within 35 degrees of the North Star, another only a small part of it, and \"for one additional bird, the northern stars were not essential at all\". The new sentences on magnetism are right.",
+   "sources": [
+    "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19720017424.pdf",
+    "https://scilit.com/publications/13911db18e31147d0347a29b43837e3d"
    ],
    "fix": [
     [
-     "most of them swam east.",
-     "most of them swam roughly east.",
-     "it was east-southeast"
+     "Grown buntings under a planetarium sky lose their way when the stars within about 35 degrees of the North Star are blacked out.",
+     "When he blacked out the stars within about 35 degrees of the North Star, most grown buntings lost their way, though one could still steer without them.",
+     "one did without those stars"
     ]
    ]
   }

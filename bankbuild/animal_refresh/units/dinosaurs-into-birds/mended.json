@@ -236,20 +236,12 @@
    "needs": "Say what was believed and what the parts mean: 'Most people then pictured dinosaurs as slow, dull beasts. To strike with a claw on its foot this one had to stand on the other leg, and the stiff tail worked like a tightrope walker's pole.' 'What had it been?' should be 'What sort of hunter?', or a scavenger ripping carcasses open still fits."
   },
   "check": {
-   "of": "27d8088a0874",
-   "round": "k1",
+   "of": "26975f491f37",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Deinonychus",
-    "https://grokipedia.com/page/Deinonychus"
-   ],
-   "fix": [
-    [
-     "It walked on two legs, and the second toe of each carried",
-     "It walked on two legs, and the second toe of each foot carried",
-     "a leg has no second toe"
-    ]
+    "https://en.wikipedia.org/wiki/Deinonychus"
    ]
   }
  },
@@ -305,21 +297,15 @@
    "needs": "The feathered cousin leads me to 'long feathers', and nothing tells me that T. rex is being set against it. Say that the find made many scientists expect feathers on T. rex too, and that the patches told another story; and give a sign that rules out bare skin, such as a pattern of tiny bumps pressed in the rock."
   },
   "check": {
-   "of": "ff9fb61355a3",
-   "round": "k1",
+   "of": "4f95fd5650d9",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.iflscience.com/t-rex-probably-looked-just-as-fearsome-as-you-thought-not-fluffy-with-feathers-42071",
-    "https://www.nationalgeographic.com/animals/article/tyrannosaurus-rex-skin-fossils-feathers-scales-science"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493735"
    ],
-   "fix": [
-    [
-     "Bell called the idea a reasonable theory and no more, and one of his team added",
-     "Bell called the idea a reasonable theory but said that more was unknown than known, and one of his team added",
-     "closer to Bell's own words"
-    ]
-   ]
+   "note": "The last clause about a member of the team (Yutyrannus as big as some scaly tyrannosaurs) was not found again on the web; it rests on the unit's fact sheet."
   }
  },
  "9de454c3db": {
@@ -374,19 +360,20 @@
    "needs": "'A special kind of bone that living birds grow' hides the clue, and mending a break or making blood fits. Say that in birds it is found in females only, and comes and goes with the season."
   },
   "check": {
-   "of": "2aa9718ee8cc",
-   "round": "k1",
+   "of": "a017538ea7c3",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Medullary_bone",
-    "https://news.ncsu.edu/2016/03/schweitzer-preggo-trex"
+    "https://news.ncsu.edu/2016/03/schweitzer-preggo-trex",
+    "https://en.wikipedia.org/wiki/Medullary_bone"
    ],
+   "note": "The card was surer than the question.",
    "fix": [
     [
-     "In birds, males never have it.",
-     "In nature, male birds do not grow it.",
-     "males given hormones grew it"
+     "card: So this tyrannosaur was a female making eggs;",
+     "So this tyrannosaur was most likely a female making eggs;",
+     "question says most likely"
     ]
    ]
   }
@@ -436,6 +423,22 @@
      "context": "Three toes and two feet looked to Hitchcock like a bird's track, so he called the prints ornithichnites, stony bird tracks. In Greenfield, where paving slabs first brought them to notice, townspeople had blamed turkeys. The big prints were made about 200 million years ago by two-legged meat-eating dinosaurs with feet built like a bird's. Since birds are dinosaurs, he was closer to the truth than he knew."
     },
     "why": "known giant sea reptiles had paddles"
+   },
+   {
+    "round": "p3",
+    "from": "33fc9e7046",
+    "was": {
+     "question": "Edward Hitchcock, a geologist at Amherst College in Massachusetts, began in 1836 to describe trails of big footprints in the rocks of the Connecticut River valley. The biggest prints were up to half a metre long. Most showed three toes, and they ran left, right, left, right, as an animal makes them when it walks on two feet. Nobody had yet made up the word \"dinosaur,\" and the giant land reptiles then known from bones were thought to have gone on four legs. What animals did his first paper say had made the trails?",
+     "answer": "Giant birds that could not fly",
+     "choices": [
+      "Giant lizards that ran upright",
+      "Giant birds that could not fly",
+      "Giant kangaroos that hopped along",
+      "Giant apes that walked upright"
+     ],
+     "context": "Three toes and two feet looked to Hitchcock like a bird's track, so he called the prints ornithichnites, stony bird tracks. In Greenfield, where paving slabs first brought them to notice, townspeople had blamed turkeys. The big prints were made about 200 million years ago by two-legged meat-eating dinosaurs with feet built like a bird's. Since birds are dinosaurs, he was closer to the truth than he knew."
+    },
+    "why": "others found some in 1802"
    }
   ],
   "first_reading": {
@@ -443,21 +446,20 @@
    "needs": "Describe the prints and the state of knowledge: each had three toes, the trails were made by two feet and no hands or tail, and the word 'dinosaur' would not be made until 1842. Without the toes and the two feet, lizards on their hind legs or crocodiles fit as well."
   },
   "check": {
-   "of": "275914c99117",
-   "round": "k1",
+   "of": "a803a8267fe0",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://geology.19thcenturyscience.org/books/Bridgewater-Treatises/06-1837-BW-Buckland/platedescr/26ab.htm",
-    "https://en.wikipedia.org/wiki/19th_century_in_ichnology",
-    "https://www.geology.19thcenturyscience.org/books/1835-Hitchcock-footprints/htm/doc.html",
-    "https://en.wikipedia.org/wiki/Dinosaur"
+    "https://www.lindahall.org/experience/digital-exhibitions/paper-dinosaurs/08-first-north-american-fossils/",
+    "https://en.wikipedia.org/wiki/Connecticut_River_Valley_trackways"
    ],
+   "note": "Pliny Moody had turned up such prints at South Hadley in 1802, so Greenfield was first for Hitchcock only.",
    "fix": [
     [
-     "the giant reptiles then known from bones were thought to have gone on four legs",
-     "the giant land reptiles then known from bones were thought to have gone on four legs",
-     "known giant sea reptiles had paddles"
+     "where paving slabs first brought them to notice",
+     "where paving slabs first brought them to his notice",
+     "others found some in 1802"
     ]
    ]
   }

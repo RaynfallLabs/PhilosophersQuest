@@ -184,6 +184,22 @@
      "context": "A leg can push a body along only if its push reaches the backbone, as it does through the hips of a lizard or a person. Najash is the only snake known, living or fossil, whose hips are joined to its backbone, and its legs stood outside the rib cage. Other fossil snakes with hind legs, found in rocks laid down in the sea, had no such joint, and their leg bones lay inside the rib cage."
     },
     "why": "boas and pythons are many; \"only if\" is too sweeping; later work disputes the \"only\""
+   },
+   {
+    "round": "p3",
+    "from": "9c0809678e",
+    "was": {
+     "question": "Snakes are descended from lizard-like animals that walked on four legs. Some kinds of snake alive today still have scraps of hip bone and two tiny thigh bones, but these lie loose in the muscles, so they can neither hold the snake up nor push it along. Najash rionegrina was a snake that lived on land in what is now Patagonia, in South America, more than 90 million years ago. It had sturdy hind legs. One of the scientists who described it judged that the legs still worked, though nobody knows for certain what it did with them. How did its hip bones differ from those of a snake alive today?",
+     "answer": "They were joined to its backbone",
+     "choices": [
+      "They were joined to its backbone",
+      "They were joined to its ribs",
+      "They were held by thicker muscles",
+      "They were shaped to carry flippers"
+     ],
+     "context": "A leg pushes a body along best when its push reaches the backbone, as it does through the hips of a lizard or a person. The two scientists who described Najash knew of no other snake, living or fossil, whose hips were joined to its backbone, and its legs stood outside the rib cage. Other fossil snakes with hind legs, found in rocks laid down in the sea, had no such joint, and their leg bones lay inside the rib cage."
+    },
+    "why": "thicker muscles may be true"
    }
   ],
   "first_reading": {
@@ -191,33 +207,21 @@
    "needs": "Say that it lived on land and that some snakes today, such as pythons, still have scraps of hip bone but cannot stand or push on them; then ask how its hips differed. Now I must know what living snakes have before I can say what they lack."
   },
   "check": {
-   "of": "3f826b4ef84b",
-   "round": "k1",
+   "of": "97ebc27b59f3",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
+   "note": "'They were held by thicker muscles' may well be true too, since a leg that works needs more muscle than a loose scrap of bone; no fossil shows it either way. The new choice is false by the record. The key stands: even a source that calls the describers' word 'sacrum' misleading (Wikipedia, Madtsoiidae) says that in Najash the hips touched the backbone and that in other snakes they have lost that contact. Palci and others (2013) offer other readings of the sacrum and hind limbs; only their abstract's gist could be seen.",
    "sources": [
     "https://en.wikipedia.org/wiki/Najash",
-    "https://grokipedia.com/page/Najash",
-    "https://ri.conicet.gov.ar/handle/11336/52111",
-    "https://researchnow.flinders.edu.au/en/publications/emended-diagnosis-and-phylogenetic-relationships-of-the-upper-cre/",
-    "https://en.wikipedia.org/wiki/Pelvic_spur"
+    "https://en.wikipedia.org/wiki/Madtsoiidae",
+    "https://academic.oup.com/zoolinnean/article-abstract/156/4/801/2609215"
    ],
-   "note": "Palci, Caldwell and Albino (Journal of Vertebrate Paleontology, 2013) propose other readings of the sacrum and hind limbs, and one lizard study credits the sea snake Pachyrhachis with one sacral vertebra; both were seen only in search results. The key stands on the describers' papers and on the reference pages, which still give two sacral vertebrae.",
    "fix": [
     [
-     "A few kinds of snake alive today still have",
-     "Some kinds of snake alive today still have",
-     "boas and pythons are many"
-    ],
-    [
-     "A leg can push a body along only if its push reaches the backbone,",
-     "A leg pushes a body along best when its push reaches the backbone,",
-     "\"only if\" is too sweeping"
-    ],
-    [
-     "Najash is the only snake known, living or fossil, whose hips are joined to its backbone, and its legs stood outside the rib cage.",
-     "The two scientists who described Najash knew of no other snake, living or fossil, whose hips were joined to its backbone, and its legs stood outside the rib cage.",
-     "later work disputes the \"only\""
+     "They were held by thicker muscles",
+     "They were tucked inside its rib cage",
+     "thicker muscles may be true"
     ]
    ]
   }

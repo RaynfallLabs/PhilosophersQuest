@@ -97,23 +97,14 @@
    "needs": "The pond and the steady drinking make 'the water thins it' and 'it drinks too fast' fit as well. Say that the leech takes many minutes over its slow meal, and that the bite goes on oozing for hours after it has let go, even on dry land."
   },
   "check": {
-   "of": "e62c291ad0ac",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The stem and the key are right, but the context says that Haycraft 'gave hirudin its name'. He found the effect in 1884; the name was given in 1904 by Jacoby (Grokipedia, Hirudin; so too a medical review and the abstract of a historical one, both read in search extracts; Jacoby's paper is called 'Über Hirudin'). Only Wikipedia gives the name to Haycraft, and the Royal College of Surgeons page that the fact sheet cites does not say it. Leave the naming out.",
+   "of": "4068dea72e8a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://grokipedia.com/page/Hirudin",
     "https://rcseng.ac.uk/library-and-publications/library/blog/why-you-should-love-a-leech/",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8085555",
-    "https://thieme-connect.de/products/ejournals/html/10.1055/s-2002-35292",
-    "https://en.wikipedia.org/wiki/Hirudin"
-   ],
-   "fix": [
-    [
-     "blood inside a leech does not clot, and he gave hirudin its name.",
-     "blood inside a leech does not clot.",
-     "Jacoby named it in 1904"
-    ]
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6916998/",
+    "https://en.wikipedia.org/wiki/Leech"
    ]
   }
  },
@@ -169,25 +160,13 @@
    "needs": "'May ride along there for days' makes it sound like a harmless hitch-hiker that eats scraps. Say what it is and what its mouth is like: a long fish shaped like an eel, with no jaws, its round mouth ringed with sharp, horny teeth, and that the trout often weakens or dies."
   },
   "check": {
-   "of": "9dbd7ecb410b",
-   "round": "k1",
+   "of": "d577d61f3f47",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.glfc.org/sea-lamprey.php",
-    "https://grokipedia.com/page/Sea_lamprey"
-   ],
-   "fix": [
-    [
-     "By the time it lets go, the trout is often thin and weak, with an open wound in its side.",
-     "A trout that lives through this is often left thin and weak, with an open wound in its side.",
-     "the source speaks of survivors"
-    ],
-    [
-     "one lamprey can kill up to about 18 kilograms (40 pounds) of fish.",
-     "one lamprey can kill up to about 18 kilograms (40 pounds) of fish in its life.",
-     "over 12 to 18 months"
-    ]
+    "https://www.nps.gov/articles/000/sea-lamprey-around-the-apostle-islands.htm"
    ]
   }
  },
@@ -243,21 +222,13 @@
    "needs": "Tell the shape of the wound: a neat, round, bowl-shaped hole, as if cut with a cookie cutter (this is the shark's other name). Shaking the head, which is how other sharks tear meat, would leave a ragged tear; as told, it fits as well as twisting."
   },
   "check": {
-   "of": "262bee5bcb8d",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "'It feeds on much bigger animals' gives the wrong picture of how this shark lives. A study of its diet off Hawaii (Carlisle and others, Scientific Reports, 2021) found that it lives mostly on small fish, squid and shrimp-like animals of the deep, and that big animals such as tuna, dolphins and whales make up less than a tenth of its food (Grokipedia; University of Delaware). It does bite them, so the rest holds. Right words: 'but it takes bites out of much bigger animals'.",
+   "of": "0b5aac0d664b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://grokipedia.com/page/Cookiecutter_shark",
-    "https://www.udel.edu/udaily/2021/august/cookiecutter-shark-habitat-food-aaron-carlisle/",
+    "https://www.floridamuseum.ufl.edu/science/small-cookiecutter-sharks-feed-on-flesh-of-great-whites/",
     "https://en.wikipedia.org/wiki/Cookiecutter_shark"
-   ],
-   "fix": [
-    [
-     "but it feeds on much bigger animals.",
-     "but it takes bites out of much bigger animals.",
-     "big animals under a tenth"
-    ]
    ]
   }
  }

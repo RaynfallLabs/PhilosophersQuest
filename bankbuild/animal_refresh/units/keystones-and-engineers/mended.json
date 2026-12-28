@@ -233,19 +233,12 @@
    "needs": "Say how sand works: water seeping through it is strained of small solid things, dung and germs among them, but whatever is dissolved in the water goes through with it. Say too that the herds foul the open pools with dung. Then a reader can reason to the answer; now three of the four fit."
   },
   "check": {
-   "of": "7b889292a869",
-   "round": "k1",
+   "of": "33ff6cadd8f0",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://pachydermjournal.org/index.php/pachyderm/article/download/325/282"
-   ],
-   "fix": [
-    [
-     "but the wells were no less salty than the open water.",
-     "but on the whole the wells were no less salty than the open water.",
-     "one well was slightly fresher"
-    ]
    ]
   }
  },
@@ -301,98 +294,12 @@
    "needs": "Say what becomes of a burrow with no prairie dogs: the walls cave in and tall grass closes over it within a few years. As told, empty burrows sound like more homes for owls, and 'a tenth' against 'more than half' is a figure that nobody could know."
   },
   "check": {
-   "of": "b35afcad50e5",
-   "round": "k1",
+   "of": "3bcc157cb42c",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://digitalcommons.unl.edu/natrespapers/162",
-    "https://gf.nd.gov/ecology/species/birds/burrowing-owl",
-    "https://extensionpubs.unl.edu/publication/ec1785/prairie-dog-legislation-and-burrowing-owls-in-nebraska",
-    "https://wildearthguardians.org/?p=8267"
-   ],
-   "fix": [
-    [
-     "they move into burrows made by prairie dogs.",
-     "they mostly move into burrows made by prairie dogs.",
-     "badger holes serve them too"
-    ]
-   ]
-  }
- },
- "df6b42b156": {
-  "first": {
-   "question": "Vakkaru is a low island in the Maldives, built of sand from the coral reef that rings it. Chris Perry's team counted the reef's sand-makers and worked out how much new sand each kind produces in a year. Which produced most of the new sand on the reef flat?",
-   "answer": "Parrotfish, grinding up reef rock they bite off",
-   "choices": [
-    "Parrotfish, grinding up reef rock they bite off",
-    "Sea urchins, scraping the reef rock as they graze",
-    "Sea cucumbers, swallowing sand and passing it out",
-    "Clams and snails, as their shells break apart"
-   ],
-   "context": "Parrotfish made more than 85 percent of the new sand on the outer reef flat. Each bites coral rock with a beak of fused teeth, grinds it in a mill of teeth in its throat, digests what it can and passes the rest out as fine white sand; a chalky green seaweed, Halimeda, added about a tenth, mostly as coarser gravel."
-  },
-  "first_hash": "62e6422888",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "62e6422888",
-    "was": {
-     "question": "Vakkaru is a low island in the Maldives, built of sand from the coral reef that rings it. Chris Perry's team counted the reef's sand-makers and worked out how much new sand each kind produces in a year. Which produced most of the new sand on the reef flat?",
-     "answer": "Parrotfish, grinding up reef rock they bite off",
-     "choices": [
-      "Parrotfish, grinding up reef rock they bite off",
-      "Sea urchins, scraping the reef rock as they graze",
-      "Sea cucumbers, swallowing sand and passing it out",
-      "Clams and snails, as their shells break apart"
-     ],
-     "context": "Parrotfish made more than 85 percent of the new sand on the outer reef flat. Each bites coral rock with a beak of fused teeth, grinds it in a mill of teeth in its throat, digests what it can and passes the rest out as fine white sand; a chalky green seaweed, Halimeda, added about a tenth, mostly as coarser gravel."
-    },
-    "why": "All four really make or move reef sand, and only a count settled it. The stem now tells that parrotfish make most of it and asks how a fish makes sand (key changed)."
-   },
-   {
-    "round": "p2",
-    "from": "447ecf2d6a",
-    "was": {
-     "question": "Vakkaru is a low island in the Maldives, built of sand from the coral reef around it. Chris Perry's team worked out which living things make the new sand on the reef's shallow shelf, and found that most of it comes from parrotfish. A parrotfish feeds mainly on algae that grow over hard, dead coral. Its front teeth are fused into a beak strong enough to bite off chunks of the reef, and more teeth, far back in its throat, grind up whatever it swallows. How does it turn the reef into sand?",
-     "answer": "It passes the rock out again in its droppings",
-     "choices": [
-      "It passes the rock out again in its droppings",
-      "It spits the rock out and swallows only the algae",
-      "It cracks open clams and drops the broken shells",
-      "It rubs the rock to powder with its rough scales"
-     ],
-     "context": "The fish bites off rock along with the algae, digests what it can and passes the rest out as fine white sand. Parrotfish made more than 85 percent of the new sand on the outer part of the shelf. A chalky green seaweed called Halimeda added about a tenth, mostly as coarser gravel."
-    },
-    "why": "2017 study: mostly microbes; fits the change above"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four sorts really do make or move reef sand, and only the count tells which does most; sea urchins do the very same work as the parrotfish. Say what the winner has (big schools with beaks that bite off rock all day), or tell that parrotfish made most of it and ask how a fish makes sand."
-  },
-  "check": {
-   "of": "634afba6cfef",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://news-archive.exeter.ac.uk/2015/april/title_448166_en.html",
-    "https://nhm.ac.uk/discover/parrotfish-and-sand.html",
-    "https://researchspace.auckland.ac.nz/handle/2292/37232?show=full",
-    "https://link.springer.com/article/10.1007/s00227-023-04277-2"
-   ],
-   "fix": [
-    [
-     "A parrotfish feeds mainly on algae that grow over hard, dead coral.",
-     "A parrotfish feeds mainly on algae and microbes that grow on hard, dead coral and inside it.",
-     "2017 study: mostly microbes"
-    ],
-    [
-     "The fish bites off rock along with the algae,",
-     "The fish bites off rock along with its food,",
-     "fits the change above"
-    ]
+    "https://digitalcommons.unl.edu/natrespapers/162"
    ]
   }
  },
@@ -448,21 +355,13 @@
    "needs": "The four choices differ by a share (one in ten, one in five, two in three) that nobody could know or work out. Say that most forest animals that nest in holes cannot dig their own, and that a hole lasts for years after its makers leave; then ask what became of the old holes, with choices that differ in kind and not in number."
   },
   "check": {
-   "of": "30e5638d8758",
-   "round": "k1",
+   "of": "b9dcc8468f33",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://friresearch.ca/data/null/PWP_2003_11_InfoSheet_PileatedWoodpeckerSecondaryCavityUsersNoVacancy.pdf",
-    "https://digitalcommons.usu.edu/aspen_bib/909",
     "https://www.nps.gov/articles/pileated-woodpecker.htm"
-   ],
-   "fix": [
-    [
-     "chisels a new nest hole in a dead or dying tree every year and leaves the old one empty.",
-     "chisels a new nest hole in a dead or rotting tree every year and moves out of the old one.",
-     "only a fifth stood empty"
-    ]
    ]
   }
  },
@@ -518,18 +417,101 @@
    "needs": "Crocodiles eating them, crumbling into mud and lying bare all fit, and no class teaches the film. Say that big bones break down slowly, that the crocodiles are soon full and leave most of the dead, and that anything left lying in a river soon grows a slimy coat of algae and microbes; then ask how the bones went on feeding the river."
   },
   "check": {
-   "of": "fd1ae5c8431b",
-   "round": "k1",
+   "of": "6fd26dac8b80",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.caryinstitute.org/news-insights/press-release/wildebeest-feast-mass-drownings-fuel-mara-river-ecosystem"
+   ]
+  }
+ },
+ "08bbef6869": {
+  "first": {
+   "question": "Vakkaru is a low island in the Maldives, built of sand from the coral reef that rings it. Chris Perry's team counted the reef's sand-makers and worked out how much new sand each kind produces in a year. Which produced most of the new sand on the reef flat?",
+   "answer": "Parrotfish, grinding up reef rock they bite off",
+   "choices": [
+    "Parrotfish, grinding up reef rock they bite off",
+    "Sea urchins, scraping the reef rock as they graze",
+    "Sea cucumbers, swallowing sand and passing it out",
+    "Clams and snails, as their shells break apart"
+   ],
+   "context": "Parrotfish made more than 85 percent of the new sand on the outer reef flat. Each bites coral rock with a beak of fused teeth, grinds it in a mill of teeth in its throat, digests what it can and passes the rest out as fine white sand; a chalky green seaweed, Halimeda, added about a tenth, mostly as coarser gravel."
+  },
+  "first_hash": "62e6422888",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "62e6422888",
+    "was": {
+     "question": "Vakkaru is a low island in the Maldives, built of sand from the coral reef that rings it. Chris Perry's team counted the reef's sand-makers and worked out how much new sand each kind produces in a year. Which produced most of the new sand on the reef flat?",
+     "answer": "Parrotfish, grinding up reef rock they bite off",
+     "choices": [
+      "Parrotfish, grinding up reef rock they bite off",
+      "Sea urchins, scraping the reef rock as they graze",
+      "Sea cucumbers, swallowing sand and passing it out",
+      "Clams and snails, as their shells break apart"
+     ],
+     "context": "Parrotfish made more than 85 percent of the new sand on the outer reef flat. Each bites coral rock with a beak of fused teeth, grinds it in a mill of teeth in its throat, digests what it can and passes the rest out as fine white sand; a chalky green seaweed, Halimeda, added about a tenth, mostly as coarser gravel."
+    },
+    "why": "All four really make or move reef sand, and only a count settled it. The stem now tells that parrotfish make most of it and asks how a fish makes sand (key changed)."
+   },
+   {
+    "round": "p2",
+    "from": "447ecf2d6a",
+    "was": {
+     "question": "Vakkaru is a low island in the Maldives, built of sand from the coral reef around it. Chris Perry's team worked out which living things make the new sand on the reef's shallow shelf, and found that most of it comes from parrotfish. A parrotfish feeds mainly on algae that grow over hard, dead coral. Its front teeth are fused into a beak strong enough to bite off chunks of the reef, and more teeth, far back in its throat, grind up whatever it swallows. How does it turn the reef into sand?",
+     "answer": "It passes the rock out again in its droppings",
+     "choices": [
+      "It passes the rock out again in its droppings",
+      "It spits the rock out and swallows only the algae",
+      "It cracks open clams and drops the broken shells",
+      "It rubs the rock to powder with its rough scales"
+     ],
+     "context": "The fish bites off rock along with the algae, digests what it can and passes the rest out as fine white sand. Parrotfish made more than 85 percent of the new sand on the outer part of the shelf. A chalky green seaweed called Halimeda added about a tenth, mostly as coarser gravel."
+    },
+    "why": "2017 study: mostly microbes; fits the change above"
+   },
+   {
+    "round": "p3",
+    "from": "df6b42b156",
+    "was": {
+     "question": "Vakkaru is a low island in the Maldives, built of sand from the coral reef around it. Chris Perry's team worked out which living things make the new sand on the reef's shallow shelf, and found that most of it comes from parrotfish. A parrotfish feeds mainly on algae and microbes that grow on hard, dead coral and inside it. Its front teeth are fused into a beak strong enough to bite off chunks of the reef, and more teeth, far back in its throat, grind up whatever it swallows. How does it turn the reef into sand?",
+     "answer": "It passes the rock out again in its droppings",
+     "choices": [
+      "It passes the rock out again in its droppings",
+      "It spits the rock out and swallows only the algae",
+      "It cracks open clams and drops the broken shells",
+      "It rubs the rock to powder with its rough scales"
+     ],
+     "context": "The fish bites off rock along with its food, digests what it can and passes the rest out as fine white sand. Parrotfish made more than 85 percent of the new sand on the outer part of the shelf. A chalky green seaweed called Halimeda added about a tenth, mostly as coarser gravel."
+    },
+    "why": "the 2017 study rules out seaweeds"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four sorts really do make or move reef sand, and only the count tells which does most; sea urchins do the very same work as the parrotfish. Say what the winner has (big schools with beaks that bite off rock all day), or tell that parrotfish made most of it and ask how a fish makes sand."
+  },
+  "check": {
+   "of": "7055a2de2ad5",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ore.exeter.ac.uk/repository/handle/10871/17081",
+    "https://researchspace.auckland.ac.nz/handle/2292/37232?show=full"
    ],
    "fix": [
     [
-     "Anything that lies in a river that long, even a stone, grows slippery.",
-     "Things that lie that long in a river, even stones, often grow slippery.",
-     "\"anything\" is too sweeping"
+     "A parrotfish feeds mainly on algae and microbes that grow",
+     "A parrotfish feeds mainly on tiny algae and other microbes that grow",
+     "the 2017 study rules out seaweeds"
+    ],
+    [
+     "card: is built of sand from the reef around it.",
+     "is built of sand from its own reef.",
+     "six words shared with stem"
     ]
    ]
   }

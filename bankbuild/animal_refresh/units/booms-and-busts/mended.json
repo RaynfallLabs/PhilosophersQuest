@@ -144,26 +144,21 @@
    "needs": "Say what the animal is and how it lives through the year: a small, plump rodent, kin of voles, that never sleeps the winter away, stores no food, and can go on having litters in any season so long as it is warm and hidden from foxes and owls. As it stands all four seasons fit, and spring or summer fits best."
   },
   "check": {
-   "of": "11b32c27d634",
-   "round": "k1",
+   "of": "e381c271e8f6",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033251",
-    "https://grokipedia.com/page/Norway_lemming",
-    "https://www.zoology.ubc.ca/~krebs/papers/275.pdf"
+    "https://en.wikipedia.org/wiki/Norway_lemming",
+    "https://grokipedia.com/page/Norway_lemming"
    ],
-   "note": "Stoats and weasels follow lemmings under the snow and are their main winter hunters, and at many places the peaks have failed for years on end.",
+   "note": "The question is right; the card still told the peaks as clockwork.",
    "fix": [
     [
-     "Every few years its numbers climb to a huge peak",
-     "Every few years its numbers can climb to a huge peak",
+     "card: climb to a peak every three to five years and then crash.",
+     "often climb to a peak every three to five years and then crash, though in some places the peaks have grown less regular.",
      "peaks now irregular in places"
-    ],
-    [
-     "hides them from hunters",
-     "hides them from many hunters",
-     "stoats hunt under the snow"
     ]
    ]
   }
@@ -220,14 +215,14 @@
    "needs": "The stem tells me that lemmings crash and that owls eat them, so hungry owls is the plain reading. Give the fact that settles it: 'Most of the owls that come south are young ones hatched that same summer, and most are in good flesh, not starving.'"
   },
   "check": {
-   "of": "a28df3b4bf04",
-   "round": "k1",
+   "of": "01adb9cf85e4",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.projectsnowstorm.org/what-is-an-irruption/",
     "https://www.audubon.org/magazine/unexpected-baby-boom-bringing-snowy-owls-south-winter",
-    "https://www.allaboutbirds.org/news/snowy-owls-arent-starving-two-canadian-farmers-help-bust-a-pervasive-myth"
+    "https://en.wikipedia.org/wiki/Snowy_owl"
    ]
   }
  },
@@ -276,6 +271,22 @@
      "context": "With no leaves to graze yet, the geese grub: they dig into the wet ground with their bills and pull out the roots and buried stems of the marsh grasses. Grazed grass grows back from its roots, but grubbed plants cannot. The bare mud turns salty, and other birds that nested there have dwindled too."
     },
     "why": "main cause, not the only; they graze there in summer"
+   },
+   {
+    "round": "p3",
+    "from": "03a5fda208",
+    "was": {
+     "question": "Snow geese are big white birds, and many of them nest each spring on the salt marshes along Hudson Bay, in northern Canada. After the 1970s their numbers grew several times over, mostly because they fattened each winter on grain left in farm fields. They reach the marsh in early spring, before the grasses put up any green leaves. The marsh was once lush, but where the geese have fed, much of it is now bare mud, and little grows back. What do the geese do that leaves the mud bare?",
+     "answer": "They dig up the roots and eat them",
+     "choices": [
+      "They dig up the roots and eat them",
+      "They trample the plants flat as they nest",
+      "They graze every leaf down to the ground",
+      "They bury the plants under droppings"
+     ],
+     "context": "With no leaves to graze yet, the geese grub: they dig into the wet ground with their bills and pull out the roots and buried stems of the marsh grasses. Grazed grass grows back from its roots, but grubbed plants cannot. The bare mud turns salty, and other birds that nested there have dwindled too."
+    },
+    "why": "hard grazing also holds it back; says why little grows back"
    }
   ],
   "first_reading": {
@@ -283,26 +294,31 @@
    "needs": "Say what the marsh was and what happens after: 'The marsh was once a lawn of grass and sedge, and the geese arrive before any green leaf is up. Where they have fed, nothing sprouts again.' Without that, cropping every leaf to the ground fits as well."
   },
   "check": {
-   "of": "39e25ea94dde",
-   "round": "k1",
+   "of": "40317a2c34e0",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://w3.utm.utoronto.ca/~w3pkota/publications/jappecol1990.html",
-    "https://www.nwf.org/en/Magazines/National-Wildlife/1998/Out-of-Control",
-    "https://mdc.mo.gov/magazines/missouri-conservationist/2024-11/blizzard-geese"
+    "https://bioone.org/journals/applied-vegetation-science/volume-5/issue-1/1402-2001(2002)005[0007:FGVLAS]2.0.CO;2",
+    "https://mdc.mo.gov/magazines/missouri-conservationist/2024-11/blizzard-geese",
+    "https://www.nwf.org/en/Magazines/National-Wildlife/1998/Out-of-Control"
    ],
-   "note": "In summer the geese also graze the marsh leaves hard, so \"What do the geese do to the marsh?\" half lets in the grazing choice; the old question's ending shuts it out.",
+   "note": "Jefferies and Rockwell (2002) blame grubbing for the loss, and heavy grazing and salt for the marsh not coming back. The stem shuts out the grazing choice, since no leaf is up yet.",
    "fix": [
     [
-     "because they fattened each winter",
-     "mostly because they fattened each winter",
-     "main cause, not the only"
+     "Grazed grass grows back from its roots",
+     "Grazed grass can grow back from its roots",
+     "hard grazing also holds it back"
     ],
     [
-     "What do the geese do to the marsh?",
-     "What do the geese do that leaves the mud bare?",
-     "they graze there in summer"
+     "The bare mud turns salty, and other birds",
+     "The bare mud turns salty, so that little can sprout there, and other birds",
+     "says why little grows back"
+    ],
+    [
+     "card: Snow geese boomed after the 1970s by feasting",
+     "Snow geese boomed after the 1970s mostly by feasting",
+     "main cause, not the only"
     ]
    ]
   }
@@ -352,6 +368,22 @@
      "context": "The crickets bite at the ones in front of them, and a cricket that stops moving is likely to be eaten. So each one keeps going, to look for food ahead and to stay clear of the hungry ones behind. The band has no leader. When scientists fed marching crickets plenty of protein, the crickets walked less."
     },
     "why": "a Nevada band was not; one study, one place"
+   },
+   {
+    "round": "p3",
+    "from": "6a7d96ac29",
+    "was": {
+     "question": "A Mormon cricket is a big insect, a kind of katydid, that cannot fly. In boom years millions of them march together across the dry sagebrush country of the American West, as far as 2 kilometres in a day. Scientists who studied the march in Idaho found that the crickets were badly short of protein and salt. The plants there gave them too little of either, and the best supply around was the body of another cricket. What keeps each cricket marching forward?",
+     "answer": "Crickets behind it that try to eat it",
+     "choices": [
+      "Crickets behind it that try to eat it",
+      "A leader cricket at the front of the band",
+      "The smell of water from a river far ahead",
+      "The pull of a warmer place for the winter"
+     ],
+     "context": "The crickets bite at the ones in front of them, and a cricket that stops moving is likely to be eaten. So each one keeps going, to look for food ahead and to stay clear of the hungry ones behind. The band has no leader. When the scientists gave the Idaho crickets plenty of protein, the crickets walked less."
+    },
+    "why": "walking test was in Colorado"
    }
   ],
   "first_reading": {
@@ -359,31 +391,30 @@
    "needs": "Give the reason that leads to it: 'The plants give them too little protein and salt, and a band soon strips what there is. A cricket's own body is full of both, and one that stops is soon hurt.' Nothing in the stem points to danger from behind; a far-off river in a dry land fits it better."
   },
   "check": {
-   "of": "9a19072e9c22",
-   "round": "k1",
+   "of": "73018e0b9605",
+   "round": "k2",
    "verdict": "fail",
-   "why": "One study told as true of the whole species. The lack of protein and salt was found in Idaho in 2005 (Simpson and others 2006). Robert Srygley and Patrick Lorch later tested a band in Nevada, and those crickets chose carbohydrates and \"showed little interest in proteins\". Say where the finding was made, in the stem, the context and the card. The key is right.",
+   "why": "The corrected context says that \"the Idaho crickets\" walked less when they were given protein. The paper's walking test was not done on them: \"Crickets were collected on June 27, 2005 from marching bands south of Dinosaur National Monument in northwest Colorado\" (Simpson and others 2006). Idaho (Curlew National Grasslands) is where the team watched the band feed and found it short of protein and salt, so the stem stands. Say \"crickets caught from bands in Colorado\".",
    "sources": [
-    "https://www.ars.usda.gov/is/pr/2006/060228.htm",
-    "https://sicb.org/?p=26956",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC1449662",
-    "https://grokipedia.com/page/Mormon_cricket"
+    "https://www.ars.usda.gov/is/pr/2006/060228.htm",
+    "https://sicb.org/abstracts/hannibal-goes-for-a-stroll-how-diet-and-migration-can-compromise-immunity/"
    ],
    "fix": [
     [
-     "Scientists found that the marchers were badly short of protein and salt. The plants gave them too little of either",
-     "Scientists who studied the march in Idaho found that the crickets were badly short of protein and salt. The plants there gave them too little of either",
-     "a Nevada band was not"
-    ],
-    [
-     "When scientists fed marching crickets plenty of protein, the crickets walked less.",
      "When the scientists gave the Idaho crickets plenty of protein, the crickets walked less.",
-     "one study, one place"
+     "When the scientists gave protein to crickets caught from bands in Colorado, those crickets walked less.",
+     "walking test was in Colorado"
     ],
     [
-     "card: Marching crickets run short of protein and salt, and the richest supply nearby is other crickets, so each one bites at the crickets in front.",
-     "Scientists who studied the march in Idaho found the crickets short of protein and salt. The richest supply nearby was other crickets, so each one bit at the crickets in front.",
-     "one study, one place"
+     "card: so each one bit at the crickets in front.",
+     "so the crickets bit at the ones in front.",
+     "'each one' too sweeping"
+    ],
+    [
+     "card: so every cricket keeps moving to stay ahead",
+     "so a marching cricket keeps moving to stay ahead",
+     "'every' too sweeping"
     ]
    ]
   }

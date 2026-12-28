@@ -189,20 +189,21 @@
    "needs": "A gazelle that stands out from the herd and tires itself could as well be chased first, waited for or charged. Say that a cheetah needs to come close unseen, since it can sprint only a short way, and that the leaping shows it has been seen by an animal fit enough to outlast it."
   },
   "check": {
-   "of": "9952117a2b1d",
-   "round": "k1",
+   "of": "f84c2ee61659",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Stotting",
-    "https://www.science-frontiers.com/sf047/sf047p10.htm"
+    "https://grokipedia.com/page/Stotting",
+    "https://link.springer.com/doi/10.1007/BF00299889"
    ],
-   "note": "A cheetah is the faster runner, so 'can outrun it' is more than the leaps are thought to say; the scientists' words are that the prey is 'difficult to catch' and that the cheetah has been seen. The new key keeps both halves and is about as long as the other choices.",
+   "note": "The key was put right; the card still said \"outrun\".",
    "fix": [
     [
-     "This gazelle has spotted it and can outrun it",
-     "This gazelle has spotted it and is hard to catch",
-     "cheetah is the faster runner"
+     "card: this gazelle is fit enough to outrun it.",
+     "this gazelle is fit enough to get away.",
+     "the cheetah is the faster runner"
     ]
    ]
   }
@@ -259,26 +260,14 @@
    "needs": "Say that a skink is a small, harmless lizard, and that a bird that seizes its head or body will kill it. A reader who has never met a skink can take the bright colour for the warning of a venomous animal."
   },
   "check": {
-   "of": "8c8ee00639c4",
-   "round": "k1",
+   "of": "0d68e0cb2320",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Plestiodon_fasciatus",
-    "https://en.wikipedia.org/wiki/Skink"
-   ],
-   "note": "'A skink is a small, harmless lizard, and crows and hawks hunt it' tells of all skinks what the source says of this kind; the largest skink's head and body alone reach about 35 cm. The two fixes go in together.",
-   "fix": [
-    [
-     "A skink is a small, harmless lizard, and crows and hawks hunt it.",
-     "The five-lined skink of eastern American forests is a small, harmless lizard, and crows and hawks hunt it.",
-     "true of this kind, not all"
-    ],
-    [
-     "The young five-lined skink of eastern American forests is black with five yellow stripes",
-     "A young one is black with five yellow stripes",
-     "named in the first sentence"
-    ]
+    "https://srelherp.uga.edu/lizards/five-lined-skink",
+    "https://www.ncwildlife.gov/species/five-lined-skink"
    ]
   }
  },
@@ -334,22 +323,21 @@
    "needs": "Say what the first two calls bring about and why a cobra is another matter: 'The eagle call sends them diving for their holes. But a cobra can slide down a hole after them and eat the pups, and it is slower than they are.' Without it, dashing down the bolt-hole fits best."
   },
   "check": {
-   "of": "0106c90a6ad7",
-   "round": "k1",
+   "of": "b5279d039748",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://animals.sandiegozoo.org/node/106",
     "https://animaldiversity.org/accounts/Suricata_suricatta/",
-    "https://en.wikipedia.org/wiki/Meerkat",
-    "https://grokipedia.com/page/Cape_cobra"
+    "https://animals.sandiegozoo.org/node/106",
+    "https://en.wikipedia.org/wiki/Meerkat"
    ],
-   "note": "The key is the San Diego Zoo's own reason: some snakes 'slither into their underground tunnels', and 'because of this' meerkats do not put up with them.",
+   "note": "The card still told it without \"usually\".",
    "fix": [
     [
-     "A group of more than a few will mob a cobra",
-     "A group of more than about four will usually mob a cobra",
-     "the number in the source"
+     "card: a group of more than about four will mob a Cape cobra",
+     "a group of more than about four will usually mob a Cape cobra",
+     "they 'tend to', says source"
     ]
    ]
   }

@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give the marks of the order, not only the tail: 'It grips branches with hands that have thumbs and flat nails, and its two eyes face forward.' The one mark the stem shows, the ringed tail, points at two wrong choices, and few 7th graders can place a kinkajou or a bushbaby."
+  },
+  "check": {
+   "of": "e4c632b6fd0f",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ring-tailed_lemur",
+    "https://en.wikipedia.org/wiki/Primate",
+    "https://grokipedia.com/page/Primate"
+   ]
   }
  },
  "bca1e20efe": {
@@ -69,6 +80,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The only clues given, the pig's shape and the trunk, point at two wrong choices. Tell what showed otherwise: 'Biologists were not misled by its shape or its trunk. They looked at its hind feet: three hoofed toes, with most of the weight on the middle one.' Two toes or four would then speak for pigs and deer."
+  },
+  "check": {
+   "of": "e4e9d0265459",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Odd-toed_ungulate",
+    "https://en.wikipedia.org/wiki/Malayan_tapir",
+    "https://en.wikipedia.org/wiki/Even-toed_ungulate"
+   ]
   }
  },
  "2c20ef8bd0": {
@@ -105,9 +127,20 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say which way they grow: in most pigs the upper tusks point down or out at the side of the mouth, but in the babirusa their sockets are turned upside down, so that they grow upward from the start and curl back toward his eyes. Then cheeks and snout can be told apart."
+  },
+  "check": {
+   "of": "b7338bd63902",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.pure.ed.ac.uk/ws/portalfiles/portal/23696453/Babirusa_tooth_growth_.pdf",
+    "https://en.wikipedia.org/wiki/Babirusa",
+    "https://grokipedia.com/page/Babirusa"
+   ]
   }
  },
- "d8cb725fd7": {
+ "d5fdfce6b7": {
   "first": {
    "question": "The Hispaniolan solenodon, a shrew-like animal of a Caribbean island, digs and probes through the leaf litter at night, hunting insects, worms and sometimes a lizard. It is one of the very few mammals with venom. How does its venom get into its prey?",
    "answer": "Along grooves in its lower front teeth",
@@ -136,11 +169,46 @@
      "context": "Venom made in glands in the solenodon's lower jaw flows into a bite along grooves in two of its lower front teeth, which gave the animal its name, 'grooved tooth'. Its strong front claws are for digging. A viper injects its venom through hollow fangs in its upper jaw, and a male platypus through a spur on the ankle of each hind leg."
     },
     "why": "The stem never said that it bites, so claws, spurs and fangs all fitted. The grooves and the gland are now told, with what becomes of the prey, and the question asks what the grooves are for. Same fact, key turned round."
+   },
+   {
+    "round": "p3",
+    "from": "d8cb725fd7",
+    "was": {
+     "question": "The Hispaniolan solenodon looks like a very big shrew. It hunts at night on a Caribbean island, digging for insects and worms and sometimes catching a lizard. Its name means \"grooved tooth.\" Two of its lower front teeth have a deep groove, and a gland in its jaw opens at the foot of each groove. Prey that it bites soon goes still. What do the grooves do?",
+     "answer": "They carry venom into the wound",
+     "choices": [
+      "They carry venom into the wound",
+      "They help it to suck up worms",
+      "They sharpen the teeth as it chews",
+      "They lock its jaws around its prey"
+     ],
+     "context": "The glands in its lower jaw make venom, and the venom runs along the grooves as the solenodon bites. It is one of the very few mammals with a venomous bite. A viper does it another way, through hollow fangs in its upper jaw, and a male platypus uses a sharp spur on each hind leg. The solenodon's strong front claws are for digging."
+    },
+    "why": "sources differ: slows, or immobilizes"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that it bites, that its venom is made in a gland under the lower jaw, and that it has no hollow fangs like a snake's; or give that its name comes from Greek for a grooved tooth and ask what the groove is for. As told, claws that dig and a spur like the platypus's fit too."
+  },
+  "check": {
+   "of": "ab2a251d309a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "Grokipedia says that the bite immobilizes prey, the Carnegie Museum only that it \"slows down its prey\", and the 2019 genome study that the venom's use in the wild is little known.",
+   "sources": [
+    "https://grokipedia.com/page/Hispaniolan_solenodon",
+    "https://carnegiemnh.org/mammals-with-venom",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926037"
+   ],
+   "fix": [
+    [
+     "Prey that it bites soon goes still.",
+     "Small prey that it bites soon slows down or goes still.",
+     "sources differ: slows, or immobilizes"
+    ]
+   ]
   }
  }
 }

@@ -91,88 +91,6 @@
    ]
   }
  },
- "6528f141ef": {
-  "first": {
-   "question": "A European robin sings from a hawthorn hedge in an English garden on a cold November morning. The singer is a female: robins of both sexes sing through the autumn and winter. Why does she sing?",
-   "answer": "To keep rivals off her patch",
-   "choices": [
-    "To keep rivals off her patch",
-    "To call a mate to her side",
-    "To warn other birds of a cat",
-    "To keep her flock together"
-   ],
-   "context": "In winter each robin, male or female, holds a patch of its own, and its song tells other robins to keep out. Robins chase off intruders and sometimes fight, and a robin will even attack its own reflection in a window. Males also sing to win a mate."
-  },
-  "first_hash": "c15b1c8778",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c15b1c8778",
-    "was": {
-     "question": "A European robin sings from a hawthorn hedge in an English garden on a cold November morning. The singer is a female: robins of both sexes sing through the autumn and winter. Why does she sing?",
-     "answer": "To keep rivals off her patch",
-     "choices": [
-      "To keep rivals off her patch",
-      "To call a mate to her side",
-      "To warn other birds of a cat",
-      "To keep her flock together"
-     ],
-     "context": "In winter each robin, male or female, holds a patch of its own, and its song tells other robins to keep out. Robins chase off intruders and sometimes fight, and a robin will even attack its own reflection in a window. Males also sing to win a mate."
-    },
-    "why": "A reader who knows flocking American robins could pick the flock or a mate; the stem now says that each robin lives alone, that food is short and that pairing is weeks off, and the flock is changed for a live choice."
-   },
-   {
-    "round": "p2",
-    "from": "148719b885",
-    "was": {
-     "question": "A European robin, a small brown bird with an orange breast, sings from a hedge in an English garden on a cold November morning. The singer is a female. Insects and worms are getting hard to find, and each robin now lives alone. It will be weeks before any of them begin to pair up. Why does she sing?",
-     "answer": "To keep rivals off her patch",
-     "choices": [
-      "To keep rivals off her patch",
-      "To call a mate to her side",
-      "To warn other birds of a cat",
-      "To tell other robins where food is"
-     ],
-     "context": "In autumn and winter each robin, male or female, holds a patch of its own, and its song tells other robins to keep out. Robins chase off intruders and sometimes fight, and a robin will even attack its own reflection in a window. Males also sing to win a mate."
-    },
-    "why": "'each' is too sweeping; 'any of them' is too sweeping"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that a European robin spends the winter alone and that food is short then (an American reader knows a robin that winters in flocks), and that pairs do not form until later. As told, keeping a flock together fits."
-  },
-  "check": {
-   "of": "3344c1ca5f2d",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://blogs.reading.ac.uk/whiteknightsbiodiversity/2012/08/10/bird-of-interest-5-robin-and-recent-research",
-    "https://www.birdwatching.co.uk/features/species/robin",
-    "https://ox.ac.uk/node/13669",
-    "https://grokipedia.com/page/European_robin"
-   ],
-   "note": "A robin's winter patch is the rule, not a law: only about 30 to 50 in 100 British females stay near the breeding ground, and some move away and hold no patch of their own. The three sources beside Grokipedia were read in search extracts.",
-   "fix": [
-    [
-     "In autumn and winter each robin, male or female, holds a patch of its own",
-     "In autumn and winter a robin, male or female, usually holds a patch of its own",
-     "'each' is too sweeping"
-    ],
-    [
-     "It will be weeks before any of them begin to pair up.",
-     "It will be weeks before robins begin to pair up.",
-     "'any of them' is too sweeping"
-    ],
-    [
-     "card: In winter every robin, male or female, holds a patch of its own",
-     "In winter a robin, male or female, usually holds a patch of its own",
-     "'every' is too sweeping"
-    ]
-   ]
-  }
- },
  "5517454c34": {
   "first": {
    "question": "A male fiddler crab stands at the mouth of his burrow on a muddy shore at low tide. One of his claws is small, but the other is enormous, up to half his body weight. What does he do with the enormous claw?",
@@ -225,27 +143,15 @@
    "needs": "Say that a female has two small claws and eats perfectly well with them. That settles that the big claw is not for feeding; as told, a huge claw on a crab looks made for crushing snails."
   },
   "check": {
-   "of": "e5f269701641",
-   "round": "k1",
+   "of": "6e1a89b1b2fa",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Fiddler_crab",
-    "https://scilit.com/publications/4b06f09a1b37d7223517b3d5cee2f36c",
-    "https://trace.tennessee.edu/utk_gradthes/15135"
-   ],
-   "note": "Twice as fast was measured in one kind (the mud fiddler, half the feeding motions); in the sand fiddler males fed at about two-thirds of the females' rate. 'Faster' holds for both and gives the reader the same clue. The two studies were read in search extracts.",
-   "fix": [
-    [
-     "so she eats about twice as fast as he does",
-     "so she eats faster than he does",
-     "twice holds for some kinds"
-    ],
-    [
-     "so he has to spend about twice as long at it as a female does",
-     "so he has to spend longer at it than a female does",
-     "twice holds for some kinds"
-    ]
+    "https://you.stonybrook.edu/marinebio/files/2020/11/allenlevinton07fe.pdf",
+    "https://archive.org/download/biostor-9251/biostor-9251.pdf",
+    "https://core.ac.uk/download/211388762.pdf",
+    "https://grokipedia.com/page/Fiddler_crab"
    ]
   }
  },
@@ -301,38 +207,109 @@
    "needs": "All four fit: the stem never says what the bird needs or that it fights for its patch. Say: 'It drives every other hummingbird away. It must drink from about the same number of flowers each day to grow fat for the rest of the journey, and there are open flowers just past the edge of its patch.'"
   },
   "check": {
-   "of": "87645c6f6a9e",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "'Plenty of other flowers grew all around' has no source, and the clue that settles the question is missing: why the bird should want more flowers when half a patch is left. It is on record: the birds keep their patches at about the size that gives each what it needs (Gass and others 1976), they 'seem to know just how many flowers they'll need' (Smithsonian), and when Hixon, Carpenter and Paton (1983) halved the flowers, a bird nearly doubled its ground within a day, until it held about as many open flowers as before. 'Chases every other hummingbird away' is also too sweeping. Right words: 'It claims a patch that holds about as many flowers as it needs, and it chases other hummingbirds away', and 'They left the flowers outside its patch open.'",
+   "of": "bf1a95ad52cc",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://nationalzoo.si.edu/migratory-birds/news/hummingbird-diet-how-gain-weight-and-keep-it",
-    "https://api.crossref.org/works/10.1139/z76-238",
-    "https://scilit.com/publications/5054294826620bc42d00239de5f94885",
+    "https://www.journals.uchicago.edu/doi/10.1086/284141",
     "https://web.stanford.edu/group/stanfordbirds/text/essays/Optimally_Foraging.html",
-    "https://www.hcn.org/?p=94357"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC390034"
    ],
-   "note": "The 1983 abstract (territory almost doubled, number of defended flowers about the same) was read in a search extract; the page itself refused the fetch. No source says that a patch holds one day's nectar exactly, so the stem should not say 'for a day'. That the flowers outside were left open is read from the abstract, which says that only flowers inside the birds' patches were changed.",
+   "note": "The new sentences are borne out: with half the flowers gone, the birds held about as many flowers as before within a day (Hixon and others 1983).",
    "fix": [
     [
-     "It claims a patch of flowers and chases every other hummingbird away.",
-     "It claims a patch that holds about as many flowers as it needs, and it chases other hummingbirds away.",
-     "the missing clue; 'every' sweeping"
-    ],
-    [
-     "Plenty of other flowers grew all around.",
-     "They left the flowers outside its patch open.",
-     "no source for 'plenty'"
-    ],
-    [
-     "so it pushed out the edges of its patch to take in more flowers.",
-     "so it pushed out the edges of its patch until it held about as many open flowers as before.",
-     "what the study found"
-    ],
-    [
-     "and most settled on the size that let them gain weight fastest before flying on.",
-     "and four of the five that were watched most closely settled on the size that let them gain weight fastest before flying on.",
+     "card: Weighed on perches set over scales, most of these birds settled on the patch size that let them gain weight fastest.",
+     "Of five birds watched closely and weighed on perches set over scales, four settled on the patch size that let them gain weight fastest.",
      "'most' was four of five"
+    ]
+   ]
+  }
+ },
+ "5761f9d7db": {
+  "first": {
+   "question": "A European robin sings from a hawthorn hedge in an English garden on a cold November morning. The singer is a female: robins of both sexes sing through the autumn and winter. Why does she sing?",
+   "answer": "To keep rivals off her patch",
+   "choices": [
+    "To keep rivals off her patch",
+    "To call a mate to her side",
+    "To warn other birds of a cat",
+    "To keep her flock together"
+   ],
+   "context": "In winter each robin, male or female, holds a patch of its own, and its song tells other robins to keep out. Robins chase off intruders and sometimes fight, and a robin will even attack its own reflection in a window. Males also sing to win a mate."
+  },
+  "first_hash": "c15b1c8778",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c15b1c8778",
+    "was": {
+     "question": "A European robin sings from a hawthorn hedge in an English garden on a cold November morning. The singer is a female: robins of both sexes sing through the autumn and winter. Why does she sing?",
+     "answer": "To keep rivals off her patch",
+     "choices": [
+      "To keep rivals off her patch",
+      "To call a mate to her side",
+      "To warn other birds of a cat",
+      "To keep her flock together"
+     ],
+     "context": "In winter each robin, male or female, holds a patch of its own, and its song tells other robins to keep out. Robins chase off intruders and sometimes fight, and a robin will even attack its own reflection in a window. Males also sing to win a mate."
+    },
+    "why": "A reader who knows flocking American robins could pick the flock or a mate; the stem now says that each robin lives alone, that food is short and that pairing is weeks off, and the flock is changed for a live choice."
+   },
+   {
+    "round": "p2",
+    "from": "148719b885",
+    "was": {
+     "question": "A European robin, a small brown bird with an orange breast, sings from a hedge in an English garden on a cold November morning. The singer is a female. Insects and worms are getting hard to find, and each robin now lives alone. It will be weeks before any of them begin to pair up. Why does she sing?",
+     "answer": "To keep rivals off her patch",
+     "choices": [
+      "To keep rivals off her patch",
+      "To call a mate to her side",
+      "To warn other birds of a cat",
+      "To tell other robins where food is"
+     ],
+     "context": "In autumn and winter each robin, male or female, holds a patch of its own, and its song tells other robins to keep out. Robins chase off intruders and sometimes fight, and a robin will even attack its own reflection in a window. Males also sing to win a mate."
+    },
+    "why": "'each' is too sweeping; 'any of them' is too sweeping"
+   },
+   {
+    "round": "p3",
+    "from": "6528f141ef",
+    "was": {
+     "question": "A European robin, a small brown bird with an orange breast, sings from a hedge in an English garden on a cold November morning. The singer is a female. Insects and worms are getting hard to find, and each robin now lives alone. It will be weeks before robins begin to pair up. Why does she sing?",
+     "answer": "To keep rivals off her patch",
+     "choices": [
+      "To keep rivals off her patch",
+      "To call a mate to her side",
+      "To warn other birds of a cat",
+      "To tell other robins where food is"
+     ],
+     "context": "In autumn and winter a robin, male or female, usually holds a patch of its own, and its song tells other robins to keep out. Robins chase off intruders and sometimes fight, and a robin will even attack its own reflection in a window. Males also sing to win a mate."
+    },
+    "why": "'each' is too sweeping"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that a European robin spends the winter alone and that food is short then (an American reader knows a robin that winters in flocks), and that pairs do not form until later. As told, keeping a flock together fits."
+  },
+  "check": {
+   "of": "d04c8dcb0d63",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ox.ac.uk/node/13669",
+    "https://www.rspb.org.uk/birds-and-wildlife/robin",
+    "https://www.bto.org/volunteer-surveys/gbw/gardens-wildlife/garden-birds/a-z-garden-birds/robin",
+    "https://en.wikipedia.org/wiki/European_robin"
+   ],
+   "note": "Migrants pass through and a few birds share ground, so \"each\" says too much here as it did in the context.",
+   "fix": [
+    [
+     "and each robin now lives alone.",
+     "and most robins now live alone.",
+     "'each' is too sweeping"
     ]
    ]
   }

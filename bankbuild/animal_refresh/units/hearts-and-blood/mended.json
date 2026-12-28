@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the path: a fish's blood goes round in one loop, from the heart to the gills, on to the body and back to the heart. 'Two chambers' alone hints at two kinds of blood, mixed or kept apart, and 'what kind of blood' could mean anything."
+  },
+  "check": {
+   "of": "8b4780d56da0",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fish_physiology",
+    "https://grokipedia.com/page/Circulatory_system"
+   ]
   }
  },
  "9509775814": {
@@ -64,11 +74,44 @@
      "context": "A giraffe's heart weighs up to about 11 kilograms, yet that is only about half of one percent of its body weight, the same share as in other mammals. It does the extra work with extra-thick walls instead, while the thick, tight skin of the giraffe's lower legs keeps the high pressure from pooling blood there."
     },
     "why": "Everything told led to 'twice as heavy', and the answer raised the real question. The ordinary weight is now told, with the old belief, and the question asks how such a heart can push so hard. Key changed."
+   },
+   {
+    "round": "p3",
+    "from": "9509775814",
+    "was": {
+     "question": "A giraffe's brain sits about two metres above its heart. To lift blood that far, the heart must push about twice as hard as the hearts of other mammals of its weight. People long thought that a giraffe must have a giant heart to do it. But when biologists compared the hearts and bodies of 56 giraffes, they found that the heart is no heavier, for the size of the animal, than other mammals' hearts are. How is a giraffe's heart built to push so hard?",
+     "answer": "With thick walls round a small chamber",
+     "choices": [
+      "With thick walls round a small chamber",
+      "With thin walls round a large chamber",
+      "With an extra chamber just for the neck",
+      "With a long tip that reaches into the neck"
+     ],
+     "context": "The walls of a heart are muscle, so thick walls can squeeze hard, and a small chamber gives them less blood to squeeze at once. The longer a giraffe's neck is, the thicker its heart's walls are. The cost is that each beat sends out only a little blood for so big an animal. The whole heart weighs up to about 11 kilograms, about half of one percent of the giraffe's weight, the same share as in other mammals."
+    },
+    "why": "the study's reason: wall tension"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem leads only to 'twice as heavy', and the answer raises the real question. Say that the heart weighs no more for the body than other mammals' do, and ask how it still makes such pressure (thick walls round a small chamber); or say that people had long believed in a giant heart until these were weighed."
+  },
+  "check": {
+   "of": "c14eef6d6629",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://repository.up.ac.za/items/755d5aa6-d343-46ae-b670-bc8cfbb0eae3/full",
+    "https://cob.silverchair.com/jeb/article/219/3/457/16781/The-thick-left-ventricular-wall-of-the-giraffe"
+   ],
+   "fix": [
+    [
+     "a small chamber gives them less blood to squeeze at once",
+     "walls round a small chamber need less strain to push just as hard",
+     "the study's reason: wall tension"
+    ]
+   ]
   }
  }
 }
