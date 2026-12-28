@@ -1,0 +1,74 @@
+{
+ "6f7ff0a29e": {
+  "first": {
+   "question": "Big sagebrush covers the valleys of the Great Basin, across most of Nevada and much of western Utah, and open woods of pinyon pine and juniper climb the slopes of the ranges between them. The valley floors are desert, but the higher the land, the wetter it is. Taking the mountains and the valleys together, in what form does most of the Great Basin's precipitation arrive?",
+   "answer": "As snow in the colder months",
+   "choices": [
+    "As snow in the colder months",
+    "As rain in summer thunderstorms",
+    "As rain in the colder months",
+    "As rain spread evenly through the year"
+   ],
+   "context": "The Great Basin Desert of the valley floors is the coldest of North America's deserts: most of its valleys lie above 3,900 feet, and they get only about 6 to 12 inches of rain and snow a year, the lower valley towns much of it as rain. The ranges get far more, mostly as snow, so most of the Great Basin's precipitation is snow. Afternoon thunderstorms are common in summer, yet at Great Basin National Park June and July are among the driest months, and March the wettest."
+  },
+  "first_hash": "f0818f5887",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f0818f5887",
+    "was": {
+     "question": "Big sagebrush covers the valleys of the Great Basin, across most of Nevada and much of western Utah, and open woods of pinyon pine and juniper climb the slopes of the ranges between them. The valley floors are desert, but the higher the land, the wetter it is. Taking the mountains and the valleys together, in what form does most of the Great Basin's precipitation arrive?",
+     "answer": "As snow in the colder months",
+     "choices": [
+      "As snow in the colder months",
+      "As rain in summer thunderstorms",
+      "As rain in the colder months",
+      "As rain spread evenly through the year"
+     ],
+     "context": "The Great Basin Desert of the valley floors is the coldest of North America's deserts: most of its valleys lie above 3,900 feet, and they get only about 6 to 12 inches of rain and snow a year, the lower valley towns much of it as rain. The ranges get far more, mostly as snow, so most of the Great Basin's precipitation is snow. Afternoon thunderstorms are common in summer, yet at Great Basin National Park June and July are among the driest months, and March the wettest."
+    },
+    "why": "Tells that the country lies high, its winters are cold and its storms come then, so snow follows and summer or winter rain does not."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the Great Basin lies high, that its winters are long and cold, and that its storms blow in from the Pacific mostly in winter; as told, summer thunderstorms or winter rain fit a desert just as well."
+  }
+ },
+ "7e3d3ed9d1": {
+  "first": {
+   "question": "The Colorado River, which carved the Grand Canyon, rises in the Rocky Mountains and runs about 1,450 miles to its delta at the head of the Gulf of California. What happens to the river near its delta in most years?",
+   "answer": "It is used up before it reaches the sea",
+   "choices": [
+    "It is used up before it reaches the sea",
+    "It pours into the gulf through green marshes",
+    "It floods its delta with snowmelt each spring",
+    "It splits into channels that wander to the sea"
+   ],
+   "context": "Dams and canals share out the Colorado's water among the cities and farms of seven states and more than 40 million people, and so little is left that since the 1960s it has rarely reached the sea; the green marshes of its delta have shrunk to about 5 percent of what they were, and its spring floods are held back behind the dams. In the flood year of 1984, and in a planned release in 2014, its water reached the gulf again."
+  },
+  "first_hash": "d2591ae356",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d2591ae356",
+    "was": {
+     "question": "The Colorado River, which carved the Grand Canyon, rises in the Rocky Mountains and runs about 1,450 miles to its delta at the head of the Gulf of California. What happens to the river near its delta in most years?",
+     "answer": "It is used up before it reaches the sea",
+     "choices": [
+      "It is used up before it reaches the sea",
+      "It pours into the gulf through green marshes",
+      "It floods its delta with snowmelt each spring",
+      "It splits into channels that wander to the sea"
+     ],
+     "context": "Dams and canals share out the Colorado's water among the cities and farms of seven states and more than 40 million people, and so little is left that since the 1960s it has rarely reached the sea; the green marshes of its delta have shrunk to about 5 percent of what they were, and its spring floods are held back behind the dams. In the flood year of 1984, and in a planned release in 2014, its water reached the gulf again."
+    },
+    "why": "Key changed from what happens at the mouth to why: the same desert and snow as before shut out the sun, the sand and the ice."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that dams and canals send its water to farms and to cities such as Los Angeles, Phoenix and Las Vegas along the way; the stem speaks only of a river that runs to its delta, and each of the four endings suits that."
+  }
+ }
+}
