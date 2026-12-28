@@ -1,0 +1,168 @@
+{
+ "unit": "new-things-push-out-old",
+ "questions": {
+  "cabd4f25d2": {
+   "verdict": "ok",
+   "blind_pick": "The refrigerators and the ice seller (right), by laying the stem's own meaning on each case: something new that people chose, and something old that ended. The hotel is a fair rival ('destroyed' and 'built').",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The ice seller put out of work stands here in the key and again in the question on Calcutta.",
+     "fix": "Change this key to another new thing, for example 'Families buy cars, and the man who rents out carriages has to close'."
+    }
+   ]
+  },
+  "61b07af0d4": {
+   "verdict": "revise",
+   "blind_pick": "A great deal against a little (right). Two choices say that there was no gain and one says that it came later, and the 90 million tickets rule all three out.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The question rests on something that nothing shows: that people heard 'hardly anything about a gain to the moviegoers'. facts.md has no source for it, and factcheck.json found the opposite (the film companies advertised the gain loudly). The stem itself offers a second explanation as well: the union paid for ads.",
+     "fix": "Ask about what the two groups did, which is on record. Stem: 'Silent films needed live music, so a band or a piano player sat in the theater and played while the film ran. About 22,000 Americans earned their living that way in 1926. Then films came with the voices and the music already on them, and within a few years most of those musicians had lost the work. Their union paid for ads all over the country. One showed an iron man tearing the strings out of a harp while an angel cried. All that time more people were going to the movies: 50 million tickets were sold each week in 1926, and 90 million in 1930. Why did the musicians spend so much to stop the change, while the moviegoers only bought their tickets?' Choices: 'Each musician lost a great deal, and each moviegoer gained a little' (key) / 'The musicians lost right away, and the moviegoers gained years later' / 'The musicians lost real work, and enjoying a film is no real gain' / 'The moviegoers paid for what they got, so they only came out even'. (918 characters; the limit is 930.)"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The one line on tickets answers three choices at once: 'gained nothing', 'no real gain' and 'years later'. The key is what is left standing.",
+     "fix": "In the rewrite above, 'gained nothing' has become 'The moviegoers paid for what they got, so they only came out even', which is a real mistake (a trade leaves nobody better off) and has to be thought about."
+    }
+   ]
+  },
+  "af86f80fff": {
+   "verdict": "revise",
+   "blind_pick": "Worth less, though done as well as ever (right), read off 'went on in the same way' and 'lost more and more of their customers'.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding stands. The stem has already said that clocks grew cheap and that such people lost their customers, so 'What had happened to the work of people like her?' sounds answered before it is asked. 'Others had learned to do it better' can be read as the clocks, and then it is half right.",
+     "fix": "Ask about the worth of her work, and let the two 'same' choices carry the mistakes that people make: that work is worth what is put into it, and that a need which has not changed must pay the same. Stem: 'Mary Smith woke hundreds of workers in East London each morning, for sixpence a week from every one of them. She went from street to street in the dark and shot dried peas at the bedroom windows, and she did not move on until a man showed that he was up. He could be fined if he came late to work. When she began, in the early 1900s, an alarm clock cost a good deal, and he could shut it off and go back to sleep. Then clocks grew cheap, and people who woke others for a living lost more and more of their customers. Mary went on in the same way until 1934. What had happened to the worth of her work to a worker?' Choices: 'It had fallen, though she did it as well as ever' (key) / 'It had fallen, for she no longer did it so well' / 'It was the same, since she did it as well as ever' / 'It was the same, since he still had to be up on time'. (809 characters; the limit is 930.) 'A good deal' in place of 'several days' pay' follows factcheck.json."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'It was worth as much to the workers, but they could no longer pay for it' and 'others had learned to do it better' are not beliefs that a reader of this stem would hold, so it is really a choice between two, and 'went on in the same way' settles that.",
+     "fix": "The same rewrite: only 'she no longer did it so well' falls to a clause."
+    }
+   ]
+  },
+  "a255157188": {
+   "verdict": "revise",
+   "blind_pick": "The operators did worse, the girls as well (right), the girls from 'Offices there were hiring typists' and the operators from little more than a guess: that line fits them as well as it fits the girls.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. Nothing in the stem says why an operator could not take a typist's job as easily as a girl could, so 'The operators did as well, and the girls found work as often' fits all of it. The player is asked to guess what a study found.",
+     "fix": "Give the reason that sets the two apart, and keep the two-by-two. Stem: 'Before telephones had dials, a young woman called an operator answered each caller and joined the two lines by hand. It was one of the most common jobs for young American women. Between 1920 and 1940 the telephone company put in machines, in one city after another, so that callers could dial for themselves. In such a city more than half of these jobs were soon gone. Offices were hiring typists, and restaurants were hiring waitresses, but an operator who went there had to start again at the bottom. Two economists later compared these cities with cities that still had no machines. How were the operators doing ten years on, and how did girls do who grew up after the change?' Choices: 'The operators did worse, but the girls found work as often' (key) / 'The operators did worse, and the girls found work less often' / 'The operators did as well, and the girls found work as often' / 'The operators did as well, but the girls found work less often'. (919 characters; the limit is 930.) The writer must find a source for 'had to start again at the bottom', or word it as plain sense."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'Most of the young operators in such a city lost their jobs at once' sharpens the source. F12 says that the NUMBER of young women working as operators fell by 50 to 80 percent, which counts girls who were never hired; factcheck.json found that few regular workers were dismissed.",
+     "fix": "'In such a city more than half of these jobs were soon gone', as in the rewrite. closing.md leans on the old sentence and must change too."
+    }
+   ]
+  },
+  "7b426d8459": {
+   "verdict": "revise",
+   "blind_pick": "Companies that made no film would sell such cameras (right), because I know what happened. The stem speaks only of Kodak, which invented the thing.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The key is the very fact that the stem left out: that anyone else could build such a camera. A reader asks why Kodak could not keep its own invention to itself. 'People would take fewer pictures as the years went on' cannot be ruled out from the stem either.",
+     "fix": "Tell that fact (F17) and key what follows from it. Stem: 'Steve Sasson, an engineer at Kodak, built a camera in 1975 that used no film. It was as big as a toaster, and it showed rough black-and-white pictures on a television set. Kodak had made photography easy for ordinary families. It sold cameras, but about three quarters of its profit came from film and photo paper, which people bought again and again. By 1989 Sasson and a partner had built a camera without film that was good enough to sell. Sony, which made no film, had shown a camera without film in 1981. Kodak would not sell Sasson's, he was told, because every one that it sold would cost it some sales of film. That was true. What did this reasoning leave out?' Choices: 'Kodak would lose those sales even if it held the camera back' (key) / 'Kodak could earn more by selling cameras than by selling film' / 'Kodak had paid for years of work that would now be wasted' / 'Kodak could ask more for its film to make up for the loss'. (903 characters; the limit is 930.) The wrong choices are now a new thing always earns more, money already spent must be won back, and a loss can be made up with a higher price."
+    },
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "'Kodak could sell it, he was told, but it would not': told by whom?",
+     "fix": "'His bosses told him that Kodak could sell it but would not', if the source bears it."
+    }
+   ]
+  },
+  "21874c9359": {
+   "verdict": "ok",
+   "blind_pick": "A larger share had jobs (right). 'Tens of millions more' tempts until it is set beside twice as many grown people. The idea is needed. The best question in the unit.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "low",
+     "what": "A sharp student can defend 'Tens of millions more grown people had jobs': with a forty-hour week in both years, the total of work did grow. Only the words 'for each person', three sentences back, show that the claim is about work for each.",
+     "fix": "Say what she is testing: 'Nadia wants to know whether there is less work to go around in America than there was, so she compares 1960 with 2023.' And: 'Which of them best shows that there is not?'"
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "'Others have warned of the same thing since then' makes a warning of what Keynes looked forward to (factcheck.json).",
+     "fix": "'Others have said since then that work will run out.'"
+    }
+   ]
+  },
+  "95ef5d501b": {
+   "verdict": "revise",
+   "blind_pick": "A branch with fewer tellers cost less to run (right). It is the only one of the four that is a reason of business.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the one sensible reason. No reader believes that a bank opens branches 'to give work to tellers who had none', and 'A machine could not take in money' is denied outright ('paid out money and took it in'). A player who has never met the idea takes 'cost less'.",
+     "fix": "Keep the stem and the key, and put another reason of business beside it. Change 'A branch was needed to give work to tellers who had none' to 'A branch without a machine was losing its customers to other banks'. That mistake takes a reason to put in a machine for a reason to open more branches. 'Could not take in money' may stay as the one choice that falls to the stem."
+    }
+   ]
+  },
+  "58f79bccf8": {
+   "verdict": "revise",
+   "blind_pick": "The buyers, who would have had less and worse (right). The stem has just said dirty, costly and six weeks against clean, cheap and all year.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key says the stem's own contrast over again. 'Tudor ... nowhere else to sell' is denied by 'Havana and New Orleans', and nothing suggests that the rulers would pay a wage. The writer calls it the easiest of the ten. The belief that makes people shut a port, that the city is richer when its money stays at home, is never offered.",
+     "fix": "Ask whether the city would have gained, and let two choices say yes. Stem: 'The city of Calcutta, in India, had a little ice of its own before 1833. Men up the river set out water in shallow clay pots on cold winter nights and gathered what froze. It was dirty slush, it cost a great deal, and after about six weeks there was no more until the next winter. Then Frederic Tudor of Boston, who already shipped ice from frozen lakes to Havana and New Orleans, began to send it to Calcutta too. It was clean, it came all year, and it cost much less. The men with the clay pots lost their trade. Suppose that the city's British rulers had turned Tudor's ships away to save that trade. Would the city as a whole have been better off?' Choices: 'Yes, since the money paid for ice would have stayed in the city' / 'Yes, since the men would have kept their work and earned as before' / 'No, since people would have had less ice, and worse, for their money' (KEY) / 'No, since the rulers would have had to pay the men a wage'. (905 characters; the limit is 930.) The third choice is the key here; mix the order. 'Much less' in place of 'about half as much' follows factcheck.json."
+    }
+   ]
+  },
+  "d8856b68c4": {
+   "verdict": "revise",
+   "blind_pick": "Shop owners (right), by striking out. No ban, so not the writers or the doctors; less dung fell, so not the sweepers.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding stands. The key names 'shop owners', and the stem has none: it speaks of milk wagons, coal carts and fire engines. Nor does it say why a truck would earn a man more than his horses did, only that it did more in a day.",
+     "fix": "Name the owners in the stem, and add that a truck ate nothing while it stood still; see the rewrite under 'tell'. 'Business owners' in place of 'shop owners' follows factcheck.json, and so must the context."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Each of the three wrong choices falls to a clause (closing.md quotes one for each), so the key is what is left. The surprise of the story, that cleaner streets came from people who were not trying to clean them, stands only in the context.",
+     "fix": "Key that surprise. Stem: 'New York City had about 128,000 horses in 1910. They pulled the wagons of dairies, coal dealers and many other businesses. Each of them dropped about 22 pounds of dung a day. Flies bred in it, and doctors blamed the flies for disease. The city paid men to sweep the streets. A magazine writer said that the horse had no more place in the city, but the city did not ban it. By then a motor truck could do as much work in a day as two and a half horses, and it ate nothing while it stood still. In 1920 only about 56,000 horses were left, and less than half as much dung fell. How had the streets come to be so much cleaner?' Choices: 'Business owners took up trucks to serve their own trade better' (key) / 'Business owners took up trucks to spare the city the dung' / 'Business owners took up trucks because the city made them do it' / 'The city found the money to sweep up after more of the horses'. (865 characters; the limit is 930.) 'To spare the city the dung' is the mistake to test: that a good result must have been somebody's aim."
+    }
+   ]
+  },
+  "9891a975d5": {
+   "verdict": "revise",
+   "blind_pick": "The machines would save more than the idle men's pay (right), from 3 against 150. To see where the saving came from I had to supply for myself that men retire and are not replaced; the stem never says it.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. If no printer is ever dismissed, the owners pay every man and pay for the machines too, so a careful reader sees no saving at all. The answer only raises the real question.",
+     "fix": "Ask that question. Stem: 'Printers at The New York Times set its pages in hot metal, and it was a skilled trade. In 1974 a printer at his machine could set about three lines of type a minute. A new machine could set 150, and it took fewer people to run. But the owners could not bring it in unless the printers' union agreed, and the union had long refused. That summer the printers voted yes, once the owners had promised that no man who already worked there would ever be dismissed, even if there was nothing at all for him to do. So the owners had to buy the machines and go on paying every printer. How could they still hope to save money?' Choices: 'As the men retired, no one would be hired in their place' (key) / 'Each page would now cost them a fiftieth of the old pay' / 'The union would pay the men who had nothing left to do' / 'The men would now set many more pages for the same pay'. (836 characters; the limit is 930.) The key needs its source: factcheck.json has the last man covered by the promise retiring in 2016."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Worth making, for the owners?' with one choice that speaks of saving money gives the key away, and 'nothing at all for him to do' beside 3 lines against 150 answers the breakdowns and the skill that is wanted again.",
+     "fix": "The rewrite above mends this too."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every item of THE CORE is asked, each on its own story, and Schumpeter's name is taught by use. All ten picked right blind, mostly from the words of the stem. The scene reader's two gaps (the operators, the printers) and three thin stems (Mary Smith, Kodak, the horses) are still open: the draft has not changed since he read it. The commonest fault is the last one standing: the stem closes an explanation, and the same explanation is then offered (musicians, Calcutta, horses, printers). The keys for the tellers, the horses and the printers all come down to 'it cost less' or 'it earned more'; the rewrites pull them apart. No question belongs to another grade's unit, and none keys a fact in the overlap file (cooking has Tudor's India, his sawdust, his bartenders and the machines that made ice anywhere; keep the last to the context). factcheck.json also has corrections to the contexts for Kodak, the horses and the printers, to be made in the same pass. Any stem that changes must be read again by a scene reader."
+}

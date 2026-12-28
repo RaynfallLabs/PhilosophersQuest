@@ -1,0 +1,98 @@
+{
+ "unit": "running-a-pizza-shop",
+ "questions": {
+  "6b56dde8a9": {
+   "verdict": "ok",
+   "blind_pick": "No, it still does not depend on how many she sells (right). 'Stays the same over the years' is what the word seems to say, and it is a strong rival. The two months show the idea and do not state it.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "In this unit the person who is quoted is always wrong: the brother here and in the question on Mondays, the cousin with his $160, the manager with the A380. A player can learn that.",
+     "fix": "Let the brother be right here: '\"It is still a fixed cost,\" says her brother. Is he right?' Choices: 'Yes, since it still does not depend on how many pizzas she sells' (key) / 'Yes, since it is the landlord, and not Gina, who sets the rent' / 'No, since a fixed cost is one that stays the same over the years' / 'No, since it has gone up, just as the cost of cheese can'."
+    }
+   ]
+  },
+  "2a37a53094": {
+   "verdict": "ok",
+   "blind_pick": "The boxes (right). More families and the ad are what most people would say, and both change how soon she sells 400, not what the 400 must cover. The flagged echo ('sells', 'less') clears: 'sell' is all through the stem, and the pull of the question is toward more buyers.",
+   "issues": []
+  },
+  "f3f9439bff": {
+   "verdict": "ok",
+   "blind_pick": "Far more, since the bills are paid (right). The cousin's sum is a mistake that people really make, and the two bills must be thought about to see through it.",
+   "issues": []
+  },
+  "382abef5b2": {
+   "verdict": "ok",
+   "blind_pick": "Worse off, since Monday helps to pay the rent (right). '$60 a week better off' is the first guess and is said well. The best question in the unit. It keeps clear of what one more customer costs, as lead_notes.md asks.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The sheet leaves out the gas for the oven, which closing would save and which the question on the two letters does count.",
+     "fix": "'From the day's sales she takes away what the flour, the cheese, the boxes and the gas cost her ...'"
+    }
+   ]
+  },
+  "827ed9ebe3": {
+   "verdict": "ok",
+   "blind_pick": "The dairy's (right). 'Both, since each leaves her less money' is a strong rival, and the rent must be thought through to drop it. The flagged echo ('cheese', 'dairy') clears: the landlord's choice repeats 'rent' in the same way.",
+   "issues": []
+  },
+  "7e3b856a8c": {
+   "verdict": "ok",
+   "blind_pick": "Each loses money (right), from 300 against 400. 'Half of what Gina earned' is the natural first guess.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Each of them loses money from then on' says that it goes on for good, but one of the two will soon close.",
+     "fix": "'Each of them loses money every month' (the question is how they do after that)."
+    }
+   ]
+  },
+  "c7c871a627": {
+   "verdict": "ok",
+   "blind_pick": "The longer train (right), by looking for more done with the same hands, as the oven does. The cheese pulls hard, since it does cost less to make.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The shoemaker is the weak one: he 'asks a little more', which is about a price and not about a cost.",
+     "fix": "'A shoemaker works twice as many hours, and he sells twice as many shoes', the mistake that more is the same as cheaper."
+    }
+   ]
+  },
+  "7da35f02ef": {
+   "verdict": "ok",
+   "blind_pick": "No, the empty seats must be paid for (right). 'Shares its costs among many more seats' is true for each seat and draws the reader who stops there.",
+   "issues": []
+  },
+  "aabc6c1ed1": {
+   "verdict": "revise",
+   "blind_pick": "The nine-inch pizza (right), from 'for the same reason'. Going back over it, counting up gets there with no reason at all: the six-inch is gone, so the next size goes.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The gate's flag is real. The key is the next step in a row that the stem begins ('five sizes', 'six inches across'), and the other three are other kinds of thing. The surprise, that he earned more when he stopped selling what most people bought, is told and not asked, and its reason is told as well.",
+     "fix": "Tell the odd fact and ask for its cause. Stem: 'Tom Monaghan ran a small pizza shop near a college in Michigan in the early 1960s, and he was behind on his bills. He sold pizzas in five sizes and drove them to the students' rooms. Most people bought the smallest, six inches across, which sold for the least. Sunday was his busiest night, and one Sunday he had only half of his help, with more orders than they could fill. So he sold no six-inch pizzas that night, only bigger ones. He took in 50 percent more money than on any night before, Sundays too. The next night he dropped the nine-inch pizza as well. Why did it pay to stop selling what most people bought?' Choices: 'A big pizza took no longer to make and deliver, and it sold for more' (key) / 'A small pizza used up more cheese and dough than people paid for' / 'With half of his help, he had only half as much pay to hand out' / 'With fewer sizes to choose from, more people wanted a pizza'. (871 characters; the limit is 930.) 'More orders than they could fill' needs its source; if there is none, 'and they could not keep up' or 'on his busiest night' must do. 'Took in' keeps half the pay from being a true answer."
+    }
+   ]
+  },
+  "3ff0422da1": {
+   "verdict": "ok",
+   "blind_pick": "Luis in the slow year, Ana in the busy one (right). Both costs must be weighed. The two-by-two is fair.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Who does better in which year?' tells the reader that the two years differ, and so takes away the two choices with 'in both'.",
+     "fix": "'Who does better?' or 'How do the two of them compare?'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "The strongest of the three units: nine of ten stand. Every item of THE CORE is asked, and the case is given in full each time. All ten picked right blind, but by the unit's own ideas and not by striking out, and most have a wrong choice that is a true first guess. The one to rebuild is Monaghan's, where the best fact is told and the smallest one asked. Mondays and the two letters both turn on rent that is owed either way; the scope asks for both, and the deeds differ. Seven of ten stand on Gina, as the scope wants. The person who is quoted is always wrong (see the first question). factcheck.json has one correction to a context, the pay of the train's two people."
+}

@@ -1,0 +1,434 @@
+{
+ "unit": "rivals-and-monopolies",
+ "questions": {
+  "f181304a34": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A monopoly is the only seller in a trade",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Monopoly.html",
+     "note": "'an enterprise that is the only seller of a good or service.'"
+    },
+    {
+     "claim": "Key: the seller that a law protects keeps its hold longest (trash company)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Monopoly.html",
+     "note": "'most important enduring monopolies or near monopolies in the United States rest on government policies.'"
+    },
+    {
+     "claim": "Wrong: theater, hardware store, bakery",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Monopoly.html",
+     "note": "In each the stem leaves the door open to a newcomer; 'if enough rivals enter, their competition will drive prices down and eliminate monopoly power.' Marlow is made up and claims no source."
+    },
+    {
+     "claim": "Context: most monopolies that last are ones a law protects",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Monopoly.html",
+     "note": "Stigler says it of the United States; true as a general line at this grade."
+    }
+   ]
+  },
+  "7774edb503": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Free to join; bought in 2005 for $580 million; sold in 2011 for about $35 million",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Myspace",
+     "note": "The 2011 sum was reported, not published ('approximately $35 million'); 'about' covers it."
+    },
+    {
+     "claim": "About 80 of every 100 American visits to such sites, mid-2006",
+     "result": "ok",
+     "source": "https://www.clickz.com/myspace-rules-the-web/76359/",
+     "note": "Search report only. Hitwise, June 2006: 79.9 percent (Facebook 7.5). Adweek printed 73 percent for the same month, so it is one firm's count."
+    },
+    {
+     "claim": "The Guardian, February 2007: 'Will MySpace ever lose its monopoly?'",
+     "result": "ok",
+     "source": "https://kottke.org/18/03/0031819-from-2007-will-myspace-ev",
+     "note": "Headline and date (February 8, 2007, Victor Keegan) confirmed by several pages that quote it; the Guardian's own page could not be opened."
+    },
+    {
+     "claim": "Facebook passed it in 2008 by one count",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Myspace",
+     "note": "Alexa, April 19, 2008. By unique American visitors it was May 2009, so 'by one count' is needed: keep it."
+    },
+    {
+     "claim": "Key: it could not stop others from building sites",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Monopoly.html",
+     "note": "Rivals were free to enter, and one did."
+    },
+    {
+     "claim": "Wrong: free; a site and not a shop; worth little",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Monopoly.html",
+     "note": "None of the three is part of what a monopoly is, and 'worth little' was not so in 2007."
+    }
+   ]
+  },
+  "290ebd7010": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a high fare draws in a new rival, so the losses are not won back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Predatory_pricing",
+     "note": "Sowell: it 'pays off only if the surviving predator can then raise prices enough to recover the previous losses'; a ruined firm's equipment can be bought up cheaply by others."
+    },
+    {
+     "claim": "Wrong: a rich firm holds out longer; riders must pay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Predatory_pricing",
+     "note": "True of the first stage only. The stem says that the law lets anyone in and that buses are cheap, so the second stage fails."
+    },
+    {
+     "claim": "Wrong: people will stay away from him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Predatory_pricing",
+     "note": "The stem says that many have no other way to get to work."
+    },
+    {
+     "claim": "Sums: loses $3 a rider at $1; at $7 a newcomer clears $3",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Predatory_pricing",
+     "note": "Worked out from the stem's $4 cost. Crane and Dana are made up and claim no source."
+    }
+   ]
+  },
+  "b7c53fe65f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Big makers from Europe AND JAPAN sent men to the 1924 Geneva meeting, and agreed the rule there",
+     "result": "uncertain",
+     "source": "https://spectrum.ieee.org/the-great-lightbulb-conspiracy",
+     "note": "Small. The meeting was December 23, 1924. The IEEE page names Osram, Philips, Compagnie des Lampes and General Electric for that day; Tokyo Electric is listed as a member, but no page says that it sent a man. The 1,000-hour standard was 'codified' by early 1925. Fix: 'In 1924 big makers of light bulbs from Germany, the Netherlands, France and other countries met in Geneva, Switzerland, and formed a group. ... The group agreed that each firm would now sell bulbs that burned for about 1,000 hours.'"
+    },
+    {
+     "claim": "Bulbs had often burned for 1,500 hours or more; new standard about 1,000; fines for lasting too long",
+     "result": "ok",
+     "source": "https://spectrum.ieee.org/the-great-lightbulb-conspiracy",
+     "note": "1,500 to 2,000 hours before. Grokipedia and Wikipedia agree on the 1,000 hours and the fines."
+    },
+    {
+     "claim": "A shorter life gave a bit more light",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phoebus_cartel",
+     "note": "Same power, more light; the British commission of 1951 called 1,000 hours a compromise."
+    },
+    {
+     "claim": "Key: alone, a firm would have lost buyers to longer-lasting bulbs",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Cartels.html",
+     "note": "Follows from rivalry; it is why the makers needed an agreement."
+    },
+    {
+     "claim": "Wrong: gas lamps; others would copy; too few bulbs",
+     "result": "ok",
+     "source": "https://spectrum.ieee.org/the-great-lightbulb-conspiracy",
+     "note": "No source shows any of them; the members were the largest makers in the world."
+    },
+    {
+     "claim": "Context: called Phoebus; a quarter more bulbs over four years",
+     "result": "ok",
+     "source": "https://spectrum.ieee.org/the-great-lightbulb-conspiracy",
+     "note": "335.7 million (1926-27) to 420.8 million four years later = 1.25."
+    }
+   ]
+  },
+  "816d4f1d96": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'Nobody punished a member that broke its word'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/1980s_oil_glut",
+     "note": "Too strong. OPEC itself 'does not punish members for non-compliance' (Wikipedia, OPEC), but in 1985-86 Saudi Arabia, tired of the cheating, 'decided to punish the undisciplined OPEC countries' by pumping at full capacity, and that is the very price fall in this question's context. Fix: 'The group had no fine or other penalty for a member that broke its word.'"
+    },
+    {
+     "claim": "Limits on each member from 1982",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/1A35BB1511789C7AEC0F36AAAAD2C188/core-reader",
+     "note": "'OPEC began to assign formal production quotas only in 1982.'"
+    },
+    {
+     "claim": "Key: one small cheat earns more; if all cheat, all earn less",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OPEC.html",
+     "note": "'each member of OPEC has an incentive to sell more than its quota'. The second half follows from the stem's line that people do not buy a great deal more when oil is cheaper, and 1986 shows it."
+    },
+    {
+     "claim": "Wrong: the other three pairs",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OPEC.html",
+     "note": "Each has at least one half wrong under the stem's terms."
+    },
+    {
+     "claim": "Context: over its limit 96 percent of the time, 1982 to 2009",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/1A35BB1511789C7AEC0F36AAAAD2C188/core-reader",
+     "note": "'the organization as a whole overproduced a staggering 96 percent of the time.'"
+    },
+    {
+     "claim": "Context: 1986, more oil sold, price down about half, $77 billion in place of $132 billion",
+     "result": "ok",
+     "source": "https://archives.mees.com/issues/1204/articles/42452",
+     "note": "$27.53 to $14.38 (Econlib table). Exports worth $77.1bn against $132bn, 'despite' a rise in production and exports."
+    }
+   ]
+  },
+  "64b6c101ce": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "36 cents, 49 cents, about thirty German firms, uses of bromine",
+     "result": "ok",
+     "source": "https://fee.org/articles/herbert-dow-and-predatory-pricing/",
+     "note": "All confirmed; Wikipedia and the Mackinac Center agree."
+    },
+    {
+     "claim": "England in 1904; the threat; 15 cents in the United States, below cost",
+     "result": "ok",
+     "source": "https://fee.org/articles/herbert-dow-and-predatory-pricing/",
+     "note": "Hermann Jacobsohn of the Bromkonvention gave the warning. A trade paper (ICIS, search report) has potassium bromide cut from 30 to 15 cents and 40 held in Europe: same shape, other sums."
+    },
+    {
+     "claim": "Key: he bought up the cheap bromine and sold it in Europe",
+     "result": "ok",
+     "source": "https://fee.org/articles/herbert-dow-and-predatory-pricing/",
+     "note": "'hundreds of thousands of pounds', repackaged and sold at 27 cents, Germany included. Grokipedia and Wikipedia agree; all lean on the same account."
+    },
+    {
+     "claim": "Wrong: cut his price in America",
+     "result": "ok",
+     "source": "https://fee.org/articles/herbert-dow-and-predatory-pricing/",
+     "note": "Dow himself: 'instead of meeting it, we pulled out of the American market altogether.'"
+    },
+    {
+     "claim": "Wrong: shut his plant; joined at 49 cents",
+     "result": "ok",
+     "source": "https://fee.org/articles/herbert-dow-and-predatory-pricing/",
+     "note": "He used 'all our production' for foreign orders, and sold at 27 cents."
+    },
+    {
+     "claim": "Context: the Germans cut again; terms after four years",
+     "result": "ok",
+     "source": "https://fee.org/articles/herbert-dow-and-predatory-pricing/",
+     "note": "12, then 10.5 cents; war of 1904 to 1908. ICIS puts the talks in 1907."
+    }
+   ]
+  },
+  "c0beaab85f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'The law already forbade such companies'",
+     "result": "error",
+     "source": "https://hallapproved.com/ma/cases/federal/district/1844/8659087",
+     "note": "Not so as the judges read it in 1843 and 1844. United States v. Kimball (Boston, April 1844): sending letters from Boston to New York with a railroad passenger broke neither the act of 1825 nor that of 1827; verdict for the defendant. United States v. Adams (New York, 1843) also went for the defendants (https://hallapproved.com/ny/cases/federal/district/1843/8658310/). The American Philatelic Society says of Spooner's own case that a passenger who carried letters did not break 'the postal laws of the time' (https://stamps.org/news/news-archives/c/collecting-insights/cat/postal-history/post/competition-before-the-monopoly). Congress wrote the act of 1845 to close that gap. Fix: 'The Post Office said that the law forbade such companies, but judges found that the old law did not reach a man who carried letters as a passenger on a train. A committee of the Senate thought that no more than half of the country's letters went by the Post Office.' Then: 'In 1845 Congress passed a harsher law that did forbid them. Officials said that such carriers were very hard to catch.'"
+    },
+    {
+     "claim": "Context: 'People had shown that they would go around a law'",
+     "result": "error",
+     "source": "https://hallapproved.com/ma/cases/federal/district/1844/8659087",
+     "note": "Falls with the line above. Fix: 'People had shown that they would go around the Post Office to save more than two thirds of the price.' (5 against 18 3/4 cents saves 73 percent.)"
+    },
+    {
+     "claim": "18 3/4 cents Boston to New York; Spooner's 5 cents; others too",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/American_Letter_Mail_Company",
+     "note": "Stamps 'twenty for a dollar'. USPS rate table: 18 3/4 cents for 150 to 400 miles."
+    },
+    {
+     "claim": "A Senate committee: no more than half of the letters",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/27196/pg27196-images.html",
+     "note": "February 22, 1844: 'not more than, if as much as one half the correspondence of the country passes through the mails.'"
+    },
+    {
+     "claim": "Spooner and some of his men arrested; the companies went on",
+     "result": "ok",
+     "source": "https://fee.org/articles/lysander-spooner-the-anarchist-who-single-handedly-took-on-the-us-post-office/",
+     "note": "About March 30, 1844; the independents ran until June 30, 1845."
+    },
+    {
+     "claim": "1845: harsher law and five cents; 1851: cut again",
+     "result": "ok",
+     "source": "https://about.usps.com/who/profile/history/domestic-letter-rates-1792-1863.htm",
+     "note": "5 cents to 300 miles from July 1, 1845; 3 cents prepaid from July 1, 1851."
+    },
+    {
+     "claim": "Key: at the old price many would have gone on using the companies",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/27196/pg27196-images.html",
+     "note": "The Senate committee laid the loss of letters to dislike of the rates; the Postmaster General in 1845: 'The department has no power to suppress it', with proof 'almost impossible, conviction rare'. Private expresses still ran in 1847. The key stands with the fixed stem."
+    },
+    {
+     "claim": "Wrong: the Post Office was earning more than it spent",
+     "result": "ok",
+     "source": "https://about.usps.com/who/profile/history/universal-service-postal-monopoly-history.htm",
+     "note": "Its income 'had not met expenses for seven years running.'"
+    },
+    {
+     "claim": "Wrong: far-off towns to pay less; to raise the price again later",
+     "result": "ok",
+     "source": "https://about.usps.com/who/profile/history/universal-service-postal-monopoly-history.htm",
+     "note": "Letters beyond 300 miles cost 10 cents, twice as much; the price went down again in 1851."
+    },
+    {
+     "claim": "Context: why Congress shut them out; six times the price of a stamp today",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/39/601",
+     "note": "Paid at least six times the first-ounce rate; heavy and urgent letters are apart, so keep the word 'ordinary'."
+    }
+   ]
+  },
+  "30a68acc92": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "'In the 1940s most Americans rented their telephones from one company'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Telephone_in_United_States_history",
+     "note": "Small. In 1945 only 45 percent of American homes had a telephone, so 'most Americans' did not rent one. The Bell System did own most of the service, and it leased its telephones. Fix: 'In the 1940s most Americans who had a telephone rented it from one company, ...'"
+    },
+    {
+     "claim": "The cup, the rule, the government's approval, the repairmen's warnings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hush-A-Phone",
+     "note": "FCC ruled for AT&T in 1955, fearing 'a general deterioration of the quality' of service; repairmen warned customers in the late 1940s."
+    },
+    {
+     "claim": "The maker went to court; the judges threw out the ban in 1956",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hush-A-Phone_Corp._v._United_States",
+     "note": "D.C. Circuit, November 8, 1956. Hush-A-Phone was the petitioner (the Wikipedia page's line that AT&T sued is a slip)."
+    },
+    {
+     "claim": "Cupping the hand did much the same",
+     "result": "ok",
+     "source": "https://www.sparkmuseum.org/?p=2539",
+     "note": "AT&T itself told callers to cup their hands."
+    },
+    {
+     "claim": "Key: a way in for other firms' inventions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carterfone",
+     "note": "1956 allowed things fastened on; 1968 allowed electrical connection; answering machines, fax machines and modems followed."
+    },
+    {
+     "claim": "Wrong: own a telephone; pick another firm for calls; stop AT&T from listening",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carterfone",
+     "note": "The ruling did none of these; renting went on, and the cup kept out people nearby."
+    },
+    {
+     "claim": "Context: the answering machine of 1934, put away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Answering_machine",
+     "note": "Clarence Hickman, Bell Laboratories; 'kept under wraps for years for fear that an answering machine would result in fewer telephone calls.' Gizmodo (Tim Wu) agrees."
+    }
+   ]
+  },
+  "720652f047": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Los Angeles to Las Vegas cost more than Los Angeles to San Francisco in 1974",
+     "result": "ok",
+     "source": "https://www.econlib.org/archives/2009/08/kennedy_and_air.html",
+     "note": "'their air fare to Las Vegas was much higher than the fare between L.A. and San Francisco.' One man's telling (David Henderson), and no fare table was found, but it fits the wider record: fares inside California were about half of those on like routes between states (Hoover Institution: https://www.hoover.org/research/unpredictability-deregulation-case-airlines)."
+    },
+    {
+     "claim": "The board approved every fare between states and chose who flew",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/AirlineDeregulation.html",
+     "note": "'The CAB had to approve every fare'; it controlled entry and exit too."
+    },
+    {
+     "claim": "More than 75 airlines asked since 1950, all turned down",
+     "result": "ok",
+     "source": "https://yesterdaysairlines.com/united-states/",
+     "note": "'over 75 ... and not one had been approved'. The Heritage Foundation counts 79 (search report)."
+    },
+    {
+     "claim": "No say inside one state; PSA only in California, and the biggest there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pacific_Southwest_Airlines",
+     "note": "The board 'had no say'; 70 percent of the traffic inside California in a 1972 lawsuit; it first left the state in December 1978."
+    },
+    {
+     "claim": "Wrong: San Francisco dearer (longer; no board); Las Vegas dearer because of the state line",
+     "result": "ok",
+     "source": "https://www.econlib.org/archives/2009/08/kennedy_and_air.html",
+     "note": "The fare ran against the miles; rivals, and not a border, made the difference."
+    },
+    {
+     "claim": "Context: the couple with the map",
+     "result": "ok",
+     "source": "https://www.econlib.org/archives/2009/08/kennedy_and_air.html",
+     "note": "Confirmed. In his 2017 telling (Regulation, search report) the flight itself was bound for Palm Springs; the two fares compared are the same. 'A couple on a flight from Los Angeles' would suit both."
+    }
+   ]
+  },
+  "19b75e17de": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'Only two airlines flew between Dublin, in Ireland, and London in 1985'",
+     "result": "error",
+     "source": "https://www.danairremembered.com/1980s.php",
+     "note": "False. A third, the British airline Dan-Air, flew Dublin to London (Gatwick) from 1982 (https://en.wikipedia.org/wiki/Dan-Air) with six return flights a week before March 1986; it left the route in April 1990 (https://eur-lex.europa.eu/eli/dec/1992/213/oj/eng). Fix: 'In 1985 the two big airlines between Dublin, in Ireland, and London were British Airways and Aer Lingus, which the Irish government owned. The two governments kept nearly all other airlines out, to keep their own safe.'"
+    },
+    {
+     "claim": "Ordinary ticket more than 200 pounds; Ryanair, May 1986, two planes of 46 seats, 99 pounds",
+     "result": "ok",
+     "source": "https://www.rte.ie/archives/2016/0519/789555-ryanair-now-flying-to-luton",
+     "note": "May 23, 1986; 99 against 209. Cheaper tickets with conditions existed (94 to 104 pounds in 1985), so keep 'ordinary'."
+    },
+    {
+     "claim": "Most people who crossed went by boat",
+     "result": "ok",
+     "source": "https://archive.oireachtas.ie/1989/REPORT_09051989_1.html",
+     "note": "Air had 41 percent of the market in the year to July 1986."
+    },
+    {
+     "claim": "Key: Aer Lingus cut its fares and carried more people",
+     "result": "ok",
+     "source": "https://archive.oireachtas.ie/1989/REPORT_09051989_1.html",
+     "note": "Ryanair's coming 'required a dramatic programme of fare reductions', and Aer Lingus 'captured a significant proportion of the additional market'; about 2.67 million passengers in 1987/88. It told a committee that its 1986 cut raised its traffic by 25 to 30 percent (https://archive.oireachtas.ie/1987/APPENDIX_19870116_5.html)."
+    },
+    {
+     "claim": "Wrong: the other three pairs",
+     "result": "ok",
+     "source": "https://archive.oireachtas.ie/1989/REPORT_09051989_1.html",
+     "note": "Each has a half that is false."
+    },
+    {
+     "claim": "Context: fares down by more than half on the first day",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/opinion/proud-day-for-democracy-opened-the-skies-for-irish-aviation-1.792506",
+     "note": "'fares fell by more than half on the first day of competition.'"
+    },
+    {
+     "claim": "Context: 65 percent more people in 1987 than in 1985",
+     "result": "ok",
+     "source": "https://www.independent.org/pdf/tir/tir_07_4_burnham.pdf",
+     "note": "Search report: Burnham gives 65 percent, Barrett 64.9."
+    },
+    {
+     "claim": "Context: about 2.2 million a year to nearly 2.7 million; many had gone by boat before",
+     "result": "ok",
+     "source": "https://archive.oireachtas.ie/1989/REPORT_09051989_1.html",
+     "note": "2.2 million in 1984 (Irish Times; Barrett has 2.3 for 1985) and 2.67 million in 1987/88. Air's share rose from 41 to over 55 percent by July 1988."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Pages read on 2026-12-28. 5 ok, 3 error, 2 uncertain; every key stands. The fixes are to stem lines, and Spooner's context changes with its stem. Marked 'search report' where the page itself refused or was a PDF that could not be read. Facts sheet lines to mend: F22 (the law of 1792 did not settle the matter: see Kimball and Adams), F35 (Dan-Air), F14 (Saudi Arabia in 1985-86)."
+}
