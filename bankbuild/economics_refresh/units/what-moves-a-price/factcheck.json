@@ -1,0 +1,506 @@
+{
+ "unit": "what-moves-a-price",
+ "questions": {
+  "501480d54f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: price up and more sold together means that buyers came (the ferry)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "The page's table: demand up, both price and quantity rise. The boats can fish more when it pays, as the key needs."
+    },
+    {
+     "claim": "Wrong: the storm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "Less supply: price up, less sold. The stem has twice as many pounds."
+    },
+    {
+     "claim": "Wrong: the new net",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "More supply: more sold, price down. The stem has a higher price."
+    },
+    {
+     "claim": "Wrong: the doctor's warning",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "Fewer buyers: both fall."
+    },
+    {
+     "claim": "Context",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "Each case agrees with the table. Ines and the island are made up, no source claimed."
+    }
+   ]
+  },
+  "cf7863cc27": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "About one in ten of the country's egg-laying hens was lost in 2022",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/16160/000156276222000495/exhibit991.htm",
+     "note": "43.3 million layers lost. That is 11 percent of all 392 million layers on January 1, 2022 (USDA, search report), or 13 percent of the 326 million that lay eggs for eating. 'More than one in ten' would be true on both counts; 'about' stands."
+    },
+    {
+     "claim": "The biggest egg company lost none of its own",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/16160/000156276222000495/exhibit991.htm",
+     "note": "'Largest producer and distributor of fresh shell eggs in the United States'; no positive tests at owned or contracted farms as of December 28, 2022."
+    },
+    {
+     "claim": "Sold a dozen for $2.88, against $1.15 a year before",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/16160/000156276222000495/exhibit991.htm",
+     "note": "$2.883 and $1.151, ordinary (conventional) eggs, quarter to late November 2022."
+    },
+    {
+     "claim": "Feed cost more, so 'an ordinary dozen' cost it about 19 cents more to produce",
+     "result": "uncertain",
+     "source": "https://www.sec.gov/Archives/edgar/data/16160/000156276222000497/calm2023q2.htm",
+     "note": "The rise of $0.193 (22.0 percent), mainly from feed, is one figure for the whole company's 'farm production costs per dozen produced'. The company also produces costlier specialty eggs, and nothing read says that ordinary eggs alone rose by 19 cents. Fix: drop 'ordinary' ('so a dozen cost it about 19 cents more to produce, on average'). The answer does not change."
+    },
+    {
+     "claim": "Key: eggs were too plentiful the year before to bring $2.88",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/16160/000156276222000497/calm2023q2.htm",
+     "note": "The filing lays the higher price primarily to 'decreased supply caused by the HPAI outbreak combined with good customer demand'."
+    },
+    {
+     "claim": "Wrong: it did not occur to them to ask",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/16160/000156276222000497/calm2023q2.htm",
+     "note": "Most ordinary eggs are priced by formulas tied to the wholesale market, not by what the seller thinks to ask."
+    },
+    {
+     "claim": "Wrong: they would have lost money on every dozen",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/16160/000156276222000495/exhibit991.htm",
+     "note": "Net income that quarter was $198.6 million; the cost rose 19 cents and the price $1.73."
+    },
+    {
+     "claim": "Wrong: what a dozen is really worth",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/APU0000708111",
+     "note": "The shop price was $1.79 in December 2021, $4.82 in January 2023 and $2.04 in August 2023: no one true price."
+    },
+    {
+     "claim": "Context: the price came down again in 2023",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/APU0000708111",
+     "note": "$4.82 in January to $2.04 in August. The Department of Agriculture expected the fall as flocks were rebuilt."
+    }
+   ]
+  },
+  "b44acdfa80": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cartier gave two strings of pearls and $100 for a mansion in New York about 1917",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cartier_Building",
+     "note": "July 1917, $100 and a double strand of 128 pearls; Doyle sets the story in 1916. 'About 1917' covers both."
+    },
+    {
+     "claim": "Hundreds of wild oysters opened to find one pearl",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pearl",
+     "note": "'Many hundreds' must be opened to find even one wild pearl."
+    },
+    {
+     "claim": "Mikimoto and others had learned by then to farm pearls with a bead; sold all over the world in the 1920s for far less",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cultured_pearl",
+     "note": "Round ones by 1916 (Mise earlier), sold from 1921, exported by the early 1920s; 'cheaper Japanese cultured pearls flooded the market'. A piece of the oyster's mantle goes in with the bead: a fair simplification. No page read gives a 1920s price beside the divers' price."
+    },
+    {
+     "claim": "A farmed pearl is real, and hardly anyone can tell by looking",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cultured_pearl",
+     "note": "The two can be 'remarkably similar'; X-rays are the sure test. A French court also held them genuine (search report)."
+    },
+    {
+     "claim": "The divers found no more than before",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pearl_hunting",
+     "note": "The Persian Gulf's divers fell from about 60,000 in the 1920s to 6,000 by 1944."
+    },
+    {
+     "claim": "Key: the price fell, since most buyers were as happy with the other kind",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cultured_pearl",
+     "note": "By 1930 prices of natural pearls 'had plummeted' as the cheaper ones flooded in; Doyle: 'a collapse of natural pearl prices'. The Depression cut buying too (Grokipedia, Pearl hunting), but no choice offers it."
+    },
+    {
+     "claim": "Wrong: held steady; rose",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pearl_hunting",
+     "note": "They fell by more than 90 percent."
+    },
+    {
+     "claim": "Wrong: fell because a diver could find one with less work",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pearl_hunting",
+     "note": "Farming did nothing for the diver's work."
+    },
+    {
+     "claim": "Context: priced at a million dollars or more; sold in 1957 for less than $200,000",
+     "result": "ok",
+     "source": "https://doyle.com/story/mrs-plants-pearls/",
+     "note": "$1.5 million (Doyle) or $1 million (Wikipedia); $165,000 on January 23, 1957 (others $151,000 to $181,000)."
+    }
+   ]
+  },
+  "cc2c8f998d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sideways came out in 2004, was a great hit, and Miles loves Pinot Noir and will not drink Merlot",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sideways",
+     "note": "October 22, 2004; $109.7 million on a budget of $16 million."
+    },
+    {
+     "claim": "Merlot then sold for a little less, and the shops sold a little less of it",
+     "result": "ok",
+     "source": "https://www.marketpour.com/features/article/61265/The-Sideways-Effect/",
+     "note": "'A small decrease in both price and sales volume'; about 2 percent less sold from January 2005 through 2008 (KPBS). Food stores alone were flat in 2005 (7.75 to 7.8 million cases, NBC), so 'in the next years' is right and 'the next year' would not be."
+    },
+    {
+     "claim": "Pinot Noir cost more than before",
+     "result": "ok",
+     "source": "https://www.marketpour.com/features/article/61265/The-Sideways-Effect/",
+     "note": "Its price rose from 2005 and its sales grew."
+    },
+    {
+     "claim": "Merlot was as good as ever",
+     "result": "ok",
+     "source": "https://www.kpbs.org/news/2017/07/05/the-sideways-effect-how-a-wine-obsessed-film",
+     "note": "No page measures it and none says that it got worse; it stands as the stem's premise."
+    },
+    {
+     "claim": "Key: with a huge harvest and no film, people would have bought more Merlot",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "More supply: lower price, more sold."
+    },
+    {
+     "claim": "Wrong: nothing; growers paid more for the grapes; Pinot Noir up even more",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "The amount sold would differ; a glut lowers what grapes bring; cheaper Merlot would if anything draw buyers from Pinot Noir."
+    },
+    {
+     "claim": "Context: Merlot grew cheaper and sold less, so the buyers had gone, many to Pinot Noir",
+     "result": "ok",
+     "source": "https://www.marketpour.com/features/article/61265/The-Sideways-Effect/",
+     "note": "Merlot's price had been slipping since 2003, from overplanting (KPBS), but a glut alone would have raised the amount sold, so the inference holds. The context does not say that the film was the only cause."
+    }
+   ]
+  },
+  "309a1d9303": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Astor wrote from Paris in 1832 that they 'make hats of silk in place of Beaver'",
+     "result": "ok",
+     "source": "https://fee.org/articles/john-jacob-astor-and-the-fur-trade-testing-the-role-of-government/",
+     "note": "'As Astor noted from Paris in 1832, they make hats of silk in place of Beaver.' A second page has the fuller letter, August 1832: https://electricscotland.com/history/articles/american_fur.htm"
+    },
+    {
+     "claim": "Two years later he sold his fur company",
+     "result": "ok",
+     "source": "https://fee.org/articles/john-jacob-astor-and-the-fur-trade-testing-the-role-of-government/",
+     "note": "1834; the Encyclopedia of the Great Plains agrees."
+    },
+    {
+     "claim": "By 1832 beavers were growing scarce; by 1840 the trappers found fewer than ever",
+     "result": "ok",
+     "source": "https://museumofthemountainman.com/?p=22363",
+     "note": "Jedediah Smith in 1830: 'nearly exhausted of beavers'; 'very scarce' in 1839. Utah history: a trapper's yearly take had fallen from 400 or 500 pounds to 150."
+    },
+    {
+     "claim": "A pound had once brought $4 to $6, and by 1840 $1 or $2",
+     "result": "ok",
+     "source": "https://www.historytogo.utah.gov/traders/",
+     "note": "Both figures are there as stated. Ruxton in the 1840s also has it falling to one dollar (search report)."
+    },
+    {
+     "claim": "Key: the buyers had gone away even faster than the beavers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "Less supply alone lifts the price; it fell, so demand fell by more. The Encyclopedia of the Great Plains lays the fall to silk."
+    },
+    {
+     "claim": "Wrong: beavers faster; the same rate; the trappers asked for less",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "The first would raise the price, the second leave it about the same, and a seller with less to sell has no reason to ask less."
+    },
+    {
+     "claim": "Context: most trappers gave it up",
+     "result": "ok",
+     "source": "https://www.historytogo.utah.gov/traders/",
+     "note": "'By 1840, perhaps only 50 to 75 trappers remained in the West.'"
+    },
+    {
+     "claim": "Context: one historian says that the beaver might have died out",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/magazines/conservationist/1997-02/beavers-boomtown-remembering-st-louis-fur-trade",
+     "note": "Fred Fausz, a history professor at the University of Missouri-St. Louis: 'had demand for beaver pelts not declined, the American beaver might have gone extinct'. Given as one man's view, which is right."
+    }
+   ]
+  },
+  "cc435652f2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Gasoline went from about three dollars to about four, summer 2007 to summer 2008",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/GASREGM",
+     "note": "Regular: $3.06 and $2.97 in June and July 2007; $4.05 and $4.06 in June and July 2008."
+    },
+    {
+     "claim": "A big SUV burns about twice as much as a small car",
+     "result": "ok",
+     "source": "https://fueleconomy.gov/feg/bymake/Honda2005.shtml",
+     "note": "Civic 29 to 30 miles a gallon, Tahoe 15 to 16 (search report)."
+    },
+    {
+     "claim": "Key: far more people are giving up big cars for small ones; $3,000 is a likely size",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/id/wbna25887847",
+     "note": "Used full-size SUVs at auction down $3,167 in a year, to $10,507, as demand for them collapsed with $4 gasoline. Ed's own trade is made up."
+    },
+    {
+     "claim": "Wrong: the dealer has to make a profit",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/id/wbna25887847",
+     "note": "True, but as true in 2007, so it cannot explain the change."
+    },
+    {
+     "claim": "Wrong: the small car costs more to drive than it did",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/GASREGM",
+     "note": "True, but the SUV's cost rose about twice as far, so by itself this would not make the small car dearer against the SUV."
+    },
+    {
+     "claim": "Wrong: Ed needs it more",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/id/wbna25887847",
+     "note": "One buyer's need does not set what every dealer in town asks."
+    },
+    {
+     "claim": "Context: big SUVs lost almost a quarter of their price in a year; small cars went up",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/news/amp/wbna24757354",
+     "note": "23.2 percent (NBC, June 2008); small used cars up 2 to 7 percent."
+    }
+   ]
+  },
+  "1f42140177": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The 2012 drought withered pasture and corn, and corn leaped",
+     "result": "ok",
+     "source": "https://www.purdue.edu/newsroom/archive/releases/2012/Q3/reduced-cattle-herd-could-mean-bigger-profits-starting-late-2013.html",
+     "note": "Up 60 percent from the middle of June; 82 to 92 percent of pasture in eight states poor or very poor; 'forced many producers to start culling their herds'."
+    },
+    {
+     "claim": "In 2013 rain returned, and by the end of the year corn was cheap again",
+     "result": "ok",
+     "source": "https://www.eia.gov/todayinenergy/detail.php?id=14171",
+     "note": "About $7.50 a bushel to below $4.50, January to November 2013."
+    },
+    {
+     "claim": "Beef went on climbing through 2013 and 2014",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/APU0000703112",
+     "note": "Ground beef $3.08 in December 2012, $3.46 in December 2013, $4.16 in December 2014."
+    },
+    {
+     "claim": "Families were not eating any more beef",
+     "result": "ok",
+     "source": "https://ers.usda.gov/data-products/charts-of-note/77663",
+     "note": "About 5 percent less a person from 2011 to 2014."
+    },
+    {
+     "claim": "Key: ranchers had fewer young cattle to sell",
+     "result": "ok",
+     "source": "https://ers.usda.gov/data-products/charts-of-note/77663",
+     "note": "Record prices 'primarily due to drought impacts on U.S. cattle inventories'. Ranchers also kept some heifers back to rebuild, which works the same way."
+    },
+    {
+     "claim": "Wrong: still selling off more cattle than usual",
+     "result": "ok",
+     "source": "https://ers.usda.gov/data-products/charts-of-note/77051",
+     "note": "The extra slaughter was the first effect, and it held prices down."
+    },
+    {
+     "claim": "Wrong: losses to win back; stores slow to notice",
+     "result": "ok",
+     "source": "https://ers.usda.gov/data-products/charts-of-note/77663",
+     "note": "Neither is a cause given; a slow store would hold a price, not raise it for two years."
+    },
+    {
+     "claim": "Context: smallest herd since 1951",
+     "result": "ok",
+     "source": "https://www.thecattlesite.com/news/45107/lowest-cattle-numbers-since-1951",
+     "note": "87.73 million on January 1, 2014, 'the lowest January cattle inventory since 1951'."
+    },
+    {
+     "claim": "Context: one calf a year; more than a year to grow up",
+     "result": "ok",
+     "source": "https://www.fb.org/intel/markets/beef-production-101",
+     "note": "283 days, a yearly calf, to the feedlot at about 18 months."
+    },
+    {
+     "claim": "Context: ground beef about $3 in the middle of 2012, more than $4 at the end of 2014",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/APU0000703112",
+     "note": "$3.01 in June 2012; $4.16 in December 2014."
+    }
+   ]
+  },
+  "100ceea7ae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The two rumors",
+     "result": "ok",
+     "source": "https://rfa.org/english/news/china/nuclear-03172011153720.html",
+     "note": "Iodine in salt against radiation, and radiation spoiling salt from the sea."
+    },
+    {
+     "claim": "More than four fifths of China's salt was made far from the sea, and there was plenty",
+     "result": "ok",
+     "source": "https://rfa.org/english/news/china/nuclear-03172011153720.html",
+     "note": "'China produces more than 80 percent of its salt in inland areas'; capacity over 80 million tons, about 8 million tons eaten a year."
+    },
+    {
+     "claim": "On March 17 people bought more than they usually did in two weeks",
+     "result": "ok",
+     "source": "https://www.ntdtv.com/gb/2011/03/21/a507910.html",
+     "note": "Equal to 24 ordinary days across the country."
+    },
+    {
+     "claim": "In some cities the price leaped to five times the old one or more",
+     "result": "ok",
+     "source": "https://rfa.org/english/news/china/nuclear-03172011153720.html",
+     "note": "1 yuan to 10 in Hangzhou; China Daily has five-fold or ten-fold in some cities (search report)."
+    },
+    {
+     "claim": "Within days the rumors had died and shops and prices were back to normal",
+     "result": "ok",
+     "source": "https://www.yicai.com/news/711564.html",
+     "note": "The Ministry of Commerce: the rush had subsided and 'market order has returned to normal'; calm by March 20. That article gives no price figure; a Sichuan report has most prices steady at 1.0 to 1.2 yuan (page badly encoded)."
+    },
+    {
+     "claim": "Key: many families had no need to buy any",
+     "result": "ok",
+     "source": "https://www.yicai.com/news/711564.html",
+     "note": "Follows from the stem. Sales fell 46 to 72 percent in a day in four places as the rush ended. No figure for April 2011 was found, and the stem asks only what was 'most likely'."
+    },
+    {
+     "claim": "Wrong: as much as in any month; more; too afraid of salt",
+     "result": "ok",
+     "source": "https://www.yicai.com/news/711564.html",
+     "note": "The salt at home comes first; the price was only back to its old level; the rumors had died, and the stem says that people ate as much as ever."
+    },
+    {
+     "claim": "Context: 50 bags, enough for about four years; shops would not take salt back",
+     "result": "ok",
+     "source": "https://www.ntdtv.com/gb/2011/03/21/a507910.html",
+     "note": "The 50 bags and the refusals are here ('merchants refused'); the four years is in http://msn.finance.sina.com.cn/cjyw/20110320/080919456.html"
+    }
+   ]
+  },
+  "860f00f6b8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ten to twelve weeks to bloom after cutting back; up to three times as many as usual",
+     "result": "ok",
+     "source": "https://www.foxbusiness.com/features/why-roses-cost-more-on-valentines-day",
+     "note": "Both as stated."
+    },
+    {
+     "claim": "Colombia and Ecuador send most of the roses sold in America; cut back in November",
+     "result": "ok",
+     "source": "https://floristsreview.com/?p=10443",
+     "note": "Over 90 percent; pruned at 'the end of November'."
+    },
+    {
+     "claim": "The price of a dozen in the shops about doubles",
+     "result": "ok",
+     "source": "https://www.upi.com/Voices/2024/02/08/Valentines-Day-roses-spend-millions/7851707417892/",
+     "note": "Supermarket prices roughly double around the day."
+    },
+    {
+     "claim": "Key: the price would climb higher still, since far fewer roses would be ready",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "Same buyers, less supply: a higher price. It would be too late in February to grow more."
+    },
+    {
+     "claim": "Wrong: just as high; less, since no grower would know to ask; less, since they spent less",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "The first forgets the lost supply; in the other two the seller's asking or cost sets the price, though buyers would bid for the few roses."
+    },
+    {
+     "claim": "Context: the crowd of buyers makes roses costly, not a trick of the growers",
+     "result": "ok",
+     "source": "https://www.upi.com/Voices/2024/02/08/Valentines-Day-roses-spend-millions/7851707417892/",
+     "note": "The page lays it to the surge of buying. Extra labor and planes add to the cost, but the same crowd is what calls for them."
+    },
+    {
+     "claim": "Context: in December red roses can be hard to find",
+     "result": "ok",
+     "source": "https://floristsreview.com/?p=10443",
+     "note": "'Red roses are scarce during December.'"
+    }
+   ]
+  },
+  "10d48378e9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quinoa is a seed grown and eaten in the Andes for thousands of years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Quinoa",
+     "note": "Domesticated at least 5,000 years ago; eaten for its seeds."
+    },
+    {
+     "claim": "Early in this century buyers in rich countries and growers both increased",
+     "result": "ok",
+     "source": "https://twn.my/title2/resurgence/2017/328/econ2.htm",
+     "note": "Exports from Peru and Bolivia up about seven-fold from 2005 to 2013; Peru's crop 44,046 to 114,342 tons in the seasons of 2013 and 2014. Bolivia's sown area had also grown (Grokipedia)."
+    },
+    {
+     "claim": "Key: more was sold, but the price could have gone either way",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "When both increase the quantity rises 'unambiguously' and the price is 'ambiguous'."
+    },
+    {
+     "claim": "Wrong: the other three",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Supply_and_demand",
+     "note": "Each claims to know the price, which depends on which change was greater; the first also doubts the amount, which is certain."
+    },
+    {
+     "claim": "Context: the price tripled from 2006 to 2013, then fell about 40 percent in a year from late 2014",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Quinoa",
+     "note": "Both as stated (September 2014 to August 2015), laid to overexpansion."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Read with WebSearch and WebFetch on 2026-12-28. 'Search report' in a note means that the search tool's summary was seen and the page itself was not opened. The Merlot working paper (AgEcon Search) refused the fetch, so that study was read through the article on it in Wines & Vines (January 2009)."
+}
