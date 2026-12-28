@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give the age and the man: he lived in the 1500s, while Catholics and Protestants in France were killing each other, each sure of being right, and he wrote short pieces about himself. Descartes and Pascal both fit the stem as it is."
+  },
+  "check": {
+   "of": "4027fc2570d4",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/montaigne/"
+   ],
+   "note": "Sources differ on the medal: SEP puts both the Greek word and \"Que sais-je?\" on it, while other accounts of the 1576 medal name only the Greek word, the arms and the scales. The wording follows SEP and was there before the mend, so it stands."
   }
  },
  "9dc5ea1450": {
@@ -69,6 +79,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who he was (a French writer of the 1500s) and what he thought: he laughed at people for being so sure that they stand far above the beasts, when they cannot know what goes on in an animal's mind. As told, a bare name faces four lines on animals."
+  },
+  "check": {
+   "of": "e4e2fd45e669",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_II/Chapter_XII"
+   ]
   }
  },
  "ffd047eb52": {
@@ -105,42 +124,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who Montaigne was: a French nobleman of the 1500s who left public life for his tower and wrote short pieces, the first 'essays', on his own habits, fears and tastes. Four bare names with four lines about books leave only a guess."
-  }
- },
- "3b994d7d53": {
-  "first": {
-   "question": "Michel de Montaigne met three Tupinamba men from Brazil at Rouen, people who killed and ate the enemies they took in war, and he wrote about them in his essay 'Of Cannibals'. What lesson did he draw?",
-   "answer": "Each man calls barbarous whatever is not the custom of his own land",
-   "choices": [
-    "Some peoples are slaves by nature, born to be ruled by others",
-    "Each man calls barbarous whatever is not the custom of his own land",
-    "The arts and sciences, not soil or climate, set some peoples above others",
-    "A people's seeming dullness comes from a bad upbringing, not its nature"
-   ],
-   "context": "In 'Of Cannibals' (about 1580) Montaigne wrote that 'every one gives the title of barbarism to everything that is not in use in his own country.' He still called the Tupinamba barbarous by the rules of reason, but not beside his own countrymen, who tortured living neighbours 'under colour of piety and religion.' Aristotle held some peoples slaves by nature; Francis Bacon, that the arts, not soil or climate, set Europe above the New Indies; and Francisco de Vitoria, lecturing at Salamanca in 1539, that the American Indians' seeming dullness came from a bad upbringing, not from their nature."
   },
-  "first_hash": "bba1411661",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "bba1411661",
-    "was": {
-     "question": "Michel de Montaigne met three Tupinamba men from Brazil at Rouen, people who killed and ate the enemies they took in war, and he wrote about them in his essay 'Of Cannibals'. What lesson did he draw?",
-     "answer": "Each man calls barbarous whatever is not the custom of his own land",
-     "choices": [
-      "Some peoples are slaves by nature, born to be ruled by others",
-      "Each man calls barbarous whatever is not the custom of his own land",
-      "The arts and sciences, not soil or climate, set some peoples above others",
-      "A people's seeming dullness comes from a bad upbringing, not its nature"
-     ],
-     "context": "In 'Of Cannibals' (about 1580) Montaigne wrote that 'every one gives the title of barbarism to everything that is not in use in his own country.' He still called the Tupinamba barbarous by the rules of reason, but not beside his own countrymen, who tortured living neighbours 'under colour of piety and religion.' Aristotle held some peoples slaves by nature; Francis Bacon, that the arts, not soil or climate, set Europe above the New Indies; and Francisco de Vitoria, lecturing at Salamanca in 1539, that the American Indians' seeming dullness came from a bad upbringing, not from their nature."
-    },
-    "why": "It did not say who he was, what the French thought of the Tupinamba or what they were doing at home, on which the lesson leans; the dead Vitoria choice is reworded so that it answers the scene."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place him and his neighbours: a French writer of the 1500s, when most Europeans called the people of the New World savages, while Frenchmen were burning and torturing one another over religion."
+  "check": {
+   "of": "58aad685b070",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/3581/pg3581-images.html"
+   ]
   }
  },
  "5ff5713a49": {
@@ -177,6 +169,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place him (a French nobleman of the 1500s who shut himself up in his tower with his books) and say how he wrote: on any subject that struck him, from cannibals to thumbs, changing his mind as he went and laying down no rules. As told, letters to a friend would suit just as well for a reader with no French."
+  },
+  "check": {
+   "of": "660d48284191",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_III/Chapter_II"
+   ]
   }
  },
  "c3d09a1697": {
@@ -213,42 +214,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who Montaigne was (a French nobleman of the 1500s who had lost his dearest friend and lived through plague and civil war) and that he saw people cross themselves at the very word 'death' and refuse to think of it. As told, a Christian of his day might well have urged a good conscience."
-  }
- },
- "4c502664b3": {
-  "first": {
-   "question": "Michel de Montaigne's father gave him a German tutor who spoke to him only in Latin, and the household did the same, so that the boy was past six before he understood any French. How did this upbringing show in the Essays he wrote as a man?",
-   "answer": "He filled them with lines quoted from the Roman poets and thinkers",
-   "choices": [
-    "He wrote them in Latin, so that the learned of every land could read them",
-    "He filled them with lines quoted from the Roman poets and thinkers",
-    "He wrote them in verse, as Lucretius had written his poem on nature",
-    "He set them out as talks between friends, as Cicero had done"
-   ],
-   "context": "The Essays, written in French prose, carry more than a thousand quotations from the classics, many from Seneca, Cicero and Lucretius; Montaigne said his first love among books was Ovid's Metamorphoses, read as a boy. Erasmus, two generations before him, wrote all his books in Latin; Lucretius wrote Epicurus's philosophy as a Latin poem, and Cicero set his as dialogues between friends."
   },
-  "first_hash": "ad23fc6fa7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ad23fc6fa7",
-    "was": {
-     "question": "Michel de Montaigne's father gave him a German tutor who spoke to him only in Latin, and the household did the same, so that the boy was past six before he understood any French. How did this upbringing show in the Essays he wrote as a man?",
-     "answer": "He filled them with lines quoted from the Roman poets and thinkers",
-     "choices": [
-      "He wrote them in Latin, so that the learned of every land could read them",
-      "He filled them with lines quoted from the Roman poets and thinkers",
-      "He wrote them in verse, as Lucretius had written his poem on nature",
-      "He set them out as talks between friends, as Cicero had done"
-     ],
-     "context": "The Essays, written in French prose, carry more than a thousand quotations from the classics, many from Seneca, Cicero and Lucretius; Montaigne said his first love among books was Ovid's Metamorphoses, read as a boy. Erasmus, two generations before him, wrote all his books in Latin; Lucretius wrote Epicurus's philosophy as a Latin poem, and Cicero set his as dialogues between friends."
-    },
-    "why": "Nothing said that he wrote in French, so \"in Latin\" was the natural answer; the stem now says it, and two live choices replace the Latin and the verse that it kills."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say who he was (a French nobleman of the 1500s who wrote about himself) and that he wrote the Essays in French, the language of his neighbours. Without that, 'He wrote them in Latin' is the most natural answer for a boy whose first language was Latin."
+  "check": {
+   "of": "c6405f6ac149",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_XIX"
+   ]
   }
  },
  "87161efa88": {
@@ -285,6 +259,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what he found when he got there: he had hoped that his mind would settle down in the quiet, and it did not. As it stands, a lonely man among old books might well write letters to dead Romans."
+  },
+  "check": {
+   "of": "17afc6d5896d",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_VIII"
+   ]
   }
  },
  "e9692910c2": {
@@ -321,6 +304,158 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Civil wars are as full of treachery as of killing. Say what he wrote of seeing: men who hacked others apart and thought up new torments with no gain in view, for the pleasure of watching."
+  },
+  "check": {
+   "of": "f73b0ccbb875",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_II/Chapter_XI"
+   ]
+  }
+ },
+ "e24b78f98e": {
+  "first": {
+   "question": "Michel de Montaigne met three Tupinamba men from Brazil at Rouen, people who killed and ate the enemies they took in war, and he wrote about them in his essay 'Of Cannibals'. What lesson did he draw?",
+   "answer": "Each man calls barbarous whatever is not the custom of his own land",
+   "choices": [
+    "Some peoples are slaves by nature, born to be ruled by others",
+    "Each man calls barbarous whatever is not the custom of his own land",
+    "The arts and sciences, not soil or climate, set some peoples above others",
+    "A people's seeming dullness comes from a bad upbringing, not its nature"
+   ],
+   "context": "In 'Of Cannibals' (about 1580) Montaigne wrote that 'every one gives the title of barbarism to everything that is not in use in his own country.' He still called the Tupinamba barbarous by the rules of reason, but not beside his own countrymen, who tortured living neighbours 'under colour of piety and religion.' Aristotle held some peoples slaves by nature; Francis Bacon, that the arts, not soil or climate, set Europe above the New Indies; and Francisco de Vitoria, lecturing at Salamanca in 1539, that the American Indians' seeming dullness came from a bad upbringing, not from their nature."
+  },
+  "first_hash": "bba1411661",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bba1411661",
+    "was": {
+     "question": "Michel de Montaigne met three Tupinamba men from Brazil at Rouen, people who killed and ate the enemies they took in war, and he wrote about them in his essay 'Of Cannibals'. What lesson did he draw?",
+     "answer": "Each man calls barbarous whatever is not the custom of his own land",
+     "choices": [
+      "Some peoples are slaves by nature, born to be ruled by others",
+      "Each man calls barbarous whatever is not the custom of his own land",
+      "The arts and sciences, not soil or climate, set some peoples above others",
+      "A people's seeming dullness comes from a bad upbringing, not its nature"
+     ],
+     "context": "In 'Of Cannibals' (about 1580) Montaigne wrote that 'every one gives the title of barbarism to everything that is not in use in his own country.' He still called the Tupinamba barbarous by the rules of reason, but not beside his own countrymen, who tortured living neighbours 'under colour of piety and religion.' Aristotle held some peoples slaves by nature; Francis Bacon, that the arts, not soil or climate, set Europe above the New Indies; and Francisco de Vitoria, lecturing at Salamanca in 1539, that the American Indians' seeming dullness came from a bad upbringing, not from their nature."
+    },
+    "why": "It did not say who he was, what the French thought of the Tupinamba or what they were doing at home, on which the lesson leans; the dead Vitoria choice is reworded so that it answers the scene."
+   },
+   {
+    "round": "q40",
+    "from": "3b994d7d53",
+    "was": {
+     "question": "Michel de Montaigne was a French writer of the late 1500s. His countrymen were horrified by the Tupinamba of Brazil, who killed and ate the enemies they took in war, and called such people savages. Montaigne talked with three of the Tupinamba when they came to the French city of Rouen. He had also seen Frenchmen torture their neighbors in the name of religion. In his essay \"Of Cannibals\" he set the one beside the other. What lesson did he draw?",
+     "answer": "Each man calls barbarous whatever is not the custom of his own land",
+     "choices": [
+      "Some peoples are slaves by nature, born to be ruled by others",
+      "Each man calls barbarous whatever is not the custom of his own land",
+      "The arts and sciences, not soil or climate, set some peoples above others",
+      "Such peoples seem backward because they were badly brought up, not by nature"
+     ],
+     "context": "Montaigne wrote that \"every one gives the title of barbarism to everything that is not in use in his own country.\" He did not excuse the Tupinamba: by the rules of reason he still called them barbarous, but less so than his own countrymen, since he thought it worse to torture a living man than to eat a dead one. Aristotle held that some peoples are slaves by nature, and Francis Bacon that the arts set Europe above the New Indies. Francisco de Vitoria, who taught at Salamanca in Spain, said in 1539 that the American Indians seemed dull only because of a bad upbringing."
+    },
+    "why": "He talked with only one; Vitoria: \"for the most part\""
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place him and his neighbours: a French writer of the 1500s, when most Europeans called the people of the New World savages, while Frenchmen were burning and torturing one another over religion."
+  },
+  "check": {
+   "of": "c5c34c88ad4f",
+   "round": "k15",
+   "verdict": "fail",
+   "why": "The stem says that Montaigne \"talked with three of the Tupinamba\". Three men came to Rouen, but he writes \"I talked to one of them a great while together\", through a poor interpreter (Of Cannibals). The context also says that Vitoria laid the seeming dullness of the Indians \"only\" to a bad upbringing; his words are \"for the most part\". The words in fix put both right.",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_XXX",
+    "https://www.constitution.org/victoria/victoria_4.htm"
+   ],
+   "fix": [
+    [
+     "Montaigne talked with three of the Tupinamba when they came to the French city of Rouen.",
+     "Three of the Tupinamba came to the French city of Rouen, and Montaigne had a long talk with one of them.",
+     "He talked with only one"
+    ],
+    [
+     "seemed dull only because of a bad upbringing",
+     "seemed dull mostly because of a bad upbringing",
+     "Vitoria: \"for the most part\""
+    ]
+   ]
+  }
+ },
+ "4c502664b3": {
+  "first": {
+   "question": "Michel de Montaigne's father gave him a German tutor who spoke to him only in Latin, and the household did the same, so that the boy was past six before he understood any French. How did this upbringing show in the Essays he wrote as a man?",
+   "answer": "He filled them with lines quoted from the Roman poets and thinkers",
+   "choices": [
+    "He wrote them in Latin, so that the learned of every land could read them",
+    "He filled them with lines quoted from the Roman poets and thinkers",
+    "He wrote them in verse, as Lucretius had written his poem on nature",
+    "He set them out as talks between friends, as Cicero had done"
+   ],
+   "context": "The Essays, written in French prose, carry more than a thousand quotations from the classics, many from Seneca, Cicero and Lucretius; Montaigne said his first love among books was Ovid's Metamorphoses, read as a boy. Erasmus, two generations before him, wrote all his books in Latin; Lucretius wrote Epicurus's philosophy as a Latin poem, and Cicero set his as dialogues between friends."
+  },
+  "first_hash": "ad23fc6fa7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ad23fc6fa7",
+    "was": {
+     "question": "Michel de Montaigne's father gave him a German tutor who spoke to him only in Latin, and the household did the same, so that the boy was past six before he understood any French. How did this upbringing show in the Essays he wrote as a man?",
+     "answer": "He filled them with lines quoted from the Roman poets and thinkers",
+     "choices": [
+      "He wrote them in Latin, so that the learned of every land could read them",
+      "He filled them with lines quoted from the Roman poets and thinkers",
+      "He wrote them in verse, as Lucretius had written his poem on nature",
+      "He set them out as talks between friends, as Cicero had done"
+     ],
+     "context": "The Essays, written in French prose, carry more than a thousand quotations from the classics, many from Seneca, Cicero and Lucretius; Montaigne said his first love among books was Ovid's Metamorphoses, read as a boy. Erasmus, two generations before him, wrote all his books in Latin; Lucretius wrote Epicurus's philosophy as a Latin poem, and Cicero set his as dialogues between friends."
+    },
+    "why": "Nothing said that he wrote in French, so \"in Latin\" was the natural answer; the stem now says it, and two live choices replace the Latin and the verse that it kills."
+   },
+   {
+    "round": "q40",
+    "from": "4c502664b3",
+    "was": {
+     "question": "Michel de Montaigne was the son of a French nobleman in the 1500s. His father gave him a German tutor who spoke to him only in Latin, the language of ancient Rome, and everyone else in the house had to do the same. The boy learned it with no rules, no whipping and no tears, and he was past six before he understood any French. As a man he wrote his Essays in French and in his own voice, about the life around him. How did this upbringing show in them?",
+     "answer": "He filled them with lines quoted from the Roman poets and thinkers",
+     "choices": [
+      "He left the Romans out of them, for he had come to hate their language",
+      "He filled them with lines quoted from the Roman poets and thinkers",
+      "He set them in ancient Rome, among its generals and its emperors",
+      "He wrote them as talks between friends, as Cicero had written his books"
+     ],
+     "context": "The Essays carry more than a thousand quotations from the classics, many of them from Seneca, Cicero and Lucretius. The Romans had been his company since he was small: his first taste for books, he said, came from the fables of Ovid's Metamorphoses, a Latin poem. He chose all the same to write in French, so that more people could read him, and he let the Romans speak in his pages in their own words. Cicero, a Roman statesman, did set out his philosophy as talks between friends."
+    },
+    "why": "Montaigne himself denies that motive"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who he was (a French nobleman of the 1500s who wrote about himself) and that he wrote the Essays in French, the language of his neighbours. Without that, 'He wrote them in Latin' is the most natural answer for a boy whose first language was Latin."
+  },
+  "check": {
+   "of": "38fe849e2496",
+   "round": "k15",
+   "verdict": "fail",
+   "why": "The context gives a new motive that Montaigne himself denies: that he wrote in French \"so that more people could read him\". In \"Of Vanity\" (III.9) he says \"I write my book for few men and for few years. Had it been matter of duration, I should have put it into firmer language.\" Drop the motive; the words in fix do it. Stem, key and choices are right.",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_III/Chapter_IX",
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_XXV"
+   ],
+   "fix": [
+    [
+     "to write in French, so that more people could read him, and he let",
+     "to write in French, the language of his own day, and he let",
+     "Montaigne himself denies that motive"
+    ]
+   ]
   }
  }
 }

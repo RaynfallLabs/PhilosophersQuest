@@ -101,5 +101,47 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b21"
+ },
+ "df8fe61016": {
+  "retell": "Jack argues: all cats are animals, Ginger is an animal, so Ginger is a cat. Ginger is in fact a cat, but logicians still call the argument a mistake.",
+  "guessed": [
+   "That a mistake can lie in the way he got there and not in where he ended; the stem says 'mistake in reasoning', so this is told."
+  ],
+  "could_be": [
+   "His two reasons do not prove it; he was right by luck",
+   "The same argument would make a dog a cat",
+   "He swapped 'all cats are animals' for 'all animals are cats'"
+  ],
+  "fits": {
+   "He meant to fool his listeners, so even the truth became a lie": "no, nothing says that Jack meant to fool anyone, and a fallacy is called a mistake",
+   "His reasons do not show it, so he hit on the truth only by luck": "could be, and it is the one that fits: being an animal does not make Ginger a cat",
+   "It was a mistake only until somebody checked that it was the truth": "no, the stem says that it is a mistake even though Ginger really is a cat",
+   "One of his reasons is false, so the truth at the end cannot count": "no, both of his reasons are plainly true"
+  },
+  "left_asking": "Why do his reasons not show it? A dog is an animal too: easy to see for oneself.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r21_b01"
+ },
+ "69502a982e": {
+  "retell": "Sam wants one cookie; his sister warns that it will lead to the whole jar, no vegetables and constant sickness. Why is a chain like this a fallacy?",
+  "guessed": [
+   "Nothing."
+  ],
+  "could_be": [
+   "No reason is given that each step will lead to the next",
+   "It exaggerates to scare",
+   "The end is very unlikely"
+  ],
+  "fits": {
+   "One cookie before dinner is too small a thing to argue about": "no, the size of the matter does not make bad reasoning",
+   "It offers only two choices when there are many more": "no, she gives a chain and not two choices",
+   "It never shows why each step must lead to the next": "could be, and the warning gives no reasons at all",
+   "Any warning about what might happen later is a fallacy": "no, many warnings are sound"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r21_b01"
  }
 }

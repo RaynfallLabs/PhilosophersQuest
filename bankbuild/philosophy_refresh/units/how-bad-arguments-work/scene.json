@@ -80,5 +80,47 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b14"
+ },
+ "15f52d6bfc": {
+  "retell": "Holmes reasoned from a watchdog that did not bark that it knew the man who took the horse. Logicians warn against arguing from missing evidence but allow this one. When does missing evidence count?",
+  "guessed": [
+   "That the dog would have barked at a stranger is given, so the rule can be drawn from it."
+  ],
+  "could_be": [
+   "When we would have expected to find the evidence if the thing were so",
+   "When someone has looked with care and found nothing",
+   "When other evidence backs it"
+  ],
+  "fits": {
+   "When it would surely have turned up if the claim were true": "could be, and it fits: a stranger would surely have set the dog barking",
+   "When it points to the very man whom everyone already suspects": "no, the stem has no suspect whom everyone names",
+   "When it is the only clue that anyone has found": "no, being the only clue does not make it a good one, and the haunted house has none either",
+   "When no one can show that the opposite is true": "no, that is the haunted-house mistake"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r21_b01"
+ },
+ "4f8c907b7f": {
+  "retell": "Alexinus asked Menedemus whether he had stopped beating his father and wanted yes or no; either would admit the beating, which never happened. How can an innocent man answer fairly without dodging?",
+  "guessed": [
+   "Nothing; it is told that either word would have caught him."
+  ],
+  "could_be": [
+   "Say that he never beat him: deny what the question takes for granted",
+   "Say no and explain",
+   "Ask a question back"
+  ],
+  "fits": {
+   "Say no, as an honest man who never did it would": "no, either word would have caught him",
+   "Deny the charge buried in the question itself": "could be, he says that he never beat his father",
+   "Say yes, since he is surely not doing it now": "no, either word would have caught him",
+   "Turn the same question back on the man who asked it": "no, that is a dodge"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r21_b01"
  }
 }
