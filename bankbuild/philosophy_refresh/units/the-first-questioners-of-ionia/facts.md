@@ -186,3 +186,26 @@ F50. HERACLITUS AGAINST HOMER (reported), Burnet fr. 43: "Homer was wrong in say
 
 F51. ANAXIMENES WROTE PROSE. Diogenes Laertius 2.3 (Hicks): Anaximenes "was a pupil of Anaximander"; "He writes simply and unaffectedly in the Ionic dialect." So Anaximander (F11), Anaximenes and Heraclitus (F34) wrote prose; Xenophanes wrote verse (F4).
    https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II
+
+## Added in the mending (2026-12-27)
+
+F52. THE REASON FOR THE FISH, IN FULL. Pseudo-Plutarch in Burnet (section 22): man alone needs a long time of suckling, and so "had he been originally as he is now, he would never have survived." In plain words: people differ from the other animals in that their babies stay helpless for years, and the first people would have died if they had started life as babies do now.
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School
+
+F53. THE FIGHT OF THE OPPOSITES. Burnet (section 14): "Anaximander started, it would seem, from the strife between the opposites which go to make up the world"; the opposites are hot and cold, wet and dry; section 16: "The warm commits "injustice" in summer, the cold in winter." This is how scholars read the one sentence (F14), whose "they" are the opposites; told as "seems to have seen".
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School
+
+F54. QUOTATION. Heraclitus, Burnet's fragment 20 (DK B30): "This world, which is the same for all, no one of gods or men has made; but it was ever, is now, and ever shall be an ever-living Fire." Only the first clause is used, and it stands alone; heraclitus-and-parmenides keys the ever-living fire, so this is the one keyed-elsewhere line in its question. A wrong choice for Anaximander's sentence. It takes the place of "war is common to all and strife is justice" (F34), which speaks of the same struggle of opposites and could not be told from Anaximander's by a scene.
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos
+
+F55. QUOTATION. "All things are full of gods." Aristotle, *On the Soul* I.5 (J. A. Smith), reports that "Thales came to the opinion that all things are full of gods" (thales-the-first-philosopher F14, which keys it; the one keyed-elsewhere wrong choice in its question). It takes the place of Heraclitus's "God is day and night", which also makes god unlike a person.
+   https://classics.mit.edu/Aristotle/soul.1.i.html
+
+F56. XENOPHANES HONOURED THE GODS. Fragment 1, the end of his poem on how to hold a feast (Burnet): "but to give heedful reverence to the gods is ever good." SEP: to tell of scandalous deeds of the gods would be "incompatible with the goodness or perfection any divine being must be assumed to possess."
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion ; https://plato.stanford.edu/entries/xenophanes/
+
+F57. QUOTATION. Fragment 14 (Burnet): "But mortals deem that the gods are begotten as they are, and have clothes like theirs, and voice and form." In plain words: people think that the gods wear clothes and have voices and shapes like their own.
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion
+
+F58. THE LAND SINKS AGAIN AND AGAIN. Hippolytus (Burnet, with F28): the finds are "proofs"; "All human beings are destroyed when the earth has been carried down into the sea and turned to mud. This change takes place for all the worlds." SEP: a theory of "alternating periods of world-wide flood and drought," inspired by "the discovery of fossilized remains of sea creatures at inland locations." In plain words: the land was mud under the sea, will be mud again, and so on, over and over. He was "still alive and making poetry at the age of ninety-two" (Burnet).
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion ; https://plato.stanford.edu/entries/xenophanes/
