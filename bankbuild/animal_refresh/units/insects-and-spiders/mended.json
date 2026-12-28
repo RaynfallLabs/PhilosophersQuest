@@ -1,0 +1,74 @@
+{
+ "85b9c27341": {
+  "first": {
+   "question": "A monarch butterfly stands on a garden flower on just four thin legs, though nearly every grown insect has six. What has become of the monarch's other two legs?",
+   "answer": "Tiny, and curled up against its chest",
+   "choices": [
+    "Tiny, and curled up against its chest",
+    "Turned into the two feelers on its head",
+    "Lost when it crawled from its chrysalis",
+    "Folded back underneath its abdomen"
+   ],
+   "context": "A monarch's two front legs are tiny and stay curled up against its body, so it stands and walks on the other four. Many of its cousins, the brush-footed butterflies, carry their front legs the same way."
+  },
+  "first_hash": "c77d81cdac",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c77d81cdac",
+    "was": {
+     "question": "A monarch butterfly stands on a garden flower on just four thin legs, though nearly every grown insect has six. What has become of the monarch's other two legs?",
+     "answer": "Tiny, and curled up against its chest",
+     "choices": [
+      "Tiny, and curled up against its chest",
+      "Turned into the two feelers on its head",
+      "Lost when it crawled from its chrysalis",
+      "Folded back underneath its abdomen"
+     ],
+     "context": "A monarch's two front legs are tiny and stay curled up against its body, so it stands and walks on the other four. Many of its cousins, the brush-footed butterflies, carry their front legs the same way."
+    },
+    "why": "Two choices had the legs folded away and differed only in where; the stem now says that it is the front pair and that they are hard to see."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Two of the choices have the legs folded out of sight and differ only in where. Say that it is the front pair that is not used for standing, so that the place can be worked out."
+  }
+ },
+ "648b86193d": {
+  "first": {
+   "question": "A dragonfly's two huge eyes cover nearly its whole head. A person's eye has a single lens, but each dragonfly eye is covered with tiny lenses packed side by side. How many lenses are in each eye?",
+   "answer": "Thousands",
+   "choices": [
+    "Thousands",
+    "Dozens",
+    "Hundreds",
+    "Millions"
+   ],
+   "context": "Each dragonfly eye is a compound eye, built of thousands of tiny units, each with its own lens: up to about 30,000 in the biggest dragonflies. Together they let it see almost all the way round itself."
+  },
+  "first_hash": "9fdfe2967a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9fdfe2967a",
+    "was": {
+     "question": "A dragonfly's two huge eyes cover nearly its whole head. A person's eye has a single lens, but each dragonfly eye is covered with tiny lenses packed side by side. How many lenses are in each eye?",
+     "answer": "Thousands",
+     "choices": [
+      "Thousands",
+      "Dozens",
+      "Hundreds",
+      "Millions"
+     ],
+     "context": "Each dragonfly eye is a compound eye, built of thousands of tiny units, each with its own lens: up to about 30,000 in the biggest dragonflies. Together they let it see almost all the way round itself."
+    },
+    "why": "Nothing settled thousands against hundreds or millions; the stem now tells it and asks what so many lenses are good for (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give something to reckon the number from: 'Each lens is no wider than a hair, and each eye is about as big as a pea.' With only 'huge' and 'tiny', hundreds and millions fit as well."
+  }
+ }
+}

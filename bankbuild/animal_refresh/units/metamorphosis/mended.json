@@ -1,0 +1,38 @@
+{
+ "e32830792f": {
+  "first": {
+   "question": "A female monarch butterfly lays a single egg on the underside of a milkweed leaf, the only plant her caterpillars will eat. A few days later a tiny caterpillar hatches. What is its first meal?",
+   "answer": "The shell of its own egg",
+   "choices": [
+    "The shell of its own egg",
+    "The milkweed leaf under it",
+    "Nectar from a milkweed flower",
+    "A drink of dew from the leaf"
+   ],
+   "context": "A newly hatched monarch caterpillar eats the shell of its egg before it starts on the milkweed. After that it eats milkweed and nothing else, and in about two weeks it can grow to 2,000 times its weight at hatching."
+  },
+  "first_hash": "aae0766695",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "aae0766695",
+    "was": {
+     "question": "A female monarch butterfly lays a single egg on the underside of a milkweed leaf, the only plant her caterpillars will eat. A few days later a tiny caterpillar hatches. What is its first meal?",
+     "answer": "The shell of its own egg",
+     "choices": [
+      "The shell of its own egg",
+      "The milkweed leaf under it",
+      "Nectar from a milkweed flower",
+      "A drink of dew from the leaf"
+     ],
+     "context": "A newly hatched monarch caterpillar eats the shell of its egg before it starts on the milkweed. After that it eats milkweed and nothing else, and in about two weeks it can grow to 2,000 times its weight at hatching."
+    },
+    "why": "The stem pushed the reader to the leaf; it now says that the leaf comes second and that the egg has gone."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem pushes me to the leaf ('the only plant her caterpillars will eat'). Say something that leads the other way: that many newborn animals begin with what is left of the egg, or that when it walks off to the leaf nothing is left where the egg had been."
+  }
+ }
+}

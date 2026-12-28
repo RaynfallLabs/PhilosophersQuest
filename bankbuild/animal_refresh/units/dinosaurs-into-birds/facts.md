@@ -176,3 +176,38 @@ F34. Edward Hitchcock's first paper on the Connecticut Valley tracks, in the Ame
 F35. Wishbones are known in Tyrannosaurus rex and Allosaurus (and Coelophysis and the oviraptorosaurs), as F7 says. Velociraptor is no longer named in the context: after Napoli's team split the Gobi "Velociraptor" specimens (December 2026, F30), the lead ruled that a Velociraptor claim stands only if a source confirms it for Velociraptor itself, and the revision did not need it.
   - https://grokipedia.com/page/Furcula (furculae in Coelophysis, Allosaurus, Tyrannosaurus rex)
   - https://en.wikipedia.org/wiki/Origin_of_birds (clavicles and furculae a standard feature of saurischians)
+
+## Added in the mending (2026-12-28)
+F36. A grown T. rex weighed about seven tonnes (Campione and Evans, 2020; other estimates run from about 5 to 9), about five times the 1,414 kg of the Yutyrannus in F21.
+  - https://www.sciencedaily.com/releases/2020/09/200901112207.htm ("an adult T. rex would have weighed approximately seven tonnes")
+
+F37. Why T. rex may have lost its feathers. Phil Bell: "Possibly the loss of feathers is related to gigantism; big animals have trouble shedding excess heat, so having feathers is not a good idea because they are good insulators"; "It's a reasonable theory, but there's more that we don't know than what we do." The paper's abstract says that finds of feathered theropods had led to speculation that the biggest tyrannosaurids were feathered, and that the loss is "unrelated to palaeoclimate but possibly tied to the evolution of gigantism". His co-author Scott Persons: Yutyrannus overlapped in size with scaly tyrannosaurs, so "size alone is not enough to account for the loss of feathers"; elephants and rhinos have much less hair. The skin is known from impressions in the rock.
+  - https://www.iflscience.com/t-rex-probably-looked-just-as-fearsome-as-you-thought-not-fluffy-with-feathers-42071 (Bell's words)
+  - https://www.nationalgeographic.com/animals/article/tyrannosaurus-rex-skin-fossils-feathers-scales-science (Persons's words; "As an animal moves toward a larger body mass, it has to worry more about keeping cool")
+  - https://rune.une.edu.au/web/handle/1959.11/21472 (abstract)
+
+F38. Heilmann knew that older reptiles had collarbones: he held that the dinosaurs' "reptilian ancestors had possessed a clavicle, but had lost it at some point during their evolution to the dinosaurs", and that a part once lost cannot be regained. Collarbones are "relatively delicate bones and therefore in danger of being destroyed or at least damaged beyond recognition", and some theropod collarbones had already been dug up before he wrote and misidentified (Oviraptor's wishbone, 1924, was taken for an interclavicle).
+  - https://en.wikipedia.org/wiki/The_Origin_of_Birds
+  - https://en.wikipedia.org/wiki/Origin_of_birds
+
+F39. Ostrom's tail was a balancing pole: a "stiff counterbalance", "a dynamic stabilizer for balance during swift maneuvers". Before him the usual picture was of "slow, tail-dragging, cold-blooded reptiles". Deinonychus walked on two legs, on the third and fourth toes, with the claw held off the ground. (That a kick leaves a two-legged animal on one leg is plain reasoning, not a line of Ostrom's.)
+  - https://grokipedia.com/page/Deinonychus
+  - https://en.wikipedia.org/wiki/Deinonychus
+
+F40. Microraptor's hindwings were anchored to its feet and "would have hindered their ability to run on the ground", one reason early students of it thought that it lived mainly in trees; its limb proportions are those of ground birds, so this is still argued. Luis Chiappe: "We don't have anything that resembles this in the whole dinosaur and bird spectrum."
+  - https://en.wikipedia.org/wiki/Microraptor
+  - https://www.cbsnews.com/news/four-winged-dinosaur (Chiappe)
+
+F41. Anchiornis's long wing and leg feathers were white with black tips: they "had very few melanosomes at their bases, suggesting that they were white or very lightly pigmented". "A lack of melanosomes makes white"; rod-shaped ones go with black and gray, round ones with reddish brown to yellow. The samples were studied with a scanning electron microscope.
+  - https://www.nationalgeographic.com/science/article/the-renaissance-of-technicolour-dinosaurs-continues-and-the-gloves-come-off
+  - https://www.nationalgeographic.com/animals/article/100204-dinosaurs-color-feathers-science-3-d-picture
+  - https://en.wikipedia.org/wiki/Anchiornis ("The forewing and hindwing feathers were white with black tips")
+
+F42. Medullary bone comes and goes: it first shows about 10 to 14 days before a pullet lays, "is not found in males", can be drawn on 10 to 15 times faster than ordinary bone, and is mostly broken down again as the egg gets its shell. Some researchers say that such bone in a fossil may only show a fast turnover of calcium, so the T. rex is told as "most likely" making eggs.
+  - https://en.wikipedia.org/wiki/Medullary_bone
+
+F43. The trails: "The footsteps appear in regular succession, on the continuous track of an animal in the act of walking or running, with the right and left foot always in their relative places"; "The impressions of three toes are usually distinct" (William Buckland, 1837, retelling Hitchcock); Hitchcock's own paper: "made by an animal with two feet, and usually three toes". Richard Owen made up the word Dinosauria in 1842, and until 1858 most scientists took it that dinosaurs walked on four feet.
+  - https://geology.19thcenturyscience.org/books/Bridgewater-Treatises/06-1837-BW-Buckland/platedescr/26ab.htm
+  - https://www.geology.19thcenturyscience.org/books/1835-Hitchcock-footprints/htm/doc.html
+  - https://en.wikipedia.org/wiki/Dinosaur
+  - https://www.lindahall.org/experience/digital-exhibitions/paper-dinosaurs/08-first-north-american-fossils/ (dinosaurs were then thought to have walked on four legs)

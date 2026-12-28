@@ -140,3 +140,22 @@ F28. The behaviours recorded for wasp-mimicking hoverflies are mock stinging, le
 F29. Considered and NOT added (the judge's warning-colour gap): Gittleman and Harvey (Nature 286: 149-150, 1980), cited for domestic chicks learning to avoid distasteful prey faster when it is conspicuous than when it is cryptic. Only later papers' citations of it could be read, not its methods or results, and Grokipedia's Aposematism page gives only a general statement ("naive chicks attacked and then avoided conspicuous prey faster than cryptic prey"). Not keyed; the lead's notes allow leaving the gap.
   - https://pure.mpg.de/pubman/item/item_2470511_6/component/file_2471715/EXT499.pdf (citation only: conspicuous coloration "facilitates faster avoidance learning by predators")
   - https://grokipedia.com/page/Aposematism
+
+## Added in the mending (2026-12-28)
+F30. The sea snake pose, from the paper itself (Norman, Finn and Tregenza 2001): "On four occasions, attacks by small territorial damselfishes (Amphiprion spp.) elicited a posture where six arms were threaded down a hole and two were raised in opposite directions, banded, curled and undulated"; "on all occasions when sea-snake mimicry was observed it was exclusively a reaction to an attack by territorial damselfishes. Sea-snakes forage by entering burrows, and are predators of damselfishes (M. Norman, personal observation)." The models are "toxic or dangerous": lionfish spines "tipped with toxins", soles with poison glands at the fins, sea snakes with venom injected through fangs. The paper does not say that the damselfish fled, so no question says that the pose worked.
+  - https://eprints.whiterose.ac.uk/91/1/tregenzat5.pdf (full text)
+  - https://www.nationalgeographic.com/science/article/the-mimic-octopus-my-first-ever-post ("It only acts like a sea-snake" when confronted by territorial damselfish, "which are preyed upon by sea-snakes")
+
+F31. The viceroys that Ritland and Brower fed to the blackbirds came from Florida. Only 40% of viceroy abdomens were eaten whole, against 98% of the abdomens of the control butterflies (Ritland's companion paper, Oecologia 1991, from its abstract as given in search results; the Springer page did not load). Viceroys were eaten about as seldom as monarchs, and far less than palatable controls.
+  - https://grokipedia.com/page/Viceroy_(butterfly) ("Florida populations"; "only 40% of Viceroy abdomens were fully consumed"; "equivalent to Monarchs and far less than palatable controls")
+  - https://doi.org/10.1007/BF00328409 (Ritland 1991, abstract by search result: "40% of viceroy abdomens were entirely eaten (compared to 98% of control butterfly abdomens)")
+
+F32. The two-color board of F13 was blue and yellow, in shades matched in intensity for the cuttlefish's eye; the cuttlefish's skin did not change to a checkered pattern on it. On boards of light and dark squares the same species shows bold blocks (F12).
+  - https://www.color-blindness.com/?p=135 ("A checkerboard of blue and yellow matching in intensity was used for the second experiment"; "The skin color of the test species didn't change either")
+  - https://www.eurekalert.org/news-releases/700211 (the boards "appeared to their eyes as uniform backgrounds")
+  - search result for the paper's abstract, Vision Research 46: 1746-1753 (one blue and one yellow shade matched to the cuttlefish's visual system; "cuttlefish appear to be color blind")
+
+F33. O'Hanlon's test set two ideas side by side: that the mantis is camouflaged among flowers and ambushes the insects that visit them, or that it draws insects itself. One live mantis stood on top of one stick, a live Asystasia intrusa flower was tied to another, and a third was left bare. "Nobody had ever [experimentally] studied it." The insects counted were wild pollinators, mostly told of as bees. A later paper by the team (Current Zoology, 2014) found no one flower that it copies and suggests that it "resembles an average, or generalised flower-like stimulus".
+  - https://www.journals.uchicago.edu/doi/10.1086/673858 (the paper; method and the camouflage idea read through search results)
+  - https://www.sciencefriday.com/articles/unraveling-the-orchid-mantis-mystery/ ("they attracted more bees than other flowers in their environment"; "unlike certain predators that hide among flowers")
+  - https://academic.oup.com/cz/article/60/1/90/1800993 (abstract)
