@@ -439,3 +439,60 @@ ambassador François de Noailles as an intermediary, and the first edition "appe
 press in Leiden" (Grokipedia). In plain words: it was smuggled out of the country and printed by a foreign
 press. (Q10's wrong choice; keyed by no unit.)
     https://grokipedia.com/page/Two_New_Sciences
+
+## Added in the mending of the scenes (2026-12-27)
+
+F41. QUOTATION. The thinking stone. Spinoza's letter of October 1674 (Letter 58; LXII in Elwes) to G. H. Schuller, on free
+will: "Further conceive, I beg, that a stone while continuing in motion should be capable of thinking and knowing, that is
+endeavouring, as far as it can, to continue to move. Such a stone, being conscious merely of his own endeavour and not at all
+indifferent, would believe itself to be completely free, and it would think that it continued in motion solely because of
+its own wish. This is that human freedom, which all boast that they possess, and which consists solely in the fact, that men
+are conscious of their own desire, but are ignorant of the causes whereby that desire has been determined." (Elwes's words, as
+Philosophy Now prints them; read there.) No other unit uses the stone.
+    https://philosophynow.org/issues/159/Spinoza_and_Other_Determinists
+
+F42. QUOTATION. As sure as a triangle. Letter 76 (LXXIV in Elwes), end of 1675, to Albert Burgh, a young man who had turned
+Catholic and had asked how he knew that his philosophy was the best of all: "I do not presume that I have found the best
+philosophy, I know that I understand the true philosophy. If you ask in what way I know it, I answer: In the same way as you
+know that the three angles of a triangle are equal to two right angles" (Elwes, as Wikiquote gives it; Bennett's version read
+too). Grokipedia: the geometric form of the Ethics aimed at the certainty of mathematical reasoning. SEP: in it "every
+subsequent proposition can be demonstrated using only what precedes it."
+    https://en.wikiquote.org/wiki/Baruch_Spinoza ; https://www.earlymoderntexts.com/assets/pdfs/spinoza1661part4.pdf ; https://grokipedia.com/page/Baruch_Spinoza ; https://plato.stanford.edu/entries/spinoza/
+
+F43. The rumor of 1675 in Spinoza's own words. Letter 68, autumn 1675, to Henry Oldenburg (Bennett): he had gone "to see to the
+publishing of the book"; "a rumour spread around that a book of mine about God was in the press, and that in it I tried to show
+that there is no God. Many people believed this"; "certain theologians, perhaps the authors of the rumour, complained about me to
+the Prince and the magistrates"; so "I decided to put off the publication I was planning, until I saw how the matter would turn
+out". Ratner: he left the manuscript of the Ethics in his desk; a Cambridge study of the text (search result only) says that he had
+told his landlord and friends to see to its printing. Wikipedia: the posthumous works were "edited by his friends in secrecy to
+prevent the confiscation and destruction of manuscripts", and "both publisher and place were purposely omitted" from the title page;
+the initials are "B. d. S.", Benedictus de Spinoza.
+    https://www.earlymoderntexts.com/assets/pdfs/spinoza1661part4.pdf ; https://www.gutenberg.org/cache/epub/31205/pg31205.txt ; https://en.wikipedia.org/wiki/Baruch_Spinoza
+
+F44. QUOTATIONS. Feelings as part of nature. Political Treatise I.4 (Bennett): he took care "not to laugh at human actions, or mourn
+them, or curse them, but only to understand them", and viewed love, hate, anger, envy and the rest "not as vices of human nature but
+as properties that it has, in the same way that heat, cold, storms, thunder, etc. are properties of the air"; they "have definite
+causes". TTP ch. 6 (Elwes): nature "cannot be contravened, but ... she preserves a fixed and immutable order"; to say that God acts
+against nature's laws is to say that he acts "against His own nature". Ethics V, Prop. VI, Note (Elwes): "the pain arising from the
+loss of any good is mitigated, as soon as the man who has lost it perceives, that it could not by any means have been preserved. So
+also we see that no one pities an infant, because it cannot speak, walk, or reason".
+    https://earlymoderntexts.com/assets/pdfs/spinoza1675.pdf ; https://www.gutenberg.org/cache/epub/990/pg990.txt ; https://www.gutenberg.org/cache/epub/3800/pg3800.txt
+
+F45. QUOTATIONS. Substance in the strict sense. Descartes, Principles of Philosophy I.51 (Veitch): "By substance we can conceive nothing
+else than a thing which exists in such a way as to stand in need of nothing beyond itself in order to its existence. And, in truth,
+there can be conceived but one substance which is absolutely independent, and that is God." I.52: created substances, "whether
+corporeal or thinking", are things which "stand in need of nothing but the concourse of God". IEP (17th Century Theories of Substance):
+for Descartes God alone meets the strict definition; for Spinoza God is the only substance and "there are no created substances".
+    https://www.gutenberg.org/cache/epub/4391/pg4391.txt ; https://iep.utm.edu/substanc/
+
+F46. The guided life. Ethics IV, Prop. LXVII, Proof (Elwes): "A free man is one who lives under the guidance of reason, who is not led by
+fear, but who directly desires that which is good". TTP, Preface (Elwes): people are "kept fluctuating pitiably between hope and fear".
+SEP: "the free person is not anxious about death."
+    https://www.gutenberg.org/cache/epub/3800/pg3800.txt ; https://www.gutenberg.org/cache/epub/989/pg989.txt ; https://plato.stanford.edu/entries/spinoza/
+
+F47. After the ban. Wikipedia: his expulsion "did not lead him to convert to Christianity or belong to a confessional religion or sect."
+Menasseh ben Israel (F33), a rabbi of his own community, published The Hope of Israel in 1650, which "expressed the hope that the Jews
+would return to England as a way of hastening the coming of the messiah" (Wikipedia). In plain words: the Messiah would soon come. To
+wait for the Messiah was no heresy among them (wrong choice for F4, in place of the passing of souls). JVL (F2): the community
+feared "renewed persecution on charges of atheism".
+    https://en.wikipedia.org/wiki/Baruch_Spinoza ; https://en.wikipedia.org/wiki/Menasseh_ben_Israel ; https://www.jewishvirtuallibrary.org/baruch-spinoza
