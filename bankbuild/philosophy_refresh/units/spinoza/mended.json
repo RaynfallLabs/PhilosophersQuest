@@ -33,6 +33,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Who Spinoza was and what he held: a lens grinder in Holland in the 1600s who taught that a person led by reason and not by fear is free. A bare name with four lines on one subject leaves all four standing, and Montaigne's line about liberty even sounds more like him."
+  },
+  "check": {
+   "of": "92200c0041e9",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikiquote.org/wiki/Baruch_Spinoza"
+   ]
   }
  },
  "2da53ec7cb": {
@@ -69,42 +78,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Four names, four answers and nothing about any of them. Say who Spinoza was (a lens grinder in Holland in the 1600s) and that he held that everything that happens, people's choices too, follows from God or Nature as surely as the angles of a triangle do; then ask what he said of a man who feels free."
-  }
- },
- "c0e9dc8445": {
-  "first": {
-   "question": "Baruch Spinoza called the fourth part of his Ethics 'Of Human Bondage,' for a life pushed about by passions, and gave the fifth part to human freedom. How did he say a person passes from the one to the other?",
-   "answer": "By understanding his passions clearly, so they lose their hold on him",
-   "choices": [
-    "By the will, which rightly directed can win full power over the passions",
-    "By doing good acts again and again, until goodness becomes a habit",
-    "By God's grace, which frees a will that cannot free itself",
-    "By understanding his passions clearly, so they lose their hold on him"
-   ],
-   "context": "In Part 5, proposition 3, Spinoza wrote that a passion 'ceases to be a passion, as soon as we form a clear and distinct idea thereof.' In the same part's preface he rejected Descartes's claim that any soul, rightly directed, can win absolute power over its passions; becoming good by habit is Aristotle's teaching, and freedom by grace is Augustine's."
   },
-  "first_hash": "beca83f105",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "beca83f105",
-    "was": {
-     "question": "Baruch Spinoza called the fourth part of his Ethics 'Of Human Bondage,' for a life pushed about by passions, and gave the fifth part to human freedom. How did he say a person passes from the one to the other?",
-     "answer": "By understanding his passions clearly, so they lose their hold on him",
-     "choices": [
-      "By the will, which rightly directed can win full power over the passions",
-      "By doing good acts again and again, until goodness becomes a habit",
-      "By God's grace, which frees a will that cannot free itself",
-      "By understanding his passions clearly, so they lose their hold on him"
-     ],
-     "context": "In Part 5, proposition 3, Spinoza wrote that a passion 'ceases to be a passion, as soon as we form a clear and distinct idea thereof.' In the same part's preface he rejected Descartes's claim that any soul, rightly directed, can win absolute power over its passions; becoming good by habit is Aristotle's teaching, and freedom by grace is Augustine's."
-    },
-    "why": "Willpower fitted \"pushed about by passions\" as well; the stem now places Spinoza and gives his view that feelings have causes, like storms, under laws that nothing breaks. The context shows how understanding loosens a grief."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say who Spinoza was (a lens grinder in Holland in the 1600s) and that he held that all things, our feelings too, follow from causes and that no will stands free of them. That rules out willpower, which now fits 'pushed about by passions' just as well."
+  "check": {
+   "of": "3045d6ad54e6",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://philosophynow.org/issues/159/Spinoza_and_Other_Determinists",
+    "https://sacred-texts.com/phi/spinoza/corr/corr60.htm"
+   ]
   }
  },
  "6d3d81d4dc": {
@@ -141,6 +124,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who Spinoza was (a lens grinder in the Dutch Republic) and that he wanted his claims to be as certain as mathematics, beyond the quarrels of churches and schools. As it stands, a book of meditations or of sayings suits the subject just as well."
+  },
+  "check": {
+   "of": "dcb26d8c5b0d",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.earlymoderntexts.com/assets/pdfs/spinoza1661part4.pdf",
+    "https://en.wikiquote.org/wiki/Baruch_Spinoza"
+   ]
   }
  },
  "a28c05b071": {
@@ -177,6 +170,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who Spinoza was (a lens grinder in Holland in the 1600s, put out of his synagogue in Amsterdam) and that he used 'God' and 'Nature' as two names for the same thing; now any of four 'different answers' would do."
+  },
+  "check": {
+   "of": "487cfe616d32",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/4391/pg4391.txt"
+   ]
   }
  },
  "075968462a": {
@@ -213,9 +215,88 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Name the city (Amsterdam) and say that he never became a Christian and trusted reason over old authorities. As told, with families once forced to be Christians, 'Jesus was the Messiah' is a very likely heresy."
+  },
+  "check": {
+   "of": "5bf5c52dd1c2",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/spinoza/",
+    "https://en.wikipedia.org/wiki/Baruch_Spinoza"
+   ]
   }
  },
- "83813c8573": {
+ "c0e9dc8445": {
+  "first": {
+   "question": "Baruch Spinoza called the fourth part of his Ethics 'Of Human Bondage,' for a life pushed about by passions, and gave the fifth part to human freedom. How did he say a person passes from the one to the other?",
+   "answer": "By understanding his passions clearly, so they lose their hold on him",
+   "choices": [
+    "By the will, which rightly directed can win full power over the passions",
+    "By doing good acts again and again, until goodness becomes a habit",
+    "By God's grace, which frees a will that cannot free itself",
+    "By understanding his passions clearly, so they lose their hold on him"
+   ],
+   "context": "In Part 5, proposition 3, Spinoza wrote that a passion 'ceases to be a passion, as soon as we form a clear and distinct idea thereof.' In the same part's preface he rejected Descartes's claim that any soul, rightly directed, can win absolute power over its passions; becoming good by habit is Aristotle's teaching, and freedom by grace is Augustine's."
+  },
+  "first_hash": "beca83f105",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "beca83f105",
+    "was": {
+     "question": "Baruch Spinoza called the fourth part of his Ethics 'Of Human Bondage,' for a life pushed about by passions, and gave the fifth part to human freedom. How did he say a person passes from the one to the other?",
+     "answer": "By understanding his passions clearly, so they lose their hold on him",
+     "choices": [
+      "By the will, which rightly directed can win full power over the passions",
+      "By doing good acts again and again, until goodness becomes a habit",
+      "By God's grace, which frees a will that cannot free itself",
+      "By understanding his passions clearly, so they lose their hold on him"
+     ],
+     "context": "In Part 5, proposition 3, Spinoza wrote that a passion 'ceases to be a passion, as soon as we form a clear and distinct idea thereof.' In the same part's preface he rejected Descartes's claim that any soul, rightly directed, can win absolute power over its passions; becoming good by habit is Aristotle's teaching, and freedom by grace is Augustine's."
+    },
+    "why": "Willpower fitted \"pushed about by passions\" as well; the stem now places Spinoza and gives his view that feelings have causes, like storms, under laws that nothing breaks. The context shows how understanding loosens a grief."
+   },
+   {
+    "round": "q25",
+    "from": "c0e9dc8445",
+    "was": {
+     "question": "Baruch Spinoza was a thinker of the Dutch Republic in the 1600s. In his Ethics he wrote of two ways to live. In one, which he called bondage, a person is pushed about by his passions, strong feelings such as fear, anger and envy. In the other, the person is free. Spinoza would not laugh at such feelings, or curse them. They belong to human nature, he said, as heat and storms and thunder belong to the air. They have causes that can be studied, as storms have, and nothing that happens ever breaks the laws of nature. How did he say that a person passes from bondage to freedom?",
+     "answer": "By understanding his passions clearly, so they lose their hold on him",
+     "choices": [
+      "By the will, which rightly directed can win full power over the passions",
+      "By doing good acts again and again, until goodness becomes a habit",
+      "By God's grace, which frees a will that cannot free itself",
+      "By understanding his passions clearly, so they lose their hold on him"
+     ],
+     "context": "A passion \"ceases to be a passion, as soon as we form a clear and distinct idea thereof,\" Spinoza wrote in the fifth part of the Ethics. A man who has lost something grieves less, he said, once he sees that it could not by any means have been kept. Nobody pities a baby because it cannot walk or talk, for everybody knows that babies are made so. René Descartes had held that any soul, rightly directed, can win full power over its passions, and Spinoza rejected that. Becoming good by habit is Aristotle's teaching, and freedom by grace is Augustine's."
+    },
+    "why": "his words, not the narrator's"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Spinoza was (a lens grinder in Holland in the 1600s) and that he held that all things, our feelings too, follow from causes and that no will stands free of them. That rules out willpower, which now fits 'pushed about by passions' just as well."
+  },
+  "check": {
+   "of": "f87a7865f4c5",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/spinoza/"
+   ],
+   "note": "The sentence on the baby is Spinoza's own (Ethics V.6, Note) but is told as the narrator's, and at first reading it can be taken as \"a baby is not to be pitied\".",
+   "fix": [
+    [
+     "Nobody pities a baby because it cannot walk or talk, for everybody knows that babies are made so.",
+     "In the same way, he added, nobody pities a baby for not walking or talking, because everybody knows that babies are made so.",
+     "his words, not the narrator's"
+    ]
+   ]
+  }
+ },
+ "9407a8907d": {
   "first": {
    "question": "Baruch Spinoza finished the Ethics about 1675, but a rumour spread that he had a book in press proving that God does not exist. How did the Ethics first reach print?",
    "answer": "His friends printed it soon after his death, marked only by his initials",
@@ -244,11 +325,51 @@
      "context": "Spinoza put off printing for fear of the theologians who had complained of him, and after his death at The Hague in February 1677 his friends printed the Ethics among his posthumous works, the Opera Posthuma, under the initials B.D.S.; the States of Holland banned them in 1678. Critics called the book atheism, though its first part, Of God, argues that God necessarily exists, and the poet Novalis called Spinoza a 'God-intoxicated man'. His book of 1670 had appeared without his name under a false city, his Short Treatise lay in manuscript until the 1800s, and Galileo's Two New Sciences was smuggled out of Italy to the Elzevir press at Leiden in 1638."
     },
     "why": "All four ways into print fitted, and the reader asked why his friends hid what they did; the stem now tells the whole story of the printing and asks for that reason. New key; card changed to teach it."
+   },
+   {
+    "round": "q25",
+    "from": "83813c8573",
+    "was": {
+     "question": "Baruch Spinoza, a thinker of the Dutch Republic, finished his Ethics in 1675 and set about having it printed. Then a rumor spread that the book denied God, and churchmen complained of him to the prince and the magistrates. He put off the printing until things should be quieter, and he kept the pages in his desk. They were still waiting there when he died, in February 1677. His friends now worked fast and in secret. Within about a year the book was out, with no printer's name and no city on it, and only the letters B.D.S. for its author. Why did they work in secret?",
+     "answer": "The pages might be seized and destroyed before they were printed",
+     "choices": [
+      "The pages might be seized and destroyed before they were printed",
+      "Spinoza had ordered them to burn the pages, not to print them",
+      "They had written much of the book themselves, and feared to be found out",
+      "A rival was hurrying to print the pages as a book of his own"
+     ],
+     "context": "The friends feared that Spinoza's papers would be taken from them and destroyed, and what came next showed that they had cause. The Ethics was printed among his posthumous works, and in 1678 the States of Holland banned them. Critics called the book atheism, though its first part, \"Of God,\" argues that God necessarily exists, and the poet Novalis called Spinoza a \"God-intoxicated man.\" The letters stand for Benedictus de Spinoza, the Latin form of his name."
+    },
+    "why": "says who the prince was; \"he\" could be the Prince"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Place him (a thinker in the Dutch Republic in the 1600s), and finish the story of the rumour: churchmen complained of him to the authorities, so he put off the printing and kept the book in his desk, and he died within two years. As told, all four ways into print fit. A better question may be why he held it back."
+  },
+  "check": {
+   "of": "ede2d1de2930",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.earlymoderntexts.com/assets/pdfs/spinoza1661part4.pdf",
+    "https://www.gutenberg.org/cache/epub/31205/pg31205.txt",
+    "https://en.wikipedia.org/wiki/Baruch_Spinoza"
+   ],
+   "note": "A republic with \"the prince\" puzzles a reader who does not know of the Prince of Orange, who then led the Dutch.",
+   "fix": [
+    [
+     "churchmen complained of him to the prince and the magistrates",
+     "churchmen complained of him to the Prince of Orange, who led the country, and to the magistrates",
+     "says who the prince was"
+    ],
+    [
+     "He put off the printing until",
+     "Spinoza put off the printing until",
+     "\"he\" could be the Prince"
+    ]
+   ]
   }
  }
 }

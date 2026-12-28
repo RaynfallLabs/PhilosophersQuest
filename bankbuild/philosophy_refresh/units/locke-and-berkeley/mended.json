@@ -33,42 +33,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Name the book, An Essay Concerning Human Understanding, or say what the friends were asking (what we can know of right and wrong and of religion). 'One book' and 'a hard question' hide the scene, and 'Take the question apart' or 'Set out what the wisest had thought' are as good a cure for men who are stuck."
-  }
- },
- "962e3f6f27": {
-  "first": {
-   "question": "John Locke studied medicine, learned chemistry from Robert Boyle and was elected to the Royal Society, England's society of men of science, in 1668. His Essay Concerning Human Understanding came out about two years after Isaac Newton's Principia. In its opening letter Locke wrote that not everyone could hope to be a Boyle. How did he describe his own part beside such men?",
-   "answer": "An under-labourer, clearing rubbish off the road to knowledge",
-   "choices": [
-    "A midwife, helping other men bring their own ideas to birth",
-    "A tuner of instruments, so that better hands may play on them",
-    "An under-labourer, clearing rubbish off the road to knowledge",
-    "A builder who pulls his own house down to raise it up anew"
-   ],
-   "context": "In the 'Epistle to the Reader' (1689) Locke named 'the great Huygenius and the incomparable Mr. Newton' among the master-builders of his age, and wrote that 'it is ambition enough to be employed as an under-labourer in clearing the ground a little, and removing some of the rubbish that lies in the way to knowledge.' Socrates called himself a midwife of other men's ideas in Plato's Theaetetus, Francis Bacon said he had been 'content to tune the instruments of the Muses, that they may play that have better hands', and René Descartes likened himself to a man who takes down his own house to build it anew."
   },
-  "first_hash": "4e724c3bc6",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "4e724c3bc6",
-    "was": {
-     "question": "John Locke studied medicine, learned chemistry from Robert Boyle and was elected to the Royal Society, England's society of men of science, in 1668. His Essay Concerning Human Understanding came out about two years after Isaac Newton's Principia. In its opening letter Locke wrote that not everyone could hope to be a Boyle. How did he describe his own part beside such men?",
-     "answer": "An under-labourer, clearing rubbish off the road to knowledge",
-     "choices": [
-      "A midwife, helping other men bring their own ideas to birth",
-      "A tuner of instruments, so that better hands may play on them",
-      "An under-labourer, clearing rubbish off the road to knowledge",
-      "A builder who pulls his own house down to raise it up anew"
-     ],
-     "context": "In the 'Epistle to the Reader' (1689) Locke named 'the great Huygenius and the incomparable Mr. Newton' among the master-builders of his age, and wrote that 'it is ambition enough to be employed as an under-labourer in clearing the ground a little, and removing some of the rubbish that lies in the way to knowledge.' Socrates called himself a midwife of other men's ideas in Plato's Theaetetus, Francis Bacon said he had been 'content to tune the instruments of the Muses, that they may play that have better hands', and René Descartes likened himself to a man who takes down his own house to build it anew."
-    },
-    "why": "The midwife and the tuner were modest helpers too: the stem now says what the Essay is about and what blocked the scientists, and all four choices are jobs on one building site, three of them Descartes's."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The midwife and the tuner are modest helpers too, so three choices fit. Say what the Essay is about (what the human mind can and cannot know) and what Locke thought blocked the scientists: fuzzy words and grand talk that meant nothing. Then the labourer who clears the way fits and the others do not."
+  "check": {
+   "of": "f73da1aba4ed",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/10615/10615-h/10615-h.htm"
+   ]
   }
  },
  "54ce621db1": {
@@ -105,42 +78,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Two choices are a No with a good reason, and nothing in the stem says which reason was Locke's. Say that Locke held that we are born with no ideas and that everything we know comes to us through experience; and either drop the other No or say that he thought sight and touch can both give us the idea of a shape."
-  }
- },
- "4269690940": {
-  "first": {
-   "question": "George Berkeley held that the trees in a park are ideas, and that an idea can exist only in a mind that perceives it. What did he say becomes of the trees when no person is there to see them?",
-   "answer": "They still exist, perceived by God, the infinite mind",
-   "choices": [
-    "They cease to be, until someone comes back to see them",
-    "They still exist, kept in the minds of those who saw them",
-    "They still exist, perceived by God, the infinite mind",
-    "They still exist, as countless tiny substances like souls"
-   ],
-   "context": "Things not perceived by any created spirit, Berkeley wrote in the Principles (1710), must 'subsist in the mind of some eternal spirit', and in his Three Dialogues (1713) he argued that there is 'an infinite omnipresent Spirit who contains and supports' the world. That things vanish when unseen is a common misreading of him; and it was Leibniz, not Berkeley, who built the world out of simple substances like souls, which he called monads."
   },
-  "first_hash": "f082999a6e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f082999a6e",
-    "was": {
-     "question": "George Berkeley held that the trees in a park are ideas, and that an idea can exist only in a mind that perceives it. What did he say becomes of the trees when no person is there to see them?",
-     "answer": "They still exist, perceived by God, the infinite mind",
-     "choices": [
-      "They cease to be, until someone comes back to see them",
-      "They still exist, kept in the minds of those who saw them",
-      "They still exist, perceived by God, the infinite mind",
-      "They still exist, as countless tiny substances like souls"
-     ],
-     "context": "Things not perceived by any created spirit, Berkeley wrote in the Principles (1710), must 'subsist in the mind of some eternal spirit', and in his Three Dialogues (1713) he argued that there is 'an infinite omnipresent Spirit who contains and supports' the world. That things vanish when unseen is a common misreading of him; and it was Leibniz, not Berkeley, who built the world out of simple substances like souls, which he called monads."
-    },
-    "why": "By the stem's own words the trees should vanish: the stem now states his rule, puts that objection, and says that he denied it, then asks how; every wrong choice breaks his rule."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "By the stem's own words the trees should vanish, so 'they cease to be, until someone comes back' is the answer that follows. Say that critics charged him with just that, and that Berkeley, a bishop, denied it; then ask how he answered them."
+  "check": {
+   "of": "40489be49cad",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/molyneux-problem/",
+    "https://www.gutenberg.org/files/10615/10615-h/10615-h.htm"
+   ]
   }
  },
  "d97896d113": {
@@ -177,9 +124,157 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give one thing about the older man that a student could know him by, such as that he had lately finished a great dictionary of English, and say that the friend later wrote his life. As told, Reid, who answered Berkeley with common sense, would fit."
+  },
+  "check": {
+   "of": "efb0e0eaae5c",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://wist.info/johnson-samuel/22566/",
+    "https://grokipedia.com/page/Noah_Webster"
+   ]
   }
  },
- "ea98a2cbc1": {
+ "2826bb51de": {
+  "first": {
+   "question": "John Locke studied medicine, learned chemistry from Robert Boyle and was elected to the Royal Society, England's society of men of science, in 1668. His Essay Concerning Human Understanding came out about two years after Isaac Newton's Principia. In its opening letter Locke wrote that not everyone could hope to be a Boyle. How did he describe his own part beside such men?",
+   "answer": "An under-labourer, clearing rubbish off the road to knowledge",
+   "choices": [
+    "A midwife, helping other men bring their own ideas to birth",
+    "A tuner of instruments, so that better hands may play on them",
+    "An under-labourer, clearing rubbish off the road to knowledge",
+    "A builder who pulls his own house down to raise it up anew"
+   ],
+   "context": "In the 'Epistle to the Reader' (1689) Locke named 'the great Huygenius and the incomparable Mr. Newton' among the master-builders of his age, and wrote that 'it is ambition enough to be employed as an under-labourer in clearing the ground a little, and removing some of the rubbish that lies in the way to knowledge.' Socrates called himself a midwife of other men's ideas in Plato's Theaetetus, Francis Bacon said he had been 'content to tune the instruments of the Muses, that they may play that have better hands', and René Descartes likened himself to a man who takes down his own house to build it anew."
+  },
+  "first_hash": "4e724c3bc6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4e724c3bc6",
+    "was": {
+     "question": "John Locke studied medicine, learned chemistry from Robert Boyle and was elected to the Royal Society, England's society of men of science, in 1668. His Essay Concerning Human Understanding came out about two years after Isaac Newton's Principia. In its opening letter Locke wrote that not everyone could hope to be a Boyle. How did he describe his own part beside such men?",
+     "answer": "An under-labourer, clearing rubbish off the road to knowledge",
+     "choices": [
+      "A midwife, helping other men bring their own ideas to birth",
+      "A tuner of instruments, so that better hands may play on them",
+      "An under-labourer, clearing rubbish off the road to knowledge",
+      "A builder who pulls his own house down to raise it up anew"
+     ],
+     "context": "In the 'Epistle to the Reader' (1689) Locke named 'the great Huygenius and the incomparable Mr. Newton' among the master-builders of his age, and wrote that 'it is ambition enough to be employed as an under-labourer in clearing the ground a little, and removing some of the rubbish that lies in the way to knowledge.' Socrates called himself a midwife of other men's ideas in Plato's Theaetetus, Francis Bacon said he had been 'content to tune the instruments of the Muses, that they may play that have better hands', and René Descartes likened himself to a man who takes down his own house to build it anew."
+    },
+    "why": "The midwife and the tuner were modest helpers too: the stem now says what the Essay is about and what blocked the scientists, and all four choices are jobs on one building site, three of them Descartes's."
+   },
+   {
+    "round": "q25",
+    "from": "962e3f6f27",
+    "was": {
+     "question": "John Locke was an English philosopher, and some of the greatest scientists of the 1600s were his friends. His own book, An Essay Concerning Human Understanding, asks what the mind can know and what it cannot. In its opening letter he called men such as Robert Boyle and Isaac Newton \"master-builders,\" whose works would last for ages. Yet knowledge would be much further along, he said, if learned men had not filled the sciences with long, strange words that meant little or nothing. Not everyone could hope to be a Boyle, he wrote, and he asked for only a small job beside the master-builders. What was it?",
+     "answer": "Clearing the ground and carting off the rubbish, as a laborer does",
+     "choices": [
+      "Clearing the ground and carting off the rubbish, as a laborer does",
+      "Drawing the plan that all the others follow, as an architect does",
+      "Laying a firm foundation under the whole, as a mason does",
+      "Pulling his own house down to build it anew, as an owner may"
+     ],
+     "context": "It was \"ambition enough,\" Locke wrote, \"to be employed as an under-labourer in clearing the ground a little, and removing some of the rubbish that lies in the way to knowledge.\" The rubbish was the \"frivolous use of uncouth, affected, or unintelligible terms,\" hard words that people mistook for deep learning. He gave a whole part of the Essay, its Third Book, to words and how they go wrong. René Descartes had wanted a bigger job. He praised the town that a single architect plans, looked for new foundations for all that he believed, and compared himself to a man who takes down his own house to build it anew."
+    },
+    "why": "Locke says hard, not long"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The midwife and the tuner are modest helpers too, so three choices fit. Say what the Essay is about (what the human mind can and cannot know) and what Locke thought blocked the scientists: fuzzy words and grand talk that meant nothing. Then the labourer who clears the way fits and the others do not."
+  },
+  "check": {
+   "of": "9b21c6dbe4bb",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/10615/10615-h/10615-h.htm"
+   ],
+   "note": "Locke complains of \"hard and misapplied words, with little or no meaning\"; he does not say that they are long.",
+   "fix": [
+    [
+     "with long, strange words that meant little or nothing",
+     "with hard, strange words that meant little or nothing",
+     "Locke says hard, not long"
+    ]
+   ]
+  }
+ },
+ "4269690940": {
+  "first": {
+   "question": "George Berkeley held that the trees in a park are ideas, and that an idea can exist only in a mind that perceives it. What did he say becomes of the trees when no person is there to see them?",
+   "answer": "They still exist, perceived by God, the infinite mind",
+   "choices": [
+    "They cease to be, until someone comes back to see them",
+    "They still exist, kept in the minds of those who saw them",
+    "They still exist, perceived by God, the infinite mind",
+    "They still exist, as countless tiny substances like souls"
+   ],
+   "context": "Things not perceived by any created spirit, Berkeley wrote in the Principles (1710), must 'subsist in the mind of some eternal spirit', and in his Three Dialogues (1713) he argued that there is 'an infinite omnipresent Spirit who contains and supports' the world. That things vanish when unseen is a common misreading of him; and it was Leibniz, not Berkeley, who built the world out of simple substances like souls, which he called monads."
+  },
+  "first_hash": "f082999a6e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f082999a6e",
+    "was": {
+     "question": "George Berkeley held that the trees in a park are ideas, and that an idea can exist only in a mind that perceives it. What did he say becomes of the trees when no person is there to see them?",
+     "answer": "They still exist, perceived by God, the infinite mind",
+     "choices": [
+      "They cease to be, until someone comes back to see them",
+      "They still exist, kept in the minds of those who saw them",
+      "They still exist, perceived by God, the infinite mind",
+      "They still exist, as countless tiny substances like souls"
+     ],
+     "context": "Things not perceived by any created spirit, Berkeley wrote in the Principles (1710), must 'subsist in the mind of some eternal spirit', and in his Three Dialogues (1713) he argued that there is 'an infinite omnipresent Spirit who contains and supports' the world. That things vanish when unseen is a common misreading of him; and it was Leibniz, not Berkeley, who built the world out of simple substances like souls, which he called monads."
+    },
+    "why": "By the stem's own words the trees should vanish: the stem now states his rule, puts that objection, and says that he denied it, then asks how; every wrong choice breaks his rule."
+   },
+   {
+    "round": "q25",
+    "from": "4269690940",
+    "was": {
+     "question": "George Berkeley, an Irish clergyman, made a startling claim in a book of 1710. There is no such thing as matter, he wrote. There are only minds and the ideas in them. A tree in a park is a set of ideas, such as green and tall and rough, and an idea can exist only while some mind perceives it. He knew what readers would object. By that rule, would the tree not vanish whenever everybody went home, and come back when somebody looked? No, he answered, it is there the whole time. How could that be, by his own rule?",
+     "answer": "God perceives it always, even when no person does",
+     "choices": [
+      "It is made of solid stuff, which is there seen or unseen",
+      "It has a soul of its own, and so it perceives itself",
+      "God perceives it always, even when no person does",
+      "It was made once, and what is made can never turn into nothing"
+     ],
+     "context": "What no human mind perceives, Berkeley wrote in his Principles of Human Knowledge (1710), must \"subsist in the mind of some eternal spirit.\" In his Three Dialogues (1713) he made this an argument for God: since the world does not depend on our looking at it, there must be \"an infinite omnipresent Spirit who contains and supports it.\" Many people still think he taught that things vanish when nobody sees them. John Locke had held that there is matter behind what we see, Gottfried Wilhelm Leibniz built the world out of simple things like souls, and the Roman poet Lucretius wrote that nothing returns to nothing."
+    },
+    "why": "his full either-or"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "By the stem's own words the trees should vanish, so 'they cease to be, until someone comes back' is the answer that follows. Say that critics charged him with just that, and that Berkeley, a bishop, denied it; then ask how he answered them."
+  },
+  "check": {
+   "of": "5979d0af53f0",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/4723/4723-h/4723-h.htm"
+   ],
+   "note": "Principles, section 6, gives two ways (no existence at all, or in the mind of some eternal spirit); the context gives only the second as a \"must\".",
+   "fix": [
+    [
+     "must \"subsist in the mind of some eternal spirit.\"",
+     "must either have no existence at all or else \"subsist in the mind of some eternal spirit.\"",
+     "his full either-or"
+    ]
+   ]
+  }
+ },
+ "e0e5c389c8": {
   "first": {
    "question": "Many people credit George Berkeley with the riddle 'If a tree falls in a forest and no one is around to hear it, does it make a sound?' Researchers have hunted for its first appearance in print. Where is the earliest printing of the riddle, in any wording, that they have found?",
    "answer": "In the magazine The Chautauquan, printed in the 1880s",
@@ -208,11 +303,44 @@
      "context": "The Chautauquan, an American magazine, asked in June 1883 whether a tree falling on an island with no people on it would make any sound, and answered: 'No. Sound is the sensation excited in the ear when the air or other medium is set in motion.' It is the earliest printing researchers have found; the forest wording most people know comes from the physics textbook of Charles Mann and George Twiss (1910). Berkeley never asked the riddle, for his Principles (1710) asks only whether trees in a park or books in a closet exist 'and nobody by to perceive them', and Hume's Enquiry (1748) does not ask it either."
     },
     "why": "A magazine that no class teaches was a pure guess: the stem now tells the scrap (not Berkeley's, first found in 1883) and asks why the magazine answered no, which a reader can reason out."
+   },
+   {
+    "round": "q25",
+    "from": "ea98a2cbc1",
+    "was": {
+     "question": "A well-known riddle asks, \"If a tree falls in a forest and no one is around to hear it, does it make a sound?\" Many people credit it to George Berkeley, an Irish bishop of the 1700s, who wrote about trees in a park with nobody there to see them. But it is in none of his books. The oldest printing that anyone has found is from June 1883, in an American magazine called The Chautauquan. The magazine asked about a tree that falls on an island where nobody lives, and it gave its own answer: no, there would not be any sound. Nobody doubts that such a tree would shake the air as it fell. Why, then, did the magazine say no?",
+     "answer": "A sound, it said, is something felt in an ear, and no ear was there",
+     "choices": [
+      "A tree, it said, is no longer there once no mind perceives it",
+      "Nobody, it said, can know what happens in a place with no people",
+      "A sound, it said, is something felt in an ear, and no ear was there",
+      "A sound, it said, dies away at sea before it can come to any ear"
+     ],
+     "context": "\"Sound is the sensation excited in the ear when the air or other medium is set in motion,\" the magazine explained. If \"sound\" means the shaking of the air instead, then the answer turns to yes: the riddle plays on one word with two meanings. The wording that most people know seems to come from a physics textbook of 1910 by Charles Mann and George Twiss. Berkeley died in 1753 and never asked the riddle. His Principles (1710) asks only about trees in a park, or books in a closet, \"and nobody by to perceive them.\""
+    },
+    "why": "\"it\" could mean the trees"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "A magazine that no class teaches, and nothing in the stem points to it: a pure guess. Ask instead what Berkeley, who held that to be is to be perceived, would say about a tree that no person sees, or why the riddle came to be tied to his name."
+  },
+  "check": {
+   "of": "a4d9e0e2c177",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/If_a_tree_falls_in_a_forest"
+   ],
+   "note": "\"It\" comes after a sentence about trees in a park, which ARE in his book.",
+   "fix": [
+    [
+     "But it is in none of his books.",
+     "But the riddle is in none of his books.",
+     "\"it\" could mean the trees"
+    ]
+   ]
   }
  }
 }

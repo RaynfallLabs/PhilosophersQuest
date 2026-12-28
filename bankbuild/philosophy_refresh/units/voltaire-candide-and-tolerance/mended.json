@@ -1,76 +1,4 @@
 {
- "8547340491": {
-  "first": {
-   "question": "François-Marie Arouet, who wrote as Voltaire, the Baron de Montesquieu, David Hume and Jean-Jacques Rousseau each wrote about the freedom of the English. Which line did Voltaire write?",
-   "answer": "An Englishman, as one to whom liberty is natural, may go to heaven his own way.",
-   "choices": [
-    "One nation there is also in the world, that has for the direct end of its constitution political liberty.",
-    "An Englishman, as one to whom liberty is natural, may go to heaven his own way.",
-    "Nothing is more apt to surprise a foreigner, than the extreme liberty, which we enjoy in this country, of communicating whatever we please to the public.",
-    "The people of England regards itself as free; but it is grossly mistaken."
-   ],
-   "context": "Voltaire wrote it in his Letters on the English (1733 in English, 1734 in French), the book of his years in England, in the letter on the Church of England; in the next letter he added that England's many sects 'all live happy and in peace', since no one of them could rule the rest. Montesquieu meant England by the nation whose constitution aims at liberty (The Spirit of the Laws, 1748), Hume, a Scot, wrote of the free press that surprises foreigners, and Rousseau scorned the English as free only at election time (The Social Contract, 1762)."
-  },
-  "first_hash": "8af048727e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "8af048727e",
-    "was": {
-     "question": "François-Marie Arouet, who wrote as Voltaire, the Baron de Montesquieu, David Hume and Jean-Jacques Rousseau each wrote about the freedom of the English. Which line did Voltaire write?",
-     "answer": "An Englishman, as one to whom liberty is natural, may go to heaven his own way.",
-     "choices": [
-      "One nation there is also in the world, that has for the direct end of its constitution political liberty.",
-      "An Englishman, as one to whom liberty is natural, may go to heaven his own way.",
-      "Nothing is more apt to surprise a foreigner, than the extreme liberty, which we enjoy in this country, of communicating whatever we please to the public.",
-      "The people of England regards itself as free; but it is grossly mistaken."
-     ],
-     "context": "Voltaire wrote it in his Letters on the English (1733 in English, 1734 in French), the book of his years in England, in the letter on the Church of England; in the next letter he added that England's many sects 'all live happy and in peace', since no one of them could rule the rest. Montesquieu meant England by the nation whose constitution aims at liberty (The Spirit of the Laws, 1748), Hume, a Scot, wrote of the free press that surprises foreigners, and Rousseau scorned the English as free only at election time (The Social Contract, 1762)."
-    },
-    "why": "four bare names and four lines on one subject; the stem now says what struck Voltaire in England and what each of the others cared about, so each line can be matched to its man"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that Voltaire, twice locked in the Bastille, spent some years in England in the 1720s and was struck that men of many churches lived there side by side, while France allowed only one. Now it is four bare names and four lines, and praise of England's constitution fits him as well."
-  }
- },
- "8070e79d5b": {
-  "first": {
-   "question": "Voltaire's poem on the Lisbon earthquake of 1755 asked how a good God could let tens of thousands die. One reader wrote back to him that 'nature did not assemble there twenty thousand houses of six or seven stories,' and that had the city's people lived more spread out and in lighter houses, the damage would have been far less. Who wrote that letter?",
-   "answer": "Jean-Jacques Rousseau",
-   "choices": [
-    "Immanuel Kant",
-    "Denis Diderot",
-    "Jean le Rond d'Alembert",
-    "Jean-Jacques Rousseau"
-   ],
-   "context": "Jean-Jacques Rousseau wrote it to Voltaire on 18 August 1756: people crowded into a great city, not nature alone, had made the disaster so deadly, a charge in keeping with his view that society harms people. Immanuel Kant wrote about the same earthquake in 1756, but in three essays on its natural causes, not in a letter to Voltaire."
-  },
-  "first_hash": "4770c4ce68",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "4770c4ce68",
-    "was": {
-     "question": "Voltaire's poem on the Lisbon earthquake of 1755 asked how a good God could let tens of thousands die. One reader wrote back to him that 'nature did not assemble there twenty thousand houses of six or seven stories,' and that had the city's people lived more spread out and in lighter houses, the damage would have been far less. Who wrote that letter?",
-     "answer": "Jean-Jacques Rousseau",
-     "choices": [
-      "Immanuel Kant",
-      "Denis Diderot",
-      "Jean le Rond d'Alembert",
-      "Jean-Jacques Rousseau"
-     ],
-     "context": "Jean-Jacques Rousseau wrote it to Voltaire on 18 August 1756: people crowded into a great city, not nature alone, had made the disaster so deadly, a charge in keeping with his view that society harms people. Immanuel Kant wrote about the same earthquake in 1756, but in three essays on its natural causes, not in a letter to Voltaire."
-    },
-    "why": "nothing in the stem drew the writer; it now gives his great idea and his move out of Paris, and says who Voltaire was"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "One line that draws the writer: he held that nature makes men good and that crowded cities and society spoil them. All four choices were thinkers of that day, and Kant wrote about the earthquake too."
-  }
- },
  "30c49a56d4": {
   "first": {
    "question": "Candide, the hero of Voltaire's novel, speaks its last words after years of war, shipwreck and loss: 'we must cultivate our garden' (in French, 'il faut cultiver notre jardin'). What did he mean?",
@@ -105,6 +33,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The line is cut loose from its occasion; the quiet life, or even 'all is for the best', could be meant. Say that Candide and his friends had at last settled on a small farm, and that his old teacher Pangloss was still explaining how every disaster had been for the best when Candide answered him so."
+  },
+  "check": {
+   "of": "a087f970fc17",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/19942/19942-h/19942-h.htm"
+   ]
   }
  },
  "0b507232c8": {
@@ -141,6 +78,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the occasion: in 1762 a court at Toulouse had Jean Calas, a Protestant, broken on the wheel on a false charge of killing his son to stop him from turning Catholic, and Voltaire fought for years to clear his name. Say also that he believed in God and was a friend of kings. As told, the king or all religion could be the infamous thing."
+  },
+  "check": {
+   "of": "9c41c677e28e",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fran%C3%A7ois-Jean_de_la_Barre"
+   ]
   }
  },
  "3a729f73f4": {
@@ -177,6 +123,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give the occasion: he wrote after a Protestant father in Toulouse, Jean Calas, was put to death in 1762 on a false charge of killing his son to stop him turning Catholic, and the writer fought to clear his name. By the bare line Rousseau or Montesquieu could have said it."
+  },
+  "check": {
+   "of": "421c646c3aef",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Jean_Calas"
+   ]
   }
  },
  "bbdeeee34e": {
@@ -213,6 +168,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A refuge over the border and a city that printed anything both fit, and no reader could know that they are false. Say that he had bought the estate himself, that Geneva was a small republic outside France, and that its council also burned books and forbade his plays. Then ask how a home on the border helped him."
+  },
+  "check": {
+   "of": "81c95c15fd29",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ferney-Voltaire",
+    "https://en.wikipedia.org/wiki/Candide"
+   ]
   }
  },
  "dcd928dbc8": {
@@ -249,9 +214,157 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "One line on what the sage said: that the mind starts like blank paper and gets all its ideas from experience, where others had made up tales of what the soul is. Hobbes also wrote on the mind, and 'romance' and 'history' are used in old senses that a grade 8 reader must work out."
+  },
+  "check": {
+   "of": "19d109664d24",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/2445/2445-h/2445-h.htm"
+   ]
   }
  },
- "b5934b3219": {
+ "c5b2a5ab3f": {
+  "first": {
+   "question": "François-Marie Arouet, who wrote as Voltaire, the Baron de Montesquieu, David Hume and Jean-Jacques Rousseau each wrote about the freedom of the English. Which line did Voltaire write?",
+   "answer": "An Englishman, as one to whom liberty is natural, may go to heaven his own way.",
+   "choices": [
+    "One nation there is also in the world, that has for the direct end of its constitution political liberty.",
+    "An Englishman, as one to whom liberty is natural, may go to heaven his own way.",
+    "Nothing is more apt to surprise a foreigner, than the extreme liberty, which we enjoy in this country, of communicating whatever we please to the public.",
+    "The people of England regards itself as free; but it is grossly mistaken."
+   ],
+   "context": "Voltaire wrote it in his Letters on the English (1733 in English, 1734 in French), the book of his years in England, in the letter on the Church of England; in the next letter he added that England's many sects 'all live happy and in peace', since no one of them could rule the rest. Montesquieu meant England by the nation whose constitution aims at liberty (The Spirit of the Laws, 1748), Hume, a Scot, wrote of the free press that surprises foreigners, and Rousseau scorned the English as free only at election time (The Social Contract, 1762)."
+  },
+  "first_hash": "8af048727e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8af048727e",
+    "was": {
+     "question": "François-Marie Arouet, who wrote as Voltaire, the Baron de Montesquieu, David Hume and Jean-Jacques Rousseau each wrote about the freedom of the English. Which line did Voltaire write?",
+     "answer": "An Englishman, as one to whom liberty is natural, may go to heaven his own way.",
+     "choices": [
+      "One nation there is also in the world, that has for the direct end of its constitution political liberty.",
+      "An Englishman, as one to whom liberty is natural, may go to heaven his own way.",
+      "Nothing is more apt to surprise a foreigner, than the extreme liberty, which we enjoy in this country, of communicating whatever we please to the public.",
+      "The people of England regards itself as free; but it is grossly mistaken."
+     ],
+     "context": "Voltaire wrote it in his Letters on the English (1733 in English, 1734 in French), the book of his years in England, in the letter on the Church of England; in the next letter he added that England's many sects 'all live happy and in peace', since no one of them could rule the rest. Montesquieu meant England by the nation whose constitution aims at liberty (The Spirit of the Laws, 1748), Hume, a Scot, wrote of the free press that surprises foreigners, and Rousseau scorned the English as free only at election time (The Social Contract, 1762)."
+    },
+    "why": "four bare names and four lines on one subject; the stem now says what struck Voltaire in England and what each of the others cared about, so each line can be matched to its man"
+   },
+   {
+    "round": "q25",
+    "from": "8547340491",
+    "was": {
+     "question": "Voltaire was a Parisian whose sharp pen had put him in prison, and in 1726 he left for England. The law of France let people worship in no church but the Catholic one. In England he found Anglicans, Quakers, Presbyterians and Jews living side by side, and he came to admire the English so much that he wrote a book about them. The other three lines here are by David Hume, a Scot who lived under the same king as the English; by Montesquieu, who compared the ways in which nations are governed; and by Jean-Jacques Rousseau, who held that only a people that makes its own laws is free. Which line is Voltaire's?",
+     "answer": "An Englishman, as one to whom liberty is natural, may go to heaven his own way.",
+     "choices": [
+      "One nation there is also in the world, that has for the direct end of its constitution political liberty.",
+      "An Englishman, as one to whom liberty is natural, may go to heaven his own way.",
+      "Nothing is more apt to surprise a foreigner, than the extreme liberty, which we enjoy in this country, of communicating whatever we please to the public.",
+      "The people of England regards itself as free; but it is grossly mistaken."
+     ],
+     "context": "The line stands in the letter on the Church of England in his Letters on the English (1733). The first seven letters of that book are all about religion, and four of them are on the Quakers. With so many faiths in one land, Voltaire wrote, \"they all live happy and in peace.\" In Paris the hangman burned the book. Montesquieu's one nation is England too, but what he praised was the way its government was built. Hume was writing of the freedom of the press, and Rousseau said that the English were free only while they were electing their Parliament."
+    },
+    "why": "Alsace kept its Lutheran churches"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Voltaire, twice locked in the Bastille, spent some years in England in the 1720s and was struck that men of many churches lived there side by side, while France allowed only one. Now it is four bare names and four lines, and praise of England's constitution fits him as well."
+  },
+  "check": {
+   "of": "33fd5a5db3ae",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/2445/2445-h/2445-h.htm",
+    "https://museeprotestant.org/en/notice/alsace-in-the-xviith-century/"
+   ],
+   "note": "The law of 1685 did not reach Alsace, where Lutherans kept their churches under the Peace of Westphalia (Musee protestant).",
+   "fix": [
+    [
+     "The law of France let people worship in no church but the Catholic one.",
+     "In most of France the law allowed no church but the Catholic one.",
+     "Alsace kept its Lutheran churches"
+    ]
+   ]
+  }
+ },
+ "c5dde8fbdb": {
+  "first": {
+   "question": "Voltaire's poem on the Lisbon earthquake of 1755 asked how a good God could let tens of thousands die. One reader wrote back to him that 'nature did not assemble there twenty thousand houses of six or seven stories,' and that had the city's people lived more spread out and in lighter houses, the damage would have been far less. Who wrote that letter?",
+   "answer": "Jean-Jacques Rousseau",
+   "choices": [
+    "Immanuel Kant",
+    "Denis Diderot",
+    "Jean le Rond d'Alembert",
+    "Jean-Jacques Rousseau"
+   ],
+   "context": "Jean-Jacques Rousseau wrote it to Voltaire on 18 August 1756: people crowded into a great city, not nature alone, had made the disaster so deadly, a charge in keeping with his view that society harms people. Immanuel Kant wrote about the same earthquake in 1756, but in three essays on its natural causes, not in a letter to Voltaire."
+  },
+  "first_hash": "4770c4ce68",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4770c4ce68",
+    "was": {
+     "question": "Voltaire's poem on the Lisbon earthquake of 1755 asked how a good God could let tens of thousands die. One reader wrote back to him that 'nature did not assemble there twenty thousand houses of six or seven stories,' and that had the city's people lived more spread out and in lighter houses, the damage would have been far less. Who wrote that letter?",
+     "answer": "Jean-Jacques Rousseau",
+     "choices": [
+      "Immanuel Kant",
+      "Denis Diderot",
+      "Jean le Rond d'Alembert",
+      "Jean-Jacques Rousseau"
+     ],
+     "context": "Jean-Jacques Rousseau wrote it to Voltaire on 18 August 1756: people crowded into a great city, not nature alone, had made the disaster so deadly, a charge in keeping with his view that society harms people. Immanuel Kant wrote about the same earthquake in 1756, but in three essays on its natural causes, not in a letter to Voltaire."
+    },
+    "why": "nothing in the stem drew the writer; it now gives his great idea and his move out of Paris, and says who Voltaire was"
+   },
+   {
+    "round": "q25",
+    "from": "8070e79d5b",
+    "was": {
+     "question": "An earthquake destroyed Lisbon, the capital of Portugal, on a holy day in November 1755, while the churches were full. Tens of thousands of people died. Voltaire, the most famous writer in France, asked in a poem how a good God could let it happen. One reader sent him an answer. In the spring of 1756 he had left Paris for a cottage beside a forest, for he held that people are good by nature and that society spoils them. Do not blame God or nature for all of it, he told Voltaire: \"nature did not assemble there twenty thousand houses of six or seven stories.\" If the people had lived farther apart and in lighter houses, the harm would have been far less. Who was he?",
+     "answer": "Jean-Jacques Rousseau",
+     "choices": [
+      "Immanuel Kant",
+      "Denis Diderot",
+      "Jean le Rond d'Alembert",
+      "Jean-Jacques Rousseau"
+     ],
+     "context": "Jean-Jacques Rousseau sent the letter on August 18, 1756. People had crowded themselves into tall houses in one great city, he argued, and that was why so many of them died. It fitted what he taught all his life, that most of our troubles are of our own making. Immanuel Kant wrote about the same earthquake in 1756, but in three essays on its natural causes, and he lived far away in Königsberg, in Prussia. Denis Diderot and Jean le Rond d'Alembert were the editors of the great French Encyclopédie."
+    },
+    "why": "\"he\" could be Voltaire"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One line that draws the writer: he held that nature makes men good and that crowded cities and society spoil them. All four choices were thinkers of that day, and Kant wrote about the earthquake too."
+  },
+  "check": {
+   "of": "f08b015cdec3",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://erenow.org/modern/rousseau-revolution-a-history-of-civilization-in-france-england-and-germany-from-1756-and-in-the-remainder-of-europe-from-1715-1789/38.php"
+   ],
+   "note": "\"One reader sent him an answer. In the spring of 1756 he had left Paris\": \"he\" can be read of Voltaire.",
+   "fix": [
+    [
+     "In the spring of 1756 he had left Paris for a cottage beside a forest",
+     "This reader had left Paris in the spring of 1756 for a cottage beside a forest",
+     "\"he\" could be Voltaire"
+    ]
+   ]
+  }
+ },
+ "b3d2f37b15": {
   "first": {
    "question": "Late in life Voltaire answered an old underground book which claimed that Moses, Jesus and Muhammad had all been impostors. In a verse letter to its unknown author he wrote his most famous line about God: 'If God did not exist, it would be necessary to invent him.' What did he mean by it?",
    "answer": "Belief in a God who judges is needed to keep people, and kings, just",
@@ -296,11 +409,44 @@
      "context": "Will a tenant who does not believe in God pay his rent any better, Voltaire asked the author. Belief in God, he wrote, is \"the sacred bond of society,\" a curb on the wicked and the hope of the just, and he wanted kings to fear God too. He was sure that a Creator exists, as sure as that a house has an architect, so the line is no confession that people made God up. The bet on God belongs to Blaise Pascal, a French thinker of the century before."
     },
     "why": "never said what God is needed for; now told in the stem"
+   },
+   {
+    "round": "q25",
+    "from": "b5934b3219",
+    "was": {
+     "question": "Voltaire mocked priests all his life, but one old secret book went too far even for him. It claimed that Moses, Jesus and Muhammad had all been frauds, and he took its unknown author for an enemy of God. He answered it about 1770 in a letter in verse. God is not to blame for the foolishness of priests, he wrote there: a house may be full of rats and lizards, but it had an architect all the same. Then came his most famous line about God: \"If God did not exist, it would be necessary to invent him.\" A few lines later he asks the author whether a tenant who believes in no God will pay his rent any better for it. What did the famous line mean?",
+     "answer": "Belief in a God who judges is needed to keep people, and kings, just",
+     "choices": [
+      "God is only an idea that people made up when they felt a need for one",
+      "Nobody can be sure about God, so each of us must picture his own",
+      "Betting on God is wise, since there is everything to win by it",
+      "Belief in a God who judges is needed to keep people, and kings, just"
+     ],
+     "context": "He will not, was Voltaire's meaning, for a man who fears no judge may cheat whenever he can. Belief in God, he wrote, is \"the sacred bond of society,\" a curb on the wicked and the hope of the just, and he wanted kings to fear God too. He was sure that a Creator exists, as sure as that a house has an architect, so the line is no confession that people made God up. The bet on God belongs to Blaise Pascal, a French thinker of the century before."
+    },
+    "why": "it is eleven lines on"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Voltaire mocked priests all his life but did believe in a God, and that he thought the book dangerous. Without it, 'God is only an idea that people made up' is just what 'invent him' seems to say."
+  },
+  "check": {
+   "of": "51dc98dac248",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://fr.wikisource.org/wiki/%C3%89p%C3%AEtres_(Voltaire)/%C3%89p%C3%AEtre_104"
+   ],
+   "note": "The tenant comes eleven lines after the famous line.",
+   "fix": [
+    [
+     "A few lines later he asks",
+     "Some lines later he asks",
+     "it is eleven lines on"
+    ]
+   ]
   }
  }
 }

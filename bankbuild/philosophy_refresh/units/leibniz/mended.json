@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem says nothing of what Leibniz thought, and Spinoza's line sounds like the harmony of mind and world that Leibniz taught. Say who he was (a German thinker about 1700) and that he held the world to be made of countless tiny minds, each a world to itself; better, ask what he meant by 'no windows'."
+  },
+  "check": {
+   "of": "8a637316656f",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)",
+    "https://sourcebooks.web.fordham.edu/mod/newton-optics.asp"
+   ]
   }
  },
  "760c6847d7": {
@@ -69,6 +79,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "All four choices are clock pictures. Say that he asked how two clocks could always agree, that he could not see how a thought could push an arm, and that he thought it unworthy of a perfect maker to have to keep mending his work. Place him too: a German thinker of about 1700."
+  },
+  "check": {
+   "of": "7b1880252ca4",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://iep.utm.edu/leibniz-mind/"
+   ]
   }
  },
  "c3c3e72046": {
@@ -105,6 +124,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say which side Leibniz was on: he was answering thinkers who said that the mind is only the body's machinery at work. As told, 'we would see nothing but motions' and 'a man is a machine' are fair things for the walk to show. A word on what is inside a mill (wheels and gears) would help too."
+  },
+  "check": {
+   "of": "dcd4f158a241",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)",
+    "https://iep.utm.edu/leibniz-mind/"
+   ]
   }
  },
  "bb39544c48": {
@@ -141,6 +170,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who Leibniz was (a German thinker around 1700) and what he was defending: that a good and wise God, free to choose any world, must have had a good reason to choose this one, and that a later writer in the list made fun of him for it. Two of the four lines speak of the 'best of possible worlds' and a third says God could make no other."
+  },
+  "check": {
+   "of": "0e56c793fa84",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/17147/17147-h/17147-h.htm"
+   ]
   }
  },
  "4d652c0c49": {
@@ -177,6 +215,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place the scholar a little: a French Protestant who had fled to Holland and packed his doubts into a huge dictionary that all Europe was reading. As told, Pascal, who also set faith above reason, fits all but the dates, and the stem does not say that the scholar was a man of their own day."
+  },
+  "check": {
+   "of": "af3451d51271",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/bayle/",
+    "https://en.wikipedia.org/wiki/Pierre_Bayle"
+   ]
   }
  },
  "992f62dad9": {
@@ -208,14 +256,53 @@
      "context": "Leibniz dreamed of a universal script of signs for thoughts, so that there would be 'no more need of disputation between two philosophers than between two calculators'; they would take pencils in hand, sit down at the abacus and say to each other, 'Let us calculate' (in Latin, calculemus). Hobbes wanted the two sides of a dispute to set up an arbitrator or judge (Leviathan, chapter 5), Socrates questioned people until their answers clashed, and the Greek sceptics held back judgment, since 'to every argument an equal argument is opposed.'"
     },
     "why": "Law and diplomacy pointed to \"set up a judge\", and the mathematician was left out: the stem now gives him, and what he admired in mathematics; the law degree and the professorship are cut."
+   },
+   {
+    "round": "q25",
+    "from": "992f62dad9",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz was born in Germany in 1646, in the last years of a long war that had begun between Catholics and Protestants. For years he worked to bring their churches together again. He was also a great mathematician, and he built a machine that could multiply and divide. In mathematics, he saw, a quarrel need not last. A mistake can be found and put right, and nobody has to take another man's word for it. He dreamed of a day when thinkers of every kind could end their quarrels just as surely. What, by his plan, would two philosophers do then if they disagreed?",
+     "answer": "Write their claims in exact signs, then sit down and calculate",
+     "choices": [
+      "Write their claims in exact signs, then sit down and calculate",
+      "Set up a judge between them, and both agree to accept his sentence",
+      "Question each other until one side sees its own answers clash",
+      "Both hold back judgment, since every argument meets an equal one"
+     ],
+     "context": "Leibniz dreamed of an alphabet of human thought, with a sign for every basic idea, so that a claim could be worked out as a sum is. Then, he wrote, there would be \"no more need of disputation between two philosophers than between two calculators.\" They would sit down at the abacus and say to each other, \"Let us calculate\" (in Latin, calculemus). Thomas Hobbes wanted the two sides of a dispute to set up a judge, Socrates questioned people until their answers clashed, and the Greek sceptics held back judgment, since \"to every argument an equal argument is opposed.\""
+    },
+    "why": "a calculator was a person; American spelling"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Everything told of him (law, diplomacy, two churches) points to 'set up a judge', and the one fact that leads to the key is left out: he was one of the inventors of the calculus, built a calculating machine, and dreamed of an alphabet of signs in which any thought could be written as exactly as a sum. Cut the professorship and Leipzig and give that."
+  },
+  "check": {
+   "of": "fa9db61c8b31",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+    "https://grokipedia.com/page/Gottfried_Wilhelm_Leibniz"
+   ],
+   "note": "A kid today reads \"calculators\" as machines; Leibniz meant people who do sums. American spelling for \"sceptics\".",
+   "fix": [
+    [
+     "than between two calculators.\" They would sit down",
+     "than between two calculators,\" by which he meant two people doing sums. They would sit down",
+     "a calculator was a person"
+    ],
+    [
+     "the Greek sceptics",
+     "the Greek skeptics",
+     "American spelling"
+    ]
+   ]
   }
  },
- "84773205ab": {
+ "109caaba9a": {
   "first": {
    "question": "Gottfried Wilhelm Leibniz printed only one full-length book of philosophy in his lifetime, the Theodicy, and his short Monadology appeared only after his death. How have scholars pieced together most of the rest of his thought?",
    "answer": "From thousands of letters and papers he left at Hanover, many still unprinted",
@@ -244,11 +331,46 @@
      "context": "A counsellor at Hanover for some forty years rather than a professor, Leibniz left about 15,000 letters, written to more than a thousand people, and more than 40,000 other papers, kept at Hanover and on UNESCO's Memory of the World register since 2007; the complete edition begun in 1923 is still under way. Hegel's lectures on history were printed from his own and his students' notes, Pascal's Pensées from notes his family and friends sorted, and James Boswell built his life of Samuel Johnson on his journals of Johnson's talk."
     },
     "why": "Friends' notes and a friend's journal fitted as well as his papers: turned round, the stem tells the odd fact (one book, 60 volumes and only halfway) and asks how it can be; each wrong choice clashes with the scene."
+   },
+   {
+    "round": "q25",
+    "from": "84773205ab",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz was a German thinker who died in 1716. He was a counsellor to the dukes of Hanover, not a professor, and in all his life he printed only one full-length book of philosophy. Scholars in Germany set out in 1923 to print everything that he himself had written, each piece just as he left it. A hundred years later they had brought out more than 60 volumes, and they were only about halfway. How can a man who printed one long book fill so many volumes?",
+     "answer": "He left behind tens of thousands of letters and papers he had never published",
+     "choices": [
+      "His students wrote down his lectures, and the volumes hold their notes",
+      "The volumes also hold the books that other thinkers wrote about him",
+      "Each thing he wrote is printed over again in Latin, French and German",
+      "He left behind tens of thousands of letters and papers he had never published"
+     ],
+     "context": "Leibniz left about 15,000 letters, written to more than a thousand people, and more than 40,000 other papers, in seven languages. Even his short Monadology, now one of his best-known works, was printed only after his death. So scholars have had to piece his philosophy together out of letters, notes and drafts. Two world wars and the division of Germany slowed the great edition, and much of what he wrote is still waiting to be printed. G. W. F. Hegel's lectures on history, by contrast, were put together from his own notes and those of his students."
+    },
+    "why": "American spelling"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Friends' notes and a friend's journal fit just as well, and the word 'only after his death' leads to the friends. Say that he served the dukes of Hanover, taught no students, and spent his life writing to more than a thousand people all over Europe. Say too that he was a German of about 1700."
+  },
+  "check": {
+   "of": "48dfefd44447",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Gottfried_Wilhelm_Leibniz",
+    "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+    "https://www.uni-muenster.de/Leibniz/presse/Hapaper_2023.pdf"
+   ],
+   "note": "The count holds: a Muenster paper of July 2023 gives 68 volumes, and more than 120 are planned.",
+   "fix": [
+    [
+     "He was a counsellor to the dukes",
+     "He was a counselor to the dukes",
+     "American spelling"
+    ]
+   ]
   }
  }
 }

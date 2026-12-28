@@ -316,7 +316,7 @@
    ]
   }
  },
- "86a6285060": {
+ "97ea010908": {
   "first": {
    "question": "Frederick Douglass spoke at Glasgow, Scotland, in March 1860 on whether the United States Constitution was pro-slavery or anti-slavery. Where did he say its true meaning must be found?",
    "answer": "In the plain words of the paper itself, which the people adopted",
@@ -377,6 +377,22 @@
      "context": "\"It was what they said that was adopted by the people,\" Douglass told his hearers in Glasgow, Scotland, \"not what they were ashamed or afraid to say.\" The convention had shut its doors on purpose, he noted, so that the people would judge the finished paper and nothing more. Read by its own plain words, he argued, the Constitution could be turned against slavery. The followers of William Lloyd Garrison, who had printed James Madison's notes of the debates in 1844, thought that it could not. It was Senator William Seward who appealed, in 1850, to \"a higher law than the Constitution.\""
     },
     "why": "never said that anybody else had a say"
+   },
+   {
+    "round": "q25",
+    "from": "86a6285060",
+    "was": {
+     "question": "Some enemies of slavery held that the United States Constitution was on the slaveholders' side. The men who wrote it had met behind closed doors in 1787, and notes of their debates, printed long afterward, showed them striking bargains over slavery. The finished paper had then gone out to the states, to be argued over and voted on. Frederick Douglass, who had escaped from slavery, once thought so too, but he changed his mind. The Constitution is \"the paper itself, and only the paper itself,\" he said in a speech of 1860, and nowhere does it use the word \"slave.\" What its writers had privately wanted, good or bad, did not count. Why did he say it did not count?",
+     "answer": "The people had agreed to the text they were shown, and to nothing else",
+     "choices": [
+      "Only the judges of the Supreme Court could say what the text meant",
+      "The people had agreed to the text they were shown, and to nothing else",
+      "A higher law of God stands above anything that men may write",
+      "The framers had nearly all been against slavery in their hearts"
+     ],
+     "context": "\"It was what they said that was adopted by the people,\" Douglass told his hearers in Glasgow, Scotland, \"not what they were ashamed or afraid to say.\" The convention had shut its doors on purpose, he noted, so that the people would judge the finished paper and nothing more. Read by its own plain words, he argued, the Constitution could be turned against slavery. The followers of William Lloyd Garrison, who had printed James Madison's notes of the debates in 1844, thought that it could not. It was Senator William Seward who appealed, in 1850, to \"a higher law than the Constitution.\""
+    },
+    "why": "\"so\" lost what it pointed to"
    }
   ],
   "first_reading": {
@@ -384,18 +400,19 @@
    "needs": "The framers' intent, Madison's notes and the plain words all fit the stem. Say who Douglass was (a man who had escaped from slavery), which side he took, and what his opponents argued: that slaveholders had helped to write it and that their private wishes, known from the records of the debates, showed what it meant. Add that the word 'slave' is nowhere in it."
   },
   "check": {
-   "of": "d221da715911",
-   "round": "k7",
-   "verdict": "fail",
-   "why": "A wrong choice is half of a second reason that Douglass really gave. In the same Glasgow speech he asked what Americans a hundred years on would care about the intentions of the men who wrote the Constitution, and answered: \"These men are already gone from us, and in the course of nature were expected to go from us. They were for a generation, but the Constitution is for ages.\" So \"The framers were long dead, and the dead have no right to bind the living\" is partly true of him. Put in a choice that he never gave and that \"the paper itself, and only the paper itself\" rules out: \"Only the judges of the Supreme Court could say what the text meant\".",
+   "of": "e0849953cfc5",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://teachingamericanhistory.org/document/the-constitution-of-the-united-states-is-it-pro-slavery-or-anti-slavery/"
    ],
+   "note": "The wrong choice that failed before is gone and the new sentence is true and useful. But it now stands between \"on the slaveholders' side\" and \"once thought so too\", so \"so\" points at the vote in the states.",
    "fix": [
     [
-     "The framers were long dead, and the dead have no right to bind the living",
-     "Only the judges of the Supreme Court could say what the text meant",
-     "he did say they were gone"
+     "once thought so too, but he changed his mind",
+     "once believed, too, that it favored the slaveholders, but he changed his mind",
+     "\"so\" lost what it pointed to"
     ]
    ]
   }
