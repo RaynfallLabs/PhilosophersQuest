@@ -185,3 +185,32 @@ F49. Correction to F43 (fact-checker, 2026-12-08): The Founders' Constitution pr
 
 F50. Correction to F40 (fact-checker, 2026-12-08): Froebel's word is "phase", not "work": The Education of Man, sect. 30 (Hailmann): "Play is the highest phase of child-development", "self-active representation of the inner". "Play is the child's work" is a line popularly given to Montessori, not Froebel's. The Dewey question's choice and context now say "the highest phase".
     https://archive.org/stream/educationofman00fruoft/educationofman00fruoft_djvu.txt ; https://grokipedia.com/page/Friedrich_Fröbel
+
+## Mender's additions (2026-12-28, the scene of each question)
+
+F51. QUOTATIONS. The School and Society, more of ch. I and II. Ch. I: "The clothing worn was for the most part not only made in the house"; the household also made its own light, from rendering the fat to dipping the candles; "Not only this, but practically every member of the household had his own share in the work"; "concentration of industry and division of labor have practically eliminated household and neighborhood occupations"; "The aim is not the economic value of the products, but the development of social power and insight". Ch. II, the eggs: "They experimented first by taking water at various temperatures", finding out when it was "scalding, simmering, and boiling hot", and "ascertained the effect of the various degrees of temperature on the white of the egg"; so they were ready "not simply to cook eggs, but to understand the principle involved in the cooking of eggs". Dewey sets this against a child who drops an egg in water for so many minutes and takes it out when he is told.
+    https://www.gutenberg.org/cache/epub/53910/pg53910-images.html
+
+F52. James's man lost in the woods, Pragmatism, Lecture VI: a man lost in the woods and starved finds "what looks like a cow-path"; it is "of the utmost importance" that he think of a human dwelling at the end of it, for if he does so and follows it he saves himself. The true thought is useful here because the house is useful.
+    https://www.gutenberg.org/files/5116/5116-h/5116-h.htm (Lecture VI)
+
+F53. QUOTATIONS. Peirce's example of the speed of light, "How to Make Our Ideas Clear", Part IV: one man studies the velocity of light by "the transits of Venus and the aberration of the stars", another by the oppositions of Mars and the eclipses of Jupiter's satellites, others by the methods of Fizeau and of Foucault. "They may at first obtain different results, but, as each perfects his method and his processes, the results will move steadily together toward a destined centre." "This activity of thought by which we are carried, not where we wish, but to a foreordained goal, is like the operation of destiny." He believed that this holds of every question to which investigation can be applied, if it is only pushed far enough. Reality is independent "of what you or I or any finite number of men may think about it".
+    https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_12/January_1878/Illustrations_of_the_Logic_of_Science_II
+
+F54. The method of authority, which Peirce rejects in "The Fixation of Belief" (November 1877): a state or church settles what all are to believe ("Let the will of the state act, then, instead of that of the individual"). He objects that "Cruelties always accompany this system", that "no institution can undertake to regulate opinions upon every subject", and that people come to see that their beliefs are accidents of where they were brought up. Science rests on "real things, whose characters are entirely independent of our opinions about them". (The wrong choice "The view that the most learned people of an age have settled on".)
+    https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_12/November_1877/Illustrations_of_the_Logic_of_Science_I
+
+F55. QUOTATIONS. The squirrel, more of Pragmatism, Lecture II: "the numbers on both sides were even. Each side, when I appeared, therefore appealed to me to make it a majority." The quarrels of philosophers that James has in view: "Is the world one or many?—fated or free?—material or spiritual?"
+    https://www.gutenberg.org/files/5116/5116-h/5116-h.htm (Lecture II)
+
+F56. QUOTATIONS. "The Will to Believe", its end. James quotes Fitz James Stephen: "We stand on a mountain pass in the midst of whirling snow and blinding mist, through which we get glimpses now and then of paths which may be deceptive. If we stand still we shall be frozen to death. If we take the wrong road we shall be dashed to pieces. We do not certainly know whether there is any right one. What must we do? 'Be strong and of a good courage.'" On science: we can avoid error by "not making up our minds at all till objective evidence has come", and in scientific questions this is almost always the case. On Pascal's bet: "a faith in masses and holy water adopted wilfully after such a mechanical calculation would lack the inner soul of faith's reality". On religion: "We cannot escape the issue by remaining sceptical and waiting for more light."
+    https://www.gutenberg.org/files/26659/26659-h/26659-h.htm
+
+F57. Peirce was little known as a philosopher in 1898: James told his hearers at Berkeley that many of them were unacquainted with his "very existence as a philosopher" (F9). Oliver Wendell Holmes Jr. was a justice of the US Supreme Court from 1902 to 1932.
+    https://archive.org/stream/philosophicalcon00jameuoft/philosophicalcon00jameuoft_djvu.txt ; https://en.wikipedia.org/wiki/Oliver_Wendell_Holmes_Jr.
+
+F58. Horace Mann was secretary of the Massachusetts Board of Education from 29 June 1837 to 1848. He helped to set up tax-supported common schools with longer terms, and the nation's first publicly funded schools for training teachers. By "the great equalizer" he meant that schooling could narrow the gap between rich and poor.
+    https://grokipedia.com/page/Horace_Mann
+
+F59. QUOTATION. Democracy and Education, ch. 12: "Skill obtained apart from thinking is not connected with any sense of the purposes for which it is to be used." "And information severed from thoughtful action is dead, a mind-crushing load."
+    https://www.gutenberg.org/files/852/852-h/852-h.htm (ch. 12)

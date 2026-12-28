@@ -180,3 +180,26 @@ F42. QUOTATION. Learned Hand, "The Spirit of Liberty", a speech at an "I Am an A
 
 F43. Whitehead's posts before Harvard (for the reworded Whitehead stem): Wikipedia: he "accepted a position as lecturer in applied mathematics and mechanics at University College London" and in 1914 "accepted a position as professor of applied mathematics at the newly chartered Imperial College London"; "In 1924, Henry Osborn Taylor invited the 63-year-old Whitehead to join the faculty at Harvard University as a professor of philosophy." So until 63 his teaching posts were in mathematics (Trinity, F9; London), and at Harvard he became a professor of philosophy; Process and Reality (1929) came from his Edinburgh Gifford Lectures of 1927-28 (F9).
     https://en.wikipedia.org/wiki/Alfred_North_Whitehead
+
+## Mender's additions (2026-12-28, the scene of each question)
+
+F44. G. E. Moore, an English philosopher at Cambridge, is remembered for Principia Ethica (1903), for "A Defence of Common Sense" (1925) and for the puzzle that bears his name. He read classics and moral sciences at Trinity from 1892.
+    https://en.wikipedia.org/wiki/G._E._Moore
+
+F45. QUOTATIONS. What Whitehead said straight after the footnotes line (Process and Reality, p. 39): "I do not mean the systematic scheme of thought which scholars have doubtfully extracted from his writings. I allude to the wealth of general ideas scattered through them." Plato's gifts, his age, and "his inheritance of an intellectual tradition not yet stiffened by excessive systematization, have made his writings an inexhaustible mine of suggestion". And: "if we had to render Plato's general point of view with the least changes made necessary by the intervening two thousand years of human experience", "we should have to set about the construction of a philosophy of organism" (the name of Whitehead's own system). Gregory Sadler: the line is often misread as saying that Plato did all of philosophy and that later thinkers only added small supplements.
+    https://encyclopedia.whiteheadresearch.org/entries/bios/historico-speculative-context/plato/ ; https://gregorybsadler.substack.com/p/footnotes-to-plato-what-whitehead
+
+F46. QUOTATIONS. The Manifesto's appeal to both sides (Pugwash's text): "We are speaking on this occasion, not as members of this or that nation, continent or creed, but as human beings, members of the species Man, whose continued existence is in doubt." It names "the titanic struggle between Communism and anti-Communism"; "Almost everybody who is politically conscious has strong feelings about one or more of these issues; but we want you, if you can, to set aside such feelings"; "All, equally, are in peril"; "Shall we, instead, choose death, because we cannot forget our quarrels?" The United States tested hydrogen bombs in 1952 and 1954, and the Soviet Union tested a thermonuclear bomb in 1953.
+    https://pugwash.org/1955/07/09/statement-manifesto/ ; https://grokipedia.com/page/Russell–Einstein_Manifesto
+
+F47. Louis Philippe I was the last king of France; he abdicated on 24 February 1848. More of "On Denoting" (Wikisource): "the, when it is strictly used, involves uniqueness"; "the King of France is bald" "is not nonsense, since it is plainly false"; by the law of excluded middle either "the present King of France is bald" or "the present King of France is not bald" must be true, yet he is in neither list.
+    https://grokipedia.com/page/Louis_Philippe_I ; https://en.wikisource.org/wiki/On_Denoting
+
+F48. Mill in Parliament: on 20 May 1867 he moved to leave the word "man" out of the reform bill and put "person" in its place, so that women could vote; it failed by 196 to 73. On Liberty (1859) defends freedom of thought and discussion. His Autobiography was published in 1873, after his death (mills-on-liberty F1, F25, F28).
+    bankbuild/philosophy_refresh/units/mills-on-liberty/facts.md ; https://api.parliament.uk/historic-hansard/commons/1867/may/20/clauses-3-4-progress-may-17
+
+F49. "The Triumph of Stupidity" (10 May 1933), the argument. Germans had done more for civilization over 150 years than any other nation; now those "elements of the population which are both brutal and stupid" had combined against the rest. The line about the stupid and the intelligent follows. The intelligent are too individualistic to join with others who differ from them on small points. A hundred years ago the philosophical radicals were a group of intelligent men "just as sure of themselves as the Hitlerites are", and they dominated politics. The best minds of the day are "impotent spectators"; scepticism and intellectual individualism are "luxuries which in our tragic age must be forgone", and intelligence must be joined with "a moral fervour" that it had in the past. Hitler became chancellor on 30 January 1933.
+    https://www.russell-j.com/0583TS.HTM ; https://quoteinvestigator.com/2015/03/04/self-doubt/ ; https://grokipedia.com/page/Adolf_Hitler
+
+F50. The Philosophical Radicals were English political radicals of the early nineteenth century inspired by Jeremy Bentham and James Mill, prominent from the 1820s.
+    https://en.wikipedia.org/wiki/Philosophical_Radicals
