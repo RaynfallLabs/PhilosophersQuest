@@ -1,0 +1,38 @@
+{
+ "6757eb2b20": {
+  "first": {
+   "question": "Chinese chemists mixed saltpeter, sulfur and charcoal more than a thousand years ago and discovered gunpowder. An old Chinese book warned that men heating a mix like it burned their hands and faces, and that the house burned down. What had the chemists been hoping to make?",
+   "answer": "A drug to make people live forever",
+   "choices": [
+    "A weapon to guard the Great Wall",
+    "A powder to light up the night sky",
+    "A drug to make people live forever",
+    "A fuel to keep the palace warm"
+   ],
+   "context": "The Chinese name for gunpowder still means \"fire medicine.\" Chinese soldiers were using it in war in the 900s, and it reached Europe in the 1200s."
+  },
+  "first_hash": "576c4390e6",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "576c4390e6",
+    "was": {
+     "question": "Chinese chemists mixed saltpeter, sulfur and charcoal more than a thousand years ago and discovered gunpowder. An old Chinese book warned that men heating a mix like it burned their hands and faces, and that the house burned down. What had the chemists been hoping to make?",
+     "answer": "A drug to make people live forever",
+     "choices": [
+      "A weapon to guard the Great Wall",
+      "A powder to light up the night sky",
+      "A drug to make people live forever",
+      "A fuel to keep the palace warm"
+     ],
+     "context": "The Chinese name for gunpowder still means \"fire medicine.\" Chinese soldiers were using it in war in the 900s, and it reached Europe in the 1200s."
+    },
+    "why": "Nothing pointed to a life-giving drug, and a powder that burns pointed away from it. The odd fact (they wanted a medicine to live forever) is now told in the stem, and the key is what they found instead."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that they were not after anything that burned, and that they were mixing minerals into medicines for emperors who feared growing old, or something near it. As it stands a powder to light the sky fits the scene better than the answer does."
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "07216304b0": {
+  "first": {
+   "question": "General Gordon Granger came to Galveston, Texas, with about 2,000 Union soldiers in June 1865. He put out an order on June 19, and people in Texas began to keep that day every year. Americans now call it Juneteenth. What did the order tell the people of Texas?",
+   "answer": "That all slaves were free",
+   "choices": [
+    "That the rebels were forgiven",
+    "That all slaves were free",
+    "That President Lincoln was dead",
+    "That Texas was back in the Union"
+   ],
+   "context": "Lincoln had declared the slaves in the rebel states free more than two years before. Owners in Texas were still holding about 250,000 people when the soldiers came. Black Texans kept the day from 1866 on, and its name joins \"June\" and \"nineteenth.\""
+  },
+  "first_hash": "5d20624050",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "5d20624050",
+    "was": {
+     "question": "General Gordon Granger came to Galveston, Texas, with about 2,000 Union soldiers in June 1865. He put out an order on June 19, and people in Texas began to keep that day every year. Americans now call it Juneteenth. What did the order tell the people of Texas?",
+     "answer": "That all slaves were free",
+     "choices": [
+      "That the rebels were forgiven",
+      "That all slaves were free",
+      "That President Lincoln was dead",
+      "That Texas was back in the Union"
+     ],
+     "context": "Lincoln had declared the slaves in the rebel states free more than two years before. Owners in Texas were still holding about 250,000 people when the soldiers came. Black Texans kept the day from 1866 on, and its name joins \"June\" and \"nineteenth.\""
+    },
+    "why": "The stem never said that the war had just ended, which side Texas was on or why Union soldiers had not come before. The two rivals that fitted (pardon, back in the Union) are ruled out by who keeps the day and are replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says that the Civil War had just ended or that Texas had fought on the losing side, so I had to supply why Union soldiers were there. Add: 'The Civil War had ended that spring, and Texas had fought for the South. Until then no Union army had been there to make its people obey Lincoln's orders.'"
+  }
+ }
+}

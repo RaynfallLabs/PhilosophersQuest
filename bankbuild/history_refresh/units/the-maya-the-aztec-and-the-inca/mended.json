@@ -1,0 +1,110 @@
+{
+ "655c94fed3": {
+  "first": {
+   "question": "A Maya scribe could write any number with just three signs. A dot stood for one, and a bar stood for five. The third sign was often drawn like a seashell. What number did the shell stand for?",
+   "answer": "Zero",
+   "choices": [
+    "Ten",
+    "Twenty",
+    "Zero",
+    "Fifty"
+   ],
+   "context": "The Maya used a sign for zero hundreds of years before most people in Europe did. They counted by twenties, so a dot written above a shell meant twenty. Ten was two bars."
+  },
+  "first_hash": "1827d29082",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "1827d29082",
+    "was": {
+     "question": "A Maya scribe could write any number with just three signs. A dot stood for one, and a bar stood for five. The third sign was often drawn like a seashell. What number did the shell stand for?",
+     "answer": "Zero",
+     "choices": [
+      "Ten",
+      "Twenty",
+      "Zero",
+      "Fifty"
+     ],
+     "context": "The Maya used a sign for zero hundreds of years before most people in Europe did. They counted by twenties, so a dot written above a shell meant twenty. Ten was two bars."
+    },
+    "why": "One, five and ten (or twenty) looked like a full set, because the stem never said that a sign's row changed its worth. It says so now and shows how twenty was written, so the reader can work the shell out; Nineteen replaces Fifty."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how big numbers were built, because one, five and twenty (or ten) looks like a full set too: 'Scribes stacked the signs in rows, and each row up was worth twenty times the row below it, so they needed a sign to mark a row that held none.' Or, if that gives it away, say only that a sign's row changed its worth."
+  }
+ },
+ "8295779db6": {
+  "first": {
+   "question": "The great stone cities of the Maya in the rain forest emptied one after another more than 1,000 years ago, and trees grew over the empty squares. What became of the Maya people?",
+   "answer": "They still live in the region today",
+   "choices": [
+    "They died out from hunger and war",
+    "They moved north and became the Aztec",
+    "They still live in the region today",
+    "They moved south and became the Inca"
+   ],
+   "context": "Many people died, and many others moved away, to Maya cities farther north and to the coasts. Long dry years, wars and crowded farmland may all have helped to empty the old cities. More than six million Maya live in Guatemala, Mexico and nearby countries today, and many speak one of about 30 Mayan languages."
+  },
+  "first_hash": "108377b465",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "108377b465",
+    "was": {
+     "question": "The great stone cities of the Maya in the rain forest emptied one after another more than 1,000 years ago, and trees grew over the empty squares. What became of the Maya people?",
+     "answer": "They still live in the region today",
+     "choices": [
+      "They died out from hunger and war",
+      "They moved north and became the Aztec",
+      "They still live in the region today",
+      "They moved south and became the Inca"
+     ],
+     "context": "Many people died, and many others moved away, to Maya cities farther north and to the coasts. Long dry years, wars and crowded farmland may all have helped to empty the old cities. More than six million Maya live in Guatemala, Mexico and nearby countries today, and many speak one of about 30 Mayan languages."
+    },
+    "why": "The stem never said why the cities emptied or whether it asked about then or now. The likely causes and the moves have come forward from the context, and the question is plainly about the time since."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say why people left, as far as anyone knows: long droughts, wars between the cities and failing crops are the causes that historians name."
+  }
+ },
+ "b308879369": {
+  "first": {
+   "question": "The Inca built thousands of miles of road through the Andes Mountains of South America, and they had no wheeled carts. Where a road met a deep gorge, they hung a bridge on thick ropes. Villagers in Peru still make one every June. What do they braid its ropes from?",
+   "answer": "Grass",
+   "choices": [
+    "Grass",
+    "Cotton",
+    "Tree bark",
+    "Llama wool"
+   ],
+   "context": "The Inca made their bridge ropes from the same tough mountain grass, twisted and braided into cables strong enough to carry people over the river below. Four villages work together today, and the new bridge is up in three days. The Inca themselves walked these roads, with llamas to help carry the loads."
+  },
+  "first_hash": "5e91c29c49",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "5e91c29c49",
+    "was": {
+     "question": "The Inca built thousands of miles of road through the Andes Mountains of South America, and they had no wheeled carts. Where a road met a deep gorge, they hung a bridge on thick ropes. Villagers in Peru still make one every June. What do they braid its ropes from?",
+     "answer": "Grass",
+     "choices": [
+      "Grass",
+      "Cotton",
+      "Tree bark",
+      "Llama wool"
+     ],
+     "context": "The Inca made their bridge ropes from the same tough mountain grass, twisted and braided into cables strong enough to carry people over the river below. Four villages work together today, and the new bridge is up in three days. The Inca themselves walked these roads, with llamas to help carry the loads."
+    },
+    "why": "Llama wool, bark and cotton fitted as well as grass. The stem now says what the high slopes offer and why a new bridge is made each year, and wool and bark, which that rules out, give way to other plants."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Llama wool and cotton fit as well as grass. Say what the mountains offered and why the bridge is made anew: 'Few trees grow so high up. The ropes rot in the rain, so the villagers cut what grows on the slopes and braid a new bridge every June.'"
+  }
+ }
+}

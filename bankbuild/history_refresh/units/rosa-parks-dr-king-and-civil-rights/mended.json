@@ -1,0 +1,74 @@
+{
+ "fd41266e36": {
+  "first": {
+   "question": "Lawmakers in Montgomery, Alabama, had made Black riders sit apart from white riders on the city's buses. The police arrested Rosa Parks in December 1955 for keeping her seat. Black people stopped riding, and for 381 days they walked or shared cars. A young minister, Martin Luther King Jr., led them. What put an end to separate seats on the buses?",
+   "answer": "A ruling by the Supreme Court",
+   "choices": [
+    "A vote by the city's leaders",
+    "A deal with the bus company",
+    "A ruling by the Supreme Court",
+    "An order from the president"
+   ],
+   "context": "The boycott, as people called it, had been planned for one day. Black women from Montgomery went to court against the bus laws, and in November 1956 the Supreme Court ruled that those laws broke the Constitution. The city's leaders had refused to change them, and when the bus company tried to stop separating riders, they took it to court. Black riders came back in December 1956 and sat where they liked."
+  },
+  "first_hash": "ef3ab4ddd2",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "ef3ab4ddd2",
+    "was": {
+     "question": "Lawmakers in Montgomery, Alabama, had made Black riders sit apart from white riders on the city's buses. The police arrested Rosa Parks in December 1955 for keeping her seat. Black people stopped riding, and for 381 days they walked or shared cars. A young minister, Martin Luther King Jr., led them. What put an end to separate seats on the buses?",
+     "answer": "A ruling by the Supreme Court",
+     "choices": [
+      "A vote by the city's leaders",
+      "A deal with the bus company",
+      "A ruling by the Supreme Court",
+      "An order from the president"
+     ],
+     "context": "The boycott, as people called it, had been planned for one day. Black women from Montgomery went to court against the bus laws, and in November 1956 the Supreme Court ruled that those laws broke the Constitution. The city's leaders had refused to change them, and when the bus company tried to stop separating riders, they took it to court. Black riders came back in December 1956 and sat where they liked."
+    },
+    "why": "KEY CHANGED. A deal with the losing company or a vote by the city fitted as well as the Court, and a fair clue to the Court (who decides what breaks the Constitution) is what the-constitution-and-the-bill-of-rights keys in the same tier. The stem now asks the boycott itself, with the lost fares as the clue; the ruling is in the context and the card."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that neither the bus company nor the city would give in, and that Black riders also took the city to court or that the fight went on elsewhere. As told, a deal with the losing bus company or a vote by the city that made the law fits just as well. Also say that the driver had told Parks to give her seat to a white rider."
+  }
+ },
+ "dd0690568a": {
+  "first": {
+   "question": "Ruby Bridges was six years old in November 1960 when she became the first Black child at William Frantz, a white school in New Orleans. US marshals walked her to the door, past a crowd of white people who shouted at her. How did Ruby spend that school year?",
+   "answer": "Alone in a classroom with her teacher",
+   "choices": [
+    "At a desk in the principal's office",
+    "Alone in a classroom with her teacher",
+    "At home, with lessons sent by mail",
+    "At the back of a crowded classroom"
+   ],
+   "context": "A judge had ordered the city to let Black children into its white schools. Most of the white parents took their children out, and only one teacher, Barbara Henry, would teach Ruby, so the two had the room to themselves all year. Ruby spent just her first day in the principal's office."
+  },
+  "first_hash": "cd726b9ee0",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "cd726b9ee0",
+    "was": {
+     "question": "Ruby Bridges was six years old in November 1960 when she became the first Black child at William Frantz, a white school in New Orleans. US marshals walked her to the door, past a crowd of white people who shouted at her. How did Ruby spend that school year?",
+     "answer": "Alone in a classroom with her teacher",
+     "choices": [
+      "At a desk in the principal's office",
+      "Alone in a classroom with her teacher",
+      "At home, with lessons sent by mail",
+      "At the back of a crowded classroom"
+     ],
+     "context": "A judge had ordered the city to let Black children into its white schools. Most of the white parents took their children out, and only one teacher, Barbara Henry, would teach Ruby, so the two had the room to themselves all year. Ruby spent just her first day in the principal's office."
+    },
+    "why": "The old stem never said why she was alone, so a crowded classroom fitted as well. It now tells that she was the only child in the room and asks the reason; the judge's order and the marshals' task are told, and they rule out the wrong choices."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Many white parents took their children out of the school, and all but one of its teachers refused to have her in class.' Without it, a seat at the back of a crowded room fits the stem as well."
+  }
+ }
+}

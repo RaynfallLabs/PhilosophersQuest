@@ -1,0 +1,74 @@
+{
+ "f750c4f103": {
+  "first": {
+   "question": "Jane Addams and her friend Ellen Gates Starr moved into an old mansion in Chicago in September 1889. It stood between a saloon and an undertaker's shop, and it took the name of the man who had built it: Hull House. What did the two women turn it into?",
+   "answer": "A center where new immigrants found help",
+   "choices": [
+    "A home where old soldiers were cared for",
+    "A center where new immigrants found help",
+    "A school where blind children learned to read",
+    "A college where women trained to be doctors"
+   ],
+   "context": "Most of the neighbors were immigrants from countries such as Italy, Germany and Russia. Hull House gave them a kindergarten, English classes, a playground and even baths, since few homes nearby had a bathtub. About 2,000 people were coming every week by its second year."
+  },
+  "first_hash": "233e65f5a2",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "233e65f5a2",
+    "was": {
+     "question": "Jane Addams and her friend Ellen Gates Starr moved into an old mansion in Chicago in September 1889. It stood between a saloon and an undertaker's shop, and it took the name of the man who had built it: Hull House. What did the two women turn it into?",
+     "answer": "A center where new immigrants found help",
+     "choices": [
+      "A home where old soldiers were cared for",
+      "A center where new immigrants found help",
+      "A school where blind children learned to read",
+      "A college where women trained to be doctors"
+     ],
+     "context": "Most of the neighbors were immigrants from countries such as Italy, Germany and Russia. Hull House gave them a kindergarten, English classes, a playground and even baths, since few homes nearby had a bathtub. About 2,000 people were coming every week by its second year."
+    },
+    "why": "No word of who lived there or what the women wanted, so a school, a hospital or a home all fitted. The stem now tells what they made and why, and asks whom it was for. KEY CHANGED; the saloon and the undertaker are cut."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who lived in the streets around: families just come from Italy, Germany and other lands, poor and crowded, and that the two women wanted to live among them. The saloon and the undertaker tell me nothing that settles between a school, a hospital and a home."
+  }
+ },
+ "92f355d997": {
+  "first": {
+   "question": "Helen Keller was six years old, and an illness had left her deaf and blind when she was a baby. Her new teacher, Anne Sullivan, led her to a water pump in April 1887 and held one of her hands in the stream. All at once Helen understood what Sullivan had been trying to teach her for weeks. What was Sullivan doing to Helen's other hand?",
+   "answer": "Spelling a word into it with her fingers",
+   "choices": [
+    "Spelling a word into it with her fingers",
+    "Pressing it onto a page of raised dots",
+    "Holding it to her throat as she spoke",
+    "Drawing a picture in it with a wet finger"
+   ],
+   "context": "The word was \"water,\" and Helen understood for the first time that everything has a name. She learned about thirty more words that same day. She grew up to finish college and write books, and Anne Sullivan stayed with her for almost fifty years."
+  },
+  "first_hash": "3ea4dfd231",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "3ea4dfd231",
+    "was": {
+     "question": "Helen Keller was six years old, and an illness had left her deaf and blind when she was a baby. Her new teacher, Anne Sullivan, led her to a water pump in April 1887 and held one of her hands in the stream. All at once Helen understood what Sullivan had been trying to teach her for weeks. What was Sullivan doing to Helen's other hand?",
+     "answer": "Spelling a word into it with her fingers",
+     "choices": [
+      "Spelling a word into it with her fingers",
+      "Pressing it onto a page of raised dots",
+      "Holding it to her throat as she spoke",
+      "Drawing a picture in it with a wet finger"
+     ],
+     "context": "The word was \"water,\" and Helen understood for the first time that everything has a name. She learned about thirty more words that same day. She grew up to finish college and write books, and Anne Sullivan stayed with her for almost fifty years."
+    },
+    "why": "What Sullivan was trying to teach was left blank, and the other hand on her throat fitted a deaf and blind child as well. The stem now tells the spelling and asks what Helen understood. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what Sullivan had been trying to teach: 'that everything has a name.' As told, 'what Sullivan had been trying to teach her' is a blank, and feeling her teacher's throat as she spoke fits a deaf and blind child as well."
+  }
+ }
+}

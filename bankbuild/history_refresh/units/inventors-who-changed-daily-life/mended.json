@@ -1,0 +1,38 @@
+{
+ "f810610a1f": {
+  "first": {
+   "question": "Cars were scarce and costly when Henry Ford began to sell his Model T for $825 in 1908. His factory started building it in a new way in 1913, and by 1925 the price was down to $260. What was the new way?",
+   "answer": "The car moved past workers who stayed in place",
+   "choices": [
+    "Machines took the place of most of the workers",
+    "The car moved past workers who stayed in place",
+    "One small team built each car from start to finish",
+    "The workers walked from one car to the next"
+   ],
+   "context": "On Ford's moving assembly line each worker did one small job as the car came by. The work of putting a car together fell from about twelve and a half hours to about an hour and a half. Ford did not invent the car, but he made one that ordinary families could buy."
+  },
+  "first_hash": "143d6c696e",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "143d6c696e",
+    "was": {
+     "question": "Cars were scarce and costly when Henry Ford began to sell his Model T for $825 in 1908. His factory started building it in a new way in 1913, and by 1925 the price was down to $260. What was the new way?",
+     "answer": "The car moved past workers who stayed in place",
+     "choices": [
+      "Machines took the place of most of the workers",
+      "The car moved past workers who stayed in place",
+      "One small team built each car from start to finish",
+      "The workers walked from one car to the next"
+     ],
+     "context": "On Ford's moving assembly line each worker did one small job as the car came by. The work of putting a car together fell from about twelve and a half hours to about an hour and a half. Ford did not invent the car, but he made one that ordinary families could buy."
+    },
+    "why": "The stem set a new way beside a lower price with no link; it now gives the hours saved, by the same men. The rival 'machines took the place of most workers' is gone, with a live replacement."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the new way did and that people still did the work: 'Ford still had thousands of workers, but a car that had taken them about twelve hours to put together now took about an hour and a half.' That rules out machines in place of workers and explains the price."
+  }
+ }
+}

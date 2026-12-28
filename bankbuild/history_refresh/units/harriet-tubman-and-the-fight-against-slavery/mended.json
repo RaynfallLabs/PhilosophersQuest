@@ -1,0 +1,110 @@
+{
+ "24bac7c4fa": {
+  "first": {
+   "question": "Frederick Douglass was a slave boy in Baltimore when Sophia Auld began to teach him his letters. Her husband, Hugh Auld, made her stop. He said that learning would \"forever unfit him to be a slave.\" How did Frederick get his reading lessons after that?",
+   "answer": "He gave bread to white boys who taught him",
+   "choices": [
+    "He swept a schoolroom and heard the lessons",
+    "He paid a printer's helper with his pennies",
+    "He gave bread to white boys who taught him",
+    "He chopped wood for a teacher who paid in lessons"
+   ],
+   "context": "Frederick carried bread in his pocket and traded it to hungry boys in the street, who gave him what he called the \"bread of knowledge.\" He escaped in 1838, wrote a book about his life and became one of the most famous speakers against slavery."
+  },
+  "first_hash": "63a181b99f",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "63a181b99f",
+    "was": {
+     "question": "Frederick Douglass was a slave boy in Baltimore when Sophia Auld began to teach him his letters. Her husband, Hugh Auld, made her stop. He said that learning would \"forever unfit him to be a slave.\" How did Frederick get his reading lessons after that?",
+     "answer": "He gave bread to white boys who taught him",
+     "choices": [
+      "He swept a schoolroom and heard the lessons",
+      "He paid a printer's helper with his pennies",
+      "He gave bread to white boys who taught him",
+      "He chopped wood for a teacher who paid in lessons"
+     ],
+     "context": "Frederick carried bread in his pocket and traded it to hungry boys in the street, who gave him what he called the \"bread of knowledge.\" He escaped in 1838, wrote a book about his life and became one of the most famous speakers against slavery."
+    },
+    "why": "Nothing in the stem spoke of bread or boys, so any helper fitted; the stem now tells the odd fact (he took bread along) with what makes the trade work, and asks what it was for. Key says the same fact in new words."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The fact that makes the trade make sense and rules out the other three: 'There was always plenty to eat in the Aulds' kitchen, but many of the white children on his street, who went to school, were poor and hungry.'"
+  }
+ },
+ "2537691b54": {
+  "first": {
+   "question": "A young mother in New York walked away from the farmer who held her as a slave. Then she learned that Solomon Gedney had sold her son Peter, five years old, to a planter in Alabama. State law forbade that, so she went to court and got him back. Later she traveled the country, speaking against slavery and for women's rights. Who was she?",
+   "answer": "Sojourner Truth",
+   "choices": [
+    "Phillis Wheatley",
+    "Sojourner Truth",
+    "Harriet Tubman",
+    "Elizabeth Freeman"
+   ],
+   "context": "Sojourner Truth was called Isabella when she won her son back in 1828. She chose her new name in 1843, when she set out to travel and preach. Harriet Tubman was held in Maryland, and Elizabeth Freeman went to court in Massachusetts to win her own freedom."
+  },
+  "first_hash": "8d7fb561a2",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "8d7fb561a2",
+    "was": {
+     "question": "A young mother in New York walked away from the farmer who held her as a slave. Then she learned that Solomon Gedney had sold her son Peter, five years old, to a planter in Alabama. State law forbade that, so she went to court and got him back. Later she traveled the country, speaking against slavery and for women's rights. Who was she?",
+     "answer": "Sojourner Truth",
+     "choices": [
+      "Phillis Wheatley",
+      "Sojourner Truth",
+      "Harriet Tubman",
+      "Elizabeth Freeman"
+     ],
+     "context": "Sojourner Truth was called Isabella when she won her son back in 1828. She chose her new name in 1843, when she set out to travel and preach. Harriet Tubman was held in Maryland, and Elizabeth Freeman went to court in Massachusetts to win her own freedom."
+    },
+    "why": "Gedney came from nowhere, and nothing said how a slave who had walked away could go to court; his family's purchase, the law and the end of slavery in New York are now told."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Gedney (a man whose family had bought the boy) and the law: New York was freeing its slaves, the last of them in 1827, and forbade anyone to sell them out of the state."
+  }
+ },
+ "d712fa7b31": {
+  "first": {
+   "question": "Eli Whitney, just out of Yale College, built the cotton gin on a Georgia plantation in 1793. A person working by hand could clean the seeds from about one pound of cotton in a day. The gin could clean about fifty. What did cotton planters do once they had it?",
+   "answer": "They bought more slaves to grow cotton",
+   "choices": [
+    "They freed the slaves they no longer needed",
+    "They hired paid workers in place of slaves",
+    "They bought more slaves to grow cotton",
+    "They sold the slaves they no longer needed"
+   ],
+   "context": "The gin only cleaned the cotton: slaves still had to plant it and pick it. Cotton now paid so well that planters wanted more land and more slaves. There were about 700,000 slaves in the United States in 1790 and nearly four million by 1860."
+  },
+  "first_hash": "c47088422c",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "c47088422c",
+    "was": {
+     "question": "Eli Whitney, just out of Yale College, built the cotton gin on a Georgia plantation in 1793. A person working by hand could clean the seeds from about one pound of cotton in a day. The gin could clean about fifty. What did cotton planters do once they had it?",
+     "answer": "They bought more slaves to grow cotton",
+     "choices": [
+      "They freed the slaves they no longer needed",
+      "They hired paid workers in place of slaves",
+      "They bought more slaves to grow cotton",
+      "They sold the slaves they no longer needed"
+     ],
+     "context": "The gin only cleaned the cotton: slaves still had to plant it and pick it. Cotton now paid so well that planters wanted more land and more slaves. There were about 700,000 slaves in the United States in 1790 and nearly four million by 1860."
+    },
+    "why": "By the old stem, selling the slaves they no longer needed fitted better than the key. The stem now tells the odd fact (a machine that saved work, and more slaves bought) and asks for the reason. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that slaves did the work, that the slow cleaning was what had kept planters from growing much cotton, that mills in England would now buy all they could send, and that the planting and picking were still done by hand. As it stands, 'sold the slaves they no longer needed' fits the stem better than the key does."
+  }
+ }
+}

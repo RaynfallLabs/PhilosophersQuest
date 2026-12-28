@@ -1,0 +1,74 @@
+{
+ "0e4e07e644": {
+  "first": {
+   "question": "King Leonidas of Sparta held the narrow pass of Thermopylae in 480 BC with 300 Spartans and a few thousand other Greeks. For two days they threw back the huge army of King Xerxes. Then the enemy found a path that led behind them. What did Leonidas and his Spartans do?",
+   "answer": "They stayed and fought until they were killed",
+   "choices": [
+    "They cut their way out and marched to Sparta",
+    "They blocked the path and saved the pass",
+    "They stayed and fought until they were killed",
+    "They slipped away by night to guard Athens"
+   ],
+   "context": "Leonidas sent most of the other Greeks away and stayed with his Spartans. About 700 men from the city of Thespiae chose to stay and die beside them. The Persians took the pass and burned Athens, but the Greeks beat them at sea that same year and on land the next."
+  },
+  "first_hash": "2d71395877",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "2d71395877",
+    "was": {
+     "question": "King Leonidas of Sparta held the narrow pass of Thermopylae in 480 BC with 300 Spartans and a few thousand other Greeks. For two days they threw back the huge army of King Xerxes. Then the enemy found a path that led behind them. What did Leonidas and his Spartans do?",
+     "answer": "They stayed and fought until they were killed",
+     "choices": [
+      "They cut their way out and marched to Sparta",
+      "They blocked the path and saved the pass",
+      "They stayed and fought until they were killed",
+      "They slipped away by night to guard Athens"
+     ],
+     "context": "Leonidas sent most of the other Greeks away and stayed with his Spartans. About 700 men from the city of Thespiae chose to stay and die beside them. The Persians took the pass and burned Athens, but the Greeks beat them at sea that same year and on land the next."
+    },
+    "why": "Said who Xerxes was and what he came for (without naming Persia, which a sibling keys), why a small force could hold the pass, and that most of the others were sent away; the two choices that the new stem killed are replaced; the context gives his reason for staying."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Xerxes is named as if I knew him; Persia is never mentioned, nor what he had come for. Add 'King Xerxes of Persia, who had come to conquer Greece', and say that Leonidas sent most of the other Greeks away while there was still time."
+  }
+ },
+ "4bd307ab65": {
+  "first": {
+   "question": "Thousands of people sat on a hillside in Athens in 458 BC to watch a new play by the poet Aeschylus. One of its great parts was a queen. Who played the queen?",
+   "answer": "A man wearing a mask",
+   "choices": [
+    "A priestess from a temple",
+    "A man wearing a mask",
+    "A boy with a high voice",
+    "The wife of the poet"
+   ],
+   "context": "Men played every part in Greek plays, women's parts too, and no more than three actors shared all the speaking parts in a serious play. Each mask showed a kind of person, such as an old king or a young woman, so one man could change masks behind the stage and come back as somebody else. Boys played the women in Shakespeare's England, about 2,000 years later."
+  },
+  "first_hash": "2c3e9b8dc6",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "2c3e9b8dc6",
+    "was": {
+     "question": "Thousands of people sat on a hillside in Athens in 458 BC to watch a new play by the poet Aeschylus. One of its great parts was a queen. Who played the queen?",
+     "answer": "A man wearing a mask",
+     "choices": [
+      "A priestess from a temple",
+      "A man wearing a mask",
+      "A boy with a high voice",
+      "The wife of the poet"
+     ],
+     "context": "Men played every part in Greek plays, women's parts too, and no more than three actors shared all the speaking parts in a serious play. Each mask showed a kind of person, such as an old king or a young woman, so one man could change masks behind the stage and come back as somebody else. Boys played the women in Shakespeare's England, about 2,000 years later."
+    },
+    "why": "Nothing in the stem ruled out a boy or a woman. The stem now tells that three men shared every part and asks how the crowd could follow it, so the key is the mask."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that a play had only two or three actors, all of them grown citizens of Athens, who shared all the parts, or that women were not allowed on the stage. As it stands a boy with a high voice fits, since that is how it was done in Shakespeare's day."
+  }
+ }
+}

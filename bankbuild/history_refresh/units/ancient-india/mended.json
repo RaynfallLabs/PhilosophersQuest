@@ -1,0 +1,182 @@
+{
+ "b255f4d058": {
+  "first": {
+   "question": "The people of Mohenjo-daro laid out their city near the Indus River more than 4,000 years ago. Its main streets ran straight and crossed at right angles, so historians think that it was planned before it was built. What did the builders set along those streets?",
+   "answer": "Drains for dirty water from homes",
+   "choices": [
+    "Statues of the gods of the city",
+    "Pipes for clean water from the river",
+    "Drains for dirty water from homes",
+    "Stones carved with the city's laws"
+   ],
+   "context": "The drains were lined with brick and covered over, and used water ran into them from bathing places in many of the houses. Clean water came from wells, and diggers have found more than 700 of them in the city. Harappa, another great city of the Indus valley, had covered drains too."
+  },
+  "first_hash": "ae78bf3bee",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "ae78bf3bee",
+    "was": {
+     "question": "The people of Mohenjo-daro laid out their city near the Indus River more than 4,000 years ago. Its main streets ran straight and crossed at right angles, so historians think that it was planned before it was built. What did the builders set along those streets?",
+     "answer": "Drains for dirty water from homes",
+     "choices": [
+      "Statues of the gods of the city",
+      "Pipes for clean water from the river",
+      "Drains for dirty water from homes",
+      "Stones carved with the city's laws"
+     ],
+     "context": "The drains were lined with brick and covered over, and used water ran into them from bathing places in many of the houses. Clean water came from wells, and diggers have found more than 700 of them in the city. Harappa, another great city of the Indus valley, had covered drains too."
+    },
+    "why": "Anything could stand along a street. The wells and the bathing places move forward from the context, so the reader can see what was still needed; the statues and the laws, dead now, give way to things that have to do with water."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'What did they set along those streets?' could be anything, and clean water pipes or statues fit. Add: 'Most houses had a room for bathing, and people drew clean water from wells', and ask what the builders put along the streets for the houses to use."
+  }
+ },
+ "8cbab365c1": {
+  "first": {
+   "question": "Builders at Mohenjo-daro, on the Indus River, made a brick pool about 39 feet long and 8 feet deep. They sealed it with natural tar so that it would not leak, and they built wide stairs at both ends. It is more than 4,000 years old. What do most scholars think people did there?",
+   "answer": "Washed in a religious ceremony",
+   "choices": [
+    "Swam to cool off in the summer",
+    "Washed in a religious ceremony",
+    "Stored water for the dry months",
+    "Raised fish for the city to eat"
+   ],
+   "context": "Archaeologists call it the Great Bath. Most think that people went down the steps to make themselves pure, as many Hindus still do in India's rivers, but no record says so, and this is their best reading of the ruin."
+  },
+  "first_hash": "afcc641cc5",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "afcc641cc5",
+    "was": {
+     "question": "Builders at Mohenjo-daro, on the Indus River, made a brick pool about 39 feet long and 8 feet deep. They sealed it with natural tar so that it would not leak, and they built wide stairs at both ends. It is more than 4,000 years old. What do most scholars think people did there?",
+     "answer": "Washed in a religious ceremony",
+     "choices": [
+      "Swam to cool off in the summer",
+      "Washed in a religious ceremony",
+      "Stored water for the dry months",
+      "Raised fish for the city to eat"
+     ],
+     "context": "Archaeologists call it the Great Bath. Most think that people went down the steps to make themselves pure, as many Hindus still do in India's rivers, but no record says so, and this is their best reading of the ruin."
+    },
+    "why": "Storage and plain washing fit as well. The stem now gives the evidence scholars use: wells and washing places at home, and the later temple pools. The fish, which nobody believed, became a live choice."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give the evidence that rules out storage and plain bathing: 'The city had hundreds of wells, and most houses had a washing place of their own. The pool stood apart from the homes, on a high mound among the great public buildings.'"
+  }
+ },
+ "22d8c39ae3": {
+  "first": {
+   "question": "A people who called themselves Aryans moved into northern India after the great cities on the Indus had begun to empty. More than 3,000 years ago they made over a thousand hymns to their gods in Sanskrit, called the Rig Veda. Teachers passed the hymns on by ear for hundreds of years. How did students make sure that nothing was lost or changed?",
+   "answer": "They said words forward and backward",
+   "choices": [
+    "They tied a knot in a cord for each line",
+    "They said words forward and backward",
+    "They beat a drum once for each word",
+    "They drew a small picture for each hymn"
+   ],
+   "context": "Students learned every line by heart. Then they practiced its words in pairs, first and second, second and first, first and second again, so that a slip would show. The hymns were already very old when anyone wrote them down, and they are still chanted in India today."
+  },
+  "first_hash": "079f23e84a",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "079f23e84a",
+    "was": {
+     "question": "A people who called themselves Aryans moved into northern India after the great cities on the Indus had begun to empty. More than 3,000 years ago they made over a thousand hymns to their gods in Sanskrit, called the Rig Veda. Teachers passed the hymns on by ear for hundreds of years. How did students make sure that nothing was lost or changed?",
+     "answer": "They said words forward and backward",
+     "choices": [
+      "They tied a knot in a cord for each line",
+      "They said words forward and backward",
+      "They beat a drum once for each word",
+      "They drew a small picture for each hymn"
+     ],
+     "context": "Students learned every line by heart. Then they practiced its words in pairs, first and second, second and first, first and second again, so that a slip would show. The hymns were already very old when anyone wrote them down, and they are still chanted in India today."
+    },
+    "why": "The drill was an odd detail that nobody could reason to. It is told now, with the belief that made every sound matter, and the question asks what it was for. KEY CHANGED; the card's sentence already teaches it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that students used nothing but voice and memory, and that they learned each line in several set orders so that a slip in one would show up against another. Without that, a drumbeat for each word or a knot for each line is just as good a guess."
+  }
+ },
+ "e49a5f6ffc": {
+  "first": {
+   "question": "King Ashoka of India conquered Kalinga, a land on the east coast, about 260 BC. Like many ancient kings, he had words about his war carved in stone. They can still be seen on rocks in far parts of what was once his empire. What did he count in them?",
+   "answer": "The people his war had killed",
+   "choices": [
+    "The cities his men had burned",
+    "The gold his men had taken",
+    "The elephants he had captured",
+    "The people his war had killed"
+   ],
+   "context": "Ashoka's message says that 100,000 people were killed, that 150,000 were carried off and that many more died, and that he was sorry for it. In Kalinga itself the rocks that carry his other messages leave this one out. Some historians think that he did not want to open fresh wounds there."
+  },
+  "first_hash": "3c08d545bd",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "3c08d545bd",
+    "was": {
+     "question": "King Ashoka of India conquered Kalinga, a land on the east coast, about 260 BC. Like many ancient kings, he had words about his war carved in stone. They can still be seen on rocks in far parts of what was once his empire. What did he count in them?",
+     "answer": "The people his war had killed",
+     "choices": [
+      "The cities his men had burned",
+      "The gold his men had taken",
+      "The elephants he had captured",
+      "The people his war had killed"
+     ],
+     "context": "Ashoka's message says that 100,000 people were killed, that 150,000 were carried off and that many more died, and that he was sorry for it. In Kalinga itself the rocks that carry his other messages leave this one out. Some historians think that he did not want to open fresh wounds there."
+    },
+    "why": "'Like many ancient kings' pointed to a boast and nothing said that he was sorry. The count and the sorrow are told now (so the remorse is still not keyed here), and the question asks about the odd fact from the context. KEY CHANGED; the card has a new sentence for it, in place of the count of those carried off, which the context gives."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that these words were not a boast: Ashoka wrote that he was sorry for the war. 'Like many ancient kings' points the wrong way, to elephants, gold and burned cities. The better question is what he said he felt about the dead, or what he did afterward."
+  }
+ },
+ "aeaca043a9": {
+  "first": {
+   "question": "King Ashoka of India sent Buddhist teachers far beyond his empire. The old chronicles of Sri Lanka tell how the king of that island was chasing a deer on a hill when one of these teachers, a monk, called him by name. The king soon became a Buddhist. Who was this monk, as the chronicles tell it?",
+   "answer": "Ashoka's son",
+   "choices": [
+    "Ashoka's doctor",
+    "Ashoka's son",
+    "Ashoka's general",
+    "Ashoka's uncle"
+   ],
+   "context": "The chronicles call him Mahinda. They were written some 600 to 700 years later, and historians doubt parts of the story, but Ashoka's own carved words say that his teaching had reached the island. About seven in ten people in Sri Lanka are Buddhists today."
+  },
+  "first_hash": "3df76780f1",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "3df76780f1",
+    "was": {
+     "question": "King Ashoka of India sent Buddhist teachers far beyond his empire. The old chronicles of Sri Lanka tell how the king of that island was chasing a deer on a hill when one of these teachers, a monk, called him by name. The king soon became a Buddhist. Who was this monk, as the chronicles tell it?",
+     "answer": "Ashoka's son",
+     "choices": [
+      "Ashoka's doctor",
+      "Ashoka's son",
+      "Ashoka's general",
+      "Ashoka's uncle"
+     ],
+     "context": "The chronicles call him Mahinda. They were written some 600 to 700 years later, and historians doubt parts of the story, but Ashoka's own carved words say that his teaching had reached the island. About seven in ten people in Sri Lanka are Buddhists today."
+    },
+    "why": "Nothing pointed to a son over an uncle, a doctor or a general. Who he was is told now, and the question asks for what matters: that Ashoka's people carried Buddhism abroad. KEY CHANGED; the card already teaches it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem points to a son over an uncle, a doctor or a general, and it does not even say that the monk was tied to Ashoka. Give a hint such as 'He had grown up in Ashoka's palace and might have ruled after him, but he had become a monk'; or ask a better question, such as which faith the monk brought."
+  }
+ }
+}
