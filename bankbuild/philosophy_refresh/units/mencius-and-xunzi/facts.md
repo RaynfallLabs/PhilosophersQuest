@@ -147,3 +147,20 @@ F36. QUOTATION. Thomas Hobbes, *Leviathan* (1651), ch. 6 (Project Gutenberg #320
 
 F37. MOZI ON HEAVEN'S WILL. SEP (Mohism): "Heaven desires that people care for and benefit each other (Book 4)"; the Mohists' standard was "justified by appeal to the intention of Heaven (Tian), a sky or nature deity that the Mohists claimed is committed impartially to the benefit of all"; "Heaven's conduct is broad and impartial". In plain words: Heaven wants all people to care for one another. Wrong choice in the child-at-the-well question (mozi-and-han-feizi keys Mozi's impartial care: the one idea another unit keys among that question's wrong choices).
    https://plato.stanford.edu/entries/mohism/
+
+## Added in the mending (round p1, 2026-12-27), each checked on the web now with WebFetch
+
+F38. QUOTATION. *Mencius* 4B12 (Li Lau II, Legge): "Mencius said, 'The great man is he who does not lose his child's-heart.'" In plain words: the best person keeps the good heart he was born with. Wrong choice beside Xunzi's opening line.
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter08
+
+F39. QUOTATION. Laozi, *Tao Teh King* ch. 19 (Legge): "If we could renounce our benevolence and discard our righteousness, the people would again become filial and kindly." In plain words: if nobody preached goodness, people would be kind again of themselves. Wrong choice beside Xunzi's opening line.
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F40. CONFUCIUS'S SON AND HIS BEST STUDENT DIED BEFORE HIM. Kong Li (Boyu), "the only son of Confucius", c. 532 - c. 483 BC, died "preceding the death of Confucius" (479 BC); his son was Kong Ji, called Zisi (Wikipedia). Yan Hui, c. 521-481 BC, "the master's favored pupil", died about two years before Confucius (Grokipedia). So neither could have taught Mencius, who was born about a century later (F2).
+   https://en.wikipedia.org/wiki/Kong_Li ; https://grokipedia.com/page/Yan_Hui
+
+F41. QUOTATION. *Mencius* 4B22 (Li Lau II, Legge): "Although I could not be a disciple of Confucius himself, I have endeavoured to cultivate my virtue by means of others who were."
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter08
+
+F42. CONFUCIUS LOVED LEARNING AND PUT FAMILY FIRST. *Analects* 5.27 (Legge): "In a hamlet of ten families, there may be found one honourable and sincere as I am, but not so fond of learning." 1.2, spoken by his student Youzi: "Filial piety and fraternal submission!--are they not the root of all benevolent actions?" (Grokipedia gives the same line of Youzi's.)
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/V ; https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/I ; https://grokipedia.com/page/Confucius
