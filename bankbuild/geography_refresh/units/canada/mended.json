@@ -1,0 +1,38 @@
+{
+ "ec3be36d38": {
+  "first": {
+   "question": "At the Hopewell Rocks, visitors walk on the sea floor among rock pillars shaped like giant flowerpots, and a few hours later kayakers paddle around the same pillars. The tide there rises and falls as much as 16 meters, the highest tides on Earth. In which bay do the rocks stand?",
+   "answer": "the Bay of Fundy",
+   "choices": [
+    "the Bay of Fundy",
+    "Hudson Bay",
+    "Baffin Bay",
+    "Chesapeake Bay"
+   ],
+   "context": "The Hopewell Rocks stand on the New Brunswick shore of the Bay of Fundy, an arm of the Atlantic between New Brunswick and Nova Scotia, and each tide carries about 100 billion metric tons of seawater in and out, about twice the flow of all the world's rivers together. Ungava Bay, off northern Quebec, has tides almost as high, while at the mouth of Chesapeake Bay the tide rises and falls only about a meter."
+  },
+  "first_hash": "62f67f2503",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "62f67f2503",
+    "was": {
+     "question": "At the Hopewell Rocks, visitors walk on the sea floor among rock pillars shaped like giant flowerpots, and a few hours later kayakers paddle around the same pillars. The tide there rises and falls as much as 16 meters, the highest tides on Earth. In which bay do the rocks stand?",
+     "answer": "the Bay of Fundy",
+     "choices": [
+      "the Bay of Fundy",
+      "Hudson Bay",
+      "Baffin Bay",
+      "Chesapeake Bay"
+     ],
+     "context": "The Hopewell Rocks stand on the New Brunswick shore of the Bay of Fundy, an arm of the Atlantic between New Brunswick and Nova Scotia, and each tide carries about 100 billion metric tons of seawater in and out, about twice the flow of all the world's rivers together. Ungava Bay, off northern Quebec, has tides almost as high, while at the mouth of Chesapeake Bay the tide rises and falls only about a meter."
+    },
+    "why": "The rocks were never placed. Now they stand in New Brunswick, on Canada's Atlantic coast; and the flat record is hedged, since Ungava Bay disputes it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The Hopewell Rocks are never placed; the reader has only the tides to go by. Say that they stand on Canada's Atlantic coast, in New Brunswick."
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "01c17b0adb": {
+  "first": {
+   "question": "Old yellow trams rattle up and down the steep, narrow streets of one hilly city. Beside it, at the mouth of a wide river, a suspension bridge painted the same orange as San Francisco's Golden Gate Bridge carries traffic to the far shore. Which city is it?",
+   "answer": "Lisbon",
+   "choices": [
+    "Lisbon",
+    "Porto",
+    "Seville",
+    "Barcelona"
+   ],
+   "context": "Lisbon, Portugal's capital, stands where the Tagus meets the Atlantic, and its 25 de Abril Bridge, opened in 1966, was built by the company that built San Francisco's Bay Bridge. Porto, Portugal's second city, has hills and old trams too, but its famous bridge over the Douro is an iron arch; Seville lies inland, about 80 km up its river from the sea, and Barcelona stands on the Mediterranean coast."
+  },
+  "first_hash": "dad96c1f17",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dad96c1f17",
+    "was": {
+     "question": "Old yellow trams rattle up and down the steep, narrow streets of one hilly city. Beside it, at the mouth of a wide river, a suspension bridge painted the same orange as San Francisco's Golden Gate Bridge carries traffic to the far shore. Which city is it?",
+     "answer": "Lisbon",
+     "choices": [
+      "Lisbon",
+      "Porto",
+      "Seville",
+      "Barcelona"
+     ],
+     "context": "Lisbon, Portugal's capital, stands where the Tagus meets the Atlantic, and its 25 de Abril Bridge, opened in 1966, was built by the company that built San Francisco's Bay Bridge. Porto, Portugal's second city, has hills and old trams too, but its famous bridge over the Douro is an iron arch; Seville lies inland, about 80 km up its river from the sea, and Barcelona stands on the Mediterranean coast."
+    },
+    "why": "The city was placed nowhere, and Porto fit too. Now it is a capital on the Atlantic, beside three other capitals of southern Europe that a student can place."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The city is placed nowhere, not even in Europe, and Porto is also a hilly river-mouth city with old trams. Add 'the capital of its country, near the Atlantic', or name the river, the Tagus."
+  }
+ }
+}

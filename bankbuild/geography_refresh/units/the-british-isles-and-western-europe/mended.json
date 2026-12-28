@@ -1,0 +1,74 @@
+{
+ "b56c0f0936": {
+  "first": {
+   "question": "About 40,000 dark stone columns, most of them six-sided, step down from the foot of sea cliffs into the water, and nearly a million visitors came to walk on them in 2019. Where do the columns stand?",
+   "answer": "Northern Ireland",
+   "choices": [
+    "Northern Ireland",
+    "the Republic of Ireland",
+    "Scotland",
+    "England"
+   ],
+   "context": "The columns stand on the north coast of County Antrim, in Northern Ireland, the part of the United Kingdom on the island of Ireland. The rest of the island is a separate country, Ireland, often called the Republic of Ireland. Columns like these also wall Fingal's Cave on the Scottish island of Staffa."
+  },
+  "first_hash": "d311e4a20c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d311e4a20c",
+    "was": {
+     "question": "About 40,000 dark stone columns, most of them six-sided, step down from the foot of sea cliffs into the water, and nearly a million visitors came to walk on them in 2019. Where do the columns stand?",
+     "answer": "Northern Ireland",
+     "choices": [
+      "Northern Ireland",
+      "the Republic of Ireland",
+      "Scotland",
+      "England"
+     ],
+     "context": "The columns stand on the north coast of County Antrim, in Northern Ireland, the part of the United Kingdom on the island of Ireland. The rest of the island is a separate country, Ireland, often called the Republic of Ireland. Columns like these also wall Fingal's Cave on the Scottish island of Staffa."
+    },
+    "why": "Nothing in the stem ruled out Scotland or the Republic. Now the view of Scotland, the British pounds and the road to Dublin each close one wrong choice."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem gives neither the landmark's name nor its sea, and Scotland has such columns on Staffa while many readers know these only as 'in Ireland'. Name the Giant's Causeway, on the coast of the island of Ireland facing Scotland, and ask which country it is in."
+  }
+ },
+ "147d1954b8": {
+  "first": {
+   "question": "Builders raised about 400 castles in one part of the United Kingdom, and more than 100 still stand, earning it a nickname: the castle capital of the world. Which part of the United Kingdom is it?",
+   "answer": "Wales",
+   "choices": [
+    "Wales",
+    "Scotland",
+    "England",
+    "Northern Ireland"
+   ],
+   "context": "Wales lies on the western side of the island of Great Britain and covers about 21,000 square km, a little less than New Jersey's 22,600. Scotland is almost four times its size, and England more than six times."
+  },
+  "first_hash": "aa8921ba63",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "aa8921ba63",
+    "was": {
+     "question": "Builders raised about 400 castles in one part of the United Kingdom, and more than 100 still stand, earning it a nickname: the castle capital of the world. Which part of the United Kingdom is it?",
+     "answer": "Wales",
+     "choices": [
+      "Wales",
+      "Scotland",
+      "England",
+      "Northern Ireland"
+     ],
+     "context": "Wales lies on the western side of the island of Great Britain and covers about 21,000 square km, a little less than New Jersey's 22,600. Scotland is almost four times its size, and England more than six times."
+    },
+    "why": "Nothing told one part of the kingdom from another, and Scotland came to mind first. Now the stem says who built the castles and why, and that England lies to the east."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who built them and why: Norman lords along the border with England, then King Edward I, who ringed the land with great castles such as Caernarfon and Conwy after he conquered its princes in 1283. As told, nothing rules out Scotland or England."
+  }
+ }
+}
