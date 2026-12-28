@@ -1,0 +1,100 @@
+{
+ "unit": "honest-dealing",
+ "questions": {
+  "6f4a9d3909": {
+   "verdict": "pass",
+   "why": "The moral tell is gone and the answer goes against the first guess; the doubtful count of towns is gone.",
+   "sources": [
+    "https://collection.sciencemuseumgroup.org.uk/objects/co57496/elizabeth-i-set-of-exchequer-standard-avoirdupois-weights-1588",
+    "https://www.law.cornell.edu/constitution/articlei"
+   ]
+  },
+  "bfb144fc09": {
+   "verdict": "pass",
+   "why": "He would have planted corn is told and the danger asked; the stem gives all that is needed. The Heinz context checks.",
+   "sources": [
+    "https://www.americanheritage.com/good-provider?page=3",
+    "https://www.law.cornell.edu/wex/contract"
+   ]
+  },
+  "0ef97d2d79": {
+   "verdict": "pass",
+   "why": "The key reads at once now; facts check.",
+   "sources": [
+    "https://content.time.com/time/subscriber/article/0,33009,906054-8,00.html"
+   ]
+  },
+  "2de8696607": {
+   "verdict": "pass",
+   "why": "The question is narrowed to the work, and the false half about lost customers is gone; Fox's lines check.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/75559/pg75559.txt",
+    "https://en.wikipedia.org/wiki/Price_tag"
+   ]
+  },
+  "b2a76f61ea": {
+   "verdict": "pass",
+   "why": "The price that bound every seller and the ban on gifts of money are both sourced, and close the spare loaf.",
+   "sources": [
+    "https://wordhistories.net/2017/08/23/bakers-dozen-origin/",
+    "https://www.mentalfloss.com/language/words/origins-culinary-terms",
+    "https://en.wikipedia.org/wiki/Dozen"
+   ]
+  },
+  "4aaea4d157": {
+   "verdict": "pass",
+   "why": "\"Sworn in for the year\" is right; facts check.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hallmark",
+    "https://atom.aim25.com/index.php/goldsmiths-company-2"
+   ]
+  },
+  "e978d301c7": {
+   "verdict": "pass",
+   "why": "Scene reader's thin still open: the stones are paid for later and two of the four have little money, so \"careful\" can mean \"will he be able to pay?\", and the poor young man fits. The question must be about cheating.",
+   "sources": [
+    "https://law.uchicago.edu/news/wider-view-private-ordering",
+    "https://www.independent.org/tir/2018-19-winter/stateless-commerce/",
+    "https://scholarship.law.duke.edu/faculty_scholarship/814"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "With which one should the others be the most careful?",
+     "new": "Which one would suffer the least if he cheated?"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "With which one should the others be the most careful?",
+     "new": "Which one would suffer the least if he cheated?"
+    }
+   ],
+   "was": "3821ecfa26"
+  },
+  "92c4460696": {
+   "verdict": "pass",
+   "why": "A new fact error: in the source the salespeople doubted the PRICE TAGS (\"Pricetags? Even loyal Wanamaker's salespeople wondered if these would work\"), in 1865, not the money-back promise. The clause is not needed.",
+   "sources": [
+    "http://paheritage.wpenginepowered.com/article/original-genuine-unadulterated-guaranteed/",
+    "https://www.pbs.org/wgbh/theymadeamerica/whomade/wanamaker_hi.html?n=O"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "Even his own salespeople feared the worst, but he kept the promise, and his sales grew.",
+     "new": "He kept the promise, and his sales grew."
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Even his own salespeople feared the worst, but he kept the promise, and his sales grew.",
+     "new": "He kept the promise, and his sales grew."
+    }
+   ],
+   "was": "a666c8d619"
+  }
+ }
+}

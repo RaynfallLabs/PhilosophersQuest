@@ -1,0 +1,118 @@
+{
+ "unit": "when-something-runs-short",
+ "questions": {
+  "3863910963": {
+   "verdict": "pass",
+   "why": "Old gap closed: many sellers of food, one of water. Price, 2061, one foreign source, the 1965 threat and the chicken from Thailand and Brazil all check.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Singapore",
+    "https://www.sfa.gov.sg/news-publications/newsroom/singapore-food-statistics-2025",
+    "https://en.wikipedia.org/wiki/2022_Malaysian_chicken_export_ban",
+    "https://www.sfa.gov.sg/docs/default-source/default-document-library/sfa-s-statement-on-chicken-import.pdf"
+   ]
+  },
+  "664b9ce223": {
+   "verdict": "pass",
+   "why": "The free-water error and the half-true price choice are gone; one answer fits.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cape_Town_water_crisis",
+    "https://groundup.org.za/article/cape-towns-water-crisis-caused-by-the-rich-study-finds/"
+   ]
+  },
+  "b01c052923": {
+   "verdict": "pass",
+   "why": "Both fact errors mended (8,000 tons in 1941; alcohol as well as oil). Three small plants had been ordered in 1941 as tree rubber still came, so \"little ... most likely\" holds.",
+   "sources": [
+    "https://iisrp.com/rubber",
+    "https://time.com/archive/6763626/production-synthetics-for-tires/",
+    "https://americanaffairsjournal.org/2025/02/the-u-s-synthetic-rubber-program-an-industrial-policy-triumph-during-world-war-ii/"
+   ]
+  },
+  "ff39fb4f7a": {
+   "verdict": "pass",
+   "why": "The half-true \"cities\" choice is gone. The output, the level water use and the dearer water check; the context names the cleaned used water.",
+   "sources": [
+    "https://boi.org.il/en/communication-and-publications/press-releases/structural-change-in-agriculture-decline-in-the-share-of-water-intensive-crop-industries/",
+    "https://en.wikipedia.org/wiki/Simcha_Blass"
+   ]
+  },
+  "eaa62978d9": {
+   "verdict": "pass",
+   "why": "Old gap closed: the machine took over, and the question asks what bidding would have done without it. The study's own model gives higher pay when the tools and crops cannot change.",
+   "sources": [
+    "https://www.nber.org/papers/23125",
+    "https://aeaweb.org/doi/10.1257/aer.20170765",
+    "https://www.thehenryford.org/explore/blog/contradictory-impacts-mechanizing-californias-tomato-harvest"
+   ]
+  },
+  "84e2180f07": {
+   "verdict": "pass",
+   "why": "No longer a sentence of the stem turned round; the story and Winthrop's reason match the journal.",
+   "sources": [
+    "https://archive.org/stream/winthropsjournal02wint/winthropsjournal02wint_djvu.txt"
+   ]
+  },
+  "68a7d090fc": {
+   "verdict": "pass",
+   "why": "\"Began to lift the ban\" is right; the rest checks.",
+   "sources": [
+    "https://content.time.com/time/subscriber/article/0,33009,840208-1,00.html",
+    "https://exhibitions.slwa.wa.gov.au/s/mewa/page/iron"
+   ]
+  },
+  "a3726f6324": {
+   "verdict": "pass",
+   "why": "A plain two-by-two now; facts check.",
+   "sources": [
+    "https://smallfarms.oregonstate.edu/jujiro-maruo-and-rice-cultivar-%E2%80%98shinriki%E2%80%99-three-ears-millions-acres"
+   ]
+  },
+  "766e3b1c9b": {
+   "verdict": "pass",
+   "why": "The 70 percent is the rich (OECD) countries as a group. \"Japan among them\" can be read as a claim about Japan itself, and the World Bank's own series now puts Japan's buildings and machines above its people's earning power (2014: about $255,000 a person against $217,000, in 2019 dollars), which would make a wrong choice right. Asked of the group, the key stands.",
+   "sources": [
+    "https://tralac.org/news/article/12667-world-bank-report-finds-rise-in-global-wealth-but-inequality-persists.html",
+    "https://api.worldbank.org/v2/country/JPN/indicator/NW.HCA.PC?format=json&date=2010:2020",
+    "https://api.worldbank.org/v2/country/JPN/indicator/NW.PCA.PC?format=json&date=2010:2020",
+    "https://en.wikipedia.org/wiki/Economic_history_of_Japan"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "What came to the most in the rich countries, Japan among them?",
+     "new": "What came to the most in the rich countries as a group?"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "What came to the most in the rich countries, Japan among them?",
+     "new": "What came to the most in the rich countries as a group?"
+    }
+   ],
+   "was": "b8cb04adb2"
+  },
+  "d4ef83ae94": {
+   "verdict": "pass",
+   "why": "Scene reader's thin still open: he says \"I have lost nothing\", so \"Has he?\" turns Yes and No round, and a right reader could pick a \"No\". The facts check.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zairianization"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "he says. Has he?",
+     "new": "he says. Has he lost anything?"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "he says. Has he?",
+     "new": "he says. Has he lost anything?"
+    }
+   ],
+   "was": "ddbb220932"
+  }
+ }
+}

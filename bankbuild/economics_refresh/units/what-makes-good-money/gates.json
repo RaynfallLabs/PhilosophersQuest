@@ -1,0 +1,98 @@
+{
+ "kind": "final",
+ "unit": [
+  "0af430c005: no scene reader has read this stem",
+  "d6612985ba: no scene reader has read this stem",
+  "aa43367987: no scene reader has read this stem",
+  "33e621545f: no scene reader has read this stem",
+  "99b5be8ca4: no scene reader has read this stem",
+  "4b909976df: no scene reader has read this stem",
+  "8df6b61b71: no scene reader has read this stem",
+  "e2da04ec8d: no scene reader has read this stem"
+ ],
+ "questions": {
+  "0af430c005": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(85>70)"
+   ],
+   "flag": []
+  },
+  "d6612985ba": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(88>70)"
+   ],
+   "flag": []
+  },
+  "066fd0ea41": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(81>70)"
+   ],
+   "flag": []
+  },
+  "aa43367987": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(95>70)"
+   ],
+   "flag": []
+  },
+  "33e621545f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(96>70)"
+   ],
+   "flag": []
+  },
+  "99b5be8ca4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(111>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): count"
+   ]
+  },
+  "4b909976df": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(112>70)"
+   ],
+   "flag": []
+  },
+  "8df6b61b71": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(104>70)"
+   ],
+   "flag": []
+  },
+  "e2da04ec8d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(101>70)"
+   ],
+   "flag": []
+  },
+  "93c1ad9155": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(91>70)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 8
+}

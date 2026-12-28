@@ -1,0 +1,398 @@
+{
+ "unit": "what-makes-good-money",
+ "questions": {
+  "9b308ec623": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: merchants took a wheelbarrow to collect copper payments",
+     "result": "uncertain",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=6",
+     "note": "The fact is documented, but for the next century. Jevons (1875) writes: 'During the last century copper was actually used as the chief medium of exchange in Sweden', and 'merchants had to take a wheelbarrow with them when they went to receive payments in copper dalers.' His last century is the 1700s. The stem sets the scene 'in the 1600s' only. Plate money ran from 1644 to the 1770s, so the fix is one phrase: 'Sweden had little silver in the 1600s and 1700s'. A Danish visitor (undated in the source) saw money carried on backs, on heads and by wagon: https://artsandculture.google.com/asset/eight-daler-copper-plate-money-of-king-karl-x-gustav/AQFmb2ZElrHnkw"
+    },
+    {
+     "claim": "Sweden lacked silver and had the greatest copper mines in Europe",
+     "result": "ok",
+     "source": "https://money.org/tales-from-the-vault-swedish-plate-money-too-heavy-to-steal",
+     "note": ""
+    },
+    {
+     "claim": "Each piece was to hold its full worth in metal (from 1644)",
+     "result": "ok",
+     "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/the-worlds-largest-coin/",
+     "note": "Riksbank: 'As copper is worth less than silver, large plates of copper were needed to replace small silver coins.' Kunker's catalogue: 10 daler was to equal 19.72 kg of copper. Emergency tokens of 1715-1719 broke the rule, so it holds best of plate money before or after them; true as stated for the 1600s."
+    },
+    {
+     "claim": "Wrong choices: small purse, touchstone, king's letter",
+     "result": "ok",
+     "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/the-worlds-largest-coin/",
+     "note": "The metal carried the worth, so no letter was needed; a big sum meant more weight, not less; no source has merchants testing copper with a stone."
+    },
+    {
+     "claim": "Context: the biggest plates weighed more than forty pounds",
+     "result": "ok",
+     "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/the-worlds-largest-coin/",
+     "note": "Almost 20 kg, about 43 to 44 lb."
+    },
+    {
+     "claim": "Context: thieves at a Stockholm bank left the copper",
+     "result": "ok",
+     "source": "https://money.org/tales-from-the-vault-swedish-plate-money-too-heavy-to-steal",
+     "note": "The ANA gives no date or first source; 'are said to have' is the right wording."
+    }
+   ]
+  },
+  "bf055dac20": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: trade stopped, since the iron bought nothing abroad",
+     "result": "uncertain",
+     "source": "https://lexundria.com/plut_lyc/9/prr",
+     "note": "Plutarch says exactly this (Lyc. 9: the iron 'could not be carried into the rest of Greece', was 'held in ridicule', no foreign wares could be bought, 'no merchant-seamen brought freight into their harbours'). But the question asks it as plain history ('What did the iron money do to Sparta's trade...?'), and the attribution sits only on Lycurgus's motive in the first sentence. Many historians doubt that Lycurgus lived (https://en.wikipedia.org/wiki/Lycurgus_of_Sparta) and the record does not support a Sparta wholly without foreign goods. Fix: ask 'What does Plutarch say the iron money did to Sparta's trade with other Greek cities?'"
+    },
+    {
+     "claim": "He withdrew gold and silver, ordered iron only, a great weight worth little",
+     "result": "ok",
+     "source": "https://lexundria.com/plut_lyc/9/prr",
+     "note": "Ten minas' worth needed a store-room and a yoke of cattle."
+    },
+    {
+     "claim": "Red-hot iron quenched in vinegar, brittle and useless for making things",
+     "result": "ok",
+     "source": "https://lexundria.com/plut_lyc/9/prr",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: nothing left to sell; still had money to spend; traders could spend the iron at home",
+     "result": "ok",
+     "source": "https://lexundria.com/plut_lyc/9/prr",
+     "note": "Plutarch gives the money, not a lack of goods, as the cause, and says the iron was worthless and laughed at elsewhere."
+    },
+    {
+     "claim": "Context: Greeks laughed; no ships; no jewelers or fortune tellers, since nobody could pay",
+     "result": "ok",
+     "source": "https://lexundria.com/plut_lyc/9/prr",
+     "note": "'no vagabond soothsayer', 'no gold- or silver-smith', 'since there was no money there'."
+    }
+   ]
+  },
+  "066fd0ea41": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: each half is worth much less than $12,000",
+     "result": "ok",
+     "source": "https://www.thecaratcut.com/guides/diamond-price-per-carat",
+     "note": "Natural round G/VS1: 1 ct $2,850, 2 ct $13,265, 4 ct $81,654 (Dec 1, 2026). Two halves fetch 33 to 43 percent of the whole. By the square rule a half of a $24,000 stone is $6,000. Jevons gives the same rule ('to vary as the square of the weight')."
+    },
+    {
+     "claim": "Big diamonds are far rarer than small ones",
+     "result": "ok",
+     "source": "https://4cs.gia.edu/en-us/blog/nine-things-about-diamond-carat-weight-you-need-to-know/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: half each; more than half; worth nothing",
+     "result": "ok",
+     "source": "https://www.thecaratcut.com/guides/diamond-price-per-carat",
+     "note": "Price per carat falls as stones get smaller, and small stones still sell."
+    },
+    {
+     "claim": "Context: gold can be cut and melted together again with no loss of worth",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=6",
+     "note": "Jevons on divisibility: the value after division 'should be almost exactly the same as before division'."
+    }
+   ]
+  },
+  "84fdf74a0d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Context: 'Hugh Jones, a minister in Virginia, wrote in 1724'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/files/29055/29055.txt",
+     "note": "He was not one when he wrote. The title page calls him 'lately Minister of James-Town', and he says 'since I left Virginia (which is above two Years)'. He wrote in England and went back about 1724. Fix: 'Hugh Jones, who had been a minister in Virginia, wrote in 1724...'"
+    },
+    {
+     "claim": "Key: the kind of tobacco grown decided which district paid better",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyoftruropa00slau_0/historyoftruropa00slau_0_djvu.txt",
+     "note": "Slaughter and Goodwin, History of Truro Parish: 'The value of a Minister's \"Living\" depended not a little on the quality of the tobacco raised in his Parish. Commissary Blair used to distinguish between \"Sweet-scented\" and \"Oronoco\" Parishes.' A better source than F13's catalogue snippet, whose page is empty when opened."
+    },
+    {
+     "claim": "By law every minister gets the same 16,000 pounds",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/29055/29055-h/29055-h.htm",
+     "note": "The law of 1696 fixed 16,000 pounds (Encyclopedia Virginia, Two Penny Acts). But Jones, the question's own witness, writes: 'The Salary of the Minister is yearly 16000, and in some Parishes 20000 l. of Tobacco.' So 'gets the same pay' was not true everywhere, and a district that grew more might pay more, which helps the wrong choice 'How much tobacco its farmers grow'. Fix: state it of the two districts ('Both offer the pay set by law: 16,000 pounds of tobacco a year')."
+    },
+    {
+     "claim": "Some districts were long without a minister because the tobacco was bad",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/29055/29055-h/29055-h.htm",
+     "note": "'Some Parishes are long vacant upon Account of the badness of the Tobacco, which gives Room for Dissenters, especially Quakers.' The quoted words are exact."
+    },
+    {
+     "claim": "A newly arrived minister could apply to a vacant parish",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/29055/29055-h/29055-h.htm",
+     "note": "He 'upon his Arrival makes Application for some vacant Parish either to the Governor, to the Parishioners, or to both'."
+    },
+    {
+     "claim": "Coins scarce in Virginia in the 1720s; tobacco used as money",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Economic_History_of_Virginia_in_the_Seventeenth_Century/Chapter_19",
+     "note": "Bruce: coin 'circulated in Virginia only in small quantities' nine decades after the founding (about 1700). No page opened speaks of the 1720s by name; the colonies' lack of coin lasted to the Revolution (https://en.wikipedia.org/wiki/Early_American_currency)."
+    },
+    {
+     "claim": "Wrong: people in church; price this year",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/two-penny-acts-1755-1758/",
+     "note": "The law fixed the pay whatever the number of people. The year's price moved both pays alike, so it could not tell one from the other."
+    },
+    {
+     "claim": "Context: some soil grew a sweet leaf, some a poor one",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/tobacco-in-colonial-virginia/",
+     "note": "Sweet-scented and Orinoco; soil mattered as much as variety."
+    }
+   ]
+  },
+  "a905e5ed74": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the fire guarded the bars from damp",
+     "result": "ok",
+     "source": "https://en.sewasew.com/p/amole-(%E1%8A%A0%E1%88%9E%E1%88%8C)",
+     "note": "Encyclopaedia Aethiopica: 'fragile and deliquescent'; careful handling needed, above all in the rainy season; buried 'in the wood-ashes of their hearths' or hung 'above the fire from the roof'."
+    },
+    {
+     "claim": "'A bar could be broken to make small change'",
+     "result": "uncertain",
+     "source": "https://encyclopedia-of-money.blogspot.com/2011/10/salt-currency.html",
+     "note": "The only source found is a blog, and it says 'in some areas'. The Encyclopaedia Aethiopica does not mention it, and the German article on amole says bars were stored with care because damage cost them worth (https://dewiki.de/Lexikon/Amole). Fix: 'In some places a bar could be broken to make small change', or drop it."
+    },
+    {
+     "claim": "Money in much of Ethiopia for hundreds of years, still used in the early 1900s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ethiopian_birr",
+     "note": "Documented as late as 1911; first mentioned in the 500s."
+    },
+    {
+     "claim": "The salt came from one far-off desert plain",
+     "result": "ok",
+     "source": "https://en.sewasew.com/p/salt-(%E1%8C%A8%E1%8B%8D)",
+     "note": "The Afar (Danakil) Depression. It was very cheap beside the plain and dear far away, so 'never too easy to get' holds for the highlands."
+    },
+    {
+     "claim": "Wrong: thieves, goats, tax men",
+     "result": "ok",
+     "source": "https://en.sewasew.com/p/amole-(%E1%8A%A0%E1%88%9E%E1%88%8C)",
+     "note": "No source gives any of these as the reason for the fire; the stem rules out hiding."
+    },
+    {
+     "claim": "Context: a gold coin can lie in the ground two thousand years and come up whole",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/roman-coins-buried-2000-years-ago-found-the-netherlands",
+     "note": "The Bunnik hoard: 72 Roman gold coins buried about AD 47, showing no wear."
+    }
+   ]
+  },
+  "6fd796dffd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: measuring worth, then paying, then saving",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Money",
+     "note": "Unit of account, medium of exchange, store of value, in the story's order; the other three orders do not fit it."
+    },
+    {
+     "claim": "The guinea was a gold coin worth a little more than a pound",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guinea_(coin)",
+     "note": "21 shillings from 1717; a pound was 20."
+    },
+    {
+     "claim": "None made since 1813",
+     "result": "ok",
+     "source": "https://www.royalmint.com/stories/collect/the-story-of-the-guinea/",
+     "note": "'The Military Guinea was the final guinea coin ever struck.' (1813)"
+    },
+    {
+     "claim": "Shops still priced costly things, tailoring among them, in guineas in 1960",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guinea_(coin)",
+     "note": "In use until a couple of years after 1971. No 1960 advertisement at 20 guineas was found; the tailor and his price are made up and reasonable."
+    },
+    {
+     "claim": "Context: about 150 years after the last coin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guinea_(coin)",
+     "note": "1813 to 1971 is 158 years."
+    }
+   ]
+  },
+  "a6e10008db": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: far less, since aluminum was now so easy to make",
+     "result": "ok",
+     "source": "https://www.sciencehistory.org/stories/magazine/aluminum-common-metal-uncommon-past/",
+     "note": "About $17 a pound in 1859, below $1 by 1891, about $0.30 at the Wright brothers' flight."
+    },
+    {
+     "claim": "Napoleon III gave honored guests aluminum forks, 'and the others silver'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/History_of_aluminium",
+     "note": "Sources disagree on the second half. The Science History Institute says silver; Wikipedia and Grokipedia say the others had GOLD (https://grokipedia.com/page/Aluminium). No first-hand source was found, and 'is said to have' covers the tale. Fix: 'and the others gold or silver', or end at 'aluminum forks'."
+    },
+    {
+     "claim": "In 1859 a pound cost as much as a pound of silver",
+     "result": "ok",
+     "source": "https://www.sciencehistory.org/stories/magazine/aluminum-common-metal-uncommon-past/",
+     "note": "'around $17, about the same as silver'."
+    },
+    {
+     "claim": "1886: an American and a Frenchman each found a way with electricity",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_aluminium",
+     "note": "Charles Martin Hall and Paul Heroult."
+    },
+    {
+     "claim": "1903: aluminum in the Wright brothers' engine",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/wrightflyer.htm",
+     "note": "The crankcase was cast aluminum."
+    },
+    {
+     "claim": "Wrong: far more; the same; old metal unwanted",
+     "result": "ok",
+     "source": "https://www.sciencehistory.org/stories/magazine/aluminum-common-metal-uncommon-past/",
+     "note": "Demand did grow, but output grew far more and the price fell to about a fiftieth. Metal made the old way was the same metal."
+    },
+    {
+     "claim": "Context: $17 in 1859, about 30 cents by 1903; no cheap way to make gold",
+     "result": "ok",
+     "source": "https://www.sciencehistory.org/stories/magazine/aluminum-common-metal-uncommon-past/",
+     "note": ""
+    }
+   ]
+  },
+  "9499804b14": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: so small that people kept losing it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gold_dollar",
+     "note": "Secretary Guthrie reported complaints that it was 'often lost or mistaken for a small silver coin'. Grokipedia: 'prone to loss'."
+    },
+    {
+     "claim": "Began in 1849; California gold; shape changed five years later; given up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gold_dollar",
+     "note": "1849; Type 2 in 1854; last struck 1889, ended by the act of September 26, 1890, as 'too small for circulation'."
+    },
+    {
+     "claim": "Wrong: too heavy; bent; too costly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gold_dollar",
+     "note": "It weighed 1.672 g. No source has a complaint of bending or of cost."
+    },
+    {
+     "claim": "Context: the smallest United States coin, half an inch across",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gold_dollar",
+     "note": "True by width (12.7 mm). The silver three-cent piece was lighter, so keep 'half an inch across' beside 'smallest'."
+    },
+    {
+     "claim": "Context: then made wider and thinner",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gold_dollar",
+     "note": "Same weight and fineness, 'thinner planchets'."
+    }
+   ]
+  },
+  "42fa0eb6be": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: gold had no bad fault, each of the others had one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Money",
+     "note": "Gold and silver won for lasting, dividing, carrying, being alike and being scarce, all together."
+    },
+    {
+     "claim": "Traders weighed out gold and silver long before coins",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Money",
+     "note": "Weighed silver and gold in Mesopotamia about 2500 BC; the first coins, Lydia, about 650 to 600 BC."
+    },
+    {
+     "claim": "Diamonds pack more worth than gold",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=6",
+     "note": "Jevons: weight for weight 460 times as valuable as gold."
+    },
+    {
+     "claim": "Wrong: loveliest; least useful; kings told people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Money",
+     "note": "The use of weighed metal came before kings' coins. Being useless is no reason to be taken in payment."
+    },
+    {
+     "claim": "Context: diamond, iron and salt each fail one test",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME.html?chapter_num=6",
+     "note": "Jevons: a penny of iron would weigh about a pound. Salt: 'readily dissolves in water' (Bank of Canada Museum)."
+    }
+   ]
+  },
+  "93c1ad9155": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: burned so that each pound left would buy more",
+     "result": "ok",
+     "source": "https://usgenwebsites.org/vagenweb/hening/vol01-09.htm",
+     "note": "The act opens: 'TOBACCO by reason of excessive quantities made being soe low that the planters could not subsist by it'. Bruce: the object was to cut the crop to a volume that 'always commanded a price which left some margin for profit' (https://en.wikisource.org/wiki/Economic_History_of_Virginia_in_the_Seventeenth_Century/Chapter_5)."
+    },
+    {
+     "claim": "The bad tobacco burned, then half the good",
+     "result": "ok",
+     "source": "https://usgenwebsites.org/vagenweb/hening/vol01-09.htm",
+     "note": "Sworn viewers were to see 'the rotten and unmerchantable' burned, and half of the good. Bruce says the same."
+    },
+    {
+     "claim": "The year: by 1639",
+     "result": "ok",
+     "source": "https://usgenwebsites.org/vagenweb/hening/vol01-09.htm",
+     "note": "The act is January 6, 1639 by the old calendar, 1640 by ours; 'By 1639' holds either way."
+    },
+    {
+     "claim": "Coins scarce; debts and taxes paid in tobacco; nearly everyone grew it",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Economic_History_of_Virginia_in_the_Seventeenth_Century/Chapter_19",
+     "note": "'Tobacco was the standard of value at the very time that the whole community was engaged in planting it.'"
+    },
+    {
+     "claim": "Wrong: poor tobacco for debts; force coins; make room",
+     "result": "ok",
+     "source": "https://usgenwebsites.org/vagenweb/hening/vol01-09.htm",
+     "note": "The act gives the low price as its reason and names none of these. Poor tobacco was already burned by the first order."
+    },
+    {
+     "claim": "Context: 100 pounds owed could be paid with 40",
+     "result": "ok",
+     "source": "https://usgenwebsites.org/vagenweb/hening/vol01-09.htm",
+     "note": "'and all creditors were to take 40lb. for a hundred.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is false. One error, in a context (Hugh Jones had left Virginia when he wrote). The four 'uncertain' questions need a phrase each: the wheelbarrow is a fact of the 1700s, the end of Sparta's trade is Plutarch's telling, bars broken for change rests on a blog that says 'in some areas', and sources split on whether Napoleon III's other guests had silver or gold. The minister question also has a second, uncertain point: Jones says some districts paid 20,000 pounds. Source limits: the web tool returns extracts, so quotations here are as it gave them. The UK National Archives page in F13 came up empty; the Harvard page in F17 did not open."
+}

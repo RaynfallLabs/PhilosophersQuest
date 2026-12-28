@@ -1,6 +1,12 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "485ae76b79: no scene reader has read this stem",
+  "5e0b5ce247: no scene reader has read this stem",
+  "60faa92611: no scene reader has read this stem",
+  "319a972d7a: no scene reader has read this stem",
+  "df66dcfc6f: no scene reader has read this stem"
+ ],
  "questions": {
   "839a5fdc9f": {
    "fail": [],
@@ -10,11 +16,11 @@
    ],
    "flag": []
   },
-  "274dc647c6": {
+  "485ae76b79": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(115>70)"
+    "voice: too_long(117>70)"
    ],
    "flag": []
   },
@@ -42,29 +48,31 @@
    ],
    "flag": []
   },
-  "c1abc1e588": {
+  "5e0b5ce247": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(103>70)"
+    "voice: too_long(111>70)"
    ],
    "flag": []
   },
-  "3af80e2765": {
+  "60faa92611": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(87>70)"
+    "voice: too_long(93>70)"
    ],
    "flag": []
   },
-  "b9fc0a2cb4": {
+  "319a972d7a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(91>70)"
+    "voice: too_long(100>70)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): cheesemak"
+   ]
   },
   "c7e8b3835a": {
    "fail": [],
@@ -74,14 +82,14 @@
    ],
    "flag": []
   },
-  "3a1085fa2b": {
+  "df66dcfc6f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(90>70)"
+    "voice: too_long(94>70)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 5
 }

@@ -1,0 +1,58 @@
+{
+ "unit": "farms-factories-shops-and-services",
+ "questions": {
+  "3a46be68d6": {
+   "verdict": "pass",
+   "why": "\"Little\", the crates and the butter in 75 stores are gone; the rest checks.",
+   "sources": [
+    "https://ruralmissouri.org/?p=8393",
+    "https://www.sengerson.com/shatto-milk-tour/"
+   ]
+  },
+  "109d67e440": {
+   "verdict": "pass",
+   "why": "Half an acre a day with a sickle, ample time to sow and the short harvest are all in the source; one answer fits.",
+   "sources": [
+    "https://www.heritage-history.com/index.php?c=read&author=bachman&book=inventors&story=mccormick",
+    "https://www.ebsco.com/research-starters/history/mccormick-invents-reaper"
+   ]
+  },
+  "64565196c0": {
+   "verdict": "pass",
+   "why": "The average is now called an average; the reasons no longer repeat the stem.",
+   "sources": [
+    "https://agry.purdue.edu/Ext/corn/news/timeless/YieldTrends.html",
+    "https://www.ers.usda.gov/amber-waves/2018/march/agricultural-productivity-growth-in-the-united-states-1948-2015"
+   ]
+  },
+  "235d376a1e": {
+   "verdict": "pass",
+   "why": "The half-true choice is now plainly false.",
+   "sources": [
+    "https://hsus.cambridge.org/HSUSWeb/toc/showEssayIdDa.ESS.03.html"
+   ]
+  },
+  "d3f23ed872": {
+   "verdict": "pass",
+   "why": "Sound, but the scene reader's thin is open: nothing says that food had once taken a big part of the money. The mend gives the starting point (42.5 percent in 1901, families of town workers) and leaves the change to the reader.",
+   "sources": [
+    "https://www.bls.gov/opub/ted/2006/may/wk4/art05.htm"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "About two in five American workers farmed in 1900.",
+     "new": "Around 1900 a town worker's family spent about two fifths of its money on food, and about two in five American workers farmed."
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "About two in five American workers farmed in 1900.",
+     "new": "Around 1900 a town worker's family spent about two fifths of its money on food, and about two in five American workers farmed."
+    }
+   ],
+   "was": "6a2cdaa7ed"
+  }
+ }
+}
