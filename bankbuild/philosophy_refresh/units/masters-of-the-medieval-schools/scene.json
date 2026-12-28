@@ -1,28 +1,4 @@
 {
- "a1acff33d9": {
-  "retell": "A teacher of the Middle Ages, eldest son of a knight, gives up his inheritance and fighting to his brothers and takes up logic instead, and says he left the war god for the goddess of wisdom. I am asked who he was.",
-  "guessed": [
-   "His land and century: France, about 1100; only 'medieval' is given",
-   "What the eldest son of a knight would have been expected to do: inherit and fight"
-  ],
-  "could_be": [
-   "Peter Abelard",
-   "Thomas Aquinas",
-   "Anselm",
-   "William of Ockham",
-   "Bernard of Clairvaux"
-  ],
-  "fits": {
-   "John Duns Scotus": "no, because he was a Franciscan friar and nothing known of him tells of such a boast",
-   "Thomas Aquinas": "no, because he was a younger son of a count and was sent to the monks as a child",
-   "Peter Abelard": "could be, and fits: the proud logician who told the story of his own life",
-   "William of Ockham": "no, because he was a poor friar; a logician, but no knight's heir"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b08"
- },
  "b2c50a70ef": {
   "retell": "Abelard, a teacher in the Middle Ages, used logic on questions of faith. A churchman thought that wrong and got bishops at Sens to condemn him about 1140. Who was that churchman?",
   "guessed": [
@@ -42,29 +18,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b16"
- },
- "3374ee3284": {
-  "retell": "A medieval thinker said that each thing has a 'thisness' of its own which makes it this one and not another of its kind. I must name him.",
-  "guessed": [
-   "When and where he lived, beyond 'medieval'",
-   "Why anyone was arguing over what makes one man different from another"
-  ],
-  "could_be": [
-   "John Duns Scotus",
-   "Thomas Aquinas",
-   "William of Ockham",
-   "Peter Abelard"
-  ],
-  "fits": {
-   "Thomas Aquinas": "no, if one has learned whose word 'thisness' is",
-   "William of Ockham": "no, he is known for wanting fewer such things, not more",
-   "John Duns Scotus": "could be: 'thisness' is the word he is known for",
-   "Boethius": "no, if one has learned whose word it is"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b17"
  },
  "8f703caf78": {
   "retell": "Abelard writes a book of 158 questions with Church Fathers quoted on both sides, gives no answers, says that the Fathers were not liars and that asking what each meant would solve many puzzles. What was the book for?",
@@ -182,5 +135,52 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r9_b01"
+ },
+ "5a5e9f58c1": {
+  "retell": "A teacher of the Middle Ages, eldest son of a knight, gives up his inheritance and fighting to his brothers and takes up logic instead, and says he left the war god for the goddess of wisdom. I am asked who he was.",
+  "guessed": [
+   "His land and century: France, about 1100; only 'medieval' is given",
+   "What the eldest son of a knight would have been expected to do: inherit and fight"
+  ],
+  "could_be": [
+   "Peter Abelard",
+   "Thomas Aquinas",
+   "Anselm",
+   "William of Ockham",
+   "Bernard of Clairvaux"
+  ],
+  "fits": {
+   "John Duns Scotus": "no, because he was a Franciscan friar and nothing known of him tells of such a boast",
+   "Thomas Aquinas": "no, because he was a younger son of a count and was sent to the monks as a child",
+   "Peter Abelard": "could be, and fits: the proud logician who told the story of his own life",
+   "William of Ockham": "no, because he was a poor friar; a logician, but no knight's heir"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b08"
+ },
+ "c81210cb9f": {
+  "retell": "A medieval thinker said that each thing has a 'thisness' of its own which makes it this one and not another of its kind. I must name him.",
+  "guessed": [
+   "When and where he lived, beyond 'medieval'",
+   "Why anyone was arguing over what makes one man different from another"
+  ],
+  "could_be": [
+   "John Duns Scotus",
+   "Thomas Aquinas",
+   "William of Ockham",
+   "Peter Abelard"
+  ],
+  "fits": {
+   "Thomas Aquinas": "no, if one has learned whose word 'thisness' is",
+   "William of Ockham": "no, he is known for wanting fewer such things, not more",
+   "John Duns Scotus": "could be: 'thisness' is the word he is known for",
+   "Boethius": "no, if one has learned whose word it is"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b17"
  }
 }

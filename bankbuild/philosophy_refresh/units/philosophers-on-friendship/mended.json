@@ -1,51 +1,4 @@
 {
- "73030446da": {
-  "first": {
-   "question": "Asked what a friend is, one Greek philosopher answered, \"A single soul dwelling in two bodies.\" Who was he?",
-   "answer": "Aristotle",
-   "choices": [
-    "Aristotle",
-    "Socrates",
-    "Epicurus",
-    "Diogenes of Sinope"
-   ],
-   "context": "Diogenes Laertius, who gathered the lives of the Greek philosophers some five centuries later, reports it as Aristotle's answer, and Aristotle himself listed \"a single soul\" among the old sayings about friends. Aristotle taught in Athens about 2,350 years ago, and in his Ethics he also called a friend \"another self\". Epicurus prized friendship too, but in other words, and Socrates wrote nothing of his own."
-  },
-  "first_hash": "c5f8ef4115",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c5f8ef4115",
-    "was": {
-     "question": "Asked what a friend is, one Greek philosopher answered, \"A single soul dwelling in two bodies.\" Who was he?",
-     "answer": "Aristotle",
-     "choices": [
-      "Aristotle",
-      "Socrates",
-      "Epicurus",
-      "Diogenes of Sinope"
-     ],
-     "context": "Diogenes Laertius, who gathered the lives of the Greek philosophers some five centuries later, reports it as Aristotle's answer, and Aristotle himself listed \"a single soul\" among the old sayings about friends. Aristotle taught in Athens about 2,350 years ago, and in his Ethics he also called a friend \"another self\". Epicurus prized friendship too, but in other words, and Socrates wrote nothing of his own."
-    },
-    "why": "Four Greeks could have said the bare line: the stem now tells who he was (Plato's student, Alexander's teacher, a school of his own), and no other choice fits that life."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing but the bare line is given, and Epicurus, the famous friend of friendship, or Socrates could have said it. Add who he was: he taught at his own school in Athens, tutored Alexander, and gave two whole books of his Ethics to friendship. Or name Aristotle and ask what he meant."
-  },
-  "check": {
-   "of": "4848d305916d",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://grokipedia.com/page/Aristotle",
-    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_V"
-   ]
-  }
- },
  "804cb4aaf7": {
   "first": {
    "question": "Aristotle quoted an old Greek saying about friends: people cannot know each other until they have \"eaten salt together.\" What did he mean by it?",
@@ -421,6 +374,53 @@
    ]
   }
  },
+ "73030446da": {
+  "first": {
+   "question": "Asked what a friend is, one Greek philosopher answered, \"A single soul dwelling in two bodies.\" Who was he?",
+   "answer": "Aristotle",
+   "choices": [
+    "Aristotle",
+    "Socrates",
+    "Epicurus",
+    "Diogenes of Sinope"
+   ],
+   "context": "Diogenes Laertius, who gathered the lives of the Greek philosophers some five centuries later, reports it as Aristotle's answer, and Aristotle himself listed \"a single soul\" among the old sayings about friends. Aristotle taught in Athens about 2,350 years ago, and in his Ethics he also called a friend \"another self\". Epicurus prized friendship too, but in other words, and Socrates wrote nothing of his own."
+  },
+  "first_hash": "c5f8ef4115",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c5f8ef4115",
+    "was": {
+     "question": "Asked what a friend is, one Greek philosopher answered, \"A single soul dwelling in two bodies.\" Who was he?",
+     "answer": "Aristotle",
+     "choices": [
+      "Aristotle",
+      "Socrates",
+      "Epicurus",
+      "Diogenes of Sinope"
+     ],
+     "context": "Diogenes Laertius, who gathered the lives of the Greek philosophers some five centuries later, reports it as Aristotle's answer, and Aristotle himself listed \"a single soul\" among the old sayings about friends. Aristotle taught in Athens about 2,350 years ago, and in his Ethics he also called a friend \"another self\". Epicurus prized friendship too, but in other words, and Socrates wrote nothing of his own."
+    },
+    "why": "Four Greeks could have said the bare line: the stem now tells who he was (Plato's student, Alexander's teacher, a school of his own), and no other choice fits that life."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing but the bare line is given, and Epicurus, the famous friend of friendship, or Socrates could have said it. Add who he was: he taught at his own school in Athens, tutored Alexander, and gave two whole books of his Ethics to friendship. Or name Aristotle and ask what he meant."
+  },
+  "check": {
+   "of": "9c0b950abf39",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Aristotle",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_V"
+   ]
+  }
+ },
  "98ec748e33": {
   "first": {
    "question": "Epicurus taught in a house and garden in Athens about 2,300 years ago, and his friends lived there with him. The followers of Pythagoras had put all their goods into one common store, but Epicurus would not let his friends do the same. Why not?",
@@ -473,7 +473,7 @@
    "needs": "All four reasons are sensible and nothing in the stem points to one. Say what he thought friendship was: he held that the best safety in life is being sure that your friends will help you when you need it, without any rule to make them. Then the reason follows."
   },
   "check": {
-   "of": "6e7ca5fc2b64",
+   "of": "f97aa32133c8",
    "round": "k2",
    "verdict": "pass",
    "why": "",

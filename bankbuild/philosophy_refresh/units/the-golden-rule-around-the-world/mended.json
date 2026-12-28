@@ -1,50 +1,4 @@
 {
- "194e384d40": {
-  "first": {
-   "question": "Confucius's student Zigong once said to him, \"What I do not wish men to do to me, I also wish not to do to men.\" How did Confucius answer him?",
-   "answer": "He said Zigong had not yet reached that point himself",
-   "choices": [
-    "He praised Zigong as ready to teach the rule to others",
-    "He said Zigong had not yet reached that point himself",
-    "He called Zigong a gemmed vessel for the temple's offerings",
-    "He said the rule must go further: repay harm with kindness"
-   ],
-   "context": "Confucius answered, \"Ts'ze, you have not attained to that\" (Analects 5.12; Ts'ze is an old spelling of Ci, Zigong's own name): the rule is easy to say and hard to live by, and his gifted student had not mastered it yet. On another day Confucius did call Zigong \"a gemmed sacrificial utensil\", a precious vessel for the temple (5.4), and repaying harm with kindness was Laozi's teaching, which Confucius rejected."
-  },
-  "first_hash": "ec58f584e4",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ec58f584e4",
-    "was": {
-     "question": "Confucius's student Zigong once said to him, \"What I do not wish men to do to me, I also wish not to do to men.\" How did Confucius answer him?",
-     "answer": "He said Zigong had not yet reached that point himself",
-     "choices": [
-      "He praised Zigong as ready to teach the rule to others",
-      "He said Zigong had not yet reached that point himself",
-      "He called Zigong a gemmed vessel for the temple's offerings",
-      "He said the rule must go further: repay harm with kindness"
-     ],
-     "context": "Confucius answered, \"Ts'ze, you have not attained to that\" (Analects 5.12; Ts'ze is an old spelling of Ci, Zigong's own name): the rule is easy to say and hard to live by, and his gifted student had not mastered it yet. On another day Confucius did call Zigong \"a gemmed sacrificial utensil\", a precious vessel for the temple (5.4), and repaying harm with kindness was Laozi's teaching, which Confucius rejected."
-    },
-    "why": "Nothing led to a rebuff, and praise was the fair guess: the stem now tells the rebuff and says what \"attained\" means, and asks what it teaches."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing in the stem leads to a rebuff; praise is the natural guess, since it is Confucius's own rule. Say that Confucius thought this rule the work of a whole life and was slow to grant that anyone kept it, and that Zigong was quick and liked to measure himself against others. Or tell the reply and ask what it teaches."
-  },
-  "check": {
-   "of": "d897b3d31dbe",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/V"
-   ]
-  }
- },
  "425b036f32": {
   "first": {
    "question": "Isocrates taught the art of speaking in Athens about 2,400 years ago, yet he never spoke before the crowds of the Assembly. Instead he wrote speeches for other men to give or for people to read, and he trained pupils. What reason did he give for not speaking there himself?",
@@ -276,6 +230,52 @@
    "note": "",
    "sources": [
     "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/VI"
+   ]
+  }
+ },
+ "fae686d168": {
+  "first": {
+   "question": "Confucius's student Zigong once said to him, \"What I do not wish men to do to me, I also wish not to do to men.\" How did Confucius answer him?",
+   "answer": "He said Zigong had not yet reached that point himself",
+   "choices": [
+    "He praised Zigong as ready to teach the rule to others",
+    "He said Zigong had not yet reached that point himself",
+    "He called Zigong a gemmed vessel for the temple's offerings",
+    "He said the rule must go further: repay harm with kindness"
+   ],
+   "context": "Confucius answered, \"Ts'ze, you have not attained to that\" (Analects 5.12; Ts'ze is an old spelling of Ci, Zigong's own name): the rule is easy to say and hard to live by, and his gifted student had not mastered it yet. On another day Confucius did call Zigong \"a gemmed sacrificial utensil\", a precious vessel for the temple (5.4), and repaying harm with kindness was Laozi's teaching, which Confucius rejected."
+  },
+  "first_hash": "ec58f584e4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ec58f584e4",
+    "was": {
+     "question": "Confucius's student Zigong once said to him, \"What I do not wish men to do to me, I also wish not to do to men.\" How did Confucius answer him?",
+     "answer": "He said Zigong had not yet reached that point himself",
+     "choices": [
+      "He praised Zigong as ready to teach the rule to others",
+      "He said Zigong had not yet reached that point himself",
+      "He called Zigong a gemmed vessel for the temple's offerings",
+      "He said the rule must go further: repay harm with kindness"
+     ],
+     "context": "Confucius answered, \"Ts'ze, you have not attained to that\" (Analects 5.12; Ts'ze is an old spelling of Ci, Zigong's own name): the rule is easy to say and hard to live by, and his gifted student had not mastered it yet. On another day Confucius did call Zigong \"a gemmed sacrificial utensil\", a precious vessel for the temple (5.4), and repaying harm with kindness was Laozi's teaching, which Confucius rejected."
+    },
+    "why": "Nothing led to a rebuff, and praise was the fair guess: the stem now tells the rebuff and says what \"attained\" means, and asks what it teaches."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem leads to a rebuff; praise is the natural guess, since it is Confucius's own rule. Say that Confucius thought this rule the work of a whole life and was slow to grant that anyone kept it, and that Zigong was quick and liked to measure himself against others. Or tell the reply and ask what it teaches."
+  },
+  "check": {
+   "of": "51fe413ec54f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/V"
    ]
   }
  }

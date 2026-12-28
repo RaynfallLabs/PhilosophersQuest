@@ -1,50 +1,4 @@
 {
- "1f1d6e7734": {
-  "first": {
-   "question": "Siddhartha sat down under a fig tree at Bodh Gaya and vowed not to move until he had found what he had sought through six hard years. Buddhist tradition says he found it there, and from then on his followers called him the Buddha. What does the title mean?",
-   "answer": "The awakened one",
-   "choices": [
-    "The great hero",
-    "The old master",
-    "The great soul",
-    "The awakened one"
-   ],
-   "context": "Buddha means the awakened one, a man who has woken up to the truth; when a Brahmin named Dona once asked whether he was a god, the Buddha said no and told him to remember him as \"awakened\". The great hero (Mahavira) is the title of the Jain teacher of the same age, the great soul (Mahatma) was Gandhi's title, and the old master (Laozi) is the name Chinese tradition gives the teacher of the Daodejing."
-  },
-  "first_hash": "183236f8fd",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "183236f8fd",
-    "was": {
-     "question": "Siddhartha sat down under a fig tree at Bodh Gaya and vowed not to move until he had found what he had sought through six hard years. Buddhist tradition says he found it there, and from then on his followers called him the Buddha. What does the title mean?",
-     "answer": "The awakened one",
-     "choices": [
-      "The great hero",
-      "The old master",
-      "The great soul",
-      "The awakened one"
-     ],
-     "context": "Buddha means the awakened one, a man who has woken up to the truth; when a Brahmin named Dona once asked whether he was a god, the Buddha said no and told him to remember him as \"awakened\". The great hero (Mahavira) is the title of the Jain teacher of the same age, the great soul (Mahatma) was Gandhi's title, and the old master (Laozi) is the name Chinese tradition gives the teacher of the Daodejing."
-    },
-    "why": "The stem hid what he had been seeking: it now says that he sought the truth and came to understand it, and that the title tells what happened to him."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what he had been seeking: a prince of ancient India, he had left his palace to learn why people suffer and how they can be free of it, and that night he saw the answer. 'What he had sought' hides the one fact that makes the title make sense."
-  },
-  "check": {
-   "of": "24cb4b2ab88a",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://grokipedia.com/page/The_Buddha"
-   ]
-  }
- },
  "ee8f305456": {
   "first": {
    "question": "After his awakening the Buddha asked himself who would grasp his teaching quickly. He walked to a deer park at Sarnath, near the city of Varanasi, and gave his first teaching there. Who heard it?",
@@ -322,6 +276,52 @@
    "sources": [
     "https://www.wisdomlib.org/buddhism/book/vinaya-2-the-mahavagga/d/doc370109.html",
     "https://grokipedia.com/page/Vassa"
+   ]
+  }
+ },
+ "1f1d6e7734": {
+  "first": {
+   "question": "Siddhartha sat down under a fig tree at Bodh Gaya and vowed not to move until he had found what he had sought through six hard years. Buddhist tradition says he found it there, and from then on his followers called him the Buddha. What does the title mean?",
+   "answer": "The awakened one",
+   "choices": [
+    "The great hero",
+    "The old master",
+    "The great soul",
+    "The awakened one"
+   ],
+   "context": "Buddha means the awakened one, a man who has woken up to the truth; when a Brahmin named Dona once asked whether he was a god, the Buddha said no and told him to remember him as \"awakened\". The great hero (Mahavira) is the title of the Jain teacher of the same age, the great soul (Mahatma) was Gandhi's title, and the old master (Laozi) is the name Chinese tradition gives the teacher of the Daodejing."
+  },
+  "first_hash": "183236f8fd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "183236f8fd",
+    "was": {
+     "question": "Siddhartha sat down under a fig tree at Bodh Gaya and vowed not to move until he had found what he had sought through six hard years. Buddhist tradition says he found it there, and from then on his followers called him the Buddha. What does the title mean?",
+     "answer": "The awakened one",
+     "choices": [
+      "The great hero",
+      "The old master",
+      "The great soul",
+      "The awakened one"
+     ],
+     "context": "Buddha means the awakened one, a man who has woken up to the truth; when a Brahmin named Dona once asked whether he was a god, the Buddha said no and told him to remember him as \"awakened\". The great hero (Mahavira) is the title of the Jain teacher of the same age, the great soul (Mahatma) was Gandhi's title, and the old master (Laozi) is the name Chinese tradition gives the teacher of the Daodejing."
+    },
+    "why": "The stem hid what he had been seeking: it now says that he sought the truth and came to understand it, and that the title tells what happened to him."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what he had been seeking: a prince of ancient India, he had left his palace to learn why people suffer and how they can be free of it, and that night he saw the answer. 'What he had sought' hides the one fact that makes the title make sense."
+  },
+  "check": {
+   "of": "a46d9da29654",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/The_Buddha"
    ]
   }
  }

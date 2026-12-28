@@ -138,52 +138,6 @@
    ]
   }
  },
- "7821d85a43": {
-  "first": {
-   "question": "Zeno's own book is lost, and fewer than two hundred of his words survive. His arguments against motion, the Achilles and the flying arrow among them, come down to us mainly through a later Greek philosopher who set them down in order to show where they went wrong. Who was he?",
-   "answer": "Aristotle",
-   "choices": [
-    "Plato",
-    "Democritus",
-    "Socrates",
-    "Aristotle"
-   ],
-   "context": "Aristotle reported Zeno's arguments in his Physics and answered them, for example that \"time is not composed of indivisible moments\". Plato told of Zeno's book but not these arguments, Democritus answered the Eleatics with his atoms though his own books are lost, and Socrates, by Plato's account, heard Zeno as a young man but wrote nothing at all."
-  },
-  "first_hash": "c1cbccd768",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c1cbccd768",
-    "was": {
-     "question": "Zeno's own book is lost, and fewer than two hundred of his words survive. His arguments against motion, the Achilles and the flying arrow among them, come down to us mainly through a later Greek philosopher who set them down in order to show where they went wrong. Who was he?",
-     "answer": "Aristotle",
-     "choices": [
-      "Plato",
-      "Democritus",
-      "Socrates",
-      "Aristotle"
-     ],
-     "context": "Aristotle reported Zeno's arguments in his Physics and answered them, for example that \"time is not composed of indivisible moments\". Plato told of Zeno's book but not these arguments, Democritus answered the Eleatics with his atoms though his own books are lost, and Socrates, by Plato's account, heard Zeno as a young man but wrote nothing at all."
-    },
-    "why": "Zeno was not placed, his puzzle was only named, and Plato fitted as well. The stem now tells the puzzle and says who the later man was: his age, his range and what his book was about."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place Zeno (of Elea, a Greek city in Italy, 400s BC), say that he argued that nothing can really move, and give the Achilles in a few words. Add that the later man was writing a book on nature and motion, since Plato wrote of Zeno too."
-  },
-  "check": {
-   "of": "1f3cab2d270f",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://plato.stanford.edu/entries/zeno-elea/"
-   ]
-  }
- },
  "fd5c5e95a6": {
   "first": {
    "question": "Several arguments of Zeno of Elea survive only in the words of later writers who reported them. Which line reports one of them?",
@@ -307,6 +261,52 @@
    "sources": [
     "https://plato.stanford.edu/entries/sorites-paradox/",
     "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II"
+   ]
+  }
+ },
+ "7821d85a43": {
+  "first": {
+   "question": "Zeno's own book is lost, and fewer than two hundred of his words survive. His arguments against motion, the Achilles and the flying arrow among them, come down to us mainly through a later Greek philosopher who set them down in order to show where they went wrong. Who was he?",
+   "answer": "Aristotle",
+   "choices": [
+    "Plato",
+    "Democritus",
+    "Socrates",
+    "Aristotle"
+   ],
+   "context": "Aristotle reported Zeno's arguments in his Physics and answered them, for example that \"time is not composed of indivisible moments\". Plato told of Zeno's book but not these arguments, Democritus answered the Eleatics with his atoms though his own books are lost, and Socrates, by Plato's account, heard Zeno as a young man but wrote nothing at all."
+  },
+  "first_hash": "c1cbccd768",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c1cbccd768",
+    "was": {
+     "question": "Zeno's own book is lost, and fewer than two hundred of his words survive. His arguments against motion, the Achilles and the flying arrow among them, come down to us mainly through a later Greek philosopher who set them down in order to show where they went wrong. Who was he?",
+     "answer": "Aristotle",
+     "choices": [
+      "Plato",
+      "Democritus",
+      "Socrates",
+      "Aristotle"
+     ],
+     "context": "Aristotle reported Zeno's arguments in his Physics and answered them, for example that \"time is not composed of indivisible moments\". Plato told of Zeno's book but not these arguments, Democritus answered the Eleatics with his atoms though his own books are lost, and Socrates, by Plato's account, heard Zeno as a young man but wrote nothing at all."
+    },
+    "why": "Zeno was not placed, his puzzle was only named, and Plato fitted as well. The stem now tells the puzzle and says who the later man was: his age, his range and what his book was about."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Zeno (of Elea, a Greek city in Italy, 400s BC), say that he argued that nothing can really move, and give the Achilles in a few words. Add that the later man was writing a book on nature and motion, since Plato wrote of Zeno too."
+  },
+  "check": {
+   "of": "1543d176ee8d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/zeno-elea/"
    ]
   }
  }

@@ -45,52 +45,6 @@
    ]
   }
  },
- "4c15ae9708": {
-  "first": {
-   "question": "Seneca, a Roman statesman, wrote letters to his friend Lucilius about how to live, and 124 of them survive. Which line comes from those letters?",
-   "answer": "When a man does not know what harbour he is making for, no wind is the right wind.",
-   "choices": [
-    "When a man does not know what harbour he is making for, no wind is the right wind.",
-    "Never say of anything, 'I have lost it'; but, 'I have returned it.'",
-    "The reason why we have two ears and only one mouth is that we may listen the more and talk the less.",
-    "Begin the morning by saying to thyself, I shall meet with the busy-body, the ungrateful, arrogant, deceitful, envious, unsocial."
-   ],
-   "context": "Seneca wrote it in his 71st letter: a person who has not chosen the goal of his life can be helped by no wind at all. Saying \"I have returned it\" instead of \"I have lost it\" is Epictetus's advice in his Handbook, Zeno is reported to have said the line about two ears and one mouth to a young man who was talking nonsense, and Marcus Aurelius opened a book of his notes by readying himself for the day's difficult people."
-  },
-  "first_hash": "80bc0cc0a9",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "80bc0cc0a9",
-    "was": {
-     "question": "Seneca, a Roman statesman, wrote letters to his friend Lucilius about how to live, and 124 of them survive. Which line comes from those letters?",
-     "answer": "When a man does not know what harbour he is making for, no wind is the right wind.",
-     "choices": [
-      "When a man does not know what harbour he is making for, no wind is the right wind.",
-      "Never say of anything, 'I have lost it'; but, 'I have returned it.'",
-      "The reason why we have two ears and only one mouth is that we may listen the more and talk the less.",
-      "Begin the morning by saying to thyself, I shall meet with the busy-body, the ungrateful, arrogant, deceitful, envious, unsocial."
-     ],
-     "context": "Seneca wrote it in his 71st letter: a person who has not chosen the goal of his life can be helped by no wind at all. Saying \"I have returned it\" instead of \"I have lost it\" is Epictetus's advice in his Handbook, Zeno is reported to have said the line about two ears and one mouth to a young man who was talking nonsense, and Marcus Aurelius opened a book of his notes by readying himself for the day's difficult people."
-    },
-    "why": "Four lines of good advice and no occasion; the stem now tells what Lucilius asked and the painter and archer that lead up to the line."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four lines are good advice from Stoics and nothing says what the letter was about. Give the occasion (Seneca tells his friend that our plans go wrong when they have no aim, and pictures life as a voyage), or give the harbour line and ask what he meant by it."
-  },
-  "check": {
-   "of": "5577a6e6cc23",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_71"
-   ]
-  }
- },
  "cc045e2e58": {
   "first": {
    "question": "Marcus Aurelius, emperor of Rome about 1,850 years ago, spent his last years in army camps on the empire's northern frontier, at war beyond the Danube while a deadly plague swept the empire. Parts of his Meditations were written in those camps. Which thought do they return to again and again?",
@@ -246,6 +200,52 @@
    "note": "",
    "sources": [
     "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII"
+   ]
+  }
+ },
+ "4c15ae9708": {
+  "first": {
+   "question": "Seneca, a Roman statesman, wrote letters to his friend Lucilius about how to live, and 124 of them survive. Which line comes from those letters?",
+   "answer": "When a man does not know what harbour he is making for, no wind is the right wind.",
+   "choices": [
+    "When a man does not know what harbour he is making for, no wind is the right wind.",
+    "Never say of anything, 'I have lost it'; but, 'I have returned it.'",
+    "The reason why we have two ears and only one mouth is that we may listen the more and talk the less.",
+    "Begin the morning by saying to thyself, I shall meet with the busy-body, the ungrateful, arrogant, deceitful, envious, unsocial."
+   ],
+   "context": "Seneca wrote it in his 71st letter: a person who has not chosen the goal of his life can be helped by no wind at all. Saying \"I have returned it\" instead of \"I have lost it\" is Epictetus's advice in his Handbook, Zeno is reported to have said the line about two ears and one mouth to a young man who was talking nonsense, and Marcus Aurelius opened a book of his notes by readying himself for the day's difficult people."
+  },
+  "first_hash": "80bc0cc0a9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "80bc0cc0a9",
+    "was": {
+     "question": "Seneca, a Roman statesman, wrote letters to his friend Lucilius about how to live, and 124 of them survive. Which line comes from those letters?",
+     "answer": "When a man does not know what harbour he is making for, no wind is the right wind.",
+     "choices": [
+      "When a man does not know what harbour he is making for, no wind is the right wind.",
+      "Never say of anything, 'I have lost it'; but, 'I have returned it.'",
+      "The reason why we have two ears and only one mouth is that we may listen the more and talk the less.",
+      "Begin the morning by saying to thyself, I shall meet with the busy-body, the ungrateful, arrogant, deceitful, envious, unsocial."
+     ],
+     "context": "Seneca wrote it in his 71st letter: a person who has not chosen the goal of his life can be helped by no wind at all. Saying \"I have returned it\" instead of \"I have lost it\" is Epictetus's advice in his Handbook, Zeno is reported to have said the line about two ears and one mouth to a young man who was talking nonsense, and Marcus Aurelius opened a book of his notes by readying himself for the day's difficult people."
+    },
+    "why": "Four lines of good advice and no occasion; the stem now tells what Lucilius asked and the painter and archer that lead up to the line."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four lines are good advice from Stoics and nothing says what the letter was about. Give the occasion (Seneca tells his friend that our plans go wrong when they have no aim, and pictures life as a voyage), or give the harbour line and ask what he meant by it."
+  },
+  "check": {
+   "of": "39aa8201fd91",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_71"
    ]
   }
  }

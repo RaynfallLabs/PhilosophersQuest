@@ -187,52 +187,6 @@
    ]
   }
  },
- "171e566d8d": {
-  "first": {
-   "question": "Plato's book the Laws, which he was still writing in old age, sets out how a new city should be governed. What does the book say happens to any human being who is given supreme power over others?",
-   "answer": "He fills with pride and does wrong",
-   "choices": [
-    "He fills with pride and does wrong",
-    "He becomes the happiest of all men",
-    "He rightly takes more, being stronger",
-    "He is loved if he does his people good"
-   ],
-   "context": "In the Laws, the speaker says that no human nature given supreme power can order human affairs \"and not overflow with insolence and wrong\". In his Republic the sophist Thrasymachus calls the tyrant the happiest of men, and in his Gorgias Callicles claims that the stronger should have more; Plato wrote both views in order to argue against them. That a ruler who does good will be loved is the poet Simonides's advice to a tyrant in Xenophon's Hiero."
-  },
-  "first_hash": "1e1c41bf40",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1e1c41bf40",
-    "was": {
-     "question": "Plato's book the Laws, which he was still writing in old age, sets out how a new city should be governed. What does the book say happens to any human being who is given supreme power over others?",
-     "answer": "He fills with pride and does wrong",
-     "choices": [
-      "He fills with pride and does wrong",
-      "He becomes the happiest of all men",
-      "He rightly takes more, being stronger",
-      "He is loved if he does his people good"
-     ],
-     "context": "In the Laws, the speaker says that no human nature given supreme power can order human affairs \"and not overflow with insolence and wrong\". In his Republic the sophist Thrasymachus calls the tyrant the happiest of men, and in his Gorgias Callicles claims that the stronger should have more; Plato wrote both views in order to argue against them. That a ruler who does good will be loved is the poet Simonides's advice to a tyrant in Xenophon's Hiero."
-    },
-    "why": "'He is loved if he does good' is true of a good king and nothing ruled it out: the stem now tells the tale of Cronos, who would not trust a city to any man."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say who Plato was (an Athenian, the pupil of Socrates) and that the book explains why even a good man should not be put above the laws. As it stands, 'he is loved if he does his people good' is true of a good king and nothing rules it out."
-  },
-  "check": {
-   "of": "87a2d924f4dc",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://classics.mit.edu/Plato/laws.4.iv.html"
-   ]
-  }
- },
  "dcf3986e45": {
   "first": {
    "question": "Plato was born to a noble family in Athens about 428 BC, while his city was at war with Sparta, and as a young man he meant to help govern it. Then a band of cruel rulers that counted two of his relatives seized the city, and a few years later the restored democracy put Socrates to death. By a letter that comes down under his name, what did these years lead Plato to decide?",
@@ -357,6 +311,52 @@
    ]
   }
  },
+ "171e566d8d": {
+  "first": {
+   "question": "Plato's book the Laws, which he was still writing in old age, sets out how a new city should be governed. What does the book say happens to any human being who is given supreme power over others?",
+   "answer": "He fills with pride and does wrong",
+   "choices": [
+    "He fills with pride and does wrong",
+    "He becomes the happiest of all men",
+    "He rightly takes more, being stronger",
+    "He is loved if he does his people good"
+   ],
+   "context": "In the Laws, the speaker says that no human nature given supreme power can order human affairs \"and not overflow with insolence and wrong\". In his Republic the sophist Thrasymachus calls the tyrant the happiest of men, and in his Gorgias Callicles claims that the stronger should have more; Plato wrote both views in order to argue against them. That a ruler who does good will be loved is the poet Simonides's advice to a tyrant in Xenophon's Hiero."
+  },
+  "first_hash": "1e1c41bf40",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1e1c41bf40",
+    "was": {
+     "question": "Plato's book the Laws, which he was still writing in old age, sets out how a new city should be governed. What does the book say happens to any human being who is given supreme power over others?",
+     "answer": "He fills with pride and does wrong",
+     "choices": [
+      "He fills with pride and does wrong",
+      "He becomes the happiest of all men",
+      "He rightly takes more, being stronger",
+      "He is loved if he does his people good"
+     ],
+     "context": "In the Laws, the speaker says that no human nature given supreme power can order human affairs \"and not overflow with insolence and wrong\". In his Republic the sophist Thrasymachus calls the tyrant the happiest of men, and in his Gorgias Callicles claims that the stronger should have more; Plato wrote both views in order to argue against them. That a ruler who does good will be loved is the poet Simonides's advice to a tyrant in Xenophon's Hiero."
+    },
+    "why": "'He is loved if he does good' is true of a good king and nothing ruled it out: the stem now tells the tale of Cronos, who would not trust a city to any man."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Plato was (an Athenian, the pupil of Socrates) and that the book explains why even a good man should not be put above the laws. As it stands, 'he is loved if he does his people good' is true of a good king and nothing rules it out."
+  },
+  "check": {
+   "of": "2df30fe0cf28",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/laws.4.iv.html"
+   ]
+  }
+ },
  "4e9a622280": {
   "first": {
    "question": "A letter that comes down under Plato's name says that Dionysius II, the young ruler of Syracuse, wrote a handbook of the deepest teachings he had heard from Plato and passed it off as his own. The letter answers that understanding of such things is lit in the soul suddenly, \"by a flame that leaps to it from another.\" What does the letter mean?",
@@ -441,7 +441,7 @@
    "needs": "The stem says 'suddenly' and the answer says 'years', and nothing in the stem joins them; taking a great teacher's word for it fits the flame as well. Give the words just before the flame: that it comes only after long talk about the thing itself and a life lived together."
   },
   "check": {
-   "of": "692f3de59940",
+   "of": "8c50b0ccfff9",
    "round": "k3",
    "verdict": "pass",
    "why": "",

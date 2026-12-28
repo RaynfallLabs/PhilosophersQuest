@@ -1,25 +1,4 @@
 {
- "3950d451a3": {
-  "retell": "A farmer sees that the crowing always comes before the sunrise and thinks that it makes the sun rise. The question asks why that is bad reasoning.",
-  "guessed": [
-   "what the Latin means: the stem gives the long name but does not translate it"
-  ],
-  "could_be": [
-   "That one thing comes before another does not show that it caused it",
-   "He has not tested it by silencing the rooster",
-   "He has cause and effect the wrong way round: the coming light makes the rooster crow"
-  ],
-  "fits": {
-   "Things that are often seen together are seldom really linked": "no, because the crowing and the dawn are linked, only not in that way",
-   "It explains an event only after the fact, instead of foretelling it": "no, because the crowing does foretell the sunrise",
-   "It rests on too few cases to show any lasting pattern": "no, because the rooster crows every morning",
-   "Coming first does not by itself show that a thing is the cause": "could be: it is just the farmer's mistake"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b01"
- },
  "8e864da718": {
   "retell": "Leaning on an authority's word is sometimes a fallacy and sometimes not. The question asks which case is one.",
   "guessed": [
@@ -41,45 +20,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b09"
- },
- "3bc93a55ac": {
-  "retell": "Someone argues that feathers are light, light things cannot be dark, so feathers cannot be dark. The argument goes wrong, and the mistake is called equivocation.",
-  "guessed": [
-   "Very little: the word equivocation is not explained, but the question asks for just that."
-  ],
-  "could_be": [
-   "The word 'light' is used in two senses, not heavy and not dark"
-  ],
-  "fits": {
-   "The word 'light' means 'not heavy' in one step and 'pale' in the next": "yes: this is what the three sentences show",
-   "It offers only two choices, light or dark, when there are many shades": "no, because grey feathers are not what makes the argument fail",
-   "The word 'dark' means 'black' in one step and 'gloomy' in the next": "no, because nobody means gloomy here",
-   "The word 'light' is too vague for anyone to tell what it means": "no, because each use of it is perfectly plain"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b14"
- },
- "988932dc77": {
-  "retell": "In a comedy a student doctor says opium puts you to sleep because it has a sleep-making power. The doctors cheer though he has explained nothing. The question asks why a circular argument gives no support.",
-  "guessed": [
-   "Little: the play shows the circle, though the stem never spells out that 'makes the senses drowsy' is the same as 'puts people to sleep'."
-  ],
-  "could_be": [
-   "Because it already assumes what it sets out to prove",
-   "Because it only says the same thing again in other words"
-  ],
-  "fits": {
-   "Its reason says the conclusion again, so it needs the same proof": "yes: the candidate has only said again that opium makes one sleepy",
-   "Its conclusion must be false, since a circle can prove nothing": "no, because opium really does put people to sleep",
-   "It rests on the cheers of learned men, not on any test": "no, because the question is about running in a circle and not about cheers",
-   "It hides its point in words too learned for most people to follow": "no, because the circle would be there in plain words too"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b14"
  },
  "15f52d6bfc": {
   "retell": "Holmes reasoned from a watchdog that did not bark that it knew the man who took the horse. Logicians warn against arguing from missing evidence but allow this one. When does missing evidence count?",
@@ -142,5 +82,65 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r22_b01"
+ },
+ "988932dc77": {
+  "retell": "In a comedy a student doctor says opium puts you to sleep because it has a sleep-making power. The doctors cheer though he has explained nothing. The question asks why a circular argument gives no support.",
+  "guessed": [
+   "Little: the play shows the circle, though the stem never spells out that 'makes the senses drowsy' is the same as 'puts people to sleep'."
+  ],
+  "could_be": [
+   "Because it already assumes what it sets out to prove",
+   "Because it only says the same thing again in other words"
+  ],
+  "fits": {
+   "Its reason says the conclusion again, so it needs the same proof": "yes: the candidate has only said again that opium makes one sleepy",
+   "Its conclusion must be false, since a circle can prove nothing": "no, because opium really does put people to sleep",
+   "It rests on the cheers of learned men, not on any test": "no, because the question is about running in a circle and not about cheers",
+   "It hides its point in words too learned for most people to follow": "no, because the circle would be there in plain words too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b14"
+ },
+ "3950d451a3": {
+  "retell": "A farmer sees that the crowing always comes before the sunrise and thinks that it makes the sun rise. The question asks why that is bad reasoning.",
+  "guessed": [
+   "what the Latin means: the stem gives the long name but does not translate it"
+  ],
+  "could_be": [
+   "That one thing comes before another does not show that it caused it",
+   "He has not tested it by silencing the rooster",
+   "He has cause and effect the wrong way round: the coming light makes the rooster crow"
+  ],
+  "fits": {
+   "Things that are often seen together are seldom really linked": "no, because the crowing and the dawn are linked, only not in that way",
+   "It explains an event only after the fact, instead of foretelling it": "no, because the crowing does foretell the sunrise",
+   "It rests on too few cases to show any lasting pattern": "no, because the rooster crows every morning",
+   "Coming first does not by itself show that a thing is the cause": "could be: it is just the farmer's mistake"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b01"
+ },
+ "f75e7d5779": {
+  "retell": "Someone argues that feathers are light, light things cannot be dark, so feathers cannot be dark. The argument goes wrong, and the mistake is called equivocation.",
+  "guessed": [
+   "Very little: the word equivocation is not explained, but the question asks for just that."
+  ],
+  "could_be": [
+   "The word 'light' is used in two senses, not heavy and not dark"
+  ],
+  "fits": {
+   "The word \"light\" means \"not heavy\" in one step and \"pale\" in the next": "yes: this is what the three sentences show",
+   "It offers only two choices, light or dark, when there are many shades": "no, because grey feathers are not what makes the argument fail",
+   "The word \"dark\" means \"black\" in one step and \"gloomy\" in the next": "no, because nobody means gloomy here",
+   "The word \"light\" is too vague for anyone to tell what it means": "no, because each use of it is perfectly plain"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b14"
  }
 }

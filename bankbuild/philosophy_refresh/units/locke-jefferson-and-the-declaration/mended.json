@@ -1,52 +1,4 @@
 {
- "80663ce8cd": {
-  "first": {
-   "question": "John Locke fled England for Holland in 1683 to escape arrest, and he lived there in exile for more than five years. Soon after he came home early in 1689, he published his book on government. What did that book say a people may do when their government destroys their rights?",
-   "answer": "Remove it and set up a new one in its place",
-   "choices": [
-    "Remove it and set up a new one in its place",
-    "Bear its wrongs, since a king is God's lieutenant on earth",
-    "Stand by whoever has the power to protect them",
-    "Persuade it to change, or else leave for another land"
-   ],
-   "context": "Locke's Two Treatises of Government, most of it written years before, argued that a government that destroys the people's rights breaks its trust, and the people may set up \"a new legislative\" (section 222); its preface praised the English, who had just replaced King James II, for saving their \"just and natural rights\". King James I had called kings God's \"Lieutenants upon earth\", Thomas Hobbes taught obedience to whoever has the power to protect, and in Plato's Crito the Laws of Athens tell Socrates that a citizen who dislikes them may leave with his goods, but one who stays must obey them or persuade them, never use force."
-  },
-  "first_hash": "a856545644",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a856545644",
-    "was": {
-     "question": "John Locke fled England for Holland in 1683 to escape arrest, and he lived there in exile for more than five years. Soon after he came home early in 1689, he published his book on government. What did that book say a people may do when their government destroys their rights?",
-     "answer": "Remove it and set up a new one in its place",
-     "choices": [
-      "Remove it and set up a new one in its place",
-      "Bear its wrongs, since a king is God's lieutenant on earth",
-      "Stand by whoever has the power to protect them",
-      "Persuade it to change, or else leave for another land"
-     ],
-     "context": "Locke's Two Treatises of Government, most of it written years before, argued that a government that destroys the people's rights breaks its trust, and the people may set up \"a new legislative\" (section 222); its preface praised the English, who had just replaced King James II, for saving their \"just and natural rights\". King James I had called kings God's \"Lieutenants upon earth\", Thomas Hobbes taught obedience to whoever has the power to protect, and in Plato's Crito the Laws of Athens tell Socrates that a citizen who dislikes them may leave with his goods, but one who stays must obey them or persuade them, never use force."
-    },
-    "why": "Without the story of James II, 'leave for another land' was just what the stem showed Locke doing. It now says why he fled, what happened to the king, and whose side the book took."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that while Locke was away the English had driven out King James II and put William and Mary in his place, and that his book defended what they did. Without that, 'leave for another land' is just what the stem shows Locke doing."
-  },
-  "check": {
-   "of": "cddd8f240a6d",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "\"Who wrote against kings with unlimited power\" comes close to the new key of the sibling 5fb5ed7460 (\"Where a ruler's power must stop, and why\"). \"John Locke was an English thinker of the 1600s\" would keep that back.",
-   "sources": [
-    "https://plato.stanford.edu/entries/locke/",
-    "https://grokipedia.com/page/Glorious_Revolution",
-    "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm"
-   ]
-  }
- },
  "21d5f6dc58": {
   "first": {
    "question": "Thomas Jefferson hung the portraits of three men in the parlor of Monticello, his home in Virginia, and called them \"the three greatest men that have ever lived,\" for laying the foundations of the sciences of nature and of right and wrong. One was John Locke, whose ideas on rights Jefferson wrote into the Declaration. Who were the other two?",
@@ -249,6 +201,54 @@
    "note": "",
    "sources": [
     "https://avalon.law.yale.edu/18th_century/jeffsumm.asp"
+   ]
+  }
+ },
+ "80663ce8cd": {
+  "first": {
+   "question": "John Locke fled England for Holland in 1683 to escape arrest, and he lived there in exile for more than five years. Soon after he came home early in 1689, he published his book on government. What did that book say a people may do when their government destroys their rights?",
+   "answer": "Remove it and set up a new one in its place",
+   "choices": [
+    "Remove it and set up a new one in its place",
+    "Bear its wrongs, since a king is God's lieutenant on earth",
+    "Stand by whoever has the power to protect them",
+    "Persuade it to change, or else leave for another land"
+   ],
+   "context": "Locke's Two Treatises of Government, most of it written years before, argued that a government that destroys the people's rights breaks its trust, and the people may set up \"a new legislative\" (section 222); its preface praised the English, who had just replaced King James II, for saving their \"just and natural rights\". King James I had called kings God's \"Lieutenants upon earth\", Thomas Hobbes taught obedience to whoever has the power to protect, and in Plato's Crito the Laws of Athens tell Socrates that a citizen who dislikes them may leave with his goods, but one who stays must obey them or persuade them, never use force."
+  },
+  "first_hash": "a856545644",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a856545644",
+    "was": {
+     "question": "John Locke fled England for Holland in 1683 to escape arrest, and he lived there in exile for more than five years. Soon after he came home early in 1689, he published his book on government. What did that book say a people may do when their government destroys their rights?",
+     "answer": "Remove it and set up a new one in its place",
+     "choices": [
+      "Remove it and set up a new one in its place",
+      "Bear its wrongs, since a king is God's lieutenant on earth",
+      "Stand by whoever has the power to protect them",
+      "Persuade it to change, or else leave for another land"
+     ],
+     "context": "Locke's Two Treatises of Government, most of it written years before, argued that a government that destroys the people's rights breaks its trust, and the people may set up \"a new legislative\" (section 222); its preface praised the English, who had just replaced King James II, for saving their \"just and natural rights\". King James I had called kings God's \"Lieutenants upon earth\", Thomas Hobbes taught obedience to whoever has the power to protect, and in Plato's Crito the Laws of Athens tell Socrates that a citizen who dislikes them may leave with his goods, but one who stays must obey them or persuade them, never use force."
+    },
+    "why": "Without the story of James II, 'leave for another land' was just what the stem showed Locke doing. It now says why he fled, what happened to the king, and whose side the book took."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that while Locke was away the English had driven out King James II and put William and Mary in his place, and that his book defended what they did. Without that, 'leave for another land' is just what the stem shows Locke doing."
+  },
+  "check": {
+   "of": "bb7826b61ea8",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Who wrote against kings with unlimited power\" comes close to the new key of the sibling 5fb5ed7460 (\"Where a ruler's power must stop, and why\"). \"John Locke was an English thinker of the 1600s\" would keep that back.",
+   "sources": [
+    "https://plato.stanford.edu/entries/locke/",
+    "https://grokipedia.com/page/Glorious_Revolution",
+    "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm"
    ]
   }
  }

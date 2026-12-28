@@ -232,68 +232,6 @@
    ]
   }
  },
- "cdb46369a3": {
-  "first": {
-   "question": "Pythagoras was said to be the first to call the whole universe a kosmos, the Greek word that English borrowed as \"cosmos\". What did the Greek word mean?",
-   "answer": "Order",
-   "choices": [
-    "Emptiness",
-    "Order",
-    "Boundlessness",
-    "Wanderer"
-   ],
-   "context": "Kosmos meant order or arrangement, a fitting name for a man who believed that number puts everything in its place; Diogenes Laertius reported that Pythagoras first used it for the universe, though others gave the honour to Parmenides or the poet Hesiod. Chaos meant a gap or emptiness, the boundless was Anaximander's name for the source of all things, and planet comes from the Greek for wanderer."
-  },
-  "first_hash": "2353912db6",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2353912db6",
-    "was": {
-     "question": "Pythagoras was said to be the first to call the whole universe a kosmos, the Greek word that English borrowed as \"cosmos\". What did the Greek word mean?",
-     "answer": "Order",
-     "choices": [
-      "Emptiness",
-      "Order",
-      "Boundlessness",
-      "Wanderer"
-     ],
-     "context": "Kosmos meant order or arrangement, a fitting name for a man who believed that number puts everything in its place; Diogenes Laertius reported that Pythagoras first used it for the universe, though others gave the honour to Parmenides or the poet Hesiod. Chaos meant a gap or emptiness, the boundless was Anaximander's name for the source of all things, and planet comes from the Greek for wanderer."
-    },
-    "why": "A kid thinks of space and picks 'boundlessness' or 'emptiness': the stem now says who he was and what he saw in the universe; 'Wanderer', which nobody would pick, is replaced."
-   },
-   {
-    "round": "q4",
-    "from": "3c731c139c",
-    "was": {
-     "question": "Pythagoras, a Greek thinker of about 2,500 years ago, found that notes which sound sweet together follow simple numbers. He believed that the stars follow numbers too, each one keeping to its own path and its own time as it circles the sky. An old report says that he was the first to call the whole universe a kosmos, a Greek word that English borrowed as \"cosmos\". What did the word mean to the Greeks?",
-     "answer": "Order",
-     "choices": [
-      "Emptiness",
-      "Order",
-      "Boundlessness",
-      "Night"
-     ],
-     "context": "The Greeks used kosmos for things set in good order, such as soldiers drawn up in their ranks. It was a fitting name for a world in which number puts everything in its place. Diogenes Laertius passed on the report about Pythagoras, though others gave the honor to Parmenides or to the poet Hesiod. The Greek word for a gap or emptiness was chaos, the very opposite of kosmos."
-    },
-    "why": "a doubted tradition was told as fact"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say who Pythagoras was and what he had noticed: a Greek thinker of about 2,500 years ago who found that numbers lie behind the notes of music, and thought that they lay behind the movements of the stars too. As it stands, a fifth grader thinks of space and picks 'boundlessness' or 'emptiness'."
-  },
-  "check": {
-   "of": "83f16f61a211",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII"
-   ]
-  }
- },
  "182e6f9fe2": {
   "first": {
    "question": "The followers of Pythagoras at Croton lived by rules and short sayings that he taught them. An old report says that Pythagoras was the first to use one famous saying about friends. Which saying was it?",
@@ -347,6 +285,68 @@
   },
   "check": {
    "of": "f3980dc67035",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII"
+   ]
+  }
+ },
+ "e017d042e8": {
+  "first": {
+   "question": "Pythagoras was said to be the first to call the whole universe a kosmos, the Greek word that English borrowed as \"cosmos\". What did the Greek word mean?",
+   "answer": "Order",
+   "choices": [
+    "Emptiness",
+    "Order",
+    "Boundlessness",
+    "Wanderer"
+   ],
+   "context": "Kosmos meant order or arrangement, a fitting name for a man who believed that number puts everything in its place; Diogenes Laertius reported that Pythagoras first used it for the universe, though others gave the honour to Parmenides or the poet Hesiod. Chaos meant a gap or emptiness, the boundless was Anaximander's name for the source of all things, and planet comes from the Greek for wanderer."
+  },
+  "first_hash": "2353912db6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2353912db6",
+    "was": {
+     "question": "Pythagoras was said to be the first to call the whole universe a kosmos, the Greek word that English borrowed as \"cosmos\". What did the Greek word mean?",
+     "answer": "Order",
+     "choices": [
+      "Emptiness",
+      "Order",
+      "Boundlessness",
+      "Wanderer"
+     ],
+     "context": "Kosmos meant order or arrangement, a fitting name for a man who believed that number puts everything in its place; Diogenes Laertius reported that Pythagoras first used it for the universe, though others gave the honour to Parmenides or the poet Hesiod. Chaos meant a gap or emptiness, the boundless was Anaximander's name for the source of all things, and planet comes from the Greek for wanderer."
+    },
+    "why": "A kid thinks of space and picks 'boundlessness' or 'emptiness': the stem now says who he was and what he saw in the universe; 'Wanderer', which nobody would pick, is replaced."
+   },
+   {
+    "round": "q4",
+    "from": "3c731c139c",
+    "was": {
+     "question": "Pythagoras, a Greek thinker of about 2,500 years ago, found that notes which sound sweet together follow simple numbers. He believed that the stars follow numbers too, each one keeping to its own path and its own time as it circles the sky. An old report says that he was the first to call the whole universe a kosmos, a Greek word that English borrowed as \"cosmos\". What did the word mean to the Greeks?",
+     "answer": "Order",
+     "choices": [
+      "Emptiness",
+      "Order",
+      "Boundlessness",
+      "Night"
+     ],
+     "context": "The Greeks used kosmos for things set in good order, such as soldiers drawn up in their ranks. It was a fitting name for a world in which number puts everything in its place. Diogenes Laertius passed on the report about Pythagoras, though others gave the honor to Parmenides or to the poet Hesiod. The Greek word for a gap or emptiness was chaos, the very opposite of kosmos."
+    },
+    "why": "a doubted tradition was told as fact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Pythagoras was and what he had noticed: a Greek thinker of about 2,500 years ago who found that numbers lie behind the notes of music, and thought that they lay behind the movements of the stars too. As it stands, a fifth grader thinks of space and picks 'boundlessness' or 'emptiness'."
+  },
+  "check": {
+   "of": "d89abec9fecd",
    "round": "k2",
    "verdict": "pass",
    "why": "",

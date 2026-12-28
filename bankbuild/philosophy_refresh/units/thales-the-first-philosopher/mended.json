@@ -1,51 +1,4 @@
 {
- "5454a25f96": {
-  "first": {
-   "question": "Thales of Miletus said that all things come from one stuff, and in the end turn back into it. Which stuff did he name?",
-   "answer": "Water",
-   "choices": [
-    "Water",
-    "Fire",
-    "Air",
-    "Earth"
-   ],
-   "context": "Aristotle reports in his Metaphysics that Thales, \"the founder of this type of philosophy, says the principle is water.\" Fire was the choice of Heraclitus and air of Anaximenes, a later thinker of Miletus, while Aristotle noted that no one who named a single stuff ever chose earth."
-  },
-  "first_hash": "c70d7e3e2d",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c70d7e3e2d",
-    "was": {
-     "question": "Thales of Miletus said that all things come from one stuff, and in the end turn back into it. Which stuff did he name?",
-     "answer": "Water",
-     "choices": [
-      "Water",
-      "Fire",
-      "Air",
-      "Earth"
-     ],
-     "context": "Aristotle reports in his Metaphysics that Thales, \"the founder of this type of philosophy, says the principle is water.\" Fire was the choice of Heraclitus and air of Anaximenes, a later thinker of Miletus, while Aristotle noted that no one who named a single stuff ever chose earth."
-    },
-    "why": "Nothing in the stem pointed to water: it now places Thales and gives Aristotle's guess at his reason (food and seeds), which only water fits."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place Thales (a Greek of the 500s BC, called the first philosopher, in a port on the coast of what is now Turkey, when others explained the world by tales of gods), and give what he may have noticed, such as that the food and seed of every living thing are moist, or ask the question the other way round."
-  },
-  "check": {
-   "of": "c4b07b2aea6e",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
-    "https://grokipedia.com/page/Thales_of_Miletus"
-   ]
-  }
- },
  "fc07eb0601": {
   "first": {
    "question": "Plato wrote of a philosopher who fell into a pit while he was studying the stars. A witty servant girl jeered that he was \"so eager to know the things in the sky that he could not see what was there before him at his very feet.\" Plato's book says the same joke fits everyone who spends his life in philosophy. Who was the philosopher?",
@@ -234,52 +187,6 @@
    ]
   }
  },
- "3a5ab5dc02": {
-  "first": {
-   "question": "Aristotle, writing some 250 years after Thales, began his account of the earliest Greek philosophers with him and called him their founder. What had Thales been the first to do?",
-   "answer": "Look for the causes of things in nature, not in myths",
-   "choices": [
-    "Call himself a lover of wisdom instead of a wise man",
-    "Say that every question has two opposite sides",
-    "Look for the causes of things in nature, not in myths",
-    "Make medicine a study of its own, apart from philosophy"
-   ],
-   "context": "In his Metaphysics, Aristotle calls Thales \"the founder of this type of philosophy\", the search for the one stuff all things come from, where the old poets had made the gods Ocean and Tethys the parents of all things. By later reports Pythagoras first called himself a lover of wisdom and Protagoras first said that every question has two opposite sides, and the Roman writer Celsus said that Hippocrates first made medicine a study apart from philosophy."
-  },
-  "first_hash": "985e8c840b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "985e8c840b",
-    "was": {
-     "question": "Aristotle, writing some 250 years after Thales, began his account of the earliest Greek philosophers with him and called him their founder. What had Thales been the first to do?",
-     "answer": "Look for the causes of things in nature, not in myths",
-     "choices": [
-      "Call himself a lover of wisdom instead of a wise man",
-      "Say that every question has two opposite sides",
-      "Look for the causes of things in nature, not in myths",
-      "Make medicine a study of its own, apart from philosophy"
-     ],
-     "context": "In his Metaphysics, Aristotle calls Thales \"the founder of this type of philosophy\", the search for the one stuff all things come from, where the old poets had made the gods Ocean and Tethys the parents of all things. By later reports Pythagoras first called himself a lover of wisdom and Protagoras first said that every question has two opposite sides, and the Roman writer Celsus said that Hippocrates first made medicine a study apart from philosophy."
-    },
-    "why": "What people said before him was missing, and 'a lover of wisdom' also sounded like a founder: the stem now tells the poets' answer beside his, and that choice and the one on medicine are replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say who Thales was (of Miletus, a Greek port, about 600 BC) and what people around him said before: that gods sent the storms and earthquakes. 'Call himself a lover of wisdom' also sounds like the founder of philosophy, and a 5th grader cannot shut it out."
-  },
-  "check": {
-   "of": "e0c9955e1d39",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
-   ]
-  }
- },
  "bd3aa5bde8": {
   "first": {
    "question": "Thales saw that a lodestone, a kind of magnet stone, can pull iron to it. By Aristotle's report, what did Thales conclude from this?",
@@ -449,6 +356,99 @@
    "note": "Stem plus choices is 711 characters, over the T1 limit of 660. \"One winter Thales, who knew the stars well, saw by them that\" could be \"One winter he saw by the stars that\".",
    "sources": [
     "https://classics.mit.edu/Aristotle/politics.1.one.html"
+   ]
+  }
+ },
+ "5454a25f96": {
+  "first": {
+   "question": "Thales of Miletus said that all things come from one stuff, and in the end turn back into it. Which stuff did he name?",
+   "answer": "Water",
+   "choices": [
+    "Water",
+    "Fire",
+    "Air",
+    "Earth"
+   ],
+   "context": "Aristotle reports in his Metaphysics that Thales, \"the founder of this type of philosophy, says the principle is water.\" Fire was the choice of Heraclitus and air of Anaximenes, a later thinker of Miletus, while Aristotle noted that no one who named a single stuff ever chose earth."
+  },
+  "first_hash": "c70d7e3e2d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c70d7e3e2d",
+    "was": {
+     "question": "Thales of Miletus said that all things come from one stuff, and in the end turn back into it. Which stuff did he name?",
+     "answer": "Water",
+     "choices": [
+      "Water",
+      "Fire",
+      "Air",
+      "Earth"
+     ],
+     "context": "Aristotle reports in his Metaphysics that Thales, \"the founder of this type of philosophy, says the principle is water.\" Fire was the choice of Heraclitus and air of Anaximenes, a later thinker of Miletus, while Aristotle noted that no one who named a single stuff ever chose earth."
+    },
+    "why": "Nothing in the stem pointed to water: it now places Thales and gives Aristotle's guess at his reason (food and seeds), which only water fits."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Thales (a Greek of the 500s BC, called the first philosopher, in a port on the coast of what is now Turkey, when others explained the world by tales of gods), and give what he may have noticed, such as that the food and seed of every living thing are moist, or ask the question the other way round."
+  },
+  "check": {
+   "of": "0ecc08075c1e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+    "https://grokipedia.com/page/Thales_of_Miletus"
+   ]
+  }
+ },
+ "3a5ab5dc02": {
+  "first": {
+   "question": "Aristotle, writing some 250 years after Thales, began his account of the earliest Greek philosophers with him and called him their founder. What had Thales been the first to do?",
+   "answer": "Look for the causes of things in nature, not in myths",
+   "choices": [
+    "Call himself a lover of wisdom instead of a wise man",
+    "Say that every question has two opposite sides",
+    "Look for the causes of things in nature, not in myths",
+    "Make medicine a study of its own, apart from philosophy"
+   ],
+   "context": "In his Metaphysics, Aristotle calls Thales \"the founder of this type of philosophy\", the search for the one stuff all things come from, where the old poets had made the gods Ocean and Tethys the parents of all things. By later reports Pythagoras first called himself a lover of wisdom and Protagoras first said that every question has two opposite sides, and the Roman writer Celsus said that Hippocrates first made medicine a study apart from philosophy."
+  },
+  "first_hash": "985e8c840b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "985e8c840b",
+    "was": {
+     "question": "Aristotle, writing some 250 years after Thales, began his account of the earliest Greek philosophers with him and called him their founder. What had Thales been the first to do?",
+     "answer": "Look for the causes of things in nature, not in myths",
+     "choices": [
+      "Call himself a lover of wisdom instead of a wise man",
+      "Say that every question has two opposite sides",
+      "Look for the causes of things in nature, not in myths",
+      "Make medicine a study of its own, apart from philosophy"
+     ],
+     "context": "In his Metaphysics, Aristotle calls Thales \"the founder of this type of philosophy\", the search for the one stuff all things come from, where the old poets had made the gods Ocean and Tethys the parents of all things. By later reports Pythagoras first called himself a lover of wisdom and Protagoras first said that every question has two opposite sides, and the Roman writer Celsus said that Hippocrates first made medicine a study apart from philosophy."
+    },
+    "why": "What people said before him was missing, and 'a lover of wisdom' also sounded like a founder: the stem now tells the poets' answer beside his, and that choice and the one on medicine are replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Thales was (of Miletus, a Greek port, about 600 BC) and what people around him said before: that gods sent the storms and earthquakes. 'Call himself a lover of wisdom' also sounds like the founder of philosophy, and a 5th grader cannot shut it out."
+  },
+  "check": {
+   "of": "c820c901d822",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
    ]
   }
  }

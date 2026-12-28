@@ -1,8 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE df8fe61016: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 69502a982e: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+  "SCENE 90e966ffa7: no scene reader has read this stem",
+  "SCENE 90e966ffa7: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
  ],
  "questions": {
   "83a1f15e5b": {
@@ -13,12 +13,12 @@
    ],
    "flag": []
   },
-  "df8fe61016": {
+  "90e966ffa7": {
    "fail": [],
    "warn": [],
    "info": [
     "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
-    "voice: long(63>55)"
+    "voice: long(68>55)"
    ],
    "flag": []
   },

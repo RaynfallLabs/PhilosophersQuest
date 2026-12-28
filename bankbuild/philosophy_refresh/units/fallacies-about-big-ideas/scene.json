@@ -1,89 +1,4 @@
 {
- "c59f9f7313": {
-  "retell": "A Cambridge philosopher says in Principia Ethica that 'good', like 'yellow', cannot be defined, and names the mistake of defining it as pleasure or the like.",
-  "guessed": [
-   "about when it was (1903)"
-  ],
-  "could_be": [
-   "G. E. Moore",
-   "Bertrand Russell",
-   "Henry Sidgwick"
-  ],
-  "fits": {
-   "Ludwig Wittgenstein": "no, he came later and wrote no such book",
-   "G. E. Moore": "yes; Principia Ethica is his book",
-   "Alfred North Whitehead": "no, his was Principia Mathematica, about mathematics",
-   "Bertrand Russell": "no, his was Principia Mathematica, about mathematics"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b09"
- },
- "9f03099719": {
-  "retell": "A speaker makes a big claim, backs off to a small safe one when he is challenged, then goes back to the big one. Why is this bad arguing?",
-  "guessed": [
-   "Nothing that matters; an example would have helped"
-  ],
-  "could_be": [
-   "proof of the small claim does not prove the big one",
-   "he has never defended the bold claim",
-   "he is using a word in two ways"
-  ],
-  "fits": {
-   "The modest claim is too plain and obvious to be worth arguing": "no, being obvious is not what makes the move fail",
-   "Holding the modest claim does nothing to support the bold one": "could be; the bold claim comes back with no support",
-   "It leads the argument away from the question to another matter": "could be at first sight, since he does switch to another claim, but he comes back to the bold one, so it is weaker",
-   "The bold claim must be false if it needs a modest one to hide behind": "no, a badly defended claim can still be true"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b16"
- },
- "1e6707fd7e": {
-  "retell": "Crashes go up when wipers are used more. That does not prove that wipers cause crashes. Why not?",
-  "guessed": [
-   "That rain is behind both"
-  ],
-  "could_be": [
-   "rain causes both",
-   "it could be chance",
-   "it could be the other way round"
-  ],
-  "fits": {
-   "The same pairing must be counted many more times to show a cause": "no, counting more would still not show it",
-   "Coming first does not by itself show that a thing is the cause": "no, that is about order in time, and here they go together",
-   "A true cause is followed by its effect every single time": "no, and it is not true of causes such as smoking",
-   "A third thing may cause both, so neither need cause the other": "could be; rain is the third thing"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b16"
- },
- "22e5f66eac": {
-  "retell": "Schopenhauer describes a debating trick: knock down one bad proof that the other side gave, then crow that you have beaten his whole case. The question is what knocking down the proof has really shown.",
-  "guessed": [
-   "Who Schopenhauer was and when he wrote (German, 1800s).",
-   "That the opponent's claim could still be right with a better proof; that is the idea being tested."
-  ],
-  "could_be": [
-   "Only that this one argument fails; the claim itself may still be true",
-   "Nothing about whether the claim is true",
-   "That the opponent argued badly"
-  ],
-  "fits": {
-   "That the position is left unproved, not disproved": "could be, and it is the one that follows from beating one proof",
-   "That the opponent argued in bad faith, knowing his proof was weak": "no, because a faulty proof may be an honest mistake",
-   "That the position is true, though its proof was faulty": "no, because beating a proof cannot show the claim true",
-   "That no sound proof of the position can be found": "no, because only one proof was tested"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b19"
- },
  "5e6d786926": {
   "retell": "Kekulé says the ring shape came to him in a dream of a snake; someone might throw out the idea because of that; I am to say why that would be bad reasoning.",
   "guessed": [
@@ -150,5 +65,90 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r21_b01"
+ },
+ "ab9b86fa88": {
+  "retell": "A Cambridge philosopher says in Principia Ethica that 'good', like 'yellow', cannot be defined, and names the mistake of defining it as pleasure or the like.",
+  "guessed": [
+   "about when it was (1903)"
+  ],
+  "could_be": [
+   "G. E. Moore",
+   "Bertrand Russell",
+   "Henry Sidgwick"
+  ],
+  "fits": {
+   "Ludwig Wittgenstein": "no, he came later and wrote no such book",
+   "G. E. Moore": "yes; Principia Ethica is his book",
+   "Alfred North Whitehead": "no, his was Principia Mathematica, about mathematics",
+   "Bertrand Russell": "no, his was Principia Mathematica, about mathematics"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b09"
+ },
+ "8660da2dd8": {
+  "retell": "Crashes go up when wipers are used more. That does not prove that wipers cause crashes. Why not?",
+  "guessed": [
+   "That rain is behind both"
+  ],
+  "could_be": [
+   "rain causes both",
+   "it could be chance",
+   "it could be the other way round"
+  ],
+  "fits": {
+   "The same pairing must be counted many more times to show a cause": "no, counting more would still not show it",
+   "Coming first does not by itself show that a thing is the cause": "no, that is about order in time, and here they go together",
+   "A true cause is followed by its effect every single time": "no, and it is not true of causes such as smoking",
+   "A third thing may cause both, so neither need cause the other": "could be; rain is the third thing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b16"
+ },
+ "9f03099719": {
+  "retell": "A speaker makes a big claim, backs off to a small safe one when he is challenged, then goes back to the big one. Why is this bad arguing?",
+  "guessed": [
+   "Nothing that matters; an example would have helped"
+  ],
+  "could_be": [
+   "proof of the small claim does not prove the big one",
+   "he has never defended the bold claim",
+   "he is using a word in two ways"
+  ],
+  "fits": {
+   "The modest claim is too plain and obvious to be worth arguing": "no, being obvious is not what makes the move fail",
+   "Holding the modest claim does nothing to support the bold one": "could be; the bold claim comes back with no support",
+   "It leads the argument away from the question to another matter": "could be at first sight, since he does switch to another claim, but he comes back to the bold one, so it is weaker",
+   "The bold claim must be false if it needs a modest one to hide behind": "no, a badly defended claim can still be true"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b16"
+ },
+ "545e5c8518": {
+  "retell": "Schopenhauer describes a debating trick: knock down one bad proof that the other side gave, then crow that you have beaten his whole case. The question is what knocking down the proof has really shown.",
+  "guessed": [
+   "Who Schopenhauer was and when he wrote (German, 1800s).",
+   "That the opponent's claim could still be right with a better proof; that is the idea being tested."
+  ],
+  "could_be": [
+   "Only that this one argument fails; the claim itself may still be true",
+   "Nothing about whether the claim is true",
+   "That the opponent argued badly"
+  ],
+  "fits": {
+   "That the position is left unproved, not disproved": "could be, and it is the one that follows from beating one proof",
+   "That the opponent argued in bad faith, knowing his proof was weak": "no, because a faulty proof may be an honest mistake",
+   "That the position is true, though its proof was faulty": "no, because beating a proof cannot show the claim true",
+   "That no sound proof of the position can be found": "no, because only one proof was tested"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b19"
  }
 }

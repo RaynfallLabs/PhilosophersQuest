@@ -1,12 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE 394f2857a4: no scene reader has read this stem",
-  "SCENE 394f2857a4: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 3ab28be975: no scene reader has read this stem",
-  "SCENE 3ab28be975: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 7bc00adea5: no scene reader has read this stem",
-  "SCENE 7bc00adea5: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+  "SCENE 16e9398669: no scene reader has read this stem",
+  "SCENE 16e9398669: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
  ],
  "questions": {
   "962c0ec1d1": {
@@ -15,10 +11,11 @@
    "info": [],
    "flag": []
   },
-  "394f2857a4": {
+  "16e9398669": {
    "fail": [],
    "warn": [],
    "info": [
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
     "voice: too_long(112>85)"
    ],
    "flag": []
@@ -82,7 +79,7 @@
    ],
    "flag": []
   },
-  "7b6dbb1852": {
+  "0801bd6445": {
    "fail": [],
    "warn": [],
    "info": [
@@ -91,5 +88,5 @@
    "flag": []
   }
  },
- "n_fail": 6
+ "n_fail": 2
 }

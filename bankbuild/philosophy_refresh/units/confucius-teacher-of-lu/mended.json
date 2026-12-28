@@ -46,53 +46,6 @@
    ]
   }
  },
- "054b0acd06": {
-  "first": {
-   "question": "Four thinkers of ancient China each spoke about teaching and learning. Which line did Confucius say?",
-   "answer": "In teaching there should be no distinction of classes.",
-   "choices": [
-    "When we renounce learning we have no troubles.",
-    "The evil of men is that they like to be teachers of others.",
-    "In teaching there should be no distinction of classes.",
-    "There are no 'discourses' of the former kings, but officials are the teachers."
-   ],
-   "context": "Confucius said it (Analects 15.39) and lived by it: he never refused to teach anyone who brought him even a bundle of dried meat, so poor young men studied beside rich ones. The Daodejing says that giving up learning ends one's troubles (ch. 20), Mencius warned that people are too fond of setting themselves up as teachers of others, and Han Feizi wanted the law and the officials to be a state's only teachers."
-  },
-  "first_hash": "17d2553fb9",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "17d2553fb9",
-    "was": {
-     "question": "Four thinkers of ancient China each spoke about teaching and learning. Which line did Confucius say?",
-     "answer": "In teaching there should be no distinction of classes.",
-     "choices": [
-      "When we renounce learning we have no troubles.",
-      "The evil of men is that they like to be teachers of others.",
-      "In teaching there should be no distinction of classes.",
-      "There are no 'discourses' of the former kings, but officials are the teachers."
-     ],
-     "context": "Confucius said it (Analects 15.39) and lived by it: he never refused to teach anyone who brought him even a bundle of dried meat, so poor young men studied beside rich ones. The Daodejing says that giving up learning ends one's troubles (ch. 20), Mencius warned that people are too fond of setting themselves up as teachers of others, and Han Feizi wanted the law and the officials to be a state's only teachers."
-    },
-    "why": "A bare name with four lines: the stem now tells whom he taught, and Mencius's \"I refuse to teach a man\" replaces the modest line that fitted as well."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Who Confucius was and what he did about teaching: a teacher of about 2,500 years ago who loved learning and took any eager pupil, even one who could pay only with a bundle of dried meat. A bare name with four lines leaves 'The evil of men is that they like to be teachers of others' fitting as well."
-  },
-  "check": {
-   "of": "352cbd809f22",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://www.gutenberg.org/cache/epub/3330/pg3330.txt",
-    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter12"
-   ]
-  }
- },
  "bf65f53c38": {
   "first": {
    "question": "Confucius taught a son how to serve his father and mother. What did he say a son should do when he thinks his parents are in the wrong?",
@@ -183,54 +136,6 @@
    "sources": [
     "https://www.gutenberg.org/cache/epub/3330/pg3330.txt",
     "https://grokipedia.com/page/Confucius"
-   ]
-  }
- },
- "2050cea0fb": {
-  "first": {
-   "question": "Confucius came home to Lu in his late sixties, after about fourteen years of travel among other states. By his own account, what did he do once he was home?",
-   "answer": "He set the music right and put the old songs in order",
-   "choices": [
-    "He took office again as a high minister of his state",
-    "He left the world to live as a hermit in the hills",
-    "He left Lu again to look for a ruler who would use him",
-    "He set the music right and put the old songs in order"
-   ],
-   "context": "Confucius said that after he returned from Wei to Lu \"the music was reformed\", and the royal songs and songs of praise \"all found their proper places\" (Analects 9.15); he spent his last years in Lu teaching and putting the old songs and music in order. He turned down high office in those years, he had already refused the hermits' advice to leave the world, and he never left Lu again, dying there in 479 BC."
-  },
-  "first_hash": "9ab6b480f2",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "9ab6b480f2",
-    "was": {
-     "question": "Confucius came home to Lu in his late sixties, after about fourteen years of travel among other states. By his own account, what did he do once he was home?",
-     "answer": "He set the music right and put the old songs in order",
-     "choices": [
-      "He took office again as a high minister of his state",
-      "He left the world to live as a hermit in the hills",
-      "He left Lu again to look for a ruler who would use him",
-      "He set the music right and put the old songs in order"
-     ],
-     "context": "Confucius said that after he returned from Wei to Lu \"the music was reformed\", and the royal songs and songs of praise \"all found their proper places\" (Analects 9.15); he spent his last years in Lu teaching and putting the old songs and music in order. He turned down high office in those years, he had already refused the hermits' advice to leave the world, and he never left Lu again, dying there in 479 BC."
-    },
-    "why": "Nothing led to music, and taking office at home fitted as well: the stem now tells why he had been away, that he refused office and what he did, and keys why the old music mattered to him."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say why he had been away and how it ended: he went from state to state looking for a ruler who would govern by his teaching, and none would. Say too that he believed the old songs and rites made people good, and that they had fallen into disorder. As told, taking office at home fits just as well."
-  },
-  "check": {
-   "of": "e11ff710a0b5",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://grokipedia.com/page/Confucius",
-    "https://www.gutenberg.org/cache/epub/3330/pg3330.txt",
-    "https://plato.stanford.edu/entries/confucius/"
    ]
   }
  },
@@ -327,54 +232,6 @@
    ]
   }
  },
- "8446e3c692": {
-  "first": {
-   "question": "Taiwan honours Confucius each year on his birthday, 28 September, with ceremonies at its Confucius temples. What else is the day kept as?",
-   "answer": "Teachers' Day, for the work he gave his life to",
-   "choices": [
-    "Father's Day, for his teaching on honouring parents",
-    "Children's Day, for his care for the young",
-    "Teachers' Day, for the work he gave his life to",
-    "Youth Day, for the young men who were his students"
-   ],
-   "context": "Taiwan keeps the birthday of Confucius as Teachers' Day, for he gave his life to teaching and was later honoured in China as the \"Ultimate Sage and First Teacher\". Taiwan's Father's Day falls on 8 August, because \"eight\" sounds like \"dad\" in Chinese; Children's Day is 4 April, and Youth Day, 29 March, remembers an uprising of 1911."
-  },
-  "first_hash": "4effc3f394",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "4effc3f394",
-    "was": {
-     "question": "Taiwan honours Confucius each year on his birthday, 28 September, with ceremonies at its Confucius temples. What else is the day kept as?",
-     "answer": "Teachers' Day, for the work he gave his life to",
-     "choices": [
-      "Father's Day, for his teaching on honouring parents",
-      "Children's Day, for his care for the young",
-      "Teachers' Day, for the work he gave his life to",
-      "Youth Day, for the young men who were his students"
-     ],
-     "context": "Taiwan keeps the birthday of Confucius as Teachers' Day, for he gave his life to teaching and was later honoured in China as the \"Ultimate Sage and First Teacher\". Taiwan's Father's Day falls on 8 August, because \"eight\" sounds like \"dad\" in Chinese; Children's Day is 4 April, and Youth Day, 29 March, remembers an uprising of 1911."
-    },
-    "why": "Honoring parents is as well known, so Father's Day tempted a fair reader: that choice is gone, and the stem now says who he was and how he spent his life."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say who Confucius was, and that he took in any pupil who truly wished to learn, rich or poor. Honouring parents is just as well known a part of his teaching, so Father's Day tempts a fair reader. Or change the Father's Day choice."
-  },
-  "check": {
-   "of": "cd666d013f8a",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Confucius%27_Birthday",
-    "https://en.wikipedia.org/wiki/Public_holidays_in_Taiwan",
-    "https://grokipedia.com/page/Confucius"
-   ]
-  }
- },
  "b18065654a": {
   "first": {
    "question": "Confucius died in his home state at about seventy-three. How did many of his students honour him?",
@@ -434,6 +291,149 @@
    "note": "Two small things. \"Parents\" now stands in the stem and in one choice only (the old stem had the same). And \"One student ... the student ... that student\" is heavy: \"When he had gone out, Confucius asked whether he had not been loved by his own parents too\" reads more easily. 671 characters by a plain count, over the 660 of this tier.",
    "sources": [
     "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XVII"
+   ]
+  }
+ },
+ "054b0acd06": {
+  "first": {
+   "question": "Four thinkers of ancient China each spoke about teaching and learning. Which line did Confucius say?",
+   "answer": "In teaching there should be no distinction of classes.",
+   "choices": [
+    "When we renounce learning we have no troubles.",
+    "The evil of men is that they like to be teachers of others.",
+    "In teaching there should be no distinction of classes.",
+    "There are no 'discourses' of the former kings, but officials are the teachers."
+   ],
+   "context": "Confucius said it (Analects 15.39) and lived by it: he never refused to teach anyone who brought him even a bundle of dried meat, so poor young men studied beside rich ones. The Daodejing says that giving up learning ends one's troubles (ch. 20), Mencius warned that people are too fond of setting themselves up as teachers of others, and Han Feizi wanted the law and the officials to be a state's only teachers."
+  },
+  "first_hash": "17d2553fb9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "17d2553fb9",
+    "was": {
+     "question": "Four thinkers of ancient China each spoke about teaching and learning. Which line did Confucius say?",
+     "answer": "In teaching there should be no distinction of classes.",
+     "choices": [
+      "When we renounce learning we have no troubles.",
+      "The evil of men is that they like to be teachers of others.",
+      "In teaching there should be no distinction of classes.",
+      "There are no 'discourses' of the former kings, but officials are the teachers."
+     ],
+     "context": "Confucius said it (Analects 15.39) and lived by it: he never refused to teach anyone who brought him even a bundle of dried meat, so poor young men studied beside rich ones. The Daodejing says that giving up learning ends one's troubles (ch. 20), Mencius warned that people are too fond of setting themselves up as teachers of others, and Han Feizi wanted the law and the officials to be a state's only teachers."
+    },
+    "why": "A bare name with four lines: the stem now tells whom he taught, and Mencius's \"I refuse to teach a man\" replaces the modest line that fitted as well."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Who Confucius was and what he did about teaching: a teacher of about 2,500 years ago who loved learning and took any eager pupil, even one who could pay only with a bundle of dried meat. A bare name with four lines leaves 'The evil of men is that they like to be teachers of others' fitting as well."
+  },
+  "check": {
+   "of": "827f35c45487",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/3330/pg3330.txt",
+    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter12"
+   ]
+  }
+ },
+ "2050cea0fb": {
+  "first": {
+   "question": "Confucius came home to Lu in his late sixties, after about fourteen years of travel among other states. By his own account, what did he do once he was home?",
+   "answer": "He set the music right and put the old songs in order",
+   "choices": [
+    "He took office again as a high minister of his state",
+    "He left the world to live as a hermit in the hills",
+    "He left Lu again to look for a ruler who would use him",
+    "He set the music right and put the old songs in order"
+   ],
+   "context": "Confucius said that after he returned from Wei to Lu \"the music was reformed\", and the royal songs and songs of praise \"all found their proper places\" (Analects 9.15); he spent his last years in Lu teaching and putting the old songs and music in order. He turned down high office in those years, he had already refused the hermits' advice to leave the world, and he never left Lu again, dying there in 479 BC."
+  },
+  "first_hash": "9ab6b480f2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9ab6b480f2",
+    "was": {
+     "question": "Confucius came home to Lu in his late sixties, after about fourteen years of travel among other states. By his own account, what did he do once he was home?",
+     "answer": "He set the music right and put the old songs in order",
+     "choices": [
+      "He took office again as a high minister of his state",
+      "He left the world to live as a hermit in the hills",
+      "He left Lu again to look for a ruler who would use him",
+      "He set the music right and put the old songs in order"
+     ],
+     "context": "Confucius said that after he returned from Wei to Lu \"the music was reformed\", and the royal songs and songs of praise \"all found their proper places\" (Analects 9.15); he spent his last years in Lu teaching and putting the old songs and music in order. He turned down high office in those years, he had already refused the hermits' advice to leave the world, and he never left Lu again, dying there in 479 BC."
+    },
+    "why": "Nothing led to music, and taking office at home fitted as well: the stem now tells why he had been away, that he refused office and what he did, and keys why the old music mattered to him."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say why he had been away and how it ended: he went from state to state looking for a ruler who would govern by his teaching, and none would. Say too that he believed the old songs and rites made people good, and that they had fallen into disorder. As told, taking office at home fits just as well."
+  },
+  "check": {
+   "of": "654475aa6121",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Confucius",
+    "https://www.gutenberg.org/cache/epub/3330/pg3330.txt",
+    "https://plato.stanford.edu/entries/confucius/"
+   ]
+  }
+ },
+ "8446e3c692": {
+  "first": {
+   "question": "Taiwan honours Confucius each year on his birthday, 28 September, with ceremonies at its Confucius temples. What else is the day kept as?",
+   "answer": "Teachers' Day, for the work he gave his life to",
+   "choices": [
+    "Father's Day, for his teaching on honouring parents",
+    "Children's Day, for his care for the young",
+    "Teachers' Day, for the work he gave his life to",
+    "Youth Day, for the young men who were his students"
+   ],
+   "context": "Taiwan keeps the birthday of Confucius as Teachers' Day, for he gave his life to teaching and was later honoured in China as the \"Ultimate Sage and First Teacher\". Taiwan's Father's Day falls on 8 August, because \"eight\" sounds like \"dad\" in Chinese; Children's Day is 4 April, and Youth Day, 29 March, remembers an uprising of 1911."
+  },
+  "first_hash": "4effc3f394",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4effc3f394",
+    "was": {
+     "question": "Taiwan honours Confucius each year on his birthday, 28 September, with ceremonies at its Confucius temples. What else is the day kept as?",
+     "answer": "Teachers' Day, for the work he gave his life to",
+     "choices": [
+      "Father's Day, for his teaching on honouring parents",
+      "Children's Day, for his care for the young",
+      "Teachers' Day, for the work he gave his life to",
+      "Youth Day, for the young men who were his students"
+     ],
+     "context": "Taiwan keeps the birthday of Confucius as Teachers' Day, for he gave his life to teaching and was later honoured in China as the \"Ultimate Sage and First Teacher\". Taiwan's Father's Day falls on 8 August, because \"eight\" sounds like \"dad\" in Chinese; Children's Day is 4 April, and Youth Day, 29 March, remembers an uprising of 1911."
+    },
+    "why": "Honoring parents is as well known, so Father's Day tempted a fair reader: that choice is gone, and the stem now says who he was and how he spent his life."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Confucius was, and that he took in any pupil who truly wished to learn, rich or poor. Honouring parents is just as well known a part of his teaching, so Father's Day tempts a fair reader. Or change the Father's Day choice."
+  },
+  "check": {
+   "of": "0bcf5fe444f3",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Confucius%27_Birthday",
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Taiwan",
+    "https://grokipedia.com/page/Confucius"
    ]
   }
  }
