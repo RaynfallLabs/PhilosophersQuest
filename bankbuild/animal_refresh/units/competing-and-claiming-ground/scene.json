@@ -88,5 +88,82 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b14"
+ },
+ "056a376813": {
+  "retell": "A migrating rufous hummingbird guards a patch of flowers in a mountain meadow to fatten up; biologists covered half its flowers while plenty grew around; what did it do?",
+  "guessed": [
+   "That it needs a set amount of nectar a day, so it must make up the loss."
+  ],
+  "could_be": [
+   "made its territory bigger to take in new flowers",
+   "moved to another patch",
+   "left on its journey",
+   "tore at the cloth"
+  ],
+  "fits": {
+   "It stopped chasing other birds away": "hardly: it would lose even more food, though the stem does not rule it out",
+   "It left to find another meadow": "no, because plenty of flowers grew all around",
+   "It took over more of the meadow": "could be: it needs to fatten and there are flowers all around",
+   "It guarded only the half that was left": "could be, unless the stem said that its patch held no more nectar than it needed"
+  },
+  "left_asking": "Why was the half that was left not enough for it?",
+  "verdict": "gap",
+  "needs": "The stem never says that the patch was only as big as the bird needed, so 'It guarded only the half that was left' fits just as well. Add the reason: 'It claims a patch with just about as much nectar as it needs in a day, and chases every other hummingbird away.' Then losing half of it forces the answer.",
+  "batch": "r2_b01"
+ },
+ "77d00ee8a1": {
+  "retell": "A male fiddler crab has one giant claw useless for feeding, while the female has two small ones and eats faster; so what is his big claw for?",
+  "guessed": [],
+  "could_be": [
+   "waving to draw females to his burrow",
+   "fighting other males for a burrow"
+  ],
+  "fits": {
+   "To crush the shells of snails and clams": "no, because it picks food from mud, and the claw makes him eat slower",
+   "To scoop up mud and hold it to his mouth": "no, because he eats only half as fast as she does",
+   "To shelter his young from the hot sun": "no, because nothing in the scene has young on the mud",
+   "To warn off rivals and win a mate": "could be: only males have it and it does not help him feed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b02"
+ },
+ "dff4a4ec63": {
+  "retell": "Puffins fly home fast with fish; slower gulls that steal fish wait for a puffin to land before lunging; why wait?",
+  "guessed": [],
+  "could_be": [
+   "it cannot catch the faster puffin in the air",
+   "on the ground the puffin is slow and easy to rob"
+  ],
+  "fits": {
+   "It could not see the fish until then": "no, because the fish hang from the beak",
+   "It lets the puffin feed its chick first": "no, because then the fish would be gone",
+   "It cannot carry a fish while it flies": "no, because it does not explain waiting to lunge, and gulls do carry food",
+   "It could not catch the puffin in the air": "could be: 45 against 60 kilometres an hour"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b02"
+ },
+ "4da873088b": {
+  "retell": "A damselfish lives on a patch of red algae and guards it; when a kind it cannot digest sprouts there, it pulls it up and spits it out away from the patch; why?",
+  "guessed": [
+   "That the other algae would spread and crowd out the red."
+  ],
+  "could_be": [
+   "to keep the weed from crowding out its food"
+  ],
+  "fits": {
+   "To share it with its mate": "no, because it spits it out and it cannot be digested",
+   "To give its food more room to grow": "could be: weeding the patch",
+   "To save it for a hungry day": "no, because it cannot digest it",
+   "To start a second patch farther off": "no, because it is of no use as food"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b02"
  }
 }

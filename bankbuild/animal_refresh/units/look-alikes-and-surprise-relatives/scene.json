@@ -42,5 +42,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b17"
+ },
+ "7513259a73": {
+  "retell": "A hyena looks and hunts like a wolf, but carnivores split into a cat-and-mongoose branch and a dog, bear and weasel branch, and DNA puts it with cats; which listed animal is its nearest kin?",
+  "guessed": [],
+  "could_be": [
+   "a mongoose or meerkat",
+   "a cat such as a lion"
+  ],
+  "fits": {
+   "The brown bear": "no, because bears are on the dog branch",
+   "The meerkat": "could be: a meerkat is a mongoose, on the cat branch",
+   "The grey wolf": "no, because it is a dog",
+   "The honey badger": "no, because it is of the weasel family"
+  },
+  "left_asking": "none; a meerkat is a mongoose, and the other three are plainly dog, bear or weasel kin",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
+ },
+ "66bd0c724d": {
+  "retell": "The North American porcupine's forebears came from South America 3 million years ago, and quills arose more than once among rodents; which listed rodents are its nearest kin?",
+  "guessed": [
+   "Which rodents come from South America."
+  ],
+  "could_be": [
+   "guinea pigs, chinchillas, capybaras",
+   "not the African porcupines"
+  ],
+  "fits": {
+   "Porcupines of Africa and Asia": "no, because quills arose separately and its line is South American",
+   "Beavers and muskrats": "no, because they are northern rodents",
+   "Guinea pigs and chinchillas": "could be: rodents of South America",
+   "Squirrels and chipmunks": "no, because they are mostly northern rodents"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b02"
  }
 }
