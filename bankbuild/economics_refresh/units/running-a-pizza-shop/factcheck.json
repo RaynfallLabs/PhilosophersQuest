@@ -1,0 +1,356 @@
+{
+ "unit": "running-a-pizza-shop",
+ "questions": {
+  "6b56dde8a9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a rent that goes up is still a fixed cost, since it does not depend on the number sold",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_cost",
+     "note": "Fixed costs 'are not dependent on the level of goods or services produced', and they 'are not permanently fixed; they will change over time'."
+    },
+    {
+     "claim": "The rent is owed though the shop is shut; cheese is a variable cost",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fixed_cost",
+     "note": "Rent 'must be paid even if production halts'. PMQ (a pizza trade magazine) lists rent as fixed and names cheese as variable."
+    },
+    {
+     "claim": "Wrong: a fixed cost stays the same over the years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_cost",
+     "note": "False: it can change when a lease ends or is renewed."
+    },
+    {
+     "claim": "Wrong: because the landlord sets the rent / because cheese can go up in price too",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_cost",
+     "note": "Neither is the test. Who sets a price, and whether a price moves, do not decide whether a cost follows the number made."
+    },
+    {
+     "claim": "Context",
+     "result": "ok",
+     "source": "https://www.pmq.com/fixed-and-variable-costs/",
+     "note": "True as written."
+    }
+   ]
+  },
+  "2a37a53094": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Breaking even: costs covered, neither a profit nor a loss",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Break-even_point",
+     "note": "'The point at which total cost and total revenue are equal.'"
+    },
+    {
+     "claim": "Key: a cheaper box brings the number below 400",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Break-even_point",
+     "note": "The page names a cheaper supplier among the ways. Worked in Python: with $8 left from each $12, 400 falls to 395 when a box is 10 cents cheaper; it falls for any split of the $12."
+    },
+    {
+     "claim": "Wrong: more families",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Break-even_point",
+     "note": "The number is the fixed costs divided by what each sale leaves over; the count of buyers is not in it."
+    },
+    {
+     "claim": "Wrong: half the time for each pizza",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Break-even_point",
+     "note": "She works alone, so no pay is saved, and no cost in the stem falls."
+    },
+    {
+     "claim": "Wrong: the ad; context 'she would need more than 400'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Break-even_point",
+     "note": "Worked in Python: an ad for $80 makes it 410."
+    }
+   ]
+  },
+  "f3f9439bff": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The numbers: 500 sold, $12 and $4, $800 left; 100 more bring $800 more",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Break-even_point",
+     "note": "Worked in Python: the two bills are $3,200; 500 leave $800, 600 leave $1,600. The first 400 only cover the bills, as the context says."
+    },
+    {
+     "claim": "Key: far more, since the bills are already paid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Break-even_point",
+     "note": "'Any sales made past the breakeven point can be considered profit' (less their own $4)."
+    },
+    {
+     "claim": "Wrong: $160 more / less / nothing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Break-even_point",
+     "note": "All false by the same sum: the gain is $800."
+    }
+   ]
+  },
+  "382abef5b2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: closing leaves her worse off, since Monday helps to pay the rent",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shutdown_(economics)",
+     "note": "A firm should go on while its sales cover its variable costs, since the fixed costs are owed anyway. $100 less $60 is $40 left toward the rent."
+    },
+    {
+     "claim": "The same for a restaurant's slow day",
+     "result": "ok",
+     "source": "https://kitchennmbrs.app/en/knowledge-base/labor-cost-pl-break-even/how-do-i-use-my-pl-to-decide-if-i-should-close-an-extra-day",
+     "note": "'Fixed costs don't disappear by closing.' The page warns that many guests move to other days and that a chef on a contract is still paid; the stem rules out both."
+    },
+    {
+     "claim": "Wrong: $60 better off / more than $60 / just as she was",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shutdown_(economics)",
+     "note": "All false on the stem's figures: she loses about $40 a week, and the helper's pay is already on the sheet."
+    },
+    {
+     "claim": "Context: she 'would lose that $40 and save none of the $100'",
+     "result": "ok",
+     "source": "https://kitchennmbrs.app/en/knowledge-base/labor-cost-pl-break-even/how-do-i-use-my-pl-to-decide-if-i-should-close-an-extra-day",
+     "note": "True to within the 'few' who would come on another day; see unit_notes for an optional polish."
+    }
+   ]
+  },
+  "827ed9ebe3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: only the price of cheese can make the last hour not worth opening for",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shutdown_(economics)",
+     "note": "Variable costs decide whether to run; fixed costs must be paid either way and should not drive the choice."
+    },
+    {
+     "claim": "Wrong: the landlord's / both",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shutdown_(economics)",
+     "note": "A higher rent is owed whether she closes at nine or at ten. It would matter to leaving the shop for good, and the stem says that she has decided to stay."
+    },
+    {
+     "claim": "Wrong: neither",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shutdown_(economics)",
+     "note": "False: the hour brings in only a little more than its costs, and cheese is one of them, up by half."
+    },
+    {
+     "claim": "Cheese is a variable cost whose price moves; rent is fixed",
+     "result": "ok",
+     "source": "https://www.pmq.com/fixed-and-variable-costs/",
+     "note": "Cheese and produce are 'market commodities' there."
+    },
+    {
+     "claim": "Context",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shutdown_(economics)",
+     "note": "True as written."
+    }
+   ]
+  },
+  "7e3b856a8c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: each loses money",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Break-even_point",
+     "note": "Worked in Python: half of 600 is 300, under the 400 that each needs, so each loses for any price and cost that make 400 the break-even point."
+    },
+    {
+     "claim": "Wrong: half of what Gina earned / only Rob loses / each breaks even",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Break-even_point",
+     "note": "All false: same costs, same prices and half of the buyers each, so both are 100 pizzas short."
+    },
+    {
+     "claim": "Context: 600 pizzas now pay for two rents and two ovens",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Break-even_point",
+     "note": "True on the stem's figures. No real case is claimed."
+    }
+   ]
+  },
+  "c7c871a627": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "What economies of scale are",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Economies_of_scale",
+     "note": "'The cost reductions that producers experience as output expands.'"
+    },
+    {
+     "claim": "Key: a train twice as long with the same two people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Economies_of_scale",
+     "note": "'Operating crew size for ships, airplanes, trains, etc., does not increase in direct proportion to capacity.'"
+    },
+    {
+     "claim": "Two people run a freight train",
+     "result": "ok",
+     "source": "https://www.aar.org/issue/crew-size",
+     "note": "Crews went 'from five to three to two people'. FreightWaves: a conductor and an engineer."
+    },
+    {
+     "claim": "Wrong: second shop / cheaper milk / dearer shoes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Economies_of_scale",
+     "note": "None is a lower cost that comes from size. Large buyers can win discounts by their size, but this farmer simply asks less, and the context says so."
+    },
+    {
+     "claim": "Context: 'The two people on the train are paid the same for a long train as for a short one'",
+     "result": "error",
+     "source": "https://www.utu953.org/northwest-agreement-index/road-agreements/northwest-road-schedule/rule_1-2/",
+     "note": "Not true as a flat statement. American rail contracts have a 'car scale': conductors and brakemen get a small extra sum by the number of cars. In this one it is $0.35 a day under 81 cars, $1.00 for 81 to 105, $1.40 for 106 to 125, and so on up. A search report on the unions' tentative agreement of September 2025 (static.smart-union.org) says that its rate tables still carry these additives; that file was not opened. The sums are tiny, so the key and 'each carload costs less to move' stand. Fix: 'A long train needs only two people, just as a short one does, so their pay is shared among twice as many cars, and each carload costs less to move.'"
+    }
+   ]
+  },
+  "7da35f02ef": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The A380 is the biggest passenger plane ever built, two decks, about 525 people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Airbus_A380",
+     "note": "'The world's largest passenger airliner'; 'typical seating for 525 passengers'. It may hold up to 853, so 'about 525' is the usual plan, not the limit."
+    },
+    {
+     "claim": "Airbus hoped to sell 700 or more; passengers loved it",
+     "result": "ok",
+     "source": "https://finance.yahoo.com/news/airbus-a380-european-dream-white-elephant-062846234--sector.html",
+     "note": "Reuters, 2019: Airbus 'boasted it would sell 700-750 A380s'; 'Loved by passengers'."
+    },
+    {
+     "claim": "Airlines took only 251",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Airbus_A380",
+     "note": "The 251st and last was delivered on December 16, 2021."
+    },
+    {
+     "claim": "A seat costs a fifth less than on the older plane",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Airbus_A380",
+     "note": "The airline is made up. The figure is fair for an OLDER plane: 20 percent less fuel a seat than the 747-400, and $50 against $90 a seat hour in a 2015 estimate. It would be false of the newer 777-300ER ($44), which the stem does not name."
+    },
+    {
+     "claim": "A plane costs about as much to fly with few people as with many",
+     "result": "ok",
+     "source": "https://www.smithsonianmag.com/airspacemag/farewell-giant-180978705/",
+     "note": "Read in a search report only (the page refused): with 70 percent of its seats filled the A380 'cost almost the same to operate as a full flight did'. Reuters says that each unsold seat may burn a hole in the airline's finances."
+    },
+    {
+     "claim": "Key: the airline would pay for the empty seats too",
+     "result": "ok",
+     "source": "https://finance.yahoo.com/news/airbus-a380-european-dream-white-elephant-062846234--sector.html",
+     "note": "Worked in Python: 525 seats at four fifths of the cost come to 420 of the old plane's seats, against 300, with 225 empty."
+    },
+    {
+     "claim": "Wrong: one seat each / shares its costs / cut its fares by a fifth",
+     "result": "ok",
+     "source": "https://finance.yahoo.com/news/airbus-a380-european-dream-white-elephant-062846234--sector.html",
+     "note": "The first two give a false 'yes'. Nothing makes the airline cut its fares, and the stem says that lower fares bring few."
+    },
+    {
+     "claim": "Context: few airlines could fill an A380 day after day",
+     "result": "ok",
+     "source": "https://www.popsci.com/goodbye-airbus-a380/",
+     "note": "'If an airline can't fill all those seats, then the plane's size becomes a liability.' Reuters gives the fear of unfilled seats as a reason that airlines held back. Emirates, with about half of all A380s, is the great exception, and 'few' allows for it."
+    }
+   ]
+  },
+  "aabc6c1ed1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Monaghan, a small shop near a college in Michigan, early 1960s, behind on his bills",
+     "result": "ok",
+     "source": "https://www.perlego.com/book/1388419/the-dominos-story-how-the-innovative-pizza-giant-used-technology-to-deliver-a-customer-experience-revolution-pdf",
+     "note": "Fall 1962, Ypsilanti, as Eastern Michigan University's term began; the money let him catch up on overdue payments."
+    },
+    {
+     "claim": "Five sizes; most people bought the six-inch; as long to make and to deliver, but it sold for less",
+     "result": "ok",
+     "source": "https://www.fiveforks.com/jeb/2005/06/tom_monaghan_fo/",
+     "note": "A partial copy of his own account (Fortune Small Business, September 2003); CNN's page answered with an error. Perlego's book page also has five sizes and the reason."
+    },
+    {
+     "claim": "Sunday was the busiest night; only half of his help",
+     "result": "ok",
+     "source": "https://www.fiveforks.com/jeb/2005/06/tom_monaghan_fo/",
+     "note": "'only half our help'; 'the dorms didn't serve meals on Sundays'. Mashed says that one worker was missing; his own words are followed."
+    },
+    {
+     "claim": "50 percent more money than on any night before",
+     "result": "ok",
+     "source": "https://www.fiveforks.com/jeb/2005/06/tom_monaghan_fo/",
+     "note": "'we made 50% more money that night than we ever had.' The book says that sales rose 50 percent."
+    },
+    {
+     "claim": "Key: the night after, he dropped the nine-inch, one size bigger",
+     "result": "ok",
+     "source": "https://www.fiveforks.com/jeb/2005/06/tom_monaghan_fo/",
+     "note": "Also in the book, and in Mashed, which calls it his 'second-smallest size'."
+    },
+    {
+     "claim": "Wrong: the largest / the toppings / the cola",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Domino%27s",
+     "note": "All were kept: two sizes (12 and 16 inches), eleven toppings and one cola. Sandwiches, which he cut on another occasion, are rightly not offered as a choice."
+    },
+    {
+     "claim": "Context: the bills caught up; the shop grew into Domino's; two sizes for some thirty years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Domino%27s",
+     "note": "'All the bills caught up' (his account). One crust in two sizes until the early 1990s; The Daily Meal says 'nearly three decades'. With five sizes still sold in 1962, 'nearly thirty years' would be a shade safer."
+    }
+   ]
+  },
+  "3ff0422da1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Luis in the slow year, Ana in the busy one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Operating_leverage",
+     "note": "High fixed and low variable costs give less income at low sales and a faster rise as sales grow. Worked in Python for three sets of figures of the stem's kind: Luis is ahead at 300 tacos a month, Ana at 20,000."
+    },
+    {
+     "claim": "A truck owes less each month than a restaurant",
+     "result": "ok",
+     "source": "https://kitchennmbrs.app/en/knowledge-base/food-truck-mobile-hospitality/whats-the-difference-in-cost-structure-between-a-food-truck-and-a-fixed-restaurant",
+     "note": "An illustration there has EUR 2,250 against EUR 5,500. 'Five times' is the story's own figure."
+    },
+    {
+     "claim": "Food costs less for each taco when bought in bulk",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Economies_of_scale",
+     "note": "Firms 'lower their average costs by buying their inputs ... in bulk'. The truck page says that small purchases push a truck's food cost up."
+    },
+    {
+     "claim": "Wrong: the other way round / Luis in both / Ana in both",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Operating_leverage",
+     "note": "All false when 'very few' and 'a great many' are taken at their word."
+    },
+    {
+     "claim": "Context: low fixed costs are safer, low variable costs earn more when busy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Operating_leverage",
+     "note": "True: the page treats high fixed costs as the riskier shape."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All keys and wrong choices hold; all worked figures were done again in Python. The one error is a sentence of context (the train crew's pay). Two optional polishes, neither an error, both on the slow Monday (382abef5b2): (1) the sheet leaves out the gas for the oven, which closing would save and which the next question does count; at about $8 a day (an estimate: 70,000 BTU an hour for 8 hours at $1.50 a therm) it does not change the answer, but 'the flour, the cheese, the boxes and the gas' would shut that door; (2) since a few customers would come on another day, 'she would lose nearly all of that $40' is a shade truer than 'that $40'. The fact sheet's F14 (Starbucks) is right on the 600 shops and the 70 percent, but the filing does not say that the closed shops were near other Starbucks shops, so a card should not say so from that source."
+}
