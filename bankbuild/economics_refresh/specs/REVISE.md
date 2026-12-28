@@ -73,6 +73,10 @@ check these in turn:
    each? A question moved to another fact may have moved to another side.
 9. Does any question now key the same answer as another in the unit, or a
    fact the lead's notes give to another unit or to another bank?
+10. Has a legend or a doubtful report lost its "by an old story", "it was said" or
+   "one writer tells"? Shortening a stem is where that happens (three of the first
+   four fact errors in the philosophy mending were this). Put it back, in the stem
+   and in the context.
 Fix what fails before you write `final.json`.
 
 ## Rules

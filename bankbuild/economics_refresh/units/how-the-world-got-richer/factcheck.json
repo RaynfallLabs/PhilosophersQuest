@@ -1,0 +1,476 @@
+{
+ "unit": "how-the-world-got-richer",
+ "questions": {
+  "77be550057": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "About three in four people on earth in 1820 were in extreme poverty, by one historian's count (Michail Moatsos)",
+     "result": "ok",
+     "source": "https://ourworldindata.org/extreme-poverty-in-brief",
+     "note": "'three-quarters of the world lived in extreme poverty in 1820'; his OECD chapter gives 76 percent, 757 million people."
+    },
+    {
+     "claim": "What the count measures: they 'could not pay for enough food, a decent room and a fire to heat it'",
+     "result": "error",
+     "source": "https://ourworldindata.org/extreme-poverty-in-brief",
+     "note": "Food and heating are right, the room is not. Moatsos counts those who 'could not afford a tiny space to live, some minimum heating capacity, and food that would not induce malnutrition'; the space is about 3 square meters a person (extract of his papers). A 'decent room' is a higher bar, which more than three in four would have missed. FIX: 'could not pay for enough food, a tiny space to live in and a little heat.'"
+    },
+    {
+     "claim": "KEY: Jacobs, The Economy of Cities (1969), p. 121: 'poverty has no causes. Only prosperity has causes'; heat has causes, cold is 'only the absence of heat'",
+     "result": "ok",
+     "source": "https://barrypopik.com/blog/what_causes_poverty_nothing",
+     "note": ""
+    },
+    {
+     "claim": "What she meant: poverty is where people stand until something makes them prosper",
+     "result": "ok",
+     "source": "https://fee.org/articles/visions-of-progress-henry-george-vs-jane-jacobs/",
+     "note": ""
+    },
+    {
+     "claim": "Jacobs an American who wrote about how cities grow (born Scranton, 1916; Canadian citizen only from 1974)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jane_Jacobs",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: chance; nobody's fault so nothing can be done; felt only beside the rich",
+     "result": "ok",
+     "source": "https://barrypopik.com/blog/what_causes_poverty_nothing",
+     "note": "None is her point: the passage says the active processes that make prosperity can be set going, and the 1820 count is of food, space and heat, not of comparison with others."
+    }
+   ]
+  },
+  "a238757f66": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Madagascar's output, rise in prices taken out: $4.15 billion in 1960, $13.91 billion in 2023, 3.35 times",
+     "result": "ok",
+     "source": "https://api.worldbank.org/v2/country/MDG/indicator/NY.GDP.MKTP.KD?format=json&per_page=100",
+     "note": ""
+    },
+    {
+     "claim": "People: 5,111,029 in 1960 and 31,195,932 in 2023, 6.1 times",
+     "result": "ok",
+     "source": "https://api.worldbank.org/v2/country/MDG/indicator/SP.POP.TOTL?format=json&per_page=100",
+     "note": ""
+    },
+    {
+     "claim": "KEY: output for each person fell, $812 to $446, 'about half as much' (0.55). All three other choices are false",
+     "result": "ok",
+     "source": "https://api.worldbank.org/v2/country/MDG/indicator/NY.GDP.PCAP.KD?format=json&per_page=100",
+     "note": ""
+    },
+    {
+     "claim": "Context: India's output nearly four times Switzerland's in 2023 ($3.512 trillion and $0.928 trillion, 3.8 times)",
+     "result": "ok",
+     "source": "https://api.worldbank.org/v2/country/IND;CHE/indicator/NY.GDP.MKTP.CD?format=json&date=2023",
+     "note": ""
+    },
+    {
+     "claim": "Context: India had more than 160 times as many people (161.8 times)",
+     "result": "ok",
+     "source": "https://api.worldbank.org/v2/country/IND;CHE;WLD/indicator/SP.POP.TOTL?format=json&date=2023",
+     "note": ""
+    }
+   ]
+  },
+  "360db0f467": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Life expectancy about 42 in England (and Wales) in 1841; over a quarter of children dead by five",
+     "result": "ok",
+     "source": "https://www.campop.geog.cam.ac.uk/blog/2024/08/15/three-score-and-ten/",
+     "note": ""
+    },
+    {
+     "claim": "A person of fifty could expect to live to about seventy (71)",
+     "result": "ok",
+     "source": "https://ourworldindata.org/its-not-just-about-child-mortality-life-expectancy-improved-at-all-ages",
+     "note": ""
+    },
+    {
+     "claim": "KEY: 500 babies saved raise life expectancy more than 1,000 people of seventy saved",
+     "result": "uncertain",
+     "source": "https://test.visionofbritain.org.uk/census/table/GB1851AGE_M[1]",
+     "note": "True by the simple sum the stem invites (500 x 42 or more = 21,000 years; 1,000 x about 9 = 9,000). But official life expectancy is built from death RATES at each age, and only about 50,000 people in England and Wales were seventy, against about 512,000 births, so 1,000 saved is a big cut in the rate at seventy. My rough working (1851 census ages scaled back to 1841, about a quarter living to seventy, about 9 years left) gives a gain of about 0.046 year for the babies and 0.036 to 0.052 for the old: nearly a tie. SAFE FIX: make the old people EIGHTY ('a thousand people of eighty'): about 0.026 to 0.035, so the key holds by either method and 'twice as many lives' stays a trap. In the context, change 'an old man may live ten' to 'an old man may live five'."
+    },
+    {
+     "claim": "Wrong choice 'more babies than old people died each year' is no reason: the numbers saved are given",
+     "result": "ok",
+     "source": "https://www.campop.geog.cam.ac.uk/blog/2024/08/15/three-score-and-ten/",
+     "note": "138 in 1,000 died before their first birthday, so the clause is true, but it does not answer the question."
+    },
+    {
+     "claim": "Context: 42 did not mean old at forty; the usual age of grown people's death was about 70",
+     "result": "ok",
+     "source": "https://www.campop.geog.cam.ac.uk/blog/2024/08/15/three-score-and-ten/",
+     "note": ""
+    },
+    {
+     "claim": "Context: life expectancy in England now about 81 (UK 81.2 in 2023; ONS England 2022 to 2024: men 79.4, women 83.3)",
+     "result": "ok",
+     "source": "https://api.worldbank.org/v2/country/GBR/indicator/SP.DYN.LE00.IN?format=json&per_page=10",
+     "note": ""
+    }
+   ]
+  },
+  "7a0b6caec0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About 76 million letters in 1839 and about 169 million in 1840",
+     "result": "ok",
+     "source": "https://ebsco.com/research-starters/history/penny-postage",
+     "note": "Victorian Web gives 76 and 168 million, the London Museum 76 and 169 (extract); an older count of 82.5 million for 1839 exists. 'About' covers it."
+    },
+    {
+     "claim": "The price of a letter cut to a penny in 1840 (January 10)",
+     "result": "ok",
+     "source": "https://victorianweb.org/history/pennypos.html",
+     "note": ""
+    },
+    {
+     "claim": "The Registrar General's office counted brides and grooms who signed with a mark, from 1839",
+     "result": "ok",
+     "source": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=112105&section=5",
+     "note": ""
+    },
+    {
+     "claim": "About a third of the men and half of the women made a mark in both years (33 percent, just under 50 percent; report of 1840: 67 and 51 percent could sign)",
+     "result": "ok",
+     "source": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=112105&section=5",
+     "note": ""
+    },
+    {
+     "claim": "KEY: the marriage books were the better sign; historians use them as the standard measure of who could write",
+     "result": "ok",
+     "source": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=112105&section=5",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: more letters counted; nobody pays for a letter he cannot write; a government office counted them",
+     "result": "ok",
+     "source": "https://victorianweb.org/history/pennypos.html",
+     "note": "All fail: letters doubled in a year with the price, while the share signing did not move; the post was the government's too."
+    },
+    {
+     "claim": "Context: by 1899 fewer than 5 in 100 made a mark (men under 5, women about 3)",
+     "result": "ok",
+     "source": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=112105&section=5",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 12 in 100 grown people could read in 1820, about 87 in 100 now (12.0; 87.7 in 2024)",
+     "result": "ok",
+     "source": "https://ourworldindata.org/grapher/literate-and-illiterate-world-population.csv",
+     "note": ""
+    }
+   ]
+  },
+  "b9c0de26cc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Nordhaus lit a primitive oil lamp in his dining room and measured it with a light meter",
+     "result": "ok",
+     "source": "https://www.nhpr.org/2014-05-02/in-4-000-years-one-thing-hasnt-changed-it-takes-time-to-buy-light",
+     "note": ""
+    },
+    {
+     "claim": "Babylonian pay in silver (about one shekel a month) and the price of lamp oil (sesame) were known to him",
+     "result": "ok",
+     "source": "https://historyphilosophyaction.substack.com/p/the-human-wonder-that-fought-back",
+     "note": ""
+    },
+    {
+     "claim": "About 41 hours of work in Babylon for the light of a 75-watt bulb for an hour; under a second in 1992",
+     "result": "ok",
+     "source": "https://nautil.us/drowning-in-light-234815",
+     "note": "0.00012 hour in his table = 0.43 second. His own paper (NBER c6064) refuses automatic reading."
+    },
+    {
+     "claim": "0.00012 hours of work for 1,000 lumen-hours in 1992",
+     "result": "ok",
+     "source": "https://humanprogress.org/trends/lighting-costs-near-nothing-now/",
+     "note": ""
+    },
+    {
+     "claim": "KEY: an hour is the same length in any age, money is not worth the same",
+     "result": "ok",
+     "source": "https://ideas.repec.org/h/nbr/nberch/6064.html",
+     "note": "His paper's point is that price indexes in money mislead over long spans."
+    },
+    {
+     "claim": "Wrong choices: time to make the lamp; how hard people worked; records gave hours but not pay",
+     "result": "ok",
+     "source": "https://historyphilosophyaction.substack.com/p/the-human-wonder-that-fought-back",
+     "note": "All false: the hours are hours of pay needed to buy the light, and the records gave the pay."
+    },
+    {
+     "claim": "Context: Sears bicycle, 1910, $11.95 at 18 cents an hour = 66 hours; 2022, $98 at $32.54 = 3 hours",
+     "result": "ok",
+     "source": "https://humanprogress.org/it-took-66-hours-of-work-to-buy-a-bicycle-in-1910-today-it-takes-three/",
+     "note": "Sums worked: 66.4 and 3.01. The 2022 bicycle is Walmart's; 'store bicycle' is right."
+    }
+   ]
+  },
+  "1fb23dce3b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'THEN he named someone to whom electric light was no great boon' (after the queen and the factory girls)",
+     "result": "error",
+     "source": "https://cafehayek.com/2007/02/capitalism_and_.html",
+     "note": "The order is backward. In the book the electric light comes FIRST, then cheap cloth, boots and motorcars, then 'Queen Elizabeth owned silk stockings.' FIX: 'Just before that, he had named someone to whom electric light was \"no great boon,\"...' or 'On the same page he named someone...'"
+    },
+    {
+     "claim": "'What the machines did, he wrote, was not to make more of them for queens'",
+     "result": "uncertain",
+     "source": "https://cafehayek.com/2007/02/capitalism_and_.html",
+     "note": "His subject is 'the capitalist achievement', not machines: it 'does not typically consist in providing more silk stockings for queens but in bringing them within the reach of factory girls'. Best to keep his subject: 'wrote in 1942 about what capitalism, with its machines and factories, had done for people ... What it did, he wrote, was not...'"
+    },
+    {
+     "claim": "KEY: 'Electric lighting is no great boon to anyone who has money enough to buy a sufficient number of candles and to pay servants to attend to them'",
+     "result": "ok",
+     "source": "https://cafehayek.com/2007/02/capitalism_and_.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: poor man, farmer, factory girl",
+     "result": "ok",
+     "source": "https://cafehayek.com/2007/02/capitalism_and_.html",
+     "note": "None is named so; the factory girl is the one who gains."
+    },
+    {
+     "claim": "Schumpeter, from Austria, taught at Harvard; Capitalism, Socialism and Democracy, 1942",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Joseph_Schumpeter",
+     "note": ""
+    },
+    {
+     "claim": "The queen's silk stockings 'nearly four hundred years before' (first pair 1560 or 1561; 381 years)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Silkwoman",
+     "note": ""
+    },
+    {
+     "claim": "Context: Nathan Rothschild died in 1836 of an infection (an abscess), in Frankfurt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nathan_Mayer_Rothschild",
+     "note": ""
+    },
+    {
+     "claim": "Context: perhaps the richest man on earth (Landes: 'probably'); easily cured today by a doctor, hospital or pharmacy",
+     "result": "ok",
+     "source": "https://reason.org/commentary/nothing-to-sneeze-at/",
+     "note": ""
+    }
+   ]
+  },
+  "58f8000ade": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The taille: sums set from above for each parish, shared out by men of the parish; a tax on commoners, mostly peasants, until 1789",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taille",
+     "note": ""
+    },
+    {
+     "claim": "They guessed at his profit and went by the stock he 'appears to employ in cultivation'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=36",
+     "note": ""
+    },
+    {
+     "claim": "KEY: he is 'afraid to have a good team of horses or oxen', works with 'the meanest and most wretched instruments', and 'counterfeits poverty'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=36",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: bought the plow and worked harder; bought it and asked more; a finer house",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=36",
+     "note": "Smith says the reverse of the first two, and a man who 'wishes to appear scarce able to pay any thing' does not build a finer house."
+    },
+    {
+     "claim": "Smith had lived in France (Toulouse and Paris, 1764 to 1766)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Adam_Smith",
+     "note": ""
+    },
+    {
+     "claim": "Context: the land gave less than it could; public, farmer and landlord all lost",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=36",
+     "note": ""
+    }
+   ]
+  },
+  "d489e06db0": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "In 1993 about 26 percent of children aged 6 to 15 worked in farming; about 4 percent worked for wages",
+     "result": "ok",
+     "source": "https://www.nber.org/papers/w8760.pdf",
+     "note": "Read as a search extract only; the page refuses automatic reading."
+    },
+    {
+     "claim": "'The government had LONG limited how much rice could be sold to other countries'",
+     "result": "uncertain",
+     "source": "https://ideas.repec.org/a/spr/ssefpa/v12y2020i3d10.1007_s12571-019-01005-x.html",
+     "note": "The limit is real, 'long' is not supported: Vietnam bought rice from abroad for decades and began to sell it again only in 1989, so by 1993 the export quota was about four years old (extracts). FIX: 'The government limited how much rice could be sold to other countries.'"
+    },
+    {
+     "claim": "The limits eased between 1993 and 1997; rice sold abroad about doubled; the price rose about 30 percent",
+     "result": "ok",
+     "source": "https://www.nber.org/digest/jul02/globalization-reduces-child-labor-vietnam",
+     "note": "Extract. The 30 percent also in https://blogs.worldbank.org/en/psd/rising-food-prices-and-child-labor. 'Eased' is right: the quota was formally ended in 2001."
+    },
+    {
+     "claim": "Land shared out fairly evenly, so most farm families gained",
+     "result": "ok",
+     "source": "https://blogs.worldbank.org/en/psd/rising-food-prices-and-child-labor",
+     "note": ""
+    },
+    {
+     "claim": "KEY: fewer children worked, because the family's income rose",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:nbr:nberwo:8760",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: more worked; as many worked; parents sold the land to big farms",
+     "result": "ok",
+     "source": "https://blogs.worldbank.org/en/psd/rising-food-prices-and-child-labor",
+     "note": "Child work fell, and fell most in families that grew much rice on their own land. It rose in towns, which the question does not ask about."
+    },
+    {
+     "claim": "Context: about 2.2 million fewer at work, nearly half (about 1 million) because of the rice price; more older girls in school",
+     "result": "ok",
+     "source": "https://www.nber.org/digest/jul02/globalization-reduces-child-labor-vietnam",
+     "note": "Extract."
+    },
+    {
+     "claim": "Context: American children left work for school chiefly as incomes rose",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/child-labor-in-the-united-states/",
+     "note": ""
+    }
+   ]
+  },
+  "98101742c1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About one billion people in 1820 and about eight billion in 2023 (8.06)",
+     "result": "ok",
+     "source": "https://api.worldbank.org/v2/country/IND;CHE;WLD/indicator/SP.POP.TOTL?format=json&date=2023",
+     "note": "1820: 757 million was 73 to 76 percent of all, about 1.04 billion."
+    },
+    {
+     "claim": "World output for each person more than ten times that of 1820 ($1,500 to $20,895, 13.9 times)",
+     "result": "ok",
+     "source": "https://ourworldindata.org/grapher/global-average-gdp-per-capita-over-the-long-run.csv",
+     "note": ""
+    },
+    {
+     "claim": "KEY: more made in each hour of work",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/EconomicGrowth.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: people worked far more hours in a year",
+     "result": "ok",
+     "source": "https://ourworldindata.org/working-hours",
+     "note": "False: hours have fallen 'dramatically over the last 150 years'; more than 3,000 a year was usual in 1870."
+    },
+    {
+     "claim": "Wrong choice: people share far more evenly than before",
+     "result": "ok",
+     "source": "https://stonecenter.gc.cuny.edu/research/the-three-eras-of-global-inequality-1820-2020-with-the-focus-on-the-past-thirty-years",
+     "note": "False: world inequality is above its level of 1820 (about 50 Gini points then, about 60 in 2018) (extract); and sharing cannot raise an average."
+    },
+    {
+     "claim": "Wrong choice: eight times as many at work",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/EconomicGrowth.html",
+     "note": "True of the whole, but it cannot explain more for EACH."
+    },
+    {
+     "claim": "Context, Romer's words: growth 'springs from better recipes, not just from more cooking'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/EconomicGrowth.html",
+     "note": "Exact. The tractor and the chip are the writer's examples, not his; the sentence can stand."
+    }
+   ]
+  },
+  "030169f078": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Share below $3.00 a day: 43.4 percent in 1990, 10.5 in 2023",
+     "result": "ok",
+     "source": "https://api.worldbank.org/v2/country/WLD/indicator/SI.POV.DDAY?format=json&per_page=100",
+     "note": ""
+    },
+    {
+     "claim": "Line of $3.00 a day set by the World Bank",
+     "result": "ok",
+     "source": "https://blogs.worldbank.org/en/opendata/june-2025-global-poverty-update-from-the-world-bank--2021-ppps-a",
+     "note": ""
+    },
+    {
+     "claim": "Food a family grows for itself is counted",
+     "result": "ok",
+     "source": "https://ourworldindata.org/grapher/total-population-in-extreme-poverty",
+     "note": ""
+    },
+    {
+     "claim": "Most got out because their own work came to bring in more",
+     "result": "ok",
+     "source": "https://marginalrevolution.com/marginalrevolution/2025/02/how-poverty-fell.html",
+     "note": "Five countries with most of the fall: families got out 'largely on their own', no case where gifts or government payments played the main part. The World Bank's paper on 16 countries (WPS 6414, extract) also finds pay from work the largest cause in most."
+    },
+    {
+     "claim": "Max Roser, October 16, 2017: 'Newspapers could have had the headline \"Number of people in extreme poverty fell by 137,000 since yesterday\" every day in the last 25 years'",
+     "result": "ok",
+     "source": "https://www.businessinsider.in/a-top-economist-just-put-the-fight-against-poverty-in-stunning-perspective/articleshow/61109587.cms",
+     "note": "Read as an extract; words match the stem."
+    },
+    {
+     "claim": "KEY: the news misses a great change that comes little by little",
+     "result": "ok",
+     "source": "https://ourworldindata.org/a-history-of-global-living-conditions-in-5-charts/",
+     "note": "Roser there: the media report single events, while good changes 'often happen very slowly and never make the headlines'; he gives the same headline with 130,000. None of the other three choices is his point."
+    },
+    {
+     "claim": "Context: more than a billion over 25 years (137,000 x 365 x 25 = 1.25 billion)",
+     "result": "ok",
+     "source": "https://www.businessinsider.in/a-top-economist-just-put-the-fight-against-poverty-in-stunning-perspective/articleshow/61109587.cms",
+     "note": ""
+    },
+    {
+     "claim": "Context: about one in twenty Americans asked in 2017 knew how far the share had fallen",
+     "result": "ok",
+     "source": "https://humanprogress.org/what-19-in-20-americans-dont-know-about-world-poverty/",
+     "note": "'19 in 20 Americans got the answer wrong'; the survey is Gapminder's of 2017."
+    },
+    {
+     "claim": "Context: more than 800 million still in the deepest poverty in 2023 (10.5 percent of 8.06 billion = 847 million)",
+     "result": "ok",
+     "source": "https://api.worldbank.org/v2/country/WLD/indicator/SI.POV.DDAY?format=json&per_page=100",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is false. Two small errors in stems (Q1 'a decent room', Q6 the order of Schumpeter's page) and two doubts (Q3 the numbers of the two cures, Q8 the word 'long'), each with a one-line fix. Pages that refused automatic reading: NBER, OECD, World Economic Forum, London Museum; those facts were checked by search extracts and, where possible, a second page."
+}

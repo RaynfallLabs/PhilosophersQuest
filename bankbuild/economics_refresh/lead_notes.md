@@ -18,7 +18,8 @@ reader's are built into the specs: the whole scene comes first.
   the string, the porter, T3 `adam-smiths-big-book`.
 - Smith's Scottish wine: T2 `why-nations-trade`. The butcher and the invisible hand: T2 `meet-adam-smith`.
 - Smith's lecture on dealers who keep their word (the trader with twenty bargains a day): T2 `honest-dealing` keys it, so `meet-adam-smith` must not. The baker's dozen, the hallmark date letter, Holiday Inn's inspectors, Wanamaker's promise and the diamond dealers' handshake belong to `honest-dealing` too.
-- Yap, cowries, cigarettes in the camp: T2 `strange-moneys`. The camp's trading priest: T3 `the-middleman`.
+- The taille (a French farmer taxed by the look of his farm keeps the old plow and looks poor; Smith, 1776): T2 `how-the-world-got-richer` keys it, to show why farms stayed poor. `strange-taxes` keeps the salt tax and must not use the taille. Nordhaus on the cost of light and Schumpeter on silk stockings belong to `how-the-world-got-richer` too.
+- Yap, cowries, cigarettes in the camp, prison mackerel, Parmesan at the bank, Cameroon's bottle caps, Menelik's coin beside Maria Theresa's, and Iraq's old dinar that nobody could print: T2 `strange-moneys` (later units on sound money may name the dinar, not key it). The camp's trading priest: T3 `the-middleman`.
 - Isaac Newton at the Mint: T2 `the-first-coins`; Newton and the South Sea: T4 `bubbles`.
 - J. C. Penney: T3 `sales-coupons-and-tricks`. New Coke: T2 `free-enterprise`. Kodak: T3 `new-things-push-out-old`.
 - The Trabant: T5 `why-planned-economies-failed`, never T2 `two-koreas-two-germanys`. "Rewarded for the number

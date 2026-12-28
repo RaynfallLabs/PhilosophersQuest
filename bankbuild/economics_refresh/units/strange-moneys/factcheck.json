@@ -1,0 +1,452 @@
+{
+ "unit": "strange-moneys",
+ "questions": {
+  "839a5fdc9f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a big wheel is paid over by everyone's acknowledging the new owner; it does not move",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/72830/pg72830.txt",
+     "note": "Furness: 'the coin remains undisturbed on the former owner's premises'."
+    },
+    {
+     "claim": "The stone came from Palau, about 250 miles off, by sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rai_stones",
+     "note": ""
+    },
+    {
+     "claim": "Storm, raft cut adrift to save the crew's lives, stone lost for good; its worth and the family's wealth still accepted",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/72830/pg72830.txt",
+     "note": ""
+    },
+    {
+     "claim": "Told by Fatumak to an American visitor (W. H. Furness) in 1903",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/72830/pg72830.txt",
+     "note": "He landed in February 1903 and stayed nearly two months."
+    },
+    {
+     "claim": "Wrong choices (showing the place, a smaller wheel held for it, divers): none is described as the way such a stone was paid over",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/72830/pg72830.txt",
+     "note": ""
+    }
+   ]
+  },
+  "274dc647c6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: O'Keefe's stones were worth less than older ones because they were easier to get",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yap",
+     "note": "Same in Wikipedia's Rai stones article and in Bryan, Cleveland Fed 2004 (search extract)."
+    },
+    {
+     "claim": "Shell tools before; about 250 miles; deaths on the voyages",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rai_stones",
+     "note": ""
+    },
+    {
+     "claim": "O'Keefe came about 1871-72, gave iron tools and passage in his ship; Yap men did the cutting",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rai_stones",
+     "note": ""
+    },
+    {
+     "claim": "He took copra (dried coconut) for it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rai_stones",
+     "note": "Also sea cucumbers; Citeco adds the use of Yap workers on his copra plantations. True at this level."
+    },
+    {
+     "claim": "Bigger as a rule worth more, though not size alone",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/72830/pg72830.txt",
+     "note": "This also makes 'Level with it' false."
+    },
+    {
+     "claim": "Newer stones are smoother",
+     "result": "ok",
+     "source": "https://en.numista.com/283416",
+     "note": "Read in a search extract only (the page refuses to open): 'smoother carving' from better tools."
+    },
+    {
+     "claim": "Context: rare before (as late as 1840); more than 13,000 by 1929",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rai_stones",
+     "note": "Grokipedia: 13,281 in a Japanese survey of 1929. Rare in 1840: Mike Dash."
+    },
+    {
+     "claim": "Wrong choices: above, level, doubt about how long it would last",
+     "result": "ok",
+     "source": "https://www.clevelandfed.org/publications/economic-commentary/2004/ec-20040201-island-money",
+     "note": "None is given by any source; the discount is put down to easier getting."
+    }
+   ]
+  },
+  "c6e1f75bcb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Tea bricks were money in Mongolia, well into the 20th century",
+     "result": "ok",
+     "source": "https://www.bankofcanadamuseum.ca/2018/12/tea-brick-currency/",
+     "note": ""
+    },
+    {
+     "claim": "Bricks scored so that pieces could be broken off for change, small buys or a pot of tea",
+     "result": "ok",
+     "source": "https://www.bankofcanadamuseum.ca/2018/12/tea-brick-currency/",
+     "note": ""
+    },
+    {
+     "claim": "Everyday drink of the Mongols",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Suutei_tsai",
+     "note": "Huc (Gutenberg 32747) also describes it."
+    },
+    {
+     "claim": "Key and wrong choices: a useful good that stops being money keeps only its worth in use",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tea_brick",
+     "note": "The valley is a supposed case and is worded as one; the reasoning is sound. 'Nothing', 'as much' and 'more' are all false there."
+    }
+   ]
+  },
+  "5cf4cc20e3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Radford, British soldier, captured in Libya 1942; camps in Italy, then Germany",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/R._A._Radford",
+     "note": "Italy is in his own paper."
+    },
+    {
+     "claim": "Red Cross food and cigarettes; the cigarette became the standard of value; a shirt averaged about 80",
+     "result": "ok",
+     "source": "https://gist.github.com/vwkd/feab35e71288746faad401eb13911c8b",
+     "note": ""
+    },
+    {
+     "claim": "Key: when cigarettes stopped coming, stocks ran out and prices fell",
+     "result": "ok",
+     "source": "https://gist.github.com/vwkd/feab35e71288746faad401eb13911c8b",
+     "note": "'when the issue was interrupted, stocks soon ran out, prices fell'."
+    },
+    {
+     "claim": "At times none came for weeks",
+     "result": "ok",
+     "source": "https://gist.github.com/vwkd/feab35e71288746faad401eb13911c8b",
+     "note": "He gives no length for a gap, but says the issue was interrupted and that big loads came quarterly."
+    },
+    {
+     "claim": "Context: several hundred thousand might come in a fortnight; 'Prices soared'",
+     "result": "ok",
+     "source": "https://gist.github.com/vwkd/feab35e71288746faad401eb13911c8b",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: risen, the same, stale cigarettes",
+     "result": "ok",
+     "source": "https://gist.github.com/vwkd/feab35e71288746faad401eb13911c8b",
+     "note": "He reports the reverse of the first two and says nothing of staleness."
+    }
+   ]
+  },
+  "c7d3e2e7ee": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cowries from the Indian Ocean were money in West Africa for centuries",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cowrie",
+     "note": ""
+    },
+    {
+     "claim": "1845: Hertz of Hamburg bought a like shell at Zanzibar and sold it at Whydah; about 16 billion came in a few decades",
+     "result": "ok",
+     "source": "https://talks.cam.ac.uk/talk/index/193801/",
+     "note": ""
+    },
+    {
+     "claim": "The Zanzibar shells were cheaper; other firms joined in",
+     "result": "ok",
+     "source": "https://silo.tips/download/chapter-2-small-change-cowries-coins-and-the-currency-transition-in-the-northern",
+     "note": "'the new, cheaper, Zanzibari' shell. O'Swald of Hamburg also traded in cowries: https://en.wikipedia.org/wiki/William_Henry_O%27Swald"
+    },
+    {
+     "claim": "Key: moving shells far inland no longer paid",
+     "result": "ok",
+     "source": "https://aeh.uwpress.org/content/53/1/1",
+     "note": "'no longer worth the cost of moving cowries far inland'; the Ghana chapter: 'it cost more to transport the shells than they were worth'."
+    },
+    {
+     "claim": "Private traders paid carriers; loads went on the head",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/identifier/CBO9780511563041A018/type/BOOK_PART",
+     "note": "Head loads: the Ghana chapter, citing Lugard."
+    },
+    {
+     "claim": "Inland people still took shells",
+     "result": "ok",
+     "source": "https://silo.tips/download/chapter-2-small-change-cowries-coins-and-the-currency-transition-in-the-northern",
+     "note": ""
+    },
+    {
+     "claim": "Context: Lagos, 1895 at 13 where 1850 is 100",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cowrie",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 32,000 small shells a load against 15,000 large",
+     "result": "ok",
+     "source": "https://silo.tips/download/chapter-2-small-change-cowries-coins-and-the-currency-transition-in-the-northern",
+     "note": "Zanzibar's were the larger: 20,000-24,000 to the hundredweight against nearly 45,000 (Johnson, https://www.cambridge.org/core/journals/journal-of-african-history/article/cowrie-currencies-of-west-africa-part-i/78A8DBDC82DEA8A43087CA3F00B0BE96)."
+    },
+    {
+     "claim": "Wrong choices: bought more, too many to move, saved until they rose",
+     "result": "ok",
+     "source": "https://aeh.uwpress.org/content/53/1/1",
+     "note": "The sources give only the fall in worth against weight."
+    }
+   ]
+  },
+  "c1abc1e588": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "What prisoners earn or are sent 'can be spent only at the prison store'",
+     "result": "error",
+     "source": "https://www.bop.gov/news/20170322_trugram.jsp",
+     "note": "Not so. Federal prisoners also pay for telephone calls and e-mail, and could send money out to a person outside (the Bureau's own notice: 'allows inmates to disburse funds, for a fee, to an individual outside of the institution'). The Journal says only that the money goes into commissary accounts. Fix: 'What they earn, or their families send, goes into an account that they can use at the prison store, but not to pay each other.' See also https://www.bop.gov/inmates/trulincs.jsp"
+    },
+    {
+     "claim": "No cash; cigarette packs were the money until the ban of about 2004",
+     "result": "ok",
+     "source": "https://thenewinquiry.com/?p=38173",
+     "note": ""
+    },
+    {
+     "claim": "Mackerel about $1; a haircut two macks",
+     "result": "ok",
+     "source": "https://noreasonwhy79.blogspot.com/2010/09/october-3-2008-friday-i-thought-fish.html",
+     "note": ""
+    },
+    {
+     "claim": "Trading is against the rules and punished",
+     "result": "ok",
+     "source": "https://reason.com/?p=129259",
+     "note": ""
+    },
+    {
+     "claim": "Costlier food was sold too (tuna, crab, chicken, oysters)",
+     "result": "ok",
+     "source": "https://marginalrevolution.com/marginalrevolution/2008/10/the-economic-or.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: few want to eat it, so it is passed on",
+     "result": "ok",
+     "source": "https://marginalrevolution.com/marginalrevolution/2008/10/the-economic-or.html",
+     "note": "The Journal's reasons are the steady dollar price and that few but weight lifters want to eat it."
+    },
+    {
+     "claim": "Wrong choice: never short, since few bought it",
+     "result": "ok",
+     "source": "https://noreasonwhy79.blogspot.com/2010/09/october-3-2008-friday-i-thought-fish.html",
+     "note": "False: it outsold the tuna, crab and chicken, and the supplier speaks of shortages."
+    },
+    {
+     "claim": "Wrong choices: not worth stealing; worth more than the liked food",
+     "result": "ok",
+     "source": "https://fee.org/articles/how-a-fish-became-prison-currency/",
+     "note": "No source gives the first; the second is false."
+    }
+   ]
+  },
+  "3af80e2765": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the public stayed attached to the Maria Theresa coin",
+     "result": "ok",
+     "source": "https://twlethiopia.org/article/monetary-banking-and-educational-developments-of-menileks-day/",
+     "note": "'obstinately wedded'; in 1905 only 5 percent of the treasury's coins were Menelik's."
+    },
+    {
+     "claim": "Order of 1895: whoever refuses to be 'taken by force and brought before us'",
+     "result": "ok",
+     "source": "https://twlethiopia.org/article/monetary-banking-and-educational-developments-of-menileks-day/",
+     "note": ""
+    },
+    {
+     "claim": "Austrian coin, chief coin in Ethiopia; she died in 1780; every one since is dated 1780 and Austria's mint still strikes it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maria_Theresa_thaler",
+     "note": ""
+    },
+    {
+     "claim": "Hundreds of thousands made in the 1890s",
+     "result": "ok",
+     "source": "https://stashofcoins.com/coin/31637-ethiopian-empire-1-birr-thaler-1895",
+     "note": "20,000 at first, 418,000 in 1897."
+    },
+    {
+     "claim": "As big and with as much silver: 28.08 g with 23.45 g silver against 28.07 g with 23.39 g",
+     "result": "ok",
+     "source": "https://stashofcoins.com/coin/31637-ethiopian-empire-1-birr-thaler-1895",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: used his and gave up the old; took either; spent his and hid the old",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ethiopian_birr",
+     "note": "About 1900 his coin passed only in the capital, so all three are false."
+    },
+    {
+     "claim": "Context: people by the Red Sea counted the pearls on the brooch",
+     "result": "ok",
+     "source": "https://archive.aramcoworld.com/issue/200301/tales.of.a.thaler.htm",
+     "note": ""
+    }
+   ]
+  },
+  "b9fc0a2cb4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: if the price falls the bank claims the difference, payable in money or in more Parmesan",
+     "result": "ok",
+     "source": "https://www.berliner-zeitung.de/article/angebot-in-norditalien-banken-akzeptieren-kaese-als-sicherheit-829685",
+     "note": "'Diese kann mit Geld beglichen werden oder mit mehr Parmesan.'"
+    },
+    {
+     "claim": "Lends 70 to 80 percent; sells the cheese on default",
+     "result": "ok",
+     "source": "https://www.library.hbs.edu/working-knowledge/a-bank-that-takes-parmesan-as-collateral-the-cheese-stands-a-loan",
+     "note": ""
+    },
+    {
+     "claim": "Parmesan ages at least 12 months",
+     "result": "ok",
+     "source": "https://www.dairyreporter.com/Article/2015/07/14/Cash-for-Cheese-The-bank-that-accepts-Parmigiano-Reggiano-as-loan-collateral/",
+     "note": ""
+    },
+    {
+     "claim": "Lent on cheese since 1953",
+     "result": "ok",
+     "source": "https://www.library.hbs.edu/working-knowledge/a-bank-that-takes-parmesan-as-collateral-the-cheese-stands-a-loan",
+     "note": ""
+    },
+    {
+     "claim": "Sum: 75 lent on 100; at half price the pledge is 50",
+     "result": "ok",
+     "source": "https://www.library.hbs.edu/working-knowledge/a-bank-that-takes-parmesan-as-collateral-the-cheese-stands-a-loan",
+     "note": "Worked out: 25 short."
+    },
+    {
+     "claim": "Wrong choices: lowers the debt, takes the loss, does nothing",
+     "result": "ok",
+     "source": "https://www.berliner-zeitung.de/article/angebot-in-norditalien-banken-akzeptieren-kaese-als-sicherheit-829685",
+     "note": "All contradicted by the bank's practice. It may also sell the cheese (DairyReporter), but no choice says so."
+    },
+    {
+     "claim": "Context: the cheese is still his",
+     "result": "ok",
+     "source": "https://www.berliner-zeitung.de/article/angebot-in-norditalien-banken-akzeptieren-kaese-als-sicherheit-829685",
+     "note": "The paper speaks of the wheels 'of its customers'; that is what a pledge is."
+    },
+    {
+     "claim": "Context: 'it has room for 440,000 wheels'",
+     "result": "error",
+     "source": "https://www.thenewworld.co.uk/credem-banca-bank-italy-cheese",
+     "note": "Out of date. 440,000 is the figure of 2015 (Harvard, Wikipedia: 'As of 2015'). The bank has since said that it has 500,000 wheels stored. Fix: 'and by 2015 it had room for 440,000 wheels', or 'and it keeps hundreds of thousands of wheels'."
+    }
+   ]
+  },
+  "c7e8b3835a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "2005: rival breweries, prizes in the caps, almost every bottle a winner, least prize another bottle, a bottle about $1",
+     "result": "ok",
+     "source": "https://www.upi.com/Odd_News/2005/08/17/Beer-caps-replacing-cash-in-Cameroon/48211124301944/",
+     "note": ""
+    },
+    {
+     "claim": "Taxi fares paid with winning caps",
+     "result": "ok",
+     "source": "https://www.upi.com/Odd_News/2005/08/17/Beer-caps-replacing-cash-in-Cameroon/48211124301944/",
+     "note": "Also the BBC, read on a mirror: https://bbcbreakingnews.pages.dev/2/hi/africa/4156200.stm"
+    },
+    {
+     "claim": "Key: a cap is a claim to one bottle, so at twice the price it buys twice as much",
+     "result": "ok",
+     "source": "https://blogs.worldbank.org/psd/cameroons-beer-bottle-currency",
+     "note": "Harford: the prize is what gives the cap its worth. Advice only: the BBC speaks of a 'taxi drop' (a fare by the trip), so 'how many rides' would fit Cameroon better than 'how long a ride'."
+    },
+    {
+     "claim": "Wrong choices: none, half, as before",
+     "result": "ok",
+     "source": "https://blogs.worldbank.org/psd/cameroons-beer-bottle-currency",
+     "note": "All false with fares unchanged and prizes still given."
+    }
+   ]
+  },
+  "3a1085fa2b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Kurdish north apart after the war of 1991; old notes cancelled May 5-10, 1993; they went on passing there",
+     "result": "ok",
+     "source": "https://moneyness.ca/2013/05/disowned-currency-odd-case-of-iraqi.html",
+     "note": ""
+    },
+    {
+     "claim": "No plates in the north, so no new old notes; Saddam printed heavily (prices up 500 percent a year by 1994)",
+     "result": "ok",
+     "source": "https://moneyness.ca/2013/05/disowned-currency-odd-case-of-iraqi.html",
+     "note": "Plates: https://en.wikipedia.org/wiki/Iraqi_Swiss_dinar"
+    },
+    {
+     "claim": "Key: an old dinar came to buy far more than a new one",
+     "result": "ok",
+     "source": "https://moneyness.ca/2013/05/disowned-currency-odd-case-of-iraqi.html",
+     "note": "2 to 3 new ones in 1993, about 100 from 1998 to January 2002, about 300 in 2003. The last leap owed something to hopes about the war, but the rise to 100 came before it."
+    },
+    {
+     "claim": "Context: 'one old note was worth about 300 of Saddam's'",
+     "result": "error",
+     "source": "https://moneyness.ca/2013/05/disowned-currency-odd-case-of-iraqi.html",
+     "note": "The rate was for one DINAR, not one note. The old notes in the north were 25-dinar notes, so one was worth about 7,500 of Saddam's dinars; and his notes ran up to 10,000 dinars from 2002 (https://en.wikipedia.org/wiki/Iraqi_dinar), so note against note does not hold either. Fix the context: 'Early in 2003 one old dinar was worth about 300 of Saddam's.' Make the stem's last line 'What had become of an old dinar ten years later?'"
+    },
+    {
+     "claim": "Wrong choice's reason: 'as each was for one dinar'",
+     "result": "error",
+     "source": "https://moneyness.ca/2013/05/disowned-currency-odd-case-of-iraqi.html",
+     "note": "The notes were for 25 dinars, not one. Fix, with the stem on dinars: 'It bought as much as a new one, as a dinar is a dinar.'"
+    },
+    {
+     "claim": "Context: exchanged that fall at 150 to one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Iraqi_dinar",
+     "note": ""
+    },
+    {
+     "claim": "Other wrong choices: less and less, for want of a government or from wear",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Iraqi_Swiss_dinar",
+     "note": "False: it rose."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Three errors, none in a key: Q6 (stem), Q8 (context), Q10 (context and one wrong choice). Not opened, read only in search extracts: Bryan's Cleveland Fed essay and Numista (Yap), King's lecture of 2004 (Iraq; its figures are taken from Moneyness, which cites it). The Wall Street Journal piece of 2008 was read in long excerpts on other sites."
+}
