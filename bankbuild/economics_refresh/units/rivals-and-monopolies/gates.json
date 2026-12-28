@@ -1,0 +1,92 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "f181304a34": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(127>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): compan, trash",
+    "tell:key_noun_leak: answer word 'company' is in the stem and no distractor"
+   ]
+  },
+  "7774edb503": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(110>85)"
+   ],
+   "flag": []
+  },
+  "290ebd7010": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(126>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): start"
+   ]
+  },
+  "b7c53fe65f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(120>85)"
+   ],
+   "flag": []
+  },
+  "816d4f1d96": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(120>85)"
+   ],
+   "flag": []
+  },
+  "64b6c101ce": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(112>85)"
+   ],
+   "flag": []
+  },
+  "c0beaab85f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(123>85)"
+   ],
+   "flag": []
+  },
+  "30a68acc92": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(125>85)"
+   ],
+   "flag": []
+  },
+  "720652f047": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(115>85)"
+   ],
+   "flag": []
+  },
+  "19b75e17de": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(97>85)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
