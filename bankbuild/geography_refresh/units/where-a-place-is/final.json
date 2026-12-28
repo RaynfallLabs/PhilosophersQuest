@@ -48,19 +48,20 @@
    "tier": 2,
    "topic": "where-a-place-is",
    "strand": "maps",
-   "question": "Ships crossing Panama by its canal, about 80 km long, are spared the long voyage around South America. A ship from the Atlantic side enters the canal at Colón, on the Caribbean coast, and leaves it at Balboa, part of Panama City, on the Pacific. In which direction does Balboa lie from Colón?",
-   "answer": "Southeast",
+   "question": "Ships cross from the Atlantic to the Pacific by the Panama Canal, which cuts about 80 km across a narrow part of Panama, in Central America. The Pacific lies mostly to the west of the Americas. Yet a ship that enters at Colón, on the Atlantic side, comes out at Balboa, on the Pacific, a little farther east than where it went in. How can the Pacific end of the canal lie to the east?",
+   "answer": "Panama bends there, and the canal slants southeast",
    "choices": [
-    "Southeast",
-    "Southwest",
-    "West",
-    "Northwest"
+    "Panama bends there, and the canal slants southeast",
+    "The canal runs the whole length of Panama, west to east",
+    "Ocean currents push the ships off toward the east",
+    "Compasses point the wrong way so near the equator"
    ],
-   "context": "The Isthmus of Panama bends like a sideways S, so the canal runs from north-west to south-east, and a ship crossing from the Atlantic to the Pacific comes out farther east than where it went in. Most of the Pacific lies west of the Americas, which is why so many people expect the Pacific end to lie west of Colón.",
+   "context": "Panama is shaped like an S lying on its side. The Caribbean Sea, a part of the Atlantic, lies along its north side and the Pacific along its south side. Where the canal crosses, the bend of the land turns it from the northwest to the southeast, so Balboa lies southeast of Colón. It crosses Panama's narrow width, not its length, and it spares ships the long voyage around South America.",
    "facts": [
     "F7",
     "F8",
-    "F9"
+    "F9",
+    "F37"
    ],
    "hook": "the Panama Canal, the short cut between two oceans",
    "grade_note": "Panama between two oceans is a named example on the G6.M3 line; reading one place's position from another is the 6th-grade skill of relative location."
@@ -137,20 +138,21 @@
    "tier": 2,
    "topic": "where-a-place-is",
    "strand": "maps",
-   "question": "The Brenner Pass, about 1,370 m up, is one of the lowest of the great passes over the main chain of the Alps. A Roman road once ran over it, and today a motorway and a railway carry trucks and trains across it, on one of the main routes between northern and southern Europe. Which two countries meet at the pass?",
+   "question": "The Alps stand like a wall between northern and southern Europe. The Brenner Pass, about 1,370 m up, is one of the lowest of the great passes over their main chain, and it lies to the east of Switzerland. A Roman road once ran over it. Today trucks and trains climb to it from Innsbruck, on its north side, and run down toward Verona, on its south. Which two countries meet at the pass?",
    "answer": "Austria and Italy",
    "choices": [
     "Austria and Italy",
     "Switzerland and Italy",
     "Germany and Austria",
-    "Switzerland and Germany"
+    "Germany and Italy"
    ],
-   "context": "The border of Austria and Italy runs across the Brenner, with Innsbruck to the north and Bolzano to the south. The pass has been a road through the wall of the Alps since Roman times, and Austria, like Switzerland, has no coast of its own.",
+   "context": "Innsbruck is in Austria and Verona is in Italy, and the border runs across the top of the pass between them. A highway and a railway follow the old Roman way, on one of the main routes between northern and southern Europe. Germany lies farther north and does not touch Italy anywhere, for Austria and Switzerland stand between them.",
    "facts": [
     "F20",
     "F32",
     "F14",
-    "F27"
+    "F27",
+    "F38"
    ],
    "hook": "one of the lowest great passes over the Alps, a road since Roman times",
    "grade_note": "6th grade names mountain passes as corridors through barriers (TEKS 6.4B: 'transportation corridors and barriers'); the Alpine passes are named on the G6.M3 line."

@@ -1,0 +1,74 @@
+{
+ "60c20500d6": {
+  "first": {
+   "question": "Millions of visitors a year come to see the white marble bell tower of Pisa's cathedral, which tilts about 4 degrees off upright. It began to tilt in 1178, when its builders had raised only its first few floors. What made it lean?",
+   "answer": "soft ground gave way under one side",
+   "choices": [
+    "soft ground gave way under one side",
+    "an earthquake knocked it off level",
+    "its builders tilted it on purpose",
+    "strong winds off the sea pushed it"
+   ],
+   "context": "The tower stands on a foundation only about 3 m deep, set in soft ground of sand, clay and shells, so one side sank as the stone rose above it. Engineers eased it back from 5.5 to about 4 degrees between 1993 and 2001, and the same soft ground has helped it ride out at least four strong earthquakes."
+  },
+  "first_hash": "95d1d8f0bd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "95d1d8f0bd",
+    "was": {
+     "question": "Millions of visitors a year come to see the white marble bell tower of Pisa's cathedral, which tilts about 4 degrees off upright. It began to tilt in 1178, when its builders had raised only its first few floors. What made it lean?",
+     "answer": "soft ground gave way under one side",
+     "choices": [
+      "soft ground gave way under one side",
+      "an earthquake knocked it off level",
+      "its builders tilted it on purpose",
+      "strong winds off the sea pushed it"
+     ],
+     "context": "The tower stands on a foundation only about 3 m deep, set in soft ground of sand, clay and shells, so one side sank as the stone rose above it. Engineers eased it back from 5.5 to about 4 degrees between 1993 and 2001, and the same soft ground has helped it ride out at least four strong earthquakes."
+    },
+    "why": "The stem said nothing of the ground, so a sudden shock in 1178 fitted as well: it now gives the river plain, the shallow base, the builders' try at a cure and a lean that grew with the weight."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says nothing of the land, so an earthquake in 1178 fits just as well. Say where Pisa stands (a flat plain by a river near the sea, on old layers of clay, sand and shells), that the tower's footing goes only about 3 m down, and that the tilt grew as each floor added weight."
+  }
+ },
+ "7ba7aa7520": {
+  "first": {
+   "question": "The Zapotec people ruled from Monte Albán for many centuries. Its great plaza, about 300 m long, and its pyramids spread across a ridge top about 400 m above the valley of Oaxaca, where three valleys meet. What made that ridge top flat?",
+   "answer": "its builders leveled it",
+   "choices": [
+    "its builders leveled it",
+    "nature made it a flat mesa",
+    "wind and rain wore it smooth",
+    "a landslide sheared off its top"
+   ],
+   "context": "The Zapotec leveled the top of the ridge and coated the plaza in white plaster, while ordinary families lived on hundreds of terraces down its slopes. Oaxaca City now lies about 9 km to the east, and the city and the ruins share one World Heritage listing."
+  },
+  "first_hash": "609b5ba85f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "609b5ba85f",
+    "was": {
+     "question": "The Zapotec people ruled from Monte Albán for many centuries. Its great plaza, about 300 m long, and its pyramids spread across a ridge top about 400 m above the valley of Oaxaca, where three valleys meet. What made that ridge top flat?",
+     "answer": "its builders leveled it",
+     "choices": [
+      "its builders leveled it",
+      "nature made it a flat mesa",
+      "wind and rain wore it smooth",
+      "a landslide sheared off its top"
+     ],
+     "context": "The Zapotec leveled the top of the ridge and coated the plaza in white plaster, while ordinary families lived on hundreds of terraces down its slopes. Oaxaca City now lies about 9 km to the east, and the city and the ruins share one World Heritage listing."
+    },
+    "why": "A flat height is what a mesa is, and nothing in the stem ruled one out or said where Oaxaca is: it now names Mexico and the date, and gives the traces that show how the ridge looked before and where its soil went."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the ridge was like before: 'When the Zapotecs came, about 500 BC, the ridge top was rough and uneven, with rock standing up in places', and name Mexico. As told, nothing rules out a natural mesa or slow wearing by wind and rain."
+  }
+ }
+}

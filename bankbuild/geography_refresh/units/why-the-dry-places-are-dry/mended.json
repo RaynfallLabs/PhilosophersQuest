@@ -1,0 +1,110 @@
+{
+ "df6ec0fe8c": {
+  "first": {
+   "question": "The Arabian Peninsula has the Red Sea on one side, the Arabian Sea on another and the Persian Gulf (Arabian Gulf) on a third. Yet desert covers almost all of it, and most of the Arabian Desert gets less than 100 mm of rain in a year. Why does so little rain fall there?",
+   "answer": "It lies in the dry belt along the Tropic of Cancer",
+   "choices": [
+    "It lies in the dry belt along the Tropic of Cancer",
+    "It lies along the equator, under the strongest sun",
+    "It lies in the rain shadow of the high Himalaya",
+    "It lies beside the cold Benguela Current offshore"
+   ],
+   "context": "The Tropic of Cancer crosses central Saudi Arabia and, beyond the Red Sea, the Sahara; along this belt the air sinks for most of the year and clouds seldom form, even beside the sea. The equator lies far to the south, through the rainforests of the Congo, while the Himalaya rise far to the east and the cold Benguela Current runs off south-western Africa."
+  },
+  "first_hash": "3c16a907b2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3c16a907b2",
+    "was": {
+     "question": "The Arabian Peninsula has the Red Sea on one side, the Arabian Sea on another and the Persian Gulf (Arabian Gulf) on a third. Yet desert covers almost all of it, and most of the Arabian Desert gets less than 100 mm of rain in a year. Why does so little rain fall there?",
+     "answer": "It lies in the dry belt along the Tropic of Cancer",
+     "choices": [
+      "It lies in the dry belt along the Tropic of Cancer",
+      "It lies along the equator, under the strongest sun",
+      "It lies in the rain shadow of the high Himalaya",
+      "It lies beside the cold Benguela Current offshore"
+     ],
+     "context": "The Tropic of Cancer crosses central Saudi Arabia and, beyond the Red Sea, the Sahara; along this belt the air sinks for most of the year and clouds seldom form, even beside the sea. The equator lies far to the south, through the rainforests of the Congo, while the Himalaya rise far to the east and the cold Benguela Current runs off south-western Africa."
+    },
+    "why": "'It is dry because it lies in the dry belt' only sent the question round again: the stem now tells how the belt comes about, and the kid must place Arabia under it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Ask for the cause, not the place: air that rose and rained itself out over the equator comes down again over this belt, dry and warming, so clouds seldom form. 'It is dry because it lies in the dry belt' only sends the question round again."
+  }
+ },
+ "6ebc60df84": {
+  "first": {
+   "question": "Sheep ranches spread across the Patagonian Desert, the largest desert in Argentina: a windswept steppe of low shrubs and bunchgrass where less than 200 mm of rain falls in most years. What keeps it so dry?",
+   "answer": "The Andes, which catch the Pacific's rain first",
+   "choices": [
+    "The Andes, which catch the Pacific's rain first",
+    "The Andes, which catch the Atlantic's rain first",
+    "The cold Humboldt Current off the Pacific shore",
+    "The dry belt that runs along the Tropic of Capricorn"
+   ],
+   "context": "Westerly winds off the Pacific drop their rain on the Andes' western, Chilean slopes, and the air that crosses into Argentina is dry: the Patagonian Desert lies in the Andes' rain shadow. The cold Falkland Current (Malvinas Current) off its Atlantic coast adds a little to the dryness, while the Tropic of Capricorn lies far to the north."
+  },
+  "first_hash": "6e39195cf1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6e39195cf1",
+    "was": {
+     "question": "Sheep ranches spread across the Patagonian Desert, the largest desert in Argentina: a windswept steppe of low shrubs and bunchgrass where less than 200 mm of rain falls in most years. What keeps it so dry?",
+     "answer": "The Andes, which catch the Pacific's rain first",
+     "choices": [
+      "The Andes, which catch the Pacific's rain first",
+      "The Andes, which catch the Atlantic's rain first",
+      "The cold Humboldt Current off the Pacific shore",
+      "The dry belt that runs along the Tropic of Capricorn"
+     ],
+     "context": "Westerly winds off the Pacific drop their rain on the Andes' western, Chilean slopes, and the air that crosses into Argentina is dry: the Patagonian Desert lies in the Andes' rain shadow. The cold Falkland Current (Malvinas Current) off its Atlantic coast adds a little to the dryness, while the Tropic of Capricorn lies far to the north."
+    },
+    "why": "Two choices differed only by the ocean the rain comes from, and the stem gave neither the wind nor the lie of the land: it now gives both."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Two choices differ only by the ocean the rain comes from, and the stem gives neither the wind nor the lie of the land. Say that the desert lies between the mountains and the Atlantic, and that its hard wind blows from the west nearly all year."
+  }
+ },
+ "4017a865ca": {
+  "first": {
+   "question": "Fog rolls in off the cold Benguela Current on more than 180 days a year, over a shore where the wrecks of ships lie scattered among the dunes and most years bring no more than about 20 mm of rain. Which desert meets the sea there?",
+   "answer": "the Namib",
+   "choices": [
+    "the Namib",
+    "the Atacama",
+    "the Kalahari",
+    "the Sahara"
+   ],
+   "context": "The Namib runs about 2,000 km along the Atlantic, mostly in Namibia, and the cold Benguela Current beside it keeps its coast foggy and almost rainless; its shore in northern Namibia, the Skeleton Coast, is famous for its wrecks. The Atacama is a coastal desert of the same kind on South America's Pacific shore, the Sahara meets the Atlantic far to the north, and the Kalahari lies inland."
+  },
+  "first_hash": "955056befc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "955056befc",
+    "was": {
+     "question": "Fog rolls in off the cold Benguela Current on more than 180 days a year, over a shore where the wrecks of ships lie scattered among the dunes and most years bring no more than about 20 mm of rain. Which desert meets the sea there?",
+     "answer": "the Namib",
+     "choices": [
+      "the Namib",
+      "the Atacama",
+      "the Kalahari",
+      "the Sahara"
+     ],
+     "context": "The Namib runs about 2,000 km along the Atlantic, mostly in Namibia, and the cold Benguela Current beside it keeps its coast foggy and almost rainless; its shore in northern Namibia, the Skeleton Coast, is famous for its wrecks. The Atacama is a coastal desert of the same kind on South America's Pacific shore, the Sahara meets the Atlantic far to the north, and the Kalahari lies inland."
+    },
+    "why": "No continent or ocean was named, and a cold current with fog and almost no rain is the Atacama's story too: the current is now placed off southern Africa, and the grassy land inland shuts out the Kalahari."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem names no continent or ocean, and a cold current with fog and almost no rain is just as true of the Atacama. Say that the Benguela Current runs north up the Atlantic side of southern Africa."
+  }
+ }
+}
