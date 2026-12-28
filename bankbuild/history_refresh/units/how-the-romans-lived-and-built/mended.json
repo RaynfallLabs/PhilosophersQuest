@@ -1,40 +1,4 @@
 {
- "09e18b3095": {
-  "first": {
-   "question": "Roman builders raised an aqueduct 93 feet high at Segovia, in Spain, about 1,900 years ago. They stacked up more than 20,000 blocks of granite and used no mortar, the paste that holds bricks together. It still stands, and it carried water until 1973. What holds the stones up?",
-   "answer": "The stones in its arches press on each other",
-   "choices": [
-    "Iron pins join each stone to the next one",
-    "Melted lead was poured between the stones",
-    "A core of concrete runs through the middle",
-    "The stones in its arches press on each other"
-   ],
-   "context": "The stones of an arch are cut like wedges and lean on each other in a curve, so the weight above only squeezes them tighter. Other peoples knew the arch long before, but the Romans were the first to use it widely. Roman builders did pin some walls with iron: the Colosseum's outer wall held about 300 tons of iron clamps."
-  },
-  "first_hash": "a81a690235",
-  "steps": [
-   {
-    "round": "t1",
-    "from": "a81a690235",
-    "was": {
-     "question": "Roman builders raised an aqueduct 93 feet high at Segovia, in Spain, about 1,900 years ago. They stacked up more than 20,000 blocks of granite and used no mortar, the paste that holds bricks together. It still stands, and it carried water until 1973. What holds the stones up?",
-     "answer": "The stones in its arches press on each other",
-     "choices": [
-      "Iron pins join each stone to the next one",
-      "Melted lead was poured between the stones",
-      "A core of concrete runs through the middle",
-      "The stones in its arches press on each other"
-     ],
-     "context": "The stones of an arch are cut like wedges and lean on each other in a curve, so the weight above only squeezes them tighter. Other peoples knew the arch long before, but the Romans were the first to use it widely. Roman builders did pin some walls with iron: the Colosseum's outer wall held about 300 tons of iron clamps."
-    },
-    "why": "The stem never said that the aqueduct stands on arches, or that no metal joined the blocks, so iron and lead both fit. Both are told now, and the question asks how the top of an arch stays up. The key says the same thing in new words; new wrong choices, each wrong by the stem."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that no iron and no lead held the blocks together either, and that the water ran along the top of two rows of arches, so that the question is how an arch stands with nothing to bind it."
-  }
- },
  "cf00d51990": {
   "first": {
    "question": "Lists made in the AD 300s count the buildings of the city of Rome, part by part. They show only about 1,800 private houses in the whole city. Where did most of its people live?",
@@ -141,6 +105,58 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The reason for the letter is missing, and a farm, a journey home or a place in the army would all fit. Say 'Wars had left the city short of people, yet it would not let newcomers join it as equals. The Romans, he wrote, even let such a man hold office.'"
+  }
+ },
+ "e456fc5506": {
+  "first": {
+   "question": "Roman builders raised an aqueduct 93 feet high at Segovia, in Spain, about 1,900 years ago. They stacked up more than 20,000 blocks of granite and used no mortar, the paste that holds bricks together. It still stands, and it carried water until 1973. What holds the stones up?",
+   "answer": "The stones in its arches press on each other",
+   "choices": [
+    "Iron pins join each stone to the next one",
+    "Melted lead was poured between the stones",
+    "A core of concrete runs through the middle",
+    "The stones in its arches press on each other"
+   ],
+   "context": "The stones of an arch are cut like wedges and lean on each other in a curve, so the weight above only squeezes them tighter. Other peoples knew the arch long before, but the Romans were the first to use it widely. Roman builders did pin some walls with iron: the Colosseum's outer wall held about 300 tons of iron clamps."
+  },
+  "first_hash": "a81a690235",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "a81a690235",
+    "was": {
+     "question": "Roman builders raised an aqueduct 93 feet high at Segovia, in Spain, about 1,900 years ago. They stacked up more than 20,000 blocks of granite and used no mortar, the paste that holds bricks together. It still stands, and it carried water until 1973. What holds the stones up?",
+     "answer": "The stones in its arches press on each other",
+     "choices": [
+      "Iron pins join each stone to the next one",
+      "Melted lead was poured between the stones",
+      "A core of concrete runs through the middle",
+      "The stones in its arches press on each other"
+     ],
+     "context": "The stones of an arch are cut like wedges and lean on each other in a curve, so the weight above only squeezes them tighter. Other peoples knew the arch long before, but the Romans were the first to use it widely. Roman builders did pin some walls with iron: the Colosseum's outer wall held about 300 tons of iron clamps."
+    },
+    "why": "The stem never said that the aqueduct stands on arches, or that no metal joined the blocks, so iron and lead both fit. Both are told now, and the question asks how the top of an arch stays up. The key says the same thing in new words; new wrong choices, each wrong by the stem."
+   },
+   {
+    "round": "t6",
+    "from": "09e18b3095",
+    "was": {
+     "question": "Roman builders brought water to Segovia, a town in Spain, about 1,900 years ago. Their stone channel, called an aqueduct, crosses a valley on two rows of arches, as high as 93 feet. They stacked up more than 20,000 blocks of granite and used nothing to join them: no metal, and no mortar, the paste that holds bricks together. Under the top of each arch there is only air. The channel carried water until 1973, and the arches still stand today. What keeps the stones up there from falling?",
+     "answer": "The stones on each side press them tight",
+     "choices": [
+      "They are cut from a lighter kind of stone",
+      "They hang from the channel above them",
+      "The stones on each side press them tight",
+      "The weight of the water holds them down"
+     ],
+     "context": "The stones of an arch are cut like wedges and set in a curve, so each one is squeezed between its neighbors. The stones piled on top only squeeze them tighter. Other peoples knew the arch long before, but the Romans were the first to use it widely. Thirty-six of Segovia's arches were broken in a war in 1072 and built again in the 1400s."
+    },
+    "why": "the wedge shape of the stones, the secret of an arch, was missing"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that no iron and no lead held the blocks together either, and that the water ran along the top of two rows of arches, so that the question is how an arch stands with nothing to bind it."
   }
  }
 }
