@@ -138,69 +138,6 @@
    ]
   }
  },
- "89a3bc5d53": {
-  "first": {
-   "question": "Teachers of ancient China sometimes spoke of themselves. Which line is Confucius's own?",
-   "answer": "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang.",
-   "choices": [
-    "I understand words. I am skilful in nourishing my vast, flowing passion-nature.",
-    "My words are very easy to know, and very easy to practise; but there is no one in the world who is able to know and able to practise them.",
-    "I alone am different from other men, but I value the nursing-mother (the Tao).",
-    "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang."
-   ],
-   "context": "Confucius said it (Analects 7.1): he saw himself as one who handed on the wisdom of the ancients, not as the inventor of a new teaching; Old Peng was a worthy of long ago, often taken to be Peng Zu, a lord of the Shang age. Mencius spoke of his \"passion-nature\" (Mencius 2A2), and the other two lines come from Laozi's Daodejing (chapters 70 and 20)."
-  },
-  "first_hash": "fd846c7c87",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "fd846c7c87",
-    "was": {
-     "question": "Teachers of ancient China sometimes spoke of themselves. Which line is Confucius's own?",
-     "answer": "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang.",
-     "choices": [
-      "I understand words. I am skilful in nourishing my vast, flowing passion-nature.",
-      "My words are very easy to know, and very easy to practise; but there is no one in the world who is able to know and able to practise them.",
-      "I alone am different from other men, but I value the nursing-mother (the Tao).",
-      "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang."
-     ],
-     "context": "Confucius said it (Analects 7.1): he saw himself as one who handed on the wisdom of the ancients, not as the inventor of a new teaching; Old Peng was a worthy of long ago, often taken to be Peng Zu, a lord of the Shang age. Mencius spoke of his \"passion-nature\" (Mencius 2A2), and the other two lines come from Laozi's Daodejing (chapters 70 and 20)."
-    },
-    "why": "A bare name with four lines about oneself: the stem now tells what he studied, that he denied being born wise and took no credit; the Laozi line that a fair reader could give to Confucius is changed for a proud one from the same chapter."
-   },
-   {
-    "round": "q9",
-    "from": "89a3bc5d53",
-    "was": {
-     "question": "Confucius spent his life studying the songs and books of long ago, and he taught them to his students in China about 2,500 years ago. One student said that Heaven had made him wise. \"I am not one who was born in the possession of knowledge,\" Confucius said of himself. Nor would he take the credit for what he taught. Which of these lines is his?",
-     "answer": "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang.",
-     "choices": [
-      "I understand words. I am skilful in nourishing my vast, flowing passion-nature.",
-      "They who know me are few, and I am on that account (the more) to be prized.",
-      "I alone am different from other men, but I value the nursing-mother (the Tao).",
-      "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang."
-     ],
-     "context": "A transmitter is someone who hands a thing on. Confucius said that he was handing on the wisdom of the people of old, and had not made up a teaching of his own. Old P'ang was a good man of long before, often taken to be Peng Zu, a lord of the Shang age. The proud words about a \"passion-nature\" were spoken by Mencius, who came more than a century after Confucius, and the other two lines are from the Daodejing, the book given to Laozi."
-    },
-    "why": "an unknown man stood in the key; the rest of the line"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A bare name with four lines on one subject. Say who Confucius was: a teacher of about 500 BC who saw the states at war, and who said that he had made up nothing new but was bringing back the ways of the good kings of old. Or give the line and ask what he meant by it."
-  },
-  "check": {
-   "of": "a69c867b4282",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
-    "https://www.gutenberg.org/cache/epub/216/pg216-images.html"
-   ]
-  }
- },
  "12c1e3d358": {
   "first": {
    "question": "Lin Fang once asked Confucius what was the first thing to attend to in ceremonies, and Confucius praised the question. What was his answer?",
@@ -401,6 +338,69 @@
    "sources": [
     "https://suaveg.com/?p=15681",
     "bankbuild/philosophy_refresh/units/confucius-teachings/facts.md F12, F47"
+   ]
+  }
+ },
+ "89a3bc5d53": {
+  "first": {
+   "question": "Teachers of ancient China sometimes spoke of themselves. Which line is Confucius's own?",
+   "answer": "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang.",
+   "choices": [
+    "I understand words. I am skilful in nourishing my vast, flowing passion-nature.",
+    "My words are very easy to know, and very easy to practise; but there is no one in the world who is able to know and able to practise them.",
+    "I alone am different from other men, but I value the nursing-mother (the Tao).",
+    "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang."
+   ],
+   "context": "Confucius said it (Analects 7.1): he saw himself as one who handed on the wisdom of the ancients, not as the inventor of a new teaching; Old Peng was a worthy of long ago, often taken to be Peng Zu, a lord of the Shang age. Mencius spoke of his \"passion-nature\" (Mencius 2A2), and the other two lines come from Laozi's Daodejing (chapters 70 and 20)."
+  },
+  "first_hash": "fd846c7c87",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fd846c7c87",
+    "was": {
+     "question": "Teachers of ancient China sometimes spoke of themselves. Which line is Confucius's own?",
+     "answer": "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang.",
+     "choices": [
+      "I understand words. I am skilful in nourishing my vast, flowing passion-nature.",
+      "My words are very easy to know, and very easy to practise; but there is no one in the world who is able to know and able to practise them.",
+      "I alone am different from other men, but I value the nursing-mother (the Tao).",
+      "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang."
+     ],
+     "context": "Confucius said it (Analects 7.1): he saw himself as one who handed on the wisdom of the ancients, not as the inventor of a new teaching; Old Peng was a worthy of long ago, often taken to be Peng Zu, a lord of the Shang age. Mencius spoke of his \"passion-nature\" (Mencius 2A2), and the other two lines come from Laozi's Daodejing (chapters 70 and 20)."
+    },
+    "why": "A bare name with four lines about oneself: the stem now tells what he studied, that he denied being born wise and took no credit; the Laozi line that a fair reader could give to Confucius is changed for a proud one from the same chapter."
+   },
+   {
+    "round": "q9",
+    "from": "89a3bc5d53",
+    "was": {
+     "question": "Confucius spent his life studying the songs and books of long ago, and he taught them to his students in China about 2,500 years ago. One student said that Heaven had made him wise. \"I am not one who was born in the possession of knowledge,\" Confucius said of himself. Nor would he take the credit for what he taught. Which of these lines is his?",
+     "answer": "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang.",
+     "choices": [
+      "I understand words. I am skilful in nourishing my vast, flowing passion-nature.",
+      "They who know me are few, and I am on that account (the more) to be prized.",
+      "I alone am different from other men, but I value the nursing-mother (the Tao).",
+      "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang."
+     ],
+     "context": "A transmitter is someone who hands a thing on. Confucius said that he was handing on the wisdom of the people of old, and had not made up a teaching of his own. Old P'ang was a good man of long before, often taken to be Peng Zu, a lord of the Shang age. The proud words about a \"passion-nature\" were spoken by Mencius, who came more than a century after Confucius, and the other two lines are from the Daodejing, the book given to Laozi."
+    },
+    "why": "an unknown man stood in the key; the rest of the line"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare name with four lines on one subject. Say who Confucius was: a teacher of about 500 BC who saw the states at war, and who said that he had made up nothing new but was bringing back the ways of the good kings of old. Or give the line and ask what he meant by it."
+  },
+  "check": {
+   "of": "2d1c7b56cd0d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+    "https://www.gutenberg.org/cache/epub/216/pg216-images.html"
    ]
   }
  }

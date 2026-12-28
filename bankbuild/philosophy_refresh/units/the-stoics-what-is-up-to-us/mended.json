@@ -93,54 +93,6 @@
    ]
   }
  },
- "eb4b1ca2ad": {
-  "first": {
-   "question": "Seneca told his friend Lucilius in a letter: \"That which is honourable is the only good.\" What did he mean?",
-   "answer": "Being a good person is all that counts, not money or health.",
-   "choices": [
-    "Being a good person is all that counts, not money or health.",
-    "Freedom from pain and worry is all that counts, not money or fame.",
-    "Whatever a city praises as right is right for that city.",
-    "Winning honour and fame is the best thing in life."
-   ],
-   "context": "For the Stoics the honourable meant the morally good, so Seneca's line in Letter 71 says that virtue is the only true good, while wealth, health and fame are neither good nor bad in themselves. Epicurus held instead that pleasure, meaning freedom from pain and worry, is the goal of life, and Protagoras, as Plato tells it, that whatever a city thinks right is right for it."
-  },
-  "first_hash": "89af517008",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "89af517008",
-    "was": {
-     "question": "Seneca told his friend Lucilius in a letter: \"That which is honourable is the only good.\" What did he mean?",
-     "answer": "Being a good person is all that counts, not money or health.",
-     "choices": [
-      "Being a good person is all that counts, not money or health.",
-      "Freedom from pain and worry is all that counts, not money or fame.",
-      "Whatever a city praises as right is right for that city.",
-      "Winning honour and fame is the best thing in life."
-     ],
-     "context": "For the Stoics the honourable meant the morally good, so Seneca's line in Letter 71 says that virtue is the only true good, while wealth, health and fame are neither good nor bad in themselves. Epicurus held instead that pleasure, meaning freedom from pain and worry, is the goal of life, and Protagoras, as Plato tells it, that whatever a city thinks right is right for it."
-    },
-    "why": "'Honourable' could mean honored by others, and Seneca was not placed; the stem now says who he was, what other people counted as good and what he meant by the word, and Aristotle's rival answer replaces a dead choice."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Place Seneca (a Roman of about 2,000 years ago, very rich, and a Stoic) and say what he was answering: most Romans also counted wealth, health and high office as good things. Say too that by 'honourable' he meant right and upright, whether or not anyone praised it; as it stands, 'winning honour and fame' reads just as well."
-  },
-  "check": {
-   "of": "d5e87b7b33ab",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_71",
-    "https://grokipedia.com/page/Seneca_the_Younger",
-    "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html"
-   ]
-  }
- },
  "ba0a3c6585": {
   "first": {
    "question": "The Stoics named the goal of life: to live \"in agreement with nature.\" What did they mean?",
@@ -239,13 +191,61 @@
    "needs": "All four lines are good advice from Stoics and nothing says what the letter was about. Give the occasion (Seneca tells his friend that our plans go wrong when they have no aim, and pictures life as a voyage), or give the harbour line and ask what he meant by it."
   },
   "check": {
-   "of": "39aa8201fd91",
+   "of": "1696aef17701",
    "round": "k1",
    "verdict": "pass",
    "why": "",
    "note": "",
    "sources": [
     "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_71"
+   ]
+  }
+ },
+ "286fd7a035": {
+  "first": {
+   "question": "Seneca told his friend Lucilius in a letter: \"That which is honourable is the only good.\" What did he mean?",
+   "answer": "Being a good person is all that counts, not money or health.",
+   "choices": [
+    "Being a good person is all that counts, not money or health.",
+    "Freedom from pain and worry is all that counts, not money or fame.",
+    "Whatever a city praises as right is right for that city.",
+    "Winning honour and fame is the best thing in life."
+   ],
+   "context": "For the Stoics the honourable meant the morally good, so Seneca's line in Letter 71 says that virtue is the only true good, while wealth, health and fame are neither good nor bad in themselves. Epicurus held instead that pleasure, meaning freedom from pain and worry, is the goal of life, and Protagoras, as Plato tells it, that whatever a city thinks right is right for it."
+  },
+  "first_hash": "89af517008",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "89af517008",
+    "was": {
+     "question": "Seneca told his friend Lucilius in a letter: \"That which is honourable is the only good.\" What did he mean?",
+     "answer": "Being a good person is all that counts, not money or health.",
+     "choices": [
+      "Being a good person is all that counts, not money or health.",
+      "Freedom from pain and worry is all that counts, not money or fame.",
+      "Whatever a city praises as right is right for that city.",
+      "Winning honour and fame is the best thing in life."
+     ],
+     "context": "For the Stoics the honourable meant the morally good, so Seneca's line in Letter 71 says that virtue is the only true good, while wealth, health and fame are neither good nor bad in themselves. Epicurus held instead that pleasure, meaning freedom from pain and worry, is the goal of life, and Protagoras, as Plato tells it, that whatever a city thinks right is right for it."
+    },
+    "why": "'Honourable' could mean honored by others, and Seneca was not placed; the stem now says who he was, what other people counted as good and what he meant by the word, and Aristotle's rival answer replaces a dead choice."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Place Seneca (a Roman of about 2,000 years ago, very rich, and a Stoic) and say what he was answering: most Romans also counted wealth, health and high office as good things. Say too that by 'honourable' he meant right and upright, whether or not anyone praised it; as it stands, 'winning honour and fame' reads just as well."
+  },
+  "check": {
+   "of": "1acbefbc2aa0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_71",
+    "https://grokipedia.com/page/Seneca_the_Younger",
+    "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html"
    ]
   }
  }

@@ -231,68 +231,6 @@
    ]
   }
  },
- "8bb2c67841": {
-  "first": {
-   "question": "In \"Of Miracles\" David Hume set down what he called \"a general maxim worthy of our attention\" about the testimony of witnesses. When, by that maxim, could testimony establish a miracle?",
-   "answer": "Only if its being false would be a greater miracle than the event it reports",
-   "choices": [
-    "Only if its being false would be a greater miracle than the event it reports",
-    "Never, since a miracle against the laws of nature is an absurdity",
-    "When honest witnesses report it, since testimony is trusted by nature",
-    "Once a person believes there is a God able to work one"
-   ],
-   "context": "Hume wrote in Section 10 of the Enquiry (1748) that no testimony suffices \"unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish.\" He did not call miracles impossible; Spinoza had called a miracle against the laws of nature \"a mere absurdity.\" George Campbell answered Hume in A Dissertation on Miracles (1762) that people trust testimony by nature, before experience, and William Paley wrote, \"once believe that there is a God, and miracles are not incredible.\""
-  },
-  "first_hash": "294734fc23",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "294734fc23",
-    "was": {
-     "question": "In \"Of Miracles\" David Hume set down what he called \"a general maxim worthy of our attention\" about the testimony of witnesses. When, by that maxim, could testimony establish a miracle?",
-     "answer": "Only if its being false would be a greater miracle than the event it reports",
-     "choices": [
-      "Only if its being false would be a greater miracle than the event it reports",
-      "Never, since a miracle against the laws of nature is an absurdity",
-      "When honest witnesses report it, since testimony is trusted by nature",
-      "Once a person believes there is a God able to work one"
-     ],
-     "context": "Hume wrote in Section 10 of the Enquiry (1748) that no testimony suffices \"unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish.\" He did not call miracles impossible; Spinoza had called a miracle against the laws of nature \"a mere absurdity.\" George Campbell answered Hume in A Dissertation on Miracles (1762) that people trust testimony by nature, before experience, and William Paley wrote, \"once believe that there is a God, and miracles are not incredible.\""
-    },
-    "why": "It did not say who Hume was, what he meant by a miracle or what the rule was for, and \"Never\" fitted a known doubter. The stem now tells all three and that he did not say \"never\"; a choice that a law-breaking event rules out replaces it. Key kept."
-   },
-   {
-    "round": "q44",
-    "from": "a5d6646480",
-    "was": {
-     "question": "David Hume, a Scottish philosopher of the 1700s, asked how far we should trust a report of a miracle. By a miracle he meant something that breaks a law of nature, as when a dead man comes back to life. He did not say that this could never happen. But suppose that a man tells us he saw it. He may be lying, Hume wrote, or he may be honest and have been fooled. Hume laid that on one side of the scales, and on the other side he laid the thing itself, that a dead man really came back to life. Then he gave a rule for weighing the two, and he called it \"a general maxim worthy of our attention.\" By that rule, when is the word of a witness enough?",
-     "answer": "Only if its being false would be a greater miracle than the event it reports",
-     "choices": [
-      "Only if other miracles of the same kind had been seen many times before",
-      "When several honest people swear to the miracle and gain nothing by it",
-      "Once a person believes in a God who has the power to work miracles",
-      "Only if its being false would be a greater miracle than the event it reports"
-     ],
-     "context": "No testimony is enough, Hume wrote in Section 10 of the Enquiry (1748), \"unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish.\" He put it in another way too: \"I weigh the one miracle against the other.\" Other thinkers answered him. George Campbell, a Scottish minister, argued in 1762 that people trust testimony by nature, before experience teaches them to. William Paley wrote in 1794, \"once believe that there is a God, and miracles are not incredible.\""
-    },
-    "why": "the maxim comes first"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place Hume (a Scottish philosopher of the 1700s who said that a wise man fits his belief to the evidence) and say what he meant by a miracle, a breaking of a law of nature. Then 'honest witnesses' falls away. Knowing him only as a doubter, a reader could still take 'Never'."
-  },
-  "check": {
-   "of": "b6284efe5c52",
-   "round": "k17",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://davidhume.org/texts/e/10",
-    "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
-   ]
-  }
- },
  "8e546c92ed": {
   "first": {
    "question": "David Hume wrote in A Treatise of Human Nature: \"In every system of morality, which I have hitherto met with, I have always remark'd, that the author proceeds for some time in the ordinary way of reasoning,\" until, \"of a sudden,\" every proposition is \"connected with an ought, or an ought not.\" What point was Hume making?",
@@ -355,7 +293,69 @@
    ]
   }
  },
- "1b8ee8b549": {
+ "8bb2c67841": {
+  "first": {
+   "question": "In \"Of Miracles\" David Hume set down what he called \"a general maxim worthy of our attention\" about the testimony of witnesses. When, by that maxim, could testimony establish a miracle?",
+   "answer": "Only if its being false would be a greater miracle than the event it reports",
+   "choices": [
+    "Only if its being false would be a greater miracle than the event it reports",
+    "Never, since a miracle against the laws of nature is an absurdity",
+    "When honest witnesses report it, since testimony is trusted by nature",
+    "Once a person believes there is a God able to work one"
+   ],
+   "context": "Hume wrote in Section 10 of the Enquiry (1748) that no testimony suffices \"unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish.\" He did not call miracles impossible; Spinoza had called a miracle against the laws of nature \"a mere absurdity.\" George Campbell answered Hume in A Dissertation on Miracles (1762) that people trust testimony by nature, before experience, and William Paley wrote, \"once believe that there is a God, and miracles are not incredible.\""
+  },
+  "first_hash": "294734fc23",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "294734fc23",
+    "was": {
+     "question": "In \"Of Miracles\" David Hume set down what he called \"a general maxim worthy of our attention\" about the testimony of witnesses. When, by that maxim, could testimony establish a miracle?",
+     "answer": "Only if its being false would be a greater miracle than the event it reports",
+     "choices": [
+      "Only if its being false would be a greater miracle than the event it reports",
+      "Never, since a miracle against the laws of nature is an absurdity",
+      "When honest witnesses report it, since testimony is trusted by nature",
+      "Once a person believes there is a God able to work one"
+     ],
+     "context": "Hume wrote in Section 10 of the Enquiry (1748) that no testimony suffices \"unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish.\" He did not call miracles impossible; Spinoza had called a miracle against the laws of nature \"a mere absurdity.\" George Campbell answered Hume in A Dissertation on Miracles (1762) that people trust testimony by nature, before experience, and William Paley wrote, \"once believe that there is a God, and miracles are not incredible.\""
+    },
+    "why": "It did not say who Hume was, what he meant by a miracle or what the rule was for, and \"Never\" fitted a known doubter. The stem now tells all three and that he did not say \"never\"; a choice that a law-breaking event rules out replaces it. Key kept."
+   },
+   {
+    "round": "q44",
+    "from": "a5d6646480",
+    "was": {
+     "question": "David Hume, a Scottish philosopher of the 1700s, asked how far we should trust a report of a miracle. By a miracle he meant something that breaks a law of nature, as when a dead man comes back to life. He did not say that this could never happen. But suppose that a man tells us he saw it. He may be lying, Hume wrote, or he may be honest and have been fooled. Hume laid that on one side of the scales, and on the other side he laid the thing itself, that a dead man really came back to life. Then he gave a rule for weighing the two, and he called it \"a general maxim worthy of our attention.\" By that rule, when is the word of a witness enough?",
+     "answer": "Only if its being false would be a greater miracle than the event it reports",
+     "choices": [
+      "Only if other miracles of the same kind had been seen many times before",
+      "When several honest people swear to the miracle and gain nothing by it",
+      "Once a person believes in a God who has the power to work miracles",
+      "Only if its being false would be a greater miracle than the event it reports"
+     ],
+     "context": "No testimony is enough, Hume wrote in Section 10 of the Enquiry (1748), \"unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish.\" He put it in another way too: \"I weigh the one miracle against the other.\" Other thinkers answered him. George Campbell, a Scottish minister, argued in 1762 that people trust testimony by nature, before experience teaches them to. William Paley wrote in 1794, \"once believe that there is a God, and miracles are not incredible.\""
+    },
+    "why": "the maxim comes first"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Hume (a Scottish philosopher of the 1700s who said that a wise man fits his belief to the evidence) and say what he meant by a miracle, a breaking of a law of nature. Then 'honest witnesses' falls away. Knowing him only as a doubter, a reader could still take 'Never'."
+  },
+  "check": {
+   "of": "e4fb184602df",
+   "round": "k17",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/e/10",
+    "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
+   ]
+  }
+ },
+ "d3a47b46c2": {
   "first": {
    "question": "David Hume asked his reader to take \"Wilful murder, for instance,\" and to \"examine it in all lights, and see if you can find that matter of fact, or real existence, which you call vice.\" Where did he say the vice is found?",
    "answer": "In a feeling of disapproval that arises in the one who considers it",
@@ -407,7 +407,7 @@
    "needs": "Finish the scene: say that Hume, a Scottish philosopher of the 1700s, held that however long you look at the deed itself the vice escapes you. The stem stops at the challenge, so I had to supply that the search fails."
   },
   "check": {
-   "of": "e1bd75026193",
+   "of": "c60a6a20095c",
    "round": "k17",
    "verdict": "pass",
    "why": "",
@@ -469,7 +469,7 @@
    "needs": "Say that the pages argued that no report of a miracle should be believed, that Hume was young and unknown, and that he hoped for the good opinion of Joseph Butler, a leading clergyman and thinker. As told, fear of a rumour that the book denied God is as good a reason, and the answer turns on a name that is never placed."
   },
   "check": {
-   "of": "2682bee22711",
+   "of": "92c1efd57565",
    "round": "k17",
    "verdict": "pass",
    "why": "",

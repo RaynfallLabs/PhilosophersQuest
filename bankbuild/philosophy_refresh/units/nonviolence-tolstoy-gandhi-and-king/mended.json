@@ -136,52 +136,6 @@
    ]
   }
  },
- "f0ae3a3f9d": {
-  "first": {
-   "question": "Martin Luther King Jr. often said that 'the arc of the moral universe is long, but it bends toward justice', and in an article of 1958 he set the words in quotation marks as a saying already known. They go back to a sentence an American abolitionist printed in 1853, 'the arc is a long one, my eye reaches but little ways', and a book of 1918 had already printed the short form under his name. Who wrote that sentence?",
-   "answer": "Theodore Parker",
-   "choices": [
-    "Frederick Douglass",
-    "William Lloyd Garrison",
-    "Wendell Phillips",
-    "Theodore Parker"
-   ],
-   "context": "Theodore Parker, a Unitarian minister of Boston, wrote in his sermon 'Of Justice and the Conscience' (Ten Sermons of Religion, 1853) that he could not 'calculate the curve', but 'from what I see I am sure it bends towards justice.' A book of 1918, Readings from Great Authors, printed the short form under Parker's name, though no one knows who first shortened it; King used it again at Montgomery in 1965."
-  },
-  "first_hash": "eda0ce57ab",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "eda0ce57ab",
-    "was": {
-     "question": "Martin Luther King Jr. often said that 'the arc of the moral universe is long, but it bends toward justice', and in an article of 1958 he set the words in quotation marks as a saying already known. They go back to a sentence an American abolitionist printed in 1853, 'the arc is a long one, my eye reaches but little ways', and a book of 1918 had already printed the short form under his name. Who wrote that sentence?",
-     "answer": "Theodore Parker",
-     "choices": [
-      "Frederick Douglass",
-      "William Lloyd Garrison",
-      "Wendell Phillips",
-      "Theodore Parker"
-     ],
-     "context": "Theodore Parker, a Unitarian minister of Boston, wrote in his sermon 'Of Justice and the Conscience' (Ten Sermons of Religion, 1853) that he could not 'calculate the curve', but 'from what I see I am sure it bends towards justice.' A book of 1918, Readings from Great Authors, printed the short form under Parker's name, though no one knows who first shortened it; King used it again at Montgomery in 1965."
-    },
-    "why": "All four were abolitionists of 1853 and nothing was said of the writer: the stem now says that he was a Boston minister with a great congregation who hid runaways, and that the line is from a sermon. The two printings move to the context."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four were abolitionists at work in 1853, and nothing is said of the writer. Say that he was a Boston minister who preached to thousands, that the sentence comes from a sermon on justice, and that he hid runaway slaves."
-  },
-  "check": {
-   "of": "231f794e1d19",
-   "round": "k13",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://quoteinvestigator.com/2012/11/15/arc-of-universe/",
-    "https://en.wikipedia.org/wiki/Theodore_Parker"
-   ]
-  }
- },
  "338f0f7909": {
   "first": {
    "question": "One writer, in an essay of 1949, the year after Gandhi was killed, doubted that Gandhi's methods could be applied 'in a country where opponents of the regime disappear in the middle of the night and are never heard of again.' Without a free press and the right of assembly, he wrote, a mass movement could not even be brought into being. Who was he?",
@@ -347,6 +301,52 @@
    "sources": [
     "https://kinginstitute.stanford.edu/strength-love",
     "https://en.wikipedia.org/wiki/By_any_means_necessary"
+   ]
+  }
+ },
+ "f0ae3a3f9d": {
+  "first": {
+   "question": "Martin Luther King Jr. often said that 'the arc of the moral universe is long, but it bends toward justice', and in an article of 1958 he set the words in quotation marks as a saying already known. They go back to a sentence an American abolitionist printed in 1853, 'the arc is a long one, my eye reaches but little ways', and a book of 1918 had already printed the short form under his name. Who wrote that sentence?",
+   "answer": "Theodore Parker",
+   "choices": [
+    "Frederick Douglass",
+    "William Lloyd Garrison",
+    "Wendell Phillips",
+    "Theodore Parker"
+   ],
+   "context": "Theodore Parker, a Unitarian minister of Boston, wrote in his sermon 'Of Justice and the Conscience' (Ten Sermons of Religion, 1853) that he could not 'calculate the curve', but 'from what I see I am sure it bends towards justice.' A book of 1918, Readings from Great Authors, printed the short form under Parker's name, though no one knows who first shortened it; King used it again at Montgomery in 1965."
+  },
+  "first_hash": "eda0ce57ab",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "eda0ce57ab",
+    "was": {
+     "question": "Martin Luther King Jr. often said that 'the arc of the moral universe is long, but it bends toward justice', and in an article of 1958 he set the words in quotation marks as a saying already known. They go back to a sentence an American abolitionist printed in 1853, 'the arc is a long one, my eye reaches but little ways', and a book of 1918 had already printed the short form under his name. Who wrote that sentence?",
+     "answer": "Theodore Parker",
+     "choices": [
+      "Frederick Douglass",
+      "William Lloyd Garrison",
+      "Wendell Phillips",
+      "Theodore Parker"
+     ],
+     "context": "Theodore Parker, a Unitarian minister of Boston, wrote in his sermon 'Of Justice and the Conscience' (Ten Sermons of Religion, 1853) that he could not 'calculate the curve', but 'from what I see I am sure it bends towards justice.' A book of 1918, Readings from Great Authors, printed the short form under Parker's name, though no one knows who first shortened it; King used it again at Montgomery in 1965."
+    },
+    "why": "All four were abolitionists of 1853 and nothing was said of the writer: the stem now says that he was a Boston minister with a great congregation who hid runaways, and that the line is from a sermon. The two printings move to the context."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four were abolitionists at work in 1853, and nothing is said of the writer. Say that he was a Boston minister who preached to thousands, that the sentence comes from a sermon on justice, and that he hid runaway slaves."
+  },
+  "check": {
+   "of": "909662102757",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://quoteinvestigator.com/2012/11/15/arc-of-universe/",
+    "https://en.wikipedia.org/wiki/Theodore_Parker"
    ]
   }
  }

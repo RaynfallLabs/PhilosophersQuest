@@ -1,25 +1,4 @@
 {
- "618a1b6514": {
-  "retell": "Xunzi, a Chinese teacher who thought that people must be trained to be good, had two famous students: one a writer on strict law, the other chief minister of Qin.",
-  "guessed": [
-   "When: the 200s BC",
-   "That the Jixia Academy was a gathering of scholars kept by the king of Qi",
-   "That Zhao, Qi, Chu and Qin were warring Chinese states"
-  ],
-  "could_be": [
-   "Han Fei and Li Si"
-  ],
-  "fits": {
-   "Zhuangzi and Huizi": "no, because neither wrote on law nor ruled Qin",
-   "Mozi and Gongshu Ban": "no, because Mozi had his own school and lived long before",
-   "Han Feizi and Li Si": "could be, and fits: Han Feizi on law, Li Si as the First Emperor's minister",
-   "Mencius and Gaozi": "no, because Mencius said the opposite, that people are born good"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b03"
- },
  "c16c457bbb": {
   "retell": "Gaozi says human nature is like water and is neither good nor bad; another teacher says it leans to good as water runs down.",
   "guessed": [
@@ -63,28 +42,6 @@
   "verdict": "clear",
   "needs": "none",
   "batch": "s1_b25"
- },
- "6ae807ad1d": {
-  "retell": "Mencius defended Confucius's teaching but was born about a hundred years after Confucius died. The teaching came down from teacher to student; I am asked who, by Sima Qian, taught him.",
-  "guessed": [
-   "I have nobody to name from the stem; only that it was somebody down a line of students."
-  ],
-  "could_be": [
-   "a student of Confucius's grandson",
-   "Confucius's grandson himself",
-   "a student of one of Confucius's own students",
-   "his mother"
-  ],
-  "fits": {
-   "Confucius's best student, Yan Hui": "no, because a man who knew Confucius would be long dead a hundred years later",
-   "Students of Confucius's grandson, Zisi": "could be: a line of students reaches down the hundred years",
-   "Confucius's only son, Boyu": "no, because he too would be long dead",
-   "Students of Mozi, who had turned against Confucius": "no, because they would not teach him the way of Confucius"
-  },
-  "left_asking": "none; the hundred years rule out the son and the best student, and a grandson's students fit",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r6_b01"
  },
  "1f1830a1da": {
   "retell": "Xunzi, who lived in worse wars, wrote against Mencius's belief that people are born with beginnings of goodness. He says that people left to their wishes would quarrel. Which line opens his chapter?",
@@ -183,5 +140,48 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b02"
+ },
+ "6ae807ad1d": {
+  "retell": "Mencius defended Confucius's teaching but was born about a hundred years after Confucius died. The teaching came down from teacher to student; I am asked who, by Sima Qian, taught him.",
+  "guessed": [
+   "I have nobody to name from the stem; only that it was somebody down a line of students."
+  ],
+  "could_be": [
+   "a student of Confucius's grandson",
+   "Confucius's grandson himself",
+   "a student of one of Confucius's own students",
+   "his mother"
+  ],
+  "fits": {
+   "Confucius's best student, Yan Hui": "no, because a man who knew Confucius would be long dead a hundred years later",
+   "Students of Confucius's grandson, Zisi": "could be: a line of students reaches down the hundred years",
+   "Confucius's only son, Boyu": "no, because he too would be long dead",
+   "Students of Mozi, who had turned against Confucius": "no, because they would not teach him the way of Confucius"
+  },
+  "left_asking": "none; the hundred years rule out the son and the best student, and a grandson's students fit",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b01"
+ },
+ "29cd9f9fa9": {
+  "retell": "Xunzi, a Chinese teacher who thought that people must be trained to be good, had two famous students: one a writer on strict law, the other chief minister of Qin.",
+  "guessed": [
+   "When: the 200s BC",
+   "That the Jixia Academy was a gathering of scholars kept by the king of Qi",
+   "That Zhao, Qi, Chu and Qin were warring Chinese states"
+  ],
+  "could_be": [
+   "Han Fei and Li Si"
+  ],
+  "fits": {
+   "Zhuangzi and Huizi": "no, because neither wrote on law nor ruled Qin",
+   "Mozi and Gongshu Ban": "no, because Mozi had his own school and lived long before",
+   "Han Feizi and Li Si": "could be, and fits: Han Feizi on law, Li Si as the First Emperor's minister",
+   "Mencius and Gaozi": "no, because Mencius said the opposite, that people are born good"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b03"
  }
 }

@@ -224,68 +224,6 @@
    ]
   }
  },
- "ebebcbe210": {
-  "first": {
-   "question": "David Hume, a young Scot short of money, went to France in 1734 so that he could live cheaply and give all his time to study. He wrote most of A Treatise of Human Nature at La Flèche, the town whose Jesuit college had schooled René Descartes. On what did the book say the study of human nature must be built?",
-   "answer": "Experience and careful observation of how people behave",
-   "choices": [
-    "Ideas so clear and distinct they cannot be doubted",
-    "Experience and careful observation of how people behave",
-    "The beliefs of common sense that all sane people share",
-    "The motions of nerves and brain, as physicians study them"
-   ],
-   "context": "Hume's Introduction says the science of man must be 'laid on experience and observation', gathered 'from a cautious observation of human life' and 'men's behaviour in company, in affairs, and in their pleasures'; so in the very town where Descartes had been schooled, Hume built his book on experience, not on Descartes's clear and distinct ideas. The Scot Thomas Reid answered Hume with the beliefs of common sense in 1764, and the English physician David Hartley explained the mind by tiny vibrations in the nerves and brain (1749), a study Hume left to anatomists."
-  },
-  "first_hash": "528dae53cb",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "528dae53cb",
-    "was": {
-     "question": "David Hume, a young Scot short of money, went to France in 1734 so that he could live cheaply and give all his time to study. He wrote most of A Treatise of Human Nature at La Flèche, the town whose Jesuit college had schooled René Descartes. On what did the book say the study of human nature must be built?",
-     "answer": "Experience and careful observation of how people behave",
-     "choices": [
-      "Ideas so clear and distinct they cannot be doubted",
-      "Experience and careful observation of how people behave",
-      "The beliefs of common sense that all sane people share",
-      "The motions of nerves and brain, as physicians study them"
-     ],
-     "context": "Hume's Introduction says the science of man must be 'laid on experience and observation', gathered 'from a cautious observation of human life' and 'men's behaviour in company, in affairs, and in their pleasures'; so in the very town where Descartes had been schooled, Hume built his book on experience, not on Descartes's clear and distinct ideas. The Scot Thomas Reid answered Hume with the beliefs of common sense in 1764, and the English physician David Hartley explained the mind by tiny vibrations in the nerves and brain (1749), a study Hume left to anatomists."
-    },
-    "why": "the stem told of cheap living and Descartes's town and leaned toward Descartes; it now says what Hume set out to do, what he found wrong and whose method he admired; the nerves-and-brain choice, which Newton's example would have made live, is replaced"
-   },
-   {
-    "round": "q27",
-    "from": "edbd3f9d4e",
-    "was": {
-     "question": "David Hume was a young Scot with little money and a great plan: he meant to find out how the human mind works. In 1734 he went to France, where he could live cheaply, and he wrote most of A Treatise of Human Nature in the town of La Flèche. René Descartes had gone to school there a century before, and Descartes had built his philosophy on pure thought. Hume was not content with that. In the systems of the most famous philosophers, he complained, the first principles had only been taken on trust. Isaac Newton had done better in the study of nature, for he would not guess at a law that the facts did not show him. Hume wanted to study human nature in the same spirit. On what did he say that study must be built?",
-     "answer": "Experience and careful observation of how people behave",
-     "choices": [
-      "Ideas so clear and distinct they cannot be doubted",
-      "Experience and careful observation of how people behave",
-      "The beliefs of common sense that all sane people share",
-      "The wisdom of Greece and Rome, found in the best old books"
-     ],
-     "context": "Hume's Introduction says that the science of man must be \"laid on experience and observation.\" He would gather his facts \"from a cautious observation of human life\" and from \"men's behaviour in company, in affairs, and in their pleasures.\" So in the very town where Descartes had been schooled, he set aside Descartes's own test of truth, the clear and distinct idea. Another Scot, Thomas Reid, answered Hume in 1764 with the beliefs of common sense."
-    },
-    "why": "about 120 years"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The stem tells of cheap living and of Descartes's town, which leads towards Descartes's own answer. Say what Hume set out to do: to study the mind as Newton had studied nature, against thinkers who spun systems out of their own heads."
-  },
-  "check": {
-   "of": "d3bd6673be7f",
-   "round": "k10",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://grokipedia.com/page/David_Hume",
-    "https://assets.cambridge.org/97805218/43409/excerpt/9780521843409_excerpt.pdf"
-   ]
-  }
- },
  "3ff094212b": {
   "first": {
    "question": "David Hume said his first book, A Treatise of Human Nature, 'fell dead-born from the press'. He decided that its failure 'had proceeded more from the manner than the matter', and that he had sent it to the printer too early. What did he do about it?",
@@ -406,6 +344,68 @@
    "why": "",
    "sources": [
     "bankbuild/philosophy_refresh/units/david-hume/facts.md (wording only, no new fact)"
+   ]
+  }
+ },
+ "ebebcbe210": {
+  "first": {
+   "question": "David Hume, a young Scot short of money, went to France in 1734 so that he could live cheaply and give all his time to study. He wrote most of A Treatise of Human Nature at La Flèche, the town whose Jesuit college had schooled René Descartes. On what did the book say the study of human nature must be built?",
+   "answer": "Experience and careful observation of how people behave",
+   "choices": [
+    "Ideas so clear and distinct they cannot be doubted",
+    "Experience and careful observation of how people behave",
+    "The beliefs of common sense that all sane people share",
+    "The motions of nerves and brain, as physicians study them"
+   ],
+   "context": "Hume's Introduction says the science of man must be 'laid on experience and observation', gathered 'from a cautious observation of human life' and 'men's behaviour in company, in affairs, and in their pleasures'; so in the very town where Descartes had been schooled, Hume built his book on experience, not on Descartes's clear and distinct ideas. The Scot Thomas Reid answered Hume with the beliefs of common sense in 1764, and the English physician David Hartley explained the mind by tiny vibrations in the nerves and brain (1749), a study Hume left to anatomists."
+  },
+  "first_hash": "528dae53cb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "528dae53cb",
+    "was": {
+     "question": "David Hume, a young Scot short of money, went to France in 1734 so that he could live cheaply and give all his time to study. He wrote most of A Treatise of Human Nature at La Flèche, the town whose Jesuit college had schooled René Descartes. On what did the book say the study of human nature must be built?",
+     "answer": "Experience and careful observation of how people behave",
+     "choices": [
+      "Ideas so clear and distinct they cannot be doubted",
+      "Experience and careful observation of how people behave",
+      "The beliefs of common sense that all sane people share",
+      "The motions of nerves and brain, as physicians study them"
+     ],
+     "context": "Hume's Introduction says the science of man must be 'laid on experience and observation', gathered 'from a cautious observation of human life' and 'men's behaviour in company, in affairs, and in their pleasures'; so in the very town where Descartes had been schooled, Hume built his book on experience, not on Descartes's clear and distinct ideas. The Scot Thomas Reid answered Hume with the beliefs of common sense in 1764, and the English physician David Hartley explained the mind by tiny vibrations in the nerves and brain (1749), a study Hume left to anatomists."
+    },
+    "why": "the stem told of cheap living and Descartes's town and leaned toward Descartes; it now says what Hume set out to do, what he found wrong and whose method he admired; the nerves-and-brain choice, which Newton's example would have made live, is replaced"
+   },
+   {
+    "round": "q27",
+    "from": "edbd3f9d4e",
+    "was": {
+     "question": "David Hume was a young Scot with little money and a great plan: he meant to find out how the human mind works. In 1734 he went to France, where he could live cheaply, and he wrote most of A Treatise of Human Nature in the town of La Flèche. René Descartes had gone to school there a century before, and Descartes had built his philosophy on pure thought. Hume was not content with that. In the systems of the most famous philosophers, he complained, the first principles had only been taken on trust. Isaac Newton had done better in the study of nature, for he would not guess at a law that the facts did not show him. Hume wanted to study human nature in the same spirit. On what did he say that study must be built?",
+     "answer": "Experience and careful observation of how people behave",
+     "choices": [
+      "Ideas so clear and distinct they cannot be doubted",
+      "Experience and careful observation of how people behave",
+      "The beliefs of common sense that all sane people share",
+      "The wisdom of Greece and Rome, found in the best old books"
+     ],
+     "context": "Hume's Introduction says that the science of man must be \"laid on experience and observation.\" He would gather his facts \"from a cautious observation of human life\" and from \"men's behaviour in company, in affairs, and in their pleasures.\" So in the very town where Descartes had been schooled, he set aside Descartes's own test of truth, the clear and distinct idea. Another Scot, Thomas Reid, answered Hume in 1764 with the beliefs of common sense."
+    },
+    "why": "about 120 years"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem tells of cheap living and of Descartes's town, which leads towards Descartes's own answer. Say what Hume set out to do: to study the mind as Newton had studied nature, against thinkers who spun systems out of their own heads."
+  },
+  "check": {
+   "of": "d8812e21c37f",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/David_Hume",
+    "https://assets.cambridge.org/97805218/43409/excerpt/9780521843409_excerpt.pdf"
    ]
   }
  }

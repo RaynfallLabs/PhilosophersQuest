@@ -136,80 +136,6 @@
    ]
   }
  },
- "2826bb51de": {
-  "first": {
-   "question": "John Locke studied medicine, learned chemistry from Robert Boyle and was elected to the Royal Society, England's society of men of science, in 1668. His Essay Concerning Human Understanding came out about two years after Isaac Newton's Principia. In its opening letter Locke wrote that not everyone could hope to be a Boyle. How did he describe his own part beside such men?",
-   "answer": "An under-labourer, clearing rubbish off the road to knowledge",
-   "choices": [
-    "A midwife, helping other men bring their own ideas to birth",
-    "A tuner of instruments, so that better hands may play on them",
-    "An under-labourer, clearing rubbish off the road to knowledge",
-    "A builder who pulls his own house down to raise it up anew"
-   ],
-   "context": "In the 'Epistle to the Reader' (1689) Locke named 'the great Huygenius and the incomparable Mr. Newton' among the master-builders of his age, and wrote that 'it is ambition enough to be employed as an under-labourer in clearing the ground a little, and removing some of the rubbish that lies in the way to knowledge.' Socrates called himself a midwife of other men's ideas in Plato's Theaetetus, Francis Bacon said he had been 'content to tune the instruments of the Muses, that they may play that have better hands', and René Descartes likened himself to a man who takes down his own house to build it anew."
-  },
-  "first_hash": "4e724c3bc6",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "4e724c3bc6",
-    "was": {
-     "question": "John Locke studied medicine, learned chemistry from Robert Boyle and was elected to the Royal Society, England's society of men of science, in 1668. His Essay Concerning Human Understanding came out about two years after Isaac Newton's Principia. In its opening letter Locke wrote that not everyone could hope to be a Boyle. How did he describe his own part beside such men?",
-     "answer": "An under-labourer, clearing rubbish off the road to knowledge",
-     "choices": [
-      "A midwife, helping other men bring their own ideas to birth",
-      "A tuner of instruments, so that better hands may play on them",
-      "An under-labourer, clearing rubbish off the road to knowledge",
-      "A builder who pulls his own house down to raise it up anew"
-     ],
-     "context": "In the 'Epistle to the Reader' (1689) Locke named 'the great Huygenius and the incomparable Mr. Newton' among the master-builders of his age, and wrote that 'it is ambition enough to be employed as an under-labourer in clearing the ground a little, and removing some of the rubbish that lies in the way to knowledge.' Socrates called himself a midwife of other men's ideas in Plato's Theaetetus, Francis Bacon said he had been 'content to tune the instruments of the Muses, that they may play that have better hands', and René Descartes likened himself to a man who takes down his own house to build it anew."
-    },
-    "why": "The midwife and the tuner were modest helpers too: the stem now says what the Essay is about and what blocked the scientists, and all four choices are jobs on one building site, three of them Descartes's."
-   },
-   {
-    "round": "q25",
-    "from": "962e3f6f27",
-    "was": {
-     "question": "John Locke was an English philosopher, and some of the greatest scientists of the 1600s were his friends. His own book, An Essay Concerning Human Understanding, asks what the mind can know and what it cannot. In its opening letter he called men such as Robert Boyle and Isaac Newton \"master-builders,\" whose works would last for ages. Yet knowledge would be much further along, he said, if learned men had not filled the sciences with long, strange words that meant little or nothing. Not everyone could hope to be a Boyle, he wrote, and he asked for only a small job beside the master-builders. What was it?",
-     "answer": "Clearing the ground and carting off the rubbish, as a laborer does",
-     "choices": [
-      "Clearing the ground and carting off the rubbish, as a laborer does",
-      "Drawing the plan that all the others follow, as an architect does",
-      "Laying a firm foundation under the whole, as a mason does",
-      "Pulling his own house down to build it anew, as an owner may"
-     ],
-     "context": "It was \"ambition enough,\" Locke wrote, \"to be employed as an under-labourer in clearing the ground a little, and removing some of the rubbish that lies in the way to knowledge.\" The rubbish was the \"frivolous use of uncouth, affected, or unintelligible terms,\" hard words that people mistook for deep learning. He gave a whole part of the Essay, its Third Book, to words and how they go wrong. René Descartes had wanted a bigger job. He praised the town that a single architect plans, looked for new foundations for all that he believed, and compared himself to a man who takes down his own house to build it anew."
-    },
-    "why": "Locke says hard, not long"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The midwife and the tuner are modest helpers too, so three choices fit. Say what the Essay is about (what the human mind can and cannot know) and what Locke thought blocked the scientists: fuzzy words and grand talk that meant nothing. Then the labourer who clears the way fits and the others do not."
-  },
-  "check": {
-   "of": "f56841db07ce",
-   "round": "k9",
-   "verdict": "pass",
-   "why": "",
-   "note": "Only the card: British spelling.",
-   "sources": [
-    "https://www.gutenberg.org/files/10615/10615-h/10615-h.htm"
-   ],
-   "fix": [
-    [
-     "card: such as colours, sounds",
-     "such as colors, sounds",
-     "American spelling"
-    ],
-    [
-     "card: outside the mind than colour.",
-     "outside the mind than color.",
-     "American spelling"
-    ]
-   ]
-  }
- },
  "4269690940": {
   "first": {
    "question": "George Berkeley held that the trees in a park are ideas, and that an idea can exist only in a mind that perceives it. What did he say becomes of the trees when no person is there to see them?",
@@ -328,6 +254,80 @@
    "verdict": "pass",
    "why": "",
    "sources": []
+  }
+ },
+ "2826bb51de": {
+  "first": {
+   "question": "John Locke studied medicine, learned chemistry from Robert Boyle and was elected to the Royal Society, England's society of men of science, in 1668. His Essay Concerning Human Understanding came out about two years after Isaac Newton's Principia. In its opening letter Locke wrote that not everyone could hope to be a Boyle. How did he describe his own part beside such men?",
+   "answer": "An under-labourer, clearing rubbish off the road to knowledge",
+   "choices": [
+    "A midwife, helping other men bring their own ideas to birth",
+    "A tuner of instruments, so that better hands may play on them",
+    "An under-labourer, clearing rubbish off the road to knowledge",
+    "A builder who pulls his own house down to raise it up anew"
+   ],
+   "context": "In the 'Epistle to the Reader' (1689) Locke named 'the great Huygenius and the incomparable Mr. Newton' among the master-builders of his age, and wrote that 'it is ambition enough to be employed as an under-labourer in clearing the ground a little, and removing some of the rubbish that lies in the way to knowledge.' Socrates called himself a midwife of other men's ideas in Plato's Theaetetus, Francis Bacon said he had been 'content to tune the instruments of the Muses, that they may play that have better hands', and René Descartes likened himself to a man who takes down his own house to build it anew."
+  },
+  "first_hash": "4e724c3bc6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4e724c3bc6",
+    "was": {
+     "question": "John Locke studied medicine, learned chemistry from Robert Boyle and was elected to the Royal Society, England's society of men of science, in 1668. His Essay Concerning Human Understanding came out about two years after Isaac Newton's Principia. In its opening letter Locke wrote that not everyone could hope to be a Boyle. How did he describe his own part beside such men?",
+     "answer": "An under-labourer, clearing rubbish off the road to knowledge",
+     "choices": [
+      "A midwife, helping other men bring their own ideas to birth",
+      "A tuner of instruments, so that better hands may play on them",
+      "An under-labourer, clearing rubbish off the road to knowledge",
+      "A builder who pulls his own house down to raise it up anew"
+     ],
+     "context": "In the 'Epistle to the Reader' (1689) Locke named 'the great Huygenius and the incomparable Mr. Newton' among the master-builders of his age, and wrote that 'it is ambition enough to be employed as an under-labourer in clearing the ground a little, and removing some of the rubbish that lies in the way to knowledge.' Socrates called himself a midwife of other men's ideas in Plato's Theaetetus, Francis Bacon said he had been 'content to tune the instruments of the Muses, that they may play that have better hands', and René Descartes likened himself to a man who takes down his own house to build it anew."
+    },
+    "why": "The midwife and the tuner were modest helpers too: the stem now says what the Essay is about and what blocked the scientists, and all four choices are jobs on one building site, three of them Descartes's."
+   },
+   {
+    "round": "q25",
+    "from": "962e3f6f27",
+    "was": {
+     "question": "John Locke was an English philosopher, and some of the greatest scientists of the 1600s were his friends. His own book, An Essay Concerning Human Understanding, asks what the mind can know and what it cannot. In its opening letter he called men such as Robert Boyle and Isaac Newton \"master-builders,\" whose works would last for ages. Yet knowledge would be much further along, he said, if learned men had not filled the sciences with long, strange words that meant little or nothing. Not everyone could hope to be a Boyle, he wrote, and he asked for only a small job beside the master-builders. What was it?",
+     "answer": "Clearing the ground and carting off the rubbish, as a laborer does",
+     "choices": [
+      "Clearing the ground and carting off the rubbish, as a laborer does",
+      "Drawing the plan that all the others follow, as an architect does",
+      "Laying a firm foundation under the whole, as a mason does",
+      "Pulling his own house down to build it anew, as an owner may"
+     ],
+     "context": "It was \"ambition enough,\" Locke wrote, \"to be employed as an under-labourer in clearing the ground a little, and removing some of the rubbish that lies in the way to knowledge.\" The rubbish was the \"frivolous use of uncouth, affected, or unintelligible terms,\" hard words that people mistook for deep learning. He gave a whole part of the Essay, its Third Book, to words and how they go wrong. René Descartes had wanted a bigger job. He praised the town that a single architect plans, looked for new foundations for all that he believed, and compared himself to a man who takes down his own house to build it anew."
+    },
+    "why": "Locke says hard, not long"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The midwife and the tuner are modest helpers too, so three choices fit. Say what the Essay is about (what the human mind can and cannot know) and what Locke thought blocked the scientists: fuzzy words and grand talk that meant nothing. Then the labourer who clears the way fits and the others do not."
+  },
+  "check": {
+   "of": "a2370cebde38",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "Only the card: British spelling.",
+   "sources": [
+    "https://www.gutenberg.org/files/10615/10615-h/10615-h.htm"
+   ],
+   "fix": [
+    [
+     "card: such as colours, sounds",
+     "such as colors, sounds",
+     "American spelling"
+    ],
+    [
+     "card: outside the mind than colour.",
+     "outside the mind than color.",
+     "American spelling"
+    ]
+   ]
   }
  }
 }

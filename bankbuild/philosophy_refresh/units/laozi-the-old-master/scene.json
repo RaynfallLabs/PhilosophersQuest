@@ -1,27 +1,4 @@
 {
- "75ead31bb7": {
-  "retell": "Laozi's book has 81 short chapters in two parts, and its name says what it teaches. What does the name mean?",
-  "guessed": [
-   "who Laozi was and when",
-   "that jing means a classic book"
-  ],
-  "could_be": [
-   "The Book of the Way and Its Power (or Virtue)",
-   "The Book of Heaven and Earth",
-   "The Book of Changes",
-   "The Book of Peace"
-  ],
-  "fits": {
-   "The Classic of Filial Piety": "no, nothing of dao in it",
-   "The Classic of Mountains and Seas": "no",
-   "The Spring and Autumn Annals": "no, that names a history, and the stem says the name tells what the book teaches",
-   "The Classic of the Way and Virtue": "yes, dao is the Way"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b18"
- },
  "2cdbc94d39": {
   "retell": "Laozi's book says people want to be bold, spend freely and come first, and that this ends in death; he instead holds three precious things.",
   "guessed": [
@@ -106,27 +83,6 @@
   "needs": "",
   "batch": "r3_b01"
  },
- "aacb4969f2": {
-  "retell": "Laozi says the source of all things was there before Heaven and Earth, has no name and cannot be told in words; which line is from his book?",
-  "guessed": [
-   "That the source is called the Tao, or the Way"
-  ],
-  "could_be": [
-   "The Tao that can be told is not the eternal Tao",
-   "He who knows does not speak",
-   "The nameless is the beginning of Heaven and Earth"
-  ],
-  "fits": {
-   "Learning without thought is labour lost; thought without learning is perilous.": "no, because it is about study, not about a thing no words can tell",
-   "One who knows does not speak; one who speaks does not know.": "could be: it fits a source that no words can tell",
-   "In language it is simply required that it convey the meaning.": "no, because it says that words can do their job",
-   "Without knowing the force of words, it is impossible to know men.": "no, because it trusts in words"
-  },
-  "left_asking": "Then why did he write a book? (A joke more than a hole.)",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r3_b01"
- },
  "fa6534c006": {
   "retell": "Laozi's book says things go best when not forced, ranks four rulers, and says that under the best one people think things came about by themselves; what else is said of him?",
   "guessed": [
@@ -167,26 +123,6 @@
    "Learn the old ceremonies by heart and keep them": "no, because Laozi says that only dead men's words are left of them"
   },
   "left_asking": "What had the young man done that looked proud? (The merchant who looks poor carries the point well enough.)",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r3_b01"
- },
- "273cd6c001": {
-  "retell": "In a warlike age Laozi's book speaks of a harder fight with no soldiers and no enemy; which line is from it?",
-  "guessed": [
-   "That the fight is with oneself"
-  ],
-  "could_be": [
-   "He who conquers himself is mighty",
-   "The soft overcomes the hard"
-  ],
-  "fits": {
-   "He who overcomes others is strong; he who overcomes himself is mighty.": "could be: the harder fight with no enemy is with oneself",
-   "When I walk along with two others, they may serve me as my teachers.": "no, because it is about learning, not a fight",
-   "All warfare is based on deception.": "no, because it is about war with an enemy",
-   "Some labour with their minds, and some labour with their strength.": "no, because it is about work"
-  },
-  "left_asking": "none",
   "verdict": "clear",
   "needs": "",
   "batch": "r3_b01"
@@ -232,5 +168,69 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r6_b02"
+ },
+ "aacb4969f2": {
+  "retell": "Laozi says the source of all things was there before Heaven and Earth, has no name and cannot be told in words; which line is from his book?",
+  "guessed": [
+   "That the source is called the Tao, or the Way"
+  ],
+  "could_be": [
+   "The Tao that can be told is not the eternal Tao",
+   "He who knows does not speak",
+   "The nameless is the beginning of Heaven and Earth"
+  ],
+  "fits": {
+   "Learning without thought is labor lost; thought without learning is perilous.": "no, because it is about study, not about a thing no words can tell",
+   "One who knows does not speak; one who speaks does not know.": "could be: it fits a source that no words can tell",
+   "In language it is simply required that it convey the meaning.": "no, because it says that words can do their job",
+   "Without knowing the force of words, it is impossible to know men.": "no, because it trusts in words"
+  },
+  "left_asking": "Then why did he write a book? (A joke more than a hole.)",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r3_b01"
+ },
+ "75ead31bb7": {
+  "retell": "Laozi's book has 81 short chapters in two parts, and its name says what it teaches. What does the name mean?",
+  "guessed": [
+   "who Laozi was and when",
+   "that jing means a classic book"
+  ],
+  "could_be": [
+   "The Book of the Way and Its Power (or Virtue)",
+   "The Book of Heaven and Earth",
+   "The Book of Changes",
+   "The Book of Peace"
+  ],
+  "fits": {
+   "The Classic of Filial Piety": "no, nothing of dao in it",
+   "The Classic of Mountains and Seas": "no",
+   "The Spring and Autumn Annals": "no, that names a history, and the stem says the name tells what the book teaches",
+   "The Classic of the Way and Virtue": "yes, dao is the Way"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b18"
+ },
+ "273cd6c001": {
+  "retell": "In a warlike age Laozi's book speaks of a harder fight with no soldiers and no enemy; which line is from it?",
+  "guessed": [
+   "That the fight is with oneself"
+  ],
+  "could_be": [
+   "He who conquers himself is mighty",
+   "The soft overcomes the hard"
+  ],
+  "fits": {
+   "He who overcomes others is strong; he who overcomes himself is mighty.": "could be: the harder fight with no enemy is with oneself",
+   "When I walk along with two others, they may serve me as my teachers.": "no, because it is about learning, not a fight",
+   "All warfare is based on deception.": "no, because it is about war with an enemy",
+   "Some labor with their minds, and some labor with their strength.": "no, because it is about work"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r3_b01"
  }
 }

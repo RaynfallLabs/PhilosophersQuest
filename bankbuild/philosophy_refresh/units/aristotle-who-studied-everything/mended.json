@@ -93,52 +93,6 @@
    ]
   }
  },
- "d0b7d92262": {
-  "first": {
-   "question": "Aristotle wrote a book about poetry and plays, called the Poetics. Which line did he write in it?",
-   "answer": "A whole is that which has a beginning, a middle, and an end.",
-   "choices": [
-    "A whole is that which has a beginning, a middle, and an end.",
-    "There is from of old a quarrel between philosophy and poetry.",
-    "We know how to speak many false things as though they were true.",
-    "I consider and define all poetry as speech with metre."
-   ],
-   "context": "In the Poetics Aristotle wrote that a tragedy must show one complete action, and that a whole has a beginning, a middle and an end, as every good story still does. Plato wrote of the old quarrel between philosophy and poetry in his Republic, the Muses boast of telling false things that seem true in Hesiod's Theogony, and Gorgias, a teacher of speech-making, called all poetry speech with metre."
-  },
-  "first_hash": "dee1543327",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "dee1543327",
-    "was": {
-     "question": "Aristotle wrote a book about poetry and plays, called the Poetics. Which line did he write in it?",
-     "answer": "A whole is that which has a beginning, a middle, and an end.",
-     "choices": [
-      "A whole is that which has a beginning, a middle, and an end.",
-      "There is from of old a quarrel between philosophy and poetry.",
-      "We know how to speak many false things as though they were true.",
-      "I consider and define all poetry as speech with metre."
-     ],
-     "context": "In the Poetics Aristotle wrote that a tragedy must show one complete action, and that a whole has a beginning, a middle and an end, as every good story still does. Plato wrote of the old quarrel between philosophy and poetry in his Republic, the Muses boast of telling false things that seem true in Hesiod's Theogony, and Gorgias, a teacher of speech-making, called all poetry speech with metre."
-    },
-    "why": "All four lines are about poetry and nothing chose between them: the stem now says that the line comes from the part on how a play's story is built."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four lines are about poetry, and 'I define all poetry as speech with metre' is just what I would look for in such a book. Say what the book does: he asks how a good tragedy is put together, and says that its events must follow one from another and not start or stop just anywhere. Then ask for his line, or give the line and ask what he was talking about."
-  },
-  "check": {
-   "of": "98ac607f1209",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://classics.mit.edu/Aristotle/poetics.1.1.html"
-   ]
-  }
- },
  "af97474be5": {
   "first": {
    "question": "Aristotle's book On the Heavens is about the sky above the Earth. What did he teach in it that the stars and planets are made of?",
@@ -368,6 +322,52 @@
    "note": "",
    "sources": [
     "https://austria-forum.org/web-books/en/completearistotle00enisds/001464"
+   ]
+  }
+ },
+ "d0b7d92262": {
+  "first": {
+   "question": "Aristotle wrote a book about poetry and plays, called the Poetics. Which line did he write in it?",
+   "answer": "A whole is that which has a beginning, a middle, and an end.",
+   "choices": [
+    "A whole is that which has a beginning, a middle, and an end.",
+    "There is from of old a quarrel between philosophy and poetry.",
+    "We know how to speak many false things as though they were true.",
+    "I consider and define all poetry as speech with metre."
+   ],
+   "context": "In the Poetics Aristotle wrote that a tragedy must show one complete action, and that a whole has a beginning, a middle and an end, as every good story still does. Plato wrote of the old quarrel between philosophy and poetry in his Republic, the Muses boast of telling false things that seem true in Hesiod's Theogony, and Gorgias, a teacher of speech-making, called all poetry speech with metre."
+  },
+  "first_hash": "dee1543327",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dee1543327",
+    "was": {
+     "question": "Aristotle wrote a book about poetry and plays, called the Poetics. Which line did he write in it?",
+     "answer": "A whole is that which has a beginning, a middle, and an end.",
+     "choices": [
+      "A whole is that which has a beginning, a middle, and an end.",
+      "There is from of old a quarrel between philosophy and poetry.",
+      "We know how to speak many false things as though they were true.",
+      "I consider and define all poetry as speech with metre."
+     ],
+     "context": "In the Poetics Aristotle wrote that a tragedy must show one complete action, and that a whole has a beginning, a middle and an end, as every good story still does. Plato wrote of the old quarrel between philosophy and poetry in his Republic, the Muses boast of telling false things that seem true in Hesiod's Theogony, and Gorgias, a teacher of speech-making, called all poetry speech with metre."
+    },
+    "why": "All four lines are about poetry and nothing chose between them: the stem now says that the line comes from the part on how a play's story is built."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four lines are about poetry, and 'I define all poetry as speech with metre' is just what I would look for in such a book. Say what the book does: he asks how a good tragedy is put together, and says that its events must follow one from another and not start or stop just anywhere. Then ask for his line, or give the line and ask what he was talking about."
+  },
+  "check": {
+   "of": "4c4a733a4edc",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/poetics.1.1.html"
    ]
   }
  }

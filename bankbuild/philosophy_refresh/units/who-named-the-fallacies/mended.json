@@ -89,51 +89,6 @@
    ]
   }
  },
- "1300c98524": {
-  "first": {
-   "question": "Arthur Schopenhauer wrote in The Art of Being Right that if people were 'thoroughly honourable,' a debate would have no aim for them but the discovery of truth, whichever side it favoured. What did he blame for their caring more about winning?",
-   "answer": "Vanity, which cannot bear to admit having been wrong",
-   "choices": [
-    "Vanity, which cannot bear to admit having been wrong",
-    "Love of money, which pays those who only seem wise",
-    "Self-interest, which gains when things stay as they are",
-    "Habits of mind, picked up from schooling and books"
-   ],
-   "context": "Schopenhauer wrote: \"If human nature were not base, but thoroughly honourable,\" truth would be the only aim, but \"Our innate vanity, which is particularly sensitive in reference to our intellectual powers, will not suffer us to allow that our first position was wrong and our adversary's right.\" Money was Aristotle's charge against the sophists, self-interest Jeremy Bentham's against his opponents, and schooling and reading are among the sources of Francis Bacon's \"Idols of the Cave\"."
-  },
-  "first_hash": "597b64bd6f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "597b64bd6f",
-    "was": {
-     "question": "Arthur Schopenhauer wrote in The Art of Being Right that if people were 'thoroughly honourable,' a debate would have no aim for them but the discovery of truth, whichever side it favoured. What did he blame for their caring more about winning?",
-     "answer": "Vanity, which cannot bear to admit having been wrong",
-     "choices": [
-      "Vanity, which cannot bear to admit having been wrong",
-      "Love of money, which pays those who only seem wise",
-      "Self-interest, which gains when things stay as they are",
-      "Habits of mind, picked up from schooling and books"
-     ],
-     "context": "Schopenhauer wrote: \"If human nature were not base, but thoroughly honourable,\" truth would be the only aim, but \"Our innate vanity, which is particularly sensitive in reference to our intellectual powers, will not suffer us to allow that our first position was wrong and our adversary's right.\" Money was Aristotle's charge against the sophists, self-interest Jeremy Bentham's against his opponents, and schooling and reading are among the sources of Francis Bacon's \"Idols of the Cave\"."
-    },
-    "why": "Neither the man nor the book was placed, and the quarrel was missing: told Schopenhauer's own picture of the man who sees his mistake and argues on, which leaves only vanity."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place Schopenhauer (a German philosopher of the 1800s with a low opinion of people) and the book (a list of tricks for winning arguments). Say that he means ordinary people who gain nothing by winning, so that self-interest and money fall away."
-  },
-  "check": {
-   "of": "fa34058c731e",
-   "round": "k15",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.gutenberg.org/cache/epub/10731/pg10731-images.html"
-   ]
-  }
- },
  "3ab28be975": {
   "first": {
    "question": "John Locke described four kinds of argument in his Essay Concerning Human Understanding (1690). Of one of them he wrote, 'This is already known under the name of argumentum ad hominem.' What did that name mean to Locke?",
@@ -332,6 +287,51 @@
    "sources": [
     "https://classics.mit.edu/Aristotle/sophist_refut.1.1.html",
     "bankbuild/philosophy_refresh/units/who-named-the-fallacies/facts.md"
+   ]
+  }
+ },
+ "539df41014": {
+  "first": {
+   "question": "Arthur Schopenhauer wrote in The Art of Being Right that if people were 'thoroughly honourable,' a debate would have no aim for them but the discovery of truth, whichever side it favoured. What did he blame for their caring more about winning?",
+   "answer": "Vanity, which cannot bear to admit having been wrong",
+   "choices": [
+    "Vanity, which cannot bear to admit having been wrong",
+    "Love of money, which pays those who only seem wise",
+    "Self-interest, which gains when things stay as they are",
+    "Habits of mind, picked up from schooling and books"
+   ],
+   "context": "Schopenhauer wrote: \"If human nature were not base, but thoroughly honourable,\" truth would be the only aim, but \"Our innate vanity, which is particularly sensitive in reference to our intellectual powers, will not suffer us to allow that our first position was wrong and our adversary's right.\" Money was Aristotle's charge against the sophists, self-interest Jeremy Bentham's against his opponents, and schooling and reading are among the sources of Francis Bacon's \"Idols of the Cave\"."
+  },
+  "first_hash": "597b64bd6f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "597b64bd6f",
+    "was": {
+     "question": "Arthur Schopenhauer wrote in The Art of Being Right that if people were 'thoroughly honourable,' a debate would have no aim for them but the discovery of truth, whichever side it favoured. What did he blame for their caring more about winning?",
+     "answer": "Vanity, which cannot bear to admit having been wrong",
+     "choices": [
+      "Vanity, which cannot bear to admit having been wrong",
+      "Love of money, which pays those who only seem wise",
+      "Self-interest, which gains when things stay as they are",
+      "Habits of mind, picked up from schooling and books"
+     ],
+     "context": "Schopenhauer wrote: \"If human nature were not base, but thoroughly honourable,\" truth would be the only aim, but \"Our innate vanity, which is particularly sensitive in reference to our intellectual powers, will not suffer us to allow that our first position was wrong and our adversary's right.\" Money was Aristotle's charge against the sophists, self-interest Jeremy Bentham's against his opponents, and schooling and reading are among the sources of Francis Bacon's \"Idols of the Cave\"."
+    },
+    "why": "Neither the man nor the book was placed, and the quarrel was missing: told Schopenhauer's own picture of the man who sees his mistake and argues on, which leaves only vanity."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Schopenhauer (a German philosopher of the 1800s with a low opinion of people) and the book (a list of tricks for winning arguments). Say that he means ordinary people who gain nothing by winning, so that self-interest and money fall away."
+  },
+  "check": {
+   "of": "d5865423c761",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/10731/pg10731-images.html"
    ]
   }
  }

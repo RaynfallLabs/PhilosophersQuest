@@ -181,52 +181,6 @@
    ]
   }
  },
- "2e12562b75": {
-  "first": {
-   "question": "Plato, Herodotus, Thucydides and Aristotle each left a line on who should hold power in a state. Aristotle wrote his in the lectures he gave at his own school in Athens, the Lyceum, after comparing the constitutions of many cities. Which line did Aristotle write?",
-   "answer": "The best political community is formed by citizens of the middle class.",
-   "choices": [
-    "The best political community is formed by citizens of the middle class.",
-    "Until philosophers are kings, ... cities will never have rest from their evils.",
-    "The rule of the many ... has, in the first place, the fairest of names, to wit, isonomy.",
-    "Its administration favours the many instead of the few; this is why it is called a democracy."
-   ],
-   "context": "Aristotle wrote it in Politics IV.11 (Jowett): where some have much and others nothing, the city splits into those who despise and those who envy, while a large middle class holds it steady. The philosopher-kings are Plato's in the Republic, the rule of the many with 'the fairest of names', isonomy, equality under the law, is Otanes's case in the Persian nobles' debate in Herodotus, and the city named for the many is Athens in Pericles's funeral speech in Thucydides."
-  },
-  "first_hash": "cb02ad7463",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "cb02ad7463",
-    "was": {
-     "question": "Plato, Herodotus, Thucydides and Aristotle each left a line on who should hold power in a state. Aristotle wrote his in the lectures he gave at his own school in Athens, the Lyceum, after comparing the constitutions of many cities. Which line did Aristotle write?",
-     "answer": "The best political community is formed by citizens of the middle class.",
-     "choices": [
-      "The best political community is formed by citizens of the middle class.",
-      "Until philosophers are kings, ... cities will never have rest from their evils.",
-      "The rule of the many ... has, in the first place, the fairest of names, to wit, isonomy.",
-      "Its administration favours the many instead of the few; this is why it is called a democracy."
-     ],
-     "context": "Aristotle wrote it in Politics IV.11 (Jowett): where some have much and others nothing, the city splits into those who despise and those who envy, while a large middle class holds it steady. The philosopher-kings are Plato's in the Republic, the rule of the many with 'the fairest of names', isonomy, equality under the law, is Otanes's case in the Persian nobles' debate in Herodotus, and the city named for the many is Athens in Pericles's funeral speech in Thucydides."
-    },
-    "why": "Comparing constitutions did not tell which line was his. The stem now says what he saw in the cities, rich and poor at war over power, and what he was looking for."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what he saw when he compared the cities: the rich and the poor were forever fighting over who should rule, and each side ruled for itself. Comparing constitutions does not by itself tell which line is his."
-  },
-  "check": {
-   "of": "54521bb6da5c",
-   "round": "k14",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "http://classics.mit.edu/Aristotle/politics.4.four.html",
-    "https://en.wikisource.org/wiki/History_of_Herodotus/Book_3"
-   ]
-  }
- },
  "2aae70d82c": {
   "first": {
    "question": "Plato grew up in Athens during its long war with Sparta. When Sparta won, it set up the rule of the Thirty, whose leaders included Plato's kinsman Critias, an admirer of Sparta. In the Republic, Plato ranked five kinds of city, from the one he wished for down to the worst. Where did he place a city like Sparta, ruled by soldiers who love honour?",
@@ -362,6 +316,52 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Politeia",
     "https://en.wikipedia.org/wiki/Constitution_of_the_Lacedaemonians"
+   ]
+  }
+ },
+ "2e12562b75": {
+  "first": {
+   "question": "Plato, Herodotus, Thucydides and Aristotle each left a line on who should hold power in a state. Aristotle wrote his in the lectures he gave at his own school in Athens, the Lyceum, after comparing the constitutions of many cities. Which line did Aristotle write?",
+   "answer": "The best political community is formed by citizens of the middle class.",
+   "choices": [
+    "The best political community is formed by citizens of the middle class.",
+    "Until philosophers are kings, ... cities will never have rest from their evils.",
+    "The rule of the many ... has, in the first place, the fairest of names, to wit, isonomy.",
+    "Its administration favours the many instead of the few; this is why it is called a democracy."
+   ],
+   "context": "Aristotle wrote it in Politics IV.11 (Jowett): where some have much and others nothing, the city splits into those who despise and those who envy, while a large middle class holds it steady. The philosopher-kings are Plato's in the Republic, the rule of the many with 'the fairest of names', isonomy, equality under the law, is Otanes's case in the Persian nobles' debate in Herodotus, and the city named for the many is Athens in Pericles's funeral speech in Thucydides."
+  },
+  "first_hash": "cb02ad7463",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cb02ad7463",
+    "was": {
+     "question": "Plato, Herodotus, Thucydides and Aristotle each left a line on who should hold power in a state. Aristotle wrote his in the lectures he gave at his own school in Athens, the Lyceum, after comparing the constitutions of many cities. Which line did Aristotle write?",
+     "answer": "The best political community is formed by citizens of the middle class.",
+     "choices": [
+      "The best political community is formed by citizens of the middle class.",
+      "Until philosophers are kings, ... cities will never have rest from their evils.",
+      "The rule of the many ... has, in the first place, the fairest of names, to wit, isonomy.",
+      "Its administration favours the many instead of the few; this is why it is called a democracy."
+     ],
+     "context": "Aristotle wrote it in Politics IV.11 (Jowett): where some have much and others nothing, the city splits into those who despise and those who envy, while a large middle class holds it steady. The philosopher-kings are Plato's in the Republic, the rule of the many with 'the fairest of names', isonomy, equality under the law, is Otanes's case in the Persian nobles' debate in Herodotus, and the city named for the many is Athens in Pericles's funeral speech in Thucydides."
+    },
+    "why": "Comparing constitutions did not tell which line was his. The stem now says what he saw in the cities, rich and poor at war over power, and what he was looking for."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what he saw when he compared the cities: the rich and the poor were forever fighting over who should rule, and each side ruled for itself. Comparing constitutions does not by itself tell which line is his."
+  },
+  "check": {
+   "of": "b0b6bcb40040",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "http://classics.mit.edu/Aristotle/politics.4.four.html",
+    "https://en.wikisource.org/wiki/History_of_Herodotus/Book_3"
    ]
   }
  }

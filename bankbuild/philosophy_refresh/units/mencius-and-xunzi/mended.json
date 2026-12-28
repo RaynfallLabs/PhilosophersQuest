@@ -186,55 +186,6 @@
    ]
   }
  },
- "6ae807ad1d": {
-  "first": {
-   "question": "Mencius grew up in Zou, a small state near Lu, the homeland of Confucius, and he was later honoured as the Second Sage, next after Confucius. By the historian Sima Qian's account, from whom did Mencius learn Confucius's way?",
-   "answer": "From the students of Confucius's grandson Zisi",
-   "choices": [
-    "From Confucius himself, in his last years in Lu",
-    "From the students of Confucius's grandson Zisi",
-    "From Xunzi, at the Jixia Academy in the state of Qi",
-    "From Laozi, keeper of the archives at the Zhou court"
-   ],
-   "context": "Sima Qian wrote that Mencius \"received his schooling from the disciples of Zisi\", Confucius's grandson; Confucius had died about a century before Mencius was born. Xunzi was born some sixty years after Mencius, and by Sima Qian's story it was Confucius, not Mencius, who went to Laozi to ask about the ancient ceremonies."
-  },
-  "first_hash": "b02fcfc5b1",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b02fcfc5b1",
-    "was": {
-     "question": "Mencius grew up in Zou, a small state near Lu, the homeland of Confucius, and he was later honoured as the Second Sage, next after Confucius. By the historian Sima Qian's account, from whom did Mencius learn Confucius's way?",
-     "answer": "From the students of Confucius's grandson Zisi",
-     "choices": [
-      "From Confucius himself, in his last years in Lu",
-      "From the students of Confucius's grandson Zisi",
-      "From Xunzi, at the Jixia Academy in the state of Qi",
-      "From Laozi, keeper of the archives at the Zhou court"
-     ],
-     "context": "Sima Qian wrote that Mencius \"received his schooling from the disciples of Zisi\", Confucius's grandson; Confucius had died about a century before Mencius was born. Xunzi was born some sixty years after Mencius, and by Sima Qian's story it was Confucius, not Mencius, who went to Laozi to ask about the ancient ceremonies."
-    },
-    "why": "The stem put him near Confucius's home and gave no dates, so Confucius himself fitted best: it now says that Confucius had been dead for a century, and the choices are two men of Confucius's own lifetime, a rival school and the grandson's students, so that a reader can count the years."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem puts him near Confucius's home and calls him next after Confucius, so learning from Confucius himself fits best. Say that Mencius was born about a hundred years after Confucius died."
-  },
-  "check": {
-   "of": "699bf8238ee2",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://zh.wikisource.org/wiki/史記/卷074",
-    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter08",
-    "https://en.wikipedia.org/wiki/Kong_Li",
-    "https://grokipedia.com/page/Yan_Hui"
-   ]
-  }
- },
  "99c2f31fce": {
   "first": {
    "question": "Mencius and Xunzi disagreed about human nature, yet both accepted an old saying that any ordinary person can become a sage, as good as the great kings of old. How did Xunzi say an ordinary person could get there?",
@@ -279,6 +230,55 @@
    "sources": [
     "https://zh.wikisource.org/wiki/荀子/性惡篇",
     "https://plato.stanford.edu/entries/xunzi/"
+   ]
+  }
+ },
+ "6ae807ad1d": {
+  "first": {
+   "question": "Mencius grew up in Zou, a small state near Lu, the homeland of Confucius, and he was later honoured as the Second Sage, next after Confucius. By the historian Sima Qian's account, from whom did Mencius learn Confucius's way?",
+   "answer": "From the students of Confucius's grandson Zisi",
+   "choices": [
+    "From Confucius himself, in his last years in Lu",
+    "From the students of Confucius's grandson Zisi",
+    "From Xunzi, at the Jixia Academy in the state of Qi",
+    "From Laozi, keeper of the archives at the Zhou court"
+   ],
+   "context": "Sima Qian wrote that Mencius \"received his schooling from the disciples of Zisi\", Confucius's grandson; Confucius had died about a century before Mencius was born. Xunzi was born some sixty years after Mencius, and by Sima Qian's story it was Confucius, not Mencius, who went to Laozi to ask about the ancient ceremonies."
+  },
+  "first_hash": "b02fcfc5b1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b02fcfc5b1",
+    "was": {
+     "question": "Mencius grew up in Zou, a small state near Lu, the homeland of Confucius, and he was later honoured as the Second Sage, next after Confucius. By the historian Sima Qian's account, from whom did Mencius learn Confucius's way?",
+     "answer": "From the students of Confucius's grandson Zisi",
+     "choices": [
+      "From Confucius himself, in his last years in Lu",
+      "From the students of Confucius's grandson Zisi",
+      "From Xunzi, at the Jixia Academy in the state of Qi",
+      "From Laozi, keeper of the archives at the Zhou court"
+     ],
+     "context": "Sima Qian wrote that Mencius \"received his schooling from the disciples of Zisi\", Confucius's grandson; Confucius had died about a century before Mencius was born. Xunzi was born some sixty years after Mencius, and by Sima Qian's story it was Confucius, not Mencius, who went to Laozi to ask about the ancient ceremonies."
+    },
+    "why": "The stem put him near Confucius's home and gave no dates, so Confucius himself fitted best: it now says that Confucius had been dead for a century, and the choices are two men of Confucius's own lifetime, a rival school and the grandson's students, so that a reader can count the years."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem puts him near Confucius's home and calls him next after Confucius, so learning from Confucius himself fits best. Say that Mencius was born about a hundred years after Confucius died."
+  },
+  "check": {
+   "of": "7de85e8b4ce4",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://zh.wikisource.org/wiki/史記/卷074",
+    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter08",
+    "https://en.wikipedia.org/wiki/Kong_Li",
+    "https://grokipedia.com/page/Yan_Hui"
    ]
   }
  }

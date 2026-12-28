@@ -185,52 +185,6 @@
    ]
   }
  },
- "245f48f6cd": {
-  "first": {
-   "question": "In Plato's dialogue the Meno, Socrates draws squares on the ground for a slave boy who has never studied geometry. By asking him one question after another, Socrates leads the boy to find how to draw a square twice the size of the first. What did Socrates say the boy had been doing?",
-   "answer": "Remembering what his soul knew before he was born",
-   "choices": [
-    "Learning from the shapes his eyes saw on the ground",
-    "Being taught by Socrates, whose questions led him on",
-    "Finding an answer true for him because it seemed so",
-    "Remembering what his soul knew before he was born"
-   ],
-   "context": "Socrates says in the Meno that the soul \"having been born again many times\" has seen all things, so \"all enquiry and all learning is but recollection\" (81c-d), and the lesson with the boy is his proof. Critics answer that Socrates's own leading questions did the teaching; Aristotle held that knowing starts from the senses, and Protagoras that each man's view is true for him."
-  },
-  "first_hash": "2451623399",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2451623399",
-    "was": {
-     "question": "In Plato's dialogue the Meno, Socrates draws squares on the ground for a slave boy who has never studied geometry. By asking him one question after another, Socrates leads the boy to find how to draw a square twice the size of the first. What did Socrates say the boy had been doing?",
-     "answer": "Remembering what his soul knew before he was born",
-     "choices": [
-      "Learning from the shapes his eyes saw on the ground",
-      "Being taught by Socrates, whose questions led him on",
-      "Finding an answer true for him because it seemed so",
-      "Remembering what his soul knew before he was born"
-     ],
-     "context": "Socrates says in the Meno that the soul \"having been born again many times\" has seen all things, so \"all enquiry and all learning is but recollection\" (81c-d), and the lesson with the boy is his proof. Critics answer that Socrates's own leading questions did the teaching; Aristotle held that knowing starts from the senses, and Protagoras that each man's view is true for him."
-    },
-    "why": "The stem said that Socrates led the boy, so \"being taught by Socrates\" fitted. It now gives Meno's puzzle and Socrates's claim that he taught nothing and the answers were in the boy; two choices that still fitted were changed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "'Socrates leads the boy' makes 'being taught by Socrates' fit. Say that Socrates insisted he had taught the boy nothing and only asked, and that Meno had wondered how anyone can look for what he does not know."
-  },
-  "check": {
-   "of": "d7cd348d1264",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://classics.mit.edu/Plato/meno.html"
-   ]
-  }
- },
  "c35993df76": {
   "first": {
    "question": "Plato was talking about his Ideas, using the words \"tablehood\" and \"cuphood,\" when another philosopher scoffed: \"Table and cup I see; but your tablehood and cuphood, Plato, I can nowise see.\" By the old story, who was he?",
@@ -352,6 +306,52 @@
    "note": "",
    "sources": [
     "https://plato.stanford.edu/entries/plato/"
+   ]
+  }
+ },
+ "245f48f6cd": {
+  "first": {
+   "question": "In Plato's dialogue the Meno, Socrates draws squares on the ground for a slave boy who has never studied geometry. By asking him one question after another, Socrates leads the boy to find how to draw a square twice the size of the first. What did Socrates say the boy had been doing?",
+   "answer": "Remembering what his soul knew before he was born",
+   "choices": [
+    "Learning from the shapes his eyes saw on the ground",
+    "Being taught by Socrates, whose questions led him on",
+    "Finding an answer true for him because it seemed so",
+    "Remembering what his soul knew before he was born"
+   ],
+   "context": "Socrates says in the Meno that the soul \"having been born again many times\" has seen all things, so \"all enquiry and all learning is but recollection\" (81c-d), and the lesson with the boy is his proof. Critics answer that Socrates's own leading questions did the teaching; Aristotle held that knowing starts from the senses, and Protagoras that each man's view is true for him."
+  },
+  "first_hash": "2451623399",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2451623399",
+    "was": {
+     "question": "In Plato's dialogue the Meno, Socrates draws squares on the ground for a slave boy who has never studied geometry. By asking him one question after another, Socrates leads the boy to find how to draw a square twice the size of the first. What did Socrates say the boy had been doing?",
+     "answer": "Remembering what his soul knew before he was born",
+     "choices": [
+      "Learning from the shapes his eyes saw on the ground",
+      "Being taught by Socrates, whose questions led him on",
+      "Finding an answer true for him because it seemed so",
+      "Remembering what his soul knew before he was born"
+     ],
+     "context": "Socrates says in the Meno that the soul \"having been born again many times\" has seen all things, so \"all enquiry and all learning is but recollection\" (81c-d), and the lesson with the boy is his proof. Critics answer that Socrates's own leading questions did the teaching; Aristotle held that knowing starts from the senses, and Protagoras that each man's view is true for him."
+    },
+    "why": "The stem said that Socrates led the boy, so \"being taught by Socrates\" fitted. It now gives Meno's puzzle and Socrates's claim that he taught nothing and the answers were in the boy; two choices that still fitted were changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Socrates leads the boy' makes 'being taught by Socrates' fit. Say that Socrates insisted he had taught the boy nothing and only asked, and that Meno had wondered how anyone can look for what he does not know."
+  },
+  "check": {
+   "of": "f03a2e967236",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/meno.html"
    ]
   }
  }

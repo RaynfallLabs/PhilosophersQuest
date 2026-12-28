@@ -137,97 +137,6 @@
    ]
   }
  },
- "e916020cbd": {
-  "first": {
-   "question": "Michel de Montaigne of France, John Locke of England, and the Scots David Hume and Thomas Reid each wrote about the self. Which line did Reid write?",
-   "answer": "I am not thought, I am not action, I am not feeling; I am something that thinks, and acts, and suffers.",
-   "choices": [
-    "The mind is a kind of theatre, where several perceptions successively make their appearance.",
-    "I am not thought, I am not action, I am not feeling; I am something that thinks, and acts, and suffers.",
-    "If the same Socrates waking and sleeping do not partake of the same consciousness, Socrates waking and sleeping is not the same person.",
-    "I study myself more than any other subject; 'tis my metaphysic, my physic."
-   ],
-   "context": "Reid wrote it in Essays on the Intellectual Powers of Man (1785): thoughts and feelings change every moment, but the self they belong to is \"permanent\". The theatre of perceptions is Hume's (A Treatise of Human Nature, 1739), the sleeping Socrates is Locke's (Essay Concerning Human Understanding, 1694), and the self-study is Montaigne's (\"Of Experience\", in Charles Cotton's translation)."
-  },
-  "first_hash": "de19b11287",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "de19b11287",
-    "was": {
-     "question": "Michel de Montaigne of France, John Locke of England, and the Scots David Hume and Thomas Reid each wrote about the self. Which line did Reid write?",
-     "answer": "I am not thought, I am not action, I am not feeling; I am something that thinks, and acts, and suffers.",
-     "choices": [
-      "The mind is a kind of theatre, where several perceptions successively make their appearance.",
-      "I am not thought, I am not action, I am not feeling; I am something that thinks, and acts, and suffers.",
-      "If the same Socrates waking and sleeping do not partake of the same consciousness, Socrates waking and sleeping is not the same person.",
-      "I study myself more than any other subject; 'tis my metaphysic, my physic."
-     ],
-     "context": "Reid wrote it in Essays on the Intellectual Powers of Man (1785): thoughts and feelings change every moment, but the self they belong to is \"permanent\". The theatre of perceptions is Hume's (A Treatise of Human Nature, 1739), the sleeping Socrates is Locke's (Essay Concerning Human Understanding, 1694), and the self-study is Montaigne's (\"Of Experience\", in Charles Cotton's translation)."
-    },
-    "why": "Four lines on the self and only a bare name to go by. The stem now tells what Hume held and what Reid answered, so one line sounds like him and Hume's and Locke's clash with it. Key and choices kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what Reid held and whom he answered: he stood up for common sense against Hume, who had looked inside himself and found only passing feelings and no lasting self. A name and a country with four lines on one subject leaves nothing to reason from."
-  },
-  "check": {
-   "of": "1bb1054f79e8",
-   "round": "k15",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "bankbuild/philosophy_refresh/units/who-am-i-over-time/facts.md",
-    "https://plato.stanford.edu/entries/reid/"
-   ]
-  }
- },
- "ad819711f9": {
-  "first": {
-   "question": "David Hume published A Treatise of Human Nature in 1739 and 1740. In an appendix he confessed that, on a stricter review of his section on personal identity, he found himself \"involv'd in such a labyrinth\" that he did not know how to correct his former opinions. What could he not explain?",
-   "answer": "What unites his separate perceptions into one mind",
-   "choices": [
-    "Which of his senses gives him an impression of the self",
-    "What unites his separate perceptions into one mind",
-    "How the soul could live on after the body dies",
-    "Whether he himself really existed at all"
-   ],
-   "context": "Hume's Appendix (1740) says \"all my hopes vanish, when I come to explain the principles, that unite our successive perceptions\": he held that every perception is a distinct existence and that the mind never perceives a real tie between distinct existences. He never doubted that he existed, and he had already argued that no sense shows a self, only one perception or another; he pleaded \"the privilege of a sceptic\" and left the difficulty open."
-  },
-  "first_hash": "427d6178e8",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "427d6178e8",
-    "was": {
-     "question": "David Hume published A Treatise of Human Nature in 1739 and 1740. In an appendix he confessed that, on a stricter review of his section on personal identity, he found himself \"involv'd in such a labyrinth\" that he did not know how to correct his former opinions. What could he not explain?",
-     "answer": "What unites his separate perceptions into one mind",
-     "choices": [
-      "Which of his senses gives him an impression of the self",
-      "What unites his separate perceptions into one mind",
-      "How the soul could live on after the body dies",
-      "Whether he himself really existed at all"
-     ],
-     "context": "Hume's Appendix (1740) says \"all my hopes vanish, when I come to explain the principles, that unite our successive perceptions\": he held that every perception is a distinct existence and that the mind never perceives a real tie between distinct existences. He never doubted that he existed, and he had already argued that no sense shows a self, only one perception or another; he pleaded \"the privilege of a sceptic\" and left the difficulty open."
-    },
-    "why": "What the section had claimed was missing, so the maze could have been anything. The bundle and the two beliefs that Hume could not make agree are told now; the choices on the senses and on his own existence, which a reader could defend, are replaced. Key kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what the section had claimed: that when he looked for his self he found only separate perceptions, one after another, so a person is 'nothing but a bundle' of them. Then the reader can see what is missing, and the choice about his senses is ruled out."
-  },
-  "check": {
-   "of": "a503b0dc7dc7",
-   "round": "k15",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://davidhume.org/texts/t/app"
-   ]
-  }
- },
  "07eb19ddec": {
   "first": {
    "question": "Thomas Hobbes, in De Corpore (1655), added a twist to the old puzzle of Theseus's ship, repaired plank by plank: if a man had kept the old planks and put them together again in the same order, both ships would seem to be Theseus's, and so, he wrote, \"there would have been two ships numerically the same, which is absurd,\" two ships being one and the same ship. How did Hobbes settle what makes a ship the same ship?",
@@ -408,6 +317,97 @@
    "why": "",
    "sources": [
     "bankbuild/philosophy_refresh/units/who-am-i-over-time/facts.md"
+   ]
+  }
+ },
+ "e916020cbd": {
+  "first": {
+   "question": "Michel de Montaigne of France, John Locke of England, and the Scots David Hume and Thomas Reid each wrote about the self. Which line did Reid write?",
+   "answer": "I am not thought, I am not action, I am not feeling; I am something that thinks, and acts, and suffers.",
+   "choices": [
+    "The mind is a kind of theatre, where several perceptions successively make their appearance.",
+    "I am not thought, I am not action, I am not feeling; I am something that thinks, and acts, and suffers.",
+    "If the same Socrates waking and sleeping do not partake of the same consciousness, Socrates waking and sleeping is not the same person.",
+    "I study myself more than any other subject; 'tis my metaphysic, my physic."
+   ],
+   "context": "Reid wrote it in Essays on the Intellectual Powers of Man (1785): thoughts and feelings change every moment, but the self they belong to is \"permanent\". The theatre of perceptions is Hume's (A Treatise of Human Nature, 1739), the sleeping Socrates is Locke's (Essay Concerning Human Understanding, 1694), and the self-study is Montaigne's (\"Of Experience\", in Charles Cotton's translation)."
+  },
+  "first_hash": "de19b11287",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "de19b11287",
+    "was": {
+     "question": "Michel de Montaigne of France, John Locke of England, and the Scots David Hume and Thomas Reid each wrote about the self. Which line did Reid write?",
+     "answer": "I am not thought, I am not action, I am not feeling; I am something that thinks, and acts, and suffers.",
+     "choices": [
+      "The mind is a kind of theatre, where several perceptions successively make their appearance.",
+      "I am not thought, I am not action, I am not feeling; I am something that thinks, and acts, and suffers.",
+      "If the same Socrates waking and sleeping do not partake of the same consciousness, Socrates waking and sleeping is not the same person.",
+      "I study myself more than any other subject; 'tis my metaphysic, my physic."
+     ],
+     "context": "Reid wrote it in Essays on the Intellectual Powers of Man (1785): thoughts and feelings change every moment, but the self they belong to is \"permanent\". The theatre of perceptions is Hume's (A Treatise of Human Nature, 1739), the sleeping Socrates is Locke's (Essay Concerning Human Understanding, 1694), and the self-study is Montaigne's (\"Of Experience\", in Charles Cotton's translation)."
+    },
+    "why": "Four lines on the self and only a bare name to go by. The stem now tells what Hume held and what Reid answered, so one line sounds like him and Hume's and Locke's clash with it. Key and choices kept."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what Reid held and whom he answered: he stood up for common sense against Hume, who had looked inside himself and found only passing feelings and no lasting self. A name and a country with four lines on one subject leaves nothing to reason from."
+  },
+  "check": {
+   "of": "cfba8299c72d",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/who-am-i-over-time/facts.md",
+    "https://plato.stanford.edu/entries/reid/"
+   ]
+  }
+ },
+ "ad819711f9": {
+  "first": {
+   "question": "David Hume published A Treatise of Human Nature in 1739 and 1740. In an appendix he confessed that, on a stricter review of his section on personal identity, he found himself \"involv'd in such a labyrinth\" that he did not know how to correct his former opinions. What could he not explain?",
+   "answer": "What unites his separate perceptions into one mind",
+   "choices": [
+    "Which of his senses gives him an impression of the self",
+    "What unites his separate perceptions into one mind",
+    "How the soul could live on after the body dies",
+    "Whether he himself really existed at all"
+   ],
+   "context": "Hume's Appendix (1740) says \"all my hopes vanish, when I come to explain the principles, that unite our successive perceptions\": he held that every perception is a distinct existence and that the mind never perceives a real tie between distinct existences. He never doubted that he existed, and he had already argued that no sense shows a self, only one perception or another; he pleaded \"the privilege of a sceptic\" and left the difficulty open."
+  },
+  "first_hash": "427d6178e8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "427d6178e8",
+    "was": {
+     "question": "David Hume published A Treatise of Human Nature in 1739 and 1740. In an appendix he confessed that, on a stricter review of his section on personal identity, he found himself \"involv'd in such a labyrinth\" that he did not know how to correct his former opinions. What could he not explain?",
+     "answer": "What unites his separate perceptions into one mind",
+     "choices": [
+      "Which of his senses gives him an impression of the self",
+      "What unites his separate perceptions into one mind",
+      "How the soul could live on after the body dies",
+      "Whether he himself really existed at all"
+     ],
+     "context": "Hume's Appendix (1740) says \"all my hopes vanish, when I come to explain the principles, that unite our successive perceptions\": he held that every perception is a distinct existence and that the mind never perceives a real tie between distinct existences. He never doubted that he existed, and he had already argued that no sense shows a self, only one perception or another; he pleaded \"the privilege of a sceptic\" and left the difficulty open."
+    },
+    "why": "What the section had claimed was missing, so the maze could have been anything. The bundle and the two beliefs that Hume could not make agree are told now; the choices on the senses and on his own existence, which a reader could defend, are replaced. Key kept."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the section had claimed: that when he looked for his self he found only separate perceptions, one after another, so a person is 'nothing but a bundle' of them. Then the reader can see what is missing, and the choice about his senses is ruled out."
+  },
+  "check": {
+   "of": "952dd786fccf",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/t/app"
    ]
   }
  }

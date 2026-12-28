@@ -1,50 +1,4 @@
 {
- "4f5aec6b24": {
-  "first": {
-   "question": "One thinker set the weakness of the human body against the power of the mind: \"Man is but a reed, the most feeble thing in nature; but he is a thinking reed.\" A drop of water can kill him, the writer went on, and yet \"all our dignity consists, then, in thought.\" Who wrote it?",
-   "answer": "Blaise Pascal",
-   "choices": [
-    "René Descartes",
-    "Michel de Montaigne",
-    "Blaise Pascal",
-    "Francis Bacon"
-   ],
-   "context": "Blaise Pascal wrote it in the notes published after his death as the Pensées (fragment 347), and drew from it a rule for life: \"Let us endeavour, then, to think well; this is the principle of morality.\" René Descartes called himself a thinking thing, but the reed is Pascal's; Michel de Montaigne and Francis Bacon wrote before him: Montaigne died in 1592, and Bacon in 1626, when Pascal was a small child."
-  },
-  "first_hash": "a8e823c5a5",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a8e823c5a5",
-    "was": {
-     "question": "One thinker set the weakness of the human body against the power of the mind: \"Man is but a reed, the most feeble thing in nature; but he is a thinking reed.\" A drop of water can kill him, the writer went on, and yet \"all our dignity consists, then, in thought.\" Who wrote it?",
-     "answer": "Blaise Pascal",
-     "choices": [
-      "René Descartes",
-      "Michel de Montaigne",
-      "Blaise Pascal",
-      "Francis Bacon"
-     ],
-     "context": "Blaise Pascal wrote it in the notes published after his death as the Pensées (fragment 347), and drew from it a rule for life: \"Let us endeavour, then, to think well; this is the principle of morality.\" René Descartes called himself a thinking thing, but the reed is Pascal's; Michel de Montaigne and Francis Bacon wrote before him: Montaigne died in 1592, and Bacon in 1626, when Pascal was a small child."
-    },
-    "why": "Nothing told Pascal from Descartes. The stem now draws the man without his name: the boy geometer, the night of 1654, his illness and his unfinished defense of Christianity. Hobbes takes the place of Montaigne, whom \"the 1600s\" rules out."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say who wrote it and why: a French mathematician of the 1600s who had built a calculating machine, then turned to religion, and left these words among the notes for an unfinished defence of the Christian faith. The bare line on the dignity of thought sounds just as much like Descartes."
-  },
-  "check": {
-   "of": "0ac9329df719",
-   "round": "k6",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_6",
-    "https://plato.stanford.edu/entries/pascal/"
-   ]
-  }
- },
  "81576795cd": {
   "first": {
    "question": "Blaise Pascal lived in the 1600s, the century in which the telescope was first turned on the night sky. Which line did he write about the universe?",
@@ -469,6 +423,52 @@
    "sources": [
     "https://iep.utm.edu/pascal-b/",
     "https://en.wikipedia.org/wiki/Pens%C3%A9es"
+   ]
+  }
+ },
+ "4f5aec6b24": {
+  "first": {
+   "question": "One thinker set the weakness of the human body against the power of the mind: \"Man is but a reed, the most feeble thing in nature; but he is a thinking reed.\" A drop of water can kill him, the writer went on, and yet \"all our dignity consists, then, in thought.\" Who wrote it?",
+   "answer": "Blaise Pascal",
+   "choices": [
+    "René Descartes",
+    "Michel de Montaigne",
+    "Blaise Pascal",
+    "Francis Bacon"
+   ],
+   "context": "Blaise Pascal wrote it in the notes published after his death as the Pensées (fragment 347), and drew from it a rule for life: \"Let us endeavour, then, to think well; this is the principle of morality.\" René Descartes called himself a thinking thing, but the reed is Pascal's; Michel de Montaigne and Francis Bacon wrote before him: Montaigne died in 1592, and Bacon in 1626, when Pascal was a small child."
+  },
+  "first_hash": "a8e823c5a5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a8e823c5a5",
+    "was": {
+     "question": "One thinker set the weakness of the human body against the power of the mind: \"Man is but a reed, the most feeble thing in nature; but he is a thinking reed.\" A drop of water can kill him, the writer went on, and yet \"all our dignity consists, then, in thought.\" Who wrote it?",
+     "answer": "Blaise Pascal",
+     "choices": [
+      "René Descartes",
+      "Michel de Montaigne",
+      "Blaise Pascal",
+      "Francis Bacon"
+     ],
+     "context": "Blaise Pascal wrote it in the notes published after his death as the Pensées (fragment 347), and drew from it a rule for life: \"Let us endeavour, then, to think well; this is the principle of morality.\" René Descartes called himself a thinking thing, but the reed is Pascal's; Michel de Montaigne and Francis Bacon wrote before him: Montaigne died in 1592, and Bacon in 1626, when Pascal was a small child."
+    },
+    "why": "Nothing told Pascal from Descartes. The stem now draws the man without his name: the boy geometer, the night of 1654, his illness and his unfinished defense of Christianity. Hobbes takes the place of Montaigne, whom \"the 1600s\" rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who wrote it and why: a French mathematician of the 1600s who had built a calculating machine, then turned to religion, and left these words among the notes for an unfinished defence of the Christian faith. The bare line on the dignity of thought sounds just as much like Descartes."
+  },
+  "check": {
+   "of": "b288f9dbff16",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_6",
+    "https://plato.stanford.edu/entries/pascal/"
    ]
   }
  }

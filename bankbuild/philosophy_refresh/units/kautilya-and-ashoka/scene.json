@@ -1,24 +1,4 @@
 {
- "777a67b3a5": {
-  "retell": "Kautilya helped Chandragupta win a throne and advised him; a book on how to rule bears his name. Which?",
-  "guessed": [
-   "Nothing much"
-  ],
-  "could_be": [
-   "The Arthashastra",
-   "Some other old Indian book, for one who does not know the name"
-  ],
-  "fits": {
-   "The Arthashastra": "yes: it is the one book on ruling that bears his name",
-   "The Panchatantra": "no, because it is a book of animal fables; told to princes, but that is the thing tested",
-   "The Laws of Manu": "no, because Manu's name is on it",
-   "The Mahabharata": "no, because it is the great war poem"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b20"
- },
  "7fe5506cae": {
   "retell": "Ashoka, sorry for Kalinga, had an order carved there telling his officers to be fair and never jail people without cause. I must pick the line that says how he felt about the people he ruled.",
   "guessed": [],
@@ -32,25 +12,6 @@
    "All men are my children.": "could be: it says how he felt about them and why the officers must be kind",
    "I will do nothing, and the people will be transformed of themselves.": "no, because he is giving orders, not doing nothing",
    "The grass must bend, when the wind blows across it.": "no, because it is about people yielding to a ruler, not his care for them"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r7_b01"
- },
- "653231f9ba": {
-  "retell": "Ashoka, a Buddhist king who wanted no living thing harmed, had lessons on right conduct carved in stone: how to act toward those at home and everyone else. Which teaching comes from them?",
-  "guessed": [],
-  "could_be": [
-   "Obey your parents, be kind to living things, tell the truth",
-   "Treat servants and slaves well",
-   "Be generous to friends, relatives and holy men"
-  ],
-  "fits": {
-   "Do good to your friends and harm to your enemies, for that is justice": "no, because he wanted no living thing harmed",
-   "Give up learning and cleverness, and live plain and simple lives": "no, because it is not about how to act toward others",
-   "Respect parents, treat servants well, be generous to priests and monks": "could be: people at home and everyone he meets",
-   "Put wealth first, for giving and pleasure both depend on it": "no, because it is about money, not conduct toward others"
   },
   "left_asking": "none",
   "verdict": "clear",
@@ -197,5 +158,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r12_b01"
+ },
+ "777a67b3a5": {
+  "retell": "Kautilya helped Chandragupta win a throne and advised him; a book on how to rule bears his name. Which?",
+  "guessed": [
+   "Nothing much"
+  ],
+  "could_be": [
+   "The Arthashastra",
+   "Some other old Indian book, for one who does not know the name"
+  ],
+  "fits": {
+   "The Arthashastra": "yes: it is the one book on ruling that bears his name",
+   "The Panchatantra": "no, because it is a book of animal fables; told to princes, but that is the thing tested",
+   "The Laws of Manu": "no, because Manu's name is on it",
+   "The Mahabharata": "no, because it is the great war poem"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b20"
+ },
+ "653231f9ba": {
+  "retell": "Ashoka, a Buddhist king who wanted no living thing harmed, had lessons on right conduct carved in stone: how to act toward those at home and everyone else. Which teaching comes from them?",
+  "guessed": [],
+  "could_be": [
+   "Obey your parents, be kind to living things, tell the truth",
+   "Treat servants and slaves well",
+   "Be generous to friends, relatives and holy men"
+  ],
+  "fits": {
+   "Do good to your friends and harm to your enemies, for that is justice": "no, because he wanted no living thing harmed",
+   "Give up learning and cleverness, and live plain and simple lives": "no, because it is not about how to act toward others",
+   "Respect parents, treat servants well, be generous to priests and monks": "could be: people at home and everyone he meets",
+   "Put wealth first, for giving and pleasure both depend on it": "no, because it is about money, not conduct toward others"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r7_b01"
  }
 }

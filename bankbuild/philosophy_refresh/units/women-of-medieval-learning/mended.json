@@ -366,67 +366,6 @@
    ]
   }
  },
- "f1c6edb520": {
-  "first": {
-   "question": "In the years of civil war, Christine de Pizan withdrew from Paris to the abbey at Poissy, where her daughter was a nun. In her last poem she wrote that she had 'wept for eleven years in a walled abbey' and would 'now, for the very first time, begin to laugh.' What news made her laugh?",
-   "answer": "A peasant girl, Joan of Arc, had led France's army to victory",
-   "choices": [
-    "A council at Constance had ended the split between rival popes",
-    "Henry V of England, the conqueror of Normandy, had died",
-    "A peasant girl, Joan of Arc, had led France's army to victory",
-    "The Duke of Burgundy had made peace with the French king"
-   ],
-   "context": "Christine finished her Ditié de Jehanne d'Arc on 31 July 1429, days after Joan brought Charles VII to be crowned at Reims, and praised her victories as a glory to all women. It was her last work."
-  },
-  "first_hash": "accd1ff0dc",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "accd1ff0dc",
-    "was": {
-     "question": "In the years of civil war, Christine de Pizan withdrew from Paris to the abbey at Poissy, where her daughter was a nun. In her last poem she wrote that she had 'wept for eleven years in a walled abbey' and would 'now, for the very first time, begin to laugh.' What news made her laugh?",
-     "answer": "A peasant girl, Joan of Arc, had led France's army to victory",
-     "choices": [
-      "A council at Constance had ended the split between rival popes",
-      "Henry V of England, the conqueror of Normandy, had died",
-      "A peasant girl, Joan of Arc, had led France's army to victory",
-      "The Duke of Burgundy had made peace with the French king"
-     ],
-     "context": "Christine finished her Ditié de Jehanne d'Arc on 31 July 1429, days after Joan brought Charles VII to be crowned at Reims, and praised her victories as a glory to all women. It was her last work."
-    },
-    "why": "Any good news fitted, and peace with Burgundy fitted best: told the news and keyed what it meant to her after a lifetime of defending women (new key)."
-   },
-   {
-    "round": "q17b",
-    "from": "975d9daec1",
-    "was": {
-     "question": "Christine de Pizan, a writer in Paris, had filled a whole book with the deeds of great women, to answer the men who ran women down. Then civil war drove her from the city, and for eleven years she lived in an abbey and wept. In the summer of 1429 the English still held Paris and much of France. Then news came that Joan of Arc, a girl from a peasant family, had beaten the English at Orléans and brought the French king to be crowned. Christine wrote that she would 'now, for the very first time, begin to laugh.' All who loved France were glad. What more did Christine see in the news?",
-     "answer": "A woman had done what thousands of men could not, an honor to all women",
-     "choices": [
-      "A woman had done what thousands of men could not, an honor to all women",
-      "She could go home that week to Paris, now free of the English",
-      "The king had won by his own courage, as a true king should",
-      "Even a victory brings more tears than joy, so no one should fight"
-     ],
-     "context": "'Oh! What honour for the female sex!' Christine wrote of Joan, who had done 'something that 5000 men could not have done.' She had gathered great women out of old books and legends, and now there was one alive in France. She finished the poem on July 31, 1429, two weeks after the crowning, and it was her last. Paris was still in English hands when she wrote."
-    },
-    "why": "\"women\" stands only in the key; house style: double quotation marks"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Peace with Burgundy fits a woman driven out by civil war better than the key does. Give the year (1429), say that the English held much of France and that its uncrowned king was losing, and say who Christine was: a writer who had spent her life defending the worth of women."
-  },
-  "check": {
-   "of": "6fde8faa28c3",
-   "round": "k5",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "bankbuild/philosophy_refresh/units/women-of-medieval-learning/facts.md F26, F56"
-   ]
-  }
- },
  "2b2a69430f": {
   "first": {
    "question": "Christine de Pizan's Book of the City of Ladies opens with her reading a book that mocked women until, she wrote, 'I detested myself and the entire feminine sex, as though we were monstrosities in nature.' Then three crowned ladies appeared to help her build a walled city of famous women. Who were they?",
@@ -485,6 +424,67 @@
    "why": "",
    "sources": [
     "bankbuild/philosophy_refresh/units/women-of-medieval-learning/facts.md (nothing but quotation marks changed; each quotation stands in the sheet)"
+   ]
+  }
+ },
+ "f1c6edb520": {
+  "first": {
+   "question": "In the years of civil war, Christine de Pizan withdrew from Paris to the abbey at Poissy, where her daughter was a nun. In her last poem she wrote that she had 'wept for eleven years in a walled abbey' and would 'now, for the very first time, begin to laugh.' What news made her laugh?",
+   "answer": "A peasant girl, Joan of Arc, had led France's army to victory",
+   "choices": [
+    "A council at Constance had ended the split between rival popes",
+    "Henry V of England, the conqueror of Normandy, had died",
+    "A peasant girl, Joan of Arc, had led France's army to victory",
+    "The Duke of Burgundy had made peace with the French king"
+   ],
+   "context": "Christine finished her Ditié de Jehanne d'Arc on 31 July 1429, days after Joan brought Charles VII to be crowned at Reims, and praised her victories as a glory to all women. It was her last work."
+  },
+  "first_hash": "accd1ff0dc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "accd1ff0dc",
+    "was": {
+     "question": "In the years of civil war, Christine de Pizan withdrew from Paris to the abbey at Poissy, where her daughter was a nun. In her last poem she wrote that she had 'wept for eleven years in a walled abbey' and would 'now, for the very first time, begin to laugh.' What news made her laugh?",
+     "answer": "A peasant girl, Joan of Arc, had led France's army to victory",
+     "choices": [
+      "A council at Constance had ended the split between rival popes",
+      "Henry V of England, the conqueror of Normandy, had died",
+      "A peasant girl, Joan of Arc, had led France's army to victory",
+      "The Duke of Burgundy had made peace with the French king"
+     ],
+     "context": "Christine finished her Ditié de Jehanne d'Arc on 31 July 1429, days after Joan brought Charles VII to be crowned at Reims, and praised her victories as a glory to all women. It was her last work."
+    },
+    "why": "Any good news fitted, and peace with Burgundy fitted best: told the news and keyed what it meant to her after a lifetime of defending women (new key)."
+   },
+   {
+    "round": "q17b",
+    "from": "975d9daec1",
+    "was": {
+     "question": "Christine de Pizan, a writer in Paris, had filled a whole book with the deeds of great women, to answer the men who ran women down. Then civil war drove her from the city, and for eleven years she lived in an abbey and wept. In the summer of 1429 the English still held Paris and much of France. Then news came that Joan of Arc, a girl from a peasant family, had beaten the English at Orléans and brought the French king to be crowned. Christine wrote that she would 'now, for the very first time, begin to laugh.' All who loved France were glad. What more did Christine see in the news?",
+     "answer": "A woman had done what thousands of men could not, an honor to all women",
+     "choices": [
+      "A woman had done what thousands of men could not, an honor to all women",
+      "She could go home that week to Paris, now free of the English",
+      "The king had won by his own courage, as a true king should",
+      "Even a victory brings more tears than joy, so no one should fight"
+     ],
+     "context": "'Oh! What honour for the female sex!' Christine wrote of Joan, who had done 'something that 5000 men could not have done.' She had gathered great women out of old books and legends, and now there was one alive in France. She finished the poem on July 31, 1429, two weeks after the crowning, and it was her last. Paris was still in English hands when she wrote."
+    },
+    "why": "\"women\" stands only in the key; house style: double quotation marks"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Peace with Burgundy fits a woman driven out by civil war better than the key does. Give the year (1429), say that the English held much of France and that its uncrowned king was losing, and say who Christine was: a writer who had spent her life defending the worth of women."
+  },
+  "check": {
+   "of": "6b24ebc1443f",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/women-of-medieval-learning/facts.md F26, F56"
    ]
   }
  }

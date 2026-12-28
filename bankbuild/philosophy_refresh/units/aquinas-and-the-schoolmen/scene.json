@@ -19,27 +19,6 @@
   "needs": "",
   "batch": "r9_b01"
  },
- "0f9cc5df90": {
-  "retell": "Aquinas says that no private man may set out to kill, yet a man who is attacked may defend himself even if the attacker dies. I need the line that squares the two.",
-  "guessed": [
-   "That 'set out to kill' is the part of the rule that matters"
-  ],
-  "could_be": [
-   "One act can have two effects, one meant and the other not meant",
-   "A man is bound to look after his own life more than another's",
-   "Force may be met with force"
-  ],
-  "fits": {
-   "One may destroy a man who makes war upon him, or has discovered an enmity to his being, for the same reason that he may kill a wolf or a lion.": "no, because it lets a private man set out to kill, which breaks the rule",
-   "If our life be in danger from plots, or from open violence, or from the weapons of robbers or enemies, every means of securing our safety is honourable.": "no, because 'every means' would include killing on purpose",
-   "A covenant not to defend myself from force, by force, is always void.": "no, because nobody in the stem has made a promise, and it says nothing of killing",
-   "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.": "could be; he means to save his life and does not set out to kill, so the rule stands"
-  },
-  "left_asking": "none; he means to live, not to kill",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r9_b01"
- },
  "f6be6498c1": {
   "retell": "Aquinas was a professor of theology at Paris. His Summa puts a question, gives the reasons against his answer, then one on the other side, then his own answer, then replies to each objection. What in his work at Paris made it that shape?",
   "guessed": [
@@ -184,5 +163,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b13"
+ },
+ "0f9cc5df90": {
+  "retell": "Aquinas says that no private man may set out to kill, yet a man who is attacked may defend himself even if the attacker dies. I need the line that squares the two.",
+  "guessed": [
+   "That 'set out to kill' is the part of the rule that matters"
+  ],
+  "could_be": [
+   "One act can have two effects, one meant and the other not meant",
+   "A man is bound to look after his own life more than another's",
+   "Force may be met with force"
+  ],
+  "fits": {
+   "One may destroy a man who makes war upon him, or has discovered an enmity to his being, for the same reason that he may kill a wolf or a lion.": "no, because it lets a private man set out to kill, which breaks the rule",
+   "If our life be in danger from plots, or from open violence, or from the weapons of robbers or enemies, every means of securing our safety is honorable.": "no, because 'every means' would include killing on purpose",
+   "A covenant not to defend myself from force, by force, is always void.": "no, because nobody in the stem has made a promise, and it says nothing of killing",
+   "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.": "could be; he means to save his life and does not set out to kill, so the rule stands"
+  },
+  "left_asking": "none; he means to live, not to kill",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r9_b01"
  }
 }

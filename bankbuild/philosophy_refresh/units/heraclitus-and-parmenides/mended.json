@@ -138,54 +138,6 @@
    ]
   }
  },
- "e49bc930b4": {
-  "first": {
-   "question": "Plato wrote that Parmenides, \"about 65 years old, very white with age,\" came to Athens with his student Zeno, and that the young Socrates told him, \"you, in your poems, say The All is one.\" Which line comes from Parmenides's poem?",
-   "answer": "It is complete on every side, like the mass of a rounded sphere.",
-   "choices": [
-    "The way up and the way down is one and the same.",
-    "It is complete on every side, like the mass of a rounded sphere.",
-    "At one time it grew to be one only out of many.",
-    "Verily at the first Chaos came to be, but next wide-bosomed Earth."
-   ],
-   "context": "Parmenides likened all that is to a rounded sphere, 'equally poised from the centre in every direction', one whole, the same throughout; the meeting in Athens is probably Plato's invention, though the dates could fit. The road up and down is Heraclitus's, the one that grew out of many is from Empedocles's poem of the four roots, and Chaos coming first is from Hesiod's Theogony."
-  },
-  "first_hash": "8685669af0",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "8685669af0",
-    "was": {
-     "question": "Plato wrote that Parmenides, \"about 65 years old, very white with age,\" came to Athens with his student Zeno, and that the young Socrates told him, \"you, in your poems, say The All is one.\" Which line comes from Parmenides's poem?",
-     "answer": "It is complete on every side, like the mass of a rounded sphere.",
-     "choices": [
-      "The way up and the way down is one and the same.",
-      "It is complete on every side, like the mass of a rounded sphere.",
-      "At one time it grew to be one only out of many.",
-      "Verily at the first Chaos came to be, but next wide-bosomed Earth."
-     ],
-     "context": "Parmenides likened all that is to a rounded sphere, 'equally poised from the centre in every direction', one whole, the same throughout; the meeting in Athens is probably Plato's invention, though the dates could fit. The road up and down is Heraclitus's, the one that grew out of many is from Empedocles's poem of the four roots, and Chaos coming first is from Hesiod's Theogony."
-    },
-    "why": "The only clue was the word 'one', which two wrong lines had and the key had not: the stem now says what 'The All is one' means, which fits the sphere and clashes with each of the others. 'The way up and the way down is one and the same' could be defended, so it is replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The only clue is 'The All is one', and two wrong choices say 'one' while the key does not. Say what Parmenides taught: what is was never born, never changes and has no gaps or parts, so there cannot be many things. Then the rounded sphere fits, and 'grew to be one' does not."
-  },
-  "check": {
-   "of": "ae74b1c77df4",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
-    "https://classics.mit.edu/Plato/parmenides.html",
-    "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion"
-   ]
-  }
- },
  "ffaae6cc57": {
   "first": {
    "question": "In Parmenides's poem, a goddess promises to teach a young man what really is, and tells him how he must test her words. What does she tell him to judge by?",
@@ -338,6 +290,54 @@
    "sources": [
     "https://sententiaeantiquae.com/2015/08/07/heraclitus-criticized-achilles-wish-the-scholia-set-us-straight-strife-heraclitus-and-the-scholia/",
     "https://chs.harvard.edu/chapter/6-beyond-thebes/"
+   ]
+  }
+ },
+ "e49bc930b4": {
+  "first": {
+   "question": "Plato wrote that Parmenides, \"about 65 years old, very white with age,\" came to Athens with his student Zeno, and that the young Socrates told him, \"you, in your poems, say The All is one.\" Which line comes from Parmenides's poem?",
+   "answer": "It is complete on every side, like the mass of a rounded sphere.",
+   "choices": [
+    "The way up and the way down is one and the same.",
+    "It is complete on every side, like the mass of a rounded sphere.",
+    "At one time it grew to be one only out of many.",
+    "Verily at the first Chaos came to be, but next wide-bosomed Earth."
+   ],
+   "context": "Parmenides likened all that is to a rounded sphere, 'equally poised from the centre in every direction', one whole, the same throughout; the meeting in Athens is probably Plato's invention, though the dates could fit. The road up and down is Heraclitus's, the one that grew out of many is from Empedocles's poem of the four roots, and Chaos coming first is from Hesiod's Theogony."
+  },
+  "first_hash": "8685669af0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8685669af0",
+    "was": {
+     "question": "Plato wrote that Parmenides, \"about 65 years old, very white with age,\" came to Athens with his student Zeno, and that the young Socrates told him, \"you, in your poems, say The All is one.\" Which line comes from Parmenides's poem?",
+     "answer": "It is complete on every side, like the mass of a rounded sphere.",
+     "choices": [
+      "The way up and the way down is one and the same.",
+      "It is complete on every side, like the mass of a rounded sphere.",
+      "At one time it grew to be one only out of many.",
+      "Verily at the first Chaos came to be, but next wide-bosomed Earth."
+     ],
+     "context": "Parmenides likened all that is to a rounded sphere, 'equally poised from the centre in every direction', one whole, the same throughout; the meeting in Athens is probably Plato's invention, though the dates could fit. The road up and down is Heraclitus's, the one that grew out of many is from Empedocles's poem of the four roots, and Chaos coming first is from Hesiod's Theogony."
+    },
+    "why": "The only clue was the word 'one', which two wrong lines had and the key had not: the stem now says what 'The All is one' means, which fits the sphere and clashes with each of the others. 'The way up and the way down is one and the same' could be defended, so it is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The only clue is 'The All is one', and two wrong choices say 'one' while the key does not. Say what Parmenides taught: what is was never born, never changes and has no gaps or parts, so there cannot be many things. Then the rounded sphere fits, and 'grew to be one' does not."
+  },
+  "check": {
+   "of": "e3de05bc4df3",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+    "https://classics.mit.edu/Plato/parmenides.html",
+    "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion"
    ]
   }
  }

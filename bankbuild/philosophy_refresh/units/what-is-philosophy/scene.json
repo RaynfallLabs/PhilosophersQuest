@@ -140,26 +140,6 @@
   "needs": "",
   "batch": "r2_b01"
  },
- "027f43c44f": {
-  "retell": "A Greek student spent twenty years with a teacher he loved, came to think the teacher's idea of one perfect Good was wrong, and said that truth comes before friends.",
-  "guessed": [
-   "That the teacher is Plato, from the copies and the perfect Good"
-  ],
-  "could_be": [
-   "Aristotle",
-   "Plato, if I thought that the teacher was Socrates"
-  ],
-  "fits": {
-   "Diogenes": "no, because he was never twenty years a student of the man with the perfect Good; fair knowledge",
-   "Aristotle": "could be: he was Plato's student for twenty years and disagreed with him",
-   "Xenophon": "no, because his teacher was Socrates, and the perfect Good beyond the world is Plato's; fair knowledge",
-   "Zeno of Elea": "no, because he lived before Plato; fair knowledge"
-  },
-  "left_asking": "none; I had to know that Plato taught the perfect Good and that Aristotle was his student, which is fair",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "r2_b01"
- },
  "d0d74a6685": {
   "retell": "Socrates waits in prison to die; Crito begs him to escape and worries what people will think of a stingy friend; Socrates says that they must look at the matter first, because he follows only one guide.",
   "guessed": [
@@ -182,5 +162,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r2_b02"
+ },
+ "5a535975ed": {
+  "retell": "A Greek student spent twenty years with a teacher he loved, came to think the teacher's idea of one perfect Good was wrong, and said that truth comes before friends.",
+  "guessed": [
+   "That the teacher is Plato, from the copies and the perfect Good"
+  ],
+  "could_be": [
+   "Aristotle",
+   "Plato, if I thought that the teacher was Socrates"
+  ],
+  "fits": {
+   "Diogenes": "no, because he was never twenty years a student of the man with the perfect Good; fair knowledge",
+   "Aristotle": "could be: he was Plato's student for twenty years and disagreed with him",
+   "Xenophon": "no, because his teacher was Socrates, and the perfect Good beyond the world is Plato's; fair knowledge",
+   "Zeno of Elea": "no, because he lived before Plato; fair knowledge"
+  },
+  "left_asking": "none; I had to know that Plato taught the perfect Good and that Aristotle was his student, which is fair",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r2_b01"
  }
 }

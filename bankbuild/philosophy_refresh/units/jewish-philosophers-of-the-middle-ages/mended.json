@@ -275,52 +275,6 @@
    ]
   }
  },
- "0eef8fa257": {
-  "first": {
-   "question": "Judah Halevi, a physician and one of the greatest Hebrew poets of Spain, lived about 900 years ago. In one of his poems he wrote, 'My heart is in the east, and I in the uttermost west.' What did that longing lead him to do late in his life?",
-   "answer": "He set out for the Land of Israel, sailing by way of Egypt",
-   "choices": [
-    "He set out for the Khazar lands, once ruled by Jewish kings",
-    "He set out for Persia, writing about the Jews he met on the way",
-    "He set out for the Land of Israel, sailing by way of Egypt",
-    "He set out for Baghdad, to teach in its old Jewish academies"
-   ],
-   "context": "Halevi left Spain in 1140, spent some months in Egypt, and in May 1141 sailed on toward the land his poems longed for; he died that summer, and where is not known (the tale of a horseman who struck him down at Jerusalem's gates was written down centuries later). His Kuzari taught that prophecy belongs to that land. The Khazar kingdom had fallen long before his day, Baghdad's academy was Saadia Gaon's world two centuries earlier, and the traveller who wrote about the Jews as far as Persia was Benjamin of Tudela."
-  },
-  "first_hash": "2572d3142d",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2572d3142d",
-    "was": {
-     "question": "Judah Halevi, a physician and one of the greatest Hebrew poets of Spain, lived about 900 years ago. In one of his poems he wrote, 'My heart is in the east, and I in the uttermost west.' What did that longing lead him to do late in his life?",
-     "answer": "He set out for the Land of Israel, sailing by way of Egypt",
-     "choices": [
-      "He set out for the Khazar lands, once ruled by Jewish kings",
-      "He set out for Persia, writing about the Jews he met on the way",
-      "He set out for the Land of Israel, sailing by way of Egypt",
-      "He set out for Baghdad, to teach in its old Jewish academies"
-     ],
-     "context": "Halevi left Spain in 1140, spent some months in Egypt, and in May 1141 sailed on toward the land his poems longed for; he died that summer, and where is not known (the tale of a horseman who struck him down at Jerusalem's gates was written down centuries later). His Kuzari taught that prophecy belongs to that land. The Khazar kingdom had fallen long before his day, Baghdad's academy was Saadia Gaon's world two centuries earlier, and the traveller who wrote about the Jews as far as Persia was Benjamin of Tudela."
-    },
-    "why": "'The east' could be Baghdad or Persia, and once the stem names the land the old key is printed in it: turned round, it tells the journey and asks for the reproach in his own book that the journey answers."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what in the east he longed for, since Baghdad and Persia are east too: he was a Jew, and his poems grieve over Zion, the ruined holy city of his people, which he had never seen."
-  },
-  "check": {
-   "of": "3521ec972c17",
-   "round": "k5",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.sefaria.org/api/texts/Sefer_Kuzari.2.22-24?context=0&lang=en",
-    "bankbuild/philosophy_refresh/units/jewish-philosophers-of-the-middle-ages/facts.md F12, F17, F51"
-   ]
-  }
- },
  "f067b7e7c1": {
   "first": {
    "question": "One thinker of the Middle Ages compared knowing God to learning what a ship is from people who say only what it is not: not a mineral, not a plant, not flat like a board. 'Each time you ascertain by proof that a certain thing, believed to exist in the Creator, must be negatived,' he wrote, 'you have undoubtedly come one step nearer to the knowledge of God.' Who wrote this?",
@@ -457,6 +411,52 @@
    "sources": [
     "https://www.sefaria.org/api/texts/Guide_for_the_Perplexed,_Prefatory_Remarks?context=0&lang=en",
     "bankbuild/philosophy_refresh/units/jewish-philosophers-of-the-middle-ages/facts.md F21, F22, F53"
+   ]
+  }
+ },
+ "0eef8fa257": {
+  "first": {
+   "question": "Judah Halevi, a physician and one of the greatest Hebrew poets of Spain, lived about 900 years ago. In one of his poems he wrote, 'My heart is in the east, and I in the uttermost west.' What did that longing lead him to do late in his life?",
+   "answer": "He set out for the Land of Israel, sailing by way of Egypt",
+   "choices": [
+    "He set out for the Khazar lands, once ruled by Jewish kings",
+    "He set out for Persia, writing about the Jews he met on the way",
+    "He set out for the Land of Israel, sailing by way of Egypt",
+    "He set out for Baghdad, to teach in its old Jewish academies"
+   ],
+   "context": "Halevi left Spain in 1140, spent some months in Egypt, and in May 1141 sailed on toward the land his poems longed for; he died that summer, and where is not known (the tale of a horseman who struck him down at Jerusalem's gates was written down centuries later). His Kuzari taught that prophecy belongs to that land. The Khazar kingdom had fallen long before his day, Baghdad's academy was Saadia Gaon's world two centuries earlier, and the traveller who wrote about the Jews as far as Persia was Benjamin of Tudela."
+  },
+  "first_hash": "2572d3142d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2572d3142d",
+    "was": {
+     "question": "Judah Halevi, a physician and one of the greatest Hebrew poets of Spain, lived about 900 years ago. In one of his poems he wrote, 'My heart is in the east, and I in the uttermost west.' What did that longing lead him to do late in his life?",
+     "answer": "He set out for the Land of Israel, sailing by way of Egypt",
+     "choices": [
+      "He set out for the Khazar lands, once ruled by Jewish kings",
+      "He set out for Persia, writing about the Jews he met on the way",
+      "He set out for the Land of Israel, sailing by way of Egypt",
+      "He set out for Baghdad, to teach in its old Jewish academies"
+     ],
+     "context": "Halevi left Spain in 1140, spent some months in Egypt, and in May 1141 sailed on toward the land his poems longed for; he died that summer, and where is not known (the tale of a horseman who struck him down at Jerusalem's gates was written down centuries later). His Kuzari taught that prophecy belongs to that land. The Khazar kingdom had fallen long before his day, Baghdad's academy was Saadia Gaon's world two centuries earlier, and the traveller who wrote about the Jews as far as Persia was Benjamin of Tudela."
+    },
+    "why": "'The east' could be Baghdad or Persia, and once the stem names the land the old key is printed in it: turned round, it tells the journey and asks for the reproach in his own book that the journey answers."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what in the east he longed for, since Baghdad and Persia are east too: he was a Jew, and his poems grieve over Zion, the ruined holy city of his people, which he had never seen."
+  },
+  "check": {
+   "of": "c38ae8466b31",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sefaria.org/api/texts/Sefer_Kuzari.2.22-24?context=0&lang=en",
+    "bankbuild/philosophy_refresh/units/jewish-philosophers-of-the-middle-ages/facts.md F12, F17, F51"
    ]
   }
  }

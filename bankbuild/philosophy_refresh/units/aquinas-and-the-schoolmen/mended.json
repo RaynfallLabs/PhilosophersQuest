@@ -46,53 +46,6 @@
    ]
   }
  },
- "0f9cc5df90": {
-  "first": {
-   "question": "Thomas Aquinas asked whether a man may kill an attacker in order to save his own life. Which line did he write in his answer?",
-   "answer": "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.",
-   "choices": [
-    "If our life be in danger from plots, or from open violence, or from the weapons of robbers or enemies, every means of securing our safety is honourable.",
-    "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.",
-    "A Covenant not to defend my selfe from force, by force, is alwayes voyd.",
-    "One may destroy a man who makes war upon him, or has discovered an enmity to his being, for the same reason that he may kill a wolf or a lion."
-   ],
-   "context": "Aquinas wrote it in the Summa (II-II, question 64, article 7): the defender means to save his life, and the attacker's death is beside his intention, though more force than needed makes the act unlawful. The idea is now called the principle of double effect. Cicero allowed every means of self-defence, Thomas Hobbes held that no promise can take away a man's right to defend himself, and John Locke that an attacker may be killed like a wolf or a lion."
-  },
-  "first_hash": "a7e4137676",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a7e4137676",
-    "was": {
-     "question": "Thomas Aquinas asked whether a man may kill an attacker in order to save his own life. Which line did he write in his answer?",
-     "answer": "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.",
-     "choices": [
-      "If our life be in danger from plots, or from open violence, or from the weapons of robbers or enemies, every means of securing our safety is honourable.",
-      "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.",
-      "A Covenant not to defend my selfe from force, by force, is alwayes voyd.",
-      "One may destroy a man who makes war upon him, or has discovered an enmity to his being, for the same reason that he may kill a wolf or a lion."
-     ],
-     "context": "Aquinas wrote it in the Summa (II-II, question 64, article 7): the defender means to save his life, and the attacker's death is beside his intention, though more force than needed makes the act unlawful. The idea is now called the principle of double effect. Cicero allowed every means of self-defence, Thomas Hobbes held that no promise can take away a man's right to defend himself, and John Locke that an attacker may be killed like a wolf or a lion."
-    },
-    "why": "All four lines said yes and he was not placed. The stem now gives his difficulty (no private man may set out to kill, yet a man may guard his life), which only the key squares. Hobbes's line is given in modern spelling, so that the old spelling does not give it away."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four lines answer the question with a yes, and the stem never says who Aquinas was. Place him (a friar and teacher of the 1200s), and give his difficulty: a Christian may not set out to kill, yet a man may guard his life. Then ask how he squared the two, or say that he looked to what the man intends."
-  },
-  "check": {
-   "of": "d454f6e62809",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://www.newadvent.org/summa/3064.htm",
-    "https://standardebooks.org/ebooks/thomas-hobbes/leviathan/text/chapter-14"
-   ]
-  }
- },
  "c91d656355": {
   "first": {
    "question": "Albert the Great was a Dominican friar and teacher of the 1200s, when the universities of Europe were young. Which line did he write?",
@@ -385,6 +338,53 @@
    "why": "",
    "sources": [
     "bankbuild/philosophy_refresh/units/aquinas-and-the-schoolmen/facts.md"
+   ]
+  }
+ },
+ "0f9cc5df90": {
+  "first": {
+   "question": "Thomas Aquinas asked whether a man may kill an attacker in order to save his own life. Which line did he write in his answer?",
+   "answer": "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.",
+   "choices": [
+    "If our life be in danger from plots, or from open violence, or from the weapons of robbers or enemies, every means of securing our safety is honourable.",
+    "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.",
+    "A Covenant not to defend my selfe from force, by force, is alwayes voyd.",
+    "One may destroy a man who makes war upon him, or has discovered an enmity to his being, for the same reason that he may kill a wolf or a lion."
+   ],
+   "context": "Aquinas wrote it in the Summa (II-II, question 64, article 7): the defender means to save his life, and the attacker's death is beside his intention, though more force than needed makes the act unlawful. The idea is now called the principle of double effect. Cicero allowed every means of self-defence, Thomas Hobbes held that no promise can take away a man's right to defend himself, and John Locke that an attacker may be killed like a wolf or a lion."
+  },
+  "first_hash": "a7e4137676",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a7e4137676",
+    "was": {
+     "question": "Thomas Aquinas asked whether a man may kill an attacker in order to save his own life. Which line did he write in his answer?",
+     "answer": "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.",
+     "choices": [
+      "If our life be in danger from plots, or from open violence, or from the weapons of robbers or enemies, every means of securing our safety is honourable.",
+      "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.",
+      "A Covenant not to defend my selfe from force, by force, is alwayes voyd.",
+      "One may destroy a man who makes war upon him, or has discovered an enmity to his being, for the same reason that he may kill a wolf or a lion."
+     ],
+     "context": "Aquinas wrote it in the Summa (II-II, question 64, article 7): the defender means to save his life, and the attacker's death is beside his intention, though more force than needed makes the act unlawful. The idea is now called the principle of double effect. Cicero allowed every means of self-defence, Thomas Hobbes held that no promise can take away a man's right to defend himself, and John Locke that an attacker may be killed like a wolf or a lion."
+    },
+    "why": "All four lines said yes and he was not placed. The stem now gives his difficulty (no private man may set out to kill, yet a man may guard his life), which only the key squares. Hobbes's line is given in modern spelling, so that the old spelling does not give it away."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four lines answer the question with a yes, and the stem never says who Aquinas was. Place him (a friar and teacher of the 1200s), and give his difficulty: a Christian may not set out to kill, yet a man may guard his life. Then ask how he squared the two, or say that he looked to what the man intends."
+  },
+  "check": {
+   "of": "11a909183964",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.newadvent.org/summa/3064.htm",
+    "https://standardebooks.org/ebooks/thomas-hobbes/leviathan/text/chapter-14"
    ]
   }
  }

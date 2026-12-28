@@ -142,54 +142,6 @@
    ]
   }
  },
- "653231f9ba": {
-  "first": {
-   "question": "Ashoka's edicts told ordinary people what dhamma, right conduct, asked of them in their daily lives. Which teaching comes from the edicts?",
-   "answer": "Respect parents, treat servants well, be generous to priests and monks",
-   "choices": [
-    "Work to grow rich, since giving to others depends on wealth",
-    "Give up learning and cleverness, and live plain and simple lives",
-    "Farm the land and fight in war, so that the state grows rich and strong",
-    "Respect parents, treat servants well, be generous to priests and monks"
-   ],
-   "context": "Rock Edict 11 says dhamma 'consists of this: proper behavior towards servants and employees, respect for mother and father, generosity to friends, companions, relations, Brahmans and ascetics, and not killing living beings.' Kautilya held that wealth alone is important, since charity and desire depend on it; Laozi urged giving up learning and cleverness; and the Book of Lord Shang, in China, would keep the people to farming and fighting, the work that made a state rich and strong."
-  },
-  "first_hash": "eaf77ba766",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "eaf77ba766",
-    "was": {
-     "question": "Ashoka's edicts told ordinary people what dhamma, right conduct, asked of them in their daily lives. Which teaching comes from the edicts?",
-     "answer": "Respect parents, treat servants well, be generous to priests and monks",
-     "choices": [
-      "Work to grow rich, since giving to others depends on wealth",
-      "Give up learning and cleverness, and live plain and simple lives",
-      "Farm the land and fight in war, so that the state grows rich and strong",
-      "Respect parents, treat servants well, be generous to priests and monks"
-     ],
-     "context": "Rock Edict 11 says dhamma 'consists of this: proper behavior towards servants and employees, respect for mother and father, generosity to friends, companions, relations, Brahmans and ascetics, and not killing living beings.' Kautilya held that wealth alone is important, since charity and desire depend on it; Laozi urged giving up learning and cleverness; and the Book of Lord Shang, in China, would keep the people to farming and fighting, the work that made a state rich and strong."
-    },
-    "why": "Ashoka and the word 'edict' were not placed, and any advice for daily life fitted: the stem now says who he was, that he wanted no harm done, and that dhamma is about how to act toward others. Farming and fighting was dead, so the old Greek rule of harming enemies replaces it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Ashoka is not placed. Say that he was an emperor of India in the 200s BC who, sickened by a bloody war that he had won, turned to the Buddha's teaching and had his messages cut into rocks and pillars all over his lands; an edict is a ruler's public order."
-  },
-  "check": {
-   "of": "7f7e0cb27127",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "note": "The Greek rule of harming enemies clashes with 'wanted no living thing to be harmed', as it should.",
-   "sources": [
-    "https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html",
-    "https://grokipedia.com/page/Ashoka",
-    "bankbuild/philosophy_refresh/units/kautilya-and-ashoka/facts.md F14, F21, F31, F61"
-   ]
-  }
- },
  "711c84f653": {
   "first": {
    "question": "Kautilya warned that a land could fall into the disorder of 'the proverb of fishes,' in which 'the strong will swallow the weak.' What did he say would bring it on?",
@@ -482,6 +434,54 @@
     "bankbuild/philosophy_refresh/units/kautilya-and-ashoka/facts.md (the circle of states)"
    ],
    "note": "Length only, no fault of fact: stem plus choices come to 813 characters, and the bank's notes give 770 for T2."
+  }
+ },
+ "653231f9ba": {
+  "first": {
+   "question": "Ashoka's edicts told ordinary people what dhamma, right conduct, asked of them in their daily lives. Which teaching comes from the edicts?",
+   "answer": "Respect parents, treat servants well, be generous to priests and monks",
+   "choices": [
+    "Work to grow rich, since giving to others depends on wealth",
+    "Give up learning and cleverness, and live plain and simple lives",
+    "Farm the land and fight in war, so that the state grows rich and strong",
+    "Respect parents, treat servants well, be generous to priests and monks"
+   ],
+   "context": "Rock Edict 11 says dhamma 'consists of this: proper behavior towards servants and employees, respect for mother and father, generosity to friends, companions, relations, Brahmans and ascetics, and not killing living beings.' Kautilya held that wealth alone is important, since charity and desire depend on it; Laozi urged giving up learning and cleverness; and the Book of Lord Shang, in China, would keep the people to farming and fighting, the work that made a state rich and strong."
+  },
+  "first_hash": "eaf77ba766",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "eaf77ba766",
+    "was": {
+     "question": "Ashoka's edicts told ordinary people what dhamma, right conduct, asked of them in their daily lives. Which teaching comes from the edicts?",
+     "answer": "Respect parents, treat servants well, be generous to priests and monks",
+     "choices": [
+      "Work to grow rich, since giving to others depends on wealth",
+      "Give up learning and cleverness, and live plain and simple lives",
+      "Farm the land and fight in war, so that the state grows rich and strong",
+      "Respect parents, treat servants well, be generous to priests and monks"
+     ],
+     "context": "Rock Edict 11 says dhamma 'consists of this: proper behavior towards servants and employees, respect for mother and father, generosity to friends, companions, relations, Brahmans and ascetics, and not killing living beings.' Kautilya held that wealth alone is important, since charity and desire depend on it; Laozi urged giving up learning and cleverness; and the Book of Lord Shang, in China, would keep the people to farming and fighting, the work that made a state rich and strong."
+    },
+    "why": "Ashoka and the word 'edict' were not placed, and any advice for daily life fitted: the stem now says who he was, that he wanted no harm done, and that dhamma is about how to act toward others. Farming and fighting was dead, so the old Greek rule of harming enemies replaces it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Ashoka is not placed. Say that he was an emperor of India in the 200s BC who, sickened by a bloody war that he had won, turned to the Buddha's teaching and had his messages cut into rocks and pillars all over his lands; an edict is a ruler's public order."
+  },
+  "check": {
+   "of": "52abae91190c",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The Greek rule of harming enemies clashes with 'wanted no living thing to be harmed', as it should.",
+   "sources": [
+    "https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html",
+    "https://grokipedia.com/page/Ashoka",
+    "bankbuild/philosophy_refresh/units/kautilya-and-ashoka/facts.md F14, F21, F31, F61"
+   ]
   }
  }
 }

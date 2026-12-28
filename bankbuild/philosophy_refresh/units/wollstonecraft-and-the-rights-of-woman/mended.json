@@ -180,51 +180,6 @@
    ]
   }
  },
- "f385257066": {
-  "first": {
-   "question": "Judith Sargent Murray, Mary Wollstonecraft, Abigail Adams and Olympe de Gouges each wrote lines still quoted in the cause of women. Which lines did Judith Sargent Murray write?",
-   "answer": "As their years increase, the sister must be wholly domesticated, while the brother is led by the hand through all the flowery paths of science.",
-   "choices": [
-    "My own sex, I hope, will excuse me, if I treat them like rational creatures, instead of flattering their fascinating graces.",
-    "As their years increase, the sister must be wholly domesticated, while the brother is led by the hand through all the flowery paths of science.",
-    "Woman is born free and remains equal to man in rights. Social distinctions may only be based on common utility.",
-    "I desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors. Do not put such unlimited power into the hands of the Husbands."
-   ],
-   "context": "Murray wrote it in 'On the Equality of the Sexes', written by 1779 and printed in the Massachusetts Magazine in 1790 under the name Constantia; she had shared a tutor with her brother Winthrop while he was readied for Harvard College, which took no women, and 'science' then meant learning of every kind. The rational creatures are Wollstonecraft's (1792), the born-free article is de Gouges's (1791), and 'Remember the Ladies' is Abigail Adams's letter of March 1776."
-  },
-  "first_hash": "6c0a02e0e2",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "6c0a02e0e2",
-    "was": {
-     "question": "Judith Sargent Murray, Mary Wollstonecraft, Abigail Adams and Olympe de Gouges each wrote lines still quoted in the cause of women. Which lines did Judith Sargent Murray write?",
-     "answer": "As their years increase, the sister must be wholly domesticated, while the brother is led by the hand through all the flowery paths of science.",
-     "choices": [
-      "My own sex, I hope, will excuse me, if I treat them like rational creatures, instead of flattering their fascinating graces.",
-      "As their years increase, the sister must be wholly domesticated, while the brother is led by the hand through all the flowery paths of science.",
-      "Woman is born free and remains equal to man in rights. Social distinctions may only be based on common utility.",
-      "I desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors. Do not put such unlimited power into the hands of the Husbands."
-     ],
-     "context": "Murray wrote it in 'On the Equality of the Sexes', written by 1779 and printed in the Massachusetts Magazine in 1790 under the name Constantia; she had shared a tutor with her brother Winthrop while he was readied for Harvard College, which took no women, and 'science' then meant learning of every kind. The rational creatures are Wollstonecraft's (1792), the born-free article is de Gouges's (1791), and 'Remember the Ladies' is Abigail Adams's letter of March 1776."
-    },
-    "why": "Four bare names and four lines on one subject: now tells Murray's own girlhood beside a boy being made ready for Harvard, and the occasion of each of the other lines. Adams's line is cut at a sentence end to make room."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Four bare names and four lines on one subject. Place Murray: a merchant's daughter in Massachusetts who watched her brother being taught for college while she was kept at home, and who wrote On the Equality of the Sexes in 1790. Then the line about sister and brother is hers."
-  },
-  "check": {
-   "of": "6bb0e3e6846b",
-   "round": "k9",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://digital.library.upenn.edu/women/murray/equality/equality.html"
-   ]
-  }
- },
  "f4fd71c0fc": {
   "first": {
    "question": "Millicent Fawcett, a leader of the campaign for women's votes in Britain, later claimed Mary Wollstonecraft as the foremother of that struggle. What did Wollstonecraft write about women and government in A Vindication of the Rights of Woman?",
@@ -451,6 +406,51 @@
    "why": "",
    "sources": [
     "bankbuild/philosophy_refresh/units/wollstonecraft-and-the-rights-of-woman/facts.md (wording only, no new fact)"
+   ]
+  }
+ },
+ "f385257066": {
+  "first": {
+   "question": "Judith Sargent Murray, Mary Wollstonecraft, Abigail Adams and Olympe de Gouges each wrote lines still quoted in the cause of women. Which lines did Judith Sargent Murray write?",
+   "answer": "As their years increase, the sister must be wholly domesticated, while the brother is led by the hand through all the flowery paths of science.",
+   "choices": [
+    "My own sex, I hope, will excuse me, if I treat them like rational creatures, instead of flattering their fascinating graces.",
+    "As their years increase, the sister must be wholly domesticated, while the brother is led by the hand through all the flowery paths of science.",
+    "Woman is born free and remains equal to man in rights. Social distinctions may only be based on common utility.",
+    "I desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors. Do not put such unlimited power into the hands of the Husbands."
+   ],
+   "context": "Murray wrote it in 'On the Equality of the Sexes', written by 1779 and printed in the Massachusetts Magazine in 1790 under the name Constantia; she had shared a tutor with her brother Winthrop while he was readied for Harvard College, which took no women, and 'science' then meant learning of every kind. The rational creatures are Wollstonecraft's (1792), the born-free article is de Gouges's (1791), and 'Remember the Ladies' is Abigail Adams's letter of March 1776."
+  },
+  "first_hash": "6c0a02e0e2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6c0a02e0e2",
+    "was": {
+     "question": "Judith Sargent Murray, Mary Wollstonecraft, Abigail Adams and Olympe de Gouges each wrote lines still quoted in the cause of women. Which lines did Judith Sargent Murray write?",
+     "answer": "As their years increase, the sister must be wholly domesticated, while the brother is led by the hand through all the flowery paths of science.",
+     "choices": [
+      "My own sex, I hope, will excuse me, if I treat them like rational creatures, instead of flattering their fascinating graces.",
+      "As their years increase, the sister must be wholly domesticated, while the brother is led by the hand through all the flowery paths of science.",
+      "Woman is born free and remains equal to man in rights. Social distinctions may only be based on common utility.",
+      "I desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors. Do not put such unlimited power into the hands of the Husbands."
+     ],
+     "context": "Murray wrote it in 'On the Equality of the Sexes', written by 1779 and printed in the Massachusetts Magazine in 1790 under the name Constantia; she had shared a tutor with her brother Winthrop while he was readied for Harvard College, which took no women, and 'science' then meant learning of every kind. The rational creatures are Wollstonecraft's (1792), the born-free article is de Gouges's (1791), and 'Remember the Ladies' is Abigail Adams's letter of March 1776."
+    },
+    "why": "Four bare names and four lines on one subject: now tells Murray's own girlhood beside a boy being made ready for Harvard, and the occasion of each of the other lines. Adams's line is cut at a sentence end to make room."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Four bare names and four lines on one subject. Place Murray: a merchant's daughter in Massachusetts who watched her brother being taught for college while she was kept at home, and who wrote On the Equality of the Sexes in 1790. Then the line about sister and brother is hers."
+  },
+  "check": {
+   "of": "ed29b25e5b59",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://digital.library.upenn.edu/women/murray/equality/equality.html"
    ]
   }
  }

@@ -186,53 +186,6 @@
    ]
   }
  },
- "52f10034cc": {
-  "first": {
-   "question": "In his book On the Heavens, Aristotle wrote about how heavy bodies fall. Which line did he write?",
-   "answer": "If one weight is twice another, it will take half as long over a given movement.",
-   "choices": [
-    "When they are travelling through the void and meet with no resistance, the atoms must move with equal speed.",
-    "If one weight is twice another, it will take half as long over a given movement.",
-    "The tendency of each towards its kindred element makes the body which is moved heavy.",
-    "The way up and the way down is one and the same."
-   ],
-   "context": "Aristotle taught that the heavier a body is, the faster it falls, which matches what anyone sees in air and water, where a stone sinks faster than a leaf; nearly two thousand years later Galileo's experiments with rolling weights showed the rule was wrong. Epicurus said that in empty space all atoms move at the same speed, Plato's Timaeus explains weight as each body's pull toward its own kind, and Heraclitus said that the way up and the way down are one and the same."
-  },
-  "first_hash": "f47c94c8ea",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f47c94c8ea",
-    "was": {
-     "question": "In his book On the Heavens, Aristotle wrote about how heavy bodies fall. Which line did he write?",
-     "answer": "If one weight is twice another, it will take half as long over a given movement.",
-     "choices": [
-      "When they are travelling through the void and meet with no resistance, the atoms must move with equal speed.",
-      "If one weight is twice another, it will take half as long over a given movement.",
-      "The tendency of each towards its kindred element makes the body which is moved heavy.",
-      "The way up and the way down is one and the same."
-     ],
-     "context": "Aristotle taught that the heavier a body is, the faster it falls, which matches what anyone sees in air and water, where a stone sinks faster than a leaf; nearly two thousand years later Galileo's experiments with rolling weights showed the rule was wrong. Epicurus said that in empty space all atoms move at the same speed, Plato's Timaeus explains weight as each body's pull toward its own kind, and Heraclitus said that the way up and the way down are one and the same."
-    },
-    "why": "A student who knew that Aristotle's heavy things seek their own place could pick Plato's line: the stem now says that the rule is about how fast heavy and light things fall, what he saw, and that Galileo proved it wrong."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A student who has learned that Aristotle thought heavy things seek their own place would pick the 'kindred element' line. Say that the line is about how fast bodies fall, and that Galileo later showed that it was wrong."
-  },
-  "check": {
-   "of": "b1c13a082acc",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://classics.mit.edu/Aristotle/heavens.1.i.html",
-    "https://grokipedia.com/page/Galileo_Galilei"
-   ]
-  }
- },
  "aba13024bb": {
   "first": {
    "question": "In the twelfth book of his Metaphysics, Aristotle asked what first sets the heavens turning. Which line did he write about it?",
@@ -292,6 +245,53 @@
    "note": "",
    "sources": [
     "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+   ]
+  }
+ },
+ "52f10034cc": {
+  "first": {
+   "question": "In his book On the Heavens, Aristotle wrote about how heavy bodies fall. Which line did he write?",
+   "answer": "If one weight is twice another, it will take half as long over a given movement.",
+   "choices": [
+    "When they are travelling through the void and meet with no resistance, the atoms must move with equal speed.",
+    "If one weight is twice another, it will take half as long over a given movement.",
+    "The tendency of each towards its kindred element makes the body which is moved heavy.",
+    "The way up and the way down is one and the same."
+   ],
+   "context": "Aristotle taught that the heavier a body is, the faster it falls, which matches what anyone sees in air and water, where a stone sinks faster than a leaf; nearly two thousand years later Galileo's experiments with rolling weights showed the rule was wrong. Epicurus said that in empty space all atoms move at the same speed, Plato's Timaeus explains weight as each body's pull toward its own kind, and Heraclitus said that the way up and the way down are one and the same."
+  },
+  "first_hash": "f47c94c8ea",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f47c94c8ea",
+    "was": {
+     "question": "In his book On the Heavens, Aristotle wrote about how heavy bodies fall. Which line did he write?",
+     "answer": "If one weight is twice another, it will take half as long over a given movement.",
+     "choices": [
+      "When they are travelling through the void and meet with no resistance, the atoms must move with equal speed.",
+      "If one weight is twice another, it will take half as long over a given movement.",
+      "The tendency of each towards its kindred element makes the body which is moved heavy.",
+      "The way up and the way down is one and the same."
+     ],
+     "context": "Aristotle taught that the heavier a body is, the faster it falls, which matches what anyone sees in air and water, where a stone sinks faster than a leaf; nearly two thousand years later Galileo's experiments with rolling weights showed the rule was wrong. Epicurus said that in empty space all atoms move at the same speed, Plato's Timaeus explains weight as each body's pull toward its own kind, and Heraclitus said that the way up and the way down are one and the same."
+    },
+    "why": "A student who knew that Aristotle's heavy things seek their own place could pick Plato's line: the stem now says that the rule is about how fast heavy and light things fall, what he saw, and that Galileo proved it wrong."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A student who has learned that Aristotle thought heavy things seek their own place would pick the 'kindred element' line. Say that the line is about how fast bodies fall, and that Galileo later showed that it was wrong."
+  },
+  "check": {
+   "of": "de778704a988",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/heavens.1.i.html",
+    "https://grokipedia.com/page/Galileo_Galilei"
    ]
   }
  }

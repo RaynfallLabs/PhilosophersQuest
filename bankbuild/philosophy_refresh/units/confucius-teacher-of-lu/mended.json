@@ -92,53 +92,6 @@
    ]
   }
  },
- "fa0c9672bd": {
-  "first": {
-   "question": "The teachers of ancient China did not agree about music. Which line about music did Confucius speak?",
-   "answer": "I did not think that music could have been made so excellent as this.",
-   "choices": [
-    "The music of the present day is just like the music of antiquity.",
-    "I did not think that music could have been made so excellent as this.",
-    "The five colours make man's eyes blind; the five notes make his ears deaf.",
-    "To have music is wrong."
-   ],
-   "context": "Confucius said it in the state of Qi, after he heard the ancient Shao music and was so moved that for three months he did not know the taste of meat (Analects 7.14); he taught that music gives a good character its finish. Mencius told a king who loved the popular music of his day that it could serve good rule as well as the music of old, if he shared his joy with his people; the Daodejing warns that the five notes deafen the ears; and Mozi condemned music as a waste of what the people needed for food and clothing."
-  },
-  "first_hash": "fb9a5fcc8b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "fb9a5fcc8b",
-    "was": {
-     "question": "The teachers of ancient China did not agree about music. Which line about music did Confucius speak?",
-     "answer": "I did not think that music could have been made so excellent as this.",
-     "choices": [
-      "The music of the present day is just like the music of antiquity.",
-      "I did not think that music could have been made so excellent as this.",
-      "The five colours make man's eyes blind; the five notes make his ears deaf.",
-      "To have music is wrong."
-     ],
-     "context": "Confucius said it in the state of Qi, after he heard the ancient Shao music and was so moved that for three months he did not know the taste of meat (Analects 7.14); he taught that music gives a good character its finish. Mencius told a king who loved the popular music of his day that it could serve good rule as well as the music of old, if he shared his joy with his people; the Daodejing warns that the five notes deafen the ears; and Mozi condemned music as a waste of what the people needed for food and clothing."
-    },
-    "why": "The stem did not say what Confucius cared about, so the line on ancient music tempted a fair reader: the stem now tells of the Shao, what it did to him, and that he set it above the music of his day."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem does not say who Confucius was or what he cared about, and 'the music of the present day is just like the music of antiquity' sounds like a lover of old ways. Say that he treasured the music and rites of the ancient kings, and that he had just heard one of their pieces in the state of Qi."
-  },
-  "check": {
-   "of": "6383cc30e929",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://www.gutenberg.org/cache/epub/3330/pg3330.txt",
-    "https://grokipedia.com/page/Confucius"
-   ]
-  }
- },
  "f29bea709f": {
   "first": {
    "question": "Ji Kang, head of the most powerful family in Confucius's home state, asked him whether he should put wicked people to death to make the rest good. Confucius answered, \"The relation between superiors and inferiors, is like that between the wind and the grass. The grass must bend, when the wind blows across it.\" What did he mean?",
@@ -433,6 +386,53 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Confucius%27_Birthday",
     "https://en.wikipedia.org/wiki/Public_holidays_in_Taiwan",
+    "https://grokipedia.com/page/Confucius"
+   ]
+  }
+ },
+ "fa0c9672bd": {
+  "first": {
+   "question": "The teachers of ancient China did not agree about music. Which line about music did Confucius speak?",
+   "answer": "I did not think that music could have been made so excellent as this.",
+   "choices": [
+    "The music of the present day is just like the music of antiquity.",
+    "I did not think that music could have been made so excellent as this.",
+    "The five colours make man's eyes blind; the five notes make his ears deaf.",
+    "To have music is wrong."
+   ],
+   "context": "Confucius said it in the state of Qi, after he heard the ancient Shao music and was so moved that for three months he did not know the taste of meat (Analects 7.14); he taught that music gives a good character its finish. Mencius told a king who loved the popular music of his day that it could serve good rule as well as the music of old, if he shared his joy with his people; the Daodejing warns that the five notes deafen the ears; and Mozi condemned music as a waste of what the people needed for food and clothing."
+  },
+  "first_hash": "fb9a5fcc8b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fb9a5fcc8b",
+    "was": {
+     "question": "The teachers of ancient China did not agree about music. Which line about music did Confucius speak?",
+     "answer": "I did not think that music could have been made so excellent as this.",
+     "choices": [
+      "The music of the present day is just like the music of antiquity.",
+      "I did not think that music could have been made so excellent as this.",
+      "The five colours make man's eyes blind; the five notes make his ears deaf.",
+      "To have music is wrong."
+     ],
+     "context": "Confucius said it in the state of Qi, after he heard the ancient Shao music and was so moved that for three months he did not know the taste of meat (Analects 7.14); he taught that music gives a good character its finish. Mencius told a king who loved the popular music of his day that it could serve good rule as well as the music of old, if he shared his joy with his people; the Daodejing warns that the five notes deafen the ears; and Mozi condemned music as a waste of what the people needed for food and clothing."
+    },
+    "why": "The stem did not say what Confucius cared about, so the line on ancient music tempted a fair reader: the stem now tells of the Shao, what it did to him, and that he set it above the music of his day."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem does not say who Confucius was or what he cared about, and 'the music of the present day is just like the music of antiquity' sounds like a lover of old ways. Say that he treasured the music and rites of the ancient kings, and that he had just heard one of their pieces in the state of Qi."
+  },
+  "check": {
+   "of": "264460379033",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/3330/pg3330.txt",
     "https://grokipedia.com/page/Confucius"
    ]
   }

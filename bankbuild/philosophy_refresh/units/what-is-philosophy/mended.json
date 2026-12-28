@@ -276,52 +276,6 @@
    ]
   }
  },
- "027f43c44f": {
-  "first": {
-   "question": "One Greek philosopher had to argue against an idea that friends of his own had brought into philosophy, and he explained himself in writing: 'while both are dear, piety requires us to honour truth above our friends.' The dearest of those friends was his own teacher. Who wrote it?",
-   "answer": "Aristotle",
-   "choices": [
-    "Aristotle",
-    "Xenophon",
-    "Diogenes",
-    "Zeno of Elea"
-   ],
-   "context": "Aristotle wrote it in his Nicomachean Ethics, arguing against the perfect Form of the Good taught by Plato, his teacher of some twenty years; piety here means a sacred duty, and later writers made his words into the Latin 'Plato is my friend, but truth is a better friend'. Xenophon wrote in praise of his teacher Socrates, Zeno of Elea defended his teacher Parmenides, and Diogenes mocked Plato but never studied under him."
-  },
-  "first_hash": "c34cad70ae",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c34cad70ae",
-    "was": {
-     "question": "One Greek philosopher had to argue against an idea that friends of his own had brought into philosophy, and he explained himself in writing: 'while both are dear, piety requires us to honour truth above our friends.' The dearest of those friends was his own teacher. Who wrote it?",
-     "answer": "Aristotle",
-     "choices": [
-      "Aristotle",
-      "Xenophon",
-      "Diogenes",
-      "Zeno of Elea"
-     ],
-     "context": "Aristotle wrote it in his Nicomachean Ethics, arguing against the perfect Form of the Good taught by Plato, his teacher of some twenty years; piety here means a sacred duty, and later writers made his words into the Latin 'Plato is my friend, but truth is a better friend'. Xenophon wrote in praise of his teacher Socrates, Zeno of Elea defended his teacher Parmenides, and Diogenes mocked Plato but never studied under him."
-    },
-    "why": "The idea he argued against was not told, so the scene was a riddle. The stem now says in one line what the teacher held; the context says why the student rejected it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Name the idea in a few words: his teacher held that every good thing we see is only a copy of one perfect Good beyond this world. Then the quarrel between pupil and teacher is a scene and not a riddle."
-  },
-  "check": {
-   "of": "b864011044c3",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "Context says \"just before he argued against the perfect Good\": right, the line opens I.6 and the arguments follow.",
-   "sources": [
-    "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html"
-   ]
-  }
- },
  "d0d74a6685": {
   "first": {
    "question": "Socrates's old friend Crito came to the prison with a plan of escape and begged him to take it. Socrates answered that, now as always, he followed one guide alone. What was it?",
@@ -365,6 +319,52 @@
    "note": "",
    "sources": [
     "https://classics.mit.edu/Plato/crito.html"
+   ]
+  }
+ },
+ "5a535975ed": {
+  "first": {
+   "question": "One Greek philosopher had to argue against an idea that friends of his own had brought into philosophy, and he explained himself in writing: 'while both are dear, piety requires us to honour truth above our friends.' The dearest of those friends was his own teacher. Who wrote it?",
+   "answer": "Aristotle",
+   "choices": [
+    "Aristotle",
+    "Xenophon",
+    "Diogenes",
+    "Zeno of Elea"
+   ],
+   "context": "Aristotle wrote it in his Nicomachean Ethics, arguing against the perfect Form of the Good taught by Plato, his teacher of some twenty years; piety here means a sacred duty, and later writers made his words into the Latin 'Plato is my friend, but truth is a better friend'. Xenophon wrote in praise of his teacher Socrates, Zeno of Elea defended his teacher Parmenides, and Diogenes mocked Plato but never studied under him."
+  },
+  "first_hash": "c34cad70ae",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c34cad70ae",
+    "was": {
+     "question": "One Greek philosopher had to argue against an idea that friends of his own had brought into philosophy, and he explained himself in writing: 'while both are dear, piety requires us to honour truth above our friends.' The dearest of those friends was his own teacher. Who wrote it?",
+     "answer": "Aristotle",
+     "choices": [
+      "Aristotle",
+      "Xenophon",
+      "Diogenes",
+      "Zeno of Elea"
+     ],
+     "context": "Aristotle wrote it in his Nicomachean Ethics, arguing against the perfect Form of the Good taught by Plato, his teacher of some twenty years; piety here means a sacred duty, and later writers made his words into the Latin 'Plato is my friend, but truth is a better friend'. Xenophon wrote in praise of his teacher Socrates, Zeno of Elea defended his teacher Parmenides, and Diogenes mocked Plato but never studied under him."
+    },
+    "why": "The idea he argued against was not told, so the scene was a riddle. The stem now says in one line what the teacher held; the context says why the student rejected it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Name the idea in a few words: his teacher held that every good thing we see is only a copy of one perfect Good beyond this world. Then the quarrel between pupil and teacher is a scene and not a riddle."
+  },
+  "check": {
+   "of": "3fb4c2b12a1b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Context says \"just before he argued against the perfect Good\": right, the line opens I.6 and the arguments follow.",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html"
    ]
   }
  }
