@@ -1,6 +1,16 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "01cd203f9d: no scene reader has read this stem",
+  "7c590e6df0: no scene reader has read this stem",
+  "b2995769c4: no scene reader has read this stem",
+  "4ba95a7d77: no scene reader has read this stem",
+  "10c8cfd8a2: no scene reader has read this stem",
+  "95ef5d501b: no scene reader has tried these choices: ['A branch with only tellers was losing its customers to other banks']",
+  "6aeae1a8cb: no scene reader has read this stem",
+  "3ad83ae90e: no scene reader has read this stem",
+  "a405ae40b8: no scene reader has read this stem"
+ ],
  "questions": {
   "cabd4f25d2": {
    "fail": [],
@@ -10,43 +20,43 @@
    ],
    "flag": []
   },
-  "61b07af0d4": {
+  "01cd203f9d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(125>85)"
+    "voice: too_long(132>85)"
    ],
    "flag": []
   },
-  "af86f80fff": {
+  "7c590e6df0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(125>85)"
+    "voice: too_long(128>85)"
    ],
    "flag": []
   },
-  "a255157188": {
+  "b2995769c4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(118>85)"
+    "voice: too_long(122>85)"
    ],
    "flag": []
   },
-  "7b426d8459": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(113>85)"
-   ],
-   "flag": []
-  },
-  "21874c9359": {
+  "4ba95a7d77": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(119>85)"
+   ],
+   "flag": []
+  },
+  "10c8cfd8a2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(129>85)"
    ],
    "flag": []
   },
@@ -58,30 +68,34 @@
    ],
    "flag": []
   },
-  "58f79bccf8": {
+  "6aeae1a8cb": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(129>85)"
+    "voice: too_long(126>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): les"
+   ]
+  },
+  "3ad83ae90e": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(136>85)"
    ],
    "flag": []
   },
-  "d8856b68c4": {
+  "a405ae40b8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(119>85)"
+    "voice: too_long(121>85)"
    ],
-   "flag": []
-  },
-  "9891a975d5": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(105>85)"
-   ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): own"
+   ]
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }

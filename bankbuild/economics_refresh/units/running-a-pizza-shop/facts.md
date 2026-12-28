@@ -82,3 +82,9 @@ Pages were read on 2026-12-28 with WebFetch or WebSearch. "Search only" marks a 
 Rewritten after the first draft: 2 (it asked what Gina had left out, and the stem had just told it), 5 (the key repeated "stays open"), 8 (the key repeated "empty") and 9 (the key said "next smallest").
 Hardest: 2 and 3. Easiest: 9, for a reader who follows the reason that the stem gives.
 Single source: Monaghan's Sunday (F23), which rests on his own telling; the A380 at 70 percent (F20), softened to "about as much" and backed by Reuters (F19).
+
+
+## Added at the revision (2026-12-28)
+- F30. American rail contracts give a crew a small extra sum by the number of cars, so "paid the same for a long train as for a short one" is false; the crew is still two. https://www.utu953.org/northwest-agreement-index/road-agreements/northwest-road-schedule/rule_1-2/ (the fact-checker's reading). The context now says only that two people are enough for either train.
+- F31. Monaghan's Sunday in his own words: "We never got busy, and yet we made 50% more money that night than we ever had"; "The next night I cut out the nine-inch pizza, and all the bills caught up." https://www.fiveforks.com/jeb/2005/06/tom_monaghan_fo/ (opened; a partial copy of the Fortune Small Business account in F23). Sales "rose 50 percent that night", which is why the stem says "took in". https://www.perlego.com/book/1388419/the-dominos-story-how-the-innovative-pizza-giant-used-technology-to-deliver-a-customer-experience-revolution-pdf (opened). So no question may say that there were more orders than the shop could fill, or that more people came.
+- Mistakes behind the new wrong choices. Monaghan: a saving (cheese, pay) is taken for money taken in; fewer sizes must please more people (the shop was never rushed). Gina's rent: "fixed" is taken to mean "never changes"; who sets a price is taken for what makes a cost fixed.

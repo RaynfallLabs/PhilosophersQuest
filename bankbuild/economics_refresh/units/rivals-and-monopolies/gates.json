@@ -1,49 +1,57 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "5777d5add1: no scene reader has read this stem",
+  "25b7aa98a0: no scene reader has read this stem",
+  "9ae1ee96b9: no scene reader has read this stem",
+  "bd5174c56f: no scene reader has read this stem",
+  "2438b8c318: no scene reader has read this stem",
+  "64b6c101ce: no scene reader has tried these choices: ['He sold his for 15 cents too, and waited for them to tire']",
+  "ee299cf06d: no scene reader has read this stem",
+  "084aaeed4e: no scene reader has read this stem",
+  "a61199be9c: no scene reader has read this stem"
+ ],
  "questions": {
-  "f181304a34": {
+  "5777d5add1": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(127>85)"
+    "voice: too_long(137>85)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): compan, trash",
     "tell:key_noun_leak: answer word 'company' is in the stem and no distractor"
    ]
   },
-  "7774edb503": {
+  "25b7aa98a0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(110>85)"
+    "voice: too_long(124>85)"
    ],
    "flag": []
   },
-  "290ebd7010": {
+  "9ae1ee96b9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(126>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): start"
-   ]
-  },
-  "b7c53fe65f": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(120>85)"
+    "voice: too_long(140>85)"
    ],
    "flag": []
   },
-  "816d4f1d96": {
+  "bd5174c56f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(120>85)"
+    "voice: too_long(123>85)"
+   ],
+   "flag": []
+  },
+  "2438b8c318": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(127>85)"
    ],
    "flag": []
   },
@@ -55,19 +63,19 @@
    ],
    "flag": []
   },
-  "c0beaab85f": {
+  "ee299cf06d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(123>85)"
+    "voice: too_long(128>85)"
    ],
    "flag": []
   },
-  "30a68acc92": {
+  "084aaeed4e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(125>85)"
+    "voice: too_long(129>85)"
    ],
    "flag": []
   },
@@ -79,14 +87,14 @@
    ],
    "flag": []
   },
-  "19b75e17de": {
+  "a61199be9c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(97>85)"
+    "voice: too_long(108>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }

@@ -1,12 +1,18 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "c62ad6b9f8: no scene reader has read this stem",
+  "afe0e8fcf7: no scene reader has read this stem",
+  "7e3b856a8c: no scene reader has tried these choices: ['Each of them loses money instead of earning it']",
+  "8e1426da21: no scene reader has read this stem",
+  "b797b48f55: no scene reader has read this stem"
+ ],
  "questions": {
-  "6b56dde8a9": {
+  "c62ad6b9f8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(114>85)"
+    "voice: too_long(112>85)"
    ],
    "flag": []
   },
@@ -28,11 +34,11 @@
    ],
    "flag": []
   },
-  "382abef5b2": {
+  "afe0e8fcf7": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(123>85)"
+    "voice: too_long(125>85)"
    ],
    "flag": []
   },
@@ -70,24 +76,22 @@
    ],
    "flag": []
   },
-  "aabc6c1ed1": {
+  "8e1426da21": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(112>85)"
+    "voice: too_long(123>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): inch, siz"
-   ]
+   "flag": []
   },
-  "3ff0422da1": {
+  "b797b48f55": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(122>85)"
+    "voice: too_long(120>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 5
 }
