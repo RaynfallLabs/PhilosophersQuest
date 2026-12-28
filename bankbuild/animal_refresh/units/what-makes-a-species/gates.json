@@ -13,60 +13,76 @@
    ],
    "flag": []
   },
-  "f71abb0dcd": {
-   "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.32 > 1.30"
-   ],
-   "info": [
-    "voice: short(30<40)"
-   ],
-   "flag": []
-  },
-  "16178af9b9": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "5c72b47cf2": {
-   "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.86 > 1.30"
-   ],
-   "info": [],
-   "flag": []
-  },
-  "c476e8bd21": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "ebf31d0df5": {
+  "792b547c2f": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 379 > 320"
+    "length_budget: length_budget: stem 510 > 320",
+    "voice: too_long(99>85)"
    ],
    "flag": []
   },
-  "677199d15e": {
+  "514b877801": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 599 > 320",
+    "voice: too_long(116>85)"
+   ],
    "flag": []
   },
-  "5f1dc6fc4c": {
+  "07c166a293": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 484 > 320",
+    "voice: too_long(88>85)"
+   ],
    "flag": []
   },
-  "61b41da6bd": {
+  "33434edf29": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 631 > 320",
+    "voice: too_long(114>85)"
+   ],
+   "flag": []
+  },
+  "25940a525c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 497 > 320",
+    "voice: too_long(90>85)"
+   ],
+   "flag": []
+  },
+  "682c6eff39": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 575 > 320",
+    "voice: too_long(100>85)"
+   ],
+   "flag": []
+  },
+  "04e972e371": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 452 > 320",
+    "voice: long(83>70)"
+   ],
+   "flag": []
+  },
+  "468fde4306": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 665 > 320",
+    "voice: too_long(119>85)"
+   ],
    "flag": []
   }
  },

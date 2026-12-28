@@ -46,12 +46,13 @@
    "info": [],
    "flag": []
   },
-  "922ab29228": {
+  "22ebf98c13": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 259 > 200",
+    "voice: long(48>45)"
    ],
-   "info": [],
    "flag": []
   },
   "0809f324eb": {
@@ -60,11 +61,12 @@
    "info": [],
    "flag": []
   },
-  "fe865ff528": {
+  "666bb021bb": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 216 > 200"
+    "length_budget: length_budget: stem 380 > 200",
+    "voice: too_long(68>60)"
    ],
    "flag": []
   },

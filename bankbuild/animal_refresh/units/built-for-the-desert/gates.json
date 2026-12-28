@@ -49,18 +49,22 @@
    "info": [],
    "flag": []
   },
-  "5ec03f3320": {
+  "b890e35d0d": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 265 > 200",
+    "voice: long(50>45)"
+   ],
    "flag": []
   },
-  "107c9c4e83": {
+  "15a9b49e98": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 2.40 > 1.30"
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 305 > 200",
+    "voice: too_long(64>60)"
    ],
-   "info": [],
    "flag": []
   }
  },

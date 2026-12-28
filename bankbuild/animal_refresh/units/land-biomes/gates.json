@@ -2,62 +2,76 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "e393cca151": {
+  "86f8712ae3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(37<40)"
+    "length_budget: length_budget: stem 367 > 280",
+    "voice: long(78>70)"
    ],
    "flag": []
   },
-  "a36e11dc6c": {
+  "72da0b68c5": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 324 > 280"
+    "length_budget: length_budget: stem 476 > 280",
+    "voice: too_long(92>85)"
    ],
    "flag": []
   },
-  "f48f269d0b": {
-   "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.32 > 1.30"
-   ],
-   "info": [
-    "length_budget: length_budget: stem 330 > 280"
-   ],
-   "flag": []
-  },
-  "58fc7c9b85": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "c193c589cd": {
+  "59e79eedf2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(34<40)"
+    "length_budget: length_budget: stem 533 > 280",
+    "voice: too_long(101>85)"
    ],
    "flag": []
   },
-  "4b61838403": {
+  "81d9712c1a": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 503 > 280",
+    "voice: too_long(92>85)"
+   ],
    "flag": []
   },
-  "e1b57b13db": {
+  "a6cb6cf330": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 490 > 280",
+    "voice: too_long(94>85)"
+   ],
    "flag": []
   },
-  "a4284411ce": {
+  "1f5e7968ed": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 475 > 280",
+    "voice: too_long(87>85)"
+   ],
+   "flag": []
+  },
+  "b1f37528c8": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 465 > 280",
+    "voice: too_long(91>85)"
+   ],
+   "flag": []
+  },
+  "90a9e4edd8": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 470 > 280",
+    "voice: long(85>70)"
+   ],
    "flag": []
   },
   "f14dba4693": {

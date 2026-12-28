@@ -14,11 +14,12 @@
    "info": [],
    "flag": []
   },
-  "836c6c68b8": {
+  "da18b7a61d": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 230 > 200"
+    "length_budget: length_budget: stem 382 > 200",
+    "voice: too_long(70>60)"
    ],
    "flag": []
   },
@@ -36,10 +37,13 @@
    "info": [],
    "flag": []
   },
-  "2471a26572": {
+  "0c1a9ad9ac": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 274 > 200",
+    "voice: long(55>45)"
+   ],
    "flag": []
   },
   "5b36a9f4f3": {

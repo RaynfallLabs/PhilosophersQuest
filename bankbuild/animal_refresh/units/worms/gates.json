@@ -2,42 +2,57 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "cdb476120b": {
+  "0ce77699c3": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.67 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 377 > 240",
+    "voice: too_long(75>70)"
+   ],
    "flag": []
   },
-  "f99215e797": {
+  "a59666d38c": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.88 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 344 > 240",
+    "voice: long(68>55)"
+   ],
    "flag": []
   },
-  "dbf75750c6": {
+  "a09914ff17": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.50 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 354 > 240",
+    "voice: too_long(71>70)"
+   ],
    "flag": []
   },
-  "042bb08265": {
+  "aa08c021e6": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 397 > 240",
+    "voice: too_long(80>70)"
+   ],
    "flag": []
   },
-  "7d917af0b2": {
+  "cfe1848413": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.38 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 347 > 240",
+    "voice: long(68>55)"
+   ],
    "flag": []
   },
   "ae14dec331": {
@@ -54,23 +69,32 @@
    ],
    "flag": []
   },
-  "114381e678": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "30de4382d6": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "22f804a545": {
+  "8f5e874765": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 247 > 240"
+    "length_budget: length_budget: stem 378 > 240",
+    "voice: too_long(81>70)"
+   ],
+   "flag": []
+  },
+  "23d0c4c782": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 381 > 240",
+    "voice: too_long(77>70)"
+   ],
+   "flag": []
+  },
+  "3d702ce1b0": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [
+    "length_budget: length_budget: stem 438 > 240",
+    "voice: too_long(87>70)"
    ],
    "flag": []
   }

@@ -22,11 +22,12 @@
    ],
    "flag": []
   },
-  "3e7151ebe8": {
+  "7f0b9e5071": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 294 > 280"
+    "length_budget: length_budget: stem 510 > 280",
+    "voice: too_long(97>85)"
    ],
    "flag": []
   },
@@ -41,10 +42,13 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"giraffe\""
    ]
   },
-  "cf44adb1b7": {
+  "7f1e60719d": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 405 > 280",
+    "voice: long(77>70)"
+   ],
    "flag": []
   },
   "a1933e1187": {
@@ -57,10 +61,13 @@
    ],
    "flag": []
   },
-  "bdce320afe": {
+  "7a69149817": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 356 > 280",
+    "voice: long(72>70)"
+   ],
    "flag": []
   },
   "ef240a4e27": {
