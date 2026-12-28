@@ -143,42 +143,6 @@
    "needs": "Tell Anselm's proof in a sentence (God is the greatest thing that can be thought, and a thing that is real is greater than one only in the mind, so God must be real), who the fool is (the man in the Psalm who says there is no God), and that the reader was a French monk of Anselm's own day, about 1078. Aquinas also was a believer who turned the proof down. Better: name Gaunilo and ask what his island was meant to show."
   }
  },
- "572d435c6e": {
-  "first": {
-   "question": "Anselm argued that the greatest being that can be conceived cannot exist only in the understanding, as an idea. What was his reason?",
-   "answer": "A being that existed in reality too would be greater still",
-   "choices": [
-    "No mind could make up the idea of a being far greater than itself",
-    "What can be thought and what can be are one and the same",
-    "A being that existed in reality too would be greater still",
-    "Every idea in the mind first came to it from experience"
-   ],
-   "context": "In Proslogion chapter 2 Anselm reasoned that if the greatest conceivable being were only an idea, one could conceive it existing in reality as well, 'which is greater', so it must be real. René Descartes argued that no finite mind could have made up the idea of an infinite God, Parmenides taught that what can be thought and what can be are the same, and John Locke said every idea comes from experience."
-  },
-  "first_hash": "bd66f44494",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "bd66f44494",
-    "was": {
-     "question": "Anselm argued that the greatest being that can be conceived cannot exist only in the understanding, as an idea. What was his reason?",
-     "answer": "A being that existed in reality too would be greater still",
-     "choices": [
-      "No mind could make up the idea of a being far greater than itself",
-      "What can be thought and what can be are one and the same",
-      "A being that existed in reality too would be greater still",
-      "Every idea in the mind first came to it from experience"
-     ],
-     "context": "In Proslogion chapter 2 Anselm reasoned that if the greatest conceivable being were only an idea, one could conceive it existing in reality as well, 'which is greater', so it must be real. René Descartes argued that no finite mind could have made up the idea of an infinite God, Parmenides taught that what can be thought and what can be are the same, and John Locke said every idea comes from experience."
-    },
-    "why": "The stem did not say who Anselm was or that the argument was about God. It now does, tells the step before, and says that the reason turned on the word \"greatest,\" which rules out the other three."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say who Anselm was and what he was about: a monk of the 1000s who wanted to prove by thought alone that God exists, God being that greatest being. The stem never says that the argument is about God."
-  }
- },
  "839b9a8ed8": {
   "first": {
    "question": "Thomas Aquinas, writing in the 1200s, about two centuries after Anselm, believed that God exists, but he would not accept Anselm's proof from the idea of the greatest conceivable being. What was his reason?",
@@ -249,6 +213,58 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who Aquinas was (a friar who taught at Paris in the 1200s) and what kind of proof he trusted: one that starts from things we see happening in the world, not from an idea in the mind. Then conscience and the greatest conceivable being can be ruled out by reasoning."
+  }
+ },
+ "c35e8688c1": {
+  "first": {
+   "question": "Anselm argued that the greatest being that can be conceived cannot exist only in the understanding, as an idea. What was his reason?",
+   "answer": "A being that existed in reality too would be greater still",
+   "choices": [
+    "No mind could make up the idea of a being far greater than itself",
+    "What can be thought and what can be are one and the same",
+    "A being that existed in reality too would be greater still",
+    "Every idea in the mind first came to it from experience"
+   ],
+   "context": "In Proslogion chapter 2 Anselm reasoned that if the greatest conceivable being were only an idea, one could conceive it existing in reality as well, 'which is greater', so it must be real. René Descartes argued that no finite mind could have made up the idea of an infinite God, Parmenides taught that what can be thought and what can be are the same, and John Locke said every idea comes from experience."
+  },
+  "first_hash": "bd66f44494",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bd66f44494",
+    "was": {
+     "question": "Anselm argued that the greatest being that can be conceived cannot exist only in the understanding, as an idea. What was his reason?",
+     "answer": "A being that existed in reality too would be greater still",
+     "choices": [
+      "No mind could make up the idea of a being far greater than itself",
+      "What can be thought and what can be are one and the same",
+      "A being that existed in reality too would be greater still",
+      "Every idea in the mind first came to it from experience"
+     ],
+     "context": "In Proslogion chapter 2 Anselm reasoned that if the greatest conceivable being were only an idea, one could conceive it existing in reality as well, 'which is greater', so it must be real. René Descartes argued that no finite mind could have made up the idea of an infinite God, Parmenides taught that what can be thought and what can be are the same, and John Locke said every idea comes from experience."
+    },
+    "why": "The stem did not say who Anselm was or that the argument was about God. It now does, tells the step before, and says that the reason turned on the word \"greatest,\" which rules out the other three."
+   },
+   {
+    "round": "q13",
+    "from": "572d435c6e",
+    "was": {
+     "question": "Anselm, a monk in Normandy in the 1000s, wanted to show by thought alone that God is real. God, he wrote, is the greatest being that anyone can conceive, or think of, and even a man who denies God has that idea in his mind. Then came the next step. This being cannot be only an idea in the mind, Anselm said, and his reason turned on the word \"greatest.\" What was his reason?",
+     "answer": "A being that existed in reality too would be greater still",
+     "choices": [
+      "No mind could make up the idea of a being far greater than itself",
+      "What can be thought and what can be are one and the same",
+      "Every idea in the mind first came to it from experience",
+      "A being that existed in reality too would be greater still"
+     ],
+     "context": "Suppose that the greatest being is only an idea, Anselm said. Then a greater one can be thought of, the same being but real, and so the first was not the greatest after all. He took this to show that the greatest being must exist in the mind and in the world as well. Other philosophers argued in other ways. René Descartes held that a mind with limits could not have made up the idea of a God without any. Parmenides of Elea taught that what can be thought and what can be are the same, and John Locke said that all our ideas come from experience."
+    },
+    "why": "another choice also fitted"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Anselm was and what he was about: a monk of the 1000s who wanted to prove by thought alone that God exists, God being that greatest being. The stem never says that the argument is about God."
   }
  }
 }

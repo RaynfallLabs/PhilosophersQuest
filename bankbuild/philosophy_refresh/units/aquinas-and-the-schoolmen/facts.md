@@ -338,3 +338,68 @@ moment. (Grokipedia's Avicenna page contradicts itself on this point, once givin
 SEP is followed.) Avicenna, about 980 near Bukhara to 1037 at Hamadan (the-philosophers-of-the-caliphate F14).
 Not keyed by any unit as an idea.
    https://plato.stanford.edu/entries/ibn-sina-metaphysics/ ; https://grokipedia.com/page/Avicenna
+
+## Added in the mending (2026-12-27, round p1)
+
+F29. Singing by turns (wrong choice for the Summa question). Antiphonal music is "performed by two choirs in interaction,
+often singing alternate musical phrases", and antiphonal psalmody is the singing of psalms "by alternating groups of
+performers" (Wikipedia, Antiphon). It has no reasons for and against, so it is not the shape of the Summa. A master's duties
+at Paris (preaching, lecturing on the Bible, presiding over disputations) are in F3.
+   https://en.wikipedia.org/wiki/Antiphon ; https://plato.stanford.edu/entries/aquinas/
+
+F30. QUOTATIONS (for the self-defence question). Aquinas, ST II-II q64 a7: "it is not lawful for a man to intend killing a
+man in self-defense, except for such as have public authority", "as in the case of a soldier fighting against the foe, and in
+the minister of the judge struggling with robbers". Hobbes's line (F24) in a modern-spelling edition of Leviathan, ch. XIV:
+"A covenant not to defend myself from force, by force, is always void."
+   https://www.newadvent.org/summa/3064.htm ;
+   https://standardebooks.org/ebooks/thomas-hobbes/leviathan/text/chapter-14
+
+F31. QUOTATION (Augustine, wrong choice beside Albert's line). Enchiridion ch. 9 (the translation at CCEL, read now): "For the
+Christian, it is enough to believe that the cause of all created things, whether in heaven or on earth, whether visible or
+invisible, is nothing other than the goodness of the Creator, who is the one and the true God." The older NPNF version heads the
+chapter "In Regard to Nature It is Not Necessary for the Christian to Know More Than that the Goodness of the Creator is the
+Cause of All Things." Written in the 400s. Keyed by no unit (augustine-of-hippo uses Enchiridion 11 only).
+   https://ccel.org/ccel/augustine/enchiridion.chapter3.html ; https://ccel.org/ccel/schaff/npnf103/npnf103.iv.ii.xi.html
+
+F32. How Albert studied nature. Grokipedia: his Book of Minerals "details firsthand visits to quarries and mines"; his plant
+book draws on "his own fieldwork in German regions"; he "advocated dissection and field observation" of animals; he sought to
+"verify and correct ancient sources like Aristotle and Avicenna through personal scrutiny". SEP: "frequent mentions of personal
+observations and in some cases even experimental tests"; but he held Aristotle "the greatest authority in philosophical
+matters", so never say that he threw the old books away. Set books were read aloud and explained in the schools (F1, lectio).
+   https://grokipedia.com/page/Albertus_Magnus ; https://plato.stanford.edu/entries/albert-great/
+
+F33. QUOTATIONS (natural law). ST I-II q91 a2, the gloss on Romans 2:14 about the Gentiles: "Although they have no written law,
+yet they have the natural law, whereby each one knows, and is conscious of, what is good and what is evil"; "all things partake
+somewhat of the eternal law"; ad 3: "Even irrational animals partake in their own way of the Eternal Reason", but "not ... in a
+rational manner". q91 a4: "Besides the natural and the human law it was necessary for the directing of human conduct to have a
+Divine law" (the Old and the New Law, revealed). q93 a3: "all laws, in so far as they partake of right reason, are derived from
+the eternal law". In plain words: people without the Bible know the natural law; the law in the Bible is the divine law; every
+just law comes in the end from God.
+   https://www.newadvent.org/summa/2091.htm ; https://www.newadvent.org/summa/2093.htm
+
+F34. QUOTATION (just war). ST II-II q40 a1, on the third condition: a war declared by lawful authority and for a just cause may
+"yet be rendered unlawful through a wicked intention". On the second: those attacked must deserve it "on account of some fault".
+   https://www.newadvent.org/summa/3040.htm
+
+F35. QUOTATION (the world's beginning). ST I q46 a2: whoever presumes to demonstrate what is of faith should not "bring forward
+reasons that are not cogent", so as to "give occasion to unbelievers to laugh". Wikipedia: Aristotle's view "conflicted with the
+view of the Catholic Church that the world had a beginning in time"; the Averroists of Paris supported Aristotle, conservative
+theologians held that a beginning "can be logically proved", and Aquinas held that neither "could be proved by logical argument
+alone".
+   https://www.newadvent.org/summa/1046.htm ; https://en.wikipedia.org/wiki/Eternity_of_the_world
+
+F36. Aristotle's books at Paris. SEP (Aquinas): "the new availability of the Aristotelian corpus in Latin translation". A synod of
+Sens, with the Bishop of Paris in it, forbade lectures on Aristotle's natural philosophy at Paris in 1210, on pain of
+excommunication; the papal legate Robert de Courcon's statutes of 1215 repeat it: "The books of Aristotle on Metaphysics or
+Natural Philosophy, or the abridgements of these works, are not to be read". Churchmen feared "an eternal universe or
+deterministic natural processes challenging miraculous interventions and divine will" (Grokipedia). The ban was weakly
+kept, had lapsed by mid-century, and was over when Aquinas taught there.
+   https://grokipedia.com/page/Condemnations_of_1210%E2%80%931277 ;
+   https://en.wikipedia.org/wiki/Condemnations_of_1210%E2%80%931277 ; https://sourcebooks.fordham.edu/source/courcon1.asp ;
+   https://plato.stanford.edu/entries/aquinas/
+
+F37. QUOTATION (Tertullian, beside F19). Prescription Against Heretics ch. 7: "We want no curious disputation after possessing
+Christ Jesus, no inquisition after enjoying the gospel! With our faith, we desire no further belief." In plain words: a
+Christian who has the Gospel needs nothing from the philosophers. (anselm-aquinas-and-arguments-for-god has the last sentence as a
+wrong choice; here only the idea is used.)
+   https://www.newadvent.org/fathers/0311.htm

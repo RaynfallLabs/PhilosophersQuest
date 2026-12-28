@@ -20,5 +20,115 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b09"
+ },
+ "8290c87351": {
+  "retell": "Aquinas, a friar in Paris, thought a proof of God must start from something anyone can see in the world, not from an idea, a feeling or what most people believe. I am to pick the argument that starts that way.",
+  "guessed": [],
+  "could_be": [
+   "things move, so there is a first mover",
+   "every effect has a cause, so there is a first cause",
+   "things in nature work toward ends, so a mind guides them"
+  ],
+  "fits": {
+   "Conscience makes people feel answerable, so there is One to whom they must answer": "no, because it starts from a feeling inside the mind",
+   "The greatest being that can be conceived must exist in reality, not only in the mind": "no, because it starts from an idea in the mind",
+   "Every people on earth believes in gods, and what all agree on is a law of nature": "no, because it starts from what most people believe",
+   "Nothing can cause itself, so the chain of causes must begin with a first cause": "yes: causes are at work in the world for anyone to see, and it reasons back"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b01"
+ },
+ "17b17199df": {
+  "retell": "Monks at Bec beg Anselm to write down his teaching about God. They do not want it proved from the Bible; even someone who had never heard of God could convince himself of most of it. So what do the proofs rest on?",
+  "guessed": [],
+  "could_be": [
+   "reason alone"
+  ],
+  "fits": {
+   "On the early Church's teachers, set out in order": "no, because that was the usual way and the monks asked for something else",
+   "On the faith of all Christians, who cannot all be wrong": "no, because a man who did not believe could be convinced",
+   "On the visions of God that holy people had seen": "no, because an unbeliever would not accept them",
+   "On reason alone, which needs no faith to follow": "yes: a man could convince himself without the Bible"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b01"
+ },
+ "8029a928e7": {
+  "retell": "Anselm, a monk whose faith is settled, writes the Proslogion. He wants his mind to grasp some of what his heart already believes, and opens with a prayer. Which line is in it?",
+  "guessed": [],
+  "could_be": [
+   "I do not seek to understand so that I may believe, but I believe so that I may understand"
+  ],
+  "fits": {
+   "The heart has its reasons, which reason does not know.": "no, because he wants his mind to grasp what his heart holds, not to keep the two apart",
+   "With our faith, we desire no further belief.": "no, because he does want something more, to understand",
+   "For I do not seek to understand that I may believe, but I believe in order to understand.": "yes: faith settled first, understanding wanted after",
+   "And indeed, through doubting we come to questioning and through questions we perceive the truth.": "no, because his faith was settled and he did not start from doubt"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b01"
+ },
+ "839b9a8ed8": {
+  "retell": "Aquinas believes in God and proves him from things people can see. He rejects Anselm's proof from the idea of the greatest being. Why can people not start from the idea of God?",
+  "guessed": [
+   "What Aquinas thought was wrong with the human idea of God"
+  ],
+  "could_be": [
+   "people do not know what God is in himself, so they must start from what he has made",
+   "not everyone has that idea of God",
+   "an idea in the mind does not show that a thing is real"
+  ],
+  "fits": {
+   "God's existence is plain to everyone, so it needs no proof at all": "no, because he offered proofs of his own",
+   "Reason alone can never strictly prove that God exists at all": "no, because he offered proofs of his own",
+   "Humans do not know God's nature, so they must argue from his effects": "yes: his proofs reason back from things that anyone can see",
+   "The greatest thing that anyone can think of is the world itself": "no, because he believed in God and reasoned from the world back to him"
+  },
+  "left_asking": "Is 'the greatest being' not already knowing something of God's nature? A small one: the stem shows Aquinas arguing back from what people can see, and the answer says why.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b01"
+ },
+ "04527b42e6": {
+  "retell": "Gaunilo, a monk who believes in God, answers Anselm for the fool. By Anselm's way of arguing, the best island anyone can think of must be real. What was he showing?",
+  "guessed": [
+   "That everyone can see such an island need not be real"
+  ],
+  "could_be": [
+   "that the argument is faulty, for thinking of a perfect thing does not make it real"
+  ],
+  "fits": {
+   "That God, being so great, must have made one perfect island": "no, because he is answering an argument and not telling what God made",
+   "That the argument was faulty, for it would make even a made-up place real": "yes: he believed in God but turned the argument against itself",
+   "That the lost island was real, and that sailors ought to look for it": "no, because it is a tale used to test Anselm's reasoning",
+   "That the fool was right, for God was only an idea in the mind": "no, because the stem says that he believed in God"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b01"
+ },
+ "7667ed0623": {
+  "retell": "A monk of the 1000s wants one single argument that God is real: God is that than which nothing greater can be thought, and even the fool has the idea. Who was he?",
+  "guessed": [],
+  "could_be": [
+   "Anselm"
+  ],
+  "fits": {
+   "Thomas Aquinas": "no, because he was a friar of the 1200s and argued from the world",
+   "Peter Abelard": "no, because he taught in the 1100s and is not known for this argument",
+   "Anselm of Canterbury": "yes: the monk of the 1000s with the greatest-being argument",
+   "William of Ockham": "no, because he lived in the 1300s"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b01"
  }
 }
