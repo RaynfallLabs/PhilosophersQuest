@@ -1,0 +1,416 @@
+{
+ "unit": "stolen-names-and-fake-messages",
+ "questions": {
+  "d5d32c2345": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the card boxes, once filled in, are what can cost most",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/pittsburgh/news/u-s-postal-service-phishing-scams",
+     "note": "BBB: people gave card details for a fee of 'sometimes even just 30 cents' and then had fraudulent charges for more."
+    },
+    {
+     "claim": "The post office sends no such text, link or fee",
+     "result": "ok",
+     "source": "https://www.uspis.gov/news/scam-article/smishing-package-tracking-text-scams",
+     "note": "No text unless asked for, never a link, and no charge."
+    },
+    {
+     "claim": "Wrong: the text, once opened and read",
+     "result": "ok",
+     "source": "https://www.uspis.gov/news/scam-article/smishing-package-tracking-text-scams",
+     "note": "The harm named is in replying, clicking or giving details. Reading a text is generally held safe (search extracts of Australia's eSafety and Proofpoint); rare spying tools excepted, and the context claims only that opening 'does not empty an account'."
+    },
+    {
+     "claim": "Wrong: the 30 cents; the package",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/pittsburgh/news/u-s-postal-service-phishing-scams",
+     "note": "The fee is the smallest loss; no package exists."
+    },
+    {
+     "claim": "Phishing is said like 'fishing', and the word plays on it",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/phishing",
+     "note": "Homophone: fishing. Grokipedia gives the baited lure and 'phreaking' origin."
+    }
+   ]
+  },
+  "49d1f28736": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a code that nobody asked for means that he has the password and lacks the code",
+     "result": "ok",
+     "source": "https://helpwithmybank.gov/about/message-from-director/past-message-2021-july/index-past-message-2021-july.html",
+     "note": "A code is sent only to verify a log-in; if she did not try, someone else may have her username and password."
+    },
+    {
+     "claim": "Wrong: code only / both / neither",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/use-two-factor-authentication-protect-your-accounts",
+     "note": "A password alone does not get in without the second proof; with both he would not need to call."
+    },
+    {
+     "claim": "Context: tell him nothing, hang up, change the password",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/node/84809",
+     "note": "The FTC also says to call the bank at a number you trust."
+    },
+    {
+     "claim": "Context: 'A real bank has no need to ask for it, since the bank made it.'",
+     "result": "error",
+     "source": "https://www.pnc.com/zh/security-privacy/identify-pnc-text-messages.html",
+     "note": "Not true of real banks now. PNC sends one-time passcodes 'when you call the PNC Customer Care Center', and Provident Credit Union says of a member who calls in: 'we'll confirm that you've received the code and ask you to provide it to us' (https://providentcu.org/blog/security/enhanced-security-with-one-time-passcodes). They ask because the code shows that the caller holds the customer's phone, so 'since the bank made it' is a wrong reason. What is true is that a bank does not CALL a customer and ask: 'Bank representatives will never call you and request that you provide your authentication code' (OCC, https://helpwithmybank.gov/about/message-from-director/past-message-2021-july/index-past-message-2021-july.html). Fix: 'A real bank never calls a customer and asks her for it.' The key and choices are not touched."
+    }
+   ]
+  },
+  "3fbdd5feb9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: calling back a borrowed number reaches its true owner, the bank",
+     "result": "ok",
+     "source": "https://krebsonsecurity.com/2019/01/apple-phone-phishing-scams-getting-better/",
+     "note": "Apple's true number was shown by a false caller. No opened page says in so many words who answers a call back; it follows from how a call is dialed, and a Yahoo Tech extract says it outright (page refused, 403)."
+    },
+    {
+     "claim": "A caller can send out a number that is not his, and a name too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caller_ID_spoofing",
+     "note": "Set in software or by a paid service. See unit_notes on blocking since December 2025."
+    },
+    {
+     "claim": "Wrong: the thief answers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caller_ID_spoofing",
+     "note": "Only the number sent was false; his own line was never shown."
+    },
+    {
+     "claim": "Wrong: nobody, a false number; her bank, one of its phones",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caller_ID_spoofing",
+     "note": "The stem says that the number is on her card and that he is far away."
+    },
+    {
+     "claim": "Context: strangers ring the owners of borrowed numbers",
+     "result": "ok",
+     "source": "https://idcare.org/fact-sheets/caller-id-spoofing",
+     "note": "Owners are told that they called, or are accused of being scammers."
+    },
+    {
+     "claim": "Context: dial the number on the card",
+     "result": "ok",
+     "source": "https://krebsonsecurity.com/2019/01/apple-phone-phishing-scams-getting-better/",
+     "note": ""
+    }
+   ]
+  },
+  "76867f64ee": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "RockYou, December 2009, about 32 million email addresses and passwords",
+     "result": "ok",
+     "source": "https://www.ftc.gov/news-events/news/press-releases/2012/03/ftc-charges-security-flaws-rockyou-game-site-exposed-32-million-email-addresses-passwords",
+     "note": "FTC: 32 million email addresses and passwords exposed. Date: https://en.wikipedia.org/wiki/RockYou"
+    },
+    {
+     "claim": "RockYou made games and slide shows for people's pages",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/RockYou",
+     "note": ""
+    },
+    {
+     "claim": "Key: the email password opens the others",
+     "result": "ok",
+     "source": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/use-a-strong-and-separate-password-for-email",
+     "note": "Email is 'often used to reset passwords and recover access to your other accounts'."
+    },
+    {
+     "claim": "Wrong: bank; photo page",
+     "result": "ok",
+     "source": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/use-a-strong-and-separate-password-for-email",
+     "note": "Neither receives the other sites' reset links."
+    },
+    {
+     "claim": "Wrong: none, once RockYou's is changed",
+     "result": "ok",
+     "source": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/use-a-strong-and-separate-password-for-email",
+     "note": "Criminals 'can try the same password on your other accounts'."
+    }
+   ]
+  },
+  "7f8a8a69b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Equifax 2017: about 147 million names and birthdays, most of the Social Security numbers",
+     "result": "ok",
+     "source": "https://www.ftc.gov/news-events/news/press-releases/2019/07/equifax-pay-575-million-part-settlement-ftc-cfpb-states-related-2017-data-breach",
+     "note": "147 million and 145.5 million. Breach May to July 2017: https://en.wikipedia.org/wiki/2017_Equifax_data_breach"
+    },
+    {
+     "claim": "Anyone may freeze his report for free, until he lifts it",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/what-know-about-credit-freezes-and-fraud-alerts",
+     "note": "Free by federal law since September 21, 2018 (https://grokipedia.com/page/Credit_freeze). He must ask all three companies."
+    },
+    {
+     "claim": "No NEW lender is shown a frozen report",
+     "result": "ok",
+     "source": "https://datcp.wi.gov/Pages/Publications/IDTheftCreditReportFreeze632.aspx",
+     "note": "Present lenders, landlords and employers still can see it; 'new' covers this."
+    },
+    {
+     "claim": "Key: a freeze does not stop use of her card, since no report is read",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-think-i-have-been-a-victim-of-identity-theft-en-31/",
+     "note": "A freeze does not protect existing accounts."
+    },
+    {
+     "claim": "Wrong: guards savings; stores told after months; card number lifts it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Credit_freeze",
+     "note": "It closes the credit report only. Lifting needs an account log-in, a PIN or personal details, not a card number."
+    },
+    {
+     "claim": "Context: few lenders lend without the report; lift it and put it back",
+     "result": "ok",
+     "source": "https://datcp.wi.gov/Pages/Publications/IDTheftCreditReportFreeze632.aspx",
+     "note": ""
+    }
+   ]
+  },
+  "5a95c8b871": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "In most states she does not owe a debt made in her name",
+     "result": "ok",
+     "source": "https://webarchive.library.unt.edu/web/20130227163008/http://www.consumer.ftc.gov/articles/0233-statement-rights-identity-theft-victims",
+     "note": "FTC: 'Under most state laws you are not liable for any debt incurred on fraudulent new accounts...' Read in a search extract; the archived page came up empty."
+    },
+    {
+     "claim": "Key: the lender is out the money",
+     "result": "ok",
+     "source": "https://www.ftc.gov/node/41239",
+     "note": "Businesses and lenders bore nearly $48 billion of the losses; victims $5 billion."
+    },
+    {
+     "claim": "Wrong: the government; the credit report company; Nina",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-think-i-have-been-a-victim-of-identity-theft-en-31/",
+     "note": "The FTC takes the report and gives a plan; the report company must block the entry. No source gives either a duty to repay the lender."
+    },
+    {
+     "claim": "Report at IdentityTheft.gov",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-think-i-have-been-a-victim-of-identity-theft-en-31/",
+     "note": ""
+    },
+    {
+     "claim": "Context: 2003, nearly $48 billion and about $5 billion in a year",
+     "result": "ok",
+     "source": "https://www.ftc.gov/node/41239",
+     "note": "Figures right. They come from a telephone SURVEY of about 4,000 adults, so 'survey' is better than 'count' (see unit_notes)."
+    },
+    {
+     "claim": "Context: the false loan can be taken off her record",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/15/1681c-2",
+     "note": "Blocked within 4 business days of the proofs."
+    }
+   ]
+  },
+  "de05fb426f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Crystal Vaka: call after work, bank's name on the phone, $3,500 moved to 'keep it safe'",
+     "result": "ok",
+     "source": "https://abc7news.com/post/bank-of-america-refunds-some-victims-of-zelle-scam/11118058/",
+     "note": "Antioch, California; October 13, 2021."
+    },
+    {
+     "claim": "Key: the bank said that the customers had authorized the payments",
+     "result": "ok",
+     "source": "https://abc7news.com/post/bank-of-america-refunds-some-victims-of-zelle-scam/11118058/",
+     "note": "Said again in https://abc7news.com/post/zelle-scam-refunds-bank-of-america-edd-wire-transfer/11126999/"
+    },
+    {
+     "claim": "The law makes a bank restore money taken by a thief, if reported in time",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/",
+     "note": "Regulation E: a transfer started by someone other than the customer; notice within 60 days of the statement."
+    },
+    {
+     "claim": "Wrong: told their passwords",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/",
+     "note": "Neither ABC7 page mentions passwords, and carelessness may not be used to refuse."
+    },
+    {
+     "claim": "Wrong: could not say who had the money; no proof of a call",
+     "result": "ok",
+     "source": "https://abc7news.com/post/bank-of-america-refunds-some-victims-of-zelle-scam/11118058/",
+     "note": "Neither was given as the reason."
+    },
+    {
+     "claim": "Context: some were paid back after the station asked",
+     "result": "ok",
+     "source": "https://abc7news.com/post/bank-of-america-refunds-some-victims-of-zelle-scam/11118058/",
+     "note": ""
+    },
+    {
+     "claim": "Context: since 2023 many, not all, can get their money back",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/zelle-refunds-imposter-scam-banks",
+     "note": "Zelle's banks since June 30, 2023; a Zelle fact sheet of January 2026 still says so (search extract)."
+    },
+    {
+     "claim": "Context: a real bank never asks her to move money to keep it safe",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer",
+     "note": ""
+    }
+   ]
+  },
+  "802919ed54": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Callers spoke of arrest warrants and had people read out Target card numbers",
+     "result": "ok",
+     "source": "https://oig.ssa.gov/news-releases/2023-09-28-los-angeles-county-trio-found-guilty-of-laundering-target-gift-cards-purchased-by-victims-of-transnational-fraud-rings/",
+     "note": ""
+    },
+    {
+     "claim": "Illinois buyer, about 13 minutes, spent by helpers",
+     "result": "ok",
+     "source": "https://www.tampafp.com/3-people-convicted-for-laundering-money-california",
+     "note": "'approximately 13 minutes after the victim purchased the cards'"
+    },
+    {
+     "claim": "Key: the numbers are enough without the card",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams",
+     "note": "The number and PIN let him get the money 'even if you still have the card itself'."
+    },
+    {
+     "claim": "Wrong: a new card sent; paying before the card comes; numbers sold twice",
+     "result": "ok",
+     "source": "https://oig.ssa.gov/news-releases/2023-09-28-los-angeles-county-trio-found-guilty-of-laundering-target-gift-cards-purchased-by-victims-of-transnational-fraud-rings/",
+     "note": "The numbers were read out by the buyers and passed on to the runners."
+    },
+    {
+     "claim": "Context: mostly around Los Angeles; three men went to prison",
+     "result": "ok",
+     "source": "https://www.afslaw.com/perspectives/investigations-blog/trio-sentenced-eight-15-years-prison-laundering-proceeds-telephone",
+     "note": "15, 10 and 8 years. A fourth, the runner Yan Fu, got 20 months (OIG page); 'three men' is still true of the men tried."
+    },
+    {
+     "claim": "Context: no government office asks for gift cards; call the card's company at once",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams",
+     "note": ""
+    }
+   ]
+  },
+  "7e10b006ba": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Nineteen in 2001, college student, power company, $100, bad credit, her guess",
+     "result": "ok",
+     "source": "https://fortune.com/2023/11/04/parent-stealing-child-identity-theft-fraud/",
+     "note": ""
+    },
+    {
+     "claim": "Report ten pages long, full of false credit cards; oldest from when she was eleven",
+     "result": "ok",
+     "source": "https://fortune.com/2023/11/04/parent-stealing-child-identity-theft-fraud/",
+     "note": "Also https://www.cbsnews.com/news/when-identity-theft-is-a-family-affair"
+    },
+    {
+     "claim": "No bill for them had ever reached her",
+     "result": "ok",
+     "source": "https://www.wunc.org/post/criminal-catch-identity-thief",
+     "note": "Not said in so many words. The family's mail had been vanishing for years, and every source has her learning of it only in 2001 (https://sdhumanities.org/sdhc-scholar-betz-hamilton-explores-familial-identity-theft/)."
+    },
+    {
+     "claim": "Key: a child asks for no loans, so nothing brings it to light",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/when-identity-theft-is-a-family-affair",
+     "note": "'It may only surface when the child actually applies for a credit product.'"
+    },
+    {
+     "claim": "Wrong: a child may not see her report until she is grown",
+     "result": "ok",
+     "source": "https://www.experian.com/help/minor-request/",
+     "note": "Experian lets a minor of 14 or older ask for his own; a parent may ask for a younger child's."
+    },
+    {
+     "claim": "Wrong: a child has no report",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/how-protect-your-child-identity-theft",
+     "note": "True of most children, but these cards had made one for her, as the stem says."
+    },
+    {
+     "claim": "Wrong: lenders waited since a child is not asked to pay",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/when-identity-theft-is-a-family-affair",
+     "note": "The report also held agency entries, and lenders often do not check ages."
+    },
+    {
+     "claim": "Context: 2013, the thief was her mother; professor who studies it",
+     "result": "ok",
+     "source": "https://sdstate.edu/directory/axton-betz-hamilton",
+     "note": "Associate professor, familial identity theft; the mother and 2013: https://fortune.com/2023/11/04/parent-stealing-child-identity-theft-fraud/"
+    },
+    {
+     "claim": "Context: free freeze for a child under sixteen",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/how-protect-your-child-identity-theft",
+     "note": ""
+    }
+   ]
+  },
+  "2e41972498": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he needs to know nothing; the grandparent supplies the name",
+     "result": "ok",
+     "source": "https://www.ag.state.mn.us/consumer/publications/grandparentscams.asp",
+     "note": "Also https://staysafeonline.org/theft-fraud-cybercrime/when-scammers-call-grandma/. Some callers do look a name up first, but in this scene Mr. Hale says it first."
+    },
+    {
+     "claim": "Wrong: Ben's name; voice; plans",
+     "result": "ok",
+     "source": "https://www.ag.state.mn.us/consumer/publications/grandparentscams.asp",
+     "note": "The stem shows Mr. Hale saying the name, having to ask who it was, and Ben at home all week."
+    },
+    {
+     "claim": "Trouble abroad, money at once, do not tell the parents",
+     "result": "ok",
+     "source": "https://www.ag.state.mn.us/consumer/publications/grandparentscams.asp",
+     "note": ""
+    },
+    {
+     "claim": "Context: Billings grandfather, $5,500, wondered how the caller knew the name",
+     "result": "ok",
+     "source": "https://dojmt.gov/?p=8679",
+     "note": "Page refused (403); read in three search extracts, which agree on the sum and the place; one of them gives his wondering."
+    },
+    {
+     "claim": "Context: hang up and call the real grandson at a known number",
+     "result": "ok",
+     "source": "https://staysafeonline.org/theft-fraud-cybercrime/when-scammers-call-grandma/",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error, in the context of question 2; no key and no wrong choice is at fault. Two wording points that are not errors: (1) Question 6, context: 'By a government count in 2003' should be 'By a government survey in 2003', since the FTC's figures are estimates from a telephone survey. (2) Question 3, stem: 'any number he likes' is true of what a caller can SEND, but since December 15, 2025 American phone companies must block calls that show a number on a do-not-originate list, so some such calls never ring (search extracts of the Federal Register, March 24, 2025). 'Almost any number' would be safer. Pages that would not open: fcc.gov/spoofing, dojmt.gov, justice.gov, and the archived FTC statement of rights; what rests on search extracts says so in its note."
+}
