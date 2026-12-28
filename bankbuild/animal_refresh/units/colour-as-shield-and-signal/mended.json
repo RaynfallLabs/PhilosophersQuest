@@ -1,0 +1,218 @@
+{
+ "123d9679f2": {
+  "first": {
+   "question": "The blotched upside-down catfish of the Congo Basin spends most of its time belly-up, swimming and resting that way as it nibbles algae from the undersides of sunken leaves and wood. How is its body coloured?",
+   "answer": "Darker on its belly than on its back",
+   "choices": [
+    "Darker on its belly than on its back",
+    "Darker on its back than on its belly",
+    "One even shade from back to belly",
+    "Darker along its sides than on back or belly"
+   ],
+   "context": "It is countershaded in reverse. A blue shark, like many fish, is dark on the back and pale on the belly, which cancels the shadow light from above would cast on its underside; a fish that lives belly-up turns the pattern over, so its dark belly faces the light. Its name, nigriventris, means black belly."
+  },
+  "first_hash": "b180d6a7db",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b180d6a7db",
+    "was": {
+     "question": "The blotched upside-down catfish of the Congo Basin spends most of its time belly-up, swimming and resting that way as it nibbles algae from the undersides of sunken leaves and wood. How is its body coloured?",
+     "answer": "Darker on its belly than on its back",
+     "choices": [
+      "Darker on its belly than on its back",
+      "Darker on its back than on its belly",
+      "One even shade from back to belly",
+      "Darker along its sides than on back or belly"
+     ],
+     "context": "It is countershaded in reverse. A blue shark, like many fish, is dark on the back and pale on the belly, which cancels the shadow light from above would cast on its underside; a fish that lives belly-up turns the pattern over, so its dark belly faces the light. Its name, nigriventris, means black belly."
+    },
+    "why": "The stem never said how most fish are colored or why; it now tells the rule and what it is for, so a kid can work out what a fish that lives the other way up should look like."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how most fish are coloured and why: dark on the back, so that they are hard to see from above against deep water, and pale below, so that they are hard to see from beneath against the sky. Then I can reason about a fish that swims the other way up; as told, dark back and pale belly is just what I know of fish."
+  }
+ },
+ "704dd42113": {
+  "first": {
+   "question": "A Bengal tiger's coat looks bright orange to a person. A team at the University of Bristol worked out how a tiger's colours look to the chital deer it stalks through the forest undergrowth. How does its orange coat look to a deer?",
+   "answer": "Much like the green leaves around it",
+   "choices": [
+    "Much like the green leaves around it",
+    "A dull grey, like the shadows around it",
+    "Bright orange, just as a person sees it",
+    "A glowing red that stands out from the forest"
+   ],
+   "context": "A deer has two kinds of colour cell (cone) in its eyes where a person has three, so like a person with red-green colour blindness it cannot tell orange from green. Deer do see some colour, so the tiger is not grey to them, and its black stripes break up its outline among the stems and shadows."
+  },
+  "first_hash": "2608d1c054",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2608d1c054",
+    "was": {
+     "question": "A Bengal tiger's coat looks bright orange to a person. A team at the University of Bristol worked out how a tiger's colours look to the chital deer it stalks through the forest undergrowth. How does its orange coat look to a deer?",
+     "answer": "Much like the green leaves around it",
+     "choices": [
+      "Much like the green leaves around it",
+      "A dull grey, like the shadows around it",
+      "Bright orange, just as a person sees it",
+      "A glowing red that stands out from the forest"
+     ],
+     "context": "A deer has two kinds of colour cell (cone) in its eyes where a person has three, so like a person with red-green colour blindness it cannot tell orange from green. Deer do see some colour, so the tiger is not grey to them, and its black stripes break up its outline among the stems and shadows."
+    },
+    "why": "Nothing in the stem ruled out gray or led to green: it now tells that a deer sees some colors, with two kinds of color cell, much like a person who is red-green color-blind."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A dull grey fits as well, since many people believe that animals see no colour. Say that a deer has only two of our three kinds of colour cell, one for blue light and one for green, and none for red; then ask, or tell that the coat looks green and ask why."
+  }
+ },
+ "df22f49892": {
+  "first": {
+   "question": "A common cuttlefish can repaint the pattern of its skin in under a second to match the sea floor. Lydia Mäthger and Roger Hanlon set cuttlefish on checkerboards made of squares in two colours, chosen so that both colours looked equally bright to a cuttlefish's eye. How did the cuttlefish respond?",
+   "answer": "They showed no sign of seeing the squares",
+   "choices": [
+    "They showed no sign of seeing the squares",
+    "They copied the colours, square for square",
+    "They broke into bold blocks of light and dark",
+    "They flickered from colour to colour"
+   ],
+   "context": "A cuttlefish's eyes hold only one kind of light-sensing pigment, so it tells bright from dark but not one colour from another, and the two-colour board looked plain to it. On a board of light and dark squares it shows a bold, blocky pattern; how a colour-blind animal matches colours so well is still being worked out."
+  },
+  "first_hash": "4711586733",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4711586733",
+    "was": {
+     "question": "A common cuttlefish can repaint the pattern of its skin in under a second to match the sea floor. Lydia Mäthger and Roger Hanlon set cuttlefish on checkerboards made of squares in two colours, chosen so that both colours looked equally bright to a cuttlefish's eye. How did the cuttlefish respond?",
+     "answer": "They showed no sign of seeing the squares",
+     "choices": [
+      "They showed no sign of seeing the squares",
+      "They copied the colours, square for square",
+      "They broke into bold blocks of light and dark",
+      "They flickered from colour to colour"
+     ],
+     "context": "A cuttlefish's eyes hold only one kind of light-sensing pigment, so it tells bright from dark but not one colour from another, and the two-colour board looked plain to it. On a board of light and dark squares it shows a bold, blocky pattern; how a colour-blind animal matches colours so well is still being worked out."
+    },
+    "why": "The stem hid what the test was for and what a cuttlefish does on light and dark squares: both boards and both results are now told, and the question asks what they show. Key changed from the behavior to its meaning."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the test was for and what they do on a plain board: 'On black and white squares a cuttlefish puts on bold blocks of light and dark. The two wanted to know whether it sees colour as well or only light and shade; its eye has just one kind of light sensor.' As told, an animal that matches the sea floor may well copy the two colours."
+  }
+ },
+ "44f09c54dc": {
+  "first": {
+   "question": "The mimic octopus hunts by day on open sand off Indonesia, in full view of hungry fish. Mark Norman's team filmed it posing as several other sea animals, each by its own shape and way of moving. When territorial damselfish darted in to harass one, which animal did it pose as?",
+   "answer": "A banded sea snake",
+   "choices": [
+    "A banded sea snake",
+    "A spiny lionfish",
+    "A flat-bodied sole",
+    "A drifting jellyfish"
+   ],
+   "context": "It hid six arms in a burrow and waved the other two like a banded sea snake, a hunter of damselfish. It spreads its striped arms like a lionfish's venomous spines and glides flat like a sole at other times; Norman's team suggested it chooses its disguise to suit the threat."
+  },
+  "first_hash": "e25f68c678",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e25f68c678",
+    "was": {
+     "question": "The mimic octopus hunts by day on open sand off Indonesia, in full view of hungry fish. Mark Norman's team filmed it posing as several other sea animals, each by its own shape and way of moving. When territorial damselfish darted in to harass one, which animal did it pose as?",
+     "answer": "A banded sea snake",
+     "choices": [
+      "A banded sea snake",
+      "A spiny lionfish",
+      "A flat-bodied sole",
+      "A drifting jellyfish"
+     ],
+     "context": "It hid six arms in a burrow and waved the other two like a banded sea snake, a hunter of damselfish. It spreads its striped arms like a lionfish's venomous spines and glides flat like a sole at other times; Norman's team suggested it chooses its disguise to suit the threat."
+    },
+    "why": "Nothing told a reader what damselfish fear, and a lionfish or a jellyfish fitted as well: the snake pose is now told, with when it was used, and the question asks why it suits damselfish. Key changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that sea snakes hunt damselfish, or, better, tell that it turned banded and stretched out two arms like a sea snake each time damselfish came, and ask why it chose that shape. A stinging jellyfish or a spiny lionfish would scare small fish too."
+  }
+ },
+ "0d7a459d01": {
+  "first": {
+   "question": "The orchid mantis of Southeast Asian forests is pink and white, with flaps on its legs shaped like petals, and it sits still to snatch insects that come near. James O'Hanlon's team put single mantises on sticks in a Malaysian forest, and real wild flowers on other sticks, then counted the pollinating insects that came to each. What did they find?",
+   "answer": "More insects came to the mantises than to the flowers",
+   "choices": [
+    "More insects came to the mantises than to the flowers",
+    "More insects came to the flowers than to the mantises",
+    "Insects came to mantises and flowers about equally",
+    "Insects flew close to the mantises but veered away"
+   ],
+   "context": "The mantises drew wild pollinators at an even higher rate than the flowers, and caught them as prey: the first experiment to show the mantis fools pollinators. To a bee's eyes its colour cannot be told from a flower's, though no single flower it copies has been found."
+  },
+  "first_hash": "5be6b30c4d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5be6b30c4d",
+    "was": {
+     "question": "The orchid mantis of Southeast Asian forests is pink and white, with flaps on its legs shaped like petals, and it sits still to snatch insects that come near. James O'Hanlon's team put single mantises on sticks in a Malaysian forest, and real wild flowers on other sticks, then counted the pollinating insects that came to each. What did they find?",
+     "answer": "More insects came to the mantises than to the flowers",
+     "choices": [
+      "More insects came to the mantises than to the flowers",
+      "More insects came to the flowers than to the mantises",
+      "Insects came to mantises and flowers about equally",
+      "Insects flew close to the mantises but veered away"
+     ],
+     "context": "The mantises drew wild pollinators at an even higher rate than the flowers, and caught them as prey: the first experiment to show the mantis fools pollinators. To a bee's eyes its colour cannot be told from a flower's, though no single flower it copies has been found."
+    },
+    "why": "Common sense said that real flowers would win, and the stem never said what was being tested: the hiding idea and the surprising result are now told, and the question asks what the result shows. Key changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Common sense says that real flowers win, and 'about equally' fits too. Say what the team was asking (does the mantis only hide among flowers, or does it draw insects by itself, with no flower near?) and what an insect flying over sees: a patch of colour bigger or brighter than the wild flowers used."
+  }
+ },
+ "1042faf9f1": {
+  "first": {
+   "question": "The viceroy butterfly wears the same orange and black as the bitter monarch. David Ritland and Lincoln Brower fed caged red-winged blackbirds the abdomens of viceroys and of monarchs, with the wings removed so the birds could not judge them by colour. How did viceroys compare with monarchs?",
+   "answer": "They tasted as bad to the birds as monarchs",
+   "choices": [
+    "They tasted as bad to the birds as monarchs",
+    "They tasted fine, and the birds ate them up",
+    "They tasted bad, but far less than monarchs",
+    "They tasted far worse to the birds than monarchs"
+   ],
+   "context": "The viceroy was long the textbook case of a tasty fake, but the birds ate only about 4 in 10 viceroy abdomens whole, about as few as monarchs; its caterpillars store bitter salicylic acid from the willows they eat. The two are now seen as two bad-tasting butterflies sharing one warning pattern."
+  },
+  "first_hash": "e7060f83fe",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e7060f83fe",
+    "was": {
+     "question": "The viceroy butterfly wears the same orange and black as the bitter monarch. David Ritland and Lincoln Brower fed caged red-winged blackbirds the abdomens of viceroys and of monarchs, with the wings removed so the birds could not judge them by colour. How did viceroys compare with monarchs?",
+     "answer": "They tasted as bad to the birds as monarchs",
+     "choices": [
+      "They tasted as bad to the birds as monarchs",
+      "They tasted fine, and the birds ate them up",
+      "They tasted bad, but far less than monarchs",
+      "They tasted far worse to the birds than monarchs"
+     ],
+     "context": "The viceroy was long the textbook case of a tasty fake, but the birds ate only about 4 in 10 viceroy abdomens whole, about as few as monarchs; its caterpillars store bitter salicylic acid from the willows they eat. The two are now seen as two bad-tasting butterflies sharing one warning pattern."
+    },
+    "why": "The old story of the tasty copycat was not told and nothing pointed to the result: the stem now gives the belief, the test and what the birds left, and asks what it means for the viceroy's colors. Key changed from 'tastes as bad as a monarch' to what follows from it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that for about a century books had called the viceroy a tasty butterfly that fooled birds with a borrowed coat, that nobody had properly tested it, and give one fact of the result to reason from, such as how many viceroy bodies the birds left uneaten."
+  }
+ }
+}
