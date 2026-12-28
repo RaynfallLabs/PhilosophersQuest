@@ -358,26 +358,13 @@
    "needs": "Say what was being tested and what else was there: 'Weasels eat voles, and the team wanted to know whether weasels alone cause the crash. Owls, hawks, foxes and stoats still hunted in the same fields.' As told, the weasels' lag points to a wrong choice, and the answer only raises the real question."
   },
   "check": {
-   "of": "131e572498e8",
-   "round": "k7",
+   "of": "46e9ce41c57c",
+   "round": "k8",
    "verdict": "pass",
    "why": "",
-   "note": "Lambin's team watched one population, in Kielder Forest in northern England, and says itself that \"no definite answer can be given until similar work is carried out in other systems\". The context reads as if the count told of the Finnish cycle.",
    "sources": [
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12059622/fullTextXML",
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12519211/fullTextXML"
-   ],
-   "fix": [
-    [
-     "counted field voles every month for ten years, and it argues that the cycle is driven by",
-     "counted field voles in one forest in England every month for ten years, and it argues that the cycle there is driven by",
-     "one English forest, not Finland"
-    ],
-    [
-     "card: Xavier Lambin's team blames the breeding season's length instead,",
-     "In England, Xavier Lambin's team blames the breeding season's length instead,",
-     "one English forest, not Finland"
-    ]
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12519211/fullTextXML",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059622/"
    ]
   }
  }

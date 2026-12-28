@@ -287,21 +287,13 @@
    "needs": "Pulling on the base of each wing still fits: no muscle inside the wing does not mean none fastened to it. Say where they are: 'The big flight muscles fill the middle of its body and run from wall to wall, and none of them is fastened to a wing.'"
   },
   "check": {
-   "of": "b275a30f62e7",
-   "round": "k6",
+   "of": "6ab8e34df817",
+   "round": "k8",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://grokipedia.com/page/Insect_flight",
-    "https://en.wikipedia.org/wiki/Insect_wing",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263198"
-   ],
-   "fix": [
-    [
-     "but they steer.",
-     "but they mostly steer.",
-     "They fold the wings too"
-    ]
+    "https://en.wikipedia.org/wiki/Insect_wing"
    ]
   }
  }

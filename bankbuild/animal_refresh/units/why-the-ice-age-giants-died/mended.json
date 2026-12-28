@@ -159,92 +159,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Drowned coasts and scattered bones are just as good reasons as told. Say what Martin believed: 'He pictured the hunters sweeping from Canada to the tip of South America in about a thousand years, meeting beasts that had never learned to fear people. And a kill leaves a site only when by luck it is buried soon.' Then his own answer follows from his own idea."
-  }
- },
- "11e44771aa": {
-  "first": {
-   "question": "Ground sloths died out on the American mainland as the Ice Age was ending. The warming at its end reached the Caribbean too, where the islands of Cuba and Hispaniola had ground sloths of their own. David Steadman's team radiocarbon-dated the youngest remains of those island sloths. When did the island sloths die out?",
-   "answer": "Thousands of years after the mainland's sloths",
-   "choices": [
-    "Thousands of years after the mainland's sloths",
-    "At about the same time as the mainland's sloths",
-    "Thousands of years before the mainland's sloths",
-    "Only after Columbus's ships reached the islands"
-   ],
-   "context": "The island sloths lasted until less than 5,000 years ago. Steadman reasoned that a change in climate, felt around the globe, should have ended both at about the same time, and found instead that the island sloths vanished not long after people first reached the islands, thousands of years after people reached the mainland. These are last-known dates, and no one has found direct proof that people hunted the island sloths."
-  },
-  "first_hash": "bfa73e05d3",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "bfa73e05d3",
-    "was": {
-     "question": "Ground sloths died out on the American mainland as the Ice Age was ending. The warming at its end reached the Caribbean too, where the islands of Cuba and Hispaniola had ground sloths of their own. David Steadman's team radiocarbon-dated the youngest remains of those island sloths. When did the island sloths die out?",
-     "answer": "Thousands of years after the mainland's sloths",
-     "choices": [
-      "Thousands of years after the mainland's sloths",
-      "At about the same time as the mainland's sloths",
-      "Thousands of years before the mainland's sloths",
-      "Only after Columbus's ships reached the islands"
-     ],
-     "context": "The island sloths lasted until less than 5,000 years ago. Steadman reasoned that a change in climate, felt around the globe, should have ended both at about the same time, and found instead that the island sloths vanished not long after people first reached the islands, thousands of years after people reached the mainland. These are last-known dates, and no one has found direct proof that people hunted the island sloths."
-    },
-    "why": "The one clue pointed to 'the same time', and nothing was said of when people came. The dates of the test are now told, and the question asks what Steadman made of them. The old context said the sloths went soon after people came; later work makes that doubtful, and the context now says so. KEY CHANGED (from the date to the reasoning)."
-   },
-   {
-    "round": "p21",
-    "from": "826de8607d",
-    "was": {
-     "question": "Ground sloths were plant-eaters that walked on the ground, many of them huge, and kin to the small tree sloths of today. On the American mainland they died out as the Ice Age was ending. By David Steadman's account two suspects had arrived there together: a warmer climate, and human hunters. His team looked for a place where the two had come apart. The islands of Cuba and Hispaniola had ground sloths of their own. The climate warmed there too, but people reached those islands only thousands of years after they reached the mainland. The youngest bones showed that the island sloths had lived until less than 5,000 years ago, thousands of years longer than the mainland's. Why did Steadman think that this spoke against the warming?",
-     "answer": "It should have ended both at about the same time",
-     "choices": [
-      "It should have ended both at about the same time",
-      "It had never reached the sloths on the islands",
-      "It came to the mainland after its sloths had gone",
-      "It was over before people reached the mainland"
-     ],
-     "context": "A change in climate is felt around the globe, Steadman reasoned, so if it were the main cause, the sloths should have gone everywhere together. Instead the last of the island sloths died after people had come. That does not prove that hunters killed them, for no one has found direct proof that people hunted the island sloths. Ross MacPhee's team later dated a tooth from Cuba and pointed out that sloths and people may have shared the island for more than a thousand years. These are only the youngest bones found so far."
-    },
-    "why": "one kind ate meat too; 2025 dates are far later; later find, against Steadman's dates"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The one clue, that the warming reached the islands too, points at 'the same time'. Nothing is said of people, so 'after Columbus' fits as well. Say that people were on the mainland by the end of the Ice Age but reached Cuba and Hispaniola only thousands of years later, and long before Columbus."
   },
   "check": {
-   "of": "6e27d7012f41",
-   "round": "k6",
-   "verdict": "fail",
-   "why": "Two flat statements at the start of the stem no longer hold. (1) 'On the American mainland they died out as the Ice Age was ending' was what Steadman's dates showed. In 2025 Fabio Faria's team dated two teeth of the giant ground sloth Eremotherium from Itapipoca, Brazil, to 6,161 and 7,415 radiocarbon years (about 7,000 and 8,000 calendar years), long after the Ice Age. The islands' sloths still lasted longest, but the mainland's end must be told as Steadman's dates had it, and the context should name the later find. (2) 'Ground sloths were plant-eaters' tells of all what holds for most: Julia Tejada's team (2021) found that Mylodon, one of the best known, ate some meat or other animal food. The key, the reasoning and the wrong choices are right, and 'no direct proof' of hunting on the islands holds (a 2020 study of Cuba found 'no conclusive evidence').",
+   "of": "156dc16efb4f",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://faperj.br/rp/downloads/TheLastSurvivaloftheMammalMegafaunaintheAmericas.pdf",
-    "https://www.amnh.org/about/press-center/extinct-sloth-omnivore",
-    "https://archive.news.ufl.edu/articles/2005/08/study-shows-big-game-hunters-not-climate-change-killed-off-sloths.html",
-    "https://www.nationalgeographic.com/science/article/you-just-missed-the-last-ground-sloths",
-    "https://www.biorxiv.org/content/10.1101/2020.01.27.922237v3.full.pdf"
-   ],
-   "fix": [
-    [
-     "Ground sloths were plant-eaters that walked on the ground, many of them huge, and kin to the small tree sloths of today.",
-     "Ground sloths, many of them huge, walked on the ground and ate mostly plants, and they were kin to the small tree sloths of today.",
-     "one kind ate meat too"
-    ],
-    [
-     "On the American mainland they died out as the Ice Age was ending. By David Steadman's account two suspects had arrived there together:",
-     "By the bones that David Steadman's team dated, they died out on the American mainland as the Ice Age was ending. In his account two suspects had arrived there together:",
-     "2025 dates are far later"
-    ],
-    [
-     "These are only the youngest bones found so far.",
-     "These are only the youngest bones found so far, and in 2025 a team in Brazil dated two ground sloth teeth from the mainland to only about 7,000 and 8,000 years ago.",
-     "later find, against Steadman's dates"
-    ],
-    [
-     "card: Mainland America's ground sloths vanished as the Ice Age closed,",
-     "By the dates then known, mainland America's ground sloths vanished as the Ice Age closed,",
-     "2025 dates are far later"
-    ]
+    "https://faculty.washington.edu/stevehar/GraysonMeltzer2003.pdf",
+    "https://nationalhumanitiescenter.org/tserve/nattrans/ntecoindian/essays/pleistocene.htm"
    ]
   }
  },
@@ -300,41 +223,12 @@
    "needs": "Say where the mud was and what the island was like: 'The mud came from the bottom of a lake, one of the few on an island that shrank as the sea rose. Its layers showed the lake growing shallow and cloudy, while the plants the mammoths ate stayed the same.' Now disease and inbreeding fit a small island herd better than the answer does."
   },
   "check": {
-   "of": "1af54c13cb6a",
-   "round": "k6",
-   "verdict": "fail",
-   "why": "'All that time the island was shrinking as the sea rose' is not true. 'All that time' is the herd's last 2,000 years (about 7,600 to 5,600 years ago), and Graham's own paper says that 'the modern size of the island (110 km2) was reached by 9,000 y ago, more than 3,000 y before extinction', which is why it says that the loss of land by itself was 'not a direct driver'; elsewhere it has a slow last shrinking end 6,000 years ago. Neither covers the whole time. Smaller: the paper says that the mammoths 'likely' made the water worse, where context and card tell it as a fact; and that the mainland's mammoths were long gone rests on their bones (youngest about 10,700 years old), for the DNA study keyed elsewhere in this unit puts them there far later, which is disputed. Key and choices are right.",
+   "of": "d8857b48fda1",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://repository.library.noaa.gov/view/noaa/29238/noaa_29238_DS1.pdf",
-    "https://www.psu.edu/news/research/story/st-paul-island-mammoths-most-accurately-dated-prehistoric-extinction-ever",
-    "https://www.sciencenews.org/article/mammoths-extinct-earlier-edna-evidence"
-   ],
-   "fix": [
-    [
-     "All that time the island was shrinking as the sea rose.",
-     "The rising sea had cut the island down as well, but it had done nearly all of that some 3,000 years before the herd's end.",
-     "small size reached far earlier"
-    ],
-    [
-     "long after the mainland's had gone.",
-     "long after the mainland's had gone, as far as their bones show.",
-     "DNA dates there are disputed"
-    ],
-    [
-     "Rising seas shrank the island, and a drier climate lowered its lake.",
-     "Rising seas had shrunk the island, and later a drier climate lowered its lake.",
-     "the order of the two"
-    ],
-    [
-     "The mammoths made things worse:",
-     "The mammoths probably made things worse:",
-     "the paper says 'likely'"
-    ],
-    [
-     "card: Their own digging round the shore helped to fill",
-     "Their own digging round the shore probably helped to fill",
-     "the paper says 'likely'"
-    ]
+    "https://repository.library.noaa.gov/view/noaa/29238/noaa_29238_DS1.pdf"
    ]
   }
  },
@@ -390,22 +284,13 @@
    "needs": "By bringing in people first, the stem leads to 'dwindled'. Say that woolly rhinos died out about 14,000 years ago, that some blamed hunters, and that if hunters had slowly worn them down the numbers should have begun to fall soon after people came; then ask what the DNA did to that idea."
   },
   "check": {
-   "of": "b6dd7e7a0cc5",
-   "round": "k6",
+   "of": "01e4f94e6c02",
+   "round": "k8",
    "verdict": "pass",
    "why": "",
-   "note": "The wolf-stomach study came out in January 2026, so the DNA was read before then.",
    "sources": [
-    "https://www.sciencedaily.com/releases/2020/08/200813113157.htm",
-    "https://globe.ku.dk/newslist/2024/human-activity-contributed-to-woolly-rhinoceros-extinction/",
-    "https://www.su.se/english/news/articles/2026-01-15-woolly-rhino-genome-recovered-from-ice-age-wolf-stomach"
-   ],
-   "fix": [
-    [
-     "read in 2026 from meat",
-     "reported in 2026, from meat",
-     "published January 2026, read earlier"
-    ]
+    "https://www.su.se/english/news/articles/2026-01-15-woolly-rhino-genome-recovered-from-ice-age-wolf-stomach",
+    "https://www.sciencedaily.com/releases/2020/08/200813113157.htm"
    ]
   }
  },
@@ -461,25 +346,13 @@
    "needs": "The stem says only 'a changing climate' and never which way it changed; drier weather and deeper snow fit it fully. Say: 'As the Ice Age ended the Arctic grew warmer, and more rain and snow fell on what had been cold, dry plains', then ask what took the place of the grass. Say that mammoths needed grass and other low plants of dry ground."
   },
   "check": {
-   "of": "16bb23a2c72c",
-   "round": "k6",
-   "verdict": "fail",
-   "why": "The context, and the card with it, gives half of what Mary Edwards said and so turns her into a doubter of the team's finding. Her whole sentence: 'While I might not consider the case closed, this dataset strongly supports the position that rapid climate change and related changes in vegetation were prime culprits.' Tell both halves. Stem, key and choices are right.",
+   "of": "c96189d0eb6c",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://www.southampton.ac.uk/news/2021/10/woolly-mammoth-extinction.page",
     "https://www.eurekalert.org/news-releases/932061"
-   ],
-   "fix": [
-    [
-     "said that she would not call the case closed.",
-     "said that the DNA strongly backed this view, though she might not call the case closed.",
-     "she sided with the team"
-    ],
-    [
-     "card: though co-author Mary Edwards would not call the case closed, and",
-     "and co-author Mary Edwards thought its evidence strong but not the last word. Yet",
-     "she sided with the team"
-    ]
    ]
   }
  },
@@ -535,21 +408,96 @@
    "needs": "No time and no event is given. Say that the mud goes back to the end of the Ice Age, when mammoths and mastodons vanished from North America, and that some blamed a change of plants and some blamed fires for their end; then ask what the order of the layers did to those ideas."
   },
   "check": {
-   "of": "a1abbdc087b9",
-   "round": "k6",
+   "of": "26df5ba1051f",
+   "round": "k8",
    "verdict": "pass",
    "why": "",
-   "note": "The 2022 study goes over this same lake again and has a slow fall from about 16,200 years ago, with the drop at about 14,500 (range 14,800 to 14,100), so the date should be told as the first team's. The order at this lake (spores, then leafy trees) still holds.",
    "sources": [
-    "https://www.nationalgeographic.com/science/article/tiny-fungi-replay-the-fall-of-the-giant-beasts",
     "https://par.nsf.gov/servlets/purl/10464874",
-    "https://api.crossref.org/works/10.1126/science.1179504"
+    "https://experts.umn.edu/en/publications/diverse-responses-of-vegetation-and-fire-after-pleistocene-megahe/"
+   ]
+  }
+ },
+ "11e44771aa": {
+  "first": {
+   "question": "Ground sloths died out on the American mainland as the Ice Age was ending. The warming at its end reached the Caribbean too, where the islands of Cuba and Hispaniola had ground sloths of their own. David Steadman's team radiocarbon-dated the youngest remains of those island sloths. When did the island sloths die out?",
+   "answer": "Thousands of years after the mainland's sloths",
+   "choices": [
+    "Thousands of years after the mainland's sloths",
+    "At about the same time as the mainland's sloths",
+    "Thousands of years before the mainland's sloths",
+    "Only after Columbus's ships reached the islands"
+   ],
+   "context": "The island sloths lasted until less than 5,000 years ago. Steadman reasoned that a change in climate, felt around the globe, should have ended both at about the same time, and found instead that the island sloths vanished not long after people first reached the islands, thousands of years after people reached the mainland. These are last-known dates, and no one has found direct proof that people hunted the island sloths."
+  },
+  "first_hash": "bfa73e05d3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bfa73e05d3",
+    "was": {
+     "question": "Ground sloths died out on the American mainland as the Ice Age was ending. The warming at its end reached the Caribbean too, where the islands of Cuba and Hispaniola had ground sloths of their own. David Steadman's team radiocarbon-dated the youngest remains of those island sloths. When did the island sloths die out?",
+     "answer": "Thousands of years after the mainland's sloths",
+     "choices": [
+      "Thousands of years after the mainland's sloths",
+      "At about the same time as the mainland's sloths",
+      "Thousands of years before the mainland's sloths",
+      "Only after Columbus's ships reached the islands"
+     ],
+     "context": "The island sloths lasted until less than 5,000 years ago. Steadman reasoned that a change in climate, felt around the globe, should have ended both at about the same time, and found instead that the island sloths vanished not long after people first reached the islands, thousands of years after people reached the mainland. These are last-known dates, and no one has found direct proof that people hunted the island sloths."
+    },
+    "why": "The one clue pointed to 'the same time', and nothing was said of when people came. The dates of the test are now told, and the question asks what Steadman made of them. The old context said the sloths went soon after people came; later work makes that doubtful, and the context now says so. KEY CHANGED (from the date to the reasoning)."
+   },
+   {
+    "round": "p21",
+    "from": "826de8607d",
+    "was": {
+     "question": "Ground sloths were plant-eaters that walked on the ground, many of them huge, and kin to the small tree sloths of today. On the American mainland they died out as the Ice Age was ending. By David Steadman's account two suspects had arrived there together: a warmer climate, and human hunters. His team looked for a place where the two had come apart. The islands of Cuba and Hispaniola had ground sloths of their own. The climate warmed there too, but people reached those islands only thousands of years after they reached the mainland. The youngest bones showed that the island sloths had lived until less than 5,000 years ago, thousands of years longer than the mainland's. Why did Steadman think that this spoke against the warming?",
+     "answer": "It should have ended both at about the same time",
+     "choices": [
+      "It should have ended both at about the same time",
+      "It had never reached the sloths on the islands",
+      "It came to the mainland after its sloths had gone",
+      "It was over before people reached the mainland"
+     ],
+     "context": "A change in climate is felt around the globe, Steadman reasoned, so if it were the main cause, the sloths should have gone everywhere together. Instead the last of the island sloths died after people had come. That does not prove that hunters killed them, for no one has found direct proof that people hunted the island sloths. Ross MacPhee's team later dated a tooth from Cuba and pointed out that sloths and people may have shared the island for more than a thousand years. These are only the youngest bones found so far."
+    },
+    "why": "one kind ate meat too; 2025 dates are far later; later find, against Steadman's dates"
+   },
+   {
+    "round": "p24",
+    "from": "11e44771aa",
+    "was": {
+     "question": "Ground sloths, many of them huge, walked on the ground and ate mostly plants, and they were kin to the small tree sloths of today. By the bones that David Steadman's team dated, they died out on the American mainland as the Ice Age was ending. In his account two suspects had arrived there together: a warmer climate, and human hunters. His team looked for a place where the two had come apart. The islands of Cuba and Hispaniola had ground sloths of their own. The climate warmed there too, but people reached those islands only thousands of years after they reached the mainland. The youngest bones showed that the island sloths had lived until less than 5,000 years ago, thousands of years longer than the mainland's. Why did Steadman think that this spoke against the warming?",
+     "answer": "It should have ended both at about the same time",
+     "choices": [
+      "It should have ended both at about the same time",
+      "It had never reached the sloths on the islands",
+      "It came to the mainland after its sloths had gone",
+      "It was over before people reached the mainland"
+     ],
+     "context": "A change in climate is felt around the globe, Steadman reasoned, so if it were the main cause, the sloths should have gone everywhere together. Instead the last of the island sloths died after people had come. That does not prove that hunters killed them, for no one has found direct proof that people hunted the island sloths. Ross MacPhee's team later dated a tooth from Cuba and pointed out that sloths and people may have shared the island for more than a thousand years. These are only the youngest bones found so far, and in 2025 a team in Brazil dated two ground sloth teeth from the mainland to only about 7,000 and 8,000 years ago."
+    },
+    "why": "three teeth, not two"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The one clue, that the warming reached the islands too, points at 'the same time'. Nothing is said of people, so 'after Columbus' fits as well. Say that people were on the mainland by the end of the Ice Age but reached Cuba and Hispaniola only thousands of years later, and long before Columbus."
+  },
+  "check": {
+   "of": "489d1a107667",
+   "round": "k8",
+   "verdict": "fail",
+   "why": "The new end of the context, 'in 2025 a team in Brazil dated two ground sloth teeth from the mainland to only about 7,000 and 8,000 years ago', has the count wrong. Faria's team dated three teeth of the ground sloth Eremotherium: two from Itapipoca (6,161 and 7,415 radiocarbon years; 6,208-7,714 and 7,867-8,536 calendar years) and a third, the youngest, from the Miranda River (5,942 radiocarbon years; 6,120-7,427 calendar years). Put: 'dated three ground sloth teeth from the mainland to only about 7,000 to 8,000 years ago'. The stem, the key, the wrong choices and the card stand.",
+   "sources": [
+    "https://faperj.br/rp/downloads/TheLastSurvivaloftheMammalMegafaunaintheAmericas.pdf"
    ],
    "fix": [
     [
-     "The spores began to fall about 14,800 years ago,",
-     "By her team's dates the spores began to fall about 14,800 years ago,",
-     "2022 dates differ a little"
+     "dated two ground sloth teeth from the mainland to only about 7,000 and 8,000 years ago",
+     "dated three ground sloth teeth from the mainland to only about 7,000 to 8,000 years ago",
+     "three teeth, not two"
     ]
    ]
   }

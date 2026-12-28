@@ -434,21 +434,14 @@
    "needs": "Say that army ants are always on the move: they strip a stretch of forest bare, march on, and seldom stay long enough to build. As told, a mound of soil or a nest of sewn leaves fits, for other ants do both."
   },
   "check": {
-   "of": "f93fc6e7909d",
-   "round": "k7",
-   "verdict": "fail",
-   "why": "The new sentence \"It builds no nest, not even for one night\" is not true, and the question's own context and card say the opposite: the workers form \"a living nest\" each night. The sources also call the bivouac a nest, \"constructed out of the living ant workers' own bodies\". What the ants never do is build with soil, leaves or wood, and that is what has to be said to shut out the three wrong choices. Put: \"It builds nothing out of what it finds in the forest, not even for one night.\"",
+   "of": "b02dfc69fabc",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Bivouac_(ants)",
     "https://en.wikipedia.org/wiki/Eciton_burchellii",
     "https://animaldiversity.org/accounts/Eciton_burchellii/"
-   ],
-   "fix": [
-    [
-     "It builds no nest, not even for one night.",
-     "It builds nothing out of what it finds in the forest, not even for one night.",
-     "the bivouac is a nest"
-    ]
    ]
   }
  }

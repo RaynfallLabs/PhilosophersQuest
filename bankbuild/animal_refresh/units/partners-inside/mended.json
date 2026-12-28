@@ -432,19 +432,13 @@
    "needs": "Say why microbes matter and why there were two groups: 'A koala needs the right gut microbes to digest each kind of gum leaf. The team wanted to know whether the capsules themselves made the change, or only the new food.' Better still, ask about the half who got the new microbes, which is where the wonder is."
   },
   "check": {
-   "of": "787b10cd13ce",
-   "round": "k7",
-   "verdict": "fail",
-   "why": "The new words of the context, \"Both groups were given manna gum by day and messmate at night\", are not what was done. By day the koalas had both: \"Both messmate and manna gum foliage were made available during the day\", and \"only messmate foliage was made available to koalas between 20:00 and 08:00\". Put: \"Both groups had both kinds of leaf by day and only messmate at night\". The stem, the key and the wrong choices stand.",
+   "of": "04a3a8bbe59a",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7803123/fullTextXML"
-   ],
-   "fix": [
-    [
-     "Both groups were given manna gum by day and messmate at night,",
-     "Both groups had both kinds of leaf by day and only messmate at night,",
-     "by day they had both"
-    ]
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7803123",
+    "https://news.uq.edu.au/2019-08-21-poo-transplants-help-save-koalas"
    ]
   }
  }

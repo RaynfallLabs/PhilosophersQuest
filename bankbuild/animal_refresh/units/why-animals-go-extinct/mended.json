@@ -187,83 +187,6 @@
    ]
   }
  },
- "4a1c150a6e": {
-  "first": {
-   "question": "Frogs vanished from mountain streams across Costa Rica and Panama from the late 1980s on, and the golden toad of Monteverde, in Costa Rica, was last seen in 1989, though what ended it is still argued. Karen Lips's team mapped where the frogs crashed and when. What pattern did they find?",
-   "answer": "A front creeping along the mountains, year by year",
-   "choices": [
-    "A front creeping along the mountains, year by year",
-    "Crashes that followed the warmest, driest years",
-    "The highest peaks first, then the lower slopes",
-    "Crashes first in streams nearest farms and roads"
-   ],
-   "context": "The crashes crept southeast along the mountains at about 26 kilometres a year, which Lips's team read as the mark of a newly arrived germ, the chytrid fungus, spreading from place to place; they even foresaw its arrival at El Copé in Panama, where it struck in 2004, a year of ordinary weather, with no sign that land clearing or other causes played a part. Alan Pounds's team argued that warming helps the fungus strike, while Lips's team found no support for warming as the trigger. The golden toad's own cause is unproven, as no preserved golden toad has tested positive."
-  },
-  "first_hash": "62d8b74591",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "62d8b74591",
-    "was": {
-     "question": "Frogs vanished from mountain streams across Costa Rica and Panama from the late 1980s on, and the golden toad of Monteverde, in Costa Rica, was last seen in 1989, though what ended it is still argued. Karen Lips's team mapped where the frogs crashed and when. What pattern did they find?",
-     "answer": "A front creeping along the mountains, year by year",
-     "choices": [
-      "A front creeping along the mountains, year by year",
-      "Crashes that followed the warmest, driest years",
-      "The highest peaks first, then the lower slopes",
-      "Crashes first in streams nearest farms and roads"
-     ],
-     "context": "The crashes crept southeast along the mountains at about 26 kilometres a year, which Lips's team read as the mark of a newly arrived germ, the chytrid fungus, spreading from place to place; they even foresaw its arrival at El Copé in Panama, where it struck in 2004, a year of ordinary weather, with no sign that land clearing or other causes played a part. Alan Pounds's team argued that warming helps the fungus strike, while Lips's team found no support for warming as the trigger. The golden toad's own cause is unproven, as no preserved golden toad has tested positive."
-    },
-    "why": "Four patterns, each with its own cause, all fitted. The moving front is now told and the question asks what sort of cause moves like that; what the team saw at El Copé shuts out the other three. KEY CHANGED (from the pattern to its cause)."
-   },
-   {
-    "round": "p19",
-    "from": "4a1c150a6e",
-    "was": {
-     "question": "The frogs of mountain streams began to vanish in the late 1980s, first in Costa Rica and then in Panama. Scientists argued over the reason. Karen Lips's team put the place and the date of each crash on a map. The crashes had not come all at once. They had moved southeast from range to range, by some 26 kilometers a year. The team expected El Copé, a place farther along in Panama, to be struck next, and kept watch on its frogs. Late in 2004 the frogs there began to die. The weather that year was ordinary. There was no sign that forest was being cleared, or that a new hunter of frogs had come in. What did the team take to be the cause?",
-     "answer": "A germ new to the region, passed from place to place",
-     "choices": [
-      "A germ new to the region, passed from place to place",
-      "A run of hot, dry years all along the mountains",
-      "Poison from new farms, washed down into the streams",
-      "A fish let loose in the streams that ate the frogs"
-     ],
-     "context": "A front that moves on from place to place is what a newly arrived disease would make. Here it was the chytrid fungus. The team had tested more than 1,500 frogs and salamanders at El Copé and found none with it until September 2004, and within months 38 kinds had been found dead. Alan Pounds's team argued that a warming climate helps the fungus to strike, but Lips's team found no support for that. The golden toad of Monteverde, in Costa Rica, was last seen in 1989, and what ended it is still argued."
-    },
-    "why": "A later study complicates it"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem does not say what the scientists wanted to know. All four patterns fit, each with its own cause (warming, poison, drought, disease). Say that some blamed the weather and others a spreading disease, and that the map was to decide; or tell of the moving front and ask what sort of cause moves like that."
-  },
-  "check": {
-   "of": "f850800795fd",
-   "round": "k6",
-   "verdict": "pass",
-   "why": "",
-   "note": "'New to the region' is the team's own reading, and the question asks for that, so the key stands. De Leon's team (PLOS ONE, 2019) found the fungus in Costa Rican museum frogs from 1964 on; they say that their data cannot settle whether it was new.",
-   "sources": [
-    "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060072",
-    "https://phys.org/news/2006-02-panamanian-amphibians-fungus.html",
-    "https://news.siu.edu/2006/02/020606kj6013.php",
-    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0208969"
-   ],
-   "fix": [
-    [
-     "but Lips's team found no support for that.",
-     "but Lips's team found no support for that. A study of 2019 found the fungus in a frog collected in Costa Rica in 1964, so it may have come earlier, and spread more slowly, than the team thought.",
-     "A later study complicates it"
-    ],
-    [
-     "card: the mark of a newly arrived germ.",
-     "the mark, they judged, of a new germ.",
-     "Their reading, not a fact"
-    ]
-   ]
-  }
- },
  "578a647df7": {
   "first": {
    "question": "The Bramble Cay melomys, a small brown rodent, lived on a single sandy coral cay of about 4 hectares in Torres Strait, at the northern end of the Great Barrier Reef, and nowhere else known. Several hundred lived there in 1978. A fisherman saw the last one known in 2009, and a careful search in 2014 found none. What do the scientists who searched for it blame for its loss?",
@@ -316,33 +239,13 @@
    "needs": "Say that the cay stands at most about 3 metres above high tide, that the melomys ate its few low plants, and that the searchers found no trace of cats or rats. Say that the plants had shrunk to a small patch. Now rats from a fishing boat, the usual story on islands, fit just as well."
   },
   "check": {
-   "of": "268d902a2531",
-   "round": "k6",
-   "verdict": "fail",
-   "why": "A wrong choice is partly true. In 2013 Luke Leung and Natalie Waller, two of the three who wrote the 2016 report on the search, said that turtles disturb the cay's plants from October to March, that the area they disturbed in December 2011 was 'quite extensive', and that the plants had shrunk 'possibly thanks to the activities of turtles and seabirds'. So turtles cannot be a wrong choice; frost can, since the stem puts the island in the tropics. The repeated flooding is also the searchers' inference ('very likely on multiple occasions'), not a thing seen.",
+   "of": "5ef9bb3299fa",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://theconversation.com/australian-endangered-species-bramble-cay-melomys-18036",
-    "https://news.mongabay.com/2016/06/scientists-declare-first-mammal-extinction-due-to-climate-change/",
-    "https://bioone.org/doi/abs/10.1071/WR16157",
-    "https://en.wikipedia.org/wiki/Bramble_Cay_melomys",
-    "https://grokipedia.com/page/Bramble_Cay_melomys"
-   ],
-   "fix": [
-    [
-     "Turtles that dug nests in them",
-     "Frost that came on winter nights",
-     "The searchers once blamed turtles"
-    ],
-    [
-     "High tides and storm surges washed over it again and again, and the low plants died.",
-     "High tides and storm surges very likely washed over it again and again, and the low plants died. Digging turtles and nesting birds may have harmed the plants too.",
-     "Searchers' words; turtles' share"
-    ],
-    [
-     "card: Seawater from high tides and storm surges washed over the cay",
-     "Seawater from high tides and storms very likely washed over the cay",
-     "The searchers say 'very likely'"
-    ]
+    "https://news.mongabay.com/2016/06/scientists-declare-first-mammal-extinction-due-to-climate-change/"
    ]
   }
  },
@@ -398,30 +301,13 @@
    "needs": "The two animals named are a mammal and a bird, and nothing points to snails. Tell the surprise (it is not birds or mammals but land snails) and ask why they are so easily lost: each kind lived on one island or one valley, could not flee, and met rats and a hunting snail that people brought."
   },
   "check": {
-   "of": "072590aaa213",
-   "round": "k6",
+   "of": "a6ae3ce23f28",
+   "round": "k8",
    "verdict": "pass",
    "why": "",
-   "note": "The writer's inference is now sourced. Alan Solem (Bishop Museum, 1990): the islands' many kinds had 'small, mainly allopatric ranges', with 'single ridge effects'; changes in the plant cover were probably the chief cause of tree snail extinction until very recently; and total, immediate extinction comes where an area is 'clear-cut and burned'. National Geographic: most of the kinds left live on a single ridge or in one valley. That each range often had its own kinds is the Florida Museum's sentence, and the ranges given for the Oahu tree snails bear it out.",
    "sources": [
-    "https://hbs.bishopmuseum.org/pubs-online/pdf/op30p27.pdf",
     "https://www.nationalgeographic.com/animals/article/george-the-lonely-snail-dies-in-hawaii-extinction",
-    "https://www.floridamuseum.ufl.edu/100-years/object/native-hawaiian-snails",
-    "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Kahuli-Tree-Snails",
-    "https://dlnr.hawaii.gov/ecosystems/sepp/threats/",
-    "https://pbil.univ-lyon1.fr/CRAN/web/packages/redlist/vignettes/profile-of-extinction.html"
-   ],
-   "fix": [
-    [
-     "When the forest on one mountain range was cut down,",
-     "When the forest on one ridge was cut down,",
-     "Sources name ridges and valleys"
-    ],
-    [
-     "An animal with one small home can lose all of it at once.",
-     "Most of those still alive are found on only one ridge or in one valley. An animal with one small home can lose all of it at once.",
-     "Gives the key firmer ground"
-    ]
+    "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Kahuli-Tree-Snails"
    ]
   }
  },
@@ -477,20 +363,97 @@
    "needs": "No reader can reach a span of years when neither the count nor the rate is given. Give both: how many kinds the team counted as lost since 1900 (over 400, by its wider count) and how many the background rate would have led one to expect in that time (about nine). Or ask what the comparison showed."
   },
   "check": {
-   "of": "7cb0dbe5fc9e",
-   "round": "k6",
+   "of": "506f688f661d",
+   "round": "k8",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.echosciences-grenoble.fr/uploads/attachment/attached_file/23338500/6th_extinction-Ceballos-2015.pdf",
-    "https://pubmed.ncbi.nlm.nih.gov/26601195/",
-    "https://www.eurekalert.org/news-releases/1103029"
+    "https://www.echosciences-grenoble.fr/uploads/attachment/attached_file/23338500/6th_extinction-Ceballos-2015.pdf"
+   ]
+  }
+ },
+ "4a1c150a6e": {
+  "first": {
+   "question": "Frogs vanished from mountain streams across Costa Rica and Panama from the late 1980s on, and the golden toad of Monteverde, in Costa Rica, was last seen in 1989, though what ended it is still argued. Karen Lips's team mapped where the frogs crashed and when. What pattern did they find?",
+   "answer": "A front creeping along the mountains, year by year",
+   "choices": [
+    "A front creeping along the mountains, year by year",
+    "Crashes that followed the warmest, driest years",
+    "The highest peaks first, then the lower slopes",
+    "Crashes first in streams nearest farms and roads"
+   ],
+   "context": "The crashes crept southeast along the mountains at about 26 kilometres a year, which Lips's team read as the mark of a newly arrived germ, the chytrid fungus, spreading from place to place; they even foresaw its arrival at El Copé in Panama, where it struck in 2004, a year of ordinary weather, with no sign that land clearing or other causes played a part. Alan Pounds's team argued that warming helps the fungus strike, while Lips's team found no support for warming as the trigger. The golden toad's own cause is unproven, as no preserved golden toad has tested positive."
+  },
+  "first_hash": "62d8b74591",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "62d8b74591",
+    "was": {
+     "question": "Frogs vanished from mountain streams across Costa Rica and Panama from the late 1980s on, and the golden toad of Monteverde, in Costa Rica, was last seen in 1989, though what ended it is still argued. Karen Lips's team mapped where the frogs crashed and when. What pattern did they find?",
+     "answer": "A front creeping along the mountains, year by year",
+     "choices": [
+      "A front creeping along the mountains, year by year",
+      "Crashes that followed the warmest, driest years",
+      "The highest peaks first, then the lower slopes",
+      "Crashes first in streams nearest farms and roads"
+     ],
+     "context": "The crashes crept southeast along the mountains at about 26 kilometres a year, which Lips's team read as the mark of a newly arrived germ, the chytrid fungus, spreading from place to place; they even foresaw its arrival at El Copé in Panama, where it struck in 2004, a year of ordinary weather, with no sign that land clearing or other causes played a part. Alan Pounds's team argued that warming helps the fungus strike, while Lips's team found no support for warming as the trigger. The golden toad's own cause is unproven, as no preserved golden toad has tested positive."
+    },
+    "why": "Four patterns, each with its own cause, all fitted. The moving front is now told and the question asks what sort of cause moves like that; what the team saw at El Copé shuts out the other three. KEY CHANGED (from the pattern to its cause)."
+   },
+   {
+    "round": "p19",
+    "from": "4a1c150a6e",
+    "was": {
+     "question": "The frogs of mountain streams began to vanish in the late 1980s, first in Costa Rica and then in Panama. Scientists argued over the reason. Karen Lips's team put the place and the date of each crash on a map. The crashes had not come all at once. They had moved southeast from range to range, by some 26 kilometers a year. The team expected El Copé, a place farther along in Panama, to be struck next, and kept watch on its frogs. Late in 2004 the frogs there began to die. The weather that year was ordinary. There was no sign that forest was being cleared, or that a new hunter of frogs had come in. What did the team take to be the cause?",
+     "answer": "A germ new to the region, passed from place to place",
+     "choices": [
+      "A germ new to the region, passed from place to place",
+      "A run of hot, dry years all along the mountains",
+      "Poison from new farms, washed down into the streams",
+      "A fish let loose in the streams that ate the frogs"
+     ],
+     "context": "A front that moves on from place to place is what a newly arrived disease would make. Here it was the chytrid fungus. The team had tested more than 1,500 frogs and salamanders at El Copé and found none with it until September 2004, and within months 38 kinds had been found dead. Alan Pounds's team argued that a warming climate helps the fungus to strike, but Lips's team found no support for that. The golden toad of Monteverde, in Costa Rica, was last seen in 1989, and what ended it is still argued."
+    },
+    "why": "A later study complicates it"
+   },
+   {
+    "round": "p24",
+    "from": "4a1c150a6e",
+    "was": {
+     "question": "The frogs of mountain streams began to vanish in the late 1980s, first in Costa Rica and then in Panama. Scientists argued over the reason. Karen Lips's team put the place and the date of each crash on a map. The crashes had not come all at once. They had moved southeast from range to range, by some 26 kilometers a year. The team expected El Copé, a place farther along in Panama, to be struck next, and kept watch on its frogs. Late in 2004 the frogs there began to die. The weather that year was ordinary. There was no sign that forest was being cleared, or that a new hunter of frogs had come in. What did the team take to be the cause?",
+     "answer": "A germ new to the region, passed from place to place",
+     "choices": [
+      "A germ new to the region, passed from place to place",
+      "A run of hot, dry years all along the mountains",
+      "Poison from new farms, washed down into the streams",
+      "A fish let loose in the streams that ate the frogs"
+     ],
+     "context": "A front that moves on from place to place is what a newly arrived disease would make. Here it was the chytrid fungus. The team had tested more than 1,500 frogs and salamanders at El Copé and found none with it until September 2004, and within months 38 kinds had been found dead. Alan Pounds's team argued that a warming climate helps the fungus to strike, but Lips's team found no support for that. A study of 2019 found the fungus in a frog collected in Costa Rica in 1964, so it may have come earlier, and spread more slowly, than the team thought. The golden toad of Monteverde, in Costa Rica, was last seen in 1989, and what ended it is still argued."
+    },
+    "why": "four frogs, not one"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem does not say what the scientists wanted to know. All four patterns fit, each with its own cause (warming, poison, drought, disease). Say that some blamed the weather and others a spreading disease, and that the map was to decide; or tell of the moving front and ask what sort of cause moves like that."
+  },
+  "check": {
+   "of": "141bb0c51ec5",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "The 2019 study found the fungus in four frogs of 1964, not in one ('The earliest records were detected in four Lithobates vibicarius specimens collected in 1964'). One frog alone would sound like thinner proof than it was.",
+   "sources": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0208969",
+    "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060072"
    ],
    "fix": [
     [
-     "so for all the groups together it comes to some 6,000 years.",
-     "so for all the groups together it comes to some 6,000 years. The low end of the span is for the reptiles, when only the kinds gone for certain are counted.",
-     "477 alone never gives 800"
+     "found the fungus in a frog collected in Costa Rica in 1964",
+     "found the fungus in four frogs collected in Costa Rica in 1964",
+     "four frogs, not one"
     ]
    ]
   }

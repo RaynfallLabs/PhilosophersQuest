@@ -197,6 +197,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that they were convinced it was an animal, and that of all a body's molecules only fats last so many millions of years. Without that, haemoglobin from animal blood fits as well, and chlorophyll would have settled it another way."
+  },
+  "check": {
+   "of": "83653ce98da6",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia",
+    "https://en.wikipedia.org/wiki/Dickinsonia"
+   ]
   }
  },
  "61b6be2604": {
@@ -251,21 +261,20 @@
    "needs": "Say how it lived and what lay there: 'The sea floor was carpeted with a thin mat of microbes, and no hunter is known from that time.' The marks of an attack then fall away, and a reader can reason from a mat of food to a fan of scrapes."
   },
   "check": {
-   "of": "37957b92c22f",
-   "round": "k5",
+   "of": "b2694cf0b62e",
+   "round": "k8",
    "verdict": "pass",
    "why": "",
-   "note": "Ivantsov holds that the stroke was not that of a mollusk's rasping tongue, so the likeness to a snail should be looser.",
    "sources": [
     "https://en.wikipedia.org/wiki/Kimberella",
-    "https://www.cambridge.org/core/journals/journal-of-paleontology/article/scratch-traces-of-large-ediacara-bilaterian-animals/0C54ED43E5E5191C9B0529519514DD4C",
     "https://en.wikipedia.org/wiki/Kimberichnus"
    ],
+   "note": "The context now says only 'somewhat as a snail rasps', but the card still makes the two strokes the same. Wikipedia, after Ivantsov: the teeth 'were dragged towards the organism, not pushed away as in molluscs'. The fix changes the card's sentence in `teaches`; the card stays at 750 words.",
    "fix": [
     [
-     "much as a snail rasps at algae.",
-     "somewhat as a snail rasps at algae.",
-     "the strokes may have differed"
+     "card: raking up food from the mat of microbes, as a snail's rasping tongue does.",
+     "raking up food from the mat of microbes, somewhat like a snail's rasping tongue.",
+     "card should match the context"
     ]
    ]
   }
@@ -322,24 +331,13 @@
    "needs": "'Like a fly's' points to chitin, which is a wrong choice. Say what sets the trilobite apart: its armour was hardened with the same mineral as a clam shell, and its lenses, unlike an insect's, often lie in the rock still clear and whole. Say in a few words why 'have long held' is there, if the matter is now disputed."
   },
   "check": {
-   "of": "33a615359a5b",
-   "round": "k5",
+   "of": "5d969c574203",
+   "round": "k8",
    "verdict": "pass",
    "why": "",
-   "note": "In lenses with a rounded surface the axis fans out near the edge (Torney, Lee and Owen), so it did not lie exactly front to back in every part.",
    "sources": [
-    "https://eprints.gla.ac.uk/89974",
-    "https://theses.gla.ac.uk/2331/1/2010torneyphd.pdf.pdf",
-    "https://peerj.com/articles/1492",
     "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8027602/fullTextXML",
     "https://www.sciencedaily.com/releases/2019/08/190815101550.htm"
-   ],
-   "fix": [
-    [
-     "so with the axis lying that way little of it was split.",
-     "so with the axis lying that way, or nearly so, little of it was split.",
-     "it fans out near edges"
-    ]
    ]
   }
  },
@@ -393,6 +391,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The result of the test is left out, and hard trilobites are the best guess. Say that people had long pictured it crushing trilobites, that in the model the long thin spines would have broken on a hard shell, and that it swam fastest with the arms held straight out in front; then ask."
+  },
+  "check": {
+   "of": "04d9c7a9ba19",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1098/rspb.2023.0638&resultType=core&format=json",
+    "https://www.nhm.ac.uk/discover/news/2023/july/cambrian-apex-predator-probably-preferred-soft-bodied-prey.html"
+   ]
   }
  },
  "955149331a": {
@@ -445,6 +453,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say how it moved (it swam by bending its flat body from side to side) and that it had a stiff rod along its back, or tell that the bands were V-shaped blocks of muscle like those in a fish fillet and ask what this made of the 'worm'. As told, rows of breathing slits or plates fit too."
+  },
+  "check": {
+   "of": "39785dbd3e9e",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pikaia"
+   ]
   }
  },
  "f5df335ab2": {
@@ -497,6 +514,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing in the stem points to a seal over salt or cold, and sulfate is a new word in the answer. Say that microbes in mud live on oxygen, or on sulfate, a salt that seeps down from the sea water, that these were ordinary warm seas, and that the beds have a hard limy crust laid down early on top of the mud."
+  },
+  "check": {
+   "of": "498a448a1a3d",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1111784109&resultType=core&format=json",
+    "https://www.eurekalert.org/news-releases/862236"
+   ]
   }
  }
 }

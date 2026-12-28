@@ -234,68 +234,6 @@
    ]
   }
  },
- "161741a29f": {
-  "first": {
-   "question": "Ice sheets spread over the lands around the South Pole at the end of the Ordovician, about 445 million years ago, and the seas cooled and fell as water was locked up in the ice. Brian Chatterton and Stephen Speyer sorted the trilobites of that age by how each kind lived, as young and as adults. Which trilobites fared worst?",
-   "answer": "Those that swam in the open sea as adults",
-   "choices": [
-    "Those that swam in the open sea as adults",
-    "Those that crawled over the shallow sea floor",
-    "Those that lived in the cold seas near the ice",
-    "Those whose young stayed down on the sea floor"
-   ],
-   "context": "Every kind of trilobite that swam in open water as an adult, such as the big-eyed cyclopygids, was gone by the end of the Ordovician, and kinds whose young drifted in the plankton their whole early life all but vanished, while kinds whose young drifted and then settled on the sea floor came through best. Kinds whose young stayed on the sea floor lost many members but gave rise to most later trilobites, and some lived on in cold seas far from the equator. What first set off the cooling is still argued, with the spread of early land plants and great eruptions among the ideas."
-  },
-  "first_hash": "f89597e8e8",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f89597e8e8",
-    "was": {
-     "question": "Ice sheets spread over the lands around the South Pole at the end of the Ordovician, about 445 million years ago, and the seas cooled and fell as water was locked up in the ice. Brian Chatterton and Stephen Speyer sorted the trilobites of that age by how each kind lived, as young and as adults. Which trilobites fared worst?",
-     "answer": "Those that swam in the open sea as adults",
-     "choices": [
-      "Those that swam in the open sea as adults",
-      "Those that crawled over the shallow sea floor",
-      "Those that lived in the cold seas near the ice",
-      "Those whose young stayed down on the sea floor"
-     ],
-     "context": "Every kind of trilobite that swam in open water as an adult, such as the big-eyed cyclopygids, was gone by the end of the Ordovician, and kinds whose young drifted in the plankton their whole early life all but vanished, while kinds whose young drifted and then settled on the sea floor came through best. Kinds whose young stayed on the sea floor lost many members but gave rise to most later trilobites, and some lived on in cold seas far from the equator. What first set off the cooling is still argued, with the spread of early land plants and great eruptions among the ideas."
-    },
-    "why": "The falling seas pointed to the crawlers of the shallows. The surprise is now told (open-water kinds fared worst) and the key is the pair's own reason, food from the plankton; new key and choices."
-   },
-   {
-    "round": "p19",
-    "from": "b8537f75c0",
-    "was": {
-     "question": "Trilobites were sea animals with hard, jointed shells. About 445 million years ago, at the end of the Ordovician, ice sheets spread near the South Pole. The seas cooled, and they fell so far that much of the shallow sea floor went dry. Brian Chatterton and Stephen Speyer sorted the trilobites of that time by how each kind lived. Every kind that swam in open water as an adult had died out. Kinds whose young stayed up there for the whole of their early lives nearly all died out too. More of the kinds that lived on the sea floor came through, some of them in cold seas far from the equator. What did the two scientists think made a life in open water so risky?",
-     "answer": "It depended on the tiny floating life there for food",
-     "choices": [
-      "It depended on the tiny floating life there for food",
-      "It depended on the shallow sea floor that went dry",
-      "It left the trilobites with no shell against hunters",
-      "It kept the trilobites in the coldest water of all"
-     ],
-     "context": "The tiny floating life of open water is called plankton. Chatterton and Speyer judged that the share of its life a trilobite spent up in the water, living on plankton, did much to settle whether its kind came through. The big-eyed cyclopygids, which swam in open water, were among those lost. The kinds that did best had young that drifted at first and then settled on the sea floor. What set off the cooling is still argued, with the spread of early land plants and great eruptions among the ideas."
-    },
-    "why": "the stem did not lead to the food"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem says that the seas fell, which points straight at the crawlers of the shallow floor. Tell the surprise (the open-sea kinds died out and those that began life on the bottom came through) and ask what may have failed for the swimmers, such as the drifting food they lived on."
-  },
-  "check": {
-   "of": "56d3b4fde580",
-   "round": "k6",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.cambridge.org/core/journals/paleobiology/article/larval-ecology-life-history-strategies-and-patterns-of-extinction-and-survivorship-among-ordovician-trilobites/ABD0735C7F5312639FE775B71FA7D087",
-    "https://en.wikipedia.org/wiki/Late_Ordovician_mass_extinction"
-   ]
-  }
- },
  "eeec0f9b7b": {
   "first": {
    "question": "Crinoids are sea animals that sit on a stalk and sweep food from the water with feathery arms. After the extinction that closed the Devonian, about 359 million years ago, they spread so widely that the time after is called the Age of Crinoids. Lauren Sallan's team studied the fossil record across the extinction. What did the team link the crinoids' boom to?",
@@ -348,26 +286,13 @@
    "needs": "Say that before the extinction the sea was full of shell-crushing fish that bit stalked animals, that the extinction hit fish hardest, and that the crinoids' own bodies and the seas they lived in had not changed enough to explain the boom."
   },
   "check": {
-   "of": "f140559be6b1",
-   "round": "k6",
-   "verdict": "fail",
-   "why": "The context says that OTHER researchers point to wide, shallow sea floors, and the card says 'Others'. The two who do so, William Ausich and Thomas Kammer (2006 and 2013), are two of the four authors of Sallan's own crinoid paper (Sallan, Kammer, Ausich and Cook, 2011). Stem, key and choices are right.",
+   "of": "db8f7f48b4b6",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://www.sciencedaily.com/releases/2011/05/110502151347.htm",
     "https://palass.org/publications/palaeontology-journal/archive/56/4/article_pp727-740",
-    "https://gsa.confex.com/gsa/2004AM/webprogram/Paper73694.html"
-   ],
-   "fix": [
-    [
-     "Other researchers think that wide, shallow sea floors helped the boom along as well.",
-     "Two of the team, William Ausich and Thomas Kammer, think that wide, shallow sea floors helped the boom along as well.",
-     "They were on the team"
-    ],
-    [
-     "card: Others think that wide, shallow sea floors helped too.",
-     "Two of the team think wide, shallow sea floors helped too.",
-     "They were on the team"
-    ]
+    "https://www.sciencedaily.com/releases/2011/05/110502151347.htm"
    ]
   }
  },
@@ -423,25 +348,97 @@
    "needs": "Say that sea animals could shift toward cooler water as their own grew too warm, and that warm-water animals were already used to heat and to thin oxygen. Then I can see who had nowhere to go; as told, animals of the hottest seas or of the deep fit better than the answer."
   },
   "check": {
-   "of": "80b8036b83b6",
-   "round": "k6",
-   "verdict": "fail",
-   "why": "The card says flatly 'Fossils agree', and the context gives only the team's own check. Haijun Song's team (PNAS, 2020) counted 78.7% of genera lost within 15 degrees of the equator, 60.9% at 30 to 45 degrees and 72.8% beyond 45, and wrote that a peak far from the equator 'is not seen in our data'; Reddin's team (2019) sides with Penn. Stem and key ask only what the model predicted, and are right.",
+   "of": "47266d0ebc69",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://www.washington.edu/news/2018/12/06/biggest-extinction-in-earths-history-caused-by-global-warming-leaving-ocean-animals-gasping-for-breath/",
     "https://eprints.whiterose.ac.uk/162057/1/Song%20et%20al.%202020.pdf",
-    "https://www.cambridge.org/core/product/identifier/S0094837318000349/type/journal_article"
+    "https://www.washington.edu/news/2018/12/06/biggest-extinction-in-earths-history-caused-by-global-warming-leaving-ocean-animals-gasping-for-breath/"
+   ]
+  }
+ },
+ "161741a29f": {
+  "first": {
+   "question": "Ice sheets spread over the lands around the South Pole at the end of the Ordovician, about 445 million years ago, and the seas cooled and fell as water was locked up in the ice. Brian Chatterton and Stephen Speyer sorted the trilobites of that age by how each kind lived, as young and as adults. Which trilobites fared worst?",
+   "answer": "Those that swam in the open sea as adults",
+   "choices": [
+    "Those that swam in the open sea as adults",
+    "Those that crawled over the shallow sea floor",
+    "Those that lived in the cold seas near the ice",
+    "Those whose young stayed down on the sea floor"
+   ],
+   "context": "Every kind of trilobite that swam in open water as an adult, such as the big-eyed cyclopygids, was gone by the end of the Ordovician, and kinds whose young drifted in the plankton their whole early life all but vanished, while kinds whose young drifted and then settled on the sea floor came through best. Kinds whose young stayed on the sea floor lost many members but gave rise to most later trilobites, and some lived on in cold seas far from the equator. What first set off the cooling is still argued, with the spread of early land plants and great eruptions among the ideas."
+  },
+  "first_hash": "f89597e8e8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f89597e8e8",
+    "was": {
+     "question": "Ice sheets spread over the lands around the South Pole at the end of the Ordovician, about 445 million years ago, and the seas cooled and fell as water was locked up in the ice. Brian Chatterton and Stephen Speyer sorted the trilobites of that age by how each kind lived, as young and as adults. Which trilobites fared worst?",
+     "answer": "Those that swam in the open sea as adults",
+     "choices": [
+      "Those that swam in the open sea as adults",
+      "Those that crawled over the shallow sea floor",
+      "Those that lived in the cold seas near the ice",
+      "Those whose young stayed down on the sea floor"
+     ],
+     "context": "Every kind of trilobite that swam in open water as an adult, such as the big-eyed cyclopygids, was gone by the end of the Ordovician, and kinds whose young drifted in the plankton their whole early life all but vanished, while kinds whose young drifted and then settled on the sea floor came through best. Kinds whose young stayed on the sea floor lost many members but gave rise to most later trilobites, and some lived on in cold seas far from the equator. What first set off the cooling is still argued, with the spread of early land plants and great eruptions among the ideas."
+    },
+    "why": "The falling seas pointed to the crawlers of the shallows. The surprise is now told (open-water kinds fared worst) and the key is the pair's own reason, food from the plankton; new key and choices."
+   },
+   {
+    "round": "p19",
+    "from": "b8537f75c0",
+    "was": {
+     "question": "Trilobites were sea animals with hard, jointed shells. About 445 million years ago, at the end of the Ordovician, ice sheets spread near the South Pole. The seas cooled, and they fell so far that much of the shallow sea floor went dry. Brian Chatterton and Stephen Speyer sorted the trilobites of that time by how each kind lived. Every kind that swam in open water as an adult had died out. Kinds whose young stayed up there for the whole of their early lives nearly all died out too. More of the kinds that lived on the sea floor came through, some of them in cold seas far from the equator. What did the two scientists think made a life in open water so risky?",
+     "answer": "It depended on the tiny floating life there for food",
+     "choices": [
+      "It depended on the tiny floating life there for food",
+      "It depended on the shallow sea floor that went dry",
+      "It left the trilobites with no shell against hunters",
+      "It kept the trilobites in the coldest water of all"
+     ],
+     "context": "The tiny floating life of open water is called plankton. Chatterton and Speyer judged that the share of its life a trilobite spent up in the water, living on plankton, did much to settle whether its kind came through. The big-eyed cyclopygids, which swam in open water, were among those lost. The kinds that did best had young that drifted at first and then settled on the sea floor. What set off the cooling is still argued, with the spread of early land plants and great eruptions among the ideas."
+    },
+    "why": "the stem did not lead to the food"
+   },
+   {
+    "round": "p24",
+    "from": "161741a29f",
+    "was": {
+     "question": "Trilobites were sea animals with hard, jointed shells. About 445 million years ago, at the end of the Ordovician, ice sheets spread near the South Pole. The seas cooled, and they fell so far that much of the shallow sea floor went dry. Brian Chatterton and Stephen Speyer sorted the trilobites of that time by how each kind lived, both when young and when grown. Every kind that swam in open water as an adult had died out. Kinds whose young drifted up there for the whole of their early lives nearly all died out too. Kinds whose young drifted only at first, and then settled on the sea floor, came through best of all. What did the two scientists think had done much to settle whether a kind lived on?",
+     "answer": "How much of its life it spent up in the water",
+     "choices": [
+      "How much of its life it spent up in the water",
+      "How large it had grown by the time it was an adult",
+      "How hard a shell it wore against the hunters",
+      "How near it lived to the spreading sheets of ice"
+     ],
+     "context": "Up there a trilobite lived on plankton, the tiny life that floats in open water. Chatterton and Speyer judged that how long it lived in that way did much to settle its kind's fate. The big-eyed cyclopygids, which swam in open water, were among those lost. Kinds whose young lived on the sea floor from the start lost many of their number as well, but most of the later trilobites came from them. What set off the cooling is still argued, with the spread of early land plants and great eruptions among the ideas."
+    },
+    "why": "where it lived mattered too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says that the seas fell, which points straight at the crawlers of the shallow floor. Tell the surprise (the open-sea kinds died out and those that began life on the bottom came through) and ask what may have failed for the swimmers, such as the drifting food they lived on."
+  },
+  "check": {
+   "of": "caeb938d8d8f",
+   "round": "k8",
+   "verdict": "fail",
+   "why": "The new stem, key, context and card match the abstract (all kinds with open-water adults gone; those with wholly drifting young 'all but disappeared'; those whose young drifted, then settled, 'suffered least'; 'the proportion of the life cycle spent in the water column ... was a critical factor'). But the new wrong choice 'How near it lived to the spreading sheets of ice' is partly true by the same abstract: the surviving genera with drifting young had been 'severely constricted to lower latitude' provinces, far from the ice, and the two scientists name 'biogeographic restriction' among the causes of the loss. So they did think that where a kind lived helped to settle its fate. A choice that the stem itself rules out (the swimmers all died) is 'How fast it could move away as the seas fell'.",
+   "sources": [
+    "https://api.openalex.org/works/doi:10.1017/S0094837300009313?select=title,abstract_inverted_index",
+    "https://www.cambridge.org/core/journals/paleobiology/article/larval-ecology-life-history-strategies-and-patterns-of-extinction-and-survivorship-among-ordovician-trilobites/ABD0735C7F5312639FE775B71FA7D087"
    ],
    "fix": [
     [
-     "though how much of the Great Dying it explains is still argued.",
-     "though how much of the Great Dying it explains is still argued. A study of 2020 counted the losses another way and found them at least as heavy near the equator.",
-     "A later count disagrees"
-    ],
-    [
-     "card: Fossils agree, though how much this explains is still argued.",
-     "The fossils the team checked agreed, but a later count did not.",
-     "'Fossils agree' is too flat"
+     "How near it lived to the spreading sheets of ice",
+     "How fast it could move away as the seas fell",
+     "where it lived mattered too"
     ]
    ]
   }
