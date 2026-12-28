@@ -5,7 +5,7 @@
    "tier": 5,
    "topic": "building-a-body",
    "strand": "lives",
-   "question": "A frog's egg, once fertilised, splits into two cells, then four, then eight, and goes on dividing until it is a ball of thousands of cells. How big is that ball of cells, compared with the egg it came from?",
+   "question": "A frog lays her eggs in a pond. An egg cannot eat. Until it has grown into a tadpole with a working mouth, all it has to live on is the yolk packed inside it. Once it is fertilised, the egg splits into two cells, then four, then eight. The cells go on splitting, again and again, without stopping to grow in between, until there is a ball of thousands of cells. How big is that ball, compared with the egg it came from?",
    "answer": "About the same size as the egg",
    "choices": [
     "About the same size as the egg",
@@ -13,11 +13,12 @@
     "Many times the size of the egg",
     "Much smaller than the egg was"
    ],
-   "context": "These first divisions, called cleavage, split the egg's own material into smaller and smaller cells, so the embryo does not grow while it divides. The ball of thousands, the blastula, with a space full of fluid inside, is about the size of the single egg; it grows bigger only later.",
+   "context": "With nothing added from outside, each division only cuts the egg's own material into smaller cells. Biologists call these first divisions cleavage. The ball of cells, called a blastula, has a space full of fluid inside it and is still about the size of the single egg. The embryo grows bigger only later.",
    "facts": [
     "F1",
     "F2",
-    "F3"
+    "F3",
+    "F32"
    ],
    "grade_note": "A first biology course (OpenStax 27.1) teaches cleavage as the step that turns one egg into many cells, and the misconception it corrects, that each division makes the embryo bigger, is common."
   },
@@ -67,20 +68,21 @@
    "tier": 5,
    "topic": "building-a-body",
    "strand": "lives",
-   "question": "Hilde Mangold cut a tiny patch from a newt embryo, at the upper lip of the dent where its cells were starting to fold inward. She grafted it onto the belly side of an embryo of another kind of newt, whose cells were a different colour. The host embryo grew a second body joined to its own, with a second brain and spinal cord. Whose cells built them?",
-   "answer": "Host cells that would have made belly skin",
+   "question": "A newt begins life as a tiny ball of cells. Hilde Mangold cut a small patch from one such embryo, at the rim of the dent where its cells were starting to fold inward. She set it into the belly side of another embryo, from a kind of newt whose cells were a different colour. A second body grew there, joined to the first, with a brain and a spinal cord of its own. The colours showed that nearly all of that new brain was built by the cells of the embryo that got the patch, cells that would have become belly skin. Hans Spemann, in whose laboratory she worked, had earlier moved a patch from another part of a young embryo to the belly side, and it had only turned into skin. What had Mangold's patch done?",
+   "answer": "It had changed what the cells around it became",
    "choices": [
-    "Host cells that would have made belly skin",
-    "Graft cells that spread across its belly",
-    "Host cells that crept over from its first brain",
-    "Graft and host cells in about equal shares"
+    "It had changed what the cells around it became",
+    "It had grown into a new brain all by itself",
+    "It had left a wound that grew into a new body",
+    "It had drawn in cells from the first brain"
    ],
-   "context": "The colours showed that the graft itself became chiefly the notochord, a stiff rod along the back, while the second brain and spinal cord were almost all the host's own cells, which would otherwise have become belly skin. The patch had organised its neighbours into a body, so it is called the Spemann-Mangold organizer, after Mangold and Hans Spemann, in whose laboratory she worked; Spemann won a Nobel Prize for the work in 1935, after Mangold had died in an accident in 1924.",
+   "context": "The patch itself became chiefly the notochord, a stiff rod along the back. It set the belly cells around it on a new course, and they built a brain and spinal cord where they would have made skin. Because the patch had organised its neighbours into a body, it is called the Spemann-Mangold organizer. Spemann won a Nobel Prize for the work in 1935. Mangold had died in an accident in 1924.",
    "facts": [
     "F7",
     "F10",
     "F11",
-    "F12"
+    "F12",
+    "F33"
    ],
    "grade_note": "A first biology course (OpenStax 43.7) describes Spemann and Mangold's graft into the belly region, and a 9th grader can follow how a colour marker shows which cells built what."
   },
@@ -88,19 +90,20 @@
    "tier": 5,
    "topic": "building-a-body",
    "strand": "bodies",
-   "question": "A fruit fly's Hox genes, which lay out its body from head to tail, lie along one of its chromosomes in the same order as the body parts they shape. A mutation can switch on, in the fly's head, a Hox gene that belongs to the middle of the body, the thorax. What does such a fly have on its head, where antennae normally grow?",
-   "answer": "A pair of jointed legs",
+   "question": "A fruit fly's Hox genes help to settle which part of the body grows where. One of them does most of its work in the thorax, the middle of the body, where the legs and the wings are. A mutation can switch that gene on in the head too, in the two small buds that would have grown into the antennae, the fly's feelers. An antenna and the part that this gene normally shapes are built in much the same way: each grows out of its bud as a row of joints. What grows on the head of such a fly, in place of its antennae?",
+   "answer": "A pair of bristly legs",
    "choices": [
-    "A pair of jointed legs",
-    "A pair of veined wings",
+    "A pair of bristly legs",
+    "A pair of clear wings",
     "A pair of balancing knobs",
-    "Its usual pair of antennae"
+    "A pair of extra eyes"
    ],
-   "context": "The gene, Antennapedia, normally shapes the fly's middle pair of legs; switched on in the head, it turns the antennae into a pair of legs. A mistake in another Hox gene, Ultrabithorax, turns the small balancing knobs behind a fly's wings into a second pair of wings.",
+   "context": "The gene, called Antennapedia, normally shapes the fly's middle pair of legs. An antenna and a leg are versions of the same kind of part, and the gene tips the bud toward becoming a leg. The balancing knobs are two small stubs behind a fly's wings that keep it steady in the air. A fault in another Hox gene, Ultrabithorax, turns them into a second pair of wings.",
    "facts": [
     "F13",
     "F14",
-    "F15"
+    "F15",
+    "F34"
    ],
    "grade_note": "OpenStax 27.1 teaches Hox genes, their head-to-tail order and the fly with legs growing from its head in place of antennae."
   },
@@ -128,19 +131,20 @@
    "tier": 5,
    "topic": "building-a-body",
    "strand": "lives",
-   "question": "A monarch caterpillar has no wings at all. Inside its chrysalis, much of its body breaks down into a kind of soup, and days later a butterfly with four broad wings climbs out. What did the butterfly's wings grow from?",
+   "question": "A monarch caterpillar crawls about on milkweed and chews the leaves. It has no wings at all. Inside its chrysalis much of its body breaks down into a kind of soup, and that takes in most of the parts it had crawled and gripped with. But not everything breaks down, and days later a butterfly with four broad wings climbs out. A biologist who opens a caterpillar before it has made its chrysalis can already find where each wing will come from. What did the butterfly's wings grow from?",
    "answer": "Small groups of cells it carried all along",
    "choices": [
     "Small groups of cells it carried all along",
-    "New cells made from the soup of its body",
-    "Its caterpillar muscles, reshaped into wings",
-    "The stubby false legs along its belly"
+    "The muscles it had crawled with, reshaped",
+    "The stubby false legs along its belly",
+    "The green outer skin of its chrysalis"
    ],
-   "context": "Small groups of cells called imaginal discs, one for each wing, leg, eye and other adult part, are set aside early, even in the egg, and grow inside the caterpillar while it eats: a fruit fly's wing disc grows from about 50 cells to tens of thousands while its larva feeds. In the pupa the discs unfold, feed on the broken-down body and build the adult.",
+   "context": "These groups of cells are called imaginal discs. There is one for each wing, leg, eye and other adult part, and they are set aside early, even in the egg. In the chrysalis the discs live on, feed on the broken-down body and unfold into the adult. Most of the caterpillar's crawling muscles are lost, and so are its false legs. The green outside of the chrysalis is only a hard skin, and the butterfly leaves it behind.",
    "facts": [
     "F17",
     "F18",
-    "F29"
+    "F29",
+    "F35"
    ],
    "grade_note": "A 9th-grade course goes past the four stages to what happens inside the pupa, and the adult growing from cells set aside in the larva is the fact it teaches."
   },
@@ -168,20 +172,22 @@
    "tier": 5,
    "topic": "building-a-body",
    "strand": "lives",
-   "question": "An axolotl keeps its feathery gills, its tail fin and its life in the water even when it is grown and breeding. Vilém Laufberger, a doctor in Prague, gave an axolotl doses of one hormone, and it lost its gills, grew eyelids and became a salamander that lives on land. Which hormone did he give it?",
-   "answer": "Thyroid hormone",
+   "question": "Many tiger salamanders hatch in a pond with feathery gills, then lose the gills and move onto land. Their close relative the axolotl keeps its gills and stays in the water all its life, even when it is old enough to breed. In frogs and salamanders the thyroid, a gland in the throat, sets off the change by sending out a hormone, a chemical message carried in the blood. Vilém Laufberger was studying medicine in Prague, in about 1913, when he gave an axolotl doses of thyroid hormone. It lost its gills, grew eyelids and became a salamander that lived on land. What did this show about axolotls?",
+   "answer": "They can change, but make too little hormone",
    "choices": [
-    "Thyroid hormone",
-    "Growth hormone",
-    "Juvenile hormone",
-    "Testosterone"
+    "They can change, but make too little hormone",
+    "They have lost the power to answer the hormone",
+    "They make the hormone only once they have bred",
+    "They are not salamanders, but a kind of frog"
    ],
-   "context": "Thyroid hormone drives a tadpole's change into a frog, too. An axolotl's body can respond to it, but its pituitary gland sends too little of the signal that sets the thyroid working, so it stays in its young form for life; given the hormone, it comes to look much like a tiger salamander, its close relative.",
+   "context": "The axolotl's body still answered the hormone, so what it lacks is the signal and not the power to change. Its pituitary, a small gland under the brain, sends out too little of the message that sets the thyroid working. So it stays in its young form for life, and breeds in it. In the wild an axolotl hardly ever changes by itself.",
    "facts": [
     "F22",
     "F23",
     "F24",
-    "F31"
+    "F25",
+    "F31",
+    "F36"
    ],
    "grade_note": "OpenStax 29.3 names the axolotl as the salamander that keeps its young form, and a 9th-grade course teaches that hormones drive metamorphosis."
   }
