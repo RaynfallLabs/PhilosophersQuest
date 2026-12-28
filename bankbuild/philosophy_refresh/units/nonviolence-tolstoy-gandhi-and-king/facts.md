@@ -172,3 +172,32 @@ F41. The arc's short form (Quote Investigator, re-read): Readings from Great Aut
     https://quoteinvestigator.com/2012/11/15/arc-of-universe/
 
 LEAD (moral audit, 2026-12-09). Gandhi in South Africa fought for Indians' rights, and his early writings there spoke of black Africans with contempt (his 1896 speeches protested that Europeans meant to lower Indians to the level of "the raw Kaffir"); biographers Ramachandra Guha and Ashwin Desai with Goolam Vahed set this record down. Used in the card only.
+
+## Added in the mending of the scenes (round p1, 2026-12-28; WebFetch only)
+
+F42. What Das asked. Taraknath Das, "a Bengali revolutionary and editor of the journal Free Hindustan", asked Tolstoy for support for Indian independence "through violent means"; his letter reached Tolstoy on 24 May 1908, when Tolstoy was seventy-nine, and the reply is dated 14 December 1908. Tolstoy answered that the Indians "recognized, and still recognize, force as the fundamental principle" of social order, and urged non-resistance (Grokipedia). The Letter itself quotes the editor's motto, "Resistance to aggression is not simply justifiable but imperative".
+    https://grokipedia.com/page/A_Letter_to_a_Hindu ; https://www.gutenberg.org/cache/epub/7176/pg7176-images.html
+
+F43. The story of the eldest son ("The Doctrine of the Sword", Young India, 11 August 1920; mkgandhi.org). Straight after the line in F20 Gandhi writes that "when my eldest son asked me what he should have done, had he been present when I was almost fatally assaulted in 1908", "whether he should have run away and seen me killed" "or whether he should have used his physical force which he could and wanted to use", "I told him that it was his duty to defend me even by using violence." Then: "But I believe that nonviolence is infinitely superior to violence, forgiveness is more manly than punishment"; "forgiveness adorns a soldier"; "Strength does not come from physical capacity."
+    https://www.mkgandhi.org/nonviolence/D_sword.php
+
+F44. QUOTATION (a wrong choice of the Gandhi-line question). Tolstoy, A Letter to a Hindu (1908), to the Indians: "love is the only way to rescue humanity from all ills" (the sentence goes on: in it they have the only method of saving their people from enslavement).
+    https://www.gutenberg.org/cache/epub/7176/pg7176-images.html
+
+F45. King in the Albany jail. The Albany Movement (Georgia, 1961-62) aimed to end all segregation in the city, beginning with travel facilities such as the bus terminal; by December 1961 "more than 500 protesters were jailed". King was arrested a third time on 27 July 1962, "for holding a prayer vigil outside Albany City Hall", and spent 15 days in a cell shared with Ralph Abernathy that he called "dirty, filthy, and ill-equipped"; there he drafted "Loving Your Enemies", "Love in Action" and "Shattered Dreams". Strength to Love came out in 1963.
+    https://kinginstitute.stanford.edu/strength-love ; https://kinginstitute.stanford.edu/albany-movement
+
+F46. Three other Black Americans of 1962 (wrong choices of the darkness question). Malcolm X, a minister of the Nation of Islam from 1952 to 1964, opposed the civil rights movement's commitment to nonviolence and said that Black people should defend themselves "by any means necessary" (Wikipedia). James Baldwin, novelist, once a teenage preacher, wrote The Fire Next Time (1963; its essays first printed in 1962) (Wikipedia). Thurgood Marshall, the lawyer who led the case of Brown v. Board of Education (1954), was a federal appeals judge from 1961 and a Supreme Court justice from 1967 (Grokipedia).
+    https://en.wikipedia.org/wiki/Malcolm_X ; https://en.wikipedia.org/wiki/The_Fire_Next_Time ; https://grokipedia.com/page/Thurgood_Marshall
+
+F47. Parker the preacher: his Boston congregation grew to about 2,000 people and met at the Melodeon and then the Music Hall; he hid fugitive slaves in his own home, William and Ellen Craft among them (Wikipedia).
+    https://en.wikipedia.org/wiki/Theodore_Parker
+
+F48. Gandhi's method in the mass: the Salt March of 1930 was "an act of nonviolent civil disobedience in colonial India, led by Mahatma Gandhi"; "millions broke the salt laws" and over 60,000 Indians were jailed (Wikipedia). With F19: he who will not obey an unjust law accepts the penalty.
+    https://en.wikipedia.org/wiki/Salt_March
+
+F49. Placing Orwell: he "served in the Indian Imperial Police in Burma from 1922 to 1927"; Animal Farm (17 August 1945), in which the pig Napoleon stands for Stalin; Nineteen Eighty-Four (June 1949) (Grokipedia). "Reflections on Gandhi" also asks: "Is there a Gandhi in Russia at this moment?"
+    https://grokipedia.com/page/George_Orwell ; https://grokipedia.com/page/Animal_Farm ; https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/
+
+F50. Aldous Huxley (a wrong choice of the Orwell question), born 26 July 1894 at Godalming, Surrey, English writer and a pacifist; Brave New World (1932); the army turned him down for his eyesight; he lived in the United States from 1937 (Grokipedia). He did not write the 1949 essay.
+    https://grokipedia.com/page/Aldous_Huxley
