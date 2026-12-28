@@ -99,11 +99,28 @@ Look for each in your own stems before you hand them over:
    "learned" something no line mentions. Put the thing in the stem; ask what it did.
 2. *A wrong choice is wrong only by a fact the reader cannot know*: that no court made her sell,
    that the beans did not go back to the king. For EACH wrong choice, put your finger on the words of the
-   stem, or on plain sense, that shut it out. If there are none, add them or change the choice.
+   stem, or on plain sense, that shut it out. If there are none, add them or change the choice (but see "the last one standing").
 3. *How it was done is missing*: how he spent the false bills, how small bags get filled, what
    a trip costs a fisherman, how the wagons behind were loaded.
 4. *The answer only says again what the stem said* ("It caught on"). Tell what happened, and ask
    why anybody would do it.
+
+**THE LAST ONE STANDING (the judge's commonest fault from the 6th grade on: seven of ten in one unit).** The
+stem closes a rival explanation, and then that very explanation is offered as a wrong choice. A
+player who knows nothing of the idea strikes out three choices that the stem has contradicted, and the
+key is what is left. "The shops were given away free" beside the choice "They still owed for the shops";
+"pipes still run, and 17 reservoirs hold rain" beside "River water cannot be stored".
+Do both halves of the work, and in this order:
+- Close the rival explanations in the stem. The whole scene comes first and is never cut to hide a key.
+- An explanation that a clause of the stem has closed is then SPENT. Do not offer it. Offer instead what a reader who
+  has read every word, and has not got the idea of this unit, would still say. He knows all the facts
+  of the scene; he reasons wrongly from them (he forgets the other side, counts only the money, takes the
+  first effect for the last, thinks the price is set by the cost).
+- Test: for each wrong choice, name the MISTAKE it comes from. If all that you can write is "the stem says
+  otherwise", change it. At most one choice of the four may fall to a clause of the stem.
+- If three good mistakes cannot be found, the question is wrong, not the choices: put your key in the stem as
+  a told fact and ask what it shows, or what would happen if one thing in it were different.
+- A choice that is half true (the cities did get some of the water) is worse than a dead one. Look it up.
 
 **The tier is the grade's subject matter** (config `tiers`). Clear to that student
 the first time: plain American words ("costly", not "dear"), one thing asked, one right answer. The limit on

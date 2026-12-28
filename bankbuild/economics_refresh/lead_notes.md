@@ -42,6 +42,12 @@ reader's are built into the specs: the whole scene comes first.
 - No jail for an unpaid loan: T1 `borrowing-and-paying-back` keys it. T4 `fast-cash-and-deep-debt` may use it as a known fact (the
   collector who threatens jail is breaking the law) but keys what the borrower may DO about such a caller.
 - One share price story each: Enron's workers, T4 `stocks-and-bonds`; Enron's short seller, T5 `playing-with-fire`.
+- The Williston day care (2012, $10 to $12 against Walmart's $17): free for T4 `what-raises-wages`, where bosses who must outbid each other
+  are core (facts sheet of `working-for-pay`). T1 `working-for-pay` asks the apprentice whose pay rises with skill in its place.
+- The check that is written but not yet taken out of the account: T1 `cash-cards-and-checks` keys whose count to trust. T2
+  `accounts-and-cards` keys card payments still on their way, or another side of the balance on the screen, never the uncashed check.
+- Sale prices: T1 `saving-up` keys that a sale is not saving (Bea's jacket); T1 `spending-wisely` keys what the buyer would have without
+  the sale (Mrs. Park). T3 `sales-coupons-and-tricks` keys what the SELLER gains, neither of these.
 
 ## Brandon's rulings (2026-12-25; the full text is in config.json `rulings`)
 - The goal: basic financial literacy and the core concepts of economics.

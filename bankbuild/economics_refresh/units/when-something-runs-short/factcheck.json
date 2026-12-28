@@ -1,0 +1,560 @@
+{
+ "unit": "when-something-runs-short",
+ "questions": {
+  "45dde8f61f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the river water has one foreign seller (Malaysia, from Johor); food comes from many countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Singapore",
+     "note": "Johor is the only foreign source named by any page read. Singapore's food agency counts over 180 supplying countries and regions in 2025: https://www.sfa.gov.sg/news-publications/newsroom/singapore-food-statistics-2025"
+    },
+    {
+     "claim": "Buys over nine tenths of its food abroad",
+     "result": "ok",
+     "source": "https://www.sfa.gov.sg/news-publications/newsroom/singapore-food-statistics-2025",
+     "note": ""
+    },
+    {
+     "claim": "Price fixed in 1962: 3 sen for 1,000 gallons, under a US penny",
+     "result": "ok",
+     "source": "https://www.gov.sg/explainers/can-the-prices-in-the-1962-water-agreement-be-revised/",
+     "note": ""
+    },
+    {
+     "claim": "17 reservoirs; used water cleaned; seawater desalted",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Singapore",
+     "note": ""
+    },
+    {
+     "claim": "Desalted seawater is the costliest of its waters",
+     "result": "ok",
+     "source": "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-unit-cost-and-energy-intensity-of-desalinated-water-vs-newater-and-imported-water/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: river water cannot be stored",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Singapore",
+     "note": "False: reservoirs on both sides of the border store it."
+    },
+    {
+     "claim": "Wrong choice: buying water sends money abroad but food does not",
+     "result": "ok",
+     "source": "https://www.sfa.gov.sg/news-publications/newsroom/singapore-food-statistics-2025",
+     "note": "False: the food is bought abroad too."
+    },
+    {
+     "claim": "Wrong choice: cheap water gets wasted but cheap food does not",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Singapore",
+     "note": "The stated reasons for self-supply are the threat of 1965, the pipe cut in 1942 and the end of the agreement in 2061, not waste."
+    },
+    {
+     "claim": "Context: in 1965 Malaysia's prime minister spoke of pressing Singapore by threatening to turn off the water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Singapore",
+     "note": ""
+    },
+    {
+     "claim": "Context: the 2022 chicken ban; more bought from Thailand, Brazil and others",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/2022_Malaysian_chicken_export_ban",
+     "note": "Page names Indonesia and Thailand; Brazil is in https://asianews.network/indonesia-approved-as-singapores-new-source-of-frozen-chilled-chicken/ (read in search results)."
+    }
+   ]
+  },
+  "3275af1e27": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the richest homes cut the most, because they had more uses to give up",
+     "result": "ok",
+     "source": "https://news.uct.ac.za/article/-2018-03-01-cape-town-did-come-together-to-save-water",
+     "note": "The cut came 'particularly among the higher income households'; the poorer had less room to cut."
+    },
+    {
+     "claim": "Stem: the poorest homes got their first 6,000 liters a month free (during the drought)",
+     "result": "error",
+     "source": "https://agris.fao.org/search/en/records/65dfb98eb766d82b1802f6ac",
+     "note": "The free amount for registered poor homes in the drought was 10,500 liters a month (350 a day), not 6,000. Cook, Bruhl and Visser: 'a free allowance of 10.5 kL (m3) per month'; the February 2018 rules speak of 'the free 350 litres a day' (https://www.annenberg.co.za/news/level-6b-water-restrictions/); the city said the same in May 2018 (https://www.timeslive.co.za/news/south-africa/2018-05-10-cape-town-explains-water-tariffs-pipe-network-costs-more-than-water/). The 6,000 on Wikipedia is the rule of another time. Fix: 'The poorest homes still got 10,500 liters a month free.' Facts F5 needs the same change."
+    },
+    {
+     "claim": "Wrong choice: 'The richest, since the higher price hurt them more'",
+     "result": "uncertain",
+     "source": "https://www.nber.org/papers/w33468",
+     "note": "Partly true. The price rose by steps, from about 26 rand for 1,000 liters in the first step to 769 rand above 35,000 liters a month (TimesLIVE page above), so it fell hardest on the heaviest users, who before the drought were mostly richer homes. A 2025 NBER paper credits the price rises with large cuts by richer households. A careful reader could defend this choice. Fix: replace it, e.g. 'The richest, since their limit was set lower' (shut out by 'one limit for every person')."
+    },
+    {
+     "claim": "Stem: few homes had their own wells",
+     "result": "uncertain",
+     "source": "https://pulitzercenter.org/stories/thirsty-cities-drill-water",
+     "note": "True of the whole city (about 26,000 registered household wells, a few in a hundred homes), but they were mostly in the richer districts and are undercounted, and the NBER paper says that part of the richer homes' cut was a move to wells. Fix: 'Some rich homes drilled wells, but most had none.'"
+    },
+    {
+     "claim": "Three dry years; in January 2018 about three months from shutting the taps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Town_water_crisis",
+     "note": "Dry 2015 to 2017; in mid-January 2018 the day was forecast for April 22, then April 12."
+    },
+    {
+     "claim": "Limit of 50 liters (13 gallons) a person a day; price raised",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Town_water_crisis",
+     "note": "In force from February 1, 2018. 50 liters is 13.2 US gallons."
+    },
+    {
+     "claim": "By March the city used less than half of what it once had; the taps never closed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Town_water_crisis",
+     "note": "'More than half' cut, to about 500 million liters a day in March 2018."
+    },
+    {
+     "claim": "Before the drought the richest used far more than the poorest",
+     "result": "ok",
+     "source": "https://groundup.org.za/article/cape-towns-water-crisis-caused-by-the-rich-study-finds/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: the poorest cut the most",
+     "result": "ok",
+     "source": "https://news.uct.ac.za/article/-2018-03-01-cape-town-did-come-together-to-save-water",
+     "note": "False."
+    },
+    {
+     "claim": "Wrong choice: neither, since the limit was the same",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65dfb98eb766d82b1802f6ac",
+     "note": "False: the link between income and use turned about during the drought."
+    },
+    {
+     "claim": "Context: by the end the richest used less than the poorest",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65dfb98eb766d82b1802f6ac",
+     "note": "The link between income and use went from positive to negative; the NBER paper also says the richer used less at the peak."
+    },
+    {
+     "claim": "Context: the richest homes' water went to gardens and pools, the poorest homes' to basic needs",
+     "result": "ok",
+     "source": "https://groundup.org.za/article/cape-towns-water-crisis-caused-by-the-rich-study-finds/",
+     "note": ""
+    }
+   ]
+  },
+  "e516222f33": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: tree rubber had been the better buy",
+     "result": "ok",
+     "source": "https://time.com/archive/6763626/production-synthetics-for-tires",
+     "note": "Time, July 29, 1940: synthetic rubber cost three to five times as much as natural rubber."
+    },
+    {
+     "claim": "Stem and context: the 770,000 tons of 1944 were rubber made out of oil",
+     "result": "error",
+     "source": "https://www.cambridge.org/core/journals/business-history-review/article/world-war-ii-us-rubber-famine/624C7C8F548C6A1F583A395A7C2BAEC0",
+     "note": "Most of it was not. The main raw material, butadiene, came largely from grain alcohol: 321,370 of the 425,360 long tons made through June 1944 (Field); 83 percent in 1943 (American Affairs); about 64 percent in 1944 (a Union Carbide report, read in search results). Fix: call it 'factory rubber': 'Two American tire companies already knew how to make rubber in a factory, out of oil', then 'By 1944 its factories made about 770,000 tons, some from oil and more from grain alcohol'. Change the choice 'Oil rubber had been kept a secret' to 'Factory rubber had been kept a secret', and the context's 'Rubber made from oil' to 'Factory rubber'."
+    },
+    {
+     "claim": "Stem: in 1941 the country made only about 230 tons of this rubber",
+     "result": "error",
+     "source": "https://iisrp.com/rubber",
+     "note": "The two figures count different things. 230 tons is one kind only (the general-purpose kind later called GR-S); all synthetic rubber made in 1941 'barely topped 8,000 tons', mostly unfit for tires. 770,000 is all kinds; that one kind was about 670,000 tons in 1944. American Affairs sets the two side by side, which is where the slip comes from. Fix: 'in 1941 it made only about 8,000 tons of factory rubber', still a hundredth of the 800,000 used."
+    },
+    {
+     "claim": "Japan took the lands that sold the United States about nine tenths of its rubber",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Synthetic_rubber",
+     "note": "Field says 97 percent; 'about nine tenths' stands."
+    },
+    {
+     "claim": "Used nearly 800,000 tons in 1941",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/business-history-review/article/world-war-ii-us-rubber-famine/624C7C8F548C6A1F583A395A7C2BAEC0",
+     "note": "781,259 long tons."
+    },
+    {
+     "claim": "Goodrich and Goodyear knew how before the war; one showed tires in 1940",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/business-history-review/article/world-war-ii-us-rubber-famine/624C7C8F548C6A1F583A395A7C2BAEC0",
+     "note": "Goodrich brought out its tire in June 1940 (https://www.encyclopedia.com/books/politics-and-business-magazines/bfgoodrich-company-0, read in search results). The tires were 'at least 50%' synthetic (https://time.com/archive/6780808/rubber-ersatz-home-grown); 'made with it' would be exact."
+    },
+    {
+     "claim": "Wrong choices: oil needed for cars; kept a secret; workers hard to find",
+     "result": "ok",
+     "source": "https://time.com/archive/6780808/rubber-ersatz-home-grown",
+     "note": "None was the cause: it was shown to the press, and the stated barrier was cost."
+    },
+    {
+     "claim": "Context: cost more, not as good; government paid for most of about 50 plants",
+     "result": "ok",
+     "source": "https://americanaffairsjournal.org/2025/02/the-u-s-synthetic-rubber-program-an-industrial-policy-triumph-during-world-war-ii/",
+     "note": "51 plants, nearly all paid for by the government."
+    }
+   ]
+  },
+  "2c2dbe3d84": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the saved water grew bigger harvests",
+     "result": "ok",
+     "source": "https://boi.org.il/en/communication-and-publications/press-releases/structural-change-in-agriculture-decline-in-the-share-of-water-intensive-crop-industries/",
+     "note": "Farm output up nearly 70 percent from 1990 to 2016 while total farm use of water 'essentially didn't change'. The bank also credits a move away from thirsty crops (cotton, citrus) and dearer water, so the hoses are one cause of three."
+    },
+    {
+     "claim": "Wrong choice: 'It went to the cities'",
+     "result": "uncertain",
+     "source": "https://openknowledge.worldbank.org/server/api/core/bitstreams/6dd9667a-4ee1-5169-bb66-5c6dc27bbe4c/content",
+     "note": "Partly true. Farms' use of FRESH water fell markedly (Bank of Israel); cleaned waste water took its place, about half of all irrigation water, and the World Bank says that this 'releases scarce fresh water for domestic and industrial uses' (read in search results). The total stayed level only because waste water is counted. A reader who knows Israel's water could defend this choice. Fix: replace it, e.g. 'It was sold to other countries', or add to the stem 'counting the cleaned waste water that they now use'."
+    },
+    {
+     "claim": "Farms used about as much water in 2016 as in 1990",
+     "result": "ok",
+     "source": "https://boi.org.il/en/communication-and-publications/press-releases/structural-change-in-agriculture-decline-in-the-share-of-water-intensive-crop-industries/",
+     "note": "True of all water, fresh and re-used together."
+    },
+    {
+     "claim": "Blass, the 1930s, the tree and the leaking pipe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Simcha_Blass",
+     "note": "Early 1930s; a leaking coupling. The land was not yet Israel; 'an engineer there' covers it."
+    },
+    {
+     "claim": "In the 1960s he and a farm village began to sell the hose",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Simcha_Blass",
+     "note": "Contract with Kibbutz Hatzerim August 10, 1965; making began in 1966."
+    },
+    {
+     "claim": "The price of water to farmers went up",
+     "result": "ok",
+     "source": "https://boi.org.il/en/communication-and-publications/press-releases/structural-change-in-agriculture-decline-in-the-share-of-water-intensive-crop-industries/",
+     "note": ""
+    },
+    {
+     "claim": "Same crop on much less water",
+     "result": "ok",
+     "source": "https://www.fao.org/4/y3918e/y3918e10.htm",
+     "note": "'Can cut their water use by 30 to 60 percent.'"
+    },
+    {
+     "claim": "Wrong choices: kept for dry years; soaked away",
+     "result": "ok",
+     "source": "https://boi.org.il/en/communication-and-publications/press-releases/structural-change-in-agriculture-decline-in-the-share-of-water-intensive-crop-industries/",
+     "note": "False: the farms' total did not fall."
+    }
+   ]
+  },
+  "ee8ef07381": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: their skills and machines were worth far more still",
+     "result": "ok",
+     "source": "https://tralac.org/news/article/12667-world-bank-report-finds-rise-in-global-wealth-but-inequality-persists.html",
+     "note": ""
+    },
+    {
+     "claim": "World Bank, 2018, 141 countries",
+     "result": "ok",
+     "source": "https://tralac.org/news/article/12667-world-bank-report-finds-rise-in-global-wealth-but-inequality-persists.html",
+     "note": "Data for 1995 to 2014."
+    },
+    {
+     "claim": "What was counted",
+     "result": "ok",
+     "source": "https://tralac.org/news/article/12667-world-bank-report-finds-rise-in-global-wealth-but-inequality-persists.html",
+     "note": "It also counted net foreign assets, a small part; leaving it out does no harm."
+    },
+    {
+     "claim": "47 percent in the poorest, 3 percent in the rich",
+     "result": "ok",
+     "source": "https://tralac.org/news/article/12667-world-bank-report-finds-rise-in-global-wealth-but-inequality-persists.html",
+     "note": "Low-income countries and OECD countries, in 2014."
+    },
+    {
+     "claim": "For each person, three times as much in the rich countries",
+     "result": "ok",
+     "source": "https://tralac.org/news/article/12667-world-bank-report-finds-rise-in-global-wealth-but-inequality-persists.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: more people to divide it among",
+     "result": "ok",
+     "source": "https://tralac.org/news/article/12667-world-bank-report-finds-rise-in-global-wealth-but-inequality-persists.html",
+     "note": "False: the figure is per person."
+    },
+    {
+     "claim": "Wrong choice: had used up most of it",
+     "result": "ok",
+     "source": "https://tralac.org/news/article/12667-world-bank-report-finds-rise-in-global-wealth-but-inequality-persists.html",
+     "note": "False: they hold more per person."
+    },
+    {
+     "claim": "Wrong choice: skills and machines came from poorer lands",
+     "result": "ok",
+     "source": "https://tralac.org/news/article/12667-world-bank-report-finds-rise-in-global-wealth-but-inequality-persists.html",
+     "note": "Not in the report, and no answer to the question."
+    },
+    {
+     "claim": "Japan buys nearly all of its oil and iron ore abroad",
+     "result": "ok",
+     "source": "https://www.enecho.meti.go.jp/en/category/special/article/energyissue2019_01.html",
+     "note": "Oil 99.7 percent in 2018 (read in search results); its own iron ore is under one percent of need (Statista, read in search results)."
+    },
+    {
+     "claim": "Context: people's skills about 70 percent of wealth in rich countries",
+     "result": "ok",
+     "source": "https://tralac.org/news/article/12667-world-bank-report-finds-rise-in-global-wealth-but-inequality-persists.html",
+     "note": ""
+    }
+   ]
+  },
+  "113df8c910": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: few had the skill or the wish to run a shop",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Economic_history_of_the_Democratic_Republic_of_the_Congo",
+     "note": "'Neither the expertise nor the interest to manage and maintain the businesses they had been given.'"
+    },
+    {
+     "claim": "1973, Mobutu, about 2,000 foreign-owned businesses, for Zaire's own people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zairianization",
+     "note": "Announced November 30, 1973; most were handed out in February and March 1974; some counts say 1,500 to 2,000."
+    },
+    {
+     "claim": "Given free to officials and friends",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zairianization",
+     "note": "'At no cost.'"
+    },
+    {
+     "claim": "New owners sold the stock and did not re-order; shortages; prices rose",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1969-76ve06/d306",
+     "note": "'Business inventories were sold off and the proceeds were not used for stock replacement'; prices and shortages in the Zairianization page."
+    },
+    {
+     "claim": "Rich copper; the government owned the mines; copper went on selling",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/G%C3%A9camines",
+     "note": "State-owned from January 1, 1967. The price fell in 1974 but the sales went on (two thirds of foreign earnings, State Department page)."
+    },
+    {
+     "claim": "Wrong choice: still owed the old owners",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zairianization",
+     "note": "The former owners were promised payment over ten years, but by the state; no source read puts it on the new owners. The stem's 'gave them free' shuts it out."
+    },
+    {
+     "claim": "Wrong choice: shoppers had no money",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Economic_history_of_the_Democratic_Republic_of_the_Congo",
+     "note": "No source gives this; the stock sold and prices rose."
+    },
+    {
+     "claim": "Wrong choice: mining copper for themselves paid better",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/G%C3%A9camines",
+     "note": "False: the mines were the state's."
+    },
+    {
+     "claim": "Context: still has its copper, still one of the poorest countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Economy_of_the_Democratic_Republic_of_the_Congo",
+     "note": ""
+    }
+   ]
+  },
+  "15027ebd8a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: no, since growers there needed fewer workers",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6040835",
+     "note": "Pay moved alike in states with many and with few braceros; growers took up machines at once."
+    },
+    {
+     "claim": "The deal between the governments ended in 1964, to raise American farm workers' pay",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6040835",
+     "note": "December 31, 1964."
+    },
+    {
+     "claim": "Machine on sale from about 1961",
+     "result": "ok",
+     "source": "https://www.thehenryford.org/explore/blog/contradictory-impacts-mechanizing-californias-tomato-harvest",
+     "note": "One UC paper says 1962."
+    },
+    {
+     "claim": "About 3 percent of the crop in 1964",
+     "result": "ok",
+     "source": "https://apps1.cdfa.ca.gov/FertilizerResearch/docs/Tomato_Production_CA.pdf",
+     "note": "Read in search results."
+    },
+    {
+     "claim": "California went on to grow more tomatoes",
+     "result": "ok",
+     "source": "https://www.plantsciences.ucdavis.edu/node/11941",
+     "note": "'Large increases in tomato acreage and yield' (read in search results). Clemens finds a small, short dip first, so 'went on to' is right."
+    },
+    {
+     "claim": "Wrong choice: growers had to bid for workers",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6040835",
+     "note": "False: no faster rise in pay."
+    },
+    {
+     "claim": "Wrong choice: growers made more from the crop",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6040835",
+     "note": "False for the same reason."
+    },
+    {
+     "claim": "Wrong choice: growers gave up the crop",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6040835",
+     "note": "False of tomatoes, the crop of the stem. Of six other crops with no machine ready, five did shrink, so keep 'the crop' tied to tomatoes."
+    },
+    {
+     "claim": "Context: nearly all by machine by 1970",
+     "result": "ok",
+     "source": "https://www.thehenryford.org/explore/blog/contradictory-impacts-mechanizing-californias-tomato-harvest",
+     "note": "99.9 percent."
+    }
+   ]
+  },
+  "11311b9ef0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: more newcomers would have brought pay down",
+     "result": "ok",
+     "source": "https://archive.org/stream/winthropsjournal02wint/winthropsjournal02wint_djvu.txt",
+     "note": "Winthrop himself lays the high pay to the wars that 'kept servants from coming to us'."
+    },
+    {
+     "claim": "The story: Rowley, 1645, the oxen, the servant's answer",
+     "result": "ok",
+     "source": "https://archive.org/stream/winthropsjournal02wint/winthropsjournal02wint_djvu.txt",
+     "note": "Hosmer's edition, volume 2, page 228; the stem's telling matches."
+    },
+    {
+     "claim": "Coins were scarce; other servants asked too much",
+     "result": "ok",
+     "source": "https://archive.org/stream/winthropsjournal02wint/winthropsjournal02wint_djvu.txt",
+     "note": "'Money was very scarce'; 'unreasonable terms'."
+    },
+    {
+     "claim": "Winthrop a leader of the colony; he wrote it down as a story",
+     "result": "ok",
+     "source": "https://archive.org/stream/winthropsjournal02wint/winthropsjournal02wint_djvu.txt",
+     "note": "'I may upon this occasion report a passage between one of Rowley and his servant.'"
+    },
+    {
+     "claim": "Wrong choices: more coins, more cattle, more farms",
+     "result": "ok",
+     "source": "https://archive.org/stream/winthropsjournal02wint/winthropsjournal02wint_djvu.txt",
+     "note": "Each would have let masters bid higher or added work to be done; none brings pay down."
+    },
+    {
+     "claim": "Context: civil war in England kept new servants from sailing over",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puritan_migration_to_New_England_(1620%E2%80%931640)",
+     "note": "Read in search results; agrees with the journal."
+    }
+   ]
+  },
+  "98c6808562": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the ban left people little to gain by the search",
+     "result": "ok",
+     "source": "https://nma.gov.au/defining-moments/resources/iron-ore-exports",
+     "note": "'A major disincentive to iron ore exploration over the next 20 years' (read in search results). From 1952 Western Australia also kept all other iron ore for the state, which took away more of the gain (Wikipedia, Lang Hancock); the key still holds."
+    },
+    {
+     "claim": "Stem: the government lifted the ban in 1960",
+     "result": "error",
+     "source": "https://exhibitions.slwa.wa.gov.au/s/mewa/page/iron",
+     "note": "Small error: it was lifted only in part. The State Library of Western Australia says the government 'partially lifted the embargo' in 1960; the National Museum of Australia also says partial, with the last limits gone years later; Wikipedia's Lang Hancock page speaks of 'limited approval'. Fix: 'until the government began to lift the ban in 1960'."
+    },
+    {
+     "claim": "1938 ban; the government believed there was only enough for home needs",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,840208-1,00.html",
+     "note": "The state library gives distrust of Japan as the reason; the government's stated reason was the small supply, and that is what the stem says."
+    },
+    {
+     "claim": "Hilditch, 1957, looking for another metal; made public in 1960",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Whaleback_mine",
+     "note": "Time calls him a manganese prospector."
+    },
+    {
+     "claim": "By 1969 about 20 billion tons, a twelfth of the world's known ore",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,840208-1,00.html",
+     "note": "Time says 'an estimated 20 billion tons'."
+    },
+    {
+     "claim": "Wrong choices: used up faster; kept foreign ore out; stored ore already dug",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,840208-1,00.html",
+     "note": "None happened: the ban was on sales abroad, and the ore was found, not stored."
+    },
+    {
+     "claim": "Context: Australia sells more iron ore than any other country",
+     "result": "ok",
+     "source": "https://www.statista.com/statistics/300328/top-exporting-countries-of-iron-ore/",
+     "note": "54.5 percent of world exports in 2024 (read in search results)."
+    }
+   ]
+  },
+  "a3726f6324": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Japan short of land, America short of workers",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/ucp/jpolec/v78y1970i5p1115-41.html",
+     "note": "New methods 'biased towards saving the limiting factors': biological and chemical in Japan, mechanical in the United States."
+    },
+    {
+     "claim": "Maruo, 1877, three ears, a fourth more rice",
+     "result": "ok",
+     "source": "https://smallfarms.oregonstate.edu/jujiro-maruo-and-rice-cultivar-%E2%80%98shinriki%E2%80%99-three-ears-millions-acres",
+     "note": "About 25 percent more."
+    },
+    {
+     "claim": "In time sown on a fifth of Japan's rice land",
+     "result": "ok",
+     "source": "https://smallfarms.oregonstate.edu/jujiro-maruo-and-rice-cultivar-%E2%80%98shinriki%E2%80%99-three-ears-millions-acres",
+     "note": "580,000 hectares in 1919."
+    },
+    {
+     "claim": "American farmers were buying grain-cutting machines in those years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/McCormick_reaper",
+     "note": "About 15,000 a year from 1873; 46,000 in 1882."
+    },
+    {
+     "claim": "Wrong choices: turned about; both of workers; both of land",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/ucp/jpolec/v78y1970i5p1115-41.html",
+     "note": "False: Japan had under a hectare for each male farm worker, America many times more (Hayami and Ruttan, read in search results)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The core idea and the key hold in all ten. Errors: Cape Town's free water (10,500 liters, not 6,000); the rubber of 1944 came mostly from grain alcohol, not oil, and 230 tons counts one kind only; Australia's ban was lifted only in part in 1960. Two wrong choices are partly true (Cape Town: the price hurt the richest more; Israel: the water went to the cities) and should be replaced. Pages that refused to open and were read only in search results: Cook on Wiley, the NBER paper, the National Museum of Australia, Japan's energy agency, the World Bank on Israel, the UC Davis tomato pages."
+}

@@ -1,0 +1,428 @@
+{
+ "unit": "the-box-that-changed-trade",
+ "questions": {
+  "893bfe4a6b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the two ports cost the most, $1,163 of $2,386 (48.7%)",
+     "result": "ok",
+     "source": "https://www.ribbonfarm.com/2009/07/07/the-epic-story-of-container-shipping",
+     "note": "Total and port cost confirmed in a review quoting Levinson's table. The publisher's PDF of chapter 1 would not open as text for me."
+    },
+    {
+     "claim": "Ocean was about a quarter; the two land legs were less than the ports",
+     "result": "ok",
+     "source": "https://www.ribbonfarm.com/2009/07/07/the-epic-story-of-container-shipping",
+     "note": "The $581, $341 and $206 rows are from the writer's reading of the table; I found no second page that prints them. The rows add to exactly $2,386 and 581/2,386 = 24.4%. With ports at $1,163, everything else together is $1,223, so no other single leg can plausibly be larger."
+    },
+    {
+     "claim": "'By an estimate of the time', about 1960, truckload of medicine, Chicago to Nancy",
+     "result": "ok",
+     "source": "https://www.ribbonfarm.com/2009/07/07/the-epic-story-of-container-shipping",
+     "note": "It was a worked estimate, not one recorded shipment; the context says 'estimate', which is enough."
+    },
+    {
+     "claim": "Ships did not yet carry goods across the Atlantic in big steel containers about 1960",
+     "result": "ok",
+     "source": "https://www.freightwaves.com/news/maritime-history-notes-a-pioneering-containership",
+     "note": "Regular Atlantic container service began in spring 1966 (American Racer, Fairland)."
+    },
+    {
+     "claim": "Goods were handled into a warehouse and moved on again, a few at a time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Break-bulk_cargo",
+     "note": ""
+    },
+    {
+     "claim": "A small cargo ship might carry nearly 200,000 separate pieces",
+     "result": "ok",
+     "source": "https://www.nybooks.com/articles/2006/08/10/shipping-news/",
+     "note": "194,582 objects in 5,015 tons."
+    }
+   ]
+  },
+  "90fbfbe4cd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the goods stayed packed; the boxes went onto waiting trucks",
+     "result": "ok",
+     "source": "https://www.inventionandtech.com/node/86722",
+     "note": "Ideal X 'reversed the process' at Houston; the box went from ship to truck."
+    },
+    {
+     "claim": "Fifty-eight boxes, Newark, April 26, 1956, old tanker, bound for Houston",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Malcom_McLean",
+     "note": "Also Port Authority: https://portfolio.panynj.gov/2016/04/27/port-newarkmalcom-mcleans-box-changes-the-world/ . 'Metal boxes' is right: they were aluminum."
+    },
+    {
+     "claim": "Fifty-eight trucks waited at Houston",
+     "result": "ok",
+     "source": "https://assets.press.princeton.edu/chapters/s9383.pdf",
+     "note": "Levinson, ch. 1, p. 1, as read by the writer; the opening of that page (58 aluminum truck bodies) is confirmed in search extracts. Not opened by me."
+    },
+    {
+     "claim": "$5.83 a ton for loose cargo; under 16 cents on the Ideal X",
+     "result": "ok",
+     "source": "https://www.nybooks.com/articles/2006/08/10/shipping-news/",
+     "note": "15.8 cents."
+    },
+    {
+     "claim": "McLean had built a big trucking company",
+     "result": "ok",
+     "source": "https://www.library.hbs.edu/working-knowledge/the-truck-driver-who-reinvented-shipping",
+     "note": "1,776 trucks, fifth largest in the country. He was then still spelling his name Malcolm."
+    },
+    {
+     "claim": "'He liked to tell how, in 1937', he sat most of a day in his truck on a pier watching cargo moved",
+     "result": "ok",
+     "source": "https://www.library.hbs.edu/working-knowledge/the-truck-driver-who-reinvented-shipping",
+     "note": "His own words. Levinson finds no evidence for it (https://www.flexport.com/blog/interview-marc-levinson-the-box/); the context tells it as his story, which is right."
+    },
+    {
+     "claim": "Wrong choices: unloaded into trucks, sorted in a warehouse, packed in crates",
+     "result": "ok",
+     "source": "https://www.inventionandtech.com/node/86722",
+     "note": "None happened; each is the old handling that the box ended."
+    }
+   ]
+  },
+  "929dfefdbf": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Sea-Land's boxes around 1960 were 'steel boxes'",
+     "result": "uncertain",
+     "source": "https://whatitmeanstobeamerican.org/?p=2981",
+     "note": "No source found calls Sea-Land's own boxes of about 1960 steel boxes. The 1956 boxes were aluminum truck bodies; the 35-foot ones are described only as 'built with steel frames' with steel corner castings, and Levinson says container makers then used aluminum sheets. Fix: 'in big metal boxes'. The steel corners stay as they are (patent US 3,027,025 names steel corner castings)."
+    },
+    {
+     "claim": "Sea-Land 35 feet, Matson 24 feet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Containerization",
+     "note": "Also https://www.freightwaves.com/news/commentary-mcleans-most-important-decision"
+    },
+    {
+     "claim": "Key: the box could not be lifted or stowed, so the goods must be repacked",
+     "result": "ok",
+     "source": "https://notes-2nh.pages.dev/books/the-box-how-the-shipping-container-made-the-world",
+     "note": "Levinson on another line's boxes: 'Sea-Land's cranes would not be able to lift Grace's containers'; each line had its own fitting. The stem says 'Suppose', so no real event is claimed."
+    },
+    {
+     "claim": "Wrong choices: Matson's leave, a longer space, a ship with more room",
+     "result": "ok",
+     "source": "https://www.inventionandtech.com/node/86722",
+     "note": "The cells were steel racks for 35-foot boxes, and the lifting frame locked into sockets at the four top corners, so none of the three would work."
+    },
+    {
+     "claim": "Context: years of argument in the 1960s, then a few lengths with the same corners",
+     "result": "ok",
+     "source": "https://whatitmeanstobeamerican.org/?p=2981",
+     "note": "Committees from 1958; American lengths 1961; a revised corner adopted internationally in 1967; ISO rules 1968 to 1970."
+    }
+   ]
+  },
+  "305e5aee5e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Sea-Land carried goods in 'steel boxes'",
+     "result": "uncertain",
+     "source": "https://whatitmeanstobeamerican.org/?p=2981",
+     "note": "No source found calls Sea-Land's own boxes of about 1960 steel boxes. The 1956 boxes were aluminum truck bodies; the 35-foot ones are described only as 'built with steel frames' with steel corner castings, and Levinson says container makers then used aluminum sheets. Fix: 'in big metal boxes'. The steel corners stay as they are (patent US 3,027,025 names steel corner castings)."
+    },
+    {
+     "claim": "January 29, 1963: Sea-Land released its patent rights on the corner and twist lock",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Containerization",
+     "note": "Free of royalty: https://www.library.hbs.edu/working-knowledge/the-truck-driver-who-reinvented-shipping and https://www.inventionandtech.com/node/86722"
+    },
+    {
+     "claim": "Sea-Land owned patents on the corners and lifting locks",
+     "result": "ok",
+     "source": "https://patents.google.com/patent/US3027025A/en",
+     "note": "Tantlinger's patent, granted March 27, 1962, assigned to Sea-Land Service, Inc."
+    },
+    {
+     "claim": "Key: more ports where its boxes could be lifted",
+     "result": "ok",
+     "source": "https://www.flexport.com/blog/interview-marc-levinson-the-box/",
+     "note": "Levinson: free use let a box be picked up at any major port and let the industry grow. An executive of McLean's says the same: https://www.freightwaves.com/news/commentary-mcleans-most-important-decision"
+    },
+    {
+     "claim": "Wrong choices: fewer rivals, higher prices, a right to forbid other corners",
+     "result": "ok",
+     "source": "https://www.freightwaves.com/news/commentary-mcleans-most-important-decision",
+     "note": "Giving up the patents opened the trade to rivals and gave no power over other designs."
+    },
+    {
+     "claim": "Context: Sea-Land's design became the pattern for the world's corners",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Containerization",
+     "note": "A modified Sea-Land design was voted in, September 1965, then internationally."
+    }
+   ]
+  },
+  "41aeb3e1b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Seven or eight days in port for an ordinary ship; about two days for a container ship",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/447/490",
+     "note": "Footnote: 36 to 48 hours against 7 or 8 days."
+    },
+    {
+     "claim": "An ordinary Atlantic ship spent as much time in port as at sea",
+     "result": "ok",
+     "source": "https://www.nybooks.com/articles/2006/08/10/shipping-news/",
+     "note": ""
+    },
+    {
+     "claim": "Key: the same goods with fewer ships",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/447/490",
+     "note": "The Court's opinion says this itself: faster turnaround means that fewer ships are needed for the same volume of cargo. Better source than the writer's 'our reasoning'."
+    },
+    {
+     "claim": "Wrong choices: faster crossing, longer rest for sailors, fewer goods at a higher price",
+     "result": "ok",
+     "source": "https://notes-2nh.pages.dev/books/the-box-how-the-shipping-container-made-the-world",
+     "note": "Short port time does not change sailing speed; shore leave was cut; Levinson says fewer voyages would be needed even as cargo grew."
+    },
+    {
+     "claim": "Context: sailors' days ashore became a few hours",
+     "result": "ok",
+     "source": "https://assets.press.princeton.edu/chapters/s9383.pdf",
+     "note": "Levinson, ch. 1, p. 2, as read by the writer; not opened by me."
+    }
+   ]
+  },
+  "3c4b7f00dd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Scotch went to America in wooden cases of bottles",
+     "result": "ok",
+     "source": "https://whisky.auction/auctions/lot/38179/black-white-spring-cap",
+     "note": "A 12-bottle wooden crate bottled for the American market, early 1950s."
+    },
+    {
+     "claim": "Whisky makers lost much to theft and breakage",
+     "result": "ok",
+     "source": "https://www.rte.ie/brainstorm/2024/0820/1465802-scottish-whiskey-producers-shipping-containers-globalisation",
+     "note": "Also https://www.nybooks.com/articles/2006/08/10/shipping-news/: Scottish distillers 'traditionally suffered large losses from theft'."
+    },
+    {
+     "claim": "In the 1960s they began to use containers",
+     "result": "ok",
+     "source": "https://www.edinburghchamber.co.uk/?p=10071",
+     "note": "Sea-Land called at Grangemouth from May 7, 1966, carrying mostly Scotch for America."
+    },
+    {
+     "claim": "Key: a thief could not tell which box held whisky",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Containerization",
+     "note": "'The cargo is not visible to casual viewers, and thus is less likely to be stolen.' This is said of containers in general; the pages on whisky credit the sealed box and the end of handling. The stem rules out guards and locks, and the context adds the end of handling, so the key holds."
+    },
+    {
+     "claim": "Wrong choices: the line paid for losses, whisky too cheap, better packing",
+     "result": "ok",
+     "source": "https://notes-2nh.pages.dev/books/the-box-how-the-shipping-container-made-the-world",
+     "note": "None is given anywhere as the cause; shippers in fact used LESS export packing in containers."
+    },
+    {
+     "claim": "Context: insurance cost less",
+     "result": "ok",
+     "source": "https://www.library.hbs.edu/working-knowledge/the-truck-driver-who-reinvented-shipping",
+     "note": "Levinson names a firm that got 25 percent off its insurance."
+    },
+    {
+     "claim": "'locked steel boxes' in the 1960s",
+     "result": "ok",
+     "source": "https://time.com/archive/6629005/shipping-better-by-the-box",
+     "note": "Boxes were then steel, aluminum or wood. Not wrong, but 'locked metal boxes' is safer."
+    }
+   ]
+  },
+  "dac5e3da82": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Context: 'By 2002 Americans were buying four times as many kinds of foreign goods as in 1972'",
+     "result": "error",
+     "source": "https://www.chicagobooth.edu/review/buying-strawberries-winter",
+     "note": "Levinson prints 'four times as many varieties of goods in 2002 as in 1972', but in the study behind it (Broda and Weinstein, 1972 to 2001) a variety is one good FROM ONE COUNTRY: French red wine and Italian red wine count as two. Kinds of goods only about doubled (7,731 to 16,390, https://www.newyorkfed.org/medialibrary/media/research/current_issues/ci11-4.pdf , search extract), and varieties rose about 3.5 times (74,667 to 259,215), 'a factor of four' only in the abstract. Fix: 'Between 1972 and 2001 the number of kinds of goods that America bought from abroad about doubled, and each kind came from more countries.'"
+    },
+    {
+     "claim": "Kansas shops in 1956 seldom had Brazilian shoes or Mexican vacuum cleaners",
+     "result": "ok",
+     "source": "https://assets.press.princeton.edu/chapters/s9383.pdf",
+     "note": "Levinson, ch. 1, p. 1; the sentence is confirmed in a search extract."
+    },
+    {
+     "claim": "The American tax on foreign goods was low",
+     "result": "ok",
+     "source": "https://datahub.io/core/us-average-tariff-rate",
+     "note": "5.3% of all imports in 1952, about 7.6% in the 1960s."
+    },
+    {
+     "claim": "Key: the trip cost more than the lower price saved",
+     "result": "ok",
+     "source": "https://notes-2nh.pages.dev/books/the-box-how-the-shipping-container-made-the-world",
+     "note": "Levinson: freight alone was 10% of the value of imports; he says that it did not pay to ship many things so far."
+    },
+    {
+     "claim": "Wrong choices: enough at home, only leftovers sold, Kansas could not be reached",
+     "result": "ok",
+     "source": "https://notes-2nh.pages.dev/books/the-box-how-the-shipping-container-made-the-world",
+     "note": "None is given as the cause; the stem itself says that ships and trains could reach Kansas."
+    },
+    {
+     "claim": "Context: freight came to a quarter of the cost for some goods",
+     "result": "ok",
+     "source": "https://www.proquest.com/docview/274369387",
+     "note": "Search extract: moving, handling and insuring exports often cost 25 percent or more of their value. The writer cites Levinson, ch. 1, p. 9, which I could not open."
+    },
+    {
+     "claim": "Context: a container of coffee makers, Malaysia to Ohio, for less than one first-class ticket",
+     "result": "ok",
+     "source": "https://lifeclub.org/books/the-box-marc-levinson-review-summary",
+     "note": "Levinson's figure as of his book (2006, 2016), by way of a summary; the trip ends in Cincinnati."
+    }
+   ]
+  },
+  "842cd0e93a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Long strike, then the Rules on Containers in 1969; fifty miles; goods of several owners; longshoremen unpack and repack",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/447/490",
+     "note": ""
+    },
+    {
+     "claim": "Key: to bring back jobs that the box had taken",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/447/490",
+     "note": "The Court treats the Rules as an effort to preserve longshoremen's jobs; upheld as work preservation in 1985: https://www.law.cornell.edu/supremecourt/text/473/61"
+    },
+    {
+     "claim": "A company that broke the rule paid for each box",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/447/490",
+     "note": "$1,000 a container 'presently' (1980). I could not find the sum first set in 1969; the stem names none, so it stands."
+    },
+    {
+     "claim": "Wrong choices: theft, safer packing, untaxed goods",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/447/490",
+     "note": "None appears as a purpose of the Rules."
+    },
+    {
+     "claim": "Context: a hundred men for a week, then about half as many for a day",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Containerization",
+     "note": "About 100 for a week; 40 to 50 in one day."
+    },
+    {
+     "claim": "Context: about 50,000 dock workers each in New York and London after the war",
+     "result": "ok",
+     "source": "https://www.nybooks.com/articles/2006/08/10/shipping-news/",
+     "note": ""
+    }
+   ]
+  },
+  "f122be3038": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Oakland pulled ahead of San Francisco in 1969",
+     "result": "ok",
+     "source": "https://www.spur.org/publications/library/article/declineofport11011999",
+     "note": "In total short tons handled."
+    },
+    {
+     "claim": "Key: wide flat land beside the water",
+     "result": "ok",
+     "source": "https://www.spur.org/publications/library/article/declineofport11011999",
+     "note": "'San Francisco had few areas where sufficient, flat, backland was available'; many acres are needed to sort and stack containers. Oakland also had direct rail lines and federal money, neither of which is a choice."
+    },
+    {
+     "claim": "Long sheds on finger piers along the city's edge",
+     "result": "ok",
+     "source": "https://www.spur.org/publications/library/article/declineofport11011999",
+     "note": "The piers were 'useless to containerships'."
+    },
+    {
+     "claim": "Wrong choices: big warehouses, more men, a larger city",
+     "result": "ok",
+     "source": "https://census.bayareametro.gov/historical-data/1970/oakland",
+     "note": "Oakland had 361,561 people in 1970 against San Francisco's 715,674. Containers need neither warehouses by the pier nor more men."
+    },
+    {
+     "claim": "One ship might carry hundreds of boxes",
+     "result": "ok",
+     "source": "https://notes-2nh.pages.dev/books/the-box-how-the-shipping-container-made-the-world",
+     "note": "Bienville 226, Oakland 609."
+    },
+    {
+     "claim": "Context: Felixstowe handled only grain and coal, now Britain's biggest container port",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Port_of_Felixstowe",
+     "note": "In 1951; first container terminal 1967."
+    },
+    {
+     "claim": "Context: ships left the old piers of New York and London",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/London_Docklands",
+     "note": "New York: https://www.nybooks.com/articles/2006/08/10/shipping-news/"
+    }
+   ]
+  },
+  "280293b12f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the price paid is used to work out the tax owed",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/19/1401a",
+     "note": "Transaction value: the price actually paid or payable."
+    },
+    {
+     "claim": "The importer must show a commercial invoice before release",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/19/142.3",
+     "note": ""
+    },
+    {
+     "claim": "Rubber boots are taxed by a share of their price",
+     "result": "ok",
+     "source": "https://open-gov.usebase.io/tariffs/us/64/6401.92.90",
+     "note": "General rate 37.5% for one large class (search extract). The question names no rate, which is right, since rates change."
+    },
+    {
+     "claim": "Officers look for drugs, fake goods and crop pests",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/U.S._Customs_and_Border_Protection",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: shop price, proof of payment, overcharging",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/19/1401a",
+     "note": "The law counts a price 'paid or payable', so payment need not be proved; customs neither sets shop prices nor protects the buyer from a bad bargain."
+    },
+    {
+     "claim": "About $112 billion in duties, taxes and fees in the year to September 2022",
+     "result": "ok",
+     "source": "https://cbp.gov/sites/default/files/assets/documents/2023-Jun/fy-2022-cbp-trade-and-travel-report.pdf",
+     "note": "$111.9 billion."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Levinson's chapter 1 (the publisher's PDF) would not open as text for me, so facts resting on it were checked against reviews, summaries and extracts of the book; where only the writer's reading supports a line, the note says so (the ocean, inland and Nancy freight rows; the 58 waiting trucks; the sailors' shore leave). 'Steel boxes': right for containers in general today, doubtful for Sea-Land's own of about 1960; 'metal boxes' is safe in questions 3, 4 and 6."
+}

@@ -1,0 +1,344 @@
+{
+ "unit": "benjamin-franklin-on-money",
+ "questions": {
+  "811b672688": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'A carpenter in those days can earn ten shillings for a day's work' (1748)",
+     "result": "error",
+     "source": "https://fraser.stlouisfed.org/title/history-wages-united-states-colonial-times-1928-4126/fulltext",
+     "note": "Told as a fact of the time, and it is about double the truth. The Bureau of Labor Statistics' History of Wages: 'Philadelphia carpenters at this time were earning 4s. 6d. (59 cents) a day' (1743), and the usual rate in Pennsylvania in 1750-1775 was 5s. to 6s. Franklin never says that a carpenter earned ten; his letter only says 'He, that can earn ten shillings a day by his labour'. It matters: at the real five shillings, half a day is 2s. 6d., the three shillings saved would beat it, and the key would be wrong. Fix: make the figure a supposition, as Franklin did: 'Say that a carpenter can earn ten shillings for a day's work, the sum in Franklin's own example, and he has more work waiting than he can finish.'"
+    },
+    {
+     "claim": "Key: by Franklin's rule he loses, five shillings given up against three saved",
+     "result": "ok",
+     "source": "https://biblioteca.scriptorium.ro/franklin/the_complete/volume_iii/papers_on_moral/advice",
+     "note": "Half of ten is five; 3 - 5 = -2 (worked in Python). Franklin counts the half day's lost pay as money 'thrown away'."
+    },
+    {
+     "claim": "'Remember that time is money'; the essay is of 1748, to a young tradesman",
+     "result": "ok",
+     "source": "https://biblioteca.scriptorium.ro/franklin/the_complete/volume_iii/papers_on_moral/advice",
+     "note": "'Advice to a Young Tradesman', 'Written Anno 1748'; dated July 21, 1748 (https://en.wikipedia.org/wiki/Time_is_money_(aphorism))."
+    },
+    {
+     "claim": "Wrong choices: he gains (cheaper saw); he gains (not idle); he comes out even",
+     "result": "ok",
+     "source": "https://biblioteca.scriptorium.ro/franklin/the_complete/volume_iii/papers_on_moral/advice",
+     "note": "With ten shillings a day given, all three are false. Franklin's own case has the man who 'goes abroad' as well as the one who sits idle, so walking does not save him."
+    },
+    {
+     "claim": "Context: sits idle half a day, spends sixpence, and has 'thrown away, five shillings besides'",
+     "result": "ok",
+     "source": "https://biblioteca.scriptorium.ro/franklin/the_complete/volume_iii/papers_on_moral/advice",
+     "note": "'he has really spent, or rather thrown away, five shillings besides.'"
+    }
+   ]
+  },
+  "24ac0a2e89": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: what the miser got for his too high price was money",
+     "result": "ok",
+     "source": "https://gutenberg.org/ebooks/78663.txt.utf-8",
+     "note": "He gave up comforts, doing good and friendship 'for the sake of accumulating wealth'."
+    },
+    {
+     "claim": "He was seven, gave all his coins for a whistle, was told that he had paid four times its worth, and cried",
+     "result": "ok",
+     "source": "https://gutenberg.org/ebooks/78663.txt.utf-8",
+     "note": "'given four times as much for it as it was worth'; 'cried with vexation'."
+    },
+    {
+     "claim": "Quotations: 'Don't give too much for the whistle' and 'Poor man ... you pay too much for your whistle'",
+     "result": "ok",
+     "source": "https://gutenberg.org/ebooks/78663.txt.utf-8",
+     "note": "Both read in the text; the second closes the miser paragraph. The italics and 'said I' are handled rightly."
+    },
+    {
+     "claim": "As an old man he wrote of the miser",
+     "result": "ok",
+     "source": "https://gutenberg.org/ebooks/78663.txt.utf-8",
+     "note": "Letter to Madame Brillon, November 1779, when he was 73."
+    },
+    {
+     "claim": "Wrong choices: friends and comforts are what he paid with; he bought nothing with the money",
+     "result": "ok",
+     "source": "https://gutenberg.org/ebooks/78663.txt.utf-8",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'giving too much for their whistles'; the man in debt for fine clothes",
+     "result": "ok",
+     "source": "https://gutenberg.org/ebooks/78663.txt.utf-8",
+     "note": "The words close the letter; the lover of fine clothes and houses goes into debt and ends in prison."
+    }
+   ]
+  },
+  "e72c93f4bf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "'A small leak will sink a great ship' (1758)",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "'Beware of little Expences; a small Leak will sink a great Ship.' The same line had stood in an earlier almanac; the stem says only that he gave the warning in 1758."
+    },
+    {
+     "claim": "Key: small treats bought every day are the leak",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "The line comes right after a list of little daily costs: a little tea, a little punch, dearer food, finer clothes."
+    },
+    {
+     "claim": "Wrong choices: one small treat; one large house; a very large feast every day",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "The first two do not go on, and the last two are not small. Franklin's words are 'little Expences'."
+    },
+    {
+     "claim": "Context: 'how wonderfully small trifling expenses mount up to large sums'",
+     "result": "ok",
+     "source": "https://biblioteca.scriptorium.ro/franklin/the_complete/volume_iii/papers_on_moral/advice",
+     "note": "Exact but for the old spelling 'expences'; it follows his advice to keep an exact account for some time."
+    }
+   ]
+  },
+  "7ced9b11a7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: goods taken now and paid for later are a debt, in Father Abraham's eyes",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "He says that it is madness to 'run in Debt' for such things, and names the 'Six Months Credit' of this very sale."
+    },
+    {
+     "claim": "The scene: an old man, a sale where the highest offer wins, six months to pay, printed in 1758",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "A 'vendue' is an auction. Grokipedia agrees: https://grokipedia.com/page/The_Way_to_Wealth . The goods are called 'Fineries and Knicknacks', and cloth was among them; 'fine clothes' is a fair plain word."
+    },
+    {
+     "claim": "'He that goes a borrowing goes a sorrowing'",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: both 'yes' reasons; the clothes will cost more by then",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "He still owes in the six months. The buyer pays the sum that he offered, so the price does not rise."
+    },
+    {
+     "claim": "Context: ashamed to meet the seller, excuses, lies; he could be locked up",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "'ashamed to see your Creditor'; 'base downright lying' (https://louis.pressbooks.pub/theamericanrevolutionprimarysourcereadings/chapter/the-way-to-wealth/); the creditor may shut him up in jail."
+    }
+   ]
+  },
+  "c6e76f762f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the sound of the hammer makes the lender willing to wait some months more",
+     "result": "ok",
+     "source": "https://biblioteca.scriptorium.ro/franklin/the_complete/volume_iii/papers_on_moral/advice",
+     "note": "'The sound of your hammer at five in the morning, or nine at night, heard by a creditor, makes him easy six months longer.'"
+    },
+    {
+     "claim": "Wrong choices: ask today (two reasons); forgive part",
+     "result": "ok",
+     "source": "https://biblioteca.scriptorium.ro/franklin/the_complete/volume_iii/papers_on_moral/advice",
+     "note": "Franklin says the opposite of the first two, and nothing of forgiving any of it."
+    },
+    {
+     "claim": "Context: billiards, and he 'sends for his money the next day'",
+     "result": "ok",
+     "source": "https://biblioteca.scriptorium.ro/franklin/the_complete/volume_iii/papers_on_moral/advice",
+     "note": "'he sends for his money the next day'."
+    },
+    {
+     "claim": "Context: the young printer brought his own paper home on a wheelbarrow",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/148/148-h/148-h.htm",
+     "note": "'to show that I was not above my business, I sometimes brought home the paper I purchas'd at the stores thro' the streets on a wheelbarrow.' The context says it without 'sometimes'; 'he sometimes pushed' would be exact."
+    }
+   ]
+  },
+  "fa1bd46b31": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The famous words, with 'earned', have not been found in Franklin's writings",
+     "result": "ok",
+     "source": "https://www.fi.edu/en/science-and-education/benjamin-franklin/7-things-benjamin-franklin-never-said",
+     "note": "The Franklin Institute and https://www.phrases.org.uk/meanings/a-penny-saved-is-a-penny-earned.html agree. (Grokipedia's pages give him the line and are wrong.)"
+    },
+    {
+     "claim": "The almanac for 1737: 'A penny saved is two pence clear'",
+     "result": "ok",
+     "source": "https://usinfo.org/enus/government/overview/bf1737.html",
+     "note": "'A Penny sav'd is Twopence clear, A Pin a day is a Groat a Year.' Also https://blogs.loc.gov/inside_adams/2019/05/ben-franklin-a-penny-savd-is-twopence-clear/"
+    },
+    {
+     "claim": "Key: that line puts a saved penny ahead of an earned one",
+     "result": "ok",
+     "source": "https://boston1775.blogspot.com/2016/11/how-to-save-penny-and-more-at-franklins.html?m=1",
+     "note": "The page reads it as two pence of clear profit. The other three choices do not fit 'two pence' for one penny."
+    },
+    {
+     "claim": "'Franklin's own line' is only this one, and the equal-pennies idea is not his",
+     "result": "uncertain",
+     "source": "https://boston1775.blogspot.com/2016/11/how-to-save-penny-and-more-at-franklins.html?m=1",
+     "note": "Franklin did write the equal version, all but one word: 'you know a penny sav'd is a penny got', in the Pennsylvania Gazette, July 24, 1732, signed Celia Single (https://founders.archives.gov/documents/Franklin/01-01-02-0081 , seen in a search extract; the page opens empty). https://www.yourdictionary.com/articles/penny-saved-earned gives 'a penny got' to his 1758 almanac too. So the stem is true to the letter but leaves a false idea, that he never called the two pennies equal, and the choice 'just as much good' is something that he did say elsewhere. Fix: end the stem 'What was the line in the almanac saying about a penny that a man saves?' (not 'Franklin's own line'), and in the context write 'the almanac's line puts the saved one ahead. Franklin had come close to the famous line in his newspaper in 1732: \"a penny saved is a penny got.\"'"
+    },
+    {
+     "claim": "Context: an English book of 1640 has 'A penny spared is twice got'",
+     "result": "ok",
+     "source": "https://www.yourdictionary.com/articles/penny-saved-earned",
+     "note": "George Herbert's Outlandish Proverbs, printed 1640; phrases.org.uk dates the collection about 1633, the year of his death. The printed book is of 1640."
+    }
+   ]
+  },
+  "ad4cbc169f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: they bought wildly, as if he had said nothing",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "They 'practised the contrary, just as if it had been a common Sermon', and began to buy extravagantly (https://louis.pressbooks.pub/theamericanrevolutionprimarysourcereadings/chapter/the-way-to-wealth/)."
+    },
+    {
+     "claim": "The crowd waits for the sale to open and grumbles about hard times and taxes; they approve what he says",
+     "result": "ok",
+     "source": "https://louis.pressbooks.pub/theamericanrevolutionprimarysourcereadings/chapter/the-way-to-wealth/",
+     "note": "'Hour of Sale not being come'; Grokipedia agrees: https://grokipedia.com/page/The_Way_to_Wealth"
+    },
+    {
+     "claim": "Wrong choices: go home to work; sit in silence; give to the poor",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "None happens in the story."
+    },
+    {
+     "claim": "Context: one man listened; he had come to buy cloth for a coat, and kept his old one",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "'resolved to wear my old One a little longer'."
+    },
+    {
+     "claim": "Context: he was Poor Richard, Franklin's name for himself in the almanac, and the sayings came from it",
+     "result": "ok",
+     "source": "https://louis.pressbooks.pub/theamericanrevolutionprimarysourcereadings/chapter/the-way-to-wealth/",
+     "note": "The teller is Richard Saunders, pleased to hear his almanacs quoted."
+    }
+   ]
+  },
+  "6bb38a8810": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Seventeen, from Boston to Philadelphia, 1723",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Benjamin_Franklin",
+     "note": "Arrived October 6, 1723, aged 17."
+    },
+    {
+     "claim": "Three pennies' worth of bread brought three great puffy rolls, more than in Boston; one under each arm, eating the third",
+     "result": "ok",
+     "source": "https://ushistory.org/franklin/autobiography/page12.htm",
+     "note": "He was surprised at the quantity, and speaks of 'the greater cheapness' of the bread (https://www.gutenberg.org/files/148/148-h/148-h.htm)."
+    },
+    {
+     "claim": "Key: the same pay with lower prices leaves the printer better off",
+     "result": "ok",
+     "source": "https://ushistory.org/franklin/autobiography/page12.htm",
+     "note": "Follows from the stem's own supposition. The three wrong choices look at the number of coins, or turn their worth round."
+    },
+    {
+     "claim": "Context: he gave two of the rolls away",
+     "result": "ok",
+     "source": "https://ushistory.org/franklin/autobiography/page12.htm",
+     "note": "'being filled with one of my rolls, gave the other two to a woman and her child'."
+    },
+    {
+     "claim": "Context: he made the boatmen take a shilling; more generous with little money; the closing quotation",
+     "result": "ok",
+     "source": "https://ushistory.org/franklin/autobiography/page12.htm",
+     "note": "They refused at first because he had rowed. The quotation is exact but for 'thro''."
+    },
+    {
+     "claim": "Context: 'the same pennies bought more in Philadelphia'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/148/148-h/148-h.htm",
+     "note": "True enough for the grade. Franklin also names 'the difference of money': a Pennsylvania penny was not a Boston penny. 'Three pennies bought more in Philadelphia' would be safer than 'the same pennies'."
+    }
+   ]
+  },
+  "335824fdcf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "''Tis easier to build two chimneys than to keep one in fuel' (1758)",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "'easier to build two Chimnies than to keep one in Fuel'; about money, as the sentence before it is on gain and expense."
+    },
+    {
+     "claim": "Key: ask what it costs to keep the horse",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "The saying sets a cost paid once against a cost that goes on."
+    },
+    {
+     "claim": "Wrong choices: why so cheap; two for one; how much wood",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-way-to-wealth/",
+     "note": "None is about the cost of keeping a thing. The context grants that the first is a wise question on another point."
+    },
+    {
+     "claim": "Context: 'Expense is constant and certain'",
+     "result": "ok",
+     "source": "https://louis.pressbooks.pub/theamericanrevolutionprimarysourcereadings/chapter/the-way-to-wealth/",
+     "note": "'ever while you live, Expence is constant and certain'."
+    }
+   ]
+  },
+  "f1c09a699a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: those who bought on credit and did pay made up the loss, by a higher price",
+     "result": "ok",
+     "source": "https://usinfo.org/enus/government/overview/bf1737.html",
+     "note": "The seller on credit 'charges, on all he sells upon Credit, an Advance' to make up his bad debts, and those who buy on credit pay their share of it."
+    },
+    {
+     "claim": "In the almanac of 1737 he says that it is best to pay on the day",
+     "result": "ok",
+     "source": "https://usinfo.org/enus/government/overview/bf1737.html",
+     "note": "''tis best to pay ready Money'."
+    },
+    {
+     "claim": "Wrong choices: the shopkeeper; those who paid that day; the makers",
+     "result": "ok",
+     "source": "https://usinfo.org/enus/government/overview/bf1737.html",
+     "note": "The shopkeeper expects the loss and adds it to the price; the man with ready money escapes or may escape the charge; the makers are not named."
+    },
+    {
+     "claim": "Context: he expected to lose five parts in every hundred",
+     "result": "ok",
+     "source": "https://usinfo.org/enus/government/overview/bf1737.html",
+     "note": "'expects to lose 5 per Cent. by bad Debts'. 'Could escape that charge' matches 'escapes or may escape'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Texts read: Advice to a Young Tradesman, The Whistle, The Way to Wealth, the 1737 almanac's Hints and the Autobiography. Founders Online pages open empty. Every quotation used stands in its text, with spelling made modern. One error (the carpenter's wage told as a fact) and one uncertain (Franklin did write 'a penny sav'd is a penny got' in 1732)."
+}

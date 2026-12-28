@@ -1,12 +1,12 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "1405a88acf": {
+  "f69b1c73f3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(89>60)"
+    "voice: too_long(87>60)"
    ],
    "flag": []
   },
@@ -18,21 +18,23 @@
    ],
    "flag": []
   },
-  "a264c0c831": {
+  "27fa6962fa": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(84>60)"
+    "voice: too_long(86>60)"
    ],
    "flag": []
   },
-  "e47cace944": {
+  "c7a16e7116": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(80>60)"
+    "voice: too_long(86>60)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): bank"
+   ]
   },
   "d41fc54307": {
    "fail": [],
@@ -58,21 +60,23 @@
    ],
    "flag": []
   },
-  "726a0b1d95": {
+  "6dec8ac84a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(96>60)"
+    "voice: too_long(92>60)"
    ],
    "flag": []
   },
-  "f95fdfccee": {
+  "550c83621a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(95>60)"
+    "voice: too_long(100>60)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): mone"
+   ]
   },
   "fe3d9646a8": {
    "fail": [],

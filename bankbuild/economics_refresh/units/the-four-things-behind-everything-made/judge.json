@@ -1,0 +1,117 @@
+{
+ "unit": "the-four-things-behind-everything-made",
+ "questions": {
+  "b0ad900314": {
+   "verdict": "ok",
+   "blind_pick": "Land. Right: wind comes from nature. 'None of them, since it was free to all' pulled hard, so the idea is needed.",
+   "issues": []
+  },
+  "94773aed8a": {
+   "verdict": "ok",
+   "blind_pick": "The shepherd alone. Right, but only from knowing the term; a beginner takes the goats, which do the eating.",
+   "issues": []
+  },
+  "81b8730eb1": {
+   "verdict": "ok",
+   "blind_pick": "Wednesday. Right from knowing the term; a beginner takes Monday, the loan. The gate's root_echo flag is cleared: every choice echoes its own day.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'On which day did her stand first have some?' reads oddly aloud: 'some' points back over a long clause to 'capital'.",
+     "fix": "End with: 'On which day did her stand first have any capital?'"
+    }
+   ]
+  },
+  "eda08acd54": {
+   "verdict": "ok",
+   "blind_pick": "The river is land, the ditch is capital. Right: people made one and not the other. 'Both are land' and 'the ditch is labor' both stay live.",
+   "issues": []
+  },
+  "2b527a2e2c": {
+   "verdict": "ok",
+   "blind_pick": "The entrepreneur. Right, by striking out: farms, workers and machines are all shown to be there. To strike out capital I had to know that savings are not capital, which is the idea.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two wrong choices are weak: the stem's '55 workers had just lost their jobs' and 'dairy farms all around' shut out labor and land by plain sense. The live contest is capital against the entrepreneur, which is the right one to have.",
+     "fix": "No change needed. If it is touched, give capital a second reason in place of land: 'Capital, since the machines had stopped running'."
+    }
+   ]
+  },
+  "9d8201e7ed": {
+   "verdict": "revise",
+   "blind_pick": "Interest, profit, rent, wages. Right from the terms, but it can also be had from the choices alone (see the issue).",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the centre of the four. Each wrong choice is the key with one pair swapped, so the key holds the commonest word in every place: interest first (2 of 4), profit second (2 of 4), rent third (3 of 4), wages last (3 of 4). A player who takes the likeliest word in each place gets it with no economics.",
+     "fix": "Use two swaps crossed, so that every place is split two and two: 'Interest, profit, rent, wages' / 'Rent, profit, interest, wages' / 'Interest, wages, rent, profit' / 'Rent, wages, interest, profit'. The stem stands."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says 'capital such as the tractor earns interest', but in the stem the bank is paid for lending money, and Nell's question teaches that money is not capital.",
+     "fix": "Context: 'Land earns rent, labor earns wages, and the entrepreneur earns the profit. Interest goes to whoever put up the price of the capital, here the tractor.'"
+    }
+   ]
+  },
+  "0841a1ad35": {
+   "verdict": "revise",
+   "blind_pick": "Labor and capital. Right from the stem's own words: he 'owned the motor and also went out to fish', and one choice alone names both things that he did.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key says the stem again ('worked and brought a motor' for 'owned the motor and also went out to fish'). 'Labor alone' and 'capital alone' each leave out half of what the stem has just said, and nothing in the stem pays anybody for the sea. The surprising fact, that an owner who never got wet was paid three times what a fisherman was, is told and not asked.",
+     "fix": "Keep Kofi on shore. 'Suppose that Kofi owned the motor and stayed at home that day. The four factors of production are land, labor, capital and the entrepreneur. For which of them was he paid?' Choices: 'Capital, since his motor helped to bring in the fish' (key) / 'Labor, since he had once worked to pay for the motor' / 'Land, since the fish came out of the sea' / 'None of them, since he did no work that day'. The context can then say that if he had fished too he would have been paid for both."
+    }
+   ]
+  },
+  "0df7636d7d": {
+   "verdict": "revise",
+   "blind_pick": "Less in May, and more from June on. Right. The June half was given to me; I had to think only about May.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Half of the two-by-two is dead. 'Twice as many in a day', 'the same price', 'it runs well' and 'the shops will take all the toys that they can make' rule out both 'the same from June on' choices, so only two choices are live. (None of those clauses may be cut: they make the scene.)",
+     "fix": "Ask about May alone, where the idea is. 'How much money do they have to split in May, compared with April?' Choices: 'Less, since they make fewer toys' (key) / 'Less, since they must put money by for the machine' / 'The same, since the machine costs them no money' / 'The same, since they work as many hours'. Let the context tell what June brings."
+    }
+   ]
+  },
+  "1e43106a8b": {
+   "verdict": "ok",
+   "blind_pick": "No, since he was using them for fun. Right. 'That week the mattresses were capital' hints at a change, but 'the same thing wherever it lies' is what a beginner would say.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'That week' leans toward 'No', and 'for fun and not for work' is a plainer reason than the other three.",
+     "fix": "Say 'On the living room floor the mattresses were capital', and make the key 'No, since on that trip nothing was being made or sold with them'."
+    }
+   ]
+  },
+  "26f444cd8e": {
+   "verdict": "revise",
+   "blind_pick": "Capital. Right by striking out: the stem says that a freezer was the thing missing, that room was not the trouble and that there was no risk.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The context says 'Birdseye ran out of money and sold his company'. The fact-checker marks this an error: it was his first company that failed, in 1924; the one in the stem was sold in 1929 for about 22 million dollars. 'Lent freezers to a few stores' is unsupported as well. A child would learn that he was ruined.",
+     "fix": "Context: 'In 1929 Birdseye sold his company for about 22 million dollars. The next year its new owners put freezers in some of the stores of Springfield, Massachusetts, and shoppers there bought the frozen food and liked it.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem names the missing thing (a freezer) and the question asks only for its label. 'No room' has nothing in the stem behind it, and 'loved the fish' and 'for nothing' shut out 'would take the risk', so two choices are left.",
+     "fix": "Keep the scene, drop the list of what stores were short of, and ask what the freezer is: 'What would an economist call a freezer that stands in a store?' Choices: 'Capital, since the store works with it to sell the fish' (key) / 'None of the four, since a store makes nothing' / 'None of the four, since it only keeps things cold' / 'Land, since the fish in it came from the sea'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every item of THE CORE is asked: land 1 and 4, labor 2, capital that is not money 3 and 5, the entrepreneur 5, the four payments 6 and 7, where capital comes from 8, one thing in two roles 9. No question repeats a finished T1 unit; keep the entrepreneur's loss out of the keys, since starting-a-business has it. Capital is the answer, or part of it, in half of the unit (3, 4, 7, 9, 10): if one question gives way, let it be Birdseye's. The four payments sit on a made-up orchard, where the scope asked for a real case; the canoe shares are real and cover two of them, which is enough. Six of the ten can stand as they are; none needs to be dropped."
+}

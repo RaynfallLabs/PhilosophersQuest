@@ -1,0 +1,78 @@
+{
+ "unit": "spending-wisely",
+ "questions": {
+  "1f813fe7f0": {
+   "verdict": "pass",
+   "why": "Kim now makes the mistake herself, and the key is no longer the only sensible deed.",
+   "sources": [
+    "https://consumer.ftc.gov/articles/online-shopping"
+   ]
+  },
+  "f113f87de8": {
+   "verdict": "fail",
+   "why": "Two problems remain. (1) Two right answers: the study says that these buyers did not know that the price had been REDUCED, not that they had not seen it. A shopper who saw a low price, and did not know that it was a cut one, may have picked the thing because it was cheap, so 'It saved them money, and it was why they bought' can be true. The abstract does not rule that out. (2) The old tell is still there: 'at a lower price for everyone' gives the first half of the key and 'did not know that its price had been cut' the second, and between them they strike out all three wrong choices. Saying that the shoppers never looked would cure (1) and make (2) worse, so no clause will mend it.",
+   "sources": [
+    "https://api.openalex.org/works/doi:10.1177/002224299005400304"
+   ]
+  },
+  "34be0527a9": {
+   "verdict": "pass",
+   "why": "The key's reason no longer fits the coat's one-day price, and the context now says when the coat will be a need.",
+   "sources": [
+    "https://elephango.com/index.cfm/pg/k12learning/lcid/12030/Comparing_Needs_and_Wants"
+   ]
+  },
+  "cda0536d7e": {
+   "verdict": "pass",
+   "why": "It no longer sounds like a sum. $10 without the sale against $33 with it.",
+   "sources": [
+    "https://www.economicshelp.org/blog/27579/concepts/transactional-utility/"
+   ]
+  },
+  "6178a63ace": {
+   "verdict": "pass",
+   "why": "The three new wrong choices are feelings of hers, and the stem gives no ground for any of them to be the one that cools. The rule confirmed.",
+   "sources": [
+    "https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help"
+   ]
+  },
+  "2fed75f68a": {
+   "verdict": "pass",
+   "why": "Each wrong choice is now a thing that such an ad might have planted, and none is why sales rose. The profits and Marchand's words confirmed.",
+   "sources": [
+    "https://www.americanheritage.com/golden-age-advertising?page=2"
+   ]
+  },
+  "6a5ed1d209": {
+   "verdict": "pass",
+   "why": "'Most likely' fits a study that was not a trial. The six chains, the 17.3 percent and the 7 percent of 257 checkouts confirmed.",
+   "sources": [
+    "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002712",
+    "https://api.openalex.org/works/doi:10.1071/HE06124"
+   ]
+  },
+  "caae438f0e": {
+   "verdict": "pass",
+   "why": "Sound but for the year. The words as quoted, ending at 'Artemia', are those of the ad of 1976 that Karl Shuker shows. The ad of 1971 is copied out as 'Artemia salina', so the stem gives 1971 a quotation cut short.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "an ad of 1971 said",
+     "new": "an ad of 1976 said"
+    }
+   ],
+   "sources": [
+    "https://karlshuker.blogspot.com/2015/06/a-short-history-of-sea-monkeys-from.html",
+    "https://clickamericana.com/toys-and-games/amazing-live-sea-monkeys-1978"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "an ad of 1971 said",
+     "new": "an ad of 1976 said"
+    }
+   ],
+   "was": "aaa14940d6"
+  }
+ }
+}

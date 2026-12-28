@@ -1,0 +1,173 @@
+{
+ "unit": "cash-cards-and-checks",
+ "questions": {
+  "1405a88acf": {
+   "verdict": "revise",
+   "blind_pick": "Cash and the debit card (right), by elimination alone. I never needed to know what a debit card does.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Every wrong choice holds the check or the credit card, and the stem says that the one is not brought in until next week and the other not billed until the end of the month. The pair that is left must be the key. The one fact worth asking, that a debit card takes the money at once, is never tested. The stem must keep its two explanations, so the choices have to do the work.",
+     "fix": "Drop the pairs. Stem: \"Four cousins all have money in the bank, and each buys a $3 ice cream cone at one shop. Ann hands over three dollar bills. Ben writes a check, which the shop will take to the bank next week. Cara uses a debit card. Drew uses a credit card, and his bill for it will come at the end of the month. That night all four count the money they have, in their pockets and in the bank. Who has three dollars less than that morning?\" Key: \"Ann and Cara\". Wrong: \"Ann alone\"; \"Ann, Cara and Drew\"; \"Ann, Ben and Cara\". (477 of 660 characters.) 'Ann alone' stays live until the reader knows how a debit card works; 'Ann, Cara and Drew' takes the two cards for one thing; 'Ann, Ben and Cara' thinks that a check is paid when it is handed over."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says that Drew's bank 'has paid the shop for him' by that night. The fact-check doubts it, and question fe3d9646a8 of this unit has the bank pay the next day.",
+     "fix": "'His bank pays the shop for him.'"
+    }
+   ]
+  },
+  "f39f1b7323": {
+   "verdict": "ok",
+   "blind_pick": "Nothing, a check names who is paid (right), by knowing what a check is. 'As good as cash' is what a child would say.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The store had its money already' is struck out by 'on their way from a grocery store to its bank'.",
+     "fix": "Replace it with \"Nothing, since only the one who signed can use it\", which mixes up the writer of a check with the one who is to be paid. (653 of 660 characters.)"
+    }
+   ]
+  },
+  "a264c0c831": {
+   "verdict": "revise",
+   "blind_pick": "Anyone could use it (right), from the word 'secret' and no more. A printed secret is no secret.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Common sense picks the key: the number is called secret, and the wrong choices do not follow from printing it. 'Too much for a check' is struck out by 'ten British pounds at most', and two customers could share a number whether or not it was printed.",
+     "fix": "Stem: \"John Shepherd-Barron thought up a cash machine, and a London bank opened it in 1967. The bank gave its customers special paper checks, and each had a secret number (PIN). He put one in and typed the number, and out came ten British pounds at most. The inventor had wanted six figures, but his wife said that she could remember only four. Suppose that the bank had printed each customer's number in plain figures on his checks, to spare him the trouble. What would that have changed?\" Key: \"A finder could have used a check that he lost\". Wrong: \"A finder could have emptied his whole account\"; \"Nothing, since the machine still asked for it\"; \"Nothing, since each check was still his own\". (660 of 660 characters.) Two choices say that nothing changes (the typing is the guard; owning the check is the guard) and two that a finder gains, one of them more than ten pounds allows."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The fact-check found that the number did stand on the check, as a code of punched dots.",
+     "fix": "'In plain figures', as in the rewrite above."
+    }
+   ]
+  },
+  "e47cace944": {
+   "verdict": "revise",
+   "blind_pick": "It could not reach the bank (right), by striking out the other three, each on a clause of the stem.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem kills all three wrong choices: 'no law told them to', 'power for everything in it, the card machine too', and 'the money in their bank accounts was still there'. A reader who has no idea what a card machine does gets it right. Every clause is needed, so the question must go one step deeper.",
+     "fix": "Stem: \"Hurricane Maria knocked out the power and nearly all the phones in Puerto Rico in September 2017. Some food stores soon opened with generators, machines that make electricity. Shoppers had their cards, and the money in their bank accounts was still there. But the stores took only cash, though no law told them to. Suppose that one of these stores had power for everything in it, the card machine too. What does a card machine do at each sale that it could not have done there?\" Key: \"Ask the card's bank if the money is there\". Wrong: \"Take the money off the card and keep it\"; \"Read the number that is on the card\"; \"Print a slip for the shopper to sign\". (628 of 660 characters.) All four are things that a child may think the machine does, and the dead phones are the only clue."
+    },
+    {
+     "axis": "tool",
+     "severity": "low",
+     "what": "The question asks how a card works, and not how a careful person uses one, so `used` does not fit it.",
+     "fix": "Tag it `is`. The unit then has four `is`, two `used` and four `abused`. Keep the line on a little cash at home in the context."
+    }
+   ]
+  },
+  "d41fc54307": {
+   "verdict": "revise",
+   "blind_pick": "Her own, the bank has not seen the check (right). 'It is a bank, so it knows' is a fair pull.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context says that the check 'will come back unpaid'. The fact-check marks it an error: a bank may also pay it and let the account run below zero.",
+     "fix": "'The check may come back unpaid.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The bank may have added wrong' is struck out by 'neither she nor the bank has made a mistake'.",
+     "fix": "Replace it with \"Her own, since the bank has put the $70 aside\", the belief that a bank knows of a check when it is written. (647 of 660 characters.)"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T2 `accounts-and-cards` lists this as its hidden working part: the balance on the screen is not all yours to spend. This unit's scope asks only for writing down what was spent.",
+     "fix": "Keep it here. The lead should tell the T2 unit to key the card payment that is still on its way, and not the check."
+    }
+   ]
+  },
+  "a92524cdac": {
+   "verdict": "ok",
+   "blind_pick": "The $20 (right). The emptied account is the feared thing that does not happen, and the reason is sound.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The $300, since that money was on the old card' forgets the bill, which is plainly gone too, so 'both' always beats it and only three choices are live.",
+     "fix": "Replace it with \"The $20 and the $300, since a new card starts out empty\", the same belief at its best. (623 of 660 characters.)"
+    }
+   ]
+  },
+  "d3e20ab685": {
+   "verdict": "revise",
+   "blind_pick": "Nothing, only $20 is left (right), by taking 40 from 60 and reading the bank's rule.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The rule that must be told ('the whole of a check or none', 'never lends') strikes out '$20' and 'the bank makes up what is missing'. One wrong choice is left, and the rest is a sum.",
+     "fix": "Keep the stem. Key: \"Nothing, since too little is left in the account\". Wrong: \"$50, since Dan had enough on the day he wrote it\"; \"$50, since a bank must pay a check that is signed\"; \"$20, since that is what is left in the account\". (606 of 660 characters.) Now two beliefs about checks are live: that the day of writing decides, and that a signature binds the bank."
+    }
+   ]
+  },
+  "726a0b1d95": {
+   "verdict": "revise",
+   "blind_pick": "No, he gave the card away (right), but 'Max took more than Leo had allowed' fitted as well: Max is a thief, and Leo told the bank at once.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. Only the rule for a stolen card is told, and the key turns on the other half of the law, which nobody could reason to. The answer then raises the real question: why is Leo treated otherwise?",
+     "fix": "Stem: \"Leo is sick in bed and wants twenty dollars from his bank account. He hands his debit card to his friend Max and tells him the secret number (PIN) that a cash machine asks for. Max takes out $220, brings Leo $20 and spends the rest. Leo tells the bank as soon as he finds out. If someone had stolen the card and used it in the same way, even a friend, the law would make the bank pay most of the money back. It need not pay Leo anything. What makes the difference?\" Key: \"Leo gave Max the card and the number himself\". Wrong: \"Leo told the bank after the money was gone\"; \"Leo had got twenty dollars of the money\"; \"Max took cash and did not shop with the card\". (633 of 660 characters.) The outcome is told and the reason is asked. All four are true of Leo, and the reader must find the one that a man with a stolen card does not share."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The fact-check marks the law as told wrong for this sum: had a thief taken $60, the bank would have to give back only $10.",
+     "fix": "The rewrite above raises the sum to $200, of which a robbed owner would get back at least $150, and says 'most of the money'."
+    }
+   ]
+  },
+  "f95fdfccee": {
+   "verdict": "revise",
+   "blind_pick": "They hardly felt it (right), by striking out the rest: 'at once', 'their own accounts' and 'the same paper bill' leave nothing else.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "All three wrong choices are struck out by clauses of the stem: paying later by 'at once', the bank paying by 'their own accounts', more money to spend by 'up to the worth of the bill'.",
+     "fix": "Stem: \"Each student in two groups in Copenhagen, Denmark, was handed the same paper bill in a study in 2013. Each wrote down what he or she would pay for a pass good for cups of black coffee, up to the worth of the bill, and some did buy one. One group had to pay with the bill. The other had to put the bill away and pay with debit cards, which take the money out of their own accounts at once. The card group offered about one and a half times as much. What reason did the authors give?\" Key: \"With a card they hardly felt the money going\". Wrong: \"With a card they could pay for it later\"; \"With a card they had no change to count\"; \"With a card nobody could see what they paid\". (646 of 660 characters.) 'Pay for it later' stays as the mix-up of the two cards. The other two are real reasons to like a card, and neither would make a person offer more."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The fact-check marks the count of the groups an error: there were three, and one of them was handed no bill.",
+     "fix": "'Each student in two groups', as in the rewrite, and 'These two groups had the same money to spend' in the context."
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'About half as much again' can be heard as half as much, as the scene reader found, which turns the finding upside down.",
+     "fix": "'About one and a half times as much', as in the rewrite."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T4 `the-credit-card` keys that a card puts off the pain of paying. This one is near it, but here nothing is put off and the money goes at once.",
+     "fix": "Keep it: the scope asks for it. Do not let 'pain' or 'puts off' into the key or the context."
+    }
+   ]
+  },
+  "fe3d9646a8": {
+   "verdict": "ok",
+   "blind_pick": "$60 (right). 'Gave the card back' is a real belief, the harshest choice is not the key, and the lost shoes make it a story.",
+   "issues": []
+  }
+ },
+ "unit_notes": "All ten picked right blind, four of them by elimination. The stems are complete, and the choices have not kept up: a clause that closes a wrong explanation often kills a wrong choice as well. Every core item is asked, but 'which one to carry for what' only in the context of the storm. The scene reader's gap on Leo and thin mark on Copenhagen were still open, and the fact-checker's three errors (Ruth's context, Leo, Copenhagen) are repeated here so that one repair covers both. If the storm question is tagged `is`, each side still has two or more. Measure used here for choices that the stem's own words strike out: one is low, two are medium, three are high. No context is to be cut; the choices or the question change."
+}

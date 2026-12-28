@@ -1,0 +1,344 @@
+{
+ "unit": "spending-wisely",
+ "questions": {
+  "a02d56fd79": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: compare the prices of the same items at both stores (the FTC tells buyers to note the maker or model number so that the same thing is compared)",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/online-shopping",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: ten lowest prices, or ten biggest cuts; these may be ten different things at each store, and a cut does not tell the price that is left",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/online-shopping",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, and context: the prices in the ads are ones a store picks to draw buyers in, who then buy other goods",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Loss_leader",
+     "note": ""
+    }
+   ]
+  },
+  "20f88efd53": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Dickson and Sawyer, Journal of Marketing, 1990: more than half could not correctly name the price of the item just placed in the cart; many did not check its price",
+     "result": "ok",
+     "source": "https://api.openalex.org/works/doi:10.1177/002224299005400304",
+     "note": ""
+    },
+    {
+     "claim": "Shoppers were asked at once (later papers say within 30 seconds of the item going into the cart)",
+     "result": "ok",
+     "source": "https://link.springer.com/doi/10.1007/BF00993956",
+     "note": "From web search extracts of later papers (one replication says 'only seconds after'); the pages themselves would not open."
+    },
+    {
+     "claim": "Stem: 'Two researchers stood in supermarkets and watched people shop ... they asked her'",
+     "result": "uncertain",
+     "source": "https://api.openalex.org/works/doi:10.1177/002224299005400304",
+     "note": "The abstract says only that the study used observations and interviews. No page I could open says that the two professors themselves stood in the stores and did the asking; the full paper was not opened. As written it is a scene about two real people that no source gives. Fix: 'For a study of supermarkets, shoppers were watched. When a shopper had put something in the cart, she was asked at once what it cost. More than half could not name the right price, two researchers reported in 1990, and many had not looked at it.'"
+    },
+    {
+     "claim": "Key and wrong choices: a buyer who does not look at the price has no reason to change brand, buy fewer or stock up; each wrong choice needs a buyer who has read the new price",
+     "result": "ok",
+     "source": "https://api.openalex.org/works/doi:10.1177/002224299005400304",
+     "note": ""
+    },
+    {
+     "claim": "Context: more than half of those who bought an item on special did not know that its price was reduced",
+     "result": "ok",
+     "source": "https://api.openalex.org/works/doi:10.1177/002224299005400304",
+     "note": ""
+    }
+   ]
+  },
+  "9f6dc90cc4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Federal law says that an ad must be truthful and not misleading",
+     "result": "ok",
+     "source": "https://www.ftc.gov/news-events/topics/truth-advertising",
+     "note": ""
+    },
+    {
+     "claim": "Key, and wrong choice 'Yes, since the law says that an ad must be true': leaving something out is deceptive only when it gives a false idea on a point that matters to buyers; the FTC's guide lists no duty to tell every drawback",
+     "result": "ok",
+     "source": "https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'the law lets an ad say what it likes' is false",
+     "result": "ok",
+     "source": "https://www.ftc.gov/news-events/topics/truth-advertising",
+     "note": ""
+    },
+    {
+     "claim": "Context: small faults (chipping paint, a loud motor) need not be told in the ad",
+     "result": "ok",
+     "source": "https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business",
+     "note": ""
+    }
+   ]
+  },
+  "34be0527a9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the pass is the one that cannot wait. Rent is due Saturday, $400 comes on Friday, he has no other way to work; $50 buys only one of the four",
+     "result": "ok",
+     "source": "worked from the stem",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: rent (can be paid on Friday), coat (July, and he has one), telescope (next month)",
+     "result": "ok",
+     "source": "worked from the stem",
+     "note": ""
+    },
+    {
+     "claim": "Context: the coat is one of the 'things that he would like to have', set against the needs",
+     "result": "error",
+     "source": "https://elephango.com/index.cfm/pg/k12learning/lcid/12030/Comparing_Needs_and_Wants",
+     "note": "School lessons on needs and wants use a warm winter coat as a standard example of a NEED (only the costly or fashionable coat is the want), and this man's own coat is thin. A pupil taught that will find the context wrong. The key is not touched. Fix: 'The telescope is a want, and it comes after the needs. A warm coat will be a need by winter, but not in July, and a low price today does not make it one.'"
+    }
+   ]
+  },
+  "346bb37316": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sums: 8 + 25 = 33 with the sale, 10 without it, so 23 dollars more in her purse; her 17 is 2 + 15",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "Key: she never thought the waffle maker worth its full price, so without the sale she buys the rice alone; sales lead people to buy what they had not planned to",
+     "result": "ok",
+     "source": "https://www.economicshelp.org/blog/27579/concepts/transactional-utility/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'less' (both) and 'just as much' are false by the sums; the two dollars more for rice is true but outweighed",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    }
+   ]
+  },
+  "839f617fdb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sums: three canvas pairs a year at 50 are 150, against 120 for leather; one canvas pair is under half of 120, true but not the cost over the years",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "Context: Terry Pratchett's Captain Vimes always buys ten-dollar boots; a poor man spends a hundred dollars in the time that a fifty-dollar pair lasts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boots_theory",
+     "note": ""
+    },
+    {
+     "claim": "Context: he is a captain on 38 dollars a month and cannot find the 50 at once",
+     "result": "ok",
+     "source": "https://econlib.org/buying-boots",
+     "note": ""
+    }
+   ]
+  },
+  "6178a63ace": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Cooling-Off Rule was made by the Federal Trade Commission on October 26, 1972 (in force from June 7, 1974)",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/FR-1995-10-20/html/95-25573.htm",
+     "note": ""
+    },
+    {
+     "claim": "Three days (to midnight of the third business day), all money back, goods handed back, no reason needed; sales at home of $25 or more are covered, so $400 is",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help",
+     "note": ""
+    },
+    {
+     "claim": "Context: it does not cover what is bought at the seller's own shop",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help",
+     "note": ""
+    },
+    {
+     "claim": "Context: made for places where buyers 'find it difficult to extricate themselves'",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/FR-1995-10-20/html/95-25573.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: anger (nothing false was told and it works), worry about money, and his wish to sell (already met) do not fit a rule for the buyer's second thoughts; the FTC's page is titled 'Buyer's Remorse'",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help",
+     "note": ""
+    }
+   ]
+  },
+  "079778b0fc": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Harold von Braunhut sold brine shrimp as Sea-Monkeys by mail, with ads in comic books",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea-Monkeys",
+     "note": ""
+    },
+    {
+     "claim": "Key: the first packet, the 'purifier', already held eggs. His own patent (filed November 1970, granted 1972) puts dried eggs in the first group, lets it stand 24 to 36 hours, and says it 'will appear to the viewer as if the eggs just hatched'",
+     "result": "ok",
+     "source": "https://patents.google.com/patent/US3673986A/en",
+     "note": ""
+    },
+    {
+     "claim": "The same trick told by a second source; the child waits 24 hours",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea-Monkeys",
+     "note": ""
+    },
+    {
+     "claim": "Dry eggs hatch in sea water in 24 to 36 hours, so 'about a day' is fair and 'eggs that hatch in a minute' is false",
+     "result": "ok",
+     "source": "https://www.fao.org/4/AC062E/AC062E03.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: live shrimp in the second packet; it held dried eggs, food, salts and dye",
+     "result": "ok",
+     "source": "https://patents.google.com/patent/US3673986A/en",
+     "note": ""
+    },
+    {
+     "claim": "Ad of 1970: 'Just add water and you've got instant life!'; the 'smiling, crowned sea family'",
+     "result": "ok",
+     "source": "https://clickamericana.com/toys-and-games/amazing-live-sea-monkeys-1978",
+     "note": ""
+    },
+    {
+     "claim": "Context: the second packet held more eggs and a dye that made the first ones easier to see",
+     "result": "ok",
+     "source": "https://patents.google.com/patent/US3673986A/en",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'what hatched was shrimp, half an inch long at most'",
+     "result": "error",
+     "source": "https://animaldiversity.org/accounts/artemia_salina/",
+     "note": "Half an inch (12 mm) is one FAO page's maximum, but others give more: up to 15 mm (Animal Diversity Web, Wikipedia on Artemia salina), and Grokipedia gives 0.5 to 0.75 inch for Sea-Monkeys, with rare ones near an inch (https://grokipedia.com/page/Sea-Monkeys). Also, what hatches is under half a millimeter; the size is the grown animal's. Fix: 'and what hatched was tiny shrimp, which grow to about half an inch.'"
+    }
+   ]
+  },
+  "2fed75f68a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Listerine: made in 1879, so about forty years old in 1920; sold to anybody from 1914",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Listerine",
+     "note": ""
+    },
+    {
+     "claim": "The maker's profits went from about $100,000 a year in 1920 and 1921 to over $4,000,000 in 1927 (Marchand; 'earned' is right, since these are profits)",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/golden-age-advertising?page=2",
+     "note": ""
+    },
+    {
+     "claim": "The ads: a rising young businessman with wealth, looks and charm is turned away by the girl of his dreams; halitosis, a term 'exhumed from an old medical dictionary'",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/golden-age-advertising?page=2",
+     "note": ""
+    },
+    {
+     "claim": "The ads said that even your closest friends won't tell you",
+     "result": "ok",
+     "source": "https://chnm.gmu.edu/exploring/20thcentury/understandingadvertising/index.php.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'told at last that it killed germs' (it had long been sold as a general antiseptic); 'a better liquid' (not a new product, same formula)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Listerine",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'a new sickness'; the word was in print by 1874 and means bad breath",
+     "result": "ok",
+     "source": "https://kenvue.com/10-things-to-know-about-listerine",
+     "note": "The 1874 date is from a web search extract; Marchand's 'old medical dictionary' (opened) says the same of its age."
+    },
+    {
+     "claim": "Quotation: Roland Marchand, American Heritage, April/May 1985: '... induce the public to discover a new need'",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/golden-age-advertising?page=2",
+     "note": ""
+    }
+   ]
+  },
+  "1ddf7649ed": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Six of nine big British supermarket chains brought in checkout food policies between 2013 and 2017",
+     "result": "ok",
+     "source": "https://www.cam.ac.uk/research/news/removing-sweets-and-crisps-from-supermarket-checkouts-linked-to-dramatic-fall-in-unhealthy-snack",
+     "note": ""
+    },
+    {
+     "claim": "'Some or all': some policies covered every checkout, others only a part (for example, one in three)",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002712",
+     "note": ""
+    },
+    {
+     "claim": "An immediate fall of about 17% (17.3%) in small packs of candy, chocolate and chips taken home; a sixth is 16.7%",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002712",
+     "note": ""
+    },
+    {
+     "claim": "Still sold in the same stores: the policies dealt with checkouts only, and the authors speak of purchases moving to elsewhere in the store",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002712",
+     "note": ""
+    },
+    {
+     "claim": "Key: the authors' reading is that many of these were unplanned, impulse buys",
+     "result": "ok",
+     "source": "https://www.cam.ac.uk/research/news/removing-sweets-and-crisps-from-supermarket-checkouts-linked-to-dramatic-fall-in-unhealthy-snack",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: saving a walk (then the packs would still have been bought), watching over candy, making room for bigger packs; none is what a fall in small packs shows",
+     "result": "ok",
+     "source": "https://www.cam.ac.uk/research/news/removing-sweets-and-crisps-from-supermarket-checkouts-linked-to-dramatic-fall-in-unhealthy-snack",
+     "note": ""
+    },
+    {
+     "claim": "Context: 257 checkouts in 24 Melbourne supermarkets; only 7% had their food or drink out of children's reach",
+     "result": "ok",
+     "source": "https://api.openalex.org/works/doi:10.1071/HE06124",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Not errors, for the reviser: (1) checkout question: facts F28 says that the stem carries 'most likely', but the stem asks 'What does this show'. The study was not a trial, its authors say that cause cannot be confirmed, and the 17% is measured against the sales that were expected; 'What does this suggest that the racks had been doing?' would match them. (2) The full text of Dickson and Sawyer (1990) could not be opened, only its abstract. (3) Cooling-Off Rule: the days are business days, and the rule took force in 1974; the stem's 'made in 1972' and 'three days' are true as the FTC itself puts them."
+}

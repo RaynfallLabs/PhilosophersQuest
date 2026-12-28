@@ -1,0 +1,416 @@
+{
+ "unit": "giving-it-away",
+ "questions": {
+  "8b202432a7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: not a gift, since he was not free to keep the money",
+     "result": "ok",
+     "source": "https://www.irs.gov/publications/p526",
+     "note": "A charitable contribution 'is voluntary'. A payment that the law demands, with a fine for not paying, is a tax. Oakton and Mr. Reed are made up."
+    },
+    {
+     "claim": "Wrong: yes, since he was glad to help and wanted nothing back; yes, since the money went to people who needed it",
+     "result": "ok",
+     "source": "https://www.irs.gov/publications/p526",
+     "note": "Both facts are true in the stem, but neither makes a compelled payment voluntary."
+    },
+    {
+     "claim": "Wrong: no, since the town bought the food and he did not",
+     "result": "ok",
+     "source": "https://www.irs.gov/publications/p526",
+     "note": "Money given freely to a body that then buys the food is still a gift, so this is not the reason."
+    },
+    {
+     "claim": "Context: a payment the law demands for a town is a tax; an eleventh dollar that nobody makes him send is a gift",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tax",
+     "note": "True as stated."
+    }
+   ]
+  },
+  "e784a63c01": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: she paid for a bar and gave the band the rest",
+     "result": "ok",
+     "source": "https://www.irs.gov/publications/p526",
+     "note": "3 - 1 = $2 above the worth of the bar. She knew the store's price and was told what the money was for."
+    },
+    {
+     "claim": "Wrong: all given away; all paid for a bar; cheated of the rest",
+     "result": "ok",
+     "source": "https://www.irs.gov/publications/p526",
+     "note": "She got a bar worth $1, so not all was a gift; she knowingly paid above its worth, so not all was a price; the card and the store's price were in plain view, so nobody was cheated."
+    },
+    {
+     "claim": "Context: the tax office counts only what is paid above the worth of the thing as a gift",
+     "result": "ok",
+     "source": "https://www.irs.gov/publications/p526",
+     "note": "'only the amount of your contribution that is more than the value of the benefit you receive'; its example is a $65 ticket worth $25, a gift of $40."
+    }
+   ]
+  },
+  "9a2ab85ca3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The story: rich people gave large sums to the Temple; a poor widow gave two small copper coins, all that she had to live on; Jesus said that she had given more than all the others, who gave out of their wealth",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Mark%2012%3A41-44&version=NIV",
+     "note": "Mark 12:41-44: 'two very small copper coins', 'all she had to live on'. Also Luke 21:1-4."
+    },
+    {
+     "claim": "Key: the boy who has $60 and gives $55",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Mark%2012%3A41-44&version=NIV",
+     "note": "Worked out: left over 49, 5, 500 and 990,000 dollars; parts given 2%, 92%, 50% and 1%. The boy is first by both ways of counting."
+    },
+    {
+     "claim": "Wrong: the girl, the woman, the man with a million",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Mark%2012%3A41-44&version=NIV",
+     "note": "Each keeps far more, in dollars and as a part of what he or she had."
+    },
+    {
+     "claim": "Context: the boy has $5 left, the girl $49",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Mark%2012%3A41-44&version=NIV",
+     "note": "60 - 55 = 5; 50 - 1 = 49."
+    }
+   ]
+  },
+  "883ec06667": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'In 1885 the money ran out, and the work stopped'",
+     "result": "error",
+     "source": "https://www.nps.gov/stli/learn/historyculture/joseph-pulitzer.htm",
+     "note": "The year is wrong. The National Park Service page on Pulitzer (https://www.nps.gov/stli/learn/historyculture/joseph-pulitzer.htm) says that the committee ran out of funds for the pedestal in 1884, and the Park Service handbook says that work had to be stopped in the fall of 1884 with 15 feet built (handbook sentence read in a search extract). The Neatorama reprint gives September 1884. Work was ordered to begin again on May 11, 1885 (https://npshistory.com/handbooks/historical/11/hh11d.htm). Fix: 'In 1884 the money ran out, and the work stopped. The next year Joseph Pulitzer asked everyone who read his newspaper to help.'"
+    },
+    {
+     "claim": "Key: most of the money came in gifts of less than a dollar (context: 'About four dollars in every five came in gifts of less than a dollar')",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+     "note": "Only Wikipedia (citing Harris 1985) says that 80 percent OF THE TOTAL came in sums of less than one dollar. The others count GIFTS, not money: the Park Service says that most donations were about $1 or less (https://www.nps.gov/stli/learn/historyculture/joseph-pulitzer.htm), Grokipedia and SOFII say that most gifts were under a dollar, and one search extract gives 80 percent of the DONORS. The sums make the money version doubtful: $102,000 from 120,000 people is 85 cents each, so for 80 percent of the money ($81,600) to come in gifts under a dollar, those gifts would have to average at least 68 cents even if every giver sent less than a dollar, while the sources speak of pennies, nickels and dimes. If 80 percent of the GIVERS sent less than a dollar, most of the MONEY may well have come in larger gifts, and the key would be false. Fix: make the question count gifts. Stem: 'Suppose a rich man had said, \"Most of those gifts must have come from men like me.\" Would he have been right?' Key: 'No, since most of the gifts were of a dollar or less' (Park Service). Context: 'Most of the gifts were of about a dollar or less, and together they came to about 85 cents a person.'"
+    },
+    {
+     "claim": "Wrong: yes, since one rich man can give more than a thousand boys; yes, since people with little money do not give it away",
+     "result": "ok",
+     "source": "https://www.nps.gov/stli/learn/historyculture/joseph-pulitzer.htm",
+     "note": "Wrong once the question counts gifts, as in the fix. As the stem stands (most of the MONEY), the first of them is only as wrong as the 80 percent figure is right. An office boy and others with little did give."
+    },
+    {
+     "claim": "Wrong: no, since the newspaper had asked only poor people to give",
+     "result": "ok",
+     "source": "https://www.history.com/news/statue-of-liberty-funding-pulitzer",
+     "note": "The appeal was to all the paper's readers."
+    },
+    {
+     "claim": "France gave the statue; America had to build the base; Pulitzer's appeal in 1885 (begun March 16)",
+     "result": "ok",
+     "source": "https://www.nps.gov/stli/learn/historyculture/joseph-pulitzer.htm",
+     "note": ""
+    },
+    {
+     "claim": "More than 120,000 people sent about $102,000, and the base was finished",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+     "note": "The World announced it on August 11, 1885; Columbia University says over 120,000, the Park Service about 125,000. The pedestal was finished in April 1886."
+    },
+    {
+     "claim": "An office boy sent five cents, and a girl sixty; some children sent a dollar saved to go to the circus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+     "note": "'five cents as a poor office boy's mite'; '60 cents, the result of self denial'; 'the money we saved to go to the circus with'."
+    },
+    {
+     "claim": "Context: Pulitzer told readers not to wait for the millionaires, and printed the name of each giver, however small the gift",
+     "result": "ok",
+     "source": "https://www.nps.gov/stli/learn/historyculture/joseph-pulitzer.htm",
+     "note": "'Let us not wait for the millionaires to give us this money.'"
+    }
+   ]
+  },
+  "f005569422": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he thought that the people would care less about their library",
+     "result": "ok",
+     "source": "https://archive.org/stream/cu31924001214539/cu31924001214539_djvu.txt",
+     "note": "Carnegie, 'The Best Fields for Philanthropy' (1889): 'The public ceases to take interest in it, or, rather, never acquires interest in it.' He also held that 'people never appreciate what is wholly given to them so highly as that to which they themselves contribute' (https://carnegie.org/article/can-libraries-save-america/)."
+    },
+    {
+     "claim": "Wrong: they would take better care of it, to thank him",
+     "result": "ok",
+     "source": "https://archive.org/stream/cu31924001214539/cu31924001214539_djvu.txt",
+     "note": "The opposite of what he wrote."
+    },
+    {
+     "claim": "Wrong: they would come more often; they would be ashamed to use what he paid for",
+     "result": "ok",
+     "source": "https://archive.org/stream/cu31924001214539/cu31924001214539_djvu.txt",
+     "note": "Looked for in the essay's pages on libraries: he says neither. His other reason there is that an endowed library may fall 'prey of a clique', which is not among the choices."
+    },
+    {
+     "claim": "He paid for library buildings in more than a thousand American towns",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carnegie_library",
+     "note": "1,412 American communities; about 1,680 buildings."
+    },
+    {
+     "claim": "Each town had to find the money every year for books and a librarian; the books were free to borrow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carnegie_library",
+     "note": "A tenth of the gift each year from public money for upkeep and staff, and service free to all. The town also had to give the site, which the stem leaves out; 'asked for nothing back' is still true, since nothing went to him."
+    },
+    {
+     "claim": "A giver should help people to help themselves; he had plenty left and could have paid for it all",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Andrew_Carnegie",
+     "note": "'The rule has been violated which requires the recipients to help themselves.' He sold his company for $480 million and gave away about $350 million; the American libraries took about $40 million."
+    },
+    {
+     "claim": "Quotation: the public 'never acquires interest in it'",
+     "result": "ok",
+     "source": "https://archive.org/stream/cu31924001214539/cu31924001214539_djvu.txt",
+     "note": "Exact words, in his essay."
+    },
+    {
+     "claim": "Context: hundreds of his buildings are still libraries",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carnegie_library",
+     "note": "About 750 to 800; a survey of 1992 found 911."
+    }
+   ]
+  },
+  "4bd2c8bd45": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: far fewer schools, since his money would have run out",
+     "result": "ok",
+     "source": "https://encyclopediaofalabama.org/article/rosenwald-schools-in-alabama/",
+     "note": "15 percent of all the money was his and his fund's, so the same sum paying whole costs builds about one school in six or seven."
+    },
+    {
+     "claim": "Wrong: just as many (two forms); more, since none had to wait",
+     "result": "ok",
+     "source": "https://encyclopediaofalabama.org/article/rosenwald-schools-in-alabama/",
+     "note": "The same sum in all cannot pay the other 85 percent; saving time adds no money."
+    },
+    {
+     "claim": "Rosenwald ran the Sears company",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Julius_Rosenwald",
+     "note": "President from 1908 to 1924."
+    },
+    {
+     "claim": "White county officials spent little on schools for Black children",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm",
+     "note": "Lowndes County, Alabama, 1909: $0.67 for each Black pupil and $20 for each white pupil."
+    },
+    {
+     "claim": "He paid only a part of each school, often about a fifth",
+     "result": "ok",
+     "source": "https://www.historysouth.org/schoolhistory/",
+     "note": "'usually about 1/5 of the total project'. Other pages say a quarter or a third for some years; 'often about' covers it."
+    },
+    {
+     "claim": "The county paid some; the neighbors gave money, land or work",
+     "result": "ok",
+     "source": "https://www.georgiaencyclopedia.org/articles/education/rosenwald-schools",
+     "note": "64 percent of the money came from taxes (Encyclopedia of Alabama)."
+    },
+    {
+     "claim": "About 5,000 schools were built",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rosenwald_School",
+     "note": "4,977 schools by 1932."
+    },
+    {
+     "claim": "Context: each of his dollars was joined by several more",
+     "result": "ok",
+     "source": "https://encyclopediaofalabama.org/article/rosenwald-schools-in-alabama/",
+     "note": "85 / 15 = about 5.7."
+    },
+    {
+     "claim": "Context: Booker T. Washington, born a slave, ran a school in Alabama and had asked Rosenwald to help",
+     "result": "ok",
+     "source": "https://blogs.loc.gov/loc/2013/09/if-you-build-it-they-will-learn/",
+     "note": "Born into slavery about 1856; Tuskegee. In 1912 he asked to use a part of Rosenwald's gift to build six small schools (search extract; the Georgia Encyclopedia says that he persuaded Rosenwald)."
+    },
+    {
+     "claim": "Context: some neighbors grew an extra acre of cotton and sold it for the school",
+     "result": "ok",
+     "source": "https://www.historysouth.org/schoolhistory/",
+     "note": "'plant an extra acre of cotton'."
+    },
+    {
+     "claim": "Context: all together the neighbors gave a bit more than Rosenwald did",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rosenwald_School",
+     "note": "About $4.7 million against the fund's $4.3 million; 17 percent against 15 percent."
+    }
+   ]
+  },
+  "1834856857": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he went on living on what he had lived on at first",
+     "result": "ok",
+     "source": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxvi.html",
+     "note": "John Wesley, sermon 89, 'The More Excellent Way': he lived on twenty-eight pounds with thirty, sixty, ninety and a hundred and twenty a year."
+    },
+    {
+     "claim": "The sums: 30, 60, 90, 120 pounds; 2 given the first year and 92 the last",
+     "result": "ok",
+     "source": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxvi.html",
+     "note": "30-2 = 60-32 = 90-62 = 120-92 = 28. 'Forty shillings' is two pounds."
+    },
+    {
+     "claim": "Wrong: lived on less; gave the same part every year; lived on more",
+     "result": "ok",
+     "source": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxvi.html",
+     "note": "The living cost was 28 each year; the parts given were 7, 53, 69 and 77 percent."
+    },
+    {
+     "claim": "Wesley was an English preacher of the 1700s who told of a young man he had known at college",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Wesley",
+     "note": "1703 to 1791. The sermon says 'One of them', of 'the young men at Oxford who were called Methodists', where Wesley taught. The sermon says that he 'had' and 'received' the money, not what for; 'paid' is close enough."
+    },
+    {
+     "claim": "Context: in the last year he gave more than three times what he had been paid in the first",
+     "result": "ok",
+     "source": "https://www.ccel.org/ccel/wesley/sermons.vi.xxxvi.html",
+     "note": "92 / 30 = 3.07."
+    }
+   ]
+  },
+  "aa1cbf5aad": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: money buys more soup for the food bank than for a shopper",
+     "result": "ok",
+     "source": "https://www.lafoodbank.org/stories/5-great-alternatives-canned-food-drives/",
+     "note": "Food banks buy at wholesale prices; another food bank says that bids 'on truckloads of food' cut its cost for each unit (https://brfoodbank.org/how-purchasing-food-makes-best-use-of-donor-funding)."
+    },
+    {
+     "claim": "Wrong: shared among more families; can sit in a bank; worth more to a hungry family than soup",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/health/3-things-food-banks-really-want",
+     "note": "At one and the same price fifty dollars is the same number of cans; the stem says the same week; and the families would have been given the very same soup, not money."
+    },
+    {
+     "claim": "Context: food banks buy from farmers and food makers in large amounts",
+     "result": "ok",
+     "source": "https://feedingamerica.org/hunger-blog/donating-food-food-bank-consider-cash-instead-canned-goods",
+     "note": "The network 'works with major manufacturers, retailers, and farmers'. Much of the food is given; the Colorado food bank buys about a third of its food (PBS)."
+    },
+    {
+     "claim": "Quotation: the head of one in Colorado says 'for pennies on the dollar' next to what a shopper pays",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/health/3-things-food-banks-really-want",
+     "note": "Erin Pulling, head of the Food Bank of the Rockies, November 21, 2023: 'We can get food for pennies on the dollar in comparison to what you or I can purchase at the grocery store.'"
+    }
+   ]
+  },
+  "d5b47b5081": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two rich givers in America promised $5 million in 2006 for the pumps",
+     "result": "ok",
+     "source": "https://www.pbs.org/frontlineworld/blog/2006/09/playpump_projec.html",
+     "note": "Steve Case and his wife Jean, announced on September 20, 2006, and paid through their foundation. (The government's $10 million is rightly left out.)"
+    },
+    {
+     "claim": "A merry-go-round that pumped water up into a tank as children rode it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roundabout_PlayPump",
+     "note": ""
+    },
+    {
+     "claim": "In some villages it took the place of an old hand pump; women told a reporter that turning it was hard and that the old pump had been easier",
+     "result": "ok",
+     "source": "https://www.pbs.org/frontlineworld/stories/southernafrica904/video_index.html",
+     "note": "Amy Costello in Mozambique: 'often hard work without help'; 'the old hand pumps were much easier'."
+    },
+    {
+     "claim": "Key: 'Who pushes it when no children come to ride?'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roundabout_PlayPump",
+     "note": "Older women found the pumps hard to work, above all when few children were around."
+    },
+    {
+     "claim": "Wrong: how many children at one time; how clean is the water; how many years will it work",
+     "result": "ok",
+     "source": "https://www.pbs.org/frontlineworld/stories/southernafrica904/video_index.html",
+     "note": "The pumps did ALSO break down, so the question on years was worth asking, but the trouble that the stem names is the hard turning, which it would not have shown."
+    },
+    {
+     "claim": "Context: nobody had asked the women before the new pump came",
+     "result": "ok",
+     "source": "https://www.pbs.org/frontlineworld/stories/southernafrica904/video_index.html",
+     "note": "'no-one consulted them about the change'."
+    }
+   ]
+  },
+  "2371384c73": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: 'An unpaid giver has no reason to hide that he is sick'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Blood_donation",
+     "note": "The reason is the right one (Stanford Blood Center: paid givers 'have money on the line'; STAT: they 'might lie about their health'), but 'no reason' is too strong. Grokipedia says only that unpaid donors are 'less inclined to conceal'; a study of about 50,000 unpaid American donors found that 1.9 percent had kept back something that should have stopped them, and some donors hide a risk because they want the blood test (search extracts of papers at pmc.ncbi.nlm.nih.gov). Fix: key 'An unpaid giver loses no pay by saying that he is sick', and in the context 'A person who came only to help loses no money by telling it.'"
+    },
+    {
+     "claim": "Wrong: a kind person, so seldom sick",
+     "result": "ok",
+     "source": "https://stanfordbloodcenter.org/pulse-volunteer-donations/",
+     "note": "Kindness keeps off no infection; no source gives it as the reason."
+    },
+    {
+     "claim": "Wrong: takes more time over the questions; costs less, so his blood is tested more",
+     "result": "ok",
+     "source": "https://stanfordbloodcenter.org/pulse-volunteer-donations/",
+     "note": "No source says the first; all blood gets the same required tests."
+    },
+    {
+     "claim": "Centers may pay, but the bag must say so",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/21/606.121",
+     "note": "21 CFR 606.121(c)(8)(v): 'paid donor' or 'volunteer donor' on blood for transfusion."
+    },
+    {
+     "claim": "Hospitals there choose blood from people who were paid nothing",
+     "result": "ok",
+     "source": "https://www.statnews.com/2016/01/22/paid-plasma-not-blood/",
+     "note": "'But hospitals won't use it'; Stanford says the same."
+    },
+    {
+     "claim": "Every giver is asked about his health; all blood is tested; a test can miss a sickness begun only days ago",
+     "result": "ok",
+     "source": "https://stanfordbloodcenter.org/pulse-volunteer-donations/",
+     "note": "'decreased sensitivity in the days following an infection'."
+    },
+    {
+     "claim": "Context: people are often paid for plasma, which can be treated to kill germs",
+     "result": "ok",
+     "source": "https://www.statnews.com/2016/01/22/paid-plasma-not-blood/",
+     "note": "'processed to remove or kill any virus stowaways'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "facts.md F6 gives no year for the work stopping, and F9 should say that the 80 percent is Wikipedia's figure for the money, not borne out by the Park Service, Grokipedia or SOFII, which count gifts. The primary source (the New York World of August 11, 1885) could not be opened."
+}

@@ -1,0 +1,98 @@
+{
+ "unit": "cash-cards-and-checks",
+ "questions": {
+  "f69b1c73f3": {
+   "verdict": "pass",
+   "why": "The key no longer falls out by elimination. The scene reader's 'thin' (the stem does not say what a debit card does) is the very fact being tested, so no clause is offered.",
+   "sources": [
+    "https://grokipedia.com/page/Debit_card"
+   ]
+  },
+  "f39f1b7323": {
+   "verdict": "pass",
+   "why": "The new wrong choice mixes up the writer with the one paid, and is false: a check to a named payee is payable to that payee.",
+   "sources": [
+    "https://www.law.cornell.edu/ucc/3/3-109"
+   ]
+  },
+  "27fa6962fa": {
+   "verdict": "pass",
+   "why": "'Secret' is out of the stem and 'in plain figures' is right, since the number was on the voucher only as punched dots. The ten pounds, and the six and four figures, confirmed.",
+   "sources": [
+    "https://home.barclays/news/2017/06/from-the-archives-the-atm-is-50",
+    "https://www.ianvisits.co.uk/articles/worlds-first-cash-machine-bank-bulding-gets-heritage-protection-61884/"
+   ]
+  },
+  "c7a16e7116": {
+   "verdict": "pass",
+   "why": "The question now needs the working of the card machine, with the dead phones as the one clue. The $670 million was confirmed in search results from the Atlanta Fed.",
+   "sources": [
+    "https://stripe.com/resources/more/card-authorization-explained",
+    "https://www.cbsnews.com/news/puerto-rico-hurricane-maria-new-shortage-cash",
+    "https://www.frbatlanta.org/economy-matters/annual-report/2017/a-critical-mission"
+   ]
+  },
+  "d41fc54307": {
+   "verdict": "pass",
+   "why": "The context now says 'may come back unpaid', which is right. The new wrong choice is false, since the bank still shows $100.",
+   "sources": [
+    "https://www.law.cornell.edu/ucc/4/4-402"
+   ]
+  },
+  "a92524cdac": {
+   "verdict": "pass",
+   "why": "The new wrong choice is a real belief and false; the law is as the context says.",
+   "sources": [
+    "https://www.law.cornell.edu/cfr/text/12/1005.6"
+   ]
+  },
+  "d3e20ab685": {
+   "verdict": "pass",
+   "why": "Two beliefs about checks are now live. A bank may refuse a signed check that would overdraw the account, and it judges by the balance when the check comes in.",
+   "sources": [
+    "https://www.law.cornell.edu/ucc/4/4-402"
+   ]
+  },
+  "550c83621a": {
+   "verdict": "pass",
+   "why": "'Two groups' is right for a study that had three, and the wrong choices are live. The authors' reason (a card is less transparent) was confirmed in search results; the paper itself would not open as text here, so the 52 percent and the shared bill rest on the fact-checker's reading of it.",
+   "sources": [
+    "https://research.cbs.dk/en/publications/do-consumers-pay-more-using-debit-cards-than-cash/",
+    "https://research-api.cbs.dk/ws/files/45532821/jonas_hedman_do_consumers_pay_more_using_debit_cards_than_cash_postprint.pdf"
+   ]
+  },
+  "6dec8ac84a": {
+   "verdict": "pass",
+   "why": "The four cases stand as the official comments decide them: a person given the card who takes too much, 2(m)-2; robbery and force, 2(m)-3 and 2(m)-4; a number written on the card, 6(b)-2. A loss of $200 told at once leaves the owner at most $50 short. The mend closes the scene reader's 'thin': he could not tell whether carelessness counts.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "most of the money, if the owner reports it at once.",
+     "new": "most of the money, even to a careless owner, if he reports it at once."
+    },
+    {
+     "where": "question",
+     "old": "each lost $200 last week to somebody",
+     "new": "each lost $200 to somebody"
+    }
+   ],
+   "sources": [
+    "https://www.law.cornell.edu/cfr/text/12/appendix-Supplement_I_to_part_1005",
+    "https://www.law.cornell.edu/cfr/text/12/1005.6"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "most of the money, if the owner reports it at once.",
+     "new": "most of the money, even to a careless owner, if he reports it at once."
+    },
+    {
+     "where": "question",
+     "old": "each lost $200 last week to somebody",
+     "new": "each lost $200 to somebody"
+    }
+   ],
+   "was": "63fa8a1918"
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "kind": "final",
+ "unit": [
+  "ba380bd6c7: no scene reader has read this stem",
+  "1c6cd79e5d: no scene reader has read this stem",
+  "c405c694e7: no scene reader has read this stem",
+  "2371384c73: no scene reader has tried these choices: ['An unpaid giver takes more time over the questions', 'An unpaid giver has less reason to hide that he is sick']"
+ ],
+ "questions": {
+  "8b202432a7": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(84>60)"
+   ],
+   "flag": []
+  },
+  "e784a63c01": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(81>60)"
+   ],
+   "flag": []
+  },
+  "9a2ab85ca3": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(67>60)"
+   ],
+   "flag": []
+  },
+  "ba380bd6c7": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(85>60)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): com"
+   ]
+  },
+  "1c6cd79e5d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(88>60)"
+   ],
+   "flag": []
+  },
+  "4bd2c8bd45": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(81>60)"
+   ],
+   "flag": []
+  },
+  "1834856857": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(89>60)"
+   ],
+   "flag": []
+  },
+  "c405c694e7": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(85>60)"
+   ],
+   "flag": []
+  },
+  "d5b47b5081": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(86>60)"
+   ],
+   "flag": []
+  },
+  "2371384c73": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(87>60)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 4
+}

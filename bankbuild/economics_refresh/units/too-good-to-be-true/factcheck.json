@@ -1,0 +1,434 @@
+{
+ "unit": "too-good-to-be-true",
+ "questions": {
+  "7c9d6a58e4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'con' in 'con man' is short for 'confidence', from 'confidence man'",
+     "result": "ok",
+     "source": "https://www.etymonline.com/de/word/con",
+     "note": "Dated 1889 (con man) from 1849 (confidence man); read in a search extract."
+    },
+    {
+     "claim": "Wrong: convict, contract, conversation; no source derives 'con man' from any of them",
+     "result": "ok",
+     "source": "https://www.etymonline.com/de/word/con",
+     "note": ""
+    },
+    {
+     "claim": "Thompson, New York, 1849: genteel dress, spoke to strangers as if they had met, got the watch, never gave it back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Thompson_(confidence_man)",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'Have you confidence in me to trust me with your watch until tomorrow?' (Herald: 'to-morrow')",
+     "result": "ok",
+     "source": "https://listserv.linguistlist.org/pipermail/ads-l/2015-December/140012.html",
+     "note": "The mailing list reprints the New York Herald item of July 1849."
+    },
+    {
+     "claim": "A newspaper printed the name; the context's 'The newspaper called him the Confidence Man'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_Thompson_(confidence_man)",
+     "note": "The Herald itself says that he was already 'known as' the Confidence Man, and a use of 1847 has been claimed. The stem says only that a paper printed the name, so it stands. Do not strengthen it to 'made up' or 'first'."
+    }
+   ]
+  },
+  "6cc4f953b1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key, the first half: the prize is false; anyone who asks for a fee before he hands over a prize is a cheat",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams",
+     "note": ""
+    },
+    {
+     "claim": "Key, the second half: 'the $20 is all he wants'",
+     "result": "uncertain",
+     "source": "https://www.uspis.gov/?p=770",
+     "note": "Read word for word it clashes with the context ('if it is paid he often asks for another') and with the Postal Inspection Service, which says that the demands can go on for months or years. The sense (he is after the money, not giving a prize) is right. Fix: 'The prize is false, and he is after the $20', and to match it, 'The prize is false, and he is after Mr. Boyd's address'."
+    },
+    {
+     "claim": "Stem: state lotteries 'take the tax owed to the government out of a big prize and send the rest'",
+     "result": "error",
+     "source": "https://www.irs.gov/instructions/iw2g",
+     "note": "Not true as stated. The payer withholds a flat 24 percent of a prize over $5,000 as a payment toward the tax; the winner of a big prize may owe more when he files (top rate 37 percent; https://www.nerdwallet.com/taxes/calculators/lottery-tax-calculator says that it 'may cover all or just some' of the tax). Small fix that keeps the point: 'they take tax for the government out of a big prize and send the rest'."
+    },
+    {
+     "claim": "Wrong: a real prize must be paid out whole; no such rule, since payers of big lottery prizes must withhold tax from them",
+     "result": "ok",
+     "source": "https://www.irs.gov/instructions/iw2g",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: somebody else is owed the $20; a real payer could still take it out, and real prizes carry no fee",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: he wants the address; the stem says that he has it",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams",
+     "note": ""
+    },
+    {
+     "claim": "Context: after one fee the cheat often asks for another",
+     "result": "ok",
+     "source": "https://www.uspis.gov/?p=770",
+     "note": ""
+    },
+    {
+     "claim": "Context: a real prize costs the winner nothing to collect",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams",
+     "note": ""
+    }
+   ]
+  },
+  "65ef5f9b22": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: bankers did not ask Carnegie, for fear of embarrassing him over an illegitimate daughter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cassie_Chadwick",
+     "note": ""
+    },
+    {
+     "claim": "She told a lawyer (Dillon) under a promise of secrecy, and the story soon reached the bankers of northern Ohio",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cassie_Chadwick",
+     "note": "https://hoaxes.org/archive/permalink/cassie_chadwick agrees that the lawyer told the bankers. Encyclopedia.com calls Dillon a banker; the lawyer is the common account."
+    },
+    {
+     "claim": "Wrong: 'at a lower price'; the loans carried very high interest (25 percent in some accounts)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cassie_Chadwick",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'from seeing the papers'; the bankers saw forged notes and did not compare the signatures",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cassie_Chadwick",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'It had spared Carnegie's good name, as he wished'; the wish was her invention, and he did not know her",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/chadwick-cassie-l-1859-1907",
+     "note": ""
+    },
+    {
+     "claim": "'He had never met her'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cassie_Chadwick",
+     "note": "No evidence of any contact before the fall; he went to see her at her trial in 1905, after the time of the stem."
+    },
+    {
+     "claim": "'Hundreds of thousands of dollars' lent; it came out in 1904",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cassie_Chadwick",
+     "note": "Totals run from about $633,000 to $2 million, so the phrase is safe."
+    },
+    {
+     "claim": "Context: when asked, Carnegie answered that he did not know her",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/chadwick-cassie-l-1859-1907",
+     "note": ""
+    }
+   ]
+  },
+  "eaaf1de65a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he went back to Paris and offered the tower to other dealers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Victor_Lustig",
+     "note": "The sources differ on whether the second buyer paid and on how soon he returned; 'offered' is right for all of them."
+    },
+    {
+     "claim": "1925, forged papers as a deputy director of the ministry of posts and telegraphs; scrap iron dealers; one paid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Victor_Lustig",
+     "note": ""
+    },
+    {
+     "claim": "He fled to Austria, watched the French papers and found nothing",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/crime/smooth-operator-how-victor-lustig-sold-eiffel-tower",
+     "note": ""
+    },
+    {
+     "claim": "The dealer (Poisson) was too ashamed to go to the police",
+     "result": "ok",
+     "source": "https://thehustle.co/originals/the-con-man-who-sold-the-eiffel-tower-twice-1",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: asked the man for more; gave up such tricks; sold a bridge in Austria: no account has any of these",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Victor_Lustig",
+     "note": ""
+    },
+    {
+     "claim": "Context: the second time the police were told, and he fled to America",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Victor_Lustig",
+     "note": ""
+    },
+    {
+     "claim": "Context: a study of 2019; those who had heard of the trick beforehand were far less likely to lose money",
+     "result": "ok",
+     "source": "https://prnewswire.com/news-releases/coronavirus-creates-perfect-storm-for-scammers-301027628.html",
+     "note": "9 percent against 34 percent, quoted from the report 'Exposed to Scams' (BBB Institute, FINRA Foundation, Stanford)."
+    },
+    {
+     "claim": "Told as a story, since its evidence is thin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Victor_Lustig",
+     "note": "'As the story is told' covers this. Keep it."
+    }
+   ]
+  },
+  "bc78b535a7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: $5,000 for a thing that takes in about $500,000 a year",
+     "result": "ok",
+     "source": "https://crimereads.com/brooklyn-bridge-con-artist/",
+     "note": "Worked out: 500,000 / 365 = $1,370 a day, and 5,000 / 1,370 = 3.65 days, so 'less than four days' is right."
+    },
+    {
+     "claim": "The story: a visitor (from Indiana), 1885, $1,000 at once and $4,000 later, never saw the seller again",
+     "result": "ok",
+     "source": "https://crimereads.com/brooklyn-bridge-con-artist/",
+     "note": ""
+    },
+    {
+     "claim": "Tolls 'about half a million dollars a year in all'",
+     "result": "ok",
+     "source": "https://crimereads.com/brooklyn-bridge-con-artist/",
+     "note": "The article: over half a million by the end of 1884. Cross-check from the City Record's counts for June 1884 to May 1885 (search extract): 11.3 million car riders at up to 5 cents and 3.7 million walkers at a cent come to the same order."
+    },
+    {
+     "claim": "The seller spoke of the money from the tolls",
+     "result": "ok",
+     "source": "https://crimereads.com/brooklyn-bridge-con-artist/",
+     "note": "He spoke of 'the very fine return' from them; no source gives the figure as his words, and the stem does not say so."
+    },
+    {
+     "claim": "The bridge was public property",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: waiting for part of the money, telling the earnings, selling to a stranger; ordinary things in an honest sale",
+     "result": "ok",
+     "source": "https://crimereads.com/brooklyn-bridge-con-artist/",
+     "note": ""
+    },
+    {
+     "claim": "Told as a story: the historian of the bridge found no evidence that it was ever sold to a visitor, and the first date is unsure (1885, 1895 or 1901)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+     "note": "'As the story is told' covers this. Keep it."
+    }
+   ]
+  },
+  "79134978de": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: whoever has the name and password logs in and takes the coins and things of value",
+     "result": "ok",
+     "source": "https://blog.talosintelligence.com/roblox-scam-overview/",
+     "note": ""
+    },
+    {
+     "claim": "Only the game's maker can give its coins; a page that offers them free is false",
+     "result": "ok",
+     "source": "https://about.roblox.com/frauds-and-scams",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: his savings; the stem says that he uses this password for nothing else",
+     "result": "ok",
+     "source": "https://blog.talosintelligence.com/roblox-scam-overview/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Nothing', since he paid nothing, or since the coins were never his; he still loses what was in the account",
+     "result": "ok",
+     "source": "https://blog.talosintelligence.com/roblox-scam-overview/",
+     "note": ""
+    },
+    {
+     "claim": "Context: the thief can shut him out and write to his friends in his name",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'A cheat is after one of two things, a payment or a secret.'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/William_Thompson_(confidence_man)",
+     "note": "Too wide as stated: the unit's own first question has a cheat who was after a watch. It is true of most cheats who write to strangers online. Fix: 'Most cheats online are after one of two things, a payment or a secret.'"
+    }
+   ]
+  },
+  "246872fb9b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a call to the number in the message proves nothing; look the number up yourself",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/how-avoid-scam",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'the store has her name'; the sender already had her name and address for the email, so the woman on the phone may too",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'a cheat would fear a call'; the FTC warns against calling the numbers that cheats give",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/how-avoid-scam",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'a store would give no number'; honest companies publish theirs, and the FTC tells people to look them up and call",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams",
+     "note": ""
+    },
+    {
+     "claim": "Context: she can find the store's number for herself, or go and ask",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams",
+     "note": ""
+    }
+   ]
+  },
+  "76a94ca130": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: of the four, a live video call with the puppy is the hardest to fake",
+     "result": "ok",
+     "source": "https://www.bbb.org/article/investigations/27895-bbb-study-update-average-losses-in-puppy-scams-rising-even-as-cases-fall",
+     "note": "The Better Business Bureau still advises a video call when a visit is not possible. The key stands, because the stem asks only for the hardest."
+    },
+    {
+     "claim": "Context: 'on a live call he has to have the puppy there'",
+     "result": "error",
+     "source": "https://phishfort.com/puppy-scam-how-to-avoid/",
+     "note": "Not true as an absolute. This security firm says that cheats can loop stolen clips or use AI tools to fake a live call, and that a call is no longer proof. It would teach a child a false safety. Fix: 'A cheat can copy a picture, a video or a letter. A live call is much harder to fake, above all if Lena asks him to do something new, such as holding up a paper with her name on it beside the puppy. To see it in person is better still.'"
+    },
+    {
+     "claim": "Stem: cheats copy pictures and videos of other people's dogs",
+     "result": "ok",
+     "source": "https://www.click2houston.com/news/investigates/2022/05/18/kprc-2-investigates-new-twist-on-old-puppy-scam",
+     "note": "A breeder's own pictures and videos were used by cheats (search extract). For pictures also https://www.bbb.org/all/scamstudies/puppy-scams/puppy-scams-full-study"
+    },
+    {
+     "claim": "Stem: they copy the 'papers' of other people's dogs; and wrong: a letter from the animal doctor",
+     "result": "ok",
+     "source": "https://www.clickorlando.com/news/local/2026/02/19/i-got-a-sick-dog-central-florida-womans-puppy-dies-days-after-she-brought-it-home",
+     "note": "The papers are documented as forged (a false pedigree, a vet's forged signature) rather than copied. The choice is wrong either way. Optional, more exact: 'They copy the pictures and videos of other people's dogs and make false papers.'"
+    },
+    {
+     "claim": "Wrong: a video at play in the yard, ten more pictures; both can be stolen from a real breeder",
+     "result": "ok",
+     "source": "https://www.bbb.org/all/scamstudies/puppy-scams/puppy-scams-full-study",
+     "note": ""
+    },
+    {
+     "claim": "Context: to see it in person is better still; cheats ask again for a crate or insurance",
+     "result": "ok",
+     "source": "https://www.bbb.org/all/scamstudies/puppy-scams/puppy-scams-full-study",
+     "note": ""
+    }
+   ]
+  },
+  "0aabf82409": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: she is spared the cost of having it hauled off",
+     "result": "ok",
+     "source": "https://inquirer.com/real-estate/home/piano-household-furnishings-decor-20190720.html",
+     "note": ""
+    },
+    {
+     "claim": "500 pounds; hard to sell or even to give away",
+     "result": "ok",
+     "source": "https://inquirer.com/real-estate/home/piano-household-furnishings-decor-20190720.html",
+     "note": "Uprights run from about 300 to 900 pounds in other guides."
+    },
+    {
+     "claim": "Wrong: 'there must be a trick'; free pianos are often truly free to whoever moves them, and the Lees may try it first",
+     "result": "ok",
+     "source": "https://inquirer.com/real-estate/home/piano-household-furnishings-decor-20190720.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'she gets nothing', and 'a favor to repay'; the stem gives her a gain (she must be rid of it by Friday) and says that she asks for nothing",
+     "result": "ok",
+     "source": "https://inquirer.com/real-estate/home/piano-household-furnishings-decor-20190720.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: it costs hundreds of dollars to have a piano taken away",
+     "result": "ok",
+     "source": "https://www.angi.com/articles/how-to-dispose-of-piano.htm",
+     "note": "$200 to $500 (search extract); the newspaper says from $200."
+    },
+    {
+     "claim": "Context: many emails offer a free piano and ask for shipping money first",
+     "result": "ok",
+     "source": "https://www.proofpoint.com/us/blog/threat-insight/security-brief-sing-us-song-youre-piano-scam",
+     "note": "At least 125,000 messages; after the payment the cheats disappear."
+    }
+   ]
+  },
+  "80ae9d4af8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the hurry is there so that the buyer pays before she can look and ask",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/how-avoid-scam",
+     "note": ""
+    },
+    {
+     "claim": "The method is real: sellers of things that may not exist want the money up front and press the buyer to act before another gets it",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/node/86887",
+     "note": "The FTC says this of pets."
+    },
+    {
+     "claim": "Wrong: money soon, rid of a stolen bike, fair to the first payer; the father's offer of cash in ten minutes gave him each of these, and he said no",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/how-avoid-scam",
+     "note": ""
+    },
+    {
+     "claim": "Context: an honest seller gives a buyer time",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/how-avoid-scam",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys stand. Both errors are single sentences: the lottery line in the stem of 6cc4f953b1 and the live-call line in the context of 76a94ca130. Each has a fix in its check. Keep 'as the story is told' in the Lustig and Parker questions: the evidence for both tales is thin. Not opened (the sites refused): the Lost Museum copy of the Herald item, Smithsonian on Chadwick and Lustig, AARP, Michigan's puppy page, Angi; where one is cited, only a search extract was read."
+}

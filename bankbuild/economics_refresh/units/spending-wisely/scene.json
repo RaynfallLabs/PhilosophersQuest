@@ -1,41 +1,4 @@
 {
- "a02d56fd79": {
-  "retell": "Kim's mother will buy a long list of school supplies at one of two stores that carry the same brands. Kim has time to look up ten prices at each store tonight and wants to know which store would ask less for the whole list. I am asked which prices to compare.",
-  "guessed": [
-   "That the ten should come from the list and be the very same ten things at both stores"
-  ],
-  "could_be": [
-   "The same ten things from the list, same brand and size, at both stores",
-   "The ten things on the list that cost the most, at both stores"
-  ],
-  "fits": {
-   "The ten biggest price cuts at each store": "no, because big cuts say nothing about the rest of the list",
-   "The prices of the same ten items at each store": "could be, and it is the only one that fits (my pick), if the ten are on her mother's list",
-   "The ten lowest prices at each store": "no, because the ten cheapest things may not be on the list or be the same things",
-   "The ten prices in each store's ads": "no, because each store picks what it puts in its ads"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "20f88efd53": {
-  "retell": "Researchers found that more than half of shoppers could not name the price of what they had just put in the cart, and many had not looked. I am to suppose that one who does not look buys the same crackers every week, and this week they cost fifty cents more. I am asked what she will most likely do.",
-  "guessed": [
-   "Nothing that matters: the stem says that she is one of those who do not look"
-  ],
-  "could_be": [
-   "Put the same crackers in the cart and not notice the new price"
-  ],
-  "fits": {
-   "Take extra boxes, before they go up again": "no, because she has not looked, so she does not know that they went up",
-   "Take the same box, just as she always does": "could be, and it is the only one that fits (my pick)",
-   "Take another brand, since hers now costs more": "no, because she would have to see the new price first",
-   "Take fewer boxes, since each one costs more": "no, because she would have to see the new price first"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "9f6dc90cc4": {
   "retell": "A TV ad shows a toy car flying off a ramp. The law says that what an ad claims must be true, and every word of this one is. Ava thinks that the ad would tell her anything about the car that she would not like. I am asked if she is right.",
   "guessed": [
@@ -55,39 +18,19 @@
   "needs": ""
  },
  "34be0527a9": {
-  "retell": "On a Monday in July Mr. Gray has $50 and gets $400 on Friday. Rent is due on Saturday, his bus pass has run out and he has no other way to work, a warm coat is half price today only, and his daughter's birthday is next month. I am asked what he should pay for today.",
+  "retell": "Mr. Gray has $50 on Monday and gets $400 on Friday. Four things cost $50 each: rent due on Saturday, a bus pass that he needs to get to work now, a winter coat on sale in July, a birthday present for next month. Which must come first?",
   "guessed": [
-   "That he works this week, before Friday; it is plain enough"
+   "That he works on the days before Friday."
   ],
   "could_be": [
-   "The bus pass"
+   "The bus pass: he needs it before Friday, and the rest can wait until he is paid.",
+   "The rent, for someone who misses that the pay comes the day before it is due."
   ],
   "fits": {
-   "The pass, since it is the one that cannot wait": "could be, and it is the only one that fits (my pick)",
-   "The telescope, since a child comes first": "no, because the birthday is next month and he is paid on Friday",
-   "The coat, since it will cost twice as much tomorrow": "no, because it is July and he can live without the bargain; without the bus he cannot get to work this week",
-   "The rent, since a home is the first of all needs": "no, because it is due on Saturday and he is paid on Friday"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "346bb37316": {
-  "retell": "Mrs. Park buys rice every week for $10 and never thought a $40 waffle maker worth it. In a sale she buys rice for $8 and the waffle maker for $25 and says that she saved $17. I am asked how much money she would have if there had been no sale.",
-  "guessed": [
-   "How much money she started with: the stem never says, so 'how much money would she have now?' cannot be answered as a number, only as so much more or less than she has",
-   "That without the sale she would still have bought the rice for $10 and not the waffle maker"
-  ],
-  "could_be": [
-   "$23 more than she has now",
-   "$2 less than she has now, if I count only the rice",
-   "I cannot say, since I do not know what she began with"
-  ],
-  "fits": {
-   "Less, since the rice would have cost two dollars more": "no, because it forgets the $25 that she would not have spent on the waffle maker",
-   "More, since she would have bought the rice alone": "could be, and it is the only one that fits (my pick): $10 spent and not $33",
-   "Less, since both things would have cost her more": "no, because she would not have bought the waffle maker at $40; the stem says that she had passed it by for months",
-   "Just as much, since she spent what the sale saved her": "no, because she spent $33 and would have spent $10"
+   "The pass, since he will need it the soonest": "could be, and it fits: he needs to get to work this week, before he is paid",
+   "The telescope, since a child comes first": "no, because the birthday is next month",
+   "The coat, since it will cost twice as much tomorrow": "could be, unless he loses his pay for want of the bus; it is July",
+   "The rent, since a home is the first of all needs": "no, because it is due the day after he is paid"
   },
   "left_asking": "none",
   "verdict": "clear",
@@ -112,81 +55,151 @@
   "needs": ""
  },
  "6178a63ace": {
-  "retell": "A salesman talks to Mrs. Ford at home for an hour and she buys a $400 vacuum cleaner that works well. A 1972 rule gives her three days to undo such a sale for any reason, and it is called the Cooling-Off Rule. I am asked what is likely to cool off.",
-  "guessed": [
-   "That an hour of talk had made her eager to buy, more than she would be on her own"
-  ],
+  "retell": "A salesman talks for an hour at Mrs. Ford's home, and she buys an honest, working $400 vacuum. A rule gives her three days to give it back for any reason. It is called the Cooling-Off Rule. What cools off?",
+  "guessed": [],
   "could_be": [
-   "Her eagerness to have the vacuum cleaner",
-   "Her anger or worry about having bought it (less likely)"
+   "Her eagerness to buy, stirred up by the salesman's talk.",
+   "Her anger at the salesman (but nothing gave her cause to be angry)."
   ],
   "fits": {
-   "His wish to sell it": "no, because he has already sold it, and the three days are hers",
-   "Her wish to own it": "could be, and it is the only one that fits (my pick)",
-   "Her worry about money": "no, because nothing says that she was worried, and the rule is about undoing the sale",
-   "Her anger at him": "no, because he told her the truth and the machine works well"
+   "Her trust in his words": "no, because all that he told her was true",
+   "Her fear that it will break": "no, because it works well",
+   "Her wish to own it": "could be, and it fits: he talked for an hour to stir it up",
+   "Her anger at the price": "no, because nothing says that she was angry; she bought it gladly"
   },
   "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "079778b0fc": {
-  "retell": "Sea-Monkeys were brine shrimp whose eggs need about a day in salt water to hatch. The ad promised instant life. The child put in a packet 'to make the water pure', waited a day, then stirred in the packet of dry eggs, and soon small live things were swimming. I am asked how the seller made it look instant.",
-  "guessed": [
-   "That the first packet was not what it was said to be; 'was said to' is my only hint, with the day of waiting",
-   "That there really were eggs in the second packet as well"
-  ],
-  "could_be": [
-   "There were eggs in the first packet already, and they hatched during the day of waiting",
-   "The first packet made the water so salty or special that the eggs in the second one hatched at once",
-   "The second packet held eggs that had been treated so as to hatch fast"
-  ],
-  "fits": {
-   "He had put live shrimp in the second packet": "no, because the stem calls it a packet of dry eggs, and live shrimp could not live dry in the mail",
-   "He had put eggs in the first packet too": "could be, and it is the only one that fits (my pick): the day of waiting was the day of hatching",
-   "He had sent eggs that were a day old": "no, because a day in a dry packet is not a day in salt water",
-   "He had found eggs that hatch in a minute": "no, because the stem says that these eggs take about a day"
-  },
-  "left_asking": "Did the child not see them swimming before he opened the second packet, and what was that packet for? (Worth a line on the card; the answer stands without it.)",
   "verdict": "clear",
   "needs": ""
  },
  "2fed75f68a": {
-  "retell": "Listerine was a forty-year-old germ killer that anyone could buy. Its maker began to run sad stories about people turned away for bad breath that no friend would tell them about, and called it halitosis. The liquid did not change, and the maker's yearly earnings went from $100,000 to over $4 million. I am asked why so many more people bought it.",
+  "retell": "Listerine was a germ killer that sold modestly. New ads told sad stories of people whose breath was bad and whom nobody told. The liquid was the same, and earnings went up forty times. Why did more people buy it?",
   "guessed": [
-   "That people began to fear that they had bad breath and did not know it"
+   "That the ads were the only thing that changed; the price and the number of stores are not spoken of."
   ],
   "could_be": [
-   "The ads made people afraid that their own breath was bad and that nobody would tell them",
-   "The ads taught them a new use for it",
-   "The medical word made it sound like an illness that needed a cure"
+   "The ads made people afraid that their own breath was bad and that nobody would say so.",
+   "People learned a use for it that they had not known.",
+   "It got cheaper or was sold in more stores (the stem does not rule it out in so many words)."
   ],
   "fits": {
-   "They had been sold a better liquid than before": "no, because the liquid stayed the same",
-   "They had been given something new to worry about": "could be, and it is the only one that fits (my pick)",
-   "They had caught a new sickness, halitosis": "no, because it was only an old word for bad breath",
-   "They had been told at last that it killed germs": "no, because it was already known as a germ killer, and the new ads were about breath"
+   "They thought that it had been made stronger": "no, because the stem says that the liquid stayed the same, and no ad said that it was stronger",
+   "They had been given something new to worry about": "could be, and it fits",
+   "They thought that a doctor had ordered it": "could be, unless the medical word was only used to name the bad breath; no doctor is in the ads",
+   "They hoped to live as the rich young man did": "no, because in the ad he is the one who is turned away"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
  },
- "1ddf7649ed": {
-  "retell": "British supermarkets took candy and chips away from the racks by the checkout, but still sold them elsewhere in the store. At once people took home about a sixth fewer small packs. I am asked what this shows about the racks.",
+ "1f813fe7f0": {
+  "retell": "Two stores both say that they are cheaper. Kim compares only the ten lowest prices at each and decides that the first store will be cheaper for her mother's long list. Can she be sure?",
   "guessed": [
-   "That most of those who stopped buying had not planned to buy; I worked that out from the fact that they could still have found the candy"
+   "That the ten cheapest things are not the things on the list."
   ],
   "could_be": [
-   "They had been getting people to buy candy that they had not come in for"
+   "No: the list has other things on it, and those may cost more at the first store.",
+   "No: a store may cut a few prices to look cheap.",
+   "No: the ten may not be the same things at both."
   ],
   "fits": {
-   "Selling candy to people who had come for other things": "could be, and it is the only one that fits (my pick)",
-   "Keeping candy where the workers could watch over it": "no, because nothing is said about theft or watching",
-   "Making room on the shelves for the bigger packs": "no, because the packs that were sold less were the small ones by the checkout, and nothing is said about bigger ones",
-   "Saving a walk for people who had come for candy": "no, because people who had come for candy could still find it in the same store and would not have bought less"
+   "No, since the two tens may be for different things": "could be, and it fits: ten cheap things at one store need not be the ten at the other, or on the list",
+   "No, since a low price is the sign of a poor brand": "no, because both stores carry every brand",
+   "Yes, since its lowest prices are the lower ones": "no, because the list is more than the ten lowest",
+   "Yes, since ten prices are enough to judge by": "no, because the ten were not picked from the list"
+  },
+  "left_asking": "Even if the two tens were the same ten things, what about the rest of the long list? That is the bigger reason why Kim cannot be sure, and the answer gives only the smaller one. It is still true, and it is the only one that fits.",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "f113f87de8": {
+  "retell": "Researchers asked shoppers what the thing they had just put in the cart cost. Most did not know, and most of those who had picked a sale item did not know that it was on sale. What did the lower price do for them?",
+  "guessed": [
+   "Whether the question is about their purse (they paid less anyway) or about their choice (it had not made them pick it). 'Done for them' can mean either.",
+   "Whether they pay the sale price without doing anything ('for everyone' says so)."
+  ],
+  "could_be": [
+   "It saved them money without their knowing it.",
+   "It had not made them buy it; they would have picked it anyway.",
+   "Nothing."
+  ],
+  "fits": {
+   "It saved them money, but it was not why they bought": "could be, and it fits: they paid less and did not know it",
+   "It saved them money, and it was why they bought": "no, because they did not know that the price had been cut",
+   "It saved them nothing, and it was not why they bought": "no, because everyone paid the lower price",
+   "It saved them nothing, but it was why they bought": "no, on both counts"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "cda0536d7e": {
+  "retell": "Mrs. Park always buys rice for $10. Today rice is $8, and she also buys a $25 waffle maker that she had never thought worth $40. She says that she saved $17. Without the sale, would she have more money now or less?",
+  "guessed": [
+   "That she would not have bought the waffle maker at $40; the stem says so nearly outright."
+  ],
+  "could_be": [
+   "More: $10 spent and not $33."
+  ],
+  "fits": {
+   "Just as much, since she spent what the sale saved her": "no, because she would not have spent the $25 at all",
+   "More, since she would have bought the rice alone": "could be, and it fits: $10 spent and not $33",
+   "Less, since the rice would have cost two dollars more": "no, because the $2 is far less than the $25",
+   "Less, since both things would have cost her more": "no, because she would not have bought the waffle maker at $40"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "aaa14940d6": {
+  "retell": "Sea-Monkeys ads show a smiling family with crowns, but brine shrimp eggs come. Small print says in hard words that the drawing is not what the animals look like. How does that line help the seller?",
+  "guessed": [],
+  "could_be": [
+   "If anyone complains that he was fooled, the seller can say that the ad told him so.",
+   "It lets him look honest while the children do not understand it."
+  ],
+  "fits": {
+   "He could keep others from copying his drawing": "no, because the line says nothing about copying",
+   "He could say that his ad had told the truth": "could be, and it fits: the ad did say so, in words few could read",
+   "He could be sure that buyers knew what would come": "no, because the stem says that few children know the words",
+   "He could show that scientists liked his animals": "no, because using a scientist's word does not show that scientists like it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "6a5ed1d209": {
+  "retell": "British supermarkets moved candy and chips away from the checkout but still sold them. At once people took home a sixth less. What had the racks been doing?",
+  "guessed": [],
+  "could_be": [
+   "Making people buy things that they had not come for while they waited.",
+   "Reminding people of candy they had forgotten."
+  ],
+  "fits": {
+   "Selling candy to people who had come for other things": "could be, and it fits: they stopped buying when it was out of sight",
+   "Saving a walk for people who had come for candy": "no, because those people would have walked to the shelf and bought it anyway",
+   "Keeping candy where the workers could watch over it": "no, because that would not make people buy more",
+   "Making room on the shelves for the bigger packs": "no, because that would not make people buy more"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "caae438f0e": {
+  "retell": "Sea-Monkeys ads show a smiling family with crowns, but brine shrimp eggs come. Small print says in hard words that the drawing is not what the animals look like. How does that line help the seller?",
+  "guessed": [],
+  "could_be": [
+   "If anyone complains that he was fooled, the seller can say that the ad told him so.",
+   "It lets him look honest while the children do not understand it."
+  ],
+  "fits": {
+   "He could keep others from copying his drawing": "no, because the line says nothing about copying",
+   "He could say that his ad had told the truth": "could be, and it fits: the ad did say so, in words few could read",
+   "He could be sure that buyers knew what would come": "no, because the stem says that few children know the words",
+   "He could show that scientists liked his animals": "no, because using a scientist's word does not show that scientists like it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  }
 }

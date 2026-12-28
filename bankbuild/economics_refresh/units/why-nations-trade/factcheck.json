@@ -1,0 +1,380 @@
+{
+ "unit": "why-nations-trade",
+ "questions": {
+  "a4cae0646b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the ships took hardly anything from the farmer, since Chinese cherries are mainly harvested in May and June and Chile's arrive in the Chinese winter",
+     "result": "ok",
+     "source": "https://www.sixthtone.com/news/1018100"
+    },
+    {
+     "claim": "Farmers in China grow great amounts of cherries (650,000 tons forecast for April 2022 to March 2023)",
+     "result": "ok",
+     "source": "https://www.fas.usda.gov/data/china-stone-fruit-annual-7"
+    },
+    {
+     "claim": "Most of Chile's cherries reach China between December and February (nearly 90 percent)",
+     "result": "ok",
+     "source": "https://www.producereport.com/article/china-sees-continued-growth-cherry-production-imports"
+    },
+    {
+     "claim": "In the winter of 2022 to 2023 SHIPS brought China more than 350,000 tons of fresh cherries from Chile",
+     "result": "uncertain",
+     "source": "https://www.radioagricultura.cl/programas/el-agro/exportaciones-de-cerezas-chilenas-cierran-con-nuevo-record-en-volumen_20230410/",
+     "note": "The tonnage is right for all cherries sent, not for those that went by ship. Chile's growers count 364,314 tons to China for the whole season (fruitnet and Radio Agricultura, April 2023). The early fruit goes by plane: 16,738 tons had gone by air to all countries by the middle of December 2022 (https://www.mundomaritimo.cl/noticias/se-han-embarcado-216383-toneladas-de-cereza-chilena-en-la-campana-2022-2023-un-alza-del-122), and only 14,300 tons by air to China would put the ships under 350,000. Worked with the shares found, the ships carried between about 339,000 and 356,000 tons. FIX: 'In the winter of 2022 to 2023, China bought more than 350,000 tons of fresh cherries from Chile. Nearly all of them came by ship, most between December and February.' The rest of the question can stand."
+    },
+    {
+     "claim": "Wrong choices 'nearly as much' (only so many cherries; money only once) are false: he has no fruit to sell in those months. Some glasshouse fruit from Dalian comes in small amounts as early as January or February, and most from late March, which 'most are picked in May and June' and 'hardly anything' allow for",
+     "result": "ok",
+     "source": "https://www.freshplaza.com/north-america/article/9201520/dalian-cherries-enter-chinese-market/"
+    },
+    {
+     "claim": "Wrong choice 'shoppers like fruit from home better' is false: Chile's cherries fill the shelves at the Chinese New Year",
+     "result": "ok",
+     "source": "https://www.sixthtone.com/news/1018100"
+    },
+    {
+     "claim": "Context: fresh cherries do not keep from June to January (2 to 6 weeks in cold storage)",
+     "result": "ok",
+     "source": "https://treefruit.wsu.edu/article/comparing-map-bags-and-controlled-atmosphere-storage-to-maintain-sweet-cherry-quality/"
+    }
+   ]
+  },
+  "97e5005066": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Smith (1776, Book IV, ch. 2): good grapes can be raised in Scotland with glasses, hotbeds and hot walls, and very good wine made at about thirty times the expense of foreign wine",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=27"
+    },
+    {
+     "claim": "Key: the same work could buy far more wine: 'better buy it of them with some part of the produce of our own industry'; the law turns industry 'from a more to a less advantageous employment', and the year's produce 'must necessarily be diminished'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=27"
+    },
+    {
+     "claim": "Wrong choices (luxury; the money goes to a few owners; little work afterward) are not Smith's reasons: he names none of them in the chapter",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=27"
+    },
+    {
+     "claim": "Context: he asked whether such a law would be reasonable and spoke of 'a manifest absurdity' in turning thirty times more capital and industry to it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=27"
+    },
+    {
+     "claim": "Adam Smith was a Scot; The Wealth of Nations came out in 1776",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Adam_Smith"
+    }
+   ]
+  },
+  "eae9218216": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: cheap electricity from its rivers draws the aluminum makers to Iceland",
+     "result": "ok",
+     "source": "https://www.alcircle.com/news/iceland-imports-about-1-65-million-tonnes-of-alumina-to-feed-its-smelters-australia-tops-the-exporter-list-28278"
+    },
+    {
+     "claim": "Three plants (Alcoa Fjardaal, Rio Tinto's ISAL, Nordural); Nordural's line that stopped after a fault was started again in April 2026: https://www.miningweekly.com/article/century-aluminum-restarts-two-thirds-of-iceland-based-aluminium-smelter-2026-04-24",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Economy_of_Iceland"
+    },
+    {
+     "claim": "The powder is brought in by ship, some of it from Australia (first supplier in 2016 and again in 2023: $219 million of $581 million)",
+     "result": "ok",
+     "source": "https://oec.world/profile/bilateral-product/aluminium-oxide/reporter/isl"
+    },
+    {
+     "claim": "The powder is dissolved in a melted bath at about 950 degrees C and the metal is won by a strong current; plants are built where power is cheap",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aluminium_smelting"
+    },
+    {
+     "claim": "Germany is a large buyer (second in 2023, $439 million of $2.25 billion; the Netherlands is first)",
+     "result": "ok",
+     "source": "https://oec.world/profile/bilateral-product/raw-aluminium/reporter/isl"
+    },
+    {
+     "claim": "Wages are among the highest in the world (second of 28 OECD countries for 2020; first by weekly pay in 2022), so 'must take whatever work comes' is false",
+     "result": "ok",
+     "source": "https://www.visualcapitalist.com/cp/hours-worked-vs-salaries-in-oecd-countries/"
+    },
+    {
+     "claim": "Wrong choices on ice and on harbors halfway are false: the bath must be kept hot, and Iceland is not on the way from Australia to Germany",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aluminium_smelting"
+    },
+    {
+     "claim": "Context: about two thirds of Iceland's electricity goes to the plants (12,490 of 18,958 GWh in 2019 = 66 percent)",
+     "result": "ok",
+     "source": "https://rafhladan.is/bitstream/handle/10802/29150/OS-2020-T013-01.pdf?sequence=1"
+    },
+    {
+     "claim": "Context: no cable joins Iceland's grid to another country's; about 70 percent of its power is from rivers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Electricity_sector_in_Iceland"
+    },
+    {
+     "claim": "Context: Iceland buys grain and fruit abroad because its climate leaves little farmland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Economy_of_Iceland"
+    }
+   ]
+  },
+  "7847327e78": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Norway sells cod to Spain (Spain is its largest market for skrei, the winter cod)",
+     "result": "ok",
+     "source": "https://en.seafood.no/countrypages/spain/"
+    },
+    {
+     "claim": "Norway buys oranges from Spain (Spain is its first supplier of citrus fruit)",
+     "result": "ok",
+     "source": "https://oec.world/profile/bilateral-product/citrus/reporter/nor"
+    },
+    {
+     "claim": "Key: the two countries have less fish AND fewer oranges between them",
+     "result": "uncertain",
+     "source": "https://www.econlib.org/library/Enc/FreeTrade.html",
+     "note": "True when about as many change jobs in one country as in the other, but the stem says only 'some Norwegians' and 'some Spaniards'. Worked example: a Norwegian catches 10 loads of cod where a Spaniard catches 3, and a Spaniard picks 10 loads of oranges where a Norwegian picks 2. If 1,000 change in each country, fish falls by 7,000 and oranges by 8,000: the key. If 1,000 Norwegians change and only 100 Spaniards, fish falls and oranges RISE by 1,000, which makes the wrong choice 'Less fish, but more oranges' right; if 100 Norwegians and 1,000 Spaniards change, 'More fish, but fewer oranges' is right. FIX: give both the same number: 'A thousand Norwegians leave their boats to grow oranges in heated glasshouses, and a thousand Spaniards leave their orange trees to fish in cold seas far away.' Then only the key can be true."
+    },
+    {
+     "claim": "Wrong choice 'as much fish and as many oranges' is false: the same number work, each at the job he does worse",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/FreeTrade.html"
+    }
+   ]
+  },
+  "8d4e83e5f9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Steven Landsburg, an American economist, The Armchair Economist, 1993",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Steven_Landsburg"
+    },
+    {
+     "claim": "He wrote of two ways to make cars in America: 'One is to manufacture them in Detroit, and the other is to grow them in Iowa', and of ships that 'reappear with Toyotas on them' (his crop is wheat; the stem says 'a crop')",
+     "result": "ok",
+     "source": "https://nicspaull.com/2012/04/07/the-iowa-car-crop/"
+    },
+    {
+     "claim": "Key: keeping out Japan's cars hurts Iowa's farmers: 'A tax or a ban on \"imported\" automobiles is a tax or a ban on Iowa-grown automobiles'; protecting Detroit 'must damage Iowa farmers'",
+     "result": "ok",
+     "source": "https://nicspaull.com/2012/04/07/the-iowa-car-crop/"
+    },
+    {
+     "claim": "Wrong choices (as much; more) go against what he wrote",
+     "result": "ok",
+     "source": "https://nicspaull.com/2012/04/07/the-iowa-car-crop/"
+    },
+    {
+     "claim": "Context: Japan buys American corn and soybeans, Iowa's among them, with what it earns from Americans",
+     "result": "ok",
+     "source": "https://fee.org/articles/growing-toyotas-manufacturing-soybeans/"
+    }
+   ]
+  },
+  "b1cf75032d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "In 2021 Swiss makers sold about seven tenths of their chocolate abroad (139,209 of 197,100 tons = 70.6 percent)",
+     "result": "ok",
+     "source": "https://www.chocosuisse.ch/publicassets/CHOCOSUISSE/Dateien/Unterrichtsmaterial/Bulletin/Chocosuisse-Bulletin-2024_eng_fuer-PDF_neu.pdf"
+    },
+    {
+     "claim": "They had sold more two years before (2019: about 200,000 tons; 147,600 exported at 73.7 percent of the total = 200,270)",
+     "result": "ok",
+     "source": "https://www.chocosuisse.ch/en/beitrag/eintrag-1-1"
+    },
+    {
+     "claim": "About two of every five pounds eaten in Switzerland in 2021 were imported (4.7 of 11.3 kg a head; 'around 42%')",
+     "result": "ok",
+     "source": "https://www.chocosuisse.ch/en/beitrag/schweizer-schokolade-2021-auf-erholungskurs-aber-noch-unter-vorkrisen-niveau"
+    },
+    {
+     "claim": "Key: shoppers chose by taste and price: a free purchase, and the trade body says that foreign makers have a cost advantage from the sugar rules",
+     "result": "ok",
+     "source": "https://www.chocosuisse.ch/en/beitrag/schweizer-schokolade-2021-auf-erholungskurs-aber-noch-unter-vorkrisen-niveau"
+    },
+    {
+     "claim": "Wrong choice 'ran short at home' is false: sales at home rose 6.6 percent and output was under that of 2019",
+     "result": "ok",
+     "source": "https://www.chocosuisse.ch/en/beitrag/schweizer-schokolade-2021-auf-erholungskurs-aber-noch-unter-vorkrisen-niveau"
+    },
+    {
+     "claim": "Wrong choices 'better than the Swiss' and 'only if the Swiss buy theirs' are false: exports rose 10.8 percent that year, and no such bargain is in any source",
+     "result": "ok",
+     "source": "https://www.chocosuisse.ch/en/beitrag/schweizer-schokolade-2021-auf-erholungskurs-aber-noch-unter-vorkrisen-niveau"
+    },
+    {
+     "claim": "Context: a bar from Belgium sold in Switzerland (Belgium is among its five largest suppliers; Germany is first)",
+     "result": "ok",
+     "source": "https://oec.world/profile/bilateral-product/chocolate/reporter/che"
+    }
+   ]
+  },
+  "1dc350cc5a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The 2010 Toyota Camry was built at Georgetown, Kentucky (and at Lafayette, Indiana; the stem says only where this one was built)",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/the-top-american-made-cars-are-japanese"
+    },
+    {
+     "claim": "The Ford Fusion of 2010 was built at Hermosillo, Mexico",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ford_Fusion_(Americas)"
+    },
+    {
+     "claim": "Both cars have some parts from other countries",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/the-top-american-made-cars-are-japanese"
+    },
+    {
+     "claim": "Key: neither sends every dollar to Americans; each wrong choice counts only the workers, the company or the dealer",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/the-top-american-made-cars-are-japanese"
+    },
+    {
+     "claim": "Context: 'The Ford paid workers in Mexico and owners in America'",
+     "result": "uncertain",
+     "source": "https://www.industryweek.com/the-economy/article/21943885/ford-to-pay-first-dividend-in-five-years",
+     "note": "The scene is set in 2010, and Ford paid its owners nothing in that year: it stopped its dividend in September 2006 and paid the next one in March 2012. The profit was the owners', but they were not paid it. FIX: 'The Toyota paid workers in Kentucky, and the profit went to a company in Japan. The Ford paid workers in Mexico, and the profit went to a company in America. The Ford counted as an import, since it was made in another country.' The stem, key and choices can stand."
+    },
+    {
+     "claim": "Context: the Ford counted as an import",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Import"
+    }
+   ]
+  },
+  "eee9094106": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Britain and France fought one war after another in the 1700s (1702-13, 1744-48, 1756-63, 1778-83, 1793-1802), and were at war around 1760",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anglo-French_Wars"
+    },
+    {
+     "claim": "Quotation: 'not only as a man, but as a British subject, I pray for the flourishing commerce of Germany, Spain, Italy, and even France itself' ('Of the Jealousy of Trade', last paragraph)",
+     "result": "ok",
+     "source": "https://davidhume.org/texts/empl2/jt"
+    },
+    {
+     "claim": "Date: the essay appeared late in 1759 or early in 1760 (some date it 1758): 'around 1760' is right",
+     "result": "ok",
+     "source": "https://www.econlib.org/book-chapters/chapter-part-ii-essay-vi-of-the-jealousy-of-trade/"
+    },
+    {
+     "claim": "Many in Britain thought that France's gain was Britain's loss: Hume says that nothing is more usual than to suppose that no trading state can flourish 'but at their expence'",
+     "result": "ok",
+     "source": "https://davidhume.org/texts/empl2/jt"
+    },
+    {
+     "claim": "Key: richer neighbors have more to give for our goods ('the more will be its demands from its industrious neighbours')",
+     "result": "ok",
+     "source": "https://davidhume.org/texts/empl2/jt"
+    },
+    {
+     "claim": "Wrong choices (gold to win in the war; needing less; growing soft) are nowhere in the essay",
+     "result": "ok",
+     "source": "https://davidhume.org/texts/empl2/jt"
+    },
+    {
+     "claim": "Context quotation: 'they will have nothing to give in exchange'",
+     "result": "ok",
+     "source": "https://davidhume.org/texts/empl2/jt"
+    }
+   ]
+  },
+  "c75977c0d9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The iPhone of 2009 cost $178.96 to make: $172.46 for parts and $6.50 for putting it together in China",
+     "result": "ok",
+     "source": "https://bbbfin.blogspot.com/2011/12/how-iphone-widens-us-trade-deficit-with.html"
+    },
+    {
+     "claim": "The trade figures put down the whole $178.96 to China",
+     "result": "ok",
+     "source": "https://chicagopolicyreview.org/?p=617"
+    },
+    {
+     "claim": "Key: most of it paid for parts made in other countries: (172.46 - 48.00) / 178.96 = 69.5 percent went on parts with a named maker, all of them in Japan, South Korea, Germany and the United States",
+     "result": "ok",
+     "source": "https://bbbfin.blogspot.com/2011/12/how-iphone-widens-us-trade-deficit-with.html"
+    },
+    {
+     "claim": "Wrong choice on Apple's profit is false: its margin of about 64 percent came on top of the $178.96",
+     "result": "ok",
+     "source": "https://chicagopolicyreview.org/?p=617"
+    },
+    {
+     "claim": "Wrong choices on China's parts makers and on the voyage are false: the parts were brought into China, and no freight is in the $178.96",
+     "result": "ok",
+     "source": "https://bbbfin.blogspot.com/2011/12/how-iphone-widens-us-trade-deficit-with.html"
+    },
+    {
+     "claim": "Context: who made the screen (Toshiba, Japan), memory (Toshiba, Samsung, Numonyx) and chips (Samsung, Infineon, Broadcom)",
+     "result": "ok",
+     "source": "https://bbbfin.blogspot.com/2011/12/how-iphone-widens-us-trade-deficit-with.html"
+    }
+   ]
+  },
+  "3c59080cec": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Japan's rulers shut out nearly all foreign trade from the 1630s to the 1850s, about two hundred years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sakoku"
+    },
+    {
+     "claim": "From 1859 foreign merchants traded at Yokohama and other open ports: silk and tea went out; cotton cloth, sugar and iron goods came in",
+     "result": "ok",
+     "source": "https://visualizingcultures.mit.edu/yokohama/yb_essay04.html"
+    },
+    {
+     "claim": "They paid in silver (Mexican silver dollars)",
+     "result": "ok",
+     "source": "https://www.coinbooks.org/v21/esylum_v21n01a26.html"
+    },
+    {
+     "claim": "Two economists (Bernhofen and Brown, 2005): at most 'about 8 to 9 percent of Japan's GDP'; one twelfth is 8.3 percent, and 8 to 9 percent of a year is 29 to 33 days",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:aea:aecrev:v:95:y:2005:i:1:p:208-225"
+    },
+    {
+     "claim": "Key: the gain lay in what Japan bought; they measure the income Japan would have needed to afford what it could consume with trade",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:aea:aecrev:v:95:y:2005:i:1:p:208-225"
+    },
+    {
+     "claim": "Wrong choices (silver, work, the silk and tea sold) are not things that people in Japan ate, wore or used through trade; the study counts goods consumed",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:aea:aecrev:v:95:y:2005:i:1:p:208-225"
+    },
+    {
+     "claim": "Context: 'Nobody can eat silver or wear it.'",
+     "result": "error",
+     "source": "https://collections.vam.ac.uk/item/O119586",
+     "note": "People do wear silver, and women in Japan did so in these very years: the Victoria and Albert Museum has a Japanese woman's hairpin of silver and lacquer, made between 1850 and 1900. The line also gives a player who chose the silver a fair answer back, since the stem counts what people 'wear and use'. FIX: 'Silver feeds nobody and keeps nobody warm.' The rest of the context, the stem and the key can stand."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is false. Four small repairs: the cherry tonnage 'by ship' (a4cae0646b), the same number of movers in each country (7847327e78), 'owners in America' in the context (1dc350cc5a), 'or wear it' in the context (3c59080cec). Read only as search extracts, because the page would not open or was not opened: the OEC trade pages, the Chocosuisse bulletin's tonnages, the Icelandic energy table, the Norwegian Seafood Council page and the restart of Iceland's third plant. The iPhone figures come from a copy of the paper's table and two summaries, not the paper itself. In a later essay Bernhofen and Brown put Japan's gain at about 7 percent (https://microeconomicinsights.org/?p=1555); the stem gives the figure of their 2005 paper, and it is true of that paper."
+}

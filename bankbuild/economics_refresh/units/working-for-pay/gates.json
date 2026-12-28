@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "8c859f3f34": {
@@ -36,19 +36,21 @@
    ],
    "flag": []
   },
-  "e0fa5ce771": {
+  "97be2ee513": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(91>60)"
+    "voice: too_long(96>60)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): car"
+   ]
   },
-  "ea6f29645b": {
+  "80e9c747ca": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(89>60)"
+    "voice: too_long(92>60)"
    ],
    "flag": []
   },
@@ -60,17 +62,17 @@
    ],
    "flag": []
   },
-  "f800052cff": {
+  "574b3a4573": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(73>60)"
+    "voice: too_long(90>60)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): mik, peopl"
+    "root_echo: only the key shares with the stem the word root(s): mik"
    ]
   },
-  "1488e566ba": {
+  "bbb3ef9b3a": {
    "fail": [],
    "warn": [],
    "info": [
@@ -84,7 +86,9 @@
    "info": [
     "voice: too_long(67>60)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): work"
+   ]
   }
  },
  "n_fail": 0
