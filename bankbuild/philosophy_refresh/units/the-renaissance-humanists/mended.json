@@ -1,40 +1,4 @@
 {
- "f9b50d13c7": {
-  "first": {
-   "question": "One Renaissance thinker wrote a speech in which God tells Adam, the first man, why he was made unlike every other creature: 'We have made you a creature neither of heaven nor of earth, neither mortal nor immortal, in order that you may, as the free and proud shaper of your own being, fashion yourself in the form you may prefer.' Who wrote it?",
-   "answer": "Pico della Mirandola",
-   "choices": [
-    "Marsilio Ficino",
-    "Pico della Mirandola",
-    "Petrarch",
-    "Desiderius Erasmus"
-   ],
-   "context": "Giovanni Pico della Mirandola wrote it in 1486 for the speech that was to open his great debate in Rome; the pope stopped the debate, so the speech was never given, and the title it is known by, the Oration on the Dignity of Man, was added after his death. God goes on to tell Adam that he may sink to the brutish forms of life or, by his own decision, rise to the divine."
-  },
-  "first_hash": "467075c9ab",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "467075c9ab",
-    "was": {
-     "question": "One Renaissance thinker wrote a speech in which God tells Adam, the first man, why he was made unlike every other creature: 'We have made you a creature neither of heaven nor of earth, neither mortal nor immortal, in order that you may, as the free and proud shaper of your own being, fashion yourself in the form you may prefer.' Who wrote it?",
-     "answer": "Pico della Mirandola",
-     "choices": [
-      "Marsilio Ficino",
-      "Pico della Mirandola",
-      "Petrarch",
-      "Desiderius Erasmus"
-     ],
-     "context": "Giovanni Pico della Mirandola wrote it in 1486 for the speech that was to open his great debate in Rome; the pope stopped the debate, so the speech was never given, and the title it is known by, the Oration on the Dignity of Man, was added after his death. God goes on to tell Adam that he may sink to the brutish forms of life or, by his own decision, rise to the divine."
-    },
-    "why": "Nothing told who the man was, so any Renaissance thinker fitted: gave his land, year, studies and early death, and the scene that explains \"neither of heaven nor of earth\". Left out the 900 theses and his age then, which the sibling on the debate gives with his name."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Ficino, Erasmus and Petrarch are Renaissance thinkers too, and the stem tells nothing of the man. Say that he was an Italian count of twenty-three who in 1486 offered to defend 900 ideas from every people and faith against all comers in Rome, and wrote this speech to open the debate."
-  }
- },
  "ebba2eb10f": {
   "first": {
    "question": "Four men in Venice who admired Aristotle and his Arab commentator Averroes ruled, after a dinner, that a famous Italian writer was a good man but a scholar of little merit. He answered them in a book, writing: 'It is better to will the good than to know the truth.' Who was he?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the time (the 1360s) and who he was: a poet crowned at Rome who loved Cicero, hunted for lost Latin books and said little for Aristotle. Without that, Boccaccio, or Ficino the lover of Plato, fits the story just as well."
+  },
+  "check": {
+   "of": "7dee49565939",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/in.ernet.dli.2015.191223/2015.191223.The-Renaissance-Philosophy-Of-Man_djvu.txt",
+    "https://en.wikipedia.org/wiki/Petrarch"
+   ]
   }
  },
  "9feb9124b2": {
@@ -105,6 +79,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Without the passage, thanking God or entering a monastery fits as well. Give what he read: that people go to wonder at high mountains, the sea and the stars, and pay no heed to themselves."
+  },
+  "check": {
+   "of": "3a8c536f27ab",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://sourcebooks.fordham.edu/source/petrarch-ventoux.asp"
+   ]
   }
  },
  "ca0dd6ae4d": {
@@ -141,6 +124,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A list of names with four bare lines. Say who Petrarch was: an Italian poet of the 1300s who loved Cicero and the Roman writers, and who said that it is better to love the good than only to know what it is. Say that the judgment is about Aristotle's book on virtue."
+  },
+  "check": {
+   "of": "2246228987cd",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/in.ernet.dli.2015.191223/2015.191223.The-Renaissance-Philosophy-Of-Man_djvu.txt",
+    "https://plato.stanford.edu/entries/luther/"
+   ]
   }
  },
  "99ade6b383": {
@@ -177,6 +170,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what Cosimo wanted (all of Plato, in the language that scholars could read) and whether Ficino finished. Without that, a handful of dialogues fits. 'What did Ficino make of them?' can also mean what he thought of them; ask what he produced from them."
+  },
+  "check": {
+   "of": "871cda81331b",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/ficino/",
+    "https://en.wikipedia.org/wiki/Marsilio_Ficino"
+   ]
   }
  },
  "104818d823": {
@@ -213,6 +216,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the phrase meant (a love that climbs from a beautiful person to beauty itself and to God) and give the man's work: he put all of Plato's dialogues into Latin at Florence for the Medici and wrote a book on the Symposium. Bruni and Pico both fit the stem as it is."
+  },
+  "check": {
+   "of": "b962c81f960c",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marsilio_Ficino",
+    "https://plato.stanford.edu/entries/ficino/"
+   ]
   }
  },
  "f66c489c9f": {
@@ -249,78 +262,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place Ficino: a priest of Florence in the 1400s who joined Plato to the Christian faith, in a book written to prove something about the soul. Say that he held that nature gives no longing without an end that can be reached; without this, rebirth in body after body fits a pilgrim too."
-  }
- },
- "6ad22f0169": {
-  "first": {
-   "question": "Giovanni Pico della Mirandola, at 23, printed 900 theses drawn from dozens of authorities, ancient and medieval, Christian, Muslim and Jewish, Platonist and Aristotelian. He offered to pay the travel costs of any scholar who came to Rome to debate them with him. What did he hope the debate would show?",
-   "answer": "That all the schools shared in one truth and could be brought to agree",
-   "choices": [
-    "That every argument meets an equal one, so judgment must be held back",
-    "That a thing can be true in philosophy and yet false in faith",
-    "That Plato stood above the rest, though Aristotle drew the bigger crowd",
-    "That all the schools shared in one truth and could be brought to agree"
-   ],
-   "context": "Pico sought a harmony he saw beneath the quarrels of the schools, above all between Plato and Aristotle. Pope Innocent VIII halted the debate, and in 1487 the pope condemned all 900 theses; holding back judgment was the ancient sceptics' way, the 'double truth' was a charge laid against some Paris masters, and Plato above Aristotle was Petrarch's ranking."
   },
-  "first_hash": "5af84af5dd",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5af84af5dd",
-    "was": {
-     "question": "Giovanni Pico della Mirandola, at 23, printed 900 theses drawn from dozens of authorities, ancient and medieval, Christian, Muslim and Jewish, Platonist and Aristotelian. He offered to pay the travel costs of any scholar who came to Rome to debate them with him. What did he hope the debate would show?",
-     "answer": "That all the schools shared in one truth and could be brought to agree",
-     "choices": [
-      "That every argument meets an equal one, so judgment must be held back",
-      "That a thing can be true in philosophy and yet false in faith",
-      "That Plato stood above the rest, though Aristotle drew the bigger crowd",
-      "That all the schools shared in one truth and could be brought to agree"
-     ],
-     "context": "Pico sought a harmony he saw beneath the quarrels of the schools, above all between Plato and Aristotle. Pope Innocent VIII halted the debate, and in 1487 the pope condemned all 900 theses; holding back judgment was the ancient sceptics' way, the 'double truth' was a charge laid against some Paris masters, and Plato above Aristotle was Petrarch's ranking."
-    },
-    "why": "No place or year, no word on what a thesis was or why he gathered from every side, so a doubter fitted: added them, with his own reason (truth shines clearer from many side by side), and in the context how such different teachers could agree. Swapped the double truth, which nothing in the scene touched, for the claim that Christians alone had the truth."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Give the place and time (Italy, 1486) and say what drew him to so many sources. A doubter might also gather arguments from every side to show that none wins, so say that he thought that each of these teachers had seen something true."
-  }
- },
- "e64656636d": {
-  "first": {
-   "question": "Petrarch is called the father of humanism. The humanist teachers who followed him in Italy built their schooling on reading the classics of Greece and Rome. What kind of people did they hope such schooling would make?",
-   "answer": "Citizens who could speak and write well, and lead others to virtue",
-   "choices": [
-    "Masters of logic, able to win any formal dispute in the universities",
-    "Lawyers who knew every rule of church law and of old Roman law",
-    "Citizens who could speak and write well, and lead others to virtue",
-    "Monks who would leave the world to pray and copy old books by hand"
-   ],
-   "context": "The humanists' studies were grammar, rhetoric, poetry, history and moral philosophy, and they left out the logic at the heart of the universities; they hoped for citizens able to speak and write with eloquence and to persuade others to virtuous and prudent actions. Copying books was a monk's duty in the monasteries where many of those classics had survived, and Petrarch himself spent seven years studying law to please his father, and gave it up once he was free to."
-  },
-  "first_hash": "a3ca40ed70",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a3ca40ed70",
-    "was": {
-     "question": "Petrarch is called the father of humanism. The humanist teachers who followed him in Italy built their schooling on reading the classics of Greece and Rome. What kind of people did they hope such schooling would make?",
-     "answer": "Citizens who could speak and write well, and lead others to virtue",
-     "choices": [
-      "Masters of logic, able to win any formal dispute in the universities",
-      "Lawyers who knew every rule of church law and of old Roman law",
-      "Citizens who could speak and write well, and lead others to virtue",
-      "Monks who would leave the world to pray and copy old books by hand"
-     ],
-     "context": "The humanists' studies were grammar, rhetoric, poetry, history and moral philosophy, and they left out the logic at the heart of the universities; they hoped for citizens able to speak and write with eloquence and to persuade others to virtuous and prudent actions. Copying books was a monk's duty in the monasteries where many of those classics had survived, and Petrarch himself spent seven years studying law to please his father, and gave it up once he was free to."
-    },
-    "why": "No time, no word of what the new teachers were turning from or whom they admired: told the old schooling, the new reading and Cicero as the model. The dead monks gave way to scholars who shun public life, which Cicero's example rules out."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say when (Italy, the 1300s and 1400s), and what they were turning from: university schooling built on dry drills in logic, or training for the law and the Church. Say that they loved the orators and poets of Rome. Then the four kinds of people can be told apart."
+  "check": {
+   "of": "2817240bf96e",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Platonic_Theology_(Ficino)",
+    "https://plato.stanford.edu/entries/ficino/"
+   ]
   }
  },
  "bd8c0233a3": {
@@ -357,6 +308,231 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who Augustine was (a Christian saint, dead some 900 years, who had written of his own struggle with desire) and when Petrarch lived (Italy, the 1300s). The answer rests on knowing that a saint is doing the asking."
+  },
+  "check": {
+   "of": "6b64d60ac641",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/49450/49450-h/49450-h.htm"
+   ]
+  }
+ },
+ "b9ea82173b": {
+  "first": {
+   "question": "One Renaissance thinker wrote a speech in which God tells Adam, the first man, why he was made unlike every other creature: 'We have made you a creature neither of heaven nor of earth, neither mortal nor immortal, in order that you may, as the free and proud shaper of your own being, fashion yourself in the form you may prefer.' Who wrote it?",
+   "answer": "Pico della Mirandola",
+   "choices": [
+    "Marsilio Ficino",
+    "Pico della Mirandola",
+    "Petrarch",
+    "Desiderius Erasmus"
+   ],
+   "context": "Giovanni Pico della Mirandola wrote it in 1486 for the speech that was to open his great debate in Rome; the pope stopped the debate, so the speech was never given, and the title it is known by, the Oration on the Dignity of Man, was added after his death. God goes on to tell Adam that he may sink to the brutish forms of life or, by his own decision, rise to the divine."
+  },
+  "first_hash": "467075c9ab",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "467075c9ab",
+    "was": {
+     "question": "One Renaissance thinker wrote a speech in which God tells Adam, the first man, why he was made unlike every other creature: 'We have made you a creature neither of heaven nor of earth, neither mortal nor immortal, in order that you may, as the free and proud shaper of your own being, fashion yourself in the form you may prefer.' Who wrote it?",
+     "answer": "Pico della Mirandola",
+     "choices": [
+      "Marsilio Ficino",
+      "Pico della Mirandola",
+      "Petrarch",
+      "Desiderius Erasmus"
+     ],
+     "context": "Giovanni Pico della Mirandola wrote it in 1486 for the speech that was to open his great debate in Rome; the pope stopped the debate, so the speech was never given, and the title it is known by, the Oration on the Dignity of Man, was added after his death. God goes on to tell Adam that he may sink to the brutish forms of life or, by his own decision, rise to the divine."
+    },
+    "why": "Nothing told who the man was, so any Renaissance thinker fitted: gave his land, year, studies and early death, and the scene that explains \"neither of heaven nor of earth\". Left out the 900 theses and his age then, which the sibling on the debate gives with his name."
+   },
+   {
+    "round": "q21",
+    "from": "f9b50d13c7",
+    "was": {
+     "question": "A young Italian scholar studied with a Jewish philosopher as well as with Christians, learned Hebrew and some Arabic, and was dead at 31. In 1486 he wrote a speech on why nothing in the world is more marvelous than man. In it God has already filled every place, from the angels down to the worms, when he comes to make Adam, the first man. He tells Adam: \"We have made you a creature neither of heaven nor of earth, neither mortal nor immortal, in order that you may, as the free and proud shaper of your own being, fashion yourself in the form you may prefer.\" Who wrote the speech?",
+     "answer": "Pico della Mirandola",
+     "choices": [
+      "Marsilio Ficino",
+      "Pico della Mirandola",
+      "Petrarch",
+      "Desiderius Erasmus"
+     ],
+     "context": "Giovanni Pico della Mirandola wrote it to open a great debate that he had planned in Rome. The pope stopped the debate, so the speech was never given, and the title it is known by, the Oration on the Dignity of Man, was added after his death. God goes on to tell Adam that he may sink to the brutish forms of life or, by his own decision, rise to the divine. Ficino was past fifty in 1486, Petrarch had died in 1374, and Erasmus came from Rotterdam, not Italy."
+    },
+    "why": "SEP: \"possibly\" some Arabic"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Ficino, Erasmus and Petrarch are Renaissance thinkers too, and the stem tells nothing of the man. Say that he was an Italian count of twenty-three who in 1486 offered to defend 900 ideas from every people and faith against all comers in Rome, and wrote this speech to open the debate."
+  },
+  "check": {
+   "of": "e8a6ee089348",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "http://bactra.org/Mirandola/",
+    "https://plato.stanford.edu/entries/pico-della-mirandola/",
+    "https://en.wikipedia.org/wiki/Oration_on_the_Dignity_of_Man"
+   ],
+   "note": "The Stanford Encyclopedia gives him \"a little Hebrew, Aramaic and possibly Arabic\", so how much Arabic he learned is in doubt; that he studied it is not.",
+   "fix": [
+    [
+     "learned Hebrew and some Arabic",
+     "set out to learn Hebrew and Arabic",
+     "SEP: \"possibly\" some Arabic"
+    ]
+   ]
+  }
+ },
+ "040c661aa3": {
+  "first": {
+   "question": "Giovanni Pico della Mirandola, at 23, printed 900 theses drawn from dozens of authorities, ancient and medieval, Christian, Muslim and Jewish, Platonist and Aristotelian. He offered to pay the travel costs of any scholar who came to Rome to debate them with him. What did he hope the debate would show?",
+   "answer": "That all the schools shared in one truth and could be brought to agree",
+   "choices": [
+    "That every argument meets an equal one, so judgment must be held back",
+    "That a thing can be true in philosophy and yet false in faith",
+    "That Plato stood above the rest, though Aristotle drew the bigger crowd",
+    "That all the schools shared in one truth and could be brought to agree"
+   ],
+   "context": "Pico sought a harmony he saw beneath the quarrels of the schools, above all between Plato and Aristotle. Pope Innocent VIII halted the debate, and in 1487 the pope condemned all 900 theses; holding back judgment was the ancient sceptics' way, the 'double truth' was a charge laid against some Paris masters, and Plato above Aristotle was Petrarch's ranking."
+  },
+  "first_hash": "5af84af5dd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5af84af5dd",
+    "was": {
+     "question": "Giovanni Pico della Mirandola, at 23, printed 900 theses drawn from dozens of authorities, ancient and medieval, Christian, Muslim and Jewish, Platonist and Aristotelian. He offered to pay the travel costs of any scholar who came to Rome to debate them with him. What did he hope the debate would show?",
+     "answer": "That all the schools shared in one truth and could be brought to agree",
+     "choices": [
+      "That every argument meets an equal one, so judgment must be held back",
+      "That a thing can be true in philosophy and yet false in faith",
+      "That Plato stood above the rest, though Aristotle drew the bigger crowd",
+      "That all the schools shared in one truth and could be brought to agree"
+     ],
+     "context": "Pico sought a harmony he saw beneath the quarrels of the schools, above all between Plato and Aristotle. Pope Innocent VIII halted the debate, and in 1487 the pope condemned all 900 theses; holding back judgment was the ancient sceptics' way, the 'double truth' was a charge laid against some Paris masters, and Plato above Aristotle was Petrarch's ranking."
+    },
+    "why": "No place or year, no word on what a thesis was or why he gathered from every side, so a doubter fitted: added them, with his own reason (truth shines clearer from many side by side), and in the context how such different teachers could agree. Swapped the double truth, which nothing in the scene touched, for the claim that Christians alone had the truth."
+   },
+   {
+    "round": "q21",
+    "from": "6ad22f0169",
+    "was": {
+     "question": "Giovanni Pico della Mirandola was 23 when he printed 900 theses, short statements to be defended in debate, at Rome in 1486. He had drawn them from Plato's followers and from Aristotle's, who had long been at odds, and from Christian, Muslim and Jewish thinkers as well. He had studied them all and bound himself to none, he said, for each had something special that no other shared. Set them side by side, he wrote, and the light of truth would shine more clearly. He offered to pay the way of any scholar who would come and debate him there. What did he hope that the debate would show?",
+     "answer": "That all the schools shared in one truth and could be brought to agree",
+     "choices": [
+      "That every argument meets an equal one, so judgment must be held back",
+      "That Christian thinkers alone had found the truth, and the rest were wrong",
+      "That Plato stood above the rest, though Aristotle drew the bigger crowd",
+      "That all the schools shared in one truth and could be brought to agree"
+     ],
+     "context": "Pico believed that the quarrels hid a deeper harmony. Aristotle and Plato, one of his theses says, never truly disagree in meaning, \"even though they seem to disagree in words.\" Pope Innocent VIII halted the debate, and in 1487 he condemned all 900 theses. To hold back judgment because every argument meets an equal one was the way of the ancient sceptics, and it was Petrarch who ranked Plato above Aristotle."
+    },
+    "why": "\"shared\" stands in key alone; American spelling"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give the place and time (Italy, 1486) and say what drew him to so many sources. A doubter might also gather arguments from every side to show that none wins, so say that he thought that each of these teachers had seen something true."
+  },
+  "check": {
+   "of": "868707a3726e",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/pico-della-mirandola/",
+    "http://bactra.org/Mirandola/"
+   ],
+   "fix": [
+    [
+     "that no other shared",
+     "that the others lacked",
+     "\"shared\" stands in key alone"
+    ],
+    [
+     "the ancient sceptics",
+     "the ancient skeptics",
+     "American spelling"
+    ]
+   ]
+  }
+ },
+ "e64656636d": {
+  "first": {
+   "question": "Petrarch is called the father of humanism. The humanist teachers who followed him in Italy built their schooling on reading the classics of Greece and Rome. What kind of people did they hope such schooling would make?",
+   "answer": "Citizens who could speak and write well, and lead others to virtue",
+   "choices": [
+    "Masters of logic, able to win any formal dispute in the universities",
+    "Lawyers who knew every rule of church law and of old Roman law",
+    "Citizens who could speak and write well, and lead others to virtue",
+    "Monks who would leave the world to pray and copy old books by hand"
+   ],
+   "context": "The humanists' studies were grammar, rhetoric, poetry, history and moral philosophy, and they left out the logic at the heart of the universities; they hoped for citizens able to speak and write with eloquence and to persuade others to virtuous and prudent actions. Copying books was a monk's duty in the monasteries where many of those classics had survived, and Petrarch himself spent seven years studying law to please his father, and gave it up once he was free to."
+  },
+  "first_hash": "a3ca40ed70",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a3ca40ed70",
+    "was": {
+     "question": "Petrarch is called the father of humanism. The humanist teachers who followed him in Italy built their schooling on reading the classics of Greece and Rome. What kind of people did they hope such schooling would make?",
+     "answer": "Citizens who could speak and write well, and lead others to virtue",
+     "choices": [
+      "Masters of logic, able to win any formal dispute in the universities",
+      "Lawyers who knew every rule of church law and of old Roman law",
+      "Citizens who could speak and write well, and lead others to virtue",
+      "Monks who would leave the world to pray and copy old books by hand"
+     ],
+     "context": "The humanists' studies were grammar, rhetoric, poetry, history and moral philosophy, and they left out the logic at the heart of the universities; they hoped for citizens able to speak and write with eloquence and to persuade others to virtuous and prudent actions. Copying books was a monk's duty in the monasteries where many of those classics had survived, and Petrarch himself spent seven years studying law to please his father, and gave it up once he was free to."
+    },
+    "why": "No time, no word of what the new teachers were turning from or whom they admired: told the old schooling, the new reading and Cicero as the model. The dead monks gave way to scholars who shun public life, which Cicero's example rules out."
+   },
+   {
+    "round": "q21",
+    "from": "e64656636d",
+    "was": {
+     "question": "The universities of the Middle Ages drilled their students in logic and formal debate, and many went on to study law or theology. In the 1300s and 1400s some teachers in Italy wanted a different kind of schooling. They were called humanists, and Petrarch had led the way. Their pupils read the poets, historians and orators of Greece and Rome. Their great model was Cicero, who had served the Roman republic as its finest orator and had held its highest office. What kind of people did they hope such schooling would make?",
+     "answer": "Citizens who could speak and write well, and lead others to virtue",
+     "choices": [
+      "Masters of logic, able to win any formal dispute in the universities",
+      "Lawyers who knew every rule of church law and of old Roman law",
+      "Citizens who could speak and write well, and lead others to virtue",
+      "Scholars who would live alone with old books, far from public affairs"
+     ],
+     "context": "The humanists taught grammar, rhetoric, poetry, history and moral philosophy, and they left out the logic at the heart of the universities. They hoped for citizens able to speak and write with eloquence and to persuade others to good and prudent actions. Coluccio Salutati, a follower of Petrarch who served Florence as its chancellor, defended a life of public duty against those who praised withdrawal from the world. Petrarch himself had spent seven years studying law to please his father, and he gave it up once he was free to."
+    },
+    "why": "he praised withdrawal himself elsewhere"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say when (Italy, the 1300s and 1400s), and what they were turning from: university schooling built on dry drills in logic, or training for the law and the Church. Say that they loved the orators and poets of Rome. Then the four kinds of people can be told apart."
+  },
+  "check": {
+   "of": "0e70c6f443f1",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.uvm.edu/%7Ehag/personal/portfolio/300-07-16.html",
+    "https://bmcr.brynmawr.edu/2015/2015.04.08/",
+    "https://en.wikipedia.org/wiki/Renaissance_humanism"
+   ],
+   "note": "Salutati's defense of the active life is in his letter to Pellegrino Zambeccari. The book that the fact sheet cites for it (F61, De seculo et religione) does the opposite: the Bryn Mawr review says that it was written to strengthen a friend's resolve to leave secular life. F61 should be put right.",
+   "fix": [
+    [
+     "defended a life of public duty against those who praised withdrawal from the world",
+     "wrote to a friend who wanted to leave the world that a man who serves his family and his state can please God as well",
+     "he praised withdrawal himself elsewhere"
+    ]
+   ]
   }
  }
 }

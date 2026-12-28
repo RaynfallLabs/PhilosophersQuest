@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who wrote it and why: a French mathematician of the 1600s who had built a calculating machine, then turned to religion, and left these words among the notes for an unfinished defence of the Christian faith. The bare line on the dignity of thought sounds just as much like Descartes."
+  },
+  "check": {
+   "of": "0ac9329df719",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_6",
+    "https://plato.stanford.edu/entries/pascal/"
+   ]
   }
  },
  "81576795cd": {
@@ -69,6 +79,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The century of the telescope points straight at the Galileo line, 'this grand book, the universe', and the Kant line is about the stars too. Say who Pascal was (a French mathematician and a devout Christian who wrote notes on how small and lost man is without God) and that the telescope had shown a sky with no end and no sign of a place for us."
+  },
+  "check": {
+   "of": "e2c2c0b673da",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_3",
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_2"
+   ]
   }
  },
  "d9f19731b3": {
@@ -105,6 +125,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say who Pascal was and how the argument runs: a French mathematician of the 1600s who had worked on games of chance, and who granted that reason alone cannot settle whether God exists, yet held that each of us must choose how to live. The stem does not say which side he took or what sort of argument it was."
+  },
+  "check": {
+   "of": "6cb667af7058",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_3",
+    "https://plato.stanford.edu/entries/pascal-wager/"
+   ]
   }
  },
  "c283e79893": {
@@ -141,6 +171,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The line is cut loose from its occasion, and most people today use it of love or of feelings that rule us, so three choices fit. Say who he was and what he was writing: a French mathematician of the 1600s, who knew what a proof can do, making notes for a book to defend the Christian faith against doubters."
+  },
+  "check": {
+   "of": "4986973dba63",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_4",
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_3"
+   ]
   }
  },
  "4af9b0c0f9": {
@@ -177,6 +217,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "One sentence on the wager itself: Pascal, a French mathematician of the 1600s, argued that a man should bet on God, since he may win everything and has little to lose. The stem never says what the argument is or what the man cannot believe."
+  },
+  "check": {
+   "of": "6c4b75dbca9c",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_3"
+   ]
   }
  },
  "848788b3cf": {
@@ -213,6 +262,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The 'restless desire' for power fits war, high office and a man who cannot sit still. Add what Pascal noticed: a man will hunt a hare all day that he would not take as a gift, so it is the chase that he wants and not the prize."
+  },
+  "check": {
+   "of": "4a91b0972660",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_2"
+   ]
   }
  },
  "fc8f47440b": {
@@ -249,6 +307,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the quarrel was: Descartes had said that animals are only machines without thought, and people were asking whether a machine could think. Say that the living things are animals. Then his line, on what a machine has and what it lacks, has something to answer."
+  },
+  "check": {
+   "of": "99fb3a406001",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_6"
+   ]
   }
  },
  "4f54dd9a55": {
@@ -285,6 +352,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem tells of the quarrel over empty space, so I looked for the complaint there, and it was about something else. Say that Pascal was a man of deep Christian faith and that this complaint was about the place of God in Descartes's picture of a world that runs like a machine."
+  },
+  "check": {
+   "of": "aa434900b78e",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_2",
+    "bankbuild/philosophy_refresh/units/pascal-the-thinking-reed/facts.md (F42, F53)"
+   ]
   }
  },
  "35f94f3b57": {
@@ -321,6 +398,46 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing in the stem points to one fate over another; the reader can only guess. Say that he left them as hundreds of loose scraps, some cut up and sewn into bundles, and name the Pensees ('Thoughts'). Better: tell what became of them and ask what the book argues, or whose it is."
+  },
+  "check": {
+   "of": "8ce3f0780b8e",
+   "round": "k6",
+   "verdict": "fail",
+   "why": "The key is false as it stands. The preface to the first edition (1670) says that Pascal, years before, told several friends the plan of the whole book and \"expliqua l'ordre et la suite des choses\" that he meant to treat; he also cut up his papers and sorted a large part of them into some 27 bundles, each with a title of his own. This unit says as much: the context of 81576795cd gives his first part and his second. What is true is that the work was left half done: the papers were found \"sans aucun ordre et sans aucune suite\", and the note on betting (Brunschvicg 233, Lafuma 418) is in none of the titled bundles. So key: \"Pascal never finished putting the notes in order\". The context and the card need the same change.",
+   "sources": [
+    "https://fr.wikisource.org/wiki/Pens%C3%A9es_(Pascal)/2e_%C3%A9d._Desprez/Pr%C3%A9face",
+    "https://www.universalis.fr/encyclopedie/pensees/",
+    "http://www.penseesdepascal.fr/II/II1-moderne.php",
+    "https://plato.stanford.edu/entries/pascal/",
+    "https://en.wikipedia.org/wiki/Pens%C3%A9es"
+   ],
+   "fix": [
+    [
+     "Pascal never said in what order the notes should go",
+     "Pascal never finished putting the notes in order",
+     "he did tell friends the order"
+    ],
+    [
+     "his family and friends printed the notes",
+     "his family and friends printed many of the notes",
+     "they left many out"
+    ],
+    [
+     "Pascal had tied his notes into bundles, but he left no word of how they should follow one another.",
+     "Pascal once told friends the plan of his book, and he sorted some of the notes into bundles with titles. But he left many others out of the bundles, the one on betting among them, and nobody is sure where he meant them to go.",
+     "what he did and left undone"
+    ],
+    [
+     "card: his notes tied in bundles",
+     "only some of his notes sorted into bundles",
+     "many were never bundled"
+    ],
+    [
+     "card: He had never said in what order they should go",
+     "He had never finished putting them in order",
+     "teaches the new key"
+    ]
+   ]
   }
  },
  "f3bb1bcd9e": {
@@ -357,6 +474,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Any of the four letters could be the long one. Tell the scene: in 1656-57 Pascal was in a public quarrel, bringing out one unsigned letter after another in haste while the police looked for the printer. Or turn it round: say it is from the Provincial Letters and ask what he meant, or whom the letters were against."
+  },
+  "check": {
+   "of": "4a079c39e3cf",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://quoteinvestigator.com/2012/04/28/shorter-letter/",
+    "bankbuild/philosophy_refresh/units/pascal-the-thinking-reed/facts.md (F9, F57)"
+   ]
   }
  }
 }

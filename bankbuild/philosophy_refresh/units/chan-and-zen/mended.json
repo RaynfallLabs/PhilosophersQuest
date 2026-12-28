@@ -189,20 +189,12 @@
    "needs": "Say what Chan is (the Chinese school of Buddhism that Japan calls Zen) and who Bodhidharma was (the monk from the west, about the year 500, whom it honours as its founder in China). Add that the verse is missing from the oldest writings about him, so that a reader can reason to the answer."
   },
   "check": {
-   "of": "1a3d174fa32f",
-   "round": "k5",
+   "of": "4b79a934435d",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Bodhidharma",
-    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md F10, F11, F47"
-   ],
-   "fix": [
-    [
-     "Chan, the school of Buddhism that Japan calls Zen",
-     "Chan, the kind of Buddhism that Japan calls Zen",
-     "\"school\" stands only in the key"
-    ]
+    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md (the four-line verse)"
    ]
   }
  },
@@ -258,21 +250,12 @@
    "needs": "Three of the four lines are Chinese sayings that suit a court copying China, and nothing in the stem rules them out. Say what the first article was meant to mend: the great families at court had been fighting one another, not long before in open war, and he wanted officials to talk things over and agree."
   },
   "check": {
-   "of": "d0635ea009fd",
-   "round": "k5",
+   "of": "d37b2d5dd1d7",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Seventeen-article_constitution",
-    "https://en.wikipedia.org/wiki/Battle_of_Shigisan",
-    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md F23, F26, F28, F52, F57, F58"
-   ],
-   "fix": [
-    [
-     "a list of rules for how his officials should behave",
-     "a list of rules for the behavior of his officials",
-     "\"should\" stands only in the key"
-    ]
+    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md (the Seventeen-Article Constitution)"
    ]
   }
  },
@@ -328,20 +311,12 @@
    "needs": "Say that a koan is a question or story that a Zen master gives a student to hold in mind day and night, and that Rinzai Zen looks for a sudden awakening. A beginner's exercise that works little by little, or a riddle with a hidden answer, can still be pictured."
   },
   "check": {
-   "of": "4aed439a5a7d",
-   "round": "k5",
+   "of": "d0250c3ff019",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Hakuin_Ekaku",
-    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md F39, F40, F60"
-   ],
-   "fix": [
-    [
-     "day after day, until he could show the master in private what he had seen in it",
-     "day after day, and went to the master in private to show what he had seen in it",
-     "\"until\" stands only in the key"
-    ]
+    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md (Hakuin)"
    ]
   }
  },
@@ -397,13 +372,13 @@
    "needs": "Say that Rujing's monks sat in meditation early and late, and that Dōgen sat with them; the stem never says what 'practise' means. 'They need no practice' also answers his question, unless the reader hears that he sat as hard as any and taught others to."
   },
   "check": {
-   "of": "b0feec204b0c",
-   "round": "k5",
+   "of": "5f61fdbff5af",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/D%C5%8Dgen",
-    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md F29-F31, F35, F50, F59"
+    "https://antaiji.org/en/classics/fukanzazengi/ (\"Have no designs on becoming a Buddha.\")",
+    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md (Dogen)"
    ]
   }
  }

@@ -284,22 +284,12 @@
    "needs": "A bare name with four views on one subject. Say that the Upanishads are old sacred books of India, that Shankara was a teacher of about 1,200 years ago, and give his picture: a man in dim light takes a rope for a snake, and in the same way we take ourselves for something that we are not."
   },
   "check": {
-   "of": "c42ea0f67efb",
-   "round": "k5",
+   "of": "2b6747af3635",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.ibiblio.org/sripedia/ebooks/sbe34/sbe34011.htm",
-    "https://www.ibiblio.org/sripedia/ebooks/sbe34/sbe34043.htm",
-    "bankbuild/philosophy_refresh/units/nagarjuna-and-shankara/facts.md F17, F25-F27, F47"
-   ],
-   "note": "Shankara's reason in the cited places (Brahma Sutra commentary 1.1.5 and 1.2.6) is that space \"although in reality unlimited, appears limited\" because of jars; that a jar cannot cut out a piece is not said there.",
-   "fix": [
-    [
-     "he said, for a jar cannot cut a piece out of it.",
-     "he said, and the jar only makes it look divided.",
-     "his reason, as he wrote it"
-    ]
+    "https://www.ibiblio.org/sripedia/ebooks/sbe34/sbe34153.htm"
    ]
   }
  },
@@ -355,26 +345,16 @@
    "needs": "Say what the two disagreed about: Mandana held that a man must perform the rites of the Vedas all his life, and Shankara did not. Say too that 'free' means free from being born again and again, and that Brahman is the one reality behind everything."
   },
   "check": {
-   "of": "2744399d350f",
-   "round": "k5",
+   "of": "5c2808251cbd",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.ibiblio.org/sripedia/ebooks/sbe34/sbe34007.htm",
-    "https://www.ibiblio.org/sripedia/ebooks/sbe34/sbe34010.htm",
-    "https://iep.utm.edu/advaita-vedanta/",
-    "bankbuild/philosophy_refresh/units/nagarjuna-and-shankara/facts.md F21, F22, F33, F48"
-   ],
-   "fix": [
-    [
-     "The sacred rites alone, done without a single mistake",
-     "Sacred rites offered to Brahman without a single mistake",
-     "\"Brahman\" stands only in the key"
-    ]
+    "bankbuild/philosophy_refresh/units/nagarjuna-and-shankara/facts.md (Shankara and Mandana)"
    ]
   }
  },
- "6a1c4be610": {
+ "23f938df97": {
   "first": {
    "question": "Nagarjuna answered critics from many schools, Hindu and Buddhist alike, in his Dispeller of Disputes. What was his way of arguing?",
    "answer": "He put forward no claim to defend, and showed each rival claim led to absurdity",
@@ -435,6 +415,22 @@
      "context": "The same verse begins, \"If I had any proposition, then this defect would be mine. I have, however, no proposition.\" (Verse 29, in Kamaleswar Bhattacharya's translation.) A proposition is a claim that a debater sets out to prove. Nagarjuna took each rival's claim and followed it until it led to something absurd. Had he made an exception for his own words, he could no longer have said that all things are empty. The five-step proof belonged to the Nyaya logicians, who were among his critics, and the Jains taught that each view holds a part of the truth."
     },
     "why": "a blind reader could not see how he made no claim: the stem now tells how he debated"
+   },
+   {
+    "round": "q21",
+    "from": "6a1c4be610",
+    "was": {
+     "question": "Nagarjuna, a Buddhist monk of South India about 1,800 years ago, said that all things are empty, and his critics thought that they had caught him. If everything is empty, they said, then so are his own words, and empty words can prove nothing. In the debates of ancient India each side set out a view and gave its proof. Nagarjuna did not debate that way. He took up what the other side believed and showed, one step after another, that it led to nonsense, and there he stopped. The fault they had found, he answered his critics, was not his. Why not?",
+     "answer": "He was defending no view of his own, so he needed no proof",
+     "choices": [
+      "His words alone, in all the world, were not empty",
+      "Every view holds a part of the truth, and so did his",
+      "He was defending no view of his own, so he needed no proof",
+      "His proof had all five steps that the rules asked for"
+     ],
+     "context": "Nagarjuna answered in a book called The Dispeller of Disputes: \"If I had any proposition, then this defect would be mine. I have, however, no proposition. Therefore, there is no defect that is mine.\" (Verse 29, in Kamaleswar Bhattacharya's translation.) A proposition is a claim that a debater sets out to prove. Later readers have argued over what he meant, for \"all things are empty\" sounds like a claim itself. Had he made an exception for his own words, he could no longer have said it. The five-step proof belonged to the Nyaya logicians, who were among his critics, and the Jains taught that each view holds a part of the truth."
+    },
+    "why": "\"own\" stands in key alone"
    }
   ],
   "first_reading": {
@@ -442,20 +438,19 @@
    "needs": "Say he was a Buddhist monk of ancient India who taught that all things are 'empty', with no fixed nature of their own, and give the critics' trap: if everything is empty, your own words are empty too and can prove nothing. Then ask how he got out of it."
   },
   "check": {
-   "of": "5840ae371336",
-   "round": "k5",
+   "of": "77383219bb4d",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://iep.utm.edu/nagarjun/",
-    "bankbuild/philosophy_refresh/units/nagarjuna-and-shankara/facts.md F12, F13, F32, F41, F50"
+    "https://philarchive.org/archive/WESTNV",
+    "bankbuild/philosophy_refresh/units/nagarjuna-and-shankara/facts.md (Vigrahavyavartani 29)"
    ],
-   "note": "\"How could he say\" and \"his own words\" are new in the stem, and both words stood in the key and in no wrong choice.",
    "fix": [
     [
-     "He made no claim of his own, and only showed how theirs fell apart",
-     "He put forward no claim, and only showed that theirs fell apart",
-     "\"own\", \"how\" stand only here"
+     "then so are his own words, and",
+     "then his words are empty too, and",
+     "\"own\" stands in key alone"
     ]
    ]
   }
@@ -505,6 +500,22 @@
      "context": "A man on a path at twilight sees a snake and is afraid. Then he looks again and finds that it was a rope all along, and the snake is gone. A person who comes to know Brahman, Shankara said, loses his mistaken idea of the world in the same way. The line is in his commentary on the Brahma Sutras (2.1.14, in George Thibaut's translation). Short and tall are Nagarjuna's picture. The star is from al-Ghazali, a Muslim thinker of Persia, and the shadows are what the prisoners see in Plato's cave."
     },
     "why": "the rope and the snake meant nothing to a reader who had never met the picture: the stem now tells it and asks what it means"
+   },
+   {
+    "round": "q21",
+    "from": "7af59b5284",
+    "was": {
+     "question": "Shankara, a Hindu monk, taught in India in the 700s. Only one thing is fully real, he said: Brahman, which lies behind all that we see. People take it for something else, and the mistake lasts only until they know the truth. He explained it with a picture. At twilight a man sees a snake lying in his way, and he is afraid. Then he looks more closely, and it is only a piece of rope. What did the snake stand for?",
+     "answer": "The world of separate people and things that we seem to see",
+     "choices": [
+      "Brahman, which fills people with fear until they know it well",
+      "The world of separate people and things that we seem to see",
+      "Death, which frightens only those who have not understood it",
+      "A man's bad deeds, which come back to bite him in a later life"
+     ],
+     "context": "The rope is Brahman, which was there the whole time, and the snake was never there at all. To know Brahman, Shankara wrote, does away with the idea of separate selves and things, \"just as the idea of the rope does away with the idea of the snake.\" The line is in his commentary on the Brahma Sutras (2.1.14, in George Thibaut's translation). Like other Hindu teachers he held that deeds come back to the one who did them, but this picture is about what is real."
+    },
+    "why": "\"we see\" echoes the stem"
    }
   ],
   "first_reading": {
@@ -512,13 +523,19 @@
    "needs": "Place Shankara (a Hindu teacher in India about 1,200 years ago) and say what he taught: only Brahman is real, and we take it for a world of separate things until knowledge clears the mistake away. As told, a bare name faces four pictures on one subject."
   },
   "check": {
-   "of": "82405e44c575",
-   "round": "k5",
+   "of": "91e58f5af2fd",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.ibiblio.org/sripedia/ebooks/sbe34/sbe34153.htm",
-    "bankbuild/philosophy_refresh/units/nagarjuna-and-shankara/facts.md F16, F19, F37, F45"
+    "https://www.ibiblio.org/sripedia/ebooks/sbe34/sbe34153.htm"
+   ],
+   "fix": [
+    [
+     "The world of separate people and things that we seem to see",
+     "The world of separate people and things around us",
+     "\"we see\" echoes the stem"
+    ]
    ]
   }
  }

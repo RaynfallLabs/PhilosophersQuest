@@ -260,7 +260,7 @@
    ]
   }
  },
- "eeca9ea9f0": {
+ "ec6876eb8d": {
   "first": {
    "question": "Christian scholars in Europe knew al-Ghazali as Algazel, chiefly through one of his books, which was put into Latin at Toledo in the 1100s. How did scholars such as Thomas Aquinas regard him?",
    "answer": "As a faithful follower of Avicenna",
@@ -321,6 +321,22 @@
      "context": "The book is called The Aims of the Philosophers. Al-Ghazali opened and closed it by saying that it was only a report of other men's views, but the men who put it into Latin, Dominicus Gundissalinus and a Master John, left those parts out. What remained follows a handbook by Avicenna, so Latin readers took Algazel for a faithful follower of Avicenna. They had no Latin copy of his attack, The Incoherence of the Philosophers."
     },
     "why": "\"Latin\" stands only in the key"
+   },
+   {
+    "round": "q21",
+    "from": "eeca9ea9f0",
+    "was": {
+     "question": "Al-Ghazali, a Muslim teacher of about 1100, wrote a famous attack on the philosophers who followed Aristotle, and late in his life he was still calling them unbelievers. But he had also written a book that set out, calmly and clearly, what those philosophers taught. In Arabic, its first and last pages told the reader why he had written it. It was the only book of his that was put into Latin in the 1100s, at Toledo in Spain. Thomas Aquinas and other Christian scholars used it, and they counted its author, whom they called Algazel, as a loyal follower of the very men he had attacked. What had misled them?",
+     "answer": "The Latin text lacked his words saying that he was only reporting",
+     "choices": [
+      "The Latin text lacked his words saying that he was only reporting",
+      "The book was a forgery, written by a man who borrowed his name",
+      "The Latin translators had turned the attacks in his book into praise",
+      "He had changed sides when he was old, and joined the philosophers"
+     ],
+     "context": "The book is called The Aims of the Philosophers. Al-Ghazali opened and closed it by saying that it was only a report of other men's views, but the men who put it into Latin, Dominicus Gundissalinus and a Master John, left those parts out. What remained follows a handbook by Avicenna, so Latin readers took Algazel for a faithful follower of Avicenna. They had no Latin copy of his attack, The Incoherence of the Philosophers."
+    },
+    "why": "\"only\" stands in key alone"
    }
   ],
   "first_reading": {
@@ -328,19 +344,18 @@
    "needs": "Say who he was (a Muslim thinker of Baghdad, about 1100, who wrote against the philosophers), and that the one book they had in Latin only laid out Avicenna's teaching, with no word that he meant to attack it next. Then the mistake makes sense. Now a student who knows him will choose 'bitterest enemy of the philosophers', and rightly by the stem."
   },
   "check": {
-   "of": "e48638b030e2",
-   "round": "k5",
+   "of": "8cbe860360b3",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://plato.stanford.edu/entries/al-ghazali/",
-    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md F21"
+    "bankbuild/philosophy_refresh/units/al-ghazali-and-the-fire-and-the-cotton/facts.md (the Latin Aims)"
    ],
    "fix": [
     [
-     "The translators had turned the attacks in his book into praise",
-     "The Latin translators had turned the attacks in his book into praise",
-     "\"Latin\" stands only in the key"
+     "the only book of his",
+     "the one book of his",
+     "\"only\" stands in key alone"
     ]
    ]
   }

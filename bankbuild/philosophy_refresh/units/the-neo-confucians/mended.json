@@ -376,28 +376,13 @@
    "needs": "Place Zhu Xi (a scholar of Song dynasty China, in the 1100s) and give the choice its sense: until then students had begun with the long and ancient Five Classics, and he put first four shorter books that hold the words of Confucius and his followers on how to become good."
   },
   "check": {
-   "of": "5cd2cf7f3db3",
-   "round": "k5",
+   "of": "c82d9d50d42b",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Great_Learning",
-    "https://en.wikipedia.org/wiki/Imperial_examination",
     "https://en.wikipedia.org/wiki/Four_Books_and_Five_Classics",
-    "bankbuild/philosophy_refresh/units/the-neo-confucians/facts.md F5-F8, F43"
-   ],
-   "note": "The Ming founder stopped the examinations in 1372 and appointed men by referral, and under the Qing an office could be bought, so 'every man who wanted a post' is too wide. Grokipedia: the Cheng brothers, a century before Zhu Xi, were the first to treat the Great Learning as a separate work.",
-   "fix": [
-    [
-     "every man who wanted a post in China's government was examined on those four",
-     "the examinations for a post in China's government were based on those four",
-     "posts also came without examination"
-    ],
-    [
-     "that Zhu Xi (1130-1200) lifted out to stand by themselves",
-     "that Zhu Xi (1130-1200) set beside them",
-     "the Cheng brothers separated them first"
-    ]
+    "https://en.wikipedia.org/wiki/Zhu_Xi"
    ]
   }
  },
@@ -446,6 +431,22 @@
      "context": "Seeing the color and loving it happen in the same instant, and Wang said that real knowing is always like that: \"Those who are supposed to know but do not act simply do not yet know.\" Zhu Xi, whose books every student had to master, had put knowing first in order and doing first in importance. In the old Book of Documents a minister tells his king, \"It is not the knowing that is difficult, but the doing.\" All of these take knowing and doing for two things."
     },
     "why": "the example never came back to the student's objection: now the question is what Wang said of those very people"
+   },
+   {
+    "round": "q21",
+    "from": "3ab33efc50",
+    "was": {
+     "question": "Wang Yangming was an official and teacher in China about 500 years ago. A student said to him that plenty of people know it is right to honor their parents and yet do not do it, so knowing and doing must be two different things. Wang answered with an example. To see a beautiful color is a kind of knowing, he said, and to love it is a kind of doing. Yet nobody looks at the color and then decides to love it. As soon as he sees it, he loves it, and all real knowing is like that. What, then, did Wang say about the people who do not honor their parents?",
+     "answer": "They do not really know yet that it is right",
+     "choices": [
+      "They know it is right, and in time they will do it",
+      "They know it is right, but only the doing is hard",
+      "They do not really know yet that it is right",
+      "They know it is right, but they are too lazy to do it"
+     ],
+     "context": "\"Those who are supposed to know but do not act simply do not yet know,\" Wang said. To him knowing and doing were one thing, and never two separate steps. Zhu Xi, whose books every student had to master, had put knowing first in order and doing first in importance. In the old Book of Documents a minister tells his king, \"It is not the knowing that is difficult, but the doing.\" Both of them took knowing and doing for two things."
+    },
+    "why": "\"yet\" and \"real\" echo stem; three choices began the same; \"but only\" reads oddly"
    }
   ],
   "first_reading": {
@@ -453,13 +454,31 @@
    "needs": "The step that makes the point: as soon as one sees the beautiful colour one already loves it; nobody sees it first and then makes up his mind to love it. Say too who Wang was (a Chinese official and teacher about 1500) and that most scholars then taught that one must learn first and act later."
   },
   "check": {
-   "of": "e0c352d2a5cb",
-   "round": "k5",
+   "of": "4bead036cda7",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt (sec. 5, p. 668)",
-    "bankbuild/philosophy_refresh/units/the-neo-confucians/facts.md F14, F19, F40"
+    "https://plato.stanford.edu/entries/wang-yangming/",
+    "bankbuild/philosophy_refresh/units/the-neo-confucians/facts.md (the lovely color)"
+   ],
+   "note": "Three choices opened \"They know it is right\" and the key stood out as the one that did not. Wang held that the heart knows this love untaught, so \"never taught\" is false by the record, and the stem (real knowing loves at once) rules it out.",
+   "fix": [
+    [
+     "They do not really know yet that it is right",
+     "They do not truly know that it is right",
+     "\"yet\" and \"real\" echo stem"
+    ],
+    [
+     "They know it is right, but they are too lazy to do it",
+     "They were never taught that it is right",
+     "three choices began the same"
+    ],
+    [
+     "They know it is right, but only the doing is hard",
+     "They know it is right, and only the doing is hard",
+     "\"but only\" reads oddly"
+    ]
    ]
   }
  }
