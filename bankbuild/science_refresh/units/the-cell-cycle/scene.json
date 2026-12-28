@@ -1,0 +1,38 @@
+{
+ "47795fa7a5": {
+  "retell": "Normal cells in a dish stop dividing once they form one full layer, even with food left; I am asked what cancer cells usually do in the same dish.",
+  "guessed": [],
+  "could_be": [
+   "they go on dividing and heap up on each other"
+  ],
+  "fits": {
+   "Go on dividing, but die as fast as they form": "no, because cancers grow",
+   "Go on dividing, and pile up over one another": "could be, they ignore the signal to stop",
+   "Stop at a single layer, but reach it sooner": "no, because cancer cells do not heed the stop",
+   "Stop at a single layer of much larger cells": "no, because cancer is about too many cells and not big ones"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "3856a0a97e": {
+  "retell": "Gurdon destroyed a frog egg's nucleus and put in one from a tadpole's gut cell marked by having one nucleolus; the new tadpoles had one, not two; I am asked which doubt that settled.",
+  "guessed": [
+   "what the result was meant to show: that a grown gut cell keeps all the genes"
+  ],
+  "could_be": [
+   "that the egg's own nucleus had lived through the ultraviolet and grown the tadpole"
+  ],
+  "fits": {
+   "That the light had harmed the rest of the egg": "no, because a nucleolus count says nothing of harm to the egg",
+   "That the egg's own nucleus had built the tadpole": "could be, that nucleus would have given two and not one",
+   "That only a rare few gut nuclei could do it": "no, because the count does not change how few worked",
+   "That a stray unspecialized cell gave the nucleus": "no, because every cell of the donor carries the same mark"
+  },
+  "left_asking": "What was the result meant to show, that critics should care to doubt it?",
+  "verdict": "thin",
+  "needs": "Say what he was asking: 'He wanted to know whether a cell that has already become gut still holds all the instructions for a whole animal, and many biologists thought that it did not.' A few words should also place the nucleolus as a dark spot in the nucleus that can be counted under a microscope.",
+  "batch": "s2_b02"
+ }
+}

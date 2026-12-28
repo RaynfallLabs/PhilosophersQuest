@@ -1,0 +1,36 @@
+{
+ "5ab2de73e5": {
+  "retell": "A thermal camera on a helicopter shows a lost man brightly in the dark; I am asked what it picks up.",
+  "guessed": [],
+  "could_be": [
+   "the infrared light his warm body gives off"
+  ],
+  "fits": {
+   "Ultraviolet light given off by his warm skin": "no, because only very hot things give off ultraviolet",
+   "Faint red light given off by his warm body": "no, because then the crew could see him glow",
+   "Infrared light given off by his warm body": "could be, all warm bodies give it off",
+   "Warm air rising from his body to the camera": "no, because the camera works from afar by light"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "599d4b10f3": {
+  "retell": "Ultraviolet lamps kill germs in water and a bright red lamp does not; I am asked why.",
+  "guessed": [],
+  "could_be": [
+   "each packet of ultraviolet light carries more energy, enough to break the germs' DNA"
+  ],
+  "fits": {
+   "Its rays heat the germs, and the heat is what kills them": "no, because the water stays cool and a bright red lamp would heat too",
+   "Its waves are longer, so they reach deeper into the water": "no, because ultraviolet waves are shorter",
+   "It travels through the water faster, thanks to its higher frequency": "no, because frequency does not make light faster",
+   "Each packet of it carries more energy, from its higher frequency": "could be, it can break what red light cannot"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ }
+}

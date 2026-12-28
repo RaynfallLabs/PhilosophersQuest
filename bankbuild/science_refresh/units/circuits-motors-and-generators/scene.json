@@ -1,0 +1,36 @@
+{
+ "f6ebfe36e7": {
+  "retell": "A copper disc turns steadily between magnet poles with contacts at axle and rim leading to a current meter; I am asked how the needle behaves.",
+  "guessed": [],
+  "could_be": [
+   "it holds steady to one side, showing a steady current one way"
+  ],
+  "fits": {
+   "A current only while the disc speeds up": "no, because the disc keeps moving through the field at steady speed",
+   "One flick as it starts to turn, then nothing": "no, that is what a switched coil does, not a turning disc",
+   "Nothing, since the magnet itself never moves": "no, because the metal moves instead, the idea tested",
+   "A current, for as long as the disc spins": "could be, copper is always crossing the field"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "85f077699b": {
+  "retell": "Three bulbs on one battery all light, and taking out any one leaves the other two lit; I am asked how they are wired.",
+  "guessed": [],
+  "could_be": [
+   "in parallel, each on its own loop"
+  ],
+  "fits": {
+   "All three in series": "no, because one gone would put out all",
+   "All three in parallel": "could be, each has its own loop",
+   "Two in parallel, the third in series with them": "no, because taking the third out would darken the rest",
+   "Two in series, the third in parallel with them": "no, because taking one of the pair out would darken its partner"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ }
+}

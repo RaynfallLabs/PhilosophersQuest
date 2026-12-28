@@ -1,0 +1,38 @@
+{
+ "a9607c2000": {
+  "retell": "mRNA is built by pairing against a DNA strand, with U in place of T; I am to give the mRNA for T-A-C-G-G-A.",
+  "guessed": [
+   "the pairs A with T and G with C, which 9th grade teaches"
+  ],
+  "could_be": [
+   "A-U-G-C-C-U"
+  ],
+  "fits": {
+   "A-T-G-C-C-T": "no, because it uses T where RNA has U",
+   "T-A-C-G-G-A": "no, because that is a copy and not a pairing",
+   "A-U-G-C-C-U": "could be, each base pairs and U stands in for T",
+   "U-A-C-G-G-A": "no, because that is the same strand with U for T and not its partner"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "58306420c3": {
+  "retell": "Crick and Brenner added bases to a virus gene; one or two extra ruined the protein, three gave a working one with one more amino acid; I am asked what this says about reading a gene.",
+  "guessed": [],
+  "could_be": [
+   "it is read three bases at a time from a fixed start"
+  ],
+  "fits": {
+   "In words of three bases, from a fixed start": "could be, three extra put the reading back in step and add one word",
+   "One base at a time, each base its own word": "no, because then one extra base would add only one amino acid and ruin nothing",
+   "In words of three bases, each overlapping the next": "no, because then three extra bases would add three amino acids and not one",
+   "In words of two bases, each overlapping the next": "no, because then one extra base would not wreck all that follows"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ }
+}

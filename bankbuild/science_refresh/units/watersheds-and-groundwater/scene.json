@@ -1,0 +1,36 @@
+{
+ "bd94dfe982": {
+  "retell": "A bottling firm pumps a big new well by a family's shallow one day and night; the family's dries up in weeks though rain is normal; I am asked what happened.",
+  "guessed": [],
+  "could_be": [
+   "the pumping has lowered the water table below the bottom of the family's well"
+  ],
+  "fits": {
+   "The company's drilling cut off an underground stream": "no, since the trouble came with weeks of pumping and ground water mostly seeps through rock and does not run in streams",
+   "The company's pumping emptied the whole aquifer": "could be, unless the stem says the company's well still gives plenty of water",
+   "The company's drilling shook loose mud into the well": "no, because the well is dry and not clogged, though the stem does not quite say so",
+   "The company's pumping lowered the water table": "could be, and the word shallow points to it"
+  },
+  "left_asking": "Is there still water down there, and does the company's well still run?",
+  "verdict": "thin",
+  "needs": "Say that the company's well goes deeper and still gives plenty: 'The company's well, which goes far deeper, still runs full.' Without it, an aquifer pumped empty explains the dry well just as well.",
+  "batch": "s2_b01"
+ },
+ "0ab05b6159": {
+  "retell": "Farmers pumped water for decades from loose sediment under a valley and the ground dropped over 8 meters; I am asked why.",
+  "guessed": [],
+  "could_be": [
+   "water no longer held the grains apart and they packed together"
+  ],
+  "fits": {
+   "Earthquakes along a fault dropped the valley floor": "no, because the sinking followed the decades of pumping",
+   "The roofs of caverns emptied by pumping fell in": "no, because the stem says loose sediment and not caves",
+   "Its clay packed tighter as the water was pumped out": "could be, water had held the grains apart",
+   "Its topsoil dried out and blew away on the wind": "no, because 8 meters of soil would have taken the farms with it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "c6e1066c93": {
+  "retell": "If living things descend from one another, no kind should lie in rock older than its ancestors; I am asked which find would break that order.",
+  "guessed": [],
+  "could_be": [
+   "a mammal fossil in rock from before there were any animals with backbones",
+   "a flowering plant in the oldest rocks"
+  ],
+  "fits": {
+   "A mammal in rock older than the first rabbits": "no, because rabbits come from earlier mammals, so it is expected",
+   "A microbe in rock younger than the first rabbits": "no, because microbes still live now",
+   "A fish in rock younger than the first rabbits": "no, because fish still live now",
+   "A rabbit in rock older than the first fish": "could be, a descendant before its own ancestors"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "2d10202d44": {
+  "retell": "Whales come from four-legged land mammals but show no hind legs; I am asked what is found inside.",
+  "guessed": [],
+  "could_be": [
+   "small leftover hip or hind leg bones"
+  ],
+  "fits": {
+   "A pair of small hip bones, not joined to the spine": "could be, a leftover of the legs its forebears had",
+   "No bones of hips or hind legs anywhere": "no, because whales are the schoolbook case of leftover bones",
+   "Hind leg bones hidden inside its two flippers": "no, because flippers are front limbs",
+   "Hind leg bones hidden inside its tail flukes": "no, because flukes have no bones and are not legs"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "ecc16cc25f": {
+  "retell": "Haeckel drew five embryos in 1874 as nearly alike; in 1997 a team photographed real ones to compare; I am asked what they saw.",
+  "guessed": [
+   "what Haeckel wanted the drawings to prove"
+  ],
+  "could_be": [
+   "real embryos differ much more than he drew them",
+   "they are just as alike as he drew them"
+  ],
+  "fits": {
+   "The embryos differ more than his drawings show": "could be, and the setting of real embryos against drawings hints at it",
+   "The embryos pass through their ancestors' adult forms": "no, because photographs of early embryos show no adult fish or lizards",
+   "The embryos look just as his drawings show": "could be, unless the stem says why anyone thought the drawings needed checking",
+   "The embryos match his drawings in all but their sizes": "could be, by the stem alone, for the same want of a reason to doubt him"
+  },
+  "left_asking": "What had the drawings been used to prove, and had he made them alike on purpose?",
+  "verdict": "thin",
+  "needs": "Say why the drawings mattered and why they were checked: 'Haeckel offered them as proof that all these animals share an ancestor, and textbooks reprinted them for a century, though other scientists had accused him from the start of touching them up.' As told, the reader does not know what Haeckel was about or why anyone would look again.",
+  "batch": "s2_b02"
+ },
+ "9470f91931": {
+  "retell": "Shubin's team hunted in 375-million-year-old Arctic stream rock and found something called Tiktaalik; I am asked why they picked that age.",
+  "guessed": [
+   "what Tiktaalik is",
+   "what the team was looking for"
+  ],
+  "could_be": [
+   "it lies between the last fish-only rock and the first four-legged animals",
+   "rock of that age is easy to reach there",
+   "it was when the first of some other kind lived"
+  ],
+  "fits": {
+   "It was laid down as fish were moving onto land": "could be, if the reader knows either what Tiktaalik was or what lived 375 million years ago",
+   "It was laid down as dinosaurs were roaming the land": "no, because dinosaurs came far later, though the stem never says what the team sought",
+   "It was laid down as mammals were taking to the seas": "no, because whales came far later, though the stem gives no hint",
+   "It was laid down as reptiles were spreading over land": "could be, unless the reader knows reptiles are younger than 375 million years or the stem says what Tiktaalik was"
+  },
+  "left_asking": "What was Tiktaalik, and what had the team gone there to find?",
+  "verdict": "gap",
+  "needs": "Say what they sought and what they found: 'Older rock held only fish, and rock some 10 million years younger already held four-legged animals. Shubin wanted a creature in between, and Tiktaalik, a fish with a neck and wrist bones in its fins, was one.' As told, the name means nothing to a reader who has not met it, and the hunt could have been for anything.",
+  "batch": "s2_b02"
+ }
+}

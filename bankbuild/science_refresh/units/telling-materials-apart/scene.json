@@ -1,0 +1,36 @@
+{
+ "30b3b2a62a": {
+  "retell": "A home-made tester lights its bulb if an object lets electricity through; I must pick the object that does.",
+  "guessed": [],
+  "could_be": [
+   "anything of metal, such as a key or a coin"
+  ],
+  "fits": {
+   "A glass marble": "no, because glass does not carry electricity",
+   "A rubber band": "no, because rubber does not carry electricity",
+   "A steel paper clip": "could be, metal carries electricity",
+   "A plastic straw": "no, because plastic does not carry electricity"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "ae2249ab42": {
+  "retell": "Metal and wood on a bench have been in the same cold all night, yet the metal feels colder to a bare hand; I am asked why.",
+  "guessed": [],
+  "could_be": [
+   "metal draws heat out of the hand faster"
+  ],
+  "fits": {
+   "The metal is colder than the wooden seat": "no, because both stood in the same air all night",
+   "The wood makes a little heat of its own": "no, because a dead plank makes no heat",
+   "The metal draws heat from a hand faster": "could be, metal conducts well",
+   "The metal lets cold flow into a hand": "no, because heat flows and cold does not"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ }
+}

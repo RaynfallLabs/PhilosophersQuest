@@ -1,0 +1,19 @@
+{
+ "c6facdd9ae": {
+  "retell": "Counts of bacteria every 20 minutes on an even-spaced graph curve up ever more steeply; I am asked what that says.",
+  "guessed": [],
+  "could_be": [
+   "the more there are the faster they increase; they double at a steady beat"
+  ],
+  "fits": {
+   "New bacteria keep drifting in from the air": "no, because a steady drift would not climb ever more steeply",
+   "The same number are added at every step": "no, because that is a straight line",
+   "Each one splits sooner than its parent did": "could be, since quicker and quicker splitting gives an ever steeper curve too, unless the stem gives counts that double every step",
+   "The more there are, the more each step adds": "could be, each one splits, so more make more"
+  },
+  "left_asking": "Would the line not curve up the same way if each one split sooner than the last?",
+  "verdict": "thin",
+  "needs": "Give the counts, so that the steady beat shows: 'Each count is twice the one before: 100, 200, 400, 800.' Or change the choice that has each one splitting sooner than its parent, since that too makes a line that climbs ever more steeply.",
+  "batch": "s2_b02"
+ }
+}

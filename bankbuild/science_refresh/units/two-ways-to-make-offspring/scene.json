@@ -1,0 +1,81 @@
+{
+ "98b3cf1ccb": {
+  "retell": "A plant has long, narrow, red, scentless flowers with much thin nectar deep down; I am asked which animal pollinates it.",
+  "guessed": [
+   "that birds see red well and scarcely smell, while bees and moths follow scent"
+  ],
+  "could_be": [
+   "a hummingbird",
+   "a butterfly with a long tongue"
+  ],
+  "fits": {
+   "A bumblebee": "no, because bees see red poorly, follow scent and cannot reach down a long narrow tube",
+   "A hawk moth": "no, because moths come at night to pale, strongly scented flowers",
+   "A nectar-feeding bat": "no, because bats want large, pale, strong-smelling flowers",
+   "A hummingbird": "could be, since red, no scent, long tube and much thin nectar all suit it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "a89704083f": {
+  "retell": "A biologist cuts a flatworm in two and keeps both halves in clean water; I am asked what becomes of them in weeks.",
+  "guessed": [],
+  "could_be": [
+   "each half grows back what it lacks and becomes a whole worm",
+   "only the head half lives"
+  ],
+  "fits": {
+   "Both pieces die within a few days": "no, because the flatworm is the schoolbook case of regrowth",
+   "Each piece grows into a whole worm": "could be, planarians regrow what is lost",
+   "Each piece heals over but stays half a worm": "no, because they regrow",
+   "Only the head piece grows a new tail": "no, because the tail piece grows a head too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "fd18798b8c": {
+  "retell": "A bacterium grows and splits into two; I am asked how the genes of the two compare with the first one's.",
+  "guessed": [
+   "that the loop is copied before the split"
+  ],
+  "could_be": [
+   "each has a full copy, the same as the first"
+  ],
+  "fits": {
+   "One has the old genes and one has new genes": "no, because each copy is half old and half new, and both read the same",
+   "Both have the same genes as the first cell": "could be, the loop is copied before the split",
+   "Each has a new mix of the first cell's genes": "no, because there is one parent and no mixing",
+   "Each has half of the first cell's genes": "no, because half the genes would not run a cell"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "306d61442c": {
+  "retell": "One wild cycad was found in 1895 and hundreds have been raised from its shoots, but none has made a seed; I am asked why.",
+  "guessed": [
+   "that a cycad plant is either male or female",
+   "which sex this one is"
+  ],
+  "could_be": [
+   "all are copies of one male plant and there is no female",
+   "the insect that carried its pollen is gone",
+   "it is too old or in the wrong climate"
+  ],
+  "fits": {
+   "All are males, cloned from one male plant": "could be, if a cycad is either male or female, which the stem does not say",
+   "Its seeds can form only in its home forest": "could be, unless the stem says that a male and a female are needed",
+   "The plants are still too young to seed": "no, because it has been well over a century",
+   "Plants grown from shoots never make seeds": "no, because many garden plants grown from cuttings bear fruit, though a 7th grader may not be sure"
+  },
+  "left_asking": "So cycads come as males and females? How was I to know that?",
+  "verdict": "gap",
+  "needs": "Give the rule that the answer hangs on: 'A cycad plant is either male or female, and only a female, dusted with a male's pollen, makes seeds. Cycads of other kinds have been raised from shoots and seed well.' As told, a seed that needs its home forest fits the stem just as well.",
+  "batch": "s2_b02"
+ }
+}
