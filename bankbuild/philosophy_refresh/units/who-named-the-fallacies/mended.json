@@ -325,25 +325,13 @@
    "needs": "Say in a few words what each named fallacy is: equivocation uses one word in two meanings, begging the question takes for granted the thing to be proved, and a complex question packs two questions into one. The answer can be worked out from those, but the stem uses the names as if I knew them."
   },
   "check": {
-   "of": "795ec12e49d5",
-   "round": "k16",
+   "of": "9cd25f078499",
+   "round": "k17",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://plato.stanford.edu/entries/fallacies/"
-   ],
-   "note": "The new example brings \"lies\" into the stem, and the key alone has \"lies\" (in the other sense). And the context says that the river is not Aristotle's example, but the second example is not his either.",
-   "fix": [
-    [
-     "as when a man argues that he never lies because he always tells the truth.",
-     "as when a man argues that he is honest because he always tells the truth.",
-     "'lies' only in the key"
-    ],
-    [
-     "The argument about the river, which is not Aristotle's own example, works only because",
-     "Neither example here is Aristotle's own. The argument about the river works only because",
-     "neither example is his"
-    ]
+    "https://classics.mit.edu/Aristotle/sophist_refut.1.1.html",
+    "bankbuild/philosophy_refresh/units/who-named-the-fallacies/facts.md"
    ]
   }
  }

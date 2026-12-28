@@ -364,6 +364,22 @@
      "context": "Hamilton wrote it in Federalist 84. A longer list would even be dangerous, he argued there, since the Constitution gave the government no power to do the things that people feared: \"why declare that things shall not be done which there is no power to do?\" The Anti-Federalists won this argument all the same. Massachusetts and Virginia ratified while asking for amendments, and the first ten, the Bill of Rights, were ratified in 1791. The line about fire is Madison's, the \"one united people\" is Jay's, and the warning about so vast a country is Brutus's."
     },
     "why": "why he called it dangerous"
+   },
+   {
+    "round": "q46",
+    "from": "9946e3570b",
+    "was": {
+     "question": "New York had to decide in 1788 whether to accept the new plan of government drawn up in Philadelphia, and its newspapers were full of the quarrel. One loud complaint was that the plan held no list of the freedoms that no ruler might touch. Alexander Hamilton, a New York lawyer, was for the plan. It already promised that crimes would be tried by a jury, he pointed out, and it forbade titles of nobility. No other list was needed, he answered. The other three lines here are by James Madison, who wrote about groups that grab what they want at the cost of everyone else; by John Jay, who wanted the states to hold together; and by Brutus, the pen name of a writer who was against the plan. Which line is Hamilton's?",
+     "answer": "The Constitution is itself, in every rational sense ... a bill of rights.",
+     "choices": [
+      "Liberty is to faction what air is to fire, an aliment without which it instantly expires.",
+      "The Constitution is itself, in every rational sense ... a bill of rights.",
+      "Providence has been pleased to give this one connected country to one united people.",
+      "A free republic cannot succeed over a country of such immense extent ... as that of the whole United States."
+     ],
+     "context": "Hamilton wrote it in Federalist 84. A longer list would even be dangerous, he argued there. The Constitution gave the government no power to do the things that people feared, and a list that forbade them would hint that it had such a power: \"why declare that things shall not be done which there is no power to do?\" The Anti-Federalists won this argument all the same. Massachusetts and Virginia ratified while asking for amendments, and the first ten, the Bill of Rights, were ratified in 1791. The line about fire is Madison's, the \"one united people\" is Jay's, and the warning about so vast a country is Brutus's."
+    },
+    "why": "\"it\" could mean the list"
    }
   ],
   "first_reading": {
@@ -371,20 +387,20 @@
    "needs": "A bare name with four lines, and three of the four men were on the same side. Say what Hamilton was answering: opponents said that the Constitution was dangerous because it had no bill of rights, and he wrote that none was needed. Better to ask what he meant by the line."
   },
   "check": {
-   "of": "71f188ae167a",
-   "round": "k16",
+   "of": "78c4b069aa4b",
+   "round": "k17",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://avalon.law.yale.edu/18th_century/fed84.asp",
     "bankbuild/philosophy_refresh/units/the-federalist-if-men-were-angels/facts.md"
    ],
-   "note": "The context says \"dangerous, since the Constitution gave ... no power\", which is the reason why the list was needless. The danger, in Federalist 84, is that forbidding a power never given would \"afford a colorable pretext to claim more than were granted\". The card has it right.",
+   "note": "In the context, \"it had such a power\" can be read as the list; name the government.",
    "fix": [
     [
-     "A longer list would even be dangerous, he argued there, since the Constitution gave the government no power to do the things that people feared:",
-     "A longer list would even be dangerous, he argued there. The Constitution gave the government no power to do the things that people feared, and a list that forbade them would hint that it had such a power:",
-     "why he called it dangerous"
+     "would hint that it had such a power",
+     "would hint that the government had such a power",
+     "\"it\" could mean the list"
     ]
    ]
   }

@@ -96,21 +96,12 @@
    "needs": "The answer nearly repeats the question. Give an argument in the stem, such as: all dogs are animals, Rex is an animal, so Rex is a dog, and Rex is indeed a dog. Then ask what is wrong when the ending is true."
   },
   "check": {
-   "of": "70dff53308ee",
-   "round": "k16",
+   "of": "19cb2d847ee6",
+   "round": "k17",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Argument_from_fallacy",
     "bankbuild/philosophy_refresh/units/tricks-that-fool-us/facts.md"
-   ],
-   "note": "A sharp reader may say that Jack has seen his cousin's cat, and then he was not right by luck. One clause shuts that out.",
-   "fix": [
-    [
-     "Jack's cousin has a pet called Ginger.",
-     "Jack's cousin has a pet called Ginger, which Jack has never seen.",
-     "makes 'only by luck' sure"
-    ]
    ]
   }
  }

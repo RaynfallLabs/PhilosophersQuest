@@ -283,22 +283,13 @@
    "needs": "Place Hume (a Scottish philosopher of the 1700s who said that a wise man fits his belief to the evidence) and say what he meant by a miracle, a breaking of a law of nature. Then 'honest witnesses' falls away. Knowing him only as a doubter, a reader could still take 'Never'."
   },
   "check": {
-   "of": "71e237bd18af",
-   "round": "k16",
+   "of": "b6284efe5c52",
+   "round": "k17",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://davidhume.org/texts/e/10",
-    "https://plato.stanford.edu/entries/hume-religion/",
     "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
-   ],
-   "note": "In 10.13 the maxim comes first and the dead man after it, so \"Then\" turns the order round.",
-   "fix": [
-    [
-     "Then he gave a rule for weighing the two,",
-     "Hume gave a rule for weighing the two,",
-     "the maxim comes first"
-    ]
    ]
   }
  },
@@ -354,21 +345,13 @@
    "needs": "The quotation is cut so that the word 'is' never appears. Say that the writers begin with what is so (there is a God, people behave in such a way), and that Hume asked for a reason to be given for the step. An example would help: people do eat meat, so people ought to eat meat."
   },
   "check": {
-   "of": "d75e7d691876",
-   "round": "k16",
+   "of": "135f5d4feb78",
+   "round": "k17",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://davidhume.org/texts/t/3/1/1",
     "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
-   ],
-   "note": "Hume says that the change \"is imperceptible\" and that authors \"do not commonly\" take the trouble; \"nobody ever points out\", put under \"Hume wrote\", is stronger than both, and than the context.",
-   "fix": [
-    [
-     "yet nobody ever points out the change.",
-     "yet the change goes by unnoticed.",
-     "Hume: \"This change is imperceptible\""
-    ]
    ]
   }
  },
@@ -424,21 +407,13 @@
    "needs": "Finish the scene: say that Hume, a Scottish philosopher of the 1700s, held that however long you look at the deed itself the vice escapes you. The stem stops at the challenge, so I had to supply that the search fails."
   },
   "check": {
-   "of": "71633c688392",
-   "round": "k16",
+   "of": "e1bd75026193",
+   "round": "k17",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://davidhume.org/texts/t/3/1/1",
     "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
-   ],
-   "note": "Hume's list is \"passions, motives, volitions and thoughts\" (3.1.1.26); what the killer did is not in it.",
-   "fix": [
-    [
-     "Such a search finds what the killer wished, thought and did, he said,",
-     "Such a search, Hume said, turns up what moved the killer, what he wanted and what he thought,",
-     "Hume: passions, motives, volitions, thoughts"
-    ]
    ]
   }
  },
@@ -494,27 +469,13 @@
    "needs": "Say that the pages argued that no report of a miracle should be believed, that Hume was young and unknown, and that he hoped for the good opinion of Joseph Butler, a leading clergyman and thinker. As told, fear of a rumour that the book denied God is as good a reason, and the answer turns on a name that is never placed."
   },
   "check": {
-   "of": "c601bae41828",
-   "round": "k16",
-   "verdict": "fail",
-   "why": "The stem gives Hume an opinion that his letter does not hold: \"he counted them among the best in the book\", said of the miracles pages. The letter of 2 December 1737 (Burton, vol. 1) says only that he enclosed some \"Reasonings concerning Miracles\", which he \"once thought of publishing with the rest\" and feared would \"give too much offence\"; he asks Home to judge the argument and whether the style is \"too diffuse\". The \"nobler parts\" are said of the cuts as a whole. Leave the clause out; the quotation tells the rest. Key and choices stand.",
+   "of": "2682bee22711",
+   "round": "k17",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://www.gutenberg.org/cache/epub/42843/pg42843-images.html",
-    "https://en.wikipedia.org/wiki/Of_Miracles",
     "bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md"
-   ],
-   "note": "In the context, \"pretend to put it\" means \"dare to\"; a teenager will read it as make-believe.",
-   "fix": [
-    [
-     "asked whether any report of a miracle deserves to be believed, and he counted them among the best in the book.",
-     "asked whether any report of a miracle deserves to be believed.",
-     "the letter never says so"
-    ],
-    [
-     "\"pretend to put it into the Doctor's hands.\" The doctor was",
-     "\"pretend to put it into the Doctor's hands,\" that is, dare to do so. The doctor was",
-     "old sense of 'pretend'"
-    ]
    ]
   }
  }

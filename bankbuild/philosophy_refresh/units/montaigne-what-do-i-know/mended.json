@@ -378,7 +378,7 @@
    ]
   }
  },
- "46a16a8a0b": {
+ "5c4be72b9f": {
   "first": {
    "question": "Michel de Montaigne's father gave him a German tutor who spoke to him only in Latin, and the household did the same, so that the boy was past six before he understood any French. How did this upbringing show in the Essays he wrote as a man?",
    "answer": "He filled them with lines quoted from the Roman poets and thinkers",
@@ -439,6 +439,22 @@
      "context": "The Essays carry more than a thousand quotations from the classics, many of them from Seneca, Cicero and Lucretius. The Romans had been his company since he was small: his first taste for books, he said, came from the fables of Ovid's Metamorphoses, a Latin poem. He chose all the same to write in French, the language of his own day, and he let the Romans speak in his pages in their own words. Cicero, a Roman statesman, did set out his philosophy as talks between friends."
     },
     "why": "shuts out the talks between friends"
+   },
+   {
+    "round": "q46",
+    "from": "46a16a8a0b",
+    "was": {
+     "question": "Michel de Montaigne was the son of a French nobleman in the 1500s. His father gave him a German tutor who spoke to him only in Latin, the language of ancient Rome, and everyone else in the house had to do the same. The boy learned it with no rules, no whipping and no tears, and he was past six before he understood any French. As a man he wrote his Essays in French. He alone speaks in them, straight to the reader, about himself and the life around him. How did this upbringing show in them?",
+     "answer": "He filled them with lines quoted from the Roman poets and thinkers",
+     "choices": [
+      "He left the Romans out of them, for he had come to hate their language",
+      "He filled them with lines quoted from the Roman poets and thinkers",
+      "He set them in ancient Rome, among its generals and its emperors",
+      "He wrote them as talks between friends, as Cicero had written his books"
+     ],
+     "context": "The Essays carry more than a thousand quotations from the classics, many of them from Seneca, Cicero and Lucretius. The Romans had been his company since he was small: his first taste for books, he said, came from the fables of Ovid's Metamorphoses, a Latin poem. He chose all the same to write in French, the language of his own day, and he let the Romans speak in his pages in their own words. Cicero, a Roman statesman, did set out his philosophy as talks between friends."
+    },
+    "why": "\"alone\" denies the quoted Romans"
    }
   ],
   "first_reading": {
@@ -446,13 +462,21 @@
    "needs": "Say who he was (a French nobleman of the 1500s who wrote about himself) and that he wrote the Essays in French, the language of his neighbours. Without that, 'He wrote them in Latin' is the most natural answer for a boy whose first language was Latin."
   },
   "check": {
-   "of": "89cba7ab1448",
-   "round": "k16",
-   "verdict": "pass",
-   "why": "",
+   "of": "8a72738b5765",
+   "round": "k17",
+   "verdict": "fail",
+   "why": "The new sentence \"He alone speaks in them\" is not true as written and speaks against the key. The Essays are full of Roman authors quoted in their own Latin, and the context says that \"he let the Romans speak in his pages in their own words.\" A kid who reasons from \"he alone speaks\" would strike out the right answer. Put: \"In them he speaks in his own voice, straight to the reader, about himself and the life around him.\" That still shuts out the talks between friends and ancient Rome, and leaves room for the quotations. (Facts F3: more than a thousand classical quotations; Bennett: the quotations from Latin writers stand in Latin in the original.)",
    "sources": [
-    "https://www.gutenberg.org/cache/epub/3586/pg3586-images.html",
+    "https://www.gutenberg.org/cache/epub/3600/pg3600-images.html",
+    "https://www.earlymoderntexts.com/assets/pdfs/montaigne1580book1.pdf",
     "bankbuild/philosophy_refresh/units/montaigne-what-do-i-know/facts.md"
+   ],
+   "fix": [
+    [
+     "He alone speaks in them, straight to the reader,",
+     "In them he speaks in his own voice, straight to the reader,",
+     "\"alone\" denies the quoted Romans"
+    ]
    ]
   }
  }
