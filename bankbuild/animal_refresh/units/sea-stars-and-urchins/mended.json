@@ -1,0 +1,218 @@
+{
+ "f8efa3414e": {
+  "first": {
+   "question": "About 7,000 kinds of one group of animals without backbones live everywhere from the seashore to the deepest ocean floor. Yet not a single kind lives in a pond, a river or a lake. Which group is it?",
+   "answer": "Echinoderms",
+   "choices": [
+    "Echinoderms",
+    "Crustaceans",
+    "Cnidarians",
+    "Sponges"
+   ],
+   "context": "Echinoderms, the spiny-skinned animals (sea stars, sea urchins, sand dollars, brittle stars, sea cucumbers and sea lilies), live only in the sea, and very few can stand even the part-fresh water where rivers meet it. Ponds, rivers and lakes hold freshwater sponges, the hydra (a tiny cousin of the jellyfish) and crayfish, which are crustaceans like the lobster."
+  },
+  "first_hash": "1972427ac5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1972427ac5",
+    "was": {
+     "question": "About 7,000 kinds of one group of animals without backbones live everywhere from the seashore to the deepest ocean floor. Yet not a single kind lives in a pond, a river or a lake. Which group is it?",
+     "answer": "Echinoderms",
+     "choices": [
+      "Echinoderms",
+      "Crustaceans",
+      "Cnidarians",
+      "Sponges"
+     ],
+     "context": "Echinoderms, the spiny-skinned animals (sea stars, sea urchins, sand dollars, brittle stars, sea cucumbers and sea lilies), live only in the sea, and very few can stand even the part-fresh water where rivers meet it. Ponds, rivers and lakes hold freshwater sponges, the hydra (a tiny cousin of the jellyfish) and crayfish, which are crustaceans like the lobster."
+    },
+    "why": "Nothing was told of the animals, so sponges fitted as well: the stem now gives the five parts, the plates and the spines, and the context says why none lives in fresh water."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing is told of the animals themselves, and that some sponges live in lakes is taught nowhere, so sponges fit as well. Say what they look like: 'Most have bodies built in fives, with hard, often spiny, plates under the skin.'"
+  }
+ },
+ "354c31f5ee": {
+  "first": {
+   "question": "A young feather star grows on a stalk fixed to the sea floor, then breaks free and crawls off on its feathery arms. Its closest cousins keep their stalks as adults, and in ancient seas they grew so thick that some beds of rock are made almost wholly of their broken pieces. What are they called?",
+   "answer": "Sea lilies",
+   "choices": [
+    "Sea lilies",
+    "Sea fans",
+    "Sea pens",
+    "Sea anemones"
+   ],
+   "context": "Sea lilies and feather stars are crinoids, echinoderms that catch drifting food with their feathery arms. Sea lilies were far more common in ancient seas than now, and some still stand on their stalks in deep water today. Sea fans, sea pens and sea anemones are cnidarians, cousins of the jellyfish."
+  },
+  "first_hash": "93c5a17725",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "93c5a17725",
+    "was": {
+     "question": "A young feather star grows on a stalk fixed to the sea floor, then breaks free and crawls off on its feathery arms. Its closest cousins keep their stalks as adults, and in ancient seas they grew so thick that some beds of rock are made almost wholly of their broken pieces. What are they called?",
+     "answer": "Sea lilies",
+     "choices": [
+      "Sea lilies",
+      "Sea fans",
+      "Sea pens",
+      "Sea anemones"
+     ],
+     "context": "Sea lilies and feather stars are crinoids, echinoderms that catch drifting food with their feathery arms. Sea lilies were far more common in ancient seas than now, and some still stand on their stalks in deep water today. Sea fans, sea pens and sea anemones are cnidarians, cousins of the jellyfish."
+    },
+    "why": "The stem never said what sort of animal a feather star is, so sea fans and sea pens fitted: it is now a cousin of the sea stars and no kin to the corals, and sea pens gave way to sea urchins."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that a feather star is an animal of the starfish's family. A sea pen also stands on a stalk and looks like a feather, and a sea fan stands fixed too, so a reader who does not know what sort of animal this is can only choose by the sound of the names."
+  }
+ },
+ "20c58781bc": {
+  "first": {
+   "question": "A sea cucumber lies on the sea floor like a fat, leathery sausage, gathering mud into its mouth with a ring of short tentacles. Which animals are its closest kin?",
+   "answer": "Sea stars and sea urchins",
+   "choices": [
+    "Sea stars and sea urchins",
+    "Earthworms and leeches",
+    "Slugs and sea snails",
+    "Jellyfish and sea anemones"
+   ],
+   "context": "A sea cucumber is an echinoderm, like sea stars and urchins: tiny pieces of skeleton lie in its leathery skin, and its tentacles are changed tube feet, the kind sea stars walk on. Earthworms and leeches are segmented worms, slugs and sea snails are molluscs, and jellyfish and anemones are cnidarians."
+  },
+  "first_hash": "9daceecd6c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9daceecd6c",
+    "was": {
+     "question": "A sea cucumber lies on the sea floor like a fat, leathery sausage, gathering mud into its mouth with a ring of short tentacles. Which animals are its closest kin?",
+     "answer": "Sea stars and sea urchins",
+     "choices": [
+      "Sea stars and sea urchins",
+      "Earthworms and leeches",
+      "Slugs and sea snails",
+      "Jellyfish and sea anemones"
+     ],
+     "context": "A sea cucumber is an echinoderm, like sea stars and urchins: tiny pieces of skeleton lie in its leathery skin, and its tentacles are changed tube feet, the kind sea stars walk on. Earthworms and leeches are segmented worms, slugs and sea snails are molluscs, and jellyfish and anemones are cnidarians."
+    },
+    "why": "Everything told pointed to a worm or an anemone: the stem now gives the one mark of its true kin, the five rows of tube feet."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Everything told (a sausage shape, eating mud, a ring of tentacles) points to worms or sea anemones. Give one mark of its true kin: five rows of tiny tube feet run along its body, or its body is built in five parts round the middle."
+  }
+ },
+ "7da489aec3": {
+  "first": {
+   "question": "A sea urchin creeps slowly over a rock, grazing on the algae that coat the stone. Its mouth sits on its underside, pressed to the rock. What does it scrape the algae off with?",
+   "answer": "Five teeth that point to the middle",
+   "choices": [
+    "Five teeth that point to the middle",
+    "Two jaws that bite from side to side",
+    "A tongue lined with thousands of teeth",
+    "A stomach it pushes out of its mouth"
+   ],
+   "context": "A sea urchin's mouth holds five hard teeth set in a ring, each pointing toward the centre, and they sharpen themselves as they wear. A snail scrapes with a tongue lined with thousands of tiny teeth, and it is the sea star, not the urchin, that pushes its stomach out of its mouth to eat."
+  },
+  "first_hash": "e09c9cd83f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e09c9cd83f",
+    "was": {
+     "question": "A sea urchin creeps slowly over a rock, grazing on the algae that coat the stone. Its mouth sits on its underside, pressed to the rock. What does it scrape the algae off with?",
+     "answer": "Five teeth that point to the middle",
+     "choices": [
+      "Five teeth that point to the middle",
+      "Two jaws that bite from side to side",
+      "A tongue lined with thousands of teeth",
+      "A stomach it pushes out of its mouth"
+     ],
+     "context": "A sea urchin's mouth holds five hard teeth set in a ring, each pointing toward the centre, and they sharpen themselves as they wear. A snail scrapes with a tongue lined with thousands of tiny teeth, and it is the sea star, not the urchin, that pushes its stomach out of its mouth to eat."
+    },
+    "why": "A snail's rasping tongue fitted better than the answer: the stem now says what an urchin is and gives the star-shaped scratches, which only a ring of teeth can leave."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what a sea urchin is: a round, spiny cousin of the starfish, with its body built in fives. As told, a snail's rasping tongue fits scraping algae off a rock better than the answer does."
+  }
+ },
+ "c80a5566a5": {
+  "first": {
+   "question": "A blue sea star swept off its coral reef onto the sand nearby crawls back to the reef, steering by sight. A sea star has no head at all. Where are its eyes?",
+   "answer": "At the tip of each arm",
+   "choices": [
+    "At the tip of each arm",
+    "Around its mouth, underneath",
+    "In the middle of its back",
+    "Along the sides of each arm"
+   ],
+   "context": "Most sea stars have a small eye at the tip of each arm. The eyes see no colour and no fine detail, but they can make out a big shape such as a reef: blue sea stars whose eyes had been removed only wandered at random."
+  },
+  "first_hash": "532d1601ba",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "532d1601ba",
+    "was": {
+     "question": "A blue sea star swept off its coral reef onto the sand nearby crawls back to the reef, steering by sight. A sea star has no head at all. Where are its eyes?",
+     "answer": "At the tip of each arm",
+     "choices": [
+      "At the tip of each arm",
+      "Around its mouth, underneath",
+      "In the middle of its back",
+      "Along the sides of each arm"
+     ],
+     "context": "Most sea stars have a small eye at the tip of each arm. The eyes see no colour and no fine detail, but they can make out a big shape such as a reef: blue sea stars whose eyes had been removed only wandered at random."
+    },
+    "why": "The middle of the back fitted as well as the arm tips: the stem now says that there is an eye for each arm, that any arm may lead, and that curling the arms up helps the eyes. One choice is new, and the middle of the back is now 'in the middle, on top'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The middle of its back fits as well. Give what leads to the place: 'It has no front or back; any arm may lead the way, and as it crawls it lifts the end of the leading arm.'"
+  }
+ },
+ "f7d72ee9f1": {
+  "first": {
+   "question": "A crab seizes a sea cucumber on the sea floor. The sea cucumber has no shell and no sharp spines, and it is far too slow to crawl away. How does it defend itself?",
+   "answer": "It throws out some of its insides",
+   "choices": [
+    "It throws out some of its insides",
+    "It squirts a cloud of dark ink",
+    "It gives the crab an electric shock",
+    "It stings the crab with its tentacles"
+   ],
+   "context": "Many sea cucumbers throw out part of their gut through the mouth or the rear end, which startles or puts off the attacker, and some shoot out sticky threads that tangle a crab like cobwebs. Over the next few weeks the sea cucumber grows the lost parts back."
+  },
+  "first_hash": "12d47832ba",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "12d47832ba",
+    "was": {
+     "question": "A crab seizes a sea cucumber on the sea floor. The sea cucumber has no shell and no sharp spines, and it is far too slow to crawl away. How does it defend itself?",
+     "answer": "It throws out some of its insides",
+     "choices": [
+      "It throws out some of its insides",
+      "It squirts a cloud of dark ink",
+      "It gives the crab an electric shock",
+      "It stings the crab with its tentacles"
+     ],
+     "context": "Many sea cucumbers throw out part of their gut through the mouth or the rear end, which startles or puts off the attacker, and some shoot out sticky threads that tangle a crab like cobwebs. Over the next few weeks the sea cucumber grows the lost parts back."
+    },
+    "why": "The reader took it for something like a stinging anemone and asked how it could live: the stem now says what it is, that it cannot sting and that it grows lost parts again. The stinging choice gave way to a beak."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a sea cucumber is (a soft, sausage-shaped cousin of the sea stars) and that, like a sea star, it can grow lost parts again. Without the first I took it for something like a sea anemone, which stings with its tentacles, and that is one of the choices."
+  }
+ }
+}
