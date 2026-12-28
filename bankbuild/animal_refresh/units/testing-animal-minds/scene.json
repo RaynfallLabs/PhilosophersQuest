@@ -56,5 +56,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b04"
+ },
+ "56ee522247": {
+  "retell": "Alex the parrot, asked the colour of a group of five that was not there, said 'none'. Pepperberg thinks he saw that no such group was there. Boysen says it may just be what he says when unsure. What would count against Boysen?",
+  "guessed": [],
+  "could_be": [
+   "Say 'none' only when the number is missing, and name the right colour when it is there",
+   "Not say 'none' to hard questions that he is unsure of"
+  ],
+  "fits": {
+   "Say it before he had looked at the tray": "no, because that would be a habit, not a count",
+   "Say it more and more as the tests went on": "no, because that shows nothing about numbers",
+   "Say it whenever a tray was hard to count": "no, because that is just what Boysen says",
+   "Say it only when the number was not there": "yes, being right about when it is missing means that it is not only doubt"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "3329b10bad": {
+  "retell": "Gallup marked sleeping chimps with dye that they could not feel, on brow and ear, and counted touches without and then with a mirror. The counts persuaded him that they knew themselves.",
+  "guessed": [],
+  "could_be": [
+   "They touched the marks on their own faces far more often"
+  ],
+  "fits": {
+   "Threatened the marked chimp in the glass": "no, because the counts persuaded him that they knew themselves",
+   "Searched behind the glass for the other chimp": "no, because that is taking it for another chimp",
+   "Touched the marks far more than before": "yes, more touches with the mirror means that they knew the face was their own",
+   "Touched the marks about as often as before": "no, because no change would show nothing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "395865990d": {
+  "retell": "Two of five magpies had scratched at throat stickers before a mirror. In a repeat, marked wild birds got a mirror or cardboard and picked at themselves more before the cardboard. What did that show?",
+  "guessed": [],
+  "could_be": [
+   "The mirror was not what made them pick, so it gave no sign that they knew themselves",
+   "The first result was not borne out"
+  ],
+  "fits": {
+   "The wild birds saw their stickers with no mirror": "no, because a throat sticker can be seen only in a mirror",
+   "The wild birds saw themselves in the cardboard": "no, because cardboard shows nothing of itself",
+   "It was not the mirror that set them picking": "yes, they picked more with no mirror there",
+   "The wild birds knew themselves in the mirror": "no, because they picked less in front of it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
  }
 }

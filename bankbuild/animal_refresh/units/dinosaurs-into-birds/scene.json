@@ -77,5 +77,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b03"
+ },
+ "53093c18ca": {
+  "retell": "Scientists looked for pigment grains in a feathered dinosaur's fossil. Rods mean black or gray, round grains mean rusty red. Its long wing and leg feathers had rods at the tips and hardly any grains below.",
+  "guessed": [
+   "That a feather with no pigment grains is white"
+  ],
+  "could_be": [
+   "White (or pale) with black or gray tips"
+  ],
+  "fits": {
+   "White, with black tips": "yes, black rods at the tips and no pigment nearer the body",
+   "Gray from end to end": "no, because the part near the body had hardly any grains",
+   "Black, with white tips": "no, because the rods were at the tips",
+   "White, with rusty red tips": "no, because the grains at the tips were rods, not round"
+  },
+  "left_asking": "none; no pigment means white is a fair step",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "9de454c3db": {
+  "retell": "A T. rex's leg bones held a special lining that in living birds only females grow, for a short while, and then break down to use what is stored. What was it for?",
+  "guessed": [],
+  "could_be": [
+   "Making eggshells: calcium for its eggs"
+  ],
+  "fits": {
+   "Storing fat to live on in lean times": "no, because then males would grow it too",
+   "Storing calcium to make eggshells": "yes, only females, for a short time, and then used up",
+   "Bracing the legs to carry heavy eggs": "no, because it is broken down for what is stored in it",
+   "Mending a leg bone after a bad break": "no, because males break bones too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
+ },
+ "33fc9e7046": {
+  "retell": "In 1836 a geologist described big three-toed, two-footed trails in rock. Nobody had the word dinosaur, and giant reptiles were thought four-footed. What did he say made them?",
+  "guessed": [],
+  "could_be": [
+   "Giant birds"
+  ],
+  "fits": {
+   "Giant birds that could not fly": "yes, three toes and two feet",
+   "Giant kangaroos that hopped along": "no, because the prints go left, right",
+   "Giant apes that walked upright": "no, because an ape has five toes",
+   "Giant lizards that ran upright": "no, because giant reptiles were thought to go on four legs"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
  }
 }

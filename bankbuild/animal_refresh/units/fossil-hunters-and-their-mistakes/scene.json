@@ -62,5 +62,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b04"
+ },
+ "4174d1c3ca": {
+  "retell": "Mantell had big fossil plant-eater's teeth and thought of a giant reptile. A museum worker saw that they matched a much smaller living animal's teeth. Which one?",
+  "guessed": [
+   "That the museum worker's animal was a reptile too"
+  ],
+  "could_be": [
+   "An iguana",
+   "Some other plant-eating lizard",
+   "A tortoise"
+  ],
+  "fits": {
+   "A gecko": "no, because a gecko eats insects",
+   "A crocodile": "no, because a crocodile eats meat and is not much smaller",
+   "A rhinoceros": "no, because a rhinoceros is no reptile and not a small animal",
+   "An iguana": "yes, a plant-eating lizard of modest size"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "46971c8465": {
+  "retell": "A dinosaur found on a nest was named egg thief because the eggs were taken for another's. Later the same eggs were shown to hold its own family's babies, and adults were found crouched over nests.",
+  "guessed": [],
+  "could_be": [
+   "Sitting on its own eggs, to warm or guard them"
+  ],
+  "fits": {
+   "Caring for another kind's eggs": "no, because the baby was from its own family",
+   "Caring for eggs of its own": "yes, own family's eggs, arms around them",
+   "Stealing another kind's eggs": "no, because the eggs were its own family's",
+   "Stealing its own kind's eggs": "no, because the grown ones crouched with arms round the eggs"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
  }
 }

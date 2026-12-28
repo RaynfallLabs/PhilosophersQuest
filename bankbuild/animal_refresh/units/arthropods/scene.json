@@ -187,5 +187,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b03"
+ },
+ "2f8c3035d5": {
+  "retell": "A house centipede's venom flows from legs turned into claws that reach forward by its mouth. Which legs?",
+  "guessed": [],
+  "could_be": [
+   "The first pair, just behind the head"
+  ],
+  "fits": {
+   "The last pair, at its tail end": "no, because they are by its mouth and not at the tail",
+   "Every pair, from head to tail": "no, because it runs on the rest",
+   "The first pair, just behind its head": "yes, close to the mouth and reaching forward",
+   "The middle pair, halfway along": "no, because the middle is far from the mouth"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
  }
 }

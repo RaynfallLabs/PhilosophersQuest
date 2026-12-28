@@ -134,5 +134,40 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b01"
+ },
+ "3973744a98": {
+  "retell": "A jawless eel-like fish with a toothed sucker mouth hangs on a trout's side for days and leaves it thin and weak with an open wound. What was it feeding on?",
+  "guessed": [],
+  "could_be": [
+   "The trout's blood and body juices",
+   "The trout's flesh"
+  ],
+  "fits": {
+   "Small fish that swam near the trout": "no, because it hangs on to the trout and the trout has the wound",
+   "Scraps from the trout's own meals": "no, because it holds the side, not the mouth, and leaves a wound",
+   "The trout's blood and body fluids": "yes, a wound in the side and a trout gone thin and weak",
+   "Tiny lice living on the trout's skin": "no, because lice picking would not leave a hole and a weak fish"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
+ },
+ "732add5400": {
+  "retell": "A leech bites a horse; the cut would soon clot, but blood flows while it drinks, and the blood inside the leech stays runny too. What keeps it runny?",
+  "guessed": [],
+  "could_be": [
+   "Something in the leech's spit that stops clotting"
+  ],
+  "fits": {
+   "The saliva from its mouth": "yes, it goes in the cut and down with the blood",
+   "The grip of its jaws": "no, because a grip does nothing to blood already swallowed",
+   "The acid from its stomach": "no, because it does not reach the cut",
+   "The pull of its sucker": "no, because a pull does nothing to swallowed blood"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
  }
 }

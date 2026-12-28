@@ -327,67 +327,6 @@
    ]
   }
  },
- "59ce8a5986": {
-  "first": {
-   "question": "Hawaii's honeycreepers, birds found nowhere else, are dying of bird malaria, which mosquitoes spread. Feral pigs roam the same rain forests, and biologists say the pigs may play a key part in the disease. How do the pigs help it spread?",
-   "answer": "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
-   "choices": [
-    "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
-    "They carry the malaria in their own blood, and mosquitoes pick it up there",
-    "Mosquitoes hide in their bristles by day and ride with them to new valleys",
-    "Their rooting digs up mosquito eggs that lie buried in the forest soil"
-   ],
-   "context": "Pigs push over native tree ferns to eat the soft, starchy core, and the hollows they leave fill with rainwater, where even a small one can raise hundreds of mosquito larvae; Hawaii's malaria mosquito lays its eggs in rafts on standing water, not in soil. Bird malaria lives only in birds and in the mosquitoes that carry it, so the pigs never catch it; they build the mosquitoes' nurseries."
-  },
-  "first_hash": "6a08738ff5",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "6a08738ff5",
-    "was": {
-     "question": "Hawaii's honeycreepers, birds found nowhere else, are dying of bird malaria, which mosquitoes spread. Feral pigs roam the same rain forests, and biologists say the pigs may play a key part in the disease. How do the pigs help it spread?",
-     "answer": "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
-     "choices": [
-      "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
-      "They carry the malaria in their own blood, and mosquitoes pick it up there",
-      "Mosquitoes hide in their bristles by day and ride with them to new valleys",
-      "Their rooting digs up mosquito eggs that lie buried in the forest soil"
-     ],
-     "context": "Pigs push over native tree ferns to eat the soft, starchy core, and the hollows they leave fill with rainwater, where even a small one can raise hundreds of mosquito larvae; Hawaii's malaria mosquito lays its eggs in rafts on standing water, not in soil. Bird malaria lives only in birds and in the mosquitoes that carry it, so the pigs never catch it; they build the mosquitoes' nurseries."
-    },
-    "why": "Pigs as carriers fitted as well, and nothing said what the mosquitoes lack. The stem now says that this malaria lives only in birds and mosquitoes, that the mosquitoes need still water, and that these forests have little. Key and choices unchanged."
-   },
-   {
-    "round": "p2",
-    "from": "767921ff32",
-    "was": {
-     "question": "Hawaii's honeycreepers are small forest birds found nowhere else in the world. They are dying of bird malaria, which mosquitoes carry from one bird to the next. The malaria lives only in birds and in mosquitoes, and these mosquitoes lay their eggs on still water. In some of the mountain forests, though, the ground is young volcanic soil, and water soaks away into it so fast that there are hardly any pools. Pigs that have gone wild roam the same forests, and biologists say that they may play a key part in the disease. How do the pigs help it spread?",
-     "answer": "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
-     "choices": [
-      "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
-      "They carry the malaria in their own blood, and mosquitoes pick it up there",
-      "Mosquitoes hide in their bristles by day and ride with them to new valleys",
-      "Their rooting digs up mosquito eggs that lie buried in the forest soil"
-     ],
-     "context": "The pigs push over native tree ferns to eat the soft, starchy core, and each hollow that they leave holds a small pool after rain. Even a little one can raise hundreds of mosquito larvae. So the pigs make nurseries for mosquitoes in forests where they would otherwise find few. The pigs never catch the malaria themselves. Parks in Hawaii put up fences to keep them out."
-    },
-    "why": "low-country amakihi now tolerate it"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Pigs as carriers of the malaria fits the stem as well. Say that this malaria lives only in birds and mosquitoes, and that rain soaks quickly into the forest floor, so that still water is scarce there."
-  },
-  "check": {
-   "of": "6f667669bc04",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.usgs.gov/news/volcano-watch-mosquito-and-pig-cautionary-tale-two-alien-species"
-   ]
-  }
- },
  "85243925be": {
   "first": {
    "question": "Silver carp, Asian fish that leap as high as 3 metres when a boat motor roars past, now crowd the Mississippi and Illinois rivers. They came to the United States on purpose, to a fish farm in Arkansas in 1973, and most likely escaped into the rivers during floods. What job had they been brought to do?",
@@ -447,6 +386,83 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Silver_carp",
     "https://en.wikipedia.org/wiki/Mosquitofish"
+   ]
+  }
+ },
+ "59ce8a5986": {
+  "first": {
+   "question": "Hawaii's honeycreepers, birds found nowhere else, are dying of bird malaria, which mosquitoes spread. Feral pigs roam the same rain forests, and biologists say the pigs may play a key part in the disease. How do the pigs help it spread?",
+   "answer": "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+   "choices": [
+    "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+    "They carry the malaria in their own blood, and mosquitoes pick it up there",
+    "Mosquitoes hide in their bristles by day and ride with them to new valleys",
+    "Their rooting digs up mosquito eggs that lie buried in the forest soil"
+   ],
+   "context": "Pigs push over native tree ferns to eat the soft, starchy core, and the hollows they leave fill with rainwater, where even a small one can raise hundreds of mosquito larvae; Hawaii's malaria mosquito lays its eggs in rafts on standing water, not in soil. Bird malaria lives only in birds and in the mosquitoes that carry it, so the pigs never catch it; they build the mosquitoes' nurseries."
+  },
+  "first_hash": "6a08738ff5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6a08738ff5",
+    "was": {
+     "question": "Hawaii's honeycreepers, birds found nowhere else, are dying of bird malaria, which mosquitoes spread. Feral pigs roam the same rain forests, and biologists say the pigs may play a key part in the disease. How do the pigs help it spread?",
+     "answer": "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+     "choices": [
+      "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+      "They carry the malaria in their own blood, and mosquitoes pick it up there",
+      "Mosquitoes hide in their bristles by day and ride with them to new valleys",
+      "Their rooting digs up mosquito eggs that lie buried in the forest soil"
+     ],
+     "context": "Pigs push over native tree ferns to eat the soft, starchy core, and the hollows they leave fill with rainwater, where even a small one can raise hundreds of mosquito larvae; Hawaii's malaria mosquito lays its eggs in rafts on standing water, not in soil. Bird malaria lives only in birds and in the mosquitoes that carry it, so the pigs never catch it; they build the mosquitoes' nurseries."
+    },
+    "why": "Pigs as carriers fitted as well, and nothing said what the mosquitoes lack. The stem now says that this malaria lives only in birds and mosquitoes, that the mosquitoes need still water, and that these forests have little. Key and choices unchanged."
+   },
+   {
+    "round": "p2",
+    "from": "767921ff32",
+    "was": {
+     "question": "Hawaii's honeycreepers are small forest birds found nowhere else in the world. They are dying of bird malaria, which mosquitoes carry from one bird to the next. The malaria lives only in birds and in mosquitoes, and these mosquitoes lay their eggs on still water. In some of the mountain forests, though, the ground is young volcanic soil, and water soaks away into it so fast that there are hardly any pools. Pigs that have gone wild roam the same forests, and biologists say that they may play a key part in the disease. How do the pigs help it spread?",
+     "answer": "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+     "choices": [
+      "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+      "They carry the malaria in their own blood, and mosquitoes pick it up there",
+      "Mosquitoes hide in their bristles by day and ride with them to new valleys",
+      "Their rooting digs up mosquito eggs that lie buried in the forest soil"
+     ],
+     "context": "The pigs push over native tree ferns to eat the soft, starchy core, and each hollow that they leave holds a small pool after rain. Even a little one can raise hundreds of mosquito larvae. So the pigs make nurseries for mosquitoes in forests where they would otherwise find few. The pigs never catch the malaria themselves. Parks in Hawaii put up fences to keep them out."
+    },
+    "why": "low-country amakihi now tolerate it"
+   },
+   {
+    "round": "p7",
+    "from": "59ce8a5986",
+    "was": {
+     "question": "Hawaii's honeycreepers are small forest birds found nowhere else in the world. Many of them are dying of bird malaria, which mosquitoes carry from one bird to the next. The malaria lives only in birds and in mosquitoes, and these mosquitoes lay their eggs on still water. In some of the mountain forests, though, the ground is young volcanic soil, and water soaks away into it so fast that there are hardly any pools. Pigs that have gone wild roam the same forests, and biologists say that they may play a key part in the disease. How do the pigs help it spread?",
+     "answer": "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+     "choices": [
+      "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+      "They carry the malaria in their own blood, and mosquitoes pick it up there",
+      "Mosquitoes hide in their bristles by day and ride with them to new valleys",
+      "Their rooting digs up mosquito eggs that lie buried in the forest soil"
+     ],
+     "context": "The pigs push over native tree ferns to eat the soft, starchy core, and each hollow that they leave holds a small pool after rain. Even a little one can raise hundreds of mosquito larvae. So the pigs make nurseries for mosquitoes in forests where they would otherwise find few. The pigs never catch the malaria themselves. Parks in Hawaii put up fences to keep them out."
+    },
+    "why": "nothing in the stem ruled the old one out"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Pigs as carriers of the malaria fits the stem as well. Say that this malaria lives only in birds and mosquitoes, and that rain soaks quickly into the forest floor, so that still water is scarce there."
+  },
+  "check": {
+   "of": "6f667669bc04",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.usgs.gov/news/volcano-watch-mosquito-and-pig-cautionary-tale-two-alien-species"
    ]
   }
  }

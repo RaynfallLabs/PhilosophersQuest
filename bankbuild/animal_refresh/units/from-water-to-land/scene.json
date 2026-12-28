@@ -71,5 +71,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b03"
+ },
+ "98352bcc7f": {
+  "retell": "Scientists filmed coelacanths, big deep-sea fish with two pairs of fleshy fins. They swim, but move the four fins in the order of a walking lizard's legs. Which move together?",
+  "guessed": [
+   "How a lizard walks: the left front leg with the right back one"
+  ],
+  "could_be": [
+   "The left front with the right back, and the other way about"
+  ],
+  "fits": {
+   "The right front fin with the left front fin": "no, because a lizard does not hop with both front feet",
+   "The right front fin with all the other three": "no, because then no foot would be left to stand on",
+   "The right front fin with the left rear fin": "yes, a walking lizard puts down opposite corners together",
+   "The right front fin with the right rear fin": "no, because a lizard does not lift both feet of one side"
+  },
+  "left_asking": "none; picturing a lizard, or a baby crawling, gives it",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "4674d05a42": {
+  "retell": "People supposed the first hands had five fingers. One of the earliest four-legged animals had eight, and others as old had seven and six toes. What does that suggest about five?",
+  "guessed": [],
+  "could_be": [
+   "Early hands had more than five and the number later came down to five"
+  ],
+  "fits": {
+   "By adding fingers to hands that had fewer": "no, because the early ones had more",
+   "By losing fingers from hands that had more": "yes, eight, seven and six came first",
+   "By splitting one broad finger into five": "no, because the early ones already had many",
+   "By keeping the five of the very first hands": "no, because the early ones had not five"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
  }
 }

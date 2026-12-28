@@ -65,5 +65,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b02"
+ },
+ "1b560cc2bb": {
+  "retell": "Geese cross the Himalayas, where thin air gives little oxygen and little to push against. Scientists thought daytime upslope wind helped them, but they climb at night in cold calm air.",
+  "guessed": [
+   "That cold air is denser than warm air"
+  ],
+  "could_be": [
+   "Cold air is denser, so each breath has more oxygen and the wings have more to push on",
+   "Cold air keeps the hard-working birds from overheating"
+  ],
+  "fits": {
+   "It is denser, so wings and lungs get more of it": "yes, it answers both troubles named: oxygen in a breath and air to push against",
+   "It is damper, so it holds up their wings better": "no, because damp air is no help and cold air holds less water",
+   "It is richer, with oxygen as a bigger share of it": "no, because the share of oxygen in air is the same, there is only more or less air",
+   "It is rising, so it carries them up the slopes": "no, because the air is calm at night and cold air sinks"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "ab565551bf": {
+  "retell": "Dried water bears rode ten days outside a spacecraft. Those that met airless space, cosmic rays and raw sunlight mostly died, and the team blamed the ultraviolet. What showed it was not the other two?",
+  "guessed": [],
+  "could_be": [
+   "Other tuns met the vacuum and the rays but were shaded from the sunlight, and most of those revived"
+  ],
+  "fits": {
+   "Tuns left in the Sun on the ground mostly lived": "no, because on the ground there are no rays or airless space to rule out",
+   "Tuns kept inside the spacecraft mostly lived": "no, because inside they met none of the three",
+   "Tuns shaded from the Sun in orbit mostly lived": "yes, they met airless space and rays but not the sunlight",
+   "Tuns flown for just one day mostly lived": "no, because one day has all three dangers in it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
  }
 }

@@ -100,5 +100,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b02"
+ },
+ "ec73cf13a8": {
+  "retell": "Shrimp nets dragged for hours used to drown sea turtles. Now a metal grid across the narrow part lets shrimp through to the end while a turtle is stopped by the bars.",
+  "guessed": [
+   "That there is some way out of the net beside the grid: the stem never mentions a hole or flap, and a turtle merely stopped by bars is still under water in a net"
+  ],
+  "could_be": [
+   "It stops the turtle and guides it out through an opening in the net",
+   "It keeps the turtle from being crushed or buried at the end of the net",
+   "It keeps the turtle near the mouth so it can swim back out"
+  ],
+  "fits": {
+   "It turns the turtle into a side pocket": "no, because a side pocket is still under water and the turtle needs air",
+   "It lifts the turtle up inside the net": "no, because higher up inside the net is still under water",
+   "It holds the turtle until the net comes up": "no, because the net is dragged for two or three hours and the turtle would drown",
+   "It stops the turtle beside a way out": "yes, the only one that lets the turtle reach the air; the opening is new to me but the reasoning leads there"
+  },
+  "left_asking": "What is the way out? A flap or hole, plainly enough: only that choice gets the turtle to the air",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "5df2020ff7": {
+  "retell": "Pronghorn live in the open and rely on sight and running; mule deer keep to gullies and cover. A Wyoming road got bridges over it and passages under it. Which kind used which?",
+  "guessed": [],
+  "could_be": [
+   "Pronghorn mostly over the bridges, mule deer mostly through the underpasses"
+  ],
+  "fits": {
+   "Pronghorn mostly over, mule deer mostly under": "yes, open country and long views for the pronghorn, hiding places for the deer",
+   "Mule deer mostly over, pronghorn mostly under": "no, because it turns their habits round",
+   "Both kinds mostly over, by the bridges": "no, because the deer like to be hidden",
+   "Both kinds mostly under, by the passages": "no, because the pronghorn rely on seeing far"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "c1ac1b77b1": {
+  "retell": "Albatrosses feed at the top of the sea and follow boats that let out long baited lines which end up 50 metres down. Drowned albatrosses are found on the deep hooks. How did they get there?",
+  "guessed": [
+   "That the hooks float for a while behind the boat before they sink"
+  ],
+  "could_be": [
+   "They grabbed the bait near the surface as the line went out, were hooked and were pulled down"
+  ],
+  "fits": {
+   "They went under chasing sunken scraps": "no, because it hardly dives at all",
+   "They snatched a meal before the line sank": "yes, bait at the top as the line went out, then down with it",
+   "They dived after fish on the line": "no, because it hardly dives at all",
+   "They were swept under by storm waves": "no, because they were on the hooks"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
  }
 }

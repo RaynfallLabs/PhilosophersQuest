@@ -136,52 +136,6 @@
    ]
   }
  },
- "4465eda41c": {
-  "first": {
-   "question": "Cleaner wrasse are small reef fish that live by picking parasites off other fish. Masanori Kohda's team marked their throats with brown specks they could see only in a mirror, and the fish scraped their throats on the bottom. Gordon Gallup argued that a fish built to hunt parasites might scrape at any parasite-like speck. Kohda's team then marked some wrasse in blue or green. What did those fish do?",
-   "answer": "Left the blue and green marks alone",
-   "choices": [
-    "Left the blue and green marks alone",
-    "Scraped at them as hard as at brown ones",
-    "Scraped their throats with no mirror there",
-    "Attacked their reflections all over again"
-   ],
-   "context": "Only the brown, parasite-like mark made the fish scrape, and with the usual shallow marks none scraped without a mirror. Kohda's team, who count 17 of 18 marked wrasse as passing, read this as a fish bothering only with a mark that matters to it; Gallup and Frans de Waal doubted that a scraping fish recognizes itself, and the question is still argued."
-  },
-  "first_hash": "7491274175",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "7491274175",
-    "was": {
-     "question": "Cleaner wrasse are small reef fish that live by picking parasites off other fish. Masanori Kohda's team marked their throats with brown specks they could see only in a mirror, and the fish scraped their throats on the bottom. Gordon Gallup argued that a fish built to hunt parasites might scrape at any parasite-like speck. Kohda's team then marked some wrasse in blue or green. What did those fish do?",
-     "answer": "Left the blue and green marks alone",
-     "choices": [
-      "Left the blue and green marks alone",
-      "Scraped at them as hard as at brown ones",
-      "Scraped their throats with no mirror there",
-      "Attacked their reflections all over again"
-     ],
-     "context": "Only the brown, parasite-like mark made the fish scrape, and with the usual shallow marks none scraped without a mirror. Kohda's team, who count 17 of 18 marked wrasse as passing, read this as a fish bothering only with a mark that matters to it; Gallup and Frans de Waal doubted that a scraping fish recognizes itself, and the question is still argued."
-    },
-    "why": "The stem never said what scraping was meant to show or what each side expected. The test, both ideas and the result are now told, and the question asks why the result fits both. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem never says what scraping before a mirror is meant to show, nor what each outcome would mean. Say that touching a mark seen only in a mirror is taken as a sign that an animal knows itself, that Gallup made that test, and what each side would expect the fish to do with a mark that looks like no parasite."
-  },
-  "check": {
-   "of": "e9730a243d98",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001529",
-    "https://en.wikipedia.org/wiki/Mirror_test"
-   ]
-  }
- },
  "20d5157763": {
   "first": {
    "question": "Dogs have not passed the mirror mark test, but they know the world mostly by smell, so Alexandra Horowitz gave them an 'olfactory mirror' instead. In one test each dog sniffed three canisters: its own urine, a dab of anise oil, and its own urine and the anise together. Which canister held the dogs' noses longest?",
@@ -463,6 +417,68 @@
      "hours later, one hauled it up",
      "they gave it only glances"
     ]
+   ]
+  }
+ },
+ "3cdf7934ff": {
+  "first": {
+   "question": "Cleaner wrasse are small reef fish that live by picking parasites off other fish. Masanori Kohda's team marked their throats with brown specks they could see only in a mirror, and the fish scraped their throats on the bottom. Gordon Gallup argued that a fish built to hunt parasites might scrape at any parasite-like speck. Kohda's team then marked some wrasse in blue or green. What did those fish do?",
+   "answer": "Left the blue and green marks alone",
+   "choices": [
+    "Left the blue and green marks alone",
+    "Scraped at them as hard as at brown ones",
+    "Scraped their throats with no mirror there",
+    "Attacked their reflections all over again"
+   ],
+   "context": "Only the brown, parasite-like mark made the fish scrape, and with the usual shallow marks none scraped without a mirror. Kohda's team, who count 17 of 18 marked wrasse as passing, read this as a fish bothering only with a mark that matters to it; Gallup and Frans de Waal doubted that a scraping fish recognizes itself, and the question is still argued."
+  },
+  "first_hash": "7491274175",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7491274175",
+    "was": {
+     "question": "Cleaner wrasse are small reef fish that live by picking parasites off other fish. Masanori Kohda's team marked their throats with brown specks they could see only in a mirror, and the fish scraped their throats on the bottom. Gordon Gallup argued that a fish built to hunt parasites might scrape at any parasite-like speck. Kohda's team then marked some wrasse in blue or green. What did those fish do?",
+     "answer": "Left the blue and green marks alone",
+     "choices": [
+      "Left the blue and green marks alone",
+      "Scraped at them as hard as at brown ones",
+      "Scraped their throats with no mirror there",
+      "Attacked their reflections all over again"
+     ],
+     "context": "Only the brown, parasite-like mark made the fish scrape, and with the usual shallow marks none scraped without a mirror. Kohda's team, who count 17 of 18 marked wrasse as passing, read this as a fish bothering only with a mark that matters to it; Gallup and Frans de Waal doubted that a scraping fish recognizes itself, and the question is still argued."
+    },
+    "why": "The stem never said what scraping was meant to show or what each side expected. The test, both ideas and the result are now told, and the question asks why the result fits both. KEY CHANGED."
+   },
+   {
+    "round": "p7",
+    "from": "4465eda41c",
+    "was": {
+     "question": "Cleaner wrasse are small reef fish that live by picking parasites off other fish. Masanori Kohda's team let some live with a mirror for a week and then put a brown mark, much like a parasite, on their throats. With the mirror there, nearly all the marked fish scraped their throats on the bottom, and the team counted that as passing the mirror test. Gordon Gallup, who invented the test, was not persuaded. He thought that a fish that hunts parasites might react to anything that looks like one, without knowing itself. So the team tried blue and green marks, colours that the fish can see, and no fish scraped at those. The team said that a wrasse cares only about marks that matter to it. Why did this result not settle the argument?",
+     "answer": "Each side's idea could explain it",
+     "choices": [
+      "Each side's idea could explain it",
+      "The fish could not see blue or green",
+      "The fish had never met a mirror before",
+      "The brown marks had not worked either"
+     ],
+     "context": "A fish that knows itself may simply not care about a blue spot. A fish that scrapes at anything like a parasite would take no notice of a blue spot either. The team also found that fish with no mirror did not scrape at the usual brown marks, and it counts 17 of 18 marked wrasse as passing. Gallup and Frans de Waal doubted that the scraping shows a fish knowing itself, and the question is still argued."
+    },
+    "why": "what passing means; which argument"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says what scraping before a mirror is meant to show, nor what each outcome would mean. Say that touching a mark seen only in a mirror is taken as a sign that an animal knows itself, that Gallup made that test, and what each side would expect the fish to do with a mark that looks like no parasite."
+  },
+  "check": {
+   "of": "e9730a243d98",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001529",
+    "https://en.wikipedia.org/wiki/Mirror_test"
    ]
   }
  }

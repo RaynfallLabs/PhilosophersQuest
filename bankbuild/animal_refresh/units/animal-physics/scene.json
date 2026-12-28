@@ -94,5 +94,23 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b03"
+ },
+ "3d6e5eda1f": {
+  "retell": "An electric eel fires 400 shocks a second, which set off the nerves that make a fish's muscles pull, all through its body. If the eel misses, the fish swims off when the volley ends. What happens during the volley?",
+  "guessed": [],
+  "could_be": [
+   "All its muscles clench at once, so it goes stiff and cannot swim",
+   "It twitches and jerks out of its hiding place"
+  ],
+  "fits": {
+   "Every muscle goes slack at once, and it drifts limp": "no, because the shocks make the muscles pull, not let go",
+   "Every muscle clenches at once, and it freezes stiff": "yes, all the nerves set off at once, 400 times a second",
+   "Its muscles jerk one by one, and it thrashes about": "no, because the nerves are set off all through its body together",
+   "Its brain is dazed, and it swims round in circles": "no, because it is the nerves to the muscles that are set off"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
  }
 }

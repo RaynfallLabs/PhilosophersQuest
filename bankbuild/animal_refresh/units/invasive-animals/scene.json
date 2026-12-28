@@ -97,5 +97,59 @@
   "verdict": "clear",
   "needs": "",
   "batch": "r4_b03"
+ },
+ "a2fe36a8b0": {
+  "retell": "Lionfish creep up on small fish and swallow them whole, best nose first. They sometimes blow water jets at the prey, and fish turn their noses into a current. What do the jets do?",
+  "guessed": [],
+  "could_be": [
+   "Make the prey turn to face it so that it goes down nose first"
+  ],
+  "fits": {
+   "They make its prey turn to face it": "yes, fish face a current and go down best nose first",
+   "They wash its venom over its prey": "no, because the venom is for defence and sits in the spines",
+   "They drive its prey out of hiding": "no, because it has already crept up on fish it can see",
+   "They knock its prey senseless": "no, because a jet that a fish turns to face does not stun it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
+ },
+ "5e55d709d3": {
+  "retell": "Night counts in the Everglades met far fewer mammals after pythons spread. To test the blame, they compared the place pythons reached first, lately reached places and unreached places. What pointed to the pythons?",
+  "guessed": [],
+  "could_be": [
+   "Fewest mammals where the snakes had been longest, more where they came lately, most where there were none"
+  ],
+  "fits": {
+   "Mammals were scarcest where pythons had lived longest": "yes, longest snakes, fewest mammals",
+   "Mammals were scarcest where pythons had never lived": "no, because that would clear the snakes",
+   "Mammals were just as scarce in all three places": "no, because that would point to some other cause",
+   "Mammals were commonest where pythons had lived longest": "no, because that would clear the snakes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
+ },
+ "fcf5541a69": {
+  "retell": "Tree snakes reached Guam, and forest birds vanished first in the south, then farther north. Savidge set traps baited with birds to see where the snakes were most common. Lizards kept the snakes fed everywhere. Where were the traps raided most?",
+  "guessed": [
+   "That the snakes stay in great numbers after the birds are gone: the lizards explain it"
+  ],
+  "could_be": [
+   "In the south, where the wild birds had gone first",
+   "At the edge where the birds were just then vanishing"
+  ],
+  "fits": {
+   "Where the forest was thickest and darkest": "no, because the stem says nothing of thick forest",
+   "Where the wild birds were still plentiful": "no, because it would mean that birds do well beside many snakes",
+   "Where the wild birds had mostly vanished": "yes, most snakes where the birds have gone, living on lizards",
+   "Equally often in every part of the island": "no, because then the snakes would not explain why the south went first"
+  },
+  "left_asking": "none; the lizards explain why the snakes stay when the birds are gone",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b06"
  }
 }
