@@ -1,0 +1,416 @@
+{
+ "unit": "farms-factories-shops-and-services",
+ "questions": {
+  "5bb152f03b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: butter making is manufacturing, a sale to grocers is wholesale, a sale to the visitor is retail, a paid tour is a service",
+     "result": "ok",
+     "source": "https://www.bls.gov/iag/tgs/iag42.htm",
+     "note": "BLS: wholesalers sell merchandise to other businesses."
+    },
+    {
+     "claim": "The Shattos (Osborn, Missouri) sold their milk to other processors, then began to bottle and sell it themselves in 2003",
+     "result": "ok",
+     "source": "https://ruralmissouri.org/?p=8393",
+     "note": "The farm's own page: 'In June 2003 our family began processing our own milk on the farm' (https://shattomilk.com/about/). Its history page says that dairy cooperatives bought the bulk milk."
+    },
+    {
+     "claim": "More than 75 grocery stores carry the milk",
+     "result": "ok",
+     "source": "https://ruralmissouri.org/?p=8393",
+     "note": "The farm's store locator now lists about 138 places, so 'more than 75' is still true."
+    },
+    {
+     "claim": "The farm makes butter, and grocery stores sell it",
+     "result": "ok",
+     "source": "https://perishablenews.com/dairy/locally-made-artisan-butter-hits-shelves-in-time-for-the-holidays/",
+     "note": "The butters go to 'store shelves', at the farm and at select grocery stores around Kansas City and St. Joseph."
+    },
+    {
+     "claim": "Visitors buy 'in a little store on the farm'",
+     "result": "error",
+     "source": "https://ruralmissouri.org/?p=8393",
+     "note": "The first country store was outgrown: 'Tours became so popular that a larger store was required, complete with an ice cream bar, gift shop and cheese room.' The stem says 'now', so 'little' is wrong. FIX: 'in a store of its own on the farm' (drop 'little')."
+    },
+    {
+     "claim": "It sells to the grocers 'by the crate'",
+     "result": "uncertain",
+     "source": "https://ruralmissouri.org/?p=8393",
+     "note": "No page I could open mentions crates; it is likely but imagined. It also hints that quantity makes a sale wholesale, which question 2 teaches is false. FIX: 'It sells milk and butter to more than 75 grocery stores, which sell them to shoppers.'"
+    },
+    {
+     "claim": "Visitors pay for the tour and can milk a cow",
+     "result": "ok",
+     "source": "https://kcparent.com/locations/shatto-dairy-farm",
+     "note": "'Tours are $4.00 per person, children two and under are free', and the writer's daughter milked a cow. A second visitor says the same (https://www.sengerson.com/shatto-milk-tour/). The farm's own tour page does not mention milking today, but nothing contradicts it."
+    },
+    {
+     "claim": "Wrong choices: 'growing' for butter, and wholesale and retail swapped",
+     "result": "ok",
+     "source": "https://www.bls.gov/iag/tgs/iag42.htm",
+     "note": "All three are wrong for the four businesses in the order told."
+    }
+   ]
+  },
+  "d8f1bdb4e1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a sale of goods to a store that will sell them again is wholesale; what counts is who buys",
+     "result": "ok",
+     "source": "https://www.bls.gov/iag/tgs/iag42.htm",
+     "note": "Wholesalers 'sell merchandise to other businesses'."
+    },
+    {
+     "claim": "Costco is counted as retail in spite of its name",
+     "result": "ok",
+     "source": "https://www2.census.gov/econ2012/Reference_materials/htm%20files/2007_45291010.htm",
+     "note": "The Census Bureau describes warehouse clubs as 'primarily engaged in retailing'. Wikipedia and Grokipedia call Costco a warehouse club retailer."
+    },
+    {
+     "claim": "Anyone may join, for a yearly fee",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/909832/000090983219000019/cost10k9119.htm",
+     "note": "'Gold Star memberships are available to individuals.' The fee is $65 a year since September 2024 (https://grokipedia.com/page/Costco)."
+    },
+    {
+     "claim": "Most of Costco's members are families",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/909832/000090983219000019/cost10k9119.htm",
+     "note": "Fiscal 2019: 42.9 million Gold Star members, 11.0 million business members."
+    },
+    {
+     "claim": "Wrong choices: a lower price, buying straight from the mill, a members-only store",
+     "result": "ok",
+     "source": "https://www.bls.gov/iag/tgs/iag42.htm",
+     "note": "In each the family is still the last user, so none makes the sale wholesale."
+    }
+   ]
+  },
+  "79293edc04": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY and context: a service cannot be stored, so the haircuts of May and June are lost for good",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Service_economy",
+     "note": "'services cannot be stockpiled or deferred, as their utility perishes if unused'."
+    },
+    {
+     "claim": "An empty seat on tonight's flight is lost for good",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yield_management",
+     "note": "'When the aircraft departs, the unsold seats cannot generate any revenue and thus can be said to have perished'."
+    },
+    {
+     "claim": "Wrong choices: customers all back; long hair is more work; he cuts too slowly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Service_economy",
+     "note": "The stem fixes the old prices and says that he cut them all in July, so each man paid once where he would have paid about three times. The scene is made up and says so by its form."
+    }
+   ]
+  },
+  "32e50e516e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "About three of every four Americans at work in 1800 worked on farms",
+     "result": "ok",
+     "source": "https://hsus.cambridge.org/HSUSWeb/toc/showEssayPathIdBa.ESS.02.html",
+     "note": "Historical Statistics of the United States: 'approximately three fourths of the labor force'; 74.4 percent in Thomas Weiss's estimates for 1800. This is a better source than the two reposts in the fact sheet."
+    },
+    {
+     "claim": "Ripe wheat spoils if it is not cut within about ten days",
+     "result": "ok",
+     "source": "https://www.ebsco.com/research-starters/history/mccormick-invents-reaper",
+     "note": "Second source: 'from four to ten days' (https://www.heritage-history.com/index.php?c=read&author=bachman&book=inventors&story=mccormick)."
+    },
+    {
+     "claim": "'With the hand tools of the time six people could cut only about two acres a day'",
+     "result": "error",
+     "source": "https://wisconsinhistory.org/Records/Image/IM48757",
+     "note": "The source (Livesay, for 1830, not 1800) says that a crew of six could HARVEST two acres, not cut them. For cutting, the figure is far too low: the Wisconsin Historical Society's chart gives one man half an acre a day with a sickle (1800) and two and a half acres with a cradle (1800 to 1831), and a second source gives two to two and a half acres for a man with a cradle and half an acre a day to cut AND bind with a sickle (https://www.heritage-history.com/index.php?c=read&author=bachman&book=inventors&story=mccormick). FIX: 'and with a sickle one person could cut and bind only about half an acre a day'. The key stands unchanged."
+    },
+    {
+     "claim": "KEY: with half the farmers gone, too few would be left to get the wheat in",
+     "result": "ok",
+     "source": "https://www.richmondfed.org/publications/research/econ_focus/2016/q3-4/economic_history",
+     "note": "The reaper 'broke the harvest-labor bottleneck by allowing the farmer to reap as much as he could sow': labor at harvest was the limit, not land."
+    },
+    {
+     "claim": "Wrong choices: town people eat more; more land each; fewer farmers to feed",
+     "result": "ok",
+     "source": "https://www.ebsco.com/research-starters/history/mccormick-invents-reaper",
+     "note": "The stem already gives all the land wanted, and those who moved still eat."
+    },
+    {
+     "claim": "Context: in the 1840s McCormick's horse-drawn reaper could cut ten acres or more in a day",
+     "result": "ok",
+     "source": "https://www.ebsco.com/research-starters/history/mccormick-invents-reaper",
+     "note": "'between ten and fifteen acres per day'. Grokipedia: up to 12."
+    },
+    {
+     "claim": "Context: 'By the 1840s ... people could begin to leave the fields without the country going hungry'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Cyrus_McCormick",
+     "note": "The timing is off. Only about fifty of his reapers had been sold by 1844; they spread in the 1850s. And farming's share of workers was already falling before then (74.4 percent in 1800 to 55.8 in 1860, Historical Statistics). FIX: 'By the 1840s Cyrus McCormick's reaper, pulled by horses, could cut ten acres or more in a day. As such machines spread, a smaller part of the people could bring in the country's wheat.'"
+    }
+   ]
+  },
+  "32813ea286": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'Year after year from 1866 to 1936, an acre of American corn gave about 26 bushels'",
+     "result": "error",
+     "source": "https://fred.stlouisfed.org/data/A0137JUSA254NNBR",
+     "note": "26 is the AVERAGE of those seventy years. Single years ran from 15.7 bushels (1934) to 31.7 (1906); 1901 gave 18.2. Purdue says that yields 'only averaged about 26 bu/ac' (https://agry.purdue.edu/Ext/corn/news/timeless/YieldTrends.html). FIX: 'From 1866 to 1936, good years and bad together, an acre of American corn gave about 26 bushels on average, and the average did not rise.'"
+    },
+    {
+     "claim": "Growing it took far fewer hours of work in those years",
+     "result": "ok",
+     "source": "https://www.museum.state.il.us/OHIA/htmls/activities_resources/mechanization_farming_lesson.html",
+     "note": "100 bushels: about 80 hours in 1850, 40 in 1890, 20 in 1930."
+    },
+    {
+     "claim": "By 1948 an acre gave about 43 bushels",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/amber-waves/2018/march/agricultural-productivity-growth-in-the-united-states-1948-2015",
+     "note": "FRED gives 42.8. Better fertilizer helped as well as hybrid seed, but the stem does not deny it."
+    },
+    {
+     "claim": "'for no more work' (1948)",
+     "result": "ok",
+     "source": "https://www.farm-equipment.com/articles/10809-from-the-september-2014-print-edition-productivity-of-agriculture-has-continuously-improved",
+     "note": "15 to 20 hours on 2.5 acres in 1930; 10 to 14 hours on 2 acres in 1945: about 6 to 8 hours an acre, then 5 to 7. The tables of hours an acre (USDA Bulletin 346) would not open."
+    },
+    {
+     "claim": "KEY: the seed gives more corn where land is short and hands are not; both machine choices and the hours choice are wrong",
+     "result": "ok",
+     "source": "https://agry.purdue.edu/Ext/corn/news/timeless/YieldTrends.html",
+     "note": "Yields stood still while machines came in, and rose with hybrids from about 1937."
+    },
+    {
+     "claim": "Context: about 168 bushels in 2015, with far less work than in 1948",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/amber-waves/2018/march/agricultural-productivity-growth-in-the-united-states-1948-2015",
+     "note": "Farm labor as a whole fell by about 75 percent."
+    }
+   ]
+  },
+  "1da3f33e55": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "In 1910 about a quarter of all harvested land went to feed horses and mules",
+     "result": "ok",
+     "source": "https://hsus.cambridge.org/HSUSWeb/toc/showEssayIdDa.ESS.03.html",
+     "note": "'In 1910 about 27 percent of all American cropland harvested was devoted to feeding 24 million horses and mules.' 'More than a quarter' would be closer."
+    },
+    {
+     "claim": "A tractor of 1930 ran on gasoline",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/economic-history-of-tractors-in-the-united-states/",
+     "note": "Diesel came in the mid-1930s."
+    },
+    {
+     "claim": "KEY: more wheat, since the feed land can now grow wheat",
+     "result": "ok",
+     "source": "https://hsus.cambridge.org/HSUSWeb/toc/showEssayIdDa.ESS.02.html",
+     "note": "'about one quarter of U.S. cropland was converted from growing feed for work animals to growing products for human consumption'."
+    },
+    {
+     "claim": "Wrong choices: faster plowing; no more acres; the same yield",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/economic-history-of-tractors-in-the-united-states/",
+     "note": "A tractor may well plow faster, but every acre is already planted, so speed adds no wheat. The other two give a true reason for a false answer."
+    },
+    {
+     "claim": "Context: 26.5 million farm horses and mules in 1915, about 3 million by 1960; about a quarter of the cropland changed over",
+     "result": "ok",
+     "source": "https://hsus.cambridge.org/HSUSWeb/toc/showEssayIdDa.ESS.02.html",
+     "note": "26.5 million to 3.1 million."
+    }
+   ]
+  },
+  "235d376a1e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Two of every five American workers farmed in 1900",
+     "result": "ok",
+     "source": "http://www.strategy-business.com/blog/US-Farms-Still-Feed-the-World-But-Farm-Jobs-Dwindle",
+     "note": "41 percent; the same figure is in the Department of Agriculture's bulletin EIB-3 (https://ers.usda.gov/sites/default/files/_laserfiche/publications/44197/13566_eib3_1_.pdf, search extract only)."
+    },
+    {
+     "claim": "Fewer than two in a hundred do now",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/data-products/chart-gallery/58282",
+     "note": "1.2 percent in 2022."
+    },
+    {
+     "claim": "A farmer of 1900 kept back corn for seed; hybrid seed is bought each year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pioneer_Hi_Bred_International",
+     "note": "Farmers 'commonly saved and replanted seeds'."
+    },
+    {
+     "claim": "KEY: factories now do part of the old farm's work",
+     "result": "ok",
+     "source": "https://hsus.cambridge.org/HSUSWeb/toc/showEssayIdDa.ESS.03.html",
+     "note": "'The decline in draft animals was the flip side of the growth in the demand for petroleum products.'"
+    },
+    {
+     "claim": "WRONG CHOICE: 'No, since factories now make most of the food themselves'",
+     "result": "uncertain",
+     "source": "https://cdc.gov/nchs/products/databriefs/db536.htm",
+     "note": "In everyday words this is close to true: 55.0 percent of the calories that Americans eat come from ultra-processed foods, which are made in factories (August 2021 to August 2023, search extract). It is wrong only because the question asks who GROWS the food, and a well-read student could defend it. FIX: 'No, since factories now make most of the food without farms'."
+    },
+    {
+     "claim": "WRONG CHOICES: the two 'Yes' choices",
+     "result": "ok",
+     "source": "https://hsus.cambridge.org/HSUSWeb/toc/showEssayIdDa.ESS.03.html",
+     "note": "Both leave out those who build the tractor and make the fuel and fertilizer."
+    },
+    {
+     "claim": "Context: some who left the fields went to make what farmers now buy",
+     "result": "ok",
+     "source": "https://www.richmondfed.org/publications/research/econ_focus/2016/q3-4/economic_history",
+     "note": "'displaced workers migrated more rapidly from farms to factories'. EH.net says that many later worked in manufacturing and services."
+    }
+   ]
+  },
+  "3c7fbb8a68": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "By 2018 about six in ten workers had kinds of jobs not on the list of 1940",
+     "result": "ok",
+     "source": "https://news.mit.edu/2024/most-work-is-new-work-us-census-data-shows-0401",
+     "note": "'about six out of 10 jobs people are doing at present didn't exist in 1940'; the study covers 1940 to 2018."
+    },
+    {
+     "claim": "'Engineers of computer applications' is one of the new titles",
+     "result": "ok",
+     "source": "https://news.mit.edu/2024/most-work-is-new-work-us-census-data-shows-0401",
+     "note": "First listed in 1970."
+    },
+    {
+     "claim": "41 percent on farms in 1900, under 2 percent now",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/data-products/chart-gallery/58282",
+     "note": "See the check of question 7."
+    },
+    {
+     "claim": "KEY: many more would farm, and much other work would go undone",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/economic-history-of-tractors-in-the-united-states/",
+     "note": "'mechanization freed up millions of farm operators, unpaid family workers, and farm hands', many of whom later worked in manufacturing and services."
+    },
+    {
+     "claim": "Wrong choices: all other work still done; cheaper food; as few farmers",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/amber-waves/2018/march/agricultural-productivity-growth-in-the-united-states-1948-2015",
+     "note": "Output rose about 170 percent while labor fell about 75 percent, 1948 to 2015. Without the machines and seed the same food would need far more hands and cost more."
+    },
+    {
+     "claim": "Context: Philo Farnsworth got his idea for television from the straight rows his plow left in a potato field",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Philo_Farnsworth",
+     "note": "'while plowing potato fields on his family's farm'. The Indiana Historical Bureau quotes 'straight rows created by the horses as he plowed' (https://blog.history.in.gov/the-damned-thing-works-philo-t-farnsworth-the-invention-of-television/). Some tellings say a harrow. The story comes from him and his family; the drawing of 1922 for his teacher bears out the date."
+    }
+   ]
+  },
+  "58bbbd3981": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The Census Bureau adds a job to its list when enough people do it; 'Technician, fingernail' was added in 2000",
+     "result": "ok",
+     "source": "https://news.mit.edu/2024/most-work-is-new-work-us-census-data-shows-0401",
+     "note": ""
+    },
+    {
+     "claim": "People have painted their nails for thousands of years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nail_polish",
+     "note": "China, about 3000 BC."
+    },
+    {
+     "claim": "'In 1901 the average family spent about 43 cents of each dollar on food'",
+     "result": "uncertain",
+     "source": "https://www.bls.gov/opub/ted/2006/may/wk4/art05.htm",
+     "note": "The figure is right (42.5 percent), and the Bureau of Labor Statistics itself says 'U.S. households'. But the study behind it covered 25,440 families of wage workers and small salaried employees in the leading industrial centers of 33 states (search extracts of the Commissioner of Labor's report), so farm families, whom the same sentence mentions, were left out. FIX: 'In 1901 the average working family in town spent about 43 cents of each dollar on food'."
+    },
+    {
+     "claim": "By 2002 food took about 13 cents; fewer than two in a hundred farmed",
+     "result": "ok",
+     "source": "https://www.bls.gov/opub/ted/2006/may/wk4/art05.htm",
+     "note": "13.1 percent in 2002-03; 1.9 percent of workers on farms in 2000 (EIB-3)."
+    },
+    {
+     "claim": "KEY: people had more money left once their food was paid for",
+     "result": "uncertain",
+     "source": "https://www.nailsmag.com/391994/the-asian-influence",
+     "note": "True, and the best of the four choices, but the case has a second, more direct cause that the stem never mentions: the price fell by about half. NAILS magazine tells of a full set at $50 in the 1970s and $25 twenty years later, once Vietnamese immigrants opened salons, and says that they 'opened up nail care to a whole new market' and that 'lower prices have meant greater accessibility to a service that was long considered a luxury'. No choice offers this, so the key is safe; a reader who knows it will still think the account incomplete. FIX: name it in the context ('New salons brought the price down, too'), or ask in the stem what change in families' budgets helped to bring in so many customers."
+    },
+    {
+     "claim": "Wrong choices: needed other work; looks before food; read of it on the list",
+     "result": "ok",
+     "source": "https://news.mit.edu/2024/most-work-is-new-work-us-census-data-shows-0401",
+     "note": "The first explains the workers and not the customers; the last has cause and effect the wrong way around."
+    },
+    {
+     "claim": "Context: about eight in ten Americans at work have jobs in services",
+     "result": "ok",
+     "source": "https://www.bls.gov/emp/tables/employment-by-major-industry-sector.htm",
+     "note": "About 81 percent in 2025."
+    }
+   ]
+  },
+  "9f4a2572ea": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About 17.6 million factory workers in 1987 and about 12.4 million in 2017",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/MANEMP",
+     "note": "The twelve months average 17.61 million in 1987 and 12.41 million in 2017."
+    },
+    {
+     "claim": "By 2017 about eight in ten workers worked in services",
+     "result": "ok",
+     "source": "https://www.umsl.edu/~keelr/280/employment_sectors_2015.html",
+     "note": "The Bureau of Labor Statistics table: 80.1 percent in 2014, with 81.0 projected for 2024."
+    },
+    {
+     "claim": "KEY: the count of workers does not show output; she needs what each turned out",
+     "result": "ok",
+     "source": "https://www.pewresearch.org/short-reads/2017/07/25/most-americans-unaware-that-as-u-s-manufacturing-jobs-have-disappeared-output-has-grown/",
+     "note": "Labor productivity in factories was two and a half times that of early 1987."
+    },
+    {
+     "claim": "Context: factories made over 80 percent more in 2017 than thirty years before",
+     "result": "ok",
+     "source": "https://www.pewresearch.org/short-reads/2017/07/25/most-americans-unaware-that-as-u-s-manufacturing-jobs-have-disappeared-output-has-grown/",
+     "note": "'more than 80% above its level 30 years ago', first quarter of 2017, with inflation taken out. The growth was uneven: computers soared, and clothing fell 85 percent."
+    },
+    {
+     "claim": "Context: nearly half of those Pew asked said that factories made less",
+     "result": "ok",
+     "source": "https://www.pewresearch.org/short-reads/2017/07/25/most-americans-unaware-that-as-u-s-manufacturing-jobs-have-disappeared-output-has-grown/",
+     "note": "47 percent."
+    },
+    {
+     "claim": "Wrong choices: closed factories; fewer workers means less made; services bought instead",
+     "result": "ok",
+     "source": "https://www.pewresearch.org/short-reads/2017/07/25/most-americans-unaware-that-as-u-s-manufacturing-jobs-have-disappeared-output-has-grown/",
+     "note": "Output rose while the number of workers fell, so both 'Yes' choices are false; a count of closings says nothing of what was made."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong. The three errors are wordings in stems (questions 1, 4 and 5), each with a fix that leaves the key and the choices as they are. Several USDA and NBER PDFs refused WebFetch (403), so the hours of work an acre for corn rest on two secondary pages. Where a note says 'search extract', the page itself was not opened."
+}

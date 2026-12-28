@@ -17,6 +17,7 @@ reader's are built into the specs: the whole scene comes first.
 - The pin factory: its numbers and why it works, T1 `many-hands-one-pin`; Smith's three causes, the boy and
   the string, the porter, T3 `adam-smiths-big-book`.
 - Smith's Scottish wine: T2 `why-nations-trade`. The butcher and the invisible hand: T2 `meet-adam-smith`.
+- Smith's lecture on dealers who keep their word (the trader with twenty bargains a day): T2 `honest-dealing` keys it, so `meet-adam-smith` must not. The baker's dozen, the hallmark date letter, Holiday Inn's inspectors, Wanamaker's promise and the diamond dealers' handshake belong to `honest-dealing` too.
 - Yap, cowries, cigarettes in the camp: T2 `strange-moneys`. The camp's trading priest: T3 `the-middleman`.
 - Isaac Newton at the Mint: T2 `the-first-coins`; Newton and the South Sea: T4 `bubbles`.
 - J. C. Penney: T3 `sales-coupons-and-tricks`. New Coke: T2 `free-enterprise`. Kodak: T3 `new-things-push-out-old`.

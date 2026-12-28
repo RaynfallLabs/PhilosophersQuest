@@ -1,0 +1,87 @@
+{
+ "unit": "dollars-yen-and-euros",
+ "questions": {
+  "6f3cd0e513": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.swissinfo.ch/eng/swiss-shoppers-lured-by-snb-bargains-get-extra-trams-to-germany/41220382",
+    "https://en.wikipedia.org/wiki/Swiss_franc"
+   ]
+  },
+  "6ec33a1ba9": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://publishersweekly.com/pw/print/20071203/10542-american-houses-contend-with-rising-canadian-dollar.html",
+    "https://en.wikipedia.org/wiki/Canadian_dollar"
+   ]
+  },
+  "b5c4baada6": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+    "https://www.cnbc.com/2023/11/03/weak-yen-forces-japan-to-shrink-historic-military-spending-plan.html"
+   ]
+  },
+  "900e4567c1": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+    "https://fred.stlouisfed.org/data/JPNCPIALLMINMEI"
+   ]
+  },
+  "cd1dce08a0": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://home.treasury.gov/news/press-releases/ls377",
+    "https://en.wikipedia.org/wiki/Ecuadorian_sucre"
+   ]
+  },
+  "78bfc4ac9f": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://raw.githubusercontent.com/TheEconomist/big-mac-data/master/source-data/big-mac-source-data-v2.csv",
+    "https://en.wikipedia.org/wiki/Big_Mac_Index",
+    "https://slate.com/business/2012/05/why-big-macs-are-cheap-in-argentina.html"
+   ]
+  },
+  "db614dded5": {
+   "verdict": "pass",
+   "why": "The scene reader's 'thin': nothing rules out that the notes lost worth between one border and the next, and the answer leaves him asking whether the booths cheated Paulo. One clause says that the moneys' prices in one another were fixed (true from January 1999), and the key now says what the booth kept and why.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "such as the franc in France and the mark in Germany. At every border he went to a booth and changed his notes for those of the next country, so that he could pay for fuel and meals.",
+     "new": "such as the French franc and the German mark. Each money had a fixed price in the others. At every border he went to a booth and changed his notes for those of the next country, to pay for fuel and meals."
+    },
+    {
+     "where": "choices",
+     "old": "Each booth had given him a little less than it took",
+     "new": "Each booth had kept a little of his money as its pay"
+    }
+   ],
+   "sources": [
+    "https://www.irishtimes.com/business/foreign-exchange-need-not-be-a-costly-business-for-travellers-1.308653",
+    "https://grokipedia.com/page/Euro"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "such as the franc in France and the mark in Germany. At every border he went to a booth and changed his notes for those of the next country, so that he could pay for fuel and meals.",
+     "new": "such as the French franc and the German mark. Each money had a fixed price in the others. At every border he went to a booth and changed his notes for those of the next country, to pay for fuel and meals."
+    },
+    {
+     "where": "choices",
+     "old": "Each booth had given him a little less than it took",
+     "new": "Each booth had kept a little of his money as its pay"
+    }
+   ],
+   "was": "98ef0ec978"
+  }
+ }
+}

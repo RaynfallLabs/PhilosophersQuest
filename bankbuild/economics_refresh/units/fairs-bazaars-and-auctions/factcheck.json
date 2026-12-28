@@ -1,0 +1,440 @@
+{
+ "unit": "fairs-bazaars-and-auctions",
+ "questions": {
+  "005a5d4fe6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a jeweler who moves among many jewelers will most likely see more buyers, because shoppers go where they can compare",
+     "result": "ok",
+     "source": "https://www.econ.iastate.edu/ask-an-economist/why-are-similar-types-shops-located-clumps",
+     "note": "Easier access to comparison-shopping customers is one of the reasons given for clusters; the case itself is made up and asks for the likeliest result."
+    },
+    {
+     "claim": "The bazaar is covered and has thousands of shops",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grand_Bazaar,_Istanbul",
+     "note": "3,300 to over 4,000 shops, about 61 covered streets; Wikipedia says over 4,000."
+    },
+    {
+     "claim": "Old rules, now gone, kept each trade to its own street",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul",
+     "note": "'traders of the same type of goods were forcibly concentrated along one road'; the arrangement faded and the guilds were abolished in 1913."
+    },
+    {
+     "claim": "Hundreds of jewelers still sell gold there side by side",
+     "result": "ok",
+     "source": "https://www.ksl.com/article/51636188/theres-a-hidden-world-behind-istanbuls-grand-bazaar-that-hasnt-changed-in-centuries",
+     "note": "532 jewelers, gold dealers and jewelry shops in 2017; they line Kalpakcilar street (Wikipedia)."
+    },
+    {
+     "claim": "Rent on the main jewelers' street is about the highest in the city",
+     "result": "ok",
+     "source": "https://www.dailysabah.com/real-estate/2015/08/16/istanbuls-most-expensive-place-to-rent-property-the-grand-bazaar",
+     "note": "Read as a search extract only (the page refuses fetches). A 2015 valuation study put Kalpakcilar first at about $3,500 a square meter a month, ten times Istiklal Street. Other firms' lists leave the bazaar out; 'about the highest' is fair."
+    },
+    {
+     "claim": "Wrong: rivals take his buyers; same rings, same buyers; he must ask more for the rent",
+     "result": "ok",
+     "source": "https://www.econ.iastate.edu/ask-an-economist/why-are-similar-types-shops-located-clumps",
+     "note": "None is the likeliest result in the stem's case: buyers can walk to the next window, so he cannot load the rent on the price."
+    }
+   ]
+  },
+  "5b6c66e184": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the fees had fallen by 1299",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Champagne_fairs",
+     "note": "Table of taxes levied at the five fairs, livres tournois: about 5,800 in c. 1275; 8,383 in 1296; 3,320 in 1298-9. The 1299 figure is below the 1275 one and below the 4,360 to 4,860 given for before the tax changes of 1292-6, so 'fallen' holds from any starting point. Column sums rechecked: 8,383 and 3,320 leave out Lagny in both years, so they compare like with like."
+    },
+    {
+     "claim": "Key's cause: merchants went elsewhere",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Champagne_fairs",
+     "note": "Edwards and Ogilvie's account: Philip's taxing and jailing of Italians and shutting out of Flemings hurt the fairs within 15 years of 1285; Bruges took their place."
+    },
+    {
+     "claim": "Wrong: 'They had risen, since each merchant now paid more'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Champagne_fairs",
+     "note": "False for 1299. Note that yields DID spike in 1296 after the tax changes of 1292-6, so the date 1299 in the stem must stay."
+    },
+    {
+     "claim": "Wrong: French merchants filled the gaps; merchants were too poor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Champagne_fairs",
+     "note": "Yields fell by 60 percent in about three years; no source gives poverty as the cause."
+    },
+    {
+     "claim": "The counts kept guards of the fair and courts that enforced debts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Champagne_fairs",
+     "note": "'Guards of the Fair' heard complaints and enforced contracts, shutting out defaulters."
+    },
+    {
+     "claim": "Each merchant paid a small fee",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Champagne_fairs",
+     "note": "Tolls typically 1 to 2 percent of the value of sales."
+    },
+    {
+     "claim": "Champagne passed to Philip IV in 1285; he needed money for wars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philip_IV_of_France",
+     "note": "Marriage to Joan in 1284; king in 1285. Wars with Aragon, England and Flanders drove up his spending."
+    },
+    {
+     "claim": "He shut out the merchants of Flanders",
+     "result": "ok",
+     "source": "https://brewminate.com/medieval-economy-the-great-depression-of-the-14th-century/",
+     "note": "Rothbard: 'decreed the exclusion of the Flemings'; Wikipedia agrees. No page opened gives the exact year; the war with Flanders began in 1297."
+    },
+    {
+     "claim": "He took heavy taxes from Italian merchants and jailed some",
+     "result": "ok",
+     "source": "https://sheilaghogilvie.com/wp-content/uploads/publications/Edwards-Ogilvie-2012-Champagne-Fairs.pdf",
+     "note": "Search extract of the paper: Lombards arrested in 1291 and freed only after paying large sums, and charged again in 1292, 1295 and 1297. Wikipedia: 'confiscatory taxation and incarceration'."
+    },
+    {
+     "claim": "Context quotation of 1148: 'nothing less than the ruin of my fairs'",
+     "result": "ok",
+     "source": "https://sheilaghogilvie.com/wp-content/uploads/publications/Edwards-Ogilvie-2012-Champagne-Fairs.pdf",
+     "note": "The PDF would not open as text. Search extracts give the robbery of the money changers from Vezelay on the way to the Provins fair and Count Thibaut II's letter, and report that the Journal of Economic Perspectives 28:4 (2014) quotes 'tends to nothing less than the ruin of my fairs' from Edwards and Ogilvie 2012, p. 132. A named translation, so the wording stands."
+    },
+    {
+     "claim": "Context: in time the great fairs drew only people from nearby",
+     "result": "ok",
+     "source": "https://www.medievalists.net/2012/03/what-lessons-for-economic-development-can-we-draw-from-the-champagne-fairs/",
+     "note": "'declined to mere regional markets after c. 1350'."
+    }
+   ]
+  },
+  "d756f7b8ee": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stoeckl had orders to take no less than $5 million",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1994/winter/alaska-check",
+     "note": "An American offer of 'not less than $5 million'."
+    },
+    {
+     "claim": "Seward spoke of $5 million, or a little more; Stoeckl did not say yes; Seward went higher",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1994/winter/alaska-check",
+     "note": "March 14, 1867: $5 million, then 'perhaps $5.5 million, but no more'; Stoeckl kept silent; on March 15 Seward asked the cabinet for leave to pay $7 million."
+    },
+    {
+     "claim": "In about two weeks they settled on $7.2 million",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1994/winter/alaska-check",
+     "note": "March 14 to March 30, 1867: 16 days."
+    },
+    {
+     "claim": "Key: knowing the orders, Seward would most likely have paid about $5 million",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1994/winter/alaska-check",
+     "note": "The archives' historian: 'Stoeckl's silence and Seward's desire resulted in a $2 million increase for Russia.'"
+    },
+    {
+     "claim": "Wrong: would think less of the land; wanted it as much, so $7 million; the land 'was worth' $7 million",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1994/winter/alaska-check",
+     "note": "His wish did not change with the news, and the $2 million came from not knowing Russia's limit."
+    },
+    {
+     "claim": "Seward was secretary of state and Stoeckl Russia's minister in Washington; the ruler of Russia wished to sell",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alaska_Purchase",
+     "note": ""
+    }
+   ]
+  },
+  "38c6f9b35d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: those with the quick yes were less happy, because they thought they could have got more",
+     "result": "ok",
+     "source": "https://www.pon.harvard.edu/daily/conflict-resolution/managing-expectations/",
+     "note": "Harvard's Program on Negotiation, and the paper's abstract (search extract)."
+    },
+    {
+     "claim": "Adam Galinsky and three other researchers, published in 2002",
+     "result": "ok",
+     "source": "https://www.kellogg.northwestern.edu/faculty/research/detail/2002/the-dissatisfaction-of-having-your-first-offer-accepted-the",
+     "note": "Galinsky, Seiden, Kim and Medvec, Personality and Social Psychology Bulletin 28, 271-283."
+    },
+    {
+     "claim": "Stem: those who had to go back and forth got deals that 'were not as good'; context: they 'got less'",
+     "result": "uncertain",
+     "source": "https://www.kellogg.northwestern.edu/faculty/research/detail/2002/the-dissatisfaction-of-having-your-first-offer-accepted-the",
+     "note": "Stronger than the source. The abstract says that the quick-yes group's outcomes were 'equal to or better than' the others'; Harvard's page says 'even if' they reached better outcomes. The full paper would not open, so it is not shown that the others did worse throughout. Fix: stem 'and their deals were no better, and some were worse'; context 'Those who had to go back and forth did no better, and were happier with it.' The second wrong choice then needs a touch, such as 'Those who had to wait, since they had had to give way'."
+    },
+    {
+     "claim": "Wrong: too little time to think; got less; worked harder",
+     "result": "ok",
+     "source": "https://www.pon.harvard.edu/daily/conflict-resolution/managing-expectations/",
+     "note": "The reason found was the thought of how they could have done better; the bargainers who waited were the more satisfied, so both 'had to wait' choices are false."
+    }
+   ]
+  },
+  "01e8d20bb8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A rancher sold the bones, found on his land, at auction in New York in 1997",
+     "result": "ok",
+     "source": "https://www.outsideonline.com/outdoor-adventure/field-notes-boneheads/?scope=anon",
+     "note": "'Cheyenne River Sioux rancher named Maurice Williams'; Grokipedia: Sotheby's, New York City, October 4, 1997."
+    },
+    {
+     "claim": "Washington stopped at $2.5 million, North Carolina at $7.2 million; the Florida man bid $7.5 million; the Field Museum's limit was $7.5 million and it bid $7.6 million",
+     "result": "ok",
+     "source": "https://www.wfae.org/2015-10-29/yes-you-can-put-a-price-on-a-t-rex",
+     "note": "All five in NPR's report."
+    },
+    {
+     "claim": "Key: without him the museum would most likely have paid a little over $7.2 million",
+     "result": "ok",
+     "source": "https://saylordotorg.github.io/text_introduction-to-economic-analysis/s21-auctions.html",
+     "note": "'the bidder with the highest value wins the bidding at a price equal to the second-highest value'."
+    },
+    {
+     "claim": "Wrong: $2.5 million; its own limit of $7.5 million; $7.6 million as the bones' worth",
+     "result": "ok",
+     "source": "https://www.wfae.org/2015-10-29/yes-you-can-put-a-price-on-a-t-rex",
+     "note": "North Carolina would still have carried it to $7.2 million, and nothing would have pushed it on."
+    },
+    {
+     "claim": "Context: he cost the museum several hundred thousand dollars",
+     "result": "ok",
+     "source": "https://www.wfae.org/2015-10-29/yes-you-can-put-a-price-on-a-t-rex",
+     "note": "7.6 less 7.2 is $0.4 million, before the auction house's fee."
+    }
+   ]
+  },
+  "2b8487719b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The clock starts high and runs down; the first to press a button gets the flowers at the price shown",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aalsmeer_Flower_Auction",
+     "note": ""
+    },
+    {
+     "claim": "Key: with four times as many rivals and no more roses, press sooner",
+     "result": "ok",
+     "source": "https://saylordotorg.github.io/text_introduction-to-economic-analysis/s21-auctions.html",
+     "note": "The Dutch auction matches a sealed bid, and the best bid is (n - 1)/n of one's value, which rises with the number of bidders."
+    },
+    {
+     "claim": "Stem: 'In Valentine's week ... No more roses than usual are for sale'",
+     "result": "error",
+     "source": "https://www.floraldaily.com/article/9003785/floraholland-ready-for-valentine-s-day-rush",
+     "note": "Stated as a fact about the real Aalsmeer, it is false. The auction trades 1.5 to 2 times a normal week's flowers in the week before Valentine's Day (2016), 'almost double a normal week' in 2018, and 166 million roses in the two weeks before it in 2024. The key does not depend on it. Fix: make it a supposition, as the unit's other stems do: 'Suppose that in Valentine's week four times as many dealers want red roses, but no more roses than usual are for sale. She would still pay up to 60.'"
+    },
+    {
+     "claim": "Wrong: a crowd brings the price down",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/life-and-style/people/the-life-and-death-of-a-rose-1.591804",
+     "note": "When roses are scarce before Valentine's Day buyers rush in and the price rises."
+    },
+    {
+     "claim": "Wrong: press at 40, worth no more to her; press at 40, the clock runs no faster",
+     "result": "ok",
+     "source": "https://saylordotorg.github.io/text_introduction-to-economic-analysis/s21-auctions.html",
+     "note": "Both statements may be true, but neither is a reason to wait as long when more rivals may press first."
+    },
+    {
+     "claim": "Context: each cent waited for adds to the risk of losing the roses",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/culture/article/aalsmeer-flower-auction",
+     "note": "Buyers weigh paying too much against losing the best flowers."
+    }
+   ]
+  },
+  "eb2de614e7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: one bid ends each sale, and no one answers it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dutch_auction",
+     "note": "'a sale never requires more than one bid'."
+    },
+    {
+     "claim": "Nearly 20 million cut flowers a day, sold in a few hours",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/news/amp/wbna12713343",
+     "note": "The figure is of 2006 ('nearly 20 million cut flowers'); Grokipedia gives over 21 million flowers and plants each weekday in 2024. National Geographic: 'just a few hours'. It would be tidier to let 'In 2006' cover this figure too."
+    },
+    {
+     "claim": "In 2006 one clock made about 25 sales a minute",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/news/amp/wbna12713343",
+     "note": "May 10, 2006: '25 sales per minute, 1,480 sales an hour'; 1,480 / 60 = 24.7."
+    },
+    {
+     "claim": "Cut flowers soon fade",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/culture/article/aalsmeer-flower-auction",
+     "note": "'Fresh flowers begin deteriorating the moment they're cut'."
+    },
+    {
+     "claim": "Wrong: price falls so low that all want to buy; dealers settle beforehand; one price for all",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aalsmeer_Flower_Auction",
+     "note": "The first to press ends the fall; each lot is sold by its own run of the clock."
+    },
+    {
+     "claim": "Context: before clocks a man called falling prices, the first to shout 'Mine!' won, and several shouted at once",
+     "result": "ok",
+     "source": "https://nl.wikipedia.org/wiki/Veiling_bij_afslag",
+     "note": "The clock was brought in to end the trouble of several dealers calling 'mijn!' together."
+    }
+   ]
+  },
+  "ff9f7b5f56": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "American clubs sent sealed bids for the right to a star of a Japanese club; the highest won; none was told the others' bids",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Posting_system",
+     "note": "Sealed bids to the Commissioner's Office; the clubs bid 'blindly'. ESPN: no losing bid was revealed."
+    },
+    {
+     "claim": "The winner paid the Japanese club that sum",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Posting_system",
+     "note": "Strictly, it won 30 days alone to sign him and paid only if he signed. He did, in December 2006 (https://en.wikipedia.org/wiki/Daisuke_Matsuzaka), so the stem is true of this case."
+    },
+    {
+     "claim": "In 2006 Boston won Matsuzaka with $51.1 million, over $11 million above the next offer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Posting_system",
+     "note": "'more than $11 million higher than the next largest'; ESPN: the Mets between $39 and $40 million."
+    },
+    {
+     "claim": "Key: open bids would most likely have lowered the price",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Posting_system",
+     "note": "In 2012-13 Major League Baseball wanted an open auction, which would likely have lowered the fees."
+    },
+    {
+     "claim": "Wrong: 'Raised it, since the clubs would have pushed each other up'",
+     "result": "ok",
+     "source": "https://saylordotorg.github.io/text_introduction-to-economic-analysis/s21-auctions.html",
+     "note": "They push only as far as the second keenest will go. The Mets might have gone somewhat past their sealed $40 million, but nothing suggests past $51.1 million; 'most likely' in the stem carries this and should stay."
+    },
+    {
+     "claim": "Wrong: clubs would have agreed to bid less; left the same",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Posting_system",
+     "note": "The stem says that each wanted him for itself; no source tells of an agreement."
+    }
+   ]
+  },
+  "bfb098741f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Laser pointer cost $30, broke after two weeks, listed as not working, opened at $1, no bid for a week, then a bidding war, sold for $14.83",
+     "result": "ok",
+     "source": "https://time.com/4018841/first-item-sold-listed-ebay/",
+     "note": "Grokipedia says that it 'sold immediately'; Time's fuller account is followed, and the price agrees everywhere."
+    },
+    {
+     "claim": "Omidyar was trying out his program and had meant to throw the pointer away",
+     "result": "ok",
+     "source": "https://fortune.com/2015/09/03/ebay-weird-stuff-anniversary/",
+     "note": "'testing his code ... which he had planned to throw away'."
+    },
+    {
+     "claim": "The website of 1995 grew into eBay",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/EBay",
+     "note": "Founded as AuctionWeb in September 1995."
+    },
+    {
+     "claim": "Key: he could not have worked out the price beforehand",
+     "result": "ok",
+     "source": "https://saylordotorg.github.io/text_introduction-to-economic-analysis/s21-auctions.html",
+     "note": "'Auctions are typically used when values are uncertain.'"
+    },
+    {
+     "claim": "Wrong: cost less mending; the maker's cost; not knowing what had broken",
+     "result": "ok",
+     "source": "https://time.com/4018841/first-item-sold-listed-ebay/",
+     "note": "None of these sums gives $14.83 or tells how much a bidder wants it."
+    },
+    {
+     "claim": "Context: the buyer was a man in Canada who found new pointers too costly and thought that he could make this one work",
+     "result": "ok",
+     "source": "https://uk.news.yahoo.com/how-ebay-was-born-and-went-on-to-change-online-shopping-forever-004951752-100958684.html",
+     "note": "Mark Fraser. At the time he told Omidyar that he collected broken laser pointers; the context gives his later reason."
+    }
+   ]
+  },
+  "67f8a63ef9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "At the first auction of 2019 in Tokyo's fish market Kimura paid about $3 million for one bluefin",
+     "result": "ok",
+     "source": "https://www.cnbc.com/2019/01/05/tuna-sells-for-record-3-million-in-auction-at-tokyos-new-fish-market.html",
+     "note": "333.6 million yen, $3.1 million, 278 kg (613 pounds)."
+    },
+    {
+     "claim": "Some $5,000 a pound",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kiyoshi_Kimura",
+     "note": "$3.1 million / 613 = $5,057."
+    },
+    {
+     "claim": "Stem: 'Such a fish mostly brings $40 a pound'",
+     "result": "error",
+     "source": "https://www.pbs.org/newshour/world/bluefin-goes-for-3-million-at-1st-2019-sale-at-tokyo-market",
+     "note": "The source gives $40 as the ceiling, not the usual price: the fish 'normally sells for up to $40 a pound'. On the first sale day of 2020 bluefin went for about 3,200 to 3,300 yen a kilogram at two other Tokyo markets, some $14 a pound (https://www.seafoodsource.com/news/supply-trade/first-2020-bluefin-sold-at-toyosu-market-snags-second-highest-price-ever-but-what-it-really-worth, extract). The key does not depend on it. Fix: 'Such a fish mostly brings no more than $40 a pound, though near New Year it may bring over $200.'"
+    },
+    {
+     "claim": "Near New Year over $200 a pound",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/world/bluefin-goes-for-3-million-at-1st-2019-sale-at-tokyo-market",
+     "note": "'over $200 a pound near the year's end', above all for the best fish of Oma."
+    },
+    {
+     "claim": "He served it at his usual prices, which earned back only a small part",
+     "result": "ok",
+     "source": "https://soranews24.com/2019/01/06/tuna-sells-for-record-333-6-million-yen-at-toyosu-fish-market-auction-in-tokyo/",
+     "note": "Offered at the regular price. Worked out: at most 18,533 pieces of 15 grams, bones and all, at 418 yen is 7.7 million yen, 2.3 percent; with about 60 percent meat, 1.4 percent. Even at his dearest menu price of 598 yen it is 3.3 percent. 'A few cents for each dollar' holds."
+    },
+    {
+     "claim": "News all over Japan tells who won, and crowds came to see it",
+     "result": "ok",
+     "source": "https://www.nippon.com/en/guide-to-japan/gu900316/",
+     "note": "'widely reported'; crowds in 2019: SoraNews24."
+    },
+    {
+     "claim": "Key: without the reports the price would most likely have been lower",
+     "result": "ok",
+     "source": "https://www.nippon.com/en/guide-to-japan/gu900316/",
+     "note": "The publicity 'likely carries value far beyond the price itself'; the second fish of 2026 fetched one sixty-fifth as much and 'attracted little attention'."
+    },
+    {
+     "claim": "Wrong: the reports told bidders of the sale; as good to eat; the same bidders would have come",
+     "result": "ok",
+     "source": "https://www.nippon.com/en/guide-to-japan/gu900316/",
+     "note": "The bidders are the market's own buyers, and the same men bid far less for the next fish. ('At the market every day' is loose, as the market has closing days, but harmless.)"
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong. The two errors are one sentence each in a stem (the roses for sale in Valentine's week; $40 a pound as the usual price of bluefin) and leave the keys standing. Pages that would not open, so read only as search extracts: the Daily Sabah rent study, the abstract of Galinsky's paper, and Edwards and Ogilvie on the Champagne fairs. The history bank has one question on the Champagne fairs, about how Italians paid for goods far from home; it does not touch the fees or Philip IV. The geography bank's Alaska question asks for a town, not the price."
+}

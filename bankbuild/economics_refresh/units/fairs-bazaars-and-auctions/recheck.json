@@ -1,0 +1,109 @@
+{
+ "unit": "fairs-bazaars-and-auctions",
+ "questions": {
+  "23ce7c5aae": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://sheilaghogilvie.com/wp-content/uploads/publications/Edwards-Ogilvie-2012-Champagne-Fairs.pdf",
+    "https://en.wikipedia.org/wiki/Champagne_fairs",
+    "https://en.wikipedia.org/wiki/Suger"
+   ]
+  },
+  "1dd359f918": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.archives.gov/publications/prologue/1994/winter/alaska-check",
+    "https://grokipedia.com/page/Alaska_Purchase"
+   ]
+  },
+  "3286cfcceb": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.pon.harvard.edu/daily/conflict-resolution/managing-expectations/"
+   ]
+  },
+  "8555e23b8e": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Aalsmeer_Flower_Auction",
+    "https://saylordotorg.github.io/text_introduction-to-economic-analysis/s21-auctions.html"
+   ]
+  },
+  "36f224e551": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Posting_system"
+   ]
+  },
+  "fc4382723a": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://time.com/4018841/first-item-sold-listed-ebay/",
+    "https://ebayinc.com/stories/news/meet-the-buyer-of-the-broken-laser-pointer"
+   ]
+  },
+  "1a8d9b17de": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.pbs.org/newshour/world/bluefin-goes-for-3-million-at-1st-2019-sale-at-tokyo-market",
+    "https://www.nippon.com/en/guide-to-japan/gu900316/"
+   ]
+  },
+  "f394332fa4": {
+   "verdict": "pass",
+   "why": "Sound. The rent's rank rests on one study of 2015, and no later page was found that repeats it, so the claim should carry its year.",
+   "sources": [
+    "https://www.dailysabah.com/real-estate/2015/08/16/istanbuls-most-expensive-place-to-rent-property-the-grand-bazaar",
+    "https://hurriyetdailynews.com/grand-bazaar-named-istanbuls-most-valuable-point--87022",
+    "https://en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "Rent on the main jewelers' street is about the highest in the city.",
+     "new": "Rent on the main jewelers' street was about the highest in the city in 2015."
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Rent on the main jewelers' street is about the highest in the city.",
+     "new": "Rent on the main jewelers' street was about the highest in the city in 2015."
+    }
+   ],
+   "was": "b62c298544"
+  },
+  "374a65bc3f": {
+   "verdict": "pass",
+   "why": "Sound; the sealed bids, $8, $5.13, $10.01, $2.01 and 'more than half' are all sourced. 'Much too high' says more than an average bid of $10 for $8 shows; 'too high' is exact, and matches the choice about the class.",
+   "sources": [
+    "https://futilitycloset.com/2015/02/28/the-winners-curse",
+    "https://econpapers.repec.org/RePEc:sae:jocore:v:27:y:1983:i:4:p:618-634",
+    "https://grokipedia.com/page/Winner's_curse",
+    "https://qboth.com/articles/winners-curse-construction-bidding/"
+   ],
+   "mend": [
+    {
+     "where": "choices",
+     "old": "since the guess that won was much too high",
+     "new": "since the guess that won was too high"
+    }
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "since the guess that won was much too high",
+     "new": "since the guess that won was too high"
+    }
+   ],
+   "was": "374a65bc3f"
+  }
+ }
+}

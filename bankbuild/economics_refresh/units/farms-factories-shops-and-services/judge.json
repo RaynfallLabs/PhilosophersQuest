@@ -1,0 +1,130 @@
+{
+ "unit": "farms-factories-shops-and-services",
+ "questions": {
+  "5bb152f03b": {
+   "verdict": "revise",
+   "blind_pick": "Making, wholesale, retail, services. Right, from knowing the terms. A beginner takes 'growing' for butter, and may well swap the two kinds of selling. A clean two-by-two.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The fact-checker marks 'a little store on the farm' as an error (the first one was outgrown), and found no source for 'by the crate'. The crate also hints that a big lot makes a sale wholesale, which the next question teaches is false.",
+     "fix": "'It sells milk and butter to more than 75 grocery stores, which sell them to shoppers. It sells them to visitors, too, in a store of its own on the farm.' The key and the choices stand."
+    }
+   ]
+  },
+  "d8f1bdb4e1": {
+   "verdict": "ok",
+   "blind_pick": "Buying the rolls for a store of her own, to sell again. Right, from the term. 'So many more rolls' and 'straight from the mill' are just what a beginner thinks the word means.",
+   "issues": []
+  },
+  "79293edc04": {
+   "verdict": "ok",
+   "blind_pick": "No, one haircut each was all that the men needed. Right, but I had to stop and count haircuts; 'every one of his customers had come back to him' is the first guess. The surprise is real and the scene is whole.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Caught up' has to be worked out from the shoe store.",
+     "fix": "'By September the shoe store had made up all the sales that it had lost, for people came in ...' and 'Had he made up his by September too?'"
+    }
+   ]
+  },
+  "32e50e516e": {
+   "verdict": "revise",
+   "blind_pick": "It would have shrunk, too few were left to get the wheat in. Right, by plain sense: half of the farmers leave, ten days, two acres a day.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The fact-checker marks 'six people could cut only about two acres a day' as an error: that is a crew harvesting, in 1830. With a sickle one person could cut and bind about half an acre a day. The context's 'people could begin to leave the fields' in the 1840s is also too early.",
+     "fix": "'With a sickle one person could cut and bind only about half an acre a day.' Context: 'By the 1840s Cyrus McCormick's reaper, pulled by horses, could cut ten acres or more in a day. As such machines spread, a smaller part of the people could bring in the country's wheat.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing. 'More land' meets 'all the land that they wanted', 'fewer farmers to feed' falls to plain sense (those in town still eat), and nothing speaks of town people eating more. That fewer farmers means less bread needs no lesson.",
+     "fix": "Tell where the trouble lay and ask what would have freed the farmers. The good wrong choice is a faster way to sow. Stem: 'About three of every four Americans at work in 1800 worked on farms. Good land was plentiful, and a family could plow and sow more wheat than it did. But ripe wheat spoils if it is not cut within about ten days, and with a sickle one person could cut and bind only about half an acre a day. Suppose that half of the farmers had wished to move to town for good, as teachers, doctors and shoemakers, and that no food came from abroad. What did the country need most, so that they could go and there would still be bread enough?' Choices: 'A faster way to cut the wheat' (key) / 'A faster way to plow and sow the fields' / 'More land for each farmer who stayed' / 'Higher pay for the work done in town'. (665 characters with the choices; the limit is 770.) Needs a source line: that a family could sow more than it could cut (F9 comes close)."
+    }
+   ]
+  },
+  "32813ea286": {
+   "verdict": "revise",
+   "blind_pick": "The seed, there are hands to spare but no land to spare. Right, for the key says the stem over again: 'plenty of farmhands with nothing to do' and 'corn already grows on every acre'.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The fact-checker marks the first sentence as an error: 26 bushels is the average of seventy years that ran from about 16 to 32, and not the yield 'year after year'.",
+     "fix": "'From 1866 to 1936, good years and bad together, an acre of American corn gave about 26 bushels on average, and the average did not rise.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key restates two clauses of the stem, 'many more acres' falls to 'every acre that will bear it', and 'save the farmhands more hours' falls to 'for no more work'.",
+     "fix": "Keep the case and change the reasons, so that each wrong one is a mistake about what a machine or a seed does. Stem: 'From 1866 to 1936, good years and bad together, an acre of American corn gave about 26 bushels on average, and the average did not rise. New machines came to the farms in those years, and growing corn took far fewer hours of work. Then farmers took up hybrid corn, a new kind of seed. By 1948 an acre gave about 43 bushels, for no more work. Suppose that a small country needs more food. It has plenty of farmhands with nothing to do, and corn already grows on every acre that will bear it. It can have either the machines or the seed. Which would give it more corn?' Choices: 'The seed, since each acre would give more' (key) / 'The seed, since each farmhand would have less to do' / 'The machines, since each farmhand would get more done' / 'The machines, since the crop would be planted sooner'. (763 characters with the choices; the limit is 770.) (Do not turn it round to ask what the machines alone would bring: T1 `making-things` keys that with the maple syrup.)"
+    }
+   ]
+  },
+  "1da3f33e55": {
+   "verdict": "ok",
+   "blind_pick": "More, he can now sow wheat on every acre that he has. Right, by asking what grew on the rest of the farm. 'No more acres than he had before' is true and tempting. One step, whole scene, a thing to tell at dinner.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A tractor plows faster than horses can' leans against 'plows no better than they did'.",
+     "fix": "Leave it: it is the one choice of the four that a clause closes."
+    }
+   ]
+  },
+  "235d376a1e": {
+   "verdict": "revise",
+   "blind_pick": "No, factories now do part of the old farm's work. Right, from the list of what she buys. 'Their machines do the work of all who left' is a good rival.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'Factories now make most of the food themselves' is half true: most of what Americans eat is made up in factories. A sharp student could defend it, and the fact-checker says so too.",
+     "fix": "'No, since factories now make most of the food without farms'."
+    }
+   ]
+  },
+  "3c7fbb8a68": {
+   "verdict": "ok",
+   "blind_pick": "Many more would farm, and much other work would go undone. Right. 'All other work would still be done' is just what people believe who count only the jobs saved, and the purpose of the law is fairly told. The unseen, asked well.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Engineers of computer applications' is the list's phrase and reads stiffly.",
+     "fix": "'such as designing computer programs', if the sheet bears it out; or 'such as wiring solar panels' (on the list in 2018, F19)."
+    }
+   ]
+  },
+  "58bbbd3981": {
+   "verdict": "revise",
+   "blind_pick": "People had more money left once their food was paid for. Right, by reading the sum in the stem: 43 cents of each dollar, then 13.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem does the arithmetic and the key reads it out. 'Read on the list' and 'more for their looks than for food' are not live, and 'needed some other work' explains the workers when the customers were asked for.",
+     "fix": "Keep the farms in the stem, put the 43 and 13 cents in the context, and ask for the link between them. Stem: 'The Census Bureau keeps a list of the jobs that Americans do, and adds a job when enough people do it. By 2000 it had added fingernail technician, a person who paints other people's nails for pay. People have painted their nails for thousands of years, and it takes no new machine. About two in five American workers farmed in 1900. By 2002 fewer than two in a hundred did, and with better machines and seed they grew far more food than the farmers of 1900. How did that help to bring nail technicians so many customers?' Choices: 'Food now took a smaller part of each family's money' (key) / 'Those who had left the farms needed other work to do' / 'The few farmers who were left grew rich and spent more' / 'Families now ate less, so that they could pay for such things'. (738 characters with the choices; the limit is 770.)"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The fact-checker notes that the 1901 study covered working families in towns, and that nail salons also grew cheaper.",
+     "fix": "In the context: 'the average working family in town spent about 43 cents of each dollar on food', and 'New salons brought the price down, too.'"
+    }
+   ]
+  },
+  "9f4a2572ea": {
+   "verdict": "ok",
+   "blind_pick": "No, she must also learn how much each worker turned out. Right, but 'fewer workers were making things' is the first guess of nearly everybody, and half of the country made it. The context answers the grandfather, as the scene reader asked.",
+   "issues": []
+  }
+ },
+ "unit_notes": "The core is asked in full, though 'most Americans now sell services' is only told (9, 10) and never keyed; the reasons for it are asked, which is enough. The scenes are the best of the three units: the reader found all ten clear. What sends five of them back is wording: three errors of fact in stems, one half-true choice, and three keys that the stem has already said (4, 5, 9). Questions 4 and 8 are two sides of one idea; with the rewrite of 4 (what would have let them go) they stand further apart. The share of 1900 against today is told in three stems, as it must be when each is asked alone."
+}

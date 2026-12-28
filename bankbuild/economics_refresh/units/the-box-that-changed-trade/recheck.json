@@ -1,0 +1,78 @@
+{
+ "unit": "the-box-that-changed-trade",
+ "questions": {
+  "792b78c44c": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://assets.press.princeton.edu/chapters/s9383.pdf",
+    "https://www.nybooks.com/articles/2006/08/10/shipping-news/"
+   ]
+  },
+  "1d6bea344f": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.library.hbs.edu/working-knowledge/the-truck-driver-who-reinvented-shipping",
+    "https://www.nybooks.com/articles/2006/08/10/shipping-news/"
+   ]
+  },
+  "083593f4b7": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Containerization",
+    "https://notes-2nh.pages.dev/books/the-box-how-the-shipping-container-made-the-world"
+   ]
+  },
+  "aea1ef4f36": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Containerization",
+    "https://notes-2nh.pages.dev/books/the-box-how-the-shipping-container-made-the-world",
+    "https://www.library.hbs.edu/working-knowledge/the-truck-driver-who-reinvented-shipping"
+   ]
+  },
+  "c29106a9db": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gao.gov/products/fgmsd-80-3",
+    "https://notes-2nh.pages.dev/books/the-box-how-the-shipping-container-made-the-world"
+   ]
+  },
+  "ab7a7a76a1": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.law.cornell.edu/supremecourt/text/447/490",
+    "https://www.law.cornell.edu/supremecourt/text/473/61"
+   ]
+  },
+  "9c66a5dde4": {
+   "verdict": "pass",
+   "why": "Lower insurance rates are sourced for goods in containers in general, and whisky's losses to theft are sourced, but no page gives the fee on whisky itself. The stem asks it as a thing that is known to have happened; 'most likely' makes it the reasoning that it is.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "What did the boxes do to the fee for each case?",
+     "new": "What did the boxes most likely do to the fee for each case?"
+    }
+   ],
+   "sources": [
+    "https://www.nybooks.com/articles/2006/08/10/shipping-news/",
+    "https://www.library.hbs.edu/working-knowledge/the-truck-driver-who-reinvented-shipping",
+    "https://www.rte.ie/brainstorm/2024/0820/1465802-scottish-whiskey-producers-shipping-containers-globalisation"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "What did the boxes do to the fee for each case?",
+     "new": "What did the boxes most likely do to the fee for each case?"
+    }
+   ],
+   "was": "f3ccf3a7a5"
+  }
+ }
+}

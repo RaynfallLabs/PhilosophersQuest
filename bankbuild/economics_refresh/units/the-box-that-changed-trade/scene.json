@@ -193,5 +193,25 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "9c66a5dde4": {
+  "retell": "Whisky was shipped in cases that got broken and stolen, and makers paid an insurance fee on each case. Then it went in locked steel boxes that nobody opened and whose contents a thief could not guess. What happened to the fee?",
+  "guessed": [
+   "that an insurer sets its fee by how often it must pay out"
+  ],
+  "could_be": [
+   "it fell",
+   "it stayed the same, if the insurer simply kept the gain"
+  ],
+  "fits": {
+   "It stayed the same, since whisky cost as much": "no, because the fee pays for losses, and those had changed",
+   "It rose, since one lost box was a great loss": "could be if a whole box were often lost, but a thief cannot tell which one to take; fair",
+   "It fell, since there was less loss to pay for": "yes",
+   "It rose, since the makers sent more whisky": "no, because the question is about the fee for each case"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  }
 }

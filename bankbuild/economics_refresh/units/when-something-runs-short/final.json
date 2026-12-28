@@ -110,15 +110,15 @@
    "tier": 2,
    "topic": "when-something-runs-short",
    "strand": "choices",
-   "question": "Zaire, in Africa, was rich in copper. Foreigners owned many of its shops. In 1973 President Mobutu Sese Seko took about 2,000 shops and farms, so that Zaire's own people would own them. He gave them free to officials and friends, many of whom knew little about running one. A shop that is kept stocked can earn for years, but many sold the goods inside and ordered no more. Suppose he had given each shop to whoever promised the most for it, paid each year out of its earnings, and had taken back any that was not paid for. How would the new owners most likely have been different?",
-   "answer": "More of them would have known how to make a shop pay",
+   "question": "Zaire, in Africa, was rich in copper. Foreigners owned many of its shops. In 1973 President Mobutu Sese Seko took about 2,000 shops and farms, and gave them free to officials and friends. Many of these sold the goods inside and ordered no more. Suppose that one official, Kasongo, got a busy shoe shop that had fed its old owner's family for twenty years. In a month he sold every pair at a fair price. He spent all the money on a car, and has none left to order more shoes. The shelves are bare, and nobody comes in. \"I have lost nothing,\" he says. Has he?",
+   "answer": "Yes, all that the shop would have earned in years to come",
    "choices": [
-    "More of them would have been friends of the president",
-    "More of them would have known how to make a shop pay",
-    "More of them would have wanted just the goods inside",
-    "They would have been the same men, but with less money"
+    "No, since the shop and the shoes had cost him nothing",
+    "Yes, all that the shop would have earned in years to come",
+    "No, since he was paid a fair price for every pair",
+    "Yes, all that the shoes were worth, since none is left"
    ],
-   "context": "A man who means to sell the goods and leave can promise little, for he will soon have nothing to pay with. One who can keep the shop earning for years can promise more, and can go on paying. In Zaire goods ran short and prices rose. Copper in the ground does not fill a shelf; people who know a trade do. Zaire, now called the Democratic Republic of the Congo, still has its copper and is still one of the poorest countries.",
+   "context": "A shop that is kept stocked is worth more than the goods on its shelves, for it can earn year after year. Kasongo used up in a month what could have fed him for life. The whole country lost by such owners: shops closed, goods ran short, and prices rose. Copper in the ground does not fill a shelf; people who know a trade, and look ahead, do. Zaire, now called the Democratic Republic of the Congo, still has its copper and is still one of the poorest countries.",
    "facts": [
     "F17",
     "F18",
@@ -247,9 +247,9 @@
    "old_hash": "15027ebd8a",
    "why": "Scene reader's GAP and judge: the stem never said that the machine took over. It now does (nearly all of the crop by 1970), which settles 'had to bid for workers'. The fact moved out of the context. The key and the four choices stand. | repaired: The stem told of one crop in one state and asked about farm pay in many. It now tells what the other growers did and how pay came out, and asks what the machine had stood in for: with no machine, growers bid."
   },
-  "94a29bbde3": {
+  "ddbb220932": {
    "old_hash": "113df8c910",
-   "why": "Scene reader and judge: nothing said who the new owners were, and the key was the last one standing. The stem now tells that, and asks how owners who had paid would have been different. This also keeps it apart from the missing entrepreneur of the sister unit. | repaired: The buyers pay out of what the shop earns, so the richest men (the same officials) no longer have the better of it. | repaired: A man who wanted only the goods could have promised anything. The stem now says that a shop not paid for was taken back."
+   "why": "Scene reader and judge: nothing said who the new owners were, and the key was the last one standing. The stem now tells that, and asks how owners who had paid would have been different. This also keeps it apart from the missing entrepreneur of the sister unit. | repaired: The buyers pay out of what the shop earns, so the richest men (the same officials) no longer have the better of it. | repaired: A man who wanted only the goods could have promised anything. The stem now says that a shop not paid for was taken back. | repaired: Three readers found that a man who wanted only the goods could still promise the most. The question is turned round: it tells what such an owner did and asks what it cost him."
   }
  },
  "added": {},
