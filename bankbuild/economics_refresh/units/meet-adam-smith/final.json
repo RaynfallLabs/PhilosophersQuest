@@ -169,7 +169,7 @@
    "tier": 2,
    "topic": "meet-adam-smith",
    "strand": "economists",
-   "question": "Adam Smith gave up his post as a professor in 1764 to go to France as tutor to a young duke. He had little to do there, and he began to write a book \"in order to pass away the time.\" It was most likely The Wealth of Nations. The trip was over in less than three years, but the duke's family paid him enough to live on for the rest of his life, whatever he did. He went home and worked on the book for about ten more years. It brought him no money until it was printed in 1776. Suppose that the family had paid him only for the trip. When would the book most likely have come out?",
+   "question": "Adam Smith gave up his post as a professor in 1764 to go to France as tutor to a young duke. There he began a book, most likely The Wealth of Nations. The trip took less than three years, but the duke's family paid him enough to live on for life. He went home and worked on the book for about ten more years. \"I am a slow, a very slow workman,\" he once wrote, who did a thing over half a dozen times before it pleased him. Two years after the book came out he took a government job, and at first he hardly wrote at all. Suppose that the family had paid him only for the trip. When would the book most likely have come out?",
    "answer": "Later, since he would have had to take a job",
    "choices": [
     "Sooner, since he would have needed the money",
@@ -177,13 +177,15 @@
     "At the same time, since it cost nothing to write",
     "Later, since he would have had less reason to finish it"
    ],
-   "context": "A book costs its writer years, and he has to eat while he writes it. The duke's family wanted a tutor, and their money bought those years as well. A tale, which may not be true, says that Smith once walked fifteen miles in his dressing gown at that time, lost in thought, until church bells woke him.",
+   "context": "A book costs its writer years, and he has to eat while he writes it. Need could not have hurried a man who wrote so slowly, and a job would have eaten his days, as the government job did later. The duke's family wanted a tutor, and their money bought those years as well. A tale, which may not be true, says that Smith once walked fifteen miles in his dressing gown at that time, lost in thought, until church bells woke him.",
    "facts": [
     "F26",
     "F27",
     "F28",
     "F29",
-    "F30"
+    "F30",
+    "F39",
+    "F40"
    ],
    "grade_note": "A true story of the man that shows a cost nobody sends a bill for: time."
   },
@@ -225,13 +227,13 @@
    "old_hash": "cda8173753",
    "why": "Scene reader (thin) and judge (high): the Mongols lived by their herds, so the reader could not see their mistake, and Smith half took it back. They are now in the context. Judge (medium, tell): 'was their money', said twice, led to the only choice on money. The judge's captain and his full barns made 'No' plain at sight, so the case is a king who hoards, where the first guess is yes."
   },
-  "487efb5e83": {
-   "old_hash": "0485417619",
-   "why": "Scene reader (thin) and judge (high): the stem never said how he had lived before; it now says that he gave up his post, and 'So he could stay at home and work on the book', which handed over the reason, is gone. Fact-checker (uncertain): that the book begun in France was The Wealth of Nations is now 'most likely'. Choices unchanged."
-  },
   "6ee9e036a3": {
    "old_hash": "acbee40c93",
    "why": "Judge (high, two right): 'he' could be read two ways, and then two choices were right. The choices now say 'each' and speak of the two sides. Fact-checker's note: the coat was that of 'the young man next to him'."
+  },
+  "c956b3bed7": {
+   "old_hash": "0485417619",
+   "why": "Scene reader (thin) and judge (high): the stem never said how he had lived before; it now says that he gave up his post, and 'So he could stay at home and work on the book', which handed over the reason, is gone. Fact-checker (uncertain): that the book begun in France was The Wealth of Nations is now 'most likely'. Choices unchanged. | repaired: The scene reader: 'Sooner, since he would have needed the money' fitted as well as the key. The stem now gives Smith's own word that he was a very slow workman, and what a job later did to his writing."
   }
  },
  "added": {},
