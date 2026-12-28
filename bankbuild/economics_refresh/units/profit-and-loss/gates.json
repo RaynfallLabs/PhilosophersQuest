@@ -1,8 +1,17 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "03a3f4d407: no scene reader has read this stem",
+  "87c7bcfd73: no scene reader has read this stem",
+  "82157a6ecb: no scene reader has read this stem",
+  "277a041763: no scene reader has read this stem",
+  "285ef10cec: no scene reader has read this stem",
+  "1d52e84ee0: no scene reader has read this stem",
+  "41edd1c5c6: no scene reader has tried these choices: ['Faster belts that carry full bags out to the trucks', 'Programs that tell the workers how much food to buy', 'Cold rooms that keep fresh food from spoiling']",
+  "1141d277e3: no scene reader has read this stem"
+ ],
  "questions": {
-  "d346120eca": {
+  "03a3f4d407": {
    "fail": [],
    "warn": [],
    "info": [
@@ -10,29 +19,27 @@
    ],
    "flag": []
   },
-  "d2c55561f9": {
+  "87c7bcfd73": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(85>70)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): peopl"
-   ]
-  },
-  "39cf555a37": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(109>85)"
+    "voice: long(81>70)"
    ],
    "flag": []
   },
-  "88158cb7c9": {
+  "82157a6ecb": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(118>85)"
+    "voice: too_long(111>85)"
+   ],
+   "flag": []
+  },
+  "277a041763": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(123>85)"
    ],
    "flag": []
   },
@@ -44,19 +51,19 @@
    ],
    "flag": []
   },
-  "23a4437129": {
+  "285ef10cec": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(127>85)"
+    "voice: too_long(133>85)"
    ],
    "flag": []
   },
-  "b610ca27ae": {
+  "1d52e84ee0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(107>85)"
+    "voice: too_long(113>85)"
    ],
    "flag": []
   },
@@ -66,15 +73,13 @@
    "info": [
     "voice: too_long(119>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): work"
-   ]
+   "flag": []
   },
-  "3a2672094b": {
+  "1141d277e3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(102>85)"
+    "voice: long(77>70)"
    ],
    "flag": []
   },
@@ -87,5 +92,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }

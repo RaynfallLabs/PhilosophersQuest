@@ -1,12 +1,21 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "67996751c6: no scene reader has read this stem",
+  "82ad670249: no scene reader has read this stem",
+  "693ed1e92a: no scene reader has read this stem",
+  "00642d4042: no scene reader has read this stem",
+  "d3504b0052: no scene reader has read this stem",
+  "d704213b79: no scene reader has read this stem",
+  "3f55969fc6: no scene reader has read this stem",
+  "a7b7cb335f: no scene reader has read this stem"
+ ],
  "questions": {
-  "6e4da62209": {
+  "67996751c6": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(131>85)"
+    "voice: too_long(132>85)"
    ],
    "flag": []
   },
@@ -18,41 +27,37 @@
    ],
    "flag": []
   },
-  "94145ec149": {
+  "82ad670249": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(140>85)"
+   ],
+   "flag": []
+  },
+  "693ed1e92a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(134>85)"
+   ],
+   "flag": []
+  },
+  "00642d4042": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(114>85)"
+   ],
+   "flag": []
+  },
+  "d3504b0052": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(138>85)"
    ],
    "flag": []
-  },
-  "15d3850ed0": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(118>85)"
-   ],
-   "flag": []
-  },
-  "b2ba4d3e53": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(117>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): merchant, new"
-   ]
-  },
-  "60b836b015": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(114>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): pric"
-   ]
   },
   "64823fc4bc": {
    "fail": [],
@@ -62,34 +67,32 @@
    ],
    "flag": []
   },
-  "d0dea9b7a1": {
+  "d704213b79": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(105>85)"
+    "voice: too_long(113>85)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): peopl"
+    "root_echo: only the key shares with the stem the word root(s): first"
    ]
   },
-  "b2a9cb9548": {
+  "3f55969fc6": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(127>85)"
+    "voice: too_long(132>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): giv, part"
-   ]
+   "flag": []
   },
-  "31b23ea40d": {
+  "a7b7cb335f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(123>85)"
+    "voice: too_long(137>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }

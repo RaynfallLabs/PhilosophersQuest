@@ -91,3 +91,12 @@ Pages were read on 2026-12-28 with WebFetch. "Search only" marks a page seen thr
 
 Weakest at the first draft, and rewritten: 2 (the key named tables and gave itself away), 6 (one wrong choice had people "bound to buy"), 7 (the key shared "clean" with the stem) and 8 (the stem forgot the belts, and a reader would have pictured workers with baskets).
 Hardest: 5 and 4, which both go against the first guess.
+
+
+## Added at the revision (2026-12-28)
+- F36. CORRECTION OF F12. The notices of September 1, 2017 cover 185 workers (87 in San Francisco, 98 in Commerce, California), so "nearly 200". The 232 was the count in June, before the cuts of July. https://www.warntracker.com/company/juicero (opened). The bags held chopped fruits and vegetables. https://en.wikipedia.org/wiki/Juicero
+- F37. "Investment and employment growth for healthy firms fell as the percentage of zombies in the industry rose." The same page speaks of lower profits only as the reason ("low prices and high wages reduced the profits that new and more productive firms could earn"), so the choices are on money put into growing and on hiring. https://www.chicagobooth.edu/review/zombie-lending-japan (opened again)
+- F38. CORRECTION OF F31. "They were absolutely right" is the page's own sentence, not Novak's; his words there are "I didn't want to hear it" and "I didn't listen to them". https://www.mashed.com/111261/crystal-pepsi-flop/ (the fact-checker's reading)
+- F39. CORRECTION OF F26. The cleaner of January 1993 (about 200 pounds) was the first sold under Dyson's own name. His design had been sold in Britain in 1983 as the Kleeneze Rotork Cyclon (about 500 units) and in Japan from 1986 as the G-Force. The DC01 was the best seller in Britain "in just 18 months". https://en.wikipedia.org/wiki/Dyson_(company) (opened again)
+- F40. The Edsel: no page read dates the 1,600 talks, so the question says "while it was planning the car". The loss is given as $250 million to $350 million, hence "at least $250 million". https://en.wikipedia.org/wiki/Edsel ; https://grokipedia.com/page/Edsel (the fact-checker's reading)
+- Mistakes behind the new wrong choices. Carrots: a price comes from the cost. Otto: the sawmill's gain is his loss (it would have sold the oak to others at the same price); more sales cure a loss (each birdhouse brings in less than goes into it). Dyson: cost must be won back; work makes worth; a maker asks what he likes. Crystal Pepsi: takes sales for liking, for profit, and for next year's sales.

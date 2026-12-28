@@ -1,0 +1,488 @@
+{
+ "unit": "profit-and-loss",
+ "questions": {
+  "d346120eca": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Yurosek, a California carrot grower, threw out as many as 400 tons a day; far more than his pigs could finish",
+     "result": "ok",
+     "source": "https://priceonomics.com/?p=4273",
+     "note": "'Up to 400 tons'; he fed some to animals, but had 'so much waste ... that his pigs' fat turned orange'."
+    },
+    {
+     "claim": "1986; peeled and cut short",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baby_carrot",
+     "note": "1986 in Grokipedia, Wikipedia and Priceonomics. CBS puts the idea in 1985."
+    },
+    {
+     "claim": "He sent 'a few bags' to a supermarket",
+     "result": "uncertain",
+     "source": "https://www.patheos.com/blogs/jesuscreed/?p=61159",
+     "note": "No page read says 'a few bags'. This one says that 'he included a bag of the new creation' with a load for Vons; Priceonomics says a batch. Fix: 'he sent some to a supermarket'."
+    },
+    {
+     "claim": "The store answered that it would take only those",
+     "result": "ok",
+     "source": "https://priceonomics.com/?p=4273",
+     "note": "'We only want those.' Same words on the Patheos and Today I Found Out pages."
+    },
+    {
+     "claim": "Stores paid about 10 cents a pound for whole carrots and 50 cents for the little ones; shoppers paid about a dollar",
+     "result": "ok",
+     "source": "https://priceonomics.com/?p=4273",
+     "note": "10 cents (sold at 17) and 50 cents (sold at $1), in the 1980s."
+    },
+    {
+     "claim": "Yurosek earned a good profit",
+     "result": "ok",
+     "source": "https://priceonomics.com/?p=4273",
+     "note": "'Yurosek prospered.' No page gives a sum, and the stem gives none."
+    },
+    {
+     "claim": "Key: the profit shows that people wanted the little ones more than what went into them",
+     "result": "ok",
+     "source": "https://fee.org/resources/economics-in-one-lesson/",
+     "note": "The other side of Hazlitt's line that no profit means that the resources used up are worth more than the article."
+    },
+    {
+     "claim": "Wrong: more than they were worth / stores grew poorer / good carrots scarce",
+     "result": "ok",
+     "source": "https://priceonomics.com/?p=4273",
+     "note": "False: the store chose them and earned 50 cents a pound on them against 7 on whole ones; whole carrots stayed at 10 cents, so they were not scarce."
+    }
+   ]
+  },
+  "d2c55561f9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the oak was worth more to people as something else",
+     "result": "ok",
+     "source": "https://fee.org/resources/economics-in-one-lesson/",
+     "note": "Hazlitt: labor and capital are 'misdirected' where there is no profit. Mr. Lind's tables pay for the same oak at the same price. Otto and Mr. Lind are made up."
+    },
+    {
+     "claim": "Hazlitt's words in the context",
+     "result": "ok",
+     "source": "https://fee.org/resources/economics-in-one-lesson/",
+     "note": "'the value of the resources that must be used up in making the article is greater than the value of the article itself.' Quoted exactly."
+    },
+    {
+     "claim": "Wrong: oak sold for more than it is worth / not as much work",
+     "result": "ok",
+     "source": "https://fee.org/resources/economics-in-one-lesson/",
+     "note": "False in the stem: Mr. Lind pays the same price, works the same hours and earns a profit."
+    },
+    {
+     "claim": "Wrong: he would earn a profit if he made and sold more; and the context's 'every birdhouse that he adds makes the loss bigger'",
+     "result": "uncertain",
+     "source": "https://fee.org/resources/economics-in-one-lesson/",
+     "note": "The stem gives only the total (he ends with less money). If the helper is paid by the week, each birdhouse might bring in more than its own oak and nails, and more of them could end the loss. Fix: say that each birdhouse sells for less than the oak, the nails and the helper's time that go into it."
+    }
+   ]
+  },
+  "39cf555a37": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Doug Evans raised more than $100 million",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juicero",
+     "note": "$120 million; Grokipedia has $120 to $134 million."
+    },
+    {
+     "claim": "Sold for $399 in 2017",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juicero",
+     "note": "Cut from $699 in January 2017."
+    },
+    {
+     "claim": "Each cost about $750 to make; losing about $4 million a month",
+     "result": "ok",
+     "source": "https://www.jamasoftware.com/blog/what-did-we-learn-juicero/",
+     "note": "Both on this page, the $750 'according to Bloomberg'. Grokipedia agrees. The Bloomberg article itself could not be opened."
+    },
+    {
+     "claim": "The company said that it pushed hard enough to lift two cars",
+     "result": "ok",
+     "source": "https://fortune.com/2017/04/19/juicero-investors-hands",
+     "note": "Four tons, 'enough to lift two Teslas, according to founder Doug Evans'."
+    },
+    {
+     "claim": "April 2017: two reporters squeezed a bag by hand, nearly as much juice in less time",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Juicero",
+     "note": "7.5 ounces in 1.5 minutes against 8 ounces in 2 minutes."
+    },
+    {
+     "claim": "'a bag of chopped fruit'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Juicero",
+     "note": "Incomplete: 'pre-chopped fruits and vegetables'; Fortune also says fruits and vegetables. Fix: 'a bag of chopped fruit and vegetables'."
+    },
+    {
+     "claim": "'In September it closed, and more than 200 workers had to look for other jobs'",
+     "result": "error",
+     "source": "https://www.warntracker.com/company/juicero",
+     "note": "The notices of September 1, 2017 cover 185 workers: 87 in San Francisco and 98 in Commerce, California. The 232 was the count in June, before about 58 were let go in July (Grokipedia, https://grokipedia.com/page/Juicero). Fix: 'and its last 185 workers had to look for other jobs', or 'nearly 200'."
+    },
+    {
+     "claim": "Wrong choice 'put 200 people out of work'",
+     "result": "error",
+     "source": "https://www.warntracker.com/company/juicero",
+     "note": "The same number. If the stem changes, say 'put people out of work' or use the stem's new number."
+    },
+    {
+     "claim": "Wrong: they no longer had to help pay for what it lost; context: the investors bore the loss",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juicero",
+     "note": "The money was venture capital from investors. No public money is named on any page read."
+    },
+    {
+     "claim": "Key: metal and work could now go into things that people wanted",
+     "result": "ok",
+     "source": "https://fee.org/resources/economics-in-one-lesson/",
+     "note": "Hazlitt: 'the dying industries absorb labor and capital that should be released for the growing industries.'"
+    }
+   ]
+  },
+  "88158cb7c9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Share and land prices crashed in the 1990s",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/zombie-lending-japan",
+     "note": "Shares lost about 60 percent in the three years after the 1989 peak; commercial land about 50 percent in the ten years after 1992."
+    },
+    {
+     "claim": "Banks kept lending to firms that could not pay",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/zombie-lending-japan",
+     "note": "'many banks continued to extend credit to insolvent borrowers'."
+    },
+    {
+     "claim": "The government urged banks to lend to small firms and spent taxpayers' money to keep weak banks open",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/zombie-lending-japan",
+     "note": "'encouraged banks to increase their lending to small- and medium-sized firms'; 'taxpayer money being spent to prop up the ailing banks'."
+    },
+    {
+     "claim": "Failing firms let few people go and sold cheaply",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/zombie-lending-japan",
+     "note": "They 'hang onto workers' and lower 'market prices for their products'."
+    },
+    {
+     "claim": "Key: healthy firms with many failing rivals hired fewer people, as rivals held workers and buyers",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/zombie-lending-japan",
+     "note": "'investment and employment growth for healthy firms fell as the percentage of zombies in the industry rose'."
+    },
+    {
+     "claim": "Wrong: they hired more (easy to beat / bought goods from them)",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/zombie-lending-japan",
+     "note": "False: job growth fell where such firms were many."
+    },
+    {
+     "claim": "Wrong: 'They hired fewer people, as weak rivals gave no reason to grow'",
+     "result": "uncertain",
+     "source": "https://www.chicagobooth.edu/review/zombie-lending-japan",
+     "note": "Half true as worded. The study's own reason is that low prices and high wages 'reduced the profits that new and more productive firms could earn', so healthy firms did have less reason to grow because of these rivals. Fix, to key the mistake that is meant: 'They hired fewer people, as weak rivals let them grow lazy'."
+    },
+    {
+     "claim": "Context: Caballero, Hoshi and Kashyap made the study and called the firms zombies",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/zombie-lending-japan",
+     "note": "All three are named, with the word 'zombies'."
+    }
+   ]
+  },
+  "9b52013ed0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Reynolds put in $26,000; profit of more than $1.5 million by the end of January",
+     "result": "ok",
+     "source": "https://time.com/archive/6783728/corporations-on-the-ball",
+     "note": "$26,000 'into a profit of $1,558,608, after taxes', up to January 31, 1946."
+    },
+    {
+     "claim": "On sale in New York in October 1945 for $12.50; people crowded in",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Milton_Reynolds",
+     "note": "Gimbels, October 29, 1945; about 5,000 shoppers and 50 policemen."
+    },
+    {
+     "claim": "By the end of 1946 scores of companies were making ballpoints",
+     "result": "ok",
+     "source": "https://inventionandtech.com/node/85830",
+     "note": "'By the end of 1946 scores of companies had entered the market.'"
+    },
+    {
+     "claim": "By 1948 one could be had for about 50 cents",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Reynolds_International_Pen_Company",
+     "note": "'within three years the price of the pen went from $12.50 to 50 cents'. Some sold for 29 cents by late 1946 (Invention and Technology), so 'could be had' holds."
+    },
+    {
+     "claim": "Key: far more than 50 cents, since few others would have made them",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Profits.html",
+     "note": "'When profits are above the normal level, they attract additional investment, either by new firms or by existing firms.' Hazlitt says the same (FEE)."
+    },
+    {
+     "claim": "Wrong: about 50 cents (cost as much to make / all that buyers would pay)",
+     "result": "ok",
+     "source": "https://time.com/archive/6604209/hotter-than-ever",
+     "note": "False: a pen cost at most 33 cents to make in February 1947 and had sold for $12.50, so neither cost nor what buyers would pay fixed it at 50 cents."
+    },
+    {
+     "claim": "Wrong: far less, since no one could gain by asking more",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Profits.html",
+     "note": "False: without the profit, the makers whose rivalry cut the price have no reason to come."
+    }
+   ]
+  },
+  "23a4437129": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Ford set out in 1955 to make a new car above its cheapest ones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edsel",
+     "note": "Work on the 'E car' began in 1955; the executive committee approved it on April 15, 1955 (Grokipedia)."
+    },
+    {
+     "claim": "About 1,600 people were talked with at length, on who buys which car and why",
+     "result": "ok",
+     "source": "https://makesthatdidntmakeit.com/blog/2017/9/12/the-edsel-part-ii",
+     "note": "1,600 people in Peoria and San Bernardino; Grokipedia has 'approximately 1,600 in-depth interviews'."
+    },
+    {
+     "claim": "The talks were held in 1955 (the supposition and the key both say so)",
+     "result": "uncertain",
+     "source": "https://makesthatdidntmakeit.com/blog/2017/9/12/the-edsel-part-ii",
+     "note": "No page read dates them. This one says that the study took nearly a year and came in two months after the go-ahead for the final design. Fix: 'when it was planning the car' in the last sentences, and key 'what they wanted then'; or find the date (John Brooks, Business Adventures)."
+    },
+    {
+     "claim": "Medium-priced cars were selling very well in 1955, as Ford's studies said",
+     "result": "ok",
+     "source": "https://time.com/archive/6888827/autos-the-250-million-flop",
+     "note": "They 'already had 60% of the market', and the studies said that buyers would buy more of them."
+    },
+    {
+     "claim": "On sale in September 1957; more than two million came to look",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edsel",
+     "note": "September 4, 1957; 2.5 million in the first weekend. FEE has nearly three million in the first week."
+    },
+    {
+     "claim": "By then more and more people wanted small, cheap cars",
+     "result": "ok",
+     "source": "https://time.com/archive/6888827/autos-the-250-million-flop",
+     "note": "'a new boom was starting in the compact field, an area the Edsel research had overlooked completely'."
+    },
+    {
+     "claim": "Wrong: people do not tell a stranger what they really want",
+     "result": "ok",
+     "source": "https://time.com/archive/6888827/autos-the-250-million-flop",
+     "note": "False here: 1955 sales agreed with the studies; what changed was the market by 1957."
+    },
+    {
+     "claim": "Context: Ford lost about $250 million and gave it up in 1959",
+     "result": "uncertain",
+     "source": "https://time.com/archive/6888827/autos-the-250-million-flop",
+     "note": "November 19, 1959 is right. $250 million is Time's figure for what Ford spent; Wikipedia gives a loss of 'over $250 million' and also $350 million, and Grokipedia $250 to $350 million. Fix: 'Ford lost at least $250 million'."
+    },
+    {
+     "claim": "Context: the enlarged factories went on to build the Comet, which sold very well",
+     "result": "ok",
+     "source": "https://time.com/archive/6888827/autos-the-250-million-flop",
+     "note": "$100 million went to plants 'which will be used to produce' it. It sold more than 116,000, above all the Edsels (https://ateupwithmotor.com/model-histories/edsel-history/4/)."
+    }
+   ]
+  },
+  "b610ca27ae": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "A cleaner that lost its pull as the bag filled",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/James_Dyson",
+     "note": "1978, 'loss of suction due to dust-filled bags'."
+    },
+    {
+     "claim": "5,127 in all, over about five years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dyson_(company)",
+     "note": "'5,127 prototype designs between 1979 and 1984'."
+    },
+    {
+     "claim": "'It went on sale in Britain in 1993'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Dyson_(company)",
+     "note": "True of the cleaner sold under his own name (January 1993, about 200 pounds), but not of the first one that was good enough: Kleeneze sold his Cyclon in Britain in 1983 (about 500), and the G-Force came out in Japan in 1986. Fix: 'In 1993 he put one on sale in Britain under his own name'."
+    },
+    {
+     "claim": "Within two years it outsold every other cleaner there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dyson_(company)",
+     "note": "'the biggest selling vacuum cleaner in the UK in just 18 months'."
+    },
+    {
+     "claim": "Key: as much as they did, since it would have served them as well",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/bios/Menger.html",
+     "note": "Menger: goods have value 'not because of the amount of labor used in producing them' but for how well they satisfy wants. The stem changes only the maker's work."
+    },
+    {
+     "claim": "Wrong: any price he likes / less to win back / people pay for the work",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dyson_(company)",
+     "note": "False: buyers had other cleaners to choose, and neither his cost nor his work changes what the cleaner does."
+    }
+   ]
+  },
+  "41edd1c5c6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Picking and packing cost about $30 for every $100 of groceries, and had to come down to about $10",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/tech/tech-news/ashes-start-amazon-builds-grocery-business-flna6c10339299",
+     "note": "'about $30 to pick and pack'; 'had to get that down to $10 to make the process economically viable'."
+    },
+    {
+     "claim": "Miles of moving belts; a huge warehouse",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Webvan",
+     "note": "Over five miles of belts; about 330,000 square feet."
+    },
+    {
+     "claim": "Closed in 2001",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Webvan",
+     "note": "Announced July 9, 2001."
+    },
+    {
+     "claim": "Mountz worked on how the warehouses were run; two years later he and two others started the company",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mick_Mountz",
+     "note": "2003, with Peter Wurman and Raffaello D'Andrea. NBC: he 'oversaw the picking and packing process'."
+    },
+    {
+     "claim": "Amazon paid $775 million in 2012",
+     "result": "ok",
+     "source": "https://www.technologyreview.com/2013/08/21/176875/mick-mountz-87/",
+     "note": ""
+    },
+    {
+     "claim": "Key: robots that carry whole shelves to the workers",
+     "result": "ok",
+     "source": "https://www.technologyreview.com/2013/08/21/176875/mick-mountz-87/",
+     "note": "'low-slung robots to lift and transport shelving pods to packing stations'."
+    },
+    {
+     "claim": "Wrong: driverless trucks / cold boxes / guessing programs",
+     "result": "ok",
+     "source": "https://www.technologyreview.com/2013/08/21/176875/mick-mountz-87/",
+     "note": "Kiva made none of these."
+    },
+    {
+     "claim": "Context: several times as many orders in an hour",
+     "result": "ok",
+     "source": "https://www.technologyreview.com/2013/08/21/176875/mick-mountz-87/",
+     "note": "'two to four times as many orders per hour'."
+    }
+   ]
+  },
+  "3a2672094b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Brought out in 1992",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crystal_Pepsi",
+     "note": "Test cities from April 13, 1992; the whole country from December 1992."
+    },
+    {
+     "claim": "Bottlers warned David Novak, whose idea it was, that it should taste more like Pepsi",
+     "result": "ok",
+     "source": "https://www.mashed.com/111261/crystal-pepsi-flop/",
+     "note": "'it needs to taste more like Pepsi'."
+    },
+    {
+     "claim": "Close to half a billion dollars' worth in the first year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crystal_Pepsi",
+     "note": "About $474 million."
+    },
+    {
+     "claim": "The last was shipped early in 1994",
+     "result": "ok",
+     "source": "https://todayifoundout.com/?p=52954",
+     "note": "'the last batch in the initial run being shipped in early 1994'."
+    },
+    {
+     "claim": "Key: how many came back for a second bottle",
+     "result": "ok",
+     "source": "https://www.leanblog.org/2022/03/david-novak-became-a-ceo-even-with-this-crystal-clear-mistake/",
+     "note": "'being willing to try it once didn't mean you'd want to buy it over and over again'. Grokipedia also has buyers who tried it once out of curiosity."
+    },
+    {
+     "claim": "Wrong: bottles sold / heard of it / shops",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crystal_Pepsi",
+     "note": "All three were high while it was new, and sales still fell away."
+    },
+    {
+     "claim": "Context: the taste was not what many hoped, and they went back to the brown one",
+     "result": "ok",
+     "source": "https://todayifoundout.com/?p=52954",
+     "note": "'most simply went back to drinking the original brown version'."
+    },
+    {
+     "claim": "Context: 'Novak said later that the bottlers had been right'",
+     "result": "uncertain",
+     "source": "https://www.mashed.com/111261/crystal-pepsi-flop/",
+     "note": "'They were absolutely right' is the page's own sentence, not Novak's. His own words there are 'I didn't want to hear it' and 'I didn't listen to them'; a search report also has him saying that people who bring up issues 'might be right'. Fix: 'Novak said later that he had not wanted to hear it.'"
+    }
+   ]
+  },
+  "3d5384afc9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sums: a pie sells for $9 and costs $11, a loss of $2; a loaf earns $1",
+     "result": "ok",
+     "source": "https://fee.org/resources/economics-in-one-lesson/",
+     "note": "9 - 11 = -2, worked out from the stem. Rosa is made up."
+    },
+    {
+     "claim": "Key: bake more bread",
+     "result": "ok",
+     "source": "https://fee.org/resources/economics-in-one-lesson/",
+     "note": "Hazlitt: profits 'guide and channel' what is made. One oven, unsold demand for bread, and $1 gained in place of $2 lost."
+    },
+    {
+     "claim": "Wrong: more pies (liked best / many sales make up for it)",
+     "result": "ok",
+     "source": "https://fee.org/resources/economics-in-one-lesson/",
+     "note": "False: the $11 counts fruit, butter and the helper's time for each pie, so each one more loses $2 more."
+    },
+    {
+     "claim": "Wrong: go on as before",
+     "result": "ok",
+     "source": "https://fee.org/resources/economics-in-one-lesson/",
+     "note": "The bread may cover the pies, but each pie takes the room of loaves that would sell at a gain, and pie buyers seldom buy anything else."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error: the number of workers in the Juicero stem, repeated in a wrong choice. The uncertain ones are all small wordings, each with a fix. Not opened (blocked): Bloomberg on Juicero, Snopes, the New York Sun on Yurosek, McKinsey and Business Insider on Novak."
+}
