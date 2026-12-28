@@ -446,3 +446,21 @@ F47. Cicero, On the Nature of the Gods (De Natura Deorum, 45 BC) (wrong choice i
 
 F48. Revision notes. Newton's Principia first appeared in 1687; the General Scholium with the design argument was added in the second edition of 1713 (factcheck 75f7f8584d; F37). Philo's Part XII line used in F45 ("a sound, believing Christian") is context material only.
     https://en.wikipedia.org/wiki/General_Scholium
+
+
+## Added in the mending (2026-12-28; read with WebFetch and WebSearch)
+
+F49. QUOTATIONS. Dialogues, Part II: Cleanthes compares the world to a house, which plainly had a builder; Philo asks, "Have worlds ever been formed under your eye; and have you had leisure to observe the whole progress of the phenomenon, from the first appearance of order to its final consummation?" Part VII, Philo: "we have no data to establish any system of cosmogony"; "if we must needs fix on some hypothesis", the rule must be the "greater similarity of the objects compared", and "a plant or an animal" is more like the world than a machine is. SEP (hume-religion): we have experience of only one universe and none of its cause; the rival likenesses are used to show that the likeness to a mind proves little, not as Philo's own belief.
+   https://www.gutenberg.org/cache/epub/4583/pg4583.txt (Parts II, VII) ; https://plato.stanford.edu/entries/hume-religion/
+
+F50. The eye's parts. Natural Theology, ch. 3: "The lenses of the telescope, and the humours of the eye, bear a complete resemblance to one another" (both bend the rays of light); the iris "is so formed, as to contract or dilate itself", so that the opening lets in more light when it is weak and less when it is strong. Natural theology is the attempt to argue about God from reason and nature, apart from scripture (Wikipedia, Natural theology); Paley's full title is Natural Theology, or Evidences of the Existence and Attributes of the Deity.
+   https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt (ch. III) ; https://en.wikipedia.org/wiki/Natural_theology
+
+F51. What people took for granted, and Hume's essay on the soul. SEP (hume-religion): the design argument was "widely endorsed" by religious philosophers and by scientists, Newton among them; its defenders thought it so plain that even sceptics could not seriously doubt it. "Of the Immortality of the Soul": experience ties thought to the body, so the body's death implies the mind's (SEP); written by 1755, meant for the volume of dissertations of 1757 and withdrawn out of what Hume called "abundant Prudence"; printed in English in 1777, the year after he died (Utah, Ethics of Suicide, with the essay on suicide). Text: "the weakness of the body and that of the mind in infancy are exactly proportioned". Used as a wrong choice in a22f5d0440; keyed by no unit.
+   https://plato.stanford.edu/entries/hume-religion/ ; https://ethicsofsuicide.lib.utah.edu/selections/hume/ ; https://davidhume.org/texts/is/
+
+F52. QUOTATION. Natural Theology, ch. 1, the first objection: "Nor would it, I apprehend, weaken the conclusion, that we had never seen a watch made", or known an artist able to make one. The second (F10): nor would it matter "that the watch sometimes went wrong". Grokipedia (William Paley): the book responds to Hume's Dialogues. Paley does not name Hume at this place; he names him in ch. 26 (F14).
+   https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt (ch. I) ; https://grokipedia.com/page/William_Paley
+
+F53. The wrong choices of e4b6a67360 and 75f7f8584d. George Berkeley (1685-1753), Bishop of Cloyne from 1734: Three Dialogues between Hylas and Philonous, "in opposition to sceptics and atheists" (1713), and Alciphron (1732), "a Christian apologetic against the free-thinkers", both printed in his lifetime (locke-and-berkeley F13, F14, F20). John Locke (1632-1704) (locke-and-berkeley F1). Adam Smith (1723-1790), Hume's close friend (david-hume F31), reluctant to see the Dialogues printed (F4). Isaac Newton died on 31 March 1727 (Grokipedia). Thomas Paine had lived in America; F37 has his lines.
+   https://grokipedia.com/page/Isaac_Newton
