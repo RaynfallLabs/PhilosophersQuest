@@ -1,0 +1,458 @@
+{
+ "unit": "paying-for-college-or-a-trade",
+ "questions": {
+  "e968c7d16e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: of the four lines only the Direct Unsubsidized one is a loan, and its yearly rate of interest shows it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Student_financial_aid_in_the_United_States",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a state grant, a scholarship and work-study are not paid back (a scholarship may have a grade condition; work-study is a job for wages)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Student_financial_aid_in_the_United_States",
+     "note": "A few grants can turn into loans (the TEACH Grant); the stem says that only one line is a loan, so nothing is upset."
+    },
+    {
+     "claim": "A student may turn down the loan and keep the grants and scholarships",
+     "result": "ok",
+     "source": "https://www.psu.edu/costs-aid/managing-aid/accepting-or-declining-aid",
+     "note": ""
+    },
+    {
+     "claim": "The four lines add up to $14,500",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "Context: printed in 2018; 136 different terms for this same loan, 24 of them without the word 'loan'",
+     "result": "ok",
+     "source": "https://www.newamerica.org/education-policy/policy-papers/decoding-cost-college/",
+     "note": "New America, June 5, 2018, from the 455 colleges in its sample that offered the unsubsidized loan."
+    }
+   ]
+  },
+  "3a9c8c4ded": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the apprentice pays for his training through the lower wage he takes while he learns",
+     "result": "ok",
+     "source": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+     "note": "BLS: apprentices get less than trained electricians and more as they learn. The stem itself states that the warehouse paid more, so the key holds in the case."
+    },
+    {
+     "claim": "Trained at 22 after leaving high school: an electrician's apprenticeship lasts 4 or 5 years",
+     "result": "ok",
+     "source": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+     "note": ""
+    },
+    {
+     "claim": "The employer pays for the classes, and the apprentice is paid from the first day",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Apprenticeship",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'the electrician bore the whole cost' and 'paid from the first day' leave out the wage given up; 'out of later wages' falls to 'he owes her nothing'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Apprenticeship",
+     "note": ""
+    }
+   ]
+  },
+  "e8ce8a69a3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Published tuition $46,364 in 2022-23, cut to $17,500 from the fall of 2023, under President Susan Stuebner",
+     "result": "ok",
+     "source": "https://hechingerreport.org/as-enrollment-falls-and-public-skepticism-grows-some-colleges-are-cutting-their-prices/",
+     "note": ""
+    },
+    {
+     "claim": "Most students already paid about the new price, and nobody had paid the full price the year before",
+     "result": "ok",
+     "source": "https://www.highereddive.com/news/why-colleges-resetting-tuition-colby-sawyer-reductions/635023/",
+     "note": ""
+    },
+    {
+     "claim": "Far fewer students than ten years earlier: 1,414 in 2012, 777 in the fall of 2022",
+     "result": "ok",
+     "source": "https://hechingerreport.org/as-enrollment-falls-and-public-skepticism-grows-some-colleges-are-cutting-their-prices/",
+     "note": ""
+    },
+    {
+     "claim": "Scholarships were cut to match, and current students' cost stayed about the same",
+     "result": "ok",
+     "source": "https://colby-sawyer.edu/reset/understanding-tuition",
+     "note": "The page refused to open; read in the search extract: awards 'may be adjusted to be in line with the new tuition', and the out-of-pocket cost 'will be roughly the same'."
+    },
+    {
+     "claim": "Key: she hoped to reach families whom the old price had kept away",
+     "result": "ok",
+     "source": "https://hechingerreport.org/as-enrollment-falls-and-public-skepticism-grows-some-colleges-are-cutting-their-prices/",
+     "note": "Stuebner: 'How many families are we not having conversations with because they get scared off?'"
+    },
+    {
+     "claim": "Wrong: more money from each student (net price unchanged), a better name (she says that people read a high price as quality), a lower cost of teaching (nothing of the kind)",
+     "result": "ok",
+     "source": "https://hechingerreport.org/as-enrollment-falls-and-public-skepticism-grows-some-colleges-are-cutting-their-prices/",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'scared off', high price taken for quality, a big scholarship taken for being wanted, the parent who asked after the scholarship",
+     "result": "ok",
+     "source": "https://hechingerreport.org/as-enrollment-falls-and-public-skepticism-grows-some-colleges-are-cutting-their-prices/",
+     "note": ""
+    }
+   ]
+  },
+  "4abd7856bc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two kinds of government loan to an undergraduate: on one the government pays the interest while he is in school, on the other the student owes it from the start",
+     "result": "ok",
+     "source": "https://mohela.studentaid.gov/DL/resourceCenter/StudentLoanInterest.aspx",
+     "note": ""
+    },
+    {
+     "claim": "No payment is due until six months after leaving",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Student_loans_in_the_United_States",
+     "note": ""
+    },
+    {
+     "claim": "Both kinds are still offered to undergraduates in 2026-27",
+     "result": "ok",
+     "source": "https://financialaid.stanford.edu/loans/obbba/",
+     "note": "The 2025 law changed graduate and parent loans and the plans for paying back, not these two loans for undergraduates."
+    },
+    {
+     "claim": "$275 is a year's simple interest at 5.5 percent on $5,000; about $6,100 after four years",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": "5,000 x 0.055 = 275; 5,000 + 4 x 275 = 6,100. The first-year limit for a dependent student is above $5,000, so the loan is possible."
+    },
+    {
+     "claim": "Wrong: $5,000, $5,275 and about $10,000 are none of them what she owes; there is no penalty for not paying while in class",
+     "result": "ok",
+     "source": "https://mohela.studentaid.gov/DL/resourceCenter/StudentLoanInterest.aspx",
+     "note": ""
+    },
+    {
+     "claim": "Context: she may pay the interest while in class, and then leaves owing the $5,000",
+     "result": "ok",
+     "source": "https://mohela.studentaid.gov/DL/resourceCenter/StudentLoanInterest.aspx",
+     "note": ""
+    }
+   ]
+  },
+  "eb1f4f9677": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the pay of the course, and not of the whole college, belongs beside a loan for that course",
+     "result": "ok",
+     "source": "https://naicu.edu/news-events/washington-update/2019/november-22-2019/education-department-publishes-program-level-earnings-data",
+     "note": ""
+    },
+    {
+     "claim": "The government's website shows median pay for one course at one college, since November 2019",
+     "result": "ok",
+     "source": "https://naicu.edu/news-events/washington-update/2019/november-22-2019/education-department-publishes-program-level-earnings-data",
+     "note": "The debt figures by course had been shown since May 2019, so 'since 2019' is right for both."
+    },
+    {
+     "claim": "Stem: the website shows what people earn FIVE years after they finish",
+     "result": "uncertain",
+     "source": "https://collegescorecard.ed.gov/data/glossary/",
+     "note": "The College Scorecard's own glossary now says that its Median Earnings are measured in the FOURTH full year after the student finished, and its change log of March 23, 2026 says the same for whole colleges. Five-year figures exist in its data (added June 13, 2024, updated October 15, 2026), but the span has changed again and again (1, 3, 4, 5, 7 years). Fix: 'shows what people earn a few years after they finish' (or 'four years'). Nothing else in the question turns on it."
+    },
+    {
+     "claim": "Stem: half of ALL the college's graduates earn more than $60,000",
+     "result": "ok",
+     "source": "https://collegescorecard.ed.gov/data/changelog/",
+     "note": "The site counts only those who had government aid and are at work. A fair simplification for this grade; 'half of its graduates' would be a little safer than 'half of all its graduates'."
+    },
+    {
+     "claim": "Wrong: 'the lower number is the truer', 'nurses and engineers are counted too', 'the same college' give no sound reason",
+     "result": "ok",
+     "source": "https://naicu.edu/news-events/washington-update/2019/november-22-2019/education-department-publishes-program-level-earnings-data",
+     "note": ""
+    },
+    {
+     "claim": "Context: half of those who finish earn less than a median",
+     "result": "ok",
+     "source": "https://collegescorecard.ed.gov/data/glossary/",
+     "note": ""
+    }
+   ]
+  },
+  "bc54ef1f33": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Offices in Ohio and in Charlotte, North Carolina; families of low income; three groups put together by chance",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/role-application-assistance-and-information-college-decisions-results-hr-block-fafsa",
+     "note": "Family income under $45,000. The trial also had grown people who applied for themselves; the stem speaks only of families with a child, which is fair."
+    },
+    {
+     "claim": "2008 was the tax season of the trial",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/role-application-assistance-and-information-college-decisions-results-hr-block-fafsa",
+     "note": "J-PAL gives 2008 to 2011 for the whole study, with the help given in the first tax season."
+    },
+    {
+     "claim": "What each group got: a brochure; the estimate of aid and the prices of four nearby colleges; or that and about eight minutes of help",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/role-application-assistance-and-information-college-decisions-results-hr-block-fafsa",
+     "note": ""
+    },
+    {
+     "claim": "The second group sent in no more forms than the first",
+     "result": "ok",
+     "source": "https://www.nber.org/papers/w15361",
+     "note": "'No significant effect' (NBER abstract, search extract); 'no measurable impact' (J-PAL)."
+    },
+    {
+     "claim": "The third sent in far more (15.7 points over 39.9 percent), and more went to college (8.1 points over 34.2)",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/role-application-assistance-and-information-college-decisions-results-hr-block-fafsa",
+     "note": ""
+    },
+    {
+     "claim": "Key: 'They could not get through it by themselves'",
+     "result": "uncertain",
+     "source": "https://www.nber.org/papers/w15361",
+     "note": "Too strong for what the trial shows. The authors name the form's complexity and INCONVENIENCE as what deters families; about 40 percent of the first group sent it in with no help, and the trial does not show that the rest were unable. Fix: 'The form was too much trouble to do alone' or 'The form was too long and hard to face alone'. It is still the only right choice."
+    },
+    {
+     "claim": "Wrong: 'had not known how much money' falls to the second group; 'had not wanted' and 'too costly' fall to the third, which was told the same prices",
+     "result": "ok",
+     "source": "https://www.povertyactionlab.org/evaluation/role-application-assistance-and-information-college-decisions-results-hr-block-fafsa",
+     "note": ""
+    },
+    {
+     "claim": "Context: laws of December 2019 and December 2020 shortened the form and let tax figures fill it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/FAFSA",
+     "note": "The 2019 law: https://www.nasfaa.org/news-item/20420/How_the_FUTURE_Act_Improves_the_Federal_Financial_Aid_System . From as many as 108 questions to about 36."
+    },
+    {
+     "claim": "Context: government student loans, and many states and colleges, ask for the same form",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/FAFSA",
+     "note": ""
+    }
+   ]
+  },
+  "ce0004c902": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A college may accept a class and still not count it toward the degree wanted",
+     "result": "ok",
+     "source": "https://www.gao.gov/assets/690/689956.txt",
+     "note": "GAO's Melissa Emrey-Arras: 'we're going to give you credit for it but it doesn't count towards your major.'"
+    },
+    {
+     "claim": "Key: asking which classes the degree needs would have shown her what to take",
+     "result": "ok",
+     "source": "https://www.gao.gov/products/gao-17-574",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: how many classes (all 20 were accepted), what grades (all accepted), what two years cost (takes the two years for granted)",
+     "result": "ok",
+     "source": "https://www.gao.gov/products/gao-17-574",
+     "note": ""
+    },
+    {
+     "claim": "A class near home cost a third of the state university's price",
+     "result": "ok",
+     "source": "https://research.collegeboard.org/trends/college-pricing/highlights",
+     "note": "2023-24: $3,990 against $11,260, or 0.35 (College Board 2023; its 2024 edition gives $3,950 and $11,310)."
+    },
+    {
+     "claim": "Context: agreements list how classes will count, and a student can ask for them",
+     "result": "ok",
+     "source": "https://www.gao.gov/products/gao-17-574",
+     "note": ""
+    }
+   ]
+  },
+  "c288684647": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Parms: nine-month heating and air conditioning course at Everest College in Decatur, Georgia, finished in the summer of 2011, $17,000 of debt; hired for electrical wiring; laid off in under two months",
+     "result": "ok",
+     "source": "https://www.huffpost.com/2013/12/16/corinthian-colleges-job-placement_n_4433800.html",
+     "note": ""
+    },
+    {
+     "claim": "The college paid the company $2,000 to hire him, and offered it for any graduate hired and kept at least 30 days",
+     "result": "ok",
+     "source": "https://www.huffpost.com/2013/12/16/corinthian-colleges-job-placement_n_4433800.html",
+     "note": ""
+    },
+    {
+     "claim": "The owner told new students its share of graduates placed, and counted such jobs",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-sues-for-profit-corinthian-colleges-for-predatory-lending-scheme/",
+     "note": "HuffPost: the payments were 'to boost its official job placement records'. The Bureau charged the same, and a federal court gave judgment by default on October 27, 2015 (https://www.consumerfinance.gov/about-us/newsroom/cfpb-wins-default-judgment-against-corinthian-colleges-for-engaging-in-a-predatory-lending-scheme). The company denied that it had given its accreditors wrong figures. Fair as told."
+    },
+    {
+     "claim": "Key: his being hired says little about the course, since the college had paid for the job",
+     "result": "ok",
+     "source": "https://www.huffpost.com/2013/12/16/corinthian-colleges-job-placement_n_4433800.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the course proved good, the college proved bad by the layoff, or his trade in demand: none follows from a bought job of 30 days in another trade",
+     "result": "ok",
+     "source": "https://www.huffpost.com/2013/12/16/corinthian-colleges-job-placement_n_4433800.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem 'Parms still owed the loan', and context 'A student loan is owed whether or not the job comes, and whether or not the course is finished', with no exception",
+     "result": "error",
+     "source": "https://www.consumerfinance.gov/about-us/blog/loan-cancellation-for-student-loan-borrowers-who-attended-corinthian-colleges",
+     "note": "True as the general rule (https://www.wright.edu/raiderconnect/financial-aid/borrower-rights-and-responsibilities), and true of Parms when he was interviewed in December 2013, but the case itself is the great exception. On June 1, 2022 the Education Department announced that it would wipe out ALL the remaining federal loans of everyone who had gone to this owner's schools, Everest among them, from 1995 to 2015: $5.8 billion for 560,000 people, because the owner had lied about jobs (also https://en.wikipedia.org/wiki/Corinthian_Colleges). As written, the player is taught that nothing could lift such a loan. Fix the stem: 'Two years later Parms still owed the loan.' Fix the context: 'As a rule a student loan is owed whether or not the job comes, and whether or not the course is finished. In 2022, eleven years after Parms finished, the government wiped out what was left of its loans to this owner's students, because they had been lied to.' (The article does not say whether his loan was a government one, so say nothing of his own.) No choice is touched."
+    },
+    {
+     "claim": "Context: an Everest course claimed work for 92 of 100 graduates when 12 had found it; found in 2015",
+     "result": "ok",
+     "source": "https://www.michiganpublic.org/2015-11-17/corinthian-colleges-misled-students-on-job-placement-investigation-finds",
+     "note": "An accounting course run from Brandon, Florida, 2010 rates; found by the Education Department and California's attorney general, November 17, 2015."
+    },
+    {
+     "claim": "Context: the owner called it help in a hard year for jobs",
+     "result": "ok",
+     "source": "https://www.huffpost.com/2013/12/16/corinthian-colleges-job-placement_n_4433800.html",
+     "note": ""
+    }
+   ]
+  },
+  "06d0d13858": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Janet Seydel of Grants Pass, Oregon; a postcard to her son early in 1996; $179; at least $1,000 or a full refund; a list of about 36 scholarships eight weeks later",
+     "result": "ok",
+     "source": "https://www.edweek.org/education/ftc-targets-unscrupulous-college-aid-firms/1996/09",
+     "note": ""
+    },
+    {
+     "claim": "Some had closed, and others did not fit him",
+     "result": "ok",
+     "source": "https://www.edweek.org/education/ftc-targets-unscrupulous-college-aid-firms/1996/09",
+     "note": "'Either the deadlines had passed or he wasn't eligible.'"
+    },
+    {
+     "claim": "For a refund he had to collect letters of denial from every one on the list",
+     "result": "ok",
+     "source": "https://www.edweek.org/education/ftc-targets-unscrupulous-college-aid-firms/1996/09",
+     "note": ""
+    },
+    {
+     "claim": "Many scholarships send no such letters",
+     "result": "ok",
+     "source": "https://www.ftc.gov/node/39604",
+     "note": ""
+    },
+    {
+     "claim": "Key: the promise won her trust and cost the company little",
+     "result": "ok",
+     "source": "https://www.ftc.gov/node/39604",
+     "note": "She paid after hearing it. The later partial refunds came from the government's case and not from the promise."
+    },
+    {
+     "claim": "Wrong: it did not put the company's money at risk, make it choose with care, or limit her loss to time (she lost $179)",
+     "result": "ok",
+     "source": "https://www.edweek.org/education/ftc-targets-unscrupulous-college-aid-firms/1996/09",
+     "note": ""
+    },
+    {
+     "claim": "Context: five companies, about $10 million",
+     "result": "ok",
+     "source": "https://www.edweek.org/education/ftc-targets-unscrupulous-college-aid-firms/1996/09",
+     "note": ""
+    },
+    {
+     "claim": "Context: never pay for a scholarship; lists and help can be had free",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/how-avoid-scholarship-financial-aid-scams",
+     "note": ""
+    }
+   ]
+  },
+  "80f68707e9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Bankruptcy of the common kind: what he owns is sold, the money is shared out, most of the debt left is wiped out",
+     "result": "ok",
+     "source": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics",
+     "note": "A trustee does the selling, and some basic things are left to the debtor. A fair simplification."
+    },
+    {
+     "claim": "What he earns by work after he files is his own",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/11/541",
+     "note": ""
+    },
+    {
+     "claim": "Newspapers told of young doctors and lawyers who had used bankruptcy to escape their student loans, and Congress acted in 1976",
+     "result": "ok",
+     "source": "https://www.chronicle.com/article/congress-may-provide-relief-to-struggling-debtors/",
+     "note": "The page refused to open; read in the search extract: 'spurred by a series of news articles about young doctors and lawyers who had used bankruptcy to escape their loan obligations'."
+    },
+    {
+     "claim": "Last sentence 'How had the doctors and lawyers done it?' takes the newspaper stories for fact",
+     "result": "uncertain",
+     "source": "https://washingtonmonthly.com/2012/08/26/the-nondischargeability-of-student-debt-and-the-urban-legend-of-the-student-deadbeat/",
+     "note": "Several writers call these tales largely a legend: savingforcollege.com says that 'no evidence of actual abuse was ever presented', and Washington Monthly says that the doctors and lawyers were never named. The stem rightly gives the story to the newspapers, then drops that and asks how they did it. Fix: ask what is true by law whoever did it: 'How could a young doctor or lawyer do such a thing?', with the key 'By going to the judge just before good pay began' (and the wrong choices turned to match: 'By staying in school...', 'By letting...', 'By showing...')."
+    },
+    {
+     "claim": "Key: they went just before good pay began",
+     "result": "ok",
+     "source": "https://www.savingforcollege.com/article/history-of-student-loans-bankruptcy-discharge",
+     "note": "The way of it that Congress feared: Representative Erlenborn spoke of students who seek discharge 'shortly after graduation and before having an opportunity to get assets to repay the debt'."
+    },
+    {
+     "claim": "Wrong: staying in school only puts off payment; part of one's pay for years is another kind of bankruptcy, shut out by 'what he earns from then on is his own'; the quality of the teaching is not weighed",
+     "result": "ok",
+     "source": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics",
+     "note": ""
+    },
+    {
+     "claim": "1976: a student loan cannot be wiped out until five years after payments begin, save for undue hardship",
+     "result": "ok",
+     "source": "https://www.everycrsreport.com/reports/RS22699.html",
+     "note": "Pub. L. 94-482, sec. 439A, in force from September 30, 1977; loans that the government insured or guaranteed."
+    },
+    {
+     "claim": "Context: 'a count made in 1976' found fewer than one student loan in a hundred wiped out",
+     "result": "uncertain",
+     "source": "https://www.gao.gov/products/hrd-77-83",
+     "note": "The figure is sound (less than 1 percent of student loans that had come due), but the date is not settled. Newspapers and law reviews speak of a 1976 study by the General Accounting Office; the Office's own list has its reports on student loan bankruptcies dated April 15, 1977, on claims paid from July 1975 to June 1976 (https://legistorm.com/reports/view/gao/4369/Guaranteed_Student_Loan_Program_Bankruptcies.html). Fix: 'a government count of those years found that fewer than one student loan in a hundred had been wiped out.'"
+    },
+    {
+     "claim": "Context: since 1998 the rule has had no end; student loans are far harder to be rid of than most debts",
+     "result": "ok",
+     "source": "https://theconversation.com/can-student-loans-be-cleared-through-bankruptcy-4-questions-answered-166308",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Pages that refused to open, read only in a search extract: the Chronicle article (doctors and lawyers), the NBER abstract, Colby-Sawyer's own page, the Education Department's 2022 release. The two GAO reports of April 1977 are scans that could not be read, so the 'less than 1 percent' rests on later writers and on the House report as they quote it. The span of years on the College Scorecard has changed often: no question should name it. Neither college nor a trade is keyed as the better life, and no party or president is named. If Eric Parms's context takes the 2022 line, keep it free of any president's name."
+}
