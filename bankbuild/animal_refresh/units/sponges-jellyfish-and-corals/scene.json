@@ -135,5 +135,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b18"
+ },
+ "252c9a87dc": {
+  "retell": "A sponge is fixed to the sea floor and cannot go after food. I am asked how it eats.",
+  "guessed": [
+   "That a sponge is an animal and has to eat; in an animal question that is plain."
+  ],
+  "could_be": [
+   "It draws water in through its pores and strains out tiny bits of food",
+   "It makes food from sunlight like a plant",
+   "It stings or traps small animals that touch it",
+   "It soaks up food from the rock"
+  ],
+  "fits": {
+   "It soaks up food from the rock it grows on": "no, because rock holds no food for an animal",
+   "It strains tiny bits of food from the water": "could be, and is what is taught of sponges",
+   "It makes its own food from sunlight, like seaweed": "no, because a sponge is an animal",
+   "It traps small fish that swim into its holes": "no, because a bath sponge has nothing to catch or bite a fish with"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b19"
  }
 }

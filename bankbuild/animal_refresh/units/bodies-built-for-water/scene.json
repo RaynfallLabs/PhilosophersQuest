@@ -47,5 +47,52 @@
   "verdict": "gap",
   "needs": "Say what holds a shark up and how it fares on the way: 'A shark has no gas bladder like a cod's; its huge, fatty liver is what keeps it from sinking. Between California and Hawaii it finds little to eat.' And that the team had allowed for the warmer water, since that choice now fits: the coast sharks never swam into it.",
   "batch": "s1_b12"
+ },
+ "485a884c43": {
+  "retell": "A fish floats with each eye half in air and half in water. Because the front of the eye bends light well in air and badly in water, one of the two views should be blurred. I am asked how the eye sharpens both.",
+  "guessed": [
+   "That the lens, further in, does the rest of the bending; the stem does not name the lens.",
+   "That a rounder lens bends light more."
+  ],
+  "could_be": [
+   "Its lens is more curved for the light that comes from the water and flatter for the light from the air",
+   "It has two lenses in each eye",
+   "It moves its lens back and forth",
+   "The cornea is thicker below",
+   "It has two retinas at different distances"
+  ],
+  "fits": {
+   "Two lenses, one behind each pupil": "could be; with two pupils it is the first answer to come to mind, and the stem does not say that there is only one lens",
+   "One lens, oval instead of round": "could be; the stem would have to say that one lens serves both pupils and that a rounder lens bends light more",
+   "One lens, refocused by turns": "could be, unless the stem says that both views are sharp at the same time",
+   "One lens, sliding up and down": "could be, unless the stem says that both views are sharp at the same time"
+  },
+  "left_asking": "How does an oval lens help?",
+  "verdict": "gap",
+  "needs": "Two lenses, or one that refocuses, fit all that is said. Say that both views are sharp at the same moment, that a single lens sits behind both pupils, and that the more curved a lens is, the more it bends light.",
+  "batch": "s1_b19"
+ },
+ "fed0784341": {
+  "retell": "A torpedo ray shocks fish with organs made of stacks of flat cells. I am asked what sort of ordinary cell they came from.",
+  "guessed": [
+   "That some ordinary cells already make small electric pulses, which is the way to the answer; not said."
+  ],
+  "could_be": [
+   "Muscle cells",
+   "Nerve cells",
+   "Skin cells",
+   "Gland cells",
+   "Blood cells"
+  ],
+  "fits": {
+   "Muscle cells": "could be; the stem would have to say that these cells already give a small pulse as they work",
+   "Gland cells": "could be; an organ that gives something out sounds like a gland",
+   "Skin cells": "could be; skin cells are flat and lie in stacks",
+   "Nerve cells": "could be; nerves are what I know to carry electric signals, so this looks likeliest"
+  },
+  "left_asking": "How can a muscle cell make a shock?",
+  "verdict": "gap",
+  "needs": "Nerve cells are the ones I know to carry electric signals, so the stem leads there. Say that the ordinary cells in question give off a small pulse each time they work, and that these flat ones have kept the pulse but lost the power to pull.",
+  "batch": "s1_b20"
  }
 }

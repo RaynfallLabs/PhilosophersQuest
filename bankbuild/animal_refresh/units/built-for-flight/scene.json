@@ -90,5 +90,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b12"
+ },
+ "dc9085a32e": {
+  "retell": "A huge seabird sails on the wind without flapping. When the wind drops it cannot do so. I am asked what it does.",
+  "guessed": [
+   "That flapping such long wings is very tiring; not said, but it can be reasoned."
+  ],
+  "could_be": [
+   "It sits on the sea and waits for the wind",
+   "It flaps its way along",
+   "It flies higher to find wind",
+   "It goes back to land"
+  ],
+  "fits": {
+   "It flies to the nearest island to wait": "no, because islands are far apart in that ocean and it could hardly get there without wind",
+   "It flaps on steadily, mile after mile": "could be, unless the stem says that flapping such wings tires it quickly",
+   "It glides on, as its wings need no wind": "no, because the stem ties its easy flight to the wind",
+   "It rests on the sea until the wind returns": "could be; I can reason to it from 'hardly a flap'"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Flapping on is live until I am told what it costs. Say that such long, narrow wings are hard work to flap, and that the bird soon tires without wind to carry it.",
+  "batch": "s1_b20"
  }
 }

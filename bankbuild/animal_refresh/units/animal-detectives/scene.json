@@ -136,5 +136,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b11"
+ },
+ "a45232393b": {
+  "retell": "A cat and a dog walk over snow. The dog's prints show claws and the cat's do not. I am asked why.",
+  "guessed": [
+   "Nothing."
+  ],
+  "could_be": [
+   "The cat pulls its claws in when it walks",
+   "The cat's claws are too short or worn to mark",
+   "The cat is too light"
+  ],
+  "fits": {
+   "It keeps its claws pulled in as it walks": "could be, and is; every cat owner has seen the claws come out and go in",
+   "It steps too lightly for claws to show": "no, because its toes leave prints, and claws in front of them would too",
+   "Its claws are too short to reach the snow": "no, because a cat's claws are long enough to scratch deeply",
+   "Thick fur on its toes hides the marks": "no, because a house cat's toes are not so furry"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b19"
  }
 }

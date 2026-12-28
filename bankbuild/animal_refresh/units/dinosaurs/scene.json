@@ -127,5 +127,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b17"
+ },
+ "922ab29228": {
+  "retell": "A plant-eating dinosaur has big plates along its back. I am asked for their pattern.",
+  "guessed": [
+   "Whether the question is about the number of rows, or whether the plates were in pairs."
+  ],
+  "could_be": [
+   "In two rows, set by turns, left and right",
+   "In two rows of matching pairs",
+   "In a single row down the middle",
+   "Lying flat like armour"
+  ],
+  "fits": {
+   "In one row down the middle": "could be, unless I have looked closely at a picture",
+   "In two rows, side by side in pairs": "could be, unless the stem says that no two plates match",
+   "In two rows, set in a zigzag": "could be; it is what a good museum picture shows",
+   "Lying flat, overlapping like roof tiles": "no, because every picture shows them standing up"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Matching pairs and a zigzag look equally likely unless I have studied a picture. Add what the bones show: of all the plates on one animal, no two are the same size and shape, and each lay partly beside the next.",
+  "batch": "s1_b19"
  }
 }
