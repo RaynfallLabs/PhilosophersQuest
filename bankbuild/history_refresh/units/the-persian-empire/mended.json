@@ -1,40 +1,4 @@
 {
- "bd712a45ba": {
-  "first": {
-   "question": "Cyrus the Great took Babylon in 539 BC and had his own account of it written on a clay barrel, now called the Cyrus Cylinder. He had found the statues of many gods in the city. What did he say he had done with them?",
-   "answer": "Sent them back to their own temples",
-   "choices": [
-    "Set them all up in one great temple",
-    "Carried them to Persia to honor them",
-    "Sent them back to their own temples",
-    "Covered them with gold from the palace"
-   ],
-   "context": "Babylon's last king had brought many of the statues in from other cities. Cyrus let the peoples he conquered keep their own gods and customs, and that helped him to rule them. The cylinder is a king's praise of himself, so historians check it against other records."
-  },
-  "first_hash": "9c6cea99b9",
-  "steps": [
-   {
-    "round": "t1",
-    "from": "9c6cea99b9",
-    "was": {
-     "question": "Cyrus the Great took Babylon in 539 BC and had his own account of it written on a clay barrel, now called the Cyrus Cylinder. He had found the statues of many gods in the city. What did he say he had done with them?",
-     "answer": "Sent them back to their own temples",
-     "choices": [
-      "Set them all up in one great temple",
-      "Carried them to Persia to honor them",
-      "Sent them back to their own temples",
-      "Covered them with gold from the palace"
-     ],
-     "context": "Babylon's last king had brought many of the statues in from other cities. Cyrus let the peoples he conquered keep their own gods and customs, and that helped him to rule them. The cylinder is a king's praise of himself, so historians check it against other records."
-    },
-    "why": "The stem never said that the statues came from other cities, nor what Cyrus stood to gain; both moved forward from the context, and the dead choices (gilding) changed for ones a conqueror might really do."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that the last king of Babylon had carried the gods of other towns into the city, and that their people wanted them back. As it stands I took them for Babylon's own gods, and gilding them, housing them together or taking them to Persia fits as well."
-  }
- },
  "a7d719bf6a": {
   "first": {
    "question": "The Royal Road ran about 1,600 miles across the Persian Empire, from Susa to Sardis. A traveler on foot needed three months. King Darius's messengers rode in relays, with fresh horses and riders waiting along the way. About how long did a message take, as historians reckon it?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Three weeks also fits, at about 75 miles a day. Give the reader the means to work it out: 'The message never stopped, day or night, and could cover more than 200 miles between one sunrise and the next.'"
+  },
+  "check": {
+   "of": "92f45655fe9a",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Seven to nine days, ninety days on foot, fresh horses and riders at the stations: all sourced, and 200 miles a day is the right sum.",
+   "sources": [
+    "https://grokipedia.com/page/Royal_Road"
+   ]
   }
  },
  "59501cecf1": {
@@ -105,6 +79,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing in the stem points to the answer and no class teaches it, so all four choices are a guess. Give the fact and ask what it shows (mothers of boys got twice as much as mothers of girls: what does that tell us of the king's officials?), or tell that kings wanted sons to grow into soldiers and workers."
+  },
+  "check": {
+   "of": "4d12206bbacd",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The source calls this woman a supervisor and gives 30 quarts for her, 20 and 10 for the men listed beside her. Special skill could also raise a ration, so never offer that as a wrong choice.",
+   "sources": [
+    "https://achaemenica.org/articles/the-persepolis-fortification-tablets"
+   ]
   }
  },
  "bb9b73b7cb": {
@@ -141,6 +125,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Reading, swimming and obeying the king all fit, and nothing hints that the third thing is not a skill. Add what Herodotus says of the Persians: 'They thought it shameful to owe money, he said, because a man in debt is sure to do something worse', or say that the third was a matter of honor."
+  },
+  "check": {
+   "of": "6c7c4ca9cc95",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Herodotus 1.136 and 1.138 say this, the reason about debt included, and Darius's words on lies stand at Behistun.",
+   "sources": [
+    "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/1.136.1-1.137.1",
+    "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/1.137.2-1.138.2",
+    "https://en.wikisource.org/wiki/The_Sculptures_and_Inscription_of_Darius_the_Great_on_the_Rock_of_Behist%C3%BBn_in_Persia/Annotated/The_Persian_Text"
+   ]
   }
  },
  "eed053a8e5": {
@@ -193,6 +189,78 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that kings of Assyria before him had carved beaten peoples bound or dying, and that Darius wanted his empire to look like one that its peoples were glad to serve. 'These conquered peoples' alone points to the ropes, and nothing in the stem rules them out."
+  },
+  "check": {
+   "of": "5c7f2cd56d2f",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "'the king who rules them' closes the door on 'free to rule themselves'. Nothing else is new.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Behistun_Inscription"
+   ]
+  }
+ },
+ "bd712a45ba": {
+  "first": {
+   "question": "Cyrus the Great took Babylon in 539 BC and had his own account of it written on a clay barrel, now called the Cyrus Cylinder. He had found the statues of many gods in the city. What did he say he had done with them?",
+   "answer": "Sent them back to their own temples",
+   "choices": [
+    "Set them all up in one great temple",
+    "Carried them to Persia to honor them",
+    "Sent them back to their own temples",
+    "Covered them with gold from the palace"
+   ],
+   "context": "Babylon's last king had brought many of the statues in from other cities. Cyrus let the peoples he conquered keep their own gods and customs, and that helped him to rule them. The cylinder is a king's praise of himself, so historians check it against other records."
+  },
+  "first_hash": "9c6cea99b9",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "9c6cea99b9",
+    "was": {
+     "question": "Cyrus the Great took Babylon in 539 BC and had his own account of it written on a clay barrel, now called the Cyrus Cylinder. He had found the statues of many gods in the city. What did he say he had done with them?",
+     "answer": "Sent them back to their own temples",
+     "choices": [
+      "Set them all up in one great temple",
+      "Carried them to Persia to honor them",
+      "Sent them back to their own temples",
+      "Covered them with gold from the palace"
+     ],
+     "context": "Babylon's last king had brought many of the statues in from other cities. Cyrus let the peoples he conquered keep their own gods and customs, and that helped him to rule them. The cylinder is a king's praise of himself, so historians check it against other records."
+    },
+    "why": "The stem never said that the statues came from other cities, nor what Cyrus stood to gain; both moved forward from the context, and the dead choices (gilding) changed for ones a conqueror might really do."
+   },
+   {
+    "round": "t7",
+    "from": "bd712a45ba",
+    "was": {
+     "question": "Cyrus, king of Persia, took the great city of Babylon in 539 BC. He found statues of many gods there that Babylon's last king had brought in from other cities. Those cities were under Cyrus now, and he wanted their people to accept him as their king. He had his own account of what he did with the statues written on a clay barrel, now called the Cyrus Cylinder. What did he say he had done?",
+     "answer": "Sent them back to their own temples",
+     "choices": [
+      "Set them up in one temple in Babylon",
+      "Carried them to Persia as war prizes",
+      "Sent them back to their own temples",
+      "Melted them down for their gold"
+     ],
+     "context": "Cyrus let the peoples he conquered keep their own gods and customs, and that helped him to rule them. On the cylinder he asked the gods that he had sent home to ask every day that he might live long. The cylinder is a king's praise of himself, so historians check it against other records."
+    },
+    "why": "the sentence tripped"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the last king of Babylon had carried the gods of other towns into the city, and that their people wanted them back. As it stands I took them for Babylon's own gods, and gilding them, housing them together or taking them to Persia fits as well."
+  },
+  "check": {
+   "of": "370fd9172550",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Polish for the context: 'he asked the gods that he had sent home to ask every day that he might live long' trips on the two asks. Better: 'On the cylinder he hoped that the gods he had sent home would pray every day for him to have a long life.'",
+   "sources": [
+    "https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/"
+   ]
   }
  }
 }

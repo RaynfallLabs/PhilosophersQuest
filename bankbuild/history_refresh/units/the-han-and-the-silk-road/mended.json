@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Law looks like the natural study for an official. Say what Confucius held: 'Confucius had taught that a ruler should lead by good example, not by fear of punishment, and should learn from the wise men of the past.'"
+  },
+  "check": {
+   "of": "3c0958c7d78c",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Confucius",
+    "https://zh.wikisource.org/wiki/史記/卷121"
+   ]
   }
  },
  "d047ae7107": {
@@ -69,6 +80,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Xiongnu riders had been raiding China for years and that the emperor wanted to beat them, and that they had also driven another people away to the west. Without it a market for silk fits just as well, since he comes home with news of rich lands."
+  },
+  "check": {
+   "of": "6a73efa13358",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Zhang_Qian",
+    "https://zh.wikisource.org/wiki/史記/卷123"
+   ]
   }
  },
  "500699eac7": {
@@ -105,6 +127,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that this is China and that he had a work of his own in hand, for example: 'His dying father had made him promise to finish a great work.' As told he is only 'an official', so an aged mother or the general's good name is just as good a reason to live."
+  },
+  "check": {
+   "of": "ea40454eab3d",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Several other stems in the bank call him 'Sima Qian, a historian', which helps a reader who has met them; no fault in this question.",
+   "sources": [
+    "https://grokipedia.com/page/Sima_Qian"
+   ]
   }
  },
  "705eb19126": {
@@ -141,9 +173,19 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The key is an odd item on a list that nothing in the stem points to. Give the whole list, nets and all, and ask what it did for China, or say who had thrown the thing away and what it was made of, and drop the straw sandals."
+  },
+  "check": {
+   "of": "2f781491b4fb",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cai_Lun"
+   ]
   }
  },
- "f525e4c405": {
+ "93caa1d01c": {
   "first": {
    "question": "Rich Romans paid high prices for silk. It came to them from the far end of the known world, passed along from one trader to the next. Pliny the Elder, a Roman writer, explained about AD 77 how the people there got it. What did he say that they did?",
    "answer": "Combed it from the leaves of trees",
@@ -172,14 +214,43 @@
      "context": "The silk came from China, where people raised silkworms on mulberry leaves and unwound their cocoons. Goods changed hands many times on the Silk Road, and hardly anyone traveled the whole way to see. About a hundred years after Pliny, a Greek writer named Pausanias knew that silk came from an insect."
     },
     "why": "All four choices were wrong about silk, and the stem never said that Pliny was. It now tells how silk is made and what he wrote, and asks why he was wrong. (Key changed.)"
+   },
+   {
+    "round": "t7",
+    "from": "f525e4c405",
+    "was": {
+     "question": "Rich Romans paid high prices for silk from China, where people raised silkworms and unwound the thread of their cocoons. The goods went from trader to trader on the long road between, and hardly anyone traveled all of it. Pliny the Elder, a Roman who wrote a huge book about nature, told his readers about AD 77 that silk grew on the leaves of trees and was combed off. How did Pliny come to get it so wrong?",
+     "answer": "The story had passed through many mouths",
+     "choices": [
+      "Chinese visitors to Rome had fooled him",
+      "The story had passed through many mouths",
+      "He wrote before Rome had seen any silk",
+      "Silk in his day did come from leaves"
+     ],
+     "context": "Traders in the lands between carried the silk, and they carried the news of it too, so Romans and Chinese hardly ever met. Pliny was close in one way: silkworms feed on the leaves of mulberry trees. About a hundred years after him, a Greek writer named Pausanias knew that silk came from an insect."
+    },
+    "why": "Pliny knew of another silk, from an insect; it is what historians infer"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "All four choices are wrong about silk, and the stem never tells me that Pliny was wrong or how near he came. Add: 'No Roman had seen it made. Silk comes from caterpillars that feed on mulberry trees, but Pliny had heard only part of the story and never mentioned them here.'"
+  },
+  "check": {
+   "of": "5240fe6e32fd",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Two small repairs. (1) Pliny tells in Book 11 of the same work of a silk moth that spins a web, so he knew of one silk that came from an insect: write 'told his readers about AD 77 that this silk grew on the leaves of trees' in the stem, and 'knew that China's silk came from an insect' in the context. (2) Nobody recorded why he was wrong; that he had it at many removes is what historians infer: 'What is the likely reason that Pliny got it so wrong?' would be exact. The opening words, 'Rich Romans paid high prices for silk from China', also help a reader with the question on the empire as large as the Han (11689a8ad4).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Serica",
+    "https://grokipedia.com/page/Silk_Road",
+    "https://en.wikipedia.org/wiki/Sino-Roman_relations",
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Sericum.html"
+   ]
   }
  },
- "11689a8ad4": {
+ "8477bae3e6": {
   "first": {
    "question": "Officials of the Han counted the people of their empire in AD 2 and wrote down more than 57 million. The land they ruled reached from northern Korea to the deserts of Central Asia. How did the empire of Rome compare with it in that year?",
    "answer": "It had about as many people",
@@ -224,11 +295,38 @@
      "context": "Historians think that some 45 to 60 million people lived under Augustus. The two empires stood at the same time, far apart, and hardly anyone went from one to the other. But the Chinese heard of Rome and called it Great Qin, because its people were said to be tall and much like themselves."
     },
     "why": "equal land does not settle how many people lived there; the match with Rome is now the scene, and the reader names the empire"
+   },
+   {
+    "round": "t7",
+    "from": "11689a8ad4",
+    "was": {
+     "question": "Officials of China's Han dynasty counted the people of their empire in AD 2 and wrote down more than 57 million. One other empire of that time was about as large, and historians think that about as many people lived in it. It lay thousands of miles to the west, all around the Mediterranean Sea, and rich people there wore silk that had come from China. Which empire was it?",
+     "answer": "The empire of Rome",
+     "choices": [
+      "The empire of Assyria",
+      "The empire of Persia",
+      "The empire of Rome",
+      "The empire of Carthage"
+     ],
+     "context": "Historians think that some 45 to 60 million people lived under Augustus, the first Roman emperor. The two empires stood at the same time, far apart, and hardly anyone went from one to the other. But the Chinese heard of Rome and called it Great Qin, because its people were said to be tall and much like themselves."
+    },
+    "why": "a sister question names the Romans who wore the silk"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the Han ruled China, and ask about one thing only: 'How many people did historians think lived in the Roman Empire then?' Give something to measure Rome by, such as 'Rome held all the lands around the Mediterranean Sea', because nothing in the stem rules out four times as many."
+  },
+  "check": {
+   "of": "99f4504daf1f",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The silk clause meets the first words of f525e4c405 ('Rich Romans paid high prices for silk from China'). The Mediterranean settles the answer without it, so the clause could go.",
+   "sources": [
+    "https://web.stanford.edu/~scheidel/acme.htm",
+    "https://en.wikipedia.org/wiki/Demography_of_the_Roman_Empire"
+   ]
   }
  }
 }

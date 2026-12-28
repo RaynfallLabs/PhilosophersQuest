@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The fact that makes the trade make sense and rules out the other three: 'There was always plenty to eat in the Aulds' kitchen, but many of the white children on his street, who went to school, were poor and hungry.'"
+  },
+  "check": {
+   "of": "1b3fd27ce18c",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Douglass's Narrative, chapters 6 and 7, bears out the quotation, the errands, the book and the bread; the spelling book is in My Bondage and My Freedom.",
+   "sources": [
+    "https://www.gutenberg.org/files/23/23-h/23-h.htm",
+    "https://www.gutenberg.org/files/202/202-h/202-h.htm"
+   ]
   }
  },
  "2537691b54": {
@@ -69,6 +80,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place Gedney (a man whose family had bought the boy) and the law: New York was freeing its slaves, the last of them in 1827, and forbade anyone to sell them out of the state."
+  },
+  "check": {
+   "of": "04d262a50ab7",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Her Narrative says that Dumont sold the boy to a Dr. Gedney, who passed him to his brother Solomon, so 'to the Gedney family' is exact.",
+   "sources": [
+    "https://digital.library.upenn.edu/women/truth/1850/1850.html",
+    "https://en.wikipedia.org/wiki/Sojourner_Truth"
+   ]
   }
  },
  "d712fa7b31": {
@@ -100,11 +122,39 @@
      "context": "The gin only cleaned the cotton: slaves still had to plant it and pick it. Cotton now paid so well that planters wanted more land and more slaves. There were about 700,000 slaves in the United States in 1790 and nearly four million by 1860."
     },
     "why": "By the old stem, selling the slaves they no longer needed fitted better than the key. The stem now tells the odd fact (a machine that saved work, and more slaves bought) and asks for the reason. KEY CHANGED."
+   },
+   {
+    "round": "t7",
+    "from": "d712fa7b31",
+    "was": {
+     "question": "Eli Whitney, just out of college, built his cotton gin on a Georgia plantation in 1793. Until then planters, whose slaves did the work on their farms, had made little money from cotton. One person needed a whole day to clean the seeds out of a single pound. The gin cleaned about fifty pounds a day, and cloth mills in England and New England were eager to buy. The machine saved all that work, yet the planters bought more slaves than ever. What did they want the slaves to do?",
+     "answer": "Plant and pick more cotton",
+     "choices": [
+      "Turn the handles of the gins",
+      "Plant and pick more cotton",
+      "Build more gins to sell",
+      "Weave the cotton into cloth"
+     ],
+     "context": "The gin only cleaned the cotton. Slaves still had to plant it and pick it by hand, and cotton now paid so well that planters wanted more land and more slaves to work it. There were about 700,000 slaves in the United States in 1790 and nearly four million by 1860."
+    },
+    "why": "slaves did run the gins too"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that slaves did the work, that the slow cleaning was what had kept planters from growing much cotton, that mills in England would now buy all they could send, and that the planting and picking were still done by hand. As it stands, 'sold the slaves they no longer needed' fits the stem better than the key does."
+  },
+  "check": {
+   "of": "9604ffcc28e2",
+   "round": "k20",
+   "verdict": "fail",
+   "why": "The key is right, but the wrong choice 'Turn the handles of the gins' also happened. Planters did have slaves work the gins: Wikipedia's Cotton gin article has 'a team of two or three slaves using a cotton gin' cleaning about fifty pounds a day, the Eli Whitney Museum says that slaves ran the gins and presses, and the first gins were turned by a hand crank. The question asks 'What did they want the slaves to do?', and a 5th grader who knows that a machine needs a hand to turn it has a fair case. Words that put it right: replace that choice with 'Clean the seeds out by hand', which the stem itself rules out, since the gin does that work now.",
+   "note": "The stem's facts are true: cotton had paid little inland before the gin, and mills in England and New England bought it readily. If the choice must stay, ask 'Why did they need more slaves?' with 'To plant and pick more cotton' as the key.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cotton_gin",
+    "https://www.eliwhitney.org/cotton-gin-and-its-legacies",
+    "https://www.archives.gov/education/lessons/cotton-gin-patent"
+   ]
   }
  }
 }

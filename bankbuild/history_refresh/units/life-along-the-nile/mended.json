@@ -1,40 +1,4 @@
 {
- "8913eaf652": {
-  "first": {
-   "question": "Naunakhte, a free woman of Egypt, went before her village court about 1145 BC. The law let an Egyptian woman own land, make contracts and go to court in her own name. In Athens, centuries later, a woman needed a man of her family to act for her. What did Naunakhte use her right to do?",
-   "answer": "Cut some of her children out of her will",
-   "choices": [
-    "Divorce a husband who had beaten her",
-    "Win back a field that her brother had taken",
-    "Cut some of her children out of her will",
-    "Buy the freedom of a slave she loved"
-   ],
-   "context": "She had raised eight children, and some of them had not looked after her. \"I have grown old, and see, they are not taking care of me in turn,\" she told the court, and her words were written down on papyrus. She lived in the village of the craftsmen who cut the tombs of Egypt's kings."
-  },
-  "first_hash": "619af3a4b4",
-  "steps": [
-   {
-    "round": "t1",
-    "from": "619af3a4b4",
-    "was": {
-     "question": "Naunakhte, a free woman of Egypt, went before her village court about 1145 BC. The law let an Egyptian woman own land, make contracts and go to court in her own name. In Athens, centuries later, a woman needed a man of her family to act for her. What did Naunakhte use her right to do?",
-     "answer": "Cut some of her children out of her will",
-     "choices": [
-      "Divorce a husband who had beaten her",
-      "Win back a field that her brother had taken",
-      "Cut some of her children out of her will",
-      "Buy the freedom of a slave she loved"
-     ],
-     "context": "She had raised eight children, and some of them had not looked after her. \"I have grown old, and see, they are not taking care of me in turn,\" she told the court, and her words were written down on papyrus. She lived in the village of the craftsmen who cut the tombs of Egypt's kings."
-    },
-    "why": "All four deeds fitted a woman going to court. The will is told in the stem now, with the family behind it, and the question asks for her reason, which her own words point to."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Tell her story, since no class teaches it and all four choices fit: 'She had brought up eight children, and now that she was old some of them looked after her and others gave her nothing.' Then ask what she told the court to do."
-  }
- },
  "1f75b721c1": {
   "first": {
    "question": "Edwin Smith, an American, bought an old scroll in Luxor, in Egypt, in 1862. A scribe had copied it out about 1600 BC. It takes up 48 cases, one after another, and tells the reader how to look at each one, what to say and what to do. What were most of the cases?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says that it is a doctor's scroll, so a judge's quarrels and an embalmer's bodies fit 'cases'. Say it: 'It is one of the oldest doctor's books in the world. It starts at the top of the head and works down the body, and it hardly ever turns to magic.' That last part is needed to rule out fevers and spirits."
+  },
+  "check": {
+   "of": "a050b8039ea7",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The cases are mostly injuries, in order from the head down, with almost no magic. None of the wrong choices is a case in the scroll. The date 1600 BC is the usual one; Grokipedia gives 1700.",
+   "sources": [
+    "https://grokipedia.com/page/Edwin_Smith_Papyrus"
+   ]
   }
  },
  "fe345f906b": {
@@ -105,6 +79,82 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Hungry men who are owed grain and have just gone past the guards could well break into a store; nothing rules it out. Point to the right thing: 'They took nothing and hurt no one, but the king's tomb could not be finished without them. It is the first time on record that workers did this.'"
+  },
+  "check": {
+   "of": "0aad84c9fbe3",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Within a week' is safe: the men walked out on day 10, and grain came on day 12 by the papyrus as translated, or day 17 by Wikipedia. They took their wives with them on a later day, but nobody sent the wives to beg.",
+   "sources": [
+    "https://libcom.org/article/records-strike-egypt-under-ramses-iii-c1157bce",
+    "https://en.wikipedia.org/wiki/Deir_el-Medina_strikes"
+   ]
+  }
+ },
+ "58765fd27d": {
+  "first": {
+   "question": "Naunakhte, a free woman of Egypt, went before her village court about 1145 BC. The law let an Egyptian woman own land, make contracts and go to court in her own name. In Athens, centuries later, a woman needed a man of her family to act for her. What did Naunakhte use her right to do?",
+   "answer": "Cut some of her children out of her will",
+   "choices": [
+    "Divorce a husband who had beaten her",
+    "Win back a field that her brother had taken",
+    "Cut some of her children out of her will",
+    "Buy the freedom of a slave she loved"
+   ],
+   "context": "She had raised eight children, and some of them had not looked after her. \"I have grown old, and see, they are not taking care of me in turn,\" she told the court, and her words were written down on papyrus. She lived in the village of the craftsmen who cut the tombs of Egypt's kings."
+  },
+  "first_hash": "619af3a4b4",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "619af3a4b4",
+    "was": {
+     "question": "Naunakhte, a free woman of Egypt, went before her village court about 1145 BC. The law let an Egyptian woman own land, make contracts and go to court in her own name. In Athens, centuries later, a woman needed a man of her family to act for her. What did Naunakhte use her right to do?",
+     "answer": "Cut some of her children out of her will",
+     "choices": [
+      "Divorce a husband who had beaten her",
+      "Win back a field that her brother had taken",
+      "Cut some of her children out of her will",
+      "Buy the freedom of a slave she loved"
+     ],
+     "context": "She had raised eight children, and some of them had not looked after her. \"I have grown old, and see, they are not taking care of me in turn,\" she told the court, and her words were written down on papyrus. She lived in the village of the craftsmen who cut the tombs of Egypt's kings."
+    },
+    "why": "All four deeds fitted a woman going to court. The will is told in the stem now, with the family behind it, and the question asks for her reason, which her own words point to."
+   },
+   {
+    "round": "t7",
+    "from": "8913eaf652",
+    "was": {
+     "question": "Naunakhte, a free woman of Egypt, had eight children. The law of Egypt let a woman own things and go to court in her own name, which a woman of Athens could not do even centuries later. So about 1145 BC Naunakhte went before her village court to say who should have her goods when she died. She reminded the court that she had raised all eight, and that now she was old. Then she left some of them out. Why did she do that?",
+     "answer": "They were not taking care of her",
+     "choices": [
+      "They were daughters, not sons",
+      "They had married without her leave",
+      "They had quarreled over her land",
+      "They were not taking care of her"
+     ],
+     "context": "\"I have grown old, and see, they are not taking care of me in turn,\" she said. Those who had helped her would have her things, and those who had given her nothing would get nothing from her. Her words were written down on papyrus. She lived in the village of the craftsmen who cut the tombs of Egypt's kings."
+    },
+    "why": "women of Athens could own some things"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Tell her story, since no class teaches it and all four choices fit: 'She had brought up eight children, and now that she was old some of them looked after her and others gave her nothing.' Then ask what she told the court to do."
+  },
+  "check": {
+   "of": "362b8c96d915",
+   "round": "k20",
+   "verdict": "fail",
+   "why": "The key, the choices and the context are right and match the will. One new sentence in the stem is wrong: 'The law of Egypt let a woman own things and go to court in her own name, which a woman of Athens could not do even centuries later.' It tells the reader that Athenian women could not own things. Their rights were limited, but they could come to own property by gift, dowry and inheritance; what the law kept from them was going to court for themselves, all but the smallest contracts and (by the usual account) land. The old stem said 'own land'. Words that put it right: 'The law of Egypt let a woman own land and go to court in her own name. In Athens, even centuries later, a man of her family had to go to court for her. So about 1145 BC Naunakhte went before her village court ...' (the card already says it this way).",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Women_in_Classical_Athens",
+    "https://fathom.lib.uchicago.edu/1/777777190170",
+    "https://en.wikipedia.org/wiki/Women_in_ancient_Greece",
+    "https://nickyvandebeek.com/2017/02/mrs-naunakhte/"
+   ]
   }
  }
 }

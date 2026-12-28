@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four are tricks that would win him guards. Say what the people saw: he drove his cart into the marketplace with blood on himself and his mules. Then ask what had really happened, or give the trick and ask what he did with the guards."
+  },
+  "check": {
+   "of": "7ffb5c950010",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/athenian_const.1.1.html",
+    "https://classics.mit.edu/Herodotus/history.1.i.html"
+   ]
   }
  },
  "0da0dcdf7b": {
@@ -69,42 +80,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the quarrel was: 'The Persian king ruled the Greek cities on the coast of Asia, and they had just risen against him.' A word that Athens had lately got rid of its tyrant would also tell the reader that the council of nobles no longer decided."
-  }
- },
- "de60650098": {
-  "first": {
-   "question": "Women and slaves had no vote in Athens, and neither did Lysias, a rich free man who was born in the city. Slaves in his family's workshop made shields, and an old account says that he gave 200 shields to the men who won the democracy back in 403 BC. Why did he have no vote?",
-   "answer": "His father had come from another city",
-   "choices": [
-    "He had made all his money from a trade",
-    "His father had come from another city",
-    "He had never served in the city's army",
-    "He had not married an Athenian woman"
-   ],
-   "context": "Only the child of two Athenian parents was a citizen, and the father of Lysias had come from Syracuse, in Sicily. People from elsewhere, and their children, paid a special tax and served in the army but could not vote. Of perhaps 300,000 people in and around Athens, about 30,000 to 60,000 men had the vote."
   },
-  "first_hash": "7ecd9a70fb",
-  "steps": [
-   {
-    "round": "t1",
-    "from": "7ecd9a70fb",
-    "was": {
-     "question": "Women and slaves had no vote in Athens, and neither did Lysias, a rich free man who was born in the city. Slaves in his family's workshop made shields, and an old account says that he gave 200 shields to the men who won the democracy back in 403 BC. Why did he have no vote?",
-     "answer": "His father had come from another city",
-     "choices": [
-      "He had made all his money from a trade",
-      "His father had come from another city",
-      "He had never served in the city's army",
-      "He had not married an Athenian woman"
-     ],
-     "context": "Only the child of two Athenian parents was a citizen, and the father of Lysias had come from Syracuse, in Sicily. People from elsewhere, and their children, paid a special tax and served in the army but could not vote. Of perhaps 300,000 people in and around Athens, about 30,000 to 60,000 men had the vote."
-    },
-    "why": "The stem never said that Athens had a rule about who was a citizen, and the shield workshop pointed at 'a trade'. His father's city moves into the stem as the reason, and the question asks for the rule. The workshop is cut. KEY CHANGED; the card already teaches it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that Athens had a strict law about who could be a citizen, that only citizens voted, and that being rich, or giving to the city, or being born there was not enough. Say too that plenty of citizens ran workshops; as it stands the shield workshop points straight at 'he had made all his money from a trade'."
+  "check": {
+   "of": "ab2849b6825c",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/History_of_Herodotus/Book_5"
+   ]
   }
  },
  "d8c9d0cbab": {
@@ -157,6 +142,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give the rest of the story: the countryman did not know Aristides but was tired of hearing him called 'the Just'. Say too that no one had to be accused of a crime. As it stands I cannot tell whether a man's name on the pot was good or bad for him."
+  },
+  "check": {
+   "of": "0000c5682d8e",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/athenian_const.1.1.html"
+   ]
   }
  },
  "f84790b63a": {
@@ -209,6 +204,81 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say where the nobles' power came from: until then Athenians were grouped and voted in old tribes built on family and clan, and each clan followed its noble family. Then new tribes that mixed people from city, coast and hills make sense, and sharing out land no longer fits."
+  },
+  "check": {
+   "of": "96f14239010d",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/athenian_const.1.1.html",
+    "https://grokipedia.com/page/Cleisthenes"
+   ]
+  }
+ },
+ "de60650098": {
+  "first": {
+   "question": "Women and slaves had no vote in Athens, and neither did Lysias, a rich free man who was born in the city. Slaves in his family's workshop made shields, and an old account says that he gave 200 shields to the men who won the democracy back in 403 BC. Why did he have no vote?",
+   "answer": "His father had come from another city",
+   "choices": [
+    "He had made all his money from a trade",
+    "His father had come from another city",
+    "He had never served in the city's army",
+    "He had not married an Athenian woman"
+   ],
+   "context": "Only the child of two Athenian parents was a citizen, and the father of Lysias had come from Syracuse, in Sicily. People from elsewhere, and their children, paid a special tax and served in the army but could not vote. Of perhaps 300,000 people in and around Athens, about 30,000 to 60,000 men had the vote."
+  },
+  "first_hash": "7ecd9a70fb",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "7ecd9a70fb",
+    "was": {
+     "question": "Women and slaves had no vote in Athens, and neither did Lysias, a rich free man who was born in the city. Slaves in his family's workshop made shields, and an old account says that he gave 200 shields to the men who won the democracy back in 403 BC. Why did he have no vote?",
+     "answer": "His father had come from another city",
+     "choices": [
+      "He had made all his money from a trade",
+      "His father had come from another city",
+      "He had never served in the city's army",
+      "He had not married an Athenian woman"
+     ],
+     "context": "Only the child of two Athenian parents was a citizen, and the father of Lysias had come from Syracuse, in Sicily. People from elsewhere, and their children, paid a special tax and served in the army but could not vote. Of perhaps 300,000 people in and around Athens, about 30,000 to 60,000 men had the vote."
+    },
+    "why": "The stem never said that Athens had a rule about who was a citizen, and the shield workshop pointed at 'a trade'. His father's city moves into the stem as the reason, and the question asks for the rule. The workshop is cut. KEY CHANGED; the card already teaches it."
+   },
+   {
+    "round": "t7",
+    "from": "de60650098",
+    "was": {
+     "question": "Lysias was born in Athens, and he was rich and free. In 404 BC thirty men whom Sparta had put in power ended the democracy there. Lysias gave money and 200 shields to the men who won it back, an old account says. Yet he had no vote in that democracy, because his father had come to Athens from Syracuse, a city in Sicily. Only citizens could vote, and Lysias was not one. What did a man need to be a citizen?",
+     "answer": "Two Athenian parents",
+     "choices": [
+      "A farm of his own",
+      "An Athenian wife",
+      "Two Athenian parents",
+      "Ten years in the army"
+     ],
+     "context": "Athens passed that law in 451 BC, on a motion by its leader Pericles, because the number of citizens had grown so large. People from elsewhere, and their children, paid a special tax and served in the army, but they could not vote. Nor could women or slaves. Of perhaps 300,000 people in and around Athens, about 30,000 to 60,000 men had the vote."
+    },
+    "why": "the reason rests on one old text"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Athens had a strict law about who could be a citizen, that only citizens voted, and that being rich, or giving to the city, or being born there was not enough. Say too that plenty of citizens ran workshops; as it stands the shield workshop points straight at 'he had made all his money from a trade'."
+  },
+  "check": {
+   "of": "f76f02054a9e",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The reason for the law of 451 BC (the number of citizens had grown so large) rests on one ancient text, the Constitution of the Athenians 26. Safer: 'Athens passed that law in 451 BC, on a motion by its leader Pericles. An old account from Aristotle's school says that the number of citizens had grown too large.'",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/athenian_const.2.2.html",
+    "https://en.wikipedia.org/wiki/Lysias",
+    "https://grokipedia.com/page/Lysias"
+   ]
   }
  }
 }

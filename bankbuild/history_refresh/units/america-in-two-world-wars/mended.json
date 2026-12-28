@@ -28,11 +28,38 @@
      "context": "Millions of men had gone to war, so factories and shipyards hired women in their place. The song called her Rosie the Riveter; a riveter fastens sheets of metal together. The famous poster that says \"We Can Do It!\" was given her name only many years later. Other women did serve as nurses, pilots and codebreakers."
     },
     "why": "The war was not named, nursing fitted, and only the lunch break pointed to a factory. Telling the work gives the old key away, so the stem tells it whole and asks for the name. KEY CHANGED."
+   },
+   {
+    "round": "t7",
+    "from": "858ec40a67",
+    "was": {
+     "question": "Millions of American men were away fighting in the Second World War, and women took over their jobs in the factories that built planes and ships. Norman Rockwell painted one of these women for a magazine cover in 1943. She wears overalls and eats a sandwich, with a heavy tool across her lap. Her name came from a song, and people soon used it for every woman who did such work. What was she called?",
+     "answer": "Rosie the Riveter",
+     "choices": [
+      "Molly Pitcher",
+      "Wonder Woman",
+      "Rosie the Riveter",
+      "Calamity Jane"
+     ],
+     "context": "A riveter joins sheets of metal with short metal pins, and the tool on Rosie's lap is a rivet gun. The song came out in 1942. The famous poster that says \"We Can Do It!\" was given her name only many years later. Other women served in the war as nurses, pilots and codebreakers."
+    },
+    "why": "the first records are of 1943"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "The sandwich tells nothing about her work, and nursing fits the rest. Name the war (the Second World War) and describe the painting: 'She wears overalls, and a heavy power tool lies across her lap.'"
+  },
+  "check": {
+   "of": "9a2051813f90",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The song was written and published in 1942 (Library of Congress), but the first records and the radio play are of early 1943. 'The song was published in 1942' would be exact in the context.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rosie_the_Riveter",
+    "https://wwws.loc.gov/rr/program/journey/rosie.html"
+   ]
   }
  }
 }

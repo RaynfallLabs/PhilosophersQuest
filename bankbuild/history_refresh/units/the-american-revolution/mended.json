@@ -1,5 +1,5 @@
 {
- "e3b1b4f6ad": {
+ "a217ca6978": {
   "first": {
    "question": "Colonists climbed aboard three ships in Boston Harbor one December night in 1773 and dumped more than 300 chests of tea into the water. They had been angry with Parliament in London since the Stamp Act of 1765, and by then the quarrel had its own rallying cry. What was the cry?",
    "answer": "No taxation without representation",
@@ -28,11 +28,38 @@
      "context": "The Stamp Act taxed newspapers and legal papers, and the cheap tea carried a tax too. The colonists elected no one to Parliament, so they said it had no right to tax them. That night is now called the Boston Tea Party, and the other three sayings came later, in 1775 and 1776."
     },
     "why": "The stem never said what the quarrel was over; it now tells what Parliament made the colonists pay for, and that they could elect no one to it."
+   },
+   {
+    "round": "t7",
+    "from": "e3b1b4f6ad",
+    "was": {
+     "question": "Colonists in Boston climbed aboard three ships one December night in 1773 and dumped more than 300 chests of tea into the harbor. Parliament, the lawmakers in London, made them pay the government extra whenever they bought tea, as it had once done with newspapers and legal papers. Yet the colonists had never been allowed to elect anyone to Parliament. What was their rallying cry by then?",
+     "answer": "No taxation without representation",
+     "choices": [
+      "Don't tread on me",
+      "Victory or death",
+      "Give me liberty, or give me death",
+      "No taxation without representation"
+     ],
+     "context": "The extra money was a tax. Representation means having someone there to speak for you, so the cry said that Parliament had no right to tax people who had no one in it. That night is now called the Boston Tea Party. The other three sayings came later, in 1775 and 1776."
+    },
+    "why": "much of the tea was smuggled and paid no tax"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem names the Stamp Act and a 'quarrel' but never says what the quarrel was over, so I cannot see why they threw tea or why this cry fits better than the other three. Add: 'The Stamp Act had made them pay for every newspaper and legal paper, the tea brought one more charge, and no colonist sat in Parliament.'"
+  },
+  "check": {
+   "of": "9c25c1502b83",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Much of the colonists' tea was smuggled and paid no tax, so 'whenever they bought tea from Britain' would be more exact than 'whenever they bought tea'.",
+   "sources": [
+    "https://grokipedia.com/page/Boston_Tea_Party",
+    "https://grokipedia.com/page/No_taxation_without_representation"
+   ]
   }
  }
 }

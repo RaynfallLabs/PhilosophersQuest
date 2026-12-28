@@ -28,11 +28,38 @@
      "context": "The Chinese name for gunpowder still means \"fire medicine.\" Chinese soldiers were using it in war in the 900s, and it reached Europe in the 1200s."
     },
     "why": "Nothing pointed to a life-giving drug, and a powder that burns pointed away from it. The odd fact (they wanted a medicine to live forever) is now told in the stem, and the key is what they found instead."
+   },
+   {
+    "round": "t7",
+    "from": "6757eb2b20",
+    "was": {
+     "question": "Chemists in China in the 800s were looking for a medicine that would keep people alive forever. They mixed many things and heated them, and one mix was saltpeter, sulfur and charcoal. An old Chinese book warned that men heating a mix like it burned their hands and faces and the house where they worked. In the 900s soldiers in China were using this discovery in war. What had the chemists found by accident?",
+     "answer": "Gunpowder",
+     "choices": [
+      "Dynamite",
+      "Lamp oil",
+      "Gunpowder",
+      "Steel"
+     ],
+     "context": "The Chinese name for gunpowder still means \"fire medicine.\" In 975 Chinese soldiers used fire arrows to destroy an enemy fleet. Gunpowder reached Europe in the 1200s."
+    },
+    "why": "both sides were Chinese"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that they were not after anything that burned, and that they were mixing minerals into medicines for emperors who feared growing old, or something near it. As it stands a powder to light the sky fits the scene better than the answer does."
+  },
+  "check": {
+   "of": "f078cce2ab9b",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The fleet of 975 belonged to another Chinese state (Southern Tang), so 'soldiers of the Song, who ruled most of China, used fire arrows to destroy a rival's fleet' would be closer than 'Chinese soldiers ... an enemy fleet'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_gunpowder",
+    "https://en.wikipedia.org/wiki/Gunpowder"
+   ]
   }
  }
 }

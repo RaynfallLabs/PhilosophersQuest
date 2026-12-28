@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Xerxes is named as if I knew him; Persia is never mentioned, nor what he had come for. Add 'King Xerxes of Persia, who had come to conquer Greece', and say that Leonidas sent most of the other Greeks away while there was still time."
+  },
+  "check": {
+   "of": "7c7cbbb7bbb8",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Herodotus 7.220 gives the reason as the context tells it. The Thebans, not the Spartans, are the ones who gave themselves up, so that choice is false.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Thermopylae",
+    "https://grokipedia.com/page/Battle_of_Thermopylae",
+    "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm"
+   ]
   }
  },
  "4bd307ab65": {
@@ -64,11 +76,41 @@
      "context": "Men played every part in Greek plays, women's parts too, and no more than three actors shared all the speaking parts in a serious play. Each mask showed a kind of person, such as an old king or a young woman, so one man could change masks behind the stage and come back as somebody else. Boys played the women in Shakespeare's England, about 2,000 years later."
     },
     "why": "Nothing in the stem ruled out a boy or a woman. The stem now tells that three men shared every part and asks how the crowd could follow it, so the key is the mask."
+   },
+   {
+    "round": "t7",
+    "from": "4bd307ab65",
+    "was": {
+     "question": "Thousands of people sat on a hillside in Athens in 458 BC to watch a new play by the poet Aeschylus. The story had a king, a queen, a watchman and others, but no more than three actors, all of them men, shared all the speaking parts. An actor went behind the stage as one person and came back as another, even as a woman. How could the crowd see who he was now?",
+     "answer": "He wore a different mask",
+     "choices": [
+      "He had painted his face again",
+      "He wore a different mask",
+      "He carried a sign with a name",
+      "He held up a painted picture"
+     ],
+     "context": "Each mask showed a kind of person, such as an old king or a young woman, so the queen in this play was a man in a woman's mask. Hers is called the largest part in any Greek tragedy that we still have. Boys played the women in Shakespeare's England, about 2,000 years later."
+    },
+    "why": "the note's 'largest part' was false"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that a play had only two or three actors, all of them grown citizens of Athens, who shared all the parts, or that women were not allowed on the stage. As it stands a boy with a high voice fits, since that is how it was done in Shakespeare's day."
+  },
+  "check": {
+   "of": "9cd71128068d",
+   "round": "k20",
+   "verdict": "fail",
+   "why": "The stem, the key and the choices are sound. The new sentence in the context is false: 'Hers is called the largest part in any Greek tragedy that we still have.' Only one line in Wikipedia's Clytemnestra article says so, and the plays do not bear it out. In the English texts at MIT, Clytemnestra has roughly 2,400 words in most of the Agamemnon, Medea roughly 4,900 in most of her play, and Oedipus roughly 3,500 in most of Oedipus the King (rough counts, but the gap is wide). Alan Sommerstein's count of the Greek gives Clytemnestra about 929 lines in all SIX plays that she is in, against about 1,329 for Oedipus in three. Words that put it right: 'Each mask showed a kind of person, such as an old king or a young woman, so the queen in this play, who says far more than the king, was a man in a woman's mask. Boys played the women in Shakespeare's England, about 2,000 years later.' Correct F32 in facts.md as well, which carries the same claim.",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Clytemnestra",
+    "https://classics.mit.edu/Aeschylus/agamemnon.html",
+    "https://classics.mit.edu/Euripides/medea.html",
+    "https://classics.mit.edu/Sophocles/oedipus.html",
+    "https://blogs.nottingham.ac.uk/ancientdrama/?p=1281"
+   ]
   }
  }
 }

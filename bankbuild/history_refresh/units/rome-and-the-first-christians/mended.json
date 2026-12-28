@@ -33,42 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem never says who ruled Jerusalem, and the question turns on who had the power to give the order. Add: 'Rome ruled Judea then, and only its governor could order a death on the cross.' Without the governor's name, or at least 'Rome ruled the land', the high priest fits."
-  }
- },
- "6577f960c5": {
-  "first": {
-   "question": "Pliny the Younger governed a Roman province on the Black Sea about AD 112. Some of the people there were accused of being Christians, and many of them said that it was not true. Pliny let them go free if they could prove it. What did he have each of them do?",
-   "answer": "Offer incense to the emperor's statue",
-   "choices": [
-    "Give the names of other Christians",
-    "Burn a book of the Christians",
-    "Eat meat from a temple sacrifice",
-    "Offer incense to the emperor's statue"
-   ],
-   "context": "They also had to pray to Rome's gods and curse Christ, and Pliny had heard that no true Christian would do any of it. He had those who would not give up their faith put to death. Rome let its peoples keep many gods, but it saw a refusal to honor its own as defiance. The emperor, Trajan, wrote back that Christians must not be hunted down, but that those accused and proved guilty must be punished."
   },
-  "first_hash": "3b02bbaaf8",
-  "steps": [
-   {
-    "round": "t1",
-    "from": "3b02bbaaf8",
-    "was": {
-     "question": "Pliny the Younger governed a Roman province on the Black Sea about AD 112. Some of the people there were accused of being Christians, and many of them said that it was not true. Pliny let them go free if they could prove it. What did he have each of them do?",
-     "answer": "Offer incense to the emperor's statue",
-     "choices": [
-      "Give the names of other Christians",
-      "Burn a book of the Christians",
-      "Eat meat from a temple sacrifice",
-      "Offer incense to the emperor's statue"
-     ],
-     "context": "They also had to pray to Rome's gods and curse Christ, and Pliny had heard that no true Christian would do any of it. He had those who would not give up their faith put to death. Rome let its peoples keep many gods, but it saw a refusal to honor its own as defiance. The emperor, Trajan, wrote back that Christians must not be hunted down, but that those accused and proved guilty must be punished."
-    },
-    "why": "Burning a Christian book or eating temple meat would have proved the same thing, and the answer left the reader asking why incense proved it. The test is told now, and the question asks the reason. KEY CHANGED, from what they had to do to why it was proof; the card now says why."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that being a Christian could cost a man his life, that Christians would worship no one but their own God, and that Pliny had the emperor's image brought into the court. The choices about burning a Christian book and eating temple meat would prove the same thing, so they must go or be ruled out."
+  "check": {
+   "of": "b30f77d09456",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Pontius_Pilate"
+   ]
   }
  },
  "38f224f0f9": {
@@ -105,42 +79,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give one fact that rules out hiding: 'The Romans knew all about the tunnels', or 'Roman law did not allow this inside the city.' As told, hunted Christians and secret dark tunnels point to hiding from soldiers as strongly as to the dead."
-  }
- },
- "f0b18c5bd5": {
-  "first": {
-   "question": "The emperor Constantine called more than 200 bishops to Nicaea, in what is now Turkey, in 325, and he paid for their horses and mules. Some of the bishops, a later Christian writer says, had lost an eye or an arm because officials of earlier emperors had tortured them. A quarrel was splitting the Church, and Constantine wanted it settled. What was the quarrel about?",
-   "answer": "Whether Jesus was fully God",
-   "choices": [
-    "Which books belonged in the Bible",
-    "Whether Jesus was fully God",
-    "Which bishop should lead them all",
-    "Whether non-Jews could be Christians"
-   ],
-   "context": "A priest named Arius taught that God had made his Son, so that Jesus was not God in the full sense. Almost all the bishops ruled against him, and many churches still say a creed that began at Nicaea. Many people think that the bishops chose the books of the Bible there, but they did not. The Church had agreed almost 300 years before that non-Jews could be Christians."
   },
-  "first_hash": "5f92c6bc99",
-  "steps": [
-   {
-    "round": "t1",
-    "from": "5f92c6bc99",
-    "was": {
-     "question": "The emperor Constantine called more than 200 bishops to Nicaea, in what is now Turkey, in 325, and he paid for their horses and mules. Some of the bishops, a later Christian writer says, had lost an eye or an arm because officials of earlier emperors had tortured them. A quarrel was splitting the Church, and Constantine wanted it settled. What was the quarrel about?",
-     "answer": "Whether Jesus was fully God",
-     "choices": [
-      "Which books belonged in the Bible",
-      "Whether Jesus was fully God",
-      "Which bishop should lead them all",
-      "Whether non-Jews could be Christians"
-     ],
-     "context": "A priest named Arius taught that God had made his Son, so that Jesus was not God in the full sense. Almost all the bishops ruled against him, and many churches still say a creed that began at Nicaea. Many people think that the bishops chose the books of the Bible there, but they did not. The Church had agreed almost 300 years before that non-Jews could be Christians."
-    },
-    "why": "The stem spent its room on mules and scars and said nothing of the two sides, so the books of the Bible or a head bishop fit. Both sides are told now, and the scars moved to the context. Same key; the wrong choices are all about Jesus, so that the reader must weigh what the two sides said."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The stem spends its room on mules and scars and says nothing about the two sides, so the leader of the Church or the books of the Bible fit too. Give the sides: 'A priest named Arius taught that there was a time before the Son existed. His own bishop said that this was false, and Christians everywhere took sides.'"
+  "check": {
+   "of": "6b26f00e80ea",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Catacombs_of_Rome"
+   ]
   }
  },
  "a077bdf065": {
@@ -177,6 +125,145 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what Ambrose held against him: 'He told the emperor, a Christian, that he had sinned and must do what any other sinner had to do.' As told, building a church for the dead or giving his riches to the poor could be the one thing."
+  },
+  "check": {
+   "of": "38b171bbee7b",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.newadvent.org/fathers/340951.htm",
+    "https://www.newadvent.org/fathers/26027.htm"
+   ]
+  }
+ },
+ "a884959e2d": {
+  "first": {
+   "question": "Pliny the Younger governed a Roman province on the Black Sea about AD 112. Some of the people there were accused of being Christians, and many of them said that it was not true. Pliny let them go free if they could prove it. What did he have each of them do?",
+   "answer": "Offer incense to the emperor's statue",
+   "choices": [
+    "Give the names of other Christians",
+    "Burn a book of the Christians",
+    "Eat meat from a temple sacrifice",
+    "Offer incense to the emperor's statue"
+   ],
+   "context": "They also had to pray to Rome's gods and curse Christ, and Pliny had heard that no true Christian would do any of it. He had those who would not give up their faith put to death. Rome let its peoples keep many gods, but it saw a refusal to honor its own as defiance. The emperor, Trajan, wrote back that Christians must not be hunted down, but that those accused and proved guilty must be punished."
+  },
+  "first_hash": "3b02bbaaf8",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "3b02bbaaf8",
+    "was": {
+     "question": "Pliny the Younger governed a Roman province on the Black Sea about AD 112. Some of the people there were accused of being Christians, and many of them said that it was not true. Pliny let them go free if they could prove it. What did he have each of them do?",
+     "answer": "Offer incense to the emperor's statue",
+     "choices": [
+      "Give the names of other Christians",
+      "Burn a book of the Christians",
+      "Eat meat from a temple sacrifice",
+      "Offer incense to the emperor's statue"
+     ],
+     "context": "They also had to pray to Rome's gods and curse Christ, and Pliny had heard that no true Christian would do any of it. He had those who would not give up their faith put to death. Rome let its peoples keep many gods, but it saw a refusal to honor its own as defiance. The emperor, Trajan, wrote back that Christians must not be hunted down, but that those accused and proved guilty must be punished."
+    },
+    "why": "Burning a Christian book or eating temple meat would have proved the same thing, and the answer left the reader asking why incense proved it. The test is told now, and the question asks the reason. KEY CHANGED, from what they had to do to why it was proof; the card now says why."
+   },
+   {
+    "round": "t7",
+    "from": "6577f960c5",
+    "was": {
+     "question": "A person could be put to death for being a Christian in the Roman Empire about AD 112. Pliny, the governor of a province on the Black Sea, had found no plot and no other crime among the Christians there. When a man was accused of being one and said that it was false, Pliny gave him a test. The man had to burn incense, for its sweet smoke, in front of a statue of the emperor, as people did for the gods. Why did doing so show that he was no Christian?",
+     "answer": "Christians would worship no one but God",
+     "choices": [
+      "Christians took orders only from a bishop",
+      "Christians would worship no one but God",
+      "Christians had sworn to fight the emperor",
+      "Christians would pray only in a church"
+     ],
+     "context": "The accused also had to pray to Rome's gods and curse Christ, and Pliny had heard that no true Christian would do any of it. He let go those who did, and he had those who would not give up their faith put to death. Rome let its peoples keep many gods, but it saw a refusal to honor its own as defiance. The emperor, Trajan, wrote back that Christians must not be hunted down, but that those accused and proved guilty must be punished."
+    },
+    "why": "he looked into it after the test"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that being a Christian could cost a man his life, that Christians would worship no one but their own God, and that Pliny had the emperor's image brought into the court. The choices about burning a Christian book and eating temple meat would prove the same thing, so they must go or be ruled out."
+  },
+  "check": {
+   "of": "603936e08b63",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "In his letter Pliny gave the test first and looked into what the Christians did afterward, so 'found no plot and no other crime' is safer than 'had found'.",
+   "sources": [
+    "https://faculty.georgetown.edu/jod/texts/pliny.html"
+   ]
+  }
+ },
+ "ee4112dbd5": {
+  "first": {
+   "question": "The emperor Constantine called more than 200 bishops to Nicaea, in what is now Turkey, in 325, and he paid for their horses and mules. Some of the bishops, a later Christian writer says, had lost an eye or an arm because officials of earlier emperors had tortured them. A quarrel was splitting the Church, and Constantine wanted it settled. What was the quarrel about?",
+   "answer": "Whether Jesus was fully God",
+   "choices": [
+    "Which books belonged in the Bible",
+    "Whether Jesus was fully God",
+    "Which bishop should lead them all",
+    "Whether non-Jews could be Christians"
+   ],
+   "context": "A priest named Arius taught that God had made his Son, so that Jesus was not God in the full sense. Almost all the bishops ruled against him, and many churches still say a creed that began at Nicaea. Many people think that the bishops chose the books of the Bible there, but they did not. The Church had agreed almost 300 years before that non-Jews could be Christians."
+  },
+  "first_hash": "5f92c6bc99",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "5f92c6bc99",
+    "was": {
+     "question": "The emperor Constantine called more than 200 bishops to Nicaea, in what is now Turkey, in 325, and he paid for their horses and mules. Some of the bishops, a later Christian writer says, had lost an eye or an arm because officials of earlier emperors had tortured them. A quarrel was splitting the Church, and Constantine wanted it settled. What was the quarrel about?",
+     "answer": "Whether Jesus was fully God",
+     "choices": [
+      "Which books belonged in the Bible",
+      "Whether Jesus was fully God",
+      "Which bishop should lead them all",
+      "Whether non-Jews could be Christians"
+     ],
+     "context": "A priest named Arius taught that God had made his Son, so that Jesus was not God in the full sense. Almost all the bishops ruled against him, and many churches still say a creed that began at Nicaea. Many people think that the bishops chose the books of the Bible there, but they did not. The Church had agreed almost 300 years before that non-Jews could be Christians."
+    },
+    "why": "The stem spent its room on mules and scars and said nothing of the two sides, so the books of the Bible or a head bishop fit. Both sides are told now, and the scars moved to the context. Same key; the wrong choices are all about Jesus, so that the reader must weigh what the two sides said."
+   },
+   {
+    "round": "t7",
+    "from": "f0b18c5bd5",
+    "was": {
+     "question": "Christians all over the Roman Empire were taking sides in 325. Arius, a priest in Egypt, taught that God had made his Son, Jesus, and that once there had been no Son. Arius's bishop answered that the Son had always been, just as God the Father had. The emperor Constantine favored the Christians and wanted one united Church, so he called more than 200 bishops to Nicaea, in what is now Turkey, to settle the quarrel. What was it about?",
+     "answer": "Whether Jesus was fully God",
+     "choices": [
+      "Whether Jesus had really lived",
+      "Whether Jesus was fully God",
+      "Whether Jesus was born a Jew",
+      "Whether Jesus had risen from the dead"
+     ],
+     "context": "If God had made Jesus, then Jesus was not God in the full sense. Almost all the bishops ruled against Arius, and many churches still say a creed, a statement of belief, that began at Nicaea. A later Christian writer says that some of the bishops had lost an eye or an arm when officials of earlier emperors tortured them. Many people think that the bishops chose the books of the Bible there, but they did not."
+    },
+    "why": "the quarrel had not reached the west"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem spends its room on mules and scars and says nothing about the two sides, so the leader of the Church or the books of the Bible fit too. Give the sides: 'A priest named Arius taught that there was a time before the Son existed. His own bishop said that this was false, and Christians everywhere took sides.'"
+  },
+  "check": {
+   "of": "b1b60997b18e",
+   "round": "k20",
+   "verdict": "fail",
+   "why": "The two sides, the key, the choices and the context are sound. The new first sentence is not: 'Christians all over the Roman Empire were taking sides in 325.' Before the council the quarrel was one of the Greek-speaking East. Grokipedia names Egypt, Syria, Palestine and Bithynia and says that it 'originated and spread primarily in those areas'; Eusebius says that the mischief 'extended to all the Eastern provinces' (Life of Constantine 2.73); almost all the bishops who came were from the East; and Jörg Ulrich ('Nicaea and the West', 1997) finds the Latin West untouched by the dispute until the 340s. (Eusebius 2.61 does say 'the other provinces and cities of the empire', but 2.73 is the narrower statement, and the modern sources agree with it.) The unit's own F47 lists only eastern lands. Words that put it right: 'Christians in the eastern half of the Roman Empire were taking sides in 325.'",
+   "note": "Ulrich's article was read only in search extracts; the full text is behind a paywall.",
+   "sources": [
+    "https://grokipedia.com/page/First_Council_of_Nicaea",
+    "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
+    "https://www.newadvent.org/fathers/25022.htm",
+    "https://grokipedia.com/page/Arian_controversy",
+    "https://es.scribd.com/document/401141739/Nicaea-and-the-West"
+   ]
   }
  }
 }
