@@ -52,8 +52,9 @@ def restyle(text: str) -> tuple[str, bool]:
     return new, doubt or new.count('"') % 2 == 1
 
 
-def main(argv: list[str]) -> None:
+def main(argv: list[str], restyle=restyle, shown=None) -> None:
     sys.stdout.reconfigure(encoding='utf-8')
+    shown = shown or (lambda a, z: re.findall(r'.{0,25}"[^"]*".{0,12}', z))
     b, cmd, only = Bank(argv[0]), argv[1], argv[2:]
     drop, sure, look, n = b.drops(), [], [], 0
     for u in b.load_units():
@@ -109,7 +110,7 @@ def main(argv: list[str]) -> None:
                 for k in was:
                     a, z = (json.dumps(x[k], ensure_ascii=False) if k == 'choices' else x[k] for x in (was, now))
                     if a != z:
-                        print(f'{h} {uid} {k}: ' + ' … '.join(re.findall(r'.{0,25}"[^"]*".{0,12}', z)))
+                        print(f'{h} {uid} {k}: ' + ' … '.join(shown(a, z)))
     print(f'{n} questions {"restyled" if cmd == "apply" else "to restyle"}, {len(look)} to look at')
 
 
