@@ -486,3 +486,6 @@ Hardy (7 February 1877 - 1 December 1947), mathematician, was a Fellow of Trinit
 1906-1919 (Grokipedia). G. E. Moore's main field was ethics (Wikipedia). The maths bank keeps the paradox itself: it is named
 here only as "a contradiction", and is not keyed.
    https://grokipedia.com/page/Gottlob_Frege ; https://en.wikipedia.org/wiki/Russell%27s_paradox ; https://plato.stanford.edu/entries/russell/ ; https://en.wikipedia.org/wiki/Ludwig_Wittgenstein ; https://grokipedia.com/page/G._H._Hardy ; https://en.wikipedia.org/wiki/G._E._Moore
+
+F49. The Blue Book (dictated 1933-34), on "What is length?", "What is meaning?": "We are up against one of the great sources of philosophical bewilderment: a substantive makes us look for a thing that corresponds to it." It says the same of the noun "time" (p. 6). "Table" beside "time" is our illustration.
+    https://faculty.fiu.edu/~hauptli/Wittgenstein'sBlueBook.html

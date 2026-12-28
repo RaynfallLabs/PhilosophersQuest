@@ -135,51 +135,6 @@
    ]
   }
  },
- "3dd57797a7": {
-  "first": {
-   "question": "William James came back from a walk on a camping trip to find his friends in a fierce dispute. A squirrel clings to one side of a tree trunk; a man walks round the tree to see it, but the squirrel moves round as fast, always keeping the trunk between them. The friends argued over whether the man goes round the squirrel. What did James use the story to show?",
-   "answer": "That a dispute ends once each side asks what practical difference its answer makes",
-   "choices": [
-    "That one side must be right, since nothing can lie between saying yes and saying no",
-    "That when two sides argue equally well, the wise hold back their judgement",
-    "That a dispute ends once each side asks what practical difference its answer makes",
-    "That a dispute ends once both sides write their claims in signs and calculate"
-   ],
-   "context": "James said it 'depends on what you practically mean by \"going round\" the squirrel': in one sense the man goes round it, in another he never does, so each side was right in its own practical sense. He called this the pragmatic method, 'a method of settling metaphysical disputes that otherwise might be interminable', by asking what difference each answer would make. That one side must be right, since nothing lies between yes and no, is Aristotle's law of the excluded middle; holding back judgement is the Pyrrhonist sceptics' way; and calculating in signs was Leibniz's dream."
-  },
-  "first_hash": "aedd138dab",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "aedd138dab",
-    "was": {
-     "question": "William James came back from a walk on a camping trip to find his friends in a fierce dispute. A squirrel clings to one side of a tree trunk; a man walks round the tree to see it, but the squirrel moves round as fast, always keeping the trunk between them. The friends argued over whether the man goes round the squirrel. What did James use the story to show?",
-     "answer": "That a dispute ends once each side asks what practical difference its answer makes",
-     "choices": [
-      "That one side must be right, since nothing can lie between saying yes and saying no",
-      "That when two sides argue equally well, the wise hold back their judgement",
-      "That a dispute ends once each side asks what practical difference its answer makes",
-      "That a dispute ends once both sides write their claims in signs and calculate"
-     ],
-     "context": "James said it 'depends on what you practically mean by \"going round\" the squirrel': in one sense the man goes round it, in another he never does, so each side was right in its own practical sense. He called this the pragmatic method, 'a method of settling metaphysical disputes that otherwise might be interminable', by asking what difference each answer would make. That one side must be right, since nothing lies between yes and no, is Aristotle's law of the excluded middle; holding back judgement is the Pyrrhonist sceptics' way; and calculating in signs was Leibniz's dream."
-    },
-    "why": "James was not placed and his reply was not told, so that holding back judgment fitted: the stem now gives who he was, what he told his friends and why he told the story to philosophers. Key reworded (same fact); Leibniz's calculating, which nobody could take for an answer, gives way to counting votes."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place him and give his reply: James, an American philosopher and psychologist, told them that it depends on what they mean by 'going round': passing north, east, south and west of the squirrel, or facing its front, side and back in turn. Then ask what he used the story to teach. As it stands, 'hold back your judgement' also fits two sides that seem equal."
-  },
-  "check": {
-   "of": "dda865d65c92",
-   "round": "k12",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm"
-   ]
-  }
- },
  "89f067f889": {
   "first": {
    "question": "W. K. Clifford, an English mathematician, wrote in 'The Ethics of Belief' (1877) that 'it is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence.' William James answered him in 'The Will to Believe' (1896), with such choices in mind as 'Be an agnostic or be a Christian.' When, James argued, may a person's feelings and will rightly decide what he believes?",
@@ -384,6 +339,67 @@
      "Soon other writers were using the name, and more loosely than its maker had meant it.",
      "Peirce's complaint, told as fact"
     ]
+   ]
+  }
+ },
+ "a6660abf31": {
+  "first": {
+   "question": "William James came back from a walk on a camping trip to find his friends in a fierce dispute. A squirrel clings to one side of a tree trunk; a man walks round the tree to see it, but the squirrel moves round as fast, always keeping the trunk between them. The friends argued over whether the man goes round the squirrel. What did James use the story to show?",
+   "answer": "That a dispute ends once each side asks what practical difference its answer makes",
+   "choices": [
+    "That one side must be right, since nothing can lie between saying yes and saying no",
+    "That when two sides argue equally well, the wise hold back their judgement",
+    "That a dispute ends once each side asks what practical difference its answer makes",
+    "That a dispute ends once both sides write their claims in signs and calculate"
+   ],
+   "context": "James said it 'depends on what you practically mean by \"going round\" the squirrel': in one sense the man goes round it, in another he never does, so each side was right in its own practical sense. He called this the pragmatic method, 'a method of settling metaphysical disputes that otherwise might be interminable', by asking what difference each answer would make. That one side must be right, since nothing lies between yes and no, is Aristotle's law of the excluded middle; holding back judgement is the Pyrrhonist sceptics' way; and calculating in signs was Leibniz's dream."
+  },
+  "first_hash": "aedd138dab",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "aedd138dab",
+    "was": {
+     "question": "William James came back from a walk on a camping trip to find his friends in a fierce dispute. A squirrel clings to one side of a tree trunk; a man walks round the tree to see it, but the squirrel moves round as fast, always keeping the trunk between them. The friends argued over whether the man goes round the squirrel. What did James use the story to show?",
+     "answer": "That a dispute ends once each side asks what practical difference its answer makes",
+     "choices": [
+      "That one side must be right, since nothing can lie between saying yes and saying no",
+      "That when two sides argue equally well, the wise hold back their judgement",
+      "That a dispute ends once each side asks what practical difference its answer makes",
+      "That a dispute ends once both sides write their claims in signs and calculate"
+     ],
+     "context": "James said it 'depends on what you practically mean by \"going round\" the squirrel': in one sense the man goes round it, in another he never does, so each side was right in its own practical sense. He called this the pragmatic method, 'a method of settling metaphysical disputes that otherwise might be interminable', by asking what difference each answer would make. That one side must be right, since nothing lies between yes and no, is Aristotle's law of the excluded middle; holding back judgement is the Pyrrhonist sceptics' way; and calculating in signs was Leibniz's dream."
+    },
+    "why": "James was not placed and his reply was not told, so that holding back judgment fitted: the stem now gives who he was, what he told his friends and why he told the story to philosophers. Key reworded (same fact); Leibniz's calculating, which nobody could take for an answer, gives way to counting votes."
+   },
+   {
+    "round": "q35",
+    "from": "3dd57797a7",
+    "was": {
+     "question": "William James, an American philosopher, came back from a walk on a camping trip and found his friends in a fierce dispute. A squirrel clings to a tree trunk. A man walks round the tree to get a look at it, but the squirrel moves round just as fast and always keeps the trunk between them. Does the man go round the squirrel? The friends were evenly split, and each side wanted his vote. He told them that both were right and both were wrong. The man is first to the north of the squirrel, then to the east, then the south, and then the west, so in that sense he does. He never gets to its side or its back, so in that sense he does not. Once they saw that, he said, there was nothing left to fight about. James told the story in a lecture, because philosophers had quarreled for ages over such things as whether the world is at bottom one thing or many. What did he want them to ask about each side's answer?",
+     "answer": "What difference it would make to anyone if that answer were true",
+     "choices": [
+      "What difference it would make to anyone if that answer were true",
+      "How many thoughtful people would vote for that answer",
+      "Whether that answer is the one true one, since both cannot be right",
+      "Whether the case for that answer is any stronger, and if not, to give no opinion"
+     ],
+     "context": "James called this the pragmatic method. \"What difference would it practically make to anyone,\" he asked, \"if this notion rather than that notion were true?\" If nobody can name one, the two sides are quarreling over nothing. If somebody can, then they know at last what they are quarreling about. To give no opinion when two cases look equal was the way of the ancient Greek skeptics. The lectures were printed as Pragmatism in 1907."
+    },
+    "why": "what the squirrel has to do with differences; length"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place him and give his reply: James, an American philosopher and psychologist, told them that it depends on what they mean by 'going round': passing north, east, south and west of the squirrel, or facing its front, side and back in turn. Then ask what he used the story to teach. As it stands, 'hold back your judgement' also fits two sides that seem equal."
+  },
+  "check": {
+   "of": "dda865d65c92",
+   "round": "k12",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/5116/5116-h/5116-h.htm"
    ]
   }
  }
