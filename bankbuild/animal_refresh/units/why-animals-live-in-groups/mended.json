@@ -184,7 +184,61 @@
    ]
   }
  },
- "ba60ad9153": {
+ "bf5d5b9e91": {
+  "first": {
+   "question": "Swallow bugs suck the blood of cliff swallow nestlings. In Nebraska, Charles and Mary Brown fumigated half the nests in colonies of different sizes to kill the bugs, and left the rest alone. In which colonies did the bugs leave the untreated nestlings lighter and less likely to survive?",
+   "answer": "In large colonies, but not small ones",
+   "choices": [
+    "In large colonies, but not small ones",
+    "In small colonies, but not large ones",
+    "In large and small colonies alike",
+    "In neither large nor small colonies"
+   ],
+   "context": "The number of bugs in a nest rose with the size of the colony, and in big colonies the bugs cost a nestling up to 3.4 grams and cut its chance of surviving by up to half. Comparing fumigated nests with untouched ones in the same colonies showed the bugs were the cause, and cliff swallows in big colonies more often build fresh nests than reuse old ones."
+  },
+  "first_hash": "f340370cbf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f340370cbf",
+    "was": {
+     "question": "Swallow bugs suck the blood of cliff swallow nestlings. In Nebraska, Charles and Mary Brown fumigated half the nests in colonies of different sizes to kill the bugs, and left the rest alone. In which colonies did the bugs leave the untreated nestlings lighter and less likely to survive?",
+     "answer": "In large colonies, but not small ones",
+     "choices": [
+      "In large colonies, but not small ones",
+      "In small colonies, but not large ones",
+      "In large and small colonies alike",
+      "In neither large nor small colonies"
+     ],
+     "context": "The number of bugs in a nest rose with the size of the colony, and in big colonies the bugs cost a nestling up to 3.4 grams and cut its chance of surviving by up to half. Comparing fumigated nests with untouched ones in the same colonies showed the bugs were the cause, and cliff swallows in big colonies more often build fresh nests than reuse old ones."
+    },
+    "why": "The stem did not say how the bugs spread, so equal harm everywhere fitted. It now tells how nests and bugs live and that nests in bigger colonies held more bugs; a dead choice is replaced. The 1980s are named, because the same team found the cost much smaller in 2015 to 2019. Key kept."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how the birds and the bugs live: the mud nests are packed wall to wall under a cliff or bridge, from a few nests to thousands, and the bugs crawl from nest to nest or ride in on visiting birds. Without it, 'large and small alike' fits, and so does the idea that a large colony shares the bugs out."
+  },
+  "check": {
+   "of": "aed02d6f761f",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "The abstract says that half the nests were fumigated 'in some colonies' (11 of them in 1984); the card's 'each colony' is too wide.",
+   "sources": [
+    "https://digitalcommons.unl.edu/natrespapers/470",
+    "https://cliffswallow.org/_files/ugd/1f12c8_94088f1820064c7e82e539a3ad4ce8a6.pdf"
+   ],
+   "fix": [
+    [
+     "card: in half the nests of each colony.",
+     "in half the nests of several colonies.",
+     "only some colonies were sprayed"
+    ]
+   ]
+  }
+ },
+ "476699b166": {
   "first": {
    "question": "Craig Packer's team followed lionesses hunting on Tanzania's Serengeti and worked out how much food each one got in hunting groups of different sizes, in the lean dry season when prey was scarce. Which group sizes did best for each lioness?",
    "answer": "Alone, or five or six together",
@@ -213,6 +267,22 @@
      "context": "In the lean season a lioness did best hunting on her own or in a group of five or six, and worse in between; when prey was plentiful, group size made little difference. Yet lionesses in small prides usually hunt in as big a group as they can, so Packer's team argued that lions live together for other reasons too: mothers pool their cubs and guard them against strange males, and bigger prides win fights over ground. The paper's title sums it up: food is not enough."
     },
     "why": "The oddest of four answers, with no reason given. The stem now tells the odd finding and the two sorts of prey, and asks why the middle sizes do worst; each wrong choice would make one lioness or six do worst instead. KEY CHANGED (from the sizes to the reason)."
+   },
+   {
+    "round": "p21",
+    "from": "ba60ad9153",
+    "was": {
+     "question": "Craig Packer's team watched lionesses on Tanzania's Serengeti day and night, and worked out how much meat each one got in the dry season, when prey is scarce. A lioness that hunted by herself ate about as well as one in a group of five or six. Those that hunted in twos, threes and fours ate less than either. A warthog is small enough for a single lioness to catch. A grown African buffalo weighs several times as much as she does, and it can kill a lion. Why did lionesses do worst in groups of two to four?",
+     "answer": "Too many to share a warthog, too few to kill a buffalo",
+     "choices": [
+      "Too many to share a warthog, too few to kill a buffalo",
+      "Too many to creep up unseen on a warthog or a buffalo",
+      "Too few to keep hyenas away from a warthog or a buffalo",
+      "Too many mouths to feed, even on a whole buffalo"
+     ],
+     "context": "It takes about five lionesses to bring down a buffalo, and a warthog does not go far among three. When prey was plentiful, group size made little difference. Yet lionesses in small prides usually hunt in as big a group as they can, even when each eats less for it. So Packer's team argued that lions live together for more than food: mothers pool their cubs and guard them against strange males, and bigger prides win fights over ground. The numbers rest on only 39 stretches of watching, and Packer has said that he wished for ten times as many."
+    },
+    "why": "the reason is his reading; source says enough, not needed"
    }
   ],
   "first_reading": {
@@ -273,6 +343,22 @@
      "context": "Ravens gather at every wolf kill, often within a minute of the moose's death, and carry off meat the whole time the wolves feed. By the team's reckoning a pair of wolves loses about 37 percent of a moose to them and a pack of six only about 17 percent; counted without the ravens, a wolf would do best hunting with just one partner."
     },
     "why": "Ravens came from nowhere, and all four choices fitted. The stem now tells about the ravens and what they take, and asks why a pair loses more; it says that the moose and the ravens' daily take were the same, which shuts out the other three. KEY CHANGED (from the ravens to why a pair loses more to them)."
+   },
+   {
+    "round": "p21",
+    "from": "699063ff8e",
+    "was": {
+     "question": "Isle Royale lies in Lake Superior, and in winter its wolves live on moose. The bigger a pack, the more ways each moose is split, so biologists wondered why wolves do not simply hunt in pairs. John Vucetich's team saw that the old sums had left out the ravens. These big black birds gather at nearly every kill and carry off meat while the wolves rest. By the team's reckoning a pair of wolves loses about 37 percent of a moose to them, and a pack of six only about 17. In these sums each moose was the same size, and the ravens took the same weight of meat every day, from the pair and from the six alike. Why, then, did the pair lose the larger share?",
+     "answer": "Two wolves need more days to finish a moose",
+     "choices": [
+      "Two wolves need more days to finish a moose",
+      "Two wolves drive off fewer ravens than six",
+      "Two wolves draw a bigger crowd of ravens",
+      "Two wolves bring down smaller moose than six"
+     ],
+     "context": "Six wolves clear a moose sooner than two, so the ravens have fewer days to steal from it. With the ravens left out, a wolf seemed to do best with a single partner. With them counted, it did best in the largest packs on the island. The sums leave some things open: a later study in the Yukon found small packs finishing a moose almost as fast as large ones, and its authors think that ravens take still more from small packs than Vucetich's team allowed."
+    },
+    "why": "worked out, not watched; field work was earlier (1991-92)"
    }
   ],
   "first_reading": {
@@ -310,60 +396,6 @@
      "card: Two wolves need more days to finish a moose than six do, so by the team's sums a pair loses",
      "By the team's sums two wolves need more days to finish a moose than six do, so a pair loses",
      "the days are reckoned too"
-    ]
-   ]
-  }
- },
- "bf5d5b9e91": {
-  "first": {
-   "question": "Swallow bugs suck the blood of cliff swallow nestlings. In Nebraska, Charles and Mary Brown fumigated half the nests in colonies of different sizes to kill the bugs, and left the rest alone. In which colonies did the bugs leave the untreated nestlings lighter and less likely to survive?",
-   "answer": "In large colonies, but not small ones",
-   "choices": [
-    "In large colonies, but not small ones",
-    "In small colonies, but not large ones",
-    "In large and small colonies alike",
-    "In neither large nor small colonies"
-   ],
-   "context": "The number of bugs in a nest rose with the size of the colony, and in big colonies the bugs cost a nestling up to 3.4 grams and cut its chance of surviving by up to half. Comparing fumigated nests with untouched ones in the same colonies showed the bugs were the cause, and cliff swallows in big colonies more often build fresh nests than reuse old ones."
-  },
-  "first_hash": "f340370cbf",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f340370cbf",
-    "was": {
-     "question": "Swallow bugs suck the blood of cliff swallow nestlings. In Nebraska, Charles and Mary Brown fumigated half the nests in colonies of different sizes to kill the bugs, and left the rest alone. In which colonies did the bugs leave the untreated nestlings lighter and less likely to survive?",
-     "answer": "In large colonies, but not small ones",
-     "choices": [
-      "In large colonies, but not small ones",
-      "In small colonies, but not large ones",
-      "In large and small colonies alike",
-      "In neither large nor small colonies"
-     ],
-     "context": "The number of bugs in a nest rose with the size of the colony, and in big colonies the bugs cost a nestling up to 3.4 grams and cut its chance of surviving by up to half. Comparing fumigated nests with untouched ones in the same colonies showed the bugs were the cause, and cliff swallows in big colonies more often build fresh nests than reuse old ones."
-    },
-    "why": "The stem did not say how the bugs spread, so equal harm everywhere fitted. It now tells how nests and bugs live and that nests in bigger colonies held more bugs; a dead choice is replaced. The 1980s are named, because the same team found the cost much smaller in 2015 to 2019. Key kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say how the birds and the bugs live: the mud nests are packed wall to wall under a cliff or bridge, from a few nests to thousands, and the bugs crawl from nest to nest or ride in on visiting birds. Without it, 'large and small alike' fits, and so does the idea that a large colony shares the bugs out."
-  },
-  "check": {
-   "of": "aed02d6f761f",
-   "round": "k6",
-   "verdict": "pass",
-   "why": "",
-   "note": "The abstract says that half the nests were fumigated 'in some colonies' (11 of them in 1984); the card's 'each colony' is too wide.",
-   "sources": [
-    "https://digitalcommons.unl.edu/natrespapers/470",
-    "https://cliffswallow.org/_files/ugd/1f12c8_94088f1820064c7e82e539a3ad4ce8a6.pdf"
-   ],
-   "fix": [
-    [
-     "card: in half the nests of each colony.",
-     "in half the nests of several colonies.",
-     "only some colonies were sprayed"
     ]
    ]
   }
