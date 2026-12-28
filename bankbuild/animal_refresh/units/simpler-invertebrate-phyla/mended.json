@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never tells what stands above or beside the lagoon, so the Sun, birds and clouds fit as well. Say that its prey swarm among the mangrove roots at the lagoon's edge, and that a jellyfish carried out into open water starves unless it finds its way back."
+  },
+  "check": {
+   "of": "b2f6b2f4fb7a",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/science/article/why-box-jellyfish-always-have-four-eyes-on-the-sky",
+    "https://www.sciencedaily.com/releases/2011/04/110428123938.htm"
+   ]
   }
  },
  "bfb5d783c4": {
@@ -69,6 +79,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the clue in its body: 'Each of its spores holds tiny capsules, and in each lies a coiled thread that shoots out to fasten on a fish.' As told, a parasite of fish sounds like a worm, two of the wrong choices are worms, and nothing points to the answer."
+  },
+  "check": {
+   "of": "67eba0d785ef",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Genomic%20insights%20into%20the%20evolutionary%20origin%20of%20Myxozoa%20within%20Cnidaria%22&resultType=core&format=json",
+    "https://grokipedia.com/page/Myxobolus_cerebralis"
+   ]
   }
  },
  "9043852461": {
@@ -105,6 +125,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what a hermaphrodite is (here, a worm that makes both eggs and sperm), that egg and sperm cells are not in the count, and that he followed worm after worm and found the same numbers each time. The better question may be what such a planned loss of cells shows."
+  },
+  "check": {
+   "of": "9f603ecb32b0",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4981262",
+    "https://genesdev.cshlp.org/content/genesdev/10/5/578.full.pdf",
+    "https://www.nobelprize.org/nobel_prizes/medicine/laureates/2002/press.html"
+   ]
   }
  },
  "fa11a21366": {
@@ -209,6 +240,25 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Tell the jellyfish's life first: 'A jellyfish begins as a tiny swimming larva, which settles on the bottom and grows into a small stalk. The stalk buds off medusae, the swimming bells that we call jellyfish, and in other kinds a medusa only grows old and dies.' Medusa and polyp are used as if I knew them."
+  },
+  "check": {
+   "of": "0e550c0af01b",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The butterfly turned caterpillar is the usual comparison (EBSCO's article uses it). The comb jelly's change back is one team's report, and a critic has disputed that it is a true reversal, so attribute it.",
+   "sources": [
+    "https://www.ebsco.com/research-starters/biology/turritopsis-dohrnii-immortal-jellyfish",
+    "https://en.wikipedia.org/wiki/Turritopsis_dohrnii",
+    "https://ui.adsabs.harvard.edu/abs/2024PNAS..12111499S"
+   ],
+   "fix": [
+    [
+     "though a comb jelly was added to the list in 2024.",
+     "though in 2024 two biologists reported that a comb jelly can.",
+     "one report, since disputed"
+    ]
+   ]
   }
  },
  "527e49badf": {

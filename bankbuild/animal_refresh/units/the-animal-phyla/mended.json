@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the jelly has hardly any living cells in it, and what the layers do: 'one forms its skin, one lines its gut, and in a worm the third makes muscle and blood vessels, which a jellyfish does not have.' As told, the jelly could be counted as the middle layer."
+  },
+  "check": {
+   "of": "fe565978b100",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria",
+    "https://openstax.org/books/biology-2e/pages/27-2-features-used-to-classify-animals",
+    "https://ijdb.ehu.eus/article/062150ks"
+   ]
   }
  },
  "b8440fef60": {
@@ -69,6 +80,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "'Among the simplest animals' points to an even net, as a jellyfish has. Say that it has a head with two eyespots that always goes first, and that its body has no segments; say too that a jellyfish, with no front end, has a net."
+  },
+  "check": {
+   "of": "5376c11f348b",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Planarian",
+    "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans"
+   ]
   }
  },
  "84fd2858e3": {
@@ -105,6 +126,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what a true one is like: the earthworm's space has mesoderm all round it, on the outer wall and round the gut. Say too that muscle grows from mesoderm and that the roundworm's gut has no muscle of its own, so that a student can work out which side is bare."
+  },
+  "check": {
+   "of": "254c397d8145",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nematode",
+    "https://openstax.org/books/biology-2e/pages/27-2-features-used-to-classify-animals"
+   ]
   }
  },
  "f230279743": {
@@ -141,6 +172,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "I know grasshoppers but not roundworms. Describe the worm: a thread of an animal with no legs, eyes, heart or lungs, wrapped in a tough covering that does not stretch as it grows (or less, if that tells too much)."
+  },
+  "check": {
+   "of": "731a89e63dd2",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ecdysozoa",
+    "https://en.wikipedia.org/wiki/Nematode",
+    "https://grokipedia.com/page/Nematode"
+   ]
   }
  },
  "dc0e9bd0d2": {
@@ -177,6 +219,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Everything told leads away from the answer, and roundworms look the best guess. Tell the surprise (genes set the worm beside snails and octopuses) and ask what it means for the segments; or give a clue such as the same tiny swimming larva in sea worms and sea snails, and that roundworms moult their skin as insects do."
+  },
+  "check": {
+   "of": "7ee58fbbdd2b",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Articulata_hypothesis",
+    "https://grokipedia.com/page/Lophotrochozoa",
+    "https://en.wikipedia.org/wiki/Ecdysozoa"
+   ]
   }
  },
  "64424d1f66": {
@@ -333,6 +386,26 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Lancelet is used as if known (a small fishlike sea animal, near kin of the backboned animals), and nothing is told of how an embryo grows. Add that each begins as a hollow ball that folds inward at one place to make a gut."
+  },
+  "check": {
+   "of": "f092c0b9f357",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The first opening becomes the larva's anus; the grown star's anus is a new one that forms when the larva settles, as the unit's other sea star question says.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Protostome",
+    "https://openstax.org/books/biology-2e/pages/27-2-features-used-to-classify-animals",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7978419",
+    "https://en.wikipedia.org/wiki/Brachiolaria"
+   ],
+   "fix": [
+    [
+     "and the first is left to be the anus.",
+     "and the first is left to be the larva's anus.",
+     "the grown star's is new"
+    ]
+   ]
   }
  }
 }

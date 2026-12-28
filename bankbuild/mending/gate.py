@@ -2,7 +2,8 @@
 
 Brandon, 2026-12-25: a stem must give the whole scene. A shipping question fails while no scene reader
 has read it as it now stands, choices and all, or while he found a gap; and a mended one fails until a
-checker has passed it as it now stands.
+checker has passed it as it now stands. A card's `teaches` lines are the sentences of the card itself,
+word for word, so a card trimmed for length cannot lose an answer unseen (2026-12-28).
 """
 from __future__ import annotations
 
@@ -29,4 +30,8 @@ def scene_problems(subject: str, u: dict, qs: list[dict]) -> list[str]:
         check = log.get(h, {}).get('check') or {}
         if log.get(h, {}).get('steps') and (check.get('of'), check.get('verdict')) != (print_of(q), 'pass'):
             out.append(f'SCENE {h}: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)')
+    card = b.of(uid, 'card.json', {})
+    for h, line in (card.get('teaches') or {}).items():
+        if ' '.join(line.split()) not in ' '.join(card.get('context_blurb', '').split()):
+            out.append(f'CARD {h}: the taught line is not in the card word for word: {line[:80]}')
     return out

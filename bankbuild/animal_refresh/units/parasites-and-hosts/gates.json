@@ -35,14 +35,16 @@
    "info": [],
    "flag": []
   },
-  "deba83cb38": {
+  "39692a625f": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 435 > 240",
-    "voice: too_long(87>70)"
+    "length_budget: length_budget: stem 463 > 240",
+    "voice: too_long(92>70)"
    ],
-   "flag": []
+   "flag": [
+    "tell:key_noun_leak: answer word 'chicks' is in the stem and no distractor"
+   ]
   },
   "11dce85dd3": {
    "fail": [],

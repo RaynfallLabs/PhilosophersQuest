@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A trilobite's leg and a scorpion's tail are curved, segmented and spiky too, and no class teaches what he thought. Give what led him: 'It was found by itself, with no head. He took the segments for a whole body and the spikes along the edge for the small legs under it.' Then ask what sort of animal he believed he had."
+  },
+  "check": {
+   "of": "010ddc2c239b",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://burgess-shale.rom.on.ca/fossils/anomalocaris-canadensis/",
+    "https://en.wikipedia.org/wiki/Anomalocaris",
+    "https://undsci.berkeley.edu/this-is-not-the-shrimp-youre-looking-for/"
+   ]
   }
  },
  "13e0226123": {
@@ -69,6 +80,25 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Everything told (five eyes, a nozzle, a room laughing) points to a dead branch of its own, which is what people long thought. Say what the rest of the body was like (rows of flaps on a body in rings, eyes like an insect's), or say that later finds gave it close relations, and then ask."
+  },
+  "check": {
+   "of": "7a5f519b7f00",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "In the card, only four of Opabinia's five eyes are known to have stood on stalks.",
+   "sources": [
+    "https://burgess-shale.rom.on.ca/fossils/opabinia-regalis/",
+    "https://burgess-shale.rom.on.ca/fossils/anomalocaris-canadensis/",
+    "https://en.wikipedia.org/wiki/Opabinia"
+   ],
+   "fix": [
+    [
+     "card: Opabinia had five eyes on stalks and a long, flexible snout",
+     "Opabinia had five eyes, four stalked, and a long, flexible snout",
+     "the fifth had no stalk"
+    ]
+   ]
   }
  },
  "a1f5ad22ed": {
@@ -105,6 +135,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what Hallucigenia was (a worm of the ancient sea, no longer than a fingertip, with legs and spines, known from bodies pressed flat in mud). Say that at one end of many of the fossils is a dark, round blot that has no eyes or mouth. Then ask what the blot really was."
+  },
+  "check": {
+   "of": "05b49988a31e",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.cam.ac.uk/research/news/newly-discovered-ring-of-teeth-helps-determine-what-common-ancestor-of-moulting-animals-looked-like",
+    "https://en.wikipedia.org/wiki/Hallucigenia"
+   ]
   }
  },
  "1b47b7114d": {
@@ -209,6 +249,25 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say how it lived and what lay there: 'The sea floor was carpeted with a thin mat of microbes, and no hunter is known from that time.' The marks of an attack then fall away, and a reader can reason from a mat of food to a fan of scrapes."
+  },
+  "check": {
+   "of": "37957b92c22f",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "Ivantsov holds that the stroke was not that of a mollusk's rasping tongue, so the likeness to a snail should be looser.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kimberella",
+    "https://www.cambridge.org/core/journals/journal-of-paleontology/article/scratch-traces-of-large-ediacara-bilaterian-animals/0C54ED43E5E5191C9B0529519514DD4C",
+    "https://en.wikipedia.org/wiki/Kimberichnus"
+   ],
+   "fix": [
+    [
+     "much as a snail rasps at algae.",
+     "somewhat as a snail rasps at algae.",
+     "the strokes may have differed"
+    ]
+   ]
   }
  },
  "2810b6b425": {
@@ -261,6 +320,27 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'Like a fly's' points to chitin, which is a wrong choice. Say what sets the trilobite apart: its armour was hardened with the same mineral as a clam shell, and its lenses, unlike an insect's, often lie in the rock still clear and whole. Say in a few words why 'have long held' is there, if the matter is now disputed."
+  },
+  "check": {
+   "of": "33a615359a5b",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "In lenses with a rounded surface the axis fans out near the edge (Torney, Lee and Owen), so it did not lie exactly front to back in every part.",
+   "sources": [
+    "https://eprints.gla.ac.uk/89974",
+    "https://theses.gla.ac.uk/2331/1/2010torneyphd.pdf.pdf",
+    "https://peerj.com/articles/1492",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8027602/fullTextXML",
+    "https://www.sciencedaily.com/releases/2019/08/190815101550.htm"
+   ],
+   "fix": [
+    [
+     "so with the axis lying that way little of it was split.",
+     "so with the axis lying that way, or nearly so, little of it was split.",
+     "it fans out near edges"
+    ]
+   ]
   }
  },
  "90a5dca05e": {

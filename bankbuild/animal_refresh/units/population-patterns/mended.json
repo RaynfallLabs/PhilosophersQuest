@@ -33,6 +33,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that wolves hunted these sheep, that a healthy grown sheep can outclimb a wolf on the cliffs, and that the small, soft skulls of young lambs seldom last long enough to be found. Now 'as lambs' is the best guess from what school teaches. Or tell the ages and ask what they show of how wolves choose their prey."
+  },
+  "check": {
+   "of": "e305c1c182c7",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://npshistory.com/series/fauna/5/chap3.htm"
+   ]
   }
  },
  "6ce9f4a6c3": {
@@ -69,6 +78,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Rule out the wolves and the ice, and hint at the cause: a disease had cut the wolves to about two dozen, too few to kill so many moose; the lake did not carry the herd away; the moose had stripped the island of much of their winter food, and most of the dead were found thin, with patches of hair rubbed off."
+  },
+  "check": {
+   "of": "3c063fcb6a81",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.isleroyalewolf.org/population-dynamics",
+    "https://www.nwf.org/Magazines/National-Wildlife/2001/Watching-Wolves-On-a-Wild-Ride",
+    "https://www.nps.gov/articles/000/climate-change-at-isle-royale-winter-tick.htm"
+   ]
   }
  },
  "7fab656cfc": {
@@ -105,6 +125,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that with so few newcomers the wolves had to mate with close kin, that they had moose enough to eat, and what the biologists were looking for and where. Even so, crowded teeth and extra toes are faults of inbreeding too, so ask why so many had bad backs, not which fault it was."
+  },
+  "check": {
+   "of": "5ba847f629a0",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://digitalcommons.mtu.edu/michigantech-p/6022",
+    "https://www.mtu.edu/news/stories/2009/april/story13852.html",
+    "https://www.isleroyalewolf.org/population-dynamics"
+   ]
   }
  },
  "2d08b31be7": {
@@ -141,6 +172,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "I am never told what a crash is: it could be a storm, a sickness or hunger. Say that so many sheep eat the grass down that they starve by late winter, that lambs come to it small and with little fat, and that the rams have spent the autumn fighting and chasing ewes and hardly eating."
+  },
+  "check": {
+   "of": "634b1c6248fe",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://api.openalex.org/works/doi:10.1111/j.1469-7998.1997.tb02806.x",
+    "https://biology.ed.ac.uk/soaysheep/sheep-year"
+   ]
   }
  },
  "c7585f887e": {
@@ -177,6 +218,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Birds roaming with no home of their own fit the stem best, and the hedgerows are never mentioned. Say that the wood was full, that pairs with no room in it had to settle for poorer ground where fewer chicks live, that the birds were ringed so each could be known, and what sort of land lies about the wood."
+  },
+  "check": {
+   "of": "ff1d6396461e",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://agris.fao.org/search/en/records/65df4ac063b8185d9cac2b22"
+   ]
   }
  },
  "251d0b5830": {
@@ -281,6 +331,29 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what was being tested and what else was there: 'Weasels eat voles, and the team wanted to know whether weasels alone cause the crash. Owls, hawks, foxes and stoats still hunted in the same fields.' As told, the weasels' lag points to a wrong choice, and the answer only raises the real question."
+  },
+  "check": {
+   "of": "1d1342f2a54b",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "Lambin's paper says its results 'suggest' the breeding season, not predation, so 'argues' is nearer than 'holds'. In the card, stoats are weasels too, and small weasels and stoats together make most of the kills: say 'least weasels'.",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12059622/fullTextXML",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Density-dependent%20recruitment%20but%20not%20survival%20drives%20cyclic%20dynamics%20in%20a%20field%20vole%20population%22&resultType=core&format=json"
+   ],
+   "fix": [
+    [
+     "and it holds that the cycle is driven by",
+     "and it argues that the cycle is driven by",
+     "the paper only suggests it"
+    ],
+    [
+     "card: Weasels are under two in five of the vole hunters there.",
+     "Least weasels are under two in five of the vole hunters there.",
+     "stoats are weasels too"
+    ]
+   ]
   }
  }
 }
