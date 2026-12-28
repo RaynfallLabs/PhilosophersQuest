@@ -151,3 +151,20 @@ F39. Sophocles of Athens, Antigone (442 BC), the chorus's ode on man, line 332 (
 
 F40. Anaxagoras of Clazomenae (c. 500-428 BC, lived in Athens): Aristotle, Parts of Animals IV.10, 687a (Ogle), reports that Anaxagoras held "the possession of these hands is the cause of man being of all animals the most intelligent"; Aristotle answers that "man does not owe his superior intelligence to his hands, but his hands to his superior intelligence." In plain words: Anaxagoras said man is the most intelligent animal because he has hands. (Wrong choice, as F39.)
    https://classics.mit.edu/Aristotle/parts_animals.4.iv.html ; https://grokipedia.com/page/Anaxagoras
+
+## Added in the mending (2026-12-27)
+
+F41. Thales asked what the world is made of. Grokipedia: his proposal of water is "the earliest known attempt in Greek thought to identify a single material substance underlying the cosmos"; astronomy was among his main interests, and he was "regarded as one of the Seven Sages of ancient Greece." Aristotle calls him "the founder of this type of philosophy" (*Metaphysics* I.3, 983b20, Ross; thales-the-first-philosopher F6). In plain words: the first Greek known to ask what the whole world is made of, and a student of the stars, which is the kind of thinking Plutarch puts "beyond the realm of the practical" (F30).
+   https://grokipedia.com/page/Thales_of_Miletus ; https://classics.mit.edu/Aristotle/metaphysics.1.i.html
+
+F42. Herodotus 1.32 (Macaulay): when Solon gave the second prize to others too, "Croesus was moved to anger and said", had he "so cast aside our prosperous state as worth nothing"? Solon: "one day produces nothing at all which resembles what another brings with it", "man is altogether a creature of accident", and until the end one should hold back and not call him "yet happy but only fortunate." (Tellus, his children's children and his death in battle: F24.)
+   https://lexundria.com/hdt/1.32/mcly
+
+F43. How Solon was chosen. Aristotle, *Athenian Constitution* 5 (Kenyon): after a long struggle between the rich and the people, "by common consent, they appointed Solon to be mediator and Archon". Section 11: "The mass of the people had expected him to make a complete redistribution of all property", the upper class hoped that he would put things back as they were or change little, and he let down and angered both (F20). In section 12 his poem also has him "Turning at bay like wolf among the hounds", so "himself" is not used as a wrong choice for whom the shield guarded.
+   https://classics.mit.edu/Aristotle/athenian_const.1.1.html
+
+F44. The Spartans and the long speech. Herodotus 3.46 (Macaulay), of the exiles of Samos who came to Sparta for help against Polycrates (about 525 BC): "they were introduced before the magistrates and spoke at length, being urgent in their request"; the magistrates "replied that they had forgotten the things which had been spoken at the beginning, and did not understand those which were spoken at the end." Then the Samians brought a bag and "said nothing else but this, namely that the bag was in want of meal; to which the others replied that they had overdone it with the bag." Sparta decided to help them.
+   https://lexundria.com/hdt/3.46/mcly
+
+F45. Bias left his goods behind. Valerius Maximus 7.2.ext.3, translated on Laudator Temporis Acti: when enemies invaded Priene and all "were fleeing loaded with the weight of their precious possessions", "Bias was asked why he was carrying none of his goods with him." He said, "Indeed, all my goods I carry with me," "for he was carrying them in his heart, not on his shoulders, things not to be seen by the eyes but to be valued by the spirit." (Cicero's telling, and his doubt that it was Bias: F29.)
+   https://laudatortemporisacti.blogspot.com/2004/05/omnia-mea-mecum-porto.html

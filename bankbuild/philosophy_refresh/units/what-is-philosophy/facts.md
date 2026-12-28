@@ -170,3 +170,26 @@ F43. QUOTATION. Aristotle, Politics III.9 (Jowett), the oligarchs' rule of fair 
 
 F44. QUOTATION. Aristotle, Politics VI.2 (Jowett), the democrats' rules: "The basis of a democratic state is liberty"; "One principle of liberty is for all to rule and be ruled in turn"; and "the appointment to all offices, or to all but those which require experience and skill, should be made by lot." (Wrong choices "Every player in the city, taking turns" and "Whoever wins them by drawing lots"; with F39.) The rule of the flutes (F38) is Aristotle's own answer, not these.
    https://classics.mit.edu/Aristotle/politics.6.six.html
+
+## Added in the scene mend (2026-12-27)
+
+F45. Pythagoras at Croton "founded a close-knit community known as the Pythagoreans"; they "regarded numbers as the archetypal principles underlying the structure of the universe" and "advanced a theory equating musical consonance with simple integer ratios of string lengths" (Grokipedia). In plain words: he led a band of followers in southern Italy, and they studied numbers and music.
+   https://grokipedia.com/page/Pythagoras
+
+F46. Trainers at the great games (wrong choice "Those who came to train the runners"): "athletes, trainers, and Hellanodikai assembled in the Bouleuterion to swear the Olympic Oath"; trainers "operated as professionals, charging fees" (Grokipedia). They are not among the three groups of the story (F4, F5).
+   https://grokipedia.com/page/Ancient_Olympic_Games
+
+F47. The puzzle of the dice (Plato, Theaetetus 154c, Jowett): "Here are six dice, which are more by a half when compared with four, and fewer by a half than twelve - they are more and also fewer." Theaetetus on such puzzles (155c): "I am amazed when I think of them; by the Gods I am! and I want to know what on earth they mean; and there are times when my head quite swims with the contemplation of them."
+   https://classics.mit.edu/Plato/theatu.html
+
+F48. Confucius and the old ceremonies: "Confucius sought to preserve the Zhou ritual system" (SEP); he regarded li, the rites "originating from the Zhou dynasty's rites", "as indispensable" (Grokipedia). With F27 ("believing in and loving the ancients") and F25 (the Analects gathered by his pupils after his death, by tradition).
+   https://plato.stanford.edu/entries/confucius/ ; https://grokipedia.com/page/Confucius
+
+F49. The Good that Aristotle argued against: for Plato, things in the world of the senses "participate in or imitate these Forms but are imperfect copies", and "the Form of the Good crowns the ontological hierarchy of Forms" (Grokipedia). Aristotle's objection, Nicomachean Ethics I.6 (Ross): even if there is such a separate good, "clearly it could not be achieved or attained by man; but we are now seeking something attainable."
+   https://grokipedia.com/page/Theory_of_forms ; https://classics.mit.edu/Aristotle/nicomachaen.1.i.html
+
+F50. Aristotle, Politics III.12 (Jowett), the end of the flute passage: the superior player "ought to have the best flutes given to him, unless the advantages of wealth and birth contribute to excellence in flute-playing, which they do not." The lesson he draws for who should rule: "the rival claims of candidates for office can only be based on the possession of elements which enter into the composition of a state" (F38). In plain words: a fair share fits what the thing is for, and wealth and noble birth make no one play better.
+   https://classics.mit.edu/Aristotle/politics.3.three.html
+
+F51. Crito's worry (Plato, Crito 44b-c, Jowett): "people who do not know you and me will believe that I might have saved you if I had been willing to give money, but that I did not care." Socrates (46b-47a): "Let us consider the matter together"; they must first examine whether the thing should be done. He judged that escaping would be wrong, and stayed.
+   https://classics.mit.edu/Plato/crito.html

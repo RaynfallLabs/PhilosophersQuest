@@ -156,3 +156,17 @@ F40. QUOTATION. Plutarch, On Isis and Osiris 34 (F. C. Babbitt, Loeb, on LacusCu
 
 F41. Modern suggestions for Thales's water (IEP, "Thales of Miletus"): "It is not known how Thales explained his watery thesis"; water "can readily be observed in the three states of liquid, vapour and ice"; at Miletus the silting of the river into the Gulf of Lade showed water building land ("the island of Lade increasing in size within the Gulf"), as at other river deltas. These are modern scholars' suggestions, not Aristotle's guess (F8).
    https://iep.utm.edu/thales/
+
+## Added in the mending (2026-12-27)
+
+F42. Plato was born in Athens about 428/427 BC and died in 348/347 BC (Grokipedia: "born around 428 BCE"; "died in 348/347 BCE at approximately eighty years of age"); he learned from Socrates, and "Notable students included Aristotle". So Thales (c. 625-c. 546 BC, F1) lived some two hundred years before him; Pythagoras (c. 570-c. 490 BC) came after Thales, and Socrates and Aristotle were Plato's teacher and pupil.
+   https://grokipedia.com/page/Plato ; https://grokipedia.com/page/Thales_of_Miletus
+
+F43. QUOTATION (reported). Heraclitus, fragment 10 in Burnet's Early Greek Philosophy (DK B123, preserved by later writers): "Nature loves to hide." Keyed by no unit (heraclitus-and-parmenides F20; a wrong choice in aristotles-logic-and-nature and francis-bacon-knowledge-is-power). It takes the place of Anaxagoras's "In everything there is a portion of everything" (F30), which echoed the new stem.
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos
+
+F44. The battle of the eclipse: it came in "a long-standing war between the Medes and the Lydians in Anatolia (present-day Turkey)"; Herodotus does not name the place, and "some scholars assume the Halys River, as it was located in the border region between both kingdoms"; the eclipse "would have occurred shortly before sunset at any plausible site of the battle", so by day (Wikipedia, Eclipse of Thales). The same page: "he may have had some knowledge of Babylonian astronomy", though any accurate forecast "would have been down to luck"; Grokipedia's "imported Babylonian astronomical records" is in F17. "A storm of thunder and hail" is a plain wrong guess, attributed to no one.
+   https://en.wikipedia.org/wiki/Eclipse_of_Thales
+
+F45. What the Greeks meant by a soul (Stanford Encyclopedia of Philosophy, Ancient Theories of Soul, section 1): "In ordinary fifth century Greek, having soul is simply being alive"; "soul is what distinguishes that which is alive" from what is not. On the magnet: "Thales' thought was presumably that since it is distinctive of living things to be able to initiate movement, magnets must in fact be alive or, in other words, ensouled."
+   https://plato.stanford.edu/entries/ancient-soul/

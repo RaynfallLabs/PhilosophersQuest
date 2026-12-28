@@ -5,7 +5,7 @@
    "tier": 1,
    "topic": "thales-the-first-philosopher",
    "strand": "ideas",
-   "question": "Thales of Miletus said that all things come from one stuff, and in the end turn back into it. Which stuff did he name?",
+   "question": "Thales lived about 2,600 years ago in Miletus, a Greek port in what is now Turkey. He wanted to know what everything in the world is made of. It all comes from one stuff, he said, and in the end it all turns back into it. His own reasons are lost. Aristotle, a later Greek thinker, guessed that Thales had noticed two things: all food has some of this stuff in it, and so does every seed. Which stuff was it?",
    "answer": "Water",
    "choices": [
     "Water",
@@ -13,11 +13,13 @@
     "Air",
     "Earth"
    ],
-   "context": "Aristotle reports in his Metaphysics that Thales, \"the founder of this type of philosophy, says the principle is water.\" Fire was the choice of Heraclitus and air of Anaximenes, a later thinker of Miletus, while Aristotle noted that no one who named a single stuff ever chose earth.",
+   "context": "Aristotle wrote that Thales perhaps got the idea \"from seeing that the nutriment of all things is moist\", nutriment being food, and that seeds are moist too. Whatever grows starts from something wet and is fed by it. Other Greeks chose differently: Heraclitus named fire, and Anaximenes, a later thinker of Miletus, named air. No one who named a single stuff, Aristotle noted, ever chose earth.",
    "facts": [
+    "F1",
+    "F2",
     "F6",
-    "F9",
-    "F11"
+    "F8",
+    "F9"
    ],
    "grade_note": "Thales and his water are the first thing any book on the beginnings of Greek thought tells a 10-year-old, and the four old elements are a familiar set."
   },
@@ -25,7 +27,7 @@
    "tier": 1,
    "topic": "thales-the-first-philosopher",
    "strand": "words",
-   "question": "Plato wrote of a philosopher who fell into a pit while he was studying the stars. A witty servant girl jeered that he was \"so eager to know the things in the sky that he could not see what was there before him at his very feet.\" Plato's book says the same joke fits everyone who spends his life in philosophy. Who was the philosopher?",
+   "question": "Plato, a philosopher of Athens, wrote about a thinker who had lived some two hundred years before him, and whom many call the first philosopher of all. This man was studying the stars, his eyes on the sky, when he fell into a pit. A witty servant girl jeered that he was \"so eager to know the things in the sky that he could not see what was there before him at his very feet.\" Plato's book adds that the joke fits everyone who spends his life in philosophy. Who fell into the pit?",
    "answer": "Thales",
    "choices": [
     "Thales",
@@ -33,11 +35,13 @@
     "Socrates",
     "Aristotle"
    ],
-   "context": "In Plato's dialogue Theaetetus, Socrates tells this story of Thales of Miletus, who watched the heavens about 2,600 years ago, and makes it the picture of every philosopher. Aristophanes's comedy The Clouds did mock Socrates as a stargazer hanging in a basket, but the tumble into the pit is told of Thales.",
+   "context": "The story of Thales in the pit stands in Plato's book the Theaetetus, where Socrates tells it. Thales lived about 2,600 years ago in Miletus, a Greek port. Socrates was Plato's own teacher, and Aristotle was Plato's pupil, so neither lived two hundred years before him. Pythagoras came after Thales. A comic play did make fun of Socrates as a stargazer hanging in a basket, but the tumble is told of Thales.",
    "facts": [
     "F19",
     "F1",
-    "F26"
+    "F6",
+    "F26",
+    "F42"
    ],
    "grade_note": "The stargazer who falls into a pit is the best-known story of Thales and is told in children's books of Greek thinkers; the servant girl's joke is plain words a 10-year-old enjoys."
   },
@@ -45,21 +49,22 @@
    "tier": 1,
    "topic": "thales-the-first-philosopher",
    "strand": "words",
-   "question": "Thales of Miletus left no writings that survive, but Aristotle and other later Greeks reported a few of his sayings. Which line did they give to Thales?",
+   "question": "Thales, a Greek thinker of about 2,600 years ago, left no writings, but Aristotle and other later Greeks passed on a few of his sayings. Some things, such as hills and clouds, seem to have no life in them. Thales did not agree. He held that the whole world is alive, even the parts of it that look lifeless, and that powers greater than man are in every part of it. Which saying was his?",
    "answer": "All things are full of gods.",
    "choices": [
     "Man is the measure of all things.",
     "All things are full of gods.",
-    "In everything there is a portion of everything.",
+    "You cannot step twice into the same river.",
     "The sun is new every day."
    ],
-   "context": "Aristotle reports the saying in his book On the Soul, though he could only guess what had led Thales to it. Protagoras said that man is the measure of all things, Anaxagoras that in everything there is a portion of everything, and Heraclitus, as Aristotle himself reports, that the sun is new every day.",
+   "context": "Aristotle reports the saying in his book On the Soul. He could only guess what lay behind it: perhaps Thales thought that life is mixed all through the world, so that something divine is alive in every part of it. Protagoras said that man is the measure of all things. Heraclitus said that the sun is new every day, and Plato tells us that he also said no one can step twice into the same river.",
    "facts": [
     "F14",
+    "F15",
     "F4",
     "F24",
     "F29",
-    "F30"
+    "F43"
    ],
    "grade_note": "A short, plain saying, the one line Thales is known by; the three wrong lines are the famous sayings of other Greek thinkers a 5th grader meets in the same units."
   },
@@ -67,19 +72,18 @@
    "tier": 1,
    "topic": "thales-the-first-philosopher",
    "strand": "lives",
-   "question": "Thales lived about 2,600 years ago in Miletus, a Greek port whose merchants traded as far as Egypt. He is said to have travelled to Egypt himself and spent time with its priests, and there, the story goes, he found the height of a pyramid without climbing it. How did he do it?",
-   "answer": "He measured its shadow when his shadow matched his height",
+   "question": "Thales, a Greek thinker of about 2,600 years ago, is said to have gone to Egypt and learned from its priests. There, the story goes, he found the height of a pyramid without climbing it. He measured its shadow instead. But a shadow grows and shrinks as the sun moves. He had to catch the moment when the shadow and the pyramid were the same length. How could he tell that the moment had come?",
+   "answer": "His own shadow was just as long as he was tall",
    "choices": [
-    "He measured its shadow when his shadow matched his height",
-    "He counted its rows of stone and measured the height of one row",
-    "He asked the priests, who kept records of its builders",
-    "He paced all around its base and worked out the height from that"
+    "His own shadow had shrunk away to nothing",
+    "His own shadow was the longest of the day",
+    "His own shadow was just as long as he was tall",
+    "The pyramid's shadow had just touched his feet"
    ],
-   "context": "Diogenes Laertius, quoting the older writer Hieronymus, says Thales measured the pyramids by their shadows at the hour when a man's shadow is as long as he is tall. Later Greeks said Thales learned geometry in Egypt and brought it home to Greece.",
+   "context": "When a man's shadow is as long as he is tall, the shadow of everything around him is as long as that thing is tall, a pyramid too. So Thales had only to measure along the ground. Diogenes Laertius tells the story, which he took from an older writer, Hieronymus. Later Greeks said that Thales learned geometry, the study of shapes and lengths, in Egypt and brought it home to Greece.",
    "facts": [
     "F21",
     "F5",
-    "F2",
     "F1"
    ],
    "grade_note": "5th graders meet the pyramids and shadows that change through the day; a trading port that led its wise man to Egypt, and what he worked out there, ties his city and age to his work."
@@ -88,20 +92,18 @@
    "tier": 1,
    "topic": "thales-the-first-philosopher",
    "strand": "lives",
-   "question": "Aristotle tells a story about Thales. He was poor, and people mocked him, saying his philosophy was of no use, so he showed them that a philosopher could easily grow rich if he wished, though his ambition was for other things. What did Thales do, by the story?",
-   "answer": "Rented every olive press before a great harvest",
+   "question": "Thales lived about 2,600 years ago in the Greek port of Miletus. He was poor, and people said that this showed how useless philosophy was. Aristotle tells how he answered them. One winter Thales, who knew the stars well, saw by them that the coming year would bring a huge crop of olives. An olive press is a machine that squeezes out the oil, and in winter no one else wanted one. So the little money he had was enough to rent every press in Miletus and on the island of Chios. Why did this make him rich at harvest time?",
+   "answer": "Everyone needed a press then, and he had them all",
    "choices": [
-    "Bought up all the iron with money left in his care",
-    "Charged each of his pupils a huge fee for lessons",
-    "Rented every olive press before a great harvest",
-    "Shipped purple dye from Phoenicia to sell in Athens"
+    "He sold the presses for more than he had paid",
+    "Oil was scarce that year, and its price shot up",
+    "Everyone needed a press then, and he had them all",
+    "He was paid to teach the growers about the stars"
    ],
-   "context": "Aristotle tells it in his Politics: by his skill in the stars Thales knew in winter that a great olive harvest was coming, paid small deposits on every olive press in Miletus and Chios, and at harvest rented them out at whatever price he pleased; so he \"showed the world that philosophers can easily be rich if they like, but that their ambition is of another sort.\" In the same chapter Aristotle tells of a man of Sicily who bought up all the iron with money left in his care; Protagoras was the first to charge a fee of a hundred minas, and Zeno, before he turned to philosophy, shipped a cargo of purple dye from Phoenicia.",
+   "context": "In winter no one bid against him for the presses, so they cost him little. At the harvest he rented them out at whatever price he pleased. He had \"showed the world that philosophers can easily be rich if they like,\" Aristotle wrote, \"but that their ambition is of another sort.\" Thales could have gone on making money, but what he wanted was to understand the world.",
    "facts": [
     "F20",
-    "F31",
-    "F27",
-    "F32"
+    "F1"
    ],
    "grade_note": "Being laughed at for being poor, and answering with a clever plan, is a story a 10-year-old follows easily; it ties Thales's study of the stars to what he thought a philosopher's life is for."
   },
@@ -109,16 +111,17 @@
    "tier": 1,
    "topic": "thales-the-first-philosopher",
    "strand": "ideas",
-   "question": "Many Greeks of Thales's day blamed earthquakes on an angry god. Thales of Miletus gave them a cause in nature instead. What was it?",
-   "answer": "The earth floats on water, and the moving water rocks it",
+   "question": "Many Greeks said that the god Poseidon shook the ground when he was angry. Thales, a Greek thinker of about 2,600 years ago, gave another answer. It came from the way he pictured the land. It does not rest on anything solid, he said. It floats, as a log or a ship does. What did he say happens in an earthquake?",
+   "answer": "The water beneath the land moves and rocks it",
    "choices": [
     "Water trapped in hollows underground bursts against the land",
-    "The earth floats on water, and the moving water rocks it",
+    "The water beneath the land moves and rocks it",
     "Winds shut up under the ground struggle to get out",
     "Rain soaks the earth until great pieces break off and fall"
    ],
-   "context": "The Roman writer Seneca reports that Thales thought the whole earth floats on water like a great ship and is shaken by it, where others blamed Poseidon, the Earth-shaker. Seneca also tells of Democritus's water gathered in hollows under the earth and driven against it, Aristotle wrote that Anaximenes blamed pieces of the earth breaking away when it grew dry or sodden with rain, and Aristotle himself blamed winds trapped underground.",
+   "context": "The Roman writer Seneca reports that Thales thought of the whole earth as a great heavy ship, held up by the water under it and rocked when that water moves. Others looked for other causes. Democritus spoke of water gathered in hollows under the earth, Anaximenes of pieces of the earth that break away when it is soaked or dried out, and Aristotle of winds trapped underground.",
    "facts": [
+    "F11",
     "F12",
     "F13",
     "F33",
@@ -130,19 +133,20 @@
    "tier": 1,
    "topic": "thales-the-first-philosopher",
    "strand": "lives",
-   "question": "Herodotus wrote that Thales of Miletus told the Ionians of a coming wonder and even named the year it would come. It came in the middle of a battle between the Lydians and the Medes, and both armies stopped fighting. What had Thales foretold?",
+   "question": "The historian Herodotus tells that Thales, a Greek thinker, foretold a wonder in the sky and even named the year. Some scholars think that he may have used old records of the sky from Babylon. The wonder came about 2,600 years ago, in what is now Turkey, where two peoples, the Lydians and the Medes, had been at war for more than five years. It came all at once, by day, in the middle of a battle, and both armies stopped fighting. What was it?",
    "answer": "An eclipse of the sun",
    "choices": [
     "An eclipse of the sun",
-    "A great earthquake",
+    "A storm of thunder and hail",
     "A stone falling from the sky",
     "A blazing comet"
    ],
-   "context": "In his Histories, Herodotus says the day suddenly became night in the sixth year of the war, and the two kings made peace; the eclipse is usually dated to 585 BC, though many scholars doubt that Thales could really have foretold it. Anaximander was said to have warned the Spartans of an earthquake, and Anaxagoras to have foretold a stone falling from the sun.",
+   "context": "The day suddenly became night, Herodotus says, and both sides were then much more eager to make peace. The eclipse is usually dated to 585 BC. Many scholars doubt that Thales could really have known that it was coming, but the story made him famous among the Greeks. Another thinker, Anaxagoras, was said to have foretold a stone falling from the sky.",
    "facts": [
     "F16",
     "F17",
-    "F18"
+    "F18",
+    "F44"
    ],
    "grade_note": "An eclipse that stops a battle is a vivid story; that a thinker could see it coming from his study of the sky is the age's great example of nature following an order."
   },
@@ -150,21 +154,22 @@
    "tier": 1,
    "topic": "thales-the-first-philosopher",
    "strand": "ideas",
-   "question": "Aristotle, writing some 250 years after Thales, began his account of the earliest Greek philosophers with him and called him their founder. What had Thales been the first to do?",
+   "question": "Greek poets had long told that two gods, Ocean and Tethys, were the parents of everything in the world. Then came Thales, who lived about 2,600 years ago in the Greek port of Miletus. He did not deny the gods. But when he asked where everything comes from, he named a plain stuff that anyone can see and touch. Some 250 years later Aristotle began his history of the philosophers with Thales and called him their founder. What had Thales been the first to do?",
    "answer": "Look for the causes of things in nature, not in myths",
    "choices": [
-    "Call himself a lover of wisdom instead of a wise man",
-    "Say that every question has two opposite sides",
+    "Ask how people should live, not how the world works",
+    "Teach that there are no gods, only stories about them",
     "Look for the causes of things in nature, not in myths",
-    "Make medicine a study of its own, apart from philosophy"
+    "Argue for both sides of every question"
    ],
-   "context": "In his Metaphysics, Aristotle calls Thales \"the founder of this type of philosophy\", the search for the one stuff all things come from, where the old poets had made the gods Ocean and Tethys the parents of all things. By later reports Pythagoras first called himself a lover of wisdom and Protagoras first said that every question has two opposite sides, and the Roman writer Celsus said that Hippocrates first made medicine a study apart from philosophy.",
+   "context": "Aristotle called Thales \"the founder of this type of philosophy\", the search for what all things are made of. A cause in nature is one that other people can look at and argue about, and before long other Greek thinkers were giving answers of their own. Cicero wrote that Socrates was the first to bring philosophy down from the heavens to ask how to live. Protagoras was the first to say that every question has two sides.",
    "facts": [
     "F6",
     "F7",
+    "F9",
+    "F14",
     "F25",
-    "F35",
-    "F36"
+    "F35"
    ],
    "grade_note": "Why Thales is called the first philosopher is the T1 fact about him; myths of the gods against causes in nature is a contrast 5th graders meet in their unit on Greek myths."
   },
@@ -193,7 +198,7 @@
    "tier": 1,
    "topic": "thales-the-first-philosopher",
    "strand": "ideas",
-   "question": "Thales saw that a lodestone, a kind of magnet stone, can pull iron to it. By Aristotle's report, what did Thales conclude from this?",
+   "question": "The Greeks believed that every living thing has something inside it that gives it life and lets it move. A dead body has lost it and lies still. Thales, a Greek thinker of about 2,600 years ago, thought about this and about the lodestone, a stone that is a natural magnet. It just lies there, as other stones do, yet it can pull a piece of iron to itself. By Aristotle's report, what did Thales decide?",
    "answer": "The stone has a soul in it, because it moves the iron",
    "choices": [
     "The stone has no real pull; bodies push each other round",
@@ -201,12 +206,13 @@
     "The stone has a soul in it, because it moves the iron",
     "Bits from the stone clear the air, and the iron rushes in"
    ],
-   "context": "Aristotle reports in On the Soul that Thales seems to have thought of the soul as what makes things move, saying that \"the magnet has a soul in it because it moves the iron.\" Plato wrote in the Timaeus that the magnet has no real power of pulling, Galen reports Epicurus's view that tiny bits from the stone and the iron lock together, and the Roman poet Lucretius wrote that bits streaming from the stone drive off the air, so that the iron falls into the empty space.",
+   "context": "Soul was the Greek name for what makes a living thing alive. Only living things seem able to start a movement, so a stone that moves iron, Thales thought, must have a soul as well. Later Greeks and Romans gave other answers. Plato wrote that the magnet has no real power of pulling, Epicurus that tiny bits of stone and iron lock together, and the Roman poet Lucretius that bits from the stone drive off the air, so that the iron falls into the empty space.",
    "facts": [
     "F15",
     "F37",
     "F38",
-    "F39"
+    "F39",
+    "F45"
    ],
    "grade_note": "5th graders play with magnets in science class; that the first philosopher thought a stone that moves iron must have a soul shows how he reasoned from what he saw, set beside three later Greek and Roman explanations."
   }

@@ -143,3 +143,14 @@ F37. THE KING'S MINISTER: the Mahaparinibbana Sutta (Digha Nikaya 16, 1.2, Vajir
 
 F38. THE BUDDHA'S DATES AND THE SEEKERS' WAY: Grokipedia gives the traditional birth "around 563 BCE", with "a traditional long chronology placing it around 563 BCE and a short chronology around 480 BCE" and "some revising dates to 480-400 BCE" (so the newer dates run most of a century later). He is "traditionally recognized as a prince of the Shakya clan", his father Suddhodana "the elected leader (rajan) of the Shakya clan"; leaving home at about 29 "to pursue asceticism", he joined a wider pattern of elites "joining wandering mendicants (shramanas)". Mahavira "renounced his royal life at age 30" (F9).
    https://grokipedia.com/page/The_Buddha
+
+## Added in the scene mend (2026-12-27)
+
+F39. Aristotle, Metaphysics I.3-6 (Ross), what each looked for: "Of the first philosophers, then, most thought the principles which were of the nature of matter were the only principles of all things" (so Thales asked what everything is made of); "the so-called Pythagoreans, who were the first to take up mathematics", "supposed the elements of numbers to be the elements of all things"; "Socrates, however, was busying himself about ethical matters and neglecting the world of nature as a whole."
+   https://classics.mit.edu/Aristotle/metaphysics.1.i.html
+
+F40. KING AJATASATTU ASKS BOTH MEN: in the Samannaphala Sutta (Digha Nikaya 2, Thanissaro), at Rajagaha in Magadha, the king tells the Buddha that he once "approached Nigantha Nataputta" (Mahavira) and asked whether he could point out "a fruit of the contemplative life, visible in the here and now"; "Neither delighting nor protesting, I was dissatisfied", and he left. "So, lord, I ask the Blessed One as well." He had asked five other teachers too. In plain words: what good comes of living a holy life. Mahavira "was the 24th and final Tirthankara of Jainism" (Grokipedia).
+   https://www.accesstoinsight.org/tipitaka/dn/dn.02.0.than.html ; https://grokipedia.com/page/Mahavira
+
+F41. SOCRATES APART FROM PLATO AND ARISTOTLE: SEP: "a dead philosopher who never wrote anything himself"; "usually to be found in the marketplace and other public areas"; he "refused all his life to take money for what he did"; "youths of the city kept company with him and imitated him". Plato wrote the dialogues and founded the Academy in Athens; Aristotle wrote many works and founded the Lyceum there (the pilot unit, its F9, F10, F13 and F14).
+   https://plato.stanford.edu/entries/socrates/ ; https://grokipedia.com/page/Plato ; https://grokipedia.com/page/Aristotle
