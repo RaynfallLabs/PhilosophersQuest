@@ -1,0 +1,494 @@
+{
+ "unit": "nothing-is-free",
+ "questions": {
+  "8255113241": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the cost is the next best thing given up, here the Beatles' records",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Opportunity_cost ; https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Decca heard the Beatles on January 1, 1962, and took Brian Poole and the Tremeloes; neither group had a hit before then",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Beatles'_Decca_audition ; https://en.wikipedia.org/wiki/Brian_Poole_and_the_Tremeloes",
+     "note": ""
+    },
+    {
+     "claim": "Mike Smith wanted both; Dick Rowe told him to pick one; Smith chose the group that was based near London and easier to work with",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mike_Smith_(British_music_producer) ; https://www.rte.ie/entertainment/2021/0107/1188242-the-beatles-turned-down-after-london-audition-in-1962",
+     "note": "Accounts differ on who turned the Beatles down (Rowe or Smith); the stem follows Rowe's own words and Smith's page. No change needed."
+    },
+    {
+     "claim": "A number one record in 1963, on Decca ('Do You Love Me')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Do_You_Love_Me",
+     "note": ""
+    },
+    {
+     "claim": "The Beatles have sold more records than any other group",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_best-selling_music_artists",
+     "note": "600 million claimed, 295.9 million certified; next groups (Queen, Led Zeppelin) about 300 million claimed."
+    },
+    {
+     "claim": "Wrong choice 'both': Smith was told to take one only",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mike_Smith_(British_music_producer)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'the money spent on the Tremeloes' records': a bill Decca would have had with either group",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'nothing, since they had a number one': a success does not remove what was given up",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Decca could have one group or the other, never both'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Mike_Smith_(British_music_producer) ; https://www.rte.ie/entertainment/2021/0107/1188242-the-beatles-turned-down-after-london-audition-in-1962",
+     "note": "Nothing outside Decca stopped it from signing both: one group only was Rowe's order. Fix: 'By Rowe's order Decca would take one group or the other, not both, ...'"
+    },
+    {
+     "claim": "Context: 'Friedrich von Wieser, an economist in Vienna, worked out the idea in the 1880s'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Friedrich_von_Wieser ; https://grokipedia.com/page/Friedrich_von_Wieser",
+     "note": "The 1880s are right (books of 1884 and 1889), the place is not: he taught at the university in Prague from 1884 to 1903 and only then took Menger's chair in Vienna. Fix: 'Friedrich von Wieser, an economist from Vienna, ...' or 'an Austrian economist'."
+    },
+    {
+     "claim": "Context: David Green gave the idea its English name in 1894",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Opportunity_cost",
+     "note": ""
+    }
+   ]
+  },
+  "09d3ec15d1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Quotation: the three sentences, word for word",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-the-chance-for-peace-delivered-before-the-american-society-newspaper-editors",
+     "note": "Each of the three sentences was matched on the page. The next one is 'It is some 50 miles of concrete highway.'"
+    },
+    {
+     "claim": "Dwight Eisenhower, a former general, was president in April 1953 (April 16)",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-the-chance-for-peace-delivered-before-the-american-society-newspaper-editors",
+     "note": ""
+    },
+    {
+     "claim": "Key: the bomber's money would have bought one of the three, not all",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-the-chance-for-peace-delivered-before-the-american-society-newspaper-editors ; https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress",
+     "note": "Each 'It is' states the whole cost again. The sum fits: a B-52B cost about $7.2 million and a B-52A about $14.4 million (1955 dollars), which over 30 schools is only about $240,000 or $480,000 a school. No source was found that says 'or' in so many words; the grammar of the passage says it."
+    },
+    {
+     "claim": "Stem: 'he gave a speech on what weapons cost'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chance_for_Peace_speech",
+     "note": "Loose: the speech was about peace with the Soviet Union after Stalin's death, and the cost of weapons was one part. Closer: 'he gave a speech on peace, and in it he told what weapons cost'."
+    },
+    {
+     "claim": "Wrong choices: rich country; schools built all the same; only what the government pays",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Eisenhower gave three ways to spend the same money'",
+     "result": "error",
+     "source": "https://www.presidency.ucsb.edu/documents/address-the-chance-for-peace-delivered-before-the-american-society-newspaper-editors",
+     "note": "He gave four for the bomber: the schools, the power plants, the hospitals and some 50 miles of concrete highway. Fix: 'Each of these was another way to spend the same money', or 'Eisenhower gave several ways to spend the same money'."
+    },
+    {
+     "claim": "Context: the list does not settle how many bombers are needed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chance_for_Peace_speech",
+     "note": "He asked for arms limits agreed on by both sides, not for the United States to disarm alone."
+    }
+   ]
+  },
+  "45fe00c475": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Jaison Abel and Richard Deitz, New York Fed, June 2019",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2019/06/the-cost-of-college-continues-to-climb.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: room and board left out, since they 'need to be paid regardless of whether one is in school'",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2019/06/the-cost-of-college-continues-to-climb.html ; https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": "Henderson at Econlib says the same."
+    },
+    {
+     "claim": "Wrong choices tuition and fees: both counted as out-of-pocket costs",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2019/06/the-cost-of-college-continues-to-climb.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice pay: counted, and the largest cost",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2019/06/the-cost-of-college-continues-to-climb.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: more than $120,000 over four years, nearly four times net tuition",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2019/06/the-cost-of-college-continues-to-climb.html",
+     "note": "Net price about $8,000 a year, $32,000 over four; 120/32 = 3.75 (worked out); the page says 'almost four times'. Net means after grants, discounts and tax benefits, which 'scholarships and other help' covers."
+    }
+   ]
+  },
+  "32a008b20d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The department counts land at its rent, for owned land too",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/data-products/commodity-costs-and-returns/documentation",
+     "note": "'ERS values land in cost-of-production accounts at its rental value'; it imputes a cash rent on owned land."
+    },
+    {
+     "claim": "Key: the owner could rent the field to another grower",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/data-products/commodity-costs-and-returns/documentation",
+     "note": "The page gives this very reason."
+    },
+    {
+     "claim": "Seed, fuel, taxes and the wear on machines (capital recovery) are on the list",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/data-products/commodity-costs-and-returns/documentation",
+     "note": ""
+    },
+    {
+     "claim": "The rent is one of the largest sums",
+     "result": "ok",
+     "source": "https://data.nass.usda.gov/Statistics_by_State/Indiana/Publications/Annual_Statistical_Bulletin/2324/pg39-40.pdf",
+     "note": "Heartland, 2023: land $224.71 an acre, machinery $160.94, taxes and insurance $19.67 (seen in the search report, page not opened)."
+    },
+    {
+     "claim": "Wrong choice tax: it has its own line",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/data-products/commodity-costs-and-returns/documentation",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice price spread over the years: only machinery is treated so; land is charged at current rent",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/data-products/commodity-costs-and-returns/documentation",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice goodness of the soil: not the reason given",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/data-products/commodity-costs-and-returns/documentation",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'opportunity cost of the land'; a grower whose corn does not cover the rent would do better to rent out",
+     "result": "ok",
+     "source": "https://www.ers.usda.gov/data-products/commodity-costs-and-returns/documentation ; https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    }
+   ]
+  },
+  "09d7560ce4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Eldar Shafir and Richard Thaler asked subscribers of the wine newsletter Liquid Assets: bought at $20, now sells for about $75",
+     "result": "ok",
+     "source": "https://gssq.blogspot.com/2008/02/examinations-are-formidable-even-to.html ; https://spectator.com/article/here-s-a-consumer-tip-for-what-it-s-worth/",
+     "note": "The blog reprints Thaler's 'Mental Accounting Matters' (1999)."
+    },
+    {
+     "claim": "Key: $75, the economists' answer",
+     "result": "ok",
+     "source": "https://spectator.com/article/here-s-a-consumer-tip-for-what-it-s-worth/ ; https://gssq.blogspot.com/2008/02/examinations-are-formidable-even-to.html",
+     "note": ""
+    },
+    {
+     "claim": "One reader in five chose $75 (20 percent), and most of those were economists",
+     "result": "ok",
+     "source": "https://gssq.blogspot.com/2008/02/examinations-are-formidable-even-to.html",
+     "note": "Percentages also in the Spectator piece; the remark on economists is Thaler's, read in the blog's reprint."
+    },
+    {
+     "claim": "Wrong choices $20 (18 percent), nothing (30), less than nothing (25)",
+     "result": "ok",
+     "source": "https://spectator.com/article/here-s-a-consumer-tip-for-what-it-s-worth/",
+     "note": ""
+    },
+    {
+     "claim": "Context: more than half said nothing or a saving",
+     "result": "ok",
+     "source": "https://spectator.com/article/here-s-a-consumer-tip-for-what-it-s-worth/",
+     "note": "30 + 25 = 55 percent (worked out)."
+    }
+   ]
+  },
+  "bd70ebb904": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Mr. Bell and the museum are made up; 3 hours at $200 = $600",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": "Worked out."
+    },
+    {
+     "claim": "Key: the hours cost what they would have been used for, here sleep",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": "Henderson's movie-goer gives up the reading that he would have done."
+    },
+    {
+     "claim": "Wrong choice pay: he had no paid work that day",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices ticket price and nothing",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: for the nurse who turned down a day's work the $20 ticket was the cheaper way in",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": "True if she comes on another day when she is off. Clearer: 'for her a $20 ticket on a day off would have been the cheaper way in'."
+    }
+   ]
+  },
+  "d713586401": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Born March 17, 1997; four golds (and a silver) in 2016; 19 years old",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Katie_Ledecky ; https://grokipedia.com/page/Katie_Ledecky",
+     "note": ""
+    },
+    {
+     "claim": "One expert guessed about $5 million a year from ads",
+     "result": "ok",
+     "source": "https://www.christianpost.com/trends/katie-ledecky-net-worth-2016-olympic-champion-swimmer-turns-down-5-million-endorsement-deals-per-year-to-prioritize-studies-at-stanford-university.html",
+     "note": "Bob Dorfman, before the Games, said UP TO $5 million a year. Closer: 'as much as $5 million a year'."
+    },
+    {
+     "claim": "Stanford from the fall of 2016 on a scholarship: tuition, books and housing",
+     "result": "ok",
+     "source": "https://www.bustle.com/articles/178392-where-does-katie-ledecky-go-to-college-the-rio-olympic-swimmer-is-heading-to-the-west",
+     "note": ""
+    },
+    {
+     "claim": "College rules of the time barred money for ads",
+     "result": "ok",
+     "source": "https://www.bustle.com/articles/178392-where-does-katie-ledecky-go-to-college-the-rio-olympic-swimmer-is-heading-to-the-west",
+     "note": ""
+    },
+    {
+     "claim": "Key: the cost was higher for Ledecky, who turned down more; the other three are false by the same rule",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: she had always wanted to swim for a college team",
+     "result": "ok",
+     "source": "https://www.christianpost.com/trends/katie-ledecky-net-worth-2016-olympic-champion-swimmer-turns-down-5-million-endorsement-deals-per-year-to-prioritize-studies-at-stanford-university.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: in 2018 she gave up her last two years on the team to take such offers",
+     "result": "ok",
+     "source": "https://stanforddaily.com/2018/03/26/following-ncaa-championship-ledecky-goes-pro/",
+     "note": "March 26, 2018: 'focusing on my training and accepting professional endorsements and sponsorships'."
+    },
+    {
+     "claim": "Context: the rule changed in 2021",
+     "result": "ok",
+     "source": "https://naicu.edu/news-events/washington-update/2021/july-1/ncaa-adopts-interim-policy-to-address-nil",
+     "note": "July 1, 2021."
+    }
+   ]
+  },
+  "fea2026e56": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Elizabeth Cascio and Ayushi Narayan: boys' dropout rates rose where there was fracking, girls' did not",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/economy/fracking-boom-spurring-high-school-drop-rates ; https://fordhaminstitute.org/national/commentary/who-needs-fracking-education ; https://econpapers.repec.org/RePEc:sae:ilrrev:v:75:y:2022:i:1:p:56-89",
+     "note": ""
+    },
+    {
+     "claim": "Key: the drilling raised the cost of staying in school (better pay missed)",
+     "result": "ok",
+     "source": "https://swlb1.aeaweb.org/conference/2018/preliminary/paper/ff45TFy7 ; https://econpapers.repec.org/RePEc:sae:ilrrev:v:75:y:2022:i:1:p:56-89",
+     "note": "The authors' 2017 abstract names 'a rising opportunity cost of enrollment'. The 2022 version adds that boys also looked ahead to better pay as young men; that does not undo the key."
+    },
+    {
+     "claim": "Stem: 'After 2006 companies began to drill for oil and gas in a new way, called fracking, in parts of North Dakota, Pennsylvania ...'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Fracking_in_the_United_States ; https://en.wikipedia.org/wiki/North_Dakota_oil_boom ; https://hartenergy.com/opinions/range-resources-responds-magnum-hunters-marcellus-claim-119623",
+     "note": "Fracking was not new and did not begin then: the first commercial jobs were in 1949, and Pennsylvania's first fracked Marcellus shale well dates from 2004 (Range Resources; search report). What came after 2006 was the boom, when it was joined with sideways drilling. Fix: 'After 2006 a way of drilling for oil and gas called fracking spread fast in parts of North Dakota, Pennsylvania and other states.'"
+    },
+    {
+     "claim": "Many jobs went to men without a diploma, at good wages",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/economy/fracking-boom-spurring-high-school-drop-rates ; https://fordhaminstitute.org/national/commentary/who-needs-fracking-education",
+     "note": ""
+    },
+    {
+     "claim": "Little sign that the schools had got worse",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:sae:ilrrev:v:75:y:2022:i:1:p:56-89",
+     "note": "Changes in school quality 'receive less empirical support'."
+    },
+    {
+     "claim": "Wrong choices: free school costs nothing; teachers' pay; families better off",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:sae:ilrrev:v:75:y:2022:i:1:p:56-89 ; https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": "None explains why boys left and girls did not."
+    },
+    {
+     "claim": "Context: by 2013 the drilling no longer favored workers without a diploma",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/economy/fracking-boom-spurring-high-school-drop-rates",
+     "note": ""
+    }
+   ]
+  },
+  "aecc52d18b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "843 acres; the city owns the park",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Central_Park",
+     "note": ""
+    },
+    {
+     "claim": "In 2005 New York magazine asked Jonathan Miller's firm; about $529 billion; 'wild guess'",
+     "result": "ok",
+     "source": "https://millersamuel.com/central-park-no-price-can-be-attached-to-the-center-of-the-universe-2",
+     "note": "$528,783,552,000. It is exactly $14,400 for each square foot of the 843 acres (worked out), so it prices the land as built on."
+    },
+    {
+     "claim": "The number is the worth of the park covered with buildings",
+     "result": "ok",
+     "source": "https://therealdeal.com/new-york/2005/12/19/imagine-central-park-on-the-real-estate-market",
+     "note": "'had it been developed into concrete canyons rather than a park' (search report; page not opened)."
+    },
+    {
+     "claim": "Key: what the city goes without by keeping it a park",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/eee/ecoser/v19y2016icp87-91.html",
+     "note": "Sutton and Anderson use about $500 billion as the park's market value 'as developable real estate'. Miller's sum is before the cost of building and the fall in value elsewhere, so it is a rough upper figure; 'a guess at' and the context allow for that."
+    },
+    {
+     "claim": "Wrong choice homes around it: a different number",
+     "result": "ok",
+     "source": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/about/press/CPC_PressKit_May2020.pdf",
+     "note": "The Conservancy puts that at about $26 billion."
+    },
+    {
+     "claim": "Wrong choices worth to walkers and money spent: not what Miller priced",
+     "result": "ok",
+     "source": "https://millersamuel.com/central-park-no-price-can-be-attached-to-the-center-of-the-universe-2",
+     "note": ""
+    },
+    {
+     "claim": "Context: years to sell; homes along the edge lose their view",
+     "result": "ok",
+     "source": "https://millersamuel.com/central-park-no-price-can-be-attached-to-the-center-of-the-universe-2",
+     "note": "'might take decades to absorb'."
+    }
+   ]
+  },
+  "4e7e2cbb69": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The plant needed about 5,000 tons of copper, which was desperately short; copper was wanted for ammunition",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Calutron ; https://vblgoldfix.substack.com/p/gold-is-money-silver-is-more",
+     "note": ""
+    },
+    {
+     "claim": "More than 14,000 tons of Treasury silver lent; nearly all returned (last in 1970, under 0.036 percent lost)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Calutron ; https://meetings-archive.aps.org/oss/2010/b1/7",
+     "note": ""
+    },
+    {
+     "claim": "Silver could do copper's job (11 parts for 10)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Calutron",
+     "note": ""
+    },
+    {
+     "claim": "Silver sold for many times as much",
+     "result": "ok",
+     "source": "https://search.library.wisc.edu/digital/A47FDW5A6Y2PTF8V/text/ADWSMLQMNKUTK68R ; https://time.com/archive/6771457/copper-no-retreat",
+     "note": "45 cents an ounce is about $6.56 a pound, against 12 cents for copper: about 55 times (worked out)."
+    },
+    {
+     "claim": "Key: copper would have cost the country more, since the war had other work for it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Calutron ; https://time.com/archive/6789039/mining-silver-in-uniform",
+     "note": "Holds because silver was left over: see the context check below."
+    },
+    {
+     "claim": "Wrong choice 'the shortage had driven its price up'",
+     "result": "ok",
+     "source": "https://time.com/archive/6771457/copper-no-retreat ; https://search.library.wisc.edu/digital/AVZLKWT7LNXCK39B/text/AXTAY5CWVZ6ZXM8S",
+     "note": "The government held copper at a ceiling of 12 cents a pound from 1941 on."
+    },
+    {
+     "claim": "Wrong choices on silver: the price tag; tied up for years",
+     "result": "ok",
+     "source": "https://time.com/archive/6789039/mining-silver-in-uniform",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'The silver would have gone on lying in its vault, so the country gave up almost nothing'",
+     "result": "uncertain",
+     "source": "https://time.com/archive/6789039/mining-silver-in-uniform ; https://search.library.wisc.edu/digital/AF7YXHQZFJLTFV8P/text/A7NLJEEN2MVCFB87",
+     "note": "Too sure. In October 1942 Time reported that over 40,000 tons from the same West Point vaults were to be lent to war plants, above all aluminum plants, also in place of copper. So this silver might have gone there. Yet the Treasury owned about 100,000 tons, and only about 31,000 (903 million ounces) had been lent to war plants by late 1944, so plenty lay idle and the key stands. Fix: 'The Treasury had far more silver than the war plants ever used, and most of it stayed in its vaults, so the country gave up almost nothing by lending some.'"
+    },
+    {
+     "claim": "Context: steel pennies in 1943, to save copper",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1943_steel_cent",
+     "note": ""
+    },
+    {
+     "claim": "Context: Kenneth Nichols, Daniel Bell and the ounces",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kenneth_Nichols ; https://en.wikipedia.org/wiki/Calutron",
+     "note": "Nichols asked for 6,000 tons at first; Bell said troy ounces."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every key and every wrong choice holds. The errors are two lines of context (Wieser's city, 'three ways') and one stem clause (fracking as new after 2006). Not opened: Real Deal, NBER and Britannica pages (refused), American Scientist (down; read in a reprint), Thaler's PDF (no readable text; read in a reprint). Seen only in search reports: the corn table, the silver and copper prices, the 903 million ounces, the 2004 Marcellus well, the 2018 and 2021 college sports news."
+}
