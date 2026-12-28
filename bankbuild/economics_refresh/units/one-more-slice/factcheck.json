@@ -1,0 +1,362 @@
+{
+ "unit": "one-more-slice",
+ "questions": {
+  "bafec3cd37": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: buyers can be trusted with the open stack because a second copy of the same paper is worth almost nothing to them",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/economy/why-are-newspapers-sold-in-ven ; https://highered.mheducation.com/sites/dl/free/0217511447/883727/mcconnell19_sample_ch06.pdf (search report)",
+     "note": ""
+    },
+    {
+     "claim": "The door of a newspaper box opened on the whole stack; a soda machine lets out one can; most customers took only one paper",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/economy/why-are-newspapers-sold-in-ven",
+     "note": "Frank: 'most customers observe that limit'."
+    },
+    {
+     "claim": "Such boxes were used in American cities for years and are now rare ('used to be sold')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Newspaper_vending_machine",
+     "note": "Over a million boxes by 1987; about 46% of single-copy sales in 1996, 20% in 2014, under 0.5% by 2025."
+    },
+    {
+     "claim": "Wrong: a newspaper is worth less to him than a can of soda; a newspaper costs so little that few would steal one",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/economy/why-are-newspapers-sold-in-ven",
+     "note": "The stem prices both at a dollar, and the published explanation is the worth of the second copy, not of the first."
+    },
+    {
+     "claim": "Wrong: a man who has paid for one feels bad about taking two",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/economy/why-are-newspapers-sold-in-ven",
+     "note": "Honesty would guard the soda as well, and the stem says that nobody would trust him with it. Frank argues from a dishonest buyer."
+    },
+    {
+     "claim": "Context: each further one is worth less than the one before; called diminishing marginal utility",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Marginalism.html",
+     "note": ""
+    }
+   ]
+  },
+  "6cc0c88f71": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Neuhauser and Lewicki, 1975, reckoned about $2,500 for each cancer found by all six tests and $47 million for each one found by the sixth",
+     "result": "ok",
+     "source": "https://sambaker.com/econ/classes/cbacea/ce.html ; https://scilit.com/publications/1b3248a3d6d2b4bbb03b63c543d31f99 (search report)",
+     "note": "This is truly what they published: $2,441 to about $2,500, and $47.1 million."
+    },
+    {
+     "claim": "The sixth test really came to $47 million for each cancer that it found (stem states it as a plain fact: 'worked out what that cost ... came to $47 million')",
+     "result": "error",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22sixth%20stool%20guaiac%20test%22%20AND%20AUTH:%22Burrows%22&format=json&resultType=core",
+     "note": "The sum was later shown to be wrong. Kaye Brown and Colin Burrows, 'The sixth stool guaiac test: $47 million that never was', Journal of Health Economics, 1990: 'The analysis is incorrect because of two fundamental errors.' Once these are corrected, their abstract says, the $47 million disappears, the cost of the last test is quite modest, and the Society's policy looks defensible. The writer's fact sheet does not mention this paper. The question rests on a figure that did not hold up. FIX: replace the case (see unit_notes for one with sources)."
+    },
+    {
+     "claim": "Key: 'the first ones found nearly all the cancers'; context: 'The first test found about eleven of every twelve cancers'",
+     "result": "error",
+     "source": "https://uspstf.ahrq.gov/uspstf/index.php/recommendation/colorectal-cancer-screening-2002 ; https://en.wikipedia.org/wiki/Stool_guaiac_test",
+     "note": "False of the real test. Eleven in twelve was the figure that the two economists put into their sum. The US Preventive Services Task Force (2002) puts a single test at about 40% of cancers, and that low rate is why three stools on different days are asked for. As it stands, a child learns that one stool test is nearly sure and that the repeats are waste: wrong, and bad health advice. If the case is kept at all, both the stem and the key must say 'by their count', and the context must say that the real test misses far more and that the sum was later shown to be wrong. That undoes the lesson, so a new case is better."
+    },
+    {
+     "claim": "Context: the sixth test found about one more in every 38 million people",
+     "result": "error",
+     "source": "worked out in Python from https://sambaker.com/econ/classes/cbacea/ce.html",
+     "note": "The sum is right inside the model (72 in 10,000 x 11/12 x (1/12)^5 = one in about 38 million), but it is a calculation from the wrong 11-in-12 figure, not something that the test 'found'."
+    },
+    {
+     "claim": "The American Cancer Society approved the six-test plan",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22sixth%20stool%20guaiac%20test%22%20AND%20AUTH:%22Burrows%22&format=json&resultType=core",
+     "note": "Brown and Burrows call it 'a colorectal cancer screening policy approved by the American Cancer Society'."
+    },
+    {
+     "claim": "Context: 'The Society later asked for fewer tests'",
+     "result": "uncertain",
+     "source": "https://sambaker.com/econ/classes/cbacea/ce.html",
+     "note": "Only a teacher's web page says so. No Society document was found, and later practice still asked for samples from three stools in a row. Cut it."
+    },
+    {
+     "claim": "Wrong choices: none at all; all six; more than six",
+     "result": "error",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22sixth%20stool%20guaiac%20test%22%20AND%20AUTH:%22Burrows%22&format=json&resultType=core",
+     "note": "With the sum corrected, 'Advise all six' is what Brown and Burrows found defensible, so a wrong choice is arguably the true answer about the world."
+    }
+   ]
+  },
+  "7a5212ee19": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: past about 209 pounds the next pound costs more than the corn it adds",
+     "result": "ok",
+     "source": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/adjust-nitrogen-rate-to-maximize-profit-in-corn-updated",
+     "note": "'Beyond that rate of N, profit declines because the cost of N is more than the value of additional grain produced.'"
+    },
+    {
+     "claim": "Most corn at about 254 pounds an acre in one part of Indiana; best-paying rate 209 with nitrogen at $1 and corn at $6.50",
+     "result": "ok",
+     "source": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/adjust-nitrogen-rate-to-maximize-profit-in-corn-updated",
+     "note": "Northeast and east-central Indiana, 37 field-scale trials, corn after soybeans. The article's text gives 209 for exactly these prices."
+    },
+    {
+     "claim": "Purdue scientists tested it on farms in Indiana",
+     "result": "ok",
+     "source": "https://www.agry.purdue.edu/Ext/corn/news/timeless/NitrogenMgmt.pdf (search report)",
+     "note": "About 60% of the trials were on farmers' fields and the rest at Purdue's own research farms."
+    },
+    {
+     "claim": "Wrong: the next pound would add no corn; the whole crop would lose money; the price of corn would fall",
+     "result": "ok",
+     "source": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/adjust-nitrogen-rate-to-maximize-profit-in-corn-updated",
+     "note": "Corn still rises up to 254. 45 more pounds is $45 an acre, small beside a crop worth over $1,000 an acre at $6.50. One farm's 1 to 2 percent more does not move the price."
+    },
+    {
+     "claim": "Context: from 209 to 254 the crop grows only 1 or 2 percent, worth less than the nitrogen; this is called diminishing returns",
+     "result": "ok",
+     "source": "https://extension.entm.purdue.edu/newsletters/pestandcrop/article/adjust-nitrogen-rate-to-maximize-profit-in-corn-updated ; https://grokipedia.com/page/Diminishing_returns",
+     "note": "Checked: 1 to 2 percent of about 200 bushels is 2 to 4 bushels, or $13 to $26, against $45 of nitrogen. The article itself names the Law of Diminishing Returns."
+    }
+   ]
+  },
+  "74f7ca5f3b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Red Lobster, 2003, all the snow crab a diner wanted for $22.99",
+     "result": "ok",
+     "source": "https://restaurantbusinessonline.com/financing/how-red-lobster-got-over-its-head ; https://mashed.com/416019/what-really-happened-to-red-lobsters-endless-snow-crab-promotion",
+     "note": ""
+    },
+    {
+     "claim": "It lost more than $3 million in seven weeks",
+     "result": "ok",
+     "source": "https://abc7ny.com/post/is-red-lobster-closing-2024-bankruptcy-endless-shrimp-locations/14819751/ ; https://www.chowhound.com/1858061/red-lobster-financial-loss-endless-crab",
+     "note": "$3.3 million."
+    },
+    {
+     "claim": "Quotation: 'It wasn't the second helping, it was the third that hurt,' Joe Lee, head of the parent firm",
+     "result": "ok",
+     "source": "https://theweek.com/speedreads/567777/endless-crab-could-have-bankrupted-red-lobster ; https://mashed.com/416019/what-really-happened-to-red-lobsters-endless-snow-crab-promotion",
+     "note": "Said to investors; Lee was chief executive of Darden Restaurants. Dick Rivera added 'And the fourth', which bears out the context's fourth helping."
+    },
+    {
+     "claim": "Key: with the next plate free, go on until another is not wanted even as a gift; the three others stop too soon or count spent money",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Topics/College/margins.html ; https://en.wikipedia.org/wiki/Sunk_cost",
+     "note": "Each wrong choice breaks the rule: the $22.99 is gone; a plate enjoyed less is still enjoyed; he does not have to pay for each."
+    }
+   ]
+  },
+  "fd66e4f1d4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the 75,000 were the members who used the service most often",
+     "result": "ok",
+     "source": "https://www.ftc.gov/system/files/documents/cases/192_3000_-_moviepass_complaint.pdf (search report) ; https://en.wikipedia.org/wiki/MoviePass",
+     "note": "Complaint: 'the 75,000 subscribers who used the service most frequently'."
+    },
+    {
+     "claim": "August 2017, $9.95 a month, one film a day in most theaters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/MoviePass ; https://en.wikipedia.org/wiki/MoviePass",
+     "note": "The company claimed 91% of US theaters."
+    },
+    {
+     "claim": "MoviePass paid theaters the full price of each ticket; the average was about nine dollars",
+     "result": "ok",
+     "source": "https://fortune.com/2017/08/15/moviepass-movie-ticket-subscriptions-10/ ; https://www.hollywoodreporter.com/movies/movie-news/average-price-a-movie-ticket-soars-897-2017-1075458 (search report)",
+     "note": "$8.97 in 2017."
+    },
+    {
+     "claim": "More than three million members within a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/MoviePass",
+     "note": "June 2018."
+    },
+    {
+     "claim": "In 2018 passwords were made useless on a false claim of suspicious activity or fraud, as the Federal Trade Commission later said",
+     "result": "ok",
+     "source": "https://www.ftc.gov/news-events/news/press-releases/2021/06/operators-moviepass-subscription-service-agree-settle-ftc-allegations-they-limited-usage-failed",
+     "note": "An allegation that was settled in 2021; 'the Commission later said' is fair. The complaint's word is 'invalidated'."
+    },
+    {
+     "claim": "Wrong: longest members; hardly ever went; cheapest theaters",
+     "result": "ok",
+     "source": "https://www.ftc.gov/system/files/documents/cases/192_3000_-_moviepass_complaint.pdf (search report)",
+     "note": "The only test named is how often they used it."
+    },
+    {
+     "claim": "Context: closed in 2019; its owner went bankrupt the next year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/MoviePass ; https://en.wikipedia.org/wiki/MoviePass",
+     "note": "September 14, 2019, and January 28, 2020. True as stated. The name came back under a founder in 2022 on another plan; no change needed."
+    }
+   ]
+  },
+  "63aa9c3a80": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "American Airlines, January 1966, ages 12 to 21, half fare, no seat kept, others board first",
+     "result": "ok",
+     "source": "https://digital.lib.ku.edu/islandora/object/ku-udk%3A70422/datastream/OCR/download ; https://time.com/archive/6629006/airlines-alls-fare",
+     "note": "The ad says '12 through 21'. Time, February 25, 1966, says that it began the month before and that American pioneered it."
+    },
+    {
+     "claim": "Key: the flight would have cost nearly as much without the boy",
+     "result": "ok",
+     "source": "https://transportgeography.org/contents/chapter5/air-transport/airline-operating-costs/",
+     "note": "'the marginal costs of taking an extra passenger are very small.'"
+    },
+    {
+     "claim": "Wrong: could have sold his seat for $40; paid less than his seat costs; the others made up the $10",
+     "result": "ok",
+     "source": "https://transportgeography.org/contents/chapter5/air-transport/airline-operating-costs/",
+     "note": "The seat was still empty after all had boarded; $30 is the average, not what one more adds; there was no $10 loss to make up."
+    },
+    {
+     "claim": "Context: same pilots, nearly the same fuel; he waited so that he never took a seat from a full-fare passenger",
+     "result": "ok",
+     "source": "https://digital.lib.ku.edu/islandora/object/ku-udk%3A70422/datastream/OCR/download",
+     "note": "The $20, $30 and $40 are marked as supposed ('Say that')."
+    }
+   ]
+  },
+  "b91359f77d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "George Stigler won the Nobel Prize in economics in 1982",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/George_Stigler",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'If you never miss the plane, you're spending too much time in airports', put down to Stigler",
+     "result": "ok",
+     "source": "https://barrypopik.com/blog/if_youve_never_missed_a_plane ; Jordan Ellenberg, How Not to Be Wrong (2014), search report",
+     "note": "No writing or speech by Stigler himself has been found for it. The wording varies, and the saying is also given to Robert Lucas (1999) and Robert Hall. The stem's 'is said to have liked this line' is the right hedge and must stay."
+    },
+    {
+     "claim": "Key: making sure of every plane takes more hours than a rare miss would",
+     "result": "ok",
+     "source": "https://www.goodreads.com/notes/22065307-how-not-to-be-wrong/52577995-hisham-mannaa/4b666310-249b-4eaf-822d-d4a299081251 (search report) ; https://www.econlib.org/library/Columns/y2016/Hendersonmargin.html",
+     "note": "Ellenberg explains it the same way: the best plan leaves some chance of missing the plane."
+    },
+    {
+     "claim": "Wrong: airports make people come too early; frequent flyers are bound to miss one; a busy man's hours are worth more than a ticket",
+     "result": "ok",
+     "source": "https://barrypopik.com/blog/if_youve_never_missed_a_plane",
+     "note": "None is what the line is used to mean in any version found."
+    }
+   ]
+  },
+  "2810dfe61b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "March 1974: the government told Parliament that none of the development cost would be recovered",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1974/mar/18/concorde-aircraft",
+     "note": "Tony Benn, March 18: 'None of these development costs will be recovered.'"
+    },
+    {
+     "claim": "Finishing the work and 16 planes would cost hundreds of millions of pounds more than they would bring in; two airlines had ordered nine",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1974/mar/18/concorde-aircraft",
+     "note": "130 million still to spend on development and 200 to 225 million that 'could be lost' on 16 planes: 330 to 355 million. British Airways and Air France had ordered nine."
+    },
+    {
+     "claim": "In July 1974 the two countries agreed to finish the 16",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1974/jul/31/concorde",
+     "note": "'the 16 aircraft already in production should go ahead'."
+    },
+    {
+     "claim": "Key: money already spent should count for nothing; quotation from Lord Thomas, 'to end up with nothing at all to show'",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/lords/1974/apr/10/the-concorde-project ; https://en.wikipedia.org/wiki/Sunk_cost",
+     "note": "Lord Thomas, April 10, 1974, on the 'multi-million pounds' already spent."
+    },
+    {
+     "claim": "Wrong: France might ask for a huge sum if Britain alone pulled out",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1974/mar/25/concorde",
+     "note": "Mr. Pattie: 'the possibly huge sums of money that might be demanded by the French Government in compensation'. A cost still to come, so it counts."
+    },
+    {
+     "claim": "Wrong: Britain would lose its lead; other airlines might still order",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/lords/1974/apr/10/the-concorde-project",
+     "note": "Earl Ferrers: 'drop our lead in one sphere of the world's activities'. Hopes of more sales were raised in the same debate (Lord Kinnoull, leasing; the claim that no airline wants it is wrong). Both look ahead, so they count."
+    },
+    {
+     "claim": "Twice the speed of sound; no other airline ever bought one; the name Concorde fallacy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Concorde ; https://en.wikipedia.org/wiki/Sunk_cost",
+     "note": "Cruise at Mach 2.02. Braniff and Singapore Airlines flew it for a time in partnership and bought none."
+    }
+   ]
+  },
+  "f90b2ed6f3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Arkes and Blumer, 1985: $100 Michigan, $50 Wisconsin, Wisconsin the more enjoyable, same weekend, too late to sell or return",
+     "result": "ok",
+     "source": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf (search report; the site did not answer when opened) ; https://esteem.nd.edu/news/entrepreneurial-fallacies-sunk-cost/",
+     "note": ""
+    },
+    {
+     "claim": "61 people, more than half chose Michigan",
+     "result": "ok",
+     "source": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf (search report)",
+     "note": "33 Michigan and 28 Wisconsin: 54 percent."
+    },
+    {
+     "claim": "Key: the friend's $80 is still to come and turns on the choice; the other three change only what is past",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sunk_cost",
+     "note": "The change lifts 'too late to sell' for one trip, and the stem allows that ('one thing in the case were different')."
+    },
+    {
+     "claim": "Context: people hate to feel wasteful, Arkes and Blumer said",
+     "result": "ok",
+     "source": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf (search report)",
+     "note": "The paper rests the effect on 'the desire not to appear wasteful'. 'Appear' is nearer to their words than 'feel': 'People hate to look wasteful'. Optional."
+    }
+   ]
+  },
+  "ae227f61ab": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: finish, since $20 million more brings $50 million",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sunk_cost",
+     "note": "Same shape as the page's factory case. A made-up company, and no real one is named."
+    },
+    {
+     "claim": "Sums: stop, 80 lost; finish, 80 + 20 - 50 = 50 lost; with a buyer at 10, finish 90 lost and stop 80 lost",
+     "result": "ok",
+     "source": "worked out in Python",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: only half of what it cost; $80 million wasted if they stop; no more money into a mistake",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sunk_cost",
+     "note": "The first is true as a sum and no reason to stop; the second counts money that is gone either way; the third ignores what the next $20 million brings."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error of substance: the sixth cancer test. Neuhauser and Lewicki did publish the $47 million, but Brown and Burrows (Journal of Health Economics, 1990, 'The sixth stool guaiac test: $47 million that never was') showed that the sum was wrong, and the real test finds about 40% of cancers at one go, not eleven in twelve. Only the abstract of the 1990 paper could be read, and it does not name the two errors. Replacement case that keeps the lesson (the total looks fine, the last step does not): the waste dump near Kingston, New Hampshire, United States v. Ottati & Goss (First Circuit, 1990, opinion by Stephen Breyer, later on the Supreme Court). The opinion says that the last step of the cleanup would cost 'an additional $9.3 million' and weighs a child eating the dirt on 70 days a year against 245 (https://law.resource.org/pub/us/case/reporter/F2/900/900.F2d.429.89-1065.89-1063.html). A summary of Breyer's later account adds that no children played there, because it was a swamp (https://flum.blogspot.com/1997/07/supreme-court-judge-steven-breyer.html; second hand, so find Breyer's own text in 'Breaking the Vicious Circle', 1993, before keying it). lead_notes.md lists the sixth cancer test among this unit's cases; that line will need changing if the question is replaced."
+}
