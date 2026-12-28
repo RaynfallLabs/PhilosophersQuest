@@ -33,42 +33,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nobody in the stem stops work, so the answer comes from nowhere and raises the real question, while cash for France and new mines still fit. Say: 'The German government called on the miners and railwaymen of the Ruhr to do no work for the invaders.'"
-  }
- },
- "8585043142": {
-  "first": {
-   "question": "Adolf Hitler tried to seize Munich in November 1923, in the Beer Hall Putsch. He failed, and in prison he dictated Mein Kampf, a book of his hatred of the Jews and his plan to take land in the east. His party won fewer than 3 votes in 100 in 1928, when times were good. In July 1932, with more than 5 million Germans out of work, it won 37 in 100. Two economists from Vienna, Ludwig von Mises and Friedrich Hayek, had explained why good times built in such a way must end in a slump. What had Germany's good years been built on?",
-   "answer": "Cheap loans from American banks",
-   "choices": [
-    "Cheap loans from American banks",
-    "Paper marks from the Reichsbank",
-    "Loans raised by the League of Nations",
-    "Secret orders for guns and ships"
-   ],
-   "context": "American banks had lent heavily to Germany's cities, states and firms until 1928, and then the loans dried up. Credit made too cheap starts work that cannot be finished, as Mises and Hayek had explained, and the boom breaks when the credit fails. Hitler never won a majority in a free vote, and he lost two million votes in November 1932. Once in power he told owners what to make, what to pay and what to charge. \"There are, however, no longer entrepreneurs, but only shop managers,\" Mises wrote of them. Mussolini boasted in 1934 that three-quarters of Italy's economy was in the hands of the state."
   },
-  "first_hash": "25c00a642b",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "25c00a642b",
-    "was": {
-     "question": "Adolf Hitler tried to seize Munich in November 1923, in the Beer Hall Putsch. He failed, and in prison he dictated Mein Kampf, a book of his hatred of the Jews and his plan to take land in the east. His party won fewer than 3 votes in 100 in 1928, when times were good. In July 1932, with more than 5 million Germans out of work, it won 37 in 100. Two economists from Vienna, Ludwig von Mises and Friedrich Hayek, had explained why good times built in such a way must end in a slump. What had Germany's good years been built on?",
-     "answer": "Cheap loans from American banks",
-     "choices": [
-      "Cheap loans from American banks",
-      "Paper marks from the Reichsbank",
-      "Loans raised by the League of Nations",
-      "Secret orders for guns and ships"
-     ],
-     "context": "American banks had lent heavily to Germany's cities, states and firms until 1928, and then the loans dried up. Credit made too cheap starts work that cannot be finished, as Mises and Hayek had explained, and the boom breaks when the credit fails. Hitler never won a majority in a free vote, and he lost two million votes in November 1932. Once in power he told owners what to make, what to pay and what to charge. \"There are, however, no longer entrepreneurs, but only shop managers,\" Mises wrote of them. Mussolini boasted in 1934 that three-quarters of Italy's economy was in the hands of the state."
-    },
-    "why": "'Good times built in such a way' pointed at something that was never told. The two economists' reason is in the stem now, and the question asks who had lent the money: the same fact, with the key cut to the lender. The rivals that the reason kills (paper marks, secret arms) are replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The words such a way point at something that has not been told, and the two economists' reason is never given. Say it in a sentence, for example: cheap credit starts more building than people's savings can carry, and it stops when the lending stops. The putsch and Mein Kampf could make room for it."
+  "check": {
+   "of": "abeac4258958",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "Cuno's stop to deliveries, the call to passive resistance and the wages paid to the idle check. No war was fought and no soldiers were sent.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuno_strikes",
+    "https://www.historisches-lexikon-bayerns.de/Lexikon/EN:Inflation,_1914-1923",
+    "https://www.ebsco.com/research-starters/military-history-and-science/france-occupies-ruhr"
+   ]
   }
  },
  "ce40979607": {
@@ -105,6 +81,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Frick's answer was a change in the parliament's own rules. Without that, dragging the members in by force, or filling the jailed Communists' seats, fits men who had just jailed thousands."
+  },
+  "check": {
+   "of": "811f00fd2f37",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "432 of 647, the 201 seats and 15 more, the changed rule and the parties that voted for it all check; Frick asked for it in the cabinet of March 20.",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Erm%C3%A4chtigungsgesetz_vom_24._M%C3%A4rz_1933",
+    "https://en.wikipedia.org/wiki/Enabling_Act_of_1933",
+    "https://phdn.org/archives/holocaust-history.org/works/imt/imtnew/02/htm/t189.htm"
+   ]
   }
  },
  "576419d29c": {
@@ -141,6 +129,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Rust changed the school week to do it, or that the other pupils had to sit in class meanwhile. Free uniforms and free trips fit 'a reason to choose it'; only the minister's title leans toward school hours."
+  },
+  "check": {
+   "of": "46368e1e0755",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "Schirach's decree of June 1934, Rust's part, the free Saturday and its end in December 1936 check.",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Staatsjugendtag",
+    "https://history.state.gov/historicaldocuments/frus1935v02/d293"
+   ]
   }
  },
  "c1ade92b9b": {
@@ -177,6 +176,83 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Hitler's government did not want a quarrel with other governments that night. Veterans of the World War fit 'even if they are Jews' just as well, and a reader who knows that veterans were let off some early Nazi laws would choose them with good reason."
+  },
+  "check": {
+   "of": "9f8084c40822",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "Read against the telegram: the police were not to prevent the 'demonstrations' while the rules were kept, so the key is exact. The Pitt copy prints 1:29; Yad Vashem and the others have 1:20, as the stem does.",
+   "sources": [
+    "https://sites.pitt.edu/~syd/po.html",
+    "https://www.facinghistory.org/resource-library/nazi-telegram-instructions-kristallnacht-november-10-1938",
+    "https://collections.yadvashem.org/en/about/o1993",
+    "https://en.wikipedia.org/wiki/Kristallnacht"
+   ]
+  }
+ },
+ "bb94684316": {
+  "first": {
+   "question": "Adolf Hitler tried to seize Munich in November 1923, in the Beer Hall Putsch. He failed, and in prison he dictated Mein Kampf, a book of his hatred of the Jews and his plan to take land in the east. His party won fewer than 3 votes in 100 in 1928, when times were good. In July 1932, with more than 5 million Germans out of work, it won 37 in 100. Two economists from Vienna, Ludwig von Mises and Friedrich Hayek, had explained why good times built in such a way must end in a slump. What had Germany's good years been built on?",
+   "answer": "Cheap loans from American banks",
+   "choices": [
+    "Cheap loans from American banks",
+    "Paper marks from the Reichsbank",
+    "Loans raised by the League of Nations",
+    "Secret orders for guns and ships"
+   ],
+   "context": "American banks had lent heavily to Germany's cities, states and firms until 1928, and then the loans dried up. Credit made too cheap starts work that cannot be finished, as Mises and Hayek had explained, and the boom breaks when the credit fails. Hitler never won a majority in a free vote, and he lost two million votes in November 1932. Once in power he told owners what to make, what to pay and what to charge. \"There are, however, no longer entrepreneurs, but only shop managers,\" Mises wrote of them. Mussolini boasted in 1934 that three-quarters of Italy's economy was in the hands of the state."
+  },
+  "first_hash": "25c00a642b",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "25c00a642b",
+    "was": {
+     "question": "Adolf Hitler tried to seize Munich in November 1923, in the Beer Hall Putsch. He failed, and in prison he dictated Mein Kampf, a book of his hatred of the Jews and his plan to take land in the east. His party won fewer than 3 votes in 100 in 1928, when times were good. In July 1932, with more than 5 million Germans out of work, it won 37 in 100. Two economists from Vienna, Ludwig von Mises and Friedrich Hayek, had explained why good times built in such a way must end in a slump. What had Germany's good years been built on?",
+     "answer": "Cheap loans from American banks",
+     "choices": [
+      "Cheap loans from American banks",
+      "Paper marks from the Reichsbank",
+      "Loans raised by the League of Nations",
+      "Secret orders for guns and ships"
+     ],
+     "context": "American banks had lent heavily to Germany's cities, states and firms until 1928, and then the loans dried up. Credit made too cheap starts work that cannot be finished, as Mises and Hayek had explained, and the boom breaks when the credit fails. Hitler never won a majority in a free vote, and he lost two million votes in November 1932. Once in power he told owners what to make, what to pay and what to charge. \"There are, however, no longer entrepreneurs, but only shop managers,\" Mises wrote of them. Mussolini boasted in 1934 that three-quarters of Italy's economy was in the hands of the state."
+    },
+    "why": "'Good times built in such a way' pointed at something that was never told. The two economists' reason is in the stem now, and the question asks who had lent the money: the same fact, with the key cut to the lender. The rivals that the reason kills (paper marks, secret arms) are replaced."
+   },
+   {
+    "round": "p19",
+    "from": "8585043142",
+    "was": {
+     "question": "Few Germans wanted Adolf Hitler while times were good. He had failed to seize Munich in the Beer Hall Putsch of 1923, and in prison he had dictated Mein Kampf, a book of his hatred of the Jews. In 1928 his party won fewer than 3 votes in 100. Then the good years ended. By July 1932 more than 5 million Germans were out of work, and his party won 37 votes in 100. Two economists from Vienna, Ludwig von Mises and Friedrich Hayek, had explained why good years of this kind must end. Cheap credit starts more factories and buildings than people's savings can finish, and when the lending slows, the work stops. Germany had been living on such credit since 1924. Who had lent it most of that money?",
+     "answer": "American banks",
+     "choices": [
+      "American banks",
+      "The League of Nations",
+      "German families",
+      "German steel firms"
+     ],
+     "context": "American banks had lent heavily to Germany's cities, states and firms until 1928, and then the loans dried up. The great inflation of 1923 had eaten the savings of German families. Hitler never won a majority in a free vote, and he lost two million votes in November 1932. Once in power he told owners what to make, what to pay and what to charge. \"There are, however, no longer entrepreneurs, but only shop managers,\" Mises wrote of them. Mussolini boasted in 1934 that three-quarters of Italy's economy was in the hands of the state."
+    },
+    "why": "most holds for long loans only (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The words such a way point at something that has not been told, and the two economists' reason is never given. Say it in a sentence, for example: cheap credit starts more building than people's savings can carry, and it stops when the lending stops. The putsch and Mein Kampf could make room for it."
+  },
+  "check": {
+   "of": "e8f30a2c1f5e",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Most of that money' is safe only for the long-term loans: Americans took about 69 percent of those floated abroad in 1924-28 (Statistisches Jahrbuch 1932, p. 344), but were owed about 41 percent of all Germany's foreign debt, short loans included, in February 1933 (Jahrbuch 1933, p. 496). Better: 'Who had lent it more of that money than anyone else?' The key stands either way.",
+   "sources": [
+    "https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514401303_1932/pdf/514401303_0388.pdf",
+    "https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514401303_1933/pdf/514401303_0540.pdf",
+    "https://history.state.gov/milestones/1921-1936/dawes"
+   ]
   }
  }
 }

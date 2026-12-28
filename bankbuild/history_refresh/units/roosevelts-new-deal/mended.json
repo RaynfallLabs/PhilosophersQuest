@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the code set the lowest price that a shop could ask, 40 cents to press a suit, and why (Johnson's men thought that falling prices were ruining trade). As told, paying the helper too little fits as well, and a reader expects price laws to forbid high prices."
+  },
+  "check": {
+   "of": "5dc7b7c04fea",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Most codes put a floor under prices' checks (almost 80 percent), and so does the reasoning from low prices to low wages.",
+   "sources": [
+    "https://eh.net/encyclopedia/the-national-recovery-administration/",
+    "https://www.deseret.com/2010/9/16/20141059/george-f-will-new-deal-recovery-pressed-for-market-uniformity/",
+    "https://paperspast.natlib.govt.nz/newspapers/NEM19340423.2.94"
+   ]
   }
  },
  "0c469de93d": {
@@ -69,6 +81,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say where the codes came from: the trades wrote them, and the president's signature gave them the force of law. A word on why sales within one state matter (Congress rules trade between states) would help, and 'kosher' draws the reader to the religion choice."
+  },
+  "check": {
+   "of": "05c9e56879bd",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "The code's law-making by the president's signature, the two grounds and the nine votes all check. The three new wrong choices are no ground of the opinion.",
+   "sources": [
+    "https://www.law.cornell.edu/supremecourt/text/295/495",
+    "https://en.wikipedia.org/wiki/A.L.A._Schechter_Poultry_Corp._v._United_States",
+    "https://grokipedia.com/page/National_Recovery_Administration"
+   ]
   }
  },
  "3852b179a3": {
@@ -105,6 +129,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem's own facts point to 'struck down laws that voters wanted'. Say that everyone could see he wanted justices who would let his laws stand, but that he did not say so that day: his message spoke only of how well the courts were getting through their work."
+  },
+  "check": {
+   "of": "ca87b22b55e1",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "Read against the message itself: it speaks of delay, of a heavy load on the Supreme Court and of aged judges who cannot see their own infirmities, and says nothing of clerks, summer rests or small cases.",
+   "sources": [
+    "https://www.presidency.ucsb.edu/documents/message-congress-the-reorganization-the-judicial-branch-the-government"
+   ]
   }
  },
  "f5b67f6872": {
@@ -141,42 +175,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what Washington had been doing: new laws on taxes, unions and business every year, with more promised. With no word of that, 'buyers had too little money' is the natural reason not to build a plant when factories are making a third less."
-  }
- },
- "a24b25f980": {
-  "first": {
-   "question": "Henry Morgenthau Jr., Roosevelt's secretary of the Treasury, met two congressmen in private on May 9, 1939. \"We are spending more than we have ever spent before and it does not work,\" he said, and he told them that there was \"just as much unemployment as when we started.\" Economists later tried to count the jobless of those years. For 1938 Stanley Lebergott found that 19 of every 100 workers had no job. Michael Darby went over the same years in 1976 and got 12.5. Whom did Lebergott and Darby count differently?",
-   "answer": "People in jobs made by the government",
-   "choices": [
-    "People in jobs made by the government",
-    "People on pensions from the government",
-    "People who worked a few days a week",
-    "People who had given up looking for work"
-   ],
-   "context": "Lebergott followed the census and counted a man on a relief job, such as one with the Works Progress Administration, as out of work. Darby counted him as employed. In 1929 only 3.2 percent had no job. The share in 1938 was about six times that by Lebergott's count and four times by Darby's. For 1933, the worst year, Lebergott has 24.9 percent and Darby 20.6. Morgenthau's words are in the record of the meeting that he kept with his diary. The congressmen were Robert Doughton and Jere Cooper, who handled the House's tax bills. \"And an enormous debt to boot!\" Doughton said, and Morgenthau said it after him. What frightened people most, he told them, was that the budget was out of balance and the country could not see an end to it."
   },
-  "first_hash": "b370312667",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "b370312667",
-    "was": {
-     "question": "Henry Morgenthau Jr., Roosevelt's secretary of the Treasury, met two congressmen in private on May 9, 1939. \"We are spending more than we have ever spent before and it does not work,\" he said, and he told them that there was \"just as much unemployment as when we started.\" Economists later tried to count the jobless of those years. For 1938 Stanley Lebergott found that 19 of every 100 workers had no job. Michael Darby went over the same years in 1976 and got 12.5. Whom did Lebergott and Darby count differently?",
-     "answer": "People in jobs made by the government",
-     "choices": [
-      "People in jobs made by the government",
-      "People on pensions from the government",
-      "People who worked a few days a week",
-      "People who had given up looking for work"
-     ],
-     "context": "Lebergott followed the census and counted a man on a relief job, such as one with the Works Progress Administration, as out of work. Darby counted him as employed. In 1929 only 3.2 percent had no job. The share in 1938 was about six times that by Lebergott's count and four times by Darby's. For 1933, the worst year, Lebergott has 24.9 percent and Darby 20.6. Morgenthau's words are in the record of the meeting that he kept with his diary. The congressmen were Robert Doughton and Jere Cooper, who handled the House's tax bills. \"And an enormous debt to boot!\" Doughton said, and Morgenthau said it after him. What frightened people most, he told them, was that the budget was out of balance and the country could not see an end to it."
-    },
-    "why": "The relief jobs were never mentioned, so part-time workers and people who had given up fitted as well. The stem now tells of the millions in relief jobs and how far apart the counts are, which is about the same number. The key says the same fact in other words; a choice that was dead (pensioners) is replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that Roosevelt's government had put millions to work on relief projects such as roads and parks. Then ask how each man counted them. Part-time workers and people who had given up looking fit the present stem as well, and are what people quarrel over today."
+  "check": {
+   "of": "78de906b5ae8",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "Du Pont's words are about not knowing what taxes, labor law and money will be; the three new wrong choices are not in them.",
+   "sources": [
+    "https://www.independent.org/article/2008/12/06/regime-uncertainty-in-1937-and-2008/",
+    "https://fee.org/articles/regime-uncertainty-then-and-now/",
+    "https://wiki.mises.org/wiki/Regime_uncertainty"
+   ]
   }
  },
  "69a87777e1": {
@@ -213,6 +223,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the New Deal was President Roosevelt's program in the United States and that the codes were part of it, and give the year by which the two men reckoned that the country should have been well again. Three years fits the stem as well as seven, and no school teaches the number."
+  },
+  "check": {
+   "of": "149c65ba08d6",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "1936 against 1943, and the law of 1935 that strengthened unions, are the two men's own account; the question asks what they said.",
+   "sources": [
+    "https://reason.com/2009/01/27/a-newer-deal/",
+    "https://www.banking.senate.gov/download/033109ohanian-testimony&download=1",
+    "https://www.minneapolisfed.org/research/wp/wp597.pdf"
+   ]
   }
  },
  "048866590a": {
@@ -249,6 +271,81 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the dates: he was told his limit in the summer of 1940 and sowed that fall, and only in May 1941, with the wheat nearly ripe, did Congress act. As told, a limit set after planting, a lower limit than his neighbors' or too large a penalty would each be unfair."
+  },
+  "check": {
+   "of": "433280f5de75",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "Checked in both opinions: notice in July 1940, 23 acres sown that fall, 239 bushels at 49 cents, $1.16 a bushel, and a lower court that held the raised penalty retroactive.",
+   "sources": [
+    "https://www.law.cornell.edu/supremecourt/text/317/111",
+    "https://static.case.law/f-supp/43/html/1017-01.html"
+   ]
+  }
+ },
+ "a24b25f980": {
+  "first": {
+   "question": "Henry Morgenthau Jr., Roosevelt's secretary of the Treasury, met two congressmen in private on May 9, 1939. \"We are spending more than we have ever spent before and it does not work,\" he said, and he told them that there was \"just as much unemployment as when we started.\" Economists later tried to count the jobless of those years. For 1938 Stanley Lebergott found that 19 of every 100 workers had no job. Michael Darby went over the same years in 1976 and got 12.5. Whom did Lebergott and Darby count differently?",
+   "answer": "People in jobs made by the government",
+   "choices": [
+    "People in jobs made by the government",
+    "People on pensions from the government",
+    "People who worked a few days a week",
+    "People who had given up looking for work"
+   ],
+   "context": "Lebergott followed the census and counted a man on a relief job, such as one with the Works Progress Administration, as out of work. Darby counted him as employed. In 1929 only 3.2 percent had no job. The share in 1938 was about six times that by Lebergott's count and four times by Darby's. For 1933, the worst year, Lebergott has 24.9 percent and Darby 20.6. Morgenthau's words are in the record of the meeting that he kept with his diary. The congressmen were Robert Doughton and Jere Cooper, who handled the House's tax bills. \"And an enormous debt to boot!\" Doughton said, and Morgenthau said it after him. What frightened people most, he told them, was that the budget was out of balance and the country could not see an end to it."
+  },
+  "first_hash": "b370312667",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b370312667",
+    "was": {
+     "question": "Henry Morgenthau Jr., Roosevelt's secretary of the Treasury, met two congressmen in private on May 9, 1939. \"We are spending more than we have ever spent before and it does not work,\" he said, and he told them that there was \"just as much unemployment as when we started.\" Economists later tried to count the jobless of those years. For 1938 Stanley Lebergott found that 19 of every 100 workers had no job. Michael Darby went over the same years in 1976 and got 12.5. Whom did Lebergott and Darby count differently?",
+     "answer": "People in jobs made by the government",
+     "choices": [
+      "People in jobs made by the government",
+      "People on pensions from the government",
+      "People who worked a few days a week",
+      "People who had given up looking for work"
+     ],
+     "context": "Lebergott followed the census and counted a man on a relief job, such as one with the Works Progress Administration, as out of work. Darby counted him as employed. In 1929 only 3.2 percent had no job. The share in 1938 was about six times that by Lebergott's count and four times by Darby's. For 1933, the worst year, Lebergott has 24.9 percent and Darby 20.6. Morgenthau's words are in the record of the meeting that he kept with his diary. The congressmen were Robert Doughton and Jere Cooper, who handled the House's tax bills. \"And an enormous debt to boot!\" Doughton said, and Morgenthau said it after him. What frightened people most, he told them, was that the budget was out of balance and the country could not see an end to it."
+    },
+    "why": "The relief jobs were never mentioned, so part-time workers and people who had given up fitted as well. The stem now tells of the millions in relief jobs and how far apart the counts are, which is about the same number. The key says the same fact in other words; a choice that was dead (pensioners) is replaced."
+   },
+   {
+    "round": "p19",
+    "from": "a24b25f980",
+    "was": {
+     "question": "Henry Morgenthau Jr., Roosevelt's secretary of the Treasury, met two congressmen in private on May 9, 1939. \"We are spending more than we have ever spent before and it does not work,\" he said. Part of the money had gone to give work to people who had none. In the fall of 1938 the Works Progress Administration alone was paying 3.3 million of them to build roads, bridges and schools. These were called relief jobs. Economists later tried to count the jobless of those years. For 1938 Stanley Lebergott found that 19 of every 100 workers had no job. Michael Darby went over the same years in 1976 and got 12.5. In some years their counts are as much as three and a half million people apart. What did the two men disagree about?",
+     "answer": "Whether a relief job counted as a job",
+     "choices": [
+      "Whether a relief job counted as a job",
+      "Whether a few days' work a week counted as a job",
+      "Whether work on a family's farm counted as a job",
+      "Whether people who had given up looking were jobless"
+     ],
+     "context": "Lebergott wanted to know how many people had no regular work, so he counted those in relief jobs as jobless. Darby counted them as employed. That is the one difference between them. In 1929 only 3.2 percent had no job. The share in 1938 was about six times that by Lebergott's count and four times by Darby's. For 1933, the worst year, Lebergott has 24.9 percent and Darby 20.6. Morgenthau also said that there was \"just as much unemployment as when we started.\" His words are in the record of the meeting that he kept with his diary. \"And an enormous debt to boot!\" said Congressman Robert Doughton, and Morgenthau said it after him."
+    },
+    "why": "the key alone had the stem's words (checker); (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Roosevelt's government had put millions to work on relief projects such as roads and parks. Then ask how each man counted them. Part-time workers and people who had given up looking fit the present stem as well, and are what people quarrel over today."
+  },
+  "check": {
+   "of": "df50e75a587a",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "WPA peak of 3.33 million in November 1938 and Darby's 'two to three-and-a-half million' check. (1) The key is the only choice with the stem's words 'relief job'; a rival such as 'How many people had been given relief jobs' would even that out. (2) In the context, 1933 is 'the worst year' by Lebergott's count only (Darby's own worst year is 1932): 'For 1933, the worst year by Lebergott's count' would be exact.",
+   "sources": [
+    "https://ideas.repec.org/a/ucp/jpolec/v84y1976i1p1-16.html",
+    "https://en.wikipedia.org/wiki/Works_Progress_Administration",
+    "https://www.nber.org/papers/w0088"
+   ]
   }
  }
 }

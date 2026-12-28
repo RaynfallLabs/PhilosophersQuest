@@ -1,40 +1,4 @@
 {
- "0a95b1bfb1": {
-  "first": {
-   "question": "Russians voted for a Constituent Assembly in November 1917, weeks after Lenin's Bolsheviks had seized power. About 17 million chose the Socialist Revolutionaries, the party of the peasants, and about 11 million chose the Bolsheviks. The Assembly sat for one night in January 1918, until a sailor told its chairman that the guard was tired. When the members came back, Lenin's men had locked the doors. What reason did Lenin give for closing it?",
-   "answer": "Workers' councils were a higher democracy",
-   "choices": [
-    "Many of the votes had been falsely counted",
-    "Few of the factory workers had voted",
-    "Workers' councils were a higher democracy",
-    "The soldiers at the front had not voted"
-   ],
-   "context": "The councils were called soviets, and the Bolsheviks and their allies had the majority in them. Lenin wrote that a republic of soviets was \"a higher form of democracy than the usual bourgeois republic with a Constituent Assembly.\" He also said that the lists of candidates were out of date. On the day the Assembly met, Red Guards and soldiers fired on unarmed marchers who had come out to support it. The writer Maxim Gorky set that day beside the tsar's Bloody Sunday. Lenin's party followed Karl Marx, the German thinker who wrote with Friedrich Engels in the Communist Manifesto of 1848 that workers would overthrow the owners of property and rule in their place."
-  },
-  "first_hash": "1513bf176c",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "1513bf176c",
-    "was": {
-     "question": "Russians voted for a Constituent Assembly in November 1917, weeks after Lenin's Bolsheviks had seized power. About 17 million chose the Socialist Revolutionaries, the party of the peasants, and about 11 million chose the Bolsheviks. The Assembly sat for one night in January 1918, until a sailor told its chairman that the guard was tired. When the members came back, Lenin's men had locked the doors. What reason did Lenin give for closing it?",
-     "answer": "Workers' councils were a higher democracy",
-     "choices": [
-      "Many of the votes had been falsely counted",
-      "Few of the factory workers had voted",
-      "Workers' councils were a higher democracy",
-      "The soldiers at the front had not voted"
-     ],
-     "context": "The councils were called soviets, and the Bolsheviks and their allies had the majority in them. Lenin wrote that a republic of soviets was \"a higher form of democracy than the usual bourgeois republic with a Constituent Assembly.\" He also said that the lists of candidates were out of date. On the day the Assembly met, Red Guards and soldiers fired on unarmed marchers who had come out to support it. The writer Maxim Gorky set that day beside the tsar's Bloody Sunday. Lenin's party followed Karl Marx, the German thinker who wrote with Friedrich Engels in the Communist Manifesto of 1848 that workers would overthrow the owners of property and rule in their place."
-    },
-    "why": "The key named councils that the stem never spoke of, and any loser's excuse fitted. The stem now explains the soviets and gives Lenin's reason, and asks what lay behind it (new key)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that Lenin's party ruled in the name of the soviets, which were councils chosen by workers and soldiers. Without them the answer comes from nowhere, and any excuse that a loser makes about the voting sounds as good."
-  }
- },
  "b5d98160ca": {
   "first": {
    "question": "Lenin put Felix Dzerzhinsky at the head of a secret police, the Cheka, in December 1917, and two months later his government ordered that \"counter-revolutionary agitators\" be shot on the spot. On August 30, 1918, a gunman killed the Cheka's chief in Petrograd, and Lenin was shot and wounded in Moscow. The Red Terror followed. The Cheka shot more than 500 hostages in Petrograd within days, and Lenin's men shot, without a trial, a prisoner who had said, \"Today I shot Lenin.\" Who was the prisoner?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Any enemy of Lenin fits the stem, and it does not even say that the prisoner was a woman. Name Fanny Kaplan, say that she had spent years at hard labor for plotting against the tsar's men, and ask what she said that Lenin had done (betrayed the revolution)."
+  },
+  "check": {
+   "of": "47e9aafa1c45",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "Age, plot, release in March 1917, her words and the date of her death all check.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fanny_Kaplan"
+   ]
   }
  },
  "0e14ad17fd": {
@@ -105,6 +79,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Four postscripts that could each be real, and only having read the letter settles it. Ask something that the stem lets me work out, such as why Lenin wanted the hangings done in public, or say first that Lenin thought the Penza Communists too soft for the work."
+  },
+  "check": {
+   "of": "5676d30efcb9",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "Order, postscript, the telegram of August 14 to Minkin and the 13 arrests all check; the other three choices are answered by the note itself.",
+   "sources": [
+    "https://www.loc.gov/exhibits/archives/trans-ad2kulak.html",
+    "https://www.marxists.org/archive/lenin/works/1918/aug/14aym.htm",
+    "https://en.wikipedia.org/wiki/Lenin%27s_Hanging_Order"
+   ]
   }
  },
  "54386fbd7b": {
@@ -141,6 +127,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Russia held some Americans at that time, or that the forced taking of grain had already been given up that spring. The first sentence blames the hunger on the grain-taking, so 'stop taking the peasants' grain' is where the stem sends the reader."
+  },
+  "check": {
+   "of": "e2493e947cc0",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "Gold deposit, refusal, ownership 'until actually consumed' and the bar on army and government workers all check. 'Before any talks' could be 'Before he would sign anything': the prisoners came out on August 10, the day that the talks at Riga opened.",
+   "sources": [
+    "https://www.hoover.org/shorthand-story/18",
+    "https://history.state.gov/historicaldocuments/frus1921v02/d778",
+    "https://history.state.gov/historicaldocuments/frus1921v02/d786"
+   ]
   }
  },
  "a655a41f2f": {
@@ -193,6 +191,80 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Any of the four lies would fit, and nothing points to the one that they told; the stem does not even say that Nicholas had been the tsar. Say that he was the fallen tsar, that the government owned up to a part of the deed and hid the rest, and that it feared anger over the women and children, above all in Germany, where Alexandra was born."
+  },
+  "check": {
+   "of": "5b3b2a062b25",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "New wrong choice is false by the stem (the telegram to Lenin's secretary). The peace of March 1918 checks.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Murder_of_the_Romanov_family"
+   ]
+  }
+ },
+ "11e33db6f4": {
+  "first": {
+   "question": "Russians voted for a Constituent Assembly in November 1917, weeks after Lenin's Bolsheviks had seized power. About 17 million chose the Socialist Revolutionaries, the party of the peasants, and about 11 million chose the Bolsheviks. The Assembly sat for one night in January 1918, until a sailor told its chairman that the guard was tired. When the members came back, Lenin's men had locked the doors. What reason did Lenin give for closing it?",
+   "answer": "Workers' councils were a higher democracy",
+   "choices": [
+    "Many of the votes had been falsely counted",
+    "Few of the factory workers had voted",
+    "Workers' councils were a higher democracy",
+    "The soldiers at the front had not voted"
+   ],
+   "context": "The councils were called soviets, and the Bolsheviks and their allies had the majority in them. Lenin wrote that a republic of soviets was \"a higher form of democracy than the usual bourgeois republic with a Constituent Assembly.\" He also said that the lists of candidates were out of date. On the day the Assembly met, Red Guards and soldiers fired on unarmed marchers who had come out to support it. The writer Maxim Gorky set that day beside the tsar's Bloody Sunday. Lenin's party followed Karl Marx, the German thinker who wrote with Friedrich Engels in the Communist Manifesto of 1848 that workers would overthrow the owners of property and rule in their place."
+  },
+  "first_hash": "1513bf176c",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "1513bf176c",
+    "was": {
+     "question": "Russians voted for a Constituent Assembly in November 1917, weeks after Lenin's Bolsheviks had seized power. About 17 million chose the Socialist Revolutionaries, the party of the peasants, and about 11 million chose the Bolsheviks. The Assembly sat for one night in January 1918, until a sailor told its chairman that the guard was tired. When the members came back, Lenin's men had locked the doors. What reason did Lenin give for closing it?",
+     "answer": "Workers' councils were a higher democracy",
+     "choices": [
+      "Many of the votes had been falsely counted",
+      "Few of the factory workers had voted",
+      "Workers' councils were a higher democracy",
+      "The soldiers at the front had not voted"
+     ],
+     "context": "The councils were called soviets, and the Bolsheviks and their allies had the majority in them. Lenin wrote that a republic of soviets was \"a higher form of democracy than the usual bourgeois republic with a Constituent Assembly.\" He also said that the lists of candidates were out of date. On the day the Assembly met, Red Guards and soldiers fired on unarmed marchers who had come out to support it. The writer Maxim Gorky set that day beside the tsar's Bloody Sunday. Lenin's party followed Karl Marx, the German thinker who wrote with Friedrich Engels in the Communist Manifesto of 1848 that workers would overthrow the owners of property and rule in their place."
+    },
+    "why": "The key named councils that the stem never spoke of, and any loser's excuse fitted. The stem now explains the soviets and gives Lenin's reason, and asks what lay behind it (new key)."
+   },
+   {
+    "round": "p19",
+    "from": "0a95b1bfb1",
+    "was": {
+     "question": "Lenin's Bolsheviks seized power in Russia in November 1917 in the name of the soviets, councils chosen by workers, soldiers and peasants. Later that month men and women all over Russia voted by secret ballot for a Constituent Assembly, which was to write the country a constitution. About 17 million chose the Socialist Revolutionaries, the party of the peasants, and about 11 million chose the Bolsheviks. The Assembly sat for one night in January 1918. When its members came back, Lenin's men had locked the doors. Russia did not need it, Lenin wrote, for the soviets were \"a higher form of democracy.\" What did he have in the soviets that he did not have in the Assembly?",
+     "answer": "A majority for his own side",
+     "choices": [
+      "An equal vote for every Russian",
+      "A majority for his own side",
+      "Seats for every party in Russia",
+      "Members chosen by secret ballot"
+     ],
+     "context": "The Bolsheviks and their allies \"now patently constitute the overwhelming majority in the Soviets,\" Lenin wrote himself when he drew up the order that closed the Assembly. Owners of land and factories had no vote for the soviets, and a townsman's vote counted for more than a villager's. On the day the Assembly met, Red Guards and soldiers fired on unarmed marchers who had come out to support it. The writer Maxim Gorky set that day beside the tsar's Bloody Sunday. Lenin's party followed Karl Marx, the German thinker who wrote with Friedrich Engels in the Communist Manifesto of 1848 that workers would overthrow the owners of property and rule in their place."
+    },
+    "why": "he wrote it a month before (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Lenin's party ruled in the name of the soviets, which were councils chosen by workers and soldiers. Without them the answer comes from nowhere, and any excuse that a loser makes about the voting sounds as good."
+  },
+  "check": {
+   "of": "c1e8b58ebdfe",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "Both of Lenin's lines are his (theses of December 1917; draft decree of January 1918). The first was written a month before the doors were locked; 'Lenin had written' would keep the order exact.",
+   "sources": [
+    "https://www.marxists.org/archive/lenin/works/1917/dec/11a.htm",
+    "https://www.marxists.org/archive/lenin/works/1918/jan/06a.htm",
+    "https://en.wikipedia.org/wiki/1917_Russian_Constituent_Assembly_election"
+   ]
   }
  }
 }

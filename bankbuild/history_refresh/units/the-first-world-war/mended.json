@@ -297,6 +297,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says that there was a war on, that Wilson was wrong, or that a new central bank existed. Add that the prices of nearly everything rose together, and went on rising for more than a year after the army had stopped buying in 1918; that rules out the army's orders and the farmhands. Then a line that the government had borrowed billions for the war with the help of the new Federal Reserve."
+  },
+  "check": {
+   "of": "0c82cab0d8f7",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new key names the lending and no longer leans on a term from the stem. The Federal Reserve Banks opened in November 1914, so 'since 1914' is right.",
+   "sources": [
+    "https://mises.org/mises-daily/how-fed-helped-pay-world-war-i",
+    "https://mises.org/mises-wire/partnership-hell",
+    "https://www.federalreservehistory.org/essays/liberty-bonds"
+   ]
   }
  },
  "0ed8df100a": {
@@ -365,6 +377,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that Spain had stayed out of the war, or that the countries at war kept bad news out of their papers. The stem never places Spain at all."
+  },
+  "check": {
+   "of": "d85e0e88bd72",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Many people there called it the French flu' is fair: others in Spain said 'the Naples Soldier'.",
+   "sources": [
+    "https://www.history.com/articles/1918-pandemic-spanish-flu-censorship",
+    "https://www.sciencefriday.com/articles/the-origin-of-the-spanish-flu/"
+   ]
   }
  }
 }

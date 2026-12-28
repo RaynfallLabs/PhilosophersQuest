@@ -1,40 +1,4 @@
 {
- "1981bddc7c": {
-  "first": {
-   "question": "Calvin Coolidge was president in the best years of the 1920s, when families bought their first cars and radios, many of them on the installment plan, and the price of shares went up year after year. Then came the crash, and after it the Great Depression. Ludwig von Mises had written before the crash that every boom of this kind must end, and why. Friedrich Hayek, a younger economist from Vienna, carried his work on. In 1963 Murray Rothbard used it to explain America's boom. What did Rothbard show had caused both the boom and the crash?",
-   "answer": "The Federal Reserve made loans too cheap",
-   "choices": [
-    "Speculators paid too much for shares",
-    "Employers paid their workers too little",
-    "Congress taxed the rich too lightly",
-    "The Federal Reserve made loans too cheap"
-   ],
-   "context": "The Federal Reserve is America's central bank, which Congress set up in 1913. It lends to the other banks, and it can make new money to do it. In the 1920s it and the banks behind it lent out new money that nobody had saved. Low interest told businesses that people had put money aside for the future, so they began factories and buildings that there were not enough savings to finish. The new money also ran into shares and land. The New York reserve bank had lent at 3 percent in 1924 and 3.5 percent in 1927. When it raised its rate, to 6 percent in August 1929, the mistakes showed all at once. By Rothbard's count the supply of money had grown by 61.8 percent in the eight years from mid-1921 to mid-1929. That count takes in cash, every kind of bank deposit, the shares of savings-and-loan societies and the reserves behind life insurance. \"Every boom must one day come to an end,\" Mises had written in 1928."
-  },
-  "first_hash": "4a2470b3c5",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "4a2470b3c5",
-    "was": {
-     "question": "Calvin Coolidge was president in the best years of the 1920s, when families bought their first cars and radios, many of them on the installment plan, and the price of shares went up year after year. Then came the crash, and after it the Great Depression. Ludwig von Mises had written before the crash that every boom of this kind must end, and why. Friedrich Hayek, a younger economist from Vienna, carried his work on. In 1963 Murray Rothbard used it to explain America's boom. What did Rothbard show had caused both the boom and the crash?",
-     "answer": "The Federal Reserve made loans too cheap",
-     "choices": [
-      "Speculators paid too much for shares",
-      "Employers paid their workers too little",
-      "Congress taxed the rich too lightly",
-      "The Federal Reserve made loans too cheap"
-     ],
-     "context": "The Federal Reserve is America's central bank, which Congress set up in 1913. It lends to the other banks, and it can make new money to do it. In the 1920s it and the banks behind it lent out new money that nobody had saved. Low interest told businesses that people had put money aside for the future, so they began factories and buildings that there were not enough savings to finish. The new money also ran into shares and land. The New York reserve bank had lent at 3 percent in 1924 and 3.5 percent in 1927. When it raised its rate, to 6 percent in August 1929, the mistakes showed all at once. By Rothbard's count the supply of money had grown by 61.8 percent in the eight years from mid-1921 to mid-1929. That count takes in cash, every kind of bank deposit, the shares of savings-and-loan societies and the reserves behind life insurance. \"Every boom must one day come to an end,\" Mises had written in 1928."
-    },
-    "why": "'A boom of this kind' was never explained, and the rising shares pointed at the speculators. The stem now tells what kind (borrowed, not saved), why it must break, and asks what set families, builders and buyers of shares borrowing at once. Key and choices kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "'Every boom of this kind': of what kind? Say that Mises had written of booms that run on easy borrowing and not on savings, and that somebody had set the borrowing going. The stem talks of rising shares, so the speculators look like the answer."
-  }
- },
  "2901c57bcb": {
   "first": {
    "question": "White Tulsans burned Greenwood, the Black district of Tulsa, Oklahoma, on June 1, 1921, and killed dozens of people there, perhaps as many as 300. The police had made some of the mob their deputies. Within a week the city's commissioners ruled that any new building on the burned blocks must be at least two stories high and made of brick, concrete or steel, which few of the owners could afford. B. C. Franklin, a Black lawyer who worked from a tent, beat the rule in court, and Greenwood was rebuilt. What had Mayor T. D. Evans hoped to see on that land instead?",
@@ -69,6 +33,19 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Greenwood lay beside the railroad tracks near the middle of the city, and that businessmen had wanted the land before the fire. By the stem, homes for whites or a park fit just as well, and no class teaches the mayor's plan. Better to ask what the building rule was really for."
+  },
+  "check": {
+   "of": "a0e990509f15",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "The rule of June 7, the mayor's station, the warehouses and the ruling of three judges check. 'Farther to the north and east' comes from his message of June 14.",
+   "sources": [
+    "https://www.docsteach.org/documents/document/cannot-enforce-fire-ordinance",
+    "https://thislandpress.com/?p=5615",
+    "https://en.wikipedia.org/wiki/T._D._Evans",
+    "https://www.hrw.org/news/2020/05/29/case-reparations-tulsa-oklahoma"
+   ]
   }
  },
  "8250180657": {
@@ -100,11 +77,103 @@
      "context": "Growers in the Southwest depended on Mexican workers, and members of Congress from those states would not vote for a limit on them, so the law set none for people born in Mexico, Canada and the other independent countries of the Americas. Germany was allowed 51,227 people a year, Great Britain and Northern Ireland 34,007, Italy 3,845 and Greece 100. About 200,000 Italians had come each year before the First World War. Johnson and Reed used the count of 1890, and not a newer one, because it favored northern and western Europe. The Klan's men whipped and killed Black Americans in those years, and its leaders also preached against Catholics, Jews and immigrants. Japan's government protested against the ban on its people."
     },
     "why": "KEY CHANGED. The stem told of a law that favored the older immigrants, so it led to Great Britain and left the reader asking why Mexico was free. That Mexico had no limit is told now, with who would not vote for one, and the question asks why."
+   },
+   {
+    "round": "p19",
+    "from": "8250180657",
+    "was": {
+     "question": "Representative Albert Johnson and Senator David Reed wrote the Immigration Act of 1924, and the Ku Klux Klan, which had millions of members by then, was all for it. The law barred nearly everyone from Asia. It gave most other countries a yearly limit, worked out from the census of 1890, before most Italians, Poles and Russian Jews had come, so that few more of them could come now. Yet it set no limit at all for Mexico, though tens of thousands of Mexicans were crossing the border each year. Some members of Congress wanted to limit them too, but members from the western states would not vote for that. Why not?",
+     "answer": "Growers there needed Mexican workers",
+     "choices": [
+      "Mexico had fought beside America in the war",
+      "Growers there needed Mexican workers",
+      "A treaty had promised Mexicans free entry",
+      "Mexico had agreed to hold its people back"
+     ],
+     "context": "\"We are totally dependent\" on Mexico for labor, said the president of the Los Angeles Chamber of Commerce. Those who wanted to close the door had to leave Mexico out or get no limits at all. The law set none for Canada or the other independent countries of the Americas either. Johnson and Reed used the count of 1890, and not a newer one, because it favored northern and western Europe: Germany was allowed 51,227 people a year, Great Britain and Northern Ireland 34,007, Italy 3,845 and Greece 100. The Klan's men whipped and killed Black Americans in those years, and its leaders also preached against Catholics, Jews and immigrants."
+    },
+    "why": "date of the quotation (checker)"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem tells of a law that favors the older kind of immigrant, so it leads me to Great Britain, and it never says why any country was left free. Say, for example: farmers and railroads in the Southwest had told Congress that they could not do without workers from next door. Or ask why Mexico had no limit."
+  },
+  "check": {
+   "of": "418a66083dbf",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "The quotation is from Senate hearings of 1928, four years after the law, so the context should say so: '\"We are totally dependent\" on Mexico for labor, the president of the Los Angeles Chamber of Commerce told senators in 1928.'",
+   "sources": [
+    "https://racism.org/articles/citizenship-rights/immigration-race-and-racism/9559-racial-animus?start=2",
+    "https://history.state.gov/milestones/1921-1936/immigration-act",
+    "https://www.ebsco.com/research-starters/history/immigration-act-1924"
+   ]
+  }
+ },
+ "1981bddc7c": {
+  "first": {
+   "question": "Calvin Coolidge was president in the best years of the 1920s, when families bought their first cars and radios, many of them on the installment plan, and the price of shares went up year after year. Then came the crash, and after it the Great Depression. Ludwig von Mises had written before the crash that every boom of this kind must end, and why. Friedrich Hayek, a younger economist from Vienna, carried his work on. In 1963 Murray Rothbard used it to explain America's boom. What did Rothbard show had caused both the boom and the crash?",
+   "answer": "The Federal Reserve made loans too cheap",
+   "choices": [
+    "Speculators paid too much for shares",
+    "Employers paid their workers too little",
+    "Congress taxed the rich too lightly",
+    "The Federal Reserve made loans too cheap"
+   ],
+   "context": "The Federal Reserve is America's central bank, which Congress set up in 1913. It lends to the other banks, and it can make new money to do it. In the 1920s it and the banks behind it lent out new money that nobody had saved. Low interest told businesses that people had put money aside for the future, so they began factories and buildings that there were not enough savings to finish. The new money also ran into shares and land. The New York reserve bank had lent at 3 percent in 1924 and 3.5 percent in 1927. When it raised its rate, to 6 percent in August 1929, the mistakes showed all at once. By Rothbard's count the supply of money had grown by 61.8 percent in the eight years from mid-1921 to mid-1929. That count takes in cash, every kind of bank deposit, the shares of savings-and-loan societies and the reserves behind life insurance. \"Every boom must one day come to an end,\" Mises had written in 1928."
+  },
+  "first_hash": "4a2470b3c5",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "4a2470b3c5",
+    "was": {
+     "question": "Calvin Coolidge was president in the best years of the 1920s, when families bought their first cars and radios, many of them on the installment plan, and the price of shares went up year after year. Then came the crash, and after it the Great Depression. Ludwig von Mises had written before the crash that every boom of this kind must end, and why. Friedrich Hayek, a younger economist from Vienna, carried his work on. In 1963 Murray Rothbard used it to explain America's boom. What did Rothbard show had caused both the boom and the crash?",
+     "answer": "The Federal Reserve made loans too cheap",
+     "choices": [
+      "Speculators paid too much for shares",
+      "Employers paid their workers too little",
+      "Congress taxed the rich too lightly",
+      "The Federal Reserve made loans too cheap"
+     ],
+     "context": "The Federal Reserve is America's central bank, which Congress set up in 1913. It lends to the other banks, and it can make new money to do it. In the 1920s it and the banks behind it lent out new money that nobody had saved. Low interest told businesses that people had put money aside for the future, so they began factories and buildings that there were not enough savings to finish. The new money also ran into shares and land. The New York reserve bank had lent at 3 percent in 1924 and 3.5 percent in 1927. When it raised its rate, to 6 percent in August 1929, the mistakes showed all at once. By Rothbard's count the supply of money had grown by 61.8 percent in the eight years from mid-1921 to mid-1929. That count takes in cash, every kind of bank deposit, the shares of savings-and-loan societies and the reserves behind life insurance. \"Every boom must one day come to an end,\" Mises had written in 1928."
+    },
+    "why": "'A boom of this kind' was never explained, and the rising shares pointed at the speculators. The stem now tells what kind (borrowed, not saved), why it must break, and asks what set families, builders and buyers of shares borrowing at once. Key and choices kept."
+   },
+   {
+    "round": "p20",
+    "from": "1981bddc7c",
+    "was": {
+     "question": "Families in the 1920s bought their first cars and radios on the installment plan, a little each month. Businesses borrowed to put up new buildings, and many people bought shares with borrowed money. Then the stock market crashed, and the Great Depression followed. Ludwig von Mises, an economist in Vienna, had already explained why a boom built on borrowing must break. Nobody has saved the money for it, so more is begun than can ever be finished. In 1963 Murray Rothbard used his idea to explain America's boom and crash. Families, builders and buyers of shares had all been borrowing at once. What did he show had set them all borrowing?",
+     "answer": "The Federal Reserve made loans too cheap",
+     "choices": [
+      "Speculators paid too much for shares",
+      "Employers paid their workers too little",
+      "Congress taxed the rich too lightly",
+      "The Federal Reserve made loans too cheap"
+     ],
+     "context": "The Federal Reserve is America's central bank, which Congress set up in 1913. It lends to the other banks, and it can make new money to do it. Low interest usually means that people have put money aside for the future. In the 1920s it meant only that the Federal Reserve, and the banks behind it, were lending out new money that nobody had saved. The New York reserve bank raised its rate to 6 percent two months before the crash. Borrowing could not go on as before, and the mistakes showed all at once. By Rothbard's count the supply of money had grown by 61.8 percent in the eight years of the boom. \"Every boom must one day come to an end,\" Mises had written before the crash, and Friedrich Hayek, a younger economist from Vienna, carried his work on."
+    },
+    "why": "exact (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Every boom of this kind': of what kind? Say that Mises had written of booms that run on easy borrowing and not on savings, and that somebody had set the borrowing going. The stem talks of rising shares, so the speculators look like the answer."
+  },
+  "check": {
+   "of": "2f9c4c020a3d",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "Mises, Rothbard's 61.8 percent and the New York bank's 6 percent (August 9, 1929) check. That was about eleven weeks before the crash: 'less than three months before' would be exact.",
+   "sources": [
+    "https://fee.org/articles/great-myths-of-the-great-depression/",
+    "https://mises.org/online-book/essential-rothbard/7-austrian-economic-history",
+    "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929"
+   ]
   }
  }
 }
