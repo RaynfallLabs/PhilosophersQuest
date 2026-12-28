@@ -107,5 +107,52 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b16"
+ },
+ "22e5f66eac": {
+  "retell": "Schopenhauer describes a debating trick: knock down one bad proof that the other side gave, then crow that you have beaten his whole case. The question is what knocking down the proof has really shown.",
+  "guessed": [
+   "Who Schopenhauer was and when he wrote (German, 1800s).",
+   "That the opponent's claim could still be right with a better proof; that is the idea being tested."
+  ],
+  "could_be": [
+   "Only that this one argument fails; the claim itself may still be true",
+   "Nothing about whether the claim is true",
+   "That the opponent argued badly"
+  ],
+  "fits": {
+   "That the position is left unproved, not disproved": "could be, and it is the one that follows from beating one proof",
+   "That the opponent argued in bad faith, knowing his proof was weak": "no, because a faulty proof may be an honest mistake",
+   "That the position is true, though its proof was faulty": "no, because beating a proof cannot show the claim true",
+   "That no sound proof of the position can be found": "no, because only one proof was tested"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b19"
+ },
+ "5e6d786926": {
+  "retell": "Kekulé says the ring shape came to him in a dream of a snake; someone might throw out the idea because of that; I am to say why that would be bad reasoning.",
+  "guessed": [
+   "What benzene is",
+   "That the genetic fallacy means judging an idea by where it came from",
+   "That the ring was tested by other means afterwards"
+  ],
+  "could_be": [
+   "Where an idea came from does not settle whether it is true; the evidence does",
+   "Because experiments later showed the ring to be right",
+   "Because Kekulé was an expert",
+   "Because dreams often hold truth",
+   "Because he may have made up the tale"
+  ],
+  "fits": {
+   "An idea is judged by its evidence, not how it came to mind": "could be: it is the only one that says why the dream does not matter either way",
+   "Kekulé was a leading chemist, so his word deserved trust": "no, because that trusts the man and not the proof",
+   "Dreams can bring up truths that waking thought often misses": "no, because that would make the dream count for the ring",
+   "A theory that has lasted for many years has proved its worth": "no, because age does not prove an idea and the dream is not touched on"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "batch": "s1_b25"
  }
 }

@@ -162,5 +162,50 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s1_b12"
+ },
+ "c1ae53cbf5": {
+  "retell": "Sun Tzu wrote his war book in the late 500s BC. Which other Chinese teacher lived at the same time?",
+  "guessed": [
+   "Nothing about the scene; the question is a matter of dates"
+  ],
+  "could_be": [
+   "Confucius",
+   "Laozi, who by tradition lived then too and met Confucius"
+  ],
+  "fits": {
+   "Zhuangzi": "no, because he lived in the 300s BC",
+   "Han Feizi": "no, because he lived in the 200s BC",
+   "Mencius": "no, because he came about a century after Confucius",
+   "Confucius": "could be; he lived 551 to 479 BC, which schools do teach"
+  },
+  "left_asking": "And what was his answer to the same wars? The pair would be worth more than the date.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b21"
+ },
+ "b6faf304ec": {
+  "retell": "Sun Tzu must show the king that his ideas work on palace women; they laugh at the drum; he then says a rule about commanders.",
+  "guessed": [
+   "That the rule is about who is to blame when an order is not followed",
+   "That he had explained the orders before, and explained them again after",
+   "That it was only later, at the second laugh, that he put the leaders to death"
+  ],
+  "could_be": [
+   "If the orders are not clear, it is the general's fault",
+   "If the orders are clear and not obeyed, it is the officers' fault",
+   "A general in the field need not obey his king",
+   "Disobedience must be punished with death",
+   "A leader must first win his soldiers' love"
+  ],
+  "fits": {
+   "What the superior deems right, all below must deem right": "could be: he wants to be obeyed and they are laughing",
+   "When orders are not clear, the general is to blame": "could be: if I am told that he then explained the orders over again",
+   "A general should dress and eat as his lowest soldiers do": "no, because it has nothing to do with the laughing",
+   "A ruler holds his men by two handles, punishment and reward": "could be: when soldiers laugh at an order I expect talk of punishment; the stem would have to say that he did not punish them this time"
+  },
+  "left_asking": "What did he do when they laughed the second time?",
+  "verdict": "gap",
+  "needs": "When soldiers laugh at an order, reward and punishment is the rule a reader expects. Say that the first time he punished nobody, but went over the orders again and again until all had them by heart. Then ask what rule made him do so.",
+  "batch": "s1_b25"
  }
 }
