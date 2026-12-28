@@ -1,0 +1,90 @@
+{
+ "unit": "too-good-to-be-true",
+ "questions": {
+  "9be31f4773": {
+   "verdict": "pass",
+   "why": "No remaining problem. The three wrong choices are all things written or kept in the account; words spoken at lunch are not.",
+   "sources": [
+    "https://consumer.ftc.gov/articles/0204-family-emergency-scams",
+    "https://encyclopedia.kaspersky.com/glossary/conversation-hijacking/"
+   ]
+  },
+  "33dcba5eb1": {
+   "verdict": "pass",
+   "why": "Both old faults are mended: 'money for taxes' is true of the part payment held back, and the key no longer says that the $20 is all he wants.",
+   "sources": [
+    "https://consumer.ftc.gov/articles/fake-prize-sweepstakes-and-lottery-scams",
+    "https://www.irs.gov/instructions/iw2g",
+    "https://www.uspis.gov/?p=770"
+   ]
+  },
+  "598abacf15": {
+   "verdict": "pass",
+   "why": "The stem now tells what he did next, so nothing is left to guess, and the two 'None' choices are the honest first guess. The flight to Austria is in Wikipedia and not in Grokipedia; 'as the story is told' covers it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Victor_Lustig",
+    "https://grokipedia.com/page/Victor_Lustig",
+    "https://prnewswire.com/news-releases/coronavirus-creates-perfect-storm-for-scammers-301027628.html"
+   ]
+  },
+  "79134978de": {
+   "verdict": "pass",
+   "why": "Only the context changed, and 'Most cheats online' is no longer too wide.",
+   "sources": [
+    "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account",
+    "https://blog.talosintelligence.com/roblox-scam-overview/"
+   ]
+  },
+  "db7d3094a2": {
+   "verdict": "pass",
+   "why": "The key is now of a kind on the stem's own list, so it must be reasoned out, and the context gives no false safety about videos. The advice (a picture or video beside the buyer's name) is Michigan's attorney general's; that page refused the fetch and was read in a search extract.",
+   "sources": [
+    "https://www.michigan.gov/en/consumerprotection/Protect-Yourself/consumer-alerts/scams/Puppy-Scams",
+    "https://phishfort.com/puppy-scam-how-to-avoid/",
+    "https://www.bbb.org/all/scamstudies/puppy-scams/puppy-scams-full-study"
+   ]
+  },
+  "80ae9d4af8": {
+   "verdict": "pass",
+   "why": "'Within the hour' is now shut out by cash in ten minutes; the key is the one aim that the father's offer would not have served.",
+   "sources": [
+    "https://consumer.ftc.gov/articles/how-avoid-scam"
+   ]
+  },
+  "713523c3fa": {
+   "verdict": "pass",
+   "why": "Sound, and the stem no longer strikes out the wrong choices. One small improvement: every source has her swearing the lawyer to secrecy, but only Grokipedia speaks of a wish of Carnegie's, and it does not say that she told the lawyer of it. The mend says only that it had to be kept secret, and names Carnegie where 'he' would have lost its man.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and that he wanted it kept a secret",
+     "new": "and that it must be kept a secret"
+    },
+    {
+     "where": "question",
+     "old": "and he had never met her",
+     "new": "and Carnegie had never met her"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cassie_Chadwick",
+    "https://grokipedia.com/page/Cassie_Chadwick",
+    "https://hoaxes.org/archive/permalink/cassie_chadwick",
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/chadwick-cassie-l-1859-1907"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and that he wanted it kept a secret",
+     "new": "and that it must be kept a secret"
+    },
+    {
+     "where": "question",
+     "old": "and he had never met her",
+     "new": "and Carnegie had never met her"
+    }
+   ],
+   "was": "bd7d0200ef"
+  }
+ }
+}
