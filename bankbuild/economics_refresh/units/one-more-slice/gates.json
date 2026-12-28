@@ -1,56 +1,65 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "c9d555437d: no scene reader has read this stem",
+  "f6ff10c0a8: no scene reader has read this stem",
+  "c2ef8078d0: no scene reader has read this stem",
+  "0d60f4fa0c: no scene reader has read this stem",
+  "4a5a20804f: no scene reader has read this stem",
+  "bfe8b16dce: no scene reader has read this stem",
+  "b91359f77d: no scene reader has tried these choices: ['Being sure of every plane costs more hours than a rare miss does', 'Leaving early is of no use, since a flat tire may still catch him']",
+  "761ac1a7dd: no scene reader has read this stem"
+ ],
  "questions": {
-  "bafec3cd37": {
+  "c9d555437d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(115>85)"
+    "voice: too_long(138>85)"
    ],
    "flag": []
   },
-  "6cc0c88f71": {
+  "f6ff10c0a8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(101>85)"
+    "voice: too_long(118>85)"
    ],
    "flag": []
   },
-  "7a5212ee19": {
+  "c2ef8078d0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(109>85)"
+    "voice: too_long(111>85)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): add"
    ]
   },
-  "74f7ca5f3b": {
+  "0d60f4fa0c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(100>85)"
+    "voice: long(78>70)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): even, want"
    ]
   },
-  "fd66e4f1d4": {
+  "4a5a20804f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>85)"
+    "voice: too_long(130>85)"
    ],
    "flag": []
   },
-  "63aa9c3a80": {
+  "bfe8b16dce": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>85)"
+    "voice: too_long(114>85)"
    ],
    "flag": []
   },
@@ -60,7 +69,9 @@
    "info": [
     "voice: too_long(92>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): cost"
+   ]
   },
   "2810dfe61b": {
    "fail": [],
@@ -70,11 +81,11 @@
    ],
    "flag": []
   },
-  "f90b2ed6f3": {
+  "761ac1a7dd": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(110>85)"
+    "voice: too_long(127>85)"
    ],
    "flag": []
   },
@@ -87,5 +98,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }

@@ -1,16 +1,24 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "a7309f672d: no scene reader has read this stem",
+  "1ab5451956: no scene reader has read this stem",
+  "233553e38d: no scene reader has read this stem",
+  "c6d0c2efb8: no scene reader has read this stem",
+  "baceea157d: no scene reader has read this stem",
+  "1fe071e4b1: no scene reader has read this stem",
+  "3592a2ad2b: no scene reader has read this stem"
+ ],
  "questions": {
-  "8255113241": {
+  "a7309f672d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(126>85)"
+    "voice: too_long(128>85)"
    ],
    "flag": []
   },
-  "09d3ec15d1": {
+  "1ab5451956": {
    "fail": [],
    "warn": [],
    "info": [
@@ -26,11 +34,11 @@
    ],
    "flag": []
   },
-  "32a008b20d": {
+  "233553e38d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(86>85)"
+    "voice: too_long(125>85)"
    ],
    "flag": []
   },
@@ -42,35 +50,37 @@
    ],
    "flag": []
   },
-  "bd70ebb904": {
+  "c6d0c2efb8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(109>85)"
+    "voice: too_long(114>85)"
    ],
    "flag": []
   },
-  "d713586401": {
+  "baceea157d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(121>85)"
+    "voice: too_long(130>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): ledeck"
+   ]
+  },
+  "1fe071e4b1": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(113>85)"
    ],
    "flag": []
   },
-  "fea2026e56": {
+  "3592a2ad2b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(112>85)"
-   ],
-   "flag": []
-  },
-  "aecc52d18b": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(95>85)"
+    "voice: too_long(119>85)"
    ],
    "flag": []
   },
@@ -83,5 +93,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }

@@ -1,0 +1,410 @@
+{
+ "unit": "diamonds-and-water",
+ "questions": {
+  "b413277751": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a buyer weighs one more gallon against one more stone, not all of each",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Marginalism.html ; https://grokipedia.com/page/Paradox_of_value",
+     "note": "Rhoads: we ask 'whether one more diamond gives greater additional satisfaction than one more bucket of water'."
+    },
+    {
+     "claim": "Quotation: 'Nothing is more useful than water'; a diamond has hardly any use; The Wealth of Nations, 1776",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=7",
+     "note": "Book I, chapter 4, word for word; 'scarce any value in use' is fairly put as 'hardly any use'."
+    },
+    {
+     "claim": "A man who picks a diamond off the ground may sell it for thousands of dollars",
+     "result": "ok",
+     "source": "https://www.mining.com/?p=778437",
+     "note": "A visitor's find at Arkansas's Crater of Diamonds park was sold for $20,000 (search report)."
+    },
+    {
+     "claim": "Wrong: more work in a diamond",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Whately/whtPE.html?chapter_num=10 ; https://grokipedia.com/page/Subjective_theory_of_value",
+     "note": "The stem's stone is picked up off the ground, and labor does not make value."
+    },
+    {
+     "claim": "Wrong: a diamond lasts for ever and water is soon gone",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Marginalism.html",
+     "note": "The statement about the two things is true, but it is not the published answer to the puzzle, and lasting things (an iron nail) are cheap. Nothing in the stem shuts it out; that is a clarity matter which the judge has already raised, not a false fact."
+    },
+    {
+     "claim": "Wrong: a buyer looks for beauty first, and use only after",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Marginalism.html",
+     "note": "Nobody would give up water for good."
+    },
+    {
+     "claim": "Context: Smith told his students that water is cheap 'on account of the plenty' of it",
+     "result": "ok",
+     "source": "https://archive.org/stream/lecturesonjustic00smituoft/lecturesonjustic00smituoft_djvu.txt",
+     "note": "Cannan's 1896 edition of the student's notes, p. 157; the scarcity of diamonds is given there as the cause of their price."
+    },
+    {
+     "claim": "Context: what one more is worth is called marginal value",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Marginalism.html ; https://grokipedia.com/page/Paradox_of_value",
+     "note": ""
+    }
+   ]
+  },
+  "da1e3ff818": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in a town he could always get another cup, and out there he could not",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Marginalism.html ; https://grokipedia.com/page/Subjective_theory_of_value",
+     "note": "Grokipedia gives the same case: the worth is high for the first scarce water in a desert, and low where the supply is abundant."
+    },
+    {
+     "claim": "Leo Africanus tells of two marble monuments in the desert of Azaoad, with an epitaph: a rich merchant, and a carrier of wares; the merchant bought a cup of water for ten thousand ducats, and both died of thirst",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/textcreationpartnership/A05331/master/A05331.xml",
+     "note": "Found in John Pory's English of 1600, Book 1, under 'Of the unpleasant and snowie places in Africa'. The stem tells it as what the stones said, as it should."
+    },
+    {
+     "claim": "Leo Africanus, a traveler from Morocco, wrote in 1526",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leo_Africanus",
+     "note": "Born in Granada, brought up in Fez; the manuscript was finished in 1526 and printed in 1550. 'From Morocco' is fair."
+    },
+    {
+     "claim": "Ducats were gold coins",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ducat",
+     "note": "The best-known ducat held about 3.5 grams of fine gold; silver ones were less common."
+    },
+    {
+     "claim": "Wrong: in a town a man does not need water to stay alive; the carrier's hard work; no shop to show what water is really worth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Subjective_theory_of_value",
+     "note": "A man needs water everywhere; neither labor nor a 'true' price makes the value."
+    },
+    {
+     "claim": "Context: Smith told his own students a tale much like this one",
+     "result": "ok",
+     "source": "https://archive.org/stream/lecturesonjustic00smituoft/lecturesonjustic00smituoft_djvu.txt",
+     "note": "p. 177: 'the merchant and the carrier in the deserts of Arabia ... The merchant gave 10,000 ducats for a certain quantity of water.'"
+    }
+   ]
+  },
+  "3d23c25903": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: worth the same as now, if the same number fell each year",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Whately/whtPE.html?chapter_num=10",
+     "note": "'to the same amount as is now obtained by digging and diving, they would be of precisely the same value as now.' The reason in the key (no more of them to go around) is his condition, 'to the same amount'."
+    },
+    {
+     "claim": "Richard Whately taught economics at Oxford about 1830",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Richard_Whately",
+     "note": "Drummond Professor of Political Economy, 1829 to 1831; the lecture is in the second edition, 1832."
+    },
+    {
+     "claim": "Many people said that such things are worth so much because of the work",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Whately/whtPE.html?chapter_num=10",
+     "note": "He speaks of 'a great number of writers' who made labor an essential part of value."
+    },
+    {
+     "claim": "Fell from the sky as meteorites do; no other way to get them",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Whately/whtPE.html?chapter_num=10",
+     "note": "'If the aerolites which occasionally fall, were diamonds and pearls ... obtained in no other way'."
+    },
+    {
+     "claim": "Wrong: much less; next to nothing; more, for the wait",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Whately/whtPE.html?chapter_num=10",
+     "note": "Each goes against his 'precisely the same'; as many are found each year as now, so the wait is no longer."
+    },
+    {
+     "claim": "Context quotations: 'precisely the same'; 'men dive for them because they fetch a high price'; people have cause and effect the wrong way around",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Whately/whtPE.html?chapter_num=10",
+     "note": "All three are his; 'them' is pearls in the original, and the stem has both pearls and diamonds."
+    }
+   ]
+  },
+  "01b9d6aae9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the most a shop could ask was what the joke was worth to the buyers",
+     "result": "ok",
+     "source": "https://www.museumofplay.org/blog/rock-on-gary-dahl ; https://grokipedia.com/page/Subjective_theory_of_value",
+     "note": "The department stores' buyer said just this: 'You could spend $5.00 for it and still laugh.'"
+    },
+    {
+     "claim": "'The easiest trick to teach it was to play dead'",
+     "result": "error",
+     "source": "https://archive.org/stream/pet_rock_manual_original/pet_rock_manual_original_djvu.txt ; https://www.museumofplay.org/blog/rock-on-gary-dahl",
+     "note": "The superlative is not in any source, and Dahl's own booklet goes against it: ROLL OVER is the trick that the rock learns 'the very first time you give it a lesson'; of PLAY DEAD it says that the rock 'will take to this trick like a duck takes to water'. The museum says only that the instructions for playing dead were 'particularly easy'. FIX: 'One of the easiest tricks to teach it was to play dead.'"
+    },
+    {
+     "claim": "Context: 'A buyer for one store said that a shopper could spend $5 on one \"and still laugh.\"'",
+     "result": "error",
+     "source": "https://www.museumofplay.org/blog/rock-on-gary-dahl",
+     "note": "The words are right, but Melanie DiLeo was 'a buyer for several chains of department stores in the Midwest', not for one store. FIX: 'A woman who chose goods for department stores said that a shopper could spend $5 on one \"and still laugh.\"'"
+    },
+    {
+     "claim": "Gary Dahl wrote ads for a living and began to sell the stones in 1975",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gary_Dahl_(businessman) ; https://www.museumofplay.org/blog/rock-on-gary-dahl",
+     "note": "Shown at a San Francisco gift show in August 1975."
+    },
+    {
+     "claim": "Each stone cost about a cent; $3.95; more than a million sold in a few months",
+     "result": "ok",
+     "source": "https://www.museumofplay.org/blog/rock-on-gary-dahl ; https://www.mentalfloss.com/article/595180/pet-rock-history",
+     "note": "'A penny apiece'; 'more than one million' by Christmas 1975; 1.3 to 1.5 million in all."
+    },
+    {
+     "claim": "The box had air holes and the booklet told how to train it",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/article/595180/pet-rock-history ; https://archive.org/stream/pet_rock_manual_original/pet_rock_manual_original_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'You might say we've packaged a sense of humor,' said Dahl",
+     "result": "ok",
+     "source": "https://www.entrepreneur.com/leadership/remembering-gary-dahl-the-marketing-magician-who-made/244602",
+     "note": "To People magazine, 1975."
+    },
+    {
+     "claim": "Wrong: what it cost to make; what a plain stone is really worth; what Dahl was owed for his work",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/article/595180/pet-rock-history ; https://grokipedia.com/page/Subjective_theory_of_value",
+     "note": "Dahl cleared about 95 cents on each, so the price stood above the cost; cost sets the least a maker can take, not the most a shop can ask."
+    },
+    {
+     "claim": "Context: by the next spring the joke was old and shops had to cut the price",
+     "result": "ok",
+     "source": "https://www.todayifoundout.com/?p=47324 ; https://en.wikipedia.org/wiki/Pet_Rock",
+     "note": "Stores were discounting by February 1976 (copycats had also come in)."
+    }
+   ]
+  },
+  "45f040d5d4": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "'A Wagner was sold in 2022' and brought more than the Doyle",
+     "result": "uncertain",
+     "source": "https://africa.espn.com/mlb/story/_/id/33232438/half-t206-honus-wagner-card-sells-auction-475960 ; https://en.wikipedia.org/wiki/T206_Honus_Wagner",
+     "note": "True of the card that the writer means ($7.25 million, August 2022), but at least five Wagners changed hands in 2022, and one of them, torn in half, brought $475,960 in February, LESS than the Doyle's $1.3 million. As it stands the stem does not say which one, and for that card the key is false. FIX: 'A Wagner was sold in August 2022, and a Doyle with the mistake, in better shape than the Wagner, in 2023.'"
+    },
+    {
+     "claim": "Key: the Wagner brought more since many more people want one",
+     "result": "ok",
+     "source": "https://prewarcards.com/2019/09/06/joe-doyle-ny-natl-t206-error-baseball-card-rarity-value-worth-price/ ; https://www.espn.com/mlb/story/_/id/34347728/rare-t-206-honus-wagner-baseball-card-sold-record-725-million-private-sale",
+     "note": "The Doyle is the rarer card and the cheaper one: 'it is not on the level of Wagner'."
+    },
+    {
+     "claim": "Free picture cards in cigarette packs, 1909 to 1911; Wagner had his card stopped; 50 or 60 known",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/T206_Honus_Wagner ; https://grokipedia.com/page/Honus_Wagner ; https://www.espn.com/mlb/story/_/id/34347728/rare-t-206-honus-wagner-baseball-card-sold-record-725-million-private-sale",
+     "note": "ESPN lists other theories of why it was stopped, but Wagner's refusal is the account in all three."
+    },
+    {
+     "claim": "Whom many call the best shortstop who ever played; one of the first five in the Hall of Fame",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Honus_Wagner",
+     "note": "Inducted in 1936."
+    },
+    {
+     "claim": "Joe Doyle: won about as many as he lost; put in the wrong league by mistake; the plate mended; about ten known",
+     "result": "ok",
+     "source": "https://collectrea.com/archives/2023/Summer/1/extremely-rare-1909-1911-t206-white-border-joe-doyle-hands-above-head-n-y-natl-sgc-vg-35-newly-discovered ; https://prewarcards.com/2019/09/06/joe-doyle-ny-natl-t206-error-baseball-card-rarity-value-worth-price/",
+     "note": "22 wins and 21 losses; the printer took 'Nat'l' off the plate; the auction house counts ten."
+    },
+    {
+     "claim": "$7.25 million; about $1.3 million; the Doyle in better shape",
+     "result": "ok",
+     "source": "https://www.espn.com/mlb/story/_/id/34347728/rare-t-206-honus-wagner-baseball-card-sold-record-725-million-private-sale ; https://collectrea.com/archives/2023/Summer/1/extremely-rare-1909-1911-t206-white-border-joe-doyle-hands-above-head-n-y-natl-sgc-vg-35-newly-discovered",
+     "note": "SGC 2 against SGC 3.5; $1,323,000 in summer 2023. (Grokipedia gives the Wagner a 3, still below the Doyle.)"
+    },
+    {
+     "claim": "Wrong: the Doyle, harder to find; the Wagner, since hardly any are left; the Doyle, better kept",
+     "result": "ok",
+     "source": "https://collectrea.com/archives/2023/Summer/1/extremely-rare-1909-1911-t206-white-border-joe-doyle-hands-above-head-n-y-natl-sgc-vg-35-newly-discovered ; https://en.wikipedia.org/wiki/T206_Honus_Wagner",
+     "note": "The Doyle is harder to find and better kept, but it brought less; fewer Doyles than Wagners are left."
+    }
+   ]
+  },
+  "745d131ce8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: to the family it was worth about as much as a board",
+     "result": "ok",
+     "source": "https://academic.oup.com/ofid/article/2/3/ofv088/2460513 ; https://grokipedia.com/page/Subjective_theory_of_value",
+     "note": "It follows from the use they made of it."
+    },
+    {
+     "claim": "Rey, a young doctor at the hospital in Arles, looked after Van Gogh, who gave him the portrait in January 1889",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Portrait_of_Doctor_Rey ; https://academic.oup.com/ofid/article/2/3/ofv088/2460513",
+     "note": ""
+    },
+    {
+     "claim": "The family thought it ridiculous and covered a hole in the henhouse with it for more than ten years",
+     "result": "ok",
+     "source": "https://academic.oup.com/ofid/article/2/3/ofv088/2460513 ; https://en.wikipedia.org/wiki/Portrait_of_Doctor_Rey ; https://www.dailyartmagazine.com/van-gogh-felix-rey/",
+     "note": "Better sourced than the writer's sheet says: Khoshbin and Katz, 'Van Gogh's Physician', Open Forum Infectious Diseases, 2015, tell that Rey's mother called it hideous and used it 'to close a hole in the family chicken coop'. 'Ridiculous' and 'over ten years' are Wikipedia's words."
+    },
+    {
+     "claim": "Today in a great museum in Moscow; another Van Gogh portrait sold for more than $80 million",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Portrait_of_Doctor_Rey ; https://en.wikipedia.org/wiki/Portrait_of_Dr._Gachet",
+     "note": "The Pushkin Museum; Portrait of Dr. Gachet, $82.5 million, May 15, 1990."
+    },
+    {
+     "claim": "Wrong: what it would bring today; what the paint and time had cost; nothing at all",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Subjective_theory_of_value",
+     "note": "No hidden worth; cost does not make value; it did a job for them, so it was not worth nothing."
+    },
+    {
+     "claim": "Context: about 1901 it brought only 150 francs; in 1908 a Russian collector paid 4,600",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Portrait_of_Doctor_Rey",
+     "note": "Sold through Vollard; bought by Sergei Shchukin."
+    }
+   ]
+  },
+  "989c759516": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: neither time, since he had more use for one on Monday",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Subjective_theory_of_value",
+     "note": "Value varies with the person and the moment."
+    },
+    {
+     "claim": "Wrong: a true worth on a clear day; a $20 thing is a bargain at $5; the true worth lies between",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Subjective_theory_of_value",
+     "note": "All three suppose a worth outside the buyer's own use for the thing."
+    },
+    {
+     "claim": "Context: a Greek writer tells that King Lysimachus gave up himself and his kingdom to the enemy for a drink, and cried out that he had lost so much 'for so small a pleasure'",
+     "result": "ok",
+     "source": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.+De+Sera+11 ; https://en.wikipedia.org/wiki/Lysimachus",
+     "note": "Plutarch: he 'surrendered up his person and his dominions to the Getae for a little drink'. He was in fact let go in 292 BC and got his kingdom back; the context tells it as the writer's tale, so it stands."
+    },
+    {
+     "claim": "Mr. Cole, a town in Arizona where it hardly ever rains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Subjective_theory_of_value",
+     "note": "Made-up man, true sort of place; nothing to dispute."
+    }
+   ]
+  },
+  "0afd95fa83": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the $5,000 measures how much other people now want the letters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Subjective_theory_of_value ; https://www.econlib.org/library/Enc/Marginalism.html",
+     "note": ""
+    },
+    {
+     "claim": "Letters of an unknown person bring little; what they tell, and of whom, raises the price",
+     "result": "ok",
+     "source": "https://www.bangordailynews.com/2012/04/20/living/content-condition-authenticity-drive-value-for-letters-and-other-signed-memorabilia/",
+     "note": "The column says that content drives the price, with details of a famous man 'golden'. It gives no figure for ordinary letters. $5,000 is made up, and within what such letters have fetched ($1,000 for two of Bell's)."
+    },
+    {
+     "claim": "Wrong: worth that all along; what they should have meant to Lena; the grandmother's work",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Subjective_theory_of_value",
+     "note": "No hidden worth; a price is not a measure of what she feels; labor does not make value."
+    }
+   ]
+  },
+  "784ba5df42": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: she mixes up what all their salt does for them with what one more pound would do",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Marginalism.html ; https://grokipedia.com/page/Paradox_of_value",
+     "note": ""
+    },
+    {
+     "claim": "Nobody can live without any salt at all",
+     "result": "ok",
+     "source": "https://nutritionsource.hsph.harvard.edu/salt-and-sodium/",
+     "note": "The body needs about 500 mg of sodium a day; true at this grade with the words 'any ... at all' (food holds some without the jar)."
+    },
+    {
+     "claim": "A pound of salt for one dollar; a video game for sixty; sixty pounds of salt to one game",
+     "result": "ok",
+     "source": "https://www.walmart.com/ip/10448936",
+     "note": "26-ounce boxes are listed at about $0.84 to $1.86 (search report), so $1 a pound is fair; 60 / 1 = 60."
+    },
+    {
+     "claim": "Wrong: needs with wants; cost with selling price; her mother's price with other people's",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Marginalism.html",
+     "note": "She keeps needs and wants apart correctly, and she never speaks of cost or of other buyers."
+    }
+   ]
+  },
+  "301121a716": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: yes, if one alone would sell for more than the pair would",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/British_Guiana_1c_magenta",
+     "note": "True by the sum itself, for a man who cares only for money."
+    },
+    {
+     "claim": "Only one is known; one cent, printed in British Guiana, 1856",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/British_Guiana_1c_magenta ; https://www.sothebys.com/en/auctions/ecatalogue/2014/magenta-n09154/lot.1.html?locale=en ; https://grokipedia.com/page/British_Guiana_1c_magenta",
+     "note": "Printed in Georgetown by the Official Gazette's office; a second one claimed in 1999 was judged a fake."
+    },
+    {
+     "claim": "Arthur Hind, who owned a factory in New York State, paid more than $32,000 in 1922",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/British_Guiana_1c_magenta ; https://www.sothebys.com/en/auctions/ecatalogue/2014/magenta-n09154/lot.1.html?locale=en ; https://en.wikipedia.org/wiki/Arthur_Hind_(industrialist)",
+     "note": "About $32,500 with tax; the Hind-Harrison Plush Company, Clark Mills."
+    },
+    {
+     "claim": "Later a story went around that he bought a second and burned it; never proved",
+     "result": "ok",
+     "source": "https://www.sothebys.com/en/auctions/ecatalogue/2014/magenta-n09154/lot.1.html?locale=en ; https://www.hawaiipublicradio.org/2014-06-18/the-twisty-tale-of-the-worlds-most-expensive-stamp",
+     "note": "From an anonymous letter printed in 1938; Sotheby's calls it unauthenticated and probably untrue. The stem says that nobody has proved it."
+    },
+    {
+     "claim": "Wrong: he would burn half his worth; it turns on what he paid for the second; the kept stamp would be no better",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Marginalism.html",
+     "note": "The price of one depends on how many there are; what he had paid is gone either way."
+    },
+    {
+     "claim": "Context: about $9.5 million in 2014",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/British_Guiana_1c_magenta",
+     "note": "$9,480,000 at Sotheby's, June 17, 2014 (it brought $8.3 million in 2021)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two small word fixes in the Pet Rock question (stem and context), and one month to add in the baseball card question. The keys all stand. The henhouse story, which the writer's sheet calls thinly sourced, has a peer-reviewed source: Khoshbin and Katz, 'Van Gogh's Physician', Open Forum Infectious Diseases 2(3), 2015. The Dahl booklet was read in the Internet Archive's scan. If the reviser rewrites question 1 to shut out 'lasts for ever', the plain fact to use is Smith's own from his lectures: water is plentiful and diamonds are scarce."
+}

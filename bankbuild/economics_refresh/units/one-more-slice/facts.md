@@ -95,3 +95,12 @@ AOL's flat rate of 1996, a gym card in February, Thaler's pizza table and the ho
 **Weakest by this check, and what was done.** Question 5 first said "As the bills grew", which pointed at the key: now "In 2018". Question 8's key first shared "millions" and "nothing" with the stem: rewritten in other words. Question 3 first asked two questions: now one. Question 2 was first "how can both numbers be true?", which a sharp child can work out with no idea of the margin; it now asks what to do, with "none", "all six" and "more" beside the key.
 
 **For the lead.** (1) Question 6 stands near T1 `what-a-price-does` (the Yankees' empty seat): that one keys what an unsold seat brings in, this one what one more passenger costs. T3 `running-a-pizza-shop` should key something else for its slow Monday. (2) Three questions are on sunk cost: one reason to throw out, one reason to let in, one case where the rule says go on. (3) No `twin` is used.
+
+
+## Facts added in the revision (2026-12-28)
+
+"Fact-checker" marks a page that the fact-checker opened and this reviser did not. "Search only" is used as above.
+
+- F41. The four things in boxes (maps, notebooks, batteries, chocolate) are made up. The rule is Frank's (F1) and F4: a second copy of one map tells its owner nothing more, while a second notebook, battery or bar of chocolate can be used later.
+- F42. Nina is made up. (20 + 2) / 2 = 11 points an hour in history; 9 / 1 = 9 in science (checked). The next hour: history fell from 20 to 2, so a third should bring 2 or less; science about 6. The rule, to weigh what the NEXT one brings against its cost, is F4 (both Econlib pages; margins.html opened again).
+- F43. THE SIXTH CANCER TEST IS WITHDRAWN (F5 to F9 are not to be used). Kaye Brown and Colin Burrows, "The sixth stool guaiac test: $47 million that never was", Journal of Health Economics, 1990, found two basic errors in the sum of 1975, and a single real test finds about 40 percent of cancers, not eleven in twelve. (Fact-checker, from the abstract and https://uspstf.ahrq.gov/uspstf/index.php/recommendation/colorectal-cancer-screening-2002 )

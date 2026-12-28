@@ -1,0 +1,124 @@
+{
+ "unit": "one-more-slice",
+ "questions": {
+  "bafec3cd37": {
+   "verdict": "revise",
+   "blind_pick": "A second copy is worth almost nothing to him. Right, from everyday sense: nobody wants the same paper twice.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing. 'Costs so little' and 'worth less to him than a can of soda' both fall to 'also for a dollar' (closing.md cites the same words for both), and 'feels bad' falls to the soda, which he would feel bad about too. What is left is what any 10-year-old knows about newspapers.",
+     "fix": "Tell what people did and make the player use the idea on a new thing. Stem: 'Newspapers in American cities used to be sold from metal boxes on the sidewalk. Say that a man on his way to work drops in a dollar. The door comes open on the whole stack, so he could take ten copies for the price of one, and nobody is there to see. The machine beside it sells him a can of soda, also for a dollar. That one lets out a single can and keeps the rest locked up. Most people took one newspaper and left the others, and the companies went on using such boxes for years. Now a company wants to sell something else for a dollar from a box that opens on the whole stack. Which of these would it lose the least on?' Choices: 'Maps of the city's bus lines' (key) / 'Books of postage stamps' / 'Batteries for a radio' / 'Bars of chocolate'. (713 characters with the choices; the limit is 930.) All four cost a dollar and the buyer is the same man, so neither cheapness nor honesty can choose. Two are paper, so likeness to a newspaper does not pick the key. The context stays, with a sentence on the map."
+    }
+   ]
+  },
+  "6cc0c88f71": {
+   "verdict": "drop",
+   "blind_pick": "Fewer than six. Right, from '$47 million'; but that the first tests had found nearly all the cancers I first heard in the choice itself.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The case does not hold. factcheck.json: a paper of 1990 showed that the $47 million was wrong, and a real test finds about 40% of cancers at one go, not eleven in twelve. 'Advise all six' may be the true answer about the world, and a child would learn that repeating a cancer test is waste.",
+     "fix": "Drop it. Swap in the scope's own case, one more hour before two tests, which is made up and needs no source. It keeps the lesson that the total looks fine and the next one does not, and it asks for 'one more, not all or nothing'. Stem: 'Nina has two tests tomorrow, in history and in science, and they count the same. She takes old tests as she studies, so she can see what each hour has done for her. Her first hour of history raised her score there by 20 points, and her second raised it by only 2. Her one hour of science raised her score there by 9, and she thinks that another would add about 6. There is time for one more hour, and she wants the most points from the two tests together. \"Give it to history,\" says her brother. \"Two hours have brought you 22 points there. That is 11 an hour, and science gave you only 9.\" His sums are right. What is wrong with his advice?' Choices: 'He counts the hours behind her, not what the next would add' (key) / 'He forgets that both tests count the same in the end' / 'He should tell her to split the last hour in half' / 'Nothing, since history has paid her better by the hour'. (855 characters with the choices; the limit is 930.) The fact-checker's real case, the New Hampshire waste dump and the last $9.3 million (Stephen Breyer), is the other way to go, but it needs his own text opened first. The line on 'the sixth cancer test' in lead_notes.md must change."
+    },
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap: how little the sixth test found is first told in the key, and nothing says why $47 million is too much for a life. With a stubborn reader, 'all six' and 'more than six' both fit.",
+     "fix": "The swap above. This question cannot be mended by adding a line."
+    }
+   ]
+  },
+  "7a5212ee19": {
+   "verdict": "ok",
+   "blind_pick": "The next pound would cost more than the corn that it added. Right, by the idea: each pound adds less, and he wants the most money, not the most corn. The best plain statement of the rule in the unit. The gate's flag on 'add' is cleared, since 'would add no corn' has the word too.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The two prices carry no year.",
+     "fix": "'In 2022, with nitrogen at $1 a pound and corn at $6.50 a bushel, the scientists' advice to him was to stop at about 209 pounds.'"
+    }
+   ]
+  },
+  "74f7ca5f3b": {
+   "verdict": "ok",
+   "blind_pick": "The one after which he would not want another even as a gift. Right, by the idea: another plate costs him nothing now. Each wrong choice is what somebody really does, and '$22.99 worth' is the one that most people would give. The gate's flag on 'even' and 'want' is cleared.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Joe Lee's 'the third that hurt' made the scene reader look for a number, and Ray's question reads the same without it.",
+     "fix": "Move the quotation to the context, where it shows what the free third plate did to the company."
+    }
+   ]
+  },
+  "fd66e4f1d4": {
+   "verdict": "revise",
+   "blind_pick": "The members who went most often. Right, by plain sums: about nine dollars out at each visit, and $9.95 a month in.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem hides a fact and asks the player to guess it, and its two prices hand it over. The other three groups all cost the company less or no more, so no idea of this unit is needed. Brandon's own pattern applies: tell the fact and ask why.",
+     "fix": "Stem: 'MoviePass, a company with no theaters of its own, made an offer in August 2017. For $9.95 a month a member could see one film a day in most theaters. Each time that he went, MoviePass paid the theater the full price of his ticket, which was about nine dollars on average. Within a year more than three million people had joined. In 2018 the company changed the passwords of the 75,000 members who went the most, and so shut them out. It told them that it had seen signs of fraud. The Federal Trade Commission, which looks after American buyers, later said that this was not true. Most companies do all they can to keep the customers who come most often. Why would this one want them gone?' Choices: 'Each further film cost it more and brought in nothing' (key) / 'They filled seats that newer members would have wanted' / 'Three million members were more than it could look after' / 'They had paid for a month and used it up in a few days'. (905 characters with the choices; the limit is 930.) The turn is now the surprise: its best member was one who stayed at home."
+    }
+   ]
+  },
+  "63aa9c3a80": {
+   "verdict": "ok",
+   "blind_pick": "No, since the flight would have cost nearly as much without the boy. Right, by the idea: the $30 is an average. Two yes and two no, and 'less than his seat costs' is what most people would say. It is not T1's empty Yankees seat, which asks what an unsold seat brings in.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "A sharp reader asks whether the boy would have paid the full fare if there had been no half fare. Then the airline did lose by him.",
+     "fix": "After '$20', add: 'He could not have paid the full fare.'"
+    }
+   ]
+  },
+  "b91359f77d": {
+   "verdict": "revise",
+   "blind_pick": "Making sure of every plane takes more hours than a rare miss would. Right, from 'too much time in airports'.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'A busy man's hours are worth more to him than the price of a ticket' can be defended: the line does set hours against the cost of a miss, and if his hours were worth less than a ticket now and then, the advice would be wrong.",
+     "fix": "Change it to the all-or-nothing mistake that this unit is about: 'Leaving early is no use, since a flat tire may still catch him'. The stem says that leaving early does make a miss less likely, so it is false here, and it is what many people would say."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'takes more hours than a rare miss would' has to be read twice.",
+     "fix": "'Being sure of every plane costs more hours than a rare miss does'."
+    }
+   ]
+  },
+  "2810dfe61b": {
+   "verdict": "ok",
+   "blind_pick": "So much had been spent already. Right, by the idea: it is the one reason that looks back. It also sounds like the best reason of the four, which is what makes it a good key. The other three are told as real reasons, and nobody in Parliament is made a fool of.",
+   "issues": []
+  },
+  "f90b2ed6f3": {
+   "verdict": "revise",
+   "blind_pick": "A friend offers $80 for Wisconsin. Right, by the idea: the $80 is still to come. '$300 and not $100' pulls hard the other way.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "The scope asks for 'a sunk cost by name', and no stem or choice in the unit has the words; they come only in Concorde's context. The scene reader also had to guess that Michigan is a mistake as the case stands.",
+     "fix": "Name it here, where the player must then use it on a bigger sum, on work and on a prize. Stem: 'Hal Arkes and Catherine Blumer put this case to 61 people for a study printed in 1985. A man has paid $100 for a ski trip to Michigan. Later he pays $50 for one to Wisconsin, which he thinks he will enjoy more. Then he sees that both are on the same weekend, so he can take only one. It is too late to sell either trip or to get any money back. Economists call money that is gone like this a sunk cost, and they say that it should not count in what he does next. Yet more than half of the 61 said that they would take Michigan. Suppose that one thing in the case were different. Which change would give him a good reason to choose Michigan?' Choices: 'A friend offers to pay him $80 for the trip to Wisconsin' (key) / 'He had worked nights for a month to pay for Michigan' / 'He had won the Wisconsin trip and paid nothing for it' / 'The trip to Michigan had cost him $300 and not $100'. (852 characters with the choices; the limit is 930.)"
+    }
+   ]
+  },
+  "ae227f61ab": {
+   "verdict": "ok",
+   "blind_pick": "Yes, since $20 million more will bring them $50 million. Right, by the idea, against '$100 million for $50 million'. The best use of a sunk cost in the unit, since here the rule says go on, and 'never put more money into a mistake' is the wrong answer. Two yes and two no.",
+   "issues": []
+  }
+ },
+ "unit_notes": "Right blind: 10 of 10; the reason was a tell in 2 (the newspaper box, MoviePass). Core: every item is asked but one. 'A sunk cost by name' is missing (see the ski trips). 'One more or one fewer, not all or nothing' rested on the cancer test, which cannot stand; the swap, Nina's last hour, carries it. Three questions are on sunk costs (one reason to throw out, one to let in, one where the rule says go on). The keys differ in shape, so all three may stay, but nothing put in place of the cancer test may be a fourth. 'Diminishing' and 'margin' are named only in contexts; that is enough at this grade once 'sunk cost' stands in a stem. No other bank asks any of this."
+}

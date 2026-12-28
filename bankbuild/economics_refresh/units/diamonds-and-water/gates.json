@@ -1,20 +1,30 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "6b26fe97a8: no scene reader has read this stem",
+  "25bd1cdbea: no scene reader has read this stem",
+  "be99363628: no scene reader has read this stem",
+  "66decfcb03: no scene reader has read this stem",
+  "9f0f5ef7ce: no scene reader has read this stem",
+  "3a4e2b8d0f: no scene reader has read this stem",
+  "da956589dd: no scene reader has read this stem",
+  "ac2a400a59: no scene reader has read this stem",
+  "301121a716: no scene reader has tried these choices: ['Yes, since buyers may give more for the only one than for a pair']"
+ ],
  "questions": {
-  "b413277751": {
+  "6b26fe97a8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(95>85)"
+    "voice: too_long(132>85)"
    ],
    "flag": []
   },
-  "da1e3ff818": {
+  "25bd1cdbea": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(108>85)"
+    "voice: too_long(124>85)"
    ],
    "flag": []
   },
@@ -26,51 +36,51 @@
    ],
    "flag": []
   },
-  "01b9d6aae9": {
+  "be99363628": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(122>85)"
+   ],
+   "flag": []
+  },
+  "66decfcb03": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(130>85)"
+   ],
+   "flag": []
+  },
+  "9f0f5ef7ce": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(110>85)"
+   ],
+   "flag": []
+  },
+  "3a4e2b8d0f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(117>85)"
+   ],
+   "flag": []
+  },
+  "da956589dd": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(116>85)"
+   ],
+   "flag": []
+  },
+  "ac2a400a59": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(120>85)"
-   ],
-   "flag": []
-  },
-  "45f040d5d4": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(115>85)"
-   ],
-   "flag": []
-  },
-  "745d131ce8": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(111>85)"
-   ],
-   "flag": []
-  },
-  "989c759516": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(112>85)"
-   ],
-   "flag": []
-  },
-  "0afd95fa83": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(118>85)"
-   ],
-   "flag": []
-  },
-  "784ba5df42": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(98>85)"
    ],
    "flag": []
   },
@@ -83,5 +93,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }
