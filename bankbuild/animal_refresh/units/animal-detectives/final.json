@@ -24,19 +24,22 @@
    "tier": 1,
    "topic": "animal-detectives",
    "strand": "past",
-   "question": "Fresh prints cross a muddy trail at the edge of a farm. Each one is shaped like a heart split down the middle into two halves, with a sharp point at the front. Which animal made them?",
+   "question": "Fresh prints cross a muddy trail at the edge of a farm. Each one is shaped like a heart split down the middle into two halves, with a sharp point at the front. The farm's pigs, goats and sheep leave split prints too, but theirs are blunter at the front. Which wild animal made these prints?",
    "answer": "A deer",
    "choices": [
     "A deer",
-    "A pig",
-    "A goat",
-    "A sheep"
+    "A coyote",
+    "A raccoon",
+    "A black bear"
    ],
-   "context": "A deer's two-part hooves print a pointed heart, and the point shows which way it was going. Pigs, goats and sheep leave split prints too, but theirs are blunter and rounder at the front.",
+   "context": "A deer walks on hooves split in two, and each hoof prints a pointed heart. The point shows which way the deer was going. A coyote, a raccoon and a black bear have paws, not hooves, so their prints show toes.",
    "facts": [
+    "F2",
     "F3",
     "F4",
-    "F26"
+    "F6",
+    "F26",
+    "F30"
    ],
    "grade_note": "Telling common tracks apart is a staple of elementary outdoor science, and the deer's pointed, heart-shaped print is the classic hoof track, here set beside the split prints of farm animals."
   },
@@ -44,20 +47,20 @@
    "tier": 1,
    "topic": "animal-detectives",
    "strand": "worlds",
-   "question": "Prints like a small child's hands, each with five long fingers, run along the muddy edge of a creek and into the water. A raccoon made them during the night. Why do raccoon prints so often line the edges of creeks?",
-   "answer": "It feels along the bottom for crayfish",
+   "question": "Prints like a small child's hands run along the muddy edge of a creek and into the water. A raccoon made them in the night, hunting for crayfish on the dark bottom. A raccoon that hunts like this often does not even look at the water. How does it find the crayfish?",
+   "answer": "It feels for them with its front paws",
    "choices": [
-    "It feels along the bottom for crayfish",
-    "It washes its food there before eating",
-    "It digs its dens in the soft banks",
-    "It rolls in the mud to keep cool"
+    "It feels for them with its front paws",
+    "It listens for them to click their claws",
+    "It sniffs for them from the bank",
+    "It watches for their shells to shine"
    ],
-   "context": "A raccoon wades into creeks at night and feels along the bottom with its sensitive front paws for crayfish, frogs and small fish. People long said it washes its food, but the dunking has nothing to do with getting food clean.",
+   "context": "Touch is a raccoon's most important sense, and water makes its paws even more sensitive. So it pats along the bottom of the creek until it feels something good to eat, such as a crayfish or a frog. People long said that raccoons wash their food, but the dunking has nothing to do with getting it clean.",
    "facts": [
     "F6",
     "F7",
     "F8",
-    "F9"
+    "F28"
    ],
    "grade_note": "Raccoons are among the wild animals 5th graders know best, and their hand-like prints and the 'washing' story are standard nature-lesson fare."
   },
@@ -107,18 +110,19 @@
    "tier": 1,
    "topic": "animal-detectives",
    "strand": "past",
-   "question": "Volunteers across North America catch monarch butterflies each fall, mark each one with a tiny sticker printed with its own code, and let it go. Anyone who finds a tagged monarch later can report the code. Where on the butterfly does the sticker go?",
+   "question": "Monarch butterflies set off on a long flight each fall. To learn how far they go, volunteers catch some, press a tiny sticker with its own code on each one, and let it go. The sticker needs a broad, flat place where a finder can easily read the code. Where on the butterfly does the sticker go?",
    "answer": "On one of its wings",
    "choices": [
     "On one of its wings",
     "Around one of its legs",
-    "On its back, between its wings",
+    "On its back, just behind its head",
     "On its belly, between its legs"
    ],
-   "context": "A monarch's tag is a light, round sticker pressed onto the underside of one of its back wings. When someone finds that butterfly and reports the code, biologists learn how far it flew.",
+   "context": "The tag is a light, round sticker pressed onto the underside of a back wing. It sits close to the butterfly's point of balance, so it does not get in the way of flying. When someone finds that butterfly and reports the code, biologists learn how far it flew.",
    "facts": [
     "F17",
-    "F27"
+    "F27",
+    "F29"
    ],
    "grade_note": "The grade-5 map line names tags on butterflies' wings as a way to learn where animals go, and monarch tagging is a common school citizen-science project."
   },

@@ -1,0 +1,38 @@
+{
+ "1b4cb7a5e6": {
+  "first": {
+   "question": "A painted turtle paddles about a pond, then climbs out to rest on a log in the sun. It is at home both in the water and on land. Which group of animals does a turtle belong to?",
+   "answer": "Reptiles",
+   "choices": [
+    "Reptiles",
+    "Amphibians",
+    "Fish",
+    "Mammals"
+   ],
+   "context": "Turtles are reptiles: their skin is dry and scaly, and every turtle, even one that lives in water, lays its eggs in a nest on land. Living both in water and on land does not make an animal an amphibian."
+  },
+  "first_hash": "7364c5387c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7364c5387c",
+    "was": {
+     "question": "A painted turtle paddles about a pond, then climbs out to rest on a log in the sun. It is at home both in the water and on land. Which group of animals does a turtle belong to?",
+     "answer": "Reptiles",
+     "choices": [
+      "Reptiles",
+      "Amphibians",
+      "Fish",
+      "Mammals"
+     ],
+     "context": "Turtles are reptiles: their skin is dry and scaly, and every turtle, even one that lives in water, lays its eggs in a nest on land. Living both in water and on land does not make an animal an amphibian."
+    },
+    "why": "The only clue pointed at amphibians; the stem now gives the scales and the nest on land that settle it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The only clue points at the wrong choice. Add what decides it: its skin is dry and scaly, it breathes with lungs from the day it hatches, and the mother climbs out to bury eggs with shells in the soil. Then say that many people would guess wrongly and ask for the group."
+  }
+ }
+}

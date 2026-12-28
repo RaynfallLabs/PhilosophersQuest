@@ -92,3 +92,11 @@ F28. An eagle's sight is about twice as sharp as a person's, not 4 to 8 times (t
 F29. A shark tastes with taste buds on papillae lining its mouth and throat. Sources: https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/ ("Taste is sensed by taste buds located on the papillae lining the mouth and throat of the shark")
 
 F30. An adult frog tastes with taste discs on its tongue (a tadpole's taste buds line its mouth). Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC9992856 (Kishida 2023, PNAS: "adult frogs employ taste discs situated on the secondary tongue"; tadpole taste buds "located on the papillae dispersed throughout the oral epithelium") ; https://pubmed.ncbi.nlm.nih.gov/8532846/ (the frog taste disc)
+
+## Added in the mending (2026-12-28)
+
+F31. Why big eyes help: a longer, larger eye throws a larger picture onto the retina, and large eyes "suffer less from diffraction", so they can see finer detail. Raptors and owls have eyes "on average from 1.4 to over 2 times larger than those of other birds of similar weight"; some large-eyed raptors, such as the wedge-tailed eagle, "have twice the spatial resolution of humans". Sources: https://en.wikipedia.org/wiki/Bird_vision ("can have larger retinal images due to a longer focal length") ; with F21 (Audubon: sight cells packed in) and F28
+
+F32. The golden eagle hunts by day only ("strictly diurnal"), soaring high to search large areas or watching from a perch, in open and half-open country with hills, mountains and canyons. Sources: https://grokipedia.com/page/Golden_eagle ("high-altitude soaring to cover large areas efficiently"; "open and semi-open landscapes")
+
+F33. In mammals (so in an otter) taste buds are found only in the mouth and throat, while many fishes have them "distributed across the body surface, barbels and fins". Turtles that have been studied have them on the tongue and the palate (red-eared slider, Malayan box turtle; read in search summaries only). Frogs, turtles and river otters all come out of the water. Sources: https://grokipedia.com/page/Taste_bud ; https://link.springer.com/article/10.1186/s12917-024-03879-2 (search summary) ; https://grokipedia.com/page/Turtle ("all species burying leathery eggs in terrestrial nests regardless of primary habitat")

@@ -75,3 +75,11 @@ F23. A female sea turtle comes ashore at night, digs a nest in the sand with her
 F24. A wolf spider mother carries her egg sac fastened to her spinnerets for several weeks (about 2 to 4) until it hatches, and the spiderlings then ride on her abdomen and back for about 1 to 2 weeks. Sources: https://grokipedia.com/page/Wolf_spider (egg sac "securely attached to the spinnerets via a specialized pedicel for continuous brooding"; incubation "2-4 weeks"; spiderlings cling "for 1-2 weeks", disperse "after about two weeks")
 
 F25. A clownfish father guards and tends the eggs: the male guards the clutch and fans the eggs with his pectoral fins for about 6 to 8 days until they hatch; the larvae then drift off into open water with no further care. Sources: https://grokipedia.com/page/Ocellaris_clownfish (the male "guards the clutch against predators and debris"; "intensive care lasts 6-8 days ... until hatching"; larvae disperse in a pelagic phase)
+
+## Added in the mending (2026-12-28)
+
+F26. A giant Pacific octopus mother alone cares for her eggs: she walls up the den with stones, fans water over the eggs with her siphon and arms, and cleans off algae, debris and parasites until they hatch. Sources: https://grokipedia.com/page/Giant_Pacific_octopus ("fanning water currents over the clutch with her siphon and arms"; "grooming the eggs to remove algae, debris, and parasites")
+
+F27. A seahorse father carries the eggs and developing young in a brood pouch for 9 to 45 days, depending on the kind and the water's warmth, and then releases live young. Sources: https://grokipedia.com/page/Seahorse ("sealed incubator for developing embryos"; "Gestation in the male brood pouch lasts 9 to 45 days")
+
+F28. The brood patch is bare because feathers would hold the bird's heat back: warmth passes to the eggs "without the insulating barrier of feathers, which would otherwise impede heat flow during contact incubation". Sources: https://grokipedia.com/page/Brood_patch

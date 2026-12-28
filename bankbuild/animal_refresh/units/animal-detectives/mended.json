@@ -1,0 +1,110 @@
+{
+ "64e063a81c": {
+  "first": {
+   "question": "Fresh prints cross a muddy trail at the edge of a farm. Each one is shaped like a heart split down the middle into two halves, with a sharp point at the front. Which animal made them?",
+   "answer": "A deer",
+   "choices": [
+    "A deer",
+    "A pig",
+    "A goat",
+    "A sheep"
+   ],
+   "context": "A deer's two-part hooves print a pointed heart, and the point shows which way it was going. Pigs, goats and sheep leave split prints too, but theirs are blunter and rounder at the front."
+  },
+  "first_hash": "75c7f013c7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "75c7f013c7",
+    "was": {
+     "question": "Fresh prints cross a muddy trail at the edge of a farm. Each one is shaped like a heart split down the middle into two halves, with a sharp point at the front. Which animal made them?",
+     "answer": "A deer",
+     "choices": [
+      "A deer",
+      "A pig",
+      "A goat",
+      "A sheep"
+     ],
+     "context": "A deer's two-part hooves print a pointed heart, and the point shows which way it was going. Pigs, goats and sheep leave split prints too, but theirs are blunter and rounder at the front."
+    },
+    "why": "The farm pointed at its own split-hoofed animals, which were the wrong choices; the stem now shuts them out, and three wild animals with paws take their places."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Shut out the farm animals: 'The trail comes out of the woods. The farm's own animals leave prints that are blunt at the front or round and spread.' A goat, a sheep and a pig all have split hooves, the farm points straight at them, and few 5th graders know whose tip is sharp."
+  }
+ },
+ "2bd97e5038": {
+  "first": {
+   "question": "Prints like a small child's hands, each with five long fingers, run along the muddy edge of a creek and into the water. A raccoon made them during the night. Why do raccoon prints so often line the edges of creeks?",
+   "answer": "It feels along the bottom for crayfish",
+   "choices": [
+    "It feels along the bottom for crayfish",
+    "It washes its food there before eating",
+    "It digs its dens in the soft banks",
+    "It rolls in the mud to keep cool"
+   ],
+   "context": "A raccoon wades into creeks at night and feels along the bottom with its sensitive front paws for crayfish, frogs and small fish. People long said it washes its food, but the dunking has nothing to do with getting food clean."
+  },
+  "first_hash": "ebc72dd4f1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ebc72dd4f1",
+    "was": {
+     "question": "Prints like a small child's hands, each with five long fingers, run along the muddy edge of a creek and into the water. A raccoon made them during the night. Why do raccoon prints so often line the edges of creeks?",
+     "answer": "It feels along the bottom for crayfish",
+     "choices": [
+      "It feels along the bottom for crayfish",
+      "It washes its food there before eating",
+      "It digs its dens in the soft banks",
+      "It rolls in the mud to keep cool"
+     ],
+     "context": "A raccoon wades into creeks at night and feels along the bottom with its sensitive front paws for crayfish, frogs and small fish. People long said it washes its food, but the dunking has nothing to do with getting food clean."
+    },
+    "why": "'It washes its food' was as good an answer by the stem; the stem now says what it hunts and that it does not look, and asks how it finds it. The fact (it feels along the bottom for crayfish) is the same."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'It washes its food there' is what every child has been told, and the stem says nothing against it. Say that wild raccoons eat what they find on the spot, or that the paws have so fine a touch that they can find in the dark what the eyes cannot see; or take the washing choice away."
+  }
+ },
+ "64d1464d07": {
+  "first": {
+   "question": "Volunteers across North America catch monarch butterflies each fall, mark each one with a tiny sticker printed with its own code, and let it go. Anyone who finds a tagged monarch later can report the code. Where on the butterfly does the sticker go?",
+   "answer": "On one of its wings",
+   "choices": [
+    "On one of its wings",
+    "Around one of its legs",
+    "On its back, between its wings",
+    "On its belly, between its legs"
+   ],
+   "context": "A monarch's tag is a light, round sticker pressed onto the underside of one of its back wings. When someone finds that butterfly and reports the code, biologists learn how far it flew."
+  },
+  "first_hash": "e2eb450b1e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e2eb450b1e",
+    "was": {
+     "question": "Volunteers across North America catch monarch butterflies each fall, mark each one with a tiny sticker printed with its own code, and let it go. Anyone who finds a tagged monarch later can report the code. Where on the butterfly does the sticker go?",
+     "answer": "On one of its wings",
+     "choices": [
+      "On one of its wings",
+      "Around one of its legs",
+      "On its back, between its wings",
+      "On its belly, between its legs"
+     ],
+     "context": "A monarch's tag is a light, round sticker pressed onto the underside of one of its back wings. When someone finds that butterfly and reports the code, biologists learn how far it flew."
+    },
+    "why": "Nothing said what the tags are for or what the spot must do; both are now in the stem, and the context says why it does not spoil the flight."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the tags are for (to learn where the monarchs fly for the winter) and what the spot must do: hold a flat sticker that will not come off the furry body, can be read when the butterfly rests, and is light enough not to hinder it."
+  }
+ }
+}
