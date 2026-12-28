@@ -1,0 +1,93 @@
+# The Law of Demand: fact sheet (T3, 7th grade, G7.2)
+
+Pages were read on 2026-12-28 with WebFetch. "Search only" marks a page seen through the search tool's report and not opened (many sites refused WebFetch that day). Made-up scenes (Lou, the car washes, the bananas, the London drivers, the Netflix neighbors) claim no source; the idea in each has one.
+
+## Facts
+
+**The law and its reasons**
+- F1. The law of demand: "when the price of a good rises, the amount demanded falls, and when the price falls, the amount demanded rises." (David R. Henderson, Econlib) https://www.econlib.org/library/Enc/Demand.html
+- F2. The law holds "conditional on all else being equal": the buyers' incomes, their tastes and the prices of other goods. https://en.wikipedia.org/wiki/Law_of_demand ; "holding other factors constant" https://grokipedia.com/page/Law_of_demand
+- F3. Two things that are easily mixed up. A change in how much people buy because the price of the thing itself changed is one; a change in demand (they want more or less of it at the same price, because of taste, weather, income or the price of another thing) is the other. https://grokipedia.com/page/Law_of_demand ; https://en.wikipedia.org/wiki/Law_of_demand . Demand is the whole list of what a person would buy at each price. https://www.econlib.org/library/Topics/College/demand.html
+- F4. Why people buy less at a higher price: they switch to something that now looks cheaper (the substitution effect), and their money goes less far (the income effect). https://grokipedia.com/page/Law_of_demand
+- F5. A treat can be "deferred or forgone" when its price rises, and a thing that people need is cut back less, "because consumers cannot easily reduce consumption". The more substitutes a thing has, the more its buyers cut back. https://grokipedia.com/page/Price_elasticity_of_demand
+
+**London, 2003**
+- F6. The charge began on February 17, 2003 at 5 pounds a day. Ken Livingstone, the mayor, brought it in and Transport for London ran it. https://en.wikipedia.org/wiki/London_congestion_charge ; https://grokipedia.com/page/London_congestion_charge . Its aim was to cut traffic: central speeds were little over 10 miles an hour. https://moneyweek.com/380544/17-february-2003-london-introduces-the-congestion-charge
+- F7. Hours at the start: 7:00 am to 6:30 pm, Monday to Friday (search only, an account of the launch in the search report; Grokipedia gives 18:00, which is the later closing hour, and MoneyWeek gives the hours of 2021). The pound averaged $1.6079 in February 2003 (Federal Reserve G.5, search only: https://www.federalreserve.gov/releases/g5/20030303/), so 5 pounds were $8.04.
+- F8. Buses, licensed taxis and motorcycles were exempt (Litman, search only; MoneyWeek for buses and taxis); bicycles pay nothing (search only). On the first day 300 more buses ran. Wikipedia page, F6.
+- F9. After six months the city's office counted 60,000 fewer cars and delivery vehicles a day entering than the year before. Of the drop, 50 to 60 percent had moved to public transport, 20 to 30 percent now kept out of the zone, 15 to 25 percent shared cars, and the rest made fewer trips, came at other hours, or used motorbikes and bicycles. About 4,000 fewer people came each day. Wikipedia page, F6. (Planetizen's summary gives 50,000 fewer cars alone, search only.) NOT USED: what the charge did to shops, which is disputed (John Lewis said that it hurt; the city's office found little).
+
+**Boulder's water**
+- F10. Before 1962 Boulder's homes paid "a flat rate each month without regard to amount of water used"; meters were in by 1962 and the charge became $0.35 per 1,000 gallons. The figures for 1962 to 1968 showed an average drop in use per household of 36 percent. (Utah State University bulletin, search only) https://collections.lib.utah.edu/details?id=1142991
+- F11. Steve Hanke, "Demand for Water under Dynamic Conditions" (Water Resources Research, 1970), abstract: use inside the home fell by 36 percent after the meters went in and then stayed at the lower level; people "do not return to their old use patterns". (search only) https://zendy.io/title/10.1029/wr006i005p01253 . Boulder's own water plan of 1996 says the same, and names the belief that he disproved: that people cut back at first and then slide back. (search only) https://dnrweblink.state.co.us/CWCB/0/doc/23893/Page7.aspx . The bulletin gives the 36 percent for the whole household and the abstract for use indoors, so the stem says "about a third".
+- F12. A bathtub holds about 36 gallons when full (search only: https://www.tomsofmaine.com/blogs/thinking-sustainably/bath-vs-shower-water-usage ; 30 to 45, Portland's water bureau, https://www.portland.gov/water/water-efficiency-programs/save-water-home). Working: 1,000 / 40 = 25; 1,000 / 36 = 27.8. "About 25 baths."
+- F13. Water is the "standard example" of a thing that people are said to buy in the same amount at any price, and Henderson shows that it is not so: homes can do larger loads of laundry, and farmers can change their crops. https://www.econlib.org/library/Enc/Demand.html
+
+**Gasoline**
+- F14. Regular gasoline averaged $2.93 a gallon in the summer of 2007 (EIA summer outlook, search only: https://www.eia.gov/outlooks/steo/special/summer/2008_summer_fuels.pdf), passed $4 in June and July 2008 (https://www.eia.gov/todayinEnergy/detail.php?id=7510), peaked at $4.11 in July and was $1.73 late in the year (search only: https://e360.yale.edu/digest/public-transit-use-surges-in-us-even-as-gasoline-prices-plummet).
+- F15. "Americans drove 966 million fewer miles in May than they did a year earlier, a 3.7% decline." https://econbrowser.com/archives/2008/08/americans_makin . (966 million is likely the page's slip for 9.66 billion; only the percent is used.)
+- F16. Over the whole of 2008 Americans used 3.2 percent less gasoline than in 2007. EIA page, F14; it blames "the recession and high gasoline prices" together, so no question gives the price all the credit.
+- F17. Time: buyers of gasoline respond much more in the long run than in the short. Grokipedia gives -0.03 to -0.2 at first and -0.7 to -0.8 later, "as consumers adjust". https://grokipedia.com/page/Price_elasticity_of_demand . A survey of many studies has means of -0.34 and -0.84, or about two and a half times as much (search only: https://arodes.hes-so.ch/record/358/files/CR_1_12_2_Baranzini.pdf).
+
+**Ivory balls and billiard tables**
+- F18. Good billiard balls had to be of ivory, and ivory was costly; a tusk gave on average only three balls. https://99percentinvisible.org/episode/the-post-billiards-age/ . (Wikipedia: no more than eight from the two tusks of one elephant. The stem says "only a few".) https://en.wikipedia.org/wiki/Billiard_ball
+- F19. Michael Phelan was the first big maker of billiard tables and gear, and the cost of ivory hurt his efforts to grow. 99 Percent Invisible page, F18. His firm was Phelan and Collender of New York. https://en.wikipedia.org/wiki/Michael_Phelan_(billiards)
+- F20. The firm offered $10,000 for something that would do in place of ivory. https://grokipedia.com/page/John_Wesley_Hyatt (1863); others say 1864 or later, so the stem says "in the 1860s". Hyatt's celluloid balls did not bounce as they should, and it is not known that anyone was paid. F18 pages; https://sciencehistory.org/distillations/celluloid-the-eternal-substitute . (Grokipedia's introduction says that he won it; the others do not, and no question says so.)
+- F21. A complement is a thing used with another. When one grows costly, fewer of the other are bought: hot dogs and buns. https://grokipedia.com/page/Complementary_good ; https://en.wikipedia.org/wiki/Complementary_good
+- F22. A substitute is a thing that can take the place of another. When one grows costly, more of the other is bought. https://grokipedia.com/page/Complementary_good ; https://www.econlib.org/library/Enc/Demand.html
+
+**Wanting more, or only buying more**
+- F23. The numbers for bananas are made up. The test is F3's: more bought at the SAME price is a rise in demand; more bought at a lower price is not.
+
+**Netflix, 2011**
+- F24. $9.99 a month had bought one disc at a time by mail and unlimited films over the Internet. On July 12, 2011 Netflix announced $7.99 for each, so $15.98 for both, "a 60% increase"; old members changed on or after September 1. https://thenextweb.com/news/do-you-stream-and-rent-dvds-from-netflix-your-plan-just-went-up-60 (15.98 / 9.99 = 1.60)
+- F25. In the third quarter it lost about 800,000 American customers and ended September with 23.8 million. https://www.nbcnews.com/news/amp/wbna45023556 . It had 24.6 million three months before (CNN Money and Consumerist, search only).
+- F26. A buyer keeps a thing while it is worth more to him than its price. Economists build the whole market's demand from what each buyer would pay. https://www.econlib.org/library/Topics/College/demand.html
+
+**Trash by the bag**
+- F27. Charlottesville, Virginia, began on July 1, 1992 to ask for an 80-cent sticker on each 32-gallon bag. Don Fullerton and Thomas Kinnaman counted and weighed the trash of 75 households before and after. Volume fell 37 percent and weight 14 percent; recycling rose 16 percent by weight. https://econpapers.repec.org/RePEc:nbr:nberwo:4670 ; the date, search only: https://csmonitor.com/1994/0621/21092.html
+- F28. Households "tended to stuff significantly more trash into each bag". Trucks took only bags with a sticker. About a quarter of the drop in weight was dumped where it should not have been, some of it in the university's bins. https://www.city-journal.org/article/garbage-in-garbage-out . So "they dumped it elsewhere" is never offered as a wrong choice. Cities charge by the bag to make people "generate less waste". https://archive.epa.gov/wastes/conserve/tools/payt/web/html/index.html
+
+**Nets in Kenya**
+- F29. Jessica Cohen and Pascaline Dupas ran a trial at clinics for pregnant women in western Kenya between 2006 and 2009, with 20 clinics, some of which gave nets away while others asked a small price. The share of women who took one fell by 60 percentage points when the price went from nothing to 60 cents. https://www.povertyactionlab.org/evaluation/free-distribution-or-cost-sharing-evidence-malaria-prevention-experiment-kenya
+- F30. Follow-up visits to the homes found that the women who had paid "were no more likely to use nets than those who received ITNs for free." (search only: https://www.nber.org/papers/w14406.pdf and the Poverty Action Lab's summary)
+- F31. The belief that was tested: that a price screens out those who would not use the thing and makes the rest value it. Poverty Action Lab page, F29.
+
+**For the card, not asked**
+- F32. One gas station that raises its price alone loses most of its buyers, for a rival is across the road: a study of Perth, Australia found that a 1 percent higher price cost a station facing a rival nearly 19 percent of its sales, and about 6 percent where the next one was 4.2 kilometers off. (Wang, search only) https://ageconsearch.umn.edu/record/161985/files/j.1467-8489.2009.00468.x.pdf
+- F33. SUV sales in the United States fell 39.3 percent from 2007 to 2008 (search only: https://www.cars.com/articles/2008-year-end-truck-sales-wrap-up-453724/): a complement of costly gasoline, in a bad year for all cars.
+- F34. A Boston hospital raised the price of sugary soda in its cafeteria by 45 cents (35 percent) in 2008. Sales of it fell 26 percent, and diet soda sales rose 20 percent. Posters alone had no effect of their own. https://pmc.ncbi.nlm.nih.gov/articles/PMC2901278
+
+Looked at and left out: Amazon's one-franc shipping in France (no source but Ariely's book, told again); margarine (the tax of 1902 sent some buyers back to butter and some to white margarine, so two answers fit); teenagers and cigarettes (no page opened); the Michelin guide (the cooking bank has it).
+
+## Mistakes a 7th grader makes
+- More was sold at a higher price, so the law is wrong (Lou).
+- The poorest buyer always leaves first (London, Netflix).
+- Every sale that one shop loses goes to its rival (car wash).
+- People need it, so the price makes no difference (Boulder, Kenya).
+- People get used to a price and go back to their old ways (gasoline).
+- A price changes only what is bought of the thing itself (billiard tables).
+- People bought more, so they want it more (bananas).
+- Those who like a thing least, or are angriest, are the ones who leave (Netflix).
+- A price works on what its makers meant, and not on what it is put on (trash).
+- Those who will not pay do not want it (Kenya).
+
+## Self-check
+(0) what the stem leaves open to a reader who knows nothing of it, written from the stem alone, and the words that close it; (a) the first guess of a bright 12-year-old who has never been taught any economics, with the key covered; (b) each wrong choice read into the stem, and what goes against it; (c) what only the key has; (d) the mistake behind each wrong choice and why it is false here.
+
+| # | (0) | (a) | (b) | (c) | (d) |
+|---|---|---|---|---|---|
+| 1 Lou | Were there other sellers? "The only cart". Were the cones better? "The same size and made the same way". Why more in July? "Hot". | That small rises do not matter, or that the law is about needs | "A sign of a better cone" strains against "made the same way"; the other two contradict no fact | Nothing: "July" and "sold" stand in wrong choices too | Needs only: the law speaks of any thing. Too little: then why ninety and not fifty? Better cone: the heat explains it, and the cone was the same (F1, F2, F3) |
+| 2 London | Was it a fine? No, a charge, "anyone who drove there". Was there another way in? "Bus, train or bicycle"; "trains ran there from all sides". How much is five pounds? "About eight dollars". | The cleaner, who has the least money | None of the three is ruled out by the stem; each carries its own bar (far from a train, tools, samples) | "Highest pay" against "lowest pay": both ends are there. It is the only one with a train | Poorest first, most payments first, most annoyed first: each looks at the hurt and not at what else will do (F5, F9) |
+| 3 Car washes | Did he do worse work? "The same work". Was the other one full? "Each has time to wash more". Fewer cars, less dirt? "As many cars as before, and they get just as dirty". Why did anybody stay? "One at each end" of the town. | About 120 | "None" strains against ten dollars beside fifteen; "more than 120" cannot be, since friends who switch are among the 120 | Nothing: a number or "none", then "since", in all four | Fixed number of washes; counting the friends twice; a rival gains only by his own deeds (F4, F5) |
+| 4 Boulder | Was there a shortage or an order? "No rule told anyone to use less". Was it too costly? "Enough for about 25 baths". How did they pay before? "The same sum every month, however much". | They could not afford what they needed | "Now too costly" strains against 25 baths for 35 cents; "never come out of the tap" against "used" | Nothing: all four begin "Much of the water"; "before" is in three | Less used means need unmet; paying mixed up with using; the need changed (F10, F11, F13) |
+| 5 Gasoline | Why only a little? "Still had to get to work". Did pay rise? "Pay and all other prices just as they were". Did it in fact stay high? "Had come down again". | That people get used to it | "More of their pay each year" goes against "pay ... just as they were" | Nothing: "grown" is in two; it alone has cars | Used to it: the money is still paid at each fill. All who could: only what can be done in a month. More of pay: pay and price both stand still (F17) |
+| 6 Ivory balls | Why did he want a cheap ball? "They cost a great deal", and he "made billiard tables". Did tables change in price? "The same as before". Was the new ball worse? "Just as good". | Fewer ivory balls, and as many tables | "As many ivory balls" and "more ivory balls" strain against "just as good for a tenth of the price" | Nothing: each half stands in another choice | Own price only; forgets the substitute; a bigger game takes more of everything (F21, F22) |
+| 7 Bananas | Better fruit? "No better than before". Did other shops change? "No other shop nearby". | 450 pounds at 20 cents, the biggest number | None is contradicted: all four could happen, and the question is what each would show | It is the only one at the old price, and that is the idea | Each of the other three moves the price as well, so the boss's reason still covers it (F3, F23) |
+| 8 Netflix | Did the films get worse? "Stayed just as good". May he keep one of the two? "Gave something up". When does a neighbor pay? "If the price is no higher than that". | Ed, who hardly ever watches | Dora and Bea go against the rule in the stem, and Ed against "had both at the old price" (that is the reasoning asked for) | Nothing: four names, four sums, four habits | Least use, least pay, most anger: none of them is the limit that he set (F26) |
+| 9 Trash | Did they pay before? "Nothing more for putting out one more bag". Could they skip the sticker? Trucks took a bag "only if it had a sticker". Heavy bags? "The same for a light bag as for a heavy one". | Far fewer bags and far less weight | "As many bags" twice strains against 80 cents for each; no clause forbids it | Nothing: each half stands in another choice, but for "a little less" | The hope taken for the deed; saving by lighter bags; 80 cents too small to matter (F27, F28) |
+| 10 Nets | What is a net for? "Keeps them off at night". Why charge? "Surer to use it". Did they know who used one? "Visitors went to their homes". | It made those who paid take better care of it | "Value a net more highly" goes against "no more likely to be using"; "did not care to have a net" against sixty more in a hundred where it was free | Nothing: "turned away" is in two | The tested belief, in two halves; not paying taken for not wanting (F29, F30, F31) |
+
+Weakest when first drafted, and rewritten: London (three drivers who plainly could not leave the car, with no reason to pick them; each wrong choice now has a pull of its own) and Boulder (a choice about wells that no words shut out).
+Three questions test "something else changed" against "the price did it" in different ways: Lou (more sold at a higher price), the bananas (more sold at a lower one), and Boulder's third choice. The first two are both named in the core.
+Single source or search only: Boulder (F10, F11: three reports in the search tool, no page would open), the visits in Kenya (F30), the hours in London (F7), the half and more who changed to public transport (F9, Wikipedia from the city's own report).
