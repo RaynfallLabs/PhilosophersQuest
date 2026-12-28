@@ -1,0 +1,155 @@
+{
+ "unit": "the-first-paper-money",
+ "questions": {
+  "b90288031f": {
+   "verdict": "pass",
+   "why": "The new wrong choice is false: iron was cheap in Sichuan and iron coins flooded the markets; copper was what ran short.",
+   "mend": [],
+   "sources": [
+    "https://zh.wikipedia.org/wiki/交子",
+    "https://en.wikipedia.org/wiki/Tieqian"
+   ]
+  },
+  "4252bc3163": {
+   "verdict": "pass",
+   "why": "The bearer rule is now tested against a theft and a name in the book. The context's case is Miller v Race (1758), as told: note robbed from the mail, honest innkeeper, judgment for him.",
+   "mend": [],
+   "sources": [
+    "https://swarb.co.uk/miller-v-race-1758/",
+    "https://unenumerated.blogspot.com/2006/01/from-contracts-to-money.html"
+   ]
+  },
+  "e3aec0707b": {
+   "verdict": "pass",
+   "why": "\"By his account\" gives the motive to Pepys, whose words are \"on purpose to give cause to retell it, and so spend time\".",
+   "mend": [],
+   "sources": [
+    "https://gutenberg.org/cache/epub/4177/pg4177-images.html"
+   ]
+  },
+  "edf857c6bd": {
+   "verdict": "pass",
+   "why": "What stood behind the note is now told and right: from 1276 to 1309 it was paid only when the local office had silver, and the promise ended in 1310. Polo's lines are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://fee.org/articles/marco-polo-on-money/",
+    "https://nakedcapitalism.com/2024/03/the-rise-and-fall-of-paper-money-in-yuan-china-1260-1368.html",
+    "https://e-space.mmu.ac.uk/635747"
+   ]
+  },
+  "7f0d9cc3be": {
+   "verdict": "pass",
+   "why": "The choice that could be argued (the order) is gone, and the key gives its reason. The order, \"No person has refused\", coins about three months later and half value in 1717 are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Card_money_in_New_France",
+    "https://en.wikipedia.org/wiki/History_of_Canadian_currencies"
+   ]
+  },
+  "9b518021e0": {
+   "verdict": "pass",
+   "why": "The second right answer (draining silver) is gone; false bills gave Congress no cause to print fewer. Franklin: the enemy \"resolved to deprive us of its use by depreciating it\".",
+   "mend": [],
+   "sources": [
+    "https://allthingsliberty.com/2015/10/faking-it-british-counterfeiting-during-the-american-revolution/"
+   ]
+  },
+  "c1f92bff16": {
+   "verdict": "pass",
+   "why": "The saying is now placed long afterward, which fits its first dated use (1837). Nothing else changed.",
+   "mend": [],
+   "sources": [
+    "https://greensdictofslang.com/entry/4jydeny",
+    "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/war-and-government"
+   ]
+  },
+  "769ab2d4f0": {
+   "verdict": "pass",
+   "why": "The riddle is gone and the key is sound (markets closed after two or three days). But \"There was no gold or silver behind them\" has no source, and Encyclopaedia Iranica says that merchants of the Persian Gulf in foreign trade might exchange the notes for gold, by permit. The townspeople could not, and that is all the question needs. (Iranica was read as a search extract: the page refuses to open.)",
+   "mend": [
+    {
+     "where": "question",
+     "old": "There was no gold or silver behind them.",
+     "new": "The townspeople could not trade them in for gold."
+    }
+   ],
+   "sources": [
+    "https://www.iranicaonline.org/?p=7489",
+    "https://historyofinformation.com/detail.php?entryid=305",
+    "https://en.wikipedia.org/wiki/Gaykhatu"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "There was no gold or silver behind them.",
+     "new": "The townspeople could not trade them in for gold."
+    }
+   ],
+   "was": "a26f0712d1"
+  },
+  "aeaa78dbc3": {
+   "verdict": "pass",
+   "why": "Sound, but the scene reader's thin is open: Congress has no right to tax, and then a tax brings bills in to Congress. The states would have had to gather it and send it on, as Congress asked them to do. The other small cuts make room for that.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "hardly any gold or silver",
+     "new": "hardly any silver"
+    },
+    {
+     "where": "question",
+     "old": "they sent very little",
+     "new": "they sent little"
+    },
+    {
+     "where": "question",
+     "old": "losing their worth",
+     "new": "losing worth"
+    },
+    {
+     "where": "question",
+     "old": "the only real cure",
+     "new": "the only cure"
+    },
+    {
+     "where": "question",
+     "old": "How would a tax have helped",
+     "new": "How would a tax sent on by the states have helped"
+    }
+   ],
+   "sources": [
+    "https://www.masshist.org/publications/adams-papers/index.php/view/ADMS-04-02-02-0111",
+    "https://allthingsliberty.com/2019/01/continental-congress-vs-continental-army-paying-for-it-all/",
+    "https://docsouth.unc.edu/csr/index.php/page/p14-242"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "hardly any gold or silver",
+     "new": "hardly any silver"
+    },
+    {
+     "where": "question",
+     "old": "they sent very little",
+     "new": "they sent little"
+    },
+    {
+     "where": "question",
+     "old": "losing their worth",
+     "new": "losing worth"
+    },
+    {
+     "where": "question",
+     "old": "the only real cure",
+     "new": "the only cure"
+    },
+    {
+     "where": "question",
+     "old": "How would a tax have helped",
+     "new": "How would a tax sent on by the states have helped"
+    }
+   ],
+   "was": "1288e7dee8"
+  }
+ }
+}

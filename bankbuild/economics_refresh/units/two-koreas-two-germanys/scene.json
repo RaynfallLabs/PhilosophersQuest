@@ -86,12 +86,13 @@
   "fits": {
    "Left the farm and mended engines in a repair shop": "no, because a repair shop or a factory in the North would need such men",
    "Risen to give the orders in a great factory": "no, because the government chose someone to run each factory, and it could be he",
-   "Owned a firm that had grown from his own shop": "could be: private business of every size was ended",
+   "Kept a firm that had grown from his own shop": "could be: private business of every size was ended",
    "Built trucks in a works with thousands of others": "no, because the North began to make trucks"
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": ""
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  },
  "26ccc7142b": {
   "retell": "East Germany's state factories make old-fashioned goods. Western goods are scarce and dear. In July 1990 people get Western money, the shops fill with Western goods, and people buy those. The factories' output falls by a third in a month. How had they lasted forty years?",
@@ -189,5 +190,66 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "5bcb9ba6b6": {
+  "retell": "A night photo shows South Korea bright and North Korea dark. Ben says that the South must have been given the power plants in 1945. I am to pick the true fact that shows him wrong.",
+  "guessed": [],
+  "could_be": [
+   "in 1945 most of the electric power was made in the North",
+   "the North was the richer in factories at the split"
+  ],
+  "fits": {
+   "In 1945 most of Korea's crops were grown in the South": "no, because crops say nothing of power",
+   "In 1945 most of the South's power came from the North": "could be: if the South had to get its power from the North, then the plants were in the North",
+   "In 2014 the average Southerner used far more power": "no, because that fits what Ben says",
+   "The South has about twice as many people as the North": "no, because the number of people says nothing of power plants"
+  },
+  "left_asking": "If the North had the power plants, then why is it the North that is dark? That matters more than Ben's mistake.",
+  "verdict": "thin",
+  "needs": "The stem never says how the two halves were run after the split, so the answer knocks down Ben's reason and leaves nothing in its place. Add a line: 'After the split the North's government took over every farm and business, and in the South people could own them.'",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "5b562d619d": {
+  "retell": "Coffee beans cost four times as much. In the West the shops raise prices and families go to cheaper brands. In the East the rulers take away the cheapest coffee and sell a half-coffee mix in its place, with two dear kinds left. What did the rulers decide for people that Western families decided for themselves?",
+  "guessed": [
+   "what 'settle for' means here: I first read it as 'accept'",
+   "that a Western family could also choose to drink less or none"
+  ],
+  "could_be": [
+   "what to give up when coffee was dear",
+   "what they would drink",
+   "what price to pay"
+  ],
+  "fits": {
+   "Which shop to buy its coffee from": "no, not likely: the government owned all the shops",
+   "How much coffee to buy in one week": "no, because nobody is said to have been told how much to buy",
+   "How much of its pay to spend on food": "no, because only coffee is spoken of",
+   "How to save when coffee grew expensive": "could be: the rulers chose the mix for them, and a Western family chose a cheaper brand"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "'What did the rulers settle for the buyers' reads at first as 'settle for', to put up with, and I had to go back over it. Ask it plainly: 'Each family in the West decided something for itself that the rulers of the East decided for the buyers of cheap coffee. What was it?'",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "97ff6b3b22": {
+  "retell": "East Germany gets poor oranges from Cuba by swapping machines. Better ones grow nearer but cost Western money, which it lacks. Its own marks can be spent only at home and no bank abroad changes them. What would make a grower glad to take them?",
+  "guessed": [
+   "whether I may change the bank rule in my answer or must leave it standing"
+  ],
+  "could_be": [
+   "if East Germany had things to sell that he wanted to buy",
+   "if a bank would change them for his own money",
+   "if he got a great many of them"
+  ],
+  "fits": {
+   "More things for sale in East Germany that he wanted": "could be: marks can be spent only there, so they are worth what there is to buy there",
+   "More marks for each orange than he had asked for": "no, because more of what he cannot use is no use",
+   "Paper and printing that nobody else could copy": "no, because a real mark was already no good to him",
+   "A law in East Germany that set what a mark was worth": "no, because such a law does not reach him"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  }
 }

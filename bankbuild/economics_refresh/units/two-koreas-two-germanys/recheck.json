@@ -1,0 +1,150 @@
+{
+ "unit": "two-koreas-two-germanys",
+ "questions": {
+  "9c3ef7980c": {
+   "verdict": "pass",
+   "why": "\"World War II\" closes the only question that the old stem left. Two officers, one night, one map are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://grokipedia.com/page/Division_of_Korea",
+    "https://en.wikipedia.org/wiki/Division_of_Korea"
+   ]
+  },
+  "26ccc7142b": {
+   "verdict": "pass",
+   "why": "\"Only\" is gone (Golfs and Mazdas were sold for East German marks), and the stem says what was wrong with the East's goods. Output down 35 percent in July 1990 and \"keine Alternative\" for the buyers are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://www.bpb.de/themen/deutschlandarchiv/163470/bananen-gute-apfelsinen-erdnuesse-u-a-sind-doch-keine-kapitalistischen-privilegien/?p=all",
+    "https://www.brookings.edu/articles/east-germany-in-from-the-cold-the-economic-aftermath-of-currency-union/",
+    "https://www.berliner-kurier.de/article/west-autos-im-osten-so-kamen-golf-citroen-volvo-in-die-ddr-2256294"
+   ]
+  },
+  "fa7e9fbc54": {
+   "verdict": "pass",
+   "why": "Half of the households with a color television (52 percent in 1988) shuts out the rich, who are a live rival. Bread, rents, four months' pay and the high prices meant to bring in money are confirmed.",
+   "mend": [],
+   "sources": [
+    "https://www.berliner-zeitung.de/article/318440",
+    "https://de.statista.com/statistik/daten/studie/249261/umfrage/ausstattung-der-ddr-haushalte-mit-ausgewaehlten-technischen-konsumguetern"
+   ]
+  },
+  "1d1d37d667": {
+   "verdict": "pass",
+   "why": "The count ($130 paid, about $2 kept) and \"many workers\" are what the reports say, five pies at 2,000 won beat 8,700, and the key is no longer the stem's own words.",
+   "mend": [],
+   "sources": [
+    "https://www.koreatimes.co.kr/southkorea/others/20140313/nk-government-steals-985-of-wages-from-gaeseong-workers",
+    "https://www.koreatimes.co.kr/southkorea/20140417/choco-pie-is-our-lifeline-say-gaeseong-workers",
+    "https://www.hancinema.net/choco-pies-fuel-productivity-at-gaeseong-47566.html"
+   ]
+  },
+  "33562befab": {
+   "verdict": "pass",
+   "why": "The gap is closed: who owned and who chose is told. One word is too strong: small private firms were still allowed in the North at first (12.2 percent of industrial output with the craftsmen in 1949, 1.1 percent in 1955), so a boy might have OWNED such a firm for some years. What he could never have done is keep it past 1958. (Those shares were read as a search extract: the page refuses to open.)",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "Owned a firm that had grown from his own shop",
+     "new": "Kept a firm that had grown from his own shop"
+    }
+   ],
+   "sources": [
+    "https://countrystudies.us/north-korea/45.htm",
+    "https://digitalarchive.umd.edu/document/95560/download",
+    "https://grokipedia.com/page/Chung_Ju-yung",
+    "https://en.wikipedia.org/wiki/Songbun"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "Owned a firm that had grown from his own shop",
+     "new": "Kept a firm that had grown from his own shop"
+    }
+   ],
+   "was": "33562befab"
+  },
+  "5bcb9ba6b6": {
+   "verdict": "pass",
+   "why": "Two choices now speak of the start, and both are true. Two small gains: (1) the North cut the power in May 1948, so \"In 1948\" is true only of the first months; from the liberation of 1945 the South took more than half of its power from the North (the Baker Institute paper, read as a search extract; the US Army history gives southern plants only 9 percent of the need), which is also the year Ben speaks of. (2) The scene reader asks why the North is dark, then: a sentence on who owned the businesses gives him the answer.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "In 1948 most of the South's power came from the North",
+     "new": "In 1945 most of the South's power came from the North"
+    },
+    {
+     "where": "question",
+     "old": "that a war later left both sides in ruins.",
+     "new": "that a war later left both sides in ruins. In the North the government took over every business, while in the South people could own theirs."
+    }
+   ],
+   "sources": [
+    "https://www.koreajoongangdaily.com/opinion/fountainhow-north-lost-control-of-its-power/11297151",
+    "https://countrystudies.us/south-korea/9.htm",
+    "https://www.bakerinstitute.org/sites/default/files/2026-11/20261120-Ryu%20and%20Collins-South%20Korea%27s%20Electricity%20Sector-Working%20Paper.pdf",
+    "https://oreilly.com/library/view/north-korea/9780415650489/13_Chapter_03-1.xhtml",
+    "https://countrystudies.us/north-korea/45.htm"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "In 1948 most of the South's power came from the North",
+     "new": "In 1945 most of the South's power came from the North"
+    },
+    {
+     "where": "question",
+     "old": "that a war later left both sides in ruins.",
+     "new": "that a war later left both sides in ruins. In the North the government took over every business, while in the South people could own theirs."
+    }
+   ],
+   "was": "f686692382"
+  },
+  "5b562d619d": {
+   "verdict": "pass",
+   "why": "The price is now that of the beans, the two dearer kinds are told, and every wrong choice is a thing that families settled in both countries. The scene reader stumbled on \"settle for\" (to put up with); \"decide\" says it plainly.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "What did the rulers settle for the buyers of cheap coffee that a family in the West settled for itself?",
+     "new": "What did the rulers decide for the buyers of cheap coffee that a family in the West decided for itself?"
+    }
+   ],
+   "sources": [
+    "https://www.nordkurier.de/panorama/als-erichs-kroenung-in-der-ddr-ploetzlich-auf-dem-kaffeetisch-stand-4748601",
+    "https://en.wikipedia.org/wiki/East_German_coffee_crisis"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "What did the rulers settle for the buyers of cheap coffee that a family in the West settled for itself?",
+     "new": "What did the rulers decide for the buyers of cheap coffee that a family in the West decided for itself?"
+    }
+   ],
+   "was": "7c2b137b9b"
+  },
+  "97ff6b3b22": {
+   "verdict": "pass",
+   "why": "The question is sound now that it tells how the marks worked, but \"no bank abroad would change them\" is false: commercial banks and exchange offices in West Berlin did, at about five to one or worse. What is true and does the same work: East Germany itself would not change its marks back into Western money.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and no bank abroad would change them.",
+     "new": "and it would not change them for Western money."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/East_German_mark",
+    "https://www.das-parlament.de/2020/41/kehrseite/eintrittsgeld-fuer-die-ddr"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and no bank abroad would change them.",
+     "new": "and it would not change them for Western money."
+    }
+   ],
+   "was": "7ddc0547d4"
+  }
+ }
+}
