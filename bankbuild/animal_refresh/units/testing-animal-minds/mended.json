@@ -1,40 +1,4 @@
 {
- "11da69d824": {
-  "first": {
-   "question": "C. Lloyd Morgan's fox terrier, Tony, could let himself out of the garden by lifting the latch of the gate. Morgan had watched from a window the first time Tony managed it. How did the dog first lift the latch?",
-   "answer": "By chance, poking his head through the bars",
-   "choices": [
-    "By chance, poking his head through the bars",
-    "By copying a person he had seen lift the latch",
-    "By studying the latch, then lifting it at once",
-    "By sniffing out where people's hands touched it"
-   ],
-   "context": "Tony pushed his head between the bars here and there for a few minutes until it happened to lift the latch, and he learned the move bit by bit after that. A visitor seeing only the finished trick might credit the dog with reasoning, but Morgan held that trial and error explains it, and his canon says never to credit an animal with a higher power of mind when a simpler one explains what it does."
-  },
-  "first_hash": "ef6becfea4",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ef6becfea4",
-    "was": {
-     "question": "C. Lloyd Morgan's fox terrier, Tony, could let himself out of the garden by lifting the latch of the gate. Morgan had watched from a window the first time Tony managed it. How did the dog first lift the latch?",
-     "answer": "By chance, poking his head through the bars",
-     "choices": [
-      "By chance, poking his head through the bars",
-      "By copying a person he had seen lift the latch",
-      "By studying the latch, then lifting it at once",
-      "By sniffing out where people's hands touched it"
-     ],
-     "context": "Tony pushed his head between the bars here and there for a few minutes until it happened to lift the latch, and he learned the move bit by bit after that. A visitor seeing only the finished trick might credit the dog with reasoning, but Morgan held that trial and error explains it, and his canon says never to credit an animal with a higher power of mind when a simpler one explains what it does."
-    },
-    "why": "Nothing in the stem told luck from skill or copying, and the bars came from nowhere. Told what was at stake and what Morgan saw (Tony took no notice when the gate first opened, and learned slowly), so that only luck fits."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Copying a person or studying the latch fit as well, and the bars come from nowhere. Say what was at stake (visitors took the trick for reasoning, and Morgan wanted to know how it had begun), that the gate stood in iron railings which the dog used to look out through, and that he took weeks to become quick at it."
-  }
- },
  "3329b10bad": {
   "first": {
    "question": "Gordon Gallup gave four young chimpanzees a mirror for several days. Then he put them under anaesthetic and painted one eyebrow ridge and the opposite ear with a red dye that dried with almost no smell or feel. When they woke, he counted their touches to the marks, first with the mirror taken away and then with it back. What did the chimps do once the mirror was back?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what he wanted to find out and how they had behaved: at first they threatened the mirror as if a stranger stood there, but after two or three days they used it to pick their teeth and look at parts of themselves they could not see. Did they know who was in it?"
+  },
+  "check": {
+   "of": "d4759df7b9fb",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sciencehistory.org/stories/magazine/extended-family/",
+    "https://en.wikipedia.org/wiki/Mirror_test"
+   ]
   }
  },
  "084a543ea1": {
@@ -105,6 +79,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "An animal that takes the mirror for a stranger touches the glass or nothing. Say what the test asks (does she know that the elephant in the mirror is herself?), why there was a hidden mark (to see whether she only felt the paint), and that she passed; or tell what she touched and ask what it showed."
+  },
+  "check": {
+   "of": "444c6fdde356",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/"
+   ]
   }
  },
  "395865990d": {
@@ -141,6 +124,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The key is the one choice that I had ruled out. Say what the test means (a bird that touches a mark it can see only in the mirror may know itself) and what the cardboard is for (before it, no bird can see its mark, so any picking there is chance or the feel of the sticker). Then ask what the result did to the first claim, not which sheet got more picks."
+  },
+  "check": {
+   "of": "f1b9a02a2069",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060202",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1037/com0000223&resultType=core&format=json"
+   ]
   }
  },
  "4465eda41c": {
@@ -177,6 +170,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says what scraping before a mirror is meant to show, nor what each outcome would mean. Say that touching a mark seen only in a mirror is taken as a sign that an animal knows itself, that Gallup made that test, and what each side would expect the fish to do with a mark that looks like no parasite."
+  },
+  "check": {
+   "of": "e9730a243d98",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001529",
+    "https://en.wikipedia.org/wiki/Mirror_test"
+   ]
   }
  },
  "20d5157763": {
@@ -213,6 +216,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Explain the mark test: a dab of paint is put on an animal's face, and if it sees the mirror and touches its own face, it seems to know itself. Then say that the anise added to its own scent was to be the smell's version of the mark. Without this the strange new smell of the anise alone fits as well."
+  },
+  "check": {
+   "of": "6eab9e5156e0",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28797909&resultType=core&format=json",
+    "https://dvm360.com/view/can-sniffing-behavior-help-dogs-recognize-themselves",
+    "https://www.scientificamerican.com/blog/dog-spies/do-dogs-know-themselves/"
+   ]
   }
  },
  "2574bcf38c": {
@@ -249,6 +263,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'Time their reach' is unclear and nothing in the stem decides it. Say that how many stones were needed changed from one trial to the next, and ask what showed that the rooks judged the water level and were not simply trying their luck after each stone. The choice about spare stones also overlaps the key."
+  },
+  "check": {
+   "of": "989a926c4b0e",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/science/article/confirming-aesop-rooks-use-stones-to-raise-the-level-of-water-in-a-pitcher",
+    "https://www.sciencedaily.com/releases/2009/08/090806121754.htm"
+   ]
   }
  },
  "56ee522247": {
@@ -285,9 +309,90 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The whole stem leads to 'zero', and Sally Boysen is named without a word of who she is or that she doubted. Say that she studied counting in chimpanzees and warned that there might be a plainer reason; or ask what Pepperberg took his 'none' to mean."
+  },
+  "check": {
+   "of": "c32a0db62681",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/animals/article/birds-parrot-math-intelligence-animals",
+    "https://www.sciencedaily.com/releases/2005/07/050711013845.htm",
+    "https://en.wikipedia.org/wiki/Alex_(parrot)"
+   ]
   }
  },
- "aa8933bb28": {
+ "3ae437f085": {
+  "first": {
+   "question": "C. Lloyd Morgan's fox terrier, Tony, could let himself out of the garden by lifting the latch of the gate. Morgan had watched from a window the first time Tony managed it. How did the dog first lift the latch?",
+   "answer": "By chance, poking his head through the bars",
+   "choices": [
+    "By chance, poking his head through the bars",
+    "By copying a person he had seen lift the latch",
+    "By studying the latch, then lifting it at once",
+    "By sniffing out where people's hands touched it"
+   ],
+   "context": "Tony pushed his head between the bars here and there for a few minutes until it happened to lift the latch, and he learned the move bit by bit after that. A visitor seeing only the finished trick might credit the dog with reasoning, but Morgan held that trial and error explains it, and his canon says never to credit an animal with a higher power of mind when a simpler one explains what it does."
+  },
+  "first_hash": "ef6becfea4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ef6becfea4",
+    "was": {
+     "question": "C. Lloyd Morgan's fox terrier, Tony, could let himself out of the garden by lifting the latch of the gate. Morgan had watched from a window the first time Tony managed it. How did the dog first lift the latch?",
+     "answer": "By chance, poking his head through the bars",
+     "choices": [
+      "By chance, poking his head through the bars",
+      "By copying a person he had seen lift the latch",
+      "By studying the latch, then lifting it at once",
+      "By sniffing out where people's hands touched it"
+     ],
+     "context": "Tony pushed his head between the bars here and there for a few minutes until it happened to lift the latch, and he learned the move bit by bit after that. A visitor seeing only the finished trick might credit the dog with reasoning, but Morgan held that trial and error explains it, and his canon says never to credit an animal with a higher power of mind when a simpler one explains what it does."
+    },
+    "why": "Nothing in the stem told luck from skill or copying, and the bars came from nowhere. Told what was at stake and what Morgan saw (Tony took no notice when the gate first opened, and learned slowly), so that only luck fits."
+   },
+   {
+    "round": "p6",
+    "from": "11da69d824",
+    "was": {
+     "question": "C. Lloyd Morgan's fox terrier, Tony, could let himself out into the road. He lifted the latch of the iron gate with his head, and the gate swung open. A visitor who saw this might think that Tony had worked out what a latch does. But Morgan had watched him from the start. The first time the gate swung open, Tony only drew his head back and looked out between the bars somewhere else. He needed some ten or twelve tries, each quicker than the last, before he went straight to the right spot. How had he come to lift the latch that first time?",
+     "answer": "By luck, without meaning to",
+     "choices": [
+      "By luck, without meaning to",
+      "By skill, after studying the latch",
+      "By copying, after watching people",
+      "By scent, after sniffing the latch"
+     ],
+     "context": "Tony was looking out through the bars at the road, and one of the places where he put his head happened to be under the latch. He learned the trick bit by bit after that, by trial and error. Morgan is known for a rule that is now called Morgan's canon: never credit an animal with a higher power of mind when a simpler one explains what it does. Once Tony had the trick, he kept it for the rest of his life."
+    },
+    "why": "sources: iron bars, garden gate"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Copying a person or studying the latch fit as well, and the bars come from nowhere. Say what was at stake (visitors took the trick for reasoning, and Morgan wanted to know how it had begun), that the gate stood in iron railings which the dog used to look out through, and that he took weeks to become quick at it."
+  },
+  "check": {
+   "of": "3ca312b71517",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pigeon.psy.tufts.edu/psych26/morgan.htm",
+    "https://futilitycloset.com/2015/09/01/using-ones-head",
+    "https://en.wikipedia.org/wiki/C._Lloyd_Morgan"
+   ],
+   "fix": [
+    [
+     "the latch of the iron gate",
+     "the latch of the garden gate",
+     "sources: iron bars, garden gate"
+    ]
+   ]
+  }
+ },
+ "3725531ae2": {
   "first": {
    "question": "Bernd Heinrich hung a chunk of meat on a string about two feet long below a perch, for ravens that had never handled string. After hours of looking, one raven hauled it up, pulling a loop with its bill, pinning the loop under a foot and pulling again. Heinrich then shooed the bird off the perch. What did it do with the meat?",
    "answer": "Dropped it and flew off without it",
@@ -316,11 +421,49 @@
      "context": "Heinrich's ravens let go of the meat whenever they were chased off, as if they understood it was tied to the perch, while crows in his tests flew off with tied meat and had it jerked away when the string ran out. Heinrich took the ravens' sudden solution as a sign of insight; whether string-pulling shows insight is still studied."
     },
     "why": "The stem never said that the meat was still tied or why it mattered, and a raven letting go of its food only raised 'why?'. What it did is now told beside what the crows did, and the reason is asked. KEY CHANGED."
+   },
+   {
+    "round": "p6",
+    "from": "aa8933bb28",
+    "was": {
+     "question": "Bernd Heinrich tied a chunk of meat to a string about two feet long and hung it below a perch. His tame ravens had never handled string. After hours of looking, one of them hauled the meat up, loop by loop, pinning each loop under its foot. Heinrich shooed the raven away before it could eat, and it let go of the meat and flew off without it. Crows that were given meat on a string did something else. They flew off with it, and got a sharp jerk when the string ran out. What did Heinrich think that the raven had grasped and the crows had not?",
+     "answer": "That the meat was still fixed to the perch",
+     "choices": [
+      "That the meat was still fixed to the perch",
+      "That the meat was too heavy to carry off",
+      "That more meat would come the next day",
+      "That the man by the perch meant no harm"
+     ],
+     "context": "The raven let go of the meat as if it knew that the meat could not come with it. Heinrich's other ravens that had pulled up meat did the same when he shooed them. They had solved the puzzle all at once, with no trial and error that he could see. He took that as a sign of insight, which means seeing how to do a thing without first trying it out. Whether pulling up a string shows insight is still studied."
+    },
+    "why": "they gave it only glances"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the meat was still tied to the perch, and why he shooed the bird: a bird that did not grasp what the string did would fly off with the meat and be jerked back, and he wanted to see whether this one understood. As it stands, flying off with it, cutting the string and gulping it all fit."
+  },
+  "check": {
+   "of": "e70f8d71fd1d",
+   "round": "k3",
+   "verdict": "fail",
+   "why": "\"After hours of looking\" (and \"after hours of staring\" in the card) is not what happened. The account that the fact sheet cites says that the ravens examined the meat at once, then \"left it alone for nearly six hours, except for occasional glances\", before one of them hauled it up. Say: \"They looked it over and then left it alone for hours. At last one of them hauled the meat up\"; in the card, \"hours later, one hauled it up\".",
+   "sources": [
+    "https://www.gi.alaska.edu/alaska-science-forum/wit-wing",
+    "https://en.wikipedia.org/wiki/Common_raven"
+   ],
+   "fix": [
+    [
+     "After hours of looking, one of them hauled the meat up,",
+     "They looked it over and then left it alone for hours. At last one of them hauled the meat up,",
+     "they gave it only glances"
+    ],
+    [
+     "card: after hours of staring, one hauled it up",
+     "hours later, one hauled it up",
+     "they gave it only glances"
+    ]
+   ]
   }
  }
 }

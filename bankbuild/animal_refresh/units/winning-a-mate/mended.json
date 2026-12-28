@@ -1,76 +1,4 @@
 {
- "e0b31852e2": {
-  "first": {
-   "question": "Jessica Yorzinski's team fitted peahens with helmets carrying two small cameras, one filming the scene ahead and one filming the hen's eye, and let them watch peacocks fan and shiver their trains up close. A hen looked at a displaying male only about a quarter of the time. When she did look, where did her eyes mostly go?",
-   "answer": "The lower part of his train",
-   "choices": [
-    "The lower part of his train",
-    "The upper part of his train",
-    "His head and the crest on it",
-    "All parts of his train evenly"
-   ],
-   "context": "The hens gazed at the lower eyespots and feathers of the train and largely ignored the head, the crest and the upper train; when the lower train was hidden, they looked higher. The team concluded that the tall upper train draws a hen from far off, while close up she judges the lower part."
-  },
-  "first_hash": "7657eda32e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "7657eda32e",
-    "was": {
-     "question": "Jessica Yorzinski's team fitted peahens with helmets carrying two small cameras, one filming the scene ahead and one filming the hen's eye, and let them watch peacocks fan and shiver their trains up close. A hen looked at a displaying male only about a quarter of the time. When she did look, where did her eyes mostly go?",
-     "answer": "The lower part of his train",
-     "choices": [
-      "The lower part of his train",
-      "The upper part of his train",
-      "His head and the crest on it",
-      "All parts of his train evenly"
-     ],
-     "context": "The hens gazed at the lower eyespots and feathers of the train and largely ignored the head, the crest and the upper train; when the lower train was hidden, they looked higher. The team concluded that the tall upper train draws a hen from far off, while close up she judges the lower part."
-    },
-    "why": "Nothing favoured the low part over the top or the head. The result is now told, with the tall plants and the hidden lower part, and the question asks what the unwatched top is for. KEY CHANGED from 'The lower part of his train'."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing in the stem favours the low part over the top or the head. Give the reason that leads there: the hen stands close with her eyes at about the level of his legs, and the top of the fan towers over her head; or tell the result and ask what the tall top of the fan is then good for (being seen from far off over the grass)."
-  }
- },
- "3190b8a640": {
-  "first": {
-   "question": "A male superb bird-of-paradise courts a female in a New Guinea mountain forest by snapping up a black cape around a bright blue breast patch. Dakota McCoy's team found that super-black feathers like his reflect as little as 0.05 percent of the light that hits them, where an ordinary black feather reflects about 3 to 5 percent. What makes the cape so black?",
-   "answer": "Tiny branches curled up into light traps",
-   "choices": [
-    "Tiny branches curled up into light traps",
-    "Extra dark pigment in every feather",
-    "A film of dark oil from a preen gland",
-    "Feathers packed too tight to let light in"
-   ],
-   "context": "Under the microscope the smallest branches of each cape feather curve up into rows of deep, curved pits, and light that enters bounces from wall to wall until it is soaked up; the blackness comes from that structure, not mainly from pigment. The team suggests that so deep a black makes the blue beside it look brighter, almost glowing, though that is still the team's hypothesis."
-  },
-  "first_hash": "5c889afc92",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5c889afc92",
-    "was": {
-     "question": "A male superb bird-of-paradise courts a female in a New Guinea mountain forest by snapping up a black cape around a bright blue breast patch. Dakota McCoy's team found that super-black feathers like his reflect as little as 0.05 percent of the light that hits them, where an ordinary black feather reflects about 3 to 5 percent. What makes the cape so black?",
-     "answer": "Tiny branches curled up into light traps",
-     "choices": [
-      "Tiny branches curled up into light traps",
-      "Extra dark pigment in every feather",
-      "A film of dark oil from a preen gland",
-      "Feathers packed too tight to let light in"
-     ],
-     "context": "Under the microscope the smallest branches of each cape feather curve up into rows of deep, curved pits, and light that enters bounces from wall to wall until it is soaked up; the blackness comes from that structure, not mainly from pigment. The team suggests that so deep a black makes the blue beside it look brighter, almost glowing, though that is still the team's hypothesis."
-    },
-    "why": "Nothing ruled out more pigment. The stem now says how an ordinary black feather gets its colour and tells the team's gold test, which leaves only the shape. Tight packing, which nothing ruled out, gives way to a black powder that the gold would cover. Key unchanged."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that an ordinary black feather is already full of black pigment and still shines a little, because its smooth surface throws some light back. That rules out 'extra dark pigment' and leads to the shape of the feather."
-  }
- },
  "513923233c": {
   "first": {
    "question": "A male blue-footed booby courts a female by strutting before her and lifting his bright blue feet high. Alberto Velando's team found that his feet grow duller within 48 hours when he goes without food, and brighter again once he is fed fresh fish. The day after a female laid her first egg, they dulled her mate's feet with waterproof make-up. What did she do?",
@@ -105,6 +33,23 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what she still has to decide and what is at stake: 'A booby lays her eggs some days apart, and she can put more or less food into each. Her mate must help feed the chicks. Her second egg came on time.' As told, no second egg fits the same idea, and a bigger egg to make up for a weak father fits too. Ask 'What was her second egg like?'"
+  },
+  "check": {
+   "of": "26f7c54961fd",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s00442-006-0457-5&format=json&resultType=core",
+    "https://en.wikipedia.org/wiki/Blue-footed_booby"
+   ],
+   "fix": [
+    [
+     "card: Each such female then laid a smaller second egg than females whose mates were left alone.",
+     "Their mates' second eggs came out smaller than other females' did.",
+     "a group result, not each"
+    ]
+   ]
   }
  },
  "bb99110ae7": {
@@ -141,6 +86,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A barn owl is the best-known night hunter by ear, so it fits all that is told. Give one fact of this hunter that shuts out the owl and the snake: it flies on wings of bare skin, or finds its way by echoes and needs no echo to find this frog."
+  },
+  "check": {
+   "of": "84b35eb83fbe",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7923531/fullTextXML",
+    "https://en.wikipedia.org/wiki/T%C3%BAngara_frog"
+   ]
   }
  },
  "f7474fa8ff": {
@@ -177,6 +132,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say why a real female startles: the dance is fierce, much like the way a male threatens a rival, and a frightened female may fly off before she has chosen. Then I know what the male stands to lose; as told, dancing harder to win her back is a fair guess."
+  },
+  "check": {
+   "of": "e2117afadfee",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://science.umd.edu/biology/borgialab/bbnature.pdf",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Male%20satin%20bowerbirds%22%20startling%20robotic&format=json&resultType=core",
+    "https://me.umd.edu/news/story/robotic-female-lures-male-bowerbirds-into-experiment"
+   ]
   }
  },
  "1344178012": {
@@ -213,6 +179,24 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Dropping the gift and running is the plain guess, and nothing rules it out. Say which moment it is (she has seized the gift and may turn on him), that he has not yet mated and must not lose her or the gift, and that a spider strikes at what moves."
+  },
+  "check": {
+   "of": "29c3f39c6dd6",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ucm.es/data/cont/media/www/pag-33468/2008_BehavEcol_19_546.pdf",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1098/rsbl.2005.0392&format=json&resultType=core",
+    "https://en.wikipedia.org/wiki/Pisaura_mirabilis"
+   ],
+   "fix": [
+    [
+     "card: he collapses and lies motionless,",
+     "he may collapse and lie motionless,",
+     "only some males do it"
+    ]
+   ]
   }
  },
  "7c2c723916": {
@@ -249,6 +233,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The horns are never mentioned, so I do not know what hits what. Say: 'The rams meet horn to horn; the great curled horns are a hard shell of the stuff of fingernails, growing over a core that belongs to the skull.' Then fat on the brow and loose skin fall away, for they are not what is struck."
+  },
+  "check": {
+   "of": "037839baa814",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.actbio.2016.08.019&format=json&resultType=core",
+    "https://animaldiversity.org/accounts/Ovis_canadensis/"
+   ]
   }
  },
  "052f53a18b": {
@@ -285,6 +279,152 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the note is not from his throat and that some of his wing feathers are strangely thick and bent, unlike those of other birds. As told, whistling air or humming wingbeats fit as well as the scraping."
+  },
+  "check": {
+   "of": "09fb97aafba5",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Club-winged_manakin",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Machaeropterus%20deliciosus&format=json&resultType=core&pageSize=10"
+   ]
+  }
+ },
+ "471dd4c8fa": {
+  "first": {
+   "question": "Jessica Yorzinski's team fitted peahens with helmets carrying two small cameras, one filming the scene ahead and one filming the hen's eye, and let them watch peacocks fan and shiver their trains up close. A hen looked at a displaying male only about a quarter of the time. When she did look, where did her eyes mostly go?",
+   "answer": "The lower part of his train",
+   "choices": [
+    "The lower part of his train",
+    "The upper part of his train",
+    "His head and the crest on it",
+    "All parts of his train evenly"
+   ],
+   "context": "The hens gazed at the lower eyespots and feathers of the train and largely ignored the head, the crest and the upper train; when the lower train was hidden, they looked higher. The team concluded that the tall upper train draws a hen from far off, while close up she judges the lower part."
+  },
+  "first_hash": "7657eda32e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7657eda32e",
+    "was": {
+     "question": "Jessica Yorzinski's team fitted peahens with helmets carrying two small cameras, one filming the scene ahead and one filming the hen's eye, and let them watch peacocks fan and shiver their trains up close. A hen looked at a displaying male only about a quarter of the time. When she did look, where did her eyes mostly go?",
+     "answer": "The lower part of his train",
+     "choices": [
+      "The lower part of his train",
+      "The upper part of his train",
+      "His head and the crest on it",
+      "All parts of his train evenly"
+     ],
+     "context": "The hens gazed at the lower eyespots and feathers of the train and largely ignored the head, the crest and the upper train; when the lower train was hidden, they looked higher. The team concluded that the tall upper train draws a hen from far off, while close up she judges the lower part."
+    },
+    "why": "Nothing favoured the low part over the top or the head. The result is now told, with the tall plants and the hidden lower part, and the question asks what the unwatched top is for. KEY CHANGED from 'The lower part of his train'."
+   },
+   {
+    "round": "p6",
+    "from": "e0b31852e2",
+    "was": {
+     "question": "A peacock courts a hen by fanning out his long train and shivering it. Jessica Yorzinski's team fitted peahens with tiny cameras that showed where each hen was looking. Close to a male, a hen gazed mostly at the lower part of his fan and paid little heed to the top, though the top is the tallest part of him. But wild peacocks often display among tall plants, which can hide the lower part. When the team hid the lower part behind a black sheet, the hens looked at the top instead and walked up to it. What does the team think the top of the fan is for?",
+     "answer": "Catching a hen's eye from far off",
+     "choices": [
+      "Catching a hen's eye from far off",
+      "Warning rival males to keep away",
+      "Making a hunter think he is huge",
+      "Giving the hen shade from the sun"
+     ],
+     "context": "Over the tops of the plants, the high feathers may be all that a distant hen can see of him. The team concluded that the upper train draws her in, and that once she is close she judges the lower part, with its eyespots and dense feathers. Even then she has other things to watch. A hen looked at a displaying male only about a quarter of the time."
+    },
+    "why": "a model, not live males"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem favours the low part over the top or the head. Give the reason that leads there: the hen stands close with her eyes at about the level of his legs, and the top of the fan towers over her head; or tell the result and ask what the tall top of the fan is then good for (being seen from far off over the grass)."
+  },
+  "check": {
+   "of": "ebb131f82a92",
+   "round": "k3",
+   "verdict": "fail",
+   "why": "The stem says that the team hid the lower part of a displaying male behind a black sheet. In the paper (Yorzinski and others 2013) both tests with the sheet used a made-up train of feathers on a tripod, with no live peacock there. The hens looked at the top more than when the lower part showed, not only at the top. Say that it was a model: \"The team also built a model of the fan and hid its lower part behind a black sheet. The hens then looked more at the top, and they walked up to it.\"",
+   "sources": [
+    "https://journals.biologists.com/jeb/article/216/16/3035/11559/Through-their-eyes-selective-attention-in-peahens"
+   ],
+   "fix": [
+    [
+     "When the team hid the lower part behind a black sheet, the hens looked at the top instead and walked up to it.",
+     "The team also built a model of the fan and hid its lower part behind a black sheet. The hens then looked more at the top, and they walked up to it.",
+     "a model, not live males"
+    ]
+   ]
+  }
+ },
+ "3190b8a640": {
+  "first": {
+   "question": "A male superb bird-of-paradise courts a female in a New Guinea mountain forest by snapping up a black cape around a bright blue breast patch. Dakota McCoy's team found that super-black feathers like his reflect as little as 0.05 percent of the light that hits them, where an ordinary black feather reflects about 3 to 5 percent. What makes the cape so black?",
+   "answer": "Tiny branches curled up into light traps",
+   "choices": [
+    "Tiny branches curled up into light traps",
+    "Extra dark pigment in every feather",
+    "A film of dark oil from a preen gland",
+    "Feathers packed too tight to let light in"
+   ],
+   "context": "Under the microscope the smallest branches of each cape feather curve up into rows of deep, curved pits, and light that enters bounces from wall to wall until it is soaked up; the blackness comes from that structure, not mainly from pigment. The team suggests that so deep a black makes the blue beside it look brighter, almost glowing, though that is still the team's hypothesis."
+  },
+  "first_hash": "5c889afc92",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5c889afc92",
+    "was": {
+     "question": "A male superb bird-of-paradise courts a female in a New Guinea mountain forest by snapping up a black cape around a bright blue breast patch. Dakota McCoy's team found that super-black feathers like his reflect as little as 0.05 percent of the light that hits them, where an ordinary black feather reflects about 3 to 5 percent. What makes the cape so black?",
+     "answer": "Tiny branches curled up into light traps",
+     "choices": [
+      "Tiny branches curled up into light traps",
+      "Extra dark pigment in every feather",
+      "A film of dark oil from a preen gland",
+      "Feathers packed too tight to let light in"
+     ],
+     "context": "Under the microscope the smallest branches of each cape feather curve up into rows of deep, curved pits, and light that enters bounces from wall to wall until it is soaked up; the blackness comes from that structure, not mainly from pigment. The team suggests that so deep a black makes the blue beside it look brighter, almost glowing, though that is still the team's hypothesis."
+    },
+    "why": "Nothing ruled out more pigment. The stem now says how an ordinary black feather gets its colour and tells the team's gold test, which leaves only the shape. Tight packing, which nothing ruled out, gives way to a black powder that the gold would cover. Key unchanged."
+   },
+   {
+    "round": "p6",
+    "from": "3190b8a640",
+    "was": {
+     "question": "A male superb bird-of-paradise courts a female in the mountain forests of New Guinea. He snaps up a black cape around a bright blue patch on his breast. An ordinary black feather is coloured by dark pigment, and it still sends back about 3 to 5 percent of the light that hits it. Dakota McCoy's team found that super-black feathers like those of his cape can send back as little as 0.05 percent. Then the team gave some feathers a very thin coat of gold. The ordinary black ones turned gold. The super-black ones still looked black. What makes the cape so black?",
+     "answer": "Tiny branches curled up into light traps",
+     "choices": [
+      "Tiny branches curled up into light traps",
+      "Extra dark pigment in every feather",
+      "A film of dark oil that soaks up light",
+      "A dusting of fine black powder on each one"
+     ],
+     "context": "The gold covered up any pigment or oil, so the black had to come from the feather's shape. The smallest branches of each cape feather curve up into rows of deep pits, and light that goes in bounces from wall to wall until it is soaked up. The team suggests that so deep a black makes the blue beside it look brighter, almost glowing, though that part has not been proved."
+    },
+    "why": "paper: not mainly pigment"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that an ordinary black feather is already full of black pigment and still shines a little, because its smooth surface throws some light back. That rules out 'extra dark pigment' and leads to the shape of the feather."
+  },
+  "check": {
+   "of": "a643a8c9e587",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5760687/fullTextXML"
+   ],
+   "fix": [
+    [
+     "so the black had to come from the feather's shape.",
+     "so most of the black had to come from the feather's shape.",
+     "paper: not mainly pigment"
+    ]
+   ]
   }
  }
 }
