@@ -98,21 +98,13 @@
    "needs": "Place the dates: the last trilobite died before the first dinosaur lived. And change 'true crabs', or give a hint of when they came: a grade 7 reader is never taught when crabs began, and an armoured animal with jointed legs is just what the stem describes."
   },
   "check": {
-   "of": "961554c1cfd7",
-   "round": "k2",
+   "of": "dca2da163b1b",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12606246/",
     "https://en.wikipedia.org/wiki/Eurypterid",
-    "https://en.wikipedia.org/wiki/Campylocephalus"
-   ],
-   "fix": [
-    [
-     "before the first dinosaur lived",
-     "before the first known dinosaurs lived",
-     "older ones may be found"
-    ]
+    "https://grokipedia.com/page/Trilobite"
    ]
   }
  },
@@ -168,19 +160,20 @@
    "needs": "Say what sort of animal it was: it is sold in boxes of toy dinosaurs but was none, being nearer kin to the mammals, and its bones lie in rocks far below the deepest dinosaur bones (or give the period)."
   },
   "check": {
-   "of": "6ea963710b6c",
-   "round": "k2",
+   "of": "5263a2b2e5e1",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "The correction to the context is right, but the card still says 'before the first of them appeared'.",
    "sources": [
     "https://en.wikipedia.org/wiki/Dimetrodon",
     "https://grokipedia.com/page/Dimetrodon"
    ],
    "fix": [
     [
-     "before the first dinosaurs appeared, about 233 million years ago",
-     "before the first known dinosaurs, about 233 million years ago",
-     "older ones may be found"
+     "card: before the first of them appeared, about 233 million years ago.",
+     "before the first known ones, about 233 million years ago.",
+     "same correction as the context"
     ]
    ]
   }
@@ -237,24 +230,20 @@
    "needs": "Any small animal fits. Say what the bones showed (little worn teeth of a two-legged, beaked plant-eater) or what the find overturned: mammals of that time had been pictured as tiny creatures hiding from the great beasts around them."
   },
   "check": {
-   "of": "58975b60d5d3",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The key is right, but the mend made one kind's size the size of all: 'Repenomamus was a mammal the size of an opossum.' Two kinds are known. Repenomamus robustus, the one with the young dinosaur in its stomach, was about the size of a Virginia opossum (4 to 6 kilograms). Repenomamus giganticus was over a metre long and weighed 12 to 14 kilograms. The old stem spoke of one skeleton and was safe. Name the kind, in the stem and on the card.",
+   "of": "5d7fdf9fdfaa",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The correction is right. The card can be read as saying that Psittacosaurus was a dinosaur only 13 centimeters long; that was the young one.",
    "sources": [
     "https://en.wikipedia.org/wiki/Repenomamus",
     "https://www.scientificamerican.com/article/early-mammal-dined-on-din/"
    ],
    "fix": [
     [
-     "Repenomamus was a mammal the size of an opossum.",
-     "Repenomamus robustus was a mammal about the size of an opossum.",
-     "its cousin was far bigger"
-    ],
-    [
-     "card: Yaoming Hu's team studied Repenomamus, a mammal",
-     "Yaoming Hu's team studied Repenomamus robustus, a mammal",
-     "its cousin was far bigger"
+     "card: The bones belonged to a young Psittacosaurus, a plant-eating dinosaur about 13 centimetres long, so",
+     "The bones belonged to a Psittacosaurus, a plant-eating dinosaur, so young that it was only about 13 centimeters long, so",
+     "only the young one was"
     ]
    ]
   }

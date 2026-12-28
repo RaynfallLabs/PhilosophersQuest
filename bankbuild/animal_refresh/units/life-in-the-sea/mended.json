@@ -237,27 +237,14 @@
    "needs": "One line on how they live: 'Their food is the tiny drifting life near the surface, and the bigger fish that hunt them hunt by sight.' Then I could tell dusk from dawn; now the two opposite choices rest on nothing in the stem."
   },
   "check": {
-   "of": "a31f9a887ef8",
-   "round": "k2",
+   "of": "b9d394aef462",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "Not all of the layer climbs. Klevjer and others (2016) found that about half of its echo does on average, from some 20 percent in the Indian Ocean to 90 percent in the eastern Pacific, off whose coast the false floor was first studied.",
    "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4728495",
-    "https://grokipedia.com/page/Deep_scattering_layer",
-    "https://oceanexplorer.noaa.gov/facts/vertical-migration.html"
-   ],
-   "fix": [
-    [
-     "After dark the animals of the layer swim up to feed",
-     "After dark many animals of the layer swim up to feed",
-     "about half stay down"
-    ],
-    [
-     "card: its animals feed near the surface at night, then hide by day in the dark deep",
-     "many of its animals feed near the surface at night, then hide by day in the deep",
-     "about half stay down"
-    ]
+    "https://en.wikipedia.org/wiki/Deep_scattering_layer",
+    "https://twilightzone.whoi.edu/the-mysterious-false-bottom-of-the-twilight-zone/",
+    "https://oceanexplorer.noaa.gov/facts/dsl.html"
    ]
   }
  },
@@ -313,21 +300,14 @@
    "needs": "Say that no sunlight is left down there but that tiny creatures glow when something big pushes through them, and that for a small light nearby a smaller eye does as well; only a large, faint glow far off needs an eye this size."
   },
   "check": {
-   "of": "02c88724a3eb",
-   "round": "k2",
+   "of": "184fd51bb64c",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://lup.lub.lu.se/record/2431696",
-    "https://www.nationalgeographic.com/science/article/giant-squid-what-big-eyes-you-have-all-the-better-to-spot-sperm-whales-with-my-dear",
-    "https://oceanservice.noaa.gov/facts/light_travel.html"
-   ],
-   "fix": [
-    [
-     "in the black water below 600 metres",
-     "in the dark water below 600 metres",
-     "faint daylight reaches 1,000 metres"
-    ]
+    "https://link.springer.com/article/10.1186/1471-2148-13-187",
+    "https://www.nationalgeographic.com/science/article/giant-squid-what-big-eyes-you-have-all-the-better-to-spot-sperm-whales-with-my-dear"
    ]
   }
  },
@@ -383,27 +363,14 @@
    "needs": "'It lures small fish with lights on its arms' fits deep, dark water just as well. Say what the video and the tank showed short of the answer: it drifts almost still, was never seen to seize live prey, and has two long, thin threads that it lets out and draws in; and that dead bits of plankton and droppings sink from the water above."
   },
   "check": {
-   "of": "7f221da60bef",
-   "round": "k2",
+   "of": "d09ede1a7383",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "Golikov and others (2019), from the chemistry of 104 beaks, found that young vampire squid eat living zooplankton and turn to sinking matter as they grow.",
    "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6910912",
     "https://www.mbari.org/news/mbari-researchers-discover-what-vampire-squids-eat-its-not-what-you-think/",
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6910912/",
     "https://grokipedia.com/page/Vampire_squid"
-   ],
-   "fix": [
-    [
-     "The vampire squid lives mostly on marine snow",
-     "A grown vampire squid lives mostly on marine snow",
-     "the young eat living animals"
-    ],
-    [
-     "which suits water so poor in oxygen.",
-     "which suits water so poor in oxygen. A later study suggests that young vampire squid hunt tiny living animals instead.",
-     "Golikov's later study, 2019"
-    ]
    ]
   }
  },
@@ -459,21 +426,21 @@
    "needs": "Say what was left of the whale: other animals had stripped it of nearly all its flesh. 'Its body was carpeted' makes me picture a whole dead whale, and then the blubber is the likelier food."
   },
   "check": {
-   "of": "a06baefdadc0",
-   "round": "k2",
+   "of": "15280b292557",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "The correction is right. Not this question's fault, but the unit's card and its tube-worm stem share six words in a row, 'holds crystals of sulfur. Colleen Cavanaugh'; the fix is put here because it belongs to the same card.",
    "sources": [
-    "https://scripps.ucsd.edu/news/bizarre-bone-worms-emit-acid-feast-whale-skeletons",
     "https://en.wikipedia.org/wiki/Osedax",
-    "https://eprints.whiterose.ac.uk/82860/1/Higgs%202014%20Journal%20of%20the%20Marine%20Biological%20Association%20of%20the%20United%20Kingdom.pdf",
+    "https://today.ucsd.edu/story/bizarre_bone_worms_emit_acid_to_feast_on_whale_skeletons",
     "https://www.mbari.org/whale-carcass-yields-bone-devouring-worms/"
    ],
    "fix": [
     [
-     "covered those of its bones that lay bare.",
-     "covered the bones that lay bare.",
-     "plainer English"
+     "card: yet holds crystals of sulfur.",
+     "yet carries crystals of sulfur.",
+     "six words shared with stem"
     ]
    ]
   }

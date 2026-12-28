@@ -146,19 +146,20 @@
    "needs": "Nothing pairs them, so all four choices fit. Say how they differ: 'The guanaco is tall, with coarse hair; the vicuña is much smaller, with the finest wool of all. The llama is big and carries loads; the alpaca is small and is kept for its soft fleece. Yet many experts had thought that both came from one wild animal.'"
   },
   "check": {
-   "of": "586bb7908926",
-   "round": "k2",
+   "of": "853ea68443dd",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "The correction is right (the 2021 paper: 'alpaca may have derived in some part from both species'). The card still states the alpaca's origin flatly; let it be the team's finding.",
    "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8032396",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC1088918",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8032396"
+    "https://pubmed.ncbi.nlm.nih.gov/32616020/"
    ],
-   "note": "A later study of old bones from northern Chile (Diaz-Maroto and others, eLife, 2021) backs the guanaco for the llama, but finds that the alpaca 'may have derived in some part from both species'. It had only the DNA passed down by mothers and does not overturn the 2001 and 2020 results, so the key stands as the team's finding; the context should mention it.",
    "fix": [
     [
-     "and came to the same result.",
-     "and came to the same result, though a study of old bones from Chile in 2021 suggests that the alpaca's beginnings may have been more mixed.",
+     "card: The llama came from the guanaco, but the alpaca came from the vicuña.",
+     "The llama, the team found, came from the guanaco, but the alpaca came from the vicuña.",
      "2021 study is less sure"
     ]
    ]
@@ -209,6 +210,22 @@
      "context": "House mice had moved into the grain stores, and the wildcats followed the mice. Rubbish heaps at the edge of a village probably drew them too. The wildcats bold enough to put up with people found easy food and stayed, and some villagers probably took kittens home and tamed them. Since no one bred the cats for any job, house cats have changed little from the wildcat."
     },
     "why": "2025 study: North Africa instead; keeps the scene, claims less; told as their view; later study disagrees"
+   },
+   {
+    "round": "p9",
+    "from": "0e2de99eb9",
+    "was": {
+     "question": "House cats come from wildcats. A wildcat is a small hunter that lives mainly on the animals it catches. About 10,000 years ago, people in the Near East had begun to farm and to keep their harvest in stores. Stephen O'Brien and other scientists who have read the genes of cats think that wildcats moved into the farmers' villages by themselves, and that nobody set out to tame them. What do these scientists think drew the wildcats to the villages?",
+     "answer": "The mice in the farmers' stores",
+     "choices": [
+      "The mice in the farmers' stores",
+      "The grain in the farmers' stores",
+      "The milk that the farmers spilled",
+      "The warmth of the farmers' fires"
+     ],
+     "context": "As O'Brien's team sees it, house mice had moved into the grain stores, and the wildcats followed the mice. Rubbish heaps at the edge of a village probably drew them too. The wildcats bold enough to put up with people found easy food and stayed, and some villagers probably took kittens home and tamed them. Since no one bred the cats for any job, house cats have changed little from the wildcat. In 2025 a study of ancient DNA traced today's house cats to North Africa instead, so where and when cats were tamed is still being worked out."
+    },
+    "why": "no ancient African cats tested"
    }
   ],
   "first_reading": {
@@ -216,47 +233,21 @@
    "needs": "Say who Stephen O'Brien is (a scientist who traced house cats by their genes), and that the villagers were among the first farmers, who had a harvest to store. Say that nobody caught or trained the cats, so that the reader sees what is asked: what drew them in."
   },
   "check": {
-   "of": "1d442a8b902e",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The first sentence tells as plain fact what later work has called wrong: 'House cats come from wildcats that moved into some of the first farming villages, in the Near East, about 10,000 years ago.' A study of ancient cat genomes (De Martino, Ottoni and others, Science, November 2025) puts the origin of today's house cats 'in North Africa and not, as previously assumed, in the Middle East' (LMU); National Geographic says that the farming-village account no longer holds in its old form. Where and when cats were tamed is open. Give the village story as the view of O'Brien and his colleagues, and say in the context and the card that it is now doubted. The question asks what they think, so the key stands.",
+   "of": "f3bdb8f80368",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The corrections are right. 'Traced' is a little strong for the 2025 study: other scientists point out that it had no ancient cats from Africa or south-west Asia to test. The card already says 'points to'.",
    "sources": [
-    "https://www.lmu.de/en/newsroom/news-overview/news/later-than-expected-domestic-cats-arrived-in-europe-only-2000-years-ago.html",
-    "https://www.nationalgeographic.com/animals/article/when-did-cats-become-domesticated",
-    "https://www.npr.org/2025/11/28/nx-s1-5619829/domestic-cats-reached-europe-far-more-recently-than-previously-thought-study-finds",
-    "https://www.livescience.com/animals/cats/cats-may-have-been-domesticated-much-later-than-we-thought-with-earlier-felines-being-eaten-or-made-into-clothes",
-    "https://www.scientificamerican.com/article/the-taming-of-the-cat/"
+    "https://www.scientificamerican.com/article/the-taming-of-the-cat/",
+    "https://www.eurekalert.org/news-releases/1107158",
+    "https://www.nationalgeographic.com/animals/article/when-did-cats-become-domesticated"
    ],
    "fix": [
     [
-     "House cats come from wildcats that moved into some of the first farming villages, in the Near East, about 10,000 years ago.",
-     "House cats come from wildcats.",
-     "2025 study: North Africa instead"
-    ],
-    [
-     "The first farmers had begun to keep their harvest in stores.",
-     "About 10,000 years ago, people in the Near East had begun to farm and to keep their harvest in stores.",
-     "keeps the scene, claims less"
-    ],
-    [
-     "think that nobody set out to tame them, and that the wildcats came by themselves.",
-     "think that wildcats moved into the farmers' villages by themselves, and that nobody set out to tame them.",
-     "told as their view"
-    ],
-    [
-     "House mice had moved into the grain stores, and the wildcats followed the mice.",
-     "As O'Brien's team sees it, house mice had moved into the grain stores, and the wildcats followed the mice.",
-     "told as their view"
-    ],
-    [
-     "house cats have changed little from the wildcat.",
-     "house cats have changed little from the wildcat. In 2025 a study of ancient DNA traced today's house cats to North Africa instead, so where and when cats were tamed is still being worked out.",
-     "later study disagrees"
-    ],
-    [
-     "card: and some villagers probably took kittens home.",
-     "and some villagers probably took kittens home. A 2025 study of ancient DNA points to North Africa instead, so the place and time are still being worked out.",
-     "later study disagrees"
+     "In 2025 a study of ancient DNA traced today's house cats to North Africa instead,",
+     "In 2025 a study of ancient DNA pointed to North Africa as the home of today's house cats instead,",
+     "no ancient African cats tested"
     ]
    ]
   }

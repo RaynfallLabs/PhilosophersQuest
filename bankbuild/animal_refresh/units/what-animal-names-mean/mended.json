@@ -138,7 +138,7 @@
    ]
   }
  },
- "9d38552e7e": {
+ "537e7cff52": {
   "first": {
    "question": "The Sunda colugo of Southeast Asia is often called the flying lemur. It cannot truly fly but glides from tree to tree on furry skin stretched from its neck to the tip of its tail, and it is no lemur: it belongs to a small order of its own. Which of these groups do most DNA studies place closest to it?",
    "answer": "Monkeys and apes",
@@ -183,6 +183,22 @@
      "context": "Studies of the colugo's DNA, one of them of its whole genome, place it nearest to the primates, the order that holds the lemurs, monkeys and apes. So the old name was not so far off: lemurs are among its close cousins after all. Bats, flying squirrels and the gliding possums of Australia took to the air on their own and are far more distant kin."
     },
     "why": "some older ones did not"
+   },
+   {
+    "round": "p9",
+    "from": "9d38552e7e",
+    "was": {
+     "question": "The Sunda colugo of Southeast Asia is often called the flying lemur. It does not truly fly. It glides from tree to tree on furry skin stretched from its neck to the tip of its tail. And it is no lemur, for it belongs to a small order of its own. Several kinds of mammal have come to glide, each on its own, so the skin is no clue to its kin. Its DNA is a better one. By that test its nearest living kin neither glide nor fly. Most of them live in trees, and they have hands that grip and eyes that face forward. Which animals are among its nearest kin?",
+     "answer": "Monkeys and apes",
+     "choices": [
+      "Monkeys and apes",
+      "Bats and shrews",
+      "Squirrels and mice",
+      "Possums and gliders"
+     ],
+     "context": "Most recent studies of the colugo's DNA, one of them of its whole genome, place it nearest to the primates, the order that holds the lemurs, monkeys and apes. So the old name was not so far off: lemurs are among its close cousins after all. Bats, flying squirrels and the gliding possums of Australia took to the air on their own and are far more distant kin."
+    },
+    "why": "the Philippine colugo glides too; squirrels not much farther off"
    }
   ],
   "first_reading": {
@@ -190,25 +206,27 @@
    "needs": "Say that the gliding skin is no clue and give one that is: 'Flying squirrels and sugar gliders each came by their gliding skin on their own, so the skin tells nothing of kin.' And tell the reader that lemurs belong with one of the four groups. As told, 'it is no lemur' steers away from the answer, and squirrels or bats fit better."
   },
   "check": {
-   "of": "81899bbf688d",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
+   "of": "4fbeb1ea1001",
+   "round": "k3",
+   "verdict": "fail",
+   "why": "Two sentences are not true as written. (1) 'Its nearest living kin neither glide nor fly': the Sunda colugo's nearest living kin is the Philippine colugo, the only other member of its order, and it glides just as well (the card tells of this second kind). The order's nearest kin are meant, so set the other colugo aside. (2) 'Far more distant kin' does not hold for flying squirrels: rodents stand in the same large group of mammals as colugos and primates, and by the usual estimates they parted from them about 88 million years ago, against about 80 million for colugos and primates. 'More distant' is right for all three. The key stands.",
+   "note": "The correction to the context ('Most recent studies') is right.",
    "sources": [
     "https://en.wikipedia.org/wiki/Colugo",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4980104",
-    "https://science.psu.edu/news/flying-lemurs-are-closest-relatives-primates"
+    "https://en.wikipedia.org/wiki/Primatomorpha",
+    "https://en.wikipedia.org/wiki/Euarchonta",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4980104"
    ],
    "fix": [
     [
-     "Studies of the colugo's DNA, one of them of its whole genome, place it",
-     "Most recent studies of the colugo's DNA, one of them of its whole genome, place it",
-     "some older ones did not"
+     "By that test its nearest living kin neither glide nor fly.",
+     "By that test its nearest living kin, apart from the one other kind of colugo, neither glide nor fly.",
+     "the Philippine colugo glides too"
     ],
     [
-     "card: Studies of its DNA place the colugos",
-     "Most recent studies of its DNA place the colugos",
-     "some older ones did not"
+     "and are far more distant kin.",
+     "and are more distant kin.",
+     "squirrels not much farther off"
     ]
    ]
   }

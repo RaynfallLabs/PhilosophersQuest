@@ -99,21 +99,14 @@
    "needs": "Any of the four might lead as told. Say how these families live: 'Sons and daughters stay with their mother all their lives. A female may live to be eighty or more, a male seldom past fifty. In some years the salmon are few, and then it is hard to know where to look.' Also say that the old females led most of all in the lean years, or ask why they lead."
   },
   "check": {
-   "of": "7e8e90c05f23",
-   "round": "k2",
+   "of": "8705ec26060c",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.sciencenews.org/article/killer-whales-follow-postmenopausal-leaders",
+    "https://www.pubmed.gov/25754636/",
     "https://news-archive.exeter.ac.uk/2015/march/title_438490_en.html",
-    "https://en.wikipedia.org/wiki/Killer_whale"
-   ],
-   "fix": [
-    [
-     "Why, do the scientists think, do the others follow the old females?",
-     "Why, in the scientists' view, do the others follow the old females?",
-     "the grammar trips a reader"
-    ]
+    "https://www.sciencenews.org/article/killer-whales-follow-postmenopausal-leaders"
    ]
   }
  },
@@ -162,6 +155,22 @@
      "context": "Whitehead found that a calf in its first year was alone at the surface less often than the bigger whales were. While its mother is down, one whale of the group after another keeps it company, and some females even nurse calves that are not their own. Grown males live apart from these groups, so the fathers take no share in it."
     },
     "why": "the paper only compares groups; \"less synchronously\", not taking turns; follows the fix before it"
+   },
+   {
+    "round": "p9",
+    "from": "1ef85ce09b",
+    "was": {
+     "question": "Female sperm whales live in groups with their young. They dive deep to hunt squid, often for about 45 minutes. A young calf cannot dive that deep, so it stays up near the surface, and orcas may attack it there. Hal Whitehead watched sperm whales off the Galápagos Islands. In groups without a calf, the whales were likelier to go down at about the same time. In groups with a calf, their dives were more spread out in time. Why, most likely, did they spread out their dives?",
+     "answer": "So that the calf was seldom left alone",
+     "choices": [
+      "So that the calf was seldom left alone",
+      "So that each whale caught more squid",
+      "So that the calf could learn to dive",
+      "So that no orca would hear them"
+     ],
+     "context": "Whitehead found that a calf in its first year was alone at the surface less often than the bigger whales were. While its mother is down, one whale of the group after another keeps it company, and some females even nurse calves that are not their own. Grown males live apart from these groups, so the fathers take no share in it."
+    },
+    "why": "Caribbean groups: mostly one female"
    }
   ],
   "first_reading": {
@@ -169,30 +178,25 @@
    "needs": "Waiting alone fits too, and 'What happens to the calf' could be an attack. Say how they live: 'Sperm whale mothers live in groups of about ten females and their young, and they do not all dive at once.' Then ask who, if anyone, is with the calf while she is down."
   },
   "check": {
-   "of": "16201ab8b160",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
+   "of": "70128701d068",
+   "round": "k3",
+   "verdict": "fail",
+   "why": "The stem and the key are right, and the last correction agrees with Whitehead's abstract. But the context and the card tell of all sperm whales what holds for some. 'One whale of the group after another keeps it company' is what was seen off the Galápagos and in the Sargasso Sea. A later study by the same school (Gero and others, 2009, 23 calves) set out to compare places and found that in the Caribbean one female did most of the minding, and that she did not nurse the calf. Say 'In some places several take turns; in others one female does most of it', and on the card 'in some groups taking turns'.",
    "sources": [
     "https://link.springer.com/doi/10.1007/s002650050238",
-    "https://en.wikipedia.org/wiki/Sperm_whale"
+    "https://research-portal.st-andrews.ac.uk/en/publications/who-cares-between-group-variation-in-alloparental-care-giving-in-/",
+    "https://ideas.repec.org/a/oup/beheco/v20y2009i4p838-843.html"
    ],
-   "note": "Whitehead's abstract says only that groups with calves dived less synchronously than groups without, with shorter stretches when no larger whale was at the surface. The full paper would not open.",
    "fix": [
     [
-     "In groups without a calf, the whales often went down at about the same time.",
-     "In groups without a calf, the whales were likelier to go down at about the same time.",
-     "the paper only compares groups"
+     "While its mother is down, one whale of the group after another keeps it company, and some females even nurse calves that are not their own.",
+     "While its mother is down, other whales of the group keep it company. In some places several take turns; in others one female does most of it. Some females even nurse calves that are not their own.",
+     "Caribbean groups: mostly one female"
     ],
     [
-     "they dived more in turns.",
-     "their dives were more spread out in time.",
-     "\"less synchronously\", not taking turns"
-    ],
-    [
-     "Why, most likely, did they take turns?",
-     "Why, most likely, did they spread out their dives?",
-     "follows the fix before it"
+     "card: taking turns to babysit,",
+     "in some groups taking turns to babysit,",
+     "Caribbean groups: mostly one female"
     ]
    ]
   }

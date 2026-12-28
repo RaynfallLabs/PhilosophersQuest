@@ -145,28 +145,21 @@
    "needs": "Say what was plain to everyone: 'Every spring the geese vanished from the Irish shore, and every autumn they were back.' Say too what he was looking at: 'The things in the shells were goose barnacles, sea creatures with a feathery fringe.' Without the first, burrows out of sight still fit."
   },
   "check": {
-   "of": "393dcc71d18a",
-   "round": "k2",
+   "of": "1184893a8525",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "The corrections to the context are right, but the card still says that all the geese that winter in Ireland nest in Greenland; some of that flock now nests in south-east Iceland.",
    "sources": [
     "https://birdwatchireland.ie/?p=1994",
-    "https://en.wikipedia.org/wiki/Barnacle_goose_myth",
-    "https://en.wikipedia.org/wiki/Barnacle_goose",
     "https://projects.au.dk/fileadmin/projects/can.au.dk/Graagaes/EGMP/Greenland/GBGCounts_method_16032022.pdf",
-    "https://perlan.is/articles/the-barnacle-geese"
+    "https://en.wikipedia.org/wiki/Barnacle_goose_myth"
    ],
-   "note": "A growing part of the flock that winters in Ireland and Scotland now nests in south-east Iceland (about 120 pairs in 2009, over 600 in 2014, some 2,000 or more since), so 'most of' is needed. Several thousand pairs also nest by the North Sea in the Netherlands and Denmark.",
    "fix": [
     [
-     "The geese that winter in Ireland fly north to nest in Greenland.",
-     "Most of the geese that winter in Ireland fly north to nest in Greenland.",
-     "some now nest in Iceland"
-    ],
-    [
-     "and some now nest around the Baltic Sea.",
-     "and some now nest around the Baltic Sea and the North Sea.",
-     "thousands nest in the Netherlands"
+     "card: because the geese that winter there nest in Greenland, in the far Arctic.",
+     "because the geese that winter there nest far to the north, mostly in Arctic Greenland.",
+     "same correction as the context"
     ]
    ]
   }
@@ -223,26 +216,21 @@
    "needs": "A band from Egypt, seeds or sand would show the same. Say that nobody yet put bands on birds, and that the thing was lodged in its body and was plainly the work of people far away."
   },
   "check": {
-   "of": "c1cf89efebb9",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The new sentence 'They nest in Germany in spring and summer, and they are gone before winter' is too sweeping: several hundred white storks now stay in Germany through the winter (NABU: about 300 near Gross-Gerau and up to 500 at Buettelborn). Say 'most of them'. 'Many naturalists' is also more than the sources give: Wikipedia and Audubon say only that some people, zoologists among them, thought that birds slept the winter at the bottom of lakes. The spear, the date and the key are right.",
+   "of": "b343f003c417",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The corrections are right (Grokipedia gives the lake mud for storks as well as swallows). The card says that the stork of 1822 was the proof for both birds; the context rightly says that swallows got theirs in 1912.",
    "sources": [
+    "https://grokipedia.com/page/Pfeilstorch",
     "https://en.wikipedia.org/wiki/Pfeilstorch",
-    "https://www.audubon.org/magazine/what-gruesome-stork-taught-us-about-bird-migration",
-    "https://improbable.com/2022/05/21/%EF%BF%BCimpaled-stork-survives-two-centuries/",
-    "https://www.nabu.de/presse/pressemitteilungen/winterstoerche-vor-allem-im-westen"
+    "https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19130329.2.108.7"
    ],
    "fix": [
     [
-     "and they are gone before winter.",
-     "and most of them are gone before winter.",
-     "hundreds now stay all winter"
-    ],
-    [
-     "Many naturalists once held",
-     "Some naturalists once held",
-     "no source says 'many'"
+     "card: The proof against them came in May 1822.",
+     "For storks the proof came in May 1822.",
+     "swallows' proof came in 1912"
     ]
    ]
   }
@@ -299,32 +287,18 @@
    "needs": "'One hour in every 24' does not say that it was the same hour each day, and all turns on that. Say so, and that they kept it up for some weeks."
   },
   "check": {
-   "of": "1c81799615a2",
-   "round": "k2",
+   "of": "ada805201754",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334363/",
-    "https://pearl.plymouth.ac.uk/psy-theses/33",
     "https://animals.howstuffworks.com/pets/how-much-can-a-goldfish-remember.htm",
-    "https://www.discoverwildlife.com/animal-facts/fish/goldfish-memory"
-   ],
-   "note": "No source gives how the presses were shared out over the day, so 'mostly around that hour' says more than is known. What is reported: the pattern showed that the fish expected the food (abstract); they pressed far less often when no food was to be had, and were busiest at the lever right before the hour (HowStuffWorks and a fishkeeping site, both read only in search extracts). The rest of the stem agrees with the abstract.",
-   "fix": [
-    [
-     "the fish were pressing it mostly around that hour.",
-     "the fish were pressing it far more as that hour drew near than at other times.",
-     "no source says 'mostly'"
-    ],
-    [
-     "card: pressed the lever mostly near that hour,",
-     "pressed the lever most as that hour came near,",
-     "no source says 'mostly'"
-    ]
+    "https://en.wikipedia.org/wiki/Goldfish"
    ]
   }
  },
- "4daf6c7322": {
+ "0e4db424fa": {
   "first": {
    "question": "Antoine Magnan wrote in his 1934 book on insect flight that he and André Sainte-Laguë had worked out that such flight was impossible. From that grew the story that science had proved a bumblebee cannot fly. Where did their sums go wrong?",
    "answer": "They treated its wings like an aeroplane's",
@@ -369,6 +343,22 @@
      "context": "The sums gave the lift of an aeroplane's wing shrunk to the size of an insect's, with air flowing steadily past it. They came from Magnan's assistant, André Sainte-Laguë. Magnan knew very well that insects fly, and he said that too little was known about how their wings work. The whirl of air forms over the front edge of the wing on each stroke and adds the lift that the sums had missed."
     },
     "why": "filmed bumblebees: about 150; a reading, not his words"
+   },
+   {
+    "round": "p9",
+    "from": "4daf6c7322",
+    "was": {
+     "question": "Antoine Magnan, a French zoologist, wrote in 1934 that by the sums an insect's flight seemed impossible. From that grew the story that science had proved that a bumblebee cannot fly. But a bee sweeps its wings to and fro well over a hundred times in every second, and every stroke stirs up a whirl of air that helps to hold the bee up. The sums left out all of that sweeping and whirling. What sort of wings did the sums give the insect?",
+     "answer": "Stiff wings, like an aeroplane's",
+     "choices": [
+      "Stiff wings, like an aeroplane's",
+      "Flapping wings, like a sparrow's",
+      "Spinning blades, like a propeller's",
+      "Folding wings, like a bat's"
+     ],
+     "context": "As later scientists read them, the sums gave the lift of an aeroplane's wing shrunk to the size of an insect's, with air flowing steadily past it. They came from Magnan's assistant, André Sainte-Laguë. Magnan knew very well that insects fly, and he said that too little was known about how their wings work. The whirl of air forms over the front edge of the wing on each stroke and adds the lift that the sums had missed."
+    },
+    "why": "the tale's origin is uncertain"
    }
   ],
   "first_reading": {
@@ -376,32 +366,26 @@
    "needs": "Nothing is said of how the sums were made or how a bee's wing works. Say that a bee's wings sweep to and fro and twist some 200 times a second, stirring the air into little whirls, and that the sums were for insects in general and not for the bumblebee alone."
   },
   "check": {
-   "of": "9df83c773f4f",
-   "round": "k2",
+   "of": "db6318a96a8b",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "The corrections are right. 'From that grew the story' is told more firmly than the sources tell it: Magnan's book is the earliest source anyone has found, but Wikipedia also gives accounts that credit Ludwig Prandtl or Jakob Ackeret, and the Irish Times calls the origin uncertain.",
    "sources": [
     "https://en.wikipedia.org/wiki/Antoine_Magnan",
     "https://en.wikipedia.org/wiki/Bumblebee",
-    "https://cob.silverchair.com/jeb/article-pdf/148/1/19/2868857/jexbio_148_1_19.pdf",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3949368"
+    "https://www.irishtimes.com/news/science/flight-of-the-bumble-bee-generating-a-lot-of-buzz-1.6154"
    ],
-   "note": "Magnan wrote that he had applied to insects 'the laws of air resistance', prompted by aviation. That the sum was the lift of a tiny aeroplane wing is how Dickinson reads it ('presumably'), so the context should say whose reading it is. Filmed bumblebees beat their wings about 150 to 170 times a second (Dudley and Ellington: 'typical' 150), honeybees about 230; 'about 200' is Wikipedia's round figure for bees in general.",
    "fix": [
     [
-     "some 200 times in every second",
-     "well over a hundred times in every second",
-     "filmed bumblebees: about 150"
+     "From that grew the story that science had proved that a bumblebee cannot fly.",
+     "The story that science had proved that a bumblebee cannot fly is often traced to him.",
+     "the tale's origin is uncertain"
     ],
     [
-     "The sums gave the lift of an aeroplane's wing",
-     "As later scientists read them, the sums gave the lift of an aeroplane's wing",
-     "a reading, not his words"
-    ],
-    [
-     "card: A bumblebee's wings beat about 200 times a second",
-     "A bumblebee's wings beat well over a hundred times a second",
-     "filmed bumblebees: about 150"
+     "card: The tale grew from a 1934 book by Antoine Magnan,",
+     "The tale is often traced to a 1934 book by Antoine Magnan,",
+     "the tale's origin is uncertain"
     ]
    ]
   }

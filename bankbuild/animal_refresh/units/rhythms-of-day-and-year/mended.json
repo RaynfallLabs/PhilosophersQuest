@@ -202,22 +202,13 @@
    "needs": "The stem leads straight to 'only when their fat was low'. Say that in midsummer the birds powered down only when they were nearly out of fat, as in an emergency, and that in late summer they were laying up fat for the long flight south. Then ask what changed, or why they now did it on nights when they were already fat."
   },
   "check": {
-   "of": "4ecb69b2795b",
-   "round": "k2",
+   "of": "00bfc2d096e9",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://elifesciences.org/digests/70062",
-    "https://elifesciences.org/articles/70062",
     "https://utoronto.ca/news/hummingbirds-enter-overnight-hibernation-state-save-energy-long-trip-south-u-t-research"
-   ],
-   "note": "'So plump that about one third of them was fat' can be read as one bird in three being fat. Say that it is a third of each bird's weight. The rest agrees with the paper (as much nectar as they wanted by day, about 20 degrees Celsius all summer).",
-   "fix": [
-    [
-     "so plump that about one third of them was fat.",
-     "so plump that fat made up about one third of each bird's weight.",
-     "reads as one bird in three"
-    ]
    ]
   }
  },
@@ -273,33 +264,16 @@
    "needs": "Say that the bird lay there for weeks without eating, and one mark of its kind that no hummingbird has: a wide-mouthed, mottled bird that catches insects on the wing by night. As told, a hummingbird that goes cold at night fits a small bird in a California crack just as well."
   },
   "check": {
-   "of": "a33438669529",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "It tells a guess as a fact. Jaeger's own paper (The Condor, 1949, read only in search extracts, as the full text would not open) says that on 26 November 1947 'presumably the same individual' was in the niche, and that he banded it on 5 January 1948. So the band cannot show that the bird of December 1946 was the one that came back; it shows only the return in November 1948. The long sleep of about 85 days was in the second winter, 1947-48. Tell it so, in the stem, the context and the card. The key stands.",
+   "of": "e29ec4919180",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "Jaeger's own paper of 1949 would not open; a search extract of it gives about 85 days for the second winter and weights from 4 January 1948, which agrees with the correction. A radio script (Erickson) has the bird banded in the first winter, so 'what seemed to be the same bird' is the safe wording.",
    "sources": [
-    "https://sora.unm.edu/sites/default/files/journals/condor/v051n03/p0105-p0109.pdf",
-    "https://digitalcommons.usf.edu/condor/vol51/iss3/1",
     "https://www.lauraerickson.com/radio/program/10843/hibernation/",
-    "https://grokipedia.com/page/Common_poorwill",
-    "https://en.wikipedia.org/wiki/Common_poorwill"
-   ],
-   "fix": [
-    [
-     "The same bird was back in the crack for several winters, and once it lay there cold and still for nearly three months.",
-     "The next winter what seemed to be the same bird was back in the crack, and it lay there cold and still for nearly three months.",
-     "Jaeger wrote 'presumably the same'"
-    ],
-    [
-     "Jaeger had put a band on the bird's leg, and so he knew it again.",
-     "In that second winter Jaeger put a band on the bird's leg, and so he knew it when it came back once more.",
-     "banded only in January 1948"
-    ],
-    [
-     "card: Jaeger's bird slept about three months, and he found it in that crevice again winter after winter.",
-     "Probably the same bird slept there for about three months the next winter, and it came back again after Jaeger banded it.",
-     "banded only in January 1948"
-    ]
+    "https://sora.unm.edu/sites/default/files/journals/condor/v051n03/p0105-p0109.pdf",
+    "https://en.wikipedia.org/wiki/Common_poorwill",
+    "https://grokipedia.com/page/Common_poorwill"
    ]
   }
  },
@@ -355,22 +329,13 @@
    "needs": "Mud from the burrow or wax from the skin fits as well. Say what the cocoon looks like and how it grows: thin and see-through, like many sheets of tissue paper, with one more sheet added every few days while the frog lies still."
   },
   "check": {
-   "of": "b60ae5df06f0",
-   "round": "k2",
+   "of": "c11f469be880",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://connectsci.au/zo/article/43/5/429/43183/Cocoon-Formation-and-Structure-in-the-Estivating",
-    "https://www.open.edu/openlearn/mod/oucontent/view.php?id=18463&section=2.2",
-    "https://en.wikipedia.org/wiki/Water-holding_frog"
-   ],
-   "note": "Even some 200 sheets of 0.4 thousandths of a millimetre make a cocoon no thicker than a sheet of paper; the paper says 'progressively thicker'.",
-   "fix": [
-    [
-     "it grows thick and tough.",
-     "it grows thicker and tougher.",
-     "still thin as paper"
-    ]
+    "https://www.open.edu/openlearn/mod/oucontent/view.php?id=18463&section=2.2"
    ]
   }
  }

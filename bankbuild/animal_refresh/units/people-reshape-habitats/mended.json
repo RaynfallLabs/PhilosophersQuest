@@ -342,22 +342,14 @@
    "needs": "Say where the loss was and what had changed: 'Farmers had always fought milkweed as a weed, but until the late 1990s it kept coming back. Then it all but vanished from inside the fields, while the milkweed on the roadsides beside them lived on.' That rules out drought and the beetle; also say that farmers were ploughing less, not more."
   },
   "check": {
-   "of": "8949c5f40838",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "'So farmers kept it off growing fields' is not true as written. From about 1980 farmers wiped glyphosate onto tall weeds, common milkweed among them, in fields of growing soybeans with rope wicks (University of Missouri guide G4920 names Roundup as the herbicide most used in them; a 1980 Nebraska dissertation found that rollers and gloves worked about as well as spraying). What they could not do was spray it over the crop. Say that. The key and the rest stand.",
+   "of": "7476167c591a",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://extension.missouri.edu/media/wysiwyg/Extensiondata/CountyPages/Webster/Docs/G4920_Rope_Wick_Applicators.pdf",
-    "https://core.ac.uk/download/224770456.pdf",
-    "https://digitalcommons.unl.edu/dissertations/AAI8109980",
-    "https://crops.extension.iastate.edu/post/milkweeds-monarchs-and-crop-production"
-   ],
-   "fix": [
-    [
-     "so farmers kept it off growing fields.",
-     "so farmers could not spray it over a growing field.",
-     "they wiped it on weeds"
-    ]
+    "https://dr.lib.iastate.edu/handle/20.500.12876/4676",
+    "https://crops.extension.iastate.edu/post/milkweeds-monarchs-and-crop-production",
+    "https://extension.missouri.edu/media/wysiwyg/Extensiondata/CountyPages/Webster/Docs/G4920_Rope_Wick_Applicators.pdf"
    ]
   }
  },
@@ -413,28 +405,13 @@
    "needs": "Say what the grid is for: turtles held under water in the net drowned, and the bars stand wide enough to let shrimp through but not a turtle. Say too that the net is towed faster than a tired turtle can swim out against, so that turning back is shut out."
   },
   "check": {
-   "of": "1bc0c7ecbc50",
-   "round": "k2",
+   "of": "6445e84bfeef",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.fisheries.noaa.gov/southeast/bycatch/turtle-excluder-devices",
-    "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/MFR/mfr742/mfr7423.pdf",
-    "https://www.nap.edu/read/1536/chapter/10",
-    "https://repository.library.noaa.gov/view/noaa/15880/noaa_15880_DS1.pdf"
-   ],
-   "note": "Deaths climb steeply once a tow lasts more than an hour (National Research Council, 1990), but not every turtle held for two or three hours drowns: many are hauled up alive or in a faint. The stem says 'many of them drowned', which is right; the context and the card say it of all.",
-   "fix": [
-    [
-     "for hours would drown, wherever in the net it was.",
-     "for hours may well drown, wherever in the net it is.",
-     "some come up alive"
-    ],
-    [
-     "card: soon drowns.",
-     "can drown there.",
-     "not every one, nor soon"
-    ]
+    "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/MFR/mfr742/mfr7423.pdf"
    ]
   }
  }

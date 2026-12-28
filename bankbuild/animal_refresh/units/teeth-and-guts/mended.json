@@ -144,32 +144,14 @@
    "needs": "Say that people often think that a snake unhooks its jaw but that the joints at the back stay in place, or that its bite is as strong straight after the meal. Most readers have been told the wrong story, and nothing in the stem warns against it."
   },
   "check": {
-   "of": "a15cdd2cf293",
-   "round": "k2",
+   "of": "2fb79ffefe1f",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.nhm.ac.uk/discover/snakes-senses-stretchy-jaws-deadly-venom.html",
-    "https://www.scientificamerican.com/article/heres-how-a-python-jaw-can-fit-a-whole-deer1/",
-    "https://www.livescience.com/animals/snakes/truly-primal-watch-burmese-python-swallow-deer-whole-in-florida-everglades-by-stretching-its-mouth-to-the-absolute-limit"
-   ],
-   "note": "Each side of a snake's lower jaw is itself made of several bones, so 'two separate bones' is not exact; the museum says 'two parts'. The deer, its weight and the half hour are right.",
-   "fix": [
-    [
-     "A snake's lower jaw is two separate bones, joined at the chin only by a stretchy ligament, so the halves can spread apart,",
-     "A snake's lower jaw is in two separate halves, joined at the chin only by a stretchy ligament, so they can spread apart,",
-     "each half has several bones"
-    ],
-    [
-     "card: A snake's lower jaw is two separate bones, tied",
-     "A snake's lower jaw is in two separate halves, tied",
-     "each half has several bones"
-    ],
-    [
-     "card: so the two halves can spread apart.",
-     "so they can spread wide apart.",
-     "'halves' now stands just before"
-    ]
+    "https://en.wikipedia.org/wiki/Snake",
+    "https://goodmorningamerica.com/amp/news/story/florida-biologists-prove-invasive-burmese-pythons-swallowing-deer-115143021"
    ]
   }
  }

@@ -190,92 +190,13 @@
    "needs": "Beating its wings fits as well. Say what a watcher sees: the sun is not on it, and its wings do not stir, yet its body pumps and grows warm. Say too that the thorax is packed with the muscles that it flies with."
   },
   "check": {
-   "of": "e7b26db4511e",
-   "round": "k2",
+   "of": "8baf9356bd1a",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Insect_thermoregulation",
     "https://en.wikipedia.org/wiki/Bumblebee",
-    "https://cob.silverchair.com/jeb/article-pdf/58/3/677/3182523/jexbio_58_3_677.pdf"
-   ],
-   "note": "The key stands. In warm-up both sets of flight muscles are driven at once. By Esch and Goller's 1991 study one set is driven somewhat harder and the parts jam against a stop, but neither set rests, so 'take turns' stays false.",
-   "fix": [
-    [
-     "Insects take most of their warmth from around them",
-     "Most insects take their warmth from around them",
-     "not true of all insects"
-    ]
-   ]
-  }
- },
- "817fb8eae5": {
-  "first": {
-   "question": "Leatherback sea turtles swim far north into cold seas, as far as the waters off Canada and Norway, to feed on jellyfish. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea around it. What keeps a leatherback so warm?",
-   "answer": "Heat its muscles make, held in by its huge size",
-   "choices": [
-    "Heat its muscles make, held in by its huge size",
-    "Antifreeze in its blood that stops it chilling",
-    "Warm water held against its skin, like a wetsuit",
-    "Warmth stored up in the tropics before it left"
-   ],
-   "context": "Swimming without rest, a leatherback makes heat in its big muscles, and its sheer size holds that heat in: a huge body has little skin for its bulk, so it cools slowly, and a layer of fat under the skin helps too. Young leatherbacks keep to warm seas; only the grown giants swim into icy water."
-  },
-  "first_hash": "3697ad7097",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "3697ad7097",
-    "was": {
-     "question": "Leatherback sea turtles swim far north into cold seas, as far as the waters off Canada and Norway, to feed on jellyfish. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea around it. What keeps a leatherback so warm?",
-     "answer": "Heat its muscles make, held in by its huge size",
-     "choices": [
-      "Heat its muscles make, held in by its huge size",
-      "Antifreeze in its blood that stops it chilling",
-      "Warm water held against its skin, like a wetsuit",
-      "Warmth stored up in the tropics before it left"
-     ],
-     "context": "Swimming without rest, a leatherback makes heat in its big muscles, and its sheer size holds that heat in: a huge body has little skin for its bulk, so it cools slowly, and a layer of fat under the skin helps too. Young leatherbacks keep to warm seas; only the grown giants swim into icy water."
-    },
-    "why": "The stem never said how big it is or that other turtles go limp in such cold; how it keeps warm is now told and the stem asks what the warmth is good for, well clear of the denned bear's 'a big body loses heat slowly' (key changed)."
-   },
-   {
-    "round": "p3",
-    "from": "817fb8eae5",
-    "was": {
-     "question": "Green turtles and loggerheads grow about as warm or as cold as the sea around them. Where the water stays below about 10 °C, they grow so weak in time that they cannot swim, and they float helplessly at the surface. The leatherback, the largest of all turtles, is a reptile as well. But its hard-working muscles make heat, and a layer of fat and its great size help to hold that heat in. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea. What can a leatherback do because it keeps so warm?",
-     "answer": "Hunt in seas too cold for other turtles",
-     "choices": [
-      "Hunt in seas too cold for other turtles",
-      "Live on less food than other turtles",
-      "Stay under water for days at a time",
-      "Lay its eggs on cold northern beaches"
-     ],
-     "context": "Leatherbacks live mostly on jellyfish, and they follow them into cold northern waters, as far as Canada and Norway. All that heat has to be paid for in food: by one estimate a leatherback eats nearly three-quarters of its own weight in a day. It still nests on warm beaches, and young leatherbacks keep to warm seas until they have grown."
-    },
-    "why": "food fattens, not a heat bill"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what sort of body it has: 'It is the largest of all turtles, as heavy as a big horse, it swims almost without rest, and it may stay in the cold for months.' That gives the size to reason from and shuts out heat stored up in the tropics."
-  },
-  "check": {
-   "of": "89c9aa8849fe",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The stem and the key are right. The context gives a cause that the source does not give: 'All that heat has to be paid for in food: by one estimate a leatherback eats nearly three-quarters of its own weight in a day.' The estimate (Heaslip and colleagues, 2012) comes from turtles feeding off Nova Scotia in August and September. The authors reckon it at three to seven times what the turtle needs, and explain it by the weight a turtle puts on before it swims south and breeds. They do not tie it to keeping warm. It is also no year-round figure. Tell it as summer feeding off Canada that fattens the turtle up.",
-   "sources": [
-    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0033259",
-    "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
-    "https://www.fisheries.noaa.gov/national/marine-life-distress/cold-stunning-and-sea-turtles-frequently-asked-questions"
-   ],
-   "fix": [
-    [
-     "All that heat has to be paid for in food: by one estimate a leatherback eats nearly three-quarters of its own weight in a day. It still nests on warm beaches",
-     "Off Canada they feed hard in summer and fatten up before they swim south again: by one estimate, each eats nearly three-quarters of its own weight in a day. They still nest on warm beaches",
-     "food fattens, not a heat bill"
-    ]
+    "https://en.wikipedia.org/wiki/Insect_thermoregulation"
    ]
   }
  },
@@ -331,30 +252,108 @@
    "needs": "Say what the trouble is: 'A horse cools itself by sweating, but sweat cools only as it dries, and a horse's coat is oily and sheds water.' As told, on a hot afternoon a foam that shades the skin sounds just as good."
   },
   "check": {
-   "of": "33e943b66e82",
-   "round": "k2",
+   "of": "ae8ae92209fd",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "The corrections are right: drops were tested on a water-repellent film, and the authors say 'presumably' and 'probably' of the hairs. The card could say so too.",
    "sources": [
     "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005726",
     "https://en.wikipedia.org/wiki/Latherin"
    ],
-   "note": "What was measured is that latherin lowers water's surface tension and wets waxy surfaces. That it wets the hairs of a living horse is the authors' inference ('probably acts as a wetting agent'). Nobody disputes it and no other choice is true.",
    "fix": [
     [
-     "How does latherin help to cool the horse?",
-     "How does latherin probably help to cool the horse?",
-     "authors say \"probably\""
-    ],
+     "card: so the sweat can soak along the hairs,",
+     "so the sweat can probably soak along the hairs,",
+     "never tested on hairs"
+    ]
+   ]
+  }
+ },
+ "817fb8eae5": {
+  "first": {
+   "question": "Leatherback sea turtles swim far north into cold seas, as far as the waters off Canada and Norway, to feed on jellyfish. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea around it. What keeps a leatherback so warm?",
+   "answer": "Heat its muscles make, held in by its huge size",
+   "choices": [
+    "Heat its muscles make, held in by its huge size",
+    "Antifreeze in its blood that stops it chilling",
+    "Warm water held against its skin, like a wetsuit",
+    "Warmth stored up in the tropics before it left"
+   ],
+   "context": "Swimming without rest, a leatherback makes heat in its big muscles, and its sheer size holds that heat in: a huge body has little skin for its bulk, so it cools slowly, and a layer of fat under the skin helps too. Young leatherbacks keep to warm seas; only the grown giants swim into icy water."
+  },
+  "first_hash": "3697ad7097",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3697ad7097",
+    "was": {
+     "question": "Leatherback sea turtles swim far north into cold seas, as far as the waters off Canada and Norway, to feed on jellyfish. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea around it. What keeps a leatherback so warm?",
+     "answer": "Heat its muscles make, held in by its huge size",
+     "choices": [
+      "Heat its muscles make, held in by its huge size",
+      "Antifreeze in its blood that stops it chilling",
+      "Warm water held against its skin, like a wetsuit",
+      "Warmth stored up in the tropics before it left"
+     ],
+     "context": "Swimming without rest, a leatherback makes heat in its big muscles, and its sheer size holds that heat in: a huge body has little skin for its bulk, so it cools slowly, and a layer of fat under the skin helps too. Young leatherbacks keep to warm seas; only the grown giants swim into icy water."
+    },
+    "why": "The stem never said how big it is or that other turtles go limp in such cold; how it keeps warm is now told and the stem asks what the warmth is good for, well clear of the denned bear's 'a big body loses heat slowly' (key changed)."
+   },
+   {
+    "round": "p3",
+    "from": "817fb8eae5",
+    "was": {
+     "question": "Green turtles and loggerheads grow about as warm or as cold as the sea around them. Where the water stays below about 10 °C, they grow so weak in time that they cannot swim, and they float helplessly at the surface. The leatherback, the largest of all turtles, is a reptile as well. But its hard-working muscles make heat, and a layer of fat and its great size help to hold that heat in. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea. What can a leatherback do because it keeps so warm?",
+     "answer": "Hunt in seas too cold for other turtles",
+     "choices": [
+      "Hunt in seas too cold for other turtles",
+      "Live on less food than other turtles",
+      "Stay under water for days at a time",
+      "Lay its eggs on cold northern beaches"
+     ],
+     "context": "Leatherbacks live mostly on jellyfish, and they follow them into cold northern waters, as far as Canada and Norway. All that heat has to be paid for in food: by one estimate a leatherback eats nearly three-quarters of its own weight in a day. It still nests on warm beaches, and young leatherbacks keep to warm seas until they have grown."
+    },
+    "why": "food fattens, not a heat bill"
+   },
+   {
+    "round": "p9",
+    "from": "817fb8eae5",
+    "was": {
+     "question": "Green turtles and loggerheads grow about as warm or as cold as the sea around them. Where the water stays below about 10 °C, they grow so weak in time that they cannot swim, and they float helplessly at the surface. The leatherback, the largest of all turtles, is a reptile as well. But its hard-working muscles make heat, and a layer of fat and its great size help to hold that heat in. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea. What can a leatherback do because it keeps so warm?",
+     "answer": "Hunt in seas too cold for other turtles",
+     "choices": [
+      "Hunt in seas too cold for other turtles",
+      "Live on less food than other turtles",
+      "Stay under water for days at a time",
+      "Lay its eggs on cold northern beaches"
+     ],
+     "context": "Leatherbacks live mostly on jellyfish, and they follow them into cold northern waters, as far as Canada and Norway. Off Canada they feed hard in summer and fatten up before they swim south again: by one estimate, each eats nearly three-quarters of its own weight in a day. They still nest on warm beaches, and young leatherbacks keep to warm seas until they have grown."
+    },
+    "why": "2018 study found much less"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what sort of body it has: 'It is the largest of all turtles, as heavy as a big horse, it swims almost without rest, and it may stay in the cold for months.' That gives the size to reason from and shuts out heat stored up in the tropics."
+  },
+  "check": {
+   "of": "e8fc892e8745",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The correction is right, and 'by one estimate' is honest, but later work puts the figure lower. The 2012 estimate was about 330 kilograms a day (73 percent of an assumed 455 kilograms); a second study of turtles filmed off Nova Scotia (2018) made it about 209 kilograms, and another author reports that the 73 percent has been criticized as too high. (All read in search extracts.) Give both.",
+   "sources": [
+    "https://dalspace.library.dal.ca/handle/10222/29054",
+    "https://link.springer.com/10.1038/s41598-018-29106-1",
+    "https://cora.ucc.ie/bitstream/handle/10468/5343/4311.pdf?sequence=1",
+    "https://www.fisheries.noaa.gov/national/marine-life-distress/cold-stunning-and-sea-turtles-frequently-asked-questions"
+   ],
+   "fix": [
     [
-     "and latherin does the same for sweat. The sweat runs along the hairs to the outside of the coat, dries there and takes heat with it.",
-     "and in tests latherin made drops of water spread out in the same way. On the horse, it probably lets the sweat run along the hairs to the outside of the coat, where the sweat dries and takes heat with it.",
-     "tested on surfaces, not hairs"
-    ],
-    [
-     "card: so the sweat soaks along the hairs, spreads out and dries",
-     "so the sweat can soak along the hairs, spread out and dry",
-     "likely, not yet measured"
+     "by one estimate, each eats nearly three-quarters of its own weight in a day.",
+     "by two estimates, each eats some 200 to 330 kilograms of jellyfish in a day.",
+     "2018 study found much less"
     ]
    ]
   }
