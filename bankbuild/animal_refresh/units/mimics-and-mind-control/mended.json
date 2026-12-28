@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Four foods, and nothing favours one; the poison frogs, which get theirs from ants and mites, even point at a wrong one. Say something of the creature the villagers showed (small, hard-winged, and it burns and numbs the skin or lips when touched), or ask the idea: does the bird make the poison itself, or take it from its food?"
+  },
+  "check": {
+   "of": "c6a9e64d18ce",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/15520388/",
+    "https://en.wikipedia.org/wiki/Choresine",
+    "https://www.nationalgeographic.com/animals/article/poisonous-birds-new-guinea",
+    "https://grokipedia.com/page/Hooded_pitohui"
+   ]
   }
  },
  "16d0a374f2": {
@@ -69,6 +81,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what a robber fly is: a strong flier with bristly legs, big eyes and a stout, stabbing beak, which sits on a twig and watches what passes. The stem tells only of toads, so following the bees, keeping clear of them and laying eggs in them all fit."
+  },
+  "check": {
+   "of": "9be31b7eeb16",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mallophora_bomboides",
+    "https://scilit.com/publications/d5329378239d175188ac02a36f0535ee"
+   ]
   }
  },
  "bdc2942523": {
@@ -105,78 +127,25 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the birds are not born knowing which butterflies are foul: each learns by tasting the pattern that lives around it and then leaves that pattern alone. Say what the two choices about time turn on (birds try a strange pattern at once), or drop one of them."
-  }
- },
- "6378fe5fa4": {
-  "first": {
-   "question": "The Kirikuchi char, an endangered fish of the trout family, lives only in mountain streams of Japan's Kii Peninsula. Takuya Sato's team measured what it ate through the year. Camel crickets and grasshoppers that ended up in its stream gave it about 60 percent of its food energy, and it grew fastest in autumn, when these insects were landing in the water. What sent so many land insects into the stream?",
-   "answer": "Hairworms growing inside them",
-   "choices": [
-    "Hairworms growing inside them",
-    "A fungus growing inside them",
-    "Autumn floods sweeping the banks",
-    "Thirst in the dry autumn weather"
-   ],
-   "context": "Crickets and grasshoppers carrying a hairworm were 20 times more likely to enter the stream than uninfected ones; the worm, grown long inside its host, needs water to swim out and mate. So a parasite in the insects supplied most of an endangered fish's food, and while the insects were falling in, the char ate fewer of the stream's own small animals."
   },
-  "first_hash": "2a9544b5bd",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2a9544b5bd",
-    "was": {
-     "question": "The Kirikuchi char, an endangered fish of the trout family, lives only in mountain streams of Japan's Kii Peninsula. Takuya Sato's team measured what it ate through the year. Camel crickets and grasshoppers that ended up in its stream gave it about 60 percent of its food energy, and it grew fastest in autumn, when these insects were landing in the water. What sent so many land insects into the stream?",
-     "answer": "Hairworms growing inside them",
-     "choices": [
-      "Hairworms growing inside them",
-      "A fungus growing inside them",
-      "Autumn floods sweeping the banks",
-      "Thirst in the dry autumn weather"
-     ],
-     "context": "Crickets and grasshoppers carrying a hairworm were 20 times more likely to enter the stream than uninfected ones; the worm, grown long inside its host, needs water to swim out and mate. So a parasite in the insects supplied most of an endangered fish's food, and while the insects were falling in, the char ate fewer of the stream's own small animals."
-    },
-    "why": "Floods fitted best and nothing hinted at a parasite. The hairworm is now told and the question asks what it gains (key changed; the card already teaches it)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Shut out the weather and hint at the cause: 'The insects jumped in by themselves on calm nights, though they cannot swim. Something living inside them has to get to water to breed.' As told, autumn floods are the first thing anyone would think of, and nothing says that the insects were sick."
-  }
- },
- "91f910378e": {
-  "first": {
-   "question": "Carpenter ants in a Thai rainforest live and forage high in the trees. An ant infected by the zombie-ant fungus Ophiocordyceps leaves the trails, wanders through the low plants and at last clamps its jaws onto a main vein under a leaf, about 25 centimetres above the ground, and dies there. David Hughes's team timed these death bites. When did the ants bite?",
-   "answer": "Nearly all around noon",
-   "choices": [
-    "Nearly all around noon",
-    "Nearly all around dawn",
-    "Nearly all around dusk",
-    "Each at its own hour"
+  "check": {
+   "of": "26e1a4d54a49",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The question stands. The card says that the two species match 'wherever they meet', but melpomene is said to match at least 20 of the 27 races of erato, not all of them.",
+   "sources": [
+    "https://research-explorer.ista.ac.at/record/3653",
+    "https://scilit.com/publications/e773577db0571bc83ad839564b7ec49a",
+    "https://en.wikipedia.org/wiki/Heliconius_erato"
    ],
-   "context": "The ants switched suddenly to the death grip, all around solar noon, with the sun near its highest. An ant may live a few hours more, locked in its grip, and days later a stalk grows from behind its head and shoots out spores; when such ants were moved higher up or down to the forest floor, the fungus failed to develop properly."
-  },
-  "first_hash": "9e09d717a7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "9e09d717a7",
-    "was": {
-     "question": "Carpenter ants in a Thai rainforest live and forage high in the trees. An ant infected by the zombie-ant fungus Ophiocordyceps leaves the trails, wanders through the low plants and at last clamps its jaws onto a main vein under a leaf, about 25 centimetres above the ground, and dies there. David Hughes's team timed these death bites. When did the ants bite?",
-     "answer": "Nearly all around noon",
-     "choices": [
-      "Nearly all around noon",
-      "Nearly all around dawn",
-      "Nearly all around dusk",
-      "Each at its own hour"
-     ],
-     "context": "The ants switched suddenly to the death grip, all around solar noon, with the sun near its highest. An ant may live a few hours more, locked in its grip, and days later a stalk grows from behind its head and shoots out spores; when such ants were moved higher up or down to the forest floor, the fungus failed to develop properly."
-    },
-    "why": "The hour of the bite was an odd detail that nothing led to. The moved ants are now told and the question asks what the low leaf gives the fungus (key changed; new card sentence)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The hour is an odd detail that nothing in the stem leads to. Give a sign (the team thought the sun, or the heat of the day, might be the signal), or ask the better question: why does it serve the fungus that the ant dies clamped low under a leaf and not up in the treetops?"
+   "fix": [
+    [
+     "card: vary in pattern across tropical America but match wherever they meet,",
+     "vary in pattern across tropical America but match in region after region,",
+     "20 of 27 races match"
+    ]
+   ]
   }
  },
  "079ccf2364": {
@@ -213,42 +182,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Stinging by habit, skipping the head and probing longer all fit. Say what the team was asking: how does the wasp find the tiny brain in the dark of the head, by a fixed habit or by feeling for it with her stinger? Say too that a roach can stay alive for days with no brain."
-  }
- },
- "61fd4fc18d": {
-  "first": {
-   "question": "Leucochloridium paradoxum is a flatworm that grows inside the amber snail, but it can become an adult only inside a bird; its eggs leave in the bird's droppings, and snails eat them. In the snail, the fluke grows long sacs packed with its young and banded in green and dark brown. What do the sacs do to the snail?",
-   "answer": "Swell its eye-stalks and throb by day",
-   "choices": [
-    "Swell its eye-stalks and throb by day",
-    "Swell its foot and wriggle like a worm",
-    "Hang from its mouth and dangle like a lure",
-    "Make its body glow faintly at dusk"
-   ],
-   "context": "The sacs push up into the snail's eye-stalks and swell them fat and striped, pulsing some 40 to 75 times a minute in the light and stopping in the dark; birds are thought to tear them off (captive birds did), and the snail may live to grow more. Wesołowska and Wesołowski found that infected amber snails also sit higher, in brighter, more open spots than healthy ones, though when they wrote, no study had yet recorded wild songbirds attacking such snails."
   },
-  "first_hash": "5c34c496a0",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5c34c496a0",
-    "was": {
-     "question": "Leucochloridium paradoxum is a flatworm that grows inside the amber snail, but it can become an adult only inside a bird; its eggs leave in the bird's droppings, and snails eat them. In the snail, the fluke grows long sacs packed with its young and banded in green and dark brown. What do the sacs do to the snail?",
-     "answer": "Swell its eye-stalks and throb by day",
-     "choices": [
-      "Swell its eye-stalks and throb by day",
-      "Swell its foot and wriggle like a worm",
-      "Hang from its mouth and dangle like a lure",
-      "Make its body glow faintly at dusk"
-     ],
-     "context": "The sacs push up into the snail's eye-stalks and swell them fat and striped, pulsing some 40 to 75 times a minute in the light and stopping in the dark; birds are thought to tear them off (captive birds did), and the snail may live to grow more. Wesołowska and Wesołowski found that infected amber snails also sit higher, in brighter, more open spots than healthy ones, though when they wrote, no study had yet recorded wild songbirds attacking such snails."
-    },
-    "why": "A lure from the mouth or foot would have done as well. Where the sacs lie and how they look is now told, and the question asks what good it does the worm (key changed; one clause added to the card)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that birds which would pass over a snail are quick to snap up caterpillars, and that the sacs push into the parts that the snail holds up, where its skin is thin enough to see through. As told, a lure from the mouth or a wriggling foot would draw a bird just as well. The stem also calls the animal a flatworm and then, with no word of warning, 'the fluke'."
+  "check": {
+   "of": "e9af504aa178",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0089683",
+    "https://www.nationalgeographic.com/science/article/crawling-through-the-brain-without-getting-lost"
+   ]
   }
  },
  "fbf5b79f3a": {
@@ -285,6 +228,253 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that this parasite can breed only inside a cat, so it has to get from the rat into one, and that the infected rats were as healthy and lively as the others. Now a sick rat that stays in one box fits as well."
+  },
+  "check": {
+   "of": "58ad07d437d7",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The question stands. The card tells the 2020 finding of all infected mice, while the context rightly gives it to one study and sets others against it.",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7831251/fullTextXML",
+    "https://folia.paru.cas.cz/pdfs/fol/2025/01/16.pdf",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Neuroinflammation-Associated%20Aspecific%20Manipulation%20of%20Mouse%20Predator%20Fear%22&resultType=core&format=json"
+   ],
+   "fix": [
+    [
+     "card: but infected mice also lose their fear of other hunters,",
+     "but in one study infected mice also lost their fear of other hunters,",
+     "one study; others found otherwise"
+    ]
+   ]
+  }
+ },
+ "6378fe5fa4": {
+  "first": {
+   "question": "The Kirikuchi char, an endangered fish of the trout family, lives only in mountain streams of Japan's Kii Peninsula. Takuya Sato's team measured what it ate through the year. Camel crickets and grasshoppers that ended up in its stream gave it about 60 percent of its food energy, and it grew fastest in autumn, when these insects were landing in the water. What sent so many land insects into the stream?",
+   "answer": "Hairworms growing inside them",
+   "choices": [
+    "Hairworms growing inside them",
+    "A fungus growing inside them",
+    "Autumn floods sweeping the banks",
+    "Thirst in the dry autumn weather"
+   ],
+   "context": "Crickets and grasshoppers carrying a hairworm were 20 times more likely to enter the stream than uninfected ones; the worm, grown long inside its host, needs water to swim out and mate. So a parasite in the insects supplied most of an endangered fish's food, and while the insects were falling in, the char ate fewer of the stream's own small animals."
+  },
+  "first_hash": "2a9544b5bd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2a9544b5bd",
+    "was": {
+     "question": "The Kirikuchi char, an endangered fish of the trout family, lives only in mountain streams of Japan's Kii Peninsula. Takuya Sato's team measured what it ate through the year. Camel crickets and grasshoppers that ended up in its stream gave it about 60 percent of its food energy, and it grew fastest in autumn, when these insects were landing in the water. What sent so many land insects into the stream?",
+     "answer": "Hairworms growing inside them",
+     "choices": [
+      "Hairworms growing inside them",
+      "A fungus growing inside them",
+      "Autumn floods sweeping the banks",
+      "Thirst in the dry autumn weather"
+     ],
+     "context": "Crickets and grasshoppers carrying a hairworm were 20 times more likely to enter the stream than uninfected ones; the worm, grown long inside its host, needs water to swim out and mate. So a parasite in the insects supplied most of an endangered fish's food, and while the insects were falling in, the char ate fewer of the stream's own small animals."
+    },
+    "why": "Floods fitted best and nothing hinted at a parasite. The hairworm is now told and the question asks what it gains (key changed; the card already teaches it)."
+   },
+   {
+    "round": "p14",
+    "from": "6378fe5fa4",
+    "was": {
+     "question": "The Kirikuchi char, a rare fish of the trout family, lives in mountain streams in Japan. Takuya Sato's team found that in one such stream about three-fifths of its food energy in a year came from crickets and grasshoppers, land insects that had ended up in the water. Those that carried a hairworm were about twenty times more likely to go in than those that did not. A hairworm grows up inside an insect, living off it, until it is often longer than its host. Once full grown it never feeds again. In tests with trout and other fish, most worms that were swallowed along with their insect were digested too. What does a full-grown worm gain when its host goes into the water?",
+     "answer": "It can swim out and find a mate",
+     "choices": [
+      "It can swim out and find a mate",
+      "It can move into a fish and grow there",
+      "It can drown its host and feed on it",
+      "It can find a new insect to feed on"
+     ],
+     "context": "Hairworms breed in water, and the worm needs to get out into a stream or pond to do it. So a fish is a danger to the worm, but the worm's trick is a feast for the fish. The char grew fastest in autumn, when the insects were going in, and it then ate fewer of the stream's own small animals than would be expected. How the worm steers its host is still being worked out. In 2026 Sato and a colleague reported that camel crickets go into the water at new moon as well as at full moon, so moonlight on the water does not explain it by itself."
+    },
+    "why": "one pond, not everywhere"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Shut out the weather and hint at the cause: 'The insects jumped in by themselves on calm nights, though they cannot swim. Something living inside them has to get to water to breed.' As told, autumn floods are the first thing anyone would think of, and nothing says that the insects were sick."
+  },
+  "check": {
+   "of": "6b1a8262717b",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The 2026 study watched one small man-made pond in Nagano; the context tells it of camel crickets in general.",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1890/09-1565.1&resultType=core&format=json",
+    "https://www.nationalgeographic.com/science/article/the-great-escape",
+    "https://www.kyoto-u.ac.jp/en/research-news/2026-09-29"
+   ],
+   "fix": [
+    [
+     "In 2026 Sato and a colleague reported that camel crickets go into the water at new moon as well as at full moon,",
+     "In 2026 Sato and a colleague reported that at one pond in Japan camel crickets went into the water at new moon as well as at full moon,",
+     "one pond, not everywhere"
+    ],
+    [
+     "card: In Japan, Takuya Sato's team found that camel crickets",
+     "In Japan, Takuya Sato's team learned that camel crickets",
+     "six words shared with stem"
+    ]
+   ]
+  }
+ },
+ "f128783906": {
+  "first": {
+   "question": "Carpenter ants in a Thai rainforest live and forage high in the trees. An ant infected by the zombie-ant fungus Ophiocordyceps leaves the trails, wanders through the low plants and at last clamps its jaws onto a main vein under a leaf, about 25 centimetres above the ground, and dies there. David Hughes's team timed these death bites. When did the ants bite?",
+   "answer": "Nearly all around noon",
+   "choices": [
+    "Nearly all around noon",
+    "Nearly all around dawn",
+    "Nearly all around dusk",
+    "Each at its own hour"
+   ],
+   "context": "The ants switched suddenly to the death grip, all around solar noon, with the sun near its highest. An ant may live a few hours more, locked in its grip, and days later a stalk grows from behind its head and shoots out spores; when such ants were moved higher up or down to the forest floor, the fungus failed to develop properly."
+  },
+  "first_hash": "9e09d717a7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9e09d717a7",
+    "was": {
+     "question": "Carpenter ants in a Thai rainforest live and forage high in the trees. An ant infected by the zombie-ant fungus Ophiocordyceps leaves the trails, wanders through the low plants and at last clamps its jaws onto a main vein under a leaf, about 25 centimetres above the ground, and dies there. David Hughes's team timed these death bites. When did the ants bite?",
+     "answer": "Nearly all around noon",
+     "choices": [
+      "Nearly all around noon",
+      "Nearly all around dawn",
+      "Nearly all around dusk",
+      "Each at its own hour"
+     ],
+     "context": "The ants switched suddenly to the death grip, all around solar noon, with the sun near its highest. An ant may live a few hours more, locked in its grip, and days later a stalk grows from behind its head and shoots out spores; when such ants were moved higher up or down to the forest floor, the fungus failed to develop properly."
+    },
+    "why": "The hour of the bite was an odd detail that nothing led to. The moved ants are now told and the question asks what the low leaf gives the fungus (key changed; new card sentence)."
+   },
+   {
+    "round": "p14",
+    "from": "91f910378e",
+    "was": {
+     "question": "Carpenter ants in one rainforest in Thailand nest high in the treetops. A fungus called Ophiocordyceps grows inside some of them and changes how they behave. A sick ant staggers about near the ground. In the end it clamps its jaws onto the underside of a leaf, about 25 centimeters up, and dies there without letting go. The fungus feeds on the dead body, and over the next days it grows a stalk that sheds spores, the tiny specks by which it spreads. David Hughes and his team moved some of the dead ants higher up and put others on the forest floor. In neither place did the fungus grow as it should. What does that suggest about the place where the ants bite?",
+     "answer": "The warmth and damp there suit the fungus",
+     "choices": [
+      "The warmth and damp there suit the fungus",
+      "The leaves there are food for the fungus",
+      "The wind there blows the spores farthest",
+      "The ants have their nest close by there"
+     ],
+     "context": "The team found the warmth and the damp at that height to be the best for the fungus. The bite matters too: the ant's jaw muscles waste away, so its jaws lock and the dead ant does not fall. In 16 ants that were timed, the last bite came close to noon, perhaps because the sun or the heat of the day gives the signal. Nobody yet knows just how the fungus steers the ant. When a related fungus was studied in American ants, its cells turned up all through the muscles but not in the brain."
+    },
+    "why": "floor ants vanished, not tested; what happened on the floor"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The hour is an odd detail that nothing in the stem leads to. Give a sign (the team thought the sun, or the heat of the day, might be the signal), or ask the better question: why does it serve the fungus that the ant dies clamped low under a leaf and not up in the treetops?"
+  },
+  "check": {
+   "of": "a98f0264ce82",
+   "round": "k5",
+   "verdict": "fail",
+   "why": "The stem says of the ants moved up and of those put on the forest floor that 'in neither place did the fungus grow as it should', and lets that show that the warmth and damp of the bite's place suit the fungus. A press release put it so, but the accounts that tell the two results apart say otherwise of the floor: 'the ants simply disappeared', most likely eaten or washed away by rain (Zimmer, National Geographic), most of them within a day (a later account of the paper adds that the few left grew abnormally before they too were gone). So the floor says little about warmth and damp. The test that bears the key is the other one: ants moved up into the canopy, where the fungus grew abnormally and never fully developed, against ants left in place, on which it grew normally (Scientific American). Tell that one in the stem and in the card, and tell what became of the ants on the floor in the context. The key and the wrong choices stand.",
+   "sources": [
+    "https://www.nationalgeographic.com/science/article/respect-for-the-fungus-overlords",
+    "https://www.scientificamerican.com/article/fungus-makes-zombie-ants/",
+    "https://molecularmargin.substack.com/p/the-zombie-ant-fungus-ophiocordyceps",
+    "https://www.eurekalert.org/news-releases/535902",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1086/603640&resultType=core&format=json"
+   ],
+   "fix": [
+    [
+     "David Hughes and his team moved some of the dead ants higher up and put others on the forest floor. In neither place did the fungus grow as it should.",
+     "David Hughes and his team moved some of the dead ants up into the treetops. There the fungus grew badly and never made its stalk, though it grew well on ants left where they had bitten.",
+     "floor ants vanished, not tested"
+    ],
+    [
+     "The team found the warmth and the damp at that height to be the best for the fungus.",
+     "The team found the warmth and the damp at the height of the bite to be the best for the fungus. Ants that they laid on the forest floor soon disappeared, probably eaten by other animals or washed away by rain.",
+     "what happened on the floor"
+    ],
+    [
+     "card: moved dead ants higher up or down to the forest floor, the fungus grew badly:",
+     "moved dead ants to the treetops, the fungus grew badly:",
+     "floor ants vanished"
+    ]
+   ]
+  }
+ },
+ "5a328c384b": {
+  "first": {
+   "question": "Leucochloridium paradoxum is a flatworm that grows inside the amber snail, but it can become an adult only inside a bird; its eggs leave in the bird's droppings, and snails eat them. In the snail, the fluke grows long sacs packed with its young and banded in green and dark brown. What do the sacs do to the snail?",
+   "answer": "Swell its eye-stalks and throb by day",
+   "choices": [
+    "Swell its eye-stalks and throb by day",
+    "Swell its foot and wriggle like a worm",
+    "Hang from its mouth and dangle like a lure",
+    "Make its body glow faintly at dusk"
+   ],
+   "context": "The sacs push up into the snail's eye-stalks and swell them fat and striped, pulsing some 40 to 75 times a minute in the light and stopping in the dark; birds are thought to tear them off (captive birds did), and the snail may live to grow more. Wesołowska and Wesołowski found that infected amber snails also sit higher, in brighter, more open spots than healthy ones, though when they wrote, no study had yet recorded wild songbirds attacking such snails."
+  },
+  "first_hash": "5c34c496a0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5c34c496a0",
+    "was": {
+     "question": "Leucochloridium paradoxum is a flatworm that grows inside the amber snail, but it can become an adult only inside a bird; its eggs leave in the bird's droppings, and snails eat them. In the snail, the fluke grows long sacs packed with its young and banded in green and dark brown. What do the sacs do to the snail?",
+     "answer": "Swell its eye-stalks and throb by day",
+     "choices": [
+      "Swell its eye-stalks and throb by day",
+      "Swell its foot and wriggle like a worm",
+      "Hang from its mouth and dangle like a lure",
+      "Make its body glow faintly at dusk"
+     ],
+     "context": "The sacs push up into the snail's eye-stalks and swell them fat and striped, pulsing some 40 to 75 times a minute in the light and stopping in the dark; birds are thought to tear them off (captive birds did), and the snail may live to grow more. Wesołowska and Wesołowski found that infected amber snails also sit higher, in brighter, more open spots than healthy ones, though when they wrote, no study had yet recorded wild songbirds attacking such snails."
+    },
+    "why": "A lure from the mouth or foot would have done as well. Where the sacs lie and how they look is now told, and the question asks what good it does the worm (key changed; one clause added to the card)."
+   },
+   {
+    "round": "p14",
+    "from": "61fd4fc18d",
+    "was": {
+     "question": "Leucochloridium is a flatworm that lives inside other animals. It can grow up only in a bird, and there it lays its eggs. They fall in the bird's droppings, and an amber snail eats them. Inside the snail the worm grows long sacs, packed with its young and banded in green and dark brown. A sac pushes up into the stalk that holds the snail's eye and stretches the skin so thin that the bands show through. In daylight the sac throbs about once a second, and in the dark it stops. What good may this do the worm?",
+     "answer": "A bird may take the sac for a caterpillar and eat it",
+     "choices": [
+      "A bird may take the sac for a caterpillar and eat it",
+      "A bird may take the sac for a snake and keep away",
+      "A frog may take the sac for an earthworm and eat it",
+      "A snail may take the sac for a leaf and eat it"
+     ],
+     "context": "Captive birds have torn the sacs out and eaten them, and the snail may live to grow more. Inside the bird the young worms can grow up, and the round starts again. Wesołowska and Wesołowski found that snails with sacs also sit higher, and in brighter, more open spots, than healthy ones do. When they wrote, no study had yet recorded wild songbirds attacking such snails, so that step still had to be seen in nature."
+    },
+    "why": "other kinds have other bands"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that birds which would pass over a snail are quick to snap up caterpillars, and that the sacs push into the parts that the snail holds up, where its skin is thin enough to see through. As told, a lure from the mouth or a wriggling foot would draw a bird just as well. The stem also calls the animal a flatworm and then, with no word of warning, 'the fluke'."
+  },
+  "check": {
+   "of": "f98cbd5d2ede",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "Leucochloridium is a whole group. The green and dark brown bands and the snails that were watched belong to one kind of it, paradoxum, which the old question named.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leucochloridium_paradoxum",
+    "https://www.discoverwildlife.com/wildlife/insects-invertebrates/green-banded-broodsac"
+   ],
+   "fix": [
+    [
+     "Leucochloridium is a flatworm that lives inside other animals.",
+     "Leucochloridium paradoxum is a flatworm that lives inside other animals.",
+     "other kinds have other bands"
+    ]
+   ]
   }
  }
 }

@@ -235,21 +235,13 @@
    "needs": "The natural guess is that they got used to people, and the stem says nothing against it. Say that the team expected them to grow used to walkers, as animals in towns often do, and that the opposite happened; then ask what they did. Or give the reason: each walker came straight at the colony, as a hunter would."
   },
   "check": {
-   "of": "85cccb1a9049",
-   "round": "k4",
+   "of": "098dc22ce795",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.mail-archive.com/bioacoustics-l@cornell.edu/msg00588.html",
     "https://en.wikipedia.org/wiki/Habituation"
-   ],
-   "note": "The authors' abstract says only that the animals showed more response 'rather than exhibiting habituation', and that they barked less often. That the fading barks were habituation, going on beside sensitization, is Wikipedia's reading of the paper, so the context should say 'may'.",
-   "fix": [
-    [
-     "So two kinds of learning went on at once:",
-     "So two kinds of learning may have gone on at once:",
-     "the team did not claim it"
-    ]
    ]
   }
  },
@@ -305,20 +297,12 @@
    "needs": "The stem never says what was on trial. Say that a grown dog's mouth waters at the mere sight or smell of meat, that Pavlov wanted to know whether a dog is born with this or has to learn it, and that these pups had never once tasted solid food. Without it, 'at the meat only' fits, since a dog is a born meat eater."
   },
   "check": {
-   "of": "884af3e4f680",
-   "round": "k4",
+   "of": "f9107c567c4c",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://psychclassics.yorku.ca/Pavlov/lecture2.htm"
-   ],
-   "note": "'Another of his dogs' makes the puppies Pavlov's. They were Zitovich's, and he worked in another man's laboratory (Vartanov's).",
-   "fix": [
-    [
-     "In the same way another of his dogs came to drool",
-     "In the same way one of Pavlov's own dogs came to drool",
-     "the puppies were Zitovich's, not his"
-    ]
    ]
   }
  },
@@ -374,21 +358,14 @@
    "needs": "One sentence on how a pigeon learns: it tends to do again whatever it happened to be doing just before food came. Without it, waiting by the feeder fits as well."
   },
   "check": {
-   "of": "db4167f30250",
-   "round": "k4",
+   "of": "3d0dd09f0fd4",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://psychclassics.yorku.ca/Skinner/Pigeon/",
-    "https://about.illinoisstate.edu/vfdouga/files/2019/10//Staddon_Simmelhag_1971.pdf",
+    "https://en.wikipedia.org/wiki/Superstition_in_the_pigeon",
     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Superstition%20revisited%22&resultType=core&format=json"
-   ],
-   "fix": [
-    [
-     "repeated the experiment in 1971 and found no support for his explanation.",
-     "repeated the experiment and reported in 1971 that they had found no support for his explanation.",
-     "1971 is the paper's year"
-    ]
    ]
   }
  }
