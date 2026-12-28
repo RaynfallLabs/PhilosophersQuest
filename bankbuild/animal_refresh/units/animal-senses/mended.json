@@ -1,40 +1,4 @@
 {
- "dc40d0b5ae": {
-  "first": {
-   "question": "A male field cricket chirps in the grass, and a female walks straight toward his song. Where are her ears?",
-   "answer": "On her front legs",
-   "choices": [
-    "On her front legs",
-    "On her antennae",
-    "On the sides of her head",
-    "On the sides of her belly"
-   ],
-   "context": "A cricket hears with tiny eardrums on its front legs, just below the knee, and a female finds a singing male by turning toward the sound. Its antennae feel and smell, and its cousin the grasshopper keeps its ears on the sides of its belly."
-  },
-  "first_hash": "932f87690e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "932f87690e",
-    "was": {
-     "question": "A male field cricket chirps in the grass, and a female walks straight toward his song. Where are her ears?",
-     "answer": "On her front legs",
-     "choices": [
-      "On her front legs",
-      "On her antennae",
-      "On the sides of her head",
-      "On the sides of her belly"
-     ],
-     "context": "A cricket hears with tiny eardrums on its front legs, just below the knee, and a female finds a singing male by turning toward the sound. Its antennae feel and smell, and its cousin the grasshopper keeps its ears on the sides of its belly."
-    },
-    "why": "Belly and antennae were true of other insects and nothing told pointed to the cricket's own; one clue now settles it, for an ear that swings forward with a step can only be on a leg."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The belly (a grasshopper's place) and the feelers (a mosquito's) are true of other insects, and nothing told points to the cricket's own. Give one fact that settles it, such as that her cousin the grasshopper hears with its belly but a cricket does not, or that she can turn each ear toward the song by moving where she stands."
-  }
- },
  "0bd9638c19": {
   "first": {
    "question": "Taste buds are the tiny sensors an animal tastes with. One of these animals has them not only in its mouth but over nearly the whole outside of its body. Which animal is it?",
@@ -69,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "One line on how it lives, so that a reader can reason to it: 'It feeds at night on the bottom of muddy rivers, where it can hardly see.' As told, only somebody who has heard the fact can choose, and a bullfrog with its thin wet skin seems as good."
+  },
+  "check": {
+   "of": "6b8ac370ac38",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Turtles' taste buds: found on the tongue in the two pond turtles that were studied (red-eared slider, Trachemys adiutrix), none reported on the skin. No study of the snapping turtle itself turned up; nothing suggests that it differs.",
+   "sources": [
+    "https://www.fws.gov/species/channel-catfish-ictalurus-punctatus",
+    "https://en.wikipedia.org/wiki/Channel_catfish",
+    "https://link.springer.com/article/10.1186/s12917-024-03879-2"
+   ]
   }
  },
  "0c18a7d970": {
@@ -105,6 +81,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Gathering moonlight fits a dish as well. One sentence settles it: a barn owl can catch a mouse hidden under grass, or in a room with no light at all."
+  },
+  "check": {
+   "of": "4078b8d468a4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Barn_owl",
+    "https://en.wikipedia.org/wiki/Facial_disc",
+    "https://www.barnowltrust.org.uk/barn-owl-facts/barn-owl-hearing/"
+   ]
   }
  },
  "28d0b27b97": {
@@ -141,6 +128,89 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A bare size that nothing leads to: half as big fits the small bird, twice as big fits the far sight. Tell that its eyes are about as big as a grown person's though the bird weighs less than a tenth as much, and ask what that does for it, or what it cannot do with eyes so big (turn them in its head)."
+  },
+  "check": {
+   "of": "5055f72bc5a2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Watch for danger behind its head' is safely wrong: in the one eagle whose field of view was measured (the short-toed eagle, Martin and Katzir 1999) there is a blind area about 100 degrees wide behind and above the head, whatever the popular '340 degrees' says.",
+   "sources": [
+    "https://grokipedia.com/page/Golden_eagle",
+    "https://en.wikipedia.org/wiki/Eagle_eye",
+    "https://karger.com/article/doi/10.1159/000006582",
+    "https://www.iowadnr.gov/news-release/2016-02-18/cool-things-you-should-know-about-golden-eagles"
+   ]
+  }
+ },
+ "de6abae28e": {
+  "first": {
+   "question": "A male field cricket chirps in the grass, and a female walks straight toward his song. Where are her ears?",
+   "answer": "On her front legs",
+   "choices": [
+    "On her front legs",
+    "On her antennae",
+    "On the sides of her head",
+    "On the sides of her belly"
+   ],
+   "context": "A cricket hears with tiny eardrums on its front legs, just below the knee, and a female finds a singing male by turning toward the sound. Its antennae feel and smell, and its cousin the grasshopper keeps its ears on the sides of its belly."
+  },
+  "first_hash": "932f87690e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "932f87690e",
+    "was": {
+     "question": "A male field cricket chirps in the grass, and a female walks straight toward his song. Where are her ears?",
+     "answer": "On her front legs",
+     "choices": [
+      "On her front legs",
+      "On her antennae",
+      "On the sides of her head",
+      "On the sides of her belly"
+     ],
+     "context": "A cricket hears with tiny eardrums on its front legs, just below the knee, and a female finds a singing male by turning toward the sound. Its antennae feel and smell, and its cousin the grasshopper keeps its ears on the sides of its belly."
+    },
+    "why": "Belly and antennae were true of other insects and nothing told pointed to the cricket's own; one clue now settles it, for an ear that swings forward with a step can only be on a leg."
+   },
+   {
+    "round": "p2",
+    "from": "dc40d0b5ae",
+    "was": {
+     "question": "A male field cricket chirps in the grass, and a female walks straight toward his song. With each step she takes, one of her ears swings forward while the other stays where it is. Where are her ears?",
+     "answer": "On her front legs",
+     "choices": [
+      "On her front legs",
+      "On her antennae",
+      "On the sides of her head",
+      "On the sides of her belly"
+     ],
+     "context": "A cricket hears with tiny eardrums on its front legs, just below the knee, so an ear moves whenever that leg takes a step. A female finds a singing male by turning toward the sound. Her antennae feel and smell, and her cousin the grasshopper keeps its ears on the sides of its belly."
+    },
+    "why": "The planted leg moves too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The belly (a grasshopper's place) and the feelers (a mosquito's) are true of other insects, and nothing told points to the cricket's own. Give one fact that settles it, such as that her cousin the grasshopper hears with its belly but a cricket does not, or that she can turn each ear toward the song by moving where she stands."
+  },
+  "check": {
+   "of": "582a7ed61b6b",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The clue is half wrong. In a walking cricket the two front legs take turns: while one swings forward, the other has its foot on the ground and sweeps back under the body as she moves over it (swing and stance, Witney and Hedwig 2011). So the other ear does not 'stay where it is'. Say that an ear swings forward first on one side and then on the other; the clue still points to a leg and to nothing else.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2999515",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809211",
+    "https://grokipedia.com/page/Cricket_(insect)"
+   ],
+   "fix": [
+    [
+     "one of her ears swings forward while the other stays where it is",
+     "an ear swings forward, first on one side and then on the other",
+     "The planted leg moves too"
+    ]
+   ]
   }
  }
 }

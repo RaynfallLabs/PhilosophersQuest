@@ -1,40 +1,4 @@
 {
- "ed458c87a2": {
-  "first": {
-   "question": "Passenger pigeons crossed North America in the 1800s in flocks of billions, so many that a single flock could take hours to pass overhead. What became of the passenger pigeon?",
-   "answer": "It has died out, every last one",
-   "choices": [
-    "It survives only in a few zoos",
-    "It has died out, every last one",
-    "It moved north into Canada",
-    "It became today's city pigeon"
-   ],
-   "context": "The passenger pigeon is extinct. Hunters killed millions for cheap meat while its forests were cut down, and the last one, a bird named Martha, died at the Cincinnati Zoo in 1914. The city pigeon is a different bird, the rock dove, brought over from Europe."
-  },
-  "first_hash": "738b0d51c5",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "738b0d51c5",
-    "was": {
-     "question": "Passenger pigeons crossed North America in the 1800s in flocks of billions, so many that a single flock could take hours to pass overhead. What became of the passenger pigeon?",
-     "answer": "It has died out, every last one",
-     "choices": [
-      "It survives only in a few zoos",
-      "It has died out, every last one",
-      "It moved north into Canada",
-      "It became today's city pigeon"
-     ],
-     "context": "The passenger pigeon is extinct. Hunters killed millions for cheap meat while its forests were cut down, and the last one, a bird named Martha, died at the Cincinnati Zoo in 1914. The city pigeon is a different bird, the rock dove, brought over from Europe."
-    },
-    "why": "The answer only raised 'how, and who did it?'; the stem now tells it, and the lone female shuts out the zoo choices."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The answer is known, but it raises the question that matters. Say that hunters shot and netted them by the million and sent them to the cities by rail, and that people also felled the woods where they nested; or ask what brought so great a flock to its end."
-  }
- },
  "30c198b627": {
   "first": {
    "question": "The dodo, a big flightless bird, lived only on the island of Mauritius. Dutch sailors first wrote about it in 1598, and within about a century it was gone. Sailors hunted it, but scientists think something else harmed it even more. What was it?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that it laid its one egg on the bare ground and that before people came no egg-eating mammal had ever lived on Mauritius. Now the answer names the culprits but not the crime, and a hens' sickness fits too."
+  },
+  "check": {
+   "of": "ea7fbcf2fb20",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dodo",
+    "https://grokipedia.com/page/Dodo"
+   ]
   }
  },
  "3f8e1cd100": {
@@ -105,6 +79,88 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "'A heavy toll' could mean a few hundred left, or twenty thousand. Say how heavy: more than nine in every ten were gone, and that guarding them has lately let the number rise a little."
+  },
+  "check": {
+   "of": "a075bed5f3cb",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Better counting explains part of that rise' is right and honest. The IUCN and Panthera say it of the rise between the 2015 and 2022 assessments, and Panthera gives counting the larger share there; the Living Planet Report 2026 credits patrols, protected land and monitoring for 2010 to 2025.",
+   "sources": [
+    "https://www.natureworldnews.com/articles/73504/20261009/wild-tigers-rebounded-more-70-since-2010-even-monitored-wildlife-populations-fell-average-73.htm",
+    "https://www.npr.org/2022/07/23/1113186725/tigers-population-numbers-endangered-species",
+    "https://www.wwf.org.uk/node/50076"
+   ]
+  }
+ },
+ "1f73ae580c": {
+  "first": {
+   "question": "Passenger pigeons crossed North America in the 1800s in flocks of billions, so many that a single flock could take hours to pass overhead. What became of the passenger pigeon?",
+   "answer": "It has died out, every last one",
+   "choices": [
+    "It survives only in a few zoos",
+    "It has died out, every last one",
+    "It moved north into Canada",
+    "It became today's city pigeon"
+   ],
+   "context": "The passenger pigeon is extinct. Hunters killed millions for cheap meat while its forests were cut down, and the last one, a bird named Martha, died at the Cincinnati Zoo in 1914. The city pigeon is a different bird, the rock dove, brought over from Europe."
+  },
+  "first_hash": "738b0d51c5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "738b0d51c5",
+    "was": {
+     "question": "Passenger pigeons crossed North America in the 1800s in flocks of billions, so many that a single flock could take hours to pass overhead. What became of the passenger pigeon?",
+     "answer": "It has died out, every last one",
+     "choices": [
+      "It survives only in a few zoos",
+      "It has died out, every last one",
+      "It moved north into Canada",
+      "It became today's city pigeon"
+     ],
+     "context": "The passenger pigeon is extinct. Hunters killed millions for cheap meat while its forests were cut down, and the last one, a bird named Martha, died at the Cincinnati Zoo in 1914. The city pigeon is a different bird, the rock dove, brought over from Europe."
+    },
+    "why": "The answer only raised 'how, and who did it?'; the stem now tells it, and the lone female shuts out the zoo choices."
+   },
+   {
+    "round": "p2",
+    "from": "ed458c87a2",
+    "was": {
+     "question": "Passenger pigeons flew over North America in the 1800s in flocks so big that one flock could take hours to pass. Hunters killed them by the million for cheap meat, and people cut down their forests. By the end of 1910 only a single bird was alive, a female in a zoo. What became of the passenger pigeon?",
+     "answer": "It has died out, every last one",
+     "choices": [
+      "It has died out, every last one",
+      "It survives only in a few zoos",
+      "Zoos bred it and set it free again",
+      "It became today's city pigeon"
+     ],
+     "context": "The passenger pigeon is extinct. The last one, named Martha, had no mate left, and she died at the Cincinnati Zoo in 1914. The city pigeon is a different bird, the rock dove, brought over from Europe."
+    },
+    "why": "Sources say last known bird"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The answer is known, but it raises the question that matters. Say that hunters shot and netted them by the million and sent them to the cities by rail, and that people also felled the woods where they nested; or ask what brought so great a flock to its end."
+  },
+  "check": {
+   "of": "cfc6a811003a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Martha was the last KNOWN bird. Unproven sightings in the wild went on after 1910, so the sources say 'only known surviving'.",
+   "sources": [
+    "https://grokipedia.com/page/Passenger_pigeon",
+    "https://en.wikipedia.org/wiki/Passenger_pigeon"
+   ],
+   "fix": [
+    [
+     "only a single bird was alive, a female in a zoo",
+     "only a single bird was known to be alive, a female in a zoo",
+     "Sources say last known bird"
+    ]
+   ]
   }
  }
 }

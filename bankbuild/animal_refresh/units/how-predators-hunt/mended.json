@@ -33,42 +33,19 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Orcas do slide up onto beaches after sea lions, so leaping onto the floe is live. Say that the floe is too small and thin to bear an orca, and that the seal can lie there for many hours, longer than the pod will wait."
-  }
- },
- "595f43c485": {
-  "first": {
-   "question": "A female bolas spider spins no web. At night she hangs from a twig, dangling a sticky blob of glue on a short silk line, and swings it at moths that fly close. What draws the moths to her?",
-   "answer": "A smell like a female moth's",
-   "choices": [
-    "A smell like a female moth's",
-    "A glow like a female firefly's",
-    "A sweet smell like a flower's",
-    "A buzz like a moth's beating wings"
-   ],
-   "context": "She gives off a scent that copies the perfume a female moth releases to call a mate, so male moths fly straight to her, into reach of her swinging glue, and nearly all the moths she catches are males. By day she rests, looking like a bird dropping."
   },
-  "first_hash": "1668719b87",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1668719b87",
-    "was": {
-     "question": "A female bolas spider spins no web. At night she hangs from a twig, dangling a sticky blob of glue on a short silk line, and swings it at moths that fly close. What draws the moths to her?",
-     "answer": "A smell like a female moth's",
-     "choices": [
-      "A smell like a female moth's",
-      "A glow like a female firefly's",
-      "A sweet smell like a flower's",
-      "A buzz like a moth's beating wings"
-     ],
-     "context": "She gives off a scent that copies the perfume a female moth releases to call a mate, so male moths fly straight to her, into reach of her swinging glue, and nearly all the moths she catches are males. By day she rests, looking like a bird dropping."
-    },
-    "why": "A flower's smell or a light fitted as well; the stem now says that nearly all the moths that come are males, and the buzz, which could also call males, is gone."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A flower's smell fits everything told, for moths go to flowers at night. Give the fact that settles it: 'Every moth that she catches is a male, and only of a few kinds.'"
+  "check": {
+   "of": "2bfaf8b13ea4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://nora.nerc.ac.uk/id/eprint/513727/1/Boehme.pdf",
+    "https://www.nationalgeographic.com/animals/article/animals-up-close-wave-washing-killer-whales",
+    "https://www.eurekalert.org/news-releases/479394",
+    "https://www.livescience.com/13498-killer-whales-weddell-seal-attacks.html"
+   ],
+   "note": "'For hours' is sound: of 4,856 rests on the ice by tagged Weddell seals, about a quarter lasted more than six hours, and the long ones averaged almost eleven (Boehme and others 2016, read). The half hour that an average successful attack took is from news reports of the 2009 study, read in search extracts."
   }
  },
  "7acb0f5d7c": {
@@ -105,6 +82,90 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A twitching tail tip that birds peck at could as well be a worm, a caterpillar or a beetle. Say something of its shape and movement: 'The tip is a soft, round knob with long, thin scales sticking out on both sides, and it seems to scuttle over the rock.' Then ask what the birds take it for."
+  },
+  "check": {
+   "of": "c390c895b55f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Spider-tailed_horned_viper"
+   ]
+  }
+ },
+ "595f43c485": {
+  "first": {
+   "question": "A female bolas spider spins no web. At night she hangs from a twig, dangling a sticky blob of glue on a short silk line, and swings it at moths that fly close. What draws the moths to her?",
+   "answer": "A smell like a female moth's",
+   "choices": [
+    "A smell like a female moth's",
+    "A glow like a female firefly's",
+    "A sweet smell like a flower's",
+    "A buzz like a moth's beating wings"
+   ],
+   "context": "She gives off a scent that copies the perfume a female moth releases to call a mate, so male moths fly straight to her, into reach of her swinging glue, and nearly all the moths she catches are males. By day she rests, looking like a bird dropping."
+  },
+  "first_hash": "1668719b87",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1668719b87",
+    "was": {
+     "question": "A female bolas spider spins no web. At night she hangs from a twig, dangling a sticky blob of glue on a short silk line, and swings it at moths that fly close. What draws the moths to her?",
+     "answer": "A smell like a female moth's",
+     "choices": [
+      "A smell like a female moth's",
+      "A glow like a female firefly's",
+      "A sweet smell like a flower's",
+      "A buzz like a moth's beating wings"
+     ],
+     "context": "She gives off a scent that copies the perfume a female moth releases to call a mate, so male moths fly straight to her, into reach of her swinging glue, and nearly all the moths she catches are males. By day she rests, looking like a bird dropping."
+    },
+    "why": "A flower's smell or a light fitted as well; the stem now says that nearly all the moths that come are males, and the buzz, which could also call males, is gone."
+   },
+   {
+    "round": "p2",
+    "from": "595f43c485",
+    "was": {
+     "question": "A female bolas spider spins no web. At night she hangs from a twig and dangles a sticky blob of glue on a short silk line. When a moth flies close, she swings the blob and sticks it fast. Male and female moths both fly at night, yet nearly all the moths that come to her are males. What draws them to her?",
+     "answer": "A smell like a female moth's",
+     "choices": [
+      "A smell like a female moth's",
+      "A glow like a female firefly's",
+      "A sweet smell like a flower's",
+      "A shine like the light of the moon"
+     ],
+     "context": "She gives off a scent that copies the perfume a female moth uses to call a mate, so male moths fly straight toward her. Female moths are not looking for another female, so they seldom come. Some bolas spiders even change their scent during the night, to suit the moths that fly later. By day she rests, looking like a bird dropping."
+    },
+    "why": "shown in one kind; holds for some kinds"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A flower's smell fits everything told, for moths go to flowers at night. Give the fact that settles it: 'Every moth that she catches is a male, and only of a few kinds.'"
+  },
+  "check": {
+   "of": "91ebf188c4b9",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bolas_spider",
+    "https://link.springer.com/doi/10.1007/s00049-002-8332-2"
+   ],
+   "note": "The change of scent is on record for one kind (Mastophora hutchinsoni; the study was read in a search extract), and the bird-dropping look for some kinds.",
+   "fix": [
+    [
+     "Some bolas spiders even change their scent during the night, to suit the moths that fly later.",
+     "At least one kind of bolas spider even changes its scent during the night, to suit the moths that fly later.",
+     "shown in one kind"
+    ],
+    [
+     "By day she rests, looking like a bird dropping.",
+     "By day she rests, and in some kinds she looks like a bird dropping.",
+     "holds for some kinds"
+    ]
+   ]
   }
  }
 }

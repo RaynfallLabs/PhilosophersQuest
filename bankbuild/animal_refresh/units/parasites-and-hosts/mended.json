@@ -1,40 +1,4 @@
 {
- "732add5400": {
-  "first": {
-   "question": "A medicinal leech fastens onto the leg of a horse standing in a pond and begins to drink its blood. A scratch on the horse's skin would soon stop bleeding, but the blood keeps flowing into the leech. Why does it not clot?",
-   "answer": "Its saliva stops the blood clotting",
-   "choices": [
-    "Its saliva stops the blood clotting",
-    "Its jaws keep the cut stretched open",
-    "The pond water keeps the blood thin",
-    "It drinks too fast for a clot to form"
-   ],
-   "context": "Leech saliva carries hirudin, a substance that keeps blood from clotting, so the small Y-shaped bite made by its three saw-edged jaws stays open while the leech feeds. A big leech can drink up to ten times its own weight and then go as long as a year before its next meal."
-  },
-  "first_hash": "93a9c3ac1b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "93a9c3ac1b",
-    "was": {
-     "question": "A medicinal leech fastens onto the leg of a horse standing in a pond and begins to drink its blood. A scratch on the horse's skin would soon stop bleeding, but the blood keeps flowing into the leech. Why does it not clot?",
-     "answer": "Its saliva stops the blood clotting",
-     "choices": [
-      "Its saliva stops the blood clotting",
-      "Its jaws keep the cut stretched open",
-      "The pond water keeps the blood thin",
-      "It drinks too fast for a clot to form"
-     ],
-     "context": "Leech saliva carries hirudin, a substance that keeps blood from clotting, so the small Y-shaped bite made by its three saw-edged jaws stays open while the leech feeds. A big leech can drink up to ten times its own weight and then go as long as a year before its next meal."
-    },
-    "why": "Pond water and fast drinking fitted as well; the stem now tells that the swallowed blood stays runny too, which jaws, sucker or stomach alone cannot explain (same fact, choices reworded)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The pond and the steady drinking make 'the water thins it' and 'it drinks too fast' fit as well. Say that the leech takes many minutes over its slow meal, and that the bite goes on oozing for hours after it has let go, even on dry land."
-  }
- },
  "deba83cb38": {
   "first": {
    "question": "A lone common cuckoo chick sits in a reed warbler's nest, growing until it is three times the size of the warblers that feed it. All day long the pair rushes insects to it. What keeps them bringing food at such a pace?",
@@ -69,9 +33,91 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that warblers bring food by how much begging they see and hear, that one warbler chick never gets nearly so much, and that the cuckoo has only one mouth to show. Then 'like one starving chick' is shut out and the many voices follow."
+  },
+  "check": {
+   "of": "d5c831319949",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689031",
+    "https://ideas.repec.org/a/nat/nature/v397y1999i6721d10.1038_17746.html"
+   ]
   }
  },
- "74ab33fc6b": {
+ "732add5400": {
+  "first": {
+   "question": "A medicinal leech fastens onto the leg of a horse standing in a pond and begins to drink its blood. A scratch on the horse's skin would soon stop bleeding, but the blood keeps flowing into the leech. Why does it not clot?",
+   "answer": "Its saliva stops the blood clotting",
+   "choices": [
+    "Its saliva stops the blood clotting",
+    "Its jaws keep the cut stretched open",
+    "The pond water keeps the blood thin",
+    "It drinks too fast for a clot to form"
+   ],
+   "context": "Leech saliva carries hirudin, a substance that keeps blood from clotting, so the small Y-shaped bite made by its three saw-edged jaws stays open while the leech feeds. A big leech can drink up to ten times its own weight and then go as long as a year before its next meal."
+  },
+  "first_hash": "93a9c3ac1b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "93a9c3ac1b",
+    "was": {
+     "question": "A medicinal leech fastens onto the leg of a horse standing in a pond and begins to drink its blood. A scratch on the horse's skin would soon stop bleeding, but the blood keeps flowing into the leech. Why does it not clot?",
+     "answer": "Its saliva stops the blood clotting",
+     "choices": [
+      "Its saliva stops the blood clotting",
+      "Its jaws keep the cut stretched open",
+      "The pond water keeps the blood thin",
+      "It drinks too fast for a clot to form"
+     ],
+     "context": "Leech saliva carries hirudin, a substance that keeps blood from clotting, so the small Y-shaped bite made by its three saw-edged jaws stays open while the leech feeds. A big leech can drink up to ten times its own weight and then go as long as a year before its next meal."
+    },
+    "why": "Pond water and fast drinking fitted as well; the stem now tells that the swallowed blood stays runny too, which jaws, sucker or stomach alone cannot explain (same fact, choices reworded)."
+   },
+   {
+    "round": "p2",
+    "from": "732add5400",
+    "was": {
+     "question": "A medicinal leech is a worm that drinks blood. One bites the leg of a horse that has waded into a pond. A cut that small would soon stop bleeding, because blood thickens and clots. But blood keeps flowing from this cut for as long as the leech drinks. Even the blood that it has already swallowed stays runny. What keeps the blood runny in both places?",
+     "answer": "The saliva from its mouth",
+     "choices": [
+      "The saliva from its mouth",
+      "The pull of its sucker",
+      "The grip of its jaws",
+      "The acid from its stomach"
+     ],
+     "context": "Leech saliva carries hirudin, a substance that keeps blood from clotting. It mixes with the blood at the cut, and the leech swallows the two together. In 1884 John Haycraft reported that blood inside a leech does not clot, and he gave hirudin its name. A big leech can drink up to ten times its own weight and then go as long as a year before its next meal."
+    },
+    "why": "Jacoby named it in 1904"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The pond and the steady drinking make 'the water thins it' and 'it drinks too fast' fit as well. Say that the leech takes many minutes over its slow meal, and that the bite goes on oozing for hours after it has let go, even on dry land."
+  },
+  "check": {
+   "of": "e62c291ad0ac",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The stem and the key are right, but the context says that Haycraft 'gave hirudin its name'. He found the effect in 1884; the name was given in 1904 by Jacoby (Grokipedia, Hirudin; so too a medical review and the abstract of a historical one, both read in search extracts; Jacoby's paper is called 'Über Hirudin'). Only Wikipedia gives the name to Haycraft, and the Royal College of Surgeons page that the fact sheet cites does not say it. Leave the naming out.",
+   "sources": [
+    "https://grokipedia.com/page/Hirudin",
+    "https://rcseng.ac.uk/library-and-publications/library/blog/why-you-should-love-a-leech/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8085555",
+    "https://thieme-connect.de/products/ejournals/html/10.1055/s-2002-35292",
+    "https://en.wikipedia.org/wiki/Hirudin"
+   ],
+   "fix": [
+    [
+     "blood inside a leech does not clot, and he gave hirudin its name.",
+     "blood inside a leech does not clot.",
+     "Jacoby named it in 1904"
+    ]
+   ]
+  }
+ },
+ "3973744a98": {
   "first": {
    "question": "A sea lamprey fastens its round mouth onto the side of a lake trout in Lake Superior and may ride along there for days. What does it feed on?",
    "answer": "The trout's blood and body fluids",
@@ -100,14 +146,52 @@
      "context": "Inside its round mouth, rings of sharp teeth grip the fish while a rasping tongue wears a hole through its skin, and the lamprey drinks the blood and body fluids. One lamprey can kill up to about 18 kilograms (40 pounds) of fish. A remora also rides on big fish, but it lives on scraps and the pests on its host's skin, not on blood."
     },
     "why": "It read like a harmless hitch-hiker; the stem now says what sort of fish it is, what its mouth is like and what state the trout is left in, and dead 'algae' gives way to a live choice."
+   },
+   {
+    "round": "p2",
+    "from": "74ab33fc6b",
+    "was": {
+     "question": "A sea lamprey is a long, thin fish that looks like an eel. It has no jaws, only a round mouth that grips like a suction cup and is full of sharp teeth. In Lake Superior a lamprey fastens its mouth onto the side of a lake trout and hangs on for days. By the time it lets go, the trout is often thin and weak, with an open wound in its side. What was the lamprey feeding on?",
+     "answer": "The trout's blood and body fluids",
+     "choices": [
+      "The trout's blood and body fluids",
+      "Scraps from the trout's own meals",
+      "Tiny lice living on the trout's skin",
+      "Small fish that swam near the trout"
+     ],
+     "context": "The teeth grip the fish while a rasping tongue wears a hole through its scales and skin, and the lamprey drinks what flows out. Many fish die of it, and one lamprey can kill up to about 18 kilograms (40 pounds) of fish. A remora also rides on big fish, but it lives on scraps and on the pests on its host's skin, not on blood."
+    },
+    "why": "the source speaks of survivors; over 12 to 18 months"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "'May ride along there for days' makes it sound like a harmless hitch-hiker that eats scraps. Say what it is and what its mouth is like: a long fish shaped like an eel, with no jaws, its round mouth ringed with sharp, horny teeth, and that the trout often weakens or dies."
+  },
+  "check": {
+   "of": "9dbd7ecb410b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.glfc.org/sea-lamprey.php",
+    "https://grokipedia.com/page/Sea_lamprey"
+   ],
+   "fix": [
+    [
+     "By the time it lets go, the trout is often thin and weak, with an open wound in its side.",
+     "A trout that lives through this is often left thin and weak, with an open wound in its side.",
+     "the source speaks of survivors"
+    ],
+    [
+     "one lamprey can kill up to about 18 kilograms (40 pounds) of fish.",
+     "one lamprey can kill up to about 18 kilograms (40 pounds) of fish in its life.",
+     "over 12 to 18 months"
+    ]
+   ]
   }
  },
- "2ab98e2541": {
+ "ed7a697650": {
   "first": {
    "question": "A cigar shark, about half a metre long, fastens onto the side of a big tuna with its sucking lips and sinks in its razor-sharp lower teeth. How does it cut free its bite of the tuna's flesh?",
    "answer": "It twists its whole body around",
@@ -136,11 +220,45 @@
      "context": "The shark spins on the spot, and its lower teeth carve out a round plug about 5 centimetres across, as neat as a cookie cutter's, so it is better known as the cookiecutter shark. Whales, dolphins, seals, tuna and even great white sharks swim on with its round scars; a rasping tongue is the sea lamprey's tool."
     },
     "why": "Shaking the head fitted because the shape of the wound was not told; the stem now gives the neat circle, and each wrong choice would tear."
+   },
+   {
+    "round": "p2",
+    "from": "2ab98e2541",
+    "was": {
+     "question": "A cigar shark is only about half a metre long, but it feeds on much bigger animals. It sticks to the side of a tuna with its sucking lips and sinks in its lower teeth, which stand in a row like the blade of a saw. Flesh that is torn away leaves a ragged hole. But the hole that this shark leaves is a neat circle, about 5 centimetres across. How does it get its bite free?",
+     "answer": "It twists its whole body around",
+     "choices": [
+      "It twists its whole body around",
+      "It shakes its head from side to side",
+      "It pulls back hard with its tail",
+      "It sucks until the flesh breaks off"
+     ],
+     "context": "The shark spins on the spot, and its lower teeth carve out a plug of flesh as neatly as a cookie cutter. So it is better known as the cookiecutter shark. Whales, dolphins, seals, tuna and even great white sharks swim on with its round scars."
+    },
+    "why": "big animals under a tenth"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Tell the shape of the wound: a neat, round, bowl-shaped hole, as if cut with a cookie cutter (this is the shark's other name). Shaking the head, which is how other sharks tear meat, would leave a ragged tear; as told, it fits as well as twisting."
+  },
+  "check": {
+   "of": "262bee5bcb8d",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "'It feeds on much bigger animals' gives the wrong picture of how this shark lives. A study of its diet off Hawaii (Carlisle and others, Scientific Reports, 2021) found that it lives mostly on small fish, squid and shrimp-like animals of the deep, and that big animals such as tuna, dolphins and whales make up less than a tenth of its food (Grokipedia; University of Delaware). It does bite them, so the rest holds. Right words: 'but it takes bites out of much bigger animals'.",
+   "sources": [
+    "https://grokipedia.com/page/Cookiecutter_shark",
+    "https://www.udel.edu/udaily/2021/august/cookiecutter-shark-habitat-food-aaron-carlisle/",
+    "https://en.wikipedia.org/wiki/Cookiecutter_shark"
+   ],
+   "fix": [
+    [
+     "but it feeds on much bigger animals.",
+     "but it takes bites out of much bigger animals.",
+     "big animals under a tenth"
+    ]
+   ]
   }
  }
 }

@@ -1,40 +1,4 @@
 {
- "34e93f2f5c": {
-  "first": {
-   "question": "The rock hyrax weighs about four kilograms, as much as a house cat, and lives in groups among the rocks of Africa and the Middle East. The soles of its feet carry soft pads kept moist with a sweat-like fluid, and it spends long spells basking in the sun. Studies of its DNA place it with which animals as its closest living kin?",
-   "answer": "Elephants and manatees",
-   "choices": [
-    "Elephants and manatees",
-    "Guinea pigs and capybaras",
-    "Rabbits and hares",
-    "Horses and rhinos"
-   ],
-   "context": "Hyraxes, elephants and the sea cows, the manatees and dugongs, form one branch of the mammals, and DNA gives the strongest evidence for it; a hyrax even has tusks grown from its front teeth and flat nails on its toes, as an elephant does. Peter Simon Pallas first filed the rock hyrax with the guinea pigs in 1766, and later naturalists took hyraxes for rodents or for cousins of horses and rhinos."
-  },
-  "first_hash": "c67b272af8",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c67b272af8",
-    "was": {
-     "question": "The rock hyrax weighs about four kilograms, as much as a house cat, and lives in groups among the rocks of Africa and the Middle East. The soles of its feet carry soft pads kept moist with a sweat-like fluid, and it spends long spells basking in the sun. Studies of its DNA place it with which animals as its closest living kin?",
-     "answer": "Elephants and manatees",
-     "choices": [
-      "Elephants and manatees",
-      "Guinea pigs and capybaras",
-      "Rabbits and hares",
-      "Horses and rhinos"
-     ],
-     "context": "Hyraxes, elephants and the sea cows, the manatees and dugongs, form one branch of the mammals, and DNA gives the strongest evidence for it; a hyrax even has tusks grown from its front teeth and flat nails on its toes, as an elephant does. Peter Simon Pallas first filed the rock hyrax with the guinea pigs in 1766, and later naturalists took hyraxes for rodents or for cousins of horses and rhinos."
-    },
-    "why": "Nothing led to the elephants and small, sociable rock-dwellers pointed to rodents or rabbits. The stem now says what it looks like, what it was taken for, and the two parts (flat nails, tusks from front teeth) that point to its kin; the guinea pigs, now told, gave way to other rodents."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem never says what it looks like, not even that it is furry (a lizard basks on rocks too), and nothing in it leads to the answer or rules out guinea pigs or rabbits. Say: 'It looks like a big, tailless guinea pig and was long taken for a rodent. But its two long upper teeth are tusks that never stop growing, and its toes end in flat, hoof-like nails.'"
-  }
- },
  "eab6959615": {
   "first": {
    "question": "Pterosaurs flew over the land and seas of the dinosaur age, flapping on wings of thin skin much as bats do today. Which of these living animals is closest kin to the pterosaurs?",
@@ -69,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what pterosaurs were: flying reptiles, not dinosaurs themselves but the dinosaurs' close cousins. Without that I cannot settle the gull against the crocodile or the iguana, even if I know that birds come from dinosaurs."
+  },
+  "check": {
+   "of": "0cd6aa9b9650",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pterosaur",
+    "https://grokipedia.com/page/Pterosaur",
+    "https://livescience.com/pterosaur-family-tree.html"
+   ]
   }
  },
  "7513259a73": {
@@ -105,6 +80,96 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Everything told points to the wolf, and nothing points to the meerkat. Say that the hyena only looks like a dog, that meat-eating mammals fall into a dog side (with bears, badgers and seals) and a cat side (with mongooses), and that the hyena's skull or genes put it on the cat side."
+  },
+  "check": {
+   "of": "c970ad9194f4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The mend turned the American 'gray wolf' of the old choice into the British 'grey wolf'; this one did not stand there before. Left for the spelling pass.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyena",
+    "https://grokipedia.com/page/Hyena",
+    "https://grokipedia.com/page/Spotted_hyena",
+    "https://en.wikipedia.org/wiki/Feeding_behavior_of_spotted_hyenas",
+    "https://www.pbs.org/wnet/nature/animal-guide-spotted-hyena/3297/"
+   ]
+  }
+ },
+ "3fc4546036": {
+  "first": {
+   "question": "The rock hyrax weighs about four kilograms, as much as a house cat, and lives in groups among the rocks of Africa and the Middle East. The soles of its feet carry soft pads kept moist with a sweat-like fluid, and it spends long spells basking in the sun. Studies of its DNA place it with which animals as its closest living kin?",
+   "answer": "Elephants and manatees",
+   "choices": [
+    "Elephants and manatees",
+    "Guinea pigs and capybaras",
+    "Rabbits and hares",
+    "Horses and rhinos"
+   ],
+   "context": "Hyraxes, elephants and the sea cows, the manatees and dugongs, form one branch of the mammals, and DNA gives the strongest evidence for it; a hyrax even has tusks grown from its front teeth and flat nails on its toes, as an elephant does. Peter Simon Pallas first filed the rock hyrax with the guinea pigs in 1766, and later naturalists took hyraxes for rodents or for cousins of horses and rhinos."
+  },
+  "first_hash": "c67b272af8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c67b272af8",
+    "was": {
+     "question": "The rock hyrax weighs about four kilograms, as much as a house cat, and lives in groups among the rocks of Africa and the Middle East. The soles of its feet carry soft pads kept moist with a sweat-like fluid, and it spends long spells basking in the sun. Studies of its DNA place it with which animals as its closest living kin?",
+     "answer": "Elephants and manatees",
+     "choices": [
+      "Elephants and manatees",
+      "Guinea pigs and capybaras",
+      "Rabbits and hares",
+      "Horses and rhinos"
+     ],
+     "context": "Hyraxes, elephants and the sea cows, the manatees and dugongs, form one branch of the mammals, and DNA gives the strongest evidence for it; a hyrax even has tusks grown from its front teeth and flat nails on its toes, as an elephant does. Peter Simon Pallas first filed the rock hyrax with the guinea pigs in 1766, and later naturalists took hyraxes for rodents or for cousins of horses and rhinos."
+    },
+    "why": "Nothing led to the elephants and small, sociable rock-dwellers pointed to rodents or rabbits. The stem now says what it looks like, what it was taken for, and the two parts (flat nails, tusks from front teeth) that point to its kin; the guinea pigs, now told, gave way to other rodents."
+   },
+   {
+    "round": "p2",
+    "from": "34e93f2f5c",
+    "was": {
+     "question": "The rock hyrax is a furry animal about as heavy as a house cat. It lives in groups among the rocks of Africa and the Middle East, and at first sight it looks like a rodent. Peter Simon Pallas put it with the guinea pigs when he described it in 1766. Yet some parts of it do not fit. Its toes end in flat nails and not in claws, and its two upper front teeth grow into long, pointed tusks. DNA has since shown that Pallas was wrong. Which of these animals are its closest living kin?",
+     "answer": "Elephants and manatees",
+     "choices": [
+      "Elephants and manatees",
+      "Beavers and squirrels",
+      "Rabbits and hares",
+      "Horses and donkeys"
+     ],
+     "context": "An elephant has flat nails on its toes as well, and its tusks are front teeth too, while most tusked animals grow theirs from the canines. Hyraxes, elephants and the sea cows, the manatees and dugongs, form one branch of the mammals, and DNA gives the strongest evidence for it. Some naturalists took hyraxes for cousins of the horses and rhinos, but DNA does not support that either."
+    },
+    "why": "inner hind toe has a claw"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says what it looks like, not even that it is furry (a lizard basks on rocks too), and nothing in it leads to the answer or rules out guinea pigs or rabbits. Say: 'It looks like a big, tailless guinea pig and was long taken for a rodent. But its two long upper teeth are tusks that never stop growing, and its toes end in flat, hoof-like nails.'"
+  },
+  "check": {
+   "of": "1f7cb9fa7ee0",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The key is right, but the clue in the stem is too sweeping: 'Its toes end in flat nails and not in claws.' The inner toe of each hind foot has a long, curved claw for grooming (Animal Diversity Web on the rock hyrax and on the whole order; Encyclopedia.com). Say 'Nearly all its toes end in flat nails and not in claws'. The card needs the same.",
+   "sources": [
+    "https://animaldiversity.org/accounts/procavia_capensis/",
+    "https://animaldiversity.org/accounts/Hyracoidea/",
+    "https://en.wikipedia.org/wiki/Hyrax",
+    "https://www.sanbi.org/animal-of-the-week/dassie/"
+   ],
+   "fix": [
+    [
+     "Its toes end in flat nails and not in claws,",
+     "Nearly all its toes end in flat nails and not in claws,",
+     "inner hind toe has a claw"
+    ],
+    [
+     "card: flat nails on its toes, as an elephant does",
+     "flat nails on nearly all its toes, as an elephant does",
+     "same correction in the card"
+    ]
+   ]
   }
  },
  "c49c60d732": {
@@ -136,11 +201,52 @@
      "context": "The red panda is the only living member of its own family, on the branch of the meat-eaters that holds the skunks, raccoons and weasels; the giant panda is a bear, and its false thumb arose separately. Frédéric Cuvier named the red panda in 1825, and for more than 40 years it was the only animal called a panda, until the giant panda took the name."
     },
     "why": "Every fact spoke for the giant panda and none for the skunk. The stem now says that the giant panda is a bear with a thumb of its own and that DNA put the red panda beside the raccoons and weasels; the giant panda, ruled out, gave way to the koala."
+   },
+   {
+    "round": "p2",
+    "from": "c49c60d732",
+    "was": {
+     "question": "The red panda of the eastern Himalayas and southwestern China is not much bigger than a house cat, with rusty fur and a ringed, bushy tail. It lives mostly on bamboo, and it grips the stems with a \"false thumb\" grown from a wrist bone, just as the giant panda does. Yet the giant panda belongs to the bears, and its false thumb arose separately. Zoologists long argued over where the red panda belongs. Then DNA placed it next to a group of mammals that includes the raccoons and the weasels. Which of these animals is its closest living kin?",
+     "answer": "The striped skunk",
+     "choices": [
+      "The striped skunk",
+      "The koala",
+      "The red fox",
+      "The snow leopard"
+     ],
+     "context": "The skunks belong to that group too, so a skunk is closer kin to a red panda than a giant panda is. The red panda is the only living member of its own family, the first to branch off from the others. A fox is one of the dogs and a snow leopard is one of the cats, both farther off, and a koala is a marsupial, farther off still. Frédéric Cuvier named the red panda in 1825, and for more than 40 years it was the only animal called a panda."
+    },
+    "why": "true on every published tree; skunks may have parted first"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Every fact told speaks for the giant panda, and nothing speaks for the skunk against the fox. Say that the two pandas came to bamboo and the false thumb separately, that the giant panda is a bear, and that DNA puts the red panda beside the family group of weasels and raccoons."
+  },
+  "check": {
+   "of": "0525922ee36b",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The key is right on every published tree, but the context says flatly that the red panda's family was 'the first to branch off from the others', and that is not settled. The study made to answer this very question (Sato and others, 2009, five nuclear genes) found the red panda next to the raccoons and weasels with the skunks OUTSIDE, so there the skunks branched off first, and it rejected the other arrangements. A 2022 paper gets different trees from different data and says that the matter 'has not been fully resolved'. On the 2009 tree 'The skunks belong to that group too' is wrong as well. Say 'one of the first to branch off', and call the skunks near kin of the raccoons and weasels.",
+   "note": "The 2009 paper was read only in search extracts of its abstract; the 2022 paper was read on the web.",
+   "sources": [
+    "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.1089641/xml",
+    "https://www.researchgate.net/publication/26760193_Deciphering_and_dating_the_red_panda's_ancestry_and_early_adaptive_radiation_of_Musteloidea",
+    "https://en.wikipedia.org/wiki/Red_panda",
+    "https://grokipedia.com/page/Red_panda"
+   ],
+   "fix": [
+    [
+     "The skunks belong to that group too, so a skunk",
+     "The skunks are near kin of the raccoons and the weasels, so a skunk",
+     "true on every published tree"
+    ],
+    [
+     "the first to branch off from the others.",
+     "one of the first to branch off from the others.",
+     "skunks may have parted first"
+    ]
+   ]
   }
  },
  "66bd0c724d": {
@@ -172,14 +278,49 @@
      "context": "The porcupines of the Americas belong to a branch of rodents whose ancestors most likely rafted from Africa to South America, with the guinea pigs, capybaras and chinchillas. The porcupines of Africa and Asia grew their quills separately, and so did the hedgehogs and the echidnas: none shares a spiny ancestor with the others."
     },
     "why": "The stem dwelt on quills and so pointed at the other porcupines. It now says that quills arose more than once and that this porcupine's line came from South America."
+   },
+   {
+    "round": "p2",
+    "from": "66bd0c724d",
+    "was": {
+     "question": "The North American porcupine is a rodent that climbs trees, eats bark in winter and carries up to 30,000 quills. Africa and Asia have porcupines too. But quills have arisen more than once among the rodents, so having them does not prove that two animals are close kin. The forebears of the North American porcupine lived in South America. They came north some 3 million years ago, after the land bridge of Panama had joined the two continents. Which of these rodents are its closest living kin?",
+     "answer": "Guinea pigs and chinchillas",
+     "choices": [
+      "Guinea pigs and chinchillas",
+      "Porcupines of Africa and Asia",
+      "Beavers and muskrats",
+      "Squirrels and chipmunks"
+     ],
+     "context": "Guinea pigs and chinchillas come from South America, and so do the capybaras. Together with the porcupines of the Americas they make up one branch of the rodents, whose ancestor most likely rafted over from Africa long before. The porcupines of Africa and Asia stand outside that branch and grew their quills separately. So did the hedgehogs and the echidnas, which are not rodents at all."
+    },
+    "why": "agoutis and others belong too"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem dwells on quills and so points straight at the porcupines of Africa and Asia. Say where its line came from: 'Its ancestors came north out of South America a few million years ago, when the two Americas were joined. Quills, DNA shows, arose more than once among the rodents.' Then the reader can reason to the South American pair."
+  },
+  "check": {
+   "of": "768116b27df2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/North_American_porcupine",
+    "https://www.cell.com/current-biology/fulltext/S0960-9822(24)00582-7",
+    "https://link.springer.com/article/10.1007/s10914-010-9144-8",
+    "https://en.wikipedia.org/wiki/Caviomorpha"
+   ],
+   "fix": [
+    [
+     "Together with the porcupines of the Americas they make up one branch of the rodents,",
+     "They belong with the porcupines of the Americas to one branch of the rodents,",
+     "agoutis and others belong too"
+    ]
+   ]
   }
  },
- "a1f5815840": {
+ "f440f684c0": {
   "first": {
    "question": "On four continents, mammals of quite different kinds have come to live on ants and termites, lapping them up with long, sticky tongues, and some of them have no teeth at all. Which of these ant-eaters is the closest living kin of the cats and dogs?",
    "answer": "The pangolin",
@@ -208,14 +349,53 @@
      "context": "DNA shows that the pangolins' nearest living kin are the carnivores, the cats, dogs and their relatives, though pangolins were long grouped with the anteaters. The giant anteater's nearest kin are the sloths, the aardvark's are the elephant shrews, tenrecs and golden moles of Africa, and the numbat is a marsupial: each came to its long, sticky tongue on its own."
     },
     "why": "Nothing in the stem led to the pangolin. The surprise is now told, with the kin of both animals, and the question asks how two animals that are no close kin came to be alike (key changed)."
+   },
+   {
+    "round": "p2",
+    "from": "a1f5815840",
+    "was": {
+     "question": "A pangolin is a mammal of Africa and Asia, covered in hard scales. It eats ants and termites, and it has a long snout, a long, sticky tongue and no teeth at all. The hairy giant anteater of South America lives on the same food and has the same kind of mouth, so zoologists long took the two for close kin. DNA has shown that they are not. The pangolin's closest living kin are the cats, the dogs and their relatives, and the giant anteater's are the sloths. No cat, dog or sloth has a mouth like that. How did the pangolin and the anteater come to be so alike?",
+     "answer": "Each line changed separately, as it lived on ants",
+     "choices": [
+      "Each line changed separately, as it lived on ants",
+      "Both lines kept the mouth of an ancestor that ate ants",
+      "One line passed its mouth to the other by interbreeding",
+      "One line crossed the sea and gave rise to the other"
+     ],
+     "context": "If the two had their mouths from one ancestor, their nearer kin would be likely to show some sign of it. A long, sticky tongue suits any animal that lives on ants and termites, and it has arisen again and again. The aardvark of Africa and the numbat of Australia, a marsupial, have such tongues too. The aardvark's nearest kin are the elephant shrews, tenrecs and golden moles."
+    },
+    "why": "tamanduas are nearer kin; it ranges north to Honduras"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing in the stem leads to the pangolin; the furry anteater looks the better guess. Tell the surprise (genes put the scale-covered pangolin next to the cats and dogs) and ask what explains its likeness to the other ant-eaters, or give each animal's own clue (a pouch, a South American home) that shuts it out."
+  },
+  "check": {
+   "of": "40639653ffb4",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The key is right, but the stem says that the giant anteater's closest living kin are the sloths, and that is false as written: its closest kin are the other anteaters, the tamanduas (its own family) and then the silky anteater. The sloths are the nearest kin of the anteaters as a group. Say 'the nearest kin of the American anteaters are the sloths'. The giant anteater also lives in Central America (Honduras and southward), not only in South America.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Giant_anteater",
+    "https://en.wikipedia.org/wiki/Pangolin",
+    "https://grokipedia.com/page/Pangolin"
+   ],
+   "fix": [
+    [
+     "and the giant anteater's are the sloths.",
+     "and the nearest kin of the American anteaters are the sloths.",
+     "tamanduas are nearer kin"
+    ],
+    [
+     "The hairy giant anteater of South America",
+     "The hairy giant anteater of Central and South America",
+     "it ranges north to Honduras"
+    ]
+   ]
   }
  },
- "7ede460099": {
+ "7536472776": {
   "first": {
    "question": "Johan Lindgren's team studied a fossil of Stenopterygius, a sea reptile that lived about 180 million years ago, dug from a quarry at Holzmaden in Germany. The fossil was so well preserved that remnants of its skin were still flexible. What was its skin like?",
    "answer": "Smooth, with blubber beneath, like a dolphin's",
@@ -244,11 +424,51 @@
      "context": "Its skin was smooth and scaleless, and beneath it lay a fatty layer that matched blubber, which suggests that this reptile kept its body warm much as a dolphin does. A shark's skin is rough with tiny tooth-like scales, and a crocodile's back carries plates of bone."
     },
     "why": "The stem never said what sort of reptile it was or what the question was about, and a reptile should have scales. The skin and blubber are now told and the question asks what the blubber means (key changed)."
+   },
+   {
+    "round": "p2",
+    "from": "7ede460099",
+    "was": {
+     "question": "Ichthyosaurs were reptiles that lived in the sea in the time of the dinosaurs. They were shaped much like dolphins, and like dolphins they breathed air. Johan Lindgren's team studied one called Stenopterygius, about 180 million years old, that was so well preserved that scraps of its skin could still bend. The skin was smooth, with no scales. Beneath it lay what seems to have been blubber, the thick layer of fat that keeps heat inside a whale. A lizard has no blubber. It makes little heat of its own, and it warms itself in the sun. What does the blubber suggest about this ichthyosaur?",
+     "answer": "Its body stayed warmer than the sea around it",
+     "choices": [
+      "Its body stayed warmer than the sea around it",
+      "Its body was only as warm as the sea around it",
+      "It had to warm itself in the sun, like a lizard",
+      "It was not a reptile but an early kind of whale"
+     ],
+     "context": "Blubber is of use only to an animal with heat to keep in. Today it is found in warm-bodied animals of the sea, such as whales, seals and leatherback turtles. So the team concluded that this reptile kept its body at a steady warmth, though that does not prove that it made heat as a mammal does. Ichthyosaurs and dolphins are not close kin. Each line came to its shape, its smooth skin and its blubber separately."
+    },
+    "why": "early kinds were eel-like; the paper gives other uses"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what sort of animal it was: an ichthyosaur, shaped and swimming like a dolphin, breathing air, chasing prey in cool open sea. Say what people had expected of a reptile (scales) and that the team looked for scales and for what lay under the skin."
+  },
+  "check": {
+   "of": "00bd2fda9c53",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The stem's story and the key are right, and leatherback turtles do have blubber (the paper names whales, sea cows, seals and the leatherback as the living animals with it). But the context opens with 'Blubber is of use only to an animal with heat to keep in', and Lindgren's own paper says otherwise: blubber also smooths the body's shape, helps the animal float and stores fat for lean times; keeping heat in is its 'primary role'. The stem also says of all ichthyosaurs that they 'were shaped much like dolphins'; the early kinds were long and more like eels, and the paper says this only of the later ones.",
+   "sources": [
+    "https://www.dora.lib4ri.ch/psi/dload/psi:5554/PDF2/Lindgren-2018-Soft-tissue_evidence_for_homeothermy_and-(accepted_version).pdf",
+    "https://en.wikipedia.org/wiki/Ichthyosauria",
+    "https://research.ucc.ie/en/publications/fat-head-an-analysis-of-head-and-neck-insulation-in-the-leatherba/",
+    "https://phys.org/news/2018-12-soft-tissue-jurassic-ichthyosaur-warm-blooded.html"
+   ],
+   "fix": [
+    [
+     "They were shaped much like dolphins,",
+     "The later kinds were shaped much like dolphins,",
+     "early kinds were eel-like"
+    ],
+    [
+     "Blubber is of use only to an animal with heat to keep in.",
+     "Blubber stores food and helps an animal float, but its chief work is to keep heat in, and that helps only an animal with heat to keep.",
+     "the paper gives other uses"
+    ]
+   ]
   }
  }
 }

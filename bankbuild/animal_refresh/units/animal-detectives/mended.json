@@ -33,42 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Shut out the farm animals: 'The trail comes out of the woods. The farm's own animals leave prints that are blunt at the front or round and spread.' A goat, a sheep and a pig all have split hooves, the farm points straight at them, and few 5th graders know whose tip is sharp."
-  }
- },
- "2bd97e5038": {
-  "first": {
-   "question": "Prints like a small child's hands, each with five long fingers, run along the muddy edge of a creek and into the water. A raccoon made them during the night. Why do raccoon prints so often line the edges of creeks?",
-   "answer": "It feels along the bottom for crayfish",
-   "choices": [
-    "It feels along the bottom for crayfish",
-    "It washes its food there before eating",
-    "It digs its dens in the soft banks",
-    "It rolls in the mud to keep cool"
-   ],
-   "context": "A raccoon wades into creeks at night and feels along the bottom with its sensitive front paws for crayfish, frogs and small fish. People long said it washes its food, but the dunking has nothing to do with getting food clean."
   },
-  "first_hash": "ebc72dd4f1",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ebc72dd4f1",
-    "was": {
-     "question": "Prints like a small child's hands, each with five long fingers, run along the muddy edge of a creek and into the water. A raccoon made them during the night. Why do raccoon prints so often line the edges of creeks?",
-     "answer": "It feels along the bottom for crayfish",
-     "choices": [
-      "It feels along the bottom for crayfish",
-      "It washes its food there before eating",
-      "It digs its dens in the soft banks",
-      "It rolls in the mud to keep cool"
-     ],
-     "context": "A raccoon wades into creeks at night and feels along the bottom with its sensitive front paws for crayfish, frogs and small fish. People long said it washes its food, but the dunking has nothing to do with getting food clean."
-    },
-    "why": "'It washes its food' was as good an answer by the stem; the stem now says what it hunts and that it does not look, and asks how it finds it. The fact (it feels along the bottom for crayfish) is the same."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "'It washes its food there' is what every child has been told, and the stem says nothing against it. Say that wild raccoons eat what they find on the spot, or that the paws have so fine a touch that they can find in the dark what the eyes cannot see; or take the washing choice away."
+  "check": {
+   "of": "14669d116db2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://mdc.mo.gov/discover-nature/field-guide/white-tailed-deer",
+    "https://www.aphis.usda.gov/operational-wildlife-activities/feral-swine/identification"
+   ]
   }
  },
  "64d1464d07": {
@@ -105,6 +79,88 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the tags are for (to learn where the monarchs fly for the winter) and what the spot must do: hold a flat sticker that will not come off the furry body, can be read when the butterfly rests, and is light enough not to hinder it."
+  },
+  "check": {
+   "of": "b0179958b3da",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://monarchwatch.org/tagging/",
+    "https://www.fws.gov/media/monarch-butterfly-tag"
+   ]
+  }
+ },
+ "196760ff7c": {
+  "first": {
+   "question": "Prints like a small child's hands, each with five long fingers, run along the muddy edge of a creek and into the water. A raccoon made them during the night. Why do raccoon prints so often line the edges of creeks?",
+   "answer": "It feels along the bottom for crayfish",
+   "choices": [
+    "It feels along the bottom for crayfish",
+    "It washes its food there before eating",
+    "It digs its dens in the soft banks",
+    "It rolls in the mud to keep cool"
+   ],
+   "context": "A raccoon wades into creeks at night and feels along the bottom with its sensitive front paws for crayfish, frogs and small fish. People long said it washes its food, but the dunking has nothing to do with getting food clean."
+  },
+  "first_hash": "ebc72dd4f1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ebc72dd4f1",
+    "was": {
+     "question": "Prints like a small child's hands, each with five long fingers, run along the muddy edge of a creek and into the water. A raccoon made them during the night. Why do raccoon prints so often line the edges of creeks?",
+     "answer": "It feels along the bottom for crayfish",
+     "choices": [
+      "It feels along the bottom for crayfish",
+      "It washes its food there before eating",
+      "It digs its dens in the soft banks",
+      "It rolls in the mud to keep cool"
+     ],
+     "context": "A raccoon wades into creeks at night and feels along the bottom with its sensitive front paws for crayfish, frogs and small fish. People long said it washes its food, but the dunking has nothing to do with getting food clean."
+    },
+    "why": "'It washes its food' was as good an answer by the stem; the stem now says what it hunts and that it does not look, and asks how it finds it. The fact (it feels along the bottom for crayfish) is the same."
+   },
+   {
+    "round": "p2",
+    "from": "2bd97e5038",
+    "was": {
+     "question": "Prints like a small child's hands run along the muddy edge of a creek and into the water. A raccoon made them in the night, hunting for crayfish on the dark bottom. A raccoon that hunts like this often does not even look at the water. How does it find the crayfish?",
+     "answer": "It feels for them with its front paws",
+     "choices": [
+      "It feels for them with its front paws",
+      "It listens for them to click their claws",
+      "It sniffs for them from the bank",
+      "It watches for their shells to shine"
+     ],
+     "context": "Touch is a raccoon's most important sense, and water makes its paws even more sensitive. So it pats along the bottom of the creek until it feels something good to eat, such as a crayfish or a frog. People long said that raccoons wash their food, but the dunking has nothing to do with getting it clean."
+    },
+    "why": "'Often' rests on thin sources"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'It washes its food there' is what every child has been told, and the stem says nothing against it. Say that wild raccoons eat what they find on the spot, or that the paws have so fine a touch that they can find in the dark what the eyes cannot see; or take the washing choice away."
+  },
+  "check": {
+   "of": "24f4144b1206",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "That touch finds the prey is well sourced (Wikipedia: the raccoon's most important sense; Grokipedia: works 'without relying on visual cues'). That it 'often' does not look rests on one night video, an early study of captive raccoons and popular articles; I found no field study that counts it, and Grokipedia says that it also uses its eyes for targeting. 'Can' says what the sources show and still shuts out the shining shells.",
+   "sources": [
+    "https://grokipedia.com/page/Raccoon",
+    "https://en.wikipedia.org/wiki/Raccoon",
+    "https://eyesonthewild.blog/2024/08/14/hands-up/",
+    "https://a-z-animals.com/articles/a-raccoon-scrubbed-a-piece-of-pink-cotton-candy-in-a-pool-of-water-until-its-paws-came-up-empty-with-the-next-piece-it-dropped-the-habit-raccoons-are-named-for/"
+   ],
+   "fix": [
+    [
+     "A raccoon that hunts like this often does not even look at the water.",
+     "A raccoon can hunt like this without even looking at the water.",
+     "'Often' rests on thin sources"
+    ]
+   ]
   }
  }
 }

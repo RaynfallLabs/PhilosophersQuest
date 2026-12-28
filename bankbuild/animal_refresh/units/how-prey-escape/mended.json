@@ -1,40 +1,4 @@
 {
- "da35c9f077": {
-  "first": {
-   "question": "A cheetah creeps through the long grass toward a herd of Thomson's gazelles in East Africa. One gazelle starts springing high into the air on stiff legs, again and again, all four feet off the ground at once. What does the cheetah often do next?",
-   "answer": "It gives up the hunt",
-   "choices": [
-    "It gives up the hunt",
-    "It charges straight in",
-    "It waits for it to tire",
-    "It chases that one first"
-   ],
-   "context": "Cheetahs give up more hunts when the gazelle they are stalking leaps like this, which is called stotting, and are far less likely to make a kill when they do give chase. Scientists think the leaps tell the cheetah it has been seen, and may show that this gazelle is fit enough to outrun it."
-  },
-  "first_hash": "dec2366e39",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "dec2366e39",
-    "was": {
-     "question": "A cheetah creeps through the long grass toward a herd of Thomson's gazelles in East Africa. One gazelle starts springing high into the air on stiff legs, again and again, all four feet off the ground at once. What does the cheetah often do next?",
-     "answer": "It gives up the hunt",
-     "choices": [
-      "It gives up the hunt",
-      "It charges straight in",
-      "It waits for it to tire",
-      "It chases that one first"
-     ],
-     "context": "Cheetahs give up more hunts when the gazelle they are stalking leaps like this, which is called stotting, and are far less likely to make a kill when they do give chase. Scientists think the leaps tell the cheetah it has been seen, and may show that this gazelle is fit enough to outrun it."
-    },
-    "why": "Nobody could see why a hungry cheetah would give up, and chasing or waiting fitted as well; the stem now tells that it gives up and asks what the leaps say to it (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A gazelle that stands out from the herd and tires itself could as well be chased first, waited for or charged. Say that a cheetah needs to come close unseen, since it can sprint only a short way, and that the leaping shows it has been seen by an animal fit enough to outlast it."
-  }
- },
  "2f5e4338a9": {
   "first": {
    "question": "An eastern hognose snake, pestered in a sandy field, flips belly-up and lies limp with its mouth open and its tongue hanging out. A scientist gently turns it right side up, onto its belly. What does the snake do at once?",
@@ -69,42 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Lying limp on its belly or fleeing fit just as well. Say that the snake is not hurt at all but acting dead, and that lying belly-up is the main part of its act, one that it keeps up as long as anyone is near."
-  }
- },
- "2648353631": {
-  "first": {
-   "question": "A young five-lined skink darts across a log in an eastern American forest. Its body is black with five yellow stripes, and its tail is a bright, shining blue. How does the blue help it get away from a hungry bird?",
-   "answer": "It lures the bird to a part it can drop",
-   "choices": [
-    "It lures the bird to a part it can drop",
-    "It warns the bird of a venomous sting",
-    "It dazzles the bird's eyes in sunlight",
-    "It shows the bird it is too quick to catch"
-   ],
-   "context": "The bright tail draws a predator's strike away from the skink's head and body. A seized tail snaps off and keeps twitching while the skink escapes, and a new one grows back round a rod of cartilage instead of bones. Despite the folk name 'scorpion', a blue-tailed skink has no sting and is harmless."
   },
-  "first_hash": "39f31acfca",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "39f31acfca",
-    "was": {
-     "question": "A young five-lined skink darts across a log in an eastern American forest. Its body is black with five yellow stripes, and its tail is a bright, shining blue. How does the blue help it get away from a hungry bird?",
-     "answer": "It lures the bird to a part it can drop",
-     "choices": [
-      "It lures the bird to a part it can drop",
-      "It warns the bird of a venomous sting",
-      "It dazzles the bird's eyes in sunlight",
-      "It shows the bird it is too quick to catch"
-     ],
-     "context": "The bright tail draws a predator's strike away from the skink's head and body. A seized tail snaps off and keeps twitching while the skink escapes, and a new one grows back round a rod of cartilage instead of bones. Despite the folk name 'scorpion', a blue-tailed skink has no sting and is harmless."
-    },
-    "why": "The stem did not say what a skink is or that it has no sting; it now does, and says what a bite on the head or body means. The sting and the speed, which a stubborn reader could defend, are replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that a skink is a small, harmless lizard, and that a bird that seizes its head or body will kill it. A reader who has never met a skink can take the bright colour for the warning of a venomous animal."
+  "check": {
+   "of": "2eea698da57c",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hognose_snake",
+    "https://mdc.mo.gov/discover-nature/field-guide/eastern-hog-nosed-snake"
+   ]
   }
  },
  "18a9b75f94": {
@@ -141,42 +79,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "A clump of seaweed or a big fish fits, for the size and shape of the blob are not told. Say that the slime holds the ink together in one lump about as long as the squid, and that the tuna bites at the blob."
-  }
- },
- "a1cbf85312": {
-  "first": {
-   "question": "A meerkat on guard in the Kalahari Desert has one alarm call for an eagle overhead and another for a jackal on the ground. When it spots a Cape cobra, it gives a third call. What do the other meerkats of its group usually do?",
-   "answer": "Gather and close in on the snake",
-   "choices": [
-    "Gather and close in on the snake",
-    "Dash down the nearest bolt-hole",
-    "Scatter and run off in all directions",
-    "Freeze and lie flat on the sand"
-   ],
-   "context": "At the snake call the meerkats come together and close in, tails raised and fur on end, and a group of more than a few will mob the cobra and drive it off. An eagle call sends them crouching or running for their holes, and a jackal call sets them looking around and moving toward the caller."
   },
-  "first_hash": "b7a7e64164",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b7a7e64164",
-    "was": {
-     "question": "A meerkat on guard in the Kalahari Desert has one alarm call for an eagle overhead and another for a jackal on the ground. When it spots a Cape cobra, it gives a third call. What do the other meerkats of its group usually do?",
-     "answer": "Gather and close in on the snake",
-     "choices": [
-      "Gather and close in on the snake",
-      "Dash down the nearest bolt-hole",
-      "Scatter and run off in all directions",
-      "Freeze and lie flat on the sand"
-     ],
-     "context": "At the snake call the meerkats come together and close in, tails raised and fur on end, and a group of more than a few will mob the cobra and drive it off. An eagle call sends them crouching or running for their holes, and a jackal call sets them looking around and moving toward the caller."
-    },
-    "why": "The stem did not say what the eagle call brings about or why a cobra is different, so the bolt-hole fitted best; it now tells of the mobbing and asks why a hole is no help (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what the first two calls bring about and why a cobra is another matter: 'The eagle call sends them diving for their holes. But a cobra can slide down a hole after them and eat the pups, and it is slower than they are.' Without it, dashing down the bolt-hole fits best."
+  "check": {
+   "of": "c1387ab26835",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cephalopod_ink"
+   ]
   }
  },
  "493b431894": {
@@ -213,6 +124,234 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say how it lives: it spends most of its time up in trees, comes down to feed, and can outrun a snake over a short stretch. Digging in or running on all fours would be as good a guess from what is told."
+  },
+  "check": {
+   "of": "b076fe39f8cd",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frilled_lizard",
+    "https://www.nationalgeographic.com/science/article/running-dragon-lizards-do-wheelies",
+    "https://a-z-animals.com/articles/heres-why-this-creature-is-called-the-bicycle-lizard/"
+   ]
+  }
+ },
+ "da35c9f077": {
+  "first": {
+   "question": "A cheetah creeps through the long grass toward a herd of Thomson's gazelles in East Africa. One gazelle starts springing high into the air on stiff legs, again and again, all four feet off the ground at once. What does the cheetah often do next?",
+   "answer": "It gives up the hunt",
+   "choices": [
+    "It gives up the hunt",
+    "It charges straight in",
+    "It waits for it to tire",
+    "It chases that one first"
+   ],
+   "context": "Cheetahs give up more hunts when the gazelle they are stalking leaps like this, which is called stotting, and are far less likely to make a kill when they do give chase. Scientists think the leaps tell the cheetah it has been seen, and may show that this gazelle is fit enough to outrun it."
+  },
+  "first_hash": "dec2366e39",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dec2366e39",
+    "was": {
+     "question": "A cheetah creeps through the long grass toward a herd of Thomson's gazelles in East Africa. One gazelle starts springing high into the air on stiff legs, again and again, all four feet off the ground at once. What does the cheetah often do next?",
+     "answer": "It gives up the hunt",
+     "choices": [
+      "It gives up the hunt",
+      "It charges straight in",
+      "It waits for it to tire",
+      "It chases that one first"
+     ],
+     "context": "Cheetahs give up more hunts when the gazelle they are stalking leaps like this, which is called stotting, and are far less likely to make a kill when they do give chase. Scientists think the leaps tell the cheetah it has been seen, and may show that this gazelle is fit enough to outrun it."
+    },
+    "why": "Nobody could see why a hungry cheetah would give up, and chasing or waiting fitted as well; the stem now tells that it gives up and asks what the leaps say to it (key changed)."
+   },
+   {
+    "round": "p2",
+    "from": "da35c9f077",
+    "was": {
+     "question": "A cheetah creeps through the long grass toward a herd of Thomson's gazelles in East Africa. It has to get close before they notice it. Then one gazelle starts springing high into the air on stiff legs, again and again. This takes a lot of strength. A cheetah that sees it often gives up the hunt, hungry as it is. What do scientists think the cheetah learns from the leaps?",
+     "answer": "This gazelle has spotted it and can outrun it",
+     "choices": [
+      "This gazelle has spotted it and can outrun it",
+      "This gazelle is playing and has not seen it",
+      "This gazelle is hurt and cannot run from it",
+      "This gazelle is sick and would make it ill"
+     ],
+     "context": "Leaping like this is called stotting. A cheetah hunts by surprise, and the leaps seem to show that the surprise is over. They may also show that this gazelle is fit enough to get away. When cheetahs do chase a gazelle that has leapt like this, they are far less likely to make a kill."
+    },
+    "why": "cheetah is the faster runner"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A gazelle that stands out from the herd and tires itself could as well be chased first, waited for or charged. Say that a cheetah needs to come close unseen, since it can sprint only a short way, and that the leaping shows it has been seen by an animal fit enough to outlast it."
+  },
+  "check": {
+   "of": "9952117a2b1d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stotting",
+    "https://www.science-frontiers.com/sf047/sf047p10.htm"
+   ],
+   "note": "A cheetah is the faster runner, so 'can outrun it' is more than the leaps are thought to say; the scientists' words are that the prey is 'difficult to catch' and that the cheetah has been seen. The new key keeps both halves and is about as long as the other choices.",
+   "fix": [
+    [
+     "This gazelle has spotted it and can outrun it",
+     "This gazelle has spotted it and is hard to catch",
+     "cheetah is the faster runner"
+    ]
+   ]
+  }
+ },
+ "8b980ab1d5": {
+  "first": {
+   "question": "A young five-lined skink darts across a log in an eastern American forest. Its body is black with five yellow stripes, and its tail is a bright, shining blue. How does the blue help it get away from a hungry bird?",
+   "answer": "It lures the bird to a part it can drop",
+   "choices": [
+    "It lures the bird to a part it can drop",
+    "It warns the bird of a venomous sting",
+    "It dazzles the bird's eyes in sunlight",
+    "It shows the bird it is too quick to catch"
+   ],
+   "context": "The bright tail draws a predator's strike away from the skink's head and body. A seized tail snaps off and keeps twitching while the skink escapes, and a new one grows back round a rod of cartilage instead of bones. Despite the folk name 'scorpion', a blue-tailed skink has no sting and is harmless."
+  },
+  "first_hash": "39f31acfca",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "39f31acfca",
+    "was": {
+     "question": "A young five-lined skink darts across a log in an eastern American forest. Its body is black with five yellow stripes, and its tail is a bright, shining blue. How does the blue help it get away from a hungry bird?",
+     "answer": "It lures the bird to a part it can drop",
+     "choices": [
+      "It lures the bird to a part it can drop",
+      "It warns the bird of a venomous sting",
+      "It dazzles the bird's eyes in sunlight",
+      "It shows the bird it is too quick to catch"
+     ],
+     "context": "The bright tail draws a predator's strike away from the skink's head and body. A seized tail snaps off and keeps twitching while the skink escapes, and a new one grows back round a rod of cartilage instead of bones. Despite the folk name 'scorpion', a blue-tailed skink has no sting and is harmless."
+    },
+    "why": "The stem did not say what a skink is or that it has no sting; it now does, and says what a bite on the head or body means. The sting and the speed, which a stubborn reader could defend, are replaced."
+   },
+   {
+    "round": "p2",
+    "from": "2648353631",
+    "was": {
+     "question": "A skink is a small, harmless lizard, and crows and hawks hunt it. A bird that seizes it by the head or the body can kill it. The young five-lined skink of eastern American forests is black with five yellow stripes, but its tail is a bright blue that is easy to see. How do scientists think the blue helps it get away from a hungry bird?",
+     "answer": "It lures the bird to a part it can drop",
+     "choices": [
+      "It lures the bird to a part it can drop",
+      "It hides the skink against the blue sky",
+      "It makes the skink look too big to eat",
+      "It dazzles the bird's eyes for a moment"
+     ],
+     "context": "The bright tail seems to draw a hunter's strike away from the skink's head and body. A seized tail snaps off and keeps twitching while the skink escapes, and a new one grows back round a rod of cartilage instead of bones. In some country places people call a blue-tailed skink a \"scorpion\" and say that it stings, but it is harmless."
+    },
+    "why": "true of this kind, not all; named in the first sentence"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that a skink is a small, harmless lizard, and that a bird that seizes its head or body will kill it. A reader who has never met a skink can take the bright colour for the warning of a venomous animal."
+  },
+  "check": {
+   "of": "8c8ee00639c4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Plestiodon_fasciatus",
+    "https://en.wikipedia.org/wiki/Skink"
+   ],
+   "note": "'A skink is a small, harmless lizard, and crows and hawks hunt it' tells of all skinks what the source says of this kind; the largest skink's head and body alone reach about 35 cm. The two fixes go in together.",
+   "fix": [
+    [
+     "A skink is a small, harmless lizard, and crows and hawks hunt it.",
+     "The five-lined skink of eastern American forests is a small, harmless lizard, and crows and hawks hunt it.",
+     "true of this kind, not all"
+    ],
+    [
+     "The young five-lined skink of eastern American forests is black with five yellow stripes",
+     "A young one is black with five yellow stripes",
+     "named in the first sentence"
+    ]
+   ]
+  }
+ },
+ "a1cbf85312": {
+  "first": {
+   "question": "A meerkat on guard in the Kalahari Desert has one alarm call for an eagle overhead and another for a jackal on the ground. When it spots a Cape cobra, it gives a third call. What do the other meerkats of its group usually do?",
+   "answer": "Gather and close in on the snake",
+   "choices": [
+    "Gather and close in on the snake",
+    "Dash down the nearest bolt-hole",
+    "Scatter and run off in all directions",
+    "Freeze and lie flat on the sand"
+   ],
+   "context": "At the snake call the meerkats come together and close in, tails raised and fur on end, and a group of more than a few will mob the cobra and drive it off. An eagle call sends them crouching or running for their holes, and a jackal call sets them looking around and moving toward the caller."
+  },
+  "first_hash": "b7a7e64164",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b7a7e64164",
+    "was": {
+     "question": "A meerkat on guard in the Kalahari Desert has one alarm call for an eagle overhead and another for a jackal on the ground. When it spots a Cape cobra, it gives a third call. What do the other meerkats of its group usually do?",
+     "answer": "Gather and close in on the snake",
+     "choices": [
+      "Gather and close in on the snake",
+      "Dash down the nearest bolt-hole",
+      "Scatter and run off in all directions",
+      "Freeze and lie flat on the sand"
+     ],
+     "context": "At the snake call the meerkats come together and close in, tails raised and fur on end, and a group of more than a few will mob the cobra and drive it off. An eagle call sends them crouching or running for their holes, and a jackal call sets them looking around and moving toward the caller."
+    },
+    "why": "The stem did not say what the eagle call brings about or why a cobra is different, so the bolt-hole fitted best; it now tells of the mobbing and asks why a hole is no help (key changed)."
+   },
+   {
+    "round": "p2",
+    "from": "a1cbf85312",
+    "was": {
+     "question": "A meerkat stands guard in the Kalahari Desert while the rest of its group digs for insects. When it calls out for an eagle, the others crouch or run for their holes. When it calls out for a Cape cobra, they do something else. They gather and walk toward the snake with their tails raised, though its bite can kill a meerkat. Why do they not hide in their holes this time?",
+     "answer": "The snake could slide in after them",
+     "choices": [
+      "The snake could slide in after them",
+      "The snake is too weak to hurt them",
+      "The holes are too far away to reach",
+      "The holes are too small for them all"
+     ],
+     "context": "Some snakes slither down into meerkat tunnels to look for a meal, so meerkats do not put up with a snake nearby. A group of more than a few will mob a cobra, crowding round it with their fur on end and rushing at it until it leaves. A smaller group is more likely to run for safety."
+    },
+    "why": "the number in the source"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the first two calls bring about and why a cobra is another matter: 'The eagle call sends them diving for their holes. But a cobra can slide down a hole after them and eat the pups, and it is slower than they are.' Without it, dashing down the bolt-hole fits best."
+  },
+  "check": {
+   "of": "0106c90a6ad7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://animals.sandiegozoo.org/node/106",
+    "https://animaldiversity.org/accounts/Suricata_suricatta/",
+    "https://en.wikipedia.org/wiki/Meerkat",
+    "https://grokipedia.com/page/Cape_cobra"
+   ],
+   "note": "The key is the San Diego Zoo's own reason: some snakes 'slither into their underground tunnels', and 'because of this' meerkats do not put up with them.",
+   "fix": [
+    [
+     "A group of more than a few will mob a cobra",
+     "A group of more than about four will usually mob a cobra",
+     "the number in the source"
+    ]
+   ]
   }
  }
 }

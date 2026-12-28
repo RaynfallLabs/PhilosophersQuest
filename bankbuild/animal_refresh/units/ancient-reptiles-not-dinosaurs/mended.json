@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give one mark of a lizard: its skull and hinged jaws are like those of today's monitor lizards, and its skin had tiny scales. As told, a long hunter with a powerful tail is a crocodile."
+  },
+  "check": {
+   "of": "0e2a121fe071",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mosasaur",
+    "https://en.wikipedia.org/wiki/Mosasaurus",
+    "https://grokipedia.com/page/Mosasaur"
+   ]
   }
  },
  "0737cd00e7": {
@@ -69,42 +80,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A sea turtle is also a reptile with flippers that breathes air, and it crawls up a beach to lay eggs. Say that an ichthyosaur was shaped like a dolphin, with a fish-like tail, and could not haul itself onto land, and that a reptile's egg drowns under water."
-  }
- },
- "bf437689f0": {
-  "first": {
-   "question": "Temnodontosaurus, an ichthyosaur about 9 metres long, hunted in the seas about 190 million years ago. The bony rings that held its eyes survive in its fossil skulls. About how wide was each eye?",
-   "answer": "As wide as a dinner plate",
-   "choices": [
-    "As wide as a dinner plate",
-    "As wide as a grapefruit",
-    "As wide as a tennis ball",
-    "As wide as a bicycle wheel"
-   ],
-   "context": "Temnodontosaurus's eyes were about 25 centimetres across, as wide as a dinner plate and rivalling the eyes of the colossal squid. No other animal with a backbone, living or extinct, is known to have had bigger eyes."
   },
-  "first_hash": "1323b3a6ca",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1323b3a6ca",
-    "was": {
-     "question": "Temnodontosaurus, an ichthyosaur about 9 metres long, hunted in the seas about 190 million years ago. The bony rings that held its eyes survive in its fossil skulls. About how wide was each eye?",
-     "answer": "As wide as a dinner plate",
-     "choices": [
-      "As wide as a dinner plate",
-      "As wide as a grapefruit",
-      "As wide as a tennis ball",
-      "As wide as a bicycle wheel"
-     ],
-     "context": "Temnodontosaurus's eyes were about 25 centimetres across, as wide as a dinner plate and rivalling the eyes of the colossal squid. No other animal with a backbone, living or extinct, is known to have had bigger eyes."
-    },
-    "why": "The bare size could not be reasoned out; the stem now tells it and asks how anyone can know it, when eyes rot away."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what an ichthyosaur was and give a measure: 'a sea reptile shaped like a dolphin, with a skull about as long as a tall man, that hunted in deep, dim water. Its eyes are among the largest known of any animal.' That rules out the tennis ball and the grapefruit, and the skull the bicycle wheel. Or give the size and ask what such eyes were good for."
+  "check": {
+   "of": "83238baf0362",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ucmp.berkeley.edu/diapsids/ichthyosauria.html",
+    "https://www.manchester.ac.uk/about/news/prehistoric-reptile-pregnant-with-octuplets/"
+   ]
   }
  },
  "d14bbd88eb": {
@@ -141,42 +126,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say how a bat does it and that the pterosaur was different: a bat stretches its wing skin between several long fingers, but a pterosaur's hand bones show another plan. Then ask what held the wing out."
-  }
- },
- "b94e5edaff": {
-  "first": {
-   "question": "Pteranodon flew over the sea that once covered Kansas about 85 million years ago and caught fish, whose bones have been found inside its fossils. What were its long, pointed jaws like?",
-   "answer": "Jaws with no teeth at all",
-   "choices": [
-    "Jaws with no teeth at all",
-    "Jaws lined with stiff bristles",
-    "Jaws lined with sharp teeth",
-    "Jaws with long front fangs"
-   ],
-   "context": "Pteranodon's name means 'wing without tooth': its long jaws made a toothless beak. Many other pterosaurs had teeth, from big front fangs to the fine, bristle-like teeth that Pterodaustro used to strain small animals from water."
   },
-  "first_hash": "f75bfc2fc0",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f75bfc2fc0",
-    "was": {
-     "question": "Pteranodon flew over the sea that once covered Kansas about 85 million years ago and caught fish, whose bones have been found inside its fossils. What were its long, pointed jaws like?",
-     "answer": "Jaws with no teeth at all",
-     "choices": [
-      "Jaws with no teeth at all",
-      "Jaws lined with stiff bristles",
-      "Jaws lined with sharp teeth",
-      "Jaws with long front fangs"
-     ],
-     "context": "Pteranodon's name means 'wing without tooth': its long jaws made a toothless beak. Many other pterosaurs had teeth, from big front fangs to the fine, bristle-like teeth that Pterodaustro used to strain small animals from water."
-    },
-    "why": "A fish-catcher was expected to have sharp teeth and nothing said otherwise; the stem now says what sort of animal it was, that others used teeth, and that its jaws were like a bird's beak."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what sort of animal it was and how it ate: 'Pteranodon was a pterosaur, a flying reptile. It snapped up fish and gulped them down whole, as a pelican does.' As told, jaws lined with sharp teeth are what anyone would expect of a fish catcher, and nothing in the stem says otherwise."
+  "check": {
+   "of": "b3e577308712",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Pterosaur"
+   ]
   }
  },
  "732d0be001": {
@@ -213,6 +171,157 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Picture it: a huge reptile that lay in wait in rivers and swamps, with bony plates down its back, and that was no dinosaur itself. Now it could be a meat-eating dinosaur, whose closest living kin are birds, or a giant sea lizard, kin of the monitors."
+  },
+  "check": {
+   "of": "61b5d7d4a95a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deinosuchus"
+   ]
+  }
+ },
+ "2dd9be1cc5": {
+  "first": {
+   "question": "Temnodontosaurus, an ichthyosaur about 9 metres long, hunted in the seas about 190 million years ago. The bony rings that held its eyes survive in its fossil skulls. About how wide was each eye?",
+   "answer": "As wide as a dinner plate",
+   "choices": [
+    "As wide as a dinner plate",
+    "As wide as a grapefruit",
+    "As wide as a tennis ball",
+    "As wide as a bicycle wheel"
+   ],
+   "context": "Temnodontosaurus's eyes were about 25 centimetres across, as wide as a dinner plate and rivalling the eyes of the colossal squid. No other animal with a backbone, living or extinct, is known to have had bigger eyes."
+  },
+  "first_hash": "1323b3a6ca",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1323b3a6ca",
+    "was": {
+     "question": "Temnodontosaurus, an ichthyosaur about 9 metres long, hunted in the seas about 190 million years ago. The bony rings that held its eyes survive in its fossil skulls. About how wide was each eye?",
+     "answer": "As wide as a dinner plate",
+     "choices": [
+      "As wide as a dinner plate",
+      "As wide as a grapefruit",
+      "As wide as a tennis ball",
+      "As wide as a bicycle wheel"
+     ],
+     "context": "Temnodontosaurus's eyes were about 25 centimetres across, as wide as a dinner plate and rivalling the eyes of the colossal squid. No other animal with a backbone, living or extinct, is known to have had bigger eyes."
+    },
+    "why": "The bare size could not be reasoned out; the stem now tells it and asks how anyone can know it, when eyes rot away."
+   },
+   {
+    "round": "p2",
+    "from": "bf437689f0",
+    "was": {
+     "question": "Temnodontosaurus was a sea reptile of the dinosaur age, shaped like a dolphin but about 9 metres long. Each of its eyes was about the width of a dinner plate. Even a blue whale, a far bigger animal, has eyes less than half as wide. Eyes are soft, and they rot away when an animal dies. What shows scientists how wide these eyes were?",
+     "answer": "Rings of bone that sat in its eyes",
+     "choices": [
+      "Rings of bone that sat in its eyes",
+      "The length of its whole skeleton",
+      "The size of a dolphin's eyes today",
+      "The size of its teeth and jaws"
+     ],
+     "context": "A ring of thin bone helped each eye keep its shape, and the rings lasted as fossils. The biggest are at least 25 centimetres across. No other animal with a backbone, living or extinct, is known to have had bigger eyes. Big eyes take in more light, so they may have helped it hunt in deep, dim water."
+    },
+    "why": "whale figures run 11-15 cm"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what an ichthyosaur was and give a measure: 'a sea reptile shaped like a dolphin, with a skull about as long as a tall man, that hunted in deep, dim water. Its eyes are among the largest known of any animal.' That rules out the tennis ball and the grapefruit, and the skull the bicycle wheel. Or give the size and ask what such eyes were good for."
+  },
+  "check": {
+   "of": "e3a1f8e2ba38",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Temnodontosaurus",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1771016",
+    "https://www.guinnessworldrecords.com/world-records/716787-largest-eyes-on-a-living-vertebrate",
+    "https://danawharf.com/blog/the-ultimate-guide-to-blue-whales"
+   ],
+   "note": "The best figure for a blue whale's eye is 10.9 cm (Guinness), but many popular sources say 13 to 15 cm, which is more than half of 25 cm; \"about half\" is true by both.",
+   "fix": [
+    [
+     "has eyes less than half as wide",
+     "has eyes only about half as wide",
+     "whale figures run 11-15 cm"
+    ]
+   ]
+  }
+ },
+ "b94e5edaff": {
+  "first": {
+   "question": "Pteranodon flew over the sea that once covered Kansas about 85 million years ago and caught fish, whose bones have been found inside its fossils. What were its long, pointed jaws like?",
+   "answer": "Jaws with no teeth at all",
+   "choices": [
+    "Jaws with no teeth at all",
+    "Jaws lined with stiff bristles",
+    "Jaws lined with sharp teeth",
+    "Jaws with long front fangs"
+   ],
+   "context": "Pteranodon's name means 'wing without tooth': its long jaws made a toothless beak. Many other pterosaurs had teeth, from big front fangs to the fine, bristle-like teeth that Pterodaustro used to strain small animals from water."
+  },
+  "first_hash": "f75bfc2fc0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f75bfc2fc0",
+    "was": {
+     "question": "Pteranodon flew over the sea that once covered Kansas about 85 million years ago and caught fish, whose bones have been found inside its fossils. What were its long, pointed jaws like?",
+     "answer": "Jaws with no teeth at all",
+     "choices": [
+      "Jaws with no teeth at all",
+      "Jaws lined with stiff bristles",
+      "Jaws lined with sharp teeth",
+      "Jaws with long front fangs"
+     ],
+     "context": "Pteranodon's name means 'wing without tooth': its long jaws made a toothless beak. Many other pterosaurs had teeth, from big front fangs to the fine, bristle-like teeth that Pterodaustro used to strain small animals from water."
+    },
+    "why": "A fish-catcher was expected to have sharp teeth and nothing said otherwise; the stem now says what sort of animal it was, that others used teeth, and that its jaws were like a bird's beak."
+   },
+   {
+    "round": "p2",
+    "from": "b94e5edaff",
+    "was": {
+     "question": "Pteranodon was a flying reptile of the dinosaur age. About 85 million years ago it lived by a sea that covered Kansas. Scientists have found fish bones inside its fossils. Some other flying reptiles held slippery fish with sharp teeth that locked together. Pteranodon's long, pointed jaws were built more like a bird's beak. What did it have in its jaws?",
+     "answer": "No teeth at all",
+     "choices": [
+      "No teeth at all",
+      "Rows of stiff bristles",
+      "Long fangs in front",
+      "Flat teeth for crushing"
+     ],
+     "context": "Pteranodon's name means \"wing without tooth,\" and its long jaws made a toothless beak. It probably dipped its beak for fish while it floated on the sea, and it may have dived for them too. One fossil still has a ball of fish bones between its jaws. Other pterosaurs had teeth, from big front fangs to the fine bristles that Pterodaustro used to strain small animals from water."
+    },
+    "why": "several groups were toothless too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what sort of animal it was and how it ate: 'Pteranodon was a pterosaur, a flying reptile. It snapped up fish and gulped them down whole, as a pelican does.' As told, jaws lined with sharp teeth are what anyone would expect of a fish catcher, and nothing in the stem says otherwise."
+  },
+  "check": {
+   "of": "32526464dc15",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The mend dropped \"Many\" from the context: \"Other pterosaurs had teeth\" now says that all the others did. Several whole groups had none (the azhdarchids such as Quetzalcoatlus, the tapejarids, the nyctosaurids), and Quetzalcoatlus is in this same unit. Say \"Many other pterosaurs had teeth\". The stem and the key are right.",
+   "sources": [
+    "https://grokipedia.com/page/Pterosaur",
+    "https://en.wikipedia.org/wiki/Pteranodon",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5614613/"
+   ],
+   "fix": [
+    [
+     "Other pterosaurs had teeth",
+     "Many other pterosaurs had teeth",
+     "several groups were toothless too"
+    ]
+   ]
   }
  }
 }

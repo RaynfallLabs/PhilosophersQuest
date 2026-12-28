@@ -33,78 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem calls it one long tube, so the reader cannot guess that it is not yet one. Say that it comes out of the chrysalis as two half-pipes lying side by side, useless for drinking; warming up or shaking off skin fits as well until then."
-  }
- },
- "84f1df2236": {
-  "first": {
-   "question": "A female mosquito lands on a camper's arm and pushes her mouth into the skin to drink blood. What is that mouth made of?",
-   "answer": "Six fine needles inside a sheath",
-   "choices": [
-    "Six fine needles inside a sheath",
-    "One hollow needle inside a sheath",
-    "Two sharp fangs, like a spider's",
-    "Three tiny saws, like a leech's jaws"
-   ],
-   "context": "The mosquito's 'needle' is a bundle of six fine parts: four cut and grip their way into the skin, one forms the tube she drinks through, and one carries in saliva that keeps the blood from clotting. The soft sheath around them bends back and stays on the skin while the six slide in. A spider bites with two fangs, and a leech with three saw-edged jaws."
   },
-  "first_hash": "c8361ec014",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c8361ec014",
-    "was": {
-     "question": "A female mosquito lands on a camper's arm and pushes her mouth into the skin to drink blood. What is that mouth made of?",
-     "answer": "Six fine needles inside a sheath",
-     "choices": [
-      "Six fine needles inside a sheath",
-      "One hollow needle inside a sheath",
-      "Two sharp fangs, like a spider's",
-      "Three tiny saws, like a leech's jaws"
-     ],
-     "context": "The mosquito's 'needle' is a bundle of six fine parts: four cut and grip their way into the skin, one forms the tube she drinks through, and one carries in saliva that keeps the blood from clotting. The soft sheath around them bends back and stays on the skin while the six slide in. A spider bites with two fangs, and a leech with three saw-edged jaws."
-    },
-    "why": "The stem described what looks like one needle, and nobody could reason to six. It now tells the six and asks what the five that do not drink are for. Key changed; the card already teaches it."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem describes what looks like one needle, so one hollow needle in a sheath fits best, and nobody could reason to six. Tell that there are six (some saw, some hold the skin apart, one drinks, one drips spit) and ask why she needs more than one."
-  }
- },
- "d9c9c6ebdb": {
-  "first": {
-   "question": "A red crossbill's bill looks broken: the tips of its upper and lower halves cross over each other, like the blades of half-open scissors. What does the bird use the crossed tips for?",
-   "answer": "Prying apart the scales of cones",
-   "choices": [
-    "Prying apart the scales of cones",
-    "Cracking the hard shells of nuts",
-    "Digging grubs out of rotten wood",
-    "Snipping needles off pine twigs"
-   ],
-   "context": "A crossbill wedges its crossed tips between two scales of a closed pine or spruce cone and twists, levering the scale up so its tongue can lift out the seed beneath. Conifer seeds are its main food; thick, cone-shaped bills crack nuts and hard seeds, but a crossbill's tips work as a lever."
-  },
-  "first_hash": "51ee80f95d",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "51ee80f95d",
-    "was": {
-     "question": "A red crossbill's bill looks broken: the tips of its upper and lower halves cross over each other, like the blades of half-open scissors. What does the bird use the crossed tips for?",
-     "answer": "Prying apart the scales of cones",
-     "choices": [
-      "Prying apart the scales of cones",
-      "Cracking the hard shells of nuts",
-      "Digging grubs out of rotten wood",
-      "Snipping needles off pine twigs"
-     ],
-     "context": "A crossbill wedges its crossed tips between two scales of a closed pine or spruce cone and twists, levering the scale up so its tongue can lift out the seed beneath. Conifer seeds are its main food; thick, cone-shaped bills crack nuts and hard seeds, but a crossbill's tips work as a lever."
-    },
-    "why": "The stem did not say what the bird eats, and its picture of scissors led to snipping. It now gives the food and the forest, and crossed fingers in place of scissors. Nuts gave way to bark, since a pine seed is a kind of nut to a kid."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say where it lives and what it eats: a finch of the northern evergreen woods that lives on seeds. The one picture that the stem gives, scissors, leads to snipping needles; twist or push would be a fairer picture than cut."
+  "check": {
+   "of": "01a948bab52c",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.lewisginter.org/proboscis-zipping-it-together/",
+    "https://par.nsf.gov/servlets/purl/10094257"
+   ]
   }
  },
  "a00e54e5cb": {
@@ -141,6 +79,154 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the whole tongue is several times as long as it looks, is stiffened by thin, springy bones so that it cannot be rolled up small, and that there is no room for it in the mouth. Now rolled in the mouth or coiled in the neck are the natural guesses."
+  },
+  "check": {
+   "of": "8de14c916f4f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ojs.library.okstate.edu/osu/index.php/OBS/article/view/7264/6678",
+    "https://abcbirds.org/blog21/woodpecker-tongues/",
+    "https://talkorigins.org/faqs/woodpecker/woodpecker.html"
+   ]
+  }
+ },
+ "84f1df2236": {
+  "first": {
+   "question": "A female mosquito lands on a camper's arm and pushes her mouth into the skin to drink blood. What is that mouth made of?",
+   "answer": "Six fine needles inside a sheath",
+   "choices": [
+    "Six fine needles inside a sheath",
+    "One hollow needle inside a sheath",
+    "Two sharp fangs, like a spider's",
+    "Three tiny saws, like a leech's jaws"
+   ],
+   "context": "The mosquito's 'needle' is a bundle of six fine parts: four cut and grip their way into the skin, one forms the tube she drinks through, and one carries in saliva that keeps the blood from clotting. The soft sheath around them bends back and stays on the skin while the six slide in. A spider bites with two fangs, and a leech with three saw-edged jaws."
+  },
+  "first_hash": "c8361ec014",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c8361ec014",
+    "was": {
+     "question": "A female mosquito lands on a camper's arm and pushes her mouth into the skin to drink blood. What is that mouth made of?",
+     "answer": "Six fine needles inside a sheath",
+     "choices": [
+      "Six fine needles inside a sheath",
+      "One hollow needle inside a sheath",
+      "Two sharp fangs, like a spider's",
+      "Three tiny saws, like a leech's jaws"
+     ],
+     "context": "The mosquito's 'needle' is a bundle of six fine parts: four cut and grip their way into the skin, one forms the tube she drinks through, and one carries in saliva that keeps the blood from clotting. The soft sheath around them bends back and stays on the skin while the six slide in. A spider bites with two fangs, and a leech with three saw-edged jaws."
+    },
+    "why": "The stem described what looks like one needle, and nobody could reason to six. It now tells the six and asks what the five that do not drink are for. Key changed; the card already teaches it."
+   },
+   {
+    "round": "p2",
+    "from": "84f1df2236",
+    "was": {
+     "question": "A female mosquito lands on a camper's arm to drink blood. Her mouth looks like one needle. Really it is a bundle of six very fine ones in a soft sheath. The sheath stays outside, and all six needles go into the arm at every bite. Two of them are edged with tiny teeth. She sucks up the blood through only one. What are the other five for?",
+     "answer": "Cutting in, gripping and dripping spit",
+     "choices": [
+      "Cutting in, gripping and dripping spit",
+      "Taking over if the first one breaks",
+      "Storing blood until she needs it",
+      "Piercing animals with thicker skin"
+     ],
+     "context": "Each needle has its own job. Two saw through the skin with their tiny teeth, and two hold the cut open. One drips in spit, which keeps the blood from clotting before she has drunk her fill. The last is the tube she drinks through. The toothed ones are so sharp that the camper may hardly feel them."
+    },
+    "why": "context never explained the gripping"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem describes what looks like one needle, so one hollow needle in a sheath fits best, and nobody could reason to six. Tell that there are six (some saw, some hold the skin apart, one drinks, one drips spit) and ask why she needs more than one."
+  },
+  "check": {
+   "of": "58ce32f853d9",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.kqed.org/science/728086/how-mosquitoes-use-six-needles-to-suck-your-blood",
+    "https://grokipedia.com/page/Mosquito"
+   ],
+   "fix": [
+    [
+     "Two saw through the skin with their tiny teeth, and two hold the cut open.",
+     "Two saw through the skin and grip it with their tiny teeth, and two hold the cut open.",
+     "context never explained the gripping"
+    ]
+   ]
+  }
+ },
+ "2ead612d10": {
+  "first": {
+   "question": "A red crossbill's bill looks broken: the tips of its upper and lower halves cross over each other, like the blades of half-open scissors. What does the bird use the crossed tips for?",
+   "answer": "Prying apart the scales of cones",
+   "choices": [
+    "Prying apart the scales of cones",
+    "Cracking the hard shells of nuts",
+    "Digging grubs out of rotten wood",
+    "Snipping needles off pine twigs"
+   ],
+   "context": "A crossbill wedges its crossed tips between two scales of a closed pine or spruce cone and twists, levering the scale up so its tongue can lift out the seed beneath. Conifer seeds are its main food; thick, cone-shaped bills crack nuts and hard seeds, but a crossbill's tips work as a lever."
+  },
+  "first_hash": "51ee80f95d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "51ee80f95d",
+    "was": {
+     "question": "A red crossbill's bill looks broken: the tips of its upper and lower halves cross over each other, like the blades of half-open scissors. What does the bird use the crossed tips for?",
+     "answer": "Prying apart the scales of cones",
+     "choices": [
+      "Prying apart the scales of cones",
+      "Cracking the hard shells of nuts",
+      "Digging grubs out of rotten wood",
+      "Snipping needles off pine twigs"
+     ],
+     "context": "A crossbill wedges its crossed tips between two scales of a closed pine or spruce cone and twists, levering the scale up so its tongue can lift out the seed beneath. Conifer seeds are its main food; thick, cone-shaped bills crack nuts and hard seeds, but a crossbill's tips work as a lever."
+    },
+    "why": "The stem did not say what the bird eats, and its picture of scissors led to snipping. It now gives the food and the forest, and crossed fingers in place of scissors. Nuts gave way to bark, since a pine seed is a kind of nut to a kid."
+   },
+   {
+    "round": "p2",
+    "from": "d9c9c6ebdb",
+    "was": {
+     "question": "A red crossbill is a finch of the evergreen forests. It lives mostly on the seeds of pines and spruces, and it can get at them even while they are still shut up tight. Its bill looks broken. The tips of the upper and lower halves do not meet, but cross over each other like crossed fingers. What does the bird use the crossed tips for?",
+     "answer": "Prying apart the scales of cones",
+     "choices": [
+      "Prying apart the scales of cones",
+      "Digging grubs out of rotten wood",
+      "Snipping needles off pine twigs",
+      "Stripping the bark from branches"
+     ],
+     "context": "A crossbill pushes its crossed tips between two scales of a closed cone and twists, and the scales are forced apart. Then its tongue lifts out the seed that lies beneath. Many other finches have thick, cone-shaped bills that crack hard seeds, but a crossbill's bill works as a lever."
+    },
+    "why": "some live on hemlock, Douglas-fir"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say where it lives and what it eats: a finch of the northern evergreen woods that lives on seeds. The one picture that the stem gives, scissors, leads to snipping needles; twist or push would be a fairer picture than cut."
+  },
+  "check": {
+   "of": "bf8e6a2d828a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Red_crossbill"
+   ],
+   "fix": [
+    [
+     "It lives mostly on the seeds of pines and spruces, and it can get at them even while they are still shut up tight.",
+     "It lives mostly on the seeds of pines, spruces and their kin, and it can get at the seeds even while they are still shut up tight.",
+     "some live on hemlock, Douglas-fir"
+    ]
+   ]
   }
  }
 }

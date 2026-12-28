@@ -33,78 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Heat, new fields or fewer birds could each be meant. Say what locusts need in order to breed: damp sand for their eggs and fresh green leaves for the hoppers, both of which a desert hardly ever has."
-  }
- },
- "b2332db095": {
-  "first": {
-   "question": "On the mountain heaths of Norway and Sweden, Norway lemmings rise to huge numbers every few years, then crash. Biologists who study these booms find that one season of the year decides whether a peak year comes. Which season?",
-   "answer": "Winter, under the snow",
-   "choices": [
-    "Winter, under the snow",
-    "Spring, as the snow melts",
-    "Summer, in the long days",
-    "Autumn, as the seeds ripen"
-   ],
-   "context": "Lemmings do not hibernate: all winter they live in snug spaces between the ground and the snow, feeding and raising young. Biologists have found that the steep climbs to a peak come from breeding through the winter, and winters of icy, crusted snow are thought to stop a boom."
   },
-  "first_hash": "219f6535d3",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "219f6535d3",
-    "was": {
-     "question": "On the mountain heaths of Norway and Sweden, Norway lemmings rise to huge numbers every few years, then crash. Biologists who study these booms find that one season of the year decides whether a peak year comes. Which season?",
-     "answer": "Winter, under the snow",
-     "choices": [
-      "Winter, under the snow",
-      "Spring, as the snow melts",
-      "Summer, in the long days",
-      "Autumn, as the seeds ripen"
-     ],
-     "context": "Lemmings do not hibernate: all winter they live in snug spaces between the ground and the snow, feeding and raising young. Biologists have found that the steep climbs to a peak come from breeding through the winter, and winters of icy, crusted snow are thought to stop a boom."
-    },
-    "why": "One of four seasons could not be reasoned to, and the answer only raised a why; the stem now tells that the climb comes in winter and asks what the lemmings do under the snow (key changed, same fact)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what the animal is and how it lives through the year: a small, plump rodent, kin of voles, that never sleeps the winter away, stores no food, and can go on having litters in any season so long as it is warm and hidden from foxes and owls. As it stands all four seasons fit, and spring or summer fits best."
-  }
- },
- "33b25a2090": {
-  "first": {
-   "question": "Snowy owls nest on the Arctic tundra and feed their chicks mostly on lemmings, whose numbers rise and crash from year to year. In some winters, large numbers of snowy owls turn up far to the south, some as far as Texas. What usually happened on the tundra the summer before?",
-   "answer": "Lemmings boomed, and owls had many young",
-   "choices": [
-    "Lemmings boomed, and owls had many young",
-    "Lemmings crashed, and owls went hungry",
-    "Wildfires burned, and owls lost their nests",
-    "Snow lingered, and owls could not nest"
-   ],
-   "context": "In a lemming year snowy owls lay big clutches and raise many young, and many of those young owls fly far south the next winter. Studies found the visitors mostly healthy, not starving: the old idea that hunger after a lemming crash drives them south does not fit."
-  },
-  "first_hash": "a0c72f322a",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a0c72f322a",
-    "was": {
-     "question": "Snowy owls nest on the Arctic tundra and feed their chicks mostly on lemmings, whose numbers rise and crash from year to year. In some winters, large numbers of snowy owls turn up far to the south, some as far as Texas. What usually happened on the tundra the summer before?",
-     "answer": "Lemmings boomed, and owls had many young",
-     "choices": [
-      "Lemmings boomed, and owls had many young",
-      "Lemmings crashed, and owls went hungry",
-      "Wildfires burned, and owls lost their nests",
-      "Snow lingered, and owls could not nest"
-     ],
-     "context": "In a lemming year snowy owls lay big clutches and raise many young, and many of those young owls fly far south the next winter. Studies found the visitors mostly healthy, not starving: the old idea that hunger after a lemming crash drives them south does not fit."
-    },
-    "why": "Every clue led to hungry owls; the stem now tells the old belief and the two findings that overturned it (healthy birds, many hatched that summer)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem tells me that lemmings crash and that owls eat them, so hungry owls is the plain reading. Give the fact that settles it: 'Most of the owls that come south are young ones hatched that same summer, and most are in good flesh, not starving.'"
+  "check": {
+   "of": "3a1561c2e659",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.fao.org/locust-watch/resources/frequently-asked-questions-(faqs)-about-locusts/en",
+    "https://grokipedia.com/page/Desert_locust"
+   ]
   }
  },
  "a4a5a11a9f": {
@@ -141,9 +79,159 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say where it lives: the dry grasslands of Africa south of the Sahara, where it is a dread of millet farmers. Without a place, a Java sparrow in the rice or a flock of starlings fits too."
+  },
+  "check": {
+   "of": "5ace388ddf61",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Red-billed_quelea",
+    "https://grokipedia.com/page/Village_weaver",
+    "https://weavers.adu.org.za/pr_sbw.php"
+   ]
   }
  },
- "a63e38ff1a": {
+ "99fba7d826": {
+  "first": {
+   "question": "On the mountain heaths of Norway and Sweden, Norway lemmings rise to huge numbers every few years, then crash. Biologists who study these booms find that one season of the year decides whether a peak year comes. Which season?",
+   "answer": "Winter, under the snow",
+   "choices": [
+    "Winter, under the snow",
+    "Spring, as the snow melts",
+    "Summer, in the long days",
+    "Autumn, as the seeds ripen"
+   ],
+   "context": "Lemmings do not hibernate: all winter they live in snug spaces between the ground and the snow, feeding and raising young. Biologists have found that the steep climbs to a peak come from breeding through the winter, and winters of icy, crusted snow are thought to stop a boom."
+  },
+  "first_hash": "219f6535d3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "219f6535d3",
+    "was": {
+     "question": "On the mountain heaths of Norway and Sweden, Norway lemmings rise to huge numbers every few years, then crash. Biologists who study these booms find that one season of the year decides whether a peak year comes. Which season?",
+     "answer": "Winter, under the snow",
+     "choices": [
+      "Winter, under the snow",
+      "Spring, as the snow melts",
+      "Summer, in the long days",
+      "Autumn, as the seeds ripen"
+     ],
+     "context": "Lemmings do not hibernate: all winter they live in snug spaces between the ground and the snow, feeding and raising young. Biologists have found that the steep climbs to a peak come from breeding through the winter, and winters of icy, crusted snow are thought to stop a boom."
+    },
+    "why": "One of four seasons could not be reasoned to, and the answer only raised a why; the stem now tells that the climb comes in winter and asks what the lemmings do under the snow (key changed, same fact)."
+   },
+   {
+    "round": "p2",
+    "from": "b2332db095",
+    "was": {
+     "question": "The Norway lemming is a small, stout rodent of the cold mountain heaths of Norway and Sweden. Every few years its numbers climb to a huge peak, then crash. Biologists found that the steepest climbs come in winter, when the lemmings live in low, snug spaces under the deep snow. What do they do down there that leads to a peak?",
+     "answer": "They go on raising litters of young",
+     "choices": [
+      "They go on raising litters of young",
+      "They sleep until spring to save strength",
+      "They eat until they double in size",
+      "They crowd into one nest to keep warm"
+     ],
+     "context": "Lemmings do not hibernate. In a good winter they feed on moss and other plants under the snow and raise one litter after another, so there are already a great many of them by spring. The snow shuts out the cold and hides them from hunters. In a winter of thaws and frosts, a crust of ice can seal off the plants, and biologists think that this can stop a boom."
+    },
+    "why": "peaks now irregular in places; stoats hunt under the snow"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the animal is and how it lives through the year: a small, plump rodent, kin of voles, that never sleeps the winter away, stores no food, and can go on having litters in any season so long as it is warm and hidden from foxes and owls. As it stands all four seasons fit, and spring or summer fits best."
+  },
+  "check": {
+   "of": "11b32c27d634",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033251",
+    "https://grokipedia.com/page/Norway_lemming",
+    "https://www.zoology.ubc.ca/~krebs/papers/275.pdf"
+   ],
+   "note": "Stoats and weasels follow lemmings under the snow and are their main winter hunters, and at many places the peaks have failed for years on end.",
+   "fix": [
+    [
+     "Every few years its numbers climb to a huge peak",
+     "Every few years its numbers can climb to a huge peak",
+     "peaks now irregular in places"
+    ],
+    [
+     "hides them from hunters",
+     "hides them from many hunters",
+     "stoats hunt under the snow"
+    ]
+   ]
+  }
+ },
+ "fbd74f35c3": {
+  "first": {
+   "question": "Snowy owls nest on the Arctic tundra and feed their chicks mostly on lemmings, whose numbers rise and crash from year to year. In some winters, large numbers of snowy owls turn up far to the south, some as far as Texas. What usually happened on the tundra the summer before?",
+   "answer": "Lemmings boomed, and owls had many young",
+   "choices": [
+    "Lemmings boomed, and owls had many young",
+    "Lemmings crashed, and owls went hungry",
+    "Wildfires burned, and owls lost their nests",
+    "Snow lingered, and owls could not nest"
+   ],
+   "context": "In a lemming year snowy owls lay big clutches and raise many young, and many of those young owls fly far south the next winter. Studies found the visitors mostly healthy, not starving: the old idea that hunger after a lemming crash drives them south does not fit."
+  },
+  "first_hash": "a0c72f322a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a0c72f322a",
+    "was": {
+     "question": "Snowy owls nest on the Arctic tundra and feed their chicks mostly on lemmings, whose numbers rise and crash from year to year. In some winters, large numbers of snowy owls turn up far to the south, some as far as Texas. What usually happened on the tundra the summer before?",
+     "answer": "Lemmings boomed, and owls had many young",
+     "choices": [
+      "Lemmings boomed, and owls had many young",
+      "Lemmings crashed, and owls went hungry",
+      "Wildfires burned, and owls lost their nests",
+      "Snow lingered, and owls could not nest"
+     ],
+     "context": "In a lemming year snowy owls lay big clutches and raise many young, and many of those young owls fly far south the next winter. Studies found the visitors mostly healthy, not starving: the old idea that hunger after a lemming crash drives them south does not fit."
+    },
+    "why": "Every clue led to hungry owls; the stem now tells the old belief and the two findings that overturned it (healthy birds, many hatched that summer)."
+   },
+   {
+    "round": "p2",
+    "from": "33b25a2090",
+    "was": {
+     "question": "Snowy owls nest on the Arctic tundra and feed their chicks mostly on lemmings, small rodents whose numbers boom and crash. In some winters great numbers of these owls turn up far to the south, a few as far as Texas. People used to think that they were starving. But scientists who studied the visitors found that most were healthy, and that many had hatched only the summer before. What had most likely happened on the tundra that summer?",
+     "answer": "Lemmings boomed, and owls had many young",
+     "choices": [
+      "Lemmings boomed, and owls had many young",
+      "Lemmings crashed, and owls went hungry",
+      "Wildfires burned, and owls lost their nests",
+      "Snow lingered, and owls could not nest"
+     ],
+     "context": "When lemmings are plentiful, snowy owls lay big clutches and raise many young, and the next winter many of those young owls fly far south. Why they leave is not fully understood. One idea is that older, stronger owls hold the best winter hunting grounds in the Arctic, so the young ones have to look elsewhere."
+    },
+    "why": "some go south every winter"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem tells me that lemmings crash and that owls eat them, so hungry owls is the plain reading. Give the fact that settles it: 'Most of the owls that come south are young ones hatched that same summer, and most are in good flesh, not starving.'"
+  },
+  "check": {
+   "of": "a28df3b4bf04",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.projectsnowstorm.org/what-is-an-irruption/",
+    "https://www.audubon.org/magazine/unexpected-baby-boom-bringing-snowy-owls-south-winter",
+    "https://www.allaboutbirds.org/news/snowy-owls-arent-starving-two-canadian-farmers-help-bust-a-pervasive-myth"
+   ]
+  }
+ },
+ "03a5fda208": {
   "first": {
    "question": "Snow geese grew several times more numerous after the 1970s, fattened each winter on grain left in farm fields. Each spring many of them fly north to nest on the salt marshes along Hudson Bay, and much of that marsh is now bare mud. What do the geese do that leaves the mud bare?",
    "answer": "They dig up the roots and eat them",
@@ -172,14 +260,54 @@
      "context": "The geese grub: they dig into the wet ground with their bills and pull out the roots and buried stems of the marsh grasses. Grazed grass grows back from its roots, but grubbed plants cannot. The bare mud turns salty, and other birds that nested there have dwindled too."
     },
     "why": "Cropping every leaf fitted as well; the stem now says that the geese come before any leaf is up and that little grows back where they have fed."
+   },
+   {
+    "round": "p2",
+    "from": "a63e38ff1a",
+    "was": {
+     "question": "Snow geese are big white birds, and many of them nest each spring on the salt marshes along Hudson Bay, in northern Canada. After the 1970s their numbers grew several times over, because they fattened each winter on grain left in farm fields. They reach the marsh in early spring, before the grasses put up any green leaves. The marsh was once lush, but where the geese have fed, much of it is now bare mud, and little grows back. What do the geese do to the marsh?",
+     "answer": "They dig up the roots and eat them",
+     "choices": [
+      "They dig up the roots and eat them",
+      "They trample the plants flat as they nest",
+      "They graze every leaf down to the ground",
+      "They bury the plants under droppings"
+     ],
+     "context": "With no leaves to graze yet, the geese grub: they dig into the wet ground with their bills and pull out the roots and buried stems of the marsh grasses. Grazed grass grows back from its roots, but grubbed plants cannot. The bare mud turns salty, and other birds that nested there have dwindled too."
+    },
+    "why": "main cause, not the only; they graze there in summer"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what the marsh was and what happens after: 'The marsh was once a lawn of grass and sedge, and the geese arrive before any green leaf is up. Where they have fed, nothing sprouts again.' Without that, cropping every leaf to the ground fits as well."
+  },
+  "check": {
+   "of": "39e25ea94dde",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://w3.utm.utoronto.ca/~w3pkota/publications/jappecol1990.html",
+    "https://www.nwf.org/en/Magazines/National-Wildlife/1998/Out-of-Control",
+    "https://mdc.mo.gov/magazines/missouri-conservationist/2024-11/blizzard-geese"
+   ],
+   "note": "In summer the geese also graze the marsh leaves hard, so \"What do the geese do to the marsh?\" half lets in the grazing choice; the old question's ending shuts it out.",
+   "fix": [
+    [
+     "because they fattened each winter",
+     "mostly because they fattened each winter",
+     "main cause, not the only"
+    ],
+    [
+     "What do the geese do to the marsh?",
+     "What do the geese do that leaves the mud bare?",
+     "they graze there in summer"
+    ]
+   ]
   }
  },
- "cf2701c1c5": {
+ "6a7d96ac29": {
   "first": {
    "question": "A Mormon cricket is a big katydid that cannot fly. In boom years, millions of them march together across the sagebrush of the American West in bands up to 10 kilometres long, covering up to 2 kilometres a day. What keeps each cricket marching forward?",
    "answer": "Crickets behind it that try to eat it",
@@ -208,11 +336,56 @@
      "context": "Marching crickets run short of protein and salt, and the richest source around is other crickets, so they bite at the ones in front. A cricket that stops moving is likely to be eaten, so each one keeps going to stay ahead of the crickets behind it."
     },
     "why": "Nothing hinted at danger from behind; the stem now tells what the crickets lack and where the best supply is, and the diving birds are changed for a live choice."
+   },
+   {
+    "round": "p2",
+    "from": "cf2701c1c5",
+    "was": {
+     "question": "A Mormon cricket is a big insect, a kind of katydid, that cannot fly. In boom years millions of them march together across the dry sagebrush country of the American West, as far as 2 kilometres in a day. Scientists found that the marchers were badly short of protein and salt. The plants gave them too little of either, and the best supply around was the body of another cricket. What keeps each cricket marching forward?",
+     "answer": "Crickets behind it that try to eat it",
+     "choices": [
+      "Crickets behind it that try to eat it",
+      "A leader cricket at the front of the band",
+      "The smell of water from a river far ahead",
+      "The pull of a warmer place for the winter"
+     ],
+     "context": "The crickets bite at the ones in front of them, and a cricket that stops moving is likely to be eaten. So each one keeps going, to look for food ahead and to stay clear of the hungry ones behind. The band has no leader. When scientists fed marching crickets plenty of protein, the crickets walked less."
+    },
+    "why": "a Nevada band was not; one study, one place"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the reason that leads to it: 'The plants give them too little protein and salt, and a band soon strips what there is. A cricket's own body is full of both, and one that stops is soon hurt.' Nothing in the stem points to danger from behind; a far-off river in a dry land fits it better."
+  },
+  "check": {
+   "of": "9a19072e9c22",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "One study told as true of the whole species. The lack of protein and salt was found in Idaho in 2005 (Simpson and others 2006). Robert Srygley and Patrick Lorch later tested a band in Nevada, and those crickets chose carbohydrates and \"showed little interest in proteins\". Say where the finding was made, in the stem, the context and the card. The key is right.",
+   "sources": [
+    "https://www.ars.usda.gov/is/pr/2006/060228.htm",
+    "https://sicb.org/?p=26956",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1449662",
+    "https://grokipedia.com/page/Mormon_cricket"
+   ],
+   "fix": [
+    [
+     "Scientists found that the marchers were badly short of protein and salt. The plants gave them too little of either",
+     "Scientists who studied the march in Idaho found that the crickets were badly short of protein and salt. The plants there gave them too little of either",
+     "a Nevada band was not"
+    ],
+    [
+     "When scientists fed marching crickets plenty of protein, the crickets walked less.",
+     "When the scientists gave the Idaho crickets plenty of protein, the crickets walked less.",
+     "one study, one place"
+    ],
+    [
+     "card: Marching crickets run short of protein and salt, and the richest supply nearby is other crickets, so each one bites at the crickets in front.",
+     "Scientists who studied the march in Idaho found the crickets short of protein and salt. The richest supply nearby was other crickets, so each one bit at the crickets in front.",
+     "one study, one place"
+    ]
+   ]
   }
  }
 }

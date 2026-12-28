@@ -1,40 +1,4 @@
 {
- "da18b7a61d": {
-  "first": {
-   "question": "The caribou of the Porcupine herd spend the winter in the mountains of northern Alaska and Canada. Each spring many of them set out and walk hundreds of kilometres north, to the open tundra beside the Arctic Ocean. Why do they go?",
-   "answer": "To give birth to their calves",
-   "choices": [
-    "To give birth to their calves",
-    "To find their mates for the year",
-    "To dig for lichens under the snow",
-    "To find warmer summer weather"
-   ],
-   "context": "The pregnant cows lead the way north and give birth on the open tundra in late May and early June, in the same area year after year, and the bulls follow later in the summer. Caribou mate in the autumn, not the spring."
-  },
-  "first_hash": "836c6c68b8",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "836c6c68b8",
-    "was": {
-     "question": "The caribou of the Porcupine herd spend the winter in the mountains of northern Alaska and Canada. Each spring many of them set out and walk hundreds of kilometres north, to the open tundra beside the Arctic Ocean. Why do they go?",
-     "answer": "To give birth to their calves",
-     "choices": [
-      "To give birth to their calves",
-      "To find their mates for the year",
-      "To dig for lichens under the snow",
-      "To find warmer summer weather"
-     ],
-     "context": "The pregnant cows lead the way north and give birth on the open tundra in late May and early June, in the same area year after year, and the bulls follow later in the summer. Caribou mate in the autumn, not the spring."
-    },
-    "why": "Mating fitted as well, and no reason was given for so long a walk; the stem now says that the females go first, that the males stay away until summer, and what makes the plain safer."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say who goes first and what the coast has: 'The cows lead the way. In the mountains there are many wolves and bears; on the open coast there are few, and fresh green shoots come up in early June.' And say that the herd mates in autumn, or finding mates fits as well."
-  }
- },
  "0c1a9ad9ac": {
   "first": {
    "question": "A black bear mother crawls into a den in a hollow tree in late autumn and sleeps there all winter. When are her cubs born?",
@@ -69,6 +33,93 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Spring fits what is told, and the stem even says that she sleeps all winter. Give the reason that leads to it: 'When she walks out in April, her cubs walk out behind her, already bigger than a kitten and able to climb; a newborn cub is blind and weighs less than a can of soup.'"
+  },
+  "check": {
+   "of": "eed94d37297a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/American_black_bear",
+    "https://animaldiversity.org/accounts/Ursus_americanus/"
+   ]
+  }
+ },
+ "da18b7a61d": {
+  "first": {
+   "question": "The caribou of the Porcupine herd spend the winter in the mountains of northern Alaska and Canada. Each spring many of them set out and walk hundreds of kilometres north, to the open tundra beside the Arctic Ocean. Why do they go?",
+   "answer": "To give birth to their calves",
+   "choices": [
+    "To give birth to their calves",
+    "To find their mates for the year",
+    "To dig for lichens under the snow",
+    "To find warmer summer weather"
+   ],
+   "context": "The pregnant cows lead the way north and give birth on the open tundra in late May and early June, in the same area year after year, and the bulls follow later in the summer. Caribou mate in the autumn, not the spring."
+  },
+  "first_hash": "836c6c68b8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "836c6c68b8",
+    "was": {
+     "question": "The caribou of the Porcupine herd spend the winter in the mountains of northern Alaska and Canada. Each spring many of them set out and walk hundreds of kilometres north, to the open tundra beside the Arctic Ocean. Why do they go?",
+     "answer": "To give birth to their calves",
+     "choices": [
+      "To give birth to their calves",
+      "To find their mates for the year",
+      "To dig for lichens under the snow",
+      "To find warmer summer weather"
+     ],
+     "context": "The pregnant cows lead the way north and give birth on the open tundra in late May and early June, in the same area year after year, and the bulls follow later in the summer. Caribou mate in the autumn, not the spring."
+    },
+    "why": "Mating fitted as well, and no reason was given for so long a walk; the stem now says that the females go first, that the males stay away until summer, and what makes the plain safer."
+   },
+   {
+    "round": "p2",
+    "from": "da18b7a61d",
+    "was": {
+     "question": "The Porcupine herd is a huge group of caribou, the wild reindeer of North America. It spends the winter in the mountains of northern Alaska and Canada. In spring the females set off first and walk hundreds of kilometres to a flat plain beside the Arctic Ocean. Fewer wolves and bears live there than in the mountains. The males do not come until summer. Why do the females go there?",
+     "answer": "To give birth to their calves",
+     "choices": [
+      "To give birth to their calves",
+      "To find their mates for the year",
+      "To dig for lichens under the snow",
+      "To find warmer summer weather"
+     ],
+     "context": "The females, called cows, give birth on the open plain in late May and early June, in the same area year after year. A newborn calf has a better chance there, with fewer wolves and bears about. Fresh plants soon turn green on the plain and feed the mothers while they make milk. Caribou mate in the autumn, not in the spring."
+    },
+    "why": "the place shifts with snowmelt"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who goes first and what the coast has: 'The cows lead the way. In the mountains there are many wolves and bears; on the open coast there are few, and fresh green shoots come up in early June.' And say that the herd mates in autumn, or finding mates fits as well."
+  },
+  "check": {
+   "of": "52d76ccd54a7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pubs.usgs.gov/bsr/2002/0001/report.pdf",
+    "https://www.usgs.gov/publications/spring-phenology-drives-range-shifts-a-migratory-arctic-ungulate-key-implications",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8456794",
+    "https://www.fws.gov/story/caribou-food-thought"
+   ],
+   "note": "The US Geological Survey report of 2002 says that grizzlies, wolves and nesting golden eagles were more abundant in the foothills and mountains than on the coastal plain (wolves with radio collars: 9% on the plain). Read in search results; the report itself would not open.",
+   "fix": [
+    [
+     "in late May and early June, in the same area year after year.",
+     "in late May and early June, though not in the same spot every year.",
+     "the place shifts with snowmelt"
+    ],
+    [
+     "card: They return to the same calving grounds year after year.",
+     "They usually return to the same wide calving grounds, though not to the same spot every year.",
+     "the place shifts with snowmelt"
+    ]
+   ]
   }
  }
 }

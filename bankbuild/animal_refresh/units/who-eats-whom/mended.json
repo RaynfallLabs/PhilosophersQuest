@@ -1,5 +1,5 @@
 {
- "de6bd0ef99": {
+ "7a13f864e1": {
   "first": {
    "question": "A white-tailed deer is a plant-eater that finds its meals in forests, on farms and even in towns. What makes up most of its food?",
    "answer": "Leaves and twigs from bushes",
@@ -28,14 +28,47 @@
      "context": "A white-tailed deer is a browser: it nibbles the tender tips, leaves and twigs of shrubs and trees, the leaves of weeds and wildflowers, and acorns in autumn. Grass is only a small part of its food, unlike a cow's."
     },
     "why": "Farms and towns pointed to grass and nothing spoke against it; the stem now says why a deer cannot live as a cow does and how it feeds, and a live wrong choice replaces grass."
+   },
+   {
+    "round": "p2",
+    "from": "de6bd0ef99",
+    "was": {
+     "question": "A white-tailed deer is a plant-eater of the woods and fields. A cow can live on tough grass, but a deer cannot, because its gut is smaller and simpler. With its narrow mouth it picks out tender tips, one at a time. What makes up most of its food?",
+     "answer": "Leaves and twigs from bushes",
+     "choices": [
+      "Leaves and twigs from bushes",
+      "Water plants from ponds",
+      "Moss and lichens from rocks",
+      "Roots dug up from the soil"
+     ],
+     "context": "A deer is a browser: it nibbles the leaves and young twigs of bushes and trees, along with weeds, wildflowers and, in autumn, acorns. It eats a little grass too, mostly in spring. Its food passes through its body quickly, so a deer needs plants that are easy to digest."
+    },
+    "why": "browse is 46%, not most"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Farms and towns make every reader think of fields and lawns, and nothing speaks against grass. Say how it feeds: 'Unlike a cow, it cannot live on tough grass; its narrow mouth nips off soft pieces one at a time, often at the height of its head.'"
+  },
+  "check": {
+   "of": "4c3645b0fd3d",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "'Most of its food' is too strong. Averaged over the deer's whole range and all seasons, browse (leaves and twigs of bushes and trees) is about 46% of the diet, wildflowers and weeds 24%, acorns and fruit 11%. Browse is the biggest part, not more than half. Ask instead: 'Which of these does it eat the most of?' The key and the other three choices then stand.",
+   "sources": [
+    "https://deerassociation.com/what-do-deer-eat/",
+    "https://msudeer.msstate.edu/deer-diet.php"
+   ],
+   "fix": [
+    [
+     "What makes up most of its food?",
+     "Which of these does it eat the most of?",
+     "browse is 46%, not most"
+    ]
+   ]
   }
  },
- "42c1d61a10": {
+ "164277ac2f": {
   "first": {
    "question": "A honey badger trots across the Kalahari Desert, looking for its next meal. What makes up most of its food?",
    "answer": "Mice and lizards from their burrows",
@@ -64,11 +97,71 @@
      "context": "Honey badgers in the Kalahari live mostly on rodents, lizards and scorpions that they dig out of their burrows, and they kill snakes as deadly as cobras. Honey and bee grubs make up only a small part of their food, along with some berries and roots."
     },
     "why": "The name said honey and nothing spoke against it; the stem now tells that surprise and gives the nose and the digging claws that lead to the burrows."
+   },
+   {
+    "round": "p2",
+    "from": "42c1d61a10",
+    "was": {
+     "question": "A honey badger is a small, sturdy hunter of Africa. It raids a wild bees' nest when it can, but in the Kalahari Desert it eats little honey. It finds its prey by smell, and it has long, strong claws for digging. What makes up most of its food there?",
+     "answer": "Mice and lizards from their burrows",
+     "choices": [
+      "Mice and lizards from their burrows",
+      "Young antelope chased over the sand",
+      "Berries and roots of desert plants",
+      "Meat left over from lions' kills"
+     ],
+     "context": "In the Kalahari, honey badgers live mostly on rodents, lizards and scorpions, and they dig nearly all of them out of the ground. They also kill big snakes, even cobras. Their name comes from their raids on bees' nests, where they eat the young bees as well as the honey."
+    },
+    "why": "most by count, not weight; it lives in Asia too; says which continent; snakes are half by weight; 'Their' would now mean snakes"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The name says honey and nothing in the stem speaks against it. Say that it has long digging claws and a keen nose, and that bees' nests are few and far apart in the desert, though it will raid one when it can."
+  },
+  "check": {
+   "of": "5ceada2180ad",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "Mice and small lizards are what it catches most OFTEN (over 70% of the prey counted in every season), but they are not most of its food: Begg and others (2003, Journal of Zoology 260, tables 4 and 6) found them only about 15 to 17% of the weight eaten, while big snakes (cobras, mole snakes, puff adders) were about half. Ask 'What does it eat most often in that desert?' and mend the context and the card to match. That it eats little honey there is right.",
+   "sources": [
+    "https://biblioteca.biofund.org.mz/wp-content/uploads/2021/03/1616145686-Sexual and Seasonal variation in the diet and foraging behaviour of a sexually dimorphic carnivore, the honey badger (Mellivora capensis).pdf",
+    "https://koedoe.co.za/index.php/koedoe/article/view/595",
+    "https://ielc.libguides.com/sdzg/factsheets/ratel/diet",
+    "https://en.wikipedia.org/wiki/Honey_badger"
+   ],
+   "fix": [
+    [
+     "What makes up most of its food there?",
+     "What does it eat most often in that desert?",
+     "most by count, not weight"
+    ],
+    [
+     "a small, sturdy hunter of Africa.",
+     "a small, sturdy hunter of Africa and southern Asia.",
+     "it lives in Asia too"
+    ],
+    [
+     "but in the Kalahari Desert it eats little honey",
+     "but in Africa's Kalahari Desert it eats little honey",
+     "says which continent"
+    ],
+    [
+     "In the Kalahari, honey badgers live mostly on rodents, lizards and scorpions, and they dig nearly all of them out of the ground. They also kill big snakes, even cobras.",
+     "In the Kalahari, the animals that honey badgers catch most often are gerbils, mice and small lizards, and they dig most of them out of the ground. They catch big snakes less often, even cobras, but one snake is a far bigger meal than a mouse.",
+     "snakes are half by weight"
+    ],
+    [
+     "Their name comes from their raids on bees' nests, where they eat the young bees as well as the honey.",
+     "The honey badger's name comes from its raids on bees' nests, where it eats the young bees as well as the honey.",
+     "'Their' would now mean snakes"
+    ],
+    [
+     "card: In the Kalahari Desert a honey badger lives mostly on mice and lizards, along with scorpions, and it digs nearly all of them out of their burrows.",
+     "In the Kalahari Desert the animals that a honey badger catches most often are mice and lizards, and it digs most of them out of their burrows.",
+     "most by count, not weight"
+    ]
+   ]
   }
  },
  "a0225d48a5": {
@@ -100,11 +193,45 @@
      "context": "Spotted hyenas are skilled hunters that run down wildebeest, zebras and gazelles, and in places like the Serengeti they kill most of what they eat. They scavenge too, but the picture of the hyena as a mere eater of leftovers is wrong. It is the hyena's small cousin, the aardwolf, that lives on termites."
     },
     "why": "Leftovers and dead animals fitted as well as hunting; the stem now tells the common belief and that it is wrong, and gives the running and the clan that lead to the answer."
+   },
+   {
+    "round": "p2",
+    "from": "a0225d48a5",
+    "was": {
+     "question": "Many people think that spotted hyenas live on whatever is already dead, such as a lion's leftovers. On the Serengeti, a great plain in East Africa, that is mostly wrong. A hyena there can run fast for several kilometres, and it lives in a large group that can work as a team. What makes up most of its food?",
+     "answer": "Herd animals it hunts and kills",
+     "choices": [
+      "Herd animals it hunts and kills",
+      "Mice and rats it digs from holes",
+      "Eggs it takes from ostrich nests",
+      "Termites it licks up at night"
+     ],
+     "context": "Spotted hyenas are skilled hunters that run down wildebeest, zebras and gazelles, alone or in groups. Scientists who studied the hyenas of the Serengeti in the 1960s found that they hunt about as much as lions do. Hyenas eat dead animals when they find them, but most of their food there comes from their own kills. It is the hyena's small cousin, the aardwolf, that lives on termites."
+    },
+    "why": "it was Hans Kruuk alone"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Tell what people believed and how it was checked: for a long time hyenas were thought to live on what others left; then a scientist followed the clans night after night and wrote down every meal. What did he learn about where most of their food comes from?"
+  },
+  "check": {
+   "of": "fc12c04d91b1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/science/article/looking-nature-in-the-mouth",
+    "https://en.wikipedia.org/wiki/Spotted_hyena"
+   ],
+   "note": "Kruuk put scavenging at about a third of what Serengeti hyenas ate, so most was hunted.",
+   "fix": [
+    [
+     "Scientists who studied the hyenas of the Serengeti in the 1960s found that they hunt",
+     "A scientist who studied the hyenas of the Serengeti in the 1960s found that they hunt",
+     "it was Hans Kruuk alone"
+    ]
+   ]
   }
  }
 }

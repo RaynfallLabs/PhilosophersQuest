@@ -33,42 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Books teach that bees do a round dance for near food, and the stem calls one field nearer without saying that 500 metres is well past that. Say that both groups do the waggle dance, running straight and shaking, or change the round-dance choice."
-  }
- },
- "093156960d": {
-  "first": {
-   "question": "Robert Seyfarth and Dorothy Cheney recorded the alarm calls of wild vervet monkeys in Kenya. Later, with no predator anywhere near, they played a recorded leopard alarm to a group of the monkeys from a hidden loudspeaker. What did the monkeys on the ground do?",
-   "answer": "Ran up into the trees",
-   "choices": [
-    "Ran up into the trees",
-    "Looked up at the sky",
-    "Peered down at the grass",
-    "Froze where they stood"
-   ],
-   "context": "Vervets give different alarm calls for leopards, eagles and snakes: a leopard alarm sends them into the trees, an eagle alarm makes them look up, and a snake alarm makes them look down at the ground. Because no leopard was there, the playback showed that the call alone told the monkeys which danger to escape."
   },
-  "first_hash": "f9a13d35ad",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f9a13d35ad",
-    "was": {
-     "question": "Robert Seyfarth and Dorothy Cheney recorded the alarm calls of wild vervet monkeys in Kenya. Later, with no predator anywhere near, they played a recorded leopard alarm to a group of the monkeys from a hidden loudspeaker. What did the monkeys on the ground do?",
-     "answer": "Ran up into the trees",
-     "choices": [
-      "Ran up into the trees",
-      "Looked up at the sky",
-      "Peered down at the grass",
-      "Froze where they stood"
-     ],
-     "context": "Vervets give different alarm calls for leopards, eagles and snakes: a leopard alarm sends them into the trees, an eagle alarm makes them look up, and a snake alarm makes them look down at the ground. Because no leopard was there, the playback showed that the call alone told the monkeys which danger to escape."
-    },
-    "why": "The stem never said that each hunter has its own call or how a leopard hunts; both are now told, a hiding place that suits an eagle replaces 'froze', and the context says why a tree helps against a cat that climbs."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that vervets give a different alarm for a leopard, an eagle and a snake, that a leopard ambushes on the ground, and that a light monkey can go out on thin branches where it cannot follow."
+  "check": {
+   "of": "767492ae13e8",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://content.ces.ncsu.edu/honey-bee-dance-language",
+    "https://grokipedia.com/page/Waggle_dance"
+   ]
   }
  },
  "2112efc58a": {
@@ -105,6 +79,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that he took them as nestlings, before they had learned any song, and played the recordings in their first weeks, when a young sparrow listens and learns. Then the home dialect and the blend are fair tests of inborn against learned; now they may simply have heard it."
+  },
+  "check": {
+   "of": "6f2834269021",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.scilit.com/publications/26053b992e648e6720302fcf718ad9c0"
+   ]
   }
  },
  "c9e8398848": {
@@ -141,9 +124,87 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Too high fits as well as too low. Say what made her look: 'Standing beside the elephants, Payne had felt a throbbing in the air, like the feeling near the biggest pipes of a church organ.' And say how the calls came to light: that the tapes were played much faster than they were recorded, or drawn as a picture by a machine."
+  },
+  "check": {
+   "of": "202cd2b75d9a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.kpbs.org/news/2015/08/19/to-decode-elephant-conversation-you-must-feel-the"
+   ]
   }
  },
- "591182102f": {
+ "093156960d": {
+  "first": {
+   "question": "Robert Seyfarth and Dorothy Cheney recorded the alarm calls of wild vervet monkeys in Kenya. Later, with no predator anywhere near, they played a recorded leopard alarm to a group of the monkeys from a hidden loudspeaker. What did the monkeys on the ground do?",
+   "answer": "Ran up into the trees",
+   "choices": [
+    "Ran up into the trees",
+    "Looked up at the sky",
+    "Peered down at the grass",
+    "Froze where they stood"
+   ],
+   "context": "Vervets give different alarm calls for leopards, eagles and snakes: a leopard alarm sends them into the trees, an eagle alarm makes them look up, and a snake alarm makes them look down at the ground. Because no leopard was there, the playback showed that the call alone told the monkeys which danger to escape."
+  },
+  "first_hash": "f9a13d35ad",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f9a13d35ad",
+    "was": {
+     "question": "Robert Seyfarth and Dorothy Cheney recorded the alarm calls of wild vervet monkeys in Kenya. Later, with no predator anywhere near, they played a recorded leopard alarm to a group of the monkeys from a hidden loudspeaker. What did the monkeys on the ground do?",
+     "answer": "Ran up into the trees",
+     "choices": [
+      "Ran up into the trees",
+      "Looked up at the sky",
+      "Peered down at the grass",
+      "Froze where they stood"
+     ],
+     "context": "Vervets give different alarm calls for leopards, eagles and snakes: a leopard alarm sends them into the trees, an eagle alarm makes them look up, and a snake alarm makes them look down at the ground. Because no leopard was there, the playback showed that the call alone told the monkeys which danger to escape."
+    },
+    "why": "The stem never said that each hunter has its own call or how a leopard hunts; both are now told, a hiding place that suits an eagle replaces 'froze', and the context says why a tree helps against a cat that climbs."
+   },
+   {
+    "round": "p2",
+    "from": "093156960d",
+    "was": {
+     "question": "Vervet monkeys of the African savanna have one alarm call for leopards, another for eagles and another for snakes. A leopard hides in the bushes and springs out at them. Robert Seyfarth and Dorothy Cheney recorded the calls of wild vervets in Kenya. Later, with no hunter anywhere near, they played the leopard alarm from a hidden loudspeaker to monkeys on the ground. What did the monkeys do?",
+     "answer": "Ran up into the trees",
+     "choices": [
+      "Ran up into the trees",
+      "Looked up at the sky",
+      "Peered down at the grass",
+      "Hid in the nearest bushes"
+     ],
+     "context": "A leopard can climb too, but from up in a tree the monkeys can keep it in view, and it can no longer take them by surprise. An eagle alarm makes vervets look up or dash into the bushes, and a snake alarm makes them look down at the ground. No leopard was there, so the call alone told the monkeys which danger to escape."
+    },
+    "why": "Leopards surprise vervets in trees"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that vervets give a different alarm for a leopard, an eagle and a snake, that a leopard ambushes on the ground, and that a light monkey can go out on thin branches where it cannot follow."
+  },
+  "check": {
+   "of": "5dc74e47781d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Vervets do race up a tree for a safe view, but Isbell also tells of leopards taking them from their sleeping trees at night, so 'can no longer take them by surprise' is too strong.",
+   "sources": [
+    "https://laisbell.faculty.ucdavis.edu/wp-content/uploads/sites/741/2022/04/isbell_1994_nat_hist.pdf"
+   ],
+   "fix": [
+    [
+     "from up in a tree the monkeys can keep it in view, and it can no longer take them by surprise.",
+     "it hunts by surprise, and from up in a tree the monkeys can keep it in view.",
+     "Leopards surprise vervets in trees"
+    ]
+   ]
+  }
+ },
+ "58f870b36a": {
   "first": {
    "question": "Con Slobodchikoff's team had three women of the same size take turns walking through a colony of Gunnison's prairie dogs near Flagstaff, Arizona. Between walks, each woman changed just one thing, and the prairie dogs' alarm calls changed with it. What did she change?",
    "answer": "The colour of her shirt",
@@ -172,14 +233,62 @@
      "context": "Each woman walked through in a blue, a green and a yellow shirt in turn, and the calls for blue and yellow came out clearly different, so a prairie dog's alarm seems to carry a label for an intruder's colour. Keeping the women's size the same and changing one thing at a time let the team tell what the calls were describing."
     },
     "why": "A hat or a scent fitted as well as a shirt; the stem now tells the shirts and the calls, says what was kept the same, and asks what the green and yellow result showed."
+   },
+   {
+    "round": "p2",
+    "from": "591182102f",
+    "was": {
+     "question": "Gunnison's prairie dogs bark an alarm when a person walks into their colony. Con Slobodchikoff's team wanted to know whether the alarm changes with what the walker looks like. Near Flagstaff, Arizona, three women of about the same size walked through a colony again and again, always in blue jeans and sunglasses. Each took turns in a blue, a green and a yellow T-shirt. Whoever wore them, blue shirts and yellow shirts drew clearly different calls. But green and yellow shirts drew calls that were much the same. What did the team think this showed about prairie dogs?",
+     "answer": "They can hardly tell green from yellow",
+     "choices": [
+      "They can hardly tell green from yellow",
+      "They are more afraid of green than of yellow",
+      "They give the same call for every colour",
+      "They know a walker by her face, not her shirt"
+     ],
+     "context": "A prairie dog's eyes pick out blue and yellow well, but green and yellow look much alike to it. So its alarm seems to carry a label for the colour that it sees, and not only a warning. In an earlier test each of four people had worn one colour, and nobody could be sure whether the calls told of the shirt or of the person. This time every woman wore every shirt, so the difference had to come from the shirts."
+    },
+    "why": "Only 55% were told apart; The paper says 'more difficult'"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "A hat or a scent fits as well as a shirt. Say what the team wanted to know, whether the calls tell what a walker looks like, and rule the others out: each wore the same jeans, boots and no hat every time, and walked at the same pace; or ask what the change in the calls showed."
+  },
+  "check": {
+   "of": "b2ae613f266a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The paper has the calls sorted rightly by shirt 54.9% of the time (33% by chance), so 'clearly' says too much; and it says only that prairie dogs have 'a more difficult time discriminating' green from yellow.",
+   "sources": [
+    "https://jan.ucc.nau.edu/~shuster/shustercourses/BIO%20666/Documents/Slobochikoff/SlobodchikoffPasekaVerdolin2009.pdf"
+   ],
+   "fix": [
+    [
+     "drew clearly different calls",
+     "drew different calls",
+     "Only 55% were told apart"
+    ],
+    [
+     "They can hardly tell green from yellow",
+     "They have trouble telling green from yellow",
+     "The paper says 'more difficult'"
+    ],
+    [
+     "card: came out clearly different",
+     "came out different",
+     "Only 55% were told apart"
+    ],
+    [
+     "card: a prairie dog's eyes can hardly tell green from yellow",
+     "a prairie dog's eyes have trouble telling green from yellow",
+     "The paper says 'more difficult'"
+    ]
+   ]
   }
  },
- "d984ad864e": {
+ "fd08a2d002": {
   "first": {
    "question": "Fred Harrington and L. David Mech played or imitated the howls of a strange wolf near wild wolves in the forests of northeastern Minnesota, then noted which wolves howled back. Which wolves answered most often?",
    "answer": "Packs at a fresh kill or with their pups",
@@ -208,11 +317,55 @@
      "context": "Wolves with food or pups to guard answered most and then held their ground, while wolves that kept silent usually slipped away; big packs answered more than small ones, and lone wolves seldom answered at all. A pack's answer tells a stranger the place is taken, so rival packs can keep apart without a fight. Wolves do not, as the old picture has it, howl at the Moon."
     },
     "why": "Nothing said why a wolf would answer or what it risked, so a lonely wolf fitted; the stem now tells what an answer says and risks, and that those who answered stood their ground."
+   },
+   {
+    "round": "p2",
+    "from": "d984ad864e",
+    "was": {
+     "question": "A pack of wolves that hears a strange wolf howl can howl back. That tells the stranger that this place is taken, but it also gives away where the pack is, and a fight between wolves can kill. Fred Harrington and L. David Mech played or imitated a stranger's howls in the forests of northeastern Minnesota. Many wolves kept silent, and most of those slipped away. The ones that howled back mostly stood their ground. Which wolves answered most often?",
+     "answer": "Packs at a fresh kill or with their pups",
+     "choices": [
+      "Packs at a fresh kill or with their pups",
+      "Packs on the move from hunt to hunt",
+      "Small packs with only a few wolves",
+      "Lone wolves with no pack of their own"
+     ],
+     "context": "Meat still to be eaten and pups to protect are hard to leave behind, so for these packs the risk of a fight was worth taking. Big packs answered more than small ones, and lone wolves seldom answered at all. When packs howl to say where they are, rivals can keep apart without a fight."
+    },
+    "why": "The abstract says 'human howls'; Only about a third left"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what a howl back does: it tells the stranger that this ground is held, but it also gives away where the wolves are and may bring a fight, so many wolves kept quiet or slipped away. Then I can reason to who would stand and answer; as told, a lonely wolf looking for company fits as well."
+  },
+  "check": {
+   "of": "f5dc28cf41f8",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The key is right, but the stem says that most of the silent wolves slipped away, and the figures reported from the study say that most of them stayed: a summary of the paper gives 69% of silent wolves staying put against 89% of those that replied, and a later Canadian Journal of Zoology paper has the silent ones retreating 34% of the time. (The abstract says only that they 'retreated if they remained silent'; I could not open the paper's own tables.) Say that the silent ones slipped away more often than the ones that howled back, which is true either way. The abstract also says 'human howls', so nothing was played; the card has that slip too.",
+   "sources": [
+    "https://www.usgs.gov/publications/wolf-howling-and-its-role-territory-maintenance",
+    "https://cdnsciencepub.com/doi/full/10.1139/cjz-2016-0191",
+    "https://originalwisdom.com/wp-content/uploads/bsk-pdf-manager/2019/04/Harrington-and-Mech_1979_Wolf-Howling-and-Its-Role-in-Territory-Maintenance.pdf"
+   ],
+   "fix": [
+    [
+     "played or imitated a stranger's howls",
+     "imitated a stranger's howls",
+     "The abstract says 'human howls'"
+    ],
+    [
+     "Many wolves kept silent, and most of those slipped away. The ones that howled back mostly stood their ground.",
+     "Many wolves kept silent, and these slipped away more often than the ones that howled back, which mostly stood their ground.",
+     "Only about a third left"
+    ],
+    [
+     "card: played a strange wolf's howls near wild packs",
+     "imitated a strange wolf's howls near wild packs",
+     "The abstract says 'human howls'"
+    ]
+   ]
   }
  }
 }

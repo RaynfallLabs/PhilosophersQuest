@@ -28,11 +28,49 @@
      "context": "Turtles are reptiles: their skin is dry and scaly, and every turtle, even one that lives in water, lays its eggs in a nest on land. Living both in water and on land does not make an animal an amphibian."
     },
     "why": "The only clue pointed at amphibians; the stem now gives the scales and the nest on land that settle it."
+   },
+   {
+    "round": "p2",
+    "from": "1b4cb7a5e6",
+    "was": {
+     "question": "A painted turtle swims in a pond, then climbs out to rest on a log in the sun. Because it lives both in the water and on land, some people put it in the wrong group. But its skin is scaly, and a mother turtle digs a nest on land for her eggs. Which group of animals does a turtle really belong to?",
+     "answer": "Reptiles",
+     "choices": [
+      "Reptiles",
+      "Amphibians",
+      "Fish",
+      "Mammals"
+     ],
+     "context": "Turtles are reptiles, like lizards, snakes and crocodiles, and reptiles have scaly skin. Every turtle, even one that spends its days in a pond, lays its eggs on land. Most amphibians, such as frogs, lay soft eggs in water. Living in both places does not make an animal an amphibian."
+    },
+    "why": "One Australian turtle nests underwater"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "The only clue points at the wrong choice. Add what decides it: its skin is dry and scaly, it breathes with lungs from the day it hatches, and the mother climbs out to bury eggs with shells in the soil. Then say that many people would guess wrongly and ask for the group."
+  },
+  "check": {
+   "of": "80427a54ab04",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The stem and the key are right, but the context says that every turtle lays its eggs on land, and that is false. Australia's northern snake-necked turtle digs its nest under shallow water in flooded billabongs (Kennett and others, 1993; radio-tracked females). Say 'Nearly every kind of turtle'. The card has the same slip.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Northern_snake-necked_turtle",
+    "https://publish.csiro.au/zo/ZO9930047"
+   ],
+   "fix": [
+    [
+     "Every turtle, even one that spends its days in a pond, lays its eggs on land.",
+     "Nearly every kind of turtle, even one that spends its days in a pond, lays its eggs on land.",
+     "One Australian turtle nests underwater"
+    ],
+    [
+     "card: Every turtle, even one that lives in water, lays its eggs in a nest on land.",
+     "Nearly every kind of turtle, even one that lives in water, lays its eggs in a nest on land.",
+     "One Australian turtle nests underwater"
+    ]
+   ]
   }
  }
 }

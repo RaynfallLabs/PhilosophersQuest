@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Fish kept in his stomach fits just as well, as parent birds often bring food up. Say that the father has eaten nothing since he left the sea about four months before, that his stomach is empty and he lives on his fat, and that he cannot leave the chick."
+  },
+  "check": {
+   "of": "6934de369a47",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Emperor_penguin",
+    "https://cordis.europa.eu/article/id/19765-male-penguins-suppress-stomach-bacteria-to-conserve-food-for-chicks"
+   ]
   }
  },
  "cdd41bad7c": {
@@ -69,6 +79,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "'Shelters them, and gives them nothing else' could be true of any pouch, as each egg has its own yolk. Say what the team saw change: the pouch wall grows thin and fills with new blood vessels as the embryos grow."
+  },
+  "check": {
+   "of": "1cdb1e399c16",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sydney.edu.au/news-opinion/news/2021/09/20/pregnant-male-seahorses-support-growing-babies-by-forming-placen.html",
+    "https://www.sydney.edu.au/news-opinion/news/2020/07/12/male-seahorses-transport-nutrients-to-embryos-research.html"
+   ]
   }
  },
  "b429467e46": {
@@ -105,114 +125,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'Tiny food she sieves from the water she breathes' fits all that is said, and so does food from her mate. Say that the male leaves her once the eggs are laid, that whatever she swallowed might carry her young down with it, and that she is thinner at the end of the two weeks."
-  }
- },
- "c5522d8885": {
-  "first": {
-   "question": "A male Darwin's frog guards a clutch of eggs on the damp floor of a forest in southern Chile for about three weeks. When the young begin to wriggle inside the eggs, he takes them up and carries them with him for the next six to eight weeks. Where does he keep them?",
-   "answer": "Inside his vocal sac",
-   "choices": [
-    "Inside his vocal sac",
-    "Inside his stomach",
-    "Inside pouches on his hips",
-    "Inside pockets in his back"
-   ],
-   "context": "The tadpoles grow in the stretchy sac he calls with, living on their yolk and on fluid from the sac's lining, until little froglets hop out of his mouth. A pouched frog father in Australia carries his tadpoles in pouches by his hips, and the gastric-brooding frogs, now extinct, raised theirs in the mother's stomach."
   },
-  "first_hash": "83c5e72cd4",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "83c5e72cd4",
-    "was": {
-     "question": "A male Darwin's frog guards a clutch of eggs on the damp floor of a forest in southern Chile for about three weeks. When the young begin to wriggle inside the eggs, he takes them up and carries them with him for the next six to eight weeks. Where does he keep them?",
-     "answer": "Inside his vocal sac",
-     "choices": [
-      "Inside his vocal sac",
-      "Inside his stomach",
-      "Inside pouches on his hips",
-      "Inside pockets in his back"
-     ],
-     "context": "The tadpoles grow in the stretchy sac he calls with, living on their yolk and on fluid from the sac's lining, until little froglets hop out of his mouth. A pouched frog father in Australia carries his tadpoles in pouches by his hips, and the gastric-brooding frogs, now extinct, raised theirs in the mother's stomach."
-    },
-    "why": "All four choices were places where some real frog carries its young: the stem now says that he takes them in by the mouth and goes on breathing and hunting, which rules out the stomach, the lungs and the tongue, and the two outside places give way."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four are places where some real frog or toad carries its young, and nothing in the stem settles which is his. Say how he takes them up (he snaps them into his mouth, but does not swallow) and that a female could not do it, for she has no such part."
-  }
- },
- "d5efc5de86": {
-  "first": {
-   "question": "A pair of common Surinam toads mates in a South American swamp, flipping over and over in loops through the water, and the male presses each egg onto the female's back. Her skin swells round the eggs until each one sinks into a little pocket of its own. Months later, what comes out of the pockets?",
-   "answer": "Tiny toads, fully formed",
-   "choices": [
-    "Tiny toads, fully formed",
-    "Tadpoles with long tails",
-    "Tadpoles with budding legs",
-    "Toadlets with tails still on"
-   ],
-   "context": "The young go through the whole tadpole stage inside the pockets, even growing and then losing a tail, and push out as tailless toadlets about 2 centimetres long, twelve to twenty weeks after the eggs sank in. Afterwards the mother sheds the thin, worn layer of skin from her back."
-  },
-  "first_hash": "13dd7a3c3b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "13dd7a3c3b",
-    "was": {
-     "question": "A pair of common Surinam toads mates in a South American swamp, flipping over and over in loops through the water, and the male presses each egg onto the female's back. Her skin swells round the eggs until each one sinks into a little pocket of its own. Months later, what comes out of the pockets?",
-     "answer": "Tiny toads, fully formed",
-     "choices": [
-      "Tiny toads, fully formed",
-      "Tadpoles with long tails",
-      "Tadpoles with budding legs",
-      "Toadlets with tails still on"
-     ],
-     "context": "The young go through the whole tadpole stage inside the pockets, even growing and then losing a tail, and push out as tailless toadlets about 2 centimetres long, twelve to twenty weeks after the eggs sank in. Afterwards the mother sheds the thin, worn layer of skin from her back."
-    },
-    "why": "Only 'months later' leaned away from tadpoles, and a toadlet with a tail could not be told from the key: an ordinary toad's two months are now set beside this one's three to five, the young breathe air and hunt at once, and the tailed toadlet is replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Only 'months later' leans away from tadpoles, and 'toadlets with tails still on' cannot be told from the key. Say that most toads hatch as tadpoles and grow up in open water among hunting fish, and that nobody ever sees a tadpole of this toad swimming free."
-  }
- },
- "862f57488c": {
-  "first": {
-   "question": "A female Boulengerula taitana, a legless, burrowing caecilian of the Taita Hills in Kenya, stays with her eggs in a nest in the soil, and her young hatch with a special set of teeth. Alexander Kupfer's team filmed mothers with their newly hatched broods. What did the young feed on?",
-   "answer": "Strips peeled from her outer skin",
-   "choices": [
-    "Strips peeled from her outer skin",
-    "Earthworms she drags into the nest",
-    "Spare eggs she lays for them to eat",
-    "The weakest of their brothers and sisters"
-   ],
-   "context": "A brooding mother's outer skin grows up to twice as thick and full of fat, and the young lift and peel it off with their teeth; in the week after hatching she loses about a seventh of her weight. In 2024 another caecilian, in Brazil, was found to feed its young a fatty, milk-like fluid from its vent as well."
-  },
-  "first_hash": "5425957560",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5425957560",
-    "was": {
-     "question": "A female Boulengerula taitana, a legless, burrowing caecilian of the Taita Hills in Kenya, stays with her eggs in a nest in the soil, and her young hatch with a special set of teeth. Alexander Kupfer's team filmed mothers with their newly hatched broods. What did the young feed on?",
-     "answer": "Strips peeled from her outer skin",
-     "choices": [
-      "Strips peeled from her outer skin",
-      "Earthworms she drags into the nest",
-      "Spare eggs she lays for them to eat",
-      "The weakest of their brothers and sisters"
-     ],
-     "context": "A brooding mother's outer skin grows up to twice as thick and full of fat, and the young lift and peel it off with their teeth; in the week after hatching she loses about a seventh of her weight. In 2024 another caecilian, in Brazil, was found to feed its young a fatty, milk-like fluid from its vent as well."
-    },
-    "why": "Worms, spare eggs and weak brothers all suited 'a special set of teeth', and the answer only raised how skin can feed anyone: the skin-eating is now told and the question asks what made it good food. Key changed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Worms, spare eggs or weak brothers would all suit 'a special set of teeth'. Say that a caecilian is an amphibian, that the young ones' teeth are shaped like tiny scrapers, and that while she guards her eggs the mother grows pale and is swollen with fat."
+  "check": {
+   "of": "481d26efb287",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/animals/article/these-mom-fish-cannibalize-their-babies",
+    "https://www.the-scientist.com/the-complex-lives-of-cichlid-fish-parents-73455",
+    "https://micropublication.org/static/pdf/micropub-biology-001352.pdf"
+   ]
   }
  },
  "298582b4e4": {
@@ -249,6 +172,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Three of the four choices fit, and the split between spiders and snakes is a guess. Say that grown frogs carry poison in their skin and that the mother may pass it on in her eggs, then tell what the snakes did and ask what the spiders did; or tell both results and ask what the eggs must have given the tadpoles."
+  },
+  "check": {
+   "of": "f818ff445ec8",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4046375",
+    "https://profiles.wustl.edu/en/publications/maternally-derived-chemical-defences-are-an-effective-deterrent-a/",
+    "https://en.wikipedia.org/wiki/Oophaga_pumilio"
+   ]
   }
  },
  "eff529083f": {
@@ -285,9 +219,229 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The key is a number, and nothing settles four and a half years against one and a half or seven and a half. Say that she lived in water near freezing and ate nothing they could see, and ask why her eggs took so many times longer to grow; or make the choices so far apart that the reason settles them."
+  },
+  "check": {
+   "of": "17e8abe61358",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.mbari.org/deep-sea-octopus-broods-eggs-for-over-four-years-longer-than-any-known-animal/",
+    "https://www.nationalgeographic.com/science/article/octopus-cares-for-her-eggs-for-53-months-then-dies"
+   ]
   }
  },
- "d0100c401a": {
+ "c5522d8885": {
+  "first": {
+   "question": "A male Darwin's frog guards a clutch of eggs on the damp floor of a forest in southern Chile for about three weeks. When the young begin to wriggle inside the eggs, he takes them up and carries them with him for the next six to eight weeks. Where does he keep them?",
+   "answer": "Inside his vocal sac",
+   "choices": [
+    "Inside his vocal sac",
+    "Inside his stomach",
+    "Inside pouches on his hips",
+    "Inside pockets in his back"
+   ],
+   "context": "The tadpoles grow in the stretchy sac he calls with, living on their yolk and on fluid from the sac's lining, until little froglets hop out of his mouth. A pouched frog father in Australia carries his tadpoles in pouches by his hips, and the gastric-brooding frogs, now extinct, raised theirs in the mother's stomach."
+  },
+  "first_hash": "83c5e72cd4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "83c5e72cd4",
+    "was": {
+     "question": "A male Darwin's frog guards a clutch of eggs on the damp floor of a forest in southern Chile for about three weeks. When the young begin to wriggle inside the eggs, he takes them up and carries them with him for the next six to eight weeks. Where does he keep them?",
+     "answer": "Inside his vocal sac",
+     "choices": [
+      "Inside his vocal sac",
+      "Inside his stomach",
+      "Inside pouches on his hips",
+      "Inside pockets in his back"
+     ],
+     "context": "The tadpoles grow in the stretchy sac he calls with, living on their yolk and on fluid from the sac's lining, until little froglets hop out of his mouth. A pouched frog father in Australia carries his tadpoles in pouches by his hips, and the gastric-brooding frogs, now extinct, raised theirs in the mother's stomach."
+    },
+    "why": "All four choices were places where some real frog carries its young: the stem now says that he takes them in by the mouth and goes on breathing and hunting, which rules out the stomach, the lungs and the tongue, and the two outside places give way."
+   },
+   {
+    "round": "p2",
+    "from": "c5522d8885",
+    "was": {
+     "question": "A male Darwin's frog is only about 3 centimeters long. He guards a clutch of eggs on the damp floor of a forest in southern Chile. After about three weeks the young begin to wriggle inside the eggs. Then he takes the eggs into his mouth, and they are gone from sight. For six to eight weeks the young grow inside him, until they are little frogs and hop out of his mouth. All that time he has to breathe, and it seems that he can still hunt: a zoologist who opened a brooding male in 1888 found beetles and flies in his stomach. Where does he keep his young?",
+     "answer": "Inside his vocal sac",
+     "choices": [
+      "Inside his vocal sac",
+      "Inside his stomach",
+      "Inside his lungs",
+      "Under his tongue"
+     ],
+     "context": "The vocal sac is the stretchy pouch under a male frog's throat that swells when he calls, and slits beside the tongue lead into it from the mouth. In there the tadpoles live on their yolk and on fluid from the sac's lining. The gastric-brooding frogs of Australia, now extinct, did use the stomach: the mother swallowed her eggs and later brought up little frogs. A pouched frog father, also in Australia, carries his tadpoles in pouches by his hips."
+    },
+    "why": "not every male frog has one"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four are places where some real frog or toad carries its young, and nothing in the stem settles which is his. Say how he takes them up (he snaps them into his mouth, but does not swallow) and that a female could not do it, for she has no such part."
+  },
+  "check": {
+   "of": "262fe2d3e4a0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Darwin%27s_frog",
+    "https://en.wikipedia.org/wiki/Vocal_sac"
+   ],
+   "fix": [
+    [
+     "The vocal sac is the stretchy pouch under a male frog's throat that swells when he calls",
+     "The vocal sac, which most male frogs have, is the stretchy pouch under the throat that swells when they call",
+     "not every male frog has one"
+    ]
+   ]
+  }
+ },
+ "85cb37fa5c": {
+  "first": {
+   "question": "A pair of common Surinam toads mates in a South American swamp, flipping over and over in loops through the water, and the male presses each egg onto the female's back. Her skin swells round the eggs until each one sinks into a little pocket of its own. Months later, what comes out of the pockets?",
+   "answer": "Tiny toads, fully formed",
+   "choices": [
+    "Tiny toads, fully formed",
+    "Tadpoles with long tails",
+    "Tadpoles with budding legs",
+    "Toadlets with tails still on"
+   ],
+   "context": "The young go through the whole tadpole stage inside the pockets, even growing and then losing a tail, and push out as tailless toadlets about 2 centimetres long, twelve to twenty weeks after the eggs sank in. Afterwards the mother sheds the thin, worn layer of skin from her back."
+  },
+  "first_hash": "13dd7a3c3b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "13dd7a3c3b",
+    "was": {
+     "question": "A pair of common Surinam toads mates in a South American swamp, flipping over and over in loops through the water, and the male presses each egg onto the female's back. Her skin swells round the eggs until each one sinks into a little pocket of its own. Months later, what comes out of the pockets?",
+     "answer": "Tiny toads, fully formed",
+     "choices": [
+      "Tiny toads, fully formed",
+      "Tadpoles with long tails",
+      "Tadpoles with budding legs",
+      "Toadlets with tails still on"
+     ],
+     "context": "The young go through the whole tadpole stage inside the pockets, even growing and then losing a tail, and push out as tailless toadlets about 2 centimetres long, twelve to twenty weeks after the eggs sank in. Afterwards the mother sheds the thin, worn layer of skin from her back."
+    },
+    "why": "Only 'months later' leaned away from tadpoles, and a toadlet with a tail could not be told from the key: an ordinary toad's two months are now set beside this one's three to five, the young breathe air and hunt at once, and the tailed toadlet is replaced."
+   },
+   {
+    "round": "p2",
+    "from": "d5efc5de86",
+    "was": {
+     "question": "An American toad leaves her eggs in a pond. They hatch in about a week, and the tadpoles swim there for some two months more before they turn into toads, if nothing eats them first. A common Surinam toad, in the still waters of South America, keeps her eggs with her. Her mate presses them onto her back, and her skin swells up around each one until it lies in a little pocket of its own. There the young one lives on its yolk and gets its oxygen through her skin, for three to five months. As soon as the young come out, they head for the surface to breathe the air, and they can snap at food right away. What is it that comes out of the pockets?",
+     "answer": "Tiny toads, fully formed",
+     "choices": [
+      "Tadpoles with long tails",
+      "Tiny toads, fully formed",
+      "Tadpoles with budding legs",
+      "Eggs just about to hatch"
+     ],
+     "context": "The young go through the whole tadpole stage inside the pockets. They even grow a tail and lose it again before they push out as toads about 2 centimeters long. No tadpole of this kind ever has to swim free. Afterwards the mother sheds the thin, worn layer of skin from her back."
+    },
+    "why": "likely, but not measured here"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Only 'months later' leans away from tadpoles, and 'toadlets with tails still on' cannot be told from the key. Say that most toads hatch as tadpoles and grow up in open water among hunting fish, and that nobody ever sees a tadpole of this toad swimming free."
+  },
+  "check": {
+   "of": "a836cf4e959f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Common_Surinam_toad",
+    "https://grokipedia.com/page/Common_Surinam_toad",
+    "https://animals.sandiegozoo.org/index.php/node/124",
+    "https://en.wikipedia.org/wiki/American_toad"
+   ],
+   "fix": [
+    [
+     "There the young one lives on its yolk and gets its oxygen through her skin, for three to five months.",
+     "There the young one lives on its yolk for three to five months, and it seems to get its oxygen through her skin.",
+     "likely, but not measured here"
+    ]
+   ]
+  }
+ },
+ "2180466992": {
+  "first": {
+   "question": "A female Boulengerula taitana, a legless, burrowing caecilian of the Taita Hills in Kenya, stays with her eggs in a nest in the soil, and her young hatch with a special set of teeth. Alexander Kupfer's team filmed mothers with their newly hatched broods. What did the young feed on?",
+   "answer": "Strips peeled from her outer skin",
+   "choices": [
+    "Strips peeled from her outer skin",
+    "Earthworms she drags into the nest",
+    "Spare eggs she lays for them to eat",
+    "The weakest of their brothers and sisters"
+   ],
+   "context": "A brooding mother's outer skin grows up to twice as thick and full of fat, and the young lift and peel it off with their teeth; in the week after hatching she loses about a seventh of her weight. In 2024 another caecilian, in Brazil, was found to feed its young a fatty, milk-like fluid from its vent as well."
+  },
+  "first_hash": "5425957560",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5425957560",
+    "was": {
+     "question": "A female Boulengerula taitana, a legless, burrowing caecilian of the Taita Hills in Kenya, stays with her eggs in a nest in the soil, and her young hatch with a special set of teeth. Alexander Kupfer's team filmed mothers with their newly hatched broods. What did the young feed on?",
+     "answer": "Strips peeled from her outer skin",
+     "choices": [
+      "Strips peeled from her outer skin",
+      "Earthworms she drags into the nest",
+      "Spare eggs she lays for them to eat",
+      "The weakest of their brothers and sisters"
+     ],
+     "context": "A brooding mother's outer skin grows up to twice as thick and full of fat, and the young lift and peel it off with their teeth; in the week after hatching she loses about a seventh of her weight. In 2024 another caecilian, in Brazil, was found to feed its young a fatty, milk-like fluid from its vent as well."
+    },
+    "why": "Worms, spare eggs and weak brothers all suited 'a special set of teeth', and the answer only raised how skin can feed anyone: the skin-eating is now told and the question asks what made it good food. Key changed."
+   },
+   {
+    "round": "p2",
+    "from": "862f57488c",
+    "was": {
+     "question": "A caecilian is an amphibian, as a frog is, but it has no legs and burrows through the soil like a worm. A mother Boulengerula taitana, of the Taita Hills in Kenya, stays with her young in a nest under the ground. Alexander Kupfer's team filmed what the hatchlings do. With a special set of teeth they peel off their mother's outer skin and swallow it, and they seem to live on nothing else for perhaps four weeks. They get longer by about a millimeter a day, while she loses about a seventh of her weight in a single week. The team compared the skin of such mothers with the skin of females that had no young. What made a mother's skin such good food?",
+     "answer": "It had become thick and full of fat",
+     "choices": [
+      "It had become thin and full of blood",
+      "It was soaked in milk from her glands",
+      "It had become thick and full of fat",
+      "It was coated with chewed insects"
+     ],
+     "context": "The outer skin of a brooding mother is up to twice as thick as that of other females, and it is packed with fat, so every strip is a rich mouthful. It turns paler too. The young lift it with their lower jaws and peel it away. Another egg-laying caecilian, in Brazil, was found in 2024 to feed its young a fatty, milk-like fluid from its vent as well."
+    },
+    "why": "one family lives in water"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Worms, spare eggs or weak brothers would all suit 'a special set of teeth'. Say that a caecilian is an amphibian, that the young ones' teeth are shaped like tiny scrapers, and that while she guards her eggs the mother grows pale and is swollen with fat."
+  },
+  "check": {
+   "of": "fdf9f6554f2f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sciencedaily.com/releases/2006/04/060414011559.htm",
+    "https://en.wikipedia.org/wiki/Boulengerula_taitana",
+    "https://en.wikipedia.org/wiki/Caecilian"
+   ],
+   "fix": [
+    [
+     "but it has no legs and burrows through the soil like a worm.",
+     "but it has no legs, and most kinds burrow through the soil like worms.",
+     "one family lives in water"
+    ]
+   ]
+  }
+ },
+ "7d77d72766": {
   "first": {
    "question": "A female Abedus herberti, a giant water bug of the mountain streams of Arizona, glues dozens of eggs onto her mate's back, and he carries them for about three weeks until they hatch. Robert Smith found that eggs left without the father's care mostly die. What does he do to keep them alive?",
    "answer": "Lifts them into air and pumps water over them",
@@ -316,11 +470,45 @@
      "context": "Eggs this big cannot take in enough oxygen under water, yet they dry out in the air, so he raises them to the surface now and then and does push-ups that wash fresh water over them. In other giant water bugs the eggs are laid on a plant stem above the water, and the father climbs up to bring them water."
     },
     "why": "The stem never said what kills eggs that are left alone, so warming or hiding them fitted as well: what the father does is now told, with the test in which eggs died both under water and in the air, and the question asks why he does it. Key changed."
+   },
+   {
+    "round": "p2",
+    "from": "d0100c401a",
+    "was": {
+     "question": "A female Abedus herberti, a giant water bug of the mountain streams of Arizona, glues dozens of eggs onto her mate's back. He carries them for about three weeks, until they hatch. Now and then he comes to the surface and lifts the eggs into the air, and then he bobs up and down as if he were doing push-ups, and water washes over them. In one study, scientists kept eggs of this kind in a laboratory, out of the sun and away from hunters, with no father to look after them. Eggs left under water the whole time died, and so did eggs left out in the air. What is all this most likely for?",
+     "answer": "To let the eggs breathe, yet never dry out",
+     "choices": [
+      "To let the sun warm them, yet never too much",
+      "To hide them from fish below and birds above",
+      "To shake them loose when they are due to hatch",
+      "To let the eggs breathe, yet never dry out"
+     ],
+     "context": "Eggs this big cannot take in enough oxygen if they stay under water, yet they dry out in the air, so the father gives them some of each. Robert Smith, who studied these bugs for years, found that most eggs without a father's care die. In other giant water bugs the eggs are laid on a plant stem above the water, and the father climbs up to wet them."
+    },
+    "why": "source tells of neither"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what kills the eggs that are left alone: big eggs drown for want of air if they stay under water, and dry up if they stay out of it. As told, warming them on a rock (the streams are cold) or hiding them under weeds fits just as well."
+  },
+  "check": {
+   "of": "8631980660a9",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The key is right, but the stem says that the test eggs were kept 'out of the sun and away from hunters', and the only source for the test, a meeting abstract of 2007 by Goforth and Smith, says nothing of sun, light or hunters. It says that eggs were put under water or left in air, and that others grew 'under simulated normal conditions', so 'in a laboratory' is a fair reading and the rest is invented. Say only: 'In one study, scientists kept eggs of this kind in a laboratory, with no father to look after them.' The deaths under water and in the air, and the water he washes over them, still shut out the sun and the hiding.",
+   "sources": [
+    "https://studio.m-anage.com/esa/2007/techprogram/paper_30906.htm",
+    "https://uwm.edu/field-station/bug-of-the-week/giant-water-bugs-revisited/",
+    "https://www.nationalgeographic.com/animals/article/single-dads-animals-fathers-day"
+   ],
+   "fix": [
+    [
+     "in a laboratory, out of the sun and away from hunters, with no father to look after them.",
+     "in a laboratory, with no father to look after them.",
+     "source tells of neither"
+    ]
+   ]
   }
  }
 }

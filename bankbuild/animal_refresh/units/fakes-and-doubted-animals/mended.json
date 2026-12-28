@@ -1,40 +1,4 @@
 {
- "4f1d1c129f": {
-  "first": {
-   "question": "A feathered fossil from Liaoning, China, was unveiled in 1999 as a missing link: a bird's body with a long, bony tail. Rock of that kind splits into two slabs, each holding a mirror-image half of the same skeleton. Xu Xing tracked down another slab whose tail was the exact mirror image of the fossil's. What animal was that tail part of?",
-   "answer": "Microraptor, a small dinosaur",
-   "choices": [
-    "Microraptor, a small dinosaur",
-    "Sinosauropteryx, a small dinosaur",
-    "Confuciusornis, an early bird",
-    "The same bird as its body"
-   ],
-   "context": "The matching slab, down to two yellow stains, held a small meat-eating dinosaur that Xu's team named Microraptor in 2000. The fossil, nicknamed Archaeoraptor, was a fake: a farmer had cemented pieces of different fossils together to make one more complete-looking specimen, and its front half was an early bird, later identified as Yanornis."
-  },
-  "first_hash": "85b1290bb2",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "85b1290bb2",
-    "was": {
-     "question": "A feathered fossil from Liaoning, China, was unveiled in 1999 as a missing link: a bird's body with a long, bony tail. Rock of that kind splits into two slabs, each holding a mirror-image half of the same skeleton. Xu Xing tracked down another slab whose tail was the exact mirror image of the fossil's. What animal was that tail part of?",
-     "answer": "Microraptor, a small dinosaur",
-     "choices": [
-      "Microraptor, a small dinosaur",
-      "Sinosauropteryx, a small dinosaur",
-      "Confuciusornis, an early bird",
-      "The same bird as its body"
-     ],
-     "context": "The matching slab, down to two yellow stains, held a small meat-eating dinosaur that Xu's team named Microraptor in 2000. The fossil, nicknamed Archaeoraptor, was a fake: a farmer had cemented pieces of different fossils together to make one more complete-looking specimen, and its front half was an early bird, later identified as Yanornis."
-    },
-    "why": "Two of the choices were small dinosaurs with nothing to tell them apart, and the stem never said that Xu's tail had an owner of its own: that is now told, and the question asks what it proved. Key changed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what the second slab showed in front of the tail: the rest of its true owner, a crow-sized hunter with long feathers on its arms and on its legs too. Or ask what the matching tail proved about the missing link: that it was a fake made of two animals. Two of the four choices are small dinosaurs and nothing in the stem tells one from the other."
-  }
- },
  "ea32a0c3e8": {
   "first": {
    "question": "Neil Gemmell's team collected about 250 water samples from Loch Ness in 2018 and read the scraps of DNA that living things shed into the water, from about 3,000 kinds in all. No trace of any reptile turned up. Which animal's DNA did they find at nearly every spot they sampled?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The monster is never named, so the reader cannot tell why a reptile or this animal matters, and nothing shuts out the sturgeon or the catfish. Tell the legend, say that sturgeon, shark and catfish had each been put forward as the 'monster' and left no trace, and say that this long, snaky fish comes in from the sea to grow up in rivers and lakes."
+  },
+  "check": {
+   "of": "257ca7af3ff0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://theconversation.com/have-scientists-finally-killed-off-the-loch-ness-monster-123075",
+    "https://www.upi.com/top_news/world-news/2019/09/05/loch-ness-monster-may-have-been-giant-eel-scientist-says/1641567703565"
+   ]
   }
  },
  "05f14779c0": {
@@ -105,6 +79,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The answer is a number that nobody could work out (36 hours), and 'not begun at all' and 'halfway' fit too. Say that the egg was about to be laid, and that if Owen were right the young one inside should be close to hatching; then ask what Caldwell's egg showed. Or give the 36 hours in the stem and ask what it proved."
+  },
+  "check": {
+   "of": "0ced71be66f2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://embryology.med.unsw.edu.au/embryology/index.php/Paper_-_The_Embryology_of_Monotremata_and_Marsupialia_Part_I",
+    "https://en.wikipedia.org/wiki/William_Hay_Caldwell",
+    "https://australianhumanitiesreview.org/?p=2072"
+   ]
   }
  },
  "19a067c74a": {
@@ -141,6 +126,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place Flores (an island of what is now Indonesia, then under the Dutch) and tell what the skin or the photograph showed: a long forked tongue, small scales, legs that held the body off the ground. Add that he measured it himself, so that the hunters' 'seven metres' is seen as a tale and not a clue."
+  },
+  "check": {
+   "of": "36bb0ad798e2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/download/biostor-111321/biostor-111321.pdf",
+    "https://en.wikipedia.org/wiki/Komodo_dragon"
+   ]
   }
  },
  "78282f9537": {
@@ -177,6 +172,85 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Soaking it to loosen glue fits just as well. Say what sort of fake people feared: travellers had brought home 'mermaids' from the East, made of a monkey's body sewn to a fish's tail."
+  },
+  "check": {
+   "of": "a941aa1ebbaf",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://gutenberg.org/ebooks/78386.txt.utf-8",
+    "https://en.wikipedia.org/wiki/Platypus"
+   ]
+  }
+ },
+ "4f1d1c129f": {
+  "first": {
+   "question": "A feathered fossil from Liaoning, China, was unveiled in 1999 as a missing link: a bird's body with a long, bony tail. Rock of that kind splits into two slabs, each holding a mirror-image half of the same skeleton. Xu Xing tracked down another slab whose tail was the exact mirror image of the fossil's. What animal was that tail part of?",
+   "answer": "Microraptor, a small dinosaur",
+   "choices": [
+    "Microraptor, a small dinosaur",
+    "Sinosauropteryx, a small dinosaur",
+    "Confuciusornis, an early bird",
+    "The same bird as its body"
+   ],
+   "context": "The matching slab, down to two yellow stains, held a small meat-eating dinosaur that Xu's team named Microraptor in 2000. The fossil, nicknamed Archaeoraptor, was a fake: a farmer had cemented pieces of different fossils together to make one more complete-looking specimen, and its front half was an early bird, later identified as Yanornis."
+  },
+  "first_hash": "85b1290bb2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "85b1290bb2",
+    "was": {
+     "question": "A feathered fossil from Liaoning, China, was unveiled in 1999 as a missing link: a bird's body with a long, bony tail. Rock of that kind splits into two slabs, each holding a mirror-image half of the same skeleton. Xu Xing tracked down another slab whose tail was the exact mirror image of the fossil's. What animal was that tail part of?",
+     "answer": "Microraptor, a small dinosaur",
+     "choices": [
+      "Microraptor, a small dinosaur",
+      "Sinosauropteryx, a small dinosaur",
+      "Confuciusornis, an early bird",
+      "The same bird as its body"
+     ],
+     "context": "The matching slab, down to two yellow stains, held a small meat-eating dinosaur that Xu's team named Microraptor in 2000. The fossil, nicknamed Archaeoraptor, was a fake: a farmer had cemented pieces of different fossils together to make one more complete-looking specimen, and its front half was an early bird, later identified as Yanornis."
+    },
+    "why": "Two of the choices were small dinosaurs with nothing to tell them apart, and the stem never said that Xu's tail had an owner of its own: that is now told, and the question asks what it proved. Key changed."
+   },
+   {
+    "round": "p2",
+    "from": "4f1d1c129f",
+    "was": {
+     "question": "A fossil from Liaoning, China, was shown to the world in 1999 as a \"missing link,\" an animal half dinosaur and half bird. Its head and chest were a bird's, but it had a dinosaur's long, bony tail. Rock of that kind splits into two slabs, and each one holds a mirror-image half of the same skeleton. Xu Xing later tracked down another slab from Liaoning. The tail on it was the exact mirror image of the famous fossil's tail, down to two yellow stains. But on Xu's slab that tail belonged to a small meat-eating dinosaur. What did this show about the famous fossil?",
+     "answer": "It was pieced together from different animals",
+     "choices": [
+      "It was a dinosaur from its nose to its tail",
+      "It was a bird that still had a dinosaur's tail",
+      "It was pieced together from different animals",
+      "It was an animal carved by hand from the rock"
+     ],
+     "context": "The tail was the other half of the little dinosaur's, so it had never belonged to the bird. A farmer had found the pieces near one another and cemented them together to make a more complete fossil. Later scans showed parts of at least two animals and perhaps five. The fossil had been nicknamed Archaeoraptor. Xu's team named the small dinosaur Microraptor in 2000, and the front half turned out to be an early bird, Yanornis."
+    },
+    "why": "scanned July 1999, before Xu's find"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the second slab showed in front of the tail: the rest of its true owner, a crow-sized hunter with long feathers on its arms and on its legs too. Or ask what the matching tail proved about the missing link: that it was a fake made of two animals. Two of the four choices are small dinosaurs and nothing in the stem tells one from the other."
+  },
+  "check": {
+   "of": "80fb85b0bc31",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The stem and the key are right, but the context says 'Later scans showed parts of at least two animals and perhaps five', after telling of Xu's find. Timothy Rowe scanned the fossil on July 29, 1999, before it was shown to the world (October 15, 1999) and before Xu found the matching slab; only Rowe's paper came later, in 2001. Tell the scans as made before the fossil was put on show, as in the fix, or drop the word 'Later'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Archaeoraptor",
+    "https://grokipedia.com/page/Archaeoraptor"
+   ],
+   "fix": [
+    [
+     "Later scans showed parts of at least two animals and perhaps five.",
+     "X-ray scans, made before the fossil was ever put on show, had already found that its tail and lower legs did not belong with the rest. In all it held parts of at least two animals and perhaps five.",
+     "scanned July 1999, before Xu's find"
+    ]
+   ]
   }
  }
 }

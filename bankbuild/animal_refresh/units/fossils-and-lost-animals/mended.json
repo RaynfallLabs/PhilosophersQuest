@@ -33,42 +33,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Nothing told settles 'tens of thousands' against 'hundreds of thousands' or 'millions'. Give the parts of the sum: a jaw holds a few hundred teeth in rows, each front tooth lasts only some weeks, and a shark may live 20 or 30 years."
-  }
- },
- "8e68745508": {
-  "first": {
-   "question": "Dinosaurs ruled the land for about 165 million years. Trilobites, sea animals in hard, jointed shells, crawled the sea floor for even longer before the last of them died out. About how long did trilobites last?",
-   "answer": "About 270 million years",
-   "choices": [
-    "About 270 million years",
-    "About 180 million years",
-    "About 500 million years",
-    "About 900 million years"
-   ],
-   "context": "The first trilobites appeared about 521 million years ago and the last died out about 252 million years ago, nearly 270 million years in all. More than 20,000 kinds of trilobite are known from their fossils."
   },
-  "first_hash": "a952d6dfb3",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a952d6dfb3",
-    "was": {
-     "question": "Dinosaurs ruled the land for about 165 million years. Trilobites, sea animals in hard, jointed shells, crawled the sea floor for even longer before the last of them died out. About how long did trilobites last?",
-     "answer": "About 270 million years",
-     "choices": [
-      "About 270 million years",
-      "About 180 million years",
-      "About 500 million years",
-      "About 900 million years"
-     ],
-     "context": "The first trilobites appeared about 521 million years ago and the last died out about 252 million years ago, nearly 270 million years in all. More than 20,000 kinds of trilobite are known from their fossils."
-    },
-    "why": "270 million years could not be told from 180 or 500; the stem now tells it and asks about something a kid can picture and work out (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A number nobody can reason to: 180 and 500 million fit 'even longer' too. Give the two ends (first ones about 520 million years ago, last ones about 250 million), or say that it was more than a hundred million years longer than the dinosaurs and change the choices to suit."
+  "check": {
+   "of": "a4f8a15b6432",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nhm.ac.uk/discover/what-can-shark-teeth-tell-us.html"
+   ]
   }
  },
  "c72df9ae6f": {
@@ -105,6 +78,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Describe the animal: a flat body in many segments, with a row of jointed legs down each side, and a shell that it shed as it grew. All that the stem gives, a crawler in a hard shell, is a sea snail to the life."
+  },
+  "check": {
+   "of": "5799ca028214",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nhm.ac.uk/discover/how-trilobites-conquered-prehistoric-oceans.html"
+   ]
   }
  },
  "c9bdcfefe3": {
@@ -141,114 +123,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The coil is the only clue and it points at the snail. Tell of the animal: it lived in the last and biggest room, with its head and a bunch of arms at the opening, used the empty rooms to float, and swam by squirting water. Then say that the shell looks like a snail's and ask whose relative it really was."
-  }
- },
- "a191f3296f": {
-  "first": {
-   "question": "The woolly mammoth was an Ice Age elephant, and a big male's tusks could grow about 4 metres long. Which way did they usually grow?",
-   "answer": "Curved out, then in, tips nearly meeting",
-   "choices": [
-    "Curved out, then in, tips nearly meeting",
-    "Ran straight forward, like two spears",
-    "Curved up and back over its head",
-    "Curved down past its chin, like a walrus's"
-   ],
-   "context": "A big male's tusks grew in a spiral, curving outward from the base and then on and in, until the tips pointed toward each other and sometimes crossed. They were more curved than any elephant's today, and a female's tusks were smaller and thinner."
   },
-  "first_hash": "e0b66f4737",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e0b66f4737",
-    "was": {
-     "question": "The woolly mammoth was an Ice Age elephant, and a big male's tusks could grow about 4 metres long. Which way did they usually grow?",
-     "answer": "Curved out, then in, tips nearly meeting",
-     "choices": [
-      "Curved out, then in, tips nearly meeting",
-      "Ran straight forward, like two spears",
-      "Curved up and back over its head",
-      "Curved down past its chin, like a walrus's"
-     ],
-     "context": "A big male's tusks grew in a spiral, curving outward from the base and then on and in, until the tips pointed toward each other and sometimes crossed. They were more curved than any elephant's today, and a female's tusks were smaller and thinner."
-    },
-    "why": "'Which way' did not say what was asked; the stem now sets a puzzle that only the curve of the tusks answers."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "'Which way' does not say what is asked, and only the memory of a picture helps. Ask what shape they made, and give a clue: seen from in front, the two tusks of an old male made almost a ring; or that he swept snow off the grass with the bend of them."
-  }
- },
- "0a10d3f5d8": {
-  "first": {
-   "question": "Egypt's Great Pyramid was built about 4,500 years ago. One of these Ice Age animals was still alive somewhere on Earth when the pyramid was new. Which one?",
-   "answer": "The woolly mammoth",
-   "choices": [
-    "The woolly mammoth",
-    "The woolly rhinoceros",
-    "Smilodon",
-    "The cave bear"
-   ],
-   "context": "Most woolly mammoths were gone by about 10,000 years ago, but a small herd lived on Wrangel Island in the Arctic Ocean until about 4,000 years ago, long after the pyramid was built. Smilodon, the woolly rhinoceros and the cave bear had all died out thousands of years before."
-  },
-  "first_hash": "e2725c1f3e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e2725c1f3e",
-    "was": {
-     "question": "Egypt's Great Pyramid was built about 4,500 years ago. One of these Ice Age animals was still alive somewhere on Earth when the pyramid was new. Which one?",
-     "answer": "The woolly mammoth",
-     "choices": [
-      "The woolly mammoth",
-      "The woolly rhinoceros",
-      "Smilodon",
-      "The cave bear"
-     ],
-     "context": "Most woolly mammoths were gone by about 10,000 years ago, but a small herd lived on Wrangel Island in the Arctic Ocean until about 4,000 years ago, long after the pyramid was built. Smilodon, the woolly rhinoceros and the cave bear had all died out thousands of years before."
-    },
-    "why": "Nothing parted the mammoth from the woolly rhinoceros, and the story was hidden; the stem now tells it and asks how they came there (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "'Somewhere on Earth' hides the story and nothing parts the mammoth from the woolly rhinoceros. Say that a last small band lived on, cut off on a cold Arctic island after the sea rose, and give one thing of the animal's own (its tusks, its kinship to elephants)."
-  }
- },
- "1509253cbe": {
-  "first": {
-   "question": "Today's sloths hang from rainforest branches and weigh no more than a small dog. Their relative Megatherium walked the ground of South America until about 12,000 years ago. Which animal alive today was it about as heavy as?",
-   "answer": "An elephant",
-   "choices": [
-    "An elephant",
-    "A horse",
-    "A giraffe",
-    "A humpback whale"
-   ],
-   "context": "Megatherium, a giant ground sloth, weighed about 4 tonnes, as much as an Asian elephant, and could rear up on its back legs, propped on its tail, to pull down branches about 4 metres up. A giraffe is taller but weighs only about a tonne, and a humpback whale weighs many times more."
-  },
-  "first_hash": "f1b7fa4fd7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f1b7fa4fd7",
-    "was": {
-     "question": "Today's sloths hang from rainforest branches and weigh no more than a small dog. Their relative Megatherium walked the ground of South America until about 12,000 years ago. Which animal alive today was it about as heavy as?",
-     "answer": "An elephant",
-     "choices": [
-      "An elephant",
-      "A horse",
-      "A giraffe",
-      "A humpback whale"
-     ],
-     "context": "Megatherium, a giant ground sloth, weighed about 4 tonnes, as much as an Asian elephant, and could rear up on its back legs, propped on its tail, to pull down branches about 4 metres up. A giraffe is taller but weighs only about a tonne, and a humpback whale weighs many times more."
-    },
-    "why": "No size was given, so a horse or a giraffe fitted; the stem now gives its length and its reach, and a grizzly bear takes the giraffe's place."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Give its size in some other measure, so that a horse can be ruled out: about 6 metres from nose to tail, thick-boned, able to rear up on its hind legs and pull down branches from high in a tree."
+  "check": {
+   "of": "9a95421ad762",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Ammonoidea",
+    "https://en.wikipedia.org/wiki/Ammonoidea"
+   ]
   }
  },
  "a36ff51217": {
@@ -285,6 +169,301 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The hooked beak points to the vulture and the small wings to the ostrich; nothing points to the answer. Say that it lived only on the island of Mauritius and was gone by the late 1600s, that its forebears were small birds that flew there and grew big, and that its skull and leg bones, and later its DNA, told whose kin it was."
+  },
+  "check": {
+   "of": "b3605e3adbfc",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"
+   ]
+  }
+ },
+ "8e68745508": {
+  "first": {
+   "question": "Dinosaurs ruled the land for about 165 million years. Trilobites, sea animals in hard, jointed shells, crawled the sea floor for even longer before the last of them died out. About how long did trilobites last?",
+   "answer": "About 270 million years",
+   "choices": [
+    "About 270 million years",
+    "About 180 million years",
+    "About 500 million years",
+    "About 900 million years"
+   ],
+   "context": "The first trilobites appeared about 521 million years ago and the last died out about 252 million years ago, nearly 270 million years in all. More than 20,000 kinds of trilobite are known from their fossils."
+  },
+  "first_hash": "a952d6dfb3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a952d6dfb3",
+    "was": {
+     "question": "Dinosaurs ruled the land for about 165 million years. Trilobites, sea animals in hard, jointed shells, crawled the sea floor for even longer before the last of them died out. About how long did trilobites last?",
+     "answer": "About 270 million years",
+     "choices": [
+      "About 270 million years",
+      "About 180 million years",
+      "About 500 million years",
+      "About 900 million years"
+     ],
+     "context": "The first trilobites appeared about 521 million years ago and the last died out about 252 million years ago, nearly 270 million years in all. More than 20,000 kinds of trilobite are known from their fossils."
+    },
+    "why": "270 million years could not be told from 180 or 500; the stem now tells it and asks about something a kid can picture and work out (key changed)."
+   },
+   {
+    "round": "p2",
+    "from": "8e68745508",
+    "was": {
+     "question": "Trilobites crawled the sea floor for about 270 million years, longer than the dinosaurs ruled the land. A trilobite had a hard, jointed shell on its back, but its legs and belly were soft. Some fossils show one rolled up tight, its head against its tail. Why did trilobites roll up?",
+     "answer": "To protect themselves from hunters",
+     "choices": [
+      "To protect themselves from hunters",
+      "To keep themselves warm at night",
+      "To dig down into the sandy mud",
+      "To roll along faster than they walked"
+     ],
+     "context": "Rolled up, a trilobite showed nothing but its hard shell. A pill bug, the little gray roly-poly that lives under stones, does the same today. The first trilobites appeared about 521 million years ago, and the last died out about 252 million years ago, before the first dinosaurs."
+    },
+    "why": "early kinds closed only loosely"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A number nobody can reason to: 180 and 500 million fit 'even longer' too. Give the two ends (first ones about 520 million years ago, last ones about 250 million), or say that it was more than a hundred million years longer than the dinosaurs and change the choices to suit."
+  },
+  "check": {
+   "of": "c99f667fbc21",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://docta.ucm.es/entities/publication/fdc1facd-4abe-49e9-b450-c94ee01bf370",
+    "https://cam.ac.uk/node/103622"
+   ],
+   "fix": [
+    [
+     "Rolled up, a trilobite showed",
+     "Rolled up tight, a trilobite showed",
+     "early kinds closed only loosely"
+    ]
+   ]
+  }
+ },
+ "a772ba8d4e": {
+  "first": {
+   "question": "The woolly mammoth was an Ice Age elephant, and a big male's tusks could grow about 4 metres long. Which way did they usually grow?",
+   "answer": "Curved out, then in, tips nearly meeting",
+   "choices": [
+    "Curved out, then in, tips nearly meeting",
+    "Ran straight forward, like two spears",
+    "Curved up and back over its head",
+    "Curved down past its chin, like a walrus's"
+   ],
+   "context": "A big male's tusks grew in a spiral, curving outward from the base and then on and in, until the tips pointed toward each other and sometimes crossed. They were more curved than any elephant's today, and a female's tusks were smaller and thinner."
+  },
+  "first_hash": "e0b66f4737",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e0b66f4737",
+    "was": {
+     "question": "The woolly mammoth was an Ice Age elephant, and a big male's tusks could grow about 4 metres long. Which way did they usually grow?",
+     "answer": "Curved out, then in, tips nearly meeting",
+     "choices": [
+      "Curved out, then in, tips nearly meeting",
+      "Ran straight forward, like two spears",
+      "Curved up and back over its head",
+      "Curved down past its chin, like a walrus's"
+     ],
+     "context": "A big male's tusks grew in a spiral, curving outward from the base and then on and in, until the tips pointed toward each other and sometimes crossed. They were more curved than any elephant's today, and a female's tusks were smaller and thinner."
+    },
+    "why": "'Which way' did not say what was asked; the stem now sets a puzzle that only the curve of the tusks answers."
+   },
+   {
+    "round": "p2",
+    "from": "a191f3296f",
+    "was": {
+     "question": "An elephant today can stab a rival with its tusks. The woolly mammoth was an elephant of the Ice Age, and a big male's tusks could grow about 4 metres long. Yet scientists think that a mammoth's tusks were no good for stabbing. Why not?",
+     "answer": "The tips curved round to face each other",
+     "choices": [
+      "The tips curved round to face each other",
+      "The tips were hidden in its shaggy hair",
+      "They were too short to reach a rival",
+      "They fell out each winter, as antlers do"
+     ],
+     "context": "A big male's tusks grew outward first and then curved in, until the tips pointed at each other and sometimes even crossed. Mammoths may have hit their rivals with them instead, for some fossil shoulder blades show injuries. They may also have swept snow off the plants they ate."
+    },
+    "why": "one mammoth did gore another"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Which way' does not say what is asked, and only the memory of a picture helps. Ask what shape they made, and give a clue: seen from in front, the two tusks of an old male made almost a ring; or that he swept snow off the grass with the bend of them."
+  },
+  "check": {
+   "of": "2db15c4afb13",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Woolly_mammoth",
+    "https://www.sciencefocus.com/nature/the-story-of-two-mammoths-preserved-forever-in-a-fight-to-the-death",
+    "https://www.pbs.org/wgbh/nova/nature/mammoth-mystery.html",
+    "https://grokipedia.com/page/Woolly_mammoth"
+   ],
+   "note": "A second source (BBC Science Focus, on the two bull mammoths of Crawford, Nebraska) says curved tusks made stabbing impractical, so the point no longer rests on Wikipedia alone. But one of those Columbian mammoths had a tusk tip in the other's eye socket, so 'no good' is too strong.",
+   "fix": [
+    [
+     "Yet scientists think that a mammoth's tusks were no good for stabbing.",
+     "Yet scientists think that mammoths could not stab well with theirs.",
+     "one mammoth did gore another"
+    ],
+    [
+     "card: which made them no good for stabbing",
+     "which made them poor for stabbing",
+     "one mammoth did gore another"
+    ]
+   ]
+  }
+ },
+ "2d182b5091": {
+  "first": {
+   "question": "Egypt's Great Pyramid was built about 4,500 years ago. One of these Ice Age animals was still alive somewhere on Earth when the pyramid was new. Which one?",
+   "answer": "The woolly mammoth",
+   "choices": [
+    "The woolly mammoth",
+    "The woolly rhinoceros",
+    "Smilodon",
+    "The cave bear"
+   ],
+   "context": "Most woolly mammoths were gone by about 10,000 years ago, but a small herd lived on Wrangel Island in the Arctic Ocean until about 4,000 years ago, long after the pyramid was built. Smilodon, the woolly rhinoceros and the cave bear had all died out thousands of years before."
+  },
+  "first_hash": "e2725c1f3e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e2725c1f3e",
+    "was": {
+     "question": "Egypt's Great Pyramid was built about 4,500 years ago. One of these Ice Age animals was still alive somewhere on Earth when the pyramid was new. Which one?",
+     "answer": "The woolly mammoth",
+     "choices": [
+      "The woolly mammoth",
+      "The woolly rhinoceros",
+      "Smilodon",
+      "The cave bear"
+     ],
+     "context": "Most woolly mammoths were gone by about 10,000 years ago, but a small herd lived on Wrangel Island in the Arctic Ocean until about 4,000 years ago, long after the pyramid was built. Smilodon, the woolly rhinoceros and the cave bear had all died out thousands of years before."
+    },
+    "why": "Nothing parted the mammoth from the woolly rhinoceros, and the story was hidden; the stem now tells it and asks how they came there (key changed)."
+   },
+   {
+    "round": "p2",
+    "from": "0a10d3f5d8",
+    "was": {
+     "question": "Nearly all the woolly mammoths were gone 10,000 years ago. One last herd was still alive on Wrangel Island when Egypt's Great Pyramid was new. The island lies in the icy Arctic Ocean, about 140 kilometres from the mainland. But in the Ice Age so much water was frozen on land that the sea was far lower. How had mammoths come to the island?",
+     "answer": "They walked there before the sea rose",
+     "choices": [
+      "They walked there before the sea rose",
+      "They swam there across the open sea",
+      "They floated there on a sheet of ice",
+      "Hunters brought them there on rafts"
+     ],
+     "context": "In the Ice Age, Wrangel was joined to Siberia by dry land. Then the great sheets of ice melted, the sea rose, and the mammoths there were cut off. They lived on until about 4,000 years ago, some 500 years after the pyramid was built."
+    },
+    "why": "200 to 300, not one herd"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Somewhere on Earth' hides the story and nothing parts the mammoth from the woolly rhinoceros. Say that a last small band lived on, cut off on a cold Arctic island after the sea rose, and give one thing of the animal's own (its tusks, its kinship to elephants)."
+  },
+  "check": {
+   "of": "f1eb24466b46",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Wrangel_Island",
+    "https://www.eurekalert.org/news-releases/1048810",
+    "https://en.wikipedia.org/wiki/Woolly_mammoth"
+   ],
+   "fix": [
+    [
+     "One last herd was still alive on Wrangel Island",
+     "A last few hundred were still alive on Wrangel Island",
+     "200 to 300, not one herd"
+    ]
+   ]
+  }
+ },
+ "1509253cbe": {
+  "first": {
+   "question": "Today's sloths hang from rainforest branches and weigh no more than a small dog. Their relative Megatherium walked the ground of South America until about 12,000 years ago. Which animal alive today was it about as heavy as?",
+   "answer": "An elephant",
+   "choices": [
+    "An elephant",
+    "A horse",
+    "A giraffe",
+    "A humpback whale"
+   ],
+   "context": "Megatherium, a giant ground sloth, weighed about 4 tonnes, as much as an Asian elephant, and could rear up on its back legs, propped on its tail, to pull down branches about 4 metres up. A giraffe is taller but weighs only about a tonne, and a humpback whale weighs many times more."
+  },
+  "first_hash": "f1b7fa4fd7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f1b7fa4fd7",
+    "was": {
+     "question": "Today's sloths hang from rainforest branches and weigh no more than a small dog. Their relative Megatherium walked the ground of South America until about 12,000 years ago. Which animal alive today was it about as heavy as?",
+     "answer": "An elephant",
+     "choices": [
+      "An elephant",
+      "A horse",
+      "A giraffe",
+      "A humpback whale"
+     ],
+     "context": "Megatherium, a giant ground sloth, weighed about 4 tonnes, as much as an Asian elephant, and could rear up on its back legs, propped on its tail, to pull down branches about 4 metres up. A giraffe is taller but weighs only about a tonne, and a humpback whale weighs many times more."
+    },
+    "why": "No size was given, so a horse or a giraffe fitted; the stem now gives its length and its reach, and a grizzly bear takes the giraffe's place."
+   },
+   {
+    "round": "p2",
+    "from": "1509253cbe",
+    "was": {
+     "question": "Today's sloths hang from rainforest branches and weigh no more than a small dog. Their relative Megatherium walked on the ground in South America until about 12,000 years ago. It was about 6 metres long, longer than a car. Standing up on its back legs, it could reach branches 4 metres above the ground. Which animal alive today was it about as heavy as?",
+     "answer": "An elephant",
+     "choices": [
+      "An elephant",
+      "A horse",
+      "A grizzly bear",
+      "A humpback whale"
+     ],
+     "context": "Megatherium, a giant ground sloth, weighed about 4 tonnes, as much as an Asian elephant. It leaned back on its thick tail when it stood up to feed. Even a big horse weighs no more than about a tonne, and a humpback whale weighs many times as much as Megatherium."
+    },
+    "why": "the biggest pass a tonne"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give its size in some other measure, so that a horse can be ruled out: about 6 metres from nose to tail, thick-boned, able to rear up on its hind legs and pull down branches from high in a tree."
+  },
+  "check": {
+   "of": "bbb00d7be760",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Megatherium",
+    "https://grokipedia.com/page/Megatherium",
+    "https://en.wikipedia.org/wiki/Draft_horse"
+   ],
+   "fix": [
+    [
+     "Even a big horse weighs no more than about a tonne",
+     "Even a big draft horse weighs only about a tonne",
+     "the biggest pass a tonne"
+    ]
+   ]
   }
  }
 }

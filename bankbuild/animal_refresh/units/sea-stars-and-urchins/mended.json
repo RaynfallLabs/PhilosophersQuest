@@ -1,76 +1,4 @@
 {
- "f8efa3414e": {
-  "first": {
-   "question": "About 7,000 kinds of one group of animals without backbones live everywhere from the seashore to the deepest ocean floor. Yet not a single kind lives in a pond, a river or a lake. Which group is it?",
-   "answer": "Echinoderms",
-   "choices": [
-    "Echinoderms",
-    "Crustaceans",
-    "Cnidarians",
-    "Sponges"
-   ],
-   "context": "Echinoderms, the spiny-skinned animals (sea stars, sea urchins, sand dollars, brittle stars, sea cucumbers and sea lilies), live only in the sea, and very few can stand even the part-fresh water where rivers meet it. Ponds, rivers and lakes hold freshwater sponges, the hydra (a tiny cousin of the jellyfish) and crayfish, which are crustaceans like the lobster."
-  },
-  "first_hash": "1972427ac5",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1972427ac5",
-    "was": {
-     "question": "About 7,000 kinds of one group of animals without backbones live everywhere from the seashore to the deepest ocean floor. Yet not a single kind lives in a pond, a river or a lake. Which group is it?",
-     "answer": "Echinoderms",
-     "choices": [
-      "Echinoderms",
-      "Crustaceans",
-      "Cnidarians",
-      "Sponges"
-     ],
-     "context": "Echinoderms, the spiny-skinned animals (sea stars, sea urchins, sand dollars, brittle stars, sea cucumbers and sea lilies), live only in the sea, and very few can stand even the part-fresh water where rivers meet it. Ponds, rivers and lakes hold freshwater sponges, the hydra (a tiny cousin of the jellyfish) and crayfish, which are crustaceans like the lobster."
-    },
-    "why": "Nothing was told of the animals, so sponges fitted as well: the stem now gives the five parts, the plates and the spines, and the context says why none lives in fresh water."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing is told of the animals themselves, and that some sponges live in lakes is taught nowhere, so sponges fit as well. Say what they look like: 'Most have bodies built in fives, with hard, often spiny, plates under the skin.'"
-  }
- },
- "354c31f5ee": {
-  "first": {
-   "question": "A young feather star grows on a stalk fixed to the sea floor, then breaks free and crawls off on its feathery arms. Its closest cousins keep their stalks as adults, and in ancient seas they grew so thick that some beds of rock are made almost wholly of their broken pieces. What are they called?",
-   "answer": "Sea lilies",
-   "choices": [
-    "Sea lilies",
-    "Sea fans",
-    "Sea pens",
-    "Sea anemones"
-   ],
-   "context": "Sea lilies and feather stars are crinoids, echinoderms that catch drifting food with their feathery arms. Sea lilies were far more common in ancient seas than now, and some still stand on their stalks in deep water today. Sea fans, sea pens and sea anemones are cnidarians, cousins of the jellyfish."
-  },
-  "first_hash": "93c5a17725",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "93c5a17725",
-    "was": {
-     "question": "A young feather star grows on a stalk fixed to the sea floor, then breaks free and crawls off on its feathery arms. Its closest cousins keep their stalks as adults, and in ancient seas they grew so thick that some beds of rock are made almost wholly of their broken pieces. What are they called?",
-     "answer": "Sea lilies",
-     "choices": [
-      "Sea lilies",
-      "Sea fans",
-      "Sea pens",
-      "Sea anemones"
-     ],
-     "context": "Sea lilies and feather stars are crinoids, echinoderms that catch drifting food with their feathery arms. Sea lilies were far more common in ancient seas than now, and some still stand on their stalks in deep water today. Sea fans, sea pens and sea anemones are cnidarians, cousins of the jellyfish."
-    },
-    "why": "The stem never said what sort of animal a feather star is, so sea fans and sea pens fitted: it is now a cousin of the sea stars and no kin to the corals, and sea pens gave way to sea urchins."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that a feather star is an animal of the starfish's family. A sea pen also stands on a stalk and looks like a feather, and a sea fan stands fixed too, so a reader who does not know what sort of animal this is can only choose by the sound of the names."
-  }
- },
  "20c58781bc": {
   "first": {
    "question": "A sea cucumber lies on the sea floor like a fat, leathery sausage, gathering mud into its mouth with a ring of short tentacles. Which animals are its closest kin?",
@@ -105,42 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Everything told (a sausage shape, eating mud, a ring of tentacles) points to worms or sea anemones. Give one mark of its true kin: five rows of tiny tube feet run along its body, or its body is built in five parts round the middle."
-  }
- },
- "7da489aec3": {
-  "first": {
-   "question": "A sea urchin creeps slowly over a rock, grazing on the algae that coat the stone. Its mouth sits on its underside, pressed to the rock. What does it scrape the algae off with?",
-   "answer": "Five teeth that point to the middle",
-   "choices": [
-    "Five teeth that point to the middle",
-    "Two jaws that bite from side to side",
-    "A tongue lined with thousands of teeth",
-    "A stomach it pushes out of its mouth"
-   ],
-   "context": "A sea urchin's mouth holds five hard teeth set in a ring, each pointing toward the centre, and they sharpen themselves as they wear. A snail scrapes with a tongue lined with thousands of tiny teeth, and it is the sea star, not the urchin, that pushes its stomach out of its mouth to eat."
   },
-  "first_hash": "e09c9cd83f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e09c9cd83f",
-    "was": {
-     "question": "A sea urchin creeps slowly over a rock, grazing on the algae that coat the stone. Its mouth sits on its underside, pressed to the rock. What does it scrape the algae off with?",
-     "answer": "Five teeth that point to the middle",
-     "choices": [
-      "Five teeth that point to the middle",
-      "Two jaws that bite from side to side",
-      "A tongue lined with thousands of teeth",
-      "A stomach it pushes out of its mouth"
-     ],
-     "context": "A sea urchin's mouth holds five hard teeth set in a ring, each pointing toward the centre, and they sharpen themselves as they wear. A snail scrapes with a tongue lined with thousands of tiny teeth, and it is the sea star, not the urchin, that pushes its stomach out of its mouth to eat."
-    },
-    "why": "A snail's rasping tongue fitted better than the answer: the stem now says what an urchin is and gives the star-shaped scratches, which only a ring of teeth can leave."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what a sea urchin is: a round, spiny cousin of the starfish, with its body built in fives. As told, a snail's rasping tongue fits scraping algae off a rock better than the answer does."
+  "check": {
+   "of": "74a69c82e49a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sea_cucumber",
+    "https://grokipedia.com/page/Sea_cucumber",
+    "https://www.manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/phylum-echinodermata"
+   ]
   }
  },
  "c80a5566a5": {
@@ -177,6 +80,26 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The middle of its back fits as well. Give what leads to the place: 'It has no front or back; any arm may lead the way, and as it crawls it lifts the end of the leading arm.'"
+  },
+  "check": {
+   "of": "a2b406d39890",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3896028",
+    "https://www.asnailsodyssey.com/index.php?x=381",
+    "https://en.wikipedia.org/wiki/Starfish",
+    "https://www.nationalgeographic.com/science/article/starfish-spot-the-way-home-with-eyes-on-their-arms"
+   ],
+   "note": "The arm-curling holds, and for the eyes' sake: Garm and Nilsson's own paper says that 'the tip bends 80-120 degrees upwards which raise the eyes from the substrate', and A Snail's Odyssey says that many species curl up the tips as they crawl, which leaves the eye exposed.",
+   "fix": [
+    [
+     "card: Sea stars have no head, yet most of them can see, with a small eye at the tip of each arm.",
+     "No part of a sea star looks like a head, yet most sea stars can see, with a small eye at the tip of each arm.",
+     "gene work since 2023 disputes"
+    ]
+   ]
   }
  },
  "f7d72ee9f1": {
@@ -213,6 +136,242 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what a sea cucumber is (a soft, sausage-shaped cousin of the sea stars) and that, like a sea star, it can grow lost parts again. Without the first I took it for something like a sea anemone, which stings with its tentacles, and that is one of the choices."
+  },
+  "check": {
+   "of": "197d17071307",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Sea_cucumber",
+    "https://en.wikipedia.org/wiki/Evisceration_(autotomy)",
+    "https://utmsi.utexas.edu/science-and-the-sea/print-article/this-cool-cucumber-regrows-itself/"
+   ]
+  }
+ },
+ "2c32b32898": {
+  "first": {
+   "question": "About 7,000 kinds of one group of animals without backbones live everywhere from the seashore to the deepest ocean floor. Yet not a single kind lives in a pond, a river or a lake. Which group is it?",
+   "answer": "Echinoderms",
+   "choices": [
+    "Echinoderms",
+    "Crustaceans",
+    "Cnidarians",
+    "Sponges"
+   ],
+   "context": "Echinoderms, the spiny-skinned animals (sea stars, sea urchins, sand dollars, brittle stars, sea cucumbers and sea lilies), live only in the sea, and very few can stand even the part-fresh water where rivers meet it. Ponds, rivers and lakes hold freshwater sponges, the hydra (a tiny cousin of the jellyfish) and crayfish, which are crustaceans like the lobster."
+  },
+  "first_hash": "1972427ac5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1972427ac5",
+    "was": {
+     "question": "About 7,000 kinds of one group of animals without backbones live everywhere from the seashore to the deepest ocean floor. Yet not a single kind lives in a pond, a river or a lake. Which group is it?",
+     "answer": "Echinoderms",
+     "choices": [
+      "Echinoderms",
+      "Crustaceans",
+      "Cnidarians",
+      "Sponges"
+     ],
+     "context": "Echinoderms, the spiny-skinned animals (sea stars, sea urchins, sand dollars, brittle stars, sea cucumbers and sea lilies), live only in the sea, and very few can stand even the part-fresh water where rivers meet it. Ponds, rivers and lakes hold freshwater sponges, the hydra (a tiny cousin of the jellyfish) and crayfish, which are crustaceans like the lobster."
+    },
+    "why": "Nothing was told of the animals, so sponges fitted as well: the stem now gives the five parts, the plates and the spines, and the context says why none lives in fresh water."
+   },
+   {
+    "round": "p2",
+    "from": "f8efa3414e",
+    "was": {
+     "question": "One group of animals has about 7,000 kinds, and none of them has a backbone. Most of them have bodies made of five matching parts, set round the middle like the slices of an orange. Hard plates lie just under the skin, and many kinds have bumps or sharp spines too. They live all over the sea, from the shore to the deepest ocean floor, but not one kind lives in a pond, a river or a lake. Which group is it?",
+     "answer": "Echinoderms",
+     "choices": [
+      "Echinoderms",
+      "Crustaceans",
+      "Cnidarians",
+      "Sponges"
+     ],
+     "context": "The echinoderms are sea stars, sea urchins, brittle stars and their kin. The name means \"spiny skin\" in Ancient Greek. The fluid inside their bodies is about as salty as the sea, and they can hardly stand fresh water. The other three groups all have members in rivers, ponds or lakes: crayfish are crustaceans, the tiny hydra is a cnidarian, and some sponges grow in lakes."
+    },
+    "why": "sea cucumbers have only bits"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing is told of the animals themselves, and that some sponges live in lakes is taught nowhere, so sponges fit as well. Say what they look like: 'Most have bodies built in fives, with hard, often spiny, plates under the skin.'"
+  },
+  "check": {
+   "of": "065b3f8efb34",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Echinoderm",
+    "https://www.manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/phylum-echinodermata"
+   ],
+   "fix": [
+    [
+     "Hard plates lie just under the skin, and many kinds have bumps or sharp spines too.",
+     "Most have hard plates just under the skin, and many kinds have bumps or sharp spines too.",
+     "sea cucumbers have only bits"
+    ]
+   ]
+  }
+ },
+ "354c31f5ee": {
+  "first": {
+   "question": "A young feather star grows on a stalk fixed to the sea floor, then breaks free and crawls off on its feathery arms. Its closest cousins keep their stalks as adults, and in ancient seas they grew so thick that some beds of rock are made almost wholly of their broken pieces. What are they called?",
+   "answer": "Sea lilies",
+   "choices": [
+    "Sea lilies",
+    "Sea fans",
+    "Sea pens",
+    "Sea anemones"
+   ],
+   "context": "Sea lilies and feather stars are crinoids, echinoderms that catch drifting food with their feathery arms. Sea lilies were far more common in ancient seas than now, and some still stand on their stalks in deep water today. Sea fans, sea pens and sea anemones are cnidarians, cousins of the jellyfish."
+  },
+  "first_hash": "93c5a17725",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "93c5a17725",
+    "was": {
+     "question": "A young feather star grows on a stalk fixed to the sea floor, then breaks free and crawls off on its feathery arms. Its closest cousins keep their stalks as adults, and in ancient seas they grew so thick that some beds of rock are made almost wholly of their broken pieces. What are they called?",
+     "answer": "Sea lilies",
+     "choices": [
+      "Sea lilies",
+      "Sea fans",
+      "Sea pens",
+      "Sea anemones"
+     ],
+     "context": "Sea lilies and feather stars are crinoids, echinoderms that catch drifting food with their feathery arms. Sea lilies were far more common in ancient seas than now, and some still stand on their stalks in deep water today. Sea fans, sea pens and sea anemones are cnidarians, cousins of the jellyfish."
+    },
+    "why": "The stem never said what sort of animal a feather star is, so sea fans and sea pens fitted: it is now a cousin of the sea stars and no kin to the corals, and sea pens gave way to sea urchins."
+   },
+   {
+    "round": "p2",
+    "from": "354c31f5ee",
+    "was": {
+     "question": "A feather star is an animal, a cousin of the sea stars and not of the corals. A young one grows on a stalk fixed to the sea floor. Later it breaks free and crawls away. Its nearest cousins stay on their stalks all their lives and catch bits of food that drift past. In ancient seas they grew so thick that some beds of rock are made almost wholly of their broken pieces. What are these cousins called?",
+     "answer": "Sea lilies",
+     "choices": [
+      "Sea lilies",
+      "Sea fans",
+      "Sea urchins",
+      "Sea anemones"
+     ],
+     "context": "In spite of the name, sea lilies are animals, and they catch their food with feathery arms. Their stalks are built of small, hard rings, and these make good fossils. A few kinds still stand on their stalks in deep water today. Sea fans and sea anemones are kin to the corals. A sea urchin is a cousin of the sea stars too, but it has no stalk and creeps about."
+    },
+    "why": "about one crinoid in five"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that a feather star is an animal of the starfish's family. A sea pen also stands on a stalk and looks like a feather, and a sea fan stands fixed too, so a reader who does not know what sort of animal this is can only choose by the sound of the names."
+  },
+  "check": {
+   "of": "495ff7ef669d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Crinoid",
+    "https://en.wikipedia.org/wiki/Crinoid"
+   ],
+   "fix": [
+    [
+     "A few kinds still stand on their stalks in deep water today.",
+     "Some kinds still stand on their stalks in deep water today.",
+     "about one crinoid in five"
+    ],
+    [
+     "card: A few still stand on their stalks in deep water today.",
+     "Some still stand on their stalks in deep water today.",
+     "about one crinoid in five"
+    ]
+   ]
+  }
+ },
+ "7da489aec3": {
+  "first": {
+   "question": "A sea urchin creeps slowly over a rock, grazing on the algae that coat the stone. Its mouth sits on its underside, pressed to the rock. What does it scrape the algae off with?",
+   "answer": "Five teeth that point to the middle",
+   "choices": [
+    "Five teeth that point to the middle",
+    "Two jaws that bite from side to side",
+    "A tongue lined with thousands of teeth",
+    "A stomach it pushes out of its mouth"
+   ],
+   "context": "A sea urchin's mouth holds five hard teeth set in a ring, each pointing toward the centre, and they sharpen themselves as they wear. A snail scrapes with a tongue lined with thousands of tiny teeth, and it is the sea star, not the urchin, that pushes its stomach out of its mouth to eat."
+  },
+  "first_hash": "e09c9cd83f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e09c9cd83f",
+    "was": {
+     "question": "A sea urchin creeps slowly over a rock, grazing on the algae that coat the stone. Its mouth sits on its underside, pressed to the rock. What does it scrape the algae off with?",
+     "answer": "Five teeth that point to the middle",
+     "choices": [
+      "Five teeth that point to the middle",
+      "Two jaws that bite from side to side",
+      "A tongue lined with thousands of teeth",
+      "A stomach it pushes out of its mouth"
+     ],
+     "context": "A sea urchin's mouth holds five hard teeth set in a ring, each pointing toward the centre, and they sharpen themselves as they wear. A snail scrapes with a tongue lined with thousands of tiny teeth, and it is the sea star, not the urchin, that pushes its stomach out of its mouth to eat."
+    },
+    "why": "A snail's rasping tongue fitted better than the answer: the stem now says what an urchin is and gives the star-shaped scratches, which only a ring of teeth can leave."
+   },
+   {
+    "round": "p2",
+    "from": "7da489aec3",
+    "was": {
+     "question": "A sea urchin is a small, round animal covered in spines. It creeps slowly over a rock and feeds on the algae that coat the stone. Its mouth sits on its underside, pressed to the rock. Where it has fed, the rock may be marked with scratches in the shape of little stars. What does the urchin scrape the algae off with?",
+     "answer": "Five teeth that point to the middle",
+     "choices": [
+      "Five teeth that point to the middle",
+      "Two jaws that bite from side to side",
+      "A tongue lined with thousands of teeth",
+      "A stomach it pushes out of its mouth"
+     ],
+     "context": "The five hard teeth sit in a ring, so together they leave a star of scratches on the stone. They sharpen themselves as they wear. A snail scrapes algae off rocks too, but it does so with a tongue lined with thousands of tiny teeth. It is the sea star, not the urchin, that pushes its stomach out of its mouth to eat."
+    },
+    "why": "stem says 'may be marked'; not every snail grazes; one whole order does not"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what a sea urchin is: a round, spiny cousin of the starfish, with its body built in fives. As told, a snail's rasping tongue fits scraping algae off a rock better than the answer does."
+  },
+  "check": {
+   "of": "0dfbd3381142",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://qrius.si.edu/browse/object/10802754",
+    "https://grokipedia.com/page/Sea_urchin",
+    "https://www.app.pan.pl/archive/published/app52/app52-783.pdf",
+    "https://en.wikipedia.org/wiki/Starfish"
+   ],
+   "note": "The star-shaped scratches hold: the Smithsonian says that feeding by urchins makes a star-shaped imprint from the lantern, and fossil ones have a name of their own.",
+   "fix": [
+    [
+     "so together they leave a star of scratches on the stone.",
+     "so together they can leave a star of scratches on the stone.",
+     "stem says 'may be marked'"
+    ],
+    [
+     "A snail scrapes algae off rocks too, but it does so with a tongue lined with thousands of tiny teeth.",
+     "Many snails scrape algae off rocks too, but they do so with tongues lined with thousands of tiny teeth.",
+     "not every snail grazes"
+    ],
+    [
+     "It is the sea star, not the urchin, that pushes its stomach out of its mouth to eat.",
+     "It is many of the sea stars, and not the urchins, that push their stomachs out of their mouths to eat.",
+     "one whole order does not"
+    ]
+   ]
   }
  }
 }

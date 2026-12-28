@@ -1,76 +1,4 @@
 {
- "772236276e": {
-  "first": {
-   "question": "A tick hatches from its egg on six tiny legs. Which group of animals does a tick belong to?",
-   "answer": "Arachnids",
-   "choices": [
-    "Arachnids",
-    "Insects",
-    "Crustaceans",
-    "Centipedes"
-   ],
-   "context": "A tick is an arachnid, grouped with the mites and kin to spiders and scorpions. It gains a fourth pair of legs when it first molts, and a grown tick has eight legs and no antennae. People often mistake ticks for insects."
-  },
-  "first_hash": "f0a8f1cf26",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f0a8f1cf26",
-    "was": {
-     "question": "A tick hatches from its egg on six tiny legs. Which group of animals does a tick belong to?",
-     "answer": "Arachnids",
-     "choices": [
-      "Arachnids",
-      "Insects",
-      "Crustaceans",
-      "Centipedes"
-     ],
-     "context": "A tick is an arachnid, grouped with the mites and kin to spiders and scorpions. It gains a fourth pair of legs when it first molts, and a grown tick has eight legs and no antennae. People often mistake ticks for insects."
-    },
-    "why": "Six legs, the only clue, is the rule for insects; the stem now finishes the story of the legs."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Finish the story of the legs: a newly hatched tick has six, but after its first meal of blood it sheds its skin and comes out with two more. The only fact in the stem, six legs, is the very rule that a kid is taught for insects."
-  }
- },
- "c10531d129": {
-  "first": {
-   "question": "A horseshoe crab crawls up a beach in late spring to lay its eggs in the sand, its domed shell wet from the waves. Which animals are its closest kin?",
-   "answer": "Spiders and scorpions",
-   "choices": [
-    "Spiders and scorpions",
-    "Crabs and lobsters",
-    "Clams and snails",
-    "Beetles and cockroaches"
-   ],
-   "context": "Despite its name, the horseshoe crab is not a crab or any other crustacean. Like spiders and scorpions it has no antennae, and its first pair of limbs are chelicerae, small feeding limbs by its mouth (pincers in a horseshoe crab or a scorpion, fangs in a spider), so it belongs with them among the chelicerates."
-  },
-  "first_hash": "bf0c58cd05",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "bf0c58cd05",
-    "was": {
-     "question": "A horseshoe crab crawls up a beach in late spring to lay its eggs in the sand, its domed shell wet from the waves. Which animals are its closest kin?",
-     "answer": "Spiders and scorpions",
-     "choices": [
-      "Spiders and scorpions",
-      "Crabs and lobsters",
-      "Clams and snails",
-      "Beetles and cockroaches"
-     ],
-     "context": "Despite its name, the horseshoe crab is not a crab or any other crustacean. Like spiders and scorpions it has no antennae, and its first pair of limbs are chelicerae, small feeding limbs by its mouth (pincers in a horseshoe crab or a scorpion, fangs in a spider), so it belongs with them among the chelicerates."
-    },
-    "why": "The name, the shell and the beach all said crab; the stem now says that it is no true crab and gives the missing feelers, and a live choice replaces the crabs."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The name, the shell and the beach all say 'crabs and lobsters', and nothing told says otherwise. Say that it is no true crab: it has no feelers, and beside its mouth is a pair of small pincers such as no crab has."
-  }
- },
  "4551e39360": {
   "first": {
    "question": "A young barnacle glues itself head-first to a rock and stays there for life, walled inside a little cone of hard plates. When the tide washes over it, a trapdoor at the top opens. How does it catch its food?",
@@ -105,6 +33,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "I am never told what sort of animal a barnacle is, and a shut shell on a rock sounds like a clam or a mussel, which do suck water in. Say that it is a kin of crabs and shrimps, not of clams, and that it eats the tiny life that drifts by; then 'glued head-first' leads to the answer."
+  },
+  "check": {
+   "of": "2b99e7aece67",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barnacle"
+   ]
   }
  },
  "2f8c3035d5": {
@@ -141,6 +78,170 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A sting at the tail fits just as well. Say that a centipede has no sting at its tail, that its jaws only chew, and that it grabs its prey close under its head; or tell that a pair of its limbs turned into hollow claws long ago and ask which pair."
+  },
+  "check": {
+   "of": "f508360f4a00",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Forcipule",
+    "https://grokipedia.com/page/Scutigera_coleoptrata",
+    "https://en.wikipedia.org/wiki/Scutigera_coleoptrata"
+   ],
+   "fix": [
+    [
+     "card: A house centipede grabs cockroaches and spiders with those claws",
+     "A house centipede stabs cockroaches and spiders with those claws",
+     "its claws stab, not grip"
+    ]
+   ]
+  }
+ },
+ "f800c01641": {
+  "first": {
+   "question": "A tick hatches from its egg on six tiny legs. Which group of animals does a tick belong to?",
+   "answer": "Arachnids",
+   "choices": [
+    "Arachnids",
+    "Insects",
+    "Crustaceans",
+    "Centipedes"
+   ],
+   "context": "A tick is an arachnid, grouped with the mites and kin to spiders and scorpions. It gains a fourth pair of legs when it first molts, and a grown tick has eight legs and no antennae. People often mistake ticks for insects."
+  },
+  "first_hash": "f0a8f1cf26",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f0a8f1cf26",
+    "was": {
+     "question": "A tick hatches from its egg on six tiny legs. Which group of animals does a tick belong to?",
+     "answer": "Arachnids",
+     "choices": [
+      "Arachnids",
+      "Insects",
+      "Crustaceans",
+      "Centipedes"
+     ],
+     "context": "A tick is an arachnid, grouped with the mites and kin to spiders and scorpions. It gains a fourth pair of legs when it first molts, and a grown tick has eight legs and no antennae. People often mistake ticks for insects."
+    },
+    "why": "Six legs, the only clue, is the rule for insects; the stem now finishes the story of the legs."
+   },
+   {
+    "round": "p2",
+    "from": "772236276e",
+    "was": {
+     "question": "A tick is a tiny animal that lives on blood. It hatches from its egg on six legs, climbs onto an animal and feeds. Then it drops off, sheds its skin and comes out with two more legs, which it keeps for the rest of its life. Which group of animals does a tick belong to?",
+     "answer": "Arachnids",
+     "choices": [
+      "Arachnids",
+      "Insects",
+      "Crustaceans",
+      "Centipedes"
+     ],
+     "context": "Arachnids have eight legs, and a tick has eight from its first molt on. Its closest kin are the mites, and spiders and scorpions are its cousins. People often mistake ticks for insects, but a grown insect has six legs, and it has feelers on its head, which no arachnid has."
+    },
+    "why": "some kinds stay on"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Finish the story of the legs: a newly hatched tick has six, but after its first meal of blood it sheds its skin and comes out with two more. The only fact in the stem, six legs, is the very rule that a kid is taught for insects."
+  },
+  "check": {
+   "of": "190c1c9bf215",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Tick",
+    "https://en.wikipedia.org/wiki/Dermacentor_albipictus",
+    "https://extension.umaine.edu/ticks/tick-biology/"
+   ],
+   "note": "One-host ticks, such as the winter tick, shed their skin on the animal and do not drop off first.",
+   "fix": [
+    [
+     "Then it drops off, sheds its skin and comes out with two more legs",
+     "After that meal it sheds its skin and comes out with two more legs",
+     "some kinds stay on"
+    ]
+   ]
+  }
+ },
+ "d46cd6c8ad": {
+  "first": {
+   "question": "A horseshoe crab crawls up a beach in late spring to lay its eggs in the sand, its domed shell wet from the waves. Which animals are its closest kin?",
+   "answer": "Spiders and scorpions",
+   "choices": [
+    "Spiders and scorpions",
+    "Crabs and lobsters",
+    "Clams and snails",
+    "Beetles and cockroaches"
+   ],
+   "context": "Despite its name, the horseshoe crab is not a crab or any other crustacean. Like spiders and scorpions it has no antennae, and its first pair of limbs are chelicerae, small feeding limbs by its mouth (pincers in a horseshoe crab or a scorpion, fangs in a spider), so it belongs with them among the chelicerates."
+  },
+  "first_hash": "bf0c58cd05",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bf0c58cd05",
+    "was": {
+     "question": "A horseshoe crab crawls up a beach in late spring to lay its eggs in the sand, its domed shell wet from the waves. Which animals are its closest kin?",
+     "answer": "Spiders and scorpions",
+     "choices": [
+      "Spiders and scorpions",
+      "Crabs and lobsters",
+      "Clams and snails",
+      "Beetles and cockroaches"
+     ],
+     "context": "Despite its name, the horseshoe crab is not a crab or any other crustacean. Like spiders and scorpions it has no antennae, and its first pair of limbs are chelicerae, small feeding limbs by its mouth (pincers in a horseshoe crab or a scorpion, fangs in a spider), so it belongs with them among the chelicerates."
+    },
+    "why": "The name, the shell and the beach all said crab; the stem now says that it is no true crab and gives the missing feelers, and a live choice replaces the crabs."
+   },
+   {
+    "round": "p2",
+    "from": "c10531d129",
+    "was": {
+     "question": "A horseshoe crab crawls up a beach in late spring to lay its eggs in the sand. It has a hard, domed shell and jointed legs, but it is not a true crab. Crabs have feelers on their heads, and a horseshoe crab has none. It picks up its food with two small pincers beside its mouth. Which animals are its closest kin?",
+     "answer": "Spiders and scorpions",
+     "choices": [
+      "Spiders and scorpions",
+      "Beetles and cockroaches",
+      "Centipedes and millipedes",
+      "Clams and snails"
+     ],
+     "context": "Horseshoe crabs, spiders and scorpions all lack feelers, while crabs, insects and centipedes have them. All three also have a special first pair of limbs by the mouth, called chelicerae. A spider's are fangs, and a scorpion's and a horseshoe crab's are small pincers."
+    },
+    "why": "leg claws pick food up; the fang is the tip"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The name, the shell and the beach all say 'crabs and lobsters', and nothing told says otherwise. Say that it is no true crab: it has no feelers, and beside its mouth is a pair of small pincers such as no crab has."
+  },
+  "check": {
+   "of": "ec1770d396b6",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "A horseshoe crab does not pick up its food with the two small pincers by its mouth. It catches soft food with the claws on its walking legs and grinds it between the bases of its legs; the small pincers (chelicerae) then put the food into the mouth. Say: 'It pushes food into its mouth with two small pincers.'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Horseshoe_crab",
+    "https://dnr.maryland.gov/ccs/pages/horseshoecrab-anatomy.aspx",
+    "https://grokipedia.com/page/Horseshoe_crab"
+   ],
+   "fix": [
+    [
+     "It picks up its food with two small pincers beside its mouth.",
+     "It pushes food into its mouth with two small pincers.",
+     "leg claws pick food up"
+    ],
+    [
+     "A spider's are fangs",
+     "A spider's end in fangs",
+     "the fang is the tip"
+    ]
+   ]
   }
  }
 }

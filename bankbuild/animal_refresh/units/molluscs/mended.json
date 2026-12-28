@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem never says what a squid is or what its ancestors were like, so legs or an anemone's tentacles are live. Say that a squid is a mollusc, and that its early ancestors crept over the sea floor under a shell, much as a snail or limpet does."
+  },
+  "check": {
+   "of": "f5c273bfb605",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Cephalopod",
+    "https://en.wikipedia.org/wiki/Evolution_of_cephalopods",
+    "https://research.si.edu/publication-details/?id=53406",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5041568"
+   ]
   }
  },
  "504cb92048": {
@@ -69,6 +81,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Clear as glass, flapping, no shell: all of it says jellyfish. Tell one snail mark (it hatches with a tiny coiled shell and drops it within days, or its two wings are what a garden snail has as its foot), or tell that it is a snail and ask what became of the shell or the foot."
+  },
+  "check": {
+   "of": "6e75297ab1ab",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Clione_limacina"
+   ]
   }
  },
  "92957c2c35": {
@@ -105,42 +126,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "With 'bone' and 'fish' in the names, a backbone fits, and so does an empty egg case found on a beach. Say that a cuttlefish is no fish but a soft-bodied hunter with eight arms and two tentacles, a cousin of the squid and, further off, of the snail, and that the cuttlebone lies inside its body and helps it float."
-  }
- },
- "cdb1e2d50b": {
-  "first": {
-   "question": "A chambered nautilus's coiled shell is divided inside into about thirty chambers. Where in the shell does the living animal keep its soft body?",
-   "answer": "In the last chamber, at the open end",
-   "choices": [
-    "In the last chamber, at the open end",
-    "In the first chamber, at the centre",
-    "Coiled through all of the chambers",
-    "In the middle chambers, safe from bites"
-   ],
-   "context": "A nautilus lives in the last and biggest chamber, at the shell's open end. As it grows it builds a bigger chamber in front, moves forward into it and seals the old one off behind a wall, so its body never fills the chambers behind it. It is the only cephalopod alive today with a true shell on the outside."
   },
-  "first_hash": "fee59420b4",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "fee59420b4",
-    "was": {
-     "question": "A chambered nautilus's coiled shell is divided inside into about thirty chambers. Where in the shell does the living animal keep its soft body?",
-     "answer": "In the last chamber, at the open end",
-     "choices": [
-      "In the last chamber, at the open end",
-      "In the first chamber, at the centre",
-      "Coiled through all of the chambers",
-      "In the middle chambers, safe from bites"
-     ],
-     "context": "A nautilus lives in the last and biggest chamber, at the shell's open end. As it grows it builds a bigger chamber in front, moves forward into it and seals the old one off behind a wall, so its body never fills the chambers behind it. It is the only cephalopod alive today with a true shell on the outside."
-    },
-    "why": "The stem never said what a nautilus is, how it eats or how its chambers are made, so a kid could take it for a snail coiled through its shell. All three are now told."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what a nautilus is and how its shell comes to have rooms: a sea animal, cousin to the squid, that catches food with its arms and walls off a new chamber behind it as it grows. I took it for a kind of snail, whose body does wind up through its shell."
+  "check": {
+   "of": "3b76639370c2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Cuttlebone"
+   ]
   }
  },
  "e8986fa4c4": {
@@ -177,42 +171,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the oyster makes the pearl itself: it cannot push the parasite out, so it walls it off, coating it in layer after layer. Then hardened slime and salt from the sea can be weighed against what an oyster already knows how to build."
-  }
- },
- "d61ac1fccf": {
-  "first": {
-   "question": "A blue dragon is a sea slug only a few centimetres long that drifts upside down on the warm open ocean, its frilly blue fingers spread like little wings. Most fish leave it alone, and a person who picks one up can be painfully stung. Where does its sting come from?",
-   "answer": "Stinging cells taken from its prey",
-   "choices": [
-    "Stinging cells taken from its prey",
-    "Stinging cells grown in its own skin",
-    "Sharp spines hidden in its fingers",
-    "Poison it soaks up from seaweed"
-   ],
-   "context": "The blue dragon eats the Portuguese man o' war, a drifting relative of the jellyfish whose tentacles carry stinging cells. The slug swallows the stingers without firing them and stores them in the tips of its fingers, keeping only the bigger of the man o' war's two main kinds, probably to give its own sting the most power. Stinging cells are made only by jellyfish and their kin, never by a slug."
   },
-  "first_hash": "f3bebe3594",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f3bebe3594",
-    "was": {
-     "question": "A blue dragon is a sea slug only a few centimetres long that drifts upside down on the warm open ocean, its frilly blue fingers spread like little wings. Most fish leave it alone, and a person who picks one up can be painfully stung. Where does its sting come from?",
-     "answer": "Stinging cells taken from its prey",
-     "choices": [
-      "Stinging cells taken from its prey",
-      "Stinging cells grown in its own skin",
-      "Sharp spines hidden in its fingers",
-      "Poison it soaks up from seaweed"
-     ],
-     "context": "The blue dragon eats the Portuguese man o' war, a drifting relative of the jellyfish whose tentacles carry stinging cells. The slug swallows the stingers without firing them and stores them in the tips of its fingers, keeping only the bigger of the man o' war's two main kinds, probably to give its own sting the most power. Stinging cells are made only by jellyfish and their kin, never by a slug."
-    },
-    "why": "The stem never said what the slug eats, so home-grown stinging cells fitted as well. It now tells its food and that no slug can grow a stinging cell, and asks how it comes by them (the same fact)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what it eats: the Portuguese man o' war and other floating stingers, tentacles and all. Then I can reason where the sting comes from; as told, stinging cells of its own fit just as well."
+  "check": {
+   "of": "2505635954ea",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Pearl",
+    "https://www.nhm.ac.uk/discover/quick-questions/how-do-oysters-make-pearls.html"
+   ]
   }
  },
  "88e0dfd17d": {
@@ -249,6 +217,166 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "A clamped foot (a limpet's way) and a cemented shell (an oyster's) are live. Say that a mussel can let go and shift a little way over the rock, and that a gap shows between its shell and the stone."
+  },
+  "check": {
+   "of": "aca67ca8f916",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.kqed.org/science/1981819/yep-mussels-grow-beards-with-their-feet",
+    "https://grokipedia.com/page/Mussel",
+    "https://news.mit.edu/2013/unraveling-the-secrets-of-mussels-stickiness-0723"
+   ]
+  }
+ },
+ "eae03e830d": {
+  "first": {
+   "question": "A chambered nautilus's coiled shell is divided inside into about thirty chambers. Where in the shell does the living animal keep its soft body?",
+   "answer": "In the last chamber, at the open end",
+   "choices": [
+    "In the last chamber, at the open end",
+    "In the first chamber, at the centre",
+    "Coiled through all of the chambers",
+    "In the middle chambers, safe from bites"
+   ],
+   "context": "A nautilus lives in the last and biggest chamber, at the shell's open end. As it grows it builds a bigger chamber in front, moves forward into it and seals the old one off behind a wall, so its body never fills the chambers behind it. It is the only cephalopod alive today with a true shell on the outside."
+  },
+  "first_hash": "fee59420b4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fee59420b4",
+    "was": {
+     "question": "A chambered nautilus's coiled shell is divided inside into about thirty chambers. Where in the shell does the living animal keep its soft body?",
+     "answer": "In the last chamber, at the open end",
+     "choices": [
+      "In the last chamber, at the open end",
+      "In the first chamber, at the centre",
+      "Coiled through all of the chambers",
+      "In the middle chambers, safe from bites"
+     ],
+     "context": "A nautilus lives in the last and biggest chamber, at the shell's open end. As it grows it builds a bigger chamber in front, moves forward into it and seals the old one off behind a wall, so its body never fills the chambers behind it. It is the only cephalopod alive today with a true shell on the outside."
+    },
+    "why": "The stem never said what a nautilus is, how it eats or how its chambers are made, so a kid could take it for a snail coiled through its shell. All three are now told."
+   },
+   {
+    "round": "p2",
+    "from": "cdb1e2d50b",
+    "was": {
+     "question": "A chambered nautilus is a cousin of the squid that lives in a coiled shell up to about 20 centimetres across. It grabs crabs and shrimp with dozens of thin tentacles that it stretches out of the shell. As it grows it builds new chambers, each one bigger than the one before, until there are about thirty. A wall shuts each chamber off from the next, with only a thin tube running through. Where in the shell does the animal keep its soft body?",
+     "answer": "In the last chamber, at the open end",
+     "choices": [
+      "In the last chamber, at the open end",
+      "In the first chamber, at the centre",
+      "Coiled through all of the chambers",
+      "In the middle chambers, safe from bites"
+     ],
+     "context": "The last chamber is the biggest and the newest, and it is the only one with a way out to the sea. Whenever the nautilus outgrows its room, it moves forward into a new one and seals the old one off behind it. The chambers further back are the rooms it lived in when it was younger."
+    },
+    "why": "a few reach 25 centimetres; mostly a scavenger, hunting disputed"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a nautilus is and how its shell comes to have rooms: a sea animal, cousin to the squid, that catches food with its arms and walls off a new chamber behind it as it grows. I took it for a kind of snail, whose body does wind up through its shell."
+  },
+  "check": {
+   "of": "5b17053ee3d0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Chambered_nautilus",
+    "https://www.montereybayaquarium.org/animals/animals-a-to-z/chambered-nautilus",
+    "https://en.wikipedia.org/wiki/Chambered_nautilus",
+    "https://australian.museum/learn/animals/molluscs/nautilus-pompilius/"
+   ],
+   "note": "How much a nautilus hunts is argued over: Monterey Bay Aquarium says that it preys on crabs and shrimp, the Australian Museum calls it a scavenger that hunts when it can, and Grokipedia says that no hunt of living prey has been verified. The new words hold on every view.",
+   "fix": [
+    [
+     "in a coiled shell up to about 20 centimetres across.",
+     "in a coiled shell about 20 centimetres across.",
+     "a few reach 25 centimetres"
+    ],
+    [
+     "It grabs crabs and shrimp with dozens of thin tentacles that it stretches out of the shell.",
+     "It feeds on crabs, shrimp and dead fish, and it holds them with dozens of thin tentacles that it stretches out of the shell.",
+     "mostly a scavenger, hunting disputed"
+    ]
+   ]
+  }
+ },
+ "8fb84f226b": {
+  "first": {
+   "question": "A blue dragon is a sea slug only a few centimetres long that drifts upside down on the warm open ocean, its frilly blue fingers spread like little wings. Most fish leave it alone, and a person who picks one up can be painfully stung. Where does its sting come from?",
+   "answer": "Stinging cells taken from its prey",
+   "choices": [
+    "Stinging cells taken from its prey",
+    "Stinging cells grown in its own skin",
+    "Sharp spines hidden in its fingers",
+    "Poison it soaks up from seaweed"
+   ],
+   "context": "The blue dragon eats the Portuguese man o' war, a drifting relative of the jellyfish whose tentacles carry stinging cells. The slug swallows the stingers without firing them and stores them in the tips of its fingers, keeping only the bigger of the man o' war's two main kinds, probably to give its own sting the most power. Stinging cells are made only by jellyfish and their kin, never by a slug."
+  },
+  "first_hash": "f3bebe3594",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f3bebe3594",
+    "was": {
+     "question": "A blue dragon is a sea slug only a few centimetres long that drifts upside down on the warm open ocean, its frilly blue fingers spread like little wings. Most fish leave it alone, and a person who picks one up can be painfully stung. Where does its sting come from?",
+     "answer": "Stinging cells taken from its prey",
+     "choices": [
+      "Stinging cells taken from its prey",
+      "Stinging cells grown in its own skin",
+      "Sharp spines hidden in its fingers",
+      "Poison it soaks up from seaweed"
+     ],
+     "context": "The blue dragon eats the Portuguese man o' war, a drifting relative of the jellyfish whose tentacles carry stinging cells. The slug swallows the stingers without firing them and stores them in the tips of its fingers, keeping only the bigger of the man o' war's two main kinds, probably to give its own sting the most power. Stinging cells are made only by jellyfish and their kin, never by a slug."
+    },
+    "why": "The stem never said what the slug eats, so home-grown stinging cells fitted as well. It now tells its food and that no slug can grow a stinging cell, and asks how it comes by them (the same fact)."
+   },
+   {
+    "round": "p2",
+    "from": "d61ac1fccf",
+    "was": {
+     "question": "A blue dragon is a sea slug only a few centimetres long that drifts upside down on the warm open ocean. Its main food, the Portuguese man o' war, is a floating relative of the jellyfish. A person who picks up a blue dragon can be painfully stung, because the tips of its frilly blue fingers are packed with stinging cells. Yet only jellyfish and their relatives can grow stinging cells, and no slug is one of those. How does the blue dragon get them?",
+     "answer": "It takes them from its prey",
+     "choices": [
+      "It takes them from its prey",
+      "It hatches with a supply of them",
+      "It soaks them up from the seawater",
+      "It has tiny jellyfish living on its skin"
+     ],
+     "context": "The man o' war's long tentacles are armed with stinging cells. The slug swallows the stingers without setting them off, and they pass into the tips of its fingers, ready to use. It keeps only the bigger of the two main kinds, probably to give its own sting the most power. Most fish leave the slug alone."
+    },
+    "why": "one prey among several"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what it eats: the Portuguese man o' war and other floating stingers, tentacles and all. Then I can reason where the sting comes from; as told, stinging cells of its own fit just as well."
+  },
+  "check": {
+   "of": "c999fe91e5f1",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "'Its main food, the Portuguese man o' war' is too sweeping. Wikipedia lists the man o' war among several prey (by-the-wind sailors, blue buttons, violet snails), Grokipedia names it as one of the stinging drifters that the slug eats, and feeding trials in the Sargasso Sea (Marine Biodiversity, 2021) found an equal preference for all the prey offered. An older preference for the man o' war is told only at second hand. The rest holds. Right words: 'It feeds on the Portuguese man o' war, a floating relative of the jellyfish.'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glaucus_atlanticus",
+    "https://grokipedia.com/page/Glaucus_atlanticus",
+    "https://link.springer.com/article/10.1007/s12526-021-01233-5",
+    "https://www.nhm.ac.uk/discover/nudibranchs-psychedelic-thieves-of-the-sea.html"
+   ],
+   "fix": [
+    [
+     "Its main food, the Portuguese man o' war, is a floating relative of the jellyfish.",
+     "It feeds on the Portuguese man o' war, a floating relative of the jellyfish.",
+     "one prey among several"
+    ]
+   ],
+   "note": "The 2021 study was read in a search extract of its abstract."
   }
  }
 }

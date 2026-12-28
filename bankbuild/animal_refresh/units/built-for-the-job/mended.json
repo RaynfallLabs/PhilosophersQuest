@@ -33,42 +33,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The horse is brought in and then dropped, and 'bunched' alone, 'stretched' alone and both all fit. Say that the horse left the ground once in a stride, with its legs gathered, and that the cheetah's back bends and straightens like a spring, so that a far smaller animal matches the horse's stride."
-  }
- },
- "6b84ce57b2": {
-  "first": {
-   "question": "A pileated woodpecker chisels a rectangular hole into a dead tree, hammering the wood with its beak again and again. Sam Van Wassenbergh's team filmed pileated and other woodpeckers pecking in slow motion, to test whether spongy bone in the skull cushions the brain like the foam in a helmet. They tracked spots on the beak and over the braincase. What did they see?",
-   "answer": "The braincase stopped as sharply as the beak",
-   "choices": [
-    "The braincase stopped as sharply as the beak",
-    "The braincase stopped more gently than the beak",
-    "The beak bent at each blow and soaked up the jolt",
-    "The head twisted aside and turned the jolt away"
-   ],
-   "context": "Beak and braincase slowed down just as hard, so nothing in the skull softens the blow: the head works as a stiff hammer, and a cushion would only waste the force of each peck. A woodpecker's brain is small enough to take jolts beyond what would concuss a monkey or a person."
   },
-  "first_hash": "4a0fe0f35c",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "4a0fe0f35c",
-    "was": {
-     "question": "A pileated woodpecker chisels a rectangular hole into a dead tree, hammering the wood with its beak again and again. Sam Van Wassenbergh's team filmed pileated and other woodpeckers pecking in slow motion, to test whether spongy bone in the skull cushions the brain like the foam in a helmet. They tracked spots on the beak and over the braincase. What did they see?",
-     "answer": "The braincase stopped as sharply as the beak",
-     "choices": [
-      "The braincase stopped as sharply as the beak",
-      "The braincase stopped more gently than the beak",
-      "The beak bent at each blow and soaked up the jolt",
-      "The head twisted aside and turned the jolt away"
-     ],
-     "context": "Beak and braincase slowed down just as hard, so nothing in the skull softens the blow: the head works as a stiff hammer, and a cushion would only waste the force of each peck. A woodpecker's brain is small enough to take jolts beyond what would concuss a monkey or a person."
-    },
-    "why": "Either result made sense of the test and the helmet story pointed to the wrong one: the finding is now told, with why the brain is safe, and the question asks what a stiff head is good for. Key changed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Both results fit a test, and the helmet story makes the wrong one the natural guess. Give the reason that settles it: 'A cushion that softened the blow for the brain would soften it for the wood as well, and the bird would have to hit harder.' Say what each result would mean, and that its brain is too small and light to be hurt by such a stop."
+  "check": {
+   "of": "8bb48b2bbb75",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.eurekalert.org/news-releases/744884"
+   ]
   }
  },
  "3e202bf04f": {
@@ -105,6 +78,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what it wants to do: 'A chameleon catches an insect by shooting out its tongue, and it must first judge just how far off the insect is.' Without the aim, each eye keeping to its own half fits an animal whose eyes move separately."
+  },
+  "check": {
+   "of": "da12f5cff0e5",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sciencedaily.com/releases/2015/08/150820095537.htm"
+   ]
   }
  },
  "5532e9f181": {
@@ -141,6 +123,86 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that people had taken the tail for a prop, that the front legs mostly hold the body up, and that the hind feet are off the ground just when the body has to be moved forward; and say whether 'the legs' means all four together. Now any of the four fits, and the prop fits best."
+  },
+  "check": {
+   "of": "d8ecd11593ee",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sfu.ca/locomotionlab/assets/oconnor-etal-kangaroo-tail-and-locomotion2014.pdf"
+   ]
+  }
+ },
+ "7b7e7ea6fa": {
+  "first": {
+   "question": "A pileated woodpecker chisels a rectangular hole into a dead tree, hammering the wood with its beak again and again. Sam Van Wassenbergh's team filmed pileated and other woodpeckers pecking in slow motion, to test whether spongy bone in the skull cushions the brain like the foam in a helmet. They tracked spots on the beak and over the braincase. What did they see?",
+   "answer": "The braincase stopped as sharply as the beak",
+   "choices": [
+    "The braincase stopped as sharply as the beak",
+    "The braincase stopped more gently than the beak",
+    "The beak bent at each blow and soaked up the jolt",
+    "The head twisted aside and turned the jolt away"
+   ],
+   "context": "Beak and braincase slowed down just as hard, so nothing in the skull softens the blow: the head works as a stiff hammer, and a cushion would only waste the force of each peck. A woodpecker's brain is small enough to take jolts beyond what would concuss a monkey or a person."
+  },
+  "first_hash": "4a0fe0f35c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4a0fe0f35c",
+    "was": {
+     "question": "A pileated woodpecker chisels a rectangular hole into a dead tree, hammering the wood with its beak again and again. Sam Van Wassenbergh's team filmed pileated and other woodpeckers pecking in slow motion, to test whether spongy bone in the skull cushions the brain like the foam in a helmet. They tracked spots on the beak and over the braincase. What did they see?",
+     "answer": "The braincase stopped as sharply as the beak",
+     "choices": [
+      "The braincase stopped as sharply as the beak",
+      "The braincase stopped more gently than the beak",
+      "The beak bent at each blow and soaked up the jolt",
+      "The head twisted aside and turned the jolt away"
+     ],
+     "context": "Beak and braincase slowed down just as hard, so nothing in the skull softens the blow: the head works as a stiff hammer, and a cushion would only waste the force of each peck. A woodpecker's brain is small enough to take jolts beyond what would concuss a monkey or a person."
+    },
+    "why": "Either result made sense of the test and the helmet story pointed to the wrong one: the finding is now told, with why the brain is safe, and the question asks what a stiff head is good for. Key changed."
+   },
+   {
+    "round": "p2",
+    "from": "6b84ce57b2",
+    "was": {
+     "question": "A pileated woodpecker chisels rectangular holes in the trunks of dead trees, swinging its head like a hammer. People long supposed that spongy bone in its skull cushioned the brain at each blow, as foam does in a helmet. Sam Van Wassenbergh's team tested the idea by filming woodpeckers in slow motion. They found no cushion at work: the braincase stopped just as sharply as the beak. The jolt does the bird no harm, for its brain is small enough to take it. What does a woodpecker gain from a head that stiff?",
+     "answer": "Each blow cuts deeper into the wood",
+     "choices": [
+      "Each blow cuts deeper into the wood",
+      "Each blow stops the brain more gently",
+      "Each blow is soaked up by spongy bone",
+      "Each blow bends the beak, not the skull"
+     ],
+     "context": "A cushion would soak up part of every blow, and the bird would have to pound harder to cut as deep. With none, the head works as a stiff hammer and the force goes into the tree. Each stop is sharper than one that would concuss a monkey or a person, but a small brain is strained less by the same jolt, and the woodpecker pecks with room to spare."
+    },
+    "why": "A calculation, not proven harmless"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Both results fit a test, and the helmet story makes the wrong one the natural guess. Give the reason that settles it: 'A cushion that softened the blow for the brain would soften it for the wood as well, and the bird would have to hit harder.' Say what each result would mean, and that its brain is too small and light to be hurt by such a stop."
+  },
+  "check": {
+   "of": "5e0cf7229f88",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "That the brain can take the jolt is the team's own calculation. 'Does the bird no harm' has not been shown: a 2018 study found tau protein in the brains of some woodpeckers and could not say whether it is a sign of harm.",
+   "sources": [
+    "https://physicstoday.aip.org/quick-study/why-woodpeckers-dont-get-concussions",
+    "https://www.eurekalert.org/news-releases/957444",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191526"
+   ],
+   "fix": [
+    [
+     "The jolt does the bird no harm, for its brain is small enough to take it.",
+     "They also worked out that the bird's brain is small enough to take the jolt.",
+     "A calculation, not proven harmless"
+    ]
+   ]
   }
  },
  "5cdea4edf4": {
@@ -172,11 +234,45 @@
      "context": "The aye-ayes found and opened hollows with no grub in them, though they opened more that held live, wriggling grubs, so the tapping finds the hollow itself, not the grub. Later, Erickson's team packed hollows with gelatin or foam, and the aye-ayes still dug in: the tap seems to pick up any break in the wood beneath the surface."
     },
     "why": "The purpose of the test was missing and the full hollows alone fitted as well: the results are now told, one against each wrong choice, and the question asks what they add up to. Key changed."
+   },
+   {
+    "round": "p2",
+    "from": "5cdea4edf4",
+    "was": {
+     "question": "An aye-aye, a lemur of Madagascar, hunts grubs that live inside wood. It taps along a branch with its long, thin middle finger, then gnaws in at one spot and hooks out the grub. Carl Erickson wanted to know what the tapping tells it, so he hid hollows inside pieces of wood and handed them to captive aye-ayes. They gnawed into hollows that held live grubs. They also gnawed into hollows with no grub at all and, in a later test, into hollows packed with foam or gelatin. What seems to be enough to set an aye-aye gnawing?",
+     "answer": "A break in the wood under the surface",
+     "choices": [
+      "A break in the wood under the surface",
+      "The stir of a live grub inside the wood",
+      "The smell of a grub through the wood",
+      "The echo of an empty space in the wood"
+     ],
+     "context": "The aye-ayes needed neither a grub nor an empty space. In the later tests even a flat break inside the wood, with no hollow at all, was enough to start them gnawing. They did open more of the hollows that held live, wriggling grubs, so they can sense those too. Damp rainforest wood seldom cracks by itself, so a break below the surface is worth a look: it may well be the work of a fat grub."
+    },
+    "why": "Source says only 'less frequent'"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what the test was for: does an aye-aye hear or smell the grub itself, or only find the hollow by the sound of its tapping? With no word on how it senses anything, going only for the full hollows fits just as well."
+  },
+  "check": {
+   "of": "9cd3e6406ac7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The source says that cracking is less frequent in damp wood, not that it seldom happens.",
+   "sources": [
+    "https://scholars.duke.edu/publication/651143",
+    "https://scholars.duke.edu/publication/651138"
+   ],
+   "fix": [
+    [
+     "Damp rainforest wood seldom cracks by itself, so",
+     "Damp rainforest wood cracks less often than dry wood, so",
+     "Source says only 'less frequent'"
+    ]
+   ]
   }
  },
  "9222cc9c4d": {
@@ -208,11 +304,44 @@
      "context": "Each claw is tied by tough fibres to a little knob of bone at the toe tip; it tears free of the knob and pierces the skin under the toe, so the frog strikes with bare bone, with none of the horny covering of a cat's or a bird's claw. How the claw goes back in, and how the torn skin heals, were still unknown when the team described it in 2008."
     },
     "why": "A claw under the skin fitted a slit, a sheath and drawn-back skin as well: the stem now says there is no pocket and no opening in the skin, and that the frog scratches with bare bone. Same fact, key reworded."
+   },
+   {
+    "round": "p2",
+    "from": "9222cc9c4d",
+    "was": {
+     "question": "When something grabs a hairy frog in a Central African forest stream, sharp claws spring from the toes of its hind feet, and the frog scratches with bare bone. David Blackburn's team studied preserved hairy frogs to find out where the claws are kept. Each is the pointed end bone of a toe, lying under the skin. A cat's claw has a special pocket to slide out of, but the frog's has none, and the skin over it is ordinary skin with no opening. How does the claw get out when a muscle in the foot pulls on it?",
+     "answer": "It breaks out through the frog's own skin",
+     "choices": [
+      "It breaks out through the frog's own skin",
+      "It slips out of a slit that shuts again",
+      "It rolls the toe's skin back like a sleeve",
+      "It pushes the skin out into a sharp point"
+     ],
+     "context": "Each claw is tied by tough fibers to a little knob of bone at the toe tip. When the muscle pulls, it tears free of the knob and pierces the skin under the toe, so the frog wounds itself each time it strikes. Earlier scientists had seen the torn skin and taken it for damage to the specimen. How the claw goes back in, and how the skin heals, were still unknown when the team described it in 2008."
+    },
+    "why": "'Each time' is not sourced"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what the team looked for and did not find: no slit in the skin over the claw and no sheath round it such as a cat has. A claw 'hidden under the skin' fits the slit, the sheath and the drawn-back skin as well as the answer."
+  },
+  "check": {
+   "of": "928d694a53e9",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "No source says that each strike makes a new wound, only that bringing out the claws makes one.",
+   "sources": [
+    "https://news.harvard.edu/gazette/story/2008/06/boning-up-on-frogs-defenses/"
+   ],
+   "fix": [
+    [
+     "so the frog wounds itself each time it strikes",
+     "so the frog wounds itself when it brings out its claws",
+     "'Each time' is not sourced"
+    ]
+   ]
   }
  }
 }

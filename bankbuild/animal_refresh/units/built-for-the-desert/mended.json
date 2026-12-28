@@ -33,6 +33,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "A fifth-grader pictures cactus in every desert, and cactus stems are plants as well as grasses are. Say what does grow there (scattered tufts of grass and small leafy shrubs, with no water near the surface), and drop or change the cactus choice."
+  },
+  "check": {
+   "of": "e4426814a8cb",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Addax"
+   ]
   }
  },
  "15a9b49e98": {
@@ -64,11 +73,51 @@
      "context": "The jerboa, a little rodent that hops on long back legs like a tiny kangaroo, spends the hot day in its burrow and comes out only after dark. The Cape ground squirrel of the Kalahari, the thorny devil and the roadrunner are all active by day; at midday the ground squirrel even shades itself with its bushy tail."
     },
     "why": "Three of the four animals were names that a 5th grader has never met; the stem now describes the jerboa and asks when it comes out (key changed, same fact)."
+   },
+   {
+    "round": "p2",
+    "from": "15a9b49e98",
+    "was": {
+     "question": "At noon a sandy desert can look empty, but animals are hiding under it. One is the jerboa, a small rodent with big eyes that hops about on its long hind legs, much as a kangaroo does. On a summer day it stays down in its burrow and plugs the doorway to keep out the hot air. When does it come out to feed?",
+     "answer": "After the sun goes down",
+     "choices": [
+      "After the sun goes down",
+      "Late in the morning",
+      "Right after it rains",
+      "Only on cloudy days"
+     ],
+     "context": "A jerboa comes out only after dark, when the desert has cooled. Its big eyes help it see at night, and it hops about looking for seeds, plants and insects. It gets its water from its food and does not need to drink. Many other desert animals hide from the sun in the same way."
+    },
+    "why": "They come out at dusk"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Three of the four are names that a grade 5 reader has never met, and the stem describes none of them. Say what sort of animal is meant and how it is made for its hours, such as huge eyes and ears, long hind legs for hopping, and a burrow it plugs against the heat of the day; or use animals that a kid knows."
+  },
+  "check": {
+   "of": "945ae3ae0b28",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The key is right for every kind I read about ('leave their burrow after sundown'; 'late dusk'). The context's 'only after dark' is a little too late: Wikipedia has jerboas busiest at twilight.",
+   "sources": [
+    "https://animaldiversity.org/accounts/Jaculus_jaculus/",
+    "https://animaldiversity.org/accounts/Jaculus_orientalis/",
+    "https://en.wikipedia.org/wiki/Jerboa"
+   ],
+   "fix": [
+    [
+     "A jerboa comes out only after dark, when the desert has cooled.",
+     "A jerboa waits until the sun has set and the desert has begun to cool.",
+     "They come out at dusk"
+    ],
+    [
+     "card: comes out only after dark",
+     "comes out only after sundown",
+     "They come out at dusk"
+    ]
+   ]
   }
  }
 }

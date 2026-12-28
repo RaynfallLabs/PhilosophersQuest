@@ -1,40 +1,4 @@
 {
- "a5e68fe399": {
-  "first": {
-   "question": "A brown trout swims by sweeping its body and tail from side to side. A bottlenose dolphin racing beside a boat beats its broad tail up and down instead. Why up and down?",
-   "answer": "Its backbone bends the way a running dog's does",
-   "choices": [
-    "Its backbone bends the way a running dog's does",
-    "Its tail flukes are its two back legs, joined",
-    "Its flippers would get in the way of a sideways stroke",
-    "Its heavy body would sink without strokes from below"
-   ],
-   "context": "A dolphin is a mammal, and its ancestors were four-legged land mammals, whose backbones bend up and down as they run, like a galloping dog's. Dolphins kept that bend, so their flat tail flukes beat up and down; the flukes are stiff, boneless fins, not legs. A fish's body and upright tail fin bend from side to side."
-  },
-  "first_hash": "cb1083e421",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "cb1083e421",
-    "was": {
-     "question": "A brown trout swims by sweeping its body and tail from side to side. A bottlenose dolphin racing beside a boat beats its broad tail up and down instead. Why up and down?",
-     "answer": "Its backbone bends the way a running dog's does",
-     "choices": [
-      "Its backbone bends the way a running dog's does",
-      "Its tail flukes are its two back legs, joined",
-      "Its flippers would get in the way of a sideways stroke",
-      "Its heavy body would sink without strokes from below"
-     ],
-     "context": "A dolphin is a mammal, and its ancestors were four-legged land mammals, whose backbones bend up and down as they run, like a galloping dog's. Dolphins kept that bend, so their flat tail flukes beat up and down; the flukes are stiff, boneless fins, not legs. A fish's body and upright tail fin bend from side to side."
-    },
-    "why": "The answer only raised the real question (why like a dog's?): the stem now says that a dolphin is a mammal whose ancestors lived on land and what became of their back legs."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The answer only raises the real question. Say what a dolphin is: 'A dolphin is no fish but a mammal, and its ancestors, some 50 million years ago, walked on land; their back legs dwindled away as they took to the sea.' That also rules out the flukes being the back legs. And say that it floats without swimming, so that 'its heavy body would sink' goes."
-  }
- },
  "2a981d0f00": {
   "first": {
    "question": "A squid fills the muscular sac of its body with seawater, then squeezes the sac shut hard and shoots away. Where does the water rush out?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say which way the squid goes: it shoots off with the tip of its body first and its arms trailing behind. Say too that its mouth does not open into the sac. Then only the tube below the head is left."
+  },
+  "check": {
+   "of": "bfd7c891ba53",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Squid",
+    "https://grokipedia.com/page/Squid"
+   ]
   }
  },
  "8d9a0aa4b8": {
@@ -105,6 +79,86 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that it has no loose skin or flaps of any kind, unlike a flying squirrel or a gliding lizard. Flaps along the sides are how most gliders do it, and nothing in the stem shuts them out."
+  },
+  "check": {
+   "of": "21701ec504ee",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Chrysopelea",
+    "https://www.uchicagomedicine.org/forefront/news/2002/august/u-of-c-researcher-tracks-path-of-flying-snake"
+   ]
+  }
+ },
+ "bf7e446c4e": {
+  "first": {
+   "question": "A brown trout swims by sweeping its body and tail from side to side. A bottlenose dolphin racing beside a boat beats its broad tail up and down instead. Why up and down?",
+   "answer": "Its backbone bends the way a running dog's does",
+   "choices": [
+    "Its backbone bends the way a running dog's does",
+    "Its tail flukes are its two back legs, joined",
+    "Its flippers would get in the way of a sideways stroke",
+    "Its heavy body would sink without strokes from below"
+   ],
+   "context": "A dolphin is a mammal, and its ancestors were four-legged land mammals, whose backbones bend up and down as they run, like a galloping dog's. Dolphins kept that bend, so their flat tail flukes beat up and down; the flukes are stiff, boneless fins, not legs. A fish's body and upright tail fin bend from side to side."
+  },
+  "first_hash": "cb1083e421",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cb1083e421",
+    "was": {
+     "question": "A brown trout swims by sweeping its body and tail from side to side. A bottlenose dolphin racing beside a boat beats its broad tail up and down instead. Why up and down?",
+     "answer": "Its backbone bends the way a running dog's does",
+     "choices": [
+      "Its backbone bends the way a running dog's does",
+      "Its tail flukes are its two back legs, joined",
+      "Its flippers would get in the way of a sideways stroke",
+      "Its heavy body would sink without strokes from below"
+     ],
+     "context": "A dolphin is a mammal, and its ancestors were four-legged land mammals, whose backbones bend up and down as they run, like a galloping dog's. Dolphins kept that bend, so their flat tail flukes beat up and down; the flukes are stiff, boneless fins, not legs. A fish's body and upright tail fin bend from side to side."
+    },
+    "why": "The answer only raised the real question (why like a dog's?): the stem now says that a dolphin is a mammal whose ancestors lived on land and what became of their back legs."
+   },
+   {
+    "round": "p2",
+    "from": "a5e68fe399",
+    "was": {
+     "question": "Fish, from a small trout to a huge shark, swim by sweeping the tail from side to side. A dolphin beats its tail up and down. A dolphin is not a fish but a mammal. Millions of years ago its ancestors lived on land and had four legs. As they took to the sea, their back legs shrank away to almost nothing. Why does a dolphin's tail go up and down?",
+     "answer": "Its backbone bends like a running dog's",
+     "choices": [
+      "Its backbone bends like a running dog's",
+      "Its backbone bends like a crawling snake's",
+      "Its tail is two back legs grown together",
+      "Its tail is too heavy to swing sideways"
+     ],
+     "context": "A dog's backbone bends up and down as it runs, and so did the backbones of the dolphin's ancestors on land. Dolphins kept that bend, so the tail beats up and down. A snake's backbone bends from side to side, as a fish's does. The two flat flukes at the end of a dolphin's tail are stiff fins, not legs."
+    },
+    "why": "rays and others do not"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The answer only raises the real question. Say what a dolphin is: 'A dolphin is no fish but a mammal, and its ancestors, some 50 million years ago, walked on land; their back legs dwindled away as they took to the sea.' That also rules out the flukes being the back legs. And say that it floats without swimming, so that 'its heavy body would sink' goes."
+  },
+  "check": {
+   "of": "9ce90554c28e",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "'Fish, from a small trout to a huge shark, swim by sweeping the tail from side to side' tells of all fish what holds for most: rays swim by waves of their wide fins, up and down, and knifefish, triggerfish and others by their other fins. Right words: 'Most fish, from a small trout to a huge shark, swim ...' ('Most fishes generate thrust using lateral movements of their body and caudal fin', Wikipedia). The rest is sound.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fish_locomotion",
+    "https://en.wikipedia.org/wiki/Evolution_of_cetaceans",
+    "https://askdruniverse.wsu.edu/2024/01/11/why-do-marine-mammals-have-horizontal-tails/"
+   ],
+   "fix": [
+    [
+     "Fish, from a small trout",
+     "Most fish, from a small trout",
+     "rays and others do not"
+    ]
+   ]
   }
  },
  "8170ab7c8f": {
@@ -136,11 +190,45 @@
      "context": "Muscles running from the ribs to the skin lift a stretch of belly skin forward, then pull back on it while its wide belly scales grip the ground like the treads on a tyre, and the body slides along over it. People once thought snakes crept this way by walking on their ribs, but the ribs take no steps: only the muscles and the skin move. A boa's two little spurs are claws over what is left of its hind legs, and they play no part in crawling."
     },
     "why": "Walking on the ribs fitted as well, and only a fact about the ribs could settle it: moved to the context; the stem now gives a dry body and gripping scales, and slime takes its place as a choice."
+   },
+   {
+    "round": "p2",
+    "from": "8170ab7c8f",
+    "was": {
+     "question": "A boa constrictor is a big, heavy snake. It can creep over the forest floor toward a sleeping bird in a straight line, slowly and almost without a sound. Its body does not bend from side to side as it goes. It is dry all over, and the wide scales underneath it can grip the ground. How does the boa move?",
+     "answer": "It shifts its belly skin ahead, then pulls its body along",
+     "choices": [
+      "It shifts its belly skin ahead, then pulls its body along",
+      "It slides along on a thin layer of slime, as a slug does",
+      "It pushes off with two tiny claws that it has near its tail",
+      "It makes tiny curves from side to side, too small to see"
+     ],
+     "context": "Muscles that run from its ribs to its skin lift a stretch of belly skin and set it down farther ahead. Then they pull back while the scales hold the ground, and the body slides forward. People once thought that a snake crept this way by walking on its ribs, but the ribs do not move. A boa's two tiny claws are what is left of its hind legs, and they do no work in crawling."
+    },
+    "why": "ribs ride along with body"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say something that settles the old belief that a snake walks on its ribs: that its ribs stay still inside it, or that a snake's skin is loose on its belly with wide scales that grip. The stem rules out only the curves."
+  },
+  "check": {
+   "of": "c9b3f6f02e65",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rectilinear_locomotion",
+    "https://www.sciencedaily.com/releases/2018/01/180112132922.htm"
+   ],
+   "note": "The ribs ride forward with the body; what they do not do is walk. The card already says it so.",
+   "fix": [
+    [
+     "but the ribs do not move.",
+     "but the ribs take no steps.",
+     "ribs ride along with body"
+    ]
+   ]
   }
  }
 }

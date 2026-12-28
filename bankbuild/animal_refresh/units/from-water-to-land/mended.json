@@ -1,40 +1,4 @@
 {
- "c329c6a673": {
-  "first": {
-   "question": "Eusthenopteron, a lobe-finned fish about 1.5 metres long, hunted in a shallow estuary in what is now Quebec more than 370 million years ago. What lay inside each of its front fins?",
-   "answer": "One upper arm bone, two forearm bones, no fingers",
-   "choices": [
-    "One upper arm bone, two forearm bones, no fingers",
-    "One upper arm bone, two forearm bones, five fingers",
-    "No arm bones at all, only a fan of thin bony rays",
-    "No arm bones at all, only rods of soft gristle"
-   ],
-   "context": "Its fossils show that, going out from the body, the fin held one bone, the humerus, then two side by side, the radius and ulna, then small bones like those of a wrist, but nothing like a hand. The thin rods round the fin's edge were fin rays, not fingers; a trout's fins are held up by such rays alone, and fingers and toes appear only later, in the first four-limbed animals."
-  },
-  "first_hash": "8cae520cdf",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "8cae520cdf",
-    "was": {
-     "question": "Eusthenopteron, a lobe-finned fish about 1.5 metres long, hunted in a shallow estuary in what is now Quebec more than 370 million years ago. What lay inside each of its front fins?",
-     "answer": "One upper arm bone, two forearm bones, no fingers",
-     "choices": [
-      "One upper arm bone, two forearm bones, no fingers",
-      "One upper arm bone, two forearm bones, five fingers",
-      "No arm bones at all, only a fan of thin bony rays",
-      "No arm bones at all, only rods of soft gristle"
-     ],
-     "context": "Its fossils show that, going out from the body, the fin held one bone, the humerus, then two side by side, the radius and ulna, then small bones like those of a wrist, but nothing like a hand. The thin rods round the fin's edge were fin rays, not fingers; a trout's fins are held up by such rays alone, and fingers and toes appear only later, in the first four-limbed animals."
-    },
-    "why": "A reader who did not know 'lobe-finned' could choose an ordinary fin of rays; the stem now tells the arm-like bones in order and asks what an arm has that the fin had not. Key changed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what 'lobe-finned' means (its fins grew on thick, fleshy stumps) and that it was a near cousin of the first animals to walk on land. To a reader who does not know the word, an ordinary fish's fan of rays fits."
-  }
- },
  "98352bcc7f": {
   "first": {
    "question": "Hans Fricke's team went down nearly 200 metres into the Indian Ocean in a small research submarine in 1987 and filmed coelacanths in the wild. A coelacanth has two pairs of fleshy, lobed fins under its body, one pair in front and one behind. How did each coelacanth in the films use them?",
@@ -69,42 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what a coelacanth is (a big old kind of fish, kin to the line that gave rise to four-legged animals, long thought to have died out) and what was expected: many had guessed that it crept over the bottom on those fins, but in the films it stayed clear of the rocks. As told, walking fits as well as the answer."
-  }
- },
- "68713f9b46": {
-  "first": {
-   "question": "Jennifer Clack's team dug fossils of Acanthostega out of rock in East Greenland in 1987. It lived about 365 million years ago and was one of the earliest animals with legs. A frog, a lizard and a person have no more than five fingers on a hand. How many fingers did Acanthostega have on each hand?",
-   "answer": "Eight",
-   "choices": [
-    "Five",
-    "Six",
-    "Seven",
-    "Eight"
-   ],
-   "context": "Michael Coates and Clack counted eight fingers on its front limb, webbed together like a paddle. Ichthyostega had seven toes on each hind foot and Tulerpeton six; five became the rule only later."
   },
-  "first_hash": "6df716e99c",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "6df716e99c",
-    "was": {
-     "question": "Jennifer Clack's team dug fossils of Acanthostega out of rock in East Greenland in 1987. It lived about 365 million years ago and was one of the earliest animals with legs. A frog, a lizard and a person have no more than five fingers on a hand. How many fingers did Acanthostega have on each hand?",
-     "answer": "Eight",
-     "choices": [
-      "Five",
-      "Six",
-      "Seven",
-      "Eight"
-     ],
-     "context": "Michael Coates and Clack counted eight fingers on its front limb, webbed together like a paddle. Ichthyostega had seven toes on each hind foot and Tulerpeton six; five became the rule only later."
-    },
-    "why": "Six, seven and eight were a blind guess; the stem now tells the count and asks what it shows. Key changed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem hints at more than five, but six, seven and eight are then a blind guess. Tell the number in the stem and ask what can be reasoned: its limbs could not hold it up on land and it had gills, so what were such broad, many-fingered hands good for?"
+  "check": {
+   "of": "13851deb7a28",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nature.com/articles/329331a0",
+    "https://www.pbs.org/wgbh/nova/fish/quiz-03.html",
+    "https://animaldiversity.org/accounts/Latimeria_chalumnae/"
+   ]
   }
  },
  "1f4f9db1a4": {
@@ -141,9 +80,172 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Crawling from pond to pond is the old story of why legs began, and nothing denies it. Say what they found: the elbows and wrists could not bend to bear weight, the ribs were too short to hold up the chest on land, and it had gills like a fish's."
+  },
+  "check": {
+   "of": "7e5c4360badd",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Acanthostega",
+    "https://www.pbs.org/wgbh/nova/link/clack3.html",
+    "https://tolweb.org/Acanthostega/15016"
+   ]
   }
  },
- "a1a7ac86f6": {
+ "4e01cedc79": {
+  "first": {
+   "question": "Eusthenopteron, a lobe-finned fish about 1.5 metres long, hunted in a shallow estuary in what is now Quebec more than 370 million years ago. What lay inside each of its front fins?",
+   "answer": "One upper arm bone, two forearm bones, no fingers",
+   "choices": [
+    "One upper arm bone, two forearm bones, no fingers",
+    "One upper arm bone, two forearm bones, five fingers",
+    "No arm bones at all, only a fan of thin bony rays",
+    "No arm bones at all, only rods of soft gristle"
+   ],
+   "context": "Its fossils show that, going out from the body, the fin held one bone, the humerus, then two side by side, the radius and ulna, then small bones like those of a wrist, but nothing like a hand. The thin rods round the fin's edge were fin rays, not fingers; a trout's fins are held up by such rays alone, and fingers and toes appear only later, in the first four-limbed animals."
+  },
+  "first_hash": "8cae520cdf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8cae520cdf",
+    "was": {
+     "question": "Eusthenopteron, a lobe-finned fish about 1.5 metres long, hunted in a shallow estuary in what is now Quebec more than 370 million years ago. What lay inside each of its front fins?",
+     "answer": "One upper arm bone, two forearm bones, no fingers",
+     "choices": [
+      "One upper arm bone, two forearm bones, no fingers",
+      "One upper arm bone, two forearm bones, five fingers",
+      "No arm bones at all, only a fan of thin bony rays",
+      "No arm bones at all, only rods of soft gristle"
+     ],
+     "context": "Its fossils show that, going out from the body, the fin held one bone, the humerus, then two side by side, the radius and ulna, then small bones like those of a wrist, but nothing like a hand. The thin rods round the fin's edge were fin rays, not fingers; a trout's fins are held up by such rays alone, and fingers and toes appear only later, in the first four-limbed animals."
+    },
+    "why": "A reader who did not know 'lobe-finned' could choose an ordinary fin of rays; the stem now tells the arm-like bones in order and asks what an arm has that the fin had not. Key changed."
+   },
+   {
+    "round": "p2",
+    "from": "c329c6a673",
+    "was": {
+     "question": "Eusthenopteron was a fish about 1.5 metres long that hunted in shallow water in what is now Quebec, more than 370 million years ago. A trout's fins are held up by thin bony rays and nothing more. Each of Eusthenopteron's front fins grew on a thick, fleshy stump with bones inside. Moving outward from the body, there was one big bone, then two side by side, then a cluster of small ones. After those came only thin rays like a trout's. Set beside the bones of a person's arm and hand, which part had no match in the fin?",
+     "answer": "The fingers",
+     "choices": [
+      "The fingers",
+      "The wrist",
+      "The forearm",
+      "The upper arm"
+     ],
+     "context": "The one big bone matches the upper arm bone, the two side by side match the pair in the forearm, and the small ones match the bones of the wrist. There was nothing like a hand. Fish with fleshy fins of this kind are called lobe-finned fish, and the first animals with legs arose from among them. Fingers and toes came only later, in those first four-legged animals."
+    },
+    "why": "small bones sit inside the body; millipedes had legs long before; Elpistostege's fin held finger bones"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what 'lobe-finned' means (its fins grew on thick, fleshy stumps) and that it was a near cousin of the first animals to walk on land. To a reader who does not know the word, an ordinary fish's fan of rays fits."
+  },
+  "check": {
+   "of": "e095b84763f3",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://digimorph.geo.utexas.edu/specimens/Eusthenopteron_foordi/",
+    "https://en.wikipedia.org/wiki/Eusthenopteron",
+    "https://en.wikipedia.org/wiki/Elpistostege",
+    "https://en.wikipedia.org/wiki/Pneumodesmus"
+   ],
+   "fix": [
+    [
+     "A trout's fins are held up by thin bony rays and nothing more.",
+     "A trout's fins stand out from its body on thin bony rays alone.",
+     "small bones sit inside the body"
+    ],
+    [
+     "the first animals with legs arose from among them.",
+     "the first backboned animals with legs arose from among them.",
+     "millipedes had legs long before"
+    ],
+    [
+     "Fingers and toes came only later, in those first four-legged animals.",
+     "Fingers and toes came only later.",
+     "Elpistostege's fin held finger bones"
+    ]
+   ]
+  }
+ },
+ "4674d05a42": {
+  "first": {
+   "question": "Jennifer Clack's team dug fossils of Acanthostega out of rock in East Greenland in 1987. It lived about 365 million years ago and was one of the earliest animals with legs. A frog, a lizard and a person have no more than five fingers on a hand. How many fingers did Acanthostega have on each hand?",
+   "answer": "Eight",
+   "choices": [
+    "Five",
+    "Six",
+    "Seven",
+    "Eight"
+   ],
+   "context": "Michael Coates and Clack counted eight fingers on its front limb, webbed together like a paddle. Ichthyostega had seven toes on each hind foot and Tulerpeton six; five became the rule only later."
+  },
+  "first_hash": "6df716e99c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6df716e99c",
+    "was": {
+     "question": "Jennifer Clack's team dug fossils of Acanthostega out of rock in East Greenland in 1987. It lived about 365 million years ago and was one of the earliest animals with legs. A frog, a lizard and a person have no more than five fingers on a hand. How many fingers did Acanthostega have on each hand?",
+     "answer": "Eight",
+     "choices": [
+      "Five",
+      "Six",
+      "Seven",
+      "Eight"
+     ],
+     "context": "Michael Coates and Clack counted eight fingers on its front limb, webbed together like a paddle. Ichthyostega had seven toes on each hind foot and Tulerpeton six; five became the rule only later."
+    },
+    "why": "Six, seven and eight were a blind guess; the stem now tells the count and asks what it shows. Key changed."
+   },
+   {
+    "round": "p2",
+    "from": "68713f9b46",
+    "was": {
+     "question": "Frogs, lizards and people have five fingers or fewer on each hand, and scientists long supposed that the first hands had five as well. Then Jennifer Clack's team dug up Acanthostega in East Greenland in 1987. It lived about 365 million years ago and was one of the earliest animals with legs. When the rock was cleaned from one of its front legs, Clack and Michael Coates counted eight fingers. Two other animals about as old turned out to have seven toes and six. What did this suggest about how five-fingered hands came about?",
+     "answer": "By losing fingers from hands that had more",
+     "choices": [
+      "By losing fingers from hands that had more",
+      "By adding fingers to hands that had fewer",
+      "By keeping the five of the very first hands",
+      "By splitting one broad finger into five"
+     ],
+     "context": "These early hands and feet all had more than five, so the number seems to have come down later on. It probably happened only once, early in the Carboniferous Period. The man cleaning the fossil thought at first that he had finished when he reached the fifth finger, and then he found three more. The animal with seven toes on each hind foot is Ichthyostega, and the one with six is Tulerpeton, from Russia."
+    },
+    "why": "millipedes had legs long before"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem hints at more than five, but six, seven and eight are then a blind guess. Tell the number in the stem and ask what can be reasoned: its limbs could not hold it up on land and it had gills, so what were such broad, many-fingered hands good for?"
+  },
+  "check": {
+   "of": "812ec4a03eb6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.pbs.org/wgbh/nova/link/clack3.html",
+    "https://en.wikipedia.org/wiki/Polydactyly_in_stem-tetrapods",
+    "https://en.wikipedia.org/wiki/Acanthostega",
+    "https://en.wikipedia.org/wiki/Pneumodesmus"
+   ],
+   "fix": [
+    [
+     "was one of the earliest animals with legs.",
+     "was one of the earliest backboned animals with legs.",
+     "millipedes had legs long before"
+    ]
+   ]
+  }
+ },
+ "ba45a4be3a": {
   "first": {
    "question": "Ichthyostega, about 1.5 metres long, lived in what is now East Greenland some 365 million years ago and may have come out onto land now and then. Stephanie Pierce, Jennifer Clack and John Hutchinson scanned its fossil bones, rebuilt the skeleton in a computer and tested how far each joint could swing. How did it most likely move on land?",
    "answer": "Hauling itself on both front legs at once, like a seal",
@@ -172,14 +274,48 @@
      "context": "Its legs could not twist along their length, a turn every walking land animal needs, so it could not step like a salamander, and its broad, overlapping ribs kept its body from bending side to side. It most likely heaved itself forward on both front legs together, its small hind legs barely touching the ground, much as a mudskipper or a seal moves on land."
     },
     "why": "The test was named but not what it showed, so walking like a salamander fitted; the stem now gives the three findings, and each one shuts out a wrong choice."
+   },
+   {
+    "round": "p2",
+    "from": "a1a7ac86f6",
+    "was": {
+     "question": "Ichthyostega, about 1.5 metres long, was one of the first animals with legs. It lived some 365 million years ago in what is now East Greenland and may have come out onto land now and then. Stephanie Pierce, Jennifer Clack and John Hutchinson rebuilt its skeleton in a computer and tried how far each joint would move. Its legs could not twist at the shoulder or the hip, as they must in an ordinary walking step. Its back legs were small and shaped like paddles. Its ribs were broad and overlapped one another, so its body could hardly bend from side to side. How did it most likely move on land?",
+     "answer": "Hauling itself on both front legs at once, like a seal",
+     "choices": [
+      "Hauling itself on both front legs at once, like a seal",
+      "Stepping with front and back legs in turn, like a salamander",
+      "Hopping along on its back legs, like a frog",
+      "Wriggling along on its belly, like a snake"
+     ],
+     "context": "A salamander twists its legs and sways its body with every step, and Ichthyostega could do neither. A frog needs strong back legs, and a snake needs a body that bends. What was left was to heave itself forward on both front legs together, with the small back legs barely touching the ground, as a mudskipper or a seal does. The team suggests that legs came before true walking."
+    },
+    "why": "millipedes had legs long before"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what sort of animal it was and what the test showed: 'It was one of the first animals with legs, still with a fish's tail. Its hind legs stuck out like paddles and could not turn to set the feet flat on the ground, while its shoulders and front legs were strong.' As told, walking like a salamander fits."
+  },
+  "check": {
+   "of": "a5f8bb2cab46",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.zoo.cam.ac.uk/news/novel-3d-reconstruction-of-fossil-reveals-how-limb-movement-evolved-in-the-first-land-animals",
+    "https://en.wikipedia.org/wiki/Ichthyostega",
+    "https://en.wikipedia.org/wiki/Pneumodesmus"
+   ],
+   "fix": [
+    [
+     "was one of the first animals with legs.",
+     "was one of the first backboned animals with legs.",
+     "millipedes had legs long before"
+    ]
+   ]
   }
  },
- "ae2564bf0a": {
+ "5c0369bf45": {
   "first": {
    "question": "Eryops hunted in and around the ponds and streams of what is now Texas nearly 300 million years ago. It often grew to about 2 metres, with a broad, flat skull nearly half a metre long. Which animal alive today belongs to the same class of backboned animals?",
    "answer": "The hellbender salamander",
@@ -208,14 +344,50 @@
      "context": "Eryops was an amphibian in the broad sense, like the hellbender, a giant salamander of North American streams. Its sturdy legs held it up on land, and big amphibians like it were among the largest land animals of their time, until reptiles and the mammals' early relatives took over; the alligator is a reptile, the gar a ray-finned fish and the platypus a mammal."
     },
     "why": "Every clue pointed to the alligator; the stem now says that it only looked like one and gives the mark of the class, young with gills that they lose."
+   },
+   {
+    "round": "p2",
+    "from": "ae2564bf0a",
+    "was": {
+     "question": "Eryops was a hunter about 2 metres long, with short, sturdy legs, a broad, flat skull and sharp fangs. It lived around ponds and streams in what is now Texas nearly 300 million years ago, and it was built much like an alligator. But its young began life in the water, and fossils of its relatives show how such young breathed there: through feathery gills on the outside, which they lost as they grew up. Which animal alive today belongs to the same class of backboned animals as Eryops?",
+     "answer": "The hellbender salamander",
+     "choices": [
+      "The hellbender salamander",
+      "The American alligator",
+      "The longnose gar",
+      "The duck-billed platypus"
+     ],
+     "context": "Young that breathe with gills in the water and lose them as they grow are a mark of amphibians, and Eryops was an amphibian in the broad sense. A young hellbender, a giant salamander of North American streams, has gills on the outside until it is one and a half or two years old. An alligator breathes air from the day it hatches, a gar keeps its gills for life, and a platypus is a mammal. Big amphibians like Eryops were among the largest land animals of their time."
+    },
+    "why": "known from relatives, not Eryops"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Every clue (2 metres long, a broad flat skull, hunting in and round ponds) points at the alligator. Give a mark of the class: its kin laid soft eggs with no shell in water, and their young breathed with gills. Or say outright that it looked like an alligator and ask what showed that it was not a reptile."
+  },
+  "check": {
+   "of": "fd6de8113106",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The water-living young are known from fossils of Eryops's relatives. A 2021 review of its family says that most of these animals are known from adults only, and I found no report of a gilled young Eryops, so the stem should tell the whole of it of the relatives.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eryops",
+    "https://en.wikipedia.org/wiki/Temnospondyli",
+    "https://fr.copernicus.org/articles/24/295/2021/",
+    "https://nwf.org/Educational-Resources/Wildlife-Guide/Amphibians/Hellbender"
+   ],
+   "fix": [
+    [
+     "But its young began life in the water, and fossils of its relatives show how such young breathed there: through feathery gills on the outside, which they lost as they grew up.",
+     "But fossils of some of its relatives show that their young began life in the water and breathed there through feathery gills on the outside, which they lost as they grew up.",
+     "known from relatives, not Eryops"
+    ]
+   ]
   }
  },
- "d8ac70c777": {
+ "2708c15139": {
   "first": {
    "question": "A mudskipper spends much of the day out of the water on a tropical mudflat, its eyes bulging from the top of its head. Most fish cannot blink, yet Brett Aiello and Thomas Stewart's team filmed mudskippers blinking, and blinking more often when the air dried their eyes fast. How does a mudskipper blink?",
    "answer": "It pulls each eye down into its socket",
@@ -244,11 +416,55 @@
      "context": "The mudskipper pulls its eyes down into their sockets while a stretchy cup of skin rises over them, wetting each eye and wiping away about 97 in every 100 specks of dirt. Mudskippers evolved blinking on their own, separately from four-legged animals, and the team suggests that blinking arose in the first land animals to meet the same needs: eyes kept wet, clean and safe in the air."
     },
     "why": "An eyelid is what 'blink' means, and the stem never said that the fish has none; it now does, and it tells what the film showed. The eyelid and the gecko's tongue gave way to live choices."
+   },
+   {
+    "round": "p2",
+    "from": "d8ac70c777",
+    "was": {
+     "question": "A mudskipper is a small fish that spends much of the day out of the water on a tropical mudflat, propped up on its front fins. Its eyes bulge from the top of its head, and in the air they dry out and catch dirt. It has no tear glands, and no eyelids like a person's to shut. Yet Brett Aiello and Thomas Stewart's team filmed mudskippers blinking. For about half a second the bulging eyes could not be seen at all, and then they were back, wet and clean. How does a mudskipper blink?",
+     "answer": "It pulls its eyes down into their sockets",
+     "choices": [
+      "It pulls its eyes down into their sockets",
+      "It rolls its eyes right over in their sockets",
+      "It wipes its eyes with its front fins",
+      "It squirts water up over its eyes"
+     ],
+     "context": "As each eye drops, a stretchy cup of skin rises over it. That wets the eye, with a film that seems to be slime mixed with water, and it wipes away about 97 in every 100 specks of dirt. A fish that stays under water has little need to blink, for the water keeps its eyes wet. Mudskippers came to blink on their own, separately from four-legged animals, and the team thinks that the first land animals began to blink to meet the same needs."
+    },
+    "why": "560 ms is the whole blink; some live in cooler places; insects on land never blinked"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that fish have no eyelids that move and that the mudskipper has none either, and that it makes no tears. Without that, an upper eyelid is simply what 'blink' means."
+  },
+  "check": {
+   "of": "15f46c31a437",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The key is right, but the stem says 'For about half a second the bulging eyes could not be seen at all'. In the paper half a second (560 milliseconds on average) is the length of the whole blink, from the first movement down to the end of the rise; the eye is fully down only about a third of the way through, so it is hidden for a part of that time. Say: 'The bulging eyes went out of sight and came back, wet and clean, all in about half a second.'",
+   "sources": [
+    "https://par.nsf.gov/servlets/purl/10411869",
+    "https://www.psu.edu/news/eberly-college-science/story/blinking-fish-reveals-clues-how-our-ancestors-evolved-water-land",
+    "https://en.wikipedia.org/wiki/Mudskipper"
+   ],
+   "fix": [
+    [
+     "For about half a second the bulging eyes could not be seen at all, and then they were back, wet and clean.",
+     "The bulging eyes went out of sight and came back, wet and clean, all in about half a second.",
+     "560 ms is the whole blink"
+    ],
+    [
+     "out of the water on a tropical mudflat, propped up",
+     "out of the water on a mudflat, propped up",
+     "some live in cooler places"
+    ],
+    [
+     "the team thinks that the first land animals began to blink",
+     "the team thinks that the first backboned animals on land began to blink",
+     "insects on land never blinked"
+    ]
+   ]
   }
  }
 }
