@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that while Locke was away the English had driven out King James II and put William and Mary in his place, and that his book defended what they did. Without that, 'leave for another land' is just what the stem shows Locke doing."
+  },
+  "check": {
+   "of": "cddd8f240a6d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Who wrote against kings with unlimited power\" comes close to the new key of the sibling 5fb5ed7460 (\"Where a ruler's power must stop, and why\"). \"John Locke was an English thinker of the 1600s\" would keep that back.",
+   "sources": [
+    "https://plato.stanford.edu/entries/locke/",
+    "https://grokipedia.com/page/Glorious_Revolution",
+    "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm"
+   ]
   }
  },
  "21d5f6dc58": {
@@ -69,42 +81,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that all three were Englishmen who lived within about a century of one another, and what the other two did: one taught that we learn nature's laws by gathering facts and testing them, the other found the laws of motion and gravity. As it stands Plato and Aristotle, or Galileo and Descartes, fit Jefferson's words just as well."
-  }
- },
- "e566938a6f": {
-  "first": {
-   "question": "Thomas Jefferson made his name as a writer two years before the Declaration, with A Summary View of the Rights of British America (1774), a pamphlet addressed to King George III. Which line did he write in it?",
-   "answer": "The God who gave us life gave us liberty at the same time.",
-   "choices": [
-    "The God who gave us life gave us liberty at the same time.",
-    "Give me liberty, or give me death.",
-    "These are the times that try men's souls.",
-    "Liberty cannot be preserved without a general knowledge among the people."
-   ],
-   "context": "In A Summary View Jefferson told the king that the colonists held their rights \"as derived from the laws of nature, and not as the gift of their chief magistrate\"; the pamphlet made his name as a bold writer, and two years later Adams and Franklin left the drafting of the Declaration to him. \"Give me liberty, or give me death\" is Patrick Henry's cry of 1775 as later reported, \"These are the times that try men's souls\" opens Thomas Paine's The American Crisis, and John Adams wrote the line on knowledge in 1765."
   },
-  "first_hash": "e5f65be913",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e5f65be913",
-    "was": {
-     "question": "Thomas Jefferson made his name as a writer two years before the Declaration, with A Summary View of the Rights of British America (1774), a pamphlet addressed to King George III. Which line did he write in it?",
-     "answer": "The God who gave us life gave us liberty at the same time.",
-     "choices": [
-      "The God who gave us life gave us liberty at the same time.",
-      "Give me liberty, or give me death.",
-      "These are the times that try men's souls.",
-      "Liberty cannot be preserved without a general knowledge among the people."
-     ],
-     "context": "In A Summary View Jefferson told the king that the colonists held their rights \"as derived from the laws of nature, and not as the gift of their chief magistrate\"; the pamphlet made his name as a bold writer, and two years later Adams and Franklin left the drafting of the Declaration to him. \"Give me liberty, or give me death\" is Patrick Henry's cry of 1775 as later reported, \"These are the times that try men's souls\" opens Thomas Paine's The American Crisis, and John Adams wrote the line on knowledge in 1765."
-    },
-    "why": "Jefferson cared for schools, so Adams's line on knowledge fitted him too. The stem now says what the quarrel was and what the pamphlet argued."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Jefferson is known for wanting schools for the people, so the line on general knowledge fits him just as well. Say what the pamphlet argued: that Americans had their rights from nature and from God, not as a gift from a king or from Parliament."
+  "check": {
+   "of": "1dee271d3600",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.loc.gov/exhibits/jefferson/18.html",
+    "https://www.monticello.org/house-gardens/parlor",
+    "https://grokipedia.com/page/William_Harvey"
+   ]
   }
  },
  "0cbbc72949": {
@@ -141,6 +129,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Thomas Paine was English too and wrote for freedom, and only the bare line is given. Place the writer: the book is about government, printed in the late 1600s just after the English had driven out a king, and it says that people have rights that no ruler gave them."
+  },
+  "check": {
+   "of": "d60f1c009f4e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm",
+    "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm"
+   ]
   }
  },
  "5fb5ed7460": {
@@ -177,6 +176,81 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four choices would draw a scholar into politics, and no fifth grade class teaches this one. Say that he had studied medicine at Oxford, that in 1666 he met Lord Ashley, who was ill, and that Ashley later led the fight to keep the king's Catholic brother from the throne; then ask how that friendship led to his book."
+  },
+  "check": {
+   "of": "a3b9edc5083a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "See the note on 80663ce8cd: that stem comes close to telling this key.",
+   "sources": [
+    "https://plato.stanford.edu/entries/locke/",
+    "https://grokipedia.com/page/Exclusion_Crisis",
+    "https://grokipedia.com/page/Two_Treatises_of_Government"
+   ]
+  }
+ },
+ "e566938a6f": {
+  "first": {
+   "question": "Thomas Jefferson made his name as a writer two years before the Declaration, with A Summary View of the Rights of British America (1774), a pamphlet addressed to King George III. Which line did he write in it?",
+   "answer": "The God who gave us life gave us liberty at the same time.",
+   "choices": [
+    "The God who gave us life gave us liberty at the same time.",
+    "Give me liberty, or give me death.",
+    "These are the times that try men's souls.",
+    "Liberty cannot be preserved without a general knowledge among the people."
+   ],
+   "context": "In A Summary View Jefferson told the king that the colonists held their rights \"as derived from the laws of nature, and not as the gift of their chief magistrate\"; the pamphlet made his name as a bold writer, and two years later Adams and Franklin left the drafting of the Declaration to him. \"Give me liberty, or give me death\" is Patrick Henry's cry of 1775 as later reported, \"These are the times that try men's souls\" opens Thomas Paine's The American Crisis, and John Adams wrote the line on knowledge in 1765."
+  },
+  "first_hash": "e5f65be913",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e5f65be913",
+    "was": {
+     "question": "Thomas Jefferson made his name as a writer two years before the Declaration, with A Summary View of the Rights of British America (1774), a pamphlet addressed to King George III. Which line did he write in it?",
+     "answer": "The God who gave us life gave us liberty at the same time.",
+     "choices": [
+      "The God who gave us life gave us liberty at the same time.",
+      "Give me liberty, or give me death.",
+      "These are the times that try men's souls.",
+      "Liberty cannot be preserved without a general knowledge among the people."
+     ],
+     "context": "In A Summary View Jefferson told the king that the colonists held their rights \"as derived from the laws of nature, and not as the gift of their chief magistrate\"; the pamphlet made his name as a bold writer, and two years later Adams and Franklin left the drafting of the Declaration to him. \"Give me liberty, or give me death\" is Patrick Henry's cry of 1775 as later reported, \"These are the times that try men's souls\" opens Thomas Paine's The American Crisis, and John Adams wrote the line on knowledge in 1765."
+    },
+    "why": "Jefferson cared for schools, so Adams's line on knowledge fitted him too. The stem now says what the quarrel was and what the pamphlet argued."
+   },
+   {
+    "round": "q7",
+    "from": "e566938a6f",
+    "was": {
+     "question": "The American colonies were quarreling with Britain in 1774 over who had the right to rule them. Thomas Jefferson, a young lawyer in Virginia, wrote King George III a bold pamphlet. The rights of the colonists were not a present from any king, he argued. They came from nature, so no king could rightly take them back. Which line did he write in it?",
+     "answer": "The God who gave us life gave us liberty at the same time.",
+     "choices": [
+      "Give me liberty, or give me death.",
+      "The God who gave us life gave us liberty at the same time.",
+      "These are the times that try men's souls.",
+      "Liberty cannot be preserved without a general knowledge among the people."
+     ],
+     "context": "A person has liberty from the first day of life, Jefferson meant, and force may destroy it but can never make it a king's to give. The pamphlet, A Summary View of the Rights of British America, made his name as a writer. Patrick Henry is remembered for \"Give me liberty, or give me death,\" Thomas Paine opened The American Crisis with \"the times that try men's souls,\" and John Adams wrote the line on knowledge in 1765."
+    },
+    "why": "exact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Jefferson is known for wanting schools for the people, so the line on general knowledge fits him just as well. Say what the pamphlet argued: that Americans had their rights from nature and from God, not as a gift from a king or from Parliament."
+  },
+  "check": {
+   "of": "4d565751da6e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The context blurs the second half of the line. Jefferson wrote that force \"may destroy, but cannot disjoin them\": it cannot part liberty from life. Better: \"A person has liberty from the first day of life, Jefferson meant, so it is no king's gift. Force may destroy the two, he went on, but it cannot part them.\"",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/jeffsumm.asp",
+    "https://en.wikipedia.org/wiki/A_Summary_View_of_the_Rights_of_British_America"
+   ]
   }
  }
 }

@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what a Form is (the perfect, unchanging thing of which what we see is a copy), and tell the cave in one line: a prisoner climbs out of the dark, and only when his eyes have grown used to the light can he look at the sun. Then the line about seeing it last, with an effort, can be reasoned to; now I must bring the cave myself."
+  },
+  "check": {
+   "of": "c84a4beef2b8",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/republic.8.vii.html"
+   ]
   }
  },
  "3445690871": {
@@ -69,6 +79,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "This is a bare name with four lines on one subject. Say what Plato was answering: some teachers claimed that they put knowledge into a mind as one might put sight into blind eyes, and he said that a teacher only turns the soul towards the light. 'Much learning does not teach understanding' fits as well now."
+  },
+  "check": {
+   "of": "f644068c3a77",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/republic.8.vii.html",
+    "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_7",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+   ]
   }
  },
  "da30ceb53a": {
@@ -105,6 +127,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Tell the story first: the prisoners have seen nothing but shadows on a wall since childhood and take them for the real world; one gets out, sees the sun, and comes back to tell them, half blind in the dark, and they laugh at him. Better still, ask why they would kill him, or whose death Plato had in mind (Socrates, put to death by Athens)."
+  },
+  "check": {
+   "of": "842e5da11079",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/republic.8.vii.html"
+   ]
   }
  },
  "88b8121542": {
@@ -141,42 +173,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what is meant: 'the many' are the many beautiful or good things around us, not the crowd, and an 'idea' is the one perfect pattern that they all copy. A reader takes 'the many' for people."
-  }
- },
- "c3e769ef03": {
-  "first": {
-   "question": "Plato was talking about his Ideas, using the words \"tablehood\" and \"cuphood,\" when another philosopher scoffed: \"Table and cup I see; but your tablehood and cuphood, Plato, I can nowise see.\" By the old story, who was he?",
-   "answer": "Diogenes",
-   "choices": [
-    "Aristotle",
-    "Xenophon",
-    "Aristippus",
-    "Diogenes"
-   ],
-   "context": "Diogenes Laertius tells the story of Diogenes the Cynic (Lives 6.53). Plato answered that Diogenes had \"the eyes to see the visible table and cup\" but \"not the understanding\" by which tablehood is discerned, for the Forms are known by the mind, not the eyes. Aristotle rejected Plato's separate Forms in his books, not with this joke, and a jibe much like it about \"horseness\" is told of Antisthenes."
   },
-  "first_hash": "143693e830",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "143693e830",
-    "was": {
-     "question": "Plato was talking about his Ideas, using the words \"tablehood\" and \"cuphood,\" when another philosopher scoffed: \"Table and cup I see; but your tablehood and cuphood, Plato, I can nowise see.\" By the old story, who was he?",
-     "answer": "Diogenes",
-     "choices": [
-      "Aristotle",
-      "Xenophon",
-      "Aristippus",
-      "Diogenes"
-     ],
-     "context": "Diogenes Laertius tells the story of Diogenes the Cynic (Lives 6.53). Plato answered that Diogenes had \"the eyes to see the visible table and cup\" but \"not the understanding\" by which tablehood is discerned, for the Forms are known by the mind, not the eyes. Aristotle rejected Plato's separate Forms in his books, not with this joke, and a jibe much like it about \"horseness\" is told of Antisthenes."
-    },
-    "why": "Nothing told what the Ideas were or what sort of man scoffed, so Aristotle fitted as well. The stem now gives both, and the scoffer's way of life points to one man."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what Plato's Ideas are (perfect patterns, seen only by the mind, that real tables and cups copy) and what sort of man scoffed: one who lived in the streets of Athens with next to nothing and loved to puncture grand talk. As told, Aristotle, Plato's own student who also turned down the Ideas, is the first name to come to mind and nothing rules him out."
+  "check": {
+   "of": "27c5c00c96ca",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/republic.7.vi.html"
+   ]
   }
  },
  "245f48f6cd": {
@@ -213,6 +219,78 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "'Socrates leads the boy' makes 'being taught by Socrates' fit. Say that Socrates insisted he had taught the boy nothing and only asked, and that Meno had wondered how anyone can look for what he does not know."
+  },
+  "check": {
+   "of": "d7cd348d1264",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/meno.html"
+   ]
+  }
+ },
+ "c35993df76": {
+  "first": {
+   "question": "Plato was talking about his Ideas, using the words \"tablehood\" and \"cuphood,\" when another philosopher scoffed: \"Table and cup I see; but your tablehood and cuphood, Plato, I can nowise see.\" By the old story, who was he?",
+   "answer": "Diogenes",
+   "choices": [
+    "Aristotle",
+    "Xenophon",
+    "Aristippus",
+    "Diogenes"
+   ],
+   "context": "Diogenes Laertius tells the story of Diogenes the Cynic (Lives 6.53). Plato answered that Diogenes had \"the eyes to see the visible table and cup\" but \"not the understanding\" by which tablehood is discerned, for the Forms are known by the mind, not the eyes. Aristotle rejected Plato's separate Forms in his books, not with this joke, and a jibe much like it about \"horseness\" is told of Antisthenes."
+  },
+  "first_hash": "143693e830",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "143693e830",
+    "was": {
+     "question": "Plato was talking about his Ideas, using the words \"tablehood\" and \"cuphood,\" when another philosopher scoffed: \"Table and cup I see; but your tablehood and cuphood, Plato, I can nowise see.\" By the old story, who was he?",
+     "answer": "Diogenes",
+     "choices": [
+      "Aristotle",
+      "Xenophon",
+      "Aristippus",
+      "Diogenes"
+     ],
+     "context": "Diogenes Laertius tells the story of Diogenes the Cynic (Lives 6.53). Plato answered that Diogenes had \"the eyes to see the visible table and cup\" but \"not the understanding\" by which tablehood is discerned, for the Forms are known by the mind, not the eyes. Aristotle rejected Plato's separate Forms in his books, not with this joke, and a jibe much like it about \"horseness\" is told of Antisthenes."
+    },
+    "why": "Nothing told what the Ideas were or what sort of man scoffed, so Aristotle fitted as well. The stem now gives both, and the scoffer's way of life points to one man."
+   },
+   {
+    "round": "q7",
+    "from": "c3e769ef03",
+    "was": {
+     "question": "Plato taught in Athens that there is more to the world than the tables and cups we see. There is also the idea that makes each of them a table or a cup, and only the mind can see it. Plato called these ideas \"tablehood\" and \"cuphood.\" Another philosopher there owned almost nothing, begged for his bread and loved to mock the great men of his day. \"Table and cup I see; but your tablehood and cuphood, Plato, I can nowise see,\" he scoffed. (\"Nowise\" means not at all.) By the old story, who was he?",
+     "answer": "Diogenes",
+     "choices": [
+      "Aristotle",
+      "Xenophon",
+      "Aristippus",
+      "Diogenes"
+     ],
+     "context": "Plato had an answer ready. Diogenes, he said, had \"the eyes to see the visible table and cup,\" but not the understanding to see tablehood. The story was written down more than five hundred years later, so nobody can be sure of it. Aristotle, Plato's own pupil, turned down the separate Ideas too, but he did it with arguments in his books. Xenophon wrote about Socrates, and Aristippus held that pleasure is the highest good."
+    },
+    "why": "the hedge comes first"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what Plato's Ideas are (perfect patterns, seen only by the mind, that real tables and cups copy) and what sort of man scoffed: one who lived in the streets of Athens with next to nothing and loved to puncture grand talk. As told, Aristotle, Plato's own student who also turned down the Ideas, is the first name to come to mind and nothing rules him out."
+  },
+  "check": {
+   "of": "3b80b273517e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Plato called these ideas 'tablehood' and 'cuphood'\" stands as plain fact, but the two words come only from the old story, and its hedge waits until the last sentence, as it did before the mend. Safer: \"By an old story, he was speaking of 'tablehood' and 'cuphood' one day when another philosopher scoffed ...\", ending \"Who was he?\"",
+   "sources": [
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI"
+   ]
   }
  },
  "564448241f": {
@@ -244,11 +322,38 @@
      "context": "Aristotle reports that Socrates was the first to seek such definitions but \"did not make the universals or the definitions exist apart,\" while Plato gave them separate existence and called them Ideas, or Forms (Metaphysics XIII.4): perfect patterns of which just laws and deeds are copies. Thrasymachus in the Republic calls justice \"the interest of the stronger,\" Epicurus called it an agreement not to harm or be harmed, and Polemarchus, quoting the poet Simonides, says it is paying back to each man what is owed to him."
     },
     "why": "The stem seemed to want a definition of justice, and two of the choices gave one. It now says why no law or deed can be justice itself and asks what kind of thing it is; every wrong choice is a human law or power that would fall short too."
+   },
+   {
+    "round": "q7",
+    "from": "564448241f",
+    "was": {
+     "question": "Socrates spent his days in Athens asking what justice is, the one thing that all just laws and all just deeds have in common. Plato, his pupil, saw a difficulty. Any law or deed that we can point to is fair in one way and unfair in another, and people can tell that it falls short. So justice itself, he thought, must be something that every one of them falls short of. What kind of thing did Plato say it is?",
+     "answer": "A perfect pattern, which fair laws and deeds only copy",
+     "choices": [
+      "A power that the strong use to get what they want",
+      "An agreement people make so as not to harm one another",
+      "A rule that each city makes up for itself",
+      "A perfect pattern, which fair laws and deeds only copy"
+     ],
+     "context": "Plato called such patterns Ideas, or Forms. He held that they are real, though no one can see them, and Aristotle reports that this was his own step and not his teacher's. What justice asks of a person and of a city is the subject of his book the Republic, where Thrasymachus calls justice \"the interest of the stronger.\" Epicurus called it an agreement not to harm or be harmed, and Protagoras held that whatever seems right to a city is right for it."
+    },
+    "why": "the key echoed the stem"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem sounds as if it wants a definition of justice, and 'paying each man what is owed' and 'an agreement' answer that; the key says only what kind of thing it is. Say that just laws and deeds change and are never perfectly just, so Plato asked what sort of thing justice itself must be if it never changes; then ask that."
+  },
+  "check": {
+   "of": "491eb47fa820",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "A tell that the mend brought in. The new stem speaks of \"all just laws and all just deeds\" and says that \"any law or deed that we can point to is fair in one way and unfair in another\"; the key alone says \"fair laws and deeds\", three of the stem's own words, and none of the other choices has any of them. A kid who knows nothing of Plato can match the words. (The old stem said \"all brave things, or all just things\", so the same key did not echo it.) The facts are right, and the way from \"falls short\" to \"perfect\" is good reasoning, so the stem can stay. Change the key to \"A perfect pattern, of which we see only copies\". It is still Plato's (Republic 479a; Phaedo 74d-75d; the Stanford Encyclopedia: things here are copies of the Forms and fall short of them), and the card teaches it (\"a perfect pattern, and the fair laws and just deeds we see are only copies of it\"). The other choices and the context can stay.",
+   "note": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/plato-metaphysics/",
+    "https://classics.mit.edu/Plato/phaedo.html"
+   ]
   }
  }
 }

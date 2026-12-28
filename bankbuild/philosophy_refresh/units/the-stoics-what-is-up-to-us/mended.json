@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place him: a Stoic teacher in the Roman empire who had been born a slave. Then say what he meant by 'up to us': what no master, illness or thief can take or force."
+  },
+  "check": {
+   "of": "4c351e8b8bcf",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The quotation in the context stops early. Carter's sentence goes on: \"but not to your ability to choose, unless that is your choice.\" Give the last words too, or end the quotation before the period to show the cut.",
+   "sources": [
+    "https://classics.mit.edu/Epictetus/epicench.html"
+   ]
   }
  },
  "4c15ae9708": {
@@ -69,6 +79,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four lines are good advice from Stoics and nothing says what the letter was about. Give the occasion (Seneca tells his friend that our plans go wrong when they have no aim, and pictures life as a voyage), or give the harbour line and ask what he meant by it."
+  },
+  "check": {
+   "of": "5577a6e6cc23",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_71"
+   ]
   }
  },
  "cc045e2e58": {
@@ -105,6 +125,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the Meditations were private notes to himself and that he was a Stoic, who trained his mind to meet whatever came. A general at war who writes of glory won in battle is otherwise easy to picture."
+  },
+  "check": {
+   "of": "6edddbcdb189",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "http://classics.mit.edu/Antoninus/meditations.3.three.html",
+    "https://grokipedia.com/page/Meditations",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII"
+   ]
   }
  },
  "eb4b1ca2ad": {
@@ -141,6 +173,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Place Seneca (a Roman of about 2,000 years ago, very rich, and a Stoic) and say what he was answering: most Romans also counted wealth, health and high office as good things. Say too that by 'honourable' he meant right and upright, whether or not anyone praised it; as it stands, 'winning honour and fame' reads just as well."
+  },
+  "check": {
+   "of": "d5e87b7b33ab",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_71",
+    "https://grokipedia.com/page/Seneca_the_Younger",
+    "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html"
+   ]
   }
  },
  "ba0a3c6585": {
@@ -172,11 +216,38 @@
      "context": "The Stoics held that reason is what nature gave human beings, so for a person to live by nature is to live by reason, the same as a life of virtue. Epicurus argued that pleasure is the goal because every animal seeks it from birth, Callicles in Plato's Gorgias called satisfying every desire natural justice, and ancient writers report that some of Pythagoras's followers ate no meat because they believed souls are reborn in animals."
     },
     "why": "By the bare words, following pleasure like an animal is living by nature too; the stem now places the Stoics and says that they gave each kind of living thing its own nature. The Cynics' answer replaces a second choice about desires."
+   },
+   {
+    "round": "q7",
+    "from": "ba0a3c6585",
+    "was": {
+     "question": "The Stoics, a school of philosophers that began in Athens about 2,300 years ago, said that the goal of life is to live \"in agreement with nature.\" They did not mean woods and wild places. Each kind of living thing, they said, has a nature of its own: a plant simply grows, and an animal goes after the food it needs. What did they think living by nature meant for a human being?",
+     "answer": "Living by reason and virtue, as human beings are made to live",
+     "choices": [
+      "Living by reason and virtue, as human beings are made to live",
+      "Seeking pleasure, as every animal does from the day it is born",
+      "Living simply, with no house or money, as the animals do",
+      "Eating no meat, since animals have souls just as people do"
+     ],
+     "context": "Reason is what nature gave to human beings and not to plants or animals, the Stoics held, so for a person the natural life is the life of reason, and that is the same as a life of virtue. A rival school argued that pleasure is the goal because every animal seeks it from birth. The Cynics, who also said that they lived by nature, threw off custom and comforts, and ancient writers report that some of Pythagoras's followers ate no meat because they believed souls are reborn in animals."
+    },
+    "why": "the key echoed the stem"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "By the bare words, following pleasure as every animal does is living in agreement with nature too. Say who the Stoics were (a school begun at Athens about 300 BC) and that they asked what is special in the nature of a human being, as against a plant or an animal."
+  },
+  "check": {
+   "of": "d607e6b592fd",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "A tell that the mend brought in. The new stem ends \"What did they think living by nature meant for a human being?\", and the key alone answers with \"as human beings are made to live\": the same words, and only the question said over again. Two of the other three speak of what animals do. A kid who knows nothing of reason or virtue can match the words. The old stem never said \"human being\". The facts are right and the stem can stay. Change the key to \"Living by reason, which to them was the same as virtue\". Diogenes Laertius 7.86-87 (Hicks) bears it out: for beings with reason \"life according to reason rightly becomes the natural life\", and that is \"the same as a virtuous life\". The card already teaches it (\"living by nature means living by reason. And a life ruled by reason, they held, is a life of virtue\"). The other choices and the context can stay.",
+   "note": "The Cynics' answer is a sound new wrong choice.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII",
+    "https://grokipedia.com/page/Cynicism_(philosophy)"
+   ]
   }
  }
 }

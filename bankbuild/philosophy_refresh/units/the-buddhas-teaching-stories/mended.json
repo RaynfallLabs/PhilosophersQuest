@@ -33,42 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what the river stands for, or place the teacher: he had left a palace to find the way out of suffering, and was speaking to his monks. From the bare picture, Laozi, who distrusted words and told people to let go, fits as well."
-  }
- },
- "cb13e10c28": {
-  "first": {
-   "question": "Kisa Gotami's little son died just as he was learning to walk, and she carried his body from house to house in Savatthi, begging for medicine to bring him back. The Buddha told her to fetch him a pinch of mustard seed, but only from one kind of house. Which kind?",
-   "answer": "A house where no one had ever died",
-   "choices": [
-    "A house where no one had ever wept",
-    "A house where no one had ever fallen sick",
-    "A house where no one had ever died",
-    "A house where no one had ever gone hungry"
-   ],
-   "context": "At every door Kisa Gotami heard that the living are few and the dead are many, and she came to see that death comes to every family, not to hers alone. She laid her son to rest in the forest and became one of the Buddha's nuns; the story is told in the old commentary on the Dhammapada, the book of the Buddha's sayings in verse."
   },
-  "first_hash": "c27f63f9d1",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c27f63f9d1",
-    "was": {
-     "question": "Kisa Gotami's little son died just as he was learning to walk, and she carried his body from house to house in Savatthi, begging for medicine to bring him back. The Buddha told her to fetch him a pinch of mustard seed, but only from one kind of house. Which kind?",
-     "answer": "A house where no one had ever died",
-     "choices": [
-      "A house where no one had ever wept",
-      "A house where no one had ever fallen sick",
-      "A house where no one had ever died",
-      "A house where no one had ever gone hungry"
-     ],
-     "context": "At every door Kisa Gotami heard that the living are few and the dead are many, and she came to see that death comes to every family, not to hers alone. She laid her son to rest in the forest and became one of the Buddha's nuns; the story is told in the old commentary on the Dhammapada, the book of the Buddha's sayings in verse."
-    },
-    "why": "'Fallen sick' and 'wept' would have sent her on the same search. The stem now tells how it ended (the seed given back, a loss not hers alone), and 'wept', which that would still fit, is gone."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "A house where no one had ever wept, or fallen sick, would send her on the same hopeless search. Add how it ended: at every door they had the seed but told her of a father, a son or a daughter they too had lost, and she understood and carried her boy to be laid to rest."
+  "check": {
+   "of": "3ff1a0af2586",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.accesstoinsight.org/tipitaka/mn/mn.022.than.html",
+    "https://grokipedia.com/page/The_Buddha"
+   ]
   }
  },
  "f34897df3e": {
@@ -105,6 +80,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'Every view holds some part of the truth' fits just as well. Say why he told it: teachers of many schools in the city were insulting one another, each sure that he alone was right; and say that the blind men then came to blows over what an elephant is."
+  },
+  "check": {
+   "of": "b3c8b9b7ef1a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.accesstoinsight.org/tipitaka/kn/ud/ud.6.04.than.html",
+    "https://grokipedia.com/page/Blind_men_and_an_elephant"
+   ]
   }
  },
  "bd124d94c5": {
@@ -141,6 +127,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Buddhists tell these tales, and that people in India believed that each of us is born again and again, sometimes as an animal. As told, animal heroes sound like 'a wise teacher's fables', and the stem gives nothing to shut that out."
+  },
+  "check": {
+   "of": "87a7de3ed2d3",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Jataka_tales",
+    "https://ancient-buddhist-texts.net/English-Texts/Jataka/407.htm",
+    "https://ancient-buddhist-texts.net/English-Texts/Jataka/316.htm"
+   ]
   }
  },
  "681c72fd68": {
@@ -177,9 +175,81 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "'He would not run away, and the bandit should not chase him' can be read into the words. Say that Angulimala had killed so many people that he wore their fingers on a string, and that the Buddha was still walking as he said it, so that 'stopped' could not be about his feet."
+  },
+  "check": {
+   "of": "13091d387abb",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.accesstoinsight.org/tipitaka/mn/mn.086.than.html"
+   ]
   }
  },
- "3e4c91162d": {
+ "cb13e10c28": {
+  "first": {
+   "question": "Kisa Gotami's little son died just as he was learning to walk, and she carried his body from house to house in Savatthi, begging for medicine to bring him back. The Buddha told her to fetch him a pinch of mustard seed, but only from one kind of house. Which kind?",
+   "answer": "A house where no one had ever died",
+   "choices": [
+    "A house where no one had ever wept",
+    "A house where no one had ever fallen sick",
+    "A house where no one had ever died",
+    "A house where no one had ever gone hungry"
+   ],
+   "context": "At every door Kisa Gotami heard that the living are few and the dead are many, and she came to see that death comes to every family, not to hers alone. She laid her son to rest in the forest and became one of the Buddha's nuns; the story is told in the old commentary on the Dhammapada, the book of the Buddha's sayings in verse."
+  },
+  "first_hash": "c27f63f9d1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c27f63f9d1",
+    "was": {
+     "question": "Kisa Gotami's little son died just as he was learning to walk, and she carried his body from house to house in Savatthi, begging for medicine to bring him back. The Buddha told her to fetch him a pinch of mustard seed, but only from one kind of house. Which kind?",
+     "answer": "A house where no one had ever died",
+     "choices": [
+      "A house where no one had ever wept",
+      "A house where no one had ever fallen sick",
+      "A house where no one had ever died",
+      "A house where no one had ever gone hungry"
+     ],
+     "context": "At every door Kisa Gotami heard that the living are few and the dead are many, and she came to see that death comes to every family, not to hers alone. She laid her son to rest in the forest and became one of the Buddha's nuns; the story is told in the old commentary on the Dhammapada, the book of the Buddha's sayings in verse."
+    },
+    "why": "'Fallen sick' and 'wept' would have sent her on the same search. The stem now tells how it ended (the seed given back, a loss not hers alone), and 'wept', which that would still fit, is gone."
+   },
+   {
+    "round": "q7",
+    "from": "cb13e10c28",
+    "was": {
+     "question": "Kisa Gotami lived in northern India about 2,500 years ago. Her little son died just as he was learning to walk, and she carried him from house to house, begging for medicine to bring him back. The Buddha sent her for a pinch of mustard seed, but only from one kind of house. At every door people gave her the seed, and at every door she had to give it back. By evening she understood that her loss was not hers alone. What kind of house had the Buddha asked for?",
+     "answer": "A house where no one had ever died",
+     "choices": [
+      "A house where no one had ever told a lie",
+      "A house where no one had ever fallen sick",
+      "A house where no one had ever died",
+      "A house where no one had ever gone hungry"
+     ],
+     "context": "There was no such house. At each door Kisa Gotami asked if anyone in the family had died, and each time she heard that the living are few and the dead are many. The Buddha had let her find out for herself that death comes to every family. She laid her son to rest in the forest and became one of his nuns."
+    },
+    "why": "says where the story comes from"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A house where no one had ever wept, or fallen sick, would send her on the same hopeless search. Add how it ended: at every door they had the seed but told her of a father, a son or a daughter they too had lost, and she understood and carried her boy to be laid to rest."
+  },
+  "check": {
+   "of": "3f31831a2669",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The seed given and given back, the evening and the loss \"not hers alone\" are all in Burlingame. The stem told the story flat before the mend too, but the old context said where it comes from and the new one does not. One sentence would keep that: \"The story is told in the old commentary on the Dhammapada, the book of the Buddha's sayings in verse.\"",
+   "sources": [
+    "https://ancient-buddhist-texts.net/English-Texts/Buddhist-Legends/08-13.htm"
+   ]
+  }
+ },
+ "44ae805438": {
   "first": {
    "question": "The Buddha once said, \"That I don't accept from you ... It's all yours.\" To whom did he say it?",
    "answer": "A man who had come to curse him to his face",
@@ -208,11 +278,37 @@
      "context": "A man of the Bharadvaja clan, angry that a kinsman had become a monk, cursed the Buddha with harsh words; the Buddha asked whose the food is when guests refuse what a host sets out, and the man said it stays his own. Just so, said the Buddha, the insults he would not accept stayed with the man who gave them (Samyutta Nikaya 7.2). He accepted the merchant Anathapindika's grove and Ambapali's meal and mango grove, and he answered King Ajatasattu's questions."
     },
     "why": "The stem hid what 'that' was, so a grove, a meal or a king's gold fitted as well. It now tells the whole talk and asks what he meant; new key, on the same fact."
+   },
+   {
+    "round": "q7",
+    "from": "3e4c91162d",
+    "was": {
+     "question": "The Buddha was teaching in northern India, about 2,500 years ago, when a man came to him in a rage. One of his family had become a monk. The man cursed the Buddha with harsh words. The Buddha asked him whose the food is when guests will not take what a man sets before them. It is still his own, the man said. It was the same, said the Buddha, with what the man had just given him. \"That I don't accept from you,\" he said. \"It's all yours.\" What did he mean?",
+     "answer": "An insult he would not take stayed with the man",
+     "choices": [
+      "The insults were true, and he did not mind them",
+      "The man could take the monk home again",
+      "An insult he would not take stayed with the man",
+      "A guest should eat whatever is set before him"
+     ],
+     "context": "The man had set out a meal of insults, and the Buddha was the guest who would not eat it. By the old story the man, who was of the Bharadvaja clan, was so moved by this answer that he asked to become a monk himself. The talk is kept in the Samyutta Nikaya, one of the old collections of the Buddha's teachings."
+    },
+    "why": "exact"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem hides what 'that' was, so a king's gold, a grove or a meal fits as well as an insult. Tell the start of the talk: the Buddha asked the man whose the food is when guests do not take what is set before them. Better still, tell the whole scene and ask what he meant."
+  },
+  "check": {
+   "of": "99d0ea93e8f1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The sutta says a man of his clan, not of his family. \"A man of his clan had become a monk\" is exact.",
+   "sources": [
+    "https://www.accesstoinsight.org/tipitaka/sn/sn07/sn07.002.than.html"
+   ]
   }
  }
 }
