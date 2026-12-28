@@ -1,24 +1,36 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "af6f85843e: no scene reader has read this stem",
+  "755b520624: no scene reader has read this stem",
+  "e4a3462f24: no scene reader has read this stem",
+  "d189ebeb76: no scene reader has read this stem",
+  "7591acdddb: no scene reader has read this stem",
+  "8880beabb4: no scene reader has read this stem",
+  "73fa1ecf39: no scene reader has read this stem",
+  "6765325fde: no scene reader has read this stem",
+  "62498e2e1e: no scene reader has read this stem"
+ ],
  "questions": {
-  "e36ac76470": {
+  "af6f85843e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(112>70)"
+    "voice: too_long(113>70)"
    ],
    "flag": []
   },
-  "5caea87152": {
+  "755b520624": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(95>70)"
+    "voice: too_long(104>70)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): silv"
+   ]
   },
-  "a2fe1021d7": {
+  "e4a3462f24": {
    "fail": [],
    "warn": [],
    "info": [
@@ -36,7 +48,41 @@
    ],
    "flag": []
   },
-  "c87d48224c": {
+  "d189ebeb76": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(111>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): council, king"
+   ]
+  },
+  "7591acdddb": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(106>70)"
+   ],
+   "flag": []
+  },
+  "8880beabb4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(102>70)"
+   ],
+   "flag": []
+  },
+  "73fa1ecf39": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(102>70)"
+   ],
+   "flag": []
+  },
+  "6765325fde": {
    "fail": [],
    "warn": [],
    "info": [
@@ -44,46 +90,14 @@
    ],
    "flag": []
   },
-  "db4c306dce": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(96>70)"
-   ],
-   "flag": []
-  },
-  "d1e0e8ebd6": {
+  "62498e2e1e": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(101>70)"
    ],
    "flag": []
-  },
-  "03a2fbd96e": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(109>70)"
-   ],
-   "flag": []
-  },
-  "626b766ef4": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(105>70)"
-   ],
-   "flag": []
-  },
-  "d4d66b18de": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(103>70)"
-   ],
-   "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }

@@ -1,0 +1,144 @@
+{
+ "unit": "spoiled-coins",
+ "questions": {
+  "e36ac76470": {
+   "verdict": "revise",
+   "blind_pick": "Debasement. I knew the word. An untaught student would strike out counterfeiting by the last sentence but one and guess between the rest, which is fair for a new term.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The fact-checker's error in the stem: the silver penny was down to a third in 1303, not by 1302.",
+     "fix": "'By 1303 a silver penny had only a third of the silver that it used to have.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'France's silver coins were made in his own mints' is too wide, since great lords struck coins too.",
+     "fix": "'The king's silver coins were made in his own mints'"
+    }
+   ]
+  },
+  "5caea87152": {
+   "verdict": "revise",
+   "blind_pick": "More shillings to spend. Right by sense: it is the only choice that would pay for anything.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the one sensible choice. 'Fewer shillings' could not pay for a war, 'copper was worth more' abroad has nothing behind it, and 'now held two metals' falls to 'By law it still counted as one shilling'. The tax, half of the key and the best part of it, is never brought up in the stem, so a reader asks 'why not just ask for a tax?'",
+     "fix": "Put the tax in the stem and make each choice a way that copper might be thought to pay. Stem: \"Henry VIII of England was at war with France and Scotland in the 1540s, and war costs a great deal. In 1525 his people had risen in revolt against a tax, and he had dropped it. Now he had copper mixed into the silver for his shillings, with a thin skin of silver on top so that they looked right. By law each still counted as one shilling. The king's face looked straight out, and when the silver wore off his nose, red copper showed. People called him Old Coppernose. How did the copper help him to pay for his wars?\" Choices: 'The same silver now made more shillings for him to spend' (key) / 'A shilling cost him less to make, so shops asked for less' / 'The copper made shillings last longer, so he needed fewer' / 'People had more shillings, so they paid him more in taxes'. (744 characters with the choices; the limit is 770.) No 'so' between the revolt and the copper: no source gives that as his motive. F8 has the revolt."
+    }
+   ]
+  },
+  "a2fe1021d7": {
+   "verdict": "ok",
+   "blind_pick": "The shillings. Right, by working it out: wine for wool is unchanged, so neither the wine, the wool nor the wish for wine can be the cause. The best question of the unit.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The first sentence is hard to read aloud (a scholar wrote a book in which a merchant tells what he has heard from foreigners).",
+     "fix": "'Sir Thomas Smith, an English scholar, wrote a book around 1549. In it a merchant tells what the foreigners say who sell wine and silk to England.'"
+    }
+   ]
+  },
+  "3c67b4903e": {
+   "verdict": "ok",
+   "blind_pick": "The teacher. Right, by asking of each man whether he is paid, pays or can raise his price. The farmer who owes is a real trap.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The fact-checker: sources differ on who killed the treasurer (context).",
+     "fix": "'The sultan had to give up his treasurer to them as well, and the man was put to death.'"
+    }
+   ]
+  },
+  "c87d48224c": {
+   "verdict": "revise",
+   "blind_pick": "Half as much. Right, by the sum: twelve pence became six and prices stayed. No idea about money was needed.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer is a sum with every number given, and 'Shop prices do not come down' closes the only doubt. What is worth knowing, that the loss was somebody's gain, stands in the context.",
+     "fix": "Tell the loss and ask who had the other half. 'Nobody' and 'the shops' are the first guesses, and the doer is named, as the framing note asks. Stem: \"Joan, a widow in London, has sixty shillings in a box in 1551. She did a full shilling's worth of work for each. But they are thin ones. King Henry VIII had copper put in them, and so did the council that rules for his young son, and both spent them as full shillings of twelve pence. Now the council wants good coins again, so it orders that a thin one shall count for only six, nearer to what its silver is worth. Shop prices do not come down. Joan still has all sixty, and they buy half as much. Who got the half that she has lost?\" Choices: 'The king and the council, when they spent the thin ones' (key) / 'The shops, since they ask as many pence as before' / 'Nobody, since not one coin is gone from her box' / 'The people who paid her, since they gave her thin ones'. (739 characters with the choices; the limit is 770.) The July order (nine pence) goes to the context. For the lead: T3 when-money-loses-its-worth holds 'a tax that no one voted for'; this keys who gained, not the tax."
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding (thin) is open: how does making Joan's coins count for less give England good coins?",
+     "fix": "'so it orders that a thin one shall count for only six, nearer to what its silver is worth', as in the rewrite."
+    }
+   ]
+  },
+  "db4c306dce": {
+   "verdict": "revise",
+   "blind_pick": "Paper counted at its worth in gold. Right, by asking which rule leaves nobody a reason to hide gold. A strong question.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding (thin) is open: the stem says that the law made a paper dollar count as a gold one, and the key then seems to break the law. Was a shop allowed to?",
+     "fix": "Say what the law covered, and that the merchants agreed on it among themselves (F22). Stem: \"Gresham's law, named for an adviser of Queen Elizabeth I, says that bad money drives out good. In the American Civil War Congress had paper dollars printed, and by law a man could pay a debt with one as if it were a gold dollar. Soon it was worth much less than gold. In the East people spent the paper, and gold coins vanished from the shops. In San Francisco the merchants took paper too, but what a shop asked for its goods was its own affair, and they agreed on a rule. People there went on paying with gold. What was the rule?\" Choices: 'To give change in gold to anyone who paid with paper' / 'To raise prices by the same amount for paper and gold' / 'To count a paper dollar at whatever it was worth in gold' (key) / 'To count a paper dollar as equal to a dollar in gold'. (744 characters with the choices; the limit is 770.)"
+    }
+   ]
+  },
+  "d1e0e8ebd6": {
+   "verdict": "ok",
+   "blind_pick": "Thin ones spent, good ones kept. Right, by asking what I would do with one of each. 'By law people had to take them' is needed to shut out the shops' refusal, and the mirror choice is live.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The fact-checker found no source for 'Most of the silver coins in England were thin ones'.",
+     "fix": "'Most of the silver coins that people used in England were thin ones when Elizabeth I became queen in 1558.'"
+    }
+   ]
+  },
+  "03a2fbd96e": {
+   "verdict": "revise",
+   "blind_pick": "Paid to them as taxes. Right, by elimination: cheap bread hurts no prince, good silver does not lose worth, and copper is cheap.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Three dead choices: each falls to plain sense or to 'melted good silver coins with copper and made many more'. The other true troubles (riots, soldiers who refused the coin) rightly cannot be offered, so no better wrong answers exist for this closing question. Taxes, the key, are never brought up in the stem.",
+     "fix": "Bring in the taxes and ask what happened, two by two, so that each half can be wrong. Stem: \"Germany was many small states in 1620, and their princes needed money for war. Their mints melted good silver coins with copper and made many more from the mix. Money changers carried bags of these over the border and traded them to farmers and millers for good coins to melt. The neighbors did the same back. People called it the time of clippers and see-saws, for a scale tips like a see-saw to show the heavier coin. The princes gained by it at first, but soon a bad coin bought very little. Then their own people's taxes came due. What happened?\" Choices: 'People paid in bad coins, and the princes lost by it' (key) / 'People paid in bad coins, and the princes gained by it' / 'People paid in good coins, and the princes gained by it' / 'People paid in good coins, and the princes lost by it'. (763 characters with the choices; the limit is 770.)"
+    }
+   ]
+  },
+  "626b766ef4": {
+   "verdict": "revise",
+   "blind_pick": "The new one. Right, from 'hardly anyone found one in his change': people were plainly keeping the silver ones.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem has told what people did, so two choices are dead. And the key gives the wrong reason: 'the silver one would buy no more' is just as good a reason for 'Either one'. What makes the silver one worth keeping is not said.",
+     "fix": "Tell what he does and ask what he gains. 'Nothing, since both are worth twenty-five cents' is what most would say. Stem: \"President Lyndon Johnson signed a law in 1965 that took the silver out of dimes and quarters, since silver was growing scarce and costly. The new quarters were made of copper and nickel. A shop took either kind for twenty-five cents. Johnson said that the old silver ones would not disappear, but within about three years hardly anyone found one in his change. Suppose that a man buys a slice of pie for a quarter in 1966. He has one of each, and he pays with the new one and keeps the silver one, as a great many people did. What has he gained?\" Choices: 'A coin whose metal is worth far more than the new one's' (key) / 'A coin that shops would rather have than the new one' / 'A coin that will be money after the new ones are not' / 'Nothing, since both are worth twenty-five cents'. (751 characters with the choices; the limit is 770.) A line for the fact sheet: what the silver in a quarter was worth in 1966, beside the metal in a new one."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "The same answer twice: the Elizabeth question already keys 'spend the poor one, keep the good one'.",
+     "fix": "The rewrite above keys why the good one is kept, and the pair then does two jobs."
+    }
+   ]
+  },
+  "d4d66b18de": {
+   "verdict": "revise",
+   "blind_pick": "More gold in each than in a new one. Right only by knowing that the coin had been thinned. The stem says 'nearly pure and always the same weight', so a new one should be as good.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open: the key contradicts the stem, which never says that the good years had ended, and 'so old that it was rare' fits 'ancient' and a dead emperor's head.",
+     "fix": "End the good years in the stem and ask why he sent another man's coins. Stem: \"Emperors in Constantinople made a gold coin for about 700 years. It was nearly pure and always the same weight, and merchants took it in lands far from the empire. Then, for about forty years, emperors mixed in more and more silver. In 1081 Emperor Alexius I wanted the king of Germany to attack his enemies, the Normans. He wrote that he was sending the king 144,000 coins with the head of Romanus, an emperor who had died years before, and that they were 'of ancient quality.' Alexius had new coins with his own head. Why did he not send those?\" Choices: 'The king would have counted them as worth far less' (key) / 'They were good only where Alexius himself ruled' / 'An old coin was rare, and a king would prize it' / 'The coins of a dead emperor bought nothing at home'. (740 characters with the choices; the limit is 770.) 'For about forty years' and 'more and more silver' rest on F38."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The core: debasement by name, why a king does it, prices, fixed pay, savers and Gresham's law are all asked. 'A coin that is never thinned is trusted for centuries' is told in the Constantinople stem and not asked; with the rewrite its other side is (the thinned one was no longer trusted), and that is enough. The scene reader's gap (Constantinople) and two thin stems (Joan, San Francisco) are still open. Gresham's law comes three times (San Francisco, Elizabeth, the quarter): that is the most the unit can carry, and only if the three ask different things (when it fails, what people do, why they keep the good one). The rewritten tax question must not become a fourth, so its key is what the princes lost. History keys Henry's marriages and church and nothing here. The stance is well kept: each ruler is named and does the deed, with no judging word. Blind: 10 of 10, six of them by plain sense, elimination, a sum or outside knowledge."
+}

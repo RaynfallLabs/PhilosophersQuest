@@ -1,0 +1,134 @@
+{
+ "unit": "the-first-paper-money",
+ "questions": {
+  "b90288031f": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: paper began in Sichuan because its iron coins were too heavy for a big sale (a string of 1,000 weighed about 25 jin; merchants needed horse carts)", "result": "ok", "source": "https://zh.wikipedia.org/wiki/交子", "note": ""},
+    {"claim": "Key, second source: the notes were made to meet the trouble of the region's heavy iron coinage", "result": "ok", "source": "https://grokipedia.com/page/Jiaozi_(currency)", "note": ""},
+    {"claim": "An iron coin weighed about as much as a copper one and bought far less (the Song History gives ten small iron coins to one copper)", "result": "ok", "source": "https://www.thepaper.cn/newsDetail_forward_26862585", "note": ""},
+    {"claim": "People left coins at shops in Chengdu and got receipts that could be turned back into coins", "result": "ok", "source": "https://zh.wikipedia.org/wiki/交子", "note": ""},
+    {"claim": "Merchants came to pay one another with the notes, to avoid handling coins in large sales", "result": "ok", "source": "https://grokipedia.com/page/Jiaozi_(currency)", "note": "Grokipedia: the notes let traders do business 'without physically moving the cumbersome metal currency'. The plainer wording, that merchants paid for goods with them directly, was read only in a search extract."},
+    {"claim": "All over China people had paper and knew how to print by about the year 1000", "result": "ok", "source": "https://en.wikipedia.org/wiki/Woodblock_printing", "note": ""},
+    {"claim": "Wrong: the ruler ordered people to use paper (paper money 'originated in the private sector')", "result": "ok", "source": "https://www.hoover.org/research/rise-and-demise-paper-money-imperial-china", "note": ""},
+    {"claim": "Wrong: a receipt bought more than its coins (the shops took a fee, and at bad times paid only 700 or 800 coins in the thousand)", "result": "ok", "source": "https://zh.wikipedia.org/wiki/交子", "note": ""},
+    {"claim": "Wrong: 'Iron was needed for plows, so coins were melted down'", "result": "error", "source": "https://zh.wikisource.org/zh-hans/宋史/卷180", "note": "Half true, so not a safe wrong choice. The Song History says of the iron coins cast at Jia and Qiong in Sichuan that, because of the weight of iron in them, many were secretly melted into wares, and in 1014 the governor Ling Ce had the coins made lighter so that fewer would be. That is the same place and the same years as the private notes. No source gives it as the reason that paper began, so the key stands. Fix: replace the choice with one that is false, such as 'The shops there paid people to leave their coins' (in fact people paid the shops a fee: same zh.wikipedia page and thepaper.cn)."},
+    {"claim": "Context: some shopkeepers put the coins left with them into other business and could not pay", "result": "ok", "source": "https://www.hoover.org/research/rise-and-demise-paper-money-imperial-china", "note": ""},
+    {"claim": "Context: in 1023 the government took over the making of the notes", "result": "ok", "source": "https://en.wikipedia.org/wiki/Jiaozi_(currency)", "note": ""}
+   ]
+  },
+  "8208ceb49b": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "In the 1600s people left gold and coin with London goldsmiths for safekeeping and got receipts", "result": "ok", "source": "https://grokipedia.com/page/Goldsmith_banker", "note": ""},
+    {"claim": "The goldsmiths' notes came to promise payment to the 'bearer', whoever presented the note, and passed from person to person in place of the coin", "result": "ok", "source": "https://www.taylorfrancis.com/books/9781351981019/chapters/10.4324/9781315270081-46", "note": "Search extract only; a goldsmith's 'pay to the bearer' form of the 1680s and the Bank of England's note of 1697 agree: https://www.bankofengland.co.uk/museum/online-collections/blog/our-earliest-bank-of-england-note"},
+    {"claim": "Key: the gold is now the captain's, since he has the note", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Foley_v_Hill", "note": "The captain is the one the goldsmith must pay: that is true. 'Whose gold is it' is looser. English law came to hold that money left with a banker is the banker's money and that he owes the sum (Foley v Hill, 1848), and the next question says that the goldsmiths lent the coins out. A student who knows this could defend 'The goldsmith's', though the reason given there ('since it never left his vault') is wrong. NatWest's history does call the deposits 'in trust, returnable on demand'. Fix: end the stem 'Who has the right to the gold now?' and keep the key and choices (or 'Whom must the goldsmith pay now?')."},
+    {"claim": "Wrong: Edmund's, by the name in the book (he has paid the note away, and it promises the bearer)", "result": "ok", "source": "https://www.bankofengland.co.uk/museum/online-collections/blog/our-earliest-bank-of-england-note", "note": ""},
+    {"claim": "Wrong: Alice's, since the note is not yet turned in (she has paid it away)", "result": "ok", "source": "https://www.natwestgroup.com/heritage/people/edward-backwell.html", "note": ""},
+    {"claim": "Context: Barbon, 1690: goldsmiths' notes 'pass in Payments from one to another'", "result": "ok", "source": "https://www.econlib.org/library/YPDBooks/Barbon/brbnDT.html", "note": "The quoted words are exact."},
+    {"claim": "Context: Nicholas Barbon was a London builder and writer", "result": "ok", "source": "https://en.wikipedia.org/wiki/Nicholas_Barbon", "note": ""}
+   ]
+  },
+  "d6de765aea": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Pepys, June 13, 1667: they 'make their bags false, on purpose to give cause to retell it, and so spend time'", "result": "ok", "source": "https://gutenberg.org/cache/epub/4177/pg4177-images.html", "note": ""},
+    {"claim": "'Hundreds coming to them for money'", "result": "ok", "source": "https://gutenberg.org/cache/epub/4177/pg4177-images.html", "note": ""},
+    {"claim": "The goldsmiths had lent a great deal of the money to the king (Backwell lent vast sums to the Treasury from his deposits)", "result": "ok", "source": "https://www.natwestgroup.com/heritage/people/edward-backwell.html", "note": ""},
+    {"claim": "June 1667: Dutch warships came up the Medway, near London, and burned some of the king's best ships", "result": "ok", "source": "https://en.wikipedia.org/wiki/Raid_on_the_Medway", "note": ""},
+    {"claim": "Wrong: a test of honesty; to frighten people; to make the coins go around (Pepys gives the one reason, to spend time)", "result": "ok", "source": "https://gutenberg.org/cache/epub/4177/pg4177-images.html", "note": ""},
+    {"claim": "Context: he sent his father and wife off that day with about 1,300 pounds in gold in their night bag", "result": "ok", "source": "https://gutenberg.org/cache/epub/4177/pg4177-images.html", "note": ""},
+    {"claim": "Context: they had promised more coins than they had in the shop (the deposits were lent out)", "result": "ok", "source": "https://grokipedia.com/page/Goldsmith_banker", "note": ""}
+   ]
+  },
+  "be09ed7b45": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: with paper the bank 'was no longer dependent on having money deposited to be able to lend', and it made more notes than it had coin to pay", "result": "ok", "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/first-banknotes-in-europe/", "note": ""},
+    {"claim": "The money was large, heavy copper plates, and people left them at the bank", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stockholms_Banco", "note": ""},
+    {"claim": "Wrong: 'Make loans of copper that others had left' (he did that before there were notes; in 1660 the plates had been 'paid out as loans')", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stockholms_Banco", "note": ""},
+    {"claim": "Wrong: lend to people who might not pay; charge for a loan (both can be done with copper)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stockholms_Banco", "note": ""},
+    {"claim": "1661: the first banknotes in Europe, handed out as loans", "result": "ok", "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/first-banknotes-in-europe/", "note": ""},
+    {"claim": "Each note promised copper (the first notes were for 5, 25, 100 and 1,000 daler in copper money)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stockholms_Banco", "note": "The page opened says 'future payment in metal'; the copper sums were read in a search extract. Some notes were for silver daler; true enough for the grade."},
+    {"claim": "The notes began to fall in 1663; the bank could not pay all who came, and it stopped in 1664", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stockholms_Banco", "note": ""},
+    {"claim": "Context: condemned to death in 1668 and spared", "result": "ok", "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/first-banknotes-in-europe/", "note": ""},
+    {"claim": "Context: in 1668 parliament opened a new bank and forbade such notes; it is today's Riksbank", "result": "ok", "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/sveriges-riksbank-is-founded/", "note": ""}
+   ]
+  },
+  "3ceb8882f2": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Bark of the mulberry tree, cut into notes, stamped with the Khan's seal", "result": "ok", "source": "https://fee.org/articles/marco-polo-on-money/", "note": ""},
+    {"claim": "Quotation: the money 'costs him nothing at all'; no one dares refuse the notes 'on pain of death'", "result": "ok", "source": "https://fee.org/articles/marco-polo-on-money/", "note": ""},
+    {"claim": "Merchants from India with pearls might sell to no one but the Khan, took his price readily, and could buy what they liked anywhere in the empire", "result": "ok", "source": "https://fee.org/articles/marco-polo-on-money/", "note": ""},
+    {"claim": "Key: the people in China who sold goods to the merchants were left with the paper", "result": "ok", "source": "https://fee.org/articles/marco-polo-on-money/", "note": "It follows from Polo's account."},
+    {"claim": "Wrong: the merchants (they had spent the notes on goods); the Khan (the notes cost him nothing); no one (the sellers held only paper)", "result": "ok", "source": "https://fee.org/articles/marco-polo-on-money/", "note": ""},
+    {"claim": "Context: the Khan's first notes, of 1260, could be traded for silver", "result": "ok", "source": "https://cepr.org/voxeu/columns/rise-and-fall-paper-money-yuan-china-1260-1368", "note": "Search extract only (the page answers 403): full silver convertibility 1260 to 1275."},
+    {"claim": "Context: 'Later rulers of his family cut the tie to silver'", "result": "error", "source": "https://cepr.org/voxeu/columns/rise-and-fall-paper-money-yuan-china-1260-1368", "note": "This clears Kublai of what he did first. Guan, Palma and Wu: the paper became 'de facto inconvertible in 1276, just 16 years after implementing the silver standard, and became completely inconvertible in 1310' (extract). Kublai ruled until 1294; only the formal end came later, under Kulug Khan (https://en.wikipedia.org/wiki/Yuan_dynasty_coinage). The writer's own F22 says the same. Fix: 'The Khan's first notes could be traded for silver, but after 1275 that was so in name only. A later ruler of his family ended even the promise, others printed more to pay for wars against rebels, and in the last years of their rule prices ran wild.'"},
+    {"claim": "Context: rebellions led to too much printing, and the last two decades saw prices run wild", "result": "ok", "source": "https://www.hoover.org/research/first-precious-metal-standard-monetary-policy-paper-money-under-mongols-china", "note": ""}
+   ]
+  },
+  "701f72200e": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Gaykhatu, son of Abaqa, ruled Persia; Abaqa was a son of Hulagu, Kublai's brother, so Kublai was his great-uncle", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hulagu_Khan", "note": ""},
+    {"claim": "His treasury was empty; the notes came out in Tabriz in September 1294, on the pattern of Kublai's", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gaykhatu", "note": ""},
+    {"claim": "People were to give up gold and silver in trade", "result": "ok", "source": "https://www.tehrantimes.com/news/162585/Tehran Times", "note": ""},
+    {"claim": "Anyone who refused the notes was to be put to death", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gaykhatu", "note": ""},
+    {"claim": "Key: within about three days the bazaar was shut and trade stood still", "result": "ok", "source": "https://www.tehrantimes.com/news/162585/Tehran Times", "note": "Browne says the same (search extract): https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_5779055_000/pages/ldpd_5779055_000_00000064.html"},
+    {"claim": "Wrong: ten times the price in notes (they would still get notes); only to buyers with gold, or goods for goods (both refuse a man with notes)", "result": "ok", "source": "https://historyofinformation.com/detail.php?entryid=305", "note": "All three are shut out by the stem's own two tests, and the markets were closed."},
+    {"claim": "Context: the notes were given up", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gaykhatu", "note": ""},
+    {"claim": "Context: China had used paper money for more than two hundred years (from 1023 at the latest)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Jiaozi_(currency)", "note": ""},
+    {"claim": "Context: Kublai's first notes could be traded for silver", "result": "ok", "source": "https://cepr.org/voxeu/columns/rise-and-fall-paper-money-yuan-china-1260-1368", "note": ""}
+   ]
+  },
+  "bbe62837fd": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "1685: the soldiers' money was late, and the intendant de Meulles had run out of funds", "result": "ok", "source": "https://en.wikipedia.org/wiki/Card_money_in_New_France", "note": ""},
+    {"claim": "He cut playing cards into pieces, ordered people to take them and promised to redeem them", "result": "ok", "source": "https://en.wikipedia.org/wiki/Card_money_in_New_France", "note": ""},
+    {"claim": "'No person has refused', he wrote", "result": "ok", "source": "https://en.wikipedia.org/wiki/Card_money_in_New_France", "note": ""},
+    {"claim": "Key: a card whose coins are later and less sure buys less (supposed case; cards did sink when the promise was doubtful, to half in 1717)", "result": "ok", "source": "https://www.bankofcanadamuseum.ca/2018/12/a-good-deal/", "note": ""},
+    {"claim": "Wrong: as much, by order or by the sum written (orders and sums stood, and prices still rose under later card issues); more (no such case)", "result": "ok", "source": "https://en.wikipedia.org/wiki/History_of_Canadian_currencies", "note": ""},
+    {"claim": "Context: he paid coins for the cards about three months later (issued June 8, 1685; paid in September)", "result": "ok", "source": "https://en.wikipedia.org/wiki/History_of_Canadian_currencies", "note": ""},
+    {"claim": "Context: later officials made far more cards, and in 1717 they were taken back at half", "result": "ok", "source": "https://en.wikipedia.org/wiki/Card_money_in_New_France", "note": ""}
+   ]
+  },
+  "6396c70133": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Congress had no power to tax; the states had it, and many chose not to use it for Congress", "result": "ok", "source": "https://allthingsliberty.com/2019/01/continental-congress-vs-continental-army-paying-for-it-all/", "note": ""},
+    {"claim": "Key: the states sent very little (they 'failed to provide the funds requested before 1780')", "result": "ok", "source": "https://www.nber.org/papers/w17276", "note": "Search extract of Grubb's papers."},
+    {"claim": "John Adams, February 7, 1777: 'The only radical Cure will be to stop the Emission of more Paper'; 'We must begin forthwith to tax the People'", "result": "ok", "source": "https://www.masshist.org/publications/adams-papers/index.php/view/ADMS-04-02-02-0111", "note": ""},
+    {"claim": "The bills were losing their worth in 1777 (30 percent below silver at the end of 1776, 70 percent at the end of 1777)", "result": "ok", "source": "https://thedailyeconomy.org/article/not-worth-a-continental/", "note": ""},
+    {"claim": "Wrong: free of all taxes; no tax in wartime; soldiers asked for paper (states taxed during the war, Adams asked for taxes, and soldiers complained of the paper)", "result": "ok", "source": "https://allthingsliberty.com/2023/04/how-pennsylvania-counties-paid-their-taxes-to-congress/", "note": "Pennsylvania gathered taxes in every year from 1776 to 1782. The soldiers' complaint: https://www.encyclopedia.com/history/news-wires-white-papers-and-books/war-and-government"},
+    {"claim": "Context: Congress could ask the states for money and could not make them send it", "result": "ok", "source": "https://allthingsliberty.com/2019/01/continental-congress-vs-continental-army-paying-for-it-all/", "note": ""}
+   ]
+  },
+  "9b518021e0": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Franklin: the enemy 'resolved to deprive us of its use by depreciating it', and to counterfeit it was the means", "result": "ok", "source": "https://allthingsliberty.com/2015/10/faking-it-british-counterfeiting-during-the-american-revolution/", "note": ""},
+    {"claim": "False bills were made in British-held New York and given to deserters to spend", "result": "ok", "source": "https://allthingsliberty.com/2015/10/faking-it-british-counterfeiting-during-the-american-revolution/", "note": ""},
+    {"claim": "The British army paid for local goods in gold and silver", "result": "ok", "source": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/war-and-government", "note": ""},
+    {"claim": "Quotation: Franklin, 'immense quantities', passed in all the states before the fraud was found", "result": "ok", "source": "https://money.org/money-museum/money-museum-virtual-exhibits-americana-economic-warfare", "note": ""},
+    {"claim": "Wrong: to win thanks; to draw out silver; to find sellers (the aim named by Franklin and by Adams in 1777 was to sink the money)", "result": "ok", "source": "https://allthingsliberty.com/2015/10/faking-it-british-counterfeiting-during-the-american-revolution/", "note": ""},
+    {"claim": "Context: Congress printed about 200 million dollars in five years, 1775 to 1779 ($199,990,000)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Early_American_currency", "note": ""}
+   ]
+  },
+  "c1f92bff16": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Printed: 13 million dollars in 1777, 63 million in 1778, at least 90 million in 1779", "result": "ok", "source": "https://fee.org/articles/the-times-that-tried-mens-economic-souls/", "note": ""},
+    {"claim": "The army was smaller each year (34,820 in 1777; 32,899 in 1778; 27,699 in 1779; Berg's estimates)", "result": "ok", "source": "https://www.ushistory.org/VALLEYFORGE/youasked/071.htm", "note": ""},
+    {"claim": "A private's pay stayed at $6.67 a month", "result": "ok", "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/pay-bounties-and-rations", "note": "The bounty for signing on did rise, to as much as $200 in January 1779; the stem speaks only of the monthly pay, so it holds."},
+    {"claim": "Key: each bill bought far less (a silver dollar cost 1.25 paper dollars in January 1777, 8 in January 1779 and 30 in October 1779)", "result": "ok", "source": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/war-and-government", "note": ""},
+    {"claim": "Wrong: silver had run out (paper was used from 1775); bills put by; people liked paper better (it was sinking)", "result": "ok", "source": "https://thedailyeconomy.org/article/not-worth-a-continental/", "note": ""},
+    {"claim": "Quotation: Washington to John Jay, April 1779: 'a waggon load of money will scarcely purchase a waggon load of provision'", "result": "ok", "source": "https://founders.archives.gov/documents/Washington/03-20-02-0157", "note": "Read in the search extract; the wording is exact. The page itself will not open."},
+    {"claim": "Context: more than 160 paper dollars to one in silver by April 1781 (167.50)", "result": "ok", "source": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/war-and-government", "note": ""},
+    {"claim": "Context: 'and people said that a useless thing was \"not worth a Continental\"', placed in 1781", "result": "uncertain", "source": "https://greensdictofslang.com/entry/4jydeny", "note": "No source found shows the words in use in 1781. Popular histories put the saying in the war years without a citation; the earliest dated uses of 'a continental' for a worthless thing in Green's Dictionary of Slang are from 1837 to 1851. That the saying comes from these bills is not in doubt. Fix: '... to buy one in silver. Long afterward Americans still said that a useless thing was \"not worth a Continental.\"'"}
+   ]
+  }
+ },
+ "unit_notes": "Keys: all ten stand. The two errors are a wrong choice (Q1, melted coins, which really happened in Sichuan) and a line of context (Q5, who cut the tie to silver). If the repair of Q5 changes the story of Kublai's silver, Q6's context ('Kublai's first notes could be traded for silver') still holds as written. Read only in search extracts, because the pages refuse to open: the VoxEU column on Yuan paper money, Founders Online (Washington), Browne on Tabriz, the Taylor & Francis chapter on 'bearer', Grubb on what the states paid. Grokipedia has no page under the obvious titles for Palmstruch, Stockholms Banco or the Continental bills, so Wikipedia, the Riksbank and the other pages named were used."
+}
