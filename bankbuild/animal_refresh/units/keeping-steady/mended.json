@@ -33,42 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A brown lump packed with mitochondria sounds like brown fat, which is one of the choices, and the jaw muscle fits as well. Say that the tissue is still fixed to the eyeball, or that its cells are built like ones that once pulled but have lost the fibres that pull."
-  }
- },
- "6dcc9e094e": {
-  "first": {
-   "question": "Kenneth Goldman's team followed white sharks off the Farallon Islands of central California after the sharks swallowed chunks of seal blubber with small transmitters hidden inside. Each transmitter sent back the shark's depth and the temperature in its stomach as it swam through warmer and colder layers of the sea. What did the stomach temperatures do?",
-   "answer": "Held within a narrow range, whatever the water did",
-   "choices": [
-    "Held within a narrow range, whatever the water did",
-    "Rose and fell with the water, a few degrees above it",
-    "Matched the water's temperature at every depth",
-    "Warmed after each meal, then cooled to the water's"
-   ],
-   "context": "The sharks' stomachs ran at about 25 to 27 °C, as much as 14 °C warmer than the sea, and stayed steady while the water's temperature swung far more, dipping only briefly when a shark gulped cold seawater with its food. Goldman read this as a shark regulating its own temperature, using the heat-keeping system its family of sharks shares, which lets them hunt fast prey in cold water."
   },
-  "first_hash": "28853ba664",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "28853ba664",
-    "was": {
-     "question": "Kenneth Goldman's team followed white sharks off the Farallon Islands of central California after the sharks swallowed chunks of seal blubber with small transmitters hidden inside. Each transmitter sent back the shark's depth and the temperature in its stomach as it swam through warmer and colder layers of the sea. What did the stomach temperatures do?",
-     "answer": "Held within a narrow range, whatever the water did",
-     "choices": [
-      "Held within a narrow range, whatever the water did",
-      "Rose and fell with the water, a few degrees above it",
-      "Matched the water's temperature at every depth",
-      "Warmed after each meal, then cooled to the water's"
-     ],
-     "context": "The sharks' stomachs ran at about 25 to 27 °C, as much as 14 °C warmer than the sea, and stayed steady while the water's temperature swung far more, dipping only briefly when a shark gulped cold seawater with its food. Goldman read this as a shark regulating its own temperature, using the heat-keeping system its family of sharks shares, which lets them hunt fast prey in cold water."
-    },
-    "why": "Nothing showed that this fish is unlike other fish, and 'a few degrees above it' fitted even if one knew. The stem now says how the shark keeps heat and which of two readings Goldman came to, and asks what the stomachs had done to show it. Key kept."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem gives no sign that this fish is unlike other fish, and 'a few degrees above it' fits even if I know that it is. Say: 'Most fish are as cold as the water. A white shark has nets of fine blood vessels that catch the heat of its muscles before it is lost to the sea; Goldman wanted to know whether it could hold its heat as a seal does or was only a little warmer than the water.'"
+  "check": {
+   "of": "665beb8297d5",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Heater_cell",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Warm%20eyes%20provide%20superior%20vision%20in%20swordfishes%22&resultType=core&format=json",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22brain%20heater%20in%20the%20swordfish%22&resultType=core&format=json"
+   ]
   }
  },
  "5bcfd5e637": {
@@ -105,6 +80,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Taking away shade or a way in for air would also make it hotter and bring out more fanning. Say that the lamp, the glass and the entrance stayed just as they were, and that moving air alone cools little, just as a fan cools you best when your skin is wet; or tell that the team took the water and ask why the hive could no longer be cooled."
+  },
+  "check": {
+   "of": "bc671eff1899",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://phys.org/news/2016-07-collector-bees-quench-hot-hive.amp",
+    "https://www.eurekalert.org/pub_releases/2016-07/tcob-hwc071416.php"
+   ]
   }
  },
  "d377fcd6d2": {
@@ -141,6 +126,25 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give the fact that rules out water and spit: there is no water near, and the bird never bends its head to its legs. As told, saliva wiped on and water carried in the feathers would both dry and cool it."
+  },
+  "check": {
+   "of": "06363383eeba",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The question holds. The card shares six words in a row with the new stem ('birds have no sweat glands on a hot').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Urohidrosis",
+    "https://digitalcommons.usf.edu/auk/vol87/iss1/8",
+    "https://doaj.org/article/bc529f23656c4be79aa7b6737f99edb6"
+   ],
+   "fix": [
+    [
+     "card: Birds have no sweat glands.",
+     "Birds cannot sweat.",
+     "six words shared with stem"
+    ]
+   ]
   }
  },
  "ec805a5926": {
@@ -177,6 +181,31 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what they wanted to know: 'A sick dog or a sick child runs a fever, but a lizard cannot make its own heat. Could a lizard have a fever at all?' And say that the infected ones were put back in the chamber with the two ends. As told, lying still or going to the cool end fits a sick animal too."
+  },
+  "check": {
+   "of": "15d17d6f8c98",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The germs of the 1974 test were killed ones (a letter in Nature, 1976, says so of it), and later tests with dead and with live germs gave the same fever. The card still speaks of 'infected' and 'sick' lizards, which does not fit the stem's dead germs. This is the card's teaching sentence, so the copy of it must change too.",
+   "sources": [
+    "https://link.springer.com/article/10.1038/259041a0",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:961860&resultType=core&format=json",
+    "https://epublications.marquette.edu/biomedsci_fac/58",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22drug-induced%20antipyresis%20on%20survival%22&resultType=core&format=json"
+   ],
+   "fix": [
+    [
+     "card: infected desert iguanas with bacteria, the sick lizards kept to warmer spots,",
+     "injected desert iguanas with bacteria, even dead ones, the lizards kept to warmer spots,",
+     "the stem's germs were dead"
+    ],
+    [
+     "card: A desert iguana makes little heat of its own; it warms and cools itself by moving,",
+     "A desert iguana, which makes little heat of its own, warms and cools itself by moving,",
+     "six words shared with stem"
+    ]
+   ]
   }
  },
  "ff21b97cea": {
@@ -213,6 +242,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that a fish's kidneys can never make urine saltier than its own blood. As told, 'it all turns around' after 'very dilute urine' leads as well to kidneys that now make very salty urine."
+  },
+  "check": {
+   "of": "8ca07971560a",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.usgs.gov/publications/differential-regulation-sodium-potassium-pump-isoforms-during-smolt-development-and",
+    "https://en.wikipedia.org/wiki/Osmoregulation"
+   ]
   }
  },
  "d1468ea2ee": {
@@ -249,6 +288,87 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what the two men wanted to know: whether a hibernating animal's thermostat is switched off or only set lower. Give a fact to reason from, such as that a hibernating marmot does not freeze even when its burrow falls below freezing, and say that it stayed asleep through the test."
+  },
+  "check": {
+   "of": "73a762b385f6",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22CNS%20regulation%20of%20body%20temperature%20in%20euthermic%20and%20hibernating%20marmots%22&resultType=core&format=json",
+    "https://en.wikipedia.org/wiki/Yellow-bellied_marmot"
+   ]
+  }
+ },
+ "86e3164498": {
+  "first": {
+   "question": "Kenneth Goldman's team followed white sharks off the Farallon Islands of central California after the sharks swallowed chunks of seal blubber with small transmitters hidden inside. Each transmitter sent back the shark's depth and the temperature in its stomach as it swam through warmer and colder layers of the sea. What did the stomach temperatures do?",
+   "answer": "Held within a narrow range, whatever the water did",
+   "choices": [
+    "Held within a narrow range, whatever the water did",
+    "Rose and fell with the water, a few degrees above it",
+    "Matched the water's temperature at every depth",
+    "Warmed after each meal, then cooled to the water's"
+   ],
+   "context": "The sharks' stomachs ran at about 25 to 27 °C, as much as 14 °C warmer than the sea, and stayed steady while the water's temperature swung far more, dipping only briefly when a shark gulped cold seawater with its food. Goldman read this as a shark regulating its own temperature, using the heat-keeping system its family of sharks shares, which lets them hunt fast prey in cold water."
+  },
+  "first_hash": "28853ba664",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "28853ba664",
+    "was": {
+     "question": "Kenneth Goldman's team followed white sharks off the Farallon Islands of central California after the sharks swallowed chunks of seal blubber with small transmitters hidden inside. Each transmitter sent back the shark's depth and the temperature in its stomach as it swam through warmer and colder layers of the sea. What did the stomach temperatures do?",
+     "answer": "Held within a narrow range, whatever the water did",
+     "choices": [
+      "Held within a narrow range, whatever the water did",
+      "Rose and fell with the water, a few degrees above it",
+      "Matched the water's temperature at every depth",
+      "Warmed after each meal, then cooled to the water's"
+     ],
+     "context": "The sharks' stomachs ran at about 25 to 27 °C, as much as 14 °C warmer than the sea, and stayed steady while the water's temperature swung far more, dipping only briefly when a shark gulped cold seawater with its food. Goldman read this as a shark regulating its own temperature, using the heat-keeping system its family of sharks shares, which lets them hunt fast prey in cold water."
+    },
+    "why": "Nothing showed that this fish is unlike other fish, and 'a few degrees above it' fitted even if one knew. The stem now says how the shark keeps heat and which of two readings Goldman came to, and asks what the stomachs had done to show it. Key kept."
+   },
+   {
+    "round": "p16",
+    "from": "6dcc9e094e",
+    "was": {
+     "question": "Most fish are about as cold as the water they swim in. A white shark is warmer, because nets of fine blood vessels help to keep the heat of its body from leaking away into the sea. Kenneth Goldman wanted to know how steady that warmth is. Off the Farallon Islands of California he got three white sharks to swallow chunks of seal blubber with small transmitters hidden inside. As each shark swam through warmer and colder water, its transmitter sent back how deep it was and how warm its stomach was. Goldman concluded that a white shark controls its own temperature, as a seal does, and is not just a few degrees warmer than the sea around it. What had the stomach temperatures done to convince him?",
+     "answer": "Held within a narrow range, whatever the water did",
+     "choices": [
+      "Held within a narrow range, whatever the water did",
+      "Risen and fallen with the water, a few degrees above it",
+      "Matched the water's temperature at every depth",
+      "Warmed at each meal, then cooled to the water's"
+     ],
+     "context": "The three stomachs averaged about 25 to 27 °C, as much as 14 °C warmer than the sea, while the water's temperature swung far more. They dipped only when a shark gulped cold seawater with its food. A body that stays warm helps the shark to chase fast prey in cold water. A later study off South Africa, published in 2026, also found the sharks' stomachs warm and steady between meals, and found that a meal heats them further for 12 to 36 hours."
+    },
+    "why": "Goldman was more careful"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem gives no sign that this fish is unlike other fish, and 'a few degrees above it' fits even if I know that it is. Say: 'Most fish are as cold as the water. A white shark has nets of fine blood vessels that catch the heat of its muscles before it is lost to the sea; Goldman wanted to know whether it could hold its heat as a seal does or was only a little warmer than the water.'"
+  },
+  "check": {
+   "of": "647de4d85834",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "'As a seal does' puts a comparison into Goldman's conclusion that his paper does not make; he said that he needed more data before calling the shark a true warm-blooded animal, and how it holds its warmth 'remains a mystery'. The study of 2026 (seven sharks, off Mossel Bay) is told rightly.",
+   "sources": [
+    "https://research.calacademy.org/calwild/1995winter/stories/horizons.html",
+    "https://link.springer.com/doi/10.1007/s003600050092",
+    "https://connectsci.au/wr/article/53/3/WR25164/271768/Post-prandial-visceral-warming-in-free-swimming"
+   ],
+   "fix": [
+    [
+     "a white shark controls its own temperature, as a seal does, and is not just",
+     "a white shark controls its own temperature, and is not just",
+     "Goldman was more careful"
+    ]
+   ]
   }
  }
 }

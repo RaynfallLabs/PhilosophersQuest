@@ -96,18 +96,20 @@
    "needs": "Say that in this time the egg takes in no food and the cells do not stop to grow between one division and the next; without that, a much bigger ball is a fair guess."
   },
   "check": {
-   "of": "6dba5137b753",
-   "round": "k3",
+   "of": "cc475ad54fea",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
+   "note": "The context was corrected (the egg takes in oxygen and water, so not 'nothing'), but the card still says the old thing in this question's own teaching sentence.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Cleavage_(embryo)"
+    "https://en.wikipedia.org/wiki/Cleavage_(embryo)",
+    "https://grokipedia.com/page/Cleavage_(embryo)"
    ],
    "fix": [
     [
-     "With nothing added from outside, each division only cuts",
-     "With no food coming in, each division only cuts",
-     "it takes in oxygen and water"
+     "card: Nothing is added while it divides, so",
+     "No food comes in while it divides, so",
+     "it takes in oxygen, water"
     ]
    ]
   }
@@ -164,58 +166,15 @@
    "needs": "The graft's own cells, or half and half, fit all that is said. Say that the patch was only a speck, far too small to supply a second body, and that a patch cut from anywhere else on the embryo just healed in and did nothing; then ask what this patch did to the cells around it."
   },
   "check": {
-   "of": "fecf3943f83e",
-   "round": "k3",
-   "verdict": "fail",
-   "why": "The stem gives the second body \"a brain and a spinal cord of its own\" and says who built \"that new brain\". Spemann and Mangold's own paper of 1924 (in Hamburger's translation) reports no second brain: the embryos had a second nerve tube, and in the most complete one it was \"a neural tube without brain and eyes, but with otic vesicles\". Whole second heads came in later work. The nerve tube, the start of a brain and spinal cord, is what the host's cells built (\"the overwhelming mass\" of it), so say that in the stem, in two choices, in the context and on the card. Also, a newt begins life as one cell, not as a ball of cells. The key and the point of the question stand.",
+   "of": "8255bcb75102",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://ijdb.ehu.eus/article/pdf/11291841",
     "https://en.wikipedia.org/wiki/Spemann-Mangold_organizer",
     "https://embryo.asu.edu/pages/spemann-mangold-organizer"
-   ],
-   "fix": [
-    [
-     "A newt begins life as a tiny ball of cells.",
-     "Early in its life a newt is only a tiny ball of cells.",
-     "life begins as one cell"
-    ],
-    [
-     "A second body grew there, joined to the first, with a brain and a spinal cord of its own.",
-     "The start of a second body grew there, joined to the first. It had its own nerve tube, the tube that turns into a brain and spinal cord.",
-     "the paper found no brain"
-    ],
-    [
-     "The colours showed that nearly all of that new brain was built by",
-     "The colors showed that nearly all of that new tube was built by",
-     "the paper found no brain"
-    ],
-    [
-     "It had grown into a new brain all by itself",
-     "It had grown into a new nerve tube all by itself",
-     "to match the stem"
-    ],
-    [
-     "It had drawn in cells from the first brain",
-     "It had drawn in cells from the first nerve tube",
-     "to match the stem"
-    ],
-    [
-     "and they built a brain and spinal cord where they would have made skin.",
-     "and they built a nerve tube where they would have made skin.",
-     "the paper found no brain"
-    ],
-    [
-     "card: A twin body formed, joined to the host, with its own brain and spinal cord.",
-     "The start of a twin body formed, joined to the host, with a second nerve tube, which becomes the brain and spinal cord.",
-     "the paper found no brain"
-    ],
-    [
-     "card: while the new brain and spinal cord were built almost entirely by host cells",
-     "while the new nerve tube was built almost entirely by host cells",
-     "the paper found no brain"
-    ]
-   ],
-   "note": "The Embryo Project's life of Mangold does speak of second heads and brains, but her paper does not bear it out."
+   ]
   }
  },
  "cace624356": {
@@ -270,37 +229,18 @@
    "needs": "Say that not everything breaks down, and that a scientist who opens a caterpillar before it ever makes a chrysalis can already point to where each wing will come from; or drop the choice about new cells made from the soup, which is half true since the growing wings feed on it."
   },
   "check": {
-   "of": "00a689e79c5f",
-   "round": "k3",
-   "verdict": "fail",
-   "why": "The context (and the card) say that a caterpillar carries a disc \"for each wing, leg, eye and other adult part\", all \"set aside early, even in the egg\". That is a fruit fly's body told of a butterfly. In the tobacco hornworm, a moth, \"with the exception of the wing discs\" the imaginal discs are not formed until early in the last caterpillar stage (MacWhinnie and others, 2005), and in the silkworm the adult legs grow from the caterpillar's own legs and not from leg discs (Singh and others, 2007). For the wings it holds: silkworm wing discs are set aside in the egg and stay tiny through the first four stages (Kango-Singh and others, 2001). The stem, the key and the wrong choices are right. Tell the discs of the wings only.",
+   "of": "8c4a470863c2",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22nutrition%20in%20creation%20of%20the%20eye%20imaginal%20disc%22&resultType=core&format=json",
-    "https://pubmed.ncbi.nlm.nih.gov/17417803",
     "https://www.ias.ac.in/article/fulltext/jbsc/026/02/0167-0177",
-    "https://archive.journeynorth.org/tm/monarch/ChrysalisDevelopmentLPB.html"
-   ],
-   "fix": [
-    [
-     "There is one for each wing, leg, eye and other adult part, and they are set aside early, even in the egg. In the chrysalis the discs live on, feed on the broken-down body and unfold into the adult.",
-     "There is one for each wing. In the silkworm, a moth, they are set aside in the egg and stay tiny until the caterpillar is nearly full grown. In the chrysalis the wing discs live on, feed on the broken-down body and unfold into wings.",
-     "leg and eye discs form late"
-    ],
-    [
-     "card: set aside even in the egg, one for each wing, leg, eye and other adult part. The discs grow as the caterpillar eats.",
-     "one for each wing, set aside early, in the silkworm moth even in the egg. The discs grow as the caterpillar eats.",
-     "leg and eye discs form late"
-    ],
-    [
-     "card: the discs unfold, feed on it and build the adult.",
-     "the discs feed on it and unfold into wings.",
-     "the discs are only wings"
-    ]
-   ],
-   "note": "The card's teaching sentence for this question changes with the second fix."
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22nutrition%20in%20creation%20of%20the%20eye%20imaginal%20disc%22&resultType=core&format=json",
+    "https://cir.nii.ac.jp/crid/1390001204528490112?lang=en"
+   ]
   }
  },
- "2709fe594a": {
+ "a70f65a474": {
   "first": {
    "question": "An axolotl keeps its feathery gills, its tail fin and its life in the water even when it is grown and breeding. Vilém Laufberger, a doctor in Prague, gave an axolotl doses of one hormone, and it lost its gills, grew eyelids and became a salamander that lives on land. Which hormone did he give it?",
    "answer": "Thyroid hormone",
@@ -345,6 +285,22 @@
      "context": "The axolotl's body still answered the hormone, so what it lacks is the signal and not the power to change. Its pituitary, a small gland under the brain, sends out too little of the message that sets the thyroid working. So it stays in its young form for life, and breeds in it. In the wild an axolotl hardly ever changes by itself."
     },
     "why": "told as \"perhaps\" in 2019"
+   },
+   {
+    "round": "p16",
+    "from": "2709fe594a",
+    "was": {
+     "question": "Many tiger salamanders hatch in a pond with feathery gills, then lose the gills and move onto land. Their close relative the axolotl keeps its gills and stays in the water all its life, even when it is old enough to breed. In frogs and salamanders the thyroid, a gland in the throat, sets off the change by sending out a hormone, a chemical message carried in the blood. Vilém Laufberger was studying medicine in Prague, in about 1913, when he gave an axolotl doses of thyroid hormone. It lost its gills, grew eyelids and became a salamander that lived on land. What did this show about axolotls?",
+     "answer": "They can change, but make too little hormone",
+     "choices": [
+      "They can change, but make too little hormone",
+      "They have lost the power to answer the hormone",
+      "They make the hormone only once they have bred",
+      "They are not salamanders, but a kind of frog"
+     ],
+     "context": "The axolotl's body still answered the hormone, so what it lacks is the signal and not the power to change. Its pituitary, a small gland under the brain, seems to send out too little of the message that sets the thyroid working. So it stays in its young form for life, and breeds in it. In the wild an axolotl hardly ever changes by itself."
+    },
+    "why": "he fed gland, not hormone"
    }
   ],
   "first_reading": {
@@ -352,26 +308,26 @@
    "needs": "One sentence that ties the change to what a class teaches: a tadpole goes through the same change of body when a gland in its throat sends out this hormone, and an axolotl's gland hardly does so. Then 'growth hormone' and 'juvenile hormone' can be told from it."
   },
   "check": {
-   "of": "81b787f36ff8",
-   "round": "k3",
+   "of": "3d37c42ad432",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
+   "note": "The key and the corrected line about the pituitary hold. But in 1913 nobody could give 'doses of thyroid hormone' by itself, for it was not isolated until about 1915. Two reviews (Physiological Research, 1995, and the Journal of Experimental Biology, 1923) say that Laufberger fed his axolotls on thyroid gland, one of them powdered. The card has the same slip.",
    "sources": [
-    "https://cs.wikipedia.org/wiki/Vil%C3%A9m_Laufberger",
-    "https://en.wikipedia.org/wiki/Axolotl",
-    "https://www.frontiersin.org/articles/10.3389/fendo.2019.00237/full"
+    "https://www.biomed.cas.cz/physiolres/pdf/44/44_339.pdf",
+    "https://cob.silverchair.com/jeb/article-pdf/1/1/1/2559459/jexbio_1_1.pdf",
+    "https://en.wikipedia.org/wiki/Thyroid_hormones"
    ],
-   "note": "That the axolotl's own thyroid hormone stays low, and that its body answers the hormone, is measured. Where the signal fails is still a suggestion: \"perhaps at the level of the hypothalamus or pituitary\" (Crowner and others, 2019). The card's teaching sentence changes with the second fix.",
    "fix": [
     [
-     "Its pituitary, a small gland under the brain, sends out too little of the message that sets the thyroid working.",
-     "Its pituitary, a small gland under the brain, seems to send out too little of the message that sets the thyroid working.",
-     "told as \"perhaps\" in 2019"
+     "when he gave an axolotl doses of thyroid hormone.",
+     "when he fed an axolotl powdered thyroid gland, which holds the hormone.",
+     "he fed gland, not hormone"
     ],
     [
-     "card: for its pituitary gland hardly sends the signal that sets the thyroid working.",
-     "for its pituitary gland seems hardly to send the signal that sets the thyroid working.",
-     "told as \"perhaps\" in 2019"
+     "card: dosed an axolotl with thyroid hormone, its gills",
+     "gave an axolotl dried thyroid gland to eat, its gills",
+     "he fed gland, not hormone"
     ]
    ]
   }

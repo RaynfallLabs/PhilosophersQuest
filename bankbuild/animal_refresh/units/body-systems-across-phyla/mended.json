@@ -236,19 +236,13 @@
    "needs": "Stopping at the first cut or fading out fits as well. Say that a winding strip of whole flesh was left between the cuts, and that he wanted to know whether the wave needs a straight road or can go by any road; or tell that it zigzagged and ask what that showed about the jellyfish's nerves (a net, not lines)."
   },
   "check": {
-   "of": "016696820c3f",
-   "round": "k3",
+   "of": "df5c87ad0e6a",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.gutenberg.org/cache/epub/46607/pg46607.txt"
-   ],
-   "fix": [
-    [
-     "The nerves in a jellyfish's bell form a net, with no centre and no set lines.",
-     "The nerves that squeeze a moon jellyfish's bell form a net, with no center and no set lines.",
-     "some jellyfish have nerve rings"
-    ]
+    "https://www.gutenberg.org/cache/epub/46607/pg46607.txt",
+    "https://elifesciences.org/articles/50084"
    ]
   }
  },
@@ -304,18 +298,20 @@
    "needs": "Say what a planarian is (a small flatworm with no blood, which breathes through its skin), and that the tubes open to the outside through tiny pores. Say that its body is saltier than the pond, and let the reader work out the rest."
   },
   "check": {
-   "of": "303f6d892af4",
-   "round": "k3",
+   "of": "a9d67c186c5b",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
+   "note": "The stem is right now, but the card still calls the planarian 'a small pond flatworm', as if all lived in ponds.",
    "sources": [
     "https://en.wikipedia.org/wiki/Planarian",
+    "https://www.newworldencyclopedia.org/entry/Tricladida",
     "https://grokipedia.com/page/Flame_cell"
    ],
    "fix": [
     [
-     "A planarian is a small flatworm that lives in ponds. It has no gills and no blood.",
-     "A planarian is a small flatworm, and many kinds live in ponds. It has no gills and no blood.",
+     "card: A planarian, a small pond flatworm, has",
+     "A pond planarian, a small flatworm, has",
      "others live in sea or soil"
     ]
    ]

@@ -280,20 +280,14 @@
    "needs": "Say what a lancelet is (a small fish-shaped animal without a backbone, thin enough to see through) and that enough oxygen soaks in through its skin. As told, slits in the throat with water running out are just what a fish's gills are, and the wrong choice fits as well as the answer."
   },
   "check": {
-   "of": "2b9e9cac7f09",
-   "round": "k3",
+   "of": "5ab48a91703e",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Morphometric%20partitioning%20of%20respiratory%20surfaces%20in%20amphioxus%22&resultType=core&format=json",
-    "https://science.ubc.ca/news/new-research-rewrites-evolutionary-story-gills"
-   ],
-   "fix": [
-    [
-     "out through the many slits in the wall of its throat.",
-     "out through the many slits along both sides of its throat.",
-     "seven words shared with card"
-    ]
+    "https://ouci.dntb.gov.ua/works/4Nmzvav7",
+    "https://cob.silverchair.com/jeb/article-pdf/203/22/3381/2608713/jexbio_203_22_3381.pdf",
+    "https://www.nature.com/articles/s41586-022-05331-7"
    ]
   }
  },
@@ -349,20 +343,13 @@
    "needs": "All four are true of a mammal's skull, and no class teaches which of them the older cousins shared. Say that the cousins already had teeth of several shapes, a bony palate and a single opening behind each eye, and that some of the tiny bones of a mammal's ear once did another job in the older animals."
   },
   "check": {
-   "of": "c783a3d6b116",
-   "round": "k3",
+   "of": "5ccf22274e8a",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Evolution_of_mammalian_auditory_ossicles",
-    "https://en.wikipedia.org/wiki/Cynodont"
-   ],
-   "fix": [
-    [
-     "The mammals' older cousins already had teeth of several shapes and a bony roof to the mouth,",
-     "Some of the mammals' older cousins already had teeth of several shapes and a bony roof to the mouth,",
-     "the oldest had no such roof"
-    ]
+    "https://en.wikipedia.org/wiki/Cynodontia"
    ]
   }
  }

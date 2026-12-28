@@ -235,20 +235,14 @@
    "needs": "Say that no wild colony has been found since the 1980s and that Elizabeth Ann is pure black-footed ferret, and that a zoo had kept something from a few of the 11 whose families died out. As it stands, a newly found colony or a cross with a polecat fits every word."
   },
   "check": {
-   "of": "1f8c00932994",
-   "round": "k3",
-   "verdict": "fail",
-   "why": "The stem says that \"every ferret born before 2020 came from those seven\". As written that is false, and the next sentence shows it: Willa was a ferret born before 2020 and did not come from the seven, nor did the ferrets born wild before the last 18 were caught. It holds only for those born since. Put: \"Only seven of them left a family line, and for more than thirty years every new black-footed ferret came from those seven.\" The clone, the frozen cells, the dates and the wrong choices are right.",
+   "of": "722c3a859bfb",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://reviverestore.org/projects/black-footed-ferret/",
-    "https://www.nationalgeographic.com/animals/article/black-footed-ferret-clone-conservation-milestone"
-   ],
-   "fix": [
-    [
-     "Only seven of them left a family line, and every ferret born before 2020 came from those seven.",
-     "Only seven of them left a family line, and for more than thirty years every new black-footed ferret came from those seven.",
-     "Willa was born before 2020"
-    ]
+    "https://www.nationalgeographic.com/animals/article/black-footed-ferret-clone-conservation-milestone",
+    "https://www.fws.gov/press-release/2021-02/genetic-research-boosts-black-footed-ferret-conservation-efforts"
    ]
   }
  },
@@ -304,40 +298,15 @@
    "needs": "Say what went right: many eggs hatched, the sandhills fed the chicks, and the young flew south and back with them. Say that a crane chick learns from whoever raises it, and that no whooper chick was ever born to that flock. Now not learning to fly south fits just as well."
   },
   "check": {
-   "of": "7539a5d6f653",
-   "round": "k3",
+   "of": "eee0e93ee720",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://savingcranes.org/into-the-wild",
     "https://conservationevidencejournal.com/actions/519",
-    "https://www.fws.gov/sites/default/files/documents/historic-news-releases/1981/19810709.PDF",
-    "https://www.fws.gov/sites/default/files/documents/historic-news-releases/1981/19810316.PDF",
-    "https://www.deseret.com/1989/10/1/18826359/drought-brings-end-to-crane-egg-move",
-    "https://www.fws.gov/press-release/2026-06/service-estimates-540-whooping-cranes-wintered-texas-coast-2025-2026"
-   ],
-   "note": "In 1989 a fostered male did mate with a captive-reared female whooper set free at Grays Lake (they did not nest), so \"one another\" is safer than \"other whoopers\". The Fish and Wildlife Service wrote in 1981 of a \"shortage of females at Grays Lake\". The record of 557 still stands: 540 were counted in the winter of 2025-26. The card's teaching sentence changes with the last fix.",
-   "fix": [
-    [
-     "so when they were old enough to breed they did not pair with other whoopers.",
-     "so when they were old enough to breed they did not pair with one another.",
-     "one mated with a released female"
-    ],
-    [
-     "Many of the young birds were also lost to predators, fences, power lines and disease, and the flock died out.",
-     "There were few females, too, and many of the birds were lost to predators, fences, power lines and disease, so the flock died out.",
-     "a shortage of females also counted"
-    ],
-    [
-     "card: and many learned to migrate with them.",
-     "and many learned their migration route.",
-     "six words shared with stem"
-    ],
-    [
-     "card: the whoopers never paired with other whooping cranes or raised young of their own.",
-     "the whoopers never paired with one another or raised young of their own.",
-     "one mated with a released female"
-    ]
+    "https://www.fws.gov/press-release/2026-06/service-estimates-540-whooping-cranes-wintered-texas-coast-2025-2026",
+    "https://audubon.org/news/the-saga-16-11-star-crossed-whooping-crane-now-mating-rehab"
    ]
   }
  },
@@ -418,11 +387,44 @@
      "context": "They counted 108 males and only 28 females, though before the poaching there had been about as many females as males. The poachers had taken calves at first, but later they went after grown females. A herd grows only as fast as its females bear calves, so the biologists brought some of the survivors into a guarded pen to start a new breeding herd. In 2011 the Arabian oryx became the first animal once listed as Extinct in the Wild to recover to Vulnerable, and in 2016 about 1,200 were living wild."
     },
     "why": "the stem did not rule the old one out"
+   },
+   {
+    "round": "p16",
+    "from": "c15c97edc8",
+    "was": {
+     "question": "Arabian oryx, white antelopes of the desert, had been wiped out in the wild when a few from zoo herds were set free in Oman in 1982. By October 1996 just over 400 roamed there. But earlier that year poachers had begun to come in trucks. They are not known to have shot any oryx, but they ran them down and took them alive, to be sold to private zoos and collectors in other countries. Biologists believed that the buyers wanted oryx to breed from, and in a breeding herd one male is enough for several females. By September 1998 only about 138 oryx were left in the wild. What did the biologists find when they counted how many were males and how many were females?",
+     "answer": "Nearly four in five were males",
+     "choices": [
+      "Nearly four in five were males",
+      "Nearly four in five were females",
+      "About as many were males as females",
+      "Nearly two in three were females"
+     ],
+     "context": "They counted 108 males and only 28 females, though before the poaching there had been about as many females as males. The poachers had taken calves at first, but later they went after grown females. A herd grows only as fast as its females bear calves, so the biologists brought some of the survivors into a guarded pen to start a new breeding herd. In 2011 the Arabian oryx became the first animal once listed as Extinct in the Wild to recover to Vulnerable, and in 2016 about 1,200 were living wild."
+    },
+    "why": "worked out from the counts"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what the poachers were after: they caught oryx alive, females and calves above all, to sell to people who kept private herds. Without that I would guess horned males were shot, and nothing at all tells four to one from two to one."
+  },
+  "check": {
+   "of": "88b3e7b6d45d",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "Stem, key and the new last choice hold (57 percent of the herd were females in October 1994, never two in three). The context tells as plain fact that the poachers 'went after grown females'. The paper of 1999 says that they switched from calves to adults, and that they 'were almost certainly' after females, which it works out from the counts. The card says it rightly ('it seems').",
+   "sources": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B52D89DD9B8AF520DA9CD5D6A4378C0A/S003060530003043Xa.pdf/arabian_oryx_reintroduction_in_oman_successes_and_setbacks.pdf"
+   ],
+   "fix": [
+    [
+     "but later they went after grown females.",
+     "but later they took grown animals, and almost certainly picked out the females.",
+     "worked out from the counts"
+    ]
+   ]
   }
  }
 }

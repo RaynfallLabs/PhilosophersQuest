@@ -232,7 +232,141 @@
    ]
   }
  },
- "d1f686acc4": {
+ "5eba31a298": {
+  "first": {
+   "question": "Mammoth teeth frozen in the Siberian ground still held DNA after more than a million years. Biologists now look for great crested newts, a protected species, by testing a jar of pond water for the DNA the newts shed from their skin and in their droppings. In an experiment, great crested newts and spadefoot toads were kept in test ponds, then taken out while the water went on being tested. For how long after could their DNA still be found?",
+   "answer": "Less than two weeks",
+   "choices": [
+    "Less than two weeks",
+    "Two to six months",
+    "One to two years",
+    "More than ten years"
+   ],
+   "context": "Unlike DNA kept frozen, DNA in pond water breaks down fast: in this test it could no longer be found within two weeks of the animals' removal, so a pond that tests positive held its animals recently, not years ago. At ponds known to hold great crested newts, water samples found them on 139 of 140 visits, better than any mix of torchlight counts, bottle traps and egg searches."
+  },
+  "first_hash": "1f6ec7df07",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1f6ec7df07",
+    "was": {
+     "question": "Mammoth teeth frozen in the Siberian ground still held DNA after more than a million years. Biologists now look for great crested newts, a protected species, by testing a jar of pond water for the DNA the newts shed from their skin and in their droppings. In an experiment, great crested newts and spadefoot toads were kept in test ponds, then taken out while the water went on being tested. For how long after could their DNA still be found?",
+     "answer": "Less than two weeks",
+     "choices": [
+      "Less than two weeks",
+      "Two to six months",
+      "One to two years",
+      "More than ten years"
+     ],
+     "context": "Unlike DNA kept frozen, DNA in pond water breaks down fast: in this test it could no longer be found within two weeks of the animals' removal, so a pond that tests positive held its animals recently, not years ago. At ponds known to hold great crested newts, water samples found them on 139 of 140 visits, better than any mix of torchlight counts, bottle traps and egg searches."
+    },
+    "why": "The only clue, a mammoth, pointed to a long time, and the key was a bare span. The two weeks are now told and the question asks what a positive test can show (key changed; the card already teaches it)."
+   },
+   {
+    "round": "p8",
+    "from": "5eba31a298",
+    "was": {
+     "question": "The great crested newt is protected in Britain, so people need to know which ponds it lives in. A newt leaves traces of its DNA in the water, from its skin and its droppings, and biologists can find them in a small sample of pond water. To learn how soon such traces fade, researchers kept newts and spadefoot toads in small test ponds and then took them out. For some days the water still held their DNA, but within two weeks no trace of it could be found. Now newt DNA turns up in water from a real pond. What does that tell the biologists?",
+     "answer": "Newts were there not very long ago",
+     "choices": [
+      "Newts were there not very long ago",
+      "Newts are there at this very moment",
+      "Newts have laid their eggs there this year",
+      "Newts lived there once, perhaps years ago"
+     ],
+     "context": "DNA that has been frozen in the ground can last more than a million years, but in pond water it breaks up fast. So a pond that tests positive has very likely had newts in it lately, though they may have just left. The mud at the bottom can hold DNA for much longer than the water can. At ponds known to hold great crested newts, water samples found them on 139 of 140 visits."
+    },
+    "why": "later test found 22 days"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem's one clue, the mammoth, points to a long time. Say that in a warm, sunlit pond microbes and sunlight break DNA up, and that this is why a jar with newt DNA in it tells biologists that newts are there now and not last year."
+  },
+  "check": {
+   "of": "441315f5e819",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://kar.kent.ac.uk/63201",
+    "https://doaj.org/article/123f074c79324b3e9d141e8c7af9daa6",
+    "https://freshwaterhabitats.org.uk/?p=4054"
+   ]
+  }
+ },
+ "7e1576784d": {
+  "first": {
+   "question": "Fisheries labs most often age a fish such as the Atlantic cod by counting the yearly rings in one small, hard part of its body, opaque for summer's growth and clear for winter's. In a young fish, each of the first yearly rings turns out to be built of fine bands, one laid down every day. Which part holds these rings?",
+   "answer": "The stones in its inner ears",
+   "choices": [
+    "The stones in its inner ears",
+    "The scales along its sides",
+    "The bones of its backbone",
+    "The rays that stiffen its fins"
+   ],
+   "context": "Each ear stone, or otolith, is a little stone of calcium carbonate that helps the fish keep its balance and hear, and it grows all the fish's life, ring upon ring, like a tree's trunk. Scales are seldom used for fish such as cod because their edges wear away, and sharks and rays, whose ear stones are of a different mineral, are usually aged from bands in their backbones instead."
+  },
+  "first_hash": "d4bb193bf9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d4bb193bf9",
+    "was": {
+     "question": "Fisheries labs most often age a fish such as the Atlantic cod by counting the yearly rings in one small, hard part of its body, opaque for summer's growth and clear for winter's. In a young fish, each of the first yearly rings turns out to be built of fine bands, one laid down every day. Which part holds these rings?",
+     "answer": "The stones in its inner ears",
+     "choices": [
+      "The stones in its inner ears",
+      "The scales along its sides",
+      "The bones of its backbone",
+      "The rays that stiffen its fins"
+     ],
+     "context": "Each ear stone, or otolith, is a little stone of calcium carbonate that helps the fish keep its balance and hear, and it grows all the fish's life, ring upon ring, like a tree's trunk. Scales are seldom used for fish such as cod because their edges wear away, and sharks and rays, whose ear stones are of a different mineral, are usually aged from bands in their backbones instead."
+    },
+    "why": "Scales, fin rays and backbones carry yearly rings too. The stem now says why scales are not used, where the part lies and what it does, and the other choices are parts of the head."
+   },
+   {
+    "round": "p8",
+    "from": "7e1576784d",
+    "was": {
+     "question": "To learn the age of an Atlantic cod, fisheries labs most often look at one kind of small, hard part from its body. It grows for as long as the fish lives, adding a cloudy band and a clear band each year, so it can be read like the rings of a tree. A cod's scales have yearly rings too, but labs seldom use them, because their edges wear away. This part lies deep inside the head, and its work there is to help the fish keep its balance. Which part is it?",
+     "answer": "The stones in its inner ears",
+     "choices": [
+      "The stones in its inner ears",
+      "The plates of its gill covers",
+      "The teeth at the back of its throat",
+      "The ring of bones round its eyes"
+     ],
+     "context": "Each ear stone, or otolith, is a little stone of calcium carbonate, the stuff of chalk. It helps the fish to hear as well as to balance, much as the inner ear does in people. In a young fish the first yearly rings are built of fine bands, one laid down every day. Sharks have ear stones of a different mineral, and labs usually age them from bands in their backbones."
+    },
+    "why": "one shark told of all"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Scales, fin rays and backbones carry yearly rings too, and scales are the ones a student has heard of. Say why this part is trusted most: it is never shed or worn away as a scale can be, it lies inside the head, and it helps the fish to keep its balance."
+  },
+  "check": {
+   "of": "2c1ccdf2b6a8",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "Stem, key and context are right. The card says that each year adds 'a cloudy summer ring and a clear winter one'. That holds off New England (NOAA), but in the southern North Sea cod laid down the cloudy band between January and June and began the clear one when the sea was warmest (Pilling and others, Journal of Fish Biology, 2007). The question does not need the seasons.",
+   "sources": [
+    "https://www.fisheries.noaa.gov/national/science-data/age-and-growth",
+    "https://www.fisheries.noaa.gov/new-england-mid-atlantic/science-data/atlantic-cod-age-determination-methods-northwest-atlantic",
+    "https://bio.uib.no/te/papers/Pilling_2007_Phenology_and_North_Sea.pdf"
+   ],
+   "fix": [
+    [
+     "card: Each year adds a cloudy summer ring and a clear winter one,",
+     "Each year adds a cloudy ring and a clear one,",
+     "seasons differ in North Sea"
+    ]
+   ]
+  }
+ },
+ "3447bb1547": {
   "first": {
    "question": "Biologists in Banff National Park, Alberta, gathered hair from grizzly bears and black bears in two ways. At lure traps, barbed wire round a pile of debris soaked in cattle blood and fish oil snagged hair from bears that stepped in to sniff. At rub trees, strips of barbed wire caught hair from bears that rubbed against the bark. DNA in each tuft named the bear and its sex. Which bears were least likely to leave hair at the lure traps?",
    "answer": "Male grizzlies",
@@ -293,150 +427,43 @@
      "context": "The team thought it plausible that many of the males had been caught before, or had met such traps on their travels, and so did not go in to look. It was a suggestion and not a proof. Male grizzlies may also spend less time in the parts of the valley that are busy with people, where many of the traps stood. Counting the bears in both ways found bears that either way alone would have missed."
     },
     "why": "the rule, not every bear; the team's first reason was missing"
+   },
+   {
+    "round": "p16",
+    "from": "d1f686acc4",
+    "was": {
+     "question": "Biologists in Banff National Park, Alberta, compared two ways to count its bears by the DNA in their hair. First, from late May to August, they set lure traps: a strand of barbed wire at about the height of a person's knee, strung round a heap of old wood that reeked of cattle blood and fish oil. A bear that stepped in to sniff left some hair on the wire. Second, they nailed short strips of barbed wire to trees that bears rub against. The lure traps did well with black bears and with female grizzlies, but the chance that they would catch hair from any one male grizzly was very low, though the rubbing trees showed that plenty of males lived there. A male grizzly usually roams over several times as much ground as a female. Other biologists had caught grizzlies alive in that valley in the 1990s to fit them with radio collars, and lure traps had just been set to the north and south of it. What did the team think might have kept males out of the lure traps?",
+     "answer": "They had learned to be wary of traps",
+     "choices": [
+      "They had learned to be wary of traps",
+      "They were too big to step over the wire",
+      "They were afraid of meeting black bears",
+      "They were asleep when the traps were set"
+     ],
+     "context": "The team thought it plausible that many of the males had been caught before, or had met such traps on their travels, and so did not go in to look. It was a suggestion and not a proof. The team gave two other possible reasons. Males travel farther, so some may have been out of the valley, and they may keep away from the parts that are busy with people, where many of the traps stood. Counting the bears in both ways found bears that either way alone would have missed."
+    },
+    "why": "half were caught by summer's end"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The answer is an odd finding with no reason given, and it runs against what one would guess: any of the four fits. Say what lies behind it, if the study does (for instance, what big males do at rub trees and when), or ask instead what the count would have missed if the team had used only the lure traps."
-  }
- },
- "5eba31a298": {
-  "first": {
-   "question": "Mammoth teeth frozen in the Siberian ground still held DNA after more than a million years. Biologists now look for great crested newts, a protected species, by testing a jar of pond water for the DNA the newts shed from their skin and in their droppings. In an experiment, great crested newts and spadefoot toads were kept in test ponds, then taken out while the water went on being tested. For how long after could their DNA still be found?",
-   "answer": "Less than two weeks",
-   "choices": [
-    "Less than two weeks",
-    "Two to six months",
-    "One to two years",
-    "More than ten years"
-   ],
-   "context": "Unlike DNA kept frozen, DNA in pond water breaks down fast: in this test it could no longer be found within two weeks of the animals' removal, so a pond that tests positive held its animals recently, not years ago. At ponds known to hold great crested newts, water samples found them on 139 of 140 visits, better than any mix of torchlight counts, bottle traps and egg searches."
-  },
-  "first_hash": "1f6ec7df07",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1f6ec7df07",
-    "was": {
-     "question": "Mammoth teeth frozen in the Siberian ground still held DNA after more than a million years. Biologists now look for great crested newts, a protected species, by testing a jar of pond water for the DNA the newts shed from their skin and in their droppings. In an experiment, great crested newts and spadefoot toads were kept in test ponds, then taken out while the water went on being tested. For how long after could their DNA still be found?",
-     "answer": "Less than two weeks",
-     "choices": [
-      "Less than two weeks",
-      "Two to six months",
-      "One to two years",
-      "More than ten years"
-     ],
-     "context": "Unlike DNA kept frozen, DNA in pond water breaks down fast: in this test it could no longer be found within two weeks of the animals' removal, so a pond that tests positive held its animals recently, not years ago. At ponds known to hold great crested newts, water samples found them on 139 of 140 visits, better than any mix of torchlight counts, bottle traps and egg searches."
-    },
-    "why": "The only clue, a mammoth, pointed to a long time, and the key was a bare span. The two weeks are now told and the question asks what a positive test can show (key changed; the card already teaches it)."
-   },
-   {
-    "round": "p8",
-    "from": "5eba31a298",
-    "was": {
-     "question": "The great crested newt is protected in Britain, so people need to know which ponds it lives in. A newt leaves traces of its DNA in the water, from its skin and its droppings, and biologists can find them in a small sample of pond water. To learn how soon such traces fade, researchers kept newts and spadefoot toads in small test ponds and then took them out. For some days the water still held their DNA, but within two weeks no trace of it could be found. Now newt DNA turns up in water from a real pond. What does that tell the biologists?",
-     "answer": "Newts were there not very long ago",
-     "choices": [
-      "Newts were there not very long ago",
-      "Newts are there at this very moment",
-      "Newts have laid their eggs there this year",
-      "Newts lived there once, perhaps years ago"
-     ],
-     "context": "DNA that has been frozen in the ground can last more than a million years, but in pond water it breaks up fast. So a pond that tests positive has very likely had newts in it lately, though they may have just left. The mud at the bottom can hold DNA for much longer than the water can. At ponds known to hold great crested newts, water samples found them on 139 of 140 visits."
-    },
-    "why": "later test found 22 days"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem's one clue, the mammoth, points to a long time. Say that in a warm, sunlit pond microbes and sunlight break DNA up, and that this is why a jar with newt DNA in it tells biologists that newts are there now and not last year."
   },
   "check": {
-   "of": "0701730c0f1f",
-   "round": "k3",
+   "of": "8756b0583dda",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
-   "note": "The two weeks are one test (Thomsen and others, 2012), and the stem tells them so. A later test with great crested newts (Buxton and others, 2017) still found their DNA at very low levels up to day 22, so the context should say that the span varies. The key is not touched by it.",
+   "note": "'The chance that they would catch hair from any one male grizzly was very low' holds for one two-week round of trapping (about 1 in 10 in 2006 and 1 in 17 in 2008), not for the summer: by the study's Table 3 the lure traps caught 16 of the 31 males found in 2006 and 12 of the 25 found in 2008 at some time. The corrected lines of the context match the paper.",
    "sources": [
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1371/journal.pone.0183371&resultType=core&format=json",
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5558973/",
-    "https://kar.kent.ac.uk/id/document/178771"
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034777",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3342321/fullTextXML"
    ],
    "fix": [
     [
-     "but in pond water it breaks up fast.",
-     "but in pond water it breaks up fast. In a later test, faint traces of newt DNA lasted for about three weeks.",
-     "later test found 22 days"
-    ]
-   ]
-  }
- },
- "7e1576784d": {
-  "first": {
-   "question": "Fisheries labs most often age a fish such as the Atlantic cod by counting the yearly rings in one small, hard part of its body, opaque for summer's growth and clear for winter's. In a young fish, each of the first yearly rings turns out to be built of fine bands, one laid down every day. Which part holds these rings?",
-   "answer": "The stones in its inner ears",
-   "choices": [
-    "The stones in its inner ears",
-    "The scales along its sides",
-    "The bones of its backbone",
-    "The rays that stiffen its fins"
-   ],
-   "context": "Each ear stone, or otolith, is a little stone of calcium carbonate that helps the fish keep its balance and hear, and it grows all the fish's life, ring upon ring, like a tree's trunk. Scales are seldom used for fish such as cod because their edges wear away, and sharks and rays, whose ear stones are of a different mineral, are usually aged from bands in their backbones instead."
-  },
-  "first_hash": "d4bb193bf9",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "d4bb193bf9",
-    "was": {
-     "question": "Fisheries labs most often age a fish such as the Atlantic cod by counting the yearly rings in one small, hard part of its body, opaque for summer's growth and clear for winter's. In a young fish, each of the first yearly rings turns out to be built of fine bands, one laid down every day. Which part holds these rings?",
-     "answer": "The stones in its inner ears",
-     "choices": [
-      "The stones in its inner ears",
-      "The scales along its sides",
-      "The bones of its backbone",
-      "The rays that stiffen its fins"
-     ],
-     "context": "Each ear stone, or otolith, is a little stone of calcium carbonate that helps the fish keep its balance and hear, and it grows all the fish's life, ring upon ring, like a tree's trunk. Scales are seldom used for fish such as cod because their edges wear away, and sharks and rays, whose ear stones are of a different mineral, are usually aged from bands in their backbones instead."
-    },
-    "why": "Scales, fin rays and backbones carry yearly rings too. The stem now says why scales are not used, where the part lies and what it does, and the other choices are parts of the head."
-   },
-   {
-    "round": "p8",
-    "from": "7e1576784d",
-    "was": {
-     "question": "To learn the age of an Atlantic cod, fisheries labs most often look at one kind of small, hard part from its body. It grows for as long as the fish lives, adding a cloudy band and a clear band each year, so it can be read like the rings of a tree. A cod's scales have yearly rings too, but labs seldom use them, because their edges wear away. This part lies deep inside the head, and its work there is to help the fish keep its balance. Which part is it?",
-     "answer": "The stones in its inner ears",
-     "choices": [
-      "The stones in its inner ears",
-      "The plates of its gill covers",
-      "The teeth at the back of its throat",
-      "The ring of bones round its eyes"
-     ],
-     "context": "Each ear stone, or otolith, is a little stone of calcium carbonate, the stuff of chalk. It helps the fish to hear as well as to balance, much as the inner ear does in people. In a young fish the first yearly rings are built of fine bands, one laid down every day. Sharks have ear stones of a different mineral, and labs usually age them from bands in their backbones."
-    },
-    "why": "one shark told of all"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Scales, fin rays and backbones carry yearly rings too, and scales are the ones a student has heard of. Say why this part is trusted most: it is never shed or worn away as a scale can be, it lies inside the head, and it helps the fish to keep its balance."
-  },
-  "check": {
-   "of": "e24a444d48d0",
-   "round": "k3",
-   "verdict": "fail",
-   "why": "Stem, key and choices are right, but the context tells all sharks what one study found in one: 'Sharks have ear stones of a different mineral.' The study (Schnetz and others, 2019) tested the stones of one shark, the small-spotted catshark, and two rays. Older studies report ordinary calcium carbonate (calcite) grains in the ears of the spiny dogfish, and NOAA says flatly that sharks and skates 'do not have otoliths'. What all of them allow is that a shark has no ear stones that a lab can read as it reads a cod's.",
-   "sources": [
-    "https://www.fisheries.noaa.gov/national/science-data/age-and-growth",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6937729/",
-    "https://archive.org/download/biostor-8470/biostor-8470.pdf"
-   ],
-   "fix": [
-    [
-     "Sharks have ear stones of a different mineral, and labs usually age them from bands in their backbones.",
-     "Sharks have no ear stones that a lab can read in this way, so labs usually age them from bands in their backbones.",
-     "one shark told of all"
+     "hair from any one male grizzly was very low,",
+     "hair from any one male grizzly within two weeks was very low,",
+     "half were caught by summer's end"
     ]
    ]
   }
