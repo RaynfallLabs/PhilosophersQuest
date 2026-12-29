@@ -1,40 +1,4 @@
 {
- "d51318c10e": {
-  "first": {
-   "question": "Each spring and early summer, icebergs broken from the glaciers of Greenland drift south through the stretch of sea called Iceberg Alley. The town of Twillingate, which calls itself the Iceberg Capital of the World, sees them float past most often in late May and early June. Which current carries the icebergs south past the town?",
-   "answer": "the Labrador Current",
-   "choices": [
-    "the Labrador Current",
-    "the East Greenland Current",
-    "the West Greenland Current",
-    "the Irminger Current"
-   ],
-   "context": "The cold Labrador Current flows south out of Baffin Bay, past Labrador and around Newfoundland, where Twillingate stands on the north-east coast, and most of its icebergs come from the glaciers of western Greenland. The East Greenland Current runs south along Greenland's other coast, the West Greenland Current flows north along its western coast, and the Irminger Current flows west off the south-west coast of Iceland."
-  },
-  "first_hash": "76045b1306",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "76045b1306",
-    "was": {
-     "question": "Each spring and early summer, icebergs broken from the glaciers of Greenland drift south through the stretch of sea called Iceberg Alley. The town of Twillingate, which calls itself the Iceberg Capital of the World, sees them float past most often in late May and early June. Which current carries the icebergs south past the town?",
-     "answer": "the Labrador Current",
-     "choices": [
-      "the Labrador Current",
-      "the East Greenland Current",
-      "the West Greenland Current",
-      "the Irminger Current"
-     ],
-     "context": "The cold Labrador Current flows south out of Baffin Bay, past Labrador and around Newfoundland, where Twillingate stands on the north-east coast, and most of its icebergs come from the glaciers of western Greenland. The East Greenland Current runs south along Greenland's other coast, the West Greenland Current flows north along its western coast, and the Irminger Current flows west off the south-west coast of Iceland."
-    },
-    "why": "The town was never placed, so the ice might have been off Greenland itself. The stem now puts Twillingate in Newfoundland, Canada, and says that a cold current brings the ice south down the Canadian side; the Irminger Current, a name nobody is taught, gives way to the North Atlantic Current."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The town is never placed, so a reader may put it in Greenland, where the East Greenland Current also carries ice south. Say that Twillingate is on the north coast of the island of Newfoundland, in Canada, and that the ice comes to it down the Canadian side of the sea."
-  }
- },
  "7f51407045": {
   "first": {
    "question": "The sea at Bar Harbor, Maine, the town beside Acadia National Park, averages about 58°F in August. At Newport, Oregon, home of the Oregon Coast Aquarium and about as far north on the Pacific shore, the August sea averages only about 53°F, colder than Maine's. Which current chills the sea along Oregon's coast?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say which way the water goes: this cold current flows south along the whole West Coast, past Washington and Oregon and on toward Mexico. Without that the Alaska Current fits just as well."
+  },
+  "check": {
+   "of": "fa44246dcc0e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html",
+    "https://en.wikipedia.org/wiki/California_Current"
+   ]
   }
  },
  "3552a59897": {
@@ -105,6 +79,90 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Neither Cape Horn nor the Drake Passage is placed, and the answer hangs on where they are. Say 'Cape Horn, the southern tip of South America', and that no land stands in the current's way anywhere round the globe."
+  },
+  "check": {
+   "of": "3ddae68bf4f5",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antarctic_Circumpolar_Current"
+   ]
+  }
+ },
+ "ae279f2126": {
+  "first": {
+   "question": "Each spring and early summer, icebergs broken from the glaciers of Greenland drift south through the stretch of sea called Iceberg Alley. The town of Twillingate, which calls itself the Iceberg Capital of the World, sees them float past most often in late May and early June. Which current carries the icebergs south past the town?",
+   "answer": "the Labrador Current",
+   "choices": [
+    "the Labrador Current",
+    "the East Greenland Current",
+    "the West Greenland Current",
+    "the Irminger Current"
+   ],
+   "context": "The cold Labrador Current flows south out of Baffin Bay, past Labrador and around Newfoundland, where Twillingate stands on the north-east coast, and most of its icebergs come from the glaciers of western Greenland. The East Greenland Current runs south along Greenland's other coast, the West Greenland Current flows north along its western coast, and the Irminger Current flows west off the south-west coast of Iceland."
+  },
+  "first_hash": "76045b1306",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "76045b1306",
+    "was": {
+     "question": "Each spring and early summer, icebergs broken from the glaciers of Greenland drift south through the stretch of sea called Iceberg Alley. The town of Twillingate, which calls itself the Iceberg Capital of the World, sees them float past most often in late May and early June. Which current carries the icebergs south past the town?",
+     "answer": "the Labrador Current",
+     "choices": [
+      "the Labrador Current",
+      "the East Greenland Current",
+      "the West Greenland Current",
+      "the Irminger Current"
+     ],
+     "context": "The cold Labrador Current flows south out of Baffin Bay, past Labrador and around Newfoundland, where Twillingate stands on the north-east coast, and most of its icebergs come from the glaciers of western Greenland. The East Greenland Current runs south along Greenland's other coast, the West Greenland Current flows north along its western coast, and the Irminger Current flows west off the south-west coast of Iceland."
+    },
+    "why": "The town was never placed, so the ice might have been off Greenland itself. The stem now puts Twillingate in Newfoundland, Canada, and says that a cold current brings the ice south down the Canadian side; the Irminger Current, a name nobody is taught, gives way to the North Atlantic Current."
+   },
+   {
+    "round": "p2",
+    "from": "d51318c10e",
+    "was": {
+     "question": "Each spring and early summer, people in Twillingate, a fishing town on the northeast coast of the island of Newfoundland in Canada, watch icebergs float past. The ice broke off the glaciers of Greenland, most of it on Greenland's western side, and it has been adrift for a year or more. On the last long stretch of the trip, a cold current carries it south along Canada's Atlantic coast, down a lane of sea called Iceberg Alley. Which current is it?",
+     "answer": "the Labrador Current",
+     "choices": [
+      "the Labrador Current",
+      "the East Greenland Current",
+      "the West Greenland Current",
+      "the North Atlantic Current"
+     ],
+     "context": "Labrador is the stretch of Canada's mainland coast just north of Newfoundland, and the Labrador Current runs down past it from Arctic waters. An iceberg from western Greenland often drifts north first, on the West Greenland Current, before it crosses to the Canadian side and turns south. The East Greenland Current runs down Greenland's other coast, not Canada's, and the North Atlantic Current is a warm one that heads off toward Europe."
+    },
+    "why": "it is on its own island"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The town is never placed, so a reader may put it in Greenland, where the East Greenland Current also carries ice south. Say that Twillingate is on the north coast of the island of Newfoundland, in Canada, and that the ice comes to it down the Canadian side of the sea."
+  },
+  "check": {
+   "of": "cacfa6685a0e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The town stands on the Twillingate Islands, off the northeast shore of Newfoundland and joined to it by a causeway, not on the coast itself. The card says the same and is not quoted in `teaches` at that place.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Twillingate",
+    "https://www.canada.ca/en/environment-climate-change/services/ice-forecasts-observations/latest-conditions/educational-resources/icebergs/migration.html"
+   ],
+   "fix": [
+    [
+     "on the northeast coast of the island of Newfoundland in Canada,",
+     "on a small island off the northeast coast of Newfoundland, in Canada,",
+     "it is on its own island"
+    ],
+    [
+     "card: Twillingate, a fishing town on Newfoundland's north-east coast,",
+     "Twillingate, a fishing town off Newfoundland's northeast coast,",
+     "it is on its own island"
+    ]
+   ]
   }
  }
 }

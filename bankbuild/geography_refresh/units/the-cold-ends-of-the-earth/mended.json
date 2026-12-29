@@ -33,42 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say whose station it is, or at least that it stands about 1,300 km from the South Pole: as told, the station at the Pole and the French and Italian one, also high in East Antarctica, fit as well."
-  }
- },
- "6ced3360c3": {
-  "first": {
-   "question": "Near Longyearbyen, a town founded for coal mining and one of the northernmost towns on Earth, a tunnel runs more than 100 m into a mountain of frozen ground. Inside, the Global Seed Vault keeps spare copies of over a million samples of crop seeds from gene banks around the world, and the frozen mountain itself helps keep them cold. Where does the vault stand?",
-   "answer": "Svalbard",
-   "choices": [
-    "Svalbard",
-    "Greenland",
-    "Iceland",
-    "Baffin Island"
-   ],
-   "context": "The vault, opened in 2008, stands on Spitsbergen, the largest island of Svalbard, Norway's islands in the Arctic Ocean, where frozen ground lies under the whole archipelago. Greenland, Iceland and Baffin Island have towns in the cold north too, but the vault, holding seeds from almost every country on Earth, stands on Svalbard."
   },
-  "first_hash": "f3962dd0e5",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f3962dd0e5",
-    "was": {
-     "question": "Near Longyearbyen, a town founded for coal mining and one of the northernmost towns on Earth, a tunnel runs more than 100 m into a mountain of frozen ground. Inside, the Global Seed Vault keeps spare copies of over a million samples of crop seeds from gene banks around the world, and the frozen mountain itself helps keep them cold. Where does the vault stand?",
-     "answer": "Svalbard",
-     "choices": [
-      "Svalbard",
-      "Greenland",
-      "Iceland",
-      "Baffin Island"
-     ],
-     "context": "The vault, opened in 2008, stands on Spitsbergen, the largest island of Svalbard, Norway's islands in the Arctic Ocean, where frozen ground lies under the whole archipelago. Greenland, Iceland and Baffin Island have towns in the cold north too, but the vault, holding seeds from almost every country on Earth, stands on Svalbard."
-    },
-    "why": "Longyearbyen was never placed, and Greenland and Baffin Island have frozen ground and far northern towns too: the stem now says that the islands are Norway's and where they lie, and what the spare seeds are for."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Longyearbyen is never placed, and Greenland and Baffin Island have frozen ground and far northern towns too. Say that the town is Norwegian, or that it stands on islands about halfway between Norway and the North Pole."
+  "check": {
+   "of": "46ee53fd95cd",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vostok_Station",
+    "https://en.wikipedia.org/wiki/Vostok_1"
+   ]
   }
  },
  "83389635f8": {
@@ -105,6 +79,85 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says that the grid was laid along a line of longitude or how the line was picked, so the date line, the magnetic pole or Washington could serve. Say that the grid follows the line from which all longitude is counted, and ask what city it points toward."
+  },
+  "check": {
+   "of": "675c52695772",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_Pole"
+   ]
+  }
+ },
+ "51f59e6090": {
+  "first": {
+   "question": "Near Longyearbyen, a town founded for coal mining and one of the northernmost towns on Earth, a tunnel runs more than 100 m into a mountain of frozen ground. Inside, the Global Seed Vault keeps spare copies of over a million samples of crop seeds from gene banks around the world, and the frozen mountain itself helps keep them cold. Where does the vault stand?",
+   "answer": "Svalbard",
+   "choices": [
+    "Svalbard",
+    "Greenland",
+    "Iceland",
+    "Baffin Island"
+   ],
+   "context": "The vault, opened in 2008, stands on Spitsbergen, the largest island of Svalbard, Norway's islands in the Arctic Ocean, where frozen ground lies under the whole archipelago. Greenland, Iceland and Baffin Island have towns in the cold north too, but the vault, holding seeds from almost every country on Earth, stands on Svalbard."
+  },
+  "first_hash": "f3962dd0e5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f3962dd0e5",
+    "was": {
+     "question": "Near Longyearbyen, a town founded for coal mining and one of the northernmost towns on Earth, a tunnel runs more than 100 m into a mountain of frozen ground. Inside, the Global Seed Vault keeps spare copies of over a million samples of crop seeds from gene banks around the world, and the frozen mountain itself helps keep them cold. Where does the vault stand?",
+     "answer": "Svalbard",
+     "choices": [
+      "Svalbard",
+      "Greenland",
+      "Iceland",
+      "Baffin Island"
+     ],
+     "context": "The vault, opened in 2008, stands on Spitsbergen, the largest island of Svalbard, Norway's islands in the Arctic Ocean, where frozen ground lies under the whole archipelago. Greenland, Iceland and Baffin Island have towns in the cold north too, but the vault, holding seeds from almost every country on Earth, stands on Svalbard."
+    },
+    "why": "Longyearbyen was never placed, and Greenland and Baffin Island have frozen ground and far northern towns too: the stem now says that the islands are Norway's and where they lie, and what the spare seeds are for."
+   },
+   {
+    "round": "p2",
+    "from": "6ced3360c3",
+    "was": {
+     "question": "Longyearbyen, a town founded for coal mining, is one of the northernmost towns on Earth. It stands on Norwegian islands in the Arctic Ocean, about midway between the mainland of Norway and the North Pole. Near the town a tunnel runs more than 100 m into a frozen mountain. There a vault keeps spare copies of over a million samples of crop seeds, sent by seed banks around the world in case war or disaster destroys their own, and the frozen ground helps keep them cold. Where does the vault stand?",
+     "answer": "Svalbard",
+     "choices": [
+      "Svalbard",
+      "Greenland",
+      "Iceland",
+      "Baffin Island"
+     ],
+     "context": "The Global Seed Vault, opened in 2008, stands on Spitsbergen, the largest island of Svalbard, where frozen ground lies under the whole group of islands. It holds seeds from almost every country on Earth. Greenland belongs to the Kingdom of Denmark, Iceland is a country of its own, and Baffin Island is part of Canada."
+    },
+    "why": "860 km against 1,310 km"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Longyearbyen is never placed, and Greenland and Baffin Island have frozen ground and far northern towns too. Say that the town is Norwegian, or that it stands on islands about halfway between Norway and the North Pole."
+  },
+  "check": {
+   "of": "e0f846b26a9d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'About midway' is what many books say, but measured from Longyearbyen (78.2 N) the Norwegian mainland is about 860 km off and the Pole about 1,310 km. The stem loses nothing without it.",
+   "sources": [
+    "https://www.croptrust.org/work/svalbard-global-seed-vault/",
+    "https://en.wikipedia.org/wiki/Svalbard"
+   ],
+   "fix": [
+    [
+     "Arctic Ocean, about midway between",
+     "Arctic Ocean, between",
+     "860 km against 1,310 km"
+    ]
+   ]
   }
  }
 }

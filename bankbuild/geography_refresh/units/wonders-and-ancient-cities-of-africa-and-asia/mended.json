@@ -1,40 +1,4 @@
 {
- "726319f4e7": {
-  "first": {
-   "question": "Thebes, the capital of Egypt's pharaohs at the height of their power, lies under the modern city of Luxor, where the great temples of Karnak and Luxor still rise beside the Nile. For nearly 500 years its kings were buried in tombs cut deep into the rock of the Valley of the Kings, which holds 65 known tombs and chambers. Where is that valley?",
-   "answer": "Opposite Luxor, on the Nile's west bank",
-   "choices": [
-    "Opposite Luxor, on the Nile's west bank",
-    "Behind Luxor's temples, on the east bank",
-    "Beside the pyramids, on the Giza Plateau",
-    "Far upriver, near the great dam at Aswan"
-   ],
-   "context": "The Valley of the Kings lies in the desert hills of the west bank, opposite Luxor's temples on the east bank, because the Egyptians linked the west, where the sun sets, with the journey of the dead to the afterlife. The pyramids of Giza, near Cairo far to the north, are the tombs of much older kings, and Aswan, farther south, stands where the rapids of the Nile's First Cataract once broke the river."
-  },
-  "first_hash": "0b91d8e05c",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "0b91d8e05c",
-    "was": {
-     "question": "Thebes, the capital of Egypt's pharaohs at the height of their power, lies under the modern city of Luxor, where the great temples of Karnak and Luxor still rise beside the Nile. For nearly 500 years its kings were buried in tombs cut deep into the rock of the Valley of the Kings, which holds 65 known tombs and chambers. Where is that valley?",
-     "answer": "Opposite Luxor, on the Nile's west bank",
-     "choices": [
-      "Opposite Luxor, on the Nile's west bank",
-      "Behind Luxor's temples, on the east bank",
-      "Beside the pyramids, on the Giza Plateau",
-      "Far upriver, near the great dam at Aswan"
-     ],
-     "context": "The Valley of the Kings lies in the desert hills of the west bank, opposite Luxor's temples on the east bank, because the Egyptians linked the west, where the sun sets, with the journey of the dead to the afterlife. The pyramids of Giza, near Cairo far to the north, are the tombs of much older kings, and Aswan, farther south, stands where the rapids of the Nile's First Cataract once broke the river."
-    },
-    "why": "Thin: nothing ruled out the east bank behind the temples. Put the temples on the east bank and the setting sun into the stem, and made the four choices parallel."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Nothing in the stem rules out the east bank behind the temples. Say that Thebes and its temples stood on the east bank and that the Egyptians linked the setting sun with death and buried their dead on the side where it went down."
-  }
- },
  "d659aa6813": {
   "first": {
    "question": "In a dry hill village of North Africa, Amazigh (Berber) families dug their homes straight down into the soft ground: a round open pit several meters deep, with rooms carved into its walls, cool through the hot summer and warm in winter. One of these pit homes, now a hotel, was filmed as the inside of Luke Skywalker's home in the first Star Wars movie. Which village?",
@@ -69,6 +33,90 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The country is never named, and all four are dry Berber or desert towns of North Africa, so only a village name that no class teaches decides. Say 'in southern Tunisia' (the other three are in Algeria and Morocco), or name Matmata and ask which country it is in, or why the families dug down."
+  },
+  "check": {
+   "of": "0018d9945583",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Bruun's year: his preface is dated November 1894, and an article in Hesperis-Tamuda (2022) puts his travels in southern Tunisia in the 1890s, so 'in the 1890s' stands. The hearth, the household bins and the women and children rule out the stock pen.",
+   "sources": [
+    "https://gutenberg.org/files/71585/71585-h/71585-h.htm",
+    "https://gutenberg.org/cache/epub/71585/pg71585-images.html",
+    "https://lex.dk/Daniel_Bruun",
+    "https://www.hesperis-tamuda.com/Downloads/2022/fascicule-2/10.pdf",
+    "https://grokipedia.com/page/Matmata,_Tunisia"
+   ]
+  }
+ },
+ "8d7bda78b2": {
+  "first": {
+   "question": "Thebes, the capital of Egypt's pharaohs at the height of their power, lies under the modern city of Luxor, where the great temples of Karnak and Luxor still rise beside the Nile. For nearly 500 years its kings were buried in tombs cut deep into the rock of the Valley of the Kings, which holds 65 known tombs and chambers. Where is that valley?",
+   "answer": "Opposite Luxor, on the Nile's west bank",
+   "choices": [
+    "Opposite Luxor, on the Nile's west bank",
+    "Behind Luxor's temples, on the east bank",
+    "Beside the pyramids, on the Giza Plateau",
+    "Far upriver, near the great dam at Aswan"
+   ],
+   "context": "The Valley of the Kings lies in the desert hills of the west bank, opposite Luxor's temples on the east bank, because the Egyptians linked the west, where the sun sets, with the journey of the dead to the afterlife. The pyramids of Giza, near Cairo far to the north, are the tombs of much older kings, and Aswan, farther south, stands where the rapids of the Nile's First Cataract once broke the river."
+  },
+  "first_hash": "0b91d8e05c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0b91d8e05c",
+    "was": {
+     "question": "Thebes, the capital of Egypt's pharaohs at the height of their power, lies under the modern city of Luxor, where the great temples of Karnak and Luxor still rise beside the Nile. For nearly 500 years its kings were buried in tombs cut deep into the rock of the Valley of the Kings, which holds 65 known tombs and chambers. Where is that valley?",
+     "answer": "Opposite Luxor, on the Nile's west bank",
+     "choices": [
+      "Opposite Luxor, on the Nile's west bank",
+      "Behind Luxor's temples, on the east bank",
+      "Beside the pyramids, on the Giza Plateau",
+      "Far upriver, near the great dam at Aswan"
+     ],
+     "context": "The Valley of the Kings lies in the desert hills of the west bank, opposite Luxor's temples on the east bank, because the Egyptians linked the west, where the sun sets, with the journey of the dead to the afterlife. The pyramids of Giza, near Cairo far to the north, are the tombs of much older kings, and Aswan, farther south, stands where the rapids of the Nile's First Cataract once broke the river."
+    },
+    "why": "Thin: nothing ruled out the east bank behind the temples. Put the temples on the east bank and the setting sun into the stem, and made the four choices parallel."
+   },
+   {
+    "round": "p2",
+    "from": "726319f4e7",
+    "was": {
+     "question": "For nearly 500 years, kings of Egypt were buried in tombs cut deep into the rock of the Valley of the Kings, near their great city of Thebes. Thebes lies under the modern city of Luxor, and its temples still stand on the east bank of the Nile, where the living had their homes. The Egyptians believed that the dead went the way of the setting sun into the next world, and the valley lies where that belief would put it. Where is it from the temples?",
+     "answer": "Across the river, in the hills to the west",
+     "choices": [
+      "Across the river, in the hills to the west",
+      "Behind the city, in the hills to the east",
+      "Down the river, in the desert to the north",
+      "Up the river, in the desert to the south"
+     ],
+     "context": "The sun sets in the west, so the west bank of the Nile, opposite Luxor, became the side of the dead, with royal tombs and temples in the kings' memory. The valley holds 65 known tombs and chambers. The pyramids of Giza, near Cairo far to the north, are the tombs of much older kings."
+    },
+    "why": "west bank had temples too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Nothing in the stem rules out the east bank behind the temples. Say that Thebes and its temples stood on the east bank and that the Egyptians linked the setting sun with death and buried their dead on the side where it went down."
+  },
+  "check": {
+   "of": "9e9ed1c0007e",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The new line 'its temples still stand on the east bank' is not true as written, and the new context contradicts it ('royal tombs and temples in the kings' memory' on the west bank). Thebes had temples on both banks: Karnak and Luxor on the east, the Ramesseum, Hatshepsut's and Medinet Habu on the west. 'Where the living had their homes' is too sweeping as well: the tomb workers' village, Deir el-Medina, and the palace of Malkata stood on the west bank. Put right by naming the two temples and saying 'most of its people'. The key and the wrong choices then hold.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+    "https://grokipedia.com/page/Valley_of_the_Kings",
+    "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+   ],
+   "fix": [
+    [
+     "and its temples still stand on the east bank of the Nile, where the living had their homes.",
+     "and its great temples of Karnak and Luxor still stand on the east bank of the Nile, where most of its people had their homes.",
+     "west bank had temples too"
+    ]
+   ]
   }
  }
 }

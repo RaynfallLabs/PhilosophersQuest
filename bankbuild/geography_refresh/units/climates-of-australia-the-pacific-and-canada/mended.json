@@ -1,40 +1,4 @@
 {
- "b5cbb6dc09": {
-  "first": {
-   "question": "New Zealand's climate is mostly mild and damp, but one part of its South Island is far wetter. Many parts get more than 7 m of rain a year, and rain falls on about 200 days. Thick, ancient rainforest covers much of its steep land, and no part of New Zealand has more wild plant life left untouched by people. Which region is it?",
-   "answer": "Fiordland",
-   "choices": [
-    "Fiordland",
-    "Canterbury",
-    "Central Otago",
-    "the Marlborough Sounds"
-   ],
-   "context": "Fiordland, in the far south-west of the South Island, meets the wet westerly winds off the Tasman Sea first; Milford Sound, inside it, averages more than 6 m of rain a year. Canterbury and Central Otago lie in the dry east, and the Marlborough Sounds, at the north-eastern tip, get only a small share of Fiordland's rain."
-  },
-  "first_hash": "9f85bf6728",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "9f85bf6728",
-    "was": {
-     "question": "New Zealand's climate is mostly mild and damp, but one part of its South Island is far wetter. Many parts get more than 7 m of rain a year, and rain falls on about 200 days. Thick, ancient rainforest covers much of its steep land, and no part of New Zealand has more wild plant life left untouched by people. Which region is it?",
-     "answer": "Fiordland",
-     "choices": [
-      "Fiordland",
-      "Canterbury",
-      "Central Otago",
-      "the Marlborough Sounds"
-     ],
-     "context": "Fiordland, in the far south-west of the South Island, meets the wet westerly winds off the Tasman Sea first; Milford Sound, inside it, averages more than 6 m of rain a year. Canterbury and Central Otago lie in the dry east, and the Marlborough Sounds, at the north-eastern tip, get only a small share of Fiordland's rain."
-    },
-    "why": "The stem did not say which corner of the island it meant or why it is so wet, and the Marlborough Sounds, steep and wooded by the sea, fitted too: the place, the wet west wind and the arms of the sea are now in the stem, and that choice became an inland basin."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that it is the south-west corner of the South Island, where the wet westerly winds off the Tasman Sea meet steep mountains cut by long arms of the sea. As it stands, the Marlborough Sounds (steep, wooded, by the sea) are not ruled out for a 6th grader."
-  }
- },
  "21ff027d58": {
   "first": {
    "question": "One group of tropical islands stays warm all year, at about 20 to 29°C. On its largest island, the rainy side facing the trade winds is green with rainforest, while the drier far side grows fields of sugar cane. Its wet season, from November to April, is also its season of great tropical storms. Which islands are these?",
@@ -69,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say which ocean, and that those months are summer there, so that the storm season marks the islands as south of the equator; the one clue that parts Fiji from Hawaii is left for a 6th grader to work out unaided."
+  },
+  "check": {
+   "of": "7fc1690c5686",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Climate_of_Fiji",
+    "https://en.wikipedia.org/wiki/South_Pacific_tropical_cyclone",
+    "https://grokipedia.com/page/Viti_Levu",
+    "https://en.wikipedia.org/wiki/Pacific_hurricane"
+   ]
   }
  },
  "9b283feac0": {
@@ -105,6 +81,90 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Place both cities: Vancouver on Canada's west coast, Montreal far inland in the east. The whole answer hangs on where Vancouver is, and the stem says only that it is farther north."
+  },
+  "check": {
+   "of": "e3658b3ca97b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Vancouver",
+    "https://en.wikipedia.org/wiki/Vancouver",
+    "https://en.wikipedia.org/wiki/Canadian_Rockies",
+    "https://en.wikipedia.org/wiki/Chinook_wind"
+   ]
+  }
+ },
+ "b5cbb6dc09": {
+  "first": {
+   "question": "New Zealand's climate is mostly mild and damp, but one part of its South Island is far wetter. Many parts get more than 7 m of rain a year, and rain falls on about 200 days. Thick, ancient rainforest covers much of its steep land, and no part of New Zealand has more wild plant life left untouched by people. Which region is it?",
+   "answer": "Fiordland",
+   "choices": [
+    "Fiordland",
+    "Canterbury",
+    "Central Otago",
+    "the Marlborough Sounds"
+   ],
+   "context": "Fiordland, in the far south-west of the South Island, meets the wet westerly winds off the Tasman Sea first; Milford Sound, inside it, averages more than 6 m of rain a year. Canterbury and Central Otago lie in the dry east, and the Marlborough Sounds, at the north-eastern tip, get only a small share of Fiordland's rain."
+  },
+  "first_hash": "9f85bf6728",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9f85bf6728",
+    "was": {
+     "question": "New Zealand's climate is mostly mild and damp, but one part of its South Island is far wetter. Many parts get more than 7 m of rain a year, and rain falls on about 200 days. Thick, ancient rainforest covers much of its steep land, and no part of New Zealand has more wild plant life left untouched by people. Which region is it?",
+     "answer": "Fiordland",
+     "choices": [
+      "Fiordland",
+      "Canterbury",
+      "Central Otago",
+      "the Marlborough Sounds"
+     ],
+     "context": "Fiordland, in the far south-west of the South Island, meets the wet westerly winds off the Tasman Sea first; Milford Sound, inside it, averages more than 6 m of rain a year. Canterbury and Central Otago lie in the dry east, and the Marlborough Sounds, at the north-eastern tip, get only a small share of Fiordland's rain."
+    },
+    "why": "The stem did not say which corner of the island it meant or why it is so wet, and the Marlborough Sounds, steep and wooded by the sea, fitted too: the place, the wet west wind and the arms of the sea are now in the stem, and that choice became an inland basin."
+   },
+   {
+    "round": "p2",
+    "from": "b5cbb6dc09",
+    "was": {
+     "question": "New Zealand's climate is mostly mild and damp, but one region at the southwest corner of its South Island is far wetter. West winds blow in off the Tasman Sea, heavy with moisture, and meet its steep mountains first. Many parts get more than 7 m of rain a year, and old rainforest clings to cliffs above long, narrow arms of the sea. Which region is it?",
+     "answer": "Fiordland",
+     "choices": [
+      "Fiordland",
+      "the Canterbury Plains",
+      "Central Otago",
+      "the Mackenzie Basin"
+     ],
+     "context": "A long arm of the sea between cliffs is called a fiord, and Fiordland has twelve large ones. Rain falls there on about 200 days a year, and no other part of New Zealand has so much wild plant life left untouched by people. The mountains take the rain first, so the Canterbury Plains and Central Otago, in the east, are much drier. The Mackenzie Basin lies among mountains near the center of the island."
+    },
+    "why": "counts run 12 to 15"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that it is the south-west corner of the South Island, where the wet westerly winds off the Tasman Sea meet steep mountains cut by long arms of the sea. As it stands, the Marlborough Sounds (steep, wooded, by the sea) are not ruled out for a 6th grader."
+  },
+  "check": {
+   "of": "6ee78c016011",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Te Ara, New Zealand's own encyclopedia, counts 14 fiords in the southwest; Wikipedia's list has 15 and its Fiordland page 'twelve major' ones.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fiordland",
+    "https://teara.govt.nz/en/fiords",
+    "https://en.wikipedia.org/wiki/List_of_fiords_of_New_Zealand",
+    "https://en.wikipedia.org/wiki/Mackenzie_Basin"
+   ],
+   "fix": [
+    [
+     "and Fiordland has twelve large ones.",
+     "and Fiordland has about fourteen of them.",
+     "counts run 12 to 15"
+    ]
+   ]
   }
  }
 }

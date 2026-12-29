@@ -33,9 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "All four are the highest mountains of their states, and Mount Washington is on the trail. The stem names the state where the trail starts and not the one where it ends: say that it ends in Maine."
+  },
+  "check": {
+   "of": "55691ecbcb24",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Katahdin"
+   ]
   }
  },
- "45c4f07b9e": {
+ "9c4fbda3fe": {
   "first": {
    "question": "Snow melting on Triple Divide Peak, in Glacier National Park high in the northern Rockies, runs off three ways. Water on one slope reaches the Pacific by way of the Columbia River, and water on another flows down the Missouri and the Mississippi to the Gulf of America (Gulf of Mexico). Water on the third slope runs north into Canada. Where does it finally reach the sea?",
    "answer": "Hudson Bay",
@@ -64,11 +73,45 @@
      "context": "From the peak's north side the water runs by the St. Mary and Saskatchewan rivers into Lake Winnipeg and down the Nelson River to Hudson Bay, so one summit feeds three of the continent's great drainages. The Beaufort Sea takes the Mackenzie's water far to the north-west, and the Gulf of St. Lawrence takes the water of the Great Lakes."
     },
     "why": "Follows the third stream east to Lake Winnipeg and on northeast, which shuts out the Beaufort Sea and the St. Lawrence."
+   },
+   {
+    "round": "p2",
+    "from": "45c4f07b9e",
+    "was": {
+     "question": "Snow melting on Triple Divide Peak, in Montana's Glacier National Park, runs off three ways. Water on one slope reaches the Pacific through the Columbia River, and water on another flows down the Missouri and the Mississippi to the Gulf of America (Gulf of Mexico). Water on the third slope runs north into Canada, then turns east across the prairies of Alberta, Saskatchewan and Manitoba to Lake Winnipeg, which lies northwest of the Great Lakes. One last river carries it on to the northeast. Where does it finally reach the sea?",
+     "answer": "Hudson Bay",
+     "choices": [
+      "Hudson Bay",
+      "the Beaufort Sea",
+      "Baffin Bay",
+      "the Gulf of St. Lawrence"
+     ],
+     "context": "The last river is the Nelson, which runs from Lake Winnipeg to Hudson Bay, the great inland sea of Canada. So snow from one mountain can end up in three seas far apart. Water bound for the Beaufort Sea would have to go northwest, as the Mackenzie River does. The Gulf of St. Lawrence takes the water of the Great Lakes, to the east, and Baffin Bay lies out beyond Canada's Arctic islands, where no river from the prairies reaches."
+    },
+    "why": "Manitoba's stretch is marsh"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "'Runs north into Canada' fits the Beaufort Sea as well. Say what the water does next: 'runs north into Canada, then turns east across the prairies by the Saskatchewan and Nelson rivers.'"
+  },
+  "check": {
+   "of": "368df7268e5a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "In Manitoba the Saskatchewan River runs through marshes, small lakes and a delta, not prairie.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Triple_Divide_Peak_(Montana)",
+    "https://en.wikipedia.org/wiki/Saskatchewan_River"
+   ],
+   "fix": [
+    [
+     "across the prairies of Alberta, Saskatchewan and Manitoba to Lake Winnipeg",
+     "across Alberta, Saskatchewan and Manitoba to Lake Winnipeg",
+     "Manitoba's stretch is marsh"
+    ]
+   ]
   }
  }
 }

@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give the name a hook: 'Henry Stanley, who came down the river in 1877, named them for the missionary explorer he had once been sent to find in Africa.' Boyoma Falls are on the Congo too, and nothing in the stem rules them out."
+  },
+  "check": {
+   "of": "02d1b730ccf6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Livingstone_Falls",
+    "https://en.wikipedia.org/wiki/Matadi"
+   ]
   }
  },
  "c97bcb7e93": {
@@ -69,42 +79,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Name the continent: 'One great river of West Africa'. The stem speaks of 'the interior' without saying of what, so until the choices come the reader may as well picture South America."
-  }
- },
- "540e8be7d7": {
-  "first": {
-   "question": "Each year a great river's flood spills over a flat basin, and from about September to December it spreads into a maze of lakes, channels and flooded grass some 20,000 to 30,000 square km across. In late November, at the village of Diafarabé, herders drive thousands of cattle across the water to the rich grazing. What is this floodplain called?",
-   "answer": "the Inner Niger Delta",
-   "choices": [
-    "the Inner Niger Delta",
-    "the Niger Delta",
-    "the Okavango Delta",
-    "the Sudd"
-   ],
-   "context": "The Inner Niger Delta lies in central Mali, just south of the Sahara, where Fulani herders graze the flooded grass, Bozo fishermen work its channels from canoes and farmers plant the land the water leaves. The Niger Delta is the same river's mouth on the Gulf of Guinea, the Okavango Delta lies in Botswana, and the Sudd is a vast swamp on the White Nile in South Sudan."
   },
-  "first_hash": "0d33895174",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "0d33895174",
-    "was": {
-     "question": "Each year a great river's flood spills over a flat basin, and from about September to December it spreads into a maze of lakes, channels and flooded grass some 20,000 to 30,000 square km across. In late November, at the village of Diafarabé, herders drive thousands of cattle across the water to the rich grazing. What is this floodplain called?",
-     "answer": "the Inner Niger Delta",
-     "choices": [
-      "the Inner Niger Delta",
-      "the Niger Delta",
-      "the Okavango Delta",
-      "the Sudd"
-     ],
-     "context": "The Inner Niger Delta lies in central Mali, just south of the Sahara, where Fulani herders graze the flooded grass, Bozo fishermen work its channels from canoes and farmers plant the land the water leaves. The Niger Delta is the same river's mouth on the Gulf of Guinea, the Okavango Delta lies in Botswana, and the Sudd is a vast swamp on the White Nile in South Sudan."
-    },
-    "why": "Only a village's name said where this was, so the Sudd and the Okavango fitted: the stem now names Mali, West Africa and the Sahara, and says that Mali has no coast, which rules out the river's mouth."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that it is in Mali, on the southern edge of the Sahara in West Africa; as told, the Sudd, with its great river, flooded grass and cattle herders, and the Okavango fit as well."
+  "check": {
+   "of": "a0c35b9d3149",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Niger_River"
+   ]
   }
  },
  "e2256991dd": {
@@ -141,6 +124,88 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The Virunga Mountains, known to students for the gorillas, are also a misty range on the border of Uganda and the DR Congo near the equator. Say that these peaks are not volcanoes, but a block of old rock pushed up beside the Rift Valley."
+  },
+  "check": {
+   "of": "b0beeca90d1c",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://eos.org/articles/a-new-3d-map-shows-precipitous-decline-of-ugandan-glaciers",
+    "https://en.wikipedia.org/wiki/Rwenzori_Mountains"
+   ]
+  }
+ },
+ "0ce22b1e62": {
+  "first": {
+   "question": "Each year a great river's flood spills over a flat basin, and from about September to December it spreads into a maze of lakes, channels and flooded grass some 20,000 to 30,000 square km across. In late November, at the village of Diafarabé, herders drive thousands of cattle across the water to the rich grazing. What is this floodplain called?",
+   "answer": "the Inner Niger Delta",
+   "choices": [
+    "the Inner Niger Delta",
+    "the Niger Delta",
+    "the Okavango Delta",
+    "the Sudd"
+   ],
+   "context": "The Inner Niger Delta lies in central Mali, just south of the Sahara, where Fulani herders graze the flooded grass, Bozo fishermen work its channels from canoes and farmers plant the land the water leaves. The Niger Delta is the same river's mouth on the Gulf of Guinea, the Okavango Delta lies in Botswana, and the Sudd is a vast swamp on the White Nile in South Sudan."
+  },
+  "first_hash": "0d33895174",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0d33895174",
+    "was": {
+     "question": "Each year a great river's flood spills over a flat basin, and from about September to December it spreads into a maze of lakes, channels and flooded grass some 20,000 to 30,000 square km across. In late November, at the village of Diafarabé, herders drive thousands of cattle across the water to the rich grazing. What is this floodplain called?",
+     "answer": "the Inner Niger Delta",
+     "choices": [
+      "the Inner Niger Delta",
+      "the Niger Delta",
+      "the Okavango Delta",
+      "the Sudd"
+     ],
+     "context": "The Inner Niger Delta lies in central Mali, just south of the Sahara, where Fulani herders graze the flooded grass, Bozo fishermen work its channels from canoes and farmers plant the land the water leaves. The Niger Delta is the same river's mouth on the Gulf of Guinea, the Okavango Delta lies in Botswana, and the Sudd is a vast swamp on the White Nile in South Sudan."
+    },
+    "why": "Only a village's name said where this was, so the Sudd and the Okavango fitted: the stem now names Mali, West Africa and the Sahara, and says that Mali has no coast, which rules out the river's mouth."
+   },
+   {
+    "round": "p2",
+    "from": "540e8be7d7",
+    "was": {
+     "question": "Mali, in West Africa, has no coast, yet a great river makes a wide sheet of water there every year, just south of the Sahara. The river's flood spills over a flat basin, and from about September to December it spreads into a maze of lakes, channels and flooded grass some 20,000 to 30,000 square km across. By long custom, herders bring thousands of cattle over the water in late November to the rich grazing. What is this floodplain called?",
+     "answer": "the Inner Niger Delta",
+     "choices": [
+      "the Inner Niger Delta",
+      "the Niger Delta",
+      "the Okavango Delta",
+      "the Sudd"
+     ],
+     "context": "The Niger spreads out here in the middle of its course, hundreds of kilometers from any sea. Fulani herders graze the flooded grass, Bozo fishermen work the channels from canoes, and farmers plant the land that the water leaves. The Niger Delta is the same river's mouth, on the Gulf of Guinea. The Okavango Delta lies in Botswana, and the Sudd is a vast swamp on the White Nile in South Sudan."
+    },
+    "why": "date is one village's only"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that it is in Mali, on the southern edge of the Sahara in West Africa; as told, the Sudd, with its great river, flooded grass and cattle herders, and the Okavango fit as well."
+  },
+  "check": {
+   "of": "a8c631e23ddc",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Late November is the date at one village, Diafarabe, told of the whole floodplain. UNESCO says that the days are set each year by the state of the pasture and the height of the river. No report says whether the crossing was held in 2025 or 2026, with Diafarabe under blockade; 'by long custom' covers that. The card names Diafarabe with its date and is right as it stands.",
+   "sources": [
+    "https://ich.unesco.org/en/RL/cultural-space-of-the-yaaral-and-degal-00132",
+    "https://en.wikipedia.org/wiki/Diafarab%C3%A9",
+    "https://en.wikipedia.org/wiki/Inner_Niger_Delta",
+    "https://fr.allafrica.com/stories/202608030869.html"
+   ],
+   "fix": [
+    [
+     "over the water in late November to the rich grazing.",
+     "over the water to the rich grazing as the flood goes down.",
+     "date is one village's only"
+    ]
+   ]
   }
  }
 }

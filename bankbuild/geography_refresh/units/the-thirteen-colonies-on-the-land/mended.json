@@ -33,6 +33,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem leaves out the water. Say that four wide, deep rivers run far inland through the Tidewater from Chesapeake Bay, that the great plantations lay along their banks, and that a planter could buy his English goods from the same ship. As told, swampy ground or a law from London fits as well."
+  },
+  "check": {
+   "of": "fbe1acaf6850",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://virginiaplaces.org/transportation/colonialshipping.html"
+   ]
   }
  },
  "f46781ae1a": {
@@ -69,6 +78,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Wilmington fits as well as New Castle, and only a local fact decides. Say that the town was the colony's first capital, on the river, and where William Penn first stepped ashore in 1682."
+  },
+  "check": {
+   "of": "ee335c3fcf14",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://avalon.law.yale.edu/17th_century/pa01.asp",
+    "https://en.wikipedia.org/wiki/Twelve-Mile_Circle"
+   ]
   }
  },
  "93aa56829c": {
@@ -100,11 +119,46 @@
      "context": "Downtown Charleston averages about 305 days between frosts and Boston's Logan Airport about 208, so its growing season runs about three months longer, although its summer days are shorter. That long season let the Southern Colonies grow tobacco and indigo for sale abroad, while New England's short season and long winters kept its farms small."
     },
     "why": "One month and three months both fitted, and only an untaught number decided. The number now stands in the context; the stem tells what indigo needs, that Boston was a port and has the longer summer days, and asks what Charleston's farms had, so the long frost-free season is the one answer."
+   },
+   {
+    "round": "p2",
+    "from": "93aa56829c",
+    "was": {
+     "question": "Planters near Charleston, South Carolina, earned a great deal in colonial times from indigo, a plant whose leaves give a blue dye. Enslaved people raised it for them and made the dye, and ships carried it to England. Most kinds of indigo come from hot countries, and a cold snap can ruin a crop. Around Boston, in New England, most farms raised food for the families who lived on them and had no such crop to sell. Yet Boston was a busy port too, and its midsummer days are nearly an hour longer than Charleston's. What did the farms near Charleston have that those near Boston lacked?",
+     "answer": "A much longer season without frost",
+     "choices": [
+      "A much longer season without frost",
+      "Much longer days in midsummer",
+      "A harbor where big ships could load",
+      "Cooler weather all through the year"
+     ],
+     "context": "Today downtown Charleston averages about 305 days between the last frost of spring and the first of autumn, and Boston's Logan Airport about 208, so Charleston's growing season is about three months longer. That let the Southern Colonies grow tobacco and indigo to sell abroad. Even near Charleston the cold could strike: an early frost in 1741 killed a crop of indigo that Eliza Lucas, a planter's daughter, was trying to grow."
+    },
+    "why": "1741 is the letter's year"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "One month and three both fit, and only an untaught number decides. Give the dates: when the last and first frosts come at Boston and when at Charleston, so that the reader can work it out; or ask why the season is so much longer in Charleston. Say too that Charleston is in South Carolina and that indigo dies in frost and needs a long warm season."
+  },
+  "check": {
+   "of": "597f7198a477",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The context dates the frost to 1741. Eliza Lucas only reported it then: her letter of June 4, 1741 tells her father that she had already written of 'a fine Crop of Indigo Seed' and that 'the frost took it before it was dry'. A letter of June cannot report an early frost of the same year; the crop was that of 1740. The stem, the choices and the key are right.",
+   "sources": [
+    "https://courses.lumenlearning.com/wm-ushistory1/chapter/primary-source-eliza-lucas-letters-1740-1741/",
+    "https://www.sciencehistory.org/education/scientific-biographies/blue-silk-dress/",
+    "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/pinckney-eliza-lucas",
+    "https://www.ccpl.org/charleston-time-machine/indigo-fabric-early-south-carolina"
+   ],
+   "fix": [
+    [
+     "an early frost in 1741 killed a crop of indigo that Eliza Lucas, a planter's daughter, was trying to grow.",
+     "in June 1741 Eliza Lucas, a planter's daughter, wrote to her father that a frost had killed the indigo she was trying to grow.",
+     "1741 is the letter's year"
+    ]
+   ]
   }
  }
 }

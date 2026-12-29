@@ -33,42 +33,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that a later Ming emperor moved the court about 1,000 km north to Beijing, and that Nanjing's name sets it apart from that newer seat. As told, a 'city of eastern China' that was once a capital fits 'Eastern capital' just as well."
-  }
- },
- "8141e6fa49": {
-  "first": {
-   "question": "In Burma (Myanmar), many women and girls paint their cheeks each day with thanaka, a pale paste of ground bark. The country has two names in English: its military government swapped Burma for Myanmar in 1989, and the United Nations uses Myanmar, while the US government writes Burma. Both names grow from one root. Where do they come from?",
-   "answer": "The name of its largest people",
-   "choices": [
-    "The name of its largest people",
-    "The name of its greatest river",
-    "The name of its first royal city",
-    "The name of its founding king"
-   ],
-   "context": "Myanmar is the formal, written form and Bama the everyday spoken form of the name of the Bamar (Burmans), the country's largest people, and the English Burma mirrors the spoken form. In the same change of 1989, Rangoon became Yangon in English."
   },
-  "first_hash": "93c78f48f1",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "93c78f48f1",
-    "was": {
-     "question": "In Burma (Myanmar), many women and girls paint their cheeks each day with thanaka, a pale paste of ground bark. The country has two names in English: its military government swapped Burma for Myanmar in 1989, and the United Nations uses Myanmar, while the US government writes Burma. Both names grow from one root. Where do they come from?",
-     "answer": "The name of its largest people",
-     "choices": [
-      "The name of its largest people",
-      "The name of its greatest river",
-      "The name of its first royal city",
-      "The name of its founding king"
-     ],
-     "context": "Myanmar is the formal, written form and Bama the everyday spoken form of the name of the Bamar (Burmans), the country's largest people, and the English Burma mirrors the spoken form. In the same change of 1989, Rangoon became Yangon in English."
-    },
-    "why": "Gap: river, king, city and people all fitted. Told of the smaller peoples' complaint, which only a people's name explains; changed two of the wrong choices."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A river, a king, a city and a people all fit, and nothing in the stem points to any of them. Say that more than a hundred peoples live there and that one of them, the Bamar, makes up about two in three, or say that the many smaller peoples have complained that the name leaves them out."
+  "check": {
+   "of": "bca218dda5a0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Nanjing"
+   ]
   }
  },
  "43d2fd4487": {
@@ -105,6 +78,86 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Dahomey fits as well by the stem, and Burkina Faso is not placed. Say that it is in West Africa, was a French colony, and that its old name came from the river whose three upper branches rise there."
+  },
+  "check": {
+   "of": "fac5fd111ce9",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volta_River",
+    "https://en.wikipedia.org/wiki/French_Upper_Volta",
+    "https://en.wikipedia.org/wiki/French_Congo"
+   ]
+  }
+ },
+ "08ebb31eca": {
+  "first": {
+   "question": "In Burma (Myanmar), many women and girls paint their cheeks each day with thanaka, a pale paste of ground bark. The country has two names in English: its military government swapped Burma for Myanmar in 1989, and the United Nations uses Myanmar, while the US government writes Burma. Both names grow from one root. Where do they come from?",
+   "answer": "The name of its largest people",
+   "choices": [
+    "The name of its largest people",
+    "The name of its greatest river",
+    "The name of its first royal city",
+    "The name of its founding king"
+   ],
+   "context": "Myanmar is the formal, written form and Bama the everyday spoken form of the name of the Bamar (Burmans), the country's largest people, and the English Burma mirrors the spoken form. In the same change of 1989, Rangoon became Yangon in English."
+  },
+  "first_hash": "93c78f48f1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "93c78f48f1",
+    "was": {
+     "question": "In Burma (Myanmar), many women and girls paint their cheeks each day with thanaka, a pale paste of ground bark. The country has two names in English: its military government swapped Burma for Myanmar in 1989, and the United Nations uses Myanmar, while the US government writes Burma. Both names grow from one root. Where do they come from?",
+     "answer": "The name of its largest people",
+     "choices": [
+      "The name of its largest people",
+      "The name of its greatest river",
+      "The name of its first royal city",
+      "The name of its founding king"
+     ],
+     "context": "Myanmar is the formal, written form and Bama the everyday spoken form of the name of the Bamar (Burmans), the country's largest people, and the English Burma mirrors the spoken form. In the same change of 1989, Rangoon became Yangon in English."
+    },
+    "why": "Gap: river, king, city and people all fitted. Told of the smaller peoples' complaint, which only a people's name explains; changed two of the wrong choices."
+   },
+   {
+    "round": "p2",
+    "from": "8141e6fa49",
+    "was": {
+     "question": "The country between India and Thailand has two names in English. Its military government changed Burma to Myanmar in 1989, and a commission held that the new name took in all of the country's peoples better than the old one had. More than a hundred peoples live there, and many of the smaller ones answered that Myanmar leaves them out just as Burma did, for both names grow from one root. Where do the two names come from?",
+     "answer": "The name of the largest people there",
+     "choices": [
+      "The name of the largest people there",
+      "The name of the longest river there",
+      "An old phrase for \"land of gold\"",
+      "An old phrase for \"all the peoples\""
+     ],
+     "context": "Both names come from the name of the Bamar (Burmans), who are about two-thirds of the people there. Myanmar is the formal, written form of that name, and Bama is the everyday spoken form, which the English Burma echoes. The United Nations uses Myanmar, while the US government still writes Burma."
+    },
+    "why": "they objected to Myanmar only"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A river, a king, a city and a people all fit, and nothing in the stem points to any of them. Say that more than a hundred peoples live there and that one of them, the Bamar, makes up about two in three, or say that the many smaller peoples have complained that the name leaves them out."
+  },
+  "check": {
+   "of": "21189c252eaf",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "No source has the smaller peoples answer that Myanmar leaves them out 'just as Burma did'. Both encyclopedias say the opposite of the second half: many minorities had long used 'Burma' and did not mind it (Grokipedia: they see it as 'neutral to ethnic hierarchies'), and object to 'Myanmar' as a purely Burman name. That the two names share a root is the record's fact, not their argument. Put right by giving them only the objection to the new name and telling the one root in the narrator's voice; the reasoning to the key stays whole.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Names_of_Myanmar",
+    "https://grokipedia.com/page/Names_of_Myanmar"
+   ],
+   "fix": [
+    [
+     "and many of the smaller ones answered that Myanmar leaves them out just as Burma did, for both names grow from one root.",
+     "and many people in the smaller ones answered that Myanmar does not take them in at all. Both names, in fact, grow from one root.",
+     "they objected to Myanmar only"
+    ]
+   ]
   }
  }
 }

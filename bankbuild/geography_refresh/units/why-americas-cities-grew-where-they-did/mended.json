@@ -33,42 +33,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Add one thing the reader can know the city by, such as that it is the largest city of Kentucky or the home of the Kentucky Derby; the rapids alone do not rule out the other river towns for an 8th grader."
-  }
- },
- "2c55adc86f": {
-  "first": {
-   "question": "Atlanta, whose airport has long been one of the busiest in the world, began in the late 1830s round a spot in the Georgia Piedmont marked by a surveyor's stake. What did the stake mark?",
-   "answer": "The end of a railroad line",
-   "choices": [
-    "The end of a railroad line",
-    "A landing for river steamboats",
-    "A camp of gold miners",
-    "A new county courthouse"
-   ],
-   "context": "In 1837 the surveyor Stephen Harriman Long drove the stake to mark the end of the Western and Atlantic Railroad, on a ridge about seven miles from the Chattahoochee River, and the settlement round it was first called Terminus, the end of the line, before it became Marthasville and then Atlanta. By 1854 rail lines had arrived from four directions; Georgia's gold rush was in the mountains far to the north, round Dahlonega."
   },
-  "first_hash": "e647d2f158",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e647d2f158",
-    "was": {
-     "question": "Atlanta, whose airport has long been one of the busiest in the world, began in the late 1830s round a spot in the Georgia Piedmont marked by a surveyor's stake. What did the stake mark?",
-     "answer": "The end of a railroad line",
-     "choices": [
-      "The end of a railroad line",
-      "A landing for river steamboats",
-      "A camp of gold miners",
-      "A new county courthouse"
-     ],
-     "context": "In 1837 the surveyor Stephen Harriman Long drove the stake to mark the end of the Western and Atlantic Railroad, on a ridge about seven miles from the Chattahoochee River, and the settlement round it was first called Terminus, the end of the line, before it became Marthasville and then Atlanta. By 1854 rail lines had arrived from four directions; Georgia's gold rush was in the mountains far to the north, round Dahlonega."
-    },
-    "why": "Nothing in the stem said what was being surveyed, so a courthouse or a gold camp fitted. The stem now tells what the stake marked and asks what made a city grow at a spot with no river and no harbor; the key is the railroads that came to meet there."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem never says what was being surveyed, so a courthouse or a gold camp fits as well, and the airport is no help. Say that no river big enough for boats runs there, that Georgia was then planning how to carry its cotton between the coast and the Tennessee River, and that the place was first called Terminus; or ask why a city grew at a spot with no river and no harbour."
+  "check": {
+   "of": "236c46bd833b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Louisville,_Kentucky"
+   ]
   }
  },
  "6d39d867e5": {
@@ -105,42 +78,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Tell what was going on at the shore: 'Hundreds of ships lay abandoned in a shallow cove, and the crowded new city was short of flat land near its docks.' As told, a drop in the bay's waters explains the six blocks as well."
-  }
- },
- "7cfba9ed7f": {
-  "first": {
-   "question": "Canada made every gold seeker bound for the Klondike bring a year's food, and with tools and a tent an outfit could weigh as much as a ton. From 1897 one port city became the chief place to buy that outfit and board a steamer north, and it boomed on the trade. Which city is it?",
-   "answer": "Seattle",
-   "choices": [
-    "Seattle",
-    "San Francisco",
-    "Portland",
-    "Vancouver"
-   ],
-   "context": "Seattle won the larger share of the outfitting trade from San Francisco and became the chief supply center and departure point for the gold fields, after the steamer Portland docked there in July 1897 with miners and their gold. San Francisco, Portland and Vancouver in British Columbia also grew with the rush. Most gold seekers sailed on to Skagway or Dyea in Alaska and hauled their loads over the White Pass or the Chilkoot."
   },
-  "first_hash": "59c8d89921",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "59c8d89921",
-    "was": {
-     "question": "Canada made every gold seeker bound for the Klondike bring a year's food, and with tools and a tent an outfit could weigh as much as a ton. From 1897 one port city became the chief place to buy that outfit and board a steamer north, and it boomed on the trade. Which city is it?",
-     "answer": "Seattle",
-     "choices": [
-      "Seattle",
-      "San Francisco",
-      "Portland",
-      "Vancouver"
-     ],
-     "context": "Seattle won the larger share of the outfitting trade from San Francisco and became the chief supply center and departure point for the gold fields, after the steamer Portland docked there in July 1897 with miners and their gold. San Francisco, Portland and Vancouver in British Columbia also grew with the rush. Most gold seekers sailed on to Skagway or Dyea in Alaska and hauled their loads over the White Pass or the Chilkoot."
-    },
-    "why": "The word Canada pointed to Vancouver, and San Francisco fitted as well. The stem now says where the Klondike is and how people got there, and that the port was American and nearer to the gold than the other big ones."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that it was an American port on Puget Sound, the nearest big US harbor to Alaska, whose merchants advertised it across the country as the gateway to the gold; as told, the word Canada points to Vancouver and San Francisco fits too. Say also that the Klondike is in north-west Canada."
+  "check": {
+   "of": "777eeef4d5dd",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nps.gov/safr/learn/historyculture/buried-ships-of-san-francisco.htm",
+    "https://en.wikipedia.org/wiki/Niantic_(whaling_vessel)",
+    "https://tidesandcurrents.noaa.gov/publications/tides_of_history.pdf"
+   ]
   }
  },
  "0bd39e8185": {
@@ -177,6 +125,165 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing in the stem hints at water in the ground, and a canal from the Colorado fits as well. Add the clue: 'Spanish-speaking traders had named the spot Las Vegas, the meadows, for the green grass that grew there in the middle of the desert.'"
+  },
+  "check": {
+   "of": "24ffeef6a069",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Measured in a straight line, the old river lay about 22 to 25 miles from the railroad town, so 'more than 20 miles' stands.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Las_Vegas_Springs",
+    "https://en.wikipedia.org/wiki/History_of_Las_Vegas",
+    "https://grokipedia.com/page/Las_Vegas"
+   ]
+  }
+ },
+ "4067b17702": {
+  "first": {
+   "question": "Atlanta, whose airport has long been one of the busiest in the world, began in the late 1830s round a spot in the Georgia Piedmont marked by a surveyor's stake. What did the stake mark?",
+   "answer": "The end of a railroad line",
+   "choices": [
+    "The end of a railroad line",
+    "A landing for river steamboats",
+    "A camp of gold miners",
+    "A new county courthouse"
+   ],
+   "context": "In 1837 the surveyor Stephen Harriman Long drove the stake to mark the end of the Western and Atlantic Railroad, on a ridge about seven miles from the Chattahoochee River, and the settlement round it was first called Terminus, the end of the line, before it became Marthasville and then Atlanta. By 1854 rail lines had arrived from four directions; Georgia's gold rush was in the mountains far to the north, round Dahlonega."
+  },
+  "first_hash": "e647d2f158",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e647d2f158",
+    "was": {
+     "question": "Atlanta, whose airport has long been one of the busiest in the world, began in the late 1830s round a spot in the Georgia Piedmont marked by a surveyor's stake. What did the stake mark?",
+     "answer": "The end of a railroad line",
+     "choices": [
+      "The end of a railroad line",
+      "A landing for river steamboats",
+      "A camp of gold miners",
+      "A new county courthouse"
+     ],
+     "context": "In 1837 the surveyor Stephen Harriman Long drove the stake to mark the end of the Western and Atlantic Railroad, on a ridge about seven miles from the Chattahoochee River, and the settlement round it was first called Terminus, the end of the line, before it became Marthasville and then Atlanta. By 1854 rail lines had arrived from four directions; Georgia's gold rush was in the mountains far to the north, round Dahlonega."
+    },
+    "why": "Nothing in the stem said what was being surveyed, so a courthouse or a gold camp fitted. The stem now tells what the stake marked and asks what made a city grow at a spot with no river and no harbor; the key is the railroads that came to meet there."
+   },
+   {
+    "round": "p2",
+    "from": "2c55adc86f",
+    "was": {
+     "question": "Atlanta has no harbor, and the nearest big river runs about seven miles away. In 1837 there was no town there, only a ridge in northern Georgia. Stephen Long, an army engineer, drove a stake into it to mark where a railroad from Tennessee was to end, and the first few houses were named Terminus, which means the end of the line. Five years later only about 30 people lived there, yet by 1860 there were more than 9,500. The town was not yet the state capital, and Georgia's gold fields lay far to the north. What made it grow so fast?",
+     "answer": "Tracks from other cities came to meet there",
+     "choices": [
+      "Tracks from other cities came to meet there",
+      "Georgia's lawmakers moved their work there",
+      "Miners brought their gold there to sell",
+      "Mills there ran on the power of a waterfall"
+     ],
+     "context": "Trains reached the town from Augusta in 1845, from Macon in 1846, from Tennessee in 1851 and from the southwest in 1854. What had been the end of one line was now a crossing place for the railroads of the South. Merchants and railroad men, not planters, led the young city, which was called Marthasville for a while before it became Atlanta. The state's lawmakers moved there only in 1868."
+    },
+    "why": "first houses were called Thrasherville"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says what was being surveyed, so a courthouse or a gold camp fits as well, and the airport is no help. Say that no river big enough for boats runs there, that Georgia was then planning how to carry its cotton between the coast and the Tennessee River, and that the place was first called Terminus; or ask why a city grew at a spot with no river and no harbour."
+  },
+  "check": {
+   "of": "037e766a83e5",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The first houses (1839) were called Thrasherville; Terminus was the name of the settlement by 1842. The capital's move in 1868 is confirmed by both sources.",
+   "sources": [
+    "https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/atlanta/",
+    "https://en.wikipedia.org/wiki/History_of_Atlanta"
+   ],
+   "fix": [
+    [
+     "and the first few houses were named Terminus,",
+     "and the settlement that grew up near it was named Terminus,",
+     "first houses were called Thrasherville"
+    ]
+   ]
+  }
+ },
+ "7cfba9ed7f": {
+  "first": {
+   "question": "Canada made every gold seeker bound for the Klondike bring a year's food, and with tools and a tent an outfit could weigh as much as a ton. From 1897 one port city became the chief place to buy that outfit and board a steamer north, and it boomed on the trade. Which city is it?",
+   "answer": "Seattle",
+   "choices": [
+    "Seattle",
+    "San Francisco",
+    "Portland",
+    "Vancouver"
+   ],
+   "context": "Seattle won the larger share of the outfitting trade from San Francisco and became the chief supply center and departure point for the gold fields, after the steamer Portland docked there in July 1897 with miners and their gold. San Francisco, Portland and Vancouver in British Columbia also grew with the rush. Most gold seekers sailed on to Skagway or Dyea in Alaska and hauled their loads over the White Pass or the Chilkoot."
+  },
+  "first_hash": "59c8d89921",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "59c8d89921",
+    "was": {
+     "question": "Canada made every gold seeker bound for the Klondike bring a year's food, and with tools and a tent an outfit could weigh as much as a ton. From 1897 one port city became the chief place to buy that outfit and board a steamer north, and it boomed on the trade. Which city is it?",
+     "answer": "Seattle",
+     "choices": [
+      "Seattle",
+      "San Francisco",
+      "Portland",
+      "Vancouver"
+     ],
+     "context": "Seattle won the larger share of the outfitting trade from San Francisco and became the chief supply center and departure point for the gold fields, after the steamer Portland docked there in July 1897 with miners and their gold. San Francisco, Portland and Vancouver in British Columbia also grew with the rush. Most gold seekers sailed on to Skagway or Dyea in Alaska and hauled their loads over the White Pass or the Chilkoot."
+    },
+    "why": "The word Canada pointed to Vancouver, and San Francisco fitted as well. The stem now says where the Klondike is and how people got there, and that the port was American and nearer to the gold than the other big ones."
+   },
+   {
+    "round": "p2",
+    "from": "7cfba9ed7f",
+    "was": {
+     "question": "The Klondike gold fields lay in the far northwest of Canada. Most gold seekers sailed up the Pacific coast to Alaska and then crossed the mountains on foot. Canada made each of them bring a year's food, and with tools and a tent an outfit could weigh as much as a ton. From 1897 the merchants of one American port advertised their city all over the country as the gateway to the gold. It lay nearer to the gold fields than the other big American ports on that coast, and it won the largest share of the trade. Which city is it?",
+     "answer": "Seattle",
+     "choices": [
+      "Seattle",
+      "San Francisco",
+      "Portland",
+      "Vancouver"
+     ],
+     "context": "The rush began in July 1897, when the steamer Portland docked at Seattle with miners and their gold. San Francisco and the city of Portland both lie farther south, and Vancouver, in British Columbia, is Canada's port, not an American one. All three did well out of the rush, but more people bought their outfits in Seattle. Most then sailed to Skagway or Dyea in Alaska and hauled their loads over the White Pass or the Chilkoot."
+    },
+    "why": "San Francisco's ship came first"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that it was an American port on Puget Sound, the nearest big US harbor to Alaska, whose merchants advertised it across the country as the gateway to the gold; as told, the word Canada points to Vancouver and San Francisco fits too. Say also that the Klondike is in north-west Canada."
+  },
+  "check": {
+   "of": "869500b7697f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Nearer than the other big American ports' holds against Tacoma as well: to Skagway in a straight line Seattle has about 970 miles, Tacoma 990, Portland 1,100, San Francisco 1,600. The rush did not begin at Seattle alone: the Excelsior had brought miners and gold to San Francisco on July 14 or 15, two or three days before the Portland. The card fix adds one word (749); its sentence is not one that `teaches` quotes.",
+   "sources": [
+    "https://npshistory.com/publications/klse/hrs/chap2.htm",
+    "https://en.wikipedia.org/wiki/Klondike_Gold_Rush",
+    "https://explorenorth.com/klondike/klondike_treasure_ships.html",
+    "https://historylink.org/file/687"
+   ],
+   "fix": [
+    [
+     "The rush began in July 1897, when the steamer Portland docked at Seattle with miners and their gold.",
+     "The rush began in July 1897, when two steamers brought miners home with their gold, one to San Francisco and, a few days later, the Portland to Seattle.",
+     "San Francisco's ship came first"
+    ],
+    [
+     "card: In July 1897 a steamer docked at Seattle with miners and gold",
+     "In July 1897 steamers reached San Francisco and Seattle with miners and gold",
+     "San Francisco's ship came first"
+    ]
+   ]
   }
  }
 }

@@ -1,40 +1,4 @@
 {
- "656092a847": {
-  "first": {
-   "question": "Iceland, an island of glaciers and black-sand beaches, counts as one of the countries of Europe. Where on the globe does the whole of Iceland lie?",
-   "answer": "North of the equator, west of the prime meridian",
-   "choices": [
-    "North of the equator, west of the prime meridian",
-    "North of the equator, east of the prime meridian",
-    "North of the Arctic Circle, west of the prime meridian",
-    "North of the Arctic Circle, east of the prime meridian"
-   ],
-   "context": "All of Iceland lies in the Northern and Western Hemispheres: the prime meridian runs through Greenwich, in London, far to its east, although most of Europe lies in the Eastern Hemisphere. Iceland's mainland lies just below the Arctic Circle, and only small islands off its north coast reach beyond it."
-  },
-  "first_hash": "306ab0a9e7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "306ab0a9e7",
-    "was": {
-     "question": "Iceland, an island of glaciers and black-sand beaches, counts as one of the countries of Europe. Where on the globe does the whole of Iceland lie?",
-     "answer": "North of the equator, west of the prime meridian",
-     "choices": [
-      "North of the equator, west of the prime meridian",
-      "North of the equator, east of the prime meridian",
-      "North of the Arctic Circle, west of the prime meridian",
-      "North of the Arctic Circle, east of the prime meridian"
-     ],
-     "context": "All of Iceland lies in the Northern and Western Hemispheres: the prime meridian runs through Greenwich, in London, far to its east, although most of Europe lies in the Eastern Hemisphere. Iceland's mainland lies just below the Arctic Circle, and only small islands off its north coast reach beyond it."
-    },
-    "why": "The stem called Iceland European, which leans east, and said nothing of where it is: it now places the island beyond Scotland on the way to Greenland, short of the Arctic Circle, tells where the prime meridian runs, and says what kind of place is asked for."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Place Iceland: in the North Atlantic, north-west of Scotland and nearer to Greenland than to Norway, with its north coast just short of the Arctic Circle. The stem says only that it counts as European, which leans to the east, and its question 'where on the globe' could mean anything until the choices come."
-  }
- },
  "990641a5e4": {
   "first": {
    "question": "Latitude counts up from 0 at the equator to 90 at each pole. Ushuaia, in Argentina, is the world's main port of departure for expeditions to the Antarctic Peninsula, and Quebec City, in Canada, holds its winter carnival around a palace built of ice. Which city's latitude is higher, and why?",
@@ -69,6 +33,87 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says how far either city is from the equator, and an ice palace makes Quebec City sound the farther. Say that Ushuaia stands at the southern tip of South America and that Quebec City lies about as far north as the middle of France."
+  },
+  "check": {
+   "of": "6982b1d4d59f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ushuaia",
+    "https://en.wikipedia.org/wiki/Quebec_City"
+   ]
+  }
+ },
+ "d91697e6cf": {
+  "first": {
+   "question": "Iceland, an island of glaciers and black-sand beaches, counts as one of the countries of Europe. Where on the globe does the whole of Iceland lie?",
+   "answer": "North of the equator, west of the prime meridian",
+   "choices": [
+    "North of the equator, west of the prime meridian",
+    "North of the equator, east of the prime meridian",
+    "North of the Arctic Circle, west of the prime meridian",
+    "North of the Arctic Circle, east of the prime meridian"
+   ],
+   "context": "All of Iceland lies in the Northern and Western Hemispheres: the prime meridian runs through Greenwich, in London, far to its east, although most of Europe lies in the Eastern Hemisphere. Iceland's mainland lies just below the Arctic Circle, and only small islands off its north coast reach beyond it."
+  },
+  "first_hash": "306ab0a9e7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "306ab0a9e7",
+    "was": {
+     "question": "Iceland, an island of glaciers and black-sand beaches, counts as one of the countries of Europe. Where on the globe does the whole of Iceland lie?",
+     "answer": "North of the equator, west of the prime meridian",
+     "choices": [
+      "North of the equator, west of the prime meridian",
+      "North of the equator, east of the prime meridian",
+      "North of the Arctic Circle, west of the prime meridian",
+      "North of the Arctic Circle, east of the prime meridian"
+     ],
+     "context": "All of Iceland lies in the Northern and Western Hemispheres: the prime meridian runs through Greenwich, in London, far to its east, although most of Europe lies in the Eastern Hemisphere. Iceland's mainland lies just below the Arctic Circle, and only small islands off its north coast reach beyond it."
+    },
+    "why": "The stem called Iceland European, which leans east, and said nothing of where it is: it now places the island beyond Scotland on the way to Greenland, short of the Arctic Circle, tells where the prime meridian runs, and says what kind of place is asked for."
+   },
+   {
+    "round": "p2",
+    "from": "656092a847",
+    "was": {
+     "question": "Iceland, an island of glaciers and black-sand beaches, counts as one of the countries of Europe. It lies out in the Atlantic Ocean, about 750 km beyond the coast of Scotland, on the way to Greenland. Its mainland stops just short of the Arctic Circle. The prime meridian runs through Greenwich, in London. Measured by the great lines of the globe, where does the whole of Iceland lie?",
+     "answer": "North of the equator, west of the prime meridian",
+     "choices": [
+      "North of the equator, west of the prime meridian",
+      "North of the equator, east of the prime meridian",
+      "North of the Arctic Circle, west of the prime meridian",
+      "North of the Arctic Circle, east of the prime meridian"
+     ],
+     "context": "All of Iceland lies in both the Northern and the Western Hemispheres. Most of Europe lies east of the prime meridian, in the Eastern Hemisphere, but Iceland is so far out in the ocean that the line passes well to its east. Only small islands off its north coast reach past the Arctic Circle."
+    },
+    "why": "measured, 785 to 815 km"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Iceland: in the North Atlantic, north-west of Scotland and nearer to Greenland than to Norway, with its north coast just short of the Arctic Circle. The stem says only that it counts as European, which leans to the east, and its question 'where on the globe' could mean anything until the choices come."
+  },
+  "check": {
+   "of": "7009f34c36ab",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Wikipedia gives 750 km, but no point of Scotland, islands included, lies nearer than about 785 km to Iceland's coast by the coordinates (Cape Wrath about 815 km), and an Icelandic guide gives 798 km.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iceland",
+    "https://en.wikipedia.org/wiki/Geography_of_Iceland",
+    "https://nat.is/category/about-iceland/geography-and-nature/geographical-information"
+   ],
+   "fix": [
+    [
+     "about 750 km beyond the coast of Scotland",
+     "about 800 km beyond the coast of Scotland",
+     "measured, 785 to 815 km"
+    ]
+   ]
   }
  }
 }

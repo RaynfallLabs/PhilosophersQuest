@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The one thing a grade 7 class teaches is that Shanghai stands at the mouth of the Yangtze, so the Yangtze fits. Say that this is a smaller river, which joins the Yangtze just before the sea."
+  },
+  "check": {
+   "of": "edfff63fc717",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Huangpu_River",
+    "https://en.wikipedia.org/wiki/The_Bund",
+    "https://en.wikipedia.org/wiki/Pudong"
+   ]
   }
  },
  "9e0944b47d": {
@@ -64,11 +75,45 @@
      "context": "The Three Gorges, the Qutang, the Wu and the Xiling, lie one after another on the Yangtze, and in places boats were still towed up them by hand until the 1970s. Tiger Leaping Gorge cuts through Yunnan on the Jinsha, the upper Yangtze, the Yarlung Tsangpo Grand Canyon lies in south-eastern Tibet, and the Nu River's gorges are in Yunnan."
     },
     "why": "Neither China nor the Yangtze was named, only small local places: the stem now places the stretch and the poet, and two choices that named other rivers gave way to two on the Yangtze."
+   },
+   {
+    "round": "p2",
+    "from": "9e0944b47d",
+    "was": {
+     "question": "The Yangtze, China's longest river, breaks through a range of mountains in the middle of the country. There it runs through one deep gap after another, between cliffs so sheer that some say they look cut with an axe. For centuries teams of men on paths along the shore hauled boats upstream with ropes. The poet Li Bai, going downstream there in the 700s, wrote of monkeys crying from both banks as his boat sped past. What is this stretch of the river called?",
+     "answer": "the Three Gorges",
+     "choices": [
+      "the Three Gorges",
+      "Tiger Leaping Gorge",
+      "the First Bend",
+      "the Golden Sand River"
+     ],
+     "context": "The three, the Qutang, the Wu and the Xiling, lie one after another between Baidicheng, in Chongqing, and Yichang, in Hubei, and in places boats were still towed up them by hand until the 1970s. Tiger Leaping Gorge is a single gorge far upstream in Yunnan, too rough for ordinary boats. The First Bend, a sharp turn of the river, is in Yunnan too, and the Golden Sand River, or Jinsha, is a name for the whole upper Yangtze."
+    },
+    "why": "Jinsha ends at Yibin"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Neither China nor the Yangtze is named; Chongqing and Hubei do not tell a grade 7 reader where he is. Say 'in central China, the Yangtze squeezes between cliffs', and that Li Bai was a poet of the 700s."
+  },
+  "check": {
+   "of": "3522d1dfae15",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The context calls the Golden Sand River 'a name for the whole upper Yangtze'. It is not: the Jinsha ends at Yibin in Sichuan, while the upper Yangtze runs on past Yibin, through the Three Gorges themselves, to Yichang. As written, the line makes a wrong choice a name that covers the gorges too. The stem and the key are right.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jinsha_River",
+    "https://grokipedia.com/page/Jinsha_River",
+    "https://grokipedia.com/page/Three_Gorges"
+   ],
+   "fix": [
+    [
+     "is a name for the whole upper Yangtze.",
+     "is the Yangtze's name far upstream, above the city of Yibin.",
+     "Jinsha ends at Yibin"
+    ]
+   ]
   }
  }
 }

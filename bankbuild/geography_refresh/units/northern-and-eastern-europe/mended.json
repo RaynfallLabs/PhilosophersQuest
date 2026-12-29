@@ -1,40 +1,4 @@
 {
- "bbbd8c2662": {
-  "first": {
-   "question": "Miners at Wieliczka dug salt for about 700 years. More than 100 m underground they carved a whole chapel out of rock salt, its floor, walls and pillars, and hung it with chandeliers of salt crystals. The mine lies a short ride from which Polish city?",
-   "answer": "Kraków",
-   "choices": [
-    "Kraków",
-    "Warsaw",
-    "Gdańsk",
-    "Wrocław"
-   ],
-   "context": "The Wieliczka Salt Mine lies about 13 km south-east of Kraków, Poland's capital until 1596, when the royal court moved to Warsaw. The mine was on UNESCO's first list of World Heritage Sites in 1978, and Kraków's old center joined it the same year."
-  },
-  "first_hash": "2a8b055ee2",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2a8b055ee2",
-    "was": {
-     "question": "Miners at Wieliczka dug salt for about 700 years. More than 100 m underground they carved a whole chapel out of rock salt, its floor, walls and pillars, and hung it with chandeliers of salt crystals. The mine lies a short ride from which Polish city?",
-     "answer": "Kraków",
-     "choices": [
-      "Kraków",
-      "Warsaw",
-      "Gdańsk",
-      "Wrocław"
-     ],
-     "context": "The Wieliczka Salt Mine lies about 13 km south-east of Kraków, Poland's capital until 1596, when the royal court moved to Warsaw. The mine was on UNESCO's first list of World Heritage Sites in 1978, and Kraków's old center joined it the same year."
-    },
-    "why": "Only the local name Wieliczka decided it. Now the city is Poland's old royal capital in the south, which the new capital, the Baltic port and Wrocław are not."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say something that marks the city: that it stands on the Vistula in the south of Poland and was for centuries the seat of Poland's kings. As told, only the local name Wieliczka decides it."
-  }
- },
  "f0649e825e": {
   "first": {
    "question": "Thirty statues, most of them saints, line Charles Bridge, begun in 1357, as crowds walk across it from Prague's Old Town to the Lesser Town on the opposite bank. Which river does the bridge cross?",
@@ -69,6 +33,89 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Prague is never placed. Say 'Prague, the capital of the Czech Republic', so that a reader who knows the Danube, the Elbe and the Vistula by country can use what he knows."
+  },
+  "check": {
+   "of": "7d6cb75b2a1c",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vltava",
+    "https://grokipedia.com/page/Vltava",
+    "https://en.wikipedia.org/wiki/Charles_Bridge"
+   ]
+  }
+ },
+ "88efdede4a": {
+  "first": {
+   "question": "Miners at Wieliczka dug salt for about 700 years. More than 100 m underground they carved a whole chapel out of rock salt, its floor, walls and pillars, and hung it with chandeliers of salt crystals. The mine lies a short ride from which Polish city?",
+   "answer": "Kraków",
+   "choices": [
+    "Kraków",
+    "Warsaw",
+    "Gdańsk",
+    "Wrocław"
+   ],
+   "context": "The Wieliczka Salt Mine lies about 13 km south-east of Kraków, Poland's capital until 1596, when the royal court moved to Warsaw. The mine was on UNESCO's first list of World Heritage Sites in 1978, and Kraków's old center joined it the same year."
+  },
+  "first_hash": "2a8b055ee2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2a8b055ee2",
+    "was": {
+     "question": "Miners at Wieliczka dug salt for about 700 years. More than 100 m underground they carved a whole chapel out of rock salt, its floor, walls and pillars, and hung it with chandeliers of salt crystals. The mine lies a short ride from which Polish city?",
+     "answer": "Kraków",
+     "choices": [
+      "Kraków",
+      "Warsaw",
+      "Gdańsk",
+      "Wrocław"
+     ],
+     "context": "The Wieliczka Salt Mine lies about 13 km south-east of Kraków, Poland's capital until 1596, when the royal court moved to Warsaw. The mine was on UNESCO's first list of World Heritage Sites in 1978, and Kraków's old center joined it the same year."
+    },
+    "why": "Only the local name Wieliczka decided it. Now the city is Poland's old royal capital in the south, which the new capital, the Baltic port and Wrocław are not."
+   },
+   {
+    "round": "p2",
+    "from": "bbbd8c2662",
+    "was": {
+     "question": "Miners dug salt for about 700 years at Wieliczka, in the south of Poland. More than 100 m underground they carved a whole chapel out of rock salt and hung it with chandeliers of salt crystals. The mine lies a short ride from Poland's old capital, a city on the Vistula River. Kings ruled from its castle for centuries, until one of them moved his court north to a new capital in 1596. Which city is the old capital?",
+     "answer": "Kraków",
+     "choices": [
+      "Kraków",
+      "Warsaw",
+      "Gdańsk",
+      "Wrocław"
+     ],
+     "context": "The mine lies about 13 km southeast of Kraków. Wawel Castle, where the kings lived, still stands above the river there, beside the cathedral where they were crowned and buried. King Sigismund III moved the court to Warsaw, which is Poland's capital today. Gdańsk is a seaport on the Baltic coast in the north, and Wrocław lies in the southwest, on another river, the Oder. The mine and the old center of Kraków both joined UNESCO's first list of World Heritage Sites in 1978."
+    },
+    "why": "the move took until 1609"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say something that marks the city: that it stands on the Vistula in the south of Poland and was for centuries the seat of Poland's kings. As told, only the local name Wieliczka decides it."
+  },
+  "check": {
+   "of": "06cd23703bb1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The king left with his court in March 1596, but the move went on until 1609, and Kraków stayed the lawful capital and the crowning place for long after (Radio Kraków). The new words are true on every account.",
+   "sources": [
+    "https://grokipedia.com/page/Kraków",
+    "https://en.wikipedia.org/wiki/Kraków",
+    "https://en.wikipedia.org/wiki/History_of_Warsaw",
+    "https://www.radiokrakow.pl/aktualnosci/krakow/mija-420-lat-od-przeniesienia-stolicy-z-krakowa-do-warszawy"
+   ],
+   "fix": [
+    [
+     "until one of them moved his court north to a new capital in 1596.",
+     "until one of them began to move his court north in 1596, to the city that is the capital today.",
+     "the move took until 1609"
+    ]
+   ]
   }
  }
 }

@@ -1,40 +1,4 @@
 {
- "55178c11e1": {
-  "first": {
-   "question": "Potters fire their kilns, leather workers stitch bags and shoes, and recyclers sort plastic gathered from across a great city in one of the largest informal settlements in the world, squeezed onto about 2 square km between the city's two main suburban railway lines. Its homes and some 15,000 one-room workshops grew up bit by bit, without a plan. Which neighborhood is it?",
-   "answer": "Dharavi",
-   "choices": [
-    "Dharavi",
-    "Kibera",
-    "Makoko",
-    "Orangi"
-   ],
-   "context": "Dharavi, in the middle of Mumbai, holds perhaps 700,000 to a million people, and estimates of its yearly trade run from hundreds of millions of dollars to more than a billion. Kibera, in Nairobi, has a single railway line through its center, Makoko in Lagos stands partly on poles over the water, and Orangi spreads over the north-west of Karachi."
-  },
-  "first_hash": "1c546adce1",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1c546adce1",
-    "was": {
-     "question": "Potters fire their kilns, leather workers stitch bags and shoes, and recyclers sort plastic gathered from across a great city in one of the largest informal settlements in the world, squeezed onto about 2 square km between the city's two main suburban railway lines. Its homes and some 15,000 one-room workshops grew up bit by bit, without a plan. Which neighborhood is it?",
-     "answer": "Dharavi",
-     "choices": [
-      "Dharavi",
-      "Kibera",
-      "Makoko",
-      "Orangi"
-     ],
-     "context": "Dharavi, in the middle of Mumbai, holds perhaps 700,000 to a million people, and estimates of its yearly trade run from hundreds of millions of dollars to more than a billion. Kibera, in Nairobi, has a single railway line through its center, Makoko in Lagos stands partly on poles over the water, and Orangi spreads over the north-west of Karachi."
-    },
-    "why": "Four settlements' names in three countries, and only the name decided. Dharavi is now told and placed, 'informal settlement' is explained, and the question asks how it came to lie in the middle. NEW KEY (and a new card sentence)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "'A great city' with no name, country or continent leaves Kibera and Orangi in the running. Say that it lies in the middle of Mumbai, on India's west coast; and say in a word that an informal settlement is homes built without title to the land."
-  }
- },
  "b38007d534": {
   "first": {
    "question": "Elevated trains circle the Loop, the business district at the heart of Chicago. Ernest Burgess, a sociologist at the University of Chicago, drew the city in 1925 as five zones in rings, with the Loop at the center and each ring spreading wider around it. In his model, where did the newest arrivals, many of them immigrants, make their homes?",
@@ -69,6 +33,87 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what made newcomers settle where they did: they were poor and wanted cheap rooms within a walk of work, and the oldest, most run-down houses stood among the factories that were pushing out from the center. The choices are only first, second, third and fourth, and the stem gives nothing to choose by."
+  },
+  "check": {
+   "of": "b1e62701f68f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://bpb-us-e2.wpmucdn.com/sites.middlebury.edu/dist/5/2393/files/2013/02/burgess.pdf",
+    "https://transportgeography.org/contents/chapter8/urban-land-use-transportation/burgess-land-use/"
+   ]
+  }
+ },
+ "55178c11e1": {
+  "first": {
+   "question": "Potters fire their kilns, leather workers stitch bags and shoes, and recyclers sort plastic gathered from across a great city in one of the largest informal settlements in the world, squeezed onto about 2 square km between the city's two main suburban railway lines. Its homes and some 15,000 one-room workshops grew up bit by bit, without a plan. Which neighborhood is it?",
+   "answer": "Dharavi",
+   "choices": [
+    "Dharavi",
+    "Kibera",
+    "Makoko",
+    "Orangi"
+   ],
+   "context": "Dharavi, in the middle of Mumbai, holds perhaps 700,000 to a million people, and estimates of its yearly trade run from hundreds of millions of dollars to more than a billion. Kibera, in Nairobi, has a single railway line through its center, Makoko in Lagos stands partly on poles over the water, and Orangi spreads over the north-west of Karachi."
+  },
+  "first_hash": "1c546adce1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1c546adce1",
+    "was": {
+     "question": "Potters fire their kilns, leather workers stitch bags and shoes, and recyclers sort plastic gathered from across a great city in one of the largest informal settlements in the world, squeezed onto about 2 square km between the city's two main suburban railway lines. Its homes and some 15,000 one-room workshops grew up bit by bit, without a plan. Which neighborhood is it?",
+     "answer": "Dharavi",
+     "choices": [
+      "Dharavi",
+      "Kibera",
+      "Makoko",
+      "Orangi"
+     ],
+     "context": "Dharavi, in the middle of Mumbai, holds perhaps 700,000 to a million people, and estimates of its yearly trade run from hundreds of millions of dollars to more than a billion. Kibera, in Nairobi, has a single railway line through its center, Makoko in Lagos stands partly on poles over the water, and Orangi spreads over the north-west of Karachi."
+    },
+    "why": "Four settlements' names in three countries, and only the name decided. Dharavi is now told and placed, 'informal settlement' is explained, and the question asks how it came to lie in the middle. NEW KEY (and a new card sentence)."
+   },
+   {
+    "round": "p2",
+    "from": "55178c11e1",
+    "was": {
+     "question": "In Dharavi, in the middle of Mumbai on India's west coast, potters fire their kilns, leather workers stitch bags, and recyclers sort the city's plastic in some 15,000 one-room workshops. It is one of the world's largest informal settlements: people built it bit by bit, without a plan, mostly on public land that they do not own. Its first potters and tanners came in the late 1800s, when the city's British rulers sent smoky and smelly trades out to a marsh. Today the towers of banks stand close by, on some of the most costly land in India. How did Dharavi come to have such rich neighbors?",
+     "answer": "It began at the edge, and Mumbai grew past it",
+     "choices": [
+      "It began at the edge, and Mumbai grew past it",
+      "Mumbai gave its people land beside the banks",
+      "Its people bought the land with their profits",
+      "It was put up for the men who built the towers"
+     ],
+     "context": "The marsh lay well outside the busy part of the old city, at the southern end of its long peninsula. As Mumbai spread north, Dharavi was drawn into the middle, between the two main lines of its suburban railway, and at last a business district of banks went up on the marshes nearby. Perhaps 700,000 to a million people live in Dharavi now, and estimates of its yearly trade run from hundreds of millions of dollars to more than a billion."
+    },
+    "why": "the city lay south, not the marsh"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'A great city' with no name, country or continent leaves Kibera and Orangi in the running. Say that it lies in the middle of Mumbai, on India's west coast; and say in a word that an informal settlement is homes built without title to the land."
+  },
+  "check": {
+   "of": "36ac2d6766cb",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'At the southern end of its long peninsula' can be read as the place of the marsh, which lay to the north.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dharavi",
+    "https://grokipedia.com/page/Dharavi",
+    "https://blog.realestate.cornell.edu/2018/03/20/dharavi"
+   ],
+   "fix": [
+    [
+     "The marsh lay well outside the busy part of the old city, at the southern end of its long peninsula.",
+     "The marsh lay well outside the busy part of the old city, which filled the southern end of a long peninsula.",
+     "the city lay south, not the marsh"
+    ]
+   ]
   }
  },
  "502184feff": {
@@ -100,11 +145,50 @@
      "context": "Tysons, in Fairfax County, Virginia, stands where the Beltway crosses Routes 7 and 123, and its first big mall, Tysons Corner Center, opened in 1968. Joel Garreau's book Edge City (1991) named such places, most of them grown up near highway crossings far from the old downtown, with more jobs than bedrooms. Reston, in Virginia, and Bethesda and Silver Spring, in Maryland, are other unincorporated places in the Washington suburbs."
     },
     "why": "Four suburbs' names that only a Washington reader knows. Tysons is now told, with what an edge city is, and the question asks what made it. NEW KEY (and a changed card sentence)."
+   },
+   {
+    "round": "p2",
+    "from": "502184feff",
+    "was": {
+     "question": "Joel Garreau, a newspaper reporter, saw that many American cities had grown new downtowns, full of offices and stores, miles away from the old ones. In a book of 1991 he named them edge cities, and his classic example was Tysons, on high ground in northern Virginia about 11 miles west of downtown Washington, D.C. In the 1950s Tysons was a quiet country corner with a few small stores and a fruit stand. By 1991 it had office towers and two big malls, though no subway reached it until 2014 and it has no city government of its own. What turned it into a center of business?",
+     "answer": "Big highways that met there",
+     "choices": [
+      "Big highways that met there",
+      "A subway line from Washington",
+      "A new port on the Potomac River",
+      "A law that made it a city"
+     ],
+     "context": "In the early 1960s the Capital Beltway, the highway that rings Washington, crossed two older roads at Tysons, Routes 7 and 123, and the road to the new Dulles Airport ended close by. Drivers could now reach the spot from every side. A great mall opened there in 1968, and offices followed. Garreau found that most edge cities had grown up near highway crossings, with more jobs than bedrooms: about 115,000 people work in Tysons, and only about 26,000 live there."
+    },
+    "why": "more people live there now"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Four suburbs' names that only a Washington reader knows, and the state is never given. Say that it lies in northern Virginia, which rules out the two in Maryland, and give a hook for the name, such as the family whose store stood at the corner."
+  },
+  "check": {
+   "of": "3baa31f555a1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The 26,000 is the census of 2020. Wikipedia gives 28,936 for 2024, and a local paper of September 2026, quoting the Tysons Community Alliance, about 32,000. The card's sentence is not quoted in `teaches`.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tysons,_Virginia",
+    "https://www.ffxnow.com/2026/09/23/tysons-nearly-doubles-population-since-2010-as-more-housing-comes-online/"
+   ],
+   "fix": [
+    [
+     "and only about 26,000 live there.",
+     "and only about 30,000 live there.",
+     "more people live there now"
+    ],
+    [
+     "card: but homes to only about 26,000,",
+     "but homes to only about 30,000,",
+     "more people live there now"
+    ]
+   ]
   }
  }
 }

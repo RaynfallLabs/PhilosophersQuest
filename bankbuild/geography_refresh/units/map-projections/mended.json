@@ -1,76 +1,4 @@
 {
- "db9bad203f": {
-  "first": {
-   "question": "The North Pole lies on shifting sea ice in the middle of the Arctic Ocean, at the one spot on Earth where every direction is south. Where does a Mercator map of the world draw it?",
-   "answer": "Nowhere: it is infinitely far up",
-   "choices": [
-    "Nowhere: it is infinitely far up",
-    "At one point in the middle of the top",
-    "As a line along the whole top edge",
-    "As a small circle near the top edge"
-   ],
-   "context": "Mercator's stretch grows without limit toward the poles, so the pole itself would lie infinitely far off the top, and every Mercator map is cut off short of it. The top edge of a printed Mercator map is a line of latitude where the mapmaker stopped, not the pole. The Robinson and the Winkel tripel do stretch the pole into a line."
-  },
-  "first_hash": "33e993ba7a",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "33e993ba7a",
-    "was": {
-     "question": "The North Pole lies on shifting sea ice in the middle of the Arctic Ocean, at the one spot on Earth where every direction is south. Where does a Mercator map of the world draw it?",
-     "answer": "Nowhere: it is infinitely far up",
-     "choices": [
-      "Nowhere: it is infinitely far up",
-      "At one point in the middle of the top",
-      "As a line along the whole top edge",
-      "As a small circle near the top edge"
-     ],
-     "context": "Mercator's stretch grows without limit toward the poles, so the pole itself would lie infinitely far off the top, and every Mercator map is cut off short of it. The top edge of a printed Mercator map is a line of latitude where the mapmaker stopped, not the pole. The Robinson and the Winkel tripel do stretch the pole into a line."
-    },
-    "why": "The stem said nothing of how the map is made, so a line along the top edge fitted: it now tells how the map stretches the land both ways, and how fast, toward the pole."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem says nothing of how the map is made, and a line along the whole top edge fits what it says. Say that Mercator drew the meridians as straight lines that never meet, and that the farther a place is from the equator the more his map stretches it, without end, toward the pole."
-  }
- },
- "ffbb30a779": {
-  "first": {
-   "question": "Africa is larger than the United States, China and India put together, and the equator crosses it near its middle. On the Gall-Peters world map, how does the outline of Africa compare with its outline on a globe?",
-   "answer": "Stretched tall and narrow",
-   "choices": [
-    "Stretched tall and narrow",
-    "Squashed short and wide",
-    "Shrunk, but true in shape",
-    "Just as it is on a globe"
-   ],
-   "context": "The Gall-Peters keeps every land at its true size, but near the equator it stretches lands north to south and squeezes them east to west, so Africa looks long and narrow. Near the poles the stretch turns the other way, and Greenland looks wide and flat."
-  },
-  "first_hash": "3f0f9e5b32",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "3f0f9e5b32",
-    "was": {
-     "question": "Africa is larger than the United States, China and India put together, and the equator crosses it near its middle. On the Gall-Peters world map, how does the outline of Africa compare with its outline on a globe?",
-     "answer": "Stretched tall and narrow",
-     "choices": [
-      "Stretched tall and narrow",
-      "Squashed short and wide",
-      "Shrunk, but true in shape",
-      "Just as it is on a globe"
-     ],
-     "context": "The Gall-Peters keeps every land at its true size, but near the equator it stretches lands north to south and squeezes them east to west, so Africa looks long and narrow. Near the poles the stretch turns the other way, and Greenland looks wide and flat."
-    },
-    "why": "The map was named as if the kid knew it, and shrunk or squashed could not be ruled out: the stem now tells what the map is for and how it is drawn. It leaves the map unnamed, since a sibling keys what the Gall-Peters shows truly."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what the map is for: 'The Gall-Peters map shows every land at its true size beside the others, and pays for it in shape.' As told, the name is used as if I knew it, and 'shrunk' or 'squashed' cannot be ruled out."
-  }
- },
  "efb3c4ea27": {
   "first": {
    "question": "National Geographic drew its world maps on the Robinson projection from 1988, then switched to the Winkel tripel in 1998. What do both projections do to the sizes and shapes of the lands?",
@@ -105,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that no flat map of the round Earth can keep both sizes and shapes true, that some maps keep one and badly spoil the other, and that the magazine wanted a map with no great error anywhere. The answer should say 'both bent, but only a little'."
+  },
+  "check": {
+   "of": "d84471c1423f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Winkel_tripel_projection",
+    "https://en.wikipedia.org/wiki/Robinson_projection"
+   ]
   }
  },
  "79a9815017": {
@@ -141,6 +79,162 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Nothing in the stem leads to the layout, so all four choices are guesses. Say what Fuller was after: he made his cuts through the oceans so that no continent was split, and set the triangles round the Arctic, where the great lands come closest together."
+  },
+  "check": {
+   "of": "c030826e10fb",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dymaxion_map",
+    "https://grokipedia.com/page/Dymaxion_map"
+   ]
+  }
+ },
+ "c39567e77f": {
+  "first": {
+   "question": "The North Pole lies on shifting sea ice in the middle of the Arctic Ocean, at the one spot on Earth where every direction is south. Where does a Mercator map of the world draw it?",
+   "answer": "Nowhere: it is infinitely far up",
+   "choices": [
+    "Nowhere: it is infinitely far up",
+    "At one point in the middle of the top",
+    "As a line along the whole top edge",
+    "As a small circle near the top edge"
+   ],
+   "context": "Mercator's stretch grows without limit toward the poles, so the pole itself would lie infinitely far off the top, and every Mercator map is cut off short of it. The top edge of a printed Mercator map is a line of latitude where the mapmaker stopped, not the pole. The Robinson and the Winkel tripel do stretch the pole into a line."
+  },
+  "first_hash": "33e993ba7a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "33e993ba7a",
+    "was": {
+     "question": "The North Pole lies on shifting sea ice in the middle of the Arctic Ocean, at the one spot on Earth where every direction is south. Where does a Mercator map of the world draw it?",
+     "answer": "Nowhere: it is infinitely far up",
+     "choices": [
+      "Nowhere: it is infinitely far up",
+      "At one point in the middle of the top",
+      "As a line along the whole top edge",
+      "As a small circle near the top edge"
+     ],
+     "context": "Mercator's stretch grows without limit toward the poles, so the pole itself would lie infinitely far off the top, and every Mercator map is cut off short of it. The top edge of a printed Mercator map is a line of latitude where the mapmaker stopped, not the pole. The Robinson and the Winkel tripel do stretch the pole into a line."
+    },
+    "why": "The stem said nothing of how the map is made, so a line along the top edge fitted: it now tells how the map stretches the land both ways, and how fast, toward the pole."
+   },
+   {
+    "round": "p2",
+    "from": "db9bad203f",
+    "was": {
+     "question": "The North Pole is a single spot in the middle of the Arctic Ocean, where all the meridians, the north-south lines of a globe, come together. On the world map that Gerardus Mercator made in 1569 those lines stand straight and side by side and never meet. So the farther north a land lies, the wider his map spreads it, and the map lengthens it from south to north by just as much. A hundred miles from the pole, everything is drawn about 40 times too large each way. One mile from the pole it is about 4,000 times, and the figure keeps growing without limit. Where does a Mercator map put the pole itself?",
+     "answer": "Nowhere: it is infinitely far up",
+     "choices": [
+      "Nowhere: it is infinitely far up",
+      "At one point in the middle of the top",
+      "As a line along the whole top edge",
+      "As a small circle near the top edge"
+     ],
+     "context": "Each mile nearer the pole takes up more paper than the mile before, so no sheet could ever be tall enough to reach it. Mercator knew this. He wrote on his map that it could not be carried as far as the pole, and he drew the lands around the pole on a small extra map of another kind, set into the same sheet. The top edge of a printed Mercator map is only the line where the mapmaker chose to stop. Some other world maps do stretch the pole into a line."
+    },
+    "why": "his map stops short"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says nothing of how the map is made, and a line along the whole top edge fits what it says. Say that Mercator drew the meridians as straight lines that never meet, and that the farther a place is from the equator the more his map stretches it, without end, toward the pole."
+  },
+  "check": {
+   "of": "3cbbd2e282c3",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Mercator's own map of 1569 stops at about 80 degrees north, near 700 miles short of the pole, so nothing on it is drawn a hundred miles or one mile from the pole. 'Would be' puts it right. The figures (40 and 4,000 times) are right.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mercator_1569_world_map",
+    "https://en.wikipedia.org/wiki/Mercator_projection"
+   ],
+   "fix": [
+    [
+     "everything is drawn about 40 times too large each way.",
+     "everything would be drawn about 40 times too large each way.",
+     "his map stops short"
+    ],
+    [
+     "One mile from the pole it is about 4,000 times,",
+     "One mile from the pole it would be about 4,000 times,",
+     "his map stops short"
+    ]
+   ]
+  }
+ },
+ "a712bbcaf7": {
+  "first": {
+   "question": "Africa is larger than the United States, China and India put together, and the equator crosses it near its middle. On the Gall-Peters world map, how does the outline of Africa compare with its outline on a globe?",
+   "answer": "Stretched tall and narrow",
+   "choices": [
+    "Stretched tall and narrow",
+    "Squashed short and wide",
+    "Shrunk, but true in shape",
+    "Just as it is on a globe"
+   ],
+   "context": "The Gall-Peters keeps every land at its true size, but near the equator it stretches lands north to south and squeezes them east to west, so Africa looks long and narrow. Near the poles the stretch turns the other way, and Greenland looks wide and flat."
+  },
+  "first_hash": "3f0f9e5b32",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3f0f9e5b32",
+    "was": {
+     "question": "Africa is larger than the United States, China and India put together, and the equator crosses it near its middle. On the Gall-Peters world map, how does the outline of Africa compare with its outline on a globe?",
+     "answer": "Stretched tall and narrow",
+     "choices": [
+      "Stretched tall and narrow",
+      "Squashed short and wide",
+      "Shrunk, but true in shape",
+      "Just as it is on a globe"
+     ],
+     "context": "The Gall-Peters keeps every land at its true size, but near the equator it stretches lands north to south and squeezes them east to west, so Africa looks long and narrow. Near the poles the stretch turns the other way, and Greenland looks wide and flat."
+    },
+    "why": "The map was named as if the kid knew it, and shrunk or squashed could not be ruled out: the stem now tells what the map is for and how it is drawn. It leaves the map unnamed, since a sibling keys what the Gall-Peters shows truly."
+   },
+   {
+    "round": "p2",
+    "from": "ffbb30a779",
+    "was": {
+     "question": "Boston's public schools sent many of their classrooms a second world map in 2017, and left the usual one in place so that students could compare the two. The new map is made to show every land at its true size beside the others. It is a flat rectangle, so its meridians, the north-south lines, are evenly spaced, though on a globe they spread widest apart at the equator and close up toward the poles. At the equator, then, the map sets them too close together. Where it squeezes a land one way, it has to draw it out the other way to keep its size true. The equator crosses Africa near its middle. How does Africa's outline look on this map, beside its outline on a globe?",
+     "answer": "Stretched tall and narrow",
+     "choices": [
+      "Stretched tall and narrow",
+      "Squashed short and wide",
+      "Shrunk, but true in shape",
+      "Just as it is on a globe"
+     ],
+     "context": "Near the equator the map squeezes lands from east to west and draws them out from north to south, so Africa hangs long and thin. Near the poles it does the opposite, and Greenland looks wide and flat. No flat map can keep both the sizes and the shapes of all the lands. The usual map in the classrooms, Mercator's, makes Africa look far too small beside Greenland."
+    },
+    "why": "globe's are evenly spaced too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the map is for: 'The Gall-Peters map shows every land at its true size beside the others, and pays for it in shape.' As told, the name is used as if I knew it, and 'shrunk' or 'squashed' cannot be ruled out."
+  },
+  "check": {
+   "of": "fe2cc0c68b3f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Evenly spaced' does not say what is meant: at any one latitude the meridians of a globe are evenly spaced too. What matters is that on this map they do not draw together toward the poles. The Boston comparison is borne out (KPBS: the Mercator maps were not removed; CBC, as a search extract: students were to look at both and compare).",
+   "sources": [
+    "https://www.kpbs.org/news/2017/03/21/boston-students-get-a-glimpse-of-a-whole-new",
+    "https://www.cbc.ca/radio/asithappens/as-it-happens-tuesday-edition-1.4034374/a-whole-new-world-why-boston-public-schools-are-adopting-a-different-map-1.4034379",
+    "https://en.wikipedia.org/wiki/Gall%E2%80%93Peters_projection"
+   ],
+   "fix": [
+    [
+     "It is a flat rectangle, so its meridians, the north-south lines, are evenly spaced, though on a globe they spread widest apart at the equator and close up toward the poles.",
+     "It is a flat rectangle, and its meridians, the north-south lines, stay the same distance apart from top to bottom. On a globe they spread widest apart at the equator and close up toward the poles.",
+     "globe's are evenly spaced too"
+    ]
+   ]
   }
  }
 }

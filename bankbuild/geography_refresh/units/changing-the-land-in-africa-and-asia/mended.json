@@ -28,11 +28,45 @@
      "context": "Chongqing stands on steep hills where the Jialing River joins the Yangtze, and at Liziba station its monorail passes through the sixth to eighth floors of a 19-story building. Wuhan, where the Han River meets the Yangtze, lies downstream of the dam, out of the lake's reach."
     },
     "why": "Thin: the stem never said the Yangtze is in China. Placed the river, and said which way the lake backs up, which rules out the two cities below the dam."
+   },
+   {
+    "round": "p2",
+    "from": "376ee58e51",
+    "was": {
+     "question": "The Yangtze, China's longest river, flows east out of the hills and down to the sea. A great dam across it, finished in 2006, turns the river's power into electricity and holds back its floods. Its lake drowned all or part of 13 cities, 140 towns and 1,350 villages, and more than a million people had to move. The lake backs up about 660 km, away from the sea, to a big city of steep hills, where a monorail train runs through the middle of an apartment block. Which city is it?",
+     "answer": "Chongqing",
+     "choices": [
+      "Chongqing",
+      "Wuhan",
+      "Chengdu",
+      "Nanjing"
+     ],
+     "context": "Chongqing is nicknamed the Mountain City. It climbs the steep hills where the Jialing River joins the Yangtze, and at Liziba station its monorail passes through the sixth to eighth floors of a 19-story building. Wuhan and Nanjing also stand on the Yangtze, but below the dam, on the side toward the sea, so the lake does not reach them."
+    },
+    "why": "Chengdu was left unanswered"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem never says that the Yangtze is in China: 'A great dam across the Yangtze, China's longest river' is enough."
+  },
+  "check": {
+   "of": "93751d6ce0c2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "True. The context answers Wuhan and Nanjing but says nothing of Chengdu, the third wrong choice.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Liziba_station",
+    "https://en.wikipedia.org/wiki/Yangtze"
+   ],
+   "fix": [
+    [
+     "so the lake does not reach them.",
+     "so the lake does not reach them. Chengdu lies on a broad plain, well away from the Yangtze.",
+     "Chengdu was left unanswered"
+    ]
+   ]
   }
  },
  "d704414d9b": {
@@ -64,11 +98,46 @@
      "context": "Dredgers brought about 94 million cubic meters of sand from the bed of the Persian Gulf (Arabian Gulf), some 6 nautical miles out, and sprayed it into shape in arcs, a method called rainbowing. More than 7 million metric tons of rock built the breakwater, and no concrete or steel went into the island itself."
     },
     "why": "Gap: desert sand fitted as well as sea sand. Told what the island was built of and asked why the desert's sand would not do. KEY CHANGED."
+   },
+   {
+    "round": "p2",
+    "from": "d704414d9b",
+    "was": {
+     "question": "Dubai stands on the coast at the edge of a sandy desert, where the wind has rolled the grains against one another for ages. Yet when builders began the Palm Jumeirah in 2001, an island in the shape of a giant palm tree, they left the desert's sand where it lay. Ships sucked sand from the bottom of the sea, miles offshore, then carried it in and sprayed it into place. Why did the builders not use the desert's sand?",
+     "answer": "Its smooth, round grains would not hold together in water",
+     "choices": [
+      "Its smooth, round grains would not hold together in water",
+      "Its rough, sharp grains would have worn out the ships",
+      "Its salty grains would have harmed the fish in the sea",
+      "Its dunes lay too far inland to be brought to the coast"
+     ],
+     "context": "Grains that the wind has blown about for ages are worn round and smooth, and engineers say that they do not bind well. Ali Mansour, who worked on the island, said that desert sand turns to liquid once it is in the water. The sand from the sea floor was packed down by shaking it, and a breakwater of rock about 11 km long shields the island from the waves. No concrete or steel went into the island itself."
+    },
+    "why": "the report said it, not engineers"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that wind-blown desert grains are too smooth and fine to pack firm in water, or that ships worked offshore day and night, spraying the island into place; without either, sand trucked from the desert is the likelier guess."
+  },
+  "check": {
+   "of": "c3c6c8813344",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The key holds: a 2014 United Nations (UNEP) report says that most desert sand cannot be used for making new land, for the wind forms round grains that do not bind well, and a director of the works said that desert sand turns liquid in water. But the line about binding is the report's, not the engineers'. Other accounts add that desert sand is too fine, which no wrong choice says.",
+   "sources": [
+    "https://coastalcare.org/?p=16376",
+    "https://www.iflscience.com/the-palm-jumeirah-is-the-worlds-largest-archipelago-of-artificial-islands-72992",
+    "https://grokipedia.com/page/Palm_Jumeirah"
+   ],
+   "fix": [
+    [
+     "and engineers say that they do not bind well.",
+     "and a United Nations report says that they do not bind well.",
+     "the report said it, not engineers"
+    ]
+   ]
   }
  }
 }

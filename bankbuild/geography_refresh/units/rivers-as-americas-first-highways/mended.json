@@ -33,9 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that a strip along the Great Lakes drains the other way, out through the St. Lawrence. Without it the stem's own bounds, the Alleghenies to the Rockies, take in Cleveland."
+  },
+  "check": {
+   "of": "3c2d5603ae6e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mississippi_River"
+   ]
   }
  },
- "aca44a4d9d": {
+ "ae92b8e02d": {
   "first": {
    "question": "Steamboats from St. Louis fought their way up the Missouri, usually counted the longest river in the United States, for about two months and more than 2,000 miles. They could go no farther than a landing in Montana about 40 miles below a stretch of five waterfalls, where miners bound for the gold camps came ashore. The town that grew at the landing is often called the world's innermost port. Which town is it?",
    "answer": "Fort Benton",
@@ -64,14 +73,47 @@
      "context": "Fort Benton, nicknamed the Birthplace of Montana, was the head of navigation on the Missouri, the farthest point the steamboats could reach, until railroads took its trade about 1890. The city of Great Falls grew up beside the falls from 1883, Helena began as a gold camp in 1864, and Fort Peck lies far downstream in north-east Montana. The Missouri's nickname, the Big Muddy, comes from the silt it carries."
     },
     "why": "Key changed: the town is told and the reader works out from the river's sudden drop what stopped the boats."
+   },
+   {
+    "round": "p2",
+    "from": "aca44a4d9d",
+    "was": {
+     "question": "Fort Benton, Montana, is a small town on the Missouri River, yet it is often called the world's innermost port. From 1860, steamboats out of St. Louis fought the current for about two months and more than 2,000 miles to reach it. Miners got off there with a long way still to go, by stagecoach or wagon, to the gold camps in the mountains. The river came down from those same mountains, and no railroad reached the town until 1887. But about 40 miles farther on, the river dropped more than 600 feet in about ten miles. Why did the boats stop at Fort Benton?",
+     "answer": "Waterfalls blocked the river ahead",
+     "choices": [
+      "Waterfalls blocked the river ahead",
+      "A railroad took over the freight there",
+      "The gold camps lay right beside the town",
+      "The river began at springs just above it"
+     ],
+     "context": "The Missouri tumbles over five waterfalls in that short stretch, and the city beside them is named Great Falls. Fort Benton, below them, became the place where people and goods bound for the mines changed from boat to wagon. The river itself begins far beyond the falls, where three streams meet in the mountains. When railroads came in the 1880s, they took the freight, and the boats' trade was over by about 1890."
+    },
+    "why": "'stop' also means 'cease'"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Fort Peck, also on the Missouri in Montana, fits all that an 8th grader can check, and only the local name decides. Give the name a hook (the town is named for Thomas Hart Benton, the senator from Missouri who pressed for settling the West), or ask instead what stopped the boats there."
+  },
+  "check": {
+   "of": "48eeaa8c8972",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The last sentence can be read two ways. 'Why did the boats stop at Fort Benton?' also asks why they stopped coming, and then the wrong choice 'A railroad took over the freight there' is true: the context itself says that the railroads of the 1880s took the freight and ended the boats' trade. Ask where the trip ended and only the waterfalls answer. The facts are right (five falls, 612 feet in about 10 miles, about 40 miles above the town; first steamboats in 1860; railroad in September 1887).",
+   "sources": [
+    "https://grokipedia.com/page/Fort_Benton,_Montana",
+    "https://en.wikipedia.org/wiki/Great_Falls_(Missouri_River)"
+   ],
+   "fix": [
+    [
+     "Why did the boats stop at Fort Benton?",
+     "Why did the boats unload at Fort Benton and not farther up the river?",
+     "'stop' also means 'cease'"
+    ]
+   ]
   }
  },
- "b0139c3336": {
+ "56d9adaa17": {
   "first": {
    "question": "Minneapolis was known as the Flour Milling Capital of the World from about 1880 to 1930, and its Mill City Museum is built into the ruins of what was once the world's largest flour mill. Its mills ran on the power of the only major natural waterfall on the whole Mississippi, at the edge of downtown. What is the waterfall called?",
    "answer": "St. Anthony Falls",
@@ -100,11 +142,47 @@
      "context": "Father Louis Hennepin, a French missionary, named the falls in 1680 for his patron saint, Anthony of Padua; the Dakota call them Owámniyomni. In the steamboat days boats stopped a short way downriver, and since 2015 the lock beside the falls has been closed to keep invasive carp from swimming upstream. Minnehaha Falls, made famous by Longfellow's Song of Hiawatha, drops 53 feet on a creek in Minneapolis, close to the Mississippi."
     },
     "why": "Key changed: the falls are named and the rescue of 1869 is told, so the reader works out what the towns stood to lose."
+   },
+   {
+    "round": "p2",
+    "from": "b0139c3336",
+    "was": {
+     "question": "St. Anthony Falls is the only major natural waterfall on the whole Mississippi, and in 1869 two young towns, Minneapolis and St. Anthony, faced each other across it. That October, men digging a tunnel under the riverbed let the river break in, and the ground beneath the falls began to wash away. Bakers left their ovens and storekeepers their shops to throw timber and stones into the hole, for fear that the falls would crumble into a long stretch of rapids. Sawmills and flour mills lined the banks there. Boats from downriver came only as far as St. Paul, below the falls. Why did the towns need the falls so badly?",
+     "answer": "The plunge of the water ran the mills' machines",
+     "choices": [
+      "The plunge of the water ran the mills' machines",
+      "The falls lifted boats up the river to the mills",
+      "The falls held floods back from the mills",
+      "The falls gave the mills clean water for washing"
+     ],
+     "context": "Water that falls a long way at one spot can turn a mill's wheels. Rapids carry just as much water, but they spread the drop over a long slope. The falls were no help to boats, which had to stop below them, and no waterfall can hold back a flood. Army engineers finished a wall beneath the falls in 1876 to save them, and from about 1880 Minneapolis was called the Flour Milling Capital of the World. A French missionary, Father Louis Hennepin, named the falls in 1680 for Anthony of Padua, his patron saint, and the Dakota call them Owámniyomni."
+    },
+    "why": "some reached Minneapolis's own landing"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "All four are falls in Minnesota whose names no class outside the state teaches, and the one better-known name, Minnehaha, is the wrong one, so the reader can only guess. Name St. Anthony Falls in the stem and ask why the flour mills gathered in Minneapolis, or what drove their machines."
+  },
+  "check": {
+   "of": "b004c03d42cd",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "St. Paul was the usual end of the trip, not the only one: a memorial of the Minnesota legislature of February 1858 says that 52 steamboats landed at St. Anthony and Minneapolis in the season before, just below the falls.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saint_Anthony_Falls",
+    "https://en.wikipedia.org/wiki/Eastman_tunnel",
+    "https://www.revisor.mn.gov/laws/1858/0/General+Laws/Memorial/21/",
+    "https://mnopedia.org/event/st-anthony-falls-tunnel-collapse-october-5-1869"
+   ],
+   "fix": [
+    [
+     "Boats from downriver came only as far as St. Paul, below the falls.",
+     "Most boats from downriver went no farther than St. Paul, below the falls.",
+     "some reached Minneapolis's own landing"
+    ]
+   ]
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "0773eea15e": {
+ "13bd93b56d": {
   "first": {
    "question": "The Sherpa, famous as guides on the world's highest peaks, take their name from Tibetan words for 'east' and 'people'. Their homeland is a high region of north-eastern Nepal below Mount Everest, whose chief town, Namche Bazaar, about 3,440 m up, holds a market every Saturday. What is this region called?",
    "answer": "Khumbu",
@@ -28,11 +28,45 @@
      "context": "The Khumbu, on the southern flanks of Mount Everest, is the ancestral homeland of the Sherpa, whose forebears came over the mountains from Kham, in eastern Tibet; most Sherpa follow Tibetan Buddhism. Visitors often call any Himalayan guide a sherpa, but the Sherpa are a people. Mustang, where the old kingdom of Lo lies, borders Tibet in north-central Nepal, Dolpo lies in the remote west, and Langtang lies just north of the Kathmandu Valley."
     },
     "why": "Only a local name (Khumbu among four high districts of Nepal) decided: the stem now names the Khumbu and says that it is on Everest's southern side, and asks what land just north of the Himalaya the Sherpa's stories say they came from. KEY CHANGED from Khumbu to Tibet."
+   },
+   {
+    "round": "p2",
+    "from": "0773eea15e",
+    "was": {
+     "question": "The Sherpa, famous as guides on Mount Everest, live in the Khumbu, a high region of Nepal on the southern side of the mountain. Most people in Nepal are Hindus, but most Sherpa are Buddhists. Their own old stories say that their ancestors came from somewhere else: some centuries ago they lived in the land just north of the Himalaya, and they crossed the high passes to settle below Everest. From which land did they come?",
+     "answer": "Tibet",
+     "choices": [
+      "Tibet",
+      "Bhutan",
+      "India",
+      "Burma (Myanmar)"
+     ],
+     "context": "The stories tell of clans that left Kham, in the east of Tibet, and came south over the mountains into the Khumbu; scholars give different dates for the journey. The name Sherpa joins Tibetan words for 'east' and 'people', perhaps because the clans came from the east of Tibet. Tibet is now a region of China. Most of India lies south of the Himalaya, Bhutan lies on the southern side of the range, east of Nepal, and Burma lies farther off to the southeast."
+    },
+    "why": "most live elsewhere today"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "All four choices are high districts of Nepal and only the local name decides. Give a hook to it, such as the great icefall on Everest's usual climbing route that bears the region's name, or ask what the Sherpa homeland is known for and give Khumbu in the stem."
+  },
+  "check": {
+   "of": "a9c0d91c10dc",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "'The Sherpa ... live in the Khumbu' tells one valley of the whole people. The Khumbu is their best-known homeland, but Nepal alone counts some 290,000 Sherpa, most of them in other districts (Solu, Taplejung, Dolakha, Kathmandu and more), and others live in India and Bhutan. The key, the journey from Tibet credited to their own old stories, and 'scholars give different dates' all hold.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sherpa_people",
+    "https://en.wikipedia.org/wiki/Khumbu",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4633682"
+   ],
+   "fix": [
+    [
+     "Mount Everest, live in the Khumbu,",
+     "Mount Everest, have long lived in the Khumbu,",
+     "most live elsewhere today"
+    ]
+   ]
   }
  }
 }

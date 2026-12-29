@@ -1,40 +1,4 @@
 {
- "d71a37e50b": {
-  "first": {
-   "question": "Japan, an archipelago of more than 14,000 islands with some 120 million people, and Iceland, a land of glaciers and lava fields with about 400,000, lie at opposite ends of Eurasia. Political geographers often give the two as the classic examples of one kind of country. Which kind?",
-   "answer": "A nation-state",
-   "choices": [
-    "A nation-state",
-    "A multinational state",
-    "A federal state",
-    "A buffer state"
-   ],
-   "context": "A nation-state is a country whose people very nearly form one nation, and about 97 in every 100 people in Japan are ethnic Japanese, with Japanese the first language of nearly all, beside the Ainu of Hokkaido and the Ryukyuans of Okinawa, peoples of their own. A multinational state, such as Belgium, holds several nations; Japan is a unitary state, not a federal one, and its 47 prefectures are not states; a buffer state lies between two rival great powers."
-  },
-  "first_hash": "e67f03fcab",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "e67f03fcab",
-    "was": {
-     "question": "Japan, an archipelago of more than 14,000 islands with some 120 million people, and Iceland, a land of glaciers and lava fields with about 400,000, lie at opposite ends of Eurasia. Political geographers often give the two as the classic examples of one kind of country. Which kind?",
-     "answer": "A nation-state",
-     "choices": [
-      "A nation-state",
-      "A multinational state",
-      "A federal state",
-      "A buffer state"
-     ],
-     "context": "A nation-state is a country whose people very nearly form one nation, and about 97 in every 100 people in Japan are ethnic Japanese, with Japanese the first language of nearly all, beside the Ainu of Hokkaido and the Ryukyuans of Okinawa, peoples of their own. A multinational state, such as Belgium, holds several nations; Japan is a unitary state, not a federal one, and its 47 prefectures are not states; a buffer state lies between two rival great powers."
-    },
-    "why": "KEY CHANGED. The stem told of islands and lava and never said what the two countries have in common: it now explains the two words and asks what they mean when joined."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem tells of islands, lava and numbers, none of which bears on the answer, and nothing in it rules out a federal or a multinational state. Say what they share: 'In each, nearly all the people speak one language, share one past and think of themselves as one people.'"
-  }
- },
  "97061272e6": {
   "first": {
    "question": "Each March, Kurds light bonfires and leap across the flames to welcome Newroz, their New Year. Some 30 to 45 million Kurds share a language and a long history in the mountains of Kurdistan, and the Kurdistan Region's parliament is based in the city of Erbil. How do political geographers describe the Kurds?",
@@ -69,42 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Place the homeland and say what the Region is: 'Their mountains are divided among Turkey, Iran, Iraq and Syria, and the Kurdistan Region, with its parliament in Erbil, is a self-governing part of Iraq.' As told, a people with a parliament and a Kurdistan of its own fits 'A nation whose state is the Kurdistan Region'."
-  }
- },
- "0a0642d024": {
-  "first": {
-   "question": "Nigeria's government moved in 1991 from Lagos, the crowded port that had long been its capital, to Abuja, a new city rising beneath Aso Rock, a granite monolith some 400 m high. Its leaders had chosen the site in 1976, after a committee led by a judge weighed places across the country. What made Abuja's site the choice?",
-   "answer": "Near the middle, neutral ground among its largest peoples",
-   "choices": [
-    "Near the middle, neutral ground among its largest peoples",
-    "At the meeting of the Niger and the Benue, its great rivers",
-    "Beside the oil fields of the Niger Delta, its chief wealth",
-    "In the northern heartland of the Hausa, its largest people"
-   ],
-   "context": "Abuja lies near the geographic middle of Nigeria, a land of more than 250 peoples, on ground seen as neutral among the three largest: the Hausa-Fulani of the north, the Yoruba of the south-west and the Igbo of the south-east. Lokoja, where the Niger and the Benue meet, lies about 165 km to the south-west, and the oil of the Niger Delta lies far to the south."
   },
-  "first_hash": "703eaf9a49",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "703eaf9a49",
-    "was": {
-     "question": "Nigeria's government moved in 1991 from Lagos, the crowded port that had long been its capital, to Abuja, a new city rising beneath Aso Rock, a granite monolith some 400 m high. Its leaders had chosen the site in 1976, after a committee led by a judge weighed places across the country. What made Abuja's site the choice?",
-     "answer": "Near the middle, neutral ground among its largest peoples",
-     "choices": [
-      "Near the middle, neutral ground among its largest peoples",
-      "At the meeting of the Niger and the Benue, its great rivers",
-      "Beside the oil fields of the Niger Delta, its chief wealth",
-      "In the northern heartland of the Hausa, its largest people"
-     ],
-     "context": "Abuja lies near the geographic middle of Nigeria, a land of more than 250 peoples, on ground seen as neutral among the three largest: the Hausa-Fulani of the north, the Yoruba of the south-west and the Igbo of the south-east. Lokoja, where the Niger and the Benue meet, lies about 165 km to the south-west, and the oil of the Niger Delta lies far to the south."
-    },
-    "why": "The stem said neither where Abuja is nor what divided the country: it now places the three big peoples, tells of the civil war, and says that small peoples lived on the site. The key was reworded to match (same fact), and the meeting of the rivers, which is central too, was replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem says neither where Abuja is nor what the leaders wanted, so the meeting of the rivers or the oil fits as well. Say that the Hausa live in the north, the Yoruba in the south-west round Lagos and the Igbo in the south-east, that the country had just come through a civil war, and that the leaders wanted a capital that none of them could call its own."
+  "check": {
+   "of": "4232106ea8b7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kurds",
+    "https://en.wikipedia.org/wiki/Kurdistan_Region"
+   ]
   }
  },
  "6653af1155": {
@@ -141,6 +79,179 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Name the ones already known and place the last: 'Besides Somalia and Ethiopia, the five take in Djibouti and the dry north-east of a former British colony on Somalia's south-west border.' As told, Eritrea (once Italian, once part of Ethiopia) looks as good, and a reader who has just met the Ogaden waits for Ethiopia."
+  },
+  "check": {
+   "of": "a44ed8c11d2b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Somalia",
+    "https://www.worldatlas.com/articles/what-do-the-colors-and-symbols-of-the-flag-of-somalia-mean.html",
+    "https://en.wikipedia.org/wiki/North_Eastern_Province_(Kenya)"
+   ]
+  }
+ },
+ "8594d80e68": {
+  "first": {
+   "question": "Japan, an archipelago of more than 14,000 islands with some 120 million people, and Iceland, a land of glaciers and lava fields with about 400,000, lie at opposite ends of Eurasia. Political geographers often give the two as the classic examples of one kind of country. Which kind?",
+   "answer": "A nation-state",
+   "choices": [
+    "A nation-state",
+    "A multinational state",
+    "A federal state",
+    "A buffer state"
+   ],
+   "context": "A nation-state is a country whose people very nearly form one nation, and about 97 in every 100 people in Japan are ethnic Japanese, with Japanese the first language of nearly all, beside the Ainu of Hokkaido and the Ryukyuans of Okinawa, peoples of their own. A multinational state, such as Belgium, holds several nations; Japan is a unitary state, not a federal one, and its 47 prefectures are not states; a buffer state lies between two rival great powers."
+  },
+  "first_hash": "e67f03fcab",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e67f03fcab",
+    "was": {
+     "question": "Japan, an archipelago of more than 14,000 islands with some 120 million people, and Iceland, a land of glaciers and lava fields with about 400,000, lie at opposite ends of Eurasia. Political geographers often give the two as the classic examples of one kind of country. Which kind?",
+     "answer": "A nation-state",
+     "choices": [
+      "A nation-state",
+      "A multinational state",
+      "A federal state",
+      "A buffer state"
+     ],
+     "context": "A nation-state is a country whose people very nearly form one nation, and about 97 in every 100 people in Japan are ethnic Japanese, with Japanese the first language of nearly all, beside the Ainu of Hokkaido and the Ryukyuans of Okinawa, peoples of their own. A multinational state, such as Belgium, holds several nations; Japan is a unitary state, not a federal one, and its 47 prefectures are not states; a buffer state lies between two rival great powers."
+    },
+    "why": "KEY CHANGED. The stem told of islands and lava and never said what the two countries have in common: it now explains the two words and asks what they mean when joined."
+   },
+   {
+    "round": "p2",
+    "from": "d71a37e50b",
+    "was": {
+     "question": "Political geographers keep two words apart. A state is a country, with set borders and a government of its own. A nation is a people who share a language, a past and a feeling that they belong together. The two do not always match, for some countries hold many such peoples, and some peoples have no country. Japan, off the east coast of Asia, and Iceland, an island of glaciers and lava fields in the North Atlantic, are often given as the classic examples of a nation-state. What does that name say about them?",
+     "answer": "In each, one people fills most of the country",
+     "choices": [
+      "In each, one people fills most of the country",
+      "In each, several peoples share one country",
+      "In each, one people is split among countries",
+      "In each, the regions make laws of their own"
+     ],
+     "context": "When one nation nearly fills one state, geographers join the two words. About 97 in every 100 people in Japan are ethnic Japanese. No country is a perfect match, though. The Ainu of Hokkaido and the Ryukyuans of Okinawa are peoples of their own within Japan, and Iceland has many newcomers from abroad. Belgium, home to Flemings and Walloons, is a well-known example of a state that is not a nation-state."
+    },
+    "why": "ten words from the card; 96.5 in 2026; counts citizens"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem tells of islands, lava and numbers, none of which bears on the answer, and nothing in it rules out a federal or a multinational state. Say what they share: 'In each, nearly all the people speak one language, share one past and think of themselves as one people.'"
+  },
+  "check": {
+   "of": "f3300c335eed",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The stem shares ten words in a row with the card ('geographers keep two words apart. A state is a country'). The 97 is a count of citizens, not of ethnic Japanese (the Ainu and the Ryukyuans are in it), and it has moved: at the end of June 2026 foreign residents were 3.5 percent of the people of Japan. The card's sentence is not in `teaches`.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nation_state",
+    "https://www.nippon.com/en/news/yjj2026101600225/foreign-residents-in-japan-hit-record-4-28-m.html",
+    "https://statice.is/publications/news-archive/inhabitants/population-by-origin/"
+   ],
+   "fix": [
+    [
+     "Political geographers keep two words apart.",
+     "Political geographers are careful with two words.",
+     "ten words from the card"
+    ],
+    [
+     "About 97 in every 100 people in Japan are ethnic Japanese.",
+     "More than 95 in every 100 people in Japan are Japanese citizens.",
+     "96.5 in 2026; counts citizens"
+    ],
+    [
+     "card: About 97 in every 100 people in Japan are ethnic Japanese, though the Ainu",
+     "More than 95 in every 100 people in Japan are Japanese citizens, though among them the Ainu",
+     "96.5 in 2026; counts citizens"
+    ]
+   ]
+  }
+ },
+ "0e5fa4f8d8": {
+  "first": {
+   "question": "Nigeria's government moved in 1991 from Lagos, the crowded port that had long been its capital, to Abuja, a new city rising beneath Aso Rock, a granite monolith some 400 m high. Its leaders had chosen the site in 1976, after a committee led by a judge weighed places across the country. What made Abuja's site the choice?",
+   "answer": "Near the middle, neutral ground among its largest peoples",
+   "choices": [
+    "Near the middle, neutral ground among its largest peoples",
+    "At the meeting of the Niger and the Benue, its great rivers",
+    "Beside the oil fields of the Niger Delta, its chief wealth",
+    "In the northern heartland of the Hausa, its largest people"
+   ],
+   "context": "Abuja lies near the geographic middle of Nigeria, a land of more than 250 peoples, on ground seen as neutral among the three largest: the Hausa-Fulani of the north, the Yoruba of the south-west and the Igbo of the south-east. Lokoja, where the Niger and the Benue meet, lies about 165 km to the south-west, and the oil of the Niger Delta lies far to the south."
+  },
+  "first_hash": "703eaf9a49",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "703eaf9a49",
+    "was": {
+     "question": "Nigeria's government moved in 1991 from Lagos, the crowded port that had long been its capital, to Abuja, a new city rising beneath Aso Rock, a granite monolith some 400 m high. Its leaders had chosen the site in 1976, after a committee led by a judge weighed places across the country. What made Abuja's site the choice?",
+     "answer": "Near the middle, neutral ground among its largest peoples",
+     "choices": [
+      "Near the middle, neutral ground among its largest peoples",
+      "At the meeting of the Niger and the Benue, its great rivers",
+      "Beside the oil fields of the Niger Delta, its chief wealth",
+      "In the northern heartland of the Hausa, its largest people"
+     ],
+     "context": "Abuja lies near the geographic middle of Nigeria, a land of more than 250 peoples, on ground seen as neutral among the three largest: the Hausa-Fulani of the north, the Yoruba of the south-west and the Igbo of the south-east. Lokoja, where the Niger and the Benue meet, lies about 165 km to the south-west, and the oil of the Niger Delta lies far to the south."
+    },
+    "why": "The stem said neither where Abuja is nor what divided the country: it now places the three big peoples, tells of the civil war, and says that small peoples lived on the site. The key was reworded to match (same fact), and the meeting of the rivers, which is central too, was replaced."
+   },
+   {
+    "round": "p2",
+    "from": "0a0642d024",
+    "was": {
+     "question": "Lagos, the old capital of Nigeria, is a crowded port in the southwest, the homeland of the Yoruba. The Yoruba are one of the country's three biggest peoples. The others are the Hausa-Fulani, in the north, and the Igbo, in the southeast. From 1967 to 1970 Nigeria fought a civil war after the southeast tried to break away. The country's leaders settled in 1976 on a place for a new capital, Abuja. It was thinly peopled land in the middle of Nigeria, where smaller peoples such as the Gbagyi lived. Besides room to grow and a central place, what did that land have in its favor?",
+     "answer": "None of the three big peoples held it",
+     "choices": [
+      "None of the three big peoples held it",
+      "The biggest people already lived on it",
+      "The oil wells of the coast stood near it",
+      "Ships from the ocean could unload at it"
+     ],
+     "context": "A capital in the homeland of the Hausa-Fulani, the Yoruba or the Igbo might have seemed to belong to that people alone. Abuja was neutral ground, and that mattered in a country still healing from the war. A committee led by a judge, Akinola Aguda, had weighed the choice, and the government moved in 1991. Nigeria is home to more than 250 peoples in all. The oil of the Niger Delta lies far to the south, on the coast."
+    },
+    "why": "Hausa emirs ruled much of it; would echo the new key; neutral as they saw it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says neither where Abuja is nor what the leaders wanted, so the meeting of the rivers or the oil fits as well. Say that the Hausa live in the north, the Yoruba in the south-west round Lagos and the Igbo in the south-east, that the country had just come through a civil war, and that the leaders wanted a capital that none of them could call its own."
+  },
+  "check": {
+   "of": "5e0306183617",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The key, 'None of the three big peoples held it', is not true as written. A large part of the land taken in 1976 had belonged to the emirate of Abuja (now Suleja), which Hausa kings from Zazzau had founded and still ruled, over the Gbagyi, the Koro and others. What the sources say is that the land was home mostly to smaller peoples and was seen as neutral among the three. 'It was the homeland of none of the three' says that and no more. The stem's 'the homeland of the Yoruba' then has to change, so that the key does not repeat it, and the context's 'Abuja was neutral ground' becomes how the planners saw it. The card says 'seen as neutral' already and still teaches the key.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Suleja_Emirate",
+    "https://en.wikipedia.org/wiki/Abuja",
+    "https://grokipedia.com/page/Abuja",
+    "https://archivi.ng/the-archivist/stories/issue-5/nigeria-moved-capital-lagos-to-abuja"
+   ],
+   "fix": [
+    [
+     "None of the three big peoples held it",
+     "It was the homeland of none of the three",
+     "Hausa emirs ruled much of it"
+    ],
+    [
+     "is a crowded port in the southwest, the homeland of the Yoruba.",
+     "is a crowded port in the southwest, where the Yoruba live.",
+     "would echo the new key"
+    ],
+    [
+     "Abuja was neutral ground, and that mattered",
+     "The planners saw Abuja as neutral ground, and that mattered",
+     "neutral as they saw it"
+    ]
+   ]
   }
  }
 }

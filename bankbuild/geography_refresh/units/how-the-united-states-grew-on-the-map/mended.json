@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say how far the strip ran: 'due north right across today's Colorado and a little way into the next state'. As told, Montana fits a strip that runs north through the mountains, unless one remembers the textbook map."
+  },
+  "check": {
+   "of": "d2dd677e1417",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Republic_of_Texas",
+    "https://en.wikipedia.org/wiki/Republic_of_Texas",
+    "https://www.tsl.texas.gov/treasures/earlystate/boundary.html",
+    "https://publications.newberry.org/ahcb/documents/WY_Consolidated_Chronology.htm"
+   ]
   }
  },
  "949652808c": {
@@ -69,9 +81,20 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Name the two sides and the time, and say who has the islands now: Britain and the United States, the treaty of 1846, the pig of 1859, and islands that are part of Washington State today. 'Both countries' has no second country, and the Gulf Islands lie by Vancouver Island too."
+  },
+  "check": {
+   "of": "472456a66254",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/San_Juan_Islands",
+    "https://en.wikipedia.org/wiki/Pig_War_(1859)",
+    "https://en.wikipedia.org/wiki/Oregon_Treaty"
+   ]
   }
  },
- "5e1c21e971": {
+ "a29482e52a": {
   "first": {
    "question": "After the war that Mexico lost, the new border across the desert ran west along a river to the point where it meets the Colorado at Yuma. For about five years the land north of that river, where Phoenix now stands, was American, while the land south of it stayed Mexican. Which river was it?",
    "answer": "the Gila",
@@ -100,11 +123,45 @@
      "context": "The Gila rises in western New Mexico and flows west across southern Arizona to the Colorado, and the Salt, which runs through Phoenix, joins it from the north. The land the war brought, the Mexican Cession, made California, Nevada and Utah, most of Arizona and much of New Mexico, and it was home to the Navajo, the Apache, the Ute and other nations."
     },
     "why": "'The war that Mexico lost' had no enemy and no date, and the five years had no ending. The stem now names both sides, dates the war and tells of the later purchase that moved the border."
+   },
+   {
+    "round": "p2",
+    "from": "5e1c21e971",
+    "was": {
+     "question": "The United States beat Mexico in a war that ended in 1848, and the peace treaty drew a new border between them. Across the desert it ran west along a river, to the place where that river flows into the Colorado at Yuma. The land north of the river, where Phoenix now stands, became American, while the land south of it stayed Mexican. About five years later the United States bought a strip south of the river too, and the border moved to where it is today. Which river had been the border?",
+     "answer": "the Gila",
+     "choices": [
+      "the Gila",
+      "the Salt",
+      "the San Pedro",
+      "the Santa Cruz"
+     ],
+     "context": "The Gila rises in western New Mexico and flows west across southern Arizona to the Colorado. The other three all end in the Gila: the Salt, which runs through Phoenix, comes in from the north, and the San Pedro and the Santa Cruz from the south. The land that Mexico gave up after the war, the Mexican Cession, made California, Nevada and Utah, most of Arizona and much of New Mexico. It was home to the Navajo, the Apache, the Ute and other nations."
+    },
+    "why": "six words shared with card"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "'The war that Mexico lost' has no enemy and no date. Say 'After the United States beat Mexico in the war of 1846 to 1848', and that about five years later the United States bought the land south of the river too."
+  },
+  "check": {
+   "of": "f46add4eed66",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "All true. The fix only breaks a run of six words that stem and card share across a full stop ('the Colorado at Yuma. The land').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gila_River",
+    "https://en.wikipedia.org/wiki/Gadsden_Purchase"
+   ],
+   "fix": [
+    [
+     "The land north of the river, where Phoenix now stands,",
+     "Land north of the river, where Phoenix now stands,",
+     "six words shared with card"
+    ]
+   ]
   }
  }
 }

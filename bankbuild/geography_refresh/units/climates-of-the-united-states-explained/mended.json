@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem gives cold, snow and heat but not the thing that parts Chicago from Denver. Say that rain or snow falls there in every month of the year, or name the region: humid continental."
+  },
+  "check": {
+   "of": "a7cc956908bb",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Climate_of_Chicago",
+    "https://en.wikipedia.org/wiki/Climate_of_Minneapolis%E2%80%93Saint_Paul"
+   ]
   }
  },
  "13578eb2cc": {
@@ -69,6 +79,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say something of the weather: 'Nearly all the rain falls in the mild winters, and the summers are hot and dry.' As told, no rain or heat is given at all, and 'marine west coast' looks right for a coast in the west."
+  },
+  "check": {
+   "of": "18710cdffe42",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Climate_of_Los_Angeles"
+   ]
   }
  },
  "b4f2f44c37": {
@@ -105,42 +124,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Aspen and Telluride were silver towns high in the same mountains, and only a height that nobody is taught tells them apart. Say that the city is named for the metal found there along with the silver; or ask why frost can come in any month."
-  }
- },
- "09e76089df": {
-  "first": {
-   "question": "A forested upland rises from about 350 feet beside the eastern shore of Lake America (Lake Ontario) to more than 2,000 feet, and snowmobilers ride its trails all winter. Cold winds that sweep across the lake drop their moisture on it as lake-effect snow, usually more than 200 inches a winter, among the heaviest snowfalls east of the Rocky Mountains. Which upland is it?",
-   "answer": "the Tug Hill Plateau",
-   "choices": [
-    "the Tug Hill Plateau",
-    "the Adirondack Mountains",
-    "the Catskill Mountains",
-    "the Pocono Plateau"
-   ],
-   "context": "The Tug Hill Plateau, in northern New York, lies downwind of the lake, between it and the Adirondacks, and the Tug Hill Commission says its snowfall is usually described as the heaviest east of the Rockies. The Adirondacks rise farther east, beyond the Black River valley, the Catskills stand in south-eastern New York, and the Pocono Plateau in north-eastern Pennsylvania."
   },
-  "first_hash": "87004b18ba",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "87004b18ba",
-    "was": {
-     "question": "A forested upland rises from about 350 feet beside the eastern shore of Lake America (Lake Ontario) to more than 2,000 feet, and snowmobilers ride its trails all winter. Cold winds that sweep across the lake drop their moisture on it as lake-effect snow, usually more than 200 inches a winter, among the heaviest snowfalls east of the Rocky Mountains. Which upland is it?",
-     "answer": "the Tug Hill Plateau",
-     "choices": [
-      "the Tug Hill Plateau",
-      "the Adirondack Mountains",
-      "the Catskill Mountains",
-      "the Pocono Plateau"
-     ],
-     "context": "The Tug Hill Plateau, in northern New York, lies downwind of the lake, between it and the Adirondacks, and the Tug Hill Commission says its snowfall is usually described as the heaviest east of the Rockies. The Adirondacks rise farther east, beyond the Black River valley, the Catskills stand in south-eastern New York, and the Pocono Plateau in north-eastern Pennsylvania."
-    },
-    "why": "Only a local name decided, and the Adirondacks fitted as well. The name is now told, with its place, and the question is why its snow is so heavy: Toronto across the lake is the comparison, and the wind, the latitude and the unfrozen lake each shut out a wrong choice."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The Adirondacks are forested, snowy and east of Lake Ontario, and are the only name of the four that most students know in that place. Say that this is a flat-topped upland in New York between the lake and the higher Adirondacks, and give its odd name a hook."
+  "check": {
+   "of": "b2b96b97b15d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://westernmininghistory.com/towns/colorado/leadville",
+    "https://en.wikipedia.org/wiki/Leadville,_Colorado"
+   ]
   }
  },
  "f3777e85d0": {
@@ -177,6 +170,88 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the storms are tornadoes and that the belt lies in the South, away from the open plains. The choices turn on the sort of storm (hurricane, tornado, hail), yet the stem says only 'storms'."
+  },
+  "check": {
+   "of": "f59aea65a9d6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dixie_Alley",
+    "https://en.wikipedia.org/wiki/1971_Mississippi_Delta_tornado_outbreak",
+    "https://www.nbcnews.com/id/wbna36807882"
+   ]
+  }
+ },
+ "981b5d13a0": {
+  "first": {
+   "question": "A forested upland rises from about 350 feet beside the eastern shore of Lake America (Lake Ontario) to more than 2,000 feet, and snowmobilers ride its trails all winter. Cold winds that sweep across the lake drop their moisture on it as lake-effect snow, usually more than 200 inches a winter, among the heaviest snowfalls east of the Rocky Mountains. Which upland is it?",
+   "answer": "the Tug Hill Plateau",
+   "choices": [
+    "the Tug Hill Plateau",
+    "the Adirondack Mountains",
+    "the Catskill Mountains",
+    "the Pocono Plateau"
+   ],
+   "context": "The Tug Hill Plateau, in northern New York, lies downwind of the lake, between it and the Adirondacks, and the Tug Hill Commission says its snowfall is usually described as the heaviest east of the Rockies. The Adirondacks rise farther east, beyond the Black River valley, the Catskills stand in south-eastern New York, and the Pocono Plateau in north-eastern Pennsylvania."
+  },
+  "first_hash": "87004b18ba",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "87004b18ba",
+    "was": {
+     "question": "A forested upland rises from about 350 feet beside the eastern shore of Lake America (Lake Ontario) to more than 2,000 feet, and snowmobilers ride its trails all winter. Cold winds that sweep across the lake drop their moisture on it as lake-effect snow, usually more than 200 inches a winter, among the heaviest snowfalls east of the Rocky Mountains. Which upland is it?",
+     "answer": "the Tug Hill Plateau",
+     "choices": [
+      "the Tug Hill Plateau",
+      "the Adirondack Mountains",
+      "the Catskill Mountains",
+      "the Pocono Plateau"
+     ],
+     "context": "The Tug Hill Plateau, in northern New York, lies downwind of the lake, between it and the Adirondacks, and the Tug Hill Commission says its snowfall is usually described as the heaviest east of the Rockies. The Adirondacks rise farther east, beyond the Black River valley, the Catskills stand in south-eastern New York, and the Pocono Plateau in north-eastern Pennsylvania."
+    },
+    "why": "Only a local name decided, and the Adirondacks fitted as well. The name is now told, with its place, and the question is why its snow is so heavy: Toronto across the lake is the comparison, and the wind, the latitude and the unfrozen lake each shut out a wrong choice."
+   },
+   {
+    "round": "p2",
+    "from": "09e76089df",
+    "was": {
+     "question": "Toronto, Canada's largest city, stands on the northwest shore of Lake America (Lake Ontario). The Tug Hill Plateau, a forested upland in northern New York, rises beyond the lake's eastern shore, about as far north as Toronto. Winters are cold in both places, and the winter wind there blows mostly from the west and northwest. The deep lake between them seldom freezes over. Yet about 48 inches of snow fall on Toronto in a usual winter, and more than 200 inches fall on Tug Hill. Why does Tug Hill get so much more?",
+     "answer": "The wind reaches it after crossing the open lake",
+     "choices": [
+      "The wind reaches it after crossing the open lake",
+      "The wind brings it storms off the Atlantic Ocean",
+      "It lies much nearer to the Arctic than Toronto does",
+      "The lake beside it stays frozen through the winter"
+     ],
+     "context": "Cold air picks up moisture as it crosses the open water. It has to rise when it meets Tug Hill, which climbs from about 350 feet to more than 2,000, and there it drops the moisture as lake-effect snow, among the heaviest snowfalls east of the Rocky Mountains. Toronto stands on the side of the lake that the winter wind mostly comes from, so it misses the worst of this snow. Snowmobilers ride Tug Hill's trails, which lie between the lake and the Adirondack Mountains."
+    },
+    "why": "nine words shared with card"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The Adirondacks are forested, snowy and east of Lake Ontario, and are the only name of the four that most students know in that place. Say that this is a flat-topped upland in New York between the lake and the higher Adirondacks, and give its odd name a hook."
+  },
+  "check": {
+   "of": "c170d47c0df7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The facts hold. Stem and card share nine words in a row, though most are names: 'of Lake America (Lake Ontario). The Tug Hill Plateau'. Turning the stem's sentence round leaves five.",
+   "sources": [
+    "https://grokipedia.com/page/Tug_Hill",
+    "https://en.wikipedia.org/wiki/Lake_Ontario",
+    "https://en.wikipedia.org/wiki/Geography_and_climate_of_Toronto"
+   ],
+   "fix": [
+    [
+     "The Tug Hill Plateau, a forested upland in northern New York, rises",
+     "Northern New York's Tug Hill Plateau, a forested upland, rises",
+     "nine words shared with card"
+    ]
+   ]
   }
  }
 }

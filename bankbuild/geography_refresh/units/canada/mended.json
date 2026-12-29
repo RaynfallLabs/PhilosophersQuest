@@ -28,11 +28,47 @@
      "context": "The Hopewell Rocks stand on the New Brunswick shore of the Bay of Fundy, an arm of the Atlantic between New Brunswick and Nova Scotia, and each tide carries about 100 billion metric tons of seawater in and out, about twice the flow of all the world's rivers together. Ungava Bay, off northern Quebec, has tides almost as high, while at the mouth of Chesapeake Bay the tide rises and falls only about a meter."
     },
     "why": "The rocks were never placed. Now they stand in New Brunswick, on Canada's Atlantic coast; and the flat record is hedged, since Ungava Bay disputes it."
+   },
+   {
+    "round": "p2",
+    "from": "ec3be36d38",
+    "was": {
+     "question": "The Hopewell Rocks, pillars of stone shaped like giant flowerpots, stand on the shore of New Brunswick, a province on Canada's Atlantic coast. When the water is low, visitors walk among them on the sea floor. A few hours later kayakers paddle around the same pillars. The tide in this bay can rise and fall by as much as 16 meters, and the bay has long been famous for the highest tides on Earth. Which bay is it?",
+     "answer": "the Bay of Fundy",
+     "choices": [
+      "the Bay of Fundy",
+      "Hudson Bay",
+      "Baffin Bay",
+      "Chesapeake Bay"
+     ],
+     "context": "The Bay of Fundy is an arm of the Atlantic between New Brunswick and Nova Scotia. It is shaped like a funnel, wide at the mouth and narrow at the far end, and that helps to pile the water up. Each tide carries about 100 billion metric tons of seawater in and out. It has a rival: Ungava Bay, off northern Quebec, has tides about as high, and the Inuit of the region published new measurements in 2025 to claim the record."
+    },
+    "why": "who claimed it, and how"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "The Hopewell Rocks are never placed; the reader has only the tides to go by. Say that they stand on Canada's Atlantic coast, in New Brunswick."
+  },
+  "check": {
+   "of": "c991f5e5db47",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The hedge is right and no ruling was found by December 2026. The new measurements were announced in a press release by the Makivvik Corporation, which speaks for the Inuit of Nunavik, and sent to the Canadian Hydrographic Service for review; the Inuit as a people did not publish them.",
+   "sources": [
+    "https://www.makivvik.ca/leaf-bay-tide-research-project-proves-once-again-worlds-highest-tide/",
+    "https://www.cbc.ca/1.7632892",
+    "https://en.wikipedia.org/wiki/Bay_of_Fundy",
+    "https://www.guinnessworldrecords.com/world-records/74311-highest-tide-ever"
+   ],
+   "fix": [
+    [
+     "and the Inuit of the region published new measurements in 2025 to claim the record.",
+     "and in 2025 a group that speaks for the Inuit there claimed the record for it, after a year of new measurements.",
+     "who claimed it, and how"
+    ]
+   ]
   }
  }
 }

@@ -33,9 +33,19 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The falls are never placed, and the Amazon is also a great river that meets the Atlantic through many channels. Say that Angel Falls is in Venezuela and that the river crosses that country."
+  },
+  "check": {
+   "of": "47f80edf65d0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angel_Falls",
+    "https://en.wikipedia.org/wiki/Orinoco"
+   ]
   }
  },
- "fb3ab0ef4b": {
+ "b0d4ce858d": {
   "first": {
    "question": "On more than a hundred nights a year, lightning flickers for hours, many flashes a minute, where the Catatumbo River flows into a vast lake. Satellites count more lightning over this lake than anywhere else on Earth, and the region around it puts the lightning on its flag. Which lake is it?",
    "answer": "Lake Maracaibo",
@@ -64,11 +74,45 @@
      "context": "Lake Maracaibo, in north-western Venezuela, is a brackish lake that opens to the sea through a narrow strait, in a basin between the Perijá Mountains and the Mérida Andes; its lightning, long a beacon for sailors, shines on the flag of Zulia state. Lake Victoria lies in east-central Africa, Lake Titicaca high in the Andes and Lake Nicaragua in Central America."
     },
     "why": "The stem named only the Catatumbo River, which no sixth grader can place. Now it puts the lake in Venezuela, open to the Caribbean."
+   },
+   {
+    "round": "p2",
+    "from": "fb3ab0ef4b",
+    "was": {
+     "question": "One vast lake lies in the northwest corner of Venezuela, on the north coast of South America, and a narrow strait joins it to the Caribbean Sea. Where the Catatumbo River flows into it, lightning flickers for hours on more than a hundred nights a year. Satellites have counted more lightning over each square mile of this lake than anywhere else on Earth, and the state around it puts lightning on its flag. Which lake is it?",
+     "answer": "Lake Maracaibo",
+     "choices": [
+      "Lake Maracaibo",
+      "Lake Victoria",
+      "Lake Titicaca",
+      "Lake Nicaragua"
+     ],
+     "context": "Lake Maracaibo lies in a basin with mountains on both sides. At night cool air slides down from the mountains and meets the warm, damp air over the water, and storms build where they meet. Sailors long used the glow as a beacon, and it shines on the flag of Zulia state. Lake Victoria lies in east-central Africa, Lake Titicaca high in the Andes between Peru and Bolivia, and Lake Nicaragua in Central America."
+    },
+    "why": "not every mile of it"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "No 6th grader knows the Catatumbo River, and the stem names no continent, so Lake Victoria or Lake Nicaragua fits too. Say that the lake lies in the northwest corner of South America, open to the Caribbean Sea by a narrow strait."
+  },
+  "check": {
+   "of": "889b9107971f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The record is the rate at the lake's busiest spot, for its size; 'over each square mile of this lake' can be read as every mile of it.",
+   "sources": [
+    "https://www.nasa.gov/missions/trmm/earths-new-lightning-capital-revealed/",
+    "https://ghrc.nsstc.nasa.gov/pub/lis/climatology/LIS/doc/Where_are_the_lightning_hotspots_on_Earth.pdf"
+   ],
+   "fix": [
+    [
+     "Satellites have counted more lightning over each square mile of this lake than anywhere else on Earth",
+     "Mile for mile, satellites have counted more lightning over this lake than anywhere else on Earth",
+     "not every mile of it"
+    ]
+   ]
   }
  }
 }

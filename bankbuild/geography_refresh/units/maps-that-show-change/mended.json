@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the valley gets only a few centimeters of rain a year, that no river reaches it and the sea is far off, and that the farmers drill wells hundreds of meters deep. As told, desalted seawater or a pipeline fits a desert country just as well."
+  },
+  "check": {
+   "of": "8dc012fc6c53",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/crop-circles-in-the-desert-77900/",
+    "https://grokipedia.com/page/Wadi_Sirhan"
+   ]
   }
  },
  "903895bbae": {
@@ -69,78 +79,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Ask something the scene can settle, such as why the lakes shrank and turned salty (no outlet, and the desert sun), or say that the other Egyptian lakes offered are old ones in the north; as told, only a local name that no 7th grader is taught decides it."
-  }
- },
- "f731c6a202": {
-  "first": {
-   "question": "Planters at work since 1988 push willow seedlings into the dunes of one desert in northern China with jets of water, beside licorice and other plants that need little water, and by 2017 they counted about a third of it green. Newer satellite images show fields of solar panels stretched across its sand as well. Which desert is it?",
-   "answer": "the Kubqi Desert (Kubuqi)",
-   "choices": [
-    "the Kubqi Desert (Kubuqi)",
-    "the Gobi Desert",
-    "the Taklimakan Desert (Taklamakan)",
-    "the Badain Jaran Desert"
-   ],
-   "context": "The Kubqi Desert (Kubuqi) covers about 18,600 km², and the work of its planters, a company working with the government, won a United Nations award in 2013. The Badain Jaran Desert, China's third-largest, has dunes more than 500 m high in places, with more than a hundred lakes among them."
   },
-  "first_hash": "30c744608f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "30c744608f",
-    "was": {
-     "question": "Planters at work since 1988 push willow seedlings into the dunes of one desert in northern China with jets of water, beside licorice and other plants that need little water, and by 2017 they counted about a third of it green. Newer satellite images show fields of solar panels stretched across its sand as well. Which desert is it?",
-     "answer": "the Kubqi Desert (Kubuqi)",
-     "choices": [
-      "the Kubqi Desert (Kubuqi)",
-      "the Gobi Desert",
-      "the Taklimakan Desert (Taklamakan)",
-      "the Badain Jaran Desert"
-     ],
-     "context": "The Kubqi Desert (Kubuqi) covers about 18,600 km², and the work of its planters, a company working with the government, won a United Nations award in 2013. The Badain Jaran Desert, China's third-largest, has dunes more than 500 m high in places, with more than a hundred lakes among them."
-    },
-    "why": "Gap: the Gobi fitted as well. Named the desert, told of the drifting dunes and the planting, and asked its purpose. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The Kubuqi is a name no seventh-grade class teaches, and the Gobi, the one everybody knows, fits the stem. Place it, 'inside the great northern bend of the Yellow River', or name the desert and ask what the willows do for the dunes."
-  }
- },
- "db12ff1442": {
-  "first": {
-   "question": "Satellite images of one great lake of West Asia, crossed by a highway on a long causeway and bridge, show it shrinking after the 1990s, at times to about a tenth of its former size. In some springs and early summers they show its water turned red by tiny algae and bacteria. Which lake is it?",
-   "answer": "Lake Urmia",
-   "choices": [
-    "Lake Urmia",
-    "Lake Van",
-    "Lake Sevan",
-    "the Sea of Galilee"
-   ],
-   "context": "Lake Urmia, a very salty lake in north-western Iran, west of the city of Tabriz, was once the largest lake in the Middle East; NASA reported in 2016 that satellite measurements showed it had lost about seven-tenths of its area in fourteen years. Lake Van in Türkiye (Turkey), Lake Sevan in Armenia and the Sea of Galilee in Israel are other great lakes of West Asia."
-  },
-  "first_hash": "30582b18e1",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "30582b18e1",
-    "was": {
-     "question": "Satellite images of one great lake of West Asia, crossed by a highway on a long causeway and bridge, show it shrinking after the 1990s, at times to about a tenth of its former size. In some springs and early summers they show its water turned red by tiny algae and bacteria. Which lake is it?",
-     "answer": "Lake Urmia",
-     "choices": [
-      "Lake Urmia",
-      "Lake Van",
-      "Lake Sevan",
-      "the Sea of Galilee"
-     ],
-     "context": "Lake Urmia, a very salty lake in north-western Iran, west of the city of Tabriz, was once the largest lake in the Middle East; NASA reported in 2016 that satellite measurements showed it had lost about seven-tenths of its area in fourteen years. Lake Van in Türkiye (Turkey), Lake Sevan in Armenia and the Sea of Galilee in Israel are other great lakes of West Asia."
-    },
-    "why": "Gap: only a bare name decided it. Named the lake, gave its salt and its seasons, and asked what turned it red. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Only 'West Asia' places it, so Lake Van and Lake Sevan fit and the bare name decides. Say that it is a salt lake in the north-west of Iran, and that dams and wells for farms took the water of its rivers."
+  "check": {
+   "of": "ddb05d084998",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/two-decades-of-change-at-toshka-lakes-149334/",
+    "https://en.wikipedia.org/wiki/Toshka_Lakes"
+   ]
   }
  },
  "07815fc193": {
@@ -177,6 +125,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Rennell never saw Africa, that he drew the range from travelers' reports to explain the course of the Niger River, and that other mapmakers copied it for ninety years; as told, a range that runs another way or stands higher fits just as well."
+  },
+  "check": {
+   "of": "e18656f633a6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mountains_of_Kong",
+    "https://grokipedia.com/page/Mountains_of_Kong"
+   ]
   }
  },
  "d9a7826bf3": {
@@ -213,6 +171,165 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the port is on China's south coast and that Portugal ruled it until 1999; the stem calls it only 'one Asian port', and a 7th grader could think of Goa for the church or Hong Kong for the made land."
+  },
+  "check": {
+   "of": "29fea34b76f6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Macau",
+    "https://en.wikipedia.org/wiki/Land_reclamation_in_Macau",
+    "https://en.wikipedia.org/wiki/Ruins_of_Saint_Paul%27s"
+   ]
+  }
+ },
+ "e257dccc94": {
+  "first": {
+   "question": "Planters at work since 1988 push willow seedlings into the dunes of one desert in northern China with jets of water, beside licorice and other plants that need little water, and by 2017 they counted about a third of it green. Newer satellite images show fields of solar panels stretched across its sand as well. Which desert is it?",
+   "answer": "the Kubqi Desert (Kubuqi)",
+   "choices": [
+    "the Kubqi Desert (Kubuqi)",
+    "the Gobi Desert",
+    "the Taklimakan Desert (Taklamakan)",
+    "the Badain Jaran Desert"
+   ],
+   "context": "The Kubqi Desert (Kubuqi) covers about 18,600 km², and the work of its planters, a company working with the government, won a United Nations award in 2013. The Badain Jaran Desert, China's third-largest, has dunes more than 500 m high in places, with more than a hundred lakes among them."
+  },
+  "first_hash": "30c744608f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "30c744608f",
+    "was": {
+     "question": "Planters at work since 1988 push willow seedlings into the dunes of one desert in northern China with jets of water, beside licorice and other plants that need little water, and by 2017 they counted about a third of it green. Newer satellite images show fields of solar panels stretched across its sand as well. Which desert is it?",
+     "answer": "the Kubqi Desert (Kubuqi)",
+     "choices": [
+      "the Kubqi Desert (Kubuqi)",
+      "the Gobi Desert",
+      "the Taklimakan Desert (Taklamakan)",
+      "the Badain Jaran Desert"
+     ],
+     "context": "The Kubqi Desert (Kubuqi) covers about 18,600 km², and the work of its planters, a company working with the government, won a United Nations award in 2013. The Badain Jaran Desert, China's third-largest, has dunes more than 500 m high in places, with more than a hundred lakes among them."
+    },
+    "why": "Gap: the Gobi fitted as well. Named the desert, told of the drifting dunes and the planting, and asked its purpose. KEY CHANGED."
+   },
+   {
+    "round": "p2",
+    "from": "f731c6a202",
+    "was": {
+     "question": "In northern China, the dunes of the Kubqi Desert (Kubuqi) used to drift toward farms and villages. Since 1988 planters have gone out onto the dunes with water hoses. A jet of water opens a hole in the sand, and a willow cutting goes in. The planters chose these willows because they need little rain. Satellite images now show green on what was bare sand, and long rows of solar panels too. What were the willows planted to do?",
+     "answer": "Hold the sand in place",
+     "choices": [
+      "Hold the sand in place",
+      "Draw up water for the farms",
+      "Shade the crops from the sun",
+      "Keep the solar panels cool"
+     ],
+     "context": "Willows and other plants grip the shifting sand and slow the wind that moves it, so the dunes stay where they are. By the planters' own count, about a third of the desert was green by 2017, and the United Nations gave the work an award in 2013. NASA says that the solar panels, too, may help to stop the dunes from moving."
+    },
+    "why": "the water jet came later"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The Kubuqi is a name no seventh-grade class teaches, and the Gobi, the one everybody knows, fits the stem. Place it, 'inside the great northern bend of the Yellow River', or name the desert and ask what the willows do for the dunes."
+  },
+  "check": {
+   "of": "17cb5efa8f02",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "'Since 1988 planters have gone out onto the dunes with water hoses' is not true. The greening began in 1988, but the water jet came later: the UN review calls it 'one of the most important breakthroughs', which raised survival from 20 to over 85 percent, and TIME and China Daily say that it cut a planting that had taken ten minutes to ten seconds. No source gives its year. Put right by parting the two. All the rest is true. 'Drift toward farms and villages' lets a kid reason to the key and does not say it, so it may stay.",
+   "note": "The card runs the two together in the same way and says seedlings where the UN review says cuttings; the card fix adds one word (749). Its sentence is not one that `teaches` quotes.",
+   "sources": [
+    "https://www.unccd.int/sites/default/files/library/1132_Review_Kubuqi_ecological_restoration_2015.pdf",
+    "https://time.com/4851013/china-greening-kubuqi-desert-land-restoration/",
+    "https://www.chinadaily.com.cn/a/201808/06/WS5b6785e7a3100d951b8c8ad0_4.html",
+    "https://science.nasa.gov/earth/earth-observatory/building-a-great-solar-wall-in-china-153759/"
+   ],
+   "fix": [
+    [
+     "Since 1988 planters have gone out onto the dunes with water hoses.",
+     "Planters have worked on the dunes since 1988, and in time they took up water hoses.",
+     "the water jet came later"
+    ],
+    [
+     "card: setting willow seedlings into its dunes with jets of water and sowing licorice",
+     "setting willow cuttings into its dunes, later with jets of water, and sowing licorice",
+     "the water jet came later"
+    ]
+   ]
+  }
+ },
+ "db12ff1442": {
+  "first": {
+   "question": "Satellite images of one great lake of West Asia, crossed by a highway on a long causeway and bridge, show it shrinking after the 1990s, at times to about a tenth of its former size. In some springs and early summers they show its water turned red by tiny algae and bacteria. Which lake is it?",
+   "answer": "Lake Urmia",
+   "choices": [
+    "Lake Urmia",
+    "Lake Van",
+    "Lake Sevan",
+    "the Sea of Galilee"
+   ],
+   "context": "Lake Urmia, a very salty lake in north-western Iran, west of the city of Tabriz, was once the largest lake in the Middle East; NASA reported in 2016 that satellite measurements showed it had lost about seven-tenths of its area in fourteen years. Lake Van in Türkiye (Turkey), Lake Sevan in Armenia and the Sea of Galilee in Israel are other great lakes of West Asia."
+  },
+  "first_hash": "30582b18e1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "30582b18e1",
+    "was": {
+     "question": "Satellite images of one great lake of West Asia, crossed by a highway on a long causeway and bridge, show it shrinking after the 1990s, at times to about a tenth of its former size. In some springs and early summers they show its water turned red by tiny algae and bacteria. Which lake is it?",
+     "answer": "Lake Urmia",
+     "choices": [
+      "Lake Urmia",
+      "Lake Van",
+      "Lake Sevan",
+      "the Sea of Galilee"
+     ],
+     "context": "Lake Urmia, a very salty lake in north-western Iran, west of the city of Tabriz, was once the largest lake in the Middle East; NASA reported in 2016 that satellite measurements showed it had lost about seven-tenths of its area in fourteen years. Lake Van in Türkiye (Turkey), Lake Sevan in Armenia and the Sea of Galilee in Israel are other great lakes of West Asia."
+    },
+    "why": "Gap: only a bare name decided it. Named the lake, gave its salt and its seasons, and asked what turned it red. KEY CHANGED."
+   },
+   {
+    "round": "p2",
+    "from": "db12ff1442",
+    "was": {
+     "question": "Lake Urmia, in the dry northwest of Iran, is far saltier than the sea, too salty for fish, and white salt rims its shores. In spring, rain and melted snow pour in and freshen it. By July little new water comes, and in the heat the lake grows saltier. In 2016 a satellite saw the lake green on April 23, but on July 18 it was the color of wine. What do scientists think had turned it red?",
+     "answer": "Swarms of tiny algae and bacteria",
+     "choices": [
+      "Swarms of tiny algae and bacteria",
+      "Red mud washed in by swollen rivers",
+      "Red salt dissolved from the lake bed",
+      "Shoals of fish with bright red scales"
+     ],
+     "context": "NASA says that two groups of tiny living things are probably to blame: an alga named Dunaliella, which looks green in milder water but turns red when the water is very salty and the light strong, and bacteria that make a red pigment. At times the lake has shrunk to a small part of its old size, and wet years have filled it again. How much of the shrinking comes from the climate, and how much from dams and farms, is still debated."
+    },
+    "why": "dry 2023, 2025; never refilled wholly"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Only 'West Asia' places it, so Lake Van and Lake Sevan fit and the bare name decides. Say that it is a salt lake in the north-west of Iran, and that dams and wells for farms took the water of its rivers."
+  },
+  "check": {
+   "of": "835216687bdc",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "NASA saw water over 'most of the basin' in 2020, not all of it; the lake was almost wholly dry in autumn 2023 and in September 2025, and rose again early in 2026.",
+   "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/red-lake-urmia-88395/",
+    "https://science.nasa.gov/earth/earth-observatory/lake-urmia-shrivels-again-151913",
+    "https://en.wikipedia.org/wiki/Lake_Urmia"
+   ],
+   "fix": [
+    [
+     "At times the lake has shrunk to a small part of its old size, and wet years have filled it again.",
+     "At times the lake has all but dried up, and wet years have filled much of it again.",
+     "dry 2023, 2025; never refilled wholly"
+    ]
+   ]
   }
  }
 }

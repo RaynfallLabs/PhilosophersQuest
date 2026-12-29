@@ -1,40 +1,4 @@
 {
- "a2fcb4e6a5": {
-  "first": {
-   "question": "Whale oil from one New England port lit lamps across America and Europe, and the National Park Service still calls it the City that Lit the World. In the mid-1800s it was the leading whaling port on Earth, and in 1857 its whaling fleet reached 329 ships. Which port is it?",
-   "answer": "New Bedford",
-   "choices": [
-    "New Bedford",
-    "Nantucket",
-    "New London",
-    "Gloucester"
-   ],
-   "context": "New Bedford, where the Acushnet River meets Buzzards Bay and where the early chapters of Herman Melville's Moby-Dick are set, overtook Nantucket, whose silting harbor kept the big whale ships out. New London, in Connecticut, was another of the busiest whaling ports, while Gloucester's boats sailed for cod and other fish."
-  },
-  "first_hash": "1d8b9a6415",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1d8b9a6415",
-    "was": {
-     "question": "Whale oil from one New England port lit lamps across America and Europe, and the National Park Service still calls it the City that Lit the World. In the mid-1800s it was the leading whaling port on Earth, and in 1857 its whaling fleet reached 329 ships. Which port is it?",
-     "answer": "New Bedford",
-     "choices": [
-      "New Bedford",
-      "Nantucket",
-      "New London",
-      "Gloucester"
-     ],
-     "context": "New Bedford, where the Acushnet River meets Buzzards Bay and where the early chapters of Herman Melville's Moby-Dick are set, overtook Nantucket, whose silting harbor kept the big whale ships out. New London, in Connecticut, was another of the busiest whaling ports, while Gloucester's boats sailed for cod and other fish."
-    },
-    "why": "Nantucket, the other famous whaling port, fitted all but the fleet count. The stem now tells how a sandbar cost Nantucket its lead to a mainland port; Nantucket and New London (another of the busiest whaling ports, and in Connecticut) give way to two Massachusetts ports known for something else."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Rule out the other famous whaling port: say that by the mid-1800s this mainland port had passed the island of Nantucket, whose harbor was blocked by a sandbar. As told, only a fleet count of 329 ships and a slogan part the two."
-  }
- },
  "f4980e4ad3": {
   "first": {
    "question": "Cotton planters moved in the 1820s and 1830s onto a crescent of prairie and woodland about 300 miles long, curving across central Alabama into north-eastern Mississippi, and forced enslaved people to work its cotton fields. Booker T. Washington wrote in 1901 about where the region's name, the Black Belt, came from. What did the name first describe?",
@@ -69,42 +33,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say why cotton planters wanted this land above other land, or that the name came to be used for its people only later. The stem speaks of prairie, woodland and enslaved people, never of the ground, so 'the people who worked it' and 'the shade of its forests' have more in the stem to stand on."
-  }
- },
- "a5c6d8937a": {
-  "first": {
-   "question": "One river city packed more pork than any other in the country by 1850. Farmers fattened hogs on the region's corn and drove them overland to its packing houses, and steamboats carried the cured pork downriver. A candle maker and a soap maker went into business there in 1837, using fat from its slaughterhouses. Its nickname was Porkopolis. Which city is it?",
-   "answer": "Cincinnati",
-   "choices": [
-    "Cincinnati",
-    "Chicago",
-    "Louisville",
-    "St. Louis"
-   ],
-   "context": "Cincinnati, on the Ohio River, was the first Porkopolis, and the candle and soap business grew into Procter & Gamble. Chicago's stockyards, opened in 1865, later overtook it, and Chicago had taken the nickname by 1875; winged pigs on four steamboat smokestacks in Cincinnati's riverfront park, set up in 1988, still recall the old name."
   },
-  "first_hash": "207a61a983",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "207a61a983",
-    "was": {
-     "question": "One river city packed more pork than any other in the country by 1850. Farmers fattened hogs on the region's corn and drove them overland to its packing houses, and steamboats carried the cured pork downriver. A candle maker and a soap maker went into business there in 1837, using fat from its slaughterhouses. Its nickname was Porkopolis. Which city is it?",
-     "answer": "Cincinnati",
-     "choices": [
-      "Cincinnati",
-      "Chicago",
-      "Louisville",
-      "St. Louis"
-     ],
-     "context": "Cincinnati, on the Ohio River, was the first Porkopolis, and the candle and soap business grew into Procter & Gamble. Chicago's stockyards, opened in 1865, later overtook it, and Chicago had taken the nickname by 1875; winged pigs on four steamboat smokestacks in Cincinnati's riverfront park, set up in 1988, still recall the old name."
-    },
-    "why": "The river was never named, so St. Louis and Louisville fitted, and the two makers were left nameless. The stem now puts the city on the north bank of the Ohio, facing Kentucky, and names Procter and Gamble."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "St. Louis and Louisville were river cities in hog country too, and the two hooks are kept back. Say that the city stands on the north bank of the Ohio River, facing Kentucky, and name the two men, William Procter and James Gamble."
+  "check": {
+   "of": "84967c53f488",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Black_Belt_(geological_formation)"
+   ]
   }
  },
  "907e87144e": {
@@ -141,6 +78,159 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Only a local name that nobody is taught decides, and the Empire Mine or Placerville fits as well. Say that the miners called a place they dug 'the diggins' and that it is now a state park; or ask what the judge stopped, or why the rivers flooded the farms."
+  },
+  "check": {
+   "of": "b2e79ec36f15",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://law.resource.org/pub/us/case/reporter/F/0018/0018.f1.0753.pdf",
+    "https://en.wikipedia.org/wiki/Woodruff_v._North_Bloomfield_Gravel_Mining_Company",
+    "https://en.wikipedia.org/wiki/Malakoff_Diggins_State_Historic_Park"
+   ]
+  }
+ },
+ "5546ae62e1": {
+  "first": {
+   "question": "Whale oil from one New England port lit lamps across America and Europe, and the National Park Service still calls it the City that Lit the World. In the mid-1800s it was the leading whaling port on Earth, and in 1857 its whaling fleet reached 329 ships. Which port is it?",
+   "answer": "New Bedford",
+   "choices": [
+    "New Bedford",
+    "Nantucket",
+    "New London",
+    "Gloucester"
+   ],
+   "context": "New Bedford, where the Acushnet River meets Buzzards Bay and where the early chapters of Herman Melville's Moby-Dick are set, overtook Nantucket, whose silting harbor kept the big whale ships out. New London, in Connecticut, was another of the busiest whaling ports, while Gloucester's boats sailed for cod and other fish."
+  },
+  "first_hash": "1d8b9a6415",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1d8b9a6415",
+    "was": {
+     "question": "Whale oil from one New England port lit lamps across America and Europe, and the National Park Service still calls it the City that Lit the World. In the mid-1800s it was the leading whaling port on Earth, and in 1857 its whaling fleet reached 329 ships. Which port is it?",
+     "answer": "New Bedford",
+     "choices": [
+      "New Bedford",
+      "Nantucket",
+      "New London",
+      "Gloucester"
+     ],
+     "context": "New Bedford, where the Acushnet River meets Buzzards Bay and where the early chapters of Herman Melville's Moby-Dick are set, overtook Nantucket, whose silting harbor kept the big whale ships out. New London, in Connecticut, was another of the busiest whaling ports, while Gloucester's boats sailed for cod and other fish."
+    },
+    "why": "Nantucket, the other famous whaling port, fitted all but the fleet count. The stem now tells how a sandbar cost Nantucket its lead to a mainland port; Nantucket and New London (another of the busiest whaling ports, and in Connecticut) give way to two Massachusetts ports known for something else."
+   },
+   {
+    "round": "p2",
+    "from": "a2fcb4e6a5",
+    "was": {
+     "question": "Nantucket, an island off Massachusetts, was once the greatest whaling port in America. But whaleships grew bigger as the hunt moved to distant oceans, and a sandbar across the mouth of the island's harbor kept the big ones out. By the middle of the 1800s another Massachusetts port, with a deep harbor on the mainland, had passed it and led the world in whaling. Its whale oil lit so many lamps that people called it the City that Lit the World, and the hero of Herman Melville's novel Moby-Dick passes through it on his way to sea. Which port is it?",
+     "answer": "New Bedford",
+     "choices": [
+      "New Bedford",
+      "Gloucester",
+      "Salem",
+      "Plymouth"
+     ],
+     "context": "New Bedford stands where the Acushnet River meets Buzzards Bay. It passed Nantucket in the number of whaling voyages in 1823, and by 1840 a railroad could carry its oil inland, which no island could match. In 1857 its whaling fleet reached 329 ships. Gloucester's boats sailed for cod and other fish, Salem's ships grew rich on pepper and the China trade, and Plymouth is where the Pilgrims settled in 1620."
+    },
+    "why": "Ishmael tells it; Ahab leads"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Rule out the other famous whaling port: say that by the mid-1800s this mainland port had passed the island of Nantucket, whose harbor was blocked by a sandbar. As told, only a fleet count of 329 ships and a slogan part the two."
+  },
+  "check": {
+   "of": "d69d53e6607c",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The man who passes through New Bedford is Ishmael, who tells the story; many readers call Ahab the hero.",
+   "sources": [
+    "https://history.house.gov/Records-and-Research/Listing/pm_010/",
+    "https://www.nps.gov/nebe/learn/historyculture/whalingheritage.htm",
+    "https://en.wikipedia.org/wiki/New_Bedford,_Massachusetts",
+    "https://www.nps.gov/nebe/index.htm"
+   ],
+   "fix": [
+    [
+     "and the hero of Herman Melville",
+     "and the narrator of Herman Melville",
+     "Ishmael tells it; Ahab leads"
+    ]
+   ]
+  }
+ },
+ "a5c6d8937a": {
+  "first": {
+   "question": "One river city packed more pork than any other in the country by 1850. Farmers fattened hogs on the region's corn and drove them overland to its packing houses, and steamboats carried the cured pork downriver. A candle maker and a soap maker went into business there in 1837, using fat from its slaughterhouses. Its nickname was Porkopolis. Which city is it?",
+   "answer": "Cincinnati",
+   "choices": [
+    "Cincinnati",
+    "Chicago",
+    "Louisville",
+    "St. Louis"
+   ],
+   "context": "Cincinnati, on the Ohio River, was the first Porkopolis, and the candle and soap business grew into Procter & Gamble. Chicago's stockyards, opened in 1865, later overtook it, and Chicago had taken the nickname by 1875; winged pigs on four steamboat smokestacks in Cincinnati's riverfront park, set up in 1988, still recall the old name."
+  },
+  "first_hash": "207a61a983",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "207a61a983",
+    "was": {
+     "question": "One river city packed more pork than any other in the country by 1850. Farmers fattened hogs on the region's corn and drove them overland to its packing houses, and steamboats carried the cured pork downriver. A candle maker and a soap maker went into business there in 1837, using fat from its slaughterhouses. Its nickname was Porkopolis. Which city is it?",
+     "answer": "Cincinnati",
+     "choices": [
+      "Cincinnati",
+      "Chicago",
+      "Louisville",
+      "St. Louis"
+     ],
+     "context": "Cincinnati, on the Ohio River, was the first Porkopolis, and the candle and soap business grew into Procter & Gamble. Chicago's stockyards, opened in 1865, later overtook it, and Chicago had taken the nickname by 1875; winged pigs on four steamboat smokestacks in Cincinnati's riverfront park, set up in 1988, still recall the old name."
+    },
+    "why": "The river was never named, so St. Louis and Louisville fitted, and the two makers were left nameless. The stem now puts the city on the north bank of the Ohio, facing Kentucky, and names Procter and Gamble."
+   },
+   {
+    "round": "p2",
+    "from": "a5c6d8937a",
+    "was": {
+     "question": "One city on the north bank of the Ohio River, looking across the water to Kentucky, packed more pork than any other city in the country by 1850. Farmers fattened hogs on the region's corn and drove them overland to its packing houses, and steamboats carried the cured pork downriver. Fat from its slaughterhouses went into candles and soap, and in 1837 two of the men who made them there, William Procter and James Gamble, became partners. Its nickname was Porkopolis. Which city is it?",
+     "answer": "Cincinnati",
+     "choices": [
+      "Cincinnati",
+      "Chicago",
+      "Louisville",
+      "St. Louis"
+     ],
+     "context": "The candle and soap business grew into Procter & Gamble, which still has its headquarters in Cincinnati. Louisville is on the Ohio too, but on the south bank, in Kentucky, and St. Louis is on the Mississippi. Chicago, on Lake Michigan, opened its great stockyards in 1865, overtook Cincinnati, and had taken the nickname by 1875. Winged pigs on four steamboat smokestacks in Cincinnati's riverfront park, set up in 1988, still recall the old name."
+    },
+    "why": "it passed Cincinnati before 1865"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "St. Louis and Louisville were river cities in hog country too, and the two hooks are kept back. Say that the city stands on the north bank of the Ohio River, facing Kentucky, and name the two men, William Procter and James Gamble."
+  },
+  "check": {
+   "of": "4b2618e9fd29",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The context has Chicago open its stockyards in 1865 and then overtake Cincinnati. It is the other way round: Chicago won the pork packers' title during the Civil War (its packers passed Cincinnati by about 40,000 hogs in 1862), and the Union Stock Yard opened only on Christmas Day 1865. The old text had the same slip. Stem, key and choices are right.",
+   "sources": [
+    "https://encyclopedia.chicagohistory.org/pages/804.html",
+    "https://core.ac.uk/download/232767097.pdf",
+    "https://en.wikipedia.org/wiki/Union_Stock_Yards"
+   ],
+   "fix": [
+    [
+     "Chicago, on Lake Michigan, opened its great stockyards in 1865, overtook Cincinnati, and had taken the nickname by 1875.",
+     "Chicago, on Lake Michigan, overtook Cincinnati during the Civil War, opened its great stockyards in 1865, and had taken the nickname by 1875.",
+     "it passed Cincinnati before 1865"
+    ]
+   ]
   }
  }
 }

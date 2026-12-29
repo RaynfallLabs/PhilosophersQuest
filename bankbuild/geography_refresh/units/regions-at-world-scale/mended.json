@@ -1,5 +1,5 @@
 {
- "a35ee7da58": {
+ "4c9c2e8512": {
   "first": {
    "question": "Morocco's own name in Arabic, al-Maghrib, is also the name that Arab geographers of the Middle Ages gave a whole region of Africa: the Atlas Mountains and the plains along the Mediterranean coast, north of the Sahara. Today the Maghreb is counted as Morocco, Algeria and Tunisia, with Libya and Mauritania often added. What does the name mean?",
    "answer": "the west",
@@ -28,11 +28,45 @@
      "context": "Al-Maghrib means the west, the place where the sun sets: the westernmost lands the Arab conquests reached, and Morocco's official Arabic name is roughly 'the western kingdom'. The old Maghreb never took in what is now Mauritania, which only the wider modern use counts. The Arab lands from Egypt eastward are the Mashriq, 'the east', and Sahara is Arabic for deserts."
     },
     "why": "The stem never said where the namers stood, and it put the Atlas Mountains first, so \"the mountains\" was fair: it now gives Damascus and says that the name is a direction, and the choices are four directions."
+   },
+   {
+    "round": "p2",
+    "from": "a35ee7da58",
+    "was": {
+     "question": "Morocco's own name in Arabic, al-Maghrib, was once the name of a whole region of Africa. In the 600s Arab armies pushed on from Egypt along the southern shore of the Mediterranean toward the Atlantic. Their rulers, the caliphs, sat in Damascus, in Syria, near the other end of that sea. The Arabs who settled in the new lands gave them one name, for the direction in which they lay from Damascus. Today the Maghreb takes in Morocco itself, Tunisia and Algeria, and often Libya and Mauritania as well. What does the name mean?",
+     "answer": "the west",
+     "choices": [
+      "the west",
+      "the north",
+      "the south",
+      "the east"
+     ],
+     "context": "The word also means the place where the sun sets. From Damascus, near the eastern end of the Mediterranean, the new lands ran away toward the sunset for more than 2,000 miles. Morocco's official name in Arabic is roughly \"the western kingdom\". The Arab lands from Egypt eastward have a name to match, al-Mashriq, the east. Like many names of regions, it tells where the people who gave it were standing."
+    },
+    "why": "caliphs in Damascus from 661"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say where the geographers stood when they named it: in Baghdad, Damascus or Arabia, far off at the other end of the Arab lands, or that the word is also used for sunset. The stem describes the region by its Atlas Mountains first, so 'the mountains' is a fair answer from what it says."
+  },
+  "check": {
+   "of": "e584c99157f4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The first Arab army to go west from Egypt, in 647, was sent by a caliph at Medina. The caliphs sat in Damascus from 661, and the campaigns that won the Maghreb ran from 665 to 709, so 'the later 600s' fits the next sentence.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maghreb",
+    "https://en.wikipedia.org/wiki/Muslim_conquest_of_the_Maghreb"
+   ],
+   "fix": [
+    [
+     "In the 600s Arab armies pushed on from Egypt",
+     "In the later 600s Arab armies pushed on from Egypt",
+     "caliphs in Damascus from 661"
+    ]
+   ]
   }
  },
  "5616dc4480": {
@@ -64,11 +98,56 @@
      "context": "The olive tree needs the Mediterranean climate's mild, wet winters and hot, dry summers, so its limit, the olive-tree line, traces that climate's edge round the sea. Grapevines and fig trees grow far to the north, in Germany's Mosel vineyards and Palatinate gardens, and the cork oak grows wild only in south-western Europe and north-western Africa."
     },
     "why": "All that was said of the plant was true of the fig too: the stem now says that it is evergreen, is grown for its fruit and grows at both ends of the sea, which shuts out the fig, the vine and the cork oak."
+   },
+   {
+    "round": "p2",
+    "from": "5616dc4480",
+    "was": {
+     "question": "Some geographers draw the edge of the Mediterranean world along the farthest reach of one plant. It keeps its narrow, gray-green leaves all year, and people at both ends of the sea, from Spain to Lebanon, have grown it for its fruit for thousands of years. It does best where winters are mild and wet and summers are hot and dry. A hard frost can injure even an old one, so its line runs close to the coasts. Which plant draws the line?",
+     "answer": "the olive tree",
+     "choices": [
+      "the olive tree",
+      "the grapevine",
+      "the fig tree",
+      "the cork oak"
+     ],
+     "context": "A line credited to the French writer Georges Duhamel says that the Mediterranean ends where the olive tree no longer grows. Grapevines and fig trees like the same weather, but they drop their leaves in the fall, and they grow as far north as Germany, in the vineyards of the Mosel and the gardens of the Palatinate. The cork oak keeps its leaves, but it is grown for its bark, and it is native only to the western part of the Mediterranean."
+    },
+    "why": "Germany is not the limit; Portugal is on the Atlantic"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Everything said of the plant is true of the fig as well, and only fame picks the other. Give one fact that parts them: it keeps its leaves all year (figs and vines drop theirs), and it grows at both ends of the sea, which the cork oak does not."
+  },
+  "check": {
+   "of": "ea601d217886",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'As far north as Germany' reads as the limit, and vines grow in England and Denmark. The cork oak is native to Portugal, on the Atlantic, as well (southwest Europe and northwest Africa).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Olive",
+    "https://en.wikipedia.org/wiki/Quercus_suber",
+    "https://en.wikipedia.org/wiki/Common_fig"
+   ],
+   "fix": [
+    [
+     "and they grow as far north as Germany, in the vineyards of the Mosel and the gardens of the Palatinate.",
+     "and they grow far to the north, in Germany's Mosel vineyards and the gardens of the Palatinate.",
+     "Germany is not the limit"
+    ],
+    [
+     "it is native only to the western part of the Mediterranean.",
+     "it is native only to southwestern Europe and northwestern Africa.",
+     "Portugal is on the Atlantic"
+    ],
+    [
+     "card: they ripen as far north as Germany's Mosel vineyards.",
+     "they ripen well north of it, in Germany's Mosel vineyards.",
+     "Germany is not the limit"
+    ]
+   ]
   }
  }
 }

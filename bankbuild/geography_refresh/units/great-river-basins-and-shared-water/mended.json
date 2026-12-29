@@ -1,40 +1,4 @@
 {
- "2444a4e253": {
-  "first": {
-   "question": "In the rainforest of southern Venezuela, Alexander von Humboldt and Aimé Bonpland explored a waterway in 1800 that does what rivers almost never do. It breaks away from the upper Orinoco and carries part of the Orinoco's water south to the Rio Negro and on to the Amazon, joining two great river basins. Which waterway is it?",
-   "answer": "the Casiquiare",
-   "choices": [
-    "the Casiquiare",
-    "the Caroní",
-    "the Apure",
-    "the Guaviare"
-   ],
-   "context": "The Casiquiare, in Venezuela's Amazonas state, runs more than 300 km from the Orinoco to the Rio Negro, and it is the largest river on Earth that links two major river systems. The Caroní, the Apure and the Guaviare all flow into the Orinoco and stay in its basin."
-  },
-  "first_hash": "aeb272cc9c",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "aeb272cc9c",
-    "was": {
-     "question": "In the rainforest of southern Venezuela, Alexander von Humboldt and Aimé Bonpland explored a waterway in 1800 that does what rivers almost never do. It breaks away from the upper Orinoco and carries part of the Orinoco's water south to the Rio Negro and on to the Amazon, joining two great river basins. Which waterway is it?",
-     "answer": "the Casiquiare",
-     "choices": [
-      "the Casiquiare",
-      "the Caroní",
-      "the Apure",
-      "the Guaviare"
-     ],
-     "context": "The Casiquiare, in Venezuela's Amazonas state, runs more than 300 km from the Orinoco to the Rio Negro, and it is the largest river on Earth that links two major river systems. The Caroní, the Apure and the Guaviare all flow into the Orinoco and stay in its basin."
-    },
-    "why": "All four choices were local rivers that no class teaches, and nothing pointed to one. The stem now names the Casiquiare, tells what it does and asks which two great rivers it joins, with Venezuela's greatest river and northern Brazil to settle it. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The scene is well told, but all four choices are river names of Venezuela and Colombia that no class teaches, and nothing points to one. Name the Casiquiare in the stem and ask what it does that rivers almost never do, or which two great rivers it joins."
-  }
- },
  "b6c7b9e0db": {
   "first": {
    "question": "Six great rivers of the Indus system flow down from Tibet, the Himalaya and the mountains of Kashmir, a region that three countries each administer in part, onto the plains of the Punjab, whose Persian name means 'five waters'. After nine years of talks, with the World Bank's help, India and Pakistan signed the Indus Waters Treaty in 1960. How did the treaty share out the rivers?",
@@ -69,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the new border of 1947 cut across the rivers, that the two countries would not trust each other to run any one river together, and that some of the six lie nearer to India's farms and some nearer to Pakistan's. Now all four ways of sharing fit the stem."
+  },
+  "check": {
+   "of": "dc0b38476fe1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Nothing to mend, for every line stands in the past tense. For the lead: India has held the treaty in abeyance since April 23, 2025, and on August 31, 2026 an arbitration court ruled that it may not; India rejects the court. The bank says nothing of it.",
+   "sources": [
+    "https://transboundarywaters.ceoas.oregonstate.edu/sites/transboundarywaters.ceoas.oregonstate.edu/files/Database/ResearchProjects/casestudies/indus.pdf",
+    "https://en.wikipedia.org/wiki/Indus_Waters_Treaty"
+   ]
   }
  },
  "eee00182d0": {
@@ -105,6 +80,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A bare count that nothing in the stem leads to: 8, 10 and 12 all fit. Ask instead for something that a reader can reason or know, such as which four capitals stand on it, or name most of the countries and leave the last to be found."
+  },
+  "check": {
+   "of": "458a8d07cad6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.moldpres.md/eng/other/on-september-12-2007-first-oil-tank-docked-in-giurgiulesti-",
+    "https://en.wikipedia.org/wiki/Port_of_Giurgiule%C8%99ti",
+    "https://ipn.md/en/marian-lupu-reiterates-highway-at-palanca-was-ceded-10-years-7967_991267.html",
+    "https://www.ebrd.com/home/news-and-events/news/2022/moldovas-strategic-danube-port-offers-a-lifeline-for-ukraine.html"
+   ]
   }
  },
  "8bf8ad884d": {
@@ -141,6 +128,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say where the river rises and how slowly it comes: it begins in wet hills more than 1,000 km to the north-west, where the rain falls from December to March, and creeps for months over nearly flat land. The stem gives no source, so rain from the Congo or springs under the desert fit too."
+  },
+  "check": {
+   "of": "2a3861c4bd6d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Okavango_River",
+    "https://en.wikipedia.org/wiki/Okavango_Delta",
+    "https://link.springer.com/article/10.1007/s10661-023-11448-7",
+    "https://www.nationalgeographic.org/society/?p=18315"
+   ]
   }
  },
  "f95c8eea21": {
@@ -177,6 +176,92 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "As told, 'both oceans' fits better than the answer. Say that the Divide splits in two there and its branches run right round the basin, so that high ground stands on every side of it."
+  },
+  "check": {
+   "of": "1e4cbf8075db",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Great_Divide_Basin",
+    "https://en.wikipedia.org/wiki/Continental_divide",
+    "https://summitpost.org/great-divide-basin/320299",
+    "https://en.wikipedia.org/wiki/Wamsutter,_Wyoming"
+   ]
+  }
+ },
+ "2444a4e253": {
+  "first": {
+   "question": "In the rainforest of southern Venezuela, Alexander von Humboldt and Aimé Bonpland explored a waterway in 1800 that does what rivers almost never do. It breaks away from the upper Orinoco and carries part of the Orinoco's water south to the Rio Negro and on to the Amazon, joining two great river basins. Which waterway is it?",
+   "answer": "the Casiquiare",
+   "choices": [
+    "the Casiquiare",
+    "the Caroní",
+    "the Apure",
+    "the Guaviare"
+   ],
+   "context": "The Casiquiare, in Venezuela's Amazonas state, runs more than 300 km from the Orinoco to the Rio Negro, and it is the largest river on Earth that links two major river systems. The Caroní, the Apure and the Guaviare all flow into the Orinoco and stay in its basin."
+  },
+  "first_hash": "aeb272cc9c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "aeb272cc9c",
+    "was": {
+     "question": "In the rainforest of southern Venezuela, Alexander von Humboldt and Aimé Bonpland explored a waterway in 1800 that does what rivers almost never do. It breaks away from the upper Orinoco and carries part of the Orinoco's water south to the Rio Negro and on to the Amazon, joining two great river basins. Which waterway is it?",
+     "answer": "the Casiquiare",
+     "choices": [
+      "the Casiquiare",
+      "the Caroní",
+      "the Apure",
+      "the Guaviare"
+     ],
+     "context": "The Casiquiare, in Venezuela's Amazonas state, runs more than 300 km from the Orinoco to the Rio Negro, and it is the largest river on Earth that links two major river systems. The Caroní, the Apure and the Guaviare all flow into the Orinoco and stay in its basin."
+    },
+    "why": "All four choices were local rivers that no class teaches, and nothing pointed to one. The stem now names the Casiquiare, tells what it does and asks which two great rivers it joins, with Venezuela's greatest river and northern Brazil to settle it. KEY CHANGED."
+   },
+   {
+    "round": "p2",
+    "from": "2444a4e253",
+    "was": {
+     "question": "Alexander von Humboldt, a German scientist, and Aimé Bonpland, a French botanist, traveled by boat on the Casiquiare in the year 1800. This river runs through the rainforest of southern Venezuela, and it does what rivers almost never do. It breaks away from Venezuela's greatest river, flows southwest for more than 300 km, and pours into a branch of a second giant, whose waters cross northern Brazil to the Atlantic. High ground nearly always parts one great river from the next, and a leading geographer in Paris had firmly denied that any such link existed. Which two great rivers does the Casiquiare join?",
+     "answer": "The Orinoco and the Amazon",
+     "choices": [
+      "The Orinoco and the Amazon",
+      "The Orinoco and the Magdalena",
+      "The Paraná and the Amazon",
+      "The Magdalena and the Paraná"
+     ],
+     "context": "The Casiquiare takes part of the upper Orinoco's water, by one measurement about 30 percent of it, and carries it to the Rio Negro, which flows on into the Amazon. It is the largest river on Earth that links two great river systems. The land there is so nearly flat that no high ridge keeps the two apart. Philippe Buache, the French king's geographer, had denied the link, but people who lived and traveled there already knew of it, and Humboldt's journey settled the matter in Europe. The Magdalena runs north through Colombia between two ranges of the Andes, and the Paraná runs south through Brazil, Paraguay and Argentina."
+    },
+    "why": "Philippe died in 1773"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The scene is well told, but all four choices are river names of Venezuela and Colombia that no class teaches, and nothing points to one. Name the Casiquiare in the stem and ask what it does that rivers almost never do, or which two great rivers it joins."
+  },
+  "check": {
+   "of": "13d2a7194b33",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The context names the wrong man. The denial that is quoted (the link is 'a monstrous error in geography') is dated 1798, and Philippe Buache had died on January 24, 1773. The map of Guiana of 1798 is catalogued under his nephew, (Jean-)Nicolas Buache, who was also the king's geographer. The mender's source, and some others, mix the two up. The stem ('a leading geographer in Paris had firmly denied'), the choices, the key and the card are right.",
+   "sources": [
+    "https://journals.openedition.org/cybergeo/25478",
+    "https://en.wikipedia.org/wiki/Philippe_Buache",
+    "https://geographicus.com/P/RareMaps/buacheneuville",
+    "https://dia.upenn.edu/en/maps/FGU0046/",
+    "https://www.enciclopedia.cat/biosfera/casiquiare",
+    "https://www.mdpi.com/2073-4441/11/10/2068/htm",
+    "https://en.wikipedia.org/wiki/Casiquiare_canal"
+   ],
+   "fix": [
+    [
+     "Philippe Buache, the French king's geographer, had denied the link, but",
+     "Nicolas Buache, the geographer in Paris, had called the link a monstrous error on a map of 1798, but",
+     "Philippe died in 1773"
+    ]
+   ]
   }
  }
 }

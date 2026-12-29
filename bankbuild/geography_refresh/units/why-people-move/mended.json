@@ -1,40 +1,4 @@
 {
- "a4b3007671": {
-  "first": {
-   "question": "Ernst Georg Ravenstein, a German-born mapmaker working in London, went county by county through the birthplaces in Britain's censuses of 1871 and 1881, setting where people were born against where they lived. In 1885 he drew from them 'laws of migration' that geographers still cite. Which pattern did he find?",
-   "answer": "Most moved only a short way from home",
-   "choices": [
-    "Most moved only a short way from home",
-    "Most of them headed straight for London",
-    "Country people moved less than townsfolk",
-    "Big towns grew mostly from their own births"
-   ],
-   "context": "Ravenstein wrote that 'the great body of our migrants only proceed a short distance', often to the next town or county. Those who did go far went mostly to the great centers of commerce and industry, such as London; country people moved more than townsfolk; and the big towns grew more from newcomers than from their own births. Geographers now sort such reasons into push and pull: what drives people out of a place, and what draws them to another."
-  },
-  "first_hash": "64cb6265bf",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "64cb6265bf",
-    "was": {
-     "question": "Ernst Georg Ravenstein, a German-born mapmaker working in London, went county by county through the birthplaces in Britain's censuses of 1871 and 1881, setting where people were born against where they lived. In 1885 he drew from them 'laws of migration' that geographers still cite. Which pattern did he find?",
-     "answer": "Most moved only a short way from home",
-     "choices": [
-      "Most moved only a short way from home",
-      "Most of them headed straight for London",
-      "Country people moved less than townsfolk",
-      "Big towns grew mostly from their own births"
-     ],
-     "context": "Ravenstein wrote that 'the great body of our migrants only proceed a short distance', often to the next town or county. Those who did go far went mostly to the great centers of commerce and industry, such as London; country people moved more than townsfolk; and the big towns grew more from newcomers than from their own births. Geographers now sort such reasons into push and pull: what drives people out of a place, and what draws them to another."
-    },
-    "why": "'Which pattern did he find?' could be asking for anything, and nothing told what the counts showed. The law is now told and the question asks what in the tables showed it, which a reader can reason out. NEW KEY (and a new card sentence)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "'Which pattern did he find?' could ask for anything, and the stem gives no hint of what the counts showed; that most headed for London fits just as well. Say that in county after county most of the newcomers had been born in the county next door, and few at the far end of the country, and ask how far most migrants went."
-  }
- },
  "11ac95ae20": {
   "first": {
    "question": "Oil money once made one of Africa's great coastal cities, home to millions, one of the most expensive places on Earth for foreigners to live, and a low sandy spit lined with clubs and restaurants lies just off its shore. Traders shipped captives across the Atlantic from its harbor for more than two centuries, and historians rank it the busiest slave port of the whole trade. Which city is it?",
@@ -69,6 +33,87 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Lagos has oil money, millions of people, high prices, sandy islands with clubs and a slave-trading past. Say that the Portuguese founded the city in 1576, that Portuguese is still its language, that it lies south of the equator, and that most of the captives were shipped to Brazil."
+  },
+  "check": {
+   "of": "f3db79ece9df",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Luanda",
+    "https://grokipedia.com/page/Luanda",
+    "https://www.mdpi.com/2313-5778/8/1/29"
+   ]
+  }
+ },
+ "a4b3007671": {
+  "first": {
+   "question": "Ernst Georg Ravenstein, a German-born mapmaker working in London, went county by county through the birthplaces in Britain's censuses of 1871 and 1881, setting where people were born against where they lived. In 1885 he drew from them 'laws of migration' that geographers still cite. Which pattern did he find?",
+   "answer": "Most moved only a short way from home",
+   "choices": [
+    "Most moved only a short way from home",
+    "Most of them headed straight for London",
+    "Country people moved less than townsfolk",
+    "Big towns grew mostly from their own births"
+   ],
+   "context": "Ravenstein wrote that 'the great body of our migrants only proceed a short distance', often to the next town or county. Those who did go far went mostly to the great centers of commerce and industry, such as London; country people moved more than townsfolk; and the big towns grew more from newcomers than from their own births. Geographers now sort such reasons into push and pull: what drives people out of a place, and what draws them to another."
+  },
+  "first_hash": "64cb6265bf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "64cb6265bf",
+    "was": {
+     "question": "Ernst Georg Ravenstein, a German-born mapmaker working in London, went county by county through the birthplaces in Britain's censuses of 1871 and 1881, setting where people were born against where they lived. In 1885 he drew from them 'laws of migration' that geographers still cite. Which pattern did he find?",
+     "answer": "Most moved only a short way from home",
+     "choices": [
+      "Most moved only a short way from home",
+      "Most of them headed straight for London",
+      "Country people moved less than townsfolk",
+      "Big towns grew mostly from their own births"
+     ],
+     "context": "Ravenstein wrote that 'the great body of our migrants only proceed a short distance', often to the next town or county. Those who did go far went mostly to the great centers of commerce and industry, such as London; country people moved more than townsfolk; and the big towns grew more from newcomers than from their own births. Geographers now sort such reasons into push and pull: what drives people out of a place, and what draws them to another."
+    },
+    "why": "'Which pattern did he find?' could be asking for anything, and nothing told what the counts showed. The law is now told and the question asks what in the tables showed it, which a reader can reason out. NEW KEY (and a new card sentence)."
+   },
+   {
+    "round": "p2",
+    "from": "a4b3007671",
+    "was": {
+     "question": "Ernst Georg Ravenstein, a German-born mapmaker in London, wanted to know how people moved about Britain. The censuses of 1871 and 1881 told where people had been born and where they were living, but not how far anyone had moved. Ravenstein set the two side by side, county by county. In 1885 he wrote that most of the people who moved had not gone far, the best known of the \"laws of migration\" that geographers still cite. What in the census tables showed him that?",
+     "answer": "Most newcomers came from the county next door",
+     "choices": [
+      "Most newcomers came from the county next door",
+      "Most people still lived where they were born",
+      "London had newcomers from every county",
+      "Few newcomers had been born in other lands"
+     ],
+     "context": "In county after county, most of the people who had been born elsewhere had come from one of the counties on its borders. The number who had never left home could not have shown it, for that says nothing of how far the others went. Ravenstein also wrote that those who did go far went mostly to great centers of trade and industry, and that as people near a growing city moved in, others from farther out came to fill the gaps, until the city's pull was felt, step by step, in the farthest corner of the kingdom. Geographers now sort the reasons for moving into push and pull: what drives people out of a place, and what draws them to another."
+    },
+    "why": "source says only 'generally'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'Which pattern did he find?' could ask for anything, and the stem gives no hint of what the counts showed; that most headed for London fits just as well. Say that in county after county most of the newcomers had been born in the county next door, and few at the far end of the country, and ask how far most migrants went."
+  },
+  "check": {
+   "of": "b04652be2a88",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The source (Corbett, 2003) says that most people born in other counties 'had generally come from bordering counties'. 'In county after county' says more than that: London, which drew people from every part of the land, was likely an exception. Ravenstein's own tables could not be read, so no share is given.",
+   "sources": [
+    "https://escholarship.org/content/qt3018p230/qt3018p230.pdf",
+    "https://comparativepopulationstudies.de/index.php/CPoS/article/download/369/310"
+   ],
+   "fix": [
+    [
+     "In county after county, most of the people who had been born elsewhere had come from one of the counties on its borders.",
+     "As a rule, most of the people in a county who had been born elsewhere had come from one of the counties on its borders.",
+     "source says only 'generally'"
+    ]
+   ]
   }
  },
  "1ef93a392f": {
@@ -100,11 +145,45 @@
      "context": "Close to nine in ten of Qatar's people are foreigners, most of them workers and many of them men from India, Bangladesh, Nepal and other lands, and foreigners hold nearly 95 in every 100 jobs, while Qatari citizens are only about one in nine. Its babies are born at the ordinary ratio of about 104 boys to 100 girls. The United Arab Emirates comes next on the list, with about 175 men to every 100 women."
     },
     "why": "The stem gave the count and nothing of how people live there, so women leaving to marry could not be ruled out. The fourfold growth and the building now settle it."
+   },
+   {
+    "round": "p2",
+    "from": "1ef93a392f",
+    "was": {
+     "question": "Qatar, a flat desert peninsula jutting into the Persian Gulf (Arabian Gulf), has more men for each woman than any other country: about 244 men to every 100 women, by United Nations figures. Oil and gas have made it rich. Since 2000 its population has grown more than fourfold, to about three million, while towers, highways, a subway and the stadiums of the 2022 World Cup went up. What explains the gap between men and women?",
+     "answer": "Foreign workers, most of them men",
+     "choices": [
+      "Foreign workers, most of them men",
+      "Far more boys than girls born each year",
+      "Young women leaving to marry abroad",
+      "Young men moving in from its countryside"
+     ],
+     "context": "Close to nine in ten of Qatar's people are foreigners, most of them workers and many of them men from India, Bangladesh, Nepal and other lands, who hold nearly 95 in every 100 jobs. By Qatar's rules a foreigner may bring his wife and children to live there only if his job and his pay are above a set level, so few laborers can. Babies are born at the ordinary ratio of about 104 boys to 100 girls. The United Arab Emirates comes next on the list, with about 175 men to every 100 women."
+    },
+    "why": "'who' pointed at the wrong group"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem gives the count and nothing of how people live there, so women leaving to marry cannot be ruled out. Say that gas and oil made Qatar rich within a lifetime, and that it has raised towers, roads and stadiums while its own citizens number only a few hundred thousand."
+  },
+  "check": {
+   "of": "da0ba8077466",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "As the sentence now stands, 'who' makes the men from India, Bangladesh and Nepal hold the 95 in 100 jobs. It is the foreigners of every land together who hold them.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Demographics_of_Qatar",
+    "https://www.qna.org.qa/en/newsbulletins/2023-12/03/0044-MoI-Announces-Revised-Regulations-for-Family-Visit%2C-Residence-Visas"
+   ],
+   "fix": [
+    [
+     "Nepal and other lands, who hold nearly 95 in every 100 jobs.",
+     "Nepal and other lands. Foreigners hold nearly 95 in every 100 jobs.",
+     "'who' pointed at the wrong group"
+    ]
+   ]
   }
  }
 }

@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Tall, open near the top and standing over the roofs of houses is also a chimney. Give the weather that makes the answer follow: summer afternoons in Yazd pass 40 degrees C, and the openings face the wind."
+  },
+  "check": {
+   "of": "5a26d2b48766",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yazd",
+    "https://grokipedia.com/page/Windcatcher",
+    "https://www.kavehfarrokh.com/?p=6670"
+   ]
   }
  },
  "8492f1bcba": {
@@ -69,42 +80,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Deep pits, pools and thick walls fit a store of drinking water just as well, and the stem leaves out what the pools were for. Say that the desert sky is clear and that winter nights there fall below freezing, so that the wall kept the low sun off the thin sheets of water by day."
-  }
- },
- "3b2f1ad09c": {
-  "first": {
-   "question": "Bedouin herders of the Arabian and Syrian deserts for centuries moved with their camels, goats and sheep between pastures and water a few times a year, carrying their homes on their camels. Curtains divide each long, low tent into a side for men and guests, a side for the family and a place to cook. What are the tents made of?",
-   "answer": "Cloth woven of goat hair",
-   "choices": [
-    "Cloth woven of goat hair",
-    "Felt pressed from sheep's wool",
-    "Mats woven of palm fronds",
-    "Animal hides sewn together"
-   ],
-   "context": "The Bedouin tent is woven from black goat hair, and its Arabic name, bayt al-sha'r, means 'house of hair'; Bedouin women weave the long strips of cloth, often on looms set on the ground. Felt pressed from sheep's wool covers the round yurts of the Central Asian steppe, and the Tuareg of the Sahara cover some of their tents with goatskins and others with mats."
   },
-  "first_hash": "d89f63e69f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "d89f63e69f",
-    "was": {
-     "question": "Bedouin herders of the Arabian and Syrian deserts for centuries moved with their camels, goats and sheep between pastures and water a few times a year, carrying their homes on their camels. Curtains divide each long, low tent into a side for men and guests, a side for the family and a place to cook. What are the tents made of?",
-     "answer": "Cloth woven of goat hair",
-     "choices": [
-      "Cloth woven of goat hair",
-      "Felt pressed from sheep's wool",
-      "Mats woven of palm fronds",
-      "Animal hides sewn together"
-     ],
-     "context": "The Bedouin tent is woven from black goat hair, and its Arabic name, bayt al-sha'r, means 'house of hair'; Bedouin women weave the long strips of cloth, often on looms set on the ground. Felt pressed from sheep's wool covers the round yurts of the Central Asian steppe, and the Tuareg of the Sahara cover some of their tents with goatskins and others with mats."
-    },
-    "why": "Hides and felt fitted the old stem, and the reader asked why goat hair. The material is now told, and the question asks how a cloth full of holes keeps out the rain. NEW KEY (and a new card sentence)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem gives the herders camels, goats and sheep alike, so hides or sheep's felt fit as well. Say that the women spin and weave the long dark strips on ground looms, and that the Bedouin call the tent a 'house of hair'."
+  "check": {
+   "of": "d676175c35bd",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yakhch%C4%81l"
+   ]
   }
  },
  "ddc262fef2": {
@@ -141,6 +125,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The city is placed nowhere, and all four choices are cold cities with miles of indoor walkways, so only the nickname decides. Add a word on where or who: 'the largest city of Quebec', or 'where most people speak French'."
+  },
+  "check": {
+   "of": "b36b6dd34659",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Montreal",
+    "https://en.wikipedia.org/wiki/Underground_City,_Montreal"
+   ]
   }
  },
  "112bcc5837": {
@@ -177,6 +171,87 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what stands under the legs and what rules the others out, such as: the modules come apart, have no engines, are far too heavy to lift by air, and each leg ends in a broad foot made to slide over snow. Nothing told now parts skis from tracks, wheels or helicopters."
+  },
+  "check": {
+   "of": "c5a3348f6c8c",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Halley_Research_Station",
+    "https://grokipedia.com/page/Halley_Research_Station"
+   ]
+  }
+ },
+ "0b4ba77ebc": {
+  "first": {
+   "question": "Bedouin herders of the Arabian and Syrian deserts for centuries moved with their camels, goats and sheep between pastures and water a few times a year, carrying their homes on their camels. Curtains divide each long, low tent into a side for men and guests, a side for the family and a place to cook. What are the tents made of?",
+   "answer": "Cloth woven of goat hair",
+   "choices": [
+    "Cloth woven of goat hair",
+    "Felt pressed from sheep's wool",
+    "Mats woven of palm fronds",
+    "Animal hides sewn together"
+   ],
+   "context": "The Bedouin tent is woven from black goat hair, and its Arabic name, bayt al-sha'r, means 'house of hair'; Bedouin women weave the long strips of cloth, often on looms set on the ground. Felt pressed from sheep's wool covers the round yurts of the Central Asian steppe, and the Tuareg of the Sahara cover some of their tents with goatskins and others with mats."
+  },
+  "first_hash": "d89f63e69f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d89f63e69f",
+    "was": {
+     "question": "Bedouin herders of the Arabian and Syrian deserts for centuries moved with their camels, goats and sheep between pastures and water a few times a year, carrying their homes on their camels. Curtains divide each long, low tent into a side for men and guests, a side for the family and a place to cook. What are the tents made of?",
+     "answer": "Cloth woven of goat hair",
+     "choices": [
+      "Cloth woven of goat hair",
+      "Felt pressed from sheep's wool",
+      "Mats woven of palm fronds",
+      "Animal hides sewn together"
+     ],
+     "context": "The Bedouin tent is woven from black goat hair, and its Arabic name, bayt al-sha'r, means 'house of hair'; Bedouin women weave the long strips of cloth, often on looms set on the ground. Felt pressed from sheep's wool covers the round yurts of the Central Asian steppe, and the Tuareg of the Sahara cover some of their tents with goatskins and others with mats."
+    },
+    "why": "Hides and felt fitted the old stem, and the reader asked why goat hair. The material is now told, and the question asks how a cloth full of holes keeps out the rain. NEW KEY (and a new card sentence)."
+   },
+   {
+    "round": "p2",
+    "from": "3b2f1ad09c",
+    "was": {
+     "question": "Bedouin herders of the Arabian and Syrian deserts for centuries carried their homes with them on their camels: long, low tents of goat hair in its natural black, which the women spun and wove themselves. The weave is coarse. In dry weather daylight shows through its tiny holes, and hot air escapes through them. On a day of winter rain the cloth soaks up the first of the water, and after that it keeps the family dry. What happens to the cloth when it gets wet?",
+     "answer": "Its threads swell and close the holes",
+     "choices": [
+      "Its threads swell and close the holes",
+      "Its dye runs and fills up the holes",
+      "Its threads shrink and pull apart",
+      "Its hairs stand up and shake off the drops"
+     ],
+     "context": "Hair takes in water, so each wet thread grows thicker until the holes in the weave are nearly shut, and the natural oil of goat hair helps to shed the rain as well. One cloth serves in both seasons: airy in the heat, tight in the wet. In Arabic the tent is called bayt al-sha'r, \"house of hair\". Curtains divide it into a side for men and guests, a side for the family and a place to cook. Herders of the Central Asian steppe cover their round yurts with felt pressed from sheep's wool instead."
+    },
+    "why": "some bought it in towns"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem gives the herders camels, goats and sheep alike, so hides or sheep's felt fit as well. Say that the women spin and weave the long dark strips on ground looms, and that the Bedouin call the tent a 'house of hair'."
+  },
+  "check": {
+   "of": "a561750013bd",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The key is borne out by several independent accounts (the Bibliotheca Alexandrina, PBS and, as a search extract, Lund University): the wet yarn swells and closes the holes. The one page that says the cloth 'shrank together' describes the same closing, so the wrong choice 'Its threads shrink and pull apart' stays false, for it would open the holes. But 'which the women spun and wove themselves' is told of all the Bedouin of Arabia and Syria, and many bought their tent cloth from professional weavers in Aleppo, Homs and other towns.",
+   "sources": [
+    "https://craftsofsyria.uvic.ca/aleppo-weavers-of-tent-fabrics/",
+    "https://www.pbs.org/lawrenceofarabia/revolt/shelter.html",
+    "https://www.bibalex.org/SCIplanet/en/Article/Details?id=13512"
+   ],
+   "fix": [
+    [
+     "which the women spun and wove themselves.",
+     "which the women often spun and wove themselves.",
+     "some bought it in towns"
+    ]
+   ]
   }
  },
  "383f4fdfa6": {
@@ -208,11 +283,45 @@
      "context": "Farmers heap water hyacinth, a floating water plant, into thick beds held together with bamboo and plant on top; the rafts rise and fall with the water, and when the flood drains away the rotted beds go onto the winter fields. The United Nations' Food and Agriculture Organization (FAO) named these floating gardens a Globally Important Agricultural Heritage System in 2015."
     },
     "why": "Dikes, heaped beds and reed islands fitted a flooded field, and nothing spoke of the weed. The weed is now told in the stem, the fields stay under water, and the question asks how the farmers do it. The key says the same fact in new words."
+   },
+   {
+    "round": "p2",
+    "from": "383f4fdfa6",
+    "was": {
+     "question": "In the low wetlands of south-central Bangladesh, the rainy season floods many fields for months each year. A water weed with spongy stalks, the water hyacinth, spreads over the flood so thickly that it can stop a boat; it was brought from South America for its flowers more than a century ago. Yet farmers there have found a use for the weed. They grow okra, gourds and other vegetables while their fields still lie under water. How do they manage it?",
+     "answer": "They plant on rafts heaped up from the weed",
+     "choices": [
+      "They plant on rafts heaped up from the weed",
+      "They hold the flood back with walls of the weed",
+      "They sow under the water, among the weed's roots",
+      "They dig the weed into the soil before the rains"
+     ],
+     "context": "Water hyacinth floats by itself on its spongy stalks, so a thick heap of it makes a raft. Farmers lay it over bamboo, plant on top, and let the raft rise and fall with the flood, so the crops stay above the water. When the land drains, the rotted beds go onto the winter fields to feed them. The United Nations' Food and Agriculture Organization (FAO) named these floating gardens a Globally Important Agricultural Heritage System in 2015."
+    },
+    "why": "bamboo goes on the weed"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Dikes, heaped beds and reed islands all fit a flooded field; nothing speaks of floating or of the weed. Add: 'The water is too deep there for raised beds, and a fast-growing weed with air-filled stems chokes the channels', or give the rafts and ask what lets them ride out the flood."
+  },
+  "check": {
+   "of": "b3d74a85f0b1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The FAO and Wageningen accounts have the bamboo laid on a first layer of floating hyacinth, with more of the weed heaped on it, not the weed laid over bamboo.",
+   "sources": [
+    "https://www.fao.org/giahs/around-the-world/designated-sites/asia-and-the-pacific/floating-garden-agricultural-practices/en",
+    "https://edepot.wur.nl/90992"
+   ],
+   "fix": [
+    [
+     "Farmers lay it over bamboo, plant on top, and let the raft rise and fall with the flood, so the crops stay above the water.",
+     "Farmers lay bamboo poles across the floating weed, heap more of it on them, and plant on top. The raft rises and falls with the flood, so the crops stay above the water.",
+     "bamboo goes on the weed"
+    ]
+   ]
   }
  }
 }

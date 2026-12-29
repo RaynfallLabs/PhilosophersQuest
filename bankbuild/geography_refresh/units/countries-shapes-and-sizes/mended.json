@@ -33,9 +33,20 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem names no empire, only 'diplomats', and as told a road to China or a home for the Wakhi fits better. Say that in the 1890s Russia held the land to the north of the strip and Britain ruled India to the south, and that each feared the other's armies at its border."
+  },
+  "check": {
+   "of": "acef997c8da5",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wakhan_Corridor",
+    "https://qdl.qa/en/archive/81055/vdc_100023947391.0x000026",
+    "https://blogs.loc.gov/maps/2019/07/the-great-game-and-the-boundaries-of-afghanistan/"
+   ]
   }
  },
- "699c1f4ca9": {
+ "b40de9325b": {
   "first": {
    "question": "Suppose you look at a map of Central Asia. In a river valley below high mountains, a district of about 80,000 people is ringed on every side by one neighboring country, yet it wears the color of a different country, and almost all of its people are Tajiks. Which country does the district belong to?",
    "answer": "Uzbekistan",
@@ -64,11 +75,63 @@
      "context": "The district, So'x (Sokh), belongs to Uzbekistan though Kyrgyzstan surrounds it, and about 99 in every 100 of its people are Tajiks. Soviet planners drew these lines when the lands on both sides lay inside the Soviet Union, and Sokh is one of a few pockets of Uzbekistan inside Kyrgyzstan."
     },
     "why": "KEY CHANGED. Neither the district nor the country around it was named, and the last clue pointed to Tajikistan: the stem now tells all three and asks how lines that nobody noticed came to shut people in."
+   },
+   {
+    "round": "p2",
+    "from": "699c1f4ca9",
+    "was": {
+     "question": "So'x (Sokh) is a district of about 80,000 people in a river valley of Central Asia. Nearly all of them are Tajiks. Kyrgyzstan surrounds the valley on every side, yet the district belongs to Uzbekistan. Planners drew these lines when the Soviet Union ruled the whole region, and in those days people crossed them freely and hardly noticed them. Today the way out of Sokh to the rest of Uzbekistan leads through guarded posts, and in times of quarrel it has been shut. What has happened to the lines since the planners drew them?",
+     "answer": "They have become borders between countries",
+     "choices": [
+      "They have become borders between countries",
+      "They have been moved to ring the valley in",
+      "They have been drawn afresh to end a war",
+      "They have been given over to Tajikistan"
+     ],
+     "context": "The Soviet Union broke up in 1991, and Uzbekistan, Kyrgyzstan and Tajikistan each became a country. Lines that had run inside one great state now ran between them, though the Soviet planners had never meant them as frontiers. Sokh was left an enclave, a piece of land ringed by another country. It is one of a few such pockets of Uzbekistan inside Kyrgyzstan."
+    },
+    "why": "about 87,000 in 2025; planes fly there too; others handed over in 2026"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem names neither the district nor the country round it, and its last clue points at Tajikistan, which has a district of just this sort in the same mountains. Name them: 'Sokh is ringed by Kyrgyzstan, and its people are Tajiks, yet it belongs to neither Kyrgyzstan nor Tajikistan', or give Uzbekistan and ask how the borders came to be drawn so."
+  },
+  "check": {
+   "of": "e44f09d899cc",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'One of a few such pockets' is out of date: in the summer of 2026 Uzbekistan handed the villages of Chongara and Tash-Tobo to Kyrgyzstan, and the Times of Central Asia says that only Sokh and Shohimardon are left. Wikipedia still lists a third, so 'the largest' is the safe wording. The people now number about 87,000 (Kursiv, October 2025; 84,633 in 2024). Planes fly from Sokh as well, so it is the road that leads through the posts.",
+   "sources": [
+    "https://timesca.com/chongara-and-tash-tobo-the-villages-that-changed-countries-without-moving/",
+    "https://uz.kursiv.media/en/2026-08-04/uzbekistan-and-kyrgyzstan-start-land-swaps-ending-decades-of-border-disputes/",
+    "https://uz.kursiv.media/en/2025-10-07/sokh-life-in-uzbekistans-enclave-in-the-kyrgyz-mountains/",
+    "https://en.wikipedia.org/wiki/Sokh_District",
+    "https://en.wikipedia.org/wiki/Kyrgyz%E2%80%93Uzbek_border"
+   ],
+   "fix": [
+    [
+     "is a district of about 80,000 people in a river valley",
+     "is a district of more than 80,000 people in a river valley",
+     "about 87,000 in 2025"
+    ],
+    [
+     "Today the way out of Sokh to the rest of Uzbekistan leads through guarded posts,",
+     "Today the road out of Sokh to the rest of Uzbekistan leads through guarded posts,",
+     "planes fly there too"
+    ],
+    [
+     "It is one of a few such pockets of Uzbekistan inside Kyrgyzstan.",
+     "It is the largest of the pockets of Uzbekistan that lie inside Kyrgyzstan.",
+     "others handed over in 2026"
+    ],
+    [
+     "card: a mountain valley district of some 80,000 people,",
+     "a mountain valley district with more than 80,000 people,",
+     "about 87,000 in 2025"
+    ]
+   ]
   }
  }
 }

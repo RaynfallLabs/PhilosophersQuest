@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give the distance: 'Bristol lies about 2.5 degrees of longitude (some 105 miles) west of London, in England.' As told, the direction settles 'behind', but an American reader cannot tell ten minutes from an hour."
+  },
+  "check": {
+   "of": "22e042531448",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Exchange,_Bristol",
+    "https://en.wikipedia.org/wiki/Railway_time",
+    "https://www.networkrail.co.uk/stories/180-years-of-railway-time/"
+   ]
   }
  },
  "28727716ed": {
@@ -69,6 +80,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what trouble the many local times made, and that no law had ordered the change: 'A traveler could meet dozens of local times on one trip. No law ordered the change; Congress did not make the zones law until 1918.' As told, Congress or the Post Office could have done it."
+  },
+  "check": {
+   "of": "09748dbb3eb1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.hmdb.org/m.asp?m=47759",
+    "https://www.environmentandsociety.org/exhibitions/railroad/adoption-railroad-time"
+   ]
   }
  },
  "e37aa48269": {
@@ -105,42 +126,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say how things stood before: each seafaring nation had drawn its charts from a line of its own, and the delegates wanted the choice that would put the fewest captains to trouble. A student cannot know that other observatories were older, so 'the oldest in the world' fits what the stem says."
-  }
- },
- "1f01ca1c30": {
-  "first": {
-   "question": "Pensacola, in the far north-west of Florida, is famous for its sugar-white beaches and as the home base of the Navy's Blue Angels flying team. Tallahassee, the state capital, lies about 200 miles to its east. When the clocks in Tallahassee show noon, what time do the clocks in Pensacola show?",
-   "answer": "11:00 in the morning",
-   "choices": [
-    "11:00 in the morning",
-    "11:30 in the morning",
-    "12:00 noon",
-    "1:00 in the afternoon"
-   ],
-   "context": "Pensacola and most of the panhandle west of the Apalachicola River keep Central Time, like neighboring Alabama, an hour behind Tallahassee and Miami on Eastern Time; the line between the zones runs mostly along the river. Zone lines bend along rivers, county lines and borders so that places that trade every day share one clock."
   },
-  "first_hash": "413f022282",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "413f022282",
-    "was": {
-     "question": "Pensacola, in the far north-west of Florida, is famous for its sugar-white beaches and as the home base of the Navy's Blue Angels flying team. Tallahassee, the state capital, lies about 200 miles to its east. When the clocks in Tallahassee show noon, what time do the clocks in Pensacola show?",
-     "answer": "11:00 in the morning",
-     "choices": [
-      "11:00 in the morning",
-      "11:30 in the morning",
-      "12:00 noon",
-      "1:00 in the afternoon"
-     ],
-     "context": "Pensacola and most of the panhandle west of the Apalachicola River keep Central Time, like neighboring Alabama, an hour behind Tallahassee and Miami on Eastern Time; the line between the zones runs mostly along the river. Zone lines bend along rivers, county lines and borders so that places that trade every day share one clock."
-    },
-    "why": "Noon was a fair answer for two cities in one state: the stem now says that a zone line runs between them, and noon and half past eleven give way to the slips that remain, the wrong direction and one zone too many."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that the line between the Eastern and the Central time zones crosses Florida between the two cities. A reader who is told only that both are in one state, 200 miles apart, can fairly say noon; which way to turn the clock would still be the test."
+  "check": {
+   "of": "c6335d896dcf",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/International_Meridian_Conference",
+    "https://en.wikipedia.org/wiki/Paris_Observatory",
+    "https://www.gutenberg.org/files/17759/17759-h/17759-h.htm"
+   ]
   }
  },
  "bca5e144e7": {
@@ -177,6 +173,85 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the clocks: Pakistan sets its time five hours ahead of Greenwich and India sets one time for the whole country at five and a half. Without the two figures the reader can only guess between no change, half an hour and an hour."
+  },
+  "check": {
+   "of": "f9e449afec37",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indian_Standard_Time",
+    "https://grokipedia.com/page/Indian_Standard_Time"
+   ]
+  }
+ },
+ "0ddff441a1": {
+  "first": {
+   "question": "Pensacola, in the far north-west of Florida, is famous for its sugar-white beaches and as the home base of the Navy's Blue Angels flying team. Tallahassee, the state capital, lies about 200 miles to its east. When the clocks in Tallahassee show noon, what time do the clocks in Pensacola show?",
+   "answer": "11:00 in the morning",
+   "choices": [
+    "11:00 in the morning",
+    "11:30 in the morning",
+    "12:00 noon",
+    "1:00 in the afternoon"
+   ],
+   "context": "Pensacola and most of the panhandle west of the Apalachicola River keep Central Time, like neighboring Alabama, an hour behind Tallahassee and Miami on Eastern Time; the line between the zones runs mostly along the river. Zone lines bend along rivers, county lines and borders so that places that trade every day share one clock."
+  },
+  "first_hash": "413f022282",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "413f022282",
+    "was": {
+     "question": "Pensacola, in the far north-west of Florida, is famous for its sugar-white beaches and as the home base of the Navy's Blue Angels flying team. Tallahassee, the state capital, lies about 200 miles to its east. When the clocks in Tallahassee show noon, what time do the clocks in Pensacola show?",
+     "answer": "11:00 in the morning",
+     "choices": [
+      "11:00 in the morning",
+      "11:30 in the morning",
+      "12:00 noon",
+      "1:00 in the afternoon"
+     ],
+     "context": "Pensacola and most of the panhandle west of the Apalachicola River keep Central Time, like neighboring Alabama, an hour behind Tallahassee and Miami on Eastern Time; the line between the zones runs mostly along the river. Zone lines bend along rivers, county lines and borders so that places that trade every day share one clock."
+    },
+    "why": "Noon was a fair answer for two cities in one state: the stem now says that a zone line runs between them, and noon and half past eleven give way to the slips that remain, the wrong direction and one zone too many."
+   },
+   {
+    "round": "p2",
+    "from": "1f01ca1c30",
+    "was": {
+     "question": "Pensacola, in the far northwest of Florida, is famous for its sugar-white beaches and as the home base of the Navy's Blue Angels flying team. Tallahassee, the state capital, lies about 200 miles to its east. The line where Eastern Time meets Central Time runs through Florida between the two cities. When the clocks in Tallahassee show noon, what time do the clocks in Pensacola show?",
+     "answer": "11:00 in the morning",
+     "choices": [
+      "11:00 in the morning",
+      "10:00 in the morning",
+      "1:00 in the afternoon",
+      "2:00 in the afternoon"
+     ],
+     "context": "Neighboring time zones in the 48 joined states are set one hour apart, and the zone to the west is the one behind, because the Sun gets there later. Pensacola and most of the panhandle west of the Apalachicola River keep Central Time, like neighboring Alabama. Zone lines bend along rivers, county lines and borders so that places that trade every day can share one clock."
+    },
+    "why": "175 in a straight line"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the line between the Eastern and the Central time zones crosses Florida between the two cities. A reader who is told only that both are in one state, 200 miles apart, can fairly say noon; which way to turn the clock would still be the test."
+  },
+  "check": {
+   "of": "8a4015a108c6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Measured from the coordinates, Tallahassee is 175 miles from Pensacola in a straight line; 200 is the way by road.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Time_in_Florida"
+   ],
+   "fix": [
+    [
+     "lies about 200 miles to its east.",
+     "lies about 200 miles to its east by road.",
+     "175 in a straight line"
+    ]
+   ]
   }
  }
 }

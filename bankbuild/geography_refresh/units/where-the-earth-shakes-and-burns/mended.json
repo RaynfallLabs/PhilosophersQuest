@@ -1,40 +1,4 @@
 {
- "04d12152e6": {
-  "first": {
-   "question": "Geologists liken one fault, about 1,500 km long, to California's San Andreas Fault. From 1939 its great earthquakes broke it stretch by stretch, each farther west than the last, and one of them struck near İzmit in August 1999. Which fault is it?",
-   "answer": "the North Anatolian Fault",
-   "choices": [
-    "the North Anatolian Fault",
-    "the East Anatolian Fault",
-    "the Dead Sea Transform",
-    "the Alpine Fault"
-   ],
-   "context": "The North Anatolian Fault runs from eastern Türkiye (Turkey) west under the Sea of Marmara, about 20 km south of Istanbul, and the İzmit earthquake killed more than 17,000 people. The East Anatolian Fault, which broke along hundreds of kilometers in the earthquakes of February 2023, runs south-west across the south-east of the country to meet the Dead Sea Transform, which comes north from the Gulf of Aqaba, and the Alpine Fault runs along most of New Zealand's South Island."
-  },
-  "first_hash": "53532c97c7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "53532c97c7",
-    "was": {
-     "question": "Geologists liken one fault, about 1,500 km long, to California's San Andreas Fault. From 1939 its great earthquakes broke it stretch by stretch, each farther west than the last, and one of them struck near İzmit in August 1999. Which fault is it?",
-     "answer": "the North Anatolian Fault",
-     "choices": [
-      "the North Anatolian Fault",
-      "the East Anatolian Fault",
-      "the Dead Sea Transform",
-      "the Alpine Fault"
-     ],
-     "context": "The North Anatolian Fault runs from eastern Türkiye (Turkey) west under the Sea of Marmara, about 20 km south of Istanbul, and the İzmit earthquake killed more than 17,000 people. The East Anatolian Fault, which broke along hundreds of kilometers in the earthquakes of February 2023, runs south-west across the south-east of the country to meet the Dead Sea Transform, which comes north from the Gulf of Aqaba, and the Alpine Fault runs along most of New Zealand's South Island."
-    },
-    "why": "The stem named no country, so İzmit and the fault could not be placed. It now puts the fault on the map (Türkiye, along the Black Sea, just south of Istanbul), which leaves only the northern one of three Anatolian faults; the Alpine Fault gave way to the Central Anatolian Fault, and the march of the quakes is told as 'mostly'."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem never places İzmit or the fault in any country, and the East Anatolian Fault fits it as well. Say that the fault runs across the north of Turkey, not far from the Black Sea, and that İzmit is an industrial city close to Istanbul."
-  }
- },
  "938fbfd2f1": {
   "first": {
    "question": "Iceland's chieftains gathered each year, from about 930, in a rift valley where the long gorge of Almannagjá marks the edge of the North American plate. There the lawspeaker recited the laws aloud from the Law Rock, and Iceland's assembly met in the valley for more than eight centuries. Where did it meet?",
@@ -69,6 +33,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem has already said where they met, so the question wants only a local name, and Haukadalur is a valley too. Name the assembly (the Althing), say that the valley lies about 45 km east of Reykjavík, and that its name comes from the old word for an assembly."
+  },
+  "check": {
+   "of": "5c6cb1b75079",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C3%9Eingvellir"
+   ]
   }
  },
  "b7eb3d4450": {
@@ -105,42 +78,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Rule out the one volcano that every student knows by Naples, and say what sort this one is: 'Vesuvius stands on the other side of Naples. This volcano is no cone but a wide sunken crater, and hot rock and gas moving beneath it push the ground up and let it down.'"
-  }
- },
- "2e8cca4859": {
-  "first": {
-   "question": "Lava from one volcano poured through the city of Goma in January 2002, in a stream up to 2 m deep, crossed the end of the airport's runway and ran on into Lake Kivu, while about 400,000 people fled across the border into Rwanda. In 1977 lava from its flanks had raced at up to 60 km an hour, the fastest lava flow ever recorded. Which volcano is it?",
-   "answer": "Mount Nyiragongo",
-   "choices": [
-    "Mount Nyiragongo",
-    "Mount Cameroon",
-    "Ol Doinyo Lengai",
-    "Mount Karisimbi"
-   ],
-   "context": "Mount Nyiragongo, 3,470 m high, rises in the Virunga Mountains of the Democratic Republic of the Congo about 12 km north of Goma, and in 2021 its lava reached the city's edge again. Karisimbi, the highest of the Virunga, has been quiet for thousands of years, Mount Cameroon stands near the Gulf of Guinea, and Ol Doinyo Lengai, in Tanzania, erupts a rare, cool lava."
   },
-  "first_hash": "72bf029eae",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "72bf029eae",
-    "was": {
-     "question": "Lava from one volcano poured through the city of Goma in January 2002, in a stream up to 2 m deep, crossed the end of the airport's runway and ran on into Lake Kivu, while about 400,000 people fled across the border into Rwanda. In 1977 lava from its flanks had raced at up to 60 km an hour, the fastest lava flow ever recorded. Which volcano is it?",
-     "answer": "Mount Nyiragongo",
-     "choices": [
-      "Mount Nyiragongo",
-      "Mount Cameroon",
-      "Ol Doinyo Lengai",
-      "Mount Karisimbi"
-     ],
-     "context": "Mount Nyiragongo, 3,470 m high, rises in the Virunga Mountains of the Democratic Republic of the Congo about 12 km north of Goma, and in 2021 its lava reached the city's edge again. Karisimbi, the highest of the Virunga, has been quiet for thousands of years, Mount Cameroon stands near the Gulf of Guinea, and Ol Doinyo Lengai, in Tanzania, erupts a rare, cool lava."
-    },
-    "why": "Goma's country was never named, and four African volcanoes were a guess for anyone who had not met the name. The stem now names and places Nyiragongo and asks how a lake of lava could leave a crater without coming over the rim; the flood of Goma in 2002 moves to the context. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Goma's country is never named, and Karisimbi stands in the same chain. Say that Goma is in the east of the Democratic Republic of the Congo, and that a lake of glowing lava often fills this volcano's crater, about 12 miles north of the city."
+  "check": {
+   "of": "fa5c6088a0ca",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Campi_Flegrei",
+    "https://link.springer.com/article/10.1007/s00445-026-01977-7",
+    "https://euronews.com/2026/12/26/phlegraean-fields-swarm-127-earthquakes-in-under-17-hours-near-naples"
+   ]
   }
  },
  "e004537c1d": {
@@ -177,6 +125,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Chile, Peru and Alaska all fit 'far across the ocean', and Chile's quakes are known to send waves to Japan. Give the evidence: on the far shore, drowned forests of dead cedars showed that the coast had dropped into the sea about 1700, in a land where nobody yet kept written records."
+  },
+  "check": {
+   "of": "e41e5d864ab6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://geo.libretexts.org/Bookshelves/Seismology/Living_With_Earthquakes_in_The_Pacific_Northwest_(Yeats)/05:_Tectonic_Plates_Geologic_Time_and_Earthquakes/5.04:_Cascadia_Subduction_Zone/5.4.05:_A_Japanese_Tsunami_from_Cascadia;_A_Detective_Story",
+    "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake",
+    "https://www.nature.com/articles/379246a0",
+    "https://www.usgs.gov/publications/combining-multisite-tsunami-and-deformation-modeling-constrain-slip-distributions-1700"
+   ]
   }
  },
  "5b2580a18d": {
@@ -213,9 +173,172 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "A 9th grader today was a baby or not yet born in March 2011, and the stem says only that 'the sea surged up the valley'. Say that it was the tsunami of the great earthquake of March 2011, which also wrecked the nuclear plant at Fukushima farther down the same coast."
+  },
+  "check": {
+   "of": "9c23cbdb0b9e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami",
+    "https://en.wikipedia.org/wiki/Tsunami_stone"
+   ]
   }
  },
- "521c71d768": {
+ "04d12152e6": {
+  "first": {
+   "question": "Geologists liken one fault, about 1,500 km long, to California's San Andreas Fault. From 1939 its great earthquakes broke it stretch by stretch, each farther west than the last, and one of them struck near İzmit in August 1999. Which fault is it?",
+   "answer": "the North Anatolian Fault",
+   "choices": [
+    "the North Anatolian Fault",
+    "the East Anatolian Fault",
+    "the Dead Sea Transform",
+    "the Alpine Fault"
+   ],
+   "context": "The North Anatolian Fault runs from eastern Türkiye (Turkey) west under the Sea of Marmara, about 20 km south of Istanbul, and the İzmit earthquake killed more than 17,000 people. The East Anatolian Fault, which broke along hundreds of kilometers in the earthquakes of February 2023, runs south-west across the south-east of the country to meet the Dead Sea Transform, which comes north from the Gulf of Aqaba, and the Alpine Fault runs along most of New Zealand's South Island."
+  },
+  "first_hash": "53532c97c7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "53532c97c7",
+    "was": {
+     "question": "Geologists liken one fault, about 1,500 km long, to California's San Andreas Fault. From 1939 its great earthquakes broke it stretch by stretch, each farther west than the last, and one of them struck near İzmit in August 1999. Which fault is it?",
+     "answer": "the North Anatolian Fault",
+     "choices": [
+      "the North Anatolian Fault",
+      "the East Anatolian Fault",
+      "the Dead Sea Transform",
+      "the Alpine Fault"
+     ],
+     "context": "The North Anatolian Fault runs from eastern Türkiye (Turkey) west under the Sea of Marmara, about 20 km south of Istanbul, and the İzmit earthquake killed more than 17,000 people. The East Anatolian Fault, which broke along hundreds of kilometers in the earthquakes of February 2023, runs south-west across the south-east of the country to meet the Dead Sea Transform, which comes north from the Gulf of Aqaba, and the Alpine Fault runs along most of New Zealand's South Island."
+    },
+    "why": "The stem named no country, so İzmit and the fault could not be placed. It now puts the fault on the map (Türkiye, along the Black Sea, just south of Istanbul), which leaves only the northern one of three Anatolian faults; the Alpine Fault gave way to the Central Anatolian Fault, and the march of the quakes is told as 'mostly'."
+   },
+   {
+    "round": "p2",
+    "from": "04d12152e6",
+    "was": {
+     "question": "Anatolia is the old name for the broad peninsula that makes up most of Türkiye (Turkey). Several great faults, long cracks in the Earth's crust, cut across it. One of them is about 1,500 km long, and geologists liken it to California's San Andreas Fault. It follows the mountains that line the Black Sea, and in the west it passes under the sea just south of Istanbul. From 1939 on, great earthquakes broke it stretch by stretch, moving mostly from one end toward the other. The one of August 1999 struck near İzmit, a city about 100 km from Istanbul. Which fault is it?",
+     "answer": "the North Anatolian Fault",
+     "choices": [
+      "the North Anatolian Fault",
+      "the East Anatolian Fault",
+      "the Central Anatolian Fault",
+      "the Dead Sea Transform"
+     ],
+     "context": "The Black Sea washes Türkiye's northern shore, and the North Anatolian Fault runs behind it from the east of the country to the Sea of Marmara. By the reckoning of one study, most of the great breaks had been brought closer by the ones before them, for each shock loaded strain onto the next stretch. The İzmit earthquake killed more than 17,000 people. The East Anatolian Fault, which broke along hundreds of kilometers in February 2023, crosses the southeast, and the Central Anatolian Fault slants across the middle of the country toward the Mediterranean. The Dead Sea Transform comes up from the Gulf of Aqaba and ends in the far south of Türkiye."
+    },
+    "why": "it goes on to the Aegean; 'each' is more than studied; ends inland, at the Maraş junction"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never places İzmit or the fault in any country, and the East Anatolian Fault fits it as well. Say that the fault runs across the north of Turkey, not far from the Black Sea, and that İzmit is an industrial city close to Istanbul."
+  },
+  "check": {
+   "of": "6ff7aeb53787",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Context polish only. The study found that 9 of 10 breaks were brought closer by the shocks before them, not that each shock loaded the next stretch.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/North_Anatolian_Fault",
+    "https://en.wikipedia.org/wiki/Dead_Sea_Transform",
+    "https://avesis.metu.edu.tr/yayin/577ad2ab-ef23-48b0-9db1-cfa1c407759a/a-new-intracontinental-transcurrent-structure-the-central-anatolian-fault-zone-turkey",
+    "https://www.usgs.gov/publications/role-stress-triggering-earthquake-migration-north-anatolian-fault"
+   ],
+   "fix": [
+    [
+     "from the east of the country to the Sea of Marmara.",
+     "from the east of the country to the Sea of Marmara and beyond.",
+     "it goes on to the Aegean"
+    ],
+    [
+     "for each shock loaded strain onto the next stretch.",
+     "for a shock can load strain onto the next stretch.",
+     "'each' is more than studied"
+    ],
+    [
+     "and ends in the far south of Türkiye.",
+     "and ends in the south of Türkiye.",
+     "ends inland, at the Maraş junction"
+    ]
+   ]
+  }
+ },
+ "2e8cca4859": {
+  "first": {
+   "question": "Lava from one volcano poured through the city of Goma in January 2002, in a stream up to 2 m deep, crossed the end of the airport's runway and ran on into Lake Kivu, while about 400,000 people fled across the border into Rwanda. In 1977 lava from its flanks had raced at up to 60 km an hour, the fastest lava flow ever recorded. Which volcano is it?",
+   "answer": "Mount Nyiragongo",
+   "choices": [
+    "Mount Nyiragongo",
+    "Mount Cameroon",
+    "Ol Doinyo Lengai",
+    "Mount Karisimbi"
+   ],
+   "context": "Mount Nyiragongo, 3,470 m high, rises in the Virunga Mountains of the Democratic Republic of the Congo about 12 km north of Goma, and in 2021 its lava reached the city's edge again. Karisimbi, the highest of the Virunga, has been quiet for thousands of years, Mount Cameroon stands near the Gulf of Guinea, and Ol Doinyo Lengai, in Tanzania, erupts a rare, cool lava."
+  },
+  "first_hash": "72bf029eae",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "72bf029eae",
+    "was": {
+     "question": "Lava from one volcano poured through the city of Goma in January 2002, in a stream up to 2 m deep, crossed the end of the airport's runway and ran on into Lake Kivu, while about 400,000 people fled across the border into Rwanda. In 1977 lava from its flanks had raced at up to 60 km an hour, the fastest lava flow ever recorded. Which volcano is it?",
+     "answer": "Mount Nyiragongo",
+     "choices": [
+      "Mount Nyiragongo",
+      "Mount Cameroon",
+      "Ol Doinyo Lengai",
+      "Mount Karisimbi"
+     ],
+     "context": "Mount Nyiragongo, 3,470 m high, rises in the Virunga Mountains of the Democratic Republic of the Congo about 12 km north of Goma, and in 2021 its lava reached the city's edge again. Karisimbi, the highest of the Virunga, has been quiet for thousands of years, Mount Cameroon stands near the Gulf of Guinea, and Ol Doinyo Lengai, in Tanzania, erupts a rare, cool lava."
+    },
+    "why": "Goma's country was never named, and four African volcanoes were a guess for anyone who had not met the name. The stem now names and places Nyiragongo and asks how a lake of lava could leave a crater without coming over the rim; the flood of Goma in 2002 moves to the context. KEY CHANGED."
+   },
+   {
+    "round": "p2",
+    "from": "2e8cca4859",
+    "was": {
+     "question": "Nyiragongo is a steep volcano that stands 12 km or so from the city of Goma, in the east of the Democratic Republic of the Congo, in central Africa. For many years a lake of glowing lava lay in the deep crater at its top, below the level of the rim. On January 10, 1977, the whole lake was gone in less than an hour. No lava had come over the rim. Yet lava was racing down the slopes toward the villages below, at up to 60 km an hour by most accounts, the fastest lava flow on record. How had it got out of the crater?",
+     "answer": "Cracks had opened in the mountain's sides",
+     "choices": [
+      "Cracks had opened in the mountain's sides",
+      "The lake had boiled up and spilled over the top",
+      "The lake had sunk back down into the Earth",
+      "Heavy rain had filled the crater and washed it out"
+     ],
+     "context": "The walls that held the lake split, and it ran out through cracks lower down the mountain. Nyiragongo's lava holds very little silica, which makes it unusually thin and runny, and on slopes so steep it ran very fast. At least 50 people in the villages were killed. In January 2002 a crack about 13 km long opened down the south side toward Goma. Lava up to 2 m deep ran through the city, crossed the end of the airport's runway and reached Lake Kivu, and about 400,000 people fled into Rwanda. Since then a lake of lava has formed in the crater again."
+    },
+    "why": "it emptied again in May 2021"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Goma's country is never named, and Karisimbi stands in the same chain. Say that Goma is in the east of the Democratic Republic of the Congo, and that a lake of glowing lava often fills this volcano's crater, about 12 miles north of the city."
+  },
+  "check": {
+   "of": "b9088cab8294",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Since then a lake has formed' leaves out newer news: the lake that came back in November 2002 ran out again through cracks in the eruption of May 2021.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Nyiragongo",
+    "https://www.pbs.org/wgbh/nova/volcanocity/anat-04.html",
+    "https://link.springer.com/10.1038/s41586-022-05047-8"
+   ],
+   "fix": [
+    [
+     "Since then a lake of lava has formed in the crater again.",
+     "Later that year a new lake of lava formed in the crater, and it too drained away, in May 2021.",
+     "it emptied again in May 2021"
+    ]
+   ]
+  }
+ },
+ "c830692ac5": {
   "first": {
    "question": "An earthquake late one evening in July 1958 shook loose a mountainside, which plunged into the head of a narrow fjord on Alaska's coast. The wave it raised stripped the forest from the slope opposite up to 524 m, the highest run-up of any tsunami on record. A fisherman and his young son, anchored on their boat inside the fjord, rode it out. Where did the wave strike?",
    "answer": "Lituya Bay",
@@ -244,11 +367,46 @@
      "context": "Lituya Bay is a fjord in Glacier Bay National Park and Preserve, and the rockslide fell into Gilbert Inlet at its head. The tallest wave of Alaska's great earthquake of 1964, about 67 m, ran up Shoup Bay near Valdez; in Tracy Arm, a fjord near Juneau, a rockslide in August 2025 raised a wave that ran up about 481 m, the second highest on record; and Resurrection Bay is a fjord with the port of Seward at its head."
     },
     "why": "'A narrow fjord on Alaska's coast' had already said where, and only a local name was left. The stem now names Lituya Bay, gives its shape and Japan's 40 m to set beside it, and asks why this wave ran so high. KEY CHANGED."
+   },
+   {
+    "round": "p2",
+    "from": "521c71d768",
+    "was": {
+     "question": "Lituya Bay, on the coast of southeast Alaska, is about 14 km long and at most 3 km wide. Steep slopes wall it in, and its mouth is only about 500 m across. One evening in July 1958 an earthquake shook loose part of a mountainside at the inner end, and a huge mass of rock dropped into the water. The wave tore away the forest on the slope across from it, up to 524 m above the sea, the highest reach of any tsunami on record. A far stronger earthquake off Japan in 2011 sent waves across the whole Pacific, yet the highest that they reached was about 40 m. What sent the water so high at Lituya Bay?",
+     "answer": "It had no room to spread out, so it went up",
+     "choices": [
+      "It had no room to spread out, so it went up",
+      "It had grown as it crossed a wide ocean",
+      "It was thrown up by the strongest quake of all",
+      "It poured in through a wide-open mouth"
+     ],
+     "context": "About 30 million cubic meters of rock fell all at once into a narrow arm of the sea. In open water such a wave spreads out and soon sinks, and this one did sink quickly once it had left the bay. Howard Ulrich, a fisherman, was anchored inside with his seven-year-old son, and their boat rode over the wave. In August 2025 rock fell into Tracy Arm, another narrow fjord in Alaska, and the water there ran up about 481 m, the second highest on record. Lituya Bay lies in Glacier Bay National Park and Preserve."
+    },
+    "why": "3.2 km at its widest"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "'A narrow fjord on Alaska's coast' has already said where, and only a local name is left to know, with nothing to lead to it. Ask why it ran so high (the rock fell straight into a narrow, closed arm of the sea), or give the name a hook."
+  },
+  "check": {
+   "of": "e649de1a7286",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The bay is 3.2 km wide at its widest point, so 'at most 3 km' is a little short.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lituya_Bay",
+    "https://science.nasa.gov/earth/earth-observatory/lituya-bays-apocalyptic-wave-147557/",
+    "https://www.livescience.com/tallest-wave-recorded-on-earth"
+   ],
+   "fix": [
+    [
+     "is about 14 km long and at most 3 km wide.",
+     "is about 14 km long and about 3 km across at its widest.",
+     "3.2 km at its widest"
+    ]
+   ]
   }
  }
 }

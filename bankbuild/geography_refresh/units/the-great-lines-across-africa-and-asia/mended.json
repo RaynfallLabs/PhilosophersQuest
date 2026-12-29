@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Place it: 'in the Gulf of Guinea, off West Africa', and give a fact that parts it from Equatorial Guinea, such as 'a country of two main islands and no land on the mainland, once ruled by Portugal'. As told, a country with volcanic islands off Africa and the equator in its name fits as well."
+  },
+  "check": {
+   "of": "44b4f118a0b4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/São_Tomé_and_Príncipe",
+    "https://en.wikipedia.org/wiki/Ilhéu_das_Rolas",
+    "https://assets.publishing.service.gov.uk/media/68aee1d3969253904d155896/Sao_Tome_and_Principe_Toponymic_Factfile.pdf"
+   ]
   }
  },
  "a2a0529d22": {
@@ -69,6 +80,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the Kapuas runs across the west of Borneo and that the city is the chief port of Indonesia's part of that island's west coast; as told, only the name Pontianak, which no 7th grader is taught, decides it."
+  },
+  "check": {
+   "of": "b58ebf4040ce",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pontianak",
+    "https://en.wikipedia.org/wiki/Equator_Monument",
+    "https://www.antaranews.com/berita/179177/saat-bayangan-sirna-pukul-1151-wib"
+   ]
   }
  },
  "258ad9d9dc": {
@@ -100,11 +122,46 @@
      "context": "The Tropic of Capricorn crosses southern Madagascar near Toliara, a port on the Mozambique Channel. Mauritius and Réunion lie east of Madagascar, north of the Tropic and inside the tropics, and Zanzibar lies far to the north, off Tanzania, much nearer the equator."
     },
     "why": "Gap: the island was not placed or sized. Said that it is one of the largest on Earth and lies off southeast Africa; put Sri Lanka, large but north of the equator, in place of Réunion."
+   },
+   {
+    "round": "p2",
+    "from": "258ad9d9dc",
+    "was": {
+     "question": "The Tropic of Capricorn, the line that marks the southern edge of the tropics, crosses one of the largest islands on Earth, off the southeast coast of Africa in the Indian Ocean. Near the line stands Toliara, a dry port city. There the Vezo, whose name means \"the people who fish\", sail dugout canoes out to a coral reef about 18 km long. Which island is it?",
+     "answer": "Madagascar",
+     "choices": [
+      "Madagascar",
+      "Mauritius",
+      "Zanzibar",
+      "Sri Lanka"
+     ],
+     "context": "Madagascar is the fourth-largest island in the world, and the Tropic of Capricorn crosses its southern part. Mauritius, a much smaller island to the east, lies a little north of the line. Zanzibar lies far to the north, off Tanzania, and Sri Lanka, a big island in the same ocean, lies off India, north of the equator."
+    },
+    "why": "over 300 km away"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Place it and give one fact that a 7th grader has met: 'one of the largest islands on Earth, off the south-east coast of Africa, home of the lemurs'. As told, 'an island near Toliara' could be a speck off the coast, and only Toliara and the Vezo part it from Réunion and Mauritius."
+  },
+  "check": {
+   "of": "afbdbc7f4b1b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Mauritius is about 325 km north of the Tropic even at its southern tip, measured from the coordinates, so not 'a little north'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toliara",
+    "https://en.wikipedia.org/wiki/Vezo_people",
+    "https://en.wikipedia.org/wiki/Mauritius"
+   ],
+   "fix": [
+    [
+     "lies a little north of the line.",
+     "lies north of the line, inside the tropics.",
+     "over 300 km away"
+    ]
+   ]
   }
  },
  "6a4eacfdc6": {
@@ -136,11 +193,47 @@
      "context": "Beijing and Philadelphia lie almost exactly the same distance north of the equator, only about 5 km apart in latitude. Miami and Atlanta lie far to the south of that line, and Minneapolis well to the north."
     },
     "why": "Gap: the skaters pointed to Minneapolis. Said why Beijing freezes though it is not far north, and traced its latitude across the United States."
+   },
+   {
+    "round": "p2",
+    "from": "6a4eacfdc6",
+    "was": {
+     "question": "Beijing, China's capital, does not lie very far north, yet cold, dry air flows down from Siberia each winter and freezes its lakes so hard that crowds come to skate. Follow Beijing's line of latitude around the globe to the United States, and it crosses the middle of the country, close to the border between Kansas and Nebraska. Which American city lies about as far north of the equator as Beijing?",
+     "answer": "Philadelphia",
+     "choices": [
+      "Philadelphia",
+      "Miami",
+      "Atlanta",
+      "Minneapolis"
+     ],
+     "context": "Beijing and Philadelphia lie almost exactly the same distance north of the equator, only about 5 km apart in latitude. Winters are colder in Beijing all the same, for latitude is only one of the things that make a climate. Miami and Atlanta lie far to the south of the line, and Minneapolis, close to Canada, lies well to the north of it."
+    },
+    "why": "border is 240 miles off"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The one clue, skating on frozen lakes, points to Minneapolis, a city of frozen lakes. Say that icy winds from Siberia make Beijing's winters far colder than those of other places as far north, and that it lies about level with Madrid in Spain."
+  },
+  "check": {
+   "of": "27d474ca3e49",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Beijing's parallel runs about 11 km south of the Kansas-Nebraska line and 5.4 km south of Philadelphia's, measured from the coordinates: right. Minneapolis is about 385 km (240 miles) from the nearest point of Canada, so 'close to Canada' is too strong.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/40th_parallel_north",
+    "https://en.wikipedia.org/wiki/Beijing",
+    "https://en.wikipedia.org/wiki/Minneapolis",
+    "https://english.beijing.gov.cn/latest/news/202601/t20260118_4442342.html"
+   ],
+   "fix": [
+    [
+     "and Minneapolis, close to Canada, lies well to the north of it.",
+     "and Minneapolis, in a state that touches Canada, lies well to the north of it.",
+     "border is 240 miles off"
+    ]
+   ]
   }
  }
 }

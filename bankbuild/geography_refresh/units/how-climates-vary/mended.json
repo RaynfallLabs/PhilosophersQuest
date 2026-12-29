@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'Its country' is never named, so a reader takes the Atacama, the driest desert he has been taught and on the same coast. Say that this desert lies in the north of Peru, just behind Paita, and that the lake was for a time the second largest in Peru."
+  },
+  "check": {
+   "of": "93fab9c6f3b3",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sechura_Desert",
+    "https://en.wikipedia.org/wiki/Paita"
+   ]
   }
  },
  "4ebfbc249e": {
@@ -69,6 +79,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem never says what an El Niño is, and floods fit as well as drought to a reader told only that these lands 'feel it'. Add that in such years the warm water that usually lies by Indonesia slides east toward Peru and takes the rain clouds with it."
+  },
+  "check": {
+   "of": "e880517d2b90",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.bom.gov.au/resources/learn-and-explore/climate-knowledge-centre/climate-drivers/el-nino-and-la-nina",
+    "https://www.nature.com/articles/nature01131.pdf",
+    "https://en.wikipedia.org/wiki/1997_Indonesian_forest_fires"
+   ]
   }
  },
  "a03f9e2b26": {
@@ -105,42 +126,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say how the figures look, stretched out flat with arms and legs bent as if afloat, and that the desert had lakes and grass when they were painted. Nothing in the stem now points to water, and chariots, camels and reaping all suit a Saharan rock wall better."
-  }
- },
- "0327e5e693": {
-  "first": {
-   "question": "Beringia, the land that joined Siberia to Alaska in the last ice age, rose above the waves because so much of the world's water was locked up in ice that the sea fell far lower than it is today. People probably first came from Asia into the Americas across it, before rising seas drowned it about 11,000 years ago. What covered much of Beringia's land?",
-   "answer": "Cold, dry grassland of grasses and herbs",
-   "choices": [
-    "A thick ice sheet, like Antarctica's today",
-    "A thick taiga forest of pine and fir",
-    "Cold, dry grassland of grasses and herbs",
-    "Deep snow lying on it all year round"
-   ],
-   "context": "So little snow fell on Beringia that no ice sheet formed there, while ice sheets blocked the way south into North America. Cold, dry steppe-tundra, rich in grasses and herbs and very different from today's swampy tundra, spread across large parts of it and fed mammoths, bison and horses, with only isolated patches of larch and spruce forest."
   },
-  "first_hash": "7988633b84",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "7988633b84",
-    "was": {
-     "question": "Beringia, the land that joined Siberia to Alaska in the last ice age, rose above the waves because so much of the world's water was locked up in ice that the sea fell far lower than it is today. People probably first came from Asia into the Americas across it, before rising seas drowned it about 11,000 years ago. What covered much of Beringia's land?",
-     "answer": "Cold, dry grassland of grasses and herbs",
-     "choices": [
-      "A thick ice sheet, like Antarctica's today",
-      "A thick taiga forest of pine and fir",
-      "Cold, dry grassland of grasses and herbs",
-      "Deep snow lying on it all year round"
-     ],
-     "context": "So little snow fell on Beringia that no ice sheet formed there, while ice sheets blocked the way south into North America. Cold, dry steppe-tundra, rich in grasses and herbs and very different from today's swampy tundra, spread across large parts of it and fed mammoths, bison and horses, with only isolated patches of larch and spruce forest."
-    },
-    "why": "KEY CHANGED. A stem about an ice age and water locked in ice pointed to an ice sheet. It now tells the grassland and its herds and asks what the reader was left asking: how land so far north stayed free of ice."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that little snow fell there, so that no ice sheet grew, and that mammoths, horses and bison grazed there; the stem now speaks of an ice age and of water locked up in ice, which points a careful reader to the ice sheet."
+  "check": {
+   "of": "bf3e4ab2f71c",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cave_of_Swimmers",
+    "https://phys.org/news/2015-01-art-scientists-ancient-lakes.html"
+   ]
   }
  },
  "4644009bc0": {
@@ -177,6 +172,88 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The name points to the east coast and nothing in the stem speaks against it. Say that the other, smaller colony, the Western Settlement, lay farther up the same coast, and that drift ice kept ships from the shore that faces Iceland."
+  },
+  "check": {
+   "of": "8210383fc0ee",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Norse_settlements_in_Greenland",
+    "https://en.wikipedia.org/wiki/Eastern_Settlement"
+   ]
+  }
+ },
+ "5942dc974f": {
+  "first": {
+   "question": "Beringia, the land that joined Siberia to Alaska in the last ice age, rose above the waves because so much of the world's water was locked up in ice that the sea fell far lower than it is today. People probably first came from Asia into the Americas across it, before rising seas drowned it about 11,000 years ago. What covered much of Beringia's land?",
+   "answer": "Cold, dry grassland of grasses and herbs",
+   "choices": [
+    "A thick ice sheet, like Antarctica's today",
+    "A thick taiga forest of pine and fir",
+    "Cold, dry grassland of grasses and herbs",
+    "Deep snow lying on it all year round"
+   ],
+   "context": "So little snow fell on Beringia that no ice sheet formed there, while ice sheets blocked the way south into North America. Cold, dry steppe-tundra, rich in grasses and herbs and very different from today's swampy tundra, spread across large parts of it and fed mammoths, bison and horses, with only isolated patches of larch and spruce forest."
+  },
+  "first_hash": "7988633b84",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7988633b84",
+    "was": {
+     "question": "Beringia, the land that joined Siberia to Alaska in the last ice age, rose above the waves because so much of the world's water was locked up in ice that the sea fell far lower than it is today. People probably first came from Asia into the Americas across it, before rising seas drowned it about 11,000 years ago. What covered much of Beringia's land?",
+     "answer": "Cold, dry grassland of grasses and herbs",
+     "choices": [
+      "A thick ice sheet, like Antarctica's today",
+      "A thick taiga forest of pine and fir",
+      "Cold, dry grassland of grasses and herbs",
+      "Deep snow lying on it all year round"
+     ],
+     "context": "So little snow fell on Beringia that no ice sheet formed there, while ice sheets blocked the way south into North America. Cold, dry steppe-tundra, rich in grasses and herbs and very different from today's swampy tundra, spread across large parts of it and fed mammoths, bison and horses, with only isolated patches of larch and spruce forest."
+    },
+    "why": "KEY CHANGED. A stem about an ice age and water locked in ice pointed to an ice sheet. It now tells the grassland and its herds and asks what the reader was left asking: how land so far north stayed free of ice."
+   },
+   {
+    "round": "p2",
+    "from": "0327e5e693",
+    "was": {
+     "question": "Beringia is the name of a wide land that joined Siberia to Alaska in the last ice age, when so much of the world's water lay frozen on land that the oceans stood far lower than now. The first people in the Americas probably came across it. It was even colder there than it is today. Farther east, a sheet of ice buried most of Canada and reached as far south as New York City. Yet most of Beringia stayed free of ice, and mammoths, bison and horses fed on its open plains of grass and herbs. Why did no great ice sheet cover Beringia?",
+     "answer": "Too little snow fell on it",
+     "choices": [
+      "Too little snow fell on it",
+      "Warm sea winds blew over it",
+      "It lay too far to the south",
+      "Thick forests grew all over it"
+     ],
+     "context": "An ice sheet is built of snow that piles up year after year, and cold alone does not make one. The air over Beringia was very dry, partly, it is thought, because mountains near the coast caught the snow first. Cold, dry grassland, very different from today's swampy tundra, spread over large parts of it, with only scattered patches of larch and spruce. For a long time ice sheets blocked the way south into the rest of North America. The rising sea drowned Beringia about 11,000 years ago."
+    },
+    "why": "it went farther south inland"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that little snow fell there, so that no ice sheet grew, and that mammoths, horses and bison grazed there; the stem now speaks of an ice age and of water locked up in ice, which points a careful reader to the ice sheet."
+  },
+  "check": {
+   "of": "d033ddf41bea",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The ice reached New York, but inland it went farther south still (about 38 degrees), so 'as far south as' can be read as the limit.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beringia",
+    "https://www.nps.gov/articles/aps-v12-i2-c8.htm",
+    "https://www.gi.alaska.edu/alaska-science-forum/why-was-interior-alaska-green-during-last-ice-age",
+    "https://en.wikipedia.org/wiki/Laurentide_Ice_Sheet"
+   ],
+   "fix": [
+    [
+     "and reached as far south as New York City.",
+     "and reached down over the place where New York City now stands.",
+     "it went farther south inland"
+    ]
+   ]
   }
  }
 }

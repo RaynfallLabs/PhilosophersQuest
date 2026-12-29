@@ -33,6 +33,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The towers say nothing of climate, and 'subtropical' tempts. Give the fact that settles it: Singapore lies only about 137 km north of the equator, so every month is hot and wet and there is no winter."
+  },
+  "check": {
+   "of": "9d359bcecc8f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Singapore"
+   ]
   }
  },
  "ea62bf9c20": {
@@ -69,6 +78,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Africa's Atlantic coast runs through three of the four zones, and the stem does not say how far south the city is. Say that Cape Town stands near the southern end of Africa, well south of the Tropic of Capricorn, with mild, rainy winters and warm, dry summers."
+  },
+  "check": {
+   "of": "24c9b11ec935",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Cape_Town"
+   ]
   }
  },
  "1546f6355a": {
@@ -100,11 +118,45 @@
      "context": "The Ilulissat Icefjord lies about 250 km north of the Arctic Circle, in the north polar zone, which stays cold all year. The south polar zone is its twin at the bottom of the world, and the temperate zones lie closer to the equator."
     },
     "why": "The south of the same coast is in the temperate zone, so the stem did not settle it: the June sun that never sets and the December sun that never rises now do."
+   },
+   {
+    "round": "p2",
+    "from": "1546f6355a",
+    "was": {
+     "question": "Each year billions of metric tons of icebergs break off one glacier and drift out of the Ilulissat Icefjord, a World Heritage site on the west coast of Greenland. The icefjord lies so far up that coast that the sun never sets there all through June, and never rises all through December. In which climate zone does it lie?",
+     "answer": "the north polar zone",
+     "choices": [
+      "the north polar zone",
+      "the south polar zone",
+      "the north temperate zone",
+      "the south temperate zone"
+     ],
+     "context": "The sun can stay up all night in midsummer and down all day in midwinter in the two polar zones, and the Ilulissat Icefjord lies well inside the northern one, which stays cold all year. The south polar zone is its twin at the bottom of the world. The temperate zones lie closer to the equator, and the southern part of Greenland's west coast falls in the northern one."
+    },
+    "why": "'northern one' meant two zones"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say how far north it lies, such as about 250 km north of the Arctic Circle, or that the sun never sets there in midsummer. The south of that same coast is in the temperate zone, so 'the west coast of Greenland' does not settle it."
+  },
+  "check": {
+   "of": "a3fee29478a3",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "True as written. In the context 'the northern one' stands for the north polar zone and then, two sentences later, for the north temperate zone.",
+   "sources": [
+    "https://www.timeanddate.com/sun/greenland/ilulissat?month=12&year=2026",
+    "https://www.timeanddate.com/sun/greenland/ilulissat?month=6&year=2026"
+   ],
+   "fix": [
+    [
+     "falls in the northern one.",
+     "lies in the north temperate zone.",
+     "'northern one' meant two zones"
+    ]
+   ]
   }
  }
 }

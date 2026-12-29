@@ -33,6 +33,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that it lies in the south-west Pacific, east of Australia; without the ocean a reader who does not know New Caledonia cannot tell Zealandia from Mauritia or Sahul."
+  },
+  "check": {
+   "of": "4101e1e97e21",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zealandia"
+   ]
   }
  },
  "f08f28d2d7": {
@@ -69,42 +78,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The shelf is placed nowhere, not even in South-East Asia, so all four sets of islands fit. Say: 'the Sunda Shelf, the shallow sea floor that runs out from the Malay Peninsula in South-East Asia', and that the islands farther east rise from deep water that never dried."
-  }
- },
- "364f528926": {
-  "first": {
-   "question": "Off Praia do Norte, the beach beside the old fishing town of Nazaré in Portugal, Sebastian Steudtner rode a wave about 26 meters tall in October 2020. Big Atlantic swells strike that whole coast, yet at this beach they rise much higher than elsewhere along it. What under the water builds them so high?",
-   "answer": "A deep canyon cut into the sea floor",
-   "choices": [
-    "A deep canyon cut into the sea floor",
-    "A seamount rising close under the surface",
-    "A sandbank lying far out from the beach",
-    "A lava reef running out from the shore"
-   ],
-   "context": "The Nazaré Canyon, the largest undersea canyon in Europe, runs about 230 km out to sea and reaches about 5,000 m deep, yet its upper end begins about 1 km off Nazaré. Swell runs faster along the deep canyon than over the shallow shelf beside it, so the canyon bends and gathers the waves onto Praia do Norte. Steudtner's ride set a world record, as Garrett McNamara's ride of 23.8 m had there in 2011."
   },
-  "first_hash": "36968874b7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "36968874b7",
-    "was": {
-     "question": "Off Praia do Norte, the beach beside the old fishing town of Nazaré in Portugal, Sebastian Steudtner rode a wave about 26 meters tall in October 2020. Big Atlantic swells strike that whole coast, yet at this beach they rise much higher than elsewhere along it. What under the water builds them so high?",
-     "answer": "A deep canyon cut into the sea floor",
-     "choices": [
-      "A deep canyon cut into the sea floor",
-      "A seamount rising close under the surface",
-      "A sandbank lying far out from the beach",
-      "A lava reef running out from the shore"
-     ],
-     "context": "The Nazaré Canyon, the largest undersea canyon in Europe, runs about 230 km out to sea and reaches about 5,000 m deep, yet its upper end begins about 1 km off Nazaré. Swell runs faster along the deep canyon than over the shallow shelf beside it, so the canyon bends and gathers the waves onto Praia do Norte. Steudtner's ride set a world record, as Garrett McNamara's ride of 23.8 m had there in 2011."
-    },
-    "why": "Students are taught that waves rear up over shallows, so a reef or a sandbank fitted as well. The stem now says that shallows slow a swell and that here its speed jumps, which only a canyon can do."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A sandbank, a seamount and a reef all fit, for waves rear up over shallows, and the answer only raises the real question. Say that a swell keeps its speed over deep water and slows over the shallow shelf, and that at this beach a fast swell and a slowed one run together and pile up; then ask what under the water lets the one stay fast almost to the shore."
+  "check": {
+   "of": "966d4f9ebe57",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sunda_Shelf"
+   ]
   }
  },
  "7689d1ba99": {
@@ -141,6 +123,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says where on Earth this is, and the Naruto Strait has whirlpools and a road bridge too. Say that it is on the coast of Norway, just north of the Arctic Circle near the town of Bodø, where a whole fjord fills and empties through the gap; and that the more famous Moskenstraumen lies in open sea."
+  },
+  "check": {
+   "of": "4716d5afec4f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saltstraumen",
+    "https://snl.no/Saltstraumen",
+    "https://en.wikipedia.org/wiki/Moskstraumen"
+   ]
   }
  },
  "cc0ffd2c48": {
@@ -177,6 +170,25 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the prize lies loose on top of the mud, far from the ridges where plates pull apart and hot vents smoke, and that makers of batteries and steel want what is in it. As told, oil or vent metals fit as well."
+  },
+  "check": {
+   "of": "c16af127ce90",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Question and context need nothing. In the card 'none' reads as if it meant the licenses.",
+   "sources": [
+    "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
+    "https://gcaptain.com/the-metals-company-says-deep-sea-mining-bid-clears-noaa-certification/",
+    "https://en.wikipedia.org/wiki/Deep_sea_mining"
+   ],
+   "fix": [
+    [
+     "card: though none had been mined for sale by December 2026.",
+     "though no lumps had been mined for sale by December 2026.",
+     "'none' points at the licenses"
+    ]
+   ]
   }
  },
  "345981f744": {
@@ -213,6 +225,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Only a local name decides, and the Sound of Islay beside Jura fits for anyone without the map in mind. Give the name a hook: it comes from the Gaelic for 'cauldron of the speckled seas', or it is called a gulf although it is a strait."
+  },
+  "check": {
+   "of": "3732aa214ff4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gulf_of_Corryvreckan"
+   ]
   }
  },
  "a584b238b1": {
@@ -249,6 +270,86 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Name the ocean and say outright that no other spot at sea is so far from land: 'One spot in the South Pacific is farther from land than any other in the ocean, about 2,700 km.' Then the Sargasso Sea and Null Island, both in the Atlantic, fall away."
+  },
+  "check": {
+   "of": "e2dfdb9ab98b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Point_Nemo"
+   ]
+  }
+ },
+ "364f528926": {
+  "first": {
+   "question": "Off Praia do Norte, the beach beside the old fishing town of Nazaré in Portugal, Sebastian Steudtner rode a wave about 26 meters tall in October 2020. Big Atlantic swells strike that whole coast, yet at this beach they rise much higher than elsewhere along it. What under the water builds them so high?",
+   "answer": "A deep canyon cut into the sea floor",
+   "choices": [
+    "A deep canyon cut into the sea floor",
+    "A seamount rising close under the surface",
+    "A sandbank lying far out from the beach",
+    "A lava reef running out from the shore"
+   ],
+   "context": "The Nazaré Canyon, the largest undersea canyon in Europe, runs about 230 km out to sea and reaches about 5,000 m deep, yet its upper end begins about 1 km off Nazaré. Swell runs faster along the deep canyon than over the shallow shelf beside it, so the canyon bends and gathers the waves onto Praia do Norte. Steudtner's ride set a world record, as Garrett McNamara's ride of 23.8 m had there in 2011."
+  },
+  "first_hash": "36968874b7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "36968874b7",
+    "was": {
+     "question": "Off Praia do Norte, the beach beside the old fishing town of Nazaré in Portugal, Sebastian Steudtner rode a wave about 26 meters tall in October 2020. Big Atlantic swells strike that whole coast, yet at this beach they rise much higher than elsewhere along it. What under the water builds them so high?",
+     "answer": "A deep canyon cut into the sea floor",
+     "choices": [
+      "A deep canyon cut into the sea floor",
+      "A seamount rising close under the surface",
+      "A sandbank lying far out from the beach",
+      "A lava reef running out from the shore"
+     ],
+     "context": "The Nazaré Canyon, the largest undersea canyon in Europe, runs about 230 km out to sea and reaches about 5,000 m deep, yet its upper end begins about 1 km off Nazaré. Swell runs faster along the deep canyon than over the shallow shelf beside it, so the canyon bends and gathers the waves onto Praia do Norte. Steudtner's ride set a world record, as Garrett McNamara's ride of 23.8 m had there in 2011."
+    },
+    "why": "Students are taught that waves rear up over shallows, so a reef or a sandbank fitted as well. The stem now says that shallows slow a swell and that here its speed jumps, which only a canyon can do."
+   },
+   {
+    "round": "p2",
+    "from": "364f528926",
+    "was": {
+     "question": "Praia do Norte is the beach beside Nazaré, an old fishing town in Portugal. The same Atlantic swells strike that whole coast, yet here they often rise far higher, and Sebastian Steudtner rode a wave about 26 meters tall at this beach in October 2020. A swell loses speed where the bottom rises close beneath it, so it slows down as it nears most shores. Off Nazaré the swells come to a line where their speed jumps up instead. There they bend, and much of their force is gathered onto the one beach. What lies under the water along that line?",
+     "answer": "A deep canyon cut into the sea floor",
+     "choices": [
+      "A deep canyon cut into the sea floor",
+      "A seamount rising close under the surface",
+      "A sandbank lying far out from the beach",
+      "A lava reef running out from the shore"
+     ],
+     "context": "The Nazaré Canyon, the largest undersea canyon in Europe, runs about 230 km out to sea and reaches about 5,000 m deep, yet it begins within about 1 km of the beach. Waves run fast over deep water, while a reef, a seamount or a sandbank would slow them. It is often said that the canyon funnels the swell to the beach. Scientists who measured the waves there with buoys and cameras reported in 2026 that the swell bends and bounces along the canyon's edge instead. Steudtner's ride set a world record, as Garrett McNamara's ride of 23.8 m had there in 2011."
+    },
+    "why": "a preprint, still under review"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A sandbank, a seamount and a reef all fit, for waves rear up over shallows, and the answer only raises the real question. Say that a swell keeps its speed over deep water and slows over the shallow shelf, and that at this beach a fast swell and a slowed one run together and pile up; then ask what under the water lets the one stay fast almost to the shore."
+  },
+  "check": {
+   "of": "d41f86e3f9d1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The study of 2026 is a preprint, and in December 2026 it was still under review, so its finding is told as the authors' argument. The stem holds by the old account and by the new one.",
+   "sources": [
+    "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-2778/",
+    "https://en.wikipedia.org/wiki/Nazar%C3%A9_Canyon",
+    "https://www.guinnessworldrecords.com/news/2022/5/sebastian-steudtner-surfs-giant-wave-and-smashes-world-record-705874"
+   ],
+   "fix": [
+    [
+     "reported in 2026 that the swell bends",
+     "argued in a draft paper of 2026 that the swell bends",
+     "a preprint, still under review"
+    ]
+   ]
   }
  }
 }
