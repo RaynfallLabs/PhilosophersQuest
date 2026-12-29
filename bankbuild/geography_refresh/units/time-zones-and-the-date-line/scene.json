@@ -18,50 +18,6 @@
   "needs": "",
   "batch": "s2_b02"
  },
- "1cb80ae1bf": {
-  "retell": "Kiritimati is an island nearly due south of Honolulu. It is noon on Tuesday in Honolulu and I must give the time on Kiritimati.",
-  "guessed": [
-   "Which side of the date line Kiribati keeps: nothing in the stem tells me it moved the line",
-   "That Kiribati is in the central Pacific"
-  ],
-  "could_be": [
-   "Noon on Tuesday",
-   "Noon on Wednesday",
-   "About noon on Tuesday, give or take an hour"
-  ],
-  "fits": {
-   "Noon on Wednesday": "could be, if I know that Kiribati moved the date line round its islands",
-   "Noon on Tuesday": "could be, unless the stem speaks of the date line; the island is nearly due south, so it should share the clock and the day",
-   "11:00 on Wednesday morning": "could be, unless the stem gives the two clocks as a full day apart",
-   "Noon on Monday": "could be, if the line were crossed the other way; the stem does not say"
-  },
-  "left_asking": "How can an island due south of Honolulu be a whole day ahead of it?",
-  "verdict": "gap",
-  "needs": "The one fact that decides is missing: in the 1990s Kiribati moved the International Date Line to run east of all its islands, so that the whole country keeps one day, while Hawaii stayed on the other side. Without it, an island due south of Honolulu shares its clock and its day, and 'Noon on Tuesday' is the sensible answer.",
-  "batch": "s2_b03"
- },
- "04bf36db04": {
-  "retell": "All China runs on Beijing's clock, so in far-western Xinjiang the sun rises and sets late by it. Many people there keep a local time of their own. I am asked how it compares.",
-  "guessed": [
-   "How far west Xinjiang is; 'far later' gives no figure"
-  ],
-  "could_be": [
-   "Two hours behind Beijing's",
-   "One hour behind",
-   "Three hours behind",
-   "Behind by some hours"
-  ],
-  "fits": {
-   "Three hours behind": "could be, unless the stem says how far west Xinjiang lies",
-   "Two hours behind": "could be, unless the stem says how far west Xinjiang lies",
-   "One hour behind": "no, because 'far later' sounds like more than an hour, though I cannot be sure",
-   "Four hours behind": "could be, unless the stem gives a distance or degrees; China is very wide"
-  },
-  "left_asking": "How far west is Xinjiang, to make it two hours and not three?",
-  "verdict": "gap",
-  "needs": "Give the distance that settles the number: 'Its capital, Urumqi, lies nearly 30 degrees of longitude west of Beijing, and the Earth turns 15 degrees an hour.' 'Far later' fits two, three or four hours.",
-  "batch": "s2_b04"
- },
  "efedaf74bc": {
   "retell": "A group of South Pacific islands skipped a day in December 2011 to be on the same date as Australia and New Zealand. Name them.",
   "guessed": [
@@ -81,30 +37,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b10"
- },
- "53c79b4261": {
-  "retell": "Nepal sets its time by a mountain north-east of Kathmandu while India has one time for all; I must say how far apart their clocks are.",
-  "guessed": [
-   "the line India sets its clocks by, and that it lies west of Nepal's",
-   "that the difference is an odd fraction of an hour"
-  ],
-  "could_be": [
-   "15 minutes ahead",
-   "30 minutes ahead",
-   "an hour ahead",
-   "the same",
-   "behind"
-  ],
-  "fits": {
-   "A quarter hour behind": "no, if I see that Nepal's line lies east of the line India uses; the stem does not say so",
-   "Half an hour ahead": "could be, unless the stem says how far apart the two lines are",
-   "A quarter hour ahead": "could be, and only knowing the odd number picks it",
-   "Half an hour behind": "no, if I see that Nepal's line lies to the east"
-  },
-  "left_asking": "Why a quarter of an hour, when most countries differ by whole hours?",
-  "verdict": "gap",
-  "needs": "Say that India's clocks follow a line a little less than 4 degrees of longitude to the west of Nepal's, and that the Earth turns one degree in four minutes; then a 9th grader can work the quarter hour out. As told, a quarter and a half hour are both guesses.",
-  "batch": "s2_b11"
  },
  "fea836e81b": {
   "retell": "A country governs Pacific islands so far apart that when it is 10 pm in its capital some are in tomorrow morning and others in this morning, and it has the most time zones; name it.",
@@ -126,27 +58,5 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b11"
- },
- "68c7c7b6e6": {
-  "retell": "The US South Pole station could use any time, since all longitudes meet there; whose time does it keep?",
-  "guessed": [
-   "Where its planes and supplies come from: the stem does not say"
-  ],
-  "could_be": [
-   "New Zealand's",
-   "Greenwich time",
-   "Washington's",
-   "Chile's"
-  ],
-  "fits": {
-   "New Zealand time": "could be, but nothing in the stem mentions New Zealand",
-   "US Eastern time": "could be: the United States runs it",
-   "Greenwich Mean Time": "could be: the zero line is the fair choice for a place with no zone",
-   "Chilean time": "could be: Chile is one of the nearest lands to Antarctica"
-  },
-  "left_asking": "Why New Zealand, when the station is American?",
-  "verdict": "gap",
-  "needs": "Say how people and food get there: every flight comes by way of McMurdo Station on the coast, which is itself supplied from the city of Christchurch. The stem says only that the United States runs the place, which points to US Eastern time, and the answer leaves the reader asking why.",
-  "batch": "s2_b15"
  }
 }
