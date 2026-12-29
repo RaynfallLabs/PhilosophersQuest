@@ -1,0 +1,146 @@
+{
+ "a064743333": {
+  "first": {
+   "question": "South Korea is famous for what it makes: Samsung's memory chips, Hyundai's cars, and giant gas tankers launched from its shipyards. How are its workers divided today between industry, which makes and builds things, and services?",
+   "answer": "About seven in ten in services, a quarter in industry",
+   "choices": [
+    "About seven in ten in services, a quarter in industry",
+    "About half in services, four in ten in industry",
+    "About half in industry, four in ten in services",
+    "About seven in ten in industry, a quarter in services"
+   ],
+   "context": "Geographers sort work into the primary sector, which takes from nature (farming, fishing, mining), the secondary, which makes goods (factories and building), and the tertiary, which sells services. In 1970 half of South Korea's workers farmed; as the country grew rich the farm share fell to about one in twenty, while services now employ about 70 percent and industry about a quarter."
+  },
+  "first_hash": "25c15bdec0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "25c15bdec0",
+    "was": {
+     "question": "South Korea is famous for what it makes: Samsung's memory chips, Hyundai's cars, and giant gas tankers launched from its shipyards. How are its workers divided today between industry, which makes and builds things, and services?",
+     "answer": "About seven in ten in services, a quarter in industry",
+     "choices": [
+      "About seven in ten in services, a quarter in industry",
+      "About half in services, four in ten in industry",
+      "About half in industry, four in ten in services",
+      "About seven in ten in industry, a quarter in services"
+     ],
+     "context": "Geographers sort work into the primary sector, which takes from nature (farming, fishing, mining), the secondary, which makes goods (factories and building), and the tertiary, which sells services. In 1970 half of South Korea's workers farmed; as the country grew rich the farm share fell to about one in twenty, while services now employ about 70 percent and industry about a quarter."
+    },
+    "why": "Four pairs of shares could only be guessed at, and the stem leaned toward the factories. It now tells the shares and the robots, and asks what the other workers do. KEY CHANGED (same fact: services employ most)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the fact that the answer follows from: its factories lean on robots more than any others on Earth, and as in other rich countries most people work in shops, schools, hospitals and offices. Even so, 'half and four in ten' against 'seven in ten and a quarter' is only a number to guess; the choices should differ in kind."
+  }
+ },
+ "b0c712f7a6": {
+  "first": {
+   "question": "Shanghai's container port of Yangshan came into use in stages from 2005, and a fully automated terminal opened there in 2017. Trucks from the city cross to it on the Donghai Bridge, a road bridge that curves in an S for 32.5 km. Where does Yangshan stand?",
+   "answer": "On a cluster of small islands at sea",
+   "choices": [
+    "On a cluster of small islands at sea",
+    "On a large island in the Yangtze's mouth",
+    "On the north shore of the Yangtze's mouth",
+    "On the far shore of Hangzhou Bay"
+   ],
+   "context": "Shanghai's old harbor, on the river through the city, averaged only 7 to 9 m deep, too shallow for the biggest container ships, so the city built Yangshan on small islands about 30 km out in the East China Sea, where the water runs 15 to 17 m deep. Chongming, the large farming island in the Yangtze's mouth, is also part of Shanghai."
+  },
+  "first_hash": "f47ceaac4c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f47ceaac4c",
+    "was": {
+     "question": "Shanghai's container port of Yangshan came into use in stages from 2005, and a fully automated terminal opened there in 2017. Trucks from the city cross to it on the Donghai Bridge, a road bridge that curves in an S for 32.5 km. Where does Yangshan stand?",
+     "answer": "On a cluster of small islands at sea",
+     "choices": [
+      "On a cluster of small islands at sea",
+      "On a large island in the Yangtze's mouth",
+      "On the north shore of the Yangtze's mouth",
+      "On the far shore of Hangzhou Bay"
+     ],
+     "context": "Shanghai's old harbor, on the river through the city, averaged only 7 to 9 m deep, too shallow for the biggest container ships, so the city built Yangshan on small islands about 30 km out in the East China Sea, where the water runs 15 to 17 m deep. Chongming, the large farming island in the Yangtze's mouth, is also part of Shanghai."
+    },
+    "why": "Nothing said why a port should lie so far off, so the bridge could have crossed the bay or the river's mouth. The stem now tells of the mud, the shallow shore and the depth the ships need; the far shore of the bay, which is deep, is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the river mouth and the coast by the city are shallow with silt, while the biggest container ships need water about 15 m deep; then small islands in deep water follow. As told, the bridge could as well cross Hangzhou Bay or the mouth of the Yangtze."
+  }
+ },
+ "7c54a99377": {
+  "first": {
+   "question": "One great European port built about 2,000 hectares of new land out into the North Sea from 2008 to 2013, with sand dredged from the sea floor offshore, pushing the coast up to about 3.5 km seaward behind new dunes and a dam of heavy blocks. Driverless vehicles now carry containers across this land, called Maasvlakte 2. Which city's port is it?",
+   "answer": "Rotterdam",
+   "choices": [
+    "Rotterdam",
+    "Antwerp",
+    "Hamburg",
+    "Amsterdam"
+   ],
+   "context": "Maasvlakte 2, opened in May 2013, made the Port of Rotterdam about a fifth larger, on land that did not exist before 2008. Antwerp reaches the North Sea along the Scheldt's estuary, Hamburg's port lies 110 km up the Elbe, and Amsterdam reaches the sea through the North Sea Canal at IJmuiden."
+  },
+  "first_hash": "65a68d4d15",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "65a68d4d15",
+    "was": {
+     "question": "One great European port built about 2,000 hectares of new land out into the North Sea from 2008 to 2013, with sand dredged from the sea floor offshore, pushing the coast up to about 3.5 km seaward behind new dunes and a dam of heavy blocks. Driverless vehicles now carry containers across this land, called Maasvlakte 2. Which city's port is it?",
+     "answer": "Rotterdam",
+     "choices": [
+      "Rotterdam",
+      "Antwerp",
+      "Hamburg",
+      "Amsterdam"
+     ],
+     "context": "Maasvlakte 2, opened in May 2013, made the Port of Rotterdam about a fifth larger, on land that did not exist before 2008. Antwerp reaches the North Sea along the Scheldt's estuary, Hamburg's port lies 110 km up the Elbe, and Amsterdam reaches the sea through the North Sea Canal at IJmuiden."
+    },
+    "why": "The port was not placed, so Amsterdam was as good a guess. The stem now says that it is Europe's largest and lies near the mouth of the Rhine, which fits Rotterdam alone."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Name the country or the rivers: Europe's busiest port, in the Netherlands, where the Rhine and the Maas reach the sea. The stem says only 'one great European port' on the North Sea, and Amsterdam or Antwerp is a fair guess for one who does not know the word Maasvlakte."
+  }
+ },
+ "0b5c2068f5": {
+  "first": {
+   "question": "China's Belt and Road Initiative, launched in 2013, has projects in many countries, from a railway between Kunming and Vientiane, the capital of Laos, to the container docks of Piraeus in Greece. Its name joins two halves, a belt and a road. Which way does the road run?",
+   "answer": "By sea from China's coast to Africa and Europe",
+   "choices": [
+    "By sea from China's coast to Africa and Europe",
+    "By rail from China to the cities of Europe",
+    "By highway across the steppes of Central Asia",
+    "By highway over the mountains to Pakistan"
+   ],
+   "context": "Xi Jinping announced the overland Silk Road Economic Belt at Astana, Kazakhstan, in September 2013, and the 21st-Century Maritime Silk Road before Indonesia's parliament in Jakarta that October: the road runs by sea through Southeast Asia and South Asia to Africa and the Mediterranean, while the trains to Europe and the highways across Central Asia and into Pakistan belong to the overland belt. The China-Laos railway opened in December 2021, and China's COSCO Shipping has run container piers at Piraeus since 2009."
+  },
+  "first_hash": "473cd53b5a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "473cd53b5a",
+    "was": {
+     "question": "China's Belt and Road Initiative, launched in 2013, has projects in many countries, from a railway between Kunming and Vientiane, the capital of Laos, to the container docks of Piraeus in Greece. Its name joins two halves, a belt and a road. Which way does the road run?",
+     "answer": "By sea from China's coast to Africa and Europe",
+     "choices": [
+      "By sea from China's coast to Africa and Europe",
+      "By rail from China to the cities of Europe",
+      "By highway across the steppes of Central Asia",
+      "By highway over the mountains to Pakistan"
+     ],
+     "context": "Xi Jinping announced the overland Silk Road Economic Belt at Astana, Kazakhstan, in September 2013, and the 21st-Century Maritime Silk Road before Indonesia's parliament in Jakarta that October: the road runs by sea through Southeast Asia and South Asia to Africa and the Mediterranean, while the trains to Europe and the highways across Central Asia and into Pakistan belong to the overland belt. The China-Laos railway opened in December 2021, and China's COSCO Shipping has run container piers at Piraeus since 2009."
+    },
+    "why": "The stem never said what the belt is, so three of the four choices were roads or rails that fitted as well. It now says that the belt goes overland and names places the road touches, which can be joined up on a map; a second sea route replaces the highway to Pakistan."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the names mean: 'The belt is the overland half, the railways and highways across Asia. The road takes its name from the old Silk Road's other branch, sailed by merchant ships.' Or ask why a sea route is called a road. Now a highway or a railway fits the stem as well as a sea lane."
+  }
+ }
+}
