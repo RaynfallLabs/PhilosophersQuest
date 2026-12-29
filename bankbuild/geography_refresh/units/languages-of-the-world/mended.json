@@ -1,0 +1,74 @@
+{
+ "2064edb956": {
+  "first": {
+   "question": "Madagascar, the world's fourth-largest island, lies about 400 km off the south-east coast of Africa. Its people speak Malagasy, a language of the Austronesian family, which seafarers spread east in their canoes across the Pacific as far as Hawaii, New Zealand and Easter Island, and west across the Indian Ocean to Madagascar. Malagasy's nearest kin is spoken on which island?",
+   "answer": "Borneo",
+   "choices": [
+    "Borneo",
+    "Sri Lanka",
+    "New Guinea",
+    "Zanzibar"
+   ],
+   "context": "Malagasy is closest to Ma'anyan, spoken along the Barito River in southern Borneo, thousands of kilometers away across the Indian Ocean; settlers from that side of the ocean reached Madagascar more than a thousand years ago. Later settlers from East Africa added Bantu and Swahili words, but Malagasy remains the westernmost Austronesian language."
+  },
+  "first_hash": "385b4b6a3d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "385b4b6a3d",
+    "was": {
+     "question": "Madagascar, the world's fourth-largest island, lies about 400 km off the south-east coast of Africa. Its people speak Malagasy, a language of the Austronesian family, which seafarers spread east in their canoes across the Pacific as far as Hawaii, New Zealand and Easter Island, and west across the Indian Ocean to Madagascar. Malagasy's nearest kin is spoken on which island?",
+     "answer": "Borneo",
+     "choices": [
+      "Borneo",
+      "Sri Lanka",
+      "New Guinea",
+      "Zanzibar"
+     ],
+     "context": "Malagasy is closest to Ma'anyan, spoken along the Barito River in southern Borneo, thousands of kilometers away across the Indian Ocean; settlers from that side of the ocean reached Madagascar more than a thousand years ago. Later settlers from East Africa added Bantu and Swahili words, but Malagasy remains the westernmost Austronesian language."
+    },
+    "why": "Nothing in the stem said which side of the ocean the settlers came from, and New Guinea has Austronesian languages too. The stem now says that they came from the islands of Southeast Asia, and Tasmania takes New Guinea's place."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say where the family's home waters lie, for example that the sailors set out from the islands of South-East Asia; without it New Guinea stands between Hawaii and Madagascar as well as Borneo does."
+  }
+ },
+ "9bbcd8eed9": {
+  "first": {
+   "question": "For centuries, sailors, merchants, pilgrims and captives in Mediterranean ports such as Algiers and Tunis got by in a simple trade tongue that no one spoke from birth. Western Europeans were widely called Franks there, so it was named lingua franca, 'the Frankish language', and the term now means any language shared by people whose mother tongues differ. Most of its words came from which language?",
+   "answer": "Italian",
+   "choices": [
+    "Italian",
+    "French",
+    "Arabic",
+    "Greek"
+   ],
+   "context": "The Mediterranean Lingua Franca was built mostly on the Italian of Venice and Genoa, with words added from Spanish, French, Arabic and Turkish. Today English, which has more second-language speakers than native ones, is the world's great lingua franca, as Malay has long been in the islands of Southeast Asia."
+  },
+  "first_hash": "348fa16abe",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "348fa16abe",
+    "was": {
+     "question": "For centuries, sailors, merchants, pilgrims and captives in Mediterranean ports such as Algiers and Tunis got by in a simple trade tongue that no one spoke from birth. Western Europeans were widely called Franks there, so it was named lingua franca, 'the Frankish language', and the term now means any language shared by people whose mother tongues differ. Most of its words came from which language?",
+     "answer": "Italian",
+     "choices": [
+      "Italian",
+      "French",
+      "Arabic",
+      "Greek"
+     ],
+     "context": "The Mediterranean Lingua Franca was built mostly on the Italian of Venice and Genoa, with words added from Spanish, French, Arabic and Turkish. Today English, which has more second-language speakers than native ones, is the world's great lingua franca, as Malay has long been in the islands of Southeast Asia."
+    },
+    "why": "The name points to French and nothing in the stem pointed to Italian. The stem now tells who first used the tongue, the traders of Venice and Genoa; Algiers and Tunis are left out, where Spanish words were stronger."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem's own name for the tongue points to French, and nothing says whose words it would take. Say that the merchants of Venice, Genoa and Pisa did much of the trade in those ports."
+  }
+ }
+}
