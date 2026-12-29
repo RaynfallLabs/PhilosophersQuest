@@ -1,6 +1,12 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "09f04db1a9: no scene reader has read this stem",
+  "96d435628c: no scene reader has read this stem",
+  "c36e94e0a6: no scene reader has read this stem",
+  "2af000a75f: no scene reader has read this stem",
+  "4aaaf7bb10: no scene reader has read this stem"
+ ],
  "questions": {
   "3f4ba51e7c": {
    "fail": [],
@@ -8,29 +14,31 @@
    "info": [],
    "flag": []
   },
-  "428a4f5194": {
+  "09f04db1a9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(109>85)"
+    "voice: too_long(116>85)"
    ],
    "flag": []
   },
-  "337dd5cfaa": {
+  "96d435628c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(110>85)"
+    "voice: too_long(116>85)"
    ],
    "flag": []
   },
-  "78f2adfb22": {
+  "c36e94e0a6": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(99>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): shop"
+   ]
   },
   "8bba7785cc": {
    "fail": [],
@@ -48,11 +56,11 @@
    ],
    "flag": []
   },
-  "d8469475f8": {
+  "2af000a75f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(89>85)"
+    "voice: too_long(115>85)"
    ],
    "flag": []
   },
@@ -72,14 +80,16 @@
    ],
    "flag": []
   },
-  "53b6d2b192": {
+  "4aaaf7bb10": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(94>85)"
+    "voice: too_long(110>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): print"
+   ]
   }
  },
- "n_fail": 0
+ "n_fail": 5
 }

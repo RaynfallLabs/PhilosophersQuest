@@ -1,34 +1,41 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "de8e820209: no scene reader has read this stem",
+  "afc7743df4: no scene reader has read this stem",
+  "b471fac15c: no scene reader has read this stem",
+  "51490d8fb5: no scene reader has read this stem",
+  "f427326531: no scene reader has read this stem",
+  "d093bfd430: no scene reader has read this stem",
+  "dba626ecc5: no scene reader has tried these choices: ['He had spent his bills on finer things']",
+  "d1d68b608f: no scene reader has read this stem"
+ ],
  "questions": {
-  "d00be01529": {
+  "de8e820209": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(104>85)"
+    "voice: too_long(114>85)"
    ],
    "flag": []
   },
-  "8fde76aea0": {
+  "afc7743df4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(110>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): not"
-   ]
-  },
-  "4fc95d0464": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(120>85)"
+    "voice: too_long(136>85)"
    ],
    "flag": []
   },
-  "c69d88329b": {
+  "b471fac15c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(124>85)"
+   ],
+   "flag": []
+  },
+  "51490d8fb5": {
    "fail": [],
    "warn": [],
    "info": [
@@ -38,21 +45,21 @@
     "root_echo: only the key shares with the stem the word root(s): not"
    ]
   },
-  "66ab1f0645": {
+  "f427326531": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(104>85)"
+    "voice: too_long(113>85)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): took"
    ]
   },
-  "9541bc0bdb": {
+  "d093bfd430": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(110>85)"
+    "voice: too_long(122>85)"
    ],
    "flag": []
   },
@@ -80,16 +87,14 @@
    ],
    "flag": []
   },
-  "693ae83538": {
+  "d1d68b608f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(105>85)"
+    "voice: too_long(107>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): spend"
-   ]
+   "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }
