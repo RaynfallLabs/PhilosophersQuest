@@ -1,0 +1,458 @@
+{
+ "unit": "when-the-price-is-held-up",
+ "questions": {
+  "14710dec2e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a floor of twelve dollars under a going price of twenty changes nothing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Price_floor",
+     "note": "'If set below the equilibrium price, it exerts no influence on market outcomes.' The town is made up."
+    },
+    {
+     "claim": "Term: a lowest price set by law is a price floor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Price_floor",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: costs more and idle; costs less and busier; costs more and as busy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Price_floor",
+     "note": "Each needs the law to bind, and no barber was near twelve dollars."
+    },
+    {
+     "claim": "Context: a thirty-dollar floor would leave barbers idle",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PriceControls.html",
+     "note": "'Price floors ... cause surpluses, at least for a time.'"
+    }
+   ]
+  },
+  "41099fda38": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Common Market agreed on a high butter price in the 1960s to give farmers a fair income; agencies had to buy what was offered; levies kept out cheaper butter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_Agricultural_Policy",
+     "note": "Dairy market 1964, 'unlimited quantities' (Butter_mountain page), variable import levies."
+    },
+    {
+     "claim": "A farmer could keep as many cows as he liked",
+     "result": "ok",
+     "source": "https://www.fao.org/4/w7415e/w7415e0a.htm",
+     "note": "Milk quotas came on March 31, 1984, after the fifteen years."
+    },
+    {
+     "claim": "Key, first half: farmers made more",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/written_answers/1984/jul/04/dairy-products",
+     "note": "Community butter output 1,735,000 tonnes in 1973, 2,111,000 in 1982."
+    },
+    {
+     "claim": "Key, second half: families bought less",
+     "result": "ok",
+     "source": "https://repub.eur.nl/pub/12564/97.pdf",
+     "note": "Oskam and Wierenga: downward trends in butter eaten in West Germany, the Netherlands, Britain and Denmark, 'decreasing consumption' in France and Belgium, and a higher price cuts demand. In France 9.0 kg a head in 1970 and 8.0 in 1972. Note for the record: the Community TOTAL barely fell (1,663,000 tonnes in 1973, 1,633,000 in 1982), since over a third was sold with a subsidy. The key is safe as 'families bought less', not as 'far less'."
+    },
+    {
+     "claim": "Wrong: bought more; made less (two)",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/written_answers/1984/jul/04/dairy-products",
+     "note": "Output rose; butter bought by households fell."
+    },
+    {
+     "claim": "Context: more than a million tons in store by August 1986; the name butter mountain",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/lords/1988/dec/12/milk-quotas-and-butter-mountains",
+     "note": "1,323,000 tonnes in August 1986."
+    },
+    {
+     "claim": "Context: many a family had turned to margarine",
+     "result": "ok",
+     "source": "https://doi.org/10.1079/PNS19830050",
+     "note": "Cheeseman 1983: British butter 8.8 kg a head in 1970, 6.0 in 1980, the price gap with margarine named as the likeliest cause; West Germany and France similar."
+    }
+   ]
+  },
+  "36d2fef838": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "CONTEXT: 'Poor families were given about 300 million pounds of cheese in all'",
+     "result": "error",
+     "source": "https://www.gao.gov/pdf/product/141261",
+     "note": "False as 'in all'. The government's own auditors (GAO/RCED-84-58) count 510 million pounds of cheese given out from December 1981 through September 1983 alone, and the giving went on to 1988 (a later GAO report, RCED-88-108FS, seen only in a search report, gives 2.3 billion pounds for 1982 to 1987). The 300 million on History.com and Grokipedia is far too low. Fix: 'By that fall poor families had been given about 510 million pounds of it, and people still remember it as government cheese.' Correct F9 in facts.md too, so that the card does not repeat it."
+    },
+    {
+     "claim": "Key: the Army's own buying would stop and that cheese would come to the government",
+     "result": "ok",
+     "source": "https://www.gao.gov/pdf/product/207011",
+     "note": "Dairy Division Director: free cheese 'would displace their commercial purchases. This would result in increased market surpluses which CCC would have to purchase'; the stock saved 'would be offset by increases in CCC purchases'."
+    },
+    {
+     "claim": "About a billion pounds in the fall of 1983, in warehouses and caves",
+     "result": "ok",
+     "source": "https://www.gao.gov/assets/rced-84-72.pdf",
+     "note": "1,019,700,000 pounds on September 23, 1983; the auditors visited the Inland Cave store in Kansas City, Kansas."
+    },
+    {
+     "claim": "It had to buy all that nobody else would take",
+     "result": "ok",
+     "source": "https://www.gao.gov/pdf/product/207011",
+     "note": "'CCC is obligated to purchase any quantity of butter, cheese, and nonfat dry milk that is offered and meets specifications.'"
+    },
+    {
+     "claim": "A congressman asked (Joseph Minish, October 7, 1983); the Army and Navy bought on the open market",
+     "result": "ok",
+     "source": "https://www.gao.gov/pdf/product/207011",
+     "note": "True of their normal needs. They also got 3.5 million pounds free in 1983 beyond those needs; too small to matter here."
+    },
+    {
+     "claim": "It gave some to poor families and the heap still grew",
+     "result": "ok",
+     "source": "https://www.gao.gov/pdf/product/141261",
+     "note": "Butter and cheese stocks 1.1 billion pounds at the end of fiscal 1981, 1.5 billion at the end of fiscal 1983."
+    },
+    {
+     "claim": "Wrong: farmers make more; the poor get less; shops have less",
+     "result": "ok",
+     "source": "https://www.gao.gov/pdf/product/207011",
+     "note": "None is the official's reason. The support price did not move, and the stock was far more than was being given away."
+    },
+    {
+     "claim": "Context: auditors wrote that dairy goods were piling up faster than they could be given away",
+     "result": "ok",
+     "source": "https://www.gao.gov/assets/rced-84-72.pdf",
+     "note": "'Dairy stocks are growing faster than they can reasonably be given away or otherwise disposed of.' The auditors report it as what Agriculture officials told them. Optional touch: 'Officials told the government's auditors that ...'."
+    }
+   ]
+  },
+  "a1f201d398": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "WRONG CHOICE 'Stores would run out of raisins in a bad year'",
+     "result": "uncertain",
+     "source": "https://www.justice.gov/osg/media/442936/dl",
+     "note": "Partly true. The government's own brief in Horne says that reserve raisins could also be 'released as free tonnage in subsequent crop years when supply is short' and that the pool 'keep[s] raisin supply relatively constant from year to year ... for producers and consumers alike'. The stem ('sold them to other countries or gave them away') does not show that this was no part of the plan. The key is still the main purpose. Fix: change the choice, for example to 'Growers would stop drying grapes for raisins' or 'Other countries would run short of raisins'."
+    },
+    {
+     "claim": "Key: growers would get less for each pound",
+     "result": "ok",
+     "source": "https://www.justice.gov/osg/media/442936/dl",
+     "note": "'If raisin markets are over-supplied with product, producer prices will decline'; the reserve keeps an excess from glutting 'the domestic market'. The government reckoned the price $142 a ton higher for it in 2002-2003."
+    },
+    {
+     "claim": "1949 order, a board over California's crop, set up to steady growers' returns",
+     "result": "ok",
+     "source": "https://www.justice.gov/osg/media/442936/dl",
+     "note": "'In 1949 ... the Secretary issued the raisin marketing order, which sought to stabilize producer returns.'"
+    },
+    {
+     "claim": "Part of the crop handed over in some years, 47 percent in 2002, little or nothing paid",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/USREPORTS-576/pdf/USREPORTS-576-351.pdf",
+     "note": "'In certain years ... free of charge'; proceeds 'less than the cost of producing the crop one year, and nothing at all the next'."
+    },
+    {
+     "claim": "Sold abroad or given away, kept off the ordinary home market",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/USREPORTS-576/pdf/USREPORTS-576-351.pdf",
+     "note": "'Noncompetitive markets, for example to exporters, federal agencies, or foreign governments'; donations."
+    },
+    {
+     "claim": "Marvin Horne of Kerman refused, sold all, and was fined more than $600,000",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/USREPORTS-576/pdf/USREPORTS-576-351.pdf",
+     "note": "About $480,000 plus just over $200,000. Kerman and the sale: laist.com/news/npr-news/the-raisin-outlaw-of-kerman-calif."
+    },
+    {
+     "claim": "Wrong: shoppers would pay more; growers abroad would sell more here",
+     "result": "ok",
+     "source": "https://www.justice.gov/osg/media/442936/dl",
+     "note": "More raisins at home bring the price down, which draws in fewer from abroad."
+    },
+    {
+     "claim": "Context: the Supreme Court in 2015: no taking of raisins without paying",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Horne_v._Department_of_Agriculture",
+     "note": "Decided June 22, 2015."
+    }
+   ]
+  },
+  "b80d4bc648": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "CONTEXT: 'An official said that nobody could tell Cambodian rice from Thai'",
+     "result": "error",
+     "source": "https://gulfnews.com/business/smuggling-rice-to-thailand-high-support-price-for-farmers-makes-it-a-thriving-trade-1.1211472",
+     "note": "Wrong speaker. The words ('No one can differentiate which one is Thai rice and which one is Cambodian rice') are those of Kiattisak Kalayasirivat, managing director of the rice trading firm Novel Agritrade, not of an official. Fix: 'A Thai rice trader said that nobody could tell ...'."
+    },
+    {
+     "claim": "CONTEXT: 'In 2012 Thailand lost its place ..., while almost 18 million tons lay in its storehouses'",
+     "result": "error",
+     "source": "https://www.voanews.com/a/thailands-controversial-rice-policy-helps-neighbors-exports/1712069.html",
+     "note": "The 18 million tons is a figure of July 2013 (VOA, July 29, 2013; Gulf News the same summer). In August 2012 the U.S. Department of Agriculture expected about 12 million for 2012-13 (Bloomberg, seen in a search report); no source found gives 18 million for 2012. Fix: 'In 2012 Thailand lost its place as the world's biggest seller of rice, and by July 2013 almost 18 million tons lay in its storehouses.'"
+    },
+    {
+     "claim": "Key: smuggled in to be sold at the high price as Thai rice",
+     "result": "ok",
+     "source": "https://gulfnews.com/business/smuggling-rice-to-thailand-high-support-price-for-farmers-makes-it-a-thriving-trade-1.1211472",
+     "note": "'Sold into the Thai intervention scheme.'"
+    },
+    {
+     "claim": "Yingluck Shinawatra's government, from October 2011, bought all that was brought at about half again the market price",
+     "result": "ok",
+     "source": "https://carnegieendowment.org/research/2012/05/thailands-rice-policy-gets-sticky",
+     "note": "'50-60 percent above the prevailing market price', with no limit on purchases. October 2011: Grokipedia and the Thai press."
+    },
+    {
+     "claim": "Purpose: to raise farmers' incomes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rice_production_in_Thailand",
+     "note": ""
+    },
+    {
+     "claim": "The offer was for Thai farmers alone, and bringing rice in was against the rules",
+     "result": "ok",
+     "source": "https://www.nationthailand.com/business/30173215",
+     "note": "Paddy imports were banned to stop foreign rice being passed into the scheme (January 2012)."
+    },
+    {
+     "claim": "Thailand had long sold the most rice abroad; it lost the place in 2012",
+     "result": "ok",
+     "source": "https://www.bangkokpost.com/business/general/329216/thailand-loses-top-rice-exporter-title",
+     "note": "India and Vietnam passed it."
+    },
+    {
+     "claim": "From Cambodia and Myanmar; 750,000 tons a year by one estimate",
+     "result": "ok",
+     "source": "https://gulfnews.com/business/smuggling-rice-to-thailand-high-support-price-for-farmers-makes-it-a-thriving-trade-1.1211472",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: cheap to the poor; shipped on; sold to empty shops",
+     "result": "ok",
+     "source": "https://gulfnews.com/business/smuggling-rice-to-thailand-high-support-price-for-farmers-makes-it-a-thriving-trade-1.1211472",
+     "note": "No report of any of these. The country had more rice than it could use, and the gain was in the scheme's price."
+    }
+   ]
+  },
+  "3a22c60f89": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "27 cents a pound in the United States and 16 in Canada, 2002",
+     "result": "ok",
+     "source": "https://www.deseret.com/2002/4/11/19648526/life-savers-plant-is-dying",
+     "note": "The figures are the Coalition for Sugar Reform's."
+    },
+    {
+     "claim": "Kraft said in January 2002 that it would close the Holland, Michigan plant and make Life Savers in Canada; about 600 workers",
+     "result": "ok",
+     "source": "https://www.deseret.com/2002/4/11/19648526/life-savers-plant-is-dying",
+     "note": "Announced January 8, 2002; near Montreal. ABC says about 1,000 jobs; most sources say 600."
+    },
+    {
+     "claim": "Cheaper sugar was one of its reasons",
+     "result": "ok",
+     "source": "https://www.industryweek.com/the-economy/trade/article/21944346/bitter-goodbye",
+     "note": "Kraft: 'a reason, but not the primary reason'. The stem says 'one of its reasons', which is right."
+    },
+    {
+     "claim": "Life Savers is mostly sugar",
+     "result": "ok",
+     "source": "https://www.deseret.com/2002/4/11/19648526/life-savers-plant-is-dying",
+     "note": "About 90 percent, by a union man."
+    },
+    {
+     "claim": "The government limits sugar from other countries to hold up the growers' price",
+     "result": "ok",
+     "source": "https://www.gao.gov/assets/d24106144.pdf",
+     "note": ""
+    },
+    {
+     "claim": "Key: the limit was on sugar and not on candy from Canada",
+     "result": "ok",
+     "source": "https://www.trade.gov/sites/default/files/2020-12/Employment%20Changes%20in%20U.S.%20Food%20Manufacturing_The%20Impact%20of%20Sugar%20Prices.pdf",
+     "note": "'As U.S. sugar production continues to be protected, trade in sugar containing products has been liberalized.' There are quotas on some sugar mixtures, but candy put up for retail sale (tariff line 1704.90.35) has none (htshub.com/us-hs/detail/1704903590)."
+    },
+    {
+     "claim": "Wrong: only for foreign makers; sugar by way of Canada; lifted for Kraft",
+     "result": "ok",
+     "source": "https://www.trade.gov/sites/default/files/2020-12/Employment%20Changes%20in%20U.S.%20Food%20Manufacturing_The%20Impact%20of%20Sugar%20Prices.pdf",
+     "note": "The limit is on the sugar, whoever buys it, and refined sugar from Canada is under it; no waiver for Kraft is reported."
+    },
+    {
+     "claim": "Context: nearly three candy jobs lost for each sugar-growing job saved, Commerce Department 2006",
+     "result": "ok",
+     "source": "https://www.trade.gov/sites/default/files/2020-12/Employment%20Changes%20in%20U.S.%20Food%20Manufacturing_The%20Impact%20of%20Sugar%20Prices.pdf",
+     "note": "'For each one sugar growing and harvesting job saved through high U.S. sugar prices, nearly three confectionery manufacturing jobs are lost.' The report calls it a rough estimate."
+    }
+   ]
+  },
+  "1f5a5e1f68": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Farmers were getting less than it cost to produce the milk in 1933",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/291/502",
+     "note": "The price in January 1933 'was little more than half the cost of production'."
+    },
+    {
+     "claim": "The board's nine-cent lowest price for a quart in stores, meant to raise what the farm got",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/291/502",
+     "note": "Fixed April 17, 1933; the aim was an 'increase of prices at the farm' and to protect the price 'on which the farmer depends'."
+    },
+    {
+     "claim": "Leo Nebbia of Rochester, two quarts and a five-cent loaf for eighteen cents, convicted and fined",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/291/502",
+     "note": "2 x 9 = 18, so the bread came free."
+    },
+    {
+     "claim": "Key: the families who bought milk paid",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/291/502",
+     "note": "The dissent speaks of 'higher charges at stores to impoverished customers' and of 12,000,000 consumers."
+    },
+    {
+     "claim": "Wrong: the grocer's share; the taxpayer; the fines",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/291/502",
+     "note": "The rule set the price the customer paid; no state money went to farmers; one small fine ($25 by Wikipedia)."
+    },
+    {
+     "claim": "Context: upheld in 1934 by five to four",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nebbia_v._New_York",
+     "note": "March 5, 1934."
+    }
+   ]
+  },
+  "203f4d60d6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sum: before the law 2 x $8 = $16 against $18; after it 2 x $12 = $24 against $18",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/MinimumWages.html",
+     "note": "Worked in Python. The case is made up; skilled for unskilled when the lowest wage rises is Econlib's own point."
+    },
+    {
+     "claim": "Key: Frank, since the whole job now costs less with him",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/MinimumWages.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Willa's hour costs less; Frank for twelve; Willa faster for better pay",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/MinimumWages.html",
+     "note": "Her hour does cost less, but she needs two; a lowest wage does not lower anyone's pay; pay does not double a beginner's speed."
+    },
+    {
+     "claim": "Context: a lowest wage is a price floor on work; it helps those who keep their place",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Minimum_wage",
+     "note": "Also Econlib, Price Controls: such laws 'do raise the income of those poor workers who remain employed'."
+    }
+   ]
+  },
+  "fa5e767a7b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "More than 10,000 shellers, mostly Mexican American women, two or three dollars a week",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1938_San_Antonio_pecan_shellers_strike",
+     "note": ""
+    },
+    {
+     "claim": "Machines did the work elsewhere; the largest company had gone back to hands because labor was cheap",
+     "result": "ok",
+     "source": "https://www.historynet.com/how-the-pecan-strike-cracked-san-antonios-power-structure.htm",
+     "note": "Southern Pecan started by hand 'bucking a nationwide trend toward automation'; Gower: it reversed the move to machines."
+    },
+    {
+     "claim": "October 1938, 25 cents an hour, more than three times the shelling pay",
+     "result": "ok",
+     "source": "https://www.historynet.com/how-the-pecan-strike-cracked-san-antonios-power-structure.htm",
+     "note": "'More than triple the arbitrated shelling wage.' In force October 24, 1938."
+    },
+    {
+     "claim": "Key: most lost the work by 1941 and the few left earned more",
+     "result": "ok",
+     "source": "https://www.uiw.edu/sanantonio/gower.html",
+     "note": "Southern: 1,800 in March 1939, about 600 in 1941; many who stayed earned double or triple."
+    },
+    {
+     "claim": "Wrong: still had it and earned more; still had it for fewer hours; the few earned no more",
+     "result": "ok",
+     "source": "https://www.uiw.edu/sanantonio/gower.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 10,000 lost their places for good",
+     "result": "ok",
+     "source": "https://www.uiw.edu/sanantonio/gower.html",
+     "note": "'Lost their jobs forever.'"
+    },
+    {
+     "claim": "Context: the union feared machines and joined the company in asking to be left out of the law; refused",
+     "result": "ok",
+     "source": "https://www.uiw.edu/sanantonio/gower.html",
+     "note": "Wikipedia gives a joint request for an exemption; Gower tells that the last request (refused January 19, 1939) was for a temporary one, to train workers on the machines at 15 cents. Optional touch: 'in asking the government to let pecan shellers be paid less for a time.'"
+    }
+   ]
+  },
+  "d28dfa64fa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Council vote in 2014; from about nine and a half dollars to as much as thirteen by 2016",
+     "result": "ok",
+     "source": "https://www.aeaweb.org/articles?id=10.1257/pol.20180578",
+     "note": "$9.47, then as much as $11 in 2015 and $13 in 2016. Small employers could pay less than thirteen; 'as much as' covers it."
+    },
+    {
+     "claim": "University of Washington economists; workers as likely as before to keep their jobs",
+     "result": "ok",
+     "source": "https://www.aeaweb.org/articles?id=10.1257/pol.20180578",
+     "note": "No change in the likelihood of continued employment."
+    },
+    {
+     "claim": "Key: the experienced half gained and the newer half came out even",
+     "result": "ok",
+     "source": "https://ideas.repec.org/p/nbr/nberwo/25182.html",
+     "note": "All of the $8 to $12 a week went to workers with above-median experience; the less experienced 'saw no significant change to weekly pay'."
+    },
+    {
+     "claim": "Wrong: newer half more; both more; both the same",
+     "result": "ok",
+     "source": "https://ideas.repec.org/p/nbr/nberwo/25182.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: fewer hours, the newer workers losing the most",
+     "result": "ok",
+     "source": "https://www.aeaweb.org/articles?id=10.1257/pol.20180578",
+     "note": "Hours fell, 'especially for less experienced workers'."
+    },
+    {
+     "claim": "Context: fewer people new to such jobs were taken on",
+     "result": "ok",
+     "source": "https://ideas.repec.org/p/nbr/nberwo/25182.html",
+     "note": "A significant reduction in new entries into the low-wage workforce."
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 2 error, 1 uncertain. Both errors are in the context, and no key is wrong. (1) Cheese: '300 million pounds in all' is far too low (510 million by September 1983). (2) Thai rice: a rice trader said it, not an official, and the 18 million tons belongs to July 2013. (3) Raisins: the 'run out in a bad year' choice was a real second purpose of the reserve. facts.md F9 and F14 carry the first two mistakes and should be mended before the card is written."
+}
