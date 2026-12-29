@@ -34,5 +34,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b10"
+ },
+ "103147fbac": {
+  "retell": "A GPS receiver times signals to find its distance from satellites; three are enough if the timing is exact, yet it needs a fourth.",
+  "guessed": [
+   "that the receiver's own clock is not exact, which is what the 'if' hints at"
+  ],
+  "could_be": [
+   "to correct the error of the receiver's own clock",
+   "to check the other three"
+  ],
+  "fits": {
+   "Standing by in case another signal fails": "no, because the stem says it cannot do the job at all without it",
+   "Setting the receiver's own clock right": "could be, three are enough only if the timing is exact",
+   "Measuring how high the receiver stands": "no, because three already give the height",
+   "Showing the receiver which way is north": "no, because north has nothing to do with the spot or the height"
+  },
+  "left_asking": "none; 'if the timing is exact' prepares it",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "431d0c4d9d": {
+  "retell": "Young people of Kibera in Nairobi mapped their own unmapped settlement with GPS and put it on a free world map drawn by volunteers.",
+  "guessed": [],
+  "could_be": [
+   "OpenStreetMap"
+  ],
+  "fits": {
+   "MapQuest": "no, because a business owns it",
+   "Google Maps": "no, because a business owns it",
+   "Bing Maps": "no, because a business owns it",
+   "OpenStreetMap": "could be, open and drawn by volunteers"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

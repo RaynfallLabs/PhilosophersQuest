@@ -37,5 +37,61 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "0cc29d183c": {
+  "retell": "A huge flat boggy lowland lies just east of the Urals in Russia, with rivers running north to the Arctic.",
+  "guessed": [],
+  "could_be": [
+   "the West Siberian Plain"
+  ],
+  "fits": {
+   "the East European Plain": "no, because it lies west of the Urals",
+   "the West Siberian Plain": "could be, a lowland just east of the Urals",
+   "the Central Siberian Plateau": "no, because a plateau is high and this is lowland",
+   "the Kazakh Steppe": "no, because it is dry grassland to the south, not bog with Arctic rivers"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "e14ec14255": {
+  "retell": "A 3 m tide from the sea travels up a bay that narrows from 100 km to 20 km and becomes a 9 m wall of water in the river.",
+  "guessed": [
+   "whether the bay also gets shallower"
+  ],
+  "could_be": [
+   "it squeezes the tide into a narrower space so the water piles up higher"
+  ],
+  "fits": {
+   "It adds the water of many rivers to the tide": "no, because only one river is told of and the wave comes from the sea",
+   "It crowds the water into less and less room": "could be, it narrows from 100 km to 20 km",
+   "It holds the water back for days at a time": "no, because a tide comes and goes in hours",
+   "It spreads the water out into a thin sheet": "no, because the bay narrows and the wave grows"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "75a93d726b": {
+  "retell": "The word karst comes, through German, from the name of a limestone upland on the Slovenia-Italy border; what is the Slovene name.",
+  "guessed": [
+   "how a Slovene word would look before Germans changed it"
+  ],
+  "could_be": [
+   "Kras",
+   "some other word that looks like karst"
+  ],
+  "fits": {
+   "the Pohorje": "no, because it could not turn into karst",
+   "the Kras": "could be, it is nearly the word karst",
+   "the Burren": "no, because it is in Ireland and is not like the word",
+   "the Causses": "no, because it is French"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

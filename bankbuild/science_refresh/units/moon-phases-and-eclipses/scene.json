@@ -15,5 +15,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "6fd6deac45": {
+  "retell": "A solar eclipse can only occur at new moon. Why only then?",
+  "guessed": [
+   "What a solar eclipse is: the Moon blocking the Sun. Taught."
+  ],
+  "could_be": [
+   "only at new moon is the Moon between the Sun and Earth"
+  ],
+  "fits": {
+   "Only then is Earth between the Sun and the Moon": "no, because that is full moon",
+   "Only then is the Moon between the Sun and Earth": "could be; that is new moon",
+   "Only then is the Moon on Earth's night side": "no, because that is full moon",
+   "Only then is the Moon inside Earth's shadow": "no, because that is a lunar eclipse"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "52479c8328": {
+  "retell": "The Moon covers the whole Sun in an eclipse though the Sun is 400 times wider. How?",
+  "guessed": [],
+  "could_be": [
+   "the Moon is about 400 times nearer, so the two look the same size"
+  ],
+  "fits": {
+   "The Sun lies that many times farther away": "could be",
+   "Earth's air makes the Moon look that many times bigger": "no, because air does not magnify so",
+   "The Moon moves out close to the Sun during the eclipse": "no, because it stays on its path round Earth",
+   "The Moon's shadow grows that many times wider on its way to Earth": "no, because the Moon's dark shadow narrows"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

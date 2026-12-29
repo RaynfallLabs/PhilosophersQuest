@@ -58,5 +58,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "13bc45d130": {
+  "retell": "Noon passes over Beijing first and moves west at 1,200 km an hour; the Xinjiang capital is 2,400 km west, and locals keep a time that fits their sun.",
+  "guessed": [],
+  "could_be": [
+   "two hours behind Beijing's"
+  ],
+  "fits": {
+   "Four hours behind": "no, because 2,400 km at 1,200 km an hour is two hours",
+   "Two hours ahead": "no, because noon comes to Beijing first",
+   "Two hours behind": "could be, two hours later for the sun to reach it",
+   "One hour behind": "no, because the sum gives two"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "eaaba7f890": {
+  "retell": "Nepal set its clocks 15 minutes ahead of India's, going by a line through a mountain of its own while India goes by a line inside India; the sun moves east to west.",
+  "guessed": [
+   "where India's line lies against Nepal's (only that it is inside India, so I must work out from the 15 minutes that Nepal's is a little to the east)"
+  ],
+  "could_be": [
+   "its line lies a little east of India's, so the sun is highest there a quarter hour sooner"
+  ],
+  "fits": {
+   "Its line lies a little way east of India's": "could be, the sun reaches it a little sooner",
+   "Its line lies a little way west of India's": "no, because then Nepal would be behind",
+   "Its line lies straight north of India's": "no, because then noon would come at the same moment",
+   "Its line lies a long way east of India's": "no, because then the gap would be far more than 15 minutes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
  }
 }

@@ -15,5 +15,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "718bf2f525": {
+  "retell": "A desk fan blows; what energy change happens in the motor?",
+  "guessed": [
+   "That the fan runs on electricity."
+  ],
+  "could_be": [
+   "electrical energy to motion"
+  ],
+  "fits": {
+   "Electrical energy into motion": "could be",
+   "Motion into electrical energy": "no, because that is a generator",
+   "Thermal energy into motion": "no, because the fan does not run on heat",
+   "Chemical energy into motion": "no, because a desk fan is plugged in"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "ba098c2519": {
+  "retell": "A switched-off flashlight has a new battery. In what form is the energy stored?",
+  "guessed": [],
+  "could_be": [
+   "chemical energy"
+  ],
+  "fits": {
+   "Light energy": "no, because it is switched off",
+   "Chemical energy": "could be",
+   "Thermal energy": "no, because a battery is not stored heat",
+   "Electrical energy": "no, because that comes only when the current flows"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

@@ -118,5 +118,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b03"
+ },
+ "f860977ff8": {
+  "retell": "The Brenner Pass over the Alps joins Innsbruck on the north to Verona on the south; which two countries meet there.",
+  "guessed": [
+   "that Innsbruck is in Austria and Verona in Italy, which is the thing tested"
+  ],
+  "could_be": [
+   "Austria and Italy"
+  ],
+  "fits": {
+   "Germany and Austria": "no, because Verona to the south is in Italy",
+   "Germany and Italy": "no, because the two do not touch and Innsbruck is Austrian",
+   "Austria and Italy": "could be, Innsbruck is in Austria and Verona in Italy",
+   "Switzerland and Italy": "no, because the pass lies east of Switzerland"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "0411037404": {
+  "retell": "The Panama Canal's Pacific end lies a little farther east than its Atlantic end, though the Pacific is mostly west; how can that be.",
+  "guessed": [
+   "the shape of Panama on the map, which is the thing tested"
+  ],
+  "could_be": [
+   "Panama bends and runs roughly west to east there, so the canal crosses it from north(west) to south(east)"
+  ],
+  "fits": {
+   "Panama bends there, and the canal slants southeast": "could be, it puts the Pacific end to the east",
+   "The canal runs the whole length of Panama, west to east": "no, because it cuts across a narrow part only 80 km wide",
+   "Compasses point the wrong way so near the equator": "no, because places on a map do not depend on a compass",
+   "Ocean currents push the ships off toward the east": "no, because the ship is in a canal"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
  }
 }

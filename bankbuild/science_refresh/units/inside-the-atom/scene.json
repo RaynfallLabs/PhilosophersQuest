@@ -32,5 +32,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "8785aec819": {
+  "retell": "Rutherford says each atom has a heavy center which bounced back a few alpha particles; most went straight through a foil many atoms thick, and I am asked why in his account.",
+  "guessed": [
+   "What alpha particles are: small, fast, positively charged bits."
+  ],
+  "could_be": [
+   "atoms are mostly empty space and the center is so tiny that most particles never come near one"
+  ],
+  "fits": {
+   "Gold atoms are too soft to stop them": "no, because then none would bounce back",
+   "Alpha particles are heavier than gold atoms": "no, because gold is far heavier",
+   "Most of each atom is empty space": "could be; the center is tiny",
+   "Alpha particles carry no electric charge": "no, because they are positive"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "4823284877": {
+  "retell": "Thomson bent cathode rays with charged plates and a magnet. What did he say the rays were?",
+  "guessed": [
+   "What a cathode ray is: a glow or beam from the negative plate in a tube; and which way it bent."
+  ],
+  "could_be": [
+   "streams of tiny negatively charged particles, much smaller than atoms",
+   "charged atoms",
+   "waves, wrongly"
+  ],
+  "fits": {
+   "Positively charged atoms of the gas": "no, because Thomson found the electron, which is negative; the stem does not say which way the beam bent",
+   "Negatively charged pieces of atoms": "could be; that is the electron",
+   "Negatively charged atoms of the gas": "could be by the stem, unless it says how light the particles were or that every gas gave the same ones",
+   "Positively charged pieces of atoms": "no, because the electron is negative; the stem does not say which way the beam bent"
+  },
+  "left_asking": "How did he know that they were negative, and pieces of atoms and not whole ones?",
+  "verdict": "thin",
+  "needs": "Say that the beam bent toward the positive plate, and that it bent far too easily for things as heavy as atoms, whatever gas was in the tube. The bending as told shows only that the rays carry a charge, so I had to know the electron already.",
+  "batch": "s3_b01"
  }
 }

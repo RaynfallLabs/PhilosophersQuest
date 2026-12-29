@@ -106,5 +106,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b11"
+ },
+ "376ee58e51": {
+  "retell": "The lake behind the great Yangtze dam backs up 660 km to a big hilly city with a monorail through an apartment block.",
+  "guessed": [
+   "that the dam is the Three Gorges Dam"
+  ],
+  "could_be": [
+   "Chongqing"
+  ],
+  "fits": {
+   "Chongqing": "could be, the hilly city far up the lake",
+   "Chengdu": "no, because it is on a plain and not on the Yangtze",
+   "Nanjing": "no, because it is downstream toward the sea",
+   "Wuhan": "no, because it is downstream of the dam and flat"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "d704414d9b": {
+  "retell": "Dubai stands by a desert whose sand the wind has rolled for ages, yet the builders of the palm island fetched sand from the sea floor.",
+  "guessed": [
+   "that rolling makes the grains round and smooth, and that round grains do not hold together"
+  ],
+  "could_be": [
+   "the grains are too round and smooth to pack firmly",
+   "they are too fine and would wash away"
+  ],
+  "fits": {
+   "Its dunes lay too far inland to be brought to the coast": "no, because the city stands at the desert's edge",
+   "Its salty grains would have harmed the fish in the sea": "no, because the sea is salty itself",
+   "Its rough, sharp grains would have worn out the ships": "no, because ages of rolling do not leave grains sharp",
+   "Its smooth, round grains would not hold together in water": "could be, rolled grains are round and slide apart"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

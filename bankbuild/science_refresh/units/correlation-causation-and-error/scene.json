@@ -15,5 +15,40 @@
   "verdict": "thin",
   "needs": "Give the counts, so that the steady beat shows: 'Each count is twice the one before: 100, 200, 400, 800.' Or change the choice that has each one splitting sooner than its parent, since that too makes a line that climbs ever more steeply.",
   "batch": "s2_b02"
+ },
+ "51a807b00b": {
+  "retell": "Two hospitals, one with 45 births a day and one with 15; each marks days with more than 60 percent boys for a year. Which marks more?",
+  "guessed": [],
+  "could_be": [
+   "the small one, because small samples swing more",
+   "about the same, wrongly"
+  ],
+  "fits": {
+   "The large one, as it has more boys born in all": "no, because the count is of percents, not of boys",
+   "The large one, as more births give more chances of a run of boys": "no, because more births pull the share toward half",
+   "The small one, as small groups swing more by chance": "could be",
+   "Both about the same, as the odds of a boy never change": "no, because the size of the group matters"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "22b242dc56": {
+  "retell": "A girl who is truly 50 kilograms gets 53 on her home scale five times in a row. How would a scientist describe the readings?",
+  "guessed": [],
+  "could_be": [
+   "precise but not accurate"
+  ],
+  "fits": {
+   "Neither precise nor accurate": "no, because all five agree",
+   "Precise, but not accurate": "could be; they agree but are 3 kilograms off",
+   "Both precise and accurate": "no, because they are off the true mass",
+   "Accurate, but not precise": "no, because that is the wrong way round"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

@@ -73,5 +73,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b13"
+ },
+ "6a4eacfdc6": {
+  "retell": "Beijing's latitude crosses the United States near the Kansas-Nebraska line; which US city is about as far north.",
+  "guessed": [
+   "that the line runs on level to a city far off to the east or west of Kansas"
+  ],
+  "could_be": [
+   "Philadelphia",
+   "Denver",
+   "Columbus",
+   "Indianapolis",
+   "New York, nearly"
+  ],
+  "fits": {
+   "Minneapolis": "no, because it is well north of Nebraska's southern edge",
+   "Miami": "no, because it is far to the south",
+   "Atlanta": "no, because it is south of Kansas",
+   "Philadelphia": "could be, it is about level with the Kansas-Nebraska line"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "0348c1445e": {
+  "retell": "A two-island country in the Gulf of Guinea, crossed by the equator, Portuguese until 1975, its larger island named for Saint Thomas.",
+  "guessed": [
+   "that Sao Tome is Portuguese for Saint Thomas"
+  ],
+  "could_be": [
+   "Sao Tome and Principe"
+  ],
+  "fits": {
+   "Cabo Verde": "no, because it is far to the northwest and has many islands",
+   "Seychelles": "no, because it is in the Indian Ocean",
+   "São Tomé and Príncipe": "could be, Sao Tome is Saint Thomas",
+   "Equatorial Guinea": "no, because it has land on the mainland and was Spanish"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "79a14f8f3d": {
+  "retell": "A very large island off southeast Africa in the Indian Ocean, crossed by the Tropic of Capricorn, where Vezo fishers sail canoes to a reef.",
+  "guessed": [],
+  "could_be": [
+   "Madagascar"
+  ],
+  "fits": {
+   "Zanzibar": "no, because it is small and near the equator",
+   "Sri Lanka": "no, because it is off India",
+   "Mauritius": "no, because it is tiny",
+   "Madagascar": "could be, the great island off southeast Africa"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

@@ -38,5 +38,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "4584881311": {
+  "retell": "A man's blood is held in a very narrow pH band; I am asked where on the scale that is.",
+  "guessed": [
+   "That the scale runs from 0 to 14 with 7 neutral."
+  ],
+  "could_be": [
+   "just above 7, about 7.4, slightly basic"
+  ],
+  "fits": {
+   "Near 10, as basic as soapy water": "no, because that would burn tissue",
+   "Just above 7, slightly basic": "could be; about 7.4",
+   "Just below 7, slightly acidic": "no, because blood is slightly basic, which I must know from class",
+   "Exactly at 7, perfectly neutral": "no, because blood is slightly basic, which I must know from class"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "04a7b7fb01": {
+  "retell": "A man with acid rising from the stomach chews a base tablet. What happens to the stomach's pH?",
+  "guessed": [],
+  "could_be": [
+   "it rises toward 7"
+  ],
+  "fits": {
+   "It rises toward 7": "could be",
+   "It falls toward 0": "no, because a base takes away acid",
+   "It stays just the same": "no, because a base reacts with acid",
+   "It rises far past 7": "no, because one tablet cannot turn a stomach basic"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

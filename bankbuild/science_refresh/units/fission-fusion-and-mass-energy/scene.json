@@ -15,5 +15,88 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "994f30454a": {
+  "retell": "Lasers were fired at a frozen hydrogen pellet, its nuclei fused, and the team said that it was the first to reach ignition, a goal chased for decades. What does the word mean?",
+  "guessed": [
+   "Any clue to the goal: getting more energy out than was put in is not hinted at in the stem."
+  ],
+  "could_be": [
+   "the fusion gave out more energy than the lasers delivered to the pellet",
+   "the fusion reaction kept itself going",
+   "the pellet caught fire",
+   "the first fusion ever done in a laboratory"
+  ],
+  "fits": {
+   "The pellet went on fusing by itself for hours afterwards": "no, because it was one shot at a tiny pellet, though the word ignition suggests it",
+   "The fusion energy was sent out as electricity to homes": "no, because the stem speaks of a shot in a laboratory",
+   "The pellet gave out more energy than the lasers put in": "could be",
+   "The laboratory made more energy than it drew from the grid": "could be, unless the stem says that the lasers drew far more from the grid than they delivered"
+  },
+  "left_asking": "Did the whole laboratory then get out more than it used?",
+  "verdict": "gap",
+  "needs": "Say that the lasers drew far more electricity from the grid (some 300 megajoules) than the 2 megajoules of light which they put on the target, and that the aim had long been to get back more than reached the pellet. As it stands the grid choice fits as well.",
+  "batch": "s3_b01"
+ },
+ "eff142c470": {
+  "retell": "Splitting uranium makes heat for steam; rods of boron or cadmium slid in slow or stop the chain reaction. How?",
+  "guessed": [
+   "That the chain runs on neutrons from each split hitting other nuclei; the stem does not say but it is taught."
+  ],
+  "could_be": [
+   "they soak up neutrons",
+   "they cool the core",
+   "they block the uranium pieces from each other"
+  ],
+  "fits": {
+   "They slow the neutrons down so that fewer nuclei split": "no, because slowing is the moderator's work and makes more splits",
+   "They bounce the neutrons back out of the fuel": "no, because class teaches that the rods absorb them",
+   "They cool the uranium until it stops splitting": "no, because splitting does not depend on heat",
+   "They soak up neutrons before those split more nuclei": "could be; no neutrons, no chain"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "af2403a085": {
+  "retell": "Frisch tested whether a neutron can split uranium, with a chamber lined with uranium and a neutron source beside it, counting only huge pulses. Big pulses came. Which result would have counted most against the idea?",
+  "guessed": [
+   "That the result asked for is one of a check run which he did or might have done, such as taking the neutron source away."
+  ],
+  "could_be": [
+   "the big pulses going on when the neutron source was taken away",
+   "the big pulses coming when there was no uranium",
+   "no big pulses at all"
+  ],
+  "fits": {
+   "Twice as many big pulses with paraffin wax round the source": "no, because that would be more splitting, not less",
+   "Big pulses still coming with the neutron source taken away": "could be; then neutrons would not be the cause",
+   "Fewer big pulses whenever a weaker neutron source was used": "no, because that supports it",
+   "No big pulses at all once the uranium lining was taken out": "no, because that supports it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "e456c6629c": {
+  "retell": "A helium nucleus has less mass than its four particles weighed apart, and so do all nuclei. Why?",
+  "guessed": [
+   "That mass can turn into energy; taught by grade 9 as E = mc2."
+  ],
+  "could_be": [
+   "energy was given out when the particles joined, and its mass went with it"
+  ],
+  "fits": {
+   "Gravity pulls more weakly on particles packed tight": "no, because mass does not depend on packing",
+   "Packed tightly, the particles take up less room": "no, because room is not mass",
+   "Some of their mass left as energy when they joined": "could be",
+   "Some of their mass is stored inside it as heat": "no, because stored energy would add mass, not take it away"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

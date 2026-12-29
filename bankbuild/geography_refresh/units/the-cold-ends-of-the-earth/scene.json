@@ -82,5 +82,61 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b14"
+ },
+ "acb1f5f13f": {
+  "retell": "At the South Pole every way is north, so people there use one longitude line, the one from which the others are counted, as 'grid north'.",
+  "guessed": [
+   "that the line from which all are counted runs through Greenwich in England"
+  ],
+  "could_be": [
+   "toward Greenwich, England, along the prime meridian"
+  ],
+  "fits": {
+   "Along the meridian of Washington, D.C.": "no, because the others are not counted from it",
+   "Along the prime meridian, toward Greenwich": "could be, it is the line from which all are counted",
+   "Along the date line, toward the Pacific": "no, because that is the far side, not the starting line",
+   "Along the line to the South Magnetic Pole": "no, because that is not a line of longitude to count from"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "6bc34f3742": {
+  "retell": "The lowest air temperature was read in 1983 at a Soviet, now Russian, station high on Antarctica's inland ice that shares its name with the first manned spacecraft.",
+  "guessed": [],
+  "could_be": [
+   "Vostok"
+  ],
+  "fits": {
+   "Vostok Station": "could be, Gagarin's ship was Vostok 1",
+   "Mirny Station": "no, because that was not the name of the ship",
+   "Amundsen-Scott South Pole Station": "no, because it is American and at the Pole",
+   "Concordia Station": "no, because it is French and Italian"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "51f59e6090": {
+  "retell": "A seed vault is dug into a frozen mountain near Longyearbyen on Norwegian islands in the Arctic.",
+  "guessed": [
+   "whether 'where' wants the name of the islands"
+  ],
+  "could_be": [
+   "on Svalbard",
+   "inside a frozen mountain, which the stem has said already"
+  ],
+  "fits": {
+   "Iceland": "no, because it is a country of its own",
+   "Baffin Island": "no, because it is Canada's",
+   "Greenland": "no, because it belongs to Denmark's crown",
+   "Svalbard": "could be, the Norwegian islands of the Arctic"
+  },
+  "left_asking": "none; the closing 'where' would be plainer as 'on which islands', since the stem has told of the mountain and the town",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

@@ -15,5 +15,74 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "188757af31": {
+  "retell": "A droopy plant is watered and stands up again because some part of its cells fills with water and pushes out.",
+  "guessed": [],
+  "could_be": [
+   "the vacuole"
+  ],
+  "fits": {
+   "The chloroplasts": "no, because they make food",
+   "The cell membrane": "no, because it is a skin and does not fill",
+   "The cell wall": "no, because it is stiff and is pressed on; it does not fill",
+   "The central vacuole": "could be; it is the water store"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "65fdce7d3a": {
+  "retell": "A cell has instructions that tell it what to do; which part holds these and directs the cell?",
+  "guessed": [],
+  "could_be": [
+   "the nucleus",
+   "DNA or chromosomes, if they are among the choices"
+  ],
+  "fits": {
+   "The cytoplasm": "no, because that is the filling",
+   "The nucleus": "could be; the DNA is there",
+   "The vacuole": "no, because that stores things",
+   "The cell membrane": "no, because that is the skin of the cell"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "0114346e31": {
+  "retell": "Every cell has a membrane round it. What is its job?",
+  "guessed": [],
+  "could_be": [
+   "it controls what goes in and out"
+  ],
+  "fits": {
+   "It gives the cell a stiff and boxy shape": "no, because that is a cell wall",
+   "It holds the genetic instructions of the cell": "no, because the DNA does that",
+   "It controls what enters and leaves the cell": "could be",
+   "It stores the water the cell needs": "no, because that is a vacuole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "fdc637dfc0": {
+  "retell": "A leaf cell can make food from sunlight and a cheek cell cannot. Which part of the leaf cell does it?",
+  "guessed": [],
+  "could_be": [
+   "the chloroplast"
+  ],
+  "fits": {
+   "The mitochondria": "no, because cheek cells have them too",
+   "The chloroplasts": "could be",
+   "The cell wall": "no, because that is for shape",
+   "The central vacuole": "no, because that stores water"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

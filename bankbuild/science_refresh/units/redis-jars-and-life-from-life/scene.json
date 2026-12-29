@@ -22,5 +22,28 @@
   "verdict": "gap",
   "needs": "Tell the experiment from the start: 'In the 1660s most people believed that rotting meat turns into maggots by itself. The Italian doctor Francesco Redi had left meat in open flasks, which filled with maggots, and in sealed ones, which did not; but critics could say that the sealed meat lacked air. So he covered a vessel with fine gauze, which lets air in and keeps flies off, and flies settled on the cloth.' As told, 'next' and 'the open flasks' point at things never mentioned.",
   "batch": "s2_b02"
+ },
+ "dd5bdf54d9": {
+  "retell": "Redi put meat and dead animals in four flasks covered with paper and four left open, and watched them for months. What did he find?",
+  "guessed": [
+   "What he was testing: whether maggots come from rotting meat by themselves or from flies. The stem never says it, nor that flies could reach the open ones.",
+   "That the animals were dead."
+  ],
+  "could_be": [
+   "maggots only in the open flasks",
+   "all eight rotted",
+   "mold only in the open ones",
+   "the covered meat rotted but bred no worms"
+  ],
+  "fits": {
+   "Maggots in the open flasks, none in the sealed ones": "could be; flies cannot get past the paper",
+   "Maggots in the open flasks, a few in the sealed ones": "no, because the paper was tied tightly",
+   "Maggots in none of the flasks, open or sealed": "no, because meat in July draws flies",
+   "Maggots in all eight flasks, open and sealed alike": "no, because maggots come from flies' eggs, which I know but the stem does not say"
+  },
+  "left_asking": "What was he trying to settle, and what did the maggots show?",
+  "verdict": "thin",
+  "needs": "Say what was in question: most people then held that rotting meat bred maggots by itself, and Redi suspected that they came from flies, which could reach only the open flasks. As told, 'What did he find?' could be asking about smell, mold or rot until the choices bring in maggots.",
+  "batch": "s3_b02"
  }
 }

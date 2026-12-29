@@ -15,5 +15,74 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "00c04492bd": {
+  "retell": "Mars keeps circling the Sun and does not fly off. What holds it?",
+  "guessed": [],
+  "could_be": [
+   "the Sun's gravity"
+  ],
+  "fits": {
+   "The Sun's gravity": "could be",
+   "Its own spinning": "no, because spinning does not hold a thing on a path",
+   "The Sun's magnetism": "no, because planets are held by gravity",
+   "Earth's gravity": "no, because Earth is too small and far off"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "444d79e2d5": {
+  "retell": "All giant planets have rings, but only one has bright ones that a small telescope shows. Which?",
+  "guessed": [],
+  "could_be": [
+   "Saturn"
+  ],
+  "fits": {
+   "Saturn": "could be",
+   "Neptune": "no, because its rings are faint",
+   "Jupiter": "no, because its rings are faint",
+   "Uranus": "no, because its rings are dark"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "094c3cd94e": {
+  "retell": "Planets range from frozen to scorching. Which has the hottest surface?",
+  "guessed": [],
+  "could_be": [
+   "Venus",
+   "Mercury, wrongly"
+  ],
+  "fits": {
+   "Venus": "could be; its thick air holds the heat",
+   "Mercury": "no, because it has no air to hold heat, as class teaches",
+   "Mars": "no, because it is cold",
+   "Earth": "no, because it is mild"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "042d1a9b46": {
+  "retell": "Mars looks red. What gives it the color?",
+  "guessed": [],
+  "could_be": [
+   "rusty iron in its dust and soil"
+  ],
+  "fits": {
+   "Rusty dust covers its ground": "could be",
+   "Hot lava covers its ground": "no, because Mars is cold",
+   "Its sky is full of red gas": "no, because its air is thin",
+   "Its rocks glow with heat": "no, because Mars is cold"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

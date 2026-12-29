@@ -15,5 +15,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "39cfaf2510": {
+  "retell": "Two astronomers saw a yellow line in the Sun's light in 1868 that matched no known element; Lockyer called it helium, people doubted for 27 years, then something settled it.",
+  "guessed": [
+   "That each element has its own lines; taught."
+  ],
+  "could_be": [
+   "helium was found on Earth in 1895 giving the same yellow line",
+   "a better telescope or a later eclipse showed it again"
+  ],
+  "fits": {
+   "The line was seen again at every eclipse that followed": "no, because seeing the same line again would not say what made it",
+   "A gas from a uranium mineral glowed with that line": "could be, helium found on Earth",
+   "A gas from a natural gas well glowed with that line": "could be, unless the stem says where helium was first caught; the helium in balloons comes from gas wells",
+   "The line turned up in the light of other stars too": "no, because it would still be an unknown line"
+  },
+  "left_asking": "Why a uranium mineral, and why did that settle it?",
+  "verdict": "gap",
+  "needs": "Say that William Ramsay in 1895 boiled a gas out of a mineral and looked at its light, and ask what he saw or why that settled it. Which source on Earth gave the gas is an odd detail that nothing in the stem points to, and a gas well fits as well, since that is where helium comes from today.",
+  "batch": "s3_b01"
+ },
+ "d1926820a3": {
+  "retell": "Comte said no one could ever learn what stars are made of; Kirchhoff passed sunlight through a sodium flame and the two dark lines grew darker. What did that show?",
+  "guessed": [
+   "That the flame's sodium was taking light out at those lines, so sodium round the Sun had made the dark lines."
+  ],
+  "could_be": [
+   "sodium vapor round the Sun takes in that light, so the Sun has sodium",
+   "sodium takes in the same light that it gives out"
+  ],
+  "fits": {
+   "Sunlight's yellow waves cancel out the flame's yellow": "no, because sunlight has a gap at just those lines",
+   "The flame's heat bends the yellow sunlight off its path": "no, because that would not pick out two thin lines",
+   "Sodium gas soaks up the very colors it gives off": "could be",
+   "The flame's glare makes the lines look darker by contrast": "no, because the flame shines at the lines themselves and should fill them in"
+  },
+  "left_asking": "Then is there sodium in the Sun, and was Comte wrong? That is what the story was leading up to, and it is never asked or answered.",
+  "verdict": "thin",
+  "needs": "Say what Kirchhoff expected (that the flame's bright yellow would fill in the dark lines), and ask what the darkening told him about the Sun: that sodium vapor lies round it. As it stands the reader must make that step alone.",
+  "batch": "s3_b03"
  }
 }

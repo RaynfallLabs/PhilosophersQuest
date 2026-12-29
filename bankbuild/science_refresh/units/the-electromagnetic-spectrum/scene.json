@@ -32,5 +32,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "4932f8b3dc": {
+  "retell": "Röntgen found rays that go through cardboard and a book; an X-ray of his wife's hand showed bones and ring clearly and flesh faintly. Why did the bones show?",
+  "guessed": [
+   "That what shows on the plate is a shadow, where fewer rays arrive."
+  ],
+  "could_be": [
+   "bone is denser and stops more of the rays than flesh does, so it leaves a shadow"
+  ],
+  "fits": {
+   "Bone lets more of the rays through than flesh": "no, because bone is denser",
+   "Bone stops more of the rays than flesh does": "could be; the metal ring shows the same",
+   "Bone bounces the rays back toward the tube": "no, because the plate lies behind the hand and shows shadows",
+   "Bone gives off rays of its own in the beam": "no, because the rays come from the tube"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
  }
 }

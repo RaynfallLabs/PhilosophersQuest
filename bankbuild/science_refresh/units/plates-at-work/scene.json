@@ -35,5 +35,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "f121225d28": {
+  "retell": "A plate moves northwest over a still hot spot, leaving a chain of volcanic islands. Which island is youngest?",
+  "guessed": [],
+  "could_be": [
+   "the one over the hot spot, at the southeast end"
+  ],
+  "fits": {
+   "The one at the northwest end": "no, because it has been carried farthest and is the oldest",
+   "The one at the southeast end": "could be; it stands over the hot spot now",
+   "The one in the middle of the chain": "no, because it has moved on already",
+   "All of them are about the same age": "no, because they were made one after another"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "0fd4676883": {
+  "retell": "Earth's plates are great slabs that have been moving for millions of years. What keeps them moving?",
+  "guessed": [],
+  "could_be": [
+   "heat inside Earth that makes the mantle flow slowly",
+   "old cold plates sinking and pulling the rest along",
+   "Earth's spin, wrongly"
+  ],
+  "fits": {
+   "Slow churning of hot and cold mantle rock": "could be",
+   "Earthquakes shoving them along, jolt by jolt": "no, because earthquakes come from the moving",
+   "Earth's spin flinging them toward the equator": "no, because plates move in many directions",
+   "The Moon's pull raising tides in the rock": "no, because tides go up and down and do not carry slabs along"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

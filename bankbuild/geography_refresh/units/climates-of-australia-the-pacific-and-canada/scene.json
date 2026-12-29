@@ -87,5 +87,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "9b283feac0": {
+  "retell": "Vancouver on the west coast is farther north than inland Montreal yet much warmer and wetter in January.",
+  "guessed": [
+   "that the wind comes in from the ocean"
+  ],
+  "could_be": [
+   "mild air off the Pacific Ocean",
+   "the mountains to the east holding back cold inland air"
+  ],
+  "fits": {
+   "heat stored in the waters of the Great Lakes": "no, because they are far nearer to Montreal",
+   "warm winds sweeping down from the Rocky Mountains": "no, because they stand far off to the east and the winters are damp",
+   "mild air blowing in off the Pacific Ocean": "could be, the city is on the west coast and its winters are damp",
+   "warm water carried north by the Gulf Stream": "no, because that is in the Atlantic"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "b5cbb6dc09": {
+  "retell": "Wet west winds off the Tasman Sea hit steep mountains in the southwest corner of New Zealand's South Island, where rainforest clings above long narrow arms of the sea.",
+  "guessed": [
+   "that the long narrow arms of the sea are fiords"
+  ],
+  "could_be": [
+   "Fiordland"
+  ],
+  "fits": {
+   "Central Otago": "no, because it is dry and inland",
+   "the Canterbury Plains": "no, because they are flat and on the east side",
+   "the Mackenzie Basin": "no, because it is inland behind the mountains",
+   "Fiordland": "could be, the long narrow arms of the sea are fiords"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

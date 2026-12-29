@@ -16,5 +16,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "07a9a87f01": {
+  "retell": "Methane burning is written as a balanced equation and I must count oxygen atoms on the right.",
+  "guessed": [],
+  "could_be": [
+   "4"
+  ],
+  "fits": {
+   "Four": "could be; two and two",
+   "Three": "no, because 2H2O holds two, not one",
+   "Six": "no, because the 2 goes only with the water",
+   "Two": "no, because that leaves out the water or the carbon dioxide"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "8b00a8eb63": {
+  "retell": "Boyle heated tin in sealed glass, opened it and found it heavier, and thought fire had got in through the glass; Lavoisier weighed the whole vessel before and after while still sealed. What did his balance show?",
+  "guessed": [
+   "That the test is whether anything comes in from outside; the stem lets me see it."
+  ],
+  "could_be": [
+   "no change in weight",
+   "heavier, if fire had passed in"
+  ],
+  "fits": {
+   "No change, the same weight as before": "could be; nothing got in or out",
+   "A gain, from the heavy crust that formed on the tin": "no, because the crust took its extra from the air inside the vessel",
+   "A gain, from fire that passed in through the glass": "no, because fire is not a stuff with weight",
+   "A loss, from tin that burned away into smoke": "no, because the vessel is sealed"
+  },
+  "left_asking": "none; the sealed weight answers Boyle",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

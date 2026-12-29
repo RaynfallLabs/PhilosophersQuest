@@ -17,5 +17,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "25221bd43d": {
+  "retell": "A car goes round a long bend at a steady speed. Is it accelerating?",
+  "guessed": [
+   "That accelerating means any change of velocity, direction included; that is what is tested."
+  ],
+  "could_be": [
+   "yes, since its direction keeps changing",
+   "no, if I think only of speed"
+  ],
+  "fits": {
+   "Yes, since its direction changes": "could be; velocity includes direction",
+   "No, since its speed stays the same": "no, because velocity still changes",
+   "Yes, since it is moving very fast": "no, because fast is not the same as accelerating",
+   "No, since only speeding up counts": "no, because slowing and turning count too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

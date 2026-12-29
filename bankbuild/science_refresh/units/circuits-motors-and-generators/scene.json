@@ -32,5 +32,40 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "46b9eae5b9": {
+  "retell": "An electric car goes downhill; the driver lifts her foot and the motor now slows the car. What is the motor doing?",
+  "guessed": [],
+  "could_be": [
+   "working as a generator, turned by the wheels and charging the battery"
+  ],
+  "fits": {
+   "Working as a brake, rubbing on its own shaft": "no, because nothing in a motor rubs like that",
+   "Working as a generator, charging the battery": "could be; a motor turned from outside makes current",
+   "Working as a magnet, gripping the steel axle": "no, because a steady grip would not work so",
+   "Working as a motor, pushing back on battery power": "no, because it would waste the battery when the wheels can turn the motor themselves"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "d0744255b5": {
+  "retell": "A student measures the current going into a bulb and coming out of it, in one simple loop. How do the readings compare?",
+  "guessed": [],
+  "could_be": [
+   "the same, since charge is not used up",
+   "smaller after the bulb, wrongly"
+  ],
+  "fits": {
+   "Lower leaving, since the bulb uses up some current": "no, because current is not used up in one loop",
+   "Lower leaving, since some charge becomes light": "no, because charge does not turn into light; energy does",
+   "The same, since no charge is used up in the bulb": "could be",
+   "Higher leaving, since the bulb speeds the charge up": "no, because the flow is the same all round one loop"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

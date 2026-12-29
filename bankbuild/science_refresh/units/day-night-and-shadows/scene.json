@@ -1,0 +1,36 @@
+{
+ "b2b239c13e": {
+  "retell": "A stick's shadow points west in the early morning. Which way in the late afternoon?",
+  "guessed": [],
+  "could_be": [
+   "east"
+  ],
+  "fits": {
+   "Toward the south": "no, because the shadow lies opposite the Sun",
+   "Toward the east": "could be; the Sun is in the west by then",
+   "Toward the north": "no, because that is about noon",
+   "Toward the west": "no, because the Sun has crossed over"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "94338eff56": {
+  "retell": "Day and night follow each other without end in a town. What causes it?",
+  "guessed": [],
+  "could_be": [
+   "Earth spinning on its axis"
+  ],
+  "fits": {
+   "Earth circling the Sun": "no, because that takes a year",
+   "Earth spinning around": "could be",
+   "The Moon blocking the Sun": "no, because that is an eclipse",
+   "The Sun circling Earth": "no, because Earth goes round the Sun"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ }
+}

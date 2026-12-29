@@ -17,5 +17,25 @@
   "verdict": "thin",
   "needs": "Say how the lizard keeps its warmth, which is what the two men found: 'It does so by moving between hot sun and shade.' Or let the answer say it: 'It takes its warmth from the sun and not from its food.' As told, the answer stops one step short.",
   "batch": "s2_b01"
+ },
+ "3bec34166d": {
+  "retell": "Antarctic fish live in water colder than their blood should bear; salts explain half and a sugary protein much of the rest. How does the protein stop the blood from freezing?",
+  "guessed": [],
+  "could_be": [
+   "it sticks to tiny ice crystals and stops them growing",
+   "it makes heat",
+   "it lowers the freezing point as salt does",
+   "it keeps water from touching"
+  ],
+  "fits": {
+   "It stops cold seawater from soaking into the body": "no, because the protein is in the blood and cold passes in anyway",
+   "It binds to tiny ice crystals and stops them growing": "could be",
+   "It melts tiny ice crystals as soon as they form": "could be, unless the stem says that tiny crystals stay in the fish without melting; salt melts ice, so why not this",
+   "It makes heat that keeps the blood above freezing": "no, because the fish's blood is as cold as the sea"
+  },
+  "left_asking": "How do they know that it does not simply melt the ice?",
+  "verdict": "gap",
+  "needs": "Say something that shuts out melting, such as that tiny ice crystals get into these fish and stay there unmelted, yet never grow big enough to do harm. How this protein works is not taught in class, and as told it might as well melt the crystals, as salt melts ice on a road.",
+  "batch": "s3_b03"
  }
 }

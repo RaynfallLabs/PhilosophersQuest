@@ -36,5 +36,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "ea3867c90d": {
+  "retell": "Lehmann saw strong P-waves in a zone where a fully liquid core should have left none, and in 1936 she proposed something about the inside of Earth to explain them.",
+  "guessed": [
+   "That P-waves are earthquake waves that go through solids and liquids."
+  ],
+  "could_be": [
+   "a solid inner core inside the liquid one, which turned waves back into the shadow zone"
+  ],
+  "fits": {
+   "A layer at the top of the core, where waves travel more slowly": "no, because the core already slows them and that makes the shadow",
+   "A layer at the bottom of the mantle, where waves travel faster": "no, because the trouble lies with waves that met the core",
+   "A smaller core inside the core, where waves travel faster": "could be; class teaches a solid inner core, and waves go faster in it than in the liquid",
+   "A smaller core inside the core, where waves travel more slowly": "no, because the inner core is solid and P-waves go faster in solids"
+  },
+  "left_asking": "How does a faster inner core send the waves into the shadow zone? It is a smaller question than the one asked.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "edd724c2ad": {
+  "retell": "Hess said sea floor forms at the ridge and moves away; a ship drilled at sites near and far and dated the lowest mud. Which result would have counted most against him?",
+  "guessed": [
+   "That the lowest mud settled soon after the rock below formed, so its age tells the age of the floor."
+  ],
+  "could_be": [
+   "the lowest mud being the same age everywhere",
+   "the oldest mud lying nearest the ridge"
+  ],
+  "fits": {
+   "The mud thin near the crest and thicker farther out": "no, because that supports Hess",
+   "The lowest mud about the same age at every site": "could be; then the floor did not form bit by bit at the ridge",
+   "The lowest mud older at sites farther from the crest": "no, because that supports Hess",
+   "The ages climbing at the same pace on both sides": "no, because that supports Hess"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

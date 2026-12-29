@@ -15,5 +15,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "a0d9a93aaa": {
+  "retell": "A delta is flat land where a river meets the sea. How does it form?",
+  "guessed": [],
+  "could_be": [
+   "the river slows and drops the mud and sand it carries, which build up"
+  ],
+  "fits": {
+   "The ground there is pushed up from below": "no, because that makes hills or mountains",
+   "The river cuts the coast into a new shape": "no, because cutting takes land away",
+   "The river drops the mud and sand it carries": "could be; it slows at the sea",
+   "The wind heaps sand up along the shore": "no, because that makes dunes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "fcb178685b": {
+  "retell": "Water gets into rock cracks, freezes and splits the rock. In what kind of place does it go fastest?",
+  "guessed": [
+   "That it takes many freezes and thaws, not one; the stem says 'can freeze' and leaves me to work out the rest."
+  ],
+  "could_be": [
+   "where it freezes and thaws again and again, as on a mountain",
+   "the coldest place, where it is always frozen",
+   "where it rains most"
+  ],
+  "fits": {
+   "Where the winter cold is the most bitter": "no, because water that stays frozen stops working",
+   "Where it freezes and thaws again and again": "could be; each freeze widens the crack",
+   "Where it freezes hard just once each winter": "no, because once is less than many times",
+   "Where the ground stays frozen all year round": "no, because no new water gets in"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "9140d7e730": {
+  "retell": "Water, wind and ice make different landforms. Which of the choices is the wind's?",
+  "guessed": [
+   "The choices will name the landforms."
+  ],
+  "could_be": [
+   "a sand dune"
+  ],
+  "fits": {
+   "Deltas": "no, because rivers make them",
+   "U-shaped valleys": "no, because glaciers make them",
+   "Sand dunes": "could be",
+   "Canyons": "no, because rivers cut them"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

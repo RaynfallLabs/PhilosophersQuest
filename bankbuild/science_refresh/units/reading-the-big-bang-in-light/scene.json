@@ -19,5 +19,46 @@
   "verdict": "thin",
   "needs": "Rule out the dust, which the teams themselves had to do: 'Dust would have reddened the light, and they found far too little reddening to explain it.' Then fainter can only mean farther. As told, a reader who thinks of dust has nothing against it but having heard the ending.",
   "batch": "s2_b02"
+ },
+ "2790d62e6b": {
+  "retell": "The early universe should have made matter three-quarters hydrogen and one-quarter helium; astronomers test this in gas clouds in small galaxies with very few heavy elements. Why such clouds?",
+  "guessed": [
+   "That stars make heavier elements and more helium, so a cloud with few heavy elements has been little changed; taught by grade 9."
+  ],
+  "could_be": [
+   "their gas is nearly unchanged since the beginning, as few stars have added helium and heavier elements",
+   "they are easy to see because they glow"
+  ],
+  "fits": {
+   "Their weak gravity cannot pull in helium from outside": "no, because helium from outside is not the worry, though small galaxies do have weak gravity",
+   "Stars have added the least helium to them": "could be; few heavy elements means that few stars have lived and died there",
+   "Their helium has had the least time to leak away": "no, because nothing says that they are young",
+   "Heavy elements would hide the light of helium": "could be, unless the stem says that stars make the heavy elements, so that they are a sign of what stars have added"
+  },
+  "left_asking": "How does having few heavy elements show that stars have added little helium?",
+  "verdict": "thin",
+  "needs": "Say that the elements heavier than helium were made later, inside stars. Without it, heavy elements hiding the helium's light is a second cause that I cannot rule out.",
+  "batch": "s3_b01"
+ },
+ "a07aded376": {
+  "retell": "The hot young universe left a glow that set out thousands of degrees hot but was forecast to be about 5 degrees above absolute zero now. Why so cold?",
+  "guessed": [
+   "That the universe is growing; the stem does not say so but calls it Gamow's theory of a hot, dense young universe."
+  ],
+  "could_be": [
+   "space has stretched since, stretching the light to longer, cooler waves",
+   "the heat has spread out thin",
+   "it has been taken in by gas and dust on the way"
+  ],
+  "fits": {
+   "Its heat has leaked out past the universe's edge": "no, because the universe has no edge to leak past",
+   "Stars have soaked up most of its heat since then": "no, because it still comes from every direction and stars are few and far apart",
+   "The gas that sent it out has cooled down since then": "no, because light already on its way does not cool with the gas that sent it",
+   "The universe's expansion has stretched its light": "could be; class teaches that the universe grows and stretches light"
+  },
+  "left_asking": "none; class teaches that the universe grows",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
  }
 }

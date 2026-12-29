@@ -112,5 +112,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "83d89d51cc": {
+  "retell": "The river flows west past Detroit, with Detroit on a drifting boat's right and Windsor on its left; I stand in Detroit and look over at Windsor.",
+  "guessed": [
+   "that the boat faces downstream (drifting with the current says so)"
+  ],
+  "could_be": [
+   "south"
+  ],
+  "fits": {
+   "North": "no, because a boat heading west has Detroit on its right, so Detroit is the north side",
+   "South": "could be, Windsor is on the left of a boat heading west",
+   "East": "no, because the river there runs west and Windsor is across it, not along it",
+   "West": "no, because west is where the water goes"
+  },
+  "left_asking": "none; the boat's right and left settle it",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
  }
 }

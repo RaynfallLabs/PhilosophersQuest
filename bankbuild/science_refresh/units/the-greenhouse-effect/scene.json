@@ -37,5 +37,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "027dc9d8bf": {
+  "retell": "Foote put one cylinder of carbon dioxide and one of ordinary air in sunshine, read the thermometers, then took them out of the sun. What did she find?",
+  "guessed": [
+   "That the reason was to see which gas heats more; the setup tells me."
+  ],
+  "could_be": [
+   "the carbon dioxide one got hotter and took longer to cool",
+   "hotter but cooled at the same rate",
+   "no difference"
+  ],
+  "fits": {
+   "The carbon dioxide grew hotter and stayed hot longer": "could be; it holds heat, as class teaches",
+   "The two grew equally hot and cooled at the same rate": "no, because carbon dioxide holds heat better",
+   "The ordinary air grew hotter and stayed hot longer": "no, because carbon dioxide holds heat better",
+   "The carbon dioxide grew hotter but cooled more quickly": "no, because a gas that holds heat should give it up slowly"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "16b85883aa": {
+  "retell": "Tyndall sent invisible heat rays through gases in a tube; nitrogen and oxygen let them pass but ordinary laboratory air took in much more. Which of the air's gases was mostly responsible?",
+  "guessed": [],
+  "could_be": [
+   "water vapor",
+   "carbon dioxide"
+  ],
+  "fits": {
+   "Its methane": "no, because there is only a trace of it",
+   "Its carbon dioxide": "could be by the stem; I must know that air holds far more water vapor",
+   "Its ozone": "no, because there is hardly any near the ground",
+   "Its water vapor": "could be; it is the most plentiful greenhouse gas, as class teaches"
+  },
+  "left_asking": "Why more than carbon dioxide? Class answers it: air holds far more water vapor.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
  }
 }

@@ -32,5 +32,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "5d6c503bf6": {
+  "retell": "Two teams pull a rope equally and it does not move. What must happen for it to move?",
+  "guessed": [],
+  "could_be": [
+   "one team must pull harder than the other"
+  ],
+  "fits": {
+   "Both teams must pull harder than before": "no, because the pulls would still balance",
+   "Gravity must stop holding the rope down": "no, because gravity is not what holds it in place",
+   "Both teams must keep pulling for longer": "no, because the pulls would still balance",
+   "One team must pull harder than the other": "could be"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "3e1853012d": {
+  "retell": "A book has lain still on a shelf for a year. Is gravity still pulling on it?",
+  "guessed": [],
+  "could_be": [
+   "yes, and the shelf pushes up just as hard"
+  ],
+  "fits": {
+   "No, the shelf blocks gravity's pull": "no, because nothing blocks gravity",
+   "Yes, just as hard as if it were falling": "could be",
+   "Yes, but more weakly than if it were falling": "no, because its weight is the same either way",
+   "No, gravity stops once a thing is still": "no, because gravity always pulls"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

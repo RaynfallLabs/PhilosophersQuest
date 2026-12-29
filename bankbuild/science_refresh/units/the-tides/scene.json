@@ -15,5 +15,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "3d26b69b60": {
+  "retell": "The sea rises and falls on beaches day after day. What mainly causes it?",
+  "guessed": [],
+  "could_be": [
+   "the pull of the Moon's gravity",
+   "the Sun's pull, less so"
+  ],
+  "fits": {
+   "The warmth of the Sun on the sea": "no, because warming does not raise the sea twice a day",
+   "The pull of Earth's magnetism": "no, because water is not drawn by magnets",
+   "The push of the wind on the sea": "no, because wind makes waves and is not regular",
+   "The pull of the Moon's gravity": "could be"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "07f03e5e22": {
+  "retell": "A harbor master logs tides; on some days Sun, Moon and Earth are in line. What do the tides do then?",
+  "guessed": [],
+  "could_be": [
+   "the high tides are higher and the low tides lower than usual"
+  ],
+  "fits": {
+   "Higher high tides, but the same low tides": "no, because the water heaped up is drawn from elsewhere",
+   "Lower high tides and higher low tides": "no, because that is when they pull at right angles",
+   "Higher high tides and lower low tides": "could be",
+   "Twice as many high and low tides": "no, because Earth's spin sets how many"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "1d6b48be1b": {
+  "retell": "The Moon pulls up a bulge of ocean on the near side. What is the ocean doing on the far side at that time?",
+  "guessed": [],
+  "could_be": [
+   "bulging out there too",
+   "sinking lower, wrongly"
+  ],
+  "fits": {
+   "Sinking into extra-low water": "no, because low water lies between the two mounds",
+   "Rising into high water": "could be; there are two high tides a day",
+   "Draining away toward the Moon's side": "no, because class teaches a second bulge",
+   "Lying level, neither high nor low": "no, because class teaches a second bulge"
+  },
+  "left_asking": "Why does it rise on the far side too? The question asked only what it does.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

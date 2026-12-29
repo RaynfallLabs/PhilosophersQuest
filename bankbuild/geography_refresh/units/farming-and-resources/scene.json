@@ -92,5 +92,63 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b08"
+ },
+ "4fc5e0de57": {
+  "retell": "Most of Venezuela's oil is not at Lake Maracaibo but far east; it crept south toward the ancient rock of the highlands and thickened, and the Orinoco runs along the northern edge of that rock.",
+  "guessed": [
+   "that the oil stopped where the hard rock began"
+  ],
+  "could_be": [
+   "in a belt just north of the Orinoco"
+  ],
+  "fits": {
+   "In the highlands just south of the Orinoco": "no, because that is the hard ancient rock the oil only came up to",
+   "Under the sea off the Caribbean coast": "no, because it crept south, away from the coast",
+   "In the Andes, near the border with Colombia": "no, because that is in the west and the oil is far to the east",
+   "In a belt just north of the Orinoco River": "could be, it stopped where the old rock begins, by the river"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "178f46b729": {
+  "retell": "The biggest known store of rare-earth metals lies in herders' grassland by the Gobi northwest of Beijing, at a place with a name in the herders' language.",
+  "guessed": [
+   "that the herders are Mongols"
+  ],
+  "could_be": [
+   "Inner Mongolia"
+  ],
+  "fits": {
+   "Eastern Xinjiang": "no, because that is much farther west than 580 km from Beijing",
+   "Inner Mongolia": "could be, grassland by the Gobi with herders who are Mongols",
+   "Western Sichuan": "no, because it is far to the southwest",
+   "Northern Tibet": "no, because it is far to the southwest and very high"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "5c9933e330": {
+  "retell": "Farmers clear and burn rainforest, get good harvests from the ash on poor soil, and move on after a few years of heavy rain and shrinking harvests.",
+  "guessed": [
+   "that the rain washes the plant food away and the crops use it up"
+  ],
+  "could_be": [
+   "the plant food from the ash is used up and washed out",
+   "weeds and insects take it over"
+  ],
+  "fits": {
+   "The hot sun turns its soil too salty for crops": "no, because hard rain would wash salt away",
+   "Heavy rains wash the nutrients out of its soil": "could be, poor soil, ash on top and hard rain",
+   "Ash from the burned trees slowly poisons its soil": "no, because the ash feeds the crops",
+   "Heavy rains leave its soil too soggy for roots": "no, because the first harvests under the same rain are good"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }

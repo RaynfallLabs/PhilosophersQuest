@@ -19,5 +19,81 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "0a3e5014e4": {
+  "retell": "Florey's team infected eight mice, treated four with penicillin, and only the treated ones lived; I am asked what this showed that Fleming's earlier tests had not.",
+  "guessed": [
+   "What Fleming's own tests had been: he saw the mold kill bacteria in a dish, and never cured an infected animal. The stem does not say so."
+  ],
+  "could_be": [
+   "that penicillin could cure a deadly infection inside a living animal",
+   "that penicillin was safe to inject",
+   "that penicillin kills streptococcus"
+  ],
+  "fits": {
+   "That it could save an animal from an infection": "could be; it is just what the mice show",
+   "That it would cure sick people as it cured mice": "no, because only mice were tested",
+   "That it worked against streptococci, not only staphylococci": "could be, unless the stem says that Fleming had already killed streptococci in his dishes",
+   "That it did an animal no harm when injected": "could be, unless the stem says that Fleming had already injected healthy animals safely"
+  },
+  "left_asking": "What had Fleming's own tests been, and what had they left unproved?",
+  "verdict": "gap",
+  "needs": "Say what Fleming had done: he had seen the mold's juice kill many kinds of bacteria, streptococci among them, in glass dishes, and had injected it into healthy animals without harm, but had never treated a sick one. Without that, two other choices fit.",
+  "batch": "s3_b01"
+ },
+ "af7637e870": {
+  "retell": "Fleming saw bacteria destroyed round a mold, and could not tell if the living mold itself was needed. Which test would answer?",
+  "guessed": [],
+  "could_be": [
+   "put the liquid the mold has grown in, with all the mold strained out, on bacteria",
+   "use dead mold"
+  ],
+  "fits": {
+   "Test the broth it grew in, with the mold filtered out": "could be",
+   "Repeat the same dish many times, each with fresh mold": "no, because the living mold is still there",
+   "Grow the mold and the bacteria together for longer": "no, because the living mold is still there",
+   "Set the mold on a dish of a different kind of bacteria": "no, because the living mold is still there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "82390bb87b": {
+  "retell": "Two unrelated bacteria in a hospital carry the same resistance gene, letter for letter, and it spread in a few years. How did it get into both?",
+  "guessed": [],
+  "could_be": [
+   "one passed it to the other directly, on a plasmid"
+  ],
+  "fits": {
+   "Bacteria passed copies of it directly to one another": "could be",
+   "The antibiotic changed both kinds' genes the same way": "no, because a drug does not write genes",
+   "Both kinds inherited it from a shared ancestor": "no, because they are not close kin and it spread in a few years",
+   "Each kind evolved it on its own under the drug": "no, because two chances would not match letter for letter"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "9c95fd2033": {
+  "retell": "D'Costa's team found resistance genes in DNA 30,000 years old, from before antibiotic drugs. Why did bacteria have such genes so long ago?",
+  "guessed": [
+   "That molds and other soil microbes make antibiotics themselves; taught with penicillin, but not said."
+  ],
+  "could_be": [
+   "other microbes round them made natural antibiotics",
+   "the genes had some other job"
+  ],
+  "fits": {
+   "Bacteria make genes in advance for dangers still to come": "no, because living things cannot foresee",
+   "The ice-age cold changed their genes to make them hardier": "no, because cold does not make resistance to drugs",
+   "Soil microbes have long made antibiotics against one another": "could be; penicillin comes from a mold",
+   "Chance mutations made them, with no antibiotics to favor them": "no, because antibiotics were there in nature, which I know from penicillin and not from the stem"
+  },
+  "left_asking": "none; class teaches that penicillin comes from a mold",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

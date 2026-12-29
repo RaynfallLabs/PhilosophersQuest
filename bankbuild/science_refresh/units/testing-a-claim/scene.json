@@ -1,0 +1,45 @@
+{
+ "510ff53991": {
+  "retell": "Clever Hans seemed to do sums by tapping his hoof; Pfungst changed the test in many ways to find how he did it, and one change made him fail.",
+  "guessed": [
+   "Whether more than one change made the horse fail (being unable to see the asker is one, an asker who does not know the answer is another)."
+  ],
+  "could_be": [
+   "when the questioner did not know the answer himself",
+   "when Hans could not see the questioner",
+   "when von Osten was absent"
+  ],
+  "fits": {
+   "A question written down, not spoken aloud": "could be, unless the stem says that Hans did as well with written questions",
+   "A questioner who did not know the answer": "could be; then nobody could give the horse a sign",
+   "A test with his owner out of the room": "could be, unless the stem says that Hans had already passed with von Osten away; an owner's secret signal is the first thing I would suspect",
+   "A questioner Hans had never met before": "could be, unless the stem says that strangers got right answers too"
+  },
+  "left_asking": "How could the asker's not knowing spoil the horse's answer? And had nobody tried it with the owner away?",
+  "verdict": "gap",
+  "needs": "Say that Hans had already answered rightly for strangers and with von Osten out of the room, so a trick by the owner was ruled out, and that written questions did not stop him. Then only the asker's own knowledge is left.",
+  "batch": "s3_b01"
+ },
+ "a5e0250f63": {
+  "retell": "Pfungst found the tiny movement that told the horse Clever Hans to stop tapping, then stood before him and asked questions himself. What happened?",
+  "guessed": [
+   "Who Clever Hans and von Osten are: a horse thought to do sums and his owner; the stem only half says it.",
+   "Whether Pfungst made the movement on purpose, held himself still or just asked."
+  ],
+  "could_be": [
+   "by making the movement on purpose he could make Hans stop at any number",
+   "he gave the sign without meaning to, even though he knew of it",
+   "Hans failed as he kept still"
+  ],
+  "fits": {
+   "He held still, so Hans could not answer": "could be, unless the stem says what Pfungst did or tried to do",
+   "He gave Hans the cue without meaning to": "could be",
+   "He held still, yet Hans answered anyway": "no, because then the movement would not be the sign",
+   "He gave the cue, but Hans paid it no heed": "no, because the stem says that this was what Hans read"
+  },
+  "left_asking": "Did he try to keep still? How could he give the sign when he knew just what it was?",
+  "verdict": "gap",
+  "needs": "Say who Hans was (a Berlin horse who seemed to do sums by tapping a hoof, and who really watched for the asker to move his head) and what Pfungst set out to do: ask the questions while trying to keep his head still. As told I do not know if he held still, moved on purpose or just asked, so 'he held still, so Hans could not answer' fits as well.",
+  "batch": "s3_b03"
+ }
+}

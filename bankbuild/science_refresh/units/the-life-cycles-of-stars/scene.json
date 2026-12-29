@@ -1,0 +1,39 @@
+{
+ "cfce941815": {
+  "retell": "Two giant stars differ in color, one orange-red and one blue-white. What do the colors show?",
+  "guessed": [],
+  "could_be": [
+   "their surface temperatures; blue-white Rigel is hotter"
+  ],
+  "fits": {
+   "Rigel is far larger than Betelgeuse": "no, because color does not show size",
+   "Rigel is far closer to Earth than Betelgeuse": "no, because color does not show distance",
+   "Rigel's surface is far hotter than Betelgeuse's": "could be; blue is hotter",
+   "Betelgeuse's surface is far hotter than Rigel's": "no, because red stars are the cooler"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "8f6e6e1a90": {
+  "retell": "Stars form only in the coldest, densest clumps of nebulae, not in the warmer gas. Why in the cold clumps?",
+  "guessed": [
+   "That warm gas pushes outward more; taught."
+  ],
+  "could_be": [
+   "cold gas pushes outward too weakly to hold up against its own gravity",
+   "it is denser so gravity is stronger"
+  ],
+  "fits": {
+   "Gas gains extra gravity as it cools down": "no, because gravity depends on mass",
+   "Cold gas is pulled together by the nebula's magnetism": "no, because gravity makes stars",
+   "Cold gas is drawn in by the gravity of nearby stars": "no, because the clump falls in on itself",
+   "Cold gas pushes back too weakly to resist gravity": "could be"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ }
+}

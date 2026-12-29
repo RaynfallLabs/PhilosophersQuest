@@ -32,5 +32,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "ce54252946": {
+  "retell": "A student wants the volume of a jagged stone and has four tools. How can she do it?",
+  "guessed": [
+   "That the stone fits in the cylinder; 'small' tells me."
+  ],
+  "could_be": [
+   "drop it in the cylinder and see how much the water rises"
+  ],
+  "fits": {
+   "Set it on the balance and read its mass": "no, because mass is not volume",
+   "Sink it and see how far the water rises": "could be",
+   "Lay the ruler along its longest side": "no, because that gives a length",
+   "Wrap the string round it and measure the string": "no, because that gives a length"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
  }
 }

@@ -86,5 +86,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "db76aff01b": {
+  "retell": "On California's coast the grass is green in winter and golden brown by the end of summer; which seasons are wet and which dry.",
+  "guessed": [
+   "that grass turns brown for want of rain"
+  ],
+  "could_be": [
+   "wet winters and dry summers"
+  ],
+  "fits": {
+   "rainy summers and dry winters": "no, because the grass is green in winter and brown by summer's end",
+   "dry summers and dry winters": "no, because something greens the grass in winter",
+   "dry summers and rainy winters": "could be, it matches green winter and golden summer",
+   "rainy summers and rainy winters": "no, because the grass dries out in summer"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
  }
 }

@@ -33,5 +33,40 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "2eb14ba569": {
+  "retell": "Two tall pea plants, tall being dominant, have a short offspring. What must be true of the parents?",
+  "guessed": [],
+  "could_be": [
+   "each carries one hidden copy for short"
+  ],
+  "fits": {
+   "Neither carries a short copy": "no, because then no short child could come",
+   "Only one carries a short copy": "no, because the child needs one from each",
+   "Each carries two short copies": "no, because then they would be short",
+   "Each carries one short copy": "could be"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "43c5045bbd": {
+  "retell": "Mendel crossed always-tall peas with always-short and planted the seeds. How did the first offspring grow?",
+  "guessed": [],
+  "could_be": [
+   "all tall",
+   "middling height, wrongly"
+  ],
+  "fits": {
+   "All of them tall": "could be; tall is dominant",
+   "Mostly tall, with a few short": "no, because short comes back only in the next generation",
+   "All of them medium height": "no, because the two do not blend in peas",
+   "Half tall and half short": "no, because each got one tall copy"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

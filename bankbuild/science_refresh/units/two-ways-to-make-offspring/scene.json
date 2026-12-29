@@ -77,5 +77,26 @@
   "verdict": "gap",
   "needs": "Give the rule that the answer hangs on: 'A cycad plant is either male or female, and only a female, dusted with a male's pollen, makes seeds. Cycads of other kinds have been raised from shoots and seed well.' As told, a seed that needs its home forest fits the stem just as well.",
   "batch": "s2_b02"
+ },
+ "eb824ef750": {
+  "retell": "A buttercup looks plain yellow to us but ultraviolet shows a dark center and pale tips. What is the pattern for?",
+  "guessed": [
+   "That bees see ultraviolet light; the stem does not say it but it is taught."
+  ],
+  "could_be": [
+   "it guides bees to the nectar and pollen",
+   "it soaks up sunlight to warm the flower",
+   "it guards the middle from sunburn"
+  ],
+  "fits": {
+   "It soaks up light to make food": "no, because petals do not make food",
+   "It guides bees to the nectar": "could be; bees see ultraviolet",
+   "It draws moths to it at night": "no, because there is no ultraviolet at night to speak of",
+   "It warns leaf-eating insects away": "no, because the pattern is on petals and points inward"
+  },
+  "left_asking": "none; class teaches that bees see ultraviolet light",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
  }
 }
